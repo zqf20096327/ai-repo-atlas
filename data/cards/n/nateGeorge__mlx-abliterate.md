@@ -1,6 +1,6 @@
 # nateGeorge/mlx-abliterate
 
-⭐ 3 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/nateGeorge/mlx-abliterate) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/nateGeorge/mlx-abliterate) · 个人维护
 
 **在 Apple Silicon 上原生运行 MLX 拒绝方向消融的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nateGeorge/mlx-abliterate 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-12-03 3（+0）
+2026-11-28 3 → 2026-12-04 4（+1）
 
 
 ---

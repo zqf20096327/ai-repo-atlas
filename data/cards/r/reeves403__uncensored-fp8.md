@@ -1,6 +1,6 @@
 # reeves403/uncensored-fp8
 
-⭐ 192 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/reeves403/uncensored-fp8) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/reeves403/uncensored-fp8) · [官网](https://bamalsolutionsllc.com/dl-center.php?item=uncensored-fp8) · 个人维护
 
 **Windows 便携版本地模型运行环境：免编译运行 GGUF/FP8 模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "reeves403/uncensored-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 191 --> 198
-    line [197, 192]
+    title "reeves403/uncensored-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 53 --> 210
+    line [197, 192, 66]
 ```
 
-2026-12-02 197 → 2026-12-03 192（-5）
+2026-12-02 197 → 2026-12-04 66（-131）
 
 
 ---

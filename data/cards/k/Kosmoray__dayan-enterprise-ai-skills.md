@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kosmoray/dayan-enterprise-ai-skills 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-03"]
+    title "Kosmoray/dayan-enterprise-ai-skills 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-04"]
     y-axis "stars" 3 --> 9
-    line [4, 6, 7, 8]
+    line [4, 6, 7, 8, 8]
 ```
 
-2026-11-23 4 → 2026-12-03 8（+4）
+2026-11-23 4 → 2026-12-04 8（+4）
 
 
 ---

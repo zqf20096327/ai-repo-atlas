@@ -1,6 +1,6 @@
 # qyiun666/meowcat
 
-⭐ 17 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/qyiun666/meowcat) · [官网](https://qyiun666.github.io/meowagent.github.io/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/qyiun666/meowcat) · [官网](https://qyiun666.github.io/meowagent.github.io/) · 个人维护 · 中文 README
 
 **仿猫神经系统的 AI agent 框架：定义器官与神经连接构建 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qyiun666/meowcat 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 17（+0）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

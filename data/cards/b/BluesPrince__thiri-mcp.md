@@ -1,6 +1,6 @@
 # BluesPrince/thiri-mcp
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/BluesPrince/thiri-mcp) · [官网](https://mcp.thiri.ai) · 组织维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/BluesPrince/thiri-mcp) · [官网](https://mcp.thiri.ai) · 组织维护
 
 **确定性音乐理论 MCP 服务器与 API：为 AI agent 提供和弦分析/重配**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BluesPrince/thiri-mcp 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-31 12 → 2026-12-03 13（+1）
+2026-11-01 12 → 2026-12-04 14（+2）
 
 
 ---

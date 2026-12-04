@@ -1,6 +1,6 @@
 # garayzueva87-gif/cursor-agent-windsurf-pro-pay
 
-⭐ 115 · 推送 2026-11-06 · [GitHub](https://github.com/garayzueva87-gif/cursor-agent-windsurf-pro-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 122 · 推送 2026-11-06 · [GitHub](https://github.com/garayzueva87-gif/cursor-agent-windsurf-pro-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡用于支付 Cursor/Windsurf 订阅的营销页**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "garayzueva87-gif/cursor-agent-windsurf-pro-pay 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 125
-    line [6, 28, 40, 45, 51, 48, 55, 69, 88, 109, 111, 115]
+    title "garayzueva87-gif/cursor-agent-windsurf-pro-pay 星数(近 13 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 133
+    line [6, 28, 40, 45, 51, 48, 55, 69, 88, 109, 111, 115, 122]
 ```
 
-2026-11-08 6 → 2026-12-03 115（+109）
+2026-11-08 6 → 2026-12-04 122（+116）
 
 
 ---

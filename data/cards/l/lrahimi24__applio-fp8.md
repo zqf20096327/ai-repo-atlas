@@ -1,6 +1,6 @@
 # lrahimi24/applio-fp8
 
-⭐ 315 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lrahimi24/applio-fp8) · 个人维护 · 中文 README
+⭐ 106 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lrahimi24/applio-fp8) · [官网](https://wiredevelop.pt/x64-hub.php?node=applio-fp8) · 个人维护 · 中文 README
 
 **Windows 便携式 AI 推理工作室发行包：解压即用免装 Python**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lrahimi24/applio-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 314 --> 332
-    line [331, 315]
+    title "lrahimi24/applio-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 84 --> 353
+    line [331, 315, 106]
 ```
 
-2026-12-02 331 → 2026-12-03 315（-16）
+2026-12-02 331 → 2026-12-04 106（-225）
 
 
 ---

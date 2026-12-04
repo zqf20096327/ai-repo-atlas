@@ -1,6 +1,6 @@
 # L-X-T/ng-agentic
 
-⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/L-X-T/ng-agentic) · [官网](https://www.angulararchitects.io/blog/ae-harness-setup-for-angular/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/L-X-T/ng-agentic) · [官网](https://agentic-software.io/agentic) · 个人维护
 
 **为 Angular 开发者提供 AI 编码就绪的工作区脚手架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "L-X-T/ng-agentic 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    title "L-X-T/ng-agentic 星数(近 3 点)"
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-29 10 → 2026-12-03 12（+2）
+2026-10-30 11 → 2026-12-04 13（+2）
 
 
 ---

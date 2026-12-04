@@ -1,6 +1,6 @@
 # Renanuya/buymeatokens-oss
 
-⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Renanuya/buymeatokens-oss) · [官网](https://buymeatokens.com) · 个人维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Renanuya/buymeatokens-oss) · [官网](https://buymeatokens.com) · 个人维护
 
 **让开源开发者接受 AI token 赞助的自建筹资页面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Renanuya/buymeatokens-oss 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 2 --> 10
-    line [3, 5, 8, 9, 9]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 2 --> 12
+    line [3, 5, 8, 9, 11]
 ```
 
-2026-11-27 3 → 2026-12-03 9（+6）
+2026-11-27 3 → 2026-12-04 11（+8）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "IvanCampos/Foundation-Models-Playgrounds 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-12-03"]
+    title "IvanCampos/Foundation-Models-Playgrounds 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
     y-axis "stars" 371 --> 374
-    line [372, 373, 372, 372]
+    line [373, 372, 372]
 ```
 
-2026-10-31 372 → 2026-12-03 372（+0）
+2026-11-01 373 → 2026-12-04 372（-1）
 
 
 ---

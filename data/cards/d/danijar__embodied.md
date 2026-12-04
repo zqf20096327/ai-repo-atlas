@@ -1,6 +1,6 @@
 # danijar/embodied
 
-⭐ 65 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/danijar/embodied) · [官网](https://embodied.readthedocs.org) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/danijar/embodied) · [官网](https://embodied.readthedocs.org) · 个人维护
 
 **面向科研的快速强化学习研究框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danijar/embodied 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-10-31 65 → 2026-12-03 65（+0）
+2026-11-01 65 → 2026-12-04 66（+1）
 
 
 ---

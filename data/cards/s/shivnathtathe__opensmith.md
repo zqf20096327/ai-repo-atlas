@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shivnathtathe/opensmith 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-03"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "shivnathtathe/opensmith 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-10-31 29 → 2026-12-03 30（+1）
+2026-11-01 30 → 2026-12-04 30（+0）
 
 
 ---

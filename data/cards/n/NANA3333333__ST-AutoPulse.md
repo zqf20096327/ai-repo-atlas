@@ -45,12 +45,12 @@ SillyTavern 前端扩展加可选 Server Plugin，为每个角色私聊设置独
 ```mermaid
 xychart-beta
     title "NANA3333333/ST-AutoPulse 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

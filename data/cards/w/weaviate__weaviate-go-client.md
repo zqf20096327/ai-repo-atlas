@@ -1,6 +1,6 @@
 # weaviate/weaviate-go-client
 
-⭐ 61 · Go · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/weaviate/weaviate-go-client) · 组织维护
+⭐ 61 · Go · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/weaviate/weaviate-go-client) · 组织维护
 
 **Weaviate 向量数据库的 Go 语言客户端库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-go-client 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-10-31 61 → 2026-12-03 61（+0）
+2026-11-01 61 → 2026-12-04 61（+0）
 
 
 ---

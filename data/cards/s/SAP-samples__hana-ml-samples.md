@@ -43,13 +43,13 @@ SAP 官方提供的教学性示例代码仓库，覆盖 SAP HANA 预测分析与
 
 ```mermaid
 xychart-beta
-    title "SAP-samples/hana-ml-samples 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "SAP-samples/hana-ml-samples 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 114 --> 117
-    line [115, 116]
+    line [115, 116, 116]
 ```
 
-2026-10-31 115 → 2026-12-03 116（+1）
+2026-11-01 115 → 2026-12-04 116（+1）
 
 
 ---

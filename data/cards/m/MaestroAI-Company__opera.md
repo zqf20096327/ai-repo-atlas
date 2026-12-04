@@ -1,6 +1,6 @@
 # MaestroAI-Company/opera
 
-⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/MaestroAI-Company/opera) · [官网](https://maestroai.company/opera/) · 组织维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/MaestroAI-Company/opera) · [官网](https://maestroai.company/opera/) · 组织维护
 
 **隐私优先的开源 AI 助手，支持手机与桌面多端本地运行**
 
@@ -44,13 +44,13 @@ Opera 是一个隐私优先的跨平台 AI 助手应用，内置助手 Maestro�
 
 ```mermaid
 xychart-beta
-    title "MaestroAI-Company/opera 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 8 --> 34
-    line [10, 11, 12, 13, 14, 24, 32]
+    title "MaestroAI-Company/opera 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 8 --> 36
+    line [10, 11, 12, 13, 14, 24, 32, 34]
 ```
 
-2026-11-10 10 → 2026-12-03 32（+22）
+2026-11-10 10 → 2026-12-04 34（+24）
 
 
 ---

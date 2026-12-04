@@ -1,6 +1,6 @@
 # patrick-kidger/optimistix
 
-⭐ 632 · Python · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/patrick-kidger/optimistix) · 个人维护
+⭐ 633 · Python · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/patrick-kidger/optimistix) · 个人维护
 
 **面向 JAX 的非线性优化库：求根/最小化/不动点/最小二乘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patrick-kidger/optimistix 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 626 --> 633
-    line [631, 627, 632, 632]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 626 --> 634
+    line [631, 627, 632, 633]
 ```
 
-2026-10-31 631 → 2026-12-03 632（+1）
+2026-11-01 631 → 2026-12-04 633（+2）
 
 
 ---

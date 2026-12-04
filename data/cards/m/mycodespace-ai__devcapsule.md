@@ -1,6 +1,6 @@
 # mycodespace-ai/devcapsule
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mycodespace-ai/devcapsule) · [官网](https://devcapsule.mycodespace.ai) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mycodespace-ai/devcapsule) · [官网](https://devcapsule.mycodespace.ai) · 个人维护
 
 **将编码 agent、IDE 与调试工具置于同一 Docker 容器的开发环境工具**
 
@@ -41,6 +41,18 @@ DevCapsule 用 Docker 容器承载编码 agent 与完整 IDE（PyCharm、Intelli
 > L6: ## Your coding agent, your IDE and your tools in one container
 > L47: - **Let the agent run routine commands.** In a fresh managed setup, Claude Code, Codex and the Antigravity CLI can 
 > L81:  uses Docker containers.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mycodespace-ai/devcapsule 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

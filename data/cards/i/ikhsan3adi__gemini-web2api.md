@@ -1,6 +1,6 @@
 # ikhsan3adi/gemini-web2api
 
-⭐ 67 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护
+⭐ 68 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护
 
 **将 Gemini 网页版转为 OpenAI/Anthropic 兼容 API 的 Go 代理**
 
@@ -45,13 +45,13 @@ Go 编写的代理服务，把 Google Gemini 网页接口转换为 OpenAI、Anth
 
 ```mermaid
 xychart-beta
-    title "ikhsan3adi/gemini-web2api 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03"]
+    title "ikhsan3adi/gemini-web2api 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04"]
     y-axis "stars" 51 --> 69
-    line [54, 55, 52, 61, 62, 64, 65, 67, 68, 67, 67]
+    line [55, 52, 61, 62, 64, 65, 67, 68, 67, 68]
 ```
 
-2026-10-31 54 → 2026-12-03 67（+13）
+2026-11-01 55 → 2026-12-04 68（+13）
 
 
 ---

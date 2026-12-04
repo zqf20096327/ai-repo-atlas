@@ -1,6 +1,6 @@
 # mischasigtermans/laravel-toon
 
-⭐ 149 · PHP · MIT · 推送 2026-11-09 · [GitHub](https://github.com/mischasigtermans/laravel-toon) · [官网](https://toonformat.dev) · 个人维护
+⭐ 149 · PHP · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mischasigtermans/laravel-toon) · [官网](https://mischa.sigtermans.me/project/laravel-toon) · 个人维护
 
 **为 Laravel 提供面向 LLM 的 TOON 数据编码，降低 token 消耗**
 
@@ -45,12 +45,12 @@ Laravel 的 TOON（Token-Oriented Object Notation）编码包，实现 TOON v4.1
 ```mermaid
 xychart-beta
     title "mischasigtermans/laravel-toon 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-26", "2026-12-04"]
     y-axis "stars" 146 --> 150
     line [147, 148, 149, 149]
 ```
 
-2026-10-31 147 → 2026-12-03 149（+2）
+2026-11-01 147 → 2026-12-04 149（+2）
 
 
 ---

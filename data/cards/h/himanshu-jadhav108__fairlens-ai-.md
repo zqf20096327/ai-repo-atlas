@@ -47,12 +47,12 @@ Web 端到端平台：上传 CSV 或选择内置数据集（Adult Census、COMPA
 ```mermaid
 xychart-beta
     title "himanshu-jadhav108/fairlens-ai- 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

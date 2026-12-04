@@ -42,6 +42,18 @@
 > L26: > **Status: 1.5 (beta).** The exactness guarantee is stable and validated on real checkpoints up to DeepSeek-V2 236
 > L65: The server speaks the OpenAI API:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vahana-ai/Vahana 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9c3883c71133` · [字段定义](../../DATASET.md)*

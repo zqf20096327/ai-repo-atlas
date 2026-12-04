@@ -1,6 +1,6 @@
 # ieedan/finalchat
 
-⭐ 16 · Svelte · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ieedan/finalchat) · [官网](https://finalchat.app) · 个人维护
+⭐ 17 · Svelte · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ieedan/finalchat) · [官网](https://finalchat.app) · 个人维护
 
 **开源聊天应用：接入 OpenRouter 自带密钥对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ieedan/finalchat 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-31 16 → 2026-12-03 16（+0）
+2026-11-01 16 → 2026-12-04 17（+1）
 
 
 ---

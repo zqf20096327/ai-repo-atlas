@@ -1,6 +1,6 @@
 # bohmian-ai/wyrd
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bohmian-ai/wyrd) · [官网](https://docs.bohmian.ai/) · 组织维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bohmian-ai/wyrd) · [官网](https://docs.bohmian.ai/) · 组织维护
 
 **为应用构建实时验证工作流的开源组件集**
 
@@ -45,13 +45,13 @@ Wyrd 提供用于构建验证系统的开源组件：以 YAML 声明需求并绑
 
 ```mermaid
 xychart-beta
-    title "bohmian-ai/wyrd 星数(近 7 点)"
-    x-axis ["2026-10-22", "2026-11-20", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 3 --> 21
-    line [4, 10, 11, 12, 13, 14, 20]
+    title "bohmian-ai/wyrd 星数(近 8 点)"
+    x-axis ["2026-10-22", "2026-11-20", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 27
+    line [4, 10, 11, 12, 13, 14, 20, 25]
 ```
 
-2026-10-22 4 → 2026-12-03 20（+16）
+2026-10-22 4 → 2026-12-04 25（+21）
 
 
 ---

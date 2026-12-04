@@ -1,6 +1,6 @@
 # skygazer42/ForeSight
 
-⭐ 117 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/skygazer42/ForeSight) · 个人维护
+⭐ 116 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/skygazer42/ForeSight) · 个人维护
 
 **Python 时间序列预测工具包：统一接口调用 250+ 统计/ML/深度学习模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skygazer42/ForeSight 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 116 --> 120
-    line [119, 117, 117]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 115 --> 120
+    line [119, 117, 116]
 ```
 
-2026-10-31 119 → 2026-12-03 117（-2）
+2026-11-01 119 → 2026-12-04 116（-3）
 
 
 ---

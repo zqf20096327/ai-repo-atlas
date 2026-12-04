@@ -1,6 +1,6 @@
 # hungga1711/workspace
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/hungga1711/workspace) · [官网](https://workspace.hungga1711.dev) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/hungga1711/workspace) · [官网](https://workspace.hungga1711.dev/live-demo) · 个人维护 · 中文 README
 
 **自托管的一站式任务、聊天与公司 AI 工作台**
 
@@ -41,6 +41,18 @@
 > L25: - **The company's own AI (optional):** connect an API key, any OpenAI-compatible server or a model on your own
 > L96: Everything works without AI. To use the AI features (Ask AI, workflows, AI in chat and tasks), connect an AI first
 > L123: - **AI is optional.** Without a connected AI, the AI screens are hidden and everything else works. AI keys are sto
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hungga1711/workspace 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-03 7 → 2026-12-04 7（+0）
 
 
 ---

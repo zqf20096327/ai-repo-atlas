@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jianminggan/wechat-video-subtitle 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-12", "2026-11-14", "2026-12-03"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    title "jianminggan/wechat-video-subtitle 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-12", "2026-11-14", "2026-12-04"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13, 13]
 ```
 
-2026-10-29 10 → 2026-12-03 13（+3）
+2026-10-30 11 → 2026-12-04 13（+2）
 
 
 ---

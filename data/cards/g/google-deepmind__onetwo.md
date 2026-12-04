@@ -1,6 +1,6 @@
 # google-deepmind/onetwo
 
-⭐ 277 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/google-deepmind/onetwo) · 组织维护
+⭐ 278 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/google-deepmind/onetwo) · 组织维护
 
 **开发与部署 LLM agent 和 RAG 工作流的 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/onetwo 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 274 --> 278
-    line [275, 277, 277]
+    x-axis ["2026-11-01", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 274 --> 279
+    line [275, 277, 278]
 ```
 
-2026-10-31 275 → 2026-12-03 277（+2）
+2026-11-01 275 → 2026-12-04 278（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # rchrp/Blame
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/rchrp/Blame) · [官网](https://blame.so) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/rchrp/Blame) · [官网](https://blame.so) · 个人维护
 
 **并行运行多个编码 agent 的桌面工具，每个带隔离环境与实时预览**
 
@@ -40,6 +40,18 @@ Electron 桌面应用（AGPL-3.0），为并行运行的编码 agent 提供隔�
 > L5: ### Run coding agents in parallel, each with its own live preview. No conflicts.
 > L84: - **Agents that show their work.** Agents run on Blame's own engine, written in Rust, through the Light Semantic Ha
 > L85: - **Your models, your machine.** Sign in with your Claude or ChatGPT plan, or bring a key for Anthropic, OpenAI, Ge
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rchrp/Blame 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-03 11 → 2026-12-04 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # CercaTrovato/cityu-ai-course-notes
 
-⭐ 24 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/CercaTrovato/cityu-ai-course-notes) · 个人维护 · 中文 README
+⭐ 24 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CercaTrovato/cityu-ai-course-notes) · 个人维护 · 中文 README
 
 **CityU 五门课中文精读笔记知识库：讲义×转录双源融合**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CercaTrovato/cityu-ai-course-notes 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    title "CercaTrovato/cityu-ai-course-notes 星数(近 12 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 7 --> 25
-    line [13, 8, 15, 16, 17, 18, 19, 21, 22, 23, 24]
+    line [13, 8, 15, 16, 17, 18, 19, 21, 22, 23, 24, 24]
 ```
 
-2026-10-31 13 → 2026-12-03 24（+11）
+2026-11-01 13 → 2026-12-04 24（+11）
 
 
 ---

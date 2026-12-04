@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-rl
 
-⭐ 46 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mindspore-ai/hyper-rl) · 组织维护 · 中文 README
+⭐ 47 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mindspore-ai/hyper-rl) · 组织维护 · 中文 README
 
 **面向 LLM 与工具使用 agent 的强化学习训练框架**
 
@@ -46,13 +46,13 @@ Hyper-RL 是一个用于大语言模型和工具使用 agent 的强化学习框�
 
 ```mermaid
 xychart-beta
-    title "mindspore-ai/hyper-rl 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 44 --> 47
-    line [45, 46]
+    title "mindspore-ai/hyper-rl 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47]
 ```
 
-2026-12-02 45 → 2026-12-03 46（+1）
+2026-12-02 45 → 2026-12-04 47（+2）
 
 
 ---

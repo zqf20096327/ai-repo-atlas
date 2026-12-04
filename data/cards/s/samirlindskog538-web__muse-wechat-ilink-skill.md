@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "samirlindskog538-web/muse-wechat-ilink-skill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    title "samirlindskog538-web/muse-wechat-ilink-skill 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 7]
+    line [3, 4, 7, 7]
 ```
 
-2026-11-30 3 → 2026-12-03 7（+4）
+2026-11-30 3 → 2026-12-04 7（+4）
 
 
 ---

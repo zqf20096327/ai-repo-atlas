@@ -1,6 +1,6 @@
 # shinshin86/comfy-agent
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/shinshin86/comfy-agent) · [官网](https://www.npmjs.com/package/comfy-agent) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shinshin86/comfy-agent) · [官网](https://www.npmjs.com/package/comfy-agent) · 个人维护
 
 **无 GPU 创作者通过 CLI 将图像/视频/音乐生成委托给远程 ComfyUI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shinshin86/comfy-agent 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    title "shinshin86/comfy-agent 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 18 --> 24
-    line [21, 22, 19, 21, 23, 23]
+    line [22, 19, 21, 23, 23]
 ```
 
-2026-10-31 21 → 2026-12-03 23（+2）
+2026-11-01 22 → 2026-12-04 23（+1）
 
 
 ---

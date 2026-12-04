@@ -1,6 +1,6 @@
 # SuperJJ007/papermachine
 
-⭐ 67 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/SuperJJ007/papermachine) · 个人维护 · 中文 README
+⭐ 66 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/SuperJJ007/papermachine) · 个人维护 · 中文 README
 
 **展示分析全过程的 AI 数据分析桌面应用：本地跑 Python 和 R**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SuperJJ007/papermachine 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-04"]
     y-axis "stars" 65 --> 68
-    line [67, 66, 67, 66, 67, 67]
+    line [67, 66, 67, 66, 67, 66]
 ```
 
-2026-10-31 67 → 2026-12-03 67（+0）
+2026-11-01 67 → 2026-12-04 66（-1）
 
 
 ---

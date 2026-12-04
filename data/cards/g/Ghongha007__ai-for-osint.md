@@ -1,6 +1,6 @@
 # Ghongha007/ai-for-osint
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Ghongha007/ai-for-osint) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Ghongha007/ai-for-osint) · 个人维护
 
 **面向开源调查记者与事实核查者的 AI 工具策展清单（146 条）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ghongha007/ai-for-osint 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-03 3（+0）
+2026-11-26 3 → 2026-12-04 4（+1）
 
 
 ---

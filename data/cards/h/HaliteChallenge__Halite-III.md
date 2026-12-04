@@ -1,6 +1,6 @@
 # HaliteChallenge/Halite-III
 
-⭐ 203 · WebAssembly · MIT · 推送 2026-11-05 · [GitHub](https://github.com/HaliteChallenge/Halite-III) · 组织维护
+⭐ 202 · WebAssembly · MIT · 推送 2026-11-05 · [GitHub](https://github.com/HaliteChallenge/Halite-III) · 组织维护
 
 **Two Sigma 主办的 AI 编程竞赛：写 bot 玩回合制策略游戏**
 
@@ -45,12 +45,12 @@ Halite III 是 Two Sigma 开发并托管的 AI 编程竞赛环境：参赛者编
 ```mermaid
 xychart-beta
     title "HaliteChallenge/Halite-III 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 202 --> 204
-    line [203, 203]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 201 --> 204
+    line [203, 202]
 ```
 
-2026-10-31 203 → 2026-12-03 203（+0）
+2026-11-01 203 → 2026-12-04 202（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide
 
-⭐ 68 · 推送 2026-11-27 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 83 · 推送 2026-11-27 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **独立开发者用 CoreGold 虚拟卡支付 AI 工具订阅的指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 74
-    line [6, 22, 38, 68]
+    title "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 90
+    line [6, 22, 38, 68, 83]
 ```
 
-2026-11-28 6 → 2026-12-03 68（+62）
+2026-11-28 6 → 2026-12-04 83（+77）
 
 
 ---

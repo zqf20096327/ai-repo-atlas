@@ -1,6 +1,6 @@
 # hypurrquant/perp-cli
 
-⭐ 45 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hypurrquant/perp-cli) · 组织维护
+⭐ 46 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hypurrquant/perp-cli) · 组织维护
 
 **面向交易者与 AI agent 的多 DEX 永续合约命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hypurrquant/perp-cli 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 39 --> 46
-    line [40, 41, 42, 43, 44, 45, 45]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 39 --> 47
+    line [40, 41, 42, 43, 44, 45, 46]
 ```
 
-2026-10-31 40 → 2026-12-03 45（+5）
+2026-11-01 40 → 2026-12-04 46（+6）
 
 
 ---

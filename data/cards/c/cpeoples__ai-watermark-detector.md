@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cpeoples/ai-watermark-detector 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-03"]
+    title "cpeoples/ai-watermark-detector 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-23", "2026-12-03", "2026-12-04"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-14 10 → 2026-12-03 12（+2）
+2026-11-14 10 → 2026-12-04 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AutoEmbed/AutoEmbed
 
-⭐ 48 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AutoEmbed/AutoEmbed) · [官网](https://autoembed.github.io) · 组织维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AutoEmbed/AutoEmbed) · [官网](https://autoembed.github.io) · 组织维护 · 中文 README
 
 **面向通用嵌入式 IoT 系统的 LLM 自动化开发平台：自然语言到硬件验证代码**
 
@@ -46,12 +46,12 @@ Electron 桌面应用（后端 FastAPI），面向嵌入式 IoT 开发者：用�
 ```mermaid
 xychart-beta
     title "AutoEmbed/AutoEmbed 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 45 --> 49
-    line [47, 46, 47, 48, 48]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 45 --> 50
+    line [47, 46, 47, 48, 49]
 ```
 
-2026-10-31 47 → 2026-12-03 48（+1）
+2026-11-01 47 → 2026-12-04 49（+2）
 
 
 ---

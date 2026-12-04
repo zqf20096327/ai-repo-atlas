@@ -41,6 +41,18 @@
 > L68: Your raw questions stay yours. The route from question to outline to section drafts to manuscript keeps every sourc
 > L87: Question Sheet → Outline → Section Drafts → Manuscript → Review Desk → Project CD
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "surfine/AI-System-6 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `69fd9406ff0a` · [字段定义](../../DATASET.md)*

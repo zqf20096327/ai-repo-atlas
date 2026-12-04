@@ -1,6 +1,6 @@
 # ilyautov/llm-manual-lab
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/ilyautov/llm-manual-lab) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/ilyautov/llm-manual-lab) · 个人维护
 
 **俄语免费 LLM 理论教材，附 TypeScript 可复现实验室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ilyautov/llm-manual-lab 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-26", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 6 --> 14
-    line [7, 8, 10, 11, 12, 13, 13]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-26", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 6 --> 15
+    line [7, 8, 10, 11, 12, 13, 14]
 ```
 
-2026-11-10 7 → 2026-12-03 13（+6）
+2026-11-10 7 → 2026-12-04 14（+7）
 
 
 ---

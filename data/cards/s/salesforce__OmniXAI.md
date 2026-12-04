@@ -46,13 +46,13 @@ OmniXAI 是 Salesforce 维护的可解释 AI Python 库，为数据科学家、M
 
 ```mermaid
 xychart-beta
-    title "salesforce/OmniXAI 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
+    title "salesforce/OmniXAI 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 974 --> 977
-    line [975, 976, 975]
+    line [975, 976, 975, 975]
 ```
 
-2026-10-31 975 → 2026-12-03 975（+0）
+2026-11-01 975 → 2026-12-04 975（+0）
 
 
 ---

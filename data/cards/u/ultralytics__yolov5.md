@@ -1,10 +1,10 @@
 # ultralytics/yolov5
 
-⭐ 58,342 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
+⭐ 58,351 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ultralytics/yolov5) · [官网](https://docs.ultralytics.com/yolov5/) · 组织维护 · 中文 README
 
-**基于 PyTorch 的目标检测/实例分割/分类模型库**
+**给视觉开发者提供目标检测/实例分割/分类模型的训练与推理工具**
 
-Ultralytics 的计算机视觉模型实现，支持目标检测、实例分割与图像分类的训练、验证、推理与导出。通过 detect.py 对摄像头、视频等多种来源推理，train.py 复现 COCO 结果，PyTorch Hub 加载预训练权重；export.py 支持 ONNX/TensorRT/CoreML/TFLite 导出，并提供 NVIDIA Jetson 部署教程。n/s/m/l/x 五档预训练权重在 COCO 上训练 300 epochs。安装需 Python>=3.8 与 PyTorch>=1.8；企业许可需另行申请。
+基于 PyTorch 的计算机视觉模型库，支持目标检测、实例分割、图像分类任务的训练、验证、推理与导出。提供 detect.py/train.py/export.py 脚本与 PyTorch Hub 加载方式，模型与数据集自动下载，覆盖 n/s/m/l/x 五档预训练权重及 v7.0 引入的分割模型。安装要求 Python>=3.8 与 PyTorch>=1.8，导出支持 ONNX、CoreML、TensorRT、TFLite 等部署格式。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@ Ultralytics 的计算机视觉模型实现，支持目标检测、实例分割�
 
 ## 能力要点
 
-- 提供 n/s/m/l/x 及 6/1280-pixel 预训练权重，mAP 与速度指标公开可复现
-- v7.0 引入实例分割模型（segment/train.py、segment/val.py）
-- export.py 导出 ONNX FP32、TensorRT FP16 等部署格式
-- 集成 ClearML、Comet、W&B、Roboflow、Intel OpenVINO 等平台
+- 目标检测、实例分割、图像分类三任务，含训练/验证/推理脚本
+- 支持多 GPU 分布式训练与 AutoBatch
+- 导出为 ONNX、TensorRT、CoreML、TFLite 等部署格式
+- PyTorch Hub 加载，模型与数据集自动下载
 
 ## 适用场景
 
-- 在自己的数据集上训练目标检测模型
-- 用摄像头或视频流做实时检测推理
-- 将模型导出为 ONNX/TensorRT 部署到 Jetson 等设备
-- 训练实例分割模型并验证 mask mAP
+- 在自定义数据集上训练目标检测模型
+- 用 detect.py 对图片/摄像头/视频做推理检测
+- 将训练好的模型导出为 TensorRT 部署到 Jetson 设备
+- 对分割数据集训练实例分割模型
 
 ## 场景标签
 
@@ -45,21 +45,21 @@ Ultralytics 的计算机视觉模型实现，支持目标检测、实例分割�
 ## 证据(README 行号)
 
 > L14: Ultralytics YOLOv5 🚀 is a fast, accurate, and easy-to-use computer vision model developed by Ultralytics. Based on 
-> L74: The `detect.py` script runs inference on various sources. It automatically downloads models from the latest YOLOv5 
 > L85: The commands below demonstrate how to reproduce YOLOv5 COCO dataset results. Both models and datasets are downloade
+> L102: - **Model Export (TFLite, ONNX, CoreML, TensorRT)** 🚀: Convert your models to various deployment formats like ONNX
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ultralytics/yolov5 星数(近 23 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 58201 --> 58354
-    line [58243, 58247, 58213, 58254, 58260, 58262, 58265, 58267, 58272, 58280, 58285, 58289, 58288, 58290, 58299, 58305, 58311, 58317, 58319, 58320, 58328, 58338, 58342]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 58200 --> 58364
+    line [58247, 58213, 58254, 58260, 58262, 58265, 58267, 58272, 58280, 58285, 58289, 58288, 58290, 58299, 58305, 58311, 58317, 58319, 58320, 58328, 58338, 58342, 58351]
 ```
 
-2026-10-31 58,243 → 2026-12-03 58,342（+99）
+2026-11-01 58,247 → 2026-12-04 58,351（+104）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `8fb86fdacb8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `6f177b501486` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # spaceman2408/CharacterVault
 
-⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
+⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
 
 **浏览器内的 V2/V3 角色扮演角色卡与世界书编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spaceman2408/CharacterVault 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-26", "2026-12-04"]
     y-axis "stars" 21 --> 30
     line [24, 25, 22, 26, 27, 28, 29, 29]
 ```
 
-2026-10-31 24 → 2026-12-03 29（+5）
+2026-11-01 24 → 2026-12-04 29（+5）
 
 
 ---

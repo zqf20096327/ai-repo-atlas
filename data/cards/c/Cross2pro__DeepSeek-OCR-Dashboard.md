@@ -1,6 +1,6 @@
 # Cross2pro/DeepSeek-OCR-Dashboard
 
-⭐ 108 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Cross2pro/DeepSeek-OCR-Dashboard) · 个人维护 · 中文 README
+⭐ 107 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Cross2pro/DeepSeek-OCR-Dashboard) · 个人维护 · 中文 README
 
 **DeepSeek-OCR 模型的本地 Web UI：上传 PDF/图像并可视化识别结果**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cross2pro/DeepSeek-OCR-Dashboard 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 107 --> 121
-    line [120, 110, 109, 108, 108]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 106 --> 121
+    line [120, 110, 109, 108, 107]
 ```
 
-2026-10-31 120 → 2026-12-03 108（-12）
+2026-11-01 120 → 2026-12-04 107（-13）
 
 
 ---

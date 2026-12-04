@@ -1,6 +1,6 @@
 # cmpadden/pi-diff-review
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/cmpadden/pi-diff-review) · [官网](https://pi.dev/packages/pi-diff-review) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cmpadden/pi-diff-review) · [官网](https://pi.dev/packages/pi-diff-review) · 个人维护
 
 **pi 编码 agent 的 diff 审查扩展：内嵌查看与评注代码变更**
 
@@ -45,12 +45,12 @@ pi 的扩展，在 agent 会话内通过 /diff、/view 命令打开 diff 审查�
 ```mermaid
 xychart-beta
     title "cmpadden/pi-diff-review 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 16 --> 19
     line [18, 17, 18, 18]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 18（+0）
 
 
 ---

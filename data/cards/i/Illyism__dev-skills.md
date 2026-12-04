@@ -1,6 +1,6 @@
 # Illyism/dev-skills
 
-⭐ 27 · TypeScript · 推送 2026-11-12 · [GitHub](https://github.com/Illyism/dev-skills) · [官网](https://il.ly/skills) · 个人维护
+⭐ 27 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/Illyism/dev-skills) · [官网](https://il.ly/skills) · 个人维护
 
 **面向 AI agent 的开发者与产品技能合集（SKILL.md 格式）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Illyism/dev-skills 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-22", "2026-12-04"]
     y-axis "stars" 4 --> 29
     line [19, 6, 21, 24, 25, 26, 27, 27]
 ```
 
-2026-10-31 19 → 2026-12-03 27（+8）
+2026-11-01 19 → 2026-12-04 27（+8）
 
 
 ---

@@ -44,13 +44,13 @@ NeurIPS 2025 论文的官方实现：VideoLucy 采用渐进粒度的分层记忆
 
 ```mermaid
 xychart-beta
-    title "worldbench/VideoLucy 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "worldbench/VideoLucy 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 68 --> 71
-    line [69, 70]
+    line [69, 70, 70]
 ```
 
-2026-10-31 69 → 2026-12-03 70（+1）
+2026-11-01 69 → 2026-12-04 70（+1）
 
 
 ---

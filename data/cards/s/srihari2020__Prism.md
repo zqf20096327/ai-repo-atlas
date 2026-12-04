@@ -40,6 +40,18 @@
 > L19: **Prism Auto Studio** is a zero-config, self-contained local image generation studio built with **Diffusers** and *
 > L22: - **Automatic Dual-Engine Routing**: Detects whether your prompt calls for photorealism or 2D anime and loads the m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srihari2020/Prism 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a351618fe1fb` · [字段定义](../../DATASET.md)*

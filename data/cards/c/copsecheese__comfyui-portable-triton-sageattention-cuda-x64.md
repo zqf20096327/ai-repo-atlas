@@ -1,6 +1,6 @@
 # copsecheese/comfyui-portable-triton-sageattention-cuda-x64
 
-⭐ 164 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/copsecheese/comfyui-portable-triton-sageattention-cuda-x64) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/copsecheese/comfyui-portable-triton-sageattention-cuda-x64) · [官网](https://befreg.com.py/channel.php?rel=comfyui-portable-triton-sageattention-cuda-x64) · 个人维护
 
 **Windows x64 免安装版 ComfyUI 分发包：预配 CUDA/Triton 即解压运行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "copsecheese/comfyui-portable-triton-sageattention-cuda-x64 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 163 --> 172
-    line [171, 164]
+    title "copsecheese/comfyui-portable-triton-sageattention-cuda-x64 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 66 --> 180
+    line [171, 164, 75]
 ```
 
-2026-12-02 171 → 2026-12-03 164（-7）
+2026-12-02 171 → 2026-12-04 75（-96）
 
 
 ---

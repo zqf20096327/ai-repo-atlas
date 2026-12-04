@@ -1,6 +1,6 @@
 # shenald-dev/autoresearch-agent
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/shenald-dev/autoresearch-agent) · [官网](https://shenald-portfolio.vercel.app) · 个人维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/shenald-dev/autoresearch-agent) · [官网](https://shenald-portfolio.vercel.app) · 个人维护
 
 **面向研究者与工程师的自主深度研究 CLI：多向量检索生成报告**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 CLI 工具：将研究主题分解为多跳查询向量，�
 ```mermaid
 xychart-beta
     title "shenald-dev/autoresearch-agent 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-08 10 → 2026-12-03 10（+0）
+2026-11-08 10 → 2026-12-04 10（+0）
 
 
 ---

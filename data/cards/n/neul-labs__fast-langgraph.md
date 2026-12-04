@@ -1,6 +1,6 @@
 # neul-labs/fast-langgraph
 
-⭐ 29 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
 
 **LangGraph 的 Rust 加速组件：提速检查点与状态管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neul-labs/fast-langgraph 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29]
+    title "neul-labs/fast-langgraph 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 30]
 ```
 
-2026-10-31 27 → 2026-12-03 29（+2）
+2026-11-01 27 → 2026-12-04 30（+3）
 
 
 ---

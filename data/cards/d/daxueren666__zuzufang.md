@@ -1,6 +1,6 @@
 # daxueren666/zuzufang
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/daxueren666/zuzufang) · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/daxueren666/zuzufang) · 个人维护 · 中文 README
 
 **国内租房咨询的 Agent Skill：采集多平台口碑生成尽调报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daxueren666/zuzufang 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 9 --> 16
-    line [11, 10, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 9 --> 17
+    line [11, 10, 12, 13, 14, 15, 16]
 ```
 
-2026-10-31 11 → 2026-12-03 15（+4）
+2026-11-01 11 → 2026-12-04 16（+5）
 
 
 ---

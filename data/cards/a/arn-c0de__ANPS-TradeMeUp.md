@@ -1,6 +1,6 @@
 # arn-c0de/ANPS-TradeMeUp
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/arn-c0de/ANPS-TradeMeUp) · 个人维护
+⭐ 44 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/arn-c0de/ANPS-TradeMeUp) · 个人维护
 
 **LLM 驱动的新闻-市场预测系统，含 Dash 仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arn-c0de/ANPS-TradeMeUp 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 42 --> 46
-    line [45, 43, 45, 45]
+    line [45, 43, 45, 44]
 ```
 
-2026-10-31 45 → 2026-12-03 45（+0）
+2026-11-01 45 → 2026-12-04 44（-1）
 
 
 ---

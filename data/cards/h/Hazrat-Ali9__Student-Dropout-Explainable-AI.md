@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Student-Dropout-Explainable-AI
 
-⭐ 49 · 推送 2026-08-31 · [GitHub](https://github.com/Hazrat-Ali9/Student-Dropout-Explainable-AI) · [官网](https://github.com/Hazrat-Ali9/Student-Dropout-Explainable-AI) · 个人维护
+⭐ 51 · 推送 2026-08-31 · [GitHub](https://github.com/Hazrat-Ali9/Student-Dropout-Explainable-AI) · [官网](https://github.com/Hazrat-Ali9/Student-Dropout-Explainable-AI) · 个人维护
 
 **用机器学习与可解释 AI 预测并解释学生辍学风险的研究项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/Student-Dropout-Explainable-AI 星数(近 12 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 7 --> 52
-    line [10, 11, 15, 22, 25, 26, 30, 31, 32, 33, 34, 49]
+    title "Hazrat-Ali9/Student-Dropout-Explainable-AI 星数(近 13 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 55
+    line [10, 11, 15, 22, 25, 26, 30, 31, 32, 33, 34, 49, 51]
 ```
 
-2026-11-08 10 → 2026-12-03 49（+39）
+2026-11-08 10 → 2026-12-04 51（+41）
 
 
 ---

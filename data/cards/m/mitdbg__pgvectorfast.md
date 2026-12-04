@@ -1,6 +1,6 @@
 # mitdbg/pgvectorfast
 
-⭐ 28 · C · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/mitdbg/pgvectorfast) · 组织维护
+⭐ 30 · C · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/mitdbg/pgvectorfast) · 组织维护
 
 **加速 pgvector 向量检索的 PostgreSQL 扩展（Calico 缓冲池）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mitdbg/pgvectorfast 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 10 --> 29
-    line [11, 17, 21, 23, 24, 26, 28, 28]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 10 --> 31
+    line [11, 17, 21, 23, 24, 26, 28, 30]
 ```
 
-2026-11-16 11 → 2026-12-03 28（+17）
+2026-11-16 11 → 2026-12-04 30（+19）
 
 
 ---

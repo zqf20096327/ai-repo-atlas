@@ -1,6 +1,6 @@
 # open-spaced-repetition/fsrs-rs
 
-⭐ 471 · Rust · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/open-spaced-repetition/fsrs-rs) · [官网](https://crates.io/crates/fsrs) · 组织维护 · 中文 README
+⭐ 473 · Rust · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/open-spaced-repetition/fsrs-rs) · [官网](https://crates.io/crates/fsrs) · 组织维护 · 中文 README
 
 **间隔重复算法 FSRS 的 Rust 实现（优化器+调度器）**
 
@@ -45,13 +45,13 @@ FSRS（Free Spaced Repetition Scheduler）算法的 Rust 实现，源自 MaiMemo
 
 ```mermaid
 xychart-beta
-    title "open-spaced-repetition/fsrs-rs 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 451 --> 472
-    line [454, 455, 452, 459, 460, 461, 462, 463, 464, 466, 467, 468, 471, 471]
+    title "open-spaced-repetition/fsrs-rs 星数(近 13 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 450 --> 475
+    line [455, 452, 459, 460, 461, 462, 463, 464, 466, 467, 468, 471, 473]
 ```
 
-2026-10-31 454 → 2026-12-03 471（+17）
+2026-11-01 455 → 2026-12-04 473（+18）
 
 
 ---

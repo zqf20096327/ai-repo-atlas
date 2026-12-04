@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LinearBoost/linearboost-classifier 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    title "LinearBoost/linearboost-classifier 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-03", "2026-12-04"]
     y-axis "stars" 229 --> 232
-    line [231, 230, 231]
+    line [231, 230, 231, 231]
 ```
 
-2026-10-31 231 → 2026-12-03 231（+0）
+2026-11-01 231 → 2026-12-04 231（+0）
 
 
 ---

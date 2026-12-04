@@ -1,6 +1,6 @@
 # fnnx-ai/falcon
 
-⭐ 165 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/fnnx-ai/falcon) · [官网](https://fnnx.ai/) · 组织维护
+⭐ 164 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/fnnx-ai/falcon) · [官网](https://fnnx.ai/) · 组织维护
 
 **轻量级 Python AutoML 库：一行代码训练生产级模型**
 
@@ -45,12 +45,12 @@ Falcon 是 Python AutoML 库，面向需要快速构建机器学习管线的开�
 ```mermaid
 xychart-beta
     title "fnnx-ai/falcon 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 164 --> 166
-    line [165, 165]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 163 --> 166
+    line [165, 164]
 ```
 
-2026-10-31 165 → 2026-12-03 165（+0）
+2026-11-01 165 → 2026-12-04 164（-1）
 
 
 ---

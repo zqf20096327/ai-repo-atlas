@@ -1,6 +1,6 @@
 # SongyuQi-Francisco/Watch2Whoop
 
-⭐ 6 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/SongyuQi-Francisco/Watch2Whoop) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管的 Apple Watch 健康分析服务器，向任意 AI 开放 MCP 数据层**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Bin-hy/go-campus
 
-⭐ 17 · Go · 推送 2026-11-26 · [GitHub](https://github.com/Bin-hy/go-campus) · [官网](https://gocampus.gataccay.com) · 个人维护 · 中文 README
+⭐ 17 · Go · 推送 2026-12-03 · [GitHub](https://github.com/Bin-hy/go-campus) · [官网](https://gocampus.gataccay.com) · 个人维护 · 中文 README
 
 **面向 Go 后端/AI Agent 求职者的结构化学习仓库与文档站**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bin-hy/go-campus 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
+    title "Bin-hy/go-campus 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-27 16 → 2026-12-03 17（+1）
+2026-11-27 16 → 2026-12-04 17（+1）
 
 
 ---

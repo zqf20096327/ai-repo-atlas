@@ -1,10 +1,10 @@
 # supabase/supabase
 
-⭐ 115,754 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/supabase/supabase) · [官网](https://supabase.com) · 组织维护 · 中文 README
+⭐ 115,819 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/supabase/supabase) · [官网](https://supabase.com) · 组织维护 · 中文 README
 
-**给开发者提供托管/自托管 Postgres 的开发平台**
+**开源 Postgres 开发平台：为 Web/移动/AI 应用提供数据库**
 
-以 Postgres 为核心的开发平台，整合 Realtime（websocket 订阅数据库变更）、PostgREST（自动生成 REST API）、pg_graphql（GraphQL API）、GoTrue（JWT 认证）、Storage（文件存储）、Edge Functions 等开源组件，并提供仪表盘。平台以托管方式使用无需安装，也可自托管和本地开发。提供多语言客户端库（JS/TS、Flutter、Swift、Python、C#、Go、Java、Kotlin、Ruby、Rust、GDScript），含 AI 向量/嵌入工具包（pgvector）。
+Supabase 是基于 Postgres 的开发平台，整合多项开源工具：Postgres 数据库、认证授权（GoTrue）、自动生成 REST/GraphQL API（PostgREST/pg_graphql）、实时订阅（Realtime）、文件存储、Edge Functions、管理面板，以及 AI + 向量/嵌入工具包。可用托管服务无需安装即开始使用，也支持自托管与本地开发。提供 JavaScript/Flutter/Swift/Python/C#/Kotlin 等官方客户端库及多个社区语言库。README 未给出具体安装命令，安装细节需参考其文档站。
 
 ## 筛选速览
 
@@ -25,38 +25,39 @@
 
 ## 能力要点
 
-- 托管或自托管的 Postgres 数据库与自动生成 REST/GraphQL API
-- Realtime 组件通过 websocket 广播数据库插入/更新/删除
-- 基于 JWT 的 GoTrue 认证与会话管理
-- AI + 向量/嵌入工具包（pgvector）与文件存储
+- 托管 Postgres 数据库，支持自托管与本地开发
+- 自动生成 REST 与 GraphQL API，支持实时订阅
+- 认证授权（GoTrue）与 S3 文件存储 API
+- AI + 向量/嵌入工具包（含 pgvector 主题）
 
 ## 适用场景
 
-- 为 Web 和移动应用提供数据库、认证与 API 后端
-- 自托管一套 Firebase 式后端开发环境
-- 在 Postgres 中结合 pgvector 构建向量/嵌入应用
+- 为 Web 和移动应用搭建带认证与实时功能的数据库后端
+- 构建需要向量嵌入检索的 AI 应用
+- 不想自建 API 层，希望由数据库自动生成 REST/GraphQL 接口
 
 ## 场景标签
 
- · 领域:后端开发平台/数据库
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Supabase is the Postgres development platform. We're building the features of Firebase using enterprise-grade open s
 > L15: - [x] AI + Vector/Embeddings Toolkit. Docs
+> L39: Supabase is a combination of open source tools. We’re building the features of Firebase using enterprise-grade, ope
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "supabase/supabase 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 113689 --> 115941
-    line [114342, 114378, 114403, 113876, 114668, 114754, 114873, 114927, 114984, 115015, 115049, 115070, 115267, 115134, 115171, 115201, 115231, 115339, 115311, 115490, 115553, 115585, 115506, 115621, 115684, 115754]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 113682 --> 116013
+    line [114378, 114403, 113876, 114668, 114754, 114873, 114927, 114984, 115015, 115049, 115070, 115267, 115134, 115171, 115201, 115231, 115339, 115311, 115490, 115553, 115585, 115506, 115621, 115684, 115754, 115819]
 ```
 
-2026-10-31 114,342 → 2026-12-03 115,754（+1,412）
+2026-11-01 114,378 → 2026-12-04 115,819（+1,441）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `d22825d94dec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `35673f2b9aaf` · [字段定义](../../DATASET.md)*

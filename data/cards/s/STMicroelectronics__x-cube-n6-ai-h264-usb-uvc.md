@@ -1,6 +1,6 @@
 # STMicroelectronics/x-cube-n6-ai-h264-usb-uvc
 
-⭐ 15 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/x-cube-n6-ai-h264-usb-uvc) · 组织维护
+⭐ 14 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/x-cube-n6-ai-h264-usb-uvc) · 组织维护
 
 **STM32N6 上的人体检测演示固件：NPU 推理 + H264 UVC 推流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "STMicroelectronics/x-cube-n6-ai-h264-usb-uvc 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 14（-1）
 
 
 ---

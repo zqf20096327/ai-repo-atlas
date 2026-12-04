@@ -1,6 +1,6 @@
 # globa-me/gz-bonsai-27b
 
-⭐ 20 · TypeScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/globa-me/gz-bonsai-27b) · [官网](https://zakharov.asia/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/globa-me/gz-bonsai-27b) · [官网](https://zakharov.asia/) · 个人维护
 
 **macOS 本地聊天应用：一键下载运行 PrismML Bonsai 系列模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "globa-me/gz-bonsai-27b 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 16 --> 21
-    line [19, 17, 20, 20]
+    line [19, 17, 20, 19]
 ```
 
-2026-10-31 19 → 2026-12-03 20（+1）
+2026-11-01 19 → 2026-12-04 19（+0）
 
 
 ---

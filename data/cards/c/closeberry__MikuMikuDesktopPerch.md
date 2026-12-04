@@ -1,6 +1,6 @@
 # closeberry/MikuMikuDesktopPerch
 
-⭐ 24 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/closeberry/MikuMikuDesktopPerch) · 个人维护
+⭐ 24 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/closeberry/MikuMikuDesktopPerch) · 个人维护
 
 **在桌面常驻显示 MMD 模型的吉祥物，支持本地 LLM 对话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "closeberry/MikuMikuDesktopPerch 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-03", "2026-12-04"]
     y-axis "stars" 6 --> 25
-    line [20, 21, 7, 21, 22, 23, 24]
+    line [21, 7, 21, 22, 23, 24, 24]
 ```
 
-2026-10-31 20 → 2026-12-03 24（+4）
+2026-11-01 21 → 2026-12-04 24（+3）
 
 
 ---

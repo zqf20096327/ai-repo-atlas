@@ -1,6 +1,6 @@
 # tamim2vv-creator/claude-3-7-extended-thinking-billing
 
-⭐ 117 · 推送 2026-11-06 · [GitHub](https://github.com/tamim2vv-creator/claude-3-7-extended-thinking-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 118 · 推送 2026-11-06 · [GitHub](https://github.com/tamim2vv-creator/claude-3-7-extended-thinking-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向国内用户的 Claude 订阅绑卡付费教程，推广 CoreGold 虚拟卡**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "tamim2vv-creator/claude-3-7-extended-thinking-billing 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 127
-    line [10, 32, 46, 51, 57, 56, 53, 56, 70, 92, 113, 114, 117]
+    title "tamim2vv-creator/claude-3-7-extended-thinking-billing 星数(近 14 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 128
+    line [10, 32, 46, 51, 57, 56, 53, 56, 70, 92, 113, 114, 117, 118]
 ```
 
-2026-11-08 10 → 2026-12-03 117（+107）
+2026-11-08 10 → 2026-12-04 118（+108）
 
 
 ---

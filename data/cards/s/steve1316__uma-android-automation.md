@@ -46,12 +46,12 @@ Kotlin 编写、React Native (Expo) 作前端的 Android 应用，通过 MediaPr
 ```mermaid
 xychart-beta
     title "steve1316/uma-android-automation 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-14", "2026-12-02", "2026-12-04"]
     y-axis "stars" 141 --> 144
     line [142, 143, 143]
 ```
 
-2026-11-14 142 → 2026-12-03 143（+1）
+2026-11-14 142 → 2026-12-04 143（+1）
 
 
 ---

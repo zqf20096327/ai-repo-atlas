@@ -1,6 +1,6 @@
 # FareedKhan-dev/rag-zero-hallucinations
 
-⭐ 180 · Jupyter Notebook · MIT · 推送 2026-06-08 · [GitHub](https://github.com/FareedKhan-dev/rag-zero-hallucinations) · 个人维护
+⭐ 181 · Jupyter Notebook · MIT · 推送 2026-06-08 · [GitHub](https://github.com/FareedKhan-dev/rag-zero-hallucinations) · 个人维护
 
 **教程：构建千万级文档、低幻觉并带引用的 RAG 管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/rag-zero-hallucinations 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 170 --> 181
-    line [174, 171, 176, 177, 179, 180, 180]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 170 --> 182
+    line [174, 171, 176, 177, 179, 180, 181]
 ```
 
-2026-10-31 174 → 2026-12-03 180（+6）
+2026-11-01 174 → 2026-12-04 181（+7）
 
 
 ---

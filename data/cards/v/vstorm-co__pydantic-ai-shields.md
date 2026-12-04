@@ -1,6 +1,6 @@
 # vstorm-co/pydantic-ai-shields
 
-⭐ 94 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vstorm-co/pydantic-ai-shields) · [官网](https://vstorm-co.github.io/pydantic-ai-shields/) · 组织维护
+⭐ 94 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/vstorm-co/pydantic-ai-shields) · [官网](https://vstorm-co.github.io/pydantic-ai-shields/) · 组织维护
 
 **为 Pydantic AI agent 提供即插式安全护栏库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vstorm-co/pydantic-ai-shields 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-14", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-14", "2026-12-04"]
     y-axis "stars" 93 --> 96
     line [94, 95, 94, 94]
 ```
 
-2026-10-31 94 → 2026-12-03 94（+0）
+2026-11-01 94 → 2026-12-04 94（+0）
 
 
 ---

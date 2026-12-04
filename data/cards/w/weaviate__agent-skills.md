@@ -1,6 +1,6 @@
 # weaviate/agent-skills
 
-⭐ 105 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/weaviate/agent-skills) · 组织维护
+⭐ 105 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/weaviate/agent-skills) · 组织维护
 
 **给用 Weaviate 构建 AI 应用的开发者提供 agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/agent-skills 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
     y-axis "stars" 103 --> 106
     line [104, 105, 105]
 ```
 
-2026-10-31 104 → 2026-12-03 105（+1）
+2026-11-01 104 → 2026-12-04 105（+1）
 
 
 ---

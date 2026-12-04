@@ -1,6 +1,6 @@
 # jundsp/VAE-BSS
 
-⭐ 48 · Python · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/jundsp/VAE-BSS) · 个人维护
+⭐ 47 · Python · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/jundsp/VAE-BSS) · 个人维护
 
 **面向图像与音频混合信号的无监督 VAE 盲源分离库**
 
@@ -46,12 +46,12 @@ PyTorch 实现的变分自编码器盲源分离模型，配套训练与评估程
 ```mermaid
 xychart-beta
     title "jundsp/VAE-BSS 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-03"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-10-30", "2026-12-04"]
+    y-axis "stars" 46 --> 49
+    line [48, 47]
 ```
 
-2026-10-29 48 → 2026-12-03 48（+0）
+2026-10-30 48 → 2026-12-04 47（-1）
 
 
 ---

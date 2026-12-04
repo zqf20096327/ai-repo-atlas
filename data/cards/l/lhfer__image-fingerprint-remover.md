@@ -1,6 +1,6 @@
 # lhfer/image-fingerprint-remover
 
-⭐ 35 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/lhfer/image-fingerprint-remover) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/lhfer/image-fingerprint-remover) · 个人维护 · 中文 README
 
 **离线清除图像元数据与 AI 指纹的 CLI + 桌面工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lhfer/image-fingerprint-remover 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 30 --> 36
-    line [32, 31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 30 --> 37
+    line [32, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-10-31 32 → 2026-12-03 35（+3）
+2026-11-01 32 → 2026-12-04 36（+4）
 
 
 ---

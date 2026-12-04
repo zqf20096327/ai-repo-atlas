@@ -1,6 +1,6 @@
 # unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada
 
-⭐ 1,388 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada) · [官网](https://unipds.com.br/org-erick-wendel/?utm_source=github&utm_medium=bio&utm_campaign=bolsa_47&utm_term=&utm_content=perfil_erick) · 组织维护
+⭐ 1,396 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada) · [官网](https://unipds.com.br/org-erick-wendel/?utm_source=github&utm_medium=bio&utm_campaign=bolsa_47&utm_term=&utm_content=perfil_erick) · 组织维护
 
 **面向学员的 AI 应用软件工程课程参考链接合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada 星数(近 22 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 1272 --> 1398
-    line [1313, 1318, 1282, 1337, 1347, 1348, 1350, 1351, 1353, 1357, 1362, 1364, 1367, 1370, 1371, 1373, 1378, 1382, 1383, 1384, 1385, 1388]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 1271 --> 1407
+    line [1318, 1282, 1337, 1347, 1348, 1350, 1351, 1353, 1357, 1362, 1364, 1367, 1370, 1371, 1373, 1378, 1382, 1383, 1384, 1385, 1388, 1396]
 ```
 
-2026-10-31 1,313 → 2026-12-03 1,388（+75）
+2026-11-01 1,318 → 2026-12-04 1,396（+78）
 
 
 ---

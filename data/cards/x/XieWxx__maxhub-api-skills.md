@@ -1,6 +1,6 @@
 # XieWxx/maxhub-api-skills
 
-⭐ 70 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 个人维护 · 中文 README
+⭐ 71 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 个人维护 · 中文 README
 
 **给 AI Agent 接入 21 个平台数据的技能包（20 个 Skill/984 端点）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XieWxx/maxhub-api-skills 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 59 --> 71
-    line [61, 60, 61, 62, 65, 66, 67, 68, 69, 70, 70]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 59 --> 72
+    line [61, 60, 61, 62, 65, 66, 67, 68, 69, 70, 71]
 ```
 
-2026-10-31 61 → 2026-12-03 70（+9）
+2026-11-01 61 → 2026-12-04 71（+10）
 
 
 ---

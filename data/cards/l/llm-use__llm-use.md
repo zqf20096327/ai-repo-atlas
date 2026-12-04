@@ -1,6 +1,6 @@
 # llm-use/llm-use
 
-⭐ 61 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/llm-use/llm-use) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/llm-use/llm-use) · 组织维护
 
 **面向 agent 工作流的多供应商 LLM 编排工具包：planner+workers+synthesis**
 
@@ -45,12 +45,12 @@ Python 编排工具包，运行“规划器+工作者+综合”流程：编排�
 ```mermaid
 xychart-beta
     title "llm-use/llm-use 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-13", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 57 --> 62
-    line [58, 59, 60, 61, 61]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-13", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 57 --> 63
+    line [58, 59, 60, 61, 62]
 ```
 
-2026-10-31 58 → 2026-12-03 61（+3）
+2026-11-01 58 → 2026-12-04 62（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # dssg/mlforpublicpolicylab
 
-⭐ 125 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dssg/mlforpublicpolicylab) · [官网](https://dssg.github.io/mlforpublicpolicylab/) · 组织维护
+⭐ 125 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dssg/mlforpublicpolicylab) · [官网](https://dssg.github.io/mlforpublicpolicylab/) · 组织维护
 
 **CMU 公共政策机器学习实践课程的材料仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dssg/mlforpublicpolicylab 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-10-31 125 → 2026-12-03 125（+0）
+2026-11-01 125 → 2026-12-04 125（+0）
 
 
 ---

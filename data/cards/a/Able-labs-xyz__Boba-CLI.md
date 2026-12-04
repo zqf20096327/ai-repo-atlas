@@ -1,6 +1,6 @@
 # Able-labs-xyz/Boba-CLI
 
-⭐ 58 · Go · MIT · 推送 2026-02-10 · [GitHub](https://github.com/Able-labs-xyz/Boba-CLI) · [官网](https://agents.boba.xyz/) · 组织维护
+⭐ 57 · Go · MIT · 推送 2026-02-10 · [GitHub](https://github.com/Able-labs-xyz/Boba-CLI) · [官网](https://agents.boba.xyz/) · 组织维护
 
 **连接 Claude 与 Boba 去中心化交易的 CLI 代理工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Able-labs-xyz/Boba-CLI 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 56 --> 59
+    line [58, 57]
 ```
 
-2026-10-31 58 → 2026-12-03 58（+0）
+2026-11-01 58 → 2026-12-04 57（-1）
 
 
 ---

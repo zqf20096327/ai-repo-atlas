@@ -1,6 +1,6 @@
 # jamcourtyard386/browser-use-ai-portable
 
-⭐ 177 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jamcourtyard386/browser-use-ai-portable) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jamcourtyard386/browser-use-ai-portable) · [官网](https://thebetterpack.com/win64.php?suite=browser-use-ai-portable) · 个人维护 · 中文 README
 
 **Windows 免安装整合包：打包浏览器 AI 工具及 CUDA/GGUF 运行时**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jamcourtyard386/browser-use-ai-portable 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 176 --> 183
-    line [182, 177]
+    title "jamcourtyard386/browser-use-ai-portable 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 53 --> 193
+    line [182, 177, 64]
 ```
 
-2026-12-02 182 → 2026-12-03 177（-5）
+2026-12-02 182 → 2026-12-04 64（-118）
 
 
 ---

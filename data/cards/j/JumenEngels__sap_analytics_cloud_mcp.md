@@ -1,6 +1,6 @@
 # JumenEngels/sap_analytics_cloud_mcp
 
-⭐ 22 · TypeScript · MIT · 推送 2026-03-02 · [GitHub](https://github.com/JumenEngels/sap_analytics_cloud_mcp) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-03-02 · [GitHub](https://github.com/JumenEngels/sap_analytics_cloud_mcp) · 个人维护
 
 **将 SAP Analytics Cloud REST API 封装为 MCP 工具的接入服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JumenEngels/sap_analytics_cloud_mcp 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 15 --> 23
-    line [17, 16, 19, 20, 22, 22]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 15 --> 24
+    line [17, 16, 19, 20, 22, 23]
 ```
 
-2026-10-31 17 → 2026-12-03 22（+5）
+2026-11-01 17 → 2026-12-04 23（+6）
 
 
 ---

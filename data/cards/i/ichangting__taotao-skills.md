@@ -1,6 +1,6 @@
 # ichangting/taotao-skills
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/ichangting/taotao-skills) · 个人维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/ichangting/taotao-skills) · 个人维护 · 中文 README
 
 **初中语文教师的 WorkBuddy AI 教学技能合集（21 个技能）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ichangting/taotao-skills 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-15", "2026-11-23", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 19 --> 25
-    line [21, 20, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-11-15", "2026-11-23", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 19 --> 26
+    line [21, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-10-31 21 → 2026-12-03 24（+3）
+2026-11-01 21 → 2026-12-04 25（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Stability-AI/Awesome-Stable-Audio
 
-⭐ 41 · 推送 2026-11-17 · [GitHub](https://github.com/Stability-AI/Awesome-Stable-Audio) · 组织维护
+⭐ 42 · 推送 2026-11-17 · [GitHub](https://github.com/Stability-AI/Awesome-Stable-Audio) · 组织维护
 
 **Stable Audio 生态项目与资源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Stability-AI/Awesome-Stable-Audio 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
-    y-axis "stars" 38 --> 42
-    line [39, 41, 41]
+    x-axis ["2026-11-01", "2026-11-12", "2026-12-04"]
+    y-axis "stars" 38 --> 43
+    line [39, 41, 42]
 ```
 
-2026-10-31 39 → 2026-12-03 41（+2）
+2026-11-01 39 → 2026-12-04 42（+3）
 
 
 ---

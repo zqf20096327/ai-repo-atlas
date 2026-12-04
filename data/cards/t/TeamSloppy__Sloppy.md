@@ -1,6 +1,6 @@
 # TeamSloppy/Sloppy
 
-⭐ 31 · Swift · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/TeamSloppy/Sloppy) · [官网](https://sloppy.team) · 组织维护
+⭐ 31 · Swift · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/TeamSloppy/Sloppy) · [官网](https://sloppy.team) · 组织维护
 
 **Swift 编写的多 agent 运行时与可视化控制平面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TeamSloppy/Sloppy 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-23", "2026-12-03"]
+    title "TeamSloppy/Sloppy 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-23", "2026-12-03", "2026-12-04"]
     y-axis "stars" 26 --> 32
-    line [27, 28, 29, 31]
+    line [27, 28, 29, 31, 31]
 ```
 
-2026-10-31 27 → 2026-12-03 31（+4）
+2026-11-01 27 → 2026-12-04 31（+4）
 
 
 ---

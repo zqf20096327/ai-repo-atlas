@@ -1,6 +1,6 @@
 # ameyalambat/swiftui-skills
 
-⭐ 126 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ameyalambat/swiftui-skills) · [官网](https://swiftui-skills.ameyalambat.com) · 个人维护
+⭐ 127 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ameyalambat/swiftui-skills) · [官网](https://swiftui-skills.ameyalambat.com) · 个人维护
 
 **给 AI 编码代理提供 SwiftUI 规范知识的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ameyalambat/swiftui-skills 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-04"]
     y-axis "stars" 125 --> 128
-    line [127, 126, 126]
+    line [127, 126, 127]
 ```
 
-2026-11-25 127 → 2026-12-03 126（-1）
+2026-11-25 127 → 2026-12-04 127（+0）
 
 
 ---

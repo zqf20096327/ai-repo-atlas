@@ -1,6 +1,6 @@
 # arthurspk/guiadeinteligencia
 
-⭐ 29 · MIT · 推送 2026-09-02 · [GitHub](https://github.com/arthurspk/guiadeinteligencia) · [官网](https://github.com/arthurspk/guiadevbrasil) · 个人维护
+⭐ 30 · MIT · 推送 2026-09-02 · [GitHub](https://github.com/arthurspk/guiadeinteligencia) · [官网](https://github.com/arthurspk/guiadevbrasil) · 个人维护
 
 **葡萄牙语 AI 入门学习指南：课程、书籍、路线图与社区资源合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "arthurspk/guiadeinteligencia 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-10-31 29 → 2026-12-03 29（+0）
+2026-11-01 29 → 2026-12-04 30（+1）
 
 
 ---

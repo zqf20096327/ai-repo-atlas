@@ -1,6 +1,6 @@
 # drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide
 
-⭐ 15 · 推送 2026-12-02 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 29 · 推送 2026-12-02 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向自动化开发者的 USDT 虚拟卡开卡与预算管理操作指南**
 
@@ -40,6 +40,18 @@
 > L2: 12 月 2 日 NEC 推出可自主搜集与追踪动态信息的全新 AI 技术，自动化智能体加速落地——聊聊跑自动化采集与智能体工作流时，怎么用 CoreGold 虚拟卡 简单锁死单卡预算上限。
 > L7: 无论是自己搭自动化监控脚本，还是订阅海外信息整合与 SaaS 工具，跑自动化最怕一件事：**后台循环调用导致费用超出预期**。用 **CoreGold** 虚拟卡按预算充值，就能轻松管住花销。
 > L12:  在 **CoreGold「卡片管理」** 中按月度或项目预算给卡片充值，余额用完自动停止扣款，彻底告别超支焦虑。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 14 --> 30
+    line [15, 29]
+```
+
+2026-12-03 15 → 2026-12-04 29（+14）
 
 
 ---

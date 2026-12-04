@@ -1,6 +1,6 @@
 # ThalesGroup/secure-ml
 
-⭐ 27 · NOASSERTION · 推送 2026-08-26 · [GitHub](https://github.com/ThalesGroup/secure-ml) · [官网](https://www.thalesgroup.com/) · 组织维护
+⭐ 28 · NOASSERTION · 推送 2026-08-26 · [GitHub](https://github.com/ThalesGroup/secure-ml) · [官网](https://www.thalesgroup.com/) · 组织维护
 
 **机器学习安全知识库：安全政策、威胁、隐私技术与40+工具清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThalesGroup/secure-ml 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-10-31 26 → 2026-12-03 27（+1）
+2026-11-01 26 → 2026-12-04 28（+2）
 
 
 ---

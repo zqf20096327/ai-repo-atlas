@@ -47,12 +47,12 @@ Magento 2 / Adobe Commerce 扩展，为店铺目录生成符合 llmstxt.org v2 �
 ```mermaid
 xychart-beta
     title "angeo-dev/module-llms-txt 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-12", "2026-12-04"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

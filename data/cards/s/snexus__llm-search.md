@@ -1,6 +1,6 @@
 # snexus/llm-search
 
-⭐ 662 · Jupyter Notebook · MIT · 推送 2026-01-17 · [GitHub](https://github.com/snexus/llm-search) · 个人维护
+⭐ 661 · Jupyter Notebook · MIT · 推送 2026-01-17 · [GitHub](https://github.com/snexus/llm-search) · 个人维护
 
 **面向本地文档问答的进阶 RAG 系统（YAML 配置）**
 
@@ -44,13 +44,13 @@ pyLLMSearch 提供基于 YAML 配置的本地文档问答（RAG）系统：解�
 
 ```mermaid
 xychart-beta
-    title "snexus/llm-search 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-12-03"]
+    title "snexus/llm-search 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 660 --> 664
-    line [663, 662, 663, 662, 661, 662]
+    line [663, 662, 663, 662, 661, 662, 661]
 ```
 
-2026-10-31 663 → 2026-12-03 662（-1）
+2026-11-01 663 → 2026-12-04 661（-2）
 
 
 ---

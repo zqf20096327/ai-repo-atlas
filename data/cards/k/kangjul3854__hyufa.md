@@ -1,6 +1,6 @@
 # kangjul3854/hyufa
 
-⭐ 245 · HTML · 推送 2025-12-07 · [GitHub](https://github.com/kangjul3854/hyufa) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向大学生与职场新人的韩语 AI 金融咨询聊天网页应用**
 

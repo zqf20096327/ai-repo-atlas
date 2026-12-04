@@ -1,6 +1,6 @@
 # qore-games/foreman
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-01 · [GitHub](https://github.com/qore-games/foreman) · [官网](https://qore-games.github.io/foreman/) · 组织维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-03 · [GitHub](https://github.com/qore-games/foreman) · [官网](https://qore-games.github.io/foreman/) · 组织维护
 
 **Minecraft 服务器管理者的多合一调试工具，带游戏内 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qore-games/foreman 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-03 3（+0）
+2026-11-28 3 → 2026-12-04 3（+0）
 
 
 ---

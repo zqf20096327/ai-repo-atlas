@@ -1,6 +1,6 @@
 # S1LV3RJ1NX/mal-code
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/S1LV3RJ1NX/mal-code) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/S1LV3RJ1NX/mal-code) · 个人维护
 
 **书籍配套代码：用 PyTorch 从零实现五种 LLM 架构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "S1LV3RJ1NX/mal-code 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 28（+1）
 
 
 ---

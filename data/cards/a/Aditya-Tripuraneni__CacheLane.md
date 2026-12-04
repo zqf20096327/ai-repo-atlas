@@ -1,6 +1,6 @@
 # Aditya-Tripuraneni/CacheLane
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Aditya-Tripuraneni/CacheLane) · [官网](https://cache-lane.vercel.app/) · 个人维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Aditya-Tripuraneni/CacheLane) · [官网](https://cache-lane.vercel.app/) · 个人维护
 
 **Claude Code 的本地缓存代理层：重组提示词以降低 token 成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aditya-Tripuraneni/CacheLane 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 23（+1）
 
 
 ---

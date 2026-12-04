@@ -1,6 +1,6 @@
 # ZhiningLiu1998/awesome-imbalanced-learning
 
-⭐ 1,532 · CC0-1.0 · 推送 2026-06-09 · [GitHub](https://github.com/ZhiningLiu1998/awesome-imbalanced-learning) · 个人维护 · 中文 README
+⭐ 1,533 · CC0-1.0 · 推送 2026-06-09 · [GitHub](https://github.com/ZhiningLiu1998/awesome-imbalanced-learning) · 个人维护 · 中文 README
 
 **类别不平衡/长尾学习领域的论文、代码与库的策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZhiningLiu1998/awesome-imbalanced-learning 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 1528 --> 1533
-    line [1530, 1529, 1531, 1532, 1531, 1532]
+    title "ZhiningLiu1998/awesome-imbalanced-learning 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 1528 --> 1534
+    line [1530, 1529, 1531, 1532, 1531, 1532, 1533]
 ```
 
-2026-10-31 1,530 → 2026-12-03 1,532（+2）
+2026-11-01 1,530 → 2026-12-04 1,533（+3）
 
 
 ---

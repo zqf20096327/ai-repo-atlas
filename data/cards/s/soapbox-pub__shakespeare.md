@@ -1,6 +1,6 @@
 # soapbox-pub/shakespeare
 
-⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/soapbox-pub/shakespeare) · [官网](https://shakespeare.diy) · 组织维护
+⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/soapbox-pub/shakespeare) · [官网](https://shakespeare.diy) · 组织维护
 
 **在浏览器中构建和部署 AI 应用的开源构建器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "soapbox-pub/shakespeare 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-04"]
     y-axis "stars" 23 --> 29
     line [25, 24, 27, 28, 28]
 ```
 
-2026-10-31 25 → 2026-12-03 28（+3）
+2026-11-01 25 → 2026-12-04 28（+3）
 
 
 ---

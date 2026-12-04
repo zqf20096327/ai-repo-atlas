@@ -1,6 +1,6 @@
 # clearml/clearml-agent
 
-⭐ 317 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/clearml/clearml-agent) · [官网](https://clear.ml/docs/) · 组织维护
+⭐ 317 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/clearml/clearml-agent) · [官网](https://clear.ml/docs/) · 组织维护
 
 **面向 ML/DL 研发与运维的实验调度与集群执行 Agent**
 
@@ -46,12 +46,12 @@ ClearML Agent 是监听 ClearML 任务队列、拉取实验、构建执行环境
 ```mermaid
 xychart-beta
     title "clearml/clearml-agent 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04"]
     y-axis "stars" 313 --> 318
     line [315, 314, 316, 317, 317]
 ```
 
-2026-10-31 315 → 2026-12-03 317（+2）
+2026-11-01 315 → 2026-12-04 317（+2）
 
 
 ---

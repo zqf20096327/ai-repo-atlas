@@ -1,6 +1,6 @@
 # kaso-shit/claude-purge
 
-⭐ 15 · JavaScript · 推送 2026-11-18 · [GitHub](https://github.com/kaso-shit/claude-purge) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · 推送 2026-11-18 · [GitHub](https://github.com/kaso-shit/claude-purge) · 个人维护 · 中文 README
 
 **给个人学习者的 Claude Desktop 本地 harness 层补丁工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kaso-shit/claude-purge 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 4 --> 16
-    line [5, 6, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 4 --> 17
+    line [5, 6, 12, 13, 14, 15, 16]
 ```
 
-2026-11-20 5 → 2026-12-03 15（+10）
+2026-11-20 5 → 2026-12-04 16（+11）
 
 
 ---

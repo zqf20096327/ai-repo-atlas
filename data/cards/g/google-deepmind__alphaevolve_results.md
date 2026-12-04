@@ -1,6 +1,6 @@
 # google-deepmind/alphaevolve_results
 
-⭐ 308 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-05 · [GitHub](https://github.com/google-deepmind/alphaevolve_results) · 组织维护
+⭐ 310 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-05 · [GitHub](https://github.com/google-deepmind/alphaevolve_results) · 组织维护
 
 **AlphaEvolve 数学发现结果与验证代码的配套仓库**
 
@@ -43,12 +43,12 @@ DeepMind 技术报告的配套仓库：包含一个 Google Colab 笔记本，呈
 ```mermaid
 xychart-beta
     title "google-deepmind/alphaevolve_results 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 301 --> 309
-    line [304, 305, 302, 305, 306, 307, 308, 308]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 301 --> 311
+    line [304, 305, 302, 305, 306, 307, 308, 310]
 ```
 
-2026-10-31 304 → 2026-12-03 308（+4）
+2026-11-01 304 → 2026-12-04 310（+6）
 
 
 ---

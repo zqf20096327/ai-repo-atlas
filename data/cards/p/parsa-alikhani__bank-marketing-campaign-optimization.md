@@ -1,6 +1,6 @@
 # parsa-alikhani/bank-marketing-campaign-optimization
 
-⭐ 5 · Jupyter Notebook · 推送 2026-11-09 · [GitHub](https://github.com/parsa-alikhani/bank-marketing-campaign-optimization) · 个人维护
+⭐ 7 · Jupyter Notebook · 推送 2026-11-09 · [GitHub](https://github.com/parsa-alikhani/bank-marketing-campaign-optimization) · 个人维护
 
 **银行定期存款营销的成本敏感建模与阈值调优分析笔记本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parsa-alikhani/bank-marketing-campaign-optimization 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-11-12 3 → 2026-12-03 5（+2）
+2026-11-12 3 → 2026-12-04 7（+4）
 
 
 ---

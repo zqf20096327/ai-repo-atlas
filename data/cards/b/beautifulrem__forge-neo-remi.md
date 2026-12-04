@@ -1,6 +1,6 @@
 # beautifulrem/forge-neo-remi
 
-⭐ 1,876 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
+⭐ 2,064 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
 
 **基于 Forge Neo 的 React 界面 AI 图像生成工作台**
 
@@ -45,13 +45,13 @@ Forge Neo 的下游分支，保留其生成引擎、模型目录与 /sdapi/v1 AP
 
 ```mermaid
 xychart-beta
-    title "beautifulrem/forge-neo-remi 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 597 --> 1992
-    line [713, 1050, 1242, 1538, 1876]
+    title "beautifulrem/forge-neo-remi 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 578 --> 2199
+    line [713, 1050, 1242, 1538, 1876, 2064]
 ```
 
-2026-11-28 713 → 2026-12-03 1,876（+1,163）
+2026-11-28 713 → 2026-12-04 2,064（+1,351）
 
 
 ---

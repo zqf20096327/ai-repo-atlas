@@ -1,6 +1,6 @@
 # nika-open/nika
 
-⭐ 101 · Rust · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
+⭐ 101 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
 
 **开发者工具：把重复 AI 任务固化成可检查可验证的工作流文件**
 
@@ -47,12 +47,12 @@ Nika 把可重复的 AI 工作写进可读的 .nika 工作流文件：自然语�
 ```mermaid
 xychart-beta
     title "nika-open/nika 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-04"]
     y-axis "stars" 99 --> 102
     line [100, 101, 101]
 ```
 
-2026-11-21 100 → 2026-12-03 101（+1）
+2026-11-21 100 → 2026-12-04 101（+1）
 
 
 ---

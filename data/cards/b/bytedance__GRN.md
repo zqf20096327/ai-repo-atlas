@@ -1,6 +1,6 @@
 # bytedance/GRN
 
-⭐ 171 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/bytedance/GRN) · [官网](https://bytedance.github.io/GRN/) · 组织维护 · 中文 README
+⭐ 172 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/bytedance/GRN) · [官网](https://bytedance.github.io/GRN/) · 组织维护 · 中文 README
 
 **视觉生成新范式 GRN 官方实现：文生图/类生图/文生视频/图生视频**
 
@@ -45,13 +45,13 @@ ECCV 2026 论文 Generative Refinement Networks 的官方 PyTorch 实现。GRN �
 
 ```mermaid
 xychart-beta
-    title "bytedance/GRN 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-11", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 167 --> 172
-    line [168, 169, 168, 169, 170, 171]
+    title "bytedance/GRN 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-11", "2026-11-19", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 167 --> 173
+    line [168, 169, 168, 169, 170, 171, 172]
 ```
 
-2026-10-30 168 → 2026-12-03 171（+3）
+2026-10-31 168 → 2026-12-04 172（+4）
 
 
 ---

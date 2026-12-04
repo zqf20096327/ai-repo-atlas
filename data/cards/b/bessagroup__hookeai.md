@@ -1,6 +1,6 @@
 # bessagroup/hookeai
 
-⭐ 16 · Python · MIT · 推送 2025-12-08 · [GitHub](https://github.com/bessagroup/hookeai) · 个人维护
+⭐ 17 · Python · MIT · 推送 2025-12-08 · [GitHub](https://github.com/bessagroup/hookeai) · 个人维护
 
 **科研用的材料模型发现框架：从数据反演本构模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bessagroup/hookeai 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 14 --> 17
-    line [16, 15, 16, 16]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 14 --> 18
+    line [16, 15, 16, 17]
 ```
 
-2026-10-31 16 → 2026-12-03 16（+0）
+2026-11-01 16 → 2026-12-04 17（+1）
 
 
 ---

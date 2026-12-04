@@ -1,6 +1,6 @@
 # anagsoares/paspalho
 
-⭐ 5 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/anagsoares/paspalho) · [官网](https://instagram.com/ana.gsoares) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/anagsoares/paspalho) · [官网](https://instagram.com/ana.gsoares) · 个人维护 · 中文 README
 
 **面向非程序员的 Claude Code 技能：调查社交媒体攻击性评论并生成视觉报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anagsoares/paspalho 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-04"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 7]
 ```
 
-2026-11-08 3 → 2026-12-03 5（+2）
+2026-11-08 3 → 2026-12-04 7（+4）
 
 
 ---

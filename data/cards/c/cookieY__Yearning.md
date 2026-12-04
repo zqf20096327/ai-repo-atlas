@@ -1,6 +1,6 @@
 # cookieY/Yearning
 
-⭐ 8,986 · Go · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/cookieY/Yearning) · [官网](https://v4.yearning.io/) · 组织维护 · 中文 README
+⭐ 8,986 · Go · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/cookieY/Yearning) · [官网](https://v4.yearning.io/) · 组织维护 · 中文 README
 
 **SQL 审核与数据库变更治理平台，AI 预检+审批+回滚**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cookieY/Yearning 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03"]
+    title "cookieY/Yearning 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 8978 --> 8987
-    line [8979, 8981, 8984, 8983, 8984, 8986]
+    line [8979, 8981, 8984, 8983, 8984, 8986, 8986]
 ```
 
-2026-11-20 8,979 → 2026-12-03 8,986（+7）
+2026-11-20 8,979 → 2026-12-04 8,986（+7）
 
 
 ---

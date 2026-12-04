@@ -1,6 +1,6 @@
 # THU-KEG/Awesome-AI-for-Research
 
-⭐ 140 · Python · NOASSERTION · 推送 2026-08-24 · [GitHub](https://github.com/THU-KEG/Awesome-AI-for-Research) · 组织维护 · 中文 README
+⭐ 141 · Python · NOASSERTION · 推送 2026-08-24 · [GitHub](https://github.com/THU-KEG/Awesome-AI-for-Research) · 组织维护 · 中文 README
 
 **AI for Research 论文与系统策展清单：按研究阶段/角色/领域组织**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "THU-KEG/Awesome-AI-for-Research 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 129 --> 141
-    line [134, 130, 136, 137, 138, 140, 140]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 129 --> 142
+    line [134, 130, 136, 137, 138, 140, 141]
 ```
 
-2026-10-31 134 → 2026-12-03 140（+6）
+2026-11-01 134 → 2026-12-04 141（+7）
 
 
 ---

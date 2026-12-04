@@ -1,6 +1,6 @@
 # tinyhumansai/tinyagents
 
-⭐ 138 · Rust · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/tinyhumansai/tinyagents) · [官网](https://github.com/tinyhumansai/tinyagents/wiki) · 组织维护
+⭐ 139 · Rust · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/tinyhumansai/tinyagents) · [官网](https://github.com/tinyhumansai/tinyagents/wiki) · 组织维护
 
 **Rust 语言的 provider 中立 agent 框架，供 Rust 服务构建可恢复的模型/工具循环**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tinyhumansai/tinyagents 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-23", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 124 --> 139
-    line [127, 128, 125, 131, 133, 135, 136, 137, 138, 138]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-23", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 124 --> 140
+    line [127, 128, 125, 131, 133, 135, 136, 137, 138, 139]
 ```
 
-2026-10-31 127 → 2026-12-03 138（+11）
+2026-11-01 127 → 2026-12-04 139（+12）
 
 
 ---

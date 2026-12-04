@@ -1,6 +1,6 @@
 # sagarxmodder/opencode-unlimited-termux
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sagarxmodder/opencode-unlimited-termux) · [官网](https://kuru-vanthex-production.up.railway.app) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sagarxmodder/opencode-unlimited-termux) · [官网](https://kuru-vanthex-production.up.railway.app) · 个人维护
 
 **Termux/Android 上绕过 opencode 免费模型每日限额的轮换工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sagarxmodder/opencode-unlimited-termux 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-23 3 → 2026-12-03 5（+2）
+2026-11-23 3 → 2026-12-04 6（+3）
 
 
 ---

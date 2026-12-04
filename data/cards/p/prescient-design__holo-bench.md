@@ -1,6 +1,6 @@
 # prescient-design/holo-bench
 
-⭐ 24 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/prescient-design/holo-bench) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/prescient-design/holo-bench) · 组织维护
 
 **生物物理序列优化算法的基准测试库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "prescient-design/holo-bench 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-10-31 24 → 2026-12-03 24（+0）
+2026-11-01 24 → 2026-12-04 25（+1）
 
 
 ---

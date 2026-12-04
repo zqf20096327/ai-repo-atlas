@@ -1,6 +1,6 @@
 # HappyFox001/CleanJepa
 
-⭐ 70 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护
+⭐ 162 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护
 
 **面向 ML 研究者的纯 PyTorch JEPA 与潜在世界模型库**
 
@@ -40,6 +40,18 @@
 > L5:  Readable, hackable JEPAs and latent world models in plain PyTorch.
 > L24: The library is about 2,000 lines with `torch` as its only dependency, and every training script is
 > L22: CleanJepa implements this family in plain PyTorch, in the spirit of
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HappyFox001/CleanJepa 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 61 --> 171
+    line [70, 162]
+```
+
+2026-12-03 70 → 2026-12-04 162（+92）
 
 
 ---

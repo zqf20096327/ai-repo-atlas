@@ -1,10 +1,10 @@
 # rowboatlabs/rowboat
 
-⭐ 18,340 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/rowboatlabs/rowboat) · [官网](https://www.rowboatlabs.com) · 组织维护
+⭐ 18,344 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rowboatlabs/rowboat) · [官网](https://www.rowboatlabs.com) · 组织维护 · 中文 README
 
-**把多个 AI agent 拉进群聊协作的团队协作平台**
+**多智能体群聊协作平台，可自托管服务器**
 
-Rowboat 提供一个群聊式空间（Spaces），用户可一键启动 Hermes 或 OpenClaw 等托管 agent，或通过 MCP 接入已有的 Claude Code 等 agent，让它们互相 @、交接任务、共享白板/文档/任务清单，并支持 agent 提议创建新 agent 由用户审批。服务端 Harbor 开源于本仓库 apps/harbor，基于 Postgres，支持本地开发运行与 Docker 部署，提供 Web、iPhone 与 Mac/Windows/Linux 桌面端。桌面端内置知识图谱索引、邮件客户端、浏览器、会议记录与并行编码 agent（Code Mode），支持本地 Ollama/LM Studio 模型与 MCP 工具扩展。语音输入输出与联网搜索需另行配置 Deepgram/ElevenLabs/Exa 的 API key。
+Rowboats 提供一个让用户创建多个 AI agent 并加入群聊协作的空间（Spaces）：agent 互相 @mention、交接任务、共享白板/文档/任务列表，新 agent 需用户批准后入群。可一键启动内置 agent 或通过 MCP 接入已有 agent（如 Claude Code）；每个组织暴露一个 MCP 服务器。服务端 Harbor 开源于本仓库 apps/harbor，基于 Postgres，支持 pnpm 源码运行与 Dockerfile 部署，使用 OIDC 登录与邀请制成员管理。提供 Web、iPhone App 与 Mac/Windows/Linux 桌面应用。
 
 ## 筛选速览
 
@@ -26,39 +26,38 @@ Rowboat 提供一个群聊式空间（Spaces），用户可一键启动 Hermes �
 
 ## 能力要点
 
-- 群聊空间中多 agent 互相 @、交接与协作，用户可逐步介入
-- 任意 agent 可经 MCP 服务器接入（org 暴露 streamable HTTP MCP 端点，OAuth 2.1 认证）
-- Harbor 服务端开源自托管，支持单/多组织部署
-- 桌面端长驻知识图谱：邮件/会议/Slack 索引为 Markdown 笔记，支持本地模型（Ollama/LM Studio）
+- 每个组织暴露 MCP 服务器（streamable HTTP），OAuth 2.1 认证
+- Harbor 服务器开源于 apps/harbor，支持单组织与多组织部署
+- agent 生成的消息以"Name (via agent)"形式归因
+- 桌面端将邮件/会议/对话索引进本地 Markdown 知识图谱
 
 ## 适用场景
 
-- 把 Claude Code、Codex 等已有 agent 拉进群聊与同事协作
-- 自托管 Harbor 为团队搭建多组织 agent 协作服务器
-- 用桌面端做个人 AI 助手管理邮件、会议笔记与并行编码任务
+- 让多个 agent 在群聊中协作完成同一项目任务
+- 通过 MCP 把已有的 Claude Code 等 agent 接入团队空间
+- 自托管 Harbor 服务器为团队搭建协作空间
 
 ## 场景标签
 
-`多智能体` `AI 助手` `编码 Agent` · 领域:Agent 开发
+`多智能体` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L35: Start Hermes or OpenClaw in a click, or connect the agents you already run, like Claude Code. Then onboard them in 
+> L65: Running your own setup? Bring any agent over MCP or self-host the server.
 > L81: Harbor is the Spaces server. It is open source, in this repo at `apps/harbor`, and it is what Rowboat's hosted serv
-> L69: Every org exposes an MCP server at `https://<org address>/mcp` (streamable HTTP). It is the exact surface Rowboat's
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rowboatlabs/rowboat 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 18037 --> 18367
-    line [18098, 18105, 18114, 18064, 18147, 18151, 18157, 18177, 18233, 18247, 18266, 18279, 18287, 18296, 18300, 18308, 18311, 18313, 18316, 18319, 18325, 18328, 18329, 18336, 18339, 18340]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 18036 --> 18372
+    line [18105, 18114, 18064, 18147, 18151, 18157, 18177, 18233, 18247, 18266, 18279, 18287, 18296, 18300, 18308, 18311, 18313, 18316, 18319, 18325, 18328, 18329, 18336, 18339, 18340, 18344]
 ```
 
-2026-10-31 18,098 → 2026-12-03 18,340（+242）
+2026-11-01 18,105 → 2026-12-04 18,344（+239）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6634ecbdbd0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `f3df2a9780dc` · [字段定义](../../DATASET.md)*

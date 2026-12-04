@@ -1,6 +1,6 @@
 # usmannazir95/DeBG
 
-⭐ 14 · JavaScript · MIT · 推送 2026-05-24 · [GitHub](https://github.com/usmannazir95/DeBG) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-05-24 · [GitHub](https://github.com/usmannazir95/DeBG) · 个人维护
 
 **Windows 离线批量抠图桌面应用，本地运行 AI 模型产出透明 PNG**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "usmannazir95/DeBG 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 11, 12, 13, 14, 14]
+    title "usmannazir95/DeBG 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 10 --> 16
+    line [12, 11, 12, 13, 14, 15]
 ```
 
-2026-10-31 11 → 2026-12-03 14（+3）
+2026-11-01 12 → 2026-12-04 15（+3）
 
 
 ---

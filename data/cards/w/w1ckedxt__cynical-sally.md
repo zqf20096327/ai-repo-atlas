@@ -1,6 +1,6 @@
 # w1ckedxt/cynical-sally
 
-⭐ 103 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/w1ckedxt/cynical-sally) · [官网](https://CynicalSally.com/fullsuite) · 个人维护
+⭐ 102 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/w1ckedxt/cynical-sally) · [官网](https://CynicalSally.com/fullsuite) · 个人维护
 
 **给开发者的终端/AI 编辑器代码审查 CLI 与 MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "w1ckedxt/cynical-sally 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04"]
     y-axis "stars" 100 --> 105
-    line [101, 102, 103, 104, 103, 103]
+    line [101, 102, 103, 104, 103, 102]
 ```
 
-2026-10-31 101 → 2026-12-03 103（+2）
+2026-11-01 101 → 2026-12-04 102（+1）
 
 
 ---

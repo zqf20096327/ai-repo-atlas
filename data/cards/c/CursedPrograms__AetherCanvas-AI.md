@@ -1,6 +1,6 @@
 # CursedPrograms/AetherCanvas-AI
 
-⭐ 24 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CursedPrograms/AetherCanvas-AI) · [官网](https://cursedprograms.github.io/AetherCanvas-AI/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/CursedPrograms/AetherCanvas-AI) · [官网](https://cursedprograms.github.io/AetherCanvas-AI/) · 个人维护
 
 **本地 GPU 视觉生成 Web 应用：文生图、改图、修补、扩图与视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CursedPrograms/AetherCanvas-AI 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 12 --> 25
-    line [13, 24, 24]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 12 --> 26
+    line [13, 24, 25]
 ```
 
-2026-11-29 13 → 2026-12-03 24（+11）
+2026-11-29 13 → 2026-12-04 25（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # seaavey/SRouter
 
-⭐ 28 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/seaavey/SRouter) · [官网](https://srouter.web.id) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/seaavey/SRouter) · [官网](https://srouter.web.id) · 个人维护
 
 **Rust 自托管 LLM 网关：一个端点聚合多供应商 OAuth 账号**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seaavey/SRouter 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-03"]
-    y-axis "stars" 22 --> 29
-    line [24, 23, 26, 28, 28]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-04"]
+    y-axis "stars" 22 --> 30
+    line [24, 23, 26, 28, 29]
 ```
 
-2026-10-31 24 → 2026-12-03 28（+4）
+2026-11-01 24 → 2026-12-04 29（+5）
 
 
 ---

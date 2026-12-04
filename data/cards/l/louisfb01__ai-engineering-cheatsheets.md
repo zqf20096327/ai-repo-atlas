@@ -1,6 +1,6 @@
 # louisfb01/ai-engineering-cheatsheets
 
-⭐ 364 · 推送 2026-11-28 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 组织维护
+⭐ 363 · 推送 2026-11-28 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 组织维护
 
 **AI 工程决策速查表：查表选模型、RAG、Agent 方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "louisfb01/ai-engineering-cheatsheets 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-04"]
     y-axis "stars" 353 --> 365
-    line [359, 354, 361, 362, 363, 364, 364]
+    line [359, 354, 361, 362, 363, 364, 363]
 ```
 
-2026-10-31 359 → 2026-12-03 364（+5）
+2026-11-01 359 → 2026-12-04 363（+4）
 
 
 ---

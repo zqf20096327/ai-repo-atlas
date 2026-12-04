@@ -1,6 +1,6 @@
 # Aurite-ai/agent-verifier
 
-⭐ 46 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Aurite-ai/agent-verifier) · [官网](https://aurite.ai) · 组织维护
+⭐ 47 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Aurite-ai/agent-verifier) · [官网](https://aurite.ai) · 组织维护
 
 **面向编码 Agent 的代码验证技能：发码前检查安全、质量与 Agent 模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aurite-ai/agent-verifier 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 44, 46, 46]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 44, 46, 47]
 ```
 
-2026-10-31 44 → 2026-12-03 46（+2）
+2026-11-01 44 → 2026-12-04 47（+3）
 
 
 ---

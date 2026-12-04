@@ -1,6 +1,6 @@
 # yerdaulet-damir/langgraph-sales-agent
 
-⭐ 50 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/yerdaulet-damir/langgraph-sales-agent) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/yerdaulet-damir/langgraph-sales-agent) · 个人维护
 
 **多租户 AI 销售代理框架：单部署服务多商家多渠道**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yerdaulet-damir/langgraph-sales-agent 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 47 --> 52
-    line [51, 50, 48, 50, 50]
+    line [51, 50, 48, 50, 51]
 ```
 
-2026-10-31 51 → 2026-12-03 50（-1）
+2026-11-01 51 → 2026-12-04 51（+0）
 
 
 ---

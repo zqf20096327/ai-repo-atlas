@@ -1,6 +1,6 @@
 # UNfukashigi/ComfyUI-Manga-Character-Preset
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/UNfukashigi/ComfyUI-Manga-Character-Preset) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/UNfukashigi/ComfyUI-Manga-Character-Preset) · 个人维护
 
 **ComfyUI 角色预设节点：一键切换提示词与三个 LoRA**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "UNfukashigi/ComfyUI-Manga-Character-Preset 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-12-04"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-26 5 → 2026-12-03 5（+0）
+2026-11-26 5 → 2026-12-04 6（+1）
 
 
 ---

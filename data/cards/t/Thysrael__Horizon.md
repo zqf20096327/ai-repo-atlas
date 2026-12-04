@@ -1,10 +1,10 @@
 # Thysrael/Horizon
 
-⭐ 15,564 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Thysrael/Horizon) · [官网](https://www.horizon1123.top) · 个人维护 · 中文 README
+⭐ 15,633 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Thysrael/Horizon) · [官网](https://www.horizon1123.top) · 个人维护 · 中文 README
 
-**面向个人读者的 AI 新闻雷达，生成中英日报**
+**AI 新闻雷达：聚合多源信息，生成中英文每日简报**
 
-聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub、金融新闻等十类信息源，通过 profile（可复用的编辑规则集）对条目评分、过滤、去重并生成中英文 Markdown 日报，可发布到 GitHub Pages 或经邮件、飞书/钉钉/Slack/Discord webhook、微信 iLink Bot 投递。支持 CLI 运行完整流水线，也提供 MCP Server 让 AI 助手调用各阶段，另有 Agent Skill 供助手自动安装配置。依赖用户自备模型 API key；Twitter 源依赖 Apify。
+面向个人读者的信息聚合流水线：采集 Hacker News、RSS、Reddit、Telegram、X、GitHub、OpenBB 等 10 类来源，用户以 profile 定义编辑规则（纳入标准、评分阈值、去重与输出侧重），由 LLM 评分过滤、总结并补充网页背景与社区讨论，产出中英文 Markdown 简报。支持 CLI 运行或经 MCP Server 让 AI 助手调用各阶段，投递渠道含 GitHub Pages、邮件（SMTP/IMAP）、Webhook（飞书/钉钉/Slack/Discord）与微信 iLink Bot。twitter 源的 Playwright 浏览器未包含在 Dockerfile 内。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- profile 机制：为不同内容类型定义评分标准与输出处理
-- 十类信息源接入，含 Reddit/Twitter 热评抓取
-- MCP Server 与 Agent Skill 支持 AI 助手配置与运行
-- 多通道投递：GitHub Pages、SMTP/IMAP 邮件订阅、webhook、微信
+- 10 类来源聚合，profile 定义各内容的评分标准与输出形式
+- 类目配额与总条数上限控制简报长度平衡
+- MCP Server 支持 AI 助手调用流水线各阶段
+- 交互式向导根据兴趣自动生成 config.json
 
 ## 适用场景
 
-- 每天生成一份按兴趣筛选去重的中英文科技简报
-- 让 AI 助手通过 MCP 帮我配置信息源并运行流水线
-- 用 GitHub Actions 定时把日报发到飞书或邮箱
+- 每天自动收到符合个人兴趣的中英文科技新闻简报
+- 跟踪工程博客获取背景、方案与可落地要点
+- 把简报推送到飞书/微信等已有工作渠道
 
 ## 场景标签
 
- · 领域:信息聚合/内容生成
+ · 领域:信息聚合/内容工具
 
 ## 证据(README 行号)
 
 > L26: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达
+> L60: - **📡 Bring Your Sources Together** — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and mor
 > L85: **Profiles define the treatment; runtime settings reflect your reading preferences.** Each item routes to one profi
-> L87: Run the full pipeline through the CLI, or let an AI assistant call its stages through MCP.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Thysrael/Horizon 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 10534 --> 16021
-    line [11097, 11122, 11128, 10991, 13093, 13388, 13700, 13947, 14061, 14256, 14425, 14496, 14537, 14713, 14801, 14861, 14884, 14918, 15055, 15138, 15158, 15178, 15193, 15414, 15486, 15564]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 10527 --> 16097
+    line [11122, 11128, 10991, 13093, 13388, 13700, 13947, 14061, 14256, 14425, 14496, 14537, 14713, 14801, 14861, 14884, 14918, 15055, 15138, 15158, 15178, 15193, 15414, 15486, 15564, 15633]
 ```
 
-2026-10-31 11,097 → 2026-12-03 15,564（+4,467）
+2026-11-01 11,122 → 2026-12-04 15,633（+4,511）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `c0ce66446827` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `9f9d1215217c` · [字段定义](../../DATASET.md)*

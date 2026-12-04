@@ -1,6 +1,6 @@
 # matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub
 
-⭐ 565 · MATLAB · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub) · [官网](https://www.mathworks.com/solutions/deep-learning.html) · 组织维护
+⭐ 566 · MATLAB · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub) · [官网](https://www.mathworks.com/solutions/deep-learning.html) · 组织维护
 
 **MATLAB 预训练深度学习模型目录：按任务分类的模型清单**
 
@@ -45,12 +45,12 @@ MathWorks 维护的 MATLAB 预训练模型索引（Model Hub）：按计算机�
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/MATLAB-Deep-Learning-Model-Hub 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 561 --> 566
-    line [563, 562, 563, 564, 565, 565]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 561 --> 567
+    line [563, 562, 563, 564, 565, 566]
 ```
 
-2026-10-31 563 → 2026-12-03 565（+2）
+2026-11-01 563 → 2026-12-04 566（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # sozercan/vekil
 
-⭐ 23 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
+⭐ 23 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
 
 **本地 AI 网关：用统一端点代理多上游模型服务**
 
@@ -45,12 +45,12 @@ Go 编写的反向代理，在本地暴露 Anthropic Messages、Gemini 与 OpenA
 ```mermaid
 xychart-beta
     title "sozercan/vekil 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-10-31 22 → 2026-12-03 23（+1）
+2026-11-01 22 → 2026-12-04 23（+1）
 
 
 ---

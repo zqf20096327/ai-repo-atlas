@@ -1,6 +1,6 @@
 # saratbanik/Email-or-SMS-Spam-Detection
 
-⭐ 6 · Jupyter Notebook · 推送 2026-10-27 · [GitHub](https://github.com/saratbanik/Email-or-SMS-Spam-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测邮件与短信垃圾消息的 NLP Web 应用**
 

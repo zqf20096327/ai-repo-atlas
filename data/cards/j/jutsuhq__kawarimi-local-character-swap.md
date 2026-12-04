@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jutsuhq/kawarimi-local-character-swap 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-12-03"]
+    title "jutsuhq/kawarimi-local-character-swap 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7]
+    line [3, 4, 6, 7, 7]
 ```
 
-2026-11-16 3 → 2026-12-03 7（+4）
+2026-11-16 3 → 2026-12-04 7（+4）
 
 
 ---

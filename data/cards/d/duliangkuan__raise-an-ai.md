@@ -1,6 +1,6 @@
 # duliangkuan/raise-an-ai
 
-⭐ 48 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/duliangkuan/raise-an-ai) · [官网](https://raiseai.dufengyun.xyz) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/duliangkuan/raise-an-ai) · [官网](https://raiseai.dufengyun.xyz) · 个人维护 · 中文 README
 
 **面向个人用户的本地养鲸鱼娘平台：自备模型、B站探索与飞书互动**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "duliangkuan/raise-an-ai 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03"]
+    title "duliangkuan/raise-an-ai 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
     y-axis "stars" 33 --> 110
-    line [104, 89, 103, 85, 39, 44, 46, 45, 47, 48]
+    line [104, 89, 103, 85, 39, 44, 46, 45, 47, 48, 50]
 ```
 
-2026-11-01 104 → 2026-12-03 48（-56）
+2026-11-01 104 → 2026-12-04 50（-54）
 
 
 ---

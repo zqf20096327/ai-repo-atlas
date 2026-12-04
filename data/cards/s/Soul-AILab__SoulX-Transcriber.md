@@ -1,6 +1,6 @@
 # Soul-AILab/SoulX-Transcriber
 
-⭐ 313 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/Soul-AILab/SoulX-Transcriber) · [官网](https://soul-ailab.github.io/soulx-transcriber/) · 组织维护 · 中文 README
+⭐ 314 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/Soul-AILab/SoulX-Transcriber) · [官网](https://soul-ailab.github.io/soulx-transcriber/) · 组织维护 · 中文 README
 
 **多说话人语音转录的端到端音频语言大模型框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Soul-AILab/SoulX-Transcriber 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 301 --> 314
-    line [305, 302, 306, 307, 308, 311, 312, 313, 312, 313, 313]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 301 --> 315
+    line [305, 302, 306, 307, 308, 311, 312, 313, 312, 313, 314]
 ```
 
-2026-10-31 305 → 2026-12-03 313（+8）
+2026-11-01 305 → 2026-12-04 314（+9）
 
 
 ---

@@ -41,6 +41,18 @@
 > L36: - Provides a simple CLI for quick actions and repeatable workflows.
 > L65: - The project ships as a command line tool and a library for integration in scripts.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Paja73/claude-auto-api 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `c166c5e3f08b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # wanghuayu666/LycheePro
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/wanghuayu666/LycheePro) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wanghuayu666/LycheePro) · 个人维护 · 中文 README
 
 **把多个网页版 AI 聚合到一个窗口并与本地 Agent 协同执行的桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wanghuayu666/LycheePro 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 2 --> 10
-    line [3, 9]
+    title "wanghuayu666/LycheePro 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 22
+    line [3, 9, 21]
 ```
 
-2026-12-02 3 → 2026-12-03 9（+6）
+2026-12-02 3 → 2026-12-04 21（+18）
 
 
 ---

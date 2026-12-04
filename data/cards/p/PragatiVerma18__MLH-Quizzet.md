@@ -45,12 +45,12 @@ MLH Fellowship 2020 黑客松项目：Flask + HTML/CSS/JS 的 Web 应用，读�
 ```mermaid
 xychart-beta
     title "PragatiVerma18/MLH-Quizzet 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-10-31 97 → 2026-12-03 97（+0）
+2026-11-01 97 → 2026-12-04 97（+0）
 
 
 ---

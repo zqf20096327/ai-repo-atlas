@@ -1,6 +1,6 @@
 # wolf75222/dsh-romeo
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wolf75222/dsh-romeo) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wolf75222/dsh-romeo) · 个人维护
 
 **一条命令在 ROMEO 超算上启动 DeepSeek/Kimi 并接入 dsh 编码代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wolf75222/dsh-romeo 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-03"]
+    x-axis ["2026-11-15", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-15 3 → 2026-12-03 3（+0）
+2026-11-15 3 → 2026-12-04 3（+0）
 
 
 ---

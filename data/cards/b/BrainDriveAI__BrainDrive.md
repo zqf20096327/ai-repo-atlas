@@ -1,6 +1,6 @@
 # BrainDriveAI/BrainDrive
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/BrainDriveAI/BrainDrive) · [官网](https://braindrive.ai) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/BrainDriveAI/BrainDrive) · [官网](https://braindrive.ai) · 组织维护
 
 **自托管的个人 AI 系统：帮用户设定并达成人生目标**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BrainDriveAI/BrainDrive 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-03 10（+0）
+2026-10-30 10 → 2026-12-04 10（+0）
 
 
 ---

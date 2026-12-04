@@ -1,6 +1,6 @@
 # inngest/agent-kit
 
-⭐ 969 · TypeScript · Apache-2.0 · 推送 2026-04-29 · [GitHub](https://github.com/inngest/agent-kit) · [官网](https://agentkit.inngest.com) · 组织维护
+⭐ 970 · TypeScript · Apache-2.0 · 推送 2026-04-29 · [GitHub](https://github.com/inngest/agent-kit) · [官网](https://agentkit.inngest.com) · 组织维护
 
 **TypeScript 多智能体网络框架：确定性路由与 MCP 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "inngest/agent-kit 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 954 --> 970
-    line [959, 955, 962, 963, 964, 963, 966, 968, 969]
+    title "inngest/agent-kit 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 954 --> 971
+    line [959, 955, 962, 963, 964, 963, 966, 968, 969, 970]
 ```
 
-2026-10-31 959 → 2026-12-03 969（+10）
+2026-11-01 959 → 2026-12-04 970（+11）
 
 
 ---

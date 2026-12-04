@@ -1,6 +1,6 @@
 # biyachuev/claude-debate-skills
 
-⭐ 15 · Shell · MIT · 推送 2026-04-17 · [GitHub](https://github.com/biyachuev/claude-debate-skills) · 个人维护 · 中文 README
+⭐ 16 · Shell · MIT · 推送 2026-04-17 · [GitHub](https://github.com/biyachuev/claude-debate-skills) · 个人维护 · 中文 README
 
 **让 Claude 与 Codex 结构化辩论的 Claude Code 技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "biyachuev/claude-debate-skills 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-22", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-01", "2026-11-22", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-10-31 13 → 2026-12-03 15（+2）
+2026-11-01 13 → 2026-12-04 16（+3）
 
 
 ---

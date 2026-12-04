@@ -1,10 +1,10 @@
 # openai/openai-node
 
-⭐ 11,293 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
+⭐ 11,296 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/openai/openai-node) · [官网](https://www.npmjs.com/package/openai) · 组织维护
 
-**OpenAI API 官方 TypeScript/JavaScript SDK，供开发者调用 OpenAI 模型服务**
+**OpenAI 官方 JS/TS SDK：在 Node/浏览器中接入 OpenAI API**
 
-由 OpenAI 官方维护的 TypeScript/JavaScript 库，从 OpenAPI 规范自动生成，提供对 OpenAI REST API 的访问：Responses API 与 Chat Completions 文本生成、图像分析、流式 SSE 响应、文件上传、Webhook 验签、自动重试与超时控制、自动分页、Realtime WebSocket 多模态会话，以及 Workload Identity 认证（Kubernetes/Azure/GCP/X.509）。面向在 Node.js/Deno 环境中接入 OpenAI 及 Azure OpenAI、Amazon Bedrock 的开发者，通过 npm 安装。
+由 OpenAPI 规范生成的 OpenAI 官方 TypeScript/JavaScript 库，封装 OpenAI REST API。覆盖 Responses API 文本生成、图像分析、多轮对话状态管理、SSE 流式响应、文件上传、Webhook 签名校验、自动重试与超时、请求分页、Realtime WebSocket 会话等。身份认证除 API key 外支持 Kubernetes/Azure/GCP 的 workload identity 短期令牌与 X.509 证书。另提供 Azure OpenAI 与 Amazon Bedrock 兼容端点的接入方式。通过 npm 安装，可直接从 Deno 导入。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持 Responses API 与 Chat Completions 文本生成、流式 SSE 响应
-- Workload Identity 认证：Kubernetes/Azure/GCP 短时令牌与 X.509 客户端证书
-- 内置 Webhook 签名验证、自动重试（默认 2 次指数退避）、自动分页
-- Realtime API WebSocket 连接，支持文本/音频输入输出与函数调用
+- Responses API 文本生成与多轮对话状态管理
+- SSE 流式响应与 Realtime WebSocket 多模态会话
+- Kubernetes/Azure/GCP workload identity 与 X.509 证书认证
+- 自动重试、超时配置、自动分页与请求 ID 追踪
 
 ## 适用场景
 
-- 在 Node.js/TypeScript 项目中调用 OpenAI 模型生成文本
-- 构建低延迟多模态实时会话应用
-- 在云托管环境（Kubernetes/Azure/GCP）中免 API key 认证接入 OpenAI
+- 在 Node.js 或浏览器应用中调用 OpenAI 模型生成文本
+- 构建低延迟的多模态实时对话应用
+- 在 Azure OpenAI 或 Amazon Bedrock 环境下复用同一 SDK
+- 为云托管环境配置短期令牌认证替代长期 API key
 
 ## 场景标签
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "openai/openai-node 星数(近 24 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 11234 --> 11298
-    line [11243, 11242, 11244, 11239, 11256, 11258, 11259, 11260, 11265, 11266, 11267, 11269, 11274, 11275, 11273, 11274, 11275, 11276, 11280, 11285, 11286, 11288, 11292, 11293]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 11234 --> 11301
+    line [11242, 11244, 11239, 11256, 11258, 11259, 11260, 11265, 11266, 11267, 11269, 11274, 11275, 11273, 11274, 11275, 11276, 11280, 11285, 11286, 11288, 11292, 11293, 11296]
 ```
 
-2026-10-31 11,243 → 2026-12-03 11,293（+50）
+2026-11-01 11,242 → 2026-12-04 11,296（+54）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `0aa6c3426dd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fc40fda95c33` · [字段定义](../../DATASET.md)*

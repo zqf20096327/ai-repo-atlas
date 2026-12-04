@@ -1,6 +1,6 @@
 # Corvidae-Coding-Projects/OpenClaudia
 
-⭐ 98 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Corvidae-Coding-Projects/OpenClaudia) · 组织维护
+⭐ 99 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Corvidae-Coding-Projects/OpenClaudia) · 组织维护
 
 **Rust 编写的开源 agentic coding harness，多前端多模型适配**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Corvidae-Coding-Projects/OpenClaudia 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 96 --> 99
-    line [98, 97, 98, 98]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 96 --> 100
+    line [98, 97, 98, 99]
 ```
 
-2026-10-31 98 → 2026-12-03 98（+0）
+2026-11-01 98 → 2026-12-04 99（+1）
 
 
 ---

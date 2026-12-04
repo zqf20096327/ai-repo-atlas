@@ -1,6 +1,6 @@
 # avirtual/clodex
 
-⭐ 139 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/avirtual/clodex) · [官网](https://github.com/avirtual/clodex/releases/latest) · 个人维护
+⭐ 139 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/avirtual/clodex) · [官网](https://github.com/avirtual/clodex/releases/latest) · 个人维护
 
 **管理 Claude Code/Codex agent 舰队的会话管理器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "avirtual/clodex 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-04"]
     y-axis "stars" 131 --> 140
     line [134, 132, 135, 136, 137, 139, 139]
 ```
 
-2026-10-31 134 → 2026-12-03 139（+5）
+2026-11-01 134 → 2026-12-04 139（+5）
 
 
 ---

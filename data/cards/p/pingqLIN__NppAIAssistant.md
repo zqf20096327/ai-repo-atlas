@@ -1,6 +1,6 @@
 # pingqLIN/NppAIAssistant
 
-⭐ 11 · C++ · NOASSERTION · 推送 2026-10-05 · [GitHub](https://github.com/pingqLIN/NppAIAssistant) · 个人维护 · 中文 README
+⭐ 12 · C++ · NOASSERTION · 推送 2026-10-05 · [GitHub](https://github.com/pingqLIN/NppAIAssistant) · 个人维护 · 中文 README
 
 **给 Notepad++ 用户的轻量 AI 助手插件，可查看提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pingqLIN/NppAIAssistant 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-31 10 → 2026-12-03 11（+1）
+2026-10-31 10 → 2026-12-04 12（+2）
 
 
 ---

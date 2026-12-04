@@ -1,6 +1,6 @@
 # dsh-comfyui-t/dsh-comfyui
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/dsh-comfyui-t/dsh-comfyui) · 组织维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dsh-comfyui-t/dsh-comfyui) · 组织维护 · 中文 README
 
 **DSH 用户的 ComfyUI 绘图面板插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dsh-comfyui-t/dsh-comfyui 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 2 --> 8
     line [6, 3, 7, 7]
 ```
 
-2026-10-31 6 → 2026-12-03 7（+1）
+2026-11-01 6 → 2026-12-04 7（+1）
 
 
 ---

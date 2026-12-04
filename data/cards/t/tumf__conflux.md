@@ -1,6 +1,6 @@
 # tumf/conflux
 
-⭐ 29 · Rust · 推送 2026-11-29 · [GitHub](https://github.com/tumf/conflux) · [官网](https://dev.to/tumf/conflux-release-a-spec-driven-orchestrator-for-parallel-ai-development-2gbc) · 个人维护 · 中文 README
+⭐ 29 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/tumf/conflux) · [官网](https://dev.to/tumf/conflux-release-a-spec-driven-orchestrator-for-parallel-ai-development-2gbc) · 个人维护 · 中文 README
 
 **编排 AI 编码代理做规格驱动自主开发的 Rust 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tumf/conflux 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 26 --> 30
     line [28, 27, 29, 29]
 ```
 
-2026-10-31 28 → 2026-12-03 29（+1）
+2026-11-01 28 → 2026-12-04 29（+1）
 
 
 ---

@@ -44,13 +44,13 @@ Java 编写的五子棋对局程序，包含基于 Negamax（Minimax + α-β 剪
 
 ```mermaid
 xychart-beta
-    title "haslam22/blackstone 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "haslam22/blackstone 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 40 --> 43
-    line [42, 41]
+    line [42, 41, 41]
 ```
 
-2026-10-31 42 → 2026-12-03 41（-1）
+2026-11-01 42 → 2026-12-04 41（-1）
 
 
 ---

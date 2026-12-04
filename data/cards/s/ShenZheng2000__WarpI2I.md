@@ -1,6 +1,6 @@
 # ShenZheng2000/WarpI2I
 
-⭐ 32 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ShenZheng2000/WarpI2I) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ShenZheng2000/WarpI2I) · 组织维护
 
 **CMU 论文项目：图像扭曲改善图到图翻译的细节保留**
 
@@ -45,12 +45,12 @@ ECCV 2026 论文（Shen Zheng 等，卡内基梅隆大学）的官方代码：�
 ```mermaid
 xychart-beta
     title "ShenZheng2000/WarpI2I 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-10-31 32 → 2026-12-03 32（+0）
+2026-11-01 32 → 2026-12-04 33（+1）
 
 
 ---

@@ -45,13 +45,13 @@ SynCode 是一个上下文文法（CFG）引导的 LLM 生成框架，通过增�
 
 ```mermaid
 xychart-beta
-    title "structuredllm/syncode 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "structuredllm/syncode 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 340 --> 344
-    line [341, 343]
+    line [341, 343, 343]
 ```
 
-2026-10-31 341 → 2026-12-03 343（+2）
+2026-11-01 341 → 2026-12-04 343（+2）
 
 
 ---

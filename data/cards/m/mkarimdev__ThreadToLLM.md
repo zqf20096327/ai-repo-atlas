@@ -1,6 +1,6 @@
 # mkarimdev/ThreadToLLM
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/mkarimdev/ThreadToLLM) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mkarimdev/ThreadToLLM) · 个人维护
 
 **面向 LLM 用户的 Reddit 帖子转 Markdown 浏览器扩展**
 
@@ -45,12 +45,12 @@ Chrome 浏览器扩展（Manifest V3），将 Reddit 讨论帖提取为带 YAML 
 ```mermaid
 xychart-beta
     title "mkarimdev/ThreadToLLM 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-03"]
+    x-axis ["2026-11-19", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-19 3 → 2026-12-03 3（+0）
+2026-11-19 3 → 2026-12-04 3（+0）
 
 
 ---

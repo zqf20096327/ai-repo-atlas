@@ -1,6 +1,6 @@
 # AryanDinakaran/EpochGo
 
-⭐ 24 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AryanDinakaran/EpochGo) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AryanDinakaran/EpochGo) · 组织维护 · 中文 README
 
 **本地多智能体 AutoML 平台：零 API key 完成清洗、调参与部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AryanDinakaran/EpochGo 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-10-31 22 → 2026-12-03 24（+2）
+2026-11-01 22 → 2026-12-04 25（+3）
 
 
 ---

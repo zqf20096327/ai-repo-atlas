@@ -1,6 +1,6 @@
 # microsoft/github-advisory-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/github-advisory-mcp) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/github-advisory-mcp) · 组织维护
 
 **供 AI 客户端查询 GitHub 安全公告的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/github-advisory-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-03 10（+0）
+2026-12-02 10 → 2026-12-04 10（+0）
 
 
 ---

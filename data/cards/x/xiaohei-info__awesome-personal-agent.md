@@ -1,6 +1,6 @@
 # xiaohei-info/awesome-personal-agent
 
-⭐ 5 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
+⭐ 6 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
 
 **自托管的个人 Agent 工作台：跟踪事项、待决问题与权限**
 
@@ -40,6 +40,18 @@ APA（Awesome Personal Agent）是一个自托管的 Go 单二进制工作台，
 > L11: APA (Awesome Personal Agent) is an open-source, self-hosted workbench behind your Agent (Hermes, Alma, Claude Code,
 > L12: Codex CLI, Pi, or any CLI harness). It watches incoming messages and due dates, keeps projects and work in one SQLi
 > L165: These rules are enforced by the APA kernel, not written into prompts for the agent to obey.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaohei-info/awesome-personal-agent 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-03 5 → 2026-12-04 6（+1）
 
 
 ---

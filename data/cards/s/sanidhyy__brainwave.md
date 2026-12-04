@@ -1,6 +1,6 @@
 # sanidhyy/brainwave
 
-⭐ 170 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sanidhyy/brainwave) · [官网](https://app-brainwave.netlify.app/) · 个人维护
+⭐ 171 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sanidhyy/brainwave) · [官网](https://app-brainwave.netlify.app/) · 个人维护
 
 **生成式 AI 主题的动画 SaaS 落地页前端模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanidhyy/brainwave 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 163 --> 171
-    line [165, 164, 165, 167, 168, 169, 170, 170]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 163 --> 172
+    line [165, 164, 165, 167, 168, 169, 170, 171]
 ```
 
-2026-10-31 165 → 2026-12-03 170（+5）
+2026-11-01 165 → 2026-12-04 171（+6）
 
 
 ---

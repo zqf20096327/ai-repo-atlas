@@ -1,6 +1,6 @@
 # AnkitClassicVision/tutor-engine
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/AnkitClassicVision/tutor-engine) · [官网](https://kids-tutor-iota.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 5–14 岁儿童与家长的自适应练习辅导引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

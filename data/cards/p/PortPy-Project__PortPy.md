@@ -1,6 +1,6 @@
 # PortPy-Project/PortPy
 
-⭐ 198 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/PortPy-Project/PortPy) · 组织维护
+⭐ 200 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/PortPy-Project/PortPy) · 组织维护
 
 **面向科研人员的癌症放疗计划优化研究 Python 平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PortPy-Project/PortPy 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 195 --> 199
-    line [196, 197, 198]
+    title "PortPy-Project/PortPy 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 195 --> 201
+    line [196, 197, 198, 200]
 ```
 
-2026-10-31 196 → 2026-12-03 198（+2）
+2026-11-01 196 → 2026-12-04 200（+4）
 
 
 ---

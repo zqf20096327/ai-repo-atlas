@@ -45,12 +45,12 @@ Savitribai Phule Pune 大学 AI & Data Science 方向学生个人维护的课程
 ```mermaid
 xychart-beta
     title "himanshu-jadhav108/College_Practicals 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 32 --> 36
     line [34, 33, 35, 35]
 ```
 
-2026-10-31 34 → 2026-12-03 35（+1）
+2026-11-01 34 → 2026-12-04 35（+1）
 
 
 ---

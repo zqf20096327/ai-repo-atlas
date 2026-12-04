@@ -1,6 +1,6 @@
 # rb81/bookmarks-organizer
 
-⭐ 18 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/rb81/bookmarks-organizer) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/rb81/bookmarks-organizer) · [官网](https://github.com/rb81/bookmarks-organizer) · 个人维护
 
 **用 LLM 给浏览器书签自动分类并重新导出的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rb81/bookmarks-organizer 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

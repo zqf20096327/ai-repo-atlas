@@ -1,6 +1,6 @@
 # dx-corp/mocktopus
 
-⭐ 10 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/dx-corp/mocktopus) · [官网](https://github.com/evalops/mocktopus) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dx-corp/mocktopus) · [官网](https://github.com/evalops/mocktopus) · 组织维护
 
 **面向 LLM 应用的确定性 mock API 服务器**
 
@@ -43,12 +43,12 @@ Mocktopus 是面向 LLM 应用的确定性测试工具，定位为 OpenAI/Anthro
 ```mermaid
 xychart-beta
     title "dx-corp/mocktopus 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

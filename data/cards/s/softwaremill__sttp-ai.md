@@ -1,6 +1,6 @@
 # softwaremill/sttp-ai
 
-⭐ 106 · Scala · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/softwaremill/sttp-ai) · [官网](https://sttp-ai.softwaremill.com) · 组织维护
+⭐ 106 · Scala · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/softwaremill/sttp-ai) · [官网](https://sttp-ai.softwaremill.com) · 组织维护
 
 **Scala 开发者的多厂商 LLM API 客户端工具包**
 
@@ -45,12 +45,12 @@ SoftwareMill 维护的 sttp 项目家族成员，为 OpenAI、Claude（Anthropic
 ```mermaid
 xychart-beta
     title "softwaremill/sttp-ai 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 104 --> 107
     line [106, 105, 106, 106]
 ```
 
-2026-10-31 106 → 2026-12-03 106（+0）
+2026-11-01 106 → 2026-12-04 106（+0）
 
 
 ---

@@ -45,12 +45,12 @@ AlvisNLP 是法国 Inra Bibliome 团队维护的可配置 NLP 批处理流水线
 ```mermaid
 xychart-beta
     title "Bibliome/alvisnlp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-31 19 → 2026-12-03 19（+0）
+2026-11-01 19 → 2026-12-04 19（+0）
 
 
 ---

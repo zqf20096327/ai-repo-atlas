@@ -1,6 +1,6 @@
 # open4dfoundation/Open4D
 
-⭐ 121 · C++ · MIT · 推送 2026-11-18 · [GitHub](https://github.com/open4dfoundation/Open4D) · [官网](https://open4dfoundation.github.io/) · 组织维护
+⭐ 121 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/open4dfoundation/Open4D) · [官网](https://open4dfoundation.github.io/) · 组织维护
 
 **4D 动态几何的编解码、重建与流式传输 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "open4dfoundation/Open4D 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-04"]
     y-axis "stars" 113 --> 122
     line [114, 116, 118, 121, 121]
 ```
 
-2026-10-31 114 → 2026-12-03 121（+7）
+2026-11-01 114 → 2026-12-04 121（+7）
 
 
 ---

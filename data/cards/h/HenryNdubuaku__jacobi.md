@@ -1,6 +1,6 @@
 # HenryNdubuaku/jacobi
 
-⭐ 304 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/jacobi) · [官网](https://henryndubuaku.github.io/jacobi/) · 个人维护
+⭐ 304 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/HenryNdubuaku/jacobi) · [官网](https://henryndubuaku.github.io/jacobi/) · 个人维护
 
 **面向 Rust 开发者的 ML 框架：PyTorch 风格 API，经 XLA/PJRT 编译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HenryNdubuaku/jacobi 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-04"]
     y-axis "stars" 303 --> 306
     line [305, 304, 304]
 ```
 
-2026-11-29 305 → 2026-12-03 304（-1）
+2026-11-29 305 → 2026-12-04 304（-1）
 
 
 ---

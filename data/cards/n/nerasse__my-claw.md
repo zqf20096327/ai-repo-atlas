@@ -1,6 +1,6 @@
 # nerasse/my-claw
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nerasse/my-claw) · [官网](https://nerasse.github.io/my-claw/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nerasse/my-claw) · [官网](https://nerasse.github.io/my-claw/) · 个人维护
 
 **自托管的单用户 AI agent 编排器，跑在自己的机器上**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nerasse/my-claw 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-25", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-12-03 3（+0）
+2026-11-25 3 → 2026-12-04 3（+0）
 
 
 ---

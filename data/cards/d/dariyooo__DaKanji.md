@@ -1,6 +1,6 @@
 # dariyooo/DaKanji
 
-⭐ 141 · Dart · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/dariyooo/DaKanji) · [官网](https://dakanji.app) · 个人维护
+⭐ 142 · Dart · NOASSERTION · 推送 2026-07-30 · [GitHub](https://github.com/dariyooo/DaKanji) · [官网](https://dakanji.app) · 个人维护
 
 **日语学习者的离线汉字手写识别与词典查词应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dariyooo/DaKanji 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 138 --> 142
-    line [140, 139, 141, 141]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 138 --> 143
+    line [140, 139, 141, 142]
 ```
 
-2026-10-31 140 → 2026-12-03 141（+1）
+2026-11-01 140 → 2026-12-04 142（+2）
 
 
 ---

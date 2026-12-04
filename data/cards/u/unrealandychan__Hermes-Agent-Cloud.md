@@ -44,13 +44,13 @@ Bash + Terraform 编写的部署 CLI：通过向导式或 flags 模式将 Hermes
 
 ```mermaid
 xychart-beta
-    title "unrealandychan/Hermes-Agent-Cloud 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "unrealandychan/Hermes-Agent-Cloud 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 28 --> 32
-    line [30, 29, 30, 31]
+    line [30, 29, 30, 31, 31]
 ```
 
-2026-10-31 30 → 2026-12-03 31（+1）
+2026-11-01 30 → 2026-12-04 31（+1）
 
 
 ---

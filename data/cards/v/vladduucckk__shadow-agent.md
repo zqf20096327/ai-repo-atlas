@@ -1,6 +1,6 @@
 # vladduucckk/shadow-agent
 
-⭐ 37 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vladduucckk/shadow-agent) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vladduucckk/shadow-agent) · 个人维护
 
 **给 agent 预设做影子对比与晋升决策门禁的评测 CLI**
 
@@ -40,6 +40,18 @@
 > L38: A **policy gate** turns that into a CI verdict: `PROMOTE` · `CANARY` · `HOLD` · `BLOCK`
 > L173: Malformed JSON fails that step. This is a thin JSON planner loop, not a full multi-agent framework — quality depen
 > L388: - Live path is an OpenAI-compatible **JSON step loop**, not Autogen / LangGraph / native tool-calling.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vladduucckk/shadow-agent 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
+```
+
+2026-12-03 37 → 2026-12-04 38（+1）
 
 
 ---

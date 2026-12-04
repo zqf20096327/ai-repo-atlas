@@ -1,6 +1,6 @@
 # givsk983/MinHarness
 
-⭐ 4 · Rust · 推送 2026-11-27 · [GitHub](https://github.com/givsk983/MinHarness) · 个人维护 · 中文 README
+⭐ 4 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/givsk983/MinHarness) · 个人维护 · 中文 README
 
 **Rooted Android 上的 Rust AI GUI 自动化与 Root/KernelSU 自动化 Harness**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "givsk983/MinHarness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
+    title "givsk983/MinHarness 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-30 3 → 2026-12-03 4（+1）
+2026-11-30 3 → 2026-12-04 4（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jessedi0n/openai-chatgpt-chrome-extension 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "jessedi0n/openai-chatgpt-chrome-extension 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 69 --> 72
-    line [71, 70, 71, 70, 70]
+    line [70, 71, 70, 70]
 ```
 
-2026-10-31 71 → 2026-12-03 70（-1）
+2026-11-01 70 → 2026-12-04 70（+0）
 
 
 ---

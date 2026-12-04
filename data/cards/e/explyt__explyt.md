@@ -1,6 +1,6 @@
 # explyt/explyt
 
-⭐ 25 · 推送 2026-11-11 · [GitHub](https://github.com/explyt/explyt) · [官网](https://explyt.ai) · 组织维护
+⭐ 25 · 推送 2026-12-03 · [GitHub](https://github.com/explyt/explyt) · [官网](https://explyt.ai) · 组织维护
 
 **JetBrains IDE 的 AI 编码代理：调试、重构与测试覆盖率提升**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "explyt/explyt 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 24 --> 27
     line [26, 25, 25]
 ```
 
-2026-10-31 26 → 2026-12-03 25（-1）
+2026-11-01 26 → 2026-12-04 25（-1）
 
 
 ---

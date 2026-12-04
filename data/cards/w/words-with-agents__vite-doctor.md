@@ -1,6 +1,6 @@
 # words-with-agents/vite-doctor
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.onmax.me) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.onmax.me) · 组织维护
 
 **检测 Nuxt/Vue/Vite 项目中 AI agent 交付的框架级 bug**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "words-with-agents/vite-doctor 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "words-with-agents/vite-doctor 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 35 --> 38
-    line [36, 37]
+    line [36, 37, 37]
 ```
 
-2026-12-02 36 → 2026-12-03 37（+1）
+2026-12-02 36 → 2026-12-04 37（+1）
 
 
 ---

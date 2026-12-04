@@ -1,6 +1,6 @@
 # anxkhn/AuraTrips
 
-⭐ 25 · JavaScript · GPL-3.0 · 推送 2026-06-18 · [GitHub](https://github.com/anxkhn/AuraTrips) · [官网](https://auratrips.vercel.app/) · 个人维护
+⭐ 25 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/anxkhn/AuraTrips) · [官网](https://auratrips.vercel.app/) · 个人维护
 
 **面向旅行者的个性化行程生成 Web 应用（RAG+LLM）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anxkhn/AuraTrips 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-31 25 → 2026-12-03 25（+0）
+2026-11-01 25 → 2026-12-04 25（+0）
 
 
 ---

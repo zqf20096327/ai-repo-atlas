@@ -46,13 +46,13 @@ Krishnaswamy Lab（耶鲁）发表的 ICMLW 2023/IEEE CISS 2024 论文官方实�
 
 ```mermaid
 xychart-beta
-    title "ChenLiu-1996/DiffusionSpectralEntropy 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "ChenLiu-1996/DiffusionSpectralEntropy 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

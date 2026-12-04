@@ -1,6 +1,6 @@
 # duanyu/LabelFast
 
-⭐ 88 · Python · 推送 2025-12-07 · [GitHub](https://github.com/duanyu/LabelFast) · [官网](https://modelscope.cn/studios/duanyu/LabelFast/summary) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **中文 NLP 自动标注开源工具：LLM 标注简单样本并给置信度**
 

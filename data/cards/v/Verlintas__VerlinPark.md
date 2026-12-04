@@ -1,6 +1,6 @@
 # Verlintas/VerlinPark
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Verlintas/VerlinPark) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Verlintas/VerlinPark) · 个人维护
 
 **给 agent 团队用的原生 macOS 多智能体开发环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Verlintas/VerlinPark 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-03 3（+0）
+2026-11-28 3 → 2026-12-04 3（+0）
 
 
 ---

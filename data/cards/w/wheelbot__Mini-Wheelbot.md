@@ -1,6 +1,6 @@
 # wheelbot/Mini-Wheelbot
 
-⭐ 49 · C · 推送 2026-09-30 · [GitHub](https://github.com/wheelbot/Mini-Wheelbot) · 组织维护
+⭐ 50 · C · 推送 2026-09-30 · [GitHub](https://github.com/wheelbot/Mini-Wheelbot) · 组织维护
 
 **学习型控制研究的自平衡单轮机器人测试平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wheelbot/Mini-Wheelbot 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 47 --> 50
-    line [49, 48, 49, 49]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 47 --> 51
+    line [49, 48, 49, 50]
 ```
 
-2026-10-31 49 → 2026-12-03 49（+0）
+2026-11-01 49 → 2026-12-04 50（+1）
 
 
 ---

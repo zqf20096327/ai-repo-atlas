@@ -1,10 +1,10 @@
 # mlfoundations/open_clip
 
-⭐ 14,305 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
+⭐ 14,304 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
 
-**CLIP 多模态模型的开源实现：训练与零样本推理库**
+**CLIP 对比学习模型的开源 PyTorch 实现，供训练与零样本推理**
 
-OpenAI CLIP（对比语言-图像预训练）的开源实现，以 PyTorch 库形式提供，另含语言-音频（CLAP）模型及生成式变体。提供预训练模型加载接口（create_model_and_transforms）、零样本 ImageNet 评估、多标签零shot 与 linear probe 脚本，并附完整训练流程（webdataset 数据格式、单进程/分布式训练脚本、FSDP2 与 torch.compile 支持）。要求 Python 3.9+ 与 PyTorch 2.6+；下游分类微调指向其另一仓库 WiSE-FT。
+OpenAI CLIP（对比语言-图像预训练）的开源 PyTorch 实现，另包含 CLAP 语言-音频模型与相关生成模型。提供预训练模型实例化接口（create_model_and_transforms、list_pretrained），支持加载本地路径与 Hugging Face Hub 权重，内置零样本评估、多标签零样本与线性探针辅助脚本，以及多进程训练栈（webdataset 数据、FSDP2、torch.compile）。要求 Python 3.9+ 与 PyTorch 2.6+；下游分类微调指向另一仓库 WiSE-FT。
 
 ## 筛选速览
 
@@ -26,39 +26,40 @@ OpenAI CLIP（对比语言-图像预训练）的开源实现，以 PyTorch 库�
 
 ## 能力要点
 
-- 开源实现 CLIP，并包含 CLAP 语言-音频模型与生成式变体
-- 提供在 LAION-400M/2B、DataComp-1B 等数据集上训练的多种预训练权重
-- 支持零样本评估、linear probe、注意力可视化（Colab 示例）
-- 完整训练栈：webdataset 数据、FSDP2、torch.compile、TrainingTask 封装
+- 提供 CLIP/CLAP 等预训练模型的加载与零样本推理接口
+- 支持 LAION-2B、DataComp-1B 等数据源训练的多组预训练权重
+- 训练栈支持 webdataset、FSDP2、torch.compile 与长度分桶
+- 可选 audio 依赖组（open_clip_torch[audio]）支持旧 CLAP 模型
 
 ## 适用场景
 
-- 加载预训练 CLIP/CLAP 模型做图文或音频-文本嵌入
-- 对 ImageNet 等 38 个数据集做零样本分类评估
-- 自建数据集训练对比学习多模态模型
+- 用预训练 CLIP 模型做图像-文本嵌入与零样本分类
+- 在自建图文对数据上训练对比学习模型
+- 加载本地或 Hugging Face 上的 open_clip 权重做推理
+- 用 CLAP 模型计算音频-文本共享嵌入
 
 ## 场景标签
 
-`多模态` `模型训练` · 领域:感知与多模态
+`模型训练` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L12: Welcome to an open source implementation of OpenAI's CLIP (Contrastive Language-Image Pre-training). OpenCLIP also 
+> L18: Experimental helper scripts for multilabel zero-shot evaluation (`scripts/multilabel_zeroshot.py`) and linear probe
 > L71: OpenCLIP requires Python 3.9+ and PyTorch 2.6+. Python 3.14 and 3.15 have been validated with PyTorch 2.15 for infe
-> L96: We offer a simple model interface to instantiate both pre-trained and untrained models.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mlfoundations/open_clip 星数(近 24 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 14208 --> 14313
-    line [14234, 14236, 14238, 14216, 14247, 14256, 14257, 14261, 14263, 14265, 14266, 14268, 14271, 14276, 14279, 14278, 14281, 14284, 14288, 14293, 14295, 14296, 14299, 14305]
+    line [14236, 14238, 14216, 14247, 14256, 14257, 14261, 14263, 14265, 14266, 14268, 14271, 14276, 14279, 14278, 14281, 14284, 14288, 14293, 14295, 14296, 14299, 14305, 14304]
 ```
 
-2026-10-31 14,234 → 2026-12-03 14,305（+71）
+2026-11-01 14,236 → 2026-12-04 14,304（+68）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `3c6701e24301` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `38ae9a76e451` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # fishercc/aiuistudioapp
 
-⭐ 19 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/fishercc/aiuistudioapp) · [官网](https://aiuistudio.aiaode.com) · 组织维护 · 中文 README
+⭐ 20 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/fishercc/aiuistudioapp) · [官网](https://aiuistudio.aiaode.com) · 组织维护 · 中文 README
 
 **带 AI 助手的 LVGL 嵌入式 GUI 可视化设计工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fishercc/aiuistudioapp 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 17, 18, 19, 19]
+    title "fishercc/aiuistudioapp 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 16 --> 21
+    line [18, 17, 18, 19, 20]
 ```
 
-2026-10-31 17 → 2026-12-03 19（+2）
+2026-11-01 18 → 2026-12-04 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Madhuarvind/AI-powered-Resume-Screener-Bot
 
-⭐ 29 · JavaScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/Madhuarvind/AI-powered-Resume-Screener-Bot) · 个人维护
+⭐ 30 · JavaScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/Madhuarvind/AI-powered-Resume-Screener-Bot) · 个人维护
 
 **招聘方使用的 AI 简历筛选系统：分析评分并检测偏见**
 
@@ -45,12 +45,12 @@ Flask 后端加 React 前端的简历筛选 Web 应用：上传 PDF/DOCX 简历�
 ```mermaid
 xychart-beta
     title "Madhuarvind/AI-powered-Resume-Screener-Bot 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-10-31 29 → 2026-12-03 29（+0）
+2026-11-01 29 → 2026-12-04 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # waw666waw666/RegisterHub
 
-⭐ 441 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
+⭐ 450 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
 
 **账号自动化注册框架：内置 AI Agent 自动为新站点编写适配器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "waw666waw666/RegisterHub 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 385 --> 446
-    line [390, 400, 411, 417, 423, 434, 441]
+    title "waw666waw666/RegisterHub 星数(近 8 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 384 --> 456
+    line [390, 400, 411, 417, 423, 434, 441, 450]
 ```
 
-2026-11-26 390 → 2026-12-03 441（+51）
+2026-11-26 390 → 2026-12-04 450（+60）
 
 
 ---

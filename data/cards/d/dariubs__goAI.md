@@ -1,6 +1,6 @@
 # dariubs/goAI
 
-⭐ 41 · Go · 推送 2026-01-05 · [GitHub](https://github.com/dariubs/goAI) · 个人维护
+⭐ 40 · Go · 推送 2026-01-05 · [GitHub](https://github.com/dariubs/goAI) · 个人维护
 
 **Go 开发者的多 LLM 提供商统一调用库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dariubs/goAI 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
     y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    line [40, 41, 40]
 ```
 
-2026-10-31 40 → 2026-12-03 41（+1）
+2026-11-01 40 → 2026-12-04 40（+0）
 
 
 ---

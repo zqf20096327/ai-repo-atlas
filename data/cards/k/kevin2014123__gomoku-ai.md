@@ -1,6 +1,6 @@
 # kevin2014123/gomoku-ai
 
-⭐ 51 · JavaScript · GPL-3.0 · 推送 2026-07-04 · [GitHub](https://github.com/kevin2014123/gomoku-ai) · [官网](https://kevin2014123.github.io/gomoku-ai/) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · GPL-3.0 · 推送 2026-07-04 · [GitHub](https://github.com/kevin2014123/gomoku-ai) · [官网](https://kevin2014123.github.io/gomoku-ai/) · 个人维护 · 中文 README
 
 **浏览器与安卓可玩的五子棋 AI 对弈游戏，含段位系统**
 
@@ -45,12 +45,12 @@ HTML5/JavaScript 实现的五子棋游戏，内置基于 Minimax 与 Alpha-Beta 
 ```mermaid
 xychart-beta
     title "kevin2014123/gomoku-ai 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 50 --> 65
-    line [64, 53, 52, 51, 51]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 49 --> 65
+    line [64, 53, 52, 51, 50]
 ```
 
-2026-10-31 64 → 2026-12-03 51（-13）
+2026-11-01 64 → 2026-12-04 50（-14）
 
 
 ---

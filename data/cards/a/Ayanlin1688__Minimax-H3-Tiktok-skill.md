@@ -1,6 +1,6 @@
 # Ayanlin1688/Minimax-H3-Tiktok-skill
 
-⭐ 4 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Ayanlin1688/Minimax-H3-Tiktok-skill) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Ayanlin1688/Minimax-H3-Tiktok-skill) · 个人维护
 
 **给跨境电商卖家生成 TikTok 美区带货视频提示词的 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ayanlin1688/Minimax-H3-Tiktok-skill 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-16", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-16 3 → 2026-12-03 4（+1）
+2026-11-16 3 → 2026-12-04 5（+2）
 
 
 ---

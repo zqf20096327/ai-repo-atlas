@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ara-5/Enterprise-Agentic-RAG-Platform 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-03"]
+    title "ara-5/Enterprise-Agentic-RAG-Platform 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-25 12 → 2026-12-03 13（+1）
+2026-11-25 12 → 2026-12-04 13（+1）
 
 
 ---

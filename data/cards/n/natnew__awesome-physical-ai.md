@@ -1,6 +1,6 @@
 # natnew/awesome-physical-ai
 
-⭐ 179 · MDX · MIT · 推送 2026-11-21 · [GitHub](https://github.com/natnew/awesome-physical-ai) · [官网](https://natnew.github.io/awesome-physical-ai/) · 个人维护
+⭐ 180 · MDX · MIT · 推送 2026-11-21 · [GitHub](https://github.com/natnew/awesome-physical-ai) · [官网](https://natnew.github.io/awesome-physical-ai/) · 个人维护
 
 **Physical AI / 具身智能学习资源策展清单（258 条，14 类）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "natnew/awesome-physical-ai 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 166 --> 180
-    line [168, 169, 167, 172, 173, 174, 176, 177, 178, 179, 179]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 166 --> 181
+    line [168, 169, 167, 172, 173, 174, 176, 177, 178, 179, 180]
 ```
 
-2026-10-31 168 → 2026-12-03 179（+11）
+2026-11-01 168 → 2026-12-04 180（+12）
 
 
 ---

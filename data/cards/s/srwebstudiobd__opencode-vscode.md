@@ -41,6 +41,18 @@ SR Web Studio 开发的非官方 VS Code 扩展，在侧边栏提供 OpenCode V2
 > L37: OpenCode stays in charge: models, providers, MCP servers, skills, agents and all configuration come from your OpenC
 > L42: - OpenCode V2 installed, so the `opencode` command works. If it is missing, the panel shows how to install it. You 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srwebstudiobd/opencode-vscode 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `f07470a0b548` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # kai217/Adobe-after-effects-premiere-mcp
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kai217/Adobe-after-effects-premiere-mcp) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/kai217/Adobe-after-effects-premiere-mcp) · 个人维护
 
 **让 Claude/ChatGPT 通过自然语言控制 After Effects、Premiere 与 Illustrator 的 MCP server**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kai217/Adobe-after-effects-premiere-mcp 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    title "kai217/Adobe-after-effects-premiere-mcp 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-03 4（+1）
+2026-11-28 3 → 2026-12-04 4（+1）
 
 
 ---

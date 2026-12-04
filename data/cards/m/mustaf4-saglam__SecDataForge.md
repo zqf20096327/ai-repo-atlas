@@ -1,6 +1,6 @@
 # mustaf4-saglam/SecDataForge
 
-⭐ 3 · Python · 推送 2026-11-27 · [GitHub](https://github.com/mustaf4-saglam/SecDataForge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 LLM 训练者的土耳其语网络安全数据集生成工具**
 

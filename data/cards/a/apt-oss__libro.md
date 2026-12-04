@@ -1,6 +1,6 @@
 # apt-oss/libro
 
-⭐ 400 · Jupyter Notebook · MIT · 推送 2026-02-25 · [GitHub](https://github.com/apt-oss/libro) · [官网](https://apt-oss.github.io/libro) · 组织维护 · 中文 README
+⭐ 399 · Jupyter Notebook · MIT · 推送 2026-02-25 · [GitHub](https://github.com/apt-oss/libro) · [官网](https://apt-oss.github.io/libro) · 组织维护 · 中文 README
 
 **可定制、易集成的 Notebook 方案，含 AI 辅助开发能力**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "apt-oss/libro 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 399 --> 403
-    line [402, 401, 402, 400, 400]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 398 --> 403
+    line [402, 401, 402, 400, 399]
 ```
 
-2026-10-31 402 → 2026-12-03 400（-2）
+2026-11-01 402 → 2026-12-04 399（-3）
 
 
 ---

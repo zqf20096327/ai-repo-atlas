@@ -1,6 +1,6 @@
 # murtaza-nasir/mailr
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/murtaza-nasir/mailr) · [官网](https://murtaza-nasir.github.io/mailr/) · 个人维护
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/murtaza-nasir/mailr) · [官网](https://murtaza-nasir.github.io/mailr/) · 个人维护
 
 **自托管 webmail：邮件存储/日历/任务/笔记加 AI 助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "murtaza-nasir/mailr 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 7, 8]
+    title "murtaza-nasir/mailr 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-27", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 7, 8, 9]
 ```
 
-2026-11-08 4 → 2026-12-03 8（+4）
+2026-11-08 4 → 2026-12-04 9（+5）
 
 
 ---

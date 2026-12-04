@@ -1,6 +1,6 @@
 # jlippp/litesearch
 
-⭐ 27 · Python · 推送 2026-03-22 · [GitHub](https://github.com/jlippp/litesearch) · 个人维护
+⭐ 26 · Python · 推送 2026-03-22 · [GitHub](https://github.com/jlippp/litesearch) · 个人维护
 
 **给消费级 NVIDIA GPU 的自主 LLM 训练实验台（autoresearch 分支）**
 
@@ -45,12 +45,12 @@ autoresearch 的分支，面向 2GB–32GB+ VRAM 的消费级 NVIDIA GPU：让 A
 ```mermaid
 xychart-beta
     title "jlippp/litesearch 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 25 --> 28
+    line [27, 26]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 26（-1）
 
 
 ---

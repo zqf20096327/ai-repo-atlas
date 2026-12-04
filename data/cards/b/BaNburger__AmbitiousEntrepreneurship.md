@@ -1,6 +1,6 @@
 # BaNburger/AmbitiousEntrepreneurship
 
-⭐ 26 · HTML · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/BaNburger/AmbitiousEntrepreneurship) · 个人维护
+⭐ 27 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/BaNburger/AmbitiousEntrepreneurship) · 个人维护
 
 **面向创始人的 AI 时代创业验证开源课程（12 模块）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BaNburger/AmbitiousEntrepreneurship 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 16 --> 27
-    line [20, 17, 23, 26, 26]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 16 --> 28
+    line [20, 17, 23, 26, 27]
 ```
 
-2026-10-31 20 → 2026-12-03 26（+6）
+2026-11-01 20 → 2026-12-04 27（+7）
 
 
 ---

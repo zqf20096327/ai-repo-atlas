@@ -1,6 +1,6 @@
 # worldbank/ai4data
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/worldbank/ai4data) · [官网](https://worldbank.github.io/ai4data/) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/worldbank/ai4data) · [官网](https://worldbank.github.io/ai4data/) · 组织维护
 
 **世界银行项目工具集：用 AI 生产/治理统计数据并让数据可被 AI 使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "worldbank/ai4data 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-30", "2026-12-04"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-10-31 16 → 2026-12-03 15（-1）
+2026-11-01 16 → 2026-12-04 15（-1）
 
 
 ---

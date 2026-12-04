@@ -1,6 +1,6 @@
 # VoidEclipseAI/ReFrameVideo
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/VoidEclipseAI/ReFrameVideo) · 个人维护 · 中文 README
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/VoidEclipseAI/ReFrameVideo) · 个人维护 · 中文 README
 
 **开源视频分层编辑工具：改画面元素后由 AI 重生成整段视频**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "VoidEclipseAI/ReFrameVideo 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 2 --> 14
-    line [3, 4, 13]
+    title "VoidEclipseAI/ReFrameVideo 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 22
+    line [3, 4, 13, 21]
 ```
 
-2026-11-27 3 → 2026-12-03 13（+10）
+2026-11-27 3 → 2026-12-04 21（+18）
 
 
 ---

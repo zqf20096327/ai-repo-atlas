@@ -1,6 +1,6 @@
 # vimrc552/stable-diffusion-forge-fp8
 
-⭐ 140 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vimrc552/stable-diffusion-forge-fp8) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vimrc552/stable-diffusion-forge-fp8) · [官网](https://covenantunion.com/repo-dist.php?tool=stable-diffusion-forge-fp8) · 个人维护
 
 **给 Windows 用户的 Stable Diffusion Forge 免配置整合包下载**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vimrc552/stable-diffusion-forge-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 139 --> 151
-    line [150, 140]
+    title "vimrc552/stable-diffusion-forge-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 62 --> 158
+    line [150, 140, 70]
 ```
 
-2026-12-02 150 → 2026-12-03 140（-10）
+2026-12-02 150 → 2026-12-04 70（-80）
 
 
 ---

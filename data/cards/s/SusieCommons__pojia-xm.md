@@ -1,6 +1,6 @@
 # SusieCommons/pojia-xm
 
-⭐ 18 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SusieCommons/pojia-xm) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SusieCommons/pojia-xm) · 个人维护 · 中文 README
 
 **Windows 工具：替换四个 AI 客户端的内置系统提示词**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SusieCommons/pojia-xm 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    title "SusieCommons/pojia-xm 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 19
-    line [3, 6, 12, 13, 16, 18]
+    line [3, 6, 12, 13, 16, 18, 18]
 ```
 
-2026-11-26 3 → 2026-12-03 18（+15）
+2026-11-26 3 → 2026-12-04 18（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # kasturibuilds/generative-loaders
 
-⭐ 243 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/kasturibuilds/generative-loaders) · [官网](https://generativeloaders.com) · 个人维护
+⭐ 244 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/kasturibuilds/generative-loaders) · [官网](https://generativeloaders.com) · 个人维护
 
 **React 加载态组件库：面向生成式界面的流式文本/占位动画**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kasturibuilds/generative-loaders 星数(近 13 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 209 --> 246
-    line [213, 212, 214, 215, 216, 217, 219, 220, 226, 237, 239, 242, 243]
+    title "kasturibuilds/generative-loaders 星数(近 14 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 209 --> 247
+    line [213, 212, 214, 215, 216, 217, 219, 220, 226, 237, 239, 242, 243, 244]
 ```
 
-2026-10-31 213 → 2026-12-03 243（+30）
+2026-11-01 213 → 2026-12-04 244（+31）
 
 
 ---

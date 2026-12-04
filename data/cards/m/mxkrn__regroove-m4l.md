@@ -1,6 +1,6 @@
 # mxkrn/regroove-m4l
 
-⭐ 37 · Max · 推送 2025-12-23 · [GitHub](https://github.com/mxkrn/regroove-m4l) · [官网](https://koil.re/regroove) · 组织维护
+⭐ 36 · Max · 推送 2025-12-23 · [GitHub](https://github.com/mxkrn/regroove-m4l) · [官网](https://koil.re/regroove) · 组织维护
 
 **Max for Live 设备：用深度学习生成带律动表现力的鼓节奏**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mxkrn/regroove-m4l 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 35 --> 38
+    line [37, 36]
 ```
 
-2026-10-31 37 → 2026-12-03 37（+0）
+2026-11-01 37 → 2026-12-04 36（-1）
 
 
 ---

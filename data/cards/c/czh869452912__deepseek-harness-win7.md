@@ -1,6 +1,6 @@
 # czh869452912/deepseek-harness-win7
 
-⭐ 22 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/czh869452912/deepseek-harness-win7) · [官网](https://github.com/czh869452912/deepseek-harness-win7/releases/latest) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/czh869452912/deepseek-harness-win7) · [官网](https://github.com/czh869452912/deepseek-harness-win7/releases/latest) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Windows 7 Python 移植版，供 Win7 用户运行 AI 编程助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "czh869452912/deepseek-harness-win7 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22]
+    title "czh869452912/deepseek-harness-win7 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 18 --> 25
+    line [19, 20, 21, 22, 24]
 ```
 
-2026-11-25 19 → 2026-12-03 22（+3）
+2026-11-25 19 → 2026-12-04 24（+5）
 
 
 ---

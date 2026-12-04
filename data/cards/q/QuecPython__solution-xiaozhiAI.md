@@ -1,6 +1,6 @@
 # QuecPython/solution-xiaozhiAI
 
-⭐ 56 · Python · 推送 2026-01-08 · [GitHub](https://github.com/QuecPython/solution-xiaozhiAI) · 组织维护 · 中文 README
+⭐ 54 · Python · 推送 2026-01-08 · [GitHub](https://github.com/QuecPython/solution-xiaozhiAI) · 组织维护 · 中文 README
 
 **基于小智平台的 QuecPython AI 语音聊天机方案，面向开发板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QuecPython/solution-xiaozhiAI 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-29", "2026-12-04"]
     y-axis "stars" 51 --> 57
-    line [52, 53, 54, 55, 56, 56]
+    line [52, 53, 54, 55, 56, 54]
 ```
 
-2026-10-31 52 → 2026-12-03 56（+4）
+2026-11-01 52 → 2026-12-04 54（+2）
 
 
 ---

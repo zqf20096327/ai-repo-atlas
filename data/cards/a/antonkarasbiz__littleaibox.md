@@ -1,6 +1,6 @@
 # antonkarasbiz/littleaibox
 
-⭐ 60 · JavaScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/antonkarasbiz/littleaibox) · [官网](https://littleaibox.com) · 个人维护
+⭐ 61 · JavaScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/antonkarasbiz/littleaibox) · [官网](https://littleaibox.com) · 个人维护
 
 **注重隐私的 AI 对话平台：自带密钥、本地保存文件与历史**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "antonkarasbiz/littleaibox 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 58 --> 61
-    line [60, 59, 60, 60]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 58 --> 62
+    line [60, 59, 60, 61]
 ```
 
-2026-10-31 60 → 2026-12-03 60（+0）
+2026-11-01 60 → 2026-12-04 61（+1）
 
 
 ---

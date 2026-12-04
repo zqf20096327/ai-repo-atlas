@@ -1,6 +1,6 @@
 # lastsunday/job-hunting
 
-⭐ 465 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lastsunday/job-hunting) · [官网](https://lastsunday.github.io/job-hunting/) · 个人维护 · 中文 README
+⭐ 466 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lastsunday/job-hunting) · [官网](https://lastsunday.github.io/job-hunting/) · 个人维护 · 中文 README
 
 **增强招聘平台职位浏览的浏览器插件与配套服务端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lastsunday/job-hunting 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 451 --> 466
-    line [454, 452, 458, 460, 461, 462, 463, 465]
+    title "lastsunday/job-hunting 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-28", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 451 --> 467
+    line [454, 452, 458, 460, 461, 462, 463, 465, 466]
 ```
 
-2026-10-31 454 → 2026-12-03 465（+11）
+2026-11-01 454 → 2026-12-04 466（+12）
 
 
 ---

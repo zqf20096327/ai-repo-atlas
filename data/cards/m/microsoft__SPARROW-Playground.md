@@ -1,6 +1,6 @@
 # microsoft/SPARROW-Playground
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-11-12 · [GitHub](https://github.com/microsoft/SPARROW-Playground) · [官网](https://microsoft.github.io/SPARROW-Playground/) · 组织维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/SPARROW-Playground) · [官网](https://microsoft.github.io/SPARROW-Playground/) · 组织维护
 
 **微软生物多样性 AI 工具的实验场：相机陷阱/音频/视频数据上运行检测模型**
 
@@ -47,12 +47,12 @@ Microsoft AI for Good Lab 的 notebook 与脚本草稿仓库（前身为 Pytorch
 ```mermaid
 xychart-beta
     title "microsoft/SPARROW-Playground 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-03"]
+    x-axis ["2026-11-12", "2026-12-04"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-12 17 → 2026-12-03 17（+0）
+2026-11-12 17 → 2026-12-04 17（+0）
 
 
 ---

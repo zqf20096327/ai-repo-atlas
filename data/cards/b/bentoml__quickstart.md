@@ -44,12 +44,12 @@ BentoML 官方快速入门示例工程，演示如何使用来自 Hugging Face M
 ```mermaid
 xychart-beta
     title "bentoml/quickstart 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-31 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # niuniu-869/humanitys-last-math-book
 
-⭐ 16 · Python · CC-BY-SA-4.0 · 推送 2026-11-13 · [GitHub](https://github.com/niuniu-869/humanitys-last-math-book) · 个人维护 · 中文 README
+⭐ 17 · Python · CC-BY-SA-4.0 · 推送 2026-11-13 · [GitHub](https://github.com/niuniu-869/humanitys-last-math-book) · 个人维护 · 中文 README
 
 **从中学数学讲到读懂大模型的开源自学教材（11 册 97 章）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "niuniu-869/humanitys-last-math-book 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-10-31 15 → 2026-12-03 16（+1）
+2026-11-01 15 → 2026-12-04 17（+2）
 
 
 ---

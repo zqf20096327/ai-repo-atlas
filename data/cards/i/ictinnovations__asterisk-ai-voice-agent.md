@@ -1,6 +1,6 @@
 # ictinnovations/asterisk-ai-voice-agent
 
-⭐ 31 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ictinnovations/asterisk-ai-voice-agent) · [官网](https://ictinnovations.com/asterisk-ai-voice-agent-audiosocket-open-source/) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ictinnovations/asterisk-ai-voice-agent) · [官网](https://ictinnovations.com/asterisk-ai-voice-agent-audiosocket-open-source/) · 组织维护
 
 **自托管的 Asterisk AI 电话语音代理边车**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ictinnovations/asterisk-ai-voice-agent 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 24 --> 32
-    line [26, 25, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 24 --> 33
+    line [26, 25, 28, 29, 30, 31, 32]
 ```
 
-2026-10-31 26 → 2026-12-03 31（+5）
+2026-11-01 26 → 2026-12-04 32（+6）
 
 
 ---

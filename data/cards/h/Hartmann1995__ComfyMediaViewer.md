@@ -1,6 +1,6 @@
 # Hartmann1995/ComfyMediaViewer
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Hartmann1995/ComfyMediaViewer) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Hartmann1995/ComfyMediaViewer) · 个人维护 · 中文 README
 
 **给 ComfyUI 出图目录做检索管理的桌面图库工具**
 
@@ -40,6 +40,18 @@
 > L6:  这个工具把你的 ComfyUI 出图目录变成一个能按提示词、模型、日期检索的图库。
 > L119: 设置 → 内容，一个离线小模型在本地过一遍，图片不出这台机器（轻量档单张约 2 ms）。
 > L267: 本项目与 ComfyUI 官方无隶属关系，是独立的第三方工具。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hartmann1995/ComfyMediaViewer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-03 4 → 2026-12-04 5（+1）
 
 
 ---

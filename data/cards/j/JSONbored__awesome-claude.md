@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 309 · MDX · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 个人维护
+⭐ 308 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 个人维护
 
 **Claude 生态资源人工审编目录：1388+ 条 agent/技能/MCP 条目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JSONbored/awesome-claude 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03"]
+    title "JSONbored/awesome-claude 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-04"]
     y-axis "stars" 303 --> 311
-    line [304, 305, 304, 308, 309, 310, 309, 310, 309, 309]
+    line [305, 304, 308, 309, 310, 309, 310, 309, 308]
 ```
 
-2026-10-31 304 → 2026-12-03 309（+5）
+2026-11-01 305 → 2026-12-04 308（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # nuxt-ui-templates/chat-vue
 
-⭐ 103 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nuxt-ui-templates/chat-vue) · [官网](https://chat-vue-template.nuxt.dev) · 组织维护
+⭐ 103 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nuxt-ui-templates/chat-vue) · [官网](https://chat-vue-template.nuxt.dev) · 组织维护
 
 **Vue AI 聊天机器人应用模板，开箱即用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nuxt-ui-templates/chat-vue 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-22", "2026-11-27", "2026-12-03"]
+    title "nuxt-ui-templates/chat-vue 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 100 --> 104
-    line [102, 101, 102, 103]
+    line [102, 101, 102, 103, 103]
 ```
 
-2026-10-31 102 → 2026-12-03 103（+1）
+2026-11-01 102 → 2026-12-04 103（+1）
 
 
 ---

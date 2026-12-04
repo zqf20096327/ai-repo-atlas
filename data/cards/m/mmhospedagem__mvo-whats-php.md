@@ -1,6 +1,6 @@
 # mmhospedagem/mvo-whats-php
 
-⭐ 15 · PHP · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/mmhospedagem/mvo-whats-php) · [官网](https://mmhospedagem.github.io/mvo-whats-php/) · 组织维护
+⭐ 15 · PHP · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/mmhospedagem/mvo-whats-php) · [官网](https://mmhospedagem.github.io/mvo-whats-php/) · 组织维护
 
 **PHP 原生 WhatsApp 协议库：QR 连接、多会话、消息与媒体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mmhospedagem/mvo-whats-php 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 12 --> 16
     line [14, 13, 15, 15]
 ```
 
-2026-10-31 14 → 2026-12-03 15（+1）
+2026-11-01 14 → 2026-12-04 15（+1）
 
 
 ---

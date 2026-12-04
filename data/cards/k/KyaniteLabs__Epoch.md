@@ -42,6 +42,18 @@
 > L48: MCP (Model Context Protocol) is how AI assistants like Claude connect to external tools. Think of it like a plugin 
 > L55: claude mcp add epoch -- npx -y @kyanitelabs/epoch@0.8.0
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KyaniteLabs/Epoch 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a8101f0c976e` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L3: A single-binary LLM proxy that connects coding assistants and AI agents to local and upstream models. Translates bet
 > L13: - **Protocol translation** — Claude Code speaks Anthropic Messages. Codex speaks OpenAI Responses. Your vLLM speaks
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eidonix-ai/go-llm-proxy 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-12-03 44 → 2026-12-04 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `e4b687a17afc` · [字段定义](../../DATASET.md)*

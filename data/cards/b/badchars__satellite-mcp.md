@@ -1,6 +1,6 @@
 # badchars/satellite-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/badchars/satellite-mcp) · [官网](https://www.npmjs.com/package/satellite-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/badchars/satellite-mcp) · [官网](https://www.npmjs.com/package/satellite-mcp) · 个人维护
 
 **面向 AI 客户端的开源地理空间情报 MCP 服务器（171 工具）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "badchars/satellite-mcp 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-20", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-20 10 → 2026-12-03 10（+0）
+2026-11-20 10 → 2026-12-04 11（+1）
 
 
 ---

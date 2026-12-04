@@ -1,6 +1,6 @@
 # ls1intum/Pyris
 
-⭐ 12 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/ls1intum/Pyris) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/ls1intum/Pyris) · 组织维护
 
 **为学习平台 Artemis 接入多种 LLM 的中间层微服务**
 
@@ -45,12 +45,12 @@ Pyris 是连接 Artemis 教学平台与多个大语言模型的中间系统，�
 ```mermaid
 xychart-beta
     title "ls1intum/Pyris 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-31 12 → 2026-12-03 12（+0）
+2026-11-01 12 → 2026-12-04 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Donglai-Wang/scholar-board
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
+⭐ 136 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
 
 **给国际高中生的 Canvas 学习桌面应用：成绩课表笔记升学一站管理**
 
@@ -40,6 +40,18 @@
 
 > L25: Scholar Board 把这些放在一起，再让 AI 帮你行动：整理通知、整理笔记、出题、分析错题、排复习、规划升学。
 > L59: Scholar AI 是一个能调用 11 个工具的智能体：先查你的课表、待办、成绩、笔记、薄弱点和升学档案，再回答。需要新增待办、安排复习时段或加入路线图时，它只给出建议卡片，**你点确认后才会写入**。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Donglai-Wang/scholar-board 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 41 --> 144
+    line [49, 136]
+```
+
+2026-12-03 49 → 2026-12-04 136（+87）
 
 
 ---

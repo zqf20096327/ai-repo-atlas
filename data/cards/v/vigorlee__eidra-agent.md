@@ -1,6 +1,6 @@
 # vigorlee/eidra-agent
 
-⭐ 90 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/vigorlee/eidra-agent) · 个人维护 · 中文 README
+⭐ 89 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/vigorlee/eidra-agent) · 个人维护 · 中文 README
 
 **面向角色扮演、持久记忆与对抗评测的智能体 CLI 原型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vigorlee/eidra-agent 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
     y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    line [89, 90, 89]
 ```
 
-2026-10-31 89 → 2026-12-03 90（+1）
+2026-11-01 89 → 2026-12-04 89（+0）
 
 
 ---

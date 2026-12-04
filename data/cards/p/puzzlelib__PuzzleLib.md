@@ -1,6 +1,6 @@
 # puzzlelib/PuzzleLib
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/puzzlelib/PuzzleLib) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/puzzlelib/PuzzleLib) · 组织维护
 
 **Python 深度学习框架，支持 NVIDIA/AMD GPU 与多种 CPU 后端**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "puzzlelib/PuzzleLib 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-03"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-02", "2026-12-04"]
+    y-axis "stars" 54 --> 57
+    line [56, 55]
 ```
 
-2026-11-02 56 → 2026-12-03 56（+0）
+2026-11-02 56 → 2026-12-04 55（-1）
 
 
 ---

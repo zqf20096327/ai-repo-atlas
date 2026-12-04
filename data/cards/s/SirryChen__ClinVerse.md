@@ -33,13 +33,25 @@
 
 ## 场景标签
 
- · 领域:医疗 AI/agent 训练评估环境
+`多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: ClinVerse is an EHR-grounded multi-agent environment for training and evaluating medical agents through multi-turn c
 > L92: Select another implementation with `--agent my_package.my_agent:MyAgent`. The evaluator writes trajectories, per-ca
 > L105: A trainer implements `context(episode)`, `update(record)` and `save(path)`. It receives the presentation and tools
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SirryChen/ClinVerse 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
 
 
 ---

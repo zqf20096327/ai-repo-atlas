@@ -46,12 +46,12 @@ CoRL 2025 论文配套代码库：将 VLA 模型 FFN 值向量投影到词汇空
 ```mermaid
 xychart-beta
     title "Physical-AI-Safety-Institute/mechanistic-steering-vlas 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 18 --> 22
     line [19, 21, 21]
 ```
 
-2026-10-31 19 → 2026-12-03 21（+2）
+2026-11-01 19 → 2026-12-04 21（+2）
 
 
 ---

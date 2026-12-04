@@ -44,13 +44,13 @@ Hermes Agent 的插件+技能（SKILL.md），把 Hermes 变成本地编码代�
 
 ```mermaid
 xychart-beta
-    title "xuyang-liu16/hermes-code-bridge 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    title "xuyang-liu16/hermes-code-bridge 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-03", "2026-12-04"]
     y-axis "stars" 40 --> 44
-    line [41, 42, 43]
+    line [41, 42, 43, 43]
 ```
 
-2026-10-31 41 → 2026-12-03 43（+2）
+2026-11-01 41 → 2026-12-04 43（+2）
 
 
 ---

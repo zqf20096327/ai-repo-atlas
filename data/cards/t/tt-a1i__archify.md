@@ -1,16 +1,16 @@
 # tt-a1i/archify
 
-⭐ 102,339 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ 102,851 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
 
-**把想法或代码库变成交互式图表的 Agent Skill**
+**AI 编码代理的图表技能：把想法/代码库生成交互式图表**
 
-一个面向编程 Agent 的 Skill：用户向 Agent（Claude Code、Codex、Cursor、OpenCode 等）描述想法、问题或让其读取代码库，Archify 生成可交互的单文件 HTML 图表或单页答案页。支持 10 种图表类型、4 种风格的 explainer 页、架构诊断（依赖环、耦合模块、复杂度热点，覆盖 JS/TS、Python、Java、Go、Rust、C/C++）、1080p 故事视频导出与 PR/MR 讲解。输出为自包含 HTML，浏览器打开即可交互，无需安装 Archify。Apache 2.0 许可。
+一个面向 Claude Code、Codex、Cursor 等 AI 编码代理的 Agent Skill：用户向代理描述想法或让其读取仓库，Archify 生成可交互探索的独立 HTML 输出。功能包括 10 种图表类型、4 种风格的单页解答（Explainer）、架构诊断（依赖环、耦合模块、复杂度热点，支持 JS/TS、Python、Java、Go、Rust、C/C++）、1080p 故事视频导出与 PR/MR 讲解。输出为自包含 HTML，查看无需安装 Archify。Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,39 +26,40 @@
 
 ## 能力要点
 
-- 10 种图表类型与 4 种风格的单页答案（explainer）
-- 架构诊断：依赖环、耦合、复杂度热点，支持 6 类语言，输出离线 HTML
-- 故事视频导出 1080p/60fps（WebM/MP4）与 PR/MR 图上标注
-- 输出为自包含 HTML，查看无需安装
+- 10 种图表类型与 4 种风格的单页解答输出为独立 HTML
+- 架构诊断：依赖循环、耦合模块、复杂度热点，支持 JS/TS、Python、Java、Go、Rust、C/C++
+- 故事模式可导出 1080p 60fps 视频（WebM/MP4）
+- PR/MR 讲解：在图上标记变更并附到 GitHub PR 或 GitLab MR
 
 ## 适用场景
 
-- 让 Agent 读取仓库生成带来源引用的架构图
-- 排查 API 延迟等问题并得到单页诊断报告
-- 为 PR 生成图上标注的变更讲解
-- 把旅行计划等想法做成可交互页面分享
+- 让 AI 代理读取仓库生成带来源的架构图
+- 分析模块耦合、依赖环与复杂度热点并生成修复任务
+- 把 Pull Request 变更讲解附到代码评审中
+- 把旅行计划、学习地图等想法做成可分享的交互页面
 
 ## 场景标签
 
-`代码审查` `代码生成` · 领域:编码与开发
+ · 领域:开发者工具/AI 代理技能
 
 ## 证据(README 行号)
 
-> L3:  Turn anything you want to understand, plan, or share into an interactive visual.
-> L9:  Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive H
+> L7:  Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans 
+> L28:  Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot
+> L144: **Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tt-a1i/archify 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 87271 --> 103708
-    line [91787, 92085, 92340, 88640, 94683, 95353, 95610, 95890, 96197, 96419, 96726, 97158, 97463, 97722, 98025, 98299, 98560, 98767, 99124, 99898, 100540, 100945, 101200, 101424, 101864, 102339]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 87219 --> 104272
+    line [92085, 92340, 88640, 94683, 95353, 95610, 95890, 96197, 96419, 96726, 97158, 97463, 97722, 98025, 98299, 98560, 98767, 99124, 99898, 100540, 100945, 101200, 101424, 101864, 102339, 102851]
 ```
 
-2026-10-31 91,787 → 2026-12-03 102,339（+10,552）
+2026-11-01 92,085 → 2026-12-04 102,851（+10,766）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c0bb2f1bc160` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `19237eeaea82` · [字段定义](../../DATASET.md)*

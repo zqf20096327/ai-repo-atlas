@@ -1,6 +1,6 @@
 # Agents4Academia-AI/prior
 
-⭐ 15 · HTML · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Agents4Academia-AI/prior) · [官网](https://agents4academia.github.io) · 组织维护
+⭐ 16 · HTML · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Agents4Academia-AI/prior) · [官网](https://agents4academia.github.io) · 组织维护
 
 **读取原始文献构建可审计贡献图谱的 agentic 系统，面向科研人员**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Agents4Academia-AI/prior 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 16（+1）
 
 
 ---

@@ -46,13 +46,13 @@ GDG DevFest Warsaw 2026 的 45 分钟动手 workshop 教程：参与者从模板
 
 ```mermaid
 xychart-beta
-    title "burnjohn/ai-code-reviewer-workshop 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03"]
+    title "burnjohn/ai-code-reviewer-workshop 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-11-22 5 → 2026-12-03 8（+3）
+2026-11-22 5 → 2026-12-04 8（+3）
 
 
 ---

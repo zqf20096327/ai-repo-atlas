@@ -46,13 +46,13 @@ reliquary-tc 是一个面向 Obsidian vault 的 Model Context Protocol 服务器
 
 ```mermaid
 xychart-beta
-    title "The-40-Thieves/reliquary-tc 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    title "The-40-Thieves/reliquary-tc 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 14 --> 19
-    line [15, 17, 18]
+    line [15, 17, 18, 18]
 ```
 
-2026-11-30 15 → 2026-12-03 18（+3）
+2026-11-30 15 → 2026-12-04 18（+3）
 
 
 ---

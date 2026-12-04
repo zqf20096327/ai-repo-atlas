@@ -1,6 +1,6 @@
 # margrop/wrong-notebook
 
-⭐ 714 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/margrop/wrong-notebook) · [官网](https://wrong-notebook.margrop.net) · 个人维护 · 中文 README
+⭐ 721 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/margrop/wrong-notebook) · [官网](https://wrong-notebook.margrop.net) · 个人维护 · 中文 README
 
 **给学生/家长的 AI 错题本：拍照识题、讲解、复习与组卷**
 
@@ -40,6 +40,18 @@
 > L13: 一个基于 AI 的智能错题管理系统：拍照或输入题目后，由 AI 识别、解答、打知识点标签并评定难度，支持错题本管理、举一反三练习、组卷打印和掌握程度跟踪。
 > L21: - **🤖 AI 识题与讲解**：拍照、截图或输入文字，AI 识别题目、生成答案和解析，分析错因，打知识点标签并评定 1～5 星难度。
 > L167: - **🛡️ AI 数据授权**：每个账号首次使用前会看到授权说明，列出发送给第三方 AI 服务商的数据和当前服务商，同意后才会发送；不同意时 AI 功能不可用，其他功能照常使用，可在「设置 → 账户」中随时撤回。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "margrop/wrong-notebook 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 713 --> 722
+    line [714, 721]
+```
+
+2026-12-03 714 → 2026-12-04 721（+7）
 
 
 ---

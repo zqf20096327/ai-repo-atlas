@@ -1,6 +1,6 @@
 # lucidrains/attention-contact-planning
 
-⭐ 24 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/lucidrains/attention-contact-planning) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/lucidrains/attention-contact-planning) · 个人维护
 
 **ETH 论文的注意力接触规划 PyTorch 实现，wip**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/attention-contact-planning 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 25
-    line [10, 14, 15, 16, 19, 21, 22, 23, 24, 24]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 9 --> 26
+    line [10, 14, 15, 16, 19, 21, 22, 23, 24, 25]
 ```
 
-2026-10-29 10 → 2026-12-03 24（+14）
+2026-10-30 10 → 2026-12-04 25（+15）
 
 
 ---

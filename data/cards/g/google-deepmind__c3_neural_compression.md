@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/c3_neural_compression 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-10-31 105 → 2026-12-03 105（+0）
+2026-11-01 105 → 2026-12-04 105（+0）
 
 
 ---

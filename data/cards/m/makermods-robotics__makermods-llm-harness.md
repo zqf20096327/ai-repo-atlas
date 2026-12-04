@@ -40,6 +40,18 @@
 > L3: Let a coding agent drive a MakerMods arm (Metal or Maker), on real hardware or in a simulator.
 > L84: |A coding agent (Claude Code, Codex) runs the CLI|`llm-harness py` and `llm-harness op` against `llm-harness serve`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "makermods-robotics/makermods-llm-harness 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-03 15 → 2026-12-04 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `1e728e0528b6` · [字段定义](../../DATASET.md)*

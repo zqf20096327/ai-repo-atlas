@@ -1,6 +1,6 @@
 # void-whiskers/engram
 
-⭐ 3 · Markdown · MIT · 推送 2026-11-26 · [GitHub](https://github.com/void-whiskers/engram) · 个人维护
+⭐ 4 · Markdown · MIT · 推送 2026-11-26 · [GitHub](https://github.com/void-whiskers/engram) · 个人维护
 
 **给个人与其 AI agent 共用的 git 版控第二大脑知识库模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "void-whiskers/engram 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-12-03 3（+0）
+2026-11-27 3 → 2026-12-04 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlliotTech/ham-exam-web
 
-⭐ 343 · TypeScript · 推送 2026-10-20 · [GitHub](https://github.com/AlliotTech/ham-exam-web) · [官网](https://ham-exam.iots.vip) · 个人维护 · 中文 README
+⭐ 344 · TypeScript · 推送 2026-10-20 · [GitHub](https://github.com/AlliotTech/ham-exam-web) · [官网](https://ham-exam.iots.vip) · 个人维护 · 中文 README
 
 **业余无线电执照考试模拟应用，A/B/C 类题库练习与模拟**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlliotTech/ham-exam-web 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 340 --> 344
-    line [341, 342, 341, 343, 343]
+    title "AlliotTech/ham-exam-web 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 340 --> 345
+    line [342, 341, 343, 344]
 ```
 
-2026-10-31 341 → 2026-12-03 343（+2）
+2026-11-01 342 → 2026-12-04 344（+2）
 
 
 ---

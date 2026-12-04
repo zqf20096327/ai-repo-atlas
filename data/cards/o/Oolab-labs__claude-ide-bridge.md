@@ -1,6 +1,6 @@
 # Oolab-labs/claude-ide-bridge
 
-⭐ 38 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/Oolab-labs/claude-ide-bridge) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/Oolab-labs/claude-ide-bridge) · 组织维护
 
 **已迁移仓库：原为 Claude Code 提供 IDE 集成的 MCP 桥接**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Oolab-labs/claude-ide-bridge 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
     y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    line [37, 38, 37]
 ```
 
-2026-10-31 37 → 2026-12-03 38（+1）
+2026-11-01 37 → 2026-12-04 37（+0）
 
 
 ---

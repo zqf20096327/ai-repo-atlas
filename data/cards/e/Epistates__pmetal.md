@@ -1,6 +1,6 @@
 # Epistates/pmetal
 
-⭐ 338 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Epistates/pmetal) · [官网](https://pmetal.io) · 个人维护
+⭐ 339 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Epistates/pmetal) · [官网](https://pmetal.io) · 个人维护
 
 **Apple Silicon 本地 LLM 训练推理框架，Rust 编写**
 
@@ -46,13 +46,13 @@ PMetal 是面向 Apple Silicon 的 Rust 框架，通过 MLX 与自有 Metal 内�
 
 ```mermaid
 xychart-beta
-    title "Epistates/pmetal 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 329 --> 339
-    line [331, 330, 332, 333, 334, 333, 334, 336, 337, 338]
+    title "Epistates/pmetal 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 329 --> 340
+    line [331, 330, 332, 333, 334, 333, 334, 336, 337, 338, 339]
 ```
 
-2026-10-31 331 → 2026-12-03 338（+7）
+2026-11-01 331 → 2026-12-04 339（+8）
 
 
 ---

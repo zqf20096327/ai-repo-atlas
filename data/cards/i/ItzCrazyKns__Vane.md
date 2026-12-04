@@ -1,10 +1,10 @@
 # ItzCrazyKns/Vane
 
-⭐ 38,395 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ItzCrazyKns/Vane) · 个人维护
+⭐ 38,398 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ItzCrazyKns/Vane) · 个人维护
 
-**自托管的 AI 答问搜索引擎，本地运行并带引用来源**
+**自托管隐私优先 AI 搜索问答引擎，带引用来源**
 
-Vane 是一个注重隐私的 AI 答问引擎，可完全运行在用户自己的硬件上。它通过 SearxNG 聚合多个搜索引擎结果（支持网页、讨论、学术论文来源），接入本地 LLM（Ollama、OpenAI 兼容服务器、Lemonade）或云服务商（OpenAI、Claude、Groq、Gemini），生成带引用来源的回答。功能包括文件上传问答（PDF/文本/图片）、图片与视频搜索、域名限定搜索、天气/股价等小组件、搜索历史本地保存，并提供 API 供开发者集成。Docker 镜像内置 SearxNG，也支持 npm 从源码运行。
+运行在自有硬件上的隐私优先 AI 问答引擎：基于 SearxNG 聚合多搜索引擎结果，结合本地 LLM（Ollama）或云服务生成带引用来源的回答，数据保存在本地。功能覆盖网页/学术/讨论三种来源、图片与视频搜索、文件上传问答（PDF/文本/图片）、限定域名搜索、天气与计算等小组件、本地搜索历史。提供 Docker 镜像（含捆绑 SearxNG 的完整版与接入自有 SearxNG 的 slim 版）、源码构建，以及供开发者集成的 API。
 
 ## 筛选速览
 
@@ -26,40 +26,40 @@ Vane 是一个注重隐私的 AI 答问引擎，可完全运行在用户自己�
 
 ## 能力要点
 
-- 基于 SearxNG 的网页/讨论/学术搜索，回答带引用来源
-- 支持本地 LLM（Ollama）与多家云服务商，可混合搭配模型
-- 文件上传问答：PDF、文本、图片
-- 提供 API 与浏览器搜索引擎快捷方式接入
+- 三种搜索模式（Speed/Balanced/Quality）与网页/学术/讨论来源选择
+- 支持本地 LLM（Ollama）与 OpenAI、Claude、Gemini、Groq 等云服务商
+- 文件上传问答（PDF、文本、图片）与限定域名搜索
+- 提供面向开发者的 API 与浏览器搜索栏集成方式
 
 ## 适用场景
 
-- 在自有硬件上自托管一个带引用来源的问答搜索引擎
-- 用本地 LLM 保持搜索查询隐私
-- 将搜索引擎集成到自己的应用中
-- 把浏览器搜索栏切换为自托管 AI 搜索
+- 在本地私有部署一个带引用来源的 AI 搜索引擎
+- 上传文档并就内容提问
+- 替换浏览器默认搜索引擎进行隐私搜索
+- 通过 API 将搜索问答能力集成到自己的应用
 
 ## 场景标签
 
-`语义搜索` `文档问答` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: Vane is a **privacy-focused AI answering engine** that runs entirely on your own hardware. It combines knowledge fr
-> L19: 🤖 **Support for all major AI providers** - Use local LLMs through Ollama or connect to OpenAI, Anthropic Claude, Go
-> L27: 🔍 **Web search powered by SearxNG** - Access multiple search engines while keeping your identity private. Support f
+> L13: Vane is a **privacy-focused AI answering engine** that runs entirely on your own hardware. It combines knowledge fr
+> L29: 🔍 **Web search powered by SearxNG** - Access multiple search engines while keeping your identity private. Support f
+> L193: ## Using Vane's API
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ItzCrazyKns/Vane 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 37624 --> 38465
-    line [37860, 37890, 37945, 37694, 38080, 38151, 38165, 38188, 38195, 38210, 38217, 38226, 38235, 38251, 38261, 38270, 38278, 38289, 38299, 38314, 38329, 38334, 38347, 38358, 38370, 38395]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 37624 --> 38468
+    line [37890, 37945, 37694, 38080, 38151, 38165, 38188, 38195, 38210, 38217, 38226, 38235, 38251, 38261, 38270, 38278, 38289, 38299, 38314, 38329, 38334, 38347, 38358, 38370, 38395, 38398]
 ```
 
-2026-10-31 37,860 → 2026-12-03 38,395（+535）
+2026-11-01 37,890 → 2026-12-04 38,398（+508）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `a35e63bfb4d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `17b3d3b3223e` · [字段定义](../../DATASET.md)*

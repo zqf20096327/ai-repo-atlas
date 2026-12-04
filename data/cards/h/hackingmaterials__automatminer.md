@@ -38,6 +38,18 @@ automatminer 是一个材料性质自动预测引擎，从给定材料数据自�
 > L3: automatminer is an automatic prediction engine for materials properties.
 > L28: `automatminer` is `pip` installable. Please use versions `1.0.0` forward.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hackingmaterials/automatminer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 177 --> 179
+    line [178, 178]
+```
+
+2026-12-03 178 → 2026-12-04 178（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `0e2c35dcdf30` · [字段定义](../../DATASET.md)*

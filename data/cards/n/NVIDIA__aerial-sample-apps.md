@@ -1,6 +1,6 @@
 # NVIDIA/aerial-sample-apps
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/NVIDIA/aerial-sample-apps) · 组织维护
+⭐ 28 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/aerial-sample-apps) · 组织维护
 
 **NVIDIA AI Aerial 平台的示例应用与参考实现集合**
 
@@ -45,12 +45,12 @@ NVIDIA 维护的开源仓库，收录基于 AI Aerial 平台的示例应用与�
 ```mermaid
 xychart-beta
     title "NVIDIA/aerial-sample-apps 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-04"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-10-30 27 → 2026-12-03 28（+1）
+2026-10-31 27 → 2026-12-04 28（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hailo-ai/tappas
 
-⭐ 205 · C++ · LGPL-2.1 · 推送 2026-10-26 · [GitHub](https://github.com/hailo-ai/tappas) · [官网](http://hailo.ai/) · 组织维护
+⭐ 205 · C++ · LGPL-2.1 · 推送 2026-12-03 · [GitHub](https://github.com/hailo-ai/tappas) · [官网](http://hailo.ai/) · 组织维护
 
 **面向 Hailo 设备的视频 AI 管线构建基础设施**
 
@@ -46,12 +46,12 @@ Hailo TAPPAS 是 Hailo 的应用构建基础设施，提供管线元素与预训
 ```mermaid
 xychart-beta
     title "hailo-ai/tappas 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 203 --> 206
     line [204, 205, 205]
 ```
 
-2026-10-31 204 → 2026-12-03 205（+1）
+2026-11-01 204 → 2026-12-04 205（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Luckolite/Sheet-Music-Recognition
 
-⭐ 12 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Luckolite/Sheet-Music-Recognition) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 组织维护
+⭐ 13 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Luckolite/Sheet-Music-Recognition) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 组织维护
 
 **离线乐谱识别工具：将乐谱图像/PDF转为 MusicXML、MIDI 等格式**
 
@@ -40,6 +40,18 @@
 > L3: Convert sheet-music images and scanned PDFs to **MusicXML, MIDI, JSON, MP3 and engraved PDF**
 > L5: model weights, a Java decoder and a Python API and command-line tool, available
 > L98: The Python reader runs bundled-model OCR automatically on images and scanned PDFs.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Luckolite/Sheet-Music-Recognition 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-03 12 → 2026-12-04 13（+1）
 
 
 ---

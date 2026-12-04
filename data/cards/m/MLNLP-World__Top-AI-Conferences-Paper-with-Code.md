@@ -1,6 +1,6 @@
 # MLNLP-World/Top-AI-Conferences-Paper-with-Code
 
-⭐ 2,732 · 推送 2026-11-19 · [GitHub](https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code) · 组织维护 · 中文 README
+⭐ 2,734 · 推送 2026-11-19 · [GitHub](https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code) · 组织维护 · 中文 README
 
 **AI 顶会论文与开源代码的配对整理清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "MLNLP-World/Top-AI-Conferences-Paper-with-Code 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 2719 --> 2733
-    line [2722, 2723, 2720, 2724, 2725, 2726, 2728, 2729, 2731, 2732]
+    title "MLNLP-World/Top-AI-Conferences-Paper-with-Code 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2719 --> 2735
+    line [2722, 2723, 2720, 2724, 2725, 2726, 2728, 2729, 2731, 2732, 2734]
 ```
 
-2026-10-31 2,722 → 2026-12-03 2,732（+10）
+2026-11-01 2,722 → 2026-12-04 2,734（+12）
 
 
 ---

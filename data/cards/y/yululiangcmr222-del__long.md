@@ -1,6 +1,6 @@
 # yululiangcmr222-del/long
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yululiangcmr222-del/long) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yululiangcmr222-del/long) · [官网](https://yululiangcmr222-del.github.io/long/) · 个人维护 · 中文 README
 
 **本地优先的编程 agent，接 OpenAI 兼容模型做文件编辑与 Bash 执行**
 
@@ -40,6 +40,18 @@ Long 是一个运行在用户本机的 TypeScript 编码 agent，提供终端 CL
 > L11: Long is a TypeScript coding agent that runs on your machine. Open a project in the web or desktop client, connect a
 > L16: - **Bring your own model:** connect a tool-capable OpenAI Chat Completions-compatible provider.
 > L34: Long supports the **OpenAI Chat Completions** protocol. Choose a model that supports tool calls; a successful model
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yululiangcmr222-del/long 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-03 7 → 2026-12-04 7（+0）
 
 
 ---

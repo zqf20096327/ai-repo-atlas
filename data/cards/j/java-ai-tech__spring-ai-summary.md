@@ -1,6 +1,6 @@
 # java-ai-tech/spring-ai-summary
 
-⭐ 375 · Java · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/java-ai-tech/spring-ai-summary) · [官网](http://www.glmapper.com/) · 个人维护 · 中文 README
+⭐ 377 · Java · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/java-ai-tech/spring-ai-summary) · [官网](http://www.glmapper.com/) · 个人维护 · 中文 README
 
 **Spring AI 框架的模块化示例工程与学习资源集合**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "java-ai-tech/spring-ai-summary 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-03"]
+    title "java-ai-tech/spring-ai-summary 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 371 --> 378
-    line [373, 372, 374, 375, 376, 377, 376, 375]
+    line [373, 372, 374, 375, 376, 377, 376, 375, 377]
 ```
 
-2026-10-31 373 → 2026-12-03 375（+2）
+2026-11-01 373 → 2026-12-04 377（+4）
 
 
 ---

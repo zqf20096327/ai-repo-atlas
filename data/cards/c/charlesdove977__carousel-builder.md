@@ -1,6 +1,6 @@
 # charlesdove977/carousel-builder
 
-⭐ 49 · MIT · 推送 2026-10-23 · [GitHub](https://github.com/charlesdove977/carousel-builder) · 个人维护
+⭐ 48 · MIT · 推送 2026-10-23 · [GitHub](https://github.com/charlesdove977/carousel-builder) · 个人维护
 
 **在 Claude Code 内端到端生成品牌化 Instagram 轮播图文的命令插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "charlesdove977/carousel-builder 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-29", "2026-12-04"]
     y-axis "stars" 43 --> 50
-    line [47, 44, 47, 48, 49, 49]
+    line [47, 44, 47, 48, 49, 48]
 ```
 
-2026-10-31 47 → 2026-12-03 49（+2）
+2026-11-01 47 → 2026-12-04 48（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlcommons/storage
 
-⭐ 210 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/mlcommons/storage) · [官网](https://mlcommons.org/en/groups/research-storage/) · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/mlcommons/storage) · [官网](https://mlcommons.org/en/groups/research-storage/) · 组织维护
 
 **MLPerf 存储基准套件：评测支撑 ML 工作负载的存储系统性能**
 
@@ -45,12 +45,12 @@ MLCommons 维护的存储基准套件，用 mlpstorage CLI 与基于 DLIO 的 I/
 ```mermaid
 xychart-beta
     title "mlcommons/storage 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 206 --> 211
-    line [208, 207, 208, 209, 210, 210]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 206 --> 212
+    line [208, 207, 208, 209, 210, 211]
 ```
 
-2026-10-31 208 → 2026-12-03 210（+2）
+2026-11-01 208 → 2026-12-04 211（+3）
 
 
 ---

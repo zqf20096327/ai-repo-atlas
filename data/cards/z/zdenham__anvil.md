@@ -1,6 +1,6 @@
 # zdenham/anvil
 
-⭐ 89 · TypeScript · MIT · 推送 2026-03-31 · [GitHub](https://github.com/zdenham/anvil) · [官网](https://www.anvil.fm) · 个人维护
+⭐ 90 · TypeScript · MIT · 推送 2026-03-31 · [GitHub](https://github.com/zdenham/anvil) · [官网](https://www.anvil.fm) · 个人维护
 
 **管理多个编码 agent 并行工作的桌面 IDE**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zdenham/anvil 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 88 --> 90
-    line [89, 89]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 88 --> 91
+    line [89, 90]
 ```
 
-2026-10-31 89 → 2026-12-03 89（+0）
+2026-11-01 89 → 2026-12-04 90（+1）
 
 
 ---

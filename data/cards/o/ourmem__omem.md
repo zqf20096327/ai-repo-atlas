@@ -1,6 +1,6 @@
 # ourmem/omem
 
-⭐ 175 · Rust · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/ourmem/omem) · [官网](https://ourmem.ai) · 组织维护 · 中文 README
+⭐ 176 · Rust · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/ourmem/omem) · [官网](https://ourmem.ai) · 组织维护 · 中文 README
 
 **给 AI agent 用的跨会话共享持久记忆服务，含自托管与托管版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ourmem/omem 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 171 --> 176
-    line [173, 172, 173, 174, 175, 175]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 171 --> 177
+    line [173, 172, 173, 174, 175, 176]
 ```
 
-2026-10-31 173 → 2026-12-03 175（+2）
+2026-11-01 173 → 2026-12-04 176（+3）
 
 
 ---

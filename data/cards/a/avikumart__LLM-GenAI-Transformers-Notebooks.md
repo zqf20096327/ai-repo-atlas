@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "avikumart/LLM-GenAI-Transformers-Notebooks 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 137 --> 139
     line [138, 138]
 ```
 
-2026-10-31 138 → 2026-12-03 138（+0）
+2026-11-01 138 → 2026-12-04 138（+0）
 
 
 ---

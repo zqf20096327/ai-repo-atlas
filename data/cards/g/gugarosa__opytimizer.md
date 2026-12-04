@@ -1,6 +1,6 @@
 # gugarosa/opytimizer
 
-⭐ 632 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/gugarosa/opytimizer) · [官网](https://github.com/recogna-lab/opytimizer) · 组织维护
+⭐ 632 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/gugarosa/opytimizer) · [官网](https://github.com/recogna-lab/opytimizer) · 组织维护
 
 **自然启发的元启发式优化算法 Python 库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "gugarosa/opytimizer 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-20", "2026-12-04"]
     y-axis "stars" 631 --> 634
     line [632, 633, 632, 632]
 ```
 
-2026-10-31 632 → 2026-12-03 632（+0）
+2026-11-01 632 → 2026-12-04 632（+0）
 
 
 ---

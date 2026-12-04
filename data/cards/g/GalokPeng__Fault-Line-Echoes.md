@@ -1,6 +1,6 @@
 # GalokPeng/Fault-Line-Echoes
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/GalokPeng/Fault-Line-Echoes) · [官网](https://fault-line-echoes.vercel.app) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/GalokPeng/Fault-Line-Echoes) · [官网](https://fault-line-echoes.vercel.app) · 个人维护 · 中文 README
 
 **浏览器 3D 冒险游戏及供 agent 构建自有游戏世界的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GalokPeng/Fault-Line-Echoes 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-22 3 → 2026-12-03 4（+1）
+2026-11-22 3 → 2026-12-04 5（+2）
 
 
 ---

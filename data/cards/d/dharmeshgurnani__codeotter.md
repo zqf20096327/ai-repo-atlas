@@ -1,6 +1,6 @@
 # dharmeshgurnani/codeotter
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
 
 **自托管 AI 代码审查平台：为 PR 打分并设合并门禁**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dharmeshgurnani/codeotter 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 2 --> 12
-    line [3, 10, 11]
+    title "dharmeshgurnani/codeotter 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 14
+    line [3, 10, 11, 13]
 ```
 
-2026-11-10 3 → 2026-12-03 11（+8）
+2026-11-10 3 → 2026-12-04 13（+10）
 
 
 ---

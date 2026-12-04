@@ -1,6 +1,6 @@
 # ai-prompts/prompt-lists
 
-⭐ 83 · JavaScript · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/ai-prompts/prompt-lists) · [官网](https://prompter.fofr.ai) · 个人维护
+⭐ 83 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/ai-prompts/prompt-lists) · [官网](https://prompter.fofr.ai) · 个人维护
 
 **为 AI 图像与媒体生成提供分类词汇列表的 npm 包**
 
@@ -44,12 +44,12 @@ npm 包 prompt-lists，内容为按类别组织的名词列表（如 animal.mamm
 ```mermaid
 xychart-beta
     title "ai-prompts/prompt-lists 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-10-31 82 → 2026-12-03 83（+1）
+2026-11-01 82 → 2026-12-04 83（+1）
 
 
 ---

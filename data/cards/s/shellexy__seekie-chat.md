@@ -1,6 +1,6 @@
 # shellexy/seekie-chat
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/shellexy/seekie-chat) · [官网](https://github.com/shellexy/seekie-chat) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shellexy/seekie-chat) · [官网](https://github.com/shellexy/seekie-chat) · 个人维护 · 中文 README
 
 **Linux 桌面 LLM 聊天客户端：分支会话与请求详情可核对**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shellexy/seekie-chat 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-02", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-02 3 → 2026-12-03 3（+0）
+2026-11-02 3 → 2026-12-04 4（+1）
 
 
 ---

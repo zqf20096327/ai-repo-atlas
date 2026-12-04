@@ -45,12 +45,12 @@ CogniForge 是一个 Web 端技能训练平台，面向 IT 从业者、自学者
 ```mermaid
 xychart-beta
     title "apoorwa-induwara/code-and-carousel 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-10-31 56 → 2026-12-03 56（+0）
+2026-11-01 56 → 2026-12-04 56（+0）
 
 
 ---

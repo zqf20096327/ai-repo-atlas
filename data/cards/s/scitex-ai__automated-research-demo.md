@@ -1,6 +1,6 @@
 # scitex-ai/automated-research-demo
 
-⭐ 35 · TeX · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/scitex-ai/automated-research-demo) · [官网](https://scitex.ai) · 组织维护
+⭐ 36 · TeX · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/scitex-ai/automated-research-demo) · [官网](https://scitex.ai) · 组织维护
 
 **AI 驱动的自主科研演示：从合成数据到论文手稿**
 
@@ -45,12 +45,12 @@ SciTeX 项目下的演示仓库：以睡眠-认知研究为示例，展示 AI ag
 ```mermaid
 xychart-beta
     title "scitex-ai/automated-research-demo 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-10-31 35 → 2026-12-03 35（+0）
+2026-11-01 35 → 2026-12-04 36（+1）
 
 
 ---

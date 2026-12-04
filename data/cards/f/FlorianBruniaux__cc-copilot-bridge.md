@@ -1,6 +1,6 @@
 # FlorianBruniaux/cc-copilot-bridge
 
-⭐ 63 · Shell · MIT · 推送 2026-10-24 · [GitHub](https://github.com/FlorianBruniaux/cc-copilot-bridge) · [官网](https://ccbridge.bruniaux.com/) · 个人维护
+⭐ 64 · Shell · MIT · 推送 2026-10-24 · [GitHub](https://github.com/FlorianBruniaux/cc-copilot-bridge) · [官网](https://ccbridge.bruniaux.com/) · 个人维护
 
 **Bash 脚本：为 Claude Code CLI 在多个 AI 后端间切换路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlorianBruniaux/cc-copilot-bridge 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 60 --> 64
-    line [61, 62, 61, 63, 63]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 60 --> 65
+    line [61, 62, 61, 63, 64]
 ```
 
-2026-10-31 61 → 2026-12-03 63（+2）
+2026-11-01 61 → 2026-12-04 64（+3）
 
 
 ---

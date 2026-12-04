@@ -1,6 +1,6 @@
 # winidi/brepper-dictate
 
-⭐ 52 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/winidi/brepper-dictate) · [官网](https://brepper.com) · 个人维护
+⭐ 53 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/winidi/brepper-dictate) · [官网](https://brepper.com) · 个人维护
 
 **Windows/Linux 离线语音输入工具：按键说话并选择文字去向**
 
@@ -41,6 +41,18 @@
 > L7: Offline voice dictation for Windows and Linux that types, writes emails, translates,
 > L18: Brepper is an open-source alternative to cloud dictation apps like Wispr Flow. Your voice is turned into text **on 
 > L77: - **Speech is recognized on your CPU.** German (parakeet-primeline) or 25 European languages (Parakeet TDT v3). Clo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "winidi/brepper-dictate 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
+```
+
+2026-12-03 52 → 2026-12-04 53（+1）
 
 
 ---

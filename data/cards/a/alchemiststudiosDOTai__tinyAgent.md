@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alchemiststudiosDOTai/tinyAgent 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-10-31 89 → 2026-12-03 89（+0）
+2026-11-01 89 → 2026-12-04 89（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Oriole-FDU/Wisepen
 
-⭐ 129 · TypeScript · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/Oriole-FDU/Wisepen) · [官网](https://home.wisepen.oriole.cn) · 组织维护 · 中文 README
+⭐ 130 · TypeScript · NOASSERTION · 推送 2026-10-29 · [GitHub](https://github.com/Oriole-FDU/Wisepen) · [官网](https://home.wisepen.oriole.cn) · 组织维护 · 中文 README
 
 **面向高校教学与科研的开源知识与 AI Agent 协作平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Oriole-FDU/Wisepen 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-23", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 121 --> 130
-    line [122, 125, 126, 127, 128, 129, 129]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-23", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 121 --> 131
+    line [122, 125, 126, 127, 128, 129, 130]
 ```
 
-2026-10-30 122 → 2026-12-03 129（+7）
+2026-10-30 122 → 2026-12-04 130（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # dungna13/wav2video
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dungna13/wav2video) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dungna13/wav2video) · 个人维护
 
 **给内容创作者的纯 Python AI 纪录片/B-Roll 视频生成工作室（9:16 与 16:9）**
 
@@ -41,6 +41,18 @@
 > L8:  Biến một chủ đề tự do, file kịch bản khai báo (.json), hoặc cả cuốn sách thành phim tài liệu ngắn 9:16 chuẩn điện ả
 > L177: |**Đạo diễn AI (LLM)**|Google Gemini Thinking / Cascade|Soạn kịch bản điện ảnh, gợi ý từ khóa B-roll|
 > L178: |**Nhân bản giọng Offline**|F5-TTS (DiT + Vocos 24kHz)|Clone giọng tiếng Việt mộc 0đ API, chạy 100% CPU|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dungna13/wav2video 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

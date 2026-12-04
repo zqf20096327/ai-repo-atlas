@@ -1,6 +1,6 @@
 # mojtaba-arvin/data-to-decision-copilot
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mojtaba-arvin/data-to-decision-copilot) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mojtaba-arvin/data-to-decision-copilot) · 个人维护
 
 **只读数据分析 copilot：自然语言问题转为可审计查询与决策依据**
 
@@ -40,6 +40,18 @@
 > L3: An open-source, read-only analytics copilot that turns natural-language questions into evidence-backed answers and e
 > L27: - Phase 13 local Ollama provider using JSON Schema output, bounded non-streaming generation, finite timeouts, and l
 > L163: into the local structured-plan provider. All query paths remain read-only and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mojtaba-arvin/data-to-decision-copilot 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

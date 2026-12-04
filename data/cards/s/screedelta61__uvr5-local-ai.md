@@ -1,6 +1,6 @@
 # screedelta61/uvr5-local-ai
 
-⭐ 218 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/screedelta61/uvr5-local-ai) · 个人维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/screedelta61/uvr5-local-ai) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 UVR5 免安装便携打包分发**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "screedelta61/uvr5-local-ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 217 --> 229
-    line [228, 218]
+    title "screedelta61/uvr5-local-ai 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 79 --> 241
+    line [228, 218, 92]
 ```
 
-2026-12-02 228 → 2026-12-03 218（-10）
+2026-12-02 228 → 2026-12-04 92（-136）
 
 
 ---

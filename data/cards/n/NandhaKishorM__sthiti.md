@@ -1,6 +1,6 @@
 # NandhaKishorM/sthiti
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
+⭐ 112 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
 
 **给研究者的持续学习实验框架：冻结模型在使用中被逐条校验地学习**
 
@@ -40,6 +40,18 @@
 > L36:  One lesson inside the model: the question passes through the frozen model; the state after each option at layer 46
 > L113:  pip install -e . # numpy, torch, transformers, datasets
 > L115:  python -m sthiti.run # the run behind the table above: one B200, about 45 minutes
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NandhaKishorM/sthiti 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 41 --> 118
+    line [47, 112]
+```
+
+2026-12-03 47 → 2026-12-04 112（+65）
 
 
 ---

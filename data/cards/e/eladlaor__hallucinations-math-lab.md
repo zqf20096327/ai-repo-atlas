@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eladlaor/hallucinations-math-lab 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    title "eladlaor/hallucinations-math-lab 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 5 --> 198
-    line [21, 62, 182]
+    line [21, 62, 182, 182]
 ```
 
-2026-11-30 21 → 2026-12-03 182（+161）
+2026-11-30 21 → 2026-12-04 182（+161）
 
 
 ---

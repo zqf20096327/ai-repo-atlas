@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "captainzero93/sd-webui-forge-classic-neo-extensions 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "captainzero93/sd-webui-forge-classic-neo-extensions 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 18, 19, 19]
+    line [19, 18, 19, 19]
 ```
 
-2026-10-31 18 → 2026-12-03 19（+1）
+2026-11-01 19 → 2026-12-04 19（+0）
 
 
 ---

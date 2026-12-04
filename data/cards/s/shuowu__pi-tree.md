@@ -1,6 +1,6 @@
 # shuowu/pi-tree
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/shuowu/pi-tree) · [官网](https://shuowu.github.io/pi-tree/) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/shuowu/pi-tree) · [官网](https://shuowu.github.io/pi-tree/) · 个人维护
 
 **本地优先的 AI 阅读伴侣：树状对话读图书/论文/新闻/视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shuowu/pi-tree 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 9 --> 13
-    line [11, 10, 12, 12]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 9 --> 14
+    line [11, 10, 12, 13]
 ```
 
-2026-10-31 11 → 2026-12-03 12（+1）
+2026-11-01 11 → 2026-12-04 13（+2）
 
 
 ---

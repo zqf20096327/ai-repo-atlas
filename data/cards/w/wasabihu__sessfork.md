@@ -1,6 +1,6 @@
 # wasabihu/sessfork
 
-⭐ 37 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
 
 **把已登录的 Chrome 会话无头派生给 AI agent 浏览器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wasabihu/sessfork 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 2 --> 40
-    line [5, 8, 27, 29, 34, 35, 36, 37]
+    title "wasabihu/sessfork 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 41
+    line [5, 8, 27, 29, 34, 35, 36, 37, 38]
 ```
 
-2026-11-22 5 → 2026-12-03 37（+32）
+2026-11-22 5 → 2026-12-04 38（+33）
 
 
 ---

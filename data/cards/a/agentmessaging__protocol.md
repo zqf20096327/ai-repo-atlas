@@ -1,6 +1,6 @@
 # agentmessaging/protocol
 
-⭐ 41 · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
+⭐ 41 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
 
 **AI agent 间安全通信的开放联邦协议规范**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentmessaging/protocol 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-11-23", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-23", "2026-11-25", "2026-12-04"]
     y-axis "stars" 35 --> 42
     line [36, 38, 39, 40, 41, 41]
 ```
 
-2026-10-31 36 → 2026-12-03 41（+5）
+2026-11-01 36 → 2026-12-04 41（+5）
 
 
 ---

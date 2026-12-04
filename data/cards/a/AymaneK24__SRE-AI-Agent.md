@@ -1,6 +1,6 @@
 # AymaneK24/SRE-AI-Agent
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/AymaneK24/SRE-AI-Agent) · [官网](https://rootcauseconsole.online) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/AymaneK24/SRE-AI-Agent) · [官网](https://rootcauseconsole.online) · 个人维护
 
 **自托管 AI SRE 控制台：接入指标后用 AI 解释故障根因**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AymaneK24/SRE-AI-Agent 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-25", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-12-03 3（+0）
+2026-11-25 3 → 2026-12-04 3（+0）
 
 
 ---

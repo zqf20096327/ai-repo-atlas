@@ -1,6 +1,6 @@
 # codescan-ai/codescan
 
-⭐ 71 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/codescan-ai/codescan) · [官网](https://pypi.org/project/codescanai) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/codescan-ai/codescan) · [官网](https://pypi.org/project/codescanai) · 组织维护
 
 **用 LLM 扫描代码库安全漏洞的 CLI/CI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "codescan-ai/codescan 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 66 --> 72
-    line [68, 67, 68, 69, 70, 71]
+    title "codescan-ai/codescan 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 66 --> 73
+    line [68, 67, 68, 69, 70, 71, 72]
 ```
 
-2026-10-31 68 → 2026-12-03 71（+3）
+2026-11-01 68 → 2026-12-04 72（+4）
 
 
 ---

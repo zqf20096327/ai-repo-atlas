@@ -1,6 +1,6 @@
 # craigm26/OpenCastor
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/craigm26/OpenCastor) · [官网](https://opencastor.com) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/craigm26/OpenCastor) · [官网](https://opencastor.com) · 个人维护
 
 **开源机器人运行时：驱动、多提供商 AI 路由、车队管理与云桥**
 
@@ -46,12 +46,12 @@ OpenCastor 是一个开源机器人运行时（94,438 行 Python，7,334 测试�
 ```mermaid
 xychart-beta
     title "craigm26/OpenCastor 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-10-31 29 → 2026-12-03 29（+0）
+2026-11-01 29 → 2026-12-04 29（+0）
 
 
 ---

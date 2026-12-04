@@ -1,6 +1,6 @@
 # geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide
 
-⭐ 12 · 推送 2026-12-02 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 28 · 推送 2026-12-02 · [GitHub](https://github.com/geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向职场人的海外 AI 软件订阅虚拟卡支付指南**
 
@@ -39,6 +39,18 @@ README 是一篇中文推广性质的说明文章，主题为海外办公、写�
 > L2: 12 月 2 日最新报道聚焦 AI 正在重塑高绩效职场人与企业管理者的日常工作流——聊聊职场人和自由职业者在订阅海外办公、写作与效率软件时，怎么用 CoreGold 虚拟卡 轻松付款、清晰对账。
 > L7: 对每天需要用到海外 AI 助手、笔记协同、设计排版或效率 App 的职场人来说，配一张专门的 **CoreGold** 美区虚拟卡，既能顺畅开通各类海外会员，又能把工作支出和个人生活账单分开，月底报销或统计一目了然。
 > L22: ### 🧭 CoreGold 极简开卡与绑定流程（一看就会）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "geraldtrure-create/coregold-usdt-vcc-high-performers-workplace-ai-productivity-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 29
+    line [12, 28]
+```
+
+2026-12-03 12 → 2026-12-04 28（+16）
 
 
 ---

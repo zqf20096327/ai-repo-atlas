@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "XiangyunHuang/data-analysis-in-action 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-26", "2026-12-03"]
+    title "XiangyunHuang/data-analysis-in-action 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-26", "2026-12-03", "2026-12-04"]
     y-axis "stars" 92 --> 96
-    line [94, 93, 94, 95]
+    line [94, 93, 94, 95, 95]
 ```
 
-2026-10-31 94 → 2026-12-03 95（+1）
+2026-11-01 94 → 2026-12-04 95（+1）
 
 
 ---

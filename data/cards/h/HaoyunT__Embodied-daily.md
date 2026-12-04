@@ -1,6 +1,6 @@
 # HaoyunT/Embodied-daily
 
-⭐ 39 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HaoyunT/Embodied-daily) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HaoyunT/Embodied-daily) · 个人维护
 
 **每日精选具身智能 arXiv 论文的 AI 日报工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HaoyunT/Embodied-daily 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 12 --> 41
-    line [14, 21, 30, 39]
+    title "HaoyunT/Embodied-daily 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 51
+    line [14, 21, 30, 39, 48]
 ```
 
-2026-11-29 14 → 2026-12-03 39（+25）
+2026-11-29 14 → 2026-12-04 48（+34）
 
 
 ---

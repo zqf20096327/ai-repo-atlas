@@ -1,6 +1,6 @@
 # LibreTranslate/LTEngine
 
-⭐ 215 · Rust · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/LibreTranslate/LTEngine) · 组织维护
+⭐ 216 · Rust · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/LibreTranslate/LTEngine) · 组织维护
 
 **本地 LLM 机器翻译 API 服务，兼容 LibreTranslate 接口**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LibreTranslate/LTEngine 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03"]
+    title "LibreTranslate/LTEngine 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-04"]
     y-axis "stars" 209 --> 217
-    line [211, 212, 210, 214, 215, 216, 215, 215]
+    line [212, 210, 214, 215, 216, 215, 216]
 ```
 
-2026-10-31 211 → 2026-12-03 215（+4）
+2026-11-01 212 → 2026-12-04 216（+4）
 
 
 ---

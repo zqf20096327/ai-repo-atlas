@@ -1,6 +1,6 @@
 # Ankit-Uniyal/iso-42001-ai-governance-toolkit
 
-⭐ 37 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/Ankit-Uniyal/iso-42001-ai-governance-toolkit) · [官网](https://ankituniyalprofile.com/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/Ankit-Uniyal/iso-42001-ai-governance-toolkit) · [官网](https://ankituniyalprofile.com/) · 个人维护
 
 **ISO/IEC 42001 AI 管理体系实施工具包，面向 GRC 从业者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ankit-Uniyal/iso-42001-ai-governance-toolkit 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 25 --> 38
-    line [27, 26, 31, 33, 34, 35, 36, 37, 37]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 25 --> 39
+    line [27, 26, 31, 33, 34, 35, 36, 37, 38]
 ```
 
-2026-10-31 27 → 2026-12-03 37（+10）
+2026-11-01 27 → 2026-12-04 38（+11）
 
 
 ---

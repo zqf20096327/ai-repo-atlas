@@ -1,6 +1,6 @@
 # iMoonLab/Hyper-RAG
 
-⭐ 332 · Python · Apache-2.0 · 推送 2026-06-27 · [GitHub](https://github.com/iMoonLab/Hyper-RAG) · [官网](https://www.nature.com/articles/s41467-026-71411-1) · 组织维护
+⭐ 331 · Python · Apache-2.0 · 推送 2026-06-27 · [GitHub](https://github.com/iMoonLab/Hyper-RAG) · [官网](https://www.nature.com/articles/s41467-026-71411-1) · 组织维护
 
 **超图驱动的 RAG 框架：建模高阶关联以降低 LLM 幻觉**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iMoonLab/Hyper-RAG 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-04"]
     y-axis "stars" 329 --> 333
-    line [330, 331, 332, 332]
+    line [330, 331, 332, 331]
 ```
 
-2026-10-31 330 → 2026-12-03 332（+2）
+2026-11-01 330 → 2026-12-04 331（+1）
 
 
 ---

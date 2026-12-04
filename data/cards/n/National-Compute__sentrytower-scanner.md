@@ -42,6 +42,18 @@ SentryTower 是漏洞管理平台 SentryTower 的开源命令行扫描器部分�
 > L7:  This command-line scanner is the open-source part of SentryTower,
 > L43: An inventory maps every code unit and its security signals. The swarm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "National-Compute/sentrytower-scanner 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `1b848863b023` · [字段定义](../../DATASET.md)*

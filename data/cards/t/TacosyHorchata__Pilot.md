@@ -45,12 +45,12 @@ Pilot 是一个浏览器自动化 MCP 服务器，供 Claude Code、Cursor 等 M
 ```mermaid
 xychart-beta
     title "TacosyHorchata/Pilot 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-31 32 → 2026-12-03 32（+0）
+2026-11-01 32 → 2026-12-04 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhenye234/LLaSA_training
 
-⭐ 658 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/zhenye234/LLaSA_training) · 组织维护
+⭐ 657 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/zhenye234/LLaSA_training) · 组织维护
 
 **LLaMA 架构语音合成（TTS）模型的训练代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhenye234/LLaSA_training 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 656 --> 659
-    line [657, 658, 658]
+    line [657, 658, 657]
 ```
 
-2026-10-31 657 → 2026-12-03 658（+1）
+2026-11-01 657 → 2026-12-04 657（+0）
 
 
 ---

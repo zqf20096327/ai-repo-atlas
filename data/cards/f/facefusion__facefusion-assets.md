@@ -1,6 +1,6 @@
 # facefusion/facefusion-assets
 
-⭐ 298 · 推送 2026-09-01 · [GitHub](https://github.com/facefusion/facefusion-assets) · [官网](https://facefusion.io) · 组织维护
+⭐ 298 · 推送 2026-12-02 · [GitHub](https://github.com/facefusion/facefusion-assets) · [官网](https://facefusion.io) · 组织维护
 
 **FaceFusion 平台的资产仓库**
 
@@ -40,12 +40,12 @@ facefusion/facefusion-assets 是 FaceFusion（人脸操作平台）的配套资�
 ```mermaid
 xychart-beta
     title "facefusion/facefusion-assets 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-04"]
     y-axis "stars" 294 --> 299
     line [296, 295, 296, 295, 296, 297, 296, 297, 298, 298]
 ```
 
-2026-10-31 296 → 2026-12-03 298（+2）
+2026-11-01 296 → 2026-12-04 298（+2）
 
 
 ---

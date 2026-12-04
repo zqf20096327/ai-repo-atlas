@@ -1,6 +1,6 @@
 # intel/npu-nn-cost-model
 
-⭐ 35 · C++ · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/intel/npu-nn-cost-model) · 组织维护
+⭐ 35 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/intel/npu-nn-cost-model) · 组织维护
 
 **预测神经网络工作负载在 Intel NPU 上运行开销的代价模型库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "intel/npu-nn-cost-model 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 34 --> 37
     line [35, 36, 35, 35]
 ```
 
-2026-10-31 35 → 2026-12-03 35（+0）
+2026-11-01 35 → 2026-12-04 35（+0）
 
 
 ---

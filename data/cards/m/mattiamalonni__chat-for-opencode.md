@@ -1,6 +1,6 @@
 # mattiamalonni/chat-for-opencode
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mattiamalonni/chat-for-opencode) · [官网](https://marketplace.visualstudio.com/items?itemName=mattiamalonni.chat-for-opencode) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mattiamalonni/chat-for-opencode) · [官网](https://marketplace.visualstudio.com/items?itemName=mattiamalonni.chat-for-opencode) · 个人维护
 
 **VS Code 侧边栏聊天扩展：接入开源 OpenCode 编码 agent**
 
@@ -41,6 +41,18 @@
 > L5: **The open-source coding agent, right in your VS Code sidebar.**
 > L23: ||**Install and chat. That's it.** OpenCode is bundled inside the extension: no CLI, no server, no ports, nothing e
 > L36: 3. **Connect a provider** from the _OpenCode: Connect Provider…_ panel.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mattiamalonni/chat-for-opencode 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-03 10 → 2026-12-04 11（+1）
 
 
 ---

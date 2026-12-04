@@ -47,12 +47,12 @@ scikit-learn-contrib 下的 Python 搜索算法库，基于 h-correlation 与 et
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/fastcan 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
     y-axis "stars" 30 --> 33
     line [32, 31, 31]
 ```
 
-2026-10-31 32 → 2026-12-03 31（-1）
+2026-11-01 32 → 2026-12-04 31（-1）
 
 
 ---

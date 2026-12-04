@@ -41,6 +41,18 @@
 > L13: - `/api/chat` and `/api/triage`: Groq first, Gemini fallback, **automatic model detection**, rules-based last resor
 > L15: - `platform/`: FastAPI ai-engine (HMAC, injection guard, RRF merge, confidence handoff), Postgres 16 + pgvector wit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/omnidesk-ai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `8a8d9d666e8c` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Stable-yogi/sd-forge-prompt-queue
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Stable-yogi/sd-forge-prompt-queue) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Stable-yogi/sd-forge-prompt-queue) · 个人维护
 
 **为 Forge Neo 提供多任务生成排队的 WebUI 扩展**
 
@@ -45,12 +45,12 @@ SD WebUI Forge Neo 的队列扩展：在 Generate 旁一键捕获当前页面全
 ```mermaid
 xychart-beta
     title "Stable-yogi/sd-forge-prompt-queue 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-11 3 → 2026-12-03 3（+0）
+2026-11-11 3 → 2026-12-04 4（+1）
 
 
 ---

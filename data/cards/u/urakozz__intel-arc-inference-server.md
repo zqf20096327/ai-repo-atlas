@@ -1,6 +1,6 @@
 # urakozz/intel-arc-inference-server
 
-⭐ 31 · C++ · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
+⭐ 33 · C++ · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
 **面向 Intel Arc Pro B70 显卡的本地 LLM 推理服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "urakozz/intel-arc-inference-server 星数(近 10 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 33
-    line [11, 12, 13, 15, 19, 22, 23, 24, 26, 31]
+    title "urakozz/intel-arc-inference-server 星数(近 11 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 35
+    line [11, 12, 13, 15, 19, 22, 23, 24, 26, 31, 33]
 ```
 
-2026-11-19 11 → 2026-12-03 31（+20）
+2026-11-19 11 → 2026-12-04 33（+22）
 
 
 ---

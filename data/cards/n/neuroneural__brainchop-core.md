@@ -1,6 +1,6 @@
 # neuroneural/brainchop-core
 
-⭐ 4 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
+⭐ 7 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
 
 **零依赖脑部 MRI 分割与颅骨剥离工具，可运行于桌面/集群/浏览器**
 
@@ -41,6 +41,18 @@
 > L7:  Fast, zero-dependency 3D brain segmentation and skull stripping for desktops, HPC clusters, Python pipelines, and w
 > L15: Powered by four embedded 3D MeshNet models with **no PyTorch, TensorFlow, tinygrad, CUDA Toolkit, or Python ML stac
 > L20: - **Intended use:** Research and educational use; not cleared as a medical device for clinical diagnosis.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neuroneural/brainchop-core 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-03 4 → 2026-12-04 7（+3）
 
 
 ---

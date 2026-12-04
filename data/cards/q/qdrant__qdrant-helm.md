@@ -1,6 +1,6 @@
 # qdrant/qdrant-helm
 
-⭐ 198 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/qdrant/qdrant-helm) · 组织维护
+⭐ 199 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/qdrant/qdrant-helm) · 组织维护
 
 **Qdrant 向量数据库的 Helm Chart 仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/qdrant-helm 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 194 --> 199
-    line [196, 195, 196, 197, 198, 198]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-04"]
+    y-axis "stars" 194 --> 200
+    line [196, 195, 196, 197, 198, 199]
 ```
 
-2026-10-31 196 → 2026-12-03 198（+2）
+2026-11-01 196 → 2026-12-04 199（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lygitdata/GarmentIQ
 
-⭐ 39 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/lygitdata/GarmentIQ) · [官网](https://GarmentIQ.ly.gd.edu.kg) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/lygitdata/GarmentIQ) · [官网](https://GarmentIQ.ly.gd.edu.kg) · 组织维护
 
 **从图像自动测量服装尺寸的计算机视觉 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lygitdata/GarmentIQ 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-10-31 37 → 2026-12-03 39（+2）
+2026-11-01 37 → 2026-12-04 40（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # thecrazymage/ReCache
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/thecrazymage/ReCache) · [官网](https://arxiv.org/abs/2606.06060) · 组织维护
+⭐ 96 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/thecrazymage/ReCache) · [官网](https://arxiv.org/abs/2606.06060) · 组织维护
 
 **科研者用：REINFORCE 学习扩散模型缓存调度策略以加速推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thecrazymage/ReCache 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 92 --> 96
-    line [93, 94, 95, 95]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 92 --> 97
+    line [93, 94, 95, 96]
 ```
 
-2026-11-08 93 → 2026-12-03 95（+2）
+2026-11-08 93 → 2026-12-04 96（+3）
 
 
 ---

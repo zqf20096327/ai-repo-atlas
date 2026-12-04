@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NightOwlDev19/duckduckgo-ai-openai-api 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-10-31 60 → 2026-12-03 60（+0）
+2026-11-01 60 → 2026-12-04 60（+0）
 
 
 ---

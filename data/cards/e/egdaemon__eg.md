@@ -1,6 +1,6 @@
 # egdaemon/eg
 
-⭐ 12 · Go · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/egdaemon/eg) · [官网](https://egdaemon.com/) · 个人维护
+⭐ 12 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/egdaemon/eg) · [官网](https://egdaemon.com/) · 个人维护
 
 **开发者导向的 CI/CD 与计算工作负载编排平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "egdaemon/eg 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-31 12 → 2026-12-03 12（+0）
+2026-11-01 12 → 2026-12-04 12（+0）
 
 
 ---

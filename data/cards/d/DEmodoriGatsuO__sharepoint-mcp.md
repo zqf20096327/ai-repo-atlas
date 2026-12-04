@@ -1,6 +1,6 @@
 # DEmodoriGatsuO/sharepoint-mcp
 
-⭐ 94 · Python · NOASSERTION · 推送 2026-04-14 · [GitHub](https://github.com/DEmodoriGatsuO/sharepoint-mcp) · 个人维护
+⭐ 95 · Python · NOASSERTION · 推送 2026-04-14 · [GitHub](https://github.com/DEmodoriGatsuO/sharepoint-mcp) · 个人维护
 
 **让 LLM 应用通过 MCP 访问 SharePoint 文档与列表的连接器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DEmodoriGatsuO/sharepoint-mcp 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 92 --> 95
-    line [94, 93, 94, 94]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 92 --> 96
+    line [94, 93, 94, 95]
 ```
 
-2026-10-31 94 → 2026-12-03 94（+0）
+2026-11-01 94 → 2026-12-04 95（+1）
 
 
 ---

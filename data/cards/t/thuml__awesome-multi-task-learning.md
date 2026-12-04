@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "thuml/awesome-multi-task-learning 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    title "thuml/awesome-multi-task-learning 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 840 --> 844
-    line [841, 843, 842]
+    line [841, 843, 842, 842]
 ```
 
-2026-10-31 841 → 2026-12-03 842（+1）
+2026-11-01 841 → 2026-12-04 842（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shinzo-labs/shinzo-ts 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "shinzo-labs/shinzo-ts 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 67 --> 70
-    line [68, 69]
+    line [68, 69, 69]
 ```
 
-2026-10-31 68 → 2026-12-03 69（+1）
+2026-11-01 68 → 2026-12-04 69（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nocetic/flowly
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Nocetic/flowly) · [官网](https://www.useflowlyapp.com) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Nocetic/flowly) · [官网](https://www.useflowlyapp.com) · 组织维护
 
 **可自托管的开源个人 AI agent：自带记忆、技能与多渠道接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nocetic/flowly 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 16 --> 19
     line [18, 17, 18, 18]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 18（+0）
 
 
 ---

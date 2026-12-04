@@ -1,6 +1,6 @@
 # awkoy/notion-mcp-server
 
-⭐ 185 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/awkoy/notion-mcp-server) · [官网](https://www.npmjs.com/package/notion-mcp-server) · 个人维护
+⭐ 185 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/awkoy/notion-mcp-server) · [官网](https://www.npmjs.com/package/notion-mcp-server) · 个人维护
 
 **让 Claude/Cursor 等 MCP 客户端用 token 读写 Notion 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awkoy/notion-mcp-server 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04"]
     y-axis "stars" 178 --> 186
     line [179, 180, 181, 182, 183, 184, 185, 185]
 ```
 
-2026-10-31 179 → 2026-12-03 185（+6）
+2026-11-01 179 → 2026-12-04 185（+6）
 
 
 ---

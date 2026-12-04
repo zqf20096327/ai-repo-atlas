@@ -1,6 +1,6 @@
 # the-snowpear/omp-studio
 
-⭐ 269 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
+⭐ 277 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
 
 **oh-my-pi 编码 Agent 的跨平台桌面 GUI 与可编排工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "the-snowpear/omp-studio 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 217 --> 273
-    line [221, 229, 238, 247, 251, 255, 258, 261, 269]
+    title "the-snowpear/omp-studio 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 216 --> 282
+    line [221, 229, 238, 247, 251, 255, 258, 261, 269, 277]
 ```
 
-2026-11-23 221 → 2026-12-03 269（+48）
+2026-11-23 221 → 2026-12-04 277（+56）
 
 
 ---

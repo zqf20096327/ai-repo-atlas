@@ -1,6 +1,6 @@
 # stimm-ai/stimm
 
-⭐ 53 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/stimm-ai/stimm) · [官网](https://stimm.ai/) · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/stimm-ai/stimm) · [官网](https://stimm.ai/) · 组织维护
 
 **基于 LiveKit 的低延迟语音 agent 运行时（双 agent 协作）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stimm-ai/stimm 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 51 --> 54
     line [53, 52, 53, 53]
 ```
 
-2026-10-31 53 → 2026-12-03 53（+0）
+2026-11-01 53 → 2026-12-04 53（+0）
 
 
 ---

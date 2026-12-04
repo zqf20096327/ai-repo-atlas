@@ -1,6 +1,6 @@
 # microsoft/debug-gym
 
-⭐ 310 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/microsoft/debug-gym) · [官网](https://aka.ms/debug-gym/) · 组织维护
+⭐ 310 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/debug-gym) · [官网](https://aka.ms/debug-gym/) · 组织维护
 
 **面向 LLM agent 的文本式交互调试环境框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/debug-gym 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-21", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-21", "2026-11-28", "2026-12-04"]
     y-axis "stars" 307 --> 311
     line [308, 309, 310, 310]
 ```
 
-2026-10-31 308 → 2026-12-03 310（+2）
+2026-11-01 308 → 2026-12-04 310（+2）
 
 
 ---

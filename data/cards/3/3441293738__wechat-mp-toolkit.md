@@ -1,6 +1,6 @@
 # 3441293738/wechat-mp-toolkit
 
-⭐ 6 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/3441293738/wechat-mp-toolkit) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/3441293738/wechat-mp-toolkit) · 个人维护 · 中文 README
 
 **个人资料归档：微信公众号历史文章协议采集与导出工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3441293738/wechat-mp-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-11-26 4 → 2026-12-03 6（+2）
+2026-11-26 4 → 2026-12-04 7（+3）
 
 
 ---

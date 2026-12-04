@@ -1,6 +1,6 @@
 # amekala/ads-mcp
 
-⭐ 109 · Jupyter Notebook · MIT · 推送 2026-11-19 · [GitHub](https://github.com/amekala/ads-mcp) · [官网](https://www.adspirer.com) · 组织维护
+⭐ 109 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/amekala/ads-mcp) · [官网](https://www.adspirer.com) · 组织维护
 
 **跨平台广告管理的远程 MCP 服务器，供 AI 助手调用 400+ 广告工具**
 
@@ -45,13 +45,13 @@ Adspirer 运营的远程 MCP 服务器（Streamable HTTP、OAuth 2.1+PKCE），�
 
 ```mermaid
 xychart-beta
-    title "amekala/ads-mcp 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-12", "2026-11-19", "2026-12-03"]
+    title "amekala/ads-mcp 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-12", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 104 --> 110
-    line [106, 105, 107, 108, 109]
+    line [106, 105, 107, 108, 109, 109]
 ```
 
-2026-10-31 106 → 2026-12-03 109（+3）
+2026-11-01 106 → 2026-12-04 109（+3）
 
 
 ---

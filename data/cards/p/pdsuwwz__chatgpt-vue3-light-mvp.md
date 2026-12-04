@@ -1,6 +1,6 @@
 # pdsuwwz/chatgpt-vue3-light-mvp
 
-⭐ 586 · Vue · MIT · 推送 2026-07-31 · [GitHub](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [官网](https://botkit.likemashang.com) · 个人维护 · 中文 README
+⭐ 587 · Vue · MIT · 推送 2026-07-31 · [GitHub](https://github.com/pdsuwwz/chatgpt-vue3-light-mvp) · [官网](https://botkit.likemashang.com) · 个人维护 · 中文 README
 
 **基于 Vue3 的 Chat Bot 单轮对话 Web 端 MVP 原型模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pdsuwwz/chatgpt-vue3-light-mvp 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-04"]
     y-axis "stars" 581 --> 588
-    line [583, 582, 586, 587, 586, 586]
+    line [583, 582, 586, 587, 586, 587]
 ```
 
-2026-10-31 583 → 2026-12-03 586（+3）
+2026-11-01 583 → 2026-12-04 587（+4）
 
 
 ---

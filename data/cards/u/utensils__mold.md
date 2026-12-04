@@ -1,6 +1,6 @@
 # utensils/mold
 
-⭐ 59 · Rust · MIT · 推送 2026-10-31 · [GitHub](https://github.com/utensils/mold) · [官网](https://utensils.io/mold/) · 组织维护
+⭐ 60 · Rust · MIT · 推送 2026-10-31 · [GitHub](https://github.com/utensils/mold) · [官网](https://utensils.io/mold/) · 组织维护
 
 **本地 GPU 图像/视频生成 CLI：命令行与 Agent 调用生成媒体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "utensils/mold 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 53 --> 60
-    line [54, 57, 58, 59]
+    title "utensils/mold 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 53 --> 61
+    line [54, 57, 58, 59, 60]
 ```
 
-2026-10-31 54 → 2026-12-03 59（+5）
+2026-11-01 54 → 2026-12-04 60（+6）
 
 
 ---

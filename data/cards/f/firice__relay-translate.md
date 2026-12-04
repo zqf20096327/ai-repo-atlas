@@ -1,6 +1,6 @@
 # firice/relay-translate
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
 
 **个人自用的免费翻译聚合接口，兼容 OpenAI/DeepLX/DeepL 协议**
 
@@ -39,6 +39,18 @@
 
 > L13: 不用申请 Key 的翻译接口。几路引擎自动切换，同时支持 **OpenAI 协议** 和 **DeepLX / DeepL 协议**，陪读蛙、沉浸式翻译、Pot 填上地址就能用。
 > L33: 不想用 Docker，装好 Node.js 20+ 跑 `node server.js` 也行。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "firice/relay-translate 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 15 --> 27
+    line [16, 26]
+```
+
+2026-12-03 16 → 2026-12-04 26（+10）
 
 
 ---

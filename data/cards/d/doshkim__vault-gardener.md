@@ -1,6 +1,6 @@
 # doshkim/vault-gardener
 
-⭐ 10 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/doshkim/vault-gardener) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-04-12 · [GitHub](https://github.com/doshkim/vault-gardener) · 个人维护
 
 **面向 markdown 知识库的 AI 自动维护流水线**
 
@@ -46,12 +46,12 @@ npm 分发的 CLI 工具，指向任意 .md 文件夹（含 Obsidian/Logseq 等�
 ```mermaid
 xychart-beta
     title "doshkim/vault-gardener 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-20", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-20 10 → 2026-12-03 10（+0）
+2026-11-20 10 → 2026-12-04 11（+1）
 
 
 ---

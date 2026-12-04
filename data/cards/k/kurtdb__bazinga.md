@@ -42,6 +42,18 @@ Electron 桌面应用，围绕编码 agent 的运行与监督组织：为 Claude
 > L10: - Real terminals for Claude Code, GitHub Copilot CLI, OpenAI Codex CLI, Google Gemini CLI and Aider (pty via xterm.
 > L34: - Plug in Ollama (or any OpenAI-style server) through the normal agent mechanism — presets, remote servers, per-mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kurtdb/bazinga 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a8c88bae12b7` · [字段定义](../../DATASET.md)*

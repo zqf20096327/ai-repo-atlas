@@ -1,6 +1,6 @@
 # mkr-infinity/Revision-Master
 
-⭐ 35 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/mkr-infinity/Revision-Master) · [官网](https://mkr-infinity.github.io/Revision-Master/) · 个人维护
+⭐ 36 · TypeScript · 推送 2026-06-22 · [GitHub](https://github.com/mkr-infinity/Revision-Master) · [官网](https://mkr-infinity.github.io/Revision-Master/) · 个人维护
 
 **本地优先的离线备考学习应用，含 AI 生成闪卡与模拟测试**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mkr-infinity/Revision-Master 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-03"]
-    y-axis "stars" 28 --> 36
-    line [30, 32, 29, 33, 35, 35]
+    title "mkr-infinity/Revision-Master 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
+    y-axis "stars" 28 --> 37
+    line [32, 29, 33, 35, 36]
 ```
 
-2026-10-31 30 → 2026-12-03 35（+5）
+2026-11-01 32 → 2026-12-04 36（+4）
 
 
 ---

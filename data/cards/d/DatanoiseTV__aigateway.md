@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "DatanoiseTV/aigateway 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "DatanoiseTV/aigateway 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-10-31 14 → 2026-12-03 15（+1）
+2026-11-01 14 → 2026-12-04 15（+1）
 
 
 ---

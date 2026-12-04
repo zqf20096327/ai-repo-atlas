@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kennydamobd/chatGPT-shell-cli 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-03"]
+    title "kennydamobd/chatGPT-shell-cli 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 33 --> 51
-    line [50, 36, 34]
+    line [50, 36, 34, 34]
 ```
 
-2026-11-08 50 → 2026-12-03 34（-16）
+2026-11-08 50 → 2026-12-04 34（-16）
 
 
 ---

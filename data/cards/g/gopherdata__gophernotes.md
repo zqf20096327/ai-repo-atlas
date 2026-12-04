@@ -1,6 +1,6 @@
 # gopherdata/gophernotes
 
-⭐ 3,968 · Go · MIT · 推送 2026-09-23 · [GitHub](https://github.com/gopherdata/gophernotes) · 组织维护
+⭐ 3,969 · Go · MIT · 推送 2026-09-23 · [GitHub](https://github.com/gopherdata/gophernotes) · 组织维护
 
 **在 Jupyter/nteract 中交互式运行 Go 代码的内核**
 
@@ -45,13 +45,13 @@ gophernotes 是一个 Jupyter 内核，让用户在浏览器 notebook 或 nterac
 
 ```mermaid
 xychart-beta
-    title "gopherdata/gophernotes 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-23", "2026-11-29", "2026-12-03"]
+    title "gopherdata/gophernotes 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-23", "2026-11-29", "2026-12-04"]
     y-axis "stars" 3967 --> 3971
-    line [3970, 3969, 3968, 3970, 3969, 3968, 3969, 3968, 3968]
+    line [3969, 3968, 3970, 3969, 3968, 3969, 3968, 3969]
 ```
 
-2026-10-31 3,970 → 2026-12-03 3,968（-2）
+2026-11-01 3,969 → 2026-12-04 3,969（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mthines/reaper-mcp
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mthines/reaper-mcp) · [官网](https://reaper-mcp.vercel.app) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mthines/reaper-mcp) · [官网](https://reaper-mcp.vercel.app) · 个人维护
 
 **REAPER 用户的 MCP 服务器：用自然语言让 AI 完成混音母带**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mthines/reaper-mcp 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 38 --> 46
-    line [39, 40, 41, 42, 45, 45]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 38 --> 47
+    line [39, 40, 41, 42, 45, 46]
 ```
 
-2026-11-21 39 → 2026-12-03 45（+6）
+2026-11-21 39 → 2026-12-04 46（+7）
 
 
 ---

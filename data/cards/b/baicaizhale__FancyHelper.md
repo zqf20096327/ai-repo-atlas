@@ -1,6 +1,6 @@
 # baicaizhale/FancyHelper
 
-⭐ 62 · Java · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/baicaizhale/FancyHelper) · [官网](https://modrinth.com/plugin/fancyhelper) · 个人维护 · 中文 README
+⭐ 61 · Java · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/baicaizhale/FancyHelper) · [官网](https://modrinth.com/plugin/fancyhelper) · 个人维护 · 中文 README
 
 **给 Minecraft 服务器管理员的对话式 AI 指令生成插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "baicaizhale/FancyHelper 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-12-03"]
+    title "baicaizhale/FancyHelper 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 60 --> 67
-    line [64, 61, 62, 63, 64, 66, 65, 62]
+    line [64, 61, 62, 63, 64, 66, 65, 62, 61]
 ```
 
-2026-10-31 64 → 2026-12-03 62（-2）
+2026-11-01 64 → 2026-12-04 61（-3）
 
 
 ---

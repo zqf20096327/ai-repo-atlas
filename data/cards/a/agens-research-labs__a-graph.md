@@ -1,6 +1,6 @@
 # agens-research-labs/a-graph
 
-⭐ 4 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/agens-research-labs/a-graph) · 组织维护
+⭐ 4 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/agens-research-labs/a-graph) · 组织维护
 
 **用 YAML 声明式定义并运行 agent 图的 Rust 引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agens-research-labs/a-graph 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-27", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-12-03 4（+0）
+2026-11-27 4 → 2026-12-04 4（+0）
 
 
 ---

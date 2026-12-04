@@ -45,13 +45,13 @@ Trustabl for Cursor 是一个 Cursor 插件，向 Cursor agent 提供 MCP server
 
 ```mermaid
 xychart-beta
-    title "trustabl/trustabl-cursor 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "trustabl/trustabl-cursor 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 24 --> 31
-    line [25, 29, 25, 30, 30]
+    line [29, 25, 30, 30]
 ```
 
-2026-10-31 25 → 2026-12-03 30（+5）
+2026-11-01 29 → 2026-12-04 30（+1）
 
 
 ---

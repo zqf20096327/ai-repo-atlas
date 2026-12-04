@@ -1,6 +1,6 @@
 # iEatNoodlez/RecapStudio
 
-⭐ 3 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/iEatNoodlez/RecapStudio) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/iEatNoodlez/RecapStudio) · 个人维护
 
 **在本机把漫画/条漫自动转成带旁白解说的回顾视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iEatNoodlez/RecapStudio 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-26", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-03 3（+0）
+2026-11-26 3 → 2026-12-04 3（+0）
 
 
 ---

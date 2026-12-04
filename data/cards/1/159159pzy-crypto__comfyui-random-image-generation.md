@@ -1,6 +1,6 @@
 # 159159pzy-crypto/comfyui-random-image-generation
 
-⭐ 18 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/159159pzy-crypto/comfyui-random-image-generation) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/159159pzy-crypto/comfyui-random-image-generation) · 个人维护 · 中文 README
 
 **本地 AI 生图工作台：ComfyUI 上做 Anima/Krea 2 随机批量与单图创作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "159159pzy-crypto/comfyui-random-image-generation 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 14 --> 19
-    line [17, 16, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 14 --> 20
+    line [17, 16, 15, 16, 17, 18, 19]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 19（+2）
 
 
 ---

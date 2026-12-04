@@ -1,16 +1,16 @@
 # huggingface/skills
 
-⭐ 11,457 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/skills) · [官网](https://huggingface.co) · 组织维护
+⭐ 11,469 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/skills) · [官网](https://huggingface.co) · 组织维护
 
-**给编码 agent 提供 Hugging Face 生态操作技能的仓库**
+**让 coding agent 使用 Hugging Face 生态的技能定义库**
 
-以标准 Agent Skills 格式打包的技能定义仓库：每个技能是一个含 SKILL.md 的自包含文件夹，向 AI agent 提供指令与脚本。入口技能 hf-cli 覆盖 Hub 全部 CLI 操作（搜索模型、管理数据集、启动 Spaces、运行任务），由本地安装的 CLI 生成以保持更新；另有 SageMaker 部署、GPU 内存估算、LoRA demo 构建、sentence-transformers/TRL 训练等约 20 个工作流技能。兼容 Claude Code、Codex、Gemini CLI、Cursor，客户端 marketplace 仅暴露 hf-cli，其余技能用 hf skills add 按需安装。
+面向 Claude Code、Codex、Gemini CLI、Cursor 等 coding agent 的技能（Skill）仓库：每个技能是含 SKILL.md 的自包含文件夹，打包指令、脚本与资源，遵循标准化 Agent Skills 格式。入口技能 `hf-cli` 教会 agent 执行全部 `hf` 命令（搜索模型、管理数据集、启动 Spaces、运行 Jobs），由本地安装的 CLI 生成以保持同步；另提供 SageMaker 部署、GPU 内存估算、LoRA Demo 构建、训练微调等约 20 个工作流技能，可通过 `hf skills add` 按需安装。市场清单刻意只暴露 `hf-cli`，其余技能经 CLI 获取。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- hf-cli 技能由本地 CLI 生成，覆盖全部 Hub 操作
-- 遵循标准化 Agent Skills 格式，含 SKILL.md 与配套脚本
-- 官方分发渠道覆盖 Claude Code、Codex、Gemini CLI、Cursor 四类客户端
-- 支持通过 hf skills add/list/update 按需安装与更新技能
+- hf-cli 技能从本地 CLI 生成，覆盖全部 Hub 操作命令
+- 遵循标准化 Agent Skills 格式，兼容 Claude Code/Codex/Gemini CLI/Cursor
+- 提供约 20 个工作流技能：SageMaker 部署、GPU 内存估算、LoRA Demo、TRL 训练等
+- 支持经 MCP 发现与消费技能，并可为不支持 skills 的 agent 提供 AGENTS.md 回退
 
 ## 适用场景
 
-- 让编码 agent 直接搜索、下载和管理 Hugging Face 上的模型与数据集
-- 通过技能指引 agent 规划并部署模型到 SageMaker
-- 让 agent 估算模型显存占用或编写 SFT/LoRA 训练脚本
-- 为自研 agent 贡献或定制 HF 生态技能
+- 让 coding agent 搜索和管理 Hugging Face Hub 上的模型与数据集
+- 通过 agent 规划并部署模型到 Amazon SageMaker
+- 估算 70B 模型运行所需 GPU 内存
+- 用 agent 编写 SFT 训练脚本或构建 Gradio Demo
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Hugging Face Skills are definitions for AI/ML tasks like dataset creation, model training, and evaluation. The clien
-> L5: The skills in this repository follow the standardized Agent Skills format.
-> L12: In practice, skills are self-contained folders that package instructions, scripts, and resources together for an AI
+> L23: Hugging Face skills are compatible with Claude Code, Codex, Gemini CLI, and Cursor.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "huggingface/skills 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 11184 --> 11481
-    line [11239, 11242, 11246, 11208, 11300, 11327, 11336, 11340, 11342, 11348, 11353, 11356, 11360, 11363, 11364, 11366, 11376, 11383, 11390, 11400, 11408, 11414, 11417, 11422, 11437, 11457]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 11182 --> 11495
+    line [11242, 11246, 11208, 11300, 11327, 11336, 11340, 11342, 11348, 11353, 11356, 11360, 11363, 11364, 11366, 11376, 11383, 11390, 11400, 11408, 11414, 11417, 11422, 11437, 11457, 11469]
 ```
 
-2026-10-31 11,239 → 2026-12-03 11,457（+218）
+2026-11-01 11,242 → 2026-12-04 11,469（+227）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `2b5589e542b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7e3c4265b6af` · [字段定义](../../DATASET.md)*

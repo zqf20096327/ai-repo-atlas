@@ -41,6 +41,18 @@
 > L30: - **Local-first, zero-dependency core** — one SQLite file (FTS5), no server required. `pip install` and go.
 > L41: - **Optional sidecars** — semantic vector candidates (turbovec), MCP server, and a FastAPI Web UI, all behind extra
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yamantaka520/Agent-Memory-OS 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `06cb5de6b992` · [字段定义](../../DATASET.md)*

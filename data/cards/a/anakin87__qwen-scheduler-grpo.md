@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "anakin87/qwen-scheduler-grpo 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "anakin87/qwen-scheduler-grpo 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 271 --> 274
-    line [272, 273]
+    line [272, 273, 273]
 ```
 
-2026-10-31 272 → 2026-12-03 273（+1）
+2026-11-01 272 → 2026-12-04 273（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # InternScience/ResearchClawBench
 
-⭐ 284 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/InternScience/ResearchClawBench) · [官网](https://internscience.github.io/ResearchClawBench-Home/) · 组织维护
+⭐ 285 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/InternScience/ResearchClawBench) · [官网](https://internscience.github.io/ResearchClawBench-Home/) · 组织维护
 
 **评测 AI 编码 agent 能否独立完成科研并对照人类论文打分的基准**
 
@@ -46,12 +46,12 @@ ResearchClawBench 是一个两阶段基准：40 个来自已发表论文、覆�
 ```mermaid
 xychart-beta
     title "InternScience/ResearchClawBench 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 271 --> 285
-    line [275, 272, 277, 279, 280, 282, 283, 284, 284]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-28", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 271 --> 286
+    line [275, 272, 277, 279, 280, 282, 283, 284, 285]
 ```
 
-2026-10-31 275 → 2026-12-03 284（+9）
+2026-11-01 275 → 2026-12-04 285（+10）
 
 
 ---

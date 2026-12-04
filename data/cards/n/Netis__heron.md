@@ -1,6 +1,6 @@
 # Netis/heron
 
-⭐ 108 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Netis/heron) · [官网](https://heron-ai.pages.dev) · 组织维护 · 中文 README
+⭐ 112 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Netis/heron) · [官网](https://heron-ai.pages.dev) · 组织维护 · 中文 README
 
 **从网络流量被动重建 LLM/Agent 调用与指标的可观测性工具**
 
@@ -47,13 +47,13 @@ Rust 编写的 agent 与 LLM API 性能监控工具，通过 libpcap 抓包、.p
 
 ```mermaid
 xychart-beta
-    title "Netis/heron 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 102 --> 109
-    line [103, 104, 105, 108]
+    title "Netis/heron 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 102 --> 113
+    line [103, 104, 105, 108, 112]
 ```
 
-2026-10-31 103 → 2026-12-03 108（+5）
+2026-11-01 103 → 2026-12-04 112（+9）
 
 
 ---

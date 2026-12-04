@@ -1,6 +1,6 @@
 # ontomato-ai/OntoPlato
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
 
 **面向企业的开源本体平台：治理数据身份权限并用 Agent 查询分析**
 
@@ -40,6 +40,18 @@
 > L5: OntoPlato is an open-source ontology platform distribution built on top of Ontomato. It extends the Ontomato core wi
 > L47: 2. Sign out and sign in as the domain administrator. Under **System Settings → Models → Providers and Models**, add
 > L62: OntoPlato maintains all **20 built-in `ontoplato-*` Agent Skills** centrally under `skills/` (`skills/zh/` and `ski
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ontomato-ai/OntoPlato 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
+```
+
+2026-12-03 10 → 2026-12-04 13（+3）
 
 
 ---

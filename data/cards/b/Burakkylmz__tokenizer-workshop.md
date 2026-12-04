@@ -1,6 +1,6 @@
 # Burakkylmz/tokenizer-workshop
 
-⭐ 27 · Python · 推送 2026-10-27 · [GitHub](https://github.com/Burakkylmz/tokenizer-workshop) · 个人维护
+⭐ 28 · Python · 推送 2026-10-27 · [GitHub](https://github.com/Burakkylmz/tokenizer-workshop) · 个人维护
 
 **教学型 Python 项目：从零实现字符/字节/BPE 分词器学习分词原理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Burakkylmz/tokenizer-workshop 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 14 --> 28
-    line [26, 15, 26, 27, 27]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 14 --> 29
+    line [26, 15, 26, 27, 28]
 ```
 
-2026-10-31 26 → 2026-12-03 27（+1）
+2026-11-01 26 → 2026-12-04 28（+2）
 
 
 ---

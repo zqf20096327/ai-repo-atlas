@@ -1,6 +1,6 @@
 # janclemenslab/das
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/janclemenslab/das) · [官网](http://janclemenslab.org/das/) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/janclemenslab/das) · [官网](http://janclemenslab.org/das/) · 组织维护
 
 **用深度神经网络自动标注动物发声的音频分割工具**
 
@@ -44,12 +44,12 @@ DAS 通过深度神经网络对原始音频录音中的动物发声进行自动�
 ```mermaid
 xychart-beta
     title "janclemenslab/das 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-10-31 35 → 2026-12-03 35（+0）
+2026-11-01 35 → 2026-12-04 35（+0）
 
 
 ---

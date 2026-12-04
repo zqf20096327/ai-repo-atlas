@@ -1,6 +1,6 @@
 # lamalab-org/chembench
 
-⭐ 147 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/lamalab-org/chembench) · [官网](https://chembench.lamalab.org/) · 组织维护
+⭐ 148 · Python · MIT · 推送 2026-01-26 · [GitHub](https://github.com/lamalab-org/chembench) · [官网](https://chembench.lamalab.org/) · 组织维护
 
 **评测 LLM 化学能力的 Python 基准测试套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lamalab-org/chembench 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 146 --> 148
-    line [147, 147]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 146 --> 149
+    line [147, 148]
 ```
 
-2026-10-31 147 → 2026-12-03 147（+0）
+2026-11-01 147 → 2026-12-04 148（+1）
 
 
 ---

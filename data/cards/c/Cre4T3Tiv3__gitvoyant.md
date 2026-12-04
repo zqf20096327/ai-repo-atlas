@@ -1,6 +1,6 @@
 # Cre4T3Tiv3/gitvoyant
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-03-30 · [GitHub](https://github.com/Cre4T3Tiv3/gitvoyant) · [官网](https://www.gitvoyant.ai/) · 个人维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-03-30 · [GitHub](https://github.com/Cre4T3Tiv3/gitvoyant) · [官网](https://www.gitvoyant.ai/) · 个人维护
 
 **Git 代码复杂度时序分析工具，追踪质量演化趋势**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cre4T3Tiv3/gitvoyant 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 85 --> 88
+    line [87, 86]
 ```
 
-2026-10-31 87 → 2026-12-03 87（+0）
+2026-11-01 87 → 2026-12-04 86（-1）
 
 
 ---

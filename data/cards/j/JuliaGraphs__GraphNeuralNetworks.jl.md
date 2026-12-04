@@ -1,6 +1,6 @@
 # JuliaGraphs/GraphNeuralNetworks.jl
 
-⭐ 315 · Julia · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JuliaGraphs/GraphNeuralNetworks.jl) · [官网](https://juliagraphs.org/GraphNeuralNetworks.jl) · 组织维护
+⭐ 315 · Julia · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JuliaGraphs/GraphNeuralNetworks.jl) · [官网](https://juliagraphs.org/GraphNeuralNetworks.jl) · 组织维护
 
 **Julia 图神经网络库：提供图卷积层与消息传递框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JuliaGraphs/GraphNeuralNetworks.jl 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-21", "2026-12-03"]
+    title "JuliaGraphs/GraphNeuralNetworks.jl 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 309 --> 316
-    line [310, 311, 312, 313, 314, 315]
+    line [310, 311, 312, 313, 314, 315, 315]
 ```
 
-2026-10-31 310 → 2026-12-03 315（+5）
+2026-11-01 310 → 2026-12-04 315（+5）
 
 
 ---

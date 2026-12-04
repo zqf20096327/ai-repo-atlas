@@ -1,6 +1,6 @@
 # pytorch/ort
 
-⭐ 370 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/pytorch/ort) · 组织维护
+⭐ 371 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/pytorch/ort) · 组织维护
 
 **用 ONNX Runtime 加速 PyTorch 训练与推理的库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pytorch/ort 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
-    y-axis "stars" 368 --> 371
-    line [369, 370, 370]
+    x-axis ["2026-11-01", "2026-11-12", "2026-12-04"]
+    y-axis "stars" 368 --> 372
+    line [369, 370, 371]
 ```
 
-2026-10-31 369 → 2026-12-03 370（+1）
+2026-11-01 369 → 2026-12-04 371（+2）
 
 
 ---

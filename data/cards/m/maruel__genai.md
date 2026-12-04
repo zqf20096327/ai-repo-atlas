@@ -1,6 +1,6 @@
 # maruel/genai
 
-⭐ 34 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/maruel/genai) · 个人维护
+⭐ 34 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
 **Go 语言的 LLM 多后端 SDK：一套类型安全 API 接入 20+ 家模型服务商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maruel/genai 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-23", "2026-12-04"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-10-31 32 → 2026-12-03 34（+2）
+2026-11-01 32 → 2026-12-04 34（+2）
 
 
 ---

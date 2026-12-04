@@ -1,6 +1,6 @@
 # brendmung/AbodeLLM
 
-⭐ 32 · 推送 2026-10-20 · [GitHub](https://github.com/brendmung/AbodeLLM) · 个人维护
+⭐ 33 · 推送 2026-10-20 · [GitHub](https://github.com/brendmung/AbodeLLM) · 个人维护
 
 **Android 端离线运行本地 LLM 的 AI 聊天助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brendmung/AbodeLLM 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 28, 31, 32, 32]
+    title "brendmung/AbodeLLM 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
+    y-axis "stars" 27 --> 34
+    line [29, 28, 31, 32, 33]
 ```
 
-2026-10-31 28 → 2026-12-03 32（+4）
+2026-11-01 29 → 2026-12-04 33（+4）
 
 
 ---

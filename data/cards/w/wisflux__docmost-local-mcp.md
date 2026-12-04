@@ -1,6 +1,6 @@
 # wisflux/docmost-local-mcp
 
-⭐ 16 · Rust · MIT · 推送 2026-07-12 · [GitHub](https://github.com/wisflux/docmost-local-mcp) · [官网](https://www.npmjs.com/package/@wisflux/docmost-local-mcp) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-07-12 · [GitHub](https://github.com/wisflux/docmost-local-mcp) · [官网](https://www.npmjs.com/package/@wisflux/docmost-local-mcp) · 个人维护
 
 **自托管 Docmost 的 MCP server：让 AI 客户端读写 wiki**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wisflux/docmost-local-mcp 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 13 --> 17
-    line [15, 14, 15, 16, 16]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 13 --> 19
+    line [15, 14, 15, 16, 18]
 ```
 
-2026-10-31 15 → 2026-12-03 16（+1）
+2026-11-01 15 → 2026-12-04 18（+3）
 
 
 ---

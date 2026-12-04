@@ -1,6 +1,6 @@
 # risingjerry/jianying-agent-cli
 
-⭐ 3 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/risingjerry/jianying-agent-cli) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/risingjerry/jianying-agent-cli) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex 等 agent 无 GUI 驱动剪映剪辑视频的 CLI**
 
@@ -42,6 +42,18 @@
 > L22: - **Headless** — no window, no clicks, no mouse. Runs on a machine nobody is watching.
 > L26: - **Two engines** — **jianying** renders drafts through the 剪映 app you already have installed, with its real transi
 > L62: The repo ships an Agent Skill (rules, the `jy.v1` envelope, recipes, limits) plus a tool-agnostic AGENTS.md.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "risingjerry/jianying-agent-cli 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-03 3 → 2026-12-04 4（+1）
 
 
 ---

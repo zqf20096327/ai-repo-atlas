@@ -1,6 +1,6 @@
 # McGill-NLP/weblinx
 
-⭐ 165 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/McGill-NLP/weblinx) · [官网](https://mcgill-nlp.github.io/weblinx) · 组织维护
+⭐ 166 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/McGill-NLP/weblinx) · [官网](https://mcgill-nlp.github.io/weblinx) · 组织维护
 
 **网页导航 agent 基准数据集及配套 Python 库**
 
@@ -46,12 +46,12 @@ McGill-NLP 发布的 ICML 2024 论文配套项目：提供 WebLINX 真实网站�
 ```mermaid
 xychart-beta
     title "McGill-NLP/weblinx 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 163 --> 166
-    line [164, 165, 165]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 163 --> 167
+    line [164, 165, 166]
 ```
 
-2026-10-31 164 → 2026-12-03 165（+1）
+2026-11-01 164 → 2026-12-04 166（+2）
 
 
 ---

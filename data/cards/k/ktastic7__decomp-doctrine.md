@@ -1,6 +1,6 @@
 # ktastic7/decomp-doctrine
 
-⭐ 14 · CC-BY-SA-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/ktastic7/decomp-doctrine) · 个人维护
+⭐ 16 · CC-BY-SA-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/ktastic7/decomp-doctrine) · 个人维护
 
 **给逆向工程/反编译者：保存 LLM 辅助工作知识的方法论与模板**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ktastic7/decomp-doctrine 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 11 --> 15
-    line [12, 14]
+    title "ktastic7/decomp-doctrine 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 17
+    line [12, 14, 16]
 ```
 
-2026-12-02 12 → 2026-12-03 14（+2）
+2026-12-02 12 → 2026-12-04 16（+4）
 
 
 ---

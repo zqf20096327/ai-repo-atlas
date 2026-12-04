@@ -1,6 +1,6 @@
 # generative-computing/granite-switch
 
-⭐ 137 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/generative-computing/granite-switch) · [官网](https://huggingface.co/ibm-granite/granite-switch-4.1-3b-preview) · 组织维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/generative-computing/granite-switch) · [官网](https://huggingface.co/ibm-granite/granite-switch-4.1-3b-preview) · 组织维护
 
 **面向 AI 开发者的 LoRA 适配器函数组合与部署工具链**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "generative-computing/granite-switch 星数(近 15 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 113 --> 139
-    line [119, 115, 120, 122, 126, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137]
+    title "generative-computing/granite-switch 星数(近 16 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 113 --> 142
+    line [119, 115, 120, 122, 126, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 140]
 ```
 
-2026-10-31 119 → 2026-12-03 137（+18）
+2026-11-01 119 → 2026-12-04 140（+21）
 
 
 ---

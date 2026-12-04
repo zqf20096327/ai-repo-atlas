@@ -1,6 +1,6 @@
 # rasbt/MachineLearning-QandAI-book
 
-⭐ 975 · Jupyter Notebook · BSD-3-Clause · 推送 2025-12-17 · [GitHub](https://github.com/rasbt/MachineLearning-QandAI-book) · [官网](https://www.amazon.com/Machine-Learning-AI-Essential-Questions/dp/1718503768) · 个人维护
+⭐ 974 · Jupyter Notebook · BSD-3-Clause · 推送 2025-12-17 · [GitHub](https://github.com/rasbt/MachineLearning-QandAI-book) · [官网](https://www.amazon.com/Machine-Learning-AI-Essential-Questions/dp/1718503768) · 个人维护
 
 **机器学习书籍《Machine Learning Q and AI》的配套材料仓库**
 
@@ -45,12 +45,12 @@ Sebastian Raschka 所著《Machine Learning Q and AI Beyond the Basics》一书�
 ```mermaid
 xychart-beta
     title "rasbt/MachineLearning-QandAI-book 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-12-04"]
     y-axis "stars" 971 --> 976
-    line [972, 973, 972, 973, 974, 975, 975]
+    line [972, 973, 972, 973, 974, 975, 974]
 ```
 
-2026-10-31 972 → 2026-12-03 975（+3）
+2026-11-01 972 → 2026-12-04 974（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jhd3197/CachiBot
 
-⭐ 22 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/jhd3197/CachiBot) · [官网](https://cachibot.ai) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/jhd3197/CachiBot) · [官网](https://cachibot.ai) · 个人维护 · 中文 README
 
 **可视化多 agent 平台：构建、部署与审计 AI 机器人**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "jhd3197/CachiBot 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-10-31 21 → 2026-12-03 22（+1）
+2026-11-01 21 → 2026-12-04 23（+2）
 
 
 ---

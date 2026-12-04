@@ -1,6 +1,6 @@
 # stepfun-ai/StepMesh
 
-⭐ 395 · C++ · Apache-2.0 · 推送 2026-01-28 · [GitHub](https://github.com/stepfun-ai/StepMesh) · 组织维护 · 中文 README
+⭐ 396 · C++ · Apache-2.0 · 推送 2026-01-28 · [GitHub](https://github.com/stepfun-ai/StepMesh) · 组织维护 · 中文 README
 
 **Attention-FFN 分离架构的高性能低延迟通信库**
 
@@ -46,12 +46,12 @@ StepFun 开发的分布式通信库，服务于 Attention-FFN 解耦（分离式
 ```mermaid
 xychart-beta
     title "stepfun-ai/StepMesh 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 389 --> 396
-    line [391, 390, 392, 393, 394, 395, 395]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 389 --> 397
+    line [391, 390, 392, 393, 394, 395, 396]
 ```
 
-2026-10-31 391 → 2026-12-03 395（+4）
+2026-11-01 391 → 2026-12-04 396（+5）
 
 
 ---

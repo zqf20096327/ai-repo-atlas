@@ -1,6 +1,6 @@
 # karacca/moodstone
 
-⭐ 47 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/karacca/moodstone) · [官网](https://moodstone.expo.app) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/karacca/moodstone) · [官网](https://moodstone.expo.app) · 个人维护
 
 **给 React Native AI agent 的程序化生成动画头像组件库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "karacca/moodstone 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 42 --> 48
-    line [46, 43, 46, 45, 46, 47, 47]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 42 --> 49
+    line [46, 43, 46, 45, 46, 47, 48]
 ```
 
-2026-10-31 46 → 2026-12-03 47（+1）
+2026-11-01 46 → 2026-12-04 48（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # bespokelabsai/curator
 
-⭐ 1,765 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/bespokelabsai/curator) · [官网](https://docs.bespokelabs.ai/bespoke-curator) · 组织维护 · 中文 README
+⭐ 1,766 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/bespokelabsai/curator) · [官网](https://docs.bespokelabs.ai/bespoke-curator) · 组织维护 · 中文 README
 
 **面向后训练数据准备的开发者库：批量推理与合成数据生产**
 
@@ -46,13 +46,13 @@ Bespoke Curator 是一个 Python 库，用于构建合成数据管道与结构�
 
 ```mermaid
 xychart-beta
-    title "bespokelabsai/curator 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03"]
+    title "bespokelabsai/curator 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
     y-axis "stars" 1749 --> 1768
-    line [1759, 1750, 1764, 1766, 1767, 1766, 1765, 1764, 1763, 1765]
+    line [1759, 1750, 1764, 1766, 1767, 1766, 1765, 1764, 1763, 1765, 1766]
 ```
 
-2026-10-31 1,759 → 2026-12-03 1,765（+6）
+2026-11-01 1,759 → 2026-12-04 1,766（+7）
 
 
 ---

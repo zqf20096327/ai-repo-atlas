@@ -1,6 +1,6 @@
 # MadnessEngineering/Omnispindle
 
-⭐ 10 · Python · 推送 2026-11-30 · [GitHub](https://github.com/MadnessEngineering/Omnispindle) · [官网](https://madnessinteractive.cc/) · 组织维护
+⭐ 10 · Python · 推送 2026-12-03 · [GitHub](https://github.com/MadnessEngineering/Omnispindle) · [官网](https://madnessinteractive.cc/) · 组织维护
 
 **为 AI agent 提供任务管理与知识沉淀的 FastMCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MadnessEngineering/Omnispindle 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zackyangzeqi-spec/strata-n1x-Zackyzq
 
-⭐ 4 · CSS · MIT · 推送 2026-10-31 · [GitHub](https://github.com/zackyangzeqi-spec/strata-n1x-Zackyzq) · [官网](https://zackyangzeqi-spec.github.io/strata-n1x-Zackyzq/) · 个人维护 · 中文 README
+⭐ 5 · CSS · MIT · 推送 2026-10-31 · [GitHub](https://github.com/zackyangzeqi-spec/strata-n1x-Zackyzq) · [官网](https://zackyangzeqi-spec.github.io/strata-n1x-Zackyzq/) · 个人维护 · 中文 README
 
 **在 N1X 128GB Windows ARM64 笔记本本地运行 DeepSeek 1017 的推理与桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zackyangzeqi-spec/strata-n1x-Zackyzq 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-27 3 → 2026-12-03 4（+1）
+2026-11-27 3 → 2026-12-04 5（+2）
 
 
 ---

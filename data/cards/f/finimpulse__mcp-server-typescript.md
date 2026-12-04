@@ -1,6 +1,6 @@
 # finimpulse/mcp-server-typescript
 
-⭐ 11 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/finimpulse/mcp-server-typescript) · [官网](https://developers.finimpulse.com/) · 组织维护
+⭐ 11 · TypeScript · ISC · 推送 2026-12-03 · [GitHub](https://github.com/finimpulse/mcp-server-typescript) · [官网](https://developers.finimpulse.com/) · 组织维护
 
 **给 AI 客户端提供金融数据的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | ISC |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "finimpulse/mcp-server-typescript 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-26", "2026-12-04"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-26 11 → 2026-12-03 11（+0）
+2026-11-26 11 → 2026-12-04 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # greenthree/ProbHub-skill
 
-⭐ 13 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/greenthree/ProbHub-skill) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/greenthree/ProbHub-skill) · 个人维护 · 中文 README
 
 **算法竞赛出题工作流：题面、数据、验证到 DOMjudge 打包一站式完成**
 
@@ -51,12 +51,12 @@
 ```mermaid
 xychart-beta
     title "greenthree/ProbHub-skill 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-19", "2026-12-04"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-31 12 → 2026-12-03 13（+1）
+2026-11-01 12 → 2026-12-04 13（+1）
 
 
 ---

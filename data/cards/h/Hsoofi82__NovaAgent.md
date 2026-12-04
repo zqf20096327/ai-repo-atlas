@@ -1,6 +1,6 @@
 # Hsoofi82/NovaAgent
 
-⭐ 27 · TypeScript · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/Hsoofi82/NovaAgent) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/Hsoofi82/NovaAgent) · 个人维护 · 中文 README
 
 **自托管的 Telegram AI Agent 平台，运行于 Cloudflare Workers**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hsoofi82/NovaAgent 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 24 --> 28
-    line [26, 25, 26, 27, 27]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 24 --> 29
+    line [26, 25, 26, 27, 28]
 ```
 
-2026-10-31 26 → 2026-12-03 27（+1）
+2026-11-01 26 → 2026-12-04 28（+2）
 
 
 ---

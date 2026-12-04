@@ -1,6 +1,6 @@
 # burn001/agent4d
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/burn001/agent4d) · [官网](https://burn001.github.io/agent4d/) · 个人维护
+⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/burn001/agent4d) · [官网](https://burn001.github.io/agent4d/) · 个人维护
 
 **本地只读 3D 可视化查看器：实时观察 Claude Code 智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "burn001/agent4d 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 6, 7]
 ```
 
-2026-11-08 3 → 2026-12-03 6（+3）
+2026-11-08 3 → 2026-12-04 7（+4）
 
 
 ---

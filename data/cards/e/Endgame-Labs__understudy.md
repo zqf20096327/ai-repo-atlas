@@ -1,6 +1,6 @@
 # Endgame-Labs/understudy
 
-⭐ 10 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Endgame-Labs/understudy) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Endgame-Labs/understudy) · 组织维护
 
 **CPU-only LLM 代理：学习重复问题的答案以减少上游调用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Endgame-Labs/understudy 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 4 --> 11
-    line [5, 7, 8, 9, 10]
+    title "Endgame-Labs/understudy 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 4 --> 13
+    line [5, 7, 8, 9, 10, 12]
 ```
 
-2026-11-02 5 → 2026-12-03 10（+5）
+2026-11-02 5 → 2026-12-04 12（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # pdewost/coding-constitution
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/pdewost/coding-constitution) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/pdewost/coding-constitution) · 个人维护
 
 **治理 AI 编程 agent 的宪法与 hook 强制层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pdewost/coding-constitution 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-04"]
     y-axis "stars" 12 --> 19
     line [13, 14, 16, 17, 18, 18]
 ```
 
-2026-10-31 13 → 2026-12-03 18（+5）
+2026-11-01 13 → 2026-12-04 18（+5）
 
 
 ---

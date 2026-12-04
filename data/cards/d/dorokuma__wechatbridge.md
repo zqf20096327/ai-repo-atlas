@@ -1,6 +1,6 @@
 # dorokuma/wechatbridge
 
-⭐ 11 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/dorokuma/wechatbridge) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dorokuma/wechatbridge) · 个人维护 · 中文 README
 
 **把个人微信消息桥接到终端编码 agent，回复与文件双向回传**
 
@@ -40,6 +40,18 @@
 > L14: WeChatBridge runs in the background and keeps long-polling WeChat for new messages through Tencent's official iLink
 > L20:     C <--> D["🤖 CLI Agents<br/>agy / codex / grok / dsh / pig"]
 > L30: |🔀 **5 backends, hot-swap**|`/backend` switches `agy` / `codex` / `grok` / `dsh` / `pig` at runtime — no restart, p
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dorokuma/wechatbridge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-03 11 → 2026-12-04 11（+0）
 
 
 ---

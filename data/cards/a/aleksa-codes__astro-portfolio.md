@@ -1,6 +1,6 @@
 # aleksa-codes/astro-portfolio
 
-⭐ 29 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/aleksa-codes/astro-portfolio) · [官网](https://aleksa.codes) · 个人维护
+⭐ 29 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aleksa-codes/astro-portfolio) · [官网](https://aleksa.codes) · 个人维护
 
 **带 AI 聊天助手与博客的个人作品集网站模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aleksa-codes/astro-portfolio 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-12-04"]
     y-axis "stars" 28 --> 31
     line [30, 29, 29]
 ```
 
-2026-10-31 30 → 2026-12-03 29（-1）
+2026-11-01 30 → 2026-12-04 29（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # NVIDIA/auto-ontology
 
-⭐ 18,803 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
+⭐ 19,020 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
 
-**从企业数据自动起草本体，为 LLM/agent 提供可校验的语义层**
+**从元数据自动构建本体层，为 agent 提供可信业务语义与 SQL 溯源**
 
-NVIDIA 开源的 Python 框架，从现有 schema、元数据与查询历史自动生成本体（ontology）初稿，经专家认证后通过 MCP、CLI 与 API 向任意 agent harness 提供业务概念、映射、关系、指标与血缘。核心机制为两阶段流程：生成（catalog 摄取、外键推断、pgvector 嵌入、语义编译）与回答（retrieve/run_sql/submit 工具循环，每个答案附 SQL 与步骤）。首个用例为 text-to-SQL，需要 Docker Compose v2、uv 与 NVIDIA API key。
+NVIDIA 出品的 Python 库：从 schema、元数据与查询历史生成企业本体初稿（概念、映射、关系、指标、血缘、认证六类元素），经专家在 UI/API 中校验认证后，通过 MCP、CLI 和 API 供任意 agent harness 调用。回答阶段 agent 按检索→SQL 校验→提交的工具循环运行，每条答案附带 SQL 与生成步骤；不含广告数据等问题会先做 answerability 检查。首个用例是 text-to-SQL，Quickstart 用 Docker Compose 加载微软示例数据库运行完整技术栈。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ NVIDIA 开源的 Python 框架，从现有 schema、元数据与查询历史自�
 
 ## 能力要点
 
-- 从 schema、元数据与查询历史自动生成本体初稿，专家认证后复用
-- 通过 MCP、CLI 与 API 将语义上下文暴露给任意 agent harness
-- 回答附 SQL 与执行步骤，支持 check_answerable 可答性检查
-- 兼容 Apache Ossie 标准导入导出语义模型
+- 从 schema/元数据/查询历史自动生成本体初稿，含 PII 标记与 pgvector 嵌入
+- 通过 MCP、CLI、API 向任意 agent harness 提供语义上下文
+- 答案附带 SQL 与步骤，支持 check_answerable 覆盖度检查
+- 兼容 Apache Ossie 开放标准，可导入导出 Ossie YAML
 
 ## 适用场景
 
-- 企业 text-to-SQL 场景中统一指标口径与业务术语
-- 多源数据存在定义冲突时给 agent 提供受治理的语义上下文
-- 用真实问题验证并认证本体草稿后再交由 agent 使用
+- 为企业数据仓库构建受治理的 text-to-SQL 语义层
+- 让 agent 用业务术语提问并路由到正确的数据源
+- 多来源定义冲突时统一指标口径与血缘追溯
 
 ## 场景标签
 
-`数据分析` `知识图谱` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: NVIDIA Auto Ontology is an open library that drafts an ontology from existing context (schemas, metadata, query hist
 > L19: - **Expose:** serve context to any agent harness through MCP, CLI, and API.
-> L219: |MCP server|FastMCP|Read-only agent tools over the public API|3003|
+> L36: This runs Auto Ontology with Docker Compose against Wide World Importers,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/auto-ontology 星数(近 26 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 20673
-    line [595, 653, 673, 691, 102, 10212, 11798, 12204, 12523, 12799, 13002, 13310, 13620, 13795, 13949, 14050, 14169, 14339, 14666, 14931, 15031, 15672, 16705, 17673, 18260, 18803]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 20911
+    line [653, 673, 691, 102, 10212, 11798, 12204, 12523, 12799, 13002, 13310, 13620, 13795, 13949, 14050, 14169, 14339, 14666, 14931, 15031, 15672, 16705, 17673, 18260, 18803, 19020]
 ```
 
-2026-10-30 595 → 2026-12-03 18,803（+18,208）
+2026-10-31 653 → 2026-12-04 19,020（+18,367）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `71cf1c3efdb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `4ee826ff3718` · [字段定义](../../DATASET.md)*

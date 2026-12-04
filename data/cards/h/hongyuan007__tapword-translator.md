@@ -1,6 +1,6 @@
 # hongyuan007/tapword-translator
 
-⭐ 269 · TypeScript · AGPL-3.0 · 推送 2026-07-26 · [GitHub](https://github.com/hongyuan007/tapword-translator) · [官网](http://www.tapword.cn) · 个人维护 · 中文 README
+⭐ 268 · TypeScript · AGPL-3.0 · 推送 2026-07-26 · [GitHub](https://github.com/hongyuan007/tapword-translator) · [官网](http://www.tapword.cn) · 个人维护 · 中文 README
 
 **在原文下方显示字幕式 AI 翻译的 Chrome 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hongyuan007/tapword-translator 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 268 --> 273
-    line [272, 271, 270, 269, 270, 269, 269]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 267 --> 273
+    line [272, 271, 270, 269, 270, 269, 268]
 ```
 
-2026-10-31 272 → 2026-12-03 269（-3）
+2026-11-01 272 → 2026-12-04 268（-4）
 
 
 ---

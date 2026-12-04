@@ -1,6 +1,6 @@
 # Wuvomi/shortcut-cli
 
-⭐ 14 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Wuvomi/shortcut-cli) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Wuvomi/shortcut-cli) · 个人维护 · 中文 README
 
 **给 AI 生成/编辑 iOS 快捷指令用的无损格式转换 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wuvomi/shortcut-cli 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-12-03"]
-    y-axis "stars" 9 --> 15
-    line [11, 10, 12, 13, 14, 14]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-12-04"]
+    y-axis "stars" 9 --> 16
+    line [11, 10, 12, 13, 14, 15]
 ```
 
-2026-10-31 11 → 2026-12-03 14（+3）
+2026-11-01 11 → 2026-12-04 15（+4）
 
 
 ---

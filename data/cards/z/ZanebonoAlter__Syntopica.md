@@ -1,6 +1,6 @@
 # ZanebonoAlter/Syntopica
 
-⭐ 27 · Go · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/ZanebonoAlter/Syntopica) · 个人维护 · 中文 README
+⭐ 27 · Go · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ZanebonoAlter/Syntopica) · 个人维护 · 中文 README
 
 **面向个人研究的语义化 RSS 信息工作台：把订阅整理成主题脉络**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZanebonoAlter/Syntopica 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    title "ZanebonoAlter/Syntopica 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 23 --> 28
-    line [24, 26, 27]
+    line [24, 26, 27, 27]
 ```
 
-2026-10-31 24 → 2026-12-03 27（+3）
+2026-11-01 24 → 2026-12-04 27（+3）
 
 
 ---

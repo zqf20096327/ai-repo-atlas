@@ -1,6 +1,6 @@
 # sungeuns/foundation-model-engineering
 
-⭐ 26 · MDX · MIT · 推送 2026-11-25 · [GitHub](https://github.com/sungeuns/foundation-model-engineering) · [官网](https://sungeuns.github.io/foundation-model-engineering/) · 个人维护
+⭐ 26 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sungeuns/foundation-model-engineering) · [官网](https://sungeuns.github.io/foundation-model-engineering/) · 个人维护
 
 **免费中英韩基础模型工程教材，含 CPU PyTorch 实验**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sungeuns/foundation-model-engineering 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-26", "2026-12-04"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-26 26 → 2026-12-03 26（+0）
+2026-11-26 26 → 2026-12-04 26（+0）
 
 
 ---

@@ -43,12 +43,12 @@ Patrick Baumgartner（42talents，Java Champion）的会议演讲仓库，主题
 ```mermaid
 xychart-beta
     title "patbaumgartner/talk-intelligent-applications-with-spring-ai 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ai4s-research/awesome-text-to-speech
 
-⭐ 10 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ai4s-research/awesome-text-to-speech) · 组织维护
+⭐ 11 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ai4s-research/awesome-text-to-speech) · 组织维护
 
 **面向 TTS/语音合成研究者的模型与论文策展清单（聚焦 2025–2026）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai4s-research/awesome-text-to-speech 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-03 10（+0）
+2026-12-02 10 → 2026-12-04 11（+1）
 
 
 ---

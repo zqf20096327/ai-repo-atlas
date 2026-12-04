@@ -1,6 +1,6 @@
 # Soulmate-Halo/qiling-soulmate
 
-⭐ 145 · 推送 2026-11-14 · [GitHub](https://github.com/Soulmate-Halo/qiling-soulmate) · [官网](https://qiling.swcbg.com) · 个人维护 · 中文 README
+⭐ 147 · 推送 2026-11-14 · [GitHub](https://github.com/Soulmate-Halo/qiling-soulmate) · [官网](https://qiling.swcbg.com) · 个人维护 · 中文 README
 
 **商业 AI 编程助手产品的社区与运营入口仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Soulmate-Halo/qiling-soulmate 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 136 --> 146
-    line [138, 139, 137, 139, 140, 141, 142, 145, 145]
+    title "Soulmate-Halo/qiling-soulmate 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 136 --> 148
+    line [139, 137, 139, 140, 141, 142, 145, 147]
 ```
 
-2026-10-31 138 → 2026-12-03 145（+7）
+2026-11-01 139 → 2026-12-04 147（+8）
 
 
 ---

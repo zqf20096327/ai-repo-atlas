@@ -1,6 +1,6 @@
 # wednesday-solutions/alfred
 
-⭐ 189 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wednesday-solutions/alfred) · [官网](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · 组织维护
+⭐ 191 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wednesday-solutions/alfred) · [官网](https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-repo) · 组织维护
 
 **为 Claude Code 等 AI 编码代理提供技能手册的开源集合**
 
@@ -40,6 +40,18 @@ Wednesday Solutions 发布的开放核心（open core）项目：仓库内含 15
 > L11: Each playbook is a short file your agent reads before it starts, so it tests every change in your real app and chec
 > L216: - Each skill is a folder with a `SKILL.md`, plain Markdown your agent reads when your request matches it. Nothing 
 > L21: Alfred is open core. The 15 playbooks in this repo are free forever and yours to keep. Alfred Pro gets you every pa
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wednesday-solutions/alfred 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 188 --> 192
+    line [189, 191]
+```
+
+2026-12-03 189 → 2026-12-04 191（+2）
 
 
 ---

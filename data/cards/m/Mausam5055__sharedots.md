@@ -1,6 +1,6 @@
 # Mausam5055/sharedots
 
-⭐ 6 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Mausam5055/sharedots) · [官网](sharedots.vercel.app) · 组织维护
+⭐ 7 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Mausam5055/sharedots) · [官网](sharedots.vercel.app) · 组织维护
 
 **跨设备闲散算力组网的分布式执行网格，附 P2P 远控与 AI 控制**
 
@@ -40,6 +40,18 @@
 
 > L126: |**Complex Setup (Kubernetes / Ray / Slurm)**|Requires homogeneous Linux VMs, root privileges, YAML manifests, and
 > L5: ### *Unified Distributed Compute Fabric, Distributed ML Execution Mesh & 60fps P2P Remote Control Plane*
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mausam5055/sharedots 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-03 6 → 2026-12-04 7（+1）
 
 
 ---

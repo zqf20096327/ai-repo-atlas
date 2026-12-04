@@ -1,6 +1,6 @@
 # Gaurav-x111/ros2_info
 
-⭐ 46 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Gaurav-x111/ros2_info) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Gaurav-x111/ros2_info) · 个人维护
 
 **面向 ROS 2 开发者的 Rust 终端 IDE 与实时监控面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gaurav-x111/ros2_info 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-10-31 46 → 2026-12-03 46（+0）
+2026-11-01 46 → 2026-12-04 46（+0）
 
 
 ---

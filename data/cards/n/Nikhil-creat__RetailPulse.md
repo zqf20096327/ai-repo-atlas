@@ -42,6 +42,18 @@
 > L54: |RAG|TF-IDF retrieval, citations, abstains when unsure, optional LLM rewrite|`retailpulse/rag.py`|
 > L55: |Agent|Rule planner (+ optional LLM planner validated against an allow-list), step budget, audit|`retailpulse/agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/RetailPulse 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `c1d9d82be72d` · [字段定义](../../DATASET.md)*

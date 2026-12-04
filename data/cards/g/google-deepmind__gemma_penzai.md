@@ -43,13 +43,13 @@ Google DeepMind 维护的 JAX 研究工具包，基于 Penzai 扩展对 Gemma 3 
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/gemma_penzai 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "google-deepmind/gemma_penzai 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 100 --> 103
-    line [101, 102]
+    line [101, 102, 102]
 ```
 
-2026-10-31 101 → 2026-12-03 102（+1）
+2026-11-01 101 → 2026-12-04 102（+1）
 
 
 ---

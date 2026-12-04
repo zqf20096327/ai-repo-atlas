@@ -41,6 +41,18 @@
 > L21: |💬 SLM Chat with Context|On-device Small LM like Qwen 0.5B generates answers grounded in PDF context.|
 > L41: - Combined context is used to prompt a local SLM (Qwen) to generate the answer
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nishchaljs/MobiRAG 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-03 30 → 2026-12-04 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `0ed4a414ad50` · [字段定义](../../DATASET.md)*

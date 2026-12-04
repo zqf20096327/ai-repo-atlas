@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "popiliadam/platinum-seo-engine 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-12-03"]
+    title "popiliadam/platinum-seo-engine 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
     y-axis "stars" 25 --> 28
-    line [26, 27, 26, 26]
+    line [27, 26, 26]
 ```
 
-2026-10-31 26 → 2026-12-03 26（+0）
+2026-11-01 27 → 2026-12-04 26（-1）
 
 
 ---

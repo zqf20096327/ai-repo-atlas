@@ -1,6 +1,6 @@
 # Pukhaan/forma-board
 
-⭐ 8 · TypeScript · AGPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Pukhaan/forma-board) · [官网](https://formaboard.app) · 个人维护
+⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Pukhaan/forma-board) · [官网](https://formaboard.app) · 个人维护
 
 **给开发者与设计师的本地无限画布，AI 可读写项目资料板**
 
@@ -46,12 +46,12 @@ macOS 上的无限画布应用，把项目的图片、视频、链接、笔记�
 ```mermaid
 xychart-beta
     title "Pukhaan/forma-board 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 3 --> 9
-    line [4, 6, 7, 8, 8]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-04"]
+    y-axis "stars" 3 --> 10
+    line [4, 6, 7, 8, 9]
 ```
 
-2026-11-08 4 → 2026-12-03 8（+4）
+2026-11-08 4 → 2026-12-04 9（+5）
 
 
 ---

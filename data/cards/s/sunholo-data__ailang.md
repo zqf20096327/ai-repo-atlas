@@ -1,6 +1,6 @@
 # sunholo-data/ailang
 
-⭐ 39 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sunholo-data/ailang) · [官网](http://ailang.sunholo.com/) · 组织维护
+⭐ 39 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/sunholo-data/ailang) · [官网](http://ailang.sunholo.com/) · 组织维护
 
 **面向 AI 编码代理的确定性纯函数式编程语言及 CLI**
 
@@ -45,13 +45,13 @@ AILANG 是一门纯函数式、带效果类型系统的编程语言，定位为 
 
 ```mermaid
 xychart-beta
-    title "sunholo-data/ailang 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
+    title "sunholo-data/ailang 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04"]
     y-axis "stars" 34 --> 40
-    line [36, 37, 35, 38, 39, 39]
+    line [37, 35, 38, 39, 39]
 ```
 
-2026-10-31 36 → 2026-12-03 39（+3）
+2026-11-01 37 → 2026-12-04 39（+2）
 
 
 ---

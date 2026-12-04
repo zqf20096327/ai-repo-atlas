@@ -1,6 +1,6 @@
 # AmitTzah/ahkllm
 
-⭐ 26 · AutoHotkey · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/AmitTzah/ahkllm) · 个人维护
+⭐ 27 · AutoHotkey · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/AmitTzah/ahkllm) · 个人维护
 
 **Windows 全局热键 + 完整聊天客户端的 LLM 桌面助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AmitTzah/ahkllm 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-10-31 24 → 2026-12-03 26（+2）
+2026-11-01 24 → 2026-12-04 27（+3）
 
 
 ---

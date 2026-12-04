@@ -1,6 +1,6 @@
 # TimeBlindness/time-blindness
 
-⭐ 69 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/TimeBlindness/time-blindness) · [官网](https://timeblindness.github.io/) · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/TimeBlindness/time-blindness) · [官网](https://timeblindness.github.io/) · 组织维护
 
 **评测视频语言模型纯时序理解能力的基准数据集 SpookyBench**
 
@@ -46,12 +46,12 @@ CVPR 论文配套的基准数据集与评测代码：451 个视频仅通过噪�
 ```mermaid
 xychart-beta
     title "TimeBlindness/time-blindness 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    x-axis ["2026-11-01", "2026-11-13", "2026-12-04"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70]
 ```
 
-2026-10-31 68 → 2026-12-03 69（+1）
+2026-11-01 68 → 2026-12-04 70（+2）
 
 
 ---

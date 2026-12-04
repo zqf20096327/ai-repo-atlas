@@ -1,6 +1,6 @@
 # backpropbrigade-dev/Mail-Craft-AI
 
-⭐ 4 · TypeScript · 推送 2026-10-23 · [GitHub](https://github.com/backpropbrigade-dev/Mail-Craft-AI) · [官网](https://ai-email-generator-wine.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向邮件撰写者的 AI 邮件生成器，输入信息生成邮件并可导出**
 

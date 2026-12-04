@@ -1,6 +1,6 @@
 # zhuchenyan212/gewei-account-guard
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/zhuchenyan212/gewei-account-guard) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/zhuchenyan212/gewei-account-guard) · 个人维护 · 中文 README
 
 **个微运营者的微信号风险自查与封禁申诉自救 Skill**
 
@@ -41,6 +41,18 @@
 > L8: > **一句话介绍（可直接引用）**：gewei-account-guard 是面向个人微信号 / 个微运营者的开源「账号体检 + 封号自救」Skill（AI 技能包），覆盖微信号封号、限制登录、辅助验证、解封申诉、新号加人受限、微
 > L10: 一个 Skill 文件包，装进你的 AI 客户端（Qoder、Claude Code、CodeBuddy、OpenClaw / ClawHub、SkillHub、skills.sh 等支持 Agent Skills 的客户端），它
 > L31: |风险分级|按绿 / 黄 / 红三级 + 0–100 分启发式自查（账号年龄、实名、设备数、同 IP 号数、加人节奏、异地登录、投诉量、当前状态、申诉历史、非官方环境等 20+ 因子）|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhuchenyan212/gewei-account-guard 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

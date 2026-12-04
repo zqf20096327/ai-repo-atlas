@@ -45,12 +45,12 @@ Tera 是一个 Rust 守护进程：通过 WhatsApp Rust 连接 WhatsApp Web（�
 ```mermaid
 xychart-beta
     title "isala404/Tera 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-10-31 97 → 2026-12-03 97（+0）
+2026-11-01 97 → 2026-12-04 97（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # GeostatsGuy/PythonNumericalDemos
 
-⭐ 1,471 · Jupyter Notebook · MIT · 推送 2026-03-03 · [GitHub](https://github.com/GeostatsGuy/PythonNumericalDemos) · 组织维护
+⭐ 1,472 · Jupyter Notebook · MIT · 推送 2026-03-03 · [GitHub](https://github.com/GeostatsGuy/PythonNumericalDemos) · 组织维护
 
 **面向教学的地理统计与机器学习 Python 演示代码集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GeostatsGuy/PythonNumericalDemos 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-04"]
     y-axis "stars" 1470 --> 1475
-    line [1474, 1473, 1472, 1471, 1471]
+    line [1474, 1473, 1472, 1471, 1472]
 ```
 
-2026-10-31 1,474 → 2026-12-03 1,471（-3）
+2026-11-01 1,474 → 2026-12-04 1,472（-2）
 
 
 ---

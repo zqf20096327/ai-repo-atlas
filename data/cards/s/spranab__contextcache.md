@@ -1,6 +1,6 @@
 # spranab/contextcache
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/spranab/contextcache) · [官网](https://github.com/spranab/contextcache) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/spranab/contextcache) · [官网](https://github.com/spranab/contextcache) · 个人维护
 
 **给 LLM 工具调用开发者的 KV 缓存中间件：缓存工具 schema 预填充**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spranab/contextcache 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 22（+0）
 
 
 ---

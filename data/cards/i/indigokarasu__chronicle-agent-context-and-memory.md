@@ -1,6 +1,6 @@
 # indigokarasu/chronicle-agent-context-and-memory
 
-⭐ 12 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/indigokarasu/chronicle-agent-context-and-memory) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/indigokarasu/chronicle-agent-context-and-memory) · 个人维护
 
 **为 Hermes Agent 提供本地 SQLite 长期记忆与上下文压缩的插件**
 
@@ -46,12 +46,12 @@ Chronicle 是 Hermes Agent 的双槽位插件：作为 Memory Provider 持久捕
 ```mermaid
 xychart-beta
     title "indigokarasu/chronicle-agent-context-and-memory 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-12-04"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-10-31 11 → 2026-12-03 12（+1）
+2026-11-01 11 → 2026-12-04 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # georgernstgraf/polished-recognition
 
-⭐ 16 · Kotlin · MIT · 推送 2026-12-01 · [GitHub](https://github.com/georgernstgraf/polished-recognition) · [官网](https://f-droid.org/packages/com.georgernstgraf.polishedrecognition) · 个人维护
+⭐ 16 · Kotlin · MIT · 推送 2026-12-03 · [GitHub](https://github.com/georgernstgraf/polished-recognition) · [官网](https://f-droid.org/packages/com.georgernstgraf.polishedrecognition) · 个人维护
 
 **Android 语音键盘：自选 STT+LLM，把口述打磨成成品文字**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgernstgraf/polished-recognition 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-30", "2026-12-04"]
     y-axis "stars" 11 --> 17
     line [13, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-10-31 13 → 2026-12-03 16（+3）
+2026-11-01 13 → 2026-12-04 16（+3）
 
 
 ---

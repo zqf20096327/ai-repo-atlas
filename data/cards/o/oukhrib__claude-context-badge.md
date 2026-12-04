@@ -1,6 +1,6 @@
 # oukhrib/claude-context-badge
 
-⭐ 3 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/oukhrib/claude-context-badge) · [官网](https://oukhrib.com?utm_source=claude-context-badge) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/oukhrib/claude-context-badge) · [官网](https://oukhrib.com?utm_source=claude-context-badge) · 个人维护
 
 **为 Claude Code 会话在侧边栏显示上下文与空闲时长**
 
@@ -40,6 +40,18 @@
 > L5:  See the context size and idle time of every Claude Code session, right in the Claude desktop app sidebar.
 > L19: The Claude desktop app doesn't show how big a session's context is or how long it has been idle. **Context Badge** 
 > L23: - **Context size per session**: the tokens in the conversation's latest turn (`290k`), read from Claude Code's own 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oukhrib/claude-context-badge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-03 3 → 2026-12-04 4（+1）
 
 
 ---

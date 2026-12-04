@@ -1,6 +1,6 @@
 # mlalma/kokoro-ios
 
-⭐ 297 · Swift · MIT · 推送 2026-01-10 · [GitHub](https://github.com/mlalma/kokoro-ios) · 个人维护
+⭐ 298 · Swift · MIT · 推送 2026-01-10 · [GitHub](https://github.com/mlalma/kokoro-ios) · 个人维护
 
 **Kokoro TTS 的 Swift/MLX 移植库，供 iOS/macOS 应用集成语音合成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mlalma/kokoro-ios 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 293 --> 298
-    line [294, 296, 297]
+    title "mlalma/kokoro-ios 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 293 --> 299
+    line [294, 296, 297, 298]
 ```
 
-2026-10-31 294 → 2026-12-03 297（+3）
+2026-11-01 294 → 2026-12-04 298（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # orca-mi/orca-mi
 
-⭐ 5 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/orca-mi/orca-mi) · [官网](https://orca-mi.github.io) · 个人维护
+⭐ 7 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/orca-mi/orca-mi) · [官网](https://orca-mi.github.io) · 个人维护
 
 **面向分子影像研究的 Windows 工作站：浏览、融合、分割与剂量计算**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "orca-mi/orca-mi 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-27", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-19", "2026-11-27", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-11-19 3 → 2026-12-03 5（+2）
+2026-11-19 3 → 2026-12-04 7（+4）
 
 
 ---

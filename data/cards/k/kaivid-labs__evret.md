@@ -1,6 +1,6 @@
 # kaivid-labs/evret
 
-⭐ 20 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kaivid-labs/evret) · [官网](https://kaivid-labs.github.io/evret/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/kaivid-labs/evret) · [官网](https://kaivid-labs.github.io/evret/) · 个人维护
 
 **检索系统评测框架：为推荐/RAG/搜索计算标准 IR 指标**
 
@@ -45,12 +45,12 @@ Python 检索评测框架，面向推荐、RAG 与搜索系统的检索器评估
 ```mermaid
 xychart-beta
     title "kaivid-labs/evret 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-10-31 19 → 2026-12-03 20（+1）
+2026-11-01 19 → 2026-12-04 20（+1）
 
 
 ---

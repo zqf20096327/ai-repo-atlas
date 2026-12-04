@@ -45,12 +45,12 @@ Node.js 命令行工具，将 PDF 转换为面向 LLM 的 XML 封装文本、Mar
 ```mermaid
 xychart-beta
     title "chetnasinghx/pdfforai 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-03 10（+0）
+2026-11-28 10 → 2026-12-04 10（+0）
 
 
 ---

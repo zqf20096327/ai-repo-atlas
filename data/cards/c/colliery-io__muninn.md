@@ -1,6 +1,6 @@
 # colliery-io/muninn
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/colliery-io/muninn) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/colliery-io/muninn) · 组织维护
 
 **面向 AI 编码代理的隐私优先递归上下文网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "colliery-io/muninn 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 15（+1）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeljkoavramovic/agentic-design-patterns 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
+    title "zeljkoavramovic/agentic-design-patterns 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-12", "2026-12-03", "2026-12-04"]
     y-axis "stars" 127 --> 131
-    line [128, 129, 130]
+    line [128, 129, 130, 130]
 ```
 
-2026-10-31 128 → 2026-12-03 130（+2）
+2026-11-01 128 → 2026-12-04 130（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/jaxpp
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/NVIDIA/jaxpp) · 组织维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/NVIDIA/jaxpp) · 组织维护
 
 **面向 JAX 用户的 LLM 大规模训练 MPMD 流水线并行库**
 
@@ -46,12 +46,12 @@ JaxPP 是一个 JAX 扩展库，通过用户注解 `mark_stage_end(layer)` 与�
 ```mermaid
 xychart-beta
     title "NVIDIA/jaxpp 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 82 --> 89
-    line [83, 84, 85, 86, 88, 88]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 82 --> 90
+    line [83, 84, 85, 86, 88, 89]
 ```
 
-2026-10-30 83 → 2026-12-03 88（+5）
+2026-10-31 83 → 2026-12-04 89（+6）
 
 
 ---

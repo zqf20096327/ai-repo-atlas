@@ -1,6 +1,6 @@
 # recepyagmur/EnglishPractice
 
-⭐ 90 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/recepyagmur/EnglishPractice) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/recepyagmur/EnglishPractice) · 个人维护
 
 **为土耳其语使用者提供的本地离线 AI 英语口语/写作练习应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "recepyagmur/EnglishPractice 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-03"]
+    title "recepyagmur/EnglishPractice 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-04"]
     y-axis "stars" 87 --> 92
-    line [89, 88, 90, 91, 90, 91, 90]
+    line [89, 88, 90, 91, 90, 91, 90, 91]
 ```
 
-2026-10-31 89 → 2026-12-03 90（+1）
+2026-11-01 89 → 2026-12-04 91（+2）
 
 
 ---

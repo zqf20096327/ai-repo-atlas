@@ -1,6 +1,6 @@
 # CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck
 
-⭐ 42 · Python · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck) · 组织维护
+⭐ 42 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck) · 组织维护
 
 **追踪 27 篇潜空间推理与智能体通信文献的 Obsidian 研究维基**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-10-31 41 → 2026-12-03 42（+1）
+2026-11-01 41 → 2026-12-04 42（+1）
 
 
 ---

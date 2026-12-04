@@ -1,6 +1,6 @@
 # eduardoabreu81/visage-forge-neo
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/eduardoabreu81/visage-forge-neo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Forge Neo 的换脸/修脸/精修扩展，纯 ONNX 无需编译**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

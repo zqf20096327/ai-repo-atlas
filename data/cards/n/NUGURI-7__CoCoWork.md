@@ -1,6 +1,6 @@
 # NUGURI-7/CoCoWork
 
-⭐ 16 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/NUGURI-7/CoCoWork) · [官网](https://cocowork.nuguri.org) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/NUGURI-7/CoCoWork) · [官网](https://cocowork.nuguri.org) · 个人维护 · 中文 README
 
 **多 Agent 协作平台：supervisor 调度、Agentic RAG 与沙箱产出物**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NUGURI-7/CoCoWork 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    line [15, 16, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 16（+1）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

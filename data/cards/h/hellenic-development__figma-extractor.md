@@ -45,12 +45,12 @@ Go 编写的命令行工具，通过 Figma REST API 与个人访问令牌读取 
 ```mermaid
 xychart-beta
     title "hellenic-development/figma-extractor 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 18（+0）
 
 
 ---

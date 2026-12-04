@@ -1,6 +1,6 @@
 # yaojingang/boss-ai
 
-⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/yaojingang/boss-ai) · 组织维护 · 中文 README
+⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/yaojingang/boss-ai) · 组织维护 · 中文 README
 
 **给团队的 AI 用量台账与 OKR 目标管理系统**
 
@@ -41,6 +41,18 @@
 > L3: **面向团队的 AI 工作台账与目标管理系统。** 将 AI 用量、每日工作、产出证据和季度目标放在一起，帮助团队了解：AI 用在了哪些项目上，花费如何，形成了什么产出，接下来该推进什么。
 > L15: |研发团队的 AI 使用复盘|成员采集 Codex、Claude Code 工作项目，按需接入 GitHub/Gitee|按成员、项目和模型查看 Token、估算成本、任务与提交/PR 证据|
 > L46: 企业自行配置组织、成员、域名、模型与消息渠道，核心功能无需猎看 GEO 账号。未配置模型时按规则生成任务，价值显示“待评估”；未配置外部渠道时相应能力保持未启用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yaojingang/boss-ai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 45 --> 50
+    line [46, 49]
+```
+
+2026-12-03 46 → 2026-12-04 49（+3）
 
 
 ---

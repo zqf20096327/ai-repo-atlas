@@ -1,6 +1,6 @@
 # xiaohuzai/browsa
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/xiaohuzai/browsa) · [官网](https://xiaohuzai.github.io/browsa/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xiaohuzai/browsa) · [官网](https://xiaohuzai.github.io/browsa/) · 个人维护 · 中文 README
 
 **浏览器侧边栏 AI 助手：附加网页/视频/PDF 与自有 LLM 对话**
 
@@ -45,12 +45,12 @@ Chrome/Edge 116+ 侧边栏扩展，把正在浏览的文章、视频（YouTube/B
 ```mermaid
 xychart-beta
     title "xiaohuzai/browsa 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02", "2026-12-04"]
     y-axis "stars" 13 --> 17
     line [15, 14, 15, 14, 15, 16, 16]
 ```
 
-2026-10-31 15 → 2026-12-03 16（+1）
+2026-11-01 15 → 2026-12-04 16（+1）
 
 
 ---

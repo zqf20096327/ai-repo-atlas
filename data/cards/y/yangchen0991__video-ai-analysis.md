@@ -45,13 +45,13 @@ React + Express 构建的单用户本地应用：上传视频后用 Canvas 直�
 
 ```mermaid
 xychart-beta
-    title "yangchen0991/video-ai-analysis 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "yangchen0991/video-ai-analysis 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 15 --> 19
-    line [16, 18]
+    line [16, 18, 18]
 ```
 
-2026-10-31 16 → 2026-12-03 18（+2）
+2026-11-01 16 → 2026-12-04 18（+2）
 
 
 ---

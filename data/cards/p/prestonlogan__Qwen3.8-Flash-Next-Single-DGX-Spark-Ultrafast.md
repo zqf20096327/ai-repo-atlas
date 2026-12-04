@@ -1,6 +1,6 @@
 # prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast
 
-⭐ 45 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast) · 个人维护
 
 **在单台 DGX Spark 上以 100+ tok/s 服务 Qwen3.8-Flash-Next 的部署配方**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 3 --> 48
-    line [6, 9, 14, 27, 29, 32, 34, 40, 45]
+    title "prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 56
+    line [6, 9, 14, 27, 29, 32, 34, 40, 45, 52]
 ```
 
-2026-11-23 6 → 2026-12-03 45（+39）
+2026-11-23 6 → 2026-12-04 52（+46）
 
 
 ---

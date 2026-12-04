@@ -1,6 +1,6 @@
 # Avyayalaya/agent-council
 
-⭐ 14 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Avyayalaya/agent-council) · [官网](https://avyayalaya.github.io/agent-council/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Avyayalaya/agent-council) · [官网](https://avyayalaya.github.io/agent-council/) · 个人维护
 
 **五 agent 评审委员会：为文本产物做多视角质量把关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Avyayalaya/agent-council 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-04"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-10-31 11 → 2026-12-03 14（+3）
+2026-11-01 11 → 2026-12-04 14（+3）
 
 
 ---

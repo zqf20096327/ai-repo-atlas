@@ -1,6 +1,6 @@
 # angrysky56/mcp-logic
 
-⭐ 47 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/angrysky56/mcp-logic) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/angrysky56/mcp-logic) · 个人维护
 
 **一阶逻辑推理 MCP 服务器：为 AI 客户端提供定理证明与模型求解工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "angrysky56/mcp-logic 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-10-31 47 → 2026-12-03 47（+0）
+2026-11-01 47 → 2026-12-04 47（+0）
 
 
 ---

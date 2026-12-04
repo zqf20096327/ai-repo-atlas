@@ -1,6 +1,6 @@
 # ente0/mcpstrike
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-08-29 · [GitHub](https://github.com/ente0/mcpstrike) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ente0/mcpstrike) · 个人维护
 
 **MCP 服务器+客户端：让 Ollama LLM 自主驱动渗透测试工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ente0/mcpstrike 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 14（+0）
 
 
 ---

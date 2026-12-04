@@ -41,6 +41,18 @@
 > L21: |手机操作|授权无障碍后读取界面、点击、滑动、输入和截图，通过本地能力桥供 Agent 使用|
 > L22: |界面识别|默认使用随包 ML Kit；可选进程内 PP-OCRv6 和图标检测，OCR 无需安装 Python|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hazukieq/DSH-Mobile-with-Termux 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9f012c42f902` · [字段定义](../../DATASET.md)*

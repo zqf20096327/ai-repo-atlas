@@ -1,6 +1,6 @@
 # SAP-samples/btp-industry-use-cases
 
-⭐ 25 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/SAP-samples/btp-industry-use-cases) · [官网](https://blogs.sap.com/2023/02/10/deliver-real-life-use-cases-with-sap-btp/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SAP BTP 行业用例示例代码集合（7 个可运行项目）**
 
@@ -11,7 +11,7 @@ SAP 官方 samples 仓库，收录 SAP BTP Industry Use Cases 系列活动中演
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

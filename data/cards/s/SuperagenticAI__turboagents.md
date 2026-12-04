@@ -1,6 +1,6 @@
 # SuperagenticAI/turboagents
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-09-04 · [GitHub](https://github.com/SuperagenticAI/turboagents) · [官网](https://super-agentic.ai/turboagents) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/SuperagenticAI/turboagents) · [官网](https://super-agentic.ai/turboagents) · 组织维护
 
 **为现有 Agent 与 RAG 栈提供 KV-cache/向量压缩的基础设施库**
 
@@ -46,12 +46,12 @@ turboagents 是一个 Python 包，提供 TurboQuant 风格的 KV-cache 与向�
 ```mermaid
 xychart-beta
     title "SuperagenticAI/turboagents 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-31 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 11（+0）
 
 
 ---

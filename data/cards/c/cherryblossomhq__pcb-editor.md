@@ -1,6 +1,6 @@
 # cherryblossomhq/pcb-editor
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/cherryblossomhq/pcb-editor) · [官网](https://www.trycherryblossom.com) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/cherryblossomhq/pcb-editor) · [官网](https://www.trycherryblossom.com) · 组织维护 · 中文 README
 
 **浏览器内开源 PCB 编辑器，可让 AI 经 MCP 设计电路板**
 
@@ -40,6 +40,18 @@
 > L9:  Build PCBs with AI, in an open-source editor that runs in your browser.
 > L38: > data and KiCad's 3D models. Everything in this repository, the whole editor
 > L63: Cherry Blossom is an editor made for AI to design in, not a chat box bolted onto
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cherryblossomhq/pcb-editor 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-03 12 → 2026-12-04 14（+2）
 
 
 ---

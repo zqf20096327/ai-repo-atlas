@@ -1,6 +1,6 @@
 # mlx-node/mlx-node
 
-⭐ 173 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://mlx.void.app) · 个人维护
+⭐ 173 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://mlx.void.app) · 个人维护
 
 **从 Node.js 运行 MLX 模型的推理运行时与 CLI**
 
@@ -44,13 +44,13 @@ MLX-Node 提供在 Node.js 中运行 MLX 模型的能力，包含语言与多模
 
 ```mermaid
 xychart-beta
-    title "mlx-node/mlx-node 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03"]
+    title "mlx-node/mlx-node 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04"]
     y-axis "stars" 165 --> 174
-    line [166, 167, 168, 170, 171, 173]
+    line [166, 167, 168, 170, 171, 173, 173]
 ```
 
-2026-10-31 166 → 2026-12-03 173（+7）
+2026-11-01 166 → 2026-12-04 173（+7）
 
 
 ---

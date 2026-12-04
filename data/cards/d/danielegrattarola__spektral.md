@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "danielegrattarola/spektral 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
+    title "danielegrattarola/spektral 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2402 --> 2405
-    line [2403, 2404]
+    line [2403, 2404, 2404]
 ```
 
-2026-11-27 2,403 → 2026-12-03 2,404（+1）
+2026-11-27 2,403 → 2026-12-04 2,404（+1）
 
 
 ---

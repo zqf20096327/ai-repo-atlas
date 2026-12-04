@@ -1,6 +1,6 @@
 # Srinivas26k/srvdb
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Srinivas26k/srvdb) · [官网](https://srinivas26k.github.io/srvdb/) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Srinivas26k/srvdb) · [官网](https://srinivas26k.github.io/srvdb/) · 个人维护
 
 **嵌入式向量数据库：本地语义搜索、RAG 与 AI 记忆，无需服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Srinivas26k/srvdb 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-27", "2026-12-04"]
     y-axis "stars" 14 --> 19
     line [15, 16, 18, 18]
 ```
 
-2026-10-29 15 → 2026-12-03 18（+3）
+2026-10-30 15 → 2026-12-04 18（+3）
 
 
 ---

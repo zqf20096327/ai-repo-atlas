@@ -1,6 +1,6 @@
 # all11250/zotero-selection-translator
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/all11250/zotero-selection-translator) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/all11250/zotero-selection-translator) · 个人维护 · 中文 README
 
 **给 Zotero 7+ 用户的 PDF/EPUB 划词翻译插件，多引擎含 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "all11250/zotero-selection-translator 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-29", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-03 3（+0）
+2026-11-29 3 → 2026-12-04 3（+0）
 
 
 ---

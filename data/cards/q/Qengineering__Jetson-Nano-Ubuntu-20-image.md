@@ -1,6 +1,6 @@
 # Qengineering/Jetson-Nano-Ubuntu-20-image
 
-⭐ 992 · BSD-3-Clause · 推送 2026-07-25 · [GitHub](https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image) · [官网](https://qengineering.eu/install-ubuntu-20.04-on-jetson-nano.html) · 个人维护
+⭐ 993 · BSD-3-Clause · 推送 2026-07-25 · [GitHub](https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image) · [官网](https://qengineering.eu/install-ubuntu-20.04-on-jetson-nano.html) · 个人维护
 
 **预装深度学习框架的 Jetson Nano Ubuntu 20.04 SD 卡系统镜像**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Qengineering/Jetson-Nano-Ubuntu-20-image 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 987 --> 993
-    line [990, 988, 989, 990, 991, 990, 992]
+    title "Qengineering/Jetson-Nano-Ubuntu-20-image 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 987 --> 994
+    line [990, 988, 989, 990, 991, 990, 992, 993]
 ```
 
-2026-10-31 990 → 2026-12-03 992（+2）
+2026-11-01 990 → 2026-12-04 993（+3）
 
 
 ---

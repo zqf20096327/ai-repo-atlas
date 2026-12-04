@@ -1,6 +1,6 @@
 # Helsinki-NLP/OPUS-MT-train
 
-⭐ 405 · Makefile · MIT · 推送 2026-01-17 · [GitHub](https://github.com/Helsinki-NLP/OPUS-MT-train) · 组织维护
+⭐ 406 · Makefile · MIT · 推送 2026-01-17 · [GitHub](https://github.com/Helsinki-NLP/OPUS-MT-train) · 组织维护
 
 **训练开源神经机器翻译模型的脚本与流水线（MarianNMT）**
 
@@ -44,12 +44,12 @@ Helsinki-NLP 维护的 OPUS-MT 训练包：基于 MarianNMT 与 OPUS 平行语�
 ```mermaid
 xychart-beta
     title "Helsinki-NLP/OPUS-MT-train 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 403 --> 406
-    line [404, 405, 405]
+    x-axis ["2026-11-01", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 403 --> 407
+    line [404, 405, 406]
 ```
 
-2026-10-31 404 → 2026-12-03 405（+1）
+2026-11-01 404 → 2026-12-04 406（+2）
 
 
 ---

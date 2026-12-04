@@ -1,6 +1,6 @@
 # Tencent/CognitiveKernel-Pro
 
-⭐ 533 · Python · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/Tencent/CognitiveKernel-Pro) · 组织维护 · 中文 README
+⭐ 532 · Python · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/Tencent/CognitiveKernel-Pro) · 组织维护 · 中文 README
 
 **腾讯 AI Lab 的深度研究 Agent 框架与训练方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent/CognitiveKernel-Pro 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-16", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-16", "2026-12-04"]
     y-axis "stars" 531 --> 534
-    line [533, 532, 533, 533]
+    line [533, 532, 533, 532]
 ```
 
-2026-10-31 533 → 2026-12-03 533（+0）
+2026-11-01 533 → 2026-12-04 532（-1）
 
 
 ---

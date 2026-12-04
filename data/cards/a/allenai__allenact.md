@@ -1,6 +1,6 @@
 # allenai/allenact
 
-⭐ 383 · Python · NOASSERTION · 推送 2026-05-19 · [GitHub](https://github.com/allenai/allenact) · [官网](https://www.allenact.org) · 组织维护
+⭐ 382 · Python · NOASSERTION · 推送 2026-05-19 · [GitHub](https://github.com/allenai/allenact) · [官网](https://www.allenact.org) · 组织维护
 
 **面向具身 AI 研究的模块化强化学习框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "allenai/allenact 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 382 --> 386
-    line [384, 385, 383, 383]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 381 --> 386
+    line [384, 385, 383, 382]
 ```
 
-2026-10-31 384 → 2026-12-03 383（-1）
+2026-11-01 384 → 2026-12-04 382（-2）
 
 
 ---

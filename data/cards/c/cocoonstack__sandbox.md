@@ -1,6 +1,6 @@
 # cocoonstack/sandbox
 
-⭐ 93 · Go · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/cocoonstack/sandbox) · [官网](https://cocoonstack.github.io/sandbox/) · 组织维护
+⭐ 93 · Go · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/cocoonstack/sandbox) · [官网](https://cocoonstack.github.io/sandbox/) · 组织维护
 
 **为 AI agent 提供快速冷启动 MicroVM 沙箱的运行设施**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cocoonstack/sandbox 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-03"]
+    title "cocoonstack/sandbox 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 84 --> 94
-    line [85, 87, 88, 89, 90, 91, 92, 93]
+    line [85, 87, 88, 89, 90, 91, 92, 93, 93]
 ```
 
-2026-10-31 85 → 2026-12-03 93（+8）
+2026-11-01 85 → 2026-12-04 93（+8）
 
 
 ---

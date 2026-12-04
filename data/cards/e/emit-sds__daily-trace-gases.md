@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "emit-sds/daily-trace-gases 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "emit-sds/daily-trace-gases 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-10-31 10 → 2026-12-03 12（+2）
+2026-11-01 10 → 2026-12-04 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # crow-hq/crow-desktop
 
-⭐ 18 · 推送 2026-11-14 · [GitHub](https://github.com/crow-hq/crow-desktop) · 组织维护
+⭐ 19 · 推送 2026-11-14 · [GitHub](https://github.com/crow-hq/crow-desktop) · 组织维护
 
 **桌面应用：把电脑里的文档整理成可对话的 Markdown 知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "crow-hq/crow-desktop 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 19（+1）
 
 
 ---

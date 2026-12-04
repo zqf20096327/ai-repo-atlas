@@ -1,6 +1,6 @@
 # microsoft/ANCE
 
-⭐ 392 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/microsoft/ANCE) · 组织维护
+⭐ 393 · Python · MIT · 推送 2026-01-06 · [GitHub](https://github.com/microsoft/ANCE) · 组织维护
 
 **密集检索训练算法代码：用 ANN 索引构造负例训练 BERT 检索模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/ANCE 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 389 --> 393
-    line [390, 391, 390, 391, 392]
+    title "microsoft/ANCE 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 389 --> 394
+    line [390, 391, 390, 391, 392, 393]
 ```
 
-2026-10-30 390 → 2026-12-03 392（+2）
+2026-10-31 390 → 2026-12-04 393（+3）
 
 
 ---

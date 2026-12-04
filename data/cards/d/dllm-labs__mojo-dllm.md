@@ -1,6 +1,6 @@
 # dllm-labs/mojo-dllm
 
-⭐ 597 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/dllm-labs/mojo-dllm) · [官网](https://dllm-labs.github.io/mojo-dllm/) · 组织维护
+⭐ 602 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/dllm-labs/mojo-dllm) · [官网](https://dllm-labs.github.io/mojo-dllm/) · 组织维护
 
 **扩散语言模型本地推理运行时，支持 LLaDA/Dream 的 GGUF 量化模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dllm-labs/mojo-dllm 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 541 --> 602
-    line [546, 548, 571, 581, 584, 587, 588, 591, 597]
+    title "dllm-labs/mojo-dllm 星数(近 10 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 541 --> 607
+    line [546, 548, 571, 581, 584, 587, 588, 591, 597, 602]
 ```
 
-2026-11-21 546 → 2026-12-03 597（+51）
+2026-11-21 546 → 2026-12-04 602（+56）
 
 
 ---

@@ -45,12 +45,12 @@ LobeHub 维护的 TypeScript SDK，用于创建 LobeChat 的 Function Calling �
 ```mermaid
 xychart-beta
     title "lobehub/chat-plugin-sdk 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-10-31 76 → 2026-12-03 76（+0）
+2026-11-01 76 → 2026-12-04 76（+0）
 
 
 ---

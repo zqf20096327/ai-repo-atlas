@@ -1,6 +1,6 @@
 # samlheath/ldsr-portable-x64
 
-⭐ 278 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/samlheath/ldsr-portable-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LDSR 的 Windows 10/11 x64 便携版分发与配置工作区**
 
@@ -11,7 +11,7 @@ README 声明其为面向 Windows 10/11 的独立 64 位桌面工具与便携工
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

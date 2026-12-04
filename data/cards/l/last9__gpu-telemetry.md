@@ -1,6 +1,6 @@
 # last9/gpu-telemetry
 
-⭐ 78 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
 
 **节点级 GPU 遥测 agent：把硬件指标归属到 K8s/Slurm 工作负载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "last9/gpu-telemetry 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-12-04"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79]
 ```
 
-2026-10-31 76 → 2026-12-03 78（+2）
+2026-11-01 76 → 2026-12-04 79（+3）
 
 
 ---

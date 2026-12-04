@@ -1,6 +1,6 @@
 # jacke-pp/ai-wallet-binance
 
-⭐ 308 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/jacke-pp/ai-wallet-binance) · [官网](https://www.npmjs.com/package/ai-wallet-binance) · 个人维护 · 中文 README
+⭐ 307 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/jacke-pp/ai-wallet-binance) · [官网](https://www.npmjs.com/package/ai-wallet-binance) · 个人维护 · 中文 README
 
 **让 AI 通过币安 Agentic Wallet 代为链上交易的 CLI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jacke-pp/ai-wallet-binance 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 132 --> 326
-    line [148, 198, 259, 307, 310, 308, 308]
+    title "jacke-pp/ai-wallet-binance 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 187 --> 321
+    line [198, 259, 307, 310, 308, 307]
 ```
 
-2026-10-29 148 → 2026-12-03 308（+160）
+2026-10-30 198 → 2026-12-04 307（+109）
 
 
 ---

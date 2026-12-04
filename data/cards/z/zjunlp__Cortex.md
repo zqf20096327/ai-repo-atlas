@@ -1,6 +1,6 @@
 # zjunlp/Cortex
 
-⭐ 11 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zjunlp/Cortex) · 组织维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zjunlp/Cortex) · 组织维护 · 中文 README
 
 **将上下文巩固进模型参数的记忆训练研究框架**
 
@@ -46,12 +46,12 @@ Cortex（Python 包名 mc）提供把知识、指令或 agent 经验从上下文
 ```mermaid
 xychart-beta
     title "zjunlp/Cortex 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-04"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-27 11 → 2026-12-03 11（+0）
+2026-11-27 11 → 2026-12-04 12（+1）
 
 
 ---

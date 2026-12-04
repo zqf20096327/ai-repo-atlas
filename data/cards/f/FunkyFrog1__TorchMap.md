@@ -1,6 +1,6 @@
 # FunkyFrog1/TorchMap
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/FunkyFrog1/TorchMap) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FunkyFrog1/TorchMap) · 个人维护 · 中文 README
 
 **本地模型谱系与训练曲线看板，供开发者追踪模型版本**
 
@@ -40,6 +40,18 @@
 > L5: **Manage your models on a map.**
 > L51: The local, read-only MCP server lets an agent find model cards, trace their lineage to an exact starting checkpoint
 > L86: The protocol is framework-independent and retains the `tensormap/…` identifiers and `TENSORMAP_*` environment varia
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FunkyFrog1/TorchMap 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-03 6 → 2026-12-04 8（+2）
 
 
 ---

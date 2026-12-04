@@ -1,6 +1,6 @@
 # Alpha-Labs-Inc/Alpha-Signal
 
-⭐ 12 · Python · MIT · 推送 2025-12-07 · [GitHub](https://github.com/Alpha-Labs-Inc/Alpha-Signal) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Solana 交易者的 AI 实时加密信号与自动交易框架**
 
@@ -11,7 +11,7 @@ Alpha Signal Crypto 是自托管的加密货币交易框架：通过 TweetCatche
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

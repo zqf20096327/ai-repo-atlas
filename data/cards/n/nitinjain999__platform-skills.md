@@ -1,6 +1,6 @@
 # nitinjain999/platform-skills
 
-⭐ 74 · Shell · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/nitinjain999/platform-skills) · 个人维护
+⭐ 75 · Shell · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/nitinjain999/platform-skills) · 个人维护
 
 **平台工程手册：为 DevOps/SRE 提供云原生运维指南与 AI 交互层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nitinjain999/platform-skills 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 69 --> 75
-    line [71, 70, 71, 72, 73, 72, 74]
+    title "nitinjain999/platform-skills 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 69 --> 76
+    line [71, 70, 71, 72, 73, 72, 74, 75]
 ```
 
-2026-10-31 71 → 2026-12-03 74（+3）
+2026-11-01 71 → 2026-12-04 75（+4）
 
 
 ---

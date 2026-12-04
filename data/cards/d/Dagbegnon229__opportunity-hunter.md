@@ -1,6 +1,6 @@
 # Dagbegnon229/opportunity-hunter
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Dagbegnon229/opportunity-hunter) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Dagbegnon229/opportunity-hunter) · 个人维护
 
 **帮学生和开发者自动搜集奖学金/远程职位并代写求职信的 Claude agent**
 
@@ -41,6 +41,18 @@
 > L3: **An open-source AI research agent, powered by Claude, that finds scholarships, fellowships, programs and tech jobs 
 > L17: 3. **Analyses** each offer with **Claude**:
 > L21: 4. **Reviews** every letter with a second, independent Claude call before anything is sent. It is fail-closed: any 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dagbegnon229/opportunity-hunter 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 10 --> 16
+    line [11, 15]
+```
+
+2026-12-03 11 → 2026-12-04 15（+4）
 
 
 ---

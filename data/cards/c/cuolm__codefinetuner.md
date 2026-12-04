@@ -1,6 +1,6 @@
 # cuolm/codefinetuner
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/cuolm/codefinetuner) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/cuolm/codefinetuner) · 个人维护
 
 **本地代码补全模型微调工具：在自有仓库上训练 LoRA 并导出 GGUF**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cuolm/codefinetuner 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 17 --> 22
-    line [19, 18, 19, 20, 21]
+    title "cuolm/codefinetuner 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 17 --> 23
+    line [19, 18, 19, 20, 21, 22]
 ```
 
-2026-10-31 19 → 2026-12-03 21（+2）
+2026-11-01 19 → 2026-12-04 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # qualcomm/efficient-transformers
 
-⭐ 104 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/qualcomm/efficient-transformers) · [官网](https://qualcomm.github.io/efficient-transformers/) · 组织维护
+⭐ 104 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/qualcomm/efficient-transformers) · [官网](https://qualcomm.github.io/efficient-transformers/) · 组织维护
 
 **把 HuggingFace 预训练模型转换为 Qualcomm Cloud AI 加速器可运行格式的库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qualcomm/efficient-transformers 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
+    title "qualcomm/efficient-transformers 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-16", "2026-12-03", "2026-12-04"]
     y-axis "stars" 101 --> 105
-    line [102, 103, 104]
+    line [102, 103, 104, 104]
 ```
 
-2026-10-31 102 → 2026-12-03 104（+2）
+2026-11-01 102 → 2026-12-04 104（+2）
 
 
 ---

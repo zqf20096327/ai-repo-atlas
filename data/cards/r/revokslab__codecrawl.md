@@ -1,6 +1,6 @@
 # revokslab/codecrawl
 
-⭐ 80 · TypeScript · AGPL-3.0 · 推送 2026-01-25 · [GitHub](https://github.com/revokslab/codecrawl) · [官网](https://crawl.revoks.dev) · 组织维护
+⭐ 81 · TypeScript · AGPL-3.0 · 推送 2026-01-25 · [GitHub](https://github.com/revokslab/codecrawl) · [官网](https://crawl.revoks.dev) · 组织维护
 
 **把代码仓库转成 LLM 可用数据的 API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "revokslab/codecrawl 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 79 --> 82
+    line [80, 81]
 ```
 
-2026-10-31 80 → 2026-12-03 80（+0）
+2026-11-01 80 → 2026-12-04 81（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Alation/alation-ai-agent-sdk
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Alation/alation-ai-agent-sdk) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Alation/alation-ai-agent-sdk) · 组织维护
 
 **让 AI agent 接入 Alation 数据目录的 Python SDK 与 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alation/alation-ai-agent-sdk 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 17 --> 20
     line [18, 19, 18, 18]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TensuuAI/TensuuManager
 
-⭐ 4 · 推送 2026-12-02 · [GitHub](https://github.com/TensuuAI/TensuuManager) · [官网](http://tensuu.com/) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-12-03 · [GitHub](https://github.com/TensuuAI/TensuuManager) · [官网](http://tensuu.com/) · 组织维护 · 中文 README
 
 **自托管 QQ 群管理平台，规则治理+可选 AI 辅助**
 
@@ -40,6 +40,18 @@
 
 > L5: **天枢群管家（Tensuu）** 是一款自托管的群组管理与自动化工具：通过 OneBot 协议接入机器人账号，把关键词监控、成员治理、入群审核、自动应答、消息转发这些重复的群管理事务，变成一套可维护、可复用的规则；也可以接入你自己
 > L20: - ✨ **AI 辅助**（可选）— 接入你自己的模型服务（兼容 OpenAI、Anthropic 等协议），实现 AI 问答、群消息总结、图片文字提取与语音转写，内置每日额度与用量统计；模型服务产生的外部费用由你自己的账号承担
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TensuuAI/TensuuManager 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
 
 
 ---

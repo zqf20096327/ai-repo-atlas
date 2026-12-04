@@ -1,6 +1,6 @@
 # ahb-sjsu/turboquant-pro
 
-⭐ 28 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 组织维护
 
 **面向下游消费者度量的嵌入索引与 LLM KV 缓存压缩库**
 
@@ -44,13 +44,13 @@ PyPI 发布的 Python 压缩工具包，核心主张是按下游消费者实际�
 
 ```mermaid
 xychart-beta
-    title "ahb-sjsu/turboquant-pro 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-23", "2026-11-25", "2026-12-03"]
+    title "ahb-sjsu/turboquant-pro 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 26 --> 29
-    line [27, 28, 27, 28]
+    line [27, 28, 27, 28, 28]
 ```
 
-2026-10-31 27 → 2026-12-03 28（+1）
+2026-11-01 27 → 2026-12-04 28（+1）
 
 
 ---

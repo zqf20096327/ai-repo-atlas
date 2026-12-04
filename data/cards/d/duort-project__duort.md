@@ -1,6 +1,6 @@
 # duort-project/duort
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/duort-project/duort) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/duort-project/duort) · 组织维护
 
 **为机器人 System 1+System 2 策略提供低延迟推理服务的引擎**
 
@@ -40,6 +40,18 @@
 
 > L13: **DuoRT** is a fast serving engine for dual-system robot policies—running today's mainstream System 1 + System 2 mo
 > L44: - Drop-in OpenPI-compatible WebSocket server (`duort serve`) and GPU benchmark CLI (`duort bench`)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "duort-project/duort 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 20
+    line [12, 19]
+```
+
+2026-12-03 12 → 2026-12-04 19（+7）
 
 
 ---

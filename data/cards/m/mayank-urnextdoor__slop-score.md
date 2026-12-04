@@ -1,6 +1,6 @@
 # mayank-urnextdoor/slop-score
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mayank-urnextdoor/slop-score) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mayank-urnextdoor/slop-score) · 个人维护
 
 **检测文本中 AI 风格措辞并可解释打分的 lint 工具**
 
@@ -40,6 +40,18 @@
 > L8: A style linter for prose. It reads a Markdown or text file, scores from 0 to 100 how formulaic
 > L40: - Deterministic and offline. The core uses regular expressions and simple statistics. No model,
 > L144: `--rewrite` sends the text and the list of findings to Claude and prints a revised version,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mayank-urnextdoor/slop-score 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

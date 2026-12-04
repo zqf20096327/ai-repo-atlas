@@ -1,6 +1,6 @@
 # Icbears/minimax-h3-v100-patch
 
-⭐ 40 · Python · GPL-3.0 · 推送 2026-09-06 · [GitHub](https://github.com/Icbears/minimax-h3-v100-patch) · 个人维护 · 中文 README
+⭐ 41 · Python · GPL-3.0 · 推送 2026-09-06 · [GitHub](https://github.com/Icbears/minimax-h3-v100-patch) · 个人维护 · 中文 README
 
 **在 NVIDIA V100 上加速 MiniMax H3 推理的 ComfyUI 混合精度补丁节点**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点（ZIP 解压至 custom_nodes），为 MiniMax H3 在 CUD
 ```mermaid
 xychart-beta
     title "Icbears/minimax-h3-v100-patch 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 40, 40]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 38 --> 42
+    line [40, 39, 40, 41]
 ```
 
-2026-10-31 40 → 2026-12-03 40（+0）
+2026-11-01 40 → 2026-12-04 41（+1）
 
 
 ---

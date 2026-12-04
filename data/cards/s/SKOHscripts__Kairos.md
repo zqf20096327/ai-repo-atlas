@@ -1,6 +1,6 @@
 # SKOHscripts/Kairos
 
-⭐ 24 · Kotlin · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
+⭐ 24 · Kotlin · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
 
 **自排序待办清单：设备端机器学习估计任务耗时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SKOHscripts/Kairos 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-04"]
     y-axis "stars" 14 --> 25
     line [15, 16, 17, 18, 20, 21, 23, 24, 24]
 ```
 
-2026-11-08 15 → 2026-12-03 24（+9）
+2026-11-08 15 → 2026-12-04 24（+9）
 
 
 ---

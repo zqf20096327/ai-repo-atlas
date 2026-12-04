@@ -1,6 +1,6 @@
 # Veiluna/babeldoc-for-zotero
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/Veiluna/babeldoc-for-zotero) · [官网](https://github.com/Veiluna/babeldoc-for-zotero/releases/latest) · 个人维护 · 中文 README
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Veiluna/babeldoc-for-zotero) · [官网](https://github.com/Veiluna/babeldoc-for-zotero/releases/latest) · 个人维护 · 中文 README
 
 **Zotero 插件：一键将外文 PDF 翻译成保持版式的中文/双语 PDF**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Veiluna/babeldoc-for-zotero 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-04"]
     y-axis "stars" 4 --> 11
     line [5, 10, 10]
 ```
 
-2026-11-02 5 → 2026-12-03 10（+5）
+2026-11-02 5 → 2026-12-04 10（+5）
 
 
 ---

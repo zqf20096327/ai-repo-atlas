@@ -1,6 +1,6 @@
 # canvas-org/meta-agent
 
-⭐ 82 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/canvas-org/meta-agent) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/canvas-org/meta-agent) · 个人维护
 
 **研究原型：不更新权重、持续优化 agent 外围 harness 的框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "canvas-org/meta-agent 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
     y-axis "stars" 78 --> 83
-    line [81, 79, 81, 82, 82]
+    line [81, 79, 81, 82, 81]
 ```
 
-2026-10-31 81 → 2026-12-03 82（+1）
+2026-11-01 81 → 2026-12-04 81（+0）
 
 
 ---

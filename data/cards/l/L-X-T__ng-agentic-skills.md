@@ -1,6 +1,6 @@
 # L-X-T/ng-agentic-skills
 
-⭐ 15 · Markdown · MIT · 推送 2026-11-30 · [GitHub](https://github.com/L-X-T/ng-agentic-skills) · [官网](https://speakerdeck.com/lx_t/agents-dot-md-is-not-enough-build-skills-dont-download-them) · 个人维护
+⭐ 15 · Markdown · MIT · 推送 2026-12-03 · [GitHub](https://github.com/L-X-T/ng-agentic-skills) · [官网](https://agentic-software.io/blog/ae-skills) · 个人维护
 
 **面向 Angular 开发的 AI agent 技能库，附博客系列配套**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "L-X-T/ng-agentic-skills 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-04"]
     y-axis "stars" 12 --> 16
     line [13, 14, 13, 15, 14, 15, 15]
 ```
 
-2026-10-31 13 → 2026-12-03 15（+2）
+2026-11-01 13 → 2026-12-04 15（+2）
 
 
 ---

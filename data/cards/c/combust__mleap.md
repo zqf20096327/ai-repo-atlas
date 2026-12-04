@@ -1,6 +1,6 @@
 # combust/mleap
 
-⭐ 1,543 · Scala · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/combust/mleap) · [官网](https://combust.github.io/mleap-docs/) · 组织维护
+⭐ 1,544 · Scala · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/combust/mleap) · [官网](https://combust.github.io/mleap-docs/) · 组织维护
 
 **面向数据科学与工程团队的 ML 管道生产部署运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "combust/mleap 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-11-25", "2026-12-04"]
     y-axis "stars" 1542 --> 1546
-    line [1545, 1544, 1543, 1543]
+    line [1545, 1544, 1543, 1544]
 ```
 
-2026-10-31 1,545 → 2026-12-03 1,543（-2）
+2026-11-01 1,545 → 2026-12-04 1,544（-1）
 
 
 ---

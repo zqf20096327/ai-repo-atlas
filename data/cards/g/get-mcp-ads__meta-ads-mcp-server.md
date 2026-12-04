@@ -41,6 +41,18 @@
 > L23: Run locally with your own platform credentials and a client that supports stdio MCP, such as Claude Desktop, Claude
 > L51: |**24 write tools**|Off by default. Status, budgets, schedules, renames, campaign creation. Each one **previews bef
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "get-mcp-ads/meta-ads-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `6c45d2b76ade` · [字段定义](../../DATASET.md)*

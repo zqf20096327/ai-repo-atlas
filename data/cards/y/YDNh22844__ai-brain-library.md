@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YDNh22844/ai-brain-library 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
+    title "YDNh22844/ai-brain-library 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-27 3 → 2026-12-03 4（+1）
+2026-11-27 3 → 2026-12-04 4（+1）
 
 
 ---

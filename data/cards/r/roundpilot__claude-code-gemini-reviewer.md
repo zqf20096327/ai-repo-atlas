@@ -1,6 +1,6 @@
 # roundpilot/claude-code-gemini-reviewer
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/roundpilot/claude-code-gemini-reviewer) · [官网](https://github.com/roundpilot/claude-code-gemini-reviewer#readme) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/roundpilot/claude-code-gemini-reviewer) · [官网](https://github.com/roundpilot/claude-code-gemini-reviewer#readme) · 个人维护
 
 **Claude Code 插件：让 Gemini 与 Claude 并行做第二审阅者**
 
@@ -39,6 +39,18 @@
 
 > L11: Claude reviews your work. Gemini reviews it too, at the same time, through your own Google account. You get one mer
 > L209: 3. It runs `agy` headless on the configured Gemini model (by default **Gemini 4 Neon, High**) in **plan mode**. Ge
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "roundpilot/claude-code-gemini-reviewer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-03 3 → 2026-12-04 4（+1）
 
 
 ---

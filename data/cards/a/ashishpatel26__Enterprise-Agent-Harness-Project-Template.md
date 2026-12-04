@@ -1,6 +1,6 @@
 # ashishpatel26/Enterprise-Agent-Harness-Project-Template
 
-⭐ 8 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ashishpatel26/Enterprise-Agent-Harness-Project-Template) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ashishpatel26/Enterprise-Agent-Harness-Project-Template) · 个人维护
 
 **企业级 AI Agent harness 项目模板：围绕模型补齐执行、安全与可观测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashishpatel26/Enterprise-Agent-Harness-Project-Template 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 2 --> 9
-    line [3, 5, 6, 8, 8]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 6, 8, 9]
 ```
 
-2026-10-30 3 → 2026-12-03 8（+5）
+2026-10-30 3 → 2026-12-04 9（+6）
 
 
 ---

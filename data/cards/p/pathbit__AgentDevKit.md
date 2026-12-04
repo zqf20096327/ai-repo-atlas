@@ -1,6 +1,6 @@
 # pathbit/AgentDevKit
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pathbit/AgentDevKit) · [官网](https://www.pathbit.com.br) · 组织维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/pathbit/AgentDevKit) · [官网](https://www.pathbit.com.br) · 组织维护
 
 **为编码 agent 提供统一 skills、命令与工作流的管理套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pathbit/AgentDevKit 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-28", "2026-12-04"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-12 3 → 2026-12-03 5（+2）
+2026-11-12 3 → 2026-12-04 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # TBI-AI-Incubator/codify
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/TBI-AI-Incubator/codify) · [官网](https://codify.centreai.global) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/TBI-AI-Incubator/codify) · [官网](https://codify.centreai.global) · 组织维护
 
 **将法律文本转换为 Akoma Ntoso 结构化 XML 的文档处理工具**
 
@@ -45,12 +45,12 @@ Codify Core 接收 PDF、文本与已有 Akoma Ntoso XML，经 OCR/转录与锚�
 ```mermaid
 xychart-beta
     title "TBI-AI-Incubator/codify 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-04"]
     y-axis "stars" 10 --> 16
     line [12, 11, 14, 15, 15]
 ```
 
-2026-10-31 12 → 2026-12-03 15（+3）
+2026-11-01 12 → 2026-12-04 15（+3）
 
 
 ---

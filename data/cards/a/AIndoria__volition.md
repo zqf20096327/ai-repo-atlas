@@ -1,6 +1,6 @@
 # AIndoria/volition
 
-⭐ 71 · Python · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/AIndoria/volition) · 个人维护
+⭐ 70 · Python · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/AIndoria/volition) · 个人维护
 
 **自托管多 agent 系统：在 Proxmox LXC 中运行持久自克隆的 LLM agent 管理家庭实验室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIndoria/volition 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 69 --> 72
+    line [71, 70]
 ```
 
-2026-10-31 71 → 2026-12-03 71（+0）
+2026-11-01 71 → 2026-12-04 70（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide
 
-⭐ 16 · 推送 2026-12-02 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 29 · 推送 2026-12-02 · [GitHub](https://github.com/jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教开发者用 CoreGold 虚拟卡支付海外算力与模型账单的指南**
 
@@ -40,6 +40,18 @@
 > L2: 12 月 1 日英伟达宣布加快推进美国本土 AI 基础设施布局，重点覆盖能源、机器人、医疗与量子研究——聊聊个人开发者和小团队在订阅海外云算力与模型接口时，怎么用 CoreGold 虚拟卡 简单搞定支付与控费。
 > L9: ### 🔍 核心干货：开发者用好 CoreGold 的 4 个极简要点
 > L22: ### 🧭 CoreGold 极简开卡与绑定流程（一看就会）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jailsonbronk21-sketch/coregold-usdt-vcc-nvidia-us-ai-infrastructure-compute-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 15 --> 30
+    line [16, 29]
+```
+
+2026-12-03 16 → 2026-12-04 29（+13）
 
 
 ---

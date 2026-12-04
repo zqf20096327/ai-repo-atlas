@@ -1,6 +1,6 @@
 # Xehuri/kinship
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/Xehuri/kinship) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Xehuri/kinship) · 个人维护 · 中文 README
 
 **自托管 AI 个人数据助理：采集生活传感器数据并长期分析复盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Xehuri/kinship 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-20", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-20 3 → 2026-12-03 3（+0）
+2026-11-20 3 → 2026-12-04 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry
 
-⭐ 210 · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry) · 个人维护
+⭐ 211 · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry) · 个人维护
 
 **计算化学原子级机器学习模型策展清单**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-25", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 204 --> 211
-    line [205, 206, 205, 206, 207, 208, 209, 210, 210]
+    title "Eipgen/Atomistic-Machine-Learning-for-Computational-Chemistry 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-25", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 204 --> 212
+    line [206, 205, 206, 207, 208, 209, 210, 211]
 ```
 
-2026-10-31 205 → 2026-12-03 210（+5）
+2026-11-01 206 → 2026-12-04 211（+5）
 
 
 ---

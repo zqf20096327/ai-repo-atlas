@@ -1,6 +1,6 @@
 # vllm-project/vllm-gaudi
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vllm-project/vllm-gaudi) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vllm-project/vllm-gaudi) · 组织维护
 
 **让 vLLM 支持 Intel Gaudi 加速器推理的硬件插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-gaudi 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-04"]
     y-axis "stars" 64 --> 72
     line [66, 65, 67, 69, 68, 70, 71, 71]
 ```
 
-2026-10-31 66 → 2026-12-03 71（+5）
+2026-11-01 66 → 2026-12-04 71（+5）
 
 
 ---

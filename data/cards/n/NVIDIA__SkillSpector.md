@@ -1,10 +1,10 @@
 # NVIDIA/SkillSpector
 
-⭐ 28,537 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/SkillSpector) · [官网](https://docs.nvidia.com/skills/scanning-agent-skills) · 组织维护
+⭐ 28,671 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/SkillSpector) · [官网](https://docs.nvidia.com/skills/scanning-agent-skills) · 组织维护
 
-**安装前扫描 AI agent 技能的安全检测器**
+**安装前扫描 AI agent 技能安全风险的检测工具**
 
-SkillSpector 是面向 AI agent 技能（SKILL.md、MCP 等）的安全扫描器，在安装前检测漏洞、恶意模式、提示注入、数据外泄与供应链风险。提供 71 种漏洞模式、两阶段分析（静态分析+可选 LLM 语义评估）、OSV.dev 实时 CVE 查询、0-100 风险评分与 SARIF/JSON/Markdown 报告。支持 Git/URL/zip/目录输入与递归批量扫描，属 NVIDIA Verified Skills 发布管线的一部分。
+面向 Claude Code、Codex CLI、Gemini CLI 等使用的 agent 技能包，在安装前进行安全检测：覆盖 71 种漏洞模式、17 个类别（提示注入、数据外泄、供应链、MCP 工具中毒等），输入支持 Git 仓库、URL、zip、目录或单文件。采用两阶段分析：静态分析加可选的 LLM 语义评估，输出 0-100 风险评分与终端/JSON/Markdown/SARIF 报告。以 Python 包分发，要求 Python 3.12/3.13 以获得预编译 YARA wheel，另提供 Docker 镜像；属于 NVIDIA Verified Skills 发布管线的组成部分。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ SkillSpector 是面向 AI agent 技能（SKILL.md、MCP 等）的安全扫描器
 
 ## 能力要点
 
-- 71 种漏洞模式覆盖 17 类风险（提示注入、数据外泄、MCP 工具投毒等）
-- 静态分析+可选 LLM 语义评估的两阶段扫描
-- 对接 OSV.dev 实时查询依赖 CVE，支持本地快照回退
-- 输出 Terminal/JSON/Markdown/SARIF 四种报告与 0-100 风险评分
+- 71 种漏洞模式、17 类检测：提示注入、数据外泄、供应链、MCP 最小权限与工具中毒等
+- 静态分析 + 可选 LLM 语义评估的两阶段扫描，风险评分 0-100
+- 支持 OSV.dev 实时 CVE 查询、基线/误报抑制、递归与批量扫描
+- 输出终端/JSON/Markdown/SARIF 多格式报告，支持 zh/ja/ko 多语言检测
 
 ## 适用场景
 
-- 安装 Claude Code/Codex/MCP 技能前先做安全扫描
-- CI 中批量扫描技能集合并对覆盖不全的扫描失败退出
-- 用基线规则压制已知告警，重扫时只暴露新问题
+- 安装社区 agent 技能前检查是否存在恶意模式或提示注入
+- CI 中对技能仓库做批量扫描并以 SARIF 报告集成门禁
+- 审计 MCP 服务器的权限配置与工具投毒风险
 
 ## 场景标签
 
@@ -45,20 +45,19 @@ SkillSpector 是面向 AI agent 技能（SKILL.md、MCP 等）的安全扫描器
 
 > L3: **Security scanner for AI agent skills.** Detect vulnerabilities, malicious patterns, and security risks before inst
 > L14: SkillSpector is part of the NVIDIA Verified Skills pipeline, which scans, evaluates, and signs agent skills before 
-> L33: - **71 vulnerability patterns** across 17 categories: prompt injection, data exfiltration, privilege escalation, su
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/SkillSpector 星数(近 26 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 20496 --> 29268
-    line [23332, 23513, 23672, 23832, 21227, 24898, 25438, 25677, 25877, 26030, 26199, 26446, 26639, 26805, 26947, 27059, 27166, 27290, 27440, 27670, 27801, 27945, 28062, 28192, 28346, 28537]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 20483 --> 29415
+    line [23513, 23672, 23832, 21227, 24898, 25438, 25677, 25877, 26030, 26199, 26446, 26639, 26805, 26947, 27059, 27166, 27290, 27440, 27670, 27801, 27945, 28062, 28192, 28346, 28537, 28671]
 ```
 
-2026-10-30 23,332 → 2026-12-03 28,537（+5,205）
+2026-10-31 23,513 → 2026-12-04 28,671（+5,158）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `232f7b5b3b3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f90c1fdf90b8` · [字段定义](../../DATASET.md)*

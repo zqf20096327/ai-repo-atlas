@@ -1,6 +1,6 @@
 # privapps/github-copilot-svcs
 
-⭐ 61 · Go · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/privapps/github-copilot-svcs) · 个人维护
+⭐ 60 · Go · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/privapps/github-copilot-svcs) · 个人维护
 
 **把 GitHub Copilot 服务代理为 OpenAI 兼容 API 的反向代理**
 
@@ -45,12 +45,12 @@ Go 编写的反向代理，通过 OpenCode 同款 OAuth 设备流认证 GitHub C
 ```mermaid
 xychart-beta
     title "privapps/github-copilot-svcs 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 59 --> 62
+    line [61, 60]
 ```
 
-2026-10-31 61 → 2026-12-03 61（+0）
+2026-11-01 61 → 2026-12-04 60（-1）
 
 
 ---

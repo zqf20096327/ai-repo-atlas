@@ -1,6 +1,6 @@
 # AxonoOfficial/Axono
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/AxonoOfficial/Axono) · [官网](https://axono.org) · 组织维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/AxonoOfficial/Axono) · [官网](https://axono.org) · 组织维护 · 中文 README
 
 **轻量级张量/算子与推理库，面向教学、研究与原型开发**
 
@@ -45,12 +45,12 @@ Axono 是一个 Python/C++ 的人工智能算法库，提供张量抽象（零�
 ```mermaid
 xychart-beta
     title "AxonoOfficial/Axono 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-10-31 29 → 2026-12-03 31（+2）
+2026-11-01 29 → 2026-12-04 32（+3）
 
 
 ---

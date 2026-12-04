@@ -1,6 +1,6 @@
 # liumy2010/LiteEFG
 
-⭐ 38 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/liumy2010/LiteEFG) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/liumy2010/LiteEFG) · 组织维护
 
 **求解扩展式博弈的 Python 库，实现 CFR 等基线算法**
 
@@ -46,12 +46,12 @@ Python 接口、C++/JAX 后端的扩展式博弈求解库：在 Python 中定义
 ```mermaid
 xychart-beta
     title "liumy2010/LiteEFG 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-10-31 38 → 2026-12-03 38（+0）
+2026-11-01 38 → 2026-12-04 39（+1）
 
 
 ---

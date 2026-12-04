@@ -43,12 +43,12 @@ Neuron class 提供 LNU、QNU、RBF、MLP、MLP-ELM 等神经元/神经网络类
 ```mermaid
 xychart-beta
     title "molcik/python-neuron 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-31 41 → 2026-12-03 41（+0）
+2026-11-01 41 → 2026-12-04 41（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: 一个给 DeepSeek Harness 用的插件：**在 AI 开口之前，先把它准备说的那句话拿去撞一次词表。**
 > L26: |**② 撞一下** 工具 `yubagu_collide`|纯字面匹配，返回三档命中。撞上了整句退回重说。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ericenyan/dsh-yubagu 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `64d698a44a3e` · [字段定义](../../DATASET.md)*

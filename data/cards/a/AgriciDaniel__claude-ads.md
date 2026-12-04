@@ -1,10 +1,10 @@
 # AgriciDaniel/claude-ads
 
-⭐ 11,489 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AgriciDaniel/claude-ads) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 11,508 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AgriciDaniel/claude-ads) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
-**面向广告运营者的 Claude Code 审计技能：跨 12 个广告平台出具证据化审计**
+**广告投放团队的付费媒体审计 Claude 技能：诊断浪费与预算问题**
 
-开源的 Claude Code 技能（skill），面向代理公司、顾问与内部营销团队。用户提交广告账户导出数据（CSV/JSON、截图或摘要），技能通过 /ads 命令集生成基于证据的账户审计、投放计划、素材简报与监控报告，覆盖 Google、Meta、YouTube 等 12 个广告平台。核心机制：所有检查结果为 pass/fail/unknown/not_applicable 四态、默认只读不改账户、输出带版本号的 JSON 报告、账户变更需通过 mutation gate 并留审批与回滚记录。项目自声明为 development candidate，未达到发布就绪状态；除 Claude Code 外的其他运行时（Codex/Gemini 等）标注为 EXPERIMENTAL。
+面向代理机构、顾问与企业营销团队的付费媒体运营插件/技能，覆盖 Google、Meta 等 12 个广告平台。读取广告账户 CSV 导出或 API 数据，运行确定性的浪费、预算与 MER 诊断，按来源核查的对照清单对 Google/Meta 账户评分，输出带证据覆盖率的版本化 JSON/Markdown/HTML/PDF 报告。默认只读，变更需显式批准并带 diff 预览与回滚检查；Google/Meta 为完整诊断层，其余平台为结构化审计或建议层。
 
 ## 筛选速览
 
@@ -12,47 +12,47 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖 12 个广告平台的审计/计划/创建/监控/实验命令集
-- pass/fail/unknown/not_applicable 四态检查，缺失数据标记为 unknown 而非猜测
-- 默认只读；账户变更需能力门控、diff、审批上限、幂等键与回滚窗口
-- 输出带版本的 JSON run bundle，可渲染为 Markdown/HTML/PDF
+- 12 个广告平台的审计技能，各平台有独立控制参考与能力清单
+- 确定性 Python 诊断先于文本生成，每项检查输出 pass/fail/unknown/not_applicable
+- Google/Meta 17 个来源核查控制项，>=60% 证据覆盖率门槛
+- 默认只读，变更草稿不改动账户，支持 SHA256 校验的发布包
 
 ## 适用场景
 
-- 导入广告账户数据后跑 /ads audit 获取逐项证据的审计报告
-- 代理或营销团队决定各渠道预算与投放计划
-- 持续监控投放节奏、追踪、素材疲劳与政策合规
+- 审计 Google/Meta 广告账户的浪费花费与预算节奏问题
+- 计算 MER、nCAC、盈亏平衡 ROAS 等投放数学指标
+- 用 CSV 导出生成带证据的审计报告（Markdown/HTML/PDF）
+- 为 Claude Code、Codex、claude.ai 等宿主安装统一技能
 
 ## 场景标签
 
- · 领域:广告营销/运营工具
+ · 领域:营销/广告投放自动化
 
 ## 证据(README 行号)
 
-> L5: Claude Ads is a free, open source skill for Claude Code. Give it your ad account data and it tells you what is worki
-> L19: 1. Install (see Installation): `/plugin marketplace add agricidaniel/claude-ads`, then `/plugin install claude-ads@
-> L83: Claude Code is the canonical runtime. Codex, Gemini, Cursor, Windsurf, Goose,
+> L5: Paid Ads (formerly Claude Ads) is a free, open source paid-media operations plugin for Claude Code, Codex, `claude.a
+> L38: 3. Run `/paid-ads:ads audit google` (or `/paid-ads:ads audit meta` / `/paid-ads:ads audit all`). Deterministic Pyth
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AgriciDaniel/claude-ads 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 10263 --> 11600
-    line [10607, 10621, 10647, 10374, 10837, 10918, 10955, 10990, 11012, 11023, 11053, 11093, 11114, 11137, 11160, 11190, 11210, 11236, 11278, 11333, 11367, 11393, 11404, 11425, 11455, 11489]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 10261 --> 11621
+    line [10621, 10647, 10374, 10837, 10918, 10955, 10990, 11012, 11023, 11053, 11093, 11114, 11137, 11160, 11190, 11210, 11236, 11278, 11333, 11367, 11393, 11404, 11425, 11455, 11489, 11508]
 ```
 
-2026-10-31 10,607 → 2026-12-03 11,489（+882）
+2026-11-01 10,621 → 2026-12-04 11,508（+887）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `ec17ed7ad508` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `7fd0d58669d3` · [字段定义](../../DATASET.md)*

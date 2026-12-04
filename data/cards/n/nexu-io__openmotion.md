@@ -1,10 +1,10 @@
 # nexu-io/openmotion
 
-⭐ 18,265 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nexu-io/openmotion) · [官网](https://open-design.ai/motion/) · 组织维护 · 中文 README
+⭐ 18,525 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/nexu-io/openmotion) · [官网](https://open-design.ai/motion/) · 组织维护 · 中文 README
 
-**开源代理式视频工作室：用品牌元素复刻参考视频并导出 MP4**
+**开源视频动效工作室：用 agent 把参考视频重做成品牌视频并导出 MP4**
 
-OpenMotion 是一个全栈 agentic 视频工作室，自称 Claude Motion 与 CapCut 的开源替代。用户上传参考视频或粘贴社交视频链接，由本地 agent 拆解镜头、转场并生成缺失素材，以 HTML/CSS/JS 描述场景与时间轴，在 Studio 中编辑并渲染 MP4。引入 Motion.md Markdown 格式记录镜头顺序与转场；支持 BYOA/BYOK，兼容 22 个本地 agent（Claude Code、Codex 等），集成图像、视频、音乐与 TTS 模型生成；提供 macOS/Windows 桌面安装包、ChatGPT Marketplace 安装与 Cloud MCP 连接路径。
+OpenMotion 定位为 Claude Motion 与 CapCut 的开源替代，是一个全栈 agentic 视频工作室：上传参考视频或粘贴社媒链接，由用户自己的编码 agent 拆解镜头与转场、以 HTML/CSS/JS 重建场景、生成缺失素材，并可在 Studio 时间线中编辑、渲染为 MP4，导出面向 YouTube/Shorts/Reels/TikTok 等平台。采用 BYOA/BYOK 模式，支持 22 个本地 agent（Claude Code、Codex、Qwen Code 等）；定义 Motion.md Markdown 格式描述镜头顺序与时间；集成 GPT Image、Seedance、Suno、ElevenLabs 等媒体模型生成图像、视频、音乐与配音。桌面端提供 macOS/Windows 安装包，也可经 ChatGPT Marketplace、Skills CLI（npx）或从源码本地运行。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ OpenMotion 是一个全栈 agentic 视频工作室，自称 Claude Motion 与 Ca
 
 ## 能力要点
 
-- 上传参考视频或链接，用自有品牌套件复刻为可编辑项目
-- 以 HTML/CSS/JS 描述镜头、转场与时间轴，同一项目可渲染 MP4
-- 支持 22 个本地 agent（BYOA）与自有 API key（BYOK）
-- Motion.md 格式记录镜头顺序、时间与转场；300+ 指南
+- 以 HTML/CSS/JS 编写视频场景，同一项目在 Studio 编辑并渲染 MP4
+- BYOA/BYOK：支持 22 个本地 agent，使用用户自己的 API key
+- Motion.md Markdown 格式描述镜头顺序、时长与转场
+- 集成图像、视频、音乐、TTS 媒体模型的生成能力
 
 ## 适用场景
 
-- 为 YouTube/Shorts/Reels/TikTok 制作带品牌元素的运动图形视频
-- 参考一条爆款视频，用自有文案与配色复刻成新片
-- 在 agent 对话中让 AI 修改钩子、换讲者、改字幕并渲染成片
-- 导入已有 HyperFrames 项目 ZIP 继续编辑合成
+- 把参考视频用自己品牌与文案重做成营销视频
+- 为 YouTube Shorts、Reels、TikTok 制作竖版短视频
+- 用 agent 批量修改口播、字幕、结尾等视频版本
+- 导入 HyperFrames 项目 ZIP 继续编辑
 
 ## 场景标签
 
-`视频生成` `语音合成` `图像生成` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@ OpenMotion 是一个全栈 agentic 视频工作室，自称 Claude Motion 与 Ca
 
 ```mermaid
 xychart-beta
-    title "nexu-io/openmotion 星数(近 15 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 9243 --> 19085
-    line [10063, 10867, 11770, 12797, 13844, 14626, 15246, 15713, 16322, 16700, 16932, 17201, 17548, 17910, 18265]
+    title "nexu-io/openmotion 星数(近 16 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 9217 --> 19371
+    line [10063, 10867, 11770, 12797, 13844, 14626, 15246, 15713, 16322, 16700, 16932, 17201, 17548, 17910, 18265, 18525]
 ```
 
-2026-11-16 10,063 → 2026-12-03 18,265（+8,202）
+2026-11-16 10,063 → 2026-12-04 18,525（+8,462）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `fedf0edb5379` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `83dbee7eb00a` · [字段定义](../../DATASET.md)*

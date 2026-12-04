@@ -1,6 +1,6 @@
 # cnoe-io/openapi-mcp-codegen
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/cnoe-io/openapi-mcp-codegen) · [官网](https://cnoe-io.github.io/openapi-mcp-codegen/) · 组织维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/cnoe-io/openapi-mcp-codegen) · [官网](https://cnoe-io.github.io/openapi-mcp-codegen/) · 组织维护
 
 **从 OpenAPI 规范生成 MCP Server 的 Python 代码生成器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cnoe-io/openapi-mcp-codegen 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44]
+    title "cnoe-io/openapi-mcp-codegen 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-12", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 44, 45]
 ```
 
-2026-10-31 42 → 2026-12-03 44（+2）
+2026-11-01 42 → 2026-12-04 45（+3）
 
 
 ---

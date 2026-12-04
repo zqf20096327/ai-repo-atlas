@@ -1,6 +1,6 @@
 # yuluod/AllSessions
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/yuluod/AllSessions) · [官网](allsessions.airtools.tools) · 个人维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/yuluod/AllSessions) · [官网](allsessions.airtools.tools) · 个人维护 · 中文 README
 
 **统一浏览检索本地 AI 编码 Agent 会话记录的桌面工作台**
 
@@ -40,6 +40,18 @@
 > L28: AllSessions is built on Tauri 2. Session discovery, parsing, search, caching, file watching, and maintenance are im
 > L96: - Parsing, search, and caching all happen locally
 > L24: AllSessions brings local sessions from **Codex, Claude Code, Claude Cowork, Gemini CLI, Grok Build, Pi, Oh My Pi, K
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuluod/AllSessions 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Rui-Huang-dotcom/tcm-ai-skill-hub
 
-⭐ 18 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Rui-Huang-dotcom/tcm-ai-skill-hub) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Rui-Huang-dotcom/tcm-ai-skill-hub) · 个人维护 · 中文 README
 
 **统一入口聚合 7 个公开中医 AI Skill，按问题自动选用来源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rui-Huang-dotcom/tcm-ai-skill-hub 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-04"]
     y-axis "stars" 11 --> 20
-    line [13, 15, 12, 17, 19, 18, 18]
+    line [13, 15, 12, 17, 19, 18, 19]
 ```
 
-2026-10-31 13 → 2026-12-03 18（+5）
+2026-11-01 13 → 2026-12-04 19（+6）
 
 
 ---

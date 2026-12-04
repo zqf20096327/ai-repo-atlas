@@ -45,13 +45,13 @@ Flutter 开发的跨平台（Windows/Linux/Android）应用，核心为接入云
 
 ```mermaid
 xychart-beta
-    title "Sanotsu/SuChat-Lite 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "Sanotsu/SuChat-Lite 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-10-31 31 → 2026-12-03 32（+1）
+2026-11-01 31 → 2026-12-04 32（+1）
 
 
 ---

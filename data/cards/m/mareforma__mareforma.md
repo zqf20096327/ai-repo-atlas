@@ -1,6 +1,6 @@
 # mareforma/mareforma
 
-⭐ 15 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mareforma/mareforma) · [官网](https://www.mareforma.com/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mareforma/mareforma) · [官网](https://www.mareforma.com/) · 组织维护
 
 **记录并核验 AI 科学发现的数据依据的本地优先库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mareforma/mareforma 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

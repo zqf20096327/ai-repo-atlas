@@ -1,6 +1,6 @@
 # jame-ri/cst2026-skill-mcp
 
-⭐ 13 · HTML · 推送 2026-09-07 · [GitHub](https://github.com/jame-ri/cst2026-skill-mcp) · 个人维护 · 中文 README
+⭐ 14 · HTML · 推送 2026-09-07 · [GitHub](https://github.com/jame-ri/cst2026-skill-mcp) · 个人维护 · 中文 README
 
 **面向 AI agent 的 CST Studio Suite 电磁仿真自动化知识与工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jame-ri/cst2026-skill-mcp 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-31 12 → 2026-12-03 13（+1）
+2026-11-01 12 → 2026-12-04 14（+2）
 
 
 ---

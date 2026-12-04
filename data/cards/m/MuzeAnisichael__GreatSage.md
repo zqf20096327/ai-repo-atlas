@@ -1,6 +1,6 @@
 # MuzeAnisichael/GreatSage
 
-⭐ 46 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/MuzeAnisichael/GreatSage) · 个人维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MuzeAnisichael/GreatSage) · 个人维护 · 中文 README
 
 **Windows 桌面语音秘书：转写、跨会话记忆与带出处纪要**
 
@@ -45,12 +45,12 @@ Electron + Python 后端构成的 Windows 桌面语音秘书：同时监听麦�
 ```mermaid
 xychart-beta
     title "MuzeAnisichael/GreatSage 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-02", "2026-12-04"]
     y-axis "stars" 44 --> 68
     line [66, 47, 46, 46]
 ```
 
-2026-10-31 66 → 2026-12-03 46（-20）
+2026-11-01 66 → 2026-12-04 46（-20）
 
 
 ---

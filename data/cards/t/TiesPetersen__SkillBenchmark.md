@@ -1,6 +1,6 @@
 # TiesPetersen/SkillBenchmark
 
-⭐ 14 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/TiesPetersen/SkillBenchmark) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/TiesPetersen/SkillBenchmark) · 个人维护
 
 **评测 Agent Skills 是否真实提升 LLM 输出质量的基准套件**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "TiesPetersen/SkillBenchmark 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 13（-1）
 
 
 ---

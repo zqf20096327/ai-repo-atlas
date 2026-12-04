@@ -1,6 +1,6 @@
 # thesysdev/openui-trip-planner
 
-⭐ 12 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/thesysdev/openui-trip-planner) · [官网](https://www.openui.com/demo/trip-planner) · 组织维护
+⭐ 12 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/thesysdev/openui-trip-planner) · [官网](https://www.openui.com/demo/trip-planner) · 组织维护
 
 **对话式生成行程界面的 AI 旅行规划 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thesysdev/openui-trip-planner 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-04"]
     y-axis "stars" 2 --> 13
     line [7, 3, 7, 8, 9, 10, 11, 12, 12]
 ```
 
-2026-10-31 7 → 2026-12-03 12（+5）
+2026-11-01 7 → 2026-12-04 12（+5）
 
 
 ---

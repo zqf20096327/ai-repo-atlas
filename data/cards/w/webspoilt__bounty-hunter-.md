@@ -1,6 +1,6 @@
 # webspoilt/bounty-hunter-
 
-⭐ 4 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/webspoilt/bounty-hunter-) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 HackerOne 的范围受控授权漏洞挖掘流水线**
 
@@ -11,7 +11,7 @@ bountybot 是一个针对 HackerOne 项目的授权缺陷测量流水线：以�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

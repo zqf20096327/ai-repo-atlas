@@ -1,6 +1,6 @@
 # scrapfly/scrapfly-mcp
 
-⭐ 16 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/scrapfly/scrapfly-mcp) · [官网](https://scrapfly.io/mcp-cloud) · 组织维护
+⭐ 16 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/scrapfly/scrapfly-mcp) · [官网](https://scrapfly.io/mcp-cloud) · 组织维护
 
 **面向 MCP 客户端的网页抓取工具服务器，让 AI 实时访问网站数据**
 
@@ -46,13 +46,13 @@ Scrapfly 官方的 MCP 服务器，把网页抓取、云端浏览器会话、AI 
 
 ```mermaid
 xychart-beta
-    title "scrapfly/scrapfly-mcp 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    title "scrapfly/scrapfly-mcp 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-10-31 14 → 2026-12-03 16（+2）
+2026-11-01 14 → 2026-12-04 16（+2）
 
 
 ---

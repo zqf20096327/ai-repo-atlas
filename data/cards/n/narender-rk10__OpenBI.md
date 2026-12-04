@@ -1,6 +1,6 @@
 # narender-rk10/OpenBI
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-07-04 · [GitHub](https://github.com/narender-rk10/OpenBI) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-07-04 · [GitHub](https://github.com/narender-rk10/OpenBI) · 个人维护
 
 **自托管 AI 商业智能平台：对话查询 90+ 数据源并生成仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "narender-rk10/OpenBI 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 19 --> 26
-    line [20, 23, 24, 25, 25]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 19 --> 27
+    line [20, 23, 24, 25, 26]
 ```
 
-2026-10-31 20 → 2026-12-03 25（+5）
+2026-11-01 20 → 2026-12-04 26（+6）
 
 
 ---

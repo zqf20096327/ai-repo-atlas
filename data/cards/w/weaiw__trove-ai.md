@@ -1,6 +1,6 @@
 # weaiw/trove-ai
 
-⭐ 192 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/weaiw/trove-ai) · [官网](https://github.com/weaiw/trove-ai) · 个人维护 · 中文 README
+⭐ 193 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/weaiw/trove-ai) · [官网](https://github.com/weaiw/trove-ai) · 个人维护 · 中文 README
 
 **面向中文互联网的自托管个人 AI 稍后读与知识库系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weaiw/trove-ai 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 186 --> 193
-    line [188, 189, 187, 191, 192, 192]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 186 --> 194
+    line [188, 189, 187, 191, 192, 193]
 ```
 
-2026-10-31 188 → 2026-12-03 192（+4）
+2026-11-01 188 → 2026-12-04 193（+5）
 
 
 ---

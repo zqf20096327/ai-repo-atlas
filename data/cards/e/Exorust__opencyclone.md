@@ -1,6 +1,6 @@
 # Exorust/opencyclone
 
-⭐ 6 · Kotlin · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/Exorust/opencyclone) · [官网](https://opencyclone.vercel.app) · 个人维护
+⭐ 7 · Kotlin · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/Exorust/opencyclone) · [官网](https://opencyclone.vercel.app) · 个人维护
 
 **在自有 Android 手机上代用户执行应用内任务的 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Exorust/opencyclone 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-14", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-14 5 → 2026-12-03 6（+1）
+2026-11-14 5 → 2026-12-04 7（+2）
 
 
 ---

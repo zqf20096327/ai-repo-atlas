@@ -46,13 +46,13 @@ emx 是一个 Go 编写的命令行工具，为多种本地推理引擎（llama.
 
 ```mermaid
 xychart-beta
-    title "LottoLottoLotto/endpointmaxxing 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03"]
+    title "LottoLottoLotto/endpointmaxxing 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 11 --> 17
-    line [12, 15, 16]
+    line [12, 15, 16, 16]
 ```
 
-2026-11-29 12 → 2026-12-03 16（+4）
+2026-11-29 12 → 2026-12-04 16（+4）
 
 
 ---

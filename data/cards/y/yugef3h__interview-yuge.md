@@ -1,6 +1,6 @@
 # yugef3h/interview-yuge
 
-⭐ 68 · JavaScript · 推送 2026-07-09 · [GitHub](https://github.com/yugef3h/interview-yuge) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · 推送 2026-07-09 · [GitHub](https://github.com/yugef3h/interview-yuge) · 个人维护 · 中文 README
 
 **全栈/算法面试题与推演资料的中文合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yugef3h/interview-yuge 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-12-04"]
     y-axis "stars" 67 --> 70
-    line [69, 68, 68]
+    line [69, 68, 69]
 ```
 
-2026-10-31 69 → 2026-12-03 68（-1）
+2026-11-01 69 → 2026-12-04 69（+0）
 
 
 ---

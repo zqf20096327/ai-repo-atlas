@@ -1,6 +1,6 @@
 # sagedockerfile/topaz-photo-ai-3-pro-portable
 
-⭐ 150 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sagedockerfile/topaz-photo-ai-3-pro-portable) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 离线本地 AI 图像处理运行时打包（v2.3.5）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

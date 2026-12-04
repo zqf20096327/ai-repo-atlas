@@ -1,6 +1,6 @@
 # memoket/memoket-kite
 
-⭐ 237 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/memoket/memoket-kite) · [官网](https://memoket.ai) · 组织维护
+⭐ 237 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/memoket/memoket-kite) · [官网](https://memoket.ai) · 组织维护
 
 **给 AI agent 提供无向量的长期记忆引擎库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "memoket/memoket-kite 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-03"]
+    title "memoket/memoket-kite 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-04"]
     y-axis "stars" 204 --> 240
-    line [230, 231, 207, 233, 234, 235, 236, 237, 237]
+    line [231, 207, 233, 234, 235, 236, 237, 237]
 ```
 
-2026-10-31 230 → 2026-12-03 237（+7）
+2026-11-01 231 → 2026-12-04 237（+6）
 
 
 ---

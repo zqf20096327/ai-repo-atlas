@@ -1,6 +1,6 @@
 # nzy0510/AI-Interview
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/nzy0510/AI-Interview) · [官网](https://interwise.net.cn) · 个人维护 · 中文 README
+⭐ 23 · Java · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/nzy0510/AI-Interview) · [官网](https://interwise.net.cn) · 个人维护 · 中文 README
 
 **面向技术面试训练的可自部署 AI 模拟面试平台**
 
@@ -46,12 +46,12 @@ InterWise 是自部署的模拟面试系统，提供文字/视频面试、简历
 ```mermaid
 xychart-beta
     title "nzy0510/AI-Interview 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-01", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-10-31 21 → 2026-12-03 22（+1）
+2026-11-01 21 → 2026-12-04 23（+2）
 
 
 ---

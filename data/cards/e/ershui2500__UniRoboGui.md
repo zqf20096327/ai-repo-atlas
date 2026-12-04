@@ -42,6 +42,18 @@
 > L19: - **语音与大模型能力整合**：共享 ASR、Unitree TTS、内置/客户大模型能力；G1 可使用本地 Kokoro，R1 默认只使用 Unitree 原生 TTS；GO2 使用本地 Kokoro FP32，不支持 ASR
 > L124: |大模型|机器人内置对话或客户 OpenAI-compatible API，支持角色、固定问答和唤醒短语；GO2 仅客户文本 API，无语音唤醒或内置大模型|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ershui2500/UniRoboGui 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `1721514d70d1` · [字段定义](../../DATASET.md)*

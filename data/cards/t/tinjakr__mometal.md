@@ -1,6 +1,6 @@
 # tinjakr/mometal
 
-⭐ 29 · Objective-C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tinjakr/mometal) · 个人维护
+⭐ 30 · Objective-C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tinjakr/mometal) · 个人维护
 
 **Apple Silicon 本地 LLM 推理引擎，ANE+GPU 共享权重**
 
@@ -39,6 +39,18 @@
 
 > L3: A local LLM inference engine for Apple Silicon (M1–M5), written in C++20, Objective-C++ and Metal with no runtime de
 > L89: - **Single-Copy ANE + Metal GPU Weight Sharing (`--ane-share`)**: Runs dense MLP prefill on Apple's Neural Engine (
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tinjakr/mometal 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
+```
+
+2026-12-03 29 → 2026-12-04 30（+1）
 
 
 ---

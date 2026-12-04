@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hvftpie13/Flashmind_Gemini-3.8-Flash_Smart-agent 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40, 40]
+    title "Hvftpie13/Flashmind_Gemini-3.8-Flash_Smart-agent 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40, 40]
 ```
 
-2026-10-29 37 → 2026-12-03 40（+3）
+2026-10-30 38 → 2026-12-04 40（+2）
 
 
 ---

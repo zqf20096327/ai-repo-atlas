@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dronefreak/dji-tello-collision-avoidance-pydnet 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-30", "2026-12-04"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-10-31 55 → 2026-12-03 56（+1）
+2026-11-01 55 → 2026-12-04 56（+1）
 
 
 ---

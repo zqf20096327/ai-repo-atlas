@@ -1,6 +1,6 @@
 # AEmotionStudio/ComfyUI-ShaderNoiseKSampler
 
-⭐ 69 · Python · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-ShaderNoiseKSampler) · [官网](https://aemotionstudio.org/) · 个人维护
+⭐ 70 · Python · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-ShaderNoiseKSampler) · [官网](https://aemotionstudio.org/) · 个人维护
 
 **ComfyUI 自定义采样器节点：以 shader 噪声定向探索潜空间**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AEmotionStudio/ComfyUI-ShaderNoiseKSampler 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 68 --> 71
-    line [70, 69, 69]
+    line [70, 69, 70]
 ```
 
-2026-10-31 70 → 2026-12-03 69（-1）
+2026-11-01 70 → 2026-12-04 70（+0）
 
 
 ---

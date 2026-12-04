@@ -1,6 +1,6 @@
 # xiaohuajia2005/dsh-douyin-skill
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xiaohuajia2005/dsh-douyin-skill) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xiaohuajia2005/dsh-douyin-skill) · 个人维护 · 中文 README
 
 **在 Edge 中自动刷抖音与回私信的 DSH 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaohuajia2005/dsh-douyin-skill 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-23", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-23 3 → 2026-12-03 3（+0）
+2026-11-23 3 → 2026-12-04 3（+0）
 
 
 ---

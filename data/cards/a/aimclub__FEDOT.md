@@ -1,6 +1,6 @@
 # aimclub/FEDOT
 
-⭐ 714 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/aimclub/FEDOT) · [官网](https://fedot.readthedocs.io) · 组织维护 · 中文 README
+⭐ 715 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/aimclub/FEDOT) · [官网](https://fedot.readthedocs.io) · 组织维护 · 中文 README
 
 **面向 AutoML 的自动机器学习流水线生成框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aimclub/FEDOT 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 711 --> 715
-    line [713, 712, 714, 714]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 711 --> 716
+    line [713, 712, 714, 715]
 ```
 
-2026-10-31 713 → 2026-12-03 714（+1）
+2026-11-01 713 → 2026-12-04 715（+2）
 
 
 ---

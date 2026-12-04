@@ -1,6 +1,6 @@
 # Muhannad-Khaled/Agentic-AI-Design-Patterns
 
-⭐ 37 · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Muhannad-Khaled/Agentic-AI-Design-Patterns) · 个人维护
+⭐ 38 · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Muhannad-Khaled/Agentic-AI-Design-Patterns) · 个人维护
 
 **21 种 Agentic AI 设计模式的埃及阿拉伯语讲解与可运行示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Muhannad-Khaled/Agentic-AI-Design-Patterns 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-10-31 37 → 2026-12-03 37（+0）
+2026-11-01 37 → 2026-12-04 38（+1）
 
 
 ---

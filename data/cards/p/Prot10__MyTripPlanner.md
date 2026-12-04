@@ -1,6 +1,6 @@
 # Prot10/MyTripPlanner
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Prot10/MyTripPlanner) · [官网](https://prot10.github.io/MyTripPlanner/) · 个人维护
+⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Prot10/MyTripPlanner) · [官网](https://prot10.github.io/MyTripPlanner/) · 个人维护
 
 **自托管公路旅行规划器：对话式 AI 代理生成真实行程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Prot10/MyTripPlanner 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-02", "2026-12-04"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 13]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 13（+0）
 
 
 ---

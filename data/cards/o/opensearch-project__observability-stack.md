@@ -1,6 +1,6 @@
 # opensearch-project/observability-stack
 
-⭐ 45 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/opensearch-project/observability-stack) · [官网](https://observability.opensearch.org/) · 组织维护
+⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/opensearch-project/observability-stack) · [官网](https://observability.opensearch.org/) · 组织维护
 
 **为微服务与 AI agents 提供预配置可观测性栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opensearch-project/observability-stack 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 42 --> 46
-    line [44, 43, 44, 45, 45]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 42 --> 47
+    line [44, 43, 44, 45, 46]
 ```
 
-2026-10-31 44 → 2026-12-03 45（+1）
+2026-11-01 44 → 2026-12-04 46（+2）
 
 
 ---

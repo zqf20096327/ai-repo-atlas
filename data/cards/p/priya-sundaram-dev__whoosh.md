@@ -1,6 +1,6 @@
 # priya-sundaram-dev/whoosh
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/priya-sundaram-dev/whoosh) · [官网](https://priya-sundaram-dev.github.io/whoosh/) · 个人维护
+⭐ 41 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/priya-sundaram-dev/whoosh) · [官网](https://priya-sundaram-dev.github.io/whoosh/) · 个人维护
 
 **纯 Python 全文索引与搜索库：进程内 BM25 检索，无需编译或服务器**
 
@@ -46,12 +46,12 @@ Whoosh 的持续维护分支，提供纯 Python 实现的全文索引、BM25F �
 ```mermaid
 xychart-beta
     title "priya-sundaram-dev/whoosh 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 40, 40]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 38 --> 42
+    line [40, 39, 40, 41]
 ```
 
-2026-10-31 40 → 2026-12-03 40（+0）
+2026-11-01 40 → 2026-12-04 41（+1）
 
 
 ---

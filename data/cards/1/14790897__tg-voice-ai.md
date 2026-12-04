@@ -1,6 +1,6 @@
 # 14790897/tg-voice-ai
 
-⭐ 242 · TypeScript · 推送 2026-06-14 · [GitHub](https://github.com/14790897/tg-voice-ai) · [官网](https://t.me/tg_voice_ai_bot) · 个人维护 · 中文 README
+⭐ 241 · TypeScript · 推送 2026-06-14 · [GitHub](https://github.com/14790897/tg-voice-ai) · [官网](https://t.me/tg_voice_ai_bot) · 个人维护 · 中文 README
 
 **Telegram 语音对话机器人：语音/文字进，语音+文字回复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "14790897/tg-voice-ai 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 241 --> 251
-    line [250, 242, 243, 242, 242]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 240 --> 251
+    line [250, 242, 243, 242, 241]
 ```
 
-2026-10-31 250 → 2026-12-03 242（-8）
+2026-11-01 250 → 2026-12-04 241（-9）
 
 
 ---

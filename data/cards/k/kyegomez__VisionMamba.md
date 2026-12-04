@@ -1,6 +1,6 @@
 # kyegomez/VisionMamba
 
-⭐ 495 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/VisionMamba) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 494 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/VisionMamba) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **Vision Mamba 论文的 PyTorch 实现，双向状态空间视觉模型**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/VisionMamba 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 494 --> 498
-    line [497, 496, 495, 495]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-20", "2026-12-04"]
+    y-axis "stars" 493 --> 498
+    line [497, 496, 495, 494]
 ```
 
-2026-10-31 497 → 2026-12-03 495（-2）
+2026-11-01 497 → 2026-12-04 494（-3）
 
 
 ---

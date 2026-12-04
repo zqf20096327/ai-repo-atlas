@@ -1,6 +1,6 @@
 # RizwanMunawar/yolov8-object-tracking
 
-⭐ 377 · Python · AGPL-3.0 · 推送 2026-01-13 · [GitHub](https://github.com/RizwanMunawar/yolov8-object-tracking) · 个人维护
+⭐ 379 · Python · AGPL-3.0 · 推送 2026-01-13 · [GitHub](https://github.com/RizwanMunawar/yolov8-object-tracking) · 个人维护
 
 **基于 YOLOv8 的视频目标检测与跟踪示例工程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RizwanMunawar/yolov8-object-tracking 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-14", "2026-12-03"]
-    y-axis "stars" 375 --> 378
-    line [376, 377, 377]
+    x-axis ["2026-11-01", "2026-11-14", "2026-12-04"]
+    y-axis "stars" 375 --> 380
+    line [376, 377, 379]
 ```
 
-2026-10-31 376 → 2026-12-03 377（+1）
+2026-11-01 376 → 2026-12-04 379（+3）
 
 
 ---

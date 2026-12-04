@@ -1,6 +1,6 @@
 # Arun-kc/schemabrain
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/Arun-kc/schemabrain) · [官网](https://www.schemabrain.dev) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/Arun-kc/schemabrain) · [官网](https://www.schemabrain.dev) · 个人维护
 
 **AI agent 与数据库之间的只读信任层：MCP 语义访问+审计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Arun-kc/schemabrain 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-31 12 → 2026-12-03 12（+0）
+2026-11-01 12 → 2026-12-04 13（+1）
 
 
 ---

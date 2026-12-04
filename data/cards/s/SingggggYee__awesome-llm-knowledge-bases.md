@@ -1,6 +1,6 @@
 # SingggggYee/awesome-llm-knowledge-bases
 
-⭐ 43 · CC0-1.0 · 推送 2026-04-09 · [GitHub](https://github.com/SingggggYee/awesome-llm-knowledge-bases) · [官网](https://github.com/SingggggYee/awesome-llm-knowledge-bases#contents) · 个人维护
+⭐ 44 · CC0-1.0 · 推送 2026-04-09 · [GitHub](https://github.com/SingggggYee/awesome-llm-knowledge-bases) · [官网](https://github.com/SingggggYee/awesome-llm-knowledge-bases#contents) · 个人维护
 
 **构建 LLM 个人知识库的工具策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SingggggYee/awesome-llm-knowledge-bases 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 39 --> 44
-    line [40, 41, 42, 43, 43]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 39 --> 45
+    line [40, 41, 42, 43, 44]
 ```
 
-2026-10-31 40 → 2026-12-03 43（+3）
+2026-11-01 40 → 2026-12-04 44（+4）
 
 
 ---

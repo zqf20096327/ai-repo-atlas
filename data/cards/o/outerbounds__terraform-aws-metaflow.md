@@ -46,12 +46,12 @@ Terraform 模块，用于在 AWS 上创建运行 Metaflow 所需的生产环境�
 ```mermaid
 xychart-beta
     title "outerbounds/terraform-aws-metaflow 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-10-31 70 → 2026-12-03 70（+0）
+2026-11-01 70 → 2026-12-04 70（+0）
 
 
 ---

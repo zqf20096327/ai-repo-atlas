@@ -1,6 +1,6 @@
 # siyuan-liu31/minimax-h3-video-studio
 
-⭐ 31 · Python · 推送 2026-10-24 · [GitHub](https://github.com/siyuan-liu31/minimax-h3-video-studio) · 个人维护 · 中文 README
+⭐ 32 · Python · 推送 2026-10-24 · [GitHub](https://github.com/siyuan-liu31/minimax-h3-video-studio) · 个人维护 · 中文 README
 
 **面向 MiniMax H3 的自托管 AI 视频创作工作台（浏览器 + CLI）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "siyuan-liu31/minimax-h3-video-studio 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-11", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 25 --> 32
-    line [26, 28, 29, 30, 31]
+    title "siyuan-liu31/minimax-h3-video-studio 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-11", "2026-11-19", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 25 --> 33
+    line [26, 28, 29, 30, 31, 32]
 ```
 
-2026-10-31 26 → 2026-12-03 31（+5）
+2026-11-01 26 → 2026-12-04 32（+6）
 
 
 ---

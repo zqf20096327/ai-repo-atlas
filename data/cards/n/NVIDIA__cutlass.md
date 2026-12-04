@@ -1,10 +1,10 @@
 # NVIDIA/cutlass
 
-⭐ 10,795 · C++ · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/cutlass) · [官网](https://docs.nvidia.com/cutlass/index.html) · 组织维护
+⭐ 10,800 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/cutlass) · [官网](https://docs.nvidia.com/cutlass/index.html) · 组织维护
 
-**给 CUDA 开发者的高性能 GEMM/线性代数模板库与 Python DSL**
+**CUDA 高性能线性代数（GEMM）C++ 模板与 Python DSL 库**
 
-CUTLASS 提供 CUDA 上实现高性能矩阵乘（GEMM）及相关计算的抽象集合，将层级分解与数据搬运策略拆解为可复用的模块化组件，可通过 tiling 尺寸、数据类型与算法策略定制。支持 FP64 到 FP4 等多种精度类型，覆盖 Volta 至 Blackwell 架构。4.x 版本新增 CuTe DSL：Python 原生接口编写 CUDA 内核，宣称缩短编译时间并可原生接入 DL 框架。面向学生、研究者与性能工程师，用于内核设计与生产化。
+NVIDIA 维护的 CUDA 线性代数抽象库，自 2017 年起提供 C++ 模板实现高性能 GEMM 及相关计算，覆盖多种精度类型（FP64 至 FP4/MXFP4）并面向 Volta 到 Blackwell/Rubin 架构。4.x 引入 CuTe DSL，提供 Python 原生接口编写 CUDA 内核，可编译速度更快并与深度学习框架集成；另提供 IKET 主机剖析器等配套工具（独立安装包）。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ CUTLASS 提供 CUDA 上实现高性能矩阵乘（GEMM）及相关计算的抽�
 
 ## 能力要点
 
-- CUDA C++ 模板抽象与 CuTe Python DSL 双接口，支持自定义 tiling、数据类型与算法策略
-- 支持 FP64/TF32/FP16/BF16/FP8/NVFP4/MXFP4 等多种数据类型
-- 覆盖 Volta、Turing、Ampere、Ada、Hopper、Blackwell 与 Rubin 架构
-- 提供 Epilogue Fusion、TMA 加载、2:4 结构化稀疏等内核原语
+- C++ 模板与 CuTe Python DSL 两种编写高性能 CUDA 内核的途径
+- 支持 FP64/FP32/TF32/FP16/BF16/FP8/FP4/MXFP 等多种精度类型
+- 覆盖 Volta、Turing、Ampere、Ada、Hopper、Blackwell、Rubin 架构
+- 支持 JAX 集成（jax.vmap、cutlass_call）与 epilogue 融合配置
 
 ## 适用场景
 
-- 为深度学习框架编写和优化自定义 GEMM/卷积 CUDA 内核
-- 用 CuTe DSL 快速原型化内核设计而无需深入 C++ 模板编程
-- 针对新 NVIDIA 架构（Hopper/Blackwell/Rubin）做性能工程与调优
+- 为深度学习框架编写高性能 GEMM 内核
+- 在 NVIDIA GPU 上做矩阵乘法与线性代数算子开发
+- 用 CuTe DSL 快速原型化 kernel 设计并投入生产
 
 ## 场景标签
 
- · 领域:GPU 计算/深度学习基础设施
+ · 领域:深度学习/GPU 计算基础设施
 
 ## 证据(README 行号)
 
 > L8: CUTLASS is a collection of abstractions for implementing high-performance matrix-matrix multiplication (GEMM)
 > L28: To this rich ecosystem of C++ based kernel programming abstractions, CUTLASS 4 adds CUTLASS DSLs. These are Python 
-> L36: We believe it will become an indispensable tool for students, researchers, and performance
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/cutlass 星数(近 25 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 10637 --> 10809
-    line [10678, 10681, 10683, 10651, 10710, 10719, 10724, 10727, 10730, 10732, 10734, 10741, 10744, 10747, 10749, 10752, 10756, 10760, 10773, 10778, 10782, 10784, 10783, 10791, 10795]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 10637 --> 10814
+    line [10681, 10683, 10651, 10710, 10719, 10724, 10727, 10730, 10732, 10734, 10741, 10744, 10747, 10749, 10752, 10756, 10760, 10773, 10778, 10782, 10784, 10783, 10791, 10795, 10800]
 ```
 
-2026-10-31 10,678 → 2026-12-03 10,795（+117）
+2026-11-01 10,681 → 2026-12-04 10,800（+119）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `8bdd9cb0fe78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `35a4b74b80f2` · [字段定义](../../DATASET.md)*

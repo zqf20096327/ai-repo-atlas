@@ -1,6 +1,6 @@
 # zmm863-commits/paopaocat-deepseek-harness-mobile
 
-⭐ 24 · Dart · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zmm863-commits/paopaocat-deepseek-harness-mobile) · [官网](https://github.com/zmm863-commits/paopaocat-deepseek-harness-mobile/releases/latest) · 个人维护 · 中文 README
+⭐ 24 · Dart · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zmm863-commits/paopaocat-deepseek-harness-mobile) · [官网](https://github.com/zmm863-commits/paopaocat-deepseek-harness-mobile/releases/latest) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 智能体运行时完整装入 Android 手机的 App**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zmm863-commits/paopaocat-deepseek-harness-mobile 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 7 --> 25
-    line [13, 14, 8, 19, 20, 21, 22, 23, 24]
+    line [14, 8, 19, 20, 21, 22, 23, 24, 24]
 ```
 
-2026-10-31 13 → 2026-12-03 24（+11）
+2026-11-01 14 → 2026-12-04 24（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # GeronimoDiClemente/raven-nest
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/GeronimoDiClemente/raven-nest) · 个人维护
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/GeronimoDiClemente/raven-nest) · 个人维护
 
 **在单窗口并行运行多个 AI agent CLI 的桌面终端工作区**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GeronimoDiClemente/raven-nest 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-10-31 33 → 2026-12-03 33（+0）
+2026-11-01 33 → 2026-12-04 33（+0）
 
 
 ---

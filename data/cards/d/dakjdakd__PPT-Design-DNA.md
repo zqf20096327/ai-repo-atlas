@@ -1,6 +1,6 @@
 # dakjdakd/PPT-Design-DNA
 
-⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/dakjdakd/PPT-Design-DNA) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/dakjdakd/PPT-Design-DNA) · 个人维护 · 中文 README
 
 **把参考图/设计简报转为可复用视觉系统并生成 HTML 演示的 AI 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dakjdakd/PPT-Design-DNA 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-10-31 30 → 2026-12-03 30（+0）
+2026-11-01 30 → 2026-12-04 31（+1）
 
 
 ---

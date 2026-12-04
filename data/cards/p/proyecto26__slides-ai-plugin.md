@@ -1,6 +1,6 @@
 # proyecto26/slides-ai-plugin
 
-⭐ 47 · TypeScript · MIT · 推送 2026-04-13 · [GitHub](https://github.com/proyecto26/slides-ai-plugin) · [官网](https://proyecto26.com/slides-ai-plugin/) · 组织维护
+⭐ 48 · TypeScript · MIT · 推送 2026-04-13 · [GitHub](https://github.com/proyecto26/slides-ai-plugin) · [官网](https://proyecto26.com/slides-ai-plugin/) · 组织维护
 
 **Claude Code 幻灯片生成技能插件：一句话产出动画 HTML 或可编辑 PPTX**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "proyecto26/slides-ai-plugin 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 40 --> 48
-    line [42, 43, 41, 45, 46, 47, 47]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 40 --> 49
+    line [42, 43, 41, 45, 46, 47, 48]
 ```
 
-2026-10-31 42 → 2026-12-03 47（+5）
+2026-11-01 42 → 2026-12-04 48（+6）
 
 
 ---

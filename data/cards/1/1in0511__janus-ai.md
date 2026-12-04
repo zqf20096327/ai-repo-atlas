@@ -40,6 +40,18 @@ Rust 编写的跨平台桌面 agent 应用（egui/eframe GUI），围绕 rebuilt
 > L5:  Desktop agent built on a rebuilt-frame context architecture: bounded context, lossless history, no compaction.
 > L18: - **Rebuilt, not appended**: the model never sees an ever-growing transcript. Before every call it gets a freshly a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1in0511/janus-ai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-03 6 → 2026-12-04 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `90126b11bf11` · [字段定义](../../DATASET.md)*

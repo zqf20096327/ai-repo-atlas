@@ -1,6 +1,6 @@
 # AIPMAndy/dna-memory
 
-⭐ 102 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/dna-memory) · [官网](https://github.com/AIPMAndy/dna-memory/blob/main/QUICKSTART.md) · 个人维护 · 中文 README
+⭐ 103 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/dna-memory) · [官网](https://github.com/AIPMAndy/dna-memory/blob/main/QUICKSTART.md) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex 等客户端共用一份本地长期记忆的 MCP 服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIPMAndy/dna-memory 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-03"]
+    title "AIPMAndy/dna-memory 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-04"]
     y-axis "stars" 96 --> 104
-    line [97, 98, 97, 103, 102, 102]
+    line [98, 97, 103, 102, 103]
 ```
 
-2026-10-31 97 → 2026-12-03 102（+5）
+2026-11-01 98 → 2026-12-04 103（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide
 
-⭐ 24 · 推送 2026-12-01 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 36 · 推送 2026-12-01 · [GitHub](https://github.com/ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold 虚拟卡订阅海外 AI 会员的操作指南**
 
@@ -38,6 +38,18 @@
 
 > L2: ChatGPT Plus/Pro、Claude Pro、Cursor Pro、Gemini Advanced 与 Grok Super 全球主流 AI 工具一卡全打通——结合 CoreGold AI 订阅主题海报，拆解海外 AI 会
 > L28: ### 🧭 CoreGold 极简开卡与绑定流程（一看就会）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ahmedaydinmustafa6767-sketch/coregold-usdt-vcc-ai-subscriptions-chatgpt-claude-cursor-gemini-grok-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 23 --> 37
+    line [24, 36]
+```
+
+2026-12-03 24 → 2026-12-04 36（+12）
 
 
 ---

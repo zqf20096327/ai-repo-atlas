@@ -1,6 +1,6 @@
 # vincx2000/opendreams
 
-⭐ 10 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/vincx2000/opendreams) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/vincx2000/opendreams) · 个人维护
 
 **为 AI agent 做会话记忆固化的开源工具，写入 AGENTS.md**
 
@@ -47,12 +47,12 @@ OpenDream 是运行在 agent 会话之间的记忆固化流水线：通过适配
 ```mermaid
 xychart-beta
     title "vincx2000/opendreams 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-03 10（+0）
+2026-12-02 10 → 2026-12-04 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlcommons/mlperf_client
 
-⭐ 96 · C++ · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/mlcommons/mlperf_client) · [官网](https://mlcommons.org/benchmarks/client/) · 组织维护
+⭐ 98 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mlcommons/mlperf_client) · [官网](https://mlcommons.org/benchmarks/client/) · 组织维护
 
 **面向个人设备的 ML 推理性能基准测试工具（命令行）**
 
@@ -45,12 +45,12 @@ MLCommons 的 MLPerf Client 基准：在 Windows/macOS 个人电脑上测量 LLM
 ```mermaid
 xychart-beta
     title "mlcommons/mlperf_client 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 93 --> 97
-    line [95, 94, 96, 96]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 93 --> 99
+    line [95, 94, 96, 98]
 ```
 
-2026-10-31 95 → 2026-12-03 96（+1）
+2026-11-01 95 → 2026-12-04 98（+3）
 
 
 ---

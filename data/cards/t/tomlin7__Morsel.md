@@ -1,6 +1,6 @@
 # tomlin7/Morsel
 
-⭐ 265 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tomlin7/Morsel) · [官网](https://morsel.tomlin7.com) · 个人维护
+⭐ 265 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tomlin7/Morsel) · [官网](https://morsel.tomlin7.com) · 个人维护
 
 **面向开发者的开源桌面代码编辑器（前身为 Biscuit）**
 
@@ -45,12 +45,12 @@ Morsel（前称 Biscuit）是一个以 monorepo 形式组织的代码编辑器�
 ```mermaid
 xychart-beta
     title "tomlin7/Morsel 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-30", "2026-12-04"]
     y-axis "stars" 264 --> 266
     line [265, 265]
 ```
 
-2026-11-30 265 → 2026-12-03 265（+0）
+2026-11-30 265 → 2026-12-04 265（+0）
 
 
 ---

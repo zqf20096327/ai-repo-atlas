@@ -1,6 +1,6 @@
 # fendouai/Awesome-TensorFlow-Chinese
 
-⭐ 1,384 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/fendouai/Awesome-TensorFlow-Chinese) · [官网](http://panchuang.net/) · 个人维护 · 中文 README
+⭐ 1,385 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/fendouai/Awesome-TensorFlow-Chinese) · [官网](http://panchuang.net/) · 个人维护 · 中文 README
 
 **TensorFlow 中文学习资源精选清单：教程/项目/书籍/论文聚合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fendouai/Awesome-TensorFlow-Chinese 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02", "2026-12-04"]
     y-axis "stars" 1383 --> 1387
-    line [1386, 1384, 1386, 1385, 1384, 1384]
+    line [1386, 1384, 1386, 1385, 1384, 1385]
 ```
 
-2026-10-31 1,386 → 2026-12-03 1,384（-2）
+2026-11-01 1,386 → 2026-12-04 1,385（-1）
 
 
 ---

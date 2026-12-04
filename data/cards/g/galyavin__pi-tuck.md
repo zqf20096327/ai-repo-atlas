@@ -1,6 +1,6 @@
 # galyavin/pi-tuck
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/galyavin/pi-tuck) · [官网](https://www.npmjs.com/package/pi-tuck) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/galyavin/pi-tuck) · [官网](https://www.npmjs.com/package/pi-tuck) · 个人维护
 
 **Pi 编码代理的确定性上下文压缩扩展：不调模型即可裁剪并回溯历史**
 
@@ -44,13 +44,13 @@ pi-tuck 是 Pi 编码代理的扩展包，接管自动压缩与 /compact：从�
 
 ```mermaid
 xychart-beta
-    title "galyavin/pi-tuck 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "galyavin/pi-tuck 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 8]
 ```
 
-2026-11-21 3 → 2026-12-03 5（+2）
+2026-11-21 3 → 2026-12-04 8（+5）
 
 
 ---

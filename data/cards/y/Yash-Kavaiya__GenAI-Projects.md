@@ -1,6 +1,6 @@
 # Yash-Kavaiya/GenAI-Projects
 
-⭐ 165 · 推送 2026-12-01 · [GitHub](https://github.com/Yash-Kavaiya/GenAI-Projects) · 个人维护 · 中文 README
+⭐ 164 · 推送 2026-12-01 · [GitHub](https://github.com/Yash-Kavaiya/GenAI-Projects) · 个人维护 · 中文 README
 
 **生成式 AI 与 AI Agent 项目作品集清单，含演示与仓库链接**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Yash-Kavaiya/GenAI-Projects 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-23", "2026-12-04"]
     y-axis "stars" 160 --> 166
-    line [161, 162, 161, 163, 164, 165, 165]
+    line [161, 162, 161, 163, 164, 165, 164]
 ```
 
-2026-10-31 161 → 2026-12-03 165（+4）
+2026-11-01 161 → 2026-12-04 164（+3）
 
 
 ---

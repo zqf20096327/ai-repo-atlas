@@ -1,6 +1,6 @@
 # twinsant/ML
 
-⭐ 137 · Jupyter Notebook · 推送 2026-05-30 · [GitHub](https://github.com/twinsant/ML) · [官网](https://www.twinsant.com) · 个人维护 · 中文 README
+⭐ 136 · Jupyter Notebook · 推送 2026-05-30 · [GitHub](https://github.com/twinsant/ML) · [官网](https://www.twinsant.com) · 个人维护 · 中文 README
 
 **个人深度学习/空间智能学习笔记与资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "twinsant/ML 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 136 --> 139
-    line [138, 137, 137]
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 135 --> 139
+    line [138, 137, 136]
 ```
 
-2026-10-31 138 → 2026-12-03 137（-1）
+2026-11-01 138 → 2026-12-04 136（-2）
 
 
 ---

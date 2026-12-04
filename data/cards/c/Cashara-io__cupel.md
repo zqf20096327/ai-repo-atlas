@@ -1,6 +1,6 @@
 # Cashara-io/cupel
 
-⭐ 15 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Cashara-io/cupel) · [官网](https://www.buildpaperless.com.au/eunomia) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Cashara-io/cupel) · [官网](https://www.buildpaperless.com.au/eunomia) · 组织维护
 
 **自托管的 AI agent 共享记忆库：通过 MCP/REST 供各 AI 应用查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cashara-io/cupel 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-26", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-03 15（+0）
+2026-11-26 15 → 2026-12-04 15（+0）
 
 
 ---

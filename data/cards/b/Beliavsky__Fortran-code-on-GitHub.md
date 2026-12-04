@@ -1,6 +1,6 @@
 # Beliavsky/Fortran-code-on-GitHub
 
-⭐ 390 · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/Beliavsky/Fortran-code-on-GitHub) · [官网](https://beliavsky.github.io/Fortran-code-on-GitHub/) · 个人维护
+⭐ 390 · Unlicense · 推送 2026-12-03 · [GitHub](https://github.com/Beliavsky/Fortran-code-on-GitHub) · [官网](https://beliavsky.github.io/Fortran-code-on-GitHub/) · 个人维护
 
 **按主题分类的 GitHub 开源 Fortran 代码目录清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Beliavsky/Fortran-code-on-GitHub 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-15", "2026-11-16", "2026-12-03"]
+    title "Beliavsky/Fortran-code-on-GitHub 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-15", "2026-11-16", "2026-12-03", "2026-12-04"]
     y-axis "stars" 388 --> 392
-    line [389, 390, 391, 390]
+    line [389, 390, 391, 390, 390]
 ```
 
-2026-10-31 389 → 2026-12-03 390（+1）
+2026-11-01 389 → 2026-12-04 390（+1）
 
 
 ---

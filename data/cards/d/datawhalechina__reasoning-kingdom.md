@@ -1,6 +1,6 @@
 # datawhalechina/reasoning-kingdom
 
-⭐ 681 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/datawhalechina/reasoning-kingdom) · [官网](https://datawhalechina.github.io/reasoning-kingdom/) · 组织维护 · 中文 README
+⭐ 723 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/datawhalechina/reasoning-kingdom) · [官网](https://datawhalechina.github.io/reasoning-kingdom/) · 组织维护 · 中文 README
 
 **面向青少年与爱好者的 AI 推理机制开源三部曲书籍**
 
@@ -44,13 +44,13 @@ Datawhale 出品的开源书籍项目，由前传、上卷、下卷三部曲组�
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/reasoning-kingdom 星数(近 17 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 171 --> 727
-    line [217, 218, 219, 220, 225, 230, 232, 233, 271, 332, 395, 436, 506, 535, 571, 627, 681]
+    title "datawhalechina/reasoning-kingdom 星数(近 18 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 167 --> 773
+    line [217, 218, 219, 220, 225, 230, 232, 233, 271, 332, 395, 436, 506, 535, 571, 627, 681, 723]
 ```
 
-2026-10-31 217 → 2026-12-03 681（+464）
+2026-11-01 217 → 2026-12-04 723（+506）
 
 
 ---

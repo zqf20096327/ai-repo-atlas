@@ -1,6 +1,6 @@
 # taco-group/PISCO
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/taco-group/PISCO) · [官网](https://xiangbogaobarry.github.io/PISCO/) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/taco-group/PISCO) · [官网](https://xiangbogaobarry.github.io/PISCO/) · 组织维护
 
 **视频实例插入与编辑模型（PISCO）：稀疏控制精准插入/重排实例**
 
@@ -45,12 +45,12 @@ NeurIPS 2026 论文 PISCO 的官方实现：在视频中插入、移动、缩放
 ```mermaid
 xychart-beta
     title "taco-group/PISCO 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
     y-axis "stars" 61 --> 64
-    line [63, 62, 62]
+    line [63, 62, 63]
 ```
 
-2026-10-31 63 → 2026-12-03 62（-1）
+2026-11-01 63 → 2026-12-04 63（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # FatelessAI/SkyrimNet-GamePlugin
 
-⭐ 392 · Papyrus · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/FatelessAI/SkyrimNet-GamePlugin) · [官网](https://fateless.ai) · 组织维护
+⭐ 393 · Papyrus · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/FatelessAI/SkyrimNet-GamePlugin) · [官网](https://fateless.ai) · 组织维护
 
 **让 Skyrim 全部 NPC 可实时语音对话、记忆并行动的 AI 模组**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FatelessAI/SkyrimNet-GamePlugin 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 389 --> 393
-    line [390, 391, 392, 392]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 389 --> 394
+    line [390, 391, 392, 393]
 ```
 
-2026-11-25 390 → 2026-12-03 392（+2）
+2026-11-25 390 → 2026-12-04 393（+3）
 
 
 ---

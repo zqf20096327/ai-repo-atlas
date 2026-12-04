@@ -1,6 +1,6 @@
 # welsir/pigeonhole-lite
 
-⭐ 6 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/welsir/pigeonhole-lite) · [官网](https://chromewebstore.google.com/detail/pigeonhole/ikjdcjgnlbealhahlogjidahhhlbcdhp?hl=zh-CN) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/welsir/pigeonhole-lite) · [官网](https://chromewebstore.google.com/detail/pigeonhole/ikjdcjgnlbealhahlogjidahhhlbcdhp?hl=zh-CN) · 个人维护 · 中文 README
 
 **给浏览器下载用户自动重命名并按项目归档文件的扩展**
 
@@ -46,12 +46,12 @@ Chrome 与 Edge 扩展，在下载时结合来源网页文字为附件命名，�
 ```mermaid
 xychart-beta
     title "welsir/pigeonhole-lite 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-26", "2026-12-04"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
 ```
 
-2026-11-26 6 → 2026-12-03 6（+0）
+2026-11-26 6 → 2026-12-04 8（+2）
 
 
 ---

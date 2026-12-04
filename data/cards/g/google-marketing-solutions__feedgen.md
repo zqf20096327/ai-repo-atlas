@@ -1,6 +1,6 @@
 # google-marketing-solutions/feedgen
 
-⭐ 271 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/feedgen) · 组织维护
+⭐ 272 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/feedgen) · 组织维护
 
 **给电商商家用生成式 AI 优化 Shopping 商品标题与描述**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "google-marketing-solutions/feedgen 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 267 --> 272
-    line [268, 269, 270, 269, 268, 269, 271, 271]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 267 --> 273
+    line [268, 269, 270, 269, 268, 269, 271, 272]
 ```
 
-2026-10-31 268 → 2026-12-03 271（+3）
+2026-11-01 268 → 2026-12-04 272（+4）
 
 
 ---

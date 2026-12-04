@@ -1,6 +1,6 @@
 # craft-mann/wisemann
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/craft-mann/wisemann) · [官网](https://www.craftmann.app/wisemann/) · 组织维护 · 中文 README
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/craft-mann/wisemann) · [官网](https://www.craftmann.app/wisemann/) · 组织维护 · 中文 README
 
 **本地离线的引用式文档问答 Mac 应用，保护隐私**
 
@@ -40,6 +40,18 @@
 > L41: WiseMann reads the folders you choose and answers questions in plain words. **Every claim links to the exact passag
 > L59: 6. **AI-native.** Everything the app does, the command line and AI agents can do too, through one action layer. Age
 > L84: |**Models**|Built-in engine (llama.cpp on Metal), plus LM Studio and Ollama; download, load, unload, remove; verifi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "craft-mann/wisemann 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-03 4 → 2026-12-04 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # rigvedrs/RAGIndex
 
-⭐ 19 · Python · 推送 2025-12-07 · [GitHub](https://github.com/rigvedrs/RAGIndex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 LlamaIndex 的文档问答应用：PDF/DOCX/TXT 上传即问即答**
 

@@ -1,6 +1,6 @@
 # warengonzaga/tinyclaw
 
-⭐ 299 · TypeScript · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/warengonzaga/tinyclaw) · [官网](https://tinyclaw.ai) · 个人维护
+⭐ 300 · TypeScript · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/warengonzaga/tinyclaw) · [官网](https://tinyclaw.ai) · 个人维护
 
 **个人自主 AI 伴侣框架，微小核心+插件架构**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "warengonzaga/tinyclaw 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 295 --> 300
-    line [297, 298, 297, 296, 297, 298, 299, 299]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 295 --> 301
+    line [297, 298, 297, 296, 297, 298, 299, 300]
 ```
 
-2026-10-31 297 → 2026-12-03 299（+2）
+2026-11-01 297 → 2026-12-04 300（+3）
 
 
 ---

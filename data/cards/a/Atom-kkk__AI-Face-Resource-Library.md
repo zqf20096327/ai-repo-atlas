@@ -1,6 +1,6 @@
 # Atom-kkk/AI-Face-Resource-Library
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/Atom-kkk/AI-Face-Resource-Library) · [官网](https://atom-kkk.github.io/AI-Face-Resource-Library/) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/Atom-kkk/AI-Face-Resource-Library) · [官网](https://atom-kkk.github.io/AI-Face-Resource-Library/) · 个人维护 · 中文 README
 
 **给 AI 绘画/视频制作者提供 1499 张 CC0 人脸参考图与搜索工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Atom-kkk/AI-Face-Resource-Library 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-10-31", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-10-31 3 → 2026-12-03 4（+1）
+2026-10-31 3 → 2026-12-04 5（+2）
 
 
 ---

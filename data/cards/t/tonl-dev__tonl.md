@@ -1,6 +1,6 @@
 # tonl-dev/tonl
 
-⭐ 832 · TypeScript · MIT · 推送 2026-08-07 · [GitHub](https://github.com/tonl-dev/tonl) · [官网](https://tonl.dev) · 组织维护
+⭐ 830 · TypeScript · MIT · 推送 2026-08-07 · [GitHub](https://github.com/tonl-dev/tonl) · [官网](https://tonl.dev) · 组织维护
 
 **面向 LLM token 效率的紧凑数据序列化格式与工具库**
 
@@ -47,12 +47,12 @@ TypeScript 实现的数据平台：定义 TONL 文本格式替代 JSON，宣称�
 ```mermaid
 xychart-beta
     title "tonl-dev/tonl 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 831 --> 834
-    line [833, 832, 832]
+    x-axis ["2026-11-01", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 829 --> 834
+    line [833, 832, 830]
 ```
 
-2026-10-31 833 → 2026-12-03 832（-1）
+2026-11-01 833 → 2026-12-04 830（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # bubbuild/republic
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bubbuild/republic) · [官网](https://getrepublic.org) · 组织维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bubbuild/republic) · [官网](https://getrepublic.org) · 组织维护
 
 **统一 Python 接口调用多家 AI 提供商的 SDK**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bubbuild/republic 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "bubbuild/republic 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 79 --> 85
-    line [82, 83, 80, 84, 84]
+    line [83, 80, 84, 84]
 ```
 
-2026-10-31 82 → 2026-12-03 84（+2）
+2026-11-01 83 → 2026-12-04 84（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openml/openml-python
 
-⭐ 379 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/openml/openml-python) · [官网](http://openml.github.io/openml-python/latest/) · 组织维护
+⭐ 380 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/openml/openml-python) · [官网](http://openml.github.io/openml-python/latest/) · 组织维护
 
 **OpenML 平台的 Python API：下载/上传数据集与实验结果**
 
@@ -46,12 +46,12 @@ OpenML-Python 是机器学习开放科学协作平台 OpenML 的官方 Python �
 ```mermaid
 xychart-beta
     title "openml/openml-python 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 369 --> 380
-    line [373, 370, 374, 376, 377, 378, 379, 379]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 369 --> 381
+    line [373, 370, 374, 376, 377, 378, 379, 380]
 ```
 
-2026-10-31 373 → 2026-12-03 379（+6）
+2026-11-01 373 → 2026-12-04 380（+7）
 
 
 ---

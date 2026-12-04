@@ -1,6 +1,6 @@
 # Maxrio9/glm-5.3-flash-maya-dflash-recipe
 
-⭐ 6 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Maxrio9/glm-5.3-flash-maya-dflash-recipe) · 个人维护
+⭐ 6 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Maxrio9/glm-5.3-flash-maya-dflash-recipe) · 个人维护
 
 **面向本地部署者的 GLM-5.3-Flash 无损提速配方与基准记录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Maxrio9/glm-5.3-flash-maya-dflash-recipe 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "Maxrio9/glm-5.3-flash-maya-dflash-recipe 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-02 4 → 2026-12-03 6（+2）
+2026-12-02 4 → 2026-12-04 6（+2）
 
 
 ---

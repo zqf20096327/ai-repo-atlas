@@ -1,6 +1,6 @@
 # Neilblaze/portscope
 
-⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Neilblaze/portscope) · [官网](https://portscope.apps.neilblaze.live) · 个人维护
+⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Neilblaze/portscope) · [官网](https://portscope.apps.neilblaze.live) · 个人维护
 
 **查看与管理本机端口进程的 CLI，附自然语言 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Neilblaze/portscope 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
     y-axis "stars" 40 --> 43
     line [42, 41, 41]
 ```
 
-2026-10-31 42 → 2026-12-03 41（-1）
+2026-11-01 42 → 2026-12-04 41（-1）
 
 
 ---

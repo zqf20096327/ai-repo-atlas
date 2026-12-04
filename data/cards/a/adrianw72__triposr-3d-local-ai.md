@@ -1,6 +1,6 @@
 # adrianw72/triposr-3d-local-ai
 
-⭐ 188 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/adrianw72/triposr-3d-local-ai) · 个人维护 · 中文 README
+⭐ 71 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/adrianw72/triposr-3d-local-ai) · 个人维护 · 中文 README
 
 **面向 Windows 用户的三维生成 AI 桌面版分发包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adrianw72/triposr-3d-local-ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 187 --> 196
-    line [195, 188]
+    title "adrianw72/triposr-3d-local-ai 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 59 --> 207
+    line [195, 188, 71]
 ```
 
-2026-12-02 195 → 2026-12-03 188（-7）
+2026-12-02 195 → 2026-12-04 71（-124）
 
 
 ---

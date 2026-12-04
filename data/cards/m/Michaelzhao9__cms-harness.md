@@ -1,6 +1,6 @@
 # Michaelzhao9/cms-harness
 
-⭐ 25 · Rust · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Michaelzhao9/cms-harness) · 个人维护 · 中文 README
+⭐ 37 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Michaelzhao9/cms-harness) · 个人维护 · 中文 README
 
 **让 AI 搭建、由人发布的单文件自托管应用后端环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Michaelzhao9/cms-harness 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 8 --> 26
-    line [9, 25]
+    title "Michaelzhao9/cms-harness 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 7 --> 39
+    line [9, 25, 37]
 ```
 
-2026-12-02 9 → 2026-12-03 25（+16）
+2026-12-02 9 → 2026-12-04 37（+28）
 
 
 ---

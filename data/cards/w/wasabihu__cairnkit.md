@@ -1,6 +1,6 @@
 # wasabihu/cairnkit
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wasabihu/cairnkit) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wasabihu/cairnkit) · 个人维护 · 中文 README
 
 **面向业务应用的 agent 运行时：宿主管身份，写入需人工批准**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wasabihu/cairnkit 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-22", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-22 3 → 2026-12-03 3（+0）
+2026-11-22 3 → 2026-12-04 4（+1）
 
 
 ---

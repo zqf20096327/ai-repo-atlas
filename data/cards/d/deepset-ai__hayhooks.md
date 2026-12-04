@@ -1,6 +1,6 @@
 # deepset-ai/hayhooks
 
-⭐ 158 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/deepset-ai/hayhooks) · [官网](https://deepset-ai.github.io/hayhooks/) · 组织维护
+⭐ 159 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/deepset-ai/hayhooks) · [官网](https://deepset-ai.github.io/hayhooks/) · 组织维护
 
 **将 Haystack pipeline 与 agent 部署为 REST API 与 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepset-ai/hayhooks 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 153 --> 159
-    line [156, 154, 156, 155, 156, 157, 158, 158]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 153 --> 160
+    line [156, 154, 156, 155, 156, 157, 158, 159]
 ```
 
-2026-10-31 156 → 2026-12-03 158（+2）
+2026-11-01 156 → 2026-12-04 159（+3）
 
 
 ---

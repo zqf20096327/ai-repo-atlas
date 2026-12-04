@@ -1,6 +1,6 @@
 # langchain-ai/langgraph-swarm-py
 
-⭐ 1,602 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/langchain-ai/langgraph-swarm-py) · [官网](https://langchain-ai.github.io/langgraph/concepts/multi_agent/) · 组织维护
+⭐ 1,603 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langgraph-swarm-py) · [官网](https://langchain-ai.github.io/langgraph/concepts/multi_agent/) · 组织维护
 
 **基于 LangGraph 的 Python 多智能体 swarm 构建库**
 
@@ -44,13 +44,13 @@ LangGraph 官方团队提供的 Python 库，用于构建 swarm 式多智能体�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langgraph-swarm-py 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 1580 --> 1604
-    line [1586, 1582, 1590, 1593, 1595, 1596, 1598, 1599, 1598, 1599, 1600, 1601, 1599, 1602]
+    title "langchain-ai/langgraph-swarm-py 星数(近 15 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 1580 --> 1605
+    line [1586, 1582, 1590, 1593, 1595, 1596, 1598, 1599, 1598, 1599, 1600, 1601, 1599, 1602, 1603]
 ```
 
-2026-10-31 1,586 → 2026-12-03 1,602（+16）
+2026-11-01 1,586 → 2026-12-04 1,603（+17）
 
 
 ---

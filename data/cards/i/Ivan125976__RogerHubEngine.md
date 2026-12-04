@@ -1,6 +1,6 @@
 # Ivan125976/RogerHubEngine
 
-⭐ 15 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Ivan125976/RogerHubEngine) · [官网](emotioncorp.site) · 个人维护
+⭐ 15 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Ivan125976/RogerHubEngine) · [官网](emotioncorp.site) · 个人维护
 
 **为机器人和 Unity 游戏提供 C# 编写的 MLP 神经网络引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ivan125976/RogerHubEngine 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "Ivan125976/RogerHubEngine 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 12 --> 16
-    line [13, 15]
+    line [13, 15, 15]
 ```
 
-2026-12-02 13 → 2026-12-03 15（+2）
+2026-12-02 13 → 2026-12-04 15（+2）
 
 
 ---

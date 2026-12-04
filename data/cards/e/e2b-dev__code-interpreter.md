@@ -1,6 +1,6 @@
 # e2b-dev/code-interpreter
 
-⭐ 2,435 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/e2b-dev/code-interpreter) · [官网](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=code-interpreter) · 组织维护
+⭐ 2,436 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/e2b-dev/code-interpreter) · [官网](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=code-interpreter) · 组织维护
 
 **给 AI 应用执行生成代码的云端沙箱 SDK**
 
@@ -43,13 +43,13 @@ E2B 提供云端隔离沙箱基础设施，供 AI 应用运行 AI 生成的代�
 
 ```mermaid
 xychart-beta
-    title "e2b-dev/code-interpreter 星数(近 13 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 2419 --> 2436
-    line [2423, 2420, 2428, 2427, 2428, 2429, 2430, 2429, 2430, 2431, 2432, 2433, 2435]
+    title "e2b-dev/code-interpreter 星数(近 14 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2419 --> 2437
+    line [2423, 2420, 2428, 2427, 2428, 2429, 2430, 2429, 2430, 2431, 2432, 2433, 2435, 2436]
 ```
 
-2026-10-31 2,423 → 2026-12-03 2,435（+12）
+2026-11-01 2,423 → 2026-12-04 2,436（+13）
 
 
 ---

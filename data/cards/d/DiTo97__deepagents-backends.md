@@ -1,6 +1,6 @@
 # DiTo97/deepagents-backends
 
-⭐ 129 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/DiTo97/deepagents-backends) · [官网](https://dito97.github.io/deepagents-backends/) · 个人维护
+⭐ 130 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/DiTo97/deepagents-backends) · [官网](https://dito97.github.io/deepagents-backends/) · 个人维护
 
 **为 LangChain Deep Agents 提供远程存储后端：S3/PG/Azure/GCS/Mongo/Redis**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DiTo97/deepagents-backends 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 124 --> 130
-    line [127, 125, 127, 128, 129, 128, 129, 129]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 124 --> 131
+    line [127, 125, 127, 128, 129, 128, 129, 130]
 ```
 
-2026-10-31 127 → 2026-12-03 129（+2）
+2026-11-01 127 → 2026-12-04 130（+3）
 
 
 ---

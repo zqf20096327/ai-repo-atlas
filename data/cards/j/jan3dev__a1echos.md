@@ -1,6 +1,6 @@
 # jan3dev/a1echos
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jan3dev/a1echos) · [官网](https://www.a1lab.com/echos) · 组织维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jan3dev/a1echos) · [官网](https://www.a1lab.com/echos) · 组织维护 · 中文 README
 
 **端侧 AI 语音记录与转录应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jan3dev/a1echos 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 12 --> 16
-    line [13, 15]
+    title "jan3dev/a1echos 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 17
+    line [13, 15, 16]
 ```
 
-2026-10-31 13 → 2026-12-03 15（+2）
+2026-11-01 13 → 2026-12-04 16（+3）
 
 
 ---

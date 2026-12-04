@@ -1,6 +1,6 @@
 # BlankEngineers/Clyffe
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/BlankEngineers/Clyffe) · 组织维护
+⭐ 29 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/BlankEngineers/Clyffe) · 组织维护
 
 **从零训练的 LittleBit-2 二值化小型语言模型实验项目**
 
@@ -45,12 +45,12 @@ Blank Engineers 团队发布的实验性语言模型 Clyffe（ARC-LB-01）：不
 ```mermaid
 xychart-beta
     title "BlankEngineers/Clyffe 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-12-04"]
+    y-axis "stars" 3 --> 31
+    line [5, 29]
 ```
 
-2026-11-26 5 → 2026-12-03 5（+0）
+2026-11-26 5 → 2026-12-04 29（+24）
 
 
 ---

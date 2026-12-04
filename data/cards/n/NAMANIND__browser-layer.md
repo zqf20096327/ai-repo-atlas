@@ -1,6 +1,6 @@
 # NAMANIND/browser-layer
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NAMANIND/browser-layer) · [官网](https://browserlayer.cloud) · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NAMANIND/browser-layer) · [官网](https://browserlayer.cloud) · 个人维护
 
 **给 AI agent 用的终端浏览器：页面转短文本地图，省 token**
 
@@ -41,6 +41,18 @@ browser-layer 是面向 AI agent 的命令行浏览器工具：把页面渲染�
 > L15: - **Any agent.** A command-line tool for anything with a shell, one MCP tool for the rest, and one manual:
 > L16:  `browser-layer help` and the agent skill are the same text.
 > L91: For agents without a shell (the Claude app, the API), one tool, `browser`, takes the same command line:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NAMANIND/browser-layer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-03 4 → 2026-12-04 6（+2）
 
 
 ---

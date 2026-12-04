@@ -47,12 +47,12 @@ omakase-bench 是一个机器人任务基准与执行框架：指定模型后在
 ```mermaid
 xychart-beta
     title "Omakase-Robotics-Org/omakase-bench 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-26", "2026-12-04"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-26 5 → 2026-12-03 5（+0）
+2026-11-26 5 → 2026-12-04 5（+0）
 
 
 ---

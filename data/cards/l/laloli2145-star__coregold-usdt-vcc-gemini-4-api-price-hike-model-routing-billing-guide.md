@@ -1,6 +1,6 @@
 # laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide
 
-⭐ 18 · 推送 2026-12-01 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 31 · 推送 2026-12-01 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 AI 开发者的虚拟信用卡服务指南：控制 Gemini API 支出**
 
@@ -40,6 +40,18 @@
 > L2: Effective December 1, 2026, Gemini API rates for Gemini 4 Argon and Gemini 4 Carbon doubled while gemini-2.5-pro tra
 > L9: Pairing **CoreGold** US-issued virtual cards with per-project balances gives developers a practical payment-layer bu
 > L11: ## Practical Knowledge: 5 FinOps Habits When API Rates or Routes Shift
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "laloli2145-star/coregold-usdt-vcc-gemini-4-api-price-hike-model-routing-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 17 --> 32
+    line [18, 31]
+```
+
+2026-12-03 18 → 2026-12-04 31（+13）
 
 
 ---

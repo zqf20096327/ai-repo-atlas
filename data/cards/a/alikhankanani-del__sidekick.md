@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alikhankanani-del/sidekick 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-29", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-03 3（+0）
+2026-11-29 3 → 2026-12-04 3（+0）
 
 
 ---

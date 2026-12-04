@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VladLerkin/family-tree-editor 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-03"]
+    title "VladLerkin/family-tree-editor 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-03", "2026-12-04"]
     y-axis "stars" 21 --> 25
-    line [22, 24]
+    line [22, 24, 24]
 ```
 
-2026-11-10 22 → 2026-12-03 24（+2）
+2026-11-10 22 → 2026-12-04 24（+2）
 
 
 ---

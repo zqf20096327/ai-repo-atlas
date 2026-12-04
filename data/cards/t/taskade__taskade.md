@@ -1,6 +1,6 @@
 # taskade/taskade
 
-⭐ 71 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
+⭐ 71 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
 **给非工程团队：一句话生成带 AI 代理与自动化的在线应用**
 
@@ -45,13 +45,13 @@ Taskade Genesis 的公开文档与资源仓库：从一个提示生成包含数�
 
 ```mermaid
 xychart-beta
-    title "taskade/taskade 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-03"]
+    title "taskade/taskade 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 70 --> 74
-    line [73, 72, 71, 72, 71, 72, 73, 71]
+    line [73, 72, 71, 72, 71, 72, 73, 71, 71]
 ```
 
-2026-10-31 73 → 2026-12-03 71（-2）
+2026-11-01 73 → 2026-12-04 71（-2）
 
 
 ---

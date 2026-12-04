@@ -1,6 +1,6 @@
 # darkautism/rknn-rs
 
-⭐ 20 · C · 推送 2026-02-26 · [GitHub](https://github.com/darkautism/rknn-rs) · [官网](https://github.com/darkautism/rknn-rs) · 个人维护
+⭐ 21 · C · 推送 2026-02-26 · [GitHub](https://github.com/darkautism/rknn-rs) · [官网](https://github.com/darkautism/rknn-rs) · 个人维护
 
 **RKNN C API 的 Rust 安全封装，用于 Rockchip NPU 开发**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "darkautism/rknn-rs 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-10-31 20 → 2026-12-03 20（+0）
+2026-11-01 20 → 2026-12-04 21（+1）
 
 
 ---

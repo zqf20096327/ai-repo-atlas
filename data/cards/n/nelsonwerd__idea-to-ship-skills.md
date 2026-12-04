@@ -1,6 +1,6 @@
 # nelsonwerd/idea-to-ship-skills
 
-⭐ 93 · Shell · MIT · 推送 2026-08-04 · [GitHub](https://github.com/nelsonwerd/idea-to-ship-skills) · 个人维护
+⭐ 94 · Shell · MIT · 推送 2026-08-04 · [GitHub](https://github.com/nelsonwerd/idea-to-ship-skills) · 个人维护
 
 **Claude/Codex 可复用技能套件：把想法经验证、规划推进到交付**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nelsonwerd/idea-to-ship-skills 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 89 --> 94
-    line [90, 91, 90, 91, 92, 93, 93]
+    title "nelsonwerd/idea-to-ship-skills 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 89 --> 95
+    line [91, 90, 91, 92, 93, 94]
 ```
 
-2026-10-31 90 → 2026-12-03 93（+3）
+2026-11-01 91 → 2026-12-04 94（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # electric-capital/quest
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
 
 **自托管隐私优先的 AI agent 工作台：让非工程师安全运行 LLM agent**
 
@@ -47,12 +47,12 @@ Quest 是一个自托管的 ChatGPT 风格 Web 应用：用户连接邮箱、文
 ```mermaid
 xychart-beta
     title "electric-capital/quest 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-30", "2026-12-04"]
     y-axis "stars" 78 --> 88
     line [81, 79, 82, 84, 85, 86, 87, 87]
 ```
 
-2026-10-31 81 → 2026-12-03 87（+6）
+2026-11-01 81 → 2026-12-04 87（+6）
 
 
 ---

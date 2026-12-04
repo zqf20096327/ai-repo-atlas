@@ -1,6 +1,6 @@
 # Schlaflied/job-autopilot
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/Schlaflied/job-autopilot) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/Schlaflied/job-autopilot) · 个人维护
 
 **求职者用的 AI 求职自动化系统：抓岗、改简历、LinkedIn 外联**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Schlaflied/job-autopilot 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-31 12 → 2026-12-03 13（+1）
+2026-11-01 12 → 2026-12-04 14（+2）
 
 
 ---

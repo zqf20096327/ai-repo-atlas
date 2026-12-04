@@ -1,6 +1,6 @@
 # lord-kirby-kirk69/Athena
 
-⭐ 4 · 推送 2026-11-08 · [GitHub](https://github.com/lord-kirby-kirk69/Athena) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨平台桌面/移动端 AI 助手客户端，支持云端与本地模型**
 

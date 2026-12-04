@@ -1,6 +1,6 @@
 # master/tensorflow-riemopt
 
-⭐ 111 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/master/tensorflow-riemopt) · [官网](https://tensorflow-riemopt.readthedocs.io/en/latest/) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/master/tensorflow-riemopt) · [官网](https://tensorflow-riemopt.readthedocs.io/en/latest/) · 个人维护
 
 **TensorFlow 黎曼流形约束优化库，供 ML 研究者使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "master/tensorflow-riemopt 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-10-31 111 → 2026-12-03 111（+0）
+2026-11-01 111 → 2026-12-04 111（+0）
 
 
 ---

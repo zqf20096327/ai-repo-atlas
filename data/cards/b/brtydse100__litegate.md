@@ -1,6 +1,6 @@
 # brtydse100/litegate
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/brtydse100/litegate) · [官网](https://brtydse100.github.io/litegate/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/brtydse100/litegate) · [官网](https://brtydse100.github.io/litegate/) · 个人维护
 
 **给组织自助发放管理 LiteLLM API 密钥的门户**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "brtydse100/litegate 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13]
+    title "brtydse100/litegate 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 13, 14]
 ```
 
-2026-10-31 10 → 2026-12-03 13（+3）
+2026-11-01 10 → 2026-12-04 14（+4）
 
 
 ---

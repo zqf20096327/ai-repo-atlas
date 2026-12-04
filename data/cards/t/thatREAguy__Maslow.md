@@ -1,6 +1,6 @@
 # thatREAguy/Maslow
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/thatREAguy/Maslow) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/thatREAguy/Maslow) · 个人维护
 
 **Rust 研究原型：预算感知层级门控与从零训练的 Candle transformer**
 
@@ -40,6 +40,18 @@
 > L7: Maslow is a public research project in Rust. It studies a budget-aware hierarchical gate that loads specialists only
 > L51: The gate decides whether a specialist may run, and unloads it when it should be dormant. The language specialist is
 > L61: Language training is in progress. Model weights, checkpoints, and runtime experience or structure files are not com
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thatREAguy/Maslow 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

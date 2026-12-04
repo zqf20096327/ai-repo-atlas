@@ -1,6 +1,6 @@
 # youming-ai/umuo
 
-⭐ 7 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/youming-ai/umuo) · [官网](https://umuo.app) · 个人维护 · 中文 README
+⭐ 7 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/youming-ai/umuo) · [官网](https://umuo.app) · 个人维护 · 中文 README
 
 **给 macOS 用户的 BYOK 划词/截图/语音翻译工具**
 
@@ -40,6 +40,18 @@
 > L3: **macOS 翻译与语音表达工具 · 免费开源 · 自带模型 Key**
 > L20: |划词翻译|⌃⌃|选中文字，译文出现在鼠标旁的浮窗|
 > L39: 1. 打开 umuo，在「设置 › 引擎」选择供应商并保存 API Key；本地模型填端点与模型名。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youming-ai/umuo 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-03 7 → 2026-12-04 7（+0）
 
 
 ---

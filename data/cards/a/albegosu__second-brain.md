@@ -1,6 +1,6 @@
 # albegosu/second-brain
 
-⭐ 19 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/albegosu/second-brain) · [官网](https://albegosu.github.io/second-brain/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/albegosu/second-brain) · [官网](https://albegosu.github.io/second-brain/) · 个人维护
 
 **把 UI 灵感收藏自动整理为私有 wiki 与 DESIGN.md 的个人工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "albegosu/second-brain 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 19, 20]
 ```
 
-2026-10-31 15 → 2026-12-03 19（+4）
+2026-11-01 15 → 2026-12-04 20（+5）
 
 
 ---

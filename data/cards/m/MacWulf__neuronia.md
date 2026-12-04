@@ -1,6 +1,6 @@
 # MacWulf/neuronia
 
-⭐ 16 · 推送 2026-12-01 · [GitHub](https://github.com/MacWulf/neuronia) · 个人维护
+⭐ 17 · 推送 2026-12-01 · [GitHub](https://github.com/MacWulf/neuronia) · 个人维护
 
 **自主强化学习冒险者 RPG：观察角色自主学习生存与战斗**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MacWulf/neuronia 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 5 --> 17
-    line [6, 14, 16]
+    title "MacWulf/neuronia 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 18
+    line [6, 14, 16, 17]
 ```
 
-2026-11-30 6 → 2026-12-03 16（+10）
+2026-11-30 6 → 2026-12-04 17（+11）
 
 
 ---

@@ -1,10 +1,10 @@
 # roboflow/supervision
 
-⭐ 51,775 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/roboflow/supervision) · [官网](https://supervision.roboflow.com) · 组织维护
+⭐ 51,788 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/roboflow/supervision) · [官网](https://supervision.roboflow.com) · 组织维护
 
-**给 CV 开发者的可复用工具库：检测标注、数据集处理与计数追踪**
+**给计算机视觉开发者的可复用工具库：标注、检测处理与数据集管理**
 
-面向计算机视觉应用的 Python 工具集，定位为模型无关（model agnostic）：接入任意分类、检测或分割模型，为 Ultralytics、Transformers、MMDetection、Inference 等流行库提供连接器，rfdetr 等直接返回 sv.Detections。功能覆盖：可自定义的图像标注器（annotators）、数据集的加载/拆分/合并/保存/格式转换（YOLO、COCO 等）、区域计数、目标追踪与速度估计。要求 Python>=3.10，pip 安装，附带教程、手册与示例工程。使用 Inference 运行模型需要 Roboflow API KEY。
+Roboflow 维护的 Python 计算机视觉工具库，提供模型无关的检测结果处理接口、可定制的结果标注可视化工具，以及 YOLO/COCO 等格式数据集的加载、切分、合并、转换与保存功能。通过连接器接入 Ultralytics、Transformers、MMDetection、Inference 等库的模型，配合检测、跟踪与区域计数等模块构建视觉应用。要求 Python>=3.10，通过 pip 安装，部分模型连接器需安装可选依赖（如 Roboflow API key）。
 
 ## 筛选速览
 
@@ -26,40 +26,39 @@
 
 ## 能力要点
 
-- 模型无关连接器：适配 Ultralytics、Transformers、MMDetection、Inference 等
-- 高度可自定义的检测框/分割掩码标注器
-- 数据集工具：加载、拆分、合并、保存与格式转换（YOLO/COCO）
-- 区域计数、多目标追踪与速度估计等应用构建块
+- 模型无关设计，提供 Ultralytics/Transformers/MMDetection/Inference 等连接器
+- 高度可定制的检测结果标注可视化工具集
+- 支持 YOLO 等格式数据集的加载、切分、合并、转换与保存
+- 提供教程覆盖区域驻留时间分析、车速估计与多目标跟踪
 
 ## 适用场景
 
-- 把自选检测模型的输出可视化标注到视频流上
-- 在 YOLO/COCO 等标注格式之间转换、拆分和合并数据集
-- 实现实时区域人流计数、停留时长分析或车辆测速应用
-- 跟着教程学习目标检测、追踪与流处理的端到端流程
+- 把不同框架的检测模型结果统一成 sv.Detections 处理
+- 给检测结果画框、画分割掩码做可视化
+- 在 YOLO/COCO 格式间转换并切分检测数据集
+- 做区域计数、驻留时间或车速估计类视频分析
 
 ## 场景标签
 
-`目标检测` `教程课程` · 领域:学习与行业
+`目标检测` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L22: **We are your essential toolkit for computer vision.** From data loading to real-time zone counting, we provide the
 > L38: Supervision was designed to be model agnostic. Just plug in any classification, detection, or segmentation model. F
-> L77: Supervision provides a set of utils that allow you to load, split, merge, and save datasets in one of the supported
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "roboflow/supervision 星数(近 25 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 51297 --> 51818
-    line [51436, 51440, 51451, 51340, 51552, 51583, 51597, 51602, 51610, 51625, 51633, 51641, 51659, 51671, 51676, 51677, 51689, 51699, 51706, 51724, 51735, 51742, 51746, 51759, 51775]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 51296 --> 51832
+    line [51440, 51451, 51340, 51552, 51583, 51597, 51602, 51610, 51625, 51633, 51641, 51659, 51671, 51676, 51677, 51689, 51699, 51706, 51724, 51735, 51742, 51746, 51759, 51775, 51788]
 ```
 
-2026-10-31 51,436 → 2026-12-03 51,775（+339）
+2026-11-01 51,440 → 2026-12-04 51,788（+348）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `1339df39ac85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `576a1ea2c5d4` · [字段定义](../../DATASET.md)*

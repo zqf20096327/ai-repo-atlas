@@ -1,6 +1,6 @@
 # aziz-boujaada/JobPilot-AI
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aziz-boujaada/JobPilot-AI) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aziz-boujaada/JobPilot-AI) · 个人维护
 
 **求职者用的自托管投递自动化：生成定制简历并需人工批准**
 
@@ -39,6 +39,18 @@
 
 > L16: It analyzes job descriptions, evaluates candidate
 > L57: |Groq|AI inference|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aziz-boujaada/JobPilot-AI 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-03 4 → 2026-12-04 5（+1）
 
 
 ---

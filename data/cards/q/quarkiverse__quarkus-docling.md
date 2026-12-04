@@ -1,6 +1,6 @@
 # quarkiverse/quarkus-docling
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/quarkiverse/quarkus-docling) · [官网](https://docs.quarkiverse.io/quarkus-docling/dev) · 组织维护
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/quarkiverse/quarkus-docling) · [官网](https://docs.quarkiverse.io/quarkus-docling/dev) · 组织维护
 
 **Quarkus 的 Docling 文档解析扩展，接入 RAG 数据摄取**
 
@@ -43,12 +43,12 @@ Quarkiverse 维护的 Quarkus 扩展，封装 Docling Java 项目，通过 REST 
 ```mermaid
 xychart-beta
     title "quarkiverse/quarkus-docling 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 22（+0）
 
 
 ---

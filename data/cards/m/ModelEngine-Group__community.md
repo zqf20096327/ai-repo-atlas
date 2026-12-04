@@ -1,6 +1,6 @@
 # ModelEngine-Group/community
 
-⭐ 50 · Python · 推送 2026-11-23 · [GitHub](https://github.com/ModelEngine-Group/community) · [官网](https://modelengine-ai.net) · 组织维护 · 中文 README
+⭐ 50 · Python · 推送 2026-12-02 · [GitHub](https://github.com/ModelEngine-Group/community) · [官网](https://modelengine-ai.net) · 组织维护 · 中文 README
 
 **ModelEngine 项目群的社区管理与成员名录仓库**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "ModelEngine-Group/community 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-12-04"]
     y-axis "stars" 49 --> 52
     line [51, 50, 50]
 ```
 
-2026-10-31 51 → 2026-12-03 50（-1）
+2026-11-01 51 → 2026-12-04 50（-1）
 
 
 ---

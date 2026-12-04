@@ -1,6 +1,6 @@
 # MC5lan/WIN7Harness
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MC5lan/WIN7Harness) · 个人维护 · 中文 README
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/MC5lan/WIN7Harness) · [官网](https://github.com/MC5lan/WIN7Harness/releases/latest) · 个人维护 · 中文 README
 
 **Win7 SP1 老机器上的本地 AI 编程智能体，单 exe 零依赖**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MC5lan/WIN7Harness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-30", "2026-12-04"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
 ```
 
-2026-11-30 5 → 2026-12-03 5（+0）
+2026-11-30 5 → 2026-12-04 7（+2）
 
 
 ---

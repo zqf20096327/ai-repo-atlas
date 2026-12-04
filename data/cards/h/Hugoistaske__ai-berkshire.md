@@ -1,6 +1,6 @@
 # Hugoistaske/ai-berkshire
 
-⭐ 25 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Hugoistaske/ai-berkshire) · [官网](https://github.com/Hugoistaske) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Hugoistaske/ai-berkshire) · [官网](https://github.com/Hugoistaske) · 个人维护 · 中文 README
 
 **基于 Claude Code 的价值投资研究 Skill 合集与金融验算工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hugoistaske/ai-berkshire 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-01", "2026-11-16", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-10-31 23 → 2026-12-03 25（+2）
+2026-11-01 23 → 2026-12-04 26（+3）
 
 
 ---

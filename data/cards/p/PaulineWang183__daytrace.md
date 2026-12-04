@@ -46,12 +46,12 @@ Electron + Flask + SQLite 构建的 macOS（Apple Silicon）桌面应用：用�
 ```mermaid
 xychart-beta
     title "PaulineWang183/daytrace 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
     y-axis "stars" 94 --> 97
     line [96, 95, 95]
 ```
 
-2026-10-31 96 → 2026-12-03 95（-1）
+2026-11-01 96 → 2026-12-04 95（-1）
 
 
 ---

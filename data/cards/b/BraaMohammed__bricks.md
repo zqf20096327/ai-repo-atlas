@@ -1,6 +1,6 @@
 # BraaMohammed/bricks
 
-⭐ 85 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
+⭐ 89 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
 
 **本地运行的开源 Clay 替代品：表格化线索富集与外联自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BraaMohammed/bricks 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 72 --> 86
-    line [73, 74, 75, 76, 80, 82, 85]
+    title "BraaMohammed/bricks 星数(近 8 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 72 --> 90
+    line [73, 74, 75, 76, 80, 82, 85, 89]
 ```
 
-2026-11-21 73 → 2026-12-03 85（+12）
+2026-11-21 73 → 2026-12-04 89（+16）
 
 
 ---

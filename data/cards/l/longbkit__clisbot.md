@@ -1,6 +1,6 @@
 # longbkit/clisbot
 
-⭐ 140 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/longbkit/clisbot) · [官网](https://github.com/longbkit/clisbot) · 个人维护 · 中文 README
+⭐ 140 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/longbkit/clisbot) · [官网](https://github.com/longbkit/clisbot) · 个人维护 · 中文 README
 
 **运行编码 agent 的跨端工作台：桌面/手机/CLI 一处管理**
 
@@ -45,13 +45,13 @@ Clisbot 以本地 daemon 管理多个编码 agent，桌面、移动、Web 与 CL
 
 ```mermaid
 xychart-beta
-    title "longbkit/clisbot 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03"]
+    title "longbkit/clisbot 星数(近 12 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04"]
     y-axis "stars" 129 --> 141
-    line [131, 130, 131, 132, 133, 134, 136, 137, 138, 139, 140]
+    line [131, 130, 131, 132, 133, 134, 136, 137, 138, 139, 140, 140]
 ```
 
-2026-10-31 131 → 2026-12-03 140（+9）
+2026-11-01 131 → 2026-12-04 140（+9）
 
 
 ---

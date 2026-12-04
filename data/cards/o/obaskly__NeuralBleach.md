@@ -1,6 +1,6 @@
 # obaskly/NeuralBleach
 
-⭐ 26 · Python · 推送 2026-02-04 · [GitHub](https://github.com/obaskly/NeuralBleach) · 个人维护
+⭐ 27 · Python · 推送 2026-02-04 · [GitHub](https://github.com/obaskly/NeuralBleach) · 个人维护
 
 **概念验证工具：用扩散重建移除图像中的隐形 AI 水印**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "obaskly/NeuralBleach 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-10-31 26 → 2026-12-03 26（+0）
+2026-11-01 26 → 2026-12-04 27（+1）
 
 
 ---

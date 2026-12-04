@@ -1,6 +1,6 @@
 # Replyze/ai-chatbot-for-website
 
-⭐ 17 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Replyze/ai-chatbot-for-website) · [官网](https://replyze.chat/?utm_source=github&utm_medium=referral&utm_campaign=ai-chatbot-for-website) · 组织维护
+⭐ 18 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Replyze/ai-chatbot-for-website) · [官网](https://replyze.chat/?utm_source=github&utm_medium=referral&utm_campaign=ai-chatbot-for-website) · 组织维护
 
 **面向网站/文档站的 AI 客服聊天机器人服务使用指南**
 
@@ -46,12 +46,12 @@ Replyze 维护的仓库，内容为如何在自己网站上部署由自有页面
 ```mermaid
 xychart-beta
     title "Replyze/ai-chatbot-for-website 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-03"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-18", "2026-12-04"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-18 17 → 2026-12-03 17（+0）
+2026-11-18 17 → 2026-12-04 18（+1）
 
 
 ---

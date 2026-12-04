@@ -1,6 +1,6 @@
 # rishikksh20/mamba3-pytorch
 
-⭐ 43 · Python · 推送 2026-08-22 · [GitHub](https://github.com/rishikksh20/mamba3-pytorch) · 个人维护
+⭐ 42 · Python · 推送 2026-08-22 · [GitHub](https://github.com/rishikksh20/mamba3-pytorch) · 个人维护
 
 **Mamba-3 选择性状态空间模型的 PyTorch 可读参考实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rishikksh20/mamba3-pytorch 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
     y-axis "stars" 40 --> 44
-    line [41, 43, 43]
+    line [41, 43, 42]
 ```
 
-2026-10-31 41 → 2026-12-03 43（+2）
+2026-11-01 41 → 2026-12-04 42（+1）
 
 
 ---

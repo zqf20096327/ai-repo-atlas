@@ -1,6 +1,6 @@
 # leopiney/neuralnoise
 
-⭐ 228 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/leopiney/neuralnoise) · 个人维护
+⭐ 228 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/leopiney/neuralnoise) · 个人维护
 
 **多智能体协作生成播客脚本与音频的 Python 工具**
 
@@ -40,6 +40,18 @@ NeuralNoise 是一个 Python 包，用 AG2 多智能体流水线生成播客：�
 > L14: NeuralNoise is an AI-powered podcast studio that uses multiple AI agents working together. These agents collaborate
 > L18: - 🔍 Content analysis, script generation, and content edition using AG2 agents that hand the work off to each other
 > L41: The main objective of NeuralNoise is to create a Python package that simplifies the process of generating AI podcas
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leopiney/neuralnoise 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 227 --> 229
+    line [228, 228]
+```
+
+2026-12-03 228 → 2026-12-04 228（+0）
 
 
 ---

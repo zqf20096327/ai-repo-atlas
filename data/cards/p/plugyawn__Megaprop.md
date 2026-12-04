@@ -1,6 +1,6 @@
 # plugyawn/Megaprop
 
-⭐ 34 · 推送 2026-06-17 · [GitHub](https://github.com/plugyawn/Megaprop) · 个人维护
+⭐ 33 · 推送 2026-06-17 · [GitHub](https://github.com/plugyawn/Megaprop) · 个人维护
 
 **面向 MoE 大模型训练的预条件优化器跨仓库集成工程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "plugyawn/Megaprop 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 34, 34]
+    x-axis ["2026-11-01", "2026-11-16", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 32 --> 36
+    line [34, 35, 34, 33]
 ```
 
-2026-10-31 34 → 2026-12-03 34（+0）
+2026-11-01 34 → 2026-12-04 33（-1）
 
 
 ---

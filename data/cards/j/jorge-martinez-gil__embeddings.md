@@ -1,6 +1,6 @@
 # jorge-martinez-gil/embeddings
 
-⭐ 15 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/jorge-martinez-gil/embeddings) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/jorge-martinez-gil/embeddings) · 个人维护
 
 **嵌入向量压缩布局的可复现选型目录与预算约束顾问**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jorge-martinez-gil/embeddings 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 13 --> 17
+    line [16, 15, 14]
 ```
 
-2026-10-31 16 → 2026-12-03 15（-1）
+2026-11-01 16 → 2026-12-04 14（-2）
 
 
 ---

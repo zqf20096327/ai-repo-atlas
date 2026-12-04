@@ -42,6 +42,18 @@ llmserver 是单个 bash 脚本，在 Linux 上安装并运行 llama.cpp、vLLM 
 > L22: - **One script.** No Docker, no sudo, no system packages, no system Python.
 > L88: Any OpenAI-compatible client works with `http://HOST:PORT/v1`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pavansreddy/llmserver 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-03 18 → 2026-12-04 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `3549fb71887e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # asksurf-ai/surf-skills
 
-⭐ 77 · 推送 2026-11-22 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
+⭐ 79 · 推送 2026-11-22 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
 
 **让 AI agent 查询加密数据的技能包：83+ 接口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "asksurf-ai/surf-skills 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 72 --> 79
-    line [77, 73, 77, 78, 77, 77]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 72 --> 80
+    line [77, 73, 77, 78, 77, 79]
 ```
 
-2026-10-31 77 → 2026-12-03 77（+0）
+2026-11-01 77 → 2026-12-04 79（+2）
 
 
 ---

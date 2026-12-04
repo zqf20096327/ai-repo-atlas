@@ -1,6 +1,6 @@
 # yjh051108/fengcha-2.0
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/yjh051108/fengcha-2.0) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/yjh051108/fengcha-2.0) · 个人维护 · 中文 README
 
 **DeepSeek Harness 预设插件：让模型思考用第一人称复数**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yjh051108/fengcha-2.0 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-12", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-12", "2026-12-04"]
     y-axis "stars" 23 --> 26
-    line [25, 24, 25, 25]
+    line [25, 24, 25, 24]
 ```
 
-2026-10-31 25 → 2026-12-03 25（+0）
+2026-11-01 25 → 2026-12-04 24（-1）
 
 
 ---

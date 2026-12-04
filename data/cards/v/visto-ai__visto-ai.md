@@ -1,6 +1,6 @@
 # visto-ai/visto-ai
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/visto-ai/visto-ai) · [官网](https://visto-ai.com) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/visto-ai/visto-ai) · [官网](https://visto-ai.com) · 组织维护
 
 **自托管 AI PR 审查服务：找出缺陷并标注哪些改动需人工复核**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "visto-ai/visto-ai 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    title "visto-ai/visto-ai 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 12
-    line [3, 10, 11]
+    line [3, 10, 11, 11]
 ```
 
-2026-11-30 3 → 2026-12-03 11（+8）
+2026-11-30 3 → 2026-12-04 11（+8）
 
 
 ---

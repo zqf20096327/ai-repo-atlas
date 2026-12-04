@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vasallo94/obsidian-mcp-server 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-03"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "Vasallo94/obsidian-mcp-server 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-10-31 11 → 2026-12-03 12（+1）
+2026-11-01 12 → 2026-12-04 12（+0）
 
 
 ---

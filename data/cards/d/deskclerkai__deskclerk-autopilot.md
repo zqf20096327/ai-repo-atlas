@@ -1,6 +1,6 @@
 # deskclerkai/deskclerk-autopilot
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/deskclerkai/deskclerk-autopilot) · [官网](https://deskclerkai.com) · 组织维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/deskclerkai/deskclerk-autopilot) · [官网](https://deskclerkai.com) · 组织维护 · 中文 README
 
 **自托管 WhatsApp CRM 与 AI 客服工位，供团队管理客户对话**
 
@@ -41,6 +41,18 @@
 > L33: **DeskClerk AI Autopilot is a self-hosted, open-source WhatsApp CRM and shared inbox for teams.** It turns a compan
 > L89: |AI that cannot be trusted|A chatbot invents prices, promises delivery dates or answers without evidence|Knowledge-
 > L185: Three modes, switchable per workspace and per conversation:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deskclerkai/deskclerk-autopilot 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-03 6 → 2026-12-04 8（+2）
 
 
 ---

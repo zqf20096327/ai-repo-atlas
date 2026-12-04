@@ -1,6 +1,6 @@
 # microbit-foundation/cctd-ml-machine
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/microbit-foundation/cctd-ml-machine) · [官网](https://ml-machine.org/) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microbit-foundation/cctd-ml-machine) · [官网](https://ml-machine.org/) · 组织维护
 
 **面向教育的交互式机器学习平台：micro:bit 手势识别与反馈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microbit-foundation/cctd-ml-machine 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

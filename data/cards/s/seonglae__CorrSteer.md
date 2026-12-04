@@ -1,6 +1,6 @@
 # seonglae/CorrSteer
 
-⭐ 12 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/seonglae/CorrSteer) · [官网](https://seongland.com/article/corrsteer) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/seonglae/CorrSteer) · [官网](https://seongland.com/article/corrsteer) · 个人维护
 
 **生成时 LLM 操纵方法实现：基于相关 SAE 特征选择**
 
@@ -45,12 +45,12 @@ ICML 2026 论文 CorrSteer 的官方实现：一种生成时 LLM steering 方法
 ```mermaid
 xychart-beta
     title "seonglae/CorrSteer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-31 12 → 2026-12-03 12（+0）
+2026-11-01 12 → 2026-12-04 13（+1）
 
 
 ---

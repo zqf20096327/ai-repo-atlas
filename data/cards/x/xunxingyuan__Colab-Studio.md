@@ -1,6 +1,6 @@
 # xunxingyuan/Colab-Studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xunxingyuan/Colab-Studio) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xunxingyuan/Colab-Studio) · 个人维护 · 中文 README
 
 **管理 Colab GPU 算力的 AI 视频生成工作台控制台**
 
@@ -40,6 +40,18 @@
 > L5: > **本地轻量控制面 + 云端 Colab GPU 算力**：专为 AI 视频生成（ComfyUI / Wan2.1 / MiniMax-H3）打造的跨平台自研控制台，内置防烧钱看门狗、网页实例一键接管、SSH 断线自动重连、批量
 > L22:  - **云端独立看门狗（`backend/vm_assets/watchdog.py`）**：零第三方依赖，运行在 Colab VM 独立进程组，同时监测任务心跳与 `nvidia-smi` GPU 利用率；即使本机断网或合盖，
 > L27: - **批量 ComfyUI 视频工作流队列**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xunxingyuan/Colab-Studio 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-03 3 → 2026-12-04 5（+2）
 
 
 ---

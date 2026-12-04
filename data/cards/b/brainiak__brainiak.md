@@ -1,6 +1,6 @@
 # brainiak/brainiak
 
-⭐ 372 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/brainiak/brainiak) · [官网](http://brainiak.org) · 组织维护
+⭐ 372 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/brainiak/brainiak) · [官网](http://brainiak.org) · 组织维护
 
 **面向神经科学的 fMRI 分析 Python 模块包**
 
@@ -45,12 +45,12 @@ BrainIAK（Brain Imaging Analysis Kit）是用于神经科学、以功能磁共�
 ```mermaid
 xychart-beta
     title "brainiak/brainiak 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 371 --> 374
     line [372, 373, 372, 372]
 ```
 
-2026-10-31 372 → 2026-12-03 372（+0）
+2026-11-01 372 → 2026-12-04 372（+0）
 
 
 ---

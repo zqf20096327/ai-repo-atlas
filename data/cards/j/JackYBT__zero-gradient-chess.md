@@ -1,6 +1,6 @@
 # JackYBT/zero-gradient-chess
 
-⭐ 9 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JackYBT/zero-gradient-chess) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JackYBT/zero-gradient-chess) · 个人维护
 
 **LLM 手写神经权重国象引擎的实验结果与溯源仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JackYBT/zero-gradient-chess 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-02", "2026-12-04"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
 ```
 
-2026-12-02 9 → 2026-12-03 9（+0）
+2026-12-02 9 → 2026-12-04 10（+1）
 
 
 ---

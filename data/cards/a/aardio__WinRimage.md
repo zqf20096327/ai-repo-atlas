@@ -1,6 +1,6 @@
 # aardio/WinRimage
 
-⭐ 13 · MIT · 推送 2026-09-07 · [GitHub](https://github.com/aardio/WinRimage) · [官网](https://aau.cn) · 组织维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-09-07 · [GitHub](https://github.com/aardio/WinRimage) · [官网](https://aau.cn) · 组织维护 · 中文 README
 
 **基于 aardio 与 rimage 的 Windows 图像压缩转换 GUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aardio/WinRimage 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-31 12 → 2026-12-03 13（+1）
+2026-11-01 12 → 2026-12-04 14（+2）
 
 
 ---

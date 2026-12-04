@@ -1,6 +1,6 @@
 # UKGovernmentBEIS/hibayes
 
-⭐ 62 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/UKGovernmentBEIS/hibayes) · [官网](https://ukgovernmentbeis.github.io/hibayes/) · 组织维护
+⭐ 63 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/UKGovernmentBEIS/hibayes) · [官网](https://ukgovernmentbeis.github.io/hibayes/) · 组织维护
 
 **面向 AI 评测者的层级贝叶斯统计分析库**
 
@@ -38,6 +38,18 @@
 
 > L3: A Python package for analysing data from Inspect logs using statistical modeling techniques presented in **HiBayES: 
 > L5: Please see the docs for installation instructions, examples and a breakdown of the main features.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UKGovernmentBEIS/hibayes 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 61 --> 64
+    line [62, 63]
+```
+
+2026-12-03 62 → 2026-12-04 63（+1）
 
 
 ---

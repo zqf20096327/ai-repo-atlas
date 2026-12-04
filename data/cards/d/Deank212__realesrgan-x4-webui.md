@@ -1,6 +1,6 @@
 # Deank212/realesrgan-x4-webui
 
-⭐ 178 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Deank212/realesrgan-x4-webui) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Deank212/realesrgan-x4-webui) · [官网](https://eraamimarlik.com/bundle.php?out=realesrgan-x4-webui) · 个人维护 · 中文 README
 
 **Windows 便携版 RealESRGAN x4 图像超分工具包，开箱即用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Deank212/realesrgan-x4-webui 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 177 --> 186
-    line [185, 178]
+    title "Deank212/realesrgan-x4-webui 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 58 --> 196
+    line [185, 178, 69]
 ```
 
-2026-12-02 185 → 2026-12-03 178（-7）
+2026-12-02 185 → 2026-12-04 69（-116）
 
 
 ---

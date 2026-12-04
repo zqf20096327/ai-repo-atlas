@@ -1,6 +1,6 @@
 # sbtxdy/agyrs
 
-⭐ 4 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sbtxdy/agyrs) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sbtxdy/agyrs) · 个人维护 · 中文 README
 
 **面向 AI 编码代理的 Rust 双引擎 MCP+CLI 工作台**
 
@@ -40,6 +40,18 @@
 
 > L10: A high-performance Rust **dual-engine (MCP + CLI)** AI coding workbench built in a single unified workspace with ze
 > L63: **Windows (PowerShell)** — verifies version alignment, builds & lock-safe hot-swaps both `agyrs.exe` and `agyrs-she
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sbtxdy/agyrs 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-03 4 → 2026-12-04 5（+1）
 
 
 ---

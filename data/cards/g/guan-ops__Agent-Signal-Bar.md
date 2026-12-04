@@ -1,6 +1,6 @@
 # guan-ops/Agent-Signal-Bar
 
-⭐ 72 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护
+⭐ 72 · Swift · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护
 
 **菜单栏与桌面信号灯：显示本机 AI Agent 运行状态**
 
@@ -45,13 +45,13 @@ macOS 桌面应用（DMG 安装包，另可源码构建），把本地 AI Agent 
 
 ```mermaid
 xychart-beta
-    title "guan-ops/Agent-Signal-Bar 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-19", "2026-12-03"]
+    title "guan-ops/Agent-Signal-Bar 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 70 --> 73
-    line [71, 72, 71, 72]
+    line [71, 72, 71, 72, 72]
 ```
 
-2026-10-31 71 → 2026-12-03 72（+1）
+2026-11-01 71 → 2026-12-04 72（+1）
 
 
 ---

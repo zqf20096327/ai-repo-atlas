@@ -1,6 +1,6 @@
 # royisme/pikabaka
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/royisme/pikabaka) · [官网](https://github.com/royisme/pikabaka) · 个人维护
+⭐ 37 · TypeScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/royisme/pikabaka) · [官网](https://github.com/royisme/pikabaka) · 个人维护
 
 **开源桌面 AI 面试助手与会议助手：实时转写+AI提示**
 
@@ -47,12 +47,12 @@ Electron 桌面应用，在用户本机运行：双通道捕获系统音频与�
 ```mermaid
 xychart-beta
     title "royisme/pikabaka 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 27 --> 37
-    line [30, 31, 28, 34, 35, 36, 36]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 27 --> 38
+    line [30, 31, 28, 34, 35, 36, 37]
 ```
 
-2026-10-31 30 → 2026-12-03 36（+6）
+2026-11-01 30 → 2026-12-04 37（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # zernie/vigiles
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zernie/vigiles) · [官网](https://vigiles.sh) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zernie/vigiles) · [官网](https://vigiles.sh) · 个人维护
 
 **审计/测试 AI agent 配置（CLAUDE.md、技能与钩子）的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zernie/vigiles 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-01", "2026-11-20", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-10-31 15 → 2026-12-03 17（+2）
+2026-11-01 15 → 2026-12-04 18（+3）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "devnen/Kitten-TTS-Server 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "devnen/Kitten-TTS-Server 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 280 --> 283
-    line [281, 282]
+    line [281, 282, 282]
 ```
 
-2026-10-31 281 → 2026-12-03 282（+1）
+2026-11-01 281 → 2026-12-04 282（+1）
 
 
 ---

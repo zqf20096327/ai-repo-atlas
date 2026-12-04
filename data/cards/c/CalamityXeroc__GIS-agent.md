@@ -1,6 +1,6 @@
 # CalamityXeroc/GIS-agent
 
-⭐ 45 · Python · 推送 2026-12-01 · [GitHub](https://github.com/CalamityXeroc/GIS-agent) · [官网](https://www.bst-note.top/gis-agent) · 个人维护 · 中文 README
+⭐ 46 · Python · 推送 2026-12-01 · [GitHub](https://github.com/CalamityXeroc/GIS-agent) · [官网](https://www.bst-note.top/gis-agent) · 个人维护 · 中文 README
 
 **GIS 智能体框架：自然语言指令产出可验收的地图与数据成果**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CalamityXeroc/GIS-agent 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 35 --> 46
-    line [38, 39, 36, 41, 42, 44, 45, 45]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 35 --> 47
+    line [38, 39, 36, 41, 42, 44, 45, 46]
 ```
 
-2026-10-31 38 → 2026-12-03 45（+7）
+2026-11-01 38 → 2026-12-04 46（+8）
 
 
 ---

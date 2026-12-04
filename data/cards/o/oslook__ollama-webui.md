@@ -1,6 +1,6 @@
 # oslook/ollama-webui
 
-⭐ 45 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/oslook/ollama-webui) · [官网](https://ollama.oslook.com) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/oslook/ollama-webui) · [官网](https://ollama.oslook.com) · 个人维护
 
 **Ollama 本地模型的网页聊天界面，数据不出本机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oslook/ollama-webui 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-19", "2026-11-22", "2026-12-04"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    line [43, 44, 45, 44]
 ```
 
-2026-10-31 43 → 2026-12-03 45（+2）
+2026-11-01 43 → 2026-12-04 44（+1）
 
 
 ---

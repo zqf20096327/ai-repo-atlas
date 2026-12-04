@@ -1,6 +1,6 @@
 # nozomio-labs/paulgraham-ai
 
-⭐ 43 · TypeScript · NOASSERTION · 推送 2025-12-07 · [GitHub](https://github.com/nozomio-labs/paulgraham-ai) · [官网](https://www.paulgraham-nia.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Paul Graham 文章回答问题的 AI 问答 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

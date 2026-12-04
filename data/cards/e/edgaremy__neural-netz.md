@@ -1,6 +1,6 @@
 # edgaremy/neural-netz
 
-⭐ 84 · Typst · MIT-0 · 推送 2025-12-08 · [GitHub](https://github.com/edgaremy/neural-netz) · [官网](https://typst.app/universe/package/neural-netz) · 个人维护
+⭐ 85 · Typst · MIT-0 · 推送 2025-12-08 · [GitHub](https://github.com/edgaremy/neural-netz) · [官网](https://typst.app/universe/package/neural-netz) · 个人维护
 
 **Typst 包：绘制高质量神经网络架构示意图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "edgaremy/neural-netz 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 82 --> 85
-    line [83, 84, 84]
+    x-axis ["2026-11-01", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85]
 ```
 
-2026-10-31 83 → 2026-12-03 84（+1）
+2026-11-01 83 → 2026-12-04 85（+2）
 
 
 ---

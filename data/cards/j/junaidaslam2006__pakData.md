@@ -1,6 +1,6 @@
 # junaidaslam2006/pakData
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/junaidaslam2006/pakData) · 个人维护
+⭐ 10 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/junaidaslam2006/pakData) · 个人维护
 
 **巴基斯坦本地开源 ML 数据集库，兼容 scikit-learn API**
 
@@ -40,6 +40,18 @@
 > L8: **Real, open, Pakistan-specific datasets for machine learning, loaded the same way as `sklearn.datasets`.**
 > L21: Every value comes from a named public source, nothing is synthetic or AI-generated, and every dataset
 > L104: |`as_frame`|`"auto"`|`True` gives pandas, `False` gives numpy, `"auto"` gives pandas when a feature is text/catego
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "junaidaslam2006/pakData 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
 
 
 ---

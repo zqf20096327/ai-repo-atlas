@@ -1,6 +1,6 @@
 # ricardobalk/HackGPT
 
-⭐ 142 · Python · ISC · 推送 2026-11-06 · [GitHub](https://github.com/ricardobalk/HackGPT) · 个人维护
+⭐ 143 · Python · ISC · 推送 2026-11-06 · [GitHub](https://github.com/ricardobalk/HackGPT) · 个人维护
 
 **面向开发者的多提供商聊天界面，统一接入 OpenAI/Anthropic/Ollama**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ricardobalk/HackGPT 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 140 --> 143
-    line [141, 142, 142]
+    x-axis ["2026-11-01", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 140 --> 144
+    line [141, 142, 143]
 ```
 
-2026-10-31 141 → 2026-12-03 142（+1）
+2026-11-01 141 → 2026-12-04 143（+2）
 
 
 ---

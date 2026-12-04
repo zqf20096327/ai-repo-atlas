@@ -41,6 +41,18 @@
 > L15: Once a test passes, flowctl saves it as a small YAML file. From then on it **replays with no AI at all**: fast, fre
 > L55: It is an **early preview (v0.4)**: it works and is tested, but commands may still change. Run it only on apps and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "connext-solutions/flowctl 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-03 7 → 2026-12-04 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `c52d2745a513` · [字段定义](../../DATASET.md)*

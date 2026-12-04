@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "knoxchat/knoxcoder 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-03"]
+    title "knoxchat/knoxcoder 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 46 --> 50
-    line [47, 49]
+    line [47, 49, 49]
 ```
 
-2026-11-02 47 → 2026-12-03 49（+2）
+2026-11-02 47 → 2026-12-04 49（+2）
 
 
 ---

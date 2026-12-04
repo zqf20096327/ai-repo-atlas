@@ -1,6 +1,6 @@
 # FankChen/tracecrate
 
-⭐ 195 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/FankChen/tracecrate) · [官网](https://fankchen.github.io/tracecrate/) · 个人维护 · 中文 README
+⭐ 194 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/FankChen/tracecrate) · [官网](https://fankchen.github.io/tracecrate/) · 个人维护 · 中文 README
 
 **本地优先的 AI agent 追踪查看台：检视与比对 Claude Code/Codex/OTLP 日志**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FankChen/tracecrate 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 194 --> 197
-    line [196, 195, 195]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 193 --> 197
+    line [196, 195, 194]
 ```
 
-2026-10-31 196 → 2026-12-03 195（-1）
+2026-11-01 196 → 2026-12-04 194（-2）
 
 
 ---

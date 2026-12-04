@@ -1,6 +1,6 @@
 # keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide
 
-⭐ 114 · 推送 2026-11-23 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 115 · 推送 2026-11-23 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向多账号测试开发者的 CoreGold 虚拟卡开卡与防关联指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 124
-    line [6, 33, 49, 63, 80, 97, 114]
+    title "keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 125
+    line [6, 33, 49, 63, 80, 97, 114, 115]
 ```
 
-2026-11-25 6 → 2026-12-03 114（+108）
+2026-11-25 6 → 2026-12-04 115（+109）
 
 
 ---

@@ -1,6 +1,6 @@
 # margelo/react-native-skills
 
-⭐ 185 · 推送 2026-11-29 · [GitHub](https://github.com/margelo/react-native-skills) · [官网](https://margelo.com) · 组织维护
+⭐ 186 · 推送 2026-11-29 · [GitHub](https://github.com/margelo/react-native-skills) · [官网](https://margelo.com) · 组织维护
 
 **面向 React Native 的 Agent Skills 技能集合**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "margelo/react-native-skills 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 177 --> 186
-    line [178, 179, 178, 179, 180, 181, 180, 181, 185, 185]
+    title "margelo/react-native-skills 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 177 --> 187
+    line [179, 178, 179, 180, 181, 180, 181, 185, 186]
 ```
 
-2026-10-31 178 → 2026-12-03 185（+7）
+2026-11-01 179 → 2026-12-04 186（+7）
 
 
 ---

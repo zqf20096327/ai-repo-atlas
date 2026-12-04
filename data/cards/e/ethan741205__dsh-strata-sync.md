@@ -1,6 +1,6 @@
 # ethan741205/dsh-strata-sync
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ethan741205/dsh-strata-sync) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ethan741205/dsh-strata-sync) · 个人维护
 
 **DSH 插件：同步 Strata Server 模型上下文与压缩预算**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ethan741205/dsh-strata-sync 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-20", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-20 3 → 2026-12-03 3（+0）
+2026-11-20 3 → 2026-12-04 4（+1）
 
 
 ---

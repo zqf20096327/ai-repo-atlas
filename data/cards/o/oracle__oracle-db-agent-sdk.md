@@ -42,6 +42,18 @@
 > L19: - **Execute workflows inside Oracle Database.** Let the database run your
 > L25: Define agents and workflows in Python. The SDK uses AgentSpec to describe agents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oracle/oracle-db-agent-sdk 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-03 8 → 2026-12-04 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `6736f3c8ce04` · [字段定义](../../DATASET.md)*

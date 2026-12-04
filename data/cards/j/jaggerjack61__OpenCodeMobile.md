@@ -45,13 +45,13 @@ Kotlin + Jetpack Compose 编写的 Android 应用，接入 OpenCode Go 的 OpenA
 
 ```mermaid
 xychart-beta
-    title "jaggerjack61/OpenCodeMobile 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    title "jaggerjack61/OpenCodeMobile 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-10-31 16 → 2026-12-03 18（+2）
+2026-11-01 16 → 2026-12-04 18（+2）
 
 
 ---

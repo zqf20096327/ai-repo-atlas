@@ -41,6 +41,18 @@ NeurIPS 2026 论文 Mixture-of-Top-k Attention 的官方 PyTorch 实现。MiTA �
 > L11: **Mi**xture-of-**T**op-k **A**ttention (**MiTA**) is a novel attention mechanism that adopts a fast-weight perspect
 > L32: We provide a pure implementation of MiTA in the package mita, which can be a plug-in module in other tasks.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QishuaiWen/MiTA 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 78 --> 80
+    line [79, 79]
+```
+
+2026-12-03 79 → 2026-12-04 79（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `75e7af968b9b` · [字段定义](../../DATASET.md)*

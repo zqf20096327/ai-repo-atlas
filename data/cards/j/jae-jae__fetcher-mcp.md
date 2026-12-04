@@ -1,6 +1,6 @@
 # jae-jae/fetcher-mcp
 
-⭐ 1,088 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jae-jae/fetcher-mcp) · [官网](https://1team.top) · 个人维护 · 中文 README
+⭐ 1,087 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jae-jae/fetcher-mcp) · [官网](https://1team.top) · 个人维护 · 中文 README
 
 **基于 Playwright 无头浏览器的 MCP 网页抓取服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jae-jae/fetcher-mcp 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-04"]
     y-axis "stars" 1086 --> 1090
-    line [1087, 1088, 1089, 1088, 1087, 1088, 1088]
+    line [1087, 1088, 1089, 1088, 1087, 1088, 1087]
 ```
 
-2026-10-31 1,087 → 2026-12-03 1,088（+1）
+2026-11-01 1,087 → 2026-12-04 1,087（+0）
 
 
 ---

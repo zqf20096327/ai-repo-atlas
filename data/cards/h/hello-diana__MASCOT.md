@@ -1,6 +1,6 @@
 # hello-diana/MASCOT
 
-⭐ 805 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/hello-diana/MASCOT) · [官网](https://hello-diana.github.io/MASCOT/) · 组织维护
+⭐ 806 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/hello-diana/MASCOT) · [官网](https://hello-diana.github.io/MASCOT/) · 组织维护
 
 **多 agent 社交陪伴系统的双层优化训练框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hello-diana/MASCOT 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 745 --> 810
-    line [776, 778, 782, 750, 804, 805, 805]
+    title "hello-diana/MASCOT 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 745 --> 811
+    line [778, 782, 750, 804, 805, 806]
 ```
 
-2026-10-31 776 → 2026-12-03 805（+29）
+2026-11-01 778 → 2026-12-04 806（+28）
 
 
 ---

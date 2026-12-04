@@ -1,6 +1,6 @@
 # Lotfollahi-lab/nichecompass
 
-⭐ 136 · Python · BSD-3-Clause · 推送 2026-11-09 · [GitHub](https://github.com/Lotfollahi-lab/nichecompass) · [官网](https://nichecompass.readthedocs.io/) · 组织维护
+⭐ 136 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/Lotfollahi-lab/nichecompass) · [官网](https://nichecompass.readthedocs.io/) · 组织维护
 
 **空间多组学数据端到端分析包：空间图谱构建与微环境识别**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Lotfollahi-lab/nichecompass 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
     y-axis "stars" 130 --> 137
     line [134, 135, 131, 135, 136, 136]
 ```
 
-2026-10-31 134 → 2026-12-03 136（+2）
+2026-11-01 134 → 2026-12-04 136（+2）
 
 
 ---

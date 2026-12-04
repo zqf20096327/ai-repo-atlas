@@ -42,6 +42,18 @@
 > L89: - **Every source has its own small script** that runs on a timer (systemd on the Pi, `scheduler.py` in Docker). The
 > L128: You also need a Telegram bot token from @BotFather and an API key for any OpenAI-compatible LLM (I use DeepSeek).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lattiezhao-a11y/kit-study-assistant 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `907db6476af8` · [字段定义](../../DATASET.md)*

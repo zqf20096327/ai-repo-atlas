@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JsonMatrixLab/matrix-power-nodes-wave1 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-11", "2026-12-03"]
+    title "JsonMatrixLab/matrix-power-nodes-wave1 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-12-04"]
     y-axis "stars" 12 --> 15
-    line [13, 14, 13, 14, 14]
+    line [14, 13, 14, 14]
 ```
 
-2026-10-31 13 → 2026-12-03 14（+1）
+2026-11-01 14 → 2026-12-04 14（+0）
 
 
 ---

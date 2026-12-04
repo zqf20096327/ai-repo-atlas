@@ -1,6 +1,6 @@
 # zejue/xianyu-rpa
 
-⭐ 62 · HTML · 推送 2026-08-21 · [GitHub](https://github.com/zejue/xianyu-rpa) · [官网](https://zejue.github.io/xianyu-rpa/) · 个人维护 · 中文 README
+⭐ 63 · HTML · 推送 2026-08-21 · [GitHub](https://github.com/zejue/xianyu-rpa) · [官网](https://zejue.github.io/xianyu-rpa/) · 个人维护 · 中文 README
 
 **闲鱼卖家的本地化 RPA 运营工具：多店铺接待、自动发货与 AI 客服**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zejue/xianyu-rpa 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 57 --> 63
-    line [59, 58, 60, 61, 62, 62]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-04"]
+    y-axis "stars" 57 --> 64
+    line [59, 58, 60, 61, 62, 63]
 ```
 
-2026-10-31 59 → 2026-12-03 62（+3）
+2026-11-01 59 → 2026-12-04 63（+4）
 
 
 ---

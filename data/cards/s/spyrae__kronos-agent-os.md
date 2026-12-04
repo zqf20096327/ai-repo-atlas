@@ -1,6 +1,6 @@
 # spyrae/kronos-agent-os
 
-⭐ 67 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/spyrae/kronos-agent-os) · [官网](https://github.com/spyrae/kronos-agent-os/tree/main/docs) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spyrae/kronos-agent-os) · [官网](https://github.com/spyrae/kronos-agent-os/tree/main/docs) · 个人维护
 
 **自托管的持久 AI agent 运行时，含记忆/技能/MCP 工具/自动化**
 
@@ -45,13 +45,13 @@ KAOS 是本地优先的自托管 agent 运行层：提供自定义 ReAct 循环�
 
 ```mermaid
 xychart-beta
-    title "spyrae/kronos-agent-os 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "spyrae/kronos-agent-os 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 53 --> 68
-    line [64, 65, 54, 67, 67]
+    line [65, 54, 67, 67]
 ```
 
-2026-10-31 64 → 2026-12-03 67（+3）
+2026-11-01 65 → 2026-12-04 67（+2）
 
 
 ---

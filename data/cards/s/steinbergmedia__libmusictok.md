@@ -1,6 +1,6 @@
 # steinbergmedia/libmusictok
 
-⭐ 54 · C++ · MIT · 推送 2026-10-01 · [GitHub](https://github.com/steinbergmedia/libmusictok) · [官网](https://miditok.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 55 · C++ · MIT · 推送 2026-10-01 · [GitHub](https://github.com/steinbergmedia/libmusictok) · [官网](https://miditok.readthedocs.io/en/latest/index.html) · 组织维护
 
 **面向实时音乐软件的 C++ MIDI 分词库，移植自 MIDITok**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "steinbergmedia/libmusictok 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54, 54]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 50 --> 56
+    line [51, 52, 53, 54, 55]
 ```
 
-2026-10-31 51 → 2026-12-03 54（+3）
+2026-11-01 51 → 2026-12-04 55（+4）
 
 
 ---

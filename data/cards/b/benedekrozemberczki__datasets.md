@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "benedekrozemberczki/datasets 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "benedekrozemberczki/datasets 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 656 --> 659
-    line [657, 658]
+    line [657, 658, 658]
 ```
 
-2026-10-31 657 → 2026-12-03 658（+1）
+2026-11-01 657 → 2026-12-04 658（+1）
 
 
 ---

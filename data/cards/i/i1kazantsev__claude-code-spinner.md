@@ -1,6 +1,6 @@
 # i1kazantsev/claude-code-spinner
 
-⭐ 322 · 推送 2026-05-06 · [GitHub](https://github.com/i1kazantsev/claude-code-spinner) · 个人维护
+⭐ 323 · 推送 2026-05-06 · [GitHub](https://github.com/i1kazantsev/claude-code-spinner) · 个人维护
 
 **替换 Claude Code 等待动画短语的个性化配置集（90+ 俄语短语）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "i1kazantsev/claude-code-spinner 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 319 --> 323
-    line [320, 321, 320, 322, 321, 322, 322]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 319 --> 324
+    line [320, 321, 320, 322, 321, 322, 323]
 ```
 
-2026-10-31 320 → 2026-12-03 322（+2）
+2026-11-01 320 → 2026-12-04 323（+3）
 
 
 ---

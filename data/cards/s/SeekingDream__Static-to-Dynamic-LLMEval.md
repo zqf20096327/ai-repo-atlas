@@ -1,6 +1,6 @@
 # SeekingDream/Static-to-Dynamic-LLMEval
 
-⭐ 492 · 推送 2026-12-01 · [GitHub](https://github.com/SeekingDream/Static-to-Dynamic-LLMEval) · [官网](https://arxiv.org/abs/2502.17521) · 组织维护
+⭐ 493 · 推送 2026-12-01 · [GitHub](https://github.com/SeekingDream/Static-to-Dynamic-LLMEval) · [官网](https://arxiv.org/abs/2502.17521) · 组织维护
 
 **面向 LLM 评测研究者的数据污染与动态基准论文综述清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SeekingDream/Static-to-Dynamic-LLMEval 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 491 --> 493
-    line [492, 492]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 491 --> 494
+    line [492, 493]
 ```
 
-2026-10-31 492 → 2026-12-03 492（+0）
+2026-11-01 492 → 2026-12-04 493（+1）
 
 
 ---

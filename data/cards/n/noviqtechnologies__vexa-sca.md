@@ -1,6 +1,6 @@
 # noviqtechnologies/vexa-sca
 
-⭐ 6 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/noviqtechnologies/vexa-sca) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 DevSecOps 团队的软件成分分析与漏洞扫描引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

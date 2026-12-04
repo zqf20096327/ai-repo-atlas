@@ -1,6 +1,6 @@
 # google-deepmind/tree
 
-⭐ 1,027 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/google-deepmind/tree) · [官网](https://tree.readthedocs.io) · 组织维护
+⭐ 1,028 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/google-deepmind/tree) · [官网](https://tree.readthedocs.io) · 组织维护
 
 **处理嵌套数据结构的 Python 库，保留结构地映射与展平叶子**
 
@@ -42,13 +42,13 @@ DeepMind 开源的嵌套数据结构操作库：提供 flatten、map_structure �
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/tree 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 1025 --> 1028
-    line [1026, 1027, 1026, 1027, 1027]
+    title "google-deepmind/tree 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 1025 --> 1029
+    line [1027, 1026, 1027, 1028]
 ```
 
-2026-10-31 1,026 → 2026-12-03 1,027（+1）
+2026-11-01 1,027 → 2026-12-04 1,028（+1）
 
 
 ---

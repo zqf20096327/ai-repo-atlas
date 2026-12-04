@@ -1,6 +1,6 @@
 # google-research/hyperbo
 
-⭐ 109 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/google-research/hyperbo) · [官网](https://arxiv.org/abs/2109.08215) · 组织维护
+⭐ 108 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/google-research/hyperbo) · [官网](https://arxiv.org/abs/2109.08215) · 组织维护
 
 **预训练高斯过程做贝叶斯优化的 Jax/Flax 代码库**
 
@@ -45,12 +45,12 @@ HyperBO（Prior Discovery）是 JMLR 论文《Pre-trained Gaussian processes for
 ```mermaid
 xychart-beta
     title "google-research/hyperbo 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 107 --> 110
-    line [108, 109, 109]
+    line [108, 109, 108]
 ```
 
-2026-10-31 108 → 2026-12-03 109（+1）
+2026-11-01 108 → 2026-12-04 108（+0）
 
 
 ---

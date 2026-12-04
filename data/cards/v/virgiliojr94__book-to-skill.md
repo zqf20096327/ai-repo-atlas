@@ -1,10 +1,10 @@
 # virgiliojr94/book-to-skill
 
-⭐ 39,511 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护 · 中文 README
+⭐ 39,627 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护
 
-**把技术书籍 PDF 转成 agent 可加载的结构化技能**
+**把技术书籍 PDF 编译成 agent 可按需加载的结构化技能**
 
-book-to-skill 是一个文档到 Agent Skill 的转换器：输入本地 PDF/EPUB/DOCX/Markdown 等文件（或经 MCP 远程检索书籍），先由确定性 Python 提取器抽取文本与元数据，再按 SKILL.md 规格生成含章节索引、术语表、模式库与速查表的分层技能，章节文件按需加载以控制 token 消耗。生成的技能可被 GitHub Copilot CLI、Claude Code、Codex 等支持 Agent Skills 标准的宿主读取。面向使用 AI 编码助手的开发者。限制：扫描版 PDF 需先自行 OCR，各格式的提取工具需自行安装。
+book-to-skill 是一个转换工具：输入本地 PDF/EPUB/DOCX/Markdown 文件或文件夹，经确定性 Python 抽取器提取文本，再由宿主 agent 按 SKILL.md 规范生成为结构化技能（章节索引、词汇表、模式清单、速查表），输出到跨 agent 技能目录 ~/.agents/skills/。运行时 agent 按需读取章节文件作答，控制单次加载的 token 量。支持经 MCP 搜索远程书籍逐章转换；不自带任何书籍内容，本地处理不上传文件。通过 npx skills add 安装，兼容支持 Agent Skills 标准的多款 agent 宿主。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@ book-to-skill 是一个文档到 Agent Skill 的转换器：输入本地 PDF/EPU
 
 ## 能力要点
 
-- 生成 SKILL.md + 章节文件 + 术语表/模式库/速查表的分层技能结构
-- 章节文件按需加载，token 消耗与回答成比例
-- 支持本地多格式文件与 MCP 远程搜索（title/author/ISBN/DOI）两种入口
-- 生成技能可发布到 GitHub 并经 npx skills add 安装
+- 将书籍/文档转换为 SKILL.md + 按需加载章节文件的结构化技能
+- 支持 PDF/EPUB/DOCX/HTML/RTF/MOBI 等多格式，按书籍类型自动选择抽取工具
+- Search & Read 模式经 MCP 按标题/作者/ISBN/DOI 搜索并逐章转换
+- 输出到 ~/.agents/skills/ 供多款 agent 宿主原生发现
 
 ## 适用场景
 
-- 把常翻的技术书转成 agent 技能，边工作边按章节提问
-- 把内部文档/设计规范/论文集合并为一个可查询的技能
-- 减少直接把整本书塞进上下文的 token 开销
+- 把自己常翻的技术书编译成技能，编码时随问随查
+- 把团队内部文档、runbook 折叠成一个可查询的技能
+- 扫描版 PDF 先 OCR 后再转换为技能
+- 把论文簇合并为统一技能并随新资料更新
 
 ## 场景标签
 
@@ -44,21 +45,21 @@ book-to-skill 是一个文档到 Agent Skill 的转换器：输入本地 PDF/EPU
 ## 证据(README 行号)
 
 > L10:  Turn any technical book, document folder, or collection of sources into a unified agent skill — ready to study, re
+> L58: Works with any host that supports the open Agent Skills standard — GitHub Copilot CLI, Amp, Claude Code, Codex, Her
 > L93: Two halves: a deterministic Python **extractor** (document → clean text + metadata) and a spec-driven **generator**
-> L62: Running `/book-to-skill your-book.pdf` (or a folder, glob, or list of files) creates a full skill in the user-level
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "virgiliojr94/book-to-skill 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 35608 --> 39865
-    line [36578, 36651, 36700, 35962, 37332, 37545, 37606, 37688, 37777, 37868, 37970, 38129, 38281, 38390, 38483, 38570, 38639, 38750, 38873, 39031, 39105, 39167, 39213, 39294, 39387, 39511]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 35596 --> 39993
+    line [36651, 36700, 35962, 37332, 37545, 37606, 37688, 37777, 37868, 37970, 38129, 38281, 38390, 38483, 38570, 38639, 38750, 38873, 39031, 39105, 39167, 39213, 39294, 39387, 39511, 39627]
 ```
 
-2026-10-31 36,578 → 2026-12-03 39,511（+2,933）
+2026-11-01 36,651 → 2026-12-04 39,627（+2,976）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 low · 依据 README sha `aa910f2e8304` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `dc1e338c3460` · [字段定义](../../DATASET.md)*

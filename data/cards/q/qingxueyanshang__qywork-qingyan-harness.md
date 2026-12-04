@@ -1,6 +1,6 @@
 # qingxueyanshang/qywork-qingyan-harness
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 个人维护 · 中文 README
 
 **给开发者的多模型多 Agent 协作桌面工作台（Agent Harness）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "qingxueyanshang/qywork-qingyan-harness 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 20 --> 29
-    line [21, 23, 27, 28]
+    title "qingxueyanshang/qywork-qingyan-harness 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 20 --> 30
+    line [21, 23, 27, 28, 29]
 ```
 
-2026-11-26 21 → 2026-12-03 28（+7）
+2026-11-26 21 → 2026-12-04 29（+8）
 
 
 ---

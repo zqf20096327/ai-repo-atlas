@@ -1,6 +1,6 @@
 # yincongcyincong/VA
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
 
 **让 Agent 会话通过桌面 3D 角色语音互动的应用**
 
@@ -40,6 +40,18 @@ VA 是一款 macOS/Windows 开源桌面应用，把 Codex、Claude Code、DeepSe
 > L5: VA 是一款支持 macOS 和 Windows 的开源桌面应用，让 Codex、Claude Code 和 DeepSeek Harness 等 Agent 会话通过悬浮的 3D 角色与你互动。绑定已有会话后，你可以用麦克风发消息
 > L255: - **本地 Agent** 支持 Codex、Claude Code、DeepSeek Harness、OMP、Antigravity 或自定义 Agent。先选择 Agent 并保存工作目录，留空时使用 VA 启动目录。
 > L175: - **MCP 客户端**可添加名为 `va-desktop` 的本机 stdio 服务，命令填 `va`，参数填 `["mcp"]`。若客户端有独立 PATH，用 `va` 的绝对路径，或用 Node.js 绝对路径作为命令并
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yincongcyincong/VA 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 13 --> 23
+    line [14, 22]
+```
+
+2026-12-03 14 → 2026-12-04 22（+8）
 
 
 ---

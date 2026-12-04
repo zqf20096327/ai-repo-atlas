@@ -1,6 +1,6 @@
 # tomohiro-owada/wikigen
 
-⭐ 34 · Go · 推送 2026-03-20 · [GitHub](https://github.com/tomohiro-owada/wikigen) · 个人维护
+⭐ 35 · Go · 推送 2026-03-20 · [GitHub](https://github.com/tomohiro-owada/wikigen) · 个人维护
 
 **用 Claude Code 从源码生成 GitHub Wiki 的单二进制 CLI 工具**
 
@@ -46,12 +46,12 @@ Go 单二进制命令行工具：克隆（或读取本地）仓库后调用 Clau
 ```mermaid
 xychart-beta
     title "tomohiro-owada/wikigen 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-10-31 34 → 2026-12-03 34（+0）
+2026-11-01 34 → 2026-12-04 35（+1）
 
 
 ---

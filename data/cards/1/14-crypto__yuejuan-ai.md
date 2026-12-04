@@ -1,6 +1,6 @@
 # 14-crypto/yuejuan-ai
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/14-crypto/yuejuan-ai) · 个人维护 · 中文 README
+⭐ 22 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/14-crypto/yuejuan-ai) · 个人维护 · 中文 README
 
 **教师用 LLM 在网上阅卷平台批改主观题的 Windows 桌面工具**
 
@@ -44,13 +44,13 @@ Windows 桌面软件配合浏览器扩展，在指定网上阅卷平台的评卷
 
 ```mermaid
 xychart-beta
-    title "14-crypto/yuejuan-ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 11 --> 18
-    line [12, 17]
+    title "14-crypto/yuejuan-ai 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 23
+    line [12, 17, 22]
 ```
 
-2026-12-02 12 → 2026-12-03 17（+5）
+2026-12-02 12 → 2026-12-04 22（+10）
 
 
 ---

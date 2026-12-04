@@ -1,6 +1,6 @@
 # abcubed3/okf
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/abcubed3/okf) · 个人维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/abcubed3/okf) · 个人维护
 
 **为 AI agent 提供经验证的 Markdown 知识图的 Go CLI 工具**
 
@@ -46,12 +46,12 @@ OKF-go 是 Open Knowledge Format（OKF）规范的单二进制 Go CLI 与 SDK：
 ```mermaid
 xychart-beta
     title "abcubed3/okf 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-03 10（+0）
+2026-12-02 10 → 2026-12-04 10（+0）
 
 
 ---

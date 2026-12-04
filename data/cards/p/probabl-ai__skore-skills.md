@@ -1,6 +1,6 @@
 # probabl-ai/skore-skills
 
-⭐ 151 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/probabl-ai/skore-skills) · [官网](https://probabl-ai.github.io/skore-skills/) · 组织维护
+⭐ 153 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/probabl-ai/skore-skills) · [官网](https://probabl-ai.github.io/skore-skills/) · 组织维护
 
 **为 AI agent 提供表格数据科学方法论技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "probabl-ai/skore-skills 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 142 --> 152
-    line [144, 143, 145, 146, 148, 149, 150, 151]
+    title "probabl-ai/skore-skills 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 142 --> 154
+    line [144, 143, 145, 146, 148, 149, 150, 151, 153]
 ```
 
-2026-10-31 144 → 2026-12-03 151（+7）
+2026-11-01 144 → 2026-12-04 153（+9）
 
 
 ---

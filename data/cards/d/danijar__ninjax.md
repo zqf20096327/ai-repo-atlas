@@ -1,6 +1,6 @@
 # danijar/ninjax
 
-⭐ 75 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/danijar/ninjax) · [官网](https://ninjax.readthedocs.io) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-04-07 · [GitHub](https://github.com/danijar/ninjax) · [官网](https://ninjax.readthedocs.io) · 个人维护
 
 **给 JAX 开发者的通用模块系统库：透明管理模块状态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danijar/ninjax 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-10-31 75 → 2026-12-03 75（+0）
+2026-11-01 75 → 2026-12-04 76（+1）
 
 
 ---

@@ -34,7 +34,7 @@
 
 ## 场景标签
 
- · 领域:开发工具/前端设计规范
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AntonioCardenas/unmistakable 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "AntonioCardenas/unmistakable 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-02 3 → 2026-12-03 5（+2）
+2026-12-02 3 → 2026-12-04 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AspirinCode/awesome-AI4MolConformation-MD
 
-⭐ 311 · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
+⭐ 311 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
 
 **AI 生成分子构象与分子动力学研究的论文/数据集清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AspirinCode/awesome-AI4MolConformation-MD 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-03"]
+    title "AspirinCode/awesome-AI4MolConformation-MD 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 305 --> 312
-    line [306, 307, 308, 310, 311]
+    line [306, 307, 308, 310, 311, 311]
 ```
 
-2026-10-31 306 → 2026-12-03 311（+5）
+2026-11-01 306 → 2026-12-04 311（+5）
 
 
 ---

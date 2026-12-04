@@ -1,6 +1,6 @@
 # FederatedAI/FATE
 
-⭐ 6,111 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/FederatedAI/FATE) · 组织维护
+⭐ 6,112 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/FederatedAI/FATE) · 组织维护
 
 **面向企业与机构的工业级联邦学习开源框架**
 
@@ -46,13 +46,13 @@ FATE（Federated AI Technology Enabler）为 Linux Foundation 托管的开源项
 
 ```mermaid
 xychart-beta
-    title "FederatedAI/FATE 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 6109 --> 6112
-    line [6110, 6111, 6110, 6111]
+    title "FederatedAI/FATE 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 6109 --> 6113
+    line [6110, 6111, 6110, 6111, 6112]
 ```
 
-2026-11-25 6,110 → 2026-12-03 6,111（+1）
+2026-11-25 6,110 → 2026-12-04 6,112（+2）
 
 
 ---

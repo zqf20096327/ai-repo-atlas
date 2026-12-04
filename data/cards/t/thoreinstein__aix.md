@@ -45,12 +45,12 @@ aix 是用 Go 编写的命令行工具，为 Claude Code、OpenCode、Codex CLI�
 ```mermaid
 xychart-beta
     title "thoreinstein/aix 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-31 16 → 2026-12-03 16（+0）
+2026-11-01 16 → 2026-12-04 16（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # codewhale-hq/Codewhale
 
-⭐ 41,217 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/codewhale-hq/Codewhale) · [官网](https://codewhale.net/) · 个人维护 · 中文 README
+⭐ 41,209 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/codewhale-hq/Codewhale) · [官网](https://codewhale.net/) · 组织维护
 
-**开源 Rust 终端编码 Agent：任意模型、多 Agent、收据与回滚**
+**面向开发者的开源 Rust 终端编码 agent，支持任意模型与多 agent**
 
-以 Rust 编写的开源编码 Agent，提供终端交互、headless exec、本地 Web 客户端、HTTP Runtime API 与 ACP 编辑器接口等多个入口。内置 50+ 模型提供方与本地运行时接入，支持子 Agent/Fleet 编排、MCP/插件/钩子、五级权限模式与 macOS Seatbelt/Linux bubblewrap 沙箱；/receipts 记录变更、/undo 与 /restore 支持回滚。预编译二进制覆盖 Linux/macOS/Windows（x64/arm64），默认遥测可通过配置关闭。
+以 Rust 编写的编码 agent，提供终端交互、本地 web 客户端、HTTP Runtime API、ACP 编辑器接入与 headless CI 运行等入口，共享同一引擎。核心机制包括：50+ 内置 provider 与本地运行时接入（默认 DeepSeek，可切 Ollama/vLLM/SGLang）、会话回执与一键回滚/快照恢复、子 agent 与角色化 Fleets、MCP/技能/插件扩展，以及 macOS Seatbelt 与 Linux bubblewrap 的 OS 沙箱命令隔离和五级权限模式。预编译二进制覆盖三大平台，MIT 许可。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 内置 50+ 提供方接入，含 Ollama/vLLM/SGLang 本地运行时与会话中切换模型
-- receipts 记录文件变更、命令、MCP 调用与审批，/undo、/restore 回滚
-- 五级权限模式与 OS 沙箱（Seatbelt/bubblewrap），沙箱内屏蔽凭证路径
-- MCP、skills、hooks、插件体系，支持导入 Claude Code 设置与插件
+- 50+ 内置 provider 与本地运行时：Ollama、vLLM、SGLang 及任意 OpenAI 兼容端点
+- 回执与回滚：/receipts 记录变更与调用，/undo、/restore 回退
+- 子 agent、Fleets 与仓库级 workflows 编排
+- OS 沙箱（Seatbelt/bubblewrap）与五级权限模式
 
 ## 适用场景
 
-- 在终端里让模型完成修测试、改代码等任务并逐步审批
-- 接入本地 Ollama 模型做无 API key 的离线编码会话
-- CI 中以 headless 模式跑单任务或对 GitHub PR 做评审
-- 用 Fleet/子 Agent 把角色化任务分发给不同模型
+- 在终端用本地 Ollama 模型跑代码修改与测试任务
+- 脚本与 CI 中以 headless 模式运行单次编码任务
+- 通过 MCP/插件接入自有工具链并保留审批控制
+- 对 GitHub PR 做咨询性审查
 
 ## 场景标签
 
@@ -45,22 +45,21 @@
 
 ## 证据(README 行号)
 
-> L63: - **50+ built-in providers and local models:** Anthropic, OpenAI, DeepSeek
-> L97: |`codewhale`|Interactive terminal app|
-> L104: All entry points share one Rust engine (architecture).
+> L64: - **50+ built-in providers and local models:** Anthropic, OpenAI, DeepSeek
+> L105: All entry points share one Rust engine (architecture).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "codewhale-hq/Codewhale 星数(近 24 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 41105 --> 41234
-    line [41153, 41159, 41164, 41115, 41158, 41173, 41178, 41177, 41173, 41177, 41184, 41188, 41183, 41189, 41195, 41197, 41199, 41209, 41218, 41217, 41219, 41220, 41224, 41217]
+    line [41159, 41164, 41115, 41158, 41173, 41178, 41177, 41173, 41177, 41184, 41188, 41183, 41189, 41195, 41197, 41199, 41209, 41218, 41217, 41219, 41220, 41224, 41217, 41209]
 ```
 
-2026-10-31 41,153 → 2026-12-03 41,217（+64）
+2026-11-01 41,159 → 2026-12-04 41,209（+50）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `4e3f7728ab92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `165862d0fe49` · [字段定义](../../DATASET.md)*

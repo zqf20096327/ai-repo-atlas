@@ -1,6 +1,6 @@
 # sh-lee97/grafx
 
-⭐ 142 · Python · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/sh-lee97/grafx) · [官网](https://sh-lee97.github.io/grafx/) · 个人维护
+⭐ 143 · Python · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/sh-lee97/grafx) · [官网](https://sh-lee97.github.io/grafx/) · 个人维护
 
 **PyTorch 音频处理图开源库**
 
@@ -42,12 +42,12 @@ GRAFX 是一个基于 PyTorch 的音频处理图（Audio Processing Graphs）开
 ```mermaid
 xychart-beta
     title "sh-lee97/grafx 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 140 --> 143
-    line [141, 142, 142]
+    x-axis ["2026-11-01", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 140 --> 144
+    line [141, 142, 143]
 ```
 
-2026-10-31 141 → 2026-12-03 142（+1）
+2026-11-01 141 → 2026-12-04 143（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ikaros-521/orbit-tools
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Ikaros-521/orbit-tools) · [官网](https://ikaros-521.github.io/orbit-tools/) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Ikaros-521/orbit-tools) · [官网](https://ikaros-521.github.io/orbit-tools/) · 个人维护 · 中文 README
 
 **给开发者的开源 uTools 风格插件化工具箱，含 AI Agent 对话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ikaros-521/orbit-tools 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-10", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-10 4 → 2026-12-03 5（+1）
+2026-11-10 4 → 2026-12-04 6（+2）
 
 
 ---

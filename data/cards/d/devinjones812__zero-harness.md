@@ -1,6 +1,6 @@
 # devinjones812/zero-harness
 
-⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/devinjones812/zero-harness) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/devinjones812/zero-harness) · 个人维护
 
 **极简终端编码 Agent：用任意 OpenAI/Anthropic 兼容模型改代码**
 
@@ -39,6 +39,18 @@
 
 > L3: A lightweight terminal agent harness designed for efficiency and reliability. Under 4,000 lines of Python, 9 tools, 
 > L22: - **Any model.** `/model` lists each provider's newest models. Switch mid-session without losing context. Ask zero 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "devinjones812/zero-harness 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-03 10 → 2026-12-04 11（+1）
 
 
 ---

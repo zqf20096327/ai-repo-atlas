@@ -1,6 +1,6 @@
 # williamtymhuabian/paper2podium
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/williamtymhuabian/paper2podium) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/williamtymhuabian/paper2podium) · 个人维护 · 中文 README
 
 **把论文自动生成答辩/路演 PPT 的 AI 技能套装**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "williamtymhuabian/paper2podium 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-30", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-29 3 → 2026-12-03 3（+0）
+2026-10-30 3 → 2026-12-04 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # heyjunpenn/aigotools
 
-⭐ 660 · Astro · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/heyjunpenn/aigotools) · [官网](https://www.aigotools.com) · 个人维护 · 中文 README
+⭐ 661 · Astro · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/heyjunpenn/aigotools) · [官网](https://www.aigotools.com) · 个人维护 · 中文 README
 
 **面向建站者的 AI 工具目录静态站：自带 221 条工具档案与 38 篇场景指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heyjunpenn/aigotools 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 658 --> 661
-    line [659, 660, 660]
+    x-axis ["2026-11-20", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 658 --> 662
+    line [659, 660, 661]
 ```
 
-2026-11-20 659 → 2026-12-03 660（+1）
+2026-11-20 659 → 2026-12-04 661（+2）
 
 
 ---

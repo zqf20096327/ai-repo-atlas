@@ -1,6 +1,6 @@
 # bartczernicki/MachineLearning-BaseballPrediction-BlazorApp
 
-⭐ 56 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/bartczernicki/MachineLearning-BaseballPrediction-BlazorApp) · [官网](https://baseballaiworkbench-dybyfmbvg8hdctds.b02.azurefd.net/) · 个人维护
+⭐ 56 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bartczernicki/MachineLearning-BaseballPrediction-BlazorApp) · [官网](https://baseballaiworkbench-dybyfmbvg8hdctds.b02.azurefd.net/) · 个人维护
 
 **面向棒球名人堂预测分析探索的分布式 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bartczernicki/MachineLearning-BaseballPrediction-BlazorApp 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 54 --> 57
     line [56, 55, 56, 56]
 ```
 
-2026-10-31 56 → 2026-12-03 56（+0）
+2026-11-01 56 → 2026-12-04 56（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # healthymind-tech/Taiwan-Health-MCP
 
-⭐ 171 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/healthymind-tech/Taiwan-Health-MCP) · [官网](https://tw-health-mcp.healthymind-tech.com) · 组织维护 · 中文 README
+⭐ 172 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/healthymind-tech/Taiwan-Health-MCP) · [官网](https://tw-health-mcp.healthymind-tech.com) · 组织维护 · 中文 README
 
 **让 AI agent 读取台湾医疗数据的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "healthymind-tech/Taiwan-Health-MCP 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 166 --> 172
-    line [167, 168, 167, 168, 169, 170, 171, 170, 171]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-25", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 166 --> 173
+    line [168, 167, 168, 169, 170, 171, 170, 171, 172]
 ```
 
-2026-10-31 167 → 2026-12-03 171（+4）
+2026-11-01 168 → 2026-12-04 172（+4）
 
 
 ---

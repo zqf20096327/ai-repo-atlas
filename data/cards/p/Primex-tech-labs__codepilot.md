@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Primex-tech-labs/codepilot 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "Primex-tech-labs/codepilot 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 13 --> 30
-    line [14, 29]
+    line [14, 29, 29]
 ```
 
-2026-12-02 14 → 2026-12-03 29（+15）
+2026-12-02 14 → 2026-12-04 29（+15）
 
 
 ---

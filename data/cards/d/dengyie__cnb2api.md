@@ -1,6 +1,6 @@
 # dengyie/cnb2api
 
-⭐ 104 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dengyie/cnb2api) · [官网](https://github.com/dengyie/cnb2api#readme) · 个人维护 · 中文 README
+⭐ 106 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dengyie/cnb2api) · [官网](https://github.com/dengyie/cnb2api#readme) · 个人维护 · 中文 README
 
 **把 CNB 云工作区模型桥接为 OpenAI/Anthropic 兼容 API 的自托管网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dengyie/cnb2api 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 78 --> 106
-    line [90, 92, 80, 98, 100, 101, 100, 102, 103, 104, 104]
+    title "dengyie/cnb2api 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-28", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 78 --> 108
+    line [92, 80, 98, 100, 101, 100, 102, 103, 104, 106]
 ```
 
-2026-10-31 90 → 2026-12-03 104（+14）
+2026-11-01 92 → 2026-12-04 106（+14）
 
 
 ---

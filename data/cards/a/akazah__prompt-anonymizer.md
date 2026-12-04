@@ -1,6 +1,6 @@
 # akazah/prompt-anonymizer
 
-⭐ 32 · TypeScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/akazah/prompt-anonymizer) · [官网](https://akazah.github.io/prompt-anonymizer/) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/akazah/prompt-anonymizer) · [官网](https://akazah.github.io/prompt-anonymizer/) · 个人维护 · 中文 README
 
 **提示词发往 LLM 前的本机可逆 PII 匿名化工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "akazah/prompt-anonymizer 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 34]
 ```
 
-2026-10-31 31 → 2026-12-03 32（+1）
+2026-11-01 31 → 2026-12-04 34（+3）
 
 
 ---

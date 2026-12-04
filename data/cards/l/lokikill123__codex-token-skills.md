@@ -1,6 +1,6 @@
 # lokikill123/codex-token-skills
 
-⭐ 117 · MIT · 推送 2026-06-15 · [GitHub](https://github.com/lokikill123/codex-token-skills) · 个人维护 · 中文 README
+⭐ 118 · MIT · 推送 2026-06-15 · [GitHub](https://github.com/lokikill123/codex-token-skills) · 个人维护 · 中文 README
 
 **为 Codex CLI 提供省 token 与持久记忆的两个 skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lokikill123/codex-token-skills 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 116 --> 119
-    line [117, 118, 117, 117]
+    line [117, 118, 117, 118]
 ```
 
-2026-10-31 117 → 2026-12-03 117（+0）
+2026-11-01 117 → 2026-12-04 118（+1）
 
 
 ---

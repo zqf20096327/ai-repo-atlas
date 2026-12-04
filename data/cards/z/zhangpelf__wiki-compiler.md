@@ -40,6 +40,18 @@
 > L1: SkillHub TRACE — **👉 在 SkillHub 一键安装本 Skill**
 > L121:     B -->|增量检测| C[🤖 Layer 1 → Layer 2]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhangpelf/wiki-compiler 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-12-03 46 → 2026-12-04 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `1b1d8780d198` · [字段定义](../../DATASET.md)*

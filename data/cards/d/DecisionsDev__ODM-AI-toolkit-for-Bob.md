@@ -1,6 +1,6 @@
 # DecisionsDev/ODM-AI-toolkit-for-Bob
 
-⭐ 11 · Java · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/DecisionsDev/ODM-AI-toolkit-for-Bob) · 组织维护
+⭐ 11 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/DecisionsDev/ODM-AI-toolkit-for-Bob) · 组织维护
 
 **把自然语言业务规则生成为 IBM ODM 决策服务的 AI 工具包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DecisionsDev/ODM-AI-toolkit-for-Bob 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-03"]
+    title "DecisionsDev/ODM-AI-toolkit-for-Bob 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-01 10 → 2026-12-03 11（+1）
+2026-11-01 10 → 2026-12-04 11（+1）
 
 
 ---

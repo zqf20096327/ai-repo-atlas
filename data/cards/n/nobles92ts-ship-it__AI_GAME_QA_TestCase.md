@@ -1,6 +1,6 @@
 # nobles92ts-ship-it/AI_GAME_QA_TestCase
 
-⭐ 10 · JavaScript · 推送 2026-11-25 · [GitHub](https://github.com/nobles92ts-ship-it/AI_GAME_QA_TestCase) · [官网](https://nobles92ts-ship-it.github.io/en/built/tc-team/) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nobles92ts-ship-it/AI_GAME_QA_TestCase) · [官网](https://aitryed.com/en/built/tc-team/) · 个人维护 · 中文 README
 
 **游戏 QA 测试用例自动生成流水线：LLM 写句子，代码管结构**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nobles92ts-ship-it/AI_GAME_QA_TestCase 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

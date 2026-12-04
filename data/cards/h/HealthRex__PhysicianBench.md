@@ -1,6 +1,6 @@
 # HealthRex/PhysicianBench
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/HealthRex/PhysicianBench) · [官网](https://healthrex.github.io/PhysicianBench/) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/HealthRex/PhysicianBench) · [官网](https://healthrex.github.io/PhysicianBench/) · 组织维护
 
 **评测 LLM agent 在真实 EHR 环境中执行医生任务的基准与评测框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HealthRex/PhysicianBench 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 64 --> 76
-    line [69, 65, 68, 70, 71, 72, 73, 74, 75, 75]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 64 --> 77
+    line [69, 65, 68, 70, 71, 72, 73, 74, 75, 76]
 ```
 
-2026-10-31 69 → 2026-12-03 75（+6）
+2026-11-01 69 → 2026-12-04 76（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # NikoboiNFTB/DeSlop
 
-⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/NikoboiNFTB/DeSlop) · [官网](https://addons.mozilla.org/firefox/addon/youtube-deslop/) · 个人维护
+⭐ 19 · JavaScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/NikoboiNFTB/DeSlop) · [官网](https://addons.mozilla.org/firefox/addon/youtube-deslop/) · 个人维护
 
 **按黑名单过滤 YouTube 信息流中 AI 内容的浏览器扩展/脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NikoboiNFTB/DeSlop 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-10-31 18 → 2026-12-03 19（+1）
+2026-11-01 18 → 2026-12-04 19（+1）
 
 
 ---

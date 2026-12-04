@@ -1,6 +1,6 @@
 # enricoandreoli/adt-rfc-bridge
 
-⭐ 20 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/enricoandreoli/adt-rfc-bridge) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/enricoandreoli/adt-rfc-bridge) · 个人维护
 
 **让 HTTP-only ADT 客户端经 RFC 隧道访问 SAP 的本地桥接服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "enricoandreoli/adt-rfc-bridge 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-10-31 20 → 2026-12-03 20（+0）
+2026-11-01 20 → 2026-12-04 21（+1）
 
 
 ---

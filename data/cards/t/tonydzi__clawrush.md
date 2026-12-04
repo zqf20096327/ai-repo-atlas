@@ -1,6 +1,6 @@
 # tonydzi/clawrush
 
-⭐ 18 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tonydzi/clawrush) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tonydzi/clawrush) · 个人维护
 
 **个人 AI「第二大脑」构建过程的公开日记与可复用产物仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tonydzi/clawrush 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 14 --> 19
     line [16, 15, 17, 18, 18]
 ```
 
-2026-10-31 16 → 2026-12-03 18（+2）
+2026-11-01 16 → 2026-12-04 18（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # agentsystems/agentsystems
 
-⭐ 115 · Shell · Apache-2.0 · 推送 2026-02-15 · [GitHub](https://github.com/agentsystems/agentsystems) · [官网](https://agentsystems.ai) · 组织维护
+⭐ 114 · Shell · Apache-2.0 · 推送 2026-02-15 · [GitHub](https://github.com/agentsystems/agentsystems) · [官网](https://agentsystems.ai) · 组织维护
 
 **自托管的第三方 AI agent 应用商店与运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentsystems/agentsystems 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 114 --> 116
-    line [115, 115]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 113 --> 116
+    line [115, 114]
 ```
 
-2026-10-31 115 → 2026-12-03 115（+0）
+2026-11-01 115 → 2026-12-04 114（-1）
 
 
 ---

@@ -45,12 +45,12 @@ Herodotus Cloud UI Vuetify 是 Dante Cloud 4.4.X 微服务/单体基座的前端
 ```mermaid
 xychart-beta
     title "dante-compass/herodotus-cloud-ui-vuetify 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 10 --> 13
     line [12, 11, 12, 12]
 ```
 
-2026-10-31 12 → 2026-12-03 12（+0）
+2026-11-01 12 → 2026-12-04 12（+0）
 
 
 ---

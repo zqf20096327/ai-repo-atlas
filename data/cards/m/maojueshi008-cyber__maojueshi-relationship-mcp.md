@@ -1,6 +1,6 @@
 # maojueshi008-cyber/maojueshi-relationship-mcp
 
-⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp) · [官网](https://fsdyj.cc/knowledge/theories) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp) · [官网](https://fsdyj.cc/knowledge/theories) · 个人维护 · 中文 README
 
 **给 AI 客户端用户接入猫爵士情感关系分析 MCP 的指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maojueshi008-cyber/maojueshi-relationship-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-30", "2026-12-04"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-30 5 → 2026-12-03 5（+0）
+2026-11-30 5 → 2026-12-04 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # regents-ai/cloak
 
-⭐ 4 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
+⭐ 5 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
 
 **macOS 菜单栏应用：本地离线 AI 推理与密钥脱敏代理网关**
 
@@ -41,6 +41,18 @@
 > L8: **Regents Cloak** is a free, open-source (MIT) macOS menu bar app for private AI — run models offline on Apple Silic
 > L85: - **Fast local Apple Silicon inference, offline Photos Q&A & native tool calling** — pure-Swift MLX (`vmlx-swift` w
 > L88: - **Connected Apps (`CloakDoor`) with Per-App Policies, Privacy Shield & Spend Guardrails** — speaks both **OpenAI*
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "regents-ai/cloak 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-03 4 → 2026-12-04 5（+1）
 
 
 ---

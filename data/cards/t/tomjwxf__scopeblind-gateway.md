@@ -1,6 +1,6 @@
 # tomjwxf/scopeblind-gateway
 
-⭐ 11 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/tomjwxf/scopeblind-gateway) · [官网](https://scopeblind.com) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/tomjwxf/scopeblind-gateway) · [官网](https://scopeblind.com) · 个人维护
 
 **MCP 服务器安全网关：拦截工具调用，按策略放行/阻断并签发收据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tomjwxf/scopeblind-gateway 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-31 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 10（-1）
 
 
 ---

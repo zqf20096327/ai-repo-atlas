@@ -1,6 +1,6 @@
 # workflowcad/Workflow-CAD
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/workflowcad/Workflow-CAD) · [官网](https://workflowcad.github.io/) · 组织维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/workflowcad/Workflow-CAD) · [官网](https://workflowcad.github.io/) · 组织维护 · 中文 README
 
 **驱动 SolidWorks 的 agentic CAD 建模系统与 200 任务基准**
 
@@ -46,13 +46,13 @@ Workflow-CAD 是一个闭环 agentic CAD 建模系统的论文官方实现，驱
 
 ```mermaid
 xychart-beta
-    title "workflowcad/Workflow-CAD 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 3 --> 23
-    line [4, 5, 22]
+    title "workflowcad/Workflow-CAD 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 35
+    line [4, 5, 22, 33]
 ```
 
-2026-11-29 4 → 2026-12-03 22（+18）
+2026-11-29 4 → 2026-12-04 33（+29）
 
 
 ---

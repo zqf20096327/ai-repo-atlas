@@ -1,6 +1,6 @@
 # WTHH031230/VASP
 
-⭐ 15 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/WTHH031230/VASP) · [官网](https://wthh031230.github.io/VASP/) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/WTHH031230/VASP) · [官网](https://wthh031230.github.io/VASP/) · 组织维护 · 中文 README
 
 **科研人员：把论文 PDF 自动生成可打印学术海报的 agent 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WTHH031230/VASP 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 6 --> 16
-    line [7, 15]
+    title "WTHH031230/VASP 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 17
+    line [7, 15, 16]
 ```
 
-2026-12-02 7 → 2026-12-03 15（+8）
+2026-12-02 7 → 2026-12-04 16（+9）
 
 
 ---

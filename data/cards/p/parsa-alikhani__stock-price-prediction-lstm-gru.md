@@ -1,6 +1,6 @@
 # parsa-alikhani/stock-price-prediction-lstm-gru
 
-⭐ 4 · Jupyter Notebook · 推送 2026-11-08 · [GitHub](https://github.com/parsa-alikhani/stock-price-prediction-lstm-gru) · 个人维护
+⭐ 6 · Jupyter Notebook · 推送 2026-11-08 · [GitHub](https://github.com/parsa-alikhani/stock-price-prediction-lstm-gru) · 个人维护
 
 **对比 LSTM 与 GRU 预测五只科技股股价的 Jupyter 项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parsa-alikhani/stock-price-prediction-lstm-gru 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-11-16 3 → 2026-12-03 4（+1）
+2026-11-16 3 → 2026-12-04 6（+3）
 
 
 ---

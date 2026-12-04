@@ -1,6 +1,6 @@
 # hanlulong/openecon-data
 
-⭐ 97 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/hanlulong/openecon-data) · [官网](https://openecon.ai) · 个人维护 · 中文 README
+⭐ 98 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/hanlulong/openecon-data) · [官网](https://openecon.ai) · 个人维护 · 中文 README
 
 **给 AI agent 提供经济数据的 MCP 服务器与自然语言查询 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanlulong/openecon-data 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 90 --> 98
-    line [91, 92, 93, 94, 95, 96, 97, 97]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 90 --> 99
+    line [91, 92, 93, 94, 95, 96, 97, 98]
 ```
 
-2026-10-31 91 → 2026-12-03 97（+6）
+2026-11-01 91 → 2026-12-04 98（+7）
 
 
 ---

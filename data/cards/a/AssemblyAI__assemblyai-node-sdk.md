@@ -1,6 +1,6 @@
 # AssemblyAI/assemblyai-node-sdk
 
-⭐ 77 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/AssemblyAI/assemblyai-node-sdk) · [官网](https://www.assemblyai.com) · 组织维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AssemblyAI/assemblyai-node-sdk) · [官网](https://www.assemblyai.com) · 组织维护
 
 **给 Node.js 开发者的 AssemblyAI 语音转写 API SDK**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 AssemblyAI API 客户端 SDK，主要面向 Node.js，同�
 ```mermaid
 xychart-beta
     title "AssemblyAI/assemblyai-node-sdk 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-10-31 77 → 2026-12-03 77（+0）
+2026-11-01 77 → 2026-12-04 77（+0）
 
 
 ---

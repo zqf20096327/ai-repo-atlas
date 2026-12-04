@@ -1,6 +1,6 @@
 # webmachinelearning/awesome-webnn
 
-⭐ 103 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/webmachinelearning/awesome-webnn) · 组织维护
+⭐ 104 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/webmachinelearning/awesome-webnn) · 组织维护
 
 **WebNN 生态资源策展清单：文章/演示/框架/教程一站收录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "webmachinelearning/awesome-webnn 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 101 --> 104
-    line [103, 102, 103, 103]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 101 --> 105
+    line [103, 102, 103, 104]
 ```
 
-2026-10-31 103 → 2026-12-03 103（+0）
+2026-11-01 103 → 2026-12-04 104（+1）
 
 
 ---

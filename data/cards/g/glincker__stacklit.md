@@ -1,6 +1,6 @@
 # glincker/stacklit
 
-⭐ 133 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/glincker/stacklit) · [官网](https://stacklit.glinr.com/) · 个人维护
+⭐ 134 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/glincker/stacklit) · [官网](https://stacklit.glinr.com/) · 个人维护
 
 **为 AI 编码代理生成并维护代码库地图的 CLI 工具**
 
@@ -46,13 +46,13 @@ Stacklit 用 tree-sitter 解析仓库，生成包含模块、导出、依赖边�
 
 ```mermaid
 xychart-beta
-    title "glincker/stacklit 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 110 --> 135
-    line [112, 113, 112, 114, 130, 131, 132, 133, 133]
+    title "glincker/stacklit 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 110 --> 136
+    line [113, 112, 114, 130, 131, 132, 133, 134]
 ```
 
-2026-10-31 112 → 2026-12-03 133（+21）
+2026-11-01 113 → 2026-12-04 134（+21）
 
 
 ---

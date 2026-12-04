@@ -1,6 +1,6 @@
 # treygrainger/ai-powered-search
 
-⭐ 423 · Jupyter Notebook · 推送 2026-12-01 · [GitHub](https://github.com/treygrainger/ai-powered-search) · [官网](https://aipoweredsearch.com) · 个人维护
+⭐ 423 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/treygrainger/ai-powered-search) · [官网](https://aipoweredsearch.com) · 个人维护
 
 **《AI-Powered Search》图书配套的可运行代码示例集**
 
@@ -45,12 +45,12 @@ Manning 出版书籍《AI-Powered Search》(Trey Grainger、Doug Turnbull、Max 
 ```mermaid
 xychart-beta
     title "treygrainger/ai-powered-search 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 416 --> 424
     line [417, 423, 423]
 ```
 
-2026-10-31 417 → 2026-12-03 423（+6）
+2026-11-01 417 → 2026-12-04 423（+6）
 
 
 ---

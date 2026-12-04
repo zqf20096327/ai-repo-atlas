@@ -1,6 +1,6 @@
 # jialuechen/torchquant
 
-⭐ 191 · Python · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/jialuechen/torchquant) · [官网](https://jialuechen.github.io/torchquant/) · 个人维护
+⭐ 190 · Python · Apache-2.0 · 推送 2025-12-16 · [GitHub](https://github.com/jialuechen/torchquant) · [官网](https://jialuechen.github.io/torchquant/) · 个人维护
 
 **可微量化金融库：用深度学习机制定价衍生品与算风险**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jialuechen/torchquant 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 188 --> 192
-    line [189, 191, 191]
+    line [189, 191, 190]
 ```
 
-2026-10-31 189 → 2026-12-03 191（+2）
+2026-11-01 189 → 2026-12-04 190（+1）
 
 
 ---

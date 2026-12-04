@@ -1,10 +1,10 @@
 # VectifyAI/PageIndex
 
-⭐ 40,868 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
+⭐ 40,879 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
 
-**为开发者提供无向量库、基于树索引推理的 RAG 引擎**
+**开发者的无向量树索引 RAG 引擎：LLM 推理检索长文档**
 
-PageIndex 将文档索引为树结构，检索时由 LLM 通过推理遍历该树定位相关页面，不使用向量数据库与分块。提供本地与云端两种模式：本地支持文本型 PDF 的索引、检索与带页码引用的问答；云端托管索引与存储，支持扫描件与图像文档、框级引用、MCP server。以 Python SDK（pip 包）提供，模型接入遵循 LiteLLM 命名，支持 OpenAI/Anthropic/OpenRouter 等，也可将工具接入已有 agent 框架。
+以 Python SDK 形式提供的文档检索引擎：不建向量库、不做分块，而是从 PDF 版面提取层级树索引，由 LLM 以推理方式在树上检索并回答。提供本地与云两种模式，本地处理文本型 PDF，云托管扫描件与图像文档并支持框级引用。模型调用遵循 LiteLLM 命名，可指定不同提供商；亦可将检索工具接入已有的 agent 框架，或通过 MCP server 使用。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ PageIndex 将文档索引为树结构，检索时由 LLM 通过推理遍历该�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,40 +27,38 @@ PageIndex 将文档索引为树结构，检索时由 LLM 通过推理遍历该�
 
 ## 能力要点
 
-- 文档索引为树结构，检索由 LLM 推理遍历树完成
-- 引用可定位到页码，云端支持页内证据框选
-- 支持多轮对话、跨文档提问与流式输出
-- 提供工具与系统提示供接入 OpenAI/Anthropic/Claude agent SDK
+- 树结构索引来自 PDF 版面提取，无需向量库与分块
+- chat() 支持流式输出、页级与框级引用、多文档与多轮对话
+- 可输出 OpenAI/Anthropic 协议格式的响应，并提供 agent 工具接入方式
+- 本地/云双模式：云托管支持扫描件、多模态与 MCP server
 
 ## 适用场景
 
-- 对财报、法律文件等长文档做问答检索
-- 回答需要可追溯页码引用的场景
-- 把文档检索工具接入自己的 agent
-- 本地用自有 API key 索引并查询 PDF 文档
+- 对财报、法律文书等长文档做可溯源的问答检索
+- 在已有 agent 中挂载文档检索工具
+- 从 PDF 按字段提取 JSON 结构化数据
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L43: <blockquote>PageIndex is a vectorless , reasoning-based RAG engine that mirrors how humans read , delivering tracea
-> L30: Inspired by AlphaGo, **PageIndex** replaces the vector index with a **hierarchical tree index** and lets an LLM **r
-> L271: Your agent keeps its own model and gets PageIndex's tools to find and read your indexed documents, so the client n
+> L74: **Have a Claude subscription?** PageIndex can use your subscription to call Claude models through Claude Code: usag
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "VectifyAI/PageIndex 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 39486 --> 40993
-    line [39913, 39928, 39939, 39611, 40229, 40349, 40371, 40400, 40408, 40429, 40446, 40452, 40457, 40476, 40489, 40495, 40684, 40744, 40764, 40787, 40796, 40819, 40833, 40843, 40851, 40868]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 39485 --> 41005
+    line [39928, 39939, 39611, 40229, 40349, 40371, 40400, 40408, 40429, 40446, 40452, 40457, 40476, 40489, 40495, 40684, 40744, 40764, 40787, 40796, 40819, 40833, 40843, 40851, 40868, 40879]
 ```
 
-2026-10-31 39,913 → 2026-12-03 40,868（+955）
+2026-11-01 39,928 → 2026-12-04 40,879（+951）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `5b3be52b5dd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `59bf5dd9acd7` · [字段定义](../../DATASET.md)*

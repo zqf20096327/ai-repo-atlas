@@ -1,6 +1,6 @@
 # joansongjr/investor-harness
 
-⭐ 30 · Shell · MIT · 推送 2026-09-06 · [GitHub](https://github.com/joansongjr/investor-harness) · 个人维护 · 中文 README
+⭐ 31 · Shell · MIT · 推送 2026-09-06 · [GitHub](https://github.com/joansongjr/investor-harness) · 个人维护 · 中文 README
 
 **面向二级市场投研人的跨 harness AI 技能规范集（34 个 skill）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joansongjr/investor-harness 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-11-22", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    x-axis ["2026-10-31", "2026-11-14", "2026-11-22", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 30, 31]
 ```
 
-2026-10-30 27 → 2026-12-03 30（+3）
+2026-10-31 27 → 2026-12-04 31（+4）
 
 
 ---

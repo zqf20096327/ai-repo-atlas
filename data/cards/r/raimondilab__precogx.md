@@ -1,6 +1,6 @@
 # raimondilab/precogx
 
-⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/raimondilab/precogx) · [官网](https://precogx.bioinfolab.sns.it/) · 组织维护
+⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/raimondilab/precogx) · [官网](https://precogx.bioinfolab.sns.it/) · 组织维护
 
 **预测 GPCR 与 G 蛋白/β-arrestin 偶联的 Transformer 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raimondilab/precogx 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

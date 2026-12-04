@@ -1,6 +1,6 @@
 # acoinfan/paper-reading-coach
 
-⭐ 3 · CC-BY-4.0 · 推送 2026-10-18 · [GitHub](https://github.com/acoinfan/paper-reading-coach) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把论文阅读训练法整理成 AI Agent 可执行的规则与模板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

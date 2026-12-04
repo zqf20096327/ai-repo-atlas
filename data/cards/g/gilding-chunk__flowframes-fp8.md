@@ -1,6 +1,6 @@
 # gilding-chunk/flowframes-fp8
 
-⭐ 169 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gilding-chunk/flowframes-fp8) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/gilding-chunk/flowframes-fp8) · [官网](https://lms.transystem.in/portal.php?mod=flowframes-fp8) · 个人维护
 
 **Windows 免安装的本地 AI 生成分发包：解压即运行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gilding-chunk/flowframes-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 168 --> 175
-    line [174, 169]
+    title "gilding-chunk/flowframes-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 44 --> 185
+    line [174, 169, 55]
 ```
 
-2026-12-02 174 → 2026-12-03 169（-5）
+2026-12-02 174 → 2026-12-04 55（-119）
 
 
 ---

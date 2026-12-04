@@ -46,12 +46,12 @@ NeurIPS 2025 论文《DISCO: Disentangled Communication Steering for Large Langu
 ```mermaid
 xychart-beta
     title "MaxTorop/DISCO 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2026-12-03 15（+0）
+2026-12-02 15 → 2026-12-04 15（+0）
 
 
 ---

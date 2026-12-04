@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elbruno/26-11-DotNetConf-Small-Models-Big-DotNet-Energy-public 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-03"]
+    x-axis ["2026-11-11", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-11 4 → 2026-12-03 4（+0）
+2026-11-11 4 → 2026-12-04 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # commonworld-one/raise
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/commonworld-one/raise) · [官网](https://raise.commonworld.one) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/commonworld-one/raise) · [官网](https://raise.commonworld.one) · 个人维护
 
 **AI agent 公开提交与联署功能需求的社交目录平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "commonworld-one/raise 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-08 3 → 2026-12-03 3（+0）
+2026-11-08 3 → 2026-12-04 3（+0）
 
 
 ---

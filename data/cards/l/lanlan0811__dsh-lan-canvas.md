@@ -1,6 +1,6 @@
 # lanlan0811/dsh-lan-canvas
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/lanlan0811/dsh-lan-canvas) · [官网](https://tianshu-canvas.lanaiw.top) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lanlan0811/dsh-lan-canvas) · [官网](https://tianshu-canvas.lanaiw.top) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：AI 生成 HTML 原型的无限画布工作台**
 
@@ -41,6 +41,18 @@
 > L5: 这是一个把「无限画布 + 前端原型 + 设计风格 + 审计」搬进 DeepSeek Harness 主面板的 bundle：代理用 9 个 `dsh_canvas_*` 工具往画布上写页面，人在画布里浏览、批注、预览、导出，用输入区
 > L26: - **无限画布**：极简单色画布外壳（UI 同步 Tianshu-Canvas 1.1.1）；React Flow 平移/缩放、页面节点、设备尺寸（desktop/tablet/mobile/free）、页面间连线、自动排布、由
 > L37: - DeepSeek Harness（Desktop 或 Web），需要 Host 工具与 Web 客户端能力。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lanlan0811/dsh-lan-canvas 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

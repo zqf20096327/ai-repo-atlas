@@ -1,6 +1,6 @@
 # wanikua/become-ceo
 
-⭐ 70 · TypeScript · MIT · 推送 2026-03-13 · [GitHub](https://github.com/wanikua/become-ceo) · 个人维护 · 中文 README
+⭐ 71 · TypeScript · MIT · 推送 2026-03-13 · [GitHub](https://github.com/wanikua/become-ceo) · 个人维护 · 中文 README
 
 **在 Discord 上搭建 7 个 AI 高管 agent 组成虚拟团队**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wanikua/become-ceo 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 62 --> 71
-    line [64, 63, 64, 65, 66, 67, 69, 70]
+    title "wanikua/become-ceo 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-23", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 62 --> 72
+    line [64, 63, 64, 65, 66, 67, 69, 70, 71]
 ```
 
-2026-10-31 64 → 2026-12-03 70（+6）
+2026-11-01 64 → 2026-12-04 71（+7）
 
 
 ---

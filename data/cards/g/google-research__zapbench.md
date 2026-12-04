@@ -1,6 +1,6 @@
 # google-research/zapbench
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/google-research/zapbench) · [官网](https://google-research.github.io/zapbench) · 组织维护
+⭐ 79 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/google-research/zapbench) · [官网](https://google-research.github.io/zapbench) · 组织维护
 
 **斑马鱼全脑神经活动预测基准，含数据集与教程**
 
@@ -45,12 +45,12 @@ Google Research 维护的神经科学机器学习基准：衡量细胞分辨率�
 ```mermaid
 xychart-beta
     title "google-research/zapbench 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 78 --> 82
+    line [80, 81, 79]
 ```
 
-2026-10-31 80 → 2026-12-03 81（+1）
+2026-11-01 80 → 2026-12-04 79（-1）
 
 
 ---

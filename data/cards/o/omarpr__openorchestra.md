@@ -1,6 +1,6 @@
 # omarpr/openorchestra
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/omarpr/openorchestra) · [官网](https://omarpr.github.io/openorchestra/) · 个人维护
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/omarpr/openorchestra) · [官网](https://omarpr.github.io/openorchestra/) · 个人维护
 
 **本地运行多个编码代理的 macOS 原生开发环境**
 
@@ -41,6 +41,18 @@ openOrchestra 是用 Rust + GPUI 编写的原生 macOS 桌面应用（Windows �
 > L9:  A native, local-only agentic development environment (ADE) for running Claude Code, Codex and other coding agents i
 > L13: openOrchestra is a native macOS app, with Windows in beta. Give its **software
 > L17: Claude Code, Codex, OpenCode, pi, Grok and other coding agents yourself in parallel
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "omarpr/openorchestra 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-03 10 → 2026-12-04 11（+1）
 
 
 ---

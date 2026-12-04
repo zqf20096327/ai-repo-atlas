@@ -1,6 +1,6 @@
 # IntelPython/scikit-learn_bench
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/IntelPython/scikit-learn_bench) · 组织维护
+⭐ 125 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IntelPython/scikit-learn_bench) · 组织维护
 
 **跨框架机器学习算法基准测试工具，面向 sklearn 类 API 库**
 
@@ -45,12 +45,12 @@ IntelPython 维护的基准测试工具，对实现 Scikit-learn 类 API 及其�
 ```mermaid
 xychart-beta
     title "IntelPython/scikit-learn_bench 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
     y-axis "stars" 123 --> 126
     line [124, 125, 125]
 ```
 
-2026-10-31 124 → 2026-12-03 125（+1）
+2026-11-01 124 → 2026-12-04 125（+1）
 
 
 ---

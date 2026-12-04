@@ -1,6 +1,6 @@
 # graves25/blender-ai-render-fp8
 
-⭐ 164 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/graves25/blender-ai-render-fp8) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Windows 用户的 Blender AI 渲染便携整合包**
 
@@ -11,7 +11,7 @@ v3.9.7 是一个自包含的 Windows 10/11 x64 便携发行版，捆绑 CUDA 12.
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

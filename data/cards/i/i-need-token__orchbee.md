@@ -1,6 +1,6 @@
 # i-need-token/orchbee
 
-⭐ 19 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
+⭐ 19 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
 
 **为运行与编排 AI agent CLI 提供的复用型终端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "i-need-token/orchbee 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    title "i-need-token/orchbee 星数(近 7 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 9 --> 20
-    line [10, 12, 13, 14, 17, 19]
+    line [10, 12, 13, 14, 17, 19, 19]
 ```
 
-2026-11-18 10 → 2026-12-03 19（+9）
+2026-11-18 10 → 2026-12-04 19（+9）
 
 
 ---

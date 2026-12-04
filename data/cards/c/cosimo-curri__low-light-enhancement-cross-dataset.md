@@ -40,6 +40,18 @@ Politecnico di Bari 硕士课程开发的 PyTorch 项目，在统一实验协议
 > L3: This **PyTorch** computer-vision project compares four low-light image enhancement model families under a common exp
 > L9: Developed at **Politecnico di Bari** as part of the **Master's Degree in Computer Engineering**, **Artificial Intell
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cosimo-curri/low-light-enhancement-cross-dataset 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-03 6 → 2026-12-04 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `09be011b43c9` · [字段定义](../../DATASET.md)*

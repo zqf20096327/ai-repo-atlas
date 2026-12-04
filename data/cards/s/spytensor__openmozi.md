@@ -1,6 +1,6 @@
 # spytensor/openmozi
 
-⭐ 442 · TypeScript · MIT · 推送 2026-08-07 · [GitHub](https://github.com/spytensor/openmozi) · 个人维护 · 中文 README
+⭐ 440 · TypeScript · MIT · 推送 2026-08-07 · [GitHub](https://github.com/spytensor/openmozi) · 个人维护 · 中文 README
 
 **本地自托管的个人 AI Agent 桌面应用，执行任务交付文件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "spytensor/openmozi 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 440 --> 446
-    line [444, 445, 441, 442, 442]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 439 --> 446
+    line [444, 445, 441, 442, 440]
 ```
 
-2026-10-31 444 → 2026-12-03 442（-2）
+2026-11-01 444 → 2026-12-04 440（-4）
 
 
 ---

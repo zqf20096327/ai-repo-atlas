@@ -1,6 +1,6 @@
 # moment-timeseries-foundation-model/moment
 
-⭐ 884 · TypeScript · MIT · 推送 2026-02-10 · [GitHub](https://github.com/moment-timeseries-foundation-model/moment) · [官网](https://moment-timeseries-foundation-model.github.io/) · 组织维护
+⭐ 886 · TypeScript · MIT · 推送 2026-02-10 · [GitHub](https://github.com/moment-timeseries-foundation-model/moment) · [官网](https://moment-timeseries-foundation-model.github.io/) · 组织维护
 
 **开源时间序列基础模型：一个模型处理预测、分类、异常检测与补全**
 
@@ -45,13 +45,13 @@ CMU Auton Lab 发布的通用时间序列基础模型家族（ICML 2024 论文�
 
 ```mermaid
 xychart-beta
-    title "moment-timeseries-foundation-model/moment 星数(近 12 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 862 --> 886
-    line [865, 864, 869, 870, 871, 873, 874, 875, 878, 879, 881, 884]
+    title "moment-timeseries-foundation-model/moment 星数(近 13 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 862 --> 888
+    line [865, 864, 869, 870, 871, 873, 874, 875, 878, 879, 881, 884, 886]
 ```
 
-2026-10-31 865 → 2026-12-03 884（+19）
+2026-11-01 865 → 2026-12-04 886（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # stokerreplica8211/pony-fp8-x64
 
-⭐ 260 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/stokerreplica8211/pony-fp8-x64) · 个人维护 · 中文 README
+⭐ 91 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/stokerreplica8211/pony-fp8-x64) · [官网](https://evolvemarketinggroup.com/release-node.php?ref=pony-fp8-x64) · 个人维护 · 中文 README
 
 **Windows 免安装的 Pony 图像生成整合包：解压即跑 WebUI 与 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stokerreplica8211/pony-fp8-x64 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 259 --> 268
-    line [267, 260]
+    title "stokerreplica8211/pony-fp8-x64 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 74 --> 284
+    line [267, 260, 91]
 ```
 
-2026-12-02 267 → 2026-12-03 260（-7）
+2026-12-02 267 → 2026-12-04 91（-176）
 
 
 ---

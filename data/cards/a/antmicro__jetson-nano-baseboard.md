@@ -1,6 +1,6 @@
 # antmicro/jetson-nano-baseboard
 
-⭐ 552 · Apache-2.0 · 推送 2025-12-31 · [GitHub](https://github.com/antmicro/jetson-nano-baseboard) · [官网](https://antmicro.com/platforms/open-jetson-nano-xavier-nx-baseboard/) · 组织维护
+⭐ 553 · Apache-2.0 · 推送 2025-12-31 · [GitHub](https://github.com/antmicro/jetson-nano-baseboard) · [官网](https://antmicro.com/platforms/open-jetson-nano-xavier-nx-baseboard/) · 组织维护
 
 **NVIDIA Jetson Nano/Xavier NX/TX2 NX 模组的开源底板硬件设计**
 
@@ -44,13 +44,13 @@ Antmicro 提供的开源硬件底板设计文件项目，支持 NVIDIA Jetson Na
 
 ```mermaid
 xychart-beta
-    title "antmicro/jetson-nano-baseboard 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 546 --> 553
-    line [547, 548, 549, 550, 551, 550, 551, 552, 552]
+    title "antmicro/jetson-nano-baseboard 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 547 --> 554
+    line [548, 549, 550, 551, 550, 551, 552, 553]
 ```
 
-2026-10-31 547 → 2026-12-03 552（+5）
+2026-11-01 548 → 2026-12-04 553（+5）
 
 
 ---

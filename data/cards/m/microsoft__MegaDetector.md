@@ -1,6 +1,6 @@
 # microsoft/MegaDetector
 
-⭐ 62 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/microsoft/MegaDetector) · [官网](https://microsoft.github.io/MegaDetector/) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/MegaDetector) · [官网](https://microsoft.github.io/MegaDetector/) · 组织维护
 
 **检测红外相机图像中动物/人/车辆的开源模型**
 
@@ -45,12 +45,12 @@ Microsoft AI for Good Lab 开源的相机陷阱图像检测模型 MegaDetector V
 ```mermaid
 xychart-beta
     title "microsoft/MegaDetector 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04"]
     y-axis "stars" 54 --> 63
     line [56, 55, 57, 58, 59, 60, 61, 62, 62]
 ```
 
-2026-10-31 56 → 2026-12-03 62（+6）
+2026-11-01 56 → 2026-12-04 62（+6）
 
 
 ---

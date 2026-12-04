@@ -1,6 +1,6 @@
 # n9896027/CleanNest
 
-⭐ 14 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/n9896027/CleanNest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **隐私优先的 macOS 原生清理与系统监测工具，可选本机 AI 辅助**
 
@@ -11,7 +11,7 @@ Swift 编写的原生 macOS 图形客户端，功能包括磁盘空间分析、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # harishmuh/Machine-Learning-Specialization-Coursera
 
-⭐ 14 · Jupyter Notebook · MIT · 推送 2026-04-22 · [GitHub](https://github.com/harishmuh/Machine-Learning-Specialization-Coursera) · 个人维护
+⭐ 15 · Jupyter Notebook · MIT · 推送 2026-04-22 · [GitHub](https://github.com/harishmuh/Machine-Learning-Specialization-Coursera) · 个人维护
 
 **吴恩达机器学习专项课程的实验与作业解答整理仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "harishmuh/Machine-Learning-Specialization-Coursera 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 10 --> 15
-    line [12, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-12-04"]
+    y-axis "stars" 10 --> 16
+    line [12, 11, 12, 13, 14, 15]
 ```
 
-2026-10-31 12 → 2026-12-03 14（+2）
+2026-11-01 12 → 2026-12-04 15（+3）
 
 
 ---

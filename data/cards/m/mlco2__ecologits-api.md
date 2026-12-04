@@ -1,6 +1,6 @@
 # mlco2/ecologits-api
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/mlco2/ecologits-api) · [官网](https://api.ecologits.ai/docs) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/mlco2/ecologits-api) · [官网](https://api.ecologits.ai/docs) · 组织维护
 
 **估算 LLM 生成请求环境影响的 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlco2/ecologits-api 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-08", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-08 10 → 2026-12-03 10（+0）
+2026-11-08 10 → 2026-12-04 11（+1）
 
 
 ---

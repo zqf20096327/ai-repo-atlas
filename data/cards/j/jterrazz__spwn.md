@@ -1,6 +1,6 @@
 # jterrazz/spwn
 
-⭐ 15 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jterrazz/spwn) · [官网](https://spwn.sh) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jterrazz/spwn) · [官网](https://spwn.sh) · 个人维护
 
 **以代码方式编排 AI agent 的工具：声明式环境构建与运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jterrazz/spwn 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-27", "2026-12-04"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-10-31 14 → 2026-12-03 15（+1）
+2026-11-01 14 → 2026-12-04 15（+1）
 
 
 ---

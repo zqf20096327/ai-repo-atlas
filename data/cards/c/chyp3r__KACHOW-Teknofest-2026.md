@@ -1,6 +1,6 @@
 # chyp3r/KACHOW-Teknofest-2026
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-08-28 · [GitHub](https://github.com/chyp3r/KACHOW-Teknofest-2026) · [官网](https://chyp3r.github.io/KACHOW-Teknofest-2026/) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chyp3r/KACHOW-Teknofest-2026) · [官网](https://chyp3r.github.io/KACHOW-Teknofest-2026/) · 组织维护
 
 **面向公共机构的土耳其语公文多智能体分析与起草平台**
 
@@ -46,12 +46,12 @@ TEKNOFEST 2026 参赛项目：LangGraph 多智能体系统，读取上传公文�
 ```mermaid
 xychart-beta
     title "chyp3r/KACHOW-Teknofest-2026 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
     y-axis "stars" 44 --> 48
     line [46, 45, 46, 47, 47]
 ```
 
-2026-10-31 46 → 2026-12-03 47（+1）
+2026-11-01 46 → 2026-12-04 47（+1）
 
 
 ---

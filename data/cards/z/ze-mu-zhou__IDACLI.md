@@ -1,6 +1,6 @@
 # ze-mu-zhou/IDACLI
 
-⭐ 45 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/ze-mu-zhou/IDACLI) · 个人维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/ze-mu-zhou/IDACLI) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 JSONL 直接操控 IDA Pro 的 Python 内核**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ze-mu-zhou/IDACLI 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-10-31 45 → 2026-12-03 45（+0）
+2026-11-01 45 → 2026-12-04 46（+1）
 
 
 ---

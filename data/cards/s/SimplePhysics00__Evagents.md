@@ -41,6 +41,18 @@
 > L12: things, using neural nets to calculate their responses to stimuli. Each agent has a huge number of features availab
 > L17: neural network with features of Connection-Positive, Dampened, Recurrent, Additive, Weighted, Sigmoid-processed
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SimplePhysics00/Evagents 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-03 30 → 2026-12-04 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `279b3e823e4d` · [字段定义](../../DATASET.md)*

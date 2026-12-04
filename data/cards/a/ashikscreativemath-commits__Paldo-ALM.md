@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashikscreativemath-commits/Paldo-ALM 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-10", "2026-12-03"]
+    title "ashikscreativemath-commits/Paldo-ALM 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-12-04"]
     y-axis "stars" 21 --> 26
-    line [23, 22, 23, 25, 25]
+    line [22, 23, 25, 25]
 ```
 
-2026-10-31 23 → 2026-12-03 25（+2）
+2026-11-01 22 → 2026-12-04 25（+3）
 
 
 ---

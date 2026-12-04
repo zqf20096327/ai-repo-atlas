@@ -1,6 +1,6 @@
 # mrodobbe/chemperium
 
-⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mrodobbe/chemperium) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mrodobbe/chemperium) · 个人维护
 
 **面向化学研究者的分子性质深度学习预测工具包**
 
@@ -39,6 +39,18 @@
 
 > L8: Chemperium is a deep-learning toolkit for molecular property prediction, built on PyTorch and RDKit.
 > L10: on fingerprints, and ensembles of either, with hyperparameter optimisation through Optuna.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrodobbe/chemperium 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-03 12 → 2026-12-04 12（+0）
 
 
 ---

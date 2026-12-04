@@ -1,6 +1,6 @@
 # noah-chelednik/the-muser
 
-⭐ 20 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/noah-chelednik/the-muser) · [官网](https://huggingface.co/spaces/Ched-ai/the-muser) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/noah-chelednik/the-muser) · [官网](https://huggingface.co/spaces/Ched-ai/the-muser) · 个人维护
 
 **自然语言作曲的本地 AI 音乐生成工具：描述即出曲**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noah-chelednik/the-muser 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 14 --> 21
-    line [15, 17, 18, 19, 20, 20]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 14 --> 22
+    line [15, 17, 18, 19, 20, 21]
 ```
 
-2026-10-31 15 → 2026-12-03 20（+5）
+2026-11-01 15 → 2026-12-04 21（+6）
 
 
 ---

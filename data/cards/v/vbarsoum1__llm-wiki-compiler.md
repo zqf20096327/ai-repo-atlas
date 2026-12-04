@@ -46,12 +46,12 @@ Klore 把 PDF、网页、Markdown 等来源编译成结构化的 Obsidian 兼容
 ```mermaid
 xychart-beta
     title "vbarsoum1/llm-wiki-compiler 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 27（+0）
 
 
 ---

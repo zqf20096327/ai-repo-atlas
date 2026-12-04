@@ -1,6 +1,6 @@
 # aliyun/alibabacloud-rds-openapi-mcp-server
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server) · [官网](https://www.aliyun.com/product/rds) · 组织维护 · 中文 README
+⭐ 55 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server) · [官网](https://www.aliyun.com/product/rds) · 组织维护 · 中文 README
 
 **阿里云 RDS 的 MCP 服务器：通过 OpenAPI 与 SQL 工具管理数据库实例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aliyun/alibabacloud-rds-openapi-mcp-server 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-10-31 54 → 2026-12-03 54（+0）
+2026-11-01 54 → 2026-12-04 55（+1）
 
 
 ---

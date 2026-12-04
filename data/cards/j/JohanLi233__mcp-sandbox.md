@@ -1,6 +1,6 @@
 # JohanLi233/mcp-sandbox
 
-⭐ 39 · Python · Apache-2.0 · 推送 2025-12-19 · [GitHub](https://github.com/JohanLi233/mcp-sandbox) · [官网](http://www.mcpsandbox.xyz/) · 个人维护 · 中文 README
+⭐ 38 · Python · Apache-2.0 · 推送 2025-12-19 · [GitHub](https://github.com/JohanLi233/mcp-sandbox) · [官网](http://www.mcpsandbox.xyz/) · 个人维护 · 中文 README
 
 **供 LLM 安全执行 Python 代码的 Docker 沙箱 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JohanLi233/mcp-sandbox 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 37 --> 40
+    line [39, 38]
 ```
 
-2026-10-31 39 → 2026-12-03 39（+0）
+2026-11-01 39 → 2026-12-04 38（-1）
 
 
 ---

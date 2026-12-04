@@ -42,6 +42,18 @@
 > L169: ## AI that works with your library
 > L182: Chat, visual analysis, OCR and embeddings can use different providers. Enabling one does not automatically scan th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "janczakb/media-studio 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `afbad3bd7984` · [字段定义](../../DATASET.md)*

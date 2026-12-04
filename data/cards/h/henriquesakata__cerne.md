@@ -1,6 +1,6 @@
 # henriquesakata/cerne
 
-⭐ 7 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/henriquesakata/cerne) · [官网](https://www.youtube.com/@usecerne) · 个人维护
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/henriquesakata/cerne) · [官网](https://www.youtube.com/@usecerne) · 个人维护
 
 **为 AI agent 开发提供带生命周期的活文档工作流**
 
@@ -46,13 +46,13 @@ cerne 是一个面向 AI agent 协作开发的工程工作流 CLI：将功能、
 
 ```mermaid
 xychart-beta
-    title "henriquesakata/cerne 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-03"]
+    title "henriquesakata/cerne 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-12-03", "2026-12-04"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-11-16 4 → 2026-12-03 7（+3）
+2026-11-16 4 → 2026-12-04 7（+3）
 
 
 ---

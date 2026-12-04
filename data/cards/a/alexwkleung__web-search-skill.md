@@ -1,6 +1,6 @@
 # alexwkleung/web-search-skill
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/alexwkleung/web-search-skill) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/alexwkleung/web-search-skill) · 个人维护
 
 **为编码 agent 提供浏览器级网页搜索与页面读取的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexwkleung/web-search-skill 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-15", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-15", "2026-12-04"]
     y-axis "stars" 2 --> 7
     line [3, 4, 3, 6, 6]
 ```
 
-2026-10-29 3 → 2026-12-03 6（+3）
+2026-10-30 3 → 2026-12-04 6（+3）
 
 
 ---

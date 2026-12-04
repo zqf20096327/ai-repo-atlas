@@ -1,6 +1,6 @@
 # agenticenv/agent-sdk-go
 
-⭐ 69 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/agenticenv/agent-sdk-go) · [官网](https://docs.agenticenv.ai/) · 组织维护
+⭐ 70 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/agenticenv/agent-sdk-go) · [官网](https://docs.agenticenv.ai/) · 组织维护
 
 **Go 语言 AI agent 持久化执行 SDK：崩溃后恢复运行**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "agenticenv/agent-sdk-go 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 60 --> 70
-    line [62, 61, 63, 64, 66, 67, 68, 69]
+    title "agenticenv/agent-sdk-go 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 60 --> 71
+    line [62, 61, 63, 64, 66, 67, 68, 69, 70]
 ```
 
-2026-10-31 62 → 2026-12-03 69（+7）
+2026-11-01 62 → 2026-12-04 70（+8）
 
 
 ---

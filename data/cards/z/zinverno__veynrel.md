@@ -1,6 +1,6 @@
 # zinverno/veynrel
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护
 
 **Obsidian 笔记连接审阅、受控变更与间隔重复插件，AI 可选**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zinverno/veynrel 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-04"]
     y-axis "stars" 28 --> 35
     line [29, 30, 32, 34, 34]
 ```
 
-2026-10-31 29 → 2026-12-03 34（+5）
+2026-11-01 29 → 2026-12-04 34（+5）
 
 
 ---

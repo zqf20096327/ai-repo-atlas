@@ -42,6 +42,18 @@
 > L5: The project explores a practical alternative to generating a complete garment mesh from photographs: it maps capture
 > L97: The backend stores clothing metadata in MongoDB and serves uploaded textures from a local runtime directory. New cl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cosimo-curri/pulse-virtual-clothing-shop 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-03 6 → 2026-12-04 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `be05d85b2556` · [字段定义](../../DATASET.md)*

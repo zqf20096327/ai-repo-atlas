@@ -40,6 +40,18 @@ Encore 是一个 CLI 工具，把 Codex、Claude Code、Antigravity、WorkBuddy�
 > L1: Encore · Replay an AI Agent session to see how it worked and what it delivered.
 > L26: `—` means the source log format does not record that signal. Verified on every commit by `test/adapter-conformance.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "niracler/encore 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `8df607099f6f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # bzdvdn/speckeep
 
-⭐ 40 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
+⭐ 42 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
 
 **为 AI 编码代理提供基于纯文件的规格驱动开发流程与可追溯管理**
 
@@ -41,6 +41,18 @@
 > L10: **Strict, lightweight spec-driven development for coding agents.** `speckeep` keeps specs, plans, tasks, and tracea
 > L38: - **19 agent adapters** — Claude Code, Codex, Cursor, Copilot, OpenCode, aider, Amazon Q, Gemini, Jules, Cline, Dev
 > L82: Agent support is **skills-first**: `speckeep init --agents opencode,claude` lays a composite SpecKeep `sdd` skill p
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bzdvdn/speckeep 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 39 --> 43
+    line [40, 42]
+```
+
+2026-12-03 40 → 2026-12-04 42（+2）
 
 
 ---

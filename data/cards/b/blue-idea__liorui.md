@@ -1,6 +1,6 @@
 # blue-idea/liorui
 
-⭐ 9 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://github.com/blue-idea/liorui/releases) · 个人维护
+⭐ 13 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/blue-idea/liorui) · [官网](https://github.com/blue-idea/liorui/releases) · 个人维护
 
 **面向开发者的本地优先桌面 AI UI 原型生成器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "blue-idea/liorui 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 3 --> 10
-    line [4, 9]
+    title "blue-idea/liorui 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 14
+    line [4, 9, 13]
 ```
 
-2026-12-02 4 → 2026-12-03 9（+5）
+2026-12-02 4 → 2026-12-04 13（+9）
 
 
 ---

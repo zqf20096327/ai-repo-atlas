@@ -1,6 +1,6 @@
 # DikshitRJ/arkivector
 
-⭐ 4 · C · MIT · 推送 2026-11-13 · [GitHub](https://github.com/DikshitRJ/arkivector) · [官网](https://arkivector.dikshitrj.in) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-11-13 · [GitHub](https://github.com/DikshitRJ/arkivector) · [官网](https://arkivector.dikshitrj.in) · 个人维护
 
 **在 Arkiv 区块链上做向量检索的 pgvector 式引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DikshitRJ/arkivector 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-13 3 → 2026-12-03 4（+1）
+2026-11-13 3 → 2026-12-04 5（+2）
 
 
 ---

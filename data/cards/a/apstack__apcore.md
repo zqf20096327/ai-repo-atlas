@@ -1,6 +1,6 @@
 # apstack/apcore
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.aiperceivable.com/products/apcore/) · 组织维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
 
 **面向 Agent 与代码调用的模块治理框架：一次定义能力，全程管控调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apstack/apcore 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-02", "2026-12-04"]
+    y-axis "stars" 25 --> 35
+    line [26, 34]
 ```
 
-2026-12-02 26 → 2026-12-03 26（+0）
+2026-12-02 26 → 2026-12-04 34（+8）
 
 
 ---

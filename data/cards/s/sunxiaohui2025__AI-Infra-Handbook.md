@@ -1,6 +1,6 @@
 # sunxiaohui2025/AI-Infra-Handbook
 
-⭐ 81 · MDX · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/sunxiaohui2025/AI-Infra-Handbook) · [官网](https://ai-infra-handbook.sunxiaohui2022.workers.dev/) · 个人维护 · 中文 README
+⭐ 84 · MDX · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/sunxiaohui2025/AI-Infra-Handbook) · [官网](https://ai-infra-handbook.sunxiaohui2022.workers.dev/) · 个人维护 · 中文 README
 
 **面向工程师的 LLM 推理基础设施交互式课程（153 讲）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sunxiaohui2025/AI-Infra-Handbook 星数(近 14 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 88
-    line [6, 13, 38, 44, 47, 51, 55, 59, 62, 65, 66, 70, 74, 81]
+    title "sunxiaohui2025/AI-Infra-Handbook 星数(近 15 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 91
+    line [6, 13, 38, 44, 47, 51, 55, 59, 62, 65, 66, 70, 74, 81, 84]
 ```
 
-2026-11-18 6 → 2026-12-03 81（+75）
+2026-11-18 6 → 2026-12-04 84（+78）
 
 
 ---

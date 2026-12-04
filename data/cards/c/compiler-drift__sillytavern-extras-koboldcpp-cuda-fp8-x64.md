@@ -1,6 +1,6 @@
 # compiler-drift/sillytavern-extras-koboldcpp-cuda-fp8-x64
 
-⭐ 170 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/compiler-drift/sillytavern-extras-koboldcpp-cuda-fp8-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 便携包：打包 SillyTavern Extras 与 KoboldCPP CUDA 运行环境**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # M3-org/discord-summarizer
 
-⭐ 98 · Python · 推送 2025-12-07 · [GitHub](https://github.com/M3-org/discord-summarizer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用本地 LLM 分析 Discord 聊天导出并生成摘要的 Python 脚本**
 

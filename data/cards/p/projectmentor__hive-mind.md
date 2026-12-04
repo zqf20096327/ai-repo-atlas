@@ -1,6 +1,6 @@
 # projectmentor/hive-mind
 
-⭐ 75 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/projectmentor/hive-mind) · [官网](https://hivemind.projectmentor.org) · 组织维护
+⭐ 76 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/projectmentor/hive-mind) · [官网](https://hivemind.projectmentor.org) · 组织维护
 
 **AI agent 跨机共享记忆工具：多设备无服务器同步笔记**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "projectmentor/hive-mind 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 72 --> 76
-    line [73, 74, 75, 75]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 72 --> 77
+    line [73, 74, 75, 76]
 ```
 
-2026-10-31 73 → 2026-12-03 75（+2）
+2026-11-01 73 → 2026-12-04 76（+3）
 
 
 ---

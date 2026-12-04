@@ -1,6 +1,6 @@
 # watcher905/stable-diffusion-x4-upscaler-webui
 
-⭐ 177 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/watcher905/stable-diffusion-x4-upscaler-webui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 便携版 Stable Diffusion X4 放大器 WebUI 分发包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

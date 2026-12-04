@@ -1,6 +1,6 @@
 # cruzlxyz/livetalk
 
-⭐ 10 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/cruzlxyz/livetalk) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/cruzlxyz/livetalk) · 个人维护
 
 **为 Hermes agent 提供实时全双工语音对话的插件**
 
@@ -39,6 +39,18 @@ Hermes 桌面应用的 composer 迷你条插件，在单个弹窗中提供全双
 
 > L13: A composer mini-bar for the Hermes desktop app: a full-duplex voice session in one small popover. Small talk is ans
 > L19: ||**Gemini Live** (Google)|**ElevenLabs Realtime**|**Grok Voice** (xAI)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cruzlxyz/livetalk 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-03 10 → 2026-12-04 11（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dvelm/SCAIL-2-Unlimited-Video-Low-VRAM 星数(近 3 点)"
-    x-axis ["2026-10-20", "2026-11-25", "2026-12-03"]
+    title "dvelm/SCAIL-2-Unlimited-Video-Low-VRAM 星数(近 4 点)"
+    x-axis ["2026-10-21", "2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-10-20 10 → 2026-12-03 12（+2）
+2026-10-21 10 → 2026-12-04 12（+2）
 
 
 ---

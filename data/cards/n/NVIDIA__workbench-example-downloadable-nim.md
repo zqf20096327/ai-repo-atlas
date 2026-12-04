@@ -45,12 +45,12 @@ NVIDIA AI Workbench 官方示例项目：一个 Streamlit 聊天应用，可切�
 ```mermaid
 xychart-beta
     title "NVIDIA/workbench-example-downloadable-nim 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-03"]
+    x-axis ["2026-10-31", "2026-12-04"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-30 18 → 2026-12-03 18（+0）
+2026-10-31 18 → 2026-12-04 18（+0）
 
 
 ---

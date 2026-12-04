@@ -1,6 +1,6 @@
 # lyonzin/knowledge-rag
 
-⭐ 310 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lyonzin/knowledge-rag) · [官网](https://pypi.org/project/knowledge-rag/) · 个人维护
+⭐ 313 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lyonzin/knowledge-rag) · [官网](https://pypi.org/project/knowledge-rag/) · 个人维护
 
 **面向 MCP 客户端的本地 RAG 服务器：混合检索本地文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lyonzin/knowledge-rag 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 298 --> 311
-    line [300, 299, 300, 303, 305, 306, 308, 310]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 298 --> 314
+    line [299, 300, 303, 305, 306, 308, 310, 313]
 ```
 
-2026-10-31 300 → 2026-12-03 310（+10）
+2026-11-01 299 → 2026-12-04 313（+14）
 
 
 ---

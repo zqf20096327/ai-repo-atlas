@@ -46,12 +46,12 @@ Universal Intelligence（UIN）提出一套无框架的智能体协议，定义 
 ```mermaid
 xychart-beta
     title "spacehendrix/universal-intelligence 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-10-31 64 → 2026-12-03 64（+0）
+2026-11-01 64 → 2026-12-04 64（+0）
 
 
 ---

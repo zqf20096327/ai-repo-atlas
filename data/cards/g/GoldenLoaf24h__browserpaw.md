@@ -1,6 +1,6 @@
 # GoldenLoaf24h/browserpaw
 
-⭐ 43 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · 个人维护 · 中文 README
+⭐ 43 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/GoldenLoaf24h/browserpaw) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 CLI 控制日常 Chrome 浏览器的工具**
 
@@ -45,12 +45,12 @@ BrowserPaw 为具备 shell 能力的 AI Agent 提供对桌面 Chrome/Chromium �
 ```mermaid
 xychart-beta
     title "GoldenLoaf24h/browserpaw 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-04"]
     y-axis "stars" 36 --> 44
     line [37, 38, 37, 41, 43, 43]
 ```
 
-2026-10-31 37 → 2026-12-03 43（+6）
+2026-11-01 37 → 2026-12-04 43（+6）
 
 
 ---

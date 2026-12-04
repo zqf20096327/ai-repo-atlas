@@ -1,6 +1,6 @@
 # guadalupemary48528-gif/coregold-usdt-vcc-deepseek-founder-hybrid-llm-stack-billing-guide
 
-⭐ 94 · 推送 2026-11-25 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-usdt-vcc-deepseek-founder-hybrid-llm-stack-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 103 · 推送 2026-11-25 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-usdt-vcc-deepseek-founder-hybrid-llm-stack-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工具付费场景的 CoreGold 虚拟卡开通教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "guadalupemary48528-gif/coregold-usdt-vcc-deepseek-founder-hybrid-llm-stack-billing-guide 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 102
-    line [7, 20, 31, 48, 65, 94]
+    title "guadalupemary48528-gif/coregold-usdt-vcc-deepseek-founder-hybrid-llm-stack-billing-guide 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 112
+    line [7, 20, 31, 48, 65, 94, 103]
 ```
 
-2026-11-26 7 → 2026-12-03 94（+87）
+2026-11-26 7 → 2026-12-04 103（+96）
 
 
 ---

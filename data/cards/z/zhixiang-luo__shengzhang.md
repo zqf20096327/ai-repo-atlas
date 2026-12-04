@@ -45,13 +45,13 @@ Expo/React Native 开发的语音优先、本地优先个人记账应用：按�
 
 ```mermaid
 xychart-beta
-    title "zhixiang-luo/shengzhang 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-21", "2026-12-03"]
+    title "zhixiang-luo/shengzhang 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    line [5, 6, 7, 7]
 ```
 
-2026-10-31 5 → 2026-12-03 7（+2）
+2026-11-01 5 → 2026-12-04 7（+2）
 
 
 ---

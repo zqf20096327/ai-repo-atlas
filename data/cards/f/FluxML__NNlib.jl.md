@@ -1,6 +1,6 @@
 # FluxML/NNlib.jl
 
-⭐ 258 · Julia · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FluxML/NNlib.jl) · 组织维护
+⭐ 258 · Julia · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/FluxML/NNlib.jl) · 组织维护
 
 **Julia 神经网络基础函数库，供 Flux 等使用**
 
@@ -45,12 +45,12 @@ NNlib.jl 是一个 Julia 库，提供神经网络常用基础函数，包括 sof
 ```mermaid
 xychart-beta
     title "FluxML/NNlib.jl 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-04"]
     y-axis "stars" 257 --> 261
     line [259, 260, 259, 258, 258]
 ```
 
-2026-10-31 259 → 2026-12-03 258（-1）
+2026-11-01 259 → 2026-12-04 258（-1）
 
 
 ---

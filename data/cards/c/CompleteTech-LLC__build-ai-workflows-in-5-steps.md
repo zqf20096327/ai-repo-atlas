@@ -1,6 +1,6 @@
 # CompleteTech-LLC/build-ai-workflows-in-5-steps
 
-⭐ 17 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps) · 组织维护
 
 **教学笔记本：5 步法将目标图+源文档变成可执行 AI 工作流**
 
@@ -44,13 +44,13 @@ CompleteTech LLC 发布的 Jupyter 教学课程（29 个 cell），演示一套�
 
 ```mermaid
 xychart-beta
-    title "CompleteTech-LLC/build-ai-workflows-in-5-steps 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "CompleteTech-LLC/build-ai-workflows-in-5-steps 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 15 --> 18
-    line [16, 17, 16, 17, 17]
+    line [17, 16, 17, 17]
 ```
 
-2026-10-31 16 → 2026-12-03 17（+1）
+2026-11-01 17 → 2026-12-04 17（+0）
 
 
 ---

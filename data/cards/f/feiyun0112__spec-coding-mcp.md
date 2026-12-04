@@ -1,6 +1,6 @@
 # feiyun0112/spec-coding-mcp
 
-⭐ 50 · C# · MIT · 推送 2026-01-08 · [GitHub](https://github.com/feiyun0112/spec-coding-mcp) · 个人维护 · 中文 README
+⭐ 49 · C# · MIT · 推送 2026-01-08 · [GitHub](https://github.com/feiyun0112/spec-coding-mcp) · 个人维护 · 中文 README
 
 **为 AI IDE 提供规格驱动开发流程的 MCP Server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "feiyun0112/spec-coding-mcp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 48 --> 51
+    line [50, 49]
 ```
 
-2026-10-31 50 → 2026-12-03 50（+0）
+2026-11-01 50 → 2026-12-04 49（-1）
 
 
 ---

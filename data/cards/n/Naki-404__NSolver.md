@@ -1,6 +1,6 @@
 # Naki-404/NSolver
 
-⭐ 4 · JavaScript · 推送 2026-11-15 · [GitHub](https://github.com/Naki-404/NSolver) · [官网](https://github.com/Naki-404/NSolver) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 AI 自动作答 Coursera 与 Cisco NetAcad 测验的 Chrome 扩展**
 

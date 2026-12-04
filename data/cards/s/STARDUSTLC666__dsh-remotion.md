@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-remotion
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DeepSeek Harness 中的 React 视频创作插件工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-remotion 星数(近 10 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 37 --> 46
-    line [38, 39, 40, 41, 42, 43, 45, 44, 45, 45]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 37 --> 47
+    line [38, 39, 40, 41, 42, 43, 45, 44, 45, 46]
 ```
 
-2026-11-18 38 → 2026-12-03 45（+7）
+2026-11-18 38 → 2026-12-04 46（+8）
 
 
 ---

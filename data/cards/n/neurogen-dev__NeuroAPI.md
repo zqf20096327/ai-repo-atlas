@@ -1,6 +1,6 @@
 # neurogen-dev/NeuroAPI
 
-⭐ 1,316 · PowerShell · MIT · 推送 2026-10-03 · [GitHub](https://github.com/neurogen-dev/NeuroAPI) · [官网](https://neuroapi.host) · 组织维护
+⭐ 1,315 · PowerShell · MIT · 推送 2026-10-03 · [GitHub](https://github.com/neurogen-dev/NeuroAPI) · [官网](https://neuroapi.host) · 组织维护
 
 **将 Codex CLI 与 Claude Code 一键接入 NeuroAPI（俄 AI API）的安装器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neurogen-dev/NeuroAPI 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 1315 --> 1319
-    line [1317, 1316, 1317, 1318, 1317, 1318, 1317, 1318, 1317, 1316]
+    title "neurogen-dev/NeuroAPI 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 1314 --> 1319
+    line [1317, 1316, 1317, 1318, 1317, 1318, 1317, 1318, 1317, 1316, 1315]
 ```
 
-2026-10-31 1,317 → 2026-12-03 1,316（-1）
+2026-11-01 1,317 → 2026-12-04 1,315（-2）
 
 
 ---

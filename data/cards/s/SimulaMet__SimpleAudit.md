@@ -1,6 +1,6 @@
 # SimulaMet/SimpleAudit
 
-⭐ 35 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SimulaMet/SimpleAudit) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SimulaMet/SimpleAudit) · 组织维护
 
 **本地优先的多语言 AI 安全审计与红队测试框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SimulaMet/SimpleAudit 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-03"]
+    title "SimulaMet/SimpleAudit 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04"]
     y-axis "stars" 28 --> 36
-    line [31, 29, 31, 32, 33, 34, 35]
+    line [31, 29, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-10-31 31 → 2026-12-03 35（+4）
+2026-11-01 31 → 2026-12-04 35（+4）
 
 
 ---

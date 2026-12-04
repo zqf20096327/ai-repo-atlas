@@ -1,6 +1,6 @@
 # mikenguyen13/data_analysis
 
-⭐ 101 · TeX · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mikenguyen13/data_analysis) · [官网](https://bookdown.org/mike/data_analysis/) · 个人维护
+⭐ 101 · TeX · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/mikenguyen13/data_analysis) · [官网](https://bookdown.org/mike/data_analysis/) · 个人维护
 
 **面向零基础读者的数据分析/因果推断 R 语言开源教材**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikenguyen13/data_analysis 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "mikenguyen13/data_analysis 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 98 --> 102
-    line [100, 101, 99, 101, 101]
+    line [101, 99, 101, 101]
 ```
 
-2026-10-31 100 → 2026-12-03 101（+1）
+2026-11-01 101 → 2026-12-04 101（+0）
 
 
 ---

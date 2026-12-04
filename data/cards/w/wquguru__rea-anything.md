@@ -1,6 +1,6 @@
 # wquguru/rea-anything
 
-⭐ 51 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wquguru/rea-anything) · [官网](https://rea.wqu.guru) · 个人维护 · 中文 README
+⭐ 55 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wquguru/rea-anything) · [官网](https://rea.wqu.guru) · 个人维护 · 中文 README
 
 **上传应用的静态逆向分析平台，产出带出处的架构与权限图谱**
 
@@ -40,6 +40,18 @@
 
 > L5:  拖入应用，几分钟生成架构、外联与权限图谱。只读分析，不运行。
 > L16: 平台在一次性沙箱中使用 rea（Ghidra + JADX）与 DeepSeek 模型对上传文件做**静态分析**，发现实时呈现在图谱上。结果默认私有，可由上传者主动公开分享。仅供学习与安全研究参考。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wquguru/rea-anything 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 50 --> 56
+    line [51, 55]
+```
+
+2026-12-03 51 → 2026-12-04 55（+4）
 
 
 ---

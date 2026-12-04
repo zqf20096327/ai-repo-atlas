@@ -45,12 +45,12 @@ Elixir 语言的 HTML 转 Markdown 库，面向内容提取场景：自动过滤
 ```mermaid
 xychart-beta
     title "agoodway/html2markdown 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-10-31 39 → 2026-12-03 39（+0）
+2026-11-01 39 → 2026-12-04 39（+0）
 
 
 ---

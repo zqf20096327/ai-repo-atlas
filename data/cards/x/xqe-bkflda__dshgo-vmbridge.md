@@ -41,6 +41,18 @@ DSH Go 手机 App 的本地插件，运行在 DSH 的 proot Ubuntu 环境中，�
 > L22: 插件跑在 DSH 的 proot 环境里，通过 `adb` 驱动那台虚拟机，把这些能力注册成 AI 可以直接调用的工具。
 > L99: ## 工具清单（22 个）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xqe-bkflda/dshgo-vmbridge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `521abc493765` · [字段定义](../../DATASET.md)*

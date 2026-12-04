@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-opus-5.5
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/sandbase-lab/awesome-opus-5.5) · [官网](https://www.sandbase.ai/lab/ai-videos/opus-5-5) · 组织维护 · 中文 README
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/sandbase-lab/awesome-opus-5.5) · [官网](https://www.sandbase.ai/lab/ai-videos/opus-5-5) · 组织维护 · 中文 README
 
 **Claude Opus 5.5 生成作品策展清单：视频、提示词与教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sandbase-lab/awesome-opus-5.5 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03"]
+    title "sandbase-lab/awesome-opus-5.5 星数(近 12 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 3 --> 22
-    line [6, 7, 4, 11, 13, 14, 15, 16, 18, 19, 21]
+    line [6, 7, 4, 11, 13, 14, 15, 16, 18, 19, 21, 21]
 ```
 
-2026-10-31 6 → 2026-12-03 21（+15）
+2026-11-01 6 → 2026-12-04 21（+15）
 
 
 ---

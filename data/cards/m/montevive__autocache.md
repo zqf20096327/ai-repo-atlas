@@ -1,6 +1,6 @@
 # montevive/autocache
 
-⭐ 177 · Go · MIT · 推送 2026-02-02 · [GitHub](https://github.com/montevive/autocache) · [官网](https://montevive.ai) · 个人维护
+⭐ 176 · Go · MIT · 推送 2026-02-02 · [GitHub](https://github.com/montevive/autocache) · [官网](https://montevive.ai) · 个人维护
 
 **给 Anthropic API 用户的透明缓存代理：自动注入 prompt 缓存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "montevive/autocache 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 176 --> 179
-    line [178, 177, 177]
+    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 175 --> 179
+    line [178, 177, 176]
 ```
 
-2026-10-31 178 → 2026-12-03 177（-1）
+2026-11-01 178 → 2026-12-04 176（-2）
 
 
 ---

@@ -40,6 +40,18 @@ KOLONİ 在本机将 Claude Code、Codex、GitHub Copilot CLI、agy 及本地 ll
 > L18: KOLONİ runs Claude Code, Codex, GitHub Copilot CLI and agy, plus a local llama.cpp server or
 > L19: any OpenAI-compatible API, side by side in one chat with a canvas. The Orchestrator hands parts of the job to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flyingriverhorse/Koloni 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `6b714474035a` · [字段定义](../../DATASET.md)*

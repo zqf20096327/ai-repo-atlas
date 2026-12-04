@@ -1,6 +1,6 @@
 # SuyashMore/MevonAI-Speech-Emotion-Recognition
 
-⭐ 183 · C · MIT · 推送 2026-08-09 · [GitHub](https://github.com/SuyashMore/MevonAI-Speech-Emotion-Recognition) · [官网](https://colab.research.google.com/github/SuyashMore/MevonAI-Speech-Emotion-Recognition/blob/master/src/notebooks/Emotion_Recognition_Demo.ipynb) · 个人维护
+⭐ 182 · C · MIT · 推送 2026-08-09 · [GitHub](https://github.com/SuyashMore/MevonAI-Speech-Emotion-Recognition) · [官网](https://colab.research.google.com/github/SuyashMore/MevonAI-Speech-Emotion-Recognition/blob/master/src/notebooks/Emotion_Recognition_Demo.ipynb) · 个人维护
 
 **多说话人音频情感识别工具：分离说话人并预测情感**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SuyashMore/MevonAI-Speech-Emotion-Recognition 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 182 --> 184
-    line [183, 183]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 181 --> 184
+    line [183, 182]
 ```
 
-2026-10-31 183 → 2026-12-03 183（+0）
+2026-11-01 183 → 2026-12-04 182（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tencentmusic/jugg
 
-⭐ 595 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
+⭐ 599 · Java · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
 
 **Android 开发者的秒级增量编译与热重载 IDE 插件**
 
@@ -39,6 +39,18 @@
 
 > L19: **Jugg** is an open-source **Android Studio plugin** developed by the Tencent Music engineering team designed for *
 > L37: - 🤖 **AI Agent & CLI Integration**: Built-in MCP server, CLI, and Agent Skills (`jugg-android-dev-loop`) to automat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tencentmusic/jugg 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 594 --> 600
+    line [595, 599]
+```
+
+2026-12-03 595 → 2026-12-04 599（+4）
 
 
 ---

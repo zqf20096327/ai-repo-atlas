@@ -1,6 +1,6 @@
 # johnsonbuilds/sunagent
 
-⭐ 10 · Shell · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/johnsonbuilds/sunagent) · [官网](https://getclawcloud.com/sunagent) · 个人维护
+⭐ 10 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/johnsonbuilds/sunagent) · [官网](https://getclawcloud.com/sunagent) · 个人维护
 
 **面向开发者的可模块化实验 AI Agent 运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "johnsonbuilds/sunagent 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

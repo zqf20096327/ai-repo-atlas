@@ -45,12 +45,12 @@ PipesHub 官方的本地/远程 MCP 服务器组件包，通过 Streamable HTTP 
 ```mermaid
 xychart-beta
     title "pipeshub-ai/mcp-server 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-31 17 → 2026-12-03 17（+0）
+2026-11-01 17 → 2026-12-04 17（+0）
 
 
 ---

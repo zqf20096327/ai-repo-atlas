@@ -1,6 +1,6 @@
 # ChenDarYen/NitroFusion2
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ChenDarYen/NitroFusion2) · [官网](https://chendaryen.github.io/NitroFusion2.github.io/) · 组织维护
+⭐ 75 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ChenDarYen/NitroFusion2) · [官网](https://chendaryen.github.io/NitroFusion2.github.io/) · 组织维护
 
 **1–2 步文生图扩散模型，将对抗损失施加于 MMDiT 文本流**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChenDarYen/NitroFusion2 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 38 --> 75
-    line [41, 57, 59, 61, 63, 65, 68, 69, 70, 71, 72]
+    title "ChenDarYen/NitroFusion2 星数(近 12 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 38 --> 78
+    line [41, 57, 59, 61, 63, 65, 68, 69, 70, 71, 72, 75]
 ```
 
-2026-11-08 41 → 2026-12-03 72（+31）
+2026-11-08 41 → 2026-12-04 75（+34）
 
 
 ---

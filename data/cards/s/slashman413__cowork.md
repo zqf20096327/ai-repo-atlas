@@ -1,6 +1,6 @@
 # slashman413/cowork
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/slashman413/cowork) · [官网](https://slashmantools.us/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/slashman413/cowork) · [官网](https://slashmantools.us/) · 个人维护
 
 **给多 agent CLI 用户的自托管任务队列与 MCP 控制面**
 
@@ -41,6 +41,18 @@
 > L36: **Cowork solves this in one command.** It is an open-source control plane that connects all your coding agents into
 > L4: **Self-hosted MCP server & Web Dashboard with auto-fallback chains, remote fleet execution, and zero-database storag
 > L120: One self-hosted **Cowork hub** (MCP server + dark web dashboard + task inbox, plain
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "slashman413/cowork 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
 
 
 ---

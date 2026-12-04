@@ -1,6 +1,6 @@
 # frankzch/ai-news-brief
 
-⭐ 30 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/frankzch/ai-news-brief) · [官网](https://inbrief.info) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/frankzch/ai-news-brief) · [官网](https://inbrief.info) · 个人维护 · 中文 README
 
 **自托管的 AI 新闻聚合引擎：370+ 来源生成中英双语日报**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "frankzch/ai-news-brief 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 20 --> 31
-    line [21, 23, 24, 25, 26, 27, 30]
+    title "frankzch/ai-news-brief 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 20 --> 32
+    line [21, 23, 24, 25, 26, 27, 30, 31]
 ```
 
-2026-10-31 21 → 2026-12-03 30（+9）
+2026-11-01 21 → 2026-12-04 31（+10）
 
 
 ---

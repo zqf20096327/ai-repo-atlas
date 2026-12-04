@@ -1,6 +1,6 @@
 # SauravP97/ai-engineering-primer
 
-⭐ 63 · MIT · 推送 2026-07-31 · [GitHub](https://github.com/SauravP97/ai-engineering-primer) · [官网](https://www.youtube.com/playlist?list=PLIYs6sQc6OTo) · 个人维护
+⭐ 64 · MIT · 推送 2026-07-31 · [GitHub](https://github.com/SauravP97/ai-engineering-primer) · [官网](https://www.youtube.com/playlist?list=PLIYs6sQc6OTo) · 个人维护
 
 **面向学习者的 AI 工程视频课程：Agentic AI、RAG 与 LLM 微调**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SauravP97/ai-engineering-primer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-10-31 63 → 2026-12-03 63（+0）
+2026-11-01 63 → 2026-12-04 64（+1）
 
 
 ---

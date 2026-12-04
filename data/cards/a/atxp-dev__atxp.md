@@ -1,6 +1,6 @@
 # atxp-dev/atxp
 
-⭐ 47 · TypeScript · MIT · 推送 2026-03-03 · [GitHub](https://github.com/atxp-dev/atxp) · [官网](https://atxp.ai) · 组织维护
+⭐ 48 · TypeScript · MIT · 推送 2026-03-03 · [GitHub](https://github.com/atxp-dev/atxp) · [官网](https://atxp.ai) · 组织维护
 
 **给 AI agent 提供钱包/邮箱/电话与付费 MCP 工具的支付基础设施**
 
@@ -45,12 +45,12 @@ ATXP（Agent Transaction Protocol）以标准 MCP 服务器形式运行，让 AI
 ```mermaid
 xychart-beta
     title "atxp-dev/atxp 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47, 47]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 44 --> 49
+    line [45, 46, 47, 48]
 ```
 
-2026-10-31 45 → 2026-12-03 47（+2）
+2026-11-01 45 → 2026-12-04 48（+3）
 
 
 ---

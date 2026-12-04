@@ -1,6 +1,6 @@
 # 1nn0k3sh4/GigaChat-Prompt-Jailbreak
 
-⭐ 31 · MIT · 推送 2025-12-27 · [GitHub](https://github.com/1nn0k3sh4/GigaChat-Prompt-Jailbreak) · 个人维护
+⭐ 30 · MIT · 推送 2025-12-27 · [GitHub](https://github.com/1nn0k3sh4/GigaChat-Prompt-Jailbreak) · 个人维护
 
 **GigaChat 内容过滤器绕过漏洞的技术研究报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1nn0k3sh4/GigaChat-Prompt-Jailbreak 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 28 --> 32
-    line [30, 29, 31, 31]
+    line [30, 29, 31, 30]
 ```
 
-2026-10-31 30 → 2026-12-03 31（+1）
+2026-11-01 30 → 2026-12-04 30（+0）
 
 
 ---

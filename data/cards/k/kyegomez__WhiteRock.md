@@ -46,12 +46,12 @@ WhiteRock 是一个以 Python 包（pip3 install whiterock）形式提供的自�
 ```mermaid
 xychart-beta
     title "kyegomez/WhiteRock 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-12-04"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-10-31 44 → 2026-12-03 45（+1）
+2026-11-01 44 → 2026-12-04 45（+1）
 
 
 ---

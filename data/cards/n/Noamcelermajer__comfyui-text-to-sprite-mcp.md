@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Noamcelermajer/comfyui-text-to-sprite-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "Noamcelermajer/comfyui-text-to-sprite-mcp 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-02 4 → 2026-12-03 5（+1）
+2026-12-02 4 → 2026-12-04 5（+1）
 
 
 ---

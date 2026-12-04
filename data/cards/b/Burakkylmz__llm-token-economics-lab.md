@@ -1,6 +1,6 @@
 # Burakkylmz/llm-token-economics-lab
 
-⭐ 23 · Python · 推送 2026-11-17 · [GitHub](https://github.com/Burakkylmz/llm-token-economics-lab) · 个人维护
+⭐ 24 · Python · 推送 2026-11-17 · [GitHub](https://github.com/Burakkylmz/llm-token-economics-lab) · 个人维护
 
 **面向学习者的 LLM 工程实验集：token 成本与 API 性能实测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Burakkylmz/llm-token-economics-lab 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-08", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 14 --> 24
-    line [15, 17, 18, 22, 23, 23]
+    title "Burakkylmz/llm-token-economics-lab 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-08", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 16 --> 25
+    line [17, 18, 22, 23, 24]
 ```
 
-2026-10-29 15 → 2026-12-03 23（+8）
+2026-10-30 17 → 2026-12-04 24（+7）
 
 
 ---

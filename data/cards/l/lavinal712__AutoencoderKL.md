@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lavinal712/AutoencoderKL 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "lavinal712/AutoencoderKL 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 91 --> 94
-    line [92, 93]
+    line [92, 93, 93]
 ```
 
-2026-10-31 92 → 2026-12-03 93（+1）
+2026-11-01 92 → 2026-12-04 93（+1）
 
 
 ---

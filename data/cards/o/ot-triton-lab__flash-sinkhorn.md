@@ -1,6 +1,6 @@
 # ot-triton-lab/flash-sinkhorn
 
-⭐ 227 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ot-triton-lab/flash-sinkhorn) · [官网](https://arxiv.org/abs/2602.03067) · 组织维护
+⭐ 228 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ot-triton-lab/flash-sinkhorn) · [官网](https://arxiv.org/abs/2602.03067) · 组织维护
 
 **面向 GPU 的熵正则最优传输库，无需存储成对代价矩阵**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ot-triton-lab/flash-sinkhorn 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-14", "2026-12-03"]
-    y-axis "stars" 225 --> 228
-    line [226, 227, 227]
+    x-axis ["2026-11-01", "2026-11-14", "2026-12-04"]
+    y-axis "stars" 225 --> 229
+    line [226, 227, 228]
 ```
 
-2026-10-31 226 → 2026-12-03 227（+1）
+2026-11-01 226 → 2026-12-04 228（+2）
 
 
 ---

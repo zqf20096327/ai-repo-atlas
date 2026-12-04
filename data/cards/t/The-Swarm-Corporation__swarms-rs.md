@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/swarms-rs
 
-⭐ 200 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/The-Swarm-Corporation/swarms-rs) · [官网](https://docs.rs/swarms-rs/latest/swarms_rs/) · 组织维护
+⭐ 201 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/The-Swarm-Corporation/swarms-rs) · [官网](https://docs.rs/swarms-rs/latest/swarms_rs/) · 组织维护
 
 **Rust 编写的多 Agent 编排框架，供开发者构建 LLM Agent 系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/swarms-rs 星数(近 12 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 184 --> 201
-    line [189, 191, 185, 193, 194, 195, 196, 197, 198, 199, 200, 200]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 184 --> 202
+    line [189, 191, 185, 193, 194, 195, 196, 197, 198, 199, 200, 201]
 ```
 
-2026-10-31 189 → 2026-12-03 200（+11）
+2026-11-01 189 → 2026-12-04 201（+12）
 
 
 ---

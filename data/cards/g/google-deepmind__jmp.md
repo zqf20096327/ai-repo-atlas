@@ -1,6 +1,6 @@
 # google-deepmind/jmp
 
-⭐ 214 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/google-deepmind/jmp) · 组织维护
+⭐ 215 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/google-deepmind/jmp) · 组织维护
 
 **JAX 混合精度训练库：提供精度策略与损失缩放抽象**
 
@@ -45,12 +45,12 @@ DeepMind JAX 生态的混合精度训练库，通过两个抽象（Policy 与 Lo
 ```mermaid
 xychart-beta
     title "google-deepmind/jmp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 213 --> 215
-    line [214, 214]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 213 --> 216
+    line [214, 215]
 ```
 
-2026-10-31 214 → 2026-12-03 214（+0）
+2026-11-01 214 → 2026-12-04 215（+1）
 
 
 ---

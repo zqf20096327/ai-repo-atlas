@@ -1,6 +1,6 @@
 # tensorflow/mlir-hlo
 
-⭐ 422 · MLIR · 推送 2026-02-24 · [GitHub](https://github.com/tensorflow/mlir-hlo) · 组织维护
+⭐ 423 · MLIR · 推送 2026-02-24 · [GitHub](https://github.com/tensorflow/mlir-hlo) · 组织维护
 
 **基于 MLIR 的 HLO 编译器项目（已弃用，迁移至 openxla/xla）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tensorflow/mlir-hlo 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 419 --> 423
-    line [420, 421, 422]
+    title "tensorflow/mlir-hlo 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 419 --> 424
+    line [420, 421, 422, 423]
 ```
 
-2026-10-31 420 → 2026-12-03 422（+2）
+2026-11-01 420 → 2026-12-04 423（+3）
 
 
 ---

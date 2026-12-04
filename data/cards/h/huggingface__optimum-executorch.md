@@ -45,13 +45,13 @@ Hugging Face 官方维护的模型导出与部署工具：将 Transformers 模�
 
 ```mermaid
 xychart-beta
-    title "huggingface/optimum-executorch 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "huggingface/optimum-executorch 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 140 --> 143
-    line [141, 142, 141, 142]
+    line [141, 142, 141, 142, 142]
 ```
 
-2026-10-31 141 → 2026-12-03 142（+1）
+2026-11-01 141 → 2026-12-04 142（+1）
 
 
 ---

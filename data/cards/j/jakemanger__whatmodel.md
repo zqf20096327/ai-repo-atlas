@@ -1,6 +1,6 @@
 # jakemanger/whatmodel
 
-⭐ 53 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/jakemanger/whatmodel) · [官网](https://whatmodel.sh) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/jakemanger/whatmodel) · [官网](https://whatmodel.sh) · 个人维护
 
 **按基准得分、价格和内存给可运行 AI 模型排名的公开榜单**
 
@@ -45,12 +45,12 @@ whatmodel.sh 是一个公开的 AI 模型排行榜：对约 910 个模型按 37,
 ```mermaid
 xychart-beta
     title "jakemanger/whatmodel 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 36 --> 54
-    line [45, 37, 49, 51, 52, 53, 53]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 36 --> 55
+    line [45, 37, 49, 51, 52, 53, 54]
 ```
 
-2026-10-31 45 → 2026-12-03 53（+8）
+2026-11-01 45 → 2026-12-04 54（+9）
 
 
 ---

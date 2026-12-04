@@ -41,6 +41,18 @@ NeoGraph 提供 C++20 与 Python（PyPI wheel）双语言接口的图工作流�
 > L15: The same engine is available from C++ and from Python (`pip install neograph-engine`). Optional components add mode
 > L19: - Python and C++ developers who build agent or pipeline workflows with explicit state: loops, branches, parallel fa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fox1245/NeoGraph 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-03 13 → 2026-12-04 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `96671f0a75a2` · [字段定义](../../DATASET.md)*

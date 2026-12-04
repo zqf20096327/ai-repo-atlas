@@ -45,12 +45,12 @@ life2vec 论文（Using Sequences of Life-events to Predict Human Lives）模型
 ```mermaid
 xychart-beta
     title "carlomarxdk/life2vec-light 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-14", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-14", "2026-11-26", "2026-12-04"]
     y-axis "stars" 56 --> 61
     line [57, 58, 59, 60, 60]
 ```
 
-2026-10-31 57 → 2026-12-03 60（+3）
+2026-11-01 57 → 2026-12-04 60（+3）
 
 
 ---

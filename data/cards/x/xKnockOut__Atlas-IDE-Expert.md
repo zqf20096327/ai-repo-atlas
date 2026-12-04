@@ -1,6 +1,6 @@
 # xKnockOut/Atlas-IDE-Expert
 
-⭐ 13 · Pascal · MIT · 推送 2026-12-02 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
+⭐ 16 · Pascal · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
 
 **给 Delphi 开发者的 RAD Studio 插件：代码分析、补全与 MCP 接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xKnockOut/Atlas-IDE-Expert 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 7 --> 14
-    line [8, 10, 11, 13]
+    title "xKnockOut/Atlas-IDE-Expert 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 7 --> 17
+    line [8, 10, 11, 13, 16]
 ```
 
-2026-11-22 8 → 2026-12-03 13（+5）
+2026-11-22 8 → 2026-12-04 16（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # IMLIULIAN/zeromem
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/IMLIULIAN/zeromem) · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/IMLIULIAN/zeromem) · 个人维护 · 中文 README
 
 **面向 Qwen3.5-4B-Memory-V2 的零依赖本地 LLM 记忆引擎**
 
@@ -47,12 +47,12 @@ ZeroMem 是一个仅依赖 Python 3.9+ 标准库的本地记忆引擎，为开�
 ```mermaid
 xychart-beta
     title "IMLIULIAN/zeromem 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 2 --> 10
-    line [3, 7, 9, 9]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 2 --> 11
+    line [3, 7, 9, 10]
 ```
 
-2026-11-25 3 → 2026-12-03 9（+6）
+2026-11-25 3 → 2026-12-04 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # beiming183-cloud/industrial-product-design-gbt
 
-⭐ 13 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/beiming183-cloud/industrial-product-design-gbt) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/beiming183-cloud/industrial-product-design-gbt) · 个人维护 · 中文 README
 
 **面向 Codex 的工业产品设计 Skill：从设计意图到 GB/T 交付**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beiming183-cloud/industrial-product-design-gbt 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 9 --> 14
-    line [12, 10, 12, 13, 13]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 9 --> 15
+    line [12, 10, 12, 13, 14]
 ```
 
-2026-10-31 12 → 2026-12-03 13（+1）
+2026-11-01 12 → 2026-12-04 14（+2）
 
 
 ---

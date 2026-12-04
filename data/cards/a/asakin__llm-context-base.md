@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "asakin/llm-context-base 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "asakin/llm-context-base 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 73 --> 76
-    line [74, 75]
+    line [74, 75, 75]
 ```
 
-2026-10-31 74 → 2026-12-03 75（+1）
+2026-11-01 74 → 2026-12-04 75（+1）
 
 
 ---

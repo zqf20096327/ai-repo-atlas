@@ -1,6 +1,6 @@
 # byte5ai/idaria
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/byte5ai/idaria) · [官网](https://idaria.ai) · 组织维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/byte5ai/idaria) · [官网](https://idaria.ai) · 组织维护
 
 **自托管的多人多智能体运行平台：团队自建自审计 Agent 团队**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "byte5ai/idaria 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-30", "2026-12-04"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-30 32 → 2026-12-03 32（+0）
+2026-11-30 32 → 2026-12-04 32（+0）
 
 
 ---

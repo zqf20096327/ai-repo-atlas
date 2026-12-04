@@ -44,12 +44,12 @@ Krita 的 Python 插件，调用 BriaAI 的背景去除 API 处理选定图层�
 ```mermaid
 xychart-beta
     title "agoulddesign/krita-bg-remove-bria 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-31 19 → 2026-12-03 19（+0）
+2026-11-01 19 → 2026-12-04 19（+0）
 
 
 ---

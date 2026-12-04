@@ -1,6 +1,6 @@
 # serversathome/homelabhero
 
-⭐ 110 · Shell · 推送 2026-10-23 · [GitHub](https://github.com/serversathome/homelabhero) · 组织维护
+⭐ 110 · Shell · 推送 2026-12-02 · [GitHub](https://github.com/serversathome/homelabhero) · 组织维护
 
 **把 LXC 装成 AI 家庭实验室控制中心：装 Claude Code 并代理凭据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "serversathome/homelabhero 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04"]
     y-axis "stars" 101 --> 111
     line [104, 102, 105, 107, 109, 110, 110]
 ```
 
-2026-10-31 104 → 2026-12-03 110（+6）
+2026-11-01 104 → 2026-12-04 110（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # ryasrk/llm.asm
 
-⭐ 3 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ryasrk/llm.asm) · 个人维护
+⭐ 6 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ryasrk/llm.asm) · 个人维护
 
 **给底层/嵌入式开发者用汇编实现的大模型推理引擎**
 
@@ -40,6 +40,18 @@
 > L12: > inference engine (`01`) and an **OpenAI-compatible server**. Bugs in the GPU parts belong
 > L17: Hand-written PTX kernels, driven from NASM through the CUDA **driver** API (`libcuda.so.1`). There is no
 > L32: - **Server** (`scripts/server.py`): `/v1/chat/completions` and `/v1/responses`, streaming, tool calls,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ryasrk/llm.asm 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-03 3 → 2026-12-04 6（+3）
 
 
 ---

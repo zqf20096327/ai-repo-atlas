@@ -1,6 +1,6 @@
 # Ryrahul/session-relay
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Ryrahul/session-relay) · [官网](https://relay.rahulweb.online) · 个人维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Ryrahul/session-relay) · [官网](https://relay.rahulweb.online) · 个人维护
 
 **让团队在多个 AI 编码代理间共享与接续会话的工具**
 
@@ -44,13 +44,13 @@ Session Relay 通过 /share 与 /pickup 命令在 Claude Code、Codex、OpenCode
 
 ```mermaid
 xychart-beta
-    title "Ryrahul/session-relay 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 3 --> 11
-    line [5, 6, 4, 7, 8, 9, 10, 10]
+    title "Ryrahul/session-relay 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 3 --> 12
+    line [6, 4, 7, 8, 9, 10, 11]
 ```
 
-2026-10-31 5 → 2026-12-03 10（+5）
+2026-11-01 6 → 2026-12-04 11（+5）
 
 
 ---

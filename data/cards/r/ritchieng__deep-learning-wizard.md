@@ -1,6 +1,6 @@
 # ritchieng/deep-learning-wizard
 
-⭐ 880 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ritchieng/deep-learning-wizard) · [官网](https://www.deeplearningwizard.com/) · 个人维护
+⭐ 881 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ritchieng/deep-learning-wizard) · [官网](https://www.deeplearningwizard.com/) · 个人维护
 
 **深度学习教程仓库：PyTorch/RAG/HPC 容器等课程笔记与代码**
 
@@ -45,12 +45,12 @@ Deep Learning Wizard 网站的开源教程材料仓库，收录 notebooks 与 mk
 ```mermaid
 xychart-beta
     title "ritchieng/deep-learning-wizard 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-04"]
     y-axis "stars" 876 --> 882
-    line [877, 880, 878, 881, 880, 880]
+    line [877, 880, 878, 881, 880, 881]
 ```
 
-2026-10-31 877 → 2026-12-03 880（+3）
+2026-11-01 877 → 2026-12-04 881（+4）
 
 
 ---

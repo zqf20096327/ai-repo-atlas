@@ -1,6 +1,6 @@
 # Moonweave-AI/virea
 
-⭐ 32 · Python · 推送 2026-10-13 · [GitHub](https://github.com/Moonweave-AI/virea) · 组织维护 · 中文 README
+⭐ 33 · Python · 推送 2026-10-13 · [GitHub](https://github.com/Moonweave-AI/virea) · 组织维护 · 中文 README
 
 **给虚拟形象开发者的具身动作生成运行时：语言/语音/动作驱动 VRM 与 VRChat 虚拟形象**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Moonweave-AI/virea 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 25 --> 33
-    line [27, 26, 30, 31, 32]
+    title "Moonweave-AI/virea 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 25 --> 34
+    line [27, 26, 30, 31, 32, 33]
 ```
 
-2026-10-31 27 → 2026-12-03 32（+5）
+2026-11-01 27 → 2026-12-04 33（+6）
 
 
 ---

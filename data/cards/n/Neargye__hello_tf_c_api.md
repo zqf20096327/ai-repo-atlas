@@ -1,6 +1,6 @@
 # Neargye/hello_tf_c_api
 
-⭐ 471 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Neargye/hello_tf_c_api) · 个人维护
+⭐ 470 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Neargye/hello_tf_c_api) · 个人维护
 
 **TensorFlow C API 的跨平台 C/C++ 示例集与小型辅助库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Neargye/hello_tf_c_api 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 470 --> 474
-    line [472, 473, 472, 471, 471]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-20", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 469 --> 474
+    line [472, 473, 472, 471, 470]
 ```
 
-2026-10-31 472 → 2026-12-03 471（-1）
+2026-11-01 472 → 2026-12-04 470（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mofa-org/mofa
 
-⭐ 304 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/mofa-org/mofa) · [官网](https://mofa.ai) · 组织维护 · 中文 README
+⭐ 305 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/mofa-org/mofa) · [官网](https://mofa.ai) · 组织维护 · 中文 README
 
 **面向企业的 Agent 运行时与计费计量一体化 LLM 基础设施**
 
@@ -46,12 +46,12 @@ MoFA（Modular Framework for Agents）以 Rust 微内核为核心，通过 UniFF
 ```mermaid
 xychart-beta
     title "mofa-org/mofa 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 298 --> 305
-    line [299, 300, 302, 303, 304, 304]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 298 --> 306
+    line [299, 300, 302, 303, 304, 305]
 ```
 
-2026-11-22 299 → 2026-12-03 304（+5）
+2026-11-22 299 → 2026-12-04 305（+6）
 
 
 ---

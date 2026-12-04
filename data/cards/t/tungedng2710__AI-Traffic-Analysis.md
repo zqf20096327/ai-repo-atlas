@@ -1,6 +1,6 @@
 # tungedng2710/AI-Traffic-Analysis
 
-⭐ 38 · Python · 推送 2026-07-26 · [GitHub](https://github.com/tungedng2710/AI-Traffic-Analysis) · 个人维护
+⭐ 39 · Python · 推送 2026-07-26 · [GitHub](https://github.com/tungedng2710/AI-Traffic-Analysis) · 个人维护
 
 **交通监控与车牌识别系统：YOLO 检测 + PaddleOCR 识别**
 
@@ -46,12 +46,12 @@ TrafficCam 是一套车牌识别（ALPR）与交通监控系统，由 FastAPI RE
 ```mermaid
 xychart-beta
     title "tungedng2710/AI-Traffic-Analysis 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 36 --> 39
-    line [38, 37, 38, 38]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 36 --> 40
+    line [38, 37, 38, 39]
 ```
 
-2026-10-31 38 → 2026-12-03 38（+0）
+2026-11-01 38 → 2026-12-04 39（+1）
 
 
 ---

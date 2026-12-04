@@ -40,6 +40,18 @@
 > L3: Agent skills for free use. Each skill lives in its own folder under
 > L11: |`pict-pairwise-testing`|Designs pairwise (all-pairs) and n-way combinatorial test cases with Microsoft PICT. It tu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "radekBednarik/skills 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `6cfacfcae8b6` · [字段定义](../../DATASET.md)*

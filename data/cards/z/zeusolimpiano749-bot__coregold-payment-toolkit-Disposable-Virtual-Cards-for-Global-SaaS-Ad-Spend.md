@@ -1,6 +1,6 @@
 # zeusolimpiano749-bot/coregold-payment-toolkit-Disposable-Virtual-Cards-for-Global-SaaS-Ad-Spend
 
-⭐ 119 · 推送 2026-10-30 · [GitHub](https://github.com/zeusolimpiano749-bot/coregold-payment-toolkit-Disposable-Virtual-Cards-for-Global-SaaS-Ad-Spend) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 124 · 推送 2026-10-30 · [GitHub](https://github.com/zeusolimpiano749-bot/coregold-payment-toolkit-Disposable-Virtual-Cards-for-Global-SaaS-Ad-Spend) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **CoreGold 海外虚拟卡服务的推广页：USDT 充值按需开卡付海外订阅**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeusolimpiano749-bot/coregold-payment-toolkit-Disposable-Virtual-Cards-for-Global-SaaS-Ad-Spend 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 130
-    line [8, 12, 52, 72, 85, 90, 95, 92, 93, 95, 116, 117, 118, 119]
+    title "zeusolimpiano749-bot/coregold-payment-toolkit-Disposable-Virtual-Cards-for-Global-SaaS-Ad-Spend 星数(近 15 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 135
+    line [8, 12, 52, 72, 85, 90, 95, 92, 93, 95, 116, 117, 118, 119, 124]
 ```
 
-2026-10-31 8 → 2026-12-03 119（+111）
+2026-10-31 8 → 2026-12-04 124（+116）
 
 
 ---

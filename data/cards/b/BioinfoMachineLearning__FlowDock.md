@@ -44,13 +44,13 @@ ISMB 2025 论文 FlowDock 的官方 PyTorch/Lightning/Hydra 代码库。模型�
 
 ```mermaid
 xychart-beta
-    title "BioinfoMachineLearning/FlowDock 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-11-27", "2026-12-03"]
+    title "BioinfoMachineLearning/FlowDock 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-16", "2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 145 --> 150
-    line [146, 147, 148, 149]
+    line [146, 147, 148, 149, 149]
 ```
 
-2026-10-31 146 → 2026-12-03 149（+3）
+2026-11-01 146 → 2026-12-04 149（+3）
 
 
 ---

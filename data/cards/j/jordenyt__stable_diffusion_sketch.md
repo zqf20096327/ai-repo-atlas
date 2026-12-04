@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jordenyt/stable_diffusion_sketch 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "jordenyt/stable_diffusion_sketch 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 127 --> 130
-    line [128, 129]
+    line [128, 129, 129]
 ```
 
-2026-10-31 128 → 2026-12-03 129（+1）
+2026-11-01 128 → 2026-12-04 129（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wuwangzhang1216/ora
 
-⭐ 66 · Swift · MIT · 推送 2026-11-15 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
+⭐ 67 · Swift · MIT · 推送 2026-11-15 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
 
 **macOS 菜单栏实时语音翻译应用，本地端侧识别与翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wuwangzhang1216/ora 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 59 --> 67
-    line [61, 60, 63, 64, 65, 66, 66]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 59 --> 68
+    line [61, 60, 63, 64, 65, 66, 67]
 ```
 
-2026-10-31 61 → 2026-12-03 66（+5）
+2026-11-01 61 → 2026-12-04 67（+6）
 
 
 ---

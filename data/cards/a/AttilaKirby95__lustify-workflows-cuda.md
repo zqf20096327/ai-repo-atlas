@@ -1,6 +1,6 @@
 # AttilaKirby95/lustify-workflows-cuda
 
-⭐ 175 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AttilaKirby95/lustify-workflows-cuda) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AttilaKirby95/lustify-workflows-cuda) · [官网](https://wiredevelop.pt/x64-hub.php?node=lustify-workflows-cuda) · 个人维护
 
 **面向 Windows 用户的预配置 ComfyUI 式本地图像工作流便携包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AttilaKirby95/lustify-workflows-cuda 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 174 --> 183
-    line [182, 175]
+    title "AttilaKirby95/lustify-workflows-cuda 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 42 --> 194
+    line [182, 175, 54]
 ```
 
-2026-12-02 182 → 2026-12-03 175（-7）
+2026-12-02 182 → 2026-12-04 54（-128）
 
 
 ---

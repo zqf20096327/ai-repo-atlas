@@ -1,6 +1,6 @@
 # paulgoetze/weka-jruby
 
-⭐ 65 · Ruby · MIT · 推送 2026-06-24 · [GitHub](https://github.com/paulgoetze/weka-jruby) · 个人维护
+⭐ 64 · Ruby · MIT · 推送 2026-06-24 · [GitHub](https://github.com/paulgoetze/weka-jruby) · 个人维护
 
 **在 JRuby 中调用 Weka 机器学习与数据挖掘算法的 Ruby gem**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "paulgoetze/weka-jruby 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 63 --> 66
+    line [65, 64]
 ```
 
-2026-10-31 65 → 2026-12-03 65（+0）
+2026-11-01 65 → 2026-12-04 64（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cenglin123/converge-skill
 
-⭐ 12 · Python · 推送 2026-11-26 · [GitHub](https://github.com/cenglin123/converge-skill) · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-11-26 · [GitHub](https://github.com/cenglin123/converge-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 团队的双 Agent 对抗式审查收敛器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cenglin123/converge-skill 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 9 --> 13
-    line [11, 10, 11, 12, 12]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
+    y-axis "stars" 9 --> 14
+    line [11, 10, 11, 12, 13]
 ```
 
-2026-10-31 11 → 2026-12-03 12（+1）
+2026-11-01 11 → 2026-12-04 13（+2）
 
 
 ---

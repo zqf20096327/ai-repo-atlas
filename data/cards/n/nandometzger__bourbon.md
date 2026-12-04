@@ -40,6 +40,18 @@ Bourbon 是 POPCORN（Bag-Of-Popcorn）模型的轻量蒸馏版本，仅用 Sent
 > L3: **Bourbon** is a lightweight, distilled version of the POPCORN model for population estimation from Sentinel-2 satel
 > L27:  * **Architecture**: A compact, single-stream **ResNet** backbone that relies purely on **Sentinel-2** (no dependen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nandometzger/bourbon 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-03 13 → 2026-12-04 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a56799bbde67` · [字段定义](../../DATASET.md)*

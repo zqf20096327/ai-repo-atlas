@@ -1,6 +1,6 @@
 # openscilab/memor
 
-⭐ 69 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/openscilab/memor) · 组织维护
+⭐ 69 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/openscilab/memor) · 组织维护
 
 **面向开发者的 LLM 对话结构化记忆库：可复现地保存与迁移会话**
 
@@ -46,12 +46,12 @@ Python 库，将用户提示与模型回答抽象为 Prompt/Response/Session 三
 ```mermaid
 xychart-beta
     title "openscilab/memor 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-10-31 68 → 2026-12-03 69（+1）
+2026-11-01 68 → 2026-12-04 69（+1）
 
 
 ---

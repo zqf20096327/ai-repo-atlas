@@ -40,6 +40,18 @@ Aether AI 的网络安全平台，用于授权安全测试、事件响应与离�
 > L6: Predator is Aether AI’s cybersecurity platform for authorized security testing, incident response, and offline repai
 > L14: R4D is the red-team subsystem. Nano runs rules and records decisions. Model 1 is Aether’s training project. BLU4 ha
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AetherAi4/Predator 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-03 12 → 2026-12-04 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `1495afbdbf96` · [字段定义](../../DATASET.md)*

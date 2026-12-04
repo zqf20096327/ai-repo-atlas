@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ramarahmanda/tsubasa 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-12-03"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "ramarahmanda/tsubasa 星数(近 2 点)"
+    x-axis ["2026-10-30", "2026-12-04"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-10-29 10 → 2026-12-03 11（+1）
+2026-10-30 11 → 2026-12-04 11（+0）
 
 
 ---

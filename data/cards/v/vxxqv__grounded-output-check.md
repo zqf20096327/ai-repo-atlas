@@ -1,6 +1,6 @@
 # vxxqv/grounded-output-check
 
-⭐ 4 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vxxqv/grounded-output-check) · [官网](https://github.com/vxxqv/grounded-output-check/releases/latest) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vxxqv/grounded-output-check) · [官网](https://github.com/vxxqv/grounded-output-check/releases/latest) · 个人维护
 
 **核验 AI 回答引用是否来自其真实接收来源的离线 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vxxqv/grounded-output-check 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-30", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-30 4 → 2026-12-03 4（+0）
+2026-11-30 4 → 2026-12-04 5（+1）
 
 
 ---

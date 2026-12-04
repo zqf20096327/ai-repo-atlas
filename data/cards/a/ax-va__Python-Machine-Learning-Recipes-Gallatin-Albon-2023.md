@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 25 --> 28
-    line [27, 26]
+    line [27, 26, 26]
 ```
 
-2026-10-31 27 → 2026-12-03 26（-1）
+2026-11-01 27 → 2026-12-04 26（-1）
 
 
 ---

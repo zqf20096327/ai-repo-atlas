@@ -1,6 +1,6 @@
 # apposed/appose
 
-⭐ 21 · Python · BSD-2-Clause · 推送 2026-10-20 · [GitHub](https://github.com/apposed/appose) · [官网](https://apposed.org) · 组织维护
+⭐ 21 · Python · BSD-2-Clause · 推送 2026-12-02 · [GitHub](https://github.com/apposed/appose) · [官网](https://apposed.org) · 组织维护
 
 **跨语言进程协作库：Java 调用 Python 环境并共享内存**
 
@@ -46,12 +46,12 @@ Appose 是一个进程间协作库，提供基于社区标准（pixi/mamba/uv）
 ```mermaid
 xychart-beta
     title "apposed/appose 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-04"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-10-31 19 → 2026-12-03 21（+2）
+2026-11-01 19 → 2026-12-04 21（+2）
 
 
 ---

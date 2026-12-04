@@ -40,6 +40,18 @@
 > L9: Runtimes: vLLM · OVMS
 > L31: The Ansible roles here deploy the serving infrastructure itself: KServe for the model CRDs, an in-cluster AI gatewa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "intel/inference-toolkit 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `78c82c1ea300` · [字段定义](../../DATASET.md)*

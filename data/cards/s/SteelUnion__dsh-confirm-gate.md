@@ -1,6 +1,6 @@
 # SteelUnion/dsh-confirm-gate
 
-⭐ 101 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SteelUnion/dsh-confirm-gate) · [官网](https://github.com/SteelUnion/dsh-confirm-gate#readme) · 组织维护 · 中文 README
+⭐ 100 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SteelUnion/dsh-confirm-gate) · [官网](https://github.com/SteelUnion/dsh-confirm-gate#readme) · 组织维护 · 中文 README
 
 **DSH 智能体插管插件：按轮计数持续操作，超限需用户确认**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SteelUnion/dsh-confirm-gate 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-12-04"]
     y-axis "stars" 7 --> 109
-    line [15, 22, 29, 42, 101, 101]
+    line [15, 22, 29, 42, 101, 100]
 ```
 
-2026-10-30 15 → 2026-12-03 101（+86）
+2026-10-30 15 → 2026-12-04 100（+85）
 
 
 ---

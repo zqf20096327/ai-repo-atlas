@@ -1,6 +1,6 @@
 # microsoft/cates
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/microsoft/cates) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/cates) · 组织维护
 
 **编码智能体配置的静态评分器：检测 token 效率与安全合规**
 
@@ -44,13 +44,13 @@ Coding Agent Token Economics Standard (CATES) 的参考实现，来自 Microsoft
 
 ```mermaid
 xychart-beta
-    title "microsoft/cates 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-03"]
+    title "microsoft/cates 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 13 --> 19
-    line [15, 14, 15, 16, 17, 18]
+    line [15, 14, 15, 16, 17, 18, 18]
 ```
 
-2026-10-30 15 → 2026-12-03 18（+3）
+2026-10-31 15 → 2026-12-04 18（+3）
 
 
 ---

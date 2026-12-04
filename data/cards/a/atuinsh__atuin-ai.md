@@ -1,6 +1,6 @@
 # atuinsh/atuin-ai
 
-⭐ 102 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/atuinsh/atuin-ai) · 组织维护
+⭐ 105 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/atuinsh/atuin-ai) · 组织维护
 
 **自托管终端优先的 shell AI agent**
 
@@ -40,6 +40,18 @@
 > L3: Atuin AI is a self-hosted terminal-first AI agent.
 > L28: eval "$(atuin-ai init zsh)"
 > L50: The example config reaches Ollama on the Docker host through `host.docker.internal`. On Linux,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "atuinsh/atuin-ai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 101 --> 106
+    line [102, 105]
+```
+
+2026-12-03 102 → 2026-12-04 105（+3）
 
 
 ---

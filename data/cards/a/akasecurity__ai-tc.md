@@ -1,6 +1,6 @@
 # akasecurity/ai-tc
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/akasecurity/ai-tc) · [官网](https://akasecurity.github.io) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/akasecurity/ai-tc) · [官网](https://akasecurity.github.io) · 组织维护
 
 **给 AI agent 会话加安全闸门的本地策略引擎，拦截敏感数据与高危命令**
 
@@ -46,12 +46,12 @@ AI Traffic Control 是 AKA Security 开源的 agent harness 安全防护层：�
 ```mermaid
 xychart-beta
     title "akasecurity/ai-tc 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 11 --> 18
     line [13, 12, 17, 17]
 ```
 
-2026-10-31 13 → 2026-12-03 17（+4）
+2026-11-01 13 → 2026-12-04 17（+4）
 
 
 ---

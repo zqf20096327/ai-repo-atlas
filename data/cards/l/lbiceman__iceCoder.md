@@ -1,6 +1,6 @@
 # lbiceman/iceCoder
 
-⭐ 85 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lbiceman/iceCoder) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lbiceman/iceCoder) · 个人维护 · 中文 README
 
 **自托管的桌面与移动端 AI 编程 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lbiceman/iceCoder 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-04"]
     y-axis "stars" 81 --> 88
     line [82, 87, 86, 85, 85]
 ```
 
-2026-10-31 82 → 2026-12-03 85（+3）
+2026-11-01 82 → 2026-12-04 85（+3）
 
 
 ---

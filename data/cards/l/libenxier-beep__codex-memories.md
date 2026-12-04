@@ -1,6 +1,6 @@
 # libenxier-beep/codex-memories
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/libenxier-beep/codex-memories) · 个人维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/libenxier-beep/codex-memories) · 个人维护 · 中文 README
 
 **给 OpenAI Codex 的本地持久记忆运行时：Git 权威+渐进披露**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "libenxier-beep/codex-memories 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    x-axis ["2026-11-01", "2026-11-13", "2026-12-04"]
+    y-axis "stars" 20 --> 111
+    line [103, 104, 27]
 ```
 
-2026-10-31 103 → 2026-12-03 104（+1）
+2026-11-01 103 → 2026-12-04 27（-76）
 
 
 ---

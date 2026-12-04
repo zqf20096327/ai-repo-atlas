@@ -1,6 +1,6 @@
 # Marker-Inc-Korea/ko-pii
 
-⭐ 108 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Marker-Inc-Korea/ko-pii) · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Marker-Inc-Korea/ko-pii) · 组织维护
 
 **韩文个人敏感信息 (PII) 检测与假名化 Python 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Marker-Inc-Korea/ko-pii 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 102 --> 109
-    line [104, 103, 106, 107, 108]
+    title "Marker-Inc-Korea/ko-pii 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 102 --> 110
+    line [104, 103, 106, 107, 108, 109]
 ```
 
-2026-10-31 104 → 2026-12-03 108（+4）
+2026-11-01 104 → 2026-12-04 109（+5）
 
 
 ---

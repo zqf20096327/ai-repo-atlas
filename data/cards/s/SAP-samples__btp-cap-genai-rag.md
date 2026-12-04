@@ -44,13 +44,13 @@ SAP 官方样例仓库，演示在 SAP BTP 上用 CAP 框架开发 GenAI 应用�
 
 ```mermaid
 xychart-beta
-    title "SAP-samples/btp-cap-genai-rag 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "SAP-samples/btp-cap-genai-rag 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 140 --> 143
-    line [141, 142]
+    line [141, 142, 142]
 ```
 
-2026-10-31 141 → 2026-12-03 142（+1）
+2026-11-01 141 → 2026-12-04 142（+1）
 
 
 ---

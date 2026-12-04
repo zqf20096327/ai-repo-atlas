@@ -1,6 +1,6 @@
 # finewood2008/centaurloop
 
-⭐ 58 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/finewood2008/centaurloop) · [官网](https://www.centaurloop.com/) · 个人维护 · 中文 README
+⭐ 57 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/finewood2008/centaurloop) · [官网](https://www.centaurloop.com/) · 个人维护 · 中文 README
 
 **构建 AI 员工的最小工作单元（循环工作流）框架**
 
@@ -45,13 +45,13 @@ TypeScript/React 实现的开源框架与本地工作台 MVP，把岗位拆解�
 
 ```mermaid
 xychart-beta
-    title "finewood2008/centaurloop 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03"]
+    title "finewood2008/centaurloop 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04"]
     y-axis "stars" 54 --> 67
-    line [66, 55, 56, 57, 58, 59, 58]
+    line [66, 55, 56, 57, 58, 59, 58, 57]
 ```
 
-2026-10-31 66 → 2026-12-03 58（-8）
+2026-11-01 66 → 2026-12-04 57（-9）
 
 
 ---

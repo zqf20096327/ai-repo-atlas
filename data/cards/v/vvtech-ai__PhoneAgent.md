@@ -1,6 +1,6 @@
 # vvtech-ai/PhoneAgent
 
-⭐ 34 · Dart · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/vvtech-ai/PhoneAgent) · 组织维护 · 中文 README
+⭐ 35 · Dart · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/vvtech-ai/PhoneAgent) · 组织维护 · 中文 README
 
 **开源安卓客户端：用 AI Agent 完成真实电话任务**
 
@@ -46,12 +46,12 @@ Kotlin/Jetpack Compose 编写的 Android 客户端：用户以语音或文字描
 ```mermaid
 xychart-beta
     title "vvtech-ai/PhoneAgent 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 30 --> 35
-    line [33, 31, 33, 34, 34]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 30 --> 36
+    line [33, 31, 33, 34, 35]
 ```
 
-2026-10-31 33 → 2026-12-03 34（+1）
+2026-11-01 33 → 2026-12-04 35（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # yohasebe/monadic-chat
 
-⭐ 70 · Ruby · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/yohasebe/monadic-chat) · [官网](https://yohasebe.github.io/monadic-chat/) · 个人维护
+⭐ 70 · Ruby · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/yohasebe/monadic-chat) · [官网](https://yohasebe.github.io/monadic-chat/) · 个人维护
 
 **本地托管的智能聊天机器人创建与应用开发平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yohasebe/monadic-chat 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 69 --> 72
     line [71, 70, 70]
 ```
 
-2026-10-31 71 → 2026-12-03 70（-1）
+2026-11-01 71 → 2026-12-04 70（-1）
 
 
 ---

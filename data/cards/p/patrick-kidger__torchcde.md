@@ -1,6 +1,6 @@
 # patrick-kidger/torchcde
 
-⭐ 498 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/patrick-kidger/torchcde) · 个人维护
+⭐ 499 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/patrick-kidger/torchcde) · 个人维护
 
 **面向 PyTorch 的可微分 CDE 求解库：构建不规则时间序列的 Neural CDE 模型**
 
@@ -39,6 +39,18 @@
 
 > L6: This library provides differentiable GPU-capable solvers for controlled differential equations (CDEs). Backpropagati
 > L8: In particular this allows for building Neural Controlled Differential Equation models, which are state-of-the-art mo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "patrick-kidger/torchcde 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 497 --> 500
+    line [498, 499]
+```
+
+2026-12-03 498 → 2026-12-04 499（+1）
 
 
 ---

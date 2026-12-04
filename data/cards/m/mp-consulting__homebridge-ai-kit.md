@@ -1,6 +1,6 @@
 # mp-consulting/homebridge-ai-kit
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mp-consulting/homebridge-ai-kit) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mp-consulting/homebridge-ai-kit) · 组织维护
 
 **让 AI 助手通过 MCP 控制与管理 Homebridge 智能家居的工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mp-consulting/homebridge-ai-kit 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-15", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-15", "2026-11-25", "2026-12-04"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-08 10 → 2026-12-03 13（+3）
+2026-11-08 10 → 2026-12-04 13（+3）
 
 
 ---

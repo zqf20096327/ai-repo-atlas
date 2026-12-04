@@ -1,6 +1,6 @@
 # chenbhao/codev
 
-⭐ 45 · TypeScript · 推送 2026-07-18 · [GitHub](https://github.com/chenbhao/codev) · [官网](https://x.com/chenbhao) · 个人维护 · 中文 README
+⭐ 44 · TypeScript · 推送 2026-07-18 · [GitHub](https://github.com/chenbhao/codev) · [官网](https://x.com/chenbhao) · 个人维护 · 中文 README
 
 **终端里的多 Agent 协作编程工作区 CLI（TypeScript）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenbhao/codev 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 44 --> 56
-    line [55, 48, 47, 46, 45, 45]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 43 --> 56
+    line [55, 48, 47, 46, 45, 44]
 ```
 
-2026-10-31 55 → 2026-12-03 45（-10）
+2026-11-01 55 → 2026-12-04 44（-11）
 
 
 ---

@@ -40,6 +40,18 @@ AI 图像智能平台：后端基于 FastAPI，采用 LangGraph 编排的 agent 
 > L2: AI image intelligence platform: dot-matrix hero site, FastAPI backend, LangGraph agent swarm, CLIP + Qdrant RAG, Gro
 > L3: Local: `cp .env.example .env`, add keys, `docker compose up --build` -> site :3000, API docs :8000/docs (header `X-A
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/prismora 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `be343d63a44f` · [字段定义](../../DATASET.md)*

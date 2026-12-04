@@ -1,10 +1,10 @@
 # rocketride-org/rocketride-server
 
-⭐ 19,948 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
+⭐ 19,942 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
 
-**帮助开发者构建、调试、部署生产级 AI agent 的 C++ 运行时与编排平台**
+**面向企业的 C++ AI 编排运行时：构建、测试、部署 agent 流水线**
 
-RocketRide 定位为开源 AI meta-harness，覆盖构建、暂存、测试、发布、维护的完整生命周期。核心机制包括：IDE 内可视化画布（Rocket Builder）拖拽编排节点、以可移植 JSON（.pipe 文件）保存 pipeline、节点库含 LLM provider、向量库、OCR、NER、PII 匿名化等并可用 Python 扩展、内置 CrewAI 与 LangChain 多 agent 支持、深度可观测性（token 用量、调用树、延迟）。运行时为 C++ 实现，镜像仅 amd64，可通过 Docker、本地进程或 RocketRide Cloud 运行。MIT 许可，无企业版。
+以 C++ 引擎为运行时、MIT 许可的开源 AI 元框架（meta-harness），覆盖构建、暂存、测试、发布与维护全周期。提供 IDE 内可视化画布编辑 .pipe（JSON）流水线，节点库含 LLM 接入、向量数据库、OCR、NER、PII 匿名化等，支持 CrewAI/LangChain/LlamaIndex 多 agent 工作流。可本地运行、Docker 部署、自托管或使用 RocketRide Cloud；内置 MCP 服务器供编码 agent 驱动。
 
 ## 筛选速览
 
@@ -27,24 +27,24 @@ RocketRide 定位为开源 AI meta-harness，覆盖构建、暂存、测试、�
 
 ## 能力要点
 
-- IDE 内可视化 canvas 编排 pipeline，保存为可版本控制的 JSON .pipe 文件
-- 节点库覆盖 LLM、向量库、OCR、NER、PII 匿名化、embedding，支持 Python 扩展
-- 内置 CrewAI 与 LangChain 多 agent 工作流支持
-- 深度可观测性：调用树、token 用量、内存与延迟追踪
+- C++ 高吞吐运行时，节点均为 Python 可扩展
+- 可视化画布编辑 JSON 流水线，带 token/延迟/调用树观测
+- Python 与 TypeScript SDK 及内置 MCP 服务器
+- 内置 CrewAI、LangChain、LlamaIndex、Deep Agents 支持
 
 ## 适用场景
 
-- 在 IDE 中以可视化方式搭建并调试 AI 工作流
-- 将文档处理（OCR/NER/PII 清洗）pipeline 集成进 Python/TypeScript 应用
-- 自托管运行生产级 agent 并追踪 token 与延迟
-- 通过内置 MCP server 让编码 agent 操作 pipeline
+- 在 IDE 里搭建并调试 RAG 或文档处理流水线
+- 用自然语言通过编码 agent 构建和部署 agent 工作流
+- 自托管引擎在自己的基础设施上运行 AI 流水线
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` `LLM 可观测性` · 领域:Agent 开发
+`Agent 框架` `多智能体` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  RocketRide is an open source AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-b
 > L14:  RocketRide gives you one place to compose, debug, observe, and deploy AI runtimes from the tools you already use: 
 > L16:  Under the hood, RocketRide is an open source meta-harness spanning the full AI Development Lifecycle (AIDLC): buil
 
@@ -52,14 +52,14 @@ RocketRide 定位为开源 AI meta-harness，覆盖构建、暂存、测试、�
 
 ```mermaid
 xychart-beta
-    title "rocketride-org/rocketride-server 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    title "rocketride-org/rocketride-server 星数(近 25 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04"]
     y-axis "stars" 17472 --> 20299
-    line [18988, 19105, 19506, 17707, 20051, 20064, 20061, 20052, 20045, 20037, 20030, 20023, 20020, 20017, 20010, 20008, 20000, 19991, 19992, 19984, 19976, 19971, 19965, 19955, 19948, 19948]
+    line [19105, 19506, 17707, 20051, 20064, 20061, 20052, 20045, 20037, 20030, 20023, 20020, 20017, 20010, 20008, 20000, 19991, 19992, 19984, 19976, 19971, 19965, 19955, 19948, 19942]
 ```
 
-2026-10-31 18,988 → 2026-12-03 19,948（+960）
+2026-11-01 19,105 → 2026-12-04 19,942（+837）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `26a2f820055a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `dfb0dd91aee9` · [字段定义](../../DATASET.md)*

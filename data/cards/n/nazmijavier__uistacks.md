@@ -1,6 +1,6 @@
 # nazmijavier/uistacks
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 个人维护
 
 **给 AI 聊天/Agent/仪表盘界面用的 React 动效组件库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nazmijavier/uistacks 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 52
-    line [3, 4, 25, 44, 48]
+    title "nazmijavier/uistacks 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 55
+    line [3, 4, 25, 44, 48, 51]
 ```
 
-2026-11-20 3 → 2026-12-03 48（+45）
+2026-11-20 3 → 2026-12-04 51（+48）
 
 
 ---

@@ -1,6 +1,6 @@
 # Genius-apple/RusTorch
 
-⭐ 35 · Rust · MIT · 推送 2026-03-16 · [GitHub](https://github.com/Genius-apple/RusTorch) · 组织维护
+⭐ 34 · Rust · MIT · 推送 2026-03-16 · [GitHub](https://github.com/Genius-apple/RusTorch) · 组织维护
 
 **Rust 实现的类 PyTorch 深度学习框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Genius-apple/RusTorch 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-04"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 33, 34, 35, 35]
+    line [33, 34, 33, 34, 35, 34]
 ```
 
-2026-10-31 33 → 2026-12-03 35（+2）
+2026-11-01 33 → 2026-12-04 34（+1）
 
 
 ---

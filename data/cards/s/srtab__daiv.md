@@ -1,6 +1,6 @@
 # srtab/daiv
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/srtab/daiv) · [官网](https://daivagent.com) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/srtab/daiv) · [官网](https://daivagent.com) · 组织维护
 
 **自托管的 SWE AI agent，嵌入 Git 工作流自动修 issue 与 CI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "srtab/daiv 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-04"]
     y-axis "stars" 23 --> 33
     line [24, 28, 29, 30, 31, 32, 32]
 ```
 
-2026-10-31 24 → 2026-12-03 32（+8）
+2026-11-01 24 → 2026-12-04 32（+8）
 
 
 ---

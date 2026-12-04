@@ -45,13 +45,13 @@ SODA.AUTO 团队开发的车辆与机器人仿真器，以 UnrealEngine 5.4 插�
 
 ```mermaid
 xychart-beta
-    title "soda-auto/soda-sim 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "soda-auto/soda-sim 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 134 --> 137
-    line [135, 136]
+    line [135, 136, 136]
 ```
 
-2026-10-31 135 → 2026-12-03 136（+1）
+2026-11-01 135 → 2026-12-04 136（+1）
 
 
 ---

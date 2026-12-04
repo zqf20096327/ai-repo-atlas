@@ -1,6 +1,6 @@
 # SAP-samples/btp-generative-ai-hub-use-cases
 
-⭐ 79 · HTML · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/SAP-samples/btp-generative-ai-hub-use-cases) · [官网](https://partneredge.sap.com/en/library/education/products/btp/build/e_ep_use-cases_ai-foundation.html) · 组织维护
+⭐ 79 · HTML · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SAP-samples/btp-generative-ai-hub-use-cases) · [官网](https://partneredge.sap.com/en/library/education/products/btp/build/e_ep_use-cases_ai-foundation.html) · 组织维护
 
 **SAP BTP 生成式 AI 用例示例代码集合（多个可运行项目）**
 
@@ -45,12 +45,12 @@ SAP 维护的示例仓库，收录 SAP BTP AI Foundation 用例系列各场次�
 ```mermaid
 xychart-beta
     title "SAP-samples/btp-generative-ai-hub-use-cases 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-10-31 79 → 2026-12-03 79（+0）
+2026-11-01 79 → 2026-12-04 79（+0）
 
 
 ---

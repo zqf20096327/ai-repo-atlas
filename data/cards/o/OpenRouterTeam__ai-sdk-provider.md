@@ -1,6 +1,6 @@
 # OpenRouterTeam/ai-sdk-provider
 
-⭐ 699 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/OpenRouterTeam/ai-sdk-provider) · [官网](https://www.npmjs.com/package/@openrouter/ai-sdk-provider) · 组织维护
+⭐ 700 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/OpenRouterTeam/ai-sdk-provider) · [官网](https://www.npmjs.com/package/@openrouter/ai-sdk-provider) · 组织维护
 
 **给 Vercel AI SDK 接入 OpenRouter 数百个模型的提供者包**
 
@@ -46,13 +46,13 @@ OpenRouter 官方维护的 Vercel AI SDK provider 包，通过 OpenRouter 的 ch
 
 ```mermaid
 xychart-beta
-    title "OpenRouterTeam/ai-sdk-provider 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 689 --> 700
-    line [693, 690, 695, 696, 697, 698, 697, 698, 699]
+    title "OpenRouterTeam/ai-sdk-provider 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 689 --> 701
+    line [693, 690, 695, 696, 697, 698, 697, 698, 699, 700]
 ```
 
-2026-10-31 693 → 2026-12-03 699（+6）
+2026-11-01 693 → 2026-12-04 700（+7）
 
 
 ---

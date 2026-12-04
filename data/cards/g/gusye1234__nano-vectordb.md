@@ -1,6 +1,6 @@
 # gusye1234/nano-vectordb
 
-⭐ 211 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/gusye1234/nano-vectordb) · 个人维护
+⭐ 210 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/gusye1234/nano-vectordb) · 个人维护
 
 **单依赖 numpy 的轻量向量数据库，供原型与 RAG 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gusye1234/nano-vectordb 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-12-04"]
     y-axis "stars" 208 --> 212
-    line [209, 210, 211, 211]
+    line [209, 210, 211, 210]
 ```
 
-2026-10-31 209 → 2026-12-03 211（+2）
+2026-11-01 209 → 2026-12-04 210（+1）
 
 
 ---

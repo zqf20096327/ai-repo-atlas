@@ -1,6 +1,6 @@
 # SLAI-wanxiang-automl/Wanxiang
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/SLAI-wanxiang-automl/Wanxiang) · [官网](https://github.com/SLAI-wanxiang-automl/Wanxiang) · 组织维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/SLAI-wanxiang-automl/Wanxiang) · [官网](https://github.com/SLAI-wanxiang-automl/Wanxiang) · 组织维护 · 中文 README
 
 **新能源出力预测 Agent：Harness 与 Agentic Workflow 双路线**
 
@@ -41,6 +41,18 @@
 > L11: **明月·万象** 用**两条并行技术路线**探索同一个问题：如何让 Agent 真正承担新能源场站的出力预测。
 > L131: - 🧩 **新能源场景的数据协议**：统一目标 `y`、历史协变量 `H`、未来已知协变量 `F`；未来协变量必须是预测时点可获得的预报，不能用事后实测冒充。
 > L133: - 🤖 **LLM 不参与数值决策**：只负责意图理解与结果解释，排行榜与发布由指标和门禁决定。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SLAI-wanxiang-automl/Wanxiang 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-03 12 → 2026-12-04 14（+2）
 
 
 ---

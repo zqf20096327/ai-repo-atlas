@@ -1,6 +1,6 @@
 # ruloCode/hermes-os
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruloCode/hermes-os) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ruloCode/hermes-os) · 个人维护
 
 **本地优先的个人 AI 操作系统：语音、Agent 执行与会议助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruloCode/hermes-os 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 14 --> 18
     line [16, 15, 16, 17, 17]
 ```
 
-2026-10-31 16 → 2026-12-03 17（+1）
+2026-11-01 16 → 2026-12-04 17（+1）
 
 
 ---

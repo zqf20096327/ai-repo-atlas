@@ -1,6 +1,6 @@
 # metacognitionai/zeos
 
-⭐ 31 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/metacognitionai/zeos) · [官网](https://github.com/metacognitionai/zeos/tree/main/docs/ProjectDescription) · 组织维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/metacognitionai/zeos) · [官网](https://github.com/metacognitionai/zeos/tree/main/docs/ProjectDescription) · 组织维护
 
 **面向 LLM 任务的类操作系统内核：优先级抢占调度与确定性重放**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "metacognitionai/zeos 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 23 --> 32
-    line [24, 27, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 23 --> 33
+    line [24, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-10-31 24 → 2026-12-03 31（+7）
+2026-11-01 24 → 2026-12-04 32（+8）
 
 
 ---

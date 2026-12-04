@@ -1,6 +1,6 @@
 # hugalafutro/model-hotel
 
-⭐ 58 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hugalafutro/model-hotel) · 个人维护
+⭐ 58 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hugalafutro/model-hotel) · 个人维护
 
 **多提供商 LLM 网关：统一端点、故障转移、模型自动发现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hugalafutro/model-hotel 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-10-31 57 → 2026-12-03 58（+1）
+2026-11-01 57 → 2026-12-04 58（+1）
 
 
 ---

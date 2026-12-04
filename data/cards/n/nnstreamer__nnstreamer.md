@@ -1,6 +1,6 @@
 # nnstreamer/nnstreamer
 
-⭐ 799 · C++ · LGPL-2.1 · 推送 2026-11-21 · [GitHub](https://github.com/nnstreamer/nnstreamer) · [官网](https://nnstreamer.ai) · 组织维护
+⭐ 800 · C++ · LGPL-2.1 · 推送 2026-11-21 · [GitHub](https://github.com/nnstreamer/nnstreamer) · [官网](https://nnstreamer.ai) · 组织维护
 
 **帮助开发者以 GStreamer 插件形式接入神经网络模型**
 
@@ -46,12 +46,12 @@ NNStreamer 是一组 GStreamer 插件，让 GStreamer 开发者可将神经网�
 ```mermaid
 xychart-beta
     title "nnstreamer/nnstreamer 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-22", "2026-12-04"]
     y-axis "stars" 798 --> 801
-    line [800, 799, 799]
+    line [800, 799, 800]
 ```
 
-2026-10-31 800 → 2026-12-03 799（-1）
+2026-11-01 800 → 2026-12-04 800（+0）
 
 
 ---

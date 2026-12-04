@@ -41,6 +41,18 @@ cutscene 是面向编码代理的开源、非生成式视频与照片剪辑工�
 > L28: |**Works with**|Claude Code and Codex, each recorded finishing an edit through the MCP server. Any other MCP client
 > L59: claude mcp add cutscene -- uvx --from git+https://github.com/BryceOB13/cutscene cutscene mcp --root . --out ./out
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BryceOB13/cutscene 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-03 5 → 2026-12-04 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `fc76f3d05d58` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ AWS 示例仓库提供的 API 转发工具，将请求转发到 Amazon Bedrock �
 ```mermaid
 xychart-beta
     title "aws-samples/sample-connector-for-bedrock 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-10-31 104 → 2026-12-03 104（+0）
+2026-11-01 104 → 2026-12-04 104（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Null-Square/null-agent
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Null-Square/null-agent) · [官网](https://nullsquare.net) · 组织维护
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Null-Square/null-agent) · [官网](https://nullsquare.net) · 组织维护
 
 **给安全测试者的本地 AI 渗透测试 agent：规划测试并生成报告**
 
@@ -47,12 +47,12 @@ Null AI 是可在本地运行的 AI 渗透测试平台，提供 Pentest、Code R
 ```mermaid
 xychart-beta
     title "Null-Square/null-agent 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-27", "2026-12-04"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-27 37 → 2026-12-03 37（+0）
+2026-11-27 37 → 2026-12-04 37（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sprucevise47/sageattention-2-windows-local-ai
 
-⭐ 164 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sprucevise47/sageattention-2-windows-local-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 免编译的 SageAttention 2 便携运行包，含本地 WebUI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

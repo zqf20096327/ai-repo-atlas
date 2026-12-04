@@ -1,6 +1,6 @@
 # SwampertR/hanyue-insight
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SwampertR/hanyue-insight) · [官网](https://hanyue.icu/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SwampertR/hanyue-insight) · [官网](https://hanyue.icu/) · 个人维护 · 中文 README
 
 **面向金融企业的 ChatBI 问数、数据治理与 RAG 知识图谱平台**
 
@@ -40,6 +40,18 @@
 
 > L3: **企业级金融智能问数（ChatBI） · 数据中台治理（血缘 / SQL 沙箱 / 动态脱敏） · 金融智库混合 RAG 与知识图谱一体化平台**
 > L28: |**1. 语义层 ChatBI（零幻觉查数）**|杜绝大模型裸写 SQL 导致的口径漂移与注入风险|结构化语义规划（`Metric` + `Dimension` + `Filter`）→ 确定性 SQL 编译器 → `START
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SwampertR/hanyue-insight 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
+```
+
+2026-12-03 9 → 2026-12-04 10（+1）
 
 
 ---

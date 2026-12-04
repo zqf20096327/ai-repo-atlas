@@ -1,6 +1,6 @@
 # galiacheng/mindmap-skills
 
-⭐ 32 · Shell · MIT · 推送 2026-10-12 · [GitHub](https://github.com/galiacheng/mindmap-skills) · [官网](https://galiacheng.github.io/mindmap-skills/examples/) · 个人维护 · 中文 README
+⭐ 33 · Shell · MIT · 推送 2026-10-12 · [GitHub](https://github.com/galiacheng/mindmap-skills) · [官网](https://galiacheng.github.io/mindmap-skills/examples/) · 个人维护 · 中文 README
 
 **把文件/URL/文本/主题转为 Markmap 交互思维导图的 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "galiacheng/mindmap-skills 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 24 --> 33
-    line [27, 25, 27, 28, 29, 30, 31, 32, 32]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 24 --> 34
+    line [27, 25, 27, 28, 29, 30, 31, 32, 33]
 ```
 
-2026-10-31 27 → 2026-12-03 32（+5）
+2026-11-01 27 → 2026-12-04 33（+6）
 
 
 ---

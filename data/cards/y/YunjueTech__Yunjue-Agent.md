@@ -1,6 +1,6 @@
 # YunjueTech/Yunjue-Agent
 
-⭐ 546 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/YunjueTech/Yunjue-Agent) · [官网](https://www.yunjuetech.com/Yunjue-Agent/) · 组织维护 · 中文 README
+⭐ 547 · Python · Apache-2.0 · 推送 2026-03-06 · [GitHub](https://github.com/YunjueTech/Yunjue-Agent) · [官网](https://www.yunjuetech.com/Yunjue-Agent/) · 组织维护 · 中文 README
 
 **零起点自进化 agent 系统：运行时自主合成与复用工具**
 
@@ -46,12 +46,12 @@ Yunjue Technology 开源的 In-Situ Self-Evolving agent 系统官方实现，面
 ```mermaid
 xychart-beta
     title "YunjueTech/Yunjue-Agent 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-04"]
     y-axis "stars" 541 --> 549
-    line [543, 542, 547, 548, 547, 546, 546]
+    line [543, 542, 547, 548, 547, 546, 547]
 ```
 
-2026-10-31 543 → 2026-12-03 546（+3）
+2026-11-01 543 → 2026-12-04 547（+4）
 
 
 ---

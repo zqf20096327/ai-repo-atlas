@@ -1,6 +1,6 @@
 # agent-ix/quoin
 
-⭐ 20 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/agent-ix/quoin) · 组织维护
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/agent-ix/quoin) · 组织维护
 
 **面向编码 agent 的规格驱动开发技能包：先写合规规格再开发**
 
@@ -46,12 +46,12 @@ Quoin 是构建在 Quire 文档标准与校验引擎之上的模块、agent 技�
 ```mermaid
 xychart-beta
     title "agent-ix/quoin 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 19 --> 22
     line [20, 21, 20, 20]
 ```
 
-2026-10-31 20 → 2026-12-03 20（+0）
+2026-11-01 20 → 2026-12-04 20（+0）
 
 
 ---

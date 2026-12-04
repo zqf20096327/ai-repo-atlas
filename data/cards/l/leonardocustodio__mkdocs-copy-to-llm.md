@@ -1,6 +1,6 @@
 # leonardocustodio/mkdocs-copy-to-llm
 
-⭐ 17 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/leonardocustodio/mkdocs-copy-to-llm) · [官网](https://leonardocustodio.github.io/mkdocs-copy-to-llm/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/leonardocustodio/mkdocs-copy-to-llm) · [官网](https://leonardocustodio.github.io/mkdocs-copy-to-llm/) · 个人维护
 
 **MkDocs 插件：为文档页与代码块添加面向 LLM 优化的复制按钮**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leonardocustodio/mkdocs-copy-to-llm 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 17（+0）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

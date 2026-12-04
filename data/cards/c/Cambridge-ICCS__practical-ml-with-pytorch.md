@@ -1,6 +1,6 @@
 # Cambridge-ICCS/practical-ml-with-pytorch
 
-⭐ 46 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch) · [官网](https://cambridge-iccs.github.io/practical-ml-with-pytorch/) · 组织维护
+⭐ 47 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch) · [官网](https://cambridge-iccs.github.io/practical-ml-with-pytorch/) · 组织维护
 
 **面向科研人员的 PyTorch 机器学习入门教学材料库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cambridge-ICCS/practical-ml-with-pytorch 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 43 --> 47
-    line [44, 46]
+    title "Cambridge-ICCS/practical-ml-with-pytorch 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 43 --> 48
+    line [44, 46, 47]
 ```
 
-2026-10-31 44 → 2026-12-03 46（+2）
+2026-11-01 44 → 2026-12-04 47（+3）
 
 
 ---

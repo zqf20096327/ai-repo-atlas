@@ -45,13 +45,13 @@ CrackSQL 是一个 SQL 方言翻译工具，结合 SQLGlot 规则与大语言模
 
 ```mermaid
 xychart-beta
-    title "OpenDataBox/CrackSQL 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "OpenDataBox/CrackSQL 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 86 --> 89
-    line [88, 87]
+    line [88, 87, 87]
 ```
 
-2026-10-31 88 → 2026-12-03 87（-1）
+2026-11-01 88 → 2026-12-04 87（-1）
 
 
 ---

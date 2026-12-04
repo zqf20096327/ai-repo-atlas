@@ -1,6 +1,6 @@
 # windreach/ergatai
 
-⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/windreach/ergatai) · 个人维护 · 中文 README
+⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/windreach/ergatai) · 个人维护 · 中文 README
 
 **把多个 AI 编码 agent 组成协作团队的桌面工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "windreach/ergatai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 28 --> 88
-    line [33, 83]
+    title "windreach/ergatai 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 27 --> 100
+    line [33, 83, 94]
 ```
 
-2026-12-02 33 → 2026-12-03 83（+50）
+2026-12-02 33 → 2026-12-04 94（+61）
 
 
 ---

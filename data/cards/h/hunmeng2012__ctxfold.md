@@ -1,6 +1,6 @@
 # hunmeng2012/ctxfold
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hunmeng2012/ctxfold) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hunmeng2012/ctxfold) · 个人维护 · 中文 README
 
 **给 Pi Agent 分层注入与按任务裁剪系统提示词的控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hunmeng2012/ctxfold 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-04"]
     y-axis "stars" 2 --> 8
     line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-11-22 3 → 2026-12-03 7（+4）
+2026-11-22 3 → 2026-12-04 7（+4）
 
 
 ---

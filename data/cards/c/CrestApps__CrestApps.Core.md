@@ -1,6 +1,6 @@
 # CrestApps/CrestApps.Core
 
-⭐ 15 · C# · 推送 2026-12-01 · [GitHub](https://github.com/CrestApps/CrestApps.Core) · [官网](https://core.crestapps.com) · 个人维护
+⭐ 15 · C# · 推送 2026-12-03 · [GitHub](https://github.com/CrestApps/CrestApps.Core) · [官网](https://core.crestapps.com) · 个人维护
 
 **.NET 的组合式 AI 应用与管理框架：聊天、Agent、RAG、MCP、A2A 构建块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CrestApps/CrestApps.Core 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-22", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-22", "2026-11-26", "2026-12-04"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-10-31 13 → 2026-12-03 15（+2）
+2026-11-01 13 → 2026-12-04 15（+2）
 
 
 ---

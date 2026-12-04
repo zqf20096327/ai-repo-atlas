@@ -1,6 +1,6 @@
 # tya5/shellboy
 
-⭐ 3 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tya5/shellboy) · [官网](https://github.com/tya5/shellboy/blob/main/docs/guides/user-guide.md) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tya5/shellboy) · [官网](https://github.com/tya5/shellboy/blob/main/docs/guides/user-guide.md) · 个人维护
 
 **本地优先的终端 Agent：长时运行、可恢复、多线程协作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tya5/shellboy 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-29", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-03 3（+0）
+2026-11-29 3 → 2026-12-04 3（+0）
 
 
 ---

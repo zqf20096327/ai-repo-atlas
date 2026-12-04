@@ -1,6 +1,6 @@
 # closure5573/facefusion-fp8
 
-⭐ 316 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/closure5573/facefusion-fp8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Windows 用户的 FaceFusion 免安装预配置发行包**
 
@@ -11,7 +11,7 @@ FaceFusion v3.1.8 的 Windows 10/11 x64 独立发行版，预打包 CUDA 12.8、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

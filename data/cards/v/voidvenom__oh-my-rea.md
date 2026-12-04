@@ -1,6 +1,6 @@
 # voidvenom/oh-my-rea
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/voidvenom/oh-my-rea) · [官网](https://www.npmjs.com/package/oh-my-rea) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/voidvenom/oh-my-rea) · [官网](https://www.npmjs.com/package/oh-my-rea) · 个人维护
 
 **终端逆向工程 AI 代理：带证据引用的分析 TUI/CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "voidvenom/oh-my-rea 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-29", "2026-12-03"]
+    title "voidvenom/oh-my-rea 星数(近 5 点)"
+    x-axis ["2026-11-19", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5, 4]
+    line [3, 4, 5, 4, 4]
 ```
 
-2026-11-19 3 → 2026-12-03 4（+1）
+2026-11-19 3 → 2026-12-04 4（+1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L7: The `langchain4j` starter lets you declare AI Services as Spring beans with `@AiService`, wired with your model,
 > L25: |`langchain4j`|Declarative AI Services (`@AiService`); add it next to an integration starter|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "langchain4j/langchain4j-spring 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 390 --> 392
+    line [391, 391]
+```
+
+2026-12-03 391 → 2026-12-04 391（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9548db6b08b5` · [字段定义](../../DATASET.md)*

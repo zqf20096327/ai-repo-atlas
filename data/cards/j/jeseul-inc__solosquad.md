@@ -1,6 +1,6 @@
 # jeseul-inc/solosquad
 
-⭐ 29 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jeseul-inc/solosquad) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单人创始人的 Discord 多 agent 团队系统：1 Chief+14 agent 分工干活**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # HemashreeVI/TriageIQ
 
-⭐ 4 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/HemashreeVI/TriageIQ) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向客服团队的 LLM 工单分类与回复草拟系统**
 

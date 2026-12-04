@@ -1,10 +1,10 @@
 # ultralytics/ultralytics
 
-⭐ 63,924 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护
+⭐ 63,976 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护 · 中文 README
 
-**给开发者用的目标检测等多任务视觉模型库**
+**给开发者的 YOLO 系列视觉模型库：检测/分割/姿态/跟踪**
 
-Ultralytics 的 YOLO 系列模型 Python 包，覆盖目标检测、实例/语义分割、深度估计、图像分类、姿态估计、OBB 与多目标跟踪等任务，按 COCO、ImageNet、Cityscapes、DOTAv1 等数据集提供预训练权重，首次使用自动下载。提供 CLI（yolo 命令）与 Python API 两种调用方式，支持训练、验证、预测、部署流程。安装要求 Python>=3.8、PyTorch>=1.8；商业使用需申请 Enterprise License。
+Ultralytics 维护的 YOLO 系列模型实现，覆盖目标检测、实例分割、语义分割、深度估计、图像分类、姿态估计、旋转框检测与跨帧跟踪任务。提供 CLI（yolo 命令）与 Python API 两种调用方式，预训练权重首次使用时自动下载；各任务模型分别在 COCO、Cityscapes、ImageNet、DOTAv1 等数据集上预训练，README 附各档模型在 CPU ONNX 与 T4 TensorRT 上的速度与精度表。安装要求 Python>=3.8 与 PyTorch>=1.8，商业使用需另行申请企业许可。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@ Ultralytics 的 YOLO 系列模型 Python 包，覆盖目标检测、实例/语�
 
 ## 能力要点
 
-- CLI（yolo 命令）与 Python API 两种调用方式
-- 覆盖检测、分割、深度估计、分类、姿态、OBB、跟踪等任务
-- 预训练权重首次使用时自动下载
-- 支持 pip/Conda/Docker/源码安装
+- CLI 与 Python API 两种调用方式，预训练权重自动下载
+- 支持检测、分割、语义分割、深度估计、分类、姿态、OBB 与跟踪任务
+- 提供 Conda、Docker、源码等多种安装途径
+- 附各任务模型在 COCO/Cityscapes/ImageNet/DOTAv1 的精度与速度指标表
 
 ## 适用场景
 
-- 在图像/视频上运行目标检测与实例分割
-- 训练自定义数据集的检测或分类模型
-- 在 CPU 或 NVIDIA GPU/TensorRT 环境部署推理
+- 在图片和视频上运行目标检测与目标跟踪
+- 对图像做实例分割、语义分割或旋转框检测
+- 训练与部署姿态估计或图像分类模型
+- 用深度估计模型生成逐像素深度图
 
 ## 场景标签
 
@@ -44,21 +45,21 @@ Ultralytics 的 YOLO 系列模型 Python 包，覆盖目标检测、实例/语�
 ## 证据(README 行号)
 
 > L19: Ultralytics creates cutting-edge, state-of-the-art (SOTA) YOLO models built on years of foundational research in co
-> L49: Install the `ultralytics` package, including all requirements, in a **Python>=3.8** environment with **PyTorch>=1.8
 > L65: You can use Ultralytics YOLO directly from the Command Line Interface (CLI) with the `yolo` command:
+> L79: from ultralytics import YOLO
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ultralytics/ultralytics 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 62695 --> 64035
-    line [62985, 63008, 63017, 62806, 63220, 63284, 63301, 63328, 63356, 63407, 63457, 63494, 63537, 63563, 63606, 63630, 63644, 63669, 63687, 63749, 63782, 63815, 63821, 63847, 63889, 63924]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 62689 --> 64093
+    line [63008, 63017, 62806, 63220, 63284, 63301, 63328, 63356, 63407, 63457, 63494, 63537, 63563, 63606, 63630, 63644, 63669, 63687, 63749, 63782, 63815, 63821, 63847, 63889, 63924, 63976]
 ```
 
-2026-10-31 62,985 → 2026-12-03 63,924（+939）
+2026-11-01 63,008 → 2026-12-04 63,976（+968）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `d34ed4bb54cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `d405fe1f8181` · [字段定义](../../DATASET.md)*

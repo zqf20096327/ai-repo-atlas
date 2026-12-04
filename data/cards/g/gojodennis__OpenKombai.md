@@ -1,6 +1,6 @@
 # gojodennis/OpenKombai
 
-⭐ 25 · TypeScript · MIT · 推送 2025-12-16 · [GitHub](https://github.com/gojodennis/OpenKombai) · [官网](https://openkombai.vercel.app) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2025-12-16 · [GitHub](https://github.com/gojodennis/OpenKombai) · [官网](https://openkombai.vercel.app) · 个人维护
 
 **本地 LLM 将截图/设计稿转为 React+Tailwind 代码的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gojodennis/OpenKombai 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-01", "2026-11-16", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-10-31 23 → 2026-12-03 25（+2）
+2026-11-01 23 → 2026-12-04 26（+3）
 
 
 ---

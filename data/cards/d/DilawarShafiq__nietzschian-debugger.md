@@ -1,6 +1,6 @@
 # DilawarShafiq/nietzschian-debugger
 
-⭐ 562 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/DilawarShafiq/nietzschian-debugger) · [官网](https://pypi.org/project/nietzschian-debugger/) · 个人维护
+⭐ 563 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/DilawarShafiq/nietzschian-debugger) · [官网](https://pypi.org/project/nietzschian-debugger/) · 个人维护
 
 **给开发者的苏格拉底式调试 CLI：只提问不给答案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DilawarShafiq/nietzschian-debugger 星数(近 16 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 483 --> 569
-    line [490, 520, 531, 532, 539, 554, 557, 558, 559, 560, 559, 561, 562, 561, 562, 562]
+    title "DilawarShafiq/nietzschian-debugger 星数(近 15 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 516 --> 567
+    line [520, 531, 532, 539, 554, 557, 558, 559, 560, 559, 561, 562, 561, 562, 563]
 ```
 
-2026-10-29 490 → 2026-12-03 562（+72）
+2026-10-30 520 → 2026-12-04 563（+43）
 
 
 ---

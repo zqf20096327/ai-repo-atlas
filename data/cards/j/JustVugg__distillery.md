@@ -1,6 +1,6 @@
 # JustVugg/distillery
 
-⭐ 32 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/JustVugg/distillery) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/JustVugg/distillery) · 个人维护
 
 **把 PDF/文本/URL 文档转化为可溯源的指令微调数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JustVugg/distillery 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-10-31 32 → 2026-12-03 32（+0）
+2026-11-01 32 → 2026-12-04 33（+1）
 
 
 ---

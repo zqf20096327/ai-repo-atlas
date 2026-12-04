@@ -1,6 +1,6 @@
 # andreshg112/etoro-trading
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/andreshg112/etoro-trading) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/andreshg112/etoro-trading) · 个人维护
 
 **Google Apps Script 上的 eToro 自动波段交易机器人，用 Gemini 分析行情**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andreshg112/etoro-trading 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-04"]
     y-axis "stars" 12 --> 19
     line [18, 17, 13, 14, 13, 13]
 ```
 
-2026-10-31 18 → 2026-12-03 13（-5）
+2026-11-01 18 → 2026-12-04 13（-5）
 
 
 ---

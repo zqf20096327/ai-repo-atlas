@@ -45,12 +45,12 @@ Routstr Improvement Protocols（RIPs）是模块化规范文档集合，定义�
 ```mermaid
 xychart-beta
     title "Routstr/protocol 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-31 42 → 2026-12-03 42（+0）
+2026-11-01 42 → 2026-12-04 42（+0）
 
 
 ---

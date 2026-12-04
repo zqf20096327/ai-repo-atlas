@@ -1,6 +1,6 @@
 # FalkorDB/falkordb-browser
 
-⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FalkorDB/falkordb-browser) · [官网](https://www.falkordb.com/) · 组织维护
+⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/FalkorDB/falkordb-browser) · [官网](https://www.falkordb.com/) · 组织维护
 
 **FalkorDB 图数据库的浏览器端查询可视化管理界面**
 
@@ -47,12 +47,12 @@ FalkorDB 的官方 Web 界面：连接数据库后可编写 Cypher 查询，结�
 ```mermaid
 xychart-beta
     title "FalkorDB/falkordb-browser 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-18", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-18", "2026-12-04"]
     y-axis "stars" 136 --> 140
     line [137, 138, 139, 139]
 ```
 
-2026-10-31 137 → 2026-12-03 139（+2）
+2026-11-01 137 → 2026-12-04 139（+2）
 
 
 ---

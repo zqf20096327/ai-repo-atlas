@@ -1,6 +1,6 @@
 # seehiong/multi-model-chat
 
-⭐ 166 · TypeScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/seehiong/multi-model-chat) · [官网](https://seehiong.github.io/multi-model-chat/) · 个人维护
+⭐ 165 · TypeScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/seehiong/multi-model-chat) · [官网](https://seehiong.github.io/multi-model-chat/) · 个人维护
 
 **网页聊天应用：同时向多个大模型提问并实时对比回答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/multi-model-chat 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-02", "2026-12-04"]
     y-axis "stars" 161 --> 167
-    line [163, 162, 163, 162, 163, 165, 166, 166]
+    line [163, 162, 163, 162, 163, 165, 166, 165]
 ```
 
-2026-10-31 163 → 2026-12-03 166（+3）
+2026-11-01 163 → 2026-12-04 165（+2）
 
 
 ---

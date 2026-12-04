@@ -39,6 +39,18 @@ README 自述为面向学习者的 AI 驱动学习平台，计划提供智能学
 > L9:  An AI-powered learning platform designed to help you develop new skills, improve your knowledge, and reach your goa
 > L48: - [ ] AI learning assistant
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmberWandDiscover/ai-skill 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-12-03 40 → 2026-12-04 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 low · 依据 README sha `a6f64e4df31e` · [字段定义](../../DATASET.md)*

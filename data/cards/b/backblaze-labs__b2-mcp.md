@@ -1,6 +1,6 @@
 # backblaze-labs/b2-mcp
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/backblaze-labs/b2-mcp) · [官网](https://backblaze-labs.github.io/b2-mcp/) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/backblaze-labs/b2-mcp) · [官网](https://backblaze-labs.github.io/b2-mcp/) · 组织维护
 
 **让 MCP 兼容 AI 客户端安全操作 Backblaze B2 存储的服务器**
 
@@ -44,13 +44,13 @@ Backblaze 官方（Backblaze-Labs 孵化）发布的 Model Context Protocol 服�
 
 ```mermaid
 xychart-beta
-    title "backblaze-labs/b2-mcp 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-03"]
+    title "backblaze-labs/b2-mcp 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 44 --> 51
-    line [46, 45, 47, 48, 49, 50]
+    line [46, 45, 47, 48, 49, 50, 50]
 ```
 
-2026-10-31 46 → 2026-12-03 50（+4）
+2026-11-01 46 → 2026-12-04 50（+4）
 
 
 ---

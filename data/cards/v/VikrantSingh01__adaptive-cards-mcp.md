@@ -45,12 +45,12 @@ TypeScript 实现的 MCP 服务器，为 Claude Code、GitHub Copilot、Cursor�
 ```mermaid
 xychart-beta
     title "VikrantSingh01/adaptive-cards-mcp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-10-31 33 → 2026-12-03 33（+0）
+2026-11-01 33 → 2026-12-04 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # riteshs4hu/LLM-OWASP-LAB
 
-⭐ 19 · CSS · 推送 2026-09-16 · [GitHub](https://github.com/riteshs4hu/LLM-OWASP-LAB) · 个人维护
+⭐ 20 · CSS · 推送 2026-09-16 · [GitHub](https://github.com/riteshs4hu/LLM-OWASP-LAB) · 个人维护
 
 **OWASP LLM Top 10 安全学习靶场：可运行的漏洞实验应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "riteshs4hu/LLM-OWASP-LAB 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 15 --> 20
-    line [17, 16, 19, 19]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 15 --> 21
+    line [17, 16, 19, 20]
 ```
 
-2026-10-31 17 → 2026-12-03 19（+2）
+2026-11-01 17 → 2026-12-04 20（+3）
 
 
 ---

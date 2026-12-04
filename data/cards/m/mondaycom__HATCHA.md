@@ -1,6 +1,6 @@
 # mondaycom/HATCHA
 
-⭐ 105 · TypeScript · MIT · 推送 2026-03-11 · [GitHub](https://github.com/mondaycom/HATCHA) · [官网](https://usehatcha.dev) · 组织维护
+⭐ 106 · TypeScript · MIT · 推送 2026-03-11 · [GitHub](https://github.com/mondaycom/HATCHA) · [官网](https://usehatcha.dev) · 组织维护
 
 **反向验证码组件：只放行 AI agent，拦截人类访问**
 
@@ -45,12 +45,12 @@ monday.com 开源的反向 CAPTCHA：通过大数乘法、字符串反转、二�
 ```mermaid
 xychart-beta
     title "mondaycom/HATCHA 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 103 --> 106
-    line [104, 105, 105]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 103 --> 107
+    line [104, 105, 106]
 ```
 
-2026-10-31 104 → 2026-12-03 105（+1）
+2026-11-01 104 → 2026-12-04 106（+2）
 
 
 ---

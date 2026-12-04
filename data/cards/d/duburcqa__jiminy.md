@@ -1,6 +1,6 @@
 # duburcqa/jiminy
 
-⭐ 301 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/duburcqa/jiminy) · [官网](https://duburcqa.github.io/jiminy) · 个人维护
+⭐ 302 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/duburcqa/jiminy) · [官网](https://duburcqa.github.io/jiminy) · 个人维护
 
 **面向机器人强化学习的快速多体动力学仿真器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "duburcqa/jiminy 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-04"]
     y-axis "stars" 300 --> 303
-    line [302, 301, 301]
+    line [302, 301, 302]
 ```
 
-2026-11-10 302 → 2026-12-03 301（-1）
+2026-11-10 302 → 2026-12-04 302（+0）
 
 
 ---

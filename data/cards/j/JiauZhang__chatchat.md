@@ -47,12 +47,12 @@ Python 编写的 agent 运行时，提供由多个 agent 组成的 Team（含工
 ```mermaid
 xychart-beta
     title "JiauZhang/chatchat 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

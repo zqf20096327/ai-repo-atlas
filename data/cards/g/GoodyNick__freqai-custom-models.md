@@ -1,6 +1,6 @@
 # GoodyNick/freqai-custom-models
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/GoodyNick/freqai-custom-models) · [官网](https://www.freqtrade.io/en/stable/) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/GoodyNick/freqai-custom-models) · [官网](https://www.freqtrade.io/en/stable/) · 个人维护
 
 **为 Freqtrade FreqAI 提供即拷即用的 LSTM/TCN 自定义模型文件**
 
@@ -41,6 +41,18 @@
 > L3: A small collection of self-contained FreqAI
 > L25: Both models predict a volatility-normalised forward-return score in `[-1, 1]`.
 > L114: `--freqaimodel` is required and resolves to
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GoodyNick/freqai-custom-models 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thiagodnf/wumpus-world-simulator 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "thiagodnf/wumpus-world-simulator 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 51 --> 54
-    line [52, 53]
+    line [52, 53, 53]
 ```
 
-2026-10-31 52 → 2026-12-03 53（+1）
+2026-11-01 52 → 2026-12-04 53（+1）
 
 
 ---

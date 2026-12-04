@@ -1,6 +1,6 @@
 # lanerchenbuna/QueryForge
 
-⭐ 14 · Python · 推送 2026-11-07 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-12-03 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
 
 **面向业务用户的受治理 NL2SQL 分析平台：自然语言生成可审计 SQL**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lanerchenbuna/QueryForge 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "lanerchenbuna/QueryForge 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-10-31 13 → 2026-12-03 14（+1）
+2026-11-01 13 → 2026-12-04 14（+1）
 
 
 ---

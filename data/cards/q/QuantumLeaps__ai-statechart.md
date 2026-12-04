@@ -1,6 +1,6 @@
 # QuantumLeaps/ai-statechart
 
-⭐ 9 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/QuantumLeaps/ai-statechart) · [官网](https://www.state-machine.com/ai-statechart) · 组织维护
+⭐ 11 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/QuantumLeaps/ai-statechart) · [官网](https://www.state-machine.com/ai-statechart) · 组织维护
 
 **人机协作的状态机线性记法交互式演示工具**
 
@@ -40,6 +40,18 @@ Quantum Leaps 发布的 Linear Statechart Notation 参考实现演示：以缩�
 > L10: Interactive demonstration of the Linear Statechart Notation, designed for **collaboration between humans and AI**. 
 > L25: - The drawing is computed from the model by fixed rules, so it changes only where the model changes, and a model wr
 > L54: This is the first public version (November 2026): the reference implementation described in the paper. Coming next:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuantumLeaps/ai-statechart 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 8 --> 12
+    line [9, 11]
+```
+
+2026-12-03 9 → 2026-12-04 11（+2）
 
 
 ---

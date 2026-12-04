@@ -1,6 +1,6 @@
 # IntelliSensing/RS-Agent
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/IntelliSensing/RS-Agent) · [官网](https://jarvis33yu.github.io/RS-Agent-website/) · 组织维护 · 中文 README
+⭐ 144 · Python · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/IntelliSensing/RS-Agent) · [官网](https://jarvis33yu.github.io/RS-Agent-website/) · 组织维护 · 中文 README
 
 **面向遥感的 LLM 智能体：对话式完成遥感图像分析任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IntelliSensing/RS-Agent 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 139 --> 144
-    line [141, 140, 141, 142, 143, 143]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 139 --> 145
+    line [141, 140, 141, 142, 143, 144]
 ```
 
-2026-10-31 141 → 2026-12-03 143（+2）
+2026-11-01 141 → 2026-12-04 144（+3）
 
 
 ---

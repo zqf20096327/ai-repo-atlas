@@ -1,6 +1,6 @@
 # CrayLabs/SmartSim
 
-⭐ 278 · Python · BSD-2-Clause · 推送 2026-10-26 · [GitHub](https://github.com/CrayLabs/SmartSim) · 组织维护
+⭐ 279 · Python · BSD-2-Clause · 推送 2026-10-26 · [GitHub](https://github.com/CrayLabs/SmartSim) · 组织维护
 
 **在 HPC 系统上启动 ML 与仿真工作流的基础设施库**
 
@@ -45,12 +45,12 @@ SmartSim 是一个 Python 工作流库，用于在 HPC 系统上创建、配置�
 ```mermaid
 xychart-beta
     title "CrayLabs/SmartSim 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-25", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 274 --> 279
-    line [275, 276, 277, 278, 278]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 274 --> 280
+    line [275, 276, 277, 278, 279]
 ```
 
-2026-10-31 275 → 2026-12-03 278（+3）
+2026-11-01 275 → 2026-12-04 279（+4）
 
 
 ---

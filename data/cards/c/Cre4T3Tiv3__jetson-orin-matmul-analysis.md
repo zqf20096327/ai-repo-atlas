@@ -1,6 +1,6 @@
 # Cre4T3Tiv3/jetson-orin-matmul-analysis
 
-⭐ 22 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/Cre4T3Tiv3/jetson-orin-matmul-analysis) · [官网](https://bytestacklabs.com) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/Cre4T3Tiv3/jetson-orin-matmul-analysis) · [官网](https://bytestacklabs.com) · 个人维护
 
 **Jetson Orin Nano 上 CUDA 矩阵乘法的基准测试框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cre4T3Tiv3/jetson-orin-matmul-analysis 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 21（-1）
 
 
 ---

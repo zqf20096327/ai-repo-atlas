@@ -1,6 +1,6 @@
 # langchain-ai/langchain-cohere
 
-⭐ 49 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/langchain-ai/langchain-cohere) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-cohere) · 组织维护
 
 **Cohere 模型接入 LangChain 的官方集成包**
 
@@ -43,12 +43,12 @@ langchain-ai 维护的 Cohere 集成仓库，含单一 Python 包 langchain-cohe
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-cohere 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-10-31 49 → 2026-12-03 49（+0）
+2026-11-01 49 → 2026-12-04 49（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kyros-494/kyros-ai
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/Kyros-494/kyros-ai) · [官网](https://kyros-494.github.io/kyros-ai/) · 个人维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/Kyros-494/kyros-ai) · [官网](https://kyros-494.github.io/kyros-ai/) · 个人维护
 
 **AI Agent 持久化记忆系统：三类记忆+遗忘曲线+防篡改**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kyros-494/kyros-ai 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-04"]
     y-axis "stars" 57 --> 75
-    line [74, 59, 58, 59, 59]
+    line [74, 59, 58, 59, 58]
 ```
 
-2026-10-31 74 → 2026-12-03 59（-15）
+2026-11-01 74 → 2026-12-04 58（-16）
 
 
 ---

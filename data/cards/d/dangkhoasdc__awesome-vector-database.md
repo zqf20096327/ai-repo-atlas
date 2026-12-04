@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dangkhoasdc/awesome-vector-database 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "dangkhoasdc/awesome-vector-database 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 361 --> 364
-    line [362, 363]
+    line [362, 363, 363]
 ```
 
-2026-10-31 362 → 2026-12-03 363（+1）
+2026-11-01 362 → 2026-12-04 363（+1）
 
 
 ---

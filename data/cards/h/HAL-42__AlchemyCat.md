@@ -1,6 +1,6 @@
 # HAL-42/AlchemyCat
 
-⭐ 107 · Python · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/HAL-42/AlchemyCat) · [官网](https://github.com/HAL-42/AlchemyCat) · 个人维护 · 中文 README
+⭐ 106 · Python · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/HAL-42/AlchemyCat) · [官网](https://github.com/HAL-42/AlchemyCat) · 个人维护 · 中文 README
 
 **面向机器学习研究的 Python 配置系统与自动调参工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HAL-42/AlchemyCat 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 106 --> 108
-    line [107, 107]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 105 --> 108
+    line [107, 106]
 ```
 
-2026-10-31 107 → 2026-12-03 107（+0）
+2026-11-01 107 → 2026-12-04 106（-1）
 
 
 ---

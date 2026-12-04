@@ -1,6 +1,6 @@
 # zou172866/Antigravity-agy-cmd
 
-⭐ 78 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
+⭐ 82 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
 **Google Antigravity 插件：任务路由与守护规则，防止 agent 提前停止**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zou172866/Antigravity-agy-cmd 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 53 --> 80
-    line [55, 66, 72, 74, 75, 78]
+    title "zou172866/Antigravity-agy-cmd 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 53 --> 84
+    line [55, 66, 72, 74, 75, 78, 82]
 ```
 
-2026-11-26 55 → 2026-12-03 78（+23）
+2026-11-26 55 → 2026-12-04 82（+27）
 
 
 ---

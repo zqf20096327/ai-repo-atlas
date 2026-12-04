@@ -1,6 +1,6 @@
 # dxu2/underthread
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/dxu2/underthread) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dxu2/underthread) · 个人维护 · 中文 README
 
 **给 Claude Code 用户的本地多 agent 团队仪表盘，人工一键审批产出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dxu2/underthread 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-29", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-03 3（+0）
+2026-11-29 3 → 2026-12-04 3（+0）
 
 
 ---

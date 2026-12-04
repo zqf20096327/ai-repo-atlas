@@ -45,12 +45,12 @@ Python 辅助库，用于在 FastAPI 后端实现 Vercel AI SDK 协议，使 Nex
 ```mermaid
 xychart-beta
     title "doganarif/fastapi-ai-sdk 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-10-31 62 → 2026-12-03 62（+0）
+2026-11-01 62 → 2026-12-04 62（+0）
 
 
 ---

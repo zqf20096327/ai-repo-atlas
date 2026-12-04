@@ -1,6 +1,6 @@
 # zxbb1190/VoxGo_game_voice_trans
 
-⭐ 29 · Python · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/zxbb1190/VoxGo_game_voice_trans) · [官网](https://voxgo.cn/) · 个人维护 · 中文 README
+⭐ 29 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/zxbb1190/VoxGo_game_voice_trans) · [官网](https://voxgo.cn/) · 个人维护 · 中文 README
 
 **给 PC 游戏玩家的实时语音翻译浮窗，识别并翻译游戏语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zxbb1190/VoxGo_game_voice_trans 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04"]
     y-axis "stars" 21 --> 30
     line [25, 22, 25, 26, 27, 28, 29, 29]
 ```
 
-2026-10-31 25 → 2026-12-03 29（+4）
+2026-11-01 25 → 2026-12-04 29（+4）
 
 
 ---

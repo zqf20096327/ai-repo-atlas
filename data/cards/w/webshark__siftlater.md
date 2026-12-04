@@ -1,6 +1,6 @@
 # webshark/siftlater
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/webshark/siftlater) · [官网](https://siftlater.com) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/webshark/siftlater) · [官网](https://siftlater.com) · 个人维护
 
 **自托管的稍后读收件箱：Telegram 投递，AI 总结并按主题归档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "webshark/siftlater 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-03 3（+0）
+2026-12-02 3 → 2026-12-04 3（+0）
 
 
 ---

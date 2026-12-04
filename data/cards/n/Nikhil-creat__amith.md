@@ -40,6 +40,18 @@ AMITH 是一个多模态 AI 助手应用：通过浏览器 PWA 提供语音输�
 > L1: # AMITH — Autonomous Multimodal Intelligent Technology Hub
 > L5: Groq + Gemini with auto-detected live models and fallback · voice in/out with barge-in · camera presence + Gemini vi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/amith 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a92bb53416ec` · [字段定义](../../DATASET.md)*

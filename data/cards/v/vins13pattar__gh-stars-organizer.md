@@ -1,6 +1,6 @@
 # vins13pattar/gh-stars-organizer
 
-⭐ 14 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/vins13pattar/gh-stars-organizer) · [官网](https://vinodspattar.in/gh-stars-organizer/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/vins13pattar/gh-stars-organizer) · [官网](https://vinodspattar.in/gh-stars-organizer/) · 个人维护
 
 **用 LLM 与嵌入把 GitHub stars 整理成可检索知识库的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vins13pattar/gh-stars-organizer 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-01", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-10-31 13 → 2026-12-03 14（+1）
+2026-11-01 13 → 2026-12-04 15（+2）
 
 
 ---

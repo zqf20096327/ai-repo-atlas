@@ -1,6 +1,6 @@
 # Mardhianto/Libre-Manga-Translator
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Mardhianto/Libre-Manga-Translator) · [官网](https://libre.mangatl.asia) · 个人维护
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Mardhianto/Libre-Manga-Translator) · [官网](https://libre.mangatl.asia) · 个人维护
 
 **漫画读者浏览器扩展：本地/云端翻译漫画页**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mardhianto/Libre-Manga-Translator 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-11", "2026-11-13", "2026-11-25", "2026-12-04"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-11 3 → 2026-12-03 5（+2）
+2026-11-11 3 → 2026-12-04 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Curated-Awesome-Lists/awesome-ai-music-generation
 
-⭐ 513 · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) · 组织维护
+⭐ 514 · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) · 组织维护
 
 **AI 音乐生成资源策展清单：项目、论文、课程与书籍**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Curated-Awesome-Lists/awesome-ai-music-generation 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 501 --> 514
-    line [503, 502, 505, 506, 507, 508, 509, 510, 509, 510, 511, 512, 513]
+    title "Curated-Awesome-Lists/awesome-ai-music-generation 星数(近 14 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 501 --> 515
+    line [503, 502, 505, 506, 507, 508, 509, 510, 509, 510, 511, 512, 513, 514]
 ```
 
-2026-10-30 503 → 2026-12-03 513（+10）
+2026-10-31 503 → 2026-12-04 514（+11）
 
 
 ---

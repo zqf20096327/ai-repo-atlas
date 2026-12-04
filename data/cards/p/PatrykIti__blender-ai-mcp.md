@@ -1,6 +1,6 @@
 # PatrykIti/blender-ai-mcp
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/PatrykIti/blender-ai-mcp) · 个人维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/PatrykIti/blender-ai-mcp) · 个人维护
 
 **供 MCP 客户端控制 Blender 的 MCP 服务器（已停止维护）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PatrykIti/blender-ai-mcp 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 64 --> 68
-    line [66, 65, 66, 67, 67]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 64 --> 73
+    line [66, 65, 66, 67, 72]
 ```
 
-2026-10-31 66 → 2026-12-03 67（+1）
+2026-11-01 66 → 2026-12-04 72（+6）
 
 
 ---

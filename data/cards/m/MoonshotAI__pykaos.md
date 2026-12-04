@@ -43,12 +43,12 @@ MoonshotAI 开发的 PyKAOS：为 AI agent 提供轻量级的操作系统抽象�
 ```mermaid
 xychart-beta
     title "MoonshotAI/pykaos 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-31 20 → 2026-12-03 20（+0）
+2026-11-01 20 → 2026-12-04 20（+0）
 
 
 ---

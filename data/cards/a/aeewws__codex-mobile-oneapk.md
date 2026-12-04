@@ -1,6 +1,6 @@
 # aeewws/codex-mobile-oneapk
 
-⭐ 26 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aeewws/codex-mobile-oneapk) · 个人维护 · 中文 README
+⭐ 27 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aeewws/codex-mobile-oneapk) · 个人维护 · 中文 README
 
 **把本地 Codex 运行时打包进单 APK 的 Android 手机客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aeewws/codex-mobile-oneapk 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-10-31 24 → 2026-12-03 26（+2）
+2026-11-01 24 → 2026-12-04 27（+3）
 
 
 ---

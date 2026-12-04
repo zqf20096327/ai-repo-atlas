@@ -1,6 +1,6 @@
 # samdev5338/chipformer
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/samdev5338/chipformer) · [官网](https://samdev5338.github.io) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/samdev5338/chipformer) · [官网](https://samdev5338.github.io) · 个人维护
 
 **面向普通玩家：在 Windows 上用 transformer 实时运行 Tetris 等 CHIP-8 游戏**
 
@@ -40,6 +40,18 @@
 > L9: chipformer is an end-user application that lets you run classic CHIP-8 games on Windows. It is a transformer that wo
 > L15: What makes chipformer special is that it does not use a traditional emulator. Instead, it predicts what the compute
 > L66: A traditional emulator is a program that pretends to be another computer. It reads the game's instructions and exec
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samdev5338/chipformer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
 
 
 ---

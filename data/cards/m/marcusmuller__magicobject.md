@@ -1,6 +1,6 @@
 # marcusmuller/magicobject
 
-⭐ 3 · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/marcusmuller/magicobject) · 个人维护
+⭐ 4 · C++ · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/marcusmuller/magicobject) · 个人维护
 
 **面向建筑师的 3D 模型整理工具：优化网格、UV、2D 符号并打包 Archicad 库**
 
@@ -45,12 +45,12 @@ Windows x64 桌面应用，用于把 3D 模型整理为建筑库可用的对象�
 ```mermaid
 xychart-beta
     title "marcusmuller/magicobject 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-29 3 → 2026-12-03 3（+0）
+2026-11-29 3 → 2026-12-04 4（+1）
 
 
 ---

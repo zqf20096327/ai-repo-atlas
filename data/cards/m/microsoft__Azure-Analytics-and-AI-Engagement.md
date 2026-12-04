@@ -1,6 +1,6 @@
 # microsoft/Azure-Analytics-and-AI-Engagement
 
-⭐ 179 · Jupyter Notebook · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/microsoft/Azure-Analytics-and-AI-Engagement) · 组织维护
+⭐ 179 · Jupyter Notebook · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/Azure-Analytics-and-AI-Engagement) · 组织维护
 
 **微软面向合作伙伴的行业场景 Data & AI 演示加速器（DPoC）索引**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Azure-Analytics-and-AI-Engagement 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-03"]
+    x-axis ["2026-10-31", "2026-12-04"]
     y-axis "stars" 178 --> 180
     line [179, 179]
 ```
 
-2026-10-30 179 → 2026-12-03 179（+0）
+2026-10-31 179 → 2026-12-04 179（+0）
 
 
 ---

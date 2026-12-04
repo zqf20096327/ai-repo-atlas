@@ -1,6 +1,6 @@
 # bigboxer23/meural-control
 
-⭐ 13 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/bigboxer23/meural-control) · 个人维护
+⭐ 13 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bigboxer23/meural-control) · 个人维护
 
 **向 Meural 数字画框推送官方不支持来源内容的 Java 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bigboxer23/meural-control 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 13（+0）
 
 
 ---

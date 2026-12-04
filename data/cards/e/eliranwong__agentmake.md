@@ -46,12 +46,12 @@ Python 库形式的 agent 开发套件（ADK），提供单一签名函数 agent
 ```mermaid
 xychart-beta
     title "eliranwong/agentmake 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-31 30 → 2026-12-03 30（+0）
+2026-11-01 30 → 2026-12-04 30（+0）
 
 
 ---

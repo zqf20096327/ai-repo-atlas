@@ -1,6 +1,6 @@
 # vllm-project/tpu-inference
 
-⭐ 484 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vllm-project/tpu-inference) · [官网](https://docs.vllm.ai/projects/tpu) · 组织维护
+⭐ 484 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vllm-project/tpu-inference) · [官网](https://docs.vllm.ai/projects/tpu) · 组织维护
 
 **vLLM 的 TPU 推理后端，聚焦 JAX 模型服务**
 
@@ -46,12 +46,12 @@ vLLM 项目下的 TPU 硬件插件，原名 tpu-inference，现迁往 vllm-proje
 ```mermaid
 xychart-beta
     title "vllm-project/tpu-inference 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-26", "2026-12-03", "2026-12-04"]
     y-axis "stars" 466 --> 485
-    line [471, 472, 467, 478, 479, 480, 481, 483, 484]
+    line [472, 467, 478, 479, 480, 481, 483, 484, 484]
 ```
 
-2026-10-31 471 → 2026-12-03 484（+13）
+2026-11-01 472 → 2026-12-04 484（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # duliangkuan/fengyun-publish
 
-⭐ 25 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/duliangkuan/fengyun-publish) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/duliangkuan/fengyun-publish) · 个人维护 · 中文 README
 
 **单人微信公众号的 19 步 AI 写作发布流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "duliangkuan/fengyun-publish 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-10-31 25 → 2026-12-03 25（+0）
+2026-11-01 25 → 2026-12-04 26（+1）
 
 
 ---

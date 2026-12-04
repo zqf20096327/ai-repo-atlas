@@ -1,6 +1,6 @@
 # DJTOMATO/GarlicDiffusion
 
-⭐ 4 · C · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/DJTOMATO/GarlicDiffusion) · [官网](https://djtomato.github.io/GarlicDiffusion) · 个人维护
+⭐ 5 · C · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/DJTOMATO/GarlicDiffusion) · [官网](https://djtomato.github.io/GarlicDiffusion) · 个人维护
 
 **在 PS4 主机 GPU 上离线运行 Stable Diffusion 的 homebrew**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DJTOMATO/GarlicDiffusion 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "DJTOMATO/GarlicDiffusion 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-02 3 → 2026-12-03 4（+1）
+2026-12-02 3 → 2026-12-04 5（+2）
 
 
 ---

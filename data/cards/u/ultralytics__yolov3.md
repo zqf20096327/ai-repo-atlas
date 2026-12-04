@@ -1,10 +1,10 @@
 # ultralytics/yolov3
 
-⭐ 10,654 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ultralytics/yolov3) · [官网](https://docs.ultralytics.com/models/yolov3/) · 组织维护
+⭐ 10,653 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ultralytics/yolov3) · [官网](https://docs.ultralytics.com/models/yolov3/) · 组织维护 · 中文 README
 
-**给开发者的 YOLOv3 目标检测 PyTorch 实现（训练/推理/导出）**
+**面向实时目标检测用户的 PyTorch 版 YOLOv3 训练推理库**
 
-Ultralytics 维护的 YOLOv3、YOLOv3-SPP、YOLOv3-tiny 三个检测模型的 PyTorch 实现：将检测作为单次回归问题，一次前向直接输出边界框与类别概率。提供训练（COCO，可多 GPU）、验证、推理（支持摄像头/图片/视频等来源）与多格式导出（TorchScript、ONNX、OpenVINO、TensorRT、CoreML、PaddlePaddle），模型与数据集首次使用时自动下载，架构以 YAML 声明式定义。AGPL-3.0 许可，商业用途需另购 Enterprise License。
+以 PyTorch 实现 YOLOv3、YOLOv3-SPP 与 YOLOv3-tiny 三个检测模型，提供训练、验证、推理与多格式导出工具，复用 ultralytics 包的共享工具。模型按 models/*.yaml 声明式定义，三个预训练权重（COCO 80 类）首次使用时自动下载；detect.py 支持摄像头、图片、视频等输入源，export.py 可导出 TorchScript、ONNX、OpenVINO、TensorRT、CoreML、PaddlePaddle 格式。安装需 Python>=3.8、PyTorch>=1.8；许可为 AGPL-3.0，商用需 Enterprise License。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Ultralytics 维护的 YOLOv3、YOLOv3-SPP、YOLOv3-tiny 三个检测模型的 Py
 
 ## 能力要点
 
-- YOLOv3 / YOLOv3-SPP / YOLOv3-tiny 三个模型变体，COCO 预训练权重自动下载
-- 支持训练、验证、推理与多格式导出（ONNX/TensorRT/CoreML 等）
-- 架构以 models/*.yaml 声明式定义，可不经编写 Python 修改结构
-- 支持 PyTorch Hub 加载、多 GPU 训练与 TTA/模型集成等技巧
+- 提供 YOLOv3/YOLOv3-SPP/YOLOv3-tiny 三种变体的训练、验证、推理与导出工具链
+- COCO 80 类预训练权重首次使用自动下载，支持 PyTorch Hub 直接加载
+- detect.py 支持摄像头、图片、视频等多源推理，结果存至 runs/detect
+- 导出 TorchScript、ONNX、OpenVINO、TensorRT、CoreML、PaddlePaddle 格式
 
 ## 适用场景
 
-- 在自有数据集上训练目标检测模型
-- 对图片、视频或摄像头流做实时目标检测推理
+- 在自己的数据集上训练 YOLOv3 检测模型
+- 对图片、视频或摄像头画面做实时目标检测
 - 将模型导出为 ONNX/TensorRT 等格式部署到边缘设备
 
 ## 场景标签
 
-`目标检测` `模型训练` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L14: Ultralytics YOLOv3 is a PyTorch implementation of the YOLOv3 (You Only Look Once, version 3) real-time object detec
 > L16: This repository packages the three classic YOLOv3 detection models — **YOLOv3**, **YOLOv3-SPP**, and **YOLOv3-tiny*
-> L84: Validate accuracy with `python val.py --weights yolov3.pt --data coco.yaml`, and export to other formats (TorchScri
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ultralytics/yolov3 星数(近 18 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 10620 --> 10657
-    line [10629, 10630, 10631, 10623, 10632, 10637, 10638, 10639, 10642, 10645, 10646, 10647, 10648, 10649, 10650, 10649, 10648, 10654]
+    line [10630, 10631, 10623, 10632, 10637, 10638, 10639, 10642, 10645, 10646, 10647, 10648, 10649, 10650, 10649, 10648, 10654, 10653]
 ```
 
-2026-10-31 10,629 → 2026-12-03 10,654（+25）
+2026-11-01 10,630 → 2026-12-04 10,653（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `40fc9547f7e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `a7b1efa5dd1e` · [字段定义](../../DATASET.md)*

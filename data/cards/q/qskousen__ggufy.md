@@ -1,6 +1,6 @@
 # qskousen/ggufy
 
-⭐ 111 · Zig · MIT · 推送 2026-11-25 · [GitHub](https://github.com/qskousen/ggufy) · 个人维护
+⭐ 113 · Zig · MIT · 推送 2026-11-25 · [GitHub](https://github.com/qskousen/ggufy) · 个人维护
 
 **为扩散模型与 LLM 提供安全张量/GGUF 格式转换的 CLI/GUI 工具**
 
@@ -46,12 +46,12 @@ Zig 编写的单文件可执行格式转换工具，提供 CLI 与 GUI 两种形
 ```mermaid
 xychart-beta
     title "qskousen/ggufy 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 108 --> 112
-    line [109, 110, 111, 111]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-13", "2026-12-04"]
+    y-axis "stars" 108 --> 114
+    line [109, 110, 111, 113]
 ```
 
-2026-10-31 109 → 2026-12-03 111（+2）
+2026-11-01 109 → 2026-12-04 113（+4）
 
 
 ---

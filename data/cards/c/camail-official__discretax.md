@@ -1,6 +1,6 @@
 # camail-official/discretax
 
-⭐ 38 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/camail-official/discretax) · [官网](https://www.camail.org/discretax) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/camail-official/discretax) · [官网](https://www.camail.org/discretax) · 组织维护
 
 **面向 JAX 用户的轻量级状态空间模型实现集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "camail-official/discretax 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-10-31 38 → 2026-12-03 38（+0）
+2026-11-01 38 → 2026-12-04 39（+1）
 
 
 ---

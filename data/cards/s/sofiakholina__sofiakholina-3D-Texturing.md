@@ -41,6 +41,18 @@
 > L20: **Только для Windows, видеокарт NVIDIA с актуальным драйвером (от 6 GB VRAM для GGUF-версий, от 12 GB для остальных
 > L58: **Texture your own 3D model from photos in ComfyUI. Includes four workflows and an installer.**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sofiakholina/sofiakholina-3D-Texturing 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `0054dea01f91` · [字段定义](../../DATASET.md)*

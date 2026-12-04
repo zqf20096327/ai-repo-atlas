@@ -45,12 +45,12 @@ IUST-DeepFuzz 是一个用深度神经语言模型（TensorFlow/Keras，含 RNN�
 ```mermaid
 xychart-beta
     title "m-zakeri/iust_deep_fuzz 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-31 41 → 2026-12-03 41（+0）
+2026-11-01 41 → 2026-12-04 41（+0）
 
 
 ---

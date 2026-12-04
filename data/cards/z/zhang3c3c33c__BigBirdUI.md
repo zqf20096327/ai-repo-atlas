@@ -1,6 +1,6 @@
 # zhang3c3c33c/BigBirdUI
 
-⭐ 13 · Kotlin · MIT · 推送 2026-09-30 · [GitHub](https://github.com/zhang3c3c33c/BigBirdUI) · 个人维护 · 中文 README
+⭐ 14 · Kotlin · MIT · 推送 2026-09-30 · [GitHub](https://github.com/zhang3c3c33c/BigBirdUI) · 个人维护 · 中文 README
 
 **让 AI 通过对话操作手机的助手，支持安卓后台执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhang3c3c33c/BigBirdUI 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 14（+1）
 
 
 ---

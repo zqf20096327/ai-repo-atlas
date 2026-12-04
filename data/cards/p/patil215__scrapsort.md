@@ -45,12 +45,12 @@ Hackathon 项目（Greylock Hackfest 2017）：用相机拍摄托盘上的垃圾
 ```mermaid
 xychart-beta
     title "patil215/scrapsort 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-10-31 31 → 2026-12-03 31（+0）
+2026-11-01 31 → 2026-12-04 31（+0）
 
 
 ---

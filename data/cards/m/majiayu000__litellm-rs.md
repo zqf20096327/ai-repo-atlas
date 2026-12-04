@@ -1,6 +1,6 @@
 # majiayu000/litellm-rs
 
-⭐ 124 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/majiayu000/litellm-rs) · [官网](https://docs.rs/litellm-rs) · 个人维护 · 中文 README
+⭐ 125 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/majiayu000/litellm-rs) · [官网](https://docs.rs/litellm-rs) · 个人维护 · 中文 README
 
 **自托管 Rust LLM 网关：统一 OpenAI 兼容 API 与多供应商路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "majiayu000/litellm-rs 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-28", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-28", "2026-12-02", "2026-12-04"]
     y-axis "stars" 120 --> 126
-    line [121, 123, 124, 125, 124, 124]
+    line [121, 123, 124, 125, 124, 125]
 ```
 
-2026-10-31 121 → 2026-12-03 124（+3）
+2026-11-01 121 → 2026-12-04 125（+4）
 
 
 ---

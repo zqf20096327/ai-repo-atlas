@@ -1,6 +1,6 @@
 # Saganaki22/obs-dlss5-nr
 
-⭐ 21 · C++ · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Saganaki22/obs-dlss5-nr) · 个人维护
+⭐ 22 · C++ · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Saganaki22/obs-dlss5-nr) · 个人维护
 
 **在 OBS 任意视频源上运行 NVIDIA DLSS 5 神经渲染的滤镜插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/obs-dlss5-nr 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 19 --> 22
-    line [21, 20, 21, 21]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 19 --> 23
+    line [21, 20, 21, 22]
 ```
 
-2026-10-31 21 → 2026-12-03 21（+0）
+2026-11-01 21 → 2026-12-04 22（+1）
 
 
 ---

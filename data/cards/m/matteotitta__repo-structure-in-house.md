@@ -1,6 +1,6 @@
 # matteotitta/repo-structure-in-house
 
-⭐ 74 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/matteotitta/repo-structure-in-house) · [官网](https://genesysgrowth.com) · 个人维护
+⭐ 74 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/matteotitta/repo-structure-in-house) · [官网](https://genesysgrowth.com) · 个人维护
 
 **给 B2B 营销人员的 Claude Code 上下文目录模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matteotitta/repo-structure-in-house 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-04"]
     y-axis "stars" 67 --> 75
     line [70, 68, 70, 71, 72, 73, 74, 74]
 ```
 
-2026-10-31 70 → 2026-12-03 74（+4）
+2026-11-01 70 → 2026-12-04 74（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # mupt-ai/self-bench
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mupt-ai/self-bench) · [官网](https://selfbench.dev) · 组织维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mupt-ai/self-bench) · [官网](https://selfbench.dev) · 组织维护
 
 **用仓库自身合并 PR 构建私有评测，为代码库选模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mupt-ai/self-bench 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 32 --> 35
-    line [34, 33, 34, 34]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 32 --> 36
+    line [34, 33, 34, 35]
 ```
 
-2026-10-31 34 → 2026-12-03 34（+0）
+2026-11-01 34 → 2026-12-04 35（+1）
 
 
 ---

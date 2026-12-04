@@ -41,6 +41,18 @@
 > L5: Ame is a local-first Windows photo library for everyday use, with image browsing, intelligent
 > L50: SigLIP 2 classifies images locally, with GPU acceleration on supported devices. Results appear as
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cedarflake/Cedarflake-Ame 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-03 12 → 2026-12-04 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `e83b28fec914` · [字段定义](../../DATASET.md)*

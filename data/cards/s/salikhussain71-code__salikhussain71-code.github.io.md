@@ -1,6 +1,6 @@
 # salikhussain71-code/salikhussain71-code.github.io
 
-⭐ 48 · HTML · 推送 2026-10-30 · [GitHub](https://github.com/salikhussain71-code/salikhussain71-code.github.io) · [官网](https://salikhussain71-code.github.io/) · 个人维护
+⭐ 48 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/salikhussain71-code/salikhussain71-code.github.io) · [官网](https://salikhussain71-code.github.io/) · 个人维护
 
 **低资源乌尔都语 NLP 研究者的个人学术主页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "salikhussain71-code/salikhussain71-code.github.io 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 42 --> 49
-    line [43, 44, 45, 46, 47, 48, 48]
+    title "salikhussain71-code/salikhussain71-code.github.io 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 43 --> 49
+    line [44, 45, 46, 47, 48, 48]
 ```
 
-2026-10-31 43 → 2026-12-03 48（+5）
+2026-11-01 44 → 2026-12-04 48（+4）
 
 
 ---

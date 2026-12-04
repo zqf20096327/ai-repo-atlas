@@ -1,6 +1,6 @@
 # nicremo/gguf-check
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nicremo/gguf-check) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nicremo/gguf-check) · 个人维护
 
 **扫描本地 LLM 模型文件中隐藏恶意内容的只读离线工具**
 
@@ -40,6 +40,18 @@
 > L7: Cross-platform security scanner for local AI models (macOS, Linux, Windows). Inspects **GGUF**, **Safetensors**, **P
 > L9: - **100% read-only & offline:** Never loads, runs, or executes any AI model, chat template, or pickle payload. Zero 
 > L63: - **GGUF (v2/v3, all 36 active GGML tensor types):** Header padding, inter-tensor gaps, trailing overlays behind th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nicremo/gguf-check 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-03 4 → 2026-12-04 6（+2）
 
 
 ---

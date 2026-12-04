@@ -1,6 +1,6 @@
 # alem-world/alem-env
 
-⭐ 58 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alem-world/alem-env) · [官网](https://alem-world.github.io) · 组织维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alem-world/alem-env) · [官网](https://alem-world.github.io) · 组织维护 · 中文 README
 
 **面向 LLM 与 MARL 的多智能体协调 JAX 基准环境**
 
@@ -47,12 +47,12 @@ Alem 是基于 JAX 的开放式多智能体协调基准，构建于 Craftax 之�
 ```mermaid
 xychart-beta
     title "alem-world/alem-env 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 55 --> 59
-    line [57, 56, 57, 56, 57, 58, 58]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 55 --> 60
+    line [57, 56, 57, 56, 57, 58, 59]
 ```
 
-2026-10-31 57 → 2026-12-03 58（+1）
+2026-11-01 57 → 2026-12-04 59（+2）
 
 
 ---

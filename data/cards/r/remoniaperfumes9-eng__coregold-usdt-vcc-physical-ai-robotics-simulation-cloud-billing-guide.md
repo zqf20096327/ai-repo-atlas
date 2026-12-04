@@ -1,6 +1,6 @@
 # remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide
 
-⭐ 18 · 推送 2026-12-01 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-12-01 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向硬件/AI 团队的 CoreGold USDT 虚拟卡开卡与使用教程**
 
@@ -40,6 +40,18 @@
 > L9: Using **CoreGold** lets teams fund centrally via **USDT (TRC20)** and issue isolated US-issued virtual cards per wor
 > L13: ### 1. Issue Dedicated Cards per Workstream (Cloud, Tooling, Procurement)
 > L39: 1. Click **Apply for Card (申请开卡)** in the left menu and choose an **Individual Plan** (such as Diamond Plan or AI S
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 17 --> 33
+    line [18, 32]
+```
+
+2026-12-03 18 → 2026-12-04 32（+14）
 
 
 ---

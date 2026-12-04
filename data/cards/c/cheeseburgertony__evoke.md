@@ -1,6 +1,6 @@
 # cheeseburgertony/evoke
 
-⭐ 160 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/cheeseburgertony/evoke) · [官网](https://evoke-mocha.vercel.app) · 个人维护 · 中文 README
+⭐ 159 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/cheeseburgertony/evoke) · [官网](https://evoke-mocha.vercel.app) · 个人维护 · 中文 README
 
 **用自然语言对话生成完整 Web 应用并实时预览的平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cheeseburgertony/evoke 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 158 --> 166
-    line [165, 159, 160, 160]
+    line [165, 159, 160, 159]
 ```
 
-2026-10-31 165 → 2026-12-03 160（-5）
+2026-11-01 165 → 2026-12-04 159（-6）
 
 
 ---

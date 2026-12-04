@@ -1,6 +1,6 @@
 # llnl/LEAP
 
-⭐ 263 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/llnl/LEAP) · [官网](https://leapct.readthedocs.io) · 组织维护
+⭐ 264 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/llnl/LEAP) · [官网](https://leapct.readthedocs.io) · 组织维护
 
 **LLNL 出品的 3D CT 重建算法库，含 Python/C++ API 与 PyQt GUI**
 
@@ -45,12 +45,12 @@ C++/CUDA 实现的 3D 断层成像算法库，覆盖预处理、正/反投影器
 ```mermaid
 xychart-beta
     title "llnl/LEAP 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 256 --> 264
-    line [259, 257, 261, 262, 263, 263]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 256 --> 265
+    line [259, 257, 261, 262, 263, 264]
 ```
 
-2026-10-31 259 → 2026-12-03 263（+4）
+2026-11-01 259 → 2026-12-04 264（+5）
 
 
 ---

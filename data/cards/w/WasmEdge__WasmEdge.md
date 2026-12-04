@@ -1,16 +1,16 @@
 # WasmEdge/WasmEdge
 
-⭐ 10,878 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/WasmEdge/WasmEdge) · [官网](https://WasmEdge.org) · 组织维护
+⭐ 10,877 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/WasmEdge/WasmEdge) · [官网](https://WasmEdge.org) · 组织维护 · 中文 README
 
-**轻量 WebAssembly 运行时：在服务器/边缘/设备上沙箱化运行 Wasm 与 GenAI 应用**
+**面向云原生与边缘场景的轻量级 WebAssembly 运行时**
 
-CNCF 官方沙箱项目 WasmEdge 提供一个轻量、可扩展的 WebAssembly 运行时，为 Wasm 字节码程序提供执行沙箱，隔离文件系统、socket、环境变量与进程等操作系统资源。可运行 C/C++、Rust、Swift、AssemblyScript、Kotlin 编译的标准 Wasm 程序，也可在沙箱中运行含 ES6/CJS/NPM 模块的 JavaScript。其上构建的 LlamaEdge 框架用于跨 GPU 在服务器、个人电脑与边缘设备上运行 LLM、语音转文本、文生图、TTS 等 GenAI 模型。支持从 CLI、Docker、宿主进程内（Go/Rust/C）或经 Kubernetes、Dapr 编排启动；README 注明当前尚未线程安全。
+WasmEdge 是 CNCF 官方沙箱项目，为 WebAssembly 字节码提供定义良好的执行沙箱，隔离文件系统、套接字、环境变量、进程等操作系统资源与内存空间。可运行 C/C++、Rust、Swift、AssemblyScript、Kotlin 编译的 Wasm 程序，也支持在沙箱中运行 JavaScript（含 ES6/CJS/NPM 模块），并提供网络套接字、数据库驱动及 AI 扩展。典型用途是在 SaaS、软件定义汽车、边缘节点、区块链节点中安全执行用户或社区贡献的插件代码；可从 CLI 启动、嵌入 Go/Rust/C 宿主应用，或经容器工具与 Kubernetes 编排。README 注明运行时尚不支持线程安全。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,40 @@ CNCF 官方沙箱项目 WasmEdge 提供一个轻量、可扩展的 WebAssembly �
 
 ## 能力要点
 
-- 为 Wasm 字节码提供执行沙箱，隔离 OS 资源与内存空间
-- 支持多源语言编译的 Wasm 程序与含 NPM 模块的 JavaScript 沙箱运行
-- LlamaEdge 框架基于其跨 GPU 运行 LLM/语音转文本/文生图/TTS 模型
-- 支持嵌入 Go/Rust/C 宿主进程及 Kubernetes、Dapr、容器工具编排
+- CNCF 官方沙箱项目的 WebAssembly 运行时
+- 支持多语言编译的 Wasm 程序与沙箱内 JavaScript（含 NPM 模块）
+- 提供云原生/边缘扩展：网络套接字、Postgres/MySQL 驱动、AI 扩展
+- 可嵌入 Go/Rust/C 宿主进程，支持容器工具与 Kubernetes 编排
 
 ## 适用场景
 
-- 在 SaaS、车联网、边缘节点中安全执行第三方插件代码
-- 通过 LlamaEdge 在本地或边缘设备运行开源 LLM
-- 以容器或 Kubernetes 编排方式运行 Wasm 微服务
+- 在 SaaS 或边缘节点中安全运行第三方贡献的插件函数
+- 以容器或微服务（Dapr）方式部署 Wasm 应用
+- 在软件产品中为外部开发者提供可扩展的嵌入函数机制
+- 在区块链节点或智能设备上执行 Wasm 程序
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:云原生/边缘计算基础设施
 
 ## 证据(README 行号)
 
-> L9: WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime. It is the fastest Wasm VM. WasmEdge
-> L29: The WasmEdge Runtime provides a well-defined execution sandbox for its contained WebAssembly bytecode program. The 
+> L7: WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime. It is the fastest Wasm VM. WasmEdge
+> L37: WasmEdge supports all standard WebAssembly features and many proposed extensions. It also supports a number of exte
+> L26: The WasmEdge Runtime provides a well-defined execution sandbox for its contained WebAssembly bytecode program. The 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "WasmEdge/WasmEdge 星数(近 22 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04"]
     y-axis "stars" 10840 --> 10881
-    line [10848, 10849, 10843, 10855, 10856, 10855, 10854, 10855, 10857, 10858, 10859, 10861, 10863, 10865, 10866, 10865, 10868, 10871, 10873, 10875, 10878, 10878]
+    line [10848, 10849, 10843, 10855, 10856, 10855, 10854, 10855, 10857, 10858, 10859, 10861, 10863, 10865, 10866, 10865, 10868, 10871, 10873, 10875, 10878, 10877]
 ```
 
-2026-10-31 10,848 → 2026-12-03 10,878（+30）
+2026-11-01 10,848 → 2026-12-04 10,877（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `b34f8597e54e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2b5b4c75808d` · [字段定义](../../DATASET.md)*

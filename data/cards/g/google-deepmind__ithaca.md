@@ -1,6 +1,6 @@
 # google-deepmind/ithaca
 
-⭐ 580 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google-deepmind/ithaca) · 组织维护
+⭐ 581 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google-deepmind/ithaca) · 组织维护
 
 **深度神经网络修复与溯源古希腊铭文的模型库**
 
@@ -46,12 +46,12 @@ DeepMind 与多所大学合作发布的深度神经网络 Ithaca 及其训练产
 ```mermaid
 xychart-beta
     title "google-deepmind/ithaca 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 577 --> 581
-    line [578, 580, 580]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 577 --> 582
+    line [578, 580, 581]
 ```
 
-2026-10-29 578 → 2026-12-03 580（+2）
+2026-10-30 578 → 2026-12-04 581（+3）
 
 
 ---

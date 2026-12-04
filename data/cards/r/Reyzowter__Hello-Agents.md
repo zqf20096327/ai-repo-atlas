@@ -1,6 +1,6 @@
 # Reyzowter/Hello-Agents
 
-⭐ 125 · Python · 推送 2026-06-23 · [GitHub](https://github.com/Reyzowter/Hello-Agents) · [官网](http://helloagents.org/) · 组织维护
+⭐ 126 · Python · 推送 2026-06-23 · [GitHub](https://github.com/Reyzowter/Hello-Agents) · [官网](http://helloagents.org/) · 组织维护
 
 **AI Agent 系统从零构建的开源教程课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Reyzowter/Hello-Agents 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
     y-axis "stars" 123 --> 127
-    line [125, 124, 126, 125, 125]
+    line [125, 124, 126, 125, 126]
 ```
 
-2026-10-31 125 → 2026-12-03 125（+0）
+2026-11-01 125 → 2026-12-04 126（+1）
 
 
 ---

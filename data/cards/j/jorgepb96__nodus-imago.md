@@ -1,6 +1,6 @@
 # jorgepb96/nodus-imago
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/jorgepb96/nodus-imago) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/jorgepb96/nodus-imago) · 个人维护
 
 **面向历史学者的历史图像编目、检索与 AI 分析桌面应用**
 
@@ -41,6 +41,18 @@
 > L10: Nodus Imago is a free, open-source desktop application developed by Jorge Pérez Burgueño for research with historic
 > L78: ### 6. Review optional AI suggestions
 > L80: Use AI to draft descriptions, transcribe backs, stamps and inscriptions, or suggest visual tags for one image or a 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jorgepb96/nodus-imago 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

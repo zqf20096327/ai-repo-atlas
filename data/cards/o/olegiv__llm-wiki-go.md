@@ -1,6 +1,6 @@
 # olegiv/llm-wiki-go
 
-⭐ 13 · Go · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/olegiv/llm-wiki-go) · 个人维护
+⭐ 13 · Go · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/olegiv/llm-wiki-go) · 个人维护
 
 **Karpathy 式 LLM Wiki 仓库脚手架：raw/ 存原始资料，wiki/ 存编译后知识**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "olegiv/llm-wiki-go 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 13（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # lidge-jun/opencodex
 
-⭐ 18,855 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lidge-jun/opencodex) · [官网](https://opencodex.me/) · 个人维护
+⭐ 18,868 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lidge-jun/opencodex) · [官网](https://opencodex.me/) · 个人维护
 
-**本地代理网关：让任意模型接入 Codex、Claude Code 等编码工具**
+**本地 LLM 网关：让 Codex/Claude Code 等编码工具使用任意模型**
 
-opencodex 是运行于本地的代理网关，接收 Responses、Chat Completions 与 Anthropic Messages 三种 API 并转换为各提供商的协议，携带流式、工具调用、推理与图片。面向使用 AI 编码工具的开发者：内置 40+ 提供商，支持 provider/model 路由语法、多提供商故障转移/加权的 Combo、OAuth 免 API key、Web 搜索与视觉 sidecar，以及带实时请求日志的 Web 控制台。通过 npm 安装 CLI，亦提供 macOS/Windows/Linux 桌面包；`ocx stop` 可恢复原始配置。
+opencodex 是运行在本地的代理网关，接收 Responses、Chat Completions 和 Anthropic Messages API 请求并翻译为各家提供商的协议，携带流式、工具调用、推理与图像内容。通过 Web 仪表盘（localhost:10100）配置 40+ 内置提供商或任意 OpenAI 兼容端点，支持 provider/model 路由语法、跨提供商的 failover/加权轮询 Combo、子代理模型、xAI/Anthropic/Kimi 的 OAuth 登录，以及非 OpenAI 模型的网页搜索与视觉 sidecar。CLI 经 npm 安装需 Node 18+；桌面应用（beta）提供 macOS/Windows/Linux 安装包，无需 Node 或 Bun。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ opencodex 是运行于本地的代理网关，接收 Responses、Chat Completion
 
 ## 能力要点
 
-- 40+ 内置提供商，接受 Responses/Chat Completions/Anthropic Messages API 并做协议转换
-- provider/model 路由语法与跨提供商故障转移/加权轮询 Combo
-- xAI、Anthropic、Kimi 的 OAuth 登录；Web 搜索与视觉 sidecar
-- Web 控制台含实时请求日志与缓存 token 统计；ocx stop 无残留退出
+- 接受 Responses/Chat Completions/Anthropic Messages 三种 API 并做协议翻译
+- 40+ 内置提供商及任意 OpenAI 兼容端点，provider/model 路由语法
+- Combo 提供 failover 与加权轮询，子代理可选用路由模型
+- 提供 live 请求日志仪表盘、/healthz 与 /readyz 健康端点
 
 ## 适用场景
 
-- 在 Codex CLI 中切换使用 Claude、Gemini、DeepSeek 等非 OpenAI 模型
-- 通过本地 OpenAI 兼容端点接入 Ollama 等本地运行时
-- 为多个 AI 编码工具统一管理提供商账号与密钥
+- 让 Claude Code/Codex 等工具使用非官方默认的模型
+- 本地集中管理多家模型提供商的账户与密钥
+- 跨提供商配置故障转移与负载分配的虚拟模型
 
 ## 场景标签
 
@@ -45,20 +45,21 @@ opencodex 是运行于本地的代理网关，接收 Responses、Chat Completion
 ## 证据(README 行号)
 
 > L50: opencodex is a lightweight local gateway between your coding tools and your model providers. It
-> L63: ocx start                         # proxy + dashboard on localhost:10100
+> L51: accepts the Responses, Chat Completions and Anthropic Messages APIs and translates each request into
+> L129: - **Use any LLM with Codex, Claude Code, Claude Desktop, and Grok Build** — 40+ providers out of
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lidge-jun/opencodex 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 17742 --> 18956
-    line [18068, 18107, 18138, 17843, 18298, 18359, 18399, 18441, 18487, 18532, 18575, 18599, 18613, 18637, 18666, 18685, 18697, 18709, 18728, 18750, 18765, 18775, 18776, 18790, 18829, 18855]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 17741 --> 18970
+    line [18107, 18138, 17843, 18298, 18359, 18399, 18441, 18487, 18532, 18575, 18599, 18613, 18637, 18666, 18685, 18697, 18709, 18728, 18750, 18765, 18775, 18776, 18790, 18829, 18855, 18868]
 ```
 
-2026-10-31 18,068 → 2026-12-03 18,855（+787）
+2026-11-01 18,107 → 2026-12-04 18,868（+761）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `a3286792b9f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3a20226fbe83` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # garfystyle/justmc-mcp
 
-⭐ 3 · JavaScript · 推送 2026-11-25 · [GitHub](https://github.com/garfystyle/justmc-mcp) · 个人维护
+⭐ 3 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/garfystyle/justmc-mcp) · 个人维护
 
 **给 AI 编程代理接 JustMC Creative+ 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "garfystyle/justmc-mcp 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-25", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-12-03 3（+0）
+2026-11-25 3 → 2026-12-04 3（+0）
 
 
 ---

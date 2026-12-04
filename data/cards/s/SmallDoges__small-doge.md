@@ -1,6 +1,6 @@
 # SmallDoges/small-doge
 
-⭐ 200 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/SmallDoges/small-doge) · [官网](https://huggingface.co/SmallDoge) · 组织维护 · 中文 README
+⭐ 199 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/SmallDoges/small-doge) · [官网](https://huggingface.co/SmallDoge) · 组织维护 · 中文 README
 
 **超快小型语言模型家族：20M-320M，支持训练到部署全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SmallDoges/small-doge 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-12-04"]
     y-axis "stars" 198 --> 201
-    line [200, 199, 200, 200]
+    line [200, 199, 200, 199]
 ```
 
-2026-10-31 200 → 2026-12-03 200（+0）
+2026-11-01 200 → 2026-12-04 199（-1）
 
 
 ---

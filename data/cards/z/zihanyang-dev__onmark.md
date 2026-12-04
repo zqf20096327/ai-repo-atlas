@@ -1,6 +1,6 @@
 # zihanyang-dev/onmark
 
-⭐ 125 · Rust · MIT · 推送 2026-08-01 · [GitHub](https://github.com/zihanyang-dev/onmark) · 个人维护 · 中文 README
+⭐ 107 · Rust · MIT · 推送 2026-08-01 · [GitHub](https://github.com/zihanyang-dev/onmark) · 个人维护 · 中文 README
 
 **面向人与 agent 的剧本优先 HTML 视频编译 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zihanyang-dev/onmark 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 124 --> 127
-    line [126, 125, 125]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 106 --> 127
+    line [126, 125, 107]
 ```
 
-2026-10-31 126 → 2026-12-03 125（-1）
+2026-11-01 126 → 2026-12-04 107（-19）
 
 
 ---

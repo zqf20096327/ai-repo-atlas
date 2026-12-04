@@ -1,6 +1,6 @@
 # wsshow/feikong-teams
 
-⭐ 157 · Go · MIT · 推送 2026-11-13 · [GitHub](https://github.com/wsshow/feikong-teams) · [官网](https://fkteams.wsshow.top) · 个人维护 · 中文 README
+⭐ 157 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wsshow/feikong-teams) · [官网](https://fkteams.wsshow.top) · 个人维护 · 中文 README
 
 **本地运行的多智能体协作 AI 助手，面向开发者长任务**
 
@@ -45,13 +45,13 @@ fkteams（非空小队）是一个可本地运行的开源多智能体协作 AI 
 
 ```mermaid
 xychart-beta
-    title "wsshow/feikong-teams 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
+    title "wsshow/feikong-teams 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
     y-axis "stars" 152 --> 159
-    line [155, 156, 153, 158, 157, 157]
+    line [156, 153, 158, 157, 157]
 ```
 
-2026-10-31 155 → 2026-12-03 157（+2）
+2026-11-01 156 → 2026-12-04 157（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sylvaticus/BetaML.jl
 
-⭐ 108 · Julia · MIT · 推送 2026-11-05 · [GitHub](https://github.com/sylvaticus/BetaML.jl) · 个人维护
+⭐ 108 · Julia · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sylvaticus/BetaML.jl) · 个人维护
 
 **Julia 机器学习算法库：分类、聚类、插补与降维一站式实现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sylvaticus/BetaML.jl 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
     y-axis "stars" 106 --> 109
     line [107, 108, 108]
 ```
 
-2026-10-31 107 → 2026-12-03 108（+1）
+2026-11-01 107 → 2026-12-04 108（+1）
 
 
 ---

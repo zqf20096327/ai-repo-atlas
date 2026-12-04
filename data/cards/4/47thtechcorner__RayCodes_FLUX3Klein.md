@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_FLUX3Klein
 
-⭐ 3 · Python · 推送 2026-10-18 · [GitHub](https://github.com/47thtechcorner/RayCodes_FLUX3Klein) · [官网](https://youtu.be/lKaRGGc0LxA) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 2-3 句英文提示控制图像布局的 FLUX 3 Klein 生成管线**
 

@@ -1,6 +1,6 @@
 # diffuse-systems/diffuse
 
-⭐ 33 · Rust · AGPL-3.0 · 推送 2026-08-05 · [GitHub](https://github.com/diffuse-systems/diffuse) · [官网](https://diffuse-systems.github.io/diffuse/) · 个人维护
+⭐ 34 · Rust · AGPL-3.0 · 推送 2026-08-05 · [GitHub](https://github.com/diffuse-systems/diffuse) · [官网](https://diffuse-systems.github.io/diffuse/) · 个人维护
 
 **端到端加密的点对点分布式 LLM 推理网络与聊天客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "diffuse-systems/diffuse 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34]
 ```
 
-2026-10-31 31 → 2026-12-03 33（+2）
+2026-11-01 31 → 2026-12-04 34（+3）
 
 
 ---

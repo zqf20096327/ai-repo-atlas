@@ -1,6 +1,6 @@
 # rikkurea-boop/DataForge
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/rikkurea-boop/DataForge) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rikkurea-boop/DataForge) · 个人维护
 
 **给开发者用的本地训练数据准备与微调桌面工具**
 
@@ -40,6 +40,18 @@
 
 > L10: **DataForge** is a desktop app and CLI for preparing training datasets, fine-tuning and steering open-weight models
 > L26: - **Fine-tuning & steering:** Train LoRA adapters (CausalLM and Seq2Seq), extract contrastive steering vectors, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rikkurea-boop/DataForge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-03 3 → 2026-12-04 4（+1）
 
 
 ---

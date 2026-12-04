@@ -46,12 +46,12 @@ spec-first 的 protoc-gen-mcp 插件，读取带 MCP 注解的 .proto 文件，�
 ```mermaid
 xychart-beta
     title "the-protobuf-project/mcp 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-19", "2026-12-02", "2026-12-04"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-19 12 → 2026-12-03 13（+1）
+2026-11-19 12 → 2026-12-04 13（+1）
 
 
 ---

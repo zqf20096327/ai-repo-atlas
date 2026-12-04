@@ -1,6 +1,6 @@
 # aikostevens/f5-tts-kokoro-local-voice-cloning-fp8
 
-⭐ 164 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aikostevens/f5-tts-kokoro-local-voice-cloning-fp8) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aikostevens/f5-tts-kokoro-local-voice-cloning-fp8) · [官网](https://mafarrecords.com/archive.php?bin=f5-tts-kokoro-local-voice-cloning-fp8) · 个人维护
 
 **Windows 本地语音克隆整合包：F5-TTS 与 Kokoro 的便携 GUI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aikostevens/f5-tts-kokoro-local-voice-cloning-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 163 --> 169
-    line [168, 164]
+    title "aikostevens/f5-tts-kokoro-local-voice-cloning-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 77 --> 176
+    line [168, 164, 85]
 ```
 
-2026-12-02 168 → 2026-12-03 164（-4）
+2026-12-02 168 → 2026-12-04 85（-83）
 
 
 ---

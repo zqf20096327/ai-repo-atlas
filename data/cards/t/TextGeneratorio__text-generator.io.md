@@ -46,12 +46,12 @@ text-generator.io 的服务端系统：在磁盘、RAM 与 GPU 间平衡调度�
 ```mermaid
 xychart-beta
     title "TextGeneratorio/text-generator.io 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-10-31 38 → 2026-12-03 38（+0）
+2026-11-01 38 → 2026-12-04 38（+0）
 
 
 ---

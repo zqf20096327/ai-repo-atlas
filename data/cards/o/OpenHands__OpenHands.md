@@ -1,10 +1,10 @@
 # OpenHands/OpenHands
 
-⭐ 94,745 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 94,820 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
-**自托管的编码 Agent 控制中心：本地/远程/云端统一运行与自动化**
+**开发者自托管编码 agent 控制中心：运行与自动化 agent 任务**
 
-OpenHands Agent Canvas 是一个自托管的开发者控制中心，用于启动与编码 Agent 的对话并自动化日常工程任务（如生成报告发布到 Slack、把 GitHub issue 分解为任务）。默认在本地运行，可连接多种 Agent 后端（本地、Docker、VM、公司基础设施、OpenHands Cloud/Enterprise）。内置开源 OpenHands agent，也支持通过 ACP 协议接入 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等第三方 Agent；支持定时/webhook 触发的自动化工作流，与 Slack、GitHub、Notion 等服务集成，可配置任意 LLM。提供 npm 全局安装、Docker 沙箱、多 Docker 沙箱与源码四种运行方式。
+Agent Canvas 是自托管的开发者控制中心，用于启动和管理编码 agent 的对话与自动化任务，如生成报告发布到 Slack、将 GitHub issue 分解为任务等。默认本地运行，可连接多种 agent 后端：本地进程、Docker 容器、虚拟机、公司基础设施或 OpenHands Cloud/Enterprise。开箱即用 OpenHands agent，也可运行 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等任何 ACP 兼容 agent。支持任意 LLM 接入，提供基于调度和 webhook 的自动化工作流。安装提供 npm 全局包、Docker 镜像与源码三种途径，前置依赖 Node.js 24+ 与 uv。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@ OpenHands Agent Canvas 是一个自托管的开发者控制中心，用于启动
 
 ## 能力要点
 
-- 支持 OpenHands、Claude Code、Codex、Gemini、Pi、OpenCode 及任意 ACP 兼容 Agent
-- 后端可在本地、Docker、VM、远程与云端间切换，不丢失会话焦点
-- 定时或 webhook 触发的自动化，集成 Slack/GitHub/Linear/Notion
-- 本地默认仅绑定 loopback，带 session key 注入与 DNS-rebinding 防护
+- 本地、Docker、VM、云端多种 agent 后端运行与切换
+- 基于调度或 webhook 事件的自动化工作流，集成 Slack/GitHub/Linear/Notion
+- 支持 OpenHands 及任意 Agent-Client Protocol (ACP) 兼容 agent
+- 每个对话可运行在独立 Docker 容器中实现并发隔离
 
 ## 适用场景
 
-- 把日常开发任务交给编码 Agent 自动执行
-- 让团队共享一个 Agent Server 做代码审查与依赖更新
-- 用定时/webhook 自动化生成报告并发布到 Slack
-- 将 GitHub issue 自动分解为任务
+- 让编码 agent 在云端服务器持续运行，笔记本合盖后任务不中断
+- 定时或由 webhook 触发自动生成报告并发布到 Slack
+- 把 GitHub issue 自动分解为任务并分派给 agent
+- 团队共享一个 Agent Server 做代码审查和依赖更新
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `代码审查` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4:  The self-hosted developer control center for coding agents and automations.
-> L6:  Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and clou
+> L24: OpenHands Agent Canvas turns your coding agents into a self-hosted, always-on engineering team. It's a developer co
 > L195: Agent Canvas is powered by the OpenHands Agent Server, a REST API for running multiple agents on a single machine.
 
 ## 星数曲线
@@ -53,13 +53,13 @@ OpenHands Agent Canvas 是一个自托管的开发者控制中心，用于启动
 ```mermaid
 xychart-beta
     title "OpenHands/OpenHands 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 91429 --> 95046
-    line [92273, 92348, 92426, 91730, 92961, 93144, 93247, 93341, 93421, 93467, 93523, 93606, 93665, 93759, 93846, 93922, 93962, 94075, 94165, 94336, 94414, 94461, 94498, 94557, 94647, 94745]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 91421 --> 95129
+    line [92348, 92426, 91730, 92961, 93144, 93247, 93341, 93421, 93467, 93523, 93606, 93665, 93759, 93846, 93922, 93962, 94075, 94165, 94336, 94414, 94461, 94498, 94557, 94647, 94745, 94820]
 ```
 
-2026-10-31 92,273 → 2026-12-03 94,745（+2,472）
+2026-11-01 92,348 → 2026-12-04 94,820（+2,472）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `a81eb7c43710` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `290f8cd80206` · [字段定义](../../DATASET.md)*

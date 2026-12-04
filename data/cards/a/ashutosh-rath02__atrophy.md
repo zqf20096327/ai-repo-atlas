@@ -1,6 +1,6 @@
 # ashutosh-rath02/atrophy
 
-⭐ 134 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/ashutosh-rath02/atrophy) · [官网](https://ashutosh-rath02.github.io/atrophy/) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-07-16 · [GitHub](https://github.com/ashutosh-rath02/atrophy) · [官网](https://ashutosh-rath02.github.io/atrophy/) · 个人维护
 
 **测量 AI 依赖导致编程能力衰退的 CLI 训练与评分工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashutosh-rath02/atrophy 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 130 --> 135
-    line [133, 131, 133, 134, 134]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 130 --> 136
+    line [133, 131, 133, 134, 135]
 ```
 
-2026-10-31 133 → 2026-12-03 134（+1）
+2026-11-01 133 → 2026-12-04 135（+2）
 
 
 ---

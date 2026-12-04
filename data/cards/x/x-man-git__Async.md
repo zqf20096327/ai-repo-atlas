@@ -1,6 +1,6 @@
 # x-man-git/Async
 
-⭐ 476 · TypeScript · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/x-man-git/Async) · 个人维护 · 中文 README
+⭐ 475 · TypeScript · Apache-2.0 · 推送 2026-05-19 · [GitHub](https://github.com/x-man-git/Async) · 个人维护 · 中文 README
 
 **给开发者的 agent 优先 AI 编码桌面工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "x-man-git/Async 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 473 --> 477
-    line [475, 474, 475, 476, 476]
+    line [475, 474, 475, 476, 475]
 ```
 
-2026-10-31 475 → 2026-12-03 476（+1）
+2026-11-01 475 → 2026-12-04 475（+0）
 
 
 ---

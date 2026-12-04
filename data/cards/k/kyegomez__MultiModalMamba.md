@@ -1,6 +1,6 @@
 # kyegomez/MultiModalMamba
 
-⭐ 473 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kyegomez/MultiModalMamba) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 472 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kyegomez/MultiModalMamba) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **融合 ViT 与 Mamba 的多模态模型实现（文本+图像）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/MultiModalMamba 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 472 --> 476
-    line [474, 475, 473, 473]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 471 --> 476
+    line [474, 475, 473, 472]
 ```
 
-2026-10-31 474 → 2026-12-03 473（-1）
+2026-11-01 474 → 2026-12-04 472（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # pic-standard/pic-standard
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
 
 **AI agent 工具调用前的意图与证据验证标准及参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pic-standard/pic-standard 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-20", "2026-12-04"]
     y-axis "stars" 67 --> 76
     line [69, 68, 71, 72, 74, 75, 74, 74]
 ```
 
-2026-10-31 69 → 2026-12-03 74（+5）
+2026-11-01 69 → 2026-12-04 74（+5）
 
 
 ---

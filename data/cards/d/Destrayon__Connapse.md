@@ -1,6 +1,6 @@
 # Destrayon/Connapse
 
-⭐ 23 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://github.com/Destrayon/Connapse/blob/main/docs/index.md) · 个人维护
+⭐ 23 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://github.com/Destrayon/Connapse/blob/main/docs/index.md) · 个人维护
 
 **给 AI agent 用的自托管知识后端：持久记忆+混合检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Destrayon/Connapse 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-12-04"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-10-31 21 → 2026-12-03 23（+2）
+2026-11-01 21 → 2026-12-04 23（+2）
 
 
 ---

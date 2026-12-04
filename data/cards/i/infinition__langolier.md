@@ -42,6 +42,18 @@
 > L17: Langolier indexes what you already own and answers from it. Retrieval runs on SQLite: BM25 for words, vectors for m
 > L19: The desktop app is Rust plus Tauri 2 with a React front end. The same binary also runs headless as a chatbot server
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "infinition/langolier 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `2746bf4c2bb3` · [字段定义](../../DATASET.md)*

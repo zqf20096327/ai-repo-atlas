@@ -1,6 +1,6 @@
 # aqiu817/magpie-amd-cloud
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aqiu817/magpie-amd-cloud) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/aqiu817/magpie-amd-cloud) · 个人维护 · 中文 README
 
 **把 AMD 两个免费模型 API 站点接入 magpie 的零依赖供应商插件**
 
@@ -11,7 +11,7 @@ OpenCode v1 形式的 magpie 供应商插件，接入 AMD Radeon Cloud（develop
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ OpenCode v1 形式的 magpie 供应商插件，接入 AMD Radeon Cloud（develop
 ```mermaid
 xychart-beta
     title "aqiu817/magpie-amd-cloud 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-03"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-12-04"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-10 3 → 2026-12-03 4（+1）
+2026-11-10 3 → 2026-12-04 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dempfi/redpen
 
-⭐ 6 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/dempfi/redpen) · [官网](https://huggingface.co/dempfi/redpen-slop-11m) · 个人维护
+⭐ 7 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/dempfi/redpen) · [官网](https://huggingface.co/dempfi/redpen-slop-11m) · 个人维护
 
 **SillyTavern 用户的 LLM 回复去 slop 工具：本地分类器只删不写**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dempfi/redpen 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "dempfi/redpen 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-30 4 → 2026-12-03 6（+2）
+2026-11-30 4 → 2026-12-04 7（+3）
 
 
 ---

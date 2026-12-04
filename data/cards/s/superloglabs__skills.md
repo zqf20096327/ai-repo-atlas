@@ -45,12 +45,12 @@ superloglabs 维护的 agent 技能集合，包含主技能 superlog-onboard 与
 ```mermaid
 xychart-beta
     title "superloglabs/skills 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 13（+0）
 
 
 ---

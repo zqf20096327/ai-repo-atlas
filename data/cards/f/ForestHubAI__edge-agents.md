@@ -1,6 +1,6 @@
 # ForestHubAI/edge-agents
 
-⭐ 107 · TypeScript · AGPL-3.0 · 推送 2026-08-24 · [GitHub](https://github.com/ForestHubAI/edge-agents) · [官网](https://app.foresthub.ai) · 组织维护
+⭐ 108 · TypeScript · AGPL-3.0 · 推送 2026-08-24 · [GitHub](https://github.com/ForestHubAI/edge-agents) · [官网](https://app.foresthub.ai) · 组织维护
 
 **30 MB 级 Linux 边缘 AI agent 运行时，离线驱动 GPIO/MQTT 工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ForestHubAI/edge-agents 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-04"]
     y-axis "stars" 105 --> 110
-    line [109, 106, 109, 107, 107]
+    line [109, 106, 109, 107, 108]
 ```
 
-2026-10-31 109 → 2026-12-03 107（-2）
+2026-11-01 109 → 2026-12-04 108（-1）
 
 
 ---

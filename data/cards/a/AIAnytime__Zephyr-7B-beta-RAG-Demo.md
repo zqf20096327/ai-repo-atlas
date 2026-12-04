@@ -38,6 +38,18 @@
 > L2: Zephyr 7B beta RAG Demo inside a Gradio app powered by BGE Embeddings, ChromaDB, and Zephyr 7B Beta.
 > L6: This project is by AI Anytime. Tutorials are on YouTube.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIAnytime/Zephyr-7B-beta-RAG-Demo 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-03 35 → 2026-12-04 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `acd1b11e0d71` · [字段定义](../../DATASET.md)*

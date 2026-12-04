@@ -1,6 +1,6 @@
 # yysws5566/adflow
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yysws5566/adflow) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yysws5566/adflow) · 个人维护 · 中文 README
 
 **为非技术用户提供的本地广告短视频批量混剪生产线**
 
@@ -39,6 +39,18 @@
 
 > L14: > 你说产品和素材，Claude 写文案、看素材打标签、把关合规，本地引擎自动配音、配画面、剪出成片。
 > L34: 1. **不依赖任何大模型 API**：写文案、看图打标签这些「AI 活」由 Claude 本身完成，引擎层是纯本地确定性执行（Edge-TTS 配音 + 标签匹配 + ffmpeg 渲染），没有 API key 也能全流程跑通
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yysws5566/adflow 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

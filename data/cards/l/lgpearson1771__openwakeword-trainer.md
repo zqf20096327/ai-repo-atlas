@@ -1,6 +1,6 @@
 # lgpearson1771/openwakeword-trainer
 
-⭐ 16 · Python · MIT · 推送 2026-02-13 · [GitHub](https://github.com/lgpearson1771/openwakeword-trainer) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-02-13 · [GitHub](https://github.com/lgpearson1771/openwakeword-trainer) · 个人维护
 
 **训练自定义唤醒词模型的全流程工具包，产出约 200 KB ONNX 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lgpearson1771/openwakeword-trainer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-31 16 → 2026-12-03 16（+0）
+2026-11-01 16 → 2026-12-04 17（+1）
 
 
 ---

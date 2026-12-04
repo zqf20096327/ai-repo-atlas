@@ -1,6 +1,6 @@
 # ItamarZand88/awesome-agent-conventions
 
-⭐ 38 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/ItamarZand88/awesome-agent-conventions) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/ItamarZand88/awesome-agent-conventions) · 个人维护
 
 **AI agent 约定文件策展清单：22 种约定、11 类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ItamarZand88/awesome-agent-conventions 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04"]
     y-axis "stars" 34 --> 40
-    line [35, 36, 37, 38, 39, 38, 38]
+    line [35, 36, 37, 38, 39, 38, 39]
 ```
 
-2026-10-31 35 → 2026-12-03 38（+3）
+2026-11-01 35 → 2026-12-04 39（+4）
 
 
 ---

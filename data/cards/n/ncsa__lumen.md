@@ -1,6 +1,6 @@
 # ncsa/lumen
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ncsa/lumen) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ncsa/lumen) · 组织维护
 
 **自托管 AI 网关：机构统一管理模型访问与用量配额**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ncsa/lumen 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-15", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-15 10 → 2026-12-03 11（+1）
+2026-11-15 10 → 2026-12-04 12（+2）
 
 
 ---

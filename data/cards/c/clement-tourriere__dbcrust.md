@@ -1,6 +1,6 @@
 # clement-tourriere/dbcrust
 
-⭐ 93 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/clement-tourriere/dbcrust) · [官网](https://clement-tourriere.github.io/dbcrust/) · 个人维护
+⭐ 93 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/clement-tourriere/dbcrust) · [官网](https://clement-tourriere.github.io/dbcrust/) · 个人维护
 
 **终端多数据库 CLI/工作台，AI 助手为可选功能**
 
@@ -46,12 +46,12 @@ psql 风格的数据库命令行工具：通过统一 URL 语法连接 PostgreSQ
 ```mermaid
 xychart-beta
     title "clement-tourriere/dbcrust 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
     y-axis "stars" 91 --> 94
     line [92, 93, 93]
 ```
 
-2026-10-31 92 → 2026-12-03 93（+1）
+2026-11-01 92 → 2026-12-04 93（+1）
 
 
 ---

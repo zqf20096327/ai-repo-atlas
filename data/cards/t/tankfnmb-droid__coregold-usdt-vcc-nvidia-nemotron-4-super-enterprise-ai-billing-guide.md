@@ -1,6 +1,6 @@
 # tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide
 
-⭐ 3 · 推送 2026-12-02 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 19 · 推送 2026-12-02 · [GitHub](https://github.com/tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向开发团队的 USDT 虚拟卡开卡与云服务支付流程指南**
 
@@ -39,6 +39,18 @@
 > L1: # coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide
 > L7: NVIDIA officially introduced its latest open models for enterprises and industries, highlighted by **NVIDIA Nemotron
 > L30: ## Simple Step-by-Step Setup Tutorial
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tankfnmb-droid/coregold-usdt-vcc-nvidia-nemotron-4-super-enterprise-ai-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 20
+    line [3, 19]
+```
+
+2026-12-03 3 → 2026-12-04 19（+16）
 
 
 ---

@@ -45,13 +45,13 @@ Project Continuum 的核心后端 monorepo，提供 API 服务器（管理工作
 
 ```mermaid
 xychart-beta
-    title "projectcontinuum-org/continuum-platform-core 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "projectcontinuum-org/continuum-platform-core 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 9 --> 13
-    line [10, 12, 10, 12, 12]
+    line [12, 10, 12, 12]
 ```
 
-2026-10-31 10 → 2026-12-03 12（+2）
+2026-11-01 12 → 2026-12-04 12（+0）
 
 
 ---

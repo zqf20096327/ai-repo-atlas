@@ -1,6 +1,6 @@
 # qlqqs/ROOMusic
 
-⭐ 13 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/qlqqs/ROOMusic) · [官网](https://roomusic.org) · 个人维护 · 中文 README
+⭐ 23 · Go · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/qlqqs/ROOMusic) · [官网](https://roomusic.org) · 个人维护 · 中文 README
 
 **自托管音乐串流服务器：AI 管家整理曲库资料**
 
@@ -39,6 +39,18 @@
 
 > L5:  你的私人 AI 音乐管家与串流服务
 > L162: 不配模型也能正常用：听歌、扫描，以及按标签和开放资料库的自动补全都照常进行；要在几种可能里挑一种的，程序不猜，保持原样，配了模型再交给模型。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qlqqs/ROOMusic 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 24
+    line [13, 23]
+```
+
+2026-12-03 13 → 2026-12-04 23（+10）
 
 
 ---

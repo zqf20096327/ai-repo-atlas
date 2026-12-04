@@ -1,6 +1,6 @@
 # bjascob/amrlib
 
-⭐ 268 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/bjascob/amrlib) · 个人维护
+⭐ 269 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/bjascob/amrlib) · 个人维护
 
 **AMR 解析与生成的 Python 库：句子↔抽象意义表示图互转**
 
@@ -45,12 +45,12 @@ amrlib 提供 Abstract Meaning Representation（AMR）处理的 Python 模块：
 ```mermaid
 xychart-beta
     title "bjascob/amrlib 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 266 --> 269
-    line [267, 268, 268]
+    x-axis ["2026-11-01", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 266 --> 270
+    line [267, 268, 269]
 ```
 
-2026-10-31 267 → 2026-12-03 268（+1）
+2026-11-01 267 → 2026-12-04 269（+2）
 
 
 ---

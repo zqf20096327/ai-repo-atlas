@@ -1,6 +1,6 @@
 # NotAFlightRisk/token-usage-dashboard
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NotAFlightRisk/token-usage-dashboard) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/NotAFlightRisk/token-usage-dashboard) · 个人维护
 
 **为 Claude Code/Codex/OpenCode 用户可视化本地 token 用量与成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NotAFlightRisk/token-usage-dashboard 星数(近 8 点)"
-    x-axis ["2026-10-21", "2026-10-23", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-10-22", "2026-10-23", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-04"]
     y-axis "stars" 3 --> 15
     line [4, 5, 10, 11, 12, 13, 14, 14]
 ```
 
-2026-10-21 4 → 2026-12-03 14（+10）
+2026-10-22 4 → 2026-12-04 14（+10）
 
 
 ---

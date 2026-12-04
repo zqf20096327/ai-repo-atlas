@@ -1,6 +1,6 @@
 # airbytehq/airbyte-agent-sdk
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/airbytehq/airbyte-agent-sdk) · [官网](https://airbyte.com/agents) · 组织维护
+⭐ 139 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/airbytehq/airbyte-agent-sdk) · [官网](https://airbyte.com/agents) · 组织维护
 
 **给 AI agent 提供第三方 API 连接器工具的 Python SDK**
 
@@ -45,12 +45,12 @@ Airbyte 公司维护的 Python SDK：将 50+ 第三方 API 连接器封装为带
 ```mermaid
 xychart-beta
     title "airbytehq/airbyte-agent-sdk 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 135 --> 138
-    line [136, 137, 137]
+    x-axis ["2026-11-01", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 135 --> 140
+    line [136, 137, 139]
 ```
 
-2026-10-31 136 → 2026-12-03 137（+1）
+2026-11-01 136 → 2026-12-04 139（+3）
 
 
 ---

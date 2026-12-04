@@ -1,6 +1,6 @@
 # darksemfiltro/clonar-programa
 
-⭐ 36 · JavaScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/darksemfiltro/clonar-programa) · [官网](https://github.com/darksemfiltro/clonar-programa) · 个人维护
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/darksemfiltro/clonar-programa) · [官网](https://github.com/darksemfiltro/clonar-programa) · 个人维护
 
 **引导 LLM 代理按证据-架构-spec 流程克隆网站与桌面程序的 skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "darksemfiltro/clonar-programa 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 1 --> 39
-    line [4, 24, 25, 26, 27, 28, 29, 31, 34, 36, 36]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 1 --> 40
+    line [4, 24, 25, 26, 27, 28, 29, 31, 34, 36, 37]
 ```
 
-2026-11-02 4 → 2026-12-03 36（+32）
+2026-11-02 4 → 2026-12-04 37（+33）
 
 
 ---

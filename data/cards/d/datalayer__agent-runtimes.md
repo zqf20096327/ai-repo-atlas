@@ -1,6 +1,6 @@
 # datalayer/agent-runtimes
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/datalayer/agent-runtimes) · [官网](https://agent-runtimes.datalayer.tech) · 组织维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/datalayer/agent-runtimes) · [官网](https://agent-runtimes.datalayer.tech) · 组织维护
 
 **多协议 AI Agent 部署与管理统一运行时库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datalayer/agent-runtimes 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-10-31 24 → 2026-12-03 25（+1）
+2026-11-01 24 → 2026-12-04 25（+1）
 
 
 ---

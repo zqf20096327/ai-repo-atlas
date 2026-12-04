@@ -1,6 +1,6 @@
 # Atomic-man007/Awesome_Multimodel_LLM
 
-⭐ 379 · 推送 2026-11-08 · [GitHub](https://github.com/Atomic-man007/Awesome_Multimodel_LLM) · 个人维护
+⭐ 378 · 推送 2026-11-08 · [GitHub](https://github.com/Atomic-man007/Awesome_Multimodel_LLM) · 个人维护
 
 **多模态大语言模型资源策展清单，供研究者追踪进展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Atomic-man007/Awesome_Multimodel_LLM 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 378 --> 380
-    line [379, 379]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 377 --> 380
+    line [379, 378]
 ```
 
-2026-10-31 379 → 2026-12-03 379（+0）
+2026-11-01 379 → 2026-12-04 378（-1）
 
 
 ---

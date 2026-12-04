@@ -1,6 +1,6 @@
 # 5235aa-web/Pebble_companionchat
 
-⭐ 105 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/5235aa-web/Pebble_companionchat) · 个人维护 · 中文 README
+⭐ 105 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/5235aa-web/Pebble_companionchat) · 个人维护 · 中文 README
 
 **本地优先的 AI 角色扮演/陪伴聊天桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "5235aa-web/Pebble_companionchat 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04"]
     y-axis "stars" 21 --> 112
     line [28, 66, 90, 97, 102, 104, 105, 105]
 ```
 
-2026-11-21 28 → 2026-12-03 105（+77）
+2026-11-21 28 → 2026-12-04 105（+77）
 
 
 ---

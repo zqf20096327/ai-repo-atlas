@@ -1,6 +1,6 @@
 # generativelabs/g-genlabs-skill-tldr
 
-⭐ 5 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/generativelabs/g-genlabs-skill-tldr) · [官网](https://www.generativelabs.com/?utm_source=github&utm_medium=referral&utm_campaign=skill_tldr) · 组织维护
+⭐ 6 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/generativelabs/g-genlabs-skill-tldr) · [官网](https://www.generativelabs.com/?utm_source=github&utm_medium=referral&utm_campaign=skill_tldr) · 组织维护
 
 **Claude Code 技能：将长回复压缩为不丢事实的分组短要点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "generativelabs/g-genlabs-skill-tldr 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-02 4 → 2026-12-03 5（+1）
+2026-11-02 4 → 2026-12-04 6（+2）
 
 
 ---

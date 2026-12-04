@@ -1,6 +1,6 @@
 # spyrae/claude-concilium
 
-⭐ 14 · JavaScript · MIT · 推送 2026-03-02 · [GitHub](https://github.com/spyrae/claude-concilium) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spyrae/claude-concilium) · [官网](https://futurecraft.pro/blog/claude-concilium-multi-agent-code-review/) · 个人维护
 
 **让 Claude Code 通过 MCP 咨询多家 LLM 获取多方意见**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spyrae/claude-concilium 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 14（+0）
 
 
 ---

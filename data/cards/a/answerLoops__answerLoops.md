@@ -1,6 +1,6 @@
 # answerLoops/answerLoops
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
 
 **面向社区的自托管 AI 客服系统：来源支撑回答+双 Agent 审核**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "answerLoops/answerLoops 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-04"]
     y-axis "stars" 22 --> 32
     line [23, 28, 29, 28, 29, 30, 31, 31]
 ```
 
-2026-10-31 23 → 2026-12-03 31（+8）
+2026-11-01 23 → 2026-12-04 31（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # themanyone/whisper_dictation
 
-⭐ 295 · Python · GPL-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/themanyone/whisper_dictation) · 个人维护
+⭐ 296 · Python · GPL-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/themanyone/whisper_dictation) · 个人维护
 
 **本地语音键盘与语音控制助手，含 AI 聊天与画图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "themanyone/whisper_dictation 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 293 --> 296
-    line [294, 295, 295]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 293 --> 297
+    line [294, 295, 296]
 ```
 
-2026-10-31 294 → 2026-12-03 295（+1）
+2026-11-01 294 → 2026-12-04 296（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # w-partners/Wbrowser
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/w-partners/Wbrowser) · 组织维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/w-partners/Wbrowser) · 组织维护 · 中文 README
 
 **让 AI 助手驱动你已登录 Chrome 的 CLI/MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "w-partners/Wbrowser 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-10-31 30 → 2026-12-03 31（+1）
+2026-11-01 30 → 2026-12-04 31（+1）
 
 
 ---

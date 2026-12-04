@@ -1,6 +1,6 @@
 # matthewsinclair/intent
 
-⭐ 26 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/matthewsinclair/intent) · [官网](https://intent.laksa.io) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/matthewsinclair/intent) · [官网](https://intent.laksa.io) · 个人维护
 
 **给开发团队在仓库中记录代码意图并供编码 agent 读取的 CLI**
 
@@ -40,6 +40,18 @@ Rust 编写的 CLI，在仓库内管理"钢线"（steel thread）等持久对象
 > L15: A CLI, written in Rust, that manages a small set of durable objects inside your repository. A machine-level daemon,
 > L19: Around that sits the machinery that makes it survive contact with a real project: a store that is the single source
 > L74: Intent's LLM-facing surface — the root config files (`AGENTS.md`, `CLAUDE.md`, `usage-rules.md`), the session hooks
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matthewsinclair/intent 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-03 26 → 2026-12-04 26（+0）
 
 
 ---

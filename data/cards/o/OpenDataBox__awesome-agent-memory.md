@@ -1,6 +1,6 @@
 # OpenDataBox/awesome-agent-memory
 
-⭐ 65 · 推送 2026-12-02 · [GitHub](https://github.com/OpenDataBox/awesome-agent-memory) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护
+⭐ 66 · 推送 2026-12-02 · [GitHub](https://github.com/OpenDataBox/awesome-agent-memory) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护
 
 **按四条轴线分类整理的 Agent 记忆系统论文清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenDataBox/awesome-agent-memory 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 58 --> 66
-    line [60, 59, 62, 63, 64, 65, 65]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 58 --> 67
+    line [60, 59, 62, 63, 64, 65, 66]
 ```
 
-2026-10-31 60 → 2026-12-03 65（+5）
+2026-11-01 60 → 2026-12-04 66（+6）
 
 
 ---

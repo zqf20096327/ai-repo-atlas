@@ -1,6 +1,6 @@
 # lobu-ai/lobu
 
-⭐ 240 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
+⭐ 240 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
 
 **给 AI Agent 提供共享工具、记忆与自动化的自托管数据层**
 
@@ -46,12 +46,12 @@ Lobu 以 MCP 服务器的形式为已有 Agent（Claude Code、ChatGPT、Codex�
 ```mermaid
 xychart-beta
     title "lobu-ai/lobu 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 239 --> 241
     line [240, 240]
 ```
 
-2026-12-02 240 → 2026-12-03 240（+0）
+2026-12-02 240 → 2026-12-04 240（+0）
 
 
 ---

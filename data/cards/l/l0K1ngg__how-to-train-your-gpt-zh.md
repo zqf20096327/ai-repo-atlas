@@ -1,6 +1,6 @@
 # l0K1ngg/how-to-train-your-gpt-zh
 
-⭐ 8 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) · [官网](https://github.com/raiyanyahya/how-to-train-your-gpt) · 个人维护 · 中文 README
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) · [官网](https://github.com/raiyanyahya/how-to-train-your-gpt) · 个人维护 · 中文 README
 
 **从零手写 GPT 的中文版教程：12 章逐行讲解与实现**
 
@@ -40,6 +40,18 @@ raiyanyahya/how-to-train-your-gpt 的中文翻译仓库，正文与注释中文�
 > L22: 这是一本 **12 章、7500 多行的交互式教程**，教你从零开始搭建、训练并运行一个现代语言模型。ChatGPT、Claude、LLaMA、Mistral 用的都是这一类架构。
 > L26: 你不会只是「读」一遍 Transformer，而是**每一行都自己写**：分词器、嵌入、注意力、训练循环、推理引擎。每一行代码都有注释，说清楚它**做了什么**、**为什么要这样做**。
 > L3: > **中文版说明**：本仓库是 raiyanyahya/how-to-train-your-gpt 的中文翻译，原作者 Raiyan Yahya，按 MIT 协议翻译发布。翻译基于原仓库 2026-10-26 的版本（`f3db8
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "l0K1ngg/how-to-train-your-gpt-zh 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-03 8 → 2026-12-04 10（+2）
 
 
 ---

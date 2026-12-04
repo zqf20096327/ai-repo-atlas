@@ -41,6 +41,18 @@
 > L19: - Copilot: planner → tools (quote, track) or TF-IDF RAG over a built-in knowledge base; LLM answers come from the s
 > L47: Browser (static hero, RAG copilot, board) -> `/api/chat` -> `api/_llm.js` -> Groq (models auto-detected via `/model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/kv-freight 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `3676c2327734` · [字段定义](../../DATASET.md)*

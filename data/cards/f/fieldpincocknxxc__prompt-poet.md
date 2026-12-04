@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fieldpincocknxxc/prompt-poet 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-03"]
+    title "fieldpincocknxxc/prompt-poet 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 32 --> 51
-    line [50, 34, 33]
+    line [50, 34, 33, 33]
 ```
 
-2026-11-08 50 → 2026-12-03 33（-17）
+2026-11-08 50 → 2026-12-04 33（-17）
 
 
 ---

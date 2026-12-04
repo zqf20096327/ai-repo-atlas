@@ -1,6 +1,6 @@
 # ekimetrics/adaptive-chunking
 
-⭐ 428 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/ekimetrics/adaptive-chunking) · 组织维护
+⭐ 429 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/ekimetrics/adaptive-chunking) · 组织维护
 
 **为 RAG 逐文档自动选出最优分块策略的库（LREC 2026 论文实现）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ekimetrics/adaptive-chunking 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 394 --> 431
-    line [398, 397, 401, 402, 404, 417, 419, 421, 428]
+    title "ekimetrics/adaptive-chunking 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 394 --> 432
+    line [398, 397, 401, 402, 404, 417, 419, 421, 428, 429]
 ```
 
-2026-10-31 398 → 2026-12-03 428（+30）
+2026-11-01 398 → 2026-12-04 429（+31）
 
 
 ---

@@ -1,6 +1,6 @@
 # barun-saha/slide-deck-ai
 
-⭐ 380 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
+⭐ 379 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
 
 **面向演示者的 AI 助手：根据主题生成 PowerPoint 幻灯片**
 
@@ -44,13 +44,13 @@ SlideDeck AI 是用 LLM 生成 PowerPoint 演示文稿的工具：用户提供�
 
 ```mermaid
 xychart-beta
-    title "barun-saha/slide-deck-ai 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-21", "2026-12-03"]
+    title "barun-saha/slide-deck-ai 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 375 --> 381
-    line [377, 376, 378, 379, 380, 379, 380]
+    line [377, 376, 378, 379, 380, 379, 380, 379]
 ```
 
-2026-10-31 377 → 2026-12-03 380（+3）
+2026-11-01 377 → 2026-12-04 379（+2）
 
 
 ---

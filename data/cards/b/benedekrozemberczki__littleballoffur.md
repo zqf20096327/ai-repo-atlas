@@ -44,13 +44,13 @@ Python 图采样扩展库，为 NetworkX/NetworKit 等图数据提供顶点、�
 
 ```mermaid
 xychart-beta
-    title "benedekrozemberczki/littleballoffur 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    title "benedekrozemberczki/littleballoffur 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 713 --> 717
-    line [714, 715, 716]
+    line [714, 715, 716, 716]
 ```
 
-2026-10-31 714 → 2026-12-03 716（+2）
+2026-11-01 714 → 2026-12-04 716（+2）
 
 
 ---

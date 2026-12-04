@@ -1,6 +1,6 @@
 # ChiufungLee/AI-Test-Case-Generator
 
-⭐ 30 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ChiufungLee/AI-Test-Case-Generator) · [官网](http://106.13.192.72:8000/) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ChiufungLee/AI-Test-Case-Generator) · [官网](http://106.13.192.72:8000/) · 个人维护 · 中文 README
 
 **面向测试工程师的 RAG+LLM 测试用例生成与测试辅助平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChiufungLee/AI-Test-Case-Generator 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 19 --> 31
-    line [22, 20, 23, 25, 28, 29, 30, 30]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 19 --> 32
+    line [22, 20, 23, 25, 28, 29, 30, 31]
 ```
 
-2026-10-31 22 → 2026-12-03 30（+8）
+2026-11-01 22 → 2026-12-04 31（+9）
 
 
 ---

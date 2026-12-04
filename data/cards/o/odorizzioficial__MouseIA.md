@@ -1,6 +1,6 @@
 # odorizzioficial/MouseIA
 
-⭐ 6 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/odorizzioficial/MouseIA) · [官网](https://www.youtube.com/@odorizzioficial) · 个人维护
+⭐ 7 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/odorizzioficial/MouseIA) · [官网](https://www.youtube.com/@odorizzioficial) · 个人维护
 
 **Windows 屏幕划选即问 AI 的工具：翻译、OCR、读码、Lens 检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "odorizzioficial/MouseIA 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-26 3 → 2026-12-03 6（+3）
+2026-11-26 3 → 2026-12-04 7（+4）
 
 
 ---

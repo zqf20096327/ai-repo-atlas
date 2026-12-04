@@ -41,6 +41,18 @@
 > L107: - **Run prompts.** Choose a provider (Anthropic, OpenAI, OpenRouter, Z.ai, or any OpenAI-compatible endpoint),
 > L110: - **Evaluate.** Save test suites with deterministic output checks, compare two versions (Git tags or the current
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "salir-se/prompt-studio 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `7a3dff319e33` · [字段定义](../../DATASET.md)*

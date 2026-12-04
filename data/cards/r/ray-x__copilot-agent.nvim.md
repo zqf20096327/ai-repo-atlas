@@ -45,12 +45,12 @@ Neovim 插件，通过 Go 服务嵌入官方 Copilot Go SDK，提供带工具执
 ```mermaid
 xychart-beta
     title "ray-x/copilot-agent.nvim 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # proflead/how-to-build-ai-agents-from-scratch
 
-⭐ 17 · Python · 推送 2025-12-07 · [GitHub](https://github.com/proflead/how-to-build-ai-agents-from-scratch) · [官网](https://proflead.dev/posts/how-to-build-ai-agents-from-scratch/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向初学者的 Google ADK 构建 AI agent 入门教程**
 

@@ -1,6 +1,6 @@
 # blorpleapp/blorple
 
-⭐ 36 · Dart · MIT · 推送 2026-12-02 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
+⭐ 40 · Dart · MIT · 推送 2026-12-03 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
 
 **Android 本地离线 AI 聊天应用，端侧运行 GGUF 模型并保护隐私**
 
@@ -42,6 +42,18 @@ Flutter 编写的 Android 本地优先聊天应用：通过 llama.cpp/llamadart 
 > L23: Blorple runs open language models on your Android phone and can also talk to
 > L30: - **llama.cpp (GGUF):** on-device inference through
 > L35: - **Remote servers:** Ollama (local or LAN), LM Studio,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blorpleapp/blorple 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 35 --> 41
+    line [36, 40]
+```
+
+2026-12-03 36 → 2026-12-04 40（+4）
 
 
 ---

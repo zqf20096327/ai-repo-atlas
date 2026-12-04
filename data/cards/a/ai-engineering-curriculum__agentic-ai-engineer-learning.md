@@ -41,6 +41,18 @@
 > L7: Build production multi-agent systems from the loop up: agent fundamentals, frameworks, RAG and memory, multi-agent o
 > L13: This is the **build-altitude** rung of the agentic track (level 30). Where the Agentic AI Developer rung gets you *
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ai-engineering-curriculum/agentic-ai-engineer-learning 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a93a243bfc32` · [字段定义](../../DATASET.md)*

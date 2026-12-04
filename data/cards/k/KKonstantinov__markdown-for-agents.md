@@ -1,6 +1,6 @@
 # KKonstantinov/markdown-for-agents
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KKonstantinov/markdown-for-agents) · [官网](https://markdown-for-agents.vercel.app) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/KKonstantinov/markdown-for-agents) · [官网](https://markdown-for-agents.vercel.app) · 个人维护
 
 **面向 AI agent 的 HTML 转 Markdown 转换库，降低 token 消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KKonstantinov/markdown-for-agents 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-12-02", "2026-12-04"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-10-31 34 → 2026-12-03 36（+2）
+2026-11-01 34 → 2026-12-04 36（+2）
 
 
 ---

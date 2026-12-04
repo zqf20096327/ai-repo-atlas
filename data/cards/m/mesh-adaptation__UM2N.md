@@ -45,12 +45,12 @@ NeurIPS 2024 Spotlight 论文 Toward Universal Mesh Movement Networks 的官方�
 ```mermaid
 xychart-beta
     title "mesh-adaptation/UM2N 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-31 23 → 2026-12-03 23（+0）
+2026-11-01 23 → 2026-12-04 23（+0）
 
 
 ---

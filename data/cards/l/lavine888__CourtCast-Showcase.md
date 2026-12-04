@@ -41,6 +41,18 @@ CourtCast 是 NBA × AWS 黑客松铜奖作品的展示仓库：将比赛视频�
 > L52: |**生成配音讲解片**|先看原速回合，再拆解关键时刻；讲稿、配音、字幕和标注围绕同一时间线组织。|
 > L90: |理解与编排|Amazon Bedrock / AgentCore；认球、查球、出片、读片四个工具|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lavine888/CourtCast-Showcase 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9f3fdc4a2298` · [字段定义](../../DATASET.md)*

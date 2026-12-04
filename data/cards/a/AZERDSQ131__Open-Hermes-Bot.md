@@ -1,6 +1,6 @@
 # AZERDSQ131/Open-Hermes-Bot
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/AZERDSQ131/Open-Hermes-Bot) · [官网](https://azerdsq131.github.io/Open-Hermes-Bot/) · 个人维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/AZERDSQ131/Open-Hermes-Bot) · [官网](https://azerdsq131.github.io/Open-Hermes-Bot/) · 个人维护
 
 **macOS 上连接自有 Hermes agent 的多 bot 聊天界面**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，为运行在用户自己机器或服务器上的 Hermes 
 
 ```mermaid
 xychart-beta
-    title "AZERDSQ131/Open-Hermes-Bot 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03"]
+    title "AZERDSQ131/Open-Hermes-Bot 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-04"]
     y-axis "stars" 39 --> 49
-    line [46, 47, 40, 46, 47, 48, 48]
+    line [47, 40, 46, 47, 48, 48]
 ```
 
-2026-10-31 46 → 2026-12-03 48（+2）
+2026-11-01 47 → 2026-12-04 48（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Deepractice/UIX
 
-⭐ 10 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/Deepractice/UIX) · [官网](https://uix-c3n.pages.dev) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Deepractice/UIX) · [官网](https://uix-c3n.pages.dev) · 组织维护 · 中文 README
 
 **将各类 AI 后端输出归一化为统一 IR 格式的协议层**
 
@@ -46,12 +46,12 @@ UIX 是协议层与转换引擎，解决不同 AI 后端（Vercel AI SDK、Agent
 ```mermaid
 xychart-beta
     title "Deepractice/UIX 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-15", "2026-11-16", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-15", "2026-11-16", "2026-12-04"]
     y-axis "stars" 9 --> 12
     line [10, 11, 10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

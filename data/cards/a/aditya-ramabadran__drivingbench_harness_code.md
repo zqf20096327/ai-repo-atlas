@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aditya-ramabadran/drivingbench_harness_code 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-18", "2026-12-03"]
+    title "aditya-ramabadran/drivingbench_harness_code 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-18", "2026-12-03", "2026-12-04"]
     y-axis "stars" 60 --> 65
-    line [61, 62, 63, 64]
+    line [61, 62, 63, 64, 64]
 ```
 
-2026-11-08 61 → 2026-12-03 64（+3）
+2026-11-08 61 → 2026-12-04 64（+3）
 
 
 ---

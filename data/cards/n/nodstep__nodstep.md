@@ -1,6 +1,6 @@
 # nodstep/nodstep
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/nodstep/nodstep) · [官网](https://nodstep.com) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nodstep/nodstep) · [官网](https://nodstep.com) · 组织维护
 
 **让 AI 执行业务流程步骤、人工按规则审批的开源自托管平台**
 
@@ -41,6 +41,18 @@ Nodstep 是面向企业内部运营的开源工作流平台：团队用自然语
 > L5: Nodstep is an open-source platform for bringing AI into the everyday work of
 > L29: - **People stay in charge.** Anything that changes data or sends a message to
 > L62: |**Connect existing systems**|Add actions from MCP servers and REST APIs, such as looking up an order or updating a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nodstep/nodstep 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # JustVugg/dbcli
 
-⭐ 15 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/JustVugg/dbcli) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/JustVugg/dbcli) · 个人维护
 
 **面向 AI agent 的数据库 CLI：一条命令输出全库上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JustVugg/dbcli 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-10-31 13 → 2026-12-03 15（+2）
+2026-11-01 13 → 2026-12-04 16（+3）
 
 
 ---

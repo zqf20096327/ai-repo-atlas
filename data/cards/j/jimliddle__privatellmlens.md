@@ -1,6 +1,6 @@
 # jimliddle/privatellmlens
 
-⭐ 33 · HTML · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/jimliddle/privatellmlens) · 个人维护
+⭐ 33 · HTML · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/jimliddle/privatellmlens) · 个人维护
 
 **零后端单文件浏览器界面：连接本地 Ollama/llama.cpp 聊天与文档问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jimliddle/privatellmlens 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-13", "2026-12-04"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-10-31 32 → 2026-12-03 33（+1）
+2026-11-01 32 → 2026-12-04 33（+1）
 
 
 ---

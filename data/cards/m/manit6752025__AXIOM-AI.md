@@ -1,6 +1,6 @@
 # manit6752025/AXIOM-AI
 
-⭐ 26 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/manit6752025/AXIOM-AI) · [官网](http://manit6752025.github.io/AXIOM-AI/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 AI 工作台：训练前检查模型、数据与硬件适配**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

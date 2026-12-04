@@ -40,6 +40,18 @@
 > L4: Offline-first AI workspace: procedural rain/café/binaural audio, live 5-4-4-5 neural net with backprop, 4-agent swar
 > L8: - `functions/api/` Cloudflare Pages Functions backend (`/api/chat`, `/api/models`): Groq then Gemini failover, auto 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/neuroloft 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `4382db78ff88` · [字段定义](../../DATASET.md)*

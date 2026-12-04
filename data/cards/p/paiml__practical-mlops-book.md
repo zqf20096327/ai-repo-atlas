@@ -1,6 +1,6 @@
 # paiml/practical-mlops-book
 
-⭐ 990 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 组织维护
+⭐ 991 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 组织维护
 
 **《Practical MLOps》图书代码示例仓库：MLOps 学习**
 
@@ -45,12 +45,12 @@ O'Reilly 图书《Practical MLOps》的配套代码仓库，作者为 Noah Gift 
 ```mermaid
 xychart-beta
     title "paiml/practical-mlops-book 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-30", "2026-12-04"]
     y-axis "stars" 989 --> 994
-    line [990, 991, 993, 992, 991, 990, 990]
+    line [990, 991, 993, 992, 991, 990, 991]
 ```
 
-2026-10-31 990 → 2026-12-03 990（+0）
+2026-11-01 990 → 2026-12-04 991（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lukeslp/alt-text-local-llm
 
-⭐ 13 · JavaScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/lukeslp/alt-text-local-llm) · [官网](https://lukesteuber.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地生成图片替代文本（alt text）的桌面应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

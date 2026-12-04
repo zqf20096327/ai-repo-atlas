@@ -1,6 +1,6 @@
 # Meru143/argus
 
-⭐ 19 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Meru143/argus) · [官网](https://merup.me/argus/) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Meru143/argus) · [官网](https://merup.me/argus/) · 个人维护
 
 **本地优先的 AI 代码审查平台：让独立 AI 审查 AI 生成代码**
 
@@ -45,12 +45,12 @@ Rust 编写的本地优先 AI 代码审查工具，面向希望独立审查 AI �
 ```mermaid
 xychart-beta
     title "Meru143/argus 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-10-31 18 → 2026-12-03 19（+1）
+2026-11-01 18 → 2026-12-04 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Feur-Inc/1loop
 
-⭐ 8 · Go · MPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Feur-Inc/1loop) · [官网](https://feur-inc.github.io/1loop/) · 个人维护
+⭐ 8 · Go · MPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Feur-Inc/1loop) · [官网](https://feur-inc.github.io/1loop/) · 个人维护
 
 **自托管的本地编码 agent，支持自选模型与多端运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Feur-Inc/1loop 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-11-22", "2026-12-04"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-10-29 7 → 2026-12-03 8（+1）
+2026-10-30 7 → 2026-12-04 8（+1）
 
 
 ---

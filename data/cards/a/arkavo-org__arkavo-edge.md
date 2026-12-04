@@ -1,6 +1,6 @@
 # arkavo-org/arkavo-edge
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/arkavo-org/arkavo-edge) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arkavo-org/arkavo-edge) · 组织维护
 
 **本地优先的 Rust AI agent 编排工具：启动、组网、监控 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arkavo-org/arkavo-edge 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-31 12 → 2026-12-03 13（+1）
+2026-11-01 12 → 2026-12-04 13（+1）
 
 
 ---

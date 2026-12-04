@@ -41,6 +41,18 @@
 > L21: AgentShield moves enforcement **outside the agent**. Agents sign each request; a gateway verifies it, applies polic
 > L72: AgentShield is a security and reliability layer for autonomous agents. Tool calls are authenticated, authorized, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Johannes7549/AgentShield 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-03 9 → 2026-12-04 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `5d56253a8402` · [字段定义](../../DATASET.md)*

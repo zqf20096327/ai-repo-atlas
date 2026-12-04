@@ -41,6 +41,18 @@
 > L17: `public/apply.html`: profile, job discovery (open feeds via `/api/jobs`), fit gate, AI drafts, pipeline, CSV/JSON e
 > L29: Mission Control rebuilt as a dashboard: 12 filters, BM25 evidence retrieval from your resume, cited drafts with an 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/talon 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 low · 依据 README sha `7dff51ccf464` · [字段定义](../../DATASET.md)*

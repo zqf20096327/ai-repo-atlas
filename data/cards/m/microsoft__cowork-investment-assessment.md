@@ -1,6 +1,6 @@
 # microsoft/cowork-investment-assessment
 
-⭐ 10 · HTML · MIT · 推送 2026-10-08 · [GitHub](https://github.com/microsoft/cowork-investment-assessment) · [官网](https://aka.ms/CoworkInvestmentAdvisor) · 组织维护
+⭐ 11 · HTML · MIT · 推送 2026-10-08 · [GitHub](https://github.com/microsoft/cowork-investment-assessment) · [官网](https://aka.ms/CoworkInvestmentAdvisor) · 组织维护
 
 **评估 M365 Copilot Cowork 投资回报的评估工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/cowork-investment-assessment 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-19", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-19 10 → 2026-12-03 10（+0）
+2026-11-19 10 → 2026-12-04 11（+1）
 
 
 ---

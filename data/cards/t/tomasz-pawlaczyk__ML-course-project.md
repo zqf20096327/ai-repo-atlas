@@ -1,6 +1,6 @@
 # tomasz-pawlaczyk/ML-course-project
 
-⭐ 4 · Jupyter Notebook · 推送 2026-12-01 · [GitHub](https://github.com/tomasz-pawlaczyk/ML-course-project) · 个人维护
+⭐ 4 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/tomasz-pawlaczyk/ML-course-project) · 个人维护
 
 **半导体晶圆数据集的大学机器学习课程项目仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "tomasz-pawlaczyk/ML-course-project 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-02 4 → 2026-12-03 4（+0）
+2026-12-02 4 → 2026-12-04 4（+0）
 
 
 ---

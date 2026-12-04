@@ -45,12 +45,12 @@ Unity 6 编辑器扩展：通过 Unity Package Manager 安装，提供一个可�
 ```mermaid
 xychart-beta
     title "TheArcForge/UniClaude 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-10-31 52 → 2026-12-03 52（+0）
+2026-11-01 52 → 2026-12-04 52（+0）
 
 
 ---

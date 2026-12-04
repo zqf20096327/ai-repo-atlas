@@ -1,6 +1,6 @@
 # zTgx/solagent
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/zTgx/solagent) · 个人维护
+⭐ 49 · Rust · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/zTgx/solagent) · 个人维护
 
 **面向 Solana 的 Rust AI agent 工具库，链上操作封装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zTgx/solagent 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-10-31 48 → 2026-12-03 48（+0）
+2026-11-01 48 → 2026-12-04 49（+1）
 
 
 ---

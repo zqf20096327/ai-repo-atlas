@@ -44,13 +44,13 @@ REFRAG 论文（arXiv:2509.01092）的独立开源实现，以 Python 库形式�
 
 ```mermaid
 xychart-beta
-    title "Shaivpidadi/refrag 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "Shaivpidadi/refrag 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-10-31 30 → 2026-12-03 31（+1）
+2026-11-01 30 → 2026-12-04 31（+1）
 
 
 ---

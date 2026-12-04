@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tarmojussila/minimax-code-review 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-31 21 → 2026-12-03 21（+0）
+2026-11-01 21 → 2026-12-04 21（+0）
 
 
 ---

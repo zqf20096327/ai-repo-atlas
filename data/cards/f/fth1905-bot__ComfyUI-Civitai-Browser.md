@@ -1,6 +1,6 @@
 # fth1905-bot/ComfyUI-Civitai-Browser
 
-⭐ 27 · JavaScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) · 个人维护
+⭐ 28 · JavaScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/fth1905-bot/ComfyUI-Civitai-Browser) · 个人维护
 
 **ComfyUI 内浏览 Civitai 工作流与模型并一键配齐的扩展**
 
@@ -45,12 +45,12 @@ ComfyUI 前端+API 扩展，在侧栏增加 Civitai 浏览页：可按类别搜�
 ```mermaid
 xychart-beta
     title "fth1905-bot/ComfyUI-Civitai-Browser 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
     y-axis "stars" 26 --> 29
-    line [28, 27, 27]
+    line [28, 27, 28]
 ```
 
-2026-10-31 28 → 2026-12-03 27（-1）
+2026-11-01 28 → 2026-12-04 28（+0）
 
 
 ---

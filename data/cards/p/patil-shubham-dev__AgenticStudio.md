@@ -41,6 +41,18 @@
 > L20: - **Your AI**: DeepSeek Harness (built in), Codex, Kimi, Qwen, MiniMax, Gemini, OpenCode, ZCode, MiMo, or any OpenA
 > L56: You need a Mac with Apple silicon, Node.js 22.19 or newer (`brew install node`) and an API key for your provider (D
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "patil-shubham-dev/AgenticStudio 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-03 27 → 2026-12-04 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `df39319fd5db` · [字段定义](../../DATASET.md)*

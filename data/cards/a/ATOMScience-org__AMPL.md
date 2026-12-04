@@ -1,6 +1,6 @@
 # ATOMScience-org/AMPL
 
-⭐ 150 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ATOMScience-org/AMPL) · 组织维护
+⭐ 150 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ATOMScience-org/AMPL) · 组织维护
 
 **面向药物研发者的分子性质预测建模流水线**
 
@@ -46,12 +46,12 @@ AMPL 是 ATOM 联盟开发的开源模块化流水线，覆盖数据整理、分
 ```mermaid
 xychart-beta
     title "ATOMScience-org/AMPL 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 149 --> 151
     line [150, 150]
 ```
 
-2026-10-31 150 → 2026-12-03 150（+0）
+2026-11-01 150 → 2026-12-04 150（+0）
 
 
 ---

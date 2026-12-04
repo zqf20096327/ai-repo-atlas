@@ -46,12 +46,12 @@ Electron 桌面应用，把 Claude Code、Codex、Gemini CLI、Kimi、Hermes 等
 ```mermaid
 xychart-beta
     title "OpenCognit/OpenCognit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-30", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-30 4 → 2026-12-03 4（+0）
+2026-11-30 4 → 2026-12-04 4（+0）
 
 
 ---

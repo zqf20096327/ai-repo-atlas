@@ -1,6 +1,6 @@
 # nihen/ah
 
-⭐ 10 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nihen/ah) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nihen/ah) · 个人维护
 
 **统一 CLI：搜索、查看并恢复多家 AI 编码 agent 的会话记录**
 
@@ -41,6 +41,18 @@ Rust 编写的命令行工具，从 Claude Code、Codex、Gemini CLI、Cursor、
 > L3: **A**gent **H**istory — search, inspect, and resume coding-agent sessions from a single CLI.
 > L5: `ah` discovers session files from Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot CLI, Antigravity CLI (`agy`
 > L7: Read-only by default. `ah` works directly on agent session files, lets you search and inspect them, and only execute
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nihen/ah 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-03 10 → 2026-12-04 11（+1）
 
 
 ---

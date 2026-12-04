@@ -1,6 +1,6 @@
 # matheusmongarde/pagecraft
 
-⭐ 46 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
 
 **Claude Code/Codex 内的落地页可视化编辑器，鼠标编辑不耗 token**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "matheusmongarde/pagecraft 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 49
-    line [12, 34, 41, 46]
+    title "matheusmongarde/pagecraft 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 8 --> 57
+    line [12, 34, 41, 46, 53]
 ```
 
-2026-11-29 12 → 2026-12-03 46（+34）
+2026-11-29 12 → 2026-12-04 53（+41）
 
 
 ---

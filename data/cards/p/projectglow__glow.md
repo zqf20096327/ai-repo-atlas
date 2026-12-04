@@ -1,6 +1,6 @@
 # projectglow/glow
 
-⭐ 310 · Scala · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/projectglow/glow) · [官网](https://projectglow.io) · 组织维护
+⭐ 310 · Scala · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/projectglow/glow) · [官网](https://projectglow.io) · 组织维护
 
 **面向生物银行规模的基因组学分析开源工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "projectglow/glow 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-04"]
     y-axis "stars" 308 --> 312
     line [310, 309, 310, 311, 310, 310]
 ```
 
-2026-10-31 310 → 2026-12-03 310（+0）
+2026-11-01 310 → 2026-12-04 310（+0）
 
 
 ---

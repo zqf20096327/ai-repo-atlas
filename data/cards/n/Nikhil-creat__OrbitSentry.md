@@ -41,6 +41,18 @@
 > L5: telemetry -> CNN(3/5/7)+BiLSTM(2x80) -> error -> EWMA(30) -> dynamic threshold -> pruning
 > L25: - Model ships untrained: download SMAP/MSL data into `data/` and train before trusting scores.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/OrbitSentry 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `f2495a02ef6a` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ OpenChamber 的 rail 面板扩展，将当前会话最近一次模型请求的�
 > L125: - **OpenCode Collector**: an in-process OpenCode plugin that records the assembled system prompt, tools, and messa
 > L127: The panel keeps only the last request per session. Snapshots live in memory, and the Collector also persists a sum
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mel0nyrame/openchamber-context-map 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `ff1280033af8` · [字段定义](../../DATASET.md)*

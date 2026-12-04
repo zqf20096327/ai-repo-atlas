@@ -1,10 +1,10 @@
 # browser-use/browser-use
 
-⭐ 122,545 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/browser-use/browser-use) · [官网](https://browser-use.com) · 组织维护
+⭐ 122,678 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/browser-use/browser-use) · [官网](https://browser-use.com) · 组织维护
 
-**开源浏览器 agent：给任务由模型在真实浏览器中完成**
+**开源浏览器 Agent 基础设施：模型写 Python 驱动真实浏览器完成任务**
 
-提供三种使用方式：全托管云端 agent、CLI、开源 Python 库；三者都可驱动云浏览器，CLI 与库还能驱动本地浏览器。核心机制是让 LLM 在持久 REPL 中编写 Python，通过原始 Chrome DevTools Protocol 操控浏览器，基于 Pydantic AI 构建。内置结构化输出、文件上传下载、敏感数据打码、域名限制、自定义工具、运行结果 judge 评估与匿名遥测。默认使用官方网关模型与云浏览器，需 API key；MIT 许可。
+提供三种使用方式：全托管云 Agent、CLI、开源 Python 库，三者均可驱动云浏览器，CLI 与库还可驱动本地 Chrome/Chromium/Edge。核心机制是模型在持久 REPL 中针对原始 CDP 编写 Python，构建于 Pydantic AI 之上。功能包括自定义工具、结构化输出、文件上传下载、域名限制、敏感数据脱敏、运行后判定（judge）、MCP 服务与匿名遥测。默认走 Browser Use 云网关与云浏览器，需 API key；MIT 许可。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,38 +27,40 @@
 
 ## 能力要点
 
-- 模型在持久 REPL 中编写 Python，经原始 CDP 操控浏览器
-- 支持内置 ChatAnthropic/ChatGoogle 及任意 Pydantic AI 模型字符串（如 groq）
-- 本地 Chrome/Chromium/Edge 或云浏览器多模式驱动（headless、profile、live view）
-- judge 机制对每次运行给出 success/failure_reason/prompt_injection_detected 判定
+- 模型在持久 REPL 中针对原始 CDP 编写 Python 驱动浏览器
+- 内置 ChatAnthropic/ChatGoogle，并兼容任意 Pydantic AI 模型字符串（如 groq）
+- 提供 MCP 服务器（browser-use --mcp）暴露 browser_exec 工具
+- 运行后 judge 机制输出 success/failure_reason/prompt_injection_detected 等判定
 
 ## 适用场景
 
-- 让 agent 自动完成网页上的多步操作任务
-- 从自己的 Python 代码中运行浏览器 agent
-- 通过 CLI 让编码 agent 安装并驱动浏览器
+- 让 agent 在真实浏览器中完成订票、预约等网页操作任务
+- 在自己的 Python 代码中以库形式运行浏览器 agent
+- 通过 MCP 把浏览器操作能力接入其他 agent 框架
+- 批量自动化网页任务并获取结构化结果与成本统计
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L23: The open-source browser agent. Give it a task and the model does it in a real browser by writing Python: one persis
 > L46:  Three ways to use Browser Use: the hosted V4 agent, the Browser Use CLI, or the open source Python library. All th
+> L74: > **browser-use 1.0.** The agent writes Python against raw CDP in a persistent REPL, on Pydantic AI. Coming from 0.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "browser-use/browser-use 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 118688 --> 122895
-    line [119586, 119658, 119757, 119038, 120328, 120583, 120730, 120840, 120944, 121013, 121103, 121230, 121319, 121435, 121515, 121613, 121673, 121761, 121868, 122067, 122149, 122227, 122273, 122347, 122438, 122545]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 118674 --> 123042
+    line [119658, 119757, 119038, 120328, 120583, 120730, 120840, 120944, 121013, 121103, 121230, 121319, 121435, 121515, 121613, 121673, 121761, 121868, 122067, 122149, 122227, 122273, 122347, 122438, 122545, 122678]
 ```
 
-2026-10-31 119,586 → 2026-12-03 122,545（+2,959）
+2026-11-01 119,658 → 2026-12-04 122,678（+3,020）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `55e89a820dac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d2eecbe07f61` · [字段定义](../../DATASET.md)*

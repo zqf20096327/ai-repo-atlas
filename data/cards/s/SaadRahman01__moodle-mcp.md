@@ -1,6 +1,6 @@
 # SaadRahman01/moodle-mcp
 
-⭐ 11 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/SaadRahman01/moodle-mcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SaadRahman01/moodle-mcp) · 个人维护
 
 **给 AI 助手提供 Moodle 开发文档实时检索的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SaadRahman01/moodle-mcp 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-31 10 → 2026-12-03 11（+1）
+2026-11-01 10 → 2026-12-04 11（+1）
 
 
 ---

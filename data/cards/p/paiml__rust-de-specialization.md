@@ -1,6 +1,6 @@
 # paiml/rust-de-specialization
 
-⭐ 13 · Makefile · MIT · 推送 2026-11-22 · [GitHub](https://github.com/paiml/rust-de-specialization) · 组织维护
+⭐ 13 · Makefile · MIT · 推送 2026-12-02 · [GitHub](https://github.com/paiml/rust-de-specialization) · 组织维护
 
 **Rust 数据工程 Coursera 专项课程目录（31 门，含配套代码）**
 
@@ -45,12 +45,12 @@ Pragmatic AI Labs 维护的 Rust 数据工程教学仓库：编目 31 门已上�
 ```mermaid
 xychart-beta
     title "paiml/rust-de-specialization 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 13（+0）
 
 
 ---

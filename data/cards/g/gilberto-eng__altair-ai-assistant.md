@@ -1,6 +1,6 @@
 # gilberto-eng/altair-ai-assistant
 
-⭐ 18 · Python · 推送 2026-11-05 · [GitHub](https://github.com/gilberto-eng/altair-ai-assistant) · 个人维护
+⭐ 20 · Python · 推送 2026-11-05 · [GitHub](https://github.com/gilberto-eng/altair-ai-assistant) · 个人维护
 
 **带语音交互与自动化工具的开源 AI 桌面助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gilberto-eng/altair-ai-assistant 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 13 --> 19
-    line [15, 14, 17, 18, 18]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 13 --> 21
+    line [15, 14, 17, 18, 20]
 ```
 
-2026-10-31 15 → 2026-12-03 18（+3）
+2026-11-01 15 → 2026-12-04 20（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # z1xz277/nexa
 
-⭐ 3 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/z1xz277/nexa) · [官网](https://info.nexa-web.workers.dev/) · 个人维护
+⭐ 3 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/z1xz277/nexa) · [官网](https://info.nexa-web.workers.dev/) · 个人维护
 
 **Windows 11 编码工作区：集成代理与逐次权限控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "z1xz277/nexa 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-03 3（+0）
+2026-11-28 3 → 2026-12-04 3（+0）
 
 
 ---

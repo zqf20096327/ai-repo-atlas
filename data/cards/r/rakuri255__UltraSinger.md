@@ -1,6 +1,6 @@
 # rakuri255/UltraSinger
 
-⭐ 568 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rakuri255/UltraSinger) · 个人维护
+⭐ 568 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/rakuri255/UltraSinger) · 个人维护
 
 **从音乐自动生成 UltraStar 歌词音高文件与 MIDI 的 AI 工具**
 
@@ -44,13 +44,13 @@ UltraSinger 是一个从音频/视频自动创建 UltraStar.txt、MIDI 和乐谱
 
 ```mermaid
 xychart-beta
-    title "rakuri255/UltraSinger 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-12-03"]
+    title "rakuri255/UltraSinger 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 546 --> 570
-    line [551, 548, 559, 561, 563, 566, 568]
+    line [551, 548, 559, 561, 563, 566, 568, 568]
 ```
 
-2026-10-30 551 → 2026-12-03 568（+17）
+2026-10-31 551 → 2026-12-04 568（+17）
 
 
 ---

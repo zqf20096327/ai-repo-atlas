@@ -1,6 +1,6 @@
 # yindf/taskfold
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/yindf/taskfold) · [官网](https://www.npmjs.com/package/dsh-taskfold) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yindf/taskfold) · [官网](https://www.npmjs.com/package/dsh-taskfold) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：将已完成的任务段折叠为摘要，按需召回原文**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yindf/taskfold 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "yindf/taskfold 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-10-31 11 → 2026-12-03 12（+1）
+2026-11-01 11 → 2026-12-04 12（+1）
 
 
 ---

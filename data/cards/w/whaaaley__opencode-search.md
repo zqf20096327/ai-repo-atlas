@@ -1,6 +1,6 @@
 # whaaaley/opencode-search
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/whaaaley/opencode-search) · [官网](https://www.npmjs.com/package/opencode-search) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/whaaaley/opencode-search) · [官网](https://www.npmjs.com/package/opencode-search) · 个人维护
 
 **OpenCode 插件：给 agent 提供免 key 的十路搜索工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whaaaley/opencode-search 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-03"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-23", "2026-12-04"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-23 20 → 2026-12-03 20（+0）
+2026-11-23 20 → 2026-12-04 21（+1）
 
 
 ---

@@ -43,12 +43,12 @@ MagikaNet 是 Google Magika 文件类型检测库的 .NET 封装，通过 magika
 ```mermaid
 xychart-beta
     title "arthrp/MagikaNet 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

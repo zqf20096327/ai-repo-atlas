@@ -1,6 +1,6 @@
 # HelgeSverre/toon-php
 
-⭐ 134 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/HelgeSverre/toon-php) · [官网](https://github.com/HelgeSverre/toon-php) · 个人维护
+⭐ 135 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/HelgeSverre/toon-php) · [官网](https://github.com/HelgeSverre/toon-php) · 个人维护
 
 **PHP 开发者的 TOON 格式库：压缩发往 LLM 的结构化数据**
 
@@ -48,12 +48,12 @@ toon-format/toon 的 PHP 移植实现，提供 TOON（Token-Oriented Object Nota
 ```mermaid
 xychart-beta
     title "HelgeSverre/toon-php 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 130 --> 135
-    line [132, 131, 134, 134]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 130 --> 136
+    line [132, 131, 134, 135]
 ```
 
-2026-10-31 132 → 2026-12-03 134（+2）
+2026-11-01 132 → 2026-12-04 135（+3）
 
 
 ---

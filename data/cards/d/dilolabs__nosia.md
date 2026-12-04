@@ -1,6 +1,6 @@
 # dilolabs/nosia
 
-⭐ 214 · Ruby · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dilolabs/nosia) · [官网](https://hub.docker.com/r/dilolabs/nosia) · 组织维护
+⭐ 213 · Ruby · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dilolabs/nosia) · [官网](https://hub.docker.com/r/dilolabs/nosia) · 组织维护
 
 **自托管 AI RAG + MCP 平台：在私有数据上运行 AI 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dilolabs/nosia 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-04"]
     y-axis "stars" 210 --> 215
-    line [213, 214, 211, 214, 214]
+    line [213, 214, 211, 214, 213]
 ```
 
-2026-10-31 213 → 2026-12-03 214（+1）
+2026-11-01 213 → 2026-12-04 213（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # scp3500/novel-refpack
 
-⭐ 11 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/scp3500/novel-refpack) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/scp3500/novel-refpack) · 个人维护 · 中文 README
 
 **把长篇小说加工成 LLM 续写/仿写用参考包的流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scp3500/novel-refpack 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-12-03"]
-    y-axis "stars" 6 --> 12
-    line [9, 7, 9, 10, 11, 11]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-12-04"]
+    y-axis "stars" 6 --> 13
+    line [9, 7, 9, 10, 11, 12]
 ```
 
-2026-10-31 9 → 2026-12-03 11（+2）
+2026-11-01 9 → 2026-12-04 12（+3）
 
 
 ---

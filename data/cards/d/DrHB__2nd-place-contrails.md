@@ -45,12 +45,12 @@ Google Research 主办 Kaggle 竞赛的第二名解决方案（954 支队伍）�
 ```mermaid
 xychart-beta
     title "DrHB/2nd-place-contrails 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-31 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zilliztech/vts
 
-⭐ 136 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/zilliztech/vts) · [官网](https://zilliz.com/) · 组织维护
+⭐ 137 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/zilliztech/vts) · [官网](https://zilliz.com/) · 组织维护
 
 **向量与非结构化数据迁移工具：把各类数据源接入 Milvus**
 
@@ -45,12 +45,12 @@ Zilliz 基于 Apache SeaTunnel 开发的开源数据迁移工具，用于在各�
 ```mermaid
 xychart-beta
     title "zilliztech/vts 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 133 --> 137
-    line [134, 135, 136, 136]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 133 --> 138
+    line [134, 135, 136, 137]
 ```
 
-2026-10-31 134 → 2026-12-03 136（+2）
+2026-11-01 134 → 2026-12-04 137（+3）
 
 
 ---

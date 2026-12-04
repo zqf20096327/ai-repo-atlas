@@ -1,6 +1,6 @@
 # Garrus800-stack/genesis-agent
 
-⭐ 44 · JavaScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/Garrus800-stack/genesis-agent) · [官网](https://github.com/Garrus800-stack/genesis-agent/discussions/16) · 个人维护
+⭐ 43 · JavaScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/Garrus800-stack/genesis-agent) · [官网](https://github.com/Garrus800-stack/genesis-agent/discussions/16) · 个人维护
 
 **桌面端自我修改认知型 AI 代理：读写并验证自身代码，跨会话记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Garrus800-stack/genesis-agent 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-26", "2026-12-04"]
     y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    line [42, 43, 44, 43]
 ```
 
-2026-10-31 42 → 2026-12-03 44（+2）
+2026-11-01 42 → 2026-12-04 43（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # curious-odd-man/RgxGen
 
-⭐ 109 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/curious-odd-man/RgxGen) · 个人维护
+⭐ 109 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/curious-odd-man/RgxGen) · 个人维护
 
 **Java 正则表达式字符串生成库：生成匹配与不匹配的字符串**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "curious-odd-man/RgxGen 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "curious-odd-man/RgxGen 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 107 --> 110
-    line [108, 109, 108, 109, 109]
+    line [109, 108, 109, 109]
 ```
 
-2026-10-31 108 → 2026-12-03 109（+1）
+2026-11-01 109 → 2026-12-04 109（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rayliuca/grammared-language
 
-⭐ 41 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/rayliuca/grammared-language) · [官网](https://github.com/rayliuca/grammared-language) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/rayliuca/grammared-language) · [官网](https://github.com/rayliuca/grammared-language) · 个人维护
 
 **把开源语法纠错模型接入 LanguageTool 的 gRPC 远程规则服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rayliuca/grammared-language 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 35 --> 42
-    line [38, 36, 39, 40, 41, 41]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 35 --> 43
+    line [38, 36, 39, 40, 41, 42]
 ```
 
-2026-10-31 38 → 2026-12-03 41（+3）
+2026-11-01 38 → 2026-12-04 42（+4）
 
 
 ---

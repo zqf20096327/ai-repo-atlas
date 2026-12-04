@@ -1,6 +1,6 @@
 # ttadev24/VNeGov
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ttadev24/VNeGov) · [官网](https://ttadev24.github.io/VNeGov/) · 组织维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ttadev24/VNeGov) · [官网](https://ttadev24.github.io/VNeGov/) · 组织维护
 
 **面向胡志明市市民的政务手续开源问答与办件准备助手**
 
@@ -41,6 +41,18 @@
 > L7:  Trợ lý nguồn mở giúp người dân TP.HCM hỏi thủ tục hành chính, đọc giấy tờ mình đang có và mang về một phiếu chuẩn b
 > L67: |**Hỏi đáp có căn cứ**|Trả lời dạng khối (lệ phí, thời hạn, giấy tờ, các bước, căn cứ) kèm liên kết tới Điều luật. 
 > L123: Hệ thống có hai tầng. **Tầng 1** là nền tảng lõi headless, không biết "phường" hay "thủ tục" là gì: Keycloak, APIS
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ttadev24/VNeGov 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-03 5 → 2026-12-04 6（+1）
 
 
 ---

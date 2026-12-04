@@ -1,6 +1,6 @@
 # AHHHZ975/Differentiable-Texture-Learning
 
-⭐ 11 · Python · 推送 2025-12-07 · [GitHub](https://github.com/AHHHZ975/Differentiable-Texture-Learning) · [官网](https://ahhhz975.github.io/DifferentiableTextureLearning/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **3D纹理生成微调研究代码：用可微奖励端到端优化**
 

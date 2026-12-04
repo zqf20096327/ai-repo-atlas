@@ -45,13 +45,13 @@ ACL 2026 论文的官方代码与数据仓库：提出 Data-centric Solution Pre
 
 ```mermaid
 xychart-beta
-    title "zjunlp/predict-before-execute 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-15", "2026-12-02", "2026-12-03"]
+    title "zjunlp/predict-before-execute 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-15", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 24 --> 27
-    line [25, 26, 25, 26]
+    line [25, 26, 25, 26, 26]
 ```
 
-2026-10-31 25 → 2026-12-03 26（+1）
+2026-11-01 25 → 2026-12-04 26（+1）
 
 
 ---

@@ -41,6 +41,18 @@ AetherDrive 是一个云工作区展示项目，包含 Vercel serverless 形式�
 > L3: Env vars (Vercel > Settings > Environment Variables): GROQ_API_KEY and/or GEMINI_API_KEY. Model auto-detected.
 > L10: Flow: register -> login -> POST /files/presign -> PUT to MinIO -> POST /files/{id}/complete -> /search, /copilot
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/aetherdrive 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9decd2a44ac5` · [字段定义](../../DATASET.md)*

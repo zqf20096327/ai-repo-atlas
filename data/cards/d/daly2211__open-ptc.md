@@ -1,6 +1,6 @@
 # daly2211/open-ptc
 
-⭐ 24 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/daly2211/open-ptc) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/daly2211/open-ptc) · 个人维护
 
 **程序化工具调用代理与沙箱运行时：让 LLM 写代码一次调用多工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daly2211/open-ptc 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-10-31 24 → 2026-12-03 24（+0）
+2026-11-01 24 → 2026-12-04 25（+1）
 
 
 ---

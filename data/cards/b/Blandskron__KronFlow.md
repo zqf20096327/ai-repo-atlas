@@ -1,6 +1,6 @@
 # Blandskron/KronFlow
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Blandskron/KronFlow) · [官网](https://blandskron.github.io/KronFlow/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Blandskron/KronFlow) · [官网](https://blandskron.github.io/KronFlow/) · 组织维护
 
 **开源多租户智能 CRM：管理 WhatsApp 会话与 AI 代理的商业跟进**
 
@@ -40,6 +40,18 @@ BLANDSKRON 生态的开源多租户 CRM 平台，集中管理 WhatsApp 对话、
 > L8: **KronFlow** (anteriormente *Flowkron*) es una plataforma CRM inteligente, modular y multi-tenant open source del ec
 > L108: - **WhatsApp:** empareja una cuenta por empresa escaneando el QR desde el CRM. El conector Baileys registra consen
 > L109: - **IA / RAG:** configura `GROQ_API_KEY` en tu `.env` privado y recrea `agent-core` para usar Groq con `CHAT_PROVI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Blandskron/KronFlow 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-03 13 → 2026-12-04 14（+1）
 
 
 ---

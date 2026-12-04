@@ -1,6 +1,6 @@
 # HephaestLab/TraderHarness
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/HephaestLab/TraderHarness) · [官网](https://hephaestlab.github.io/TraderHarness/) · 组织维护 · 中文 README
+⭐ 47 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/HephaestLab/TraderHarness) · [官网](https://hephaestlab.github.io/TraderHarness/) · 组织维护 · 中文 README
 
 **LLM 交易 Agent 的抗污染回测环境与训练轨迹生成器（A股）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HephaestLab/TraderHarness 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 40 --> 47
-    line [42, 41, 42, 43, 44, 46, 46]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 40 --> 48
+    line [42, 41, 42, 43, 44, 46, 47]
 ```
 
-2026-10-31 42 → 2026-12-03 46（+4）
+2026-11-01 42 → 2026-12-04 47（+5）
 
 
 ---

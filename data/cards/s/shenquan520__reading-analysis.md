@@ -1,6 +1,6 @@
 # shenquan520/reading-analysis
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/shenquan520/reading-analysis) · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/shenquan520/reading-analysis) · 个人维护 · 中文 README
 
 **英语考试阅读题的 AI 分析方法卡体系，供 AI 读取执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shenquan520/reading-analysis 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-21", "2026-12-04"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-10-31 12 → 2026-12-03 14（+2）
+2026-11-01 12 → 2026-12-04 14（+2）
 
 
 ---

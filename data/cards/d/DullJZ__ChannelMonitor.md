@@ -1,6 +1,6 @@
 # DullJZ/ChannelMonitor
 
-⭐ 292 · Go · 推送 2026-10-21 · [GitHub](https://github.com/DullJZ/ChannelMonitor) · 个人维护
+⭐ 291 · Go · 推送 2026-10-21 · [GitHub](https://github.com/DullJZ/ChannelMonitor) · 个人维护
 
 **监控 OneAPI/NewAPI/OneHub 渠道模型可用性的自动化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DullJZ/ChannelMonitor 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 290 --> 301
-    line [299, 300, 291, 292, 292]
+    line [299, 300, 291, 292, 291]
 ```
 
-2026-10-31 299 → 2026-12-03 292（-7）
+2026-11-01 299 → 2026-12-04 291（-8）
 
 
 ---

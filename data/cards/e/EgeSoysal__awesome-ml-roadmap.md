@@ -41,6 +41,18 @@
 > L30: ## 📐 Phase 1: Start With the Math & Tools
 > L101: ## 🤖 Phase 4: Master LLMs (Large Language Models)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EgeSoysal/awesome-ml-roadmap 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-03 7 → 2026-12-04 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `312f8eb7dd6e` · [字段定义](../../DATASET.md)*

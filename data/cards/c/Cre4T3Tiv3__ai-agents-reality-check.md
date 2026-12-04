@@ -1,6 +1,6 @@
 # Cre4T3Tiv3/ai-agents-reality-check
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/Cre4T3Tiv3/ai-agents-reality-check) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/Cre4T3Tiv3/ai-agents-reality-check) · 组织维护
 
 **AI agent 架构评测基准：量化三类 agent 架构的性能差距**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cre4T3Tiv3/ai-agents-reality-check 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 59 --> 62
+    line [61, 60]
 ```
 
-2026-10-31 61 → 2026-12-03 61（+0）
+2026-11-01 61 → 2026-12-04 60（-1）
 
 
 ---

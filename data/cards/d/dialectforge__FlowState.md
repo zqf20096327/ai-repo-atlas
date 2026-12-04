@@ -1,6 +1,6 @@
 # dialectforge/FlowState
 
-⭐ 23 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dialectforge/FlowState) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dialectforge/FlowState) · 个人维护
 
 **本地优先的跨 AI 应用共享项目记忆 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dialectforge/FlowState 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 21, 22, 23, 23]
+    title "dialectforge/FlowState 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 20 --> 25
+    line [22, 21, 22, 23, 24]
 ```
 
-2026-10-31 21 → 2026-12-03 23（+2）
+2026-11-01 22 → 2026-12-04 24（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # fmind/mlops-coding-course
 
-⭐ 749 · CC-BY-4.0 · 推送 2026-11-29 · [GitHub](https://github.com/fmind/mlops-coding-course) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
+⭐ 750 · CC-BY-4.0 · 推送 2026-11-29 · [GitHub](https://github.com/fmind/mlops-coding-course) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
 **MLOps 编码课程：以 Python 项目实践 ML 工程开发全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fmind/mlops-coding-course 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 744 --> 750
-    line [745, 748, 749, 749]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 744 --> 751
+    line [745, 748, 749, 750]
 ```
 
-2026-10-30 745 → 2026-12-03 749（+4）
+2026-10-30 745 → 2026-12-04 750（+5）
 
 
 ---

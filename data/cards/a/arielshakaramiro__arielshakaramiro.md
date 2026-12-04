@@ -1,6 +1,6 @@
 # arielshakaramiro/arielshakaramiro
 
-⭐ 86 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/arielshakaramiro/arielshakaramiro) · 个人维护
+⭐ 85 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/arielshakaramiro/arielshakaramiro) · 个人维护
 
 **个人技术档案页：AI/ML 工程师技能与求职意向展示**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "arielshakaramiro/arielshakaramiro 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03"]
+    title "arielshakaramiro/arielshakaramiro 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-04"]
     y-axis "stars" 75 --> 87
-    line [79, 80, 81, 76, 82, 83, 86, 84, 85, 86, 86]
+    line [80, 81, 76, 82, 83, 86, 84, 85, 86, 85]
 ```
 
-2026-10-31 79 → 2026-12-03 86（+7）
+2026-11-01 80 → 2026-12-04 85（+5）
 
 
 ---

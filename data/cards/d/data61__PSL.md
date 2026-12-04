@@ -1,6 +1,6 @@
 # data61/PSL
 
-⭐ 78 · Isabelle · NOASSERTION · 推送 2026-08-09 · [GitHub](https://github.com/data61/PSL) · 组织维护
+⭐ 79 · Isabelle · NOASSERTION · 推送 2026-08-09 · [GitHub](https://github.com/data61/PSL) · 组织维护
 
 **Isabelle/HOL 定理证明的 AI 辅助证明搜索与策略语言工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "data61/PSL 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-15", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 74 --> 79
-    line [75, 76, 77, 78, 78]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-15", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 74 --> 80
+    line [75, 76, 77, 78, 79]
 ```
 
-2026-10-31 75 → 2026-12-03 78（+3）
+2026-11-01 75 → 2026-12-04 79（+4）
 
 
 ---

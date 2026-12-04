@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FredyRivera-dev/claude_converter 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    title "FredyRivera-dev/claude_converter 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-03", "2026-12-04"]
     y-axis "stars" 47 --> 51
-    line [48, 49, 50]
+    line [48, 49, 50, 50]
 ```
 
-2026-10-31 48 → 2026-12-03 50（+2）
+2026-11-01 48 → 2026-12-04 50（+2）
 
 
 ---

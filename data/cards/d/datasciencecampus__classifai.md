@@ -1,6 +1,6 @@
 # datasciencecampus/classifai
 
-⭐ 22 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/datasciencecampus/classifai) · [官网](https://datasciencecampus.github.io/classifai/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/datasciencecampus/classifai) · [官网](https://datasciencecampus.github.io/classifai/) · 组织维护
 
 **官方统计文本分类 Python 包：用语义搜索与 RAG 标注文本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "datasciencecampus/classifai 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 22（+0）
 
 
 ---

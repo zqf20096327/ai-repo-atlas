@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anders-swanson/oracle-database-code-samples 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-10-31 43 → 2026-12-03 43（+0）
+2026-11-01 43 → 2026-12-04 43（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # aadilchallawala-cloud/diff-chat
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aadilchallawala-cloud/diff-chat) · [官网](https://pypi.org/project/diff-chat/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aadilchallawala-cloud/diff-chat) · [官网](https://pypi.org/project/diff-chat/) · 个人维护
 
 **多模型同群聊客户端：一条提问同时得到多家模型回答**
 
@@ -40,6 +40,18 @@
 > L17: Ask once. Hear from Claude, ChatGPT, Gemini and local models in the same chat — on the plans you already pay for.
 > L77: `diff-chat` starts a server on `127.0.0.1`. The private link it opens contains a fresh token that protects the API 
 > L79: For Claude, ChatGPT and Gemini, diff runs the provider's official CLI in an empty temporary folder with file and sh
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aadilchallawala-cloud/diff-chat 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
 
 
 ---

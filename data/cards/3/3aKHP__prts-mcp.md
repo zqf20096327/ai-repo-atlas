@@ -1,6 +1,6 @@
 # 3aKHP/prts-mcp
 
-⭐ 16 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/3aKHP/prts-mcp) · 个人维护 · 中文 README
+⭐ 16 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/3aKHP/prts-mcp) · 个人维护 · 中文 README
 
 **向 AI agent 提供明日方舟 Wiki 与游戏数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3aKHP/prts-mcp 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 13 --> 17
     line [15, 14, 16, 16]
 ```
 
-2026-10-31 15 → 2026-12-03 16（+1）
+2026-11-01 15 → 2026-12-04 16（+1）
 
 
 ---

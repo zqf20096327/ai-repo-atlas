@@ -1,6 +1,6 @@
 # NagisaShip/quantlab
 
-⭐ 3 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/NagisaShip/quantlab) · [官网](https://codespaces.new/NagisaShip/quantlab) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向加密货币的自托管 AI 原生量化研究与验证平台**
 
@@ -11,7 +11,7 @@ QuantLab 是自托管的加密货币量化研究平台：用户在「AI 研究�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

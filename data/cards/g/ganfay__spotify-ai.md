@@ -1,6 +1,6 @@
 # ganfay/spotify-ai
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ganfay/spotify-ai) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ganfay/spotify-ai) · 个人维护
 
 **带 AI 播放列表助手与主题美化的 Spotify 桌面客户端改造包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ganfay/spotify-ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-03 3（+0）
+2026-12-02 3 → 2026-12-04 3（+0）
 
 
 ---

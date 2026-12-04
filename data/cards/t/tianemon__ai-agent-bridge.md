@@ -1,6 +1,6 @@
 # tianemon/ai-agent-bridge
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tianemon/ai-agent-bridge) · [官网](https://www.npmjs.com/package/@tianemon/ai-agent-bridge) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tianemon/ai-agent-bridge) · [官网](https://www.npmjs.com/package/@tianemon/ai-agent-bridge) · 个人维护 · 中文 README
 
 **读取其他 AI 编码工具会话的 CLI/MCP 桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tianemon/ai-agent-bridge 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-02", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-02 4 → 2026-12-03 4（+0）
+2026-12-02 4 → 2026-12-04 5（+1）
 
 
 ---

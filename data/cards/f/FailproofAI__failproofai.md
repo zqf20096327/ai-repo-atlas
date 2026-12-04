@@ -1,10 +1,10 @@
 # FailproofAI/failproofai
 
-⭐ 10,492 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FailproofAI/failproofai) · [官网](https://befailproof.ai) · 组织维护 · 中文 README
+⭐ 10,501 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/FailproofAI/failproofai) · [官网](https://befailproof.ai) · 组织维护 · 中文 README
 
-**为 AI agent 运行时提供追踪审计与策略强制执行的观测工具**
+**为 AI agent 运行时提供追踪、审计与策略执行的观测平台**
 
-以 CLI + Rust 常驻守护进程的形式接入 agent 运行时，通过 hook 捕获会话启动、提示、工具调用、子 agent、压缩与停止等事件；可将事件规范化为 29 种标准事件后执行策略（allow/deny/instruct），在工具执行前拦截或中途纠正 agent。配套云服务对历史 run 做审计聚类、生成失败模式洞察并自动起草策略，支持 Python/TypeScript SDK 上报自建 agent。免安装依赖，npm 分发，商业转售受 Commons Clause 限制。
+以 CLI + Rust 后台守护进程 + Failproof Cloud 的组合形式运行：接入 12 种 agent harness（Claude Code、Codex、Cursor、Hermes、OpenClaw 等），将各 harness 的事件（会话开始、工具调用、停止等）映射为 29 种统一事件，写入追踪；Cloud 端按计划读取会话并聚类为命名的失败模式与洞察，可一键生成策略。策略支持 JavaScript 代码与自然语言判定模型两种形式，返回 allow/deny/instruct 决定，可在工具执行前阻止或中途引导 agent。npm 全局安装，云服务含免费计划，企业版支持自托管。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 统一 12 个 agent harness（Claude Code、Codex、Cursor、Hermes、OpenClaw 等）为同一策略 API
-- Rust 守护进程实现每次策略检查约 0.7ms p50，以系统服务方式常驻
-- 策略支持 JavaScript 代码与自然语言分类模型两种形式，返回 allow/deny/instruct
-- 云服务从 run 追踪自动聚类失败模式并起草对应策略
+- 将 12 种 harness 的方言统一为 29 种规范事件与一种策略 API
+- Rust 守护进程实现每策略检查 ~0.7ms p50，随系统服务常驻
+- 审计将历史运行聚类为失败模式并自动起草策略
+- 策略返回 allow/deny/instruct 三种决定，instruct 可中途引导 agent
 
 ## 适用场景
 
-- 阻止 agent 读取 .env 等敏感文件或执行危险命令
-- 审计 agent 历史运行并归纳反复出现的失败模式
-- 为夜间无人值守的 agent 会话提供持续策略监管
-- 通过 SDK 为自建 agent 接入追踪与评测
+- 收集本机上多个 coding CLI agent 的历史运行并分析失败模式
+- 在生产环境阻止 agent 读取 .env、误删目录或越权改基础设施
+- 为业务 agent（如退款审批）设置额度与权限策略
+- 将新会话按历史失败模式做 eval 评分并告警到 Slack/邮件
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L20: **Failproof lives in your agent's runtime and hears every hook event it fires**: the
-> L150: - Every event maps onto one canonical set of 29 (`SessionStart`, `UserPromptSubmit`,
-> L238: 1. **Trace.** Every prompt, model call, tool call and result, live and replayable, with
+> L30: **12 agent harnesses**, one policy API: Claude Code, Codex, Cursor, Hermes, OpenClaw and more
+> L42: Building your own agent, on any framework or none? Report its runs through the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FailproofAI/failproofai 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 5762 --> 10922
-    line [7075, 7092, 7273, 6192, 8241, 8374, 8614, 8760, 8841, 8957, 9076, 9342, 9631, 9792, 9849, 9891, 10019, 10108, 10136, 10182, 10264, 10274, 10385, 10442, 10481, 10492]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 5762 --> 10931
+    line [7092, 7273, 6192, 8241, 8374, 8614, 8760, 8841, 8957, 9076, 9342, 9631, 9792, 9849, 9891, 10019, 10108, 10136, 10182, 10264, 10274, 10385, 10442, 10481, 10492, 10501]
 ```
 
-2026-10-31 7,075 → 2026-12-03 10,492（+3,417）
+2026-11-01 7,092 → 2026-12-04 10,501（+3,409）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `60e59245fced` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `dccb92434ebb` · [字段定义](../../DATASET.md)*

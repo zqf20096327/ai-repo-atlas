@@ -40,6 +40,18 @@
 > L4: Recent studies have uncovered the potential of Large Language Models (LLMs) in addressing complex sequential decisio
 > L7: This repo is intended to serve as a foundation with which you can reproduce the results of the experiments detailed 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZJLAB-AMMI/LLM4Teach 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 56 --> 58
+    line [57, 57]
+```
+
+2026-12-03 57 → 2026-12-04 57（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `640f764fddf0` · [字段定义](../../DATASET.md)*

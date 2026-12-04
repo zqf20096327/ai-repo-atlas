@@ -1,6 +1,6 @@
 # knecht-works/knecht-cloud
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/knecht-works/knecht-cloud) · [官网](https://knecht.works) · 组织维护
+⭐ 58 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/knecht-works/knecht-cloud) · [官网](https://knecht.works) · 组织维护
 
 **自托管平台：AI 代理在沙箱中复现、修复并验证 DDEV 项目 bug**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "knecht-works/knecht-cloud 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 43 --> 58
-    line [46, 44, 49, 53, 55, 56, 54, 56, 57]
+    title "knecht-works/knecht-cloud 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 43 --> 59
+    line [46, 44, 49, 53, 55, 56, 54, 56, 57, 58]
 ```
 
-2026-10-31 46 → 2026-12-03 57（+11）
+2026-11-01 46 → 2026-12-04 58（+12）
 
 
 ---

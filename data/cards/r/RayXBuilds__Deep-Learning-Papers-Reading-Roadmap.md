@@ -1,6 +1,6 @@
 # RayXBuilds/Deep-Learning-Papers-Reading-Roadmap
 
-⭐ 347 · Python · 推送 2026-12-02 · [GitHub](https://github.com/RayXBuilds/Deep-Learning-Papers-Reading-Roadmap) · 组织维护 · 中文 README
+⭐ 347 · Python · 推送 2026-12-03 · [GitHub](https://github.com/RayXBuilds/Deep-Learning-Papers-Reading-Roadmap) · 组织维护 · 中文 README
 
 **深度学习经典论文中文精读与阅读路线图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RayXBuilds/Deep-Learning-Papers-Reading-Roadmap 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-29", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-29", "2026-11-30", "2026-12-04"]
     y-axis "stars" 341 --> 349
     line [342, 344, 345, 346, 347, 348, 347, 347]
 ```
 
-2026-10-29 342 → 2026-12-03 347（+5）
+2026-10-30 342 → 2026-12-04 347（+5）
 
 
 ---

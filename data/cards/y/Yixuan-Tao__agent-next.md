@@ -1,6 +1,6 @@
 # Yixuan-Tao/agent-next
 
-⭐ 3 · Java · 推送 2026-10-22 · [GitHub](https://github.com/Yixuan-Tao/agent-next) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Android 手机 Agent 原型：用户继续用手机，Agent 在私有虚拟屏操作真实 App**
 

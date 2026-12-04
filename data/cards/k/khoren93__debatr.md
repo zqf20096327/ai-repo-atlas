@@ -1,6 +1,6 @@
 # khoren93/debatr
 
-⭐ 17 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/khoren93/debatr) · [官网](https://debatr.tv) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/khoren93/debatr) · [官网](https://debatr.tv) · 个人维护
 
 **让任意 LLM 互辩并生成视频的全栈平台，面向创作者**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "khoren93/debatr 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-31 17 → 2026-12-03 17（+0）
+2026-11-01 17 → 2026-12-04 17（+0）
 
 
 ---

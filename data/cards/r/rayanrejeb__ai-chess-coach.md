@@ -1,6 +1,6 @@
 # rayanrejeb/ai-chess-coach
 
-⭐ 6 · Python · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/rayanrejeb/ai-chess-coach) · 个人维护
+⭐ 7 · Python · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/rayanrejeb/ai-chess-coach) · 个人维护
 
 **桌面国际象棋教练：拉取棋局、Stockfish 评分并用 Gemini 讲解**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rayanrejeb/ai-chess-coach 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-10", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-10 5 → 2026-12-03 6（+1）
+2026-11-10 5 → 2026-12-04 7（+2）
 
 
 ---

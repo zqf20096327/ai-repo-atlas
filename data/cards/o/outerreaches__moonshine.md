@@ -1,6 +1,6 @@
 # outerreaches/moonshine
 
-⭐ 10 · C · MIT · 推送 2026-11-07 · [GitHub](https://github.com/outerreaches/moonshine) · 个人维护
+⭐ 10 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/outerreaches/moonshine) · 个人维护
 
 **在 128GB AMD Strix Halo 单机上运行 Kimi K3.1 的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "outerreaches/moonshine 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    x-axis ["2026-12-02", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-03 10（+0）
+2026-12-02 10 → 2026-12-04 10（+0）
 
 
 ---

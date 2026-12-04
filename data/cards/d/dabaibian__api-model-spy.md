@@ -1,6 +1,6 @@
 # dabaibian/api-model-spy
 
-⭐ 17 · 推送 2026-05-30 · [GitHub](https://github.com/dabaibian/api-model-spy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **检测 LLM API 掺水，指纹识别接口背后实际运行的模型**
 

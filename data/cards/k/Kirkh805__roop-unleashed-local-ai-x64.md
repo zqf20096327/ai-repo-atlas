@@ -1,6 +1,6 @@
 # Kirkh805/roop-unleashed-local-ai-x64
 
-⭐ 237 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 免安装整合包：本地运行 Roop Unleashed AI Studio**
 
@@ -11,7 +11,7 @@ Roop Unleashed 的预配置 Windows 10/11 (x86_64) 独立发行版，捆绑 CUDA
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

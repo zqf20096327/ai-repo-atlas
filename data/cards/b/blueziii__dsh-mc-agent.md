@@ -1,6 +1,6 @@
 # blueziii/dsh-mc-agent
 
-⭐ 38 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/blueziii/dsh-mc-agent) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/blueziii/dsh-mc-agent) · 个人维护 · 中文 README
 
 **DSH 的 Minecraft 插件：给 AI 40 个工具实际进服玩游戏**
 
@@ -44,13 +44,13 @@ DeepSeek Harness（DSH）的插件包，基于 yzi1b/whale-craft 魔改独立维
 
 ```mermaid
 xychart-beta
-    title "blueziii/dsh-mc-agent 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 19 --> 39
-    line [29, 31, 20, 34, 35, 34, 35, 36, 37, 38, 38]
+    title "blueziii/dsh-mc-agent 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 19 --> 40
+    line [31, 20, 34, 35, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-10-31 29 → 2026-12-03 38（+9）
+2026-11-01 31 → 2026-12-04 39（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # yuyang2230/taobao-shop-growth
 
-⭐ 13 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yuyang2230/taobao-shop-growth) · [官网](https://yuyang2230.github.io/taobao-shop-growth/) · 个人维护 · 中文 README
+⭐ 15 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yuyang2230/taobao-shop-growth) · [官网](https://yuyang2230.github.io/taobao-shop-growth/) · 个人维护 · 中文 README
 
 **淘宝个人小店获客优化的 AI 技能包与 SOP 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuyang2230/taobao-shop-growth 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 4 --> 14
-    line [5, 6, 5, 10, 11, 12, 13, 13]
+    title "yuyang2230/taobao-shop-growth 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 4 --> 16
+    line [6, 5, 10, 11, 12, 13, 15]
 ```
 
-2026-10-26 5 → 2026-12-03 13（+8）
+2026-10-27 6 → 2026-12-04 15（+9）
 
 
 ---

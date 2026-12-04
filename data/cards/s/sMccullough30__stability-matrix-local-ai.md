@@ -1,6 +1,6 @@
 # sMccullough30/stability-matrix-local-ai
 
-⭐ 187 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sMccullough30/stability-matrix-local-ai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows x64 本地 AI 图像生成便携整合包，免配置直接运行**
 
@@ -11,7 +11,7 @@ README 描述的 Stability Matrix v3.5.8 是面向 Windows 10/11 x64 的自包�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

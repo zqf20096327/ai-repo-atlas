@@ -1,6 +1,6 @@
 # meetecho/juturna
 
-⭐ 26 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/meetecho/juturna) · [官网](https://meetecho.github.io/juturna/index.html) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/meetecho/juturna) · [官网](https://meetecho.github.io/juturna/index.html) · 组织维护
 
 **Python 实时数据管线库，用于多媒体与 AI 模型原型验证**
 
@@ -46,12 +46,12 @@ Juturna 是 Meetecho 维护的 Python 数据管线库，面向快速原型开发
 ```mermaid
 xychart-beta
     title "meetecho/juturna 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-04"]
     y-axis "stars" 22 --> 27
     line [23, 24, 25, 26, 26]
 ```
 
-2026-10-31 23 → 2026-12-03 26（+3）
+2026-11-01 23 → 2026-12-04 26（+3）
 
 
 ---

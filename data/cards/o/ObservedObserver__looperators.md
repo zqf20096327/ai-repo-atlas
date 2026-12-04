@@ -1,6 +1,6 @@
 # ObservedObserver/looperators
 
-⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/ObservedObserver/looperators) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/ObservedObserver/looperators) · 个人维护 · 中文 README
 
 **把 AI 编程 agent 放上画布并连成自动循环的 macOS 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ObservedObserver/looperators 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 48 --> 51
-    line [50, 49, 50, 50]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 48 --> 52
+    line [50, 49, 50, 51]
 ```
 
-2026-10-31 50 → 2026-12-03 50（+0）
+2026-11-01 50 → 2026-12-04 51（+1）
 
 
 ---

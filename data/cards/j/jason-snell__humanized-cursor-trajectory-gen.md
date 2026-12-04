@@ -1,6 +1,6 @@
 # jason-snell/humanized-cursor-trajectory-gen
 
-⭐ 53 · C# · MIT · 推送 2026-05-08 · [GitHub](https://github.com/jason-snell/humanized-cursor-trajectory-gen) · 个人维护
+⭐ 54 · C# · MIT · 推送 2026-05-08 · [GitHub](https://github.com/jason-snell/humanized-cursor-trajectory-gen) · 个人维护
 
 **生成拟人鼠标轨迹的自训练 ONNX 模型库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jason-snell/humanized-cursor-trajectory-gen 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 48 --> 54
-    line [50, 49, 51, 52, 53, 53]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 48 --> 55
+    line [50, 49, 51, 52, 53, 54]
 ```
 
-2026-10-31 50 → 2026-12-03 53（+3）
+2026-11-01 50 → 2026-12-04 54（+4）
 
 
 ---

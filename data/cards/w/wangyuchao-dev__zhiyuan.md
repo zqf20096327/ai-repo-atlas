@@ -1,6 +1,6 @@
 # wangyuchao-dev/zhiyuan
 
-⭐ 3 · Python · 推送 2026-12-02 · [GitHub](https://github.com/wangyuchao-dev/zhiyuan) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wangyuchao-dev/zhiyuan) · [官网](https://wangyuchao-dev.github.io/zhiyuan/) · 个人维护 · 中文 README
 
 **面向企业的知识库问答系统：检索链路逐环节可验证、答案带出处**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wangyuchao-dev/zhiyuan 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-03 3（+0）
+2026-11-28 3 → 2026-12-04 3（+0）
 
 
 ---

@@ -40,6 +40,18 @@ OpenLune 是一款 CLI 工具：用户在一个 manifest.yaml 中声明 instruct
 > L5: Declare your instructions, agents, skills, and MCP servers in one manifest. OpenLune sets them up in the AI client o
 > L11: - **Shared manifest:** One declarative file defines your AI setup, and developers apply it to their preferred clien
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dominikbraun/openlune 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `e1f3e1c8dcba` · [字段定义](../../DATASET.md)*

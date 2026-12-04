@@ -41,6 +41,18 @@
 > L30: benchmark that reports only its wins is not a benchmark.
 > L51: The tables are the evidence and live in `docs/`, kept for anyone
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ThinkOffApp/mac-amd-cuda-llm-cluster 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `62a438fa21df` · [字段定义](../../DATASET.md)*

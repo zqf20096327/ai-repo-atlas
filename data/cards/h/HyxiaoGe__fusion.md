@@ -1,6 +1,6 @@
 # HyxiaoGe/fusion
 
-⭐ 99 · Python · 推送 2026-11-09 · [GitHub](https://github.com/HyxiaoGe/fusion) · [官网](https://fusion.seanfield.org/) · 个人维护 · 中文 README
+⭐ 94 · Python · 推送 2026-11-09 · [GitHub](https://github.com/HyxiaoGe/fusion) · [官网](https://fusion.seanfield.org/) · 个人维护 · 中文 README
 
 **面向任务执行的 AI 聊天工作台：单 Agent 循环、有据可查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HyxiaoGe/fusion 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
-    y-axis "stars" 97 --> 100
-    line [98, 99, 99]
+    x-axis ["2026-11-01", "2026-11-12", "2026-12-04"]
+    y-axis "stars" 93 --> 100
+    line [98, 99, 94]
 ```
 
-2026-10-31 98 → 2026-12-03 99（+1）
+2026-11-01 98 → 2026-12-04 94（-4）
 
 
 ---

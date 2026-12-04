@@ -1,6 +1,6 @@
 # Flow-Research/workstream
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Flow-Research/workstream) · 组织维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Flow-Research/workstream) · 组织维护
 
 **管理并核验人类与 AI agent 工作成果的贡献治理基础设施**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Flow-Research/workstream 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    title "Flow-Research/workstream 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-20", "2026-12-03", "2026-12-04"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-10-31 14 → 2026-12-03 16（+2）
+2026-11-01 14 → 2026-12-04 16（+2）
 
 
 ---

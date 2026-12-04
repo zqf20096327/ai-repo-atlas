@@ -1,6 +1,6 @@
 # mojtaba-arvin/demand-forecast-kit
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mojtaba-arvin/demand-forecast-kit) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mojtaba-arvin/demand-forecast-kit) · 个人维护
 
 **面向中小企业的概率化需求预测与补货优化 Python 工具包**
 
@@ -41,6 +41,18 @@
 > L5: Demand Forecast Kit is an open-source library and API for turning sales and inventory history into demand distributi
 > L7: > **Project status: early development.** The package now includes forecasting, rolling-origin evaluation, adaptive i
 > L22: - Represent horizon-aligned, monotone quantile forecasts.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mojtaba-arvin/demand-forecast-kit 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

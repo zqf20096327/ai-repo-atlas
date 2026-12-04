@@ -1,6 +1,6 @@
 # wzyn20051216/ros-robotics-skill
 
-⭐ 67 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/wzyn20051216/ros-robotics-skill) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/wzyn20051216/ros-robotics-skill) · 个人维护 · 中文 README
 
 **面向 ROS 1/ROS 2 开发的工程化 skill/prompt pack，适配三大编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wzyn20051216/ros-robotics-skill 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-04"]
     y-axis "stars" 61 --> 68
-    line [63, 62, 65, 66, 67, 67]
+    line [63, 62, 65, 66, 67, 66]
 ```
 
-2026-10-31 63 → 2026-12-03 67（+4）
+2026-11-01 63 → 2026-12-04 66（+3）
 
 
 ---

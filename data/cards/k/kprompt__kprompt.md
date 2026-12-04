@@ -1,6 +1,6 @@
 # kprompt/kprompt
 
-⭐ 50 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/kprompt/kprompt) · [官网](https://kprompt.ai) · 组织维护
+⭐ 51 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/kprompt/kprompt) · [官网](https://kprompt.ai) · 组织维护
 
 **K8s AI 运维 CLI：自然语言生成可审批的集群操作计划**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kprompt/kprompt 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 42 --> 51
-    line [43, 44, 46, 50, 50]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 42 --> 52
+    line [43, 44, 46, 50, 51]
 ```
 
-2026-10-31 43 → 2026-12-03 50（+7）
+2026-11-01 43 → 2026-12-04 51（+8）
 
 
 ---

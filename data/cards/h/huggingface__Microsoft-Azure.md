@@ -1,6 +1,6 @@
 # huggingface/Microsoft-Azure
 
-⭐ 18 · Makefile · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/huggingface/Microsoft-Azure) · [官网](https://hf.co/docs/microsoft-azure) · 组织维护
+⭐ 18 · Makefile · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/Microsoft-Azure) · [官网](https://hf.co/docs/microsoft-azure) · 组织维护
 
 **Hugging Face 与 Microsoft Azure 合作文档与示例仓库**
 
@@ -44,12 +44,12 @@ Hugging Face 官方维护的 Azure 合作内容仓库：收录 Hugging Face on M
 ```mermaid
 xychart-beta
     title "huggingface/Microsoft-Azure 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

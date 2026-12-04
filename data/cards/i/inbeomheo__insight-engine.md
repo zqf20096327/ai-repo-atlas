@@ -46,12 +46,12 @@ Flask + Next.js 全栈应用：读取 YouTube 视频、PDF/DOCX/PPTX 文档与�
 ```mermaid
 xychart-beta
     title "inbeomheo/insight-engine 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 22（+0）
 
 
 ---

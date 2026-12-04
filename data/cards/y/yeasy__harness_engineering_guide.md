@@ -1,6 +1,6 @@
 # yeasy/harness_engineering_guide
 
-⭐ 162 · Python · 推送 2026-12-01 · [GitHub](https://github.com/yeasy/harness_engineering_guide) · [官网](https://yeasy.gitbook.io/harness_engineering_guide) · 个人维护 · 中文 README
+⭐ 163 · Python · 推送 2026-12-01 · [GitHub](https://github.com/yeasy/harness_engineering_guide) · [官网](https://yeasy.gitbook.io/harness_engineering_guide) · 个人维护 · 中文 README
 
 **面向工程师的智能体 Harness 工程开源图书与实战指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yeasy/harness_engineering_guide 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 142 --> 163
-    line [150, 143, 154, 155, 156, 158, 159, 160, 161, 162, 162]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 141 --> 165
+    line [150, 143, 154, 155, 156, 158, 159, 160, 161, 162, 163]
 ```
 
-2026-10-31 150 → 2026-12-03 162（+12）
+2026-11-01 150 → 2026-12-04 163（+13）
 
 
 ---

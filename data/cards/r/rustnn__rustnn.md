@@ -1,6 +1,6 @@
 # rustnn/rustnn
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/rustnn/rustnn) · [官网](https://rustnn.github.io/rustnn/) · 组织维护
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rustnn/rustnn) · [官网](https://rustnn.github.io/rustnn/) · 组织维护
 
 **W3C WebNN API 的 Rust 实现，带可插拔执行后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rustnn/rustnn 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 30 --> 36
-    line [33, 31, 34, 35, 35]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 30 --> 37
+    line [33, 31, 34, 35, 36]
 ```
 
-2026-10-31 33 → 2026-12-03 35（+2）
+2026-11-01 33 → 2026-12-04 36（+3）
 
 
 ---

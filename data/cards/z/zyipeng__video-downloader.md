@@ -1,6 +1,6 @@
 # zyipeng/video-downloader
 
-⭐ 34 · Shell · MIT · 推送 2026-06-02 · [GitHub](https://github.com/zyipeng/video-downloader) · 个人维护 · 中文 README
+⭐ 35 · Shell · MIT · 推送 2026-06-02 · [GitHub](https://github.com/zyipeng/video-downloader) · 个人维护 · 中文 README
 
 **让 AI Agent 从 9 个视频平台下载视频的通用 Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zyipeng/video-downloader 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 26 --> 35
-    line [29, 30, 27, 31, 32, 33, 34, 33, 34, 34]
+    title "zyipeng/video-downloader 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 26 --> 36
+    line [30, 27, 31, 32, 33, 34, 33, 34, 35]
 ```
 
-2026-10-31 29 → 2026-12-03 34（+5）
+2026-11-01 30 → 2026-12-04 35（+5）
 
 
 ---

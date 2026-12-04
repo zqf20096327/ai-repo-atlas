@@ -1,6 +1,6 @@
 # DerwenAI/pytextrank
 
-⭐ 2,216 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/DerwenAI/pytextrank) · [官网](https://derwen.ai/docs/ptr/) · 组织维护
+⭐ 2,217 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/DerwenAI/pytextrank) · [官网](https://derwen.ai/docs/ptr/) · 组织维护
 
 **spaCy 扩展库：实现 TextRank 系列图算法做短语抽取与摘要**
 
@@ -46,12 +46,12 @@ PyTextRank 是 TextRank 的 Python 实现，以 spaCy pipeline 扩展形式提�
 ```mermaid
 xychart-beta
     title "DerwenAI/pytextrank 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-04"]
     y-axis "stars" 2215 --> 2221
-    line [2219, 2220, 2219, 2217, 2216, 2216]
+    line [2219, 2220, 2219, 2217, 2216, 2217]
 ```
 
-2026-10-31 2,219 → 2026-12-03 2,216（-3）
+2026-11-01 2,219 → 2026-12-04 2,217（-2）
 
 
 ---

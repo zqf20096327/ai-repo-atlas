@@ -1,6 +1,6 @@
 # RasaHQ/rasa-community-resources
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/RasaHQ/rasa-community-resources) · [官网](https://rasa.community/) · 组织维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/RasaHQ/rasa-community-resources) · [官网](https://rasa.community/) · 组织维护
 
 **为 Rasa agent 实践者提供教程、示例项目与参考代码的资源集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RasaHQ/rasa-community-resources 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04"]
     y-axis "stars" 42 --> 46
     line [44, 43, 44, 45, 45]
 ```
 
-2026-10-31 44 → 2026-12-03 45（+1）
+2026-11-01 44 → 2026-12-04 45（+1）
 
 
 ---

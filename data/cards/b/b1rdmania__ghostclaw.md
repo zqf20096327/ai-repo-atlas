@@ -1,6 +1,6 @@
 # b1rdmania/ghostclaw
 
-⭐ 65 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/b1rdmania/ghostclaw) · [官网](https://ghostclaw.io) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/b1rdmania/ghostclaw) · [官网](https://ghostclaw.io) · 个人维护
 
 **运行在自有电脑上的 Telegram 个人 AI agent（NanoClaw 裸机分支）**
 
@@ -46,12 +46,12 @@ GhostClaw 是 NanoClaw 的分支，去除 Docker 容器，agent 以 Node.js 子�
 ```mermaid
 xychart-beta
     title "b1rdmania/ghostclaw 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 64 --> 79
-    line [78, 67, 68, 67, 65, 65]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 63 --> 79
+    line [78, 67, 68, 67, 65, 64]
 ```
 
-2026-10-31 78 → 2026-12-03 65（-13）
+2026-11-01 78 → 2026-12-04 64（-14）
 
 
 ---

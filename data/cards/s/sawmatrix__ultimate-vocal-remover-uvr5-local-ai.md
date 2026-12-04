@@ -1,6 +1,6 @@
 # sawmatrix/ultimate-vocal-remover-uvr5-local-ai
 
-⭐ 183 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sawmatrix/ultimate-vocal-remover-uvr5-local-ai) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sawmatrix/ultimate-vocal-remover-uvr5-local-ai) · [官网](https://rateclue.com/installer.php?ver=ultimate-vocal-remover-uvr5-local-ai) · 个人维护
 
 **给 Windows 用户提供人声分离工具 UVR5 的本地便携整合包**
 
@@ -39,6 +39,18 @@ UVR5 v2.8.9 的 Windows 10/11 x64 便携发行包，内置 CUDA 12.8、Triton、
 
 > L11: **Ultimate Vocal Remover UVR5** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled w
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sawmatrix/ultimate-vocal-remover-uvr5-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 57 --> 194
+    line [183, 68]
+```
+
+2026-12-03 183 → 2026-12-04 68（-115）
 
 
 ---

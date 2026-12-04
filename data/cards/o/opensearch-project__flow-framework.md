@@ -1,6 +1,6 @@
 # opensearch-project/flow-framework
 
-⭐ 63 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/opensearch-project/flow-framework) · 组织维护
+⭐ 64 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/opensearch-project/flow-framework) · 组织维护
 
 **OpenSearch 插件：低代码构建 AI 增强的查询与摄取工作流**
 
@@ -45,12 +45,12 @@ OpenSearch Flow Framework 是一个 OpenSearch 插件，面向在 OpenSearch 上
 ```mermaid
 xychart-beta
     title "opensearch-project/flow-framework 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-10-31 63 → 2026-12-03 63（+0）
+2026-11-01 63 → 2026-12-04 64（+1）
 
 
 ---

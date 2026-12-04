@@ -1,6 +1,6 @@
 # abess-team/abess
 
-⭐ 467 · C++ · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/abess-team/abess) · [官网](https://abess.readthedocs.io/) · 组织维护
+⭐ 466 · C++ · NOASSERTION · 推送 2026-03-15 · [GitHub](https://github.com/abess-team/abess) · [官网](https://abess.readthedocs.io/) · 组织维护
 
 **面向科研的快速最优子集选择库（Python/R）**
 
@@ -46,12 +46,12 @@ abess 实现 Adaptive Best Subset Selection 通用算法框架，在稀疏建模
 ```mermaid
 xychart-beta
     title "abess-team/abess 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 466 --> 470
-    line [469, 468, 467, 469, 467, 467]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 465 --> 470
+    line [469, 468, 467, 469, 467, 466]
 ```
 
-2026-10-31 469 → 2026-12-03 467（-2）
+2026-11-01 469 → 2026-12-04 466（-3）
 
 
 ---

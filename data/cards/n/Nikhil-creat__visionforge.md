@@ -41,6 +41,18 @@ FastAPI + Next.js 构建的图像智能平台：CNN 风格诊断、17 种图像�
 > L9: |Backend|FastAPI, 17 image ops, agent plan→act→evaluate→self-heal, RAG, Celery/Redis, Prometheus metrics|
 > L15: Quick start: `cp .env.example .env && docker compose up --build` → http://localhost:3000.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/visionforge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `021cc3d389b4` · [字段定义](../../DATASET.md)*

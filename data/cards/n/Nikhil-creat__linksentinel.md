@@ -40,6 +40,18 @@ LinkSentinel 将短链接管理与基于 RAG 的分析端点结合：用户注�
 > L2: AI URL shortener + RAG analytics. Built by Nikhil Chary Sriramoju (github.com/Nikhil-creat).
 > L10: Tables + pgvector extension are created on API startup. Register: POST /api/v1/auth/register, login at /api/v1/auth
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/linksentinel 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `3a8eb3b13465` · [字段定义](../../DATASET.md)*

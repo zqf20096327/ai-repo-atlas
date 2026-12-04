@@ -1,6 +1,6 @@
 # aerdem4/lofo-importance
 
-⭐ 872 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aerdem4/lofo-importance) · 个人维护
+⭐ 872 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aerdem4/lofo-importance) · 个人维护
 
 **机器学习特征重要性计算库：逐个移除特征评估影响**
 
@@ -39,6 +39,18 @@ LOFO Importance 通过迭代移除单个特征、重新训练模型并在验证�
 
 > L3: LOFO (Leave One Feature Out) Importance calculates the importances of a set of features based on a metric of choice,
 > L5: LOFO first evaluates the performance of the model with all the input features included, then iteratively removes one
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aerdem4/lofo-importance 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 871 --> 873
+    line [872, 872]
+```
+
+2026-12-03 872 → 2026-12-04 872（+0）
 
 
 ---

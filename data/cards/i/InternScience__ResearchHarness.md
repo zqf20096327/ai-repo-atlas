@@ -1,6 +1,6 @@
 # InternScience/ResearchHarness
 
-⭐ 52 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/InternScience/ResearchHarness) · [官网](https://huggingface.co/spaces/InternScience/ResearchHarness) · 个人维护 · 中文 README
+⭐ 53 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/InternScience/ResearchHarness) · [官网](https://huggingface.co/spaces/InternScience/ResearchHarness) · 个人维护 · 中文 README
 
 **轻量通用工具调用 LLM agent 运行时：跑基准评测与个人助理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "InternScience/ResearchHarness 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 48 --> 53
-    line [51, 49, 51, 52, 52]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 48 --> 54
+    line [51, 49, 51, 52, 53]
 ```
 
-2026-10-31 51 → 2026-12-03 52（+1）
+2026-11-01 51 → 2026-12-04 53（+2）
 
 
 ---

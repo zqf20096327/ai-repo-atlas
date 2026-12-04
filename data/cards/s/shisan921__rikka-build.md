@@ -1,6 +1,6 @@
 # shisan921/rikka-build
 
-⭐ 4 · 推送 2026-12-02 · [GitHub](https://github.com/shisan921/rikka-build) · [官网](https://github.com/shisan921/rikka-build/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RikkaHub 2.5.3 深度美化版 Android LLM 聊天客户端**
 

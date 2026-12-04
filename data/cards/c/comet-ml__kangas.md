@@ -41,6 +41,18 @@ Kangas 是一个 Python 库加可视化界面，用于记录、查询、分组�
 > L13: - **Integrated computer vision support**. Visualize and filter bounding boxes, labels, and metadata without any ext
 > L113: ### What is Kangas relationship with Comet?
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "comet-ml/kangas 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 1076 --> 1078
+    line [1077, 1077]
+```
+
+2026-12-03 1,077 → 2026-12-04 1,077（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `3dabf898dbf0` · [字段定义](../../DATASET.md)*

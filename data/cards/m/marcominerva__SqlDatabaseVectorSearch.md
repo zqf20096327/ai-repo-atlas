@@ -1,6 +1,6 @@
 # marcominerva/SqlDatabaseVectorSearch
 
-⭐ 146 · C# · MIT · 推送 2026-10-07 · [GitHub](https://github.com/marcominerva/SqlDatabaseVectorSearch) · 个人维护
+⭐ 147 · C# · MIT · 推送 2026-10-07 · [GitHub](https://github.com/marcominerva/SqlDatabaseVectorSearch) · 个人维护
 
 **基于 Azure SQL VECTOR 类型的 RAG 与向量搜索示例应用**
 
@@ -46,12 +46,12 @@ Blazor Web App 与 Minimal API 示例：加载 PDF/DOCX/TXT/MD 文档，生成�
 ```mermaid
 xychart-beta
     title "marcominerva/SqlDatabaseVectorSearch 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 144 --> 147
-    line [145, 146, 145, 146, 146]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-20", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 144 --> 148
+    line [145, 146, 145, 146, 147]
 ```
 
-2026-10-31 145 → 2026-12-03 146（+1）
+2026-11-01 145 → 2026-12-04 147（+2）
 
 
 ---

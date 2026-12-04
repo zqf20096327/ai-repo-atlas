@@ -1,6 +1,6 @@
 # QuoteMem/QuoteMem
 
-⭐ 16 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://www.npmjs.com/package/quotemem) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://www.npmjs.com/package/quotemem) · 组织维护
 
 **为 AI agent 提供保留原文引用的长期记忆服务**
 
@@ -39,6 +39,18 @@
 
 > L5: QuoteMem is a long-term memory service for AI agents that keeps the exact words behind every memory.
 > L23: QuoteMem is one local service with one data folder. Every tool and every
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuoteMem/QuoteMem 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 15 --> 25
+    line [16, 24]
+```
+
+2026-12-03 16 → 2026-12-04 24（+8）
 
 
 ---

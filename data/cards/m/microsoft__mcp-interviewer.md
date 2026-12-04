@@ -1,6 +1,6 @@
 # microsoft/mcp-interviewer
 
-⭐ 158 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/mcp-interviewer) · 组织维护
+⭐ 158 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/mcp-interviewer) · 组织维护
 
 **MCP 服务器检查工具：约束检查、功能测试与评估报告**
 
@@ -45,12 +45,12 @@ Microsoft 出品的 Python CLI 工具，用于在 LLM agent 使用前检查 MCP 
 ```mermaid
 xychart-beta
     title "microsoft/mcp-interviewer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 157 --> 159
     line [158, 158]
 ```
 
-2026-10-31 158 → 2026-12-03 158（+0）
+2026-11-01 158 → 2026-12-04 158（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Woodrowm43/seedvarianceenhancer-webui
 
-⭐ 192 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Woodrowm43/seedvarianceenhancer-webui) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Woodrowm43/seedvarianceenhancer-webui) · [官网](https://ayamgroupe.com/workspace.php?kit=seedvarianceenhancer-webui) · 个人维护 · 中文 README
 
 **Windows 便携版 Stable Diffusion 图像生成 WebUI 整合包**
 
@@ -45,13 +45,13 @@ SeedVarianceEnhancer 是一个面向 Windows 10/11 x64 的预配置便携分发�
 
 ```mermaid
 xychart-beta
-    title "Woodrowm43/seedvarianceenhancer-webui 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 191 --> 197
-    line [196, 192]
+    title "Woodrowm43/seedvarianceenhancer-webui 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 57 --> 208
+    line [196, 192, 69]
 ```
 
-2026-12-02 196 → 2026-12-03 192（-4）
+2026-12-02 196 → 2026-12-04 69（-127）
 
 
 ---

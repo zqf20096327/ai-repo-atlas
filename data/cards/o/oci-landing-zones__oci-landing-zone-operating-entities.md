@@ -1,6 +1,6 @@
 # oci-landing-zones/oci-landing-zone-operating-entities
 
-⭐ 68 · TypeScript · UPL-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/oci-landing-zones/oci-landing-zone-operating-entities) · [官网](https://oci-landing-zones.github.io/oci-landing-zone-operating-entities/) · 组织维护
+⭐ 68 · TypeScript · UPL-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/oci-landing-zones/oci-landing-zone-operating-entities) · [官网](https://oci-landing-zones.github.io/oci-landing-zone-operating-entities/) · 组织维护
 
 **OCI 落地区蓝图集：用声明式 IaC 简化组织和子公司入驻运行 OCI**
 
@@ -46,12 +46,12 @@ Oracle 维护的 OCI 落地区（Landing Zone）开源资产库，面向客户�
 ```mermaid
 xychart-beta
     title "oci-landing-zones/oci-landing-zone-operating-entities 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-13", "2026-12-04"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-10-31 67 → 2026-12-03 68（+1）
+2026-11-01 67 → 2026-12-04 68（+1）
 
 
 ---

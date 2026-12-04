@@ -1,6 +1,6 @@
 # vladzima/kodeck
 
-⭐ 45 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/vladzima/kodeck) · [官网](https://kodeck.dev) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/vladzima/kodeck) · [官网](https://kodeck.dev) · 个人维护
 
 **浏览器端开源 IDE：为 Claude Code 提供多项目工作区**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vladzima/kodeck 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 44 --> 61
-    line [60, 47, 46, 45, 45]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 43 --> 61
+    line [60, 47, 46, 45, 44]
 ```
 
-2026-10-31 60 → 2026-12-03 45（-15）
+2026-11-01 60 → 2026-12-04 44（-16）
 
 
 ---

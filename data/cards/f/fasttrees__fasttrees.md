@@ -1,6 +1,6 @@
 # fasttrees/fasttrees
 
-⭐ 16 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/fasttrees/fasttrees) · [官网](https://fasttrees.github.io/fasttrees/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fasttrees/fasttrees) · [官网](https://fasttrees.github.io/fasttrees/) · 个人维护
 
 **scikit-learn 风格的快速节俭树分类器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fasttrees/fasttrees 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-31 16 → 2026-12-03 16（+0）
+2026-11-01 16 → 2026-12-04 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # camail-official/LinearAttentionPruning
 
-⭐ 15 · Python · 推送 2026-09-25 · [GitHub](https://github.com/camail-official/LinearAttentionPruning) · [官网](https://arxiv.org/abs/2602.04852) · 个人维护
+⭐ 16 · Python · 推送 2026-09-25 · [GitHub](https://github.com/camail-official/LinearAttentionPruning) · [官网](https://arxiv.org/abs/2602.04852) · 个人维护
 
 **线性注意力模型的结构化剪枝工具：基于秩的 Q/K 降维**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "camail-official/LinearAttentionPruning 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 16（+1）
 
 
 ---

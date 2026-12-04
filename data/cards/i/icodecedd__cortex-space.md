@@ -1,6 +1,6 @@
 # icodecedd/cortex-space
 
-⭐ 23 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/icodecedd/cortex-space) · [官网](https://cortex-space.vercel.app/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/icodecedd/cortex-space) · [官网](https://cortex-space.vercel.app/) · 个人维护
 
 **本地优先的多面板终端管理器，面向开发者的桌面工作区**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "icodecedd/cortex-space 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 23]
+    title "icodecedd/cortex-space 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-16", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 21 --> 25
+    line [23, 24, 23, 22]
 ```
 
-2026-10-31 23 → 2026-12-03 23（+0）
+2026-11-01 23 → 2026-12-04 22（-1）
 
 
 ---

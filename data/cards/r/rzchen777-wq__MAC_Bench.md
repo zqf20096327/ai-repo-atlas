@@ -1,6 +1,6 @@
 # rzchen777-wq/MAC_Bench
 
-⭐ 10 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/rzchen777-wq/MAC_Bench) · [官网](https://huggingface.co/datasets/sihuichuibuqi/MAC-Bench) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/rzchen777-wq/MAC_Bench) · [官网](https://huggingface.co/datasets/sihuichuibuqi/MAC-Bench) · 个人维护
 
 **多智能体协作能力基准：以互联任务评测 agent 团队**
 
@@ -45,12 +45,12 @@ MAC-Bench 通过业务运营与软件工程两类领域的互联任务评测多�
 ```mermaid
 xychart-beta
     title "rzchen777-wq/MAC_Bench 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-04"]
     y-axis "stars" 8 --> 12
-    line [9, 10, 11, 10, 10]
+    line [9, 10, 11, 10, 11]
 ```
 
-2026-11-08 9 → 2026-12-03 10（+1）
+2026-11-08 9 → 2026-12-04 11（+2）
 
 
 ---

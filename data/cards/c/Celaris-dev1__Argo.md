@@ -1,6 +1,6 @@
 # Celaris-dev1/Argo
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Celaris-dev1/Argo) · [官网](https://argoai.top) · 组织维护 · 中文 README
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Celaris-dev1/Argo) · [官网](https://argoai.top) · 组织维护 · 中文 README
 
 **可自托管的持久化 AI 智能体，自带可操作的计算机环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Celaris-dev1/Argo 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    title "Celaris-dev1/Argo 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 5 --> 31
-    line [7, 10, 12, 19, 25, 29]
+    line [7, 10, 12, 19, 25, 29, 29]
 ```
 
-2026-11-25 7 → 2026-12-03 29（+22）
+2026-11-25 7 → 2026-12-04 29（+22）
 
 
 ---

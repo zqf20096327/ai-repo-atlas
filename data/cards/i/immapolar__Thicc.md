@@ -1,6 +1,6 @@
 # immapolar/Thicc
 
-⭐ 10 · JavaScript · 推送 2026-07-17 · [GitHub](https://github.com/immapolar/Thicc) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **压缩 Claude Code 对话 JSONL 的 CLI，消除上下文告警**
 

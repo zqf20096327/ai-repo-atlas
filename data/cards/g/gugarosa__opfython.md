@@ -1,6 +1,6 @@
 # gugarosa/opfython
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/gugarosa/opfython) · [官网](https://opfython.readthedocs.io) · 个人维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/gugarosa/opfython) · [官网](https://opfython.readthedocs.io) · 个人维护
 
 **最优路径森林（OPF）分类器的 Python 实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gugarosa/opfython 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-10-31 38 → 2026-12-03 38（+0）
+2026-11-01 38 → 2026-12-04 38（+0）
 
 
 ---

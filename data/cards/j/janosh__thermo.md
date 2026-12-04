@@ -1,6 +1,6 @@
 # janosh/thermo
 
-⭐ 18 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/janosh/thermo) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/janosh/thermo) · 个人维护
 
 **机器学习驱动的风险感知热电材料发现流水线**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "janosh/thermo 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-31 18 → 2026-12-03 18（+0）
+2026-11-01 18 → 2026-12-04 18（+0）
 
 
 ---

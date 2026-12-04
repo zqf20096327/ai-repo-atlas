@@ -1,6 +1,6 @@
 # trustabl/trustabl-docs
 
-⭐ 25 · Python · 推送 2026-10-01 · [GitHub](https://github.com/trustabl/trustabl-docs) · 组织维护
+⭐ 26 · Python · 推送 2026-10-01 · [GitHub](https://github.com/trustabl/trustabl-docs) · 组织维护
 
 **Trustabl 文档站源码：聚合 Agent 可靠性分析器文档**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "trustabl/trustabl-docs 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 21 --> 26
-    line [22, 25, 22, 25, 25]
+    title "trustabl/trustabl-docs 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 21 --> 27
+    line [25, 22, 25, 26]
 ```
 
-2026-10-31 22 → 2026-12-03 25（+3）
+2026-11-01 25 → 2026-12-04 26（+1）
 
 
 ---

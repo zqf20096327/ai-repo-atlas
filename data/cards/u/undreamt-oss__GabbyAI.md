@@ -1,6 +1,6 @@
 # undreamt-oss/GabbyAI
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/undreamt-oss/GabbyAI) · [官网](https://docs.undreamt.in/gabby/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/undreamt-oss/GabbyAI) · [官网](https://docs.undreamt.in/gabby/) · 组织维护
 
 **给开发者的 agent 运行时与治理框架：在策略边界内执行任务**
 
@@ -40,6 +40,18 @@
 > L5: **An Agent Runtime and Governance Framework**
 > L7: Gabby enables developers to define agent capabilities, enforce tool-use policies, and execute model-driven tasks wit
 > L22: Gabby is complementary to agent orchestration frameworks such as LangChain, CrewAI, and IBM BeeAI. Those frameworks
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "undreamt-oss/GabbyAI 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
 
 
 ---

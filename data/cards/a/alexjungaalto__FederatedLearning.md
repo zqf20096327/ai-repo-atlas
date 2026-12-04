@@ -1,6 +1,6 @@
 # alexjungaalto/FederatedLearning
 
-⭐ 212 · Jupyter Notebook · 推送 2026-11-12 · [GitHub](https://github.com/alexjungaalto/FederatedLearning) · [官网](https://github.com/alexjungaalto/FederatedLearning) · 组织维护
+⭐ 213 · Jupyter Notebook · 推送 2026-11-12 · [GitHub](https://github.com/alexjungaalto/FederatedLearning) · [官网](https://github.com/alexjungaalto/FederatedLearning) · 组织维护
 
 **Aalto 大学联邦学习硕士课程的开源课件库**
 
@@ -46,12 +46,12 @@ Aalto 大学 CS-E4740《Federated Learning》硕士课程的资料工作台，�
 ```mermaid
 xychart-beta
     title "alexjungaalto/FederatedLearning 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-03"]
-    y-axis "stars" 208 --> 213
-    line [209, 210, 211, 212, 212]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-04"]
+    y-axis "stars" 208 --> 214
+    line [209, 210, 211, 212, 213]
 ```
 
-2026-10-31 209 → 2026-12-03 212（+3）
+2026-11-01 209 → 2026-12-04 213（+4）
 
 
 ---

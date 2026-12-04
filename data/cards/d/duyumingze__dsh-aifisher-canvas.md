@@ -1,6 +1,6 @@
 # duyumingze/dsh-aifisher-canvas
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/duyumingze/dsh-aifisher-canvas) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 AI 创作无限画布做成 DSH 插件，Agent 替你搭建生成流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

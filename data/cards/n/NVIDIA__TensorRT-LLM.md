@@ -1,10 +1,10 @@
 # NVIDIA/TensorRT-LLM
 
-⭐ 15,179 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/TensorRT-LLM) · [官网](https://nvidia.github.io/TensorRT-LLM) · 组织维护
+⭐ 15,192 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/TensorRT-LLM) · [官网](https://nvidia.github.io/TensorRT-LLM) · 组织维护
 
-**NVIDIA 开源 LLM/视觉生成推理优化库，在 NVIDIA GPU 上高效运行推理**
+**面向开发者的 LLM/视觉生成推理优化库，在 NVIDIA GPU 上高效运行**
 
-TensorRT LLM 是面向 LLM 与视觉生成模型推理的开源优化库：提供面向常用推理操作（attention、GEMM、MoE）的定制内核、Prefill-Decode 分离、Wide Expert Parallelism、Speculative Decoding 等运行时优化，以及基于 PyTorch 的高层 Python LLM API，支持单卡到多卡/多节点部署。Python API 可与 NVIDIA Dynamo、Triton Inference Server 等推理生态组件集成，另含构建 Python/C++ 运行时的组件。面向需要在 NVIDIA GPU 上部署与运行模型推理的开发者。
+开源的推理优化库，为 LLM 与视觉生成（Visual Gen）模型提供专用内核（attention、GEMM、MoE 等）与运行时算法优化（Prefill-Decode 分离、Wide EP、投机解码等），通过 Python API 定义模型并构建 Python/C++ 推理运行时。面向需要在 NVIDIA GPU 上部署与服务的开发者，支持 Blackwell 等架构，并支持扩散模型视觉生成与 Day-0 模型接入。
 
 ## 筛选速览
 
@@ -25,15 +25,17 @@ TensorRT LLM 是面向 LLM 与视觉生成模型推理的开源优化库：提�
 
 ## 能力要点
 
-- 提供 PyTorch 架构的高层 Python LLM API，支持单卡到多节点部署
-- 包含 attention/GEMM/MoE 等操作的定制内核与 Speculative Decoding、PD 分离等运行时优化
-- 支持构建 Python 与 C++ 推理运行时，集成 Dynamo 与 Triton Inference Server
+- Python API 定义 LLM，并提供 Python 与 C++ 推理运行时组件
+- 专用内核覆盖 attention/GEMM/MoE 等常见推理操作
+- 运行时优化含 Prefill-Decode 分离、专家并行、投机解码、KV Cache 压缩
+- 支持视觉生成扩散模型与 GPT-OSS/EXAONE 等模型 Day-0 支持
 
 ## 适用场景
 
-- 在 NVIDIA GPU 上部署大语言模型推理服务
-- 对 MoE、长上下文等模型负载做推理优化
-- 搭建多 GPU/多节点的模型服务部署
+- 在 NVIDIA GPU 集群上部署高吞吐 LLM 服务
+- 对 DeepSeek、Llama 等开源模型做推理加速
+- 部署视觉生成（扩散模型）推理服务
+- 在 Jetson AGX Orin 等边缘设备上部署 LLM
 
 ## 场景标签
 
@@ -42,21 +44,21 @@ TensorRT LLM 是面向 LLM 与视觉生成模型推理的开源优化库：提�
 ## 证据(README 行号)
 
 > L2:  TensorRT LLM optimizes inference for LLMs and Visual Gen models with specialized kernels for common operations, an 
-> L278: TensorRT LLM is an open-sourced library for optimizing LLM and Visual Gen inference. It provides state-of-the-art 
-> L280: Architected on PyTorch, TensorRT LLM provides a high-level Python LLM API that supports a wide range of inference 
+> L129: * [03/22] TensorRT LLM is now fully open-source, with developments moved to GitHub!
+> L280: TensorRT LLM is an open-sourced library for optimizing LLM and Visual Gen inference. It provides state-of-the-art 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/TensorRT-LLM 星数(近 26 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 14913 --> 15203
-    line [14974, 14978, 14983, 14986, 14937, 15038, 15064, 15072, 15073, 15075, 15079, 15084, 15087, 15101, 15105, 15108, 15113, 15117, 15122, 15134, 15139, 15146, 15151, 15157, 15163, 15179]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 14912 --> 15217
+    line [14978, 14983, 14986, 14937, 15038, 15064, 15072, 15073, 15075, 15079, 15084, 15087, 15101, 15105, 15108, 15113, 15117, 15122, 15134, 15139, 15146, 15151, 15157, 15163, 15179, 15192]
 ```
 
-2026-10-30 14,974 → 2026-12-03 15,179（+205）
+2026-10-31 14,978 → 2026-12-04 15,192（+214）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `12d93a3d9ad4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `bdc89a4fa2b3` · [字段定义](../../DATASET.md)*

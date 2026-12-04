@@ -1,6 +1,6 @@
 # local-uncensored-ai/darknode-local-uncensored-ai
 
-⭐ 20 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/local-uncensored-ai/darknode-local-uncensored-ai) · 个人维护
+⭐ 25 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/local-uncensored-ai/darknode-local-uncensored-ai) · 个人维护
 
 **本地运行的未审查 AI 代理：生成文本、图像与短视频**
 
@@ -45,13 +45,13 @@ DarkNode 是一个完全本地运行的 AI 代理，加载 Llama-3-8B-Uncensored
 
 ```mermaid
 xychart-beta
-    title "local-uncensored-ai/darknode-local-uncensored-ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 12 --> 21
-    line [13, 20]
+    title "local-uncensored-ai/darknode-local-uncensored-ai 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 26
+    line [13, 20, 25]
 ```
 
-2026-12-02 13 → 2026-12-03 20（+7）
+2026-12-02 13 → 2026-12-04 25（+12）
 
 
 ---

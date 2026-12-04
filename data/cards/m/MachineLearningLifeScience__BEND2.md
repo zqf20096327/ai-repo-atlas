@@ -45,13 +45,13 @@ BEND 2.0 是用于测试基因组模型能否指导 DNA 设计的基准：覆盖
 
 ```mermaid
 xychart-beta
-    title "MachineLearningLifeScience/BEND2 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-12-03"]
+    title "MachineLearningLifeScience/BEND2 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-11-08 4 → 2026-12-03 7（+3）
+2026-11-08 4 → 2026-12-04 7（+3）
 
 
 ---

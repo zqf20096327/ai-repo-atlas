@@ -1,6 +1,6 @@
 # BlandaLin/pinhao
 
-⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/BlandaLin/pinhao) · [官网](https://blandalin.github.io/pinhao/) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/BlandaLin/pinhao) · [官网](https://blandalin.github.io/pinhao/) · 个人维护 · 中文 README
 
 **给游戏汉化者的 Windows 工作台：提取、AI 翻译校对、做独立成品**
 
@@ -40,6 +40,18 @@
 > L7:  Windows 游戏翻译工作台：提取文字、AI 翻译与校对、字体设置、独立成品。
 > L33: - **制作独立汉化版。** 导入游戏，一键连接自己的云端或本地模型，完成翻译、校对与构建。成品是独立游戏目录，游玩时无需运行拼好。
 > L51: 2. **在“设置”连接模型。** 内置国内、国际与本地共 **20 家服务商预设**（支持 OpenAI 兼容与 **Anthropic Claude 原生协议**），填入密钥即可一键**获取模型**；本地服务（Ollama /
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BlandaLin/pinhao 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-03 6 → 2026-12-04 6（+0）
 
 
 ---

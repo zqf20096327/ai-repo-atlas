@@ -1,6 +1,6 @@
 # w3c-cg/ai-agent-protocol
 
-⭐ 79 · HTML · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/w3c-cg/ai-agent-protocol) · [官网](https://w3c-cg.github.io/ai-agent-protocol/) · 组织维护
+⭐ 79 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/w3c-cg/ai-agent-protocol) · [官网](https://w3c-cg.github.io/ai-agent-protocol/) · 组织维护
 
 **W3C 社区组的 AI Agent 协议白皮书与规范文档仓库**
 
@@ -44,12 +44,12 @@ W3C AI Agent Protocol Community Group 的工作仓库，托管两份核心文档
 ```mermaid
 xychart-beta
     title "w3c-cg/ai-agent-protocol 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-04"]
     y-axis "stars" 73 --> 80
     line [75, 74, 76, 77, 78, 79, 79]
 ```
 
-2026-10-31 75 → 2026-12-03 79（+4）
+2026-11-01 75 → 2026-12-04 79（+4）
 
 
 ---

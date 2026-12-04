@@ -1,6 +1,6 @@
 # op7418/guizang-audio-drama-skill
 
-⭐ 48 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/op7418/guizang-audio-drama-skill) · 个人维护 · 中文 README
+⭐ 51 · HTML · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/op7418/guizang-audio-drama-skill) · 个人维护 · 中文 README
 
 **给已有 AI 广播剧配插画字幕视频的 Claude/Codex/Devin skill**
 
@@ -40,6 +40,18 @@
 > L13: 把一段小说或故事文本交给 AI，它先帮你写好 SeedAudio 1.5 的多人广播剧提示词；你用即梦生成音频后发回给它，它再做成一支带插画、带完整字幕、还把提示词“演”给观众看的 1080p 视频。
 > L19: 最大的特点是便宜：**只用即梦的图像模型出静态图，所有运动和特效都由代码完成，不调用视频模型。** 一支 5 分钟的成片，出图加音频一共 324 积分；同样的长度用 Seedance 2.5 直接生成要 6,000–19,200 
 > L43: 首次使用会检查 Node.js、FFmpeg、Python（Pillow）、whisper、HyperFrames 和即梦 CLI。缺即梦 CLI 时，会先说明来源（即梦官方安装脚本）和安装位置，经你同意再装；登录走即梦官方授权页
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "op7418/guizang-audio-drama-skill 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 47 --> 52
+    line [48, 51]
+```
+
+2026-12-03 48 → 2026-12-04 51（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # elbruno/weekly-ai-news-digest
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/elbruno/weekly-ai-news-digest) · [官网](https://elbruno.github.io/weekly-ai-news-digest) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/elbruno/weekly-ai-news-digest) · [官网](https://elbruno.github.io/weekly-ai-news-digest) · 个人维护
 
 **用 GitHub Agentic Workflows 每日自动生成的 AI 新闻摘要站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elbruno/weekly-ai-news-digest 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-10-31 11 → 2026-12-03 10（-1）
+2026-11-01 11 → 2026-12-04 10（-1）
 
 
 ---

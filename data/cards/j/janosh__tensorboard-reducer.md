@@ -1,6 +1,6 @@
 # janosh/tensorboard-reducer
 
-⭐ 78 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/janosh/tensorboard-reducer) · [官网](https://pypi.org/project/tensorboard-reducer) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/janosh/tensorboard-reducer) · [官网](https://pypi.org/project/tensorboard-reducer) · 个人维护
 
 **将多个 TensorBoard 运行聚合成统计曲线的工具，供 ML 实验者降噪对比**
 
@@ -45,12 +45,12 @@ Python 库与 CLI（tb-reducer）：读取多个 TensorBoard run 目录的事件
 ```mermaid
 xychart-beta
     title "janosh/tensorboard-reducer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-10-31 78 → 2026-12-03 78（+0）
+2026-11-01 78 → 2026-12-04 78（+0）
 
 
 ---

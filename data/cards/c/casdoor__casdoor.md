@@ -1,10 +1,10 @@
 # casdoor/casdoor
 
-⭐ 15,012 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/casdoor/casdoor) · [官网](https://casdoor.ai) · 组织维护
+⭐ 15,020 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/casdoor/casdoor) · [官网](https://casdoor.ai) · 组织维护
 
-**开源自托管 IAM/SSO 认证服务器，兼作 LLM MCP 网关**
+**自托管 IAM 认证服务器，含 MCP 网关与 Web UI**
 
-自托管的身份与访问管理平台：单点登录认证服务器，支持 OAuth 2.0、OIDC、SAML 2.0、CAS、LDAP、SCIM 2.0、WebAuthn、TOTP/MFA 等协议，可对接 Google Workspace、Azure AD、GitHub 等身份提供方。通过 Web 控制台管理用户、组织、应用与权限策略（Casbin ACL/RBAC/ABAC），提供多语言 SDK 与 REST API。AI 相关部分：MCP 网关控制对 Model Context Protocol 服务器的访问，以及 A2A agent 间通信支持。
+单点登录与身份认证服务器，提供 Web 管理控制台；以同一用户目录支持 OAuth 2.0、OIDC、SAML 2.0、CAS、LDAP、SCIM 2.0、WebAuthn、TOTP/MFA 等协议，并可对接 Google Workspace、Microsoft Entra ID、GitHub 等身份源。授权策略通过 Casbin 表达（ACL/RBAC/ABAC）。AI 相关功能包括 MCP 网关（暴露 Model Context Protocol 服务器并控制访问）与 A2A 代理间通信支持。技术栈为 Go 后端 + React 前端，支持 Docker、Helm 与源码部署，面向需要自持用户目录的开发团队与企业。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 单服务器支持 OAuth 2.0/OIDC、SAML 2.0、CAS、LDAP、SCIM 2.0 多协议
-- Web 控制台内配置组织、应用、登录方式与品牌，Casbin 策略授权
-- MCP 网关：暴露 Model Context Protocol 服务器并控制访问；支持 A2A 通信
-- 提供 Go/Java/Python/Node.js/.NET/PHP/Rust 等 SDK 与 REST API
+- 同一用户目录支持 OAuth 2.0/OIDC/SAML/CAS/LDAP/SCIM 多协议
+- MCP 网关：暴露 Model Context Protocol 服务器并控制访问
+- 基于 Casbin 的 ACL/RBAC/ABAC 策略授权与多组织多租户
+- 提供 Go/Java/Python/Node.js/.NET 等多语言 SDK 与 REST API
 
 ## 适用场景
 
-- 为多个应用统一提供单点登录与用户目录管理
-- 接入 Google、GitHub、Entra ID 等第三方登录
-- 为 MCP 服务器和 agent 提供访问控制与认证
-- 对 Grafana、GitLab 等应用一键配置 SSO 集成
+- 为企业多个新旧应用统一接入单点登录
+- 通过 MCP 网关控制 AI agent 对工具服务器的访问
+- 对接 Google/GitHub/Entra ID 等外部身份源做社交登录
+- 用 Helm 在 Kubernetes 上部署自托管身份服务
 
 ## 场景标签
 
- · 领域:身份与访问管理/认证基础设施
+ · 领域:身份与访问管理/安全基础设施
 
 ## 证据(README 行号)
 
-> L5:  An open-source, self-hosted identity and access management platform
 > L7:  Casdoor is a single sign-on (SSO) and authentication server with a web console.
 > L225: - **MCP gateway** — expose Model Context Protocol servers and control access to them
+> L90: Casdoor is a **complete identity provider**, not an authentication proxy and not a library you embed. It stores you
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "casdoor/casdoor 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 14615 --> 15048
-    line [14717, 14720, 14725, 14651, 14782, 14809, 14830, 14843, 14844, 14857, 14861, 14871, 14879, 14894, 14906, 14915, 14920, 14925, 14931, 14954, 14962, 14972, 14977, 14982, 14993, 15012]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 14615 --> 15056
+    line [14720, 14725, 14651, 14782, 14809, 14830, 14843, 14844, 14857, 14861, 14871, 14879, 14894, 14906, 14915, 14920, 14925, 14931, 14954, 14962, 14972, 14977, 14982, 14993, 15012, 15020]
 ```
 
-2026-10-31 14,717 → 2026-12-03 15,012（+295）
+2026-11-01 14,720 → 2026-12-04 15,020（+300）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `d7e2915241f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c2c5903c3717` · [字段定义](../../DATASET.md)*

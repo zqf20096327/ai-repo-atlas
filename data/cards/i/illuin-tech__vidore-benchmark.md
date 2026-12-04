@@ -45,13 +45,13 @@ ViDoRe 基准的评测代码库，现聚焦管线评测：通过继承 BasePipel
 
 ```mermaid
 xychart-beta
-    title "illuin-tech/vidore-benchmark 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    title "illuin-tech/vidore-benchmark 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 276 --> 279
-    line [278, 277, 278]
+    line [278, 277, 278, 278]
 ```
 
-2026-10-31 278 → 2026-12-03 278（+0）
+2026-11-01 278 → 2026-12-04 278（+0）
 
 
 ---

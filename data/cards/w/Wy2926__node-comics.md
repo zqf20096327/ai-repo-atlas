@@ -1,6 +1,6 @@
 # Wy2926/node-comics
 
-⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Wy2926/node-comics) · [官网](https://comics.nodelane.net/) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Wy2926/node-comics) · [官网](https://comics.nodelane.net/) · 组织维护 · 中文 README
 
 **带 AI 图片翻译的漫画阅读浏览器插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wy2926/node-comics 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-04"]
     y-axis "stars" 11 --> 22
     line [18, 12, 20, 21, 21]
 ```
 
-2026-10-31 18 → 2026-12-03 21（+3）
+2026-11-01 18 → 2026-12-04 21（+3）
 
 
 ---

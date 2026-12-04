@@ -1,6 +1,6 @@
 # Arcadi4/balatro-agent
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护 · 中文 README
 
 **让 MCP AI 代理直接游玩 Balatro 的游戏模组与服务器**
 
@@ -44,13 +44,13 @@ Balatro 游戏模组（依赖 Lovely Injector 与 Steamodded）加原生 MCP 服
 
 ```mermaid
 xychart-beta
-    title "Arcadi4/balatro-agent 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 24]
+    title "Arcadi4/balatro-agent 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 24, 25]
 ```
 
-2026-10-31 21 → 2026-12-03 24（+3）
+2026-11-01 21 → 2026-12-04 25（+4）
 
 
 ---

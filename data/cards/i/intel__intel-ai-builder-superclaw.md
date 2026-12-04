@@ -1,6 +1,6 @@
 # intel/intel-ai-builder-superclaw
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/intel/intel-ai-builder-superclaw) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/intel/intel-ai-builder-superclaw) · 组织维护
 
 **企业本地优先的 Windows AI 代理桌面应用：本地模型+沙箱执行**
 
@@ -46,12 +46,12 @@ SuperClaw 是一个 Windows 本地 AI 代理桌面应用，由 Tauri/SolidJS 桌
 ```mermaid
 xychart-beta
     title "intel/intel-ai-builder-superclaw 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-03 10（+0）
+2026-12-02 10 → 2026-12-04 11（+1）
 
 
 ---

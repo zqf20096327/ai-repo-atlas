@@ -1,6 +1,6 @@
 # Azure-Samples/Legacy-Modernization-Agents
 
-⭐ 237 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Azure-Samples/Legacy-Modernization-Agents) · 组织维护
+⭐ 237 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azure-Samples/Legacy-Modernization-Agents) · 组织维护
 
 **用 AI Agent 把 COBOL 主机代码迁移到 Java/C# 的开源框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/Legacy-Modernization-Agents 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-04"]
     y-axis "stars" 226 --> 238
     line [229, 227, 230, 231, 232, 234, 235, 237, 237]
 ```
 
-2026-10-31 229 → 2026-12-03 237（+8）
+2026-11-01 229 → 2026-12-04 237（+8）
 
 
 ---

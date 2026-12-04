@@ -1,6 +1,6 @@
 # salikhussain71-code/PAKGOV-RAG-project
 
-⭐ 136 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/salikhussain71-code/PAKGOV-RAG-project) · 个人维护
+⭐ 137 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/salikhussain71-code/PAKGOV-RAG-project) · 个人维护
 
 **乌尔都-英双语 RAG 研究项目：问答巴基斯坦法律文件并给出引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salikhussain71-code/PAKGOV-RAG-project 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 128 --> 137
-    line [129, 130, 131, 132, 134, 136, 136]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 128 --> 138
+    line [129, 130, 131, 132, 134, 136, 137]
 ```
 
-2026-10-31 129 → 2026-12-03 136（+7）
+2026-11-01 129 → 2026-12-04 137（+8）
 
 
 ---

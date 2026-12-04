@@ -1,6 +1,6 @@
 # innat/medic-ai
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/innat/medic-ai) · [官网](https://medicai.readthedocs.io/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/innat/medic-ai) · [官网](https://medicai.readthedocs.io/) · 个人维护
 
 **Keras 3 医学 2D/3D 影像分析工具库：分类、分割与预处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "innat/medic-ai 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-10-31 29 → 2026-12-03 30（+1）
+2026-11-01 29 → 2026-12-04 30（+1）
 
 
 ---

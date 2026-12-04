@@ -45,13 +45,13 @@ DHG（DeepHypergraph）是基于 PyTorch 的深度学习库，面向图神经网
 
 ```mermaid
 xychart-beta
-    title "iMoonLab/DeepHypergraph 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-15", "2026-12-03"]
+    title "iMoonLab/DeepHypergraph 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-15", "2026-12-03", "2026-12-04"]
     y-axis "stars" 892 --> 896
-    line [893, 894, 895]
+    line [893, 894, 895, 895]
 ```
 
-2026-10-31 893 → 2026-12-03 895（+2）
+2026-11-01 893 → 2026-12-04 895（+2）
 
 
 ---

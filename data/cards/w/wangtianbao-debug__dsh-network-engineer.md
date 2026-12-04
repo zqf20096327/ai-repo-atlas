@@ -1,6 +1,6 @@
 # wangtianbao-debug/dsh-network-engineer
 
-⭐ 15 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/wangtianbao-debug/dsh-network-engineer) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/wangtianbao-debug/dsh-network-engineer) · 个人维护 · 中文 README
 
 **面向网络工程师的命令知识库插件：五厂商命令对照与高危提醒**
 
@@ -44,13 +44,13 @@ DeepSeek Harness 插件，分发一个「网络工程师助手」预设 Agent �
 
 ```mermaid
 xychart-beta
-    title "wangtianbao-debug/dsh-network-engineer 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 6 --> 16
-    line [7, 10, 11, 13, 14, 15]
+    title "wangtianbao-debug/dsh-network-engineer 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 6 --> 17
+    line [7, 10, 11, 13, 14, 15, 16]
 ```
 
-2026-10-30 7 → 2026-12-03 15（+8）
+2026-10-30 7 → 2026-12-04 16（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # Blue-B/sidehand
 
-⭐ 11 · PowerShell · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Blue-B/sidehand) · 个人维护
+⭐ 11 · PowerShell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Blue-B/sidehand) · 个人维护
 
 **让 AI agent 通过 MCP 操作 Windows 应用而不占用键鼠的 MCP server 与 CLI**
 
@@ -44,13 +44,13 @@ Sidehand 以 MCP server 和 CLI 形式提供，使 Claude、Codex、Cursor 等 M
 
 ```mermaid
 xychart-beta
-    title "Blue-B/sidehand 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-03"]
+    title "Blue-B/sidehand 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04"]
     y-axis "stars" 4 --> 12
-    line [5, 6, 8, 9, 10, 11]
+    line [5, 6, 8, 9, 10, 11, 11]
 ```
 
-2026-11-19 5 → 2026-12-03 11（+6）
+2026-11-19 5 → 2026-12-04 11（+6）
 
 
 ---

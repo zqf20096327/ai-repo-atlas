@@ -1,6 +1,6 @@
 # Oremif/deepseek-kotlin
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Oremif/deepseek-kotlin) · [官网](https://oremif.github.io/deepseek-kotlin/) · 个人维护
+⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Oremif/deepseek-kotlin) · [官网](https://oremif.github.io/deepseek-kotlin/) · 个人维护
 
 **面向 Kotlin 开发者的 DeepSeek REST API 多平台 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Oremif/deepseek-kotlin 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-01 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # alinturatpx-dotcom/LightShotTranslate
 
-⭐ 7 · C++ · 推送 2026-10-19 · [GitHub](https://github.com/alinturatpx-dotcom/LightShotTranslate) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 截图工具：本地 OCR 识字、原位覆盖翻译、贴图与 AI 悬浮球**
 

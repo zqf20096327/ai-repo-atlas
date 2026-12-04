@@ -44,12 +44,12 @@ BIBSNet（Baby and Infant Brain Segmentation Neural Network）是以 BIDS App �
 ```mermaid
 xychart-beta
     title "DCAN-Labs/BIBSnet 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-10-31 13 → 2026-12-03 14（+1）
+2026-11-01 13 → 2026-12-04 14（+1）
 
 
 ---

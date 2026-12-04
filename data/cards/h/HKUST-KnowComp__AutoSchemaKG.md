@@ -1,6 +1,6 @@
 # HKUST-KnowComp/AutoSchemaKG
 
-⭐ 852 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/HKUST-KnowComp/AutoSchemaKG) · [官网](https://hkust-knowcomp.github.io/AutoSchemaKG/) · 组织维护
+⭐ 853 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/HKUST-KnowComp/AutoSchemaKG) · [官网](https://hkust-knowcomp.github.io/AutoSchemaKG/) · 组织维护
 
 **面向开发者的自动知识图谱构建框架：LLM 抽取三元组并归纳 schema**
 
@@ -44,13 +44,13 @@ HKUST KnowComp 团队的知识图谱构建框架，采用两阶段方法：用 L
 
 ```mermaid
 xychart-beta
-    title "HKUST-KnowComp/AutoSchemaKG 星数(近 13 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 841 --> 853
-    line [845, 846, 842, 848, 849, 848, 849, 848, 849, 851, 852, 851, 852]
+    title "HKUST-KnowComp/AutoSchemaKG 星数(近 14 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 841 --> 854
+    line [845, 846, 842, 848, 849, 848, 849, 848, 849, 851, 852, 851, 852, 853]
 ```
 
-2026-10-31 845 → 2026-12-03 852（+7）
+2026-11-01 845 → 2026-12-04 853（+8）
 
 
 ---

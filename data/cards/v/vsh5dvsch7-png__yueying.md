@@ -1,6 +1,6 @@
 # vsh5dvsch7-png/yueying
 
-⭐ 14 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/vsh5dvsch7-png/yueying) · [官网](https://pypi.org/project/yueying/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/vsh5dvsch7-png/yueying) · [官网](https://pypi.org/project/yueying/) · 个人维护 · 中文 README
 
 **让 AI 看视频的 MCP 服务器：本地/链接视频转时间戳转录与关键帧**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vsh5dvsch7-png/yueying 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 10 --> 15
-    line [13, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 10 --> 16
+    line [13, 11, 12, 13, 14, 15]
 ```
 
-2026-10-31 13 → 2026-12-03 14（+1）
+2026-11-01 13 → 2026-12-04 15（+2）
 
 
 ---

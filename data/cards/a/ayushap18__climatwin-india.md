@@ -1,6 +1,6 @@
 # ayushap18/climatwin-india
 
-⭐ 15 · TypeScript · 推送 2026-06-30 · [GitHub](https://github.com/ayushap18/climatwin-india) · 组织维护
+⭐ 14 · TypeScript · 推送 2026-06-30 · [GitHub](https://github.com/ayushap18/climatwin-india) · 组织维护
 
 **Delhi-NCR 气候数字孪生：同化观测并用神经集合模拟 1-14 天**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ayushap18/climatwin-india 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 14 --> 19
-    line [18, 17, 18, 15]
+    title "ayushap18/climatwin-india 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 13 --> 19
+    line [18, 17, 18, 15, 14]
 ```
 
-2026-10-31 18 → 2026-12-03 15（-3）
+2026-11-01 18 → 2026-12-04 14（-4）
 
 
 ---

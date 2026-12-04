@@ -1,6 +1,6 @@
 # cobanov/runyard
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/cobanov/runyard) · [官网](https://runyard.cobanov.dev) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/cobanov/runyard) · [官网](https://runyard.cobanov.dev) · 个人维护
 
 **自托管 ML 训练运行追踪器：GPU 状态、手机告警与 agent MCP 接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cobanov/runyard 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-21", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-21 3 → 2026-12-03 3（+0）
+2026-11-21 3 → 2026-12-04 4（+1）
 
 
 ---

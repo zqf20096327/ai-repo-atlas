@@ -1,6 +1,6 @@
 # pierpaolo28/Artificial-Intelligence-Projects
 
-⭐ 387 · Jupyter Notebook · 推送 2026-12-01 · [GitHub](https://github.com/pierpaolo28/Artificial-Intelligence-Projects) · [官网](https://pierpaolo28.github.io/work.html) · 个人维护
+⭐ 387 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/pierpaolo28/Artificial-Intelligence-Projects) · [官网](https://pierpaolo28.github.io/work.html) · 个人维护
 
 **个人 AI 项目合集：覆盖数据科学与机器学习多主题**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "pierpaolo28/Artificial-Intelligence-Projects 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-30", "2026-12-04"]
     y-axis "stars" 386 --> 388
     line [387, 387]
 ```
 
-2026-11-30 387 → 2026-12-03 387（+0）
+2026-11-30 387 → 2026-12-04 387（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # netresearch/claude-code-marketplace
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/netresearch/claude-code-marketplace) · [官网](https://netresearch.github.io/claude-code-marketplace/) · 组织维护
+⭐ 98 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/netresearch/claude-code-marketplace) · [官网](https://netresearch.github.io/claude-code-marketplace/) · 组织维护
 
 **面向 AI 编码 agent 的 Agent Skills 目录市场（41 个条目）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "netresearch/claude-code-marketplace 星数(近 12 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04"]
     y-axis "stars" 62 --> 101
     line [86, 65, 89, 90, 91, 92, 93, 95, 96, 97, 98, 98]
 ```
 
-2026-10-31 86 → 2026-12-03 98（+12）
+2026-11-01 86 → 2026-12-04 98（+12）
 
 
 ---

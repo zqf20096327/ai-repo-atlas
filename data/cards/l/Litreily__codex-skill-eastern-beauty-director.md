@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Litreily/codex-skill-eastern-beauty-director 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    title "Litreily/codex-skill-eastern-beauty-director 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-03", "2026-12-04"]
     y-axis "stars" 33 --> 36
-    line [35, 34, 35]
+    line [35, 34, 35, 35]
 ```
 
-2026-10-31 35 → 2026-12-03 35（+0）
+2026-11-01 35 → 2026-12-04 35（+0）
 
 
 ---

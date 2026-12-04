@@ -1,6 +1,6 @@
 # Blockether/spel
 
-⭐ 74 · Clojure · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Blockether/spel) · [官网](https://blockether.github.io/spel/) · 组织维护
+⭐ 75 · Clojure · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Blockether/spel) · [官网](https://blockether.github.io/spel/) · 组织维护
 
 **终端控制浏览器的单二进制 CLI：开页/点击/截图/抓取/E2E 测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Blockether/spel 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03"]
-    y-axis "stars" 70 --> 75
-    line [71, 72, 73, 74, 74]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-04"]
+    y-axis "stars" 70 --> 76
+    line [71, 72, 73, 74, 75]
 ```
 
-2026-10-31 71 → 2026-12-03 74（+3）
+2026-11-01 71 → 2026-12-04 75（+4）
 
 
 ---

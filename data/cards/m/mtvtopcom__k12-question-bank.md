@@ -42,6 +42,18 @@
 > L24: 1. **知识点地图（`knowledge-map/`）**：覆盖幼儿园 / 小学 / 初中 × 语文 / 数学 / 英语，共 63 册，每条知识点带课标领域、学习目标、难度、认知层级、前置关系、易错点、权威来源等 15 个字段。
 > L212: - **三种协议**：OpenAI 兼容（DeepSeek / 通义千问 / Kimi / 智谱 / 豆包 / OpenAI / Ollama）、Anthropic Claude、Google Gemini。选预设自动填 Bas
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mtvtopcom/k12-question-bank 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `424586d63df3` · [字段定义](../../DATASET.md)*

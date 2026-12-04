@@ -1,6 +1,6 @@
 # Sisyphbaous-DT-Project/ccd
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Sisyphbaous-DT-Project/ccd) · 组织维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Sisyphbaous-DT-Project/ccd) · 组织维护 · 中文 README
 
 **给 new-api 前置的思维链转述服务，把长思维链摘要成简短工作笔记**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sisyphbaous-DT-Project/ccd 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-31", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-31 3 → 2026-12-03 3（+0）
+2026-10-31 3 → 2026-12-04 4（+1）
 
 
 ---

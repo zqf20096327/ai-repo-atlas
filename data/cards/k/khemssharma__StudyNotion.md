@@ -1,6 +1,6 @@
 # khemssharma/StudyNotion
 
-⭐ 23 · JavaScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/khemssharma/StudyNotion) · [官网](https://edtech.ayushweb.online) · 个人维护
+⭐ 22 · JavaScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/khemssharma/StudyNotion) · [官网](https://edtech.ayushweb.online) · 个人维护
 
 **面向学生与讲师的 MERN 在线教育平台，含课程/支付/认证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "khemssharma/StudyNotion 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-10-31 23 → 2026-12-03 23（+0）
+2026-11-01 23 → 2026-12-04 22（-1）
 
 
 ---

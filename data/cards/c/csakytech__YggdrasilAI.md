@@ -1,6 +1,6 @@
 # csakytech/YggdrasilAI
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/csakytech/YggdrasilAI) · [官网](https://www.yggdrasilai.org) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/csakytech/YggdrasilAI) · [官网](https://www.yggdrasilai.org) · 个人维护
 
 **语音驱动的 AI-first Linux 发行版，供无法用键鼠者独立操作电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "csakytech/YggdrasilAI 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 16, 17, 18, 18]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 16, 17, 18, 19]
 ```
 
-2026-10-31 16 → 2026-12-03 18（+2）
+2026-11-01 16 → 2026-12-04 19（+3）
 
 
 ---

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mmTheBest/How-to-build-an-AI-product 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-10-31 99 → 2026-12-03 99（+0）
+2026-11-01 99 → 2026-12-04 99（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bondiano/sych
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bondiano/sych) · [官网](https://bondiano.github.io/sych/) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/bondiano/sych) · [官网](https://bondiano.github.io/sych/) · 个人维护
 
 **确定性核心的代码审查 CLI/GitHub App：模型调用受限、发现带出处**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bondiano/sych 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-04"]
     y-axis "stars" 4 --> 9
     line [5, 6, 7, 8, 8]
 ```
 
-2026-11-08 5 → 2026-12-03 8（+3）
+2026-11-08 5 → 2026-12-04 8（+3）
 
 
 ---

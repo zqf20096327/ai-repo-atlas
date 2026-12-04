@@ -1,6 +1,6 @@
 # arsedler9/lfads-torch
 
-⭐ 144 · Jupyter Notebook · NOASSERTION · 推送 2026-03-30 · [GitHub](https://github.com/arsedler9/lfads-torch) · [官网](https://arxiv.org/abs/2309.01230) · 个人维护
+⭐ 143 · Jupyter Notebook · NOASSERTION · 推送 2026-03-30 · [GitHub](https://github.com/arsedler9/lfads-torch) · [官网](https://arxiv.org/abs/2309.01230) · 个人维护
 
 **面向神经科学的 LFADS/AutoLFADS PyTorch 实现：训练与分析神经潜变量动态模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "arsedler9/lfads-torch 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 143 --> 145
-    line [144, 144]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 142 --> 145
+    line [144, 143]
 ```
 
-2026-10-31 144 → 2026-12-03 144（+0）
+2026-11-01 144 → 2026-12-04 143（-1）
 
 
 ---

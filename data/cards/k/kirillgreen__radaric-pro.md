@@ -1,6 +1,6 @@
 # kirillgreen/radaric-pro
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/kirillgreen/radaric-pro) · [官网](https://radaric.pro) · 个人维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/kirillgreen/radaric-pro) · [官网](https://radaric.pro) · 个人维护
 
 **面向内容策展人的 AI 筛选器：按你的编辑标准过滤并聚合多源内容**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kirillgreen/radaric-pro 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-29", "2026-12-04"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-29 11 → 2026-12-03 11（+0）
+2026-11-29 11 → 2026-12-04 12（+1）
 
 
 ---

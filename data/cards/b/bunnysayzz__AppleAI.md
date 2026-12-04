@@ -1,6 +1,6 @@
 # bunnysayzz/AppleAI
 
-⭐ 144 · Swift · 推送 2026-09-17 · [GitHub](https://github.com/bunnysayzz/AppleAI) · [官网](https://bunnysayzz.itch.io/utilix) · 个人维护
+⭐ 143 · Swift · 推送 2026-09-17 · [GitHub](https://github.com/bunnysayzz/AppleAI) · [官网](https://bunnysayzz.itch.io/utilix) · 个人维护
 
 **macOS 菜单栏 AI 助手聚合客户端（已归档）**
 
@@ -45,12 +45,12 @@ Swift/SwiftUI 编写的 macOS 菜单栏应用，以 WKWebView 打开各 AI 服�
 ```mermaid
 xychart-beta
     title "bunnysayzz/AppleAI 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-12-04"]
     y-axis "stars" 142 --> 145
-    line [143, 144, 144]
+    line [143, 144, 143]
 ```
 
-2026-10-31 143 → 2026-12-03 144（+1）
+2026-11-01 143 → 2026-12-04 143（+0）
 
 
 ---

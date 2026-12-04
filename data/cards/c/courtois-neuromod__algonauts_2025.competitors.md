@@ -40,6 +40,18 @@ Algonauts Project 2025 挑战赛的官方仓库，提供多模态电影刺激与
 > L15: Encoding models of neural responses are increasingly used as predictive and explanatory tools in computational neur
 > L28: To facilitate participation, we provide a development kit in Python which accompanies users through the challenge p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "courtois-neuromod/algonauts_2025.competitors 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
+```
+
+2026-12-03 71 → 2026-12-04 71（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `a99a781a838e` · [字段定义](../../DATASET.md)*

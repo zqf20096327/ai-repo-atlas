@@ -1,6 +1,6 @@
 # ESIPFed/Geoweaver
 
-⭐ 95 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ESIPFed/Geoweaver) · [官网](https://geoweaver.dev) · 组织维护
+⭐ 95 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ESIPFed/Geoweaver) · [官网](https://geoweaver.dev) · 组织维护
 
 **科研人员的脚本工作流管理器：记录、复跑与分享数据流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ESIPFed/Geoweaver 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 94 --> 96
     line [95, 95]
 ```
 
-2026-10-31 95 → 2026-12-03 95（+0）
+2026-11-01 95 → 2026-12-04 95（+0）
 
 
 ---

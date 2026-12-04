@@ -1,6 +1,6 @@
 # denuwanpro/removebanana
 
-⭐ 45 · JavaScript · MIT · 推送 2026-03-08 · [GitHub](https://github.com/denuwanpro/removebanana) · [官网](https://removebanana.eu.cc) · 个人维护
+⭐ 46 · JavaScript · MIT · 推送 2026-03-08 · [GitHub](https://github.com/denuwanpro/removebanana) · [官网](https://removebanana.eu.cc) · 个人维护
 
 **npm 库：用逆 alpha 混合数学移除 Gemini 图像的 SynthID 水印**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "denuwanpro/removebanana 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 43 --> 46
-    line [45, 44, 45, 45]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 43 --> 47
+    line [45, 44, 45, 46]
 ```
 
-2026-10-31 45 → 2026-12-03 45（+0）
+2026-11-01 45 → 2026-12-04 46（+1）
 
 
 ---

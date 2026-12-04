@@ -1,6 +1,6 @@
 # rik-python/ComfyUI-Comfy-Pro-Alpha-Generator
 
-⭐ 60 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) · [官网](https://www.comfycompositing.com) · 个人维护
+⭐ 62 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) · [官网](https://www.comfycompositing.com) · 个人维护
 
 **ComfyUI 抠像节点：点击指定人物生成 4K 发丝级 alpha**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rik-python/ComfyUI-Comfy-Pro-Alpha-Generator 星数(近 13 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 14 --> 64
-    line [35, 36, 38, 18, 48, 50, 52, 55, 56, 57, 58, 60, 60]
+    title "rik-python/ComfyUI-Comfy-Pro-Alpha-Generator 星数(近 12 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 14 --> 66
+    line [36, 38, 18, 48, 50, 52, 55, 56, 57, 58, 60, 62]
 ```
 
-2026-10-31 35 → 2026-12-03 60（+25）
+2026-11-01 36 → 2026-12-04 62（+26）
 
 
 ---

@@ -1,6 +1,6 @@
 # chunxiaoxx/nautilus-compass
 
-⭐ 1,262 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/chunxiaoxx/nautilus-compass) · [官网](https://compass.nautilus.social) · 组织维护 · 中文 README
+⭐ 1,181 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/chunxiaoxx/nautilus-compass) · [官网](https://compass.nautilus.social) · 组织维护 · 中文 README
 
 **AI agent 的本地长期记忆与可靠性插件层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chunxiaoxx/nautilus-compass 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 1253 --> 1263
-    line [1254, 1257, 1258, 1259, 1260, 1261, 1260, 1261, 1262, 1262]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 1173 --> 1270
+    line [1254, 1257, 1258, 1259, 1260, 1261, 1260, 1261, 1262, 1181]
 ```
 
-2026-10-31 1,254 → 2026-12-03 1,262（+8）
+2026-11-01 1,254 → 2026-12-04 1,181（-73）
 
 
 ---

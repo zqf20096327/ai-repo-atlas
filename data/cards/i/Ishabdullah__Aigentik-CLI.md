@@ -1,6 +1,6 @@
 # Ishabdullah/Aigentik-CLI
 
-⭐ 15 · JavaScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Ishabdullah/Aigentik-CLI) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Ishabdullah/Aigentik-CLI) · 个人维护
 
 **跑在手机/迷你主机上的本地邮件 AI 助理，自动回复 Gmail**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ishabdullah/Aigentik-CLI 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-01", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-10-31 14 → 2026-12-03 15（+1）
+2026-11-01 14 → 2026-12-04 16（+2）
 
 
 ---

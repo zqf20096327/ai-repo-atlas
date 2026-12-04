@@ -1,6 +1,6 @@
 # cognizant-ai-lab/neuro-san
 
-⭐ 169 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cognizant-ai-lab/neuro-san) · [官网](https://decisionai.ml/neuro-san) · 组织维护
+⭐ 170 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cognizant-ai-lab/neuro-san) · [官网](https://decisionai.ml/neuro-san) · 组织维护
 
 **数据驱动的多智能体网络构建库，供开发者编排协作 agent**
 
@@ -47,12 +47,12 @@ Neuro SAN 是构建数据驱动多智能体网络的 Python 库，可作为库�
 ```mermaid
 xychart-beta
     title "cognizant-ai-lab/neuro-san 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 163 --> 170
-    line [166, 164, 167, 168, 169, 169]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 163 --> 171
+    line [166, 164, 167, 168, 169, 170]
 ```
 
-2026-10-31 166 → 2026-12-03 169（+3）
+2026-11-01 166 → 2026-12-04 170（+4）
 
 
 ---

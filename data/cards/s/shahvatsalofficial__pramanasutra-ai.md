@@ -1,6 +1,6 @@
 # shahvatsalofficial/pramanasutra-ai
 
-⭐ 4 · HTML · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/shahvatsalofficial/pramanasutra-ai) · [官网](https://shahvatsalofficial.github.io/pramanasutra-ai/) · 个人维护
+⭐ 4 · HTML · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/shahvatsalofficial/pramanasutra-ai) · [官网](https://shahvatsalofficial.github.io/pramanasutra-ai/) · 个人维护
 
 **面向编码 agent 的 QA 与发布门禁 agent，产出证据式审计报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shahvatsalofficial/pramanasutra-ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-03"]
+    x-axis ["2026-11-16", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-16 4 → 2026-12-03 4（+0）
+2026-11-16 4 → 2026-12-04 4（+0）
 
 
 ---

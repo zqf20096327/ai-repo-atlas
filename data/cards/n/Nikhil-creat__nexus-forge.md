@@ -41,6 +41,18 @@
 > L11: 1. **Server key (recommended):** set one provider key in Vercel. `/api/chat` discovers the provider's live models, 
 > L21: - **Documents:** upload .txt, .md, .csv, .json, .html, .docx or .pdf files (read in the browser, never uploaded). P
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/nexus-forge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `66e2234e48fe` · [字段定义](../../DATASET.md)*

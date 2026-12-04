@@ -1,6 +1,6 @@
 # google-research/active-adversarial-tests
 
-⭐ 26 · Python · 推送 2026-06-20 · [GitHub](https://github.com/google-research/active-adversarial-tests) · [官网](https://zimmerrol.github.io/active-tests/) · 组织维护
+⭐ 25 · Python · 推送 2026-06-20 · [GitHub](https://github.com/google-research/active-adversarial-tests) · [官网](https://zimmerrol.github.io/active-tests/) · 组织维护
 
 **论文官方实现：主动测试提升对抗鲁棒性评估置信度**
 
@@ -45,12 +45,12 @@ Zimmermann 等人 2022 年论文 Increasing Confidence in Adversarial Robustness
 ```mermaid
 xychart-beta
     title "google-research/active-adversarial-tests 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-10-31 26 → 2026-12-03 26（+0）
+2026-11-01 26 → 2026-12-04 25（-1）
 
 
 ---

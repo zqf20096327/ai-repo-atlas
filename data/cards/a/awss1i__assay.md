@@ -1,6 +1,6 @@
 # awss1i/assay
 
-⭐ 109 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/awss1i/assay) · [官网](https://pypi.org/project/assay-ui/) · 个人维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/awss1i/assay) · [官网](https://pypi.org/project/assay-ui/) · 个人维护 · 中文 README
 
 **无 LLM 的网页 QA CLI：自动发现控件并检查页面缺陷**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awss1i/assay 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
     y-axis "stars" 107 --> 111
     line [109, 108, 110, 109, 109]
 ```
 
-2026-10-31 109 → 2026-12-03 109（+0）
+2026-11-01 109 → 2026-12-04 109（+0）
 
 
 ---

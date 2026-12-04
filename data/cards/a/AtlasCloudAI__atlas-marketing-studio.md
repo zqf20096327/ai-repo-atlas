@@ -1,6 +1,6 @@
 # AtlasCloudAI/atlas-marketing-studio
 
-⭐ 63 · TypeScript · 推送 2026-10-16 · [GitHub](https://github.com/AtlasCloudAI/atlas-marketing-studio) · [官网](https://atlas-saas-starter.atlascloudai.workers.dev/) · 组织维护
+⭐ 64 · TypeScript · 推送 2026-10-16 · [GitHub](https://github.com/AtlasCloudAI/atlas-marketing-studio) · [官网](https://atlas-saas-starter.atlascloudai.workers.dev/) · 组织维护
 
 **面向电商的 AI 视频广告生成工作室，可自托管**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AtlasCloudAI/atlas-marketing-studio 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 45 --> 64
-    line [46, 49, 52, 53, 55, 57, 58, 59, 61, 63]
+    title "AtlasCloudAI/atlas-marketing-studio 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 45 --> 65
+    line [46, 49, 52, 53, 55, 57, 58, 59, 61, 63, 64]
 ```
 
-2026-10-31 46 → 2026-12-03 63（+17）
+2026-11-01 46 → 2026-12-04 64（+18）
 
 
 ---

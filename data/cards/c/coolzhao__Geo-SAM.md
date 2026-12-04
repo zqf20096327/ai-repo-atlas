@@ -1,6 +1,6 @@
 # coolzhao/Geo-SAM
 
-⭐ 433 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/coolzhao/Geo-SAM) · [官网](https://geo-sam.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 434 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/coolzhao/Geo-SAM) · [官网](https://geo-sam.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **QGIS 插件：用 SAM 加速遥感影像中地貌的交互式分割标注**
 
@@ -46,12 +46,12 @@ QGIS 插件，基于 Segment Anything Model（支持 SAM、SAM 2、SAM 2.1、SAM
 ```mermaid
 xychart-beta
     title "coolzhao/Geo-SAM 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 430 --> 434
-    line [433, 431, 433, 433]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 430 --> 435
+    line [433, 431, 433, 434]
 ```
 
-2026-10-31 433 → 2026-12-03 433（+0）
+2026-11-01 433 → 2026-12-04 434（+1）
 
 
 ---

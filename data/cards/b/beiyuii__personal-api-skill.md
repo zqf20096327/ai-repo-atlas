@@ -1,6 +1,6 @@
 # beiyuii/personal-api-skill
 
-⭐ 82 · Shell · MIT · 推送 2026-05-15 · [GitHub](https://github.com/beiyuii/personal-api-skill) · [官网](https://github.com/NousResearch/hermes-agent.git) · 个人维护 · 中文 README
+⭐ 83 · Shell · MIT · 推送 2026-05-15 · [GitHub](https://github.com/beiyuii/personal-api-skill) · [官网](https://github.com/NousResearch/hermes-agent.git) · 个人维护 · 中文 README
 
 **把 Obsidian 仓库变成 AI 代理可读的个人身份层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beiyuii/personal-api-skill 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-10-31 81 → 2026-12-03 82（+1）
+2026-11-01 81 → 2026-12-04 83（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nikhil-creat/novamesh-ai
 
-⭐ 4 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Nikhil-creat/novamesh-ai) · [官网](https://nikhil-creat.github.io/novamesh-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自主多智能体 AI 网格平台：安全检测与共识治理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

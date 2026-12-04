@@ -1,6 +1,6 @@
 # Decodo/cli
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Decodo/cli) · [官网](https://decodo.com/scraping/web) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Decodo/cli) · [官网](https://decodo.com/scraping/web) · 组织维护
 
 **终端网页抓取 CLI，供脚本与 AI agent 调用获取网页数据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Decodo/cli 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
     y-axis "stars" 9 --> 15
     line [10, 11, 12, 13, 14, 14]
 ```
 
-2026-10-31 10 → 2026-12-03 14（+4）
+2026-11-01 10 → 2026-12-04 14（+4）
 
 
 ---

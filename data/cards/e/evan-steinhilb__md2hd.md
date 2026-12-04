@@ -1,6 +1,6 @@
 # evan-steinhilb/md2hd
 
-⭐ 140 · JavaScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/evan-steinhilb/md2hd) · [官网](https://md2hd.com) · 个人维护
+⭐ 141 · JavaScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/evan-steinhilb/md2hd) · [官网](https://md2hd.com) · 个人维护
 
 **把 Markdown 笔记渲染为可交互关系图的本地 CLI 工具**
 
@@ -44,13 +44,13 @@ Node.js CLI，指向单个 Markdown 文件或文件夹后启动本地服务器�
 
 ```mermaid
 xychart-beta
-    title "evan-steinhilb/md2hd 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03"]
-    y-axis "stars" 136 --> 141
-    line [138, 137, 138, 139, 140, 140]
+    title "evan-steinhilb/md2hd 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-04"]
+    y-axis "stars" 136 --> 142
+    line [137, 138, 139, 140, 141]
 ```
 
-2026-10-31 138 → 2026-12-03 140（+2）
+2026-11-01 137 → 2026-12-04 141（+4）
 
 
 ---

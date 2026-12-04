@@ -1,6 +1,6 @@
 # ddkeeper/easy-llm-alignment
 
-⭐ 3 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/ddkeeper/easy-llm-alignment) · 个人维护 · 中文 README
+⭐ 4 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/ddkeeper/easy-llm-alignment) · 个人维护 · 中文 README
 
 **斯坦福 CS336 作业 5 配套的后训练入门代码与讲解**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ddkeeper/easy-llm-alignment 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-29 3 → 2026-12-03 3（+0）
+2026-11-29 3 → 2026-12-04 4（+1）
 
 
 ---

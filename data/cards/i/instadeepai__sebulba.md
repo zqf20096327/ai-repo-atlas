@@ -1,6 +1,6 @@
 # instadeepai/sebulba
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/instadeepai/sebulba) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/instadeepai/sebulba) · 组织维护
 
 **面向科研者的 JAX 分布式强化学习架构 Sebulba 的实现**
 
@@ -45,12 +45,12 @@ InstaDeep 对 Google DeepMind Podracer 论文提出的 Sebulba 分布式 RL 架�
 ```mermaid
 xychart-beta
     title "instadeepai/sebulba 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 61 --> 64
+    line [62, 63]
 ```
 
-2026-10-31 62 → 2026-12-03 62（+0）
+2026-11-01 62 → 2026-12-04 63（+1）
 
 
 ---

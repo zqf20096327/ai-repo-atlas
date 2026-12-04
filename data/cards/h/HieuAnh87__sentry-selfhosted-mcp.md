@@ -1,6 +1,6 @@
 # HieuAnh87/sentry-selfhosted-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/HieuAnh87/sentry-selfhosted-mcp) · [官网](https://hieuanh87.github.io/sentry-selfhosted-mcp/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/HieuAnh87/sentry-selfhosted-mcp) · [官网](https://hieuanh87.github.io/sentry-selfhosted-mcp/) · 个人维护
 
 **供 AI 编码助手接入自托管 Sentry 的 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HieuAnh87/sentry-selfhosted-mcp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 11（+1）
 
 
 ---

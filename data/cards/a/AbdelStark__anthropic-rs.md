@@ -1,6 +1,6 @@
 # AbdelStark/anthropic-rs
 
-⭐ 83 · Rust · MIT · 推送 2026-04-08 · [GitHub](https://github.com/AbdelStark/anthropic-rs) · [官网](https://docs.rs/anthropic) · 个人维护
+⭐ 83 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AbdelStark/anthropic-rs) · [官网](https://docs.rs/anthropic) · 个人维护
 
 **面向 Rust 开发者的 Anthropic Messages API 异步 SDK**
 
@@ -45,12 +45,12 @@ Typed async Rust 客户端库，封装 Anthropic Messages API：结构化请求�
 ```mermaid
 xychart-beta
     title "AbdelStark/anthropic-rs 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
     y-axis "stars" 80 --> 84
     line [82, 81, 82, 83, 83]
 ```
 
-2026-10-31 82 → 2026-12-03 83（+1）
+2026-11-01 82 → 2026-12-04 83（+1）
 
 
 ---

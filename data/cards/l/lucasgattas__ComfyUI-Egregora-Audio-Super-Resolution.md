@@ -1,6 +1,6 @@
 # lucasgattas/ComfyUI-Egregora-Audio-Super-Resolution
 
-⭐ 61 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/lucasgattas/ComfyUI-Egregora-Audio-Super-Resolution) · [官网](https://egregoralabs.com) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/lucasgattas/ComfyUI-Egregora-Audio-Super-Resolution) · [官网](https://egregoralabs.com) · 个人维护
 
 **ComfyUI 音频增强节点包：超分辨率与频谱增强**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucasgattas/ComfyUI-Egregora-Audio-Super-Resolution 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-10-31 61 → 2026-12-03 61（+0）
+2026-11-01 61 → 2026-12-04 62（+1）
 
 
 ---

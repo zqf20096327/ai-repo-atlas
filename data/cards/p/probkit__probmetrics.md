@@ -1,6 +1,6 @@
 # probkit/probmetrics
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/probkit/probmetrics) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/probkit/probmetrics) · 组织维护
 
 **分类模型的 post-hoc 校准方法与校准度量 Python 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "probkit/probmetrics 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-22", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 73 --> 80
-    line [75, 74, 75, 76, 77, 78, 79]
+    title "probkit/probmetrics 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 73 --> 82
+    line [75, 74, 75, 76, 77, 78, 79, 81]
 ```
 
-2026-10-31 75 → 2026-12-03 79（+4）
+2026-11-01 75 → 2026-12-04 81（+6）
 
 
 ---

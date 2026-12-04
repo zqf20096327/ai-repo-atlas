@@ -45,12 +45,12 @@ DeepSeek Harness 的非官方社区 fork，保留上游插件架构与真实 age
 ```mermaid
 xychart-beta
     title "xinyuquan985-coder/deepseek-harness-neon 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-31 17 → 2026-12-03 17（+0）
+2026-11-01 17 → 2026-12-04 17（+0）
 
 
 ---

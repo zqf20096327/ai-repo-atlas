@@ -1,10 +1,10 @@
 # iii-hq/iii
 
-⭐ 18,981 · Rust · 推送 2026-12-01 · [GitHub](https://github.com/iii-hq/iii) · [官网](https://iii.dev) · 组织维护 · 中文 README
+⭐ 18,977 · Rust · 推送 2026-12-03 · [GitHub](https://github.com/iii-hq/iii) · [官网](https://iii.dev) · 组织维护
 
-**开发者用函数引擎：把服务、agent、API 组合为可调用系统**
+**连接函数、agent、API 与模型为可组合系统的引擎**
 
-iii 以 Function 为唯一原语的引擎，用 worker.call 与 worker.observe 两个操作符统一队列、数据库、HTTP、流式、沙箱、agent 等能力；各语言 worker 以 SDK 接入同一引擎，跨语言跨机器互调与观察，引擎维护实时 Function 注册表供开发者与 agent 发现，提供 OTLP 导出的全链路追踪。Compose 文件定义 worker，可一键启停/升级整个服务栈。提供 Rust 引擎与 CLI，TypeScript/Python/Rust/Go 四种 SDK，安装脚本可选交互或非交互模式；引擎部分采用 Elastic License 2.0。
+iii 以 Function 为单一原语的组织方式，将服务、agent、工具以 worker 形式接入一个引擎；提供 worker.call 与 worker.observe 两个操作，任何 worker 可调用或观察其他 worker 的函数。引擎持有实时 Function 注册表，执行链路可经 OTLP 导出追踪；项目通过 Compose 文件定义并在任意基础设施运行。提供 Rust 引擎与 CLI，SDK 覆盖 TypeScript、Python、Rust、Go，引擎与 CLI 采用 Elastic License 2.0。面向需要整合多服务的开发者。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ iii 以 Function 为唯一原语的引擎，用 worker.call 与 worker.observe �
 
 ## 能力要点
 
-- 单原语 Function + call/observe 两操作符统一服务集成
-- 引擎维护实时 Function 注册表，agent 与开发者可发现
-- 跨语言 SDK（TypeScript/Python/Rust/Go）接入同一 API
-- Compose 文件定义 worker，一条命令启停/升级服务栈
+- Function 单一原语 + call/observe 两个操作组织系统
+- 引擎维护实时 Function 注册表，供开发者与 agent 发现
+- 跨语言跨机器的单链路追踪，支持 OTLP 导出
+- TypeScript/Python/Rust/Go 四语言 SDK
 
 ## 适用场景
 
-- 把多语言微服务与工具函数接入统一引擎互相调用
-- 让编码 agent 通过注册表发现并调用系统内函数
-- 为分布式服务栈提供统一追踪与事件响应机制
+- 把多语言服务、agent 与工具接入同一可组合系统
+- 为 agent 提供可发现的服务注册表
+- 以 Compose 文件统一启动与升级整个服务栈
 
 ## 场景标签
 
@@ -43,22 +43,21 @@ iii 以 Function 为唯一原语的引擎，用 worker.call 与 worker.observe �
 
 ## 证据(README 行号)
 
-> L35: iii removes that work with one primitive, the **Function**. Services, agents, and tools connect to one engine as wo
-> L63: |**D**|Discoverability|The engine holds a live registry of every Function. It's always up to date so developers and
-> L125: |`skills/`|Agent skills for coding agents|
+> L33: iii removes that work with one primitive, the **Function**. Services, agents, and tools connect to one engine as wo
+> L61: |**D**|Discoverability|The engine holds a live registry of every Function. It's always up to date so developers and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "iii-hq/iii 星数(近 20 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    title "iii-hq/iii 星数(近 21 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 18843 --> 18993
-    line [18877, 18875, 18855, 18928, 18936, 18935, 18933, 18932, 18936, 18935, 18936, 18938, 18936, 18938, 18961, 18977, 18976, 18978, 18976, 18981]
+    line [18877, 18875, 18855, 18928, 18936, 18935, 18933, 18932, 18936, 18935, 18936, 18938, 18936, 18938, 18961, 18977, 18976, 18978, 18976, 18981, 18977]
 ```
 
-2026-10-31 18,877 → 2026-12-03 18,981（+104）
+2026-11-01 18,877 → 2026-12-04 18,977（+100）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `12816f9180a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `32fc13df34d9` · [字段定义](../../DATASET.md)*

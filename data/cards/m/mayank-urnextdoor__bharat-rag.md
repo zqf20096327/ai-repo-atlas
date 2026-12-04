@@ -1,6 +1,6 @@
 # mayank-urnextdoor/bharat-rag
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mayank-urnextdoor/bharat-rag) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mayank-urnextdoor/bharat-rag) · 个人维护
 
 **面向印度政务文档的印地/英语/Hinglish RAG 问答工具**
 
@@ -40,6 +40,18 @@
 > L13: bharat-rag is a small, readable retrieval-augmented generation (RAG) pipeline for
 > L50: - **Grounded answers** with Claude: answer only from retrieved excerpts, cite
 > L53: - **CLI** (`ingest`, `ask`, `eval`, `serve`) and a minimal **FastAPI** `/ask` endpoint.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mayank-urnextdoor/bharat-rag 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mrhan1993/Fooocus-API
 
-⭐ 677 · Python · GPL-3.0 · 推送 2026-08-04 · [GitHub](https://github.com/mrhan1993/Fooocus-API) · 个人维护 · 中文 README
+⭐ 678 · Python · GPL-3.0 · 推送 2026-08-04 · [GitHub](https://github.com/mrhan1993/Fooocus-API) · 个人维护 · 中文 README
 
 **为 Fooocus 图像生成软件提供 REST API 服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrhan1993/Fooocus-API 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-13", "2026-11-22", "2026-12-03"]
+    title "mrhan1993/Fooocus-API 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-13", "2026-11-22", "2026-12-03", "2026-12-04"]
     y-axis "stars" 676 --> 681
-    line [680, 678, 679, 678, 677]
+    line [680, 678, 679, 678, 677, 678]
 ```
 
-2026-10-31 680 → 2026-12-03 677（-3）
+2026-11-01 680 → 2026-12-04 678（-2）
 
 
 ---

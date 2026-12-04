@@ -1,6 +1,6 @@
 # ai-hpc/awesome-ai-hardware
 
-⭐ 19 · CC0-1.0 · 推送 2026-06-16 · [GitHub](https://github.com/ai-hpc/awesome-ai-hardware) · 个人维护
+⭐ 19 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/ai-hpc/awesome-ai-hardware) · 个人维护
 
 **AI 硬件与推理生态策展清单：加速器/边缘设备/编译器/基准**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ai-hpc/awesome-ai-hardware 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-31 19 → 2026-12-03 19（+0）
+2026-11-01 19 → 2026-12-04 19（+0）
 
 
 ---

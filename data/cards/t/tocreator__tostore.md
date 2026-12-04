@@ -1,6 +1,6 @@
 # tocreator/tostore
 
-⭐ 69 · Dart · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tocreator/tostore) · [官网](https://pub.dev/packages/tostore) · 个人维护 · 中文 README
+⭐ 67 · Dart · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tocreator/tostore) · [官网](https://pub.dev/packages/tostore) · 个人维护 · 中文 README
 
 **面向边缘与 RAG 场景的 Dart 数据引擎：向量+SQL/KV 一体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tocreator/tostore 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-21", "2026-12-03"]
+    title "tocreator/tostore 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 65 --> 70
-    line [66, 67, 68, 69]
+    line [66, 67, 68, 69, 67]
 ```
 
-2026-10-29 66 → 2026-12-03 69（+3）
+2026-10-30 66 → 2026-12-04 67（+1）
 
 
 ---

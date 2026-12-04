@@ -40,6 +40,18 @@
 > L7: A transcript is embedded by RiNALMo and folded by ViennaRNA; a 64-nt anchor and its pairing partner enter ModFormer 
 > L36: table = modformer.predict(sequence)            # one row per adenosine
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nygctech/ModFormer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `1895f1b992b1` · [字段定义](../../DATASET.md)*

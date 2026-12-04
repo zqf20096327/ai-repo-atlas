@@ -1,6 +1,6 @@
 # tutkuma123-sys/CoreGold---Anti-Ban-Virtual-Card-Infrastructure-for-Media-Buyers-Cross-Border-Ops
 
-⭐ 120 · 推送 2026-10-28 · [GitHub](https://github.com/tutkuma123-sys/CoreGold---Anti-Ban-Virtual-Card-Infrastructure-for-Media-Buyers-Cross-Border-Ops) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 121 · 推送 2026-10-28 · [GitHub](https://github.com/tutkuma123-sys/CoreGold---Anti-Ban-Virtual-Card-Infrastructure-for-Media-Buyers-Cross-Border-Ops) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向广告投放与跨境电商的海外虚拟信用卡发卡平台（商业推广页）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "tutkuma123-sys/CoreGold---Anti-Ban-Virtual-Card-Infrastructure-for-Media-Buyers-Cross-Border-Ops 星数(近 15 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 0 --> 131
-    line [8, 19, 29, 33, 71, 92, 106, 111, 116, 113, 114, 116, 119, 120, 120]
+    title "tutkuma123-sys/CoreGold---Anti-Ban-Virtual-Card-Infrastructure-for-Media-Buyers-Cross-Border-Ops 星数(近 14 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 9 --> 131
+    line [19, 29, 33, 71, 92, 106, 111, 116, 113, 114, 116, 119, 120, 121]
 ```
 
-2026-10-29 8 → 2026-12-03 120（+112）
+2026-10-30 19 → 2026-12-04 121（+102）
 
 
 ---

@@ -1,6 +1,6 @@
 # kirkchinese/CiteCiter
 
-⭐ 44 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kirkchinese/CiteCiter) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kirkchinese/CiteCiter) · 个人维护 · 中文 README
 
 **DSH 插件：从 Agent 真实工作中选中内容追问学习**
 
@@ -47,12 +47,12 @@ CiteCiter 是 DeepSeek Harness（DSH）的插件，面向想理解 Agent 工作�
 ```mermaid
 xychart-beta
     title "kirkchinese/CiteCiter 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 38 --> 45
-    line [41, 39, 43, 44, 43, 44, 44]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 38 --> 46
+    line [41, 39, 43, 44, 43, 44, 45]
 ```
 
-2026-10-31 41 → 2026-12-03 44（+3）
+2026-11-01 41 → 2026-12-04 45（+4）
 
 
 ---

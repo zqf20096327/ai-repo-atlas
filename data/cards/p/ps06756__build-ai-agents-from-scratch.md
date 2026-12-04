@@ -1,6 +1,6 @@
 # ps06756/build-ai-agents-from-scratch
 
-⭐ 31 · Jupyter Notebook · MIT · 推送 2026-08-25 · [GitHub](https://github.com/ps06756/build-ai-agents-from-scratch) · 个人维护
+⭐ 32 · Jupyter Notebook · MIT · 推送 2026-08-25 · [GitHub](https://github.com/ps06756/build-ai-agents-from-scratch) · 个人维护
 
 **从零构建 AI Agent 的渐进式教程仓库（LangGraph/LangChain）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ps06756/build-ai-agents-from-scratch 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 22 --> 32
-    line [23, 25, 26, 27, 28, 30, 31, 31]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-25", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 22 --> 33
+    line [23, 25, 26, 27, 28, 30, 31, 32]
 ```
 
-2026-10-31 23 → 2026-12-03 31（+8）
+2026-11-01 23 → 2026-12-04 32（+9）
 
 
 ---

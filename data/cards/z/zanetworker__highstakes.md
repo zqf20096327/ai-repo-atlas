@@ -1,6 +1,6 @@
 # zanetworker/highstakes
 
-⭐ 11 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/zanetworker/highstakes) · [官网](https://zanetworker.github.io/highstakes/) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/zanetworker/highstakes) · [官网](https://zanetworker.github.io/highstakes/) · 个人维护
 
 **按爆炸半径为代码库打分的热力图工具，指示人工评审重点**
 
@@ -47,12 +47,12 @@ Go 编写的 CLI 工具，面向需要在 AI 大量生成代码背景下分配�
 ```mermaid
 xychart-beta
     title "zanetworker/highstakes 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-31 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DaizeDong/Stanford-CS231n-2021-and-2022
 
-⭐ 26 · 推送 2026-08-29 · [GitHub](https://github.com/DaizeDong/Stanford-CS231n-2021-and-2022) · 个人维护 · 中文 README
+⭐ 26 · 推送 2026-08-29 · [GitHub](https://github.com/DaizeDong/Stanford-CS231n-2021-and-2022) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
 
 **斯坦福 CS231n 2021/2022 英文课程笔记合并整理版**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "DaizeDong/Stanford-CS231n-2021-and-2022 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-10-31 26 → 2026-12-03 26（+0）
+2026-11-01 26 → 2026-12-04 26（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LittleChenLiya/dsh-superagent
 
-⭐ 64 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/LittleChenLiya/dsh-superagent) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/LittleChenLiya/dsh-superagent) · 个人维护 · 中文 README
 
 **面向 DSH 的插件：把一句目标拆成并行任务线并汇总交付**
 
@@ -39,6 +39,18 @@ DeepSeek Harness 的调度插件：用户给出一句目标后，它读取仓库
 
 > L9: dsh-superagent 接手这层调度。说一句目标，它拆成能并行的任务线，派给会话去跑。每条线的进度、产物和你中途补的要求，都回到同一条对话。跑完给一份汇总，只有需要你拍板时才停下来问。
 > L22: 1. **装。** 桌面端侧边栏 **插件** → **Add plugin** → `@xiangyixie/dsh-superagent@0.27.8`；或命令行：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LittleChenLiya/dsh-superagent 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 63 --> 70
+    line [64, 69]
+```
+
+2026-12-03 64 → 2026-12-04 69（+5）
 
 
 ---

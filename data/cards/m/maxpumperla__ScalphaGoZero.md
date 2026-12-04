@@ -1,6 +1,6 @@
 # maxpumperla/ScalphaGoZero
 
-⭐ 156 · Scala · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/maxpumperla/ScalphaGoZero) · 个人维护
+⭐ 156 · Scala · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/maxpumperla/ScalphaGoZero) · 个人维护
 
 **Scala 实现的 AlphaGo Zero：自博弈训练并经 GTP 接入围棋 GUI 对弈**
 
@@ -41,6 +41,18 @@
 > L4: The neural net is a Dual ResNet policy/value model on Storch (LibTorch),
 > L24: sets up two opponents, simulates games with AlphaGo Zero methodology, and trains one opponent
 > L123: The only runtime backend is **Storch** (`*.storch` checkpoints under `models/`).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maxpumperla/ScalphaGoZero 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 155 --> 157
+    line [156, 156]
+```
+
+2026-12-03 156 → 2026-12-04 156（+0）
 
 
 ---

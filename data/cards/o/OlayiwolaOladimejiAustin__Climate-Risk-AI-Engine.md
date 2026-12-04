@@ -1,6 +1,6 @@
 # OlayiwolaOladimejiAustin/Climate-Risk-AI-Engine
 
-⭐ 5 · Python · 推送 2026-11-21 · [GitHub](https://github.com/OlayiwolaOladimejiAustin/Climate-Risk-AI-Engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者/政策方的气候风险预测与土地利用建模框架**
 

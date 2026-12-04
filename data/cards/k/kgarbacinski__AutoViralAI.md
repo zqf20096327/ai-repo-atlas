@@ -1,6 +1,6 @@
 # kgarbacinski/AutoViralAI
 
-⭐ 52 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/kgarbacinski/AutoViralAI) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/kgarbacinski/AutoViralAI) · 个人维护
 
 **自主运营 Threads 账号的 AI 内容代理：研究热点、生成、发布、自学习**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kgarbacinski/AutoViralAI 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 42 --> 53
-    line [43, 44, 43, 46, 47, 48, 49, 52, 52]
+    title "kgarbacinski/AutoViralAI 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-04"]
+    y-axis "stars" 42 --> 54
+    line [44, 43, 46, 47, 48, 49, 52, 53]
 ```
 
-2026-10-31 43 → 2026-12-03 52（+9）
+2026-11-01 44 → 2026-12-04 53（+9）
 
 
 ---

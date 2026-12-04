@@ -1,6 +1,6 @@
 # delphi-blocks/MCPConnect
 
-⭐ 49 · Pascal · MIT · 推送 2026-11-19 · [GitHub](https://github.com/delphi-blocks/MCPConnect) · [官网](https://mcpconnect.delphiblocks.dev/) · 组织维护
+⭐ 49 · Pascal · MIT · 推送 2026-12-02 · [GitHub](https://github.com/delphi-blocks/MCPConnect) · [官网](https://mcpconnect.delphiblocks.dev/) · 组织维护
 
 **Delphi 的 MCP 服务器构建框架：属性驱动生成 Tools/Resources/Prompts**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "delphi-blocks/MCPConnect 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-12-04"]
     y-axis "stars" 42 --> 50
     line [44, 45, 43, 46, 47, 48, 49, 49]
 ```
 
-2026-10-31 44 → 2026-12-03 49（+5）
+2026-11-01 44 → 2026-12-04 49（+5）
 
 
 ---

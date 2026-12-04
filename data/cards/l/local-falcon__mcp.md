@@ -1,6 +1,6 @@
 # local-falcon/mcp
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/local-falcon/mcp) · [官网](https://www.localfalcon.com/features/mcp) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/local-falcon/mcp) · [官网](https://www.localfalcon.com/features/mcp) · 组织维护
 
 **将 Local Falcon 本地 SEO 平台接入 MCP 客户端的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "local-falcon/mcp 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04"]
     y-axis "stars" 23 --> 28
     line [25, 24, 26, 27, 27]
 ```
 
-2026-10-31 25 → 2026-12-03 27（+2）
+2026-11-01 25 → 2026-12-04 27（+2）
 
 
 ---

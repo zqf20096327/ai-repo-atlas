@@ -41,6 +41,18 @@
 > L15: |Little Nemo (Nemotron Nano 9B v2)|Chat on the CUDA lane at about 13 tokens per second on a 4 GB RTX 3050 Ti (real-
 > L7: This is a research bench, not a finished product. The numbers below come from measurement receipts or from the code 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wetwaferworks/NanoTensorStreamEngine-o2 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `04bd45719c13` · [字段定义](../../DATASET.md)*

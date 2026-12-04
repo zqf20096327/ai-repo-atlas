@@ -1,6 +1,6 @@
 # Hebbian-Robotics/pareto
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/Hebbian-Robotics/pareto) · [官网](https://pareto.hebbianrobotics.com) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Hebbian-Robotics/pareto) · 组织维护
 
 **为机器人团队从演示数据中筛选训练样本的数据策展系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hebbian-Robotics/pareto 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-04"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-10-31 10 → 2026-12-03 13（+3）
+2026-11-01 10 → 2026-12-04 13（+3）
 
 
 ---

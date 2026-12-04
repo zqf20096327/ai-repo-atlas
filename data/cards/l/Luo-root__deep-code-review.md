@@ -41,6 +41,18 @@
 > L114: 把仓库地址交给你的 Agent，让它自己装：
 > L120: 装好之后直接用——`SKILL.md` 的 frontmatter 只有 `name` 与 `description`，按 Agent Skills 的目录布局都能加载。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Luo-root/deep-code-review 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `66cfa90f8f8a` · [字段定义](../../DATASET.md)*

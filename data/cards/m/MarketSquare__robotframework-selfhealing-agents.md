@@ -46,12 +46,12 @@ Robot Framework 测试库，在测试失败时通过多 Agent LLM 工作流自�
 ```mermaid
 xychart-beta
     title "MarketSquare/robotframework-selfhealing-agents 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 27（+0）
 
 
 ---

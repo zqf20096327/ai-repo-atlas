@@ -1,6 +1,6 @@
 # eth-siplab/egoPPG
 
-⭐ 15 · Python · 推送 2026-03-20 · [GitHub](https://github.com/eth-siplab/egoPPG) · [官网](https://siplab.org/projects/egoPPG) · 组织维护
+⭐ 14 · Python · 推送 2026-03-20 · [GitHub](https://github.com/eth-siplab/egoPPG) · [官网](https://siplab.org/projects/egoPPG) · 组织维护
 
 **ICCV 2025 论文官方代码：从眼动追踪相机估计心率**
 
@@ -45,12 +45,12 @@ ETH Zürich 团队发布的 ICCV 2025 论文官方实现：提出 egoPPG 任务�
 ```mermaid
 xychart-beta
     title "eth-siplab/egoPPG 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-12-04"]
     y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    line [14, 15, 14]
 ```
 
-2026-10-31 14 → 2026-12-03 15（+1）
+2026-11-01 14 → 2026-12-04 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MkThingsHQ/mkagent
 
-⭐ 206 · TypeScript · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/MkThingsHQ/mkagent) · [官网](https://mkagent.app) · 个人维护 · 中文 README
+⭐ 205 · TypeScript · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/MkThingsHQ/mkagent) · [官网](https://mkagent.app) · 个人维护 · 中文 README
 
 **本地优先的 AI agent 工作台，覆盖桌面/WebUI/CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MkThingsHQ/mkagent 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-04"]
     y-axis "stars" 204 --> 209
-    line [206, 207, 205, 208, 207, 206, 206]
+    line [206, 207, 205, 208, 207, 206, 205]
 ```
 
-2026-10-31 206 → 2026-12-03 206（+0）
+2026-11-01 206 → 2026-12-04 205（-1）
 
 
 ---

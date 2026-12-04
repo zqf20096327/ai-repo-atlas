@@ -1,6 +1,6 @@
 # onnx/tensorflow-onnx
 
-⭐ 2,563 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/onnx/tensorflow-onnx) · 组织维护
+⭐ 2,564 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/onnx/tensorflow-onnx) · 组织维护
 
 **给开发者：将 TensorFlow/Keras/tfjs/tflite 模型转换为 ONNX 格式**
 
@@ -46,12 +46,12 @@ tf2onnx 通过命令行或 Python API 将 tf-2.x、keras、tensorflow.js 与 tfl
 ```mermaid
 xychart-beta
     title "onnx/tensorflow-onnx 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 2556 --> 2564
-    line [2559, 2560, 2557, 2561, 2562, 2561, 2562, 2563]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2556 --> 2565
+    line [2560, 2557, 2561, 2562, 2561, 2562, 2563, 2564]
 ```
 
-2026-10-31 2,559 → 2026-12-03 2,563（+4）
+2026-11-01 2,560 → 2026-12-04 2,564（+4）
 
 
 ---

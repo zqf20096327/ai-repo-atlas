@@ -1,6 +1,6 @@
 # kabilankb/ros2-inkling
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/kabilankb/ros2-inkling) · [官网](https://kabilankb.github.io/ros2-inkling/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/kabilankb/ros2-inkling) · [官网](https://kabilankb.github.io/ros2-inkling/) · 个人维护
 
 **本地编码 agent：自动编写、构建并测试 ROS 2 包与节点**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kabilankb/ros2-inkling 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 4 --> 12
-    line [5, 8, 11]
+    title "kabilankb/ros2-inkling 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 4 --> 13
+    line [5, 8, 11, 12]
 ```
 
-2026-11-30 5 → 2026-12-03 11（+6）
+2026-11-30 5 → 2026-12-04 12（+7）
 
 
 ---

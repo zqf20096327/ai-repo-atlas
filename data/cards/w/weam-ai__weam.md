@@ -1,6 +1,6 @@
 # weam-ai/weam
 
-⭐ 224 · TypeScript · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/weam-ai/weam) · [官网](https://opensource.weam.ai/) · 组织维护
+⭐ 225 · TypeScript · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/weam-ai/weam) · [官网](https://opensource.weam.ai/) · 组织维护
 
 **面向 20+ 人团队的自托管 AI 平台：团队聊天、提示词与 agent 集中协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weam-ai/weam 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
     y-axis "stars" 222 --> 226
-    line [223, 224, 223, 225, 224, 224]
+    line [223, 224, 223, 225, 224, 225]
 ```
 
-2026-10-31 223 → 2026-12-03 224（+1）
+2026-11-01 223 → 2026-12-04 225（+2）
 
 
 ---

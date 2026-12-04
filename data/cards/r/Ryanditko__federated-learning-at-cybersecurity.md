@@ -1,6 +1,6 @@
 # Ryanditko/federated-learning-at-cybersecurity
 
-⭐ 32 · Python · 推送 2026-05-04 · [GitHub](https://github.com/Ryanditko/federated-learning-at-cybersecurity) · 组织维护
+⭐ 31 · Python · 推送 2026-05-04 · [GitHub](https://github.com/Ryanditko/federated-learning-at-cybersecurity) · 组织维护
 
 **科研项目：检测并缓解联邦学习中的投毒攻击**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ryanditko/federated-learning-at-cybersecurity 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-27", "2026-12-04"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    line [31, 32, 31]
 ```
 
-2026-10-31 31 → 2026-12-03 32（+1）
+2026-11-01 31 → 2026-12-04 31（+0）
 
 
 ---

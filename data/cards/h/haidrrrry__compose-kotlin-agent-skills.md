@@ -1,6 +1,6 @@
 # haidrrrry/compose-kotlin-agent-skills
 
-⭐ 69 · Markdown · MIT · 推送 2026-07-08 · [GitHub](https://github.com/haidrrrry/compose-kotlin-agent-skills) · [官网](https://github.com/haidrrrry/compose-kotlin-agent-skills#readme) · 个人维护
+⭐ 70 · Markdown · MIT · 推送 2026-07-08 · [GitHub](https://github.com/haidrrrry/compose-kotlin-agent-skills) · [官网](https://github.com/haidrrrry/compose-kotlin-agent-skills#readme) · 个人维护
 
 **给 AI 编程代理的 Jetpack Compose/Kotlin 技能知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haidrrrry/compose-kotlin-agent-skills 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 60 --> 70
-    line [63, 61, 65, 64, 65, 66, 67, 69, 69]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 60 --> 71
+    line [63, 61, 65, 64, 65, 66, 67, 69, 70]
 ```
 
-2026-10-31 63 → 2026-12-03 69（+6）
+2026-11-01 63 → 2026-12-04 70（+7）
 
 
 ---

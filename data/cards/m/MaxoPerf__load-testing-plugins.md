@@ -40,6 +40,18 @@
 > L10: |`locust/llm`|LLM streaming (TTFT, tokens) for Locust|
 > L13: |`gatling/llm`|LLM streaming for Gatling|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MaxoPerf/load-testing-plugins 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-03 22 → 2026-12-04 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `e7205364cd37` · [字段定义](../../DATASET.md)*

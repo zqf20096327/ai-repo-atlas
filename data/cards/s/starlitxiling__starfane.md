@@ -1,6 +1,6 @@
 # starlitxiling/starfane
 
-⭐ 5 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/starlitxiling/starfane) · [官网](https://github.com/starlitxiling/starfane/releases) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/starlitxiling/starfane) · [官网](https://github.com/starlitxiling/starfane/releases) · 个人维护 · 中文 README
 
 **单二进制 Rust 控制平面，统一管理多个编码 Agent 会话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "starlitxiling/starfane 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-28 5 → 2026-12-03 5（+0）
+2026-11-28 5 → 2026-12-04 5（+0）
 
 
 ---

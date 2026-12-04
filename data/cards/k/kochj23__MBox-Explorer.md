@@ -1,6 +1,6 @@
 # kochj23/MBox-Explorer
 
-⭐ 10 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kochj23/MBox-Explorer) · [官网](https://github.com/kochj23/MBox-Explorer) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/kochj23/MBox-Explorer) · [官网](https://github.com/kochj23/MBox-Explorer) · 个人维护
 
 **给 macOS 用户的本地邮件归档浏览器：导入、检索与可选 AI 问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kochj23/MBox-Explorer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

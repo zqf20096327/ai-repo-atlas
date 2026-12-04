@@ -40,6 +40,18 @@
 > L3: **721 providers** · 8,759 model IDs · API URLs, env vars, and model names in one place.
 > L11: Ask your AI agent about any provider in this catalog. The MCP server (`all-ai-provider-list-mcp`) gives Cursor, Cla
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "foisalislambd/all-ai-provider-list 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-03 13 → 2026-12-04 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `22008b0980f0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dx-corp/deep-code-reasoning-mcp
 
-⭐ 109 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/dx-corp/deep-code-reasoning-mcp) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dx-corp/deep-code-reasoning-mcp) · 个人维护
 
 **MCP 服务器：让 Claude Code 将复杂代码分析移交给 Gemini 处理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dx-corp/deep-code-reasoning-mcp 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 107 --> 110
     line [108, 109, 109]
 ```
 
-2026-10-31 108 → 2026-12-03 109（+1）
+2026-11-01 108 → 2026-12-04 109（+1）
 
 
 ---

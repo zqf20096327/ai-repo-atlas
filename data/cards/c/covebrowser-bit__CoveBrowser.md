@@ -42,6 +42,18 @@
 > L30: Cove Browser 服务跨境卖家、代运营与运营团队——把 **Amazon / Shopify / Shopee / TikTok Shop** 等平台的每个店铺，做成一套独立浏览器环境。
 > L58: |05|**本地 API**|本机 JSON API，启动后返回 CDP，对接自动化链路|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "covebrowser-bit/CoveBrowser 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `c85a682d6966` · [字段定义](../../DATASET.md)*

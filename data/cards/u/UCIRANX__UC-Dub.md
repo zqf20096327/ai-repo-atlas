@@ -1,6 +1,6 @@
 # UCIRANX/UC-Dub
 
-⭐ 8 · Kotlin · 推送 2026-11-08 · [GitHub](https://github.com/UCIRANX/UC-Dub) · [官网](https://t.me/UCIRANIR) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **安卓端 Gemini Live 实时翻译配音：手机内音频配波斯语字幕**
 

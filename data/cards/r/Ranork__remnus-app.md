@@ -1,6 +1,6 @@
 # Ranork/remnus-app
 
-⭐ 76 · TypeScript · AGPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/Ranork/remnus-app) · [官网](https://remnus.com) · 个人维护
+⭐ 76 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Ranork/remnus-app) · [官网](https://remnus.com) · 个人维护
 
 **人与 AI agent 协作的 MCP 原生工作区：页面/数据库/看板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ranork/remnus-app 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-04"]
     y-axis "stars" 71 --> 77
     line [74, 72, 75, 76, 76]
 ```
 
-2026-10-31 74 → 2026-12-03 76（+2）
+2026-11-01 74 → 2026-12-04 76（+2）
 
 
 ---

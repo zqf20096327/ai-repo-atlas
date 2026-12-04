@@ -1,6 +1,6 @@
 # yeyupiaoling/Whisper-Finetune
 
-⭐ 1,222 · C · Apache-2.0 · 推送 2026-05-08 · [GitHub](https://github.com/yeyupiaoling/Whisper-Finetune) · 个人维护 · 中文 README
+⭐ 1,221 · C · Apache-2.0 · 推送 2026-05-08 · [GitHub](https://github.com/yeyupiaoling/Whisper-Finetune) · 个人维护 · 中文 README
 
 **Whisper 语音识别模型 Lora 微调与多端部署工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yeyupiaoling/Whisper-Finetune 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-11-21", "2026-12-04"]
     y-axis "stars" 1220 --> 1224
-    line [1221, 1222, 1223, 1222, 1222]
+    line [1221, 1222, 1223, 1222, 1221]
 ```
 
-2026-10-31 1,221 → 2026-12-03 1,222（+1）
+2026-11-01 1,221 → 2026-12-04 1,221（+0）
 
 
 ---

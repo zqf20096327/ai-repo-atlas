@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EC-DIGIT-CSIRC/openai-cti-summarizer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-10-31 59 → 2026-12-03 59（+0）
+2026-11-01 59 → 2026-12-04 59（+0）
 
 
 ---

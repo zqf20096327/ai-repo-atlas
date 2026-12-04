@@ -1,6 +1,6 @@
 # YusifMurad/ClipPulse-AI
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/YusifMurad/ClipPulse-AI) · [官网](https://yusifmurad.github.io/ClipPulse-AI/) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/YusifMurad/ClipPulse-AI) · [官网](https://yusifmurad.github.io/ClipPulse-AI/) · 个人维护
 
 **本地自托管的长视频 AI 切片工具，生成 9:16 竖屏短视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YusifMurad/ClipPulse-AI 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 12（-1）
 
 
 ---

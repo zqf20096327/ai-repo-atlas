@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shredEngineer/Archive-Agent 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "shredEngineer/Archive-Agent 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 62 --> 65
-    line [63, 64]
+    line [63, 64, 64]
 ```
 
-2026-10-31 63 → 2026-12-03 64（+1）
+2026-11-01 63 → 2026-12-04 64（+1）
 
 
 ---

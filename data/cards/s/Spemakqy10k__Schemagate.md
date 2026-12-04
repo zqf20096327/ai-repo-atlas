@@ -42,6 +42,18 @@
 > L161: itself never calls a model (BM25 plus a hashed embedder, offline,
 > L196: pip install schemagate
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Spemakqy10k/Schemagate 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-03 38 → 2026-12-04 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `3be35d0f06ea` · [字段定义](../../DATASET.md)*

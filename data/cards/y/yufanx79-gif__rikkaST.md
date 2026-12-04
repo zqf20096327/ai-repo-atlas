@@ -1,6 +1,6 @@
 # yufanx79-gif/rikkaST
 
-⭐ 25 · Kotlin · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yufanx79-gif/rikkaST) · 个人维护 · 中文 README
+⭐ 26 · Kotlin · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yufanx79-gif/rikkaST) · 个人维护 · 中文 README
 
 **面向 Android 用户的酒馆角色扮演聊天客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yufanx79-gif/rikkaST 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 18 --> 26
-    line [19, 20, 21, 22, 25]
+    title "yufanx79-gif/rikkaST 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 18 --> 27
+    line [19, 20, 21, 22, 25, 26]
 ```
 
-2026-11-25 19 → 2026-12-03 25（+6）
+2026-11-25 19 → 2026-12-04 26（+7）
 
 
 ---

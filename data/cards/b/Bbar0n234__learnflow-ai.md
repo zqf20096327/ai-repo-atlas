@@ -1,6 +1,6 @@
 # Bbar0n234/learnflow-ai
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Bbar0n234/learnflow-ai) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Bbar0n234/learnflow-ai) · 个人维护
 
 **面向教师与演讲者的自托管 AI 教学材料生成工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Bbar0n234/learnflow-ai 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-10-31 35 → 2026-12-03 35（+0）
+2026-11-01 35 → 2026-12-04 36（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # oss-invisible/dots
 
-⭐ 65 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/oss-invisible/dots) · [官网](https://github.com/feder-cr/invisible_dots/blob/main/docs/guide.md) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/oss-invisible/dots) · [官网](https://github.com/feder-cr/invisible_dots/blob/main/docs/guide.md) · 个人维护
 
 **自托管反检测 AI 浏览器代理，替用户长期操作电脑任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oss-invisible/dots 星数(近 12 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 48 --> 66
-    line [49, 53, 54, 55, 56, 57, 58, 59, 62, 63, 65, 65]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 48 --> 67
+    line [49, 53, 54, 55, 56, 57, 58, 59, 62, 63, 65, 66]
 ```
 
-2026-11-13 49 → 2026-12-03 65（+16）
+2026-11-13 49 → 2026-12-04 66（+17）
 
 
 ---

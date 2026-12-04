@@ -1,6 +1,6 @@
 # ccmdi/geobench
 
-⭐ 67 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ccmdi/geobench) · [官网](https://geobench.org) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/ccmdi/geobench) · [官网](https://geobench.org) · 个人维护
 
 **评测 LLM 图像地理定位能力的 GeoGuessr 基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ccmdi/geobench 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 65, 66, 67, 67]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 64 --> 69
+    line [65, 66, 65, 66, 67, 68]
 ```
 
-2026-10-31 65 → 2026-12-03 67（+2）
+2026-11-01 65 → 2026-12-04 68（+3）
 
 
 ---

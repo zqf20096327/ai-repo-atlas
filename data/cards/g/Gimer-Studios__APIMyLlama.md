@@ -44,13 +44,13 @@ Node.js 服务器应用，运行在 Ollama 之前作为接口层：通过 genera
 
 ```mermaid
 xychart-beta
-    title "Gimer-Studios/APIMyLlama 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "Gimer-Studios/APIMyLlama 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 203 --> 206
-    line [204, 205]
+    line [204, 205, 205]
 ```
 
-2026-10-31 204 → 2026-12-03 205（+1）
+2026-11-01 204 → 2026-12-04 205（+1）
 
 
 ---

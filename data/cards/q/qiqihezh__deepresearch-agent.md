@@ -1,6 +1,6 @@
 # qiqihezh/deepresearch-agent
 
-⭐ 185 · Python · 推送 2026-05-11 · [GitHub](https://github.com/qiqihezh/deepresearch-agent) · 个人维护 · 中文 README
+⭐ 186 · Python · 推送 2026-05-11 · [GitHub](https://github.com/qiqihezh/deepresearch-agent) · 个人维护 · 中文 README
 
 **面向复杂研究任务的深度研究 Agent 系统，自动产出带引用研究报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qiqihezh/deepresearch-agent 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 168 --> 186
-    line [173, 169, 178, 180, 181, 183, 184, 185]
+    title "qiqihezh/deepresearch-agent 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-27", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 168 --> 187
+    line [173, 169, 178, 180, 181, 183, 184, 185, 186]
 ```
 
-2026-10-31 173 → 2026-12-03 185（+12）
+2026-11-01 173 → 2026-12-04 186（+13）
 
 
 ---

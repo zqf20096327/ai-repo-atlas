@@ -1,6 +1,6 @@
 # brettr2301/hunyuan3d-2-webui
 
-⭐ 171 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/brettr2301/hunyuan3d-2-webui) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Windows 用户打包的 Hunyuan3D-2 3D 生成便携整合包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

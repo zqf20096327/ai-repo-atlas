@@ -1,6 +1,6 @@
 # nullstacks/kilo-gateway
 
-⭐ 3 · Python · 推送 2026-10-20 · [GitHub](https://github.com/nullstacks/kilo-gateway) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 Kilo 免费模型暴露为 OpenAI/Anthropic 兼容端点的无密钥网关**
 

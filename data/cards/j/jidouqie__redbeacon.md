@@ -1,6 +1,6 @@
 # jidouqie/redbeacon
 
-⭐ 255 · Shell · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/jidouqie/redbeacon) · [官网](https://bytestaff.jiomig.com/market/redbeacon) · 组织维护 · 中文 README
+⭐ 254 · Shell · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/jidouqie/redbeacon) · [官网](https://bytestaff.jiomig.com/market/redbeacon) · 组织维护 · 中文 README
 
 **小红书运营数字员工：定位、选题、生成、审稿、发布全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jidouqie/redbeacon 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 253 --> 263
-    line [260, 262, 257, 254, 255, 254, 255]
+    line [262, 257, 254, 255, 254, 255, 254]
 ```
 
-2026-10-31 260 → 2026-12-03 255（-5）
+2026-11-01 262 → 2026-12-04 254（-8）
 
 
 ---

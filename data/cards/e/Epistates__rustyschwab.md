@@ -40,6 +40,18 @@
 > L3: An unofficial Rust SDK, Python package and MCP server for the Charles Schwab Trader and Market Data APIs, built for 
 > L16: |`rustyschwab-mcp`|LLM agents: an MCP server with 40 tools over the SDK, behind per-principal policy, approvals and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Epistates/rustyschwab 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `815bd113bc75` · [字段定义](../../DATASET.md)*

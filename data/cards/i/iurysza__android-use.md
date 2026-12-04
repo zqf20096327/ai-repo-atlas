@@ -1,6 +1,6 @@
 # iurysza/android-use
 
-⭐ 23 · TypeScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/iurysza/android-use) · [官网](https://github.com/iurysza/android-use) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/iurysza/android-use) · [官网](https://github.com/iurysza/android-use) · 个人维护
 
 **ADB 语义封装 CLI，供 agent 结构化操控 Android 设备**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iurysza/android-use 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-10-31 21 → 2026-12-03 23（+2）
+2026-11-01 21 → 2026-12-04 24（+3）
 
 
 ---

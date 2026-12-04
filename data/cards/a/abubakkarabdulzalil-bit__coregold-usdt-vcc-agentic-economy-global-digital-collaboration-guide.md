@@ -1,6 +1,6 @@
 # abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide
 
-⭐ 58 · 推送 2026-11-28 · [GitHub](https://github.com/abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 73 · 推送 2026-11-28 · [GitHub](https://github.com/abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向个人与小团队的虚拟卡开通与绑定操作指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 7 --> 62
-    line [11, 27, 58]
+    title "abubakkarabdulzalil-bit/coregold-usdt-vcc-agentic-economy-global-digital-collaboration-guide 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 79
+    line [11, 27, 58, 73]
 ```
 
-2026-11-29 11 → 2026-12-03 58（+47）
+2026-11-29 11 → 2026-12-04 73（+62）
 
 
 ---

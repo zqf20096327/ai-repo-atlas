@@ -42,6 +42,18 @@
 > L24: 它内置一套“因果优先、证据循环”的工程化写作方法。它不是提示词合集，而是一台把**故事状态**当作账本维护的编译器：每个场景都是一次状态事务，只有通过 QC 才允许提交，失败不会污染整个故事。
 > L58: 这是一个标准 Skill 包，可作为 Claude Code / DeepSeek Harness 等 Agent 的技能加载：把本目录放进对应平台的 `skills/` 目录，或直接让 Agent 读取 `SKILL.md` 作
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YanKaFei/kitten-punch-screenwriting 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `5fc0f8583960` · [字段定义](../../DATASET.md)*

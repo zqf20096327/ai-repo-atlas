@@ -44,12 +44,12 @@ biolab 维护的 Orange 3 教育扩展插件（add-on），提供一组教学用
 ```mermaid
 xychart-beta
     title "biolab/orange3-educational 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 27（+0）
 
 
 ---

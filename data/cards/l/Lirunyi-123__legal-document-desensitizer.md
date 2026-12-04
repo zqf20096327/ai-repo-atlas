@@ -1,6 +1,6 @@
 # Lirunyi-123/legal-document-desensitizer
 
-⭐ 11 · Python · 推送 2026-09-01 · [GitHub](https://github.com/Lirunyi-123/legal-document-desensitizer) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-09-01 · [GitHub](https://github.com/Lirunyi-123/legal-document-desensitizer) · 个人维护 · 中文 README
 
 **面向中国律师的法律文书本地脱敏与可还原工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lirunyi-123/legal-document-desensitizer 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-26 10 → 2026-12-03 11（+1）
+2026-11-26 10 → 2026-12-04 12（+2）
 
 
 ---

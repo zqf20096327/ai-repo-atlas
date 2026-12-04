@@ -1,6 +1,6 @@
 # artosku/video-3d-kit
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/artosku/video-3d-kit) · 个人维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/artosku/video-3d-kit) · 个人维护 · 中文 README
 
 **给 AI agent 装上 /video-3d 命令，一句话生成双角色配音 3D 短视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "artosku/video-3d-kit 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 4 --> 17
-    line [8, 9, 5, 13, 15, 16, 16]
+    title "artosku/video-3d-kit 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 4 --> 18
+    line [9, 5, 13, 15, 16, 17]
 ```
 
-2026-10-31 8 → 2026-12-03 16（+8）
+2026-11-01 9 → 2026-12-04 17（+8）
 
 
 ---

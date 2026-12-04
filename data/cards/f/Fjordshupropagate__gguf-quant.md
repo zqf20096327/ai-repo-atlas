@@ -1,6 +1,6 @@
 # Fjordshupropagate/gguf-quant
 
-⭐ 3 · C# · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Fjordshupropagate/gguf-quant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 桌面 GUI：把 LLM 量化并转换为 GGUF 格式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

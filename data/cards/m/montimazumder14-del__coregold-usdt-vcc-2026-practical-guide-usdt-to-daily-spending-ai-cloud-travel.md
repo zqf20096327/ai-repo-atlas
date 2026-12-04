@@ -1,6 +1,6 @@
 # montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel
 
-⭐ 19 · 推送 2026-12-01 · [GitHub](https://github.com/montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 34 · 推送 2026-12-01 · [GitHub](https://github.com/montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向持币用户的 USDT 充值虚拟卡消费场景使用指南**
 
@@ -39,6 +39,18 @@
 
 > L3: # ⚡ 手里有 USDT，如何直接用于日常消费？2026 年 CoreGold 虚拟卡六大场景实用指南
 > L7: 这张 **CoreGold**“2026 年 U 卡实用指南”海报把核心思路讲得很透：**通过 USDT（TRC20）充值接入美国虚拟卡（Visa / Mastercard），按需挑选不同卡段，覆盖工作算力与日常生活六大高频场景，并
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 18 --> 35
+    line [19, 34]
+```
+
+2026-12-03 19 → 2026-12-04 34（+15）
 
 
 ---

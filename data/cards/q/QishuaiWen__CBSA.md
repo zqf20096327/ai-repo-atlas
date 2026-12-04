@@ -41,6 +41,18 @@ NeurIPS 2025 Spotlight 论文 CBSA（Contract-and-Broadcast Self-Attention）的
 > L9: Our CBSA is an inherently interpretable and efficient self-attention mechanism that offers the following advantages:
 > L33: the CBT (Contract-and-Broadcast Transformer) models for image classification are built upon our CBSA and trained on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QishuaiWen/CBSA 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-03 37 → 2026-12-04 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `d077d8df67b7` · [字段定义](../../DATASET.md)*

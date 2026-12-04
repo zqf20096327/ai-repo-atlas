@@ -1,6 +1,6 @@
 # BestAIApps/Bootstra-AI-App
 
-⭐ 39 · MIT · 推送 2026-01-13 · [GitHub](https://github.com/BestAIApps/Bootstra-AI-App) · 组织维护
+⭐ 40 · MIT · 推送 2026-01-13 · [GitHub](https://github.com/BestAIApps/Bootstra-AI-App) · 组织维护
 
 **面向 iOS 用户的 AI 越狱工具下载与提示词集合页面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BestAIApps/Bootstra-AI-App 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 37, 38, 39, 39]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 37, 38, 39, 40]
 ```
 
-2026-10-31 37 → 2026-12-03 39（+2）
+2026-11-01 37 → 2026-12-04 40（+3）
 
 
 ---

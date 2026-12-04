@@ -1,6 +1,6 @@
 # vkustech/vkusvill-mcp-server-manifest
 
-⭐ 40 · 推送 2026-10-23 · [GitHub](https://github.com/vkustech/vkusvill-mcp-server-manifest) · 组织维护
+⭐ 41 · 推送 2026-10-23 · [GitHub](https://github.com/vkustech/vkusvill-mcp-server-manifest) · 组织维护
 
 **ВкусВилл 官方购物 MCP 服务器，供 AI 助手代选代购食品**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vkustech/vkusvill-mcp-server-manifest 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 18 --> 42
-    line [20, 21, 28, 31, 32, 33, 35, 37, 38, 39, 40]
+    title "vkustech/vkusvill-mcp-server-manifest 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 18 --> 43
+    line [20, 21, 28, 31, 32, 33, 35, 37, 38, 39, 40, 41]
 ```
 
-2026-10-31 20 → 2026-12-03 40（+20）
+2026-10-31 20 → 2026-12-04 41（+21）
 
 
 ---

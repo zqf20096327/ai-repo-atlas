@@ -45,12 +45,12 @@ Georgia Tech 团队的研究项目（ISWC 2023 Best Paper Honorable Mention、IM
 ```mermaid
 xychart-beta
     title "ZikangLeng/IMUGPT 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-10-31 51 → 2026-12-03 51（+0）
+2026-11-01 51 → 2026-12-04 51（+0）
 
 
 ---

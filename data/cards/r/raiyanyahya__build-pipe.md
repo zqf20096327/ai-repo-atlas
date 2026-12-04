@@ -1,6 +1,6 @@
 # raiyanyahya/build-pipe
 
-⭐ 22 · JavaScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/raiyanyahya/build-pipe) · [官网](https://buildpipe.com) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/raiyanyahya/build-pipe) · [官网](https://buildpipe.com) · 个人维护
 
 **本地优先的桌面流水线自动化应用，供开发者编排含 AI 调用的多步工作流**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，供开发者可视化编排与运行多步工作流（�
 ```mermaid
 xychart-beta
     title "raiyanyahya/build-pipe 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 23（+1）
 
 
 ---

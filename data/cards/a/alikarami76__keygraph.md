@@ -1,6 +1,6 @@
 # alikarami76/keygraph
 
-⭐ 4 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/alikarami76/keygraph) · [官网](https://github.com/alikarami76/keygraph#readme) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/alikarami76/keygraph) · [官网](https://github.com/alikarami76/keygraph#readme) · 个人维护
 
 **为 SQL/数据分析 agent 提供数据库 schema 地图，避免 join 重复计数**
 
@@ -46,12 +46,12 @@ keygraph 读取数据库元数据（键、索引、外键、粒度、状态码�
 ```mermaid
 xychart-beta
     title "alikarami76/keygraph 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-08 3 → 2026-12-03 4（+1）
+2026-11-08 3 → 2026-12-04 5（+2）
 
 
 ---

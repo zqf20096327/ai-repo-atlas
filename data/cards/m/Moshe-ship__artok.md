@@ -1,6 +1,6 @@
 # Moshe-ship/artok
 
-⭐ 14 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/Moshe-ship/artok) · [官网](https://moshe-ship.github.io/artok/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/Moshe-ship/artok) · [官网](https://moshe-ship.github.io/artok/) · 个人维护
 
 **阿拉伯语 Token 税计算器：对比 18 种 LLM 分词器的成本差异**
 
@@ -47,12 +47,12 @@ Python CLI 工具，面向构建阿拉伯语 AI 产品的开发者：对同一�
 ```mermaid
 xychart-beta
     title "Moshe-ship/artok 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 15（+1）
 
 
 ---

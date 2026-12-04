@@ -1,6 +1,6 @@
 # alaesic/deeproulette
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/alaesic/deeproulette) · 个人维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-04-03 · [GitHub](https://github.com/alaesic/deeproulette) · 个人维护
 
 **轮盘赌结果预测器：Transformer+BiLSTM 实时预测下注**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alaesic/deeproulette 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-11-23", "2026-12-04"]
     y-axis "stars" 47 --> 51
-    line [48, 49, 50, 50]
+    line [48, 49, 50, 49]
 ```
 
-2026-10-31 48 → 2026-12-03 50（+2）
+2026-11-01 48 → 2026-12-04 49（+1）
 
 
 ---

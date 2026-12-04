@@ -1,6 +1,6 @@
 # banitsriram/git-coord
 
-⭐ 6 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/banitsriram/git-coord) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/banitsriram/git-coord) · 个人维护
 
 **让多个 AI 编码代理在同一仓库协作而不互相覆盖的 git 协调工具**
 
@@ -41,6 +41,18 @@ git-coord 在同一仓库内协调多个 AI 编码代理的文件编辑：通过
 > L21: **git-coord makes that collision impossible.** Every file has one owner at a time. Everyone else waits in a fair
 > L109: 1. **The `coord` branch.** git-coord keeps a small `coord` branch with who holds what, who's waiting, the task
 > L113: 3. **Hooks in each tool** check edits before they happen and pass on notices: your turn, someone's waiting, a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "banitsriram/git-coord 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-03 6 → 2026-12-04 6（+0）
 
 
 ---

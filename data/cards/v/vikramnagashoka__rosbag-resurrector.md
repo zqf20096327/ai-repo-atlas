@@ -1,6 +1,6 @@
 # vikramnagashoka/rosbag-resurrector
 
-⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vikramnagashoka/rosbag-resurrector) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vikramnagashoka/rosbag-resurrector) · 个人维护
 
 **ROS 2 rosbag 数据的 pandas 式分析与语义检索工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vikramnagashoka/rosbag-resurrector 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 24 --> 27
     line [26, 25, 26, 26]
 ```
 
-2026-10-31 26 → 2026-12-03 26（+0）
+2026-11-01 26 → 2026-12-04 26（+0）
 
 
 ---

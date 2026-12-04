@@ -1,6 +1,6 @@
 # yincongcyincong/mcp-client-go
 
-⭐ 150 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/yincongcyincong/mcp-client-go) · 个人维护 · 中文 README
+⭐ 149 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/yincongcyincong/mcp-client-go) · 个人维护 · 中文 README
 
 **Go 语言的 MCP 客户端库：统一注册并调用多个 MCP 服务**
 
@@ -46,12 +46,12 @@ Golang 编写的 Model Context Protocol (MCP) 客户端库：开发者以统一 
 ```mermaid
 xychart-beta
     title "yincongcyincong/mcp-client-go 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-03"]
-    y-axis "stars" 149 --> 151
-    line [150, 150]
+    x-axis ["2026-11-12", "2026-12-04"]
+    y-axis "stars" 148 --> 151
+    line [150, 149]
 ```
 
-2026-11-12 150 → 2026-12-03 150（+0）
+2026-11-12 150 → 2026-12-04 149（-1）
 
 
 ---

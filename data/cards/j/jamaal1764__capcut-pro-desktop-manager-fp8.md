@@ -1,6 +1,6 @@
 # jamaal1764/capcut-pro-desktop-manager-fp8
 
-⭐ 153 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jamaal1764/capcut-pro-desktop-manager-fp8) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jamaal1764/capcut-pro-desktop-manager-fp8) · [官网](https://befreg.com.py/channel.php?rel=capcut-pro-desktop-manager-fp8) · 个人维护
 
 **给 Windows 用户的便携式本地量化模型推理运行环境**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jamaal1764/capcut-pro-desktop-manager-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 152 --> 163
-    line [162, 153]
+    title "jamaal1764/capcut-pro-desktop-manager-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 66 --> 170
+    line [162, 153, 74]
 ```
 
-2026-12-02 162 → 2026-12-03 153（-9）
+2026-12-02 162 → 2026-12-04 74（-88）
 
 
 ---

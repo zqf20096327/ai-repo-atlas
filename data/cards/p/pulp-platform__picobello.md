@@ -1,6 +1,6 @@
 # pulp-platform/picobello
 
-⭐ 19 · C · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/pulp-platform/picobello) · 组织维护
+⭐ 20 · C · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/pulp-platform/picobello) · 组织维护
 
 **面向 AI/ML 加速的开源硬件研究平台（RISC-V/NoC）**
 
@@ -44,12 +44,12 @@ PULP 项目（ETH Zurich 与博洛尼亚大学合作）下的开源研究平台�
 ```mermaid
 xychart-beta
     title "pulp-platform/picobello 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-31 19 → 2026-12-03 19（+0）
+2026-11-01 19 → 2026-12-04 20（+1）
 
 
 ---

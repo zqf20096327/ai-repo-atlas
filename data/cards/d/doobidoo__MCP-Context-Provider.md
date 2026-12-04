@@ -44,13 +44,13 @@ TypeScript 实现的静态 MCP 服务器，向 Claude Desktop 与 Claude Code �
 
 ```mermaid
 xychart-beta
-    title "doobidoo/MCP-Context-Provider 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-12-03"]
+    title "doobidoo/MCP-Context-Provider 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 29 --> 33
-    line [31, 30, 31, 32]
+    line [31, 30, 31, 32, 32]
 ```
 
-2026-10-31 31 → 2026-12-03 32（+1）
+2026-11-01 31 → 2026-12-04 32（+1）
 
 
 ---

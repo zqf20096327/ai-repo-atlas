@@ -1,6 +1,6 @@
 # melgarafael/youtube-growth
 
-⭐ 20 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/melgarafael/youtube-growth) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/melgarafael/youtube-growth) · 个人维护
 
 **终端里运行的 YouTube 增长 AI 代理插件，读取自有频道数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "melgarafael/youtube-growth 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    line [19, 20, 19]
 ```
 
-2026-10-31 19 → 2026-12-03 20（+1）
+2026-11-01 19 → 2026-12-04 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Dicklesworthstone/franken_whisper
 
-⭐ 98 · Rust · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
+⭐ 98 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
 **Rust ASR 编排工具：统一多 Whisper 后端，agent 友好流式输出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/franken_whisper 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-12-04"]
     y-axis "stars" 92 --> 99
     line [93, 94, 95, 96, 97, 98, 98]
 ```
 
-2026-10-31 93 → 2026-12-03 98（+5）
+2026-11-01 93 → 2026-12-04 98（+5）
 
 
 ---

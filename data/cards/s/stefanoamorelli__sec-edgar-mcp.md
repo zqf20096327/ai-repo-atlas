@@ -1,6 +1,6 @@
 # stefanoamorelli/sec-edgar-mcp
 
-⭐ 390 · Python · AGPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/stefanoamorelli/sec-edgar-mcp) · [官网](https://sec-edgar-mcp.amorelli.tech/) · 个人维护
+⭐ 391 · Python · AGPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/stefanoamorelli/sec-edgar-mcp) · [官网](https://sec-edgar-mcp.amorelli.tech/) · 个人维护
 
 **供 AI 助手访问 SEC EDGAR 财务数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stefanoamorelli/sec-edgar-mcp 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 373 --> 391
-    line [382, 383, 374, 386, 387, 386, 387, 388, 389, 390, 390]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 373 --> 392
+    line [382, 383, 374, 386, 387, 386, 387, 388, 389, 390, 391]
 ```
 
-2026-10-31 382 → 2026-12-03 390（+8）
+2026-11-01 382 → 2026-12-04 391（+9）
 
 
 ---

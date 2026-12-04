@@ -1,6 +1,6 @@
 # myunwang/LLMPET
 
-⭐ 131 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/myunwang/LLMPET) · 个人维护 · 中文 README
+⭐ 132 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/myunwang/LLMPET) · 个人维护 · 中文 README
 
 **盯 Claude Code/Codex/dsh 状态的桌宠工作台，供开发者监看授权与用量**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "myunwang/LLMPET 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 123 --> 132
-    line [129, 124, 130, 131, 130, 131, 131]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 123 --> 133
+    line [129, 124, 130, 131, 130, 131, 132]
 ```
 
-2026-10-31 129 → 2026-12-03 131（+2）
+2026-11-01 129 → 2026-12-04 132（+3）
 
 
 ---

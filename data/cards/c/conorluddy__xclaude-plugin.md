@@ -1,6 +1,6 @@
 # conorluddy/xclaude-plugin
 
-⭐ 188 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/conorluddy/xclaude-plugin) · 个人维护
+⭐ 189 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/conorluddy/xclaude-plugin) · 个人维护
 
 **Claude Code 的模块化 iOS 开发 MCP 插件（已停止维护）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "conorluddy/xclaude-plugin 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 185 --> 189
-    line [186, 187, 188, 187, 188, 188]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 185 --> 190
+    line [186, 187, 188, 187, 188, 189]
 ```
 
-2026-10-31 186 → 2026-12-03 188（+2）
+2026-11-01 186 → 2026-12-04 189（+3）
 
 
 ---

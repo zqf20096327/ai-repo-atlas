@@ -1,6 +1,6 @@
 # ghvinashvili/specagent
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/ghvinashvili/specagent) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ghvinashvili/specagent) · 个人维护
 
 **给多包软件工程的多 Claude Code 会话流水线项目模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ghvinashvili/specagent 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-12-03"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-12-04"]
     y-axis "stars" 5 --> 9
     line [6, 7, 8, 8]
 ```
 
-2026-11-02 6 → 2026-12-03 8（+2）
+2026-11-02 6 → 2026-12-04 8（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # YanNyeinHtet/EggLab
 
-⭐ 85 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/YanNyeinHtet/EggLab) · [官网](https://github.com/YanNyeinHtet/EggLab/releases/latest) · 个人维护
+⭐ 85 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/YanNyeinHtet/EggLab) · [官网](https://github.com/YanNyeinHtet/EggLab/releases/latest) · 个人维护
 
 **Windows 本地 AI 图像生成与编辑，驱动 PhotoCraft 的设计代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YanNyeinHtet/EggLab 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
+    title "YanNyeinHtet/EggLab 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04"]
     y-axis "stars" 49 --> 88
-    line [52, 68, 72, 79, 83, 84, 85]
+    line [52, 68, 72, 79, 83, 84, 85, 85]
 ```
 
-2026-11-20 52 → 2026-12-03 85（+33）
+2026-11-20 52 → 2026-12-04 85（+33）
 
 
 ---

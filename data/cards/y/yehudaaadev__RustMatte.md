@@ -1,6 +1,6 @@
 # yehudaaadev/RustMatte
 
-⭐ 50 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yehudaaadev/RustMatte) · 个人维护
+⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yehudaaadev/RustMatte) · 个人维护
 
 **本地离线的 AI 图片背景移除桌面应用与 CLI**
 
@@ -39,6 +39,18 @@
 
 > L5: Offline, privacy-first AI background remover for desktop and CLI, built with a Rust core and ONNX Runtime.
 > L17: RustMatte removes image backgrounds locally on your device. No accounts, no cloud uploads, no analytics, and no tel
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yehudaaadev/RustMatte 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 49 --> 54
+    line [50, 53]
+```
+
+2026-12-03 50 → 2026-12-04 53（+3）
 
 
 ---

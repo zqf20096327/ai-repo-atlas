@@ -1,6 +1,6 @@
 # netresearch/security-audit-skill
 
-⭐ 58 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/netresearch/security-audit-skill) · 组织维护
+⭐ 58 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/netresearch/security-audit-skill) · 组织维护
 
 **给 AI 编程代理用的 PHP 安全审计技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "netresearch/security-audit-skill 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
+    title "netresearch/security-audit-skill 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 47 --> 59
-    line [51, 52, 48, 52, 53, 54, 55, 56, 58]
+    line [51, 52, 48, 52, 53, 54, 55, 56, 58, 58]
 ```
 
-2026-10-31 51 → 2026-12-03 58（+7）
+2026-11-01 51 → 2026-12-04 58（+7）
 
 
 ---

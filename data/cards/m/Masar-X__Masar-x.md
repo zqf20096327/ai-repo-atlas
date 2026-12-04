@@ -1,6 +1,6 @@
 # Masar-X/Masar-x
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Masar-X/Masar-x) · [官网](https://masarx.vercel.app) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Masar-X/Masar-x) · [官网](https://masarx.vercel.app) · 组织维护 · 中文 README
 
 **面向大学生的双语 AI 学习平台：资料、测验与 AI 辅导**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Masar-X/Masar-x 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-04"]
     y-axis "stars" 11 --> 22
     line [12, 14, 15, 18, 21, 21]
 ```
 
-2026-11-20 12 → 2026-12-03 21（+9）
+2026-11-20 12 → 2026-12-04 21（+9）
 
 
 ---

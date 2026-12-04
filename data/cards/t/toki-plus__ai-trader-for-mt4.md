@@ -1,6 +1,6 @@
 # toki-plus/ai-trader-for-mt4
 
-⭐ 30 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/toki-plus/ai-trader-for-mt4) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-08-08 · [GitHub](https://github.com/toki-plus/ai-trader-for-mt4) · 个人维护 · 中文 README
 
 **将 LLM 接入 MetaTrader 4 的 AI 交易研究与执行框架**
 
@@ -45,12 +45,12 @@ Python 桌面应用（PyQt5 GUI），通过 MQL4/Files 目录的 .txt 文件桥�
 ```mermaid
 xychart-beta
     title "toki-plus/ai-trader-for-mt4 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-10-31 29 → 2026-12-03 30（+1）
+2026-11-01 29 → 2026-12-04 31（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # XTmingyue/harnessNovel
 
-⭐ 212 · Python · GPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/XTmingyue/harnessNovel) · [官网](https://mp.weixin.qq.com/s/_GIBLfxKKc6VyMdx9oWhwA) · 个人维护 · 中文 README
+⭐ 216 · Python · GPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/XTmingyue/harnessNovel) · [官网](https://mp.weixin.qq.com/s/_GIBLfxKKc6VyMdx9oWhwA) · 个人维护 · 中文 README
 
 **面向网文作者的「拆书+仿写」长篇小说自动化写作 AI Agent**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "XTmingyue/harnessNovel 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 196 --> 213
-    line [200, 197, 203, 205, 206, 207, 209, 208, 209, 211, 212]
+    title "XTmingyue/harnessNovel 星数(近 12 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 196 --> 217
+    line [200, 197, 203, 205, 206, 207, 209, 208, 209, 211, 212, 216]
 ```
 
-2026-10-31 200 → 2026-12-03 212（+12）
+2026-11-01 200 → 2026-12-04 216（+16）
 
 
 ---

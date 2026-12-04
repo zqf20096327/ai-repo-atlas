@@ -45,13 +45,13 @@ TrustGen/TrustEval 是面向生成式基础模型（LLM/VLM/T2I）的可信度�
 
 ```mermaid
 xychart-beta
-    title "TrustGen/TrustEval-toolkit 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "TrustGen/TrustEval-toolkit 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 135 --> 138
-    line [136, 137]
+    line [136, 137, 137]
 ```
 
-2026-10-31 136 → 2026-12-03 137（+1）
+2026-11-01 136 → 2026-12-04 137（+1）
 
 
 ---

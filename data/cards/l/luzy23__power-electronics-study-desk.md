@@ -1,6 +1,6 @@
 # luzy23/power-electronics-study-desk
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/luzy23/power-electronics-study-desk) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/luzy23/power-electronics-study-desk) · 个人维护 · 中文 README
 
 **电力电子教材的本地 AI 学习工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luzy23/power-electronics-study-desk 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-12-03"]
+    x-axis ["2026-11-10", "2026-11-18", "2026-12-04"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-10 5 → 2026-12-03 6（+1）
+2026-11-10 5 → 2026-12-04 6（+1）
 
 
 ---

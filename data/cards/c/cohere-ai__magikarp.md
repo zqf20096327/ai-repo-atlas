@@ -1,6 +1,6 @@
 # cohere-ai/magikarp
 
-⭐ 191 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/cohere-ai/magikarp) · [官网](https://arxiv.org/abs/2405.05417) · 组织维护
+⭐ 192 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/cohere-ai/magikarp) · [官网](https://arxiv.org/abs/2405.05417) · 组织维护
 
 **检测大模型中欠训练 token 的论文代码与结果集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cohere-ai/magikarp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 190 --> 192
-    line [191, 191]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 190 --> 193
+    line [191, 192]
 ```
 
-2026-10-31 191 → 2026-12-03 191（+0）
+2026-11-01 191 → 2026-12-04 192（+1）
 
 
 ---

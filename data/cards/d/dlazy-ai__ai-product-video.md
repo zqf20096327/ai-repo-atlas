@@ -1,6 +1,6 @@
 # dlazy-ai/ai-product-video
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/dlazy-ai/ai-product-video) · 组织维护 · 中文 README
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/dlazy-ai/ai-product-video) · 组织维护 · 中文 README
 
 **面向 Claude Code/Codex 的产品宣传片制作技能库（152 镜头卡）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dlazy-ai/ai-product-video 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 21 --> 32
-    line [24, 22, 25, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 21 --> 33
+    line [24, 22, 25, 28, 29, 30, 31, 32]
 ```
 
-2026-10-31 24 → 2026-12-03 31（+7）
+2026-11-01 24 → 2026-12-04 32（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # ay-bh/chat-history
 
-⭐ 15 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ay-bh/chat-history) · [官网](https://crates.io/crates/chat-history) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ay-bh/chat-history) · [官网](https://crates.io/crates/chat-history) · 个人维护
 
 **供 AI agent 检索 Claude Code/Codex/Cursor 对话历史的 CLI**
 
@@ -46,12 +46,12 @@ Rust 编写的 CLI 工具，读取本机的 Claude Code、OpenAI Codex 与 Curso
 ```mermaid
 xychart-beta
     title "ay-bh/chat-history 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-23", "2026-12-03"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 14, 15, 15]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-23", "2026-12-04"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 14, 15, 16]
 ```
 
-2026-10-31 13 → 2026-12-03 15（+2）
+2026-11-01 13 → 2026-12-04 16（+3）
 
 
 ---

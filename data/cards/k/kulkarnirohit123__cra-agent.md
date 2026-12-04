@@ -1,6 +1,6 @@
 # kulkarnirohit123/cra-agent
 
-⭐ 394 · Python · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/kulkarnirohit123/cra-agent) · 个人维护
+⭐ 392 · Python · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/kulkarnirohit123/cra-agent) · 个人维护
 
 **面向 CRA 合规的自主 agent：扫描提交、分诊漏洞并自动修复**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kulkarnirohit123/cra-agent 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-03"]
-    y-axis "stars" 390 --> 433
-    line [393, 430, 393, 394, 394]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
+    y-axis "stars" 389 --> 433
+    line [393, 430, 393, 394, 392]
 ```
 
-2026-10-31 393 → 2026-12-03 394（+1）
+2026-11-01 393 → 2026-12-04 392（-1）
 
 
 ---

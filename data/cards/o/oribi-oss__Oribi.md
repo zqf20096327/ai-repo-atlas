@@ -1,6 +1,6 @@
 # oribi-oss/Oribi
 
-⭐ 22 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/oribi-oss/Oribi) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/oribi-oss/Oribi) · 组织维护
 
 **为 AI 分析生成 DataFrame 数据画像与结构化上下文的 Python 库**
 
@@ -40,6 +40,18 @@ Oribi 是一个本地运行的 Python 库，对 pandas DataFrame 做画像并输
 > L3: **Give AI a useful picture of your data before it starts analyzing it.**
 > L5: Oribi is an open source Python library that profiles a pandas DataFrame and turns what it finds into structured anal
 > L7: Use that context as a starting point for AI assisted analysis, SQL generation, charting, or your own data exploratio
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oribi-oss/Oribi 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 21 --> 25
+    line [22, 24]
+```
+
+2026-12-03 22 → 2026-12-04 24（+2）
 
 
 ---

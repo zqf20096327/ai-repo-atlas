@@ -1,6 +1,6 @@
 # rsynnot/magic-lists-for-navidrome
 
-⭐ 247 · Python · 推送 2026-11-23 · [GitHub](https://github.com/rsynnot/magic-lists-for-navidrome) · 个人维护
+⭐ 246 · Python · 推送 2026-11-23 · [GitHub](https://github.com/rsynnot/magic-lists-for-navidrome) · 个人维护
 
 **为自托管 Navidrome 音乐库生成 AI 策展播放列表的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rsynnot/magic-lists-for-navidrome 星数(近 6 点)"
-    x-axis ["2026-10-24", "2026-10-28", "2026-11-06", "2026-11-19", "2026-11-20", "2026-12-03"]
+    x-axis ["2026-10-25", "2026-10-28", "2026-11-06", "2026-11-19", "2026-11-20", "2026-12-04"]
     y-axis "stars" 245 --> 249
-    line [247, 248, 247, 246, 247, 247]
+    line [247, 248, 247, 246, 247, 246]
 ```
 
-2026-10-24 247 → 2026-12-03 247（+0）
+2026-10-25 247 → 2026-12-04 246（-1）
 
 
 ---

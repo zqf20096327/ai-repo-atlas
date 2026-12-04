@@ -1,6 +1,6 @@
 # openai/mcpfs
 
-⭐ 49 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openai/mcpfs) · 组织维护
+⭐ 126 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openai/mcpfs) · 组织维护
 
 **把 MCP 服务器挂载为只读文件系统的开发者工具**
 
@@ -39,6 +39,18 @@
 
 > L3: Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux gu
 > L125: - **Tools** are executable Bash scripts. Open one as text to read its name, description, and schemas in comments a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openai/mcpfs 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 42 --> 133
+    line [49, 126]
+```
+
+2026-12-03 49 → 2026-12-04 126（+77）
 
 
 ---

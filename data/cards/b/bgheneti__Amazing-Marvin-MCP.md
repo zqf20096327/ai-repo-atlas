@@ -1,6 +1,6 @@
 # bgheneti/Amazing-Marvin-MCP
 
-⭐ 45 · Python · 推送 2026-06-11 · [GitHub](https://github.com/bgheneti/Amazing-Marvin-MCP) · 个人维护
+⭐ 46 · Python · 推送 2026-06-11 · [GitHub](https://github.com/bgheneti/Amazing-Marvin-MCP) · 个人维护
 
 **让 AI 助手读写 Amazing Marvin 任务数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Python 实现的 Model Context Protocol 服务器，把 Amazing Marvin 任务管
 ```mermaid
 xychart-beta
     title "bgheneti/Amazing-Marvin-MCP 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-10-31 44 → 2026-12-03 45（+1）
+2026-11-01 44 → 2026-12-04 46（+2）
 
 
 ---

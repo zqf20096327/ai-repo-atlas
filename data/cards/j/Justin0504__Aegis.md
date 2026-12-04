@@ -1,6 +1,6 @@
 # Justin0504/Aegis
 
-⭐ 523 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Justin0504/Aegis) · [官网](https://aegistraces.com) · 个人维护
+⭐ 522 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Justin0504/Aegis) · [官网](https://aegistraces.com) · 个人维护
 
 **为 AI agent 提供执行前策略拦截与审计的安全网关**
 
@@ -46,12 +46,12 @@ AEGIS 是一个 agent 运行时策略执行层：以网关加 SDK 形式部署�
 ```mermaid
 xychart-beta
     title "Justin0504/Aegis 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-16", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 522 --> 527
-    line [525, 526, 523, 524, 523, 523]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-16", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 521 --> 527
+    line [525, 526, 523, 524, 523, 522]
 ```
 
-2026-10-31 525 → 2026-12-03 523（-2）
+2026-11-01 525 → 2026-12-04 522（-3）
 
 
 ---

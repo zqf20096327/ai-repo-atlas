@@ -1,6 +1,6 @@
 # ModelEngine-Group/app-platform
 
-⭐ 1,456 · Java · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ModelEngine-Group/app-platform) · [官网](https://modelengine-ai.net) · 组织维护 · 中文 README
+⭐ 1,454 · Java · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ModelEngine-Group/app-platform) · [官网](https://modelengine-ai.net) · 组织维护 · 中文 README
 
 **面向工程师与产品经理的低代码 AI 应用开发与编排平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ModelEngine-Group/app-platform 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 1454 --> 1460
-    line [1459, 1458, 1459, 1457, 1456, 1455, 1456, 1456]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 1453 --> 1460
+    line [1459, 1458, 1459, 1457, 1456, 1455, 1456, 1454]
 ```
 
-2026-10-31 1,459 → 2026-12-03 1,456（-3）
+2026-11-01 1,459 → 2026-12-04 1,454（-5）
 
 
 ---

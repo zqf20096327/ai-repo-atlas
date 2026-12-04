@@ -1,6 +1,6 @@
 # drawbridgeoasis19/gpt-sovits-local-ai-x64
 
-⭐ 279 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Windows 用户的 GPT-SoVITS 语音合成免配置整合包**
 
@@ -11,7 +11,7 @@ GPT-SoVITS 的预配置 Windows x64 便携发行版，打包 CUDA 12.8、Triton�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

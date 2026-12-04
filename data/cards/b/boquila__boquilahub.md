@@ -42,6 +42,18 @@ BoquilaHUB 是一个跨平台应用，用于运行 AI 模型监测和保护自�
 > L16: - Deploy and consume REST APIs, with maximum efficiency. Powered by axum
 > L17: - Scalable, same binary works for IoT systems, simple GUI workflows or multiple GPU servers.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "boquila/boquilahub 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 232 --> 234
+    line [233, 233]
+```
+
+2026-12-03 233 → 2026-12-04 233（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `8516f4b43b50` · [字段定义](../../DATASET.md)*

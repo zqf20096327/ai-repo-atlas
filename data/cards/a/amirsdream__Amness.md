@@ -1,6 +1,6 @@
 # amirsdream/Amness
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/amirsdream/Amness) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/amirsdream/Amness) · 个人维护
 
 **终端编程 agent 运行框架：任何模型 + 可视化防护栏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amirsdream/Amness 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-03"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-11 3 → 2026-12-03 3（+0）
+2026-11-11 3 → 2026-12-04 4（+1）
 
 
 ---

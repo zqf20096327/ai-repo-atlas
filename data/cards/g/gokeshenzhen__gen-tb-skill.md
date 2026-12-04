@@ -1,6 +1,6 @@
 # gokeshenzhen/gen-tb-skill
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/gokeshenzhen/gen-tb-skill) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-07-14 · [GitHub](https://github.com/gokeshenzhen/gen-tb-skill) · 个人维护
 
 **从 IP 规格与寄存器表生成 UVM 测试平台脚手架的 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gokeshenzhen/gen-tb-skill 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    x-axis ["2026-11-01", "2026-11-20", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 31]
 ```
 
-2026-10-31 27 → 2026-12-03 29（+2）
+2026-11-01 27 → 2026-12-04 31（+4）
 
 
 ---

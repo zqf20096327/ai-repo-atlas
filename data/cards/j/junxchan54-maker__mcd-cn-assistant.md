@@ -1,6 +1,6 @@
 # junxchan54-maker/mcd-cn-assistant
 
-⭐ 363 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/junxchan54-maker/mcd-cn-assistant) · 个人维护 · 中文 README
+⭐ 364 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/junxchan54-maker/mcd-cn-assistant) · 个人维护 · 中文 README
 
 **给麦当劳中国 MCP 用户的点餐 Agent 技能：活动/优惠/拼单算账**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "junxchan54-maker/mcd-cn-assistant 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 0 --> 419
-    line [382, 379, 7, 378, 379, 366, 363]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 0 --> 416
+    line [379, 7, 378, 379, 366, 363, 364]
 ```
 
-2026-10-31 382 → 2026-12-03 363（-19）
+2026-11-01 379 → 2026-12-04 364（-15）
 
 
 ---

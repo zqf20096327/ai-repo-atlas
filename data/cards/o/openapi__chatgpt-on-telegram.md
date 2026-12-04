@@ -1,6 +1,6 @@
 # openapi/chatgpt-on-telegram
 
-⭐ 14 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/openapi/chatgpt-on-telegram) · [官网](https://console.openapi.com) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/openapi/chatgpt-on-telegram) · [官网](https://console.openapi.com) · 组织维护
 
 **把 Telegram 机器人接入 ChatGPT 对话的 Python 桥接服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openapi/chatgpt-on-telegram 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 12 --> 15
-    line [14, 13, 14, 14]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 12 --> 16
+    line [14, 13, 14, 15]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 15（+1）
 
 
 ---

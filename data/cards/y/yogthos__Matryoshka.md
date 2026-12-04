@@ -1,6 +1,6 @@
 # yogthos/Matryoshka
 
-⭐ 152 · TypeScript · Apache-2.0 · 推送 2026-05-17 · [GitHub](https://github.com/yogthos/Matryoshka) · 个人维护
+⭐ 151 · TypeScript · Apache-2.0 · 推送 2026-05-17 · [GitHub](https://github.com/yogthos/Matryoshka) · 个人维护
 
 **MCP 服务器：让 LLM 用符号命令分析超出上下文窗口的大文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yogthos/Matryoshka 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-11-23", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-11-23", "2026-12-04"]
     y-axis "stars" 148 --> 153
-    line [149, 150, 152, 152]
+    line [149, 150, 152, 151]
 ```
 
-2026-10-31 149 → 2026-12-03 152（+3）
+2026-11-01 149 → 2026-12-04 151（+2）
 
 
 ---

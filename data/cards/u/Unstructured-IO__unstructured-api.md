@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured-api
 
-⭐ 965 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Unstructured-IO/unstructured-api) · 组织维护
+⭐ 964 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Unstructured-IO/unstructured-api) · 组织维护
 
 **文档分区 REST API：上传文件返回结构化文档元素**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Unstructured-IO/unstructured-api 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-03"]
+    title "Unstructured-IO/unstructured-api 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04"]
     y-axis "stars" 954 --> 966
-    line [959, 955, 960, 961, 962, 963, 964, 963, 965]
+    line [959, 955, 960, 961, 962, 963, 964, 963, 965, 964]
 ```
 
-2026-10-31 959 → 2026-12-03 965（+6）
+2026-11-01 959 → 2026-12-04 964（+5）
 
 
 ---

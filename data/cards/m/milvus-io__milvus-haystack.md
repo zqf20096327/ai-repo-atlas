@@ -1,6 +1,6 @@
 # milvus-io/milvus-haystack
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/milvus-io/milvus-haystack) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/milvus-io/milvus-haystack) · 组织维护
 
 **为 Haystack 提供 Milvus 向量数据库文档存储集成**
 
@@ -45,12 +45,12 @@ Milvus 官方维护的 Haystack Document Store 集成包：以 MilvusDocumentSto
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-haystack 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-31 24 → 2026-12-03 24（+0）
+2026-11-01 24 → 2026-12-04 24（+0）
 
 
 ---

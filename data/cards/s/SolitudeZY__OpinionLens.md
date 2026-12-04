@@ -1,6 +1,6 @@
 # SolitudeZY/OpinionLens
 
-⭐ 50 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SolitudeZY/OpinionLens) · 个人维护 · 中文 README
 
 **给个人研究者与中小团队的社媒舆情采集与 AI 报告桌面端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SolitudeZY/OpinionLens 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 11 --> 53
-    line [14, 29, 37, 38, 41, 42, 50]
+    title "SolitudeZY/OpinionLens 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 54
+    line [14, 29, 37, 38, 41, 42, 50, 51]
 ```
 
-2026-11-20 14 → 2026-12-03 50（+36）
+2026-11-20 14 → 2026-12-04 51（+37）
 
 
 ---

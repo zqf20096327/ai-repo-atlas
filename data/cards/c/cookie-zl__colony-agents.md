@@ -1,6 +1,6 @@
 # cookie-zl/colony-agents
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/cookie-zl/colony-agents) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/cookie-zl/colony-agents) · 个人维护 · 中文 README
 
 **团队共享的多租户 Agent 云端部署平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cookie-zl/colony-agents 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-11-26", "2026-12-04"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-11-26 7 → 2026-12-03 7（+0）
+2026-11-26 7 → 2026-12-04 8（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # modelscope/FunASR
 
-⭐ 21,199 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/modelscope/FunASR) · [官网](www.funasr.com) · 组织维护 · 中文 README
+⭐ 21,210 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/modelscope/FunASR) · [官网](www.funasr.com) · 组织维护 · 中文 README
 
-**面向工业与边缘部署的语音识别工具包，覆盖训练推理与流式服务**
+**语音识别工具包：为开发者提供训练、推理、流式 ASR 与部署**
 
-FunASR 是一个语音识别工具包，将任务、checkpoint 与运行时解耦选择：提供离线/流式转写、VAD、标点、说话人聚类、情感与音频事件识别等 pipeline，Model Zoo 含 Paraformer、SenseVoiceSmall、Fun-ASR-Nano 及第三方模型。可通过 Python AutoModel、CLI、OpenAI 兼容 HTTP 服务、MCP Server 或 llama.cpp/GGUF 预编译二进制部署，支持 CPU、GPU 与 Vulkan/CUDA。模型许可与工具包 MIT 许可分离。
+FunASR 是一个语音识别工具包，覆盖离线/流式 ASR、VAD、标点、说话人分离、情感与音频事件识别等任务，通过 AutoModel 选择任务与 checkpoint，任务与运行时可分开选择。支持 PyPI 安装、源码安装、HTTP 服务（OpenAI 兼容接口）、Docker 流式服务以及 llama.cpp/GGUF 无 Python 的 CPU/边缘部署，并提供 MCP Server 与 vLLM 批量加速路径。模型许可证与工具包 MIT 许可证相互独立。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ FunASR 是一个语音识别工具包，将任务、checkpoint 与运行时解�
 
 ## 能力要点
 
-- 任务/checkpoint/运行时解耦：转写、流式、VAD、标点、说话人 pipeline 可组合
-- OpenAI 兼容 API、MCP Server（Claude/Cursor）与 CLI 转写入口
-- llama.cpp/GGUF 单文件二进制支持 CPU/边缘设备，含 Vulkan 与 CUDA Windows 包
-- Model Zoo 覆盖中英日韩粤及 31 语言多语种 checkpoint
+- AutoModel 一条流水线组合 VAD+ASR+标点+说话人嵌入聚类
+- OpenAI 兼容 API 服务与 MCP Server（供 Claude/Cursor 等调用）
+- llama.cpp/GGUF 单二进制 CPU/边缘部署，含 Vulkan 与 CUDA Windows 包
+- Model Zoo 含 Paraformer、SenseVoiceSmall、Fun-ASR-Nano 等多语言 checkpoint
 
 ## 适用场景
 
-- 把中文/多语种录音批量转写成带时间戳与标点的文本
-- 部署本地流式实时 ASR 的 WebSocket 服务
-- 为 Claude/Cursor 等 agent 接入语音转写 MCP 服务
-- 在无 GPU、无 Python 的边缘设备上运行 SenseVoice 转写
+- 为中文/多语种音频文件批量生成带时间戳的转录文本
+- 部署流式实时语音识别 WebSocket 服务
+- 在无 GPU 的边缘设备上以单二进制运行语音识别
+- 为语音 agent 提供 OpenAI 兼容或 MCP 接入
 
 ## 场景标签
 
@@ -46,21 +46,21 @@ FunASR 是一个语音识别工具包，将任务、checkpoint 与运行时解�
 ## 证据(README 行号)
 
 > L5:  Industrial speech recognition toolkit for offline, streaming, and edge deployment.
-> L112: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
-> L233: Run **SenseVoice / Paraformer / Fun-ASR-Nano** as a **single self-contained binary** on CPU and edge devices — thi
+> L114: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
+> L242: Run **SenseVoice / Paraformer / Fun-ASR-Nano** as a **single self-contained binary** on CPU and edge devices — thi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "modelscope/FunASR 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 20765 --> 21238
-    line [20887, 20895, 20902, 20804, 20964, 20993, 20999, 21008, 21018, 21025, 21033, 21050, 21061, 21065, 21074, 21084, 21093, 21100, 21108, 21128, 21139, 21152, 21158, 21165, 21181, 21199]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 20764 --> 21250
+    line [20895, 20902, 20804, 20964, 20993, 20999, 21008, 21018, 21025, 21033, 21050, 21061, 21065, 21074, 21084, 21093, 21100, 21108, 21128, 21139, 21152, 21158, 21165, 21181, 21199, 21210]
 ```
 
-2026-10-31 20,887 → 2026-12-03 21,199（+312）
+2026-11-01 20,895 → 2026-12-04 21,210（+315）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `47f70fe23649` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `9f773ec3b9bf` · [字段定义](../../DATASET.md)*

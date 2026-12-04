@@ -1,6 +1,6 @@
 # The3eard/BeardGit
 
-⭐ 18 · Rust · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/The3eard/BeardGit) · [官网](https://the3eard.github.io/BeardGit/) · 个人维护
+⭐ 17 · Rust · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/The3eard/BeardGit) · [官网](https://the3eard.github.io/BeardGit/) · 个人维护
 
 **把提交图、PR/MR、CI、终端、AI 与编辑器装进一个窗口的桌面 Git 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "The3eard/BeardGit 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    line [17, 18, 17]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zapier/awesome-zaps
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zapier/awesome-zaps) · [官网](https://docs.zapier.com/sdk) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zapier/awesome-zaps) · [官网](https://docs.zapier.com/sdk) · 组织维护
 
 **给 AI agent 用户的一行安装式 Zap 自动化模板清单**
 
@@ -45,13 +45,13 @@ Zapier 维护的 Zap 模板合集：用户在 AI agent 中粘贴一行提示，a
 
 ```mermaid
 xychart-beta
-    title "zapier/awesome-zaps 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 7, 8]
+    title "zapier/awesome-zaps 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 7, 8, 11]
 ```
 
-2026-11-21 3 → 2026-12-03 8（+5）
+2026-11-21 3 → 2026-12-04 11（+8）
 
 
 ---

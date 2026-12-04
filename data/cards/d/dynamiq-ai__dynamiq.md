@@ -1,6 +1,6 @@
 # dynamiq-ai/dynamiq
 
-⭐ 1,072 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/dynamiq-ai/dynamiq) · [官网](https://getdynamiq.ai) · 组织维护
+⭐ 1,072 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dynamiq-ai/dynamiq) · [官网](https://getdynamiq.ai) · 组织维护
 
 **面向开发者的 agentic AI 与 LLM 应用编排框架**
 
@@ -45,12 +45,12 @@ Dynamiq 是一个用于开发 AI 应用的 Python 编排框架，聚焦 RAG 与 
 ```mermaid
 xychart-beta
     title "dynamiq-ai/dynamiq 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-04"]
     y-axis "stars" 1070 --> 1075
     line [1072, 1071, 1073, 1074, 1073, 1072, 1072]
 ```
 
-2026-10-31 1,072 → 2026-12-03 1,072（+0）
+2026-11-01 1,072 → 2026-12-04 1,072（+0）
 
 
 ---

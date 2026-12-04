@@ -1,6 +1,6 @@
 # amigo267/AI-Knowledge-Studio
 
-⭐ 18 · 推送 2026-12-02 · [GitHub](https://github.com/amigo267/AI-Knowledge-Studio) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-12-03 · [GitHub](https://github.com/amigo267/AI-Knowledge-Studio) · 个人维护 · 中文 README
 
 **面向本地笔记用户的纯本机 RAG 知识库问答工具**
 
@@ -41,6 +41,18 @@ Windows 原生桌面客户端，约 40MB 单机运行，免 Docker/Python/向量
 > L20: 为了彻底解决这些痛点，我写了一款独立的 Windows 原生轻量桌面客户端 —— **约 40MB、免配环境、开箱即用，所有文档与检索计算全部留在你自己的电脑里。**
 > L26: 无需 Docker、无需 Python 环境、无需外部向量数据库。打开软件点击左上角「更换」，选中你电脑里的任意本地文件夹或 Obsidian 仓库（全面支持中文路径无乱码），几秒内即可完成纯内存索引。
 > L62: - **100% 物理断网私密模式**：原生支持 **本地 Ollama（免 Key）**，拔掉网线、关掉 Wi-Fi 照样流畅检索问答，核心数据零上传公网。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amigo267/AI-Knowledge-Studio 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-03 18 → 2026-12-04 18（+0）
 
 
 ---

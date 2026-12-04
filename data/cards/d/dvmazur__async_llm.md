@@ -1,6 +1,6 @@
 # dvmazur/async_llm
 
-⭐ 27 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/dvmazur/async_llm) · [官网](https://dvmazur.github.io/async_llm/) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dvmazur/async_llm) · [官网](https://dvmazur.github.io/async_llm/) · 组织维护
 
 **免训练异步 LLM Agent 构建框架，基于共享缓存并发推理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dvmazur/async_llm 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03"]
+    title "dvmazur/async_llm 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 20 --> 28
-    line [21, 22, 21, 22, 23, 24, 25, 26, 27]
+    line [21, 22, 21, 22, 23, 24, 25, 26, 27, 27]
 ```
 
-2026-10-31 21 → 2026-12-03 27（+6）
+2026-11-01 21 → 2026-12-04 27（+6）
 
 
 ---

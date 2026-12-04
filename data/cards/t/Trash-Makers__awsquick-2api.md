@@ -1,6 +1,6 @@
 # Trash-Makers/awsquick-2api
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Trash-Makers/awsquick-2api) · 个人维护 · 中文 README
 
 **把 AWS Quick 对话能力转为 OpenAI 兼容接口的本地网关**
 
@@ -11,7 +11,7 @@ awsquick-2api 是一个本地运行的网关，将 AWS Quick（原 Amazon QuickS
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@ awsquick-2api 是一个本地运行的网关，将 AWS Quick（原 Amazon QuickS
 > L13: `awsquick-2api` 是一个本地网关。它把 AWS Quick（原 Amazon QuickSight）的对话能力，转换成标准的 OpenAI Chat Completions 协议：
 > L25: - **OpenAI 兼容**：`/v1/models`、`/v1/chat/completions`，支持流式
 > L46: │ 你的应用      │ ───────────────▶ │  网关 :3426      │
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Trash-Makers/awsquick-2api 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-04"]
+    y-axis "stars" 9 --> 18
+    line [10, 17]
+```
+
+2026-11-25 10 → 2026-12-04 17（+7）
 
 
 ---

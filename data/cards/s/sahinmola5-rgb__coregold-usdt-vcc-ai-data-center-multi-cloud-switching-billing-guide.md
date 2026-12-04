@@ -1,6 +1,6 @@
 # sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide
 
-⭐ 14 · 推送 2026-12-02 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 28 · 推送 2026-12-02 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold USDT 虚拟卡支付多云算力账单的操作指南**
 
@@ -40,6 +40,18 @@
 > L2: 12 月 1 日数据中心运营商 Hut 8 宣布签署长期 AI 算力租赁协议，全球算力基建热度不减——聊聊开发团队在多家海外云厂商之间灵活切换节点时，怎么用 CoreGold 虚拟卡 保持资金调度自由。
 > L9: ### 🔍 核心干货：多云部署与节点切换的 4 个极简用卡习惯
 > L22: ### 🧭 CoreGold 极简开卡与绑定流程（一看就会）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sahinmola5-rgb/coregold-usdt-vcc-ai-data-center-multi-cloud-switching-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 13 --> 29
+    line [14, 28]
+```
+
+2026-12-03 14 → 2026-12-04 28（+14）
 
 
 ---

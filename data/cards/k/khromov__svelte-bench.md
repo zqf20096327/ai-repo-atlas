@@ -1,6 +1,6 @@
 # khromov/svelte-bench
 
-⭐ 191 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/khromov/svelte-bench) · [官网](https://khromov.github.io/svelte-bench/benchmark-results-merged.html) · 个人维护
+⭐ 191 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/khromov/svelte-bench) · [官网](https://khromov.github.io/svelte-bench/benchmark-results-merged.html) · 个人维护
 
 **评测 LLM 生成 Svelte 5 组件能力的基准测试工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "khromov/svelte-bench 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-04"]
     y-axis "stars" 188 --> 192
     line [190, 189, 190, 191, 191]
 ```
 
-2026-10-31 190 → 2026-12-03 191（+1）
+2026-11-01 190 → 2026-12-04 191（+1）
 
 
 ---

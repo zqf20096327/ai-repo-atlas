@@ -1,6 +1,6 @@
 # wzpan/wukong-robot
 
-⭐ 7,138 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wzpan/wukong-robot) · [官网](https://wukong.hahack.com/) · 个人维护 · 中文 README
+⭐ 7,137 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wzpan/wukong-robot) · [官网](https://wukong.hahack.com/) · 个人维护 · 中文 README
 
 **面向 Maker 的中文语音对话机器人/智能音箱项目**
 
@@ -45,13 +45,13 @@ wukong-robot 是一个中文语音对话机器人/智能音箱项目，面向想
 
 ```mermaid
 xychart-beta
-    title "wzpan/wukong-robot 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 7137 --> 7141
-    line [7139, 7140, 7139, 7138]
+    title "wzpan/wukong-robot 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 7136 --> 7141
+    line [7139, 7140, 7139, 7138, 7137]
 ```
 
-2026-11-27 7,139 → 2026-12-03 7,138（-1）
+2026-11-27 7,139 → 2026-12-04 7,137（-2）
 
 
 ---

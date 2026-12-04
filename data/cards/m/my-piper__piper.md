@@ -1,6 +1,6 @@
 # my-piper/piper
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/my-piper/piper) · [官网](https://piper.my) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/my-piper/piper) · [官网](https://piper.my) · 组织维护
 
 **面向高负载项目的可视化 AI 流水线编辑器与运行平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "my-piper/piper 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

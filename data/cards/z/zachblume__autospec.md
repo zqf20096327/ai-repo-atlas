@@ -1,6 +1,6 @@
 # zachblume/autospec
 
-⭐ 70 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/zachblume/autospec) · [官网](https://autospec.dev) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/zachblume/autospec) · [官网](https://autospec.dev) · 个人维护
 
 **AI 代理：给定 Web 应用 URL，自主探索并生成 Playwright E2E 测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zachblume/autospec 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 66 --> 71
-    line [67, 68, 69, 70, 70]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 66 --> 72
+    line [67, 68, 69, 70, 71]
 ```
 
-2026-10-31 67 → 2026-12-03 70（+3）
+2026-11-01 67 → 2026-12-04 71（+4）
 
 
 ---

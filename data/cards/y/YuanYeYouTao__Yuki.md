@@ -1,6 +1,6 @@
 # YuanYeYouTao/Yuki
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
+⭐ 29 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
 
 **自托管多平台社会化 AI Agent：持久身份、长期记忆与自主执行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YuanYeYouTao/Yuki 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-12-03"]
+    title "YuanYeYouTao/Yuki 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 23 --> 30
-    line [25, 24, 25, 26, 27, 28, 29]
+    line [25, 24, 25, 26, 27, 28, 29, 29]
 ```
 
-2026-10-31 25 → 2026-12-03 29（+4）
+2026-11-01 25 → 2026-12-04 29（+4）
 
 
 ---

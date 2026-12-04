@@ -1,6 +1,6 @@
 # FogMoe/telegram-bot
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/FogMoe/telegram-bot) · [官网](https://t.me/FogMoeBot) · 个人维护 · 中文 README
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/FogMoe/telegram-bot) · [官网](https://t.me/FogMoeBot) · 个人维护 · 中文 README
 
 **面向 Telegram 群组的多功能机器人：AI 对话、积分、游戏与管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FogMoe/telegram-bot 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-04"]
     y-axis "stars" 9 --> 13
     line [10, 12, 11, 11]
 ```
 
-2026-10-31 10 → 2026-12-03 11（+1）
+2026-11-01 10 → 2026-12-04 11（+1）
 
 
 ---

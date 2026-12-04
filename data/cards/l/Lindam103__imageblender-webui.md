@@ -1,6 +1,6 @@
 # Lindam103/imageblender-webui
 
-⭐ 198 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Lindam103/imageblender-webui) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 Windows 用户的本地图像生成便携整合包，免配置开箱即用**
 
@@ -11,7 +11,7 @@ ImageBlender 是面向 Windows 10/11 x64 的预配置自包含发行包，捆绑
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

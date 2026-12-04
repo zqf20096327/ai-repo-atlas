@@ -1,6 +1,6 @@
 # microsoft/DeepVideoDiscovery
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 429 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/DeepVideoDiscovery) · 组织维护
 
 **面向超长视频理解与问答的深度研究式 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/DeepVideoDiscovery 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-22", "2026-10-23", "2026-10-24", "2026-11-07"]
-    y-axis "stars" 422 --> 427
-    line [423, 424, 425, 426, 426]
+    x-axis ["2026-10-18", "2026-10-22", "2026-10-23", "2026-10-24", "2026-12-04"]
+    y-axis "stars" 422 --> 430
+    line [423, 424, 425, 426, 429]
 ```
 
-2026-10-18 423 → 2026-11-07 426（+3）
+2026-10-18 423 → 2026-12-04 429（+6）
 
 
 ---

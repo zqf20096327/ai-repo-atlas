@@ -40,6 +40,18 @@
 > L10: Case-based Reasoning (CBR) applications have been widely deployed across various sectors, including pharmaceuticals
 > L148: /rag | HTTP POST | Performs the CBR-RAG task by retrieving similar cases and using the configured LLM to generate 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RGU-Computing/clood 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-03 16 → 2026-12-04 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `fae3f6bcd469` · [字段定义](../../DATASET.md)*

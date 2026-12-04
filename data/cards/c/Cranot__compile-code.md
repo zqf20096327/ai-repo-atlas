@@ -1,6 +1,6 @@
 # Cranot/compile-code
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/Cranot/compile-code) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/Cranot/compile-code) · 个人维护
 
 **为编码 agent 预解析代码库事实的本地 CLI 编译器**
 
@@ -46,12 +46,12 @@ roam-code 引擎之上的薄 CLI：在编码 agent 首个 token 之前，用确�
 ```mermaid
 xychart-beta
     title "Cranot/compile-code 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-10-31 29 → 2026-12-03 29（+0）
+2026-11-01 29 → 2026-12-04 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # LinuxDevil/lousho
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LinuxDevil/lousho) · [官网](https://lousho.com) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/LinuxDevil/lousho) · [官网](https://lousho.com) · 个人维护
 
 **TypeScript AI agent SDK：离线评测、可恢复运行、人工审批与 MCP**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LinuxDevil/lousho 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-03"]
+    x-axis ["2026-11-14", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-14 10 → 2026-12-03 10（+0）
+2026-11-14 10 → 2026-12-04 10（+0）
 
 
 ---

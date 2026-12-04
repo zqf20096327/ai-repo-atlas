@@ -1,6 +1,6 @@
 # huggingface/gym-pusht
 
-⭐ 212 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/huggingface/gym-pusht) · 组织维护
+⭐ 213 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/huggingface/gym-pusht) · 组织维护
 
 **PushT 推块任务的 Gymnasium 仿真环境，供强化学习训练评测**
 
@@ -46,12 +46,12 @@ Hugging Face 维护的 Gymnasium 环境，实现 PushT 推块任务：圆形 age
 ```mermaid
 xychart-beta
     title "huggingface/gym-pusht 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 205 --> 213
-    line [207, 206, 210, 211, 212, 212]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 205 --> 214
+    line [207, 206, 210, 211, 212, 213]
 ```
 
-2026-10-31 207 → 2026-12-03 212（+5）
+2026-11-01 207 → 2026-12-04 213（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # haproxy66/stable-cascade-stage-c-safetensors-portable
 
-⭐ 219 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/haproxy66/stable-cascade-stage-c-safetensors-portable) · 个人维护 · 中文 README
+⭐ 89 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/haproxy66/stable-cascade-stage-c-safetensors-portable) · [官网](https://dleading.com/setup-hub.php?project=stable-cascade-stage-c-safetensors-portable) · 个人维护 · 中文 README
 
 **Windows 一键包：本地运行 Stable Cascade Stage C 图像生成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "haproxy66/stable-cascade-stage-c-safetensors-portable 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 218 --> 225
-    line [224, 219]
+    title "haproxy66/stable-cascade-stage-c-safetensors-portable 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 76 --> 237
+    line [224, 219, 89]
 ```
 
-2026-12-02 224 → 2026-12-03 219（-5）
+2026-12-02 224 → 2026-12-04 89（-135）
 
 
 ---

@@ -1,6 +1,6 @@
 # danfeistar/house-skills-kit
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/danfeistar/house-skills-kit) · [官网](https://clawhub.ai/skills/house-skills-kit) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/danfeistar/house-skills-kit) · [官网](https://clawhub.ai/skills/house-skills-kit) · 个人维护 · 中文 README
 
 **中文房地产行业的 AI 技能库：7 类角色 30 个技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "danfeistar/house-skills-kit 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-03"]
+    title "danfeistar/house-skills-kit 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-11-25 10 → 2026-12-03 12（+2）
+2026-11-25 10 → 2026-12-04 12（+2）
 
 
 ---

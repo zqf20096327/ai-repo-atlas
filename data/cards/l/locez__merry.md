@@ -1,6 +1,6 @@
 # locez/merry
 
-⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
 
 **轻量级终端编码 Agent：单 Rust 二进制驱动 CLI/TUI 与多语言 SDK**
 
@@ -40,6 +40,18 @@
 > L3: **A lightweight terminal coding agent powered by a unified Rust runtime.**
 > L25: One Rust runtime owns sessions, tool admission, context compilation, permissions, and lifecycle — serving the termi
 > L30: - **Sandboxed by Default** — Confines every process action via Linux Landlock + seccomp or macOS Seatbelt with work
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "locez/merry 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-03 36 → 2026-12-04 36（+0）
 
 
 ---

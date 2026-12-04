@@ -1,6 +1,6 @@
 # NathanNeurotic/PS2-Servers
 
-⭐ 43 · Python · AFL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/NathanNeurotic/PS2-Servers) · [官网](https://nathanneurotic.github.io/PS2-Servers/) · 个人维护
+⭐ 43 · Python · AFL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/NathanNeurotic/PS2-Servers) · [官网](https://nathanneurotic.github.io/PS2-Servers/) · 个人维护
 
 **为 PS2 家庭brew提供局域网游戏/文件服务器的桌面工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NathanNeurotic/PS2-Servers 星数(近 12 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-03"]
+    title "NathanNeurotic/PS2-Servers 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-04"]
     y-axis "stars" 27 --> 44
-    line [29, 30, 28, 34, 36, 37, 38, 39, 41, 42, 43, 43]
+    line [30, 28, 34, 36, 37, 38, 39, 41, 42, 43, 43]
 ```
 
-2026-10-31 29 → 2026-12-03 43（+14）
+2026-11-01 30 → 2026-12-04 43（+13）
 
 
 ---

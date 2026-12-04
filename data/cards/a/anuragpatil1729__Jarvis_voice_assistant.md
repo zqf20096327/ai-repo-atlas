@@ -1,6 +1,6 @@
 # anuragpatil1729/Jarvis_voice_assistant
 
-⭐ 11 · Python · 推送 2025-12-07 · [GitHub](https://github.com/anuragpatil1729/Jarvis_voice_assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 用户的 Gemini 语音助手：语音控制电脑与日常任务**
 

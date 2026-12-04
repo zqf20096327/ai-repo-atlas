@@ -1,6 +1,6 @@
 # aimacode/aima-python
 
-⭐ 8,897 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-python) · [官网](https://aimacode.github.io/aima-python/) · 组织维护
+⭐ 8,898 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-python) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Python 实现与配套笔记本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aimacode/aima-python 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 8892 --> 8898
-    line [8893, 8896, 8897]
+    title "aimacode/aima-python 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 8892 --> 8899
+    line [8893, 8896, 8897, 8898]
 ```
 
-2026-11-30 8,893 → 2026-12-03 8,897（+4）
+2026-11-30 8,893 → 2026-12-04 8,898（+5）
 
 
 ---

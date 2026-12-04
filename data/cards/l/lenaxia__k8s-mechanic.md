@@ -1,6 +1,6 @@
 # lenaxia/k8s-mechanic
 
-⭐ 60 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lenaxia/k8s-mechanic) · 个人维护
+⭐ 60 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lenaxia/k8s-mechanic) · 个人维护
 
 **监测 K8s 故障并用 LLM agent 自动开修复 PR 的控制器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lenaxia/k8s-mechanic 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-10-31 60 → 2026-12-03 60（+0）
+2026-11-01 60 → 2026-12-04 60（+0）
 
 
 ---

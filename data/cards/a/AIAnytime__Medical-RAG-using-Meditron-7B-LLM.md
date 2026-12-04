@@ -38,6 +38,18 @@
 > L2: Medical RAG QA App using Meditron 7B LLM, Qdrant Vector Database, and PubMedBERT Embedding Model.
 > L6: This project is by AI Anytime. Tutorials are on YouTube.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIAnytime/Medical-RAG-using-Meditron-7B-LLM 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
+```
+
+2026-12-03 62 → 2026-12-04 62（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 low · 依据 README sha `4e5d4bd81235` · [字段定义](../../DATASET.md)*

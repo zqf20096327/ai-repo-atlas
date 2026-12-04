@@ -1,6 +1,6 @@
 # agentforge-tech/AgentForge-Desktop
 
-⭐ 3 · Java · 推送 2026-11-30 · [GitHub](https://github.com/agentforge-tech/AgentForge-Desktop) · 组织维护 · 中文 README
+⭐ 3 · Java · 推送 2026-12-02 · [GitHub](https://github.com/agentforge-tech/AgentForge-Desktop) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI agent 工作台：装一个应用即可与 agent 对话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentforge-tech/AgentForge-Desktop 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-03 3（+0）
+2026-11-28 3 → 2026-12-04 3（+0）
 
 
 ---

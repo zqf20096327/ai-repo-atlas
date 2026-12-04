@@ -1,10 +1,10 @@
 # microsoft/playwright-mcp
 
-⭐ 40,424 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
+⭐ 40,471 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/playwright-mcp) · [官网](https://www.npmjs.com/package/@playwright/mcp) · 组织维护
 
-**给 LLM 提供浏览器自动化能力的 Playwright MCP 服务器**
+**让 LLM 通过 MCP 协议自动化操作浏览器的服务器**
 
-基于 Playwright 的 Model Context Protocol 服务器，通过结构化可访问性快照让 LLM 与网页交互，无需截图或视觉模型。README 给出 VS Code、Cursor、Claude Desktop、Gemini CLI 等十余种 MCP 客户端的接入配置，支持浏览器选择、无头模式、CDP 连接、移动设备模拟、代码生成等参数配置。要求 Node.js 20 及以上，以 npx 方式运行。
+微软官方维护的 MCP 服务器，基于 Playwright 提供浏览器自动化能力：通过结构化无障碍快照让 LLM 与网页交互，不依赖截图或视觉模型。README 说明其定位与 Playwright CLI+SKILLS 的分工（MCP 适合需要持续浏览器状态的 agentic 流程），要求 Node.js 20+ 与任意 MCP 客户端，逐一给出 VS Code、Cursor、Claude Desktop 等十余种客户端的接入配置，并提供约 30 个命令行参数（浏览器选择、无头模式、CDP 连接、文件访问限制等）。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 基于可访问性树的结构化页面交互，不依赖视觉模型
-- 支持 chrome/firefox/webkit/msedge 多浏览器与无头模式
-- 支持 CDP 端点连接、移动设备模拟与多语言代码生成
-- 覆盖 20+ MCP 客户端的接入配置说明
+- 基于无障碍树的结构化交互，无需视觉模型
+- 提供十余种 MCP 客户端（VS Code/Cursor/Claude Desktop/Goose 等）的接入配置
+- 约 30 个配置参数：浏览器通道、headless、CDP 端点、文件访问隔离等
+- README 区分 MCP 与 Playwright CLI+SKILLS 两种使用路径
 
 ## 适用场景
 
-- 让 MCP 客户端中的 AI 代理自动化操作网页
-- 构建需要持久浏览器上下文的自主工作流
-- 自愈式测试与探索性浏览器自动化
+- 让 Claude Desktop/Cursor 等 MCP 客户端代为浏览和操作网页
+- 为需要持续浏览器上下文的自主工作流提供页面交互工具
+- 在无视觉模型的情况下对页面做确定性自动化操作
 
 ## 场景标签
 
@@ -46,20 +46,20 @@
 
 > L3: A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright. This server en
 > L21: - VS Code, Cursor, Windsurf, Claude Desktop, Goose, Grok, Junie or any other MCP client
-> L20: - Node.js 20 or newer
+> L7: This package provides MCP interface into Playwright. If you are using a **coding agent**, you might benefit from usi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/playwright-mcp 星数(近 26 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 38402 --> 40607
-    line [38817, 38867, 38902, 38944, 38585, 39338, 39510, 39567, 39608, 39645, 39685, 39750, 39803, 39861, 39904, 39940, 39978, 40009, 40068, 40148, 40183, 40219, 40251, 40305, 40366, 40424]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 38397 --> 40659
+    line [38867, 38902, 38944, 38585, 39338, 39510, 39567, 39608, 39645, 39685, 39750, 39803, 39861, 39904, 39940, 39978, 40009, 40068, 40148, 40183, 40219, 40251, 40305, 40366, 40424, 40471]
 ```
 
-2026-10-30 38,817 → 2026-12-03 40,424（+1,607）
+2026-10-31 38,867 → 2026-12-04 40,471（+1,604）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `79320c034faa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `52afaecaf728` · [字段定义](../../DATASET.md)*

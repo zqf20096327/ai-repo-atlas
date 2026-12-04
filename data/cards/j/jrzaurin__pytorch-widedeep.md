@@ -1,6 +1,6 @@
 # jrzaurin/pytorch-widedeep
 
-⭐ 1,415 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/jrzaurin/pytorch-widedeep) · 个人维护
+⭐ 1,414 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/jrzaurin/pytorch-widedeep) · 个人维护
 
 **PyTorch 多模态深度学习库：表格数据结合文本与图像建模**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jrzaurin/pytorch-widedeep 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-20", "2026-12-03"]
-    y-axis "stars" 1414 --> 1418
-    line [1416, 1417, 1415, 1415]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-20", "2026-12-04"]
+    y-axis "stars" 1413 --> 1418
+    line [1416, 1417, 1415, 1414]
 ```
 
-2026-10-31 1,416 → 2026-12-03 1,415（-1）
+2026-11-01 1,416 → 2026-12-04 1,414（-2）
 
 
 ---

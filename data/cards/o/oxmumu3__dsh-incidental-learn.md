@@ -1,6 +1,6 @@
 # oxmumu3/dsh-incidental-learn
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/oxmumu3/dsh-incidental-learn) · [官网](https://www.npmjs.com/package/@oxmumu3/dsh-incidental-learn) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/oxmumu3/dsh-incidental-learn) · [官网](https://www.npmjs.com/package/@oxmumu3/dsh-incidental-learn) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：协作中顺手攒经验沉淀个人技能库**
 
@@ -40,6 +40,18 @@
 > L4: > 适用宿主：`DeepSeek Harness 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5`
 > L8: ## 在 DeepSeek Harness 中安装
 > L54:  开发者与进阶说明（跨 Agent CLI / 技术架构 / 本地验证）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oxmumu3/dsh-incidental-learn 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-03 3 → 2026-12-04 4（+1）
 
 
 ---

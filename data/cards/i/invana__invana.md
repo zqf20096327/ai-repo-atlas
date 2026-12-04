@@ -1,6 +1,6 @@
 # invana/invana
 
-⭐ 183 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
+⭐ 183 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/invana/invana) · [官网](https://invana.io/invana/) · 组织维护
 
 **为人和 AI 代理提供本体治理知识图谱的决策平台**
 
@@ -41,6 +41,18 @@ Invana 是一个以本体治理为核心的知识图谱平台：连接多种数�
 > L3: **The ontology-governed operating system for humans and AI agents.**
 > L44: - **Every LLM call, tool call and query is traced**
 > L70: |LLM provider|Anthropic|Anthropic API|built in|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "invana/invana 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 182 --> 184
+    line [183, 183]
+```
+
+2026-12-03 183 → 2026-12-04 183（+0）
 
 
 ---

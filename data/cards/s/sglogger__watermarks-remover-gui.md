@@ -1,6 +1,6 @@
 # sglogger/watermarks-remover-gui
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/sglogger/watermarks-remover-gui) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/sglogger/watermarks-remover-gui) · 个人维护
 
 **检测并清除文本/文档/图像中 AI 水印痕迹的网页前端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sglogger/watermarks-remover-gui 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-10-31 10 → 2026-12-03 14（+4）
+2026-11-01 10 → 2026-12-04 15（+5）
 
 
 ---

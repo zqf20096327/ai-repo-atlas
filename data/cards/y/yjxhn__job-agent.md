@@ -1,6 +1,6 @@
 # yjxhn/job-agent
 
-⭐ 12 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/yjxhn/job-agent) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/yjxhn/job-agent) · 个人维护 · 中文 README
 
 **面向求职者的 LLM 求职 Agent：搜岗、精排、简历定制与投递追踪**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yjxhn/job-agent 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 12, 12]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 10 --> 15
+    line [12, 11, 12, 14]
 ```
 
-2026-10-31 12 → 2026-12-03 12（+0）
+2026-11-01 12 → 2026-12-04 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mr-Abood/GPTFree
 
-⭐ 53 · 推送 2025-12-07 · [GitHub](https://github.com/Mr-Abood/GPTFree) · [官网](https://algion.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **免费 OpenAI 兼容 API 服务：免注册获取密钥调用多家模型**
 

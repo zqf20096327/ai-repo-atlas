@@ -1,6 +1,6 @@
 # Halcyonsong/liteagent-template
 
-⭐ 50 · Java · NOASSERTION · 推送 2026-08-20 · [GitHub](https://github.com/Halcyonsong/liteagent-template) · 个人维护 · 中文 README
+⭐ 51 · Java · NOASSERTION · 推送 2026-08-20 · [GitHub](https://github.com/Halcyonsong/liteagent-template) · 个人维护 · 中文 README
 
 **Java 轻量级 LLM/Agent 调用框架：可插拔步骤编排与工具调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Halcyonsong/liteagent-template 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 49 --> 52
-    line [51, 50, 50]
+    line [51, 50, 51]
 ```
 
-2026-10-31 51 → 2026-12-03 50（-1）
+2026-11-01 51 → 2026-12-04 51（+0）
 
 
 ---

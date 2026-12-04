@@ -1,6 +1,6 @@
 # JoaquinRuiz/miscoshorts-ai
 
-⭐ 32 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/JoaquinRuiz/miscoshorts-ai) · [官网](https://youtu.be/zukJLVUwMxA) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JoaquinRuiz/miscoshorts-ai) · [官网](https://youtu.be/zukJLVUwMxA) · 个人维护
 
 **把长视频自动转为带字幕竖屏 Shorts 的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JoaquinRuiz/miscoshorts-ai 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-03"]
+    x-axis ["2026-11-13", "2026-12-04"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-13 32 → 2026-12-03 32（+0）
+2026-11-13 32 → 2026-12-04 32（+0）
 
 
 ---

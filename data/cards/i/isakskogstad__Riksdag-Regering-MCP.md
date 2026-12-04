@@ -1,6 +1,6 @@
 # isakskogstad/Riksdag-Regering-MCP
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/isakskogstad/Riksdag-Regering-MCP) · [官网](https://github.com/KSAklfszf921/Riksdag-Regering-MCP) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/isakskogstad/Riksdag-Regering-MCP) · [官网](https://github.com/KSAklfszf921/Riksdag-Regering-MCP) · 个人维护
 
 **为 LLM 提供瑞典议会与政府开放数据访问的 MCP 服务器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "isakskogstad/Riksdag-Regering-MCP 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-30", "2026-12-04"]
     y-axis "stars" 30 --> 33
     line [31, 32, 31, 31]
 ```
 
-2026-10-31 31 → 2026-12-03 31（+0）
+2026-11-01 31 → 2026-12-04 31（+0）
 
 
 ---

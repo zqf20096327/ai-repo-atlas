@@ -1,6 +1,6 @@
 # ashishpatel26/co-scientist
 
-⭐ 6 · Python · 推送 2026-11-19 · [GitHub](https://github.com/ashishpatel26/co-scientist) · 个人维护
+⭐ 7 · Python · 推送 2026-11-19 · [GitHub](https://github.com/ashishpatel26/co-scientist) · 个人维护
 
 **面向研究者：八 agent 协作生成可溯源引用的 arXiv 问答系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashishpatel26/co-scientist 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-20 3 → 2026-12-03 6（+3）
+2026-11-20 3 → 2026-12-04 7（+4）
 
 
 ---

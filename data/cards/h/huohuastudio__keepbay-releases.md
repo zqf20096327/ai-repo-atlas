@@ -1,6 +1,6 @@
 # huohuastudio/keepbay-releases
 
-⭐ 5 · 推送 2026-12-02 · [GitHub](https://github.com/huohuastudio/keepbay-releases) · [官网](https://keepbay.app) · 组织维护 · 中文 README
+⭐ 6 · 推送 2026-12-02 · [GitHub](https://github.com/huohuastudio/keepbay-releases) · [官网](https://keepbay.app) · 组织维护 · 中文 README
 
 **自部署 AI 资料管家：建索引管理现有文件夹，语义搜索与到期提醒**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "huohuastudio/keepbay-releases 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
-    y-axis "stars" 2 --> 6
-    line [3, 5]
+    title "huohuastudio/keepbay-releases 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-11-27 3 → 2026-12-03 5（+2）
+2026-11-27 3 → 2026-12-04 6（+3）
 
 
 ---

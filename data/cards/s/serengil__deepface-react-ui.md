@@ -1,6 +1,6 @@
 # serengil/deepface-react-ui
 
-⭐ 176 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/serengil/deepface-react-ui) · [官网](https://www.youtube.com/watch?v=WnUVYQP4h44&list=PLsS_1RYmYQQFdWqxQggXHynP1rqaYXv_E&index=1) · 个人维护
+⭐ 177 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/serengil/deepface-react-ui) · [官网](https://www.youtube.com/watch?v=WnUVYQP4h44&list=PLsS_1RYmYQQFdWqxQggXHynP1rqaYXv_E&index=1) · 个人维护
 
 **基于 ReactJS 的人脸识别与属性分析 Web 界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "serengil/deepface-react-ui 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 173 --> 177
-    line [174, 175, 174, 175, 176, 176]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 173 --> 178
+    line [174, 175, 174, 175, 176, 177]
 ```
 
-2026-10-31 174 → 2026-12-03 176（+2）
+2026-11-01 174 → 2026-12-04 177（+3）
 
 
 ---

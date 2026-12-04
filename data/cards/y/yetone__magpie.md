@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 44,739 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 45,268 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**将多个已付费模型计划池化的本地网关，供任意 agent 使用**
+**把多个已付费模型套餐池化，供任意 Agent 使用的本地网关**
 
-本地网关应用，将用户已订阅的各模型计划（订阅账号、编码计划 key、按量 key、本地模型）汇入统一池，任何 agent 都可通过其 127.0.0.1:3425 网关使用，网关在 OpenAI Chat/Responses、Anthropic Messages、Gemini 协议间转换。提供配额耗尽时的账号/路由组故障转移（smart/order/rotate/usage/pace 五种模式）、本地隐私掩码（默认关闭，需手动开启）、可选本地 CPU 模型（1.6 GB 下载）用于掩码识别。支持 70+ agent，安装方式含安装脚本、Nix、go install、Docker。
+一个本地应用与本地网关（127.0.0.1:3425）：将用户在 Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等订阅与 API key 池化为统一资源，供 Claude Code、Codex 等上百种 Agent 选用。网关在 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini 协议间翻译，含流式、工具调用与推理。机制包括路由组（smart/order/rotate/usage/pace）、多账户故障转移、默认关闭的本地隐私脱敏、意图路由与插件系统。适用于同时使用多个 Agent、多个供应商或多账户的用户；单一 Agent 单套餐用户 README 明确表示不需要。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@
 
 ## 能力要点
 
-- 本地网关在 OpenAI/Anthropic/Gemini 协议间互转，含流式、工具调用与推理
-- 路由组故障转移：一个账号配额耗尽自动切换下一个
-- 本地隐私掩码：key/密码/邮箱在请求发出前替换、回复中还原
-- macOS/Windows/Linux/Termux/Docker 运行，含菜单栏、TUI、Web UI 与 CLI
+- 本地网关翻译 OpenAI Chat / OpenAI Responses / Anthropic Messages / Gemini 协议
+- 路由组五种模式与多账户配额故障转移，Agent 不感知切换
+- 本地脱敏（默认关闭）：密钥/密码/邮箱在请求离开本机前替换、回复中还原
+- 支持 macOS/Windows/Linux 的菜单栏、窗口、TUI、Web UI、CLI、Docker 与 Termux
 
 ## 适用场景
 
-- 我在多个 agent（Claude Code、Codex 等）间复用已付费的订阅计划
-- 某个账号配额用完时自动切到下一个账号或模型
-- 希望发送给厂商的 prompt 中的密钥和邮箱先被掩码
+- 把 ChatGPT Pro 订阅的模型用于 Claude Code 等其他 Agent
+- 某个套餐配额用尽后自动切换到下一账户或模型
+- 在发送提示词前对本机密钥和隐私信息做脱敏
+- 用 CLI 一条命令为 Agent 切换模型
 
 ## 场景标签
 
@@ -45,20 +46,20 @@
 
 > L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L132: A **routing group** is several models an agent picks as one, such as `group/daily-coding`. The gateway spreads req
+> L113: > **Presets include** Anthropic · OpenAI · Google Gemini · Google Vertex AI · Amazon Bedrock (runtime and Mantle) 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yetone/magpie 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 18281 --> 47144
-    line [26200, 26878, 27524, 20686, 32220, 33845, 34669, 35387, 36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 18228 --> 47726
+    line [26878, 27524, 20686, 32220, 33845, 34669, 35387, 36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739, 45268]
 ```
 
-2026-10-31 26,200 → 2026-12-03 44,739（+18,539）
+2026-11-01 26,878 → 2026-12-04 45,268（+18,390）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `815a27b5d987` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6d0c437b9810` · [字段定义](../../DATASET.md)*

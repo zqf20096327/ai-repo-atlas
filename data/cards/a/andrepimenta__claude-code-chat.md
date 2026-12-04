@@ -1,6 +1,6 @@
 # andrepimenta/claude-code-chat
 
-⭐ 1,088 · JavaScript · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/andrepimenta/claude-code-chat) · [官网](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat) · 个人维护
+⭐ 1,087 · JavaScript · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/andrepimenta/claude-code-chat) · [官网](https://marketplace.visualstudio.com/items?itemName=AndrePimenta.claude-code-chat) · 个人维护
 
 **VS Code 扩展：为 Claude Code 提供图形化聊天界面**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 VS Code 扩展，为 Claude Code CLI 提供替代终端的�
 ```mermaid
 xychart-beta
     title "andrepimenta/claude-code-chat 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04"]
     y-axis "stars" 1085 --> 1090
-    line [1086, 1088, 1087, 1086, 1087, 1088, 1089, 1088, 1088]
+    line [1086, 1088, 1087, 1086, 1087, 1088, 1089, 1088, 1087]
 ```
 
-2026-10-31 1,086 → 2026-12-03 1,088（+2）
+2026-11-01 1,086 → 2026-12-04 1,087（+1）
 
 
 ---

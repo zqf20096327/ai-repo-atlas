@@ -1,6 +1,6 @@
 # nexus-research-lab/nexus
 
-⭐ 165 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nexus-research-lab/nexus) · [官网](https://www.nexusos.cn) · 组织维护 · 中文 README
+⭐ 166 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/nexus-research-lab/nexus) · [官网](https://www.nexusos.cn) · 组织维护 · 中文 README
 
 **面向企业/科研团队的多 Agent 协作平台**
 
@@ -46,13 +46,13 @@ Go/Node.js 实现的多 Agent 协作平台：每个 Agent 拥有独立身份、�
 
 ```mermaid
 xychart-beta
-    title "nexus-research-lab/nexus 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 153 --> 166
-    line [158, 159, 154, 160, 164, 165, 165]
+    title "nexus-research-lab/nexus 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 153 --> 167
+    line [159, 154, 160, 164, 165, 166]
 ```
 
-2026-10-31 158 → 2026-12-03 165（+7）
+2026-11-01 159 → 2026-12-04 166（+7）
 
 
 ---

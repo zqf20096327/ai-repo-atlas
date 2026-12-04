@@ -1,6 +1,6 @@
 # mishafyi/Apple-Docs-2.0-MCP
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mishafyi/Apple-Docs-2.0-MCP) · [官网](https://www.npmjs.com/package/apple-docs-2.0-mcp) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mishafyi/Apple-Docs-2.0-MCP) · [官网](https://www.npmjs.com/package/apple-docs-2.0-mcp) · 个人维护
 
 **给 AI 编程助手读 Apple 开发者文档的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mishafyi/Apple-Docs-2.0-MCP 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-01", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 29]
 ```
 
-2026-10-31 26 → 2026-12-03 27（+1）
+2026-11-01 26 → 2026-12-04 29（+3）
 
 
 ---

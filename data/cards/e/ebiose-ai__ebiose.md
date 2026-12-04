@@ -1,6 +1,6 @@
 # ebiose-ai/ebiose
 
-⭐ 108 · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/ebiose-ai/ebiose) · [官网](https://www.ebiose.com/) · 组织维护
+⭐ 109 · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/ebiose-ai/ebiose) · [官网](https://www.ebiose.com/) · 组织维护
 
 **创建与进化 AI agent 的开源框架（Inria 孵化）**
 
@@ -46,12 +46,12 @@ Inria（法国国家研究机构，scikit-learn 出品方）孵化公司 Ebiose 
 ```mermaid
 xychart-beta
     title "ebiose-ai/ebiose 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 104 --> 109
-    line [107, 105, 107, 108, 108]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 104 --> 110
+    line [107, 105, 107, 108, 109]
 ```
 
-2026-10-31 107 → 2026-12-03 108（+1）
+2026-11-01 107 → 2026-12-04 109（+2）
 
 
 ---

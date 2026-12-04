@@ -42,6 +42,18 @@
 > L6: Each of your devices has its own Pallas. You talk to it in one Main Chat that carries on from day to day, and the wo
 > L8: Pallas Agent is a native Swift and SwiftUI app with a mobile-adapted DeepSeek Harness engine built in. The engine an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deemo0666/pallas-agent 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 102 --> 104
+    line [103, 103]
+```
+
+2026-12-03 103 → 2026-12-04 103（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `d2d9782d4493` · [字段定义](../../DATASET.md)*

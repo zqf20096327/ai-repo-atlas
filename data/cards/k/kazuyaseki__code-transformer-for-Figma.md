@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "kazuyaseki/code-transformer-for-Figma 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-10-31 71 → 2026-12-03 71（+0）
+2026-11-01 71 → 2026-12-04 71（+0）
 
 
 ---

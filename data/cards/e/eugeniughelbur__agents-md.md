@@ -1,6 +1,6 @@
 # eugeniughelbur/agents-md
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/eugeniughelbur/agents-md) · [官网](https://eugeniughelbur.github.io/agents-md/) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/eugeniughelbur/agents-md) · [官网](https://eugeniughelbur.github.io/agents-md/) · 个人维护
 
 **为仓库生成并安全维护跨工具 AGENTS.md 的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eugeniughelbur/agents-md 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 15
-    line [11, 10, 13, 14, 14]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 9 --> 16
+    line [11, 10, 13, 14, 15]
 ```
 
-2026-10-31 11 → 2026-12-03 14（+3）
+2026-11-01 11 → 2026-12-04 15（+4）
 
 
 ---

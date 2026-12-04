@@ -1,6 +1,6 @@
 # mikeadolan/claude-brain
 
-⭐ 40 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/mikeadolan/claude-brain) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/mikeadolan/claude-brain) · 个人维护
 
 **给 Claude Code 用户的本地持久记忆层：SQLite 全量留存对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mikeadolan/claude-brain 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 34 --> 41
-    line [38, 35, 38, 39, 40, 40]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 34 --> 42
+    line [38, 35, 38, 39, 40, 41]
 ```
 
-2026-10-31 38 → 2026-12-03 40（+2）
+2026-11-01 38 → 2026-12-04 41（+3）
 
 
 ---

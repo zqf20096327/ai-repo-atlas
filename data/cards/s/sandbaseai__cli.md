@@ -1,6 +1,6 @@
 # sandbaseai/cli
 
-⭐ 186 · TypeScript · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
+⭐ 185 · TypeScript · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
 
 **AI CLI 与本地 MCP 桥：把 25 种 AI 客户端接入 2000+ 模型和 API**
 
@@ -45,12 +45,12 @@ SandBase CLI 是一个 Node.js 命令行工具与本地 MCP 桥，通过一次�
 ```mermaid
 xychart-beta
     title "sandbaseai/cli 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 183 --> 187
-    line [185, 184, 185, 186, 186]
+    line [185, 184, 185, 186, 185]
 ```
 
-2026-10-31 185 → 2026-12-03 186（+1）
+2026-11-01 185 → 2026-12-04 185（+0）
 
 
 ---

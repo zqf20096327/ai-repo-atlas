@@ -1,6 +1,6 @@
 # wexare-ai/modelxare
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wexare-ai/modelxare) · [官网](https://modelxare.com) · 组织维护
+⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wexare-ai/modelxare) · [官网](https://modelxare.com) · 组织维护
 
 **去中心化小模型平台：签名发布、本地校验并在设备/浏览器运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wexare-ai/modelxare 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    title "wexare-ai/modelxare 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 0 --> 69
-    line [3, 36, 55, 60, 63]
+    line [3, 36, 55, 60, 63, 61]
 ```
 
-2026-11-28 3 → 2026-12-03 63（+60）
+2026-11-28 3 → 2026-12-04 61（+58）
 
 
 ---

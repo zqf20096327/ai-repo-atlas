@@ -1,6 +1,6 @@
 # maddiedreese/shard
 
-⭐ 7 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maddiedreese/shard) · 个人维护
+⭐ 53 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maddiedreese/shard) · 个人维护
 
 **跨多台 Mac/Windows 组网聚合算力，本地跑更大 GGUF 模型**
 
@@ -40,6 +40,18 @@
 > L3: Run a local language model across a mix of Macs and Windows PCs. Pick one machine to coordinate inference and use th
 > L32: Extract matching RPC-enabled llama.cpp builds for each operating system and CPU architecture. I used Unsloth build 
 > L41: python3 shard.py --bin-dir ./runtime worker --bind 10.42.8.11
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maddiedreese/shard 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 57
+    line [7, 53]
+```
+
+2026-12-03 7 → 2026-12-04 53（+46）
 
 
 ---

@@ -1,6 +1,6 @@
 # video-db/StreamRAG
 
-⭐ 506 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/video-db/StreamRAG) · 组织维护
+⭐ 506 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/StreamRAG) · 组织维护
 
 **让开发者在 ChatGPT/Claude 中搜索并播放视频收藏集**
 
@@ -47,12 +47,12 @@ VideoDB 提供的视频搜索与流式 Agent 参考实现：上传视频建立�
 ```mermaid
 xychart-beta
     title "video-db/StreamRAG 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-18", "2026-11-22", "2026-12-04"]
     y-axis "stars" 503 --> 507
     line [504, 506, 506]
 ```
 
-2026-11-18 504 → 2026-12-03 506（+2）
+2026-11-18 504 → 2026-12-04 506（+2）
 
 
 ---

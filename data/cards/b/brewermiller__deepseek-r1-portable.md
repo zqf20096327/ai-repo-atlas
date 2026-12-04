@@ -1,6 +1,6 @@
 # brewermiller/deepseek-r1-portable
 
-⭐ 227 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/brewermiller/deepseek-r1-portable) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/brewermiller/deepseek-r1-portable) · [官网](https://rateclue.com/installer.php?ver=deepseek-r1-portable) · 个人维护 · 中文 README
 
 **给 Windows 用户的 DeepSeek R1 本地免安装运行包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brewermiller/deepseek-r1-portable 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 226 --> 238
-    line [237, 227]
+    title "brewermiller/deepseek-r1-portable 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 56 --> 253
+    line [237, 227, 72]
 ```
 
-2026-12-02 237 → 2026-12-03 227（-10）
+2026-12-02 237 → 2026-12-04 72（-165）
 
 
 ---

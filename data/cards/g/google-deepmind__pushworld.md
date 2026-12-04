@@ -1,6 +1,6 @@
 # google-deepmind/pushworld
 
-⭐ 97 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/google-deepmind/pushworld) · 组织维护
+⭐ 98 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/google-deepmind/pushworld) · 组织维护
 
 **操作规划基准：含工具与可动障碍的推动谜题集合与求解器对比**
 
@@ -47,12 +47,12 @@ DeepMind 维护的 PushWorld 操作规划基准：提供人可编辑格式存储
 ```mermaid
 xychart-beta
     title "google-deepmind/pushworld 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 95 --> 99
+    line [96, 97, 98]
 ```
 
-2026-10-31 96 → 2026-12-03 97（+1）
+2026-11-01 96 → 2026-12-04 98（+2）
 
 
 ---

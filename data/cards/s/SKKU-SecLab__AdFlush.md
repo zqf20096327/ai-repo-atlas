@@ -1,6 +1,6 @@
 # SKKU-SecLab/AdFlush
 
-⭐ 70 · HTML · 推送 2026-01-19 · [GitHub](https://github.com/SKKU-SecLab/AdFlush) · 组织维护
+⭐ 69 · HTML · 推送 2026-01-19 · [GitHub](https://github.com/SKKU-SecLab/AdFlush) · 组织维护
 
 **基于机器学习的 Chrome 广告与追踪器拦截扩展（WWW 2024 论文）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SKKU-SecLab/AdFlush 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    line [69, 70, 69]
 ```
 
-2026-10-31 69 → 2026-12-03 70（+1）
+2026-11-01 69 → 2026-12-04 69（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HuTa0kj/vetix
 
-⭐ 52 · Go · MIT · 推送 2026-09-29 · [GitHub](https://github.com/HuTa0kj/vetix) · 个人维护 · 中文 README
+⭐ 52 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HuTa0kj/vetix) · 个人维护 · 中文 README
 
 **扫描 agent SKILL 目录安全风险的 LLM-agent 安全扫描器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HuTa0kj/vetix 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-25", "2026-11-26", "2026-12-04"]
     y-axis "stars" 49 --> 53
     line [50, 51, 52, 52]
 ```
 
-2026-10-31 50 → 2026-12-03 52（+2）
+2026-11-01 50 → 2026-12-04 52（+2）
 
 
 ---

@@ -47,12 +47,12 @@ Expert Streaming Engine (ESE) 提供桌面应用 ESE Studio 与命令行工具�
 ```mermaid
 xychart-beta
     title "xero00000/expert-streaming-engine 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-15", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
     y-axis "stars" 20 --> 23
     line [22, 21, 21]
 ```
 
-2026-10-31 22 → 2026-12-03 21（-1）
+2026-11-01 22 → 2026-12-04 21（-1）
 
 
 ---

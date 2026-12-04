@@ -1,6 +1,6 @@
 # synbol/Awesome-Parameter-Efficient-Transfer-Learning
 
-⭐ 591 · 推送 2025-12-10 · [GitHub](https://github.com/synbol/Awesome-Parameter-Efficient-Transfer-Learning) · 个人维护
+⭐ 590 · 推送 2025-12-10 · [GitHub](https://github.com/synbol/Awesome-Parameter-Efficient-Transfer-Learning) · 个人维护
 
 **参数高效迁移学习（PEFT）论文与数据集资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "synbol/Awesome-Parameter-Efficient-Transfer-Learning 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-21", "2026-12-04"]
     y-axis "stars" 586 --> 593
-    line [588, 589, 587, 589, 590, 591, 592, 591, 591]
+    line [588, 589, 587, 589, 590, 591, 592, 591, 590]
 ```
 
-2026-10-31 588 → 2026-12-03 591（+3）
+2026-11-01 588 → 2026-12-04 590（+2）
 
 
 ---

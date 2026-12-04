@@ -1,6 +1,6 @@
 # yorkeccak/bio
 
-⭐ 357 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/yorkeccak/bio) · [官网](https://bio.valyu.ai) · 个人维护
+⭐ 357 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yorkeccak/bio) · [官网](https://bio.valyu.ai) · 个人维护
 
 **生物医药深度研究助手：对话式生成带引用的调研报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yorkeccak/bio 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-04"]
     y-axis "stars" 352 --> 358
     line [353, 354, 355, 356, 357, 357]
 ```
 
-2026-10-31 353 → 2026-12-03 357（+4）
+2026-11-01 353 → 2026-12-04 357（+4）
 
 
 ---

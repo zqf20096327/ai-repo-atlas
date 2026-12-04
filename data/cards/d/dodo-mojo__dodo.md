@@ -1,6 +1,6 @@
 # dodo-mojo/dodo
 
-⭐ 11 · Mojo · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/dodo-mojo/dodo) · 个人维护
+⭐ 11 · Mojo · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dodo-mojo/dodo) · 个人维护
 
 **Mojo 语言的 Web 框架，同一进程内置 AI/GPU/视觉能力**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dodo-mojo/dodo 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-11", "2026-11-25", "2026-12-04"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-11 10 → 2026-12-03 11（+1）
+2026-11-11 10 → 2026-12-04 11（+1）
 
 
 ---

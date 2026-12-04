@@ -1,6 +1,6 @@
 # Beingkarthik/Road-Damage-Detection-Severity-Assessment
 
-⭐ 5 · Python · 推送 2026-10-19 · [GitHub](https://github.com/Beingkarthik/Road-Damage-Detection-Severity-Assessment) · [官网](https://road-damage-detection-severity-assessment-vgzqefg8dabed4bkvx8q.streamlit.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **上传路面图片检测道路损伤并标注位置与置信度的 Web 应用**
 

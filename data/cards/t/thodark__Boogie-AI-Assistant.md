@@ -1,6 +1,6 @@
 # thodark/Boogie-AI-Assistant
 
-⭐ 4 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/thodark/Boogie-AI-Assistant) · [官网](https://thodark.github.io/Boogie-AI-Assistant/) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/thodark/Boogie-AI-Assistant) · [官网](https://thodark.github.io/Boogie-AI-Assistant/) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 Rust 原生实时语音 AI 桌面助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "thodark/Boogie-AI-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-26", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-03 4（+0）
+2026-11-26 4 → 2026-12-04 4（+0）
 
 
 ---

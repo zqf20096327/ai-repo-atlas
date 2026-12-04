@@ -1,6 +1,6 @@
 # khalilur14103026/crypto-accumulation-scanner
 
-⭐ 163 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/khalilur14103026/crypto-accumulation-scanner) · 个人维护
+⭐ 163 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/khalilur14103026/crypto-accumulation-scanner) · 个人维护
 
 **给加密货币交易者的社区版囤积形态扫描机器人，Telegram 推送排名清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "khalilur14103026/crypto-accumulation-scanner 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
+    title "khalilur14103026/crypto-accumulation-scanner 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
     y-axis "stars" 0 --> 230
-    line [18, 211, 163]
+    line [18, 211, 163, 163]
 ```
 
-2026-11-28 18 → 2026-12-03 163（+145）
+2026-11-28 18 → 2026-12-04 163（+145）
 
 
 ---

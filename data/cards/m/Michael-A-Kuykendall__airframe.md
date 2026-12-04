@@ -1,6 +1,6 @@
 # Michael-A-Kuykendall/airframe
 
-⭐ 25 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/airframe) · [官网](https://crates.io/crates/airframe) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/airframe) · [官网](https://crates.io/crates/airframe) · 个人维护
 
 **纯 Rust WebGPU 推理引擎：在多厂商 GPU 上运行 GGUF 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Michael-A-Kuykendall/airframe 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 20 --> 26
-    line [21, 25, 25]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 20 --> 27
+    line [21, 25, 26]
 ```
 
-2026-10-31 21 → 2026-12-03 25（+4）
+2026-11-01 21 → 2026-12-04 26（+5）
 
 
 ---

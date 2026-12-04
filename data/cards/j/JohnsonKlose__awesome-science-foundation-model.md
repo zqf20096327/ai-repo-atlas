@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "JohnsonKlose/awesome-science-foundation-model 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-03"]
+    title "JohnsonKlose/awesome-science-foundation-model 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-04"]
     y-axis "stars" 37 --> 42
-    line [39, 40, 38, 40, 41, 41]
+    line [40, 38, 40, 41, 41]
 ```
 
-2026-10-31 39 → 2026-12-03 41（+2）
+2026-11-01 40 → 2026-12-04 41（+1）
 
 
 ---

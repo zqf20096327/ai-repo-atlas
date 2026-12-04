@@ -1,6 +1,6 @@
 # Majika007/MaPic
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-05-18 · [GitHub](https://github.com/Majika007/MaPic) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-05-18 · [GitHub](https://github.com/Majika007/MaPic) · 个人维护
 
 **面向 AI 生成图片的浏览器：读取并展示生成元数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Majika007/MaPic 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    line [15, 14, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 14（-1）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

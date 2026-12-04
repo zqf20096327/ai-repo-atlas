@@ -45,12 +45,12 @@ DLK 以 lightning 的 Trainer 为训练核心、intc 为 config 管理系统，�
 ```mermaid
 xychart-beta
     title "cstsunfu/dlk 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-31 24 → 2026-12-03 24（+0）
+2026-11-01 24 → 2026-12-04 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-email
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/STARDUSTLC666/dsh-email) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 57 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/STARDUSTLC666/dsh-email) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的多账号邮件收发插件工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-email 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 47 --> 57
-    line [48, 49, 50, 51, 52, 53, 55, 56, 56]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 47 --> 58
+    line [48, 49, 50, 51, 52, 53, 55, 56, 57]
 ```
 
-2026-11-18 48 → 2026-12-03 56（+8）
+2026-11-18 48 → 2026-12-04 57（+9）
 
 
 ---

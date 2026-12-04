@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentsmith-tools/maintainer-agent 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-03"]
+    title "agentsmith-tools/maintainer-agent 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 12 --> 21
-    line [13, 19, 20]
+    line [13, 19, 20, 20]
 ```
 
-2026-11-21 13 → 2026-12-03 20（+7）
+2026-11-21 13 → 2026-12-04 20（+7）
 
 
 ---

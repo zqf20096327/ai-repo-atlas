@@ -1,6 +1,6 @@
 # Lap-Platform/LAP
 
-⭐ 349 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Lap-Platform/LAP) · [官网](https://lap.sh/) · 组织维护
+⭐ 347 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Lap-Platform/LAP) · [官网](https://lap.sh/) · 组织维护
 
 **把 API 规范编译为压缩的 Agent 原生格式的 CLI 平台**
 
@@ -46,12 +46,12 @@ Lean API Platform 提供 lapsh 命令行工具与注册表：将 OpenAPI、Graph
 ```mermaid
 xychart-beta
     title "Lap-Platform/LAP 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 344 --> 350
-    line [345, 346, 347, 349, 349]
+    line [345, 346, 347, 349, 347]
 ```
 
-2026-10-31 345 → 2026-12-03 349（+4）
+2026-11-01 345 → 2026-12-04 347（+2）
 
 
 ---

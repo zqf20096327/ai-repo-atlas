@@ -1,6 +1,6 @@
 # tangchunwu/IdeaScan
 
-⭐ 44 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/tangchunwu/IdeaScan) · [官网](https://ideascan.lovable.app) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/tangchunwu/IdeaScan) · [官网](https://ideascan.lovable.app) · 个人维护 · 中文 README
 
 **AI 创业点子验证平台：抓社媒痛点与竞品数据生成验证报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tangchunwu/IdeaScan 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 40 --> 45
-    line [41, 42, 41, 42, 43, 44]
+    title "tangchunwu/IdeaScan 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 40 --> 46
+    line [41, 42, 41, 42, 43, 44, 45]
 ```
 
-2026-10-31 41 → 2026-12-03 44（+3）
+2026-11-01 41 → 2026-12-04 45（+4）
 
 
 ---

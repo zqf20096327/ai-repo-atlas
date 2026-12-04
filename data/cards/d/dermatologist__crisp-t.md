@@ -1,6 +1,6 @@
 # dermatologist/crisp-t
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/dermatologist/crisp-t) · [官网](https://nuchange.ca/2025/10/crisp-t-ai-assisted-qualitative-research.html) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/dermatologist/crisp-t) · [官网](https://nuchange.ca/2025/10/crisp-t-ai-assisted-qualitative-research.html) · 个人维护
 
 **面向质性研究的文本+数值混合数据分析 CLI 工具包**
 
@@ -45,12 +45,12 @@ CRISP-T 是一套质性研究方法与工具包，将访谈文本、田野笔记
 ```mermaid
 xychart-beta
     title "dermatologist/crisp-t 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-10-31 13 → 2026-12-03 14（+1）
+2026-11-01 13 → 2026-12-04 14（+1）
 
 
 ---

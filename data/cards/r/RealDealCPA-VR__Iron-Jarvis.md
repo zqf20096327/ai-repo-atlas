@@ -1,6 +1,6 @@
 # RealDealCPA-VR/Iron-Jarvis
 
-⭐ 70 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/RealDealCPA-VR/Iron-Jarvis) · [官网](https://www.realdealcpa.ai) · 组织维护
+⭐ 70 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/RealDealCPA-VR/Iron-Jarvis) · [官网](https://www.realdealcpa.ai) · 组织维护
 
 **本地优先桌面端，统一编排 AI 代理、模型、工具与机器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RealDealCPA-VR/Iron-Jarvis 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-04"]
     y-axis "stars" 63 --> 71
     line [65, 64, 67, 68, 69, 70, 70]
 ```
 
-2026-10-31 65 → 2026-12-03 70（+5）
+2026-11-01 65 → 2026-12-04 70（+5）
 
 
 ---

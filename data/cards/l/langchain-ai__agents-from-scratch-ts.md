@@ -1,6 +1,6 @@
 # langchain-ai/agents-from-scratch-ts
 
-⭐ 52 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
+⭐ 52 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
 
 **LangGraph.js 邮件助手教程仓库：HITL 与记忆的渐进实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/agents-from-scratch-ts 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 51 --> 55
     line [53, 54, 52, 52]
 ```
 
-2026-10-31 53 → 2026-12-03 52（-1）
+2026-11-01 53 → 2026-12-04 52（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L97: - **15 Specialist AI Scouts:** 24/7 background screening agents stalking opportunities across 7 chains.
 > L98: - **Collaborative Consensus Protocol:** Multi-agent voting system requiring a strict $\ge 80\%$ confidence score be
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dizcorvus/opencatz-ai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `eef971fca167` · [字段定义](../../DATASET.md)*

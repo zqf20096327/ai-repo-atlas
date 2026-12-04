@@ -1,6 +1,6 @@
 # Himalayas-App/himalayas-mcp
 
-⭐ 21 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Himalayas-App/himalayas-mcp) · [官网](https://himalayas.app/mcp) · 组织维护
+⭐ 21 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Himalayas-App/himalayas-mcp) · [官网](https://himalayas.app/mcp) · 组织维护
 
 **远程招聘平台 Himalayas 的 MCP 服务器：求职/招聘工具接入 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Himalayas-App/himalayas-mcp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-31 21 → 2026-12-03 21（+0）
+2026-11-01 21 → 2026-12-04 21（+0）
 
 
 ---

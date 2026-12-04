@@ -1,6 +1,6 @@
 # leek-wars/leek-wars
 
-⭐ 208 · Vue · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/leek-wars/leek-wars) · [官网](https://leekwars.com) · 组织维护
+⭐ 207 · Vue · GPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/leek-wars/leek-wars) · [官网](https://leekwars.com) · 组织维护
 
 **多人大葱 AI 编程对战游戏 Leek Wars 的网站前端**
 
@@ -44,12 +44,12 @@ Leek Wars 是一款多人网页端 AI 编程游戏，玩家编写代码训练自
 ```mermaid
 xychart-beta
     title "leek-wars/leek-wars 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04"]
     y-axis "stars" 203 --> 209
-    line [204, 205, 206, 208, 208]
+    line [204, 205, 206, 208, 207]
 ```
 
-2026-10-31 204 → 2026-12-03 208（+4）
+2026-11-01 204 → 2026-12-04 207（+3）
 
 
 ---

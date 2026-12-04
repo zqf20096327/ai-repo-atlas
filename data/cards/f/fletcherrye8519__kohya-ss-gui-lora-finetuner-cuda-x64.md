@@ -1,6 +1,6 @@
 # fletcherrye8519/kohya-ss-gui-lora-finetuner-cuda-x64
 
-⭐ 164 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fletcherrye8519/kohya-ss-gui-lora-finetuner-cuda-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 便携版 LoRA 微调工具包（捆绑 CUDA 12.8）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

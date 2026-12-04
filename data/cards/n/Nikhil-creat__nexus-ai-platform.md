@@ -42,6 +42,18 @@
 > L20: Every internal tool starts the same way: someone hand-builds tables, forms, permissions and audit logs on top of an
 > L42: |**Multi-agent engine**|LangGraph supervisor with architect and codegen agents, a Docker sandbox that runs `tsc` an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/nexus-ai-platform 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `1b5df3cb3a50` · [字段定义](../../DATASET.md)*

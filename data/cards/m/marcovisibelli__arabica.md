@@ -1,6 +1,6 @@
 # marcovisibelli/arabica
 
-⭐ 4 · Swift · GPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/marcovisibelli/arabica) · [官网](https://marcovisibelli.github.io/arabica/) · 个人维护
+⭐ 4 · Swift · GPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/marcovisibelli/arabica) · [官网](https://marcovisibelli.github.io/arabica/) · 个人维护
 
 **给 Mac 用户的本地实时字幕与翻译：任意应用语音转英文字幕**
 
@@ -40,6 +40,18 @@ macOS 菜单栏应用，通过 ScreenCaptureKit 捕获系统音频（无需虚�
 
 > L24: **Arabica** is a free **AI live translator for macOS**. It listens to the
 > L214: |macOS 14.2 Sonoma, 15 Sequoia, 26 Tahoe on Apple Silicon (M1–M4)|✅ supported|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcovisibelli/arabica 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
 
 
 ---

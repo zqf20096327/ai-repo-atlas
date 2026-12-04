@@ -1,6 +1,6 @@
 # m92vyas/llm-reader
 
-⭐ 317 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/m92vyas/llm-reader) · 个人维护
+⭐ 317 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/m92vyas/llm-reader) · 个人维护
 
 **把网页转为 LLM 友好输入文本的 Python 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "m92vyas/llm-reader 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
+    title "m92vyas/llm-reader 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 313 --> 318
-    line [314, 315, 316, 315, 317]
+    line [314, 315, 316, 315, 317, 317]
 ```
 
-2026-10-31 314 → 2026-12-03 317（+3）
+2026-11-01 314 → 2026-12-04 317（+3）
 
 
 ---

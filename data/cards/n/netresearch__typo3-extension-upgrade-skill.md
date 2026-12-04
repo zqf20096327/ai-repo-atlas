@@ -1,6 +1,6 @@
 # netresearch/typo3-extension-upgrade-skill
 
-⭐ 13 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/netresearch/typo3-extension-upgrade-skill) · 组织维护
+⭐ 13 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/netresearch/typo3-extension-upgrade-skill) · 组织维护
 
 **给扩展开发者的 TYPO3 扩展升级 Agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "netresearch/typo3-extension-upgrade-skill 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-04"]
     y-axis "stars" 10 --> 14
     line [11, 12, 11, 12, 13, 13]
 ```
 
-2026-10-31 11 → 2026-12-03 13（+2）
+2026-11-01 11 → 2026-12-04 13（+2）
 
 
 ---

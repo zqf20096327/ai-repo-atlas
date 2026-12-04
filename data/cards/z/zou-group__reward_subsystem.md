@@ -1,6 +1,6 @@
 # zou-group/reward_subsystem
 
-⭐ 11 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/zou-group/reward_subsystem) · [官网](https://arxiv.org/abs/2602.00986) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/zou-group/reward_subsystem) · [官网](https://arxiv.org/abs/2602.00986) · 组织维护 · 中文 README
 
 **研究论文复现代码：定位 LLM 中的稀疏奖励子系统神经元**
 
@@ -45,12 +45,12 @@ NeurIPS 2026 论文 Sparse Reward Subsystem 的官方代码库。提供七步流
 ```mermaid
 xychart-beta
     title "zou-group/reward_subsystem 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 13]
 ```
 
-2026-11-28 10 → 2026-12-03 11（+1）
+2026-11-28 10 → 2026-12-04 13（+3）
 
 
 ---

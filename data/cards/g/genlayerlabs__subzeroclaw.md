@@ -1,6 +1,6 @@
 # genlayerlabs/subzeroclaw
 
-⭐ 140 · C · MIT · 推送 2026-11-29 · [GitHub](https://github.com/genlayerlabs/subzeroclaw) · [官网](https://subzeroclaw.com) · 组织维护
+⭐ 140 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/genlayerlabs/subzeroclaw) · [官网](https://subzeroclaw.com) · 组织维护
 
 **C 编写的极简 agentic 运行时，供开发者在边缘设备运行技能驱动 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "genlayerlabs/subzeroclaw 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
     y-axis "stars" 137 --> 141
     line [139, 138, 139, 140, 140]
 ```
 
-2026-10-31 139 → 2026-12-03 140（+1）
+2026-11-01 139 → 2026-12-04 140（+1）
 
 
 ---

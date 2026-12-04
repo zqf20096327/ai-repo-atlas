@@ -1,6 +1,6 @@
 # eric-tramel/slop-guard
 
-⭐ 172 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/eric-tramel/slop-guard) · [官网](https://eric-tramel.github.io/blog/2026-02-18-slop-guard/) · 个人维护
+⭐ 173 · Python · MIT · 推送 2026-07-09 · [GitHub](https://github.com/eric-tramel/slop-guard) · [官网](https://eric-tramel.github.io/blog/2026-02-18-slop-guard/) · 个人维护
 
 **规则式文风检查器：给文本的 AI 套话程度打分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eric-tramel/slop-guard 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 166 --> 173
-    line [167, 168, 167, 168, 169, 171, 172, 172]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-04"]
+    y-axis "stars" 166 --> 174
+    line [167, 168, 167, 168, 169, 171, 172, 173]
 ```
 
-2026-10-31 167 → 2026-12-03 172（+5）
+2026-11-01 167 → 2026-12-04 173（+6）
 
 
 ---

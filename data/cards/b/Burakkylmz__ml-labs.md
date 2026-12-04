@@ -1,6 +1,6 @@
 # Burakkylmz/ml-labs
 
-⭐ 18 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/Burakkylmz/ml-labs) · 个人维护
+⭐ 19 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/Burakkylmz/ml-labs) · 个人维护
 
 **基于 Docker 的机器学习动手实验环境与教程实验集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Burakkylmz/ml-labs 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 17, 18, 18]
+    x-axis ["2026-11-08", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 17, 18, 19]
 ```
 
-2026-11-08 14 → 2026-12-03 18（+4）
+2026-11-08 14 → 2026-12-04 19（+5）
 
 
 ---

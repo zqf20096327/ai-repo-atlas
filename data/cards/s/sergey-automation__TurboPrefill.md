@@ -1,6 +1,6 @@
 # sergey-automation/TurboPrefill
 
-⭐ 18 · C++ · MIT · 推送 2026-10-23 · [GitHub](https://github.com/sergey-automation/TurboPrefill) · 个人维护
+⭐ 19 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sergey-automation/TurboPrefill) · 个人维护
 
 **llama.cpp 多 GPU 长上下文 prefill 调度加速补丁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sergey-automation/TurboPrefill 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-16", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-16", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-10-31 15 → 2026-12-03 18（+3）
+2026-11-01 15 → 2026-12-04 19（+4）
 
 
 ---

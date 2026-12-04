@@ -1,6 +1,6 @@
 # epicsagas/Velith
 
-⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/epicsagas/Velith) · [官网](https://epicsagas.github.io/Velith/) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/epicsagas/Velith) · [官网](https://epicsagas.github.io/Velith/) · 个人维护 · 中文 README
 
 **面向写作者的 6 阶段 AI 出书流水线（Claude Code 插件），产出 EPUB/PDF**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "epicsagas/Velith 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 37 --> 42
-    line [40, 38, 40, 41, 41]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 37 --> 43
+    line [40, 38, 40, 41, 42]
 ```
 
-2026-10-31 40 → 2026-12-03 41（+1）
+2026-11-01 40 → 2026-12-04 42（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/swe-serve
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NVIDIA/swe-serve) · [官网](https://research.nvidia.com/benchmarks/swe-serve) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/swe-serve) · [官网](https://research.nvidia.com/benchmarks/swe-serve) · 组织维护
 
 **生产推理工程任务基准：53 个源自 SGLang PR 的 agent 评测**
 
@@ -46,12 +46,12 @@ NVIDIA 维护的 agentic 基准，包含 53 个源自 SGLang 已合并生产变�
 ```mermaid
 xychart-beta
     title "NVIDIA/swe-serve 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-04"]
     y-axis "stars" 18 --> 26
     line [21, 19, 23, 24, 25, 25]
 ```
 
-2026-10-30 21 → 2026-12-03 25（+4）
+2026-10-31 21 → 2026-12-04 25（+4）
 
 
 ---

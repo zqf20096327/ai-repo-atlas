@@ -1,6 +1,6 @@
 # Shilin-LU/MACE
 
-⭐ 391 · Jupyter Notebook · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/Shilin-LU/MACE) · 组织维护
+⭐ 388 · Jupyter Notebook · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/Shilin-LU/MACE) · 组织维护
 
 **CVPR 2024 官方实现：从文生图扩散模型中批量擦除概念**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shilin-LU/MACE 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 390 --> 392
-    line [391, 391]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 387 --> 392
+    line [391, 388]
 ```
 
-2026-10-31 391 → 2026-12-03 391（+0）
+2026-11-01 391 → 2026-12-04 388（-3）
 
 
 ---

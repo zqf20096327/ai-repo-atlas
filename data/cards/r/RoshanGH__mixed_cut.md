@@ -1,6 +1,6 @@
 # RoshanGH/mixed_cut
 
-⭐ 62 · Swift · MIT · 推送 2026-10-26 · [GitHub](https://github.com/RoshanGH/mixed_cut) · [官网](https://github.com/RoshanGH/mixed_cut/releases) · 个人维护 · 中文 README
+⭐ 63 · Swift · MIT · 推送 2026-10-26 · [GitHub](https://github.com/RoshanGH/mixed_cut) · [官网](https://github.com/RoshanGH/mixed_cut/releases) · 个人维护 · 中文 README
 
 **给广告投放团队的 macOS 混剪工具：AI 切分镜批量出广告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RoshanGH/mixed_cut 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 47 --> 63
-    line [50, 48, 52, 54, 55, 56, 58, 59, 60, 62, 62]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 47 --> 64
+    line [50, 48, 52, 54, 55, 56, 58, 59, 60, 62, 63]
 ```
 
-2026-10-31 50 → 2026-12-03 62（+12）
+2026-11-01 50 → 2026-12-04 63（+13）
 
 
 ---

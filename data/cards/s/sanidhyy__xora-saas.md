@@ -1,6 +1,6 @@
 # sanidhyy/xora-saas
 
-⭐ 29 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sanidhyy/xora-saas) · [官网](https://xora-saas.netlify.app) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sanidhyy/xora-saas) · [官网](https://xora-saas.netlify.app) · 个人维护
 
 **AI 视频剪辑 SaaS 的动画落地页模板（React）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sanidhyy/xora-saas 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-10-31 29 → 2026-12-03 29（+0）
+2026-11-01 29 → 2026-12-04 29（+0）
 
 
 ---

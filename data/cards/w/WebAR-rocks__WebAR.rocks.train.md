@@ -1,6 +1,6 @@
 # WebAR-rocks/WebAR.rocks.train
 
-⭐ 103 · JavaScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/WebAR-rocks/WebAR.rocks.train) · [官网](https://webar.rocks) · 组织维护
+⭐ 104 · JavaScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/WebAR-rocks/WebAR.rocks.train) · [官网](https://webar.rocks) · 组织维护
 
 **浏览器内神经网络训练环境：训练自有物体检测与 6DoF 位姿模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WebAR-rocks/WebAR.rocks.train 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "WebAR-rocks/WebAR.rocks.train 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 102 --> 105
-    line [104, 103]
+    line [104, 103, 104]
 ```
 
-2026-10-31 104 → 2026-12-03 103（-1）
+2026-11-01 104 → 2026-12-04 104（+0）
 
 
 ---

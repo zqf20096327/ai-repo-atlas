@@ -1,6 +1,6 @@
 # universal-tool-calling-protocol/utcp-mcp
 
-⭐ 222 · Python · 推送 2026-05-03 · [GitHub](https://github.com/universal-tool-calling-protocol/utcp-mcp) · 组织维护
+⭐ 223 · Python · 推送 2026-05-03 · [GitHub](https://github.com/universal-tool-calling-protocol/utcp-mcp) · 组织维护
 
 **将 UTCP 工具生态桥接为 MCP 服务的通用网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "universal-tool-calling-protocol/utcp-mcp 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 206 --> 223
-    line [207, 219, 221, 222, 222]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 206 --> 224
+    line [207, 219, 221, 222, 223]
 ```
 
-2026-10-31 207 → 2026-12-03 222（+15）
+2026-11-01 207 → 2026-12-04 223（+16）
 
 
 ---

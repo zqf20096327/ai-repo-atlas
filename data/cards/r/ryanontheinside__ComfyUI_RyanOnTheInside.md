@@ -1,6 +1,6 @@
 # ryanontheinside/ComfyUI_RyanOnTheInside
 
-⭐ 869 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/ryanontheinside/ComfyUI_RyanOnTheInside) · 个人维护
+⭐ 870 · Python · MIT · 推送 2026-03-20 · [GitHub](https://github.com/ryanontheinside/ComfyUI_RyanOnTheInside) · 个人维护
 
 **ComfyUI 反应性节点包：用音频/MIDI/运动等驱动图像与视频创作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ryanontheinside/ComfyUI_RyanOnTheInside 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 865 --> 870
-    line [867, 866, 867, 868, 867, 868, 869, 869]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 865 --> 871
+    line [867, 866, 867, 868, 867, 868, 869, 870]
 ```
 
-2026-10-31 867 → 2026-12-03 869（+2）
+2026-11-01 867 → 2026-12-04 870（+3）
 
 
 ---

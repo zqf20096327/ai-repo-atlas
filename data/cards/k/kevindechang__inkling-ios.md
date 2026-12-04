@@ -41,6 +41,18 @@
 > L43: - This is not an App Store app. `ios/` is a CLI systems benchmark harness. Building and sideloading on a physical i
 > L49: 2. **Hot-40 pinning:** top-40 experts per layer stay in RAM; cold experts 40-127 stream from flash.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kevindechang/inkling-ios 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `fa72df88073d` · [字段定义](../../DATASET.md)*

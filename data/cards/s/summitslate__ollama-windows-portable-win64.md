@@ -1,6 +1,6 @@
 # summitslate/ollama-windows-portable-win64
 
-⭐ 196 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/summitslate/ollama-windows-portable-win64) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/summitslate/ollama-windows-portable-win64) · [官网](https://befreg.com.py/channel.php?rel=ollama-windows-portable-win64) · 个人维护 · 中文 README
 
 **Ollama 的 Windows x64 便携版打包分发**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "summitslate/ollama-windows-portable-win64 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 195 --> 202
-    line [201, 196]
+    title "summitslate/ollama-windows-portable-win64 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 51 --> 214
+    line [201, 196, 64]
 ```
 
-2026-12-02 201 → 2026-12-03 196（-5）
+2026-12-02 201 → 2026-12-04 64（-137）
 
 
 ---

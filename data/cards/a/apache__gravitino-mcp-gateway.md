@@ -41,6 +41,18 @@ Apache Gravitino 项目下的 MCP 网关：用户通过 Okta/Keycloak/Microsoft 
 > L30: - **MCP proxy.** Streamable HTTP at `/mcp/<server ID>`, with per-server tool
 > L40: - **CLI** (`gravitino-mcp`). Signs in, configures installed AI clients, and runs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "apache/gravitino-mcp-gateway 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `52c7f7068291` · [字段定义](../../DATASET.md)*

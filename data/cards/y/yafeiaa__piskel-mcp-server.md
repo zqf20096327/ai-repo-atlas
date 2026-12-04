@@ -45,12 +45,12 @@ Piskel 像素画编辑器的 MCP（Model Context Protocol）服务器，供 AI �
 ```mermaid
 xychart-beta
     title "yafeiaa/piskel-mcp-server 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-31 19 → 2026-12-03 19（+0）
+2026-11-01 19 → 2026-12-04 19（+0）
 
 
 ---

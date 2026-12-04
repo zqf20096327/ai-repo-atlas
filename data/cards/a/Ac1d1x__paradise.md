@@ -40,6 +40,18 @@
 > L3: 一个 Telegram 风格的沉浸式 AI 聊天应用.
 > L24: - 支持 OpenAI 兼容格式、OpenAI Responses、Anthropic Messages、Gemini Beta，支持模型多模态输入
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ac1d1x/paradise 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-03 21 → 2026-12-04 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `bd9ef94bada7` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L5: every entry here is something I hit running modern AI on an RTX 50-series card: the error message, the mechanism beh
 > L40: 99 entries across seven files, newest first in each.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "notwitcheer/sm120-field-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-03 26 → 2026-12-04 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `641bd4385b48` · [字段定义](../../DATASET.md)*

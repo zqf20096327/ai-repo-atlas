@@ -1,6 +1,6 @@
 # intelligo-dev/intelligo
 
-⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/intelligo-dev/intelligo) · [官网](https://intelligo.dev) · 组织维护
+⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/intelligo-dev/intelligo) · [官网](https://intelligo.dev) · 组织维护
 
 **为垂直 AI SaaS 提供鉴权、计费、执行边界等应用层框架**
 
@@ -47,12 +47,12 @@ Intelligo 自述为垂直 AI SaaS 的应用框架，补齐 agent 之外的部分
 ```mermaid
 xychart-beta
     title "intelligo-dev/intelligo 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-11", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-12-04"]
     y-axis "stars" 430 --> 434
     line [431, 432, 433, 433]
 ```
 
-2026-10-31 431 → 2026-12-03 433（+2）
+2026-11-01 431 → 2026-12-04 433（+2）
 
 
 ---

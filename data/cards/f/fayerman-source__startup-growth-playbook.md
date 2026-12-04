@@ -1,6 +1,6 @@
 # fayerman-source/startup-growth-playbook
 
-⭐ 31 · MIT · 推送 2026-10-08 · [GitHub](https://github.com/fayerman-source/startup-growth-playbook) · 个人维护
+⭐ 30 · MIT · 推送 2026-10-08 · [GitHub](https://github.com/fayerman-source/startup-growth-playbook) · 个人维护
 
 **给 LLM agent 的创业增长策略手册：按产品阶段自动生成营销计划**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fayerman-source/startup-growth-playbook 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-28", "2026-12-04"]
     y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    line [30, 31, 30]
 ```
 
-2026-10-31 30 → 2026-12-03 31（+1）
+2026-11-01 30 → 2026-12-04 30（+0）
 
 
 ---

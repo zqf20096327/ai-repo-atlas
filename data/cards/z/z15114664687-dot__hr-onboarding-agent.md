@@ -1,6 +1,6 @@
 # z15114664687-dot/hr-onboarding-agent
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/z15114664687-dot/hr-onboarding-agent) · 个人维护 · 中文 README
+⭐ 100 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/z15114664687-dot/hr-onboarding-agent) · 个人维护 · 中文 README
 
 **Feishu/Lark 人力入职管理应用：AI 辅助文档提取与人工审核**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "z15114664687-dot/hr-onboarding-agent 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 99 --> 102
     line [101, 100, 100]
 ```
 
-2026-10-31 101 → 2026-12-03 100（-1）
+2026-11-01 101 → 2026-12-04 100（-1）
 
 
 ---

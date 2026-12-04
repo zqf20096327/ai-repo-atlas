@@ -1,6 +1,6 @@
 # kc-ml2/MARU-Lang
 
-⭐ 30 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/kc-ml2/MARU-Lang) · 组织维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/kc-ml2/MARU-Lang) · 组织维护 · 中文 README
 
 **面向企业环境的开源 RAG 聊天机器人引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kc-ml2/MARU-Lang 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-31 30 → 2026-12-03 30（+0）
+2026-11-01 30 → 2026-12-04 30（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Itay-guttman/ERP4
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Itay-guttman/ERP4) · [官网](https://erp-4.com) · 个人维护
+⭐ 21 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Itay-guttman/ERP4) · [官网](https://erp-4.com) · 个人维护
 
 **自托管 AI-native ERP，覆盖会计销售库存等模块**
 
@@ -41,6 +41,18 @@
 > L9: ERP4 is source-available and fully self-hosted: your PostgreSQL, your server, your AI provider.
 > L31: - **Bring your own AI:** Claude, OpenAI, Gemini, Azure OpenAI or an OpenAI-compatible model on
 > L32:  your own network. ERP4 works without AI too.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Itay-guttman/ERP4 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
+```
+
+2026-12-03 20 → 2026-12-04 21（+1）
 
 
 ---

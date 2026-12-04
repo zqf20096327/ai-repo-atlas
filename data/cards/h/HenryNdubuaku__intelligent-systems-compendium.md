@@ -1,6 +1,6 @@
 # HenryNdubuaku/intelligent-systems-compendium
 
-⭐ 7,821 · Cuda · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/) · 个人维护
+⭐ 7,822 · Cuda · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/) · 个人维护
 
 **面向工程师/研究者的开源 AI-数学-计算教科书（26 章）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HenryNdubuaku/intelligent-systems-compendium 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 7814 --> 7822
-    line [7815, 7821]
+    title "HenryNdubuaku/intelligent-systems-compendium 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 7814 --> 7823
+    line [7815, 7821, 7822]
 ```
 
-2026-12-02 7,815 → 2026-12-03 7,821（+6）
+2026-12-02 7,815 → 2026-12-04 7,822（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lord1Egypt/PocketClaw
 
-⭐ 18 · Go · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Lord1Egypt/PocketClaw) · [官网](https://github.com/Lord1Egypt/PocketClaw/releases/latest) · 个人维护 · 中文 README
+⭐ 19 · Go · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Lord1Egypt/PocketClaw) · [官网](https://github.com/Lord1Egypt/PocketClaw/releases/latest) · 个人维护 · 中文 README
 
 **运行在 Android 手机上的私人 AI agent：本地网关+工具，模型远端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lord1Egypt/PocketClaw 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 12 --> 19
-    line [14, 13, 16, 17, 18, 18]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 12 --> 20
+    line [14, 13, 16, 17, 18, 19]
 ```
 
-2026-10-31 14 → 2026-12-03 18（+4）
+2026-11-01 14 → 2026-12-04 19（+5）
 
 
 ---

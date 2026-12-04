@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thiswillbeyourgithub/AnnA_Anki_neuronal_Appendix 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-10-31 72 → 2026-12-03 72（+0）
+2026-11-01 72 → 2026-12-04 72（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CyberTron957/agent-teams
 
-⭐ 188 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/CyberTron957/agent-teams) · 个人维护
+⭐ 190 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/CyberTron957/agent-teams) · 个人维护
 
 **自托管多 AI Agent 团队编排系统，含调度、预算与看板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CyberTron957/agent-teams 星数(近 5 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 184 --> 189
-    line [185, 186, 187, 188, 188]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 184 --> 191
+    line [185, 186, 187, 188, 190]
 ```
 
-2026-11-12 185 → 2026-12-03 188（+3）
+2026-11-12 185 → 2026-12-04 190（+5）
 
 
 ---

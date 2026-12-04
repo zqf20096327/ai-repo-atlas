@@ -1,6 +1,6 @@
 # langchain-ai/langchain-upstage
 
-⭐ 16 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/langchain-ai/langchain-upstage) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-upstage) · 组织维护
 
 **LangChain 的 Upstage 模型集成包**
 
@@ -43,12 +43,12 @@ langchain-ai 组织下的集成仓库，包含单一 Python 包 langchain-upstag
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-upstage 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 15 --> 18
     line [16, 17, 16, 16]
 ```
 
-2026-10-31 16 → 2026-12-03 16（+0）
+2026-11-01 16 → 2026-12-04 16（+0）
 
 
 ---

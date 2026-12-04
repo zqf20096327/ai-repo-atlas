@@ -41,6 +41,18 @@
 > L15: > **汉化与原作声明**：本项目是对英文原版 **《The Last Boring Slide》** 的**非商业社区简体中文汉化版**。原作品由开发者 **Nikita（@fluxxrider）** 通过一句提示词让 Clau
 > L26: - 👉 **点击打开在线体验页**：**https://huanghfzhufeng.github.io/the-last-boring-slide-zh/**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huanghfzhufeng/the-last-boring-slide-zh 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `b85eee96afb1` · [字段定义](../../DATASET.md)*

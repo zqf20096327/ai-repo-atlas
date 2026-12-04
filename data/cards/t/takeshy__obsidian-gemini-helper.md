@@ -1,6 +1,6 @@
 # takeshy/obsidian-gemini-helper
 
-⭐ 117 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
+⭐ 117 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
 
 **Obsidian 插件：提供 Gemini 驱动的聊天、工作流自动化与 RAG 搜索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "takeshy/obsidian-gemini-helper 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-14", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-14", "2026-12-04"]
     y-axis "stars" 116 --> 119
     line [117, 118, 117, 117]
 ```
 
-2026-10-31 117 → 2026-12-03 117（+0）
+2026-11-01 117 → 2026-12-04 117（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # VAST-AI-Research/SeqTex
 
-⭐ 51 · Python · NOASSERTION · 推送 2025-12-12 · [GitHub](https://github.com/VAST-AI-Research/SeqTex) · [官网](https://yuanze1024.github.io/SeqTex/) · 组织维护 · 中文 README
+⭐ 52 · Python · NOASSERTION · 推送 2025-12-12 · [GitHub](https://github.com/VAST-AI-Research/SeqTex) · [官网](https://yuanze1024.github.io/SeqTex/) · 组织维护 · 中文 README
 
 **基于视频扩散先验的端到端 3D 网格纹理生成方法**
 
@@ -46,12 +46,12 @@ SIGGRAPH Asia 2025 会议论文的官方实现：SeqTex 利用视频扩散先验
 ```mermaid
 xychart-beta
     title "VAST-AI-Research/SeqTex 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-15", "2026-12-03"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
+    y-axis "stars" 49 --> 53
+    line [50, 51, 52]
 ```
 
-2026-10-31 50 → 2026-12-03 51（+1）
+2026-11-01 50 → 2026-12-04 52（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shreyan1/machine-unlearning-course
 
-⭐ 5 · Jupyter Notebook · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/Shreyan1/machine-unlearning-course) · [官网](machine-unlearning.shreyanbasuray.com) · 个人维护
+⭐ 5 · Jupyter Notebook · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Shreyan1/machine-unlearning-course) · [官网](machine-unlearning.shreyanbasuray.com) · 个人维护
 
 **机器遗忘实践课程：让 ML 模型与 LLM 遗忘数据并给出证明**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shreyan1/machine-unlearning-course 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-25", "2026-12-04"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-10-29 3 → 2026-12-03 5（+2）
+2026-10-30 3 → 2026-12-04 5（+2）
 
 
 ---

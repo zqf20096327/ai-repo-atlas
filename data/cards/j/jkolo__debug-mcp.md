@@ -1,6 +1,6 @@
 # jkolo/debug-mcp
 
-⭐ 31 · C# · AGPL-3.0 · 推送 2026-08-26 · [GitHub](https://github.com/jkolo/debug-mcp) · [官网](https://debug-mcp.net) · 个人维护
+⭐ 32 · C# · AGPL-3.0 · 推送 2026-08-26 · [GitHub](https://github.com/jkolo/debug-mcp) · [官网](https://debug-mcp.net) · 个人维护
 
 **让 AI agent 交互式调试 .NET 应用的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jkolo/debug-mcp 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 29 --> 32
-    line [31, 30, 31, 31]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 29 --> 33
+    line [31, 30, 31, 32]
 ```
 
-2026-10-31 31 → 2026-12-03 31（+0）
+2026-11-01 31 → 2026-12-04 32（+1）
 
 
 ---

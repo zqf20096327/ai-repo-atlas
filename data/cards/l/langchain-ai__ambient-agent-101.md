@@ -1,6 +1,6 @@
 # langchain-ai/ambient-agent-101
 
-⭐ 35 · Jupyter Notebook · 推送 2026-11-16 · [GitHub](https://github.com/langchain-ai/ambient-agent-101) · 组织维护
+⭐ 35 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/ambient-agent-101) · 组织维护
 
 **通过构建环境邮件助手学习 LangGraph 基础的教程仓库**
 
@@ -45,12 +45,12 @@ LangChain 官方的教学仓库，是 LangChain Academy 内容的浓缩版，面
 ```mermaid
 xychart-beta
     title "langchain-ai/ambient-agent-101 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-10-31 35 → 2026-12-03 35（+0）
+2026-11-01 35 → 2026-12-04 35（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: **The web stage for your LangGraph agent.** A chat workspace for LangGraph and deepagents agents — real-time streami
 > L17: langstage is the web stage (and namesake) of the **LangStage family**: write your agent once — any LangGraph `Compi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dkedar7/langstage 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `25fe083cdfcf` · [字段定义](../../DATASET.md)*

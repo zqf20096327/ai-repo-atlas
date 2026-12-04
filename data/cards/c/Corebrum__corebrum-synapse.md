@@ -1,6 +1,6 @@
 # Corebrum/corebrum-synapse
 
-⭐ 181 · C · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Corebrum/corebrum-synapse) · [官网](https://corebrum.com/synapse) · 组织维护
+⭐ 182 · C · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Corebrum/corebrum-synapse) · [官网](https://corebrum.com/synapse) · 组织维护
 
 **把 ROS 2 机器人接入多种 AI Agent 平台的插件层**
 
@@ -46,12 +46,12 @@ Corebrum Synapse（前身为 AgenticROS）是一个面向 ROS 2 机器人的 AI 
 ```mermaid
 xychart-beta
     title "Corebrum/corebrum-synapse 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-04"]
     y-axis "stars" 178 --> 183
-    line [179, 180, 182, 181, 181]
+    line [179, 180, 182, 181, 182]
 ```
 
-2026-11-01 179 → 2026-12-03 181（+2）
+2026-11-01 179 → 2026-12-04 182（+3）
 
 
 ---

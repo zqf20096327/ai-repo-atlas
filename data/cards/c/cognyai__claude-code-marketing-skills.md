@@ -1,6 +1,6 @@
 # cognyai/claude-code-marketing-skills
 
-⭐ 119 · HTML · 推送 2026-10-12 · [GitHub](https://github.com/cognyai/claude-code-marketing-skills) · [官网](https://cogny.com) · 组织维护
+⭐ 119 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cognyai/claude-code-marketing-skills) · [官网](https://cogny.com) · 组织维护
 
 **面向 Claude Code 等 AI 编码工具的营销技能包（SEO/广告/邮件）**
 
@@ -11,7 +11,7 @@ Cogny 公司维护的营销类 agent 技能集合，安装到 Claude Code、Curs
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@ Cogny 公司维护的营销类 agent 技能集合，安装到 Claude Code、Curs
 
 ```mermaid
 xychart-beta
-    title "cognyai/claude-code-marketing-skills 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
+    title "cognyai/claude-code-marketing-skills 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04"]
     y-axis "stars" 109 --> 120
-    line [111, 112, 110, 114, 116, 117, 118, 119, 119]
+    line [112, 110, 114, 116, 117, 118, 119, 119]
 ```
 
-2026-10-31 111 → 2026-12-03 119（+8）
+2026-11-01 112 → 2026-12-04 119（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Minglink/DeepSeek-Harness-Hub
 
-⭐ 14 · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Minglink/DeepSeek-Harness-Hub) · [官网](https://deepseek.stream) · 个人维护 · 中文 README
+⭐ 12 · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Minglink/DeepSeek-Harness-Hub) · [官网](https://deepseek.stream) · 个人维护 · 中文 README
 
 **DeepSeek 生态插件市场与一键安装协议规范文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Minglink/DeepSeek-Harness-Hub 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 11 --> 15
+    line [14, 12]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 12（-2）
 
 
 ---

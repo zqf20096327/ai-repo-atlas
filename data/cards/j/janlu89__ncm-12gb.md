@@ -1,6 +1,6 @@
 # janlu89/ncm-12gb
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/janlu89/ncm-12gb) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/janlu89/ncm-12gb) · 个人维护
 
 **在单张 12GB 消费级 GPU 上复现训练 Next-Concept Model 的研究笔记**
 
@@ -40,6 +40,18 @@
 > L26: **How far can a Next-Concept Model get on one consumer GPU?** This study trains the tokenizer and generator on Tiny
 > L62: Next-Concept Models generate text from coarse to fine. A VQ-VAE tokenizer compresses a story into a hierarchy of di
 > L58: > **Scope:** a study of training at small budgets on an RTX 3080 Ti (12 GB), not a full reproduction of the NCM pap
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "janlu89/ncm-12gb 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

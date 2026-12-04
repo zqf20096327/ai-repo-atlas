@@ -1,6 +1,6 @@
 # ZYHUO/nyat-bot
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ZYHUO/nyat-bot) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZYHUO/nyat-bot) · 个人维护 · 中文 README
 
 **Telegram 群聊自主参与型 agent 机器人（TypeScript）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZYHUO/nyat-bot 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-31 12 → 2026-12-03 12（+0）
+2026-11-01 12 → 2026-12-04 12（+0）
 
 
 ---

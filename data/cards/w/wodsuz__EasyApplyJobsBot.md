@@ -1,6 +1,6 @@
 # wodsuz/EasyApplyJobsBot
 
-⭐ 840 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/wodsuz/EasyApplyJobsBot) · [官网](https://www.apllie.com/en) · 个人维护
+⭐ 841 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/wodsuz/EasyApplyJobsBot) · [官网](https://www.apllie.com/en) · 个人维护
 
 **自动投递 LinkedIn Easy Apply 职位的 Python 求职机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wodsuz/EasyApplyJobsBot 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 831 --> 841
-    line [833, 834, 832, 837, 839, 838, 839, 840, 840]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 831 --> 842
+    line [833, 834, 832, 837, 839, 838, 839, 840, 841]
 ```
 
-2026-10-31 833 → 2026-12-03 840（+7）
+2026-11-01 833 → 2026-12-04 841（+8）
 
 
 ---

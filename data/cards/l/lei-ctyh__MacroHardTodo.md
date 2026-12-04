@@ -1,6 +1,6 @@
 # lei-ctyh/MacroHardTodo
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · 个人维护 · 中文 README
 
 **本地优先的 Microsoft To Do 开源替代品，支持迁移/同步/AI 代理接入**
 
@@ -40,6 +40,18 @@
 > L4:  An open-source alternative to Microsoft To Do.
 > L59: - **Desktop + Mobile + AI Agents**: Share one domain core (`@macrohard-todo/core`) across Windows, macOS, Linux, An
 > L99: - **AI Agent Bridge (CLI & MCP)**: Standalone `macrohard-todo-mcp` package (`apps/agent-bridge`) exposing `macrohar
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lei-ctyh/MacroHardTodo 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 17
+    line [12, 16]
+```
+
+2026-12-03 12 → 2026-12-04 16（+4）
 
 
 ---

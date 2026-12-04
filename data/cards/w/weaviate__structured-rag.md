@@ -1,6 +1,6 @@
 # weaviate/structured-rag
 
-⭐ 120 · Jupyter Notebook · 推送 2026-04-27 · [GitHub](https://github.com/weaviate/structured-rag) · [官网](https://arxiv.org/abs/2408.11061) · 组织维护
+⭐ 121 · Jupyter Notebook · 推送 2026-04-27 · [GitHub](https://github.com/weaviate/structured-rag) · [官网](https://arxiv.org/abs/2408.11061) · 组织维护
 
 **评测 LLM 在 RAG 任务中遵循 JSON 格式指令能力的基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/structured-rag 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 119 --> 121
-    line [120, 120]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 119 --> 122
+    line [120, 121]
 ```
 
-2026-10-31 120 → 2026-12-03 120（+0）
+2026-11-01 120 → 2026-12-04 121（+1）
 
 
 ---

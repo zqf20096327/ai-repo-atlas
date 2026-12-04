@@ -1,6 +1,6 @@
 # supElement/ComfyUI_Element_easy
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/supElement/ComfyUI_Element_easy) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/supElement/ComfyUI_Element_easy) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的可视化交互节点集：剪辑、素材管理与调色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "supElement/ComfyUI_Element_easy 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-04"]
     y-axis "stars" 12 --> 16
     line [15, 13, 14, 15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

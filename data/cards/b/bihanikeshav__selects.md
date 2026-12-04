@@ -42,6 +42,18 @@
 > L46: |Discovery search|Natural-language + tag search over on-device SigLIP 2 embeddings|
 > L116: **API-first**: a FastAPI backend does all the work; every client — web UI, CLI, future mobile — is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bihanikeshav/selects 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `2bff3de6c6e3` · [字段定义](../../DATASET.md)*

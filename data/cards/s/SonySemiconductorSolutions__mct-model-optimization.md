@@ -45,13 +45,13 @@ Sony 半导体团队开源的模型压缩工具包，在算力与存储受限的
 
 ```mermaid
 xychart-beta
-    title "SonySemiconductorSolutions/mct-model-optimization 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-03"]
+    title "SonySemiconductorSolutions/mct-model-optimization 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-03", "2026-12-04"]
     y-axis "stars" 449 --> 453
-    line [451, 450, 451, 450, 452]
+    line [451, 450, 451, 450, 452, 452]
 ```
 
-2026-10-31 451 → 2026-12-03 452（+1）
+2026-11-01 451 → 2026-12-04 452（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # autohandai/commander
 
-⭐ 90 · TypeScript · 推送 2026-06-09 · [GitHub](https://github.com/autohandai/commander) · [官网](https://www.autohand.ai/commander) · 组织维护
+⭐ 91 · TypeScript · 推送 2026-06-09 · [GitHub](https://github.com/autohandai/commander) · [官网](https://www.autohand.ai/commander) · 组织维护
 
 **编排多个 CLI 编码代理的本地 Tauri 桌面端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "autohandai/commander 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 86 --> 91
-    line [87, 88, 89, 90, 90]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 86 --> 92
+    line [87, 88, 89, 90, 91]
 ```
 
-2026-10-31 87 → 2026-12-03 90（+3）
+2026-11-01 87 → 2026-12-04 91（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Natsubrei/dsh-comfyui-panel
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Natsubrei/dsh-comfyui-panel) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Natsubrei/dsh-comfyui-panel) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness Web UI 中嵌入 ComfyUI 编辑器，模型可读写运行工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Natsubrei/dsh-comfyui-panel 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-12-04"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-08 4 → 2026-12-03 6（+2）
+2026-11-08 4 → 2026-12-04 6（+2）
 
 
 ---

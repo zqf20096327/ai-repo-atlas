@@ -1,6 +1,6 @@
 # MockLoop/mockloop-mcp
 
-⭐ 18 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MockLoop/mockloop-mcp) · [官网](https://mockloop.com) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MockLoop/mockloop-mcp) · [官网](https://mockloop.com) · 组织维护
 
 **MCP 服务器：从 OpenAPI 规范生成 Mock API 并做测试分析**
 
@@ -46,12 +46,12 @@ MockLoop MCP 是面向 AI 辅助 API 开发工作流的 Model Context Protocol (
 ```mermaid
 xychart-beta
     title "MockLoop/mockloop-mcp 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # gdsfactory/sax
 
-⭐ 139 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/gdsfactory/sax) · [官网](https://gdsfactory.github.io/sax/) · 组织维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/gdsfactory/sax) · [官网](https://gdsfactory.github.io/sax/) · 组织维护
 
 **基于 JAX 的 S 参数频域光子集成电路仿真与优化库**
 
@@ -46,12 +46,12 @@ SAX 是构建在 JAX 之上的散射参数（S-parameter）电路仿真器与优
 ```mermaid
 xychart-beta
     title "gdsfactory/sax 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 130 --> 140
-    line [134, 135, 131, 137, 138, 139, 139]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 130 --> 141
+    line [134, 135, 131, 137, 138, 139, 140]
 ```
 
-2026-10-31 134 → 2026-12-03 139（+5）
+2026-11-01 134 → 2026-12-04 140（+6）
 
 
 ---

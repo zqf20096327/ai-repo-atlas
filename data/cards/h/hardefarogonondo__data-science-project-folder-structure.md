@@ -1,6 +1,6 @@
 # hardefarogonondo/data-science-project-folder-structure
 
-⭐ 24 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/hardefarogonondo/data-science-project-folder-structure) · 个人维护
+⭐ 25 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/hardefarogonondo/data-science-project-folder-structure) · 个人维护
 
 **数据科学项目目录结构模板：从原始数据到模型部署的标准化布局**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hardefarogonondo/data-science-project-folder-structure 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-10-31 24 → 2026-12-03 24（+0）
+2026-11-01 24 → 2026-12-04 25（+1）
 
 
 ---

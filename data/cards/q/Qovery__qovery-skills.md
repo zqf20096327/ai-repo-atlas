@@ -1,6 +1,6 @@
 # Qovery/qovery-skills
 
-⭐ 15 · Shell · 推送 2026-11-26 · [GitHub](https://github.com/Qovery/qovery-skills) · 组织维护
+⭐ 15 · Shell · 推送 2026-12-03 · [GitHub](https://github.com/Qovery/qovery-skills) · 组织维护
 
 **Qovery 官方 AI agent 技能集：让 agent 部署运维 Kubernetes 应用**
 
@@ -45,12 +45,12 @@ Qovery 公司维护的 Agent Skills 集合，包含 11 个 SKILL.md 格式技能
 ```mermaid
 xychart-beta
     title "Qovery/qovery-skills 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-13", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-13", "2026-12-02", "2026-12-04"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-10-31 13 → 2026-12-03 15（+2）
+2026-11-01 13 → 2026-12-04 15（+2）
 
 
 ---

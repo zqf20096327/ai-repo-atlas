@@ -1,6 +1,6 @@
 # andyzengmath/claude-code-on-copilot
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/andyzengmath/claude-code-on-copilot) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/andyzengmath/claude-code-on-copilot) · 个人维护
 
 **让 Claude Code 经本地代理运行在已有 GitHub Copilot 订阅上**
 
@@ -40,6 +40,18 @@
 > L1: Claude Code on Copilot. Run Claude Code on the GitHub Copilot plan you already have: on your machine, Claude Code se
 > L9: **Use Claude Code with your GitHub Copilot subscription.** This small proxy runs on your machine and sends Claude Co
 > L26:  Request flow. On your machine, Claude Code sends ordinary Anthropic API requests, with ANTHROPIC_BASE_URL set to 1
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andyzengmath/claude-code-on-copilot 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-03 4 → 2026-12-04 5（+1）
 
 
 ---

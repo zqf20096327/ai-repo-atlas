@@ -1,6 +1,6 @@
 # AndersonAdelino/placar-da-verdade
 
-⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/AndersonAdelino/placar-da-verdade) · [官网](https://placardaverdade.com.br) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **实时核查政治辩论事实并公开计分的机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

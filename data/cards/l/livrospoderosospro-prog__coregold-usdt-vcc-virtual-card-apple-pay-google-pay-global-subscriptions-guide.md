@@ -1,6 +1,6 @@
 # livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide
 
-⭐ 27 · 推送 2026-12-01 · [GitHub](https://github.com/livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 41 · 推送 2026-12-01 · [GitHub](https://github.com/livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向海外订阅用户的 CoreGold 虚拟卡开卡与绑卡指南**
 
@@ -40,6 +40,18 @@
 > L2: 虚拟信用卡 + Apple Pay &amp; Google Pay 双引擎驱动——结合 CoreGold 全场景海报，详解如何一卡打通 VPS 云服务、AI 工具、海外域名、流媒体与日常 SaaS 订阅，同时做好多卡隔离与隐私保护
 > L9: ### 🔍 核心干货：用好“CoreGold 虚拟卡 + 双数字钱包”的 5 个实战技巧
 > L34: ### 🧭 CoreGold 极简开卡与绑定流程（一看就会）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 26 --> 42
+    line [27, 41]
+```
+
+2026-12-03 27 → 2026-12-04 41（+14）
 
 
 ---

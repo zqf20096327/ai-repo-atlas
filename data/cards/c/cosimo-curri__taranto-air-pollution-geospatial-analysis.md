@@ -41,6 +41,18 @@
 > L5: Developed at **Politecnico di Bari** as part of the **Master's Degree in Computer Engineering**, **Artificial Intell
 > L15: These are research workflows and exploratory analyses, **not a live air-quality monitoring service** or a source-ap
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cosimo-curri/taranto-air-pollution-geospatial-analysis 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-03 6 → 2026-12-04 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 low · 依据 README sha `8bde7a952a47` · [字段定义](../../DATASET.md)*

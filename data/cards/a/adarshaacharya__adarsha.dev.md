@@ -1,6 +1,6 @@
 # adarshaacharya/adarsha.dev
 
-⭐ 28 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/adarshaacharya/adarsha.dev) · [官网](https://adarsha.dev) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/adarshaacharya/adarsha.dev) · [官网](https://adarsha.dev) · 个人维护
 
 **个人作品集与博客网站，带页面问答聊天组件**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "adarshaacharya/adarsha.dev 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-10-31 28 → 2026-12-03 28（+0）
+2026-11-01 28 → 2026-12-04 28（+0）
 
 
 ---

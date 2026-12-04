@@ -1,6 +1,6 @@
 # 1nn0k3sh4/Kimi-Case-Battle-For-Pricing
 
-⭐ 17 · MIT · 推送 2026-01-23 · [GitHub](https://github.com/1nn0k3sh4/Kimi-Case-Battle-For-Pricing) · 个人维护
+⭐ 16 · MIT · 推送 2026-01-23 · [GitHub](https://github.com/1nn0k3sh4/Kimi-Case-Battle-For-Pricing) · 个人维护
 
 **人机交互案例研究文档：记录通过对话影响模型定价参数的实验**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "1nn0k3sh4/Kimi-Case-Battle-For-Pricing 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-10-31 17 → 2026-12-03 17（+0）
+2026-11-01 17 → 2026-12-04 16（-1）
 
 
 ---

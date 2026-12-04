@@ -1,6 +1,6 @@
 # abc1317679842-ui/vortex-modname-zh
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/abc1317679842-ui/vortex-modname-zh) · [官网](https://www.nexusmods.com/site/mods/2475) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 Vortex 模组管理器做全界面汉化与模组名 AI 翻译的扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

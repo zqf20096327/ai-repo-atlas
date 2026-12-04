@@ -41,6 +41,18 @@
 > L79: |**15 skills**|One per step, from the first product interview to the merged pull request. All namespaced `/wf:<name
 > L81: |**Guardrail hooks**|A `PreToolUse` hook on Bash blocks `--no-verify`, force-pushing or deleting the trunk, and `gh
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rafagomes/ai-workflow 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `be7f9945ed80` · [字段定义](../../DATASET.md)*

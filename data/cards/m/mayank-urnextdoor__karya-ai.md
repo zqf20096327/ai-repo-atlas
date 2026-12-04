@@ -1,6 +1,6 @@
 # mayank-urnextdoor/karya-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mayank-urnextdoor/karya-ai) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mayank-urnextdoor/karya-ai) · 个人维护
 
 **为印度小商家在 WhatsApp/邮件上代客沟通并需店主审批的 LLM agent**
 
@@ -40,6 +40,18 @@
 > L3: An LLM agent for small-business customer messages that asks the owner before it does anything risky.
 > L94: |Approvals by risk|Every tool declares a risk (`read`, `write`, `send`, `money`) and each workflow has a tool allow
 > L139: `simulate --script` replays a pack's demo offline. Set `ANTHROPIC_API_KEY` and drop
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mayank-urnextdoor/karya-ai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

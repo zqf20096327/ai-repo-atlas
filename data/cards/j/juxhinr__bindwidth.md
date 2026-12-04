@@ -1,6 +1,6 @@
 # juxhinr/bindwidth
 
-⭐ 110 · JavaScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/juxhinr/bindwidth) · [官网](https://juxhinr.github.io/bindwidth/) · 个人维护
+⭐ 111 · JavaScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/juxhinr/bindwidth) · [官网](https://juxhinr.github.io/bindwidth/) · 个人维护
 
 **面向私有化本地 LLM 部署的约束测算与 TCO 计算器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "juxhinr/bindwidth 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "juxhinr/bindwidth 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 108 --> 113
-    line [112, 111, 109, 110]
+    line [112, 111, 109, 110, 111]
 ```
 
-2026-10-31 112 → 2026-12-03 110（-2）
+2026-11-01 112 → 2026-12-04 111（-1）
 
 
 ---

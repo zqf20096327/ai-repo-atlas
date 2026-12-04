@@ -42,6 +42,18 @@
 > L7: Point your coding agent at a repo and it reads your code, cites `file:line` evidence for every finding, and tells yo
 > L69: The skill follows the open Agent Skills format: a folder with a `SKILL.md`, reference files and a script. Copy `ski
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "munnangiraveena-beep/ship-ready 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `c10796ca3459` · [字段定义](../../DATASET.md)*

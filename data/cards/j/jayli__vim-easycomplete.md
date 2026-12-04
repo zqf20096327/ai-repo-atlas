@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jayli/vim-easycomplete 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "jayli/vim-easycomplete 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 433 --> 436
-    line [435, 434]
+    line [435, 434, 434]
 ```
 
-2026-10-31 435 → 2026-12-03 434（-1）
+2026-11-01 435 → 2026-12-04 434（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # freecode-sh/freecode
 
-⭐ 17 · 推送 2026-09-11 · [GitHub](https://github.com/freecode-sh/freecode) · [官网](https://freecode.sh) · 组织维护
+⭐ 18 · 推送 2026-09-11 · [GitHub](https://github.com/freecode-sh/freecode) · [官网](https://freecode.sh) · 组织维护
 
 **面向初级/中级程序员的终端免费编码 agent**
 
@@ -44,13 +44,13 @@ freecode 是一个运行在终端里的编码 agent，定位为免费产品，�
 
 ```mermaid
 xychart-beta
-    title "freecode-sh/freecode 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 9 --> 18
-    line [10, 11, 12, 13, 14, 15, 16, 17]
+    title "freecode-sh/freecode 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 19
+    line [10, 11, 12, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-10-31 10 → 2026-12-03 17（+7）
+2026-11-01 10 → 2026-12-04 18（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # zuisong/gemini-openai-proxy
 
-⭐ 438 · TypeScript · MIT · 推送 2026-04-02 · [GitHub](https://github.com/zuisong/gemini-openai-proxy) · [官网](https://gemini-openai-proxy.zuisong.workers.dev) · 个人维护
+⭐ 437 · TypeScript · MIT · 推送 2026-04-02 · [GitHub](https://github.com/zuisong/gemini-openai-proxy) · [官网](https://gemini-openai-proxy.zuisong.workers.dev) · 个人维护
 
 **把 OpenAI API 协议调用转换为 Google Gemini 协议的代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zuisong/gemini-openai-proxy 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-27", "2026-11-28", "2026-12-03"]
+    title "zuisong/gemini-openai-proxy 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
     y-axis "stars" 432 --> 439
-    line [434, 433, 434, 436, 437, 438]
+    line [434, 433, 434, 436, 437, 438, 437]
 ```
 
-2026-10-31 434 → 2026-12-03 438（+4）
+2026-11-01 434 → 2026-12-04 437（+3）
 
 
 ---

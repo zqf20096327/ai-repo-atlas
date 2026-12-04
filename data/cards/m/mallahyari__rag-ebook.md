@@ -1,6 +1,6 @@
 # mallahyari/rag-ebook
 
-⭐ 98 · 推送 2026-06-03 · [GitHub](https://github.com/mallahyari/rag-ebook) · [官网](https://mallahyari.github.io/rag-ebook/) · 个人维护
+⭐ 99 · 推送 2026-06-03 · [GitHub](https://github.com/mallahyari/rag-ebook) · [官网](https://mallahyari.github.io/rag-ebook/) · 个人维护
 
 **RAG 系统实践电子书的 HTML 源码仓库**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "mallahyari/rag-ebook 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 94 --> 99
-    line [95, 97, 98, 98]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 94 --> 100
+    line [95, 97, 98, 99]
 ```
 
-2026-10-31 95 → 2026-12-03 98（+3）
+2026-11-01 95 → 2026-12-04 99（+4）
 
 
 ---

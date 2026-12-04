@@ -1,6 +1,6 @@
 # YanWenKun/ComfyUI-WinPortable-XPU
 
-⭐ 125 · Python · GPL-3.0 · 推送 2026-07-09 · [GitHub](https://github.com/YanWenKun/ComfyUI-WinPortable-XPU) · 个人维护 · 中文 README
+⭐ 126 · Python · GPL-3.0 · 推送 2026-07-09 · [GitHub](https://github.com/YanWenKun/ComfyUI-WinPortable-XPU) · 个人维护 · 中文 README
 
 **面向英特尔显卡的 ComfyUI Windows 免安装整合包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YanWenKun/ComfyUI-WinPortable-XPU 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 120 --> 126
-    line [121, 122, 123, 124, 123, 124, 125, 125]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 120 --> 127
+    line [121, 122, 123, 124, 123, 124, 125, 126]
 ```
 
-2026-10-31 121 → 2026-12-03 125（+4）
+2026-11-01 121 → 2026-12-04 126（+5）
 
 
 ---

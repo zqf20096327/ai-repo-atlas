@@ -1,6 +1,6 @@
 # dimknaf/braindb
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/dimknaf/braindb) · 个人维护
+⭐ 118 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/dimknaf/braindb) · 个人维护
 
 **面向 LLM agent 的持久记忆数据库与 REST API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dimknaf/braindb 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03"]
-    y-axis "stars" 114 --> 118
-    line [115, 116, 115, 116, 117, 117]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-04"]
+    y-axis "stars" 114 --> 119
+    line [115, 116, 115, 116, 117, 118]
 ```
 
-2026-10-31 115 → 2026-12-03 117（+2）
+2026-11-01 115 → 2026-12-04 118（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # robbestad/Rantjs
 
-⭐ 221 · TypeScript · ISC · 推送 2026-09-04 · [GitHub](https://github.com/robbestad/Rantjs) · [官网](https://rantjs.vercel.app) · 个人维护
+⭐ 222 · TypeScript · ISC · 推送 2026-09-04 · [GitHub](https://github.com/robbestad/Rantjs) · [官网](https://rantjs.vercel.app) · 个人维护
 
 **JavaScript 种子化程序化文本生成引擎，写模式即得句子**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robbestad/Rantjs 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 218 --> 222
-    line [219, 220, 221, 221]
+    x-axis ["2026-11-01", "2026-11-16", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 218 --> 223
+    line [219, 220, 221, 222]
 ```
 
-2026-10-31 219 → 2026-12-03 221（+2）
+2026-11-01 219 → 2026-12-04 222（+3）
 
 
 ---

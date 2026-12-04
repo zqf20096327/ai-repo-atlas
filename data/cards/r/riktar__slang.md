@@ -1,6 +1,6 @@
 # riktar/slang
 
-⭐ 30 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/riktar/slang) · [官网](https://riktar.github.io/slang/) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/riktar/slang) · [官网](https://riktar.github.io/slang/) · 个人维护
 
 **声明式多 agent 工作流元语言，可读可执行、跨模型可移植**
 
@@ -46,12 +46,12 @@ SLANG（Super Language for Agent Negotiation & Governance）是一种以 .slang 
 ```mermaid
 xychart-beta
     title "riktar/slang 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-10-31 30 → 2026-12-03 30（+0）
+2026-11-01 30 → 2026-12-04 31（+1）
 
 
 ---

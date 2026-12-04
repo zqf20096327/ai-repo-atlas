@@ -46,13 +46,13 @@ LanceDB 的 Go 语言 SDK，运行时加载已发布的 lancedb-c 共享库，�
 
 ```mermaid
 xychart-beta
-    title "lancedb/lancedb-go 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "lancedb/lancedb-go 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 61 --> 64
-    line [62, 63]
+    line [62, 63, 63]
 ```
 
-2026-10-31 62 → 2026-12-03 63（+1）
+2026-11-01 62 → 2026-12-04 63（+1）
 
 
 ---

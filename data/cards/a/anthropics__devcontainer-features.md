@@ -1,6 +1,6 @@
 # anthropics/devcontainer-features
 
-⭐ 316 · Shell · MIT · 推送 2025-12-16 · [GitHub](https://github.com/anthropics/devcontainer-features) · 组织维护
+⭐ 317 · Shell · MIT · 推送 2025-12-16 · [GitHub](https://github.com/anthropics/devcontainer-features) · 组织维护
 
 **开发者用：在 Dev Container 中安装 Claude Code CLI 的功能包**
 
@@ -43,12 +43,12 @@ Anthropic 维护的 Dev Container Features 仓库，提供一个安装 Claude Co
 ```mermaid
 xychart-beta
     title "anthropics/devcontainer-features 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-04"]
     y-axis "stars" 313 --> 319
-    line [314, 315, 316, 317, 318, 317, 316, 316]
+    line [314, 315, 316, 317, 318, 317, 316, 317]
 ```
 
-2026-10-31 314 → 2026-12-03 316（+2）
+2026-11-01 314 → 2026-12-04 317（+3）
 
 
 ---

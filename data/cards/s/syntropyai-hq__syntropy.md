@@ -1,6 +1,6 @@
 # syntropyai-hq/syntropy
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/syntropyai-hq/syntropy) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把多台机器的 GPU/内存/NVMe 拼成一台来跑大模型的推理平台**
 
@@ -11,7 +11,7 @@ Rust 编写的分布式 LLM 推理与 agent 编排平台，设计目标是把多
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

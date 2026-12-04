@@ -1,6 +1,6 @@
 # sunxfancy/SSUI
 
-⭐ 35 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/sunxfancy/SSUI) · 个人维护 · 中文 README
+⭐ 35 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/sunxfancy/SSUI) · 个人维护 · 中文 README
 
 **基于可复现 Python 脚本的生成式 AI 运行与分享平台**
 
@@ -45,12 +45,12 @@ Stable Scripts UI 是面向 Stable Scripts（一种 Python 脚本）的 Web/桌�
 ```mermaid
 xychart-beta
     title "sunxfancy/SSUI 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-10-31 34 → 2026-12-03 35（+1）
+2026-11-01 34 → 2026-12-04 35（+1）
 
 
 ---

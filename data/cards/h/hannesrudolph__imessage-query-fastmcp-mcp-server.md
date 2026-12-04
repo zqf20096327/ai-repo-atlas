@@ -1,6 +1,6 @@
 # hannesrudolph/imessage-query-fastmcp-mcp-server
 
-⭐ 83 · Python · 推送 2026-02-03 · [GitHub](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) · 个人维护
+⭐ 84 · Python · 推送 2026-02-03 · [GitHub](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) · 个人维护
 
 **让 LLM 安全查询 macOS iMessage 数据库的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hannesrudolph/imessage-query-fastmcp-mcp-server 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-14", "2026-11-22", "2026-12-03"]
-    y-axis "stars" 80 --> 84
-    line [81, 82, 83, 83]
+    x-axis ["2026-11-01", "2026-11-14", "2026-11-22", "2026-12-04"]
+    y-axis "stars" 80 --> 85
+    line [81, 82, 83, 84]
 ```
 
-2026-10-31 81 → 2026-12-03 83（+2）
+2026-11-01 81 → 2026-12-04 84（+3）
 
 
 ---

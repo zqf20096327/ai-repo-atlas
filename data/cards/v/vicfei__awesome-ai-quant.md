@@ -41,6 +41,18 @@
 > L3: > The bridge from AI engineering to quantitative finance: trading agents, factor mining with LLMs, decision models i
 > L17: **This list is organized by the tasks an AI engineer encounters when entering quant finance** — and each section an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vicfei/awesome-ai-quant 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `a2c9276485b6` · [字段定义](../../DATASET.md)*

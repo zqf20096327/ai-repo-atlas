@@ -1,6 +1,6 @@
 # biuworks/bilibili-digest
 
-⭐ 187 · JavaScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/biuworks/bilibili-digest) · 个人维护 · 中文 README
+⭐ 188 · JavaScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/biuworks/bilibili-digest) · 个人维护 · 中文 README
 
 **把 B 站视频变成学习资源的浏览器扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "biuworks/bilibili-digest 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 172 --> 188
-    line [178, 179, 173, 182, 183, 184, 186, 187, 187]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 172 --> 189
+    line [178, 179, 173, 182, 183, 184, 186, 187, 188]
 ```
 
-2026-10-31 178 → 2026-12-03 187（+9）
+2026-11-01 178 → 2026-12-04 188（+10）
 
 
 ---

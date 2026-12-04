@@ -1,6 +1,6 @@
 # conus-vision/voice-copilot
 
-⭐ 10 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/conus-vision/voice-copilot) · [官网](https://voice-copilot.conus.vision/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/conus-vision/voice-copilot) · [官网](https://voice-copilot.conus.vision/) · 个人维护
 
 **给 CLI 编程 agent 配的第二位监督者：拦截危险命令并以语音汇报**
 
@@ -40,6 +40,18 @@ Voice Copilot 监听 Claude Code、Codex 等 CLI 编程 agent 的事件流，用
 > L11: Voice Copilot puts a second, stronger model beside the agent. **Supervisor+** keeps its
 > L106: With Claude Code, Codex, OpenCode, Gemini CLI and Copilot CLI, both models run
 > L183: - Has a Supervisor, the strongest model your CLI can run, review the agent at
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "conus-vision/voice-copilot 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-03 10 → 2026-12-04 11（+1）
 
 
 ---

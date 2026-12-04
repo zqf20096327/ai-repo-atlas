@@ -1,6 +1,6 @@
 # gjbex/Deploying-LLMs-locally
 
-⭐ 20 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-08-19 · [GitHub](https://github.com/gjbex/Deploying-LLMs-locally) · [官网](https://gjbex.github.io/Deploying-LLMs-locally/) · 个人维护
+⭐ 20 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/gjbex/Deploying-LLMs-locally) · [官网](https://gjbex.github.io/Deploying-LLMs-locally/) · 个人维护
 
 **本地部署 LLM 的培训材料仓库（讲义+源码+脚本）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gjbex/Deploying-LLMs-locally 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-27", "2026-12-04"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-10-31 19 → 2026-12-03 20（+1）
+2026-11-01 19 → 2026-12-04 20（+1）
 
 
 ---

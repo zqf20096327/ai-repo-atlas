@@ -1,6 +1,6 @@
 # mayank-urnextdoor/ai-pr-reviewer
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mayank-urnextdoor/ai-pr-reviewer) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mayank-urnextdoor/ai-pr-reviewer) · 个人维护
 
 **GitHub Action：用 Claude 审查 PR 并发内联评论**
 
@@ -34,12 +34,24 @@
 
 ## 场景标签
 
- · 领域:开发者工具/CI 代码审查
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: A GitHub Action (repository `ai-pr-reviewer`) that reviews pull requests with Claude and posts the results as a norm
 > L74: |`model`|`claude-sonnet-5-5`|Claude model ID.|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mayank-urnextdoor/ai-pr-reviewer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

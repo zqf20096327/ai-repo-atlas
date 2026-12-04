@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "swordlidev/Efficient-Multimodal-LLMs-Survey 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "swordlidev/Efficient-Multimodal-LLMs-Survey 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 387 --> 390
-    line [388, 389]
+    line [388, 389, 389]
 ```
 
-2026-12-02 388 → 2026-12-03 389（+1）
+2026-12-02 388 → 2026-12-04 389（+1）
 
 
 ---

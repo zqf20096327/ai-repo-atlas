@@ -1,6 +1,6 @@
 # in100tiva/KeyHybrid
 
-⭐ 4 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/in100tiva/KeyHybrid) · [官网](https://in100tiva.github.io/KeyHybrid/) · 个人维护
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/in100tiva/KeyHybrid) · [官网](https://in100tiva.github.io/KeyHybrid/) · 个人维护
 
 **本地 AI 密钥保险库与 OpenAI 兼容网关，避免真实密钥泄露**
 
@@ -11,7 +11,7 @@ KeyHybrid 是一个桌面密钥保险库，集中保存 OpenRouter、Google Gemi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ KeyHybrid 是一个桌面密钥保险库，集中保存 OpenRouter、Google Gemi
 ```mermaid
 xychart-beta
     title "in100tiva/KeyHybrid 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-25 3 → 2026-12-03 4（+1）
+2026-11-25 3 → 2026-12-04 5（+2）
 
 
 ---

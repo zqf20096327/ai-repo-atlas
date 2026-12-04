@@ -1,6 +1,6 @@
 # Rogelio320/jan-ai-fp8
 
-⭐ 175 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Rogelio320/jan-ai-fp8) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Rogelio320/jan-ai-fp8) · [官网](https://kosaco.pe/packages.php?app=jan-ai-fp8) · 个人维护
 
 **Jan AI 的 Windows x64 便携发行包：本地 AI WebUI 与 API 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rogelio320/jan-ai-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 174 --> 185
-    line [184, 175]
+    title "Rogelio320/jan-ai-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 67 --> 194
+    line [184, 175, 77]
 ```
 
-2026-12-02 184 → 2026-12-03 175（-9）
+2026-12-02 184 → 2026-12-04 77（-107）
 
 
 ---

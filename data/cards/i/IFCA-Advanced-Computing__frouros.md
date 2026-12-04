@@ -1,6 +1,6 @@
 # IFCA-Advanced-Computing/frouros
 
-⭐ 262 · Python · BSD-3-Clause · 推送 2026-04-23 · [GitHub](https://github.com/IFCA-Advanced-Computing/frouros) · [官网](https://frouros.readthedocs.io) · 组织维护
+⭐ 262 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/IFCA-Advanced-Computing/frouros) · [官网](https://frouros.readthedocs.io) · 组织维护
 
 **ML 系统漂移检测库：专注概念漂移与数据漂移检测**
 
@@ -45,12 +45,12 @@ BSD-3 许可的 Python 库，提供经典与较新的漂移检测算法：概念
 ```mermaid
 xychart-beta
     title "IFCA-Advanced-Computing/frouros 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-21", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-21", "2026-11-26", "2026-12-04"]
     y-axis "stars" 259 --> 263
     line [260, 261, 262, 262]
 ```
 
-2026-10-31 260 → 2026-12-03 262（+2）
+2026-11-01 260 → 2026-12-04 262（+2）
 
 
 ---

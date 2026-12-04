@@ -1,6 +1,6 @@
 # openslop/openslop
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/openslop/openslop) · [官网](https://openslop.ai) · 组织维护
+⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/openslop/openslop) · [官网](https://openslop.ai) · 组织维护
 
 **对话式 AI 视频/有声书制作工作室：一站式生成成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openslop/openslop 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 38 --> 43
+    line [39, 40, 41, 42]
 ```
 
-2026-11-26 39 → 2026-12-03 41（+2）
+2026-11-26 39 → 2026-12-04 42（+3）
 
 
 ---

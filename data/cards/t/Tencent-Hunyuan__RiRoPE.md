@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/RiRoPE
 
-⭐ 25 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/RiRoPE) · 组织维护
+⭐ 27 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/RiRoPE) · 组织维护
 
 **面向稀疏注意力研究者的位置编码重索引训练与评测代码库**
 
@@ -40,6 +40,18 @@ RiRoPE（ReIndexing RoPE）将位置编码与稀疏注意力协同设计：训�
 > L6: **RiRoPE** (ReIndexing RoPE) co-designs positional encoding with sparse attention by making position reindexing **na
 > L14: This repository provides the OLMo-3 training recipes, standalone Hugging Face inference, fused SM90 sparse-attentio
 > L34: **Requirements:** Linux x86_64, NVIDIA SM90 GPU (tested on H20), CUDA 12.9 toolkit (`nvcc`), and a C++ compiler.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tencent-Hunyuan/RiRoPE 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 24 --> 28
+    line [25, 27]
+```
+
+2026-12-03 25 → 2026-12-04 27（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kyin-code/KDock
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Kyin-code/KDock) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kyin-code/KDock) · 个人维护 · 中文 README
 
 **面向嵌入式开发者的桌面调试工作台，内置可调用全部工具的 AI Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kyin-code/KDock 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-04"]
     y-axis "stars" 12 --> 21
     line [16, 13, 17, 18, 20, 20]
 ```
 
-2026-10-31 16 → 2026-12-03 20（+4）
+2026-11-01 16 → 2026-12-04 20（+4）
 
 
 ---

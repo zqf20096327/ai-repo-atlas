@@ -1,6 +1,6 @@
 # CharlesDerek/charlesderek
 
-⭐ 16 · 推送 2025-12-07 · [GitHub](https://github.com/CharlesDerek/charlesderek) · [官网](https://www.charlesderek.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 GitHub 主页 README：安全工程师的自我介绍**
 

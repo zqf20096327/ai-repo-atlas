@@ -1,6 +1,6 @@
 # sanidhyy/companion-ai
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sanidhyy/companion-ai) · [官网](https://aicompanion.netlify.app/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sanidhyy/companion-ai) · [官网](https://aicompanion.netlify.app/) · 个人维护
 
 **Next.js SaaS 平台：创建并对话 AI 陪伴角色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sanidhyy/companion-ai 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-31 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 11（+0）
 
 
 ---

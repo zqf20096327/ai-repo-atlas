@@ -1,6 +1,6 @@
 # Neizvestnyj/DockSight
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Neizvestnyj/DockSight) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Neizvestnyj/DockSight) · 个人维护
 
 **本地 Web 界面：结合 LLM 诊断 Docker 容器、Compose 与 Swarm 故障**
 
@@ -45,12 +45,12 @@ DockSight 提供运行在本地的 Web 界面，面向使用 Docker 的开发者
 ```mermaid
 xychart-beta
     title "Neizvestnyj/DockSight 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-26", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-03 3（+0）
+2026-11-26 3 → 2026-12-04 3（+0）
 
 
 ---

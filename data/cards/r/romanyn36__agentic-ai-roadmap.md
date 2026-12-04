@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "romanyn36/agentic-ai-roadmap 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "romanyn36/agentic-ai-roadmap 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 137 --> 140
-    line [139, 138]
+    line [139, 138, 138]
 ```
 
-2026-10-31 139 → 2026-12-03 138（-1）
+2026-11-01 139 → 2026-12-04 138（-1）
 
 
 ---

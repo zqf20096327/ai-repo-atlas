@@ -1,6 +1,6 @@
 # larswaechter/schlaumeier
 
-⭐ 10 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/larswaechter/schlaumeier) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/larswaechter/schlaumeier) · 个人维护
 
 **用 LLM+ADB 自动解答 Android 答题游戏的机器人**
 
@@ -46,12 +46,12 @@ Python 编写的机器人，通过 ADB 截取 Android 手机屏幕，用 OpenCV+
 ```mermaid
 xychart-beta
     title "larswaechter/schlaumeier 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-03"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-22", "2026-12-04"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-22 10 → 2026-12-03 10（+0）
+2026-11-22 10 → 2026-12-04 11（+1）
 
 
 ---

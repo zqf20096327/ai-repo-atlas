@@ -1,6 +1,6 @@
 # Flor1an-B/Ka1zen
 
-⭐ 13 · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/Flor1an-B/Ka1zen) · [官网](https://github.com/Flor1an-B/Ka1zen/releases/latest) · 个人维护
+⭐ 13 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Flor1an-B/Ka1zen) · [官网](https://github.com/Flor1an-B/Ka1zen/releases/latest) · 个人维护
 
 **macOS 本地 LLM 聊天应用：Apple Silicon 离线运行开源模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Flor1an-B/Ka1zen 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 13（+0）
 
 
 ---

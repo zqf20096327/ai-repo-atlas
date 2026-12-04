@@ -1,6 +1,6 @@
 # blueokanna/ESP32-ChatGLM
 
-⭐ 31 · C++ · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/blueokanna/ESP32-ChatGLM) · 个人维护 · 中文 README
+⭐ 33 · C++ · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/blueokanna/ESP32-ChatGLM) · 个人维护 · 中文 README
 
 **把 ESP32-S3 变成网页聊天设备，经智谱 API 与 GLM 对话**
 
@@ -40,6 +40,18 @@
 > L5: ESP32 ChatGLM turns an ESP32-S3 into a local chat device for phones and computers. Open the device's web page to cha
 > L12: The firmware defaults to **GLM-5.3** (`glm-5.3`) and streams replies. As of December 1, 2026, Zhipu lists GLM-5.4 f
 > L26: You need an ESP32-S3 board, a USB data cable, a Wi-Fi network with Internet access and a BigModel standard API key.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blueokanna/ESP32-ChatGLM 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 30 --> 34
+    line [31, 33]
+```
+
+2026-12-03 31 → 2026-12-04 33（+2）
 
 
 ---

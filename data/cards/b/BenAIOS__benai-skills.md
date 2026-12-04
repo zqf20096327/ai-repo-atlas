@@ -1,6 +1,6 @@
 # BenAIOS/benai-skills
 
-⭐ 90 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/BenAIOS/benai-skills) · 个人维护
+⭐ 92 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/BenAIOS/benai-skills) · 个人维护
 
 **面向 Claude Code 的按部门组织的业务自动化技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BenAIOS/benai-skills 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 84 --> 91
-    line [85, 86, 87, 88, 89, 90]
+    title "BenAIOS/benai-skills 星数(近 7 点)"
+    x-axis ["2026-11-18", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 84 --> 93
+    line [85, 86, 87, 88, 89, 90, 92]
 ```
 
-2026-11-18 85 → 2026-12-03 90（+5）
+2026-11-18 85 → 2026-12-04 92（+7）
 
 
 ---

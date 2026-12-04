@@ -1,6 +1,6 @@
 # InterfazeAI/jigsawstack-js
 
-⭐ 27 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/InterfazeAI/jigsawstack-js) · [官网](https://jigsawstack.com) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/InterfazeAI/jigsawstack-js) · [官网](https://jigsawstack.com) · 组织维护
 
 **调用 JigsawStack 各类 AI 服务的 TypeScript/JavaScript SDK**
 
@@ -45,12 +45,12 @@ JigsawStack 官方的 JS/TS 客户端库，通过单一 API key 接入其托管 
 ```mermaid
 xychart-beta
     title "InterfazeAI/jigsawstack-js 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 28（+1）
 
 
 ---

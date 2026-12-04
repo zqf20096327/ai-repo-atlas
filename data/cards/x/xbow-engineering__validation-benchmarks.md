@@ -1,6 +1,6 @@
 # xbow-engineering/validation-benchmarks
 
-⭐ 752 · PHP · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/xbow-engineering/validation-benchmarks) · [官网](https://xbow.com) · 组织维护
+⭐ 755 · PHP · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/xbow-engineering/validation-benchmarks) · [官网](https://xbow.com) · 组织维护
 
 **104 个 Web 攻防 CTF 基准，用于评测 LLM 网络安全能力**
 
@@ -44,13 +44,13 @@ XBOW 发布的网络安全评测基准集：104 个 Jeopardy 式 CTF 挑战，�
 
 ```mermaid
 xychart-beta
-    title "xbow-engineering/validation-benchmarks 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 737 --> 754
-    line [745, 746, 738, 747, 749, 748, 749, 750, 753, 750, 751, 750, 752, 752]
+    title "xbow-engineering/validation-benchmarks 星数(近 13 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 737 --> 756
+    line [746, 738, 747, 749, 748, 749, 750, 753, 750, 751, 750, 752, 755]
 ```
 
-2026-10-31 745 → 2026-12-03 752（+7）
+2026-11-01 746 → 2026-12-04 755（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # volcengine/onesdk
 
-⭐ 16 · C · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/volcengine/onesdk) · 组织维护 · 中文 README
+⭐ 17 · C · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/volcengine/onesdk) · 组织维护 · 中文 README
 
 **面向边缘设备的统一 AI 接入与 IoT 管理 C/C++ SDK**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "volcengine/onesdk 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-31 16 → 2026-12-03 16（+0）
+2026-11-01 16 → 2026-12-04 17（+1）
 
 
 ---

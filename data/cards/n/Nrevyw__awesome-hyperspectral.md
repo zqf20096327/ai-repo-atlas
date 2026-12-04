@@ -1,6 +1,6 @@
 # Nrevyw/awesome-hyperspectral
 
-⭐ 79 · Apache-2.0 · 推送 2025-12-12 · [GitHub](https://github.com/Nrevyw/awesome-hyperspectral) · [官网](https://knowledge.wyvern.space/) · 个人维护
+⭐ 80 · Apache-2.0 · 推送 2025-12-12 · [GitHub](https://github.com/Nrevyw/awesome-hyperspectral) · [官网](https://knowledge.wyvern.space/) · 个人维护
 
 **高光谱影像处理的项目/论文/工具/数据源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nrevyw/awesome-hyperspectral 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-10-31 79 → 2026-12-03 79（+0）
+2026-11-01 79 → 2026-12-04 80（+1）
 
 
 ---

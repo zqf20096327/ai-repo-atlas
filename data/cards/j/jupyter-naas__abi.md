@@ -1,6 +1,6 @@
 # jupyter-naas/abi
 
-⭐ 175 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jupyter-naas/abi) · [官网](https://naas.ai) · 组织维护
+⭐ 175 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jupyter-naas/abi) · [官网](https://naas.ai) · 组织维护
 
 **开源 AI 操作系统：以本体知识图谱为底座构建企业 agent 系统**
 
@@ -47,12 +47,12 @@ ABI（Agentic Brain Infrastructure）将 LLM 接入组织自身的本体，提�
 ```mermaid
 xychart-beta
     title "jupyter-naas/abi 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04"]
     y-axis "stars" 173 --> 178
     line [174, 175, 174, 177, 176, 175, 175]
 ```
 
-2026-10-31 174 → 2026-12-03 175（+1）
+2026-11-01 174 → 2026-12-04 175（+1）
 
 
 ---

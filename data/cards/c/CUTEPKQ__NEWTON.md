@@ -1,6 +1,6 @@
 # CUTEPKQ/NEWTON
 
-⭐ 139 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/CUTEPKQ/NEWTON) · [官网](https://newton026.github.io/newton/) · 组织维护
+⭐ 140 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/CUTEPKQ/NEWTON) · [官网](https://newton026.github.io/newton/) · 组织维护
 
 **科研用 agent 规划框架：让视频生成满足物理常识**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CUTEPKQ/NEWTON 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-13", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-13", "2026-11-28", "2026-12-04"]
     y-axis "stars" 138 --> 141
-    line [139, 140, 139, 139]
+    line [139, 140, 139, 140]
 ```
 
-2026-10-31 139 → 2026-12-03 139（+0）
+2026-11-01 139 → 2026-12-04 140（+1）
 
 
 ---

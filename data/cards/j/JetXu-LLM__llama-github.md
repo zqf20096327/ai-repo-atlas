@@ -1,6 +1,6 @@
 # JetXu-LLM/llama-github
 
-⭐ 289 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/JetXu-LLM/llama-github) · [官网](https://pypi.org/project/llama-github/) · 个人维护
+⭐ 287 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/JetXu-LLM/llama-github) · [官网](https://pypi.org/project/llama-github/) · 个人维护
 
 **面向 LLM Chatbot 与 Agent 的 GitHub Agentic RAG 上下文检索库**
 
@@ -45,12 +45,12 @@ Python 库，供 LLM Chatbot、AI Agent 和 Auto-dev 方案从 GitHub 公开项�
 ```mermaid
 xychart-beta
     title "JetXu-LLM/llama-github 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 288 --> 292
-    line [290, 291, 289, 290, 289, 289]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 286 --> 292
+    line [290, 291, 289, 290, 289, 287]
 ```
 
-2026-10-31 290 → 2026-12-03 289（-1）
+2026-11-01 290 → 2026-12-04 287（-3）
 
 
 ---

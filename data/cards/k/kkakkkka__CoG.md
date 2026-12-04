@@ -1,6 +1,6 @@
 # kkakkkka/CoG
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/kkakkkka/CoG) · 个人维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/kkakkkka/CoG) · 个人维护
 
 **从语音生成面部、身体与手部动作的多模态动作合成模型**
 
@@ -45,12 +45,12 @@ AAAI-2024 论文 Chain of Generation 的改进版代码：以级联条件控制�
 ```mermaid
 xychart-beta
     title "kkakkkka/CoG 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-15", "2026-11-18", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-15", "2026-11-18", "2026-11-29", "2026-12-04"]
     y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38, 38]
+    line [35, 36, 37, 38, 37]
 ```
 
-2026-10-31 35 → 2026-12-03 38（+3）
+2026-11-01 35 → 2026-12-04 37（+2）
 
 
 ---

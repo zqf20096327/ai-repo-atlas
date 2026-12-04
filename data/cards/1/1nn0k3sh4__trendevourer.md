@@ -1,6 +1,6 @@
 # 1nn0k3sh4/trendevourer
 
-⭐ 21 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/1nn0k3sh4/trendevourer) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/1nn0k3sh4/trendevourer) · 个人维护
 
 **本地 AI 分析服装照片并生成穿搭报告的桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1nn0k3sh4/trendevourer 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 19 --> 22
-    line [21, 20, 21, 21]
+    line [21, 20, 21, 20]
 ```
 
-2026-10-31 21 → 2026-12-03 21（+0）
+2026-11-01 21 → 2026-12-04 20（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # agentrhq/authsome
 
-⭐ 107 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/agentrhq/authsome) · [官网](https://authsome.ai/docs) · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/agentrhq/authsome) · [官网](https://authsome.ai/docs) · 组织维护
 
 **AI agent 的凭证网关：一次登录，代理注入凭证**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentrhq/authsome 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-12-03"]
-    y-axis "stars" 97 --> 108
-    line [102, 103, 98, 104, 105, 106, 107, 107]
+    title "agentrhq/authsome 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-12-04"]
+    y-axis "stars" 97 --> 110
+    line [103, 98, 104, 105, 106, 107, 109]
 ```
 
-2026-10-31 102 → 2026-12-03 107（+5）
+2026-11-01 103 → 2026-12-04 109（+6）
 
 
 ---

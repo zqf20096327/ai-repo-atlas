@@ -1,6 +1,6 @@
 # frankxai/claude-skills-library
 
-⭐ 51 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/frankxai/claude-skills-library) · [官网](https://frankx.ai/products/agentic-creator-os?utm_source=github&utm_medium=repo&utm_campaign=claude-skills-library) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/frankxai/claude-skills-library) · [官网](https://frankx.ai/products/agentic-creator-os?utm_source=github&utm_medium=repo&utm_campaign=claude-skills-library) · 个人维护
 
 **给 Claude Code 及支持 skills 的运行时提供 117 个 Agent 技能与 8 个执行包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frankxai/claude-skills-library 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-04"]
     y-axis "stars" 45 --> 52
     line [47, 46, 47, 48, 49, 51, 51]
 ```
 
-2026-10-31 47 → 2026-12-03 51（+4）
+2026-11-01 47 → 2026-12-04 51（+4）
 
 
 ---

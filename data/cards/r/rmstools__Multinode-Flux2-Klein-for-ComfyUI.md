@@ -42,6 +42,18 @@
 > L38: |**Text to Image**|Create an image from a prompt.|
 > L47: |**Upscale**|Increase image resolution with SeedVR2.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rmstools/Multinode-Flux2-Klein-for-ComfyUI 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `ed589ade37ae` · [字段定义](../../DATASET.md)*

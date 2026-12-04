@@ -1,6 +1,6 @@
 # BasharMithan/kinlens
 
-⭐ 3 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/BasharMithan/kinlens) · 个人维护
+⭐ 3 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/BasharMithan/kinlens) · 个人维护
 
 **教学用可解释 KNN 分类器：每次预测附带证据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BasharMithan/kinlens 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-08 3 → 2026-12-03 3（+0）
+2026-11-08 3 → 2026-12-04 3（+0）
 
 
 ---

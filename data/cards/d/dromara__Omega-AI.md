@@ -1,6 +1,6 @@
 # dromara/Omega-AI
 
-⭐ 836 · Java · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dromara/Omega-AI) · 组织维护 · 中文 README
+⭐ 834 · Java · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dromara/Omega-AI) · 组织维护 · 中文 README
 
 **给 Java 开发者的纯 Java 深度学习框架：搭建网络、训练与推理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dromara/Omega-AI 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 834 --> 838
-    line [835, 836, 837, 836, 837, 836]
+    title "dromara/Omega-AI 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 833 --> 838
+    line [835, 836, 837, 836, 837, 836, 834]
 ```
 
-2026-10-31 835 → 2026-12-03 836（+1）
+2026-11-01 835 → 2026-12-04 834（-1）
 
 
 ---

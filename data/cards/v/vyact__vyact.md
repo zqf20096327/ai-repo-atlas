@@ -1,6 +1,6 @@
 # vyact/vyact
 
-⭐ 48 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/vyact/vyact) · 组织维护 · 中文 README
+⭐ 49 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/vyact/vyact) · 组织维护 · 中文 README
 
 **本地优先的个人 AI 工作台：文档问答、邮件、写作与浏览器辅助**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vyact/vyact 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-11", "2026-12-03"]
-    y-axis "stars" 44 --> 49
-    line [45, 46, 48, 48]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-12-04"]
+    y-axis "stars" 44 --> 50
+    line [45, 46, 48, 49]
 ```
 
-2026-10-31 45 → 2026-12-03 48（+3）
+2026-11-01 45 → 2026-12-04 49（+4）
 
 
 ---

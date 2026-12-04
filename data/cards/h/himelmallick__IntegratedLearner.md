@@ -45,13 +45,13 @@ Bioconductor 生态的 R 包，为多组学数据（宏基因组、代谢组等�
 
 ```mermaid
 xychart-beta
-    title "himelmallick/IntegratedLearner 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "himelmallick/IntegratedLearner 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 33 --> 36
-    line [34, 35]
+    line [34, 35, 35]
 ```
 
-2026-10-31 34 → 2026-12-03 35（+1）
+2026-11-01 34 → 2026-12-04 35（+1）
 
 
 ---

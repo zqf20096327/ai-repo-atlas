@@ -1,6 +1,6 @@
 # stfc/janus-core
 
-⭐ 52 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/stfc/janus-core) · [官网](https://stfc.github.io/janus-core/) · 组织维护
+⭐ 52 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/stfc/janus-core) · [官网](https://stfc.github.io/janus-core/) · 组织维护
 
 **材料模拟研究者运行/训练机器学习原子间势的工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "stfc/janus-core 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
     y-axis "stars" 50 --> 53
     line [51, 52, 52]
 ```
 
-2026-10-31 51 → 2026-12-03 52（+1）
+2026-11-01 51 → 2026-12-04 52（+1）
 
 
 ---

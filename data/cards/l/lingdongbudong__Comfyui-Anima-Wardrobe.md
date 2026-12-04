@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-Anima-Wardrobe
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe) · [官网](https://registry.comfy.org/nodes/comfyui-anima-wardrobe) · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe) · [官网](https://registry.comfy.org/nodes/comfyui-anima-wardrobe) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点：动漫角色造型槽位与提示词标签仲裁**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lingdongbudong/Comfyui-Anima-Wardrobe 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 14 --> 33
-    line [19, 21, 22, 15, 23, 24, 25, 26, 28, 29, 30, 31, 32, 32]
+    title "lingdongbudong/Comfyui-Anima-Wardrobe 星数(近 13 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 14 --> 34
+    line [21, 22, 15, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33]
 ```
 
-2026-10-31 19 → 2026-12-03 32（+13）
+2026-11-01 21 → 2026-12-04 33（+12）
 
 
 ---

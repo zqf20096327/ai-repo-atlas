@@ -1,6 +1,6 @@
 # harveyxiacn/blender-mcp-ai
 
-⭐ 21 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/harveyxiacn/blender-mcp-ai) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/harveyxiacn/blender-mcp-ai) · 个人维护 · 中文 README
 
 **让 AI 客户端通过 MCP 协议用自然语言控制 Blender 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harveyxiacn/blender-mcp-ai 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-21", "2026-11-25", "2026-12-03"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-21", "2026-11-25", "2026-12-04"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-10-31 18 → 2026-12-03 21（+3）
+2026-11-01 18 → 2026-12-04 22（+4）
 
 
 ---

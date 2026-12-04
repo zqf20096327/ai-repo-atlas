@@ -1,6 +1,6 @@
 # thebiglaskowski/faceoff
 
-⭐ 44 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/thebiglaskowski/faceoff) · [官网](https://thebiglaskowski.com/) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/thebiglaskowski/faceoff) · [官网](https://thebiglaskowski.com/) · 个人维护
 
 **本地 GPU 加速的 AI 换脸工具：图片/GIF/视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thebiglaskowski/faceoff 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-12-04"]
     y-axis "stars" 41 --> 45
     line [42, 43, 44, 44]
 ```
 
-2026-10-31 42 → 2026-12-03 44（+2）
+2026-11-01 42 → 2026-12-04 44（+2）
 
 
 ---

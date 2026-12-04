@@ -1,6 +1,6 @@
 # leo-kuang-ai/spec-first
 
-⭐ 114 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 个人维护 · 中文 README
 
 **面向多种 AI coding 宿主的仓库原生工作流 Harness**
 
@@ -46,12 +46,12 @@ spec-first 是 npm 分发的 CLI 工具，为 Claude Code、Codex、Kiro、Curso
 ```mermaid
 xychart-beta
     title "leo-kuang-ai/spec-first 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-04"]
     y-axis "stars" 106 --> 116
     line [109, 107, 110, 111, 114, 113, 114, 115, 114, 114]
 ```
 
-2026-10-31 109 → 2026-12-03 114（+5）
+2026-11-01 109 → 2026-12-04 114（+5）
 
 
 ---

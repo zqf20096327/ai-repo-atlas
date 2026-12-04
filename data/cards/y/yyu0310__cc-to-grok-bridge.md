@@ -1,6 +1,6 @@
 # yyu0310/cc-to-grok-bridge
 
-⭐ 12 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/yyu0310/cc-to-grok-bridge) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yyu0310/cc-to-grok-bridge) · 个人维护 · 中文 README
 
 **把 Claude Code 配置桥接到 Grok Build 的适配层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yyu0310/cc-to-grok-bridge 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-10-31 11 → 2026-12-03 12（+1）
+2026-11-01 11 → 2026-12-04 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ycedrick/ghostwriter
 
-⭐ 36 · TypeScript · MIT · 推送 2026-04-17 · [GitHub](https://github.com/ycedrick/ghostwriter) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-04-17 · [GitHub](https://github.com/ycedrick/ghostwriter) · 个人维护
 
 **面向 AI 编程代理的 AST 代码裁剪工具，压缩大文件上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ycedrick/ghostwriter 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 35 --> 52
-    line [51, 38, 37, 36, 36]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 34 --> 52
+    line [51, 38, 37, 36, 35]
 ```
 
-2026-10-31 51 → 2026-12-03 36（-15）
+2026-11-01 51 → 2026-12-04 35（-16）
 
 
 ---

@@ -1,6 +1,6 @@
 # HANPU5838/dsh-memory
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/HANPU5838/dsh-memory) · [官网](https://hanpu5838.github.io/dsh-memory/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HANPU5838/dsh-memory) · [官网](https://hanpu5838.github.io/dsh-memory/) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 提供本地长期记忆的插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HANPU5838/dsh-memory 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-12-04"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-15 4 → 2026-12-03 6（+2）
+2026-11-15 4 → 2026-12-04 6（+2）
 
 
 ---

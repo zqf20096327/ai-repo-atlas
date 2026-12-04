@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/kubectl-ai
 
-⭐ 7,607 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/GoogleCloudPlatform/kubectl-ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 驱动的 Kubernetes 命令行助手：自然语言转 kubectl 操作**
 
@@ -11,7 +11,7 @@ Google Cloud Platform 维护的 kubectl 插件/CLI，用 LLM 将自然语言意�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

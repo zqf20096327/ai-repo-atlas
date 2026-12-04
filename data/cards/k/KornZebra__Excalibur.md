@@ -1,6 +1,6 @@
 # KornZebra/Excalibur
 
-⭐ 6 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/KornZebra/Excalibur) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/KornZebra/Excalibur) · 个人维护 · 中文 README
 
 **面向 CTF 选手的自主解题智能体平台，全流程自动闭环**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KornZebra/Excalibur 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    title "KornZebra/Excalibur 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 7
-    line [5, 3, 5, 6]
+    line [5, 3, 5, 6, 6]
 ```
 
-2026-10-31 5 → 2026-12-03 6（+1）
+2026-11-01 5 → 2026-12-04 6（+1）
 
 
 ---

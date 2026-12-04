@@ -46,12 +46,12 @@ ACL 2026 综述论文 'LLM-Based Human-Agent Collaboration and Interaction Syste
 ```mermaid
 xychart-beta
     title "HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-04"]
     y-axis "stars" 239 --> 245
     line [242, 240, 242, 243, 244, 244]
 ```
 
-2026-10-31 242 → 2026-12-03 244（+2）
+2026-11-01 242 → 2026-12-04 244（+2）
 
 
 ---

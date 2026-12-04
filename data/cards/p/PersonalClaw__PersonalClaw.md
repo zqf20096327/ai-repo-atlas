@@ -1,6 +1,6 @@
 # PersonalClaw/PersonalClaw
 
-⭐ 11 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/PersonalClaw/PersonalClaw) · [官网](https://personalclaw.dev) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/PersonalClaw/PersonalClaw) · [官网](https://personalclaw.dev) · 组织维护
 
 **自托管单用户 AI agent 平台：聊天、记忆、知识库与自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PersonalClaw/PersonalClaw 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-15", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-04"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 11, 11]
 ```
 
-2026-11-15 10 → 2026-12-03 11（+1）
+2026-11-15 10 → 2026-12-04 11（+1）
 
 
 ---

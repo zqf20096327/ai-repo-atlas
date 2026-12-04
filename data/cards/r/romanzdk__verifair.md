@@ -44,13 +44,13 @@ verifair 是一个自托管 Web 服务：编码 agent 通过 JSON API 推送 mar
 
 ```mermaid
 xychart-beta
-    title "romanzdk/verifair 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-12-03"]
+    title "romanzdk/verifair 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-18 3 → 2026-12-03 5（+2）
+2026-11-18 3 → 2026-12-04 5（+2）
 
 
 ---

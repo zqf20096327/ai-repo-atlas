@@ -42,6 +42,18 @@ Synthetico 是一个 Python 库，为原型、测试、ML 实验和演示生成�
 > L20: |💬|**Describe**|a sentence|asks **Claude** to design a typed schema (columns, distributions, category mixes, ranges
 > L22: |📊|**Evaluate**|real + synthetic CSVs|scores **fidelity** (per-column and pairwise) and **privacy** (exact-match ra
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcovisibelli/synthetico 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-03 13 → 2026-12-04 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9322b659ebc7` · [字段定义](../../DATASET.md)*

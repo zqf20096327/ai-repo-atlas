@@ -1,6 +1,6 @@
 # Azure-Samples/llama-index-vector-search-javascript
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Azure-Samples/llama-index-vector-search-javascript) · [官网](https://azure.microsoft.com/products/search) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azure-Samples/llama-index-vector-search-javascript) · [官网](https://azure.microsoft.com/products/search) · 组织维护
 
 **基于 Azure OpenAI 与 AI Search 的 LlamaIndex.ts RAG 聊天示例应用**
 
@@ -45,12 +45,12 @@ Azure-Samples 出品的 RAG 模板应用：用 LlamaIndex.ts 构建 ChatGPT 风�
 ```mermaid
 xychart-beta
     title "Azure-Samples/llama-index-vector-search-javascript 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

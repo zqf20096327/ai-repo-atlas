@@ -1,6 +1,6 @@
 # minipuft/claude-prompts-mcp
 
-⭐ 192 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/minipuft/claude-prompts-mcp) · [官网](https://github.com/minipuft/claude-prompts-mcp/tree/main/docs) · 个人维护
+⭐ 192 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/minipuft/claude-prompts-mcp) · [官网](https://github.com/minipuft/claude-prompts-mcp/tree/main/docs) · 个人维护
 
 **为 AI 编码客户端提供可复用提示模板与多步工作流的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "minipuft/claude-prompts-mcp 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-03"]
+    title "minipuft/claude-prompts-mcp 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-04"]
     y-axis "stars" 188 --> 193
-    line [191, 192, 189, 192, 191, 192, 192]
+    line [192, 189, 192, 191, 192, 192]
 ```
 
-2026-10-31 191 → 2026-12-03 192（+1）
+2026-11-01 192 → 2026-12-04 192（+0）
 
 
 ---

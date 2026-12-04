@@ -1,6 +1,6 @@
 # GeostatsGuy/MachineLearningCourse
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 178 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/GeostatsGuy/MachineLearningCourse) · 组织维护
 
 **地下资源机器学习研究生课程的学生项目作品集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GeostatsGuy/MachineLearningCourse 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 176 --> 178
-    line [177, 177]
+    x-axis ["2026-10-27", "2026-12-04"]
+    y-axis "stars" 176 --> 179
+    line [177, 178]
 ```
 
-2026-10-26 177 → 2026-11-28 177（+0）
+2026-10-27 177 → 2026-12-04 178（+1）
 
 
 ---

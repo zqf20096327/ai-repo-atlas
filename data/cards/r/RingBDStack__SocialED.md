@@ -1,6 +1,6 @@
 # RingBDStack/SocialED
 
-⭐ 593 · Python · BSD-2-Clause · 推送 2026-10-02 · [GitHub](https://github.com/RingBDStack/SocialED) · [官网](https://github.com/ChenBeici/SocialED_datasets) · 组织维护
+⭐ 592 · Python · BSD-2-Clause · 推送 2026-10-02 · [GitHub](https://github.com/RingBDStack/SocialED) · [官网](https://github.com/ChenBeici/SocialED_datasets) · 组织维护
 
 **社交事件检测 Python 库：19 种算法与 15 个数据集的统一工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RingBDStack/SocialED 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-28", "2026-12-03"]
-    y-axis "stars" 592 --> 598
-    line [593, 594, 595, 597, 596, 593]
+    title "RingBDStack/SocialED 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 591 --> 598
+    line [593, 594, 595, 597, 596, 593, 592]
 ```
 
-2026-10-31 593 → 2026-12-03 593（+0）
+2026-11-01 593 → 2026-12-04 592（-1）
 
 
 ---

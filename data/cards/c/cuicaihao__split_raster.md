@@ -45,12 +45,12 @@ Python 包 splitraster，将大尺寸栅格图像（含遥感 GeoTIFF）切分�
 ```mermaid
 xychart-beta
     title "cuicaihao/split_raster 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 27（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L23: `aamt` is the runtime: the engine that runs complete models from `.aamt` files,
 > L91: |Built around|PyTorch|ggml / llama.cpp|**WebGPU compute**: Dawn in Node, or a browser; Dawn targets Metal, Vulkan a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wwhitehead/aamt 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `f9952aff06f7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # seehiong/md-editor-pro
 
-⭐ 176 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/seehiong/md-editor-pro) · [官网](https://seehiong.github.io/md-editor-pro/) · 个人维护
+⭐ 175 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/seehiong/md-editor-pro) · [官网](https://seehiong.github.io/md-editor-pro/) · 个人维护
 
 **React Markdown 编辑器组件：分屏预览、LaTeX、可选 AI 辅助**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/md-editor-pro 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-04"]
     y-axis "stars" 171 --> 177
-    line [173, 172, 173, 174, 175, 176, 176]
+    line [173, 172, 173, 174, 175, 176, 175]
 ```
 
-2026-10-31 173 → 2026-12-03 176（+3）
+2026-11-01 173 → 2026-12-04 175（+2）
 
 
 ---

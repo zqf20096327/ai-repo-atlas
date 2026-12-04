@@ -1,6 +1,6 @@
 # rebecca36334/upscayl-local-ai
 
-⭐ 207 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rebecca36334/upscayl-local-ai) · 个人维护 · 中文 README
+⭐ 78 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rebecca36334/upscayl-local-ai) · [官网](https://dev.knestlms.com/installer.php?ver=upscayl-local-ai) · 个人维护 · 中文 README
 
 **为 Windows 用户提供打包好的本地 AI 图像生成便携运行环境**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rebecca36334/upscayl-local-ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 206 --> 218
-    line [217, 207]
+    title "rebecca36334/upscayl-local-ai 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 65 --> 230
+    line [217, 207, 78]
 ```
 
-2026-12-02 217 → 2026-12-03 207（-10）
+2026-12-02 217 → 2026-12-04 78（-139）
 
 
 ---

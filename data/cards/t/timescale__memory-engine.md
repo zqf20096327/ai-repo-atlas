@@ -1,6 +1,6 @@
 # timescale/memory-engine
 
-⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/timescale/memory-engine) · [官网](https://memory.build) · 组织维护
+⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/timescale/memory-engine) · [官网](https://memory.build) · 组织维护
 
 **为 AI 编码 agent 提供基于 PostgreSQL 的持久化记忆层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "timescale/memory-engine 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-26", "2026-12-04"]
     y-axis "stars" 36 --> 44
     line [38, 37, 39, 41, 42, 43, 43]
 ```
 
-2026-10-31 38 → 2026-12-03 43（+5）
+2026-11-01 38 → 2026-12-04 43（+5）
 
 
 ---

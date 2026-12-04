@@ -1,6 +1,6 @@
 # Irsyadmr354/Limen
 
-⭐ 113 · 推送 2026-12-02 · [GitHub](https://github.com/Irsyadmr354/Limen) · [官网](https://irsyadmr354.github.io/Limen/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向所有模型用户的 41 行通用系统提示词文件**
 

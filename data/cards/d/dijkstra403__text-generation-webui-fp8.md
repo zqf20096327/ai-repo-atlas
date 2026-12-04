@@ -1,6 +1,6 @@
 # dijkstra403/text-generation-webui-fp8
 
-⭐ 234 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dijkstra403/text-generation-webui-fp8) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dijkstra403/text-generation-webui-fp8) · [官网](https://lms.transystem.in/portal.php?mod=text-generation-webui-fp8) · 个人维护
 
 **Windows 免编译本地 LLM 文本生成 WebUI 便携发行版**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dijkstra403/text-generation-webui-fp8 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 233 --> 244
-    line [243, 234]
+    title "dijkstra403/text-generation-webui-fp8 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 82 --> 257
+    line [243, 234, 96]
 ```
 
-2026-12-02 243 → 2026-12-03 234（-9）
+2026-12-02 243 → 2026-12-04 96（-147）
 
 
 ---

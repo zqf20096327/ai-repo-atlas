@@ -1,6 +1,6 @@
 # saad-git-007/OmniChat
 
-⭐ 3 · Kotlin · 推送 2026-11-08 · [GitHub](https://github.com/saad-git-007/OmniChat) · 个人维护
+⭐ 4 · Kotlin · 推送 2026-11-08 · [GitHub](https://github.com/saad-git-007/OmniChat) · 个人维护
 
 **Android 端完全离线的多模态 AI 助手：文本/照片/语音/文档本机处理**
 
@@ -40,6 +40,18 @@
 
 > L3: **A private, on-device AI assistant for Android that sees, hears, reads and speaks, running entirely on the phone.**
 > L5: OmniChat runs LFM3-Omni-2B, a 2-billion-parameter multimodal model, locally through llama.cpp. It takes text, photos
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saad-git-007/OmniChat 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-03 3 → 2026-12-04 4（+1）
 
 
 ---

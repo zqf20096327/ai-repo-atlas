@@ -1,6 +1,6 @@
 # xiaozhuhou233/qplayer-next
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/xiaozhuhou233/qplayer-next) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Android 用户提供集成 AI 选曲与网易云/B站音源的音乐播放器**
 
@@ -11,7 +11,7 @@ QPlayer Next 是 QPlayer 的 Android Jetpack Compose / Material 3 Expressive 源
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

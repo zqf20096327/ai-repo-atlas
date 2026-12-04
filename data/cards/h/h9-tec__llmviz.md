@@ -1,6 +1,6 @@
 # h9-tec/llmviz
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/h9-tec/llmviz) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/h9-tec/llmviz) · 个人维护
 
 **从 config.json 生成出版级 LLM 架构图的命令行工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "h9-tec/llmviz 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-10-31 27 → 2026-12-03 27（+0）
+2026-11-01 27 → 2026-12-04 28（+1）
 
 
 ---

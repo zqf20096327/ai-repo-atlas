@@ -47,12 +47,12 @@ Roast 是一个可安装到 Claude Code、Codex CLI、Cursor、Kiro、OpenClaw �
 ```mermaid
 xychart-beta
     title "sumleo/roast 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

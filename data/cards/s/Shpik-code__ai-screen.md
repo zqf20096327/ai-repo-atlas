@@ -1,6 +1,6 @@
 # Shpik-code/ai-screen
 
-⭐ 5 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Shpik-code/ai-screen) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Shpik-code/ai-screen) · 个人维护 · 中文 README
 
 **让 AI agent 在你已打开的桌面窗口里读取文本、点击与输入的 Windows/Linux 工具**
 
@@ -39,6 +39,18 @@ ai-screen 让 AI agent 操作用户当前打开的任意窗口（Chrome、Excel�
 
 > L10: Windows 10/11 and Linux (X11). It plugs into Claude Code as a skill, into anything that speaks MCP
 > L25: through the accessibility API (the same one screen readers use), so ai-screen gives the agent a plain
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shpik-code/ai-screen 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-03 5 → 2026-12-04 7（+2）
 
 
 ---

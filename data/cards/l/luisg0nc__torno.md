@@ -1,6 +1,6 @@
 # luisg0nc/torno
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/luisg0nc/torno) · [官网](https://torno.luisg.me) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **配合 Claude Code 的桌面 CAD 工作台，保存即重建模型**
 
@@ -11,7 +11,7 @@ Electron + three.js 桌面应用，用于以 AI 编码代理生成参数化 CAD 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

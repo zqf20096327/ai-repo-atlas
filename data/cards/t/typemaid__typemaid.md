@@ -1,6 +1,6 @@
 # typemaid/typemaid
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/typemaid/typemaid) · [官网](https://www.npmjs.com/package/typemaid) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/typemaid/typemaid) · [官网](https://www.npmjs.com/package/typemaid) · 个人维护
 
 **TypeScript SDK：把 Mermaid 流程图作为类型化 AI 工作流运行**
 
@@ -46,12 +46,12 @@ TypeMaid 是一个 TypeScript SDK，开发者用 Mermaid `.mmd` 文件描述流�
 ```mermaid
 xychart-beta
     title "typemaid/typemaid 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-04"]
     y-axis "stars" 2 --> 5
-    line [4, 3, 3]
+    line [4, 3, 4]
 ```
 
-2026-11-21 4 → 2026-12-03 3（-1）
+2026-11-21 4 → 2026-12-04 4（+0）
 
 
 ---

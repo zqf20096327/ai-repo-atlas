@@ -1,6 +1,6 @@
 # 1nn0k3sh4/Whisperer-on-Wirst
 
-⭐ 52 · C++ · MIT · 推送 2026-01-14 · [GitHub](https://github.com/1nn0k3sh4/Whisperer-on-Wirst) · 个人维护
+⭐ 51 · C++ · MIT · 推送 2026-01-14 · [GitHub](https://github.com/1nn0k3sh4/Whisperer-on-Wirst) · 个人维护
 
 **戴在手腕上的本地 AI 伴侣：M5 设备经 WiFi 连本地 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1nn0k3sh4/Whisperer-on-Wirst 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 48 --> 53
-    line [50, 49, 52, 52]
+    line [50, 49, 52, 51]
 ```
 
-2026-10-31 50 → 2026-12-03 52（+2）
+2026-11-01 50 → 2026-12-04 51（+1）
 
 
 ---

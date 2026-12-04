@@ -45,12 +45,12 @@ SpeechMedAssist 是面向语音多轮医疗问诊的 SpeechLM，可原生分析�
 ```mermaid
 xychart-beta
     title "SirryChen/SpeechMedAssist 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-03 10（+0）
+2026-11-01 10 → 2026-12-04 10（+0）
 
 
 ---

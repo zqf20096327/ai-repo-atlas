@@ -1,6 +1,6 @@
 # wisdomlayer/wisdom
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdom.oqura.xyz) · 组织维护
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdom.oqura.xyz) · 组织维护
 
 **给编码 agent 会话留档的工具：把每次文件改动链接回请求与推理**
 
@@ -39,6 +39,18 @@
 
 > L10: Wisdom records Claude Code, Codex and Pi sessions on your machine and links every file change to the request, the r
 > L25:  Claude Code, Codex CLI and Pi send events through hooks or an extension to a local daemon on 127.0.0.1, which save
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wisdomlayer/wisdom 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-03 35 → 2026-12-04 35（+0）
 
 
 ---

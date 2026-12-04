@@ -1,6 +1,6 @@
 # bessagroup/f3dasm
 
-⭐ 130 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/bessagroup/f3dasm) · [官网](https://f3dasm.readthedocs.io/) · 组织维护
+⭐ 130 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/bessagroup/f3dasm) · [官网](https://f3dasm.readthedocs.io/) · 组织维护
 
 **结构与材料数据驱动设计和分析的 Python 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bessagroup/f3dasm 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 128 --> 131
     line [129, 130, 129, 130, 130]
 ```
 
-2026-10-31 129 → 2026-12-03 130（+1）
+2026-11-01 129 → 2026-12-04 130（+1）
 
 
 ---

@@ -1,59 +1,58 @@
 # open-pencil/open-pencil
 
-⭐ 10,268 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/open-pencil/open-pencil) · [官网](https://openpencil.dev) · 组织维护 · 中文 README
+⭐ 10,293 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/open-pencil/open-pencil) · [官网](https://openpencil.dev) · 组织维护
 
-**开源设计编辑器，可编辑 .fig 文件并内置 AI 设计助手**
+**开源设计编辑器：打开 .fig 文件并内置 AI 生成设计**
 
-基于 Tauri v2 / Vue 3 / Skia 的开源（MIT）设计编辑器，读取和写入原生 Figma 文件与 .pen 格式。核心功能包括组件与变体、auto layout/CSS Grid、实时协作（WebRTC P2P + Yjs）、设计转代码导出、lint 与 design token 提取。AI 机制：内置聊天助手通过 100+ 工具创建和修改画布节点，BYOK 接入多家模型供应商；另提供 MCP server 供外部 agent 连接运行中的应用。桌面安装包约 20 MB，也可作为网页 PWA 运行，官方构建每日发送一次匿名 ping。
+开源（MIT）设计编辑器，可读写 .fig、.pen、.sketch 文件，以 Tauri v2 桌面应用（约 20 MB 安装包）、浏览器 PWA 及无头 CLI 三种形式提供。内置 AI 助手通过 100+ 工具创建和修改节点，采用 BYOK 方式接入模型服务；支持 WebRTC P2P 实时协作、XPath 查询、lint 分析、设计令牌提取、设计转代码导出，并提供 headless Vue SDK 供嵌入自定义编辑器。面向需要可编程访问设计文件的设计师与开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取/写入原生 Figma（.fig）文件与 pen.dev 文档
-- 内置 AI 助手以 100+ 工具创建/修改画布节点，BYOK 接入多家供应商
-- MCP server 使 Claude Code、Cursor 等外部 agent 可检查和修改打开的文档
-- WebRTC P2P 实时协作，无需服务器与账号
+- 原生读写 .fig 文件，支持节点级复制粘贴与格式转换
+- 内置 AI 聊天助手，100+ 工具创建/修改设计节点，BYOK 接入多家服务商
+- 提供 headless CLI、XPath 查询、Figma Plugin API eval 与 MCP 服务器
+- WebRTC P2P 实时协作（光标、跟随模式、语音通话），无服务器无账号
 
 ## 适用场景
 
-- 打开和编辑 Figma 设计文件而不依赖 Figma 平台
-- 通过对话让 AI 生成和修改设计节点
-- 用 CLI 检查、导出、转换设计文件并做设计系统分析
-- 与团队通过链接实时协作编辑文档
+- 在没有 Figma 账号的情况下打开和编辑 .fig 设计文件
+- 通过聊天描述让 AI 生成或修改设计稿
+- 用 CLI 脚本批量检查、导出、转换设计文件
+- 与团队通过链接进行 P2P 实时协作设计
 
 ## 场景标签
 
- · 领域:设计/创意工具
+ · 领域:设计工具
 
 ## 证据(README 行号)
 
-> L9: Open-source design editor. Opens `.fig` and `.pen` design files, includes built-in AI, and ships as a programmable t
-> L34: - **AI builds designs** — describe what you want in chat, 100+ tools create and modify nodes. Bring your own key fo
-> L41: - **Vue SDK for custom editors** — headless components and composables for embedding OpenPencil into other apps or 
+> L9: Open-source design editor. Opens `.fig`, `.pen`, and `.sketch` design files, includes built-in AI, and ships as a pr
+> L32: - **AI builds designs** — describe what you want in chat, 100+ tools create and modify nodes. Bring your own key fo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "open-pencil/open-pencil 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 9137 --> 10370
-    line [9471, 9507, 9522, 9239, 9706, 9755, 9788, 9808, 9831, 9849, 9863, 9889, 9912, 9938, 9962, 9979, 9998, 10024, 10065, 10114, 10135, 10156, 10169, 10189, 10221, 10268]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 9134 --> 10398
+    line [9507, 9522, 9239, 9706, 9755, 9788, 9808, 9831, 9849, 9863, 9889, 9912, 9938, 9962, 9979, 9998, 10024, 10065, 10114, 10135, 10156, 10169, 10189, 10221, 10268, 10293]
 ```
 
-2026-10-31 9,471 → 2026-12-03 10,268（+797）
+2026-11-01 9,507 → 2026-12-04 10,293（+786）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `26efe648ddc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e9fcb7463d2c` · [字段定义](../../DATASET.md)*

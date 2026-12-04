@@ -1,6 +1,6 @@
 # scitex-ai/scitex-python
 
-⭐ 86 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/scitex-ai/scitex-python) · [官网](https://scitex.ai) · 组织维护
+⭐ 86 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/scitex-ai/scitex-python) · [官网](https://scitex.ai) · 组织维护
 
 **面向科研工作者的统一 Python 科学工具集，接入 AI agent 接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scitex-ai/scitex-python 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-22", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-11-22", "2026-12-04"]
     y-axis "stars" 84 --> 87
     line [86, 85, 86, 86]
 ```
 
-2026-10-31 86 → 2026-12-03 86（+0）
+2026-11-01 86 → 2026-12-04 86（+0）
 
 
 ---

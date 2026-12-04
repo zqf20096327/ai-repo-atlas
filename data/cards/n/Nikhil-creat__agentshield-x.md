@@ -40,6 +40,18 @@
 > L3: Zero-trust security and governance fabric for LLM, RAG and multi-agent systems: scan and heal every input, authorize
 > L8: |Inputs|text normalization + signature/cue detection, multi-modal image scan (OCR, stego, QR), RAG sanitizer, option
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/agentshield-x 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `9d1cc2f19085` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # OpenSauce/nam-rs
 
-⭐ 17 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/OpenSauce/nam-rs) · [官网](https://docs.rs/nam-rs) · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/OpenSauce/nam-rs) · [官网](https://docs.rs/nam-rs) · 组织维护
 
 **给音频开发者的纯 Rust 实时 NAM 模型推理库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenSauce/nam-rs 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 11 --> 18
-    line [13, 12, 13, 14, 15, 16, 17]
+    title "OpenSauce/nam-rs 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-27", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 11 --> 19
+    line [13, 12, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-10-31 13 → 2026-12-03 17（+4）
+2026-11-01 13 → 2026-12-04 18（+5）
 
 
 ---

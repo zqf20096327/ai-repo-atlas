@@ -49,13 +49,13 @@
 
 ```mermaid
 xychart-beta
-    title "AssafWoo/homebrew-pandafilter 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    title "AssafWoo/homebrew-pandafilter 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
     y-axis "stars" 100 --> 104
-    line [101, 102, 103]
+    line [101, 102, 103, 103]
 ```
 
-2026-10-31 101 → 2026-12-03 103（+2）
+2026-11-01 101 → 2026-12-04 103（+2）
 
 
 ---

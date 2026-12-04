@@ -41,6 +41,18 @@
 > L13: - **API**：支援 DeepSeek、OpenAI、Gemini、智譜 GLM、OpenRouter 和自訂端點。大模型可用獨立 API，亦套用破甲內容、改詞與 assistant 續寫；Gemini 自動略過續寫。
 > L36: 啟動後開啟 主頁 或 NovelAI 頁面。第一次使用時，前往「環境設定 → 對話 API」，選擇供應商、模型並填入 API Key，按底部「保存 .env」，再選擇角色卡或助手開始對話。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NightSay2002/time_tavern 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-03 13 → 2026-12-04 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `3034fa3f9ea4` · [字段定义](../../DATASET.md)*

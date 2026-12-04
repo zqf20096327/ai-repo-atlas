@@ -1,6 +1,6 @@
 # achaljhawar/1rok
 
-⭐ 53 · TypeScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/achaljhawar/1rok) · [官网](https://investingbench.vercel.app) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/achaljhawar/1rok) · [官网](https://investingbench.vercel.app) · 个人维护
 
 **多 LLM 投资组合构建代理运行框架，对接 Alpaca 模拟交易**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "achaljhawar/1rok 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-03"]
-    y-axis "stars" 48 --> 54
-    line [50, 51, 49, 51, 52, 53, 53]
+    title "achaljhawar/1rok 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-04"]
+    y-axis "stars" 48 --> 55
+    line [51, 49, 51, 52, 53, 54]
 ```
 
-2026-10-31 50 → 2026-12-03 53（+3）
+2026-11-01 51 → 2026-12-04 54（+3）
 
 
 ---

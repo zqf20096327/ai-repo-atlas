@@ -1,6 +1,6 @@
 # jason-jm/wavesubs
 
-⭐ 34 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/jason-jm/wavesubs) · [官网](https://wavesubs.com) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/jason-jm/wavesubs) · [官网](https://wavesubs.com) · 个人维护 · 中文 README
 
 **本地 AI 视频字幕生成与翻译工具（macOS/Windows 桌面应用）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jason-jm/wavesubs 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 26 --> 35
-    line [31, 27, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 26 --> 36
+    line [31, 27, 31, 32, 33, 34, 35]
 ```
 
-2026-10-31 31 → 2026-12-03 34（+3）
+2026-11-01 31 → 2026-12-04 35（+4）
 
 
 ---

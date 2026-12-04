@@ -1,6 +1,6 @@
 # microsoft/fabric-rti-mcp
 
-⭐ 134 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/microsoft/fabric-rti-mcp) · 组织维护
+⭐ 135 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/microsoft/fabric-rti-mcp) · 组织维护
 
 **让 AI agent 通过 MCP 操作 Fabric 实时智能服务的服务器**
 
@@ -46,12 +46,12 @@ Microsoft 维护的 MCP 服务器，作为 AI agent 与 Microsoft Fabric Real-Ti
 ```mermaid
 xychart-beta
     title "microsoft/fabric-rti-mcp 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 132 --> 135
-    line [133, 134, 134]
+    x-axis ["2026-10-31", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 132 --> 136
+    line [133, 134, 135]
 ```
 
-2026-10-30 133 → 2026-12-03 134（+1）
+2026-10-31 133 → 2026-12-04 135（+2）
 
 
 ---

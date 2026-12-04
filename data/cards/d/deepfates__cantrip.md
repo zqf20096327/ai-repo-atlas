@@ -1,6 +1,6 @@
 # deepfates/cantrip
 
-⭐ 132 · Elixir · MIT · 推送 2026-07-24 · [GitHub](https://github.com/deepfates/cantrip) · [官网](https://deepwiki.com/deepfates/cantrip) · 个人维护
+⭐ 131 · Elixir · MIT · 推送 2026-07-24 · [GitHub](https://github.com/deepfates/cantrip) · [官网](https://deepwiki.com/deepfates/cantrip) · 个人维护
 
 **Elixir 多智能体运行时：以受限循环构建可复用的 LLM 智能体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "deepfates/cantrip 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04"]
     y-axis "stars" 127 --> 133
-    line [129, 128, 129, 130, 131, 132, 132]
+    line [129, 128, 129, 130, 131, 132, 131]
 ```
 
-2026-10-31 129 → 2026-12-03 132（+3）
+2026-11-01 129 → 2026-12-04 131（+2）
 
 
 ---

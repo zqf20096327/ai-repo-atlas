@@ -1,6 +1,6 @@
 # harvard-cns/orla
 
-⭐ 264 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/harvard-cns/orla) · [官网](https://orlaserver.github.io/) · 组织维护
+⭐ 264 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/harvard-cns/orla) · [官网](https://orlaserver.github.io/) · 组织维护
 
 **面向 Agent 工作流的运行时执行层，供开发者监控与调优**
 
@@ -47,12 +47,12 @@ Orla 是一个 Go 编写的运行时自适应执行层，位于 agent 与推理�
 ```mermaid
 xychart-beta
     title "harvard-cns/orla 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-25", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-04"]
     y-axis "stars" 260 --> 265
     line [261, 263, 264, 264]
 ```
 
-2026-10-31 261 → 2026-12-03 264（+3）
+2026-11-01 261 → 2026-12-04 264（+3）
 
 
 ---

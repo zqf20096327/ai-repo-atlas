@@ -39,6 +39,18 @@ WebSage 是一个 RAG 聊天机器人，读取任意 URL 的内容并生成摘�
 > L2: WebSage is a RAG chatbot that extracts content from any URL, generates summaries, and enables interaction using AI m
 > L6: This project is by AI Anytime. Tutorials are on YouTube.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIAnytime/Project-WebSage 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-03 15 → 2026-12-04 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `93e3767c8bdd` · [字段定义](../../DATASET.md)*

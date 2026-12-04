@@ -1,6 +1,6 @@
 # itential/itential-mcp
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/itential/itential-mcp) · 组织维护
+⭐ 36 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/itential/itential-mcp) · 组织维护
 
 **连接 LLM 与 Itential 网络自动化平台的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Itential 官方维护的 Model Context Protocol 服务器，向 AI 助手暴露 
 ```mermaid
 xychart-beta
     title "itential/itential-mcp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-10-31 36 → 2026-12-03 36（+0）
+2026-11-01 36 → 2026-12-04 36（+0）
 
 
 ---

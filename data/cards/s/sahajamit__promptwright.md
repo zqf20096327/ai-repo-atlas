@@ -1,6 +1,6 @@
 # sahajamit/promptwright
 
-⭐ 120 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/sahajamit/promptwright) · [官网](https://www.youtube.com/watch?v=2c7P4du6hDQ) · 个人维护
+⭐ 121 · TypeScript · MIT · 推送 2026-07-10 · [GitHub](https://github.com/sahajamit/promptwright) · [官网](https://www.youtube.com/watch?v=2c7P4du6hDQ) · 个人维护
 
 **免登录 BYOK 的桌面 AI 测试代理：自然语言驱动浏览器并生成测试脚本**
 
@@ -46,12 +46,12 @@ Electron 桌面应用加 CLI 形式的 AI QA 代理：用户用自然语言描�
 ```mermaid
 xychart-beta
     title "sahajamit/promptwright 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04"]
     y-axis "stars" 119 --> 122
-    line [120, 121, 120, 121, 120, 120]
+    line [120, 121, 120, 121, 120, 121]
 ```
 
-2026-10-31 120 → 2026-12-03 120（+0）
+2026-11-01 120 → 2026-12-04 121（+1）
 
 
 ---

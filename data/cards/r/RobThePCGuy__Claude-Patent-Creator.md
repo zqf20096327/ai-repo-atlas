@@ -1,6 +1,6 @@
 # RobThePCGuy/Claude-Patent-Creator
 
-⭐ 221 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/RobThePCGuy/Claude-Patent-Creator) · [官网](https://github.com/RobThePCGuy/Claude-Patent-Creator) · 个人维护
+⭐ 222 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/RobThePCGuy/Claude-Patent-Creator) · [官网](https://github.com/RobThePCGuy/Claude-Patent-Creator) · 个人维护
 
 **给专利申请人用的 AI 专利起草与检索系统（Claude Code 插件+桌面应用）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RobThePCGuy/Claude-Patent-Creator 星数(近 13 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03"]
-    y-axis "stars" 204 --> 222
-    line [206, 207, 205, 210, 211, 212, 214, 215, 216, 217, 218, 219, 221]
+    title "RobThePCGuy/Claude-Patent-Creator 星数(近 14 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 204 --> 223
+    line [206, 207, 205, 210, 211, 212, 214, 215, 216, 217, 218, 219, 221, 222]
 ```
 
-2026-10-31 206 → 2026-12-03 221（+15）
+2026-11-01 206 → 2026-12-04 222（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # FareedKhan-dev/lean-agent
 
-⭐ 12 · Jupyter Notebook · 推送 2026-10-07 · [GitHub](https://github.com/FareedKhan-dev/lean-agent) · [官网](https://medium.com/@fareedkhandev/fixing-over-engineering-in-llm-coding-agents-12e31ec83e9b) · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-10-07 · [GitHub](https://github.com/FareedKhan-dev/lean-agent) · [官网](https://medium.com/@fareedkhandev/fixing-over-engineering-in-llm-coding-agents-12e31ec83e9b) · 个人维护
 
 **一个以课程笔记本形式交付、抑制过度工程化倾向的编码 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/lean-agent 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-04"]
     y-axis "stars" 6 --> 13
-    line [9, 7, 9, 11, 12, 12]
+    line [9, 7, 9, 11, 12, 11]
 ```
 
-2026-10-31 9 → 2026-12-03 12（+3）
+2026-11-01 9 → 2026-12-04 11（+2）
 
 
 ---

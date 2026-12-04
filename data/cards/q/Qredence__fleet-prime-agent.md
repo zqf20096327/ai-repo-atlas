@@ -1,6 +1,6 @@
 # Qredence/fleet-prime-agent
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Qredence/fleet-prime-agent) · [官网](https://docs.qredence.ai/fleet-prime-agent/introduction) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Qredence/fleet-prime-agent) · [官网](https://docs.qredence.ai/fleet-prime-agent/introduction) · 组织维护
 
 **Prime Agent 编码智能体的本地浏览器工作界面**
 
@@ -44,13 +44,13 @@ Fleet 是面向编码与研究的本地工作区：在浏览器中打开项目�
 
 ```mermaid
 xychart-beta
-    title "Qredence/fleet-prime-agent 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-03"]
+    title "Qredence/fleet-prime-agent 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
     y-axis "stars" 17 --> 23
-    line [19, 20, 18, 21, 22, 22]
+    line [20, 18, 21, 22, 22]
 ```
 
-2026-10-31 19 → 2026-12-03 22（+3）
+2026-11-01 20 → 2026-12-04 22（+2）
 
 
 ---

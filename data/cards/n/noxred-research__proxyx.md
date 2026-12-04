@@ -40,6 +40,18 @@
 > L46: |**AI/LLM-native**|An MCP server (`proxyx mcp`, stdio and streamable HTTP) lets AI agents monitor health, capacity,
 > L20: ProxyX is one Rust workspace that builds two binaries and covers three jobs that usually need three separate produc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noxred-research/proxyx 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `be02b41f8278` · [字段定义](../../DATASET.md)*

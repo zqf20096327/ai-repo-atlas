@@ -1,6 +1,6 @@
 # moelsaka01/datasetvet
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/moelsaka01/datasetvet) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/moelsaka01/datasetvet) · 个人维护
 
 **训练前核查 Hugging Face 数据集事实的本地 CLI**
 
@@ -39,6 +39,18 @@
 
 > L7: A free, local command-line tool that checks a Hugging Face dataset for what its `license:` tag can't tell you:
 > L44: - **Card:** licence field present and a valid id, required metadata, citation, stated source.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "moelsaka01/datasetvet 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

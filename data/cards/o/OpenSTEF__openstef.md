@@ -1,6 +1,6 @@
 # OpenSTEF/openstef
 
-⭐ 187 · Python · MPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/OpenSTEF/openstef) · [官网](https://openstef.github.io/openstef) · 组织维护
+⭐ 187 · Python · MPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/OpenSTEF/openstef) · [官网](https://openstef.github.io/openstef) · 组织维护
 
 **电力行业短期负荷预测的机器学习流水线 Python 框架**
 
@@ -44,13 +44,13 @@ OpenSTEF（Open Short-Term Energy Forecasting）是面向能源领域的模型�
 
 ```mermaid
 xychart-beta
-    title "OpenSTEF/openstef 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03"]
+    title "OpenSTEF/openstef 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-04"]
     y-axis "stars" 174 --> 188
-    line [179, 180, 175, 180, 182, 183, 184, 186, 187, 187]
+    line [180, 175, 180, 182, 183, 184, 186, 187, 187]
 ```
 
-2026-10-31 179 → 2026-12-03 187（+8）
+2026-11-01 180 → 2026-12-04 187（+7）
 
 
 ---

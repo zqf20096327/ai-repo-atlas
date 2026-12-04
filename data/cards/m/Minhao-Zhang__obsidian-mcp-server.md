@@ -1,6 +1,6 @@
 # Minhao-Zhang/obsidian-mcp-server
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/Minhao-Zhang/obsidian-mcp-server) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/Minhao-Zhang/obsidian-mcp-server) · 个人维护 · 中文 README
 
 **Obsidian 插件：本地运行 MCP 服务器，向 AI 助手开放笔记库语义搜索与文件操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Minhao-Zhang/obsidian-mcp-server 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 15（+1）
 
 
 ---

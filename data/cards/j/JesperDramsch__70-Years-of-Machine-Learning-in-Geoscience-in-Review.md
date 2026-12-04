@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "JesperDramsch/70-Years-of-Machine-Learning-in-Geoscience-in-Review 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-10-31 37 → 2026-12-03 37（+0）
+2026-11-01 37 → 2026-12-04 37（+0）
 
 
 ---

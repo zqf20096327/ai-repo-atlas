@@ -46,12 +46,12 @@ dry-lint 在 Python、TypeScript、Lua/Luau（含 Roblox）和 Lean 4 代码库�
 ```mermaid
 xychart-beta
     title "gigaverse-app/dry-lint 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-04"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-03 4（+1）
+2026-11-28 3 → 2026-12-04 4（+1）
 
 
 ---

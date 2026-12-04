@@ -1,6 +1,6 @@
 # tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide
 
-⭐ 46 · 推送 2026-11-30 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 59 · 推送 2026-11-30 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **给海外 AI 工具订阅用户的 USDT 充值虚拟卡开卡与绑卡操作指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 13 --> 49
-    line [16, 46]
+    title "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 12 --> 63
+    line [16, 46, 59]
 ```
 
-2026-12-02 16 → 2026-12-03 46（+30）
+2026-12-02 16 → 2026-12-04 59（+43）
 
 
 ---

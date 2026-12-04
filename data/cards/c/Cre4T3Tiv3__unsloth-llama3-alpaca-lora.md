@@ -1,6 +1,6 @@
 # Cre4T3Tiv3/unsloth-llama3-alpaca-lora
 
-⭐ 39 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/Cre4T3Tiv3/unsloth-llama3-alpaca-lora) · [官网](https://huggingface.co/spaces/Cre4T3Tiv3/unsloth-llama3-alpaca-demo) · 个人维护
+⭐ 38 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-02 · [GitHub](https://github.com/Cre4T3Tiv3/unsloth-llama3-alpaca-lora) · [官网](https://huggingface.co/spaces/Cre4T3Tiv3/unsloth-llama3-alpaca-demo) · 个人维护
 
 **LLaMA 3 8B 的 4-bit QLoRA 微调流水线：训练到发布适配器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cre4T3Tiv3/unsloth-llama3-alpaca-lora 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 37 --> 40
+    line [39, 38]
 ```
 
-2026-10-31 39 → 2026-12-03 39（+0）
+2026-11-01 39 → 2026-12-04 38（-1）
 
 
 ---

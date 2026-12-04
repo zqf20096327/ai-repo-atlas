@@ -1,6 +1,6 @@
 # arifszn/slide-wright
 
-⭐ 75 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/arifszn/slide-wright) · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/arifszn/slide-wright) · 个人维护
 
 **让编码 agent 从主题生成演示文稿的技能，支持导出 PPT/PDF**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arifszn/slide-wright 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-27", "2026-12-03"]
+    title "arifszn/slide-wright 星数(近 8 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-27", "2026-12-04"]
     y-axis "stars" 62 --> 76
-    line [65, 66, 63, 67, 72, 73, 74, 75, 75]
+    line [66, 63, 67, 72, 73, 74, 75, 75]
 ```
 
-2026-10-31 65 → 2026-12-03 75（+10）
+2026-11-01 66 → 2026-12-04 75（+9）
 
 
 ---

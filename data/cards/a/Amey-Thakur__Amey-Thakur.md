@@ -1,6 +1,6 @@
 # Amey-Thakur/Amey-Thakur
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Amey-Thakur/Amey-Thakur) · [官网](https://amey-thakur.github.io/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Amey-Thakur/Amey-Thakur) · [官网](https://amey-thakur.github.io/) · 个人维护
 
 **个人 GitHub 主页 README：展示项目、论文与社交链接**
 
@@ -43,12 +43,12 @@ Amey Thakur 的 GitHub 个人主页配置仓库：README 以链接列表形式�
 ```mermaid
 xychart-beta
     title "Amey-Thakur/Amey-Thakur 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 13 --> 16
     line [15, 14, 15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

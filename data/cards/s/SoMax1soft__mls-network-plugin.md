@@ -1,6 +1,6 @@
 # SoMax1soft/mls-network-plugin
 
-⭐ 17 · Java · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/SoMax1soft/mls-network-plugin) · [官网](https://mlsac.net) · 个人维护 · 中文 README
+⭐ 17 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/SoMax1soft/mls-network-plugin) · [官网](https://mlsac.net) · 个人维护 · 中文 README
 
 **基于云端神经网络的 Minecraft 服务器 AI 反作弊插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SoMax1soft/mls-network-plugin 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04"]
     y-axis "stars" 10 --> 18
     line [13, 11, 13, 14, 15, 17, 17]
 ```
 
-2026-10-31 13 → 2026-12-03 17（+4）
+2026-11-01 13 → 2026-12-04 17（+4）
 
 
 ---

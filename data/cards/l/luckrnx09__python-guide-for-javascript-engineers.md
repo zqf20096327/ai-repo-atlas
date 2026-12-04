@@ -1,6 +1,6 @@
 # luckrnx09/python-guide-for-javascript-engineers
 
-⭐ 364 · TypeScript · NOASSERTION · 推送 2026-06-23 · [GitHub](https://github.com/luckrnx09/python-guide-for-javascript-engineers) · [官网](http://luckrnx09.com/python-guide-for-javascript-engineers/) · 个人维护 · 中文 README
+⭐ 363 · TypeScript · NOASSERTION · 推送 2026-06-23 · [GitHub](https://github.com/luckrnx09/python-guide-for-javascript-engineers) · [官网](http://luckrnx09.com/python-guide-for-javascript-engineers/) · 个人维护 · 中文 README
 
 **面向 JavaScript 工程师的 Python 入门开源电子书**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "luckrnx09/python-guide-for-javascript-engineers 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-04"]
     y-axis "stars" 362 --> 366
-    line [363, 364, 365, 364, 364]
+    line [363, 364, 365, 364, 363]
 ```
 
-2026-10-31 363 → 2026-12-03 364（+1）
+2026-11-01 363 → 2026-12-04 363（+0）
 
 
 ---

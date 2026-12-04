@@ -1,6 +1,6 @@
 # montweel/agent-gateway-sdk
 
-⭐ 3 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/montweel/agent-gateway-sdk) · [官网](https://montweel.com) · 个人维护
+⭐ 3 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/montweel/agent-gateway-sdk) · [官网](https://montweel.com) · 个人维护
 
 **为 AI agent 流量提供防火墙、限流与人工审批的本地网关及 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "montweel/agent-gateway-sdk 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-08 3 → 2026-12-03 3（+0）
+2026-11-08 3 → 2026-12-04 3（+0）
 
 
 ---

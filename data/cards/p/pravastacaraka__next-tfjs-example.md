@@ -1,6 +1,6 @@
 # pravastacaraka/next-tfjs-example
 
-⭐ 23 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/pravastacaraka/next-tfjs-example) · [官网](next-tfjs-example.vercel.app) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pravastacaraka/next-tfjs-example) · [官网](next-tfjs-example.vercel.app) · 个人维护
 
 **在 Next.js 中使用 TensorFlow.js 运行 YOLOv5 模型的示例网站**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "pravastacaraka/next-tfjs-example 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-31 23 → 2026-12-03 23（+0）
+2026-11-01 23 → 2026-12-04 23（+0）
 
 
 ---

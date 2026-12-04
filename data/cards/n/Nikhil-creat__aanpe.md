@@ -41,6 +41,18 @@
 > L13: cd engine && pip install -r requirements.txt && python model.py && python evaluate.py && python app.py
 > L17: Open the site, tap "Rover AI", paste a free Groq or Gemini key (console.groq.com / aistudio.google.com).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nikhil-creat/aanpe 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-03 4 → 2026-12-04 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `195d7e9368f1` · [字段定义](../../DATASET.md)*

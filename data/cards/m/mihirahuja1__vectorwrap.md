@@ -45,12 +45,12 @@ Python 库，为 PostgreSQL/pgvector、MySQL HeatWave、MariaDB、SQLite/sqlite-
 ```mermaid
 xychart-beta
     title "mihirahuja1/vectorwrap 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-10-31 45 → 2026-12-03 45（+0）
+2026-11-01 45 → 2026-12-04 45（+0）
 
 
 ---

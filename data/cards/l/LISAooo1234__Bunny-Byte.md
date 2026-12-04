@@ -41,6 +41,18 @@
 > L23: 支持 OpenAI 兼容和 Anthropic 兼容两种接口，DeepSeek 开箱即用，也可以接任何网关或本地模型。
 > L30: pipx install git+https://github.com/LISAooo1234/Bunny-Byte.git
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LISAooo1234/Bunny-Byte 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-03 14 → 2026-12-04 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `01f0d6b9b5ba` · [字段定义](../../DATASET.md)*

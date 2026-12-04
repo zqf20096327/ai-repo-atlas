@@ -1,10 +1,10 @@
 # HKUDS/DeepTutor
 
-⭐ 65,055 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
+⭐ 65,381 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
 
-**面向学习者的终身个性化 AI 辅导平台（桌面版+CLI）**
+**多智能体个性化 AI 家教：基于 RAG 提供终身学习辅导**
 
-HKUDS 开发的个性化辅导应用：围绕对话式 Tutor/Chat、知识库（RAG 检索、GraphRAG/LightRAG/PageIndex 等多种索引引擎）、Guided Learning 掌握度门控、Book/视频课程生成、Anki 与日历导出等功能组织学习工作区；支持多模态文档解析（MinerU、Tika、LiteParse）、15 个 IM 频道的 Partners、MCP 服务接入与社区技能安装（ClawHub）。提供 macOS/Windows 桌面安装包、Docker Compose、pip 与源码安装，文档站 deeptutor.info，附 arXiv 论文链接。
+面向学习者与教育场景的 AI 辅导应用：结合知识库（GraphRAG/LightRAG/PageIndex 等检索引擎）、多智能体（Partners）与交互式学习工作区，提供阅读、辅导对话、练习测验、学习路径、书籍生成、深度研究等功能；提供 macOS/Windows/Linux 桌面安装包、CLI 工具与 Docker/源码部署方式，支持多语言界面与多模型接入。README 主体为发布日志，招募维护者并附赞助伙伴信息。
 
 ## 筛选速览
 
@@ -27,39 +27,38 @@ HKUDS 开发的个性化辅导应用：围绕对话式 Tutor/Chat、知识库（
 
 ## 能力要点
 
-- 知识库支持 GraphRAG/LightRAG/PageIndex/Obsidian 等多种检索引擎与 FAISS 向量后端
-- Guided Learning 带按类型掌握度门控与 /learning 仪表盘
-- Partners 可接入自有 persona/记忆，支持 15 个 IM 通道流式对话
-- 多格式文档解析引擎可选（MinerU/Apache Tika/LiteParse/PyMuPDF4LLM）
+- 知识中心集成 GraphRAG / PageIndex / LightRAG / Obsidian 等检索引擎
+- 桌面应用提供 macOS（Apple Silicon/Intel）与 Windows 安装包
+- Partners 多智能体支持 15 个 IM 通道与私有记忆
+- CLI 支持安装社区技能（ClawHub）并带安全门控
 
 ## 适用场景
 
-- 把我自己的 PDF/EPUB/YouTube 内容变成可问答的知识库并逐页引用学习
-- 用掌握度门控的引导式学习路径刷题并沉淀错题/卡片
-- 在微信、Telegram 等 IM 里通过 Partners 随时提问
+- 把学习资料导入知识库，获得有出处引用的辅导答疑
+- 生成结构化书籍与学习路径并跟踪掌握进度
+- 通过 IM 渠道与自定义 Partner 进行日常学习对话
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L2:  DeepTutor: Lifelong Personalized Tutoring
-> L9:  Docs — deeptutor.info
-> L132: > **[2026.6.17]** v1.4.6 — Four-surface consolidation: a Space learning dashboard with importable **My Agents** an
+> L154: > **[2026.6.17]** v1.4.6 — Four-surface consolidation: a Space learning dashboard with importable **My Agents** an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HKUDS/DeepTutor 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 40257 --> 67309
-    line [51623, 52582, 53561, 42511, 56887, 57959, 58291, 58628, 58923, 59188, 59453, 59774, 60046, 60460, 60789, 61075, 61330, 61580, 61957, 62760, 63246, 63781, 64003, 64264, 64612, 65055]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 40224 --> 67668
+    line [52582, 53561, 42511, 56887, 57959, 58291, 58628, 58923, 59188, 59453, 59774, 60046, 60460, 60789, 61075, 61330, 61580, 61957, 62760, 63246, 63781, 64003, 64264, 64612, 65055, 65381]
 ```
 
-2026-10-31 51,623 → 2026-12-03 65,055（+13,432）
+2026-11-01 52,582 → 2026-12-04 65,381（+12,799）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `84e78f6abf6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `74e488c69d77` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mlverse/cuda.ml
 
-⭐ 52 · R · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/mlverse/cuda.ml) · [官网](https://mlverse.github.io/cuda.ml/) · 组织维护
+⭐ 53 · R · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/mlverse/cuda.ml) · [官网](https://mlverse.github.io/cuda.ml/) · 组织维护
 
 **RAPIDS cuML 的 R 接口包：在 R 中调用 GPU 加速机器学习算法**
 
@@ -46,12 +46,12 @@ R 语言包，封装 RAPIDS cuML 的 GPU 加速机器学习算法：聚类（DBS
 ```mermaid
 xychart-beta
     title "mlverse/cuda.ml 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    x-axis ["2026-11-01", "2026-11-29", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 49 --> 54
+    line [50, 51, 52, 53]
 ```
 
-2026-10-31 50 → 2026-12-03 52（+2）
+2026-11-01 50 → 2026-12-04 53（+3）
 
 
 ---

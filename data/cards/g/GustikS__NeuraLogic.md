@@ -45,13 +45,13 @@ Lifted Relational Neural Networks 概念的官方 Java 后端实现：用类 Dat
 
 ```mermaid
 xychart-beta
-    title "GustikS/NeuraLogic 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-30", "2026-12-03"]
+    title "GustikS/NeuraLogic 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 120 --> 123
-    line [122, 121, 122]
+    line [122, 121, 122, 122]
 ```
 
-2026-10-31 122 → 2026-12-03 122（+0）
+2026-11-01 122 → 2026-12-04 122（+0）
 
 
 ---

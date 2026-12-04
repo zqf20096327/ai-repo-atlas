@@ -46,12 +46,12 @@ InfiniteZero 是一个开放协议：参与者在本地设备上用联邦学习�
 ```mermaid
 xychart-beta
     title "InfiniteZeroFoundation/DevNet 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-03"]
+    x-axis ["2026-10-30", "2026-12-04"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-03 10（+0）
+2026-10-30 10 → 2026-12-04 10（+0）
 
 
 ---

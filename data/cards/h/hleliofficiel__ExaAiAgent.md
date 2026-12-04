@@ -1,6 +1,6 @@
 # hleliofficiel/ExaAiAgent
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/hleliofficiel/ExaAiAgent) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/hleliofficiel/ExaAiAgent) · 个人维护
 
 **AI 驱动的渗透测试 agent 框架，多 agent 协作与 Docker 沙箱执行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hleliofficiel/ExaAiAgent 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 11 --> 32
-    line [13, 12, 15, 19, 22, 27, 29, 31, 31]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04"]
+    y-axis "stars" 10 --> 34
+    line [13, 12, 15, 19, 22, 27, 29, 31, 32]
 ```
 
-2026-10-31 13 → 2026-12-03 31（+18）
+2026-11-01 13 → 2026-12-04 32（+19）
 
 
 ---

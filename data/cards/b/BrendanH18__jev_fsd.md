@@ -1,6 +1,6 @@
 # BrendanH18/jev_fsd
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/BrendanH18/jev_fsd) · [官网](https://brendanh18.github.io/jev_fsd/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在真实加拿大街道上给 AI 模型做驾驶测试的模拟器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

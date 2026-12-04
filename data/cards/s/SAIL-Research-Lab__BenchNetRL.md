@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SAIL-Research-Lab/BenchNetRL 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "SAIL-Research-Lab/BenchNetRL 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 41]
 ```
 
-2026-10-31 40 → 2026-12-03 41（+1）
+2026-11-01 40 → 2026-12-04 41（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # KKenny0/script-weaver
 
-⭐ 11 · Python · 推送 2026-11-15 · [GitHub](https://github.com/KKenny0/script-weaver) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-11-15 · [GitHub](https://github.com/KKenny0/script-weaver) · 个人维护 · 中文 README
 
 **将故事创意转为剧本与AI视频提示词的多Agent引擎**
 
@@ -46,12 +46,12 @@ Script-Weaver 是一个剧本与分镜生成引擎：输入 logline 或设定，
 ```mermaid
 xychart-beta
     title "KKenny0/script-weaver 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-01", "2026-11-11", "2026-12-04"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-31 10 → 2026-12-03 11（+1）
+2026-11-01 10 → 2026-12-04 12（+2）
 
 
 ---

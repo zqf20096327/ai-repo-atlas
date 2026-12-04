@@ -1,6 +1,6 @@
 # yldm-tech/kando
 
-⭐ 123 · Go · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
+⭐ 124 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
 
 **看目标语言视频学语言的桌面应用：下载、本地转录、双语字幕播放**
 
@@ -40,6 +40,18 @@ Kando 是一个以视频为素材的语言学习桌面应用：粘贴 YouTube/Bi
 > L15: Kando is a desktop app for learning a language from videos in that language. Paste a YouTube or Bilibili link, or d
 > L29: - Speech is recognized on your computer with whisper.cpp. Kando first finds where people speak, with the Silero voi
 > L30: - Lines are translated by EveryAPI by default, or by any OpenAI-compatible chat API: Settings › AI Service has pres
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yldm-tech/kando 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 122 --> 125
+    line [123, 124]
+```
+
+2026-12-03 123 → 2026-12-04 124（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Stability-AI/ReLi3D
 
-⭐ 77 · Python · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/Stability-AI/ReLi3D) · 组织维护
+⭐ 78 · Python · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/Stability-AI/ReLi3D) · 组织维护
 
 **从多视角图像重建可重光照 3D 资产的推理库**
 
@@ -45,12 +45,12 @@ Stability AI 发布的仅推理代码库：输入物体多视角图像（RGBA �
 ```mermaid
 xychart-beta
     title "Stability-AI/ReLi3D 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 74 --> 78
-    line [75, 76, 77, 77]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 74 --> 79
+    line [75, 76, 77, 78]
 ```
 
-2026-10-31 75 → 2026-12-03 77（+2）
+2026-11-01 75 → 2026-12-04 78（+3）
 
 
 ---

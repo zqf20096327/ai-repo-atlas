@@ -1,6 +1,6 @@
 # liyupi/coder-test
 
-⭐ 205 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/coder-test) · [官网](https://www.codefather.cn/course/1965699176489484289) · 个人维护 · 中文 README
+⭐ 207 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/coder-test) · [官网](https://www.codefather.cn/course/1965699176489484289) · 个人维护 · 中文 README
 
 **程序员的 AI 技术闯关练兵场：生成关卡、评估薪资与架构报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/coder-test 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-03"]
-    y-axis "stars" 204 --> 206
-    line [205, 205]
+    x-axis ["2026-11-25", "2026-12-04"]
+    y-axis "stars" 204 --> 208
+    line [205, 207]
 ```
 
-2026-11-25 205 → 2026-12-03 205（+0）
+2026-11-25 205 → 2026-12-04 207（+2）
 
 
 ---

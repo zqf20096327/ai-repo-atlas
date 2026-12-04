@@ -40,6 +40,18 @@
 > L27: **SelaBar** is a lightweight (~14 MB), native Windows Dynamic Island & Dynamic Notch overlay with zero WebView over
 > L76: ### 6. Multi-Provider AI (Auto-Fallback), Approval Card & Security
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kyyyyraa/SelaBar 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-03 5 → 2026-12-04 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `1f71f34f8602` · [字段定义](../../DATASET.md)*

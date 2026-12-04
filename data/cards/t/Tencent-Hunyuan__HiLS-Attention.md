@@ -44,13 +44,13 @@ Tencent Hunyuan 团队发布的论文《Hierarchical Sparse Attention Done Right
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/HiLS-Attention 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30", "2026-12-03"]
+    title "Tencent-Hunyuan/HiLS-Attention 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30", "2026-12-04"]
     y-axis "stars" 151 --> 156
-    line [152, 153, 152, 153, 154, 155, 155]
+    line [153, 152, 153, 154, 155, 155]
 ```
 
-2026-10-31 152 → 2026-12-03 155（+3）
+2026-11-01 153 → 2026-12-04 155（+2）
 
 
 ---

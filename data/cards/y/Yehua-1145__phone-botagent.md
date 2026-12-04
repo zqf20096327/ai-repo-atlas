@@ -1,6 +1,6 @@
 # Yehua-1145/phone-botagent
 
-⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Yehua-1145/phone-botagent) · [官网](https://yehua-1145.github.io/-QQbot-/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Yehua-1145/phone-botagent) · [官网](https://yehua-1145.github.io/-QQbot-/) · 个人维护 · 中文 README
 
 **把闲置安卓手机变成可接入 QQ 的 AI 助手机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yehua-1145/phone-botagent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-03"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-10", "2026-12-04"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-10 5 → 2026-12-03 5（+0）
+2026-11-10 5 → 2026-12-04 6（+1）
 
 
 ---

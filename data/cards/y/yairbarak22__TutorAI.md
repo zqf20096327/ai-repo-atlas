@@ -1,6 +1,6 @@
 # yairbarak22/TutorAI
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/yairbarak22/TutorAI) · [官网](https://yairbarak22.github.io/TutorAI/) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/yairbarak22/TutorAI) · [官网](https://yairbarak22.github.io/TutorAI/) · 个人维护
 
 **大学生本地优先学习伴侣：概念图、掌握度追踪与苏格拉底式辅导**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yairbarak22/TutorAI 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-03"]
+    x-axis ["2026-11-28", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-28 4 → 2026-12-03 4（+0）
+2026-11-28 4 → 2026-12-04 4（+0）
 
 
 ---

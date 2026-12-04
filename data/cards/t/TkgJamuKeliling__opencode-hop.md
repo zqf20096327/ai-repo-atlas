@@ -1,6 +1,6 @@
 # TkgJamuKeliling/opencode-hop
 
-⭐ 109 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
+⭐ 120 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
 
 **opencode 的非官方构建：自备免费账号池轮换，无需自带 key**
 
@@ -40,6 +40,18 @@
 > L7: All credit for the editor, the TUI and the whole foundation goes to the opencode project —
 > L13: - You run `opencode-hop` and get the usual opencode TUI, with your own settings and folders.
 > L16: - Requests go out on a free key taken in turn from that pool, so a key that temporarily runs out is
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TkgJamuKeliling/opencode-hop 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 108 --> 121
+    line [109, 120]
+```
+
+2026-12-03 109 → 2026-12-04 120（+11）
 
 
 ---

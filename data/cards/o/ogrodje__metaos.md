@@ -1,6 +1,6 @@
 # ogrodje/metaos
 
-⭐ 6 · Kotlin · 推送 2026-12-02 · [GitHub](https://github.com/ogrodje/metaos) · [官网](https://ogrodje.si) · 组织维护
+⭐ 6 · Kotlin · 推送 2026-12-03 · [GitHub](https://github.com/ogrodje/metaos) · [官网](https://ogrodje.si) · 组织维护
 
 **为 Ogrodje 媒体组织提供代理化运营管理框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ogrodje/metaos 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-12-03"]
+    title "ogrodje/metaos 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-12-03", "2026-12-04"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-10-31 3 → 2026-12-03 6（+3）
+2026-10-31 3 → 2026-12-04 6（+3）
 
 
 ---

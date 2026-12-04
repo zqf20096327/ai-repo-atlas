@@ -1,6 +1,6 @@
 # HectorPulido/Machine-learning-Framework-Csharp
 
-⭐ 14 · C# · MIT · 推送 2026-07-22 · [GitHub](https://github.com/HectorPulido/Machine-learning-Framework-Csharp) · 个人维护
+⭐ 13 · C# · MIT · 推送 2026-07-22 · [GitHub](https://github.com/HectorPulido/Machine-learning-Framework-Csharp) · 个人维护
 
 **C# 极简类 PyTorch 自动微分框架，零依赖可入 Unity**
 
@@ -45,12 +45,12 @@ TAS（Training Autograd System）是用 C# 编写的类 PyTorch 机器学习框�
 ```mermaid
 xychart-beta
     title "HectorPulido/Machine-learning-Framework-Csharp 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-10-31 14 → 2026-12-03 14（+0）
+2026-11-01 14 → 2026-12-04 13（-1）
 
 
 ---

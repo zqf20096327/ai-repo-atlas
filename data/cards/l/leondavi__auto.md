@@ -1,6 +1,6 @@
 # leondavi/auto
 
-⭐ 3 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/leondavi/auto) · [官网](https://leondavi.github.io/auto/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/leondavi/auto) · [官网](https://leondavi.github.io/auto/) · 个人维护
 
 **把重复交给 AI agent 的工作流固化为一条命令的 Rust CLI 运行器**
 
@@ -41,6 +41,18 @@ auto 让用户把反复向 AI agent 描述的任务（整理笔记、润色文�
 > L15: **auto** turns the jobs you keep giving your AI agent into one-word commands.
 > L17: Tidy these notes. Review that change. Polish those docs. You explain each job once, as a *flow*: the instructions, 
 > L36: You also need at least one agent CLI installed and signed in. `auto --scan` shows the ones auto can find.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leondavi/auto 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-03 3 → 2026-12-04 4（+1）
 
 
 ---

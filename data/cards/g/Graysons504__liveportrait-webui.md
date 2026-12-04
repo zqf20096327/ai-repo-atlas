@@ -1,6 +1,6 @@
 # Graysons504/liveportrait-webui
 
-⭐ 489 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Graysons504/liveportrait-webui) · 个人维护
+⭐ 231 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Graysons504/liveportrait-webui) · [官网](https://wiredevelop.pt/x64-hub.php?node=liveportrait-webui) · 个人维护
 
 **LivePortrait 的 Windows 便携整合包与本地 WebUI，一键运行人像驱动**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Graysons504/liveportrait-webui 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 487 --> 514
-    line [512, 489]
+    title "Graysons504/liveportrait-webui 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 203 --> 540
+    line [512, 489, 231]
 ```
 
-2026-12-02 512 → 2026-12-03 489（-23）
+2026-12-02 512 → 2026-12-04 231（-281）
 
 
 ---

@@ -1,6 +1,6 @@
 # benisalla/tiny-llm
 
-⭐ 11 · Python · 推送 2026-10-17 · [GitHub](https://github.com/benisalla/tiny-llm) · 个人维护
+⭐ 12 · Python · 推送 2026-10-17 · [GitHub](https://github.com/benisalla/tiny-llm) · 个人维护
 
 **学习者用 PyTorch 从零手写的小型 LLM 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benisalla/tiny-llm 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-03"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-04"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-08 10 → 2026-12-03 11（+1）
+2026-11-08 10 → 2026-12-04 12（+2）
 
 
 ---

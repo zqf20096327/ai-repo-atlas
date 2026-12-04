@@ -1,6 +1,6 @@
 # l33tdawg/aether
 
-⭐ 72 · Python · MIT · 推送 2026-04-27 · [GitHub](https://github.com/l33tdawg/aether) · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-04-27 · [GitHub](https://github.com/l33tdawg/aether) · 个人维护
 
 **Solidity 智能合约安全审计框架：静态检测+LLM 多轮流水线生成漏洞报告与 PoC**
 
@@ -46,12 +46,12 @@ Python 编写的智能合约审计框架，面向安全研究员与赏金猎人�
 ```mermaid
 xychart-beta
     title "l33tdawg/aether 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 68 --> 73
-    line [71, 69, 72, 72]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 68 --> 74
+    line [71, 69, 72, 73]
 ```
 
-2026-10-31 71 → 2026-12-03 72（+1）
+2026-11-01 71 → 2026-12-04 73（+2）
 
 
 ---

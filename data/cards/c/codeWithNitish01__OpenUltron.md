@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "codeWithNitish01/OpenUltron 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
+    title "codeWithNitish01/OpenUltron 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 3 --> 9
-    line [4, 8]
+    line [4, 8, 8]
 ```
 
-2026-12-02 4 → 2026-12-03 8（+4）
+2026-12-02 4 → 2026-12-04 8（+4）
 
 
 ---

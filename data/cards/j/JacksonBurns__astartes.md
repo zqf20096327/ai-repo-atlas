@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JacksonBurns/astartes 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-03"]
+    title "JacksonBurns/astartes 星数(近 3 点)"
+    x-axis ["2026-10-30", "2026-12-03", "2026-12-04"]
     y-axis "stars" 102 --> 105
-    line [103, 104]
+    line [103, 104, 104]
 ```
 
-2026-10-29 103 → 2026-12-03 104（+1）
+2026-10-30 103 → 2026-12-04 104（+1）
 
 
 ---

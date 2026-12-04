@@ -45,12 +45,12 @@ Babel Street Analytics（原 Rosette）的官方 Python 客户端库，通过 AP
 ```mermaid
 xychart-beta
     title "rosette-api/python 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-10-31 38 → 2026-12-03 38（+0）
+2026-11-01 38 → 2026-12-04 38（+0）
 
 
 ---

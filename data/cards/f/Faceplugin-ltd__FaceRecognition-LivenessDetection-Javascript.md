@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 116 --> 122
-    line [117, 118, 120, 118, 121, 121]
+    title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 117 --> 122
+    line [118, 120, 118, 121, 121]
 ```
 
-2026-10-31 117 → 2026-12-03 121（+4）
+2026-11-01 118 → 2026-12-04 121（+3）
 
 
 ---

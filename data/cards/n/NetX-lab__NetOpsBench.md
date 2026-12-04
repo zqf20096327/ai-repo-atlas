@@ -1,6 +1,6 @@
 # NetX-lab/NetOpsBench
 
-⭐ 36 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/NetX-lab/NetOpsBench) · [官网](https://netx-lab.github.io/NetOpsBench/) · 组织维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/NetX-lab/NetOpsBench) · [官网](https://netx-lab.github.io/NetOpsBench/) · 组织维护 · 中文 README
 
 **开放智能体网络故障排查基准测试平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NetX-lab/NetOpsBench 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-10-31 36 → 2026-12-03 36（+0）
+2026-11-01 36 → 2026-12-04 36（+0）
 
 
 ---

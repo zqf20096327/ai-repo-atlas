@@ -1,6 +1,6 @@
 # user01234-sl/Llama-UI-Python
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/user01234-sl/Llama-UI-Python) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/user01234-sl/Llama-UI-Python) · 个人维护
 
 **面向 Termux/Android 的 llama.cpp 终端聊天前端**
 
@@ -40,6 +40,18 @@
 > L3: A Python package providing a friendly Rich-powered terminal frontend for `llama.cpp`, designed with Termux on Androi
 > L39: Llama-UI does not include or compile llama.cpp. You need a working `llama-server` installation.
 > L46: - A working `llama.cpp` build that provides `llama-server`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "user01234-sl/Llama-UI-Python 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-03 3 → 2026-12-04 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # use-ash/apex
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/use-ash/apex) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/use-ash/apex) · 个人维护
 
 **自托管多模型 AI 智能体平台：单文件服务器+记忆与技能系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "use-ash/apex 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-31 15 → 2026-12-03 15（+0）
+2026-11-01 15 → 2026-12-04 15（+0）
 
 
 ---

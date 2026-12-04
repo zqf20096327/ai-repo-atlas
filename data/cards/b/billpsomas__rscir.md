@@ -1,6 +1,6 @@
 # billpsomas/rscir
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/billpsomas/rscir) · [官网](https://arxiv.org/abs/2405.15587) · 组织维护
+⭐ 90 · Python · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/billpsomas/rscir) · [官网](https://arxiv.org/abs/2405.15587) · 组织维护
 
 **遥感组合图像检索（RSCIR）论文官方实现与基准数据集**
 
@@ -46,12 +46,12 @@ IGARSS 2024 ORAL 论文的 PyTorch 官方实现：提出遥感组合图像检索
 ```mermaid
 xychart-beta
     title "billpsomas/rscir 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-19", "2026-12-03"]
-    y-axis "stars" 86 --> 90
-    line [87, 88, 89, 89]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-19", "2026-12-04"]
+    y-axis "stars" 86 --> 91
+    line [87, 88, 89, 90]
 ```
 
-2026-10-31 87 → 2026-12-03 89（+2）
+2026-11-01 87 → 2026-12-04 90（+3）
 
 
 ---

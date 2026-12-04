@@ -1,6 +1,6 @@
 # Pantheon-Security/notebooklm-mcp-secure
 
-⭐ 88 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Pantheon-Security/notebooklm-mcp-secure) · 组织维护
+⭐ 87 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Pantheon-Security/notebooklm-mcp-secure) · 组织维护
 
 **安全加固的 NotebookLM MCP 服务器：让 Claude/AI agent 查询与管理笔记本**
 
@@ -45,12 +45,12 @@ NotebookLM MCP 服务器（PleasePrompto/notebooklm-mcp 的安全加固分支，
 ```mermaid
 xychart-beta
     title "Pantheon-Security/notebooklm-mcp-secure 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 86 --> 89
-    line [88, 87, 88, 88]
+    line [88, 87, 88, 87]
 ```
 
-2026-10-31 88 → 2026-12-03 88（+0）
+2026-11-01 88 → 2026-12-04 87（-1）
 
 
 ---

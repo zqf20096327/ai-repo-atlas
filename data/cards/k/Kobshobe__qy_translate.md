@@ -1,6 +1,6 @@
 # Kobshobe/qy_translate
 
-⭐ 86 · JavaScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Kobshobe/qy_translate) · [官网](https://rolemate.vip/qy_translate/) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kobshobe/qy_translate) · [官网](https://rolemate.vip/qy_translate/) · 个人维护 · 中文 README
 
 **Chrome 网页翻译扩展：传统引擎与 AI 大模型翻译**
 
@@ -45,12 +45,12 @@ Chrome 浏览器翻译扩展，基于 Vue 3 与 TypeScript 构建。功能包括
 ```mermaid
 xychart-beta
     title "Kobshobe/qy_translate 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-10-31 86 → 2026-12-03 86（+0）
+2026-11-01 86 → 2026-12-04 86（+0）
 
 
 ---

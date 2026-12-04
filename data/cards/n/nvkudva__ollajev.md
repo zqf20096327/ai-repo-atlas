@@ -1,6 +1,6 @@
 # nvkudva/ollajev
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/nvkudva/ollajev) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/nvkudva/ollajev) · 个人维护
 
 **本地运行 System One 决策模型的 Ollama 式运行时服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nvkudva/ollajev 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
     y-axis "stars" 15 --> 19
     line [17, 16, 18, 18]
 ```
 
-2026-10-31 17 → 2026-12-03 18（+1）
+2026-11-01 17 → 2026-12-04 18（+1）
 
 
 ---

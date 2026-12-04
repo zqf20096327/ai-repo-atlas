@@ -1,6 +1,6 @@
 # redhat-community-ai-tools/UnifAI
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/redhat-community-ai-tools/UnifAI) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/redhat-community-ai-tools/UnifAI) · 组织维护
 
 **构建与运行多 Agent 工作流的企业知识平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "redhat-community-ai-tools/UnifAI 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47]
+    title "redhat-community-ai-tools/UnifAI 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-26", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 44 --> 49
+    line [45, 46, 47, 48]
 ```
 
-2026-10-31 45 → 2026-12-03 47（+2）
+2026-11-01 45 → 2026-12-04 48（+3）
 
 
 ---

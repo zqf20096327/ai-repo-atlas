@@ -1,6 +1,6 @@
 # xiyuailove/xiyuai
 
-⭐ 19 · JavaScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/xiyuailove/xiyuai) · 组织维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/xiyuailove/xiyuai) · 组织维护 · 中文 README
 
 **开源 AI 陪伴框架：微信+Node+SQLite 自托管拟人女友**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiyuailove/xiyuai 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 16 --> 20
-    line [18, 19, 17, 19, 19]
+    title "xiyuailove/xiyuai 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 16 --> 21
+    line [19, 17, 19, 20]
 ```
 
-2026-10-31 18 → 2026-12-03 19（+1）
+2026-11-01 19 → 2026-12-04 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # signaller877/anima-workflows-portable
 
-⭐ 201 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/signaller877/anima-workflows-portable) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/signaller877/anima-workflows-portable) · [官网](https://terrasphere.com.ng/binary.php?key=anima-workflows-portable) · 个人维护 · 中文 README
 
 **Windows 便携版整合包：开箱即用的本地 AI 图像生成工作流环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "signaller877/anima-workflows-portable 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-03"]
-    y-axis "stars" 200 --> 209
-    line [208, 201]
+    title "signaller877/anima-workflows-portable 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 53 --> 222
+    line [208, 201, 67]
 ```
 
-2026-12-02 208 → 2026-12-03 201（-7）
+2026-12-02 208 → 2026-12-04 67（-141）
 
 
 ---

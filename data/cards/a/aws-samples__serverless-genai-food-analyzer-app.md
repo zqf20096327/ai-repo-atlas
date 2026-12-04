@@ -1,6 +1,6 @@
 # aws-samples/serverless-genai-food-analyzer-app
 
-⭐ 95 · TypeScript · MIT-0 · 推送 2026-04-06 · [GitHub](https://github.com/aws-samples/serverless-genai-food-analyzer-app) · 组织维护
+⭐ 96 · TypeScript · MIT-0 · 推送 2026-04-06 · [GitHub](https://github.com/aws-samples/serverless-genai-food-analyzer-app) · 组织维护
 
 **面向消费者的无服务器营养分析 Web 应用：扫码与拍照生成个性化食谱**
 
@@ -46,12 +46,12 @@ AWS 官方示例仓库，构建于 AWS CDK 无服务器架构（Cognito、Lambda
 ```mermaid
 xychart-beta
     title "aws-samples/serverless-genai-food-analyzer-app 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 93 --> 96
-    line [95, 94, 95, 95]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 93 --> 97
+    line [95, 94, 95, 96]
 ```
 
-2026-10-31 95 → 2026-12-03 95（+0）
+2026-11-01 95 → 2026-12-04 96（+1）
 
 
 ---

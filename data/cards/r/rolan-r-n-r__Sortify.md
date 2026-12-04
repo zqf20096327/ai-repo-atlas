@@ -1,6 +1,6 @@
 # rolan-r-n-r/Sortify
 
-⭐ 11 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/rolan-r-n-r/Sortify) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rolan-r-n-r/Sortify) · 个人维护
 
 **本地 AI 驱动的桌面文件自动整理工具，按内容智能分类**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rolan-r-n-r/Sortify 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-31 11 → 2026-12-03 11（+0）
+2026-11-01 11 → 2026-12-04 11（+0）
 
 
 ---

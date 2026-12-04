@@ -1,6 +1,6 @@
 # xiaonancs/codex-source-analysis
 
-⭐ 158 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/codex-source-analysis) · 个人维护 · 中文 README
+⭐ 159 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/codex-source-analysis) · 个人维护 · 中文 README
 
 **OpenAI Codex 源码深度研究文档集（30 篇 / 约 51 万字）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaonancs/codex-source-analysis 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 130 --> 160
-    line [140, 141, 132, 150, 151, 152, 153, 154, 155, 156, 158]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 130 --> 161
+    line [141, 132, 150, 151, 152, 153, 154, 155, 156, 158, 159]
 ```
 
-2026-10-31 140 → 2026-12-03 158（+18）
+2026-11-01 141 → 2026-12-04 159（+18）
 
 
 ---

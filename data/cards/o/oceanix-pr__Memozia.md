@@ -1,6 +1,6 @@
 # oceanix-pr/Memozia
 
-⭐ 4 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/oceanix-pr/Memozia) · [官网](https://github.com/oceanix-pr/Memozia/wiki) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/oceanix-pr/Memozia) · [官网](https://github.com/oceanix-pr/Memozia/wiki) · 个人维护
 
 **macOS 本地优先会议助手：录音转写、说话人分离与 AI 摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oceanix-pr/Memozia 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-03"]
+    x-axis ["2026-11-27", "2026-12-04"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-12-03 4（+0）
+2026-11-27 4 → 2026-12-04 4（+0）
 
 
 ---

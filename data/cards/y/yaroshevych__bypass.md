@@ -1,6 +1,6 @@
 # yaroshevych/bypass
 
-⭐ 24 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yaroshevych/bypass) · 个人维护
+⭐ 26 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yaroshevych/bypass) · 个人维护
 
 **终端与离线 Web 的 KeePass 密码库管理器，支持 AI agent 取密**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaroshevych/bypass 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-03"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-29", "2026-12-04"]
+    y-axis "stars" 23 --> 27
+    line [24, 26]
 ```
 
-2026-11-29 24 → 2026-12-03 24（+0）
+2026-11-29 24 → 2026-12-04 26（+2）
 
 
 ---

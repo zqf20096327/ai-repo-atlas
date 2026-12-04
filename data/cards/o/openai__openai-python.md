@@ -1,10 +1,10 @@
 # openai/openai-python
 
-⭐ 32,301 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
+⭐ 32,302 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
 
-**开发者接入 OpenAI REST API 的官方 Python SDK**
+**OpenAI REST API 的官方 Python SDK**
 
-OpenAI 官方 Python 库，供 Python 3.10+ 应用访问 OpenAI REST API。由 OpenAPI 规范生成，提供全部请求参数与响应字段的类型定义，内置同步与异步（HTTPX2）客户端。覆盖文本生成（Responses API 与 Chat Completions API）、视觉输入、SSE 流式响应、Realtime WebSocket 语音会话、自动分页、文件上传、webhook 签名校验，以及 API key、Kubernetes/Azure/GCP workload identity 与 X.509 mTLS 等多种认证方式。通过 PyPI 安装，aiohttp 为可选传输。
+由 OpenAI 官方提供的 Python 库，从 Python 3.10+ 应用访问 OpenAI REST API，由 OpenAPI 规范生成，包含全部请求参数与响应字段的类型定义，提供基于 HTTPX2 的同步与异步客户端。支持流式响应（SSE）、Realtime WebSocket 接口、自动分页迭代器、TypedDict 嵌套参数、文件上传、webhook 签名校验，以及 Kubernetes/Azure/GCP 负载身份与 X.509 mTLS 等多种认证方式。通过 pip 从 PyPI 安装。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@ OpenAI 官方 Python 库，供 Python 3.10+ 应用访问 OpenAI REST API。由 O
 
 ## 能力要点
 
-- 从 OpenAPI 规范生成，全部请求/响应带类型定义（TypedDict/Pydantic）
-- 同步与异步客户端，支持 aiohttp 可选传输与 SSE 流式响应
-- 多种认证：API key、Kubernetes/Azure/GCP workload identity、X.509 mTLS
-- Realtime API（WebSocket 文本/音频）、自动分页与文件上传支持
+- 由 OpenAPI 规范生成的官方 SDK，含全量类型定义
+- 同步与异步双客户端，可选 aiohttp 传输
+- 支持 SSE 流式、Realtime WebSocket、自动分页
+- 多种认证方式：API key、云负载身份、X.509 mTLS、webhook 签名校验
 
 ## 适用场景
 
-- 在 Python 应用中调用 OpenAI 模型生成文本或分析图像
-- 构建低延迟多模态实时对话应用（文本/音频输入输出）
-- 在云端自动化环境中用短期令牌替代长期 API key 访问 API
+- 在 Python 应用中调用 OpenAI 模型生成文本
+- 构建实时多模态对话应用（Realtime API）
+- 在云托管环境（Kubernetes/Azure/GCP）中用短时令牌认证调用 API
 - 处理 OpenAI webhook 事件并校验签名
 
 ## 场景标签
 
- · 领域:AI 开发工具/SDK
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
+> L1: # OpenAI Python API library
 > L5: The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+
-> L26: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
+> L209: The retained `client.beta.realtime` interface does not exchange workload-identity tokens or sign Bedrock requests.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openai/openai-python 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 31893 --> 32338
-    line [31987, 31993, 32001, 31930, 32080, 32109, 32119, 32135, 32147, 32159, 32168, 32180, 32183, 32189, 32202, 32206, 32210, 32215, 32223, 32244, 32257, 32269, 32272, 32284, 32288, 32301]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 31893 --> 32339
+    line [31993, 32001, 31930, 32080, 32109, 32119, 32135, 32147, 32159, 32168, 32180, 32183, 32189, 32202, 32206, 32210, 32215, 32223, 32244, 32257, 32269, 32272, 32284, 32288, 32301, 32302]
 ```
 
-2026-10-31 31,987 → 2026-12-03 32,301（+314）
+2026-11-01 31,993 → 2026-12-04 32,302（+309）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `1c242ba31ac0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f63280233862` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # axisvela/ea-harness
 
-⭐ 16 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/axisvela/ea-harness) · [官网](https://github.com/axisrobo/ea-harness) · 组织维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/axisvela/ea-harness) · [官网](https://github.com/axisrobo/ea-harness) · 组织维护 · 中文 README
 
 **企业架构设计与校验技能包：让 AI 编码助手执行架构工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "axisvela/ea-harness 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-10-31 15 → 2026-12-03 16（+1）
+2026-11-01 15 → 2026-12-04 17（+2）
 
 
 ---

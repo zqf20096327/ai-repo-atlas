@@ -40,6 +40,18 @@
 > L15: |_Prompt translate_|Translate prompt positive and negative to the Englsih|Link to git|
 > L5: **Patcher webui.py** automatic install extensions after update Fooocus.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlekPet/Fooocus_Extensions_AlekPet 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-03 15 → 2026-12-04 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `0f2dc40869e3` · [字段定义](../../DATASET.md)*

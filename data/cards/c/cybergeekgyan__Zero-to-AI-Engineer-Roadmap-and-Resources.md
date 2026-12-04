@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
+    title "cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-12-02", "2026-12-03", "2026-12-04"]
     y-axis "stars" 65 --> 68
-    line [66, 67, 66]
+    line [66, 67, 66, 66]
 ```
 
-2026-10-31 66 → 2026-12-03 66（+0）
+2026-11-01 66 → 2026-12-04 66（+0）
 
 
 ---

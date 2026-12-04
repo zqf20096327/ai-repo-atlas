@@ -1,6 +1,6 @@
 # JackalEthen/terax-ai-cn
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/JackalEthen/terax-ai-cn) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/JackalEthen/terax-ai-cn) · 个人维护 · 中文 README
 
 **Terax 中文汉化版：终端优先、带 AI 代理的轻量开发工作区**
 
@@ -45,12 +45,12 @@ Terax（原作者 Crynta）的简体中文汉化版本，基于 Tauri 2 + Rust +
 ```mermaid
 xychart-beta
     title "JackalEthen/terax-ai-cn 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-02", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-02 16 → 2026-12-03 17（+1）
+2026-11-02 16 → 2026-12-04 18（+2）
 
 
 ---

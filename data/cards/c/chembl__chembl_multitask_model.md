@@ -1,6 +1,6 @@
 # chembl/chembl_multitask_model
 
-⭐ 22 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/chembl/chembl_multitask_model) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/chembl/chembl_multitask_model) · 组织维护
 
 **基于 ChEMBL 训练的多靶点预测神经网络模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chembl/chembl_multitask_model 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-10-31 22 → 2026-12-03 22（+0）
+2026-11-01 22 → 2026-12-04 23（+1）
 
 
 ---

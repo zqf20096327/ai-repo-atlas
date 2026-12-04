@@ -1,6 +1,6 @@
 # yeyupiaoling/MASR
 
-⭐ 727 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/yeyupiaoling/MASR) · 个人维护 · 中文 README
+⭐ 726 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/yeyupiaoling/MASR) · 个人维护 · 中文 README
 
 **PyTorch 语音识别框架：流式/非流式 ASR 训练与部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yeyupiaoling/MASR 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-03"]
-    y-axis "stars" 726 --> 730
-    line [728, 729, 728, 727, 727]
+    x-axis ["2026-11-01", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-04"]
+    y-axis "stars" 725 --> 730
+    line [728, 729, 728, 727, 726]
 ```
 
-2026-10-31 728 → 2026-12-03 727（-1）
+2026-11-01 728 → 2026-12-04 726（-2）
 
 
 ---

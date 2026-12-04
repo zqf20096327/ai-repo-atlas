@@ -1,6 +1,6 @@
 # Dicklesworthstone/frankenjax
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Dicklesworthstone/frankenjax) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Dicklesworthstone/frankenjax) · 个人维护
 
 **JAX 变换语义（jit/grad/vmap）的 Rust 净室参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/frankenjax 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-01", "2026-12-04"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-31 13 → 2026-12-03 13（+0）
+2026-11-01 13 → 2026-12-04 14（+1）
 
 
 ---

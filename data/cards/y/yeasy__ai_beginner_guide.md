@@ -1,6 +1,6 @@
 # yeasy/ai_beginner_guide
 
-⭐ 237 · Python · 推送 2026-12-01 · [GitHub](https://github.com/yeasy/ai_beginner_guide) · [官网](https://yeasy.gitbook.io/ai_beginner_guide/) · 个人维护 · 中文 README
+⭐ 237 · Python · 推送 2026-12-03 · [GitHub](https://github.com/yeasy/ai_beginner_guide) · [官网](https://yeasy.gitbook.io/ai_beginner_guide/) · 个人维护 · 中文 README
 
 **面向零基础普通读者的中文 AI 入门书籍**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yeasy/ai_beginner_guide 星数(近 11 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
     y-axis "stars" 220 --> 238
     line [224, 225, 221, 228, 230, 231, 232, 233, 236, 237, 237]
 ```
 
-2026-10-31 224 → 2026-12-03 237（+13）
+2026-11-01 224 → 2026-12-04 237（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # peonist-ai/crucible
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/peonist-ai/crucible) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/peonist-ai/crucible) · 组织维护
 
 **MoE 大模型专家压缩工具：剪枝/合并并评测，供消费级硬件本地推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peonist-ai/crucible 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-04"]
     y-axis "stars" 12 --> 18
     line [13, 14, 15, 16, 17, 17]
 ```
 
-2026-10-31 13 → 2026-12-03 17（+4）
+2026-11-01 13 → 2026-12-04 17（+4）
 
 
 ---

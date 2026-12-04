@@ -1,6 +1,6 @@
 # kevinalexandr19/python_para_geologos
 
-⭐ 259 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/kevinalexandr19/python_para_geologos) · [官网](https://kevinalexandr19.github.io/python_para_geologos/lab/index.html) · 个人维护
+⭐ 260 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/kevinalexandr19/python_para_geologos) · [官网](https://kevinalexandr19.github.io/python_para_geologos/lab/index.html) · 个人维护
 
 **面向地质学者与学生的 Python 地质编程教程笔记本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kevinalexandr19/python_para_geologos 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-26", "2026-12-03"]
-    y-axis "stars" 257 --> 260
-    line [258, 259, 259]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-04"]
+    y-axis "stars" 257 --> 261
+    line [258, 259, 260]
 ```
 
-2026-11-15 258 → 2026-12-03 259（+1）
+2026-11-15 258 → 2026-12-04 260（+2）
 
 
 ---

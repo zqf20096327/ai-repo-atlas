@@ -44,12 +44,12 @@ PowershAI 是一个 PowerShell 模块，让用户在 PowerShell 脚本与命令�
 ```mermaid
 xychart-beta
     title "rrg92/powershai 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-10-31 61 → 2026-12-03 61（+0）
+2026-11-01 61 → 2026-12-04 61（+0）
 
 
 ---

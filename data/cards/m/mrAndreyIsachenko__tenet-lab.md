@@ -1,6 +1,6 @@
 # mrAndreyIsachenko/tenet-lab
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mrAndreyIsachenko/tenet-lab) · [官网](https://pypi.org/project/tenet-lab/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mrAndreyIsachenko/tenet-lab) · [官网](https://pypi.org/project/tenet-lab/) · 个人维护
 
 **面向 LLM 研究者的免训练子空间权重手术与量化工具链**
 
@@ -40,6 +40,18 @@ Tenet Lab 提供 tenet CLI，对本地或 Hugging Face 上的 Dense/Sparse MoE/L
 > L3: **Training-free subspace weight surgery (`tenet` CLI) and quantization-safe `GGUF` / `FP8` / `NVFP4` foundry for `<t
 > L18: ## Quickstart — Standalone `tenet` CLI (`pip install tenet-lab`)
 > L80: **Tenet Lab** (originated as **Small Model Lab**, CLI/package `sml` & `tenet`) is an end-to-end language model syst
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrAndreyIsachenko/tenet-lab 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-03 3 → 2026-12-04 3（+0）
 
 
 ---

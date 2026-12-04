@@ -1,6 +1,6 @@
 # UpstageAI/korean-tax-mcp
 
-⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/UpstageAI/korean-tax-mcp) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/UpstageAI/korean-tax-mcp) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护
 
 **韩国税法 MCP 服务器：为 AI 代理提供带出处的税法依据检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "UpstageAI/korean-tax-mcp 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 3 --> 14
-    line [5, 4, 8, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04"]
+    y-axis "stars" 3 --> 15
+    line [5, 4, 8, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-10-31 5 → 2026-12-03 13（+8）
+2026-11-01 5 → 2026-12-04 14（+9）
 
 
 ---

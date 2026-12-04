@@ -1,6 +1,6 @@
 # ai-decentralized/Difflet
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-decentralized/Difflet) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-decentralized/Difflet) · 个人维护
 
 **面向多加速器的扩散 Transformer 推理运行时（CLI/API/服务器）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-decentralized/Difflet 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-02", "2026-12-03"]
-    y-axis "stars" 9 --> 21
-    line [10, 11, 20]
+    title "ai-decentralized/Difflet 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-12-02", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 8 --> 33
+    line [10, 11, 20, 31]
 ```
 
-2026-11-10 10 → 2026-12-03 20（+10）
+2026-11-10 10 → 2026-12-04 31（+21）
 
 
 ---

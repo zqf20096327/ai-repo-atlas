@@ -1,6 +1,6 @@
 # enthropy7/YSCV
 
-⭐ 64 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
+⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/enthropy7/YSCV) · 个人维护
 
 **边缘设备 CPU 推理的纯 Rust 计算机视觉/深度学习框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "enthropy7/YSCV 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-03"]
+    title "enthropy7/YSCV 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-03", "2026-12-04"]
     y-axis "stars" 56 --> 65
-    line [59, 57, 62, 63, 64]
+    line [59, 57, 62, 63, 64, 64]
 ```
 
-2026-10-31 59 → 2026-12-03 64（+5）
+2026-11-01 59 → 2026-12-04 64（+5）
 
 
 ---

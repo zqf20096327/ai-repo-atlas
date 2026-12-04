@@ -43,6 +43,18 @@
 > L201: - ✅**MCP支持**
 > L288: ### FFI动态库接口
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "coolight7/agentxx 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-03 10 → 2026-12-04 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `433d9ca04cab` · [字段定义](../../DATASET.md)*

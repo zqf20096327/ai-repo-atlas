@@ -1,6 +1,6 @@
 # thu-nics/FrameFusion
 
-⭐ 82 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/thu-nics/FrameFusion) · [官网](https://fuvty.github.io/thinking_yard_project_page/projects/framefusion/) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/thu-nics/FrameFusion) · [官网](https://fuvty.github.io/thinking_yard_project_page/projects/framefusion/) · 组织维护
 
 **大型视觉语言模型的视频 token 压缩方法（ICCV'25 官方代码）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thu-nics/FrameFusion 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 79 --> 83
-    line [81, 82, 80, 82, 82]
+    title "thu-nics/FrameFusion 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 79 --> 84
+    line [82, 80, 82, 83]
 ```
 
-2026-10-31 81 → 2026-12-03 82（+1）
+2026-11-01 82 → 2026-12-04 83（+1）
 
 
 ---

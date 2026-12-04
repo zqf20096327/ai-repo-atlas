@@ -1,6 +1,6 @@
 # InternLM/OVO-S-Bench
 
-⭐ 65 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/InternLM/OVO-S-Bench) · 组织维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/InternLM/OVO-S-Bench) · 组织维护 · 中文 README
 
 **多模态 LLM 流式空间智能评测基准：1,680 题人工标注数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InternLM/OVO-S-Bench 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-03"]
-    y-axis "stars" 58 --> 66
-    line [61, 59, 63, 64, 65, 65]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-04"]
+    y-axis "stars" 58 --> 67
+    line [61, 59, 63, 64, 65, 66]
 ```
 
-2026-10-31 61 → 2026-12-03 65（+4）
+2026-11-01 61 → 2026-12-04 66（+5）
 
 
 ---

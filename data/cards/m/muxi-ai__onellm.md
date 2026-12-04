@@ -1,6 +1,6 @@
 # muxi-ai/onellm
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/muxi-ai/onellm) · [官网](https://muxi.org) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/muxi-ai/onellm) · [官网](https://muxi.org) · 组织维护
 
 **多提供商 LLM 统一接入的 Python 库，OpenAI 客户端即插替换**
 
@@ -47,12 +47,12 @@ provider-agnostic 的 Python 库，按 OpenAI 客户端 API 模式设计，改 i
 ```mermaid
 xychart-beta
     title "muxi-ai/onellm 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-10-31 52 → 2026-12-03 52（+0）
+2026-11-01 52 → 2026-12-04 52（+0）
 
 
 ---

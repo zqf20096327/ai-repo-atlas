@@ -1,6 +1,6 @@
 # Menfre01/waveloom
 
-⭐ 141 · Go · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Menfre01/waveloom) · [官网](https://github.com/Menfre01/waveloom) · 个人维护 · 中文 README
+⭐ 142 · Go · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/Menfre01/waveloom) · [官网](https://github.com/Menfre01/waveloom) · 个人维护 · 中文 README
 
 **面向 DeepSeek 前缀缓存优化的终端编码 Agent（Go）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Menfre01/waveloom 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-03"]
-    y-axis "stars" 135 --> 142
-    line [136, 138, 139, 140, 141]
+    title "Menfre01/waveloom 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04"]
+    y-axis "stars" 135 --> 143
+    line [136, 138, 139, 140, 141, 142]
 ```
 
-2026-10-31 136 → 2026-12-03 141（+5）
+2026-11-01 136 → 2026-12-04 142（+6）
 
 
 ---

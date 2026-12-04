@@ -1,6 +1,6 @@
 # DragonflyRobotics/Neuroxide
 
-⭐ 105 · Rust · GPL-3.0 · 推送 2026-03-18 · [GitHub](https://github.com/DragonflyRobotics/Neuroxide) · 个人维护
+⭐ 106 · Rust · GPL-3.0 · 推送 2026-03-18 · [GitHub](https://github.com/DragonflyRobotics/Neuroxide) · 个人维护
 
 **用 Rust 从零重写 PyTorch 风格 API 的 AI 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DragonflyRobotics/Neuroxide 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 103 --> 106
-    line [104, 105, 105]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    y-axis "stars" 103 --> 107
+    line [104, 105, 106]
 ```
 
-2026-10-31 104 → 2026-12-03 105（+1）
+2026-11-01 104 → 2026-12-04 106（+2）
 
 
 ---

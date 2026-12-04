@@ -1,6 +1,6 @@
 # whitecircle/whitecircle-python
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/whitecircle/whitecircle-python) · [官网](https://whitecircle.com/docs) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/whitecircle/whitecircle-python) · [官网](https://whitecircle.com/sdk/python) · 组织维护
 
 **White Circle 策略检查 API 的 Python SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "whitecircle/whitecircle-python 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-04"]
     y-axis "stars" 12 --> 16
     line [13, 15, 15]
 ```
 
-2026-11-30 13 → 2026-12-03 15（+2）
+2026-11-30 13 → 2026-12-04 15（+2）
 
 
 ---

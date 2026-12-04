@@ -44,13 +44,13 @@ UIUC Reliable Autonomy 研究组维护的 Python 库，用于创建、仿真并�
 
 ```mermaid
 xychart-beta
-    title "AutoVerse-ai/Verse-library 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    title "AutoVerse-ai/Verse-library 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
     y-axis "stars" 38 --> 41
-    line [39, 40]
+    line [39, 40, 40]
 ```
 
-2026-10-31 39 → 2026-12-03 40（+1）
+2026-11-01 39 → 2026-12-04 40（+1）
 
 
 ---

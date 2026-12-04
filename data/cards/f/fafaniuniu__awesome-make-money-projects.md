@@ -1,6 +1,6 @@
 # fafaniuniu/awesome-make-money-projects
 
-⭐ 17 · MIT · 推送 2026-05-26 · [GitHub](https://github.com/fafaniuniu/awesome-make-money-projects) · 组织维护 · 中文 README
+⭐ 18 · MIT · 推送 2026-05-26 · [GitHub](https://github.com/fafaniuniu/awesome-make-money-projects) · 组织维护 · 中文 README
 
 **付费会员网站 gitcc.com 的企业级项目推广清单**
 
@@ -43,13 +43,13 @@ README 为 www.gitcc.com 的推广页，声称网站会员可下载大量企业�
 
 ```mermaid
 xychart-beta
-    title "fafaniuniu/awesome-make-money-projects 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-18", "2026-12-03"]
-    y-axis "stars" 10 --> 18
-    line [12, 13, 11, 14, 15, 17, 17]
+    title "fafaniuniu/awesome-make-money-projects 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-18", "2026-12-04"]
+    y-axis "stars" 10 --> 19
+    line [13, 11, 14, 15, 17, 18]
 ```
 
-2026-10-31 12 → 2026-12-03 17（+5）
+2026-11-01 13 → 2026-12-04 18（+5）
 
 
 ---

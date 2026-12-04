@@ -1,6 +1,6 @@
 # jdtoscano94/NABLA-SciML
 
-⭐ 689 · Jupyter Notebook · 推送 2026-09-12 · [GitHub](https://github.com/jdtoscano94/NABLA-SciML) · 个人维护
+⭐ 690 · Jupyter Notebook · 推送 2026-09-12 · [GitHub](https://github.com/jdtoscano94/NABLA-SciML) · 个人维护
 
 **科学机器学习研究代码集：PINNs/DeepONet/KAN 的教程与研究实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jdtoscano94/NABLA-SciML 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-03"]
-    y-axis "stars" 685 --> 690
-    line [686, 687, 688, 689, 689]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-04"]
+    y-axis "stars" 685 --> 691
+    line [686, 687, 688, 689, 690]
 ```
 
-2026-10-31 686 → 2026-12-03 689（+3）
+2026-11-01 686 → 2026-12-04 690（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # oujingzhou/ai-coding-for-beginners
 
-⭐ 164 · 推送 2026-03-02 · [GitHub](https://github.com/oujingzhou/ai-coding-for-beginners) · 个人维护 · 中文 README
+⭐ 165 · 推送 2026-03-02 · [GitHub](https://github.com/oujingzhou/ai-coding-for-beginners) · 个人维护 · 中文 README
 
 **Stanford CS146S 现代 AI 软件开发中文教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "oujingzhou/ai-coding-for-beginners 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
+    title "oujingzhou/ai-coding-for-beginners 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
     y-axis "stars" 159 --> 166
-    line [163, 164, 160, 165, 164, 164]
+    line [164, 160, 165, 164, 165]
 ```
 
-2026-10-31 163 → 2026-12-03 164（+1）
+2026-11-01 164 → 2026-12-04 165（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Python 库 skbel 实现 Bayesian Evidential Learning 框架：通过预测变量
 ```mermaid
 xychart-beta
     title "robinthibaut/skbel 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-31 30 → 2026-12-03 30（+0）
+2026-11-01 30 → 2026-12-04 30（+0）
 
 
 ---

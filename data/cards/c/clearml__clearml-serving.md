@@ -48,12 +48,12 @@ clearml-serving 是 ClearML 提供的命令行模型部署与编排工具，将�
 ```mermaid
 xychart-beta
     title "clearml/clearml-serving 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-03"]
+    x-axis ["2026-11-01", "2026-12-04"]
     y-axis "stars" 169 --> 171
     line [170, 170]
 ```
 
-2026-10-31 170 → 2026-12-03 170（+0）
+2026-11-01 170 → 2026-12-04 170（+0）
 
 
 ---

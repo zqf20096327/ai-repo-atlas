@@ -41,6 +41,18 @@
 > L41: The RAG Evaluator provides the following metrics:
 > L43: 1. **BLEU** (0-100): Measures the overlap between the generated output and reference text based on n-grams.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIAnytime/rag-evaluator 星数(近 2 点)"
+    x-axis ["2026-12-03", "2026-12-04"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
+```
+
+2026-12-03 45 → 2026-12-04 45（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `6d40135aae7f` · [字段定义](../../DATASET.md)*

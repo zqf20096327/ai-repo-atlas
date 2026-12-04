@@ -1,6 +1,6 @@
 # cohereny/cohereny
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/cohereny/cohereny) · [官网](https://cohereny.com) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/cohereny/cohereny) · [官网](https://cohereny.com) · 个人维护
 
 **自托管的多 LLM 工作流上下文中间件：版本化、可评审、按模型路由**
 
@@ -46,12 +46,12 @@ Cohereny 将 system prompt、领域知识、示例、工具 schema 与路由规�
 ```mermaid
 xychart-beta
     title "cohereny/cohereny 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-03"]
+    x-axis ["2026-11-08", "2026-12-04"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-08 3 → 2026-12-03 3（+0）
+2026-11-08 3 → 2026-12-04 3（+0）
 
 
 ---
