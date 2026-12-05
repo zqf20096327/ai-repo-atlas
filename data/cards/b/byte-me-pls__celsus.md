@@ -41,6 +41,18 @@ Celsus 接收 PDF 书籍并输出目标语言（约 130 种）的同版式译本
 > L32: 3. **A model translates block by block.** Each block goes to the model you chose with a little of the text around
 > L114: The desktop app can add Celsus to the chat and coding apps it finds on your computer: Claude, OpenAI Codex, Gemini
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byte-me-pls/celsus 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ff48c7796bb2` · [字段定义](../../DATASET.md)*

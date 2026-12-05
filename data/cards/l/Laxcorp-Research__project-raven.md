@@ -1,6 +1,6 @@
 # Laxcorp-Research/project-raven
 
-⭐ 435 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Laxcorp-Research/project-raven) · 组织维护
+⭐ 436 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Laxcorp-Research/project-raven) · 组织维护
 
 **给参会者的本地会议 copilot：实时转写与 AI 助手**
 
@@ -46,13 +46,13 @@ Electron 桌面应用，捕获麦克风与系统音频双流，经 WebRTC AEC3�
 
 ```mermaid
 xychart-beta
-    title "Laxcorp-Research/project-raven 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 426 --> 436
-    line [429, 430, 427, 432, 434, 435, 433, 435, 435]
+    title "Laxcorp-Research/project-raven 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 426 --> 437
+    line [430, 427, 432, 434, 435, 433, 435, 436]
 ```
 
-2026-11-01 429 → 2026-12-04 435（+6）
+2026-11-02 430 → 2026-12-05 436（+6）
 
 
 ---

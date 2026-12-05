@@ -1,6 +1,6 @@
 # Staks-sor/qwen_free_api
 
-⭐ 22 · Python · 推送 2026-07-19 · [GitHub](https://github.com/Staks-sor/qwen_free_api) · 个人维护
+⭐ 21 · Python · 推送 2026-07-19 · [GitHub](https://github.com/Staks-sor/qwen_free_api) · 个人维护
 
 **通过代理访问 Qwen API 的 Python 客户端与终端聊天工具**
 
@@ -44,12 +44,12 @@ Python 模块，通过代理 aikit.club 以 OpenAI 兼容方式访问 Qwen API�
 ```mermaid
 xychart-beta
     title "Staks-sor/qwen_free_api 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02", "2026-12-05"]
     y-axis "stars" 18 --> 23
-    line [20, 19, 20, 21, 22, 22]
+    line [20, 19, 20, 21, 22, 21]
 ```
 
-2026-11-01 20 → 2026-12-04 22（+2）
+2026-11-02 20 → 2026-12-05 21（+1）
 
 
 ---

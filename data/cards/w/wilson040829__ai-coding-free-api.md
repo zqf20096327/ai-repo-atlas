@@ -1,6 +1,6 @@
 # wilson040829/ai-coding-free-api
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wilson040829/ai-coding-free-api) · [官网](https://wilson040829.github.io/ai-coding-free-api/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wilson040829/ai-coding-free-api) · [官网](https://wilson040829.github.io/ai-coding-free-api/) · 个人维护 · 中文 README
 
 **面向 AI Coding 用户的免费 API 公益中转站精选导航清单**
 
@@ -40,6 +40,18 @@
 > L1: AI Coding Free API 精选导航
 > L21: 拒绝堆砌凑数与失效死链，严选实测**长期稳定、原生满血不降智、各有侧重优势**的四条优质路线：
 > L257: GitHub Actions 每 6 小时自动探测所有站点的可用性、模型价格与开放状态（已记录 16 次快照，覆盖约 6.9 天）。点右上角 **Watch → Custom → Releases** 或订阅 Atom Feed
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wilson040829/ai-coding-free-api 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

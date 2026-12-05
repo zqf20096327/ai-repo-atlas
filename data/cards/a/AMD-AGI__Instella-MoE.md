@@ -44,13 +44,13 @@ Instella-MoE 是 160 亿总参数、28 亿激活参数的稀疏 MoE 语言模型
 
 ```mermaid
 xychart-beta
-    title "AMD-AGI/Instella-MoE 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "AMD-AGI/Instella-MoE 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 79 --> 82
-    line [80, 81]
+    line [80, 81, 81]
 ```
 
-2026-11-01 80 → 2026-12-04 81（+1）
+2026-11-02 80 → 2026-12-05 81（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "anseryuer/Local_LLM_Deployment_Guide_Chinese 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "anseryuer/Local_LLM_Deployment_Guide_Chinese 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 55 --> 59
-    line [57, 58, 56, 58, 58]
+    line [58, 56, 58, 58]
 ```
 
-2026-11-01 57 → 2026-12-04 58（+1）
+2026-11-02 58 → 2026-12-05 58（+0）
 
 
 ---

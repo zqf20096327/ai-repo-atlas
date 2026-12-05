@@ -1,6 +1,6 @@
 # douglasjordan2/c0
 
-⭐ 25 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/douglasjordan2/c0) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/douglasjordan2/c0) · 个人维护
 
 **给 LLM 用的外置记忆：双时态知识图谱+混合检索**
 
@@ -45,12 +45,12 @@ Rust 编写的 LLM 外置记忆层：把知识存为 Neo4j 中的 Concept 节点
 ```mermaid
 xychart-beta
     title "douglasjordan2/c0 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-05"]
     y-axis "stars" 21 --> 26
     line [22, 23, 24, 25, 25]
 ```
 
-2026-11-01 22 → 2026-12-04 25（+3）
+2026-11-02 22 → 2026-12-05 25（+3）
 
 
 ---

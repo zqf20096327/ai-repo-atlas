@@ -1,6 +1,6 @@
 # Azure/mlops-templates
 
-⭐ 144 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Azure/mlops-templates) · [官网](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment) · 组织维护
+⭐ 144 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Azure/mlops-templates) · [官网](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment) · 组织维护
 
 **微软 Azure 平台的 MLOps（v2）解决方案加速模板集合**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Azure/mlops-templates 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-20", "2026-11-26", "2026-12-05"]
     y-axis "stars" 142 --> 145
     line [144, 143, 144, 144]
 ```
 
-2026-11-01 144 → 2026-12-04 144（+0）
+2026-11-02 144 → 2026-12-05 144（+0）
 
 
 ---

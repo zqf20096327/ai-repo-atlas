@@ -40,6 +40,18 @@
 > L72: Most agent frameworks start with a prompt, a few tools, and a loop. AgentLane
 > L213: |Runtime|agent identity, execution, scheduling, local and distributed workers|Engine and Execution · Distributed R
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yasik/agentlane 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `812b24663cf3` · [字段定义](../../DATASET.md)*

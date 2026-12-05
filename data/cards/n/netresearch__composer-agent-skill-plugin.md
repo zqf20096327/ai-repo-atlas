@@ -1,6 +1,6 @@
 # netresearch/composer-agent-skill-plugin
 
-⭐ 11 · PHP · MIT · 推送 2026-11-21 · [GitHub](https://github.com/netresearch/composer-agent-skill-plugin) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PHP 项目的 Composer 插件：以依赖方式分发管理 AI agent 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

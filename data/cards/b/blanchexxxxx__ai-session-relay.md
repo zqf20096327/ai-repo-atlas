@@ -1,6 +1,6 @@
 # blanchexxxxx/ai-session-relay
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/blanchexxxxx/ai-session-relay) · 个人维护 · 中文 README
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/blanchexxxxx/ai-session-relay) · 个人维护 · 中文 README
 
 **本地 HTTP 中继：为 Claude Code 与 Codex 保持会话并跨引擎切换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blanchexxxxx/ai-session-relay 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 12（+0）
 
 
 ---

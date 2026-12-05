@@ -1,6 +1,6 @@
 # bagofwords1/bagofwords
 
-⭐ 465 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/bagofwords1/bagofwords) · [官网](https://bagofwords.com) · 组织维护
+⭐ 466 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/bagofwords1/bagofwords) · [官网](https://bagofwords.com) · 组织维护
 
 **开源 agentic 数据分析平台：对话查询数据并生成报表看板**
 
@@ -46,12 +46,12 @@ BOW 是一个开源 agentic 数据分析平台，将 LLM 接入企业数据库�
 ```mermaid
 xychart-beta
     title "bagofwords1/bagofwords 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 461 --> 466
-    line [463, 462, 464, 465, 465]
+    x-axis ["2026-11-02", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 461 --> 467
+    line [463, 462, 464, 465, 466]
 ```
 
-2026-11-01 463 → 2026-12-04 465（+2）
+2026-11-02 463 → 2026-12-05 466（+3）
 
 
 ---

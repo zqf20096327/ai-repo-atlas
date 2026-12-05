@@ -1,6 +1,6 @@
 # magebitcom/magento2-mcp-module
 
-⭐ 26 · PHP · MIT · 推送 2026-12-02 · [GitHub](https://github.com/magebitcom/magento2-mcp-module) · [官网](https://magebit.com/magento-mcp) · 组织维护
+⭐ 26 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/magebitcom/magento2-mcp-module) · [官网](https://magebit.com/magento-mcp) · 组织维护
 
 **面向 Magento 2 商店的 MCP 服务器：让 AI agent 读写店铺数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "magebitcom/magento2-mcp-module 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-05"]
     y-axis "stars" 22 --> 27
     line [24, 23, 24, 25, 26, 26]
 ```
 
-2026-11-01 24 → 2026-12-04 26（+2）
+2026-11-02 24 → 2026-12-05 26（+2）
 
 
 ---

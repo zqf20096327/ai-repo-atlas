@@ -1,6 +1,6 @@
 # JuliaFirstOrder/ProximalAlgorithms.jl
 
-⭐ 143 · Julia · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/JuliaFirstOrder/ProximalAlgorithms.jl) · 组织维护
+⭐ 143 · Julia · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/JuliaFirstOrder/ProximalAlgorithms.jl) · 组织维护
 
 **Julia 非光滑优化算法库：近端梯度、ADMM 等分裂法**
 
@@ -45,12 +45,12 @@ Julia 语言的开源数值优化包，提供针对含非光滑项目标函数�
 ```mermaid
 xychart-beta
     title "JuliaFirstOrder/ProximalAlgorithms.jl 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-18", "2026-12-05"]
     y-axis "stars" 141 --> 144
     line [142, 143, 143]
 ```
 
-2026-11-01 142 → 2026-12-04 143（+1）
+2026-11-02 142 → 2026-12-05 143（+1）
 
 
 ---

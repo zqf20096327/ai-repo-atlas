@@ -1,6 +1,6 @@
 # enestanerr/Amber
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/enestanerr/Amber) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/enestanerr/Amber) · 个人维护
 
 **把重复的 Claude Code 工作流编译成低 token 的 Python 程序**
 
@@ -46,12 +46,12 @@ Amber 围绕 Claude Code 提供一套工作流编译与运维工具：录制 age
 ```mermaid
 xychart-beta
     title "enestanerr/Amber 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-08 10 → 2026-12-04 13（+3）
+2026-11-08 10 → 2026-12-05 14（+4）
 
 
 ---

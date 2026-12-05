@@ -1,10 +1,10 @@
 # ForeactLabs/OpenExecutive
 
-⭐ 5,860 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ForeactLabs/OpenExecutive) · [官网](https://openexecutive.ai) · 组织维护
+⭐ 5,862 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ForeactLabs/OpenExecutive) · [官网](https://openexecutive.ai) · 组织维护
 
-**给企业领导层的虚拟高管团队：单一高管人设背后由 8-9 个专员 agent 支撑**
+**企业高管的虚拟高管团队：8 专家 Agent 代拟邮件与执行事务**
 
-由 ForeAct Labs 开发的虚拟高管系统（FastAPI 后端 + Next.js Web UI）：对外呈现单一一致的高管声音，内部由战略、财务、法务、运营等九个专员 agent 加一个分诊 agent 组成。支持审批级别与支出审批范围、跨会话情景记忆（SQLite）、ChromaDB 双层 RAG（内置管理知识 + 企业文档）、内置定时任务调度、Chrome 扩展浏览器操作，以及 Slack/Discord/Telegram/邮件/Google Workspace/Microsoft 365/Notion/Confluence/MCP 等集成。要求 Python 3.11+ 和 Node 22.6+，API 须单实例运行。
+由 ForeAct Labs 开发的开源虚拟高管系统：一个统一高管人设背后由 9 个职能专家 Agent（战略、财务、人力、法务、运营、营销、产品、销售、董事会沟通）与一个分诊 Agent 支持。内置 MBA 级知识库与公司文档双层 RAG（ChromaDB）、跨会话情景记忆（SQLite）、调度器、审批分级与支出额度治理。可代拟 Gmail/Outlook 邮件、通过 Chrome 扩展操作网页，集成 Slack、Discord、Telegram、Notion、Confluence 等。后端 FastAPI + Next.js，托管云版在 openexecutive.ai 提供。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单一高管人设输出，内部多 agent 架构对用户隐藏
-- As you / As me 模式代写邮件或代执行任务，配 Approvals 审批控制
-- 双层 RAG：内置管理知识 + 企业文档，存于本地 ChromaDB
-- 支持 Claude、OpenRouter 模型及 Ollama/LM Studio/vLLM 本地模型，可按 agent 混配
+- 9 个职能专家 Agent 与统一高管人设输出，内部架构不暴露
+- 双层 RAG：内置知识库 + 公司文档 ChromaDB 集合
+- 情景记忆：后台 Claude Haiku 通道抽取决策存入 SQLite
+- Careful/Balanced/Hands-off 三级审批与按金额/人员/公司自定义规则
 
 ## 适用场景
 
-- 让 AI 高管团队处理战略、财务、法务等领域的问答与跟进
-- 授权 AI 以我的口吻回复 Gmail/Outlook 收件箱
-- 同步 Notion/Confluence/网盘内容到知识库供团队问答
-- 通过 Chrome 扩展让 AI 在网页上代为完成操作
+- 让 AI 以统一高管口吻回答业务咨询并跟进后续事项
+- 按审批额度代发邮件、订会议、回复客户
+- 同步公司知识库（Drive/OneDrive/Notion/Confluence）供问答引用
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L8: Open Executive is designed to transform leadership and management. Highly configurable, it can be deployed at any ma
 > L22: Developed by ForeAct Labs, Open Executive provides a single coherent executive voice backed by nine specialist AI a
+> L58: **Knowledge** — Two retrieval layers per specialist call: (1) built-in MBA-level Markdown (`packages/core/openexecu
 > L72: **Bring your own model.** Open Executive runs on Claude, on any model OpenRouter offers (GPT, Gemini, Llama, DeepSe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ForeactLabs/OpenExecutive 星数(近 18 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 5801 --> 5865
-    line [5806, 5812, 5814, 5819, 5824, 5829, 5834, 5837, 5836, 5833, 5834, 5841, 5844, 5847, 5849, 5853, 5856, 5860]
+    title "ForeactLabs/OpenExecutive 星数(近 19 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 5801 --> 5867
+    line [5806, 5812, 5814, 5819, 5824, 5829, 5834, 5837, 5836, 5833, 5834, 5841, 5844, 5847, 5849, 5853, 5856, 5860, 5862]
 ```
 
-2026-11-13 5,806 → 2026-12-04 5,860（+54）
+2026-11-13 5,806 → 2026-12-05 5,862（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ea104cd0815c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7e4ae2fa7c1e` · [字段定义](../../DATASET.md)*

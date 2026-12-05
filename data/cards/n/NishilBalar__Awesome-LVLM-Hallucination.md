@@ -1,6 +1,6 @@
 # NishilBalar/Awesome-LVLM-Hallucination
 
-⭐ 336 · 推送 2026-08-28 · [GitHub](https://github.com/NishilBalar/Awesome-LVLM-Hallucination) · 个人维护
+⭐ 337 · 推送 2026-08-28 · [GitHub](https://github.com/NishilBalar/Awesome-LVLM-Hallucination) · 个人维护
 
 **LVLM 幻觉研究论文与基准的策展清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "NishilBalar/Awesome-LVLM-Hallucination 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 332 --> 337
-    line [335, 333, 335, 336]
+    title "NishilBalar/Awesome-LVLM-Hallucination 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 332 --> 338
+    line [335, 333, 335, 336, 337]
 ```
 
-2026-11-01 335 → 2026-12-04 336（+1）
+2026-11-02 335 → 2026-12-05 337（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # PolyU-VCLab/CodeasAgent
 
-⭐ 7 · 推送 2026-12-03 · [GitHub](https://github.com/PolyU-VCLab/CodeasAgent) · 组织维护
+⭐ 8 · 推送 2026-12-03 · [GitHub](https://github.com/PolyU-VCLab/CodeasAgent) · 组织维护
 
 **论文仓库：元智能体自动演化文生图 agent 为可执行程序**
 
@@ -40,6 +40,18 @@
 > L3:  Code-as-Agent: A Meta-Agent Automatically Evolving T2I Agents as Executable Programs
 > L14:  Preprint
 > L89: Paper: **arXiv:2612.03558** — <https://arxiv.org/abs/2612.03558>
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PolyU-VCLab/CodeasAgent 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-04 7 → 2026-12-05 8（+1）
 
 
 ---

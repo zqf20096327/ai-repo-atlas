@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hanyuyuan6/remote-gpu-trainer 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "Hanyuyuan6/remote-gpu-trainer 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 41 --> 44
-    line [42, 43]
+    line [42, 43, 43]
 ```
 
-2026-11-01 42 → 2026-12-04 43（+1）
+2026-11-02 42 → 2026-12-05 43（+1）
 
 
 ---

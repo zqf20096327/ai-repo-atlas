@@ -1,6 +1,6 @@
 # hackjutsu/vibe-speech
 
-⭐ 11 · Python · 推送 2025-12-08 · [GitHub](https://github.com/hackjutsu/vibe-speech) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地近实时语音助手：说话→Whisper 转录→本地 LLM 回答并朗读**
 

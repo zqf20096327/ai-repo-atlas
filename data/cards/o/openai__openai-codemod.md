@@ -1,6 +1,6 @@
 # openai/openai-codemod
 
-⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/openai/openai-codemod) · 组织维护
+⭐ 62 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/openai/openai-codemod) · 组织维护
 
 **让 Codex 按可审计流程执行技术迁移的技能插件**
 
@@ -40,6 +40,18 @@ CodeMod 是一个 skills-only 的 Codex 插件，用于规划并执行迁移到�
 > L9: CodeMod is a skills-only plugin. It uses the selected record provider directly;
 > L34: You need Codex and Git sources with an HTTPS or SSH remote and a committed baseline.
 > L81: codemod:workflow coordinates the seven-step default
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openai/openai-codemod 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 67
+    line [11, 62]
+```
+
+2026-12-04 11 → 2026-12-05 62（+51）
 
 
 ---

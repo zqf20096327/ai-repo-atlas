@@ -1,6 +1,6 @@
 # mongodb-developer/genai-devday-notebooks
 
-⭐ 124 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/mongodb-developer/genai-devday-notebooks) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **MongoDB GenAI 开发者日的 Jupyter 教程合集**
 

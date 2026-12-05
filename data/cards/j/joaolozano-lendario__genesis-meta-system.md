@@ -46,12 +46,12 @@ GENESIS 是基于 Claude Code 的元系统生成器：输入领域文字简述�
 ```mermaid
 xychart-beta
     title "joaolozano-lendario/genesis-meta-system 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-01 16 → 2026-12-04 16（+0）
+2026-11-02 16 → 2026-12-05 16（+0）
 
 
 ---

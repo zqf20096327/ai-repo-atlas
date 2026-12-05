@@ -1,6 +1,6 @@
 # lucidrains/populora
 
-⭐ 20 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/lucidrains/populora) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lucidrains/populora) · 个人维护
 
 **PopuLoRA 论文实现：共享基座上协同进化 LoRA 种群**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/populora 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-01 19 → 2026-12-04 20（+1）
+2026-11-02 19 → 2026-12-05 20（+1）
 
 
 ---

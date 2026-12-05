@@ -46,12 +46,12 @@ VS Code 扩展，基于官方 Language Model API（vscode.lm.selectChatModels）
 ```mermaid
 xychart-beta
     title "lewiswigmore/open-wire 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-01 42 → 2026-12-04 42（+0）
+2026-11-02 42 → 2026-12-05 42（+0）
 
 
 ---

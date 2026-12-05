@@ -1,6 +1,6 @@
 # bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude
 
-⭐ 28 · Python · 推送 2026-06-21 · [GitHub](https://github.com/bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude) · [官网](https://github.com/bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude#readme) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude) · 个人维护
 
 **Claude Code 自治代理插件：36 子代理分层协作与持续学习**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-01 28 → 2026-12-04 28（+0）
+2026-11-02 28 → 2026-12-05 29（+1）
 
 
 ---

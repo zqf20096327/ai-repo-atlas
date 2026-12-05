@@ -42,6 +42,18 @@
 > L6: or DeepSeek for generation.
 > L68: 4. The live storefront model writes a conversational reply and selects up to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jaredchu/ai-workflow-chatbot 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `864f9be9fb68` · [字段定义](../../DATASET.md)*

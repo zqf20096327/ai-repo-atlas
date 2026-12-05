@@ -1,6 +1,6 @@
 # xtdf0224-boop/firefly-harness
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/xtdf0224-boop/firefly-harness) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **受流萤启发的 AI Agent 桌面工作台：给目标、看计划、确认执行**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，提供闲聊与工作两种模式：工作模式下编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

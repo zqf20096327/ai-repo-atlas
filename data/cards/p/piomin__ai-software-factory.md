@@ -1,6 +1,6 @@
 # piomin/ai-software-factory
 
-⭐ 238 · Dockerfile · 推送 2026-11-24 · [GitHub](https://github.com/piomin/ai-software-factory) · 个人维护
+⭐ 239 · Dockerfile · 推送 2026-12-03 · [GitHub](https://github.com/piomin/ai-software-factory) · 个人维护
 
 **在 Kubernetes/OpenShift 上将 GitHub issue 自动转为 PR 的自托管工厂**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "piomin/ai-software-factory 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 209 --> 240
-    line [211, 221, 223, 226, 228, 231, 235, 238]
+    title "piomin/ai-software-factory 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 209 --> 241
+    line [211, 221, 223, 226, 228, 231, 235, 238, 239]
 ```
 
-2026-11-26 211 → 2026-12-04 238（+27）
+2026-11-26 211 → 2026-12-05 239（+28）
 
 
 ---

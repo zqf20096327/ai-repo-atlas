@@ -1,6 +1,6 @@
 # awelist/awesome-ai-research-tools
 
-⭐ 10 · Python · 推送 2026-09-06 · [GitHub](https://github.com/awelist/awesome-ai-research-tools) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 10 · Python · 推送 2026-12-04 · [GitHub](https://github.com/awelist/awesome-ai-research-tools) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **AI/ML 研究工具的策展清单，按研究环节分类**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-research-tools 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-18", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-18 10 → 2026-12-04 10（+0）
+2026-11-18 10 → 2026-12-05 10（+0）
 
 
 ---

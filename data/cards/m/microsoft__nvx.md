@@ -1,10 +1,10 @@
 # microsoft/nvx
 
-⭐ 887 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/nvx) · 组织维护
+⭐ 888 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/nvx) · 组织维护
 
-**面向代理工作负载的跨平台 micro-VM 沙箱**
+**面向 agent 工作负载的跨平台 micro-VM 沙箱**
 
-NVX 基于 OpenVMM 构建，运行 Linux guest，提供硬件强制隔离来运行不受信任的工作负载，由 MSR 系统研究组与 Azure Research 联合开发。需 Git 与 Rust（rustup/cargo），从源码编译后在 Linux/KVM、Linux/MSHV 或 Windows/WHP 上启动 microVM，首次运行下载 CI 预构建包，guest 侧提供 Alpine、Ubuntu、Azure Linux 三种 userland 及十个静态二进制；也可通过 nvx Rust 库在自有程序中启动 microVM，或不用 Rust 直接解包运行。
+NVX 是基于 OpenVMM 构建的 micro-VM 沙箱，以硬件强制隔离运行不可信工作负载，guest 为 Linux，由微软 MSR 系统研究组与 Azure Systems Research 基于 Nanvix 研究成果联合开发。仓库提供 Linux/KVM、Linux/MSHV、Windows/WHP 三种 hypervisor 后端的构建与运行命令，内置 Alpine、Ubuntu、Azure Linux 三种 userland；预构建包可免 Rust 运行，也可经 cargo 从源码构建，并提供 nvx crate 库供程序直接启动 microVM。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVX 基于 OpenVMM 构建，运行 Linux guest，提供硬件强制隔离来运�
 
 ## 能力要点
 
-- 基于 OpenVMM 的 micro-VM 沙箱，硬件强制隔离运行不受信任负载
+- 基于 OpenVMM，以硬件强制隔离运行不可信工作负载
 - 支持 KVM、MSHV、Windows Hypervisor Platform 三种后端
-- 首次运行下载预构建包，guest 与 OpenVMM 无需构建
-- 提供 nvx Rust 库供程序直接运行 microVM，并支持快照恢复/重连
+- 支持 Alpine、Ubuntu、Azure Linux 三种 guest userland
+- 提供 nvx crate 库，可在自有程序中启动 microVM
 
 ## 适用场景
 
-- 为 agent 编码/工程流程提供隔离的执行沙箱
-- 在 KVM 或 Windows WHP 上以 microVM 运行不受信任代码
-- 基于 nvx 库在自己的程序中启动和恢复 microVM
+- 以隔离 micro-VM 运行不可信的 agentic 工作负载
+- 在同一内核上引导 Alpine/Ubuntu/Azure Linux 用户态做实验
+- 通过 nvx 库在自有程序中集成 microVM 启动与恢复
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ NVX 基于 OpenVMM 构建，运行 Linux guest，提供硬件强制隔离来运�
 ## 证据(README 行号)
 
 > L3: NVX is an ultra-light micro-VM sandbox for running untrusted workloads with hardware-enforced
-> L92: - Design - Architecture of the NVX microVM and its single-workload guest
+> L16: ## Quick Start
+> L42: Requires KVM configured with read/write access to `/dev/kvm`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/nvx 星数(近 24 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 741 --> 900
-    line [797, 803, 805, 754, 830, 836, 838, 841, 843, 846, 848, 853, 856, 857, 856, 857, 865, 870, 872, 877, 880, 881, 884, 887]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 741 --> 901
+    line [803, 805, 754, 830, 836, 838, 841, 843, 846, 848, 853, 856, 857, 856, 857, 865, 870, 872, 877, 880, 881, 884, 887, 888]
 ```
 
-2026-10-31 797 → 2026-12-04 887（+90）
+2026-11-01 803 → 2026-12-05 888（+85）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `88b8563e4d77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `eb8caf082b13` · [字段定义](../../DATASET.md)*

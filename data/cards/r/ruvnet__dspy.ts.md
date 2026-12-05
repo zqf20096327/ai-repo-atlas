@@ -1,6 +1,6 @@
 # ruvnet/dspy.ts
 
-⭐ 274 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/dspy.ts) · [官网](https://ruv.io) · 个人维护
+⭐ 275 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/dspy.ts) · [官网](https://ruv.io) · 个人维护
 
 **TypeScript LLM 编程框架：自动优化提示词与构建 RAG/Agent 管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruvnet/dspy.ts 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-12-04"]
-    y-axis "stars" 272 --> 275
-    line [273, 274, 274]
+    x-axis ["2026-11-10", "2026-11-14", "2026-12-05"]
+    y-axis "stars" 272 --> 276
+    line [273, 274, 275]
 ```
 
-2026-11-10 273 → 2026-12-04 274（+1）
+2026-11-10 273 → 2026-12-05 275（+2）
 
 
 ---

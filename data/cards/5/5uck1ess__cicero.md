@@ -1,6 +1,6 @@
 # 5uck1ess/cicero
 
-⭐ 68 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/5uck1ess/cicero) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/5uck1ess/cicero) · 个人维护
 
 **自托管语音前端：用语音对话驱动编码 agent 干活**
 
@@ -45,12 +45,12 @@ Cicero 是部署在本地/局域网的语音界面，用户从浏览器、PWA �
 ```mermaid
 xychart-beta
     title "5uck1ess/cicero 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
-    y-axis "stars" 63 --> 69
-    line [66, 64, 67, 68, 68]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-05"]
+    y-axis "stars" 63 --> 70
+    line [66, 64, 67, 68, 69]
 ```
 
-2026-11-01 66 → 2026-12-04 68（+2）
+2026-11-02 66 → 2026-12-05 69（+3）
 
 
 ---

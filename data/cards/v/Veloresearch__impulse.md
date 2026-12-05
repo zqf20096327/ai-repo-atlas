@@ -1,6 +1,6 @@
 # Veloresearch/impulse
 
-⭐ 40 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Veloresearch/impulse) · [官网](https://veloresearch.com/impulse) · 组织维护
+⭐ 40 · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Veloresearch/impulse) · [官网](https://veloresearch.com/impulse) · 组织维护
 
 **本地运行 GGUF 模型的桌面应用：长记忆、电脑操作与 OpenAI 兼容 API**
 
@@ -47,12 +47,12 @@ Velocity 公司开发的 Windows/Linux 桌面应用，加载任意 GGUF 模型�
 ```mermaid
 xychart-beta
     title "Veloresearch/impulse 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-05"]
     y-axis "stars" 33 --> 41
     line [34, 35, 36, 37, 39, 40, 40]
 ```
 
-2026-10-30 34 → 2026-12-04 40（+6）
+2026-10-31 34 → 2026-12-05 40（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Santosh-Prasad-Verma/ClaudeGate
 
-⭐ 31 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/Santosh-Prasad-Verma/ClaudeGate) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/Santosh-Prasad-Verma/ClaudeGate) · 个人维护
 
 **本地代理网关：让 Claude Code 等 CLI 编码助手接入任意 OpenAI 兼容模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Santosh-Prasad-Verma/ClaudeGate 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "Santosh-Prasad-Verma/ClaudeGate 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 30 --> 33
-    line [32, 31]
+    line [32, 31, 32]
 ```
 
-2026-11-01 32 → 2026-12-04 31（-1）
+2026-11-02 32 → 2026-12-05 32（+0）
 
 
 ---

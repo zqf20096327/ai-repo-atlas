@@ -1,6 +1,6 @@
 # smeznar/HVAE
 
-⭐ 32 · Python · BSD-3-Clause · 推送 2026-03-04 · [GitHub](https://github.com/smeznar/HVAE) · [官网](https://link.springer.com/article/10.1007/s10994-023-06400-2) · 个人维护
+⭐ 33 · Python · BSD-3-Clause · 推送 2026-03-04 · [GitHub](https://github.com/smeznar/HVAE) · [官网](https://link.springer.com/article/10.1007/s10994-023-06400-2) · 个人维护
 
 **用分层变分自编码器将数学表达式嵌入连续空间的符号回归方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smeznar/HVAE 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-01 32 → 2026-12-04 32（+0）
+2026-11-02 32 → 2026-12-05 33（+1）
 
 
 ---

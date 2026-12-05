@@ -1,6 +1,6 @@
 # Scottcjn/trashclaw
 
-⭐ 73 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Scottcjn/trashclaw) · [官网](https://rustchain.org) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Scottcjn/trashclaw) · [官网](https://rustchain.org) · 组织维护
 
 **零依赖单文件本地 LLM 工具调用 agent，面向老旧硬件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/trashclaw 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 72 --> 78
-    line [75, 76, 77, 76, 75, 74, 73, 73]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 71 --> 78
+    line [75, 76, 77, 76, 75, 74, 73, 72]
 ```
 
-2026-10-30 75 → 2026-12-04 73（-2）
+2026-10-31 75 → 2026-12-05 72（-3）
 
 
 ---

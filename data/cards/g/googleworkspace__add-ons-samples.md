@@ -1,6 +1,6 @@
 # googleworkspace/add-ons-samples
 
-⭐ 356 · JavaScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/googleworkspace/add-ons-samples) · [官网](https://developers.google.com/workspace/add-ons/overview) · 组织维护
+⭐ 357 · JavaScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/googleworkspace/add-ons-samples) · [官网](https://developers.google.com/workspace/add-ons/overview) · 组织维护
 
 **Google Workspace 插件官方示例代码合集**
 
@@ -43,13 +43,13 @@ Google Workspace 官方维护的插件（Add-ons）示例仓库，覆盖 Gmail�
 
 ```mermaid
 xychart-beta
-    title "googleworkspace/add-ons-samples 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-12-04"]
-    y-axis "stars" 351 --> 357
-    line [352, 353, 352, 353, 354, 355, 356, 356]
+    title "googleworkspace/add-ons-samples 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-12-05"]
+    y-axis "stars" 351 --> 358
+    line [353, 352, 353, 354, 355, 356, 357]
 ```
 
-2026-11-01 352 → 2026-12-04 356（+4）
+2026-11-02 353 → 2026-12-05 357（+4）
 
 
 ---

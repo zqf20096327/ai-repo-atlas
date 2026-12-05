@@ -1,10 +1,10 @@
 # sonos/tract
 
-⭐ 3,149 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/sonos/tract) · 组织维护
+⭐ 3,150 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/sonos/tract) · 组织维护
 
-**面向嵌入式到服务器的 Rust 神经网络推理引擎**
+**Rust 神经网络推理引擎：加载 ONNX/NNEF 模型并在多平台运行**
 
-Sonos 开源的神经网络推理引擎：加载 ONNX、NNEF（含 tract-OPL 扩展）、TFLite 及 TF1 冻结图模型，经优化后在嵌入式 ARM CPU 到 NVIDIA/Apple GPU、WebAssembly 浏览器环境运行。核心机制为 pulsification 流式推理（训练期全序列网络转为定长脉冲推理）与 translate-once/ship-tiny-runtime 部署流程：构建期用 CLI 转 NNEF，运行期只带小体积核心 crate。提供 Rust、Python（PyPI）、Go（外部仓库维护）三种接口，附带多平台基准测试。
+Sonos 开源的 Rust 神经网络推理引擎：加载 ONNX、NNEF（含 tract-OPL 扩展）及 legacy TFLite/TF1 模型，进行优化后运行，目标覆盖嵌入式 ARM CPU、Apple/NVIDIA GPU、WebAssembly 浏览器与桌面平台。核心机制是 translate-once / ship-tiny-runtime：构建期用 CLI 将模型转成 NNEF，运行时只携带小型运行时 crate（无 protobuf、无训练框架加载器）；支持 pulsified 流式推理（唤醒词、流式 ASR）。提供 Rust crate、PyPI 包与外部维护的 Go 绑定。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Sonos 开源的神经网络推理引擎：加载 ONNX、NNEF（含 tract-OPL 扩
 
 ## 能力要点
 
-- 加载 ONNX/NNEF/TFLite/TF1 冻结图并优化后跨平台推理（CPU SIMD/Metal/CUDA/WASM）
-- pulsification 流式推理：同一模型支持批处理与低延迟实时推理（唤醒词、流式 ASR）
-- Rust/Python/Go 三语言 API，Go 绑定提供预编译静态库
-- 夜间在 ARM 板、RISC-V、桌面与 GPU 设备上跑基准测试并公开追踪
+- 加载 ONNX / NNEF / TFLite（legacy）模型并优化运行
+- CPU（x86/ARM/RISC-V）、Metal、CUDA、WebAssembly 多运行时共享同一 IR
+- pulsified 流式推理支持唤醒词与流式 ASR 等低延迟场景
+- Rust / Python / Go 三种语言接入途径
 
 ## 适用场景
 
-- 在嵌入式 ARM/RISC-V 设备上部署唤醒词与语音识别模型
-- 将 ONNX/PyTorch 模型转换为 NNEF 后以小运行时随应用分发
-- 在浏览器 WebAssembly 中运行视觉模型
-- 对 LLM、文生图、CV 模型做多平台推理基准评估
+- 在嵌入式 ARM 设备上部署唤醒词与语音识别模型
+- 在浏览器中通过 WebAssembly/WebGPU 运行 CV 与生成模型
+- 将 ONNX/PyTorch 模型转换为 NNEF 后以小体积运行时分发
+- 在 Rust 项目中集成文本生成、文生图或经典视觉模型推理
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ Sonos 开源的神经网络推理引擎：加载 ONNX、NNEF（含 tract-OPL 扩
 ```mermaid
 xychart-beta
     title "sonos/tract 星数(近 19 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3092 --> 3154
-    line [3108, 3110, 3097, 3113, 3118, 3119, 3120, 3124, 3125, 3126, 3130, 3131, 3134, 3137, 3138, 3141, 3143, 3148, 3149]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3092 --> 3155
+    line [3110, 3097, 3113, 3118, 3119, 3120, 3124, 3125, 3126, 3130, 3131, 3134, 3137, 3138, 3141, 3143, 3148, 3149, 3150]
 ```
 
-2026-11-01 3,108 → 2026-12-04 3,149（+41）
+2026-11-02 3,110 → 2026-12-05 3,150（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `93478504cba2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0d1969232754` · [字段定义](../../DATASET.md)*

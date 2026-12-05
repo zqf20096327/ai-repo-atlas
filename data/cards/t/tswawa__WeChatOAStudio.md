@@ -1,6 +1,6 @@
 # tswawa/WeChatOAStudio
 
-⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/tswawa/WeChatOAStudio) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/tswawa/WeChatOAStudio) · 个人维护 · 中文 README
 
 **面向公众号作者的 AI 自动采集写稿与发表工作台**
 
@@ -46,12 +46,12 @@ Electron + Vue 3 桌面应用，把资料采集、写稿、配图、排版和发
 ```mermaid
 xychart-beta
     title "tswawa/WeChatOAStudio 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    x-axis ["2026-11-11", "2026-11-26", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 6, 7]
 ```
 
-2026-11-11 3 → 2026-12-04 6（+3）
+2026-11-11 3 → 2026-12-05 7（+4）
 
 
 ---

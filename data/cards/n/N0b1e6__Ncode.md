@@ -1,6 +1,6 @@
 # N0b1e6/Ncode
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/N0b1e6/Ncode) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/N0b1e6/Ncode) · 个人维护 · 中文 README
 
 **授权渗透测试 agent：人机协同门控、证据闭环的单机安全工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "N0b1e6/Ncode 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10]
+    title "N0b1e6/Ncode 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-12-02 8 → 2026-12-04 10（+2）
+2026-12-02 8 → 2026-12-05 11（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Morrowmake/fitq
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
 
 **面向大模型权重的开放量化格式规范及参考解码器**
 
@@ -39,6 +39,18 @@ FITQ 是面向稠密与 MoE 大语言模型的开放权重格式规范（CC BY 4
 
 > L12: **FITQ** is an open, engine-agnostic, hardware-portable weight format for large dense and Mixture-of-Experts (MoE) 
 > L14: This repository contains the complete, standalone **FITQ** format specification, a normative C99 reference decoder 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Morrowmake/fitq 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 19 --> 36
+    line [20, 35]
+```
+
+2026-12-04 20 → 2026-12-05 35（+15）
 
 
 ---

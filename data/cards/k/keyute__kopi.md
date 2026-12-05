@@ -1,6 +1,6 @@
 # keyute/kopi
 
-⭐ 8 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/keyute/kopi) · [官网](https://blow.sg/blog/kopi) · 个人维护
+⭐ 8 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/keyute/kopi) · [官网](https://blow.sg/blog/kopi) · 个人维护
 
 **Go 编写的终端编码 agent：单二进制，沙箱内审批执行**
 
@@ -45,12 +45,12 @@ Kopi 是一个基于 PiG 构建的终端编码 agent，以单个二进制文件�
 ```mermaid
 xychart-beta
     title "keyute/kopi 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 5 --> 9
     line [6, 8, 8]
 ```
 
-2026-12-02 6 → 2026-12-04 8（+2）
+2026-12-02 6 → 2026-12-05 8（+2）
 
 
 ---

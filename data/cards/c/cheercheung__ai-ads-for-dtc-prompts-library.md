@@ -1,6 +1,6 @@
 # cheercheung/ai-ads-for-dtc-prompts-library
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/cheercheung/ai-ads-for-dtc-prompts-library) · [官网](evolink.ai/prompts/ugc-ads) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/cheercheung/ai-ads-for-dtc-prompts-library) · [官网](evolink.ai/prompts/ugc-ads) · 个人维护
 
 **面向 DTC 品牌的 109 条 AI 广告提示词库，11 种语言导航**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cheercheung/ai-ads-for-dtc-prompts-library 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-13 3 → 2026-12-04 6（+3）
+2026-11-13 3 → 2026-12-05 7（+4）
 
 
 ---

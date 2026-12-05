@@ -41,6 +41,18 @@ Kotlin + Jetpack Compose 编写的 Android 应用，定位为运行在手机上�
 > L23: **Em uma frase:** é um agente de IA autônomo que roda dentro do seu celular android e executa
 > L33: |**Provedores de IA suportados**|**7** (Gemini, OpenAI, Anthropic, Groq, OpenRouter, DeepSeek, Vyce)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "imperialshoprj-pixel/Codex-Agent-Android 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `ec9ba34d5a0b` · [字段定义](../../DATASET.md)*

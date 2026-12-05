@@ -1,6 +1,6 @@
 # foro-sh/pii-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/foro-sh/pii-mcp) · [官网](https://pypi.org/project/pii-mcp/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/foro-sh/pii-mcp) · [官网](https://pypi.org/project/pii-mcp/) · 个人维护
 
 **给 MCP 服务器开发者：在结果送达 LLM 前遮蔽 PII**
 
@@ -45,12 +45,12 @@ pii-mcp 是 MCP 工具结果的 PII 遮蔽库，基于正则与校验和识别�
 ```mermaid
 xychart-beta
     title "foro-sh/pii-mcp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

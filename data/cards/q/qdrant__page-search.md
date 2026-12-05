@@ -1,6 +1,6 @@
 # qdrant/page-search
 
-⭐ 160 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
+⭐ 160 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
 
 **Qdrant 官方文档站的语义搜索服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/page-search 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-05"]
     y-axis "stars" 158 --> 161
     line [159, 160, 159, 160, 160]
 ```
 
-2026-11-01 159 → 2026-12-04 160（+1）
+2026-11-02 159 → 2026-12-05 160（+1）
 
 
 ---

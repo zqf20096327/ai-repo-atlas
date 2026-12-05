@@ -1,6 +1,6 @@
 # huanweide/zhihuishu-helper
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/huanweide/zhihuishu-helper) · [官网](https://github.com/huanweide/rui-course-assistant) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/huanweide/zhihuishu-helper) · [官网](https://github.com/huanweide/rui-course-assistant) · 个人维护 · 中文 README
 
 **智慧树网课油猴脚本：自动播放续播与弹题作答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huanweide/zhihuishu-helper 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 18 --> 23
+    line [19, 22]
 ```
 
-2026-12-03 19 → 2026-12-04 19（+0）
+2026-12-03 19 → 2026-12-05 22（+3）
 
 
 ---

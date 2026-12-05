@@ -1,6 +1,6 @@
 # yeyupiaoling/PPASR
 
-⭐ 866 · Python · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/yeyupiaoling/PPASR) · 个人维护 · 中文 README
+⭐ 867 · Python · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/yeyupiaoling/PPASR) · 个人维护 · 中文 README
 
 **基于 PaddlePaddle 的中文语音识别训练与部署框架**
 
@@ -44,13 +44,13 @@ PPASR 是基于 PaddlePaddle 实现的自动语音识别框架（V3 版本，与
 
 ```mermaid
 xychart-beta
-    title "yeyupiaoling/PPASR 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-11-28", "2026-12-04"]
+    title "yeyupiaoling/PPASR 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-15", "2026-11-28", "2026-12-04", "2026-12-05"]
     y-axis "stars" 865 --> 870
-    line [869, 868, 867, 866]
+    line [869, 868, 867, 866, 867]
 ```
 
-2026-11-01 869 → 2026-12-04 866（-3）
+2026-11-02 869 → 2026-12-05 867（-2）
 
 
 ---

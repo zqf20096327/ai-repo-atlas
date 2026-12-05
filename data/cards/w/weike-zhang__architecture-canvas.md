@@ -1,6 +1,6 @@
 # weike-zhang/architecture-canvas
 
-⭐ 160 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/weike-zhang/architecture-canvas) · 个人维护 · 中文 README
+⭐ 161 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/weike-zhang/architecture-canvas) · 个人维护 · 中文 README
 
 **AI 对话生成与修改可编辑架构图的本机工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weike-zhang/architecture-canvas 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-12-04"]
+    title "weike-zhang/architecture-canvas 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
     y-axis "stars" 159 --> 163
-    line [161, 162, 160, 160]
+    line [162, 160, 161]
 ```
 
-2026-11-01 161 → 2026-12-04 160（-1）
+2026-11-02 162 → 2026-12-05 161（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Pyramiding/llm-interview-warehouse
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Pyramiding/llm-interview-warehouse) · [官网](https://pyramiding.github.io/llm-interview-warehouse/) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Pyramiding/llm-interview-warehouse) · [官网](https://pyramiding.github.io/llm-interview-warehouse/) · 个人维护 · 中文 README
 
 **大模型算法岗位面试资料库：面经索引与题解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pyramiding/llm-interview-warehouse 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 3（+0）
 
 
 ---

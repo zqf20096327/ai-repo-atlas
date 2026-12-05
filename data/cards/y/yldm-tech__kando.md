@@ -1,6 +1,6 @@
 # yldm-tech/kando
 
-⭐ 124 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
+⭐ 125 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yldm-tech/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
 
 **看目标语言视频学语言的桌面应用：下载、本地转录、双语字幕播放**
 
@@ -45,13 +45,13 @@ Kando 是一个以视频为素材的语言学习桌面应用：粘贴 YouTube/Bi
 
 ```mermaid
 xychart-beta
-    title "yldm-tech/kando 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 122 --> 125
-    line [123, 124]
+    title "yldm-tech/kando 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 122 --> 126
+    line [123, 124, 125]
 ```
 
-2026-12-03 123 → 2026-12-04 124（+1）
+2026-12-03 123 → 2026-12-05 125（+2）
 
 
 ---

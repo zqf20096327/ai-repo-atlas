@@ -1,6 +1,6 @@
 # Voightxyz/router
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Voightxyz/router) · [官网](https://voight.xyz/router) · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Voightxyz/router) · [官网](https://voight.xyz/router) · 个人维护
 
 **LLM 网关路由器：让各类 coding agent 接入任意 OpenAI 兼容模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Voightxyz/router 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-12-02 4 → 2026-12-04 6（+2）
+2026-12-02 4 → 2026-12-05 6（+2）
 
 
 ---

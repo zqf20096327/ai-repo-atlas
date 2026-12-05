@@ -1,6 +1,6 @@
 # Jathurshan0330/TFM-Tokenizer
 
-⭐ 39 · Python · MIT · 推送 2026-04-22 · [GitHub](https://github.com/Jathurshan0330/TFM-Tokenizer) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-04-22 · [GitHub](https://github.com/Jathurshan0330/TFM-Tokenizer) · 个人维护
 
 **科研用：单通道 EEG 时频 motif 离散化 tokenization 框架**
 
@@ -45,12 +45,12 @@ ICLR 2026 论文 "Tokenizing Single-Channel EEG with Time-Frequency Motif Learni
 ```mermaid
 xychart-beta
     title "Jathurshan0330/TFM-Tokenizer 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-11-01 38 → 2026-12-04 39（+1）
+2026-11-02 38 → 2026-12-05 40（+2）
 
 
 ---

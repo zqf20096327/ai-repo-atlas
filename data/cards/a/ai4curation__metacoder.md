@@ -46,12 +46,12 @@ Metacoder 为 claude code、gemini-cli、codex、goose、qwen-coder 等命令行
 ```mermaid
 xychart-beta
     title "ai4curation/metacoder 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-01 22 → 2026-12-04 22（+0）
+2026-11-02 22 → 2026-12-05 22（+0）
 
 
 ---

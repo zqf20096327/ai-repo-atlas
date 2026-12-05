@@ -1,6 +1,6 @@
 # JuliaAI/MLJModels.jl
 
-⭐ 82 · Julia · MIT · 推送 2026-11-27 · [GitHub](https://github.com/JuliaAI/MLJModels.jl) · 组织维护
+⭐ 83 · Julia · MIT · 推送 2026-11-27 · [GitHub](https://github.com/JuliaAI/MLJModels.jl) · 组织维护
 
 **MLJ 的模型注册表及模型查询与代码加载工具库**
 
@@ -46,12 +46,12 @@ MLJModels.jl 是 MLJ 框架的模型注册表所在仓库，同时提供模型�
 ```mermaid
 xychart-beta
     title "JuliaAI/MLJModels.jl 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 81 --> 83
-    line [82, 82]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 81 --> 84
+    line [82, 83]
 ```
 
-2026-11-01 82 → 2026-12-04 82（+0）
+2026-11-02 82 → 2026-12-05 83（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nayjest/lm-proxy
 
-⭐ 165 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Nayjest/lm-proxy) · 个人维护
+⭐ 167 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Nayjest/lm-proxy) · 个人维护
 
 **面向开发者的 OpenAI 兼容多提供商 LLM 代理网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nayjest/lm-proxy 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-15", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 156 --> 166
-    line [157, 160, 161, 162, 165]
+    title "Nayjest/lm-proxy 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-15", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 156 --> 168
+    line [157, 160, 161, 162, 165, 167]
 ```
 
-2026-11-01 157 → 2026-12-04 165（+8）
+2026-11-02 157 → 2026-12-05 167（+10）
 
 
 ---

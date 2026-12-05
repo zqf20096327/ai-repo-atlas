@@ -1,6 +1,6 @@
 # mguozhen/social-bot
 
-⭐ 114 · Python · 推送 2026-04-13 · [GitHub](https://github.com/mguozhen/social-bot) · 个人维护
+⭐ 115 · Python · 推送 2026-04-13 · [GitHub](https://github.com/mguozhen/social-bot) · 个人维护
 
 **Reddit/X 自动回复机器人：用 Claude 生成获客评论**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mguozhen/social-bot 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 111 --> 115
-    line [113, 112, 113, 114, 114]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 111 --> 116
+    line [113, 112, 113, 114, 115]
 ```
 
-2026-11-01 113 → 2026-12-04 114（+1）
+2026-11-02 113 → 2026-12-05 115（+2）
 
 
 ---

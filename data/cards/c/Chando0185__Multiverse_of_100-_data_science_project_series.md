@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chando0185/Multiverse_of_100-_data_science_project_series 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-27", "2026-12-04"]
+    title "Chando0185/Multiverse_of_100-_data_science_project_series 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-12-04", "2026-12-05"]
     y-axis "stars" 159 --> 163
-    line [161, 160, 161, 162]
+    line [161, 160, 161, 162, 162]
 ```
 
-2026-11-01 161 → 2026-12-04 162（+1）
+2026-11-02 161 → 2026-12-05 162（+1）
 
 
 ---

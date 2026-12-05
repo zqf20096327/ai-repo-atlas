@@ -1,6 +1,6 @@
 # Cysharp/AIApiTracer
 
-⭐ 50 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Cysharp/AIApiTracer) · 组织维护
+⭐ 49 · C# · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Cysharp/AIApiTracer) · 组织维护
 
 **本地开发环境的 AI API 反向代理：拦截并追踪 AI 服务请求响应**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Cysharp/AIApiTracer 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    line [49, 50, 49]
 ```
 
-2026-11-01 49 → 2026-12-04 50（+1）
+2026-11-02 49 → 2026-12-05 49（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MaincodeHQ/mainarch
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/MaincodeHQ/mainarch) · 组织维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/MaincodeHQ/mainarch) · 组织维护
 
 **从零编写的 AMD GPU Rust 推理栈：绕过 ROCm 直连内核驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaincodeHQ/mainarch 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-12-04"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-02", "2026-11-14", "2026-12-05"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-01 25 → 2026-12-04 26（+1）
+2026-11-02 25 → 2026-12-05 27（+2）
 
 
 ---

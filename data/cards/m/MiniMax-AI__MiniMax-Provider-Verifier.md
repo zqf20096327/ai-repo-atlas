@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-Provider-Verifier
 
-⭐ 56 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Provider-Verifier) · 组织维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Provider-Verifier) · 组织维护 · 中文 README
 
 **验证第三方 MiniMax M2 部署正确性与可靠性的评测工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MiniMax-AI/MiniMax-Provider-Verifier 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-05"]
     y-axis "stars" 51 --> 57
     line [53, 52, 53, 54, 55, 56, 56]
 ```
 
-2026-11-01 53 → 2026-12-04 56（+3）
+2026-11-02 53 → 2026-12-05 56（+3）
 
 
 ---

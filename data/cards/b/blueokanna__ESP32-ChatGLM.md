@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "blueokanna/ESP32-ChatGLM 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "blueokanna/ESP32-ChatGLM 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 30 --> 34
-    line [31, 33]
+    line [31, 33, 33]
 ```
 
-2026-12-03 31 → 2026-12-04 33（+2）
+2026-12-03 31 → 2026-12-05 33（+2）
 
 
 ---

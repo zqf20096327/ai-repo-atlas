@@ -1,6 +1,6 @@
 # david-xinyuwei/david-share
 
-⭐ 449 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/david-xinyuwei/david-share) · 个人维护 · 中文 README
+⭐ 449 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/david-xinyuwei/david-share) · 个人维护 · 中文 README
 
 **Azure 上的 AI Agents 与深度学习实践项目、基准与讲解合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "david-xinyuwei/david-share 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-04"]
+    title "david-xinyuwei/david-share 星数(近 7 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-04", "2026-12-05"]
     y-axis "stars" 448 --> 452
-    line [450, 451, 450, 449, 450, 449]
+    line [450, 451, 450, 449, 450, 449, 449]
 ```
 
-2026-11-14 450 → 2026-12-04 449（-1）
+2026-11-14 450 → 2026-12-05 449（-1）
 
 
 ---

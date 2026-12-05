@@ -1,6 +1,6 @@
 # instadeepai/nucleotide-transformer
 
-⭐ 945 · Jupyter Notebook · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/instadeepai/nucleotide-transformer) · 组织维护
+⭐ 947 · Jupyter Notebook · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/instadeepai/nucleotide-transformer) · 组织维护
 
 **面向基因组学研究者的 DNA/转录组基础模型集合与推理代码**
 
@@ -46,12 +46,12 @@ InstaDeep 维护的基因组语言模型仓库，收录 Nucleotide Transformer �
 ```mermaid
 xychart-beta
     title "instadeepai/nucleotide-transformer 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 926 --> 946
-    line [933, 927, 940, 941, 942, 943, 945, 945]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 925 --> 949
+    line [933, 927, 940, 941, 942, 943, 945, 947]
 ```
 
-2026-11-01 933 → 2026-12-04 945（+12）
+2026-11-02 933 → 2026-12-05 947（+14）
 
 
 ---

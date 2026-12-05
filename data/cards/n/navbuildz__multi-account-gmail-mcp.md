@@ -41,6 +41,18 @@
 > L35: Model Context Protocol (MCP) is an open standard that lets AI agents and assistants connect to external tools and d
 > L37: This Gmail MCP server turns any MCP-compatible AI client into a full-featured email agent.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "navbuildz/multi-account-gmail-mcp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-04 16 → 2026-12-05 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7ef8ed9c2a7c` · [字段定义](../../DATASET.md)*

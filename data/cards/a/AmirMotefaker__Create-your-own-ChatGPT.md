@@ -1,6 +1,6 @@
 # AmirMotefaker/Create-your-own-ChatGPT
 
-⭐ 22 · Jupyter Notebook · 推送 2026-11-22 · [GitHub](https://github.com/AmirMotefaker/Create-your-own-ChatGPT) · 个人维护
+⭐ 23 · Jupyter Notebook · 推送 2026-11-22 · [GitHub](https://github.com/AmirMotefaker/Create-your-own-ChatGPT) · 个人维护
 
 **用 Python 调用 OpenAI Responses API 自建命令行 ChatGPT 示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirMotefaker/Create-your-own-ChatGPT 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
     y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    line [23, 22, 23]
 ```
 
-2026-11-01 23 → 2026-12-04 22（-1）
+2026-11-02 23 → 2026-12-05 23（+0）
 
 
 ---

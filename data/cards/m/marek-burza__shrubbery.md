@@ -1,6 +1,6 @@
 # marek-burza/shrubbery
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/marek-burza/shrubbery) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/marek-burza/shrubbery) · 个人维护
 
 **个人实验仓库：用机器学习模型参与 Numerai 量化竞赛并提交预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marek-burza/shrubbery 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 14 --> 17
     line [15, 16, 15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

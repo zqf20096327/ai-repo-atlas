@@ -1,6 +1,6 @@
 # tryAGI/LangSmith
 
-⭐ 17 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tryAGI/LangSmith) · [官网](https://tryagi.github.io/LangSmith/) · 组织维护
+⭐ 17 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tryAGI/LangSmith) · [官网](https://tryagi.github.io/LangSmith/) · 组织维护
 
 **面向 .NET 的 LangSmith SDK：接入 LangSmith 观测与追踪服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tryAGI/LangSmith 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-01 17 → 2026-12-04 17（+0）
+2026-11-02 17 → 2026-12-05 17（+0）
 
 
 ---

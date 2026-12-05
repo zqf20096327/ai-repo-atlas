@@ -38,6 +38,18 @@ Microsoft 出品的 AI 工作区应用，定位为承载用户想法、项目与
 > L3: **An AI workspace for your ideas, projects, and everyday work.**
 > L8: for Mac, Windows 11 and Ubuntu, with shell/headless installation also available.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/amplifier 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3124 --> 3126
+    line [3125, 3125]
+```
+
+2026-12-04 3,125 → 2026-12-05 3,125（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `a6a849bf4fab` · [字段定义](../../DATASET.md)*

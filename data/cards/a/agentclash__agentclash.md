@@ -1,6 +1,6 @@
 # agentclash/agentclash
 
-⭐ 39 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/agentclash/agentclash) · [官网](https://www.agentclash.dev) · 组织维护
+⭐ 40 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/agentclash/agentclash) · [官网](https://www.agentclash.dev) · 组织维护
 
 **面向工程团队的 AI agent 评测平台：任务评测、对比与回归门禁**
 
@@ -41,6 +41,18 @@
 > L5: Open-source AI-agent evaluation for real tasks. AgentClash helps teams find where agents break, replay the evidence,
 > L16: AgentClash is built for teams shipping agents, not leaderboard demos. It runs agents against the same workload with
 > L121: - **Agent harnesses** run external coding agents such as Claude Code, Codex, OpenClaw, and Hermes as first-class e
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agentclash/agentclash 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
+```
+
+2026-12-04 39 → 2026-12-05 40（+1）
 
 
 ---

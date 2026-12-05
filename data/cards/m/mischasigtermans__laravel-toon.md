@@ -45,12 +45,12 @@ Laravel 的 TOON（Token-Oriented Object Notation）编码包，实现 TOON v4.1
 ```mermaid
 xychart-beta
     title "mischasigtermans/laravel-toon 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-26", "2026-12-05"]
     y-axis "stars" 146 --> 150
     line [147, 148, 149, 149]
 ```
 
-2026-11-01 147 → 2026-12-04 149（+2）
+2026-11-02 147 → 2026-12-05 149（+2）
 
 
 ---

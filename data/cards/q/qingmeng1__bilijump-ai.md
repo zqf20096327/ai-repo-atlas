@@ -1,6 +1,6 @@
 # qingmeng1/bilijump-ai
 
-⭐ 425 · JavaScript · 推送 2026-08-30 · [GitHub](https://github.com/qingmeng1/bilijump-ai) · [官网](https://oooo.uno) · 个人维护 · 中文 README
+⭐ 424 · JavaScript · 推送 2026-12-04 · [GitHub](https://github.com/qingmeng1/bilijump-ai) · [官网](https://oooo.uno) · 个人维护 · 中文 README
 
 **用 AI 自动识别并跳过 Bilibili 视频植入广告的浏览器扩展**
 
@@ -46,12 +46,12 @@ Chrome/Firefox 浏览器扩展，通过 AI 分析视频字幕或音频识别植�
 ```mermaid
 xychart-beta
     title "qingmeng1/bilijump-ai 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-22", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-22", "2026-12-02", "2026-12-05"]
     y-axis "stars" 419 --> 426
-    line [421, 420, 422, 423, 424, 425, 425]
+    line [421, 420, 422, 423, 424, 425, 424]
 ```
 
-2026-11-01 421 → 2026-12-04 425（+4）
+2026-11-02 421 → 2026-12-05 424（+3）
 
 
 ---

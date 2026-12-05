@@ -1,6 +1,6 @@
 # xsec777/PiX-Agent
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xsec777/PiX-Agent) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xsec777/PiX-Agent) · 个人维护 · 中文 README
 
 **授权渗透测试 Agent 发行版：假设驱动推理+31个内置工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xsec777/PiX-Agent 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 27 --> 36
-    line [28, 29, 35, 35]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 27 --> 37
+    line [28, 29, 35, 36]
 ```
 
-2026-11-25 28 → 2026-12-04 35（+7）
+2026-11-25 28 → 2026-12-05 36（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # QwenLM/WebWorld
 
-⭐ 64 · Python · 推送 2026-02-25 · [GitHub](https://github.com/QwenLM/WebWorld) · 组织维护 · 中文 README
+⭐ 65 · Python · 推送 2026-02-25 · [GitHub](https://github.com/QwenLM/WebWorld) · 组织维护 · 中文 README
 
 **在模拟浏览器中训练 Web Agent 的大规模网页世界模型**
 
@@ -46,12 +46,12 @@ QwenLM 团队发布的网页世界模型系列（8B/14B/32B，基于 Qwen3）：
 ```mermaid
 xychart-beta
     title "QwenLM/WebWorld 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 61 --> 65
-    line [63, 62, 63, 64, 64]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 61 --> 66
+    line [63, 62, 63, 64, 65]
 ```
 
-2026-11-01 63 → 2026-12-04 64（+1）
+2026-11-02 63 → 2026-12-05 65（+2）
 
 
 ---

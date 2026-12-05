@@ -1,6 +1,6 @@
 # ThinkParQ/beegfs
 
-⭐ 242 · C++ · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/ThinkParQ/beegfs) · [官网](https://www.beegfs.io) · 组织维护
+⭐ 243 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ThinkParQ/beegfs) · [官网](https://www.beegfs.io) · 组织维护
 
 **面向 HPC 集群的并行文件系统，解决 I/O 密集型工作负载存储**
 
@@ -45,12 +45,12 @@ BeeGFS（原 FhGFS）是并行集群文件系统，包含元数据服务、存�
 ```mermaid
 xychart-beta
     title "ThinkParQ/beegfs 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 233 --> 243
-    line [237, 234, 239, 240, 241, 242, 242]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 233 --> 244
+    line [237, 234, 239, 240, 241, 242, 243]
 ```
 
-2026-11-01 237 → 2026-12-04 242（+5）
+2026-11-02 237 → 2026-12-05 243（+6）
 
 
 ---

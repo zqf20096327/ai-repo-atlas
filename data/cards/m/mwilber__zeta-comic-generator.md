@@ -1,6 +1,6 @@
 # mwilber/zeta-comic-generator
 
-⭐ 14 · PHP · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/mwilber/zeta-comic-generator) · [官网](https://comicgenerator.greenzeta.com/) · 个人维护
+⭐ 14 · PHP · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/mwilber/zeta-comic-generator) · [官网](https://comicgenerator.greenzeta.com/) · 个人维护
 
 **用 AI 生成三格漫画的实验项目，提供在线站与 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mwilber/zeta-comic-generator 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-01 13 → 2026-12-04 14（+1）
+2026-11-02 13 → 2026-12-05 14（+1）
 
 
 ---

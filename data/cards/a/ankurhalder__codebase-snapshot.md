@@ -42,6 +42,18 @@
 > L234: The MCP server exposes 7 tools — impact, context, locate, read, validate, explain and generate — plus
 > L211: |`mcp`|Serve the repository to an MCP client over stdio.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ankurhalder/codebase-snapshot 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-04 8 → 2026-12-05 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d35aec3dec29` · [字段定义](../../DATASET.md)*

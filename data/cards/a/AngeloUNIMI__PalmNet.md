@@ -45,12 +45,12 @@ IEEE TIFS 2019 论文 PalmNet 的源码仓库，提供 MATLAB 原始实现与 Py
 ```mermaid
 xychart-beta
     title "AngeloUNIMI/PalmNet 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-01 58 → 2026-12-04 58（+0）
+2026-11-02 58 → 2026-12-05 58（+0）
 
 
 ---

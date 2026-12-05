@@ -45,13 +45,13 @@ Game Arena（Kaggle 平台）所用的 harness，开源于此仓库：编排游�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/game_arena 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    title "google-deepmind/game_arena 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 116 --> 120
-    line [117, 118, 119]
+    line [117, 118, 119, 119]
 ```
 
-2026-11-01 117 → 2026-12-04 119（+2）
+2026-11-02 117 → 2026-12-05 119（+2）
 
 
 ---

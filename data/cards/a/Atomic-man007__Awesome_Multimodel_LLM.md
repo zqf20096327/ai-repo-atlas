@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Atomic-man007/Awesome_Multimodel_LLM 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "Atomic-man007/Awesome_Multimodel_LLM 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 377 --> 380
-    line [379, 378]
+    line [379, 378, 378]
 ```
 
-2026-11-01 379 → 2026-12-04 378（-1）
+2026-11-02 379 → 2026-12-05 378（-1）
 
 
 ---

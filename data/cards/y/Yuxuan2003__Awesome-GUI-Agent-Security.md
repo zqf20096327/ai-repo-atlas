@@ -1,6 +1,6 @@
 # Yuxuan2003/Awesome-GUI-Agent-Security
 
-⭐ 61 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Yuxuan2003/Awesome-GUI-Agent-Security) · 个人维护 · 中文 README
+⭐ 61 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Yuxuan2003/Awesome-GUI-Agent-Security) · 个人维护 · 中文 README
 
 **GUI/Computer-Use/Browser Agent 安全论文清单，按攻防轴组织**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yuxuan2003/Awesome-GUI-Agent-Security 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-12-04"]
+    title "Yuxuan2003/Awesome-GUI-Agent-Security 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-12-05"]
     y-axis "stars" 55 --> 62
-    line [57, 58, 56, 59, 60, 61, 61]
+    line [58, 56, 59, 60, 61, 61]
 ```
 
-2026-11-01 57 → 2026-12-04 61（+4）
+2026-11-02 58 → 2026-12-05 61（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # agentmail-to/agentmail-examples
 
-⭐ 46 · Python · 推送 2026-08-11 · [GitHub](https://github.com/agentmail-to/agentmail-examples) · [官网](https://agentmail.to) · 组织维护
+⭐ 47 · Python · 推送 2026-08-11 · [GitHub](https://github.com/agentmail-to/agentmail-examples) · [官网](https://agentmail.to) · 组织维护
 
 **AgentMail 邮件 API 的 AI agent 示例与模板合集**
 
@@ -46,12 +46,12 @@ AgentMail（面向 AI agent 的邮件 API）官方维护的示例仓库：提供
 ```mermaid
 xychart-beta
     title "agentmail-to/agentmail-examples 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-01 43 → 2026-12-04 46（+3）
+2026-11-02 43 → 2026-12-05 47（+4）
 
 
 ---

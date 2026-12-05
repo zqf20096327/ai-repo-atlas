@@ -1,6 +1,6 @@
 # divanvisagie/chat-gipitty
 
-⭐ 43 · Rust · BSD-3-Clause · 推送 2025-12-08 · [GitHub](https://github.com/divanvisagie/chat-gipitty) · [官网](https://divanv.com/chat-gipitty) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端里调用 LLM 的命令行客户端，支持管道输入**
 
@@ -11,7 +11,7 @@ Rust 编写的命令行工具 cgip，面向 OpenAI Chat Completions API 及任�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

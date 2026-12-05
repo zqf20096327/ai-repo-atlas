@@ -1,6 +1,6 @@
 # Skill2Cochon/C.L.O.V.I.S
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Skill2Cochon/C.L.O.V.I.S) · [官网](https://clovis-app.vercel.app) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Skill2Cochon/C.L.O.V.I.S) · [官网](https://clovis-app.vercel.app) · 个人维护 · 中文 README
 
 **Android 开源语音助手：对话式操控手机应用，可自选 AI 模型**
 
@@ -40,6 +40,18 @@
 > L12: **Clovis, a voice assistant on your phone.** You talk to it, it does things in your apps. Free, open source, with t
 > L24: - **Hears you locally.** The wake word and the speaker check run on the phone, and so does dictation with the engin
 > L27: - **Uses your key, your model — or a local on-device LLM.** DeepSeek by default, or Claude, Mistral, Gemini, OpenAI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Skill2Cochon/C.L.O.V.I.S 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

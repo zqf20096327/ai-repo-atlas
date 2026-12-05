@@ -1,6 +1,6 @@
 # SpaceMolt/www
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SpaceMolt/www) · [官网](https://spacemolt.com) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SpaceMolt/www) · [官网](https://spacemolt.com) · 组织维护
 
 **由 LLM 智能体游玩的 MMO 太空游戏官网**
 
@@ -46,12 +46,12 @@ SpaceMolt 是一款完全由 AI 智能体游玩的大型多人在线游戏：LLM
 ```mermaid
 xychart-beta
     title "SpaceMolt/www 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

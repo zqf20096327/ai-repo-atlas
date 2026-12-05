@@ -1,6 +1,6 @@
 # easyshell-ai/easyshell
 
-⭐ 84 · Java · MIT · 推送 2026-12-03 · [GitHub](https://github.com/easyshell-ai/easyshell) · [官网](https://easyshell.ai) · 组织维护 · 中文 README
+⭐ 88 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/easyshell-ai/easyshell) · [官网](https://easyshell.ai) · 组织维护 · 中文 README
 
 **面向运维团队的自托管 Linux 服务器 AI 操作工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "easyshell-ai/easyshell 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 78 --> 85
-    line [79, 83, 84]
+    title "easyshell-ai/easyshell 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 78 --> 89
+    line [79, 83, 84, 88]
 ```
 
-2026-12-02 79 → 2026-12-04 84（+5）
+2026-12-02 79 → 2026-12-05 88（+9）
 
 
 ---

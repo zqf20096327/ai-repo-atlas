@@ -1,6 +1,6 @@
 # aleksvega/dsh-tg-bridge
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aleksvega/dsh-tg-bridge) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/aleksvega/dsh-tg-bridge) · 个人维护 · 中文 README
 
 **Telegram 远程驱动 DeepSeek Harness 的桥接机器人插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aleksvega/dsh-tg-bridge 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-12-04"]
+    title "aleksvega/dsh-tg-bridge 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 8
-    line [3, 5, 6, 7]
+    line [3, 5, 6, 7, 7]
 ```
 
-2026-10-31 3 → 2026-12-04 7（+4）
+2026-10-31 3 → 2026-12-05 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # bytedance/InfiniStore
 
-⭐ 459 · C++ · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/bytedance/InfiniStore) · [官网](https://bytedance.github.io/InfiniStore/) · 组织维护
+⭐ 460 · C++ · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/bytedance/InfiniStore) · [官网](https://bytedance.github.io/InfiniStore/) · 组织维护
 
 **面向 LLM 推理集群的分布式 KV cache 存储与传输服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bytedance/InfiniStore 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-04"]
+    title "bytedance/InfiniStore 星数(近 11 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-04", "2026-12-05"]
     y-axis "stars" 448 --> 461
-    line [451, 449, 450, 453, 455, 456, 457, 458, 460, 459]
+    line [451, 449, 450, 453, 455, 456, 457, 458, 460, 459, 460]
 ```
 
-2026-10-31 451 → 2026-12-04 459（+8）
+2026-11-01 451 → 2026-12-05 460（+9）
 
 
 ---

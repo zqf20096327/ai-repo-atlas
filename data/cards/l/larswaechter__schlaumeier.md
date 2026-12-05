@@ -45,13 +45,13 @@ Python 编写的机器人，通过 ADB 截取 Android 手机屏幕，用 OpenCV+
 
 ```mermaid
 xychart-beta
-    title "larswaechter/schlaumeier 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-04"]
+    title "larswaechter/schlaumeier 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-22 10 → 2026-12-04 11（+1）
+2026-11-22 10 → 2026-12-05 11（+1）
 
 
 ---

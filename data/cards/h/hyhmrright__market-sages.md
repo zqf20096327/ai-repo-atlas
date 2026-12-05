@@ -1,6 +1,6 @@
 # hyhmrright/market-sages
 
-⭐ 14 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/hyhmrright/market-sages) · [官网](https://github.com/hyhmrright/market-sages/blob/main/README.md) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/hyhmrright/market-sages) · [官网](https://github.com/hyhmrright/market-sages/blob/main/README.md) · 个人维护 · 中文 README
 
 **13 位传奇投资人格式的股票分析提示词技能，供 CLI 工具调用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hyhmrright/market-sages 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    title "hyhmrright/market-sages 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-18", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-01 12 → 2026-12-04 14（+2）
+2026-11-02 12 → 2026-12-05 15（+3）
 
 
 ---

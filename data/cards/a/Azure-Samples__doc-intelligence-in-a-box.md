@@ -1,6 +1,6 @@
 # Azure-Samples/doc-intelligence-in-a-box
 
-⭐ 47 · Bicep · MIT · 推送 2026-03-27 · [GitHub](https://github.com/Azure-Samples/doc-intelligence-in-a-box) · [官网](https://github.com/Azure/AI-in-a-Box) · 组织维护
+⭐ 48 · Bicep · MIT · 推送 2026-03-27 · [GitHub](https://github.com/Azure-Samples/doc-intelligence-in-a-box) · [官网](https://github.com/Azure/AI-in-a-Box) · 组织维护
 
 **Azure 方案模板：用 AI Document Intelligence 提取 PDF 表单数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/doc-intelligence-in-a-box 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-01 47 → 2026-12-04 47（+0）
+2026-11-02 47 → 2026-12-05 48（+1）
 
 
 ---

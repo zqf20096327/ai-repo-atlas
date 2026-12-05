@@ -1,6 +1,6 @@
 # wandercom/kindex
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/wandercom/kindex) · [官网](https://wandercom.github.io/kindex/) · 组织维护
+⭐ 53 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/wandercom/kindex) · [官网](https://wandercom.github.io/kindex/) · 组织维护
 
 **给多个 MCP 编码 agent 共享的本地知识图谱记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wandercom/kindex 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-27", "2026-12-05"]
     y-axis "stars" 45 --> 54
     line [49, 46, 49, 50, 51, 52, 53, 53]
 ```
 
-2026-11-01 49 → 2026-12-04 53（+4）
+2026-11-02 49 → 2026-12-05 53（+4）
 
 
 ---

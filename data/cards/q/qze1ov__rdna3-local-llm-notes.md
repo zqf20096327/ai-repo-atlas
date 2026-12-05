@@ -1,6 +1,6 @@
 # qze1ov/rdna3-local-llm-notes
 
-⭐ 4 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/qze1ov/rdna3-local-llm-notes) · 个人维护
+⭐ 4 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/qze1ov/rdna3-local-llm-notes) · 个人维护
 
 **在 2×RX 7900 XTX 上运行本地 LLM 的基准与配置笔记**
 
@@ -40,6 +40,18 @@
 > L1: # rdna3-local-llm-notes
 > L5: Focus: decode speed, prompt processing, **long context (256K → 1M)**, quant quality and multi-user throughput.
 > L9: > All numbers come from our own runs (November 2026). Each table says whether it shows **medians** (6 samples, inter
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qze1ov/rdna3-local-llm-notes 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

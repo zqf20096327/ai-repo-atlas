@@ -45,12 +45,12 @@ aimacode 系列的 Scala 分支，将 Russell 与 Norvig 教材（第 3/4 版）
 ```mermaid
 xychart-beta
     title "aimacode/aima-scala 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-30", "2026-12-05"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-30 90 → 2026-12-04 90（+0）
+2026-11-30 90 → 2026-12-05 90（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hastur-HP/The-Brain
 
-⭐ 40 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Hastur-HP/The-Brain) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Hastur-HP/The-Brain) · 个人维护
 
 **多模态 RAG 仪表盘与 3D 知识图谱可视化应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hastur-HP/The-Brain 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-12-04"]
-    y-axis "stars" 32 --> 41
-    line [35, 33, 38, 39, 40, 40]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-12-05"]
+    y-axis "stars" 32 --> 42
+    line [35, 33, 38, 39, 40, 41]
 ```
 
-2026-11-01 35 → 2026-12-04 40（+5）
+2026-11-02 35 → 2026-12-05 41（+6）
 
 
 ---

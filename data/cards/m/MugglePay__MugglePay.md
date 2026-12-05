@@ -1,6 +1,6 @@
 # MugglePay/MugglePay
 
-⭐ 241 · JavaScript · BSD-2-Clause · 推送 2026-11-16 · [GitHub](https://github.com/MugglePay/MugglePay) · [官网](https://blog.mugglepay.com/) · 组织维护 · 中文 README
+⭐ 242 · JavaScript · BSD-2-Clause · 推送 2026-11-16 · [GitHub](https://github.com/MugglePay/MugglePay) · [官网](https://blog.mugglepay.com/) · 组织维护 · 中文 README
 
 **面向商户与 AI Agent 的加密货币支付网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MugglePay/MugglePay 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 240 --> 242
-    line [241, 241]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 240 --> 243
+    line [241, 242]
 ```
 
-2026-11-01 241 → 2026-12-04 241（+0）
+2026-11-02 241 → 2026-12-05 242（+1）
 
 
 ---

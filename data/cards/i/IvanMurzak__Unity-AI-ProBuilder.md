@@ -1,6 +1,6 @@
 # IvanMurzak/Unity-AI-ProBuilder
 
-⭐ 58 · C# · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/IvanMurzak/Unity-AI-ProBuilder) · [官网](https://ai-game.dev) · 个人维护
+⭐ 57 · C# · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/IvanMurzak/Unity-AI-ProBuilder) · [官网](https://ai-game.dev) · 个人维护
 
 **让 AI 助手用自然语言建模的 Unity ProBuilder MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IvanMurzak/Unity-AI-ProBuilder 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 55 --> 59
-    line [58, 56, 58, 58]
+    line [58, 56, 58, 57]
 ```
 
-2026-11-01 58 → 2026-12-04 58（+0）
+2026-11-02 58 → 2026-12-05 57（-1）
 
 
 ---

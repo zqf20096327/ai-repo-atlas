@@ -1,6 +1,6 @@
 # yehudaaadev/RustMatte
 
-⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yehudaaadev/RustMatte) · 个人维护
+⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/yehudaaadev/RustMatte) · 个人维护
 
 **本地离线的 AI 图片背景移除桌面应用与 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yehudaaadev/RustMatte 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "yehudaaadev/RustMatte 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 49 --> 54
-    line [50, 53]
+    line [50, 53, 53]
 ```
 
-2026-12-03 50 → 2026-12-04 53（+3）
+2026-12-03 50 → 2026-12-05 53（+3）
 
 
 ---

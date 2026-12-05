@@ -1,6 +1,6 @@
 # shahabahreini/YOLOMatic
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/shahabahreini/YOLOMatic) · [官网](https://shahabahreini.github.io/YOLOMatic/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/shahabahreini/YOLOMatic) · [官网](https://shahabahreini.github.io/YOLOMatic/) · 个人维护
 
 **面向 CV 开发者的终端训练工具：从菜单配置、训练并导出视觉模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shahabahreini/YOLOMatic 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-04 10（+0）
+2026-12-02 10 → 2026-12-05 10（+0）
 
 
 ---

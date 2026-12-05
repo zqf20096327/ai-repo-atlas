@@ -1,6 +1,6 @@
 # yangdcm/dsh-expert-team
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/yangdcm/dsh-expert-team) · [官网](https://dsh-plugin.org/zh/plugins/yangdcm/dsh-expert-team) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/yangdcm/dsh-expert-team) · [官网](https://dsh-plugin.org/zh/plugins/yangdcm/dsh-expert-team) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 12 角色多智能体编排插件，一句话组队交付代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yangdcm/dsh-expert-team 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 13 --> 22
-    line [15, 14, 16, 18, 19, 20, 21, 21]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 13 --> 23
+    line [15, 14, 16, 18, 19, 20, 21, 22]
 ```
 
-2026-11-01 15 → 2026-12-04 21（+6）
+2026-11-02 15 → 2026-12-05 22（+7）
 
 
 ---

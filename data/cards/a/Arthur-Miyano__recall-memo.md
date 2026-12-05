@@ -1,6 +1,6 @@
 # Arthur-Miyano/recall-memo
 
-⭐ 18 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/Arthur-Miyano/recall-memo) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/Arthur-Miyano/recall-memo) · 个人维护 · 中文 README
 
 **本地运行的八股背诵训练工具：AI 出题、判分、面试模拟与复盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Arthur-Miyano/recall-memo 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-02", "2026-11-18", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-01 16 → 2026-12-04 18（+2）
+2026-11-02 16 → 2026-12-05 19（+3）
 
 
 ---

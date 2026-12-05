@@ -1,6 +1,6 @@
 # itshen/source-reading-methodology
 
-⭐ 141 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/itshen/source-reading-methodology) · [官网](https://xueai.app/?from=source-reading-methodology) · 组织维护 · 中文 README
+⭐ 140 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/itshen/source-reading-methodology) · [官网](https://xueai.app/?from=source-reading-methodology) · 组织维护 · 中文 README
 
 **带 AI 精读大型开源仓库的方法论与模板集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itshen/source-reading-methodology 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-05"]
     y-axis "stars" 138 --> 142
-    line [140, 139, 141, 140, 141, 141]
+    line [140, 139, 141, 140, 141, 140]
 ```
 
-2026-11-01 140 → 2026-12-04 141（+1）
+2026-11-02 140 → 2026-12-05 140（+0）
 
 
 ---

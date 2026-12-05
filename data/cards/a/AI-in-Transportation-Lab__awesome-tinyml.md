@@ -1,6 +1,6 @@
 # AI-in-Transportation-Lab/awesome-tinyml
 
-⭐ 157 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) · [官网](https://dl.acm.org/doi/10.1145/3776588) · 组织维护
+⭐ 157 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) · [官网](https://dl.acm.org/doi/10.1145/3776588) · 组织维护
 
 **TinyML 研究者与工程师的资源清单：论文/库/教程聚合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-in-Transportation-Lab/awesome-tinyml 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-23", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-23", "2026-11-28", "2026-12-05"]
     y-axis "stars" 154 --> 158
     line [155, 156, 157, 157]
 ```
 
-2026-11-01 155 → 2026-12-04 157（+2）
+2026-11-02 155 → 2026-12-05 157（+2）
 
 
 ---

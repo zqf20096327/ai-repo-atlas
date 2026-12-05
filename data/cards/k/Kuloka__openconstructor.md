@@ -1,6 +1,6 @@
 # Kuloka/openconstructor
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Kuloka/openconstructor) · [官网](https://openconstructor.pw) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Kuloka/openconstructor) · [官网](https://openconstructor.pw) · 个人维护
 
 **浏览器端 AI 界面搭建器：拖放组件+AI 生成导出 HTML**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Kuloka/openconstructor 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-11-14 3 → 2026-12-04 4（+1）
+2026-11-14 3 → 2026-12-05 6（+3）
 
 
 ---

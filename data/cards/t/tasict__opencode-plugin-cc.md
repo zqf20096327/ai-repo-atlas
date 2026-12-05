@@ -41,6 +41,18 @@
 > L11: This plugin is for Claude Code users who want an easy way to start using OpenCode from the workflow
 > L41: - Claude Code (CLI, desktop app, or IDE extension)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tasict/opencode-plugin-cc 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-12-04 40 → 2026-12-05 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `71fbf58ed584` · [字段定义](../../DATASET.md)*

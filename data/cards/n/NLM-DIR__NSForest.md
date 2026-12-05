@@ -1,6 +1,6 @@
 # NLM-DIR/NSForest
 
-⭐ 71 · HTML · MIT · 推送 2026-10-08 · [GitHub](https://github.com/NLM-DIR/NSForest) · 组织维护
+⭐ 71 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/NLM-DIR/NSForest) · 组织维护
 
 **从单细胞RNA测序数据发现最小标志基因组合的机器学习工具**
 
@@ -45,12 +45,12 @@ NS-Forest 是面向单细胞/单核 RNA 测序数据分析的机器学习算法�
 ```mermaid
 xychart-beta
     title "NLM-DIR/NSForest 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-11-01 71 → 2026-12-04 71（+0）
+2026-11-02 71 → 2026-12-05 71（+0）
 
 
 ---

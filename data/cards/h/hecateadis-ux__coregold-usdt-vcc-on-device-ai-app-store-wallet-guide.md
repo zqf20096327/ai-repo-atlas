@@ -1,6 +1,6 @@
 # hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide
 
-⭐ 111 · 推送 2026-11-20 · [GitHub](https://github.com/hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 118 · 推送 2026-11-20 · [GitHub](https://github.com/hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向移动应用付费用户的 CoreGold 虚拟卡绑卡与钱包设置指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 15 --> 119
-    line [23, 48, 63, 77, 94, 108, 109, 111]
+    title "hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 14 --> 127
+    line [23, 48, 63, 77, 94, 108, 109, 111, 118]
 ```
 
-2026-11-25 23 → 2026-12-04 111（+88）
+2026-11-25 23 → 2026-12-05 118（+95）
 
 
 ---

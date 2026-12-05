@@ -1,6 +1,6 @@
 # Deepractice/UIX
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Deepractice/UIX) · [官网](https://uix-c3n.pages.dev) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **将各类 AI 后端输出归一化为统一 IR 格式的协议层**
 
@@ -11,7 +11,7 @@ UIX 是协议层与转换引擎，解决不同 AI 后端（Vercel AI SDK、Agent
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

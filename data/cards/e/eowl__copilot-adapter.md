@@ -45,13 +45,13 @@ VS Code 扩展，将 DeepSeek、MiniMax、Kimi/Moonshot、Qwen、智谱 GLM、�
 
 ```mermaid
 xychart-beta
-    title "eowl/copilot-adapter 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "eowl/copilot-adapter 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 32 --> 36
-    line [35, 34, 35, 33, 33]
+    line [34, 35, 33, 33]
 ```
 
-2026-11-01 35 → 2026-12-04 33（-2）
+2026-11-02 34 → 2026-12-05 33（-1）
 
 
 ---

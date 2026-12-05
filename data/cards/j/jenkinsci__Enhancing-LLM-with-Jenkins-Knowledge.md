@@ -1,6 +1,6 @@
 # jenkinsci/Enhancing-LLM-with-Jenkins-Knowledge
 
-⭐ 14 · Jupyter Notebook · MIT · 推送 2026-08-28 · [GitHub](https://github.com/jenkinsci/Enhancing-LLM-with-Jenkins-Knowledge) · [官网](https://www.jenkins.io/blog/2024/05/01/google-summer-of-code-congrats-and-welcome/) · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jenkinsci/Enhancing-LLM-with-Jenkins-Knowledge) · [官网](https://www.jenkins.io/blog/2024/05/01/google-summer-of-code-congrats-and-welcome/) · 组织维护
 
 **基于 Llama2 微调的 Jenkins 领域问答聊天应用，可本地运行**
 
@@ -46,12 +46,12 @@ Google Summer of Code 2024 项目，用 Jenkins 领域数据对 Llama2 做本地
 ```mermaid
 xychart-beta
     title "jenkinsci/Enhancing-LLM-with-Jenkins-Knowledge 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-01 14 → 2026-12-04 14（+0）
+2026-11-02 14 → 2026-12-05 14（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L131: - **Replicate API Integration**: Professional GPU infrastructure for model execution
 > L135: All AI models run on professional GPU infrastructure via Replicate API:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/PhotoRevive 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-04 18 → 2026-12-05 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6a815ca34a1a` · [字段定义](../../DATASET.md)*

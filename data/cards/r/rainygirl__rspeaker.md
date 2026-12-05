@@ -46,12 +46,12 @@ macOS 上的语音识别助手应用，基于 Python 调用 Apple SFSpeechRecogn
 ```mermaid
 xychart-beta
     title "rainygirl/rspeaker 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-01 27 → 2026-12-04 27（+0）
+2026-11-02 27 → 2026-12-05 27（+0）
 
 
 ---

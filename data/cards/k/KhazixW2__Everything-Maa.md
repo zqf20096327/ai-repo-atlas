@@ -1,6 +1,6 @@
 # KhazixW2/Everything-Maa
 
-⭐ 19 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/KhazixW2/Everything-Maa) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/KhazixW2/Everything-Maa) · 个人维护 · 中文 README
 
 **面向 MaaFramework 项目的可复用 AI 技能包与 MCP 集成工具箱**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KhazixW2/Everything-Maa 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-04"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 16, 18, 19, 19]
+    title "KhazixW2/Everything-Maa 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-05"]
+    y-axis "stars" 15 --> 21
+    line [17, 16, 18, 19, 20]
 ```
 
-2026-11-01 16 → 2026-12-04 19（+3）
+2026-11-02 17 → 2026-12-05 20（+3）
 
 
 ---

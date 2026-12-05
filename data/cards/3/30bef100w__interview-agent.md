@@ -1,6 +1,6 @@
 # 30bef100w/interview-agent
 
-⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/30bef100w/interview-agent) · [官网](https://www.deeplyask.online/) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/30bef100w/interview-agent) · [官网](https://www.deeplyask.online/) · 个人维护 · 中文 README
 
 **面向技术求职者的简历驱动 AI 模拟面试平台**
 
@@ -40,6 +40,18 @@
 
 > L16: 深问是一个面向技术求职的 AI 模拟面试与能力提升平台。从简历中的项目和技术栈出发，结合目标岗位、企业与题库规划面试，再根据实际回答继续追问，最后生成逐题点评、参考答案与成长记录。
 > L18: 系统由 **Multi-Agent 面试引擎**组织流程，以 **GraphRAG** 提供原题和项目场景，以 **Trace Graph** 积累真实采用的追问模式。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "30bef100w/interview-agent 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 25
+    line [18, 24]
+```
+
+2026-12-04 18 → 2026-12-05 24（+6）
 
 
 ---

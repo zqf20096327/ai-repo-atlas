@@ -1,6 +1,6 @@
 # BetterAgeVerify/BetterAgeVerify
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/BetterAgeVerify/BetterAgeVerify) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/BetterAgeVerify/BetterAgeVerify) · 组织维护
 
 **本地运行的人脸年龄估计与验证系统，面向儿童安全场景**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BetterAgeVerify/BetterAgeVerify 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 12 --> 18
-    line [15, 16, 13, 17, 17]
+    title "BetterAgeVerify/BetterAgeVerify 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 12 --> 19
+    line [16, 13, 17, 18]
 ```
 
-2026-11-01 15 → 2026-12-04 17（+2）
+2026-11-02 16 → 2026-12-05 18（+2）
 
 
 ---

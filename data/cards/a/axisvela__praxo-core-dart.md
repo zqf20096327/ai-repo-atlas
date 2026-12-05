@@ -1,6 +1,6 @@
 # axisvela/praxo-core-dart
 
-⭐ 4 · Dart · MIT · 推送 2026-12-02 · [GitHub](https://github.com/axisvela/praxo-core-dart) · [官网](https://axisvela.github.io/praxo-core/languages/dart/) · 组织维护
+⭐ 4 · Dart · MIT · 推送 2026-12-04 · [GitHub](https://github.com/axisvela/praxo-core-dart) · [官网](https://axisvela.github.io/praxo-core/languages/dart/) · 组织维护
 
 **Dart 嵌入式 AI agent 框架：工具调度、策略钩子与检查点**
 
@@ -47,12 +47,12 @@ PRAXO-CORE 的 Dart 实现，是一个可嵌入进程内运行的 agent 框架�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-dart 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-23 3 → 2026-12-04 4（+1）
+2026-11-23 3 → 2026-12-05 4（+1）
 
 
 ---

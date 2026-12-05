@@ -1,10 +1,10 @@
 # fainir/most-capable-agent-system-prompt
 
-⭐ 893 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
+⭐ 895 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
 
-**粘贴给编码代理的系统提示词，让它搭建自我改进的代理系统**
+**让编码 Agent 自建自我改进 Agent 系统的系统提示词**
 
-一个可复制粘贴的系统提示词文本（MIT 许可），面向使用 Claude Code、Codex、Cursor 等编码代理的用户。提示词指示代理搭建包含任务图、验证、文件记忆（AGENTS.md/plan.md/tasks.md 等）、评估与自我改进循环的代理系统，支持包裹现有代理（harness-wrapper 模式）或基于 agent SDK 从零构建两种路径。README 提供 curl 命令复制提示词、三种使用方式（首条消息/系统提示词/指令文件），并链接大量示例任务与作者的其他产品页面。
+一份 MIT 许可、可复制粘贴的系统提示词（约 108 KiB），面向 Claude Code、Codex、Cursor 等编码 Agent 的使用者。粘贴后指示 Agent 检查工作区、搭建文件型项目操作系统（AGENTS.md/plan.md/tasks.md 等）、构建任务图、验证、记忆、eval 与自我改进闭环，支持包裹现有 Agent 的 harness 模式或基于 Agent SDK 的原生运行时模式。README 另含终端复制命令、首条消息/系统提示词/指令文件三种用法，并链接作者的其他产品（agent-harness、Plainer、Betterloop 等）与多个验证练习。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 单文件提示词，curl 命令一键复制到剪贴板
-- 三种接入方式：首条消息、系统提示词、CLAUDE.md/AGENTS.md 指令文件
-- harness-wrapper 与 native runtime 两种实现路径可选
-- 文件化项目协议使任何兼容代理可从文件夹续接工作
+- 单文件系统提示词，通过终端 curl 命令复制
+- BUILD ORDER 规定的任务图、验证、文件记忆、eval 与自我改进闭环
+- 支持 harness-wrapper 与 native runtime 两种实现模式
+- 兼容 Claude Code、Codex、Cursor、OpenHands 等多种 Agent
 
 ## 适用场景
 
-- 让编码代理为团队搭建带验证与记忆的任务系统
-- 在空仓库中快速引导代理开始长期项目
-- 为多月的软件工程或数据分析工作建立可复用代理运行时
+- 让编码 Agent 搭建可跨会话延续的任务系统
+- 为长期项目建立文件化的记忆与验证流程
+- 在现有编码 Agent 外包裹控制面与 eval 机制
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A copy-paste system prompt for people who use coding agents like Claude Code, Codex, or Cursor: paste it in, and you
 > L7: Left alone, most agent sessions forget everything between runs, call work done without checking it, and stall once a
-> L57: 1. Copy the prompt: use the copy button on the code block under The Prompt, or the terminal command below.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fainir/most-capable-agent-system-prompt 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 878 --> 894
-    line [879, 880, 881, 885, 887, 888, 889, 890, 889, 890, 891, 893]
+    title "fainir/most-capable-agent-system-prompt 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 878 --> 896
+    line [879, 880, 881, 885, 887, 888, 889, 890, 889, 890, 891, 893, 895]
 ```
 
-2026-10-30 879 → 2026-12-04 893（+14）
+2026-10-31 879 → 2026-12-05 895（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e3929f621f74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d1bcfc72355e` · [字段定义](../../DATASET.md)*

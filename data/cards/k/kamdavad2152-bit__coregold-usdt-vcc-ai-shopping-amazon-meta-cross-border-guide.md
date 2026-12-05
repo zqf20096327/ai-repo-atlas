@@ -1,6 +1,6 @@
 # kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide
 
-⭐ 75 · 推送 2026-11-28 · [GitHub](https://github.com/kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 82 · 推送 2026-11-28 · [GitHub](https://github.com/kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境卖家与买家的 CoreGold 虚拟卡开卡使用教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 9 --> 81
-    line [15, 30, 61, 75]
+    title "kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 88
+    line [15, 30, 61, 75, 82]
 ```
 
-2026-11-29 15 → 2026-12-04 75（+60）
+2026-11-29 15 → 2026-12-05 82（+67）
 
 
 ---

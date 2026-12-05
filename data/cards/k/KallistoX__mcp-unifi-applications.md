@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KallistoX/mcp-unifi-applications 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
+    title "KallistoX/mcp-unifi-applications 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-04", "2026-12-05"]
     y-axis "stars" 39 --> 43
-    line [40, 41, 42]
+    line [40, 41, 42, 42]
 ```
 
-2026-11-01 40 → 2026-12-04 42（+2）
+2026-11-02 40 → 2026-12-05 42（+2）
 
 
 ---

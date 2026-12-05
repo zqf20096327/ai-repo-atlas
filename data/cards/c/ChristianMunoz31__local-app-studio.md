@@ -40,6 +40,18 @@
 > L3: Local App Studio is a Windows desktop app for making small desktop apps from a set of ready-made parts. You design p
 > L5: Under the hood it is a Tauri v2 shell around a Node (Express) server and a React and Vite UI. The optional built-in 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChristianMunoz31/local-app-studio 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e77b6e3fc348` · [字段定义](../../DATASET.md)*

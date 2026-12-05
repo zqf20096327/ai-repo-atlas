@@ -1,6 +1,6 @@
 # CCharlie-xiu/aoci-wuch
 
-⭐ 113 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/aoci-wuch) · [官网](https://skill.wuch-ai.net/) · 个人维护 · 中文 README
+⭐ 112 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/aoci-wuch) · [官网](https://skill.wuch-ai.net/) · 个人维护 · 中文 README
 
 **面向 AI 编码 agent 的任务优先技能库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CCharlie-xiu/aoci-wuch 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-23", "2026-12-04"]
+    title "CCharlie-xiu/aoci-wuch 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-23", "2026-12-05"]
     y-axis "stars" 0 --> 124
-    line [74, 83, 10, 107, 112, 113, 114, 113, 113]
+    line [83, 10, 107, 112, 113, 114, 113, 112]
 ```
 
-2026-11-01 74 → 2026-12-04 113（+39）
+2026-11-02 83 → 2026-12-05 112（+29）
 
 
 ---

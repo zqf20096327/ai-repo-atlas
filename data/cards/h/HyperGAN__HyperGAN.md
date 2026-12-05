@@ -1,10 +1,10 @@
 # HyperGAN/HyperGAN
 
-⭐ 1,181 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
+⭐ 1,181 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HyperGAN/HyperGAN) · [官网](https://hypergan.github.io/HyperGAN/) · 组织维护
 
-**面向开发者的 GAN 训练框架：TOML 配方训练、跟踪、导出生成模型**
+**基于 TOML 配方训练生成式 GAN 模型的 Python 框架**
 
-HyperGAN 以 PyPI 包分发，从声明式 hypergan-model/1 TOML 配方训练生成对抗模型，内置 HNDL 神经图与 ParticleGAN 训练机制。提供 Docker 风格 CLI（train/ps/validate/sample/gc 等）与惰性加载的类型化 Python API，训练运行记录于全局注册表并以 Web Observatory 实时查看；训练好的 EMA 生成器可导出为 .pt、pt2、onnx、safetensors 四种独立部署格式。支持 NCCL 多 GPU 训练，多主机训练标注为实验性。需 Python 3.11+，训练需安装 torch>=2.6。
+HyperGAN 以声明式 hypergan-model/1 TOML 配方定义生成模型，通过 CLI 或带类型的 Python API 训练 GAN，支持从图像文件夹自动推断分辨率与颜色模式并生成配置。训练过程可在本地 Web Observatory 实时查看学习曲线与指标，运行记录以全局注册表管理（Docker 风格的运行命名与控制命令）。支持多 GPU NCCL 训练，可导出 EMA 生成器为 .pt/pt2/onnx/safetensors 四种格式用于部署。CPU 可运行轻量命令与 toy 模板，图像训练需 GPU。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ HyperGAN 以 PyPI 包分发，从声明式 hypergan-model/1 TOML 配方训练生
 
 ## 能力要点
 
-- TOML 声明式配方定义与结构校验（hypergan new/validate）
-- Docker 风格运行管理：Run ID、slug、标签、全局注册表与运行对比
-- 导出 EMA 生成器为 bundle/pt2/onnx/safetensors 四种格式
-- 本地 Web Observatory 实时学习曲线与 REST/SSE API
+- 声明式 TOML 配方与 hypergan new 自动 scaffold/校验流程
+- CLI 与 Python API 双入口，运行全局注册表管理（ps/tag/compare/gc）
+- EMA 生成器导出为 bundle/.pt/.pt2/onnx/safetensors 四种格式
+- 单主机多 GPU NCCL 训练与 Web 实时观测面板
 
 ## 适用场景
 
-- 从图片文件夹自动生成适配分辨率的 GAN 项目并训练
-- 多 GPU 环境下训练并跟踪 CIFAR 等基准实验
-- 将训练好的生成器导出为独立格式部署到服务端
-- 通过浏览器实时查看训练进度与指标曲线
+- 从自己的图像文件夹训练生成模型并导出部署
+- 用 CLI 管理多次训练运行的对比、标记与恢复
+- 在本地浏览器实时监控训练曲线与 GPU 占用
 
 ## 场景标签
 
-`模型训练` `图像生成` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: **Train generative models. Follow their progress. Export the result.**
-> L18: HyperGAN 2.2.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
+> L18: HyperGAN 2.3.0 trains generative models from declarative `hypergan-model/1` TOML recipes using HNDL neural graphs a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HyperGAN/HyperGAN 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-20", "2026-12-05"]
     y-axis "stars" 1180 --> 1184
     line [1183, 1181, 1181]
 ```
 
-2026-11-01 1,183 → 2026-12-04 1,181（-2）
+2026-11-02 1,183 → 2026-12-05 1,181（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `9beb1889f7a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `326f3f78938d` · [字段定义](../../DATASET.md)*

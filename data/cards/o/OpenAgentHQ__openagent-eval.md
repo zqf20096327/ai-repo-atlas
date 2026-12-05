@@ -1,6 +1,6 @@
 # OpenAgentHQ/openagent-eval
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/OpenAgentHQ/openagent-eval) · [官网](https://openagenthq.github.io/openagent-eval/) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/OpenAgentHQ/openagent-eval) · [官网](https://openagenthq.github.io/openagent-eval/) · 组织维护
 
 **本地优先的 RAG 与 AI Agent 评测框架，CLI + SDK**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenAgentHQ/openagent-eval 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "OpenAgentHQ/openagent-eval 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-01 16 → 2026-12-04 17（+1）
+2026-11-02 16 → 2026-12-05 17（+1）
 
 
 ---

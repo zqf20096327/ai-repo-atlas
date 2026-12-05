@@ -1,6 +1,6 @@
 # Mra1k3r0/nimji
 
-⭐ 11 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/Mra1k3r0/nimji) · [官网](https://deepwiki.com/Mra1k3r0/nimji) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/Mra1k3r0/nimji) · [官网](https://deepwiki.com/Mra1k3r0/nimji) · 个人维护
 
 **给开发者直连 Gemini 网页端点的 TS 客户端与终端 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mra1k3r0/nimji 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [12, 11, 10]
 ```
 
-2026-11-27 12 → 2026-12-04 11（-1）
+2026-11-27 12 → 2026-12-05 10（-2）
 
 
 ---

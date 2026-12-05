@@ -1,6 +1,6 @@
 # khangbuiquoc203/vicecut
 
-⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护
 
 **自托管工具：AI 从越南语 GTA VI 直播中剪出带字幕的短视频**
 
@@ -40,6 +40,18 @@ ViceCut 是一个自托管的开源流水线：跟踪用户关注的越南语 GT
 > L23: ViceCut watches the Vietnamese GTA 6 (GTA VI) scene for you. It finds the moments worth sharing in the
 > L56: - 🧠 **AI picks, trims and writes:** Whisper transcribes, a local LLM (Ollama) trims each clip to the moment,
 > L61: - ✅ **You stay in control:** every clip waits for your review (keyboard shortcuts, undo, "next clip"), you
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khangbuiquoc203/vicecut 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-04 11 → 2026-12-05 14（+3）
 
 
 ---

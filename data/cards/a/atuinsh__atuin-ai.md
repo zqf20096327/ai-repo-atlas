@@ -1,6 +1,6 @@
 # atuinsh/atuin-ai
 
-⭐ 105 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/atuinsh/atuin-ai) · 组织维护
+⭐ 107 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/atuinsh/atuin-ai) · 组织维护
 
 **自托管终端优先的 shell AI agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "atuinsh/atuin-ai 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 101 --> 106
-    line [102, 105]
+    title "atuinsh/atuin-ai 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 101 --> 108
+    line [102, 105, 107]
 ```
 
-2026-12-03 102 → 2026-12-04 105（+3）
+2026-12-03 102 → 2026-12-05 107（+5）
 
 
 ---

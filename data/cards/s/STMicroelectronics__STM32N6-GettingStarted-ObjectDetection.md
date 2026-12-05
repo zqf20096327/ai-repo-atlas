@@ -1,6 +1,6 @@
 # STMicroelectronics/STM32N6-GettingStarted-ObjectDetection
 
-⭐ 29 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/STM32N6-GettingStarted-ObjectDetection) · 组织维护
+⭐ 30 · C · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/STMicroelectronics/STM32N6-GettingStarted-ObjectDetection) · 组织维护
 
 **STM32N6 微控制器上的实时目标检测示例工程**
 
@@ -45,12 +45,12 @@ ST 官方提供的 STM32N6 嵌入式目标检测应用包：在 NPU 上运行 ST
 ```mermaid
 xychart-beta
     title "STMicroelectronics/STM32N6-GettingStarted-ObjectDetection 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-01 29 → 2026-12-04 29（+0）
+2026-11-02 29 → 2026-12-05 30（+1）
 
 
 ---

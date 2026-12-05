@@ -1,6 +1,6 @@
 # Kinds-of-Intelligence-CFI/animal-ai
 
-⭐ 106 · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Kinds-of-Intelligence-CFI/animal-ai) · [官网](https://sites.google.com/csah.cam.ac.uk/animalai/) · 组织维护
+⭐ 106 · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Kinds-of-Intelligence-CFI/animal-ai) · [官网](https://sites.google.com/csah.cam.ac.uk/animalai/) · 组织维护
 
 **Unity 仿真实验环境：供人与 AI 做跨物种认知测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kinds-of-Intelligence-CFI/animal-ai 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-05"]
     y-axis "stars" 103 --> 107
     line [105, 104, 105, 106, 106]
 ```
 
-2026-11-01 105 → 2026-12-04 106（+1）
+2026-11-02 105 → 2026-12-05 106（+1）
 
 
 ---

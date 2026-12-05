@@ -1,6 +1,6 @@
 # Scottcjn/shaprai
 
-⭐ 73 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Scottcjn/shaprai) · [官网](https://rustchain.org) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Scottcjn/shaprai) · [官网](https://rustchain.org) · 组织维护
 
 **Agent 生命周期管理平台：将原始模型训练并约束为可治理 agent**
 
@@ -46,12 +46,12 @@ Elyan Labs 开源的 agent 生命周期管理平台：从模板创建 agent，�
 ```mermaid
 xychart-beta
     title "Scottcjn/shaprai 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 72 --> 78
-    line [77, 76, 75, 74, 73, 73]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 71 --> 78
+    line [77, 76, 75, 74, 73, 72]
 ```
 
-2026-10-30 77 → 2026-12-04 73（-4）
+2026-10-31 77 → 2026-12-05 72（-5）
 
 
 ---

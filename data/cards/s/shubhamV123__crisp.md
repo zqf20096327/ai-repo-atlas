@@ -1,6 +1,6 @@
 # shubhamV123/crisp
 
-⭐ 24 · Shell · MIT · 推送 2026-05-21 · [GitHub](https://github.com/shubhamV123/crisp) · 个人维护
+⭐ 25 · Shell · MIT · 推送 2026-05-21 · [GitHub](https://github.com/shubhamV123/crisp) · 个人维护
 
 **AI agent 的简洁输出技能：减少回复冗词但保留技术细节**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shubhamV123/crisp 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 19 --> 25
-    line [20, 22, 23, 24, 24]
+    x-axis ["2026-11-02", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 19 --> 26
+    line [20, 22, 23, 24, 25]
 ```
 
-2026-11-01 20 → 2026-12-04 24（+4）
+2026-11-02 20 → 2026-12-05 25（+5）
 
 
 ---

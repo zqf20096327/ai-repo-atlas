@@ -1,6 +1,6 @@
 # catzoidhub/DevCatz
 
-⭐ 26 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/catzoidhub/DevCatz) · [官网](https://catzoid.com/devcatz) · 个人维护
+⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/catzoidhub/DevCatz) · [官网](https://catzoid.com/devcatz) · 个人维护
 
 **macOS/Windows/Linux 本地开发环境应用：自动识别技术栈并一站管理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "catzoidhub/DevCatz 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 10 --> 27
-    line [11, 14, 15, 17, 20, 22, 23, 25, 26]
+    title "catzoidhub/DevCatz 星数(近 10 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 28
+    line [11, 14, 15, 17, 20, 22, 23, 25, 26, 27]
 ```
 
-2026-11-08 11 → 2026-12-04 26（+15）
+2026-11-08 11 → 2026-12-05 27（+16）
 
 
 ---

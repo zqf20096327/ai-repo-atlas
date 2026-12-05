@@ -1,6 +1,6 @@
 # Scottcjn/llama-cpp-tigerleopard
 
-⭐ 67 · C++ · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Scottcjn/llama-cpp-tigerleopard) · [官网](https://rustchain.org) · 个人维护
+⭐ 67 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Scottcjn/llama-cpp-tigerleopard) · [官网](https://rustchain.org) · 个人维护
 
 **在 Mac OS X Tiger/Leopard 的 PowerPC G4/G5 上运行 llama.cpp 推理的移植**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/llama-cpp-tigerleopard 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-28", "2026-12-05"]
     y-axis "stars" 66 --> 71
     line [70, 68, 67, 67]
 ```
 
-2026-10-30 70 → 2026-12-04 67（-3）
+2026-10-31 70 → 2026-12-05 67（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # apljacob/travel-agent
 
-⭐ 15 · NOASSERTION · 推送 2026-05-05 · [GitHub](https://github.com/apljacob/travel-agent) · [官网](https://github.com/apljacob/travel-agent) · 个人维护
+⭐ 16 · NOASSERTION · 推送 2026-05-05 · [GitHub](https://github.com/apljacob/travel-agent) · [官网](https://github.com/apljacob/travel-agent) · 个人维护
 
 **把 Claude 变成旅行规划师的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apljacob/travel-agent 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-21", "2026-11-22", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-01 12 → 2026-12-04 15（+3）
+2026-11-02 12 → 2026-12-05 16（+4）
 
 
 ---

@@ -40,6 +40,18 @@
 > L13: This library allows you to generate texts using these methods, and simulate these kind of attacks on your machine l
 > L35: **1) For data-set augmentation:** In order to prepare for these attacks in the wild, an obvious method is to train 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "airbnb/artificial-adversary 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 401 --> 403
+    line [402, 402]
+```
+
+2026-12-04 402 → 2026-12-05 402（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8a40cf483080` · [字段定义](../../DATASET.md)*

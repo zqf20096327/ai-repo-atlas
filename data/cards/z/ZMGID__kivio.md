@@ -1,6 +1,6 @@
 # ZMGID/kivio
 
-⭐ 589 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ZMGID/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
+⭐ 593 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ZMGID/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
 
 **本地多 CLI 编排工作台：统一调度编码代理并内置 Rust Agent**
 
@@ -40,6 +40,18 @@
 
 > L32: ## 1. 本地多 CLI 接入与跨代理编排
 > L49: 除编排外部 CLI 代理外，Kivio 内置自研纯 Rust 引擎 `kivio-agent-sdk`。直接使用 API Key、中转服务或本地模型（Ollama / vLLM / LM Studio）时，内置运行时的工具循环与最
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZMGID/kivio 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 588 --> 594
+    line [589, 593]
+```
+
+2026-12-04 589 → 2026-12-05 593（+4）
 
 
 ---

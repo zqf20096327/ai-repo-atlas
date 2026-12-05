@@ -1,6 +1,6 @@
 # rahulsjha/BeastAI
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/rahulsjha/BeastAI) · 个人维护
+⭐ 4 · TypeScript · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/rahulsjha/BeastAI) · 个人维护
 
 **macOS 面试 AI 副驾：读屏/听会并即时作答**
 
@@ -41,6 +41,18 @@
 > L7:  An always-on-top AI assistant that reads the question on your screen or hears it in the meeting — and answers in se
 > L9:  Free and open source — an alternative to paid interview copilots. Bring your own free Groq key; Code and Debug run 
 > L110: |**Concept · Full**|Definition · use case · diagram · example|Groq `gpt-oss-120b`|1–3 s|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rahulsjha/BeastAI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-04 3 → 2026-12-05 4（+1）
 
 
 ---

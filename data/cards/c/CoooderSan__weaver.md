@@ -41,6 +41,18 @@ Weaver 是一个自托管的 agent 控制平面（Java + PostgreSQL + Node），
 > L15: Weaver owns agent metadata, immutable agent versions, deployments, runs, audit, and the external
 > L16: invocation API, and delegates model execution to a runtime behind a narrow adapter port — today a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CoooderSan/weaver 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-04 7 → 2026-12-05 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f849c160dceb` · [字段定义](../../DATASET.md)*

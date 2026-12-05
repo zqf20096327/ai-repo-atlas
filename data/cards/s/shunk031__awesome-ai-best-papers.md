@@ -1,6 +1,6 @@
 # shunk031/awesome-ai-best-papers
 
-⭐ 59 · Python · CC0-1.0 · 推送 2026-10-08 · [GitHub](https://github.com/shunk031/awesome-ai-best-papers) · 个人维护
+⭐ 60 · Python · CC0-1.0 · 推送 2026-10-08 · [GitHub](https://github.com/shunk031/awesome-ai-best-papers) · 个人维护
 
 **AI/CV/NLP/ML 顶会最佳论文策展清单（含标注数据）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shunk031/awesome-ai-best-papers 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-01 59 → 2026-12-04 59（+0）
+2026-11-02 59 → 2026-12-05 60（+1）
 
 
 ---

@@ -41,6 +41,18 @@ Python 包，用于单变量或多变量结果的多块偏最小二乘（PLS/MB-
 > L24: using the commonly known Scikit-learn API and its model selection
 > L47: Use the mbpls package for Partial Least Squares (PLS) prediction modeling
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DTUComputeStatisticsAndDataAnalysis/MBPLS 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-04 33 → 2026-12-05 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `665377a26472` · [字段定义](../../DATASET.md)*

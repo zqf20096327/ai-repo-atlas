@@ -1,6 +1,6 @@
 # Aravinda89/Retrieval-Augmented-Generation-RAG
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Aravinda89/Retrieval-Augmented-Generation-RAG) · 个人维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Aravinda89/Retrieval-Augmented-Generation-RAG) · 个人维护
 
 **deeplearning.ai RAG 课程的学习笔记与代码仓库**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "Aravinda89/Retrieval-Augmented-Generation-RAG 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-18", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-01 13 → 2026-12-04 15（+2）
+2026-11-02 13 → 2026-12-05 16（+3）
 
 
 ---

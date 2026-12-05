@@ -1,6 +1,6 @@
 # ProjectNeura/LEADS
 
-⭐ 274 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/ProjectNeura/LEADS) · [官网](https://leads.projectneura.org) · 组织维护
+⭐ 275 · Python · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/ProjectNeura/LEADS) · [官网](https://leads.projectneura.org) · 组织维护
 
 **面向赛车的轻量嵌入式辅助驾驶系统：仪表、控制与数据分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ProjectNeura/LEADS 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 271 --> 275
-    line [272, 273, 274, 274]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 271 --> 276
+    line [272, 273, 274, 275]
 ```
 
-2026-11-01 272 → 2026-12-04 274（+2）
+2026-11-02 272 → 2026-12-05 275（+3）
 
 
 ---

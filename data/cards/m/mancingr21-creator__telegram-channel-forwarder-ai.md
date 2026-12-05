@@ -1,6 +1,6 @@
 # mancingr21-creator/telegram-channel-forwarder-ai
 
-⭐ 163 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mancingr21-creator/telegram-channel-forwarder-ai) · 个人维护
+⭐ 163 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mancingr21-creator/telegram-channel-forwarder-ai) · 个人维护
 
 **Windows 用户的 Telegram 频道转发工具，带 AI 改写**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mancingr21-creator/telegram-channel-forwarder-ai 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05"]
     y-axis "stars" 0 --> 230
     line [19, 211, 163, 163]
 ```
 
-2026-11-28 19 → 2026-12-04 163（+144）
+2026-11-28 19 → 2026-12-05 163（+144）
 
 
 ---

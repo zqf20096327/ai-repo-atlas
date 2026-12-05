@@ -41,6 +41,18 @@
 > L9: AI coding agents do their best work in codebases that are small, predictable, and explicit. Agentic WP removes the t
 > L83: 4. Open the theme folder in your AI coding CLI of choice and start asking for changes.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kevinlearynet/agentic-wp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
+```
+
+2026-12-04 45 → 2026-12-05 45（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `694dde1749b2` · [字段定义](../../DATASET.md)*

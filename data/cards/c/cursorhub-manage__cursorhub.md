@@ -1,6 +1,6 @@
 # cursorhub-manage/cursorhub
 
-⭐ 10 · 推送 2025-12-08 · [GitHub](https://github.com/cursorhub-manage/cursorhub) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Cursor AI 编辑器的多账号切换与机器 ID 重置工具**
 

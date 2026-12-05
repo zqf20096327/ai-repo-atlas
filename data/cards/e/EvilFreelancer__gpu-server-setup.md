@@ -1,6 +1,6 @@
 # EvilFreelancer/gpu-server-setup
 
-⭐ 15 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/EvilFreelancer/gpu-server-setup) · [官网](https://github.com/EvilFreelancer/rpa-skills) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/EvilFreelancer/gpu-server-setup) · [官网](https://github.com/EvilFreelancer/rpa-skills) · 个人维护 · 中文 README
 
 **为 agent 提供的 NVIDIA/Intel GPU Linux 服务器部署技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EvilFreelancer/gpu-server-setup 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 13 --> 17
+    line [15, 14, 15, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

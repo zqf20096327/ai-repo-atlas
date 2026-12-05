@@ -1,6 +1,6 @@
 # dedene/Inkling-2-Mini-DGX-Spark
 
-⭐ 11 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/dedene/Inkling-2-Mini-DGX-Spark) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/dedene/Inkling-2-Mini-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上用 vLLM 部署 Inkling 2 Mini 的 Docker Compose 配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dedene/Inkling-2-Mini-DGX-Spark 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 10, 11, 11]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 10, 11, 12]
 ```
 
-2026-11-26 7 → 2026-12-04 11（+4）
+2026-11-26 7 → 2026-12-05 12（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # mindspore-ai/akg
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mindspore-ai/akg) · [官网](https://gitee.com/mindspore/akg) · 组织维护 · 中文 README
+⭐ 269 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/mindspore-ai/akg) · [官网](https://gitee.com/mindspore/akg) · 组织维护 · 中文 README
 
 **深度学习算子自动生成与融合的编译器，面向 MindSpore 生态**
 
@@ -45,12 +45,12 @@ AKG 是深度学习编译器，对神经网络算子进行优化并提供特定�
 ```mermaid
 xychart-beta
     title "mindspore-ai/akg 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-12-05"]
     y-axis "stars" 262 --> 270
     line [264, 263, 266, 268, 269, 269]
 ```
 
-2026-11-01 264 → 2026-12-04 269（+5）
+2026-11-02 264 → 2026-12-05 269（+5）
 
 
 ---

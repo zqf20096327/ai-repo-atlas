@@ -1,6 +1,6 @@
 # Mats2208/qwen-image-local
 
-⭐ 18 · Rust · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/Mats2208/qwen-image-local) · [官网](https://mats2208.github.io/qwen-image-local/) · 个人维护
+⭐ 19 · Rust · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/Mats2208/qwen-image-local) · [官网](https://mats2208.github.io/qwen-image-local/) · 个人维护
 
 **在小显存 GPU 上本地运行 Qwen-Image-2.1 的文生图与修图应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mats2208/qwen-image-local 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 9 --> 19
-    line [12, 10, 12, 13, 14, 15, 16, 18]
+    title "Mats2208/qwen-image-local 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 20
+    line [12, 10, 12, 13, 14, 15, 16, 18, 19]
 ```
 
-2026-11-01 12 → 2026-12-04 18（+6）
+2026-11-02 12 → 2026-12-05 19（+7）
 
 
 ---

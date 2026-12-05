@@ -1,6 +1,6 @@
 # emgiezet/llmwiki
 
-⭐ 12 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/emgiezet/llmwiki) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/emgiezet/llmwiki) · 个人维护
 
 **把代码库生成 LLM 维护的 markdown wiki，供 AI agent 经 MCP 读取**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emgiezet/llmwiki 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # symgraph/BinAssist
 
-⭐ 72 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/symgraph/BinAssist) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/symgraph/BinAssist) · 个人维护
 
 **Binary Ninja 的 LLM 逆向分析插件：函数解释、重命名建议与语义图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "symgraph/BinAssist 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-29", "2026-12-05"]
     y-axis "stars" 67 --> 73
     line [68, 69, 70, 71, 72, 72]
 ```
 
-2026-11-01 68 → 2026-12-04 72（+4）
+2026-11-02 68 → 2026-12-05 72（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # oxgeneral/agentmem
 
-⭐ 10 · Python · MIT · 推送 2026-02-28 · [GitHub](https://github.com/oxgeneral/agentmem) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-02-28 · [GitHub](https://github.com/oxgeneral/agentmem) · 个人维护
 
 **给 AI agent 提供单文件 SQLite 持久记忆的 Python 库与 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "oxgeneral/agentmem 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-04 10（+0）
+2026-11-26 10 → 2026-12-05 11（+1）
 
 
 ---

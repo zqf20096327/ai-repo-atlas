@@ -46,12 +46,12 @@ MathWorks 官方 MATLAB 示例项目，演示用强化学习训练股票交易�
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/reinforcement_learning_financial_trading 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 183 --> 186
     line [184, 185, 185]
 ```
 
-2026-11-01 184 → 2026-12-04 185（+1）
+2026-11-02 184 → 2026-12-05 185（+1）
 
 
 ---

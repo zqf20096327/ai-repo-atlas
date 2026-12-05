@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-cpp
 
-⭐ 53 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/milvus-io/milvus-sdk-cpp) · 组织维护
+⭐ 53 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/milvus-io/milvus-sdk-cpp) · 组织维护
 
 **Milvus 向量数据库的 C++ 客户端 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-sdk-cpp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-01 53 → 2026-12-04 53（+0）
+2026-11-02 53 → 2026-12-05 53（+0）
 
 
 ---

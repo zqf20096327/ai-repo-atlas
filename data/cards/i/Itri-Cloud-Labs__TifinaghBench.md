@@ -1,6 +1,6 @@
 # Itri-Cloud-Labs/TifinaghBench
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Itri-Cloud-Labs/TifinaghBench) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用编程 Agent 测评 LLM 提夫纳尔文阿马齐格语词汇的基准**
 
@@ -11,7 +11,7 @@ tifinagh-bench 以约 27,000 条词典条目向 LLM 提出三语（摩洛哥标�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

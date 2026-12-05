@@ -1,10 +1,10 @@
 # crmne/ruby_llm
 
-⭐ 4,527 · Ruby · MIT · 推送 2026-12-03 · [GitHub](https://github.com/crmne/ruby_llm) · [官网](https://rubyllm.com/) · 个人维护
+⭐ 4,532 · Ruby · MIT · 推送 2026-12-04 · [GitHub](https://github.com/crmne/ruby_llm) · [官网](https://rubyllm.com/) · 个人维护
 
-**Ruby 生态的统一 AI 框架：一套 API 接入 23 家模型提供商**
+**Ruby 开发者的统一 AI 框架：一套 API 接入多家模型**
 
-面向 Ruby/Rails 开发者的 AI 框架，提供对话、流式输出、多模态附件、工具调用、Agent、评估（Evaluation）、图像/视频生成、转录、OCR、嵌入与重排等能力，均通过统一 API 调用。支持 23 家提供商并兼容 OpenAI 兼容端点，可在托管与本地提供商间切换。Rails 集成提供 Active Record 持久化、Hotwire 流式与生成器；附带成本追踪与 OpenTelemetry 观测。通过 RubyGems 安装（bundle add ruby_llm），当前版本 2.2.3。
+面向 Ruby/Rails 开发者的 AI 框架，将模型调用、工具、Agent、评测与 Rails 约定整合在同一 API 下。提供对话与流式响应、图片/视频/语音/OCR 生成与转录、嵌入、重排序、内容审核、结构化输出等操作；通过 Active Record 持久化会话并用 Hotwire 流式输出，生成器可生成聊天界面；支持数据集驱动的 Agent 评测与成本追踪。声明接入 23 个提供商及任意 OpenAI 兼容端点，通过 bundle 安装，MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 统一 API 接入 23 家提供商，含本地 Ollama 与 OpenAI 兼容端点
-- 工具调用、Agent、多 Agent 工作流与 MCP 服务器集成
-- 内置评估框架：数据集 + 模型评审 + Ruby 断言，可从 RSpec/Rake 运行
-- Rails 集成：acts_as_chat 持久化、Hotwire 流式、生成器一键搭建聊天 UI
+- chat.ask / paint / animate / transcribe / embed / rerank / moderate / ocr 等统一 API
+- 23 个提供商与任意 OpenAI 兼容 API，同一套调用方式
+- RubyLLM::Tool / Agent / Evaluation / Judge 支持工具调用、Agent 与评测
+- Rails 集成：Active Record 持久化、Hotwire 流式、生成器与成本/OTel 观测
 
 ## 适用场景
 
-- 在 Rails 应用中快速加入对话式 AI 功能并持久化会话
-- 在多家模型提供商之间切换而无需改写应用代码
-- 为业务构建带工具调用与人工审批的 Agent
-- 用评估数据集对比不同模型对业务问题的回答质量
+- 在 Rails 应用中为业务加聊天、文件问答与图片生成功能
+- 用 Ruby 方法定义工具让模型调用，构建可复用 Agent
+- 用数据集与断言对 Agent 做回归评测并追踪成本
 
 ## 场景标签
 
-`Agent 框架` `模型评测` · 领域:Agent 开发
+`Agent 框架` `模型评测` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  The Ruby AI framework
-> L40: More than a client for model APIs. RubyLLM gives your application the conventions, the runtime, and every piece in 
-> L87: * **Providers:** OpenAI, Azure, xAI, Anthropic, Gemini, VertexAI, Bedrock, Cohere, DeepSeek, Hetzner, Meta, MiniMax
+> L5:  Build AI features the Ruby way: models, tools, agents, evaluations, and Rails conventions, designed together, with 
+> L36: RubyLLM gives you one framework for all of them. The same `chat.ask` works with GPT, Claude, Gemini, or a model on 
+> L217: More than a client for model APIs. RubyLLM gives your application the conventions, the runtime, and every piece in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "crmne/ruby_llm 星数(近 18 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 4479 --> 4531
-    line [4490, 4483, 4498, 4500, 4504, 4505, 4509, 4512, 4514, 4515, 4517, 4520, 4521, 4522, 4524, 4525, 4526, 4527]
+    title "crmne/ruby_llm 星数(近 19 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4479 --> 4536
+    line [4490, 4483, 4498, 4500, 4504, 4505, 4509, 4512, 4514, 4515, 4517, 4520, 4521, 4522, 4524, 4525, 4526, 4527, 4532]
 ```
 
-2026-11-01 4,490 → 2026-12-04 4,527（+37）
+2026-11-02 4,490 → 2026-12-05 4,532（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `a867c94aca64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6aebe67845d0` · [字段定义](../../DATASET.md)*

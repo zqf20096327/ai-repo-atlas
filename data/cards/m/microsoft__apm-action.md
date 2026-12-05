@@ -1,6 +1,6 @@
 # microsoft/apm-action
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/apm-action) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/apm-action) · 组织维护
 
 **GitHub Action：安装 APM 并把 agent 资产部署进 CI 流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/apm-action 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-11-19", "2026-11-30", "2026-12-05"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-10-31 21 → 2026-12-04 23（+2）
+2026-11-01 21 → 2026-12-05 23（+2）
 
 
 ---

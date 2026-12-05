@@ -1,6 +1,6 @@
 # CjBloodZ/sd-webui-creative-prompt-enhancer
 
-⭐ 3 · Python · 推送 2026-11-28 · [GitHub](https://github.com/CjBloodZ/sd-webui-creative-prompt-enhancer) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CjBloodZ/sd-webui-creative-prompt-enhancer) · 个人维护
 
 **SD WebUI Forge NEO 扩展：把简短提示词扩写为创意提示词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CjBloodZ/sd-webui-creative-prompt-enhancer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-04 3（+0）
+2026-12-03 3 → 2026-12-05 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # eshanized/M31A
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/eshanized/M31A) · [官网](http://eshanized.is-a.dev/M31A/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 个人维护
 
 **Rust 编写的自主编程 Agent 运行时，面向开发者自动生成与修复代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eshanized/M31A 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 9 --> 20
-    line [10, 11, 12, 15, 19]
+    title "eshanized/M31A 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 21
+    line [10, 11, 12, 15, 19, 20]
 ```
 
-2026-11-01 10 → 2026-12-04 19（+9）
+2026-11-02 10 → 2026-12-05 20（+10）
 
 
 ---

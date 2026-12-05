@@ -1,6 +1,6 @@
 # arplaboratory/STHN
 
-⭐ 88 · Jupyter Notebook · MIT · 推送 2026-05-16 · [GitHub](https://github.com/arplaboratory/STHN) · [官网](https://xjh19971.github.io/STHN/) · 组织维护
+⭐ 88 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arplaboratory/STHN) · [官网](https://xjh19971.github.io/STHN/) · 组织维护
 
 **无人机热成像对齐卫星图像的单应估计地理定位方法（RA-L 2024）**
 
@@ -46,12 +46,12 @@ RA-L 2024 论文 STHN 的官方代码库。提出基于深度单应估计的无�
 ```mermaid
 xychart-beta
     title "arplaboratory/STHN 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-01 88 → 2026-12-04 88（+0）
+2026-11-02 88 → 2026-12-05 88（+0）
 
 
 ---

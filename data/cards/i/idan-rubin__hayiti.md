@@ -41,6 +41,18 @@ hayiti 是一个行程重建与个人日志工具：用户授权 ChatGPT 通过�
 > L17: You choose which sources ChatGPT can use. With hayiti’s skill, ChatGPT pieces together where you went and in what o
 > L19: hayiti never connects directly to your bank, mailbox or photo library. Its playbook is written in Markdown, and the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "idan-rubin/hayiti 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `69a3560f59a7` · [字段定义](../../DATASET.md)*

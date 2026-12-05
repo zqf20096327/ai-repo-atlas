@@ -1,6 +1,6 @@
 # eddmann/garmin-connect-mcp
 
-⭐ 70 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/eddmann/garmin-connect-mcp) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/eddmann/garmin-connect-mcp) · 个人维护
 
 **让 LLM 通过 MCP 访问 Garmin Connect 健康与运动数据的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eddmann/garmin-connect-mcp 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 63 --> 71
-    line [66, 64, 68, 70, 70]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 63 --> 72
+    line [66, 64, 68, 70, 71]
 ```
 
-2026-11-01 66 → 2026-12-04 70（+4）
+2026-11-02 66 → 2026-12-05 71（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # mxxm-t/llmx
 
-⭐ 10 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mxxm-t/llmx) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mxxm-t/llmx) · 个人维护
 
 **在本地机器运行 LLM 的 C++ 推理运行时，多 GPU 与 OpenAI 兼容服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mxxm-t/llmx 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-23", "2026-12-04"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 10]
+    title "mxxm-t/llmx 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-10-23", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 14
+    line [3, 4, 10, 13]
 ```
 
-2026-10-18 3 → 2026-12-04 10（+7）
+2026-10-18 3 → 2026-12-05 13（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # adkit/ads-mcp
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/adkit/ads-mcp) · [官网](https://adkit.so) · 组织维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/adkit/ads-mcp) · [官网](https://adkit.so) · 组织维护
 
 **通过 MCP 让 AI agent 管理多平台广告活动的服务器**
 
@@ -46,12 +46,12 @@ Ads MCP 是一个 Model Context Protocol（MCP）服务器，托管于 mcp.adkit
 ```mermaid
 xychart-beta
     title "adkit/ads-mcp 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
     y-axis "stars" 17 --> 22
     line [19, 18, 20, 21, 21]
 ```
 
-2026-11-01 19 → 2026-12-04 21（+2）
+2026-11-02 19 → 2026-12-05 21（+2）
 
 
 ---

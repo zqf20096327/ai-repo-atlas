@@ -1,6 +1,6 @@
 # Fangcun-AI/SkillWard
 
-⭐ 147 · Python · NOASSERTION · 推送 2026-07-17 · [GitHub](https://github.com/Fangcun-AI/SkillWard) · [官网](https://skillward.fangcunleap.com/) · 组织维护 · 中文 README
+⭐ 148 · Python · NOASSERTION · 推送 2026-07-17 · [GitHub](https://github.com/Fangcun-AI/SkillWard) · [官网](https://skillward.fangcunleap.com/) · 组织维护 · 中文 README
 
 **AI Agent Skills 安全扫描器：静态+LLM+沙箱三阶段检测风险**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fangcun-AI/SkillWard 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 142 --> 148
-    line [144, 143, 145, 146, 145, 147, 147]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 142 --> 149
+    line [144, 143, 145, 146, 145, 147, 148]
 ```
 
-2026-11-01 144 → 2026-12-04 147（+3）
+2026-11-02 144 → 2026-12-05 148（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # smartboot/feat
 
-⭐ 68 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
+⭐ 68 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
 
 **面向 Java Web 开发者的服务开发框架，含 AI 模块**
 
@@ -46,12 +46,12 @@ Feat 是一个 Java Web 服务开发框架，定位类似 Vert.x 与 Spring Boot
 ```mermaid
 xychart-beta
     title "smartboot/feat 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-01 67 → 2026-12-04 68（+1）
+2026-11-02 67 → 2026-12-05 68（+1）
 
 
 ---

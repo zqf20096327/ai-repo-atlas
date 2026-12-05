@@ -1,6 +1,6 @@
 # NVIDIA/AutoFA
 
-⭐ 109 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/AutoFA) · 组织维护
+⭐ 113 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/AutoFA) · 组织维护
 
 **面向 agent 评测运行的自动化失败分析工具包**
 
@@ -46,13 +46,13 @@ NVIDIA AutoFA 读取已完成的评测运行（本地 NeMo Gym、Harbor 目录�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/AutoFA 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1 --> 118
-    line [10, 12, 49, 94, 109]
+    title "NVIDIA/AutoFA 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 123
+    line [10, 12, 49, 94, 109, 113]
 ```
 
-2026-11-26 10 → 2026-12-04 109（+99）
+2026-11-26 10 → 2026-12-05 113（+103）
 
 
 ---

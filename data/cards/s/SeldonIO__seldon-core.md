@@ -1,6 +1,6 @@
 # SeldonIO/seldon-core
 
-⭐ 4,785 · Go · NOASSERTION · 推送 2026-03-23 · [GitHub](https://github.com/SeldonIO/seldon-core) · [官网](https://www.seldon.io/solutions/core/) · 组织维护
+⭐ 4,787 · Go · NOASSERTION · 推送 2026-03-23 · [GitHub](https://github.com/SeldonIO/seldon-core) · [官网](https://www.seldon.io/solutions/core/) · 组织维护
 
 **Kubernetes 上部署、管理与扩缩 ML/LLM 模型的 MLOps 框架**
 
@@ -44,13 +44,13 @@ Seldon Core 2 是面向 Kubernetes 的 MLOps/LLMOps 框架，用于以标准化�
 
 ```mermaid
 xychart-beta
-    title "SeldonIO/seldon-core 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 4780 --> 4786
-    line [4785, 4784, 4785, 4783, 4782, 4781, 4782, 4784, 4785, 4785]
+    title "SeldonIO/seldon-core 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 4780 --> 4788
+    line [4784, 4785, 4783, 4782, 4781, 4782, 4784, 4785, 4787]
 ```
 
-2026-11-01 4,785 → 2026-12-04 4,785（+0）
+2026-11-02 4,784 → 2026-12-05 4,787（+3）
 
 
 ---

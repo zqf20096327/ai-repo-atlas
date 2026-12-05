@@ -1,6 +1,6 @@
 # Kikobeats/isolated-function
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Kikobeats/isolated-function) · [官网](https://isolated-function.js.org/) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Kikobeats/isolated-function) · [官网](https://isolated-function.js.org/) · 个人维护
 
 **在独立 Node.js 进程中受控执行用户自定义 JavaScript 的沙箱库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kikobeats/isolated-function 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-01 23 → 2026-12-04 23（+0）
+2026-11-02 23 → 2026-12-05 24（+1）
 
 
 ---

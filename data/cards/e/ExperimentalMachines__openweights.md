@@ -41,6 +41,18 @@ Android 应用，用于在设备上本地运行开源权重语言模型：内置
 > L34: **Two runtimes, one build.** llama.cpp runs GGUF files;
 > L163: - Android 12 (API 31) or newer, on a 64-bit Arm phone (`arm64-v8a`).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ExperimentalMachines/openweights 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `141e427ca8a1` · [字段定义](../../DATASET.md)*

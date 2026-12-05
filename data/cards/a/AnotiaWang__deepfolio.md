@@ -1,6 +1,6 @@
 # AnotiaWang/deepfolio
 
-⭐ 2,232 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
+⭐ 2,232 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
 
 **自托管深度研究 agent：把问题变成带引用的报告**
 
@@ -40,6 +40,18 @@
 > L3: **DeepFolio** _(formerly Deep Research Web UI)_ — **Open-source Deep Research Workbench**. Ask a question, steer the
 > L93: |AI|OpenAI-compatible endpoints (`openai-compatible`), including ApiSmart via a custom API base; SiliconFlow (`sili
 > L25: - **Two deployment modes, one research workflow.** Client Mode runs from a static site and keeps API configuration 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AnotiaWang/deepfolio 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2231 --> 2233
+    line [2232, 2232]
+```
+
+2026-12-04 2,232 → 2026-12-05 2,232（+0）
 
 
 ---

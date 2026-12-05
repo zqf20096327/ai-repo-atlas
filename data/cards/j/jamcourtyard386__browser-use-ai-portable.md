@@ -1,6 +1,6 @@
 # jamcourtyard386/browser-use-ai-portable
 
-⭐ 64 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jamcourtyard386/browser-use-ai-portable) · [官网](https://thebetterpack.com/win64.php?suite=browser-use-ai-portable) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 免安装整合包：打包浏览器 AI 工具及 CUDA/GGUF 运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

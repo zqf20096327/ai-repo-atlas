@@ -1,6 +1,6 @@
 # tarun7r/deep-research-agent
 
-⭐ 192 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/tarun7r/deep-research-agent) · 个人维护
+⭐ 193 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/tarun7r/deep-research-agent) · 个人维护
 
 **多智能体自主研究系统：自动检索并生成带引用的研究报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tarun7r/deep-research-agent 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 188 --> 193
-    line [189, 190, 189, 191, 192, 192]
+    title "tarun7r/deep-research-agent 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 188 --> 194
+    line [190, 189, 191, 192, 193]
 ```
 
-2026-11-01 189 → 2026-12-04 192（+3）
+2026-11-02 190 → 2026-12-05 193（+3）
 
 
 ---

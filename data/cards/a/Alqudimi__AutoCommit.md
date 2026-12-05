@@ -41,6 +41,18 @@ AutoCommit 是一个 Git 自动化平台：连接 GitHub 仓库后，调用语�
 > L20: - **ðŸ¤– AI-Powered Commit Messages**: Generate meaningful, conventional commit messages using advanced language mo
 > L228: - **Integration Layer**: GitHub API, OpenAI API, Slack API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/AutoCommit 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-04 18 → 2026-12-05 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c6e1463af5b4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ohdearquant/lattice
 
-⭐ 46 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
+⭐ 46 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
 
 **面向 Apple Silicon 的纯 Rust 本地 Transformer 推理引擎与 macOS 应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ohdearquant/lattice 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-01 46 → 2026-12-04 46（+0）
+2026-11-02 46 → 2026-12-05 46（+0）
 
 
 ---

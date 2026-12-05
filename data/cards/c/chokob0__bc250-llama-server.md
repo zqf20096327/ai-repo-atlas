@@ -1,6 +1,6 @@
 # chokob0/bc250-llama-server
 
-⭐ 3 · Shell · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/chokob0/bc250-llama-server) · 个人维护
+⭐ 3 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/chokob0/bc250-llama-server) · 个人维护
 
 **AMD BC-250 显卡上的 llama.cpp 推理服务器调优部署方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chokob0/bc250-llama-server 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-04 3（+0）
+2026-12-03 3 → 2026-12-05 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # arcuru/chaz
 
-⭐ 68 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
+⭐ 68 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
 
 **基于 Eidetica 的实验性 AI Agent 编排器**
 
@@ -45,12 +45,12 @@ Chaz 是构建在 Eidetica 之上的实验性 AI agent 编排器，可从本地�
 ```mermaid
 xychart-beta
     title "arcuru/chaz 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-01 68 → 2026-12-04 68（+0）
+2026-11-02 68 → 2026-12-05 68（+0）
 
 
 ---

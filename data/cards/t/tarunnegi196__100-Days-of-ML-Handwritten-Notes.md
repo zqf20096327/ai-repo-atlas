@@ -1,6 +1,6 @@
 # tarunnegi196/100-Days-of-ML-Handwritten-Notes
 
-⭐ 48 · 推送 2026-01-17 · [GitHub](https://github.com/tarunnegi196/100-Days-of-ML-Handwritten-Notes) · [官网](https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH) · 个人维护
+⭐ 49 · 推送 2026-01-17 · [GitHub](https://github.com/tarunnegi196/100-Days-of-ML-Handwritten-Notes) · [官网](https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH) · 个人维护
 
 **跟学 CampusX 机器学习课程的 50 页手写学习笔记**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tarunnegi196/100-Days-of-ML-Handwritten-Notes 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 43 --> 49
-    line [45, 44, 45, 47, 48, 48]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 43 --> 50
+    line [45, 44, 45, 47, 48, 49]
 ```
 
-2026-11-01 45 → 2026-12-04 48（+3）
+2026-11-02 45 → 2026-12-05 49（+4）
 
 
 ---

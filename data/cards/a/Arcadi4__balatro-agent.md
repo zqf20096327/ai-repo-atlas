@@ -44,13 +44,13 @@ Balatro 游戏模组（依赖 Lovely Injector 与 Steamodded）加原生 MCP 服
 
 ```mermaid
 xychart-beta
-    title "Arcadi4/balatro-agent 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
+    title "Arcadi4/balatro-agent 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 20 --> 26
-    line [21, 22, 24, 25]
+    line [21, 22, 24, 25, 25]
 ```
 
-2026-11-01 21 → 2026-12-04 25（+4）
+2026-11-02 21 → 2026-12-05 25（+4）
 
 
 ---

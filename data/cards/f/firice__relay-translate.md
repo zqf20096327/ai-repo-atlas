@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "firice/relay-translate 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "firice/relay-translate 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 15 --> 27
-    line [16, 26]
+    line [16, 26, 26]
 ```
 
-2026-12-03 16 → 2026-12-04 26（+10）
+2026-12-03 16 → 2026-12-05 26（+10）
 
 
 ---

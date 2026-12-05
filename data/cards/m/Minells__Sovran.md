@@ -1,6 +1,6 @@
 # Minells/Sovran
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Minells/Sovran) · [官网](https://minells.github.io/Sovran-Website) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Minells/Sovran) · [官网](https://minells.github.io/Sovran-Website) · 个人维护
 
 **连接自建模型服务器的 VS Code 开源编程 Agent**
 
@@ -40,6 +40,18 @@ VS Code 扩展形式的 AI 编程 Agent，面向已自建模型服务器的开�
 > L3:  The open-source AI coding agent for VS Code that runs on your models.
 > L30: Most AI coding assistants assume a cloud model and a vendor account. Sovran assumes the opposite: **you already run
 > L51: │  VS Code ─▶ Sovran ─▶ files, terminal,   │   HTTPS    │  Ollama · LM Studio · vLLM │
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Minells/Sovran 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

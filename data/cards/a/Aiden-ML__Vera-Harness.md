@@ -1,6 +1,6 @@
 # Aiden-ML/Vera-Harness
 
-⭐ 40 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Aiden-ML/Vera-Harness) · [官网](https://vera.z-space.online) · 组织维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Aiden-ML/Vera-Harness) · [官网](https://vera.z-space.online) · 组织维护 · 中文 README
 
 **模块化 Agent Harness：组合模型、工具、记忆与子智能体执行编码任务**
 
@@ -40,6 +40,18 @@ VERA 是一个模块化的 Agent Harness，终端、渠道与定时任务复用�
 > L13: VERA 是模块化的 Agent Harness。终端、渠道与定时任务复用同一套 Python Runtime；模型、工具、记忆、Subagent 和执行环境按任务组合，状态观察与外部控制器围绕基础循环扩展。
 > L19: |理解项目|`@` 搜索并添加项目文件，Skill 按需加载|
 > L27: |远程使用|微信扫码、飞书应用机器人长连接|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aiden-ML/Vera-Harness 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 39 --> 44
+    line [40, 43]
+```
+
+2026-12-04 40 → 2026-12-05 43（+3）
 
 
 ---

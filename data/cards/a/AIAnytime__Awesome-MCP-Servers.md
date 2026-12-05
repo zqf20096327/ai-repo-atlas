@@ -1,6 +1,6 @@
 # AIAnytime/Awesome-MCP-Servers
 
-⭐ 91 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AIAnytime/Awesome-MCP-Servers) · [官网](https://mcp.aianytime.net) · 组织维护
+⭐ 91 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AIAnytime/Awesome-MCP-Servers) · [官网](https://mcp.aianytime.net) · 组织维护
 
 **MCP 服务器目录加 Python 参考实现的教学仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIAnytime/Awesome-MCP-Servers 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05"]
     y-axis "stars" 78 --> 92
     line [81, 79, 83, 84, 85, 86, 87, 88, 90, 91, 91]
 ```
 
-2026-11-01 81 → 2026-12-04 91（+10）
+2026-11-02 81 → 2026-12-05 91（+10）
 
 
 ---

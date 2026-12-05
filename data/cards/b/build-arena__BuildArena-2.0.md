@@ -1,6 +1,6 @@
 # build-arena/BuildArena-2.0
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/build-arena/BuildArena-2.0) · [官网](https://build-arena.github.io/ConstructionChallenge/) · 组织维护 · 中文 README
+⭐ 44 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/build-arena/BuildArena-2.0) · [官网](https://build-arena.github.io/ConstructionChallenge/) · 组织维护 · 中文 README
 
 **让 AI agent 在 Besiege 物理沙盒中建造机器的竞技场**
 
@@ -46,12 +46,12 @@ BuildArena 2.0 将已安装的 Steam 版 Besiege 游戏接入 AI agent 工作流
 ```mermaid
 xychart-beta
     title "build-arena/BuildArena-2.0 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 34 --> 44
-    line [37, 35, 38, 39, 41, 42, 43, 43]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 34 --> 45
+    line [37, 35, 38, 39, 41, 42, 43, 44]
 ```
 
-2026-11-01 37 → 2026-12-04 43（+6）
+2026-11-02 37 → 2026-12-05 44（+7）
 
 
 ---

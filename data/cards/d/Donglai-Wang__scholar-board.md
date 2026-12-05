@@ -1,6 +1,6 @@
 # Donglai-Wang/scholar-board
 
-⭐ 136 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
+⭐ 219 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
 
 **给国际高中生的 Canvas 学习桌面应用：成绩课表笔记升学一站管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Donglai-Wang/scholar-board 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 41 --> 144
-    line [49, 136]
+    title "Donglai-Wang/scholar-board 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 32 --> 236
+    line [49, 136, 219]
 ```
 
-2026-12-03 49 → 2026-12-04 136（+87）
+2026-12-03 49 → 2026-12-05 219（+170）
 
 
 ---

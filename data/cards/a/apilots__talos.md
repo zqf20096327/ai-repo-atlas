@@ -1,6 +1,6 @@
 # apilots/talos
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/apilots/talos) · [官网](https://talos.love) · 组织维护 · 中文 README
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/apilots/talos) · [官网](https://talos.love) · 组织维护 · 中文 README
 
 **Rust 编写的开源 AI agent 运行时：持久化、可回放的会话管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "apilots/talos 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 15 --> 21
-    line [16, 18, 20]
+    title "apilots/talos 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 15 --> 22
+    line [16, 18, 20, 21]
 ```
 
-2026-12-02 16 → 2026-12-04 20（+4）
+2026-12-02 16 → 2026-12-05 21（+5）
 
 
 ---

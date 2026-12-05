@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JustVugg/distillery 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "JustVugg/distillery 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 31 --> 34
-    line [32, 33]
+    line [32, 33, 33]
 ```
 
-2026-11-01 32 → 2026-12-04 33（+1）
+2026-11-02 32 → 2026-12-05 33（+1）
 
 
 ---

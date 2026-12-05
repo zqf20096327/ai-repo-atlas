@@ -1,6 +1,6 @@
 # xyzhhh123/Gradus
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xyzhhh123/Gradus) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xyzhhh123/Gradus) · 个人维护
 
 **面向开发者的分层 coding agent 运行时与 CLI/Web UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xyzhhh123/Gradus 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-25 3 → 2026-12-04 3（+0）
+2026-11-25 3 → 2026-12-05 4（+1）
 
 
 ---

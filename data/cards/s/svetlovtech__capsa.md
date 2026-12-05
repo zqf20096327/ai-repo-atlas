@@ -1,6 +1,6 @@
 # svetlovtech/capsa
 
-⭐ 44 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
+⭐ 45 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
 **给 AI agent 提供加密记忆与知识库的 MCP 服务器**
 
@@ -41,6 +41,18 @@
 > L5: **capsa** is an encrypted memory and knowledge base for AI agents. It stores OKF (Open Knowledge Format) markdown bu
 > L18: - **MCP server at `/mcp`** — Streamable HTTP, stateless, bearer-token protected. Seven tools: search, get, list, re
 > L14: - **Local or hosted embeddings, and no LLM in the retrieval path.** Point `CAPSA_EMBEDDINGS_BASE_URL` at a local Ol
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "svetlovtech/capsa 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
+```
+
+2026-12-04 44 → 2026-12-05 45（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/m365-copilot-automated-readiness-assessment
 
-⭐ 102 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/microsoft/m365-copilot-automated-readiness-assessment) · [官网](https://aka.ms/MARA) · 组织维护
+⭐ 103 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/microsoft/m365-copilot-automated-readiness-assessment) · [官网](https://aka.ms/MARA) · 组织维护
 
 **评估 M365 租户部署 Copilot 与 Agent 就绪度的自动化工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/m365-copilot-automated-readiness-assessment 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 96 --> 103
-    line [97, 98, 97, 98, 100, 101, 102, 102]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 96 --> 104
+    line [97, 98, 97, 98, 100, 101, 102, 103]
 ```
 
-2026-10-31 97 → 2026-12-04 102（+5）
+2026-11-01 97 → 2026-12-05 103（+6）
 
 
 ---

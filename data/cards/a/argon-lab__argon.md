@@ -1,6 +1,6 @@
 # argon-lab/argon
 
-⭐ 182 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/argon-lab/argon) · [官网](https://argonlabs.tech) · 组织维护
+⭐ 182 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/argon-lab/argon) · [官网](https://argonlabs.tech) · 组织维护
 
 **给 AI agent 每次运行提供独立 MongoDB 沙箱并支持审查合并**
 
@@ -45,13 +45,13 @@ Argon 以 CLI、MCP server、Web 控制台和 SDK 形式，为 AI agent 的每�
 
 ```mermaid
 xychart-beta
-    title "argon-lab/argon 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-04"]
+    title "argon-lab/argon 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 175 --> 183
-    line [176, 177, 178, 179, 180, 181, 182]
+    line [176, 177, 178, 179, 180, 181, 182, 182]
 ```
 
-2026-11-01 176 → 2026-12-04 182（+6）
+2026-11-02 176 → 2026-12-05 182（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Phenzic/shiplogue
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Phenzic/shiplogue) · [官网](https://shiplogue.dev/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Phenzic/shiplogue) · [官网](https://shiplogue.dev/) · 个人维护
 
 **为开发者从 IDE/Git/GitHub/AI 会话活动自动起草每日站会更新**
 
@@ -40,6 +40,18 @@
 > L22: asks a model to write the first draft of your stand-up. Review it, copy it, or
 > L57: prompts you gave your AI assistant. Shiplogue reads that evidence, groups it into
 > L110: - Runs against **Ollama (default `llama3.2`) or a bring-your-own-key provider**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Phenzic/shiplogue 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-04 10 → 2026-12-05 11（+1）
 
 
 ---

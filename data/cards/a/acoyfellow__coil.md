@@ -1,6 +1,6 @@
 # acoyfellow/coil
 
-⭐ 45 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/acoyfellow/coil) · [官网](https://coil.coey.dev) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/acoyfellow/coil) · [官网](https://coil.coey.dev) · 个人维护
 
 **每个对话线程一台云端电脑，供 agent 执行任务**
 
@@ -46,12 +46,12 @@ coil 是部署在 Cloudflare Workers 上的单 Worker 应用，每个对话线�
 ```mermaid
 xychart-beta
     title "acoyfellow/coil 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 41 --> 46
-    line [42, 44, 45, 45]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 41 --> 47
+    line [42, 44, 45, 46]
 ```
 
-2026-11-01 42 → 2026-12-04 45（+3）
+2026-11-02 42 → 2026-12-05 46（+4）
 
 
 ---

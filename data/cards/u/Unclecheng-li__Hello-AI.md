@@ -1,6 +1,6 @@
 # Unclecheng-li/Hello-AI
 
-⭐ 79 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/Unclecheng-li/Hello-AI) · [官网](https://hello-ai.seekstar.ai) · 个人维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/Unclecheng-li/Hello-AI) · [官网](https://hello-ai.seekstar.ai) · 个人维护 · 中文 README
 
 **面向中文 AI 小白的 LLM 入门知识站与学习路径**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Unclecheng-li/Hello-AI 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-25", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 69 --> 80
-    line [71, 70, 75, 76, 77, 78, 79, 79]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-25", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 69 --> 81
+    line [71, 70, 75, 76, 77, 78, 79, 80]
 ```
 
-2026-11-01 71 → 2026-12-04 79（+8）
+2026-11-02 71 → 2026-12-05 80（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # a-streetcoder/agent-deck
 
-⭐ 126 · Swift · MIT · 推送 2026-08-01 · [GitHub](https://github.com/a-streetcoder/agent-deck) · [官网](https://agentdeck.site) · 个人维护
+⭐ 127 · Swift · MIT · 推送 2026-08-01 · [GitHub](https://github.com/a-streetcoder/agent-deck) · [官网](https://agentdeck.site) · 个人维护
 
 **运行 Pi 编码 agent 的原生 macOS 工作台应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "a-streetcoder/agent-deck 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-23", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 118 --> 127
-    line [120, 119, 122, 123, 124, 125, 126, 126]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-23", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 118 --> 128
+    line [120, 119, 122, 123, 124, 125, 126, 127]
 ```
 
-2026-11-01 120 → 2026-12-04 126（+6）
+2026-11-02 120 → 2026-12-05 127（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # chowderai/chowder
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chowderai/chowder) · [官网](https://www.chowder.ai) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/chowderai/chowder) · [官网](https://www.chowder.ai) · 组织维护
 
 **面向多模态数据分析的 AI 原生 SQL 引擎**
 
@@ -41,6 +41,18 @@
 > L15: Chowder is an AI-native SQL engine for multimodal data analytics.
 > L17: Run SQL on documents, text, images, video, audio, and more. AI inference is part of the query plan.
 > L128: - AI is part of the query plan — Inference returns native SQL types you can filter, join, and aggregate. Chowder o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chowderai/chowder 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 7 --> 25
+    line [8, 24]
+```
+
+2026-12-04 8 → 2026-12-05 24（+16）
 
 
 ---

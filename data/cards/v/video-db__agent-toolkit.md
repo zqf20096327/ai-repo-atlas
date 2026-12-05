@@ -1,6 +1,6 @@
 # video-db/agent-toolkit
 
-⭐ 50 · Python · 推送 2026-11-18 · [GitHub](https://github.com/video-db/agent-toolkit) · [官网](https://docs.videodb.io) · 组织维护
+⭐ 50 · Python · 推送 2026-12-04 · [GitHub](https://github.com/video-db/agent-toolkit) · [官网](https://docs.videodb.io) · 组织维护
 
 **将 VideoDB 接入 Claude/ChatGPT 等 agent 的工具包（已迁移）**
 
@@ -46,12 +46,12 @@ VideoDB 面向 agent 的早期版本仓库：提供将 VideoDB 视频服务接�
 ```mermaid
 xychart-beta
     title "video-db/agent-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-12", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-12", "2026-12-05"]
     y-axis "stars" 48 --> 51
     line [50, 49, 50, 50]
 ```
 
-2026-11-01 50 → 2026-12-04 50（+0）
+2026-11-02 50 → 2026-12-05 50（+0）
 
 
 ---

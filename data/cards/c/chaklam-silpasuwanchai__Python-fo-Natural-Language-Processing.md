@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "chaklam-silpasuwanchai/Python-fo-Natural-Language-Processing 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 91 --> 94
     line [93, 92, 93, 93]
 ```
 
-2026-11-01 93 → 2026-12-04 93（+0）
+2026-11-02 93 → 2026-12-05 93（+0）
 
 
 ---

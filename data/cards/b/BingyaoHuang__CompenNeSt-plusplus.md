@@ -46,12 +46,12 @@ TPAMI 2022 论文 CompenNeSt++ 的 PyTorch 实现，面向计算摄影与投影-
 ```mermaid
 xychart-beta
     title "BingyaoHuang/CompenNeSt-plusplus 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-01 25 → 2026-12-04 25（+0）
+2026-11-02 25 → 2026-12-05 25（+0）
 
 
 ---

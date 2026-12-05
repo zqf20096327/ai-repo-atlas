@@ -42,6 +42,18 @@
 > L29: - **六引擎统一编排**：声明式引擎注册表，VoxCPM2 / IndexTTS 2.5 / IndexTTS 2.0 / OpenVoice / Step-Audio-EditX / Breeze TTS 2 灵活切换；Edg
 > L66: **环境要求**：Windows 10/11 (64-bit) 或 Linux；Python 3.10+（推荐 3.12）；本地引擎建议 NVIDIA GPU（6.5 GB+ 显存），无 GPU 时可用 Edge-TTS 在线引擎
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ReSerendipity/TTS-Turbo 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-04 15 → 2026-12-05 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c2c89f654eae` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # aouicher/graphmind
 
-⭐ 219 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/aouicher/graphmind) · [官网](https://getgraphmind.com) · 个人维护
+⭐ 219 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/aouicher/graphmind) · [官网](https://getgraphmind.com) · 个人维护
 
 **把代码库转为知识图谱供 AI 助手查询的本地代码智能工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aouicher/graphmind 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-04"]
+    title "aouicher/graphmind 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-05"]
     y-axis "stars" 215 --> 220
-    line [216, 217, 216, 218, 219, 219]
+    line [217, 216, 218, 219, 219]
 ```
 
-2026-11-01 216 → 2026-12-04 219（+3）
+2026-11-02 217 → 2026-12-05 219（+2）
 
 
 ---

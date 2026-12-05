@@ -1,6 +1,6 @@
 # Angelsini/DeepLearningmodel_Pestdetection
 
-⭐ 61 · Jupyter Notebook · MIT · 推送 2026-06-24 · [GitHub](https://github.com/Angelsini/DeepLearningmodel_Pestdetection) · 个人维护
+⭐ 61 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Angelsini/DeepLearningmodel_Pestdetection) · 个人维护
 
 **基于 YOLOv5 与 IP102 数据集的害虫检测项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Angelsini/DeepLearningmodel_Pestdetection 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-01 61 → 2026-12-04 61（+0）
+2026-11-02 61 → 2026-12-05 61（+0）
 
 
 ---

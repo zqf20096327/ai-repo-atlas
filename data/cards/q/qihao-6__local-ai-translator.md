@@ -42,6 +42,18 @@ Chrome 桌面扩展，通过浏览器原生 WebGPU 与 MediaPipe LLM Inference �
 > L26: - **MediaPipe LLM Inference（LiteRT Web）+ WebGPU**：推理引擎与 WASM 运行时全部随扩展本地打包（零远程执行代码），直接调用浏览器原生 WebGPU 驱动 **TranslateG
 > L59: - 仅支持桌面版 Chrome 130+ 与支持 WebGPU 的设备（配备独立显卡可获得更流畅体验）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qihao-6/local-ai-translator 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `63e1659463cc` · [字段定义](../../DATASET.md)*

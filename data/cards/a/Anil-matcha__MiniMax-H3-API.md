@@ -1,6 +1,6 @@
 # Anil-matcha/MiniMax-H3-API
 
-⭐ 57 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Anil-matcha/MiniMax-H3-API) · [官网](https://muapi.ai/minimax-h3) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Anil-matcha/MiniMax-H3-API) · [官网](https://muapi.ai/minimax-h3) · 个人维护
 
 **访问 MiniMax H3 视频/图像生成 API 的 Python SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/MiniMax-H3-API 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
     y-axis "stars" 54 --> 58
     line [56, 55, 56, 57, 57]
 ```
 
-2026-11-01 56 → 2026-12-04 57（+1）
+2026-11-02 56 → 2026-12-05 57（+1）
 
 
 ---

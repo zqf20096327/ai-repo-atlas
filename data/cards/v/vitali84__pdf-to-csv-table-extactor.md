@@ -1,6 +1,6 @@
 # vitali84/pdf-to-csv-table-extactor
 
-⭐ 143 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vitali84/pdf-to-csv-table-extactor) · [官网](https://tablecsv.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 PDF/图片表格提取工具：输出按表头匹配的 CSV/JSON/Markdown**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

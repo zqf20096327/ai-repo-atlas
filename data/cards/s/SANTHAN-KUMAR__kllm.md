@@ -1,6 +1,6 @@
 # SANTHAN-KUMAR/kllm
 
-⭐ 32 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
 
 **让编码工具用 Kaggle 免费 GPU 跑开源大模型的本地 API 中继**
 
@@ -45,13 +45,13 @@ kllm 在 Kaggle 免费 Tesla T4 GPU 上通过 llama.cpp 运行 Qwen 等 GGUF 开
 
 ```mermaid
 xychart-beta
-    title "SANTHAN-KUMAR/kllm 星数(近 9 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1 --> 34
-    line [3, 4, 5, 26, 27, 29, 30, 31, 32]
+    title "SANTHAN-KUMAR/kllm 星数(近 10 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 58
+    line [3, 4, 5, 26, 27, 29, 30, 31, 32, 53]
 ```
 
-2026-11-19 3 → 2026-12-04 32（+29）
+2026-11-19 3 → 2026-12-05 53（+50）
 
 
 ---

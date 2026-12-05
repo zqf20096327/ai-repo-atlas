@@ -42,6 +42,18 @@
 > L11: It also provides the same audio endpoints as OpenAI's API (`/v1/audio/transcriptions` and `/v1/audio/translations`)
 > L376: Transcribe or translate audio with a Whisper ASR model. Any format that ffmpeg can read works, video files too.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matusstas/openai-whisper-microservice 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-04 25 → 2026-12-05 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5f1a85002def` · [字段定义](../../DATASET.md)*

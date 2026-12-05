@@ -45,12 +45,12 @@ Magic Commit 是一个 npm 分发的命令行工具：运行 magicc 后自动按
 ```mermaid
 xychart-beta
     title "warengonzaga/magic-commit 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-01 37 → 2026-12-04 37（+0）
+2026-11-02 37 → 2026-12-05 37（+0）
 
 
 ---

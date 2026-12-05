@@ -1,6 +1,6 @@
 # frgfm/torch-cam
 
-⭐ 2,302 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/frgfm/torch-cam) · [官网](https://frgfm.github.io/torch-cam/) · 个人维护 · 中文 README
+⭐ 2,308 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/frgfm/torch-cam) · [官网](https://frgfm.github.io/torch-cam/) · 个人维护 · 中文 README
 
 **为 PyTorch 模型生成类激活图的可解释性库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "frgfm/torch-cam 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 2301 --> 2307
-    line [2304, 2306, 2303, 2302, 2302]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 2301 --> 2309
+    line [2304, 2306, 2303, 2302, 2308]
 ```
 
-2026-11-01 2,304 → 2026-12-04 2,302（-2）
+2026-11-02 2,304 → 2026-12-05 2,308（+4）
 
 
 ---

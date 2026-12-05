@@ -45,12 +45,12 @@ Python 实现的 learned harmonic mean estimator（McEwen et al. 2021），用�
 ```mermaid
 xychart-beta
     title "astro-informatics/harmonic 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-01 92 → 2026-12-04 92（+0）
+2026-11-02 92 → 2026-12-05 92（+0）
 
 
 ---

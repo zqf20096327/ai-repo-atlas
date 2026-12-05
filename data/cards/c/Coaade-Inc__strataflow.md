@@ -1,6 +1,6 @@
 # Coaade-Inc/strataflow
 
-⭐ 14 · C++ · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/Coaade-Inc/strataflow) · [官网](https://www.coaade.com/products/strataflow) · 组织维护
+⭐ 12 · C++ · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/Coaade-Inc/strataflow) · [官网](https://www.coaade.com/products/strataflow) · 组织维护
 
 **本地推理引擎：跨 VRAM/RAM/SSD 流式运行超大 MoE 模型**
 
@@ -45,13 +45,13 @@ Coaade Inc. 开发的本地推理引擎，目标是让千亿至万亿参数级 M
 
 ```mermaid
 xychart-beta
-    title "Coaade-Inc/strataflow 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-14", "2026-11-18", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 5 --> 15
-    line [6, 10, 13, 12, 11, 12, 13, 14, 14]
+    title "Coaade-Inc/strataflow 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-14", "2026-11-18", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 9 --> 15
+    line [10, 13, 12, 11, 12, 13, 14, 12]
 ```
 
-2026-10-30 6 → 2026-12-04 14（+8）
+2026-10-31 10 → 2026-12-05 12（+2）
 
 
 ---

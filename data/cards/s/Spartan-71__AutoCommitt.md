@@ -41,6 +41,18 @@ AutoCommitt 是一个 FOSS 的命令行工具：读取用户已暂存（git add�
 > L11: - **Local AI-Powered**: Generates commit messages using a small LLM models locally
 > L68: By default, **AutoCommitt** uses the `deepseek-r1:1.5b` model to generate commit messages.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Spartan-71/AutoCommitt 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-04 43 → 2026-12-05 43（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5ced29889697` · [字段定义](../../DATASET.md)*

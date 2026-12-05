@@ -1,6 +1,6 @@
 # versyxdigital/mkeditor
 
-⭐ 235 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/versyxdigital/mkeditor) · [官网](https://versyxdigital.github.io/mkeditor) · 组织维护
+⭐ 235 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/versyxdigital/mkeditor) · [官网](https://versyxdigital.github.io/mkeditor) · 组织维护
 
 **带 AI 助手的 Markdown 编辑器，支持多 AI 提供商接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "versyxdigital/mkeditor 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-05"]
     y-axis "stars" 232 --> 236
     line [233, 234, 233, 234, 235, 235]
 ```
 
-2026-11-01 233 → 2026-12-04 235（+2）
+2026-11-02 233 → 2026-12-05 235（+2）
 
 
 ---

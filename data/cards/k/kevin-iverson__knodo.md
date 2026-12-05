@@ -1,6 +1,6 @@
 # kevin-iverson/knodo
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kevin-iverson/knodo) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kevin-iverson/knodo) · 个人维护 · 中文 README
 
 **本地优先的 Windows 待办与笔记应用，任务笔记同库关联**
 
@@ -40,6 +40,18 @@
 
 > L5: **Knowledge + Todo** —— 把「待办清单」和「知识沉淀」放进同一个应用。
 > L33: **AI 是加法，不是前提。** 没配置 API Key 也能用全部功能：报告降级成本地模板，
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kevin-iverson/knodo 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-04 3 → 2026-12-05 5（+2）
 
 
 ---

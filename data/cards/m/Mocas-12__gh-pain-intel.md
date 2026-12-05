@@ -1,6 +1,6 @@
 # Mocas-12/gh-pain-intel
 
-⭐ 32 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Mocas-12/gh-pain-intel) · [官网](https://gh-pain-intel-8egvafff3urokytzxa63x2.streamlit.app/) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Mocas-12/gh-pain-intel) · [官网](https://gh-pain-intel-8egvafff3urokytzxa63x2.streamlit.app/) · 个人维护 · 中文 README
 
 **用 LLM 分析 GitHub issues 痛点并生成市场调研报告的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mocas-12/gh-pain-intel 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-12-05"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-01 30 → 2026-12-04 32（+2）
+2026-11-02 30 → 2026-12-05 32（+2）
 
 
 ---

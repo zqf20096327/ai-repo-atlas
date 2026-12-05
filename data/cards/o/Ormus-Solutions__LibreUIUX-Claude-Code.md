@@ -1,6 +1,6 @@
 # Ormus-Solutions/LibreUIUX-Claude-Code
 
-⭐ 129 · Shell · MIT · 推送 2026-10-04 · [GitHub](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code) · [官网](https://ormus.solutions) · 个人维护
+⭐ 130 · Shell · MIT · 推送 2026-10-04 · [GitHub](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code) · [官网](https://ormus.solutions) · 个人维护
 
 **给 Claude Code 的 UI/UX 插件市场：71 插件/152 agents/74 skills**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ormus-Solutions/LibreUIUX-Claude-Code 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 121 --> 130
-    line [123, 122, 124, 125, 126, 127, 128, 129]
+    title "Ormus-Solutions/LibreUIUX-Claude-Code 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 121 --> 131
+    line [123, 122, 124, 125, 126, 127, 128, 129, 130]
 ```
 
-2026-11-01 123 → 2026-12-04 129（+6）
+2026-11-02 123 → 2026-12-05 130（+7）
 
 
 ---

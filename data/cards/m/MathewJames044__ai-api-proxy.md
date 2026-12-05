@@ -1,6 +1,6 @@
 # MathewJames044/ai-api-proxy
 
-⭐ 170 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/MathewJames044/ai-api-proxy) · 个人维护
+⭐ 172 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/MathewJames044/ai-api-proxy) · 个人维护
 
 **开发者用的多模型 AI 请求统一路由代理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MathewJames044/ai-api-proxy 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    title "MathewJames044/ai-api-proxy 星数(近 7 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 0 --> 235
-    line [17, 211, 215, 216, 169, 170]
+    line [17, 211, 215, 216, 169, 170, 172]
 ```
 
-2026-11-28 17 → 2026-12-04 170（+153）
+2026-11-28 17 → 2026-12-05 172（+155）
 
 
 ---

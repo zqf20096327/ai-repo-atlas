@@ -1,6 +1,6 @@
 # Lakonik/GMFlow
 
-⭐ 200 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/Lakonik/GMFlow) · [官网](https://arxiv.org/abs/2504.05304) · 组织维护
+⭐ 201 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/Lakonik/GMFlow) · [官网](https://arxiv.org/abs/2504.05304) · 组织维护
 
 **ICML 2025 论文 GMFlow 官方实现：高斯混合流匹配生成模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lakonik/GMFlow 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 198 --> 201
-    line [199, 200, 200]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 198 --> 202
+    line [199, 200, 201]
 ```
 
-2026-11-01 199 → 2026-12-04 200（+1）
+2026-11-02 199 → 2026-12-05 201（+2）
 
 
 ---

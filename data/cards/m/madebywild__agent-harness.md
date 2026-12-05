@@ -1,6 +1,6 @@
 # madebywild/agent-harness
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/madebywild/agent-harness) · [官网](https://www.npmjs.com/package/@madebywild/agent-harness-framework) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/madebywild/agent-harness) · [官网](https://www.npmjs.com/package/@madebywild/agent-harness-framework) · 组织维护
 
 **统一管理多家 AI agent CLI 配置的 TypeScript CLI 工具**
 
@@ -45,12 +45,12 @@ Agent Harness 是一个 TypeScript CLI 工具与库，将 AI agent 配置（可�
 ```mermaid
 xychart-beta
     title "madebywild/agent-harness 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-01 16 → 2026-12-04 16（+0）
+2026-11-02 16 → 2026-12-05 16（+0）
 
 
 ---

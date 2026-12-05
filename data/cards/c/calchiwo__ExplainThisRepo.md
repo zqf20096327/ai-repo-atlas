@@ -41,6 +41,18 @@
 > L5: ExplainThisRepo analyzes real project signals; configs, entrypoints, manifests, dependencies graph, structures and h
 > L22: - Deterministic repo signal extractor that feeds LLMs correctly.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calchiwo/ExplainThisRepo 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
+```
+
+2026-12-04 88 → 2026-12-05 88（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b5175c539076` · [字段定义](../../DATASET.md)*

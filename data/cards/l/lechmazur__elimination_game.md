@@ -1,6 +1,6 @@
 # lechmazur/elimination_game
 
-⭐ 298 · 推送 2026-01-07 · [GitHub](https://github.com/lechmazur/elimination_game) · 个人维护
+⭐ 297 · 推送 2026-01-07 · [GitHub](https://github.com/lechmazur/elimination_game) · 个人维护
 
 **多智能体淘汰赛式 LLM 社交推理/策略/欺骗评测基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lechmazur/elimination_game 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 297 --> 299
-    line [298, 298]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 296 --> 299
+    line [298, 297]
 ```
 
-2026-11-01 298 → 2026-12-04 298（+0）
+2026-11-02 298 → 2026-12-05 297（-1）
 
 
 ---

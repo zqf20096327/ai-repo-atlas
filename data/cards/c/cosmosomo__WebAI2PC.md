@@ -1,6 +1,6 @@
 # cosmosomo/WebAI2PC
 
-⭐ 54 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cosmosomo/WebAI2PC) · [官网](https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en) · 个人维护 · 中文 README
+⭐ 70 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cosmosomo/WebAI2PC) · [官网](https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en) · 个人维护 · 中文 README
 
 **自托管远程 MCP 服务器：让 Gemini/ChatGPT 网页版操作本地 PC**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cosmosomo/WebAI2PC 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 42 --> 55
-    line [43, 54]
+    title "cosmosomo/WebAI2PC 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 41 --> 72
+    line [43, 54, 70]
 ```
 
-2026-12-03 43 → 2026-12-04 54（+11）
+2026-12-03 43 → 2026-12-05 70（+27）
 
 
 ---

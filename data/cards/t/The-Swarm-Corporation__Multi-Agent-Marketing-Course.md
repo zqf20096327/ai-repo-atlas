@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/Multi-Agent-Marketing-Course
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2025-12-08 · [GitHub](https://github.com/The-Swarm-Corporation/Multi-Agent-Marketing-Course) · [官网](https://discord.com/servers/agora-999382051935506503) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **教你用 Swarms 框架构建营销多智能体系统的 8 周课程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

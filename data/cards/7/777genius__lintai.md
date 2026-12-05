@@ -1,6 +1,6 @@
 # 777genius/lintai
 
-⭐ 11 · Rust · 推送 2026-10-28 · [GitHub](https://github.com/777genius/lintai) · [官网](https://777genius.github.io/lintai/) · 个人维护
+⭐ 12 · Rust · 推送 2026-10-28 · [GitHub](https://github.com/777genius/lintai) · [官网](https://777genius.github.io/lintai/) · 个人维护
 
 **AI 基础设施工件的安全检查器：合并前审查 agent 配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "777genius/lintai 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-31", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-30 10 → 2026-12-04 11（+1）
+2026-10-31 10 → 2026-12-05 12（+2）
 
 
 ---

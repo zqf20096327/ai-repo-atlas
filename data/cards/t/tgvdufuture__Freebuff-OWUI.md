@@ -1,6 +1,6 @@
 # tgvdufuture/Freebuff-OWUI
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/tgvdufuture/Freebuff-OWUI) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/tgvdufuture/Freebuff-OWUI) · 个人维护
 
 **本地桥接：让 OpenWebUI 通过 OpenAI 兼容端点驱动 Freebuff CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tgvdufuture/Freebuff-OWUI 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-08", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-08 3 → 2026-12-04 3（+0）
+2026-11-08 3 → 2026-12-05 4（+1）
 
 
 ---

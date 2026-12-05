@@ -41,6 +41,18 @@
 > L20: - **分阶段筛选与深读**：先判断是否相关，再阅读全文；证据不足的论文保留待办状态。
 > L23: - **论文问答**：连接使用者本机已登录的 Codex CLI，结合已有分析和本地全文提问。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GaoXinJian-USTC/auto-paper-fetcher 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `69ee5c276e43` · [字段定义](../../DATASET.md)*

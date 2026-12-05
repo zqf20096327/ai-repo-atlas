@@ -1,6 +1,6 @@
 # RapierCraftStudios/ForgeDock
 
-⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
+⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RapierCraftStudios/ForgeDock) · [官网](https://rapiercraftstudios.github.io/ForgeDock/) · 组织维护
 
 **把 GitHub issue 变成已合并 PR 的自主 AI 开发流水线**
 
@@ -45,13 +45,13 @@ ForgeDock 以 CLI 形式编排 AI 编码 agent，将每个 GitHub issue 送入�
 
 ```mermaid
 xychart-beta
-    title "RapierCraftStudios/ForgeDock 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-04"]
+    title "RapierCraftStudios/ForgeDock 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05"]
     y-axis "stars" 115 --> 120
-    line [119, 117, 118, 117, 116]
+    line [119, 117, 118, 117, 116, 116]
 ```
 
-2026-11-01 119 → 2026-12-04 116（-3）
+2026-11-02 119 → 2026-12-05 116（-3）
 
 
 ---

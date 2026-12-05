@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AIAnytime/Multi-Agents-System-from-Scratch 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-12-03 76 → 2026-12-04 76（+0）
+2026-12-03 76 → 2026-12-05 76（+0）
 
 
 ---

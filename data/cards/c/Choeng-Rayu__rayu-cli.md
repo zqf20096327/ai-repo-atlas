@@ -1,6 +1,6 @@
 # Choeng-Rayu/rayu-cli
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Choeng-Rayu/rayu-cli) · [官网](https://rayucode.com) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Choeng-Rayu/rayu-cli) · [官网](https://rayucode.com) · 个人维护
 
 **面向开发者的终端 AI 编码 Agent CLI，多 Provider 与本地模型**
 
@@ -45,13 +45,13 @@ Rayu CLI 是一个以 TypeScript + Bun + Ink 构建的终端 AI 编码 Agent，�
 
 ```mermaid
 xychart-beta
-    title "Choeng-Rayu/rayu-cli 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-04"]
+    title "Choeng-Rayu/rayu-cli 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-05"]
     y-axis "stars" 41 --> 48
-    line [42, 44, 42, 45, 46, 47, 47]
+    line [44, 42, 45, 46, 47, 47]
 ```
 
-2026-11-01 42 → 2026-12-04 47（+5）
+2026-11-02 44 → 2026-12-05 47（+3）
 
 
 ---

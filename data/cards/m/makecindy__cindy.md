@@ -1,10 +1,10 @@
 # makecindy/cindy
 
-⭐ 10,961 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/makecindy/cindy) · [官网](https://cindy.app) · 组织维护 · 中文 README
+⭐ 10,993 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/makecindy/cindy) · [官网](https://cindy.app) · 组织维护 · 中文 README
 
-**开源开箱即用的 AI Agent，跨电脑与手机执行真实任务**
+**开箱即用的跨设备 AI Agent 客户端，手机接管电脑干活**
 
-Apache-2.0 开源的 AI Agent 客户端，覆盖 macOS/Windows/Linux/iOS/Android，以用户的电脑作为服务器，无需自建后端。核心机制：可中途在 Claude Code、Codex、Pi 等 harness 间切换并交接任务上下文；模型可接已有订阅、自有 API key、本地模型（Ollama/llama.cpp/LM Studio）或官方模型服务；支持多 Agent 团队并行（Git worktree）、PR 跟进、远程桌面、聊天渠道接入、自动化调度、记忆与 Skill 扩展。客户端免费，模型用量按各提供方计费。
+Cindy 是 Apache-2.0 的开源 AI Agent 客户端（桌面 Electron + 移动 Expo/React Native，pnpm monorepo），面向在个人电脑和手机上让 Agent 执行实际任务的用户。核心机制：同一账户下设备互为服务器、无需自托管；任务中可切换 Claude Code/Codex/Pi 等 harness 并交接上下文；支持多模型接入（订阅、自有 API key、Ollama/llama.cpp/LM Studio 本地模型或官方模型服务）；多 Agent 团队可在 Git worktree 中并行开发，并跟踪 PR/CI。提供
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Apache-2.0 开源的 AI Agent 客户端，覆盖 macOS/Windows/Linux/iOS/Android
 
 ## 能力要点
 
-- 任务中途切换 harness（Claude Code/Codex/Pi）并交接上下文
-- 本地模型支持：可配置 Ollama 或 llama.cpp，或使用 LM Studio
-- 多设备共享 provider 配置，手机端内置远程桌面操控电脑
-- lead agent 带多 Worker 并行编码，可选独立 Git worktree
+- 任务中途切换 harness（Claude Code/Codex/Pi），带工作交接机制
+- 手机端内置远程桌面与文件浏览，电脑即服务器无需自托管
+- 多 Agent 团队并行开发，支持 Git worktree、reviewer/tester 角色
+- 接入 WeChat/飞书/钉钉/Slack/Telegram 等聊天渠道与自动化调度
 
 ## 适用场景
 
-- 在电脑上发起任务后用手机继续推进或接管屏幕
-- 在同一界面里使用已有的 Claude/ChatGPT 订阅或本地模型
-- 让多 Agent 团队并行完成编码任务并跟进 PR 状态
-- 通过微信/飞书/Slack 等聊天工具给 Agent 派活
+- 在电脑上开始任务，用手机继续对话或远程接管操作
+- 已订阅 Claude Code/Codex，想统一入口并按任务切换引擎
+- 让一组 Agent 在多个 worktree 并行写代码并跟进 PR
+- 通过聊天软件给 Agent 派任务、设置定时自动化
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
+`AI 助手` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: Cindy is a **free, open-source (Apache-2.0) AI agent for your computers and phone**.
-> L29: |**Phone & remote**|iOS and Android apps: continue any task, browse its files, start long-running goals, and use **
 > L31: |**Models**|Existing Claude and ChatGPT/Codex plans, your own API keys, local models (Cindy can set up Ollama or ll
+> L143: This repository contains Cindy's open-source **desktop and mobile clients** and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "makecindy/cindy 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3216 --> 11665
-    line [8818, 8903, 3920, 9519, 9735, 9831, 9953, 10058, 10119, 10168, 10224, 10258, 10286, 10302, 10331, 10361, 10408, 10494, 10631, 10696, 10735, 10765, 10804, 10843, 10910, 10961]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3213 --> 11700
+    line [8903, 3920, 9519, 9735, 9831, 9953, 10058, 10119, 10168, 10224, 10258, 10286, 10302, 10331, 10361, 10408, 10494, 10631, 10696, 10735, 10765, 10804, 10843, 10910, 10961, 10993]
 ```
 
-2026-11-01 8,818 → 2026-12-04 10,961（+2,143）
+2026-11-02 8,903 → 2026-12-05 10,993（+2,090）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0ee19e557635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c9f12b7fada5` · [字段定义](../../DATASET.md)*

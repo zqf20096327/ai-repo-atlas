@@ -1,6 +1,6 @@
 # StreamIntelligenceLab/Kolibrie
 
-⭐ 67 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/StreamIntelligenceLab/Kolibrie) · [官网](https://streamintelligencelab.github.io/Kolibrie-website/) · 组织维护
+⭐ 67 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/StreamIntelligenceLab/Kolibrie) · [官网](https://streamintelligencelab.github.io/Kolibrie-website/) · 组织维护
 
 **面向开发者/研究者的 Rust SPARQL 引擎与 RDF 流处理工具包**
 
@@ -47,12 +47,12 @@ Rust 实现的 SPARQL 查询引擎与 RDF 流处理（RSP）工具包，提供 R
 ```mermaid
 xychart-beta
     title "StreamIntelligenceLab/Kolibrie 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-05"]
     y-axis "stars" 61 --> 68
     line [62, 63, 64, 65, 66, 67, 67]
 ```
 
-2026-11-01 62 → 2026-12-04 67（+5）
+2026-11-02 62 → 2026-12-05 67（+5）
 
 
 ---

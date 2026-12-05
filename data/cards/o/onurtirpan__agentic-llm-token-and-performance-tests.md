@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "onurtirpan/agentic-llm-token-and-performance-tests 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
+    title "onurtirpan/agentic-llm-token-and-performance-tests 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04", "2026-12-05"]
     y-axis "stars" 25 --> 30
-    line [27, 26, 27, 28, 29]
+    line [27, 26, 27, 28, 29, 29]
 ```
 
-2026-11-01 27 → 2026-12-04 29（+2）
+2026-11-02 27 → 2026-12-05 29（+2）
 
 
 ---

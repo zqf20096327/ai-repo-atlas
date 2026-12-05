@@ -45,13 +45,13 @@ O'Reilly 出版图书 Data Algorithms with Spark（Mahmoud Parsian 著，2022 �
 
 ```mermaid
 xychart-beta
-    title "mahmoudparsian/data-algorithms-with-spark 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-12-04"]
+    title "mahmoudparsian/data-algorithms-with-spark 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-12-04", "2026-12-05"]
     y-axis "stars" 227 --> 231
-    line [229, 230, 229, 228]
+    line [229, 230, 229, 228, 228]
 ```
 
-2026-11-01 229 → 2026-12-04 228（-1）
+2026-11-02 229 → 2026-12-05 228（-1）
 
 
 ---

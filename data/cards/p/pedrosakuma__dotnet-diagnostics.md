@@ -1,6 +1,6 @@
 # pedrosakuma/dotnet-diagnostics
 
-⭐ 28 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pedrosakuma/dotnet-diagnostics) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pedrosakuma/dotnet-diagnostics) · 个人维护
 
 **面向 .NET 应用的 LLM 驱动性能诊断 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pedrosakuma/dotnet-diagnostics 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-01 27 → 2026-12-04 28（+1）
+2026-11-02 27 → 2026-12-05 28（+1）
 
 
 ---

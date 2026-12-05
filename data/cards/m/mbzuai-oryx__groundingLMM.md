@@ -44,13 +44,13 @@ CVPR 2024 论文 GLaMM 的官方代码库，由 MBZUAI 等机构团队维护。G
 
 ```mermaid
 xychart-beta
-    title "mbzuai-oryx/groundingLMM 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 967 --> 971
-    line [968, 969, 970, 970]
+    title "mbzuai-oryx/groundingLMM 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 968 --> 971
+    line [969, 970, 970]
 ```
 
-2026-11-01 968 → 2026-12-04 970（+2）
+2026-11-02 969 → 2026-12-05 970（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # moonaiai/learn-codex
 
-⭐ 33 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/moonaiai/learn-codex) · [官网](https://moonaiai.github.io/learn-codex/) · 组织维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/moonaiai/learn-codex) · [官网](https://moonaiai.github.io/learn-codex/) · 组织维护 · 中文 README
 
 **用 TypeScript 逐章重建 Codex 式编程 Agent harness 的双语教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moonaiai/learn-codex 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 29 --> 34
-    line [31, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 29 --> 35
+    line [31, 30, 31, 32, 33, 34]
 ```
 
-2026-11-01 31 → 2026-12-04 33（+2）
+2026-11-02 31 → 2026-12-05 34（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Furox-Art/scientific-computing-system
 
-⭐ 22 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Furox-Art/scientific-computing-system) · [官网](https://furox-art.github.io/scientific-computing-system/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Furox-Art/scientific-computing-system) · [官网](https://furox-art.github.io/scientific-computing-system/) · 个人维护
 
 **零依赖纯 Python 科学计算库，覆盖数值方法到量子模拟 35 个模块**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Furox-Art/scientific-computing-system 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-04"]
+    title "Furox-Art/scientific-computing-system 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-05"]
     y-axis "stars" 17 --> 24
-    line [20, 22, 18, 23, 22, 22]
+    line [22, 18, 23, 22, 22]
 ```
 
-2026-11-01 20 → 2026-12-04 22（+2）
+2026-11-02 22 → 2026-12-05 22（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wink-wink-wink555/MarkiNote
 
-⭐ 106 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/wink-wink-wink555/MarkiNote) · 个人维护 · 中文 README
+⭐ 107 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/wink-wink-wink555/MarkiNote) · 个人维护 · 中文 README
 
 **自托管的 Markdown 写作阅读与 AI Agent 文档工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wink-wink-wink555/MarkiNote 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 105 --> 107
-    line [106, 106]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 105 --> 108
+    line [106, 107]
 ```
 
-2026-11-01 106 → 2026-12-04 106（+0）
+2026-11-02 106 → 2026-12-05 107（+1）
 
 
 ---

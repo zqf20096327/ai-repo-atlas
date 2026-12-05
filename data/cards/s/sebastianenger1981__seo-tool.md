@@ -45,12 +45,12 @@ ArtikelSchreiber.com 与 UNAIQUE.net 的完整前后端源码发布：通过修�
 ```mermaid
 xychart-beta
     title "sebastianenger1981/seo-tool 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-01 20 → 2026-12-04 20（+0）
+2026-11-02 20 → 2026-12-05 20（+0）
 
 
 ---

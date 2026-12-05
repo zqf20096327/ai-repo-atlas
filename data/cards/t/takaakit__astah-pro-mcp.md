@@ -1,6 +1,6 @@
 # takaakit/astah-pro-mcp
 
-⭐ 25 · Java · 推送 2026-11-25 · [GitHub](https://github.com/takaakit/astah-pro-mcp) · 个人维护
+⭐ 25 · Java · 推送 2026-12-04 · [GitHub](https://github.com/takaakit/astah-pro-mcp) · 个人维护
 
 **Astah Professional 的 MCP 服务器插件：让 AI agent 操作 UML 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "takaakit/astah-pro-mcp 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-22", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-22", "2026-11-29", "2026-12-05"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-01 23 → 2026-12-04 25（+2）
+2026-11-02 23 → 2026-12-05 25（+2）
 
 
 ---

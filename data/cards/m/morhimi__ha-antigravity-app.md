@@ -40,6 +40,18 @@ Home Assistant OS/Supervised 环境的 Add-on，将 Google Antigravity CLI（agy
 > L13: Run **Google Antigravity CLI (`agy`)** and **Google Gemini (Pro / Flash)** 24/7 natively inside **Home Assistant OS
 > L20:  Trigger **Google Gemini** directly from Home Assistant automations (`rest_command` with `response_variable`) using
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "morhimi/ha-antigravity-app 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5d0ce2f27e94` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CS-Faith/reasonix-portakit 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "CS-Faith/reasonix-portakit 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 34 --> 37
-    line [36, 35]
+    line [36, 35, 35]
 ```
 
-2026-11-01 36 → 2026-12-04 35（-1）
+2026-11-02 36 → 2026-12-05 35（-1）
 
 
 ---

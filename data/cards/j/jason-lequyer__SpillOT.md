@@ -1,6 +1,6 @@
 # jason-lequyer/SpillOT
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/jason-lequyer/SpillOT) · [官网](https://jason-lequyer.github.io/SpillOT/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jason-lequyer/SpillOT) · [官网](https://jason-lequyer.github.io/SpillOT/) · 个人维护
 
 **给显微多重成像研究者做通道串扰去除与去噪的工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jason-lequyer/SpillOT 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-28", "2026-12-05"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-20 11 → 2026-12-04 13（+2）
+2026-11-20 11 → 2026-12-05 13（+2）
 
 
 ---

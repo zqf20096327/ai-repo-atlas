@@ -1,6 +1,6 @@
 # seuros/helmsman
 
-⭐ 32 · Rust · 推送 2026-11-26 · [GitHub](https://github.com/seuros/helmsman) · 个人维护
+⭐ 32 · Rust · 推送 2026-12-04 · [GitHub](https://github.com/seuros/helmsman) · 个人维护
 
 **为 AI 编程 agent 按模型与环境动态生成指令的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seuros/helmsman 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-12-05"]
     y-axis "stars" 23 --> 33
     line [24, 31, 32, 32]
 ```
 
-2026-11-01 24 → 2026-12-04 32（+8）
+2026-11-02 24 → 2026-12-05 32（+8）
 
 
 ---

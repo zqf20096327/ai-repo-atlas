@@ -1,6 +1,6 @@
 # billpsomas/icir
 
-⭐ 56 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/billpsomas/icir) · [官网](https://vrg.fel.cvut.cz/icir/) · 组织维护
+⭐ 56 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/billpsomas/icir) · [官网](https://vrg.fel.cvut.cz/icir/) · 组织维护
 
 **组合图像检索论文官方实现与 i-CIR 基准数据集**
 
@@ -46,12 +46,12 @@ NeurIPS 2025 论文 Instance-Level Composed Image Retrieval 的官方实现，�
 ```mermaid
 xychart-beta
     title "billpsomas/icir 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-01 56 → 2026-12-04 56（+0）
+2026-11-02 56 → 2026-12-05 56（+0）
 
 
 ---

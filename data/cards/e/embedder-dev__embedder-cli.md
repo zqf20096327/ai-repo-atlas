@@ -1,6 +1,6 @@
 # embedder-dev/embedder-cli
 
-⭐ 29 · Shell · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/embedder-dev/embedder-cli) · [官网](https://embedder.com/) · 组织维护
+⭐ 29 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/embedder-dev/embedder-cli) · [官网](https://embedder.com/) · 组织维护
 
 **面向嵌入式软件的企业 AI 平台：agent 直接对真实硬件写码烧录调试**
 
@@ -44,12 +44,12 @@ Embedder 是面向嵌入式软件开发的 AI 平台，整合代码仓库、硬�
 ```mermaid
 xychart-beta
     title "embedder-dev/embedder-cli 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-03", "2026-12-05"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-01 27 → 2026-12-04 29（+2）
+2026-11-02 27 → 2026-12-05 29（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Python-IDE/PythonIDE-iOS
 
-⭐ 93 · 推送 2026-11-29 · [GitHub](https://github.com/Python-IDE/PythonIDE-iOS) · [官网](https://pythonide.xin/) · 组织维护 · 中文 README
+⭐ 93 · 推送 2026-12-04 · [GitHub](https://github.com/Python-IDE/PythonIDE-iOS) · [官网](https://pythonide.xin/) · 组织维护 · 中文 README
 
 **在 iPhone/iPad 上编写运行 Python 并发布网站的 IDE**
 
@@ -47,12 +47,12 @@ App Store 分发的 iOS/iPadOS 应用（完整商业源代码不在本仓库公�
 ```mermaid
 xychart-beta
     title "Python-IDE/PythonIDE-iOS 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-11", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05"]
     y-axis "stars" 90 --> 94
     line [92, 91, 92, 91, 92, 93, 93]
 ```
 
-2026-11-01 92 → 2026-12-04 93（+1）
+2026-11-02 92 → 2026-12-05 93（+1）
 
 
 ---

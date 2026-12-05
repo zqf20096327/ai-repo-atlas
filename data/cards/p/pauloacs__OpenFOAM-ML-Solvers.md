@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pauloacs/OpenFOAM-ML-Solvers 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-04"]
+    title "pauloacs/OpenFOAM-ML-Solvers 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-05"]
     y-axis "stars" 25 --> 29
-    line [26, 28]
+    line [26, 28, 28]
 ```
 
-2026-11-15 26 → 2026-12-04 28（+2）
+2026-11-15 26 → 2026-12-05 28（+2）
 
 
 ---

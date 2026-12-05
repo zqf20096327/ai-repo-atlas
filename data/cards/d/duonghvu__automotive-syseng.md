@@ -41,6 +41,18 @@
 > L3: **Version 1.0** — A comprehensive AI-powered analysis skill for automotive safety-critical systems engineering. Work
 > L123: Initial public release. Includes 8 analysis modes, 8 reference files, and follows the Claude Code skill authoring 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "duonghvu/automotive-syseng 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5f1bb0044d6c` · [字段定义](../../DATASET.md)*

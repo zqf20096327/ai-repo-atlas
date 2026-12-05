@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abdelrhman-Ellithy/Ellithium 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "Abdelrhman-Ellithy/Ellithium 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 32 --> 37
-    line [33, 36]
+    line [33, 36, 36]
 ```
 
-2026-11-01 33 → 2026-12-04 36（+3）
+2026-11-02 33 → 2026-12-05 36（+3）
 
 
 ---

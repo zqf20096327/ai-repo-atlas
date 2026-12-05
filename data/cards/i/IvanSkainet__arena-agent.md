@@ -1,6 +1,6 @@
 # IvanSkainet/arena-agent
 
-⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/IvanSkainet/arena-agent) · [官网](https://github.com/IvanSkainet/arena-agent#readme) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/IvanSkainet/arena-agent) · [官网](https://github.com/IvanSkainet/arena-agent#readme) · 个人维护
 
 **本地自动化桥：让 AI agent 安全操作你的机器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IvanSkainet/arena-agent 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-05"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-21 10 → 2026-12-04 11（+1）
+2026-11-21 10 → 2026-12-05 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aporthq/aport-agent-guardrails
 
-⭐ 30 · Shell · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/aporthq/aport-agent-guardrails) · [官网](https://aport.io/frameworks) · 组织维护
+⭐ 30 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/aporthq/aport-agent-guardrails) · [官网](https://aport.io/frameworks) · 组织维护
 
 **AI agent 工具调用的前置授权护栏，防提示注入绕过策略**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aporthq/aport-agent-guardrails 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-12-05"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-31 30 → 2026-12-04 30（+0）
+2026-11-01 30 → 2026-12-05 30（+0）
 
 
 ---

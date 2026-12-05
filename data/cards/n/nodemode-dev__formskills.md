@@ -1,6 +1,6 @@
 # nodemode-dev/formskills
 
-⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/nodemode-dev/formskills) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
+⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/nodemode-dev/formskills) · [官网](https://formai.tools/download/?utm_source=github) · 组织维护
 
 **集中浏览、编辑并安装 FormAI 系列 agent 技能的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nodemode-dev/formskills 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-03 6 → 2026-12-04 6（+0）
+2026-12-03 6 → 2026-12-05 6（+0）
 
 
 ---

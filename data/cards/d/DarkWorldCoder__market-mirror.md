@@ -1,6 +1,6 @@
 # DarkWorldCoder/market-mirror
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/DarkWorldCoder/market-mirror) · [官网](https://darkworldcoder.github.io/market-mirror/) · 个人维护 · 中文 README
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/DarkWorldCoder/market-mirror) · [官网](https://darkworldcoder.github.io/market-mirror/) · 个人维护 · 中文 README
 
 **自托管的 AI 营销模拟器：用模拟买家预演广告、定价与销售话术**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DarkWorldCoder/market-mirror 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05"]
     y-axis "stars" 1 --> 25
-    line [9, 10, 3, 13, 15, 16, 18, 19, 20, 21, 22, 23]
+    line [10, 3, 13, 15, 16, 18, 19, 20, 21, 22, 23, 23]
 ```
 
-2026-11-01 9 → 2026-12-04 23（+14）
+2026-11-02 10 → 2026-12-05 23（+13）
 
 
 ---

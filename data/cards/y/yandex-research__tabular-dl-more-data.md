@@ -1,6 +1,6 @@
 # yandex-research/tabular-dl-more-data
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/yandex-research/tabular-dl-more-data) · [官网](https://arxiv.org/abs/2610.26794) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **表格机器学习数据规模扩展规律的研究代码与结果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

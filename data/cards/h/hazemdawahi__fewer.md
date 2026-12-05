@@ -1,6 +1,6 @@
 # hazemdawahi/fewer
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
+⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
 
 **降低 Claude Code token 消耗的 CLI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hazemdawahi/fewer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 8 --> 35
-    line [10, 25, 33]
+    title "hazemdawahi/fewer 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 54
+    line [10, 25, 33, 50]
 ```
 
-2026-12-02 10 → 2026-12-04 33（+23）
+2026-12-02 10 → 2026-12-05 50（+40）
 
 
 ---

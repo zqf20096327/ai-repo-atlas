@@ -46,12 +46,12 @@ Rust 工作区，在本地的模型服务器（vLLM/Ollama/LM Studio/llama.cpp�
 ```mermaid
 xychart-beta
     title "NexaEthos/nexa-bridge 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 3（+0）
 
 
 ---

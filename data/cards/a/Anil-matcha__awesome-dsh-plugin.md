@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-dsh-plugin
 
-⭐ 19 · Python · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/awesome-dsh-plugin) · 个人维护 · 中文 README
+⭐ 20 · Python · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/awesome-dsh-plugin) · 个人维护 · 中文 README
 
 **DeepSeek Harness 社区插件策展清单，按类别一行一述**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-dsh-plugin 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 12 --> 20
-    line [14, 13, 15, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 12 --> 21
+    line [14, 13, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-01 14 → 2026-12-04 19（+5）
+2026-11-02 14 → 2026-12-05 20（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # LucidAkshay/kavach
 
-⭐ 261 · TypeScript · GPL-3.0 · 推送 2026-03-19 · [GitHub](https://github.com/LucidAkshay/kavach) · 个人维护
+⭐ 260 · TypeScript · GPL-3.0 · 推送 2026-03-19 · [GitHub](https://github.com/LucidAkshay/kavach) · 个人维护
 
 **监控并约束本地 AI agent 与 LLM 的端点检测响应（EDR）桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LucidAkshay/kavach 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-20", "2026-12-05"]
     y-axis "stars" 259 --> 263
-    line [260, 261, 262, 261, 261]
+    line [260, 261, 262, 261, 260]
 ```
 
-2026-11-01 260 → 2026-12-04 261（+1）
+2026-11-02 260 → 2026-12-05 260（+0）
 
 
 ---

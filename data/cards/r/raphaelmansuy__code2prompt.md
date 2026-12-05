@@ -1,6 +1,6 @@
 # raphaelmansuy/code2prompt
 
-⭐ 887 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/raphaelmansuy/code2prompt) · 个人维护
+⭐ 888 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/raphaelmansuy/code2prompt) · 个人维护
 
 **把代码库转换成 LLM 可用 Markdown 提示词的命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raphaelmansuy/code2prompt 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-05"]
     y-axis "stars" 884 --> 889
-    line [886, 885, 887, 888, 887, 887]
+    line [886, 885, 887, 888, 887, 888]
 ```
 
-2026-11-01 886 → 2026-12-04 887（+1）
+2026-11-02 886 → 2026-12-05 888（+2）
 
 
 ---

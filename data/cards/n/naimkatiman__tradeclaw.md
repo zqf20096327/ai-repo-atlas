@@ -1,6 +1,6 @@
 # naimkatiman/tradeclaw
 
-⭐ 44 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护 · 中文 README
 
 **自托管的加密交易信号研究终端：生成信号并公开可审计账本**
 
@@ -46,12 +46,12 @@ Next.js + PostgreSQL 单仓应用，内嵌技术指标引擎（RSI/MACD/EMA/BB/S
 ```mermaid
 xychart-beta
     title "naimkatiman/tradeclaw 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 42 --> 45
-    line [44, 43, 44, 44]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 42 --> 46
+    line [44, 43, 44, 45]
 ```
 
-2026-11-01 44 → 2026-12-04 44（+0）
+2026-11-02 44 → 2026-12-05 45（+1）
 
 
 ---

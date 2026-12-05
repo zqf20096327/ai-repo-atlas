@@ -1,6 +1,6 @@
 # weaviate/recipes
 
-⭐ 952 · Jupyter Notebook · 推送 2026-10-21 · [GitHub](https://github.com/weaviate/recipes) · 组织维护
+⭐ 952 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/weaviate/recipes) · 组织维护
 
 **Weaviate 官方示例集：端到端 notebook 覆盖功能与集成**
 
@@ -45,12 +45,12 @@ Weaviate 维护的示例仓库，以 Jupyter notebook 形式提供端到端用�
 ```mermaid
 xychart-beta
     title "weaviate/recipes 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-05"]
     y-axis "stars" 949 --> 954
     line [951, 950, 952, 953, 952, 951, 952, 952]
 ```
 
-2026-11-01 951 → 2026-12-04 952（+1）
+2026-11-02 951 → 2026-12-05 952（+1）
 
 
 ---

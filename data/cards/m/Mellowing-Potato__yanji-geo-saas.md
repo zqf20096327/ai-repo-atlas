@@ -1,6 +1,6 @@
 # Mellowing-Potato/yanji-geo-saas
 
-⭐ 3 · PHP · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Mellowing-Potato/yanji-geo-saas) · [官网](https://github.com/Mellowing-Potato/Potato-GEO-SaaS/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · PHP · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Mellowing-Potato/yanji-geo-saas) · [官网](https://github.com/Mellowing-Potato/Potato-GEO-SaaS/releases/latest) · 个人维护 · 中文 README
 
 **面向 GEO 代运营团队的自部署 AI 搜索优化项目工作台**
 
@@ -40,6 +40,18 @@
 > L7: **言及（Yanji GEO-SaaS）** 是一款可自部署的开源 **GEO（Generative Engine Optimization，生成式引擎优化 / AI 搜索优化）项目管理与内容交付工作台**，面向 GEO 代运营个人
 > L13: 传统 SEO 工具主要面向搜索引擎关键词排名，而言及聚焦 **AI 大模型搜索（生成式引擎优化 / AI SEO / LLM Visibility）** 的客户项目交付全流程：
 > L19: - **多引擎 AI 搜索可见性监测与客户周期交付（`v0.2.0`）**：在火山方舟（豆包）联网搜索监测基础上，新增固定问集与同口径可比采样、竞品声量（SOV）与双列信源挖掘、阿里云百炼与 OpenAI 官方 Responses
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mellowing-Potato/yanji-geo-saas 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

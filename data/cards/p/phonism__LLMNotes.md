@@ -1,6 +1,6 @@
 # phonism/LLMNotes
 
-⭐ 11 · TeX · MIT · 推送 2026-02-28 · [GitHub](https://github.com/phonism/LLMNotes) · [官网](https://phonism.github.io/LLMNotes/) · 个人维护 · 中文 README
+⭐ 12 · TeX · MIT · 推送 2026-02-28 · [GitHub](https://github.com/phonism/LLMNotes) · [官网](https://phonism.github.io/LLMNotes/) · 个人维护 · 中文 README
 
 **LLM 与强化学习的中文学习笔记，含数学推导与 Slides**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "phonism/LLMNotes 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-01 11 → 2026-12-04 11（+0）
+2026-11-02 11 → 2026-12-05 12（+1）
 
 
 ---

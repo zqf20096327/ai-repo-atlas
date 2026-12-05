@@ -1,6 +1,6 @@
 # chainstack/dev-portal
 
-⭐ 13 · MDX · 推送 2026-12-03 · [GitHub](https://github.com/chainstack/dev-portal) · [官网](https://docs.chainstack.com) · 组织维护
+⭐ 13 · MDX · 推送 2026-12-04 · [GitHub](https://github.com/chainstack/dev-portal) · [官网](https://docs.chainstack.com) · 组织维护
 
 **Chainstack 区块链开发者文档门户，含托管 MCP 服务**
 
@@ -46,12 +46,12 @@ Chainstack 公司的官方开发者文档仓库，基于 Mintlify 构建，覆�
 ```mermaid
 xychart-beta
     title "chainstack/dev-portal 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03", "2026-12-05"]
     y-axis "stars" 12 --> 16
     line [15, 14, 15, 14, 13, 13]
 ```
 
-2026-11-01 15 → 2026-12-04 13（-2）
+2026-11-02 15 → 2026-12-05 13（-2）
 
 
 ---

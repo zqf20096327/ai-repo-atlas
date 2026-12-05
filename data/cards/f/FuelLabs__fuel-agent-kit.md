@@ -46,12 +46,12 @@ FuelLabs 维护的 alpha 阶段 npm 库，提供 FuelAgent 类与 transferTool �
 ```mermaid
 xychart-beta
     title "FuelLabs/fuel-agent-kit 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-01 36 → 2026-12-04 36（+0）
+2026-11-02 36 → 2026-12-05 36（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # XingXingYuoos/sanqixian-llm-atlas
 
-⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/XingXingYuoos/sanqixian-llm-atlas) · [官网](https://sanqixian.com) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/XingXingYuoos/sanqixian-llm-atlas) · [官网](https://sanqixian.com) · 个人维护 · 中文 README
 
 **LLM 架构核验知识库与显存/带宽测算 CLI 工具包**
 
@@ -39,6 +39,18 @@
 
 > L5:  Config- and paper-verified LLM architecture dataset, KV-Cache compression math, and serving VRAM/bandwidth roofline
 > L21: 2. **Executable Architecture Math**: Instead of a static link dump, the structured knowledge base directly powers a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XingXingYuoos/sanqixian-llm-atlas 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

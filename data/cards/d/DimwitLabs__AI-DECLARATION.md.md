@@ -1,6 +1,6 @@
 # DimwitLabs/AI-DECLARATION.md
 
-⭐ 62 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/DimwitLabs/AI-DECLARATION.md) · [官网](https://ai-declaration.md) · 个人维护
+⭐ 63 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DimwitLabs/AI-DECLARATION.md) · [官网](https://ai-declaration.md) · 个人维护
 
 **声明软件项目中 AI 使用程度的开放规范（AI-DECLARATION.md）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DimwitLabs/AI-DECLARATION.md 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-23", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 52 --> 63
-    line [54, 53, 56, 57, 58, 59, 60, 61, 62, 62]
+    title "DimwitLabs/AI-DECLARATION.md 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-23", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 52 --> 64
+    line [53, 56, 57, 58, 59, 60, 61, 62, 63]
 ```
 
-2026-11-01 54 → 2026-12-04 62（+8）
+2026-11-02 53 → 2026-12-05 63（+10）
 
 
 ---

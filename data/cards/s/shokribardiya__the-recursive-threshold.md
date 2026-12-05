@@ -1,6 +1,6 @@
 # shokribardiya/the-recursive-threshold
 
-⭐ 13 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/shokribardiya/the-recursive-threshold) · [官网](https://shokribardiya.github.io/Sentry-oblivion/) · 个人维护
+⭐ 14 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/shokribardiya/the-recursive-threshold) · [官网](https://shokribardiya.github.io/Sentry-oblivion/) · 个人维护
 
 **独立研究论文：探讨 AI 递归自我改进时代的系统性风险**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shokribardiya/the-recursive-threshold 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 14（+1）
 
 
 ---

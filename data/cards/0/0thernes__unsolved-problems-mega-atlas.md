@@ -42,6 +42,18 @@
 > L24: - **Offline SQLite FTS5 hybrid search** (`100.0%` MRR@5, `25/25` top-1 on the benchmark queries, enforcing filters 
 > L85: Connect Claude Code, Antigravity, Cursor, or Gemini CLI directly (zero external MCP SDK required):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0thernes/unsolved-problems-mega-atlas 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `38b30969d622` · [字段定义](../../DATASET.md)*

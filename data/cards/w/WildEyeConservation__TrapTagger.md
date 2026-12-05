@@ -1,6 +1,6 @@
 # WildEyeConservation/TrapTagger
 
-⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/WildEyeConservation/TrapTagger) · 组织维护
+⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/WildEyeConservation/TrapTagger) · 组织维护
 
 **面向生态学家的红外相机图像 AI 标注与管理 Web 应用**
 
@@ -45,12 +45,12 @@ WildEye Conservation 开发的 Web 应用，用 AI 分类配合人工标注处�
 ```mermaid
 xychart-beta
     title "WildEyeConservation/TrapTagger 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-01 45 → 2026-12-04 46（+1）
+2026-11-02 45 → 2026-12-05 46（+1）
 
 
 ---

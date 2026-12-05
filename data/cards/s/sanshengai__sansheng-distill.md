@@ -1,6 +1,6 @@
 # sanshengai/sansheng-distill
 
-⭐ 73 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/sanshengai/sansheng-distill) · 个人维护 · 中文 README
+⭐ 74 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/sanshengai/sansheng-distill) · 个人维护 · 中文 README
 
 **把书/视频/人物资料蒸成单文件 HTML 知识地图的 Claude Code skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sanshengai/sansheng-distill 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 56 --> 74
-    line [61, 57, 65, 67, 68, 69, 71, 72, 73]
+    title "sanshengai/sansheng-distill 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 56 --> 75
+    line [61, 57, 65, 67, 68, 69, 71, 72, 73, 74]
 ```
 
-2026-11-01 61 → 2026-12-04 73（+12）
+2026-11-02 61 → 2026-12-05 74（+13）
 
 
 ---

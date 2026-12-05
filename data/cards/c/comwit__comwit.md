@@ -1,6 +1,6 @@
 # comwit/comwit
 
-⭐ 13 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/comwit/comwit) · [官网](https://library.comwit.io) · 组织维护
+⭐ 13 · MDX · MIT · 推送 2026-12-04 · [GitHub](https://github.com/comwit/comwit) · [官网](https://library.comwit.io) · 组织维护
 
 **面向 AI 辅助开发的 React 状态管理与模板共享工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "comwit/comwit 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-12-04"]
+    title "comwit/comwit 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-19", "2026-12-04", "2026-12-05"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-10-30 11 → 2026-12-04 13（+2）
+2026-10-31 11 → 2026-12-05 13（+2）
 
 
 ---

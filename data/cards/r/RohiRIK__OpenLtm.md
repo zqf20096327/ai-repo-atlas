@@ -1,6 +1,6 @@
 # RohiRIK/OpenLtm
 
-⭐ 31 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/RohiRIK/OpenLtm) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RohiRIK/OpenLtm) · 个人维护
 
 **给 AI 编程 agent 的长期记忆插件：跨会话语义记忆存取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RohiRIK/OpenLtm 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-02", "2026-12-05"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-11-01 29 → 2026-12-04 31（+2）
+2026-11-02 29 → 2026-12-05 31（+2）
 
 
 ---

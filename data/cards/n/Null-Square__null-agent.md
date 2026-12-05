@@ -47,12 +47,12 @@ Null AI 是可在本地运行的 AI 渗透测试平台，提供 Pentest、Code R
 ```mermaid
 xychart-beta
     title "Null-Square/null-agent 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-05"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-27 37 → 2026-12-04 37（+0）
+2026-11-27 37 → 2026-12-05 37（+0）
 
 
 ---

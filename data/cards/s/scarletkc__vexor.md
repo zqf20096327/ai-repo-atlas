@@ -1,6 +1,6 @@
 # scarletkc/vexor
 
-⭐ 250 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/scarletkc/vexor) · [官网](https://pypi.org/project/vexor/) · 个人维护 · 中文 README
+⭐ 251 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/scarletkc/vexor) · [官网](https://pypi.org/project/vexor/) · 个人维护 · 中文 README
 
 **为开发者和 AI agent 提供文件与代码的语义搜索**
 
@@ -45,13 +45,13 @@ Vexor 是一个针对文件与代码的语义搜索引擎，构建可复用索�
 
 ```mermaid
 xychart-beta
-    title "scarletkc/vexor 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 245 --> 251
-    line [247, 248, 246, 248, 247, 248, 250, 250]
+    title "scarletkc/vexor 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 245 --> 252
+    line [248, 246, 248, 247, 248, 250, 251]
 ```
 
-2026-11-01 247 → 2026-12-04 250（+3）
+2026-11-02 248 → 2026-12-05 251（+3）
 
 
 ---

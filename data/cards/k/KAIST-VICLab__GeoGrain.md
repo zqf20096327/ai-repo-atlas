@@ -45,13 +45,13 @@ KAIST VICLab 的 GeoGrain 论文官方实现仓库，提出一个面向遥感影
 
 ```mermaid
 xychart-beta
-    title "KAIST-VICLab/GeoGrain 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-04"]
+    title "KAIST-VICLab/GeoGrain 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 13]
+    line [10, 11, 13, 13]
 ```
 
-2026-11-27 10 → 2026-12-04 13（+3）
+2026-11-27 10 → 2026-12-05 13（+3）
 
 
 ---

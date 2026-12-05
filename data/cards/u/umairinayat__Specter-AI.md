@@ -1,6 +1,6 @@
 # umairinayat/Specter-AI
 
-⭐ 21 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/umairinayat/Specter-AI) · [官网](https://umairinayat.github.io/Specter-AI/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/umairinayat/Specter-AI) · [官网](https://umairinayat.github.io/Specter-AI/) · 个人维护
 
 **屏幕/会议 AI 副驾：不可见于共享的悬浮助手**
 
@@ -46,12 +46,12 @@ Electron + React + TypeScript 桌面应用：在屏幕上叠加对屏幕共享�
 ```mermaid
 xychart-beta
     title "umairinayat/Specter-AI 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 18 --> 23
-    line [20, 19, 20, 22, 21, 21]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 18 --> 24
+    line [20, 19, 20, 22, 21, 23]
 ```
 
-2026-11-01 20 → 2026-12-04 21（+1）
+2026-11-02 20 → 2026-12-05 23（+3）
 
 
 ---

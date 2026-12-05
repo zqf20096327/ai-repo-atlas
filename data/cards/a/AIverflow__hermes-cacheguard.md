@@ -1,6 +1,6 @@
 # AIverflow/hermes-cacheguard
 
-⭐ 5 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AIverflow/hermes-cacheguard) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AIverflow/hermes-cacheguard) · 个人维护
 
 **Hermes 插件：防止向过期缓存浪费 LLM 调用费用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AIverflow/hermes-cacheguard 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-05"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-08 4 → 2026-12-04 5（+1）
+2026-11-08 4 → 2026-12-05 5（+1）
 
 
 ---

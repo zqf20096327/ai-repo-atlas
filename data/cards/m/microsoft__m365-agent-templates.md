@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/m365-agent-templates 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 54 --> 60
-    line [55, 56, 59, 59]
+    title "microsoft/m365-agent-templates 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 55 --> 60
+    line [56, 59, 59]
 ```
 
-2026-10-31 55 → 2026-12-04 59（+4）
+2026-11-01 56 → 2026-12-05 59（+3）
 
 
 ---

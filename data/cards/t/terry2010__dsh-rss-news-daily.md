@@ -1,6 +1,6 @@
 # terry2010/dsh-rss-news-daily
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/terry2010/dsh-rss-news-daily) · [官网](https://github.com/terry2010/dsh-rss-news-daily) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/terry2010/dsh-rss-news-daily) · [官网](https://github.com/terry2010/dsh-rss-news-daily) · 个人维护 · 中文 README
 
 **dsh 新闻插件：RSS 聚合订阅 + AI 每日精选与翻译**
 
@@ -41,6 +41,18 @@
 > L12: `dsh-rss-news-daily` 是一款运行在 dsh 中的新闻阅读与整理工具。你可以把常看的新闻网站订阅到一起，让插件定时收集更新；再用「全部新闻」随时浏览，或交给 AI 整理成每日精选和时段快报。
 > L20: 插件会定时检查你启用的新闻源，并根据新闻内容进行整理。打开「每日精选」，可以阅读当天的重点新闻和 AI 总结；「时段快报」则帮助你快速了解最近一段时间值得留意的动态。没有时间逐条阅读时，先看精选内容就能对当天新闻形成概览。
 > L45: 首次使用 AI 精选、总结或翻译前，请确保 dsh 已配置可用的 AI 模型。新闻内容由订阅源提供；能否查看原文全文取决于原始网站。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "terry2010/dsh-rss-news-daily 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

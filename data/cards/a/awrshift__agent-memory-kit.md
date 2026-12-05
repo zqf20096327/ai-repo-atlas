@@ -1,6 +1,6 @@
 # awrshift/agent-memory-kit
 
-⭐ 33 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/awrshift/agent-memory-kit) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/awrshift/agent-memory-kit) · 个人维护
 
 **给 Claude Code 加显式确认记忆的插件：代理提议、你批准、逐行带日期**
 
@@ -46,12 +46,12 @@ Claude Code 插件，为编码代理提供基于纯文本文件的记忆系统�
 ```mermaid
 xychart-beta
     title "awrshift/agent-memory-kit 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-16", "2026-12-05"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-11-01 34 → 2026-12-04 33（-1）
+2026-11-02 34 → 2026-12-05 33（-1）
 
 
 ---

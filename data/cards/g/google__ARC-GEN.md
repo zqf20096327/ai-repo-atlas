@@ -1,6 +1,6 @@
 # google/ARC-GEN
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/google/ARC-GEN) · 组织维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/google/ARC-GEN) · 组织维护
 
 **ARC 抽象推理基准的程序化生成器：复现并扩展 ARC 任务**
 
@@ -45,12 +45,12 @@ Google 发布的 Abstraction and Reasoning Corpus（ARC）仿生程序化基准�
 ```mermaid
 xychart-beta
     title "google/ARC-GEN 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 56 --> 59
-    line [58, 57, 58, 58]
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 56 --> 60
+    line [58, 57, 58, 59]
 ```
 
-2026-11-01 58 → 2026-12-04 58（+0）
+2026-11-02 58 → 2026-12-05 59（+1）
 
 
 ---

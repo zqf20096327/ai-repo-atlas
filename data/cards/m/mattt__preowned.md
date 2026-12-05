@@ -1,6 +1,6 @@
 # mattt/preowned
 
-⭐ 57 · Swift · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mattt/preowned) · 个人维护
+⭐ 58 · Swift · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mattt/preowned) · 个人维护
 
 **把 macOS 内置模型包装成 OpenAI 兼容 API 的本地服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mattt/preowned 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-14", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 50 --> 58
-    line [51, 52, 56, 57, 56, 57]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-26", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 51 --> 59
+    line [52, 56, 57, 56, 57, 58]
 ```
 
-2026-10-30 51 → 2026-12-04 57（+6）
+2026-10-31 52 → 2026-12-05 58（+6）
 
 
 ---

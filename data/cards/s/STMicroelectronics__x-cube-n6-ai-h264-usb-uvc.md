@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "STMicroelectronics/x-cube-n6-ai-h264-usb-uvc 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "STMicroelectronics/x-cube-n6-ai-h264-usb-uvc 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 13 --> 16
-    line [15, 14]
+    line [15, 14, 14]
 ```
 
-2026-11-01 15 → 2026-12-04 14（-1）
+2026-11-02 15 → 2026-12-05 14（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bartvantuijn/noton
 
-⭐ 205 · PHP · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/bartvantuijn/noton) · 个人维护
+⭐ 206 · PHP · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/bartvantuijn/noton) · 个人维护
 
 **自托管文档平台，集成 Ollama/OpenClaw 提供私有 AI 功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bartvantuijn/noton 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 201 --> 206
-    line [203, 202, 204, 205, 205]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 201 --> 207
+    line [203, 202, 204, 205, 206]
 ```
 
-2026-11-01 203 → 2026-12-04 205（+2）
+2026-11-02 203 → 2026-12-05 206（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mujingquan835/Dawang-ppt
 
-⭐ 190 · JavaScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/mujingquan835/Dawang-ppt) · 个人维护 · 中文 README
+⭐ 190 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/mujingquan835/Dawang-ppt) · 个人维护 · 中文 README
 
 **让 AI 从素材一键生成可编辑 HTML 与 PPTX 的中文演示组版引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mujingquan835/Dawang-ppt 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-11-14", "2026-12-02", "2026-12-04"]
+    title "mujingquan835/Dawang-ppt 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-12", "2026-11-14", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 188 --> 193
-    line [192, 191, 190, 189, 190]
+    line [192, 191, 190, 189, 190, 190]
 ```
 
-2026-11-01 192 → 2026-12-04 190（-2）
+2026-11-02 192 → 2026-12-05 190（-2）
 
 
 ---

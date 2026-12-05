@@ -1,6 +1,6 @@
 # BlackTechX011/Hacxgent
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/BlackTechX011/Hacxgent) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/BlackTechX011/Hacxgent) · 个人维护
 
 **面向开发者的自主 CLI 编码 agent，支持多模型接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BlackTechX011/Hacxgent 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-04"]
-    y-axis "stars" 17 --> 22
-    line [19, 18, 20, 19, 20, 21]
+    title "BlackTechX011/Hacxgent 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 23
+    line [19, 18, 20, 19, 20, 21, 22]
 ```
 
-2026-11-01 19 → 2026-12-04 21（+2）
+2026-11-02 19 → 2026-12-05 22（+3）
 
 
 ---

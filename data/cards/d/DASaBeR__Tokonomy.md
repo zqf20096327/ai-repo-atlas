@@ -1,6 +1,6 @@
 # DASaBeR/Tokonomy
 
-⭐ 3 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DASaBeR/Tokonomy) · 个人维护
+⭐ 5 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DASaBeR/Tokonomy) · 个人维护
 
 **给编码 agent 做强弱模型路由与成本核算的 .NET CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DASaBeR/Tokonomy 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-03 3 → 2026-12-04 3（+0）
+2026-12-03 3 → 2026-12-05 5（+2）
 
 
 ---

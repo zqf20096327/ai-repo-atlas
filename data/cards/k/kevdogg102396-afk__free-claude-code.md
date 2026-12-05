@@ -1,6 +1,6 @@
 # kevdogg102396-afk/free-claude-code
 
-⭐ 24 · Shell · MIT · 推送 2026-05-03 · [GitHub](https://github.com/kevdogg102396-afk/free-claude-code) · 个人维护
+⭐ 22 · Shell · MIT · 推送 2026-05-03 · [GitHub](https://github.com/kevdogg102396-afk/free-claude-code) · 个人维护
 
 **免费 AI 编程 agent：用 NVIDIA 开源模型替换 Claude Code 后端**
 
@@ -46,12 +46,12 @@ Nemo Code 以 Claude Code CLI 为运行时依赖，通过本地 LiteLLM 代理�
 ```mermaid
 xychart-beta
     title "kevdogg102396-afk/free-claude-code 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 21 --> 25
+    line [24, 22]
 ```
 
-2026-11-01 24 → 2026-12-04 24（+0）
+2026-11-02 24 → 2026-12-05 22（-2）
 
 
 ---

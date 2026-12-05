@@ -1,6 +1,6 @@
 # YV17labs/GhostDesk
 
-⭐ 160 · Rust · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/YV17labs/GhostDesk) · [官网](https://www.yv17labs.com) · 组织维护
+⭐ 161 · Rust · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/YV17labs/GhostDesk) · [官网](https://www.yv17labs.com) · 组织维护
 
 **给 AI agent 提供可控虚拟桌面的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YV17labs/GhostDesk 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 154 --> 161
-    line [155, 157, 158, 159, 160, 160]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 154 --> 162
+    line [155, 157, 158, 159, 160, 161]
 ```
 
-2026-11-01 155 → 2026-12-04 160（+5）
+2026-11-02 155 → 2026-12-05 161（+6）
 
 
 ---

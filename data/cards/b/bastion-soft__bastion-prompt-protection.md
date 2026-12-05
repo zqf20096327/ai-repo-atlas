@@ -1,6 +1,6 @@
 # bastion-soft/bastion-prompt-protection
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/bastion-soft/bastion-prompt-protection) · [官网](https://bastionsoft.com) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-09-18 · [GitHub](https://github.com/bastion-soft/bastion-prompt-protection) · [官网](https://bastionsoft.com) · 组织维护
 
 **为 LLM 应用本地检测提示注入与越狱的 Python SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bastion-soft/bastion-prompt-protection 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 11（+1）
 
 
 ---

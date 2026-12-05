@@ -1,6 +1,6 @@
 # tyiannak/pyAudioAnalysis
 
-⭐ 6,273 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/tyiannak/pyAudioAnalysis) · [官网](https://magcil.github.io) · 组织维护
+⭐ 6,274 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/tyiannak/pyAudioAnalysis) · [官网](https://magcil.github.io) · 组织维护
 
 **Python 音频分析库：特征提取、分类、分割**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tyiannak/pyAudioAnalysis 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 6269 --> 6274
-    line [6272, 6270, 6271, 6273, 6272, 6273, 6273]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 6269 --> 6275
+    line [6272, 6270, 6271, 6273, 6272, 6273, 6274]
 ```
 
-2026-11-01 6,272 → 2026-12-04 6,273（+1）
+2026-11-02 6,272 → 2026-12-05 6,274（+2）
 
 
 ---

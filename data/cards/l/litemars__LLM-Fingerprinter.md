@@ -1,6 +1,6 @@
 # litemars/LLM-Fingerprinter
 
-⭐ 23 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/litemars/LLM-Fingerprinter) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/litemars/LLM-Fingerprinter) · 个人维护
 
 **黑盒指纹识别系统：探测未知 LLM 所属模型家族**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "litemars/LLM-Fingerprinter 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-02", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-01 22 → 2026-12-04 23（+1）
+2026-11-02 22 → 2026-12-05 24（+2）
 
 
 ---

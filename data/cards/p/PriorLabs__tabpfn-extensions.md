@@ -1,6 +1,6 @@
 # PriorLabs/tabpfn-extensions
 
-⭐ 346 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/PriorLabs/tabpfn-extensions) · [官网](https://www.priorlabs.ai) · 组织维护
+⭐ 347 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/PriorLabs/tabpfn-extensions) · [官网](https://www.priorlabs.ai) · 组织维护
 
 **TabPFN 表格基础模型的社区扩展库：可解释性、贝叶斯优化等**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PriorLabs/tabpfn-extensions 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 337 --> 347
-    line [342, 343, 338, 343, 344, 345, 346, 346]
+    title "PriorLabs/tabpfn-extensions 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 337 --> 348
+    line [343, 338, 343, 344, 345, 346, 347]
 ```
 
-2026-11-01 342 → 2026-12-04 346（+4）
+2026-11-02 343 → 2026-12-05 347（+4）
 
 
 ---

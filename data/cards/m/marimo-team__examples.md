@@ -1,6 +1,6 @@
 # marimo-team/examples
 
-⭐ 73 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/marimo-team/examples) · [官网](https://marimo.io) · 组织维护
+⭐ 74 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/marimo-team/examples) · [官网](https://marimo.io) · 组织维护
 
 **marimo 示例笔记本策展集，供数据探索与工作流起步**
 
@@ -45,12 +45,12 @@ marimo 团队维护的示例笔记本集合：收录可用于数据探索、实�
 ```mermaid
 xychart-beta
     title "marimo-team/examples 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 68 --> 74
-    line [69, 70, 71, 73, 73]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 68 --> 75
+    line [69, 70, 71, 73, 74]
 ```
 
-2026-11-01 69 → 2026-12-04 73（+4）
+2026-11-02 69 → 2026-12-05 74（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # open-vide/openvide
 
-⭐ 34 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/open-vide/openvide) · [官网](https://openvide.com) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/open-vide/openvide) · [官网](https://openvide.com) · 组织维护
 
 **移动端远程管理 Claude Code/Codex 会话的 SSH 守护进程与客户端套件**
 
@@ -46,12 +46,12 @@ OpenVide 是 monorepo，包含 React Native 移动应用、浏览器/眼镜 webv
 ```mermaid
 xychart-beta
     title "open-vide/openvide 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 32 --> 35
+    line [34, 33]
 ```
 
-2026-11-01 34 → 2026-12-04 34（+0）
+2026-11-02 34 → 2026-12-05 33（-1）
 
 
 ---

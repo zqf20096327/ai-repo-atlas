@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "subhansh-dev/Friday-Autonomous-Cognitive-AI-Operating-System 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-21", "2026-12-04"]
+    title "subhansh-dev/Friday-Autonomous-Cognitive-AI-Operating-System 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-21", "2026-12-04", "2026-12-05"]
     y-axis "stars" 18 --> 25
-    line [19, 21, 22, 24]
+    line [19, 21, 22, 24, 24]
 ```
 
-2026-11-01 19 → 2026-12-04 24（+5）
+2026-11-02 19 → 2026-12-05 24（+5）
 
 
 ---

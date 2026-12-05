@@ -1,6 +1,6 @@
 # Iamsdt/chess
 
-⭐ 38 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/Iamsdt/chess) · [官网](https://iamsdt.github.io/chess/) · 个人维护
+⭐ 38 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/Iamsdt/chess) · [官网](https://iamsdt.github.io/chess/) · 个人维护
 
 **浏览器内 AI 国际象棋训练平台：引擎分析+LLM 讲解**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Iamsdt/chess 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-21", "2026-12-04"]
+    title "Iamsdt/chess 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-21", "2026-12-04", "2026-12-05"]
     y-axis "stars" 30 --> 39
-    line [33, 31, 34, 35, 36, 37, 38]
+    line [33, 31, 34, 35, 36, 37, 38, 38]
 ```
 
-2026-11-01 33 → 2026-12-04 38（+5）
+2026-11-02 33 → 2026-12-05 38（+5）
 
 
 ---

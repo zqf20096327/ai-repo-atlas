@@ -1,6 +1,6 @@
 # AminRezaeeyan/NeuroScan
 
-⭐ 18 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/AminRezaeeyan/NeuroScan) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/AminRezaeeyan/NeuroScan) · 个人维护
 
 **脑瘤 MRI 分类模型与研究演示：泄露-free 评测与安全服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AminRezaeeyan/NeuroScan 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-10-31", "2026-12-05"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-10-30 18 → 2026-12-04 18（+0）
+2026-10-31 18 → 2026-12-05 19（+1）
 
 
 ---

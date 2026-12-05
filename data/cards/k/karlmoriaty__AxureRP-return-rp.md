@@ -1,6 +1,6 @@
 # karlmoriaty/AxureRP-return-rp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://github.com/karlmoriaty/AxurePR-return-rp#quickstart) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://github.com/karlmoriaty/AxurePR-return-rp#quickstart) · 个人维护 · 中文 README
 
 **给设计师/产品经理的 AI 原型生成器：产出可编辑的 Axure .rp 文件**
 
@@ -41,6 +41,18 @@
 > L13:  return_rp — an AI-native canvas that compiles to a native Axure project
 > L22: |A screenshot, a brief, a PRD, or RP/1 source|A native `.rp`, a browser preview, HTML / CSS / JS export, and struct
 > L43: 1. **Write intent as source.** Screenshots go through the tracing pipeline; briefs and PRDs become RP/1 directly. P
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "karlmoriaty/AxureRP-return-rp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 32 --> 49
+    line [33, 48]
+```
+
+2026-12-04 33 → 2026-12-05 48（+15）
 
 
 ---

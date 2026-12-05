@@ -1,6 +1,6 @@
 # yushui2022/Moltskin-Browser
 
-⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin/releases) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin/releases) · 个人维护 · 中文 README
 
 **面向社媒运营者的本地反指纹浏览器与多窗口 AI 自动化工作台**
 
@@ -41,6 +41,18 @@
 > L39: **Moltskin** is a local-first, open-source anti-detect browser and multi-window AI automation studio built on a cus
 > L63: |Bind **Social, E-Commerce, AI & Email** (`Gmail`, `Outlook`, `Proton`, `Yahoo`, `Work Mail`) on a single profile w
 > L125: Connect **Claude Code**, **OpenAI Codex**, **Cursor**, **Claude Desktop**, or **Antigravity** directly to your loc
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yushui2022/Moltskin-Browser 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
+```
+
+2026-12-04 20 → 2026-12-05 21（+1）
 
 
 ---

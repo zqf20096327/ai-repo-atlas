@@ -1,6 +1,6 @@
 # agentscope-ai/DojoZero
 
-⭐ 57 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/agentscope-ai/DojoZero) · [官网](https://dojozero.live) · 组织维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/agentscope-ai/DojoZero) · [官网](https://dojozero.live) · 组织维护 · 中文 README
 
 **运行 AI agent 于实时体育数据做赛事预测的平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentscope-ai/DojoZero 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 55 --> 59
+    line [56, 57, 58]
 ```
 
-2026-11-01 56 → 2026-12-04 57（+1）
+2026-11-02 56 → 2026-12-05 58（+2）
 
 
 ---

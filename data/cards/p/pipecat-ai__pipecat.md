@@ -1,10 +1,10 @@
 # pipecat-ai/pipecat
 
-⭐ 17,581 · Python · BSD-2-Clause · 推送 2026-12-03 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
+⭐ 17,606 · Python · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
 
-**给开发者的实时语音与多模态 AI Agent 构建框架**
+**语音与多模态实时 AI Agent 的 Python 构建框架**
 
-开源 Python 框架，用于构建实时语音和多模态对话 Agent，可组成单 Agent 或多 Agent 系统（handoff、并行 fan-out、共享总线、跨进程/机器分布式部署）。框架编排音频/视频、AI 服务、传输层（WebRTC/WebSocket）与对话管线。提供多平台客户端 SDK（JS/React/Swift/Kotlin/C++/ESP32）、内置 Pipecat Flows 结构化对话、CLI 脚手架与部署工具、Pipecat Cloud 部署。支持 Python 3.11–3.14；部分 extras（local、gstreamer）需要系统依赖。
+开源 Python 框架，用于构建实时语音与多模态对话 Agent：编排语音识别、TTS、LLM、传输层与会话管线，支持单 Agent 或多 Agent（移交、并行扇出、共享总线、跨进程/机器分布式部署）。以插件化服务接入数十家 STT/TTS/LLM 供应商，传输支持 WebRTC/WebSocket。提供 JavaScript/React/Swift/Kotlin 等客户端 SDK、CLI 脚手架与部署工具，由 Daily 与社区维护。Python 3.11–3.14 运行。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,39 +27,39 @@
 
 ## 能力要点
 
-- 多 Agent 编排：handoff、并行 fan-out、sidecar 与分布式部署
-- 集成 30+ 家语音识别/LLM/语音合成/语音到语音服务
-- 多平台客户端 SDK：JavaScript、React、Swift、Kotlin、C++、ESP32
-- CLI 脚手架一键生成可运行 bot 并部署到 Pipecat Cloud
+- 提供 STT、LLM、TTS、Speech-to-Speech 等 10 余类服务的插件化集成
+- 多 Agent 编排：handoff、并行扇出、sidecar、分布式部署
+- 官方多平台客户端 SDK（JS/React/Swift/Kotlin/C++/ESP32）
+- CLI 脚手架、Pipecat Flows 结构化对话与调试工具链
 
 ## 适用场景
 
-- 构建电话客服与外呼语音 Agent（Twilio、Plivo 等）
-- 开发语音助手与 AI 陪伴类实时对话应用
-- 搭建多 Agent 协作的复杂对话系统
-- 用 Pipecat Flows 以 YAML 定义分步业务流程
+- 构建电话客服或外呼语音 Agent
+- 搭建带语音与视频的多模态助手应用
+- 实现多 Agent 协作或移交的复杂对话系统
 
 ## 场景标签
 
-`语音 Agent` `Agent 框架` `多智能体` · 领域:Agent 开发
+`语音 Agent` `Agent 框架` `多模态` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Pipecat** is an open-source Python framework for building real-time voice and multimodal conversational agents. Bu
-> L87: ## 🧩 Available services
+> L24: - **Pluggable**: Supports many AI services and tools
+> L92: |LLMs|Anthropic, AWS, Azure, Baseten, Cerebras, Crusoe, Deepgram, DeepSeek, Fireworks AI, Gemini, Grok, Groq, Incep
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pipecat-ai/pipecat 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 16695 --> 17661
-    line [16959, 16975, 16775, 17128, 17178, 17201, 17224, 17247, 17261, 17271, 17298, 17305, 17324, 17347, 17363, 17368, 17377, 17401, 17438, 17457, 17484, 17496, 17515, 17542, 17564, 17581]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 16692 --> 17689
+    line [16975, 16775, 17128, 17178, 17201, 17224, 17247, 17261, 17271, 17298, 17305, 17324, 17347, 17363, 17368, 17377, 17401, 17438, 17457, 17484, 17496, 17515, 17542, 17564, 17581, 17606]
 ```
 
-2026-11-01 16,959 → 2026-12-04 17,581（+622）
+2026-11-02 16,975 → 2026-12-05 17,606（+631）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `b972cfab823d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d42246ecf294` · [字段定义](../../DATASET.md)*

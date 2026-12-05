@@ -44,12 +44,12 @@ Google 维护的 Python SDK 集合，用于将 MCP Toolbox（数据库工具服�
 ```mermaid
 xychart-beta
     title "googleapis/mcp-toolbox-sdk-python 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 191 --> 194
     line [192, 193, 193]
 ```
 
-2026-11-01 192 → 2026-12-04 193（+1）
+2026-11-02 192 → 2026-12-05 193（+1）
 
 
 ---

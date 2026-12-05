@@ -1,6 +1,6 @@
 # malenezi/saudi-agentic-ai-entrepreneurship-academy
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy) · [官网](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/) · 个人维护
+⭐ 4 · HTML · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy) · [官网](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/) · 个人维护
 
 **沙特市场 AI 智能体创业的阿拉伯语开放式参考与课程**
 
@@ -41,6 +41,18 @@
 > L7: > مرجع مفتوح لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة، محتواه باللغة العربية أساساً: يُستخدم اليوم، دون ت
 > L49: |1. قاعدة المعرفة|الدروس الثمانية والعشرون مرتبةً بحسب الموضوع، تُقرأ دون التسجيل في مقرر|متاح؛ لم يُجرَّب مع متعلم
 > L50: |2. **إطار المعرفة بالسوق السعودي**|اثنا عشر مجالاً: التأسيس، تنظيم الذكاء الاصطناعي، البيانات، الأمن السيبراني، ال
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "malenezi/saudi-agentic-ai-entrepreneurship-academy 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

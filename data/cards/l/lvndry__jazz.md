@@ -1,6 +1,6 @@
 # lvndry/jazz
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
 
 **Agent 运行框架：把模型配置成可无人值守运行的助手**
 
@@ -47,12 +47,12 @@ Jazz 是一个 agent harness：通过单个 JSON 文件定义主模型与伴生�
 ```mermaid
 xychart-beta
     title "lvndry/jazz 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-05"]
     y-axis "stars" 53 --> 57
     line [54, 55, 56, 56]
 ```
 
-2026-11-01 54 → 2026-12-04 56（+2）
+2026-11-02 54 → 2026-12-05 56（+2）
 
 
 ---

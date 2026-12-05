@@ -1,6 +1,6 @@
 # 1mrnewton/cutlass
 
-⭐ 87 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护 · 中文 README
+⭐ 88 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护 · 中文 README
 
 **Rust 编写的跨平台时间线视频剪辑器，内置对话式剪辑助手**
 
@@ -45,12 +45,12 @@ Cutlass 是一个时间线视频编辑器，支持轨道剪辑、速度曲线、
 ```mermaid
 xychart-beta
     title "1mrnewton/cutlass 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 85 --> 88
-    line [86, 87, 87]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 88]
 ```
 
-2026-11-30 86 → 2026-12-04 87（+1）
+2026-11-30 86 → 2026-12-05 88（+2）
 
 
 ---

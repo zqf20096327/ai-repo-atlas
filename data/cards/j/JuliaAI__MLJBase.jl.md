@@ -1,6 +1,6 @@
 # JuliaAI/MLJBase.jl
 
-⭐ 164 · Julia · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JuliaAI/MLJBase.jl) · 组织维护
+⭐ 163 · Julia · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JuliaAI/MLJBase.jl) · 组织维护
 
 **MLJ 机器学习框架的核心功能库，供开发者使用**
 
@@ -46,12 +46,12 @@ Julia 语言 MLJ 机器学习框架的核心功能仓库，面向开发者而非
 ```mermaid
 xychart-beta
     title "JuliaAI/MLJBase.jl 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-18", "2026-12-05"]
     y-axis "stars" 162 --> 165
-    line [163, 164, 164]
+    line [163, 164, 163]
 ```
 
-2026-11-01 163 → 2026-12-04 164（+1）
+2026-11-02 163 → 2026-12-05 163（+0）
 
 
 ---

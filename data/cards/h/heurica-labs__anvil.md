@@ -1,6 +1,6 @@
 # heurica-labs/anvil
 
-⭐ 55 · Swift · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
+⭐ 56 · Swift · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
 
 **原生 macOS 编码代理应用：描述改动即自动探索、编辑、运行测试**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "heurica-labs/anvil 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 48 --> 56
-    line [49, 50, 51, 53, 55]
+    title "heurica-labs/anvil 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 48 --> 57
+    line [49, 50, 51, 53, 55, 56]
 ```
 
-2026-11-28 49 → 2026-12-04 55（+6）
+2026-11-28 49 → 2026-12-05 56（+7）
 
 
 ---

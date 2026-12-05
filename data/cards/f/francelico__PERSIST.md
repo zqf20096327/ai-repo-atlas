@@ -1,6 +1,6 @@
 # francelico/PERSIST
 
-⭐ 134 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/francelico/PERSIST) · [官网](https://francelico.github.io/persist.github.io/) · 组织维护
+⭐ 133 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/francelico/PERSIST) · [官网](https://francelico.github.io/persist.github.io/) · 组织维护
 
 **科研代码：生成可探索体素世界的持久 3D 状态世界模型**
 
@@ -46,12 +46,12 @@ ICML 2026 论文 Beyond Pixel Histories 的官方代码库。PERSIST 是基于�
 ```mermaid
 xychart-beta
     title "francelico/PERSIST 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-30", "2026-12-05"]
     y-axis "stars" 126 --> 135
-    line [128, 127, 129, 130, 131, 132, 134, 134]
+    line [128, 127, 129, 130, 131, 132, 134, 133]
 ```
 
-2026-11-01 128 → 2026-12-04 134（+6）
+2026-11-02 128 → 2026-12-05 133（+5）
 
 
 ---

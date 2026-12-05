@@ -1,6 +1,6 @@
 # osintshifu/Cyber-Intelligence-GPT
 
-⭐ 123 · 推送 2026-10-09 · [GitHub](https://github.com/osintshifu/Cyber-Intelligence-GPT) · [官网](https://chatgpt.com/g/g-65xhTBjZu-cyber-intelligence-gpt) · 个人维护
+⭐ 125 · 推送 2026-10-09 · [GitHub](https://github.com/osintshifu/Cyber-Intelligence-GPT) · [官网](https://chatgpt.com/g/g-65xhTBjZu-cyber-intelligence-gpt) · 个人维护
 
 **面向调查员的网络情报 Custom GPT：OSINT/DFIR/威胁情报调查与报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "osintshifu/Cyber-Intelligence-GPT 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 119 --> 124
-    line [120, 121, 120, 122, 123, 123]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 119 --> 126
+    line [120, 121, 120, 122, 123, 125]
 ```
 
-2026-11-01 120 → 2026-12-04 123（+3）
+2026-11-02 120 → 2026-12-05 125（+5）
 
 
 ---

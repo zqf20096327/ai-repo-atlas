@@ -1,6 +1,6 @@
 # Scottcjn/vintage-voice
 
-⭐ 39 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/vintage-voice) · [官网](https://elyanlabs.ai) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/vintage-voice) · [官网](https://elyanlabs.ai) · 个人维护
 
 **复刻历史语音风格的开源 TTS 微调模型（跨大西洋腔等）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/vintage-voice 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 38 --> 44
-    line [43, 42, 41, 40, 39, 39]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 37 --> 44
+    line [43, 42, 41, 40, 39, 38]
 ```
 
-2026-10-30 43 → 2026-12-04 39（-4）
+2026-10-31 43 → 2026-12-05 38（-5）
 
 
 ---

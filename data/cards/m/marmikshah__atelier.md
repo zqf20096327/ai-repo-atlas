@@ -1,6 +1,6 @@
 # marmikshah/atelier
 
-⭐ 50 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
+⭐ 51 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
 **给 AI Agent 用的无头像素画与动画编辑工具**
 
@@ -39,6 +39,18 @@
 
 > L3: Atelier is an offline, headless pixel-art editor for command-line tools and AI agents. Create layered sprites and an
 > L5: Use it directly from a shell, or connect an agent such as Claude Code or Codex through MCP (Model Context Protocol).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marmikshah/atelier 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
+```
+
+2026-12-04 50 → 2026-12-05 51（+1）
 
 
 ---

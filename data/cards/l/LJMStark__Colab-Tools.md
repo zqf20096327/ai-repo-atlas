@@ -1,6 +1,6 @@
 # LJMStark/Colab-Tools
 
-⭐ 49 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/) · 个人维护 · 中文 README
+⭐ 51 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/) · 个人维护 · 中文 README
 
 **给 Colab 用户一键部署 H3 视频模型并管理 GPU 账单的桌面工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LJMStark/Colab-Tools 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 53
-    line [3, 7, 22, 31, 34, 38, 47, 49]
+    title "LJMStark/Colab-Tools 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 55
+    line [3, 7, 22, 31, 34, 38, 47, 49, 51]
 ```
 
-2026-11-26 3 → 2026-12-04 49（+46）
+2026-11-26 3 → 2026-12-05 51（+48）
 
 
 ---

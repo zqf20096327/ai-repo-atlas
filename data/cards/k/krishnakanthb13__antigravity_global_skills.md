@@ -1,6 +1,6 @@
 # krishnakanthb13/antigravity_global_skills
 
-⭐ 74 · Python · NOASSERTION · 推送 2026-07-04 · [GitHub](https://github.com/krishnakanthb13/antigravity_global_skills) · [官网](https://antigravity.google/docs/skills) · 个人维护
+⭐ 75 · Python · NOASSERTION · 推送 2026-07-04 · [GitHub](https://github.com/krishnakanthb13/antigravity_global_skills) · [官网](https://antigravity.google/docs/skills) · 个人维护
 
 **Antigravity IDE 的 22+ 个 agent 技能集：斜杠命令自动化开发任务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "krishnakanthb13/antigravity_global_skills 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 65 --> 75
-    line [66, 67, 68, 69, 70, 71, 72, 73, 74]
+    title "krishnakanthb13/antigravity_global_skills 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 65 --> 76
+    line [66, 67, 68, 69, 70, 71, 72, 73, 74, 75]
 ```
 
-2026-11-01 66 → 2026-12-04 74（+8）
+2026-11-02 66 → 2026-12-05 75（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide
 
-⭐ 94 · 推送 2026-11-26 · [GitHub](https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 103 · 推送 2026-11-26 · [GitHub](https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 算力租户的 CoreGold 虚拟卡支付开卡充值教程**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 8 --> 101
-    line [15, 32, 49, 80, 94]
+    title "MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide 星数(近 6 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 7 --> 111
+    line [15, 32, 49, 80, 94, 103]
 ```
 
-2026-11-28 15 → 2026-12-04 94（+79）
+2026-11-28 15 → 2026-12-05 103（+88）
 
 
 ---

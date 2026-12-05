@@ -1,6 +1,6 @@
 # FuelMagistrateLead/photoshop-ai-smart-enhance
 
-⭐ 112 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/FuelMagistrateLead/photoshop-ai-smart-enhance) · 个人维护
+⭐ 112 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/FuelMagistrateLead/photoshop-ai-smart-enhance) · 个人维护
 
 **Photoshop CC 2024+ 的机器学习图像增强扩展插件**
 
@@ -44,13 +44,13 @@ Adobe Photoshop 的 UXP 原生扩展（CC 2024+），用机器学习算法自动
 
 ```mermaid
 xychart-beta
-    title "FuelMagistrateLead/photoshop-ai-smart-enhance 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-12-04"]
-    y-axis "stars" 111 --> 114
-    line [113, 112, 112]
+    title "FuelMagistrateLead/photoshop-ai-smart-enhance 星数(近 2 点)"
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
 ```
 
-2026-11-01 113 → 2026-12-04 112（-1）
+2026-11-02 112 → 2026-12-05 112（+0）
 
 
 ---

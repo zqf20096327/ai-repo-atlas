@@ -1,6 +1,6 @@
 # Protocol-Lattice/harness-router
 
-⭐ 24 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/Protocol-Lattice/harness-router) · [官网](https://harness-router.vercel.app) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/Protocol-Lattice/harness-router) · [官网](https://harness-router.vercel.app) · 组织维护
 
 **嵌入 agent harness 的工具选择决策层：为下一步调用挑选工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Protocol-Lattice/harness-router 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 22 --> 25
-    line [24, 23, 24, 24]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 22 --> 26
+    line [24, 23, 24, 25]
 ```
 
-2026-11-01 24 → 2026-12-04 24（+0）
+2026-11-02 24 → 2026-12-05 25（+1）
 
 
 ---

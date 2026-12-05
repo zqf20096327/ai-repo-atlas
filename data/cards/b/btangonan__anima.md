@@ -46,12 +46,12 @@ Tauri v2 + Rust 构建的 4MB macOS 桌面应用，将 Claude Code 作为子进�
 ```mermaid
 xychart-beta
     title "btangonan/anima 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 18（+0）
 
 
 ---

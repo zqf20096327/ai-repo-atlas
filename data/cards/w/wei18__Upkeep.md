@@ -1,6 +1,6 @@
 # wei18/Upkeep
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/wei18/Upkeep) · [官网](https://github.com/wei18/Upkeep/releases/latest) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wei18/Upkeep) · [官网](https://github.com/wei18/Upkeep/releases/latest) · 个人维护 · 中文 README
 
 **AI 审计团队技能：检测仓库文档/规范/资源漂移**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wei18/Upkeep 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-13", "2026-11-20", "2026-12-05"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-01 16 → 2026-12-04 18（+2）
+2026-11-02 16 → 2026-12-05 18（+2）
 
 
 ---

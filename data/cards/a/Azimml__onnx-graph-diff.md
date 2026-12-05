@@ -1,6 +1,6 @@
 # Azimml/onnx-graph-diff
 
-⭐ 11 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/Azimml/onnx-graph-diff) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/Azimml/onnx-graph-diff) · 个人维护 · 中文 README
 
 **静态比对两个 ONNX 模型的 N:M 子图差异并给出等价性证明报告**
 
@@ -40,6 +40,18 @@
 > L7: **Statically compare two ONNX models and explain the N:M subgraph differences that a graph-optimization pass introdu
 > L31: |**LLM-assisted anchor selection**|`--method llm`|The tool computes coarse anchor candidates deterministically, the
 > L34: The deterministic route is the default and needs no API key. The two LLM routes are useful for the harder, unseen r
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/onnx-graph-diff 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-04 11 → 2026-12-05 13（+2）
 
 
 ---

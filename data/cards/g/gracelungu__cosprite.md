@@ -1,6 +1,6 @@
 # gracelungu/cosprite
 
-⭐ 88 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
+⭐ 100 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
 
 **与 Claude Code 等 agent 协作制作像素精灵的编辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gracelungu/cosprite 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 19 --> 94
-    line [25, 68, 78, 88]
+    title "gracelungu/cosprite 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 18 --> 107
+    line [25, 68, 78, 88, 100]
 ```
 
-2026-11-30 25 → 2026-12-04 88（+63）
+2026-11-30 25 → 2026-12-05 100（+75）
 
 
 ---

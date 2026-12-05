@@ -1,6 +1,6 @@
 # fingentic/revolut-mcp
 
-⭐ 40 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/fingentic/revolut-mcp) · [官网](https://fingentic.github.io/revolut-mcp/) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/fingentic/revolut-mcp) · [官网](https://fingentic.github.io/revolut-mcp/) · 组织维护
 
 **连接 AI 助手与 Revolut Business API 的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Model Context Protocol 服务器，桥接 Claude、Cursor 等 AI 助手与 Revol
 ```mermaid
 xychart-beta
     title "fingentic/revolut-mcp 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 33 --> 41
-    line [35, 34, 37, 38, 39, 40, 40]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 33 --> 42
+    line [35, 34, 37, 38, 39, 40, 41]
 ```
 
-2026-11-01 35 → 2026-12-04 40（+5）
+2026-11-02 35 → 2026-12-05 41（+6）
 
 
 ---

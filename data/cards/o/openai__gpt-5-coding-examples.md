@@ -1,6 +1,6 @@
 # openai/gpt-5-coding-examples
 
-⭐ 1,913 · HTML · MIT · 推送 2025-12-11 · [GitHub](https://github.com/openai/gpt-5-coding-examples) · [官网](https://gpt5-coding-examples.vercel.app/) · 组织维护
+⭐ 1,912 · HTML · MIT · 推送 2025-12-11 · [GitHub](https://github.com/openai/gpt-5-coding-examples) · [官网](https://gpt5-coding-examples.vercel.app/) · 组织维护
 
 **GPT-5 单提示生成的编码示例合集，供参考与二次创作**
 
@@ -44,13 +44,13 @@ OpenAI 维护的示例库：收录全部由 GPT-5/GPT-5.2 单次提示生成、�
 
 ```mermaid
 xychart-beta
-    title "openai/gpt-5-coding-examples 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-10", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-04"]
+    title "openai/gpt-5-coding-examples 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-05"]
     y-axis "stars" 1911 --> 1916
-    line [1912, 1913, 1912, 1914, 1915, 1914, 1913, 1913]
+    line [1913, 1912, 1914, 1915, 1914, 1913, 1912]
 ```
 
-2026-11-01 1,912 → 2026-12-04 1,913（+1）
+2026-11-02 1,913 → 2026-12-05 1,912（-1）
 
 
 ---

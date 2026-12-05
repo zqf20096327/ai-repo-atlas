@@ -1,6 +1,6 @@
 # microsoft/healthcare-ai-model-evaluator
 
-⭐ 59 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/microsoft/healthcare-ai-model-evaluator) · 组织维护
+⭐ 60 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/microsoft/healthcare-ai-model-evaluator) · 组织维护
 
 **医疗 AI 模型评测基准平台：供医护团队验证模型输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/healthcare-ai-model-evaluator 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-04"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-01", "2026-12-05"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-10-31 59 → 2026-12-04 59（+0）
+2026-11-01 59 → 2026-12-05 60（+1）
 
 
 ---

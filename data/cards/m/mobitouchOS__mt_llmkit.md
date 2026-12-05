@@ -1,6 +1,6 @@
 # mobitouchOS/mt_llmkit
 
-⭐ 15 · Dart · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mobitouchOS/mt_llmkit) · [官网](https://mobitouch.net/) · 组织维护
+⭐ 16 · Dart · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mobitouchOS/mt_llmkit) · [官网](https://mobitouch.net/) · 组织维护
 
 **Flutter 移动端 LLM 工具包：本地 GGUF 推理、云端统一接口与本地 RAG**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mobitouchOS/mt_llmkit 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

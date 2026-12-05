@@ -1,10 +1,10 @@
 # eracle/OpenOutreach
 
-⭐ 3,934 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/eracle/OpenOutreach) · [官网](https://openoutreach.app) · 个人维护
+⭐ 3,942 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/eracle/OpenOutreach) · [官网](https://openoutreach.app) · 个人维护
 
-**自托管 CLI：为 B2B 卖家自动找线索、判定匹配理由并发邮件**
+**自助托管的 B2B 获客 AI agent：描述产品即自动寻找、解释并邮件触达潜在客户**
 
-自托管的开源线索开发代理：用户输入产品描述与目标市场，系统从授权数据源检索候选者，LLM 依据推断的 ICP 逐人判定是否匹配并写出理由，通过置信门控决定是否付费解析工作邮箱，再从用户自己的邮箱发出开场邮件。由 OpenOutFind（发现/判定/CRM）与 OpenOutSend（发送代理/发信守卫）两个独立程序组成，本仓库为编排器。需要 LLM API key、BetterContact key 与邮箱 SMTP 凭据；状态存于 ~/.openoutreach，无浏览器、无容器。
+一个自托管的命令行工具，用户输入产品描述与目标市场，工具从授权数据源检索匹配候选人，用 LLM 按推断的 ICP 逐人判定并写出入选理由，再从用户自己的邮箱发送开场邮件。管线为 discover→qualify→gate→resolve→write→send，付费的邮箱解析步骤由置信度门控配额。由三个包组成：发现/甄别的 OpenOutFind、发信的 OpenOutSend、以及提供向导与单一命令的编排器 OpenOutreach。无浏览器、无社交账号、无爬取。输出 CSV 兼容 Instantly/Smartlead 导入格式。运营依赖 LLM API key、BetterContact key、产品描述和 SMTP 邮箱。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 发现→判定→门控→解析→撰写→发送六步流水线，判定理由随线索以纯文本输出
-- CSV 输出列名兼容 Instantly/Smartlead 导入器，无需字段映射
-- 附带 Claude Code 插件与通用 SKILL.md，其他 agent 可直接调用同一 CLI
-- LLM key 与 SMTP 登录在引导阶段即被验证；状态持久化于 ~/.openoutreach
+- LLM 逐个候选判定 ICP 匹配并以文字写出入选理由
+- 置信度门控配额付费邮箱解析，检索免费
+- CSV 输出列名兼容 Instantly/Smartlead 免映射导入
+- 自带 Claude Code 插件与通用 SKILL.md，可被任意 agent 调用
 
 ## 适用场景
 
-- 用一句话产品描述代替手工整理线索清单
-- 把带判定理由的线索导出到既有邮件序列工具
-- 在 agent 会话里直接调用 find/send 拉取线索
+- B2B 团队自动发现符合 ICP 的潜客并发送冷邮件
+- 为营销线索数据库自动化生成带理由的甄别清单
+- 通过 agent 会话中直接拉取线索并导出到邮件序列工具
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L22: OpenOutreach is a **self-hosted, open-source lead finder that qualifies for you — and then writes
 > L216: 4. **An LLM qualifies each candidate** against your ICP and **writes down why**. A Gaussian Process
-> L220: 6. **The outreach agent writes each opener** from the same product description, and the send guards
+> L73: ## 🤖 Use it from Claude Code
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "eracle/OpenOutreach 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3340 --> 3988
-    line [3458, 3465, 3394, 3555, 3597, 3646, 3673, 3686, 3703, 3720, 3739, 3748, 3764, 3773, 3798, 3807, 3813, 3825, 3844, 3850, 3857, 3871, 3884, 3902, 3919, 3934]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3340 --> 3996
+    line [3465, 3394, 3555, 3597, 3646, 3673, 3686, 3703, 3720, 3739, 3748, 3764, 3773, 3798, 3807, 3813, 3825, 3844, 3850, 3857, 3871, 3884, 3902, 3919, 3934, 3942]
 ```
 
-2026-11-01 3,458 → 2026-12-04 3,934（+476）
+2026-11-02 3,465 → 2026-12-05 3,942（+477）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `2331dffa07df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e7ee492aa61e` · [字段定义](../../DATASET.md)*

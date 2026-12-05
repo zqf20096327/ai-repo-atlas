@@ -1,6 +1,6 @@
 # PrivateInverter/ComfyUI
 
-⭐ 214 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PrivateInverter/ComfyUI) · 组织维护
+⭐ 213 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/PrivateInverter/ComfyUI) · 组织维护
 
 **本地运行的节点式扩散模型生成图形界面与后端**
 
@@ -40,6 +40,18 @@ ComfyUI 提供一个图编辑器：加载 checkpoint、编码提示词、采样�
 > L18: ComfyUI is a graph editor for diffusion models. Instead of a form with twelve sliders, you get a
 > L25: - 🎛 **Model support** — SD 1.5, SDXL, SD3, Flux, Chroma, video and audio diffusion models
 > L30: - 🌐 **API** — `POST /prompt`, WebSocket progress events, `/history`, `/view`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PrivateInverter/ComfyUI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 212 --> 215
+    line [214, 213]
+```
+
+2026-12-04 214 → 2026-12-05 213（-1）
 
 
 ---

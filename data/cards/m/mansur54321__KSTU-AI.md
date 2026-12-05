@@ -41,6 +41,18 @@
 > L45: * **Multi-Model System:** Gemini 4 Hydrogen (`gemini-4-hydrogen`) и Gemini 3.5 Flash-Lite с авто-переключением при 
 > L63: * **Fast режим в Platonus:** При включённых «Pro ключ» и «Fast режим» текущий и два следующих вопроса решаются пара
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mansur54321/KSTU-AI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `52ae3e29e4c3` · [字段定义](../../DATASET.md)*

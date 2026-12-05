@@ -1,6 +1,6 @@
 # BlazeStudio/HH-Auto-Response
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/BlazeStudio/HH-Auto-Response) · [官网](https://blazestudio.github.io/HH-Auto-Response/) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/BlazeStudio/HH-Auto-Response) · [官网](https://blazestudio.github.io/HH-Auto-Response/) · 个人维护
 
 **面向求职者的 hh.ru 自动投递桌面工具：AI 写信、填问卷、处理聊天**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BlazeStudio/HH-Auto-Response 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04"]
+    title "BlazeStudio/HH-Auto-Response 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 14 --> 70
-    line [48, 49, 63, 65, 66, 23, 18, 19, 18, 19]
+    line [48, 49, 63, 65, 66, 23, 18, 19, 18, 19, 20]
 ```
 
-2026-10-30 48 → 2026-12-04 19（-29）
+2026-10-31 48 → 2026-12-05 20（-28）
 
 
 ---

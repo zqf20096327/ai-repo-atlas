@@ -44,13 +44,13 @@ ai-screen 让 AI agent 操作用户当前打开的任意窗口（Chrome、Excel�
 
 ```mermaid
 xychart-beta
-    title "Shpik-code/ai-screen 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "Shpik-code/ai-screen 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-12-03 5 → 2026-12-04 7（+2）
+2026-12-03 5 → 2026-12-05 7（+2）
 
 
 ---

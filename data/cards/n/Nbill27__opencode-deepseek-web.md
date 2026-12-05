@@ -1,6 +1,6 @@
 # Nbill27/opencode-deepseek-web
 
-⭐ 11 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Nbill27/opencode-deepseek-web) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Nbill27/opencode-deepseek-web) · 个人维护
 
 **把免费 DeepSeek 网页账号转为本地 OpenAI 兼容接口供 opencode 使用**
 
@@ -46,12 +46,12 @@ Python 编写的本地中继：从专用 Firefox 配置提取 chat.deepseek.com 
 ```mermaid
 xychart-beta
     title "Nbill27/opencode-deepseek-web 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-16", "2026-12-04"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-16", "2026-12-05"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 11, 12]
 ```
 
-2026-11-08 9 → 2026-12-04 11（+2）
+2026-11-08 9 → 2026-12-05 12（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # copsecheese/comfyui-portable-triton-sageattention-cuda-x64
 
-⭐ 75 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/copsecheese/comfyui-portable-triton-sageattention-cuda-x64) · [官网](https://befreg.com.py/channel.php?rel=comfyui-portable-triton-sageattention-cuda-x64) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 免安装版 ComfyUI 分发包：预配 CUDA/Triton 即解压运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

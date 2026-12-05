@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PedroMarinhoDev/ComfyUI-Moss-Image-Edit-Native 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-11", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 16 --> 22
-    line [17, 19, 20, 21, 21]
+    title "PedroMarinhoDev/ComfyUI-Moss-Image-Edit-Native 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21, 21]
 ```
 
-2026-10-30 17 → 2026-12-04 21（+4）
+2026-10-31 19 → 2026-12-05 21（+2）
 
 
 ---

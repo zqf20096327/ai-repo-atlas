@@ -45,12 +45,12 @@ ZETIC 维护的端侧 AI 应用源码集合：提供 20 余个在 Android/iOS �
 ```mermaid
 xychart-beta
     title "zetic-ai/ZETIC_Melange_apps 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-01 69 → 2026-12-04 69（+0）
+2026-11-02 69 → 2026-12-05 69（+0）
 
 
 ---

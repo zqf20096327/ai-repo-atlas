@@ -1,6 +1,6 @@
 # psyb0t/offgrid-tools
 
-⭐ 67 · Shell · WTFPL · 推送 2026-10-19 · [GitHub](https://github.com/psyb0t/offgrid-tools) · [官网](https://ciprian.51k.eu/offgrid-tools-building-your-own-fucking-internet-an-offgrid-survival-stack/) · 个人维护
+⭐ 68 · Shell · WTFPL · 推送 2026-10-19 · [GitHub](https://github.com/psyb0t/offgrid-tools) · [官网](https://ciprian.51k.eu/offgrid-tools-building-your-own-fucking-internet-an-offgrid-survival-stack/) · 个人维护
 
 **离线自足环境套件：本地 AI 聊天、维基归档、IRC、音频流与开发工具**
 
@@ -46,13 +46,13 @@ Docker Compose 编排的离线服务集合，覆盖本地 AI 聊天（Ollama + O
 
 ```mermaid
 xychart-beta
-    title "psyb0t/offgrid-tools 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 61 --> 68
-    line [63, 64, 62, 65, 66, 67, 67]
+    title "psyb0t/offgrid-tools 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 61 --> 69
+    line [64, 62, 65, 66, 67, 68]
 ```
 
-2026-11-01 63 → 2026-12-04 67（+4）
+2026-11-02 64 → 2026-12-05 68（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # stefandevo/glm-acp-agent
 
-⭐ 88 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/stefandevo/glm-acp-agent) · [官网](https://www.npmjs.com/package/glm-acp-agent) · 个人维护 · 中文 README
+⭐ 89 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/stefandevo/glm-acp-agent) · [官网](https://www.npmjs.com/package/glm-acp-agent) · 个人维护 · 中文 README
 
 **面向 ACP 客户端的 TypeScript agent，以 GLM Coding Plan 模型为推理核心**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stefandevo/glm-acp-agent 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 68 --> 89
-    line [72, 69, 77, 78, 79, 80, 81, 83, 84, 86, 88]
+    title "stefandevo/glm-acp-agent 星数(近 12 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 67 --> 91
+    line [72, 69, 77, 78, 79, 80, 81, 83, 84, 86, 88, 89]
 ```
 
-2026-11-01 72 → 2026-12-04 88（+16）
+2026-11-02 72 → 2026-12-05 89（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI-TranslateGemma
 
-⭐ 34 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/rookiestar28/ComfyUI-TranslateGemma) · 个人维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rookiestar28/ComfyUI-TranslateGemma) · 个人维护 · 中文 README
 
 **在 ComfyUI 中运行 Google TranslateGemma 的翻译节点**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点，封装 Google 开源的 TranslateGemma 翻译模型（
 ```mermaid
 xychart-beta
     title "rookiestar28/ComfyUI-TranslateGemma 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-11-27", "2026-12-05"]
     y-axis "stars" 31 --> 35
     line [33, 32, 33, 34, 34]
 ```
 
-2026-11-01 33 → 2026-12-04 34（+1）
+2026-11-02 33 → 2026-12-05 34（+1）
 
 
 ---

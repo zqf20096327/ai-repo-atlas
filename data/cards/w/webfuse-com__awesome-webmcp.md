@@ -1,6 +1,6 @@
 # webfuse-com/awesome-webmcp
 
-⭐ 149 · 推送 2026-11-27 · [GitHub](https://github.com/webfuse-com/awesome-webmcp) · [官网](https://www.reddit.com/r/WebMCP_Developers/) · 组织维护
+⭐ 150 · 推送 2026-11-27 · [GitHub](https://github.com/webfuse-com/awesome-webmcp) · [官网](https://www.reddit.com/r/WebMCP_Developers/) · 组织维护
 
 **WebMCP W3C 标准相关资源策展清单：规范、教程、库与示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "webfuse-com/awesome-webmcp 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-30", "2026-12-05"]
     y-axis "stars" 147 --> 177
-    line [174, 173, 174, 175, 151, 150, 149, 149]
+    line [174, 173, 174, 175, 151, 150, 149, 150]
 ```
 
-2026-11-01 174 → 2026-12-04 149（-25）
+2026-11-02 174 → 2026-12-05 150（-24）
 
 
 ---

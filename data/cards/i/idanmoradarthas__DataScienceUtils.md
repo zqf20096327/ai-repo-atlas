@@ -45,12 +45,12 @@ Python 工具包 ds_utils，扩展 Scikit-Learn 与 Matplotlib API，提供数�
 ```mermaid
 xychart-beta
     title "idanmoradarthas/DataScienceUtils 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-01 37 → 2026-12-04 37（+0）
+2026-11-02 37 → 2026-12-05 37（+0）
 
 
 ---

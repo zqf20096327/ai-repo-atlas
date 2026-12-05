@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mariochavez/chroma 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-12-04"]
-    y-axis "stars" 86 --> 89
-    line [88, 87, 87]
+    title "mariochavez/chroma 星数(近 2 点)"
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 86 --> 88
+    line [87, 87]
 ```
 
-2026-11-01 88 → 2026-12-04 87（-1）
+2026-11-02 87 → 2026-12-05 87（+0）
 
 
 ---

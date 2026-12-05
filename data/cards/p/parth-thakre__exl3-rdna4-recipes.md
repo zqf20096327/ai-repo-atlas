@@ -1,6 +1,6 @@
 # parth-thakre/exl3-rdna4-recipes
 
-⭐ 15 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
+⭐ 15 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
 **AMD RX 9070 XT 上运行 EXL3 量化模型的本地推理方案集**
 
@@ -40,6 +40,18 @@
 > L3: Run quantized EXL3 language models on one AMD RX 9070 XT or RX 9070 (`gfx1201`, 16 GB) under Linux as a local OpenAI
 > L44: ## Quick start: container (any distro)
 > L70: - **GPU.** AMD RX 9070 XT or RX 9070 (`gfx1201`, 16 GB). Only the 9070 XT has been tested.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "parth-thakre/exl3-rdna4-recipes 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-04 15 → 2026-12-05 15（+0）
 
 
 ---

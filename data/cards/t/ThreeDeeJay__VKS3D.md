@@ -1,6 +1,6 @@
 # ThreeDeeJay/VKS3D
 
-⭐ 11 · C · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ThreeDeeJay/VKS3D) · [官网](https://airtable.com/appByPZJsOQSVGDID/shrAfMuGs1IOIEpRT?gtyDn=b%3AWzAsWyI3T05lYiIsNixbInNlbDNidUxBR0w1SHhiQXZ1Il0sImdGWUgwIl1d&uMgeK=recMg6WtuLtg9MUbS) · 个人维护
+⭐ 11 · C · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ThreeDeeJay/VKS3D) · [官网](https://airtable.com/appByPZJsOQSVGDID/shrAfMuGs1IOIEpRT?gtyDn=b%3AWzAsWyI3T05lYiIsNixbInNlbDNidUxBR0w1SHhiQXZ1Il0sImdGWUgwIl1d&uMgeK=recMg6WtuLtg9MUbS) · 个人维护
 
 **给立体显示用户的 Vulkan 3D 驱动：任意 Vulkan 应用免改源码输出左右格式立体画面**
 
@@ -45,12 +45,12 @@ Windows/Linux 下的 Vulkan 1.1 ICD 层驱动，位于 Vulkan Loader 与真实 G
 ```mermaid
 xychart-beta
     title "ThreeDeeJay/VKS3D 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-29", "2026-12-05"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-01 12 → 2026-12-04 11（-1）
+2026-11-02 12 → 2026-12-05 11（-1）
 
 
 ---

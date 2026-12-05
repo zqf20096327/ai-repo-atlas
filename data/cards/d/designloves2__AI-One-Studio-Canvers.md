@@ -1,6 +1,6 @@
 # designloves2/AI-One-Studio-Canvers
 
-⭐ 4 · TypeScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/designloves2/AI-One-Studio-Canvers) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接 ComfyUI 的节点画布 Web 前端，生成图像/视频/音乐**
 
@@ -11,7 +11,7 @@ React + TypeScript 编写的节点卡片画布 Web 应用，作为 ComfyUI-TJ_NO
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

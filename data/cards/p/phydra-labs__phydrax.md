@@ -1,6 +1,6 @@
 # phydra-labs/phydrax
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/phydra-labs/phydrax) · [官网](https://phydra-labs.github.io/phydrax) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/phydra-labs/phydrax) · [官网](https://phydra-labs.github.io/phydrax) · 组织维护
 
 **基于 JAX+Equinox 的 PDE 科学机器学习工具包，供科研人员构建物理约束模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phydra-labs/phydrax 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-28", "2026-12-05"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-01 17 → 2026-12-04 18（+1）
+2026-11-02 17 → 2026-12-05 18（+1）
 
 
 ---

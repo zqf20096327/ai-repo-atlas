@@ -1,6 +1,6 @@
 # small-cactus/M.I.L.E.S
 
-⭐ 236 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/small-cactus/M.I.L.E.S) · [官网](https://github.com/small-cactus/M.I.L.E.S) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/small-cactus/M.I.L.E.S) · [官网](https://github.com/small-cactus/M.I.L.E.S) · 个人维护
 
 **GPT-4 Turbo 驱动的桌面语音助手，控制家居/Spotify并记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "small-cactus/M.I.L.E.S 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-04"]
-    y-axis "stars" 233 --> 237
-    line [236, 234, 235, 236, 236]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-05"]
+    y-axis "stars" 233 --> 238
+    line [236, 234, 235, 236, 237]
 ```
 
-2026-11-01 236 → 2026-12-04 236（+0）
+2026-11-02 236 → 2026-12-05 237（+1）
 
 
 ---

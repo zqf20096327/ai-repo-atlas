@@ -1,6 +1,6 @@
 # runta-dev/errand
 
-⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/runta-dev/errand) · [官网](https://runerrand.dev/) · 组织维护
+⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/runta-dev/errand) · [官网](https://runerrand.dev/) · 组织维护
 
 **macOS 桌面客户端：管理常驻云端 AI 队友及其专属云电脑**
 
@@ -46,12 +46,12 @@ Electron + React + TypeScript 构建的 macOS（13+，Apple Silicon）桌面应�
 ```mermaid
 xychart-beta
     title "runta-dev/errand 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-05"]
     y-axis "stars" 135 --> 147
     line [139, 136, 142, 143, 145, 146, 146]
 ```
 
-2026-11-01 139 → 2026-12-04 146（+7）
+2026-11-02 139 → 2026-12-05 146（+7）
 
 
 ---

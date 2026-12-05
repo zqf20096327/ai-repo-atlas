@@ -1,6 +1,6 @@
 # shauryagangrade/intent-drift-skill
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/shauryagangrade/intent-drift-skill) · [官网](https://intent-drift.vercel.app) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/shauryagangrade/intent-drift-skill) · [官网](https://intent-drift.vercel.app) · 个人维护
 
 **检测 AI 编程助手是否偏离原始意图的对齐分析技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shauryagangrade/intent-drift-skill 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-05"]
     y-axis "stars" 9 --> 13
-    line [11, 10, 11, 12, 12]
+    line [11, 10, 11, 12, 11]
 ```
 
-2026-11-01 11 → 2026-12-04 12（+1）
+2026-11-02 11 → 2026-12-05 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # video-db/videodb-python
 
-⭐ 118 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/video-db/videodb-python) · [官网](https://pypi.org/project/videodb) · 组织维护
+⭐ 118 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/video-db/videodb-python) · [官网](https://pypi.org/project/videodb) · 组织维护
 
 **给 AI 应用开发者接入 VideoDB 视频基础设施的 Python SDK**
 
@@ -46,12 +46,12 @@ VideoDB Python SDK 通过程序化接口访问 VideoDB 的无服务器视频基�
 ```mermaid
 xychart-beta
     title "video-db/videodb-python 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
     y-axis "stars" 114 --> 119
     line [116, 115, 117, 118, 118]
 ```
 
-2026-11-01 116 → 2026-12-04 118（+2）
+2026-11-02 116 → 2026-12-05 118（+2）
 
 
 ---

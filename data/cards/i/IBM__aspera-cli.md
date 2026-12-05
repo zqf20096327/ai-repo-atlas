@@ -1,6 +1,6 @@
 # IBM/aspera-cli
 
-⭐ 105 · Ruby · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/IBM/aspera-cli) · [官网](https://ibm.github.io/aspera-cli/) · 组织维护
+⭐ 105 · Ruby · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/IBM/aspera-cli) · [官网](https://ibm.github.io/aspera-cli/) · 组织维护
 
 **给管理员/开发者/AI agent 提供的 IBM Aspera 命令行自动化接口**
 
@@ -47,12 +47,12 @@ ascli 是 Ruby 编写的开源命令行工具，通过统一接口自动化操�
 ```mermaid
 xychart-beta
     title "IBM/aspera-cli 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-16", "2026-11-26", "2026-12-02", "2026-12-05"]
     y-axis "stars" 101 --> 106
     line [102, 103, 105, 105]
 ```
 
-2026-11-16 102 → 2026-12-04 105（+3）
+2026-11-16 102 → 2026-12-05 105（+3）
 
 
 ---

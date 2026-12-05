@@ -1,6 +1,6 @@
 # iBlinkQ/project-cairn
 
-⭐ 256 · Shell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/iBlinkQ/project-cairn) · 个人维护 · 中文 README
+⭐ 257 · Shell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/iBlinkQ/project-cairn) · 个人维护 · 中文 README
 
 **让 AI 编码代理把项目经验沉淀为可复用知识的技能**
 
@@ -46,13 +46,13 @@ Project Cairn 是一个面向 Claude Code、Codex 等 skill 兼容代理的技�
 
 ```mermaid
 xychart-beta
-    title "iBlinkQ/project-cairn 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 245 --> 257
-    line [252, 253, 246, 253, 252, 253, 254, 255, 256, 256]
+    title "iBlinkQ/project-cairn 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 245 --> 258
+    line [253, 246, 253, 252, 253, 254, 255, 256, 257]
 ```
 
-2026-11-01 252 → 2026-12-04 256（+4）
+2026-11-02 253 → 2026-12-05 257（+4）
 
 
 ---

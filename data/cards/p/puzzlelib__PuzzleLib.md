@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "puzzlelib/PuzzleLib 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-04"]
+    title "puzzlelib/PuzzleLib 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 54 --> 57
-    line [56, 55]
+    line [56, 55, 55]
 ```
 
-2026-11-02 56 → 2026-12-04 55（-1）
+2026-11-02 56 → 2026-12-05 55（-1）
 
 
 ---

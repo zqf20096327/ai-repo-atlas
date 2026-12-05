@@ -1,6 +1,6 @@
 # eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide
 
-⭐ 15 · 推送 2026-12-03 · [GitHub](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 24 · 推送 2026-12-03 · [GitHub](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 开发者的模型选型与海外工具成本指南**
 
@@ -40,6 +40,18 @@
 > L1: # amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide
 > L5: 最近 Amazon 发布了 Ergo，一款面向软件工程和 Agent 工作流的开源权重模型。
 > L34: ## 二、开发者应该如何选择 AI 编程模型？
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 14 --> 25
+    line [15, 24]
+```
+
+2026-12-04 15 → 2026-12-05 24（+9）
 
 
 ---

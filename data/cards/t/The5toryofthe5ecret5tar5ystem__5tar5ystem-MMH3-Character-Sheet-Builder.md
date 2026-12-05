@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-04"]
+    title "The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-05"]
     y-axis "stars" 6 --> 13
-    line [8, 9, 7, 10, 11, 12, 12]
+    line [9, 7, 10, 11, 12, 12]
 ```
 
-2026-11-01 8 → 2026-12-04 12（+4）
+2026-11-02 9 → 2026-12-05 12（+3）
 
 
 ---

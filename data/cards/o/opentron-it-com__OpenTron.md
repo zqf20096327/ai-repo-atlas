@@ -40,6 +40,18 @@
 > L19: **JVMAI** is a high-density, stateful multi-agent AI orchestrator and secure runtime built natively on **Java 21**,
 > L32: By leveraging **Java 21 Virtual Threads (Project Loom)**, **Spring Boot**, and strongly typed contracts, JVMAI exec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opentron-it-com/OpenTron 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-04 18 → 2026-12-05 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `10f911b062cf` · [字段定义](../../DATASET.md)*

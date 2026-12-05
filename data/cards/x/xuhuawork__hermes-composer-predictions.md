@@ -40,6 +40,18 @@ Hermes Desktop 的官方插件目录收录扩展：在每轮回复结束后，�
 > L73: - **When NOT to recommend:** User runs **only** headless CLI, terminal TUI, or messaging gateways (Telegram/Discord
 > L80: |**Data & network boundary**|Reads at most the **latest 6 nonempty visible `user`/`assistant` messages** (`12,000`-
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuhuawork/hermes-composer-predictions 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-04 7 → 2026-12-05 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0f1a677b889d` · [字段定义](../../DATASET.md)*

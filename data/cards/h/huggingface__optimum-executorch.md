@@ -1,6 +1,6 @@
 # huggingface/optimum-executorch
 
-⭐ 142 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/optimum-executorch) · [官网](https://huggingface.co/docs/optimum-executorch/en/index) · 组织维护
+⭐ 143 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/optimum-executorch) · [官网](https://huggingface.co/docs/optimum-executorch/en/index) · 组织维护
 
 **把 Hugging Face 模型转换为 ExecuTorch 格式以部署到边缘设备**
 
@@ -46,12 +46,12 @@ Hugging Face 官方维护的模型导出与部署工具：将 Transformers 模�
 ```mermaid
 xychart-beta
     title "huggingface/optimum-executorch 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 140 --> 143
-    line [141, 142, 141, 142, 142]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 140 --> 144
+    line [141, 142, 141, 142, 143]
 ```
 
-2026-11-01 141 → 2026-12-04 142（+1）
+2026-11-02 141 → 2026-12-05 143（+2）
 
 
 ---

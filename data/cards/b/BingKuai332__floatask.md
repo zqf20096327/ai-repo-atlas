@@ -1,6 +1,6 @@
 # BingKuai332/floatask
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/BingKuai332/floatask) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BingKuai332/floatask) · 个人维护 · 中文 README
 
 **Windows 框选屏幕内容的 AI 解释与追问浮窗助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BingKuai332/floatask 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-01 3 → 2026-12-04 4（+1）
+2026-11-01 3 → 2026-12-05 4（+1）
 
 
 ---

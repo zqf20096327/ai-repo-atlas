@@ -1,6 +1,6 @@
 # charlie12345/vLLM-AMD
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/charlie12345/vLLM-AMD) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/charlie12345/vLLM-AMD) · 个人维护
 
 **面向 AMD Strix/Gorgon Halo 的 vLLM 插件推理引擎**
 
@@ -39,6 +39,18 @@
 
 > L3: An out-of-tree **vLLM plugin for AMD Gorgon Halo & Strix Halo (`gfx1151`, Radeon 8065S / 8060S)** that turns a singl
 > L5: Stock vLLM assumes CDNA data-center GPUs (`gfx942`/`gfx950`, wave64, AITER/CK) on ROCm and has no consumer dual-USB4
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "charlie12345/vLLM-AMD 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-04 5 → 2026-12-05 6（+1）
 
 
 ---

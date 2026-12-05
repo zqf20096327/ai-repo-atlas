@@ -1,6 +1,6 @@
 # izynu/ochrelle
 
-⭐ 6 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/izynu/ochrelle) · [官网](https://izynu.github.io/ochrelle/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 编码 agent 提供 28 个界面艺术方向技能的 markdown 知识库**
 
@@ -11,7 +11,7 @@ Ochrelle 以 Agent Skills 格式（SKILL.md + references/）打包的界面设�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

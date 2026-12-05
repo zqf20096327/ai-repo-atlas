@@ -1,6 +1,6 @@
 # Nimbus318/dsh-niuma-broker
 
-⭐ 93 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Nimbus318/dsh-niuma-broker) · [官网](https://niumabroker.nimbus-nimo.com/) · 个人维护 · 中文 README
+⭐ 95 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Nimbus318/dsh-niuma-broker) · [官网](https://niumabroker.nimbus-nimo.com/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：求职者的目标寻岗与简历管理助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nimbus318/dsh-niuma-broker 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 29 --> 98
-    line [34, 72, 75, 77, 78, 80, 82, 87, 93]
+    title "Nimbus318/dsh-niuma-broker 星数(近 10 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 28 --> 101
+    line [34, 72, 75, 77, 78, 80, 82, 87, 93, 95]
 ```
 
-2026-11-25 34 → 2026-12-04 93（+59）
+2026-11-25 34 → 2026-12-05 95（+61）
 
 
 ---

@@ -1,6 +1,6 @@
 # RiceAI88/shushu-research-skills
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/RiceAI88/shushu-research-skills) · [官网](https://riceai985.cc/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RiceAI88/shushu-research-skills) · [官网](https://riceai985.cc/) · 个人维护 · 中文 README
 
 **面向大学生的科研 Agent Skills 按专业与任务导航站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RiceAI88/shushu-research-skills 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-20 3 → 2026-12-04 4（+1）
+2026-11-20 3 → 2026-12-05 4（+1）
 
 
 ---

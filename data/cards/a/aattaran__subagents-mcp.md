@@ -40,6 +40,18 @@
 > L12: Pay-per-token API proxies get expensive fast when you already pay for monthly AI subscriptions or run open-weight m
 > L29: Claude Code / Cursor / Antigravity / claude.ai (MCP client)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aattaran/subagents-mcp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-04 5 → 2026-12-05 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3fd1edd06e2d` · [字段定义](../../DATASET.md)*

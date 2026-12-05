@@ -1,6 +1,6 @@
 # willingning-coder/eagle-eye
 
-⭐ 47 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/willingning-coder/eagle-eye) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/willingning-coder/eagle-eye) · 个人维护 · 中文 README
 
 **Hermes Agent 的五层技能检索插件，将百级技能筛为前 5**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "willingning-coder/eagle-eye 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-04"]
-    y-axis "stars" 43 --> 48
-    line [45, 44, 46, 47, 47]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-05"]
+    y-axis "stars" 43 --> 49
+    line [45, 44, 46, 47, 48]
 ```
 
-2026-11-01 45 → 2026-12-04 47（+2）
+2026-11-02 45 → 2026-12-05 48（+3）
 
 
 ---

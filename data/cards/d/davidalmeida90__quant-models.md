@@ -1,6 +1,6 @@
 # davidalmeida90/quant-models
 
-⭐ 36 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/davidalmeida90/quant-models) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/davidalmeida90/quant-models) · 个人维护
 
 **量化金融模型的开源 Python 实现集合：期权定价、波动率、组合与蒙特卡洛**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "davidalmeida90/quant-models 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 28 --> 37
-    line [30, 29, 35, 36, 36]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 28 --> 38
+    line [30, 29, 35, 36, 37]
 ```
 
-2026-11-01 30 → 2026-12-04 36（+6）
+2026-11-02 30 → 2026-12-05 37（+7）
 
 
 ---

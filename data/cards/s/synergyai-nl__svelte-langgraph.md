@@ -1,6 +1,6 @@
 # synergyai-nl/svelte-langgraph
 
-⭐ 14 · TypeScript · Unlicense · 推送 2026-12-03 · [GitHub](https://github.com/synergyai-nl/svelte-langgraph) · [官网](https://svelte-langgraph-demo.synergyai.nl/) · 组织维护
+⭐ 14 · TypeScript · Unlicense · 推送 2026-12-04 · [GitHub](https://github.com/synergyai-nl/svelte-langgraph) · [官网](https://svelte-langgraph-demo.synergyai.nl/) · 组织维护
 
 **LangGraph agent 的 SvelteKit 前端与 Aegra 服务端全栈模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "synergyai-nl/svelte-langgraph 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-01 13 → 2026-12-04 14（+1）
+2026-11-02 13 → 2026-12-05 14（+1）
 
 
 ---

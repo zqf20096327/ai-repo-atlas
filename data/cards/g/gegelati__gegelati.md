@@ -1,6 +1,6 @@
 # gegelati/gegelati
 
-⭐ 50 · C++ · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/gegelati/gegelati) · 组织维护
+⭐ 50 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/gegelati/gegelati) · 组织维护
 
 **C++ 强化学习框架：基于 TPG 训练智能体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gegelati/gegelati 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-01 50 → 2026-12-04 50（+0）
+2026-11-02 50 → 2026-12-05 50（+0）
 
 
 ---

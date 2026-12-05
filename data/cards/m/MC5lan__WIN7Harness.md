@@ -1,6 +1,6 @@
 # MC5lan/WIN7Harness
 
-⭐ 7 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/MC5lan/WIN7Harness) · [官网](https://github.com/MC5lan/WIN7Harness/releases/latest) · 个人维护 · 中文 README
+⭐ 7 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MC5lan/WIN7Harness) · [官网](https://github.com/MC5lan/WIN7Harness/releases/latest) · 个人维护 · 中文 README
 
 **Win7 SP1 老机器上的本地 AI 编程智能体，单 exe 零依赖**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MC5lan/WIN7Harness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-04"]
+    title "MC5lan/WIN7Harness 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-05"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-11-30 5 → 2026-12-04 7（+2）
+2026-11-30 5 → 2026-12-05 7（+2）
 
 
 ---

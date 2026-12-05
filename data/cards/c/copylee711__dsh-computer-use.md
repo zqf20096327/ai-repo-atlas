@@ -1,6 +1,6 @@
 # copylee711/dsh-computer-use
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/copylee711/dsh-computer-use) · [官网](https://www.npmjs.com/package/@copylee/dsh-computer-use) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/copylee711/dsh-computer-use) · [官网](https://www.npmjs.com/package/@copylee/dsh-computer-use) · 个人维护 · 中文 README
 
 **Windows 电脑控制插件：让 DeepSeek 模型替你操作应用与浏览器**
 
@@ -41,6 +41,18 @@ DeepSeek Harness 的插件，通过安装包接入 DSH 桌面版。任务由模�
 > L8: 在 DeepSeek Harness 里交代一个任务，让模型用你已经安装的 Windows 应用和浏览器完成它。它可以打开应用、读界面、点击和输入，也可以在操作后检查结果。你可以在屏幕上看着它做、随时暂停或接手，也可以让它在后台做：
 > L43: ### 3. 后台网页：AI 自己的浏览器，或装扩展用你的浏览器
 > L101: 需要 **Windows 10 2004+ 或 Windows 11**，以及 **DeepSeek Harness 0.2.0-rc.2 或更新版本**。在 DSH 桌面版的 **插件 → 添加插件** 中输入 `@copyl
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "copylee711/dsh-computer-use 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
+```
+
+2026-12-04 53 → 2026-12-05 53（+0）
 
 
 ---

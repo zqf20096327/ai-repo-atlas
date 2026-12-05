@@ -1,6 +1,6 @@
 # JuliaGenAI/ColBERT.jl
 
-⭐ 18 · Julia · MIT · 推送 2026-07-05 · [GitHub](https://github.com/JuliaGenAI/ColBERT.jl) · 组织维护
+⭐ 19 · Julia · MIT · 推送 2026-07-05 · [GitHub](https://github.com/JuliaGenAI/ColBERT.jl) · 组织维护
 
 **Julia 实现的 ColBERT 神经检索库：文档索引与查询排序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JuliaGenAI/ColBERT.jl 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zzzaib/ondago-editor
 
-⭐ 11 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zzzaib/ondago-editor) · [官网](www.zaan.tech) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/zzzaib/ondago-editor) · [官网](www.zaan.tech) · 个人维护
 
 **离线 AI 视频剪辑桌面应用：录屏素材一键产出 YouTube 视频与 Reels**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zzzaib/ondago-editor 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 10, 11, 11]
+    x-axis ["2026-11-02", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 10, 11, 12]
 ```
 
-2026-11-01 7 → 2026-12-04 11（+4）
+2026-11-02 7 → 2026-12-05 12（+5）
 
 
 ---

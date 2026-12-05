@@ -41,6 +41,18 @@ Laconian 是一个公开哲学项目，核心为一个可移植的 Markdown 技�
 > L10: benchmark for testing whether brevity preserves a complete answer.
 > L16: Laconian is pre-release and under active development. It includes a credential-free evaluation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agent-axiom/laconian 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `cad4ee4720cd` · [字段定义](../../DATASET.md)*

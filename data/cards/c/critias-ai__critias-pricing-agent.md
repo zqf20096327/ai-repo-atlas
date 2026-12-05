@@ -1,6 +1,6 @@
 # critias-ai/critias-pricing-agent
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/critias-ai/critias-pricing-agent) · [官网](https://critias.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地定价分析 agent：对自己数据做毛利与价量分析并核验数字**
 
@@ -11,7 +11,7 @@ Critias 是一个开源定价分析 agent，以本地浏览器应用形式运行
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # WharfBoulderColander/Gemini-Config-Checker-
 
-⭐ 253 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WharfBoulderColander/Gemini-Config-Checker-) · 个人维护
+⭐ 252 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WharfBoulderColander/Gemini-Config-Checker-) · 个人维护
 
 **扫描代理配置能否访问 Google AI Studio/Gemini 的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WharfBoulderColander/Gemini-Config-Checker- 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 231 --> 497
-    line [475, 473, 472, 469, 464, 451, 253, 253]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 230 --> 497
+    line [475, 473, 472, 469, 464, 451, 253, 252]
 ```
 
-2026-11-15 475 → 2026-12-04 253（-222）
+2026-11-15 475 → 2026-12-05 252（-223）
 
 
 ---

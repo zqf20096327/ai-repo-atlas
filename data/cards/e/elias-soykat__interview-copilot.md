@@ -1,6 +1,6 @@
 # elias-soykat/interview-copilot
 
-⭐ 32 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/elias-soykat/interview-copilot) · [官网](https://interview-copilot.app) · 个人维护
+⭐ 33 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/elias-soykat/interview-copilot) · [官网](https://interview-copilot.app) · 个人维护
 
 **面试实时助手桌面应用：听题、转写并生成答案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elias-soykat/interview-copilot 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 28 --> 33
-    line [29, 31, 32, 32]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 28 --> 34
+    line [29, 31, 32, 33]
 ```
 
-2026-11-01 29 → 2026-12-04 32（+3）
+2026-11-02 29 → 2026-12-05 33（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # neuroneural/brainchop
 
-⭐ 663 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/neuroneural/brainchop) · [官网](https://brainchop.org) · 组织维护
+⭐ 666 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/neuroneural/brainchop) · [官网](https://brainchop.org) · 组织维护
 
 **浏览器内本地运行的 3D MRI 脑部分割与渲染工具**
 
@@ -44,13 +44,13 @@ BrainChop 通过 @brainchop/core 在用户设备上运行 3D MeshNet 体积分�
 
 ```mermaid
 xychart-beta
-    title "neuroneural/brainchop 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 552 --> 673
-    line [645, 562, 646, 647, 646, 647, 648, 660, 659, 660, 663]
+    title "neuroneural/brainchop 星数(近 12 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 552 --> 676
+    line [645, 562, 646, 647, 646, 647, 648, 660, 659, 660, 663, 666]
 ```
 
-2026-11-01 645 → 2026-12-04 663（+18）
+2026-11-02 645 → 2026-12-05 666（+21）
 
 
 ---

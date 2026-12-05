@@ -1,6 +1,6 @@
 # cboxdk/statamic-mcp
 
-⭐ 42 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cboxdk/statamic-mcp) · [官网](https://cbox.dk/packages/statamic-mcp) · 个人维护
+⭐ 42 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cboxdk/statamic-mcp) · [官网](https://cbox.dk/packages/statamic-mcp) · 个人维护
 
 **让 AI 助手结构化操作 Statamic CMS 内容的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cboxdk/statamic-mcp 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-30", "2026-12-04"]
+    title "cboxdk/statamic-mcp 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-30", "2026-12-04", "2026-12-05"]
     y-axis "stars" 37 --> 43
-    line [38, 40, 41, 42]
+    line [38, 40, 41, 42, 42]
 ```
 
-2026-11-01 38 → 2026-12-04 42（+4）
+2026-11-02 38 → 2026-12-05 42（+4）
 
 
 ---

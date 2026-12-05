@@ -1,6 +1,6 @@
 # magiccodingman/MagicQuant
 
-⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
+⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
 
 **面向 llama.cpp 的混合精度 GGUF 量化搜索与基准工具**
 
@@ -45,12 +45,12 @@ MagicQuant 是一个 CLI 工具与流程，用于为 LLM 发现混合精度 GGUF
 ```mermaid
 xychart-beta
     title "magiccodingman/MagicQuant 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-01 49 → 2026-12-04 49（+0）
+2026-11-02 49 → 2026-12-05 49（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ryanabcraft/qoder-claude
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Ryanabcraft/qoder-claude) · [官网](https://ryanabcraft.github.io/qoder-claude/) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Ryanabcraft/qoder-claude) · [官网](https://ryanabcraft.github.io/qoder-claude/) · 个人维护
 
 **在 Qoder 模型上运行 Claude Code 的本地 API 桥接**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ryanabcraft/qoder-claude 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-10", "2026-11-21", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-10 4 → 2026-12-04 6（+2）
+2026-11-10 4 → 2026-12-05 7（+3）
 
 
 ---

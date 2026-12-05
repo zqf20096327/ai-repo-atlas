@@ -1,6 +1,6 @@
 # liyupi/yupi-hot-monitor
 
-⭐ 728 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yupi-hot-monitor) · [官网](https://www.codefather.cn/course/2026625439052627970) · 组织维护 · 中文 README
+⭐ 729 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yupi-hot-monitor) · [官网](https://www.codefather.cn/course/2026625439052627970) · 组织维护 · 中文 README
 
 **给信息追踪者的多平台 AI 热点监控与聚合工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/yupi-hot-monitor 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-05"]
     y-axis "stars" 723 --> 730
-    line [724, 727, 726, 728, 729, 728, 728]
+    line [724, 727, 726, 728, 729, 728, 729]
 ```
 
-2026-11-01 724 → 2026-12-04 728（+4）
+2026-11-02 724 → 2026-12-05 729（+5）
 
 
 ---

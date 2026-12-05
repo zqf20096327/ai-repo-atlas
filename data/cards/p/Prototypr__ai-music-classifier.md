@@ -1,6 +1,6 @@
 # Prototypr/ai-music-classifier
 
-⭐ 12 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/Prototypr/ai-music-classifier) · [官网](https://soullessmusic.com) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/Prototypr/ai-music-classifier) · [官网](https://soullessmusic.com) · 组织维护
 
 **检测音频是否为 AI 生成的 FastAPI 分类服务**
 
@@ -46,12 +46,12 @@ soullessmusic.com 背后的开源 AI 音乐检测器：输入音频 URL（30 秒
 ```mermaid
 xychart-beta
     title "Prototypr/ai-music-classifier 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 13（+1）
 
 
 ---

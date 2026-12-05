@@ -1,6 +1,6 @@
 # localixai/localix-studio
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/localixai/localix-studio) · [官网](https://studio.localix.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **桌面端 agent 开发环境：自带 agent 与子 agent，任意模型**
 
@@ -11,7 +11,7 @@ macOS 桌面应用（Tauri + Bun + Rust），核心是一个 AI agent 及其可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

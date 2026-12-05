@@ -1,6 +1,6 @@
 # bostonaholic/grokbot-skills
 
-⭐ 5 · Shell · 推送 2026-11-24 · [GitHub](https://github.com/bostonaholic/grokbot-skills) · 个人维护
+⭐ 5 · Shell · 推送 2026-12-04 · [GitHub](https://github.com/bostonaholic/grokbot-skills) · 个人维护
 
 **面向 Grok Bot 与 Cursor agent 的可复用技能手册集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bostonaholic/grokbot-skills 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-05"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-21 3 → 2026-12-04 5（+2）
+2026-11-21 3 → 2026-12-05 5（+2）
 
 
 ---

@@ -40,6 +40,18 @@ Manifest V3 浏览器扩展，作用于 claude.ai / claude.com 网页界面：�
 > L5: A Manifest V3 browser extension that makes the **Claude** web app (`claude.ai` /
 > L10: > **Independent, unofficial extension — not affiliated with, endorsed by, or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ILYAGVC/C-Studio 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `53eac48c9830` · [字段定义](../../DATASET.md)*

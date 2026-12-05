@@ -1,6 +1,6 @@
 # humanIntellisense/agent-sessions
 
-⭐ 4 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/humanIntellisense/agent-sessions) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/humanIntellisense/agent-sessions) · 个人维护
 
 **在 tmux 中运行并管理多个 Claude Code/Codex/shell 会话的终端应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "humanIntellisense/agent-sessions 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 4（+0）
 
 
 ---

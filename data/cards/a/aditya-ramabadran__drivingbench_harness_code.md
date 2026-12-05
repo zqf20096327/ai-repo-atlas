@@ -1,6 +1,6 @@
 # aditya-ramabadran/drivingbench_harness_code
 
-⭐ 64 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/aditya-ramabadran/drivingbench_harness_code) · [官网](https://drivingbench.com) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/aditya-ramabadran/drivingbench_harness_code) · [官网](https://drivingbench.com) · 个人维护
 
 **让 AI 模型通过 MCP 工具在封闭场地低速驾驶真实汽车的测试装置**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aditya-ramabadran/drivingbench_harness_code 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-18", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 60 --> 65
-    line [61, 62, 63, 64, 64]
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-18", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 60 --> 66
+    line [61, 62, 63, 64, 65]
 ```
 
-2026-11-08 61 → 2026-12-04 64（+3）
+2026-11-08 61 → 2026-12-05 65（+4）
 
 
 ---

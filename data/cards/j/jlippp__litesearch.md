@@ -44,13 +44,13 @@ autoresearch 的分支，面向 2GB–32GB+ VRAM 的消费级 NVIDIA GPU：让 A
 
 ```mermaid
 xychart-beta
-    title "jlippp/litesearch 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "jlippp/litesearch 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 25 --> 28
-    line [27, 26]
+    line [27, 26, 26]
 ```
 
-2026-11-01 27 → 2026-12-04 26（-1）
+2026-11-02 27 → 2026-12-05 26（-1）
 
 
 ---

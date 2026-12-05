@@ -1,6 +1,6 @@
 # StarTrail-org/DRPixel
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/StarTrail-org/DRPixel) · 组织维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/StarTrail-org/DRPixel) · 组织维护
 
 **面向科研论文的页面级深度研究基准与评测/训练代码库**
 
@@ -45,12 +45,12 @@ DR Pixel 是论文配套仓库，包含三部分：DRPixelBench 评测 harness�
 ```mermaid
 xychart-beta
     title "StarTrail-org/DRPixel 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 40 --> 44
-    line [41, 43, 43]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 40 --> 45
+    line [41, 43, 44]
 ```
 
-2026-11-08 41 → 2026-12-04 43（+2）
+2026-11-08 41 → 2026-12-05 44（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # alyraffauf/tartarus
 
-⭐ 15 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/alyraffauf/tartarus) · 个人维护
+⭐ 15 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/alyraffauf/tartarus) · 个人维护
 
 **用 Nix 声明式定义并沙箱运行 AI agent 的实验性框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alyraffauf/tartarus 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 13 --> 16
     line [15, 14, 15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

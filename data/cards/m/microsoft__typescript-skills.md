@@ -1,6 +1,6 @@
 # microsoft/typescript-skills
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/typescript-skills) · 组织维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/typescript-skills) · 组织维护
 
 **为 AI 编码代理提供 TypeScript/JS/Node 技能的插件库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/typescript-skills 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-04"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-28", "2026-12-05"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-28 12 → 2026-12-04 12（+0）
+2026-11-28 12 → 2026-12-05 13（+1）
 
 
 ---

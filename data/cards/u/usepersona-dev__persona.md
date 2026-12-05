@@ -1,6 +1,6 @@
 # usepersona-dev/persona
 
-⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/usepersona-dev/persona) · [官网](https://usepersona.dev) · 组织维护
+⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/usepersona-dev/persona) · [官网](https://usepersona.dev) · 组织维护
 
 **Agent 工厂：把带规则、技能与应用的 AI agent 部署到多渠道**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "usepersona-dev/persona 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04"]
+    title "usepersona-dev/persona 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 10
-    line [3, 4, 8, 9]
+    line [3, 4, 8, 9, 9]
 ```
 
-2026-11-26 3 → 2026-12-04 9（+6）
+2026-11-26 3 → 2026-12-05 9（+6）
 
 
 ---

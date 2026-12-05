@@ -1,6 +1,6 @@
 # rhgs/crewai-go
 
-⭐ 16 · Go · MIT · 推送 2026-09-23 · [GitHub](https://github.com/rhgs/crewai-go) · [官网](https://pkg.go.dev/github.com/rhgs/crewai-go) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rhgs/crewai-go) · [官网](https://pkg.go.dev/github.com/rhgs/crewai-go) · 个人维护
 
 **Go 语言多智能体编排框架，CrewAI 的惯用移植**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rhgs/crewai-go 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "rhgs/crewai-go 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 12 --> 17
-    line [14, 15, 13, 16, 16]
+    line [15, 13, 16, 16]
 ```
 
-2026-11-01 14 → 2026-12-04 16（+2）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

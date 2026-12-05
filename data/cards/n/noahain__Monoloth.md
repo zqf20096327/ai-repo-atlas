@@ -1,6 +1,6 @@
 # noahain/Monoloth
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/noahain/Monoloth) · [官网](https://noahain.xyz/projects/monoloth) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/noahain/Monoloth) · [官网](https://noahain.xyz/projects/monoloth) · 个人维护
 
 **把 OpenCode、Claude Code 等 CLI agent 包进桌面窗口的启动器外壳**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noahain/Monoloth 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-04"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "noahain/Monoloth 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-31 10 → 2026-12-04 11（+1）
+2026-10-31 10 → 2026-12-05 12（+2）
 
 
 ---

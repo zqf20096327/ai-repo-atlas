@@ -1,10 +1,10 @@
 # kaito-project/kaito
 
-⭐ 1,047 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/kaito-project/kaito) · [官网](https://kaito-project.github.io/kaito/docs/) · 组织维护
+⭐ 1,048 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/kaito-project/kaito) · [官网](https://kaito-project.github.io/kaito.sh/) · 组织维护
 
-**在 Kubernetes 集群中自动化部署 LLM 推理/微调/RAG 的 Operator**
+**在 Kubernetes 集群中自动化部署 LLM 推理/微调/RAG 服务的 Operator**
 
-KAITO 是一组 Kubernetes Operator，通过 CRD/controller 模式编排 LLM 推理、微调（LoRA）与 RAG 服务的部署。用户只需提供 GPU 实例类型与 HuggingFace 模型 ID，控制器自动估算显存、经 Karpenter API 触发 GPU 节点自动供给、配置 PP/DP/TP 等并行调度参数，模型存放在 GPU 节点本地 NVMe；推理引擎当前仅支持 vLLM，配合 KEDA 按负载自动伸缩，并集成 Gateway API Inference Extension 实现 KVCache 感知路由。另提供 RAGEngine 管理向量库、嵌入与索引服务。安装使用 helm 或 Terraform。
+KAITO 是运行在 Kubernetes 上的 operator 套件，通过 CRD/controller 模式编排 LLM 推理、微调与 RAG 引擎部署。核心机制：用户只提供 GPU 实例类型和 HuggingFace 模型 ID，controller 自动估算显存与 GPU 数量、结合 Karpenter 自动供给 GPU 节点、按拓扑配置并行参数；支持 vLLM 引擎与 LoRA 适配器，集成 Gateway API Inference Extension 做 LLM 路由与 KEDA 自动扩缩容，另有 RAGEngine 管理 RAG 服务。安装通过 helm 或 Terraform，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ KAITO 是一组 Kubernetes Operator，通过 CRD/controller 模式编排 LLM 推
 
 ## 能力要点
 
-- 按 GPU 型号与模型元数据自动估算显存并计算所需 GPU 数量
-- 经 Karpenter API 自动供给 GPU 节点，模型存放于节点本地 NVMe
-- 当前仅支持 vLLM 推理引擎，支持 LoRA 适配器与默认 KVCache offloading
-- RAGEngine 内置 FAISS 默认向量库，另支持 Qdrant/Milvus，RRF 混合检索
+- 提供 GPU 显存估算与节点自动供给（NAP/Karpenter），自动选择分布式推理节点数
+- 当前推理引擎支持 vLLM，支持全部 vLLM 兼容的 HuggingFace 模型与 LoRA 适配器
+- RAGEngine 集成 LlamaIndex，内置 FAISS 向量库，支持 Qdrant/Milvus，/retrieve 采用 RRF 混合检索
+- InferenceSet 基于 KEDA 与 vLLM 指标实现按请求负载自动扩缩容
 
 ## 适用场景
 
-- 在 Kubernetes 集群中以声明式 CRD 部署和管理 vLLM 推理服务
-- 按推理负载自动扩缩模型副本与 GPU 节点
-- 在集群内搭建带向量库与混合检索的 RAG 服务
-- 运行任意 vLLM 支持的 HuggingFace 模型或自带 BYO 模型
+- 在 Kubernetes 集群中以简化 CRD 方式部署和扩缩 LLM 推理服务
+- 托管 RAG 服务，自动组装向量库、嵌入服务与 LLM 端点
+- 按 GPU 实例类型自动供给节点运行指定 HuggingFace 模型
 
 ## 场景标签
 
@@ -47,13 +46,13 @@ KAITO 是一组 Kubernetes Operator，通过 CRD/controller 模式编排 LLM 推
 ```mermaid
 xychart-beta
     title "kaito-project/kaito 星数(近 16 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 1029 --> 1048
-    line [1030, 1031, 1033, 1031, 1039, 1040, 1041, 1042, 1044, 1045, 1046, 1045, 1046, 1047, 1046, 1047]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1030 --> 1049
+    line [1031, 1033, 1031, 1039, 1040, 1041, 1042, 1044, 1045, 1046, 1045, 1046, 1047, 1046, 1047, 1048]
 ```
 
-2026-10-31 1,030 → 2026-12-04 1,047（+17）
+2026-11-01 1,031 → 2026-12-05 1,048（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4808c0c90b0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cc61f1a3bc46` · [字段定义](../../DATASET.md)*

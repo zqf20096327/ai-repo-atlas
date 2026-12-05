@@ -1,6 +1,6 @@
 # L0Y8T/iris-unite
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/L0Y8T/iris-unite) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给科研人员的桌面工作台：检索真实文献并逐条核验引用**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，按「检索→证据→推演→引用核验」流程�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

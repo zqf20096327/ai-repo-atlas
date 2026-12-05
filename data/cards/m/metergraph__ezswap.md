@@ -41,6 +41,18 @@ Go 编写的 CLI 工具，通过两种方式评估换模型的影响：一是重
 > L82: - **Your traces, or a recording.** Reads Langfuse exports, OpenTelemetry
 > L86:  LiteLLM, Ollama, or your own base URL, with your own keys.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "metergraph/ezswap 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-04 7 → 2026-12-05 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `df545b613f0b` · [字段定义](../../DATASET.md)*

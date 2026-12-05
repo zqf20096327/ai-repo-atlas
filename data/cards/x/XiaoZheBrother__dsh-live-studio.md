@@ -1,6 +1,6 @@
 # XiaoZheBrother/dsh-live-studio
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/XiaoZheBrother/dsh-live-studio) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/XiaoZheBrother/dsh-live-studio) · 个人维护 · 中文 README
 
 **让 AI Agent 成为 B 站虚拟主播的 DSH 插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness (DSH) 的虚拟主播插件：接收 B 站直播弹幕并合并
 ```mermaid
 xychart-beta
     title "XiaoZheBrother/dsh-live-studio 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-04"]
+    x-axis ["2026-11-12", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-04 3（+0）
+2026-11-12 3 → 2026-12-05 3（+0）
 
 
 ---

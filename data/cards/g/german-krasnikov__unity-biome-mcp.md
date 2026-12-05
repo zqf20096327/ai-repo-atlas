@@ -1,6 +1,6 @@
 # german-krasnikov/unity-biome-mcp
 
-⭐ 34 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/german-krasnikov/unity-biome-mcp) · [官网](https://german-krasnikov.github.io/unity-biome-mcp/) · 个人维护
+⭐ 34 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/german-krasnikov/unity-biome-mcp) · [官网](https://german-krasnikov.github.io/unity-biome-mcp/) · 个人维护
 
 **面向 Unity 编辑器的 MCP server，160 个工具控制场景与资产**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "german-krasnikov/unity-biome-mcp 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-05"]
     y-axis "stars" 30 --> 35
     line [31, 32, 33, 34, 34]
 ```
 
-2026-11-01 31 → 2026-12-04 34（+3）
+2026-11-02 31 → 2026-12-05 34（+3）
 
 
 ---

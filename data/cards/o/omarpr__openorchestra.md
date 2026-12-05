@@ -1,6 +1,6 @@
 # omarpr/openorchestra
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/omarpr/openorchestra) · [官网](https://omarpr.github.io/openorchestra/) · 个人维护
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/omarpr/openorchestra) · [官网](https://omarpr.github.io/openorchestra/) · 个人维护
 
 **本地运行多个编码代理的 macOS 原生开发环境**
 
@@ -46,13 +46,13 @@ openOrchestra 是用 Rust + GPUI 编写的原生 macOS 桌面应用（Windows �
 
 ```mermaid
 xychart-beta
-    title "omarpr/openorchestra 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "omarpr/openorchestra 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-03 10 → 2026-12-04 11（+1）
+2026-12-03 10 → 2026-12-05 11（+1）
 
 
 ---

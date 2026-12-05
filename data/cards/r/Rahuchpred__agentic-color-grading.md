@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rahuchpred/agentic-color-grading 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    title "Rahuchpred/agentic-color-grading 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 14 --> 22
-    line [15, 20, 21]
+    line [15, 20, 21, 21]
 ```
 
-2026-12-02 15 → 2026-12-04 21（+6）
+2026-12-02 15 → 2026-12-05 21（+6）
 
 
 ---

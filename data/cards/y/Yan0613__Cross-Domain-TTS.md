@@ -45,12 +45,12 @@ IJCAI 2026 论文《Cross Domain Test Time Scaling》的官方代码库，实现
 ```mermaid
 xychart-beta
     title "Yan0613/Cross-Domain-TTS 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-01 30 → 2026-12-04 30（+0）
+2026-11-02 30 → 2026-12-05 30（+0）
 
 
 ---

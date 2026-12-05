@@ -1,6 +1,6 @@
 # nickna/Conduit
 
-⭐ 14 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nickna/Conduit) · 个人维护
+⭐ 14 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nickna/Conduit) · 个人维护
 
 **多 LLM 供应商统一网关：OpenAI 兼容 API 与计费路由**
 
@@ -45,12 +45,12 @@ ConduitLLM 是用 .NET 构建的 LLM 网关：以一套 OpenAI 兼容 REST API �
 ```mermaid
 xychart-beta
     title "nickna/Conduit 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-05"]
     y-axis "stars" 11 --> 15
     line [13, 12, 13, 14, 14]
 ```
 
-2026-11-01 13 → 2026-12-04 14（+1）
+2026-11-02 13 → 2026-12-05 14（+1）
 
 
 ---

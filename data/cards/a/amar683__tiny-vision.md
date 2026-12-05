@@ -1,6 +1,6 @@
 # amar683/tiny-vision
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/amar683/tiny-vision) · [官网](https://huggingface.co/amartomar683/tiny-vision) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/amar683/tiny-vision) · [官网](https://huggingface.co/amartomar683/tiny-vision) · 个人维护
 
 **让 AI 助手能看视频的 36M 参数本地图像/视频描述生成器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "amar683/tiny-vision 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 7 --> 13
-    line [8, 9, 12]
+    title "amar683/tiny-vision 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 7 --> 14
+    line [8, 9, 12, 13]
 ```
 
-2026-11-25 8 → 2026-12-04 12（+4）
+2026-11-25 8 → 2026-12-05 13（+5）
 
 
 ---

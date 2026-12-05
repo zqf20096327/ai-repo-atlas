@@ -1,6 +1,6 @@
 # rexleimo/aios
 
-⭐ 63 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
+⭐ 63 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
 
 **为编码 agent 提供跨会话记忆、多 agent 协作与证据校验的本地控制平面**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rexleimo/aios 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "rexleimo/aios 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 60 --> 64
-    line [62, 61, 62, 63]
+    line [62, 61, 62, 63, 63]
 ```
 
-2026-11-01 62 → 2026-12-04 63（+1）
+2026-11-02 62 → 2026-12-05 63（+1）
 
 
 ---

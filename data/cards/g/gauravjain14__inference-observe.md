@@ -1,6 +1,6 @@
 # gauravjain14/inference-observe
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/gauravjain14/inference-observe) · [官网](https://gauravjain14.github.io/inference-observe/) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/gauravjain14/inference-observe) · [官网](https://gauravjain14.github.io/inference-observe/) · 个人维护
 
 **面向开发者的 LLM 推理引擎实时观测面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gauravjain14/inference-observe 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-04"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-26", "2026-12-05"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-26 12 → 2026-12-04 12（+0）
+2026-11-26 12 → 2026-12-05 13（+1）
 
 
 ---

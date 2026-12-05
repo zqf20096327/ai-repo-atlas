@@ -47,12 +47,12 @@ AgentBeam 是面向 AI coding agent 的本地安全层 CLI（beam）。beam setu
 ```mermaid
 xychart-beta
     title "whyashthakker/beam-cli 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

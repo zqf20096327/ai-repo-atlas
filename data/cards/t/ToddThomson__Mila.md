@@ -1,6 +1,6 @@
 # ToddThomson/Mila
 
-⭐ 10 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ToddThomson/Mila) · [官网](https://mila.toddt.me) · 个人维护
+⭐ 10 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ToddThomson/Mila) · [官网](https://mila.toddt.me) · 个人维护
 
 **面向研究者的 C++23 本地 LLM 推理与训练库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ToddThomson/Mila 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

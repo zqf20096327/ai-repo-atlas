@@ -1,6 +1,6 @@
 # spacepacket1/e3d-pilot
 
-⭐ 12 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/spacepacket1/e3d-pilot) · 个人维护
+⭐ 12 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/spacepacket1/e3d-pilot) · 个人维护
 
 **多模型独立作答、互评收敛并留痕的 AI 求解工具**
 
@@ -46,12 +46,12 @@ e3d-pilot 让多个已配置的 AI 模型回答同一问题：各模型独立作
 ```mermaid
 xychart-beta
     title "spacepacket1/e3d-pilot 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-26 10 → 2026-12-04 12（+2）
+2026-11-26 10 → 2026-12-05 12（+2）
 
 
 ---

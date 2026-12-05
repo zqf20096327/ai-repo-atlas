@@ -1,6 +1,6 @@
 # Nikhil-creat/ecopulse-ai
 
-⭐ 4 · Python · 推送 2026-11-16 · [GitHub](https://github.com/Nikhil-creat/ecopulse-ai) · [官网](https://nikhil-creat.github.io/ecopulse-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **城市空气质量预测与健康决策平台，含 CNN 与 RAG 机器人**
 

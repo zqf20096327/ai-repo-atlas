@@ -1,6 +1,6 @@
 # HiAi-gg/docsmint
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 个人维护
+⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 个人维护
 
 **自托管知识库：人类与 AI agent 经 MCP 共用同一批文档**
 
@@ -46,12 +46,12 @@ DocsMint 是一个可自托管或使用托管云的文档知识库：支持富�
 ```mermaid
 xychart-beta
     title "HiAi-gg/docsmint 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-05"]
     y-axis "stars" 69 --> 113
     line [110, 109, 74, 75, 72, 72]
 ```
 
-2026-11-01 110 → 2026-12-04 72（-38）
+2026-11-02 110 → 2026-12-05 72（-38）
 
 
 ---

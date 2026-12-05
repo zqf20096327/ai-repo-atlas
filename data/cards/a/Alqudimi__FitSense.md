@@ -41,6 +41,18 @@
 > L9: * **AI-Powered Measurement Analysis:** The system calculates key body measurements (such as **shoulder width**, **wa
 > L10: * **Size Recommendations:** It provides a recommendation for the most suitable clothing size based on an internal s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/FitSense 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-04 18 → 2026-12-05 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6a94c53b8def` · [字段定义](../../DATASET.md)*

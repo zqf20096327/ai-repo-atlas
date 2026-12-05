@@ -1,6 +1,6 @@
 # EvannZhongg/BrowserAttach
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/EvannZhongg/BrowserAttach) · [官网](https://www.npmjs.com/package/@evan_zhong/browser-attach) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **MCP server：让客户端控制已登录的 Chrome/Edge 标签页**
 
@@ -11,7 +11,7 @@ BrowserAttach 是一个 stdio MCP server，通过本地配对的浏览器扩展�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

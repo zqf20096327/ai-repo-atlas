@@ -1,6 +1,6 @@
 # bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide
 
-⭐ 76 · 推送 2026-11-28 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 84 · 推送 2026-11-28 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 LLM API 防盗刷与虚拟卡止损配置指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 10 --> 82
-    line [16, 31, 61, 76]
+    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 90
+    line [16, 31, 61, 76, 84]
 ```
 
-2026-11-29 16 → 2026-12-04 76（+60）
+2026-11-29 16 → 2026-12-05 84（+68）
 
 
 ---

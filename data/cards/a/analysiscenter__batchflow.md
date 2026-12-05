@@ -1,6 +1,6 @@
 # analysiscenter/batchflow
 
-⭐ 204 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/analysiscenter/batchflow) · [官网](https://analysiscenter.github.io/batchflow/) · 组织维护
+⭐ 205 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/analysiscenter/batchflow) · [官网](https://analysiscenter.github.io/batchflow/) · 组织维护
 
 **Python 数据处理与 ML 工作流框架，支持超内存数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "analysiscenter/batchflow 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
     y-axis "stars" 203 --> 206
-    line [205, 204, 204]
+    line [205, 204, 205]
 ```
 
-2026-11-01 205 → 2026-12-04 204（-1）
+2026-11-02 205 → 2026-12-05 205（+0）
 
 
 ---

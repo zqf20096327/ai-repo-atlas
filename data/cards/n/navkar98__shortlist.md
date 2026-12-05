@@ -1,6 +1,6 @@
 # navkar98/shortlist
 
-⭐ 7 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/navkar98/shortlist) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/navkar98/shortlist) · 个人维护
 
 **个人求职者：LLM 按简历筛选新职位并推送到 Telegram**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "navkar98/shortlist 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-11-16", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-15", "2026-11-16", "2026-12-05"]
     y-axis "stars" 2 --> 8
     line [3, 6, 7, 7]
 ```
 
-2026-11-02 3 → 2026-12-04 7（+4）
+2026-11-02 3 → 2026-12-05 7（+4）
 
 
 ---

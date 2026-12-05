@@ -1,6 +1,6 @@
 # kennethleungty/Finance-LLMs
 
-⭐ 150 · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kennethleungty/Finance-LLMs) · [官网](https://medium.com/datadriveninvestor/how-llms-are-reshaping-financial-services-real-world-examples-d07bc74ad4bd) · 个人维护
+⭐ 150 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kennethleungty/Finance-LLMs) · [官网](https://medium.com/datadriveninvestor/how-llms-are-reshaping-financial-services-real-world-examples-d07bc74ad4bd) · 个人维护
 
 **金融服务业 LLM 与 AI Agent 落地案例清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kennethleungty/Finance-LLMs 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-12-03", "2026-12-05"]
     y-axis "stars" 143 --> 151
     line [145, 144, 147, 148, 149, 150, 150]
 ```
 
-2026-11-01 145 → 2026-12-04 150（+5）
+2026-11-02 145 → 2026-12-05 150（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # AsuraAce/ambit
 
-⭐ 48 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/AsuraAce/ambit) · 个人维护
+⭐ 49 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/AsuraAce/ambit) · 个人维护
 
 **本地优先的 AI 生成图片库桌面管理应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AsuraAce/ambit 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 45 --> 49
-    line [47, 46, 47, 48, 48]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-11", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 45 --> 50
+    line [47, 46, 47, 48, 49]
 ```
 
-2026-11-01 47 → 2026-12-04 48（+1）
+2026-11-02 47 → 2026-12-05 49（+2）
 
 
 ---

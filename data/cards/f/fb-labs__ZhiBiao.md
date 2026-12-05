@@ -1,6 +1,6 @@
 # fb-labs/ZhiBiao
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/fb-labs/ZhiBiao) · 组织维护 · 中文 README
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/fb-labs/ZhiBiao) · 组织维护 · 中文 README
 
 **面向投标团队的招标解析与标书生成平台**
 
@@ -46,12 +46,12 @@ B/S 架构的招投标全流程平台：上传招标文件后由六个 Agent（�
 ```mermaid
 xychart-beta
     title "fb-labs/ZhiBiao 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-12-04"]
-    y-axis "stars" 6 --> 11
-    line [7, 9, 10, 10]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-12-05"]
+    y-axis "stars" 6 --> 12
+    line [7, 9, 10, 11]
 ```
 
-2026-11-02 7 → 2026-12-04 10（+3）
+2026-11-02 7 → 2026-12-05 11（+4）
 
 
 ---

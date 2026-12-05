@@ -42,6 +42,18 @@
 > L63: **dns-security-mcp** gives your AI agent 103 tools across 13 categories via the Model Context Protocol. The agent p
 > L123: All 103 tools work immediately. No API keys required for core functionality &mdash; everything runs via local DNS 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "badchars/dns-security-mcp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b79b8d74fd9a` · [字段定义](../../DATASET.md)*

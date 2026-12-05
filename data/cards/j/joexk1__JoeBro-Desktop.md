@@ -41,6 +41,18 @@ Rust 编写的原生桌面应用（egui 自绘界面），将 Claude Code、Code
 > L15: Inside it: Claude Code, Codex and OpenCode sessions, your own API keys and local models (Ollama, LM Studio) as agen
 > L57: |Coding agents|Claude Code, Codex and OpenCode, shown as live chats in the sidebar, with their questions answered i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joexk1/JoeBro-Desktop 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `ffa826b118d1` · [字段定义](../../DATASET.md)*

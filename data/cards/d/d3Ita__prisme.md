@@ -1,6 +1,6 @@
 # d3Ita/prisme
 
-⭐ 5 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/d3Ita/prisme) · [官网](https://d3ita.github.io/prisme/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/d3Ita/prisme) · [官网](https://d3ita.github.io/prisme/) · 个人维护 · 中文 README
 
 **本地 AI 图像生成与编辑桌面应用，免云免 Python**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "d3Ita/prisme 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-10 3 → 2026-12-04 5（+2）
+2026-11-10 3 → 2026-12-05 6（+3）
 
 
 ---

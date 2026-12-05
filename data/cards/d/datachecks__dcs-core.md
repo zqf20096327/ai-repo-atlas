@@ -1,6 +1,6 @@
 # datachecks/dcs-core
 
-⭐ 180 · Python · Apache-2.0 · 推送 2026-02-09 · [GitHub](https://github.com/datachecks/dcs-core) · [官网](https://docs.datachecks.io) · 组织维护
+⭐ 178 · Python · Apache-2.0 · 推送 2026-02-09 · [GitHub](https://github.com/datachecks/dcs-core) · [官网](https://docs.datachecks.io) · 组织维护
 
 **开源数据质量监控工具：监测数据库与数据管道质量**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "datachecks/dcs-core 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 178 --> 181
-    line [180, 179, 180, 180]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 177 --> 181
+    line [180, 179, 180, 178]
 ```
 
-2026-11-01 180 → 2026-12-04 180（+0）
+2026-11-02 180 → 2026-12-05 178（-2）
 
 
 ---

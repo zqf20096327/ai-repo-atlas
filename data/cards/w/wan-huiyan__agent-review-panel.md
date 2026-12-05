@@ -1,6 +1,6 @@
 # wan-huiyan/agent-review-panel
 
-⭐ 38 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/wan-huiyan/agent-review-panel) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/wan-huiyan/agent-review-panel) · 个人维护
 
 **Claude Code 插件：4–6 个 AI 评审员对抗式审查代码与方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wan-huiyan/agent-review-panel 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 36, 37, 38, 38]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 35 --> 40
+    line [36, 37, 36, 37, 38, 39]
 ```
 
-2026-11-01 36 → 2026-12-04 38（+2）
+2026-11-02 36 → 2026-12-05 39（+3）
 
 
 ---

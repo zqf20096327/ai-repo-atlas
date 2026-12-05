@@ -41,6 +41,18 @@
 > L11: - **التبديل الديناميكي**: إمكانية التبديل بين InsightFace و DeepFace دون إعادة تشغيل النظام
 > L17: - **API RESTful**: واجهة برمجة تطبيقات شاملة وسهلة الاستخدام
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/IdentiFaceCore 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-04 18 → 2026-12-05 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e5cfb5c3e9f1` · [字段定义](../../DATASET.md)*

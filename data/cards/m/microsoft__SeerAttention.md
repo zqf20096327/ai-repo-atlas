@@ -1,6 +1,6 @@
 # microsoft/SeerAttention
 
-⭐ 224 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/microsoft/SeerAttention) · 组织维护
+⭐ 224 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/SeerAttention) · 组织维护
 
 **可训练稀疏注意力机制：通过自蒸馏加速 LLM 长上下文推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/SeerAttention 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 221 --> 225
     line [223, 224, 222, 224, 224]
 ```
 
-2026-10-31 223 → 2026-12-04 224（+1）
+2026-11-01 223 → 2026-12-05 224（+1）
 
 
 ---

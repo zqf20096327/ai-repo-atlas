@@ -1,6 +1,6 @@
 # zellige-ai/basinkv
 
-⭐ 168 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
+⭐ 194 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
 
 **为 llama.cpp/SGLang/vLLM 提供有界显存的稀疏 KV cache 卸载服务**
 
@@ -40,6 +40,18 @@ Zellige 开源的 KV cache 卸载引擎（OasisKV 架构的实现与扩展，v0.
 > L3: **Sparse KV offloading to host RAM and NVMe for `llama.cpp`, SGLang, and vLLM V1. No retraining, no new weights, and
 > L23: |**Local long context (64K to 256K+)** on 24 GB to 80 GB GPUs (`-np 1..256`)|`llama.cpp`|Pinned wiring patch (`ca12
 > L25: |**RAM/NVMe prefix caching** on unmodified `vllm serve`|vLLM V1|Out-of-tree `KVConnectorBase_V1` plugin (Mode 1)|`"
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zellige-ai/basinkv 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 166 --> 196
+    line [168, 194]
+```
+
+2026-12-04 168 → 2026-12-05 194（+26）
 
 
 ---

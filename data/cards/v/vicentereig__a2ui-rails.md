@@ -1,6 +1,6 @@
 # vicentereig/a2ui-rails
 
-⭐ 13 · Ruby · 推送 2026-01-06 · [GitHub](https://github.com/vicentereig/a2ui-rails) · 个人维护
+⭐ 14 · Ruby · 推送 2026-01-06 · [GitHub](https://github.com/vicentereig/a2ui-rails) · 个人维护
 
 **Rails 引擎：LLM 生成类型安全的交互式 UI 组件树**
 
@@ -44,13 +44,13 @@ Google A2UI 规范的 Ruby/Rails 移植，基于 DSPy.rb 与 Turbo Streams 实�
 
 ```mermaid
 xychart-beta
-    title "vicentereig/a2ui-rails 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "vicentereig/a2ui-rails 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 12 --> 15
-    line [14, 13, 14, 13, 13]
+    line [13, 14, 13, 14]
 ```
 
-2026-11-01 14 → 2026-12-04 13（-1）
+2026-11-02 13 → 2026-12-05 14（+1）
 
 
 ---

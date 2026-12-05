@@ -1,6 +1,6 @@
 # Azimml/adaptive-test-time-compute
 
-⭐ 10 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Azimml/adaptive-test-time-compute) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Azimml/adaptive-test-time-compute) · 个人维护
 
 **面向 LLM 推理的自适应采样预算控制器**
 
@@ -40,6 +40,18 @@
 > L7: A per-instance compute allocation controller for LLM reasoning that dynamically decides how many inference samples t
 > L190: ## Research Context
 > L192: Test-time compute scaling is an active 2025–2026 research direction. While partial solutions exist (heuristic earl
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/adaptive-test-time-compute 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-04 10 → 2026-12-05 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # edit4i/editor
 
-⭐ 149 · Svelte · 推送 2026-01-24 · [GitHub](https://github.com/edit4i/editor) · [官网](https://edit4i.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Go/Wails 编写的 AI 代码编辑器，自带 LLM 与本地 RAG**
 

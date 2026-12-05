@@ -1,6 +1,6 @@
 # haggaishachar/agentfence
 
-⭐ 61 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/haggaishachar/agentfence) · [官网](https://agentfence.ai) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/haggaishachar/agentfence) · [官网](https://agentfence.ai) · 个人维护
 
 **面向开发者的 AI agent 安全自动化测试框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "haggaishachar/agentfence 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 59 --> 63
+    line [60, 61, 62]
 ```
 
-2026-11-01 60 → 2026-12-04 61（+1）
+2026-11-02 60 → 2026-12-05 62（+2）
 
 
 ---

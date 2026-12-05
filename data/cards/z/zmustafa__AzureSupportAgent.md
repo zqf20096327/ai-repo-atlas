@@ -1,6 +1,6 @@
 # zmustafa/AzureSupportAgent
 
-⭐ 42 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/zmustafa/AzureSupportAgent) · [官网](https://github.com/zmustafa/AzureSupportAgent) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zmustafa/AzureSupportAgent) · [官网](https://github.com/zmustafa/AzureSupportAgent) · 个人维护
 
 **面向 Azure 运维的 AI 工作台：租户对话、多智能体调查与治理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zmustafa/AzureSupportAgent 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-20", "2026-11-25", "2026-12-05"]
     y-axis "stars" 41 --> 48
     line [47, 43, 42, 42]
 ```
 
-2026-11-01 47 → 2026-12-04 42（-5）
+2026-11-02 47 → 2026-12-05 42（-5）
 
 
 ---

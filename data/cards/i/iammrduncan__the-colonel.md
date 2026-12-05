@@ -1,6 +1,6 @@
 # iammrduncan/the-colonel
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/iammrduncan/the-colonel) · [官网](https://discord.gg/3Qs2uejUf9) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/iammrduncan/the-colonel) · [官网](https://discord.gg/3Qs2uejUf9) · 个人维护
 
 **为科研者提供 GPU 内核与推理优化方向的后训练数据与训练工程仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iammrduncan/the-colonel 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 5（+1）
 
 
 ---

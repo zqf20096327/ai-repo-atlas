@@ -1,6 +1,6 @@
 # OpenKodo/OpenKodo-magpie-plugin
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/OpenKodo/OpenKodo-magpie-plugin) · [官网](https://openkodo.dev) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/OpenKodo/OpenKodo-magpie-plugin) · [官网](https://openkodo.dev) · 个人维护
 
 **在 Magpie/OpenCode 中接入 OpenKodo 模型的 provider 插件**
 
@@ -40,6 +40,18 @@
 > L3: Provider plugin that puts OpenKodo into Magpie and
 > L54: - Base URL: `https://api.openkodo.dev/v1`
 > L55: - SDK: `@ai-sdk/openai-compatible`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenKodo/OpenKodo-magpie-plugin 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

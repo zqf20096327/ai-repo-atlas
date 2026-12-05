@@ -1,6 +1,6 @@
 # Jacksunwei/agy-companion
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Jacksunwei/agy-companion) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Jacksunwei/agy-companion) · 个人维护
 
 **将已有 ChatGPT/Ollama Cloud/Gemini 订阅接入 Antigravity 模型选择器的本地代理**
 
@@ -40,6 +40,18 @@
 > L5:  A tiny, blazing-fast Rust proxy that plugs the AI subscriptions you already pay for into Antigravity.
 > L34: Antigravity speaks the Gemini API. Antigravity Companion runs a local proxy that Antigravity points at: Gemini API 
 > L27: - **Tiny and fast by construction** — One static Rust executable, with the entire side-panel UI compiled into the b
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jacksunwei/agy-companion 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-04 6 → 2026-12-05 6（+0）
 
 
 ---

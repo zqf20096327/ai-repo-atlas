@@ -1,6 +1,6 @@
 # remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout
 
-⭐ 109 · 推送 2026-11-23 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 115 · 推送 2026-11-23 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 Apple 用户的教程：USDT 开虚拟卡绑定 Apple Pay 付费**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 118
-    line [12, 38, 53, 67, 83, 99, 108, 109]
+    title "remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 125
+    line [12, 38, 53, 67, 83, 99, 108, 109, 115]
 ```
 
-2026-11-25 12 → 2026-12-04 109（+97）
+2026-11-25 12 → 2026-12-05 115（+103）
 
 
 ---

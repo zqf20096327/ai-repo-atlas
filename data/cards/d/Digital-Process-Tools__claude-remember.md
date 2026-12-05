@@ -1,6 +1,6 @@
 # Digital-Process-Tools/claude-remember
 
-⭐ 219 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Digital-Process-Tools/claude-remember) · 组织维护
+⭐ 220 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Digital-Process-Tools/claude-remember) · 组织维护
 
 **给 Claude Code 等编码 agent 提供跨会话持久记忆的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Digital-Process-Tools/claude-remember 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 201 --> 220
-    line [206, 202, 209, 211, 212, 213, 214, 215, 216, 217, 218, 219]
+    title "Digital-Process-Tools/claude-remember 星数(近 13 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 201 --> 221
+    line [206, 202, 209, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220]
 ```
 
-2026-11-01 206 → 2026-12-04 219（+13）
+2026-11-02 206 → 2026-12-05 220（+14）
 
 
 ---

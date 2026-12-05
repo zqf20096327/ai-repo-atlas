@@ -45,12 +45,12 @@ Decisera 是一个客户端-服务器架构的表格 ML 决策平台：前端 Re
 ```mermaid
 xychart-beta
     title "josephkamau32/AI-Decision-Intelligence-System 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # contextuai/hey-spark
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/contextuai/hey-spark) · [官网](https://contextuai.com) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/contextuai/hey-spark) · [官网](https://contextuai.com) · 组织维护
 
 **本地唤醒词语音助手：语音问答与工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "contextuai/hey-spark 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-05"]
     y-axis "stars" 4 --> 12
     line [5, 7, 8, 7, 8, 9, 11, 11]
 ```
 
-2026-11-02 5 → 2026-12-04 11（+6）
+2026-11-02 5 → 2026-12-05 11（+6）
 
 
 ---

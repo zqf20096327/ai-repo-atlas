@@ -1,6 +1,6 @@
 # NicoGenti/opencode-orchestrator-kit
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/NicoGenti/opencode-orchestrator-kit) · [官网](https://nicogenti.github.io/opencode-orchestrator-kit/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/NicoGenti/opencode-orchestrator-kit) · [官网](https://nicogenti.github.io/opencode-orchestrator-kit/) · 个人维护
 
 **给 OpenCode CLI 用户的多智能体编排插件：按成本路由任务并保存计划**
 
@@ -40,6 +40,18 @@
 > L5: **A cost-aware, multi-agent workflow for OpenCode: one router agent that never writes code, and specialists that eac
 > L49: - **Logical model tiers instead of hardcoded IDs.** Agents reference `{{TIER_ROUTER}}`, `{{TIER_REASONING}}`, `{{TI
 > L86: `opencode-orchestrator-kit` is published on npm (`1.4.0`; later releases follow the steps in `CONTRIBUTING.md`). Op
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NicoGenti/opencode-orchestrator-kit 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-04 10 → 2026-12-05 11（+1）
 
 
 ---

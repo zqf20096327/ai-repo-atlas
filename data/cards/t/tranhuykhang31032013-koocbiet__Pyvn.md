@@ -1,6 +1,6 @@
 # tranhuykhang31032013-koocbiet/Pyvn
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tranhuykhang31032013-koocbiet/Pyvn) · [官网](https://github.com/tranhuykhang31032013-koocbiet/Pyvn) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **越南语编程语言：词法/解析/字节码VM + Python桥**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zhihu/ZhiLight
 
-⭐ 906 · C++ · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/zhihu/ZhiLight) · 组织维护 · 中文 README
+⭐ 905 · C++ · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/zhihu/ZhiLight) · 组织维护 · 中文 README
 
 **知乎与面壁开发的 LLM 推理加速引擎，面向 PCIe GPU**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhihu/ZhiLight 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 905 --> 908
-    line [906, 907, 906, 906]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 904 --> 908
+    line [906, 907, 906, 905]
 ```
 
-2026-11-01 906 → 2026-12-04 906（+0）
+2026-11-02 906 → 2026-12-05 905（-1）
 
 
 ---

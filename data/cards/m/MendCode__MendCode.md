@@ -1,6 +1,6 @@
 # MendCode/MendCode
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/MendCode/MendCode) · [官网](https://www.mendcode.dev/) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/MendCode/MendCode) · [官网](https://www.mendcode.dev/) · 个人维护
 
 **终端编码 agent：守护进程托管会话，多引擎统一界面**
 
@@ -41,6 +41,18 @@
 > L9:  As little or as much coding agent as you want: in the terminal, with sessions that outlive the window.
 > L24: One daemon keeps your sessions; any number of terminals attach to them. MendCode runs its own native engine with th
 > L25: you connect, or drives Claude Code, Codex, ACP agents and pi behind the same screen. It indexes your code into a gr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MendCode/MendCode 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-04 3 → 2026-12-05 7（+4）
 
 
 ---

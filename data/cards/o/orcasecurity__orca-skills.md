@@ -1,6 +1,6 @@
 # orcasecurity/orca-skills
 
-⭐ 62 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/orcasecurity/orca-skills) · [官网](https://orca.security/) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/orcasecurity/orca-skills) · [官网](https://orca.security/) · 组织维护
 
 **为安全团队提供 Orca 云安全平台 MCP 技能与插件的官方市场仓库**
 
@@ -46,12 +46,12 @@ Orca Security 官方维护的插件市场，收录两个插件：orca-skills 提
 ```mermaid
 xychart-beta
     title "orcasecurity/orca-skills 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-02", "2026-12-05"]
     y-axis "stars" 54 --> 63
     line [56, 55, 56, 58, 59, 60, 62, 62]
 ```
 
-2026-11-01 56 → 2026-12-04 62（+6）
+2026-11-02 56 → 2026-12-05 62（+6）
 
 
 ---

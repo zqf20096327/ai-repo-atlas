@@ -43,12 +43,12 @@ Packt 出版的《Master Retrieval-Augmented Generation (RAG) Systems》视频�
 ```mermaid
 xychart-beta
     title "PacktPublishing/Master-Retrieval-Augmented-Generation-RAG-Systems 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-01 28 → 2026-12-04 28（+0）
+2026-11-02 28 → 2026-12-05 28（+0）
 
 
 ---

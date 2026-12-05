@@ -1,6 +1,6 @@
 # OpenCognit/OpenCognit
 
-⭐ 4 · 推送 2026-12-01 · [GitHub](https://github.com/OpenCognit/OpenCognit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地一窗口并排运行多个编程 agent 的桌面编排器**
 

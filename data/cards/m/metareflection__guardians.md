@@ -1,6 +1,6 @@
 # metareflection/guardians
 
-⭐ 163 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/metareflection/guardians) · 个人维护
+⭐ 164 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/metareflection/guardians) · 个人维护
 
 **AI agent 工作流的形式化验证框架：静态检查后再执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "metareflection/guardians 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 157 --> 164
-    line [158, 159, 160, 162, 163]
+    title "metareflection/guardians 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 157 --> 165
+    line [158, 159, 160, 162, 163, 164]
 ```
 
-2026-11-01 158 → 2026-12-04 163（+5）
+2026-11-02 158 → 2026-12-05 164（+6）
 
 
 ---

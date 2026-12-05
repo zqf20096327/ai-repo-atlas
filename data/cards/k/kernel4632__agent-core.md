@@ -1,6 +1,6 @@
 # kernel4632/agent-core
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kernel4632/agent-core) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kernel4632/agent-core) · 个人维护 · 中文 README
 
 **面向开发者的轻量 AI Agent 循环核心库（Bun）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kernel4632/agent-core 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "kernel4632/agent-core 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 13 --> 17
-    line [15, 14, 15, 16]
+    line [15, 14, 15, 16, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 16（+1）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

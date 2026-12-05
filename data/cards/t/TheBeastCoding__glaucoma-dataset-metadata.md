@@ -1,6 +1,6 @@
 # TheBeastCoding/glaucoma-dataset-metadata
 
-⭐ 83 · 推送 2026-01-02 · [GitHub](https://github.com/TheBeastCoding/glaucoma-dataset-metadata) · 个人维护
+⭐ 82 · 推送 2026-01-02 · [GitHub](https://github.com/TheBeastCoding/glaucoma-dataset-metadata) · 个人维护
 
 **青光眼公开数据集目录：面向机器学习研究者汇集眼底/OCT数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TheBeastCoding/glaucoma-dataset-metadata 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 81 --> 84
+    line [83, 82]
 ```
 
-2026-11-01 83 → 2026-12-04 83（+0）
+2026-11-02 83 → 2026-12-05 82（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # weisiren000/comfyui-jimeng-api
 
-⭐ 13 · Python · NOASSERTION · 推送 2025-12-08 · [GitHub](https://github.com/weisiren000/comfyui-jimeng-api) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 插件：调用火山引擎即梦 API 生图并通过 OSC 通知外部程序**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点插件，封装火山引擎即梦（Seedream 4.0，doubao
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

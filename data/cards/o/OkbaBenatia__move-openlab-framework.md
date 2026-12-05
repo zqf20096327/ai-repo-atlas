@@ -1,6 +1,6 @@
 # OkbaBenatia/move-openlab-framework
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/OkbaBenatia/move-openlab-framework) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/OkbaBenatia/move-openlab-framework) · 个人维护
 
 **可持续交通优化实验的可复现框架：含 GUI/CLI**
 
@@ -41,6 +41,18 @@
 > L49: MOVE OpenLab turns an optimization study on mobility into a **complete, checkable and shareable experiment**. Prepa
 > L71: 6. **Reusable adapters** — problems, solvers, learned methods, datasets and metrics plug in through documented
 > L170: |ML evaluation|Confusion matrix, threshold curve and derived measures for learned methods; import of external eval
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OkbaBenatia/move-openlab-framework 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-04 3 → 2026-12-05 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # joincalldotco/Call
 
-⭐ 436 · TypeScript · MIT · 推送 2026-01-09 · [GitHub](https://github.com/joincalldotco/Call) · [官网](https://joincall.co) · 组织维护
+⭐ 434 · TypeScript · MIT · 推送 2026-01-09 · [GitHub](https://github.com/joincalldotco/Call) · [官网](https://joincall.co) · 组织维护
 
 **开源视频会议系统：Google Meet/Zoom 的自托管替代**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joincalldotco/Call 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-05"]
     y-axis "stars" 433 --> 439
-    line [435, 434, 437, 438, 437, 436, 436]
+    line [435, 434, 437, 438, 437, 436, 434]
 ```
 
-2026-11-01 435 → 2026-12-04 436（+1）
+2026-11-02 435 → 2026-12-05 434（-1）
 
 
 ---

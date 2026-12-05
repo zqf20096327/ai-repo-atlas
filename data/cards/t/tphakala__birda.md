@@ -1,6 +1,6 @@
 # tphakala/birda
 
-⭐ 43 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tphakala/birda) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tphakala/birda) · 个人维护
 
 **面向生物声学研究的 CLI 鸟类声音检测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tphakala/birda 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 40 --> 44
-    line [43, 41, 43, 43]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 40 --> 45
+    line [43, 41, 43, 44]
 ```
 
-2026-11-01 43 → 2026-12-04 43（+0）
+2026-11-02 43 → 2026-12-05 44（+1）
 
 
 ---

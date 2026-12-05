@@ -1,6 +1,6 @@
 # AhsanAyaz/ossclip
 
-⭐ 63 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/AhsanAyaz/ossclip) · [官网](https://ahsanayaz.github.io/ossclip/) · 个人维护
+⭐ 64 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/AhsanAyaz/ossclip) · [官网](https://ahsanayaz.github.io/ossclip/) · 个人维护
 
 **面向口播视频创作者的本地 CLI 短视频成片工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AhsanAyaz/ossclip 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 55 --> 64
-    line [57, 56, 57, 58, 59, 60, 61, 60, 63, 63]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 55 --> 65
+    line [57, 56, 57, 58, 59, 60, 61, 60, 63, 64]
 ```
 
-2026-11-01 57 → 2026-12-04 63（+6）
+2026-11-02 57 → 2026-12-05 64（+7）
 
 
 ---

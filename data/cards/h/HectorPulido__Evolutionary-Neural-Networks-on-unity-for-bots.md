@@ -1,6 +1,6 @@
 # HectorPulido/Evolutionary-Neural-Networks-on-unity-for-bots
 
-⭐ 87 · C# · MIT · 推送 2026-07-22 · [GitHub](https://github.com/HectorPulido/Evolutionary-Neural-Networks-on-unity-for-bots) · [官网](https://www.youtube.com/watch?v=ckSKdjosxc8) · 个人维护
+⭐ 86 · C# · MIT · 推送 2026-07-22 · [GitHub](https://github.com/HectorPulido/Evolutionary-Neural-Networks-on-unity-for-bots) · [官网](https://www.youtube.com/watch?v=ckSKdjosxc8) · 个人维护
 
 **Unity 资产：用遗传算法训练神经网络制作游戏 bot**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HectorPulido/Evolutionary-Neural-Networks-on-unity-for-bots 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 86 --> 89
-    line [88, 87, 87]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 85 --> 89
+    line [88, 87, 86]
 ```
 
-2026-11-01 88 → 2026-12-04 87（-1）
+2026-11-02 88 → 2026-12-05 86（-2）
 
 
 ---

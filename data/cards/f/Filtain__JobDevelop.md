@@ -40,6 +40,18 @@
 > L34: 🔍 Scan 4 Platforms → 🧠 Deduplicate via Local Memory → 🎯 Audit JD Against Resume Evidence → 📊 Export "This Run's Dif
 > L117: 🔒 **Local-first privacy**: Original resumes, profile memory, browser sessions, and mail receipts stay inside your 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Filtain/JobDevelop 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `c937e54b53c9` · [字段定义](../../DATASET.md)*

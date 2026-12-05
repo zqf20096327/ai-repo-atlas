@@ -1,6 +1,6 @@
 # oliver-zehentleitner/maity
 
-⭐ 67 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/oliver-zehentleitner/maity) · [官网](https://maity.dev) · 个人维护
+⭐ 69 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/oliver-zehentleitner/maity) · [官网](https://maity.dev) · 个人维护
 
 **让人类与多个 AI 编码代理协作的协调中心**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oliver-zehentleitner/maity 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 3 --> 72
-    line [11, 8, 11, 12, 13, 16, 62, 63, 65, 66, 67]
+    title "oliver-zehentleitner/maity 星数(近 12 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 75
+    line [11, 8, 11, 12, 13, 16, 62, 63, 65, 66, 67, 69]
 ```
 
-2026-11-08 11 → 2026-12-04 67（+56）
+2026-11-08 11 → 2026-12-05 69（+58）
 
 
 ---

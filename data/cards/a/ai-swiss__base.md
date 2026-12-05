@@ -1,6 +1,6 @@
 # ai-swiss/base
 
-⭐ 66 · JavaScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ai-swiss/base) · [官网](https://a-i.swiss) · 组织维护
+⭐ 67 · JavaScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ai-swiss/base) · [官网](https://a-i.swiss) · 组织维护
 
 **用自然语言定义可移植工作方法的 AI 协作框架与开放标准**
 
@@ -46,12 +46,12 @@ BASE 是一个开放框架与提议标准，包含 base.resource.v1 规范和参
 ```mermaid
 xychart-beta
     title "ai-swiss/base 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-04"]
-    y-axis "stars" 52 --> 67
-    line [64, 53, 65, 66, 66]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-05"]
+    y-axis "stars" 52 --> 68
+    line [64, 53, 65, 66, 67]
 ```
 
-2026-11-01 64 → 2026-12-04 66（+2）
+2026-11-02 64 → 2026-12-05 67（+3）
 
 
 ---

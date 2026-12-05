@@ -1,6 +1,6 @@
 # fernandotellado/ai-skills
 
-⭐ 44 · PHP · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/fernandotellado/ai-skills) · [官网](https://ayudawp.com) · 个人维护
+⭐ 45 · PHP · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/fernandotellado/ai-skills) · [官网](https://ayudawp.com) · 个人维护
 
 **面向 WordPress 开发与内容创作的 AI 技能知识文档集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fernandotellado/ai-skills 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-11-01 43 → 2026-12-04 44（+1）
+2026-11-02 43 → 2026-12-05 45（+2）
 
 
 ---

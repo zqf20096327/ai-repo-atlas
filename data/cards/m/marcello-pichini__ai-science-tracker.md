@@ -1,6 +1,6 @@
 # marcello-pichini/ai-science-tracker
 
-⭐ 5 · HTML · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/marcello-pichini/ai-science-tracker) · [官网](https://aisciencetracker.org/) · 个人维护
+⭐ 5 · HTML · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/marcello-pichini/ai-science-tracker) · [官网](https://aisciencetracker.org/) · 个人维护
 
 **AI 驱动的科学发现策展目录，关联模型族与原始来源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcello-pichini/ai-science-tracker 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-04"]
+    title "marcello-pichini/ai-science-tracker 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-25 3 → 2026-12-04 5（+2）
+2026-11-25 3 → 2026-12-05 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sun-niming/Socratopia
 
-⭐ 3 · HTML · 推送 2026-11-03 · [GitHub](https://github.com/sun-niming/Socratopia) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Socratopia 苏格拉底式教学应用的 Windows 工程记录与评测仓库**
 

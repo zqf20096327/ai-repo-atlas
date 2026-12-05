@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "emrehangorgec/awesome-llm-on-anything 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "emrehangorgec/awesome-llm-on-anything 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 8 --> 26
-    line [18, 20, 9, 25, 25]
+    line [20, 9, 25, 25]
 ```
 
-2026-11-01 18 → 2026-12-04 25（+7）
+2026-11-02 20 → 2026-12-05 25（+5）
 
 
 ---

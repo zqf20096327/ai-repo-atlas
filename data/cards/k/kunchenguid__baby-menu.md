@@ -1,6 +1,6 @@
 # kunchenguid/baby-menu
 
-⭐ 254 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/kunchenguid/baby-menu) · 个人维护
+⭐ 255 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/kunchenguid/baby-menu) · 个人维护
 
 **可被 AI agent 用自然语言实时改造的 macOS 菜单栏应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kunchenguid/baby-menu 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 241 --> 255
-    line [248, 249, 242, 253, 251, 253, 254, 254]
+    title "kunchenguid/baby-menu 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 241 --> 256
+    line [249, 242, 253, 251, 253, 254, 255]
 ```
 
-2026-11-01 248 → 2026-12-04 254（+6）
+2026-11-02 249 → 2026-12-05 255（+6）
 
 
 ---

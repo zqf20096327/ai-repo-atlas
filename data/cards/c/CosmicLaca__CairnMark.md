@@ -1,6 +1,6 @@
 # CosmicLaca/CairnMark
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/CosmicLaca/CairnMark) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/CosmicLaca/CairnMark) · 个人维护
 
 **本地优先的浏览器端 LLM 聊天工作台，含基准测试创建**
 
@@ -40,6 +40,18 @@
 > L12: A private, localhost chat workspace for local and hosted AI models, with MCP tool support.
 > L36: Connect llama.cpp, vLLM, major hosted APIs, or a custom OpenAI-compatible endpoint. Discover model catalogs, switch
 > L63: ### Benchmark creation and checking (work in progress)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CosmicLaca/CairnMark 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-04 3 → 2026-12-05 4（+1）
 
 
 ---

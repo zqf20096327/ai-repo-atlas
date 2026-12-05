@@ -1,6 +1,6 @@
 # jakemgold/github-release-posts-wordpress
 
-⭐ 19 · PHP · 推送 2026-10-05 · [GitHub](https://github.com/jakemgold/github-release-posts-wordpress) · 个人维护
+⭐ 20 · PHP · 推送 2026-10-05 · [GitHub](https://github.com/jakemgold/github-release-posts-wordpress) · 个人维护
 
 **监控 GitHub 发布并用 AI 自动生成 WordPress 博客帖的插件**
 
@@ -46,12 +46,12 @@ WordPress 插件：通过 WP-Cron 每日检查所监控的 GitHub 仓库新发�
 ```mermaid
 xychart-beta
     title "jakemgold/github-release-posts-wordpress 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-01 19 → 2026-12-04 19（+0）
+2026-11-02 19 → 2026-12-05 20（+1）
 
 
 ---

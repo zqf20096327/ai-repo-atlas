@@ -1,6 +1,6 @@
 # loophole-ai/loophole-ide
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/loophole-ai/loophole-ide) · [官网](https://www.loopholeeditor.in) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/loophole-ai/loophole-ide) · [官网](https://www.loopholeeditor.in) · 组织维护
 
 **开源 AI 代码编辑器：VS Code 分支内嵌 Agent 与补全**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "loophole-ai/loophole-ide 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-22", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-22", "2026-11-29", "2026-12-05"]
     y-axis "stars" 16 --> 19
     line [17, 18, 17, 17]
 ```
 
-2026-11-01 17 → 2026-12-04 17（+0）
+2026-11-02 17 → 2026-12-05 17（+0）
 
 
 ---

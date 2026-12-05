@@ -46,12 +46,12 @@ Julia 语言的 RAG 应用构建包，从 PromptingTools.jl 独立拆分而来�
 ```mermaid
 xychart-beta
     title "JuliaGenAI/RAGTools.jl 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-01 34 → 2026-12-04 34（+0）
+2026-11-02 34 → 2026-12-05 34（+0）
 
 
 ---

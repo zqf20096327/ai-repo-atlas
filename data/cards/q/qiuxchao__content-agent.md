@@ -1,6 +1,6 @@
 # qiuxchao/content-agent
 
-⭐ 29 · Python · MIT · 推送 2026-03-31 · [GitHub](https://github.com/qiuxchao/content-agent) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-03-31 · [GitHub](https://github.com/qiuxchao/content-agent) · 个人维护 · 中文 README
 
 **输入主题自动生成公众号/小红书/知乎文章并配图的 AI 内容 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qiuxchao/content-agent 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 26, 27, 28, 29, 29]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 26, 27, 28, 29, 30]
 ```
 
-2026-11-01 26 → 2026-12-04 29（+3）
+2026-11-02 26 → 2026-12-05 30（+4）
 
 
 ---

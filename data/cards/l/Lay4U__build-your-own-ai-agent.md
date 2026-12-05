@@ -1,6 +1,6 @@
 # Lay4U/build-your-own-ai-agent
 
-⭐ 21 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/Lay4U/build-your-own-ai-agent) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/Lay4U/build-your-own-ai-agent) · 个人维护 · 中文 README
 
 **12 个纯 Python 从零构建 AI agent 的实战教程项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lay4U/build-your-own-ai-agent 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-05"]
     y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    line [18, 19, 20, 21, 20]
 ```
 
-2026-11-01 18 → 2026-12-04 21（+3）
+2026-11-02 18 → 2026-12-05 20（+2）
 
 
 ---

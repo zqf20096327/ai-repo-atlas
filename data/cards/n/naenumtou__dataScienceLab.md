@@ -1,6 +1,6 @@
 # naenumtou/dataScienceLab
 
-⭐ 13 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/naenumtou/dataScienceLab) · 个人维护
+⭐ 13 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/naenumtou/dataScienceLab) · 个人维护
 
 **数据科学教程笔记本集：统计/ML/CV/NLP 示例**
 
@@ -40,6 +40,18 @@
 
 > L12: The repository is contained the several models as well as models tutorial. There are various kinds of works related
 > L15: * Libraries tutorial: The useful python libraries provides as the tutorials, which is effortless to follow.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "naenumtou/dataScienceLab 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-04 13 → 2026-12-05 13（+0）
 
 
 ---

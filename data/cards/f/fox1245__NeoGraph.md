@@ -1,6 +1,6 @@
 # fox1245/NeoGraph
 
-⭐ 13 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fox1245/NeoGraph) · [官网](https://fox1245.github.io/NeoGraph/) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fox1245/NeoGraph) · [官网](https://fox1245.github.io/NeoGraph/) · 个人维护
 
 **C++20 图工作流 agent 引擎库，供开发者在 C++/Python 中编排图**
 
@@ -46,12 +46,12 @@ NeoGraph 提供 C++20 与 Python（PyPI wheel）双语言接口的图工作流�
 ```mermaid
 xychart-beta
     title "fox1245/NeoGraph 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2026-12-04 13（+0）
+2026-12-03 13 → 2026-12-05 13（+0）
 
 
 ---

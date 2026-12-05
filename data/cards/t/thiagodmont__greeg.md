@@ -1,6 +1,6 @@
 # thiagodmont/greeg
 
-⭐ 361 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/thiagodmont/greeg) · [官网](https://thiagodmont.dev/) · 个人维护
+⭐ 380 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/thiagodmont/greeg) · [官网](https://thiagodmont.dev/) · 个人维护
 
 **为编码 agent 提供索引化代码搜索的 CLI 工具**
 
@@ -45,12 +45,12 @@ greeg 是一个 Rust 编写的命令行代码搜索工具，兼容 ripgrep 的�
 ```mermaid
 xychart-beta
     title "thiagodmont/greeg 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 327 --> 364
-    line [330, 353, 358, 355, 361, 361]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 325 --> 385
+    line [330, 353, 358, 355, 361, 380]
 ```
 
-2026-11-26 330 → 2026-12-04 361（+31）
+2026-11-26 330 → 2026-12-05 380（+50）
 
 
 ---

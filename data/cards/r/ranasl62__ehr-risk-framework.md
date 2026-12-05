@@ -1,6 +1,6 @@
 # ranasl62/ehr-risk-framework
 
-⭐ 25 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/ranasl62/ehr-risk-framework) · [官网](https://ehr.larucare.com/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ranasl62/ehr-risk-framework) · [官网](https://ehr.larucare.com/) · 个人维护
 
 **面向科研教学的 EHR 临床风险建模工作台，含泄露审计与校准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ranasl62/ehr-risk-framework 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-29", "2026-12-05"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-01 24 → 2026-12-04 25（+1）
+2026-11-02 24 → 2026-12-05 25（+1）
 
 
 ---

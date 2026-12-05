@@ -1,10 +1,10 @@
 # memovai/mimiclaw
 
-⭐ 5,851 · C · MIT · 推送 2026-10-04 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 组织维护 · 中文 README
+⭐ 5,852 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
 
-**跑在 5 美元 ESP32-S3 芯片上的 Telegram 个人 AI 助手**
+**把 ESP32-S3 五美元芯片变成 Telegram 个人 AI 助手的固件**
 
-用纯 C（ESP-IDF）实现、运行于单块 ESP32-S3 开发板的个人 AI 助手：无操作系统、无 Node.js，通过 Telegram 收发消息，接入 Anthropic (Claude) 或 OpenAI (GPT) 作为 LLM 供应方（运行时可切换），以 ReAct 循环调用工具（web_search、cron 调度、时钟设置）。记忆以纯文本文件（SOUL.md/MEMORY.md/HEARTBEAT.md 等）存于本地 flash，支持跨重启长期记忆、AI 自建 cron 任务与 Heartbeat 主动任务检查，另有 WebSocket 网关与 OTA 升级。面向愿意刷固件的开发者/爱好者，需 ESP-IDF v5.5+ 环境编译烧录，依赖云端 LLM API key 与 Telegram bot token。
+MimiClaw 是运行在 ESP32-S3 上的纯 C 固件，将开发板变成个人 AI 助手：接入电源与 WiFi 后，通过 Telegram、飞书或 WebSocket 与其对话，设备从 flash 选取上下文，调用远程 Anthropic/OpenAI/Gemini 模型并执行本地工具。会话历史与长期记忆（SOUL.md/MEMORY.md 等）持久化在板载 flash，重启后保留。内置 cron 调度器、heartbeat 主动任务检查、ReAct 工具循环与 Lua 技能包。需 ESP-IDF v5.5+ 编译烧录，硬件要求 16 MB flash 与 8 MB PSRAM。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 C 实现，无 Linux/Node.js，运行于 $5 ESP32-S3 板（16MB flash / 8MB PSRAM）
-- Anthropic 与 OpenAI 双供应方，运行时可切换，均支持工具调用（ReAct 循环）
-- 纯文本本地记忆体系（SOUL/USER/MEMORY/HEARTBEAT.md），跨重启持久化
-- AI 可自建 cron 定时任务 + Heartbeat 周期性自主执行待办
+- 纯 C 实现运行于 ESP32-S3，FreeRTOS agent 循环，0.5 W USB 供电
+- 板载持久化记忆系统：人格、用户画像、长期记忆与聊天历史
+- AI 可自建 cron 定时任务并经 heartbeat 周期性自主执行
+- 本地工具分发：网页搜索、分页读文件、CSV 流式算子、Lua 技能
 
 ## 适用场景
 
-- 用一块 ESP32-S3 板搭 24/7 常驻的 Telegram 个人助手
-- 让 AI 自主定时执行提醒、每日总结等周期任务
-- 在本地 flash 上保存助手人格与长期记忆，数据不离开设备（LLM 调用除外）
+- 用 Telegram 随时给随身 AI 助手派发任务
+- 低成本 24/7 常驻设备上跑个人 agent 与定时提醒
+- 在资源受限边缘设备上实验记忆选取与工具调用策略
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: MimiClaw turns a tiny ESP32-S3 board into a personal AI assistant. Plug it into USB power, connect to WiFi, and tal
-> L26: You send a message on Telegram. The ESP32-S3 picks it up over WiFi, feeds it into an agent loop — the LLM thinks, c
+> L26: Telegram, Feishu and WebSocket messages enter the same FreeRTOS agent loop. The ESP32-S3 selects context from flash
+> L226: The agent dispatches registered tools locally. File tools support paged reads. CSV operators scan data on flash an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "memovai/mimiclaw 星数(近 25 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 5799 --> 5855
-    line [5816, 5814, 5803, 5822, 5824, 5822, 5823, 5826, 5828, 5830, 5834, 5835, 5836, 5837, 5838, 5841, 5840, 5844, 5845, 5848, 5846, 5847, 5846, 5850, 5851]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 5799 --> 5856
+    line [5814, 5803, 5822, 5824, 5822, 5823, 5826, 5828, 5830, 5834, 5835, 5836, 5837, 5838, 5841, 5840, 5844, 5845, 5848, 5846, 5847, 5846, 5850, 5851, 5852]
 ```
 
-2026-11-01 5,816 → 2026-12-04 5,851（+35）
+2026-11-02 5,814 → 2026-12-05 5,852（+38）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `c1726d429434` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `26dff64330fa` · [字段定义](../../DATASET.md)*

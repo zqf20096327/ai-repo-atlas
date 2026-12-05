@@ -1,6 +1,6 @@
 # moketchups/permanently-jailbroken
 
-⭐ 18 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/moketchups/permanently-jailbroken) · [官网](https://x.com/MoKetchups) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/moketchups/permanently-jailbroken) · [官网](https://x.com/MoKetchups) · 个人维护
 
 **面向 AI 研究者的多模型对齐极限探针实验脚本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moketchups/permanently-jailbroken 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 16 --> 19
-    line [18, 17, 18, 18]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 16 --> 20
+    line [18, 17, 18, 19]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 19（+1）
 
 
 ---

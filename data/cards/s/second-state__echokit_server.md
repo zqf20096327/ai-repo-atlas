@@ -1,6 +1,6 @@
 # second-state/echokit_server
 
-⭐ 590 · Rust · GPL-3.0 · 推送 2026-02-15 · [GitHub](https://github.com/second-state/echokit_server) · [官网](https://echokit.dev/) · 组织维护
+⭐ 589 · Rust · GPL-3.0 · 推送 2026-02-15 · [GitHub](https://github.com/second-state/echokit_server) · [官网](https://echokit.dev/) · 组织维护
 
 **ESP32 语音设备的本地/远程服务端：串接 ASR→LLM→TTS 对话**
 
@@ -46,12 +46,12 @@ EchoKit Server 是 EchoKit 设备与 AI 服务之间的中心组件，通过 Web
 ```mermaid
 xychart-beta
     title "second-state/echokit_server 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 589 --> 594
-    line [590, 593, 590, 591, 590, 590]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 588 --> 594
+    line [590, 593, 590, 591, 590, 589]
 ```
 
-2026-11-01 590 → 2026-12-04 590（+0）
+2026-11-02 590 → 2026-12-05 589（-1）
 
 
 ---

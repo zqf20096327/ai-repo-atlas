@@ -45,12 +45,12 @@ TypeScript/Node.js 编写的 OpenClaw 插件，通过 before_tool_call 钩子拦
 ```mermaid
 xychart-beta
     title "SeyZ/clawbands 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 193 --> 195
     line [194, 194]
 ```
 
-2026-11-01 194 → 2026-12-04 194（+0）
+2026-11-02 194 → 2026-12-05 194（+0）
 
 
 ---

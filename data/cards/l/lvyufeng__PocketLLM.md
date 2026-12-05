@@ -46,12 +46,12 @@ C++ 核（libpocketllm.so）在单块 CPU/GPU/边缘板/手机上运行大模型
 ```mermaid
 xychart-beta
     title "lvyufeng/PocketLLM 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-01 55 → 2026-12-04 55（+0）
+2026-11-02 55 → 2026-12-05 55（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hue-Jhan/AI-Defence-system
 
-⭐ 10 · Python · CC0-1.0 · 推送 2025-12-08 · [GitHub](https://github.com/Hue-Jhan/AI-Defence-system) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Arduino 与人脸识别的投掷食物防御装置**
 
@@ -11,7 +11,7 @@ Arduino+PC 组成的机器人防御装置：摄像头读取画面，用 Haar 级
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

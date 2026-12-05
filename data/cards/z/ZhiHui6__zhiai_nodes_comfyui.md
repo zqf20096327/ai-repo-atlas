@@ -1,6 +1,6 @@
 # ZhiHui6/zhiai_nodes_comfyui
 
-⭐ 185 · JavaScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ZhiHui6/zhiai_nodes_comfyui) · 个人维护 · 中文 README
+⭐ 185 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ZhiHui6/zhiai_nodes_comfyui) · 个人维护 · 中文 README
 
 **ComfyUI 用户的 56 个提示词/翻译/图像处理自定义节点合集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZhiHui6/zhiai_nodes_comfyui 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-04"]
+    title "ZhiHui6/zhiai_nodes_comfyui 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-04", "2026-12-05"]
     y-axis "stars" 180 --> 186
-    line [183, 181, 183, 184, 183, 184, 185]
+    line [183, 181, 183, 184, 183, 184, 185, 185]
 ```
 
-2026-11-01 183 → 2026-12-04 185（+2）
+2026-11-02 183 → 2026-12-05 185（+2）
 
 
 ---

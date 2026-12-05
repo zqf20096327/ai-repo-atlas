@@ -1,6 +1,6 @@
 # surfine/AI-System-6
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/surfine/AI-System-6) · [官网](https://system6.aaronlau.me) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/surfine/AI-System-6) · [官网](https://system6.aaronlau.me) · 个人维护 · 中文 README
 
 **本地优先的 AI 写作桌面：保留从问题到成稿的完整路线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "surfine/AI-System-6 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-04 10（+0）
+2026-12-03 10 → 2026-12-05 11（+1）
 
 
 ---

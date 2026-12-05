@@ -2,9 +2,9 @@
 
 ⭐ 3,499 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ethen8181/machine-learning) · 个人维护
 
-**机器学习教程 Jupyter Notebook 合集，含从零实现与开源库用法**
+**面向数据科学学习者的机器学习 Jupyter 教程集**
 
-持续更新的个人机器学习/数据科学学习笔记仓库，以 Jupyter Notebook 形式组织，覆盖深度学习、模型部署、推荐系统、树模型、聚类、A/B 测试、时间序列、大数据等约 20 个板块。内容兼顾数学推导、用 numpy/scipy/pandas 等从零实现，以及 scikit-learn、PyTorch、TensorFlow、XGBoost、LightGBM、Hugging Face 等开源库的使用示例，近年条目延伸至 LLM 微调（LoRA/DPO/GRPO）与推理加速。面向学习机器学习与数据科学的开发者和学生。
+作者记录个人数据科学与机器学习学习历程的持续更新仓库，以 Jupyter Notebook 为载体，内容覆盖深度学习（CNN/RNN/Transformer/LLM 微调与 DPO/GRPO）、模型部署（FastAPI、Ray+vLLM 批推理）、运筹优化、强化学习、A/B 测试、模型选择、推荐系统、树模型、文本分类、大数据（PySpark/H2O）等主题。多数笔记同时提供从零实现的版本与开源库用法，并提供 nbviewer/HTML 链接。读者需自备 Python 环境运行示例。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 数学推导 + Python 科学栈从零实现 + 开源库用法三层内容
-- 覆盖深度学习/推荐系统/树模型/聚类/A/B 测试/大数据等约 20 个板块
-- 近年更新含 LLM 微调（LoRA、DPO、GRPO）、推理加速与 FP8 量化条目
-- 标注支持的 Python 版本为 3.8–3.10
+- 深度学习与 LLM 主题笔记含 Transformer 微调、DPO、GRPO、Agent 工具调用循环
+- 多数算法提供 numpy/scipy 从零实现与 scikit-learn/xgboost 等库用法两种路径
+- 覆盖 A/B 测试、因果推断、推荐系统、运筹学等数据科学实务主题
+- 附带 pyspark rdd/dataframe 与 keras cheatsheet
 
 ## 适用场景
 
-- 系统学习经典机器学习算法的原理与实现
-- 查找 PyTorch/Hugging Face 等库的上手示例
-- 了解 LLM 微调与推理加速主题的入门材料
+- 系统学习机器学习算法原理及其从零实现
+- 查找 LLM 微调与推理加速（量化、KV Cache）的入门笔记
+- 参考模型部署端到端示例（FastAPI + Azure Kubernetes）
+- 准备数据科学面试或 Kaggle 比赛时查阅特征工程与模型评估方法
 
 ## 场景标签
 
@@ -44,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "ethen8181/machine-learning 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-12-04"]
+    title "ethen8181/machine-learning 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-12-05"]
     y-axis "stars" 3498 --> 3503
-    line [3500, 3501, 3502, 3499, 3500, 3499, 3499]
+    line [3501, 3502, 3499, 3500, 3499, 3499]
 ```
 
-2026-11-01 3,500 → 2026-12-04 3,499（-1）
+2026-11-02 3,501 → 2026-12-05 3,499（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `bca473cf28fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `83ed7d5f1ec0` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # kubeflow/trainer
 
-⭐ 2,296 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kubeflow/trainer) · [官网](https://trainer.kubeflow.org/en/latest/) · 组织维护
+⭐ 2,299 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kubeflow/trainer) · [官网](https://trainer.kubeflow.org/en/latest/) · 组织维护
 
-**在 Kubernetes 上进行分布式训练与 LLM 微调的平台**
+**在 Kubernetes 上做分布式模型训练与 LLM 微调的平台**
 
-Kubeflow Trainer 是一个 Kubernetes 原生的分布式 AI 平台，提供 LLM 微调、超参数优化与多框架模型训练能力，支持的框架包括 PyTorch、MLX、HuggingFace、DeepSpeed、Megatron-LM、JAX、XGBoost 等。通过 MPI 编排多节点多 GPU 分布式作业，集成 Kueue、Volcano 等调度组件，并提供分布式数据缓存以零拷贝方式向 GPU 节点流式传输数据。AI 从业者可通过 Python SDK 使用 TrainJob 与 Runtimes API。项目处于 alpha 状态，API 可能变更。
+Kubeflow Trainer 是 Kubernetes 原生的分布式 AI 平台，提供 TrainJob 与 Runtimes API，覆盖 LLM 微调、超参数优化与多框架模型训练（PyTorch、MLX、HuggingFace、DeepSpeed、Megatron-LM、JAX、XGBoost）。通过 MPI 编排多节点多 GPU 任务，集成 Kueue/KAI Scheduler 调度与 JobSet/LeaderWorkerSet 编排组件，并提供零拷贝分布式数据缓存直传 GPU。AI 研究者通过 Python SDK 提交训练与微调任务；部署使用 Helm chart，项目当前处于 alpha 状态，Training Operator V1 将于 2027 年 6 月终止支持。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Kubeflow Trainer 是一个 Kubernetes 原生的分布式 AI 平台，提供 LLM 
 
 ## 能力要点
 
-- 支持 PyTorch、MLX、HuggingFace、DeepSpeed、Megatron-LM、JAX、XGBoost 等多框架训练运行时
-- MPI 编排多节点多 GPU 分布式作业，面向 HPC 集群
-- 分布式数据缓存以零拷贝方式向 GPU 节点流式传输数据
-- 提供 Python SDK（CustomTrainer/BuiltinTrainer）与 TrainJob、Runtimes API
+- TrainJob/Runtimes API 支持 PyTorch、JAX、HuggingFace、Megatron-LM 等多框架
+- MPI 编排多节点多 GPU 分布式训练任务
+- 分布式数据缓存零拷贝流式传输数据至 GPU 节点
+- Python SDK 提供 CustomTrainer/BuiltinTrainer 与本地 PyTorch 执行
 
 ## 适用场景
 
-- 在 Kubernetes 集群上微调大语言模型
-- 跨多节点多 GPU 运行分布式训练作业
-- 在混合 Kubernetes 与 Slurm 集群上调度 AI 工作负载
-- 进行大规模训练数据的分布式缓存与传输
+- 在 Kubernetes 集群上分布式微调 LLM
+- 运行多节点多 GPU 的大规模训练作业
+- 在混合 Kubernetes/Slurm 集群上调度 AI 训练负载
 
 ## 场景标签
 
-`微调` `模型训练` `MLOps` · 领域:训练与推理
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L46: Kubeflow Trainer is a Kubernetes-native distributed AI platform for scalable large language model
+> L50: Kubeflow Trainer brings MPI to Kubernetes, orchestrating multi-node, multi-GPU distributed
 > L69: With the Kubeflow Python SDK, AI practitioners can effortlessly
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kubeflow/trainer 星数(近 15 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2250 --> 2300
-    line [2268, 2270, 2254, 2275, 2279, 2284, 2286, 2287, 2288, 2289, 2292, 2293, 2294, 2296, 2296]
+    title "kubeflow/trainer 星数(近 14 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 2250 --> 2303
+    line [2270, 2254, 2275, 2279, 2284, 2286, 2287, 2288, 2289, 2292, 2293, 2294, 2296, 2299]
 ```
 
-2026-11-01 2,268 → 2026-12-04 2,296（+28）
+2026-11-02 2,270 → 2026-12-05 2,299（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d71dbf65c5db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9a33c4b1e8ba` · [字段定义](../../DATASET.md)*

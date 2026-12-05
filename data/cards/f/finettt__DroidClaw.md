@@ -1,6 +1,6 @@
 # finettt/DroidClaw
 
-⭐ 40 · Java · 推送 2026-12-03 · [GitHub](https://github.com/finettt/DroidClaw) · [官网](https://finett.undo.it/droidclaw) · 个人维护
+⭐ 40 · Java · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/finettt/DroidClaw) · [官网](https://finett.undo.it/droidclaw) · 个人维护
 
 **无 root 的 Android 原生个人 AI 助手应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "finettt/DroidClaw 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-26", "2026-12-05"]
     y-axis "stars" 35 --> 41
     line [37, 36, 38, 39, 40, 40]
 ```
 
-2026-11-01 37 → 2026-12-04 40（+3）
+2026-11-02 37 → 2026-12-05 40（+3）
 
 
 ---

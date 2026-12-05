@@ -1,6 +1,6 @@
 # endgamec2framework/endgame
 
-⭐ 77 · C · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/endgamec2framework/endgame) · [官网](https://endgamec2framework.com) · 组织维护
+⭐ 81 · C · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/endgamec2framework/endgame) · [官网](https://endgamec2framework.com) · 组织维护
 
 **带 AI 控制台的红队 C2 框架：自然语言转 C2 命令**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "endgamec2framework/endgame 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 32 --> 81
-    line [37, 36, 37, 38, 39, 41, 49, 69, 74, 77]
+    title "endgamec2framework/endgame 星数(近 11 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 32 --> 85
+    line [37, 36, 37, 38, 39, 41, 49, 69, 74, 77, 81]
 ```
 
-2026-11-01 37 → 2026-12-04 77（+40）
+2026-11-02 37 → 2026-12-05 81（+44）
 
 
 ---

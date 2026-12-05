@@ -1,6 +1,6 @@
 # Synthefy/synthefy-nori
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Synthefy/synthefy-nori) · [官网](https://docs.synthefy.com/nori/) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Synthefy/synthefy-nori) · [官网](https://docs.synthefy.com/nori/) · 组织维护
 
 **面向表格回归的基础模型：免训练上下文学习预测并给出分布**
 
@@ -47,12 +47,12 @@ Nori 是一个表格数据回归基础模型，通过 in-context learning 在单
 ```mermaid
 xychart-beta
     title "Synthefy/synthefy-nori 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-12-04"]
-    y-axis "stars" 75 --> 81
-    line [77, 76, 77, 78, 80, 80]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-12-05"]
+    y-axis "stars" 75 --> 82
+    line [77, 76, 77, 78, 80, 81]
 ```
 
-2026-11-01 77 → 2026-12-04 80（+3）
+2026-11-02 77 → 2026-12-05 81（+4）
 
 
 ---

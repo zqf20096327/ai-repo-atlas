@@ -1,6 +1,6 @@
 # QwenLM/RecreationWorld
 
-⭐ 123 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/QwenLM/RecreationWorld) · [官网](https://recreation-bench.cc) · 组织维护 · 中文 README
+⭐ 124 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/QwenLM/RecreationWorld) · [官网](https://recreation-bench.cc) · 组织维护 · 中文 README
 
 **面向混合计算机使用 agent 的五平台可验证环境与基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QwenLM/RecreationWorld 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 109 --> 124
-    line [115, 110, 118, 119, 120, 121, 122, 123, 123]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 109 --> 125
+    line [115, 110, 118, 119, 120, 121, 122, 123, 124]
 ```
 
-2026-11-01 115 → 2026-12-04 123（+8）
+2026-11-02 115 → 2026-12-05 124（+9）
 
 
 ---

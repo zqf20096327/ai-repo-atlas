@@ -1,6 +1,6 @@
 # cymoo/lovia
 
-⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cymoo/lovia) · [官网](https://cymoo.github.io/lovia) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cymoo/lovia) · [官网](https://cymoo.github.io/lovia) · 个人维护 · 中文 README
 
 **轻量 Python AI Agent 框架：覆盖工具、会话、上下文压缩与服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cymoo/lovia 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03", "2026-12-05"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-10-30 18 → 2026-12-04 20（+2）
+2026-10-31 18 → 2026-12-05 20（+2）
 
 
 ---

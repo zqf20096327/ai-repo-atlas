@@ -1,10 +1,10 @@
 # boxlite-ai/boxlite
 
-⭐ 2,734 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/boxlite-ai/boxlite) · [官网](https://boxlite.ai/) · 组织维护
+⭐ 2,740 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/boxlite-ai/boxlite) · [官网](https://boxlite.ai/) · 组织维护 · 中文 README
 
-**为 AI agent 提供可嵌入的硬件隔离 micro-VM 沙箱运行时**
+**为 AI agent 提供可嵌入的硬件隔离微 VM 沙箱**
 
-以库/CLI/服务器三种形态提供的 micro-VM 运行时，为 AI agent 执行代码与文件操作提供隔离环境：每个 Box 运行任意 OCI 镜像、拥有独立内核，支持跨回合持久化（安装的包与文件保留）、egress 白名单与 secret 注入、QCOW2 磁盘与卷挂载。提供 Python/Node/Go/Rust/C SDK 与 REST API，可部署到 AWS/GCP 构建多租户 agentic cloud。依赖 KVM 或 Hypervisor.framework 硬件虚拟化，不支持无 KVM 的传统 Windows。
+BoxLite 以库、CLI、独立服务器和云部署四种形态提供面向 AI agent 的 micro-VM 沙箱：每个 Box 以 KVM/Hypervisor.framework 硬件虚拟化运行任意 OCI 镜像，跨轮次持久化文件与安装的包，支持 seccomp/sandbox-exec 系统级沙箱、egress 白名单与宿主代理端密钥注入。提供 Python/Node.js/Go/Rust/C SDK 与 REST API，daemonless 无根权限嵌入，也可部署为多租户 agentic 云。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 嵌入式库形态：无守护进程、无需 root，支持 Python/Node/Go/Rust/C SDK
-- 每个 Box 为硬件隔离 micro-VM，运行任意 OCI 镜像且状态跨重启持久化
-- egress allow-list 与 host 代理 secret 注入，真实密钥不进入 VM
-- 可部署为 REST 服务器并分发到自有 AWS/GCP 账户
+- 硬件隔离 micro-VM 运行任意 OCI 镜像（如 python:slim、node:alpine）
+- Python/Node.js/Go/Rust/C 五种 SDK 加 CLI 与 REST API
+- egress 白名单 allow_net 与宿主代理端 secret 注入
+- Box 持久化：QCOW2 copy-on-write 磁盘、克隆与导出/导入归档
 
 ## 适用场景
 
-- 给 agent 生成的代码提供隔离执行环境
-- 在笔记本上本地运行沙箱化的 agent 工作负载
-- 自建多租户 agentic cloud，按需部署 VM runner 集群
+- 给 agent 的代码执行与文件编辑提供隔离沙箱
+- 在笔记本电脑上本地嵌入运行 agent 沙箱环境
+- 在自有 AWS/GCP 账户部署多租户 agentic 云
 
 ## 场景标签
 
- · 领域:AI 基础设施/沙箱运行时
+ · 领域:AI agent 基础设施/沙箱运行时
 
 ## 证据(README 行号)
 
 > L11:  The compute substrate for AI agents — light enough to embed on your laptop, elastic enough to power an agentic clo
-> L124: |**Isolation & security**|a hardware-virtualized VM per box (KVM / Hypervisor.framework) · OS sandbox (seccomp / s
-> L133: Agent frameworks run on BoxLite:
+> L139: - **Pydantic AI** — `BoxLiteSandbox` runs agent commands and file edits in a local micro-VM
+> L137: Agent frameworks run on BoxLite:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "boxlite-ai/boxlite 星数(近 23 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2617 --> 2744
-    line [2645, 2647, 2631, 2627, 2629, 2636, 2640, 2649, 2656, 2661, 2665, 2668, 2680, 2683, 2684, 2687, 2690, 2697, 2704, 2711, 2714, 2725, 2734]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2616 --> 2751
+    line [2647, 2631, 2627, 2629, 2636, 2640, 2649, 2656, 2661, 2665, 2668, 2680, 2683, 2684, 2687, 2690, 2697, 2704, 2711, 2714, 2725, 2734, 2740]
 ```
 
-2026-11-01 2,645 → 2026-12-04 2,734（+89）
+2026-11-02 2,647 → 2026-12-05 2,740（+93）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `deefcad988dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6e154724d28e` · [字段定义](../../DATASET.md)*

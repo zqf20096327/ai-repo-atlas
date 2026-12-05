@@ -1,6 +1,6 @@
 # networking-incubator/coraza-kubernetes-operator
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/networking-incubator/coraza-kubernetes-operator) · 组织维护
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/networking-incubator/coraza-kubernetes-operator) · 组织维护
 
 **Kubernetes 网关的 WAF 管理算子：声明式部署 Coraza 防火墙**
 
@@ -44,13 +44,13 @@ Coraza Kubernetes Operator（CKO）在 Kubernetes 集群上以声明式方式管
 
 ```mermaid
 xychart-beta
-    title "networking-incubator/coraza-kubernetes-operator 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-12-03", "2026-12-04"]
+    title "networking-incubator/coraza-kubernetes-operator 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 18 --> 26
-    line [19, 20, 21, 22, 23, 24, 25]
+    line [19, 20, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-01 19 → 2026-12-04 25（+6）
+2026-11-02 19 → 2026-12-05 25（+6）
 
 
 ---

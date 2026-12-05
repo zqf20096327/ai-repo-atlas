@@ -1,6 +1,6 @@
 # hpoenixf/open-etf-agent
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hpoenixf/open-etf-agent) · [官网](https://hpoenixf.com/eff-agent-article/open-etf-agent) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hpoenixf/open-etf-agent) · [官网](https://hpoenixf.com/eff-agent-article/open-etf-agent) · 个人维护 · 中文 README
 
 **逐模块构建 ETF 投研 Agent 的教学工程：可运行代码与双语解析**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hpoenixf/open-etf-agent 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 13 --> 32
-    line [14, 19, 20, 21, 27, 28, 30, 31, 31]
+    title "hpoenixf/open-etf-agent 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 18 --> 32
+    line [19, 20, 21, 27, 28, 30, 31, 31]
 ```
 
-2026-10-30 14 → 2026-12-04 31（+17）
+2026-10-31 19 → 2026-12-05 31（+12）
 
 
 ---

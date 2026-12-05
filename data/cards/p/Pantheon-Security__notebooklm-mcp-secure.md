@@ -44,13 +44,13 @@ NotebookLM MCP 服务器（PleasePrompto/notebooklm-mcp 的安全加固分支，
 
 ```mermaid
 xychart-beta
-    title "Pantheon-Security/notebooklm-mcp-secure 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "Pantheon-Security/notebooklm-mcp-secure 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 86 --> 89
-    line [88, 87, 88, 87]
+    line [88, 87, 88, 87, 87]
 ```
 
-2026-11-01 88 → 2026-12-04 87（-1）
+2026-11-02 88 → 2026-12-05 87（-1）
 
 
 ---

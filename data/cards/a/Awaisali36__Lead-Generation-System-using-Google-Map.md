@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Awaisali36/Lead-Generation-System-using-Google-Map 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-25", "2026-12-03", "2026-12-04"]
+    title "Awaisali36/Lead-Generation-System-using-Google-Map 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20]
+    line [17, 18, 19, 20, 20]
 ```
 
-2026-11-01 17 → 2026-12-04 20（+3）
+2026-11-02 17 → 2026-12-05 20（+3）
 
 
 ---

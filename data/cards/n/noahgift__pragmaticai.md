@@ -1,6 +1,6 @@
 # noahgift/pragmaticai
 
-⭐ 140 · Makefile · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/pragmaticai) · [官网](http://www.informit.com/store/pragmatic-ai-an-introduction-to-cloud-based-machine-9780134863863) · 个人维护
+⭐ 139 · Makefile · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/pragmaticai) · [官网](http://www.informit.com/store/pragmatic-ai-an-introduction-to-cloud-based-machine-9780134863863) · 个人维护
 
 **面向非专业数据科学家的云上机器学习图书配套 Notebook 合集**
 
@@ -46,12 +46,12 @@ Noah Gift 所著《Pragmatic AI: An Introduction to Cloud-based Machine Learning
 ```mermaid
 xychart-beta
     title "noahgift/pragmaticai 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-04"]
-    y-axis "stars" 139 --> 141
-    line [140, 140]
+    x-axis ["2026-11-25", "2026-12-05"]
+    y-axis "stars" 138 --> 141
+    line [140, 139]
 ```
 
-2026-11-25 140 → 2026-12-04 140（+0）
+2026-11-25 140 → 2026-12-05 139（-1）
 
 
 ---

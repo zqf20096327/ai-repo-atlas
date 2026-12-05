@@ -1,6 +1,6 @@
 # huggingface/transformers-mic
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/transformers-mic) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/transformers-mic) · 组织维护
 
 **为框架 CI 提供可执行模型集成契约（MIC）标准与工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/transformers-mic 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-28", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-04 10（+0）
+2026-11-28 10 → 2026-12-05 10（+0）
 
 
 ---

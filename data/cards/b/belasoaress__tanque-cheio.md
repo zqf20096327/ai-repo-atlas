@@ -1,6 +1,6 @@
 # belasoaress/tanque-cheio
 
-⭐ 3 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/belasoaress/tanque-cheio) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/belasoaress/tanque-cheio) · 个人维护
 
 **葡萄牙语自然语言查询巴西 ANP 燃油价格的 text-to-SQL 项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "belasoaress/tanque-cheio 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-08", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-08 3 → 2026-12-04 3（+0）
+2026-11-08 3 → 2026-12-05 4（+1）
 
 
 ---

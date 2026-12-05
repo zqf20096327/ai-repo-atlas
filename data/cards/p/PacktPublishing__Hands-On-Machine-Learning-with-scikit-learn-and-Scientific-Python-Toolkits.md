@@ -45,12 +45,12 @@ Packt 出版书籍《Hands-On Machine Learning with Scikit-Learn and Scientific 
 ```mermaid
 xychart-beta
     title "PacktPublishing/Hands-On-Machine-Learning-with-scikit-learn-and-Scientific-Python-Toolkits 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-05"]
     y-axis "stars" 152 --> 155
     line [154, 153, 154, 154]
 ```
 
-2026-11-01 154 → 2026-12-04 154（+0）
+2026-11-02 154 → 2026-12-05 154（+0）
 
 
 ---

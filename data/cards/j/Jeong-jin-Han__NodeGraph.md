@@ -1,6 +1,6 @@
 # Jeong-jin-Han/NodeGraph
 
-⭐ 42 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Jeong-jin-Han/NodeGraph) · [官网](https://marketplace.visualstudio.com/items?itemName=JeongjinHan.nodegraph) · 个人维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Jeong-jin-Han/NodeGraph) · [官网](https://marketplace.visualstudio.com/items?itemName=JeongjinHan.nodegraph) · 个人维护 · 中文 README
 
 **把研究论文转成可溯源知识图谱的 VS Code 扩展**
 
@@ -46,12 +46,12 @@ VS Code 扩展，提供节点图画布，把论文拆解为按 hop 层级自动�
 ```mermaid
 xychart-beta
     title "Jeong-jin-Han/NodeGraph 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 38 --> 43
-    line [41, 39, 42, 42]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 38 --> 44
+    line [41, 39, 42, 43]
 ```
 
-2026-11-01 41 → 2026-12-04 42（+1）
+2026-11-02 41 → 2026-12-05 43（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # The-OpenROAD-Project/ORAssistant
 
-⭐ 52 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/The-OpenROAD-Project/ORAssistant) · 组织维护
+⭐ 52 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/The-OpenROAD-Project/ORAssistant) · 组织维护
 
 **OpenROAD EDA 工具的 RAG 问答助手，解答文档与常见问题**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-OpenROAD-Project/ORAssistant 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-12", "2026-11-16", "2026-12-04"]
+    title "The-OpenROAD-Project/ORAssistant 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-12", "2026-11-16", "2026-12-04", "2026-12-05"]
     y-axis "stars" 47 --> 53
-    line [48, 49, 50, 51, 52]
+    line [48, 49, 50, 51, 52, 52]
 ```
 
-2026-11-01 48 → 2026-12-04 52（+4）
+2026-11-02 48 → 2026-12-05 52（+4）
 
 
 ---

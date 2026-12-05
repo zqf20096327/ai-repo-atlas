@@ -1,6 +1,6 @@
 # AtlasCloudAI/awesome-seedance-2.5-prompts-skills
 
-⭐ 281 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
+⭐ 281 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
 **Seedance 2.5 视频提示词库与可安装的 Agent Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/awesome-seedance-2.5-prompts-skills 星数(近 18 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 244 --> 284
-    line [252, 254, 247, 262, 264, 266, 267, 268, 269, 271, 272, 273, 274, 275, 276, 277, 279, 281]
+    line [254, 247, 262, 264, 266, 267, 268, 269, 271, 272, 273, 274, 275, 276, 277, 279, 281, 281]
 ```
 
-2026-11-01 252 → 2026-12-04 281（+29）
+2026-11-02 254 → 2026-12-05 281（+27）
 
 
 ---

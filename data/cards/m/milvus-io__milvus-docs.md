@@ -1,6 +1,6 @@
 # milvus-io/milvus-docs
 
-⭐ 104 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/milvus-io/milvus-docs) · 组织维护
+⭐ 104 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/milvus-io/milvus-docs) · 组织维护
 
 **Milvus 向量数据库的官方技术文档仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-docs 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-18", "2026-12-05"]
     y-axis "stars" 102 --> 105
     line [103, 104, 104]
 ```
 
-2026-11-01 103 → 2026-12-04 104（+1）
+2026-11-02 103 → 2026-12-05 104（+1）
 
 
 ---

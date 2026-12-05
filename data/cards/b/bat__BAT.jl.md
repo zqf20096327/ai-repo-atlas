@@ -1,6 +1,6 @@
 # bat/BAT.jl
 
-⭐ 230 · Julia · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/bat/BAT.jl) · 组织维护
+⭐ 230 · Julia · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/bat/BAT.jl) · 组织维护
 
 **Julia 贝叶斯分析工具包：后验采样、众数估计与积分**
 
@@ -44,12 +44,12 @@ BAT.jl 是用 Julia 编写的贝叶斯分析工具包，提供多种后验采样
 ```mermaid
 xychart-beta
     title "bat/BAT.jl 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-29", "2026-12-05"]
     y-axis "stars" 228 --> 231
     line [229, 230, 230]
 ```
 
-2026-11-01 229 → 2026-12-04 230（+1）
+2026-11-02 229 → 2026-12-05 230（+1）
 
 
 ---

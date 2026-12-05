@@ -1,6 +1,6 @@
 # codercops/chatcops
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/codercops/chatcops) · [官网](https://chat.codercops.com) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/codercops/chatcops) · [官网](https://chat.codercops.com) · 组织维护
 
 **网站可嵌入的通用 AI 聊天挂件，一行 script 接入多模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codercops/chatcops 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03", "2026-12-05"]
     y-axis "stars" 13 --> 16
     line [15, 14, 15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

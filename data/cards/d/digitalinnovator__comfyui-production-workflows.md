@@ -1,6 +1,6 @@
 # digitalinnovator/comfyui-production-workflows
 
-⭐ 22 · MIT · 推送 2026-04-23 · [GitHub](https://github.com/digitalinnovator/comfyui-production-workflows) · 个人维护
+⭐ 23 · MIT · 推送 2026-04-23 · [GitHub](https://github.com/digitalinnovator/comfyui-production-workflows) · 个人维护
 
 **12 个生产验证的 ComfyUI 工作流：AI 视频/角色/音乐/语音克隆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "digitalinnovator/comfyui-production-workflows 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 17 --> 23
-    line [18, 20, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 17 --> 24
+    line [18, 20, 21, 22, 23]
 ```
 
-2026-11-01 18 → 2026-12-04 22（+4）
+2026-11-02 18 → 2026-12-05 23（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # 2233admin/qmtcli
 
-⭐ 16 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/2233admin/qmtcli) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/2233admin/qmtcli) · 个人维护 · 中文 README
 
 **把 QMT/xtquant 包装成只读本地 JSON CLI，供脚本与 AI Agent 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2233admin/qmtcli 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03", "2026-12-05"]
     y-axis "stars" 9 --> 17
     line [13, 10, 13, 14, 16, 16]
 ```
 
-2026-11-01 13 → 2026-12-04 16（+3）
+2026-11-02 13 → 2026-12-05 16（+3）
 
 
 ---

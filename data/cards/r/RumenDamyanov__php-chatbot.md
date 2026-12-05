@@ -1,6 +1,6 @@
 # RumenDamyanov/php-chatbot
 
-⭐ 15 · PHP · MIT · 推送 2026-12-01 · [GitHub](https://github.com/RumenDamyanov/php-chatbot) · 个人维护
+⭐ 15 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RumenDamyanov/php-chatbot) · 个人维护
 
 **PHP 聊天弹窗组件包：为 Web 应用接入多供应商 AI 对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RumenDamyanov/php-chatbot 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

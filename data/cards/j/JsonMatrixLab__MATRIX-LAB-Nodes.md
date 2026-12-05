@@ -1,6 +1,6 @@
 # JsonMatrixLab/MATRIX-LAB-Nodes
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/JsonMatrixLab/MATRIX-LAB-Nodes) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/JsonMatrixLab/MATRIX-LAB-Nodes) · 组织维护
 
 **ComfyUI 图像/视频生成辅助节点包（23 节点+4 别名）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JsonMatrixLab/MATRIX-LAB-Nodes 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-04"]
+    title "JsonMatrixLab/MATRIX-LAB-Nodes 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-05"]
     y-axis "stars" 11 --> 19
-    line [14, 15, 12, 15, 16, 17, 18, 18]
+    line [15, 12, 15, 16, 17, 18, 17]
 ```
 
-2026-11-01 14 → 2026-12-04 18（+4）
+2026-11-02 15 → 2026-12-05 17（+2）
 
 
 ---

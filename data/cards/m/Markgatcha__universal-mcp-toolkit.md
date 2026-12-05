@@ -1,6 +1,6 @@
 # Markgatcha/universal-mcp-toolkit
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Markgatcha/universal-mcp-toolkit) · [官网](https://context-core.dev/umt/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Markgatcha/universal-mcp-toolkit) · [官网](https://context-core.dev/umt/) · 个人维护 · 中文 README
 
 **为 AI agent 提供 31 个生产级 MCP 服务器的 monorepo 与统一 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Markgatcha/universal-mcp-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 16（+1）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

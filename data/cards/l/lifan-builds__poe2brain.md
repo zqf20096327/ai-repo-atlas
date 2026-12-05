@@ -1,6 +1,6 @@
 # lifan-builds/poe2brain
 
-⭐ 192 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
+⭐ 213 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
 **给 PoE2 玩家与 AI 助手提供 0.5.5 版本精确数据的 CLI/MCP 工具集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lifan-builds/poe2brain 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 34 --> 206
-    line [48, 91, 121, 151, 173, 192]
+    title "lifan-builds/poe2brain 星数(近 7 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 32 --> 229
+    line [48, 91, 121, 151, 173, 192, 213]
 ```
 
-2026-11-28 48 → 2026-12-04 192（+144）
+2026-11-28 48 → 2026-12-05 213（+165）
 
 
 ---

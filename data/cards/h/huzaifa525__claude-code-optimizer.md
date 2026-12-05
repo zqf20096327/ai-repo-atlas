@@ -1,6 +1,6 @@
 # huzaifa525/claude-code-optimizer
 
-⭐ 11 · Shell · MIT · 推送 2026-03-30 · [GitHub](https://github.com/huzaifa525/claude-code-optimizer) · [官网](https://www.npmjs.com/package/claude-code-optimizer) · 个人维护
+⭐ 12 · Shell · MIT · 推送 2026-03-30 · [GitHub](https://github.com/huzaifa525/claude-code-optimizer) · [官网](https://www.npmjs.com/package/claude-code-optimizer) · 个人维护
 
 **为 Claude Code 用户提供技能/钩子/规则包以降低 token 消耗**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huzaifa525/claude-code-optimizer 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-01 10 → 2026-12-04 11（+1）
+2026-11-02 10 → 2026-12-05 12（+2）
 
 
 ---

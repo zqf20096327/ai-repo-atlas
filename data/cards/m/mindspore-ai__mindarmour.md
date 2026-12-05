@@ -47,12 +47,12 @@ MindArmour 是 MindSpore 生态下的 AI 安全与隐私工具箱（v2.0），�
 ```mermaid
 xychart-beta
     title "mindspore-ai/mindarmour 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-01 92 → 2026-12-04 92（+0）
+2026-11-02 92 → 2026-12-05 92（+0）
 
 
 ---

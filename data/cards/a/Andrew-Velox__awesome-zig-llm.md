@@ -1,6 +1,6 @@
 # Andrew-Velox/awesome-zig-llm
 
-⭐ 20 · 推送 2026-09-25 · [GitHub](https://github.com/Andrew-Velox/awesome-zig-llm) · 个人维护
+⭐ 21 · 推送 2026-09-25 · [GitHub](https://github.com/Andrew-Velox/awesome-zig-llm) · 个人维护
 
 **Zig 语言的 LLM/机器学习生态项目策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Andrew-Velox/awesome-zig-llm 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 12 --> 21
-    line [15, 16, 13, 17, 18, 19, 20, 20]
+    title "Andrew-Velox/awesome-zig-llm 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 12 --> 22
+    line [16, 13, 17, 18, 19, 20, 21]
 ```
 
-2026-11-01 15 → 2026-12-04 20（+5）
+2026-11-02 16 → 2026-12-05 21（+5）
 
 
 ---

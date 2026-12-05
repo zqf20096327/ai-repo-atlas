@@ -1,6 +1,6 @@
 # yankeexe/llm-rag-with-reranker-demo
 
-⭐ 84 · Python · 推送 2025-12-08 · [GitHub](https://github.com/yankeexe/llm-rag-with-reranker-demo) · [官网](https://youtu.be/1y2TohQdNbo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **演示 RAG 应用：Ollama + 交叉编码器重排的问答 Demo**
 

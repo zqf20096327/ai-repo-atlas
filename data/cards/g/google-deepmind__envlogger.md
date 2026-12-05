@@ -1,6 +1,6 @@
 # google-deepmind/envlogger
 
-⭐ 138 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google-deepmind/envlogger) · 组织维护
+⭐ 138 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/envlogger) · 组织维护
 
 **RL 环境交互轨迹录制工具：dm_env 包装器记录与回读数据**
 
@@ -44,13 +44,13 @@ EnvLogger 是 DeepMind 开发的 dm_env.Environment 包装器，用于录制智�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/envlogger 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
+    title "google-deepmind/envlogger 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 135 --> 139
-    line [136, 137, 138]
+    line [136, 137, 138, 138]
 ```
 
-2026-11-01 136 → 2026-12-04 138（+2）
+2026-11-02 136 → 2026-12-05 138（+2）
 
 
 ---

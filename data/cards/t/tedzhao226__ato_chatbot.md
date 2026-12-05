@@ -1,6 +1,6 @@
 # tedzhao226/ato_chatbot
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/tedzhao226/ato_chatbot) · [官网](https://ato-chat.streamlit.app/) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/tedzhao226/ato_chatbot) · [官网](https://ato-chat.streamlit.app/) · 个人维护
 
 **面向澳大利亚税务局信息的 RAG 聊天机器人（LlamaIndex + OpenAI）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tedzhao226/ato_chatbot 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-01 24 → 2026-12-04 24（+0）
+2026-11-02 24 → 2026-12-05 25（+1）
 
 
 ---

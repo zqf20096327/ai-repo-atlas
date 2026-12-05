@@ -1,6 +1,6 @@
 # Reisenbug/TerraBlind
 
-⭐ 81 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Reisenbug/TerraBlind) · 个人维护 · 中文 README
+⭐ 83 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Reisenbug/TerraBlind) · 个人维护 · 中文 README
 
 **在 Terraria 中运行实时 AI Agent 的 tModLoader 模组框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Reisenbug/TerraBlind 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 78 --> 82
-    line [79, 80, 81, 81]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 78 --> 84
+    line [79, 80, 81, 83]
 ```
 
-2026-11-14 79 → 2026-12-04 81（+2）
+2026-11-14 79 → 2026-12-05 83（+4）
 
 
 ---

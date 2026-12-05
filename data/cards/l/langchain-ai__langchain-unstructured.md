@@ -42,12 +42,12 @@ langchain-ai 组织下的集成仓库，包含 1 个包 langchain-unstructured�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-unstructured 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-01 23 → 2026-12-04 24（+1）
+2026-11-02 23 → 2026-12-05 24（+1）
 
 
 ---

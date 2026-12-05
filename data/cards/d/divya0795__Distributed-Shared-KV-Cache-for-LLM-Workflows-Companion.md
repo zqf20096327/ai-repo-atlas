@@ -1,6 +1,6 @@
 # divya0795/Distributed-Shared-KV-Cache-for-LLM-Workflows-Companion
 
-⭐ 71 · Python · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/divya0795/Distributed-Shared-KV-Cache-for-LLM-Workflows-Companion) · 个人维护
+⭐ 73 · Python · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/divya0795/Distributed-Shared-KV-Cache-for-LLM-Workflows-Companion) · 个人维护
 
 **面向调研论文的机器可读配套数据档案（证据矩阵+检索日志）**
 
@@ -40,6 +40,18 @@
 > L3: Machine-readable artefacts for the survey **"A Distributed Shared KV-Cache Layer
 > L15: - `evidence_matrix.csv` — the full classification underlying the manuscript's
 > L18: - `search_log.csv` — the 12 queries (arXiv, ACM DL, IEEE Xplore, venue
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "divya0795/Distributed-Shared-KV-Cache-for-LLM-Workflows-Companion 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 70 --> 74
+    line [71, 73]
+```
+
+2026-12-04 71 → 2026-12-05 73（+2）
 
 
 ---

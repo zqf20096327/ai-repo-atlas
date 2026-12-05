@@ -1,6 +1,6 @@
 # explosion/spacy-llm
 
-⭐ 1,400 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/explosion/spacy-llm) · [官网](https://spacy.io/usage/large-language-models) · 组织维护
+⭐ 1,401 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/explosion/spacy-llm) · [官网](https://spacy.io/usage/large-language-models) · 组织维护
 
 **spaCy 集成 LLM 的结构化 NLP 管道库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "explosion/spacy-llm 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-05"]
     y-axis "stars" 1398 --> 1402
-    line [1399, 1400, 1401, 1400, 1401, 1400, 1400]
+    line [1399, 1400, 1401, 1400, 1401, 1400, 1401]
 ```
 
-2026-11-01 1,399 → 2026-12-04 1,400（+1）
+2026-11-02 1,399 → 2026-12-05 1,401（+2）
 
 
 ---

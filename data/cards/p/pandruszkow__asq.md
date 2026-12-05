@@ -45,12 +45,12 @@ Asq 是一个围绕 OpenAI Chat Completions 兼容 API 的命令行封装工具�
 ```mermaid
 xychart-beta
     title "pandruszkow/asq 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-01 17 → 2026-12-04 17（+0）
+2026-11-02 17 → 2026-12-05 17（+0）
 
 
 ---

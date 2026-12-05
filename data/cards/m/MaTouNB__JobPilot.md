@@ -1,6 +1,6 @@
 # MaTouNB/JobPilot
 
-⭐ 28 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MaTouNB/JobPilot) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MaTouNB/JobPilot) · 个人维护 · 中文 README
 
 **给求职者的 BOSS 直聘自动化引擎，AI 只起草不乱发**
 
@@ -40,6 +40,18 @@
 > L3: > **Agent-Native 本地求职工作流引擎与静默浏览器驱动（BOSS 直聘）**
 > L18: 1. **想和做彻底分离**：LLM 只对照你的「个人真实能力事实库」读 JD、写 1–3 句定制自我介绍，**绝不编造经历**；浏览器执行层只负责拿锁、点击、发送并**回读气泡核验**。
 > L109: 把 `JobPilot` 目录直接交给 **Claude Code / Codex / Cursor / Antigravity / Gemini CLI**：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MaTouNB/JobPilot 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 27 --> 37
+    line [28, 36]
+```
+
+2026-12-04 28 → 2026-12-05 36（+8）
 
 
 ---

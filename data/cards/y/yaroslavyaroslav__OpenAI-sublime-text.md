@@ -1,6 +1,6 @@
 # yaroslavyaroslav/OpenAI-sublime-text
 
-⭐ 469 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/yaroslavyaroslav/OpenAI-sublime-text) · 个人维护
+⭐ 470 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/yaroslavyaroslav/OpenAI-sublime-text) · 个人维护
 
 **Sublime Text 编辑器的 AI 助手插件，支持多模型对话与补全**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaroslavyaroslav/OpenAI-sublime-text 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 466 --> 470
-    line [467, 468, 469, 469]
+    x-axis ["2026-11-02", "2026-11-26", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 466 --> 471
+    line [467, 468, 469, 470]
 ```
 
-2026-11-01 467 → 2026-12-04 469（+2）
+2026-11-02 467 → 2026-12-05 470（+3）
 
 
 ---

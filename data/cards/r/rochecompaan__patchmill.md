@@ -1,6 +1,6 @@
 # rochecompaan/patchmill
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/rochecompaan/patchmill) · [官网](https://patchmill.dev) · 个人维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rochecompaan/patchmill) · [官网](https://patchmill.dev) · 个人维护
 
 **面向团队的 agent 驱动软件工厂，把议题自动变成已审查的代码变更**
 
@@ -45,12 +45,12 @@ Patchmill 是一个 npm 分发的 CLI 工具，连接 issue 托管平台（GitHu
 ```mermaid
 xychart-beta
     title "rochecompaan/patchmill 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 14 --> 24
-    line [15, 18, 20, 21, 22, 23, 23]
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 14 --> 25
+    line [15, 18, 20, 21, 22, 23, 24]
 ```
 
-2026-11-01 15 → 2026-12-04 23（+8）
+2026-11-02 15 → 2026-12-05 24（+9）
 
 
 ---

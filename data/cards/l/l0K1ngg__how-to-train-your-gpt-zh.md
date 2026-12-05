@@ -1,6 +1,6 @@
 # l0K1ngg/how-to-train-your-gpt-zh
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) · [官网](https://github.com/raiyanyahya/how-to-train-your-gpt) · 个人维护 · 中文 README
+⭐ 371 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) · [官网](https://space.bilibili.com/20607571) · 个人维护 · 中文 README
 
 **从零手写 GPT 的中文版教程：12 章逐行讲解与实现**
 
@@ -45,13 +45,13 @@ raiyanyahya/how-to-train-your-gpt 的中文翻译仓库，正文与注释中文�
 
 ```mermaid
 xychart-beta
-    title "l0K1ngg/how-to-train-your-gpt-zh 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 7 --> 11
-    line [8, 10]
+    title "l0K1ngg/how-to-train-your-gpt-zh 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 407
+    line [8, 10, 371]
 ```
 
-2026-12-03 8 → 2026-12-04 10（+2）
+2026-12-03 8 → 2026-12-05 371（+363）
 
 
 ---

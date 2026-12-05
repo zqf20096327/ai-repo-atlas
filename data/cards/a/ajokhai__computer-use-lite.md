@@ -1,6 +1,6 @@
 # ajokhai/computer-use-lite
 
-⭐ 5 · Python · 推送 2026-10-26 · [GitHub](https://github.com/ajokhai/computer-use-lite) · [官网](https://github.com/ajokhai/computer-use-lite/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让任意 AI 模型操控整台 Mac 的菜单栏 computer-use 代理**
 

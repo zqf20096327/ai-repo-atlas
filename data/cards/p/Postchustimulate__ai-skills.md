@@ -40,6 +40,18 @@ Skill AI 定位为开源的 AI 驱动学习平台：根据学习目标动态生�
 > L32: * **AI-Powered Learning Assistant:** Context-aware intelligent tutoring that answers questions, clarifies complex c
 > L72: - [ ] **Core AI Learning Assistant:** Conversational tutor with context memory and topic breakdown.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Postchustimulate/ai-skills 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-12-04 50 → 2026-12-05 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ebb4d4f65417` · [字段定义](../../DATASET.md)*

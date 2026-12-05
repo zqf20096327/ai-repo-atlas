@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SENATOROVAI/stochastic-average-gradient-sag-saga-solver-course 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
+    title "SENATOROVAI/stochastic-average-gradient-sag-saga-solver-course 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-05"]
     y-axis "stars" 17 --> 20
-    line [19, 18, 19, 18, 19, 19]
+    line [18, 19, 18, 19, 19]
 ```
 
-2026-11-01 19 → 2026-12-04 19（+0）
+2026-11-02 18 → 2026-12-05 19（+1）
 
 
 ---

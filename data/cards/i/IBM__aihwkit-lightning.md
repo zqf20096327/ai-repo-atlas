@@ -1,6 +1,6 @@
 # IBM/aihwkit-lightning
 
-⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/IBM/aihwkit-lightning) · [官网](https://aihwkit-lightning.readthedocs.io) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/IBM/aihwkit-lightning) · [官网](https://aihwkit-lightning.readthedocs.io) · 组织维护
 
 **面向模拟存内计算硬件的规模化感知训练工具包**
 
@@ -46,12 +46,12 @@ IBM Research 开发的硬件感知训练工具包，在 PyTorch 中以 drop-in �
 ```mermaid
 xychart-beta
     title "IBM/aihwkit-lightning 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-20", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-20", "2026-11-28", "2026-12-05"]
     y-axis "stars" 48 --> 52
     line [50, 49, 50, 51, 51]
 ```
 
-2026-11-01 50 → 2026-12-04 51（+1）
+2026-11-02 50 → 2026-12-05 51（+1）
 
 
 ---

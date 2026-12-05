@@ -39,6 +39,18 @@
 > L10:  robustlearn : A unified library for research on robust machine learning
 > L12: Latest research in robust machine learning, including adversarial/backdoor attack and defense, out-of-distribution 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/robustlearn 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 510 --> 512
+    line [511, 511]
+```
+
+2026-12-04 511 → 2026-12-05 511（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `3e30c9db00ec` · [字段定义](../../DATASET.md)*

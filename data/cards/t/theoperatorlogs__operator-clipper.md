@@ -1,6 +1,6 @@
 # theoperatorlogs/operator-clipper
 
-⭐ 80 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/theoperatorlogs/operator-clipper) · [官网](https://theoperatorlogs.com) · 组织维护
+⭐ 89 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/theoperatorlogs/operator-clipper) · [官网](https://theoperatorlogs.com) · 组织维护
 
 **直播切片工具：AI 判选精彩时刻并发布 Shorts/Reels**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "theoperatorlogs/operator-clipper 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 87
-    line [10, 65, 76, 80]
+    title "theoperatorlogs/operator-clipper 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 96
+    line [10, 65, 76, 80, 89]
 ```
 
-2026-11-30 10 → 2026-12-04 80（+70）
+2026-11-30 10 → 2026-12-05 89（+79）
 
 
 ---

@@ -1,10 +1,10 @@
 # mex-memory/mex
 
-⭐ 1,795 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护
+⭐ 1,797 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护
 
-**给工程师与 AI 编码代理的 Git 共享团队记忆 CLI**
+**为工程师与 AI agent 在仓库内保存并校验团队记忆的 CLI**
 
-面向 Claude Code 与 Codex 用户的 CLI 工具：开发者用 mex note 保存事实、规则与决策，MEX 将其注入每个新代理会话，并对每条笔记附带针对代码的校验，代码变更使笔记失效时自动扣留、只传递仍成立的内容。笔记保存在本地，通过可评审的 git 分支在团队间共享，还提供 handoff、recall、check 等命令。0.9 beta 需要 Node ≥22.5 及已安装的 Claude Code 或 Codex，无托管服务与 API key，遥测默认开启但可关闭。
+MEX 是一个全局安装的 npm CLI，将用户写下的笔记、规则和决策注入到每个新的 Claude Code 与 Codex 会话中：每条笔记附带对代码的检查，当代码使其失效时被扣留不再投喂，改为指向当前代码。笔记保存在本地，通过经人工评审的 git 分支在团队间共享；生成自己的规则文件而不改动 CLAUDE.md/AGENTS.md。限制：会话起始简报仅容纳约 1000 字符；beta 版无 Hub、MCP server 与 skills，仅支持 Claude Code 与 Codex。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- mex note 保存的笔记经代码校验，失效即扣留不投喂
-- 通过 Claude Code/Codex 的 hooks 与规则文件在每个新会话送达笔记
-- mex share 以 git 分支+PR 形式在团队共享笔记与规则文件
-- mex check 离线只读核验，无模型调用
+- 笔记随代码校验，失效笔记被扣留而非投喂给 agent
+- 通过 Claude Code/Codex 的 hooks 与规则文件注入每个新会话
+- 团队共享走 git 分支评审，无需托管服务、账号或 API key
+- mex recall/check 为无模型调用的只读操作
 
 ## 适用场景
 
-- 把团队约定（如'日期存 UTC'）告诉一次，让每个新代理会话都遵守
-- 代码重构后自动拦截已过时的代理笔记，避免误答
-- 通过 PR 审阅在团队成员间分发代理笔记与交接信息
+- 把团队踩坑结论写一次，让后续每次 agent 会话都能看到
+- 代码变更后自动拦截已过时的笔记，避免 agent 用错误信息
+- 通过 PR 评审方式在团队成员间共享 agent 上下文
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` · 领域:编码与开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Agents forget between sessions, and the notes you leave them go stale when the code moves. MEX delivers your notes t
-> L25: > The beta is a CLI for **Claude Code and Codex**. It has no Hub, MCP server or skills.
-> L42: `mex` installs MEX's hooks in your Claude Code and Codex user settings, reads the repo, and shows what your agents 
+> L59: - **Tell it once.** `mex note` saves a fact, rule or decision in your words. It reaches every new Claude Code and C
+> L141: - **Telemetry is on by default.** MEX sends anonymous usage counts: never code, file paths, prompts or repo names.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mex-memory/mex 星数(近 13 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-04"]
+    title "mex-memory/mex 星数(近 12 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-05"]
     y-axis "stars" 1777 --> 1798
-    line [1784, 1786, 1778, 1794, 1795, 1796, 1795, 1796, 1797, 1796, 1794, 1795, 1795]
+    line [1786, 1778, 1794, 1795, 1796, 1795, 1796, 1797, 1796, 1794, 1795, 1797]
 ```
 
-2026-11-01 1,784 → 2026-12-04 1,795（+11）
+2026-11-02 1,786 → 2026-12-05 1,797（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `44957a041ef8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d99602f42621` · [字段定义](../../DATASET.md)*

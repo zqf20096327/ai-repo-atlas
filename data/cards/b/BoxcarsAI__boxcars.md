@@ -1,6 +1,6 @@
 # BoxcarsAI/boxcars
 
-⭐ 461 · Ruby · MIT · 推送 2026-11-14 · [GitHub](https://github.com/BoxcarsAI/boxcars) · 组织维护
+⭐ 461 · Ruby · MIT · 推送 2026-12-03 · [GitHub](https://github.com/BoxcarsAI/boxcars) · 组织维护
 
 **Ruby/Rails 团队构建 LLM 应用的组合式框架**
 
@@ -46,12 +46,12 @@ Boxcars 是一个 Ruby gem，为 Ruby 和 Rails 开发者提供构建 LLM 驱动
 ```mermaid
 xychart-beta
     title "BoxcarsAI/boxcars 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-12-05"]
     y-axis "stars" 460 --> 464
     line [463, 462, 461, 461]
 ```
 
-2026-11-01 463 → 2026-12-04 461（-2）
+2026-11-02 463 → 2026-12-05 461（-2）
 
 
 ---

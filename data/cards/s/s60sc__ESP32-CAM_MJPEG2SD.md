@@ -1,10 +1,10 @@
 # s60sc/ESP32-CAM_MJPEG2SD
 
-⭐ 1,808 · C++ · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/s60sc/ESP32-CAM_MJPEG2SD) · 个人维护
+⭐ 1,810 · C++ · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/s60sc/ESP32-CAM_MJPEG2SD) · 个人维护
 
-**ESP32 相机应用：移动侦测录 AVI 到 SD 卡并 MJPEG 推流**
+**ESP32 摄像头动态捕捉应用：录像存 SD 卡并流式传输**
 
-运行于 ESP32/ESP32S3 与 OV2640/OV3660/OV5640/PY260 相机的 Arduino 固件应用，将 JPEG 帧合成 AVI 存入 SD 卡，并可通过 MJPEG/RTSP 向浏览器或 NVR 推流。支持相机或 PIR/雷达/加速度计触发的移动侦测、延时与行车记录仪式连续录制、I2S/PDM 麦克风录音、云台舵机与灯光控制、Telegram/Email 告警、FTP/HTTPS/WebDAV 传输及 Home Assistant 集成。经 Arduino IDE 编译烧录，需 PSRAM 启用与指定分区方案；README 提示 ESP32 堆内存不足以支持全部功能。
+运行于 ESP32/ESP32S3 与 OV2640/OV3660/OV5640/PY260 摄像头的 Arduino 应用，将运动检测或连续录像的 JPEG 帧合并保存为 SD 卡上的 AVI 文件，并向浏览器回放 MJPEG 流；配备麦克风时可同时生成 WAV 音频。支持 PIR/雷达/加速度计触发、RTSP 服务、时间 lapse 与行车记录仪式连续录像，以及 FTP/HTTPS/WebDAV 传输、MQTT 与 Home Assistant 集成。需在 Arduino IDE 中编译烧录，编译要求 arduino-esp32 核心 v3.1.1 以上并启用 PSRAM。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 移动侦测与连续录制（Time Lapse / DashCam 两种模式）
-- AVI 录制可在媒体播放器以正确帧率回放，含音频 WAV 轨
-- MQTT 控制并集成 Home Assistant，支持 Telegram/Email 告警
-- 提供 Machine Learning 接口与多设备 Camera Hub 功能
+- 运动检测由摄像头本身或 PIR/雷达/加速度计/声音传感器触发
+- 录像保存为按日期分文件夹的 AVI 文件，支持正确帧率回放
+- RTSP 服务器同时串流视频、音频与字幕，并支持 NVR 并发串流
+- 支持摄像头云台舵机、遥测记录、以太网接口与多设备 Camera Hub
 
 ## 适用场景
 
-- 搭建安防摄像头，侦测到移动时录像并推送告警
-- 野外或火箭飞行监测等场景的长时间录像
-- FPV 遥控车辆的摄像头与遥测记录
-- 拍摄照片用于 3D 成像的摄影测量
+- 搭建基于 ESP32-CAM 的安防监控摄像头
+- 野外 wildlife 监测或火箭飞行记录
+- FPV 车辆远程控制与遥测
+- 通过 Home Assistant/MQTT 接入智能家居
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L3: Application for ESP32 / ESP32S3 with OV2640 / OV3660 / OV5640 / PY260 camera to record JPEGs to SD card as AVI files
 > L19: * Interface for Machine Learning support.
-> L38: The application enables video capture of motion detection or continuous recording. Examples include security camera
+> L26: The ESP32 cannot support all of the features as it will run out of heap space. For better functionality and perform
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "s60sc/ESP32-CAM_MJPEG2SD 星数(近 19 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1761 --> 1812
-    line [1773, 1774, 1765, 1780, 1781, 1782, 1783, 1786, 1788, 1790, 1791, 1790, 1792, 1794, 1797, 1798, 1800, 1803, 1808]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1761 --> 1814
+    line [1774, 1765, 1780, 1781, 1782, 1783, 1786, 1788, 1790, 1791, 1790, 1792, 1794, 1797, 1798, 1800, 1803, 1808, 1810]
 ```
 
-2026-11-01 1,773 → 2026-12-04 1,808（+35）
+2026-11-02 1,774 → 2026-12-05 1,810（+36）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `cb50995bbb36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5a06bf028db3` · [字段定义](../../DATASET.md)*

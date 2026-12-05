@@ -1,6 +1,6 @@
 # TristanBrotherton/openclaw-voice-call-realtime
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) · 个人维护
+⭐ 110 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/TristanBrotherton/openclaw-voice-call-realtime) · 个人维护
 
 **给 OpenClaw 助手装上电话：经 Twilio+OpenAI Realtime 真人通话**
 
@@ -45,13 +45,13 @@ OpenClaw 插件，在网关内运行 HTTP 服务器，将 Twilio 媒体流的音
 
 ```mermaid
 xychart-beta
-    title "TristanBrotherton/openclaw-voice-call-realtime 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-04"]
-    y-axis "stars" 104 --> 110
-    line [105, 106, 105, 106, 107, 109, 109]
+    title "TristanBrotherton/openclaw-voice-call-realtime 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-05"]
+    y-axis "stars" 104 --> 111
+    line [106, 105, 106, 107, 109, 110]
 ```
 
-2026-11-01 105 → 2026-12-04 109（+4）
+2026-11-02 106 → 2026-12-05 110（+4）
 
 
 ---

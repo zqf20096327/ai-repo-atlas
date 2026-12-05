@@ -40,6 +40,18 @@ boqo 官方为 Claude Code 提供的插件与插件市场，将 Claude Code 连�
 > L3: **boqo is an autonomous AI agent for social media**, for creators, brands and products. It finds videos worth postin
 > L5: This repository is the official boqo plugin and marketplace for Claude Code. It connects Claude Code to boqo's remot
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "boqo-ai/boqo-plugins 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `304eb3cb6f32` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # GDNDZZK/ref
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/GDNDZZK/ref) · 个人维护 · 中文 README
+⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/GDNDZZK/ref) · 个人维护 · 中文 README
 
 **给开发者的多会话 Rust 编码代理：服务端与终端/桌面/网页三端界面解耦**
 
@@ -39,6 +39,18 @@
 
 > L3: **A coding agent written in Rust, for the terminal, the desktop and the browser.**
 > L21: - **Server and interfaces are separate.** `ref-server` runs sessions, the agent loop, LLM calls, tools and permissi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GDNDZZK/ref 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-04 5 → 2026-12-05 5（+0）
 
 
 ---

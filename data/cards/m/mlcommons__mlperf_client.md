@@ -44,13 +44,13 @@ MLCommons 的 MLPerf Client 基准：在 Windows/macOS 个人电脑上测量 LLM
 
 ```mermaid
 xychart-beta
-    title "mlcommons/mlperf_client 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "mlcommons/mlperf_client 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 93 --> 99
-    line [95, 94, 96, 98]
+    line [95, 94, 96, 98, 98]
 ```
 
-2026-11-01 95 → 2026-12-04 98（+3）
+2026-11-02 95 → 2026-12-05 98（+3）
 
 
 ---

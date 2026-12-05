@@ -1,6 +1,6 @@
 # giantswarm/muster
 
-⭐ 44 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/giantswarm/muster) · [官网](https://giantswarm.github.io/muster/) · 组织维护
+⭐ 44 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/giantswarm/muster) · [官网](https://giantswarm.github.io/muster/) · 组织维护
 
 **MCP 服务器聚合网关：单端点统一接入组织全部 MCP 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "giantswarm/muster 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-20", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 39 --> 45
     line [40, 41, 42, 43, 44, 44]
 ```
 
-2026-11-01 40 → 2026-12-04 44（+4）
+2026-11-02 40 → 2026-12-05 44（+4）
 
 
 ---

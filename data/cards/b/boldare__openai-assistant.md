@@ -1,6 +1,6 @@
 # boldare/openai-assistant
 
-⭐ 104 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/boldare/openai-assistant) · [官网](https://askdare.vercel.app) · 组织维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/boldare/openai-assistant) · [官网](https://askdare.vercel.app) · 组织维护
 
 **基于 NestJS 与 OpenAI Assistants API 的聊天机器人库（已弃用）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "boldare/openai-assistant 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-21", "2026-12-05"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-21 104 → 2026-12-04 104（+0）
+2026-11-21 104 → 2026-12-05 104（+0）
 
 
 ---

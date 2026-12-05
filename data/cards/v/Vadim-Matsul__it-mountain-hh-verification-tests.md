@@ -1,6 +1,6 @@
 # Vadim-Matsul/it-mountain-hh-verification-tests
 
-⭐ 125 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Vadim-Matsul/it-mountain-hh-verification-tests) · [官网](https://it-mountain.ru/hh-tests) · 个人维护
+⭐ 126 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Vadim-Matsul/it-mountain-hh-verification-tests) · [官网](https://it-mountain.ru/hh-tests) · 个人维护
 
 **hh.ru 技能验证测试的题库答案合集（21 主题）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vadim-Matsul/it-mountain-hh-verification-tests 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-28", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 95 --> 127
-    line [114, 115, 97, 118, 121, 122, 123, 124, 125, 125]
+    title "Vadim-Matsul/it-mountain-hh-verification-tests 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-28", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 95 --> 128
+    line [115, 97, 118, 121, 122, 123, 124, 125, 126]
 ```
 
-2026-11-01 114 → 2026-12-04 125（+11）
+2026-11-02 115 → 2026-12-05 126（+11）
 
 
 ---

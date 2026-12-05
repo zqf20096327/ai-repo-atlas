@@ -1,6 +1,6 @@
 # sherman-yang/nvidia-model-info
 
-⭐ 18 · JavaScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/sherman-yang/nvidia-model-info) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/sherman-yang/nvidia-model-info) · 个人维护
 
 **浏览与实测 build.nvidia.com 模型的本地 Web 仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sherman-yang/nvidia-model-info 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 15 --> 19
-    line [17, 16, 18, 18]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 15 --> 20
+    line [17, 16, 18, 19]
 ```
 
-2026-11-01 17 → 2026-12-04 18（+1）
+2026-11-02 17 → 2026-12-05 19（+2）
 
 
 ---

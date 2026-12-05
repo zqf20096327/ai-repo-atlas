@@ -1,6 +1,6 @@
 # abhiramasonny/jaithon
 
-⭐ 45 · Jai · MIT · 推送 2026-11-28 · [GitHub](https://github.com/abhiramasonny/jaithon) · 个人维护
+⭐ 45 · Jai · MIT · 推送 2026-12-04 · [GitHub](https://github.com/abhiramasonny/jaithon) · 个人维护
 
 **带字节码 VM 与 JIT 的垃圾回收语言，含 Metal GPU 数值模块**
 
@@ -45,12 +45,12 @@ Jaithon 是一门动态执行、带垃圾回收的编程语言，采用字节码
 ```mermaid
 xychart-beta
     title "abhiramasonny/jaithon 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-26", "2026-12-05"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-26 45 → 2026-12-04 45（+0）
+2026-11-26 45 → 2026-12-05 45（+0）
 
 
 ---

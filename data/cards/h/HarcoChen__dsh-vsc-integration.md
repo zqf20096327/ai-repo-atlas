@@ -1,6 +1,6 @@
 # HarcoChen/dsh-vsc-integration
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HarcoChen/dsh-vsc-integration) · [官网](https://marketplace.visualstudio.com/items?itemName=HarcoChen.dsh-vsc-integration) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HarcoChen/dsh-vsc-integration) · [官网](https://marketplace.visualstudio.com/items?itemName=HarcoChen.dsh-vsc-integration) · 个人维护 · 中文 README
 
 **在 VS Code 中使用 DeepSeek Harness 编程代理的扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HarcoChen/dsh-vsc-integration 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-14", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-14", "2026-12-05"]
     y-axis "stars" 19 --> 25
-    line [20, 22, 24, 23, 23]
+    line [20, 22, 24, 23, 24]
 ```
 
-2026-11-01 20 → 2026-12-04 23（+3）
+2026-11-02 20 → 2026-12-05 24（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-MacOS
 
-⭐ 21 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-MacOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-MacOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **macOS SDK：接入 Xmax 模型做实时交互式视频生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-MacOS 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-01 21 → 2026-12-04 21（+0）
+2026-11-02 21 → 2026-12-05 21（+0）
 
 
 ---

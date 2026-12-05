@@ -1,6 +1,6 @@
 # fluyeporlaweb/ai-agent-tools
 
-⭐ 21 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fluyeporlaweb/ai-agent-tools) · [官网](https://fluyeporlaweb.com) · 组织维护
+⭐ 24 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fluyeporlaweb/ai-agent-tools) · [官网](https://fluyeporlaweb.com) · 组织维护
 
 **面向营销团队的 AI agent 工具策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fluyeporlaweb/ai-agent-tools 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 5 --> 22
-    line [6, 7, 21]
+    title "fluyeporlaweb/ai-agent-tools 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 5 --> 25
+    line [6, 7, 21, 24]
 ```
 
-2026-11-27 6 → 2026-12-04 21（+15）
+2026-11-27 6 → 2026-12-05 24（+18）
 
 
 ---

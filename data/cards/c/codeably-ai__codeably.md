@@ -1,6 +1,6 @@
 # codeably-ai/codeably
 
-⭐ 47 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://codeably.ai) · 个人维护
+⭐ 47 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://codeably.ai) · 个人维护
 
 **给开发团队的工单到 PR 自动化代理工厂，自托管运行**
 
@@ -46,12 +46,12 @@ codeably（2026 年 11 月前名 Agent Smith）是一个开源的代理式软件
 ```mermaid
 xychart-beta
     title "codeably-ai/codeably 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-02 47 → 2026-12-04 47（+0）
+2026-12-02 47 → 2026-12-05 47（+0）
 
 
 ---

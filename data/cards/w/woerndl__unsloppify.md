@@ -1,6 +1,6 @@
 # woerndl/unsloppify
 
-⭐ 31 · Shell · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/woerndl/unsloppify) · 个人维护
+⭐ 32 · Shell · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/woerndl/unsloppify) · 个人维护
 
 **清除 AI 写作腔调的 agent skill：两层文本去味规则库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "woerndl/unsloppify 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 25 --> 32
-    line [29, 26, 29, 30, 31, 31]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-12-05"]
+    y-axis "stars" 25 --> 33
+    line [29, 26, 29, 30, 31, 32]
 ```
 
-2026-11-01 29 → 2026-12-04 31（+2）
+2026-11-02 29 → 2026-12-05 32（+3）
 
 
 ---

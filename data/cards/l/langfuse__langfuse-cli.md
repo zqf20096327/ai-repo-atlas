@@ -1,6 +1,6 @@
 # langfuse/langfuse-cli
 
-⭐ 71 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/langfuse/langfuse-cli) · [官网](https://langfuse.com/docs/api-and-data-platform/features/cli) · 组织维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langfuse/langfuse-cli) · [官网](https://langfuse.com/docs/api-and-data-platform/features/cli) · 组织维护
 
 **面向 AI agent 与高级用户的 Langfuse API 命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-cli 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-22", "2026-12-05"]
     y-axis "stars" 64 --> 72
     line [66, 65, 68, 69, 70, 71, 71]
 ```
 
-2026-11-01 66 → 2026-12-04 71（+5）
+2026-11-02 66 → 2026-12-05 71（+5）
 
 
 ---

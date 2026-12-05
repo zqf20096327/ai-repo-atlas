@@ -44,13 +44,13 @@ DeepMind JAX 生态的混合精度训练库，通过两个抽象（Policy 与 Lo
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/jmp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "google-deepmind/jmp 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 213 --> 216
-    line [214, 215]
+    line [214, 215, 215]
 ```
 
-2026-11-01 214 → 2026-12-04 215（+1）
+2026-11-02 214 → 2026-12-05 215（+1）
 
 
 ---

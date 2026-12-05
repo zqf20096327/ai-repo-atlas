@@ -1,6 +1,6 @@
 # uncbiag/OAI_analysis_2
 
-⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/uncbiag/OAI_analysis_2) · 组织维护
+⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/uncbiag/OAI_analysis_2) · 组织维护
 
 **分析 OAI 膝关节 MRI 的分割、配准与软骨厚度测量工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uncbiag/OAI_analysis_2 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-03", "2026-12-05"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-10-30 31 → 2026-12-04 32（+1）
+2026-10-31 31 → 2026-12-05 32（+1）
 
 
 ---

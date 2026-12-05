@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "baianjo/Douyin-Smart-Feed-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "baianjo/Douyin-Smart-Feed-Assistant 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 193 --> 196
-    line [194, 195]
+    line [194, 195, 195]
 ```
 
-2026-11-01 194 → 2026-12-04 195（+1）
+2026-11-02 194 → 2026-12-05 195（+1）
 
 
 ---

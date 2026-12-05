@@ -41,6 +41,18 @@
 > L3: > 让 AI 以你设定的人设、性格和说话风格，接管一个 QQ 机器人的聊天。
 > L37: |**DeepSeek Harness**|已安装、能正常对话（默认模型可用）。本插件是 dsh 的 Cordis 插件，跑在 dsh profile 里|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Trivial-Ideal580/dsh-qq-persona 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `84deffa6178c` · [字段定义](../../DATASET.md)*

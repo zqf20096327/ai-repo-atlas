@@ -1,6 +1,6 @@
 # daniilperestoronin/ulmi
 
-⭐ 4 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/daniilperestoronin/ulmi) · [官网](https://daniilperestoronin.github.io/ulmi/) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/daniilperestoronin/ulmi) · [官网](https://daniilperestoronin.github.io/ulmi/) · 个人维护
 
 **终端里的开源 AI agent：用自然语言写代码与自动化任务**
 
@@ -40,6 +40,18 @@
 > L7: **ulmi** (Universal Language Model Interface) is an open-source AI agent
 > L9: and automate tasks with natural-language instructions. Connect your preferred
 > L13: Supports OpenAI, Anthropic, Google Gemini, local models through Ollama,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daniilperestoronin/ulmi 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

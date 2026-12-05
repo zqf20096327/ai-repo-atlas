@@ -1,6 +1,6 @@
 # chenzhiya77/dsh-agentic-rag
 
-⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/chenzhiya77/dsh-agentic-rag) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/chenzhiya77/dsh-agentic-rag) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本地知识库插件：三路检索与全链路联动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenzhiya77/dsh-agentic-rag 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-11-08 3 → 2026-12-04 5（+2）
+2026-11-08 3 → 2026-12-05 7（+4）
 
 
 ---

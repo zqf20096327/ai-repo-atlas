@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aurelio-amerio/GenSBI 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-12-04"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "aurelio-amerio/GenSBI 星数(近 2 点)"
+    x-axis ["2026-10-31", "2026-12-05"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-10-30 20 → 2026-12-04 21（+1）
+2026-10-31 21 → 2026-12-05 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gatitotech/studio
 
-⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/gatitotech/studio) · 组织维护
+⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/gatitotech/studio) · 组织维护
 
 **面向开发者的全屏终端编码 agent 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gatitotech/studio 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-15", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-10", "2026-11-15", "2026-11-25", "2026-12-05"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-10 3 → 2026-12-04 5（+2）
+2026-11-10 3 → 2026-12-05 5（+2）
 
 
 ---

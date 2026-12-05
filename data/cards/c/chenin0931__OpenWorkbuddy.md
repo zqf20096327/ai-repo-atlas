@@ -1,6 +1,6 @@
 # chenin0931/OpenWorkbuddy
 
-⭐ 12 · TypeScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/chenin0931/OpenWorkbuddy) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/chenin0931/OpenWorkbuddy) · 个人维护
 
 **macOS 本地优先桌面 Agent：BYOK 接模型，带审批与审计的自动化工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenin0931/OpenWorkbuddy 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    line [11, 12, 11]
 ```
 
-2026-11-01 11 → 2026-12-04 12（+1）
+2026-11-02 11 → 2026-12-05 11（+0）
 
 
 ---

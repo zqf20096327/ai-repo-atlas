@@ -1,6 +1,6 @@
 # autorekt/autorekt
 
-⭐ 5 · Rust · MIT · 推送 2026-11-14 · [GitHub](https://github.com/autorekt/autorekt) · [官网](https://autorekt.com) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/autorekt/autorekt) · [官网](https://autorekt.com) · 个人维护 · 中文 README
 
 **给 AI 代理提供免费市场数据的 CLI 工具**
 
@@ -46,12 +46,12 @@ autorekt 是一个 Rust 编写的 CLI，从 OKX、Binance、Yahoo Finance、Cboe
 ```mermaid
 xychart-beta
     title "autorekt/autorekt 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-12-05"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-08 5 → 2026-12-04 5（+0）
+2026-11-08 5 → 2026-12-05 5（+0）
 
 
 ---

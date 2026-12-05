@@ -1,6 +1,6 @@
 # Skismail57/UPI_Fraud_Detection_Using_Machine_Learning
 
-⭐ 17 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/Skismail57/UPI_Fraud_Detection_Using_Machine_Learning) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/Skismail57/UPI_Fraud_Detection_Using_Machine_Learning) · 个人维护
 
 **面向 UPI 支付网络的机器学习欺诈交易检测系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Skismail57/UPI_Fraud_Detection_Using_Machine_Learning 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-01 17 → 2026-12-04 17（+0）
+2026-11-02 17 → 2026-12-05 18（+1）
 
 
 ---

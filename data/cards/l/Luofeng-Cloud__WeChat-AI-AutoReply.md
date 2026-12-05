@@ -1,6 +1,6 @@
 # Luofeng-Cloud/WeChat-AI-AutoReply
 
-⭐ 300 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply) · 个人维护 · 中文 README
+⭐ 303 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply) · 个人维护 · 中文 README
 
 **PC 微信 AI 自动回复助手：视觉感知+Win32 无痕挂载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Luofeng-Cloud/WeChat-AI-AutoReply 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 299 --> 301
-    line [300, 300]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 299 --> 304
+    line [300, 303]
 ```
 
-2026-12-03 300 → 2026-12-04 300（+0）
+2026-12-03 300 → 2026-12-05 303（+3）
 
 
 ---

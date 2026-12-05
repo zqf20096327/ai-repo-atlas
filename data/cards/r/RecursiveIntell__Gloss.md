@@ -1,6 +1,6 @@
 # RecursiveIntell/Gloss
 
-⭐ 47 · Rust · AGPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/RecursiveIntell/Gloss) · 组织维护
+⭐ 47 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RecursiveIntell/Gloss) · 组织维护
 
 **本地优先的桌面研究笔记本：来源导入、溯源对话与引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RecursiveIntell/Gloss 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-01 46 → 2026-12-04 47（+1）
+2026-11-02 46 → 2026-12-05 47（+1）
 
 
 ---

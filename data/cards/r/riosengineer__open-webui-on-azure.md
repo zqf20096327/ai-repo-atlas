@@ -1,6 +1,6 @@
 # riosengineer/open-webui-on-azure
 
-⭐ 67 · Bicep · 推送 2026-01-10 · [GitHub](https://github.com/riosengineer/open-webui-on-azure) · [官网](https://rios.engineer/open-webui-on-azure-part-1-architecture-deployment/) · 个人维护
+⭐ 68 · Bicep · 推送 2026-01-10 · [GitHub](https://github.com/riosengineer/open-webui-on-azure) · [官网](https://rios.engineer/open-webui-on-azure-part-1-architecture-deployment/) · 个人维护
 
 **在 Azure 上生产化部署 Open WebUI 的参考架构与快速启动代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "riosengineer/open-webui-on-azure 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-01 67 → 2026-12-04 67（+0）
+2026-11-02 67 → 2026-12-05 68（+1）
 
 
 ---

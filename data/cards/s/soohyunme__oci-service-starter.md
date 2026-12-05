@@ -1,6 +1,6 @@
 # soohyunme/oci-service-starter
 
-⭐ 9 · HCL · MIT · 推送 2026-11-27 · [GitHub](https://github.com/soohyunme/oci-service-starter) · 个人维护
+⭐ 11 · HCL · MIT · 推送 2026-11-27 · [GitHub](https://github.com/soohyunme/oci-service-starter) · 个人维护
 
 **帮个人开发者/小团队在 OCI 上由 AI 代理引导部署容器化 Web 服务的 Terraform 起始模板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "soohyunme/oci-service-starter 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-04"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-11-28", "2026-12-05"]
+    y-axis "stars" 8 --> 12
+    line [9, 11]
 ```
 
-2026-11-28 9 → 2026-12-04 9（+0）
+2026-11-28 9 → 2026-12-05 11（+2）
 
 
 ---

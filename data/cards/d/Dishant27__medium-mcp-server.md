@@ -1,6 +1,6 @@
 # Dishant27/medium-mcp-server
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Dishant27/medium-mcp-server) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Dishant27/medium-mcp-server) · 个人维护
 
 **让 AI 助手读写 Medium 账号的 MCP 服务器**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dishant27/medium-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-10", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    title "Dishant27/medium-mcp-server 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-11-01 27 → 2026-12-04 30（+3）
+2026-11-02 28 → 2026-12-05 31（+3）
 
 
 ---

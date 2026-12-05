@@ -1,6 +1,6 @@
 # charent/ChatLM-mini-Chinese
 
-⭐ 1,739 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/ChatLM-mini-Chinese) · 个人维护 · 中文 README
+⭐ 1,738 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/ChatLM-mini-Chinese) · 个人维护 · 中文 README
 
 **从零训练中文对话0.2B小模型的全流程开源项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "charent/ChatLM-mini-Chinese 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-05"]
     y-axis "stars" 1737 --> 1740
-    line [1738, 1739, 1739]
+    line [1738, 1739, 1738]
 ```
 
-2026-11-23 1,738 → 2026-12-04 1,739（+1）
+2026-11-23 1,738 → 2026-12-05 1,738（+0）
 
 
 ---

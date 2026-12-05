@@ -1,6 +1,6 @@
 # zjunlp/MobileMem
 
-⭐ 34 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zjunlp/MobileMem) · [官网](https://zjunlp.github.io/MobileMem/) · 组织维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/zjunlp/MobileMem) · [官网](https://zjunlp.github.io/MobileMem/) · 组织维护 · 中文 README
 
 **移动端设备上记忆系统的评测基准与数据集（三赛道）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/MobileMem 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-27", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-27", "2026-11-28", "2026-12-05"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-01 32 → 2026-12-04 34（+2）
+2026-11-02 32 → 2026-12-05 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jacobjmarks/speak
 
-⭐ 3 · Python · 推送 2026-11-26 · [GitHub](https://github.com/jacobjmarks/speak) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线语音听写工具：按住按键说话，整理好的文字直接输入**
 

@@ -1,6 +1,6 @@
 # Scottcjn/rpi-inference
 
-⭐ 37 · C · AGPL-3.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/rpi-inference) · [官网](https://rustchain.org) · 个人维护
+⭐ 36 · C · AGPL-3.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/rpi-inference) · [官网](https://rustchain.org) · 个人维护
 
 **零乘法文本生成引擎：用置换表查表替代矩阵乘法，可做LLM投机草稿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/rpi-inference 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 36 --> 41
-    line [40, 39, 38, 37, 37]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 35 --> 41
+    line [40, 39, 38, 37, 36]
 ```
 
-2026-10-30 40 → 2026-12-04 37（-3）
+2026-10-31 40 → 2026-12-05 36（-4）
 
 
 ---

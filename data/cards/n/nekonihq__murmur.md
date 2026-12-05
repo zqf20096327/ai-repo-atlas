@@ -1,6 +1,6 @@
 # nekonihq/murmur
 
-⭐ 18 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/nekonihq/murmur) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/nekonihq/murmur) · 个人维护
 
 **手机 App 经蓝牙控制树莓派：AI Agent 下发 shell 命令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nekonihq/murmur 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 19（+1）
 
 
 ---

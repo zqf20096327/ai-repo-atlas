@@ -1,6 +1,6 @@
 # scumble-app/scumble
 
-⭐ 190 · JavaScript · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/scumble-app/scumble) · [官网](https://scumble-app.github.io/scumble/) · 个人维护
+⭐ 191 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/scumble-app/scumble) · [官网](https://scumble-app.github.io/scumble/) · 个人维护
 
 **AI 图像局部重绘/生成桌面编辑器，结果以图层返回**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "scumble-app/scumble 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 181 --> 191
-    line [182, 184, 187, 188, 190]
+    title "scumble-app/scumble 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 181 --> 192
+    line [182, 184, 187, 188, 190, 191]
 ```
 
-2026-11-21 182 → 2026-12-04 190（+8）
+2026-11-21 182 → 2026-12-05 191（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # MohammadHeydari/Awesome-Persian-LLM
 
-⭐ 28 · Python · 推送 2026-06-24 · [GitHub](https://github.com/MohammadHeydari/Awesome-Persian-LLM) · 个人维护
+⭐ 29 · Python · 推送 2026-06-24 · [GitHub](https://github.com/MohammadHeydari/Awesome-Persian-LLM) · 个人维护
 
 **波斯语 LLM 资源清单：论文、模型、数据集与评测一站收录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MohammadHeydari/Awesome-Persian-LLM 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 23 --> 29
-    line [26, 24, 26, 27, 28, 28]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 23 --> 30
+    line [26, 24, 26, 27, 28, 29]
 ```
 
-2026-11-01 26 → 2026-12-04 28（+2）
+2026-11-02 26 → 2026-12-05 29（+3）
 
 
 ---

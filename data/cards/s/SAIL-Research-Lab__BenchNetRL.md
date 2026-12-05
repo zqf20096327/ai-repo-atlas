@@ -1,6 +1,6 @@
 # SAIL-Research-Lab/BenchNetRL
 
-⭐ 41 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/SAIL-Research-Lab/BenchNetRL) · [官网](https://arxiv.org/abs/2505.15040) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/SAIL-Research-Lab/BenchNetRL) · [官网](https://arxiv.org/abs/2505.15040) · 组织维护
 
 **强化学习中神经网络架构的基准测试套件：横评 PPO 变体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SAIL-Research-Lab/BenchNetRL 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    line [40, 41, 40]
 ```
 
-2026-11-01 40 → 2026-12-04 41（+1）
+2026-11-02 40 → 2026-12-05 40（+0）
 
 
 ---

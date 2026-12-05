@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hasanimran96/Predicting-Consumer-Purchase-intention-using-Twitter-Data 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 54 --> 57
     line [56, 55, 56, 56]
 ```
 
-2026-11-01 56 → 2026-12-04 56（+0）
+2026-11-02 56 → 2026-12-05 56（+0）
 
 
 ---

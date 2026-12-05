@@ -1,6 +1,6 @@
 # delexw/excalibur
 
-⭐ 13 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/delexw/excalibur) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让多个 AI agent 结构化辩论并投票达成共识的 CLI 编排工具**
 
@@ -11,7 +11,7 @@ Excalibur CLI 是协调多个已安装的 agent CLI（通过 agents.json 配置�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

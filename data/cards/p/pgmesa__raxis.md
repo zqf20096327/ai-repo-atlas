@@ -1,6 +1,6 @@
 # pgmesa/raxis
 
-⭐ 20 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pgmesa/raxis) · 个人维护
+⭐ 31 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pgmesa/raxis) · 个人维护
 
 **PyTorch 核心的 C++20 可读重实现：张量+autograd 可训练模型**
 
@@ -41,6 +41,18 @@
 > L9: Raxis is a from-scratch re-implementation of the core of PyTorch, the ATen
 > L27: > promotion, elementwise ops, reductions, matmul, autograd, and an `nn`/`optim`
 > L35: pip install raxis
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pgmesa/raxis 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 19 --> 32
+    line [20, 31]
+```
+
+2026-12-04 20 → 2026-12-05 31（+11）
 
 
 ---

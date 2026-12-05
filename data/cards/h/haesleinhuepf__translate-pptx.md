@@ -1,6 +1,6 @@
 # haesleinhuepf/translate-pptx
 
-⭐ 21 · Python · BSD-3-Clause · 推送 2026-10-12 · [GitHub](https://github.com/haesleinhuepf/translate-pptx) · 个人维护
+⭐ 20 · Python · BSD-3-Clause · 推送 2026-10-12 · [GitHub](https://github.com/haesleinhuepf/translate-pptx) · 个人维护
 
 **命令行工具：用 LLM 翻译 PowerPoint PPTX 文件**
 
@@ -46,12 +46,12 @@ Python 命令行工具，读取 PPTX 幻灯片并调用 OpenAI 的 GPT-4o（默�
 ```mermaid
 xychart-beta
     title "haesleinhuepf/translate-pptx 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-01 21 → 2026-12-04 21（+0）
+2026-11-02 21 → 2026-12-05 20（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MCP-Manager/MCP-Security-Checklists
 
-⭐ 201 · JavaScript · AGPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/MCP-Manager/MCP-Security-Checklists) · [官网](https://mcpmanager.ai) · 组织维护
+⭐ 202 · JavaScript · AGPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/MCP-Manager/MCP-Security-Checklists) · [官网](https://mcpmanager.ai) · 组织维护
 
 **MCP 服务器与 AI agent 安全采用的检查清单与指南仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MCP-Manager/MCP-Security-Checklists 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 198 --> 202
-    line [199, 200, 201, 201]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 198 --> 203
+    line [199, 200, 201, 202]
 ```
 
-2026-11-01 199 → 2026-12-04 201（+2）
+2026-11-02 199 → 2026-12-05 202（+3）
 
 
 ---

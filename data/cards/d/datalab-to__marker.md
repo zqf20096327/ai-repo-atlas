@@ -1,10 +1,10 @@
 # datalab-to/marker
 
-⭐ 41,174 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/datalab-to/marker) · [官网](https://www.datalab.to) · 组织维护
+⭐ 41,186 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/datalab-to/marker) · [官网](https://www.datalab.to) · 组织维护
 
-**把 PDF/文档转为 Markdown/JSON/HTML 的解析工具**
+**将 PDF/文档转换为 markdown、JSON、HTML 的解析工具**
 
-Marker 是一个文档转换工具，将 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 转为 Markdown、JSON、chunks 和 HTML，支持表格、公式、行内数学、链接与代码块的格式化，并可提取图片、去除页眉页脚。提供四种运行模式（no_ocr/fast/balanced/vllm），按硬件自动选择默认模式，支持 GPU、CPU 和 MPS。可通过 --use_llm 标志调用外部 LLM 提升转换效果。代码采用 Apache 2.0，模型权重采用修改版许可（研究/个人/小规模初创免费，商业使用需付费）。
+Marker 由 Datalab 开发，将 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 等文档转换为 markdown、JSON、chunks 与 HTML，处理表格、公式、行内数学、链接、代码块，提取图片并去除页眉页脚。提供四种运行模式：no_ocr、fast（CPU/MPS 默认）、balanced（GPU 默认，混合路由）、vllm（全页 VLM OCR），后两者通过本地 Surya 推理服务器运行，可选用 vLLM 或 llama.cpp 后端。可通过 --use_llm 标志配合外部 LLM 提升表格合并、公式与表单处理效果。代码为 Apache 2.0，模型权重采用修改版 AI Pubs Open Rail-M 许可，超出研究/个人/小规模创业范围的商用需另行付费。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Marker 是一个文档转换工具，将 PDF、图片、PPTX、DOCX、XLSX、HTM
 
 ## 能力要点
 
-- 支持 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 多格式输入，输出 Markdown/JSON/HTML/chunks
-- 四种模式：no_ocr、fast（CPU/MPS）、balanced（GPU 默认）、vllm（全页 VLM OCR）
-- 可通过 --use_llm 搭配 Gemini、Claude、OpenAI-compatible、Azure、Vertex、OpenRouter、Ollama 等模型
-- 内置交互式 Web 查看器，可逐页检查布局块与渲染结果
+- 支持 PDF、图片、PPTX、DOCX、XLSX、HTML、EPUB 输入，输出 markdown/JSON/HTML/chunks
+- 四种模式按设备自适应：no_ocr、fast（CPU/MPS）、balanced（GPU）、vllm
+- --use_llm 可配合 Gemini、Claude、OpenAI 兼容、Ollama 等后端提升精度
+- 内置交互式 web 查看器，可逐页检查布局块与转换结果
 
 ## 适用场景
 
-- 将论文、教材等 PDF 转成 Markdown 供后续处理
-- 批量解析含表格与公式的文档并输出 JSON
-- 在无 GPU 的环境用 CPU 模式做文本层提取与版面分析
+- 将论文、教材等 PDF 批量转为 markdown 供后续处理
+- 将扫描件与含公式的文档转成结构化 JSON
+- 通过本地 web 查看器检查文档解析的布局与阅读顺序
+- 为 AI agent 提供文档解析 API（--stdout 输出接入管道）
 
 ## 场景标签
 
@@ -39,20 +40,20 @@ Marker 是一个文档转换工具，将 PDF、图片、PPTX、DOCX、XLSX、HTM
 
 > L19: Marker converts documents to markdown, JSON, chunks, and HTML quickly and accurately.
 > L21: - Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages
-> L27: - Works on GPU, CPU, or MPS
+> L68: For the highest accuracy, pass the `--use_llm` flag to use an LLM alongside marker. This will do things like merge 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "datalab-to/marker 星数(近 15 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 40940 --> 41195
-    line [40961, 40980, 40988, 41000, 41011, 41018, 41037, 41084, 41087, 41095, 41111, 41120, 41140, 41158, 41174]
+    title "datalab-to/marker 星数(近 16 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 40939 --> 41208
+    line [40961, 40980, 40988, 41000, 41011, 41018, 41037, 41084, 41087, 41095, 41111, 41120, 41140, 41158, 41174, 41186]
 ```
 
-2026-11-18 40,961 → 2026-12-04 41,174（+213）
+2026-11-18 40,961 → 2026-12-05 41,186（+225）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `431f4d2d73fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ec155bd34490` · [字段定义](../../DATASET.md)*

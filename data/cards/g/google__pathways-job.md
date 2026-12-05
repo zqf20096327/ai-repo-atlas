@@ -45,12 +45,12 @@ PathwaysJob 是 Google 开源的 Kubernetes 原生 API（CRD + controller），�
 ```mermaid
 xychart-beta
     title "google/pathways-job 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-12-05"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-31 23 → 2026-12-04 23（+0）
+2026-11-01 23 → 2026-12-05 23（+0）
 
 
 ---

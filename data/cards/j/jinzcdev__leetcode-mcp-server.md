@@ -1,6 +1,6 @@
 # jinzcdev/leetcode-mcp-server
 
-⭐ 162 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jinzcdev/leetcode-mcp-server) · [官网](https://www.npmjs.com/package/@jinzcdev/leetcode-mcp-server) · 个人维护 · 中文 README
+⭐ 163 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jinzcdev/leetcode-mcp-server) · [官网](https://www.npmjs.com/package/@jinzcdev/leetcode-mcp-server) · 个人维护 · 中文 README
 
 **为 MCP 客户端接入 LeetCode 题目与用户数据的工具服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jinzcdev/leetcode-mcp-server 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 154 --> 163
-    line [155, 157, 158, 159, 160, 162, 162]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 154 --> 164
+    line [155, 157, 158, 159, 160, 162, 163]
 ```
 
-2026-11-01 155 → 2026-12-04 162（+7）
+2026-11-02 155 → 2026-12-05 163（+8）
 
 
 ---

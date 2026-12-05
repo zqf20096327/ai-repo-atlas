@@ -1,6 +1,6 @@
 # suwonleee/llmwiki
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/suwonleee/llmwiki) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/suwonleee/llmwiki) · 个人维护
 
 **把编码 agent 会话沉淀为本地项目 wiki 并出题复习的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "suwonleee/llmwiki 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-12-04"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-02", "2026-11-11", "2026-12-05"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-01 17 → 2026-12-04 18（+1）
+2026-11-02 17 → 2026-12-05 19（+2）
 
 
 ---

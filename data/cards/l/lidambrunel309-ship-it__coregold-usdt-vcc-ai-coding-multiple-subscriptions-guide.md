@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide
 
-⭐ 53 · 推送 2026-11-30 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 60 · 推送 2026-11-30 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **独立开发者用 CoreGold 虚拟卡管理多个 AI 工具订阅的指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 5 --> 57
-    line [9, 39, 53]
+    title "lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 65
+    line [9, 39, 53, 60]
 ```
 
-2026-12-02 9 → 2026-12-04 53（+44）
+2026-12-02 9 → 2026-12-05 60（+51）
 
 
 ---

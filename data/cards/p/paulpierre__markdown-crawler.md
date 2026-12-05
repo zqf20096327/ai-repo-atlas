@@ -1,6 +1,6 @@
 # paulpierre/markdown-crawler
 
-⭐ 481 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/paulpierre/markdown-crawler) · [官网](https://pypi.org/project/markdown-crawler/) · 个人维护
+⭐ 482 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/paulpierre/markdown-crawler) · [官网](https://pypi.org/project/markdown-crawler/) · 个人维护
 
 **多线程网站爬虫：整站爬取并转为 Markdown，供 RAG 用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "paulpierre/markdown-crawler 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 477 --> 482
-    line [479, 480, 478, 480, 481, 480, 481, 481]
+    title "paulpierre/markdown-crawler 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 477 --> 483
+    line [480, 478, 480, 481, 480, 481, 482]
 ```
 
-2026-11-01 479 → 2026-12-04 481（+2）
+2026-11-02 480 → 2026-12-05 482（+2）
 
 
 ---

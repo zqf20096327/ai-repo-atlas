@@ -1,6 +1,6 @@
 # fuqiuluo/rust-elegant
 
-⭐ 16 · Python · Unlicense · 推送 2026-10-22 · [GitHub](https://github.com/fuqiuluo/rust-elegant) · 个人维护 · 中文 README
+⭐ 17 · Python · Unlicense · 推送 2026-10-22 · [GitHub](https://github.com/fuqiuluo/rust-elegant) · 个人维护 · 中文 README
 
 **教 Claude Code/Codex 写 Rust 的 Agent Skill 规则集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fuqiuluo/rust-elegant 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 10 --> 17
-    line [12, 11, 13, 14, 16, 16]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 10 --> 18
+    line [12, 11, 13, 14, 16, 17]
 ```
 
-2026-11-01 12 → 2026-12-04 16（+4）
+2026-11-02 12 → 2026-12-05 17（+5）
 
 
 ---

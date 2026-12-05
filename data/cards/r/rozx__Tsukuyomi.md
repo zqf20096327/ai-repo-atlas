@@ -1,6 +1,6 @@
 # rozx/Tsukuyomi
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rozx/Tsukuyomi) · [官网](https://tsukuyomi.rozx.moe/) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rozx/Tsukuyomi) · [官网](https://tsukuyomi.rozx.moe/) · 个人维护 · 中文 README
 
 **面向小说读者的 AI 导入、阅读与翻译工作台**
 
@@ -47,12 +47,12 @@ Tsukuyomi（月詠）是一个 AI 小说翻译与阅读应用：从小说网址�
 ```mermaid
 xychart-beta
     title "rozx/Tsukuyomi 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-19", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 39 --> 49
-    line [41, 40, 42, 43, 44, 46, 48, 48]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-19", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 39 --> 50
+    line [41, 40, 42, 43, 44, 46, 48, 49]
 ```
 
-2026-11-01 41 → 2026-12-04 48（+7）
+2026-11-02 41 → 2026-12-05 49（+8）
 
 
 ---

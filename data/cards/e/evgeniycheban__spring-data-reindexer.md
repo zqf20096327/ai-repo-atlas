@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "evgeniycheban/spring-data-reindexer 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-01 24 → 2026-12-04 24（+0）
+2026-11-02 24 → 2026-12-05 24（+0）
 
 
 ---

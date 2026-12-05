@@ -1,10 +1,10 @@
 # wm94i/Work-Review
 
-⭐ 1,854 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wm94i/Work-Review) · [官网](https://aiqst.com) · 个人维护 · 中文 README
+⭐ 1,855 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wm94i/Work-Review) · [官网](https://aiqst.com) · 个人维护 · 中文 README
 
-**本地优先的个人工作记录工具，生成日报并可就记录提问**
+**本地优先的个人时间追踪工具：记录应用与网页使用并生成日报**
 
-桌面端个人工作回顾工具：自动记录前台应用、浏览器页面、窗口标题、使用时长及可选截图与 OCR 文本，汇总为统一时间线与统计视图，支持项目时间归属、会话聚合与敏感信息匿名化过滤。在本地记录之上提供两种问答/摘要模式：零配置的基础模板，以及用户自行配置模型后的 AI 增强模式；日报支持 Markdown/Obsidian 分节导出。数据默认存于本地 SQLite，明确声明不面向员工监控场景。macOS/Windows/Linux 提供安装包。
+本地优先的个人工作回顾桌面应用，自动记录前台应用、窗口标题、浏览器 URL、使用时长与可选截图，存入本地 SQLite 时间线，并提供统计概览、项目时间归因、专注度指标与日/周/月报告导出（Markdown/Obsidian/CSV/JSON）。默认使用零配置离线模板生成确定性报告；AI 问答、语义分类与摘要为可选项，需用户自配 API key 或本地模型。强调个人用途与隐私控制，不支持员工监控场景。提供 macOS/Windows/Linux 安装包。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 自动记录前台应用、浏览器页面、窗口标题与时长，可选截图与 OCR
-- 基础模板模式零配置生成结构化日报，AI 增强模式调用自配置模型
-- 本地 SQLite 存储，支持逐应用匿名化/忽略、敏感词过滤与域名黑名单
-- 助手扩展：本地 SKILL.md 技能、定时只读任务、MCP 工具逐次审批
+- 自动记录前台应用、窗口标题、浏览器 URL 与时长，含空闲检测
+- 本地 SQLite 存储，默认零配置离线模板生成报告
+- 可选接入多家 AI 供应商用于问答、分类与摘要
+- 内置 Localhost API、MCP Server 与 Telegram/飞书/钉钉/企微 Bot 集成
 
 ## 适用场景
 
-- 回顾今天和最近几天实际做了什么、时间花在哪
-- 快速拼装当天/本周/本月的工作日报并导出到 Obsidian
-- 按项目规则统计任务耗时与上下文切换情况
+- 回顾每天在各应用与网站上花了多少时间
+- 快速整理并导出每日/每周工作报告
+- 基于本地记录向 AI 助手提问当天工作内容
+- 按项目规则统计各项目投入时长与专注度
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+ · 领域:个人效率/时间追踪工具
 
 ## 证据(README 行号)
 
 > L5:  A local-first personal work review tool that records context, helps you review your day, and generates daily report
-> L174: The core of Work Review is always **local recording**. AI's role is to make records easier to read and review, not
-> L181: Supported providers: Ollama (local) / LM Studio (local) / OpenAI compatible / DeepSeek / Qwen / Zhipu / Kimi / Dou
+> L127: |**Basic Template (Default)**|Zero configuration and fully offline — produces clean, deterministic stats and repor
+> L128: |**AI Enhanced (Optional)**|Uses your own API key or local model for more natural Q&A, categorization, and summari
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "wm94i/Work-Review 星数(近 18 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1807 --> 1858
-    line [1817, 1811, 1825, 1827, 1828, 1831, 1829, 1830, 1831, 1834, 1833, 1837, 1839, 1838, 1840, 1842, 1849, 1854]
+    title "wm94i/Work-Review 星数(近 19 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1807 --> 1859
+    line [1817, 1811, 1825, 1827, 1828, 1831, 1829, 1830, 1831, 1834, 1833, 1837, 1839, 1838, 1840, 1842, 1849, 1854, 1855]
 ```
 
-2026-11-01 1,817 → 2026-12-04 1,854（+37）
+2026-11-02 1,817 → 2026-12-05 1,855（+38）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `6e039f6a3a29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `43243c3496f7` · [字段定义](../../DATASET.md)*

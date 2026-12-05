@@ -1,6 +1,6 @@
 # ashwinsreedhar28/dissident
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ashwinsreedhar28/dissident) · [官网](https://huggingface.co/collections/ashwin-sreedhar/dissident-v2-verified-bf16-abliterated-checkpoints-6b0f0cb8c6e154c27bd41767) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ashwinsreedhar28/dissident) · [官网](https://huggingface.co/collections/ashwin-sreedhar/dissident-v2-verified-bf16-abliterated-checkpoints-6b0f0cb8c6e154c27bd41767) · 个人维护
 
 **bf16 拒绝方向消融与本地安全评测的复现工具**
 
@@ -40,6 +40,18 @@ Python 包（MIT，前身 persona-lab），在 bf16 下对 dense、hybrid-attent
 
 > L12: `dissident` (MIT; formerly `persona-lab`) extracts refusal directions and projects residual writers directly in bf1
 > L85: `dissident` `v0.2.3` requires `Python >= 3.11`. Install the lightweight base package (`pip install dissident`; `num
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashwinsreedhar28/dissident 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

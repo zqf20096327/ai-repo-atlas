@@ -1,6 +1,6 @@
 # feature-engine/feature_engine
 
-⭐ 2,298 · Python · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/feature-engine/feature_engine) · [官网](https://feature-engine.trainindata.com/) · 组织维护
+⭐ 2,299 · Python · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/feature-engine/feature_engine) · [官网](https://feature-engine.trainindata.com/) · 组织维护
 
 **面向机器学习的特征工程与特征选择 Python 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "feature-engine/feature_engine 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 2291 --> 2299
-    line [2294, 2295, 2292, 2295, 2297, 2298, 2297, 2298, 2297, 2298, 2298]
+    title "feature-engine/feature_engine 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 2291 --> 2300
+    line [2295, 2292, 2295, 2297, 2298, 2297, 2298, 2297, 2298, 2299]
 ```
 
-2026-11-01 2,294 → 2026-12-04 2,298（+4）
+2026-11-02 2,295 → 2026-12-05 2,299（+4）
 
 
 ---

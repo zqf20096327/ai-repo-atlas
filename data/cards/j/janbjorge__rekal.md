@@ -45,12 +45,12 @@ rekal 是一个 MCP 服务器，为 Claude Code、Codex CLI、OpenCode、Cursor 
 ```mermaid
 xychart-beta
     title "janbjorge/rekal 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 51 --> 54
     line [53, 52, 52]
 ```
 
-2026-11-01 53 → 2026-12-04 52（-1）
+2026-11-02 53 → 2026-12-05 52（-1）
 
 
 ---

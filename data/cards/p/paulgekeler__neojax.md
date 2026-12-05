@@ -1,6 +1,6 @@
 # paulgekeler/neojax
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/paulgekeler/neojax) · [官网](https://paulgekeler.github.io/neojax/) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/paulgekeler/neojax) · [官网](https://paulgekeler.github.io/neojax/) · 个人维护
 
 **JAX/Equinox 上的神经算子库：求解 PDE 的模型实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "paulgekeler/neojax 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 14 --> 18
-    line [15, 17, 17]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 14 --> 19
+    line [15, 17, 18]
 ```
 
-2026-11-08 15 → 2026-12-04 17（+2）
+2026-11-08 15 → 2026-12-05 18（+3）
 
 
 ---

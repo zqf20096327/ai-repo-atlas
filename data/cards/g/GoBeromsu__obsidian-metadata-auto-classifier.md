@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GoBeromsu/obsidian-metadata-auto-classifier 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-12-05"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-08 59 → 2026-12-04 59（+0）
+2026-11-08 59 → 2026-12-05 59（+0）
 
 
 ---

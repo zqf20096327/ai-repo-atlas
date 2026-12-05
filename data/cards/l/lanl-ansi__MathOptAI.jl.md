@@ -1,6 +1,6 @@
 # lanl-ansi/MathOptAI.jl
 
-⭐ 90 · Julia · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/lanl-ansi/MathOptAI.jl) · [官网](https://lanl-ansi.github.io/MathOptAI.jl/) · 组织维护
+⭐ 90 · Julia · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lanl-ansi/MathOptAI.jl) · [官网](https://lanl-ansi.github.io/MathOptAI.jl/) · 组织维护
 
 **把训练好的 ML 预测器嵌入 JuMP/ExaModels 优化模型的 Julia 库**
 
@@ -44,12 +44,12 @@ Julia 包，将已训练的 AI/机器学习/统计学习预测器嵌入 JuMP 与
 ```mermaid
 xychart-beta
     title "lanl-ansi/MathOptAI.jl 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-01 90 → 2026-12-04 90（+0）
+2026-11-02 90 → 2026-12-05 90（+0）
 
 
 ---

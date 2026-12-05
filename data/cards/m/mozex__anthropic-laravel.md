@@ -1,6 +1,6 @@
 # mozex/anthropic-laravel
 
-⭐ 75 · PHP · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mozex/anthropic-laravel) · [官网](https://mozex.dev/docs/anthropic-laravel) · 个人维护
+⭐ 75 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mozex/anthropic-laravel) · [官网](https://mozex.dev/docs/anthropic-laravel) · 个人维护
 
 **在 Laravel 中以 Facade 方式接入 Anthropic Claude API 的 PHP 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mozex/anthropic-laravel 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-13", "2026-12-05"]
     y-axis "stars" 73 --> 76
     line [74, 75, 75]
 ```
 
-2026-11-01 74 → 2026-12-04 75（+1）
+2026-11-02 74 → 2026-12-05 75（+1）
 
 
 ---

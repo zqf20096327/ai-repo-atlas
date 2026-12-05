@@ -1,6 +1,6 @@
 # vllm-project/compressed-tensors
 
-⭐ 339 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vllm-project/compressed-tensors) · [官网](https://docs.vllm.ai/projects/compressed-tensors) · 组织维护
+⭐ 340 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vllm-project/compressed-tensors) · [官网](https://docs.vllm.ai/projects/compressed-tensors) · 组织维护
 
 **safetensors 扩展库：统一存储稀疏量化张量的磁盘格式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vllm-project/compressed-tensors 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 332 --> 340
-    line [333, 335, 336, 337, 338, 337, 338, 337, 339]
+    title "vllm-project/compressed-tensors 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 332 --> 341
+    line [333, 335, 336, 337, 338, 337, 338, 337, 339, 340]
 ```
 
-2026-11-01 333 → 2026-12-04 339（+6）
+2026-11-02 333 → 2026-12-05 340（+7）
 
 
 ---

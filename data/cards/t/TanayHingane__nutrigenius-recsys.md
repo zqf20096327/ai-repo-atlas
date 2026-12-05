@@ -1,6 +1,6 @@
 # TanayHingane/nutrigenius-recsys
 
-⭐ 34 · Python · 推送 2026-12-02 · [GitHub](https://github.com/TanayHingane/nutrigenius-recsys) · [官网](https://nutrigenius-recsys.onrender.com) · 个人维护
+⭐ 47 · Python · 推送 2026-12-02 · [GitHub](https://github.com/TanayHingane/nutrigenius-recsys) · [官网](https://nutrigenius-recsys.onrender.com) · 个人维护
 
 **印度食谱搜索基准：对比关键词、TF-IDF 与 MiniLM 排序**
 
@@ -40,6 +40,18 @@
 > L5: Can a search engine find **samosa** from “a crispy snack shaped like a triangle”? On this query, MiniLM ranked it fi
 > L39: All three methods rank the same recipe titles and descriptions. Keyword overlap counts shared unique tokens. TF-IDF
 > L43: The recipe descriptions and query labels were written for this demo. Query texts are disjoint between splits, and b
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TanayHingane/nutrigenius-recsys 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 33 --> 48
+    line [34, 47]
+```
+
+2026-12-04 34 → 2026-12-05 47（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # wuxuyun0606-collab/lmc-5
 
-⭐ 188 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/wuxuyun0606-collab/lmc-5) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 LLM agent 提供跨会话长期记忆的五轴记忆架构实现**
 
@@ -11,7 +11,7 @@ LMC-5 将记忆按五个坐标组织：事件归属（X）、关联（Y）、当
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Timaga/noda-local-ai-notes
 
-⭐ 102 · JavaScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Timaga/noda-local-ai-notes) · 个人维护
+⭐ 103 · JavaScript · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/Timaga/noda-local-ai-notes) · 个人维护
 
 **给 Windows 用户的本地 AI Markdown 笔记与知识库应用**
 
@@ -46,12 +46,12 @@ Local-first 笔记应用，个人知识库以 Markdown 文件保存在用户自�
 ```mermaid
 xychart-beta
     title "Timaga/noda-local-ai-notes 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-15", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05"]
     y-axis "stars" 101 --> 106
-    line [104, 105, 104, 105, 104, 103, 102, 102]
+    line [104, 105, 104, 105, 104, 103, 102, 103]
 ```
 
-2026-11-15 104 → 2026-12-04 102（-2）
+2026-11-15 104 → 2026-12-05 103（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # stefan-jansen/machine-learning-for-trading
 
-⭐ 22,210 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
+⭐ 22,241 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
 
-**《Machine Learning for Trading》第三版全书配套代码：从数据到实盘**
+**《Machine Learning for Trading》第三版全书配套代码（27章+9案例）**
 
-Stefan Jansen 所著《Machine Learning for Trading》第三版的配套代码仓库，覆盖 27 章、9 个贯穿全书的案例研究（ETF、加密永续、日内股票、期权、外汇、期货等），围绕从数据基础设施、策略研究、部署到监控的端到端 ML4T 工作流组织。数据层采用 Polars，每章提供可复现 Docker 环境，建模栈含 PyTorch、LightGBM、Optuna、Plotly。内容新增生成式 AI（SEC 文件 RAG、Graph RAG、多智能体研究系统）、因果 ML、强化学习执行与合成金融数据等章节。需配合书籍使用。
+Stefan Jansen 所著《Machine Learning for Trading》第三版的配套代码仓库：27 个章节与 9 个贯穿全书案例研究，围绕从数据基础设施、策略研究、回测评估到实盘部署与监控的端到端 ML4T 工作流组织，每章一个目录并以 notebook 形式实现。数据层使用 Polars，每章提供可复现 Docker 环境；建模栈包含 PyTorch、LightGBM、Optuna、Plotly。内容覆盖梯度提升、深度时序模型、生成式 AI（SEC 文件 RAG、Graph RAG、多智能体研究系统）、因果 ML、强化学习执行与合成金融数据生成。第二版代码在 second-edition 分支维护。
 
 ## 筛选速览
 
@@ -25,26 +25,25 @@ Stefan Jansen 所著《Machine Learning for Trading》第三版的配套代码�
 
 ## 能力要点
 
-- 27 章、9 个案例研究沿同一管线从原始数据走到部署评估
-- 每章提供可复现 Docker 环境，数据层迁移到 Polars
-- 覆盖生成式 AI（SEC RAG、Graph RAG、多智能体系统）与因果 ML、强化学习
-- 含实盘交易系统对接（Interactive Brokers、Alpaca、QuantConnect）
+- 27 章代码 + 9 个跨资产类别案例研究（ETF、加密永续、期权、FX、期货等）
+- 每章提供可复现 Docker 环境，数据层迁移至 Polars
+- 覆盖 SEC 文件 RAG、Graph RAG 与多智能体研究系统等生成式 AI 章节
+- 以证据边界、walk-forward 交叉验证与 Deflated Sharpe Ratio 等工具处理过拟合问题
 
 ## 适用场景
 
-- 跟随书籍章节复现量化交易策略研究与回测代码
-- 搭建从数据源到部署监控的 ML 交易研究工作流
-- 学习 SEC 文件 RAG、合成金融数据生成等新方法的实现
-- 通过案例研究对比同一管线在不同资产类别上的表现
+- 按章节目录跟着书籍实现量化交易研究流水线
+- 复现九大案例研究中的特征、模型与回测流程
+- 学习交易策略从研究到实盘部署的 MLOps 实践
 
 ## 场景标签
 
-`金融量化` `RAG` `强化学习` · 领域:知识与检索
+`金融量化` `教程课程` `强化学习` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: The code for *Machine Learning for Trading, 3rd Edition* by
-> L58: - **Generative AI**: retrieval-augmented generation grounded in SEC filings, knowledge graphs and Graph RAG, and
+> L8: Stefan Jansen: 27 chapters and nine case studies, rebuilt
 > L130: One directory per chapter, each opening with a guide that maps the chapter's sections onto the
 
 ## 星数曲线
@@ -52,13 +51,13 @@ Stefan Jansen 所著《Machine Learning for Trading》第三版的配套代码�
 ```mermaid
 xychart-beta
     title "stefan-jansen/machine-learning-for-trading 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 21467 --> 22277
-    line [21653, 21666, 21534, 21756, 21776, 21788, 21796, 21808, 21815, 21826, 21840, 21865, 21891, 21907, 21920, 21934, 21960, 22011, 22053, 22079, 22099, 22106, 22118, 22158, 22187, 22210]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 21464 --> 22311
+    line [21666, 21534, 21756, 21776, 21788, 21796, 21808, 21815, 21826, 21840, 21865, 21891, 21907, 21920, 21934, 21960, 22011, 22053, 22079, 22099, 22106, 22118, 22158, 22187, 22210, 22241]
 ```
 
-2026-11-01 21,653 → 2026-12-04 22,210（+557）
+2026-11-02 21,666 → 2026-12-05 22,241（+575）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `4fa44b6d13b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e955b3f0ed57` · [字段定义](../../DATASET.md)*

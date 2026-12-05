@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dovvnloading/Cortex 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "dovvnloading/Cortex 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 35 --> 38
-    line [37, 36]
+    line [37, 36, 36]
 ```
 
-2026-11-01 37 → 2026-12-04 36（-1）
+2026-11-02 37 → 2026-12-05 36（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # T-Sunm/rag-ops
 
-⭐ 75 · Python · 推送 2026-09-29 · [GitHub](https://github.com/T-Sunm/rag-ops) · 个人维护
+⭐ 74 · Python · 推送 2026-09-29 · [GitHub](https://github.com/T-Sunm/rag-ops) · 个人维护
 
 **面向开发者的端到端 RAG 聊天机器人系统，覆盖摄取到防护全链路**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "T-Sunm/rag-ops 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-29", "2026-12-05"]
     y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    line [74, 75, 74]
 ```
 
-2026-11-01 74 → 2026-12-04 75（+1）
+2026-11-02 74 → 2026-12-05 74（+0）
 
 
 ---

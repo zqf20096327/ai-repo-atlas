@@ -1,6 +1,6 @@
 # ylab-hi/DeepChopper
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ylab-hi/DeepChopper) · [官网](https://ylab-hi.github.io/DeepChopper/) · 组织维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ylab-hi/DeepChopper) · [官网](https://ylab-hi.github.io/DeepChopper/) · 组织维护
 
 **检测并切除 Nanopore 直接 RNA 测序嵌合 reads 的语言模型工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ylab-hi/DeepChopper 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 14（+1）
 
 
 ---

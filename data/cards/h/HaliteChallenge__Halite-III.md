@@ -44,13 +44,13 @@ Halite III 是 Two Sigma 开发并托管的 AI 编程竞赛环境：参赛者编
 
 ```mermaid
 xychart-beta
-    title "HaliteChallenge/Halite-III 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "HaliteChallenge/Halite-III 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 201 --> 204
-    line [203, 202]
+    line [203, 202, 202]
 ```
 
-2026-11-01 203 → 2026-12-04 202（-1）
+2026-11-02 203 → 2026-12-05 202（-1）
 
 
 ---

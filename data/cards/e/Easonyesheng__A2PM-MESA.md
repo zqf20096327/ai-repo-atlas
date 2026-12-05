@@ -46,12 +46,12 @@ A2PM 家族（SGAM/MESA/DMESA）的官方 Hydra 实现：先用 SAM 生成的区
 ```mermaid
 xychart-beta
     title "Easonyesheng/A2PM-MESA 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 171 --> 173
     line [172, 172]
 ```
 
-2026-11-01 172 → 2026-12-04 172（+0）
+2026-11-02 172 → 2026-12-05 172（+0）
 
 
 ---

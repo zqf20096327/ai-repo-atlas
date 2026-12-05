@@ -1,6 +1,6 @@
 # lazyprogrammer/machine_learning_examples
 
-⭐ 8,958 · Python · 推送 2026-11-23 · [GitHub](https://github.com/lazyprogrammer/machine_learning_examples) · [官网](https://lazyprogrammer.me) · 个人维护
+⭐ 8,959 · Python · 推送 2026-11-23 · [GitHub](https://github.com/lazyprogrammer/machine_learning_examples) · [官网](https://lazyprogrammer.me) · 个人维护
 
 **机器学习课程配套代码示例集（Python 教学用）**
 
@@ -43,13 +43,13 @@ LazyProgrammer 付费课程的代码示例仓库：按文件夹组织，一个�
 
 ```mermaid
 xychart-beta
-    title "lazyprogrammer/machine_learning_examples 星数(近 13 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 8939 --> 8959
-    line [8943, 8940, 8945, 8946, 8947, 8949, 8950, 8951, 8949, 8951, 8952, 8957, 8958]
+    title "lazyprogrammer/machine_learning_examples 星数(近 14 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 8939 --> 8960
+    line [8943, 8940, 8945, 8946, 8947, 8949, 8950, 8951, 8949, 8951, 8952, 8957, 8958, 8959]
 ```
 
-2026-11-01 8,943 → 2026-12-04 8,958（+15）
+2026-11-02 8,943 → 2026-12-05 8,959（+16）
 
 
 ---

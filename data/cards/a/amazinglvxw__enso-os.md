@@ -1,6 +1,6 @@
 # amazinglvxw/enso-os
 
-⭐ 95 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/amazinglvxw/enso-os) · [官网](https://github.com/amazinglvxw/enso-os/releases/tag/v0.7.0) · 个人维护 · 中文 README
+⭐ 96 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/amazinglvxw/enso-os) · [官网](https://github.com/amazinglvxw/enso-os/releases/tag/v0.7.0) · 个人维护 · 中文 README
 
 **给 AI agent 加纪律层的插件：错误学习、主动遗忘、主动问责挑战**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amazinglvxw/enso-os 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 92 --> 96
-    line [94, 95, 94, 93, 95, 95]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 92 --> 97
+    line [94, 95, 94, 93, 95, 96]
 ```
 
-2026-11-01 94 → 2026-12-04 95（+1）
+2026-11-02 94 → 2026-12-05 96（+2）
 
 
 ---

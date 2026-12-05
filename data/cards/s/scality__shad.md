@@ -1,6 +1,6 @@
 # scality/shad
 
-⭐ 135 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/scality/shad) · [官网](https://scality.github.io/shad/) · 组织维护
+⭐ 139 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/scality/shad) · [官网](https://scality.github.io/shad/) · 组织维护
 
 **为时序异常检测研究者提供含根因标注的基准数据集**
 
@@ -45,13 +45,13 @@ SHAD 是一个时序异常检测、解释与可解释性端到端基准：来自
 
 ```mermaid
 xychart-beta
-    title "scality/shad 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 56 --> 142
-    line [63, 135]
+    title "scality/shad 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 56 --> 146
+    line [63, 135, 139]
 ```
 
-2026-12-03 63 → 2026-12-04 135（+72）
+2026-12-03 63 → 2026-12-05 139（+76）
 
 
 ---

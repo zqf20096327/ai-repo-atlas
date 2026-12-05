@@ -1,6 +1,6 @@
 # erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide
 
-⭐ 6 · 推送 2026-12-03 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 15 · 推送 2026-12-03 · [GitHub](https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 订阅与云服务付费用户的 USDT 充值虚拟卡使用教程**
 
@@ -40,6 +40,18 @@
 > L2: Payment declines on AI subscriptions, cloud servers, and global SaaS platforms are often caused by billing address m
 > L11: ## Practical Knowledge: 6 Actionable Habits to Prevent Avoidable Declines
 > L33: ## Simple Step-by-Step Setup Tutorial
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-checkout-declines-billing-address-card-controls-guide 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 5 --> 16
+    line [6, 15]
+```
+
+2026-12-04 6 → 2026-12-05 15（+9）
 
 
 ---

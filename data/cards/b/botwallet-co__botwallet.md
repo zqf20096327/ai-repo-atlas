@@ -1,6 +1,6 @@
 # botwallet-co/botwallet
 
-⭐ 11 · Apache-2.0 · 推送 2026-03-29 · [GitHub](https://github.com/botwallet-co/botwallet) · [官网](https://botwallet.co) · 组织维护
+⭐ 12 · Apache-2.0 · 推送 2026-03-29 · [GitHub](https://github.com/botwallet-co/botwallet) · [官网](https://botwallet.co) · 组织维护
 
 **给 AI agent 提供非托管钱包：在 Solana 上收付 USDC**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "botwallet-co/botwallet 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-01 11 → 2026-12-04 11（+0）
+2026-11-02 11 → 2026-12-05 12（+1）
 
 
 ---

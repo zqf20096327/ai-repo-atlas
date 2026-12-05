@@ -1,10 +1,10 @@
 # huggingface/smolagents
 
-⭐ 30,652 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
+⭐ 30,668 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/smolagents) · [官网](https://huggingface.co/docs/smolagents) · 组织维护
 
-**让开发者用少量代码构建以代码思考的 agent 的库**
+**为开发者提供的极简代码型 Agent 构建库**
 
-smolagents 是 Hugging Face 出品的 agent 构建库，核心逻辑约 1,000 行 Python。提供 CodeAgent（以 Python 代码片段写动作）与 ToolCallingAgent（JSON 工具调用）两种 agent 类型，支持多 agent 层级、MCP/LangChain/Hub Space 工具接入及文本/视觉/视频/音频输入。模型无关：可接 HF Hub 推理、ollama、llama.cpp 本地模型，或经 LiteLLM/OpenAI 兼容接口使用多家服务商。附带 smolagent/webagent 两个 CLI。安全方面明确声明内置 LocalPythonExecutor 不是安全沙箱，需用 E2B/Docker 等沙箱执行代码。
+Hugging Face 维护的 Python Agent 框架，核心逻辑约 1,000 行，主推 CodeAgent——由 LLM 以 Python 代码片段形式写出动作并执行，同时保留基于 JSON 工具调用的 ToolCallingAgent。支持多模态输入（文本/视觉/视频/音频）、多 Agent 层级、MCP 与 LangChain 工具接入，以及向 Hub 分享/拉取 Agent。模型接入方式包括 HF 推理网关、LiteLLM、OpenAI 兼容服务器、本地 transformers/llama.cpp 等。提供 smolagent 与 webagent 两个 CLI，并要求代码执行放在沙箱（E2B/Blaxel/Modal/Docker）中运行。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ smolagents 是 Hugging Face 出品的 agent 构建库，核心逻辑约 1,000 �
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -26,21 +26,21 @@ smolagents 是 Hugging Face 出品的 agent 构建库，核心逻辑约 1,000 �
 
 ## 能力要点
 
-- CodeAgent 以 Python 代码片段作为动作，README 称可减少约 30% 步骤
-- 模型无关：支持 HF Hub、ollama、llama.cpp、LiteLLM、OpenAI 兼容服务器等
-- 支持 E2B/Blaxel/Modal/Docker 沙箱执行，并警示本地执行器非安全边界
-- 工具可来自任意 MCP 服务器、LangChain 或 Hub Space
+- CodeAgent 以 Python 代码片段作为动作格式，内置 LocalPythonExecutor
+- 支持 E2B、Blaxel、Modal、Docker 多种沙箱执行环境
+- 模型接入覆盖 HF 网关、LiteLLM、OpenAI 兼容服务器与本地模型
+- 提供 smolagent/webagent CLI 与交互式配置向导
 
 ## 适用场景
 
-- 用几行代码构建能执行网页搜索等工具调用的 agent
-- 搭建基于本地开源模型的代码型 agent 工作流
-- 通过 CLI 运行网页浏览类自动化任务
-- 将 agent 分享到 Hugging Face Hub 供他人复用
+- 用少量代码构建可执行代码动作的 Agent
+- 切换不同 LLM 供应商而不改 Agent 逻辑
+- 从命令行运行多步任务或网页浏览 Agent
+- 将构建好的 Agent 分享到 Hugging Face Hub
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `浏览器自动化` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -53,13 +53,13 @@ smolagents 是 Hugging Face 出品的 agent 构建库，核心逻辑约 1,000 �
 ```mermaid
 xychart-beta
     title "huggingface/smolagents 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 29967 --> 30714
-    line [30155, 30175, 30029, 30267, 30302, 30317, 30341, 30353, 30372, 30384, 30399, 30410, 30433, 30447, 30461, 30469, 30487, 30503, 30535, 30552, 30572, 30576, 30587, 30604, 30630, 30652]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 29966 --> 30731
+    line [30175, 30029, 30267, 30302, 30317, 30341, 30353, 30372, 30384, 30399, 30410, 30433, 30447, 30461, 30469, 30487, 30503, 30535, 30552, 30572, 30576, 30587, 30604, 30630, 30652, 30668]
 ```
 
-2026-11-01 30,155 → 2026-12-04 30,652（+497）
+2026-11-02 30,175 → 2026-12-05 30,668（+493）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `feac7f55eb56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `22c1922ab179` · [字段定义](../../DATASET.md)*

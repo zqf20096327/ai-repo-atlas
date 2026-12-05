@@ -1,6 +1,6 @@
 # soadri/ai-model-ir-pipeline
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/soadri/ai-model-ir-pipeline) · [官网](https://soadri.github.io/ai-model-ir-pipeline/) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/soadri/ai-model-ir-pipeline) · [官网](https://soadri.github.io/ai-model-ir-pipeline/) · 组织维护
 
 **将 PyTorch 模型 lowering 到 NPU IR 并在模拟器上验证的转换流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soadri/ai-model-ir-pipeline 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-04 4（+1）
+2026-11-28 3 → 2026-12-05 4（+1）
 
 
 ---

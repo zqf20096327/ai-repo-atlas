@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "duliangkuan/fengyun-publish 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "duliangkuan/fengyun-publish 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-01 25 → 2026-12-04 26（+1）
+2026-11-02 25 → 2026-12-05 26（+1）
 
 
 ---

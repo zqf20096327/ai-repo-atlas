@@ -1,6 +1,6 @@
 # NVIDIA/torch-harmonics
 
-⭐ 735 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
+⭐ 734 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
 
 **球面可微信号处理 PyTorch 库，支撑球面神经算子**
 
@@ -44,13 +44,13 @@ torch-harmonics 在 PyTorch 中实现球面上的可微信号处理：球面谐�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/torch-harmonics 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04"]
+    title "NVIDIA/torch-harmonics 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 719 --> 736
-    line [721, 720, 727, 729, 731, 733, 734, 735]
+    line [721, 720, 727, 729, 731, 733, 734, 735, 734]
 ```
 
-2026-11-01 721 → 2026-12-04 735（+14）
+2026-11-02 721 → 2026-12-05 734（+13）
 
 
 ---

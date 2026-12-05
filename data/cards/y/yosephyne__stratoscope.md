@@ -1,6 +1,6 @@
 # yosephyne/stratoscope
 
-⭐ 10 · C# · MIT · 推送 2026-11-22 · [GitHub](https://github.com/yosephyne/stratoscope) · 个人维护
+⭐ 11 · C# · MIT · 推送 2026-11-22 · [GitHub](https://github.com/yosephyne/stratoscope) · 个人维护
 
 **菜单栏实时仪表：显示本地 LLM 引擎的速度、缓存与资源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yosephyne/stratoscope 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-04"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 8, 9, 10]
+    title "yosephyne/stratoscope 星数(近 7 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-11-10 5 → 2026-12-04 10（+5）
+2026-11-10 5 → 2026-12-05 11（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # thededman/ai-plays-mario
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/thededman/ai-plays-mario) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/thededman/ai-plays-mario) · 个人维护
 
 **在 Mac 本地用强化学习与 LLM 教练自学玩《超级马里奥兄弟》的项目**
 
@@ -40,6 +40,18 @@
 > L5:  A small neural network teaches itself Super Mario Bros. on a Mac, and you watch it learn
 > L61: - **It learns by trying.** It's rewarded for getting further right and for reaching the flag, more the more time is
 > L67: - **A coach keeps an eye on it.** A local **Qwen 3.6** model (through Ollama) checks training every 5 minutes, or w
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thededman/ai-plays-mario 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

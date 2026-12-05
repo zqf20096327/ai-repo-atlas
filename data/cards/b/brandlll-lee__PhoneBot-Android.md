@@ -41,6 +41,18 @@ PhoneBot 是运行在 Android 手机上的 AI 代理应用：通过无障碍服�
 > L24: - **替你操作手机。** 打开 App、读取页面、点击、滑动、输入中文、返回和回到主页。需要时使用中英文 OCR 或截图理解页面。
 > L122: PhoneBot 使用 Kotlin + Jetpack Compose。独立引擎进程内嵌 Node 和 Pi 官方会话 SDK。Pi 负责模型请求、执行循环、会话恢复和自动压缩，Kotlin 提供 Android 工具。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brandlll-lee/PhoneBot-Android 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `314adcfa9270` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # maju116/rplatypus
 
-⭐ 137 · R · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/maju116/rplatypus) · [官网](https://maju116.github.io/rplatypus/) · 个人维护
+⭐ 137 · R · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/maju116/rplatypus) · [官网](https://maju116.github.io/rplatypus/) · 个人维护
 
 **R 用户的医学图像深度学习包：分割/检测/分类，DICOM 与 NIfTI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maju116/rplatypus 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-15", "2026-12-05"]
     y-axis "stars" 135 --> 138
     line [136, 137, 137]
 ```
 
-2026-11-01 136 → 2026-12-04 137（+1）
+2026-11-02 136 → 2026-12-05 137（+1）
 
 
 ---

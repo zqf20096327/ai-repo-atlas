@@ -1,6 +1,6 @@
 # openai/sites
 
-⭐ 41 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/openai/sites) · 组织维护
+⭐ 42 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/openai/sites) · 组织维护
 
 **构建与打包 ChatGPT Sites 的 TypeScript 工具集**
 
@@ -43,12 +43,12 @@ OpenAI 官方仓库，提供两个 npm 包：@openai/create-sites 是创建 Chat
 ```mermaid
 xychart-beta
     title "openai/sites 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 34 --> 42
-    line [37, 35, 37, 38, 39, 41, 41]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 34 --> 43
+    line [37, 35, 37, 38, 39, 41, 42]
 ```
 
-2026-11-01 37 → 2026-12-04 41（+4）
+2026-11-02 37 → 2026-12-05 42（+5）
 
 
 ---

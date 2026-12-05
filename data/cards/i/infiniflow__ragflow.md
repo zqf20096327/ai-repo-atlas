@@ -1,10 +1,10 @@
 # infiniflow/ragflow
 
-⭐ 95,106 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/infiniflow/ragflow) · [官网](https://ragflow.io) · 组织维护 · 中文 README
+⭐ 95,173 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/infiniflow/ragflow) · [官网](https://ragflow.io) · 组织维护 · 中文 README
 
-**面向企业的 RAG 引擎：文档理解、检索增强与 Agent 编排**
+**开源 RAG 引擎：把复杂数据转成生产可用的检索增强与 Agent 系统**
 
-RAGFlow 定位为 agent 原生数据库与检索增强生成（RAG）引擎，为 LLM 提供上下文层。核心机制包括基于模板的文档分块（可视化可人工干预）、Knowledge Compilation（将文档/数据集编译为 Wiki、图谱、树、思维导图等结构化产物）、四档思考深度的 Agentic Retrieval 多步检索，以及带可溯源引用的回答。支持 Word/PPT/Excel/PDF/扫描件/网页等异构数据源，可配置 LLM、嵌入与重排模型，提供 API 集成。部署支持 Docker 与源码构建，另提供云服务。
+RAGFlow 是一个检索增强生成（RAG）引擎，定位为面向 LLM 的上下文层。核心机制包括基于模板的可解释分块与可视化人工干预、文档级与数据集级的 Knowledge Compilation（生成 Wiki、图、树、PageIndex 等结构化知识产物）、多步 Agentic Retrieval（Low–Ultra 四档思考深度），以及带可溯源引用的接地回答。支持 Word、PDF、扫描件、网页等异构数据源接入，提供 API 与 Web UI。部署方式为 Docker Compose（推荐 4 核 16GB 起）或从源码构建（需 Go/Clang/CMake），macOS 平台暂不支持。用户需自行在模型页配置 LLM、embedding 与 reranker。
 
 ## 筛选速览
 
@@ -25,17 +25,16 @@ RAGFlow 定位为 agent 原生数据库与检索增强生成（RAG）引擎，�
 
 ## 能力要点
 
-- 模板化分块与分块可视化，支持人工干预与溯源引用
-- Knowledge Compilation 生成 Wiki/Graph/Tree/PageIndex/Mind Map/Timeline/Skills
-- Agentic Retrieval 提供 Low/Medium/High/Ultra 四档检索推理深度
-- 兼容多格式异构数据源，多路召回配融合重排
+- 模板化分块与可视化干预，支持无限 token 规模的检索
+- Knowledge Compilation 生成 Wiki/Graph/Tree/Skills 等知识产物
+- Agentic Retrieval 提供四档思考深度控制检索推理深度
+- 提供 MCP 检索工具与 Python SDK 的 agent 插件
 
 ## 适用场景
 
-- 把企业内部文档构建成可问答、带引用的知识库
-- 对复杂问题做多步检索并核验证据后生成回答
-- 通过 API 将 RAG 能力集成到自有业务系统
-- 将文档与数据集编译成结构化知识产物复用
+- 给企业知识库搭一套带引用溯源的问答系统
+- 把 Word/PDF/扫描件/网页等异构文档解析成可检索知识
+- 用现成 agent 模板编排生产级 RAG 工作流
 
 ## 场景标签
 
@@ -44,21 +43,21 @@ RAGFlow 定位为 agent 原生数据库与检索增强生成（RAG）引擎，�
 ## 证据(README 行号)
 
 > L57: RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent
-> L100: - Perform multi-step retrieval for complex questions: the model analyzes the question and, when needed, breaks it 
 > L126: Local deployment supports both Docker deployment and launching from source. Docker is suitable for quick evaluatio
+> L208: 6. After signing in, add an LLM, embedding, and reranker on the model provider page, including the model name, ser
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "infiniflow/ragflow 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 92578 --> 95335
-    line [93258, 93297, 92807, 93779, 93967, 94041, 94093, 94126, 94154, 94194, 94255, 94324, 94391, 94443, 94485, 94509, 94541, 94603, 94708, 94772, 94836, 94866, 94901, 94971, 95051, 95106]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 92571 --> 95409
+    line [93297, 92807, 93779, 93967, 94041, 94093, 94126, 94154, 94194, 94255, 94324, 94391, 94443, 94485, 94509, 94541, 94603, 94708, 94772, 94836, 94866, 94901, 94971, 95051, 95106, 95173]
 ```
 
-2026-11-01 93,258 → 2026-12-04 95,106（+1,848）
+2026-11-02 93,297 → 2026-12-05 95,173（+1,876）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `d0d0e0490a91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `07d82e3e3644` · [字段定义](../../DATASET.md)*

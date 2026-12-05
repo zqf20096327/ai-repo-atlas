@@ -49,12 +49,12 @@ tgpt（Golang 版）的 Python 适配：封装 phind、leo、koboldai、opengpt�
 ```mermaid
 xychart-beta
     title "Simatwa/python-tgpt 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 175 --> 177
     line [176, 176]
 ```
 
-2026-11-01 176 → 2026-12-04 176（+0）
+2026-11-02 176 → 2026-12-05 176（+0）
 
 
 ---

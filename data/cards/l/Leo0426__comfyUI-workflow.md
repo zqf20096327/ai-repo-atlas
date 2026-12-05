@@ -1,6 +1,6 @@
 # Leo0426/comfyUI-workflow
 
-⭐ 224 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Leo0426/comfyUI-workflow) · 个人维护 · 中文 README
+⭐ 225 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Leo0426/comfyUI-workflow) · 个人维护 · 中文 README
 
 **为 ComfyUI 用户提供 584 个多场景生图工作流的合集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Leo0426/comfyUI-workflow 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 216 --> 225
-    line [217, 218, 219, 221, 223, 224]
+    title "Leo0426/comfyUI-workflow 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 216 --> 226
+    line [217, 218, 219, 221, 223, 224, 225]
 ```
 
-2026-11-25 217 → 2026-12-04 224（+7）
+2026-11-25 217 → 2026-12-05 225（+8）
 
 
 ---

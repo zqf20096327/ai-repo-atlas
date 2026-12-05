@@ -1,6 +1,6 @@
 # Tencent/PRD-Generator
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Tencent/PRD-Generator) · 组织维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Tencent/PRD-Generator) · 组织维护 · 中文 README
 
 **AI 技能：一句话需求生成 PRD 与可点击原型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent/PRD-Generator 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-02 4 → 2026-12-04 5（+1）
+2026-12-02 4 → 2026-12-05 6（+2）
 
 
 ---

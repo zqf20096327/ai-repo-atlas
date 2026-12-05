@@ -1,6 +1,6 @@
 # tereno-xyz/nami
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tereno-xyz/nami) · [官网](https://www.tereno.xyz) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tereno-xyz/nami) · [官网](https://www.tereno.xyz) · 组织维护
 
 **面向 Base 链的开源自主经济代理，做智能合约风险检查**
 
@@ -46,12 +46,12 @@ NAMI 是 MIT 许可的自主代理，运行在本地控制台（127.0.0.1:4242�
 ```mermaid
 xychart-beta
     title "tereno-xyz/nami 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 4（+1）
 
 
 ---

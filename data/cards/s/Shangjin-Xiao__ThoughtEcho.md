@@ -1,6 +1,6 @@
 # Shangjin-Xiao/ThoughtEcho
 
-⭐ 50 · Dart · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Shangjin-Xiao/ThoughtEcho) · [官网](https://note.shangjinyun.cn) · 个人维护 · 中文 README
+⭐ 51 · Dart · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Shangjin-Xiao/ThoughtEcho) · [官网](https://note.shangjinyun.cn) · 个人维护 · 中文 README
 
 **给记录灵感和摘录的用户：AI 整理的本地优先跨平台笔记应用**
 
@@ -46,12 +46,12 @@ Flutter 开发的跨平台灵感笔记与摘录应用，支持 Windows/Android/i
 ```mermaid
 xychart-beta
     title "Shangjin-Xiao/ThoughtEcho 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-12-05"]
     y-axis "stars" 48 --> 52
-    line [49, 51, 50, 50]
+    line [49, 51, 50, 51]
 ```
 
-2026-11-01 49 → 2026-12-04 50（+1）
+2026-11-02 49 → 2026-12-05 51（+2）
 
 
 ---

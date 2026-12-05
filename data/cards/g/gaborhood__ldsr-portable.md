@@ -1,6 +1,6 @@
 # gaborhood/ldsr-portable
 
-⭐ 78 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gaborhood/ldsr-portable) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gaborhood/ldsr-portable) · 个人维护 · 中文 README
 
 **Windows x64 本地 CUDA/GGUF 推理运行器与便携 WebUI 工作区**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gaborhood/ldsr-portable 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 65 --> 228
-    line [215, 214, 78]
+    title "gaborhood/ldsr-portable 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 235
+    line [215, 214, 78, 11]
 ```
 
-2026-12-02 215 → 2026-12-04 78（-137）
+2026-12-02 215 → 2026-12-05 11（-204）
 
 
 ---

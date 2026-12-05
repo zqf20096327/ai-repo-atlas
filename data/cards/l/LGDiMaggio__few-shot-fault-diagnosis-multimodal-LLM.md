@@ -1,6 +1,6 @@
 # LGDiMaggio/few-shot-fault-diagnosis-multimodal-LLM
 
-⭐ 10 · Python · MIT · 推送 2026-01-27 · [GitHub](https://github.com/LGDiMaggio/few-shot-fault-diagnosis-multimodal-LLM) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-01-27 · [GitHub](https://github.com/LGDiMaggio/few-shot-fault-diagnosis-multimodal-LLM) · 个人维护
 
 **科研：少样本轴承故障诊断的多模态 LLM 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LGDiMaggio/few-shot-fault-diagnosis-multimodal-LLM 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 11（+1）
 
 
 ---

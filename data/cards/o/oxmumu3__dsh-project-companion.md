@@ -1,6 +1,6 @@
 # oxmumu3/dsh-project-companion
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/oxmumu3/dsh-project-companion) · [官网](https://github.com/oxmumu3/dsh-project-companion/releases/tag/v0.12.0-preview.3) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给个人用户的长在微信里的项目助理，跨会话记忆与跟进交办**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mehmetbulutaktas458-dev/Aozora-Forge
 
-⭐ 57 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/mehmetbulutaktas458-dev/Aozora-Forge) · 个人维护
+⭐ 57 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/mehmetbulutaktas458-dev/Aozora-Forge) · 个人维护
 
 **低显存扩散模型微调工具包：12GB 显卡上微调 SDXL/ANIMA**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mehmetbulutaktas458-dev/Aozora-Forge 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-01 57 → 2026-12-04 57（+0）
+2026-11-02 57 → 2026-12-05 57（+0）
 
 
 ---

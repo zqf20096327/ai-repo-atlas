@@ -1,6 +1,6 @@
 # explorium-ai/vibeprospecting-plugin
 
-⭐ 300 · Shell · MIT · 推送 2026-11-01 · [GitHub](https://github.com/explorium-ai/vibeprospecting-plugin) · [官网](https://www.vibeprospecting.ai) · 组织维护
+⭐ 301 · Shell · MIT · 推送 2026-11-01 · [GitHub](https://github.com/explorium-ai/vibeprospecting-plugin) · [官网](https://www.vibeprospecting.ai) · 组织维护
 
 **面向 AI agent 的 B2B 数据插件：搜索公司与联系人并建线索名单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "explorium-ai/vibeprospecting-plugin 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 245 --> 305
-    line [289, 250, 297, 298, 299, 300, 300]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 245 --> 306
+    line [289, 250, 297, 298, 299, 300, 301]
 ```
 
-2026-11-01 289 → 2026-12-04 300（+11）
+2026-11-02 289 → 2026-12-05 301（+12）
 
 
 ---

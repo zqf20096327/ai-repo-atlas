@@ -1,6 +1,6 @@
 # ozankasikci/agent-sessions
 
-⭐ 81 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/ozankasikci/agent-sessions) · [官网](https://ozankasikci.github.io/agent-sessions/) · 个人维护
+⭐ 82 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/ozankasikci/agent-sessions) · [官网](https://ozankasikci.github.io/agent-sessions/) · 个人维护
 
 **macOS 桌面应用：集中监控多个 AI 编码 agent 会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ozankasikci/agent-sessions 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-11-01 81 → 2026-12-04 81（+0）
+2026-11-02 81 → 2026-12-05 82（+1）
 
 
 ---

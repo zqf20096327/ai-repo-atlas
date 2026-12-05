@@ -1,6 +1,6 @@
 # Shass27/curiosity-perseverance-wheel-fea
 
-⭐ 4 · TeX · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/Shass27/curiosity-perseverance-wheel-fea) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **火星车轮皮 FEA 数据与代理模型库，供研究者即时预测应力应变**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

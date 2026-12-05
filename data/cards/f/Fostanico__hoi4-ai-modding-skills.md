@@ -40,6 +40,18 @@
 > L12: A composable suite of three Agent Skills for *Hearts of Iron IV* modding across **Codex, Google Antigravity, Cursor
 > L25: - **Read-only evidence server (`hoi4_local`, 6 tools)**, bundled with the Codex Plugin and npm package: discovers y
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fostanico/hoi4-ai-modding-skills 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-04 13 → 2026-12-05 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `abc3da01532b` · [字段定义](../../DATASET.md)*

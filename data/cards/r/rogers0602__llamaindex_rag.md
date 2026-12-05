@@ -1,6 +1,6 @@
 # rogers0602/llamaindex_rag
 
-⭐ 21 · Python · 推送 2025-12-08 · [GitHub](https://github.com/rogers0602/llamaindex_rag) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **企业私有化 RAG 知识库后端：离线部署、RBAC 与 LDAP 认证**
 

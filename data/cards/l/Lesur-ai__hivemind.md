@@ -1,6 +1,6 @@
 # Lesur-ai/hivemind
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Lesur-ai/hivemind) · [官网](https://lesur.ai/hivemind) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Lesur-ai/hivemind) · [官网](https://lesur.ai/hivemind) · 组织维护
 
 **面向多 Agent 共享记忆的 MCP 记忆层服务（短/中/长三层）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lesur-ai/hivemind 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 15 --> 28
-    line [22, 16, 22, 23, 24, 25, 27, 27]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 15 --> 31
+    line [22, 16, 22, 23, 24, 25, 27, 30]
 ```
 
-2026-11-01 22 → 2026-12-04 27（+5）
+2026-11-02 22 → 2026-12-05 30（+8）
 
 
 ---

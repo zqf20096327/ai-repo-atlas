@@ -41,6 +41,18 @@
 > L7: WhisprRT 使用 Whisper 模型在本机推理（Apple Silicon 自动启用 MLX Metal GPU，Windows / Linux / Intel Mac 使用 faster-whisper）。首次使用下载好权
 > L17: - **AI 会议纪要（多协议网关 · 流式输出）**：内置「会议纪要 / 要点速览 / 口语润色」三种模板，零额外依赖对接本机 **Ollama / LM Studio** 及任意 **OpenAI（`chat/completi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhengjim/WhisprRT 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
+```
+
+2026-12-04 95 → 2026-12-05 95（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `88fde487ca36` · [字段定义](../../DATASET.md)*

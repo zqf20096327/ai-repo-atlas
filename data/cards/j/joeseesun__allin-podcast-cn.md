@@ -1,6 +1,6 @@
 # joeseesun/allin-podcast-cn
 
-⭐ 19 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/joeseesun/allin-podcast-cn) · [官网](https://allin.qiaomu.ai) · 个人维护 · 中文 README
+⭐ 19 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/joeseesun/allin-podcast-cn) · [官网](https://allin.qiaomu.ai) · 个人维护 · 中文 README
 
 **All-In 播客中文伴读站：音频视频、英文文稿与 AI 中文精读**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "joeseesun/allin-podcast-cn 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "joeseesun/allin-podcast-cn 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 16 --> 20
-    line [18, 19, 17, 19, 19]
+    line [19, 17, 19, 19]
 ```
 
-2026-11-01 18 → 2026-12-04 19（+1）
+2026-11-02 19 → 2026-12-05 19（+0）
 
 
 ---

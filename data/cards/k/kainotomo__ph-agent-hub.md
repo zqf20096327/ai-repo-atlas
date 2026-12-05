@@ -1,6 +1,6 @@
 # kainotomo/ph-agent-hub
 
-⭐ 10 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kainotomo/ph-agent-hub) · [官网](https://kainotomo.com/ph-agent-hub) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kainotomo/ph-agent-hub) · [官网](https://kainotomo.com/ph-agent-hub) · 组织维护
 
 **给团队用的多租户 AI 平台：聊天界面+模型/租户管理后台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kainotomo/ph-agent-hub 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

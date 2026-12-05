@@ -1,6 +1,6 @@
 # BakaryGibba/oss-issue-radar
 
-⭐ 3 · Python · 推送 2026-12-03 · [GitHub](https://github.com/BakaryGibba/oss-issue-radar) · 个人维护
+⭐ 3 · Python · 推送 2026-12-04 · [GitHub](https://github.com/BakaryGibba/oss-issue-radar) · 个人维护
 
 **每 6 小时扫描开源研究项目并汇总未认领 issue 的 GitHub Action**
 
@@ -40,6 +40,18 @@
 > L1: # OSS Issue Radar
 > L3: Finds new, **unclaimed** issues in the open-source research projects I contribute to and in major projects (Hugging 
 > L12: Remaining issues are posted as one issue in this repository, which triggers a normal GitHub notification. Reported 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BakaryGibba/oss-issue-radar 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

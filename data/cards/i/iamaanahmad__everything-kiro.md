@@ -1,6 +1,6 @@
 # iamaanahmad/everything-kiro
 
-⭐ 31 · 推送 2026-11-16 · [GitHub](https://github.com/iamaanahmad/everything-kiro) · 个人维护
+⭐ 32 · 推送 2026-11-16 · [GitHub](https://github.com/iamaanahmad/everything-kiro) · 个人维护
 
 **Kiro IDE 配置集合：agents、skills、hooks、MCP 集成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iamaanahmad/everything-kiro 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-12-05"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 31, 31]
+    line [31, 32, 31, 32]
 ```
 
-2026-11-01 31 → 2026-12-04 31（+0）
+2026-11-02 31 → 2026-12-05 32（+1）
 
 
 ---

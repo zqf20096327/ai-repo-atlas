@@ -1,6 +1,6 @@
 # turri-oss/turri-desktop
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/turri-oss/turri-desktop) · [官网](https://turri.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者的 turri 编码 agent 桌面应用**
 
@@ -11,7 +11,7 @@ turri 的 macOS/Linux 桌面客户端，运行与命令行版 turri 相同的对
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

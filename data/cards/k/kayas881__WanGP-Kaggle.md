@@ -1,6 +1,6 @@
 # kayas881/WanGP-Kaggle
 
-⭐ 21 · Jupyter Notebook · 推送 2025-12-30 · [GitHub](https://github.com/kayas881/WanGP-Kaggle) · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/kayas881/WanGP-Kaggle) · 个人维护
 
 **在 Kaggle 免费 T4 上运行 WanGP 视频生成模型的笔记本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kayas881/WanGP-Kaggle 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-19", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-19", "2026-11-28", "2026-12-05"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-01 19 → 2026-12-04 21（+2）
+2026-11-02 19 → 2026-12-05 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # koteshrv/career-agent
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/koteshrv/career-agent) · [官网](https://careeragent.fyi) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/koteshrv/career-agent) · [官网](https://careeragent.fyi) · 个人维护
 
 **自托管求职助手：抓取职位、按简历排序、生成定制简历**
 
@@ -46,13 +46,13 @@ CareerAgent 是一个可自托管的求职工具链：抓取用户选择的公�
 
 ```mermaid
 xychart-beta
-    title "koteshrv/career-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 5 --> 24
-    line [6, 17, 23]
+    title "koteshrv/career-agent 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 28
+    line [6, 17, 23, 26]
 ```
 
-2026-12-02 6 → 2026-12-04 23（+17）
+2026-12-02 6 → 2026-12-05 26（+20）
 
 
 ---

@@ -1,6 +1,6 @@
 # ashishsinha1602/schemagate
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
+⭐ 129 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
 
 **Text-to-SQL 场景的权限感知 schema 选择库：只把调用者可读的表给 LLM**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashishsinha1602/schemagate 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04"]
+    title "ashishsinha1602/schemagate 星数(近 11 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 122 --> 184
-    line [179, 154, 140, 135, 136, 137, 128, 127, 128, 129]
+    line [179, 154, 140, 135, 136, 137, 128, 127, 128, 129, 129]
 ```
 
-2026-11-01 179 → 2026-12-04 129（-50）
+2026-11-02 179 → 2026-12-05 129（-50）
 
 
 ---

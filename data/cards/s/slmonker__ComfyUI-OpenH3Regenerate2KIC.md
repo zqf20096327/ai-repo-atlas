@@ -1,6 +1,6 @@
 # slmonker/ComfyUI-OpenH3Regenerate2KIC
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/slmonker/ComfyUI-OpenH3Regenerate2KIC) · [官网](https://huggingface.co/slmonker/Open-H3-Regenerate-2K-IC-ComfyUI) · 个人维护 · 中文 README
+⭐ 60 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/slmonker/ComfyUI-OpenH3Regenerate2KIC) · [官网](https://huggingface.co/slmonker/Open-H3-Regenerate-2K-IC-ComfyUI) · 个人维护 · 中文 README
 
 **在 ComfyUI 中运行 Open-H3-Regenerate-2K 视频精修的节点与工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "slmonker/ComfyUI-OpenH3Regenerate2KIC 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 40 --> 60
-    line [41, 42, 48, 49, 50, 51, 52, 53, 55, 56, 57, 58, 59, 59]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 40 --> 61
+    line [41, 42, 48, 49, 50, 51, 52, 53, 55, 56, 57, 58, 59, 60]
 ```
 
-2026-11-10 41 → 2026-12-04 59（+18）
+2026-11-10 41 → 2026-12-05 60（+19）
 
 
 ---

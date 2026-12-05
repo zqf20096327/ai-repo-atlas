@@ -1,6 +1,6 @@
 # netzpirat/openclaw-trading-agent
 
-⭐ 449 · Python · 推送 2026-11-16 · [GitHub](https://github.com/netzpirat/openclaw-trading-agent) · [官网](https://agentvps.io) · 个人维护
+⭐ 450 · Python · 推送 2026-11-16 · [GitHub](https://github.com/netzpirat/openclaw-trading-agent) · [官网](https://agentvps.io) · 个人维护
 
 **LLM 驱动的加密货币交易 agent，接入 Hyperliquid 自动执行交易**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "netzpirat/openclaw-trading-agent 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05"]
     y-axis "stars" 446 --> 451
-    line [448, 447, 449, 450, 449, 449]
+    line [448, 447, 449, 450, 449, 450]
 ```
 
-2026-11-01 448 → 2026-12-04 449（+1）
+2026-11-02 448 → 2026-12-05 450（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # HaD0Yun/CozyClay
 
-⭐ 1,906 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
+⭐ 1,912 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
 
-**给影视创作者做浏览器 3D 预演并导出 AI 视频参考**
+**浏览器内 3D 预演（previs）工具，把分镜导出给 AI 视频模型**
 
-浏览器内运行的免费开源 previs 工具：用方块搭建场景、摆放立方体角色、编排运镜与剪辑，最终导出参考视频、prompt、深度视频等文件交给 AI 视频模型生成成片。AI 部分体现为对话式 agent（Agent 面板、MCP server、终端三种入口）搭建场景并生成动作，动作由确定性引擎逐帧计算并检查脚底滑动、接触与平衡。安装只需 Node 22.19+ 与 Chromium，无需 GPU、Python 或模型下载；许可为 AGPL-3.0-or-later，贡献者需签 CLA。
+在浏览器中按影视剧组流程做预演：用 agent 或手动搭建场景（Stage）、把一句话转成动作并检查脚部接触与平衡（Move）、在时间线上布机位与运镜并剪辑（Shoot），最后经 File › Export 导出参考视频、prompt、深度视频、mp4、故事板与 OTIO 剪辑单。场景与动作可由 agent 通过面板、MCP server 或终端驱动，支持自带 ChatGPT/Claude/API key。运行需 Node.js 22.19+ 与 Chromium，无需 GPU、Python 或模型下载。AGPL-3.0。
 
 ## 筛选速览
 
@@ -13,46 +13,45 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三入口 agent 控制：Agent 面板（Cmd/Ctrl+B）、MCP server、终端 cclay live
-- 导出 AI video reference（马赛克遮挡参考视频+prompt）、深度视频、mp4 与 OTIO 剪辑单
-- 确定性动作引擎逐帧校验脚底滑动、接触与平衡，每步可撤销
-- 支持 macOS/Windows 安装包与 npx/npm/源码多种安装途径
+- Stage/Move/Shoot/Export 四步工作流，导出 AI 视频参考 zip、深度视频与 OTIO 剪辑单
+- 三种 agent 接入面：工作室面板、MCP server（npx -y cozyclay mcp）、终端 cclay live
+- 动作由确定性引擎逐帧生成并校验脚滑动、接触与平衡
+- 提供 macOS/Windows 桌面安装包及 .agents 插件市场
 
 ## 适用场景
 
-- 在花钱调用视频模型前先用 3D 方块确定走位、机位与剪辑点
-- 通过 Claude Desktop、Cursor 等 MCP 客户端用对话驱动场景搭建
-- 为 AI 视频生成提供统一机位与剪辑的参考片段
+- 在付费生成前用 3D 阻挡确定走位、机位与剪辑点
+- 把同一相机与剪辑方案批量交给 AI 视频模型出片
+- 让 agent 在打开的工作室里代为搭建和修改场景
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+ · 领域:影视/3D 创作工具
 
 ## 证据(README 行号)
 
 > L16:  Free, open source previs. Tell the agent the scene, set the camera and cuts,
-> L96: - **Cube figures in a toon look.** Characters are cube figures, drawn flat with black lines. The Studio opens on th
-> L122: That is the whole install. You need Node.js 22.19 or newer and a Chromium browser. You do not need
+> L103: The same scene can be driven from three places, live in the viewport. Bring ChatGPT, Anthropic,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HaD0Yun/CozyClay 星数(近 22 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    title "HaD0Yun/CozyClay 星数(近 23 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 1522 --> 2154
-    line [1574, 1716, 1721, 1749, 1766, 1822, 1844, 1848, 1951, 2016, 2023, 2065, 2089, 2102, 2037, 2070, 2074, 1904, 1855, 1868, 1887, 1906]
+    line [1574, 1716, 1721, 1749, 1766, 1822, 1844, 1848, 1951, 2016, 2023, 2065, 2089, 2102, 2037, 2070, 2074, 1904, 1855, 1868, 1887, 1906, 1912]
 ```
 
-2026-11-08 1,574 → 2026-12-04 1,906（+332）
+2026-11-08 1,574 → 2026-12-05 1,912（+338）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b733d83e67c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `28366570c994` · [字段定义](../../DATASET.md)*

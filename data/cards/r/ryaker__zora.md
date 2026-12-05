@@ -1,6 +1,6 @@
 # ryaker/zora
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ryaker/zora) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ryaker/zora) · 个人维护
 
 **本地长期运行的个人 AI agent，带策略引擎与记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ryaker/zora 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-20", "2026-12-05"]
     y-axis "stars" 77 --> 81
     line [80, 79, 78, 78]
 ```
 
-2026-11-01 80 → 2026-12-04 78（-2）
+2026-11-02 80 → 2026-12-05 78（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # aaronrussell/ollama-ex
 
-⭐ 137 · Elixir · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/aaronrussell/ollama-ex) · [官网](https://hexdocs.pm/ollama) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Elixir 语言调用 Ollama API 的客户端库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

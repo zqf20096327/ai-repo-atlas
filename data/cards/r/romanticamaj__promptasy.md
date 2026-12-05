@@ -1,6 +1,6 @@
 # romanticamaj/promptasy
 
-⭐ 43 · JavaScript · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/romanticamaj/promptasy) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/romanticamaj/promptasy) · 个人维护 · 中文 README
 
 **浏览器游戏：在离线 3D 世界中通过解谜学习提示工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "romanticamaj/promptasy 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
     y-axis "stars" 41 --> 44
     line [42, 43, 42, 43, 43]
 ```
 
-2026-11-01 42 → 2026-12-04 43（+1）
+2026-11-02 42 → 2026-12-05 43（+1）
 
 
 ---

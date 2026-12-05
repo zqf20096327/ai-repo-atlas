@@ -1,6 +1,6 @@
 # d-kavinraja/revora
 
-⭐ 15 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
 
 **自托管 AI 代码审查平台：PR 时先建全仓索引再产出审查意见**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d-kavinraja/revora 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 9 --> 16
-    line [10, 13, 14, 15, 15]
+    x-axis ["2026-11-20", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 8 --> 37
+    line [10, 13, 14, 15, 35]
 ```
 
-2026-11-20 10 → 2026-12-04 15（+5）
+2026-11-20 10 → 2026-12-05 35（+25）
 
 
 ---

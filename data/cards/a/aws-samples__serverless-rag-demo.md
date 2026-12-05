@@ -1,6 +1,6 @@
 # aws-samples/serverless-rag-demo
 
-⭐ 223 · Python · MIT-0 · 推送 2026-10-30 · [GitHub](https://github.com/aws-samples/serverless-rag-demo) · [官网](https://aws.amazon.com/blogs/big-data/build-scalable-and-serverless-rag-workflows-with-a-vector-engine-for-amazon-opensearch-serverless-and-amazon-bedrock-claude-models/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AWS 上部署的 Serverless RAG 文档问答与多 Agent 示例**
 
@@ -11,7 +11,7 @@ aws-samples 提供的参考实现：通过 AWS CDK（Python）一键部署文档
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

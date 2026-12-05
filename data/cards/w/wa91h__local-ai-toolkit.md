@@ -1,6 +1,6 @@
 # wa91h/local-ai-toolkit
 
-⭐ 15 · Go Template · MIT · 推送 2026-05-17 · [GitHub](https://github.com/wa91h/local-ai-toolkit) · 个人维护
+⭐ 16 · Go Template · MIT · 推送 2026-05-17 · [GitHub](https://github.com/wa91h/local-ai-toolkit) · 个人维护
 
 **自托管本地 AI 技术栈：LiteLLM 网关 + n8n 工作流 + Open WebUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wa91h/local-ai-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

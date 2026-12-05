@@ -1,16 +1,16 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,633 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,650 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**去除自有图像/视频/音频中 AI 水印与溯源元数据的 CLI 工具**
+**清除自生成图像/视频/音频中 AI 水印与溯源元数据的 CLI**
 
-面向用户自生成内容的 AI 溯源标记清理工具，提供 Python 库、CLI 与 agent skill 三种形态。功能覆盖可见水印移除（Gemini 星标及 Sora、Veo、Seedance、豆包等视频标记）、C2PA/EXIF/XMP/IPTC 元数据剥离、兼容公开音频水印清理，以及可选的扩散重建破坏不可见水印（需 CUDA）。按功能拆分为多个 extras 安装，含 10 供应商像素来源分类器。作者声明仅限自有内容合法使用，并提示部分地区限制移除 AI 标签。
+面向用户自生成内容的 Python 库与 CLI，处理可见 AI 标记（如 Gemini 星标、各厂商文字标）、不可见像素水印（本地格式扰动或扩散重生成）、兼容的公开音频水印，以及 C2PA/EXIF/XMP/IPTC 元数据。支持逐目录批量处理、视频选择性 GOP 流拷贝、文本溯源清理。按功能划分 extras 安装；不可见图像去除需 CUDA。作者声明仅限自有内容的合法使用，并提示部分地区（含中国）限制去除 AI 标签。另有 raiw.cc 托管服务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 图像/视频/音频的可见水印、不可见水印、AI 元数据三类清理
-- C2PA、EXIF、XMP、IPTC 及 TC260 AIGC 标签识别与剥离
-- 基于 SynthID、C2PA 等公开溯源格式的 identify 检测
-- uv tool install 分模块 extras 安装，并提供 agent skill
+- 覆盖图像/视频/音频/文本四类介质的溯源识别与清理
+- 可见标记去除（Gemini、Sora、Veo、可灵等注册标记）与 C2PA/EXIF/XMP 元数据剥离
+- 不可见水印去除经扩散重生成，需 CUDA；音频支持 AudioSeal/wavmark 等方案检测
+- 可作为 agent skill 安装（Claude Code/Codex/Cursor 等）
 
 ## 适用场景
 
-- 清理自己用 Gemini/Sora 等生成的图片上的可见水印
-- 剥离自生成视频文件中的 AI 溯源元数据
-- 检测并处理自生成音频中的兼容公开水印
+- 清理我自己生成的图片上残留的 Gemini 可见水印
+- 批量剥离导出视频里的 AIGC 元数据标签
+- 检查音频文件是否带可检测的公开水印并清理
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L15: uv tool install "remove-ai-watermarks[visible]"   # CLI for visible marks and metadata
-> L104: |Metadata inspection and stripping|`remove-ai-watermarks`|
-> L115: |Invisible image removal (needs CUDA)|`remove-ai-watermarks[qwen-zimage]`|
+> L3: Remove AI provenance marks from images, video, and audio you generated yourself:
+> L16: npx skills add wiltodelta/remove-ai-watermarks    # agent skill for Claude Code, Codex, Cursor, and other agents
+> L73: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wiltodelta/remove-ai-watermarks 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 6064 --> 6684
-    line [6227, 6243, 6115, 6317, 6340, 6353, 6361, 6377, 6388, 6401, 6415, 6432, 6447, 6462, 6473, 6480, 6483, 6490, 6520, 6540, 6558, 6570, 6584, 6601, 6618, 6633]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 6062 --> 6703
+    line [6243, 6115, 6317, 6340, 6353, 6361, 6377, 6388, 6401, 6415, 6432, 6447, 6462, 6473, 6480, 6483, 6490, 6520, 6540, 6558, 6570, 6584, 6601, 6618, 6633, 6650]
 ```
 
-2026-11-01 6,227 → 2026-12-04 6,633（+406）
+2026-11-02 6,243 → 2026-12-05 6,650（+407）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b78220a7f87c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `87663d4190a7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ai-agentswarm/agentswarm
 
-⭐ 25 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ai-agentswarm/agentswarm) · [官网](https://ai-agentswarm.github.io/agentswarm/) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ai-agentswarm/agentswarm) · [官网](https://ai-agentswarm.github.io/agentswarm/) · 组织维护
 
 **多智能体编排框架：以类型安全函数与共享存储构建 Agent**
 
@@ -46,12 +46,12 @@ Python 编写的自主智能体编排框架，将 Agent 定义为强类型异步
 ```mermaid
 xychart-beta
     title "ai-agentswarm/agentswarm 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-01 25 → 2026-12-04 25（+0）
+2026-11-02 25 → 2026-12-05 26（+1）
 
 
 ---

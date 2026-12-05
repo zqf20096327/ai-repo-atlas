@@ -1,6 +1,6 @@
 # Anri-Lombard/micrograd
 
-⭐ 50 · Jupyter Notebook · MIT · 推送 2026-10-04 · [GitHub](https://github.com/Anri-Lombard/micrograd) · 个人维护
+⭐ 50 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Anri-Lombard/micrograd) · 个人维护
 
 **跟随 Karpathy micrograd 课程的学习笔记与代码实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anri-Lombard/micrograd 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-22", "2026-12-05"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-01 49 → 2026-12-04 50（+1）
+2026-11-02 49 → 2026-12-05 50（+1）
 
 
 ---

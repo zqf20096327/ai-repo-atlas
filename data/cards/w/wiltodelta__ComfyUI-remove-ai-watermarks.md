@@ -1,6 +1,6 @@
 # wiltodelta/ComfyUI-remove-ai-watermarks
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks) · 个人维护
 
 **ComfyUI 自定义节点集：检测并移除图像中的可见/不可见 AI 水印**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wiltodelta/ComfyUI-remove-ai-watermarks 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 29 --> 38
-    line [33, 34, 30, 33, 34, 35, 36, 37]
+    line [34, 30, 33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-01 33 → 2026-12-04 37（+4）
+2026-11-02 34 → 2026-12-05 37（+3）
 
 
 ---

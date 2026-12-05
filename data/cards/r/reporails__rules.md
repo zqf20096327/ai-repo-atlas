@@ -1,6 +1,6 @@
 # reporails/rules
 
-⭐ 12 · Shell · NOASSERTION · 推送 2026-02-24 · [GitHub](https://github.com/reporails/rules) · 组织维护
+⭐ 13 · Shell · NOASSERTION · 推送 2026-02-24 · [GitHub](https://github.com/reporails/rules) · 组织维护
 
 **校验 AI 编程代理指令文件的规则库（90 条规则）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reporails/rules 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 12, 12]
+    line [12, 13, 12, 13]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 13（+1）
 
 
 ---

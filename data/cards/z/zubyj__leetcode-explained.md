@@ -1,6 +1,6 @@
 # zubyj/leetcode-explained
 
-⭐ 115 · TypeScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/zubyj/leetcode-explained) · [官网](https://leetcodeapp.com) · 个人维护
+⭐ 114 · TypeScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/zubyj/leetcode-explained) · [官网](https://leetcodeapp.com) · 个人维护
 
 **浏览器扩展：为 LeetCode 题目添加 AI 解答与视频讲解**
 
@@ -45,12 +45,12 @@ Chrome/Firefox 浏览器扩展，在 LeetCode 题目页注入功能：Python/Jav
 ```mermaid
 xychart-beta
     title "zubyj/leetcode-explained 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-29", "2026-12-05"]
     y-axis "stars" 113 --> 116
-    line [114, 115, 115]
+    line [114, 115, 114]
 ```
 
-2026-11-01 114 → 2026-12-04 115（+1）
+2026-11-02 114 → 2026-12-05 114（+0）
 
 
 ---

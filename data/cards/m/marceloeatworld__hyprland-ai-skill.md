@@ -1,6 +1,6 @@
 # marceloeatworld/hyprland-ai-skill
 
-⭐ 10 · Shell · 推送 2026-12-02 · [GitHub](https://github.com/marceloeatworld/hyprland-ai-skill) · 个人维护
+⭐ 10 · Shell · 推送 2026-12-04 · [GitHub](https://github.com/marceloeatworld/hyprland-ai-skill) · 个人维护
 
 **为 AI 编码助手提供每日自动更新的 Hyprland wiki 文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marceloeatworld/hyprland-ai-skill 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-04 10（+0）
+2026-12-02 10 → 2026-12-05 10（+0）
 
 
 ---

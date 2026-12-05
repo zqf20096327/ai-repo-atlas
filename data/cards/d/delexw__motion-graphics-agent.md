@@ -1,6 +1,6 @@
 # delexw/motion-graphics-agent
 
-⭐ 147 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/delexw/motion-graphics-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向创作者的桌面式 AI 动态图形工作台：把创意生成为动画影片**
 
@@ -11,7 +11,7 @@ Kiteva 是一个本地优先的桌面式创意工作台，流程为「创意 →
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

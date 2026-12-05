@@ -1,6 +1,6 @@
 # opus-arc/bBpiano
 
-⭐ 18 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/opus-arc/bBpiano) · [官网](https://opus-arc.github.io/bBpiano/) · 个人维护 · 中文 README
+⭐ 19 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/opus-arc/bBpiano) · [官网](https://opus-arc.github.io/bBpiano/) · 个人维护 · 中文 README
 
 **受 Pianoteq 启发的物理建模钢琴合成引擎（研发阶段）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "opus-arc/bBpiano 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 13 --> 19
-    line [15, 14, 15, 17, 18]
+    title "opus-arc/bBpiano 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 13 --> 20
+    line [15, 14, 15, 17, 18, 19]
 ```
 
-2026-11-01 15 → 2026-12-04 18（+3）
+2026-11-02 15 → 2026-12-05 19（+4）
 
 
 ---

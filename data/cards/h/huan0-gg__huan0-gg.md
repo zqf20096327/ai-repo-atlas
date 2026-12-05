@@ -1,6 +1,6 @@
 # huan0-gg/huan0-gg
 
-⭐ 6 · 推送 2026-10-19 · [GitHub](https://github.com/huan0-gg/huan0-gg) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **机器学习方向学生的个人主页：展示学习路线与进行中项目**
 

@@ -1,6 +1,6 @@
 # DanWahlin/agent-buddy
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DanWahlin/agent-buddy) · [官网](https://getagentbuddy.com) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DanWahlin/agent-buddy) · [官网](https://getagentbuddy.com) · 个人维护
 
 **把 ESP32 小屏变成显示 AI 编码代理状态的桌面伴侣**
 
@@ -45,13 +45,13 @@ Agent Buddy 将 Waveshare ESP32-S3 触摸屏设备（或桌面透明窗口应用
 
 ```mermaid
 xychart-beta
-    title "DanWahlin/agent-buddy 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 61 --> 77
-    line [66, 62, 71, 72, 73, 74, 75, 76]
+    title "DanWahlin/agent-buddy 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-11-28", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 61 --> 78
+    line [66, 62, 71, 72, 73, 74, 75, 76, 77]
 ```
 
-2026-11-01 66 → 2026-12-04 76（+10）
+2026-11-02 66 → 2026-12-05 77（+11）
 
 
 ---

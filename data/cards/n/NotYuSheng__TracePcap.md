@@ -1,6 +1,6 @@
 # NotYuSheng/TracePcap
 
-⭐ 58 · Java · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NotYuSheng/TracePcap) · [官网](https://notyusheng.github.io/TracePcap/) · 个人维护
+⭐ 58 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/NotYuSheng/TracePcap) · [官网](https://notyusheng.github.io/TracePcap/) · 个人维护
 
 **自托管 PCAP 网络取证分析器，附本地 LLM 事件叙述**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NotYuSheng/TracePcap 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-05"]
     y-axis "stars" 53 --> 59
     line [55, 54, 55, 56, 57, 58, 58]
 ```
 
-2026-11-01 55 → 2026-12-04 58（+3）
+2026-11-02 55 → 2026-12-05 58（+3）
 
 
 ---

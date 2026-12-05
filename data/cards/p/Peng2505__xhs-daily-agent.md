@@ -1,6 +1,6 @@
 # Peng2505/xhs-daily-agent
 
-⭐ 3 · HTML · 推送 2026-12-01 · [GitHub](https://github.com/Peng2505/xhs-daily-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **无人值守驱动无 API 站点发布笔记的 Agent 工程实践**
 

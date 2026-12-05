@@ -1,6 +1,6 @@
 # stepfun-ai/PaCoRe
 
-⭐ 342 · Python · 推送 2026-02-05 · [GitHub](https://github.com/stepfun-ai/PaCoRe) · 组织维护 · 中文 README
+⭐ 341 · Python · 推送 2026-02-05 · [GitHub](https://github.com/stepfun-ai/PaCoRe) · 组织维护 · 中文 README
 
 **并行协同推理框架：以多轮并行扩展提升测试时计算**
 
@@ -46,12 +46,12 @@ PaCoRe 是一个通过『并行广度』替代『串行深度』来扩展测试�
 ```mermaid
 xychart-beta
     title "stepfun-ai/PaCoRe 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 341 --> 343
-    line [342, 342]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 340 --> 343
+    line [342, 341]
 ```
 
-2026-11-01 342 → 2026-12-04 342（+0）
+2026-11-02 342 → 2026-12-05 341（-1）
 
 
 ---

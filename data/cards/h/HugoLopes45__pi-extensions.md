@@ -40,6 +40,18 @@
 > L3: Personal extensions for the Pi coding agent, built and maintained by Hugo Lopes for his own work. Each extension ins
 > L12: |pi-claude-pro|Lets Pi use a Claude Pro, Max or Ultra plan instead of an API key.|`pi install npm:pi-claude-pro`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HugoLopes45/pi-extensions 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ff9310129c9d` · [字段定义](../../DATASET.md)*

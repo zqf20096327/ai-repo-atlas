@@ -1,6 +1,6 @@
 # langchain-ai/voice-sandwich-demo
 
-⭐ 143 · TypeScript · 推送 2026-06-28 · [GitHub](https://github.com/langchain-ai/voice-sandwich-demo) · 组织维护
+⭐ 144 · TypeScript · 推送 2026-06-28 · [GitHub](https://github.com/langchain-ai/voice-sandwich-demo) · 组织维护
 
 **实时语音到语音 AI 管线演示：三明治店点单助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/voice-sandwich-demo 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 141 --> 144
-    line [142, 143, 143]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 141 --> 145
+    line [142, 143, 144]
 ```
 
-2026-11-01 142 → 2026-12-04 143（+1）
+2026-11-02 142 → 2026-12-05 144（+2）
 
 
 ---

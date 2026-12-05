@@ -1,6 +1,6 @@
 # lightning-uq-box/lightning-uq-box
 
-⭐ 233 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lightning-uq-box/lightning-uq-box) · [官网](https://lightning-uq-box.readthedocs.io/en/latest/) · 组织维护
+⭐ 233 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/lightning-uq-box/lightning-uq-box) · [官网](https://lightning-uq-box.readthedocs.io/en/latest/) · 组织维护
 
 **基于 PyTorch Lightning 的神经网络不确定性量化方法库**
 
@@ -45,12 +45,12 @@ PyTorch 库，提供多种神经网络不确定性量化（UQ）方法实现，�
 ```mermaid
 xychart-beta
     title "lightning-uq-box/lightning-uq-box 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-16", "2026-11-30", "2026-12-05"]
     y-axis "stars" 230 --> 234
     line [231, 232, 233, 233]
 ```
 
-2026-11-01 231 → 2026-12-04 233（+2）
+2026-11-02 231 → 2026-12-05 233（+2）
 
 
 ---

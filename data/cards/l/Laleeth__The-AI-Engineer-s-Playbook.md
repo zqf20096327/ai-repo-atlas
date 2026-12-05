@@ -1,6 +1,6 @@
 # Laleeth/The-AI-Engineer-s-Playbook
 
-⭐ 16 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Laleeth/The-AI-Engineer-s-Playbook) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Laleeth/The-AI-Engineer-s-Playbook) · 个人维护
 
 **面向生产 AI 系统工程岗位的面试准备与实操参考手册**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Laleeth/The-AI-Engineer-s-Playbook 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 12 --> 17
-    line [14, 13, 14, 15, 16, 16]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 12 --> 18
+    line [14, 13, 14, 15, 16, 17]
 ```
 
-2026-11-01 14 → 2026-12-04 16（+2）
+2026-11-02 14 → 2026-12-05 17（+3）
 
 
 ---

@@ -42,6 +42,18 @@
 > L41: **四个角色：** AstrBot 是身体（收发消息、跑定时任务）· DeepSeek 是大脑 · **dafeiyu-mcp 是手**（AI 主动调用的工具箱）· **看门狗 + 邮件门铃是自主神经**（不用 AI 的后台程序，
 > L92: 2. AstrBot 后台接模型（DeepSeek）、人格、QQ 官方机器人
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leonryuu29/cloud-server 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f4cd1828e84b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # directionally-local/autopilot
 
-⭐ 222 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/directionally-local/autopilot) · [官网](https://directionallylocal.com/autopilot) · 组织维护
+⭐ 222 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/directionally-local/autopilot) · [官网](https://directionallylocal.com/autopilot) · 组织维护
 
 **开源终端编码 Agent 与 SDK：自带密钥接 25+ 模型提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "directionally-local/autopilot 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-05"]
     y-axis "stars" 173 --> 226
     line [177, 194, 216, 217, 218, 220, 221, 220, 221, 220, 222, 222]
 ```
 
-2026-10-30 177 → 2026-12-04 222（+45）
+2026-10-31 177 → 2026-12-05 222（+45）
 
 
 ---

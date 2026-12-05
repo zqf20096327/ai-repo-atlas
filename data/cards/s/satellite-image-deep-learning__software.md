@@ -1,6 +1,6 @@
 # satellite-image-deep-learning/software
 
-⭐ 163 · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/satellite-image-deep-learning/software) · 个人维护
+⭐ 164 · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/satellite-image-deep-learning/software) · 个人维护
 
 **卫星与航空影像 ML 工具策展清单，按任务分类收录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "satellite-image-deep-learning/software 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 161 --> 164
-    line [162, 163, 163]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 161 --> 165
+    line [162, 163, 164]
 ```
 
-2026-11-01 162 → 2026-12-04 163（+1）
+2026-11-02 162 → 2026-12-05 164（+2）
 
 
 ---

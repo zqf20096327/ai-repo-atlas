@@ -46,12 +46,12 @@ Monorepo 包含两部分：Python 侧是 stellar-ai，基于 FastAPI 的服务�
 ```mermaid
 xychart-beta
     title "Primex-tech-Future/artificial-intelligence 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-03", "2026-12-05"]
     y-axis "stars" 11 --> 30
     line [12, 29, 29]
 ```
 
-2026-10-30 12 → 2026-12-04 29（+17）
+2026-10-31 12 → 2026-12-05 29（+17）
 
 
 ---

@@ -46,12 +46,12 @@ Go SDK 封装 TypeSafe Jev API：发送 yes/no、choice、score 三类问题，�
 ```mermaid
 xychart-beta
     title "mattn/go-jev 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-01 46 → 2026-12-04 46（+0）
+2026-11-02 46 → 2026-12-05 46（+0）
 
 
 ---

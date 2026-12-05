@@ -1,6 +1,6 @@
 # jaredhuling/oem
 
-⭐ 27 · C++ · 推送 2026-11-10 · [GitHub](https://github.com/jaredhuling/oem) · [官网](http://jaredhuling.org/oem) · 个人维护
+⭐ 27 · C++ · 推送 2026-12-04 · [GitHub](https://github.com/jaredhuling/oem) · [官网](http://jaredhuling.org/oem) · 个人维护
 
 **R 包：用 OEM 算法估计多种罚化线性模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaredhuling/oem 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-10", "2026-12-05"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-10 27 → 2026-12-04 27（+0）
+2026-11-10 27 → 2026-12-05 27（+0）
 
 
 ---

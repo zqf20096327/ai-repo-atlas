@@ -1,6 +1,6 @@
 # cubxxw/RemoteAI-Nomads
 
-⭐ 87 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cubxxw/RemoteAI-Nomads) · [官网](https://roamorrow.com/nomads) · 个人维护 · 中文 README
+⭐ 89 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cubxxw/RemoteAI-Nomads) · [官网](https://roamorrow.com/nomads) · 个人维护 · 中文 README
 
 **给中文远程工作者的数字游民城市选择指南网站**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cubxxw/RemoteAI-Nomads 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-25", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 83 --> 88
-    line [84, 85, 86, 87]
+    title "cubxxw/RemoteAI-Nomads 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 83 --> 90
+    line [84, 85, 86, 87, 89]
 ```
 
-2026-11-01 84 → 2026-12-04 87（+3）
+2026-11-02 84 → 2026-12-05 89（+5）
 
 
 ---

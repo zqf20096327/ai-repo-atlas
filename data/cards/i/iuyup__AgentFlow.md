@@ -1,6 +1,6 @@
 # iuyup/AgentFlow
 
-⭐ 78 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/iuyup/AgentFlow) · [官网](https://iuyup.github.io/AgentFlow/) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/iuyup/AgentFlow) · [官网](https://iuyup.github.io/AgentFlow/) · 个人维护 · 中文 README
 
 **基于 LangGraph 的多智能体协作设计模式参考集（10+ 模式）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iuyup/AgentFlow 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 77 --> 79
-    line [78, 78]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 77 --> 80
+    line [78, 79]
 ```
 
-2026-11-01 78 → 2026-12-04 78（+0）
+2026-11-02 78 → 2026-12-05 79（+1）
 
 
 ---

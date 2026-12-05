@@ -1,6 +1,6 @@
 # niracler/encore
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/niracler/encore) · [官网](https://encore.niracler.com) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/niracler/encore) · [官网](https://encore.niracler.com) · 个人维护 · 中文 README
 
 **回放 AI agent 会话的工具，类似 asciinema**
 
@@ -45,12 +45,12 @@ Encore 是一个 CLI 工具，把 Codex、Claude Code、Antigravity、WorkBuddy�
 ```mermaid
 xychart-beta
     title "niracler/encore 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 4（+0）
 
 
 ---

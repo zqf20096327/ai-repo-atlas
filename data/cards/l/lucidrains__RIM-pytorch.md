@@ -44,12 +44,12 @@ lucidrains 对 Goyal 等人（MILA）提出的 Recurrent Independent Mechanisms�
 ```mermaid
 xychart-beta
     title "lucidrains/RIM-pytorch 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 25 --> 28
     line [27, 26, 26]
 ```
 
-2026-11-01 27 → 2026-12-04 26（-1）
+2026-11-02 27 → 2026-12-05 26（-1）
 
 
 ---

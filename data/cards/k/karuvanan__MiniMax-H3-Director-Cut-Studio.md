@@ -1,6 +1,6 @@
 # karuvanan/MiniMax-H3-Director-Cut-Studio
 
-⭐ 161 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/karuvanan/MiniMax-H3-Director-Cut-Studio) · [官网](https://www.youtube.com/@imbiplazaASUS) · 个人维护 · 中文 README
+⭐ 162 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/karuvanan/MiniMax-H3-Director-Cut-Studio) · [官网](https://www.youtube.com/@imbiplazaASUS) · 个人维护 · 中文 README
 
 **面向 AI 视频创作者的本地导演工作台，生成 MiniMax H3 视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "karuvanan/MiniMax-H3-Director-Cut-Studio 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 146 --> 162
-    line [148, 149, 147, 153, 154, 155, 157, 158, 159, 160, 161, 161]
+    title "karuvanan/MiniMax-H3-Director-Cut-Studio 星数(近 11 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 146 --> 163
+    line [149, 147, 153, 154, 155, 157, 158, 159, 160, 161, 162]
 ```
 
-2026-11-01 148 → 2026-12-04 161（+13）
+2026-11-02 149 → 2026-12-05 162（+13）
 
 
 ---

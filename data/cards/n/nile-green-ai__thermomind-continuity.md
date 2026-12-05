@@ -1,6 +1,6 @@
 # nile-green-ai/thermomind-continuity
 
-⭐ 11 · JavaScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/nile-green-ai/thermomind-continuity) · [官网](https://bapxai.com) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/nile-green-ai/thermomind-continuity) · [官网](https://bapxai.com) · 个人维护
 
 **给 LLM 应用的跨会话持久记忆层 SDK**
 
@@ -45,12 +45,12 @@ thermomind-continuity 是一个包裹现有 LLM 客户端的记忆层 SDK：以 
 ```mermaid
 xychart-beta
     title "nile-green-ai/thermomind-continuity 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-01 11 → 2026-12-04 11（+0）
+2026-11-02 11 → 2026-12-05 12（+1）
 
 
 ---

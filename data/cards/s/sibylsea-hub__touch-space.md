@@ -1,6 +1,6 @@
 # sibylsea-hub/touch-space
 
-⭐ 124 · Swift · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/sibylsea-hub/touch-space) · 个人维护 · 中文 README
+⭐ 126 · Swift · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/sibylsea-hub/touch-space) · 个人维护 · 中文 README
 
 **让 AI 陪伴模型感知手机屏幕触摸的前端触摸记录库**
 
@@ -40,6 +40,18 @@
 > L18: ## 这件事要在前端里做
 > L46: 整个触摸功能（记录触摸、水纹和皮肤效果、震动、翻译）由 `translate.js` 和 `web/touch-surface.js` 提供，不依赖任何第三方库。最小的可运行示例是 `web/demo.html`：把仓库下载下来，
 > L121: |`translate.js`|翻译规则：把一批触摸翻译成一段话，有屏幕、上半身、下半身（成人向）三套说法。想修改说法、增加其他部位，修改这里的 `place()`|测试过|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sibylsea-hub/touch-space 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 123 --> 127
+    line [124, 126]
+```
+
+2026-12-04 124 → 2026-12-05 126（+2）
 
 
 ---

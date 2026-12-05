@@ -1,6 +1,6 @@
 # WassimTenachi/PhySO
 
-⭐ 1,979 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/WassimTenachi/PhySO) · [官网](https://physo.readthedocs.io/) · 个人维护
+⭐ 1,980 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/WassimTenachi/PhySO) · [官网](https://physo.readthedocs.io/) · 个人维护
 
 **物理符号优化库：用深度强化学习从数据推断解析物理定律**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "WassimTenachi/PhySO 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-29", "2026-12-04"]
+    title "WassimTenachi/PhySO 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-29", "2026-12-05"]
     y-axis "stars" 1977 --> 1982
-    line [1980, 1981, 1978, 1980, 1981, 1980, 1979, 1979]
+    line [1981, 1978, 1980, 1981, 1980, 1979, 1980]
 ```
 
-2026-11-01 1,980 → 2026-12-04 1,979（-1）
+2026-11-02 1,981 → 2026-12-05 1,980（-1）
 
 
 ---

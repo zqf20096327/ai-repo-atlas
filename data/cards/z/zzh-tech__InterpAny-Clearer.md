@@ -1,6 +1,6 @@
 # zzh-tech/InterpAny-Clearer
 
-⭐ 295 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/zzh-tech/InterpAny-Clearer) · [官网](https://zzh-tech.github.io/InterpAny-Clearer/) · 个人维护 · 中文 README
+⭐ 296 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/zzh-tech/InterpAny-Clearer) · [官网](https://zzh-tech.github.io/InterpAny-Clearer/) · 个人维护 · 中文 README
 
 **任意时刻清晰视频帧插值研究代码：距离索引解决速度歧义**
 
@@ -45,12 +45,12 @@ ECCV2024 Oral / TPAMI 论文的官方实现：针对视频帧插值中的速度�
 ```mermaid
 xychart-beta
     title "zzh-tech/InterpAny-Clearer 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 294 --> 297
-    line [296, 295, 295]
+    line [296, 295, 296]
 ```
 
-2026-11-01 296 → 2026-12-04 295（-1）
+2026-11-02 296 → 2026-12-05 296（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-magi-2
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/sandbase-lab/awesome-magi-2) · [官网](https://www.sandbase.ai/lab/ai-videos/magi-2) · 组织维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/sandbase-lab/awesome-magi-2) · [官网](https://www.sandbase.ai/lab/ai-videos/magi-2) · 组织维护 · 中文 README
 
 **MAGI-2 视频模型作品与提示词策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-magi-2 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-30", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-04 3（+0）
+2026-11-30 3 → 2026-12-05 3（+0）
 
 
 ---

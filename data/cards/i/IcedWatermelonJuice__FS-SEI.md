@@ -1,6 +1,6 @@
 # IcedWatermelonJuice/FS-SEI
 
-⭐ 24 · Python · 推送 2026-11-25 · [GitHub](https://github.com/IcedWatermelonJuice/FS-SEI) · 个人维护
+⭐ 24 · Python · 推送 2026-12-04 · [GitHub](https://github.com/IcedWatermelonJuice/FS-SEI) · 个人维护
 
 **面向 6G 安全的少样本特定辐射源识别方法（PyTorch）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "IcedWatermelonJuice/FS-SEI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-26", "2026-12-05"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-26 24 → 2026-12-04 24（+0）
+2026-11-26 24 → 2026-12-05 24（+0）
 
 
 ---

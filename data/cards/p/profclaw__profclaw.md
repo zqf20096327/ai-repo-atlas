@@ -1,6 +1,6 @@
 # profclaw/profclaw
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-10-05 · [GitHub](https://github.com/profclaw/profclaw) · [官网](https://profclaw.ai) · 组织维护
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-10-05 · [GitHub](https://github.com/profclaw/profclaw) · [官网](https://profclaw.ai) · 组织维护
 
 **开发者自托管的 AI agent 引擎：35 家 LLM、22 个聊天渠道**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "profclaw/profclaw 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-01 16 → 2026-12-04 17（+1）
+2026-11-02 16 → 2026-12-05 18（+2）
 
 
 ---

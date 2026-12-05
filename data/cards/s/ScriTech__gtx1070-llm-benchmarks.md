@@ -1,6 +1,6 @@
 # ScriTech/gtx1070-llm-benchmarks
 
-⭐ 3 · HTML · CC-BY-4.0 · 推送 2026-10-30 · [GitHub](https://github.com/ScriTech/gtx1070-llm-benchmarks) · 个人维护
+⭐ 4 · HTML · CC-BY-4.0 · 推送 2026-10-30 · [GitHub](https://github.com/ScriTech/gtx1070-llm-benchmarks) · 个人维护
 
 **双 GTX 1070 上本地 LLM 的质量/速度/长上下文基准数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ScriTech/gtx1070-llm-benchmarks 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-08", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-08 3 → 2026-12-04 3（+0）
+2026-11-08 3 → 2026-12-05 4（+1）
 
 
 ---

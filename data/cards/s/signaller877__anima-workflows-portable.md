@@ -1,6 +1,6 @@
 # signaller877/anima-workflows-portable
 
-⭐ 67 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/signaller877/anima-workflows-portable) · [官网](https://terrasphere.com.ng/binary.php?key=anima-workflows-portable) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 便携版整合包：开箱即用的本地 AI 图像生成工作流环境**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

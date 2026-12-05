@@ -1,6 +1,6 @@
 # Coff0xc/AutoRedTeam-Orchestrator
 
-⭐ 273 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Coff0xc/AutoRedTeam-Orchestrator) · [官网](https://github.com/Coff0xc/AutoRedTeam-Orchestrator/releases/tag/v4.1.0) · 个人维护
+⭐ 274 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Coff0xc/AutoRedTeam-Orchestrator) · [官网](https://github.com/Coff0xc/AutoRedTeam-Orchestrator/releases/tag/v4.1.0) · 个人维护
 
 **给安全人员做本地 MCP/AI 攻击面审计与授权测试取证的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Coff0xc/AutoRedTeam-Orchestrator 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 266 --> 274
-    line [268, 267, 269, 270, 271, 272, 273, 272, 273, 273]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 266 --> 275
+    line [268, 267, 269, 270, 271, 272, 273, 272, 273, 274]
 ```
 
-2026-11-01 268 → 2026-12-04 273（+5）
+2026-11-02 268 → 2026-12-05 274（+6）
 
 
 ---

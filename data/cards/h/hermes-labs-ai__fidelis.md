@@ -1,6 +1,6 @@
 # hermes-labs-ai/fidelis
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/hermes-labs-ai/fidelis) · [官网](https://hermes-labs.ai) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hermes-labs-ai/fidelis) · [官网](https://hermes-labs.ai) · 组织维护
 
 **本地优先的 agent 记忆存储与检索库，默认逐字返回原文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hermes-labs-ai/fidelis 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 23 --> 26
     line [25, 24, 25, 25]
 ```
 
-2026-11-01 25 → 2026-12-04 25（+0）
+2026-11-02 25 → 2026-12-05 25（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gustavomoers/E2E-CARLA-ReinforcementLearning-PPO 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-11", "2026-12-05"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-01 45 → 2026-12-04 46（+1）
+2026-11-02 45 → 2026-12-05 46（+1）
 
 
 ---

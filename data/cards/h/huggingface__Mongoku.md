@@ -1,16 +1,16 @@
 # huggingface/Mongoku
 
-⭐ 1,427 · Svelte · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
+⭐ 1,427 · Svelte · MIT · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
 
-**基于浏览器的 MongoDB Web 管理客户端**
+**团队自托管的 MongoDB 网页图形客户端**
 
-Mongoku 是一个用 TypeScript/Node.js/SvelteKit 构建的 MongoDB Web 客户端，支持在浏览器中直接查询数据，可本地或远程部署给个人或团队使用。据 README，Hugging Face 在 1TB+ 集群上使用它，支持 sort/skip/limit 操作，并提供文档间映射以方便导航数据库。提供 npm 全局安装与 Docker 镜像两种方式，针对 MongoDB < 4.2 与 AWS DocumentDB < 5.0 提供 compat 兼容版本。
+基于 TypeScript/Node.js/SvelteKit 构建的 MongoDB 网页客户端，可在浏览器中直接查询数据，支持本地或远程部署供团队共用。提供 npm 全局安装与 Docker 镜像两种部署方式，通过环境变量配置默认连接主机与反向代理子路径。针对旧版 MongoDB（<4.2）与 AWS DocumentDB（<5.0）提供 compat 标签的旧驱动版本。README 未提及 AI 相关功能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ Mongoku 是一个用 TypeScript/Node.js/SvelteKit 构建的 MongoDB Web 客户�
 
 ## 能力要点
 
-- 浏览器端直接查询 MongoDB 数据
-- 支持 sort/skip/limit 等操作与文档间映射导航
+- 浏览器中直接查询 MongoDB 数据，支持本地或任意主机自托管
 - npm 全局安装与 Docker 镜像两种部署方式
-- compat 版本兼容旧版 MongoDB（<4.2）与 AWS DocumentDB（<5.0）
+- 为旧版 MongoDB/DocumentDB 提供 compat 旧驱动版本
+- 支持文档间映射导航
 
 ## 适用场景
 
-- 在浏览器中查看与查询 MongoDB 数据库
-- 为团队部署一个共享的数据库管理界面
-- 管理旧版 MongoDB 或 AWS DocumentDB 实例
+- 给团队部署一个网页版 MongoDB 数据查看与查询工具
+- 在本地快速浏览和查询自己的 MongoDB 数据库
+- 连接旧版 MongoDB 或 AWS DocumentDB 时使用 compat 版本
 
 ## 场景标签
 
- · 领域:数据库管理工具
+ · 领域:数据库/开发工具
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ Mongoku 是一个用 TypeScript/Node.js/SvelteKit 构建的 MongoDB Web 客户�
 ```mermaid
 xychart-beta
     title "huggingface/Mongoku 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-29", "2026-12-05"]
     y-axis "stars" 1426 --> 1430
     line [1428, 1427, 1428, 1429, 1428, 1427, 1427]
 ```
 
-2026-11-01 1,428 → 2026-12-04 1,427（-1）
+2026-11-02 1,428 → 2026-12-05 1,427（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `0f5e924ed21d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `af4b67e2d71d` · [字段定义](../../DATASET.md)*

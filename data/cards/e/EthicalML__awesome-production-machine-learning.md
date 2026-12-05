@@ -1,10 +1,10 @@
 # EthicalML/awesome-production-machine-learning
 
-⭐ 21,134 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/EthicalML/awesome-production-machine-learning) · [官网](https://ethicalml.github.io/awesome-production-machine-learning) · 组织维护
+⭐ 21,135 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EthicalML/awesome-production-machine-learning) · [官网](https://ethicalml.github.io/awesome-production-machine-learning) · 组织维护
 
-**生产级机器学习开源库策展清单，供部署运维选型**
+**生产级机器学习开源工具策展清单，覆盖部署监控与扩展**
 
-由 EthicalML 维护的 awesome 类清单，收录用于部署、监控、版本管理、扩展与保障生产机器学习的开源库。内容按 20 余个类别组织，涵盖 AutoML、计算与通信优化、部署与服务、评估监控、可解释性与公平性、特征存储、模型与实验管理等；提供页内快速导航与搜索工具包，通过 GitHub releases 每月汇总新增条目，另配套 10 分钟概述视频与机器学习工程师 newsletter，并维护姊妹 GenAI 清单。
+按月更新的 MLOps 开源库清单，收录可用于部署、监控、版本管理、扩展与加固生产机器学习的工具，并附搜索工具包辅助浏览。条目按 AutoML、计算与通信优化、部署与服务、可解释性与公平性等 20 余个分类组织，覆盖从超参优化（Optuna、Katib）到训练加速（DeepSpeed、FlashAttention）与推理优化（TensorRT、FlashInfer）等环节。通过 GitHub releases 获取每月新增条目摘要，另有配套的 Awesome Production GenAI 清单与 10 分钟视频概述。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 按 20+ 类别组织的生产 ML 开源库清单（AutoML、部署服务、监控、可解释性等）
-- 提供搜索工具包帮助导航工具链
-- 通过 GitHub releases 每月汇总新增库
-- 配套 MLOps 概述视频与每周 newsletter
+- 按 20+ 个 MLOps 分类组织的开源库策展清单
+- 每月通过 GitHub releases 发布新增条目摘要
+- 提供搜索工具包辅助浏览工具链
+- 配套 Awesome Production GenAI 清单与视频概述
 
 ## 适用场景
 
-- 为模型上线挑选部署、监控、版本管理工具
-- 按类别查找生产级 ML 开源库
-- 跟踪每月新增的生产机器学习库
+- 为生产机器学习系统选型部署、监控与版本管理工具
+- 查找 AutoML、分布式训练或推理加速类开源库
+- 跟踪 MLOps 工具生态的每月新增动态
 
 ## 场景标签
 
@@ -44,22 +44,21 @@
 
 ## 证据(README 行号)
 
+> L4: # Awesome Production Machine Learning
 > L6: This repository contains a curated list of awesome open source libraries that will help you deploy, monitor, version
-> L10: Additionally, we provide a search toolkit that helps you quickly navigate through the toolchain.
-> L58: ## AutoML
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EthicalML/awesome-production-machine-learning 星数(近 22 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 21020 --> 21144
-    line [21064, 21062, 21030, 21080, 21092, 21096, 21098, 21099, 21102, 21103, 21110, 21113, 21114, 21121, 21124, 21126, 21127, 21129, 21127, 21129, 21131, 21134]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 21020 --> 21145
+    line [21062, 21030, 21080, 21092, 21096, 21098, 21099, 21102, 21103, 21110, 21113, 21114, 21121, 21124, 21126, 21127, 21129, 21127, 21129, 21131, 21134, 21135]
 ```
 
-2026-11-01 21,064 → 2026-12-04 21,134（+70）
+2026-11-02 21,062 → 2026-12-05 21,135（+73）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `47e731e853aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d5ab1b872937` · [字段定义](../../DATASET.md)*

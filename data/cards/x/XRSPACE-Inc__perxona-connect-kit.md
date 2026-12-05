@@ -1,6 +1,6 @@
 # XRSPACE-Inc/perxona-connect-kit
 
-⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护 · 中文 README
+⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护 · 中文 README
 
 **给 Web 应用加可对话 3D AI 头像的 SDK 与示例库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "XRSPACE-Inc/perxona-connect-kit 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-29", "2026-12-05"]
     y-axis "stars" 65 --> 74
     line [69, 66, 70, 71, 72, 73, 73]
 ```
 
-2026-11-01 69 → 2026-12-04 73（+4）
+2026-11-02 69 → 2026-12-05 73（+4）
 
 
 ---

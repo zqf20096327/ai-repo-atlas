@@ -1,6 +1,6 @@
 # Joydivisor/Folio
 
-⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/Joydivisor/Folio) · [官网](https://getfolio.pages.dev/) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/Joydivisor/Folio) · [官网](https://getfolio.pages.dev/) · 个人维护 · 中文 README
 
 **本地优先的文献阅读工作台：批注笔记与 AI 交互图示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Joydivisor/Folio 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-04"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-16", "2026-12-05"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-16 5 → 2026-12-04 5（+0）
+2026-11-16 5 → 2026-12-05 6（+1）
 
 
 ---

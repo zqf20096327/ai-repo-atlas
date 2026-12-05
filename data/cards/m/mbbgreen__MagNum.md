@@ -40,6 +40,18 @@
 > L4:  Autonomous Software Engineering Workspace & AI Coding Agent
 > L13:  MagNum is a high-performance, local-first autonomous software engineering workspace built with Tauri v2, Rust, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mbbgreen/MagNum 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-04 5 → 2026-12-05 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d1ef2241a330` · [字段定义](../../DATASET.md)*

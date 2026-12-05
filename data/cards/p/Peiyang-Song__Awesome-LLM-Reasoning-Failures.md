@@ -1,6 +1,6 @@
 # Peiyang-Song/Awesome-LLM-Reasoning-Failures
 
-⭐ 225 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Peiyang-Song/Awesome-LLM-Reasoning-Failures) · 个人维护
+⭐ 226 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Peiyang-Song/Awesome-LLM-Reasoning-Failures) · 个人维护
 
 **LLM 推理失败研究论文策展清单（配套 TMLR 综述）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Peiyang-Song/Awesome-LLM-Reasoning-Failures 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 222 --> 226
-    line [224, 223, 224, 223, 224, 225]
+    title "Peiyang-Song/Awesome-LLM-Reasoning-Failures 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 222 --> 227
+    line [224, 223, 224, 223, 224, 225, 226]
 ```
 
-2026-11-01 224 → 2026-12-04 225（+1）
+2026-11-02 224 → 2026-12-05 226（+2）
 
 
 ---

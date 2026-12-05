@@ -1,6 +1,6 @@
 # kamathhrishi/finance-agent
 
-⭐ 152 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/kamathhrishi/finance-agent) · [官网](https://www.stratalens.ai) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/kamathhrishi/finance-agent) · [官网](https://www.stratalens.ai) · 个人维护
 
 **面向公众公司 SEC 文件的问答研究平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kamathhrishi/finance-agent 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-12-04"]
+    title "kamathhrishi/finance-agent 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-12-04", "2026-12-05"]
     y-axis "stars" 144 --> 153
-    line [147, 145, 149, 150, 151, 152]
+    line [147, 145, 149, 150, 151, 152, 151]
 ```
 
-2026-11-01 147 → 2026-12-04 152（+5）
+2026-11-02 147 → 2026-12-05 151（+4）
 
 
 ---

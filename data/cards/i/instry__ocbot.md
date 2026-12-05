@@ -1,6 +1,6 @@
 # instry/ocbot
 
-⭐ 344 · TypeScript · NOASSERTION · 推送 2026-04-01 · [GitHub](https://github.com/instry/ocbot) · 个人维护 · 中文 README
+⭐ 345 · TypeScript · NOASSERTION · 推送 2026-04-01 · [GitHub](https://github.com/instry/ocbot) · 个人维护 · 中文 README
 
 **内嵌 OpenClaw 运行时的 AI 原生浏览器，面向 Web4 代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "instry/ocbot 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-21", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-21", "2026-11-26", "2026-12-05"]
     y-axis "stars" 341 --> 346
-    line [342, 343, 345, 344, 344]
+    line [342, 343, 345, 344, 345]
 ```
 
-2026-11-01 342 → 2026-12-04 344（+2）
+2026-11-02 342 → 2026-12-05 345（+3）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DURGESH716/Fake-Instagram-Profile-Detection 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "DURGESH716/Fake-Instagram-Profile-Detection 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 51 --> 54
-    line [53, 52]
+    line [53, 52, 52]
 ```
 
-2026-11-01 53 → 2026-12-04 52（-1）
+2026-11-02 53 → 2026-12-05 52（-1）
 
 
 ---

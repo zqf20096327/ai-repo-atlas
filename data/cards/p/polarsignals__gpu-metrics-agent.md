@@ -1,6 +1,6 @@
 # polarsignals/gpu-metrics-agent
 
-⭐ 28 · Go · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/polarsignals/gpu-metrics-agent) · [官网](https://www.polarsignals.com/use-cases/gpu-profiling) · 组织维护
+⭐ 28 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/polarsignals/gpu-metrics-agent) · [官网](https://www.polarsignals.com/use-cases/gpu-profiling) · 组织维护
 
 **采集 NVIDIA GPU 指标并经 OpenTelemetry 导出的监控代理**
 
@@ -44,12 +44,12 @@ Polar Signals 开发的 GPU 可观测性代理：通过 NVML 采集 GPU 计算�
 ```mermaid
 xychart-beta
     title "polarsignals/gpu-metrics-agent 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-01 28 → 2026-12-04 28（+0）
+2026-11-02 28 → 2026-12-05 28（+0）
 
 
 ---

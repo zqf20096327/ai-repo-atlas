@@ -1,6 +1,6 @@
 # LatentPort/latentport
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
 
 **让 LLM 推理内部状态可编程：迁移、压缩、分叉上下文**
 
@@ -47,12 +47,12 @@ Python 运行时库，将模型推理状态（KV/循环记忆/位置）变为可
 ```mermaid
 xychart-beta
     title "LatentPort/latentport 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05"]
     y-axis "stars" 9 --> 15
     line [10, 12, 13, 12, 13, 14, 14]
 ```
 
-2026-11-14 10 → 2026-12-04 14（+4）
+2026-11-14 10 → 2026-12-05 14（+4）
 
 
 ---

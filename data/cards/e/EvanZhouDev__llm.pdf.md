@@ -1,6 +1,6 @@
 # EvanZhouDev/llm.pdf
 
-⭐ 879 · Python · 推送 2026-09-13 · [GitHub](https://github.com/EvanZhouDev/llm.pdf) · [官网](http://evanzhoudev.github.io/llm.pdf) · 个人维护
+⭐ 880 · Python · 推送 2026-09-13 · [GitHub](https://github.com/EvanZhouDev/llm.pdf) · [官网](http://evanzhoudev.github.io/llm.pdf) · 个人维护
 
 **在 PDF 文件内运行 LLM 推理的概念验证项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EvanZhouDev/llm.pdf 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 868 --> 880
-    line [871, 869, 877, 878, 877, 878, 879, 879]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 868 --> 881
+    line [871, 869, 877, 878, 877, 878, 879, 880]
 ```
 
-2026-11-01 871 → 2026-12-04 879（+8）
+2026-11-02 871 → 2026-12-05 880（+9）
 
 
 ---

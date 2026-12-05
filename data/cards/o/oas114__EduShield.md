@@ -1,6 +1,6 @@
 # oas114/EduShield
 
-⭐ 11 · HTML · MIT · 推送 2026-08-31 · [GitHub](https://github.com/oas114/EduShield) · [官网](https://oasgrow.com/EduShield/) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-08-31 · [GitHub](https://github.com/oas114/EduShield) · [官网](https://oasgrow.com/EduShield/) · 个人维护 · 中文 README
 
 **台灣教育場域專用的純前端個資去識別化與還原工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oas114/EduShield 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-01 11 → 2026-12-04 11（+0）
+2026-11-02 11 → 2026-12-05 12（+1）
 
 
 ---

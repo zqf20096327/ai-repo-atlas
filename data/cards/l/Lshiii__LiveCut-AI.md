@@ -1,6 +1,6 @@
 # Lshiii/LiveCut-AI
 
-⭐ 11 · Python · 推送 2026-12-02 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
+⭐ 21 · Python · 推送 2026-12-04 · [GitHub](https://github.com/Lshiii/LiveCut-AI) · [官网](https://lshiii.github.io/LiveCut-AI/start.html) · 个人维护 · 中文 README
 
 **面向长视频剪辑者：一句话找片段并核对依据后导出 MP4/字幕/OTIO**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lshiii/LiveCut-AI 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 12
-    line [3, 11]
+    title "Lshiii/LiveCut-AI 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 22
+    line [3, 11, 21]
 ```
 
-2026-12-03 3 → 2026-12-04 11（+8）
+2026-12-03 3 → 2026-12-05 21（+18）
 
 
 ---

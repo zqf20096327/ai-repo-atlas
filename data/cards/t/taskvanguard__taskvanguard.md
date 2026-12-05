@@ -1,6 +1,6 @@
 # taskvanguard/taskvanguard
 
-⭐ 46 · Go · AGPL-3.0 · 推送 2026-02-07 · [GitHub](https://github.com/taskvanguard/taskvanguard) · 个人维护
+⭐ 45 · Go · AGPL-3.0 · 推送 2026-02-07 · [GitHub](https://github.com/taskvanguard/taskvanguard) · 个人维护
 
 **TaskWarrior 的 LLM 增强命令行包装器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taskvanguard/taskvanguard 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-23", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-23", "2026-12-05"]
     y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    line [45, 46, 45]
 ```
 
-2026-11-01 45 → 2026-12-04 46（+1）
+2026-11-02 45 → 2026-12-05 45（+0）
 
 
 ---

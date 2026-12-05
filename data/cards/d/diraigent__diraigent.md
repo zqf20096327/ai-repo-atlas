@@ -1,6 +1,6 @@
 # diraigent/diraigent
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/diraigent/diraigent) · [官网](https://www.diraigent.com) · 组织维护
+⭐ 23 · Rust · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/diraigent/diraigent) · [官网](https://www.diraigent.com) · 组织维护
 
 **自托管 AI 辅助软件开发协调平台：目标分解与代理执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "diraigent/diraigent 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-28", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 19 --> 23
-    line [21, 20, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 19 --> 24
+    line [21, 20, 21, 22, 23]
 ```
 
-2026-11-01 21 → 2026-12-04 22（+1）
+2026-11-02 21 → 2026-12-05 23（+2）
 
 
 ---

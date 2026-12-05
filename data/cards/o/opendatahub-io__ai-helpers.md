@@ -1,6 +1,6 @@
 # opendatahub-io/ai-helpers
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/opendatahub-io/ai-helpers) · [官网](https://opendatahub-io.github.io/ai-helpers/) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/opendatahub-io/ai-helpers) · [官网](https://opendatahub-io.github.io/ai-helpers/) · 组织维护
 
 **面向 Claude Code/Codex/Cursor 等 AI 编码工具的技能与插件集合**
 
@@ -46,12 +46,12 @@ OpenDataHub 维护的协作仓库，收录按领域组织的 AI 插件（Skills�
 ```mermaid
 xychart-beta
     title "opendatahub-io/ai-helpers 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-01 39 → 2026-12-04 40（+1）
+2026-11-02 39 → 2026-12-05 40（+1）
 
 
 ---

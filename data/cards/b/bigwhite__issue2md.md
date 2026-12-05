@@ -1,6 +1,6 @@
 # bigwhite/issue2md
 
-⭐ 63 · Go · Apache-2.0 · 推送 2026-07-01 · [GitHub](https://github.com/bigwhite/issue2md) · [官网](https://issue2md.tonybai.com) · 个人维护 · 中文 README
+⭐ 64 · Go · Apache-2.0 · 推送 2026-07-01 · [GitHub](https://github.com/bigwhite/issue2md) · [官网](https://issue2md.tonybai.com) · 个人维护 · 中文 README
 
 **将 GitHub issue/讨论/PR 转为 Markdown 的 CLI 与 Web 工具**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "bigwhite/issue2md 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03", "2026-12-04"]
+    title "bigwhite/issue2md 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 58 --> 65
-    line [61, 59, 62, 63, 64, 63]
+    line [61, 59, 62, 63, 64, 63, 64]
 ```
 
-2026-11-01 61 → 2026-12-04 63（+2）
+2026-11-02 61 → 2026-12-05 64（+3）
 
 
 ---

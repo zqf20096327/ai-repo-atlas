@@ -1,6 +1,6 @@
 # nagisanzenin/freshness-protocol
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nagisanzenin/freshness-protocol) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nagisanzenin/freshness-protocol) · 个人维护
 
 **面向编码 agent 的时效性校验协议与基准**
 
@@ -40,6 +40,18 @@
 > L4: A model-agnostic, rot-proof temporal verification protocol & Agent Skill for any LLM and coding harness.
 > L43: Not every fact deserves a live lookup. `FRESHNESS-PROTOCOL` decouples **how fast truth decays** (`V0–V4`) from **pr
 > L94: |**Manual Agent Skill**|Copy `skills/freshness-protocol/` into `.agents/skills/freshness-protocol` or `~/.agents/sk
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nagisanzenin/freshness-protocol 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-04 3 → 2026-12-05 7（+4）
 
 
 ---

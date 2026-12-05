@@ -1,6 +1,6 @@
 # jorshali/developers-guide-to-ai
 
-⭐ 112 · Python · 推送 2026-09-10 · [GitHub](https://github.com/jorshali/developers-guide-to-ai) · [官网](https://developersguide.ai) · 个人维护
+⭐ 113 · Python · 推送 2026-09-10 · [GitHub](https://github.com/jorshali/developers-guide-to-ai) · [官网](https://developersguide.ai) · 个人维护
 
 **AI 开发实战书籍《The Developer's Guide to AI》配套示例代码仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jorshali/developers-guide-to-ai 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 106 --> 113
-    line [108, 107, 110, 111, 112, 112]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 106 --> 114
+    line [108, 107, 110, 111, 112, 113]
 ```
 
-2026-11-01 108 → 2026-12-04 112（+4）
+2026-11-02 108 → 2026-12-05 113（+5）
 
 
 ---

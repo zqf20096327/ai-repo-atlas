@@ -1,6 +1,6 @@
 # deepmemteam/deepmem
 
-⭐ 114 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/deepmemteam/deepmem) · [官网](https://deepmem.dev) · 组织维护 · 中文 README
+⭐ 113 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/deepmemteam/deepmem) · [官网](https://deepmem.dev) · 组织维护 · 中文 README
 
 **给 AI agent 开发者的自托管长期记忆层，兼容 Mem0 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepmemteam/deepmem 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 113 --> 115
-    line [114, 114]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 112 --> 115
+    line [114, 113]
 ```
 
-2026-11-01 114 → 2026-12-04 114（+0）
+2026-11-02 114 → 2026-12-05 113（-1）
 
 
 ---

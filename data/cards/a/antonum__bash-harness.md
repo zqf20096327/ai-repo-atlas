@@ -1,6 +1,6 @@
 # antonum/bash-harness
 
-⭐ 4 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/antonum/bash-harness) · [官网](https://dev.to/antonum/minimalistic-ai-harness-in-62-lines-of-bash-script-170m) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 bash/curl/jq 构建 AI 编码 agent 的分步教程**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

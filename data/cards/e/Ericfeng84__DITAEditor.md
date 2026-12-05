@@ -1,6 +1,6 @@
 # Ericfeng84/DITAEditor
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Ericfeng84/DITAEditor) · [官网](https://ericfeng84.github.io/DITAEditor/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ericfeng84/DITAEditor) · [官网](https://ericfeng84.github.io/DITAEditor/) · 个人维护 · 中文 README
 
 **面向技术文档团队的 Web DITA 1.3 结构化写作工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ericfeng84/DITAEditor 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-27 3 → 2026-12-04 4（+1）
+2026-11-27 3 → 2026-12-05 4（+1）
 
 
 ---

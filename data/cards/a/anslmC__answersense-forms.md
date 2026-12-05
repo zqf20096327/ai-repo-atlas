@@ -40,6 +40,18 @@ Chromium 浏览器扩展，对支持的 Google Forms 页面逐页工作：发现
 > L3: AnswerSense: Forms is a Chromium browser extension that helps answer supported Google Forms pages with AI. It works 
 > L7: AnswerSense currently supports Google Gemini and NVIDIA. Gemini is the easiest recommended starting point. The avail
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anslmC/answersense-forms 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f5fcf7287983` · [字段定义](../../DATASET.md)*

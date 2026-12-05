@@ -1,6 +1,6 @@
 # CrestApps/CrestApps.OrchardCore
 
-⭐ 32 · C# · 推送 2026-12-03 · [GitHub](https://github.com/CrestApps/CrestApps.OrchardCore) · [官网](https://orchardcore.crestapps.com/) · 组织维护
+⭐ 32 · C# · 推送 2026-12-04 · [GitHub](https://github.com/CrestApps/CrestApps.OrchardCore) · [官网](https://orchardcore.crestapps.com/) · 组织维护
 
 **面向 Orchard Core 的企业级模块套件，含 AI、CRM、呼叫中心等**
 
@@ -45,12 +45,12 @@ CrestApps.OrchardCore 是扩展 Orchard Core CMS 框架的模块与扩展集合�
 ```mermaid
 xychart-beta
     title "CrestApps/CrestApps.OrchardCore 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 30 --> 33
     line [32, 31, 32, 32]
 ```
 
-2026-11-01 32 → 2026-12-04 32（+0）
+2026-11-02 32 → 2026-12-05 32（+0）
 
 
 ---

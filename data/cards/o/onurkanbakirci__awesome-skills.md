@@ -43,12 +43,12 @@ Agent Skills Project 是一个 Web 应用（openskills.space），用于从 Anth
 ```mermaid
 xychart-beta
     title "onurkanbakirci/awesome-skills 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-01 14 → 2026-12-04 14（+0）
+2026-11-02 14 → 2026-12-05 14（+0）
 
 
 ---

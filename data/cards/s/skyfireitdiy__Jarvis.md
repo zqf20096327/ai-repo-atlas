@@ -1,6 +1,6 @@
 # skyfireitdiy/Jarvis
 
-⭐ 155 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/skyfireitdiy/Jarvis) · 组织维护 · 中文 README
+⭐ 155 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/skyfireitdiy/Jarvis) · 组织维护 · 中文 README
 
 **面向开发者的本地协作式多 Agent AI 开发平台**
 
@@ -47,12 +47,12 @@ Jarvis 是以 CLI、Web 网关和 Python SDK 三种方式访问的协作式 AI �
 ```mermaid
 xychart-beta
     title "skyfireitdiy/Jarvis 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
     y-axis "stars" 150 --> 156
     line [154, 151, 154, 155, 155]
 ```
 
-2026-11-01 154 → 2026-12-04 155（+1）
+2026-11-02 154 → 2026-12-05 155（+1）
 
 
 ---

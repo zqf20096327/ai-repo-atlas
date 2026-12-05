@@ -45,12 +45,12 @@ TGANv2 的官方实现仓库，对应论文《Train Sparsely, Generate Densely: 
 ```mermaid
 xychart-beta
     title "pfnet-research/tgan2 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-01 82 → 2026-12-04 82（+0）
+2026-11-02 82 → 2026-12-05 82（+0）
 
 
 ---

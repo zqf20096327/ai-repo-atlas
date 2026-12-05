@@ -1,6 +1,6 @@
 # psinetron/echoes-vault-opencode
 
-⭐ 159 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/psinetron/echoes-vault-opencode) · [官网](https://www.npmjs.com/package/echoes-vault-opencode) · 个人维护
+⭐ 160 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/psinetron/echoes-vault-opencode) · [官网](https://www.npmjs.com/package/echoes-vault-opencode) · 个人维护
 
 **OpenCode 插件：为 agent 提供跨会话的项目本地 Markdown 记忆库**
 
@@ -45,12 +45,12 @@ EchoesVault 的 OpenCode 适配器：将架构决策、验证过的修复、每�
 ```mermaid
 xychart-beta
     title "psinetron/echoes-vault-opencode 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 157 --> 160
-    line [159, 158, 159, 159]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 157 --> 161
+    line [159, 158, 159, 160]
 ```
 
-2026-11-01 159 → 2026-12-04 159（+0）
+2026-11-02 159 → 2026-12-05 160（+1）
 
 
 ---

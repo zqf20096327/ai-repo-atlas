@@ -1,6 +1,6 @@
 # aryanap07/MammoCare
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-10-23 · [GitHub](https://github.com/aryanap07/MammoCare) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **乳腺癌组织病理图像分类的可复现研究工作流（教学原型）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

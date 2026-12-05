@@ -1,6 +1,6 @@
 # NVIDIA/structured-data-models-client
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/structured-data-models-client) · [官网](https://github.com/NVIDIA/structured-data-models-client) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/structured-data-models-client) · [官网](https://github.com/NVIDIA/structured-data-models-client) · 组织维护
 
 **面向 NVIDIA 表格/关系型基础模型的预测查询 Python 客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/structured-data-models-client 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 6 --> 17
-    line [7, 8, 10, 11, 12, 13, 14, 16, 16]
+    title "NVIDIA/structured-data-models-client 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 7 --> 17
+    line [8, 10, 11, 12, 13, 14, 16, 16]
 ```
 
-2026-10-30 7 → 2026-12-04 16（+9）
+2026-10-31 8 → 2026-12-05 16（+8）
 
 
 ---

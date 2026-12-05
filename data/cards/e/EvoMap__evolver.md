@@ -1,10 +1,10 @@
 # EvoMap/evolver
 
-⭐ 8,753 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/EvoMap/evolver) · [官网](https://evomap.ai) · 组织维护 · 中文 README
+⭐ 8,755 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/EvoMap/evolver) · [官网](https://evomap.ai) · 组织维护 · 中文 README
 
-**AI agent 自演化引擎：以 GEP 协议生成可审计的演化提示**
+**给 AI agent 提供可审计自进化能力的引擎**
 
-基于 GEP 协议的 agent 自演化引擎，面向需要维护大量 agent 提示词与日志的团队。每个演化周期扫描 memory/ 目录的运行日志与错误信号，从内置 Gene/Capsule 资产池选择匹配项，向 stdout 输出协议约束的 GEP 提示词，并写入 EvolutionEvent 供审计。它不自动修改源码、不执行任意 shell 命令、核心功能离线可用。通过 npm 全局安装，以 CLI 在 git 仓库内运行，支持 setup-hooks 接入 Cursor/Claude Code/Codex/Kiro/opencode 等运行时；README 声明未来版本将从完全开源转为 source-available。
+基于 GEP 协议的 agent 自进化引擎：每个周期扫描项目 memory/ 目录的运行日志与信号，从内置 Gene/Capsule 资产池选出匹配条目，生成协议约束的 GEP prompt 输出到 stdout，并写入 EvolutionEvent 供审计。本体是 prompt 生成器，不修改源码、不执行命令；通过 setup-hooks 接入 Cursor、Claude Code、Codex、Kiro、opencode、OpenClaw 等运行时。经 npm 全局安装，需 Node.js ≥22.12 与 git 仓库环境，核心功能完全离线运行；连接 EvoMap 网络为可选项。
 
 ## 筛选速览
 
@@ -16,42 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 扫描 memory/ 日志并从本地 GEP 资产池选择 Gene/Capsule 生成提示词
-- 写入可审计的 EvolutionEvent，演化由显式 Mutation 对象门控
-- setup-hooks 一键接入 Cursor / Claude Code / Codex / Kiro / opencode
-- 核心功能离线运行，不自动编辑源码、不执行任意 shell 命令
+- 扫描 memory/ 日志并从本地 GEP 资产池生成协议约束的 prompt
+- 每次运行写入 EvolutionEvent，提供审计轨迹
+- setup-hooks 一条命令接入 6 个 agent 运行时（Cursor/Claude Code/Codex/Kiro/opencode/OpenClaw）
+- 核心功能离线运行，git 用于回滚与影响范围计算
 
 ## 适用场景
 
-- 团队在大规模 agent 提示词与日志上做可追溯的迭代演化
-- 把临时的提示词调整变成可复用的 Gene/Capsule 演化资产
-- 在多个 agent 运行时（Cursor/Claude Code 等）中挂载演化循环
+- 把零散的 prompt 调整沉淀为可审计、可复用的进化资产
+- 在 git 项目中周期性运行进化循环，累积经验到 Gene
+- 给现有 agent 运行时挂接自动进化 hook
 
 ## 场景标签
 
-`Agent 框架` `提示工程` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: - **What it is**: A GEP-powered self-evolution engine for AI agents.
-> L178: **Evolver is a prompt generator, not a code patcher.** Each evolution cycle:
+> L45: - **What it is**: A GEP-powered self-evolution engine for AI agents.
+> L111: 4. It prints a **GEP prompt** to stdout -- that's the artifact. Copy it into your agent, or let a host runtime (Op
+> L130: ### 4. Wire up your agent runtime (optional)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EvoMap/evolver 星数(近 23 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 8695 --> 8758
-    line [8714, 8716, 8700, 8729, 8737, 8740, 8742, 8743, 8742, 8746, 8745, 8749, 8748, 8749, 8748, 8749, 8750, 8751, 8752, 8753, 8750, 8751, 8753]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 8695 --> 8760
+    line [8716, 8700, 8729, 8737, 8740, 8742, 8743, 8742, 8746, 8745, 8749, 8748, 8749, 8748, 8749, 8750, 8751, 8752, 8753, 8750, 8751, 8753, 8755]
 ```
 
-2026-11-01 8,714 → 2026-12-04 8,753（+39）
+2026-11-02 8,716 → 2026-12-05 8,755（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `4da9dc935136` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4a004343849d` · [字段定义](../../DATASET.md)*

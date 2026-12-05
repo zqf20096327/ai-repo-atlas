@@ -1,6 +1,6 @@
 # Aaronstanley78/Revela-Studio
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Aaronstanley78/Revela-Studio) · [官网](https://github.com/Aaronstanley78/Revela-Studio/releases/latest) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Aaronstanley78/Revela-Studio) · [官网](https://github.com/Aaronstanley78/Revela-Studio/releases/latest) · 个人维护
 
 **基于 SeedVR2 的便携式 AI 图像修复与超分桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aaronstanley78/Revela-Studio 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 8 --> 26
-    line [9, 16, 23, 25]
+    title "Aaronstanley78/Revela-Studio 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 8 --> 29
+    line [9, 16, 23, 25, 28]
 ```
 
-2026-11-30 9 → 2026-12-04 25（+16）
+2026-11-30 9 → 2026-12-05 28（+19）
 
 
 ---

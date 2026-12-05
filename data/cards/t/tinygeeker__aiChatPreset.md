@@ -1,6 +1,6 @@
 # tinygeeker/aiChatPreset
 
-⭐ 152 · 推送 2026-01-10 · [GitHub](https://github.com/tinygeeker/aiChatPreset) · 个人维护 · 中文 README
+⭐ 151 · 推送 2026-01-10 · [GitHub](https://github.com/tinygeeker/aiChatPreset) · 个人维护 · 中文 README
 
 **大模型聊天人格预设提示词集合：猫娘、DAN 等多种角色设定**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tinygeeker/aiChatPreset 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-05"]
     y-axis "stars" 149 --> 154
-    line [152, 150, 152, 153, 152, 152]
+    line [152, 150, 152, 153, 152, 151]
 ```
 
-2026-11-01 152 → 2026-12-04 152（+0）
+2026-11-02 152 → 2026-12-05 151（-1）
 
 
 ---

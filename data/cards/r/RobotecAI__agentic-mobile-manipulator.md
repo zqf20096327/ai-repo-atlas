@@ -1,6 +1,6 @@
 # RobotecAI/agentic-mobile-manipulator
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/RobotecAI/agentic-mobile-manipulator) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/RobotecAI/agentic-mobile-manipulator) · 组织维护
 
 **ROS 2 仿真中的移动操作机器人端侧 AI 演示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RobotecAI/agentic-mobile-manipulator 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    x-axis ["2026-11-02", "2026-11-20", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 49 --> 54
+    line [50, 51, 52, 53]
 ```
 
-2026-11-01 50 → 2026-12-04 52（+2）
+2026-11-02 50 → 2026-12-05 53（+3）
 
 
 ---

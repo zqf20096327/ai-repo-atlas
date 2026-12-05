@@ -1,6 +1,6 @@
 # vibexp/vibexp
 
-⭐ 16 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/vibexp/vibexp) · [官网](https://vibexp.io) · 组织维护
+⭐ 17 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/vibexp/vibexp) · [官网](https://vibexp.io) · 组织维护
 
 **团队共享 AI 知识库：让所有 AI 工具读写同一份上下文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vibexp/vibexp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 9 --> 17
-    line [10, 16]
+    title "vibexp/vibexp 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 18
+    line [10, 16, 17]
 ```
 
-2026-11-08 10 → 2026-12-04 16（+6）
+2026-11-08 10 → 2026-12-05 17（+7）
 
 
 ---

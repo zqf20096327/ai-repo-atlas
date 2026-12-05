@@ -1,6 +1,6 @@
 # hu-haibin/wonderful-launcher-comfyui
 
-⭐ 45 · 推送 2026-12-03 · [GitHub](https://github.com/hu-haibin/wonderful-launcher-comfyui) · [官网](https://wonderfullauncher.com/) · 个人维护 · 中文 README
+⭐ 45 · 推送 2026-12-04 · [GitHub](https://github.com/hu-haibin/wonderful-launcher-comfyui) · [官网](https://wonderfullauncher.com/) · 个人维护 · 中文 README
 
 **Windows 平台的 ComfyUI 启动器：导入/部署、缺件修复、AI 诊断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hu-haibin/wonderful-launcher-comfyui 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-19", "2026-11-22", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-19", "2026-11-22", "2026-11-28", "2026-12-05"]
     y-axis "stars" 41 --> 46
     line [42, 43, 44, 45, 45]
 ```
 
-2026-11-01 42 → 2026-12-04 45（+3）
+2026-11-02 42 → 2026-12-05 45（+3）
 
 
 ---

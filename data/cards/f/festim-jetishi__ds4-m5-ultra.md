@@ -1,6 +1,6 @@
 # festim-jetishi/ds4-m5-ultra
 
-⭐ 3 · C · MIT · 推送 2026-11-26 · [GitHub](https://github.com/festim-jetishi/ds4-m5-ultra) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-11-26 · [GitHub](https://github.com/festim-jetishi/ds4-m5-ultra) · 个人维护
 
 **为 Mac Studio M5 Ultra 调优 ds4 本地推理的 Metal 4/KV cache 优化补丁集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "festim-jetishi/ds4-m5-ultra 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-29 3 → 2026-12-04 3（+0）
+2026-11-29 3 → 2026-12-05 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dushaobindoudou/ovo
 
-⭐ 12 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/dushaobindoudou/ovo) · [官网](https://github.com/dushaobindoudou/ovo#readme) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/dushaobindoudou/ovo) · [官网](https://github.com/dushaobindoudou/ovo#readme) · 个人维护 · 中文 README
 
 **macOS 主动式 AI 桌面助手：观察屏幕并主动建议与执行操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dushaobindoudou/ovo 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-11", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 11, 12, 12]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-11", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 11, 12, 13]
 ```
 
-2026-11-01 11 → 2026-12-04 12（+1）
+2026-11-02 11 → 2026-12-05 13（+2）
 
 
 ---

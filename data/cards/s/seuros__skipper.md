@@ -1,6 +1,6 @@
 # seuros/skipper
 
-⭐ 25 · Rust · BSD-2-Clause · 推送 2026-11-26 · [GitHub](https://github.com/seuros/skipper) · 个人维护
+⭐ 25 · Rust · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/seuros/skipper) · 个人维护
 
 **面向 agent 的 git/代码托管 MCP 服务器，本地 git 加四大 forge**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seuros/skipper 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-20", "2026-11-26", "2026-12-05"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-01 23 → 2026-12-04 25（+2）
+2026-11-02 23 → 2026-12-05 25（+2）
 
 
 ---

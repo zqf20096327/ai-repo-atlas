@@ -1,10 +1,10 @@
 # RizRiyz/luvus
 
-⭐ 1,024 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/RizRiyz/luvus) · [官网](https://luvus.dev) · 个人维护
+⭐ 1,025 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/RizRiyz/luvus) · [官网](https://luvus.dev) · 个人维护 · 中文 README
 
-**面向 AI 编码代理的终端任务控制台/多路复用器**
+**AI 编码 agent 的任务控制终端复用器**
 
-用 Rust 编写的跨平台终端工作区，用于运行与编排 AI 编码代理：提供持久工作区、分屏与标签管理、后台服务器保存会话状态。可自动检测代理并显示 blocked/working/done/idle 状态、token、成本与上下文用量；支持启动、消息、恢复及带上下文 fork Claude/Codex/Pi/OMP 等会话；含 Git/GitHub 面板、worktree 任务编排、SSH 远程机器、可选浏览器客户端 Luvus Web 与模块扩展机制。通过安装脚本、Homebrew 或 PowerShell 安装。
+一个面向 AI 编码 agent 的终端工作区管理工具：在单个终端内并排运行多个 agent 与 shell，自动检测支持的 agent 并在侧栏显示工作/阻塞/完成/空闲状态、token 与费用；后台服务器使会话在断开或关闭终端后继续运行，重启后恢复布局与 agent 会话；另提供 Git 感知文件树、DIFF 审查（可向 agent 发送反馈）、任务编排队列、远程 SSH 工作区、可选 Web 客户端与 9 种语言界面。面向并行使用多个编码 agent 的开发者，通过安装脚本、PowerShell、deb/rpm 包分发。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 自动检测 17+ 种编码代理并显示实时状态、token、成本与上下文用量
-- 带上下文 fork 与恢复 Claude、Grok、Codex、Pi、OMP 会话
-- worktree 任务编排：任务队列、路径租约、质量门与合并
-- 模块扩展与 UHP 1.0 通用 Harness 协议
+- 自动检测支持的 agent 并显示实时状态、token、费用与上下文占用
+- 后台服务器支持 detach/关窗后 agent 继续运行，重启后恢复布局与会话
+- Git-aware 文件树与 DIFF 审查，可向运行中的 agent 发送审查反馈
+- UHP 1.0 方法注册表支持构建编排器，附 worktree 与任务队列
 
 ## 适用场景
 
-- 在同一终端中并行运行并监控多个 AI 编码代理
-- 跨本地与 SSH 远程机器管理持久代理工作区
-- 用 worktree 协调多代理依赖任务并合并完成的工作
+- 在多个项目里并行运行 Claude Code、Codex 等 agent 并统一监控状态
+- 关掉终端后让长任务 agent 继续跑，回来恢复现场
+- 在终端内审查 agent 的代码改动并把反馈直接发给该 agent
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **Mission control for your AI coding agents.**
-> L25: - **Agent awareness:** Detect supported agents automatically and show blocked,
-> L90: Run Luvus in a project, split a pane, and start an agent. Luvus detects supported
+> L94: - **Live status** for every supported agent, plus Mission Control for usage
+> L152: ## Supported agents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "RizRiyz/luvus 星数(近 18 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 978 --> 1028
-    line [991, 992, 982, 1001, 1010, 1014, 1015, 1014, 1015, 1016, 1015, 1017, 1019, 1020, 1021, 1022, 1024, 1024]
+    title "RizRiyz/luvus 星数(近 17 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 978 --> 1029
+    line [992, 982, 1001, 1010, 1014, 1015, 1014, 1015, 1016, 1015, 1017, 1019, 1020, 1021, 1022, 1024, 1025]
 ```
 
-2026-11-01 991 → 2026-12-04 1,024（+33）
+2026-11-02 992 → 2026-12-05 1,025（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `ccb89af9ae9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6df5c55f2d31` · [字段定义](../../DATASET.md)*

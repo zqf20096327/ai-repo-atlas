@@ -1,6 +1,6 @@
 # liyupi/yu-auto-reply
 
-⭐ 886 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-auto-reply) · 个人维护 · 中文 README
+⭐ 887 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yu-auto-reply) · 个人维护 · 中文 README
 
 **给社区运营者的多平台监控 AI 自动回复客服工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/yu-auto-reply 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-05"]
     y-axis "stars" 885 --> 888
-    line [887, 886, 886]
+    line [887, 886, 887]
 ```
 
-2026-11-25 887 → 2026-12-04 886（-1）
+2026-11-25 887 → 2026-12-05 887（+0）
 
 
 ---

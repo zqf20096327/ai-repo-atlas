@@ -1,6 +1,6 @@
 # luongnv89/idd
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/luongnv89/idd) · [官网](http://luongnv.com/idd/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/luongnv89/idd) · [官网](http://luongnv.com/idd/) · 个人维护
 
 **把 GitHub Issues 结构化为可执行工单的 8 个 agent 技能集**
 
@@ -45,12 +45,12 @@ IDD Stack 提供八个公开技能（SKILL.md 目录形式），覆盖 GitHub is
 ```mermaid
 xychart-beta
     title "luongnv89/idd 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-18", "2026-12-05"]
     y-axis "stars" 11 --> 16
     line [13, 12, 15, 15]
 ```
 
-2026-11-01 13 → 2026-12-04 15（+2）
+2026-11-02 13 → 2026-12-05 15（+2）
 
 
 ---

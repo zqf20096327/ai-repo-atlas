@@ -41,6 +41,18 @@ Gaspy 是一个基于检索增强生成的客服聊天机器人：用户在聊�
 > L31: At query time, the user's question is embedded and compared against all stored vectors using cosine distance. The t
 > L46: |AI|Gemini Flash (chat), gemini-embedding-001 (3072-dim), Groq (fallback)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dexisback/gaspy 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `cd6a4fc02139` · [字段定义](../../DATASET.md)*

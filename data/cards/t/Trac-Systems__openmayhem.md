@@ -1,6 +1,6 @@
 # Trac-Systems/openmayhem
 
-⭐ 22 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Trac-Systems/openmayhem) · [官网](https://www.openmayhem.ai) · 组织维护
+⭐ 22 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Trac-Systems/openmayhem) · [官网](https://www.openmayhem.ai) · 组织维护
 
 **去中心化 P2P 推理市场：个人机器卖算力，用户按市场价买推理**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "Trac-Systems/openmayhem 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-04"]
+    title "Trac-Systems/openmayhem 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-05"]
     y-axis "stars" 15 --> 23
-    line [16, 17, 18, 19, 20, 21, 22]
+    line [16, 17, 18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-01 16 → 2026-12-04 22（+6）
+2026-11-02 16 → 2026-12-05 22（+6）
 
 
 ---

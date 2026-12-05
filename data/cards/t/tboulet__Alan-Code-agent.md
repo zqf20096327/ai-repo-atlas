@@ -1,6 +1,6 @@
 # tboulet/Alan-Code-agent
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tboulet/Alan-Code-agent) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/tboulet/Alan-Code-agent) · 个人维护
 
 **开源 Python 编码 agent，类 Claude Code，支持本地模型**
 
@@ -45,13 +45,13 @@ Alan Code 是用 Python 实现的终端编码 agent，功能含异步 agent 循�
 
 ```mermaid
 xychart-beta
-    title "tboulet/Alan-Code-agent 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-04"]
+    title "tboulet/Alan-Code-agent 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-04", "2026-12-05"]
     y-axis "stars" 24 --> 29
-    line [25, 26, 28]
+    line [25, 26, 28, 28]
 ```
 
-2026-10-30 25 → 2026-12-04 28（+3）
+2026-10-31 25 → 2026-12-05 28（+3）
 
 
 ---

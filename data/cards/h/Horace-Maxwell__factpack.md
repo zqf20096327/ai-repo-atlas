@@ -1,6 +1,6 @@
 # Horace-Maxwell/factpack
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Horace-Maxwell/factpack) · [官网](https://horace-maxwell.github.io/factpack/) · 个人维护 · 中文 README
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Horace-Maxwell/factpack) · [官网](https://horace-maxwell.github.io/factpack/) · 个人维护 · 中文 README
 
 **个人每日新闻简报助手：夜间读源、生成带出处核查的短简报**
 
@@ -41,6 +41,18 @@
 > L29: FactPack is a self-hosted briefing agent that reads ~400 sources overnight across news, AI labs, Hacker News, GitHu
 > L66: |**Selection**|one prompt|LLM triage → LLM editor-in-chief → quotas, diversity and dedup enforced in code|
 > L212:  Pipeline: collect (627 sources, freshness and cross-day dedup, frozen daily pool) → select (clustering, LLM triag
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Horace-Maxwell/factpack 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 38
+    line [18, 37]
+```
+
+2026-12-04 18 → 2026-12-05 37（+19）
 
 
 ---

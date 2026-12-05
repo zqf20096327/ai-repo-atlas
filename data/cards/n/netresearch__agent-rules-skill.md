@@ -1,6 +1,6 @@
 # netresearch/agent-rules-skill
 
-⭐ 94 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/netresearch/agent-rules-skill) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 AI 编码 agent 生成 AGENTS.md 规范文件的 Agent Skill**
 
@@ -11,7 +11,7 @@ Netresearch 开发的 Agent Skill，按 agents.md 规范生成并维护 AGENTS.m
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # weibocom/rill-flow
 
-⭐ 410 · Java · Apache-2.0 · 推送 2026-04-13 · [GitHub](https://github.com/weibocom/rill-flow) · [官网](https://rill-flow.github.io) · 组织维护 · 中文 README
+⭐ 409 · Java · Apache-2.0 · 推送 2026-04-13 · [GitHub](https://github.com/weibocom/rill-flow) · [官网](https://rill-flow.github.io) · 组织维护 · 中文 README
 
 **面向分布式工作负载与 LLM 的流程编排引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weibocom/rill-flow 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 409 --> 412
-    line [410, 411, 410, 410]
+    x-axis ["2026-11-02", "2026-11-12", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 408 --> 412
+    line [410, 411, 410, 409]
 ```
 
-2026-11-01 410 → 2026-12-04 410（+0）
+2026-11-02 410 → 2026-12-05 409（-1）
 
 
 ---

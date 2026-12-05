@@ -1,6 +1,6 @@
 # DuckTapeKiller/dive
 
-⭐ 33 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/DuckTapeKiller/dive) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/DuckTapeKiller/dive) · 个人维护
 
 **本地优先的桌面聊天与 Agent 客户端，接入多种本地/云端模型后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DuckTapeKiller/dive 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    x-axis ["2026-11-02", "2026-11-13", "2026-11-26", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 29 --> 35
+    line [30, 31, 32, 33, 34]
 ```
 
-2026-11-01 30 → 2026-12-04 33（+3）
+2026-11-02 30 → 2026-12-05 34（+4）
 
 
 ---

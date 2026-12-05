@@ -1,6 +1,6 @@
 # Occams-Shaver-Group/Katra-Portable-Agentic-Memory
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Occams-Shaver-Group/Katra-Portable-Agentic-Memory) · [官网](https://www.moltbook.com/u/polyquant) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Occams-Shaver-Group/Katra-Portable-Agentic-Memory) · [官网](https://www.moltbook.com/u/polyquant) · 组织维护
 
 **为 AI agent 提供便携式记忆设备：情景/语义/知识图谱记忆**
 
@@ -46,12 +46,12 @@ Katra 是一个自包含的记忆设备：以 docker compose 栈（MongoDB + Red
 ```mermaid
 xychart-beta
     title "Occams-Shaver-Group/Katra-Portable-Agentic-Memory 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-04 11（+1）
+2026-12-02 10 → 2026-12-05 11（+1）
 
 
 ---

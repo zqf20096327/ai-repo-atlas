@@ -1,6 +1,6 @@
 # wxtsky/byob
 
-⭐ 145 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/wxtsky/byob) · [官网](https://github.com/wxtsky/byob) · 个人维护 · 中文 README
+⭐ 149 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wxtsky/byob) · [官网](https://github.com/wxtsky/byob) · 个人维护 · 中文 README
 
 **本地 MCP 服务器：让 AI 编码工具控制你已登录的 Chrome**
 
@@ -46,12 +46,12 @@ byob 通过 Chrome MV3 扩展加 Native Messaging 桥接，向 Claude Code、Cur
 ```mermaid
 xychart-beta
     title "wxtsky/byob 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 142 --> 146
-    line [145, 143, 145, 145]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 142 --> 150
+    line [145, 143, 145, 149]
 ```
 
-2026-11-01 145 → 2026-12-04 145（+0）
+2026-11-02 145 → 2026-12-05 149（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # EndLess728/react-native-mediapipe-posedetection
 
-⭐ 31 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/EndLess728/react-native-mediapipe-posedetection) · [官网](https://endless728.github.io/react-native-mediapipe-posedetection/) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EndLess728/react-native-mediapipe-posedetection) · [官网](https://endless728.github.io/react-native-mediapipe-posedetection/) · 个人维护
 
 **React Native 实时人体姿态检测库：MediaPipe 33 个关键点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EndLess728/react-native-mediapipe-posedetection 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-10", "2026-11-26", "2026-11-27", "2026-12-05"]
     y-axis "stars" 28 --> 32
     line [30, 29, 31, 31]
 ```
 
-2026-11-10 30 → 2026-12-04 31（+1）
+2026-11-10 30 → 2026-12-05 31（+1）
 
 
 ---

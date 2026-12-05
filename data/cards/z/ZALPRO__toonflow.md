@@ -1,6 +1,6 @@
 # ZALPRO/toonflow
 
-⭐ 6 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/ZALPRO/toonflow) · [官网](https://github.com/ZALPRO/toonflow) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/ZALPRO/toonflow) · [官网](https://github.com/ZALPRO/toonflow) · 个人维护
 
 **给创作者/AI agent 用的代码驱动 2D 动画引擎，产出解说视频与竖屏 Reels**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZALPRO/toonflow 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-21 3 → 2026-12-04 6（+3）
+2026-11-21 3 → 2026-12-05 7（+4）
 
 
 ---

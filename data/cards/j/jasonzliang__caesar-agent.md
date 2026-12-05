@@ -1,6 +1,6 @@
 # jasonzliang/caesar-agent
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/jasonzliang/caesar-agent) · [官网](https://jasonzliang.github.io/caesar-agent/) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/jasonzliang/caesar-agent) · [官网](https://jasonzliang.github.io/caesar-agent/) · 个人维护
 
 **自主网络研究 agent：图探索+对抗式综合生成研究答案**
 
@@ -46,12 +46,12 @@ Caesar 是一个自主 AI 研究 agent：以 Perceive–Think–Act 循环递归
 ```mermaid
 xychart-beta
     title "jasonzliang/caesar-agent 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 14 --> 23
-    line [17, 15, 19, 20, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 14 --> 24
+    line [17, 15, 19, 20, 21, 22, 23]
 ```
 
-2026-11-01 17 → 2026-12-04 22（+5）
+2026-11-02 17 → 2026-12-05 23（+6）
 
 
 ---

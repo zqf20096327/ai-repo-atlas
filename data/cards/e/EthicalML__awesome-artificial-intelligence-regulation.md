@@ -1,10 +1,10 @@
 # EthicalML/awesome-artificial-intelligence-regulation
 
-⭐ 1,486 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) · 组织维护
+⭐ 1,486 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) · 组织维护
 
-**面向从业者收录全球 AI 法规、伦理原则与标准清单**
+**按地区整理 AI 法规、原则与伦理指南的策展清单**
 
-一个以清单形式组织的资源索引，按经济体（奥地利、巴西、加拿大、中国、欧盟、印度等 15+ 国家/地区）收录 AI 监管法规与政策，并设有高层框架与原则、行业标准倡议、交互式实用工具、在线课程、流程与检查清单、研究通讯等分节。维护方为 Institute for Ethical AI，面向需要在伦理与合规场景中查找权威资料的从业者，README 本身不含安装或运行内容。
+由 Institute for Ethical AI 维护的资源映射清单，收录各国 AI 监管法规、伦理原则、行为准则、行业标准与合规工具，按经济区（奥地利、巴西、加拿大、中国、欧盟、印度等 15+ 地区）组织法规条目，另设高层框架、行业标准倡议、实用工具、在线课程、流程清单与研究简报等分区。面向需要在伦理与社会问题上导航的 AI 从业者，提供结构化索引而非内容本身。
 
 ## 筛选速览
 
@@ -20,37 +20,37 @@
 
 ## 能力要点
 
-- 按 15+ 国家/地区组织的 AI 法规与政策索引
-- 覆盖高层框架、行业标准、实用工具、在线课程等分节
-- 收录中国生成式 AI 管理办法、欧盟 AI Act、加拿大 AIDA 等具体法规条目
+- 按 15+ 经济区组织的各国 AI 法规与政策索引
+- 收录框架原则、行业标准、实用工具、在线课程与清单等分区
+- 覆盖欧盟 AI Act、中国生成式 AI 管理办法、印度 DPDP 法案等具体法规条目
 
 ## 适用场景
 
-- 查找某国家/地区现行的 AI 监管法规原文与解读
-- 为合规工作检索框架、检查清单与评估工具
-- 了解各国 AI 伦理原则与行业标准的发布动态
+- 合规团队查找特定国家或地区的 AI 监管文件
+- 从业者按框架与清单评估 AI 系统的伦理与社会影响
+- 研究者了解各国 AI 治理生态的分布
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L18: This repository aims to simplify this by mapping the ecosystem of guidelines, principles, codes of ethics, standard
-> L35: |🔍 High Level Frameworks & Principles|📜 Industry standards initiatives|🔨 Interactive & Practical Tools|
+> L22: ### National Regulation by Economic Area
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EthicalML/awesome-artificial-intelligence-regulation 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-05"]
     y-axis "stars" 1479 --> 1489
     line [1480, 1486, 1487, 1488, 1487, 1486, 1485, 1487, 1486, 1486]
 ```
 
-2026-11-01 1,480 → 2026-12-04 1,486（+6）
+2026-11-02 1,480 → 2026-12-05 1,486（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `73a2a62be245` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `28207682ae9c` · [字段定义](../../DATASET.md)*

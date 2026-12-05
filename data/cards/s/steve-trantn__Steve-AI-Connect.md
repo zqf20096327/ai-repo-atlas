@@ -1,6 +1,6 @@
 # steve-trantn/Steve-AI-Connect
 
-⭐ 4 · PowerShell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/steve-trantn/Steve-AI-Connect) · 个人维护
+⭐ 6 · PowerShell · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/steve-trantn/Steve-AI-Connect) · 个人维护
 
 **把 ZWCAD/AutoCAD/ADSCivil 连到 Claude/ChatGPT/Gemini 的 MCP 连接器**
 
@@ -40,6 +40,18 @@
 
 > L5: Sau khi kết nối, bạn chỉ cần trò chuyện với trợ lý AI bằng tiếng Việt và nó sẽ **điều khiển trực tiếp phần mềm đang 
 > L76: |CAD|MCP server|Yêu cầu|Chi tiết|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "steve-trantn/Steve-AI-Connect 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-04 4 → 2026-12-05 6（+2）
 
 
 ---

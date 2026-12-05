@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-ai-image-models
 
-⭐ 94 · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Anil-matcha/awesome-ai-image-models) · 个人维护
+⭐ 95 · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Anil-matcha/awesome-ai-image-models) · 个人维护
 
 **开发者选型的 AI 图像生成模型对比清单：模型、API、价格**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-ai-image-models 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 86 --> 95
-    line [89, 87, 91, 92, 93, 94, 94]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 86 --> 96
+    line [89, 87, 91, 92, 93, 94, 95]
 ```
 
-2026-11-01 89 → 2026-12-04 94（+5）
+2026-11-02 89 → 2026-12-05 95（+6）
 
 
 ---

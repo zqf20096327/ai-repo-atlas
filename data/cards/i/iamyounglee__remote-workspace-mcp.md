@@ -1,6 +1,6 @@
 # iamyounglee/remote-workspace-mcp
 
-⭐ 13 · Go · MIT · 推送 2026-09-05 · [GitHub](https://github.com/iamyounglee/remote-workspace-mcp) · 个人维护 · 中文 README
+⭐ 12 · Go · MIT · 推送 2026-09-05 · [GitHub](https://github.com/iamyounglee/remote-workspace-mcp) · 个人维护 · 中文 README
 
 **部署在远端机器的 MCP 服务，让编码 Agent 远程操作工作区**
 
@@ -47,12 +47,12 @@ Go 编写的 MCP 服务（remote-workspace-mcpd），通过 Streamable HTTP 向�
 ```mermaid
 xychart-beta
     title "iamyounglee/remote-workspace-mcp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 12（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # udityamerit/Complete-Machine-Learning-For-Beginners
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-06-02 · [GitHub](https://github.com/udityamerit/Complete-Machine-Learning-For-Beginners) · 个人维护
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-06-02 · [GitHub](https://github.com/udityamerit/Complete-Machine-Learning-For-Beginners) · 个人维护
 
 **机器学习初学者的理论+Jupyter 实操学习路线图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "udityamerit/Complete-Machine-Learning-For-Beginners 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 11（+1）
 
 
 ---

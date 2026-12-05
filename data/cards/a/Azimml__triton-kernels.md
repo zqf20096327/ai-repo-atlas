@@ -1,6 +1,6 @@
 # Azimml/triton-kernels
 
-⭐ 11 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Azimml/triton-kernels) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Azimml/triton-kernels) · 个人维护
 
 **为 LLM 推理提供 OpenAI Triton 编写的 GPU 算子库**
 
@@ -40,6 +40,18 @@
 > L10: High-performance GPU kernels for LLM inference, written in OpenAI Triton.
 > L111: git clone https://github.com/Azimml/triton-kernels.git
 > L123: - NVIDIA GPU (compute capability 8.0+) or AMD GPU (MI250X/MI300X via ROCm)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/triton-kernels 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-04 11 → 2026-12-05 13（+2）
 
 
 ---

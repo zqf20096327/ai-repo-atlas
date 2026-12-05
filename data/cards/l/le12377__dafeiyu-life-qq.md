@@ -1,6 +1,6 @@
 # le12377/dafeiyu-life-qq
 
-⭐ 6 · Python · 推送 2026-12-02 · [GitHub](https://github.com/le12377/dafeiyu-life-qq) · 个人维护 · 中文 README
+⭐ 6 · Python · 推送 2026-12-04 · [GitHub](https://github.com/le12377/dafeiyu-life-qq) · 个人维护 · 中文 README
 
 **把 DeepSeek 接进 QQ 做陪伴 bot 的脱敏配置与安装教程档案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "le12377/dafeiyu-life-qq 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-03 6 → 2026-12-04 6（+0）
+2026-12-03 6 → 2026-12-05 6（+0）
 
 
 ---

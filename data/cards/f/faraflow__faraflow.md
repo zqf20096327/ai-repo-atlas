@@ -1,6 +1,6 @@
 # faraflow/faraflow
 
-⭐ 54 · Python · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/faraflow/faraflow) · [官网](https://faraflow.ai) · 组织维护
+⭐ 54 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/faraflow/faraflow) · [官网](https://faraflow.ai) · 组织维护
 
 **面向业务的 AI agent 可视化工作流构建与执行引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "faraflow/faraflow 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-08", "2026-11-15", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-15", "2026-12-05"]
     y-axis "stars" 48 --> 55
     line [49, 50, 53, 54, 54]
 ```
 
-2026-10-30 49 → 2026-12-04 54（+5）
+2026-10-31 49 → 2026-12-05 54（+5）
 
 
 ---

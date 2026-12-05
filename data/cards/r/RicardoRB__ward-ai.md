@@ -1,6 +1,6 @@
 # RicardoRB/ward-ai
 
-⭐ 15 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/RicardoRB/ward-ai) · [官网](https://ricardorb.github.io/ward-ai/) · 个人维护
+⭐ 16 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/RicardoRB/ward-ai) · [官网](https://ricardorb.github.io/ward-ai/) · 个人维护
 
 **给 AI 编程代理加质量闸门：检查每次编辑并让代理自行修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RicardoRB/ward-ai 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 16
-    line [3, 4, 5, 6, 10, 13, 14, 15]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 17
+    line [4, 5, 6, 10, 13, 14, 15, 16]
 ```
 
-2026-10-30 3 → 2026-12-04 15（+12）
+2026-10-31 4 → 2026-12-05 16（+12）
 
 
 ---

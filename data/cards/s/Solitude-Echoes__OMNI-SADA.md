@@ -1,6 +1,6 @@
 # Solitude-Echoes/OMNI-SADA
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Solitude-Echoes/OMNI-SADA) · 组织维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Solitude-Echoes/OMNI-SADA) · 组织维护 · 中文 README
 
 **授权安全测试智能体技能包：渗透/审计/SRC/白盒四入口**
 
@@ -40,6 +40,18 @@
 
 > L9: OMNI-SADA 是一套面向授权安全测试的全域安全攻防智能体，采用“SKILL.md 主入口路由 + 四份外置完整版提示词 + 70 文件按需加载知识库 + 可选 Nday 情报数据包”的四层解耦架构——四份提示词分别覆盖 Web
 > L17: 兼容 Agent Skills 开放格式，可在 **ZCode**、OpenCode、Claude Code、Codex、TRAE 等客户端直接安装使用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Solitude-Echoes/OMNI-SADA 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-04 4 → 2026-12-05 6（+2）
 
 
 ---

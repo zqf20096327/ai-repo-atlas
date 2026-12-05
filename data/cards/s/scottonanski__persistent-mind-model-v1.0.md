@@ -46,12 +46,12 @@ Persistent Mind Model 是一个事件溯源运行时：将模型与用户的交�
 ```mermaid
 xychart-beta
     title "scottonanski/persistent-mind-model-v1.0 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-25", "2026-12-05"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-01 46 → 2026-12-04 47（+1）
+2026-11-02 46 → 2026-12-05 47（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SAP-samples/btp-agentic-ai-use-cases
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SAP-samples/btp-agentic-ai-use-cases) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SAP-samples/btp-agentic-ai-use-cases) · 组织维护
 
 **SAP BTP 定制行业 AI Agent 示例代码集（网络研讨会系列配套）**
 
@@ -44,12 +44,12 @@ SAP 官方 samples 组织维护的示例仓库：收录 Reimagine 网络研讨�
 ```mermaid
 xychart-beta
     title "SAP-samples/btp-agentic-ai-use-cases 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 16 --> 19
-    line [18, 17, 18, 18]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 16 --> 20
+    line [18, 17, 18, 19]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 19（+1）
 
 
 ---

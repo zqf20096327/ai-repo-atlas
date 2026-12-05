@@ -1,6 +1,6 @@
 # MPCoreDeveloper/SharpCoreDB
 
-⭐ 44 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 组织维护
+⭐ 45 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 组织维护
 
 **面向 .NET 团队的加密嵌入式数据库，带 gRPC 服务与向量/GraphRAG 能力**
 
@@ -46,12 +46,12 @@ SharpCoreDB 是一个 .NET 11 原生数据库，提供嵌入式引擎与 gRPC �
 ```mermaid
 xychart-beta
     title "MPCoreDeveloper/SharpCoreDB 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-11-02", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-11-01 43 → 2026-12-04 44（+1）
+2026-11-02 43 → 2026-12-05 45（+2）
 
 
 ---

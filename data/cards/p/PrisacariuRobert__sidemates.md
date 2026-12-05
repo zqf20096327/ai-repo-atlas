@@ -1,6 +1,6 @@
 # PrisacariuRobert/sidemates
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/PrisacariuRobert/sidemates) · [官网](https://openbots.foundation) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/PrisacariuRobert/sidemates) · [官网](https://openbots.foundation) · 个人维护
 
 **Mac 本地多 AI 队友应用：代操作 Mail/Calendar/浏览器并先请示**
 
@@ -47,12 +47,12 @@ macOS 上的开源 AI 助手团队应用：多个命名队友各自拥有私有�
 ```mermaid
 xychart-beta
     title "PrisacariuRobert/sidemates 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-11-10", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 5 --> 16
-    line [6, 10, 13, 14, 15, 15]
+    x-axis ["2026-10-18", "2026-11-10", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 5 --> 17
+    line [6, 10, 13, 14, 15, 16]
 ```
 
-2026-10-18 6 → 2026-12-04 15（+9）
+2026-10-18 6 → 2026-12-05 16（+10）
 
 
 ---

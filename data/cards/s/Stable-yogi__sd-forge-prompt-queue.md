@@ -44,13 +44,13 @@ SD WebUI Forge Neo 的队列扩展：在 Generate 旁一键捕获当前页面全
 
 ```mermaid
 xychart-beta
-    title "Stable-yogi/sd-forge-prompt-queue 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-04"]
+    title "Stable-yogi/sd-forge-prompt-queue 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-11 3 → 2026-12-04 4（+1）
+2026-11-11 3 → 2026-12-05 4（+1）
 
 
 ---

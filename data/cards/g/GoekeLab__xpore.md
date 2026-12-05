@@ -1,6 +1,6 @@
 # GoekeLab/xpore
 
-⭐ 173 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/GoekeLab/xpore) · [官网](https://xpore.readthedocs.io/) · 组织维护
+⭐ 174 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/GoekeLab/xpore) · [官网](https://xpore.readthedocs.io/) · 组织维护
 
 **从纳米孔直接 RNA 测序数据识别差异 RNA 修饰的 Python 包**
 
@@ -45,12 +45,12 @@ xPore 是一个 Python 包，对纳米孔直接 RNA 测序（direct RNA sequenci
 ```mermaid
 xychart-beta
     title "GoekeLab/xpore 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 170 --> 174
-    line [173, 171, 173, 173]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 170 --> 175
+    line [173, 171, 173, 174]
 ```
 
-2026-11-01 173 → 2026-12-04 173（+0）
+2026-11-02 173 → 2026-12-05 174（+1）
 
 
 ---

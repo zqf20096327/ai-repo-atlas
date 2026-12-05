@@ -41,6 +41,18 @@
 > L16: - AI analyzes it and gives you rough calorie/protein estimates
 > L180: - **AI**: OpenRouter (recommended, uses Gemini 2.5 Flash) or Ollama (self-hosted) for meal analysis, OpenAI CLIP f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ignoxx/caloriemate 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-12-04 44 → 2026-12-05 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `81d6e9e506f3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # openvaffel/openvaffel
 
-⭐ 16 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
 
 **让本地大模型把一句话描述变成 macOS/Windows 桌面应用**
 
@@ -41,6 +41,18 @@
 > L6: **Describe an app. Your model builds it, and it installs as a real app on your Mac or Windows PC.**
 > L115:  describe ──► the builder (a model, in steps) ──► a draft folder ──► Save as App
 > L121: Every app is the same small window program, the Runner, showing its own folder.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openvaffel/openvaffel 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-04 16 → 2026-12-05 17（+1）
 
 
 ---

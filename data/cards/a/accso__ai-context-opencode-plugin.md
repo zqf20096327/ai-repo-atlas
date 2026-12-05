@@ -1,6 +1,6 @@
 # accso/ai-context-opencode-plugin
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/accso/ai-context-opencode-plugin) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/accso/ai-context-opencode-plugin) · 组织维护
 
 **OpenCode 本地代码索引插件：为 agent 提供语义搜索与影响分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "accso/ai-context-opencode-plugin 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-11 3 → 2026-12-04 3（+0）
+2026-11-11 3 → 2026-12-05 4（+1）
 
 
 ---

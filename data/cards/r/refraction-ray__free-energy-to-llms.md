@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "refraction-ray/free-energy-to-llms 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-01 6 → 2026-12-04 6（+0）
+2026-11-02 6 → 2026-12-05 6（+0）
 
 
 ---

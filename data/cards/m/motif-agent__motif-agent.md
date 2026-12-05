@@ -45,12 +45,12 @@ Motif 是一个 Python agent 运行时（Python 3.12+，Apache 2.0），在托�
 ```mermaid
 xychart-beta
     title "motif-agent/motif-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 8 --> 15
     line [9, 14, 14]
 ```
 
-2026-12-02 9 → 2026-12-04 14（+5）
+2026-12-02 9 → 2026-12-05 14（+5）
 
 
 ---

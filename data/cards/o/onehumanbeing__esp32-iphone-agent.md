@@ -1,10 +1,10 @@
 # onehumanbeing/esp32-iphone-agent
 
-⭐ 5,847 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai?ref=github) · 个人维护 · 中文 README
+⭐ 5,880 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai?ref=github) · 个人维护 · 中文 README
 
-**用 $7 ESP32-S3 板让 AI 操控真实 iPhone**
+**用 $7 ESP32 让 AI 模型操作真实 iPhone**
 
-开源手机自动化 agent 项目：ESP32-S3 板通过 AirPlay 接收 iPhone 屏幕镜像（眼睛），并以 USB/蓝牙 HID 模拟鼠标键盘（手），配合 iOS App 内的 planner/actor 模型闭环执行任务，无需越狱、Mac 或开发者账号。支持 iPhone 8 及以上（iOS 16.4+）与 Android 6.0+，可接入内置免费线路、Manina API 或任意 OpenAI 兼容视觉端点，另提供 MCP/CLI 供编码 agent 从电脑驱动手机。限制包括 AirPlay 源须为 iPhone/iPad、镜像 480×1040 至多 5 fps。
+开源 AI 代理项目：通过 ESP32-S3 开发板接收 iPhone 的 AirPlay 屏幕镜像作为视觉输入，再经 USB/蓝牙 HID 注入点击与滑动，使 OpenAI 兼容的视觉模型能在真机上执行任务，无需 Mac、开发者账号或越狱。配套 TestFlight/Play 分发的 ESP32 Agent 应用（闭环规划-执行-校准），并提供 npm 包 esp32agent 作为 MCP 服务器/CLI，供 Claude Code、Cursor 等编码代理无线驱动真机，另有 Midscene 适配器做端到端测试。项目同时发布 Manina-4B 系列定位模型权重与 arXiv 论文。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- ESP32-S3 板替代电脑：AirPlay 取屏 + USB/蓝牙 HID 操作
-- 支持任意 OpenAI 兼容视觉 API（vLLM/SGLang/llama.cpp/Ollama/云端）
-- 提供 MCP server 与 esp32agent CLI，可由 Claude Code/Cursor 等驱动
-- 发布 Manina-4B-HD 开源权重（ScreenSpot-v2 mobile 96.81%）
+- ESP32-S3 板载 AirPlay 接收（H.264 TCP :7201）+ USB/蓝牙 HID 注入
+- 兼容任意 OpenAI-compatible 视觉端点（vLLM/SGLang/llama.cpp/Ollama/云 API）
+- npm 包 esp32agent 提供 MCP 服务器，可从电脑经蓝牙/Wi-Fi 驱动真机
+- 发布 Manina-4B-HD/Lite 模型权重，附 arXiv 论文与 HuggingFace Demo
 
 ## 适用场景
 
-- 让 AI 在真机上自动完成 App 内任务（如刷课、点选）
-- 从 Claude Code/Cursor 里通过 MCP 驱动一台真实 iPhone
-- 不想配 Mac/Xcode/WebDriverAgent 的 iOS 自动化
-- 用自有视觉模型端点跑手机操作 agent
+- 让 AI 代理在真机 iPhone 上自动完成 App 内任务（如课程学习）
+- 无需 Mac/Xcode/越狱的 iPhone 自动化
+- 用 Midscene 在真机上跑自然语言端到端测试
+- 通过 MCP 从编码代理控制一台真实手机
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L16:  An AI agent that uses a real iPhone like a person.
-> L84: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + ac
-> L172: - **Models & prompts:** Any OpenAI-compatible vision API works (`vLLM`, `SGLang`, `llama.cpp`, `Ollama`, cloud API
+> L53: - **Audio & long runs.** On-device AirPlay audio transcription for listening/voice prompts (how it works), built-in
+> L126: Drive a real iPhone from your computer over Bluetooth or Wi-Fi (`esp32agent net join`) via `esp32agent` (board fw 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "onehumanbeing/esp32-iphone-agent 星数(近 26 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3556 --> 6055
-    line [4131, 4153, 4191, 3764, 4681, 4809, 4850, 4888, 4911, 4950, 4990, 5027, 5067, 5106, 5158, 5189, 5227, 5276, 5340, 5361, 5416, 5458, 5566, 5699, 5796, 5847]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3553 --> 6091
+    line [4153, 4191, 3764, 4681, 4809, 4850, 4888, 4911, 4950, 4990, 5027, 5067, 5106, 5158, 5189, 5227, 5276, 5340, 5361, 5416, 5458, 5566, 5699, 5796, 5847, 5880]
 ```
 
-2026-10-31 4,131 → 2026-12-04 5,847（+1,716）
+2026-11-01 4,153 → 2026-12-05 5,880（+1,727）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e5b55ea44f92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c5f79e528f9f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # huggingface/frp
 
-⭐ 183 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/frp) · 组织维护
+⭐ 183 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/frp) · 组织维护
 
 **Gradio 分享链接的自建 FRP 分享服务器（FRP fork）**
 
@@ -40,6 +40,18 @@ Fast Reverse Proxy（FRP）的 fork，运行在 Gradio Share Server 上以生成
 > L3: This repo is a fork of Fast Reverse Proxy (FRP), which runs on Gradio's Share Server to enable Gradio's Share links.
 > L18: **How does this happen?** Your Gradio app runs on a Python server locally, but we use FRP to expose the local serve
 > L20: * FRP Server: this runs on Gradio's Share Server, but since the FRP Server is open-source, you can run it on your o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/frp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 182 --> 184
+    line [183, 183]
+```
+
+2026-12-04 183 → 2026-12-05 183（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fjwood69/mori
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/fjwood69/mori) · [官网](https://moriapp.dev/) · 个人维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/fjwood69/mori) · [官网](https://moriapp.dev/) · 个人维护
 
 **面向 AI 编程 agent 的自托管治理型共享记忆层（MCP server）**
 
@@ -46,12 +46,12 @@ Mori 是一个自托管、agent 中立的 MCP server，为 Claude Code、Codex�
 ```mermaid
 xychart-beta
     title "fjwood69/mori 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-01 32 → 2026-12-04 32（+0）
+2026-11-02 32 → 2026-12-05 32（+0）
 
 
 ---

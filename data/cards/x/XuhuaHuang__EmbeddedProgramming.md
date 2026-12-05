@@ -1,6 +1,6 @@
 # XuhuaHuang/EmbeddedProgramming
 
-⭐ 13 · C++ · MIT · 推送 2026-11-30 · [GitHub](https://github.com/XuhuaHuang/EmbeddedProgramming) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/XuhuaHuang/EmbeddedProgramming) · 个人维护
 
 **个人现代 C++ 学习与实践代码集合：按主题分目录、CMake 构建**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "XuhuaHuang/EmbeddedProgramming 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "XuhuaHuang/EmbeddedProgramming 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 12, 13, 13]
+    line [13, 12, 13, 13]
 ```
 
-2026-11-01 12 → 2026-12-04 13（+1）
+2026-11-02 13 → 2026-12-05 13（+0）
 
 
 ---

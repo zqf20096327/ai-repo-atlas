@@ -1,6 +1,6 @@
 # pheonix-delta/axiom-voice-agent
 
-⭐ 151 · Python · Apache-2.0 · 推送 2026-05-24 · [GitHub](https://github.com/pheonix-delta/axiom-voice-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向机器人/边缘设备的离线低延迟语音助手**
 
@@ -11,7 +11,7 @@ AXIOM 是为机器人与边缘环境构建的语音代理：通过 WebSocket 实
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

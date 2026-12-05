@@ -42,6 +42,18 @@
 > L3: > A curated list for running AI on your own hardware: inference engines and what each is best at, recipes for specif
 > L7: **738** projects and guides · **458** papers · **59** learning resources · numbers refreshed **2026-11-29**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iammrduncan/awesome-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-04 8 → 2026-12-05 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `50229985b135` · [字段定义](../../DATASET.md)*

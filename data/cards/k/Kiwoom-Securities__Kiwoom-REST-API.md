@@ -1,6 +1,6 @@
 # Kiwoom-Securities/Kiwoom-REST-API
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kiwoom-Securities/Kiwoom-REST-API) · [官网](https://openapi.kiwoom.com) · 组织维护
+⭐ 147 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Kiwoom-Securities/Kiwoom-REST-API) · [官网](https://openapi.kiwoom.com) · 组织维护
 
 **给开发者和 AI agent 用的韩国券商 REST API 官方 SDK/CLI/MCP**
 
@@ -41,6 +41,18 @@
 > L9: 국내·미국 주식 337개 API를 Python, CLI, AI 에이전트(MCP)로 바로 쓰는 키움증권 공식 저장소입니다.
 > L23: Claude · Codex 등 AI  →  키움 MCP  →  kiwoomcli  →  키움 OpenAPI
 > L77: |`mcp_spec/`, `mcp_exec/`|AI 에이전트용 MCP 서버 (스펙 검색 / 조회·주문)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kiwoom-Securities/Kiwoom-REST-API 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 80 --> 153
+    line [86, 147]
+```
+
+2026-12-04 86 → 2026-12-05 147（+61）
 
 
 ---

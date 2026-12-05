@@ -1,6 +1,6 @@
 # md2docx/md2docx
 
-⭐ 43 · MDX · MIT · 推送 2026-11-10 · [GitHub](https://github.com/md2docx/md2docx) · [官网](https://md2docx.js.org/) · 组织维护
+⭐ 43 · MDX · MIT · 推送 2026-12-04 · [GitHub](https://github.com/md2docx/md2docx) · [官网](https://md2docx.js.org/) · 组织维护
 
 **将 Markdown/AST 转换为 DOCX 的 Node.js 插件化文档编译生态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "md2docx/md2docx 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-05"]
     y-axis "stars" 40 --> 44
     line [41, 43, 43]
 ```
 
-2026-11-08 41 → 2026-12-04 43（+2）
+2026-11-08 41 → 2026-12-05 43（+2）
 
 
 ---

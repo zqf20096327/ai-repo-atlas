@@ -1,6 +1,6 @@
 # yincongcyincong/VA
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
 
 **让 Agent 会话通过桌面 3D 角色语音互动的应用**
 
@@ -45,13 +45,13 @@ VA 是一款 macOS/Windows 开源桌面应用，把 Codex、Claude Code、DeepSe
 
 ```mermaid
 xychart-beta
-    title "yincongcyincong/VA 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 13 --> 23
-    line [14, 22]
+    title "yincongcyincong/VA 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 13 --> 31
+    line [14, 22, 30]
 ```
 
-2026-12-03 14 → 2026-12-04 22（+8）
+2026-12-03 14 → 2026-12-05 30（+16）
 
 
 ---

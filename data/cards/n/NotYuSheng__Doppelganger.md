@@ -1,6 +1,6 @@
 # NotYuSheng/Doppelganger
 
-⭐ 17 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/NotYuSheng/Doppelganger) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/NotYuSheng/Doppelganger) · 个人维护
 
 **用你自己的聊天记录微调本地 LLM，模仿你写作风格的工具包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NotYuSheng/Doppelganger 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 15, 16, 17, 17]
+    title "NotYuSheng/Doppelganger 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 14 --> 19
+    line [16, 15, 16, 17, 18]
 ```
 
-2026-11-01 15 → 2026-12-04 17（+2）
+2026-11-02 16 → 2026-12-05 18（+2）
 
 
 ---

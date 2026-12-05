@@ -1,6 +1,6 @@
 # SilenceX12138/TabFORGE
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/SilenceX12138/TabFORGE) · [官网](https://silencex12138.github.io/TabFORGE/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/SilenceX12138/TabFORGE) · [官网](https://silencex12138.github.io/TabFORGE/) · 组织维护
 
 **面向研究者的表格基础模型库：生成/分类/回归等七任务统一接口**
 
@@ -46,13 +46,13 @@ NeurIPS 2026 论文的官方实现：一个表格基础模型，由 Structure-aw
 
 ```mermaid
 xychart-beta
-    title "SilenceX12138/TabFORGE 星数(近 8 点)"
-    x-axis ["2026-10-25", "2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 3 --> 13
-    line [4, 5, 6, 4, 6, 7, 10, 12]
+    title "SilenceX12138/TabFORGE 星数(近 9 点)"
+    x-axis ["2026-10-26", "2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 14
+    line [4, 5, 6, 4, 6, 7, 10, 12, 13]
 ```
 
-2026-10-25 4 → 2026-12-04 12（+8）
+2026-10-26 4 → 2026-12-05 13（+9）
 
 
 ---

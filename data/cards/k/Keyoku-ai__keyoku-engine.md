@@ -1,6 +1,6 @@
 # Keyoku-ai/keyoku-engine
 
-⭐ 23 · Go · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/Keyoku-ai/keyoku-engine) · [官网](https://keyoku.ai) · 组织维护
+⭐ 24 · Go · NOASSERTION · 推送 2026-06-18 · [GitHub](https://github.com/Keyoku-ai/keyoku-engine) · [官网](https://keyoku.ai) · 组织维护
 
 **给 AI agent 的本地记忆引擎：语义记忆、知识图谱与主动信号扫描**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Keyoku-ai/keyoku-engine 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-01 23 → 2026-12-04 23（+0）
+2026-11-02 23 → 2026-12-05 24（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L18: - الانحدار اللوجستي (Logistic Regression)
 > L53: - إمكانية إدخال قيم جديدة للتنبؤ وعرض نتيجة التنبؤ.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/hart-diseasis-prediction 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-04 18 → 2026-12-05 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fa11cf2e9431` · [字段定义](../../DATASET.md)*

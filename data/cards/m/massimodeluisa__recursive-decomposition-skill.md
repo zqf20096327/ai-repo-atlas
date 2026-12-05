@@ -1,6 +1,6 @@
 # massimodeluisa/recursive-decomposition-skill
 
-⭐ 55 · HTML · MIT · 推送 2026-09-11 · [GitHub](https://github.com/massimodeluisa/recursive-decomposition-skill) · [官网](https://arxiv.org/abs/2512.24601) · 个人维护
+⭐ 56 · HTML · MIT · 推送 2026-09-11 · [GitHub](https://github.com/massimodeluisa/recursive-decomposition-skill) · [官网](https://arxiv.org/abs/2512.24601) · 个人维护
 
 **让 Claude Code 等 agent 递归分解长上下文任务的 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "massimodeluisa/recursive-decomposition-skill 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 52 --> 56
-    line [53, 54, 55, 55]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 52 --> 57
+    line [53, 54, 55, 56]
 ```
 
-2026-11-01 53 → 2026-12-04 55（+2）
+2026-11-02 53 → 2026-12-05 56（+3）
 
 
 ---

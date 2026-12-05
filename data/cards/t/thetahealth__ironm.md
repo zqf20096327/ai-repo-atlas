@@ -1,6 +1,6 @@
 # thetahealth/ironm
 
-⭐ 209 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/thetahealth/ironm) · [官网](https://ironm.mirobody.ai) · 组织维护 · 中文 README
+⭐ 236 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/thetahealth/ironm) · [官网](https://ironm.mirobody.ai) · 组织维护 · 中文 README
 
 **面向健身用户的 AI 教练：整合训练、饮食、睡眠数据给出个性化方案**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "thetahealth/ironm 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 229
-    line [8, 9, 10, 53, 182, 209]
+    title "thetahealth/ironm 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 258
+    line [8, 9, 10, 53, 182, 209, 236]
 ```
 
-2026-11-19 8 → 2026-12-04 209（+201）
+2026-11-19 8 → 2026-12-05 236（+228）
 
 
 ---

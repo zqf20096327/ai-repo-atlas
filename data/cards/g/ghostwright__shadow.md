@@ -1,6 +1,6 @@
 # ghostwright/shadow
 
-⭐ 95 · Swift · MIT · 推送 2026-03-16 · [GitHub](https://github.com/ghostwright/shadow) · [官网](https://ghostwright.dev/shadow) · 组织维护
+⭐ 96 · Swift · MIT · 推送 2026-03-16 · [GitHub](https://github.com/ghostwright/shadow) · [官网](https://ghostwright.dev/shadow) · 组织维护
 
 **macOS 本地个人智能引擎：全量记录电脑行为并主动提供 AI 辅助**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "ghostwright/shadow 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 91 --> 96
-    line [93, 92, 93, 94, 95, 95]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 91 --> 97
+    line [93, 92, 93, 94, 95, 96]
 ```
 
-2026-11-01 93 → 2026-12-04 95（+2）
+2026-11-02 93 → 2026-12-05 96（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tght1211/AutoRouterKey
 
-⭐ 19 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/Tght1211/AutoRouterKey) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/Tght1211/AutoRouterKey) · 个人维护 · 中文 README
 
 **自动化批量注册 Outlook 与 OpenRouter 账号并创建 API Key 的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tght1211/AutoRouterKey 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-05"]
     y-axis "stars" 18 --> 22
-    line [20, 21, 20, 19, 19]
+    line [20, 21, 20, 19, 20]
 ```
 
-2026-11-01 20 → 2026-12-04 19（-1）
+2026-11-02 20 → 2026-12-05 20（+0）
 
 
 ---

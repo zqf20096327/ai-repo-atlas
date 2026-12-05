@@ -41,6 +41,18 @@ Go 编写的反向代理，在单卡上多路复用多个引擎进程（Strata �
 > L54: Go 1.26 or newer. Each engine must have session files turned on (Strata: `"slot_save_path"` / `--slot-save-path DIR
 > L59: go install github.com/frodosik/vram-mux/cmd/vram-mux@latest
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "frodosik/vram-mux 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `df9ca7ef1e98` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jae-jae/genkan
 
-⭐ 5 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jae-jae/genkan) · [官网](https://1team.top) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jae-jae/genkan) · [官网](https://1team.top) · 个人维护 · 中文 README
 
 **家庭实验室的 AI 对话式起始页/仪表盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jae-jae/genkan 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-12-03", "2026-12-04"]
+    title "jae-jae/genkan 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-08 3 → 2026-12-04 5（+2）
+2026-11-08 3 → 2026-12-05 5（+2）
 
 
 ---

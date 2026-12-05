@@ -1,6 +1,6 @@
 # cardmagic/classifier
 
-⭐ 740 · Ruby · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/cardmagic/classifier) · 个人维护
+⭐ 740 · Ruby · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/cardmagic/classifier) · 个人维护
 
 **Ruby 文本分类库：贝叶斯/LSI/KNN/逻辑回归/TF-IDF**
 
@@ -44,13 +44,13 @@ Ruby 文本分类 Gem，提供 Naive Bayes、LSI、k-近邻、逻辑回归与 TF
 
 ```mermaid
 xychart-beta
-    title "cardmagic/classifier 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "cardmagic/classifier 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 739 --> 742
-    line [741, 740]
+    line [741, 740, 740]
 ```
 
-2026-11-01 741 → 2026-12-04 740（-1）
+2026-11-02 741 → 2026-12-05 740（-1）
 
 
 ---

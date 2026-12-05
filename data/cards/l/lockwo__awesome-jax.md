@@ -1,6 +1,6 @@
 # lockwo/awesome-jax
 
-⭐ 57 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/lockwo/awesome-jax) · [官网](https://lockwo.github.io/awesome-jax/) · 个人维护
+⭐ 58 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/lockwo/awesome-jax) · [官网](https://lockwo.github.io/awesome-jax/) · 个人维护
 
 **面向 ML 研究者的 JAX 库与资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lockwo/awesome-jax 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 52 --> 58
-    line [54, 53, 55, 56, 57, 57]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 52 --> 59
+    line [54, 53, 55, 56, 57, 58]
 ```
 
-2026-11-01 54 → 2026-12-04 57（+3）
+2026-11-02 54 → 2026-12-05 58（+4）
 
 
 ---

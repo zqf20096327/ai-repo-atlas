@@ -1,6 +1,6 @@
 # AIS-Package/aisp
 
-⭐ 16 · Python · LGPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/AIS-Package/aisp) · [官网](http://ais-package.github.io/) · 组织维护
+⭐ 17 · Python · LGPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/AIS-Package/aisp) · [官网](http://ais-package.github.io/) · 组织维护
 
 **Python 人工免疫系统算法库：异常检测/分类/聚类/优化**
 
@@ -45,12 +45,12 @@ AISP 是实现人工免疫系统（AIS）技术的 Python 包，起于 2022 年 
 ```mermaid
 xychart-beta
     title "AIS-Package/aisp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-01 16 → 2026-12-04 16（+0）
+2026-11-02 16 → 2026-12-05 17（+1）
 
 
 ---

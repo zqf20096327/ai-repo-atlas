@@ -45,12 +45,12 @@ TypeScript 命令行工具，拉取 GitHub 仓库或扫描本地目录，将所�
 ```mermaid
 xychart-beta
     title "pedrokohler/github-repo-to-single-file 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 13（+0）
 
 
 ---

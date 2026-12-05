@@ -1,6 +1,6 @@
 # AstralBeamAI/astralbeam
 
-⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/AstralBeamAI/astralbeam) · [官网](https://astralbeam.ai) · 组织维护
+⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/AstralBeamAI/astralbeam) · [官网](https://astralbeam.ai) · 组织维护
 
 **嵌入式 AI agent SDK：给 Web 应用添加 Cursor 风格助手**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "AstralBeamAI/astralbeam 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 27 --> 33
     line [32, 28, 32, 32]
 ```
 
-2026-11-01 32 → 2026-12-04 32（+0）
+2026-11-02 32 → 2026-12-05 32（+0）
 
 
 ---

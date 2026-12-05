@@ -1,6 +1,6 @@
 # yatuk/multi-model-orchestra
 
-⭐ 64 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yatuk/multi-model-orchestra) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yatuk/multi-model-orchestra) · 个人维护 · 中文 README
 
 **为 Claude Code 用户提供多模型分工路由的 agent 技能集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yatuk/multi-model-orchestra 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 24 --> 67
-    line [27, 43, 48, 55, 59, 60, 63, 64, 64]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 24 --> 69
+    line [27, 43, 48, 55, 59, 60, 63, 64, 66]
 ```
 
-2026-11-22 27 → 2026-12-04 64（+37）
+2026-11-22 27 → 2026-12-05 66（+39）
 
 
 ---

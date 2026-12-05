@@ -1,6 +1,6 @@
 # mutuiris/mbiu
 
-⭐ 4 · Python · 推送 2026-12-01 · [GitHub](https://github.com/mutuiris/mbiu) · [官网](https://mbiu-music.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **帮肯尼亚音乐人签约前逐条读懂音乐合同**
 

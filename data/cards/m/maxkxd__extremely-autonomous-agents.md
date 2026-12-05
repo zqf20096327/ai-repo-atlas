@@ -1,6 +1,6 @@
 # maxkxd/extremely-autonomous-agents
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/maxkxd/extremely-autonomous-agents) · [官网](https://extremely.agency) · 个人维护
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/maxkxd/extremely-autonomous-agents) · [官网](https://extremely.agency) · 个人维护
 
 **开源 AI 代理机构桌面应用：多 agent 跑在已有 AI 账号上**
 
@@ -39,6 +39,18 @@
 
 > L3: **Build your paperclip maximizer.** A free, open-source AI agency that runs on
 > L27: - **You decide how involved you are, down to not at all.** Every tool has a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maxkxd/extremely-autonomous-agents 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-04 4 → 2026-12-05 6（+2）
 
 
 ---

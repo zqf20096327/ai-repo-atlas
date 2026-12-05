@@ -1,6 +1,6 @@
 # aiqm/torchani
 
-⭐ 568 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/aiqm/torchani) · [官网](https://aiqm.github.io/torchani/) · 组织维护
+⭐ 568 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/aiqm/torchani) · [官网](https://aiqm.github.io/torchani/) · 组织维护
 
 **训练与研究 ANI 型神经网络原子间势的开源库**
 
@@ -46,12 +46,12 @@ TorchANI 2 是支持训练、开发与研究 ANI 型神经网络原子间势（N
 ```mermaid
 xychart-beta
     title "aiqm/torchani 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-12-05"]
     y-axis "stars" 564 --> 570
     line [566, 565, 567, 568, 569, 568, 568]
 ```
 
-2026-11-01 566 → 2026-12-04 568（+2）
+2026-11-02 566 → 2026-12-05 568（+2）
 
 
 ---

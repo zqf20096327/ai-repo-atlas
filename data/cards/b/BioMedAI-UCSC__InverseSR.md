@@ -1,6 +1,6 @@
 # BioMedAI-UCSC/InverseSR
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/BioMedAI-UCSC/InverseSR) · [官网](http://arxiv.org/abs/2308.12465) · 组织维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/BioMedAI-UCSC/InverseSR) · [官网](http://arxiv.org/abs/2308.12465) · 组织维护
 
 **3D 脑部 MRI 超分辨率重建，基于隐空间扩散模型的无监督方法（MICCAI 2023）**
 
@@ -45,12 +45,12 @@ MICCAI 2023 Early Accept 论文 InverseSR 的 PyTorch 官方实现：利用预�
 ```mermaid
 xychart-beta
     title "BioMedAI-UCSC/InverseSR 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 76 --> 79
+    line [77, 78]
 ```
 
-2026-11-01 77 → 2026-12-04 77（+0）
+2026-11-02 77 → 2026-12-05 78（+1）
 
 
 ---

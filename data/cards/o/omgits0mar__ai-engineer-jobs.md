@@ -1,6 +1,6 @@
 # omgits0mar/ai-engineer-jobs
 
-⭐ 79 · HTML · MIT · 推送 2026-07-06 · [GitHub](https://github.com/omgits0mar/ai-engineer-jobs) · [官网](https://omgits0mar.github.io/ai-engineer-jobs/) · 个人维护
+⭐ 78 · HTML · MIT · 推送 2026-07-06 · [GitHub](https://github.com/omgits0mar/ai-engineer-jobs) · [官网](https://omgits0mar.github.io/ai-engineer-jobs/) · 个人维护
 
 **社区维护的 AI/ML/数据岗位公司目录（213 家，直链招聘页）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "omgits0mar/ai-engineer-jobs 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 78 --> 82
-    line [81, 80, 79, 79]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 77 --> 82
+    line [81, 80, 79, 78]
 ```
 
-2026-11-01 81 → 2026-12-04 79（-2）
+2026-11-02 81 → 2026-12-05 78（-3）
 
 
 ---

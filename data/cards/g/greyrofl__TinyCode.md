@@ -1,6 +1,6 @@
 # greyrofl/TinyCode
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/greyrofl/TinyCode) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/greyrofl/TinyCode) · 个人维护 · 中文 README
 
 **本地优先的终端编程 agent：管理 llama.cpp/Ollama 运行 GGUF 模型写代码**
 
@@ -46,12 +46,12 @@ TinyCode 是一个终端 UI 编程 agent，自管模型生命周期：通过托�
 ```mermaid
 xychart-beta
     title "greyrofl/TinyCode 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-04"]
+    x-axis ["2026-11-15", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-15 3 → 2026-12-04 3（+0）
+2026-11-15 3 → 2026-12-05 3（+0）
 
 
 ---

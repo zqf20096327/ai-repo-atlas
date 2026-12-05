@@ -1,6 +1,6 @@
 # maddiedreese/shard
 
-⭐ 53 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maddiedreese/shard) · 个人维护
+⭐ 54 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maddiedreese/shard) · 个人维护
 
 **跨多台 Mac/Windows 组网聚合算力，本地跑更大 GGUF 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "maddiedreese/shard 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 57
-    line [7, 53]
+    title "maddiedreese/shard 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 58
+    line [7, 53, 54]
 ```
 
-2026-12-03 7 → 2026-12-04 53（+46）
+2026-12-03 7 → 2026-12-05 54（+47）
 
 
 ---

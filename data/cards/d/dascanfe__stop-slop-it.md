@@ -45,12 +45,12 @@ stop-slop 的意大利语改编版，以 Agent Skills 标准格式的技能包�
 ```mermaid
 xychart-beta
     title "dascanfe/stop-slop-it 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-26", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-04 3（+0）
+2026-11-26 3 → 2026-12-05 3（+0）
 
 
 ---

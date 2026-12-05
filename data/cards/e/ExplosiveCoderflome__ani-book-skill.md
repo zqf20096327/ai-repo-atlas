@@ -42,6 +42,18 @@ Ani Book Skill 是一个安装到 Codex 的创作流程 Skill：把开书选题�
 > L17: **Codex 负责理解与创作，Skill 规定流程，本地工具核对状态、版本和依赖。** 你可以逐项决定关键设置，也可以把指定范围交给 Codex 推进。
 > L238: Codex 本身是唯一的创作理解、规划、生成、审校与判断引擎，Python 处理状态校验、检索与导出。小说和拆书资料可以直接在本地工作区阅读和编辑。本项目吸收了 AI-Novel-Writing-Assistant 的长篇生产经
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ExplosiveCoderflome/ani-book-skill 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 124 --> 126
+    line [125, 125]
+```
+
+2026-12-04 125 → 2026-12-05 125（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0258edc1c2f7` · [字段定义](../../DATASET.md)*

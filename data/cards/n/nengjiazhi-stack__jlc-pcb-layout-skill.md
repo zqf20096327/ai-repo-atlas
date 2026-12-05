@@ -1,6 +1,6 @@
 # nengjiazhi-stack/jlc-pcb-layout-skill
 
-⭐ 3 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/nengjiazhi-stack/jlc-pcb-layout-skill) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/nengjiazhi-stack/jlc-pcb-layout-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 用的嘉立创EDA专业版 PCB Layout 规范技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nengjiazhi-stack/jlc-pcb-layout-skill 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 4（+1）
 
 
 ---

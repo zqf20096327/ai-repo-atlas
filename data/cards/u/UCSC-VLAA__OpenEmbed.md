@@ -1,6 +1,6 @@
 # UCSC-VLAA/OpenEmbed
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/UCSC-VLAA/OpenEmbed) · [官网](https://ucsc-vlaa.github.io/OpenEmbed/) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/UCSC-VLAA/OpenEmbed) · [官网](https://ucsc-vlaa.github.io/OpenEmbed/) · 组织维护
 
 **面向检索开发者的多模态嵌入模型（0.8B–9B，开源数据与权重）**
 
@@ -40,6 +40,18 @@ UCSC 团队发布的 4 个多模态嵌入模型，将文本、图像、文档页
 > L33: OpenEmbed embeds text, images, document pages, and image-text combinations into one space. The models, at 0.8B, 2B,
 > L91: from sentence_transformers import SentenceTransformer
 > L107:  vLLM serving
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UCSC-VLAA/OpenEmbed 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 41 --> 54
+    line [42, 53]
+```
+
+2026-12-04 42 → 2026-12-05 53（+11）
 
 
 ---

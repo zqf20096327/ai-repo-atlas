@@ -1,6 +1,6 @@
 # alsgur9865-sketch/second-brain-engine
 
-⭐ 12 · Python · MIT · 推送 2026-06-09 · [GitHub](https://github.com/alsgur9865-sketch/second-brain-engine) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alsgur9865-sketch/second-brain-engine) · 个人维护
 
 **面向 agent 与个人的第二大脑引擎：Markdown 索引+语义搜索+图谱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alsgur9865-sketch/second-brain-engine 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 12（+0）
 
 
 ---

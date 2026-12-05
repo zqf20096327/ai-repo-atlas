@@ -1,6 +1,6 @@
 # Janiecc/chat-memory-refinery
 
-⭐ 18 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Janiecc/chat-memory-refinery) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Janiecc/chat-memory-refinery) · 个人维护 · 中文 README
 
 **把 ChatGPT 聊天导出提炼为可审计长期记忆候选的离线工具**
 
@@ -40,6 +40,18 @@
 > L3: 一个隐私优先、离线优先的参考工具，用来把聊天导出整理成**可审计、结构化的长期记忆候选**。
 > L16: 4. 再交给 **Extractor Agent / 模型提取模块**，由它真正读取内容并产出一个或多个结构化长期记忆候选。
 > L93: Extractor 不是普通文本处理函数，而是记忆流水线里真正负责“提炼”的 **AI Agent / 模型模块**：它读取一条聊天来源任务，判断其中具体有哪些值得长期保留的信息，并返回一个或多个结构化 Memory Candid
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Janiecc/chat-memory-refinery 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 21
+    line [18, 20]
+```
+
+2026-12-04 18 → 2026-12-05 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # cool-japan/numrs
 
-⭐ 56 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/cool-japan/numrs) · [官网](https://github.com/cool-japan/numrs) · 个人维护
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/cool-japan/numrs) · [官网](https://github.com/cool-japan/numrs) · 个人维护
 
 **Rust 高性能数值计算库，NumPy 的 Rust 原生替代**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cool-japan/numrs 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-22", "2026-12-05"]
     y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    line [54, 55, 56, 55]
 ```
 
-2026-11-01 54 → 2026-12-04 56（+2）
+2026-11-02 54 → 2026-12-05 55（+1）
 
 
 ---

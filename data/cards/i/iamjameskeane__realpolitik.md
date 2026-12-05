@@ -1,6 +1,6 @@
 # iamjameskeane/realpolitik
 
-⭐ 44 · TypeScript · MIT · 推送 2026-02-21 · [GitHub](https://github.com/iamjameskeane/realpolitik) · [官网](https://realpolitik.world) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-02-21 · [GitHub](https://github.com/iamjameskeane/realpolitik) · [官网](https://realpolitik.world) · 个人维护
 
 **实时地缘政治事件监测仪表盘，AI 增强分析配 3D 地球**
 
@@ -45,12 +45,12 @@ Next.js + Mapbox 构建的实时地缘政治事件监测仪表盘：聚合 NewsA
 ```mermaid
 xychart-beta
     title "iamjameskeane/realpolitik 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 40 --> 45
-    line [42, 41, 42, 43, 44, 44]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 40 --> 46
+    line [42, 41, 42, 43, 44, 45]
 ```
 
-2026-11-01 42 → 2026-12-04 44（+2）
+2026-11-02 42 → 2026-12-05 45（+3）
 
 
 ---

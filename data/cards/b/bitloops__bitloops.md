@@ -1,6 +1,6 @@
 # bitloops/bitloops
 
-⭐ 246 · Rust · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/bitloops/bitloops) · [官网](https://bitloops.com) · 组织维护
+⭐ 245 · Rust · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/bitloops/bitloops) · [官网](https://bitloops.com) · 组织维护
 
 **为 AI 编程 agent 提供持久化代码库上下文的本地运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bitloops/bitloops 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-05"]
     y-axis "stars" 242 --> 247
-    line [243, 244, 245, 246, 246]
+    line [243, 244, 245, 246, 245]
 ```
 
-2026-11-01 243 → 2026-12-04 246（+3）
+2026-11-02 243 → 2026-12-05 245（+2）
 
 
 ---

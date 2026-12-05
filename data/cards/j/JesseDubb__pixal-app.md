@@ -1,6 +1,6 @@
 # JesseDubb/pixal-app
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/JesseDubb/pixal-app) · [官网](https://getpixal.com) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/JesseDubb/pixal-app) · [官网](https://getpixal.com) · 个人维护
 
 **给不懂节点图的用户的本地 AI 图像/视频/声音生成工作室**
 
@@ -41,6 +41,18 @@
 > L16: **Pixal is a studio for AI images, video and sound that runs on your own PC.** Tell it what you
 > L17: want in plain words. Pixal picks the right model and settings, renders it on your graphics card
 > L54: |**Let your AI assistant drive**|A local HTTP API and an MCP connection let Claude, Cursor or your own scripts queu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JesseDubb/pixal-app 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-04 4 → 2026-12-05 5（+1）
 
 
 ---

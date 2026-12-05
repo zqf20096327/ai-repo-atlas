@@ -1,6 +1,6 @@
 # romanticamaj/llm-agent-playground
 
-⭐ 10 · JavaScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/romanticamaj/llm-agent-playground) · [官网](https://www.garyhsieh.com/ai-lab) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/romanticamaj/llm-agent-playground) · [官网](https://www.garyhsieh.com/ai-lab) · 个人维护 · 中文 README
 
 **给 AI 学习者/讲师的互动式 LLM/Agent 概念教学实验室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "romanticamaj/llm-agent-playground 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-21", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-04 10（+0）
+2026-11-21 10 → 2026-12-05 10（+0）
 
 
 ---

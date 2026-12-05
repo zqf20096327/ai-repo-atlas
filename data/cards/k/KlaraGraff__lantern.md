@@ -1,6 +1,6 @@
 # KlaraGraff/lantern
 
-⭐ 10 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/KlaraGraff/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 个人维护 · 中文 README
+⭐ 12 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KlaraGraff/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 个人维护 · 中文 README
 
 **给语言学习者的 AI 阅读器：解释带上下文、引用回原文**
 
@@ -41,6 +41,18 @@ macOS/Windows 桌面电子书阅读器，本地优先，使用用户自备的 AI
 > L5: **把 AI 放进书里，而不是把书搬进聊天窗口。**
 > L21: **Lantern 是反过来做的。** macOS / Windows 桌面阅读器，本地优先，用你自己的 AI 服务。那些你懒得每次交代的事，它一开始就知道。
 > L175: 2. **填一个 AI 服务** —— 「设置 → AI 配置」，填 OpenAI 兼容 API、Anthropic、Ollama 或自建网关。密钥只存在这台设备上。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KlaraGraff/lantern 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-04 10 → 2026-12-05 12（+2）
 
 
 ---

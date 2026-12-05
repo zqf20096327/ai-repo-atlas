@@ -1,6 +1,6 @@
 # PierfrancescoLijoi/nodo-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/PierfrancescoLijoi/nodo-ai) · [官网](https://github.com/PierfrancescoLijoi/nodo-ai/blob/main/docs/media/nodo-demo.mp4) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/PierfrancescoLijoi/nodo-ai) · [官网](https://github.com/PierfrancescoLijoi/nodo-ai/blob/main/docs/media/nodo-demo.mp4) · 个人维护
 
 **本地优先的会议与文档记忆：录制、转录并给出带出处引用的问答**
 
@@ -46,12 +46,12 @@ NODO 录制或导入会议与文档，生成带说话人标签的时间戳转录
 ```mermaid
 xychart-beta
     title "PierfrancescoLijoi/nodo-ai 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-04 3（+0）
+2026-12-03 3 → 2026-12-05 3（+0）
 
 
 ---

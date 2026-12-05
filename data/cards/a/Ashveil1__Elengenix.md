@@ -42,6 +42,18 @@
 > L96: Elengenix uses **VulnAgent** — a genuine autonomous AI agent with **free will** over tool selection and execution f
 > L239: Supported: OpenAI, Anthropic, Google Gemini, Groq, DeepSeek, Ollama (local), and more.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ashveil1/Elengenix 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-04 13 → 2026-12-05 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `db8b1e9a3684` · [字段定义](../../DATASET.md)*

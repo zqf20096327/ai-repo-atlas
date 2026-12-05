@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vietanhlee/Smart-Traffic-Monitoring-System 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-14", "2026-12-04"]
+    title "vietanhlee/Smart-Traffic-Monitoring-System 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-14", "2026-12-04", "2026-12-05"]
     y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40]
+    line [37, 38, 39, 40, 40]
 ```
 
-2026-11-01 37 → 2026-12-04 40（+3）
+2026-11-02 37 → 2026-12-05 40（+3）
 
 
 ---

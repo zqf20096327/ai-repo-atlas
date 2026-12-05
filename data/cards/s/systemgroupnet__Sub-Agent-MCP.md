@@ -1,6 +1,6 @@
 # systemgroupnet/Sub-Agent-MCP
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-06-09 · [GitHub](https://github.com/systemgroupnet/Sub-Agent-MCP) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-06-09 · [GitHub](https://github.com/systemgroupnet/Sub-Agent-MCP) · 组织维护
 
 **让父 LLM 通过 MCP 委派任务给多个 YAML 定义子代理的服务器**
 
@@ -46,12 +46,12 @@ Python 实现的 MCP 服务器，位于父 LLM（如 Cursor 的 agent）与多�
 ```mermaid
 xychart-beta
     title "systemgroupnet/Sub-Agent-MCP 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-01 16 → 2026-12-04 16（+0）
+2026-11-02 16 → 2026-12-05 17（+1）
 
 
 ---

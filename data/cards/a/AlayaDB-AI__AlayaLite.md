@@ -1,6 +1,6 @@
 # AlayaDB-AI/AlayaLite
 
-⭐ 210 · C++ · AGPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/AlayaDB-AI/AlayaLite) · [官网](http://www.alayadb.tech/) · 组织维护
+⭐ 210 · C++ · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/AlayaDB-AI/AlayaLite) · [官网](http://www.alayadb.tech/) · 组织维护
 
 **面向所有人的轻量级 Python 向量数据库，含内存与磁盘双索引路径**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlayaDB-AI/AlayaLite 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
     y-axis "stars" 209 --> 212
     line [211, 210, 211, 210, 210]
 ```
 
-2026-11-01 211 → 2026-12-04 210（-1）
+2026-11-02 211 → 2026-12-05 210（-1）
 
 
 ---

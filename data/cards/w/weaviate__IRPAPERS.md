@@ -1,6 +1,6 @@
 # weaviate/IRPAPERS
 
-⭐ 35 · Jupyter Notebook · MIT · 推送 2026-09-30 · [GitHub](https://github.com/weaviate/IRPAPERS) · [官网](https://arxiv.org/pdf/2602.17687) · 组织维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-09-30 · [GitHub](https://github.com/weaviate/IRPAPERS) · [官网](https://arxiv.org/pdf/2602.17687) · 组织维护
 
 **科学文献视觉检索与问答基准数据集，附双榜单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/IRPAPERS 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 33 --> 36
+    line [35, 34]
 ```
 
-2026-11-01 35 → 2026-12-04 35（+0）
+2026-11-02 35 → 2026-12-05 34（-1）
 
 
 ---

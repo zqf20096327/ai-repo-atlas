@@ -1,6 +1,6 @@
 # microsoft/EnvOpt
 
-⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/EnvOpt) · [官网](https://microsoft.github.io/EnvOpt/) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/EnvOpt) · [官网](https://microsoft.github.io/EnvOpt/) · 组织维护
 
 **为 agent 策略自动构建训练环境的自进化训练框架**
 
@@ -39,6 +39,18 @@ EnvOpt 通过闭环迭代改进 agent 策略模型：数据 agent 将策略的�
 
 > L16: EnvOpt improves a policy model by building training environments for it. Each iteration:
 > L130: EnvOpt is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent syste
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/EnvOpt 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 12 --> 18
+    line [13, 17]
+```
+
+2026-12-04 13 → 2026-12-05 17（+4）
 
 
 ---

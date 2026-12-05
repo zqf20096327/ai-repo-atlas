@@ -1,6 +1,6 @@
 # JUNERDD/Atd
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JUNERDD/Atd) · [官网](https://atd.best) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/JUNERDD/Atd) · [官网](https://atd.best) · 个人维护
 
 **macOS 开源 AI 桌面 Agent：模型、MCP、computer use 集于一个面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JUNERDD/Atd 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-05"]
     y-axis "stars" 56 --> 60
     line [58, 57, 58, 59, 59]
 ```
 
-2026-11-21 58 → 2026-12-04 59（+1）
+2026-11-21 58 → 2026-12-05 59（+1）
 
 
 ---

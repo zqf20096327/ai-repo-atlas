@@ -1,6 +1,6 @@
 # SecretiveShell/MCP-Bridge
 
-⭐ 922 · Python · MIT · 推送 2025-12-08 · [GitHub](https://github.com/SecretiveShell/MCP-Bridge) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **中间件：为 OpenAI 兼容端点接入 MCP 工具调用**
 
@@ -11,7 +11,7 @@ MCP-Bridge 部署在 OpenAI API 客户端与推理引擎之间：将请求改写
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

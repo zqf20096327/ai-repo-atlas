@@ -1,6 +1,6 @@
 # OnlyTerp/turboquant
 
-⭐ 88 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/OnlyTerp/turboquant) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/OnlyTerp/turboquant) · 个人维护
 
 **Google TurboQuant 论文的开源实现：LLM 推理的 KV cache 量化压缩**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OnlyTerp/turboquant 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 84 --> 89
-    line [85, 86, 87, 88, 88]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 84 --> 90
+    line [85, 86, 87, 88, 89]
 ```
 
-2026-11-01 85 → 2026-12-04 88（+3）
+2026-11-02 85 → 2026-12-05 89（+4）
 
 
 ---

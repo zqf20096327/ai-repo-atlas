@@ -1,6 +1,6 @@
 # drawcms/drawcms
 
-⭐ 49 · TypeScript · AGPL-3.0 · 推送 2026-09-24 · [GitHub](https://github.com/drawcms/drawcms) · [官网](https://drawcms.com) · 组织维护
+⭐ 51 · TypeScript · AGPL-3.0 · 推送 2026-09-24 · [GitHub](https://github.com/drawcms/drawcms) · [官网](https://drawcms.com) · 组织维护
 
 **供人与 AI agent 共同绘制的动画技术图编辑器（WebMCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "drawcms/drawcms 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 34 --> 50
-    line [41, 35, 45, 46, 48, 49, 49]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 34 --> 52
+    line [41, 35, 45, 46, 48, 49, 51]
 ```
 
-2026-11-01 41 → 2026-12-04 49（+8）
+2026-11-02 41 → 2026-12-05 51（+10）
 
 
 ---

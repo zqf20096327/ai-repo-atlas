@@ -1,6 +1,6 @@
 # huiliyi37/Tianshu-harness
 
-⭐ 1,377 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/huiliyi37/Tianshu-harness) · [官网](https://tianshuharness.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **开发者的终端编程 agent 运行时：目标不漂移、交付有验证闭环**
 
@@ -11,7 +11,7 @@ TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端与 VS Code �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

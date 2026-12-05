@@ -1,6 +1,6 @@
 # fronalabs/frona
 
-⭐ 204 · Rust · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/fronalabs/frona) · [官网](https://docs.frona.ai) · 组织维护
+⭐ 203 · Rust · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/fronalabs/frona) · [官网](https://docs.frona.ai) · 组织维护
 
 **自托管个人 AI 助手平台：自主 agent 配工具并对话协作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fronalabs/frona 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-05"]
     y-axis "stars" 199 --> 205
-    line [201, 200, 202, 204, 204]
+    line [201, 200, 202, 204, 203]
 ```
 
-2026-11-01 201 → 2026-12-04 204（+3）
+2026-11-02 201 → 2026-12-05 203（+2）
 
 
 ---

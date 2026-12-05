@@ -1,6 +1,6 @@
 # visoire/workcraft
 
-⭐ 7 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护
+⭐ 8 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护
 
 **本地优先的统一工作区，内置可私有的 AI 助手**
 
@@ -46,12 +46,12 @@ WorkCraft 是一个本地优先的单窗口工作区，整合文档、表格、�
 ```mermaid
 xychart-beta
     title "visoire/workcraft 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 6, 7, 8]
 ```
 
-2026-11-14 3 → 2026-12-04 7（+4）
+2026-11-14 3 → 2026-12-05 8（+5）
 
 
 ---

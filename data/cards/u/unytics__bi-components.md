@@ -1,6 +1,6 @@
 # unytics/bi-components
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/unytics/bi-components) · [官网](https://unytics.io/bi-components/) · 组织维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/unytics/bi-components) · [官网](https://unytics.io/bi-components/) · 组织维护
 
 **可嵌入的仪表盘 HTML 标签库，供 LLM 安全生成仪表盘**
 
@@ -39,6 +39,18 @@ BI Components 以标准 Web Components 形式提供 `<score-card>`、`<bar-chart
 
 > L13: 1. **Let a language model build dashboards for your users, safely.** A dashboard is a few lines of plain HTML, simp
 > L47: The same components run on their own, with DuckDB-WASM querying files in the browser. No backend, no build step:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "unytics/bi-components 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-04 13 → 2026-12-05 13（+0）
 
 
 ---

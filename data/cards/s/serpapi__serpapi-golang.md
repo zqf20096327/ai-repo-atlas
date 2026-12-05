@@ -1,6 +1,6 @@
 # serpapi/serpapi-golang
 
-⭐ 32 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/serpapi/serpapi-golang) · [官网](https://serpapi.com) · 组织维护
+⭐ 32 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/serpapi/serpapi-golang) · [官网](https://serpapi.com) · 组织维护
 
 **SerpApi 官方 Go 库：在 Go 应用中接入搜索引擎结果数据**
 
@@ -45,12 +45,12 @@ SerpApi HTTP 接口的官方 Go 封装库，面向需要在 Go 应用中获取�
 ```mermaid
 xychart-beta
     title "serpapi/serpapi-golang 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-02", "2026-12-05"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-01 30 → 2026-12-04 32（+2）
+2026-11-02 30 → 2026-12-05 32（+2）
 
 
 ---

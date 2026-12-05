@@ -41,6 +41,18 @@
 > L16: This library provides **semantically equivalent** prompts, not just translations.
 > L91: - Cultural adaptation notes included in the `/docs` folder
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AI-Prompt-Development/multilingual-prompt-library 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-04 11 → 2026-12-05 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c7f29c334b15` · [字段定义](../../DATASET.md)*

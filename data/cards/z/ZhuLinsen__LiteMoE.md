@@ -1,6 +1,6 @@
 # ZhuLinsen/LiteMoE
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/ZhuLinsen/LiteMoE) · [官网](https://zhulinsen.github.io/LiteMoE/) · 个人维护 · 中文 README
+⭐ 34 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/ZhuLinsen/LiteMoE) · [官网](https://zhulinsen.github.io/LiteMoE/) · 个人维护 · 中文 README
 
 **可读性优先的 MoE 推理引擎：约 1600 行 Python 学习用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhuLinsen/LiteMoE 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 7 --> 35
-    line [9, 29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 7 --> 36
+    line [9, 29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-02 9 → 2026-12-04 33（+24）
+2026-11-02 9 → 2026-12-05 34（+25）
 
 
 ---

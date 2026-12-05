@@ -1,6 +1,6 @@
 # GeekyWizKid/Sub2APIStatusBar
 
-⭐ 14 · Swift · MIT · 推送 2026-05-21 · [GitHub](https://github.com/GeekyWizKid/Sub2APIStatusBar) · 个人维护 · 中文 README
+⭐ 15 · Swift · MIT · 推送 2026-05-21 · [GitHub](https://github.com/GeekyWizKid/Sub2APIStatusBar) · 个人维护 · 中文 README
 
 **macOS 菜单栏应用：监控 Sub2API 用户的用量与花费**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeekyWizKid/Sub2APIStatusBar 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    line [15, 14, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 14（-1）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

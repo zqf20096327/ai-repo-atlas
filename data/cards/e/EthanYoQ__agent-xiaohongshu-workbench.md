@@ -1,6 +1,6 @@
 # EthanYoQ/agent-xiaohongshu-workbench
 
-⭐ 180 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/EthanYoQ/agent-xiaohongshu-workbench) · 个人维护 · 中文 README
+⭐ 182 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/EthanYoQ/agent-xiaohongshu-workbench) · 个人维护 · 中文 README
 
 **面向多账号创作者的小红书图文内容本地 Agent 工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EthanYoQ/agent-xiaohongshu-workbench 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 157 --> 182
-    line [167, 159, 168, 171, 173, 174, 176, 177, 176, 177, 179, 180]
+    title "EthanYoQ/agent-xiaohongshu-workbench 星数(近 13 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 157 --> 184
+    line [167, 159, 168, 171, 173, 174, 176, 177, 176, 177, 179, 180, 182]
 ```
 
-2026-11-01 167 → 2026-12-04 180（+13）
+2026-11-02 167 → 2026-12-05 182（+15）
 
 
 ---

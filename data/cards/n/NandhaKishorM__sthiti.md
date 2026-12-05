@@ -1,6 +1,6 @@
 # NandhaKishorM/sthiti
 
-⭐ 112 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
+⭐ 130 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
 
 **给研究者的持续学习实验框架：冻结模型在使用中被逐条校验地学习**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NandhaKishorM/sthiti 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 41 --> 118
-    line [47, 112]
+    title "NandhaKishorM/sthiti 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 39 --> 138
+    line [47, 112, 130]
 ```
 
-2026-12-03 47 → 2026-12-04 112（+65）
+2026-12-03 47 → 2026-12-05 130（+83）
 
 
 ---

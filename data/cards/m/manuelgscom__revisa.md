@@ -1,6 +1,6 @@
 # manuelgscom/revisa
 
-⭐ 6 · C++ · MIT · 推送 2026-11-08 · [GitHub](https://github.com/manuelgscom/revisa) · [官网](https://manuelgs.com/en/revisa/) · 个人维护
+⭐ 7 · C++ · MIT · 推送 2026-11-08 · [GitHub](https://github.com/manuelgscom/revisa) · [官网](https://manuelgs.com/en/revisa/) · 个人维护
 
 **给西语写作者的离线全文校对器：选中文字按快捷键即获修正**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "manuelgscom/revisa 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-18", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-10", "2026-11-18", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-10 4 → 2026-12-04 6（+2）
+2026-11-10 4 → 2026-12-05 7（+3）
 
 
 ---

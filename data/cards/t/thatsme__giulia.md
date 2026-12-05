@@ -1,6 +1,6 @@
 # thatsme/giulia
 
-⭐ 74 · Elixir · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
+⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
 
 **给 Elixir 开发者的本地优先代码智能守护进程，供 LLM 客户端调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thatsme/giulia 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
     y-axis "stars" 71 --> 75
     line [73, 72, 73, 74, 74]
 ```
 
-2026-11-01 73 → 2026-12-04 74（+1）
+2026-11-02 73 → 2026-12-05 74（+1）
 
 
 ---

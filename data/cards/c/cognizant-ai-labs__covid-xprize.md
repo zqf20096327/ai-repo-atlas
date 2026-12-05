@@ -45,12 +45,12 @@ Cognizant 维护的 XPRIZE Pandemic Response Challenge 官方起步仓库：提�
 ```mermaid
 xychart-beta
     title "cognizant-ai-labs/covid-xprize 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-01 38 → 2026-12-04 38（+0）
+2026-11-02 38 → 2026-12-05 38（+0）
 
 
 ---

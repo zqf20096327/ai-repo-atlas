@@ -1,6 +1,6 @@
 # walksls/dsh-degeneration-kit
 
-⭐ 27 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/walksls/dsh-degeneration-kit) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/walksls/dsh-degeneration-kit) · 个人维护 · 中文 README
 
 **DSH 插件套件：折叠退化思考块并按水位自动压缩上下文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "walksls/dsh-degeneration-kit 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 12 --> 28
-    line [17, 18, 13, 22, 23, 24, 25, 26, 27, 27]
+    title "walksls/dsh-degeneration-kit 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 12 --> 29
+    line [18, 13, 22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-01 17 → 2026-12-04 27（+10）
+2026-11-02 18 → 2026-12-05 28（+10）
 
 
 ---

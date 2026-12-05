@@ -1,6 +1,6 @@
 # tancheng33/tingo
 
-⭐ 51 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
+⭐ 51 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
 
 **给 Mac 用户的本地会议纪要应用：录音不上传、逐句可溯源**
 
@@ -46,12 +46,12 @@ Tingo 是一款本地优先的 macOS 会议纪要应用：录制 Zoom/Teams/Goog
 ```mermaid
 xychart-beta
     title "tancheng33/tingo 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05"]
     y-axis "stars" 42 --> 52
     line [43, 44, 45, 46, 47, 48, 49, 50, 51, 51]
 ```
 
-2026-11-08 43 → 2026-12-04 51（+8）
+2026-11-08 43 → 2026-12-05 51（+8）
 
 
 ---

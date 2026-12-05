@@ -1,6 +1,6 @@
 # rocklambros/any2md
 
-⭐ 24 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/rocklambros/any2md) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rocklambros/any2md) · 个人维护
 
 **将 PDF/DOCX/HTML/URL/TXT 转为面向 RAG 的规范 Markdown 的 CLI 工具**
 
@@ -45,12 +45,12 @@ Python CLI 工具，读取 PDF、DOCX、HTML、URL 与纯文本，输出带固�
 ```mermaid
 xychart-beta
     title "rocklambros/any2md 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-05"]
     y-axis "stars" 21 --> 25
     line [23, 22, 23, 24, 24]
 ```
 
-2026-11-01 23 → 2026-12-04 24（+1）
+2026-11-02 23 → 2026-12-05 24（+1）
 
 
 ---

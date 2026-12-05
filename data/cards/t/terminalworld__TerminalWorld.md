@@ -1,6 +1,6 @@
 # terminalworld/TerminalWorld
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/terminalworld/TerminalWorld) · [官网](https://terminalworld.ai/) · 组织维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/terminalworld/TerminalWorld) · [官网](https://terminalworld.ai/) · 组织维护
 
 **真实终端任务 agent 基准：从录屏逆向工程 1,530 个评测任务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "terminalworld/TerminalWorld 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 53 --> 56
-    line [54, 55]
+    title "terminalworld/TerminalWorld 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56]
 ```
 
-2026-11-08 54 → 2026-12-04 55（+1）
+2026-11-08 54 → 2026-12-05 56（+2）
 
 
 ---

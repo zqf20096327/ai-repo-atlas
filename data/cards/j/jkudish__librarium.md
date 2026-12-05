@@ -1,6 +1,6 @@
 # jkudish/librarium
 
-⭐ 137 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jkudish/librarium) · [官网](https://librarium.si) · 个人维护
+⭐ 137 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jkudish/librarium) · [官网](https://librarium.si) · 个人维护
 
 **把一个研究问题发给多个搜索与 AI 源并保存答案、引用与成本的工具**
 
@@ -47,12 +47,12 @@ Librarium 将单个研究问题并行发给用户选定的 16 个搜索/AI 源�
 ```mermaid
 xychart-beta
     title "jkudish/librarium 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
     y-axis "stars" 134 --> 139
     line [136, 135, 138, 137, 137]
 ```
 
-2026-11-01 136 → 2026-12-04 137（+1）
+2026-11-02 136 → 2026-12-05 137（+1）
 
 
 ---

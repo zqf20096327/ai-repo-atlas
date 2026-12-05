@@ -1,6 +1,6 @@
 # alwayswdc/sci-papers-downloder
 
-⭐ 34 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/alwayswdc/sci-papers-downloder) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/alwayswdc/sci-papers-downloder) · 个人维护 · 中文 README
 
 **为 AI agent 提供的学术论文检索下载技能：Scopus 搜索+Unpaywall 优先下载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alwayswdc/sci-papers-downloder 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 30 --> 35
-    line [32, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 30 --> 37
+    line [32, 31, 32, 33, 34, 36]
 ```
 
-2026-11-01 32 → 2026-12-04 34（+2）
+2026-11-02 32 → 2026-12-05 36（+4）
 
 
 ---

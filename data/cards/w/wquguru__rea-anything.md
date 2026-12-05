@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wquguru/rea-anything 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "wquguru/rea-anything 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 50 --> 56
-    line [51, 55]
+    line [51, 55, 55]
 ```
 
-2026-12-03 51 → 2026-12-04 55（+4）
+2026-12-03 51 → 2026-12-05 55（+4）
 
 
 ---

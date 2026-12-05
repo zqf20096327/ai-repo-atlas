@@ -1,6 +1,6 @@
 # pixelsmasher13/gridpath
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/pixelsmasher13/gridpath) · [官网](https://gridpath.dev) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pixelsmasher13/gridpath) · [官网](https://gridpath.dev) · 个人维护
 
 **可嵌入网页的电子表格组件与 MCP 服务器，读取保存 .xlsx**
 
@@ -47,12 +47,12 @@ GridPath 提供三部分：可嵌入 Web 应用的 React 电子表格组件（Ru
 ```mermaid
 xychart-beta
     title "pixelsmasher13/gridpath 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-05"]
     y-axis "stars" 5 --> 12
     line [10, 6, 10, 11, 11]
 ```
 
-2026-11-01 10 → 2026-12-04 11（+1）
+2026-11-02 10 → 2026-12-05 11（+1）
 
 
 ---

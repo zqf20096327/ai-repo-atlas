@@ -1,6 +1,6 @@
 # EEthanShi/awesome-superposition
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/EEthanShi/awesome-superposition) · [官网](https://eethanshi.github.io/awesome-superposition/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EEthanShi/awesome-superposition) · [官网](https://eethanshi.github.io/awesome-superposition/) · 个人维护
 
 **神经网络特征叠加的论文阅读清单，附每日 arXiv 更新**
 
@@ -39,6 +39,18 @@
 
 > L14:  A curated reading list on feature superposition in neural networks, from theory to practice, and a feed of new arX
 > L39: ## Reading list
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EEthanShi/awesome-superposition 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

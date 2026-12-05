@@ -1,6 +1,6 @@
 # microsoft/Conversation-Knowledge-Mining-Solution-Accelerator
 
-⭐ 481 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator) · 组织维护
+⭐ 482 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator) · 组织维护
 
 **企业用生成式 AI 从对话数据中挖掘洞察的方案模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Conversation-Knowledge-Mining-Solution-Accelerator 星数(近 7 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 477 --> 482
-    line [478, 479, 480, 481, 480, 481, 481]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 477 --> 483
+    line [478, 479, 480, 481, 480, 481, 482]
 ```
 
-2026-10-31 478 → 2026-12-04 481（+3）
+2026-11-01 478 → 2026-12-05 482（+4）
 
 
 ---

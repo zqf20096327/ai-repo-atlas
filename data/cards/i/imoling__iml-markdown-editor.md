@@ -1,6 +1,6 @@
 # imoling/iml-markdown-editor
 
-⭐ 60 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/imoling/iml-markdown-editor) · [官网](https://github.com/imoling/iml-markdown-editor/releases/latest) · 个人维护 · 中文 README
+⭐ 61 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/imoling/iml-markdown-editor) · [官网](https://github.com/imoling/iml-markdown-editor/releases/latest) · 个人维护 · 中文 README
 
 **本地 AI 的 Markdown 笔记编辑器：转写、问答、生图不出本机**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imoling/iml-markdown-editor 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-05"]
     y-axis "stars" 46 --> 62
-    line [53, 47, 55, 56, 57, 59, 61, 60, 60]
+    line [53, 47, 55, 56, 57, 59, 61, 60, 61]
 ```
 
-2026-11-01 53 → 2026-12-04 60（+7）
+2026-11-02 53 → 2026-12-05 61（+8）
 
 
 ---

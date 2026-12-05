@@ -1,6 +1,6 @@
 # Notcokeaddictedanymore/aiexplorers
 
-⭐ 10 · HTML · MIT · 推送 2026-06-01 · [GitHub](https://github.com/Notcokeaddictedanymore/aiexplorers) · [官网](https://aiexplorers.cn) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-06-01 · [GitHub](https://github.com/Notcokeaddictedanymore/aiexplorers) · [官网](https://aiexplorers.cn) · 个人维护 · 中文 README
 
 **中国 K-9 学生的中英双语零代码 AI 素养课程（28 个任务）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Notcokeaddictedanymore/aiexplorers 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-19", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-19 10 → 2026-12-04 10（+0）
+2026-11-19 10 → 2026-12-05 11（+1）
 
 
 ---

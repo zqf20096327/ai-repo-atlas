@@ -1,6 +1,6 @@
 # mcpshim/mcpshim
 
-⭐ 66 · Go · MIT · 推送 2026-08-13 · [GitHub](https://github.com/mcpshim/mcpshim) · [官网](https://mcpshim.dev) · 组织维护
+⭐ 67 · Go · MIT · 推送 2026-08-13 · [GitHub](https://github.com/mcpshim/mcpshim) · [官网](https://mcpshim.dev) · 组织维护
 
 **把远程 MCP 服务器与 HTTP API 封装成本地 CLI 命令的守护进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mcpshim/mcpshim 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-11-01 66 → 2026-12-04 66（+0）
+2026-11-02 66 → 2026-12-05 67（+1）
 
 
 ---

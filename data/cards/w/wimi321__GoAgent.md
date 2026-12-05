@@ -1,6 +1,6 @@
 # wimi321/GoAgent
 
-⭐ 62 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/wimi321/GoAgent) · [官网](https://github.com/wimi321/GoAgent/releases/latest) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/wimi321/GoAgent) · [官网](https://github.com/wimi321/GoAgent/releases/latest) · 个人维护 · 中文 README
 
 **本地优先的桌面围棋学习工作台，KataGo+多模态LLM当AI老师**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wimi321/GoAgent 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-15", "2026-11-22", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 57 --> 63
-    line [59, 58, 59, 60, 61, 62]
+    title "wimi321/GoAgent 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-15", "2026-11-22", "2026-11-30", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 57 --> 64
+    line [59, 58, 59, 60, 61, 62, 63]
 ```
 
-2026-11-01 59 → 2026-12-04 62（+3）
+2026-11-02 59 → 2026-12-05 63（+4）
 
 
 ---

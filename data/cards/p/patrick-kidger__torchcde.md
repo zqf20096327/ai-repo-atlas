@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "patrick-kidger/torchcde 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "patrick-kidger/torchcde 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 497 --> 500
-    line [498, 499]
+    line [498, 499, 499]
 ```
 
-2026-12-03 498 → 2026-12-04 499（+1）
+2026-12-03 498 → 2026-12-05 499（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # rmpaolillo/DbCraft
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/rmpaolillo/DbCraft) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rmpaolillo/DbCraft) · 个人维护
 
 **面向开发者的 Rust 原生多数据库桌面客户端，内置 AI 助手**
 
@@ -40,6 +40,18 @@
 > L8: **A fast, native, open-source desktop database client written in Rust.**
 > L15: It also has a built-in **AI assistant**: ask in plain language and it reads the structure and data of your database
 > L45: |**AI chat**|An AI assistant in a panel on the right (**Chat AI** in the toolbar), the same as OpenSlate's: it writ
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rmpaolillo/DbCraft 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

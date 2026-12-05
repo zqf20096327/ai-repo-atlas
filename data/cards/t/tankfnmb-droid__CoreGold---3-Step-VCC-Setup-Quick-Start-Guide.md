@@ -1,6 +1,6 @@
 # tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide
 
-⭐ 121 · 推送 2026-10-30 · [GitHub](https://github.com/tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 128 · 推送 2026-10-30 · [GitHub](https://github.com/tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **CoreGold 海外虚拟卡开卡充值的三步图文指南**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 0 --> 132
-    line [11, 15, 54, 75, 89, 94, 99, 96, 97, 98, 99, 118, 119, 121]
+    title "tankfnmb-droid/CoreGold---3-Step-VCC-Setup-Quick-Start-Guide 星数(近 15 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 139
+    line [11, 15, 54, 75, 89, 94, 99, 96, 97, 98, 99, 118, 119, 121, 128]
 ```
 
-2026-10-31 11 → 2026-12-04 121（+110）
+2026-10-31 11 → 2026-12-05 128（+117）
 
 
 ---

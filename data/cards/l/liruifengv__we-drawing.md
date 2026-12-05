@@ -1,6 +1,6 @@
 # liruifengv/we-drawing
 
-⭐ 631 · TypeScript · MIT · 推送 2025-12-31 · [GitHub](https://github.com/liruifengv/we-drawing) · [官网](https://we-drawing.com) · 个人维护 · 中文 README
+⭐ 632 · TypeScript · MIT · 推送 2025-12-31 · [GitHub](https://github.com/liruifengv/we-drawing) · [官网](https://we-drawing.com) · 个人维护 · 中文 README
 
 **每天一句中国古诗词自动生成 AI 配图的网站项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liruifengv/we-drawing 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-05"]
     y-axis "stars" 630 --> 634
-    line [632, 633, 631, 632, 631, 631]
+    line [632, 633, 631, 632, 631, 632]
 ```
 
-2026-11-01 632 → 2026-12-04 631（-1）
+2026-11-02 632 → 2026-12-05 632（+0）
 
 
 ---

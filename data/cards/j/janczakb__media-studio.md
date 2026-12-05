@@ -1,6 +1,6 @@
 # janczakb/media-studio
 
-⭐ 4 · PHP · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/janczakb/media-studio) · [官网](https://studio.bjanczak.com/) · 个人维护
+⭐ 4 · PHP · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/janczakb/media-studio) · [官网](https://studio.bjanczak.com/) · 个人维护
 
 **Laravel/Filament 自托管媒体库：组织、预览、编辑与分享资产**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "janczakb/media-studio 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 4（+0）
 
 
 ---

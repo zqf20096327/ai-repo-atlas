@@ -1,6 +1,6 @@
 # triton-inference-server/dali_backend
 
-⭐ 148 · C++ · MIT · 推送 2026-11-19 · [GitHub](https://github.com/triton-inference-server/dali_backend) · [官网](https://docs.nvidia.com/deeplearning/dali/user-guide/docs/index.html) · 组织维护
+⭐ 148 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/triton-inference-server/dali_backend) · [官网](https://docs.nvidia.com/deeplearning/dali/user-guide/docs/index.html) · 组织维护
 
 **让 Triton 推理服务器运行 DALI GPU 数据预处理管线的后端**
 
@@ -46,12 +46,12 @@ NVIDIA 官方维护的 Triton Inference Server 后端，使用户能把 DALI Pyt
 ```mermaid
 xychart-beta
     title "triton-inference-server/dali_backend 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-11-01 148 → 2026-12-04 148（+0）
+2026-11-02 148 → 2026-12-05 148（+0）
 
 
 ---

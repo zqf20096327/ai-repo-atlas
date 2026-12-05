@@ -1,6 +1,6 @@
 # erwinkramer/enframe
 
-⭐ 6 · C# · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/erwinkramer/enframe) · [官网](https://guanchen.nl) · 个人维护
+⭐ 6 · C# · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/erwinkramer/enframe) · [官网](https://guanchen.nl) · 个人维护
 
 **把任意 OpenAPI 规范包装成 MCP 服务器的容器化 sidecar**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erwinkramer/enframe 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-11-14", "2026-11-18", "2026-12-05"]
     y-axis "stars" 2 --> 7
     line [3, 5, 6, 6]
 ```
 
-2026-11-08 3 → 2026-12-04 6（+3）
+2026-11-08 3 → 2026-12-05 6（+3）
 
 
 ---

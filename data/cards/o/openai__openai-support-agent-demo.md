@@ -1,6 +1,6 @@
 # openai/openai-support-agent-demo
 
-⭐ 209 · TypeScript · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/openai/openai-support-agent-demo) · 组织维护
+⭐ 210 · TypeScript · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/openai/openai-support-agent-demo) · 组织维护
 
 **OpenAI 官方演示：NextJS 客服 Agent，人工在环控制敏感操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/openai-support-agent-demo 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 204 --> 210
-    line [206, 205, 206, 207, 208, 209, 209]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 204 --> 211
+    line [206, 205, 206, 207, 208, 209, 210]
 ```
 
-2026-11-01 206 → 2026-12-04 209（+3）
+2026-11-02 206 → 2026-12-05 210（+4）
 
 
 ---

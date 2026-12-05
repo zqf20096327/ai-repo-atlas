@@ -42,6 +42,18 @@ potato box 是一个本地优先的桌面 AI 工作区（Tauri 2 + React + Rust�
 > L64: |Retrieval and reasoning|Keyword search, graph-aware retrieval, optional LanceDB vectors, explicit context budgets,
 > L169: potato box is a Tauri 2 desktop application with a React 19/TypeScript frontend and a Rust backend. The frontend o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "potatohoney-p/potato_wiki_box 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-04 19 → 2026-12-05 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0b2198c151e0` · [字段定义](../../DATASET.md)*

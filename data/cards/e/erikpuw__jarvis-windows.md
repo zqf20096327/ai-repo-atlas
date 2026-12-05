@@ -42,6 +42,18 @@
 > L21: Hệ thống được thiết kế theo kiến trúc **định tuyến công cụ phẳng (Flat Tool Routing)**, dùng LLM chính để quyết địn
 > L92: - llama.cpp server tương thích OpenAI API: LLM mặc định ở cổng `8080`, embedding ở `8081`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erikpuw/jarvis-windows 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2976df18f5cb` · [字段定义](../../DATASET.md)*

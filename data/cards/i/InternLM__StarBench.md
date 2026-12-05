@@ -1,6 +1,6 @@
 # InternLM/StarBench
 
-⭐ 48 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/InternLM/StarBench) · [官网](https://internlm.github.io/StarBench/) · 组织维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/InternLM/StarBench) · [官网](https://internlm.github.io/StarBench/) · 组织维护 · 中文 README
 
 **音频 4D 时空推理基准数据集与评测管线（ICLR 2026）**
 
@@ -45,12 +45,12 @@ STAR-Bench 是一个评测音频模型时空推理能力（audio 4D intelligence
 ```mermaid
 xychart-beta
     title "InternLM/StarBench 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 45 --> 49
-    line [47, 46, 48, 48]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 45 --> 50
+    line [47, 46, 48, 49]
 ```
 
-2026-11-01 47 → 2026-12-04 48（+1）
+2026-11-02 47 → 2026-12-05 49（+2）
 
 
 ---

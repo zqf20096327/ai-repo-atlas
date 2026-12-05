@@ -1,6 +1,6 @@
 # justinwetch/SkillEval
 
-⭐ 35 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/justinwetch/SkillEval) · 个人维护
+⭐ 36 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/justinwetch/SkillEval) · 个人维护
 
 **AI Skill 的 A/B 评测工作台：双技能跑批并打分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "justinwetch/SkillEval 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 32 --> 36
-    line [35, 33, 35, 35]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 32 --> 37
+    line [35, 33, 35, 36]
 ```
 
-2026-11-01 35 → 2026-12-04 35（+0）
+2026-11-02 35 → 2026-12-05 36（+1）
 
 
 ---

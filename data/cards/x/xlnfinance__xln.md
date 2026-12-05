@@ -1,6 +1,6 @@
 # xlnfinance/xln
 
-⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
+⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
 
 **给金融机构账户做可证明、可验证的 L2 结算网络**
 
@@ -45,12 +45,12 @@ xln（Cross-Local Network）是一个基于 J/E/A（管辖区/实体/双边账�
 ```mermaid
 xychart-beta
     title "xlnfinance/xln 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-01 102 → 2026-12-04 102（+0）
+2026-11-02 102 → 2026-12-05 102（+0）
 
 
 ---

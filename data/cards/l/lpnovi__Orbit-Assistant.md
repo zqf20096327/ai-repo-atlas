@@ -1,6 +1,6 @@
 # lpnovi/Orbit-Assistant
 
-⭐ 15 · Java · MPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lpnovi/Orbit-Assistant) · 个人维护
+⭐ 15 · Java · MPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/lpnovi/Orbit-Assistant) · 个人维护
 
 **Android 全局 AI 助手应用：侧键唤起、屏幕上下文与设备操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lpnovi/Orbit-Assistant 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-28", "2026-12-05"]
     y-axis "stars" 9 --> 16
     line [10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-10-30 10 → 2026-12-04 15（+5）
+2026-10-31 10 → 2026-12-05 15（+5）
 
 
 ---

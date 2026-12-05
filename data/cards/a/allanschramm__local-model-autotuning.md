@@ -1,6 +1,6 @@
 # allanschramm/local-model-autotuning
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/allanschramm/local-model-autotuning) · [官网](https://ailocal.com.br/) · 个人维护 · 中文 README
+⭐ 27 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/allanschramm/local-model-autotuning) · [官网](https://ailocal.com.br/) · 个人维护 · 中文 README
 
 **llama.cpp 本地模型运行时参数的自动调优工具（爬山循环）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "allanschramm/local-model-autotuning 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
     y-axis "stars" 24 --> 28
     line [26, 25, 26, 27, 27]
 ```
 
-2026-11-01 26 → 2026-12-04 27（+1）
+2026-11-02 26 → 2026-12-05 27（+1）
 
 
 ---

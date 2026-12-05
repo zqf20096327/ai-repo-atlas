@@ -1,6 +1,6 @@
 # erikholmberg/ai-pm-toolkit
 
-⭐ 37 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/erikholmberg/ai-pm-toolkit) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/erikholmberg/ai-pm-toolkit) · 个人维护
 
 **面向 AI 产品经理的提示词、模板、脚本与框架工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erikholmberg/ai-pm-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 34 --> 38
-    line [35, 37, 37]
+    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 34 --> 39
+    line [35, 37, 38]
 ```
 
-2026-11-01 35 → 2026-12-04 37（+2）
+2026-11-02 35 → 2026-12-05 38（+3）
 
 
 ---

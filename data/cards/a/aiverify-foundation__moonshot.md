@@ -1,6 +1,6 @@
 # aiverify-foundation/moonshot
 
-⭐ 367 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/aiverify-foundation/moonshot) · [官网](https://aiverify-foundation.github.io/moonshot/) · 组织维护
+⭐ 368 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/aiverify-foundation/moonshot) · [官网](https://aiverify-foundation.github.io/moonshot/) · 组织维护
 
 **面向 LLM 应用与模型的基准评测与红队测试工具**
 
@@ -46,12 +46,12 @@ AI Verify Foundation 开发的评测工具，将基准测试与红队攻击整�
 ```mermaid
 xychart-beta
     title "aiverify-foundation/moonshot 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 358 --> 368
-    line [359, 361, 363, 364, 366, 367, 367]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 358 --> 369
+    line [359, 361, 363, 364, 366, 367, 368]
 ```
 
-2026-11-01 359 → 2026-12-04 367（+8）
+2026-11-02 359 → 2026-12-05 368（+9）
 
 
 ---

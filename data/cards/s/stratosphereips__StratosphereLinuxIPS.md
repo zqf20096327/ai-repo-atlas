@@ -1,6 +1,6 @@
 # stratosphereips/StratosphereLinuxIPS
 
-⭐ 912 · Python · GPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/stratosphereips/StratosphereLinuxIPS) · 组织维护
+⭐ 912 · Python · GPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/stratosphereips/StratosphereLinuxIPS) · 组织维护
 
 **基于机器学习的行为式网络入侵检测/防御系统（IDS/IPS）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stratosphereips/StratosphereLinuxIPS 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04"]
+    title "stratosphereips/StratosphereLinuxIPS 星数(近 11 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05"]
     y-axis "stars" 894 --> 913
-    line [899, 900, 895, 903, 905, 906, 907, 908, 909, 910, 912, 912]
+    line [900, 895, 903, 905, 906, 907, 908, 909, 910, 912, 912]
 ```
 
-2026-11-01 899 → 2026-12-04 912（+13）
+2026-11-02 900 → 2026-12-05 912（+12）
 
 
 ---

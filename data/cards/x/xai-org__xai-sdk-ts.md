@@ -1,6 +1,6 @@
 # xai-org/xai-sdk-ts
 
-⭐ 90 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
+⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
 
 **为 TypeScript 开发者提供的官方 SpaceXSI API SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xai-org/xai-sdk-ts 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-11-14", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 66 --> 92
-    line [68, 69, 70, 73, 78, 80, 85, 89, 90]
+    title "xai-org/xai-sdk-ts 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-12", "2026-11-14", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 66 --> 93
+    line [68, 69, 70, 73, 78, 80, 85, 89, 90, 91]
 ```
 
-2026-11-01 68 → 2026-12-04 90（+22）
+2026-11-02 68 → 2026-12-05 91（+23）
 
 
 ---

@@ -1,6 +1,6 @@
 # celiarceron-byte/meta-muse-wonder-code-subscription
 
-⭐ 117 · 推送 2026-11-09 · [GitHub](https://github.com/celiarceron-byte/meta-muse-wonder-code-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 123 · 推送 2026-11-09 · [GitHub](https://github.com/celiarceron-byte/meta-muse-wonder-code-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡以开通 AI 编程模型订阅的营销内容**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "celiarceron-byte/meta-muse-wonder-code-subscription 星数(近 16 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 9 --> 126
-    line [18, 31, 36, 39, 38, 35, 36, 39, 48, 63, 86, 110, 112, 113, 116, 117]
+    title "celiarceron-byte/meta-muse-wonder-code-subscription 星数(近 17 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 8 --> 133
+    line [18, 31, 36, 39, 38, 35, 36, 39, 48, 63, 86, 110, 112, 113, 116, 117, 123]
 ```
 
-2026-11-10 18 → 2026-12-04 117（+99）
+2026-11-10 18 → 2026-12-05 123（+105）
 
 
 ---

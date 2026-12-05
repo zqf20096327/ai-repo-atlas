@@ -1,6 +1,6 @@
 # benitomartin/substack-newsletters-search-course
 
-⭐ 93 · Python · MIT · 推送 2026-01-29 · [GitHub](https://github.com/benitomartin/substack-newsletters-search-course) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-01-29 · [GitHub](https://github.com/benitomartin/substack-newsletters-search-course) · 个人维护
 
 **构建生产级 RAG 新闻检索系统的免费实战课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "benitomartin/substack-newsletters-search-course 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-01 93 → 2026-12-04 93（+0）
+2026-11-02 93 → 2026-12-05 94（+1）
 
 
 ---

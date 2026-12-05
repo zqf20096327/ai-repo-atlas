@@ -1,6 +1,6 @@
 # chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02
 
-⭐ 12 · 推送 2026-12-03 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 20 · 推送 2026-12-03 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 USDT 虚拟卡用户的 VISA/Mastercard 选型教程海报**
 
@@ -38,6 +38,18 @@ CoreGold 平台的一篇选卡教程/宣传内容：围绕 VISA 与 Mastercard �
 
 > L2: 支付小课堂 EP.02：VISA 和 Mastercard 虚拟信用卡到底怎么选？结合 CoreGold 对比海报，从全球覆盖、费用与额度控制、支付安全与成功率、Apple Pay / Google Pay 绑定以及 AI、云服务、
 > L31: #### 6. 适用场景：AI 订阅、云服务器、海淘等按用途分卡
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chandraputrajogja-sudo/coregold-usdt-vcc-visa-vs-mastercard-selection-guide-ep02 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 11 --> 21
+    line [12, 20]
+```
+
+2026-12-04 12 → 2026-12-05 20（+8）
 
 
 ---

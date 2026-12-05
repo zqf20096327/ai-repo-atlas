@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "niuniu-869/humanitys-last-math-book 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    title "niuniu-869/humanitys-last-math-book 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-11-01 15 → 2026-12-04 17（+2）
+2026-11-02 15 → 2026-12-05 17（+2）
 
 
 ---

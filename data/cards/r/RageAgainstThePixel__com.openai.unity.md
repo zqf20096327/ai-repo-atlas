@@ -1,6 +1,6 @@
 # RageAgainstThePixel/com.openai.unity
 
-⭐ 597 · C# · MIT · 推送 2026-11-01 · [GitHub](https://github.com/RageAgainstThePixel/com.openai.unity) · [官网](https://openai.com) · 个人维护
+⭐ 596 · C# · MIT · 推送 2026-11-01 · [GitHub](https://github.com/RageAgainstThePixel/com.openai.unity) · [官网](https://openai.com) · 个人维护
 
 **供 Unity 开发者调用 OpenAI REST API 的非官方客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RageAgainstThePixel/com.openai.unity 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 596 --> 599
-    line [598, 597, 597]
+    x-axis ["2026-11-02", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 595 --> 599
+    line [598, 597, 596]
 ```
 
-2026-11-01 598 → 2026-12-04 597（-1）
+2026-11-02 598 → 2026-12-05 596（-2）
 
 
 ---

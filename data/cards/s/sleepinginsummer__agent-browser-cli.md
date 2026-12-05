@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-browser-cli
 
-⭐ 650 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sleepinginsummer/agent-browser-cli) · [官网](https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli) · 个人维护 · 中文 README
+⭐ 652 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sleepinginsummer/agent-browser-cli) · [官网](https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli) · 个人维护 · 中文 README
 
 **给 AI Agent 提供浏览器感知与控制能力的 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sleepinginsummer/agent-browser-cli 星数(近 18 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04"]
+    title "sleepinginsummer/agent-browser-cli 星数(近 17 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05"]
     y-axis "stars" 636 --> 653
-    line [640, 641, 637, 645, 648, 649, 650, 651, 652, 651, 650, 649, 650, 651, 652, 651, 650, 650]
+    line [641, 637, 645, 648, 649, 650, 651, 652, 651, 650, 649, 650, 651, 652, 651, 650, 652]
 ```
 
-2026-11-01 640 → 2026-12-04 650（+10）
+2026-11-02 641 → 2026-12-05 652（+11）
 
 
 ---

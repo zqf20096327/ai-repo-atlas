@@ -1,6 +1,6 @@
 # clifton/rstructor
 
-⭐ 34 · Rust · MIT · 推送 2026-10-11 · [GitHub](https://github.com/clifton/rstructor) · [官网](https://crates.io/crates/rstructor) · 个人维护
+⭐ 35 · Rust · MIT · 推送 2026-10-11 · [GitHub](https://github.com/clifton/rstructor) · [官网](https://crates.io/crates/rstructor) · 个人维护
 
 **Rust 版 Instructor：从 LLM 提取经校验的结构化数据到原生类型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "clifton/rstructor 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-01 33 → 2026-12-04 34（+1）
+2026-11-02 33 → 2026-12-05 35（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # zero8dotdev/smriti
 
-⭐ 42 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/zero8dotdev/smriti) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/zero8dotdev/smriti) · 个人维护
 
 **AI 编程团队的共享记忆层：跨 agent 捕获、索引、召回会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zero8dotdev/smriti 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-27", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 42, 43]
 ```
 
-2026-11-01 39 → 2026-12-04 42（+3）
+2026-11-02 39 → 2026-12-05 43（+4）
 
 
 ---

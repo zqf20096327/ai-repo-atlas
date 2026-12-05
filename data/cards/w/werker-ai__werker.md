@@ -1,6 +1,6 @@
 # werker-ai/werker
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/werker-ai/werker) · [官网](https://werker.cloud) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/werker-ai/werker) · [官网](https://werker.cloud) · 组织维护
 
 **描述任务即可生成 agent 团队并在沙箱中运行的开源编排平台**
 
@@ -39,6 +39,18 @@
 
 > L5: Werker lets you describe a task and have it turned into AI agents and
 > L13: Werker also orchestrates factories: a saved team of agents with a lead
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "werker-ai/werker 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

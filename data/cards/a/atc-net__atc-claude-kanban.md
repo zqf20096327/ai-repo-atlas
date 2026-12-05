@@ -1,6 +1,6 @@
 # atc-net/atc-claude-kanban
 
-⭐ 12 · C# · MIT · 推送 2026-11-10 · [GitHub](https://github.com/atc-net/atc-claude-kanban) · 组织维护
+⭐ 11 · C# · MIT · 推送 2026-11-10 · [GitHub](https://github.com/atc-net/atc-claude-kanban) · 组织维护
 
 **浏览器看板实时监控 Claude Code 任务、会话与子代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atc-net/atc-claude-kanban 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 11（-1）
 
 
 ---

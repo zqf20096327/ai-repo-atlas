@@ -1,6 +1,6 @@
 # MShneur/Agents-of-AI
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MShneur/Agents-of-AI) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MShneur/Agents-of-AI) · 个人维护
 
 **面向任意 AI 的角色/代理/工作流文件库，可直接复制粘贴使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MShneur/Agents-of-AI 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 12（+0）
 
 
 ---

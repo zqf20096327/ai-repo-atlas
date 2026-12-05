@@ -47,12 +47,12 @@ DrawOffer 的 macOS / Windows 原生桌面客户端，与网页版、微信小�
 ```mermaid
 xychart-beta
     title "DrawOffer/drawoffer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 4（+0）
 
 
 ---

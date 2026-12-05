@@ -1,6 +1,6 @@
 # microsoft/eureka-ml-insights
 
-⭐ 187 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/eureka-ml-insights) · [官网](https://microsoft.github.io/eureka-ml-insights) · 组织维护
+⭐ 187 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/eureka-ml-insights) · [官网](https://microsoft.github.io/eureka-ml-insights) · 组织维护
 
 **微软的大模型评测框架：可复现的多基准评测流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/eureka-ml-insights 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 186 --> 188
     line [187, 187]
 ```
 
-2026-11-01 187 → 2026-12-04 187（+0）
+2026-11-02 187 → 2026-12-05 187（+0）
 
 
 ---

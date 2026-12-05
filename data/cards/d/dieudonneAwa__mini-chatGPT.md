@@ -1,6 +1,6 @@
 # dieudonneAwa/mini-chatGPT
 
-⭐ 13 · TypeScript · 推送 2026-08-13 · [GitHub](https://github.com/dieudonneAwa/mini-chatGPT) · [官网](https://my-chatbot-five.vercel.app/) · 个人维护
+⭐ 12 · TypeScript · 推送 2026-08-13 · [GitHub](https://github.com/dieudonneAwa/mini-chatGPT) · [官网](https://my-chatbot-five.vercel.app/) · 个人维护
 
 **Next.js + OpenAI GPT-3 API 构建的示例聊天机器人**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "dieudonneAwa/mini-chatGPT 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 12（-1）
 
 
 ---

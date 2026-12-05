@@ -1,6 +1,6 @@
 # open-covenant/covenant
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/open-covenant/covenant) · [官网](https://opencovenant.org) · 组织维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/open-covenant/covenant) · [官网](https://opencovenant.org) · 组织维护
 
 **为长期自主编程 agent 提供能力签权、审计与记忆的 Rust 运行层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "open-covenant/covenant 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-04 10（+0）
+2026-11-27 10 → 2026-12-05 10（+0）
 
 
 ---

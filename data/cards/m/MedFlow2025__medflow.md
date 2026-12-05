@@ -1,6 +1,6 @@
 # MedFlow2025/medflow
 
-⭐ 28 · Shell · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/MedFlow2025/medflow) · 组织维护 · 中文 README
+⭐ 30 · Shell · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/MedFlow2025/medflow) · 组织维护 · 中文 README
 
 **面向医疗机构的端到端 AI 诊疗全流程框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MedFlow2025/medflow 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 26 --> 29
-    line [28, 27, 28, 28]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 26 --> 31
+    line [28, 27, 28, 30]
 ```
 
-2026-11-01 28 → 2026-12-04 28（+0）
+2026-11-02 28 → 2026-12-05 30（+2）
 
 
 ---

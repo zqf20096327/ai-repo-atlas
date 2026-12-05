@@ -1,6 +1,6 @@
 # mohitbadwal/ringback
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/mohitbadwal/ringback) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/mohitbadwal/ringback) · 个人维护
 
 **让 AI agent 通过 SIP 打电话给用户的 MCP 服务器套件**
 
@@ -45,12 +45,12 @@ ringback 提供两个 MCP 服务器：ringback-voice 让 LLM 通过免费 Linpho
 ```mermaid
 xychart-beta
     title "mohitbadwal/ringback 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 24 --> 34
-    line [28, 25, 31, 32, 33, 33]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 24 --> 35
+    line [28, 25, 31, 32, 33, 34]
 ```
 
-2026-11-01 28 → 2026-12-04 33（+5）
+2026-11-02 28 → 2026-12-05 34（+6）
 
 
 ---

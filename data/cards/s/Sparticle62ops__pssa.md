@@ -1,6 +1,6 @@
 # Sparticle62ops/pssa
 
-⭐ 121 · Rust · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Sparticle62ops/pssa) · [官网](https://sparticle62ops.github.io/pssa/) · 个人维护
+⭐ 121 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Sparticle62ops/pssa) · [官网](https://sparticle62ops.github.io/pssa/) · 个人维护
 
 **Rust 从零实现的非 Transformer 语言模型，供研究者训练实验**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sparticle62ops/pssa 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-04"]
+    title "Sparticle62ops/pssa 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-05"]
     y-axis "stars" 115 --> 122
-    line [117, 119, 116, 120, 121, 121]
+    line [119, 116, 120, 121, 121]
 ```
 
-2026-11-01 117 → 2026-12-04 121（+4）
+2026-11-02 119 → 2026-12-05 121（+2）
 
 
 ---

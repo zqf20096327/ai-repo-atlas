@@ -1,6 +1,6 @@
 # sovantica/engrava
 
-⭐ 12 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sovantica/engrava) · [官网](https://engrava.ai) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sovantica/engrava) · [官网](https://engrava.ai) · 组织维护
 
 **面向 AI agent 的记忆数据库：SQLite 上的思维图与混合检索**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "sovantica/engrava 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 10 --> 13
     line [12, 11, 12, 12]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ivan-Ayub97/Warlock-Studio
 
-⭐ 258 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/Ivan-Ayub97/Warlock-Studio) · 个人维护
+⭐ 259 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/Ivan-Ayub97/Warlock-Studio) · 个人维护
 
 **Windows 桌面套件：用多种模型做图像视频超分/修复/补帧**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ivan-Ayub97/Warlock-Studio 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-04"]
+    title "Ivan-Ayub97/Warlock-Studio 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-05"]
     y-axis "stars" 250 --> 260
-    line [254, 257, 251, 258, 259, 258, 258]
+    line [257, 251, 258, 259, 258, 259]
 ```
 
-2026-11-01 254 → 2026-12-04 258（+4）
+2026-11-02 257 → 2026-12-05 259（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # laude-institute/rev-engine
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/laude-institute/rev-engine) · 组织维护
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/laude-institute/rev-engine) · 组织维护
 
 **以 GitHub Action 运行的 agentic 代码审查工具**
 
@@ -46,12 +46,12 @@ RevEngine 是以 GitHub Action 形式部署在自有仓库中的代码审查工�
 ```mermaid
 xychart-beta
     title "laude-institute/rev-engine 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-05"]
     y-axis "stars" 21 --> 32
     line [25, 22, 28, 29, 31, 30, 31, 31]
 ```
 
-2026-11-01 25 → 2026-12-04 31（+6）
+2026-11-02 25 → 2026-12-05 31（+6）
 
 
 ---

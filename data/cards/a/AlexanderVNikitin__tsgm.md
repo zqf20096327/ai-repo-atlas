@@ -1,6 +1,6 @@
 # AlexanderVNikitin/tsgm
 
-⭐ 235 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/AlexanderVNikitin/tsgm) · [官网](https://tsgm.readthedocs.io) · 组织维护
+⭐ 236 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/AlexanderVNikitin/tsgm) · [官网](https://tsgm.readthedocs.io) · 组织维护
 
 **合成时间序列数据集的生成与评估框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlexanderVNikitin/tsgm 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-15", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 231 --> 236
-    line [232, 233, 234, 235, 235]
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-15", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 231 --> 237
+    line [232, 233, 234, 235, 236]
 ```
 
-2026-11-01 232 → 2026-12-04 235（+3）
+2026-11-02 232 → 2026-12-05 236（+4）
 
 
 ---

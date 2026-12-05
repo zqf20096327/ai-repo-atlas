@@ -1,6 +1,6 @@
 # condrdev/condr
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 个人维护
 
 **统一窗口运行与管理多个 AI 编码 agent 的应用**
 
@@ -45,13 +45,13 @@ Condr 由 Server 与 Client 两部分组成：Server 后台托管终端进程与
 
 ```mermaid
 xychart-beta
-    title "condrdev/condr 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 12 --> 19
-    line [13, 17, 18]
+    title "condrdev/condr 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 12 --> 20
+    line [13, 17, 18, 19]
 ```
 
-2026-11-11 13 → 2026-12-04 18（+5）
+2026-11-11 13 → 2026-12-05 19（+6）
 
 
 ---

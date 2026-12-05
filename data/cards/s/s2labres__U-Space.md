@@ -1,6 +1,6 @@
 # s2labres/U-Space
 
-⭐ 16 · Python · BSD-3-Clause · 推送 2026-10-19 · [GitHub](https://github.com/s2labres/U-Space) · [官网](http://s2lab.org/U-Space/) · 组织维护
+⭐ 17 · Python · BSD-3-Clause · 推送 2026-10-19 · [GitHub](https://github.com/s2labres/U-Space) · [官网](http://s2lab.org/U-Space/) · 组织维护
 
 **论文官方代码：语言模型推理中不确定性的可解释追踪**
 
@@ -45,13 +45,13 @@ U-Space 论文的官方实现，面向科研复现：通过语言化信号追踪
 
 ```mermaid
 xychart-beta
-    title "s2labres/U-Space 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 12, 13, 15, 16, 16]
+    title "s2labres/U-Space 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 11 --> 18
+    line [13, 12, 13, 15, 16, 17]
 ```
 
-2026-11-01 12 → 2026-12-04 16（+4）
+2026-11-02 13 → 2026-12-05 17（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # nothingnesses/agent-images
 
-⭐ 54 · Shell · BlueOak-1.0.0 · 推送 2026-12-03 · [GitHub](https://github.com/nothingnesses/agent-images) · 个人维护
+⭐ 54 · Shell · BlueOak-1.0.0 · 推送 2026-12-04 · [GitHub](https://github.com/nothingnesses/agent-images) · 个人维护
 
 **用 Nix 可复现构建 AI 编程 agent 沙箱容器镜像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nothingnesses/agent-images 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-30", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-30", "2026-12-02", "2026-12-05"]
     y-axis "stars" 46 --> 55
     line [49, 47, 49, 50, 51, 52, 53, 54, 54]
 ```
 
-2026-11-01 49 → 2026-12-04 54（+5）
+2026-11-02 49 → 2026-12-05 54（+5）
 
 
 ---

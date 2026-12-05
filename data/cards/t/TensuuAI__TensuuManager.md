@@ -1,6 +1,6 @@
 # TensuuAI/TensuuManager
 
-⭐ 4 · 推送 2026-12-03 · [GitHub](https://github.com/TensuuAI/TensuuManager) · [官网](http://tensuu.com/) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-12-04 · [GitHub](https://github.com/TensuuAI/TensuuManager) · [官网](http://tensuu.com/) · 组织维护 · 中文 README
 
 **自托管 QQ 群管理平台，规则治理+可选 AI 辅助**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TensuuAI/TensuuManager 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 4（+0）
 
 
 ---

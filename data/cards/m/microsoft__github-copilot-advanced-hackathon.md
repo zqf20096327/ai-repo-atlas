@@ -46,12 +46,12 @@ Microsoft 举办的编程挑战/工作坊材料，主题为基于 GitHub Copilot
 ```mermaid
 xychart-beta
     title "microsoft/github-copilot-advanced-hackathon 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-04 10（+0）
+2026-11-01 10 → 2026-12-05 10（+0）
 
 
 ---

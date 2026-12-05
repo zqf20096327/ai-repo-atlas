@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "depalmar/AI-Powered-Ransomware-Intelligence-Agent 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "depalmar/AI-Powered-Ransomware-Intelligence-Agent 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 23, 25, 25]
+    line [24, 23, 25, 25]
 ```
 
-2026-11-01 23 → 2026-12-04 25（+2）
+2026-11-02 24 → 2026-12-05 25（+1）
 
 
 ---

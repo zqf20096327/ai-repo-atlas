@@ -1,6 +1,6 @@
 # nwtgck/naidan
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nwtgck/naidan) · [官网](https://naidan.pages.dev/) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nwtgck/naidan) · [官网](https://naidan.pages.dev/) · 个人维护
 
 **浏览器内即开即用的本地 AI 聊天/生成应用，支持 file:// 离线运行**
 
@@ -47,12 +47,12 @@ Naidan 是一个本地优先的浏览器端 AI 应用：无需安装服务进程
 ```mermaid
 xychart-beta
     title "nwtgck/naidan 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-21", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 45, 46, 46]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 41 --> 48
+    line [42, 43, 45, 46, 47]
 ```
 
-2026-11-01 42 → 2026-12-04 46（+4）
+2026-11-02 42 → 2026-12-05 47（+5）
 
 
 ---

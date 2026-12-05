@@ -1,6 +1,6 @@
 # serhatandic/kuvo
 
-⭐ 77 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://kuvo.run/code) · 个人维护
+⭐ 77 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://kuvo.run/code) · 个人维护
 
 **macOS 原生 coding agent 桌面端：给 bot 命名派活，任意模型运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "serhatandic/kuvo 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-05"]
     y-axis "stars" 73 --> 78
     line [74, 75, 76, 77, 77]
 ```
 
-2026-11-14 74 → 2026-12-04 77（+3）
+2026-11-14 74 → 2026-12-05 77（+3）
 
 
 ---

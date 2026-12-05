@@ -47,12 +47,12 @@ Windows 原生桌面客户端，约 40MB 单机运行，免 Docker/Python/向量
 ```mermaid
 xychart-beta
     title "amigo267/AI-Knowledge-Studio 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-03 18 → 2026-12-04 18（+0）
+2026-12-03 18 → 2026-12-05 18（+0）
 
 
 ---

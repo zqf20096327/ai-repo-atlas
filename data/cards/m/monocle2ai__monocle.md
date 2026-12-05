@@ -1,6 +1,6 @@
 # monocle2ai/monocle
 
-⭐ 345 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/monocle2ai/monocle) · [官网](http://monocle2ai.org) · 组织维护
+⭐ 345 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/monocle2ai/monocle) · [官网](http://monocle2ai.org) · 组织维护
 
 **GenAI 应用与 agent 的 OpenTelemetry 追踪与测试框架**
 
@@ -46,12 +46,12 @@ Linux Foundation AI & Data 孵化下的开源可观测性框架，Python 实现�
 ```mermaid
 xychart-beta
     title "monocle2ai/monocle 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-12-05"]
     y-axis "stars" 342 --> 348
     line [345, 343, 345, 346, 347, 346, 345, 345]
 ```
 
-2026-11-01 345 → 2026-12-04 345（+0）
+2026-11-02 345 → 2026-12-05 345（+0）
 
 
 ---

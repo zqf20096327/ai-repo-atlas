@@ -1,6 +1,6 @@
 # onyx-robotics/onyx-agent
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/onyx-robotics/onyx-agent) · [官网](https://www.onyxresearch.ai/) · 组织维护
+⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/onyx-robotics/onyx-agent) · [官网](https://www.onyxresearch.ai/) · 组织维护
 
 **组织级研究图谱 CLI：AI agent 团队自动在你的代码库上做实验**
 
@@ -45,12 +45,12 @@ Onyx 的本机部分：一个命令行工具加 SDK，让团队与 AI agent 在�
 ```mermaid
 xychart-beta
     title "onyx-robotics/onyx-agent 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 68 --> 74
-    line [71, 69, 71, 72, 73, 73]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 68 --> 75
+    line [71, 69, 71, 72, 73, 74]
 ```
 
-2026-11-01 71 → 2026-12-04 73（+2）
+2026-11-02 71 → 2026-12-05 74（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # vector-index-bench/vibe
 
-⭐ 82 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
 
 **面向研究者的嵌入向量 ANN 搜索算法基准框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vector-index-bench/vibe 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-05"]
     y-axis "stars" 78 --> 84
     line [80, 79, 82, 83, 82, 81, 82, 82]
 ```
 
-2026-11-01 80 → 2026-12-04 82（+2）
+2026-11-02 80 → 2026-12-05 82（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # openclaw/Tachikoma
 
-⭐ 303 · Swift · MIT · 推送 2026-11-21 · [GitHub](https://github.com/openclaw/Tachikoma) · [官网](http://tachikoma.build) · 组织维护
+⭐ 303 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/openclaw/Tachikoma) · [官网](http://tachikoma.build) · 组织维护
 
 **Swift 开发者的多模型 AI 统一 SDK**
 
@@ -46,12 +46,12 @@ Tachikoma 是一个 Swift 包，为文本生成与流式输出、视觉与工具
 ```mermaid
 xychart-beta
     title "openclaw/Tachikoma 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-12-05"]
     y-axis "stars" 298 --> 304
     line [301, 299, 301, 302, 303, 303]
 ```
 
-2026-11-01 301 → 2026-12-04 303（+2）
+2026-11-02 301 → 2026-12-05 303（+2）
 
 
 ---

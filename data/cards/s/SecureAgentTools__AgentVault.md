@@ -43,12 +43,12 @@ AgentVault 是面向 AI agent 相互发现、可靠通信与安全协作（Agent
 ```mermaid
 xychart-beta
     title "SecureAgentTools/AgentVault 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-01 21 → 2026-12-04 21（+0）
+2026-11-02 21 → 2026-12-05 21（+0）
 
 
 ---

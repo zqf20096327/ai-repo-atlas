@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "camail-official/LinearAttentionPruning 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "camail-official/LinearAttentionPruning 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 16（+1）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yashschandra/upscayl-cli
 
-⭐ 30 · Go · MIT · 推送 2026-05-23 · [GitHub](https://github.com/yashschandra/upscayl-cli) · 个人维护
+⭐ 29 · Go · MIT · 推送 2026-05-23 · [GitHub](https://github.com/yashschandra/upscayl-cli) · 个人维护
 
 **在终端或服务器上无 GUI 运行 Upscayl 图像放大的 CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yashschandra/upscayl-cli 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "yashschandra/upscayl-cli 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 26 --> 31
-    line [29, 27, 29, 30]
+    line [29, 27, 29, 30, 29]
 ```
 
-2026-11-01 29 → 2026-12-04 30（+1）
+2026-11-02 29 → 2026-12-05 29（+0）
 
 
 ---

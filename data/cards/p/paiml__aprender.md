@@ -1,6 +1,6 @@
 # paiml/aprender
 
-⭐ 145 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/paiml/aprender) · [官网](https://paiml.github.io/aprender/) · 组织维护
+⭐ 146 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/paiml/aprender) · [官网](https://paiml.github.io/aprender/) · 组织维护
 
 **纯 Rust 的机器学习框架与 CLI：本地推理、训练、量化到发布**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "paiml/aprender 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 136 --> 146
-    line [137, 140, 141, 142, 143, 144, 145]
+    title "paiml/aprender 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 136 --> 147
+    line [137, 140, 141, 142, 143, 144, 145, 146]
 ```
 
-2026-11-01 137 → 2026-12-04 145（+8）
+2026-11-02 137 → 2026-12-05 146（+9）
 
 
 ---

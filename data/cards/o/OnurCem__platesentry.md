@@ -1,6 +1,6 @@
 # OnurCem/platesentry
 
-⭐ 6 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/OnurCem/platesentry) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/OnurCem/platesentry) · 个人维护
 
 **本地视觉模型监测 Bambu 打印机，识别断料与空打**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OnurCem/platesentry 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-03 6 → 2026-12-04 6（+0）
+2026-12-03 6 → 2026-12-05 7（+1）
 
 
 ---

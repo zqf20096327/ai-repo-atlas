@@ -1,6 +1,6 @@
 # irsdl/webhacklist
 
-⭐ 929 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
+⭐ 930 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
 
 **面向 Web 安全研究者的 2006 至今 Top 10 黑客技术研究存档**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "irsdl/webhacklist 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 921 --> 930
-    line [922, 923, 925, 927, 929]
+    title "irsdl/webhacklist 星数(近 6 点)"
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 921 --> 931
+    line [922, 923, 925, 927, 929, 930]
 ```
 
-2026-11-21 922 → 2026-12-04 929（+7）
+2026-11-21 922 → 2026-12-05 930（+8）
 
 
 ---

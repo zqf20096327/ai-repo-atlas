@@ -1,6 +1,6 @@
 # axisvela/PraxoCore.jl
 
-⭐ 3 · Julia · MIT · 推送 2026-11-30 · [GitHub](https://github.com/axisvela/PraxoCore.jl) · [官网](https://axisvela.github.io/praxo-core/languages/julia/) · 组织维护 · 中文 README
+⭐ 3 · Julia · MIT · 推送 2026-12-04 · [GitHub](https://github.com/axisvela/PraxoCore.jl) · [官网](https://axisvela.github.io/praxo-core/languages/julia/) · 组织维护 · 中文 README
 
 **给 Julia 开发者的可嵌入 AI Agent 框架**
 
@@ -47,12 +47,12 @@ PRAXO-CORE AI Agent 框架契约的 Julia 实现，提供工具调用解析、po
 ```mermaid
 xychart-beta
     title "axisvela/PraxoCore.jl 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 3（+0）
 
 
 ---

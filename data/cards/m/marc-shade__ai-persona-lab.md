@@ -46,12 +46,12 @@ Streamlit 构建的 Web 应用：通过本地 Ollama 服务创建具有不同背
 ```mermaid
 xychart-beta
     title "marc-shade/ai-persona-lab 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-01 14 → 2026-12-04 14（+0）
+2026-11-02 14 → 2026-12-05 14（+0）
 
 
 ---

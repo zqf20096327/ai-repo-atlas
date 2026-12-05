@@ -1,6 +1,6 @@
 # cv-superding/dsweb-proxy
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/cv-superding/dsweb-proxy) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/cv-superding/dsweb-proxy) · 个人维护 · 中文 README
 
 **把 DeepSeek/千问/豆包网页登录态转为 OpenAI 兼容本地反代**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cv-superding/dsweb-proxy 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 14 --> 20
-    line [18, 15, 18, 19, 19]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 14 --> 21
+    line [18, 15, 18, 19, 20]
 ```
 
-2026-11-01 18 → 2026-12-04 19（+1）
+2026-11-02 18 → 2026-12-05 20（+2）
 
 
 ---

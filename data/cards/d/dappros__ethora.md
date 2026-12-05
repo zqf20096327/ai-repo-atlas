@@ -1,6 +1,6 @@
 # dappros/ethora
 
-⭐ 554 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dappros/ethora) · [官网](https://ethora.com/) · 组织维护
+⭐ 555 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dappros/ethora) · [官网](https://ethora.com/) · 组织维护
 
 **面向开发者的聊天/消息与对话式 AI SDK monorepo**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dappros/ethora 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 550 --> 555
-    line [552, 551, 552, 553, 552, 554, 554]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 550 --> 556
+    line [552, 551, 552, 553, 552, 554, 555]
 ```
 
-2026-11-01 552 → 2026-12-04 554（+2）
+2026-11-02 552 → 2026-12-05 555（+3）
 
 
 ---

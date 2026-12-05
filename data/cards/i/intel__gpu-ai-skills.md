@@ -1,6 +1,6 @@
 # intel/gpu-ai-skills
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/intel/gpu-ai-skills) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/intel/gpu-ai-skills) · 组织维护
 
 **在 Intel GPU 上运行/基准/剖析 HF 模型的 Agent 技能集**
 
@@ -47,12 +47,12 @@ Intel 维护的一组 Agent Skills，遵循 Agent Skills 规范，面向 Intel A
 ```mermaid
 xychart-beta
     title "intel/gpu-ai-skills 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 41 --> 55
-    line [46, 42, 50, 51, 52, 53, 54, 54]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 41 --> 56
+    line [46, 42, 50, 51, 52, 53, 54, 55]
 ```
 
-2026-10-31 46 → 2026-12-04 54（+8）
+2026-11-01 46 → 2026-12-05 55（+9）
 
 
 ---

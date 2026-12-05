@@ -1,6 +1,6 @@
 # pymupdf/langchain-pymupdf4llm
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-07-01 · [GitHub](https://github.com/pymupdf/langchain-pymupdf4llm) · 组织维护
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/pymupdf/langchain-pymupdf4llm) · 组织维护
 
 **将 PyMuPDF4LLM PDF 转 Markdown 能力接入 LangChain 的文档加载器集成包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pymupdf/langchain-pymupdf4llm 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 21 --> 25
     line [24, 22, 24, 24]
 ```
 
-2026-11-01 24 → 2026-12-04 24（+0）
+2026-11-02 24 → 2026-12-05 24（+0）
 
 
 ---

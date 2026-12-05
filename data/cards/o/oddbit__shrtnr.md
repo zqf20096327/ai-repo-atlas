@@ -1,6 +1,6 @@
 # oddbit/shrtnr
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/oddbit/shrtnr) · [官网](https://oddbit.id/en/projects/shrtnr) · 组织维护
+⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/oddbit/shrtnr) · [官网](https://oddbit.id/en/projects/shrtnr) · 组织维护
 
 **自托管短链服务：REST API、类型化 SDK 与原生 MCP server**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oddbit/shrtnr 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "oddbit/shrtnr 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 32 --> 35
-    line [33, 34]
+    line [33, 34, 34]
 ```
 
-2026-11-01 33 → 2026-12-04 34（+1）
+2026-11-02 33 → 2026-12-05 34（+1）
 
 
 ---

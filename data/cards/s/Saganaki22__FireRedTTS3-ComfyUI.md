@@ -1,6 +1,6 @@
 # Saganaki22/FireRedTTS3-ComfyUI
 
-⭐ 27 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Saganaki22/FireRedTTS3-ComfyUI) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Saganaki22/FireRedTTS3-ComfyUI) · 个人维护 · 中文 README
 
 **ComfyUI 节点包：本地运行 FireRedTTS3 语音克隆、语音设计与编辑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/FireRedTTS3-ComfyUI 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-05"]
     y-axis "stars" 22 --> 28
-    line [23, 24, 25, 26, 27, 27]
+    line [23, 24, 25, 26, 27, 26]
 ```
 
-2026-11-01 23 → 2026-12-04 27（+4）
+2026-11-02 23 → 2026-12-05 26（+3）
 
 
 ---

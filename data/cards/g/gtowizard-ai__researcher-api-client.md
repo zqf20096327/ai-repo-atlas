@@ -1,6 +1,6 @@
 # gtowizard-ai/researcher-api-client
 
-⭐ 27 · Python · 推送 2026-04-09 · [GitHub](https://github.com/gtowizard-ai/researcher-api-client) · [官网](https://researcher.gtowizard.com/docs) · 组织维护
+⭐ 28 · Python · 推送 2026-04-09 · [GitHub](https://github.com/gtowizard-ai/researcher-api-client) · [官网](https://researcher.gtowizard.com/docs) · 组织维护
 
 **面向研究者的扑克 AI agent 基准评测 API 客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gtowizard-ai/researcher-api-client 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 23 --> 28
-    line [26, 27, 24, 27, 27]
+    title "gtowizard-ai/researcher-api-client 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 23 --> 29
+    line [27, 24, 27, 28]
 ```
 
-2026-11-01 26 → 2026-12-04 27（+1）
+2026-11-02 27 → 2026-12-05 28（+1）
 
 
 ---

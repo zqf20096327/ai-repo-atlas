@@ -1,6 +1,6 @@
 # mrdjohnson/llm-x
 
-⭐ 298 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/mrdjohnson/llm-x) · [官网](https://mrdjohnson.github.io/llm-x/) · 个人维护
+⭐ 299 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/mrdjohnson/llm-x) · [官网](https://mrdjohnson.github.io/llm-x/) · 个人维护
 
 **本地 LLM 的网页/浏览器扩展聊天 UI，可离线运行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrdjohnson/llm-x 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-14", "2026-11-25", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 295 --> 299
-    line [297, 296, 297, 296, 297, 298, 298]
+    title "mrdjohnson/llm-x 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-14", "2026-11-25", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 295 --> 300
+    line [296, 297, 296, 297, 298, 299]
 ```
 
-2026-11-01 297 → 2026-12-04 298（+1）
+2026-11-02 296 → 2026-12-05 299（+3）
 
 
 ---

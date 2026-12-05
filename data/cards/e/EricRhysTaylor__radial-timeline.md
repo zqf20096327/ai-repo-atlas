@@ -1,6 +1,6 @@
 # EricRhysTaylor/radial-timeline
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护
 
 **为小说作者把稿件场景排成环形时间线的 Obsidian 插件**
 
@@ -46,12 +46,12 @@ Obsidian 桌面端插件，将手稿场景按幕、副线、叙事或时间顺�
 ```mermaid
 xychart-beta
     title "EricRhysTaylor/radial-timeline 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-27", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-27", "2026-11-29", "2026-12-05"]
     y-axis "stars" 54 --> 58
     line [55, 56, 57, 57]
 ```
 
-2026-11-01 55 → 2026-12-04 57（+2）
+2026-11-02 55 → 2026-12-05 57（+2）
 
 
 ---

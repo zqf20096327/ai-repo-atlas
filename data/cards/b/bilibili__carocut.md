@@ -1,6 +1,6 @@
 # bilibili/carocut
 
-⭐ 135 · TypeScript · NOASSERTION · 推送 2026-04-20 · [GitHub](https://github.com/bilibili/carocut) · 组织维护 · 中文 README
+⭐ 134 · TypeScript · NOASSERTION · 推送 2026-04-20 · [GitHub](https://github.com/bilibili/carocut) · 组织维护 · 中文 README
 
 **多 Agent 协作的端到端自动化视频生产平台**
 
@@ -46,12 +46,12 @@ bilibili 开源的 AI 视频制作工作流系统，基于 OpenCode AI SDK 与 R
 ```mermaid
 xychart-beta
     title "bilibili/carocut 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05"]
     y-axis "stars" 130 --> 136
-    line [131, 133, 134, 135, 135]
+    line [131, 133, 134, 135, 134]
 ```
 
-2026-11-01 131 → 2026-12-04 135（+4）
+2026-11-02 131 → 2026-12-05 134（+3）
 
 
 ---

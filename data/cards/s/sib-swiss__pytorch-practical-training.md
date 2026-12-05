@@ -1,6 +1,6 @@
 # sib-swiss/pytorch-practical-training
 
-⭐ 40 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/sib-swiss/pytorch-practical-training) · 组织维护
+⭐ 40 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/sib-swiss/pytorch-practical-training) · 组织维护
 
 **面向生命科学家的 PyTorch 深度学习实操课程（复现生物学论文模型）**
 
@@ -46,12 +46,12 @@ SIB（瑞士生物信息学研究所）的 PyTorch 短期实操课程仓库：�
 ```mermaid
 xychart-beta
     title "sib-swiss/pytorch-practical-training 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03", "2026-12-05"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 40]
 ```
 
-2026-11-01 38 → 2026-12-04 40（+2）
+2026-11-02 38 → 2026-12-05 40（+2）
 
 
 ---

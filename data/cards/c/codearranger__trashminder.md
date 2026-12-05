@@ -41,6 +41,18 @@
 > L3: **Never forget trash night again.** TrashMinder looks at your curb with a camera, asks an AI whether the bins are ou
 > L19: - **Any AI**: it uses Home Assistant's AI Task, so you pick the provider (OpenAI, Google Gemini, Anthropic, local m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codearranger/trashminder 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-04 36 → 2026-12-05 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a3bdf8537ee2` · [字段定义](../../DATASET.md)*

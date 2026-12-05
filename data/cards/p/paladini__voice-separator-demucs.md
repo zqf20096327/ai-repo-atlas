@@ -1,6 +1,6 @@
 # paladini/voice-separator-demucs
 
-⭐ 41 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/paladini/voice-separator-demucs) · [官网](https://hub.docker.com/r/paladini/voice-separator) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/paladini/voice-separator-demucs) · [官网](https://hub.docker.com/r/paladini/voice-separator) · 个人维护
 
 **自托管 Web 应用：从音乐中分离人声与乐器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "paladini/voice-separator-demucs 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-01 41 → 2026-12-04 41（+0）
+2026-11-02 41 → 2026-12-05 42（+1）
 
 
 ---

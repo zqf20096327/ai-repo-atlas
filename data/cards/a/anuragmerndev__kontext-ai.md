@@ -46,12 +46,12 @@ Manifest V3 Chrome 扩展：通过平台自身会话 API 完整捕获 ChatGPT �
 ```mermaid
 xychart-beta
     title "anuragmerndev/kontext-ai 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-01 25 → 2026-12-04 25（+0）
+2026-11-02 25 → 2026-12-05 25（+0）
 
 
 ---

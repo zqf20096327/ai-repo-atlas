@@ -1,6 +1,6 @@
 # soxoj/claude-osint-deploy
 
-⭐ 29 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/soxoj/claude-osint-deploy) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/soxoj/claude-osint-deploy) · 个人维护
 
 **Claude Code 技能：自动安装并验证 GitHub 上的 OSINT 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "soxoj/claude-osint-deploy 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 22 --> 30
-    line [23, 24, 25, 26, 27, 28, 29, 29]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 22 --> 31
+    line [23, 24, 25, 26, 27, 28, 29, 30]
 ```
 
-2026-11-01 23 → 2026-12-04 29（+6）
+2026-11-02 23 → 2026-12-05 30（+7）
 
 
 ---

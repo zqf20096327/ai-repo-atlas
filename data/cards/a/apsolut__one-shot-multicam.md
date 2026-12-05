@@ -1,6 +1,6 @@
 # apsolut/one-shot-multicam
 
-⭐ 5 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/apsolut/one-shot-multicam) · [官网](https://multicam.apsolut.dev) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/apsolut/one-shot-multicam) · [官网](https://apsolut.github.io/one-shot-multicam/) · 个人维护
 
 **单段自拍视频生成多机位剪辑的 ComfyUI 视频重拍工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apsolut/one-shot-multicam 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-11-02 3 → 2026-12-04 5（+2）
+2026-11-02 3 → 2026-12-05 5（+2）
 
 
 ---

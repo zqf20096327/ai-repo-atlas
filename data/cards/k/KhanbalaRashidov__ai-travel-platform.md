@@ -45,12 +45,12 @@ Go(Fiber)+Next.js 构建的旅行规划平台，仅提供规划与报价，不�
 ```mermaid
 xychart-beta
     title "KhanbalaRashidov/ai-travel-platform 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-10-30 4 → 2026-12-04 4（+0）
+2026-10-31 4 → 2026-12-05 4（+0）
 
 
 ---

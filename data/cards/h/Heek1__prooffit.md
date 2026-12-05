@@ -46,12 +46,12 @@ ProofFit 读取 PDF 简历与职位描述，抽取 must-have/nice-to-have 要求
 ```mermaid
 xychart-beta
     title "Heek1/prooffit 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-04 3（+0）
+2026-11-27 3 → 2026-12-05 3（+0）
 
 
 ---

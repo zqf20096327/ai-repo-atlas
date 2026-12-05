@@ -46,12 +46,12 @@ CAREamics 团队为复现 MicroSplit 论文（Nature Methods，荧光显微数�
 ```mermaid
 xychart-beta
     title "CAREamics/MicroSplit-reproducibility 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

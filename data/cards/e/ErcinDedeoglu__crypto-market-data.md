@@ -1,6 +1,6 @@
 # ErcinDedeoglu/crypto-market-data
 
-⭐ 97 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ErcinDedeoglu/crypto-market-data) · [官网](https://github.com/ErcinDedeoglu/crypto-market-data) · 个人维护
+⭐ 97 · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ErcinDedeoglu/crypto-market-data) · [官网](https://github.com/ErcinDedeoglu/crypto-market-data) · 个人维护
 
 **面向 ML 研究的免费加密货币链上与衍生品日度数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ErcinDedeoglu/crypto-market-data 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-29", "2026-12-05"]
     y-axis "stars" 90 --> 98
     line [94, 91, 94, 95, 96, 97, 97]
 ```
 
-2026-11-01 94 → 2026-12-04 97（+3）
+2026-11-02 94 → 2026-12-05 97（+3）
 
 
 ---

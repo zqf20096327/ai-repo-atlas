@@ -1,6 +1,6 @@
 # elastic/ai-dotnet
 
-⭐ 21 · C# · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/elastic/ai-dotnet) · 组织维护
+⭐ 21 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/elastic/ai-dotnet) · 组织维护
 
 **Elasticsearch 官方 .NET 向量库连接器，接入 Semantic Kernel**
 
@@ -46,12 +46,12 @@ Elastic 官方维护的 .NET 库集合，含两个包：Elastic.SemanticKernel.C
 ```mermaid
 xychart-beta
     title "elastic/ai-dotnet 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-01 21 → 2026-12-04 21（+0）
+2026-11-02 21 → 2026-12-05 21（+0）
 
 
 ---

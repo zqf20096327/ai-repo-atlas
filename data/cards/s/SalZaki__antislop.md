@@ -1,6 +1,6 @@
 # SalZaki/antislop
 
-⭐ 11 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/SalZaki/antislop) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/SalZaki/antislop) · 个人维护
 
 **Claude Code 插件：检测并去除文本中的 AI 痕迹**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SalZaki/antislop 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 11]
+    title "SalZaki/antislop 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 11, 13]
 ```
 
-2026-11-02 10 → 2026-12-04 11（+1）
+2026-11-02 10 → 2026-12-05 13（+3）
 
 
 ---

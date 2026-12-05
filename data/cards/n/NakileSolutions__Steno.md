@@ -1,6 +1,6 @@
 # NakileSolutions/Steno
 
-⭐ 10 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/NakileSolutions/Steno) · [官网](https://getsteno.app) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/NakileSolutions/Steno) · [官网](https://getsteno.app) · 组织维护
 
 **Mac/Linux 本地会议助手：转录会议并生成纪要**
 
@@ -41,6 +41,18 @@
 > L6: transcribes your calls (Teams, Slack, Zoom, Webex, Discord, FaceTime, Google Meet…) and your
 > L9: CLI, OpenCode…), with your own subscription, or a local model that works offline. Audio and
 > L59: - **Local AI for the summaries** (optional, **experimental**: summary quality is not measured
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NakileSolutions/Steno 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-04 10 → 2026-12-05 11（+1）
 
 
 ---

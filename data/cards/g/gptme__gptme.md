@@ -1,10 +1,10 @@
 # gptme/gptme
 
-⭐ 4,502 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
+⭐ 4,503 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
 
-**在终端中运行的本地工具 AI agent CLI**
+**在终端运行的个人 AI agent：执行 shell、写代码、浏览网页**
 
-在终端中运行的个人 AI agent CLI，可在笔记本、ssh、tmux、无头服务器和 CI 中使用，provider 无关且本地优先。内置 shell、Python、文件读写与 patch、浏览器（Playwright）、视觉、截图、tmux、GitHub、MCP 等约 20 个本地工具；支持插件、技能与 lessons 的分层扩展，可通过 gptme-agent-template 搭建持久自主 agent，或经 ACP 作为 Zed/JetBrains 的编码 agent。通过 PyPI/pipx 安装，另有 Linux/macOS/Windows 桌面应用与可自托管的 Web UI 及 REST API。
+以 CLI 为主要形态的个人 AI agent，可在本地环境、ssh、tmux、无头服务器与 CI 中运行；内置 shell、Python、文件读写与 patch、浏览器（Playwright）、视觉、计算机使用等工具，输出反馈给模型以自我修正。可经插件、技能与 lessons 扩展，支持 MCP 客户端/服务器双向集成与 ACP 编辑器接入，并提供 gptme-agent-template 构建持久化自主 agent。通过 pipx 安装，需自行配置模型 provider 或本地推理服务。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 内置约 20 个本地工具（shell/ipython/patch/browser/vision/tmux/computer 等）
-- 支持插件、技能与 lessons 的分层扩展，及跨 harness 共享的本地 Markdown 记忆库
-- 双向 MCP（客户端与服务端）与 ACP 集成，可作为 Zed/JetBrains 中的编码 agent
-- 提供 gptme-agent-template 搭建持久自主 agent（git 追踪工作区、定时运行循环、多 agent 协调）
+- 内置 20+ 工具：shell、ipython、patch/morph 编辑、浏览器、视觉、桌面控制、MCP 加载等
+- 分层扩展系统：Python 插件、Anthropic 格式技能、lessons 上下文注入、生命周期 hooks
+- 跨 harness 共享的本地 Markdown 记忆库，含 Claude Code 与 Codex 集成
+- MCP 双向集成与 ACP 支持，可作为 Zed/JetBrains 中的编码 agent
 
 ## 适用场景
 
-- 在终端里让 agent 写代码、跑命令、改文件并自我纠错
-- 把 agent 接入编辑器（Zed/JetBrains）或 Claude Desktop 等 MCP 客户端
-- 用模板搭建持续运行的自主 agent 处理 GitHub、邮件等集成任务
-- 通过 Ollama 或 OpenAI 兼容服务在本地运行 agent
+- 在终端里让 agent 读写代码、执行命令并自我修正
+- 接入自己的 OpenAI/Anthropic 订阅或本地 Ollama 模型做日常知识工作
+- 用 agent-template 搭建长期运行的持久化自主 agent
+- 作为 MCP server 把本地 shell/Python 工具暴露给 Claude Desktop 等客户端
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` `浏览器自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L49: 📜 A personal AI agent that runs anywhere a terminal runs — your laptop,
-> L170: - 🤖 **Support for many LLM [providers][docs-providers]**
+> L55: Free and open-source. Works with Anthropic, OpenAI, Google, SpaceXAI, DeepSeek, OpenRouter, Requesty,
+> L171: - 🤖 **Support for many LLM [providers][docs-providers]**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gptme/gptme 星数(近 19 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 4457 --> 4506
-    line [4467, 4466, 4461, 4470, 4471, 4476, 4478, 4482, 4486, 4487, 4488, 4489, 4490, 4492, 4494, 4496, 4498, 4500, 4502]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4457 --> 4507
+    line [4466, 4461, 4470, 4471, 4476, 4478, 4482, 4486, 4487, 4488, 4489, 4490, 4492, 4494, 4496, 4498, 4500, 4502, 4503]
 ```
 
-2026-11-01 4,467 → 2026-12-04 4,502（+35）
+2026-11-02 4,466 → 2026-12-05 4,503（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `9c8e23b39406` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a2a394e5aff6` · [字段定义](../../DATASET.md)*

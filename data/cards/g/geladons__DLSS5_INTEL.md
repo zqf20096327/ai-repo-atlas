@@ -1,6 +1,6 @@
 # geladons/DLSS5_INTEL
 
-⭐ 13 · C++ · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/geladons/DLSS5_INTEL) · [官网](https://geladons.github.io/DLSS5_INTEL/) · 个人维护
+⭐ 14 · C++ · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/geladons/DLSS5_INTEL) · [官网](https://geladons.github.io/DLSS5_INTEL/) · 个人维护
 
 **在 Intel Arc GPU 上实时运行 DLSS 5 神经渲染链的爱好者研究项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geladons/DLSS5_INTEL 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 8 --> 14
-    line [10, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 8 --> 15
+    line [10, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-11-01 10 → 2026-12-04 13（+3）
+2026-11-02 10 → 2026-12-05 14（+4）
 
 
 ---

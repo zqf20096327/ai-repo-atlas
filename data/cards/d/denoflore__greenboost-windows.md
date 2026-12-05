@@ -45,13 +45,13 @@ GreenBoost 的 Windows 移植：针对量化 MoE GGUF 模型，将选定专家�
 
 ```mermaid
 xychart-beta
-    title "denoflore/greenboost-windows 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-04"]
+    title "denoflore/greenboost-windows 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 77 --> 80
-    line [78, 79]
+    line [78, 79, 79]
 ```
 
-2026-11-02 78 → 2026-12-04 79（+1）
+2026-11-02 78 → 2026-12-05 79（+1）
 
 
 ---

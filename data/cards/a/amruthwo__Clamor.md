@@ -1,6 +1,6 @@
 # amruthwo/Clamor
 
-⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/amruthwo/Clamor) · 个人维护
+⭐ 17 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/amruthwo/Clamor) · 个人维护
 
 **把局域网闲置设备组网拼跑单机跑不动的 AI 模型**
 
@@ -46,12 +46,12 @@ Clamor 将家庭/办公室局域网内的闲置设备（PC、笔记本、迷你�
 ```mermaid
 xychart-beta
     title "amruthwo/Clamor 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 17]
 ```
 
-2026-12-02 14 → 2026-12-04 15（+1）
+2026-12-02 14 → 2026-12-05 17（+3）
 
 
 ---

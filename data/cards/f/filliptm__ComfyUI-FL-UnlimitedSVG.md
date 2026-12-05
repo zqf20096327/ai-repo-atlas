@@ -1,6 +1,6 @@
 # filliptm/ComfyUI-FL-UnlimitedSVG
 
-⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/filliptm/ComfyUI-FL-UnlimitedSVG) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/filliptm/ComfyUI-FL-UnlimitedSVG) · 个人维护
 
 **ComfyUI 图像转可编辑 SVG 矢量化节点包**
 
@@ -40,6 +40,18 @@
 > L3: Image-to-SVG vectorization for ComfyUI, powered by Baidu's Unlimited-SVG. The model redraws any image (logos, icons,
 > L21: - **Image to editable SVG**: any `IMAGE` in; batches are vectorized image by image
 > L111: - NVIDIA GPU with bf16 support (RTX 30 series or newer), 12 GB VRAM recommended
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "filliptm/ComfyUI-FL-UnlimitedSVG 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-04 12 → 2026-12-05 14（+2）
 
 
 ---

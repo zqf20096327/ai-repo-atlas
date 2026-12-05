@@ -1,6 +1,6 @@
 # lucianodiisouza/harnaissance
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lucianodiisouza/harnaissance) · [官网](https://apps.oprimo.dev) · 个人维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lucianodiisouza/harnaissance) · [官网](https://apps.oprimo.dev) · 个人维护
 
 **自托管的 coding agent 编排器：把任务分派给 Claude Code 等执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucianodiisouza/harnaissance 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 13
-    line [3, 12]
+    title "lucianodiisouza/harnaissance 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 16
+    line [3, 12, 15]
 ```
 
-2026-12-03 3 → 2026-12-04 12（+9）
+2026-12-03 3 → 2026-12-05 15（+12）
 
 
 ---

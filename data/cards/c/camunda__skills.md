@@ -1,6 +1,6 @@
 # camunda/skills
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/camunda/skills) · [官网](https://camunda.com) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/camunda/skills) · [官网](https://camunda.com) · 组织维护
 
 **Camunda 8 官方 AI 编程技能包，供 Agent 构建 Camunda 解决方案**
 
@@ -45,12 +45,12 @@ Camunda 维护的 AI coding skills 仓库，遵循 Agent Skills 开放标准（S
 ```mermaid
 xychart-beta
     title "camunda/skills 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-05"]
     y-axis "stars" 24 --> 28
     line [26, 25, 26, 27, 27]
 ```
 
-2026-11-01 26 → 2026-12-04 27（+1）
+2026-11-02 26 → 2026-12-05 27（+1）
 
 
 ---

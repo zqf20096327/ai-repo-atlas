@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MartinXPN/nextjs-firebase-mui-starter 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "MartinXPN/nextjs-firebase-mui-starter 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 26 --> 29
-    line [27, 28, 27, 28, 28]
+    line [28, 27, 28, 28]
 ```
 
-2026-11-01 27 → 2026-12-04 28（+1）
+2026-11-02 28 → 2026-12-05 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Zefan-Cai/KVCache-Factory
 
-⭐ 1,394 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/Zefan-Cai/KVCache-Factory) · 组织维护
+⭐ 1,395 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/Zefan-Cai/KVCache-Factory) · 组织维护
 
 **面向长上下文 LLM 推理的 KV 缓存压缩方法统一评测框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zefan-Cai/KVCache-Factory 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 1387 --> 1395
-    line [1392, 1388, 1394, 1393, 1394, 1394]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 1387 --> 1396
+    line [1392, 1388, 1394, 1393, 1394, 1395]
 ```
 
-2026-11-01 1,392 → 2026-12-04 1,394（+2）
+2026-11-02 1,392 → 2026-12-05 1,395（+3）
 
 
 ---

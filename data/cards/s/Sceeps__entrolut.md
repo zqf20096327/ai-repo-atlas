@@ -41,6 +41,18 @@ EntroLUT 提供训练后压缩格式 .elut 与融合 CUDA GEMV 推理引擎：�
 > L10: - Kernel speed on NVIDIA L40S (cold L2, 128 MiB flush): up to `7.65x` faster than cuBLAS BF16 and `4.90x` faster th
 > L83: pip install -e .
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sceeps/entrolut 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1b34a1bd574d` · [字段定义](../../DATASET.md)*

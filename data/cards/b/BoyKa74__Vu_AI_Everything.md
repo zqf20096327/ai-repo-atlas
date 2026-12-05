@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BoyKa74/Vu_AI_Everything 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "BoyKa74/Vu_AI_Everything 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-03 3 → 2026-12-04 6（+3）
+2026-12-03 3 → 2026-12-05 6（+3）
 
 
 ---

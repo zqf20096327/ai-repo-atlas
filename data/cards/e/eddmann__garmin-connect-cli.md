@@ -1,6 +1,6 @@
 # eddmann/garmin-connect-cli
 
-⭐ 15 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/eddmann/garmin-connect-cli) · [官网](https://eddmann.com/garmin-connect-cli/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/eddmann/garmin-connect-cli) · [官网](https://eddmann.com/garmin-connect-cli/) · 个人维护
 
 **命令行访问 Garmin Connect 健康运动数据，可作为 AI agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eddmann/garmin-connect-cli 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 13 --> 17
+    line [15, 14, 15, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

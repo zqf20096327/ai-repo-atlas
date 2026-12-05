@@ -1,10 +1,10 @@
 # openagents-org/openagents
 
-⭐ 4,503 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/openagents-org/openagents) · [官网](https://openagents.org) · 组织维护
+⭐ 4,510 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/openagents-org/openagents) · [官网](https://openagents.org) · 组织维护
 
-**多人协作运行 AI coding agent 的开源工作区**
+**将 Claude Code、Codex 等编码 agent 接入同一协作工作区的平台**
 
-开源工作区，把用户已在使用的 Claude Code、Codex 等 coding agent 汇聚到同一环境中：以线程形式与 agent 协作、共享浏览器查看 agent 操作、发布前进行审批，并提供 Routine 定时任务、Issue/Workflow、Knowledge 存储与移动端（iOS/Android）查看。接入方式包括托管工作区或自托管，通过 agn CLI 连接本地/服务器上的 agent 或 Cloud Agents，另提供 Python SDK 与 npm 包构建多 agent 网络。
+OpenAgents Workspace 是一个开源工作区，用户可以把已在运行的 AI 编码 agent（如 Claude Code、Codex、OpenCode）连接进来，在同一个线程中协作：共享浏览器预览、发布前审批变更、将请求固化为定时例程、把发现转为 Issue。支持移动端查看与回复，提供 Skill Hub 安装技能、Knowledge 存放文档，并提供 npm/PyPI 包与 Python SDK 供开发者自托管或构建多 agent 网络。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 以线程协作、共享浏览器、发布前审批的工作区机制
-- Routine 定时任务与带 Draft/Review/Publish 步骤的实验性 Workflow
-- agn CLI 配对连接本地或服务器上的 agent，支持导入既有会话
-- Python SDK 与 npm 包用于构建多 agent 网络与运行时集成
+- 通过设备配对码连接本地或服务器上的 agent，支持 30+ 编码 agent 类型
+- 线程内 @提及 agent、共享浏览器、发布前人工审批
+- 将对话请求转为定时 Routine，带独立活动历史
+- 提供 npm 包、PyPI 包与 Python SDK 构建多 agent 网络
 
 ## 适用场景
 
-- 团队与多个 coding agent 在同一工作区协作开发
-- 将定时检查类请求交给 agent 以 Routine 方式执行
-- 在手机上跟进 agent 的测试结果并分配失败项
+- 让团队在同一个线程中与多个编码 agent 协作并审批变更
+- 把重复任务（如每小时检查客户反馈）配置为定时例程
+- 手机上查看 agent 运行结果并指派后续工作
 - 自托管工作区供团队内部使用
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: # OpenAgents Workspace — the collaboration OS for people and AI agents
-> L89: Use the OpenAgents Launcher to connect AI coding agents running on your computer or a server. Cloud agents can join
-> L112: |Manage agents from a script or integrate an agent runtime|Agent connector · npm package · Runtime adapters|
+> L10: Bring Claude Code, Codex, and the agents you already run into one open-source workspace. Work with them in threads,
+> L57: 2. **Connect your first agent.** Already using Claude Code, Codex, or OpenCode? Choose **Connect Agent → From your 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openagents-org/openagents 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 4228 --> 4528
-    line [4299, 4304, 4253, 4351, 4371, 4378, 4390, 4397, 4403, 4405, 4411, 4416, 4423, 4432, 4436, 4439, 4442, 4447, 4453, 4461, 4469, 4470, 4473, 4480, 4495, 4503]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4228 --> 4535
+    line [4304, 4253, 4351, 4371, 4378, 4390, 4397, 4403, 4405, 4411, 4416, 4423, 4432, 4436, 4439, 4442, 4447, 4453, 4461, 4469, 4470, 4473, 4480, 4495, 4503, 4510]
 ```
 
-2026-11-01 4,299 → 2026-12-04 4,503（+204）
+2026-11-02 4,304 → 2026-12-05 4,510（+206）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ae4bb7b69fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `98d857a2a092` · [字段定义](../../DATASET.md)*

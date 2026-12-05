@@ -1,6 +1,6 @@
 # xuliang2024/wechat-notify-agent
 
-⭐ 258 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xuliang2024/wechat-notify-agent) · [官网](https://botcall.me) · 个人维护
+⭐ 394 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xuliang2024/wechat-notify-agent) · [官网](https://botcall.me) · 个人维护
 
 **自托管企业微信通知网关：一条 HTTP 让 AI Agent 消息推到个人微信**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xuliang2024/wechat-notify-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 18 --> 279
-    line [39, 251, 258]
+    title "xuliang2024/wechat-notify-agent 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 429
+    line [39, 251, 258, 394]
 ```
 
-2026-12-02 39 → 2026-12-04 258（+219）
+2026-12-02 39 → 2026-12-05 394（+355）
 
 
 ---

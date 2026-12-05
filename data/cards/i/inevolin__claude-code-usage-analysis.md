@@ -1,6 +1,6 @@
 # inevolin/claude-code-usage-analysis
 
-⭐ 173 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/inevolin/claude-code-usage-analysis) · [官网](https://nevolin.be) · 个人维护
+⭐ 174 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/inevolin/claude-code-usage-analysis) · [官网](https://nevolin.be) · 个人维护
 
 **Claude Code 用量反模式实测与本地日志分析工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "inevolin/claude-code-usage-analysis 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 62 --> 183
-    line [72, 106, 121, 136, 147, 158, 162, 170, 171, 172, 173]
+    title "inevolin/claude-code-usage-analysis 星数(近 12 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 62 --> 184
+    line [72, 106, 121, 136, 147, 158, 162, 170, 171, 172, 173, 174]
 ```
 
-2026-11-18 72 → 2026-12-04 173（+101）
+2026-11-18 72 → 2026-12-05 174（+102）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/fancyflags
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/google-deepmind/fancyflags) · 组织维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/google-deepmind/fancyflags) · 组织维护
 
 **扩展 absl.flags 的结构化命令行参数定义库**
 
@@ -45,12 +45,12 @@ DeepMind 维护的 Python 库，在 absl.flags 之上提供 dict、dataclass、�
 ```mermaid
 xychart-beta
     title "google-deepmind/fancyflags 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-01 35 → 2026-12-04 35（+0）
+2026-11-02 35 → 2026-12-05 36（+1）
 
 
 ---

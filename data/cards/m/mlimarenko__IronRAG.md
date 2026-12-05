@@ -1,6 +1,6 @@
 # mlimarenko/IronRAG
 
-⭐ 52 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mlimarenko/IronRAG) · 个人维护 · 中文 README
+⭐ 52 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mlimarenko/IronRAG) · 个人维护 · 中文 README
 
 **自托管文档知识库：为团队和 AI agent 提供有出处的问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mlimarenko/IronRAG 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
     y-axis "stars" 47 --> 53
     line [49, 48, 51, 52, 52]
 ```
 
-2026-11-01 49 → 2026-12-04 52（+3）
+2026-11-02 49 → 2026-12-05 52（+3）
 
 
 ---

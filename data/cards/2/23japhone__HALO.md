@@ -44,12 +44,12 @@ HALO 是论文《Hierarchical Autonomous Logic-Oriented Orchestration for Multi-
 ```mermaid
 xychart-beta
     title "23japhone/HALO 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-01 34 → 2026-12-04 34（+0）
+2026-11-02 34 → 2026-12-05 34（+0）
 
 
 ---

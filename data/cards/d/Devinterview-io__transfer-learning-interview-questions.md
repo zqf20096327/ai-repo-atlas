@@ -45,12 +45,12 @@ Devinterview.io 维护的迁移学习面试准备材料，收录 38 个面试问
 ```mermaid
 xychart-beta
     title "Devinterview-io/transfer-learning-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-01 11 → 2026-12-04 11（+0）
+2026-11-02 11 → 2026-12-05 11（+0）
 
 
 ---

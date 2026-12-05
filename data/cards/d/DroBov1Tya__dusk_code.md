@@ -1,6 +1,6 @@
 # DroBov1Tya/dusk_code
 
-⭐ 7 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DroBov1Tya/dusk_code) · [官网](https://drobov1tya.github.io/dusk_code/) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DroBov1Tya/dusk_code) · [官网](https://drobov1tya.github.io/dusk_code/) · 个人维护
 
 **Rust 开源编程 agent：桌面/终端/浏览器多客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DroBov1Tya/dusk_code 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-13 4 → 2026-12-04 7（+3）
+2026-11-13 4 → 2026-12-05 8（+4）
 
 
 ---

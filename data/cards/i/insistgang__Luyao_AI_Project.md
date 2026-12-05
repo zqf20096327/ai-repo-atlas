@@ -1,6 +1,6 @@
 # insistgang/Luyao_AI_Project
 
-⭐ 10 · Python · 推送 2026-10-05 · [GitHub](https://github.com/insistgang/Luyao_AI_Project) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-10-05 · [GitHub](https://github.com/insistgang/Luyao_AI_Project) · 个人维护 · 中文 README
 
 **基于 MiniMax API 的情感陪伴 AI「路遥」，带长期记忆与语音**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "insistgang/Luyao_AI_Project 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-28", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-28 10 → 2026-12-04 10（+0）
+2026-11-28 10 → 2026-12-05 11（+1）
 
 
 ---

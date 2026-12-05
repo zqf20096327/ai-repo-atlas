@@ -1,6 +1,6 @@
 # openteams-ai/awesome-jupyter-ai
 
-⭐ 12 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/openteams-ai/awesome-jupyter-ai) · 组织维护
+⭐ 12 · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/openteams-ai/awesome-jupyter-ai) · 组织维护
 
 **JupyterLab/Notebook 7 的 AI 扩展策展清单（百余条）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openteams-ai/awesome-jupyter-ai 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 9 --> 13
     line [12, 10, 12, 12]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nocobase/NocoReach
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nocobase/NocoReach) · [官网](https://www.nocobase.com/solution-reach/) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nocobase/NocoReach) · [官网](https://www.nocobase.com/solution-reach/) · 组织维护 · 中文 README
 
 **AI 增长运营平台：发现增长机会并交由 Agent 执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nocobase/NocoReach 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 6 --> 11
-    line [7, 10]
+    title "nocobase/NocoReach 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 12
+    line [7, 10, 11]
 ```
 
-2026-11-08 7 → 2026-12-04 10（+3）
+2026-11-08 7 → 2026-12-05 11（+4）
 
 
 ---

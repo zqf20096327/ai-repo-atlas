@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "solygambas/python-openai-projects 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-01 55 → 2026-12-04 55（+0）
+2026-11-02 55 → 2026-12-05 55（+0）
 
 
 ---

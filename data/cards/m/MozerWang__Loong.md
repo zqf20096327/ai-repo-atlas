@@ -1,6 +1,6 @@
 # MozerWang/Loong
 
-⭐ 155 · Python · Apache-2.0 · 推送 2025-12-22 · [GitHub](https://github.com/MozerWang/Loong) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **长上下文 LLM 评测基准：扩展多文档问答（中英文）**
 
@@ -11,7 +11,7 @@ EMNLP 2024 论文的配套代码与数据集：Loong 基准面向扩展多文档
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

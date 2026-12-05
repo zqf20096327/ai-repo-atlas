@@ -1,6 +1,6 @@
 # rakeshnitb23/toolism
 
-⭐ 61 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/rakeshnitb23/toolism) · [官网](https://pypi.org/project/toolism/) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rakeshnitb23/toolism) · [官网](https://pypi.org/project/toolism/) · 个人维护
 
 **为 Agent 开发者测量并削减 LLM 工具/MCP Schema 的 token 成本**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rakeshnitb23/toolism 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-04"]
+    title "rakeshnitb23/toolism 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05"]
     y-axis "stars" 17 --> 65
-    line [52, 53, 21, 54, 60, 61, 60, 61, 61]
+    line [53, 21, 54, 60, 61, 60, 61, 61]
 ```
 
-2026-11-01 52 → 2026-12-04 61（+9）
+2026-11-02 53 → 2026-12-05 61（+8）
 
 
 ---

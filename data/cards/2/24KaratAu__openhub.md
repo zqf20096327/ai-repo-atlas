@@ -1,6 +1,6 @@
 # 24KaratAu/openhub
 
-⭐ 23 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/24KaratAu/openhub) · [官网](https://github.com/24KaratAu/openhub) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/24KaratAu/openhub) · [官网](https://github.com/24KaratAu/openhub) · 个人维护
 
 **终端 TUI 的 AI 编码工具发现与安装中心**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "24KaratAu/openhub 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-28", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-28", "2026-12-02", "2026-12-05"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    line [21, 22, 23, 22]
 ```
 
-2026-11-01 21 → 2026-12-04 23（+2）
+2026-11-02 21 → 2026-12-05 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # prompt-security/RAG_Poisoning_POC
 
-⭐ 39 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/prompt-security/RAG_Poisoning_POC) · [官网](https://prompt.security) · 组织维护
+⭐ 39 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/prompt-security/RAG_Poisoning_POC) · [官网](https://prompt.security) · 组织维护
 
 **RAG 语料投毒（间接提示注入）的可复现教学演示 POC**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prompt-security/RAG_Poisoning_POC 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-27", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-12-03", "2026-12-05"]
     y-axis "stars" 35 --> 40
     line [36, 37, 38, 39, 39]
 ```
 
-2026-11-01 36 → 2026-12-04 39（+3）
+2026-11-02 36 → 2026-12-05 39（+3）
 
 
 ---

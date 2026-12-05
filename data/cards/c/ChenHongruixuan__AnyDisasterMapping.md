@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChenHongruixuan/AnyDisasterMapping 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-01 75 → 2026-12-04 75（+0）
+2026-11-02 75 → 2026-12-05 75（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # helmholtz-analytics/heat
 
-⭐ 256 · Python · 推送 2026-12-02 · [GitHub](https://github.com/helmholtz-analytics/heat) · [官网](https://heat.readthedocs.io/) · 组织维护
+⭐ 256 · Python · 推送 2026-12-04 · [GitHub](https://github.com/helmholtz-analytics/heat) · [官网](https://heat.readthedocs.io/) · 组织维护
 
 **分布式张量与机器学习框架：Python 高性能数据计算**
 
@@ -44,13 +44,13 @@ Heat 是构建在 PyTorch 与 mpi4py 之上的分布式张量框架，为 CPU、
 
 ```mermaid
 xychart-beta
-    title "helmholtz-analytics/heat 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-04"]
+    title "helmholtz-analytics/heat 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 250 --> 257
-    line [251, 253, 254, 255, 256]
+    line [251, 253, 254, 255, 256, 256]
 ```
 
-2026-11-01 251 → 2026-12-04 256（+5）
+2026-11-02 251 → 2026-12-05 256（+5）
 
 
 ---

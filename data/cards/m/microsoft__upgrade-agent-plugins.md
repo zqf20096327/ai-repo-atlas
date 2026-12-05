@@ -1,6 +1,6 @@
 # microsoft/upgrade-agent-plugins
 
-⭐ 55 · PowerShell · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/upgrade-agent-plugins) · 组织维护
+⭐ 57 · PowerShell · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/upgrade-agent-plugins) · 组织维护
 
 **GitHub Copilot 升级插件：用 AI agent 升级应用语言/框架/运行时版本**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/upgrade-agent-plugins 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 42 --> 56
-    line [44, 43, 46, 49, 52, 54, 55, 55]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 42 --> 58
+    line [44, 43, 46, 49, 52, 54, 55, 57]
 ```
 
-2026-10-31 44 → 2026-12-04 55（+11）
+2026-11-01 44 → 2026-12-05 57（+13）
 
 
 ---

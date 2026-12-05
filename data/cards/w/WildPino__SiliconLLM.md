@@ -41,6 +41,18 @@
 > L24: - a small, **always-on "thinking" core** — an SSM (state-space) backbone with a ternary, sparse MLP, sized to live 
 > L78: The point of every probe above is this: a single-binary **C inference engine** that implements the validated archit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WildPino/SiliconLLM 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-04 17 → 2026-12-05 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `826e074bf7a6` · [字段定义](../../DATASET.md)*

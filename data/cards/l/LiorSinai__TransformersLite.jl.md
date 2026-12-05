@@ -1,6 +1,6 @@
 # LiorSinai/TransformersLite.jl
 
-⭐ 43 · Julia · 推送 2026-11-21 · [GitHub](https://github.com/LiorSinai/TransformersLite.jl) · 个人维护
+⭐ 44 · Julia · 推送 2026-11-21 · [GitHub](https://github.com/LiorSinai/TransformersLite.jl) · 个人维护
 
 **Jula 语言的轻量 Transformer 层与模型教学库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LiorSinai/TransformersLite.jl 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-10-31", "2026-12-05"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-10-30 43 → 2026-12-04 43（+0）
+2026-10-31 43 → 2026-12-05 44（+1）
 
 
 ---

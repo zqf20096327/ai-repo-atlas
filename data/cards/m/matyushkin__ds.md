@@ -1,6 +1,6 @@
 # matyushkin/ds
 
-⭐ 235 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/matyushkin/ds) · [官网](https://matyushkin.github.io/) · 个人维护
+⭐ 236 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/matyushkin/ds) · [官网](https://matyushkin.github.io/) · 个人维护
 
 **俄语免费 Data Science 学习资源结构化清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "matyushkin/ds 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 231 --> 236
-    line [233, 232, 234, 233, 234, 235]
+    title "matyushkin/ds 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 231 --> 237
+    line [233, 232, 234, 233, 234, 235, 236]
 ```
 
-2026-11-01 233 → 2026-12-04 235（+2）
+2026-11-02 233 → 2026-12-05 236（+3）
 
 
 ---

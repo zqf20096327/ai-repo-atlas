@@ -1,6 +1,6 @@
 # mercurialsolo/claudectl
 
-⭐ 205 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mercurialsolo/claudectl) · [官网](https://mercurialsolo.github.io/claudectl/) · 个人维护
+⭐ 206 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mercurialsolo/claudectl) · [官网](https://mercurialsolo.github.io/claudectl/) · 个人维护
 
 **为 Claude Code 提供多机会话编排与本地 LLM 决策的 CLI 工具**
 
@@ -45,13 +45,13 @@ Rust 编写的 CLI/TUI 工具，围绕 Claude Code 编码会话提供：多会�
 
 ```mermaid
 xychart-beta
-    title "mercurialsolo/claudectl 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 202 --> 206
-    line [203, 204, 203, 205, 204, 205, 205]
+    title "mercurialsolo/claudectl 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 202 --> 207
+    line [204, 203, 205, 204, 205, 206]
 ```
 
-2026-11-01 203 → 2026-12-04 205（+2）
+2026-11-02 204 → 2026-12-05 206（+2）
 
 
 ---

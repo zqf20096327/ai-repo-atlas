@@ -1,6 +1,6 @@
 # ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide
 
-⭐ 74 · 推送 2026-11-28 · [GitHub](https://github.com/ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 83 · 推送 2026-11-28 · [GitHub](https://github.com/ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold 虚拟卡余额/冻结做 AI 支出硬熔断的教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 11 --> 79
-    line [16, 33, 61, 74]
+    title "ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 89
+    line [16, 33, 61, 74, 83]
 ```
 
-2026-11-29 16 → 2026-12-04 74（+58）
+2026-11-29 16 → 2026-12-05 83（+67）
 
 
 ---

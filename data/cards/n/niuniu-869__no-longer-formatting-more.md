@@ -41,6 +41,18 @@
 > L29: > `no-longer-formatting-more`是跑在DeepSeek Harness（`dsh 0.2.2-rc.5`）里的AI论文排版工作台插件。把论文原稿（`docx`/`doc`/Markdown）和学校规范或往
 > L187: - **`engine/`（零DSH依赖的独立排版与物理测量引擎`./nlfm`）**：纯TypeScript库与CLI，负责无损读入锁字、不跑宏解析Word分节样式链、二进制OpenType字库表验真、10倍HTML出PDF、
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "niuniu-869/no-longer-formatting-more 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-04 5 → 2026-12-05 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `582b60b24c08` · [字段定义](../../DATASET.md)*

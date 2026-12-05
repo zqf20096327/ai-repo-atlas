@@ -1,6 +1,6 @@
 # CodeSoul-co/Hypha
 
-⭐ 452 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/CodeSoul-co/Hypha) · [官网](https://codesoul-co.github.io/Hypha/) · 组织维护 · 中文 README
+⭐ 453 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/CodeSoul-co/Hypha) · [官网](https://codesoul-co.github.io/Hypha/) · 组织维护 · 中文 README
 
 **面向生产级 LLM agent 应用的 TypeScript 框架**
 
@@ -47,12 +47,12 @@ hypha 是一个 TypeScript 开源框架，由 Agent Core 与 Production Harness 
 ```mermaid
 xychart-beta
     title "CodeSoul-co/Hypha 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 448 --> 453
-    line [451, 449, 451, 452, 452]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 448 --> 454
+    line [451, 449, 451, 452, 453]
 ```
 
-2026-11-01 451 → 2026-12-04 452（+1）
+2026-11-02 451 → 2026-12-05 453（+2）
 
 
 ---

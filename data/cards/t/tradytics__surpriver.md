@@ -1,6 +1,6 @@
 # tradytics/surpriver
 
-⭐ 1,892 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://www.tradytics.com/) · 组织维护
+⭐ 1,893 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://www.tradytics.com/) · 组织维护
 
 **用异常检测在股价大波动前筛出异动股票的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tradytics/surpriver 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 1886 --> 1893
-    line [1887, 1888, 1890, 1892]
+    title "tradytics/surpriver 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1886 --> 1894
+    line [1887, 1888, 1890, 1892, 1893]
 ```
 
-2026-11-26 1,887 → 2026-12-04 1,892（+5）
+2026-11-26 1,887 → 2026-12-05 1,893（+6）
 
 
 ---

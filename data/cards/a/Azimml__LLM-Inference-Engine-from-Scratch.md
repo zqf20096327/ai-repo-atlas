@@ -1,6 +1,6 @@
 # Azimml/LLM-Inference-Engine-from-Scratch
 
-⭐ 11 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Azimml/LLM-Inference-Engine-from-Scratch) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Azimml/LLM-Inference-Engine-from-Scratch) · 个人维护
 
 **开发者用纯 PyTorch 实现的 LLM 推理引擎与 OpenAI 兼容服务**
 
@@ -40,6 +40,18 @@
 > L7: An LLM inference engine built from scratch in pure PyTorch — no vLLM, no
 > L19: - **Async serving layer** — FastAPI + asyncio, SSE token streaming, OpenAI-compatible `/v1/chat/completions`, hundr
 > L227: Requires Python ≥ 3.11. The default attention path is pure einsum and needs no
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/LLM-Inference-Engine-from-Scratch 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-04 11 → 2026-12-05 12（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # dstrml/wu
 
-⭐ 874 · Rust · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/dstrml/wu) · [官网](https://wu.dstrml.org) · 个人维护 · 中文 README
+⭐ 882 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/dstrml/wu) · [官网](https://wu.dstrml.org) · 个人维护 · 中文 README
 
-**内置编码 agent 的 Rust 原生代码编辑器**
+**Rust 原生代码编辑器，内置多种编码 Agent**
 
-用 Rust 编写的原生代码编辑器与 agent 工作区，是 Zed 的 fork。无 Electron/webview，GPU 渲染，README 声明内存占用低于 VS Code 与 Zed。内置对 Claude Code、Codex、OpenCode、Antigravity 四个编码 agent 的支持，无账号与遥测。通过安装脚本或安装包部署，覆盖 macOS（Intel/Apple Silicon）、Windows、Linux（x86-64/AArch64）。许可为 GPL-3.0-or-later，部分组件为 Apache-2.0。
+以 Rust 编写的原生代码编辑器，无 Electron/Webview，GPU 渲染，定位为编辑器加 Agent 工作区。内置对 Claude Code、Codex、OpenCode、Antigravity 等编码 Agent 的支持，无账号与遥测。macOS/Linux 提供安装脚本与 Homebrew，Windows 提供安装包；源码构建方式参照 Zed 开发文档。项目为 Zed 的 fork，采用 GPL-3.0-or-later 许可并含 Apache-2.0 组件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内置支持 Claude Code、Codex、OpenCode、Antigravity 四个编码 agent
-- 无 Electron/webview，GPU 渲染的 Rust 原生实现
-- 无账号与遥测，README 声明不发送使用数据
-- 提供 macOS/Windows/Linux 五种平台的安装包
+- Rust 原生实现，GPU 渲染，无 Electron 或 webview
+- 内置 Claude Code、Codex、OpenCode、Antigravity 编码 Agent 支持
+- 无账号要求与遥测数据上传
+- 提供 macOS/Linux 安装脚本、Homebrew 与 Windows 安装包
 
 ## 适用场景
 
-- 在本地编辑器内直接调用编码 agent 完成编码任务
-- 在无网络遥测环境下使用带 agent 的代码编辑器
-- 需要原生（非 Electron）编辑器的开发者工作流
+- 在本地编辑器中直接调用编码 Agent 完成开发任务
+- 寻找不联网上报使用数据的编辑器环境
+- 在 macOS/Linux/Windows 多平台安装原生代码编辑器
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "dstrml/wu 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 135 --> 941
-    line [212, 213, 202, 556, 627, 649, 675, 735, 754, 766, 772, 781, 795, 801, 807, 811, 818, 819, 834, 843, 849, 856, 858, 865, 867, 874]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 134 --> 950
+    line [213, 202, 556, 627, 649, 675, 735, 754, 766, 772, 781, 795, 801, 807, 811, 818, 819, 834, 843, 849, 856, 858, 865, 867, 874, 882]
 ```
 
-2026-11-01 212 → 2026-12-04 874（+662）
+2026-11-02 213 → 2026-12-05 882（+669）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `19cb12f5180e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cc95905bb868` · [字段定义](../../DATASET.md)*

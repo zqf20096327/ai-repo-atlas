@@ -1,6 +1,6 @@
 # sfortis/openai_tts
 
-⭐ 225 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/sfortis/openai_tts) · 个人维护
+⭐ 226 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/sfortis/openai_tts) · 个人维护
 
 **Home Assistant 的多供应商 TTS 集成：支持云端与自托管语音合成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sfortis/openai_tts 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 220 --> 226
-    line [221, 222, 223, 224, 225]
+    title "sfortis/openai_tts 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 220 --> 227
+    line [221, 222, 223, 224, 225, 226]
 ```
 
-2026-11-01 221 → 2026-12-04 225（+4）
+2026-11-02 221 → 2026-12-05 226（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexeulabs/dsh-red
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/alexeulabs/dsh-red) · [官网](https://github.com/alexeulabs/dsh-red/releases/latest) · 组织维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/alexeulabs/dsh-red) · [官网](https://github.com/alexeulabs/dsh-red/releases/latest) · 组织维护 · 中文 README
 
 **给渗透测试者的 DeepSeek Harness 定制发行版**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexeulabs/dsh-red 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-04"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "alexeulabs/dsh-red 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-28 3 → 2026-12-04 4（+1）
+2026-11-28 3 → 2026-12-05 5（+2）
 
 
 ---

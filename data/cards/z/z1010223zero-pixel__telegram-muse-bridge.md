@@ -1,6 +1,6 @@
 # z1010223zero-pixel/telegram-muse-bridge
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/z1010223zero-pixel/telegram-muse-bridge) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/z1010223zero-pixel/telegram-muse-bridge) · 个人维护 · 中文 README
 
 **把 Meta Muse AI agent 接入 Telegram 的自托管桥接架构与脚本集**
 
@@ -40,6 +40,18 @@
 
 > L12: > This repository shares a **reusable architecture, connector, hook templates, and helper scripts** for bridging Me
 > L37: - **Zero-server long polling**: Polls Telegram via `getUpdates --timeout 25` on a 5-second hook interval. Empty pol
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "z1010223zero-pixel/telegram-muse-bridge 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

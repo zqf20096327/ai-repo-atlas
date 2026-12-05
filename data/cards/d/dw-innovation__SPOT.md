@@ -1,6 +1,6 @@
 # dw-innovation/SPOT
 
-⭐ 70 · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/dw-innovation/SPOT) · [官网](https://www.findthatspot.io) · 组织维护
+⭐ 70 · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/dw-innovation/SPOT) · [官网](https://www.findthatspot.io) · 组织维护
 
 **用自然语言搜索 OpenStreetMap 数据的地理定位工具**
 
@@ -45,13 +45,13 @@ SPOT 将用户的自然语言地点描述转换为对 OpenStreetMap 数据的结
 
 ```mermaid
 xychart-beta
-    title "dw-innovation/SPOT 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-11-16", "2026-12-04"]
+    title "dw-innovation/SPOT 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-16", "2026-12-04", "2026-12-05"]
     y-axis "stars" 66 --> 71
-    line [67, 68, 69, 70]
+    line [67, 68, 69, 70, 70]
 ```
 
-2026-11-01 67 → 2026-12-04 70（+3）
+2026-11-02 67 → 2026-12-05 70（+3）
 
 
 ---

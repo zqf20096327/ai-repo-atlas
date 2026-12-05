@@ -1,6 +1,6 @@
 # Ltamann/ComfyUI-TBG-ETUR
 
-⭐ 161 · Python · 推送 2026-09-11 · [GitHub](https://github.com/Ltamann/ComfyUI-TBG-ETUR) · [官网](https://www.patreon.com/c/TB_LAAR) · 组织维护
+⭐ 162 · Python · 推送 2026-09-11 · [GitHub](https://github.com/Ltamann/ComfyUI-TBG-ETUR) · [官网](https://www.patreon.com/c/TB_LAAR) · 组织维护
 
 **ComfyUI 平铺放大与精修节点集：面向 100MP+ 高分辨率生成**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点套件，提供平铺式图像放大与精修管线：双
 ```mermaid
 xychart-beta
     title "Ltamann/ComfyUI-TBG-ETUR 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-02", "2026-12-05"]
     y-axis "stars" 158 --> 163
-    line [159, 160, 161, 162, 161, 161]
+    line [159, 160, 161, 162, 161, 162]
 ```
 
-2026-11-01 159 → 2026-12-04 161（+2）
+2026-11-02 159 → 2026-12-05 162（+3）
 
 
 ---

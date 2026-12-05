@@ -1,6 +1,6 @@
 # dcnetio/web-dc-api
 
-⭐ 749 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
+⭐ 749 · JavaScript · 推送 2026-12-04 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
 
 **去中心化 Web 开发 SDK：浏览器端集成身份、数据、AI 代理等能力**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dcnetio/web-dc-api 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-12-04"]
+    title "dcnetio/web-dc-api 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-16", "2026-12-04", "2026-12-05"]
     y-axis "stars" 743 --> 824
-    line [817, 818, 749]
+    line [817, 818, 749, 749]
 ```
 
-2026-11-01 817 → 2026-12-04 749（-68）
+2026-11-02 817 → 2026-12-05 749（-68）
 
 
 ---

@@ -1,6 +1,6 @@
 # bytedance/vArmor
 
-⭐ 517 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bytedance/vArmor) · [官网](https://varmor.org) · 组织维护 · 中文 README
+⭐ 517 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bytedance/vArmor) · [官网](https://varmor.org) · 组织维护 · 中文 README
 
 **云原生容器加固系统：为 K8s 工作负载（含 AI Agent）实施强制访问控制**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bytedance/vArmor 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-21", "2026-12-04"]
+    title "bytedance/vArmor 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-21", "2026-12-04", "2026-12-05"]
     y-axis "stars" 511 --> 518
-    line [512, 514, 516, 517, 516, 517]
+    line [512, 514, 516, 517, 516, 517, 517]
 ```
 
-2026-10-31 512 → 2026-12-04 517（+5）
+2026-11-01 512 → 2026-12-05 517（+5）
 
 
 ---

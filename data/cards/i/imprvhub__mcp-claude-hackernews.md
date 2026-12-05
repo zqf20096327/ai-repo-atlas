@@ -1,6 +1,6 @@
 # imprvhub/mcp-claude-hackernews
 
-⭐ 11 · TypeScript · MPL-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/imprvhub/mcp-claude-hackernews) · 个人维护
+⭐ 11 · TypeScript · MPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/imprvhub/mcp-claude-hackernews) · 个人维护
 
 **让 Claude Desktop 通过 MCP 读取 Hacker News 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imprvhub/mcp-claude-hackernews 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-13", "2026-12-05"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-01 10 → 2026-12-04 11（+1）
+2026-11-02 10 → 2026-12-05 11（+1）
 
 
 ---

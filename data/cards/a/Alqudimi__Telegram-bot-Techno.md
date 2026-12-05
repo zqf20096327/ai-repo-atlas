@@ -1,6 +1,6 @@
 # Alqudimi/Telegram-bot-Techno
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Alqudimi/Telegram-bot-Techno) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Alqudimi/Telegram-bot-Techno) · 个人维护
 
 **基于 Gemini 的 Telegram 群组管理机器人**
 
@@ -41,6 +41,18 @@
 > L5: **تيكنو** هو بوت تيليجرام متقدم ومتكامل لإدارة المجموعات بذكاء اصطناعي. يوفر أكثر من 100 وظيفة و 70 ميزة فريدة لإدار
 > L25: ### 🤖 الذكاء الاصطناعي (Gemini AI)
 > L17: ### 🛡️ تصفية المحتوى والحماية
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/Telegram-bot-Techno 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
+```
+
+2026-12-04 18 → 2026-12-05 19（+1）
 
 
 ---

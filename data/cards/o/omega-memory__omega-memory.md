@@ -1,6 +1,6 @@
 # omega-memory/omega-memory
 
-⭐ 227 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/omega-memory/omega-memory) · [官网](https://omegamax.co) · 组织维护
+⭐ 228 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/omega-memory/omega-memory) · [官网](https://omegamax.co) · 组织维护
 
 **本地优先的 AI 编程代理跨模型持久记忆 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "omega-memory/omega-memory 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-11-13", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 223 --> 228
-    line [225, 224, 225, 226, 227, 227]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-11", "2026-11-13", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 223 --> 229
+    line [225, 224, 225, 226, 227, 228]
 ```
 
-2026-11-01 225 → 2026-12-04 227（+2）
+2026-11-02 225 → 2026-12-05 228（+3）
 
 
 ---

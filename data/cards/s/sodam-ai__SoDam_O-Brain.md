@@ -1,6 +1,6 @@
 # sodam-ai/SoDam_O-Brain
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/sodam-ai/SoDam_O-Brain) · 组织维护
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/sodam-ai/SoDam_O-Brain) · 组织维护
 
 **给 Claude Code 用户的本地记忆工具：自动存决策、图谱可视化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sodam-ai/SoDam_O-Brain 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 19, 19]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 17 --> 23
+    line [19, 18, 19, 22]
 ```
 
-2026-11-01 19 → 2026-12-04 19（+0）
+2026-11-02 19 → 2026-12-05 22（+3）
 
 
 ---

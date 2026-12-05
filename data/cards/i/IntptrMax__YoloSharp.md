@@ -1,6 +1,6 @@
 # IntptrMax/YoloSharp
 
-⭐ 266 · C# · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/IntptrMax/YoloSharp) · 个人维护
+⭐ 267 · C# · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/IntptrMax/YoloSharp) · 个人维护
 
 **纯 C#/.NET 训练与推理 YOLO 模型的库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IntptrMax/YoloSharp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 265 --> 267
-    line [266, 266]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 265 --> 268
+    line [266, 267]
 ```
 
-2026-11-01 266 → 2026-12-04 266（+0）
+2026-11-02 266 → 2026-12-05 267（+1）
 
 
 ---

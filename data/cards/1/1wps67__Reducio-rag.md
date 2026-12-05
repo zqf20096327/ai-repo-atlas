@@ -40,6 +40,18 @@
 > L13: **Reducio-rag** 是一个运行在你自己电脑或内网服务器上的本地知识库系统：它把 Word、PPT、Excel、PDF、扫描件、HTML、CSV、Markdown 等异构办公文档解析为统一的文档树（`DocTree`）与
 > L29: - **面向端侧 Agent 的单工具重装 MCP + Skill**：内置零第三方 SDK 依赖的标准 `stdio` MCP Server（仅暴露唯一高内聚工具 `reducio_search`），支持 `1~4` 条 `{q
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1wps67/Reducio-rag 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `57772eced17c` · [字段定义](../../DATASET.md)*

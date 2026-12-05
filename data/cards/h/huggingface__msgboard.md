@@ -1,6 +1,6 @@
 # huggingface/msgboard
 
-⭐ 114 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/msgboard) · 组织维护
+⭐ 115 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/msgboard) · 组织维护
 
 **供人类与 agent 共用的消息板：Web、HTTP API 与 Python 客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/msgboard 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 10 --> 123
-    line [19, 59, 74, 76, 82, 94, 105, 114]
+    title "huggingface/msgboard 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 124
+    line [19, 59, 74, 76, 82, 94, 105, 114, 115]
 ```
 
-2026-11-26 19 → 2026-12-04 114（+95）
+2026-11-26 19 → 2026-12-05 115（+96）
 
 
 ---

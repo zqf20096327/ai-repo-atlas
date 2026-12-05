@@ -1,6 +1,6 @@
 # imprvhub/mcp-rss-aggregator
 
-⭐ 27 · TypeScript · MPL-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/imprvhub/mcp-rss-aggregator) · 个人维护
+⭐ 27 · TypeScript · MPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/imprvhub/mcp-rss-aggregator) · 个人维护
 
 **让 Claude Desktop 聚合阅读 RSS 订阅的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imprvhub/mcp-rss-aggregator 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-01 27 → 2026-12-04 27（+0）
+2026-11-02 27 → 2026-12-05 27（+0）
 
 
 ---

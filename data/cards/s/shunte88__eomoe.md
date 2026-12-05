@@ -1,6 +1,6 @@
 # shunte88/eomoe
 
-⭐ 19 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shunte88/eomoe) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shunte88/eomoe) · 个人维护
 
 **在 8GB 低显存 GPU 上运行 30B MoE 编码模型的单二进制推理服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shunte88/eomoe 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04"]
+    title "shunte88/eomoe 星数(近 5 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 6 --> 20
-    line [7, 14, 17, 19]
+    line [7, 14, 17, 19, 19]
 ```
 
-2026-11-29 7 → 2026-12-04 19（+12）
+2026-11-29 7 → 2026-12-05 19（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # licht1stein/brepl
 
-⭐ 69 · Clojure · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/licht1stein/brepl) · 个人维护
+⭐ 70 · Clojure · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/licht1stein/brepl) · 个人维护
 
 **为 AI 编码代理修复括号并求值 Clojure REPL 的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "licht1stein/brepl 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-16", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-16", "2026-12-02", "2026-12-05"]
     y-axis "stars" 68 --> 71
-    line [70, 69, 70, 69, 69]
+    line [70, 69, 70, 69, 70]
 ```
 
-2026-11-01 70 → 2026-12-04 69（-1）
+2026-11-02 70 → 2026-12-05 70（+0）
 
 
 ---

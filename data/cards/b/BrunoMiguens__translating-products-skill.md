@@ -1,6 +1,6 @@
 # BrunoMiguens/translating-products-skill
 
-⭐ 10 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/BrunoMiguens/translating-products-skill) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/BrunoMiguens/translating-products-skill) · 个人维护
 
 **为 agent 提供产品内容本地化翻译与质检的技能套件**
 
@@ -40,6 +40,18 @@
 > L3: Human Translation Skills is a portable suite of Agent Skills for translating
 > L9: review skills needed for the request. It works with Claude Code, Codex, Cursor,
 > L94: inspect → translate → refine → integrate → review
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BrunoMiguens/translating-products-skill 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-04 10 → 2026-12-05 11（+1）
 
 
 ---

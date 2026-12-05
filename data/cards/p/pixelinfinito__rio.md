@@ -1,6 +1,6 @@
 # pixelinfinito/rio
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/pixelinfinito/rio) · [官网](https://getrio.dev) · 组织维护
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pixelinfinito/rio) · [官网](https://getrio.dev) · 组织维护
 
 **终端优先的开源 AI 代码审查 CLI 与 TUI**
 
@@ -41,6 +41,18 @@ Rio 在终端中运行分阶段代码审查流水线：默认本地执行确定�
 > L1: Rio: open-source AI code review, right in your terminal. Pipeline: prepare, checks and graph run on your machine; tr
 > L5: **Rio is an open-source alternative to CodeRabbit and Greptile, with code review in your terminal and infrastructure
 > L15: Rio runs a staged review pipeline. **Deterministic checks run locally on your machine**—no cloud account or API key
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pixelinfinito/rio 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

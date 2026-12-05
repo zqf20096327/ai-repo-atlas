@@ -1,6 +1,6 @@
 # tejasprasad2008-afk/TraceTree
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
+⭐ 44 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
 
 **可疑包运行时行为分析工具：沙箱执行并映射进程级联树检测供应链攻击**
 
@@ -44,13 +44,13 @@ TraceTree 在隔离的 Docker 沙箱（默认断网）中以 strace 追踪 PyPI/
 
 ```mermaid
 xychart-beta
-    title "tejasprasad2008-afk/TraceTree 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    title "tejasprasad2008-afk/TraceTree 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 41 --> 45
-    line [42, 43, 44]
+    line [42, 43, 44, 44]
 ```
 
-2026-11-01 42 → 2026-12-04 44（+2）
+2026-11-02 42 → 2026-12-05 44（+2）
 
 
 ---

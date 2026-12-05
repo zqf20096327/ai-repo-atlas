@@ -1,10 +1,10 @@
 # ranuts/document
 
-⭐ 2,047 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ranuts/document) · [官网](https://edit.chaxus.com/) · 个人维护 · 中文 README
+⭐ 2,049 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ranuts/document) · [官网](https://edit.chaxus.com/) · 个人维护
 
-**本地优先的浏览器 Office 文档编辑器，附实验性 AI 助手**
+**浏览器本地编辑 Word/Excel/PPT/PDF，含实验性 AI 助手**
 
-基于 OnlyOffice（sdkjs/web-apps + WASM 转换器）改造的浏览器端文档工作区，支持打开、编辑、转换 docx/xlsx/pptx 并批注 PDF，核心处理在本地运行，无需账号或安装 Office。AI 部分为实验性 Beta（默认关闭）：可起草与润色文本、处理表格数据、创建幻灯片、就当前 PDF 页提问，支持设备端模型或自有 AI 服务；另通过 WebMCP 让浏览器 agent 调用文档工具。可自托管、经 iframe 嵌入或作为 PWA 安装。
+基于 OnlyOffice sdkjs/web-apps 的浏览器端文档工作区：在本地打开、编辑、转换并保存 Word、Excel、PowerPoint 文件，支持 PDF 注释、填表与导出 PDF，无需安装 Office 或注册账号。提供实验性 AI 助手（默认关闭），可选用设备模型或自接 AI 服务，改动需确认并可撤销；兼容 WebMCP 的浏览器 agent 可通过文档工具读写文件。支持 PWA 离线使用、Docker 自托管与 iframe 嵌入。以 AGPL-3.0 发布，文档恢复副本仅存浏览器 7 天，不构成备份。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器内本地编辑 Word/Excel/PowerPoint 并批注 PDF，无需上传文档
-- 实验性 AI 助手：起草文本、表格处理、幻灯片创建、PDF 页问答，改动需人工确认
-- WebMCP 通道允许兼容浏览器中的 AI agent 调用文档工具
-- 支持自托管、iframe 嵌入 API 与 PWA 离线缓存
+- 浏览器本地编辑与格式转换：docx/xlsx/pptx 编辑，doc/odt/rtf/xls/ods/ppt/odp 兼容打开
+- 实验性 AI 助手：文本撰写、表格计算、幻灯片创建、PDF 页问答，改动可审阅撤销
+- WebMCP 支持：浏览器 agent 可打开、转换、导出文件并读取内容
+- PWA 离线使用、Docker 自托管、iframe 嵌入 API
 
 ## 适用场景
 
-- 不装 Office 也不想上传文件，直接在浏览器里编辑 Office 文档
-- 让 AI 助手起草文本、填充表格或生成幻灯片并审阅后应用
-- 自托管或嵌入到自己的应用中提供文档编辑能力
+- 不装 Office 在浏览器里编辑和转换 Office 文档
+- 让 AI 起草文案、计算表格数据或生成幻灯片
+- 内网/离线环境自托管一套文档编辑器
+- 让浏览器 AI agent 通过工具直接处理文档文件
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L27: Open, edit, convert and save Word, Excel and PowerPoint files, and annotate PDFs in your browser. Core document pro
-> L37: - **Work with AI (Experimental Beta).** Draft and refine text, work with spreadsheet data, create slides or ask abo
 > L29: Use optional AI assistance (Experimental Beta), let browser agents call document tools through WebMCP, or install i
+> L37: - **Work with AI (Experimental Beta).** Draft and refine text, work with spreadsheet data, create slides or ask abo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ranuts/document 星数(近 20 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1997 --> 2051
-    line [2013, 2001, 2018, 2017, 2020, 2021, 2023, 2024, 2025, 2026, 2030, 2031, 2032, 2033, 2037, 2039, 2040, 2042, 2045, 2047]
+    title "ranuts/document 星数(近 21 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1997 --> 2053
+    line [2013, 2001, 2018, 2017, 2020, 2021, 2023, 2024, 2025, 2026, 2030, 2031, 2032, 2033, 2037, 2039, 2040, 2042, 2045, 2047, 2049]
 ```
 
-2026-11-01 2,013 → 2026-12-04 2,047（+34）
+2026-11-02 2,013 → 2026-12-05 2,049（+36）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `88378c84a7cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e716008f25e0` · [字段定义](../../DATASET.md)*

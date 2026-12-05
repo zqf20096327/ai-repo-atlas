@@ -1,6 +1,6 @@
 # kinzarra/vibetrack
 
-⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/kinzarra/vibetrack) · [官网](https://youtube.com/shorts/adng8U3lMTw) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kinzarra/vibetrack) · [官网](https://youtube.com/shorts/adng8U3lMTw) · 个人维护
 
 **Mac 本地看板：调度 Claude Code 代理执行仓库任务**
 
@@ -39,6 +39,18 @@
 
 > L3: A local task tracker for people who work with Claude Code. It runs entirely
 > L14: > Early prototype: the run engine, a CLI, a local web dashboard and an MCP
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kinzarra/vibetrack 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
+```
+
+2026-12-04 5 → 2026-12-05 11（+6）
 
 
 ---

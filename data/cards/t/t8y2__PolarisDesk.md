@@ -1,6 +1,6 @@
 # t8y2/PolarisDesk
 
-⭐ 70 · TypeScript · MIT · 推送 2026-01-02 · [GitHub](https://github.com/t8y2/PolarisDesk) · [官网](https://t8y2.github.io/PolarisDesk/) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-01-02 · [GitHub](https://github.com/t8y2/PolarisDesk) · [官网](https://t8y2.github.io/PolarisDesk/) · 个人维护 · 中文 README
 
 **AI 桌面助手：多模型对话、文档处理与 AI 命令行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "t8y2/PolarisDesk 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 63 --> 71
-    line [64, 66, 67, 68, 69, 70, 70]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 63 --> 74
+    line [64, 66, 67, 68, 69, 70, 73]
 ```
 
-2026-11-01 64 → 2026-12-04 70（+6）
+2026-11-02 64 → 2026-12-05 73（+9）
 
 
 ---

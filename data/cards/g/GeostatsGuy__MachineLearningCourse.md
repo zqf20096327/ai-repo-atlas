@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GeostatsGuy/MachineLearningCourse 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-04"]
+    title "GeostatsGuy/MachineLearningCourse 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-12-04", "2026-12-05"]
     y-axis "stars" 176 --> 179
-    line [177, 178]
+    line [177, 178, 178]
 ```
 
-2026-10-27 177 → 2026-12-04 178（+1）
+2026-10-28 177 → 2026-12-05 178（+1）
 
 
 ---

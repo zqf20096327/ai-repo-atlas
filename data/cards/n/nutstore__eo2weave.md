@@ -1,6 +1,6 @@
 # nutstore/eo2weave
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nutstore/eo2weave) · [官网](https://weave.eo2suite.com) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nutstore/eo2weave) · [官网](https://weave.eo2suite.com) · 组织维护 · 中文 README
 
 **本地优先的浏览器端 AI 创作与多智能体协作平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nutstore/eo2weave 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-01 17 → 2026-12-04 18（+1）
+2026-11-02 17 → 2026-12-05 18（+1）
 
 
 ---

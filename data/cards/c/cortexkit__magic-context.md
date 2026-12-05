@@ -1,10 +1,10 @@
 # cortexkit/magic-context
 
-⭐ 2,585 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cortexkit/magic-context) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护 · 中文 README
+⭐ 2,593 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cortexkit/magic-context) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护
 
-**为编码 agent 提供自管理上下文与跨会话长期记忆的插件**
+**给编码 agent 提供自管理上下文与跨会话长期记忆的插件**
 
-CortexKit 系列中的插件，以编码 agent 的"海马体"为定位：后台 historian 将旧历史压缩为分层摘要（免压缩停顿），夜间 dreamer agent 对照代码库校验并整理记忆，每轮自动召回并在需要时跨记忆、历史会话与 git 历史检索。支持 OpenCode、Pi、OMP 三类宿主，配置按宿主分离，与宿主内置压缩及其他上下文管理插件冲突时自动停用（fail-safe）。通过 npm 分发，需要为 historian 配置真实模型。
+Magic Context 是 CortexKit 系列中的插件，面向 OpenCode、Pi、OMP 等编码 agent 宿主：由后台 historian 将旧历史压缩为带重要性评分的分层摘要，dreamer 在空闲时对照代码库校验与整理记忆，每轮回合自动召回相关记忆并支持跨会话、跨宿主检索。设计上避免宿主内置 compaction 停顿，采用缓存感知的延迟删除保持提示缓存前缀稳定。安装用 npx 向导自动检测并配置已装宿主；historian 模型为必填项，embedding 可选（默认本地 MiniLM）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CortexKit 系列中的插件，以编码 agent 的"海马体"为定位：后台 
 
 ## 能力要点
 
-- 后台 historian 压缩旧历史为分层摘要，消除 compaction 停顿
-- 夜间 dreamer agent 校验、去重、晋升项目记忆
-- 缓存稳定布局与确定性衰减渲染，可搭配本地模型运行 historian
-- doctor 命令自动检测宿主冲突并修复
+- 后台 historian 分层压缩历史，无需暂停会话做 compaction
+- dreamer 夜间校验、去重、晋升重复出现的项目记忆
+- 记忆与嵌入池跨 OpenCode/Pi/OMP 宿主共享
+- 与宿主内置 compaction 及同类上下文插件互斥，启动时自动检测
 
 ## 适用场景
 
-- 让编码 agent 在项目中保持长期记忆、跨会话延续
-- 长时间会话中避免 compaction 中断工作流
-- 在多个宿主（OpenCode/Pi/OMP）间共享项目记忆
+- 让编码 agent 在同一项目上跨周/月保持项目记忆
+- 消除编码 agent 上下文压缩导致的停顿与信息丢失
+- 用便宜或本地模型承担历史压缩，主力模型专注编码
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ CortexKit 系列中的插件，以编码 agent 的"海马体"为定位：后台 
 
 > L35: Magic Context gives them one. It is the **hippocampus** for coding agents, the part of the brain that forms memorie
 > L51: Auto-detects which harnesses you have installed (OpenCode, Pi, OMP, or any combination) and configures each one: it
+> L156: - **Historian compartmentalization**: a background historian compresses old raw history into **tiered compartments
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cortexkit/magic-context 星数(近 24 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2361 --> 2605
-    line [2442, 2452, 2381, 2486, 2504, 2507, 2510, 2517, 2523, 2531, 2535, 2540, 2545, 2549, 2554, 2555, 2563, 2568, 2566, 2569, 2571, 2573, 2581, 2585]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2360 --> 2614
+    line [2452, 2381, 2486, 2504, 2507, 2510, 2517, 2523, 2531, 2535, 2540, 2545, 2549, 2554, 2555, 2563, 2568, 2566, 2569, 2571, 2573, 2581, 2585, 2593]
 ```
 
-2026-11-01 2,442 → 2026-12-04 2,585（+143）
+2026-11-02 2,452 → 2026-12-05 2,593（+141）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `f58383e83b11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0f408cacce93` · [字段定义](../../DATASET.md)*

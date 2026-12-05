@@ -1,6 +1,6 @@
 # tamdogood/builder-essential-skills
 
-⭐ 229 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tamdogood/builder-essential-skills) · [官网](https://www.npmjs.com/package/@tamng0905/builder-essential-skills) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tamdogood/builder-essential-skills) · [官网](https://www.npmjs.com/package/@tamng0905/builder-essential-skills) · 个人维护
 
 **面向 Claude Code / Codex 的可复用 agent 技能集合（18 个工作流）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tamdogood/builder-essential-skills 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 224 --> 230
-    line [226, 227, 225, 227, 228, 229, 229]
+    title "tamdogood/builder-essential-skills 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 224 --> 231
+    line [227, 225, 227, 228, 229, 230]
 ```
 
-2026-11-01 226 → 2026-12-04 229（+3）
+2026-11-02 227 → 2026-12-05 230（+3）
 
 
 ---

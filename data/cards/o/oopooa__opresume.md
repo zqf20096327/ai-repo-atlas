@@ -1,6 +1,6 @@
 # oopooa/opresume
 
-⭐ 269 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/oopooa/opresume) · [官网](https://opresume.pages.dev) · 个人维护 · 中文 README
+⭐ 270 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/oopooa/opresume) · [官网](https://opresume.pages.dev) · 个人维护 · 中文 README
 
 **本地运行的简历制作工具，数据仅存浏览器，含 AI 辅助功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oopooa/opresume 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-04"]
-    y-axis "stars" 266 --> 270
-    line [267, 268, 267, 268, 269, 269]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-05"]
+    y-axis "stars" 266 --> 271
+    line [267, 268, 267, 268, 269, 270]
 ```
 
-2026-11-01 267 → 2026-12-04 269（+2）
+2026-11-02 267 → 2026-12-05 270（+3）
 
 
 ---

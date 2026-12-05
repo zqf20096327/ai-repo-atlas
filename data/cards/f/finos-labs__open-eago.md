@@ -1,6 +1,6 @@
 # finos-labs/open-eago
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/finos-labs/open-eago) · [官网](https://openeago.finos.org/) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/finos-labs/open-eago) · [官网](https://openeago.finos.org/) · 组织维护
 
 **受监管企业多智能体系统的治理与合规控制平面规范**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "finos-labs/open-eago 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-01 22 → 2026-12-04 22（+0）
+2026-11-02 22 → 2026-12-05 22（+0）
 
 
 ---

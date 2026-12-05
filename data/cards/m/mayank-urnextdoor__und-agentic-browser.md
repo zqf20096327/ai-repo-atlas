@@ -40,6 +40,18 @@
 > L10:  A browser layer for AI agents: the cheapest engine that renders each page, compact snapshots with stable refs, and
 > L14: Every page is treated as hostile, and so is the model's judgement once it has read one. Network rules, secret handl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mayank-urnextdoor/und-agentic-browser 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e7191348166d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # reductoai/parsejudge
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/reductoai/parsejudge) · 组织维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/reductoai/parsejudge) · 组织维护
 
 **在自己的文档上对比各 PDF 解析/OCR API 的开源基准工具**
 
@@ -46,12 +46,12 @@ Parse Judge 将文档每页渲染为同一图像发送给多个解析服务商�
 ```mermaid
 xychart-beta
     title "reductoai/parsejudge 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-03", "2026-12-05"]
     y-axis "stars" 4 --> 8
     line [5, 6, 7, 7]
 ```
 
-2026-11-18 5 → 2026-12-04 7（+2）
+2026-11-18 5 → 2026-12-05 7（+2）
 
 
 ---

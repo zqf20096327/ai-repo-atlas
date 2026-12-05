@@ -1,6 +1,6 @@
 # tmy2623231/USB-Harness
 
-⭐ 17 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/tmy2623231/USB-Harness) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/tmy2623231/USB-Harness) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 装进 U 盘的免安装便携 AI 助手**
 
@@ -47,12 +47,12 @@ deepseek-harness（dsh）的便携式打包：Releases 完整包自带便携 Nod
 ```mermaid
 xychart-beta
     title "tmy2623231/USB-Harness 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 11 --> 18
-    line [13, 12, 14, 15, 14, 15, 17, 17]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 11 --> 19
+    line [13, 12, 14, 15, 14, 15, 17, 18]
 ```
 
-2026-11-01 13 → 2026-12-04 17（+4）
+2026-11-02 13 → 2026-12-05 18（+5）
 
 
 ---

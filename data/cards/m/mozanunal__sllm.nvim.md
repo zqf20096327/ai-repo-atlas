@@ -1,6 +1,6 @@
 # mozanunal/sllm.nvim
 
-⭐ 113 · Lua · Apache-2.0 · 推送 2026-02-08 · [GitHub](https://github.com/mozanunal/sllm.nvim) · 个人维护
+⭐ 114 · Lua · Apache-2.0 · 推送 2026-02-08 · [GitHub](https://github.com/mozanunal/sllm.nvim) · 个人维护
 
 **Neovim 内与 LLM 聊天与补全的 lua 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mozanunal/sllm.nvim 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 112 --> 114
-    line [113, 113]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 112 --> 115
+    line [113, 114]
 ```
 
-2026-11-01 113 → 2026-12-04 113（+0）
+2026-11-02 113 → 2026-12-05 114（+1）
 
 
 ---

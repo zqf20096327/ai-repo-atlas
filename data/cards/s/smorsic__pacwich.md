@@ -1,6 +1,6 @@
 # smorsic/pacwich
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/smorsic/pacwich) · [官网](https://pacwich.dev) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/smorsic/pacwich) · [官网](https://pacwich.dev) · 个人维护
 
 **面向 JS/TS monorepo 的零配置工作区脚本编排 CLI 与库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smorsic/pacwich 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
     y-axis "stars" 68 --> 72
     line [70, 69, 70, 71, 71]
 ```
 
-2026-11-01 70 → 2026-12-04 71（+1）
+2026-11-02 70 → 2026-12-05 71（+1）
 
 
 ---

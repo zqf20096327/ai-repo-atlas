@@ -1,6 +1,6 @@
 # langchain-ai/helm
 
-⭐ 98 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/helm) · 组织维护
+⭐ 98 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/helm) · 组织维护
 
 **Kubernetes 上部署 LangChain 应用的 Helm chart 仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/helm 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 96 --> 99
     line [98, 97, 98, 98]
 ```
 
-2026-11-01 98 → 2026-12-04 98（+0）
+2026-11-02 98 → 2026-12-05 98（+0）
 
 
 ---

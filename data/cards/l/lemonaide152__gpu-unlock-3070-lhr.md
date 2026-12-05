@@ -39,6 +39,18 @@
 > L3: A guide and build kit to apply the FP32-accumulate tensor-core unlock to a
 > L20: |llama.cpp Qwen3-8B Q4_K_M prefill|+2.3 % to +8.3 % (upper bound, see Expected results)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lemonaide152/gpu-unlock-3070-lhr 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `a63d19ac5345` · [字段定义](../../DATASET.md)*

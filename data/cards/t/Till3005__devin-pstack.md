@@ -1,6 +1,6 @@
 # Till3005/devin-pstack
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Till3005/devin-pstack) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Till3005/devin-pstack) · 个人维护
 
 **为 Devin 移植的 62 个工程 agent 技能与 2 个子代理配置**
 
@@ -41,6 +41,18 @@
 > L24: pstack is Lauren Tan (@poteto)'s public set of agent skills for Cursor — 65 skills encoding how she works: fan-out 
 > L70: **62 skills + 2 subagent profiles + 25 playbooks** — skills in `skills/`, profiles in `agents/`, playbooks under `s
 > L5:  Lauren Tan's pstack engineering skills, re-derived for Devin.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Till3005/devin-pstack 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 36 --> 41
+    line [37, 40]
+```
+
+2026-12-04 37 → 2026-12-05 40（+3）
 
 
 ---

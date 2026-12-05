@@ -1,6 +1,6 @@
 # RonovaMain/Notus
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/RonovaMain/Notus) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/RonovaMain/Notus) · 个人维护
 
 **面向老旧硬件的离线 GGUF 本地大模型聊天界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RonovaMain/Notus 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-29", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-04 3（+0）
+2026-11-29 3 → 2026-12-05 3（+0）
 
 
 ---

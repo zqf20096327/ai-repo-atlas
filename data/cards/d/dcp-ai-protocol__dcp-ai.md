@@ -1,6 +1,6 @@
 # dcp-ai-protocol/dcp-ai
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dcp-ai-protocol/dcp-ai) · [官网](https://dcp-ai.org) · 组织维护 · 中文 README
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dcp-ai-protocol/dcp-ai) · [官网](https://dcp-ai.org) · 组织维护 · 中文 README
 
 **AI agent 问责协议：身份绑定、意图声明与可验证审计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dcp-ai-protocol/dcp-ai 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-01 23 → 2026-12-04 23（+0）
+2026-11-02 23 → 2026-12-05 23（+0）
 
 
 ---

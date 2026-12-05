@@ -1,6 +1,6 @@
 # fekikarim/brand-kit-skill
 
-⭐ 3 · Shell · MIT · 推送 2026-11-09 · [GitHub](https://github.com/fekikarim/brand-kit-skill) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-11-09 · [GitHub](https://github.com/fekikarim/brand-kit-skill) · 个人维护
 
 **给 AI 编程代理生成完整品牌视觉包的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fekikarim/brand-kit-skill 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-14", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-14 3 → 2026-12-04 3（+0）
+2026-11-14 3 → 2026-12-05 4（+1）
 
 
 ---

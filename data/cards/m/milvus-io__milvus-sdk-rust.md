@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-rust
 
-⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/milvus-io/milvus-sdk-rust) · 组织维护
+⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/milvus-io/milvus-sdk-rust) · 组织维护
 
 **Milvus 向量数据库的官方 Rust 客户端 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-sdk-rust 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-23", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-23", "2026-12-05"]
     y-axis "stars" 98 --> 101
     line [99, 100, 100]
 ```
 
-2026-11-01 99 → 2026-12-04 100（+1）
+2026-11-02 99 → 2026-12-05 100（+1）
 
 
 ---

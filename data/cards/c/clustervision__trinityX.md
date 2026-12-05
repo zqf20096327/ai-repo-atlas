@@ -1,6 +1,6 @@
 # clustervision/trinityX
 
-⭐ 133 · Jinja · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/clustervision/trinityX) · 组织维护
+⭐ 133 · Jinja · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/clustervision/trinityX) · 组织维护
 
 **面向 HPC/AI 集群的开源部署管理平台**
 
@@ -46,12 +46,12 @@ ClusterVision 开源的集群部署平台 TrinityX 16，通过 Ansible playbook 
 ```mermaid
 xychart-beta
     title "clustervision/trinityX 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-05"]
     y-axis "stars" 128 --> 134
     line [130, 129, 131, 132, 133, 133]
 ```
 
-2026-11-01 130 → 2026-12-04 133（+3）
+2026-11-02 130 → 2026-12-05 133（+3）
 
 
 ---

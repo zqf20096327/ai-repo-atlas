@@ -41,6 +41,18 @@
 > L15: 当前实现面向 6 类遥感语义分割，输入图像为 RGB 三通道。`main.py` 提供 `train` 和 `eval` 两种模式；仓库没有独立的 `predict.py`，`eval` 模式目前只加载模型权重。
 > L25: |评估指标|提供逐类 IoU 和平均 IoU 计算|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "foorgange/unet-me 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `f54fc009f6b9` · [字段定义](../../DATASET.md)*

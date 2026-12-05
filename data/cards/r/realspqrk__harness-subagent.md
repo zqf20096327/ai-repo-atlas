@@ -45,12 +45,12 @@ Agent Skills 格式的技能：宿主 agent（如 Claude Code）写任务简报�
 ```mermaid
 xychart-beta
     title "realspqrk/harness-subagent 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pixelartistry/PixelArtistry-Pixal3D-Multiview
 
-⭐ 35 · Batchfile · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Pixal3D-Multiview) · 个人维护
+⭐ 41 · Batchfile · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Pixal3D-Multiview) · 个人维护
 
 **本地 ComfyUI 工作流：一条提示词生成 3D 角色 GLB 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixelartistry/PixelArtistry-Pixal3D-Multiview 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 24 --> 36
-    line [27, 28, 25, 29, 31, 32, 33, 34, 35, 35]
+    title "pixelartistry/PixelArtistry-Pixal3D-Multiview 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 24 --> 42
+    line [28, 25, 29, 31, 32, 33, 34, 35, 41]
 ```
 
-2026-11-01 27 → 2026-12-04 35（+8）
+2026-11-02 28 → 2026-12-05 41（+13）
 
 
 ---

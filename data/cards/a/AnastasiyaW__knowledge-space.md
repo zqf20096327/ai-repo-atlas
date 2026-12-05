@@ -1,6 +1,6 @@
 # AnastasiyaW/knowledge-space
 
-⭐ 32 · Python · 推送 2026-12-03 · [GitHub](https://github.com/AnastasiyaW/knowledge-space) · [官网](https://happyin.space/) · 个人维护
+⭐ 32 · Python · 推送 2026-12-04 · [GitHub](https://github.com/AnastasiyaW/knowledge-space) · [官网](https://happyin.space/) · 个人维护
 
 **面向 AI 代理与工程师的 1342+ 篇技术参考知识库（28 领域）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnastasiyaW/knowledge-space 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-04"]
+    title "AnastasiyaW/knowledge-space 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05"]
     y-axis "stars" 29 --> 33
-    line [30, 31, 30, 31, 32]
+    line [30, 31, 30, 31, 32, 32]
 ```
 
-2026-11-01 30 → 2026-12-04 32（+2）
+2026-11-02 30 → 2026-12-05 32（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # atlas-php/atlas
 
-⭐ 57 · PHP · MIT · 推送 2026-07-21 · [GitHub](https://github.com/atlas-php/atlas) · [官网](http://atlasphp.org/) · 组织维护
+⭐ 56 · PHP · MIT · 推送 2026-07-21 · [GitHub](https://github.com/atlas-php/atlas) · [官网](http://atlasphp.org/) · 组织维护
 
 **面向 Laravel 的统一 AI SDK：构建 agent、工具并接入多家模型服务商**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "atlas-php/atlas 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-12-05"]
     y-axis "stars" 54 --> 58
-    line [55, 56, 57, 57]
+    line [55, 56, 57, 56]
 ```
 
-2026-11-01 55 → 2026-12-04 57（+2）
+2026-11-02 55 → 2026-12-05 56（+1）
 
 
 ---

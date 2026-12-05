@@ -1,6 +1,6 @@
 # leancodepl/tandem
 
-⭐ 13 · Dart · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/leancodepl/tandem) · [官网](https://pub.dev/packages/tandem) · 组织维护
+⭐ 14 · Dart · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/leancodepl/tandem) · [官网](https://pub.dev/packages/tandem) · 组织维护
 
 **Flutter 包：让 AI agent 与用户在同一屏幕协作操作应用**
 
@@ -45,12 +45,12 @@ tandem 是一个 Flutter/Dart 包，开发者在状态类上声明 agent 可读�
 ```mermaid
 xychart-beta
     title "leancodepl/tandem 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 6 --> 14
-    line [7, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 6 --> 15
+    line [7, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-11-01 7 → 2026-12-04 13（+6）
+2026-11-02 7 → 2026-12-05 14（+7）
 
 
 ---

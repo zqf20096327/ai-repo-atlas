@@ -1,6 +1,6 @@
 # iamtouchskyer/memex
 
-⭐ 144 · TypeScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/iamtouchskyer/memex) · [官网](https://memra.vercel.app) · 个人维护 · 中文 README
+⭐ 144 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/iamtouchskyer/memex) · [官网](https://memra.vercel.app) · 个人维护 · 中文 README
 
 **AI 编程 agent 的持久记忆系统，跨会话保存知识卡片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iamtouchskyer/memex 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 143 --> 145
     line [144, 144]
 ```
 
-2026-11-01 144 → 2026-12-04 144（+0）
+2026-11-02 144 → 2026-12-05 144（+0）
 
 
 ---

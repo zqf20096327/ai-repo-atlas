@@ -1,6 +1,6 @@
 # weaviate/elysia-frontend
 
-⭐ 182 · TypeScript · MIT · 推送 2026-02-06 · [GitHub](https://github.com/weaviate/elysia-frontend) · [官网](https://elysia.weaviate.io/) · 组织维护
+⭐ 182 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/weaviate/elysia-frontend) · [官网](https://elysia.weaviate.io/) · 组织维护
 
 **Elysia 平台的 AI 对话与数据探索前端界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/elysia-frontend 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 181 --> 183
     line [182, 182]
 ```
 
-2026-11-01 182 → 2026-12-04 182（+0）
+2026-11-02 182 → 2026-12-05 182（+0）
 
 
 ---

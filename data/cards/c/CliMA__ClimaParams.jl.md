@@ -1,6 +1,6 @@
 # CliMA/ClimaParams.jl
 
-⭐ 37 · Julia · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/CliMA/ClimaParams.jl) · 组织维护
+⭐ 38 · Julia · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/CliMA/ClimaParams.jl) · 组织维护
 
 **CliMA 气候建模生态的参数与物理常数集中管理库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CliMA/ClimaParams.jl 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 34 --> 38
-    line [36, 35, 37, 37]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 34 --> 39
+    line [36, 35, 37, 38]
 ```
 
-2026-11-01 36 → 2026-12-04 37（+1）
+2026-11-02 36 → 2026-12-05 38（+2）
 
 
 ---

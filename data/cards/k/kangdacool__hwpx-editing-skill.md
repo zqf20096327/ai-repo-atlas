@@ -1,6 +1,6 @@
 # kangdacool/hwpx-editing-skill
 
-⭐ 10 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/kangdacool/hwpx-editing-skill) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kangdacool/hwpx-editing-skill) · 个人维护
 
 **教 LLM agent 无损编辑韩文 .hwpx 文件的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kangdacool/hwpx-editing-skill 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-04"]
+    x-axis ["2026-11-16", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-12-04 10（+0）
+2026-11-16 10 → 2026-12-05 10（+0）
 
 
 ---

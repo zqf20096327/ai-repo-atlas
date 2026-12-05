@@ -1,6 +1,6 @@
 # Seeed-Studio/ModelAssistant
 
-⭐ 450 · Python · 推送 2026-09-04 · [GitHub](https://github.com/Seeed-Studio/ModelAssistant) · [官网](https://sensecraftma.seeed.cc/) · 组织维护 · 中文 README
+⭐ 449 · Python · 推送 2026-09-04 · [GitHub](https://github.com/Seeed-Studio/ModelAssistant) · [官网](https://sensecraftma.seeed.cc/) · 组织维护 · 中文 README
 
 **面向嵌入式设备的 AI 模型训练与部署开源工具链**
 
@@ -46,12 +46,12 @@ Seeed Studio 维护的嵌入式 AI 项目：将 OpenMMLab 等来源的算法（�
 ```mermaid
 xychart-beta
     title "Seeed-Studio/ModelAssistant 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-22", "2026-12-05"]
     y-axis "stars" 447 --> 451
-    line [448, 449, 448, 449, 448, 449, 450, 449, 450, 450]
+    line [448, 449, 448, 449, 448, 449, 450, 449, 450, 449]
 ```
 
-2026-11-01 448 → 2026-12-04 450（+2）
+2026-11-02 448 → 2026-12-05 449（+1）
 
 
 ---

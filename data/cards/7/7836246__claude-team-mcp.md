@@ -46,12 +46,12 @@ Node.js/TypeScript 实现的 MCP Server，供 Claude Code、Windsurf、Cursor �
 ```mermaid
 xychart-beta
     title "7836246/claude-team-mcp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-01 49 → 2026-12-04 49（+0）
+2026-11-02 49 → 2026-12-05 49（+0）
 
 
 ---

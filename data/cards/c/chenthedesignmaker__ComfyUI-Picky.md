@@ -1,6 +1,6 @@
 # chenthedesignmaker/ComfyUI-Picky
 
-⭐ 45 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/chenthedesignmaker/ComfyUI-Picky) · 个人维护
+⭐ 46 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/chenthedesignmaker/ComfyUI-Picky) · 个人维护
 
 **ComfyUI 开源影视工作室：为 MiniMax H3 管理分镜、takes 与选优**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenthedesignmaker/ComfyUI-Picky 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 7 --> 48
-    line [10, 26, 31, 40, 42, 43, 44, 45, 45]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 7 --> 49
+    line [10, 26, 31, 40, 42, 43, 44, 45, 46]
 ```
 
-2026-10-31 10 → 2026-12-04 45（+35）
+2026-10-31 10 → 2026-12-05 46（+36）
 
 
 ---

@@ -1,6 +1,6 @@
 # nvidia-holoscan/holoscan-sdk
 
-⭐ 247 · C++ · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/nvidia-holoscan/holoscan-sdk) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
+⭐ 248 · C++ · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/nvidia-holoscan/holoscan-sdk) · [官网](https://nvidia-holoscan.github.io/) · 组织维护
 
 **NVIDIA 的低延迟传感器流式 AI 管线构建 SDK**
 
@@ -44,13 +44,13 @@ Holoscan SDK 是 NVIDIA Holoscan 平台的 C++/Python SDK，用于在嵌入式�
 
 ```mermaid
 xychart-beta
-    title "nvidia-holoscan/holoscan-sdk 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 230 --> 248
-    line [238, 239, 231, 242, 244, 245, 247, 246, 247, 247]
+    title "nvidia-holoscan/holoscan-sdk 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 230 --> 249
+    line [239, 231, 242, 244, 245, 247, 246, 247, 248]
 ```
 
-2026-11-01 238 → 2026-12-04 247（+9）
+2026-11-02 239 → 2026-12-05 248（+9）
 
 
 ---

@@ -1,10 +1,10 @@
 # synchopate/llama-modchip
 
-⭐ 1,457 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 个人维护
+⭐ 1,459 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 个人维护
 
-**在纯 CPU 上运行 26B-284B MoE 大模型的推理引擎**
+**让无 GPU 的 CPU 本地运行 26B-284B MoE 模型**
 
-基于 llama.cpp 的推理引擎发行版（v3.2.5），提供统一二进制，按系统 RAM（16/32/64 GB）与 CPU ISA（AVX-512/AVX2/NEON/Metal）自动选择预置 checkpoint，运行 Qwen3.8、DeepSeek-V4、Nemotron-3.5、Inkling-2-Mini 等 MoE 模型，宣称无需 GPU。机制包括 RouteCrack 2.0 投机解码、AVX-512 融合、Split-KV 解码与 HARP-Cache。通过 ./modchip 脚本完成安装、启动 llama-server（:8789）与 SSE 网关（:8787），支持终端聊天、Web HUD、基准测试与接入 Claude Code CLI。
+基于 llama.cpp 修改版的 CPU 推理引擎：统一二进制自动检测 CPU ISA（AVX-512/AVX2/ARM NEON/Apple Metal）、系统内存与模型家族，按 16/32/64GB RAM 档位加载对应 MaxQ 压缩检查点，运行 Qwen、DeepSeek-V4 284B、Nemotron-30B、Inkling-2-Mini 等 MoE 模型。包含 RouteCrack 2.0 投机解码、AVX-512 融合、量化 Split-KV 与 HARP-Cache 机制，并提供 ./modchip 脚本一键安装、本地 llama-server 与 SSE 网关、终端聊天、Web 面板、基准打分及接入 Claude Code CLI。面向希望本地 CPU 部署大模型、无 GPU 的开发者。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 单一二进制自动检测 RAM 档位与 CPU ISA 并选型
-- 支持 llama-server 与 :8787 SSE 网关的终端/Web 聊天
-- 提供 bench、eval、perplexity、quantize 等工具
-- 支持接入 Claude Code CLI 本地引擎
+- 统一二进制自动检测 CPU ISA、RAM 档位与模型家族
+- 按 16/32/64GB RAM 分档的 MaxQ 压缩检查点矩阵
+- RouteCrack 2.0 投机解码与 AVX-512 融合 CPU 加速
+- ./modchip 一键安装、聊天、Web 面板与基准打分
 
 ## 适用场景
 
-- 在没有 GPU 的机器上本地运行大参数 MoE 模型
-- 为本地代码 Agent 提供本地推理后端
-- 对 CPU 推理性能做基准评测打分
+- 在无 GPU 的 16-64GB 内存机器上本地运行大型 MoE 模型
+- 将本地引擎接入 Claude Code CLI 进行编码任务
+- 基准测试对比不同量化检查点的 CPU 吞吐
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L29: One unified `llama-modchip v3.2.5` binary (`GLIBC <= 2.30`, static `libstdc++` & `libgomp`, zero external OpenMP `.
-> L79: |**`./modchip start` / `stop`**|Starts or stops background `llama-server` (`:8789`) + Agentic SSE Gateway (`:8787`)
+> L29: One unified `llama-modchip v3.3.0` binary (`GLIBC <= 2.30`, static `libstdc++` & `libgomp`, zero external OpenMP `.
+> L82: |**`./modchip start` / `stop`**|Starts or stops background `llama-server` (`:8789`) + Agentic SSE Gateway (`:8787`)
+> L86: |**`./modchip claude`**|Launches Claude Code CLI wired to the local engine with `/dev/shm` Slot-0 warm restore|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "synchopate/llama-modchip 星数(近 24 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 1595
-    line [71, 375, 882, 938, 1095, 1187, 1231, 1263, 1320, 1342, 1356, 1380, 1389, 1399, 1403, 1407, 1413, 1419, 1426, 1434, 1440, 1447, 1455, 1457]
+    title "synchopate/llama-modchip 星数(近 25 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 1597
+    line [71, 375, 882, 938, 1095, 1187, 1231, 1263, 1320, 1342, 1356, 1380, 1389, 1399, 1403, 1407, 1413, 1419, 1426, 1434, 1440, 1447, 1455, 1457, 1459]
 ```
 
-2026-11-02 71 → 2026-12-04 1,457（+1,386）
+2026-11-02 71 → 2026-12-05 1,459（+1,388）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `471a57540a62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7a16b1354cbb` · [字段定义](../../DATASET.md)*

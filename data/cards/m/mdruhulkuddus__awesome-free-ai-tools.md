@@ -1,6 +1,6 @@
 # mdruhulkuddus/awesome-free-ai-tools
 
-⭐ 28 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/mdruhulkuddus/awesome-free-ai-tools) · [官网](https://mdruhulkuddus.github.io/awesome-free-ai-tools/) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/mdruhulkuddus/awesome-free-ai-tools) · [官网](https://mdruhulkuddus.github.io/awesome-free-ai-tools/) · 个人维护
 
 **免费 AI 工具策展清单：230+ 工具按 35+ 类别整理免费额度**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mdruhulkuddus/awesome-free-ai-tools 星数(近 14 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 15 --> 29
-    line [20, 16, 21, 23, 24, 25, 24, 25, 26, 27, 28, 27, 28, 28]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 15 --> 30
+    line [20, 16, 21, 23, 24, 25, 24, 25, 26, 27, 28, 27, 28, 29]
 ```
 
-2026-11-01 20 → 2026-12-04 28（+8）
+2026-11-02 20 → 2026-12-05 29（+9）
 
 
 ---

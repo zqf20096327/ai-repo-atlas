@@ -1,6 +1,6 @@
 # Link-h1j/dsh-comfy
 
-⭐ 3 · JavaScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Link-h1j/dsh-comfy) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 桌面版侧边栏插件：以原生无限画布运行本机 ComfyUI 工作流**
 
@@ -11,7 +11,7 @@ DSH（DeepSeek Harness）桌面版右侧边栏的插件，把原本只能嵌浏�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

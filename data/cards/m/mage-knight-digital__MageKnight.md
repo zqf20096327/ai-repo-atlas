@@ -1,6 +1,6 @@
 # mage-knight-digital/MageKnight
 
-⭐ 10 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mage-knight-digital/MageKnight) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mage-knight-digital/MageKnight) · 组织维护
 
 **Mage Knight 桌游的开源数字实现与 RL 训练环境**
 
@@ -40,6 +40,18 @@
 > L5:  Open-source, non-commercial digital implementation and reinforcement learning environment for the Mage Knight board
 > L14: **Mage Knight Digital** brings Vlaada Chvátil's acclaimed tactical deck-building and hex-exploration tabletop game 
 > L20: 3. **High-Throughput Python RL Environment (`packages/python-sdk`)** — Native **PyO3** bindings (`mk-python`) and *
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mage-knight-digital/MageKnight 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
 
 
 ---

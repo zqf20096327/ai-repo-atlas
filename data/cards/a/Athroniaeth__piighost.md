@@ -1,6 +1,6 @@
 # Athroniaeth/piighost
 
-⭐ 23 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Athroniaeth/piighost) · [官网](https://piighost.dev) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Athroniaeth/piighost) · [官网](https://piighost.dev) · 个人维护
 
 **LLM 应用的可逆 PII 脱敏库：占位符替换并在回复与工具调用中还原**
 
@@ -45,12 +45,12 @@ Python 库，在数据送入 LLM 前用可插拔检测器（regex、NER、LLM、
 ```mermaid
 xychart-beta
     title "Athroniaeth/piighost 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05"]
     y-axis "stars" 15 --> 24
     line [17, 16, 18, 19, 20, 21, 22, 23, 23]
 ```
 
-2026-11-01 17 → 2026-12-04 23（+6）
+2026-11-02 17 → 2026-12-05 23（+6）
 
 
 ---

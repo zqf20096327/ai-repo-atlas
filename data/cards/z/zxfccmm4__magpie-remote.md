@@ -1,6 +1,6 @@
 # zxfccmm4/magpie-remote
 
-⭐ 130 · Swift · 推送 2026-12-03 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护 · 中文 README
+⭐ 137 · Swift · 推送 2026-12-03 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护 · 中文 README
 
 **为 magpie AI 网关打造的 iOS/iPadOS 原生控制中心**
 
@@ -44,13 +44,13 @@ yetone/magpie 的原生 Apple 客户端：用 SwiftUI 实现，无 WebView 壳�
 
 ```mermaid
 xychart-beta
-    title "zxfccmm4/magpie-remote 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 142
-    line [5, 52, 53, 55, 56, 55, 62, 65, 78, 130]
+    title "zxfccmm4/magpie-remote 星数(近 11 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 150
+    line [5, 52, 53, 55, 56, 55, 62, 65, 78, 130, 137]
 ```
 
-2026-11-16 5 → 2026-12-04 130（+125）
+2026-11-16 5 → 2026-12-05 137（+132）
 
 
 ---

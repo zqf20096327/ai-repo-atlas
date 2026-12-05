@@ -1,6 +1,6 @@
 # welsir/ai-api-guide
 
-⭐ 5 · MIT · 推送 2026-10-19 · [GitHub](https://github.com/welsir/ai-api-guide) · [官网](https://orbiorbi.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向开发者的 AI API 模型选型、价格与接入排错指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

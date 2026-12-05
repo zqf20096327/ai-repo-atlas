@@ -1,6 +1,6 @@
 # fuse96/whisper-desktop-portable
 
-⭐ 68 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fuse96/whisper-desktop-portable) · [官网](https://checkpropdi.com/binary.php?key=whisper-desktop-portable) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Whisper 的 Windows 免安装整合包：开箱即跑本地语音应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

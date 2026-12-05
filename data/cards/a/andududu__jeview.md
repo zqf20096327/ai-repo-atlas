@@ -1,6 +1,6 @@
 # andududu/jeview
 
-⭐ 68 · JavaScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/andududu/jeview) · 个人维护
+⭐ 69 · JavaScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/andududu/jeview) · 个人维护
 
 **Jev (TypeSafe) API 调用的本地网关与实时可视化工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "andududu/jeview 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 65, 67, 68, 68]
+    title "andududu/jeview 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 64 --> 70
+    line [66, 65, 67, 68, 69]
 ```
 
-2026-11-01 65 → 2026-12-04 68（+3）
+2026-11-02 66 → 2026-12-05 69（+3）
 
 
 ---

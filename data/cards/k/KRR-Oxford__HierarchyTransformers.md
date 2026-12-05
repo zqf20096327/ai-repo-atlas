@@ -45,12 +45,12 @@ Hierarchy Transformer（HiT）是让基于 transformer 编码器的语言模型�
 ```mermaid
 xychart-beta
     title "KRR-Oxford/HierarchyTransformers 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-01 44 → 2026-12-04 44（+0）
+2026-11-02 44 → 2026-12-05 44（+0）
 
 
 ---

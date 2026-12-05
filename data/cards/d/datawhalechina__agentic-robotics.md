@@ -1,6 +1,6 @@
 # datawhalechina/agentic-robotics
 
-⭐ 9 · Python · 推送 2026-12-02 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
+⭐ 11 · Python · 推送 2026-12-04 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
 
 **面向工程师的开源教程：大模型如何指挥并改进机器人**
 
@@ -46,12 +46,12 @@ Datawhale 出品的开源教程，讲解大模型驱动的机器人智能体：�
 ```mermaid
 xychart-beta
     title "datawhalechina/agentic-robotics 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 5, 8, 9, 9]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 8, 9, 11]
 ```
 
-2026-11-26 3 → 2026-12-04 9（+6）
+2026-11-26 3 → 2026-12-05 11（+8）
 
 
 ---

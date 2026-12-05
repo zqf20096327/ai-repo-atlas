@@ -1,6 +1,6 @@
 # Dahshan228/FTMO-TradingBot
 
-⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Dahshan228/FTMO-TradingBot) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Dahshan228/FTMO-TradingBot) · 个人维护
 
 **面向 FTMO MT5 账户的多策略算法交易机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dahshan228/FTMO-TradingBot 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

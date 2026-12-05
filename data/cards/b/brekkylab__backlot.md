@@ -1,6 +1,6 @@
 # brekkylab/backlot
 
-⭐ 226 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/brekkylab/backlot) · [官网](https://pypi.org/project/backlot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地模拟 Slack/Gmail 等 SaaS API，供集成开发与 agent 测试**
 
@@ -11,7 +11,7 @@ Backlot 在本地运行一个进程，模拟 Slack、Gmail、Google Drive、Micr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

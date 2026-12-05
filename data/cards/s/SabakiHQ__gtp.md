@@ -1,6 +1,6 @@
 # SabakiHQ/gtp
 
-⭐ 19 · JavaScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/SabakiHQ/gtp) · 组织维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SabakiHQ/gtp) · 组织维护
 
 **Node.js 库：通过 GTP 协议控制与实现围棋引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SabakiHQ/gtp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-01 19 → 2026-12-04 19（+0）
+2026-11-02 19 → 2026-12-05 19（+0）
 
 
 ---

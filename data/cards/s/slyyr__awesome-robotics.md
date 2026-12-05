@@ -1,6 +1,6 @@
 # slyyr/awesome-robotics
 
-⭐ 20 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/slyyr/awesome-robotics) · [官网](https://slyyr.github.io/awesome-robotics/) · 个人维护
+⭐ 19 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/slyyr/awesome-robotics) · [官网](https://slyyr.github.io/awesome-robotics/) · 个人维护
 
 **面向学习者的免费 AI 与机器人学资源策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "slyyr/awesome-robotics 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 20, 21, 20, 20]
+    title "slyyr/awesome-robotics 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 18 --> 22
+    line [21, 20, 21, 20, 19]
 ```
 
-2026-11-01 20 → 2026-12-04 20（+0）
+2026-11-02 21 → 2026-12-05 19（-2）
 
 
 ---

@@ -1,10 +1,10 @@
 # video-db/Director
 
-⭐ 1,597 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/video-db/Director) · [官网](https://chat.videodb.io) · 组织维护
+⭐ 1,600 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/video-db/Director) · [官网](https://chat.videodb.io) · 组织维护
 
-**构建视频智能体的框架：用自然语言编排搜索、剪辑、生成等视频任务**
+**构建视频 AI Agent 的框架：搜索、剪辑、生成等视频工作流**
 
-VideoDB 团队开源的视频智能体构建框架，基于其 Video-as-Data 基础设施。核心是 Reasoning Engine：解析用户自然语言指令，动态编排多个智能体完成视频摘要、时刻搜索、剪辑、配音、字幕翻译、脚本生成影片等任务，结果通过聊天式 UI（含视频播放器）流式呈现。内置 20+ 可定制智能体，支持复制 sample_agent.py 模板自定义并注册。需 Python 3.9+/Node.js 22.8+，通过 setup.sh 与 make run 本地运行，支持 Mac/Linux/Windows(WSL)，也可一键部署到 Render/Railway。
+Director 是一个用于构建视频 Agent 的框架，底层基于 VideoDB 的视频基础设施。它提供推理引擎负责工作流编排与决策，配合聊天式 UI、视频播放器和媒体库视图，内置 20 多个可定制的视频 Agent，覆盖摘要、搜索、剪辑、配音、字幕、文本生成影片等任务，并支持接入 LLM 与 GenAI API。安装方式为 git clone 后运行 setup.sh，需 Python 3.9+、Node.js 22.8.0+，支持 Mac/Linux/Windows(WSL)。也可通过 MCP 在 Claude/ChatGPT 等客户端中操作 VideoDB 账户中的视频。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ VideoDB 团队开源的视频智能体构建框架，基于其 Video-as-Data 基
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,38 +20,40 @@ VideoDB 团队开源的视频智能体构建框架，基于其 Video-as-Data 基
 
 ## 能力要点
 
-- Reasoning Engine 按指令动态编排多智能体完成视频任务
-- 20+ 预置智能体：摘要、搜索、剪辑、配音、翻译字幕、脚本生成影片
-- 提供模板与注册流程（sample_agent.py + handler.py）自定义新智能体
-- 聊天式 UI 含视频播放器与媒体库 Collection 视图
+- 内置 20+ 可定制的预构建视频 Agent（摘要、搜索、剪辑、配音、字幕等）
+- 推理引擎负责上下文理解、多 Agent 编排与实时进度反馈
+- 提供 chat 式 UI、视频播放器与集合视图的完整架构
+- 支持通过远程 MCP 服务器在 Claude/ChatGPT/Cursor 等客户端中访问同一视频库
 
 ## 适用场景
 
-- 用一句自然语言让多个智能体完成上传、剪辑、分发等视频工作流
-- 为媒体团队搭建可对话的视频搜索、索引与剪辑工具
-- 接入自有 GenAI API 构建定制化视频处理智能体
+- 用自然语言让 Agent 完成视频搜索、剪辑、摘要并分享到 Slack
+- 从脚本一键生成带配音的完整影片
+- 对媒体库做索引、整理与多语言字幕翻译
+- 在自己的云端或本地部署并扩展自定义 Agent
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `图像视频处理` · 领域:Agent 开发
+`Agent 框架` `多智能体` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15:  Framework to build video agents that can reason through complex video tasks like search, editing, compilation, gen
-> L29: Think of Director as ChatGPT for videos. It is a framework to build video agents that can reason through complex vi
+> L17:  Framework to build video agents that can reason through complex video tasks like search, editing, compilation, gen
+> L93: - **Backend Reasoning Engine:** Handles workflows and decision-making. Checkout the backend folder in director code
+> L126: - Python 3.9 or higher
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "video-db/Director 星数(近 15 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1557 --> 1600
-    line [1568, 1560, 1576, 1581, 1585, 1586, 1587, 1588, 1591, 1592, 1591, 1592, 1593, 1597, 1597]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 1556 --> 1604
+    line [1568, 1560, 1576, 1581, 1585, 1586, 1587, 1588, 1591, 1592, 1591, 1592, 1593, 1597, 1600]
 ```
 
-2026-11-01 1,568 → 2026-12-04 1,597（+29）
+2026-11-02 1,568 → 2026-12-05 1,600（+32）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `f141f1064664` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b9e204091eb5` · [字段定义](../../DATASET.md)*

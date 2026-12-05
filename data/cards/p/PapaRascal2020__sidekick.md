@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PapaRascal2020/sidekick 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-12-04"]
-    y-axis "stars" 29 --> 32
-    line [31, 30, 30]
+    title "PapaRascal2020/sidekick 星数(近 2 点)"
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-11-01 31 → 2026-12-04 30（-1）
+2026-11-02 30 → 2026-12-05 30（+0）
 
 
 ---

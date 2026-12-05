@@ -1,6 +1,6 @@
 # jeffheaton/t81_558_deep_learning
 
-⭐ 5,727 · Jupyter Notebook · NOASSERTION · 推送 2026-04-25 · [GitHub](https://github.com/jeffheaton/t81_558_deep_learning) · [官网](https://sites.wustl.edu/jeffheaton/t81-558/) · 组织维护
+⭐ 5,726 · Jupyter Notebook · NOASSERTION · 推送 2026-04-25 · [GitHub](https://github.com/jeffheaton/t81_558_deep_learning) · [官网](https://sites.wustl.edu/jeffheaton/t81-558/) · 组织维护
 
 **圣路易斯华盛顿大学深度学习课程教材仓库（Keras/TF 版）**
 
@@ -46,12 +46,12 @@ T81-558《深度神经网络应用》课程的完整教学内容仓库，由 Jef
 ```mermaid
 xychart-beta
     title "jeffheaton/t81_558_deep_learning 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 5724 --> 5732
-    line [5731, 5730, 5729, 5728, 5726, 5725, 5726, 5727, 5727]
+    line [5731, 5730, 5729, 5728, 5726, 5725, 5726, 5727, 5726]
 ```
 
-2026-11-01 5,731 → 2026-12-04 5,727（-4）
+2026-11-02 5,731 → 2026-12-05 5,726（-5）
 
 
 ---

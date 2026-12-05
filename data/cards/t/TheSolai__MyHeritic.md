@@ -1,6 +1,6 @@
 # TheSolai/MyHeritic
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/TheSolai/MyHeritic) · [官网](https://amrree.gumroad.com/l/myheritic) · 个人维护
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/TheSolai/MyHeritic) · [官网](https://amrree.gumroad.com/l/myheritic) · 个人维护
 
 **Apple Silicon 本地 LLM 消融解锁与 26 工具自主 Agent 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheSolai/MyHeritic 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-02", "2026-12-05"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
 ```
 
-2026-12-02 5 → 2026-12-04 5（+0）
+2026-12-02 5 → 2026-12-05 9（+4）
 
 
 ---

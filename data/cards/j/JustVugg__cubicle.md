@@ -1,6 +1,6 @@
 # JustVugg/cubicle
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/JustVugg/cubicle) · [官网](https://justvugg.github.io/cubicle/) · 个人维护
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/JustVugg/cubicle) · [官网](https://justvugg.github.io/cubicle/) · 个人维护
 
 **给开发者的像素风本地多 Agent 园区，让 AI 员工分工干活**
 
@@ -40,6 +40,18 @@
 
 > L6:  Each one gets a desk and runs on what you already have: your Claude Code or your Codex.
 > L93: To use Cubicle you need at least one of these on your computer. Each person you hire runs on one of them, and you c
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JustVugg/cubicle 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-04 6 → 2026-12-05 8（+2）
 
 
 ---

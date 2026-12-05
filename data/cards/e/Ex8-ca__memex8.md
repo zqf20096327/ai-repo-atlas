@@ -1,6 +1,6 @@
 # Ex8-ca/memex8
 
-⭐ 19 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Ex8-ca/memex8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI agent 长期记忆系统：衰减/关联/夜间整合与 Web UI**
 
@@ -11,7 +11,7 @@ Rust 实现的 agent 记忆服务器，存储后端为 Qdrant，向量经 TurboQ
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

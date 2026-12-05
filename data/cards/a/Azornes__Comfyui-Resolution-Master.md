@@ -1,6 +1,6 @@
 # Azornes/Comfyui-Resolution-Master
 
-⭐ 322 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Azornes/Comfyui-Resolution-Master) · 个人维护
+⭐ 323 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Azornes/Comfyui-Resolution-Master) · 个人维护
 
 **ComfyUI 自定义节点：精确控制生成分辨率与宽高比**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Azornes/Comfyui-Resolution-Master 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 318 --> 323
-    line [321, 322, 319, 320, 321, 322, 322]
+    title "Azornes/Comfyui-Resolution-Master 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 318 --> 324
+    line [322, 319, 320, 321, 322, 323]
 ```
 
-2026-11-01 321 → 2026-12-04 322（+1）
+2026-11-02 322 → 2026-12-05 323（+1）
 
 
 ---

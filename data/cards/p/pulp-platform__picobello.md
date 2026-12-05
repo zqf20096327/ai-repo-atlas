@@ -43,13 +43,13 @@ PULP 项目（ETH Zurich 与博洛尼亚大学合作）下的开源研究平台�
 
 ```mermaid
 xychart-beta
-    title "pulp-platform/picobello 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "pulp-platform/picobello 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-11-01 19 → 2026-12-04 20（+1）
+2026-11-02 19 → 2026-12-05 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Aditya-00a/Instaply
 
-⭐ 18 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/Aditya-00a/Instaply) · [官网](https://instaply-web.vercel.app) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/Aditya-00a/Instaply) · [官网](https://instaply-web.vercel.app) · 个人维护
 
 **本地优先的求职自动投递 agent，用 Ollama 在你电脑上跑**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aditya-00a/Instaply 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-02", "2026-11-15", "2026-12-05"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-01 17 → 2026-12-04 18（+1）
+2026-11-02 17 → 2026-12-05 19（+2）
 
 
 ---

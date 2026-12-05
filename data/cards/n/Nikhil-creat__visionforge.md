@@ -46,12 +46,12 @@ FastAPI + Next.js 构建的图像智能平台：CNN 风格诊断、17 种图像�
 ```mermaid
 xychart-beta
     title "Nikhil-creat/visionforge 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 4（+0）
 
 
 ---

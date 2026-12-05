@@ -1,6 +1,6 @@
 # langchain-ai/deployment-cookbook
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/langchain-ai/deployment-cookbook) · [官网](https://docs.langchain.com/langsmith/deployment) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/langchain-ai/deployment-cookbook) · [官网](https://docs.langchain.com/langsmith/deployment) · 组织维护
 
 **LangChain agent 生产部署参考实现集（多平台全栈示例）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/deployment-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 21, 22, 23]
 ```
 
-2026-11-01 19 → 2026-12-04 22（+3）
+2026-11-02 19 → 2026-12-05 23（+4）
 
 
 ---

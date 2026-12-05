@@ -1,6 +1,6 @@
 # AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings
 
-⭐ 265 · 推送 2026-12-01 · [GitHub](https://github.com/AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings) · 个人维护
+⭐ 265 · 推送 2026-12-03 · [GitHub](https://github.com/AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings) · 个人维护
 
 **视频深度估计与立体视频转换模型的排名与数据集清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
     y-axis "stars" 260 --> 266
     line [262, 261, 264, 265, 265]
 ```
 
-2026-11-01 262 → 2026-12-04 265（+3）
+2026-11-02 262 → 2026-12-05 265（+3）
 
 
 ---

@@ -43,13 +43,13 @@ Monorepo 形式提供 MongoDB 与 LangChainAI 的伙伴包：langchain-mongodb�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-mongodb 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
+    title "langchain-ai/langchain-mongodb 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
     y-axis "stars" 124 --> 128
-    line [126, 125, 127, 125, 126, 126]
+    line [125, 127, 125, 126, 126]
 ```
 
-2026-11-01 126 → 2026-12-04 126（+0）
+2026-11-02 125 → 2026-12-05 126（+1）
 
 
 ---

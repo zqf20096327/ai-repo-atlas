@@ -1,6 +1,6 @@
 # Esequiel378/gpu-unlock-3090-results
 
-⭐ 5 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Esequiel378/gpu-unlock-3090-results) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Esequiel378/gpu-unlock-3090-results) · 个人维护
 
 **RTX 3090 解锁 GPU 节流的基准测试数据与复现脚本集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Esequiel378/gpu-unlock-3090-results 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-02", "2026-11-26", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-11-02 3 → 2026-12-04 5（+2）
+2026-11-02 3 → 2026-12-05 7（+4）
 
 
 ---

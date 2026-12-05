@@ -46,12 +46,12 @@ LLLM 是构建 agentic 系统的 Python 框架：以 Tactic 为程序单元、Ag
 ```mermaid
 xychart-beta
     title "Productive-Superintelligence/lllm 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-01 99 → 2026-12-04 99（+0）
+2026-11-02 99 → 2026-12-05 99（+0）
 
 
 ---

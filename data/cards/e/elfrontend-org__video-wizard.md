@@ -1,6 +1,6 @@
 # elfrontend-org/video-wizard
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/elfrontend-org/video-wizard) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/elfrontend-org/video-wizard) · 组织维护
 
 **自托管短视频 AI 工具：找爆款片段、生成字幕并渲染竖屏视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elfrontend-org/video-wizard 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-02 18 → 2026-12-04 18（+0）
+2026-12-02 18 → 2026-12-05 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pmariglia/poke-engine
 
-⭐ 60 · Rust · MIT · 推送 2026-10-15 · [GitHub](https://github.com/pmariglia/poke-engine) · 个人维护
+⭐ 61 · Rust · MIT · 推送 2026-10-15 · [GitHub](https://github.com/pmariglia/poke-engine) · 个人维护
 
 **宝可梦单打对战引擎：状态推演与搜索求最优招式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pmariglia/poke-engine 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 54 --> 61
-    line [57, 55, 58, 59, 60, 60]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 54 --> 62
+    line [57, 55, 58, 59, 60, 61]
 ```
 
-2026-11-01 57 → 2026-12-04 60（+3）
+2026-11-02 57 → 2026-12-05 61（+4）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "paulgoetze/weka-jruby 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "paulgoetze/weka-jruby 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 63 --> 66
-    line [65, 64]
+    line [65, 64, 64]
 ```
 
-2026-11-01 65 → 2026-12-04 64（-1）
+2026-11-02 65 → 2026-12-05 64（-1）
 
 
 ---

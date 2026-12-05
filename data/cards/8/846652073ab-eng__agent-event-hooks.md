@@ -1,6 +1,6 @@
 # 846652073ab-eng/agent-event-hooks
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/846652073ab-eng/agent-event-hooks) · [官网](https://846652073ab-eng.github.io/agent-event-hooks/) · 组织维护 · 中文 README
+⭐ 66 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/846652073ab-eng/agent-event-hooks) · [官网](https://846652073ab-eng.github.io/agent-event-hooks/) · 组织维护 · 中文 README
 
 **给 AI agent 运行时挂的事件钩子中间件层**
 
@@ -41,6 +41,18 @@ Node.js 编写的 agent 运行时事件中间件：提供七个生命周期事�
 > L42: 给 AI agent 运行时用的通用钩子层：**七个生命周期事件 + 洋葱中间件 + 配置驱动规则**，另带一个可选的拒答折叠流过滤器。
 > L245: 事件名是本库的**规范名**，不是任何一家宿主的内置名字。接一个新宿主只要写一张映射表，规则链、fold、deferred 三块都是纯函数，不用改。
 > L146: - 宿主侧接口只有两处：`ctx.on(event, handler)` 与 `ctx.provide/tools.register`。换宿主时改这两处即可，规则链与 fold 都是纯函数。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "846652073ab-eng/agent-event-hooks 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 72
+    line [6, 66]
+```
+
+2026-12-04 6 → 2026-12-05 66（+60）
 
 
 ---

@@ -1,6 +1,6 @@
 # yapyak/yapyak
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/yapyak/yapyak) · [官网](https://yapyak.dev) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yapyak/yapyak) · [官网](https://yapyak.dev) · 个人维护
 
 **面向开发工作流的 i18n 编译器，保存即由 AI 补全翻译**
 
@@ -46,12 +46,12 @@ yapyak 是一个 Vite 插件形式的 i18n 编译器加小型运行时，支持 
 ```mermaid
 xychart-beta
     title "yapyak/yapyak 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-01 32 → 2026-12-04 32（+0）
+2026-11-02 32 → 2026-12-05 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # greyblake/whatlang-rs
 
-⭐ 1,087 · Rust · MIT · 推送 2025-12-24 · [GitHub](https://github.com/greyblake/whatlang-rs) · [官网](https://whatlang.org/) · 个人维护
+⭐ 1,088 · Rust · MIT · 推送 2025-12-24 · [GitHub](https://github.com/greyblake/whatlang-rs) · [官网](https://whatlang.org/) · 个人维护
 
 **Rust 自然语言检测库：识别文本的语言与书写系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "greyblake/whatlang-rs 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-12", "2026-11-20", "2026-12-05"]
     y-axis "stars" 1086 --> 1089
-    line [1087, 1088, 1087, 1087]
+    line [1087, 1088, 1087, 1088]
 ```
 
-2026-11-01 1,087 → 2026-12-04 1,087（+0）
+2026-11-02 1,087 → 2026-12-05 1,088（+1）
 
 
 ---

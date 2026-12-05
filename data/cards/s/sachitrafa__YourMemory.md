@@ -1,6 +1,6 @@
 # sachitrafa/YourMemory
 
-⭐ 275 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sachitrafa/YourMemory) · [官网](https://yourmemoryai.xyz/) · 个人维护
+⭐ 276 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sachitrafa/YourMemory) · [官网](https://yourmemoryai.xyz/) · 个人维护
 
 **为 AI agent 提供持久化记忆的 MCP 服务器，含遗忘曲线衰减**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sachitrafa/YourMemory 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 269 --> 276
-    line [271, 270, 271, 272, 273, 274, 275, 275]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 269 --> 277
+    line [271, 270, 271, 272, 273, 274, 275, 276]
 ```
 
-2026-11-01 271 → 2026-12-04 275（+4）
+2026-11-02 271 → 2026-12-05 276（+5）
 
 
 ---

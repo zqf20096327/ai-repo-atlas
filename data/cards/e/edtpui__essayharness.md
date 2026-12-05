@@ -41,6 +41,18 @@
 > L27: - **Local first.** Everything is plain files in one folder on your machine. Bring your own model key, or run fully 
 > L40: 3. **Essays.** Paste the prompt, the length limit and the criteria, then work on the essay in a **chat**: tell it s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "edtpui/essayharness 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `4d262319fe82` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # BlockRunAI/router-core
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BlockRunAI/router-core) · [官网](https://blockrun.ai/clawrouter) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BlockRunAI/router-core) · [官网](https://blockrun.ai/clawrouter) · 组织维护
 
 **给 LLM 应用与 agent 的本地确定性模型路由引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BlockRunAI/router-core 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-10", "2026-11-30", "2026-12-05"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-10 10 → 2026-12-04 11（+1）
+2026-11-10 10 → 2026-12-05 11（+1）
 
 
 ---

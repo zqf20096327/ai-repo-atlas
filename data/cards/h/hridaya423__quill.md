@@ -1,6 +1,6 @@
 # hridaya423/quill
 
-⭐ 5 · Swift · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/hridaya423/quill) · [官网](https://quill.hridya.tech) · 个人维护
+⭐ 5 · Swift · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/hridaya423/quill) · [官网](https://quill.hridya.tech) · 个人维护
 
 **让已付费的编码代理在 Mac Markdown 中就地改稿的编辑器**
 
@@ -46,12 +46,12 @@ Quill 是一款 macOS Markdown 编辑器，把 Claude Code、Codex、Cursor 等�
 ```mermaid
 xychart-beta
     title "hridaya423/quill 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-11-11", "2026-12-05"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-11-08 3 → 2026-12-04 5（+2）
+2026-11-08 3 → 2026-12-05 5（+2）
 
 
 ---

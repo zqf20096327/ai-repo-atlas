@@ -1,6 +1,6 @@
 # VanGong1999/FDE
 
-⭐ 484 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/VanGong1999/FDE) · [官网](https://vangong1999.github.io/FDE/) · 个人维护 · 中文 README
+⭐ 488 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/VanGong1999/FDE) · [官网](https://vangong1999.github.io/FDE/) · 个人维护 · 中文 README
 
 **面向转岗者的中文 FDE 知识库：AI 项目交付与面试**
 
@@ -41,6 +41,18 @@
 > L3: 中文 **FDE（Forward Deployed Engineer，前线部署工程师）** 学习与实战知识库。
 > L5: 这里不只讲模型和 Demo，还覆盖一条 AI 项目从问题发现、方案设计、POC、生产化到客户采用的完整路径：
 > L131: 这是一个持续更新的开放知识库。内容会随着 FDE 岗位、AI 工程实践和企业落地经验持续迭代；欢迎 Star 关注更新，也欢迎 Fork 建立自己的学习分支。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VanGong1999/FDE 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 483 --> 489
+    line [484, 488]
+```
+
+2026-12-04 484 → 2026-12-05 488（+4）
 
 
 ---

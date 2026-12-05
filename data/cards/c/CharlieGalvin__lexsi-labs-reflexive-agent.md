@@ -1,6 +1,6 @@
 # CharlieGalvin/lexsi-labs-reflexive-agent
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CharlieGalvin/lexsi-labs-reflexive-agent) · [官网](https://huggingface.co/reagent-lexsi/sft-aya32b-r16-v2) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CharlieGalvin/lexsi-labs-reflexive-agent) · [官网](https://huggingface.co/reagent-lexsi/sft-aya32b-r16-v2) · 个人维护
 
 **Agent 幻觉自愈训练环：检测失败并重训模型**
 
@@ -39,6 +39,18 @@
 
 > L117: - **A classifier** (`reflexive.hallucination`) that labels every failure **Tool**, **Arg** or **Loop**.
 > L120: - **A trainer** that fits a QLoRA adapter (rank 16) on the fixes.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CharlieGalvin/lexsi-labs-reflexive-agent 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-04 3 → 2026-12-05 5（+2）
 
 
 ---

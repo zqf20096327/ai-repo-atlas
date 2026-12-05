@@ -1,6 +1,6 @@
 # GabrieleLozupone/adni-download-guide
 
-⭐ 3 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/GabrieleLozupone/adni-download-guide) · [官网](https://gabrielelozupone.github.io/adni-download-guide/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/GabrieleLozupone/adni-download-guide) · [官网](https://gabrielelozupone.github.io/adni-download-guide/) · 个人维护
 
 **ADNI 阿尔茨海默影像数据集的下载步骤指南与辅助脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GabrieleLozupone/adni-download-guide 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-25 3 → 2026-12-04 3（+0）
+2026-11-25 3 → 2026-12-05 4（+1）
 
 
 ---

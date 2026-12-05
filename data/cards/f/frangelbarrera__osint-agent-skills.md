@@ -1,6 +1,6 @@
 # frangelbarrera/osint-agent-skills
 
-⭐ 61 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/frangelbarrera/osint-agent-skills) · [官网](https://www.npmjs.com/package/@frangelbarrera/osint-agent-skills) · 个人维护
+⭐ 62 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/frangelbarrera/osint-agent-skills) · [官网](https://www.npmjs.com/package/@frangelbarrera/osint-agent-skills) · 个人维护
 
 **把任意 AI agent 变成资深 OSINT 分析员的结构化知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frangelbarrera/osint-agent-skills 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 36 --> 63
-    line [44, 38, 45, 48, 49, 52, 54, 57, 58, 59, 61, 61]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 36 --> 64
+    line [44, 38, 45, 48, 49, 52, 54, 57, 58, 59, 61, 62]
 ```
 
-2026-11-01 44 → 2026-12-04 61（+17）
+2026-11-02 44 → 2026-12-05 62（+18）
 
 
 ---

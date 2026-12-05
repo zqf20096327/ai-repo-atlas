@@ -1,6 +1,6 @@
 # uptonking/note4yaoo
 
-⭐ 179 · HTML · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/uptonking/note4yaoo) · 个人维护 · 中文 README
+⭐ 179 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/uptonking/note4yaoo) · 个人维护 · 中文 README
 
 **个人日常技术笔记库：按标签组织的开发与百科笔记**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "uptonking/note4yaoo 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-05"]
     y-axis "stars" 174 --> 180
     line [175, 176, 177, 178, 179, 179]
 ```
 
-2026-11-01 175 → 2026-12-04 179（+4）
+2026-11-02 175 → 2026-12-05 179（+4）
 
 
 ---

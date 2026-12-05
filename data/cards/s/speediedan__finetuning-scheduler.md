@@ -1,6 +1,6 @@
 # speediedan/finetuning-scheduler
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/speediedan/finetuning-scheduler) · [官网](https://finetuning-scheduler.readthedocs.io) · 个人维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/speediedan/finetuning-scheduler) · [官网](https://finetuning-scheduler.readthedocs.io) · 个人维护
 
 **PyTorch Lightning 微调调度扩展：多阶段渐进解冻训练**
 
@@ -46,12 +46,12 @@ PyTorch Lightning 的回调扩展，按多阶段调度逐步解冻模型参数�
 ```mermaid
 xychart-beta
     title "speediedan/finetuning-scheduler 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 67 --> 70
     line [69, 68, 68]
 ```
 
-2026-11-01 69 → 2026-12-04 68（-1）
+2026-11-02 69 → 2026-12-05 68（-1）
 
 
 ---

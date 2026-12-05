@@ -41,6 +41,18 @@
 > L52: - **MCP:** `claude mcp add pdfsift -- npx -y @vitorsilverio/pdfsift mcp` (Claude Code), or `{"command": "npx", "arg
 > L118: - The output contract, frozen since 1.0.0, is in docs/usage.md (output contract, warnings, exit codes, MCP setup);
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vitorsilverio/pdfsift 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `83a97033dc9e` · [字段定义](../../DATASET.md)*

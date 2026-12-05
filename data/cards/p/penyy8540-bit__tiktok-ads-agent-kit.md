@@ -42,6 +42,18 @@
 > L80: ### 方式 3：MCP Server（Claude Desktop / Cursor / 任意 MCP 客户端）
 > L183:   core.js       与框架无关的核心（OAuth / MCP 会话 / callTool）——插件、CLI、MCP server、独立面板共用同一套
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "penyy8540-bit/tiktok-ads-agent-kit 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b7055a1c9bf4` · [字段定义](../../DATASET.md)*

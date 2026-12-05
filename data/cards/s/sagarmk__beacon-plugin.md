@@ -1,6 +1,6 @@
 # sagarmk/beacon-plugin
 
-⭐ 42 · JavaScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/sagarmk/beacon-plugin) · [官网](https://github.com/sagarmk/beacon-plugin) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/sagarmk/beacon-plugin) · [官网](https://github.com/sagarmk/beacon-plugin) · 个人维护
 
 **Claude Code 语义代码搜索插件：混合向量+BM25+符号图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sagarmk/beacon-plugin 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-12-04"]
-    y-axis "stars" 41 --> 44
-    line [43, 42, 42]
+    x-axis ["2026-11-02", "2026-11-13", "2026-12-05"]
+    y-axis "stars" 40 --> 44
+    line [43, 42, 41]
 ```
 
-2026-11-01 43 → 2026-12-04 42（-1）
+2026-11-02 43 → 2026-12-05 41（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # doccker/cc-use-exp
 
-⭐ 1,059 · Python · NOASSERTION · 推送 2026-08-26 · [GitHub](https://github.com/doccker/cc-use-exp) · [官网](https://github.com/dev-agent-kit/recipes.git) · 个人维护 · 中文 README
+⭐ 1,058 · Python · NOASSERTION · 推送 2026-08-26 · [GitHub](https://github.com/doccker/cc-use-exp) · [官网](https://github.com/dev-agent-kit/recipes.git) · 个人维护 · 中文 README
 
 **六款 AI 编码 CLI/IDE 的开箱即用分层配置模板体系**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "doccker/cc-use-exp 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1058 --> 1066
-    line [1063, 1065, 1061, 1062, 1061, 1062, 1061, 1062, 1061, 1059]
+    title "doccker/cc-use-exp 星数(近 11 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1057 --> 1066
+    line [1063, 1065, 1061, 1062, 1061, 1062, 1061, 1062, 1061, 1059, 1058]
 ```
 
-2026-11-01 1,063 → 2026-12-04 1,059（-4）
+2026-11-02 1,063 → 2026-12-05 1,058（-5）
 
 
 ---

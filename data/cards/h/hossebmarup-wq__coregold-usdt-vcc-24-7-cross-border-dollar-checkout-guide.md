@@ -1,6 +1,6 @@
 # hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide
 
-⭐ 110 · 推送 2026-11-23 · [GitHub](https://github.com/hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 117 · 推送 2026-11-23 · [GitHub](https://github.com/hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向独立开发者与跨境卖家的 USDT+虚拟卡美元支付流程指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 19 --> 118
-    line [27, 41, 53, 70, 87, 108, 110]
+    title "hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide 星数(近 8 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 18 --> 126
+    line [27, 41, 53, 70, 87, 108, 110, 117]
 ```
 
-2026-11-26 27 → 2026-12-04 110（+83）
+2026-11-26 27 → 2026-12-05 117（+90）
 
 
 ---

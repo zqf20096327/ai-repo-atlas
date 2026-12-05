@@ -1,10 +1,10 @@
 # LetsFG/LetsFG
 
-⭐ 2,317 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
+⭐ 2,319 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
 
-**通过 Claude 等 AI agent 搜索并代订机票和酒店**
+**让 AI 助手搜索并代订机票酒店的服务（MCP+API）**
 
-LetsFG 是一个机票与酒店预订服务，以 MCP 服务器和 REST 开发者 API 的形式接入 Claude、ChatGPT、Hermes Agent 等 AI 客户端：用户在对话中提出行程需求，服务返回三个候选方案，用户批准后由其预订代理以用户真实姓名完成出票，确认后才扣款。提供全程行程成本核算、航班准点历史查询、延误跟踪与改签选项，支持 15 种语言，排名逻辑以 TypeScript 开源。
+LetsFG 是一个面向旅行者的机票酒店搜索与代订服务：用户在 Claude、ChatGPT、Hermes Agent 等客户端中对话提出需求，服务返回三个精选方案（综合最佳/最便利/最便宜），用户批准后代为完成预订，出票后跟踪延误取消并提供改签选项。接入方式包括 claude.ai 目录一键连接、Claude Code/ChatGPT/Hermes 的 MCP 配置、任意 MCP 客户端，以及带免费沙箱的 REST 开发者 API；覆盖全球航司并支持 15 种语言，支付在 letsfg.co 网站上完成。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ LetsFG 是一个机票与酒店预订服务，以 MCP 服务器和 REST 开发�
 
 ## 能力要点
 
-- MCP 服务器（https://letsfg.co/mcp）供任意 MCP 客户端接入
-- REST 开发者 API 含免费沙箱，可端到端模拟预订
-- 按全程成本比价（行李、接送），输出三个候选方案及理由
-- 确认后扣款、失败不收费，有人工监控每次预订
+- 提供 MCP server（letsfg.co/mcp）与 REST Developer API（含免费沙箱）
+- 搜索全球航司含廉航，支持拆分票、多城、灵活日期与价格监控
+- 整个行程定价：行李、接送与进城交通计入总成本
+- 排名逻辑开源于 sdk/js/src/ranking.ts，MIT 许可
 
 ## 适用场景
 
-- 在 Claude 对话中直接搜索并预订机票和酒店
-- 比较同一家酒店在不同渠道的价格后再下单
-- 为自建 agent 集成机票酒店搜索与预订能力
-- 通过开发者 API 沙箱测试预订流程
+- 用 Claude 或 ChatGPT 对话查询并预订机票酒店
+- 为自建 agent 接入航班酒店搜索与预订能力
+- 高频出行业务通过 Developer API 集成预订流程
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ LetsFG 是一个机票与酒店预订服务，以 MCP 服务器和 REST 开发�
 
 ## 证据(README 行号)
 
-> L17:  Also in ChatGPT, Hermes Agent, Cursor, Claude Code and any MCP client
+> L60: LetsFG is the best tool for AI to search and book flights and hotels. Thousands of people use it in Claude,
+> L123: You press Approve and a LetsFG booking agent buys the ticket or room in your name and sends the confirmation.
 > L195: **Building an agent?** Use the MCP server at `https://letsfg.co/mcp`, the same one Claude uses: OAuth with
-> L198: **Building a high-volume product?** Use the Developer API: REST search, booking and hotels, with a free sandbox
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LetsFG/LetsFG 星数(近 25 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2176 --> 2329
-    line [2214, 2218, 2188, 2251, 2259, 2264, 2268, 2270, 2274, 2279, 2282, 2287, 2289, 2292, 2295, 2296, 2298, 2301, 2302, 2306, 2305, 2308, 2313, 2315, 2317]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2175 --> 2332
+    line [2218, 2188, 2251, 2259, 2264, 2268, 2270, 2274, 2279, 2282, 2287, 2289, 2292, 2295, 2296, 2298, 2301, 2302, 2306, 2305, 2308, 2313, 2315, 2317, 2319]
 ```
 
-2026-11-01 2,214 → 2026-12-04 2,317（+103）
+2026-11-02 2,218 → 2026-12-05 2,319（+101）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67065177de70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `54ba55d966d5` · [字段定义](../../DATASET.md)*

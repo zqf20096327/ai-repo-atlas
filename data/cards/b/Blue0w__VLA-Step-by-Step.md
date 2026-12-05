@@ -1,6 +1,6 @@
 # Blue0w/VLA-Step-by-Step
 
-⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Blue0w/VLA-Step-by-Step) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Blue0w/VLA-Step-by-Step) · 个人维护 · 中文 README
 
 **面向非 AI 专业人士的从零搭建 VLA 模型动手教程**
 
@@ -40,6 +40,18 @@
 > L5: **从零手搭你的第一个视觉-语言-动作（VLA）模型 —— 非 AI 专业也能看懂的具身智能动手教程**
 > L21: 市面上大多数 VLA 资料要么只停留在论文解读，要么一上来就是几千行难以拆解的大模型代码。**VLA-Step-by-Step** 采用「先看直观现象 → 再拆模块代码 → 最后闭环训练」的路线：
 > L28: ## 🗺️ 学习路线与实验入口
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Blue0w/VLA-Step-by-Step 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-04 11 → 2026-12-05 14（+3）
 
 
 ---

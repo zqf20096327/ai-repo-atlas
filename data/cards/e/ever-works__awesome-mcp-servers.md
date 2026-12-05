@@ -1,6 +1,6 @@
 # ever-works/awesome-mcp-servers
 
-⭐ 139 · CC-BY-SA-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
+⭐ 140 · CC-BY-SA-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
 
 **MCP 服务器策展目录：4,241 条按 184 类分类的索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ever-works/awesome-mcp-servers 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 122 --> 140
-    line [128, 123, 132, 134, 135, 137, 138, 139, 139]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 122 --> 141
+    line [128, 123, 132, 134, 135, 137, 138, 139, 140]
 ```
 
-2026-11-01 128 → 2026-12-04 139（+11）
+2026-11-02 128 → 2026-12-05 140（+12）
 
 
 ---

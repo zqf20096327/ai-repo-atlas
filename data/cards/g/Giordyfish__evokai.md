@@ -1,6 +1,6 @@
 # Giordyfish/evokai
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Giordyfish/evokai) · [官网](https://giordyfish.github.io/evokai/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Giordyfish/evokai) · [官网](https://giordyfish.github.io/evokai/) · 个人维护
 
 **给产品内置受治理 AI 助手的开源后端服务**
 
@@ -39,6 +39,18 @@
 
 > L6: The agent backend, the chat and voice interface, the admin console, the governance and the monitoring, in one
 > L38: |⚙️ **The agent backend**|The runtime and the API: model calls with fallbacks, your app's tools over MCP, confirmat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Giordyfish/evokai 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

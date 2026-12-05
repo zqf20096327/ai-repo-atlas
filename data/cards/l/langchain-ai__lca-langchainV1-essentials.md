@@ -44,13 +44,13 @@ langchain-ai 组织下的 LangChain V1 基础课程配套仓库，包含 python�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/lca-langchainV1-essentials 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "langchain-ai/lca-langchainV1-essentials 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 75 --> 78
-    line [77, 76, 77, 76, 76]
+    line [76, 77, 76, 76]
 ```
 
-2026-11-01 77 → 2026-12-04 76（-1）
+2026-11-02 76 → 2026-12-05 76（+0）
 
 
 ---

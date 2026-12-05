@@ -41,6 +41,18 @@
 > L8: **Status.** This is the long project report and evidence archive of the Kintsugi work. Version 1.5 corrects version
 > L44: In the paper, every number cites a row of `evidence/EVIDENCE.md` as [E#.#], and every claim
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "professorpalmer/kintsugi-method 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-04 21 → 2026-12-05 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `581e58d06786` · [字段定义](../../DATASET.md)*

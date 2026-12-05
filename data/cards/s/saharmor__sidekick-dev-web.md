@@ -1,6 +1,6 @@
 # saharmor/sidekick-dev-web
 
-⭐ 118 · TypeScript · Apache-2.0 · 推送 2026-03-23 · [GitHub](https://github.com/saharmor/sidekick-dev-web) · [官网](https://sidekickdev.com) · 个人维护
+⭐ 117 · TypeScript · Apache-2.0 · 推送 2026-03-23 · [GitHub](https://github.com/saharmor/sidekick-dev-web) · [官网](https://sidekickdev.com) · 个人维护
 
 **为 AI 编程代理生成 GitHub 仓库的 markdown 上下文文件**
 
@@ -45,12 +45,12 @@ Web 应用（React 前端 + FastAPI 后端），读取公开 GitHub 仓库，借
 ```mermaid
 xychart-beta
     title "saharmor/sidekick-dev-web 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-22", "2026-12-05"]
     y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    line [117, 118, 117]
 ```
 
-2026-11-01 117 → 2026-12-04 118（+1）
+2026-11-02 117 → 2026-12-05 117（+0）
 
 
 ---

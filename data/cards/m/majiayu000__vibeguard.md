@@ -46,12 +46,12 @@ Rust 编写的 CLI，为 Claude Code、Codex、Grok 等编码 agent 宿主注册
 ```mermaid
 xychart-beta
     title "majiayu000/vibeguard 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
     y-axis "stars" 42 --> 45
     line [44, 43, 43]
 ```
 
-2026-11-01 44 → 2026-12-04 43（-1）
+2026-11-02 44 → 2026-12-05 43（-1）
 
 
 ---

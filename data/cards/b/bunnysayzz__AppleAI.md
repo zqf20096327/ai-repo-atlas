@@ -44,13 +44,13 @@ Swift/SwiftUI 编写的 macOS 菜单栏应用，以 WKWebView 打开各 AI 服�
 
 ```mermaid
 xychart-beta
-    title "bunnysayzz/AppleAI 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-12-04"]
+    title "bunnysayzz/AppleAI 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-11", "2026-12-04", "2026-12-05"]
     y-axis "stars" 142 --> 145
-    line [143, 144, 143]
+    line [143, 144, 143, 143]
 ```
 
-2026-11-01 143 → 2026-12-04 143（+0）
+2026-11-02 143 → 2026-12-05 143（+0）
 
 
 ---

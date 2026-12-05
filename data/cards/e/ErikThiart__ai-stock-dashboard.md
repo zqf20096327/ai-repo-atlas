@@ -1,6 +1,6 @@
 # ErikThiart/ai-stock-dashboard
 
-⭐ 104 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/ErikThiart/ai-stock-dashboard) · [官网](https://analyze-stocks.streamlit.app/) · 个人维护
+⭐ 103 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/ErikThiart/ai-stock-dashboard) · [官网](https://analyze-stocks.streamlit.app/) · 个人维护
 
 **股票技术分析与随机森林预测的 Streamlit 仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ErikThiart/ai-stock-dashboard 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 103 --> 106
-    line [105, 104, 104]
+    x-axis ["2026-11-08", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 102 --> 106
+    line [105, 104, 103]
 ```
 
-2026-11-08 105 → 2026-12-04 104（-1）
+2026-11-08 105 → 2026-12-05 103（-2）
 
 
 ---

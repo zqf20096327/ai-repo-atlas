@@ -1,6 +1,6 @@
 # OrderG-X/dsh-mobile
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/OrderG-X/dsh-mobile) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 插件：手机扫码在浏览器里远程查看和操作电脑上的任务**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，为电脑上运行的 DSH 提供手机远�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

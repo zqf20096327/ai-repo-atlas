@@ -1,6 +1,6 @@
 # tthtlc/awesome-source-analysis
 
-⭐ 137 · 推送 2026-01-18 · [GitHub](https://github.com/tthtlc/awesome-source-analysis) · 个人维护
+⭐ 138 · 推送 2026-01-18 · [GitHub](https://github.com/tthtlc/awesome-source-analysis) · 个人维护
 
 **机器学习源码分析资源清单：汇集相关技术与应用资料**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tthtlc/awesome-source-analysis 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 136 --> 138
-    line [137, 137]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 136 --> 139
+    line [137, 138]
 ```
 
-2026-11-01 137 → 2026-12-04 137（+0）
+2026-11-02 137 → 2026-12-05 138（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pkill37/gitshaman.com
 
-⭐ 78 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/pkill37/gitshaman.com) · [官网](https://gitshaman.com) · 个人维护
+⭐ 79 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/pkill37/gitshaman.com) · [官网](https://gitshaman.com) · 个人维护
 
 **面向开发者的静态优先语义代码浏览与本地仓库分析工具**
 
@@ -46,12 +46,12 @@ GitShaman 由两部分组成：gitshaman.com 是静态优先的 Next.js 源码�
 ```mermaid
 xychart-beta
     title "pkill37/gitshaman.com 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 76 --> 79
-    line [77, 78, 78]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 76 --> 80
+    line [77, 78, 79]
 ```
 
-2026-11-01 77 → 2026-12-04 78（+1）
+2026-11-02 77 → 2026-12-05 79（+2）
 
 
 ---

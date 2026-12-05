@@ -1,6 +1,6 @@
 # fynnfluegge/rocketnotes
 
-⭐ 1,497 · TypeScript · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/fynnfluegge/rocketnotes) · 个人维护
+⭐ 1,498 · TypeScript · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/fynnfluegge/rocketnotes) · 个人维护
 
 **带原生 AI 功能的 Web/Electron Markdown 笔记应用，可全本地运行**
 
@@ -46,12 +46,12 @@ Web 端与 Electron 桌面端的 Markdown 笔记应用，面向个人知识管�
 ```mermaid
 xychart-beta
     title "fynnfluegge/rocketnotes 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1493 --> 1498
-    line [1495, 1496, 1494, 1496, 1495, 1496, 1497, 1497]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 1493 --> 1499
+    line [1495, 1496, 1494, 1496, 1495, 1496, 1497, 1498]
 ```
 
-2026-11-01 1,495 → 2026-12-04 1,497（+2）
+2026-11-02 1,495 → 2026-12-05 1,498（+3）
 
 
 ---

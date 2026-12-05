@@ -1,6 +1,6 @@
 # flightdeckhq/flightdeck
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/flightdeckhq/flightdeck) · [官网](https://flightdeck-hq.com) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/flightdeckhq/flightdeck) · [官网](https://flightdeck-hq.com) · 个人维护
 
 **自托管的 AI agent 可观测与控制平面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "flightdeckhq/flightdeck 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 15 --> 35
-    line [25, 26, 16, 27, 28, 29, 30, 31, 32, 33, 34, 34]
+    title "flightdeckhq/flightdeck 星数(近 11 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 15 --> 36
+    line [26, 16, 27, 28, 29, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-01 25 → 2026-12-04 34（+9）
+2026-11-02 26 → 2026-12-05 35（+9）
 
 
 ---

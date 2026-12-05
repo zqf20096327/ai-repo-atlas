@@ -1,6 +1,6 @@
 # codekiln/logseq-encode-garden
 
-⭐ 12 · Alloy · 推送 2026-12-03 · [GitHub](https://github.com/codekiln/logseq-encode-garden) · [官网](https://codekiln.github.io/logseq-encode-garden/) · 个人维护
+⭐ 12 · Alloy · 推送 2026-12-04 · [GitHub](https://github.com/codekiln/logseq-encode-garden) · [官网](https://codekiln.github.io/logseq-encode-garden/) · 个人维护
 
 **个人 Logseq 知识库：可让 AI agent 基于其内容回答关于作者的问题**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "codekiln/logseq-encode-garden 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05"]
     y-axis "stars" 9 --> 13
     line [11, 10, 11, 12, 11, 12, 12]
 ```
 
-2026-11-01 11 → 2026-12-04 12（+1）
+2026-11-02 11 → 2026-12-05 12（+1）
 
 
 ---

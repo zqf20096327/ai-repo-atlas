@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aliasgharebrahimi/Axiom 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-12", "2026-12-04"]
-    y-axis "stars" 83 --> 89
-    line [84, 87, 88, 88]
+    title "aliasgharebrahimi/Axiom 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-11-12", "2026-12-05"]
+    y-axis "stars" 86 --> 89
+    line [87, 88, 88]
 ```
 
-2026-10-30 84 → 2026-12-04 88（+4）
+2026-10-31 87 → 2026-12-05 88（+1）
 
 
 ---

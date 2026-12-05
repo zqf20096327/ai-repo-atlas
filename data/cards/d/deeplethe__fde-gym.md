@@ -1,6 +1,6 @@
 # deeplethe/fde-gym
 
-⭐ 114 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/deeplethe/fde-gym) · [官网](https://fde-gym.com/paper) · 个人维护 · 中文 README
+⭐ 115 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/deeplethe/fde-gym) · [官网](https://fde-gym.com/paper) · 个人维护 · 中文 README
 
 **面向前置交付工程师（FDE）的实战评测平台：用 coding agent 完成真实客户交付案例**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deeplethe/fde-gym 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04"]
+    title "deeplethe/fde-gym 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05"]
     y-axis "stars" 110 --> 118
-    line [111, 113, 114, 115, 116, 117, 113, 114]
+    line [111, 113, 114, 115, 116, 117, 113, 114, 115]
 ```
 
-2026-11-01 111 → 2026-12-04 114（+3）
+2026-11-02 111 → 2026-12-05 115（+4）
 
 
 ---

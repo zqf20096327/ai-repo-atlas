@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tomjwxf/scopeblind-gateway 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "tomjwxf/scopeblind-gateway 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-01 11 → 2026-12-04 10（-1）
+2026-11-02 11 → 2026-12-05 10（-1）
 
 
 ---

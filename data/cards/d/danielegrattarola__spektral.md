@@ -1,6 +1,6 @@
 # danielegrattarola/spektral
 
-⭐ 2,404 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/danielegrattarola/spektral) · [官网](https://graphneural.network) · 个人维护
+⭐ 2,403 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/danielegrattarola/spektral) · [官网](https://graphneural.network) · 个人维护
 
 **基于 Keras/TensorFlow 2 的图神经网络 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "danielegrattarola/spektral 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05"]
     y-axis "stars" 2402 --> 2405
-    line [2403, 2404, 2404]
+    line [2403, 2404, 2403]
 ```
 
-2026-11-27 2,403 → 2026-12-04 2,404（+1）
+2026-11-27 2,403 → 2026-12-05 2,403（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # raro42/mac-stats
 
-⭐ 20 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/raro42/mac-stats) · [官网](https://github.com/raro42/mac-stats/blob/main/docs/GETTING_STARTED.md) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/raro42/mac-stats) · [官网](https://github.com/raro42/mac-stats/blob/main/docs/GETTING_STARTED.md) · 个人维护
 
 **Apple Silicon 菜单栏系统监视器，可选本地 AI agent**
 
@@ -46,12 +46,12 @@ Rust + Tauri 构建的 macOS Apple Silicon（arm64）专属菜单栏监视器，
 ```mermaid
 xychart-beta
     title "raro42/mac-stats 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-26", "2026-12-05"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-01 18 → 2026-12-04 20（+2）
+2026-11-02 18 → 2026-12-05 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # im-syn/SafeVision
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/im-syn/SafeVision) · 个人维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/im-syn/SafeVision) · 个人维护
 
 **本地 NSFW 检测与打码工具包：处理图片/视频/摄像头/屏幕/API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "im-syn/SafeVision 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87]
 ```
 
-2026-11-01 85 → 2026-12-04 86（+1）
+2026-11-02 85 → 2026-12-05 87（+2）
 
 
 ---

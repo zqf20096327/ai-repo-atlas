@@ -1,6 +1,6 @@
 # Azimml/gptq-from-scratch
 
-⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azimml/gptq-from-scratch) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azimml/gptq-from-scratch) · 个人维护
 
 **从零实现 GPTQ 训练后量化的 PyTorch 学习/研究库**
 
@@ -40,6 +40,18 @@
 > L9: A clean, from-scratch implementation of the **GPTQ post-training quantization algorithm** (Frantar et al., 2022) in 
 > L11: Supports **GPT-2, OPT, LLaMA, Mistral, and Qwen2** architectures with automatic detection, plus three optimization 
 > L13: **What this repository implements:**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/gptq-from-scratch 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-04 10 → 2026-12-05 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # vfeofanov/mantis
 
-⭐ 161 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/vfeofanov/mantis) · 组织维护
+⭐ 162 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/vfeofanov/mantis) · 组织维护
 
 **时间序列分类的轻量基础模型库**
 
@@ -47,12 +47,12 @@ Mantis 是一组开源时间序列分类基础模型（数百万参数规模）�
 ```mermaid
 xychart-beta
     title "vfeofanov/mantis 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-05"]
     y-axis "stars" 154 --> 163
-    line [158, 155, 161, 162, 161, 161]
+    line [158, 155, 161, 162, 161, 162]
 ```
 
-2026-11-01 158 → 2026-12-04 161（+3）
+2026-11-02 158 → 2026-12-05 162（+4）
 
 
 ---

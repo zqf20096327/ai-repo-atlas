@@ -1,6 +1,6 @@
 # fishaudio/fish-audio-hermes
 
-⭐ 362 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
+⭐ 362 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
 
 **让 Hermes agent 说话与听写的 Fish Audio 官方语音插件**
 
@@ -47,13 +47,13 @@ Fish Audio 官方维护的 Hermes Agent 插件，为 Hermes CLI、消息应用�
 
 ```mermaid
 xychart-beta
-    title "fishaudio/fish-audio-hermes 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04"]
+    title "fishaudio/fish-audio-hermes 星数(近 9 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05"]
     y-axis "stars" 32 --> 394
-    line [63, 62, 64, 65, 64, 65, 364, 362]
+    line [63, 62, 64, 65, 64, 65, 364, 362, 362]
 ```
 
-2026-11-20 63 → 2026-12-04 362（+299）
+2026-11-20 63 → 2026-12-05 362（+299）
 
 
 ---

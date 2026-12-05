@@ -1,39 +1,39 @@
 # liyedanpdx/reddit-ai-trends
 
-⭐ 880 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
+⭐ 880 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
 
-**扫描中英文 Reddit AI 社区，自动生成每日趋势报告**
+**自动扫描 Reddit AI 社区生成每日双语趋势报告**
 
-通过 Reddit 官方 API 抓取多个 AI 相关子版块帖子，调用 LLM（Groq/OpenRouter）分析帖子、提取图片描述（Qwen-VL/Gemini 视觉模型）、YouTube 字幕与网页内容（Firecrawl），生成含当日热点、周环比、月度技术演进的英文/中文双语文本报告，按年/月/日目录存储并自动更新 README 链接。依赖 Docker Compose 与 MongoDB 持久化，支持数据库缓存降低 API 成本，各富化功能可经 .env 配置启用。
+通过 Reddit 官方 API 定时采集 AI 相关英文与中文子版块帖子，用 LLM（Groq/OpenRouter 接入的 DeepSeek、Gemini、Qwen 等模型）分析帖子、总结讨论并生成每日趋势报告，输出含当日要点、周趋势对比、月度技术演进的报告文件。支持图像分析（视觉模型）、YouTube 字幕提取、网页抓取总结（Firecrawl）等可选富化功能，数据经 MongoDB 持久化并做数据库缓存以降低 API 成本。Docker Compose 部署或手动 pip 运行，报告按年/月/日目录组织。需自备 Reddit API 凭据与 LLM API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每日生成英文/中文双语文 AI 趋势报告
-- 多模态富化：视觉模型图片分析、YouTube 字幕提取、Firecrawl 网页摘要
-- 支持 Groq 与 OpenRouter 多家 LLM 提供商
-- Docker Compose 部署 + MongoDB 持久化与缓存
+- 多子版块采集，生成英文与中文双语日报
+- 可选富化：视觉模型图像分析、YouTube 字幕、Firecrawl 网页总结
+- 支持 Groq 与 OpenRouter 多种 LLM 模型
+- 数据库缓存与 MongoDB 持久化，按年月日存档
 
 ## 适用场景
 
-- 每天自动追踪 Reddit AI 社区的热点话题排行
-- 对比历史数据发现新兴技术趋势
-- 以中文/英文报告形式了解 AI 社区讨论动态
+- 每天自动追踪 AI 领域热议话题
+- 对比中英文社区发现新兴技术趋势
+- 留存历史报告做长期技术演进分析
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:信息聚合/舆情监控
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "liyedanpdx/reddit-ai-trends 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 870 --> 881
     line [872, 871, 873, 874, 875, 876, 878, 879, 880, 880]
 ```
 
-2026-11-01 872 → 2026-12-04 880（+8）
+2026-11-02 872 → 2026-12-05 880（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3b3ee6d67feb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `118ab7e3ae26` · [字段定义](../../DATASET.md)*

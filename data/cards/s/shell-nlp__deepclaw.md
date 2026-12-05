@@ -1,6 +1,6 @@
 # shell-nlp/deepclaw
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/shell-nlp/deepclaw) · 组织维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shell-nlp/deepclaw) · 组织维护 · 中文 README
 
 **企业级智能体工作台：单进程提供 Agent 运行时、RAG 与 IM 渠道接入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shell-nlp/deepclaw 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-11-25", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-12", "2026-11-25", "2026-12-03", "2026-12-05"]
     y-axis "stars" 12 --> 18
     line [13, 14, 16, 17, 17]
 ```
 
-2026-11-01 13 → 2026-12-04 17（+4）
+2026-11-02 13 → 2026-12-05 17（+4）
 
 
 ---

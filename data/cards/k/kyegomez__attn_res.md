@@ -1,6 +1,6 @@
 # kyegomez/attn_res
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-03-16 · [GitHub](https://github.com/kyegomez/attn_res) · [官网](https://discord.gg/EamjgSaEQf) · 个人维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-03-16 · [GitHub](https://github.com/kyegomez/attn_res) · [官网](https://discord.gg/EamjgSaEQf) · 个人维护
 
 **Attention Residuals 论文的非官方 PyTorch 单文件实现，供研究使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/attn_res 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-01 43 → 2026-12-04 43（+0）
+2026-11-02 43 → 2026-12-05 44（+1）
 
 
 ---

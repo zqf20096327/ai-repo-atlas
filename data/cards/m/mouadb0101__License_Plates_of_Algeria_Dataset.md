@@ -41,6 +41,18 @@
 > L4: We collected an image and video dataset that we captured in the municipality of Draria in Algeria using a fixed came
 > L8: For the license plate recognition part, we collect the plates extracted during the detection in a Dataset. The latte
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mouadb0101/License_Plates_of_Algeria_Dataset 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-04 20 → 2026-12-05 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d60ef7219540` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Hugging Face 后训练团队公开的实习录用 take-home 挑战：要求在�
 ```mermaid
 xychart-beta
     title "huggingface/post-training-takehome 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-01 53 → 2026-12-04 53（+0）
+2026-11-02 53 → 2026-12-05 53（+0）
 
 
 ---

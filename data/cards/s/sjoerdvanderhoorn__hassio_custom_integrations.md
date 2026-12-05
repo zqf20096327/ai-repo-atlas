@@ -42,6 +42,18 @@
 > L21: Click **Add integration**, then **Create custom integration**. The agent prepares code, explains its actions and as
 > L37: Requires **Home Assistant 2026.11+**, an administrator account and an **OpenAI Platform API key**. New installation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sjoerdvanderhoorn/hassio_custom_integrations 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-04 9 → 2026-12-05 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `52e54579d3f2` · [字段定义](../../DATASET.md)*

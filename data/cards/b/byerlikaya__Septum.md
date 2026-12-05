@@ -41,6 +41,18 @@
 > L34: Septum applies several privacy regulations at once (17 built-in packs; the most restrictive rule wins) and keeps an
 > L52: docker compose -f docker-compose.standalone.yml up --build
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byerlikaya/Septum 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b5e8a9c25166` · [字段定义](../../DATASET.md)*

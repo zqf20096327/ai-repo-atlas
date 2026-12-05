@@ -1,10 +1,10 @@
 # spiceai/spiceai
 
-⭐ 3,142 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/spiceai/spiceai) · [官网](https://docs.spiceai.org) · 组织维护
+⭐ 3,147 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/spiceai/spiceai) · [官网](https://docs.spiceai.org) · 组织维护
 
-**为数据与 AI 应用提供加速 SQL 查询、搜索与 LLM 推理的运行时引擎**
+**为应用和 agent 提供加速 SQL 查询、搜索与 LLM 推理的运行时**
 
-Rust 编写的单二进制数据与 AI 引擎：通过 spicepod.yaml 声明 30+ 数据源连接，可对数据集做内存/磁盘加速与 CDC 实时刷新；提供 SQL 查询（HTTP/Arrow Flight/JDBC/ODBC）、向量与全文混合搜索，以及 OpenAI 兼容的 LLM 推理接口与 MCP server/gateway。面向构建数据驱动 AI 应用与 agent 的开发者，可作 sidecar、独立服务或分布式集群运行。本仓库包含 Apache-2.0 运行时 spiced 与 CLI；Spice.ai Cloud 与 Enterprise 为其上的可选托管/企业发行版。
+Rust 编写的开源运行时（spiced）与 CLI（spice），基于 Apache DataFusion/Arrow/Ballista/Iceberg 构建，以单个二进制分发。通过单一 SQL 端点与 OpenAI 兼容 API，对数据库、数仓、数据湖、流和 API 做联合查询、本地加速（Spice Cayenne）、向量/全文混合搜索、嵌入与 AI 推理，并内置 MCP 工具、memory、evals 与可观测性。可按 sidecar、单节点或集群部署，Windows 需 WSL 或 Docker。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Rust 编写的单二进制数据与 AI 引擎：通过 spicepod.yaml 声明 30+ 
 
 ## 能力要点
 
-- 30+ 数据连接器，支持本地加速与 PostgreSQL/MySQL/MongoDB 原生 CDC 复制
-- 同一引擎提供 SQL 查询、向量/全文/混合搜索与 LLM 推理
-- OpenAI 兼容 API、MCP server + gateway、NSQL 文本到 SQL
-- 支持 sidecar、独立服务与 Apache Ballista 分布式集群部署
+- 单一 SQL 端点联合查询数据库/数仓/数据湖/API 并本地加速
+- OpenAI 兼容 API 路由本地与托管模型，含 ai_if/ai_classify/ai_score 等 AI SQL 函数
+- vector_search 与 text_search 混合搜索加重排序，为 agent 提供数据依据
+- 支持 sidecar、单节点与多节点集群部署，提供多语言 SDK
 
 ## 适用场景
 
-- 为运营数据库添加实时分析副本而不增加生产负载
-- 为 AI 应用和 agent 提供统一的数据查询与推理接口
-- 对数据湖、数仓做联邦查询与本地加速
+- 为每个 agent 提供按需授权的联合 SQL 数据服务与亚秒级查询
+- 不做 ETL 跨多个数据源运行联邦查询并加速热点路径
+- 通过 CDC 分析副本对运营数据做近实时分析
+- 按租户用同一 Spicepod 标准化部署数据湖仓
 
 ## 场景标签
 
-`数据分析` `语义搜索` `推理引擎` · 领域:效率与自动化
+`RAG` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L16: **Spice** (Spice.ai Open Source) is a data and AI engine that brings your data to your application. Connect it to t
-> L40: - 🤖 **AI-native runtime** — OpenAI-compatible APIs, MCP server + gateway, LLM memory, NSQL text-to-SQL, multi-vecto
-> L55: 3. **OpenAI-Compatible APIs**: Hosted LLM gateway (OpenAI, Anthropic, xAI, Bedrock, Google Vertex AI, Databricks) a
+> L22: This repository contains Spice.ai Open Source: the Apache-2.0 runtime (`spiced`) and CLI (`spice`), a single Rust b
+> L24:  Spice.ai Open Source runtime architecture: a SQL Query API and an OpenAI-compatible API over query federation, acc
+> L84: - **AI router and SQL functions.** An OpenAI-compatible API that routes to local and hosted models, with AI SQL fun
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "spiceai/spiceai 星数(近 22 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 3100 --> 3166
-    line [3120, 3122, 3105, 3130, 3143, 3148, 3149, 3150, 3151, 3153, 3155, 3156, 3160, 3161, 3150, 3132, 3130, 3133, 3135, 3138, 3140, 3142]
+    line [3122, 3105, 3130, 3143, 3148, 3149, 3150, 3151, 3153, 3155, 3156, 3160, 3161, 3150, 3132, 3130, 3133, 3135, 3138, 3140, 3142, 3147]
 ```
 
-2026-11-01 3,120 → 2026-12-04 3,142（+22）
+2026-11-02 3,122 → 2026-12-05 3,147（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5a4c2e04d9cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e11da93339f4` · [字段定义](../../DATASET.md)*

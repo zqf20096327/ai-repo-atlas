@@ -43,13 +43,13 @@ Hugging Face Optimum 的 ONNX 扩展：支持将 Transformers、Diffusers、Timm
 
 ```mermaid
 xychart-beta
-    title "huggingface/optimum-onnx 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-04"]
+    title "huggingface/optimum-onnx 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-05"]
     y-axis "stars" 161 --> 167
-    line [162, 163, 165, 166]
+    line [162, 163, 165, 166, 166]
 ```
 
-2026-11-01 162 → 2026-12-04 166（+4）
+2026-11-02 162 → 2026-12-05 166（+4）
 
 
 ---

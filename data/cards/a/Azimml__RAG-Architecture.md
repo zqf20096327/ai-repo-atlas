@@ -1,6 +1,6 @@
 # Azimml/RAG-Architecture
 
-⭐ 10 · Python · 推送 2026-07-24 · [GitHub](https://github.com/Azimml/RAG-Architecture) · 个人维护
+⭐ 12 · Python · 推送 2026-07-24 · [GitHub](https://github.com/Azimml/RAG-Architecture) · 个人维护
 
 **多路数据融合的 RAG 聊天架构：仅凭检索上下文回答、低置信转人工**
 
@@ -40,6 +40,18 @@
 > L4: **multiple data routes** into one grounded, multilingual chat API. The
 > L6: assistant for a careers portal, served over a web widget and a Telegram bot,
 > L71: 5. **Grounded generation** — otherwise, retrieve context, build a constrained
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/RAG-Architecture 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-04 10 → 2026-12-05 12（+2）
 
 
 ---

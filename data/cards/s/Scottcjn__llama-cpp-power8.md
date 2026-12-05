@@ -1,6 +1,6 @@
 # Scottcjn/llama-cpp-power8
 
-⭐ 123 · C · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Scottcjn/llama-cpp-power8) · [官网](https://rustchain.org) · 个人维护
+⭐ 123 · C · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Scottcjn/llama-cpp-power8) · [官网](https://rustchain.org) · 个人维护
 
 **llama.cpp 的 IBM POWER8 优化补丁集：向量与缓存级提速推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/llama-cpp-power8 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05"]
     y-axis "stars" 122 --> 131
     line [130, 128, 126, 125, 124, 123, 123]
 ```
 
-2026-10-30 130 → 2026-12-04 123（-7）
+2026-10-31 130 → 2026-12-05 123（-7）
 
 
 ---

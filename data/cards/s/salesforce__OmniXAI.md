@@ -1,6 +1,6 @@
 # salesforce/OmniXAI
 
-⭐ 975 · Jupyter Notebook · BSD-3-Clause · 推送 2026-06-02 · [GitHub](https://github.com/salesforce/OmniXAI) · 组织维护
+⭐ 976 · Jupyter Notebook · BSD-3-Clause · 推送 2026-06-02 · [GitHub](https://github.com/salesforce/OmniXAI) · 组织维护
 
 **面向数据科学家的机器学习可解释性（XAI）Python 库**
 
@@ -47,12 +47,12 @@ OmniXAI 是 Salesforce 维护的可解释 AI Python 库，为数据科学家、M
 ```mermaid
 xychart-beta
     title "salesforce/OmniXAI 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-25", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-25", "2026-12-03", "2026-12-05"]
     y-axis "stars" 974 --> 977
-    line [975, 976, 975, 975]
+    line [975, 976, 975, 976]
 ```
 
-2026-11-01 975 → 2026-12-04 975（+0）
+2026-11-02 975 → 2026-12-05 976（+1）
 
 
 ---

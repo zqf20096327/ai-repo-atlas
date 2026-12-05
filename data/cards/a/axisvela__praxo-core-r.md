@@ -1,6 +1,6 @@
 # axisvela/praxo-core-r
 
-⭐ 4 · R · MIT · 推送 2026-12-01 · [GitHub](https://github.com/axisvela/praxo-core-r) · [官网](https://axisvela.github.io/praxo-core/languages/r/) · 组织维护
+⭐ 4 · R · MIT · 推送 2026-12-04 · [GitHub](https://github.com/axisvela/praxo-core-r) · [官网](https://axisvela.github.io/praxo-core/languages/r/) · 组织维护
 
 **R 语言的嵌入式 AI agent 框架，含工具与策略**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的 R 实现：以进程内 agent loop 形式嵌入应用，提供工
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-r 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-04 4（+1）
+2026-11-28 3 → 2026-12-05 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MaestroError/LarAgent
 
-⭐ 645 · PHP · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MaestroError/LarAgent) · [官网](https://laragent.ai/) · 组织维护
+⭐ 646 · PHP · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MaestroError/LarAgent) · [官网](https://laragent.ai/) · 组织维护
 
 **Laravel 项目的 AI Agent 开发框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MaestroError/LarAgent 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 643 --> 646
-    line [644, 645, 644, 645, 644, 645, 645]
+    title "MaestroError/LarAgent 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 643 --> 647
+    line [645, 644, 645, 644, 645, 646]
 ```
 
-2026-11-01 644 → 2026-12-04 645（+1）
+2026-11-02 645 → 2026-12-05 646（+1）
 
 
 ---

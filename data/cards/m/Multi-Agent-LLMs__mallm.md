@@ -1,6 +1,6 @@
 # Multi-Agent-LLMs/mallm
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/Multi-Agent-LLMs/mallm) · [官网](https://mallm.gipplab.org) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/Multi-Agent-LLMs/mallm) · [官网](https://mallm.gipplab.org) · 组织维护
 
 **多智能体 LLM 辩论实验框架：组合人格、讨论范式与决策协议跑实验**
 
@@ -46,12 +46,12 @@ EMNLP 2025 Demo 论文的 Python 框架，用于构建和运行多智能体 LLM 
 ```mermaid
 xychart-beta
     title "Multi-Agent-LLMs/mallm 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 67 --> 73
-    line [69, 68, 70, 71, 72, 72]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 67 --> 74
+    line [69, 68, 70, 71, 72, 73]
 ```
 
-2026-11-01 69 → 2026-12-04 72（+3）
+2026-11-02 69 → 2026-12-05 73（+4）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weaviate/structured-rag 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "weaviate/structured-rag 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 119 --> 122
-    line [120, 121]
+    line [120, 121, 121]
 ```
 
-2026-11-01 120 → 2026-12-04 121（+1）
+2026-11-02 120 → 2026-12-05 121（+1）
 
 
 ---

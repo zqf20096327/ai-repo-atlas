@@ -1,6 +1,6 @@
 # petrobras/GeoSlicer
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/petrobras/GeoSlicer) · [官网](https://www.ltrace.com.br/geoslicer) · 组织维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/petrobras/GeoSlicer) · [官网](https://www.ltrace.com.br/geoslicer) · 组织维护
 
 **数字岩石图像分析平台：供地球科学家做 CT/薄片/钻孔成像分析**
 
@@ -45,12 +45,12 @@ GeoSlicer 是面向数字岩石可视化与图像处理的开源软件平台，�
 ```mermaid
 xychart-beta
     title "petrobras/GeoSlicer 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 97 --> 101
-    line [98, 99, 100, 100]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 97 --> 102
+    line [98, 99, 100, 101]
 ```
 
-2026-11-01 98 → 2026-12-04 100（+2）
+2026-11-02 98 → 2026-12-05 101（+3）
 
 
 ---

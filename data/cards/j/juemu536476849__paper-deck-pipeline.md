@@ -42,6 +42,18 @@
 > L14: 2. **检索文献**——多库检索、筛年份和分区、下 PDF、导进 Zotero
 > L18: 6. **出 PPT**——按你的模板出可编辑汇报稿
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "juemu536476849/paper-deck-pipeline 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-04 6 → 2026-12-05 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e4b76861868a` · [字段定义](../../DATASET.md)*

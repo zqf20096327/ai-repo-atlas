@@ -1,6 +1,6 @@
 # pavelveter/AGENTS.md
 
-⭐ 95 · Shell · MIT · 推送 2026-11-20 · [GitHub](https://github.com/pavelveter/AGENTS.md) · 个人维护
+⭐ 96 · Shell · MIT · 推送 2026-11-20 · [GitHub](https://github.com/pavelveter/AGENTS.md) · 个人维护
 
 **为 AI 编码代理提供工程化规则与工作流模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pavelveter/AGENTS.md 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-04"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-28", "2026-12-05"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-11-28 95 → 2026-12-04 95（+0）
+2026-11-28 95 → 2026-12-05 96（+1）
 
 
 ---

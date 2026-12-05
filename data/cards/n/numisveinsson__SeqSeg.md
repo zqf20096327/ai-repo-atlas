@@ -1,6 +1,6 @@
 # numisveinsson/SeqSeg
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/numisveinsson/SeqSeg) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/numisveinsson/SeqSeg) · 个人维护
 
 **从 1–2 个种子点自动分割追踪 CT/MR 血管的深度学习工具**
 
@@ -46,12 +46,12 @@ SeqSeg 对 CT 和 MR 三维医学图像中的血管做顺序分割与追踪：�
 ```mermaid
 xychart-beta
     title "numisveinsson/SeqSeg 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-01 26 → 2026-12-04 27（+1）
+2026-11-02 26 → 2026-12-05 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0xdea/oneiromancer
 
-⭐ 150 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/0xdea/oneiromancer) · [官网](https://ollama.com) · 个人维护
+⭐ 151 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/0xdea/oneiromancer) · [官网](https://ollama.com) · 个人维护
 
 **逆向工程助手：用本地微调 LLM 分析 Hex-Rays 伪代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xdea/oneiromancer 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 145 --> 151
-    line [146, 147, 148, 150, 150]
+    x-axis ["2026-11-02", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 145 --> 152
+    line [146, 147, 148, 150, 151]
 ```
 
-2026-11-01 146 → 2026-12-04 150（+4）
+2026-11-02 146 → 2026-12-05 151（+5）
 
 
 ---

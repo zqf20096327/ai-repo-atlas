@@ -1,6 +1,6 @@
 # Hyde-and-Larkin/product-marketing-toolkit
 
-⭐ 3 · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Hyde-and-Larkin/product-marketing-toolkit) · [官网](https://hydelarkin.com) · 组织维护
+⭐ 4 · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Hyde-and-Larkin/product-marketing-toolkit) · [官网](https://hydelarkin.com) · 组织维护
 
 **面向产品营销人员的 AI agent 技能包，覆盖定位与上市评审**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hyde-and-Larkin/product-marketing-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-12-04 3（+0）
+2026-11-27 3 → 2026-12-05 4（+1）
 
 
 ---

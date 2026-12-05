@@ -1,6 +1,6 @@
 # DamienDrash/ferris-idea
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/DamienDrash/ferris-idea) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/DamienDrash/ferris-idea) · [官网](https://damiendrash.github.io/ferris-idea/) · 个人维护
 
 **Rust 原生 IDE：400+ 操作即 MCP 工具，供自带 AI 代理调用**
 
@@ -40,6 +40,18 @@
 > L40: Ferris IDEA is a desktop IDE written in Rust: editor, code insight through language servers,
 > L42: **IDE AI harness**: more than 400 of its operations are typed MCP tools, so an agent you bring can
 > L47: of it. One human project owner decides scope and approvals, and its functional target is the scope of IntelliJ IDEA
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DamienDrash/ferris-idea 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

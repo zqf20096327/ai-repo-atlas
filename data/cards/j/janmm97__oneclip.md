@@ -1,6 +1,6 @@
 # janmm97/oneclip
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/janmm97/oneclip) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/janmm97/oneclip) · 个人维护
 
 **本地运行的 AI 视频剪辑 CLI：从长视频找出高光并生成竖屏短视频**
 
@@ -46,12 +46,12 @@ OneClip 是在本地运行的 AI 视频剪辑工具：输入长视频或播客�
 ```mermaid
 xychart-beta
     title "janmm97/oneclip 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 7]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 4 --> 9
+    line [5, 7, 8]
 ```
 
-2026-11-30 5 → 2026-12-04 7（+2）
+2026-11-30 5 → 2026-12-05 8（+3）
 
 
 ---

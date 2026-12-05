@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yaroshevych/bypass 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-04"]
+    title "yaroshevych/bypass 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-05"]
     y-axis "stars" 23 --> 27
-    line [24, 26]
+    line [24, 26, 26]
 ```
 
-2026-11-29 24 → 2026-12-04 26（+2）
+2026-11-29 24 → 2026-12-05 26（+2）
 
 
 ---

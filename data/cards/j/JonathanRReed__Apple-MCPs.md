@@ -1,6 +1,6 @@
 # JonathanRReed/Apple-MCPs
 
-⭐ 39 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护
 
 **让 AI agent 经 MCP 操作 macOS 应用（邮件/日历/短信等）的服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JonathanRReed/Apple-MCPs 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04"]
+    title "JonathanRReed/Apple-MCPs 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-05"]
     y-axis "stars" 28 --> 40
-    line [33, 34, 29, 34, 35, 36, 37, 39, 39]
+    line [34, 29, 34, 35, 36, 37, 39, 39]
 ```
 
-2026-11-01 33 → 2026-12-04 39（+6）
+2026-11-02 34 → 2026-12-05 39（+5）
 
 
 ---

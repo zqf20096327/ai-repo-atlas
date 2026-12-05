@@ -1,6 +1,6 @@
 # thyeff/dsh-unity-mcp
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/thyeff/dsh-unity-mcp) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/thyeff/dsh-unity-mcp) · 个人维护 · 中文 README
 
 **DSH 插件：让 AI Agent 通过 MCP 直接操控 Unity 编辑器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thyeff/dsh-unity-mcp 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 15 --> 23
-    line [18, 16, 19, 20, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 15 --> 24
+    line [18, 16, 19, 20, 21, 22, 23]
 ```
 
-2026-11-01 18 → 2026-12-04 22（+4）
+2026-11-02 18 → 2026-12-05 23（+5）
 
 
 ---

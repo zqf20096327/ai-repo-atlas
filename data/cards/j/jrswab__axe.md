@@ -1,10 +1,10 @@
 # jrswab/axe
 
-⭐ 915 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
+⭐ 915 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
 
-**用 TOML 定义并运行单一职责 LLM agent 的 CLI 工具**
+**用 TOML 定义并在 CLI 运行单一用途 AI agent 的工具**
 
-以 Unix 组合工具思路运行的 agent 执行器：每个 agent 用 TOML 文件定义系统提示、模型、技能文件、工作目录与持久记忆，通过命令行调用，可从 stdin 管道、git hooks、cron 或 CI 触发。支持子 agent 委派（深度限制与并行）、记忆垃圾回收、token 预算、SSRF 防护与 MCP 工具接入。定位为执行器而非调度器，无守护进程与 GUI；源码构建需 Go 1.26.11+，也可用预编译二进制或 Docker 镜像。
+以二进制形式运行由 TOML 文件定义的 LLM agent，每个 agent 有独立的系统提示、模型选择、技能文件、工作目录与持久记忆，可通过 LLM tool use 委派子 agent。不自带调度器，设计为与 cron、git hooks、管道等 Unix 工具组合使用；支持 stdin 输入、JSON 结构化输出、token 预算、MCP 外部工具接入。安装提供预编译二进制（Linux/macOS/Windows）、go install 与源码构建，需 Go 1.26.11+。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- TOML 声明式 agent 配置，支持 stdin 管道输入（git diff | axe run）
-- 子 agent 委派与并行执行、持久化 markdown 记忆及 LLM 辅助垃圾回收
-- 内置沙箱化文件操作、shell 执行、URL 抓取与 web 搜索工具，支持 MCP 服务器
-- token 预算、重试退避、dry-run 与 JSON 结构化输出
+- TOML 声明式 agent 配置，可版本控制
+- 多 provider 支持：Anthropic、OpenAI、Ollama、OpenCode、AWS Bedrock
+- 子 agent 委派与持久记忆（带 LLM 辅助的 GC）
+- 支持 MCP 工具、stdin 管道与 token 预算
 
 ## 适用场景
 
-- 在 CI 或 git hooks 中自动执行代码审查与提交信息生成
-- 用 cron 定时触发日志分析等一次性 agent 任务
-- 通过管道把命令行输出直接交给 agent 处理
-- 需要版本控制的声明式 agent 定义并接入 MCP 工具的团队
+- 在 git hooks 或 cron 中触发代码审查/提交信息生成等单一任务 agent
+- 用管道把 git diff、日志文件直接喂给 agent 处理
+- 将多个小型 agent 组合成处理链
+- 在 Docker 隔离容器中运行 agent
 
 ## 场景标签
 
-`代码审查` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: Axe treats LLM agents the same way Unix treats programs. Each agent does one thing well. You define it in a TOML fi
+> L5: A CLI tool for managing and running LLM-powered agents.
 > L15: Axe orchestrates LLM-powered agents defined via TOML configuration files. Each agent has its own system prompt, mod
 > L17: Axe is the executor, not the scheduler. It is designed to be composed with standard Unix tools — cron, git hooks, p
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "jrswab/axe 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05"]
     y-axis "stars" 897 --> 916
     line [910, 898, 909, 910, 911, 912, 913, 914, 915, 915]
 ```
 
-2026-11-01 910 → 2026-12-04 915（+5）
+2026-11-02 910 → 2026-12-05 915（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `ca617a25e3ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `087a43df9ee2` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ AMS 是一个以 SKILL.md 与参考文档形式安装的 Agent Skill，不含可
 > L8: AMS is an installable Agent Skill for coordinating coding and research agents. It helps a supervisor decide whether 
 > L36: AMS guides decisions. The host still controls permissions, isolation, and tool availability. Installing the skill d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KhanUzeb/agent-management-science 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `e71ddd0def15` · [字段定义](../../DATASET.md)*

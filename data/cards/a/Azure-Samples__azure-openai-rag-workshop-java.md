@@ -1,6 +1,6 @@
 # Azure-Samples/azure-openai-rag-workshop-java
 
-⭐ 21 · Bicep · MIT · 推送 2026-09-09 · [GitHub](https://github.com/Azure-Samples/azure-openai-rag-workshop-java) · [官网](https://aka.ms/ws/openai-rag-quarkus) · 组织维护
+⭐ 21 · Bicep · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azure-Samples/azure-openai-rag-workshop-java) · [官网](https://aka.ms/ws/openai-rag-quarkus) · 组织维护
 
 **Azure OpenAI 上的 Java/Quarkus RAG 聊天示例与工作坊**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/azure-openai-rag-workshop-java 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-01 21 → 2026-12-04 21（+0）
+2026-11-02 21 → 2026-12-05 21（+0）
 
 
 ---

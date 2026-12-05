@@ -1,6 +1,6 @@
 # Scottcjn/bottube-feverdream
 
-⭐ 14 · POV-Ray SDL · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/Scottcjn/bottube-feverdream) · [官网](https://bottube.ai) · 组织维护
+⭐ 13 · POV-Ray SDL · AGPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/Scottcjn/bottube-feverdream) · [官网](https://bottube.ai) · 组织维护
 
 **为 BoTTube 内容供给的提示词到复古 CGI 渲染工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/bottube-feverdream 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-08", "2026-12-05"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-08 14 → 2026-12-04 14（+0）
+2026-11-08 14 → 2026-12-05 13（-1）
 
 
 ---

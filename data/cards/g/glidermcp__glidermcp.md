@@ -1,6 +1,6 @@
 # glidermcp/glidermcp
 
-⭐ 18 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
+⭐ 18 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
 
 **面向编码 agent 的本地 C#/.NET 代码分析 MCP 工具集**
 
@@ -45,12 +45,12 @@ GliderMCP 是一组通过 MCP 协议接入编码 agent 的本地代码工具：G
 ```mermaid
 xychart-beta
     title "glidermcp/glidermcp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # reeves403/uncensored-fp8
 
-⭐ 66 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/reeves403/uncensored-fp8) · [官网](https://bamalsolutionsllc.com/dl-center.php?item=uncensored-fp8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 便携版本地模型运行环境：免编译运行 GGUF/FP8 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

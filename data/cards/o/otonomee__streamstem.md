@@ -1,6 +1,6 @@
 # otonomee/streamstem
 
-⭐ 40 · Python · 推送 2025-12-08 · [GitHub](https://github.com/otonomee/streamstem) · [官网](http://www.streamstem.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网页应用：从 YouTube/Spotify 歌曲分离出人声、鼓等人声/伴奏分轨**
 

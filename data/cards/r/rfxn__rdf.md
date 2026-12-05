@@ -45,12 +45,12 @@ RDF 是面向 AI 编程 agent（Claude Code、Codex、Antigravity CLI、Gemini C
 ```mermaid
 xychart-beta
     title "rfxn/rdf 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-01 20 → 2026-12-04 20（+0）
+2026-11-02 20 → 2026-12-05 20（+0）
 
 
 ---

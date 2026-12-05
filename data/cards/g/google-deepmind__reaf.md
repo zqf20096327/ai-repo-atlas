@@ -1,6 +1,6 @@
 # google-deepmind/reaf
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/google-deepmind/reaf) · [官网](https://reaf.readthedocs.io) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/reaf) · [官网](https://reaf.readthedocs.io) · 组织维护
 
 **机器人环境编写框架：简化创建符合 GDM 接口的环境**
 
@@ -45,13 +45,13 @@ Google DeepMind 开源的机器人环境编写框架，用于简化创建符合 
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/reaf 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-29", "2026-12-04"]
+    title "google-deepmind/reaf 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-29", "2026-12-04", "2026-12-05"]
     y-axis "stars" 15 --> 24
-    line [18, 16, 18, 19, 20, 21, 22, 23]
+    line [18, 16, 18, 19, 20, 21, 22, 23, 23]
 ```
 
-2026-11-01 18 → 2026-12-04 23（+5）
+2026-11-02 18 → 2026-12-05 23（+5）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weimingwill/awesome-federated-learning 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-22", "2026-11-11", "2026-12-04"]
+    title "weimingwill/awesome-federated-learning 星数(近 5 点)"
+    x-axis ["2026-10-18", "2026-10-22", "2026-11-11", "2026-12-04", "2026-12-05"]
     y-axis "stars" 736 --> 739
-    line [738, 737, 738, 737]
+    line [738, 737, 738, 737, 737]
 ```
 
-2026-10-18 738 → 2026-12-04 737（-1）
+2026-10-18 738 → 2026-12-05 737（-1）
 
 
 ---

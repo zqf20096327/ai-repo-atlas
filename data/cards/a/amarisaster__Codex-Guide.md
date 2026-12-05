@@ -1,6 +1,6 @@
 # amarisaster/Codex-Guide
 
-⭐ 11 · 推送 2026-02-08 · [GitHub](https://github.com/amarisaster/Codex-Guide) · 个人维护
+⭐ 11 · 推送 2026-12-04 · [GitHub](https://github.com/amarisaster/Codex-Guide) · 个人维护
 
 **面向新手的 Codex CLI 安装配置与基础工具教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amarisaster/Codex-Guide 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-01 11 → 2026-12-04 11（+0）
+2026-11-02 11 → 2026-12-05 11（+0）
 
 
 ---

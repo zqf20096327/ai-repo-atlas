@@ -41,6 +41,18 @@ CoML（前身为 MLCopilot）是一个面向数据科学家与机器学习开发
 > L28: 1. `%coml <task>` to prompt CoML to write a cell for your task.
 > L36: * Currently, CoML only supports Jupyter Lab and classical Jupyter notebook (nbclassic, and only on Linux platforms)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/CoML 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 99 --> 101
+    line [100, 100]
+```
+
+2026-12-04 100 → 2026-12-05 100（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8d8d4e0aa4e0` · [字段定义](../../DATASET.md)*

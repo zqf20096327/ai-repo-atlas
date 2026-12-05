@@ -1,6 +1,6 @@
 # zakariaf/ReactNative-Skills
 
-⭐ 15 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/zakariaf/ReactNative-Skills) · [官网](https://zakaria.dev/ReactNative-Skills/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/zakariaf/ReactNative-Skills) · [官网](https://zakaria.dev/ReactNative-Skills/) · 个人维护
 
 **面向 AI 编程 agent 的 React Native/Expo 工程技能库（79 个自带校验器）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zakariaf/ReactNative-Skills 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 10 --> 16
-    line [12, 11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 10 --> 17
+    line [12, 11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-01 12 → 2026-12-04 15（+3）
+2026-11-02 12 → 2026-12-05 16（+4）
 
 
 ---

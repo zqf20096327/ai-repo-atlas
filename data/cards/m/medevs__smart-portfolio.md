@@ -1,6 +1,6 @@
 # medevs/smart-portfolio
 
-⭐ 46 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/medevs/smart-portfolio) · [官网](https://medevsmaker.vercel.app) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/medevs/smart-portfolio) · [官网](https://medevsmaker.vercel.app) · 个人维护
 
 **可漫游 3D 农场作品集网站，附带可选知识库问答 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "medevs/smart-portfolio 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-01 45 → 2026-12-04 46（+1）
+2026-11-02 45 → 2026-12-05 46（+1）
 
 
 ---

@@ -46,12 +46,12 @@ dbMAP 是一个机器学习框架，通过快速近似 Laplace-Beltrami 算子�
 ```mermaid
 xychart-beta
     title "davisidarta/dbMAP 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-01 48 → 2026-12-04 48（+0）
+2026-11-02 48 → 2026-12-05 48（+0）
 
 
 ---

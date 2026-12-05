@@ -1,6 +1,6 @@
 # simoneiacomino/xenolith
 
-⭐ 43 · C · MIT · 推送 2026-11-20 · [GitHub](https://github.com/simoneiacomino/xenolith) · 个人维护
+⭐ 43 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/simoneiacomino/xenolith) · 个人维护
 
 **面向 Intel 集成显卡的纯 C 本地 LLM 推理引擎**
 
@@ -46,12 +46,12 @@ Xenolith 是运行于 Linux 的纯 C 推理引擎，针对 Intel Xe 架构集成
 ```mermaid
 xychart-beta
     title "simoneiacomino/xenolith 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-30", "2026-12-05"]
     y-axis "stars" 33 --> 44
     line [34, 35, 36, 37, 38, 40, 41, 43, 43]
 ```
 
-2026-11-01 34 → 2026-12-04 43（+9）
+2026-11-02 34 → 2026-12-05 43（+9）
 
 
 ---

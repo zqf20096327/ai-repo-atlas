@@ -1,10 +1,10 @@
 # agent-sh/agentsys
 
-⭐ 1,031 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agent-sh/agentsys) · [官网](https://agent-sh.github.io/agentsys/) · 组织维护
+⭐ 1,032 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/agent-sh/agentsys) · [官网](https://agent-sh.github.io/agentsys/) · 组织维护
 
-**面向开发者的 AI agent 编排运行时：插件化自动化编码周边工作流**
+**AI agent 编排运行时：接管代码之外的开发流程**
 
-一个 AI agent 编排系统，由 11 个插件、5 个 agent、14 个 skill 组成，插件以独立仓库形式发布，本仓库作为 marketplace 与安装器统一分发。系统运行在 Claude Code、OpenCode、Codex CLI、Cursor、Kiro 五个平台上，提供 issue 队列处理（/foreman）、负面记忆持久化（/banthis）、agent 配置 lint（/agnix）、skill 创建等命令，pipeline 通过阶段门控约束 agent 步骤，状态跨会话持久。设计上检测类工作用 regex/AST 等确定性手段完成，LLM 调用保留给综合、规划与评审，输出按 HIGH/MEDIUM/LOW 确定性分级。
+面向 Claude Code、OpenCode、Codex CLI、Cursor、Kiro 五个平台的 agent 编排系统，提供 11 个插件、5 个 agent 与 14 个 skill，组合成带阶段门控的结构化流水线；状态跨会话持久化，检测阶段用 regex/AST/静态分析，判断阶段才调用 LLM，并按 HIGH/MEDIUM/LOW 分级输出结论。agentsys 本身是插件市场与安装器，插件以独立仓库分发。运行依赖 Node 22+、gh、git 等。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 11 插件/5 agent/14 skill 的插件化编排，marketplace 与 npm 安装器分发
-- pipeline 阶段门控与跨会话持久状态
-- 检测用 regex/AST 静态分析、LLM 仅用于判断环节，发现按三级确定性分级
-- agnix 提供 757 条规则的 agent 配置校验，输出 SARIF 供 CI 集成
+- 带阶段门控与持久状态的 agent 编排流水线
+- 确定性检测（regex/AST/静态分析）+ LLM 判断的分工设计
+- 757 条规则的 agent 配置校验器 agnix（支持多平台配置文件与 SARIF 输出）
+- /foreman 以 GitHub issue 为队列、无守护进程的多会话任务循环
 
 ## 适用场景
 
-- 让 agent 自动处理 GitHub issue 队列，从认领到合并落地
-- 为团队持久化'禁止此类行为'的 agent 修正规则
-- 在 CI 中 lint SKILL.md/CLAUDE.md 等 agent 配置文件
-- 跨 Claude Code/Codex/Cursor 等多平台统一安装技能插件
+- 让 agent 自动处理 GitHub issue 队列直到合并落地
+- 把用户的纠正固化为持久的禁止行为规则
+- 在 CI 中对 SKILL.md、hooks 等 agent 配置做 lint 校验
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A modular runtime and orchestration system for AI agents.
 > L32: AI models can write code. That's not the hard part anymore. The hard part is everything around it - branch manageme
-> L49: The system runs on Claude Code, OpenCode, Codex CLI, Cursor, and Kiro. Install via the marketplace or the npm insta
+> L45: An agent orchestration system - 11 plugins, 5 agents, and 14 skills that compose into structured pipelines for soft
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agent-sh/agentsys 星数(近 16 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1005 --> 1033
-    line [1010, 1011, 1007, 1012, 1014, 1016, 1017, 1018, 1019, 1018, 1019, 1022, 1023, 1024, 1029, 1031]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1005 --> 1034
+    line [1011, 1007, 1012, 1014, 1016, 1017, 1018, 1019, 1018, 1019, 1022, 1023, 1024, 1029, 1031, 1032]
 ```
 
-2026-11-01 1,010 → 2026-12-04 1,031（+21）
+2026-11-02 1,011 → 2026-12-05 1,032（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `0c91cefca4c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fc7b2cb12f13` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # usecastor/castor
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.github.io) · 个人维护
+⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.github.io) · 个人维护
 
 **让云端编码代理把杂活交给本地 GPU 模型执行的 MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "usecastor/castor 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-20", "2026-12-02", "2026-12-05"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-20 14 → 2026-12-04 15（+1）
+2026-11-20 14 → 2026-12-05 15（+1）
 
 
 ---

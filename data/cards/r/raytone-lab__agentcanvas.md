@@ -1,6 +1,6 @@
 # raytone-lab/agentcanvas
 
-⭐ 27 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/raytone-lab/agentcanvas) · 组织维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/raytone-lab/agentcanvas) · 组织维护 · 中文 README
 
 **可视化配置并导出 Agent 前端 React 工程的生成器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raytone-lab/agentcanvas 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-04"]
-    y-axis "stars" 18 --> 28
-    line [22, 19, 26, 27, 27]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-05"]
+    y-axis "stars" 18 --> 29
+    line [22, 19, 26, 27, 28]
 ```
 
-2026-11-01 22 → 2026-12-04 27（+5）
+2026-11-02 22 → 2026-12-05 28（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # imMamdouhaboammar/marketing-council-pack
 
-⭐ 10 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/imMamdouhaboammar/marketing-council-pack) · [官网](https://prepilot.cloud) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/imMamdouhaboammar/marketing-council-pack) · [官网](https://prepilot.cloud) · 个人维护
 
 **面向多 Agent 宿主的营销策略技能包：路由、诊断、证据把关**
 
@@ -41,6 +41,18 @@
 > L14: Marketing Council is a cross-agent marketing strategy plugin for ChatGPT, Codex, Claude Code, and compatible Agent 
 > L16: It uses three routing layers that should not be confused
 > L220: npx skills add imMamdouhaboammar/marketing-council-pack --all -y
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "imMamdouhaboammar/marketing-council-pack 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-04 10 → 2026-12-05 11（+1）
 
 
 ---

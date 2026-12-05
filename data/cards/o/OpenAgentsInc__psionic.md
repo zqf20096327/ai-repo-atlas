@@ -1,6 +1,6 @@
 # OpenAgentsInc/psionic
 
-⭐ 19 · C · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
+⭐ 19 · C · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
 
 **纯 Coax 语言实现的 ML 推理与训练引擎，支持 Metal/CUDA/CPU**
 
@@ -39,6 +39,18 @@ Psionic 以 Coax 语言实现的机器学习推理与训练引擎，覆盖张量
 
 > L3: **Psionic** — pure-Coax ML inference & training engine (Metal 4 / CUDA / CPU), Pylon compute-mesh protocols, local O
 > L16: - `psionic/` — Core tensor/autodiff/training/inference/serving/mesh/robotics Coax libraries (`lib/`), GPU kernels (
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenAgentsInc/psionic 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-04 19 → 2026-12-05 19（+0）
 
 
 ---

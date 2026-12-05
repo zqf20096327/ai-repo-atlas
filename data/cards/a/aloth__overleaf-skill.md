@@ -1,6 +1,6 @@
 # aloth/overleaf-skill
 
-⭐ 27 · Shell · MIT · 推送 2026-11-07 · [GitHub](https://github.com/aloth/overleaf-skill) · 个人维护
+⭐ 27 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aloth/overleaf-skill) · 个人维护
 
 **让 AI 助手管理 Overleaf LaTeX 项目的 Agent 技能与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aloth/overleaf-skill 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-05"]
     y-axis "stars" 22 --> 28
     line [24, 23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-01 24 → 2026-12-04 27（+3）
+2026-11-02 24 → 2026-12-05 27（+3）
 
 
 ---

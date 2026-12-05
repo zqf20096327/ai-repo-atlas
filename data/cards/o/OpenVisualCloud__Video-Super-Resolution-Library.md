@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenVisualCloud/Video-Super-Resolution-Library 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 91 --> 94
     line [92, 93, 93]
 ```
 
-2026-11-01 92 → 2026-12-04 93（+1）
+2026-11-02 92 → 2026-12-05 93（+1）
 
 
 ---

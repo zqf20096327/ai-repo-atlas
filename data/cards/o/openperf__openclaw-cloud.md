@@ -1,6 +1,6 @@
 # openperf/openclaw-cloud
 
-⭐ 266 · TypeScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/openperf/openclaw-cloud) · [官网](https://mira-nontraditionary-nonfugitively.ngrok-free.dev) · 组织维护 · 中文 README
+⭐ 267 · TypeScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/openperf/openclaw-cloud) · [官网](https://mira-nontraditionary-nonfugitively.ngrok-free.dev) · 组织维护 · 中文 README
 
 **为 OpenClaw AI Agent 提供云端部署与统一管理的面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openperf/openclaw-cloud 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-16", "2026-12-05"]
     y-axis "stars" 265 --> 268
-    line [267, 266, 266]
+    line [267, 266, 267]
 ```
 
-2026-11-01 267 → 2026-12-04 266（-1）
+2026-11-02 267 → 2026-12-05 267（+0）
 
 
 ---

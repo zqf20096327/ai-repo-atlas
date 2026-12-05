@@ -1,6 +1,6 @@
 # artiz/kate-chat
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/artiz/kate-chat) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/artiz/kate-chat) · 个人维护
 
 **自托管通用聊天机器人平台：多 LLM 切换 + RAG + MCP**
 
@@ -48,12 +48,12 @@ Node.js/Rust 实现的通用聊天平台，可定制为自有聊天机器人。�
 ```mermaid
 xychart-beta
     title "artiz/kate-chat 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

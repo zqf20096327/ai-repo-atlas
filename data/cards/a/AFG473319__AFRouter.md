@@ -1,6 +1,6 @@
 # AFG473319/AFRouter
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AFG473319/AFRouter) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AFG473319/AFRouter) · 个人维护
 
 **自托管 AI 网关：为编程 CLI 统一路由 40+ 提供商**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AFG473319/AFRouter 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-11-13", "2026-12-04"]
-    y-axis "stars" 3 --> 11
-    line [4, 10, 10]
+    x-axis ["2026-10-18", "2026-11-13", "2026-12-05"]
+    y-axis "stars" 3 --> 12
+    line [4, 10, 11]
 ```
 
-2026-10-18 4 → 2026-12-04 10（+6）
+2026-10-18 4 → 2026-12-05 11（+7）
 
 
 ---

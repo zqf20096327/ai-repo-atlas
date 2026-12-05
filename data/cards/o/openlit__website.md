@@ -1,6 +1,6 @@
 # openlit/website
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openlit/website) · [官网](https://openlit.io/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/openlit/website) · [官网](https://openlit.io/) · 组织维护
 
 **OpenLIT 官网源码：面向开发者的 LLM 可观测平台营销站**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openlit/website 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

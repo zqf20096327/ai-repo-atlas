@@ -1,6 +1,6 @@
 # menachem-dadon/SmartiAI-Agent-for-Windows
 
-⭐ 119 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/menachem-dadon/SmartiAI-Agent-for-Windows) · 个人维护 · 中文 README
+⭐ 118 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/menachem-dadon/SmartiAI-Agent-for-Windows) · 个人维护 · 中文 README
 
 **面向 Windows 的本地优先桌面 AI agent，自动化操作系统**
 
@@ -46,12 +46,12 @@ SmartiAI 是运行于 Windows 的桌面 AI agent：通过规划-执行-验证的
 ```mermaid
 xychart-beta
     title "menachem-dadon/SmartiAI-Agent-for-Windows 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-05"]
     y-axis "stars" 116 --> 120
-    line [118, 119, 117, 118, 119, 118, 119, 119]
+    line [118, 119, 117, 118, 119, 118, 119, 118]
 ```
 
-2026-11-01 118 → 2026-12-04 119（+1）
+2026-11-02 118 → 2026-12-05 118（+0）
 
 
 ---

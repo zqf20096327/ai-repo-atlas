@@ -1,6 +1,6 @@
 # yakkomajuri/lynx
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yakkomajuri/lynx) · [官网](https://lynx.railcode.dev) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yakkomajuri/lynx) · [官网](https://lynx.railcode.dev) · 个人维护
 
 **完全本地运行、可自定义 UI 的开源 AI 工作区**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yakkomajuri/lynx 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 8 --> 19
-    line [9, 11, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 8 --> 20
+    line [9, 11, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-10 9 → 2026-12-04 18（+9）
+2026-11-10 9 → 2026-12-05 19（+10）
 
 
 ---

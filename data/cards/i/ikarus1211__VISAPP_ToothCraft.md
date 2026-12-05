@@ -1,6 +1,6 @@
 # ikarus1211/VISAPP_ToothCraft
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/ikarus1211/VISAPP_ToothCraft) · 组织维护
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/ikarus1211/VISAPP_ToothCraft) · 组织维护
 
 **基于扩散模型的 3D 牙冠补全方法（科研代码）**
 
@@ -46,12 +46,12 @@ ToothCraft 是基于符号距离函数（SDF）扩散模型的学习型 3D 牙�
 ```mermaid
 xychart-beta
     title "ikarus1211/VISAPP_ToothCraft 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 15 --> 22
-    line [16, 19, 20, 21, 21]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 15 --> 23
+    line [16, 19, 20, 21, 22]
 ```
 
-2026-11-01 16 → 2026-12-04 21（+5）
+2026-11-02 16 → 2026-12-05 22（+6）
 
 
 ---

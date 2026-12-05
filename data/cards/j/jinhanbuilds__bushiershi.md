@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jinhanbuilds/bushiershi 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "jinhanbuilds/bushiershi 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 52 --> 64
-    line [63, 53]
+    line [63, 53, 53]
 ```
 
-2026-11-01 63 → 2026-12-04 53（-10）
+2026-11-02 63 → 2026-12-05 53（-10）
 
 
 ---

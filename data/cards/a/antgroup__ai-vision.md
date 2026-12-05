@@ -1,6 +1,6 @@
 # antgroup/ai-vision
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/antgroup/ai-vision) · [官网](https://antgroup.github.io/ai-vision/) · 组织维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/antgroup/ai-vision) · [官网](https://antgroup.github.io/ai-vision/) · 组织维护 · 中文 README
 
 **给 AI agent 提供自托管观测与诊断的平台**
 
@@ -46,13 +46,13 @@ Ant AI Vision 是蚂蚁集团可观测团队与 OceanBase 联合开发的开源�
 
 ```mermaid
 xychart-beta
-    title "antgroup/ai-vision 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 30
-    line [5, 7, 24, 25, 26, 27, 28]
+    title "antgroup/ai-vision 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 31
+    line [5, 7, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-25 5 → 2026-12-04 28（+23）
+2026-11-25 5 → 2026-12-05 29（+24）
 
 
 ---

@@ -1,6 +1,6 @@
 # mirno-ehf/ue5-mcp
 
-⭐ 81 · C++ · MIT · 推送 2026-05-27 · [GitHub](https://github.com/mirno-ehf/ue5-mcp) · 组织维护
+⭐ 82 · C++ · MIT · 推送 2026-05-27 · [GitHub](https://github.com/mirno-ehf/ue5-mcp) · 组织维护
 
 **让 AI agent 读写 UE5 蓝图的 MCP 服务器插件**
 
@@ -45,12 +45,12 @@ Unreal Engine 5 编辑器插件，通过编辑器内本地 HTTP 服务器暴露�
 ```mermaid
 xychart-beta
     title "mirno-ehf/ue5-mcp 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-20", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 77 --> 82
-    line [78, 79, 80, 81, 81]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-20", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 77 --> 83
+    line [78, 79, 80, 81, 82]
 ```
 
-2026-11-01 78 → 2026-12-04 81（+3）
+2026-11-02 78 → 2026-12-05 82（+4）
 
 
 ---

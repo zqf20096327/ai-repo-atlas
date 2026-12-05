@@ -1,6 +1,6 @@
 # 1ch1n/mychatarchive
 
-⭐ 73 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/1ch1n/mychatarchive) · [官网](https://mychatarchive.com) · 个人维护
+⭐ 74 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/1ch1n/mychatarchive) · [官网](https://mychatarchive.com) · 个人维护
 
 **本地优先的 AI 对话存档库：导入导出记录并经 MCP 供 AI 工具检索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "1ch1n/mychatarchive 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 66 --> 74
-    line [69, 70, 67, 72, 73, 73]
+    title "1ch1n/mychatarchive 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 66 --> 75
+    line [70, 67, 72, 73, 74]
 ```
 
-2026-11-01 69 → 2026-12-04 73（+4）
+2026-11-02 70 → 2026-12-05 74（+4）
 
 
 ---

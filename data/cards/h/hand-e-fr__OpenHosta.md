@@ -45,12 +45,12 @@ OpenHosta 是一个 Python 库，将 LLM 集成为 Python 原生函数：开发�
 ```mermaid
 xychart-beta
     title "hand-e-fr/OpenHosta 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-01 33 → 2026-12-04 33（+0）
+2026-11-02 33 → 2026-12-05 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fengshenx/dsh-leader-agent
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fengshenx/dsh-leader-agent) · [官网](https://fengshenx.github.io/dsh-leader-agent/) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fengshenx/dsh-leader-agent) · [官网](https://fengshenx.github.io/dsh-leader-agent/) · 个人维护 · 中文 README
 
 **为 dsh 提供 Leader/worker 编排的插件：一人并行管理多个 agent 会话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fengshenx/dsh-leader-agent 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
+    title "fengshenx/dsh-leader-agent 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 22 --> 40
-    line [24, 23, 29, 33, 36, 37, 39]
+    line [24, 23, 29, 33, 36, 37, 39, 39]
 ```
 
-2026-11-20 24 → 2026-12-04 39（+15）
+2026-11-20 24 → 2026-12-05 39（+15）
 
 
 ---

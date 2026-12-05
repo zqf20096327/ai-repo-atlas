@@ -1,6 +1,6 @@
 # IndrajeetPatil/chatbot-template
 
-⭐ 10 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/IndrajeetPatil/chatbot-template) · [官网](https://www.indrapatil.com/chatbot-template/) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/IndrajeetPatil/chatbot-template) · [官网](https://www.indrapatil.com/chatbot-template/) · 个人维护
 
 **面向开发者的 LLM 聊天机器人全栈项目模板**
 
@@ -40,6 +40,18 @@
 > L6: A minimal full-stack chatbot with a React frontend and FastAPI backend,
 > L32: > This repository is a template for building your own chatbot; follow the
 > L67: See getting started for configuration and Docker,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IndrajeetPatil/chatbot-template 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
 
 
 ---

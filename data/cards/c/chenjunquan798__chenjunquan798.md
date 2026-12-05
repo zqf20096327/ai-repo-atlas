@@ -1,6 +1,6 @@
 # chenjunquan798/chenjunquan798
 
-⭐ 6 · Python · 推送 2026-12-03 · [GitHub](https://github.com/chenjunquan798/chenjunquan798) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **应用 AI / LLM 工程方向开发者的个人主页**
 

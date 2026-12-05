@@ -1,6 +1,6 @@
 # 441777523/gemini-local-master-hub
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
 
 **把 Gemini 网页版/桌面端接入本机 46 个工具的 Windows MCP 中控**
 
@@ -40,6 +40,18 @@
 
 > L14: **Gemini Local Master Hub（v1.4.0）** 通过一条**永久固定的公网 HTTPS 隧道（Cloudflare Named Tunnel）**，把全套本机开发工具链、双栈浏览器、Windows 桌面键鼠
 > L33:  - **异步派活**：把大型重构、复杂 Bug 修复或长耗时脚本一键派给本机 **`Antigravity (agy)`**（不写死任何模型，支持自由指定或 `standard`/`heavy` 分流）或官方 **`Gemini
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "441777523/gemini-local-master-hub 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-04 3 → 2026-12-05 6（+3）
 
 
 ---

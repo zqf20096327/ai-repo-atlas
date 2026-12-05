@@ -1,6 +1,6 @@
 # micl2e2/mcpc
 
-⭐ 37 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/micl2e2/mcpc) · 个人维护
+⭐ 38 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/micl2e2/mcpc) · 个人维护
 
 **面向 C 开发者的 MCP 协议 C23 SDK，构建原生服务器与客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "micl2e2/mcpc 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-02", "2026-12-05"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-12-02 37 → 2026-12-04 37（+0）
+2026-12-02 37 → 2026-12-05 38（+1）
 
 
 ---

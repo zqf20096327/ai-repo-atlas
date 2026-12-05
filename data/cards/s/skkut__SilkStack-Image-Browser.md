@@ -1,6 +1,6 @@
 # skkut/SilkStack-Image-Browser
 
-⭐ 36 · TypeScript · MPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/skkut/SilkStack-Image-Browser) · [官网](https://skkut.github.io/silkstack) · 个人维护
+⭐ 36 · TypeScript · MPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/skkut/SilkStack-Image-Browser) · [官网](https://skkut.github.io/silkstack) · 个人维护
 
 **本地浏览与整理 ComfyUI 等 AI 生成图片的桌面浏览器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skkut/SilkStack-Image-Browser 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-23", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-23", "2026-12-03", "2026-12-05"]
     y-axis "stars" 31 --> 37
     line [32, 34, 35, 36, 36]
 ```
 
-2026-11-01 32 → 2026-12-04 36（+4）
+2026-11-02 32 → 2026-12-05 36（+4）
 
 
 ---

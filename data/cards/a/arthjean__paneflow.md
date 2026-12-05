@@ -1,6 +1,6 @@
 # arthjean/paneflow
 
-⭐ 107 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/arthjean/paneflow) · [官网](https://paneflow.dev) · 个人维护
+⭐ 107 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/arthjean/paneflow) · [官网](https://paneflow.dev) · 个人维护
 
 **面向编码 agent 的原生终端复用器：并行运行与检视会话**
 
@@ -45,13 +45,13 @@ Rust 与 GPUI 编写的原生终端复用器，供人与其编码 agent 共同�
 
 ```mermaid
 xychart-beta
-    title "arthjean/paneflow 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04"]
+    title "arthjean/paneflow 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 99 --> 108
-    line [100, 103, 105, 107]
+    line [100, 103, 105, 107, 107]
 ```
 
-2026-11-23 100 → 2026-12-04 107（+7）
+2026-11-23 100 → 2026-12-05 107（+7）
 
 
 ---

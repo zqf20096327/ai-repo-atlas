@@ -47,12 +47,12 @@ Runcap 是面向 AI coding agent 的本地优先控制层：本地网关记录�
 ```mermaid
 xychart-beta
     title "kirder24-code/ai-agent-manager 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

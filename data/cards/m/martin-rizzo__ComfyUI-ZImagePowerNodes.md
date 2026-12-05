@@ -1,6 +1,6 @@
 # martin-rizzo/ComfyUI-ZImagePowerNodes
 
-⭐ 372 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/martin-rizzo/ComfyUI-ZImagePowerNodes) · 个人维护
+⭐ 371 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/martin-rizzo/ComfyUI-ZImagePowerNodes) · 个人维护
 
 **面向 Z-Image/Z-Image Turbo 模型的 ComfyUI 自定义节点集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "martin-rizzo/ComfyUI-ZImagePowerNodes 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-05"]
     y-axis "stars" 366 --> 373
-    line [368, 369, 367, 368, 369, 370, 371, 372, 372]
+    line [368, 369, 367, 368, 369, 370, 371, 372, 371]
 ```
 
-2026-11-01 368 → 2026-12-04 372（+4）
+2026-11-02 368 → 2026-12-05 371（+3）
 
 
 ---

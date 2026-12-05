@@ -1,10 +1,10 @@
 # Dokploy/dokploy
 
-⭐ 38,870 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Dokploy/dokploy) · [官网](https://dokploy.com/) · 组织维护
+⭐ 38,894 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Dokploy/dokploy) · [官网](https://dokploy.com/) · 组织维护
 
-**自托管 PaaS：部署和管理应用与数据库**
+**自托管 PaaS：为团队与 AI Agent 部署应用、数据库和服务器**
 
-Dokploy 是可自托管的平台即服务（PaaS），用于简化应用与数据库的部署和管理。功能覆盖多语言应用部署（Node.js、PHP、Python、Go、Ruby 等）、多种数据库（MySQL、PostgreSQL、MongoDB、MariaDB、libsql、Redis）的创建管理、数据库自动备份到外部存储、Docker Compose 原生支持、基于 Docker Swarm 的多节点集群、600+ 一键部署模板、Traefik 路由集成、实时资源监控、日志与指标外发、CLI/API 管理、多服务器远程部署与部署通知。可在自有 VPS 上安装运行，另有 Dokploy Cloud 托管选项。
+免费自托管的平台即服务（PaaS），覆盖应用部署（Nixpacks/Buildpacks/Dockerfile/静态站）、Git 仓库自动部署、PR 预览部署、一键回滚、多数据库管理、备份到 S3、Docker Compose/Swarm 支持、Traefik 域名路由与 HTTPS、多服务器与多节点高可用、实时监控与日志外发。AI 相关功能包括：描述需求生成可部署配置的 AI 助手（可接入自有 AI provider），以及官方 MCP 服务器将 Dokploy API 暴露为工具供 Claude/Cursor/Codex 等 Agent 操作基础设施。安装为一条 VPS 脚本命令，另有托管云版本；SSO/SCIM/白标等属企业版功能。
 
 ## 筛选速览
 
@@ -26,38 +26,40 @@ Dokploy 是可自托管的平台即服务（PaaS），用于简化应用与数�
 
 ## 能力要点
 
-- 支持部署多语言应用并管理 6 种数据库
-- 基于 Docker Swarm 的多节点扩展与 Docker Compose 支持
-- 600+ 开源模板一键部署
-- 日志/指标外发至 Grafana、Datadog 等多种后端
+- 自托管部署 Node.js/PHP/Python/Go 等应用与 PostgreSQL/MySQL/MongoDB 等数据库
+- 官方 MCP 服务器将 API 暴露为工具，供 AI Agent 部署与运维基础设施
+- CLI/REST API/OpenAPI/TypeScript SDK 多方式管理，支持 headless 模式
+- AI 助手根据描述生成部署配置并分析日志，可接入自有 AI provider
 
 ## 适用场景
 
-- 在自有 VPS 上自托管应用部署平台
-- 一站式管理应用与数据库并自动备份
-- 用 Docker Swarm 扩展应用到多节点集群
+- 在自有 VPS 上托管网站、后端与数据库并自动部署
+- 让 Claude/Cursor 等 Agent 通过 MCP 工具代为运维部署平台
+- 按 PR 生成隔离预览环境并一键回滚
+- 多服务器/多节点场景下扩容与管理高可用应用
 
 ## 场景标签
 
- · 领域:DevOps/部署平台
+ · 领域:开发运维基础设施
 
 ## 证据(README 行号)
 
 > L10: Dokploy is a free, self-hostable Platform as a Service (PaaS) that simplifies the deployment and management of appl
-> L19: - **Docker Compose**: Native support for Docker Compose to manage complex applications.
+> L24: - **AI Assistant**: Describe what you want to run and get a ready-to-deploy setup, or let AI analyze your logs, usi
+> L39: - **Built for AI Agents**: Let agents like Claude, Cursor, or Codex deploy and operate your infrastructure through 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Dokploy/dokploy 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 37912 --> 38957
-    line [38158, 38172, 37999, 38300, 38395, 38418, 38450, 38484, 38505, 38531, 38555, 38571, 38596, 38617, 38625, 38636, 38644, 38662, 38712, 38731, 38745, 38765, 38783, 38803, 38840, 38870]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 37910 --> 38983
+    line [38172, 37999, 38300, 38395, 38418, 38450, 38484, 38505, 38531, 38555, 38571, 38596, 38617, 38625, 38636, 38644, 38662, 38712, 38731, 38745, 38765, 38783, 38803, 38840, 38870, 38894]
 ```
 
-2026-11-01 38,158 → 2026-12-04 38,870（+712）
+2026-11-02 38,172 → 2026-12-05 38,894（+722）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 low · 依据 README sha `490dca324479` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `137e7e158376` · [字段定义](../../DATASET.md)*

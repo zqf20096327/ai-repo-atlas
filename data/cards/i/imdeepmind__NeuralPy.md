@@ -46,12 +46,12 @@ NeuralPy 是一个纯 Python 编写的深度学习库，在 PyTorch 之上提供
 ```mermaid
 xychart-beta
     title "imdeepmind/NeuralPy 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-01 78 → 2026-12-04 78（+0）
+2026-11-02 78 → 2026-12-05 78（+0）
 
 
 ---

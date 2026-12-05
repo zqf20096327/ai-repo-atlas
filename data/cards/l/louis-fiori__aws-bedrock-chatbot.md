@@ -1,6 +1,6 @@
 # louis-fiori/aws-bedrock-chatbot
 
-⭐ 19 · HCL · GPL-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/louis-fiori/aws-bedrock-chatbot) · [官网](https://aws.plainenglish.io/deploying-your-own-chatgpt-on-aws-with-amazon-bedrock-and-open-webui-eb4ae62bfc74) · 个人维护
+⭐ 20 · HCL · GPL-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/louis-fiori/aws-bedrock-chatbot) · [官网](https://aws.plainenglish.io/deploying-your-own-chatgpt-on-aws-with-amazon-bedrock-and-open-webui-eb4ae62bfc74) · 个人维护
 
 **自托管生成式 AI 聊天助手：Terraform 一键部署 Bedrock 到 AWS**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "louis-fiori/aws-bedrock-chatbot 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-01 19 → 2026-12-04 19（+0）
+2026-11-02 19 → 2026-12-05 20（+1）
 
 
 ---

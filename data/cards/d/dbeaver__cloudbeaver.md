@@ -1,6 +1,6 @@
 # dbeaver/cloudbeaver
 
-⭐ 5,257 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
+⭐ 5,258 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
 
 **开源 Web 端云数据库管理平台，多库统一管理与 SQL 操作**
 
@@ -40,6 +40,18 @@
 > L9: Cloud Database Manager - Community Edition.
 > L10: CloudBeaver is a web server that provides a rich web interface. The server itself is a Java application, and the we
 > L39:  - Added Ollama support for running local AI models.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dbeaver/cloudbeaver 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 5256 --> 5259
+    line [5257, 5258]
+```
+
+2026-12-04 5,257 → 2026-12-05 5,258（+1）
 
 
 ---

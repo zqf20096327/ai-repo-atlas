@@ -1,6 +1,6 @@
 # EduNovaTeam/DeckRush
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/EduNovaTeam/DeckRush) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本机运行的课件速读工具：逐页 AI 讲解与页级问答**
 
@@ -11,7 +11,7 @@ DeckRush 是基于 Electron 的本地单用户桌面应用，打开 PDF、PPTX�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

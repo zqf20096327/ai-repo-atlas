@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wennington123/omni-token-optimizer 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-04"]
+    title "Wennington123/omni-token-optimizer 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 14 --> 19
-    line [15, 17, 18]
+    line [15, 17, 18, 18]
 ```
 
-2026-11-26 15 → 2026-12-04 18（+3）
+2026-11-26 15 → 2026-12-05 18（+3）
 
 
 ---

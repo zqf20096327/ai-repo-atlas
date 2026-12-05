@@ -1,6 +1,6 @@
 # BryceOB13/cutscene
 
-⭐ 5 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/BryceOB13/cutscene) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BryceOB13/cutscene) · 个人维护
 
 **供 AI 编码代理调用的非生成式视频剪辑 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@ cutscene 是面向编码代理的开源、非生成式视频与照片剪辑工�
 ```mermaid
 xychart-beta
     title "BryceOB13/cutscene 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-03 5 → 2026-12-04 5（+0）
+2026-12-03 5 → 2026-12-05 5（+0）
 
 
 ---

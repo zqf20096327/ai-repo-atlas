@@ -1,6 +1,6 @@
 # deusjin/subforge
 
-⭐ 102 · Rust · MIT · 推送 2026-09-02 · [GitHub](https://github.com/deusjin/subforge) · [官网](https://github.com/deusjin/subforge#readme) · 个人维护 · 中文 README
+⭐ 103 · Rust · MIT · 推送 2026-09-02 · [GitHub](https://github.com/deusjin/subforge) · [官网](https://github.com/deusjin/subforge#readme) · 个人维护 · 中文 README
 
 **Rust CLI：把视频字幕转写、翻译、质检与压制整合为可复现管线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deusjin/subforge 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-04"]
+    title "deusjin/subforge 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-05"]
     y-axis "stars" 101 --> 105
-    line [104, 103, 104, 103, 102, 102]
+    line [103, 104, 103, 102, 103]
 ```
 
-2026-11-01 104 → 2026-12-04 102（-2）
+2026-11-02 103 → 2026-12-05 103（+0）
 
 
 ---

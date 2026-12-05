@@ -1,6 +1,6 @@
 # henderson-01/Ollama-uninstall-guides
 
-⭐ 17 · Shell · MIT · 推送 2026-08-10 · [GitHub](https://github.com/henderson-01/Ollama-uninstall-guides) · 个人维护
+⭐ 18 · Shell · MIT · 推送 2026-08-10 · [GitHub](https://github.com/henderson-01/Ollama-uninstall-guides) · 个人维护
 
 **Ollama 卸载指南与脚本：覆盖 macOS/Windows/Linux 清理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "henderson-01/Ollama-uninstall-guides 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 13 --> 18
-    line [15, 14, 16, 17, 17]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 13 --> 19
+    line [15, 14, 16, 17, 18]
 ```
 
-2026-11-01 15 → 2026-12-04 17（+2）
+2026-11-02 15 → 2026-12-05 18（+3）
 
 
 ---

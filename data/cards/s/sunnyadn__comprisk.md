@@ -1,6 +1,6 @@
 # sunnyadn/comprisk
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/sunnyadn/comprisk) · [官网](https://sunnyadn.github.io/comprisk/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sunnyadn/comprisk) · [官网](https://sunnyadn.github.io/comprisk/) · 个人维护
 
 **面向应用研究者的纯 Python 竞争风险生存分析工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sunnyadn/comprisk 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

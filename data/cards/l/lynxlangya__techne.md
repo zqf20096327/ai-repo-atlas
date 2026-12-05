@@ -1,6 +1,6 @@
 # lynxlangya/techne
 
-⭐ 106 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/lynxlangya/techne) · [官网](https://techne.wangyun.fan) · 个人维护 · 中文 README
+⭐ 105 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/lynxlangya/techne) · [官网](https://techne.wangyun.fan) · 个人维护 · 中文 README
 
 **面向 AI 编码 agent 的强制式技能库，锚定工作于证据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lynxlangya/techne 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 105 --> 107
-    line [106, 106]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 104 --> 107
+    line [106, 105]
 ```
 
-2026-11-01 106 → 2026-12-04 106（+0）
+2026-11-02 106 → 2026-12-05 105（-1）
 
 
 ---

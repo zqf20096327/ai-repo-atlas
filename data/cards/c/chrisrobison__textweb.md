@@ -1,6 +1,6 @@
 # chrisrobison/textweb
 
-⭐ 104 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/chrisrobison/textweb) · [官网](https://textweb.net) · 个人维护
+⭐ 104 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chrisrobison/textweb) · [官网](https://textweb.net) · 个人维护
 
 **为 AI agent 渲染网页文本网格的工具，无需截图与视觉模型**
 
@@ -46,12 +46,12 @@ TextWeb 将网页渲染为保留空间布局的结构化文本网格，交互元
 ```mermaid
 xychart-beta
     title "chrisrobison/textweb 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-15", "2026-12-05"]
     y-axis "stars" 102 --> 105
     line [103, 104, 104]
 ```
 
-2026-11-01 103 → 2026-12-04 104（+1）
+2026-11-02 103 → 2026-12-05 104（+1）
 
 
 ---

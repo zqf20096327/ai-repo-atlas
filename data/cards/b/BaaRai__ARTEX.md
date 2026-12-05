@@ -1,10 +1,10 @@
 # BaaRai/ARTEX
 
-⭐ 30,746 · Go · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/BaaRai/ARTEX) · 组织维护
+⭐ 32,172 · Go · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/BaaRai/ARTEX) · 组织维护
 
-**自托管多 Agent 自动渗透测试平台，产出带证据的发现**
+**自托管多 Agent 自主渗透测试平台，发现绑定证据**
 
-ARTEX 是一个自托管的 LLM 驱动渗透测试平台：规划器将目标分解为意图，工作 Agent 调用真实工具执行，结果写回资产图与探索图两张关联图谱，每条发现绑定捕获的 HTTP 请求/响应作为证据。自主行为受范围规则、人工审批门、argv 前缀规则与 token/轮次预算约束。以 Go 单二进制加内嵌 Next.js UI 交付，依赖 PostgreSQL，通过 Docker Compose 三命令部署；支持配置多个 LLM profile 的 worker 轮换与故障转移。
+LLM 驱动的自托管渗透测试平台：planner 将目标拆解为 intent，worker 调用真实工具执行并写回资产图与探索图两张关联图，发现可绑定捕获的请求/响应作为证据。提供 MITM 流量录制、浏览器扩展捕获、人工审批门、argv 前缀规则、scope/deny 门与 token/turn 预算等约束机制，含漏洞复测循环与报告导出。Go 单二进制内嵌 Next.js UI，依赖 PostgreSQL，Docker Compose 部署，兼容 Anthropic/OpenAI 端点与本地 Ollama。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ARTEX 是一个自托管的 LLM 驱动渗透测试平台：规划器将目标分
 
 ## 能力要点
 
-- 双图架构：资产图（目标知识）与探索图（测试进展）由 anchors 关联
-- 录流 MITM 代理与浏览器扩展捕获真实流量，发现可绑定请求/响应证据
-- 多 LLM worker 轮换：意图按 A/B 顺序分配到不同 provider，支持故障转移
-- 人工审批门、scope/deny 规则、retester 复测 agent 与报告导出
+- 双图架构：资产图与探索图通过 anchor 关联，形成审计链
+- MITM 代理与浏览器扩展捕获真实流量作为发现证据
+- 人工审批门、argv 前缀规则、scope/deny 门与预算控制
+- 多 provider worker 轮换与 failover 机制
 
 ## 适用场景
 
-- 对授权范围内的目标运行自动化渗透测试并留存证据链
-- 漏洞复测：用 retester agent 验证发现是否已修复
-- 自托管环境接入自有 Anthropic/OpenAI 兼容端点或本地 Ollama
+- 对授权目标执行自主渗透测试并保留可复核证据
+- 通过审批门与预算控制 Agent 的攻击行为
+- 对漏洞发现进行复测并自动更新状态
+- 多 LLM 端点间做 worker 轮换与故障切换
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ ARTEX 是一个自托管的 LLM 驱动渗透测试平台：规划器将目标分
 
 ## 证据(README 行号)
 
-> L7: Self-hosted multi-agent offensive security. A planner explores, workers run real tools,
 > L20: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
+> L21: a scanner: a planner splits a goal into intents, workers execute them with real tools, and the
 > L34: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "BaaRai/ARTEX 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 11841 --> 32464
-    line [13559, 14911, 16082, 17763, 20672, 22190, 23469, 24536, 25654, 27159, 29252, 30746]
+    title "BaaRai/ARTEX 星数(近 13 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 11698 --> 34033
+    line [13559, 14911, 16082, 17763, 20672, 22190, 23469, 24536, 25654, 27159, 29252, 30746, 32172]
 ```
 
-2026-11-21 13,559 → 2026-12-04 30,746（+17,187）
+2026-11-21 13,559 → 2026-12-05 32,172（+18,613）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `bd8055512d08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `371042a2816d` · [字段定义](../../DATASET.md)*

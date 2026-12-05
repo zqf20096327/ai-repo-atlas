@@ -1,6 +1,6 @@
 # facebookresearch/fairseq2
 
-⭐ 1,153 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/facebookresearch/fairseq2) · [官网](https://facebookresearch.github.io/fairseq2/) · 组织维护
+⭐ 1,154 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/facebookresearch/fairseq2) · [官网](https://facebookresearch.github.io/fairseq2/) · 组织维护
 
 **面向研究者的序列建模工具包：训练自定义内容生成模型**
 
@@ -45,13 +45,13 @@ FAIR 开源的序列建模工具包，是原 fairseq 的从零重写版本，供
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/fairseq2 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-21", "2026-12-04"]
+    title "facebookresearch/fairseq2 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-12-05"]
     y-axis "stars" 1152 --> 1155
-    line [1154, 1153, 1154, 1153, 1153]
+    line [1153, 1154, 1153, 1154]
 ```
 
-2026-11-01 1,154 → 2026-12-04 1,153（-1）
+2026-11-02 1,153 → 2026-12-05 1,154（+1）
 
 
 ---

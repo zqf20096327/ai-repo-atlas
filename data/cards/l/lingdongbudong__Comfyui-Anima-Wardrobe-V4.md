@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-Anima-Wardrobe-V4
 
-⭐ 61 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V4) · 个人维护 · 中文 README
+⭐ 63 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V4) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的动画风格提示词随机生成插件，按五级 NSFW 档位分控**
 
@@ -45,13 +45,13 @@ ComfyUI 自定义节点集，包含提示词随机生成、分级审查、拼接
 
 ```mermaid
 xychart-beta
-    title "lingdongbudong/Comfyui-Anima-Wardrobe-V4 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 34 --> 63
-    line [36, 42, 43, 45, 51, 53, 55, 56, 57, 59, 60, 61, 61]
+    title "lingdongbudong/Comfyui-Anima-Wardrobe-V4 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 40 --> 65
+    line [42, 43, 45, 51, 53, 55, 56, 57, 59, 60, 61, 63]
 ```
 
-2026-10-30 36 → 2026-12-04 61（+25）
+2026-10-31 42 → 2026-12-05 63（+21）
 
 
 ---

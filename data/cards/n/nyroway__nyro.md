@@ -1,6 +1,6 @@
 # nyroway/nyro
 
-⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/nyroway/nyro) · 组织维护 · 中文 README
+⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/nyroway/nyro) · 组织维护 · 中文 README
 
 **本地 AI 网关：让 Claude Code 等工具接入任意模型提供商**
 
@@ -45,12 +45,12 @@ Nyro 是运行在本地的 AI 网关，位于 AI 编程工具与模型提供商�
 ```mermaid
 xychart-beta
     title "nyroway/nyro 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-12-05"]
     y-axis "stars" 197 --> 201
     line [198, 199, 200, 200]
 ```
 
-2026-11-01 198 → 2026-12-04 200（+2）
+2026-11-02 198 → 2026-12-05 200（+2）
 
 
 ---

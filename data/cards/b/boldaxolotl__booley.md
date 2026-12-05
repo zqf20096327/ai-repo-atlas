@@ -1,6 +1,6 @@
 # boldaxolotl/booley
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/boldaxolotl/booley) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/boldaxolotl/booley) · 个人维护
 
 **让 Claude Code/Codex 在沙箱中执行 RTL 设计任务的开源 IDE**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "boldaxolotl/booley 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-04"]
+    title "boldaxolotl/booley 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-05"]
     y-axis "stars" 18 --> 29
-    line [22, 23, 19, 25, 26, 27, 28, 28]
+    line [23, 19, 25, 26, 27, 28, 28]
 ```
 
-2026-11-01 22 → 2026-12-04 28（+6）
+2026-11-02 23 → 2026-12-05 28（+5）
 
 
 ---

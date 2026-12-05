@@ -1,6 +1,6 @@
 # lanlan0811/Tianshu-Canvas
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lanlan0811/Tianshu-Canvas) · [官网](https://tianshu-canvas.lanaiw.top) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/lanlan0811/Tianshu-Canvas) · [官网](https://tianshu-canvas.lanaiw.top) · 个人维护 · 中文 README
 
 **天枢插件：AI 生成前端原型上画布，批注返修可落地**
 
@@ -41,6 +41,18 @@
 > L13: 天枢（Tianshu）插件：把**前端设计原型**写入一块可平移缩放的**无限画布**。
 > L46: AI 先打开画布、整理内容简报，使用相同文案和素材展示两个在构图、排版与叙事上不同的首屏。
 > L125: 2. 让天枢生成原型 HTML，并直接内联传给 `canvas_upsert_page`（只存放在 `.tianshu-canvas/pages/`，不会在工作区产生其他文件夹）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lanlan0811/Tianshu-Canvas 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-04 5 → 2026-12-05 5（+0）
 
 
 ---

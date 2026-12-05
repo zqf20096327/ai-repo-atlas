@@ -40,6 +40,18 @@
 > L3: > 一个给 Windows 清理磁盘空间的 WorkBuddy / AI Agent skill，核心特征是**删之前必须你点头，且只能删登记过的东西**。
 > L76: ### 不装 skill，只当普通脚本用
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "come1314/windows-disk-cleanup 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fe688a0cd03d` · [字段定义](../../DATASET.md)*

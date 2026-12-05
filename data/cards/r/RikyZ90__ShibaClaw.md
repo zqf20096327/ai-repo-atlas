@@ -1,6 +1,6 @@
 # RikyZ90/ShibaClaw
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/RikyZ90/ShibaClaw) · [官网](https://rikyz90.github.io/ShibaClaw/) · 个人维护 · 中文 README
+⭐ 84 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/RikyZ90/ShibaClaw) · [官网](https://rikyz90.github.io/ShibaClaw/) · 个人维护 · 中文 README
 
 **自托管个人 AI 助手：WebUI、记忆、工具、MCP 与自动化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RikyZ90/ShibaClaw 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-04"]
+    title "RikyZ90/ShibaClaw 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-04", "2026-12-05"]
     y-axis "stars" 81 --> 86
-    line [84, 85, 84, 82, 83, 84]
+    line [84, 85, 84, 82, 83, 84, 84]
 ```
 
-2026-11-01 84 → 2026-12-04 84（+0）
+2026-11-02 84 → 2026-12-05 84（+0）
 
 
 ---

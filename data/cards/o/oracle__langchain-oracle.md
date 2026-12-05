@@ -1,6 +1,6 @@
 # oracle/langchain-oracle
 
-⭐ 65 · Python · UPL-1.0 · 推送 2026-11-24 · [GitHub](https://github.com/oracle/langchain-oracle) · 组织维护
+⭐ 65 · Python · UPL-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/oracle/langchain-oracle) · 组织维护
 
 **Oracle 官方 LangChain/LangGraph 集成包：接入 OCI 生成式 AI 与 Oracle 向量检索**
 
@@ -45,12 +45,12 @@ Oracle 维护的官方集成仓库，提供 5 个包：langchain-oci（OCI Gener
 ```mermaid
 xychart-beta
     title "oracle/langchain-oracle 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-11-01 64 → 2026-12-04 65（+1）
+2026-11-02 64 → 2026-12-05 65（+1）
 
 
 ---

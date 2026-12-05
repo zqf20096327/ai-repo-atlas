@@ -1,6 +1,6 @@
 # shashankpandya/claude-code-freellmapi
 
-⭐ 28 · MIT · 推送 2026-08-17 · [GitHub](https://github.com/shashankpandya/claude-code-freellmapi) · 个人维护
+⭐ 31 · MIT · 推送 2026-08-17 · [GitHub](https://github.com/shashankpandya/claude-code-freellmapi) · 个人维护
 
 **让 Claude Code 经 FreeLLMAPI+LiteLLM 运行的配置指南仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shashankpandya/claude-code-freellmapi 星数(近 13 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 10 --> 29
-    line [11, 12, 13, 15, 16, 17, 18, 19, 18, 22, 25, 27, 28]
+    title "shashankpandya/claude-code-freellmapi 星数(近 14 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 33
+    line [11, 12, 13, 15, 16, 17, 18, 19, 18, 22, 25, 27, 28, 31]
 ```
 
-2026-11-10 11 → 2026-12-04 28（+17）
+2026-11-10 11 → 2026-12-05 31（+20）
 
 
 ---

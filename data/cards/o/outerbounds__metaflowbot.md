@@ -40,6 +40,18 @@ Metaflowbot 是一个 Slack 机器人，用于查询和监控 Metaflow 的历史
 > L1: # Metaflowbot - Slack Bot for your Metaflow flows!
 > L3: Metaflowbot makes it fun and easy to monitor your Metaflow runs, past and present. Imagine starting a training run t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "outerbounds/metaflowbot 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-04 29 → 2026-12-05 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b5645ea44724` · [字段定义](../../DATASET.md)*

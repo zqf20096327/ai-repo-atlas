@@ -1,6 +1,6 @@
 # nitzanpap/auto-tab-groups
 
-⭐ 64 · TypeScript · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/nitzanpap/auto-tab-groups) · [官网](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-groups/) · 个人维护
+⭐ 65 · TypeScript · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/nitzanpap/auto-tab-groups) · [官网](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-groups/) · 个人维护
 
 **按域名/规则自动分组浏览器标签页的跨浏览器扩展，含端侧 AI 建议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nitzanpap/auto-tab-groups 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 54 --> 65
-    line [57, 55, 58, 59, 60, 61, 62, 61, 62, 63, 64, 64]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 54 --> 66
+    line [57, 55, 58, 59, 60, 61, 62, 61, 62, 63, 64, 65]
 ```
 
-2026-11-01 57 → 2026-12-04 64（+7）
+2026-11-02 57 → 2026-12-05 65（+8）
 
 
 ---

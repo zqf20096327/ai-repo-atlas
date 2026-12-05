@@ -1,6 +1,6 @@
 # bpauli/gccli
 
-⭐ 33 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bpauli/gccli) · 个人维护
+⭐ 33 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bpauli/gccli) · 个人维护
 
 **面向 Garmin Connect 的命令行工具，附 AI 助手技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bpauli/gccli 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-22", "2026-12-05"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-01 31 → 2026-12-04 33（+2）
+2026-11-02 31 → 2026-12-05 33（+2）
 
 
 ---

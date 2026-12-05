@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aleksa-codes/astro-portfolio 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-12-04"]
-    y-axis "stars" 28 --> 31
-    line [30, 29, 29]
+    title "aleksa-codes/astro-portfolio 星数(近 2 点)"
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
 ```
 
-2026-11-01 30 → 2026-12-04 29（-1）
+2026-11-02 29 → 2026-12-05 29（+0）
 
 
 ---

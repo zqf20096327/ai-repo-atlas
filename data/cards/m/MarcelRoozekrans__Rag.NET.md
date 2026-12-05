@@ -1,6 +1,6 @@
 # MarcelRoozekrans/Rag.NET
 
-⭐ 25 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MarcelRoozekrans/Rag.NET) · [官网](https://marcelroozekrans.github.io/Rag.NET/) · 个人维护
+⭐ 25 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MarcelRoozekrans/Rag.NET) · [官网](https://marcelroozekrans.github.io/Rag.NET/) · 个人维护
 
 **.NET 开发者的模块化 RAG 流水线库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MarcelRoozekrans/Rag.NET 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05"]
     y-axis "stars" 11 --> 26
     line [12, 20, 21, 23, 24, 25, 25]
 ```
 
-2026-11-02 12 → 2026-12-04 25（+13）
+2026-11-02 12 → 2026-12-05 25（+13）
 
 
 ---

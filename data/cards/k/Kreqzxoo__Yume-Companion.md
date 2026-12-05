@@ -1,6 +1,6 @@
 # Kreqzxoo/Yume-Companion
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/Kreqzxoo/Yume-Companion) · [官网](https://kreqzxoo.github.io/Yume-Companion/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向消费者的本地 AI 陪伴应用（Windows/Android）**
 
@@ -11,7 +11,7 @@ Yume Companion 是一个运行在 Windows 与 Android 上的 AI 陪伴程序：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mob3net/mob3
 
-⭐ 22 · Go · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/mob3net/mob3) · [官网](https://mob3.net) · 个人维护
+⭐ 43 · Go · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/mob3net/mob3) · [官网](https://mob3.net) · 个人维护
 
 **面向 Vim 用户与 AI agent 的终端网页浏览器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mob3net/mob3 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 6 --> 23
-    line [7, 8, 9, 11, 22]
+    title "mob3net/mob3 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 46
+    line [7, 8, 9, 11, 22, 43]
 ```
 
-2026-11-14 7 → 2026-12-04 22（+15）
+2026-11-14 7 → 2026-12-05 43（+36）
 
 
 ---

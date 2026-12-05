@@ -1,6 +1,6 @@
 # ngxson/ggml-easy
 
-⭐ 49 · C++ · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ngxson/ggml-easy) · 个人维护
+⭐ 48 · C++ · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ngxson/ggml-easy) · 个人维护
 
 **简化 GGML 模型加载与执行的头文件库，支持 GPU 加速**
 
@@ -45,12 +45,12 @@ ggml-easy 是一个 header-only 的 C++ 库，封装 GGML（llama.cpp 所用的�
 ```mermaid
 xychart-beta
     title "ngxson/ggml-easy 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 47 --> 50
-    line [49, 48, 49, 49]
+    line [49, 48, 49, 48]
 ```
 
-2026-11-01 49 → 2026-12-04 49（+0）
+2026-11-02 49 → 2026-12-05 48（-1）
 
 
 ---

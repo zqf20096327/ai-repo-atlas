@@ -1,6 +1,6 @@
 # Kaouthia/ComfyUI-Docker
 
-⭐ 130 · Shell · 推送 2026-05-17 · [GitHub](https://github.com/Kaouthia/ComfyUI-Docker) · [官网](https://www.johnaldred.com/running-comfyui-in-docker-on-windows-or-linux/) · 个人维护
+⭐ 131 · Shell · 推送 2026-05-17 · [GitHub](https://github.com/Kaouthia/ComfyUI-Docker) · [官网](https://www.johnaldred.com/running-comfyui-in-docker-on-windows-or-linux/) · 个人维护
 
 **用 Docker Compose 运行 ComfyUI 的自托管部署配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kaouthia/ComfyUI-Docker 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-05"]
     y-axis "stars" 128 --> 132
-    line [130, 129, 131, 130, 130]
+    line [130, 129, 131, 130, 131]
 ```
 
-2026-11-01 130 → 2026-12-04 130（+0）
+2026-11-02 130 → 2026-12-05 131（+1）
 
 
 ---

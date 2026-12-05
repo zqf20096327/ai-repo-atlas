@@ -1,6 +1,6 @@
 # adsorgcn/chanlun-engine-skill
 
-⭐ 23 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/adsorgcn/chanlun-engine-skill) · [官网](https://ilang.app) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/adsorgcn/chanlun-engine-skill) · [官网](https://ilang.app) · 个人维护 · 中文 README
 
 **让 AI 助手对 A 股做缠论结构分析与买卖点判定的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adsorgcn/chanlun-engine-skill 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-05"]
     y-axis "stars" 18 --> 24
-    line [20, 19, 20, 21, 22, 23, 23]
+    line [20, 19, 20, 21, 22, 23, 22]
 ```
 
-2026-11-01 20 → 2026-12-04 23（+3）
+2026-11-02 20 → 2026-12-05 22（+2）
 
 
 ---

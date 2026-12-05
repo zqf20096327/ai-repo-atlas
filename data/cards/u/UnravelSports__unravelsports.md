@@ -1,6 +1,6 @@
 # UnravelSports/unravelsports
 
-⭐ 251 · Python · MPL-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/UnravelSports/unravelsports) · [官网](https://unravelsports.readthedocs.io) · 个人维护
+⭐ 252 · Python · MPL-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/UnravelSports/unravelsports) · [官网](https://unravelsports.readthedocs.io) · 个人维护
 
 **体育追踪数据分析 Python 库：数据转换、GNN 训练与足球战术指标计算**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UnravelSports/unravelsports 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 248 --> 252
-    line [250, 249, 250, 251, 250, 251, 251]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 248 --> 253
+    line [250, 249, 250, 251, 250, 251, 252]
 ```
 
-2026-11-01 250 → 2026-12-04 251（+1）
+2026-11-02 250 → 2026-12-05 252（+2）
 
 
 ---

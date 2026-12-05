@@ -1,6 +1,6 @@
 # lavine888/CourtCast-Showcase
 
-⭐ 3 · HTML · 推送 2026-10-19 · [GitHub](https://github.com/lavine888/CourtCast-Showcase) · [官网](https://lavine888.github.io/CourtCast-Showcase/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向篮球观众的 AI 比赛解说与决策分析展示页**
 

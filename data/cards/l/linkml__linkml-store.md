@@ -1,6 +1,6 @@
 # linkml/linkml-store
 
-⭐ 28 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/linkml/linkml-store) · [官网](https://linkml.io/linkml-store) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/linkml/linkml-store) · [官网](https://linkml.io/linkml-store) · 组织维护
 
 **多后端数据管理与集成平台，提供统一查询、索引与 RAG 能力**
 
@@ -46,13 +46,13 @@ LinkML 维护的数据管理抽象层，封装 DuckDB、MongoDB、Neo4j、Solr�
 
 ```mermaid
 xychart-beta
-    title "linkml/linkml-store 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "linkml/linkml-store 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-01 27 → 2026-12-04 28（+1）
+2026-11-02 27 → 2026-12-05 28（+1）
 
 
 ---

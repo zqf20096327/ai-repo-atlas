@@ -1,6 +1,6 @@
 # Hoyant-Su/Agentic-RL-A3
 
-⭐ 18 · Python · 推送 2026-10-12 · [GitHub](https://github.com/Hoyant-Su/Agentic-RL-A3) · 组织维护
+⭐ 17 · Python · 推送 2026-10-12 · [GitHub](https://github.com/Hoyant-Su/Agentic-RL-A3) · 组织维护
 
 **NeurIPS 2026 论文：CLI agent 的结构化动作信用分配强化学习方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hoyant-Su/Agentic-RL-A3 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 17 --> 21
-    line [19, 20, 19, 18, 18]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 16 --> 21
+    line [19, 20, 19, 18, 17]
 ```
 
-2026-11-01 19 → 2026-12-04 18（-1）
+2026-11-02 19 → 2026-12-05 17（-2）
 
 
 ---

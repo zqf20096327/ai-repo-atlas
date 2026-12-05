@@ -1,6 +1,6 @@
 # apicat/apicat
 
-⭐ 290 · Go · 推送 2026-12-03 · [GitHub](https://github.com/apicat/apicat) · [官网](https://apicat.ai) · 组织维护 · 中文 README
+⭐ 290 · Go · 推送 2026-12-04 · [GitHub](https://github.com/apicat/apicat) · [官网](https://apicat.ai) · 组织维护 · 中文 README
 
 **兼容 OpenAPI 的 API 文档管理工具，内置 LLM 生成能力**
 
@@ -44,12 +44,12 @@ ApiCat 是一个完全兼容 OpenAPI 规范的 API 文档管理工具，面向�
 ```mermaid
 xychart-beta
     title "apicat/apicat 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-05"]
     y-axis "stars" 288 --> 291
     line [289, 290, 289, 290, 290]
 ```
 
-2026-11-01 289 → 2026-12-04 290（+1）
+2026-11-02 289 → 2026-12-05 290（+1）
 
 
 ---

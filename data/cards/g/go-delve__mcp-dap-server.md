@@ -1,6 +1,6 @@
 # go-delve/mcp-dap-server
 
-⭐ 109 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/go-delve/mcp-dap-server) · 组织维护
+⭐ 110 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/go-delve/mcp-dap-server) · 组织维护
 
 **让 AI Agent 通过 MCP 调试运行中程序的 DAP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "go-delve/mcp-dap-server 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 104 --> 110
-    line [105, 106, 107, 108, 109, 109]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-18", "2026-12-05"]
+    y-axis "stars" 104 --> 111
+    line [105, 106, 107, 108, 109, 110]
 ```
 
-2026-11-01 105 → 2026-12-04 109（+4）
+2026-11-02 105 → 2026-12-05 110（+5）
 
 
 ---

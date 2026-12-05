@@ -1,6 +1,6 @@
 # SpenserCai/weixin-agent-sdk-rs
 
-⭐ 12 · Rust · MIT · 推送 2026-08-13 · [GitHub](https://github.com/SpenserCai/weixin-agent-sdk-rs) · [官网](https://crates.io/crates/weixin-agent) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-08-13 · [GitHub](https://github.com/SpenserCai/weixin-agent-sdk-rs) · [官网](https://crates.io/crates/weixin-agent) · 个人维护 · 中文 README
 
 **给开发者的微信 ClawBot 接入 Rust 协议层 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SpenserCai/weixin-agent-sdk-rs 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-01 10 → 2026-12-04 12（+2）
+2026-11-02 10 → 2026-12-05 13（+3）
 
 
 ---

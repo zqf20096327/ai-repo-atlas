@@ -1,6 +1,6 @@
 # microsoft/GitHub-Copilot-for-Azure
 
-⭐ 269 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/GitHub-Copilot-for-Azure) · 组织维护
+⭐ 270 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/GitHub-Copilot-for-Azure) · 组织维护
 
 **为 IDE 与 AI 编码客户端接入 Azure 技能的插件集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/GitHub-Copilot-for-Azure 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 258 --> 270
-    line [259, 262, 263, 264, 265, 266, 267, 269, 269]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 258 --> 271
+    line [259, 262, 263, 264, 265, 266, 267, 269, 270]
 ```
 
-2026-10-31 259 → 2026-12-04 269（+10）
+2026-11-01 259 → 2026-12-05 270（+11）
 
 
 ---

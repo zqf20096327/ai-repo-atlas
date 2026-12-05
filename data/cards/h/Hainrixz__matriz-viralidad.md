@@ -1,6 +1,6 @@
 # Hainrixz/matriz-viralidad
 
-⭐ 19 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/matriz-viralidad) · [官网](https://www.tododeia.com/community/matriz-viral) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/matriz-viralidad) · [官网](https://www.tododeia.com/community/matriz-viral) · 个人维护 · 中文 README
 
 **Claude Code 内容分析 agent：抓取公开短视频账号，生成病毒式传播矩阵与脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hainrixz/matriz-viralidad 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 10 --> 20
-    line [16, 11, 15, 17, 18, 19, 19]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 10 --> 21
+    line [16, 11, 15, 17, 18, 19, 20]
 ```
 
-2026-11-01 16 → 2026-12-04 19（+3）
+2026-11-02 16 → 2026-12-05 20（+4）
 
 
 ---

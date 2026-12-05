@@ -40,6 +40,18 @@
 > L3: **An AI Agent Skill (`SKILL.md`) that rewrites vague prompts into clear, executable specs without altering user inte
 > L14: Most prompt optimizers over-rewrite your request — adding unasked goals, changing technical names, or guessing miss
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gleasonzheng-jpg/prompt-enhancer 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `16c606941266` · [字段定义](../../DATASET.md)*

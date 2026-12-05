@@ -1,6 +1,6 @@
 # marella/modelregistry
 
-⭐ 24 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/marella/modelregistry) · [官网](https://modelregistry.io) · 个人维护
+⭐ 25 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/marella/modelregistry) · [官网](https://modelregistry.io) · 个人维护
 
 **开源 AI 模型的去中心化分发注册目录**
 
@@ -41,12 +41,12 @@ README 仅含项目名、一句使命陈述（去中心化开源 AI 模型的分
 ```mermaid
 xychart-beta
     title "marella/modelregistry 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 23 --> 26
-    line [24, 25, 24, 24]
+    line [24, 25, 24, 25]
 ```
 
-2026-11-01 24 → 2026-12-04 24（+0）
+2026-11-02 24 → 2026-12-05 25（+1）
 
 
 ---

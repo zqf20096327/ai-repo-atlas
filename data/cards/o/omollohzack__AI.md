@@ -41,6 +41,18 @@ Python Flask 应用：接收自然语言提示，通过 OpenAI 兼容的 chat-co
 > L8: - Sends prompts to an OpenAI-compatible chat-completions API
 > L10: - Supports NVIDIA, OpenAI, OpenRouter, and custom compatible endpoints
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "omollohzack/AI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-04 16 → 2026-12-05 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `bb1b495d0c3b` · [字段定义](../../DATASET.md)*

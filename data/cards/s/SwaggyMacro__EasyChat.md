@@ -1,6 +1,6 @@
 # SwaggyMacro/EasyChat
 
-⭐ 56 · C# · MIT · 推送 2026-09-19 · [GitHub](https://github.com/SwaggyMacro/EasyChat) · [官网](https://easychat.ncii.cn) · 个人维护 · 中文 README
+⭐ 57 · C# · MIT · 推送 2026-09-19 · [GitHub](https://github.com/SwaggyMacro/EasyChat) · [官网](https://easychat.ncii.cn) · 个人维护 · 中文 README
 
 **桌面即时翻译与语言辅助工具：截图/划词/语音翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SwaggyMacro/EasyChat 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 51 --> 57
-    line [53, 52, 53, 55, 56, 56]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 51 --> 58
+    line [53, 52, 53, 55, 56, 57]
 ```
 
-2026-11-01 53 → 2026-12-04 56（+3）
+2026-11-02 53 → 2026-12-05 57（+4）
 
 
 ---

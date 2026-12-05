@@ -47,12 +47,12 @@ Electron 桌面应用 + 内嵌 Chromium + 本地 Python agent 运行时的桌面
 ```mermaid
 xychart-beta
     title "7757/Fan-Browser-Agent 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-01 40 → 2026-12-04 40（+0）
+2026-11-02 40 → 2026-12-05 40（+0）
 
 
 ---

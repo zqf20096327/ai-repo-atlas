@@ -1,6 +1,6 @@
 # Noamcelermajer/comfyui-text-to-sprite-mcp
 
-⭐ 5 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Noamcelermajer/comfyui-text-to-sprite-mcp) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Noamcelermajer/comfyui-text-to-sprite-mcp) · 个人维护
 
 **为游戏开发者在本机 GPU 上生成 2D 美术资产的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Noamcelermajer/comfyui-text-to-sprite-mcp 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-02 4 → 2026-12-04 5（+1）
+2026-12-02 4 → 2026-12-05 6（+2）
 
 
 ---

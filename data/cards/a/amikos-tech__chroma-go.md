@@ -1,6 +1,6 @@
 # amikos-tech/chroma-go
 
-⭐ 212 · Go · MIT · 推送 2026-11-14 · [GitHub](https://github.com/amikos-tech/chroma-go) · [官网](https://go-client.chromadb.dev) · 组织维护
+⭐ 213 · Go · MIT · 推送 2026-11-14 · [GitHub](https://github.com/amikos-tech/chroma-go) · [官网](https://go-client.chromadb.dev) · 组织维护
 
 **Chroma 向量数据库的 Go 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amikos-tech/chroma-go 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-11-28", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 208 --> 213
-    line [210, 209, 210, 211, 212, 212]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-28", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 208 --> 214
+    line [210, 209, 210, 211, 212, 213]
 ```
 
-2026-11-01 210 → 2026-12-04 212（+2）
+2026-11-02 210 → 2026-12-05 213（+3）
 
 
 ---

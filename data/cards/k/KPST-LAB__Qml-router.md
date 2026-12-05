@@ -46,12 +46,12 @@ qml-router 是附加在现有推理引擎（llama.cpp、vLLM、SGLang）之外�
 ```mermaid
 xychart-beta
     title "KPST-LAB/Qml-router 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-05"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-10-30 5 → 2026-12-04 5（+0）
+2026-10-31 5 → 2026-12-05 5（+0）
 
 
 ---

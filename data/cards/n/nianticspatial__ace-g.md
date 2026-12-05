@@ -1,6 +1,6 @@
 # nianticspatial/ace-g
 
-⭐ 111 · Python · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/nianticspatial/ace-g) · [官网](https://nianticspatial.github.io/ace-g/) · 组织维护
+⭐ 112 · Python · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/nianticspatial/ace-g) · [官网](https://nianticspatial.github.io/ace-g/) · 组织维护
 
 **ICCV 2025 场景坐标回归视觉重定位的架构与预训练方案**
 
@@ -44,13 +44,13 @@ Niantic 空间团队发布的 ICCV 2025 论文官方代码：ACE-G 通过查询�
 
 ```mermaid
 xychart-beta
-    title "nianticspatial/ace-g 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 107 --> 112
-    line [109, 108, 110, 111]
+    title "nianticspatial/ace-g 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 107 --> 113
+    line [109, 108, 110, 111, 112]
 ```
 
-2026-11-01 109 → 2026-12-04 111（+2）
+2026-11-02 109 → 2026-12-05 112（+3）
 
 
 ---

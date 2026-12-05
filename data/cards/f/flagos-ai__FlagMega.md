@@ -1,6 +1,6 @@
 # flagos-ai/FlagMega
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/flagos-ai/FlagMega) · 组织维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/flagos-ai/FlagMega) · 组织维护 · 中文 README
 
 **面向 FlagTree 的分段式模型编译器，可停靠编辑续跑**
 
@@ -40,6 +40,18 @@ FlagMega 是面向 FlagTree 的分段模型编译器与运行时：将 safetenso
 > L12:  A staged model compiler and runtime for FlagTree — with an IR you can stop, edit, and resume.
 > L37: |**Agent-ready by construction**|Every command has a stable JSON envelope (`flagmega.cli/v1`) and typed exit codes.
 > L90: FlagMega is designed to be driven by a coding agent without a bespoke API: the CLI is the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flagos-ai/FlagMega 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

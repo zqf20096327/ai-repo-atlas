@@ -1,6 +1,6 @@
 # MorizeroDev/Minity
 
-⭐ 32 · C# · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/MorizeroDev/Minity) · 组织维护
+⭐ 31 · C# · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/MorizeroDev/Minity) · 组织维护
 
 **给 Unity 游戏开发者的扩展框架：对象池、场景路由、UI 管理等**
 
@@ -45,12 +45,12 @@ Unity 扩展框架，为游戏开发者提供对象池（含峰值后批量回�
 ```mermaid
 xychart-beta
     title "MorizeroDev/Minity 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 30 --> 33
+    line [32, 31]
 ```
 
-2026-11-01 32 → 2026-12-04 32（+0）
+2026-11-02 32 → 2026-12-05 31（-1）
 
 
 ---

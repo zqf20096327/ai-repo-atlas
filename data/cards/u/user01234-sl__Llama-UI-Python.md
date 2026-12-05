@@ -1,6 +1,6 @@
 # user01234-sl/Llama-UI-Python
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/user01234-sl/Llama-UI-Python) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/user01234-sl/Llama-UI-Python) · 个人维护
 
 **面向 Termux/Android 的 llama.cpp 终端聊天前端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "user01234-sl/Llama-UI-Python 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "user01234-sl/Llama-UI-Python 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 8
-    line [3, 7]
+    line [3, 7, 7]
 ```
 
-2026-12-03 3 → 2026-12-04 7（+4）
+2026-12-03 3 → 2026-12-05 7（+4）
 
 
 ---

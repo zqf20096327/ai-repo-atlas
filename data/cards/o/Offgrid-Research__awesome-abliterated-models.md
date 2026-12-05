@@ -1,6 +1,6 @@
 # Offgrid-Research/awesome-abliterated-models
 
-⭐ 66 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · 组织维护
+⭐ 91 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · 组织维护
 
 **去审查模型的社区索引：查权重下载与基准对比**
 
@@ -40,6 +40,18 @@
 > L1: Awesome Abliterated Models
 > L3:  The community index for abliterated and uncensored AI models. Hugging Face checkpoints, GGUF and MLX builds, and so
 > L65: All checkpoints · Pick a local build · Abliterated vs uncensored
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Offgrid-Research/awesome-abliterated-models 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 64 --> 93
+    line [66, 91]
+```
+
+2026-12-04 66 → 2026-12-05 91（+25）
 
 
 ---

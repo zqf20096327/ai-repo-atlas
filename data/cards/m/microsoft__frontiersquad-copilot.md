@@ -1,6 +1,6 @@
 # microsoft/frontiersquad-copilot
 
-⭐ 57 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/microsoft/frontiersquad-copilot) · [官网](https://aka.ms/devsquad-copilot) · 组织维护
+⭐ 58 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/microsoft/frontiersquad-copilot) · [官网](https://aka.ms/devsquad-copilot) · 组织维护
 
 **面向开发团队的 GitHub Copilot 敏捷交付框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/frontiersquad-copilot 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 51 --> 58
-    line [52, 53, 56, 57, 57]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 51 --> 59
+    line [52, 53, 56, 57, 58]
 ```
 
-2026-11-23 52 → 2026-12-04 57（+5）
+2026-11-23 52 → 2026-12-05 58（+6）
 
 
 ---

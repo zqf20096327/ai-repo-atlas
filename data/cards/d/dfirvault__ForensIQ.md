@@ -1,6 +1,6 @@
 # dfirvault/ForensIQ
 
-⭐ 18 · Python · MIT · 推送 2026-01-17 · [GitHub](https://github.com/dfirvault/ForensIQ) · [官网](https://dfirvault.com) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-01-17 · [GitHub](https://github.com/dfirvault/ForensIQ) · [官网](https://dfirvault.com) · 个人维护
 
 **数字取证应急响应工具：用本地 Ollama LLM 分析日志生成发现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dfirvault/ForensIQ 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 16 --> 19
-    line [18, 17, 18, 18]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 16 --> 20
+    line [18, 17, 18, 19]
 ```
 
-2026-11-01 18 → 2026-12-04 18（+0）
+2026-11-02 18 → 2026-12-05 19（+1）
 
 
 ---

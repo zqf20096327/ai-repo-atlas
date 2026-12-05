@@ -1,6 +1,6 @@
 # ThinkOffApp/mac-amd-cuda-llm-cluster
 
-⭐ 10 · C · 推送 2026-12-01 · [GitHub](https://github.com/ThinkOffApp/mac-amd-cuda-llm-cluster) · 组织维护
+⭐ 10 · C · 推送 2026-12-03 · [GitHub](https://github.com/ThinkOffApp/mac-amd-cuda-llm-cluster) · 组织维护
 
 **跨 Mac/AMD/NVIDIA 硬件跑同一 LLM 的分布式推理基准报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThinkOffApp/mac-amd-cuda-llm-cluster 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-04 10（+0）
+2026-12-03 10 → 2026-12-05 10（+0）
 
 
 ---

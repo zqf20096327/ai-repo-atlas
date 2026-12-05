@@ -1,6 +1,6 @@
 # 1runeberg/confichat
 
-⭐ 165 · Dart · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/1runeberg/confichat) · [官网](https://codersfollies.com/app/confichat) · 个人维护
+⭐ 164 · Dart · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/1runeberg/confichat) · [官网](https://codersfollies.com/app/confichat) · 个人维护
 
 **隐私优先的多平台本地 LLM 聊天界面，支持聊天记录加密**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1runeberg/confichat 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-05"]
     y-axis "stars" 163 --> 166
-    line [164, 165, 164, 165, 165]
+    line [164, 165, 164, 165, 164]
 ```
 
-2026-11-01 164 → 2026-12-04 165（+1）
+2026-11-02 164 → 2026-12-05 164（+0）
 
 
 ---

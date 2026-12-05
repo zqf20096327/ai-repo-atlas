@@ -40,6 +40,18 @@
 > L8: **垃圾佬俱乐部，全网 506 个好玩的 Docker 项目**
 > L34: |🤖 AI 应用 / 大模型 / 知识库|AI & 数据智能|131|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TWO-ICE/Awesome-NAS-Docker 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4454 --> 4456
+    line [4455, 4455]
+```
+
+2026-12-04 4,455 → 2026-12-05 4,455（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `d1a431aae2d2` · [字段定义](../../DATASET.md)*

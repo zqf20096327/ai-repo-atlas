@@ -1,6 +1,6 @@
 # ErikBjare/thesis
 
-⭐ 90 · Python · 推送 2026-11-13 · [GitHub](https://github.com/ErikBjare/thesis) · [官网](https://erik.bjareholt.com/thesis/) · 个人维护
+⭐ 91 · Python · 推送 2026-11-13 · [GitHub](https://github.com/ErikBjare/thesis) · [官网](https://erik.bjareholt.com/thesis/) · 个人维护
 
 **硕士论文代码：用 EEG 与自动时间追踪区分用户电脑活动**
 
@@ -45,12 +45,12 @@ MSc 论文配套研究代码库：研究用脑电（EEG）区分用户在设备�
 ```mermaid
 xychart-beta
     title "ErikBjare/thesis 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 88 --> 92
+    line [89, 90, 91]
 ```
 
-2026-11-01 89 → 2026-12-04 90（+1）
+2026-11-02 89 → 2026-12-05 91（+2）
 
 
 ---

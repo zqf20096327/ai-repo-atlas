@@ -1,6 +1,6 @@
 # deepelementlab/jupyter-studio
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-05-18 · [GitHub](https://github.com/deepelementlab/jupyter-studio) · 组织维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-05-18 · [GitHub](https://github.com/deepelementlab/jupyter-studio) · 组织维护
 
 **给数据科学研究者的带 AI agent 的 JupyterLab 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepelementlab/jupyter-studio 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

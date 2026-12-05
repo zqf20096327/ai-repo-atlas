@@ -1,6 +1,6 @@
 # panelalpha/panelalpha-engine
 
-⭐ 38 · PHP · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/panelalpha/panelalpha-engine) · [官网](https://engine.panelalpha.com/) · 组织维护
+⭐ 38 · PHP · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/panelalpha/panelalpha-engine) · [官网](https://engine.panelalpha.com/) · 组织维护
 
 **自托管服务器引擎：让 AI agent 经 MCP 安全部署管理多个项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "panelalpha/panelalpha-engine 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-05"]
     y-axis "stars" 33 --> 39
     line [36, 34, 36, 37, 38, 38]
 ```
 
-2026-11-01 36 → 2026-12-04 38（+2）
+2026-11-02 36 → 2026-12-05 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # redrouter/benchmarks
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/redrouter/benchmarks) · [官网](https://benchmarks.redrouter.org) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/redrouter/benchmarks) · [官网](https://benchmarks.redrouter.org) · 组织维护
 
 **面向 refusal-reduced 模型 API 的速度/可靠性/价格持续基准测量工具**
 
@@ -44,13 +44,13 @@ RedRouter 维护的持续基准测量项目：每 8 小时从 us-east-1 与 us-w
 
 ```mermaid
 xychart-beta
-    title "redrouter/benchmarks 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-04"]
+    title "redrouter/benchmarks 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-10 3 → 2026-12-04 4（+1）
+2026-11-10 3 → 2026-12-05 4（+1）
 
 
 ---

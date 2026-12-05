@@ -1,6 +1,6 @@
 # quodeq/quodeq
 
-⭐ 32 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/quodeq/quodeq) · [官网](https://quodeq.ai) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/quodeq/quodeq) · [官网](https://quodeq.ai) · 组织维护
 
 **本地运行的开源代码质量与安全扫描器，用自选 AI 模型审查代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "quodeq/quodeq 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-05"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-01 30 → 2026-12-04 32（+2）
+2026-11-02 30 → 2026-12-05 32（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mir-group/nequip
 
-⭐ 975 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/mir-group/nequip) · [官网](https://pubs.rsc.org/en/content/articlehtml/2026/dd/d5dd00423c) · 组织维护
+⭐ 975 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mir-group/nequip) · [官网](https://pubs.rsc.org/en/content/articlehtml/2026/dd/d5dd00423c) · 组织维护
 
 **构建 E(3) 等变原子间势的机器学习代码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mir-group/nequip 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-05"]
     y-axis "stars" 969 --> 977
     line [971, 970, 973, 974, 975, 976, 974, 975, 975]
 ```
 
-2026-11-01 971 → 2026-12-04 975（+4）
+2026-11-02 971 → 2026-12-05 975（+4）
 
 
 ---

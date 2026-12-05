@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "parsa-alikhani/stock-price-prediction-lstm-gru 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-12-04"]
+    title "parsa-alikhani/stock-price-prediction-lstm-gru 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-21", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    line [3, 4, 6, 6]
 ```
 
-2026-11-16 3 → 2026-12-04 6（+3）
+2026-11-16 3 → 2026-12-05 6（+3）
 
 
 ---

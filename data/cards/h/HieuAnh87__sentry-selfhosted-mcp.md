@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HieuAnh87/sentry-selfhosted-mcp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "HieuAnh87/sentry-selfhosted-mcp 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-01 10 → 2026-12-04 11（+1）
+2026-11-02 10 → 2026-12-05 11（+1）
 
 
 ---

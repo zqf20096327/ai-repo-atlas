@@ -1,6 +1,6 @@
 # creative-mode/kixi
 
-⭐ 13 · Java · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/creative-mode/kixi) · [官网](https://kixi.creativemode.ao) · 组织维护
+⭐ 13 · Java · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/creative-mode/kixi) · [官网](https://kixi.creativemode.ao) · 组织维护
 
 **安哥拉考试平台：试题管理、模拟考试、OCR 导入与 AI 导师**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "creative-mode/kixi 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
     y-axis "stars" 10 --> 14
     line [12, 11, 12, 13, 13]
 ```
 
-2026-11-01 12 → 2026-12-04 13（+1）
+2026-11-02 12 → 2026-12-05 13（+1）
 
 
 ---

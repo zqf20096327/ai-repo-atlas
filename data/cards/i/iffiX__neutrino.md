@@ -1,6 +1,6 @@
 # iffiX/neutrino
 
-⭐ 214 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/iffiX/neutrino) · [官网](https://neutrinohub.net/) · 个人维护 · 中文 README
+⭐ 230 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/iffiX/neutrino) · [官网](https://neutrinohub.net/) · 个人维护 · 中文 README
 
 **在自己电脑上一键部署 AI 应用的面板，手机随处访问**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iffiX/neutrino 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 57 --> 228
-    line [71, 72, 140, 153, 188, 214]
+    title "iffiX/neutrino 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 56 --> 245
+    line [71, 72, 140, 153, 188, 214, 230]
 ```
 
-2026-11-26 71 → 2026-12-04 214（+143）
+2026-11-26 71 → 2026-12-05 230（+159）
 
 
 ---

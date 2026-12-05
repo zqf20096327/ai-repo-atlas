@@ -1,6 +1,6 @@
 # music-x-lab/music-x-lab
 
-⭐ 37 · 推送 2025-12-08 · [GitHub](https://github.com/music-x-lab/music-x-lab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Music X Lab 实验室全部仓库的索引清单**
 

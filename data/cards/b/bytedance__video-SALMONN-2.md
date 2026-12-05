@@ -1,6 +1,6 @@
 # bytedance/video-SALMONN-2
 
-⭐ 224 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/bytedance/video-SALMONN-2) · 组织维护 · 中文 README
+⭐ 226 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/bytedance/video-SALMONN-2) · 组织维护 · 中文 README
 
 **音视频大语言模型：为视频生成含音频理解的字幕描述**
 
@@ -45,12 +45,12 @@ video-SALMONN 2 是由清华大学电子工程系与字节跳动开发的音视�
 ```mermaid
 xychart-beta
     title "bytedance/video-SALMONN-2 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-04"]
-    y-axis "stars" 221 --> 226
-    line [223, 222, 224, 225, 224, 224]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-05"]
+    y-axis "stars" 221 --> 227
+    line [223, 222, 224, 225, 224, 226]
 ```
 
-2026-11-01 223 → 2026-12-04 224（+1）
+2026-11-02 223 → 2026-12-05 226（+3）
 
 
 ---

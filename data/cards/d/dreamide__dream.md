@@ -1,6 +1,6 @@
 # dreamide/dream
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamide.dev) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamide.dev) · 组织维护
 
 **管理多个 AI 编码 agent 的桌面 IDE**
 
@@ -45,12 +45,12 @@ Dream 是一个 Electron 桌面 IDE，用于同时使用多个 AI 编码 agent C
 ```mermaid
 xychart-beta
     title "dreamide/dream 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05"]
     y-axis "stars" 45 --> 51
     line [47, 46, 47, 48, 49, 50, 50]
 ```
 
-2026-11-01 47 → 2026-12-04 50（+3）
+2026-11-02 47 → 2026-12-05 50（+3）
 
 
 ---

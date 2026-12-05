@@ -1,6 +1,6 @@
 # jinleiphys/FUSION
 
-⭐ 26 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/jinleiphys/FUSION) · [官网](https://vibeinscience.com/) · 组织维护 · 中文 README
+⭐ 27 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/jinleiphys/FUSION) · [官网](https://vibeinscience.com/) · 组织维护 · 中文 README
 
 **核物理 AI 代理技能插件：驱动 28 个科学代码与 6.1 万页离线文献**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jinleiphys/FUSION 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-12-04"]
-    y-axis "stars" 18 --> 27
-    line [20, 19, 23, 25, 26, 26]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-12-05"]
+    y-axis "stars" 18 --> 28
+    line [20, 19, 23, 25, 26, 27]
 ```
 
-2026-11-01 20 → 2026-12-04 26（+6）
+2026-11-02 20 → 2026-12-05 27（+7）
 
 
 ---

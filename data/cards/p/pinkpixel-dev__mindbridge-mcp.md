@@ -44,13 +44,13 @@ Model Context Protocol (MCP) 服务器，使 MCP 兼容应用（如 Claude Deskt
 
 ```mermaid
 xychart-beta
-    title "pinkpixel-dev/mindbridge-mcp 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "pinkpixel-dev/mindbridge-mcp 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 39, 41, 41]
+    line [40, 39, 41, 41]
 ```
 
-2026-11-01 39 → 2026-12-04 41（+2）
+2026-11-02 40 → 2026-12-05 41（+1）
 
 
 ---

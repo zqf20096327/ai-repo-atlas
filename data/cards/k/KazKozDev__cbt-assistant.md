@@ -1,6 +1,6 @@
 # KazKozDev/cbt-assistant
 
-⭐ 23 · JavaScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/KazKozDev/cbt-assistant) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/KazKozDev/cbt-assistant) · 个人维护
 
 **本地运行的 CBT 心理健康聊天机器人与自助日志应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KazKozDev/cbt-assistant 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-11-23", "2026-11-27", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 17 --> 24
-    line [18, 19, 21, 22, 23, 23]
+    x-axis ["2026-11-02", "2026-11-16", "2026-11-23", "2026-11-27", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 21, 22, 23, 24]
 ```
 
-2026-11-01 18 → 2026-12-04 23（+5）
+2026-11-02 18 → 2026-12-05 24（+6）
 
 
 ---

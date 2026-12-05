@@ -1,6 +1,6 @@
 # yiliu-li/Visual-Agentic-Memory
 
-⭐ 22 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/yiliu-li/Visual-Agentic-Memory) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/yiliu-li/Visual-Agentic-Memory) · 个人维护 · 中文 README
 
 **长视频在线理解框架：流式索引构建层级记忆并支持代理式检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yiliu-li/Visual-Agentic-Memory 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 20, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 17 --> 24
+    line [18, 19, 20, 21, 22, 23]
 ```
 
-2026-11-01 18 → 2026-12-04 22（+4）
+2026-11-02 18 → 2026-12-05 23（+5）
 
 
 ---

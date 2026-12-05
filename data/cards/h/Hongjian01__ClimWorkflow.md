@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hongjian01/ClimWorkflow 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "Hongjian01/ClimWorkflow 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 90 --> 93
-    line [92, 91]
+    line [92, 91, 91]
 ```
 
-2026-11-01 92 → 2026-12-04 91（-1）
+2026-11-02 92 → 2026-12-05 91（-1）
 
 
 ---

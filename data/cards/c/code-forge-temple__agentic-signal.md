@@ -1,6 +1,6 @@
 # code-forge-temple/agentic-signal
 
-⭐ 184 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/code-forge-temple/agentic-signal) · [官网](https://agentic-signal.com) · 个人维护
+⭐ 184 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/code-forge-temple/agentic-signal) · [官网](https://agentic-signal.com) · 个人维护
 
 **面向开发者的本地 LLM 可视化 AI 工作流自动化平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "code-forge-temple/agentic-signal 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05"]
     y-axis "stars" 177 --> 185
     line [178, 179, 180, 181, 183, 184, 184]
 ```
 
-2026-11-01 178 → 2026-12-04 184（+6）
+2026-11-02 178 → 2026-12-05 184（+6）
 
 
 ---

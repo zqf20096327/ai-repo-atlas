@@ -1,6 +1,6 @@
 # ruashots/ComfyUI-OpenH3-IR
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/ruashots/ComfyUI-OpenH3-IR) · [官网](https://github.com/ruashots/open-h3-ir) · 个人维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/ruashots/ComfyUI-OpenH3-IR) · [官网](https://github.com/ruashots/open-h3-ir) · 个人维护
 
 **ComfyUI 节点包：为 MiniMax H3 编译结构化 Context-IR 简报**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ruashots/ComfyUI-OpenH3-IR 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 36 --> 49
-    line [42, 44, 37, 44, 46, 47, 48, 48]
+    title "ruashots/ComfyUI-OpenH3-IR 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 36 --> 50
+    line [44, 37, 44, 46, 47, 48, 49]
 ```
 
-2026-11-01 42 → 2026-12-04 48（+6）
+2026-11-02 44 → 2026-12-05 49（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # graphersal/graphersal
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/graphersal/graphersal) · [官网](https://graphersal.dev) · 个人维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/graphersal/graphersal) · [官网](https://graphersal.dev) · 个人维护
 
 **Rust 内存图数据库与 Gremlin/GQL 遍历引擎，含向量检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "graphersal/graphersal 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-28", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-28", "2026-12-03", "2026-12-05"]
     y-axis "stars" 18 --> 26
     line [21, 19, 22, 23, 24, 25, 25]
 ```
 
-2026-11-01 21 → 2026-12-04 25（+4）
+2026-11-02 21 → 2026-12-05 25（+4）
 
 
 ---

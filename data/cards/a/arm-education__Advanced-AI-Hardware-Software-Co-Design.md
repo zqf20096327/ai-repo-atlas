@@ -1,6 +1,6 @@
 # arm-education/Advanced-AI-Hardware-Software-Co-Design
 
-⭐ 43 · Jupyter Notebook · NOASSERTION · 推送 2025-12-08 · [GitHub](https://github.com/arm-education/Advanced-AI-Hardware-Software-Co-Design) · [官网](https://github.com/arm-education/Advanced-AI-Hardware-Software-Co-Design#advanced-quantization--a-practical-course) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 ML 工程师的极量化与端侧 LLM 部署实训课程**
 
@@ -11,7 +11,7 @@ Arm 教育团队发布的实操课程（两部曲 Part 1），主题为极端模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

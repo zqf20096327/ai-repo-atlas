@@ -1,6 +1,6 @@
 # GeneralSubhra/variant-analysis-evo2
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/GeneralSubhra/variant-analysis-evo2) · 个人维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/GeneralSubhra/variant-analysis-evo2) · 个人维护
 
 **用 Evo2 基因组大模型预测 DNA 变异致病性的全栈 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeneralSubhra/variant-analysis-evo2 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 20 --> 27
+    line [22, 21, 26]
 ```
 
-2026-11-01 22 → 2026-12-04 21（-1）
+2026-11-02 22 → 2026-12-05 26（+4）
 
 
 ---

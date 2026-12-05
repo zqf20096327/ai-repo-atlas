@@ -1,6 +1,6 @@
 # maxLWS/agy-memory
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/maxLWS/agy-memory) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/maxLWS/agy-memory) · 个人维护 · 中文 README
 
 **Antigravity 的本地零依赖跨会话记忆 MCP 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maxLWS/agy-memory 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-04"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-26", "2026-12-05"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-26 4 → 2026-12-04 4（+0）
+2026-11-26 4 → 2026-12-05 5（+1）
 
 
 ---

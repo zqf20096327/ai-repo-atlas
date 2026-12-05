@@ -1,6 +1,6 @@
 # RyderAsKing/Winku
 
-⭐ 4 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/RyderAsKing/Winku) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RyderAsKing/Winku) · 个人维护
 
 **屏幕边缘常驻的双眼桌面 AI 助手：按键输入/长按说话，看屏代操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RyderAsKing/Winku 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-04 4（+1）
+2026-11-28 3 → 2026-12-05 4（+1）
 
 
 ---

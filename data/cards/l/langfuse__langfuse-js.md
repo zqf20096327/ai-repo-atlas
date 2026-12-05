@@ -1,6 +1,6 @@
 # langfuse/langfuse-js
 
-⭐ 181 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langfuse/langfuse-js) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
+⭐ 182 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langfuse/langfuse-js) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
 
 **面向 JS/TS 开发者的 Langfuse 可观测性 SDK 单仓库**
 
@@ -45,12 +45,12 @@ Langfuse JS/TS 客户端库的 monorepo，包含 7 个包：通用 API 客户端
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-js 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 172 --> 182
-    line [175, 173, 178, 179, 180, 181, 181]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 172 --> 183
+    line [175, 173, 178, 179, 180, 181, 182]
 ```
 
-2026-11-01 175 → 2026-12-04 181（+6）
+2026-11-02 175 → 2026-12-05 182（+7）
 
 
 ---

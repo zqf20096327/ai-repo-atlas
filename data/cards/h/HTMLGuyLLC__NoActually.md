@@ -1,6 +1,6 @@
 # HTMLGuyLLC/NoActually
 
-⭐ 7 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/HTMLGuyLLC/NoActually) · 组织维护
+⭐ 7 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HTMLGuyLLC/NoActually) · 组织维护
 
 **本地打分你与 AI 协作质量的桌面记分卡应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HTMLGuyLLC/NoActually 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-05"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-10-30 7 → 2026-12-04 7（+0）
+2026-10-31 7 → 2026-12-05 7（+0）
 
 
 ---

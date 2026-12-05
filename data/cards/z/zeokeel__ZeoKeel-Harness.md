@@ -1,6 +1,6 @@
 # zeokeel/ZeoKeel-Harness
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zeokeel/ZeoKeel-Harness) · [官网](https://www.zeokeel.com) · 组织维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zeokeel/ZeoKeel-Harness) · [官网](https://www.zeokeel.com) · 组织维护 · 中文 README
 
 **为企业在内网桌面运行 DeepSeek Harness 的客户端+管控台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeokeel/ZeoKeel-Harness 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 3 --> 17
-    line [4, 10, 11, 13, 14, 15, 16, 16]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 3 --> 18
+    line [4, 10, 11, 13, 14, 15, 16, 17]
 ```
 
-2026-10-30 4 → 2026-12-04 16（+12）
+2026-10-31 4 → 2026-12-05 17（+13）
 
 
 ---

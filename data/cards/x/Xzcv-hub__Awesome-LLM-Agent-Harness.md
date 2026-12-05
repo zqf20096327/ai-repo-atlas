@@ -1,6 +1,6 @@
 # Xzcv-hub/Awesome-LLM-Agent-Harness
 
-⭐ 21 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Xzcv-hub/Awesome-LLM-Agent-Harness) · 个人维护
+⭐ 21 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Xzcv-hub/Awesome-LLM-Agent-Harness) · 个人维护
 
 **LLM Agent Harness 论文与系统策展清单：人机交互/自进化/长程自主**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Xzcv-hub/Awesome-LLM-Agent-Harness 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-05"]
     y-axis "stars" 15 --> 22
     line [19, 16, 19, 20, 21, 21]
 ```
 
-2026-11-01 19 → 2026-12-04 21（+2）
+2026-11-02 19 → 2026-12-05 21（+2）
 
 
 ---

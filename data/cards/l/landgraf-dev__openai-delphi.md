@@ -1,6 +1,6 @@
 # landgraf-dev/openai-delphi
 
-⭐ 143 · Pascal · MIT · 推送 2026-09-21 · [GitHub](https://github.com/landgraf-dev/openai-delphi) · 个人维护
+⭐ 142 · Pascal · MIT · 推送 2026-09-21 · [GitHub](https://github.com/landgraf-dev/openai-delphi) · 个人维护
 
 **Delphi/Lazarus 的 OpenAI API 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "landgraf-dev/openai-delphi 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-22", "2026-12-05"]
     y-axis "stars" 140 --> 144
-    line [141, 142, 143, 143]
+    line [141, 142, 143, 142]
 ```
 
-2026-11-01 141 → 2026-12-04 143（+2）
+2026-11-02 141 → 2026-12-05 142（+1）
 
 
 ---

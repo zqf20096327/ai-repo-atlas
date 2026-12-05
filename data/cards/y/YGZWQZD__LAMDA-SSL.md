@@ -1,6 +1,6 @@
 # YGZWQZD/LAMDA-SSL
 
-⭐ 207 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/YGZWQZD/LAMDA-SSL) · 组织维护 · 中文 README
+⭐ 208 · Python · MIT · 推送 2026-03-01 · [GitHub](https://github.com/YGZWQZD/LAMDA-SSL) · 组织维护 · 中文 README
 
 **面向研究者的 Python 半监督学习工具包：30 种 SSL 算法统一框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YGZWQZD/LAMDA-SSL 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 206 --> 208
-    line [207, 207]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 206 --> 209
+    line [207, 208]
 ```
 
-2026-11-01 207 → 2026-12-04 207（+0）
+2026-11-02 207 → 2026-12-05 208（+1）
 
 
 ---

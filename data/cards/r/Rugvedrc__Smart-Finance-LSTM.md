@@ -41,6 +41,18 @@ Flask 构建的个人理财应用，用 TensorFlow/Keras 的 LSTM 按类别预�
 > L9: - **Expense Prediction** — Per-category next-month forecasts powered by trained LSTM models with trend analysis and 
 > L24: |Deep learning|TensorFlow / Keras 2.13 (LSTM, GRU, SimpleRNN)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rugvedrc/Smart-Finance-LSTM 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-04 15 → 2026-12-05 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0f796db67608` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # microsoft/TestExplora
 
-⭐ 17 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/TestExplora) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/TestExplora) · 组织维护
 
 **仓库级测试生成基准：评测 LLM 主动发现软件缺陷能力**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/TestExplora 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-11-30", "2026-12-05"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-31 16 → 2026-12-04 17（+1）
+2026-11-01 16 → 2026-12-05 17（+1）
 
 
 ---

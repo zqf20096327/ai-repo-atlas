@@ -1,6 +1,6 @@
 # Irven-Systems/AXIOM-AI
 
-⭐ 26 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Irven-Systems/AXIOM-AI) · [官网](http://irven-systems.github.io/AXIOM-AI/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Irven-Systems/AXIOM-AI) · [官网](http://irven-systems.github.io/AXIOM-AI/) · 个人维护
 
 **本地优先的 AI 模型与数据工作台：训练前检查模型、数据与硬件**
 
@@ -41,6 +41,18 @@ AXIOM 是一个本地优先的 CLI/浏览器工具，用于在训练前检查模
 > L104: |**Models**|Inspect local folders, analyze Hugging Face repos without downloading weights, keep a registry|`axiom 
 > L108: |**AXIOM Engine**|Direct local inference, text embeddings, and cross-encoder reranking; no Ollama needed|`axiom en
 > L116: |**MCP server**|Permissioned, default-deny tools for AI agents|`axiom mcp serve`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Irven-Systems/AXIOM-AI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
+```
+
+2026-12-04 26 → 2026-12-05 25（-1）
 
 
 ---

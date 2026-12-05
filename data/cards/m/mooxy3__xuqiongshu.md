@@ -1,6 +1,6 @@
 # mooxy3/xuqiongshu
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mooxy3/xuqiongshu) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mooxy3/xuqiongshu) · 个人维护 · 中文 README
 
 **本机运行的 AI 伙伴：仿生记忆、情绪与睡眠机制**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mooxy3/xuqiongshu 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "mooxy3/xuqiongshu 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 6, 9]
 ```
 
-2026-11-30 4 → 2026-12-04 6（+2）
+2026-11-30 4 → 2026-12-05 9（+5）
 
 
 ---

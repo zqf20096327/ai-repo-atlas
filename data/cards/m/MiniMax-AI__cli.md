@@ -1,10 +1,10 @@
 # MiniMax-AI/cli
 
-⭐ 2,247 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/MiniMax-AI/cli) · [官网](https://platform.minimax.io/subscribe/token-plan) · 组织维护
+⭐ 2,258 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/cli) · [官网](https://platform.minimax.io/subscribe/token-plan) · 组织维护 · 中文 README
 
-**MiniMax 官方 CLI：从终端/Agent 生成文本、图像、视频、语音**
+**MiniMax 官方 CLI：终端/Agent 生成文本、图像、视频、语音**
 
-MiniMax AI 平台的官方命令行工具，通过调用平台 API 提供 text（多轮对话/流式/JSON 输出）、image（文生图/图像编辑）、video（异步生成与进度跟踪）、speech（TTS 与语音转写）、vision（图像理解）和 web search 六类命令。面向终端用户与 AI Agent 两类使用方式：支持 npx skills 添加到 Agent，`mmx agent setup` 可为 Claude Code、Codex、Zed 等 Agent 写入配置。需 Node.js 18+ 与 MiniMax Token Plan，支持 Global/CN 双区域 OAuth 或 API key 认证。
+MiniMax 平台的官方命令行工具（npm 包 mmx-cli），支持文本对话（流式、JSON 输出）、文生图与图像编辑、异步视频生成、TTS 语音合成（30+ 音色）与语音转文字（多格式输出）、图像理解和网页搜索。支持 Global 与 CN 双区域端点，提供 OAuth（RFC 8628 设备授权）与 API key 两种认证方式，并可将 MiniMax 配置写入 Claude Code、Codex 等多种 coding agent。使用前需 Node.js 18+ 及 MiniMax Token Plan 订阅。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ MiniMax AI 平台的官方命令行工具，通过调用平台 API 提供 text�
 
 ## 能力要点
 
-- 六类生成命令：text/image/video/speech/vision/search
-- 双区域支持：Global (api.minimax.io) 与 CN (api.minimaxi.com)
-- OAuth (RFC 8628 + PKCE) 与 API key 双认证，自动区域探测
-- mmx agent setup 为 Claude Code/Codex/Zed 等 Agent 配置 MiniMax
+- 文本/图像/视频/语音/搜索五类生成命令，覆盖终端调用
+- OAuth（设备授权+PKCE）与 API key 双认证，自动检测区域
+- mmx agent setup 为 Claude Code、Codex 等 10 种 agent 写入配置
+- 语音转文字支持 json/verbose_json/srt/vtt 输出与流式转录
 
 ## 适用场景
 
-- 在终端里调用 MiniMax 生成文本、图像、视频或语音
-- 把 MiniMax 作为 Claude Code/Codex 等编码 Agent 的模型后端
-- 在 CI/CD 中用 API key 调用语音转写或文生图
+- 在终端或 CI 中调用 MiniMax 生成文本、图像和视频
+- 用命令行批量做语音合成与会议录音转写
+- 为本地 coding agent 配置 MiniMax 模型接入
 
 ## 场景标签
 
-`图像生成` `语音合成` `语音识别` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  The official CLI for the MiniMax AI Platform
-> L27: # For AI agents (OpenClaw, Cursor, Claude Code, etc.): add skill to your agent
-> L183: Configure MiniMax for Claude Code, Codex, Grok Build, OpenCode, Hermes, Pi, Oh my Pi, or Zed while preserving unre
+> L4:  Built for AI agents. Generate text, images, video, and speech — from any agent or terminal.
+> L31: npm install -g mmx-cli
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/cli 星数(近 21 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2202 --> 2251
-    line [2210, 2209, 2206, 2210, 2215, 2218, 2220, 2224, 2226, 2229, 2230, 2231, 2233, 2236, 2238, 2239, 2243, 2244, 2245, 2247, 2247]
+    title "MiniMax-AI/cli 星数(近 20 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 2201 --> 2263
+    line [2209, 2206, 2210, 2215, 2218, 2220, 2224, 2226, 2229, 2230, 2231, 2233, 2236, 2238, 2239, 2243, 2244, 2245, 2247, 2258]
 ```
 
-2026-11-01 2,210 → 2026-12-04 2,247（+37）
+2026-11-02 2,209 → 2026-12-05 2,258（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1e23e7a3de7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d0bfd9a945f1` · [字段定义](../../DATASET.md)*

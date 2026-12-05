@@ -1,6 +1,6 @@
 # microsoft/cpp-language-server
 
-⭐ 66 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/cpp-language-server) · 组织维护
+⭐ 67 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/cpp-language-server) · 组织维护
 
 **为 GitHub Copilot CLI 提供 C++ 代码智能的语言服务器插件**
 
@@ -46,12 +46,12 @@ Microsoft 出品的 C++ 语言服务器，将 Visual Studio 与 VS Code 使用�
 ```mermaid
 xychart-beta
     title "microsoft/cpp-language-server 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 54 --> 67
-    line [55, 56, 59, 62, 63, 65, 66, 66]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 54 --> 68
+    line [55, 56, 59, 62, 63, 65, 66, 67]
 ```
 
-2026-10-31 55 → 2026-12-04 66（+11）
+2026-11-01 55 → 2026-12-05 67（+12）
 
 
 ---

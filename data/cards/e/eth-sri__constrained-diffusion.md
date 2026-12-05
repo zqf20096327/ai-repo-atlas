@@ -1,6 +1,6 @@
 # eth-sri/constrained-diffusion
 
-⭐ 61 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/eth-sri/constrained-diffusion) · [官网](https://constrained-diffusion.ai) · 组织维护
+⭐ 62 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/eth-sri/constrained-diffusion) · [官网](https://constrained-diffusion.ai) · 组织维护
 
 **用上下文无关语法对扩散 LLM 与填空模型做受限解码的库**
 
@@ -46,12 +46,12 @@ ETH Zurich SRI Lab 的研究代码，实现基于上下文无关文法（CFG）�
 ```mermaid
 xychart-beta
     title "eth-sri/constrained-diffusion 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-11-16", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 57 --> 62
-    line [58, 59, 60, 61, 61]
+    x-axis ["2026-11-02", "2026-11-13", "2026-11-16", "2026-11-18", "2026-12-05"]
+    y-axis "stars" 57 --> 63
+    line [58, 59, 60, 61, 62]
 ```
 
-2026-11-01 58 → 2026-12-04 61（+3）
+2026-11-02 58 → 2026-12-05 62（+4）
 
 
 ---

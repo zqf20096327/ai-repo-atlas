@@ -1,6 +1,6 @@
 # rvandewater/YAIB
 
-⭐ 114 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/rvandewater/YAIB) · [官网](http://www.rpvandewater.com/YAIB/) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/rvandewater/YAIB) · [官网](http://www.rpvandewater.com/YAIB/) · 个人维护
 
 **面向研究者的 ICU 临床预测实验标准化基准框架**
 
@@ -46,13 +46,13 @@ YAIB 是一个在 ICU 及其他 EHR 数据上开展临床机器学习实验的�
 
 ```mermaid
 xychart-beta
-    title "rvandewater/YAIB 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 109 --> 115
-    line [111, 110, 112, 113, 114]
+    title "rvandewater/YAIB 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 109 --> 116
+    line [111, 110, 112, 113, 114, 115]
 ```
 
-2026-11-01 111 → 2026-12-04 114（+3）
+2026-11-02 111 → 2026-12-05 115（+4）
 
 
 ---

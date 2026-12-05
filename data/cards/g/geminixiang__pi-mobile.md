@@ -1,6 +1,6 @@
 # geminixiang/pi-mobile
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/geminixiang/pi-mobile) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **非官方 Android 客户端：在手机上运行 pi coding agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

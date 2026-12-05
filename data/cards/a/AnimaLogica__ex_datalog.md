@@ -1,6 +1,6 @@
 # AnimaLogica/ex_datalog
 
-⭐ 29 · Elixir · MIT · 推送 2026-06-22 · [GitHub](https://github.com/AnimaLogica/ex_datalog) · 个人维护
+⭐ 30 · Elixir · MIT · 推送 2026-06-22 · [GitHub](https://github.com/AnimaLogica/ex_datalog) · 个人维护
 
 **纯 Elixir 实现的 Datalog 规则推理引擎，供开发者构建声明式知识推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AnimaLogica/ex_datalog 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-01 28 → 2026-12-04 29（+1）
+2026-11-02 28 → 2026-12-05 30（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nursnaaz/zero-to-genai-engineer 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
+    title "nursnaaz/zero-to-genai-engineer 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-15", "2026-12-04", "2026-12-05"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-01 21 → 2026-12-04 23（+2）
+2026-11-02 21 → 2026-12-05 23（+2）
 
 
 ---

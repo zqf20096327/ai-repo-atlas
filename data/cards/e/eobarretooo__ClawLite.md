@@ -1,6 +1,6 @@
 # eobarretooo/ClawLite
 
-⭐ 52 · Python · MIT · 推送 2026-06-20 · [GitHub](https://github.com/eobarretooo/ClawLite) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-06-20 · [GitHub](https://github.com/eobarretooo/ClawLite) · 个人维护
 
 **本地优先的 Linux 自主 AI 助手，多渠道接入与自愈运行时**
 
@@ -45,12 +45,12 @@ Python 编写的本地优先自主 AI agent：通过 LiteLLM 接入 20+ LLM 提�
 ```mermaid
 xychart-beta
     title "eobarretooo/ClawLite 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
     y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    line [51, 52, 51]
 ```
 
-2026-11-01 51 → 2026-12-04 52（+1）
+2026-11-02 51 → 2026-12-05 51（+0）
 
 
 ---

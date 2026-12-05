@@ -1,6 +1,6 @@
 # llama-farm/llamafarm
 
-⭐ 835 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/llama-farm/llamafarm) · [官网](https://llamafarm.dev) · 组织维护
+⭐ 836 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/llama-farm/llamafarm) · [官网](https://llamafarm.dev) · 组织维护
 
 **本地优先的开源 AI 平台：自建 RAG、训练分类器、异常检测与文档处理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "llama-farm/llamafarm 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05"]
     y-axis "stars" 834 --> 839
-    line [836, 837, 838, 837, 836, 835, 835]
+    line [836, 837, 838, 837, 836, 835, 836]
 ```
 
-2026-11-01 836 → 2026-12-04 835（-1）
+2026-11-02 836 → 2026-12-05 836（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wangshengithub/FREEGLM
 
-⭐ 22 · HTML · MIT · 推送 2026-06-06 · [GitHub](https://github.com/wangshengithub/FREEGLM) · 个人维护 · 中文 README
+⭐ 23 · HTML · MIT · 推送 2026-06-06 · [GitHub](https://github.com/wangshengithub/FREEGLM) · 个人维护 · 中文 README
 
 **免配置的 GLM-4 网页对话客户端，本地 Node.js 代理转发请求**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "wangshengithub/FREEGLM 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
     y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    line [23, 22, 23]
 ```
 
-2026-11-01 23 → 2026-12-04 22（-1）
+2026-11-02 23 → 2026-12-05 23（+0）
 
 
 ---

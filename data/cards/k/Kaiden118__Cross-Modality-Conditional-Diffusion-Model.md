@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kaiden118/Cross-Modality-Conditional-Diffusion-Model 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
+    title "Kaiden118/Cross-Modality-Conditional-Diffusion-Model 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-15", "2026-12-04", "2026-12-05"]
     y-axis "stars" 27 --> 31
-    line [28, 29, 30]
+    line [28, 29, 30, 30]
 ```
 
-2026-11-01 28 → 2026-12-04 30（+2）
+2026-11-02 28 → 2026-12-05 30（+2）
 
 
 ---

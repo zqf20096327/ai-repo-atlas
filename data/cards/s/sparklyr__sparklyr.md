@@ -1,6 +1,6 @@
 # sparklyr/sparklyr
 
-⭐ 970 · R · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/sparklyr/sparklyr) · [官网](https://spark.posit.co/) · 组织维护
+⭐ 970 · R · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sparklyr/sparklyr) · [官网](https://spark.posit.co/) · 组织维护
 
 **R 语言接入 Apache Spark 的接口包，用于分布式数据处理与建模**
 
@@ -45,12 +45,12 @@ sparklyr 是 CRAN 上的 R 包，提供到 Apache Spark 的连接与操作接口
 ```mermaid
 xychart-beta
     title "sparklyr/sparklyr 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-05"]
     y-axis "stars" 969 --> 973
     line [972, 971, 970, 970]
 ```
 
-2026-11-01 972 → 2026-12-04 970（-2）
+2026-11-02 972 → 2026-12-05 970（-2）
 
 
 ---

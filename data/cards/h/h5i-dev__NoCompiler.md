@@ -1,6 +1,6 @@
 # h5i-dev/NoCompiler
 
-⭐ 113 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/h5i-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
+⭐ 124 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/h5i-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
 **为人类/编译器/AI 生成的机器码提供 Lean 4 形式化验证的类型化汇编框架**
 
@@ -40,6 +40,18 @@
 > L3: NoCompiler is a typed assembly framework for formally verifying memory safety and functional equivalence at the mach
 > L7: - **Can we go beyond compilers?** AI agents can optimize machine code beyond conventional compiler passes. Formal ve
 > L82: **Machine-Code Equivalence & AI-Driven Optimization:** AI agents can optimize machine code beyond `-O3`, cutting es
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "h5i-dev/NoCompiler 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 112 --> 125
+    line [113, 124]
+```
+
+2026-12-04 113 → 2026-12-05 124（+11）
 
 
 ---

@@ -1,10 +1,10 @@
 # AgentR1/Agent-R1
 
-⭐ 1,727 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AgentR1/Agent-R1) · 组织维护 · 中文 README
+⭐ 1,728 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AgentR1/Agent-R1) · 组织维护 · 中文 README
 
-**训练多步 LLM agent 的端到端强化学习框架**
+**训练多步 LLM Agent 的端到端强化学习框架**
 
-基于 verl 的模块化 Agentic RL 训练框架，将每轮交互建模为 step 级 MDP 转移：模型观察环境、生成动作、接收工具/环境反馈，循环至任务完成。提供分层抽象（AgentFlowBase/AgentEnvLoop/AgentEnv/ToolEnv/BaseTool），新任务可复用同一训练器，支持 GRPO、PPO、REINFORCE、RLOO、StepPO、过程奖励与多模态 agent。当前版本要求 verl==0.7.0，通过克隆仓库使用，含 GSM8K、HotpotQA、ALFWorld、WebShop 等 recipe，工作于中国科大认知智能全国重点实验室。
+面向 Agentic RL 的模块化训练框架：以 step 级 MDP 转移为基本交互单元，把工具调用、环境状态、上下文管理、奖励分配与策略优化纳入同一训练循环，覆盖 rollout→reward→replay→update。提供分层抽象（AgentFlowBase/AgentEnvLoop/AgentEnv/ToolEnv/BaseTool），附 GSM8K、HotpotQA、ALFWorld、WebShop 等任务配方与处理好的数据集（发布在 ModelScope）。依赖 verl==0.7.0，克隆仓库即可使用，无单独安装步骤。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- step 级 MDP 轨迹表示，显式管理工具调用、环境状态与奖励分配
-- 分层抽象使新任务无需重写 RL 栈即可接入同一训练器
-- 支持 GRPO/PPO/REINFORCE/RLOO/StepPO 与逐工具调用的过程奖励
-- 提供 GSM8K、HotpotQA、ALFWorld、WebShop、论文检索等任务 recipe 与处理后数据
+- step 级 MDP 轨迹表示，保留动作边界
+- 分层抽象支持新任务复用 trainer
+- 内置 ToolEnv/BaseTool 的多轮工具调用训练
+- GRPO/PPO/REINFORCE/RLOO 等算法配方
 
 ## 适用场景
 
-- 对多步工具调用 LLM agent 做端到端 RL 训练
-- 在新任务环境上复用现成训练器做 agentic RL 实验
-- 复现 Qwen3-4B 在 agent 场景下的 RL 训练结果
-- 为自定义环境与工具实现 step 级信用分配
+- 训练会调用工具的多轮 LLM Agent
+- 在自定义环境中做强化学习策略优化
+- 复用现成配方跑 GSM8K/ALFWorld/WebShop 等任务基准
 
 ## 场景标签
 
@@ -39,20 +38,21 @@
 ## 证据(README 行号)
 
 > L11: **Agent-R1** is a unified, modular framework for **Agentic Reinforcement Learning**. It trains multi-step LLM agent
-> L75: Agent-R1 uses the same environment setup as verl, and the current version requires `verl==0.7.0`. You only need to 
+> L37: Modern LLM infrastructure already has strong serving systems such as vLLM and SGLang, and strong distributed traini
+> L175: This work is conducted at the **State Key Laboratory of Cognitive Intelligence, USTC**. We gratefully acknowledge 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AgentR1/Agent-R1 星数(近 13 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 1704 --> 1729
-    line [1710, 1706, 1716, 1719, 1720, 1721, 1725, 1724, 1726, 1727, 1726, 1727, 1727]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 1704 --> 1730
+    line [1710, 1706, 1716, 1719, 1720, 1721, 1725, 1724, 1726, 1727, 1726, 1727, 1728]
 ```
 
-2026-11-01 1,710 → 2026-12-04 1,727（+17）
+2026-11-02 1,710 → 2026-12-05 1,728（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `c5ff032b9583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0a5f85b4fcf3` · [字段定义](../../DATASET.md)*

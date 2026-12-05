@@ -1,6 +1,6 @@
 # dg/ai-access
 
-⭐ 69 · PHP · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
+⭐ 70 · PHP · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
 
 **PHP 库：统一接口接入 OpenAI/Claude/Gemini 等多家 AI 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dg/ai-access 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 65 --> 70
-    line [66, 68, 69, 69]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 65 --> 71
+    line [66, 68, 69, 70]
 ```
 
-2026-11-01 66 → 2026-12-04 69（+3）
+2026-11-02 66 → 2026-12-05 70（+4）
 
 
 ---

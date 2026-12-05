@@ -1,6 +1,6 @@
 # staskh/awesome-math-and-trading
 
-⭐ 22 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/staskh/awesome-math-and-trading) · 个人维护
+⭐ 23 · MIT · 推送 2026-10-22 · [GitHub](https://github.com/staskh/awesome-math-and-trading) · 个人维护
 
 **面向量化交易者的数学、概率与 ML 资源策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "staskh/awesome-math-and-trading 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-18", "2026-12-05"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-01 21 → 2026-12-04 22（+1）
+2026-11-02 21 → 2026-12-05 23（+2）
 
 
 ---

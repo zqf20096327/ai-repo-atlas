@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-fable-5-2
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/sandbase-lab/awesome-fable-5-2) · [官网](https://www.sandbase.ai/lab/ai-videos/fable-5-2) · 组织维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/sandbase-lab/awesome-fable-5-2) · [官网](https://www.sandbase.ai/lab/ai-videos/fable-5-2) · 组织维护 · 中文 README
 
 **Claude Fable 5.2 生成作品的视频/提示词策展清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-fable-5-2 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-16", "2026-11-22", "2026-11-28", "2026-12-05"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-16 3 → 2026-12-04 5（+2）
+2026-11-16 3 → 2026-12-05 5（+2）
 
 
 ---

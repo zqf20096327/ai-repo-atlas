@@ -1,6 +1,6 @@
 # samber/awesome-ai-native
 
-⭐ 27 · Astro · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/samber/awesome-ai-native) · [官网](https://samber.github.io/awesome-ai-native/) · 个人维护
+⭐ 28 · Astro · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/samber/awesome-ai-native) · [官网](https://samber.github.io/awesome-ai-native/) · 个人维护
 
 **AI 原生产品精选清单：收录以 LLM 为本体的应用与工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "samber/awesome-ai-native 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 15 --> 28
-    line [18, 16, 21, 23, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 15 --> 29
+    line [18, 16, 21, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-01 18 → 2026-12-04 27（+9）
+2026-11-02 18 → 2026-12-05 28（+10）
 
 
 ---

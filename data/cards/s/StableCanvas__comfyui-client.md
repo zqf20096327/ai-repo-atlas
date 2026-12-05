@@ -1,6 +1,6 @@
 # StableCanvas/comfyui-client
 
-⭐ 152 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/StableCanvas/comfyui-client) · [官网](https://stablecanvas.github.io/comfyui-client/) · 个人维护
+⭐ 153 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/StableCanvas/comfyui-client) · [官网](https://stablecanvas.github.io/comfyui-client/) · 个人维护
 
 **ComfyUI 的 JS API 客户端，覆盖全部 REST/WebSocket 接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StableCanvas/comfyui-client 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 150 --> 153
-    line [152, 151, 152, 152]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 150 --> 154
+    line [152, 151, 152, 153]
 ```
 
-2026-11-01 152 → 2026-12-04 152（+0）
+2026-11-02 152 → 2026-12-05 153（+1）
 
 
 ---

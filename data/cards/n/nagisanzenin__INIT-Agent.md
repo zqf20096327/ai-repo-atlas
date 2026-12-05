@@ -1,6 +1,6 @@
 # nagisanzenin/INIT-Agent
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/nagisanzenin/INIT-Agent) · [官网](https://initlabs.si) · 个人维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/nagisanzenin/INIT-Agent) · [官网](https://initlabs.si) · 个人维护
 
 **可改写自身 harness 的自修改编码 agent（研究预览版）**
 
@@ -46,12 +46,12 @@ Rust 编写的编码 agent，允许模型在任务中修改自己的 harness—�
 ```mermaid
 xychart-beta
     title "nagisanzenin/INIT-Agent 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-08", "2026-11-13", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 19 --> 27
-    line [20, 22, 24, 25, 26, 26]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-13", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 19 --> 28
+    line [20, 22, 24, 25, 26, 27]
 ```
 
-2026-10-30 20 → 2026-12-04 26（+6）
+2026-10-31 20 → 2026-12-05 27（+7）
 
 
 ---

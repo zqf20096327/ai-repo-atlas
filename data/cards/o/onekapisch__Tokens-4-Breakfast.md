@@ -1,6 +1,6 @@
 # onekapisch/Tokens-4-Breakfast
 
-⭐ 29 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/onekapisch/Tokens-4-Breakfast) · [官网](https://www.tokens4breakfast.app) · 组织维护
+⭐ 30 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/onekapisch/Tokens-4-Breakfast) · [官网](https://www.tokens4breakfast.app) · 组织维护
 
 **Mac 菜单栏追踪 11 家 AI 工具用量、花费与限额的商用闭源应用**
 
@@ -45,13 +45,13 @@ macOS 菜单栏应用，聚合 Claude Code、Cursor、Codex、Copilot、OpenAI �
 
 ```mermaid
 xychart-beta
-    title "onekapisch/Tokens-4-Breakfast 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-11-16", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 21 --> 30
-    line [22, 23, 26, 27, 29]
+    title "onekapisch/Tokens-4-Breakfast 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-15", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 21 --> 31
+    line [22, 23, 26, 27, 29, 30]
 ```
 
-2026-11-01 22 → 2026-12-04 29（+7）
+2026-11-02 22 → 2026-12-05 30（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # taskade/awesome-vibe-coding
 
-⭐ 146 · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/taskade/awesome-vibe-coding) · [官网](https://www.taskade.com/create) · 组织维护
+⭐ 147 · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/taskade/awesome-vibe-coding) · [官网](https://www.taskade.com/create) · 组织维护
 
 **Taskade 维护的 vibe coding 工具与资源策展清单（350+ 条）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taskade/awesome-vibe-coding 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 141 --> 147
-    line [144, 145, 143, 142, 143, 144, 145, 144, 145, 146, 146]
+    title "taskade/awesome-vibe-coding 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 141 --> 148
+    line [145, 143, 142, 143, 144, 145, 144, 145, 146, 147]
 ```
 
-2026-11-01 144 → 2026-12-04 146（+2）
+2026-11-02 145 → 2026-12-05 147（+2）
 
 
 ---

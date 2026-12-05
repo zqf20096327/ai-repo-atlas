@@ -1,6 +1,6 @@
 # sibillo-ai/sibillo
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/sibillo-ai/sibillo) · [官网](https://sibillo.org/) · 组织维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/sibillo-ai/sibillo) · [官网](https://sibillo.org/) · 组织维护
 
 **自托管家庭私有 AI 助手：搜索、文档、代码沙盒与定时任务**
 
@@ -40,6 +40,18 @@
 > L3: **A private AI assistant for your whole household, on your own server.**
 > L31: - 🧠 **Your models.** Ollama, llama.cpp, vLLM, LM Studio or OpenRouter, local
 > L143:  Every member of the household reaches Sibillo on your server over HTTPS. Sibillo talks to the models you choose a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sibillo-ai/sibillo 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

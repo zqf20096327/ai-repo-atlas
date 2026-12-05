@@ -1,6 +1,6 @@
 # fluyeporlaweb/mcp-x-intelligence
 
-⭐ 50 · TypeScript · 推送 2026-08-17 · [GitHub](https://github.com/fluyeporlaweb/mcp-x-intelligence) · 个人维护
+⭐ 51 · TypeScript · 推送 2026-08-17 · [GitHub](https://github.com/fluyeporlaweb/mcp-x-intelligence) · 个人维护
 
 **面向 Claude/Cursor 等 AI agent 的 X/Twitter 只读研究 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fluyeporlaweb/mcp-x-intelligence 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 48 --> 51
-    line [50, 49, 50, 50]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 48 --> 52
+    line [50, 49, 50, 51]
 ```
 
-2026-11-01 50 → 2026-12-04 50（+0）
+2026-11-02 50 → 2026-12-05 51（+1）
 
 
 ---

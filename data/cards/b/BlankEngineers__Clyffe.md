@@ -44,13 +44,13 @@ Blank Engineers 团队发布的实验性语言模型 Clyffe（ARC-LB-01）：不
 
 ```mermaid
 xychart-beta
-    title "BlankEngineers/Clyffe 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-04"]
+    title "BlankEngineers/Clyffe 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-05"]
     y-axis "stars" 3 --> 31
-    line [5, 29]
+    line [5, 29, 29]
 ```
 
-2026-11-26 5 → 2026-12-04 29（+24）
+2026-11-26 5 → 2026-12-05 29（+24）
 
 
 ---

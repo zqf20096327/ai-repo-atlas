@@ -1,6 +1,6 @@
 # huodebing-alt/anima
 
-⭐ 13 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/huodebing-alt/anima) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/huodebing-alt/anima) · 个人维护
 
 **在本地小模型上 24/7 运行的常驻 AI agent，带持久记忆与睡眠巩固**
 
@@ -46,12 +46,12 @@ Anima 是运行于本机的自主 AI agent：以 Ollama + 2B 模型驱动，纯�
 ```mermaid
 xychart-beta
     title "huodebing-alt/anima 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-11-28", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-02", "2026-11-15", "2026-11-28", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-01 10 → 2026-12-04 13（+3）
+2026-11-02 10 → 2026-12-05 14（+4）
 
 
 ---

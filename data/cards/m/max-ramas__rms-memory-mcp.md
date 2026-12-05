@@ -1,6 +1,6 @@
 # max-ramas/rms-memory-mcp
 
-⭐ 66 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/max-ramas/rms-memory-mcp) · [官网](https://rms-ds.com/) · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/max-ramas/rms-memory-mcp) · [官网](https://rms-ds.com/) · 个人维护
 
 **为 AI 编码 Agent 提供本地持久化跨 IDE 记忆的 MCP 服务器**
 
@@ -47,12 +47,12 @@ Rust 编写的本地 MCP 服务器，把项目上下文存入集中式 Markdown 
 ```mermaid
 xychart-beta
     title "max-ramas/rms-memory-mcp 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
     y-axis "stars" 38 --> 68
     line [62, 40, 65, 66, 66]
 ```
 
-2026-11-01 62 → 2026-12-04 66（+4）
+2026-11-02 62 → 2026-12-05 66（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # yuhhhong/codex-plugin-agy
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/yuhhhong/codex-plugin-agy) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yuhhhong/codex-plugin-agy) · 个人维护 · 中文 README
 
 **Antigravity 插件：调用本机 Codex CLI 做代码审查与任务委派**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuhhhong/codex-plugin-agy 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-04 3（+0）
+2026-12-03 3 → 2026-12-05 4（+1）
 
 
 ---

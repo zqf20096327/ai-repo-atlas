@@ -1,6 +1,6 @@
 # google-deepmind/chex
 
-⭐ 957 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/google-deepmind/chex) · [官网](https://chex.readthedocs.io) · 组织维护
+⭐ 958 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/google-deepmind/chex) · [官网](https://chex.readthedocs.io) · 组织维护
 
 **JAX 代码的测试与调试工具库：断言、变体测试、调试变换**
 
@@ -46,12 +46,12 @@ DeepMind 维护的 Python 工具库，面向编写 JAX 代码的开发者。提�
 ```mermaid
 xychart-beta
     title "google-deepmind/chex 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
     y-axis "stars" 956 --> 959
-    line [958, 957, 958, 957, 957]
+    line [958, 957, 958, 957, 958]
 ```
 
-2026-11-01 958 → 2026-12-04 957（-1）
+2026-11-02 958 → 2026-12-05 958（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Timestral
 
-⭐ 5 · Python · 推送 2026-10-19 · [GitHub](https://github.com/47thtechcorner/RayCodes_Timestral) · [官网](https://youtu.be/aaKlUfosjwM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Mistral Timestral 在 CPU 本地做零样本时序概率预测的项目合集**
 

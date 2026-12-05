@@ -1,10 +1,10 @@
 # ovg-project/kvcached
 
-⭐ 2,060 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
+⭐ 2,060 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ovg-project/kvcached) · 组织维护
 
-**给 LLM 推理引擎提供共享 GPU 上弹性 KV cache 的库**
+**共享 GPU 上 LLM 服务的弹性 KV cache 虚拟化库**
 
-kvcached 是面向 LLM serving/training 场景的 KV cache 库，引入操作系统式虚拟内存抽象，将 GPU 虚拟地址与物理内存分配解耦：先保留虚拟内存，缓存实际使用时再绑定物理显存，实现按需分配与多模型弹性共享。以插件形式集成到 SGLang 与 vLLM，通过环境变量启用，支持前缀缓存、流水线并行、内存上限控制、前端路由与空闲休眠，提供 PyPI、源码与 Docker 三种安装方式，要求 Python 3.10-3.13 与 PyTorch ≥ 2.10。
+kvcached 是面向 LLM serving/training 的 KV cache 库，通过 OS 式虚拟内存抽象，将 KV cache 的 GPU 虚拟地址与物理显存分配解耦，实现按需弹性分配与回收。以插件形式集成到现有 SGLang/vLLM 环境，支持内存限额控制、前端路由与空闲休眠、自动前缀缓存与流水线并行，兼容 NVIDIA 与 AMD(ROCm) GPU。提供 PyPI、源码与 Docker 安装方式，配套 benchmark 脚本验证效果。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ kvcached 是面向 LLM serving/training 场景的 KV cache 库，引入操作系
 
 ## 能力要点
 
-- KV cache 弹性分配与回收，运行时映射解耦逻辑与物理显存
-- 以插件方式集成 SGLang 与 vLLM，环境变量启用无需改引擎
-- 支持 vLLM APC 与 SGLang RadixCache 前缀缓存、流水线并行
-- 支持 NVIDIA CUDA 与 AMD ROCm，ROCm 默认非连续布局
+- KV cache 弹性分配：按实际负载动态分配与回收 GPU 显存
+- GPU 虚拟内存抽象：逻辑 KV 与物理显存通过运行时映射解耦
+- 以插件集成 SGLang 与 vLLM，支持 MHA/GQA/MLA/滑动窗口/混合注意力
+- 提供 kvcached CLI 与带版本的生产控制 API 做内存限额
 
 ## 适用场景
 
-- 多个 LLM 在同一 GPU 上弹性共存部署，省去静态显存划分
-- Serverless 场景下模型按需启停、按需分配 KV 内存
-- 检索/推理/摘要等多模型流水线在有限显存上运行
-- LLM 推理与训练、微调等其他 GPU 任务共存
+- 多个 LLM 弹性共享单卡显存并发部署
+- 按需启停模型的 serverless LLM 部署
+- 推理与训练/微调等 GPU 任务混部
+- 流水线中多个专用模型的组合 AI 系统部署
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ kvcached 是面向 LLM serving/training 场景的 KV cache 库，引入操作系
 
 > L18: kvcached (KV cache daemon) is a KV cache library for LLM serving/training on **shared GPUs**. By bringing OS-style 
 > L29: - **Support mainstream serving engines**: integrate with SGLang and vLLM.
-> L96: - SGLang (tested with v0.5.20) or vLLM (tested with v0.30.0)
+> L98: kvcached can be installed as a plugin with existing SGLang or vLLM environment.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ovg-project/kvcached 星数(近 18 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 1948 --> 2070
     line [2018, 1958, 2034, 2038, 2037, 2040, 2041, 2045, 2049, 2050, 2051, 2052, 2054, 2055, 2056, 2058, 2060, 2060]
 ```
 
-2026-11-01 2,018 → 2026-12-04 2,060（+42）
+2026-11-02 2,018 → 2026-12-05 2,060（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `2fc4cbccf5ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fdae30b11bc8` · [字段定义](../../DATASET.md)*

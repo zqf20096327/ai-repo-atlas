@@ -1,6 +1,6 @@
 # FrederikRogalski/tinycoral
 
-⭐ 22 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/FrederikRogalski/tinycoral) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/FrederikRogalski/tinycoral) · 个人维护
 
 **让 tinygrad 模型直接跑在 Coral Edge TPU 上的编译器与驱动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FrederikRogalski/tinycoral 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 16 --> 23
-    line [19, 17, 19, 20, 22, 22]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 16 --> 24
+    line [19, 17, 19, 20, 22, 23]
 ```
 
-2026-11-01 19 → 2026-12-04 22（+3）
+2026-11-02 19 → 2026-12-05 23（+4）
 
 
 ---

@@ -1,58 +1,58 @@
 # alesha-pro/llm.asm
 
-⭐ 5,446 · Assembly · MIT · 推送 2026-12-03 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 5,821 · Assembly · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
-**纯 x86-64 汇编实现的 LLM 推理、裸机 OS 与训练器合集**
+**裸机 UEFI Ring-0 AI 操作系统，单卡运行 MoE 模型**
 
-由多个子项目组成：纯 NASM 汇编实现的 Qwen3-0.6B 推理引擎（33.2 KB ELF）、可从 USB/UEFI 启动的裸机 OS（39.2 KB）、从零实现的 Mini-GPT 训练器（带 Braille TUI）、GPU 裸机引擎与 UEFI OS、Ring -1 hypervisor、eBPF LSM 等。通过 make 从源码构建，无需 libc 与运行时依赖；README 给出与 llama.cpp CPU 推理的多线程吞吐对比数据及 PyTorch 数值一致性验证。要求支持 AVX2+FMA+F16C 的 x86-64 CPU，可用 nasm 与 GNU binutils 构建。
+以纯 x86-64 NASM 与手写 Ampere SASS 编写的 UEFI Ring-0 可执行系统：从 UEFI 直接引导 RTX 3090，不依赖 Linux、CUDA、NVIDIA 驱动与 libc，在显存内运行 35B MoE 模型（64K 上下文）。内置 Tiny C 编译器与 RAM-FS，模型可调用 agent 工具编写、编译并热重载 Ring-0 C 应用；提供分屏 UI、OpenAI 兼容 HTTP/SSE API（:8080）与 nvtop 风格 GPU HUD。构建需 nasm、binutils、dosfstools、mtools、python3；运行需 Ampere GPU 与 e1000 系网卡方可提供网络 API。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 100% x86-64 NASM 汇编实现，零 C、零 libc、零运行时依赖
-- 含推理引擎、裸机可启动 OS、Mini-GPT 训练器等多个子项目
-- 提供 FAST_Q8 INT8xINT8 AVX2+F16C 内核与并行 GQA
-- README 附多线程吞吐基准与 PyTorch 数值一致性验证
+- UEFI 裸机引导，运行时不依赖 Linux/CUDA/驱动/libc
+- 模型可生成并热重载 Ring-0 C 应用（内置 Tiny C 编译器与 RAM-FS）
+- OpenAI 格式 HTTP/SSE API 与可编辑 Web UI（纯 NASM TCP/IPv4 实现）
+- 仓库含 7 个低层 AI 子系统：GPU 引擎、CPU 引擎、裸机 OS、Mini-GPT 训练器、hypervisor、eBPF 守卫等
 
 ## 适用场景
 
-- 在无操作系统的裸机环境运行 Qwen3 模型推理
-- 从零学习 Transformer 推理与训练的汇编级实现
-- 构建极小体积、无依赖的 LLM 运行环境
+- 在单张 RTX 3090 上离线运行 Qwen 系列模型并对话
+- 让模型在运行时生成、编译并热重载原生 C 或 Web 应用
+- 研究 UEFI 裸机 GPU 初始化与手写 SASS 推理内核
 
 ## 场景标签
 
-`推理引擎` `模型训练` · 领域:训练与推理
+`推理引擎` `聊天机器人` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: |`00`|`00-engine/` · **Zero-Linux Bare-Metal GPU Engine & UEFI OS** (`Qwen3.6-35B-A3B` / `Qwen3.5-35B-A3B`)|**528 K
-> L60: git clone https://github.com/alesha-pro/llm.asm.git && cd llm.asm
-> L75: - **Requirements:** x86-64 CPU with **AVX2 + FMA + F16C** (Phases 1–2 also build for AVX + SSE4.1 only with `AVX1=1
+> L5: **A self-evolving Ring-0 AI operating system and GPU inference engine written in pure x86-64 NASM and hand-assembled
+> L33: - **Live Themes, Reasoning & Ring-0 `:8080` API:** `set_theme` repaints `1280x800` in `<2 ms`; `/effort off|low|hig
+> L109: Write the resulting ISO to a USB drive or attach it as a UEFI CD-ROM (`q35`, `OVMF`, VFIO GPU passthrough, RAM >= 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "alesha-pro/llm.asm 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 5974
-    line [159, 1455, 2147, 2855, 3649, 4275, 4703, 5446]
+    title "alesha-pro/llm.asm 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 6387
+    line [159, 1455, 2147, 2855, 3649, 4275, 4703, 5446, 5821]
 ```
 
-2026-11-26 159 → 2026-12-04 5,446（+5,287）
+2026-11-26 159 → 2026-12-05 5,821（+5,662）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `19553366da08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7db06601d8ef` · [字段定义](../../DATASET.md)*

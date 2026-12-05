@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ThomasTartrau/n8n-nodes-claude-code-cli 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-01 77 → 2026-12-04 77（+0）
+2026-11-02 77 → 2026-12-05 77（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gryszzz/open-thymos
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/gryszzz/open-thymos) · [官网](https://gryszzz.github.io/open-thymos/) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/gryszzz/open-thymos) · [官网](https://gryszzz.github.io/open-thymos/) · 个人维护
 
 **AI agent 沙箱治理运行时：对每个动作做授权、审计与可重放**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gryszzz/open-thymos 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-05"]
     y-axis "stars" 18 --> 22
     line [21, 20, 19, 19]
 ```
 
-2026-11-01 21 → 2026-12-04 19（-2）
+2026-11-02 21 → 2026-12-05 19（-2）
 
 
 ---

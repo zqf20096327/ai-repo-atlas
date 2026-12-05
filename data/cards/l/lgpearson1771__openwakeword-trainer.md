@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lgpearson1771/openwakeword-trainer 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "lgpearson1771/openwakeword-trainer 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-01 16 → 2026-12-04 17（+1）
+2026-11-02 16 → 2026-12-05 17（+1）
 
 
 ---

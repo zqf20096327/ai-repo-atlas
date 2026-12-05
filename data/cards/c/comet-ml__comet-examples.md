@@ -1,6 +1,6 @@
 # comet-ml/comet-examples
 
-⭐ 177 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/comet-ml/comet-examples) · 组织维护
+⭐ 177 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/comet-ml/comet-examples) · 组织维护
 
 **Comet ML 实验追踪的代码示例集（多框架）**
 
@@ -44,12 +44,12 @@ Comet 官方维护的机器学习示例仓库，展示如何在 PyTorch、Keras�
 ```mermaid
 xychart-beta
     title "comet-ml/comet-examples 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-05"]
     y-axis "stars" 174 --> 178
     line [175, 176, 177, 177]
 ```
 
-2026-11-01 175 → 2026-12-04 177（+2）
+2026-11-02 175 → 2026-12-05 177（+2）
 
 
 ---

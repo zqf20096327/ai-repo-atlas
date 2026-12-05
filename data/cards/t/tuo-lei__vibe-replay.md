@@ -1,6 +1,6 @@
 # tuo-lei/vibe-replay
 
-⭐ 39 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tuo-lei/vibe-replay) · [官网](https://vibe-replay.com) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tuo-lei/vibe-replay) · [官网](https://vibe-replay.com) · 个人维护
 
 **把 AI 编程会话转为可分享动画回放并做用量分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tuo-lei/vibe-replay 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-04"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 38, 39, 39]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-05"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 38, 39, 40]
 ```
 
-2026-11-01 38 → 2026-12-04 39（+1）
+2026-11-02 38 → 2026-12-05 40（+2）
 
 
 ---

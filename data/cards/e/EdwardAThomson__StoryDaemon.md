@@ -1,6 +1,6 @@
 # EdwardAThomson/StoryDaemon
 
-⭐ 44 · Python · 推送 2026-11-29 · [GitHub](https://github.com/EdwardAThomson/StoryDaemon) · 个人维护
+⭐ 44 · Python · 推送 2026-12-04 · [GitHub](https://github.com/EdwardAThomson/StoryDaemon) · 个人维护
 
 **面向创作者的自治 agent 长篇小说生成系统**
 
@@ -47,12 +47,12 @@ Python 编写的长篇小说生成系统，通过 story tick 循环逐场景推�
 ```mermaid
 xychart-beta
     title "EdwardAThomson/StoryDaemon 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
     y-axis "stars" 40 --> 45
     line [41, 43, 44, 44]
 ```
 
-2026-11-01 41 → 2026-12-04 44（+3）
+2026-11-02 41 → 2026-12-05 44（+3）
 
 
 ---

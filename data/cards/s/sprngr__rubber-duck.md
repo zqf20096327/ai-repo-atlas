@@ -41,6 +41,18 @@
 > L121: > Full install provides `rubber-duck` agent that invokes `duck-policy` skill by default + `duckling` subagent to w
 > L135: Replace `"<target>"` with one or more of: `opencode`, `copilot`, `claude` (comma-separated in quotes).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sprngr/rubber-duck 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1708477d58dc` · [字段定义](../../DATASET.md)*

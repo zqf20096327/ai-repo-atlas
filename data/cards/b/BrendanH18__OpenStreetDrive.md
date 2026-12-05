@@ -1,6 +1,6 @@
 # BrendanH18/OpenStreetDrive
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
 
 **基于 OpenStreetMap 的 3D 驾驶模拟器与基准，供对比不同 AI 驾驶决策**
 
@@ -41,6 +41,18 @@
 > L3: OpenStreetDrive is an open-source 3D driving simulator and benchmark built on OpenStreetMap. Compare the built-in ru
 > L13: Any of four driver types can take the wheel: a deterministic `Rules` baseline, a decision model such as TypeSafe AI
 > L68: In the driving HUD, click **Decision** (TypeSafe for Jev, OpenRouter Decisions, SubQ, Liquid AI, Baseten, DeepInfra
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BrendanH18/OpenStreetDrive 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-04 15 → 2026-12-05 15（+0）
 
 
 ---

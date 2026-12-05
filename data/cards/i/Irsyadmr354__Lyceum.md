@@ -1,6 +1,6 @@
 # Irsyadmr354/Lyceum
 
-⭐ 113 · 推送 2026-12-03 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
+⭐ 114 · 推送 2026-12-04 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
 **面向任意 LLM 的 41 行系统提示词：统一身份框架与两条排除边界**
 
@@ -40,6 +40,18 @@ Royan 构建的模型无关系统提示词文件 Lyceum.md（41 行、2,619 字�
 > L24: **Lyceum** is a 41-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear fra
 > L26: No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame
 > L91: Paste `Lyceum.md` into the **system prompt**, **custom instructions**, or as the **first message** of a fresh sessi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Irsyadmr354/Lyceum 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 112 --> 115
+    line [113, 114]
+```
+
+2026-12-04 113 → 2026-12-05 114（+1）
 
 
 ---

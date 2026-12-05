@@ -1,6 +1,6 @@
 # chncaesar/opencode-plugin-memory
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chncaesar/opencode-plugin-memory) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/chncaesar/opencode-plugin-memory) · 个人维护 · 中文 README
 
 **OpenCode 插件：LLM 提议项目记忆，人工合 PR 才生效**
 
@@ -40,6 +40,18 @@
 > L7: PR-gated persistent memory for OpenCode (with read-only support for Google Antigravity): global knowledge that follo
 > L31: 3. A human reviews the PR and merges it. Merge is the gate.
 > L42: This plugin supports OpenCode 2.x only. See the user guide for manual config entries, local-clone installs, and all
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chncaesar/opencode-plugin-memory 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-04 14 → 2026-12-05 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # daven55663/SentriPet-AI
 
-⭐ 10 · C# · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/daven55663/SentriPet-AI) · [官网](https://daven55663.github.io/SentriPet-AI/) · 个人维护 · 中文 README
+⭐ 13 · C# · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/daven55663/SentriPet-AI) · [官网](https://daven55663.github.io/SentriPet-AI/) · 个人维护 · 中文 README
 
 **桌面宠物：显示 Claude/Codex/Copilot 等订阅额度余量并提醒用掉**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "daven55663/SentriPet-AI 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-04"]
-    y-axis "stars" 5 --> 11
-    line [6, 10]
+    title "daven55663/SentriPet-AI 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 5 --> 14
+    line [6, 10, 13]
 ```
 
-2026-10-18 6 → 2026-12-04 10（+4）
+2026-10-18 6 → 2026-12-05 13（+7）
 
 
 ---

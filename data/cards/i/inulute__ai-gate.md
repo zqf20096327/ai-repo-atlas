@@ -1,6 +1,6 @@
 # inulute/ai-gate
 
-⭐ 224 · TypeScript · GPL-3.0 · 推送 2026-08-16 · [GitHub](https://github.com/inulute/ai-gate) · [官网](https://aigate.inulute.com) · 个人维护
+⭐ 225 · TypeScript · GPL-3.0 · 推送 2026-08-16 · [GitHub](https://github.com/inulute/ai-gate) · [官网](https://aigate.inulute.com) · 个人维护
 
 **桌面聚合客户端：在一个应用内同时使用多个 AI 网页工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "inulute/ai-gate 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 219 --> 225
-    line [221, 220, 222, 221, 222, 223, 224]
+    title "inulute/ai-gate 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 219 --> 226
+    line [221, 220, 222, 221, 222, 223, 224, 225]
 ```
 
-2026-11-01 221 → 2026-12-04 224（+3）
+2026-11-02 221 → 2026-12-05 225（+4）
 
 
 ---

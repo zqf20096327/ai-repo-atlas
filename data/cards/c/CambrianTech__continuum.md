@@ -1,6 +1,6 @@
 # CambrianTech/continuum
 
-⭐ 39 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
+⭐ 39 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
 
 **本地优先的持续学习 AI agent 社会运行平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CambrianTech/continuum 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-05"]
     y-axis "stars" 35 --> 40
     line [38, 36, 38, 39, 39]
 ```
 
-2026-11-01 38 → 2026-12-04 39（+1）
+2026-11-02 38 → 2026-12-05 39（+1）
 
 
 ---

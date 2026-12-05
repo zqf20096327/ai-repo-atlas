@@ -1,6 +1,6 @@
 # NVIDIA/GeoNeMo
 
-⭐ 172 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NVIDIA/GeoNeMo) · [官网](https://nvidia.github.io/GeoNeMo/) · 组织维护
+⭐ 205 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NVIDIA/GeoNeMo) · [官网](https://nvidia.github.io/GeoNeMo/) · 组织维护
 
 **把通用 AI agent 武装为地理空间 agent 的工具包**
 
@@ -45,13 +45,13 @@ NVIDIA 的 GeoNeMo Toolkit 为通用 AI agent 提供地理空间技能、知识�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/GeoNeMo 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 98 --> 178
-    line [104, 172]
+    title "NVIDIA/GeoNeMo 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 94 --> 215
+    line [104, 172, 205]
 ```
 
-2026-12-03 104 → 2026-12-04 172（+68）
+2026-12-03 104 → 2026-12-05 205（+101）
 
 
 ---

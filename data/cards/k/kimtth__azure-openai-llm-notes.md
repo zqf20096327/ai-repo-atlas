@@ -1,6 +1,6 @@
 # kimtth/azure-openai-llm-notes
 
-⭐ 423 · Python · 推送 2026-12-02 · [GitHub](https://github.com/kimtth/azure-openai-llm-notes) · 个人维护
+⭐ 424 · Python · 推送 2026-12-02 · [GitHub](https://github.com/kimtth/azure-openai-llm-notes) · 个人维护
 
 **面向 Azure OpenAI 与 LLM 开发者的策展资源清单，每月更新**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kimtth/azure-openai-llm-notes 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 408 --> 424
-    line [421, 422, 409, 422, 423, 423]
+    title "kimtth/azure-openai-llm-notes 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 408 --> 425
+    line [422, 409, 422, 423, 424]
 ```
 
-2026-11-01 421 → 2026-12-04 423（+2）
+2026-11-02 422 → 2026-12-05 424（+2）
 
 
 ---

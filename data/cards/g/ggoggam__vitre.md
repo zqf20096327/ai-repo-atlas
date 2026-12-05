@@ -1,6 +1,6 @@
 # ggoggam/vitre
 
-⭐ 59 · Kotlin · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ggoggam/vitre) · [官网](https://javadoc.io/doc/dev.ggoggam.vitre/vitre-core/latest/index.html) · 个人维护
+⭐ 60 · Kotlin · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ggoggam/vitre) · [官网](https://javadoc.io/doc/dev.ggoggam.vitre/vitre-core/latest/index.html) · 个人维护
 
 **Kotlin 多平台的内嵌 WebView 自动化库，可经 MCP 供 agent 调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ggoggam/vitre 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05"]
     y-axis "stars" 53 --> 113
-    line [106, 108, 73, 67, 62, 60, 59, 58, 59, 59]
+    line [106, 108, 73, 67, 62, 60, 59, 58, 59, 60]
 ```
 
-2026-11-01 106 → 2026-12-04 59（-47）
+2026-11-02 106 → 2026-12-05 60（-46）
 
 
 ---

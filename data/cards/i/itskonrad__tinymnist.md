@@ -1,6 +1,6 @@
 # itskonrad/tinymnist
 
-⭐ 1,292 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/itskonrad/tinymnist) · [官网](https://itskonrad.com/blog/neural-network-in-200-lines-of-c/) · 个人维护
+⭐ 1,291 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/itskonrad/tinymnist) · [官网](https://itskonrad.com/blog/neural-network-in-200-lines-of-c/) · 个人维护
 
 **纯 C 实现的极简 MNIST 手写数字分类神经网络**
 
@@ -39,6 +39,18 @@
 
 > L8: **tinymnist** is a minimal neural network in pure C that learns to classify handwritten MNIST digits. ~250 lines, no
 > L10: **784 → 256 (ReLU) → 10 (softmax)** · cross-entropy loss · SGD with momentum
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itskonrad/tinymnist 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 1290 --> 1293
+    line [1292, 1291]
+```
+
+2026-12-04 1,292 → 2026-12-05 1,291（-1）
 
 
 ---

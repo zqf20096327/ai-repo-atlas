@@ -40,6 +40,18 @@ RSR-core 实现针对低比特量化矩阵的矩阵向量乘法（matvec）内�
 > L5: This repository contains the core kernels, model integrations, and benchmarking code for **RSR** across CPU and CUDA
 > L7: This is especially useful for workloads such as low-bit LLM inference, where decoding repeatedly applies quantized m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UIC-InDeXLab/RSR-core 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `0215fb412db7` · [字段定义](../../DATASET.md)*

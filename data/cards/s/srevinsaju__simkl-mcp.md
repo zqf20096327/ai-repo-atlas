@@ -41,6 +41,18 @@
 > L23: Any MCP client that supports remote servers with OAuth works the same way: the server supports Dynamic Client Regis
 > L59: The server is one Rust binary: the MCP endpoint at `/mcp`, an OAuth 2.1 authorization server in front of Simkl's AU
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srevinsaju/simkl-mcp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1f301cf13d84` · [字段定义](../../DATASET.md)*

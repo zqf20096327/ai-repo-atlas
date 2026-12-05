@@ -1,6 +1,6 @@
 # Genrius-AI/pingala8-llm
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/Genrius-AI/pingala8-llm) · [官网](https://genrius-ai.github.io/pingala8-llm/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **2-bit 无重训 LLM 压缩格式：省 VRAM 的 llama.cpp 补丁与模型文件**
 
@@ -11,7 +11,7 @@ Pingala-8 是面向 llama.cpp 的 2-bit 量化格式，基于小状态格状编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

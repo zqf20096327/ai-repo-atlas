@@ -1,6 +1,6 @@
 # vincenzodomina/supaclaw
 
-⭐ 61 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/vincenzodomina/supaclaw) · [官网](https://github.com/vincenzodomina/supaclaw) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/vincenzodomina/supaclaw) · [官网](https://github.com/vincenzodomina/supaclaw) · 个人维护
 
 **基于 Supabase 内置能力的 OpenClaw 简化版 agent 运行环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vincenzodomina/supaclaw 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 59 --> 62
-    line [61, 60, 61, 61]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 59 --> 63
+    line [61, 60, 61, 62]
 ```
 
-2026-11-01 61 → 2026-12-04 61（+0）
+2026-11-02 61 → 2026-12-05 62（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nihen/ah
 
-⭐ 11 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nihen/ah) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nihen/ah) · 个人维护
 
 **统一 CLI：搜索、查看并恢复多家 AI 编码 agent 的会话记录**
 
@@ -46,13 +46,13 @@ Rust 编写的命令行工具，从 Claude Code、Codex、Gemini CLI、Cursor、
 
 ```mermaid
 xychart-beta
-    title "nihen/ah 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    title "nihen/ah 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-03 10 → 2026-12-04 11（+1）
+2026-12-03 10 → 2026-12-05 11（+1）
 
 
 ---

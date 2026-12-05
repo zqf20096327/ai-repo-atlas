@@ -41,6 +41,18 @@
 > L5: This MCP server dynamically generates tools from Bambuddy's OpenAPI spec at startup, giving your AI assistant access
 > L11: By default, only **3 meta-tools** are registered with the AI assistant:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrMebelMan/bambuddy-mcp 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fc3324d0cb62` · [字段定义](../../DATASET.md)*

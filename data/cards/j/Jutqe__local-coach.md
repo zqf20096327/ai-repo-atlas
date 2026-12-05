@@ -1,6 +1,6 @@
 # Jutqe/local-coach
 
-⭐ 4 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Jutqe/local-coach) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Jutqe/local-coach) · 个人维护 · 中文 README
 
 **本地运行的私人教练-心理陪伴应用，从 Obsidian 笔记学习**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Jutqe/local-coach 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-21", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-21 3 → 2026-12-04 4（+1）
+2026-11-21 3 → 2026-12-05 5（+2）
 
 
 ---

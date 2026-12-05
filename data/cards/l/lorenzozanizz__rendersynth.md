@@ -1,6 +1,6 @@
 # lorenzozanizz/rendersynth
 
-⭐ 28 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lorenzozanizz/rendersynth) · [官网](https://lorenzozanizz.github.io/rendersynth/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lorenzozanizz/rendersynth) · [官网](https://lorenzozanizz.github.io/rendersynth/) · 个人维护
 
 **Blender 扩展：无代码生成计算机视觉合成图像数据集**
 
@@ -45,12 +45,12 @@ Blender 4.5+ 扩展，通过程序化随机化与批量渲染生成带标注的�
 ```mermaid
 xychart-beta
     title "lorenzozanizz/rendersynth 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 23 --> 29
     line [28, 24, 28, 28]
 ```
 
-2026-11-01 28 → 2026-12-04 28（+0）
+2026-11-02 28 → 2026-12-05 28（+0）
 
 
 ---

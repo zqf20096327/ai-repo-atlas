@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ethan741205/dsh-strata-sync 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-04"]
+    title "ethan741205/dsh-strata-sync 星数(近 3 点)"
+    x-axis ["2026-11-20", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-20 3 → 2026-12-04 4（+1）
+2026-11-20 3 → 2026-12-05 4（+1）
 
 
 ---

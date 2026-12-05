@@ -41,6 +41,18 @@
 > L63: 1. Random Forest Regressor
 > L68: 2. XGBoost Regressor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/car-price-prediction 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-04 20 → 2026-12-05 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `780543bb4c04` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # fabriziosalmi/DevGPT
 
-⭐ 71 · GPL-3.0 · 推送 2026-07-18 · [GitHub](https://github.com/fabriziosalmi/DevGPT) · [官网](https://chat.openai.com/g/g-eN7HtAqXW-code-togheter) · 个人维护
+⭐ 71 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/fabriziosalmi/DevGPT) · [官网](https://chat.openai.com/g/g-eN7HtAqXW-code-togheter) · 个人维护
 
 **面向开发者的编码助手自定义 GPT/提示词包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fabriziosalmi/DevGPT 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 69 --> 72
     line [71, 70, 71, 71]
 ```
 
-2026-11-01 71 → 2026-12-04 71（+0）
+2026-11-02 71 → 2026-12-05 71（+0）
 
 
 ---

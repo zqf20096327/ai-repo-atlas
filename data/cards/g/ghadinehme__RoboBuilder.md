@@ -1,6 +1,6 @@
 # ghadinehme/RoboBuilder
 
-⭐ 5 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ghadinehme/RoboBuilder) · [官网](https://ghadinehme.com/robobuilder.github.io/) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/RoboBuilder) · [官网](https://ghadinehme.com/robobuilder.github.io/) · 组织维护
 
 **让编码 agent 联合设计机器人硬件与程序的基准**
 
@@ -45,12 +45,12 @@ MIT 出品的机器人共设计基准：编码 agent 用标准积木零件、电
 ```mermaid
 xychart-beta
     title "ghadinehme/RoboBuilder 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-03 5 → 2026-12-04 5（+0）
+2026-12-03 5 → 2026-12-05 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # denysdovhan/home-assistant-developer
 
-⭐ 44 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/denysdovhan/home-assistant-developer) · [官网](https://contributors.home-assistant.io/) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/denysdovhan/home-assistant-developer) · [官网](https://contributors.home-assistant.io/) · 个人维护
 
 **开发 Home Assistant 集成与卡片的 agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "denysdovhan/home-assistant-developer 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 3 --> 47
-    line [6, 9, 33, 39, 40, 41, 42, 43, 44, 44]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 3 --> 48
+    line [6, 9, 33, 39, 40, 41, 42, 43, 44, 45]
 ```
 
-2026-10-31 6 → 2026-12-04 44（+38）
+2026-10-31 6 → 2026-12-05 45（+39）
 
 
 ---

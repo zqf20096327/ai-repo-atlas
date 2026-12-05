@@ -1,6 +1,6 @@
 # 2witstudios/PurePoint
 
-⭐ 27 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
+⭐ 27 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
 
 **macOS 上并行管理多个编码 agent 的终端工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2witstudios/PurePoint 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-01 27 → 2026-12-04 27（+0）
+2026-11-02 27 → 2026-12-05 27（+0）
 
 
 ---

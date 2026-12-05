@@ -1,6 +1,6 @@
 # vulture-s/arkiv
 
-⭐ 81 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/vulture-s/arkiv) · [官网](https://vulture-s.github.io/arkiv/) · 个人维护 · 中文 README
+⭐ 82 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/vulture-s/arkiv) · [官网](https://vulture-s.github.io/arkiv/) · 个人维护 · 中文 README
 
 **给独立 DIT 与小团队的本地优先媒体资产管理器，AI 元数据与语义搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vulture-s/arkiv 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-11", "2026-11-14", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 76 --> 82
-    line [77, 78, 79, 80, 81, 81]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-11", "2026-11-14", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 76 --> 83
+    line [77, 78, 79, 80, 81, 82]
 ```
 
-2026-11-01 77 → 2026-12-04 81（+4）
+2026-11-02 77 → 2026-12-05 82（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # FutureMLS-Lab/FlashStates
 
-⭐ 395 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FutureMLS-Lab/FlashStates) · [官网](https://flashstates.ai/) · 组织维护
+⭐ 404 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FutureMLS-Lab/FlashStates) · [官网](https://flashstates.ai/) · 组织维护
 
 **面向 Agent 式 LLM 推理的混合状态管理 vLLM 扩展**
 
@@ -40,6 +40,18 @@ FlashStates 针对 Agent 式推理中每轮重发增长上下文的场景，在�
 > L3: Unlocking Flexible Hybrid State Management for Agentic LLM Inference
 > L36: - **FlashStates' vLLM** (FutureMLS-Lab/vllm, vLLM v0.33.0) and
 > L111: Clients use vLLM's OpenAI-compatible API unchanged. docs/what-flashstate-changes.md explains each FlashStates flag
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FutureMLS-Lab/FlashStates 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 394 --> 405
+    line [395, 404]
+```
+
+2026-12-04 395 → 2026-12-05 404（+9）
 
 
 ---

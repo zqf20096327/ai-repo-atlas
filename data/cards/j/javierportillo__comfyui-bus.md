@@ -1,6 +1,6 @@
 # javierportillo/comfyui-bus
 
-⭐ 9 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/javierportillo/comfyui-bus) · 个人维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/javierportillo/comfyui-bus) · 个人维护
 
 **ComfyUI 工作流的 Bus 节点：按 id 远程继承传递成员**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "javierportillo/comfyui-bus 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-25", "2026-12-05"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-11-25 9 → 2026-12-04 9（+0）
+2026-11-25 9 → 2026-12-05 9（+0）
 
 
 ---

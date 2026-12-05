@@ -1,6 +1,6 @@
 # rakshazi/anima-prompting
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/rakshazi/anima-prompting) · [官网](https://rakshazi.me/blog/anima-prompting-skill/) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/rakshazi/anima-prompting) · [官网](https://rakshazi.me/blog/anima-prompting-skill/) · 个人维护
 
 **教 agent 写 Anima 提示词并经 ComfyUI 渲染的技能包**
 
@@ -39,6 +39,18 @@
 
 > L5: An agent skill for **Anima**, the 2B anime and illustration model from CircleStone Labs and Comfy Org. Anima reads D
 > L71: Clone the repo into your agent's skills directory and keep the folder name `anima-prompting`; the skill's `name` fi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rakshazi/anima-prompting 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-04 6 → 2026-12-05 9（+3）
 
 
 ---

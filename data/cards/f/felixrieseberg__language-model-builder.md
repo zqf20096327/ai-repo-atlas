@@ -1,6 +1,6 @@
 # felixrieseberg/language-model-builder
 
-⭐ 67 · 推送 2026-11-10 · [GitHub](https://github.com/felixrieseberg/language-model-builder) · [官网](https://languagemodelbuilder.com) · 个人维护
+⭐ 68 · 推送 2026-11-10 · [GitHub](https://github.com/felixrieseberg/language-model-builder) · [官网](https://languagemodelbuilder.com) · 个人维护
 
 **macOS 教学应用：从零构建微型语言模型并与它对话**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "felixrieseberg/language-model-builder 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 58 --> 68
-    line [60, 61, 59, 62, 63, 64, 66, 67, 66, 67, 67]
+    title "felixrieseberg/language-model-builder 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 58 --> 69
+    line [61, 59, 62, 63, 64, 66, 67, 66, 67, 68]
 ```
 
-2026-11-01 60 → 2026-12-04 67（+7）
+2026-11-02 61 → 2026-12-05 68（+7）
 
 
 ---

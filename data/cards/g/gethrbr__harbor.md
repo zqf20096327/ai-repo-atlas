@@ -1,6 +1,6 @@
 # gethrbr/harbor
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/gethrbr/harbor) · [官网](https://gethrbr.com) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gethrbr/harbor) · [官网](https://gethrbr.com) · 组织维护
 
 **为 AI 编码代理提供本地记忆与护栏的工具**
 
@@ -40,6 +40,18 @@ Harbor 在本地运行（仅监听 127.0.0.1），为 Claude Code、Codex、Curs
 > L3:  Memory and guardrails for your AI coding agents, running on your own computer.
 > L32: - **Runs on your computer.** The app, its database and its search model run locally and listen on
 > L56: 3. connects every coding agent it finds (hooks and an MCP server),
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gethrbr/harbor 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-04 5 → 2026-12-05 9（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # vladkens/cctrail
 
-⭐ 12 · Rust · MIT · 推送 2026-10-31 · [GitHub](https://github.com/vladkens/cctrail) · [官网](https://crates.io/crates/cctrail) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vladkens/cctrail) · [官网](https://crates.io/crates/cctrail) · 个人维护
 
 **给 AI 编码工具用户的本地用时/Token/费用统计 CLI**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI 工具，带 ratatui 交互式 TUI：读取 Claude Code、Cod
 ```mermaid
 xychart-beta
     title "vladkens/cctrail 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-15", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-11-15", "2026-12-05"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-08 11 → 2026-12-04 12（+1）
+2026-11-08 11 → 2026-12-05 12（+1）
 
 
 ---

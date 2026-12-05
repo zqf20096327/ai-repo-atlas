@@ -1,6 +1,6 @@
 # Bennowan/ComfyUI-Model-Analytics
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/Bennowan/ComfyUI-Model-Analytics) · 个人维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/Bennowan/ComfyUI-Model-Analytics) · 个人维护
 
 **ComfyUI 扩展：分析模型使用情况并找出未用模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bennowan/ComfyUI-Model-Analytics 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-20", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-20 10 → 2026-12-04 10（+0）
+2026-11-20 10 → 2026-12-05 11（+1）
 
 
 ---

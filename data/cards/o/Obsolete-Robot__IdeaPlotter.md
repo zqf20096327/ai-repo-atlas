@@ -1,6 +1,6 @@
 # Obsolete-Robot/IdeaPlotter
 
-⭐ 5 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Obsolete-Robot/IdeaPlotter) · [官网](https://obsoleterobot.com/ideaplotter/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Obsolete-Robot/IdeaPlotter) · [官网](https://obsoleterobot.com/ideaplotter/) · 个人维护
 
 **把 Steam 全目录绘成语义地图，AI 撰写空白点游戏创意**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Obsolete-Robot/IdeaPlotter 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-21", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-21 4 → 2026-12-04 5（+1）
+2026-11-21 4 → 2026-12-05 6（+2）
 
 
 ---

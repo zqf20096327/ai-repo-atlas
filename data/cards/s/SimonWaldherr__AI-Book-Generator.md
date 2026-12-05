@@ -1,6 +1,6 @@
 # SimonWaldherr/AI-Book-Generator
 
-⭐ 65 · JavaScript · GPL-3.0 · 推送 2026-03-16 · [GitHub](https://github.com/SimonWaldherr/AI-Book-Generator) · [官网](https://simonwaldherr.github.io/AI-Book-Generator/) · 个人维护
+⭐ 64 · JavaScript · GPL-3.0 · 推送 2026-03-16 · [GitHub](https://github.com/SimonWaldherr/AI-Book-Generator) · [官网](https://simonwaldherr.github.io/AI-Book-Generator/) · 个人维护
 
 **浏览器端 AI 图书生成器：多模型自动写整本书**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimonWaldherr/AI-Book-Generator 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
     y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    line [64, 65, 64]
 ```
 
-2026-11-01 64 → 2026-12-04 65（+1）
+2026-11-02 64 → 2026-12-05 64（+0）
 
 
 ---

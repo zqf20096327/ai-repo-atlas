@@ -1,6 +1,6 @@
 # arkoren/arkoren
 
-⭐ 40 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/arkoren/arkoren) · [官网](https://arkoren.dev) · 个人维护
+⭐ 46 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/arkoren/arkoren) · [官网](https://arkoren.dev) · 个人维护
 
 **给 Go 开发者的模块化后端服务工具箱（HTTP/数据/队列/可观测）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arkoren/arkoren 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 31 --> 41
-    line [32, 33, 34, 35, 40]
+    title "arkoren/arkoren 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 31 --> 47
+    line [32, 33, 34, 35, 40, 46]
 ```
 
-2026-11-08 32 → 2026-12-04 40（+8）
+2026-11-08 32 → 2026-12-05 46（+14）
 
 
 ---

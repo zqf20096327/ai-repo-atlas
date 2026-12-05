@@ -1,6 +1,6 @@
 # hormuz-labs/agentshot
 
-⭐ 25 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/hormuz-labs/agentshot) · [官网](https://agentshot.si) · 组织维护
+⭐ 26 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/hormuz-labs/agentshot) · [官网](https://agentshot.si) · 组织维护
 
 **对话式 AI 视频编辑器：用语音/文字给剪辑指令**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hormuz-labs/agentshot 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 14 --> 26
-    line [16, 18, 15, 21, 22, 23, 24, 25, 25]
+    title "hormuz-labs/agentshot 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 14 --> 27
+    line [18, 15, 21, 22, 23, 24, 25, 26]
 ```
 
-2026-11-01 16 → 2026-12-04 25（+9）
+2026-11-02 18 → 2026-12-05 26（+8）
 
 
 ---

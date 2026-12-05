@@ -1,6 +1,6 @@
 # MohitGoyal09/AgentForge
 
-⭐ 67 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MohitGoyal09/AgentForge) · [官网](https://pypi.org/project/agentforge-harness/) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MohitGoyal09/AgentForge) · [官网](https://pypi.org/project/agentforge-harness/) · 个人维护
 
 **给 AI harness 工程学习者的终端编码 agent 教学框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MohitGoyal09/AgentForge 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-04"]
-    y-axis "stars" 61 --> 68
-    line [63, 64, 62, 65, 66, 67, 67]
+    title "MohitGoyal09/AgentForge 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-05"]
+    y-axis "stars" 61 --> 69
+    line [64, 62, 65, 66, 67, 68]
 ```
 
-2026-11-01 63 → 2026-12-04 67（+4）
+2026-11-02 64 → 2026-12-05 68（+4）
 
 
 ---

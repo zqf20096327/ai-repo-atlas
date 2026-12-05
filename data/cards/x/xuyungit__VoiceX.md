@@ -1,6 +1,6 @@
 # xuyungit/VoiceX
 
-⭐ 21 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xuyungit/VoiceX) · 个人维护 · 中文 README
+⭐ 21 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xuyungit/VoiceX) · 个人维护 · 中文 README
 
 **跨平台桌面语音工作台：在任意应用里语音听写、翻译与朗读**
 
@@ -46,13 +46,13 @@ Tauri 2 + Vue 3 构建的 macOS/Windows 桌面应用，覆盖语音→文字与�
 
 ```mermaid
 xychart-beta
-    title "xuyungit/VoiceX 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "xuyungit/VoiceX 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 19, 21, 21]
+    line [20, 19, 21, 21]
 ```
 
-2026-11-01 19 → 2026-12-04 21（+2）
+2026-11-02 20 → 2026-12-05 21（+1）
 
 
 ---

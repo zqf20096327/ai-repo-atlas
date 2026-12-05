@@ -1,6 +1,6 @@
 # birdnet-team/birdnet
 
-⭐ 172 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/birdnet-team/birdnet) · [官网](https://birdnet-team.github.io/birdnet/) · 组织维护
+⭐ 173 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/birdnet-team/birdnet) · [官网](https://birdnet-team.github.io/birdnet/) · 组织维护
 
 **生态声学研究者用 Python 库识别鸟声物种并预测物种分布**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "birdnet-team/birdnet 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 162 --> 173
-    line [165, 163, 167, 168, 170, 171, 172]
+    title "birdnet-team/birdnet 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 162 --> 174
+    line [165, 163, 167, 168, 170, 171, 172, 173]
 ```
 
-2026-11-01 165 → 2026-12-04 172（+7）
+2026-11-02 165 → 2026-12-05 173（+8）
 
 
 ---

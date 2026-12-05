@@ -45,12 +45,12 @@ Jambo 是一个 Python 包，读取 JSON Schema 定义并动态生成 Pydantic �
 ```mermaid
 xychart-beta
     title "HideyoshiNakazone/jambo 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 94 --> 96
     line [95, 95]
 ```
 
-2026-11-01 95 → 2026-12-04 95（+0）
+2026-11-02 95 → 2026-12-05 95（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Browserbase 官方维护的 Go 语言 API 库，封装 Stagehand 托管 API：St
 ```mermaid
 xychart-beta
     title "browserbase/stagehand-go 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-01 23 → 2026-12-04 23（+0）
+2026-11-02 23 → 2026-12-05 23（+0）
 
 
 ---

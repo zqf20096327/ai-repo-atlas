@@ -1,6 +1,6 @@
 # Jovancoding/Network-AI
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
 **给 AI agent 技术栈提供协调、护栏与治理的多 agent 编排器**
 
@@ -47,12 +47,12 @@ TypeScript/Node.js 编写的多 agent 编排器，为任意 agent 技术栈提�
 ```mermaid
 xychart-beta
     title "Jovancoding/Network-AI 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-23", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-23", "2026-12-05"]
     y-axis "stars" 78 --> 92
     line [80, 79, 87, 88, 89, 90, 91, 91]
 ```
 
-2026-11-01 80 → 2026-12-04 91（+11）
+2026-11-02 80 → 2026-12-05 91（+11）
 
 
 ---

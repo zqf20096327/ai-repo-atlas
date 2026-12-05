@@ -41,6 +41,18 @@
 > L9: tagteam saves a Git-checked handoff for the next coding session. Use it after compaction, when switching agents, or 
 > L156: tagteam fixes all four with a small local CLI.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHRabea/tagteam 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `25aa4c7bab19` · [字段定义](../../DATASET.md)*

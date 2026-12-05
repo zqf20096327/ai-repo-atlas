@@ -1,6 +1,6 @@
 # Capybaraclette/BibuLM
 
-⭐ 5 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Capybaraclette/BibuLM) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Capybaraclette/BibuLM) · 个人维护
 
 **本地 LLM 桌面工作台：运行、压测并提供 OpenAI/Anthropic 兼容网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Capybaraclette/BibuLM 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-05"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-27 5 → 2026-12-04 5（+0）
+2026-11-27 5 → 2026-12-05 5（+0）
 
 
 ---

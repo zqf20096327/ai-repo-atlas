@@ -1,6 +1,6 @@
 # GuyAzria/home-organizer
 
-⭐ 49 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/GuyAzria/home-organizer) · 个人维护
+⭐ 50 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/GuyAzria/home-organizer) · 个人维护
 
 **Home Assistant 家庭库存管理面板，含 AI 语音助手**
 
@@ -47,12 +47,12 @@ Home Organizer 是 Home Assistant 侧边栏的全屏应用，管理家庭物品�
 ```mermaid
 xychart-beta
     title "GuyAzria/home-organizer 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-11-01 49 → 2026-12-04 49（+0）
+2026-11-02 49 → 2026-12-05 50（+1）
 
 
 ---

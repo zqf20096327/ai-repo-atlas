@@ -1,6 +1,6 @@
 # noya21th/claude-source-leaked
 
-⭐ 138 · TypeScript · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/noya21th/claude-source-leaked) · 个人维护 · 中文 README
+⭐ 137 · TypeScript · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/noya21th/claude-source-leaked) · 个人维护 · 中文 README
 
 **Claude Code v2.1.88 源码逆向分析文档：架构、隐藏功能与成本优化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noya21th/claude-source-leaked 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-05"]
     y-axis "stars" 132 --> 139
-    line [134, 133, 135, 136, 135, 136, 137, 138, 138]
+    line [134, 133, 135, 136, 135, 136, 137, 138, 137]
 ```
 
-2026-11-01 134 → 2026-12-04 138（+4）
+2026-11-02 134 → 2026-12-05 137（+3）
 
 
 ---

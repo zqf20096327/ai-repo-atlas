@@ -1,6 +1,6 @@
 # intel/toolkit-manager
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/intel/toolkit-manager) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/intel/toolkit-manager) · 组织维护
 
 **在 Intel Xeon 的 Kubernetes 上一键部署 LLM 推理平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "intel/toolkit-manager 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-20", "2026-11-21", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-20 12 → 2026-12-04 14（+2）
+2026-11-20 12 → 2026-12-05 15（+3）
 
 
 ---

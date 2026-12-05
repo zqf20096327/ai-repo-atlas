@@ -1,6 +1,6 @@
 # microsoft/renderformer
 
-⭐ 991 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/microsoft/renderformer) · [官网](https://microsoft.github.io/renderformer/) · 组织维护
+⭐ 992 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/microsoft/renderformer) · [官网](https://microsoft.github.io/renderformer/) · 组织维护
 
 **从三角网格直接生成含全局光照渲染图像的神经渲染管线**
 
@@ -44,13 +44,13 @@ SIGGRAPH 2025 论文的官方代码（微软）：RenderFormer 将渲染表述�
 
 ```mermaid
 xychart-beta
-    title "microsoft/renderformer 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-04"]
+    title "microsoft/renderformer 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05"]
     y-axis "stars" 980 --> 993
-    line [984, 981, 989, 990, 991, 992, 991, 992, 991]
+    line [984, 981, 989, 990, 991, 992, 991, 992, 991, 992]
 ```
 
-2026-10-31 984 → 2026-12-04 991（+7）
+2026-11-01 984 → 2026-12-05 992（+8）
 
 
 ---

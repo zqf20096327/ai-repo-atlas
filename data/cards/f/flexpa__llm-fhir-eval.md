@@ -1,6 +1,6 @@
 # flexpa/llm-fhir-eval
 
-⭐ 46 · TypeScript · 推送 2026-02-04 · [GitHub](https://github.com/flexpa/llm-fhir-eval) · 组织维护
+⭐ 47 · Python · 推送 2026-12-04 · [GitHub](https://github.com/flexpa/llm-fhir-eval) · 组织维护
 
 **面向 FHIR 医疗互操作任务的 LLM 评测框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "flexpa/llm-fhir-eval 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-01 46 → 2026-12-04 46（+0）
+2026-11-02 46 → 2026-12-05 47（+1）
 
 
 ---

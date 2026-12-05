@@ -1,6 +1,6 @@
 # RapidFireAI/rapidfireai
 
-⭐ 178 · JavaScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/RapidFireAI/rapidfireai) · [官网](https://rapidfire.ai) · 组织维护
+⭐ 179 · JavaScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/RapidFireAI/rapidfireai) · [官网](https://rapidfire.ai) · 组织维护
 
 **面向 LLM/DL 的快速实验执行框架：从 RAG 评测到微调**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RapidFireAI/rapidfireai 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 172 --> 179
-    line [174, 175, 173, 176, 177, 178, 178]
+    title "RapidFireAI/rapidfireai 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 172 --> 180
+    line [175, 173, 176, 177, 178, 179]
 ```
 
-2026-11-01 174 → 2026-12-04 178（+4）
+2026-11-02 175 → 2026-12-05 179（+4）
 
 
 ---

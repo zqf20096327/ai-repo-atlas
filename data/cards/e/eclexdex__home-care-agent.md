@@ -1,6 +1,6 @@
 # eclexdex/home-care-agent
 
-⭐ 32 · YAML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/eclexdex/home-care-agent) · [官网](https://eclexdex.github.io/home-care-agent/) · 个人维护
+⭐ 31 · YAML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/eclexdex/home-care-agent) · [官网](https://eclexdex.github.io/home-care-agent/) · 个人维护
 
 **独居老人的 Home Assistant 本地照护安全包与可选 AI 日报**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eclexdex/home-care-agent 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05"]
     y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    line [30, 31, 32, 31]
 ```
 
-2026-11-26 30 → 2026-12-04 32（+2）
+2026-11-26 30 → 2026-12-05 31（+1）
 
 
 ---

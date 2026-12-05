@@ -1,16 +1,16 @@
 # langchain-ai/langchain-skills
 
-⭐ 1,373 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-skills) · 组织维护
+⭐ 1,376 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/langchain-skills) · 组织维护
 
-**为编码 Agent 提供 LangChain/LangGraph/LangSmith 官方技能包**
+**为编码 agent 提供 LangChain/LangGraph/LangSmith 开发技能包**
 
-由 langchain-ai 维护的技能插件仓库：为构建 Deep Agents、LangGraph、LangChain 应用、以 LangSmith 做评测、以及编写 Harbor 基准提供指导性技能内容，并通过 MCP 连接官方文档与 API 参考。支持 Claude Code、Codex、Deep Agents Code 的插件市场安装，也支持 `npx skills` 独立安装或 clone 后用 install.sh/install.ps1 安装。插件安装不要求模型 API key；运行所构建的应用时才需配置对应模型提供商凭据。项目处于早期开发阶段，API 与技能内容可能变化。
+以 Agent Skills 规范形式发布的技能插件，为构建 Deep Agents、LangGraph、LangChain 应用及用 LangSmith 评测提供操作指南，并通过 MCP 连接官方文档与 API 参考。支持 Claude Code、Codex、Deep Agents Code 以插件方式安装，也支持 `npx skills` 独立安装到 Claude Code、Cursor、Windsurf 等兼容 agent。文档访问与插件安装无需模型 API key；项目处于早期开发阶段，API 与技能内容可能变动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 通过插件市场为 Claude Code/Codex/Deep Agents Code 安装，并注册 langchain-docs 与 langchain-reference 两个 MCP 服务器
-- 支持 `npx skills` 独立安装、全局/项目级安装及 clone 后脚本安装
-- 技能内容覆盖 Deep Agents、LangGraph、LangChain 构建、LangSmith 评测与 Harbor 基准工程
-- 附脚本校验技能中引用的 LangSmith CLI 命令与 flag 的有效性
+- 以插件与独立技能两种方式安装到多种编码 agent（Claude Code/Codex/Deep Agents Code/Cursor/Windsurf）
+- 插件安装注册 langchain-docs 与 langchain-reference 两个文档 MCP 服务器，MCP 不可用时技能仍可工作
+- 覆盖 Deep Agents 构建、LangSmith 追踪/评测/实验等技能，并整合原 langsmith-skills 的技能
+- 提供 install.sh/install.ps1 安装器与市场自动更新机制
 
 ## 适用场景
 
-- 在编码 Agent 中获得 LangChain 官方构建指南与文档检索能力
-- 让本地编码 Agent 查询和管理 LangSmith 工作区
-- 按项目或全局为多个编码 Agent 批量安装技能
+- 在 Claude Code 或 Codex 中让编码 agent 按官方最佳实践构建 LangChain/LangGraph 应用
+- 用 LangSmith CLI 与技能配合做 agent 追踪与评测实验
+- 离线环境下让 agent 依据本地安装的技能文档工作
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `模型评测` · 领域:Agent 开发
+`Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Opinionated skills for building applications with Deep Agents, LangGraph, and
-> L10: See Skills philosophy for how we decide what belongs in
 > L13: ## Supported Coding Agents
+> L16: including Deep Agents Code, Claude Code, Cursor, and Windsurf, the skills can
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-skills 星数(近 23 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 1307 --> 1379
-    line [1318, 1320, 1313, 1326, 1332, 1334, 1337, 1340, 1341, 1343, 1348, 1349, 1352, 1354, 1355, 1358, 1359, 1361, 1363, 1365, 1368, 1370, 1373]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1307 --> 1382
+    line [1320, 1313, 1326, 1332, 1334, 1337, 1340, 1341, 1343, 1348, 1349, 1352, 1354, 1355, 1358, 1359, 1361, 1363, 1365, 1368, 1370, 1373, 1376]
 ```
 
-2026-11-01 1,318 → 2026-12-04 1,373（+55）
+2026-11-02 1,320 → 2026-12-05 1,376（+56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `c4ad618015dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `78c6e434c32e` · [字段定义](../../DATASET.md)*

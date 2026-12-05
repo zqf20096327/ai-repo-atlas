@@ -1,6 +1,6 @@
 # rokbenko/roboglot
 
-⭐ 301 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://www.quackd.org) · 个人维护
+⭐ 301 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://www.quackd.org) · 个人维护
 
 **用自然语言经 LLM 驱动机器人并让多机器人协作的通信层**
 
@@ -40,6 +40,18 @@ Roboglot 是位于人与机器人、机器人与机器人之间的通信层：�
 
 > L4:  Roboglot is the communication layer between people and robots, and between robots themselves.
 > L57: - **Bring any LLM.** Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, Cohere, Qwen, Kimi, GLM and Meta work over th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rokbenko/roboglot 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 300 --> 302
+    line [301, 301]
+```
+
+2026-12-04 301 → 2026-12-05 301（+0）
 
 
 ---

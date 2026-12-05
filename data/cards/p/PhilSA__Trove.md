@@ -1,6 +1,6 @@
 # PhilSA/Trove
 
-⭐ 349 · C# · MIT · 推送 2026-04-14 · [GitHub](https://github.com/PhilSA/Trove) · 个人维护
+⭐ 348 · C# · MIT · 推送 2026-04-14 · [GitHub](https://github.com/PhilSA/Trove) · 个人维护
 
 **Unity DOTS 工具包集合：状态机、属性、Utility AI 等 ECS 开发组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PhilSA/Trove 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 348 --> 350
-    line [349, 349]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 347 --> 350
+    line [349, 348]
 ```
 
-2026-11-01 349 → 2026-12-04 349（+0）
+2026-11-02 349 → 2026-12-05 348（-1）
 
 
 ---

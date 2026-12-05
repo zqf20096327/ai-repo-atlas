@@ -44,12 +44,12 @@ Hugging Face 维护的 Discord 机器人代码合集，涵盖 CodeLlama 13B、De
 ```mermaid
 xychart-beta
     title "huggingface/discord-bots 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-01 53 → 2026-12-04 54（+1）
+2026-11-02 53 → 2026-12-05 54（+1）
 
 
 ---

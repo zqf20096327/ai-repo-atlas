@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw-agent
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/idan-rubin/browserclaw-agent) · [官网](https://browserclaw.org) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/idan-rubin/browserclaw-agent) · [官网](https://browserclaw.org) · 个人维护
 
 **面向开发者的 AI 浏览器自动化 Agent，提示词驱动并生成可复用技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "idan-rubin/browserclaw-agent 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-01 10 → 2026-12-04 11（+1）
+2026-11-02 10 → 2026-12-05 11（+1）
 
 
 ---

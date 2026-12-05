@@ -1,6 +1,6 @@
 # awesomo913/Claude-Token-Saver
 
-⭐ 17 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/awesomo913/Claude-Token-Saver) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/awesomo913/Claude-Token-Saver) · 个人维护
 
 **本地代码搜索 CLI：只取所需函数片段喂给 Claude 省 token**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awesomo913/Claude-Token-Saver 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-01 16 → 2026-12-04 17（+1）
+2026-11-02 16 → 2026-12-05 18（+2）
 
 
 ---

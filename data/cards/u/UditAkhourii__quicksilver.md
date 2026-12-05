@@ -1,6 +1,6 @@
 # UditAkhourii/quicksilver
 
-⭐ 143 · JavaScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/UditAkhourii/quicksilver) · 个人维护
+⭐ 144 · JavaScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/UditAkhourii/quicksilver) · 个人维护
 
 **Claude Code 技能：把批量判断调用转给 Jev 模型以省 token**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "UditAkhourii/quicksilver 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 125 --> 144
-    line [139, 141, 126, 142, 143, 143]
+    title "UditAkhourii/quicksilver 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-05"]
+    y-axis "stars" 125 --> 145
+    line [141, 126, 142, 143, 144]
 ```
 
-2026-11-01 139 → 2026-12-04 143（+4）
+2026-11-02 141 → 2026-12-05 144（+3）
 
 
 ---

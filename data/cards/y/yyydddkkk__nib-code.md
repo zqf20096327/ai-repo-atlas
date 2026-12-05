@@ -1,6 +1,6 @@
 # yyydddkkk/nib-code
 
-⭐ 19 · Zig · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yyydddkkk/nib-code) · 个人维护 · 中文 README
+⭐ 25 · Zig · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yyydddkkk/nib-code) · 个人维护 · 中文 README
 
 **轻量级命令行编码 agent：单脚本读改检项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yyydddkkk/nib-code 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-27", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 20
-    line [3, 5, 15, 19]
+    title "yyydddkkk/nib-code 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 1 --> 27
+    line [3, 5, 15, 19, 25]
 ```
 
-2026-11-12 3 → 2026-12-04 19（+16）
+2026-11-12 3 → 2026-12-05 25（+22）
 
 
 ---

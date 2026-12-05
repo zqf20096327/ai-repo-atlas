@@ -47,13 +47,13 @@ toon-format/toon 的 PHP 移植实现，提供 TOON（Token-Oriented Object Nota
 
 ```mermaid
 xychart-beta
-    title "HelgeSverre/toon-php 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "HelgeSverre/toon-php 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 130 --> 136
-    line [132, 131, 134, 135]
+    line [132, 131, 134, 135, 135]
 ```
 
-2026-11-01 132 → 2026-12-04 135（+3）
+2026-11-02 132 → 2026-12-05 135（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # 3bdulrahmanOthman/design-director
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/3bdulrahmanOthman/design-director) · [官网](https://design-director-six.vercel.app) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/3bdulrahmanOthman/design-director) · [官网](https://design-director-six.vercel.app) · 个人维护
 
 **给 AI agent 提供结构化设计创意指导流程的 agent skill**
 
@@ -40,6 +40,18 @@ Design Director 是一个 provider-neutral 的 agent skill，以 SKILL.md 为入
 > L7: A provider-neutral agent skill for turning product and creative intent into researched, art-directed, reviewed desig
 > L13: Design Director is an **agent skill** that gives an AI agent a structured design-direction process. It helps the ag
 > L76: The skill is provider-neutral. It does not bundle provider credentials, choose the host's model, manage billing, or
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3bdulrahmanOthman/design-director 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-04 5 → 2026-12-05 7（+2）
 
 
 ---

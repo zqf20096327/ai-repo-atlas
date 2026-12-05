@@ -1,6 +1,6 @@
 # kamekichi128/EasyLocalLLM
 
-⭐ 13 · C# · MIT · 推送 2026-04-19 · [GitHub](https://github.com/kamekichi128/EasyLocalLLM) · [官网](https://kamekichi128.github.io/kamekichi-games/) · 个人维护
+⭐ 12 · C# · MIT · 推送 2026-04-19 · [GitHub](https://github.com/kamekichi128/EasyLocalLLM) · [官网](https://kamekichi128.github.io/kamekichi-games/) · 个人维护
 
 **Unity 库：让游戏接入本地 LLM（Ollama/wllama）实现离线对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kamekichi128/EasyLocalLLM 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 12（-1）
 
 
 ---

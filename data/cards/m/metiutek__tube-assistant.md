@@ -1,6 +1,6 @@
 # metiutek/tube-assistant
 
-⭐ 42 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/tube-assistant) · [官网](https://metiu.xyz/projects/tube-assistant/) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/tube-assistant) · [官网](https://metiu.xyz/projects/tube-assistant/) · 个人维护
 
 **全自动 YouTube 内容 agent：写稿、配音、剪辑、上传无人值守**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metiutek/tube-assistant 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 32 --> 43
-    line [35, 33, 37, 39, 40, 41, 42, 42]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 32 --> 44
+    line [35, 33, 37, 39, 40, 41, 42, 43]
 ```
 
-2026-11-01 35 → 2026-12-04 42（+7）
+2026-11-02 35 → 2026-12-05 43（+8）
 
 
 ---

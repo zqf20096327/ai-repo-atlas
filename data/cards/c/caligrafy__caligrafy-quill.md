@@ -1,6 +1,6 @@
 # caligrafy/caligrafy-quill
 
-⭐ 10 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/caligrafy/caligrafy-quill) · [官网](https://caligrafy.com) · 组织维护
+⭐ 10 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/caligrafy/caligrafy-quill) · [官网](https://caligrafy.com) · 组织维护
 
 **面向编码 agent 的 PHP MVC 框架：一次编写能力多端交付**
 
@@ -47,12 +47,12 @@ Caligrafy 是一个 PHP MVC 框架，将每个功能写成 capability（含输�
 ```mermaid
 xychart-beta
     title "caligrafy/caligrafy-quill 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-04 10（+0）
+2026-11-27 10 → 2026-12-05 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MyNameIsKillua/pokemeow-selfbot
 
-⭐ 13 · Python · 推送 2026-08-18 · [GitHub](https://github.com/MyNameIsKillua/pokemeow-selfbot) · [官网](https://mynameiskillua.de) · 个人维护
+⭐ 13 · Python · 推送 2026-12-04 · [GitHub](https://github.com/MyNameIsKillua/pokemeow-selfbot) · [官网](https://mynameiskillua.de) · 个人维护
 
 **PokeMeow 自动捕捉 Discord selfbot，含本地 AI 验证码求解**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MyNameIsKillua/pokemeow-selfbot 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 13（+0）
 
 
 ---

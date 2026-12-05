@@ -1,6 +1,6 @@
 # DennisRom001/QuotaPulse
 
-⭐ 4 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/DennisRom001/QuotaPulse) · [官网](https://github.com/DennisRom001/QuotaPulse/releases/latest) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DennisRom001/QuotaPulse) · [官网](https://github.com/DennisRom001/QuotaPulse/releases/latest) · 个人维护
 
 **Windows/macOS/Linux 桌面端 AI 配额监控器：汇总多工具余量与重置时间**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DennisRom001/QuotaPulse 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-05"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-04 4（+1）
+2026-11-26 3 → 2026-12-05 4（+1）
 
 
 ---

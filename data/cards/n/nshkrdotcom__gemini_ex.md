@@ -1,6 +1,6 @@
 # nshkrdotcom/gemini_ex
 
-⭐ 36 · Elixir · MIT · 推送 2026-11-18 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 个人维护
+⭐ 37 · Elixir · MIT · 推送 2026-11-18 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 个人维护
 
 **Elixir 的 Google Gemini API 客户端库，支持 AI Studio 与 Vertex AI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nshkrdotcom/gemini_ex 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-01 36 → 2026-12-04 36（+0）
+2026-11-02 36 → 2026-12-05 37（+1）
 
 
 ---

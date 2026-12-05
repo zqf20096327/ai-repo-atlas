@@ -1,6 +1,6 @@
 # DelosLiang/masse
 
-⭐ 12 · Python · 推送 2025-12-15 · [GitHub](https://github.com/DelosLiang/masse) · [官网](https://arxiv.org/abs/2510.11004) · 个人维护
+⭐ 13 · Python · 推送 2025-12-15 · [GitHub](https://github.com/DelosLiang/masse) · [官网](https://arxiv.org/abs/2510.11004) · 个人维护
 
 **给结构工程师：LLM 多智能体自动化规范解读与验算流程**
 
@@ -46,12 +46,12 @@ MASSE 是面向结构工程的多智能体系统，在模拟咨询机构环境�
 ```mermaid
 xychart-beta
     title "DelosLiang/masse 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-01 11 → 2026-12-04 12（+1）
+2026-11-02 11 → 2026-12-05 13（+2）
 
 
 ---

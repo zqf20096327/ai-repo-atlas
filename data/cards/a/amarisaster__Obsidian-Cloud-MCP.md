@@ -1,6 +1,6 @@
 # amarisaster/Obsidian-Cloud-MCP
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/amarisaster/Obsidian-Cloud-MCP) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/amarisaster/Obsidian-Cloud-MCP) · 个人维护
 
 **让 Claude 通过 MCP 远程读写 Obsidian 笔记库的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amarisaster/Obsidian-Cloud-MCP 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

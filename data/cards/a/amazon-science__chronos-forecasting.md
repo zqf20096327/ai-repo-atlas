@@ -1,10 +1,10 @@
 # amazon-science/chronos-forecasting
 
-⭐ 6,394 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/amazon-science/chronos-forecasting) · [官网](https://arxiv.org/abs/2510.15821) · 组织维护
+⭐ 6,398 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/amazon-science/chronos-forecasting) · [官网](https://arxiv.org/abs/2510.15821) · 组织维护
 
-**预训练时间序列预测模型库：零样本单变量/多变量预测**
+**时间序列预测预训练模型库：直接产出概率预测**
 
-提供 Chronos 系列预训练时间序列预测模型的推理接口：Chronos-2 支持单变量、多变量与含协变量的零样本预测；Chronos-Bolt 采用基于 patch 的编码器与直接多步分位数预测；初代 Chronos 将时间序列经缩放与量化转为 token，用语言模型架构训练并以采样生成概率预测。以 pip 安装的 Python 包形式提供，模型托管于 Hugging Face，含快速上手 notebook，并给出 SageMaker JumpStart 与 AutoGluon-Cloud 两种 AWS 部署途径。供需要开箱即用预测能力的时间序列分析与机器学习开发者使用。
+提供 Chronos 系列预训练时间序列预测模型的推理接口。Chronos-3 提供 5 个尺寸，支持单变量、多变量与协变量预测，上下文最长 32K 步，输出 103 个分位水平的概率预测，并可通过自然语言描述引导预测（经 Amazon Bedrock 调用 Claude 将文本转译为模型可读语句）。同时兼容 Chronos-2、Chronos-Bolt 与原始 Chronos 模型。通过 pip 安装，提供 quick-start notebook。模型按参数量给出 CPU/GPU 适用建议。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- Chronos-2 零样本支持单变量/多变量/协变量预测任务
-- 12 个模型变体（9M–710M 参数）托管于 Hugging Face
-- Chronos-Bolt 采用 patch 化编码与直接多步分位数预测
-- 提供 AWS SageMaker JumpStart / AutoGluon-Cloud 部署教程与示例 notebook
+- Chronos-3 支持 32K 步上下文与 103 个分位水平的概率预测
+- 支持用自然语言描述引导预测（文本转译需 Bedrock 调用 Claude）
+- 兼容 Chronos-2、Chronos-Bolt、Chronos 全系列预训练模型
+- 可直接预测序列在预测区间上的和/最大/最小值
 
 ## 适用场景
 
-- 在没有训练数据的情况下做零样本时间序列预测
-- 为包含外生特征的预测任务生成概率预测
-- 将预训练预测模型部署到 AWS 做实时或批量推理
+- 对单变量或多变量时间序列做零样本概率预测
+- 预测已知事件的未来指标（如故障切换后的 CPU 需求）
+- 在 CPU 边缘设备上运行小尺寸模型做低延迟推理
 
 ## 场景标签
 
- · 领域:时间序列预测/机器学习
+ · 领域:机器学习/时间序列预测
 
 ## 证据(README 行号)
 
-> L22: This package provides an interface to the Chronos family of **pretrained time series forecasting models**. The foll
-> L26: - **Chronos**: The original Chronos family which is based on language model architectures. A time series is transfo
+> L20: This package provides an interface to the Chronos family of **pretrained time series forecasting models**.
+> L22: **Chronos-3** is our latest model and comes in 5 sizes. It supports univariate, multivariate, and covariate-informe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "amazon-science/chronos-forecasting 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 6163 --> 6415
-    line [6223, 6230, 6184, 6276, 6286, 6290, 6294, 6298, 6303, 6309, 6316, 6317, 6323, 6327, 6333, 6338, 6342, 6354, 6362, 6367, 6369, 6373, 6376, 6377, 6387, 6394]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 6163 --> 6419
+    line [6230, 6184, 6276, 6286, 6290, 6294, 6298, 6303, 6309, 6316, 6317, 6323, 6327, 6333, 6338, 6342, 6354, 6362, 6367, 6369, 6373, 6376, 6377, 6387, 6394, 6398]
 ```
 
-2026-11-01 6,223 → 2026-12-04 6,394（+171）
+2026-11-02 6,230 → 2026-12-05 6,398（+168）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `5fb220bee3f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `de1877771721` · [字段定义](../../DATASET.md)*

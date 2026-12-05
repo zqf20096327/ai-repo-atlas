@@ -1,6 +1,6 @@
 # Tuna285/custom-of-lyrics-plus
 
-⭐ 18 · JavaScript · LGPL-2.1 · 推送 2026-11-13 · [GitHub](https://github.com/Tuna285/custom-of-lyrics-plus) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · LGPL-2.1 · 推送 2026-11-13 · [GitHub](https://github.com/Tuna285/custom-of-lyrics-plus) · 个人维护 · 中文 README
 
 **Spicetify 歌词插件：AI 翻译歌词并显示注音与视频背景**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tuna285/custom-of-lyrics-plus 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-14", "2026-12-04"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-14", "2026-12-05"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-01 16 → 2026-12-04 18（+2）
+2026-11-02 16 → 2026-12-05 19（+3）
 
 
 ---

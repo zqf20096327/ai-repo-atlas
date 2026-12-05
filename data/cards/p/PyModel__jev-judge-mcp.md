@@ -1,6 +1,6 @@
 # PyModel/jev-judge-mcp
 
-⭐ 49 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PyModel/jev-judge-mcp) · 组织维护
+⭐ 50 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PyModel/jev-judge-mcp) · 组织维护
 
 **为 MCP 编码 agent 提供 15 个类型化判断工具的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PyModel/jev-judge-mcp 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 47 --> 50
-    line [49, 48, 49, 49]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 47 --> 51
+    line [49, 48, 49, 50]
 ```
 
-2026-11-01 49 → 2026-12-04 49（+0）
+2026-11-02 49 → 2026-12-05 50（+1）
 
 
 ---

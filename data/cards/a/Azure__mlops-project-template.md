@@ -1,6 +1,6 @@
 # Azure/mlops-project-template
 
-⭐ 85 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/Azure/mlops-project-template) · [官网](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Azure/mlops-project-template) · [官网](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment) · 组织维护
 
 **Azure 机器学习模型的 MLOps 企业级部署模板集**
 
@@ -42,12 +42,12 @@ Azure 官方维护的 MLOps (v2) 解决方案加速器仓库，提供在企业�
 ```mermaid
 xychart-beta
     title "Azure/mlops-project-template 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-01 85 → 2026-12-04 85（+0）
+2026-11-02 85 → 2026-12-05 85（+0）
 
 
 ---

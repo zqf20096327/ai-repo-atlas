@@ -1,6 +1,6 @@
 # eladlaor/hallucinations-math-lab
 
-⭐ 182 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/eladlaor/hallucinations-math-lab) · [官网](https://huggingface.co/eladlaor/SEP-gemma-4-E2B-it) · 个人维护
+⭐ 182 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/eladlaor/hallucinations-math-lab) · [官网](https://huggingface.co/eladlaor/SEP-gemma-4-E2B-it) · 个人维护
 
 **面向研究者的 LLM 幻觉检测实验场：评测语义熵方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eladlaor/hallucinations-math-lab 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 5 --> 198
     line [21, 62, 182, 182]
 ```
 
-2026-11-30 21 → 2026-12-04 182（+161）
+2026-11-30 21 → 2026-12-05 182（+161）
 
 
 ---

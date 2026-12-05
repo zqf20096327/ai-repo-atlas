@@ -1,6 +1,6 @@
 # jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication
 
-⭐ 16 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **关于 AI 实时语音翻译在跨境业务中应用的文章**
 
@@ -38,6 +38,18 @@
 > L1: # gemini-live-translation-ai-cross-border-business-communication
 > L5: Google 最近推出 Gemini 4 Live Translate，支持超过 70 种语言的实时语音翻译。
 > L59: CoreGold 提供海外 Visa / Mastercard 虚拟卡，可以用于符合商户支付要求的海外服务消费。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jmarianodaa-ctrl/gemini-live-translation-ai-cross-border-business-communication 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 15 --> 26
+    line [16, 25]
+```
+
+2026-12-04 16 → 2026-12-05 25（+9）
 
 
 ---

@@ -47,12 +47,12 @@ MIT 许可的跨平台 MCP server，把 netcoredbg（按平台预打包，无需
 ```mermaid
 xychart-beta
     title "magna-nz/aspnetcore-debugger-mcp 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 16（+1）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

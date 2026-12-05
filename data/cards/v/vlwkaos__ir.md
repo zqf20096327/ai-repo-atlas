@@ -1,6 +1,6 @@
 # vlwkaos/ir
 
-⭐ 81 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vlwkaos/ir) · 个人维护 · 中文 README
+⭐ 81 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vlwkaos/ir) · 个人维护 · 中文 README
 
 **本地 Markdown 知识库跨语言混合搜索引擎，支持 CJK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vlwkaos/ir 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 80 --> 83
     line [82, 81, 81]
 ```
 
-2026-11-01 82 → 2026-12-04 81（-1）
+2026-11-02 82 → 2026-12-05 81（-1）
 
 
 ---

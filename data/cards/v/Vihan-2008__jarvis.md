@@ -1,6 +1,6 @@
 # Vihan-2008/jarvis
 
-⭐ 7 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Vihan-2008/jarvis) · [官网](https://vihan-2008.github.io/jarvis/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Vihan-2008/jarvis) · [官网](https://vihan-2008.github.io/jarvis/) · 个人维护
 
 **本地桌面 AI 助手：说话/打字即操作电脑与写软件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Vihan-2008/jarvis 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-05"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-11-15 6 → 2026-12-04 7（+1）
+2026-11-15 6 → 2026-12-05 7（+1）
 
 
 ---

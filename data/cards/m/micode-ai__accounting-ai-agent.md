@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "micode-ai/accounting-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-04"]
+    title "micode-ai/accounting-ai-agent 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-18 10 → 2026-12-04 11（+1）
+2026-11-18 10 → 2026-12-05 11（+1）
 
 
 ---

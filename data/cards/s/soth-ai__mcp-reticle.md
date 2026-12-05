@@ -1,6 +1,6 @@
 # soth-ai/mcp-reticle
 
-⭐ 125 · Rust · MIT · 推送 2026-01-06 · [GitHub](https://github.com/soth-ai/mcp-reticle) · 组织维护
+⭐ 126 · Rust · MIT · 推送 2026-01-06 · [GitHub](https://github.com/soth-ai/mcp-reticle) · 组织维护
 
 **MCP JSON-RPC 流量实时拦截、可视化与性能分析工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "soth-ai/mcp-reticle 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 122 --> 126
-    line [125, 123, 125, 125]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 122 --> 127
+    line [125, 123, 125, 126]
 ```
 
-2026-11-01 125 → 2026-12-04 125（+0）
+2026-11-02 125 → 2026-12-05 126（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # casama-ai/casama
 
-⭐ 5 · Dart · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/casama-ai/casama) · [官网](https://casama.ai) · 组织维护
+⭐ 7 · Dart · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/casama-ai/casama) · [官网](https://casama.ai) · 组织维护
 
 **开源自托管 AI Agent 平台：每个机器人配独立沙箱 Linux 电脑**
 
@@ -40,6 +40,18 @@
 > L3:  Casama™: Open-source AI agent platform where every AI teammate gets its own sandboxed Linux computer.
 > L43: Casama is an AI agent platform where each bot runs on its own isolated Linux computer (gVisor sandbox with a browse
 > L45: Bring your own models (OpenAI, Anthropic, Google, OpenRouter, or any OpenAI-compatible server such as Ollama, vLLM,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "casama-ai/casama 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-04 5 → 2026-12-05 7（+2）
 
 
 ---

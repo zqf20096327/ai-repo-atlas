@@ -1,6 +1,6 @@
 # Nyx-abu/awwwards-ui-skill
 
-⭐ 22 · JavaScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/Nyx-abu/awwwards-ui-skill) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/Nyx-abu/awwwards-ui-skill) · 个人维护
 
 **提升 AI 生成 UI 设计质量的 agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nyx-abu/awwwards-ui-skill 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-04"]
-    y-axis "stars" 16 --> 23
-    line [18, 17, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-05"]
+    y-axis "stars" 16 --> 25
+    line [18, 17, 21, 22, 24]
 ```
 
-2026-11-01 18 → 2026-12-04 22（+4）
+2026-11-02 18 → 2026-12-05 24（+6）
 
 
 ---

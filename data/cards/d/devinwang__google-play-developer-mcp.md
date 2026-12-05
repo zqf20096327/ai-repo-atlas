@@ -46,12 +46,12 @@ TypeScript 实现的 Model Context Protocol 服务器，封装 Android Publisher
 ```mermaid
 xychart-beta
     title "devinwang/google-play-developer-mcp 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-30", "2026-12-05"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-10-30 11 → 2026-12-04 13（+2）
+2026-10-31 11 → 2026-12-05 13（+2）
 
 
 ---

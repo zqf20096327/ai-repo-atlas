@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Minglink/DeepSeek-Harness-Hub 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "Minglink/DeepSeek-Harness-Hub 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 11 --> 15
-    line [14, 12]
+    line [14, 12, 12]
 ```
 
-2026-11-01 14 → 2026-12-04 12（-2）
+2026-11-02 14 → 2026-12-05 12（-2）
 
 
 ---

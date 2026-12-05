@@ -1,6 +1,6 @@
 # loupistai/loupist
 
-⭐ 78 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护 · 中文 README
+⭐ 82 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护 · 中文 README
 
 **面向投资者的本地优先 AI 投资研究桌面应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "loupistai/loupist 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 85
-    line [4, 6, 8, 9, 67, 78]
+    title "loupistai/loupist 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 89
+    line [4, 6, 8, 9, 67, 78, 82]
 ```
 
-2026-11-25 4 → 2026-12-04 78（+74）
+2026-11-25 4 → 2026-12-05 82（+78）
 
 
 ---

@@ -1,6 +1,6 @@
 # InternLM/InternLumina-U2
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/InternLM/InternLumina-U2) · [官网](https://internlm.github.io/InternLumina-U2/) · 组织维护 · 中文 README
+⭐ 87 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/InternLM/InternLumina-U2) · [官网](https://internlm.github.io/InternLumina-U2/) · 组织维护 · 中文 README
 
 **统一多模态模型：文生图、图像/视频/3D理解与图像编辑**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "InternLM/InternLumina-U2 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 79 --> 87
-    line [81, 82, 80, 83, 84, 85, 86, 86]
+    title "InternLM/InternLumina-U2 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 79 --> 88
+    line [82, 80, 83, 84, 85, 86, 87]
 ```
 
-2026-11-01 81 → 2026-12-04 86（+5）
+2026-11-02 82 → 2026-12-05 87（+5）
 
 
 ---

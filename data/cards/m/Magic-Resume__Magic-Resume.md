@@ -1,6 +1,6 @@
 # Magic-Resume/Magic-Resume
 
-⭐ 105 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Magic-Resume/Magic-Resume) · [官网](https://www.magic-resume.cn) · 组织维护 · 中文 README
+⭐ 106 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Magic-Resume/Magic-Resume) · [官网](https://www.magic-resume.cn) · 组织维护 · 中文 README
 
 **本地优先的简历编辑器，AI 以逐条 diff 提议修改**
 
@@ -45,12 +45,12 @@ Kenmet（原 Magic Resume）是一个开源求职工作台：浏览器端简历�
 ```mermaid
 xychart-beta
     title "Magic-Resume/Magic-Resume 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 101 --> 106
-    line [102, 103, 104, 105, 105]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 101 --> 107
+    line [102, 103, 104, 105, 106]
 ```
 
-2026-11-01 102 → 2026-12-04 105（+3）
+2026-11-02 102 → 2026-12-05 106（+4）
 
 
 ---

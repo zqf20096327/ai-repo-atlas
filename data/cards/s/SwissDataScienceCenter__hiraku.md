@@ -44,13 +44,13 @@ Hiraku 由瑞士数据科学中心维护，为人类与 agent 协作的数据科
 
 ```mermaid
 xychart-beta
-    title "SwissDataScienceCenter/hiraku 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    title "SwissDataScienceCenter/hiraku 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-04 11（+1）
+2026-12-02 10 → 2026-12-05 11（+1）
 
 
 ---

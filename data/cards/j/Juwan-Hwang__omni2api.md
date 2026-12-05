@@ -1,6 +1,6 @@
 # Juwan-Hwang/omni2api
 
-⭐ 57 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Juwan-Hwang/omni2api) · [官网](juwanh.com/lab/omni2api) · 个人维护
+⭐ 58 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Juwan-Hwang/omni2api) · [官网](juwanh.com/lab/omni2api) · 个人维护
 
 **把任意终端里的 agent 或人变成 OpenAI 兼容 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Juwan-Hwang/omni2api 星数(近 10 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 35 --> 59
-    line [46, 48, 37, 52, 53, 54, 55, 56, 57, 57]
+    title "Juwan-Hwang/omni2api 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 35 --> 60
+    line [48, 37, 52, 53, 54, 55, 56, 57, 58]
 ```
 
-2026-11-01 46 → 2026-12-04 57（+11）
+2026-11-02 48 → 2026-12-05 58（+10）
 
 
 ---

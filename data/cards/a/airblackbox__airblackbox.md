@@ -1,6 +1,6 @@
 # airblackbox/airblackbox
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/airblackbox/airblackbox) · [官网](https://airblackbox.ai) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/airblackbox/airblackbox) · [官网](https://airblackbox.ai) · 个人维护
 
 **AI agent 飞行记录仪：记录、回放、合规扫描与行为门控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "airblackbox/airblackbox 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 23 --> 26
     line [25, 24, 25, 25]
 ```
 
-2026-11-01 25 → 2026-12-04 25（+0）
+2026-11-02 25 → 2026-12-05 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChristoAnsek/audited-change-gate
 
-⭐ 115 · HTML · 推送 2026-12-03 · [GitHub](https://github.com/ChristoAnsek/audited-change-gate) · 个人维护
+⭐ 115 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/ChristoAnsek/audited-change-gate) · 个人维护
 
 **自主 agent 基础设施变更的密码学审计门控（proof-carrying envelope）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChristoAnsek/audited-change-gate 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 114 --> 117
     line [115, 116, 115, 115]
 ```
 
-2026-11-01 115 → 2026-12-04 115（+0）
+2026-11-02 115 → 2026-12-05 115（+0）
 
 
 ---

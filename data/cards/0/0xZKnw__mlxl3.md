@@ -1,6 +1,6 @@
 # 0xZKnw/mlxl3
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/0xZKnw/mlxl3) · [官网](https://mlxl3.0xzknw.tech/) · 个人维护
+⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/0xZKnw/mlxl3) · [官网](https://mlxl3.0xzknw.tech/) · 个人维护
 
 **在 Apple Silicon 与 Windows GPU 上本地运行 EXL3 模型的桌面应用**
 
@@ -41,6 +41,18 @@
 > L6:  EXL3 models on Apple Silicon and Windows GPUs: an agent that works in your folders,
 > L113: Keep a model resident behind **OpenAI, Anthropic and Ollama-compatible APIs** on loopback or your local network, w
 > L49: |Engine|MLXL3 engine: Rust, Apple MLX and custom Metal kernels|Upstream ExLlamaV3 in a private, managed Python runt
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xZKnw/mlxl3 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # elaina-agi/dsh-plugin-update-doctor
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/elaina-agi/dsh-plugin-update-doctor) · [官网](https://www.npmjs.com/package/dsh-plugin-update-doctor) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/elaina-agi/dsh-plugin-update-doctor) · [官网](https://www.npmjs.com/package/dsh-plugin-update-doctor) · 个人维护 · 中文 README
 
 **DSH 第三方插件：更新官方市场无法更新的插件并集中批量管理**
 
@@ -39,6 +39,18 @@
 
 > L9: WSL 环境类、依赖隔离类插件在官方面板里没有更新入口：它们的来源是本地归档，而官方只接受 registry 同名规格或固定提交的 Git。这个面板按依赖结构把这些插件更新完，安装仍由 **DSH 官方插件管理器**执行，装后再逐个
 > L19: 这是一个独立的第三方 DSH 插件。它通过 **DSH 官方插件管理器**执行安装。点击检查不会更新任何插件，实际更新需要你确认。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elaina-agi/dsh-plugin-update-doctor 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-04 16 → 2026-12-05 17（+1）
 
 
 ---

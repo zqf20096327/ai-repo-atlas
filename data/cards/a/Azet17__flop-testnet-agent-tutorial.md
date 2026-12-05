@@ -1,6 +1,6 @@
 # Azet17/flop-testnet-agent-tutorial
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Azet17/flop-testnet-agent-tutorial) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Azet17/flop-testnet-agent-tutorial) · 个人维护
 
 **以 Agent 身份参与 FLOP testnet 的教程与脚本集**
 
@@ -39,6 +39,18 @@
 
 > L3: Ikutan FLOP testnet sebagai **Agent** (bukan miner, bukan validator). Repo ini berisi
 > L5: Ditulis supaya teman yang punya Muse juga bisa langsung ikutan: kirim repo ini
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azet17/flop-testnet-agent-tutorial 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

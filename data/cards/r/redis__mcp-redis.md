@@ -1,6 +1,6 @@
 # redis/mcp-redis
 
-⭐ 649 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
+⭐ 649 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
 
 **给 AI agent 提供自然语言管理 Redis 数据的 MCP 服务器**
 
@@ -45,13 +45,13 @@ Redis 官方 MCP 服务器，为 agentic 应用提供自然语言接口以管理
 
 ```mermaid
 xychart-beta
-    title "redis/mcp-redis 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-04"]
+    title "redis/mcp-redis 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 639 --> 650
-    line [641, 640, 641, 642, 644, 645, 647, 649]
+    line [641, 640, 641, 642, 644, 645, 647, 649, 649]
 ```
 
-2026-11-01 641 → 2026-12-04 649（+8）
+2026-11-02 641 → 2026-12-05 649（+8）
 
 
 ---

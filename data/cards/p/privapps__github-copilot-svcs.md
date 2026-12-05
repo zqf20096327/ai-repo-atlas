@@ -44,13 +44,13 @@ Go 编写的反向代理，通过 OpenCode 同款 OAuth 设备流认证 GitHub C
 
 ```mermaid
 xychart-beta
-    title "privapps/github-copilot-svcs 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "privapps/github-copilot-svcs 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 59 --> 62
-    line [61, 60]
+    line [61, 60, 60]
 ```
 
-2026-11-01 61 → 2026-12-04 60（-1）
+2026-11-02 61 → 2026-12-05 60（-1）
 
 
 ---

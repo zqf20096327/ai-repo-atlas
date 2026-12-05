@@ -1,6 +1,6 @@
 # Snoozemage/openclaw-direct-tools-for-chatgpt
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Snoozemage/openclaw-direct-tools-for-chatgpt) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Snoozemage/openclaw-direct-tools-for-chatgpt) · 个人维护
 
 **让 ChatGPT 直接调用本地 OpenClaw 工具的 MCP 桥接器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Snoozemage/openclaw-direct-tools-for-chatgpt 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 7, 9, 10, 11, 11]
+    title "Snoozemage/openclaw-direct-tools-for-chatgpt 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 5 --> 13
+    line [6, 7, 9, 10, 11, 12]
 ```
 
-2026-10-30 5 → 2026-12-04 11（+6）
+2026-10-31 6 → 2026-12-05 12（+6）
 
 
 ---

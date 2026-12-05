@@ -1,6 +1,6 @@
 # susyimes/android-agent-harness
 
-⭐ 35 · Kotlin · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/susyimes/android-agent-harness) · 个人维护 · 中文 README
+⭐ 36 · Kotlin · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/susyimes/android-agent-harness) · 个人维护 · 中文 README
 
 **Android/JVM 上构建受约束 agent 的 Kotlin SDK**
 
@@ -45,12 +45,12 @@ Provider 中立的 Kotlin SDK，在 JVM 与 Android 上提供单一受治理的�
 ```mermaid
 xychart-beta
     title "susyimes/android-agent-harness 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-04"]
-    y-axis "stars" 32 --> 36
-    line [34, 33, 34, 35, 35]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-05"]
+    y-axis "stars" 32 --> 37
+    line [34, 33, 34, 35, 36]
 ```
 
-2026-11-01 34 → 2026-12-04 35（+1）
+2026-11-02 34 → 2026-12-05 36（+2）
 
 
 ---

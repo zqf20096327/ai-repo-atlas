@@ -1,6 +1,6 @@
 # Erikote04/Swift-API-Design-Guidelines-Agent-Skill
 
-⭐ 33 · MIT · 推送 2026-02-18 · [GitHub](https://github.com/Erikote04/Swift-API-Design-Guidelines-Agent-Skill) · 个人维护
+⭐ 34 · MIT · 推送 2026-02-18 · [GitHub](https://github.com/Erikote04/Swift-API-Design-Guidelines-Agent-Skill) · 个人维护
 
 **面向 AI 编码工具的 Swift API 设计规范技能包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Erikote04/Swift-API-Design-Guidelines-Agent-Skill 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 30 --> 34
-    line [32, 31, 33, 33]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 30 --> 35
+    line [32, 31, 33, 34]
 ```
 
-2026-11-01 32 → 2026-12-04 33（+1）
+2026-11-02 32 → 2026-12-05 34（+2）
 
 
 ---

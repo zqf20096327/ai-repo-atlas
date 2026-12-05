@@ -1,6 +1,6 @@
 # caudena/beam_weaver
 
-⭐ 65 · Elixir · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/caudena/beam_weaver) · [官网](https://docs.weavescope.com/beamweaver) · 组织维护
+⭐ 65 · Elixir · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/caudena/beam_weaver) · [官网](https://docs.weavescope.com/beamweaver) · 组织维护
 
 **Elixir 开发者构建可追踪 LLM agent 与持久工作流的框架**
 
@@ -45,12 +45,12 @@ BeamWeaver 是一个 Elixir 原生的 agent 与工作流框架：声明式定义
 ```mermaid
 xychart-beta
     title "caudena/beam_weaver 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-15", "2026-12-05"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-11-01 64 → 2026-12-04 65（+1）
+2026-11-02 64 → 2026-12-05 65（+1）
 
 
 ---

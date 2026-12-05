@@ -1,6 +1,6 @@
 # daofang74-lab/infinite-deferral
 
-⭐ 3 · TeX · 推送 2026-11-30 · [GitHub](https://github.com/daofang74-lab/infinite-deferral) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **递归自改进 agent 无限推迟自修改与背叛风险的 AI 安全理论预印本**
 

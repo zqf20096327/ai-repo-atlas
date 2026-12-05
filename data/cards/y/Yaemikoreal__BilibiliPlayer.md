@@ -1,6 +1,6 @@
 # Yaemikoreal/BilibiliPlayer
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Yaemikoreal/BilibiliPlayer) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Yaemikoreal/BilibiliPlayer) · 个人维护 · 中文 README
 
 **给 AI Agent 用的B站 MCP Server：29 个工具本机操作B站**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Yaemikoreal/BilibiliPlayer 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3, 3]
+    line [3, 4, 3, 4]
 ```
 
-2026-11-27 3 → 2026-12-04 3（+0）
+2026-11-27 3 → 2026-12-05 4（+1）
 
 
 ---

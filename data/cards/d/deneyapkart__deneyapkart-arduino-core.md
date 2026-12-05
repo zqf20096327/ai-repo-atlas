@@ -1,6 +1,6 @@
 # deneyapkart/deneyapkart-arduino-core
 
-⭐ 54 · C++ · LGPL-2.1 · 推送 2026-10-28 · [GitHub](https://github.com/deneyapkart/deneyapkart-arduino-core) · [官网](https://docs.deneyapkart.org/) · 组织维护
+⭐ 54 · C++ · LGPL-2.1 · 推送 2026-12-04 · [GitHub](https://github.com/deneyapkart/deneyapkart-arduino-core) · [官网](https://docs.deneyapkart.org/) · 组织维护
 
 **土耳其 Deneyap 开发板的 Arduino Core 板级支持包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "deneyapkart/deneyapkart-arduino-core 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 52 --> 55
     line [54, 53, 54, 54]
 ```
 
-2026-11-01 54 → 2026-12-04 54（+0）
+2026-11-02 54 → 2026-12-05 54（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L109: You are Zhilly, an AI-powered cybersecurity assistant running on a LilyGO T-Embed CC1101 device (ESP32-S3). You ar
 > L118: Your MCP tools allow direct hardware control. When the user requests a pentest action:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sacriphanius/Zhilly 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
+```
+
+2026-12-04 71 → 2026-12-05 71（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e81ed8ba2b69` · [字段定义](../../DATASET.md)*

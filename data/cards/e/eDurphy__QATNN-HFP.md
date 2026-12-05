@@ -1,6 +1,6 @@
 # eDurphy/QATNN-HFP
 
-⭐ 3 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/eDurphy/QATNN-HFP) · 个人维护 · 中文 README
+⭐ 3 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/eDurphy/QATNN-HFP) · 个人维护 · 中文 README
 
 **三值整数量化神经网络训练与推理的学术论文阅读指南**
 
@@ -46,12 +46,12 @@ README 本身是论文 QATNN-HFP-EN.pdf 的导读文件，介绍一项三值（-
 ```mermaid
 xychart-beta
     title "eDurphy/QATNN-HFP 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-30 3 → 2026-12-04 3（+0）
+2026-10-31 3 → 2026-12-05 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ObiGeorgette0043/github-models-copilot-workspace-vcc
 
-⭐ 116 · 推送 2026-11-11 · [GitHub](https://github.com/ObiGeorgette0043/github-models-copilot-workspace-vcc) · 个人维护 · 中文 README
+⭐ 121 · 推送 2026-11-11 · [GitHub](https://github.com/ObiGeorgette0043/github-models-copilot-workspace-vcc) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡用于 GitHub Copilot/Models 结算的营销指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ObiGeorgette0043/github-models-copilot-workspace-vcc 星数(近 16 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 126
-    line [10, 15, 22, 21, 32, 36, 40, 50, 65, 84, 105, 108, 109, 110, 113, 116]
+    title "ObiGeorgette0043/github-models-copilot-workspace-vcc 星数(近 17 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 132
+    line [10, 15, 22, 21, 32, 36, 40, 50, 65, 84, 105, 108, 109, 110, 113, 116, 121]
 ```
 
-2026-11-11 10 → 2026-12-04 116（+106）
+2026-11-11 10 → 2026-12-05 121（+111）
 
 
 ---

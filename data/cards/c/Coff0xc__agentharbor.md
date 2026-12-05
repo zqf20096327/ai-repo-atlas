@@ -1,6 +1,6 @@
 # Coff0xc/agentharbor
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Coff0xc/agentharbor) · [官网](https://github.com/Coff0xc/agentharbor) · 个人维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Coff0xc/agentharbor) · [官网](https://github.com/Coff0xc/agentharbor) · 个人维护 · 中文 README
 
 **安全运维人员的蜜罐：诱捕 HTTP/SSH/MCP/伪 OpenAI 请求并留存加密证据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Coff0xc/agentharbor 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 4（+1）
 
 
 ---

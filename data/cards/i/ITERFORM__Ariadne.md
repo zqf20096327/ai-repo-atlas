@@ -1,6 +1,6 @@
 # ITERFORM/Ariadne
 
-⭐ 3 · C++ · 推送 2026-12-01 · [GitHub](https://github.com/ITERFORM/Ariadne) · [官网](https://mazemaker.online) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C++20 原生 agent 运行框架：执行循环、上下文管理与外部记忆**
 

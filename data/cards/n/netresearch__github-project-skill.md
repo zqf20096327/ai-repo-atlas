@@ -1,6 +1,6 @@
 # netresearch/github-project-skill
 
-⭐ 13 · Shell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/netresearch/github-project-skill) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 用的 GitHub 仓库配置与平台功能技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

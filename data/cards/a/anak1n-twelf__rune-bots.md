@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-bots
 
-⭐ 12 · Luau · MIT · 推送 2026-12-03 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
+⭐ 17 · Luau · MIT · 推送 2026-12-04 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
 
 **给 OpenCode Rune 用户的插件：把 agent 变成有记忆的持久队友**
 
@@ -39,6 +39,18 @@
 
 > L14: Bots turns OpenCode agents into persistent teammates. Each bot is still an OpenCode agent, with its own session,
 > L18: - **No second runtime.** Bots are agents, chats are sessions, routines are OpenCode Automations.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anak1n-twelf/rune-bots 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 11 --> 18
+    line [12, 17]
+```
+
+2026-12-04 12 → 2026-12-05 17（+5）
 
 
 ---

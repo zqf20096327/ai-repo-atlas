@@ -1,6 +1,6 @@
 # Antares422/dsh-design-board
 
-⭐ 5 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Antares422/dsh-design-board) · 个人维护 · 中文 README
+⭐ 6 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Antares422/dsh-design-board) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供设计画布插件，按内置设计体系生成可交互页面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Antares422/dsh-design-board 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-28 3 → 2026-12-04 5（+2）
+2026-11-28 3 → 2026-12-05 6（+3）
 
 
 ---

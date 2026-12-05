@@ -1,6 +1,6 @@
 # final-bench/ongrid
 
-⭐ 37 · HTML · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/final-bench/ongrid) · [官网](https://huggingface.co/spaces/FINAL-Bench/ONGRID) · 组织维护 · 中文 README
+⭐ 38 · HTML · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/final-bench/ongrid) · [官网](https://huggingface.co/spaces/FINAL-Bench/ONGRID) · 组织维护 · 中文 README
 
 **3D 本体知识图谱 GraphRAG 引擎，附零 token 答案真伪判定**
 
@@ -46,12 +46,12 @@ ONGRID 将上传文档解析为带类型实体与关系的本体图谱，以 thr
 ```mermaid
 xychart-beta
     title "final-bench/ongrid 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 37, 38]
 ```
 
-2026-11-01 34 → 2026-12-04 37（+3）
+2026-11-02 34 → 2026-12-05 38（+4）
 
 
 ---

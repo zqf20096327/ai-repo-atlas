@@ -1,6 +1,6 @@
 # Yanyi-He/ai-engineer-roadmap
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Yanyi-He/ai-engineer-roadmap) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Yanyi-He/ai-engineer-roadmap) · 个人维护 · 中文 README
 
 **基于 367 份真实 JD 的 AI 工程师学习路线图，中英双语**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yanyi-He/ai-engineer-roadmap 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-29 10 → 2026-12-04 13（+3）
+2026-11-29 10 → 2026-12-05 13（+3）
 
 
 ---

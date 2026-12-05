@@ -1,6 +1,6 @@
 # genieincodebottle/aiml-companion
 
-⭐ 76 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/genieincodebottle/aiml-companion) · [官网](https://aimlcompanion.ai) · 个人维护
+⭐ 77 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/genieincodebottle/aiml-companion) · [官网](https://aimlcompanion.ai) · 个人维护
 
 **AI/ML 学习平台的教学项目集：33 个端到端项目配套在线课程**
 
@@ -47,12 +47,12 @@ AI-ML Companion 平台的开源项目伴随仓库：收录 33 个端到端项目
 ```mermaid
 xychart-beta
     title "genieincodebottle/aiml-companion 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 71 --> 77
-    line [73, 72, 73, 74, 75, 76, 76]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 71 --> 78
+    line [73, 72, 73, 74, 75, 76, 77]
 ```
 
-2026-11-01 73 → 2026-12-04 76（+3）
+2026-11-02 73 → 2026-12-05 77（+4）
 
 
 ---

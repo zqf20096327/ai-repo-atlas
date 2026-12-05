@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sicaboy/claude-code-remote-control-launchd 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-11", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-11 4 → 2026-12-04 4（+0）
+2026-11-11 4 → 2026-12-05 4（+0）
 
 
 ---

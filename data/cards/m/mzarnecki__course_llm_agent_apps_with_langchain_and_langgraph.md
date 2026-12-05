@@ -1,6 +1,6 @@
 # mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph
 
-⭐ 12 · Jupyter Notebook · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph) · 个人维护
+⭐ 12 · Jupyter Notebook · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph) · 个人维护
 
 **LangChain/LangGraph LLM 应用与 Agent 开发教程笔记本集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-01 11 → 2026-12-04 12（+1）
+2026-11-02 11 → 2026-12-05 12（+1）
 
 
 ---

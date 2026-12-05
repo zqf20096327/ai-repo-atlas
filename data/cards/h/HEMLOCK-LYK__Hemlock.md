@@ -1,6 +1,6 @@
 # HEMLOCK-LYK/Hemlock
 
-⭐ 19 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/HEMLOCK-LYK/Hemlock) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/HEMLOCK-LYK/Hemlock) · 个人维护 · 中文 README
 
 **面向安全测试人员的 AI Agent 渗透测试桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HEMLOCK-LYK/Hemlock 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 16 --> 20
-    line [18, 17, 18, 19, 19]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 16 --> 21
+    line [18, 17, 18, 19, 20]
 ```
 
-2026-11-01 18 → 2026-12-04 19（+1）
+2026-11-02 18 → 2026-12-05 20（+2）
 
 
 ---

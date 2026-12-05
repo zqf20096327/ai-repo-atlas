@@ -1,6 +1,6 @@
 # lorenzozanizz/ir-synth
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lorenzozanizz/ir-synth) · [官网](https://lorenzozanizz.github.io/ir-synth/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lorenzozanizz/ir-synth) · [官网](https://lorenzozanizz.github.io/ir-synth/) · 个人维护
 
 **Blender 插件：程序化生成带标注的合成热成像数据**
 
@@ -45,12 +45,12 @@ Blender 插件，在 3D 场景上叠加温度场模拟，将温度转换为辐�
 ```mermaid
 xychart-beta
     title "lorenzozanizz/ir-synth 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-15", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-10-31", "2026-11-15", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-30 11 → 2026-12-04 13（+2）
+2026-10-31 11 → 2026-12-05 14（+3）
 
 
 ---

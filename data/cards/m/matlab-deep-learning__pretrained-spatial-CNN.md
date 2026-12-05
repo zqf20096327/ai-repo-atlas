@@ -45,12 +45,12 @@ MathWorks 维护的 MATLAB 预训练车道线检测仓库：实现以 VGG-16 为
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/pretrained-spatial-CNN 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-01 25 → 2026-12-04 25（+0）
+2026-11-02 25 → 2026-12-05 25（+0）
 
 
 ---

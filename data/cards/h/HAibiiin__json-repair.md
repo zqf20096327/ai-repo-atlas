@@ -1,6 +1,6 @@
 # HAibiiin/json-repair
 
-⭐ 108 · Java · Apache-2.0 · 推送 2026-02-14 · [GitHub](https://github.com/HAibiiin/json-repair) · [官网](https://haibiiin.github.io/json-repair/) · 个人维护 · 中文 README
+⭐ 109 · Java · Apache-2.0 · 推送 2026-02-14 · [GitHub](https://github.com/HAibiiin/json-repair) · [官网](https://haibiiin.github.io/json-repair/) · 个人维护 · 中文 README
 
 **修复 LLM 生成的异常 JSON 的 Java 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HAibiiin/json-repair 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-11-01 108 → 2026-12-04 108（+0）
+2026-11-02 108 → 2026-12-05 109（+1）
 
 
 ---

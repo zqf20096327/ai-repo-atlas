@@ -1,6 +1,6 @@
 # felixbur/nkululeko
 
-⭐ 45 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/felixbur/nkululeko) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/felixbur/nkululeko) · 个人维护
 
 **面向语音说话人特性检测的机器学习实验框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "felixbur/nkululeko 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-01 44 → 2026-12-04 45（+1）
+2026-11-02 44 → 2026-12-05 45（+1）
 
 
 ---

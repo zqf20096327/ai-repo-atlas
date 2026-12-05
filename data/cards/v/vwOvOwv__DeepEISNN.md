@@ -1,6 +1,6 @@
 # vwOvOwv/DeepEISNN
 
-⭐ 10 · Python · 推送 2026-05-16 · [GitHub](https://github.com/vwOvOwv/DeepEISNN) · 个人维护
+⭐ 11 · Python · 推送 2026-05-16 · [GitHub](https://github.com/vwOvOwv/DeepEISNN) · 个人维护
 
 **科研代码库：复现无归一化深层脉冲神经网络论文训练**
 
@@ -46,12 +46,12 @@ ICLR 2026 论文《Training Deep Normalization-Free Spiking Neural Networks with
 ```mermaid
 xychart-beta
     title "vwOvOwv/DeepEISNN 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-08", "2026-12-05"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-08 10 → 2026-12-04 10（+0）
+2026-11-08 10 → 2026-12-05 11（+1）
 
 
 ---

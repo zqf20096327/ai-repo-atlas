@@ -1,6 +1,6 @@
 # ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide
 
-⭐ 17 · 推送 2026-12-03 · [GitHub](https://github.com/ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 26 · 推送 2026-12-03 · [GitHub](https://github.com/ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境出海团队的 Gemini 4 Live 实时语音客服解读与支付管理指南**
 
@@ -38,6 +38,18 @@
 > L1: # gemini-4-live-real-time-ai-voice-overseas-customer-service-guide
 > L3: # 🚀 Gemini 4 Live 发布后，海外客服是不是要进入 AI 时代了？
 > L42: ## 三、如何管理海外 AI 工具的支付？
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 16 --> 27
+    line [17, 26]
+```
+
+2026-12-04 17 → 2026-12-05 26（+9）
 
 
 ---

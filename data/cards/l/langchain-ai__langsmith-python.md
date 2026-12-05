@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-python
 
-⭐ 30 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langsmith-python) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/langsmith-python) · 组织维护
 
 **LangSmith 平台的 Python 客户端 SDK：LLM 应用追踪与评测**
 
@@ -46,12 +46,12 @@ LangChain 团队维护的 Python SDK，用于连接 LangSmith 平台：通过环
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-python 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 16 --> 31
-    line [21, 17, 23, 24, 25, 26, 27, 28, 29, 30, 30]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 16 --> 34
+    line [21, 17, 23, 24, 25, 26, 27, 28, 29, 30, 33]
 ```
 
-2026-11-01 21 → 2026-12-04 30（+9）
+2026-11-02 21 → 2026-12-05 33（+12）
 
 
 ---

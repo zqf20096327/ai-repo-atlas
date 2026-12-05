@@ -1,6 +1,6 @@
 # kris-hansen/comanda
 
-⭐ 335 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/kris-hansen/comanda) · [官网](https://comanda.sh) · 个人维护
+⭐ 335 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kris-hansen/comanda) · [官网](https://comanda.sh) · 个人维护
 
 **终端原生的 AI coding agent 工作流编排器**
 
@@ -44,13 +44,13 @@ Comanda 以声明式 YAML 程序编排既有 coding agent CLI（Claude Code、Ge
 
 ```mermaid
 xychart-beta
-    title "kris-hansen/comanda 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02", "2026-12-04"]
+    title "kris-hansen/comanda 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 328 --> 336
-    line [332, 329, 332, 333, 334, 333, 334, 335]
+    line [332, 329, 332, 333, 334, 333, 334, 335, 335]
 ```
 
-2026-11-01 332 → 2026-12-04 335（+3）
+2026-11-02 332 → 2026-12-05 335（+3）
 
 
 ---

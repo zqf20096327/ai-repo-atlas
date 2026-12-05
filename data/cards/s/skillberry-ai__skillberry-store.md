@@ -46,12 +46,12 @@ Skillberry Store（SBS）是一个管理 agent 技能、工具与代码片段的
 ```mermaid
 xychart-beta
     title "skillberry-ai/skillberry-store 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-01 16 → 2026-12-04 16（+0）
+2026-11-02 16 → 2026-12-05 16（+0）
 
 
 ---

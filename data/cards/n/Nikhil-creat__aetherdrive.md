@@ -46,12 +46,12 @@ AetherDrive 是一个云工作区展示项目，包含 Vercel serverless 形式�
 ```mermaid
 xychart-beta
     title "Nikhil-creat/aetherdrive 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 4（+0）
 
 
 ---

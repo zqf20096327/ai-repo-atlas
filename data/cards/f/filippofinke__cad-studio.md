@@ -1,6 +1,6 @@
 # filippofinke/cad-studio
 
-⭐ 38 · Swift · MIT · 推送 2026-10-10 · [GitHub](https://github.com/filippofinke/cad-studio) · [官网](https://filippofinke.github.io/cad-studio/) · 个人维护
+⭐ 39 · Swift · MIT · 推送 2026-10-10 · [GitHub](https://github.com/filippofinke/cad-studio) · [官网](https://filippofinke.github.io/cad-studio/) · 个人维护
 
 **macOS 原生 CAD 应用：用 Claude Code 生成参数化可打印 3D 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "filippofinke/cad-studio 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-12-04"]
-    y-axis "stars" 28 --> 39
-    line [33, 29, 34, 35, 36, 37, 38, 38]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-12-05"]
+    y-axis "stars" 28 --> 40
+    line [33, 29, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-01 33 → 2026-12-04 38（+5）
+2026-11-02 33 → 2026-12-05 39（+6）
 
 
 ---

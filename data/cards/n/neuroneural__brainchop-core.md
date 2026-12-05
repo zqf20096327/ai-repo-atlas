@@ -1,6 +1,6 @@
 # neuroneural/brainchop-core
 
-⭐ 7 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
+⭐ 10 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
 
 **零依赖脑部 MRI 分割与颅骨剥离工具，可运行于桌面/集群/浏览器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "neuroneural/brainchop-core 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 8
-    line [4, 7]
+    title "neuroneural/brainchop-core 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 11
+    line [4, 7, 10]
 ```
 
-2026-12-03 4 → 2026-12-04 7（+3）
+2026-12-03 4 → 2026-12-05 10（+6）
 
 
 ---

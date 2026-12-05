@@ -1,6 +1,6 @@
 # ruwaifatahir/everyday-writer
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/ruwaifatahir/everyday-writer) · [官网](https://everydaywriter.ruwaifa.xyz) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ruwaifatahir/everyday-writer) · [官网](https://everydaywriter.ruwaifa.xyz) · 个人维护
 
 **Windows 全局快捷键文本改写工具，任意应用内修复文字**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruwaifatahir/everyday-writer 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-05"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-10-30 4 → 2026-12-04 5（+1）
+2026-10-31 4 → 2026-12-05 5（+1）
 
 
 ---

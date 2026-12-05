@@ -1,6 +1,6 @@
 # Raytorin/triton-openai-gateway
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Raytorin/triton-openai-gateway) · [官网](https://triton-gateway.space/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Raytorin/triton-openai-gateway) · [官网](https://triton-gateway.space/) · 个人维护
 
 **为 Triton/vLLM 提供兼容 OpenAI API 的网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Raytorin/triton-openai-gateway 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

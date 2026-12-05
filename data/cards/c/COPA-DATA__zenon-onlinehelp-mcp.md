@@ -46,12 +46,12 @@ COPA-DATA 发布的开源 MCP server，将 onlinehelp.copadata.com 与 docs.copa
 ```mermaid
 xychart-beta
     title "COPA-DATA/zenon-onlinehelp-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 3（+0）
 
 
 ---

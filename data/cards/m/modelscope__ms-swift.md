@@ -1,10 +1,10 @@
 # modelscope/ms-swift
 
-⭐ 16,221 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://swift.readthedocs.io/zh-cn/latest/) · 中文 README
+⭐ 16,236 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://swift.readthedocs.io/zh-cn/latest/) · 组织维护 · 中文 README
 
-**ModelScope 社区的大模型与多模态模型微调部署框架**
+**大模型与多模态模型的微调训练部署框架**
 
-ms-swift 是 ModelScope 社区提供的大模型与多模态大模型训练框架，覆盖预训练、微调、人类对齐、推理、评测、量化与部署全流程。支持 600+ 纯文本模型与 400+ 多模态模型，内置 LoRA/QLoRA 等轻量训练方法、Megatron 并行与 GRPO 系列强化学习算法，内置 150+ 数据集并提供 Web-UI。通过 pip 或源码安装，运行环境要求 Python ≥3.10 与 torch ≥2.0。
+ModelScope 社区提供的大模型/多模态大模型微调与部署框架，覆盖预训练、微调（LoRA/QLoRA/全参数）、人类对齐（DPO/KTO 等）、GRPO 族强化学习、推理、评测、量化与部署全流程。集成 Megatron 并行（TP/PP/EP 等）、DeepSpeed/FSDP 分布式训练，支持 600+ 纯文本与 400+ 多模态模型，内置 150+ 数据集，提供 Web-UI。以 pip 包形式安装，要求 Python ≥3.10。
 
 ## 筛选速览
 
@@ -26,26 +26,25 @@ ms-swift 是 ModelScope 社区提供的大模型与多模态大模型训练框�
 
 ## 能力要点
 
-- 支持 600+ 文本模型与 400+ 多模态模型的训练到部署全流程
-- 内置 GRPO、DAPO、GSPO 等强化学习算法与 DPO/KTO 等偏好学习算法
-- 支持 Megatron TP/PP/CP/EP 并行、DeepSpeed ZeRO、FSDP 分布式训练
-- 提供 Web-UI 完成训练、推理、评测与量化
+- 覆盖训练、推理、评测、量化、部署的全流程管线
+- 内置 GRPO/DAPO/GSPO 等 GRPO 族强化学习算法
+- Megatron TP/PP/CP/EP 并行与 DeepSpeed ZeRO/FSDP 分布式训练
+- 支持 NVIDIA/AMD GPU、昇腾 NPU、摩尔线程 GPU、Apple MPS 与 CPU
 
 ## 适用场景
 
-- 对自己的数据集做 LoRA 或全参数微调
-- 训练 Embedding/Reranker 或序列分类模型
-- 用 GRPO 系列算法做强化学习对齐
-- 对训练好的模型量化并加速部署
+- 对开源 LLM/多模态模型做 LoRA 或全参数微调
+- 用 GRPO 族算法做强化学习对齐训练
+- 量化导出模型并用 vLLM/SGLang 加速部署
+- 通过 Web-UI 完成训练到评测的完整流程
 
 ## 场景标签
 
-`微调` `强化学习` `模型量化` · 领域:训练与推理
+`模型评测` `微调` `模型量化` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L23: 🍲 **ms-swift** is a large model and multimodal large model fine-tuning and deployment framework provided by the Mod
-> L25: 🍔 In addition, ms-swift integrates the latest training technologies, including Megatron parallelism techniques such
 > L41: - **Full-Pipeline Capabilities**: Covers the entire workflow of training, inference, evaluation, quantization, and 
 
 ## 星数曲线
@@ -53,13 +52,13 @@ ms-swift 是 ModelScope 社区提供的大模型与多模态大模型训练框�
 ```mermaid
 xychart-beta
     title "modelscope/ms-swift 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 15900 --> 16250
-    line [16003, 16007, 15929, 16057, 16080, 16090, 16095, 16101, 16104, 16105, 16115, 16118, 16125, 16131, 16136, 16138, 16142, 16151, 16172, 16181, 16187, 16191, 16190, 16199, 16213, 16221]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 15899 --> 16266
+    line [16007, 15929, 16057, 16080, 16090, 16095, 16101, 16104, 16105, 16115, 16118, 16125, 16131, 16136, 16138, 16142, 16151, 16172, 16181, 16187, 16191, 16190, 16199, 16213, 16221, 16236]
 ```
 
-2026-11-01 16,003 → 2026-12-04 16,221（+218）
+2026-11-02 16,007 → 2026-12-05 16,236（+229）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `cfd350a927a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `377edfb98eac` · [字段定义](../../DATASET.md)*

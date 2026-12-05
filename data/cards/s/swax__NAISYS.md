@@ -1,6 +1,6 @@
 # swax/NAISYS
 
-⭐ 72 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/swax/NAISYS) · [官网](https://naisys.org/) · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/swax/NAISYS) · [官网](https://naisys.org/) · 个人维护
 
 **自托管的『人+AI agent』共享集群：汇总机器、模型账号与工作**
 
@@ -47,12 +47,12 @@ NAISYS 是一套自托管系统，供一个团队把各自的机器（笔记本�
 ```mermaid
 xychart-beta
     title "swax/NAISYS 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 68 --> 73
     line [72, 69, 72, 72]
 ```
 
-2026-11-01 72 → 2026-12-04 72（+0）
+2026-11-02 72 → 2026-12-05 72（+0）
 
 
 ---

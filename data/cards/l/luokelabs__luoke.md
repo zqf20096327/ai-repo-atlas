@@ -1,6 +1,6 @@
 # luokelabs/luoke
 
-⭐ 3 · HTML · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/luokelabs/luoke) · [官网](https://luoke.ai) · 组织维护 · 中文 README
+⭐ 3 · HTML · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/luokelabs/luoke) · [官网](https://luoke.ai) · 组织维护 · 中文 README
 
 **在 Mac 本机运行的个人 AI：管模型跑应用建私有记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luokelabs/luoke 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-30", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-04 3（+0）
+2026-11-30 3 → 2026-12-05 3（+0）
 
 
 ---

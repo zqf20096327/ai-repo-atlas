@@ -46,12 +46,12 @@ TypeScript/Node 库，源自 OpenClaw，基于 Playwright 构建，可嵌入任�
 ```mermaid
 xychart-beta
     title "idan-rubin/browserclaw 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-20", "2026-12-05"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-11-01 82 → 2026-12-04 83（+1）
+2026-11-02 82 → 2026-12-05 83（+1）
 
 
 ---

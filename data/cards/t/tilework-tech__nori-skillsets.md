@@ -1,6 +1,6 @@
 # tilework-tech/nori-skillsets
 
-⭐ 171 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/tilework-tech/nori-skillsets) · [官网](https://www.npmjs.com/package/nori-skillsets) · 组织维护
+⭐ 171 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tilework-tech/nori-skillsets) · [官网](https://www.npmjs.com/package/nori-skillsets) · 组织维护
 
 **面向编码 agent 的技能集安装与切换管理 CLI**
 
@@ -46,12 +46,12 @@ Nori Skillsets Client 是一个 npm 安装的全局 CLI，连接 noriskillsets.d
 ```mermaid
 xychart-beta
     title "tilework-tech/nori-skillsets 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-25", "2026-12-05"]
     y-axis "stars" 169 --> 172
     line [170, 171, 171]
 ```
 
-2026-11-01 170 → 2026-12-04 171（+1）
+2026-11-02 170 → 2026-12-05 171（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lifecycle-Innovations-Limited/claude-ops
 
-⭐ 565 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Lifecycle-Innovations-Limited/claude-ops) · [官网](https://github.com/Lifecycle-Innovations-Limited/claude-ops/wiki) · 组织维护
+⭐ 566 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lifecycle-Innovations-Limited/claude-ops) · [官网](https://github.com/Lifecycle-Innovations-Limited/claude-ops/wiki) · 组织维护
 
 **Claude Code 的商业运营系统插件：57 技能、21 agents、统一收件箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lifecycle-Innovations-Limited/claude-ops 星数(近 14 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 543 --> 567
-    line [547, 545, 548, 551, 553, 554, 555, 556, 557, 562, 563, 564, 565, 565]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 543 --> 568
+    line [547, 545, 548, 551, 553, 554, 555, 556, 557, 562, 563, 564, 565, 566]
 ```
 
-2026-11-01 547 → 2026-12-04 565（+18）
+2026-11-02 547 → 2026-12-05 566（+19）
 
 
 ---

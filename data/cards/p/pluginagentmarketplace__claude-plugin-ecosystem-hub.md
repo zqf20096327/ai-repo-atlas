@@ -1,6 +1,6 @@
 # pluginagentmarketplace/claude-plugin-ecosystem-hub
 
-⭐ 19 · MIT · 推送 2025-12-31 · [GitHub](https://github.com/pluginagentmarketplace/claude-plugin-ecosystem-hub) · 组织维护
+⭐ 20 · MIT · 推送 2025-12-31 · [GitHub](https://github.com/pluginagentmarketplace/claude-plugin-ecosystem-hub) · 组织维护
 
 **Claude AI 扩展生态策展目录：插件/技能/MCP/市场索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pluginagentmarketplace/claude-plugin-ecosystem-hub 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-01 19 → 2026-12-04 19（+0）
+2026-11-02 19 → 2026-12-05 20（+1）
 
 
 ---

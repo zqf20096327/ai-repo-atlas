@@ -1,6 +1,6 @@
 # aayoawoyemi/Ori-Mnemos
 
-⭐ 340 · TypeScript · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/aayoawoyemi/Ori-Mnemos) · [官网](https://orimnemos.com) · 个人维护
+⭐ 341 · TypeScript · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/aayoawoyemi/Ori-Mnemos) · [官网](https://orimnemos.com) · 个人维护
 
 **本地优先的 AI agent 持久记忆基础设施（MCP 服务+CLI+库）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aayoawoyemi/Ori-Mnemos 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 332 --> 341
-    line [335, 333, 335, 336, 337, 338, 339, 340, 340]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 332 --> 342
+    line [335, 333, 335, 336, 337, 338, 339, 340, 341]
 ```
 
-2026-11-01 335 → 2026-12-04 340（+5）
+2026-11-02 335 → 2026-12-05 341（+6）
 
 
 ---

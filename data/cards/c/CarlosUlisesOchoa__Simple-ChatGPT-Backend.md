@@ -1,6 +1,6 @@
 # CarlosUlisesOchoa/Simple-ChatGPT-Backend
 
-⭐ 10 · TypeScript · 推送 2026-07-12 · [GitHub](https://github.com/CarlosUlisesOchoa/Simple-ChatGPT-Backend) · [官网](https://carlos8a.com?ref=gh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给客户端应用提供 OpenAI API 代理的后端服务**
 

@@ -1,6 +1,6 @@
 # wfondrie/depthcharge
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/wfondrie/depthcharge) · [官网](https://wfondrie.github.io/depthcharge/) · 个人维护
+⭐ 96 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/wfondrie/depthcharge) · [官网](https://wfondrie.github.io/depthcharge/) · 个人维护
 
 **质谱数据深度学习工具包：PyTorch 组件快速搭建 Transformer 模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "wfondrie/depthcharge 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-01 96 → 2026-12-04 96（+0）
+2026-11-02 96 → 2026-12-05 96（+0）
 
 
 ---

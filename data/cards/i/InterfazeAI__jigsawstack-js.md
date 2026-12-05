@@ -44,13 +44,13 @@ JigsawStack 官方的 JS/TS 客户端库，通过单一 API key 接入其托管 
 
 ```mermaid
 xychart-beta
-    title "InterfazeAI/jigsawstack-js 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "InterfazeAI/jigsawstack-js 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-01 27 → 2026-12-04 28（+1）
+2026-11-02 27 → 2026-12-05 28（+1）
 
 
 ---

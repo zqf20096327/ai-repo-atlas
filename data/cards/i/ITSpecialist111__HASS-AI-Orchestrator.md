@@ -1,6 +1,6 @@
 # ITSpecialist111/HASS-AI-Orchestrator
 
-⭐ 59 · Python · 推送 2026-07-11 · [GitHub](https://github.com/ITSpecialist111/HASS-AI-Orchestrator) · [官网](https://github.com/ITSpecialist111/HASS-AI-Orchestrator) · 个人维护
+⭐ 60 · Python · 推送 2026-07-11 · [GitHub](https://github.com/ITSpecialist111/HASS-AI-Orchestrator) · [官网](https://github.com/ITSpecialist111/HASS-AI-Orchestrator) · 个人维护
 
 **Home Assistant 的多 agent 推理与策略编排层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ITSpecialist111/HASS-AI-Orchestrator 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-11-02", "2026-11-18", "2026-12-05"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-11-01 58 → 2026-12-04 59（+1）
+2026-11-02 58 → 2026-12-05 60（+2）
 
 
 ---

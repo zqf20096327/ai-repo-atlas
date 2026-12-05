@@ -46,12 +46,12 @@ BlendSQL 是 SQL 的超集，允许在查询中嵌入 LLM 函数（LLMQA/LLMMap/
 ```mermaid
 xychart-beta
     title "parkervg/blendsql 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 168 --> 170
     line [169, 169]
 ```
 
-2026-11-01 169 → 2026-12-04 169（+0）
+2026-11-02 169 → 2026-12-05 169（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SyedShaheerHussain/Ransomware-Simulation-and-Defense-Mechanism-Python-GUI
 
-⭐ 11 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/SyedShaheerHussain/Ransomware-Simulation-and-Defense-Mechanism-Python-GUI) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/SyedShaheerHussain/Ransomware-Simulation-and-Defense-Mechanism-Python-GUI) · 个人维护
 
 **面向安全学习者的勒索软件模拟与防御教学沙盒**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "SyedShaheerHussain/Ransomware-Simulation-and-Defense-Mechanism-Python-GUI 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 11, 11]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [11, 10, 11, 12]
 ```
 
-2026-11-01 11 → 2026-12-04 11（+0）
+2026-11-02 11 → 2026-12-05 12（+1）
 
 
 ---

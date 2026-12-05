@@ -1,10 +1,10 @@
 # pytorch/TensorRT
 
-⭐ 3,025 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/pytorch/TensorRT) · [官网](https://pytorch.org/TensorRT) · 组织维护
+⭐ 3,026 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/pytorch/TensorRT) · [官网](https://pytorch.org/TensorRT) · 组织维护
 
-**将 PyTorch 模型编译到 NVIDIA TensorRT 的推理加速工具**
+**把 PyTorch 模型编译到 TensorRT 以加速 NVIDIA GPU 推理**
 
-Torch-TensorRT 把 TensorRT 引入 PyTorch 工作流：通过 torch.compile 一行代码加速推理，或用 export 工作流先行优化并序列化模块，再部署到 PyTorch 或 C++/libtorch 环境（去除 Python 依赖）。通过 PyPI 与 PyTorch nightly 索引发布 wheel，也随 NVIDIA NGC PyTorch 容器分发。平台覆盖 Linux x86-64/SBSA GPU、Windows（仅 Dynamo）、Jetson（JetPack-4.4+ 需源码编译）。维护方提供 6 个月的弃用迁移期政策。
+Torch-TensorRT 为 PyTorch 模型提供基于 TensorRT 的编译路径，支持两种用法：在 torch.compile 处直接使用，或通过 export 式工作流将优化后的模块序列化，部署于 PyTorch 或 libtorch（C++，无 Python 依赖）。稳定版发布在 PyPI，nightly 版发布在 PyTorch 包索引，也可直接使用 NVIDIA NGC PyTorch 容器。Linux x86-64/SBSA GPU 支持，Windows 仅支持 Dynamo，Jetson 需源码编译（JetPack-4.4+）。维护方提供 6 个月弃用迁移期。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Torch-TensorRT 把 TensorRT 引入 PyTorch 工作流：通过 torch.compile 一�
 
 ## 能力要点
 
-- 一行 torch.compile 调用即可启用 TensorRT 加速推理
-- export 工作流支持 AOT 序列化并部署到 C++/libtorch
-- 支持 FP8 与扩散模型、Hugging Face LLM 的优化文档路径
-- Linux、Windows、Jetson（含 DLA）多平台 wheel 与 NGC 容器分发
+- 一行 torch.compile 接入 TensorRT 编译
+- export 式工作流可序列化优化模块并部署到 C++/libtorch
+- 支持 FP8 推理与扩散模型、LLM 优化（资源文档列出）
+- 随 NVIDIA NGC PyTorch 容器分发，含依赖与示例 notebook
 
 ## 适用场景
 
-- 为 NVIDIA GPU 上的 PyTorch 模型降低推理延迟
-- 在 C++ 服务中部署去除 Python 依赖的优化模型
-- 在 Jetson 边缘设备上编译运行加速模型
+- 加速 PyTorch 模型在 NVIDIA GPU 上的推理延迟
+- 把优化后的模型部署到 C++ 生产环境
+- 在 Jetson 设备上从源码编译部署模型
+- 优化 Hugging Face LLM 或扩散模型的推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:深度学习推理优化工具
 
 ## 证据(README 行号)
 
 > L13: Torch-TensorRT brings the power of TensorRT to PyTorch. Accelerate inference latency by up to 5x compared to eager 
-> L32: ### Option 1: torch.compile
 > L43: If you want to optimize your model ahead-of-time and/or deploy in a C++ environment, Torch-TensorRT provides an exp
 
 ## 星数曲线
@@ -46,13 +46,13 @@ Torch-TensorRT 把 TensorRT 引入 PyTorch 工作流：通过 torch.compile 一�
 ```mermaid
 xychart-beta
     title "pytorch/TensorRT 星数(近 14 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 3016 --> 3026
-    line [3019, 3017, 3021, 3022, 3023, 3022, 3020, 3019, 3018, 3020, 3022, 3023, 3025, 3025]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 3016 --> 3027
+    line [3019, 3017, 3021, 3022, 3023, 3022, 3020, 3019, 3018, 3020, 3022, 3023, 3025, 3026]
 ```
 
-2026-11-01 3,019 → 2026-12-04 3,025（+6）
+2026-11-02 3,019 → 2026-12-05 3,026（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `27f9d5304ae8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4c199f81b560` · [字段定义](../../DATASET.md)*

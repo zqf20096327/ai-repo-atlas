@@ -1,6 +1,6 @@
 # hitz-zentroa/latxa
 
-⭐ 38 · Shell · MIT · 推送 2025-12-15 · [GitHub](https://github.com/hitz-zentroa/latxa) · 组织维护
+⭐ 39 · Shell · MIT · 推送 2025-12-15 · [GitHub](https://github.com/hitz-zentroa/latxa) · 组织维护
 
 **面向巴斯克语的开放大语言模型与评测套件（7B-70B）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hitz-zentroa/latxa 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 36 --> 39
-    line [38, 37, 38, 38]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 36 --> 40
+    line [38, 37, 38, 39]
 ```
 
-2026-11-01 38 → 2026-12-04 38（+0）
+2026-11-02 38 → 2026-12-05 39（+1）
 
 
 ---

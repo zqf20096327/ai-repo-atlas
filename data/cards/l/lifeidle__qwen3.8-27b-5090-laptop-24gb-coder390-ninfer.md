@@ -1,6 +1,6 @@
 # lifeidle/qwen3.8-27b-5090-laptop-24gb-coder390-ninfer
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/lifeidle/qwen3.8-27b-5090-laptop-24gb-coder390-ninfer) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RTX 5090 笔记本 24GB 上跑 Qwen3.8-27B 的实测基准与调优记录仓**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Chenxuan-Xie/antigravity-enhancement-suite
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Chenxuan-Xie/antigravity-enhancement-suite) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Chenxuan-Xie/antigravity-enhancement-suite) · 个人维护 · 中文 README
 
 **Google Antigravity 桌面端的模块化界面与效率增强套件**
 
@@ -41,6 +41,18 @@
 > L25: **Antigravity Enhancement Suite** 是专为 **Google Antigravity 2.0 桌面端（Windows，全面兼容 v2.22 – v2.33+）** 打造的一站式开源模块化增强套件：
 > L27: - **真模块化、零捆绑**：19 项独立组件统一由元数据注册表驱动，安装时可按 3 套预设或逐项勾选；未勾选的组件**不复制源码、不安装插件、不打入渲染脚本**，对应接口按未安装返回 `501`；已装模块可在控制中心热启停，关闭
 > L29: - **美学、陪伴与工程效率三位一体**：将 **Claude 羊皮纸/暖炭黑双色皮肤**、**2,890+ 全量汉化**、**Q 版异瞳猫娘「Gemini 娘」桌宠**，与 **总体 Token 统计中心**、**全局历史全文检
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Chenxuan-Xie/antigravity-enhancement-suite 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-04 20 → 2026-12-05 20（+0）
 
 
 ---

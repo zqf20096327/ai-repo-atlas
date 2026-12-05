@@ -41,6 +41,18 @@ QuadML 将表格数据分析的完整链条（清洗、编码、缺失填补、�
 > L18: QuadML runs **entirely on your own computer**, so sensitive data never has to leave the PC. It exposes the **full t
 > L100: python src/quadml_entry.py
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AI-in-Cardiovascular-Medicine/QuadML 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `cb4df9172a42` · [字段定义](../../DATASET.md)*

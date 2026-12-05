@@ -1,10 +1,10 @@
 # localgpt-app/localgpt
 
-⭐ 1,133 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/localgpt-app/localgpt) · [官网](https://localgpt.app/) · 组织维护
+⭐ 1,133 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/localgpt-app/localgpt) · [官网](https://localgpt.app/) · 个人维护
 
-**把文档/歌曲/剧本变成可漫游 3D 世界并供编码代理编辑的桌面应用**
+**把文档/歌曲/剧本变成可行走 3D 世界、供 coding agent 协同编辑的桌面应用**
 
-基于 Rust 与 Bevy 的桌面应用，遵循 Open World Format：一份文档、一首歌、一个剧本或一段提示可生成 `.world` 包，窗口内人工编辑、窗口外编码代理通过 MCP 或 live API 提交操作批次，每次修改记录历史、可撤销、可分支、可回放。应用自身不运行模型、不持有密钥，代理由用户自备。提供桌面 app、`localgpt-gen` 世界构建器二进制、`localgpt` CLI 与 previs 剧本分镜工具；预构建安装支持 npm/brew，源码需 Rust 1.85+。
+基于 Rust 与 Bevy 的桌面应用，将 Markdown 文档、歌曲或剧本生成 .world 格式的三维场景包，用户与自带 coding agent（通过 MCP 或本地 API）共同编辑。核心机制是 Open World Format：世界状态为操作日志的折叠，每次改动被记录、归属、可撤销、可分支，并支持 Git 提交、LAN/relay 协作与回放。应用本身不运行模型、不持有密钥；另提供 previs 流水线（剧本转分镜板与镜头清单，确定性、无模型）与 CLI 工具。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- `.world` 包以 ops.jsonl 日志承载历史：可撤销、可分支、可回放，支持逐作者撤销
-- 88 个 gen_* 工具通过 MCP（stdio/HTTP/relay）暴露给外部代理，不调用模型或服务
-- Previs 确定性分镜：PDF/Final Draft/Fountain/Markdown 输入，输出 board.html、shotlist.csv 与每场景 .world
-- 桌面端支持 macOS/Windows/Linux，局域网或 relay 共享会话观看与漫游
+- Open World Format：manifest.json + ops.jsonl 操作日志，改动可归属、撤销、分支
+- 88 个 MCP 工具，可通过 shim 接入任意 MCP agent 驱动窗口
+- Previs：PDF/Final Draft/Fountain/Markdown 剧本确定性生成分镜板与镜头清单
+- CLI 提供 cargo/npm/Homebrew 三种安装，含 headless 模式与 CI 用法
 
 ## 适用场景
 
-- 让我的 Claude Code/Codex 等编码代理帮我搭建和修改一个 3D 场景
-- 把剧本快速转成分镜板和镜头清单做电影预演
-- 和同事在同一窗口里一起走查并回放世界的搭建历史
+- 把剧本或文档变成可漫游、可由 agent 修改的 3D 场景
+- 电影预可视化：生成分镜板与镜头清单并让 agent 迭代修订
+- 多人/多 agent 在同一世界包上协作编辑并回放制作过程
 
 ## 场景标签
 
- · 领域:开发工具/3D 内容创作
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "localgpt-app/localgpt 星数(近 13 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 1124 --> 1135
-    line [1126, 1125, 1126, 1127, 1128, 1129, 1130, 1132, 1133, 1134, 1133, 1134, 1133]
+    line [1125, 1126, 1127, 1128, 1129, 1130, 1132, 1133, 1134, 1133, 1134, 1133, 1133]
 ```
 
-2026-11-01 1,126 → 2026-12-04 1,133（+7）
+2026-11-02 1,125 → 2026-12-05 1,133（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 low · 依据 README sha `ad15c48f77af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `eff7823e7b6d` · [字段定义](../../DATASET.md)*

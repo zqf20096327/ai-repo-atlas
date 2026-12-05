@@ -1,6 +1,6 @@
 # tryAGI/Ollama
 
-⭐ 209 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tryAGI/Ollama) · [官网](https://tryagi.github.io/Ollama/) · 组织维护
+⭐ 209 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tryAGI/Ollama) · [官网](https://tryagi.github.io/Ollama/) · 组织维护
 
 **面向 .NET 开发者的 Ollama 官方风格 SDK，接入本地 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tryAGI/Ollama 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
     y-axis "stars" 206 --> 210
     line [207, 209, 208, 209, 209]
 ```
 
-2026-11-01 207 → 2026-12-04 209（+2）
+2026-11-02 207 → 2026-12-05 209（+2）
 
 
 ---

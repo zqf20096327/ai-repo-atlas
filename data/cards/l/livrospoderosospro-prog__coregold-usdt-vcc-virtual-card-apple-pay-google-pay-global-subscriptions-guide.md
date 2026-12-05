@@ -1,6 +1,6 @@
 # livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide
 
-⭐ 41 · 推送 2026-12-01 · [GitHub](https://github.com/livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 50 · 推送 2026-12-01 · [GitHub](https://github.com/livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向海外订阅用户的 CoreGold 虚拟卡开卡与绑卡指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 26 --> 42
-    line [27, 41]
+    title "livrospoderosospro-prog/coregold-usdt-vcc-virtual-card-apple-pay-google-pay-global-subscriptions-guide 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 25 --> 52
+    line [27, 41, 50]
 ```
 
-2026-12-03 27 → 2026-12-04 41（+14）
+2026-12-03 27 → 2026-12-05 50（+23）
 
 
 ---

@@ -1,6 +1,6 @@
 # JahsehXL/hsr-story-search
 
-⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/JahsehXL/hsr-story-search) · [官网](https://jahsehxx.dpdns.org) · 个人维护 · 中文 README
+⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/JahsehXL/hsr-story-search) · [官网](https://jahsehxx.dpdns.org) · 个人维护 · 中文 README
 
 **星穹铁道剧情检索与上下文阅读工具，服务内容创作者**
 
@@ -40,6 +40,18 @@
 > L1: # 星轨档案 · StarRail Story Archive
 > L5: 主要为《崩坏：星穹铁道》内容创作者提供方便。**最适合只记得大概情节、想找回对应剧情和台词的情况**，直接描述人物、场景或发生过的事，就能查找相关片段并阅读上下文，帮助整理角色文案、寻找二创素材，制作视频、剪辑、解析与考据内容。还可
 > L13: - **描述找剧情（推荐）** 支持用模糊的情节印象找剧情，例如“流萤带开拓者逛游乐园”。它融合 `BAAI/bge-m3` 语义向量和人物、地点、主题线索，需要配置自己的语义密钥。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JahsehXL/hsr-story-search 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-04 7 → 2026-12-05 8（+1）
 
 
 ---

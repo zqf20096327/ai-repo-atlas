@@ -1,6 +1,6 @@
 # Saganaki22/Higgs_v3-TTS-ComfyUI
 
-⭐ 77 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Saganaki22/Higgs_v3-TTS-ComfyUI) · [官网](https://huggingface.co/bosonai/higgs-audio-v3-tts-4b) · 个人维护 · 中文 README
+⭐ 76 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Saganaki22/Higgs_v3-TTS-ComfyUI) · [官网](https://huggingface.co/bosonai/higgs-audio-v3-tts-4b) · 个人维护 · 中文 README
 
 **在 ComfyUI 中运行 Higgs Audio v3 多语种 TTS 的节点包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/Higgs_v3-TTS-ComfyUI 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-14", "2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-14", "2026-11-25", "2026-12-05"]
     y-axis "stars" 73 --> 78
-    line [74, 75, 76, 77, 77]
+    line [74, 75, 76, 77, 76]
 ```
 
-2026-11-01 74 → 2026-12-04 77（+3）
+2026-11-02 74 → 2026-12-05 76（+2）
 
 
 ---

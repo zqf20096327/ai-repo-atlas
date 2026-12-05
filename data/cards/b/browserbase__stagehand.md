@@ -1,10 +1,10 @@
 # browserbase/stagehand
 
-⭐ 26,238 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/browserbase/stagehand) · [官网](https://stagehand.dev) · 组织维护
+⭐ 26,253 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/browserbase/stagehand) · [官网](https://stagehand.dev) · 组织维护
 
-**浏览器自动化 SDK：让 agent 像人一样操作网页并提取结构化数据**
+**给开发者的浏览器 agent SDK：自动化网页操作与数据抽取**
 
-面向开发者提供 TypeScript、Python、Go 三种语言的浏览器驱动 SDK，核心 API 为 act、observe、extract、search、fetch，以自然语言驱动浏览器动作与数据提取，并提供 Playwright 风格方法（goto、click、locator）。本地运行需安装 Chrome，无需 LLM key 或 Browserbase 账号；也可接入 Browserbase 云浏览器获得服务端缓存、会话录制、住宅代理等能力，并提供托管 MCP 服务器供 Claude Code、Cursor 等 MCP 客户端使用，另可安装 browse CLI 供编程型 agent 调用。
+面向 TypeScript、Python 和 Go 的浏览器自动化 SDK，提供 Playwright 风格 API（goto/click/locator/screenshot）与 act、observe、extract 三个自然语言驱动的动作方法，用于网页交互与结构化数据抽取。通过可访问性树裁剪控制 agent 上下文的 token 消耗，站点变化时自动刷新动作实现。支持本地运行（需安装 Chrome，本地使用无需 LLM key 与 Browserbase 账号）或接入 Browserbase 云浏览器，并提供 browse CLI、托管 MCP 服务器、无需浏览器的 Search/Fetch 接口。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- TypeScript、Python、Go 三语言 SDK，统一浏览器驱动 API
-- act/observe/extract 支持自然语言浏览器动作与数据提取，站点变化时自刷新动作方式
-- 本地运行无需 LLM key 与 Browserbase 账号；托管 MCP 服务器免安装提供浏览器工具
-- 混合可访问性树裁剪减少输入给 agent 的页面上下文
+- act/observe/extract 三个自然语言方法驱动浏览器操作与数据抽取
+- Playwright 风格 API，覆盖 TypeScript、Python、Go 三种语言
+- 可访问性树裁剪控制 agent token 消耗；站点变化时自愈刷新动作
+- 提供本地 CLI、托管 MCP 服务器与 Browserbase 云浏览器三种运行方式
 
 ## 适用场景
 
-- 为 AI agent 提供可复用的浏览器操作与数据提取能力
-- 从需要登录的网站拉取结构化数据
-- 给 Claude Code/Cursor 等客户端接入浏览器工具（MCP）
-- 从 Playwright 迁移既有自动化套件
+- 让 AI agent 在浏览器中自动完成网页操作与信息抽取
+- 批量从网站提取结构化数据
+- 为编码代理配置浏览器操作工具（browse CLI/MCP）
+- 用自然语言编写并维护网页自动化流程
 
 ## 场景标签
 
@@ -46,21 +46,21 @@
 ## 证据(README 行号)
 
 > L7:  Stagehand is the SDK for browser agents
-> L94: No LLM key or Browserbase account needed for local use. See CLI vs SDK vs hosted MCP for when to use each.
-> L118: Point the same script at Browserbase and get 2x faster execution than Playwright cloud equivalent browsers. Config
+> L33: ## AI that uses the browser like humans.
+> L99:  The Playwright-style methods you and your agents already know: <code>goto</code>, <code>click</code>, <code>locato
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "browserbase/stagehand 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 25756 --> 26281
-    line [25891, 25898, 25799, 25983, 25992, 26005, 26021, 26035, 26051, 26061, 26072, 26082, 26091, 26095, 26105, 26111, 26115, 26125, 26144, 26160, 26167, 26172, 26182, 26200, 26229, 26238]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 25754 --> 26298
+    line [25898, 25799, 25983, 25992, 26005, 26021, 26035, 26051, 26061, 26072, 26082, 26091, 26095, 26105, 26111, 26115, 26125, 26144, 26160, 26167, 26172, 26182, 26200, 26229, 26238, 26253]
 ```
 
-2026-11-01 25,891 → 2026-12-04 26,238（+347）
+2026-11-02 25,898 → 2026-12-05 26,253（+355）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `012c7c0381eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `df283af22ab9` · [字段定义](../../DATASET.md)*

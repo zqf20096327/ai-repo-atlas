@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIxSpace/llmgen 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-12-04"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "AIxSpace/llmgen 星数(近 2 点)"
+    x-axis ["2026-10-31", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-10-30 3 → 2026-12-04 4（+1）
+2026-10-31 4 → 2026-12-05 4（+0）
 
 
 ---

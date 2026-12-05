@@ -1,6 +1,6 @@
 # Pantani/tdmcp
 
-⭐ 67 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Pantani/tdmcp) · [官网](https://pantani.xyz/tdmcp/) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Pantani/tdmcp) · [官网](https://pantani.xyz/tdmcp/) · 个人维护
 
 **让 Claude/Cursor 等助手用自然语言搭建 TouchDesigner 节点网络的 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Pantani/tdmcp 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 53 --> 68
-    line [57, 54, 62, 63, 64, 65, 66, 67, 67]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 53 --> 70
+    line [57, 54, 62, 63, 64, 65, 66, 67, 69]
 ```
 
-2026-11-01 57 → 2026-12-04 67（+10）
+2026-11-02 57 → 2026-12-05 69（+12）
 
 
 ---

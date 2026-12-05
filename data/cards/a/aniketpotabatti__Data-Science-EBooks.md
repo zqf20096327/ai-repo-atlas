@@ -1,6 +1,6 @@
 # aniketpotabatti/Data-Science-EBooks
 
-⭐ 1,013 · 推送 2026-10-09 · [GitHub](https://github.com/aniketpotabatti/Data-Science-EBooks) · [官网](https://github.com/aniketpotabatti/Data-Science-EBooks) · 个人维护
+⭐ 1,012 · 推送 2026-10-09 · [GitHub](https://github.com/aniketpotabatti/Data-Science-EBooks) · [官网](https://github.com/aniketpotabatti/Data-Science-EBooks) · 个人维护
 
 **数据科学与机器学习电子书资源合集**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "aniketpotabatti/Data-Science-EBooks 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-05"]
     y-axis "stars" 978 --> 1016
-    line [1005, 981, 1007, 1008, 1009, 1010, 1011, 1012, 1011, 1012, 1013, 1013]
+    line [1005, 981, 1007, 1008, 1009, 1010, 1011, 1012, 1011, 1012, 1013, 1012]
 ```
 
-2026-11-01 1,005 → 2026-12-04 1,013（+8）
+2026-11-02 1,005 → 2026-12-05 1,012（+7）
 
 
 ---

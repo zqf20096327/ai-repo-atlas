@@ -1,6 +1,6 @@
 # doITmagic/romana
 
-⭐ 3 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/doITmagic/romana) · [官网](https://doitmagic.ro/blog/romana-agenti-ai-scriu-corect-in-romana/) · 组织维护
+⭐ 4 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/doITmagic/romana) · [官网](https://doitmagic.ro/blog/romana-agenti-ai-scriu-corect-in-romana/) · 组织维护
 
 **AI 代理的罗马尼亚语写作技能与本地词典工具（CLI/MCP）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "doITmagic/romana 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-11 3 → 2026-12-04 3（+0）
+2026-11-11 3 → 2026-12-05 4（+1）
 
 
 ---

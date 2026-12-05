@@ -41,6 +41,18 @@ SkillScan 是面向 AI agent 技能文件（SKILL.md）的安全扫描 CLI，提
 > L50: **Predict** -- LLM behavioral dry-run that simulates what an agent would actually
 > L133: Test mode runs the skill with a real AI agent inside a Docker Sandbox
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NMitchem/SkillScan 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `143b8d11562a` · [字段定义](../../DATASET.md)*

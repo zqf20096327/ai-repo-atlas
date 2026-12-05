@@ -1,6 +1,6 @@
 # tradytics/eiten
 
-⭐ 3,336 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://www.tradytics.com/) · 组织维护
+⭐ 3,337 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/tradytics/eiten) · [官网](https://www.tradytics.com/) · 组织维护
 
 **为投资者生成统计与算法投资组合的开源工具包**
 
@@ -45,12 +45,12 @@ Tradytics 开源的投资组合构建工具包，实现特征组合、最小方�
 ```mermaid
 xychart-beta
     title "tradytics/eiten 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 3330 --> 3337
-    line [3331, 3332, 3334, 3336, 3336]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 3330 --> 3338
+    line [3331, 3332, 3334, 3336, 3337]
 ```
 
-2026-11-26 3,331 → 2026-12-04 3,336（+5）
+2026-11-26 3,331 → 2026-12-05 3,337（+6）
 
 
 ---

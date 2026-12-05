@@ -1,6 +1,6 @@
 # junginho0901/Kubeast
 
-⭐ 14 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护 · 中文 README
 
 **多集群 Kubernetes 控制台，内置按用户权限操作的 AI 助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "junginho0901/Kubeast 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-03", "2026-12-04"]
+    title "junginho0901/Kubeast 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-10-30 11 → 2026-12-04 14（+3）
+2026-10-31 11 → 2026-12-05 14（+3）
 
 
 ---

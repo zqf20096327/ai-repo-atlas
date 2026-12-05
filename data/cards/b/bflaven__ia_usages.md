@@ -1,6 +1,6 @@
 # bflaven/ia_usages
 
-⭐ 28 · Python · 推送 2026-09-15 · [GitHub](https://github.com/bflaven/ia_usages) · [官网](https://flaven.fr/) · 个人维护
+⭐ 28 · Python · 推送 2026-12-04 · [GitHub](https://github.com/bflaven/ia_usages) · [官网](https://flaven.fr/) · 个人维护
 
 **AI 应用实践博文与案例聚合仓库，记录 DENIA 项目设计思考**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bflaven/ia_usages 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
     y-axis "stars" 27 --> 30
     line [29, 28, 28]
 ```
 
-2026-11-01 29 → 2026-12-04 28（-1）
+2026-11-02 29 → 2026-12-05 28（-1）
 
 
 ---

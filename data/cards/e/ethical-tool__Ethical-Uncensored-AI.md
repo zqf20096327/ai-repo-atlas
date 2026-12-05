@@ -1,6 +1,6 @@
 # ethical-tool/Ethical-Uncensored-AI
 
-⭐ 3 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ethical-tool/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 平台与开源模型资源的策展目录：分类索引外部链接**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # serenichron/openclaw-memory-mem0
 
-⭐ 17 · TypeScript · MIT · 推送 2026-05-21 · [GitHub](https://github.com/serenichron/openclaw-memory-mem0) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-05-21 · [GitHub](https://github.com/serenichron/openclaw-memory-mem0) · 个人维护
 
 **OpenClaw 记忆插件：接入自托管 Mem0 提供长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "serenichron/openclaw-memory-mem0 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-01 17 → 2026-12-04 17（+0）
+2026-11-02 17 → 2026-12-05 18（+1）
 
 
 ---

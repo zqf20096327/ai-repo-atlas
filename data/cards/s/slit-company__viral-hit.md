@@ -1,6 +1,6 @@
 # slit-company/viral-hit
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/slit-company/viral-hit) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源创意工作室：用任意模型生成图像视频并完成多轨剪辑发布**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

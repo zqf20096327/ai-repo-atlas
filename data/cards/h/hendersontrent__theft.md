@@ -1,6 +1,6 @@
 # hendersontrent/theft
 
-⭐ 46 · R · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/hendersontrent/theft) · [官网](https://hendersontrent.github.io/theft/) · 个人维护
+⭐ 47 · R · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/hendersontrent/theft) · [官网](https://hendersontrent.github.io/theft/) · 个人维护
 
 **R 时间序列特征提取包：统一接口聚合约 6000 个特征**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hendersontrent/theft 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-01 44 → 2026-12-04 46（+2）
+2026-11-02 44 → 2026-12-05 47（+3）
 
 
 ---

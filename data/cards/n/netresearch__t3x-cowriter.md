@@ -1,6 +1,6 @@
 # netresearch/t3x-cowriter
 
-⭐ 10 · PHP · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/netresearch/t3x-cowriter) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 TYPO3 编辑者提供 CKEditor 内 AI 写作助手的扩展**
 
@@ -11,7 +11,7 @@ TYPO3 CMS 扩展，在 CKEditor 中提供 AI 写作对话框：改进/摘要/扩
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

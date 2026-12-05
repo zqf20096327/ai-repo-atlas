@@ -1,6 +1,6 @@
 # ogrodje/metaos
 
-⭐ 6 · Kotlin · 推送 2026-12-03 · [GitHub](https://github.com/ogrodje/metaos) · [官网](https://ogrodje.si) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Ogrodje 媒体组织提供代理化运营管理框架**
 

@@ -1,6 +1,6 @@
 # chenmozhijin/BSRoformer.cpp
 
-⭐ 50 · C++ · MIT · 推送 2026-06-16 · [GitHub](https://github.com/chenmozhijin/BSRoformer.cpp) · 个人维护 · 中文 README
+⭐ 52 · C++ · MIT · 推送 2026-06-16 · [GitHub](https://github.com/chenmozhijin/BSRoformer.cpp) · 个人维护 · 中文 README
 
 **纯 C++ 实现的 BS/Mel-Band Roformer 人声分离 GGML 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chenmozhijin/BSRoformer.cpp 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 41 --> 51
-    line [43, 42, 43, 44, 45, 46, 47, 50, 50]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 41 --> 53
+    line [43, 42, 43, 44, 45, 46, 47, 50, 52]
 ```
 
-2026-11-01 43 → 2026-12-04 50（+7）
+2026-11-02 43 → 2026-12-05 52（+9）
 
 
 ---

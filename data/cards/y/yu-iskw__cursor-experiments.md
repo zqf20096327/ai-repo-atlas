@@ -1,6 +1,6 @@
 # yu-iskw/cursor-experiments
 
-⭐ 27 · Shell · 推送 2026-06-03 · [GitHub](https://github.com/yu-iskw/cursor-experiments) · 个人维护
+⭐ 28 · Shell · 推送 2026-06-03 · [GitHub](https://github.com/yu-iskw/cursor-experiments) · 个人维护
 
 **Cursor IDE 多 Agent 编排演示项目：旅行规划协作示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yu-iskw/cursor-experiments 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-01 27 → 2026-12-04 27（+0）
+2026-11-02 27 → 2026-12-05 28（+1）
 
 
 ---

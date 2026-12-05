@@ -1,6 +1,6 @@
 # huggingface/responses.js
 
-⭐ 240 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/responses.js) · 组织维护
+⭐ 241 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/responses.js) · 组织维护
 
 **Express.js 服务器：把 OpenAI Responses API 翻译到 Chat Completions API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/responses.js 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 238 --> 241
-    line [239, 240, 240]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 238 --> 242
+    line [239, 240, 241]
 ```
 
-2026-11-01 239 → 2026-12-04 240（+1）
+2026-11-02 239 → 2026-12-05 241（+2）
 
 
 ---

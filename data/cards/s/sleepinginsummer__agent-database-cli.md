@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sleepinginsummer/agent-database-cli 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-04"]
+    title "sleepinginsummer/agent-database-cli 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-12-04", "2026-12-05"]
     y-axis "stars" 34 --> 38
-    line [35, 37, 36, 37]
+    line [35, 37, 36, 37, 37]
 ```
 
-2026-11-01 35 → 2026-12-04 37（+2）
+2026-11-02 35 → 2026-12-05 37（+2）
 
 
 ---

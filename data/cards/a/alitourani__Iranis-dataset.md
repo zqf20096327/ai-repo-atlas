@@ -1,6 +1,6 @@
 # alitourani/Iranis-dataset
 
-⭐ 72 · GPL-3.0 · 推送 2025-12-08 · [GitHub](https://github.com/alitourani/Iranis-dataset) · [官网](https://alitourani.github.io/Iranis-dataset/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **伊朗车牌波斯语字符图像数据集（83,844 张）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

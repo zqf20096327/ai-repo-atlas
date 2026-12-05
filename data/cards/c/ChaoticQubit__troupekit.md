@@ -1,6 +1,6 @@
 # ChaoticQubit/troupekit
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ChaoticQubit/troupekit) · [官网](https://troupekit.org) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ChaoticQubit/troupekit) · [官网](https://troupekit.org) · 个人维护
 
 **Rust 编写的 LLM agent 框架：工具、记忆、RAG 与可恢复工作流**
 
@@ -41,6 +41,18 @@
 > L10: # Troupekit: a Rust framework for LLM agents
 > L14: Troupekit is an open-source Rust framework for LLM agents that run inside your own program. You write an agent as a
 > L24: The model can be hosted or local. Troupekit calls Anthropic, OpenAI, Gemini and any OpenAI-compatible server, or ru
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChaoticQubit/troupekit 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

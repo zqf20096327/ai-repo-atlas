@@ -1,10 +1,10 @@
 # penecho/penecho
 
-⭐ 2,525 · JavaScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/penecho/penecho) · [官网](https://penecho.ai) · 组织维护
+⭐ 2,526 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/penecho/penecho) · [官网](https://penecho.ai) · 组织维护 · 中文 README
 
-**多 agent 协作画布：手绘圈注派活、互审与任务编排**
+**在一条工作流上统一调度多个 AI 编码代理的桌面工具**
 
-桌面/浏览器端的多 agent 协作工作台：以共享 Canvas 和 Line 组织任务，用户可圈注截图、手绘原型与图表后派给 agent，任务可直发单个 agent 或由 Orchestrator 拆分并按历史记录挑选 agent，一个 agent 构建另一个一键审查、修改回传。任务记录以纯 Markdown（MEMORY.md、lines、works）保存在用户项目文件夹。接入 Claude Code、Codex、Kimi、OpenCode 等既有 agent 会话并同步续接。提供桌面安装包、npm 与浏览器三种使用方式，AGPL-3.0 并另有商业许可。
+PenEcho Lines 是一个开源桌面/浏览器应用，把用户已使用的 AI 编码代理（Claude Code、Codex、OpenCode、Antigravity、Kimi 等）汇入同一条工作线：支持一个代理设计、另一个实现、再一个一键评审，任务结果可在同一线上回传修正。内置 Orchestrator 按 real-task 评分与模型定价拆分并分配任务，自动决策压缩上下文或续用会话以减少 token 用量；另提供交互式 AI Canvas 与模板，生成 UI 设计、5 页 PPT、图表与可点击原型。提供 macOS/Windows 桌面包、npm 安装与浏览器版，AGPL-3.0 许可并另有商业许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- Orchestrator 拆分任务、按 agent 真实记录挑选并逐次评分
-- 一键审查与 Send fixes：一个 agent 构建、另一个审查并回传修改
-- 圈注截图/手绘/公式/图表，agent 结合标记与文字理解任务
-- 同步 Claude Code、Codex、Kimi、OpenCode 等会话并可互相续接
+- 多个代理在同一 Line 上协作，一键评审与修正回传
+- Orchestrator 按任务评分与模型定价拆分分配任务
+- 自动压缩上下文或续用会话，附 token 节省证明
+- AI Canvas 模板生成 UI 设计、PPT、图表与原型
 
 ## 适用场景
 
-- 在画布上圈注截图或草图后直接派活给 coding agent
-- 让多个 agent 分工完成同一任务并互相审查成果
-- 把所有 agent 会话统一到本地 Markdown 记录里管理
-- 通过链接与队友共享 Canvas 并在浏览器批注
+- 让多个编码代理分工完成设计、实现与评审
+- 按性价比自动把子任务分派给不同代理
+- 在画布上标注图片并让代理据标注更新产出
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L68:  How a job reaches your agents: PenEcho sends a direct job to one agent, or an Orchestrator job that is split into 
-> L84:  Sessions from Claude Code, Codex, Kimi, OpenCode and more sync in. Continue any of them with any agent.
-> L98: Works with Claude Code, Codex, OpenCode, Antigravity, Kimi, Pi, DeepSeek Harness, omp, and PenEcho's built-in runne
+> L9:  Multiple agents seamlessly on one Line with one-click review, real token reduction, a cost-efficient Orchestrator, 
+> L43: Works with Claude Code, Codex, OpenCode, Antigravity, Kimi, Pi, DeepSeek Harness, omp, and PenEcho's built-in runne
+> L67: Choose an access code, open a project folder, and add your agents in **Settings → Agents**. Use the agent plans you
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "penecho/penecho 星数(近 12 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 2496 --> 2527
-    line [2513, 2498, 2517, 2518, 2520, 2519, 2521, 2523, 2524, 2523, 2524, 2525]
+    title "penecho/penecho 星数(近 13 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2496 --> 2528
+    line [2513, 2498, 2517, 2518, 2520, 2519, 2521, 2523, 2524, 2523, 2524, 2525, 2526]
 ```
 
-2026-11-01 2,513 → 2026-12-04 2,525（+12）
+2026-11-02 2,513 → 2026-12-05 2,526（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `fffdf5eb94b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a60f231e548e` · [字段定义](../../DATASET.md)*

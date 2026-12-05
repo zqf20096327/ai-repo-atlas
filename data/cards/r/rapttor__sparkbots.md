@@ -1,6 +1,6 @@
 # rapttor/sparkbots
 
-⭐ 9 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/rapttor/sparkbots) · [官网](https://rapttor.github.io/sparkbots/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rapttor/sparkbots) · [官网](https://rapttor.github.io/sparkbots/) · 个人维护
 
 **把多个 AI 编码 agent 会话可视化为 3D 办公室机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rapttor/sparkbots 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 9, 9]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 9, 10]
 ```
 
-2026-11-26 7 → 2026-12-04 9（+2）
+2026-11-26 7 → 2026-12-05 10（+3）
 
 
 ---

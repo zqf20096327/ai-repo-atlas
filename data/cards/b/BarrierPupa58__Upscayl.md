@@ -1,6 +1,6 @@
 # BarrierPupa58/Upscayl
 
-⭐ 214 · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/BarrierPupa58/Upscayl) · 个人维护
+⭐ 213 · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/BarrierPupa58/Upscayl) · 个人维护
 
 **离线 AI 图片放大桌面应用：本地 GPU 4×/16× 无水印放大**
 
@@ -39,6 +39,18 @@
 
 > L3: **Upscale images 4× with AI — free, offline, no watermarks.**
 > L35: - 🖼 **4× upscaling** with Real-ESRGAN and community models; double-upscale for 16×
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BarrierPupa58/Upscayl 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 212 --> 215
+    line [214, 213]
+```
+
+2026-12-04 214 → 2026-12-05 213（-1）
 
 
 ---

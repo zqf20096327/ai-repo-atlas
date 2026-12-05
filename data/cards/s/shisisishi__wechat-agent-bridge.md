@@ -1,6 +1,6 @@
 # shisisishi/wechat-agent-bridge
 
-⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
 
 **给微信重度用户本地提炼群聊待办的 Windows 桌面工作台**
 
@@ -40,6 +40,18 @@
 
 > L4: 100% 本地开源的 Windows 微信实时待办工作台与 AI 桥接工具
 > L27: |🤖 **双引擎 AI**|群聊太长看不完，既想离线免费又想高精度|**本地模型 + 云端 API 自由切换**：一键接本机 **Ollama / LM Studio / vLLM**（跑完自动释显存），或直连 **DeepSee
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shisisishi/wechat-agent-bridge 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 18
+    line [4, 17]
+```
+
+2026-12-04 4 → 2026-12-05 17（+13）
 
 
 ---

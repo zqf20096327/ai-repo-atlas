@@ -1,6 +1,6 @@
 # rightcommit/rightcommit
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/rightcommit/rightcommit) · [官网](https://rightcommit.com) · 个人维护 · 中文 README
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/rightcommit/rightcommit) · [官网](https://rightcommit.com) · 个人维护 · 中文 README
 
 **AI 编码 agent 的自托管工作流引擎：编排运行与成本追踪**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rightcommit/rightcommit 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-04"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "rightcommit/rightcommit 星数(近 3 点)"
+    x-axis ["2026-11-18", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-11-18 3 → 2026-12-04 4（+1）
+2026-11-18 3 → 2026-12-05 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # opengeos/aws-open-data
 
-⭐ 71 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/opengeos/aws-open-data) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/opengeos/aws-open-data) · 个人维护
 
 **AWS 开放数据集清单：以 TSV/JSON 形式每日更新的数据集目录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "opengeos/aws-open-data 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
     y-axis "stars" 68 --> 72
     line [69, 71, 71]
 ```
 
-2026-11-01 69 → 2026-12-04 71（+2）
+2026-11-02 69 → 2026-12-05 71（+2）
 
 
 ---

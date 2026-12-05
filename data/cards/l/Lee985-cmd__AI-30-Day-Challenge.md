@@ -1,6 +1,6 @@
 # Lee985-cmd/AI-30-Day-Challenge
 
-⭐ 62 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Lee985-cmd/AI-30-Day-Challenge) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Lee985-cmd/AI-30-Day-Challenge) · 个人维护 · 中文 README
 
 **面向零基础学习者的 30 天 AI 入门教程与可运行项目合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lee985-cmd/AI-30-Day-Challenge 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 56 --> 63
-    line [57, 58, 59, 60, 61, 62]
+    title "Lee985-cmd/AI-30-Day-Challenge 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-21", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 56 --> 64
+    line [57, 58, 59, 60, 61, 62, 63]
 ```
 
-2026-11-01 57 → 2026-12-04 62（+5）
+2026-11-02 57 → 2026-12-05 63（+6）
 
 
 ---

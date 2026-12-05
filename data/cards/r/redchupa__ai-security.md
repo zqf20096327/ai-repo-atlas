@@ -1,6 +1,6 @@
 # redchupa/ai-security
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/redchupa/ai-security) · 组织维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/redchupa/ai-security) · 组织维护
 
 **给本地跑得动的 LLM 做无训练行为修改的工具**
 
@@ -46,12 +46,12 @@ Heretic 的社区延续仓库，提供无需训练的语言模型修改：基于
 ```mermaid
 xychart-beta
     title "redchupa/ai-security 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-04 3（+0）
+2026-12-03 3 → 2026-12-05 3（+0）
 
 
 ---

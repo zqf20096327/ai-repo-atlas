@@ -1,6 +1,6 @@
 # Lee-Dongwook/E2E-Self-Heal
 
-⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Lee-Dongwook/E2E-Self-Heal) · [官网](https://pypi.org/project/ai-driven-e2e/#description) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lee-Dongwook/E2E-Self-Heal) · [官网](https://pypi.org/project/ai-driven-e2e/#description) · 个人维护
 
 **自动修复失效 Playwright E2E 选择器的 AI 代理引擎**
 
@@ -40,6 +40,18 @@
 > L18: A **self-healing** engine that automatically repairs broken **Playwright** E2E tests with an
 > L54: 3. **LangGraph agent** — `Diagnoser → Patch Generator → Selector Verifier → Test Runner`,
 > L180: Works with **NVIDIA NIM (default), OpenAI, Anthropic (Claude), DeepSeek, OrcaRouter, or a local Ollama model** —
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lee-Dongwook/E2E-Self-Heal 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
 
 
 ---

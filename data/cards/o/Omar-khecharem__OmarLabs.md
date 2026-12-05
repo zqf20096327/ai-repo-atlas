@@ -41,6 +41,18 @@
 > L215: 1. Charger le PDF avec `PDFLoader`.
 > L232: 4. Vérifier que le LLM génère une réponse à partir du contexte récupéré.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Omar-khecharem/OmarLabs 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0c75929c7c22` · [字段定义](../../DATASET.md)*

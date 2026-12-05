@@ -1,6 +1,6 @@
 # longdaydream40/XI-colab
 
-⭐ 5 · Kotlin · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/longdaydream40/XI-colab) · 个人维护 · 中文 README
+⭐ 6 · Kotlin · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/longdaydream40/XI-colab) · 个人维护 · 中文 README
 
 **把 Google Colab 变成全平台云端 ComfyUI 工作站的控制端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "longdaydream40/XI-colab 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-30 4 → 2026-12-04 5（+1）
+2026-11-30 4 → 2026-12-05 6（+2）
 
 
 ---

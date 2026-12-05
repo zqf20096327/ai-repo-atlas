@@ -1,6 +1,6 @@
 # sinhaparth5/awesome-tech-books
 
-⭐ 48 · MIT · 推送 2026-10-14 · [GitHub](https://github.com/sinhaparth5/awesome-tech-books) · [官网](https://awesome-books.wepyxis.space/) · 个人维护
+⭐ 49 · MIT · 推送 2026-10-14 · [GitHub](https://github.com/sinhaparth5/awesome-tech-books) · [官网](https://awesome-books.wepyxis.space/) · 个人维护
 
 **计算机科学与 AI/ML 书籍论文 PDF 策展清单（46 册）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sinhaparth5/awesome-tech-books 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-01 48 → 2026-12-04 48（+0）
+2026-11-02 48 → 2026-12-05 49（+1）
 
 
 ---

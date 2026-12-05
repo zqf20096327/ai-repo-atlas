@@ -1,6 +1,6 @@
 # daniloaleixo/NeuroEvolutionMarketTrader
 
-⭐ 34 · Jupyter Notebook · 推送 2026-01-16 · [GitHub](https://github.com/daniloaleixo/NeuroEvolutionMarketTrader) · 个人维护
+⭐ 34 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/daniloaleixo/NeuroEvolutionMarketTrader) · 个人维护
 
 **用神经进化训练的外汇/股票自动交易 agent（实验项目）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daniloaleixo/NeuroEvolutionMarketTrader 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-01 33 → 2026-12-04 34（+1）
+2026-11-02 33 → 2026-12-05 34（+1）
 
 
 ---

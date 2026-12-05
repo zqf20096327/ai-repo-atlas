@@ -1,10 +1,10 @@
 # whitecircle/halo
 
-⭐ 2,361 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
+⭐ 2,409 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
 
-**供开发者训练大语言与多模态模型的开源框架**
+**给开发者训练大语言与多模态模型的分布式框架**
 
-White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化与全异步多轮强化学习（GRPO）。同一代码库可在单 GPU 或多节点运行，支持 EP/CP/TP/ETT/PP 并行、FSDP2、BF16 训练与分布式 rollout。直接训练 Hugging Face 模型，checkpoint 保持 SafeTensors 格式并可用 from_pretrained 加载。RL 侧训练与 rollout 服务分进程运行，多轮环境 rollout 以 Ray actor 对接 vLLM 或 SGLang 服务器。安装依赖 Docker 镜像（Blackwell/Hopper 架构分版），主机可通过 PyPI 启动器 whitehalo 免本地 CUDA 环境运行。
+White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化与全异步多轮强化学习（GRPO）。训练代码直接作用于 Hugging Face 模型，检查点保持标准 SafeTensors；同一代码可在单 GPU 到多节点运行，提供 EP/CP/TP/ETT/PP 并行与 FSDP2。RL 侧训练与 rollout 分进程，经 Ray actor 对接 vLLM 或 SGLang 推理服务器，通过 NCCL 推送权重。提供 PyPI 启动器 whitehalo 与面向 Blackwell/Hopper 的 Docker 镜像，另附供编码 agent 使用的 agent-docs 与技能包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化�
 
 ## 能力要点
 
-- 支持预训练、SFT、偏好优化与全异步多轮 RL，共享同一并行与 checkpoint 基础设施
-- 单 GPU 到多节点同一代码库，EP/CP/TP/ETT/PP 五轴并行独立配置并可组合
-- RL rollout 以 Ray actor 对接 vLLM/SGLang 服务器，经 NCCL 推送权重
-- 镜像内置 agent skills，文档分 human-docs 与 agent-docs 两套
+- 支持预训练、SFT、偏好优化与全异步多轮 RL（GRPO）
+- 单 GPU 到多节点同一代码库，支持 EP/CP/TP/ETT/PP 并行与 FSDP2
+- 异步 RL 以 Ray actor 对接 vLLM/SGLang rollout 服务器并经 NCCL 推送权重
+- 提供 whitehalo PyPI 启动器与 Blackwell/Hopper 专用 Docker 镜像
 
 ## 适用场景
 
-- 对自有或开源 LLM/MoE 模型做 SFT、LoRA 微调与偏好优化
-- 搭建多轮环境下的异步 GRPO 强化学习训练流程
-- 在多节点 GPU 集群上做大规模并行训练
-- 用 vLLM/SGLang 服务器承载 rollout 并训练 agent 策略
+- 对 Qwen 等 Hugging Face 模型做 LoRA 或全参微调
+- 在多节点集群上运行分布式预训练
+- 搭建带多轮环境交互的异步 GRPO 强化学习训练
+- 用编码 agent 辅助配置并行策略与调试分布式训练
 
 ## 场景标签
 
@@ -46,14 +46,14 @@ White Circle 开发的开源训练框架，覆盖预训练、SFT、偏好优化�
 
 ```mermaid
 xychart-beta
-    title "whitecircle/halo 星数(近 21 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 682 --> 2513
-    line [839, 834, 851, 855, 857, 860, 861, 862, 863, 864, 867, 868, 869, 1151, 1198, 1250, 1288, 1321, 1631, 2182, 2361]
+    title "whitecircle/halo 星数(近 22 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 677 --> 2566
+    line [839, 834, 851, 855, 857, 860, 861, 862, 863, 864, 867, 868, 869, 1151, 1198, 1250, 1288, 1321, 1631, 2182, 2361, 2409]
 ```
 
-2026-11-01 839 → 2026-12-04 2,361（+1,522）
+2026-11-02 839 → 2026-12-05 2,409（+1,570）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8dd708a259c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fa939ab8b432` · [字段定义](../../DATASET.md)*

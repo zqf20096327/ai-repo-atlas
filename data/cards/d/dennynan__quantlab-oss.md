@@ -1,6 +1,6 @@
 # dennynan/quantlab-oss
 
-⭐ 24 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/dennynan/quantlab-oss) · [官网](https://dennynanmac-mini.tail1971a3.ts.net:8444) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/dennynan/quantlab-oss) · [官网](https://dennynanmac-mini.tail1971a3.ts.net:8444) · 个人维护 · 中文 README
 
 **AI 驱动的开源量化分析平台：因子分析/选股/回测/因子挖掘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dennynan/quantlab-oss 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
     y-axis "stars" 19 --> 25
-    line [22, 20, 23, 24, 24]
+    line [22, 20, 23, 24, 23]
 ```
 
-2026-11-01 22 → 2026-12-04 24（+2）
+2026-11-02 22 → 2026-12-05 23（+1）
 
 
 ---

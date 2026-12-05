@@ -1,6 +1,6 @@
 # ai-pivot/xbot
 
-⭐ 15 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ai-pivot/xbot) · [官网](https://ai-pivot.github.io/xbot/) · 组织维护 · 中文 README
+⭐ 15 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ai-pivot/xbot) · [官网](https://ai-pivot.github.io/xbot/) · 组织维护 · 中文 README
 
 **自托管多渠道 AI Agent 服务器：浏览器/飞书/终端共用一个 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-pivot/xbot 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

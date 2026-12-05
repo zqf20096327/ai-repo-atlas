@@ -1,6 +1,6 @@
 # virsi/logisim-mcp
 
-⭐ 22 · Python · MIT · 推送 2026-05-14 · [GitHub](https://github.com/virsi/logisim-mcp) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/virsi/logisim-mcp) · 个人维护
 
 **让 LLM 无 GUI 设计与验证 Logisim 数字电路的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "virsi/logisim-mcp 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-05"]
     y-axis "stars" 15 --> 23
     line [16, 18, 19, 20, 22, 22]
 ```
 
-2026-11-01 16 → 2026-12-04 22（+6）
+2026-11-02 16 → 2026-12-05 22（+6）
 
 
 ---

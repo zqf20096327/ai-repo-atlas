@@ -1,6 +1,6 @@
 # hello-fengsir/godbiao
 
-⭐ 33 · HTML · MIT · 推送 2026-06-14 · [GitHub](https://github.com/hello-fengsir/godbiao) · 个人维护 · 中文 README
+⭐ 34 · HTML · MIT · 推送 2026-06-14 · [GitHub](https://github.com/hello-fengsir/godbiao) · 个人维护 · 中文 README
 
 **AI 招投标工具：上传标书与招标要求，逐条核查比对**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hello-fengsir/godbiao 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 28 --> 34
-    line [29, 30, 29, 30, 31, 32, 33, 33]
+    title "hello-fengsir/godbiao 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 28 --> 35
+    line [30, 29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-01 29 → 2026-12-04 33（+4）
+2026-11-02 30 → 2026-12-05 34（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # openai/gpt-oss-safeguard
 
-⭐ 68 · Apache-2.0 · 推送 2026-01-14 · [GitHub](https://github.com/openai/gpt-oss-safeguard) · 组织维护
+⭐ 69 · Apache-2.0 · 推送 2026-01-14 · [GitHub](https://github.com/openai/gpt-oss-safeguard) · 组织维护
 
 **基于 gpt-oss 的安全分类与安全推理开源模型（120B/20B）**
 
@@ -45,12 +45,12 @@ OpenAI 发布的两个安全推理模型 gpt-oss-safeguard-120b 与 gpt-oss-safe
 ```mermaid
 xychart-beta
     title "openai/gpt-oss-safeguard 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 61 --> 69
-    line [62, 64, 65, 66, 67, 68, 68]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 61 --> 70
+    line [62, 64, 65, 66, 67, 68, 69]
 ```
 
-2026-11-01 62 → 2026-12-04 68（+6）
+2026-11-02 62 → 2026-12-05 69（+7）
 
 
 ---

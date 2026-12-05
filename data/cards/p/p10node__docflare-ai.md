@@ -1,6 +1,6 @@
 # p10node/docflare-ai
 
-⭐ 44 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/p10node/docflare-ai) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/p10node/docflare-ai) · 个人维护
 
 **文档站一行脚本嵌入的 RAG 问答挂件，Cloudflare 全家桶免费运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "p10node/docflare-ai 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 41 --> 45
-    line [44, 42, 44, 43, 44]
+    title "p10node/docflare-ai 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 41 --> 46
+    line [44, 42, 44, 43, 44, 45]
 ```
 
-2026-11-01 44 → 2026-12-04 44（+0）
+2026-11-02 44 → 2026-12-05 45（+1）
 
 
 ---

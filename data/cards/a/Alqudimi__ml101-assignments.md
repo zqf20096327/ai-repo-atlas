@@ -40,6 +40,18 @@
 > L42: - تنبى امراض القلب
 > L44: - المشروع النهائي
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alqudimi/ml101-assignments 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-04 19 → 2026-12-05 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `a46a4f37e3c7` · [字段定义](../../DATASET.md)*

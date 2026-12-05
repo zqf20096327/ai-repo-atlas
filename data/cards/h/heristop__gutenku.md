@@ -1,6 +1,6 @@
 # heristop/gutenku
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/heristop/gutenku) · [官网](https://gutenku.xyz) · 个人维护
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/heristop/gutenku) · [官网](https://gutenku.xyz) · 个人维护
 
 **从古腾堡公版书生成俳句诗歌的 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "heristop/gutenku 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-01 12 → 2026-12-04 12（+0）
+2026-11-02 12 → 2026-12-05 11（-1）
 
 
 ---

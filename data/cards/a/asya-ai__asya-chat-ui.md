@@ -1,6 +1,6 @@
 # asya-ai/asya-chat-ui
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/asya-ai/asya-chat-ui) · 组织维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/asya-ai/asya-chat-ui) · 组织维护
 
 **自托管多提供商 LLM 聊天平台，带组织管理与 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asya-ai/asya-chat-ui 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-12-04"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-02", "2026-11-11", "2026-12-05"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-01 12 → 2026-12-04 13（+1）
+2026-11-02 12 → 2026-12-05 14（+2）
 
 
 ---

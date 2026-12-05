@@ -1,6 +1,6 @@
 # lukabudik/alza-mcp-community
 
-⭐ 104 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/lukabudik/alza-mcp-community) · [官网](https://github.com/lukabudik/alza-mcp) · 个人维护 · 中文 README
+⭐ 105 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/lukabudik/alza-mcp-community) · [官网](https://github.com/lukabudik/alza-mcp) · 个人维护 · 中文 README
 
 **给 AI agent 提供 Alza.cz 电商接口的社区 MCP 服务器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lukabudik/alza-mcp-community 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-23", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 87 --> 105
-    line [93, 88, 100, 101, 102, 103, 104, 104]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-23", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 87 --> 106
+    line [93, 88, 100, 101, 102, 103, 104, 105]
 ```
 
-2026-11-01 93 → 2026-12-04 104（+11）
+2026-11-02 93 → 2026-12-05 105（+12）
 
 
 ---

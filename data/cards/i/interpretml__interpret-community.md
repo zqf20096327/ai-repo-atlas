@@ -1,6 +1,6 @@
 # interpretml/interpret-community
 
-⭐ 444 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/interpretml/interpret-community) · [官网](https://interpret-community.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 445 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/interpretml/interpret-community) · [官网](https://interpret-community.readthedocs.io/en/latest/index.html) · 组织维护
 
 **为数据科学家扩展表格模型可解释性技术的 Python SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "interpretml/interpret-community 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-12-05"]
     y-axis "stars" 443 --> 446
-    line [444, 445, 444, 444]
+    line [444, 445, 444, 445]
 ```
 
-2026-10-30 444 → 2026-12-04 444（+0）
+2026-10-31 444 → 2026-12-05 445（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # glassray/good-agent-tracing
 
-⭐ 3 · MIT · 推送 2026-11-06 · [GitHub](https://github.com/glassray/good-agent-tracing) · [官网](https://www.glassray.ai/blog/make-ai-traces-useful) · 组织维护
+⭐ 3 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/glassray/good-agent-tracing) · [官网](https://www.glassray.ai/blog/make-ai-traces-useful) · 组织维护
 
 **给 AI agent 添加、审计并修复 OpenTelemetry 追踪的 agent skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "glassray/good-agent-tracing 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-08", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-08 3 → 2026-12-04 3（+0）
+2026-11-08 3 → 2026-12-05 3（+0）
 
 
 ---

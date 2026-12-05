@@ -1,6 +1,6 @@
 # MustafaKemal0146/claude-code-evren
 
-⭐ 16 · Shell · MIT · 推送 2026-11-01 · [GitHub](https://github.com/MustafaKemal0146/claude-code-evren) · 个人维护 · 中文 README
+⭐ 17 · Shell · MIT · 推送 2026-11-01 · [GitHub](https://github.com/MustafaKemal0146/claude-code-evren) · 个人维护 · 中文 README
 
 **将 Claude Code 接入 EVREN 模型网关的安装与卸载脚本指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MustafaKemal0146/claude-code-evren 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-15", "2026-12-04"]
-    y-axis "stars" 12 --> 17
-    line [13, 15, 16, 16]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-15", "2026-12-05"]
+    y-axis "stars" 12 --> 18
+    line [13, 15, 16, 17]
 ```
 
-2026-11-02 13 → 2026-12-04 16（+3）
+2026-11-02 13 → 2026-12-05 17（+4）
 
 
 ---

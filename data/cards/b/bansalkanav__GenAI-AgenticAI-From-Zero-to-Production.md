@@ -1,6 +1,6 @@
 # bansalkanav/GenAI-AgenticAI-From-Zero-to-Production
 
-⭐ 119 · Jupyter Notebook · 推送 2026-05-10 · [GitHub](https://github.com/bansalkanav/GenAI-AgenticAI-From-Zero-to-Production) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从零到生产学习 GenAI 与 Agentic AI 的教程仓库**
 

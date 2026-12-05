@@ -1,6 +1,6 @@
 # modeldrivendevopsai/mddoai
 
-⭐ 10 · Java · EPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/modeldrivendevopsai/mddoai) · [官网](https://mddoai.com) · 组织维护
+⭐ 10 · Java · EPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/modeldrivendevopsai/mddoai) · [官网](https://mddoai.com) · 组织维护
 
 **从软件架构模型自动生成 GitLab CI/CD 流水线的工具**
 
@@ -46,12 +46,12 @@ MDDOAI 将软件架构模型（.swarch/.pim/.gitlabpsm）经模型驱动转换�
 ```mermaid
 xychart-beta
     title "modeldrivendevopsai/mddoai 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-04 10（+0）
+2026-10-31 10 → 2026-12-05 10（+0）
 
 
 ---

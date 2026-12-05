@@ -1,6 +1,6 @@
 # SaiTingHu/HTFramework
 
-⭐ 834 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/SaiTingHu/HTFramework) · 个人维护 · 中文 README
+⭐ 833 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/SaiTingHu/HTFramework) · 个人维护 · 中文 README
 
 **Unity 客户端快速开发框架：模块化游戏开发与热更新**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SaiTingHu/HTFramework 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-11-20", "2026-11-22", "2026-12-04"]
+    title "SaiTingHu/HTFramework 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-05"]
     y-axis "stars" 830 --> 835
-    line [831, 832, 833, 832, 833, 834]
+    line [831, 832, 833, 832, 833, 834, 833]
 ```
 
-2026-11-01 831 → 2026-12-04 834（+3）
+2026-11-02 831 → 2026-12-05 833（+2）
 
 
 ---

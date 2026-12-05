@@ -1,6 +1,6 @@
 # responsible-ai-collaborative/aiid
 
-⭐ 282 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/responsible-ai-collaborative/aiid) · [官网](https://incidentdatabase.ai) · 组织维护
+⭐ 282 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/responsible-ai-collaborative/aiid) · [官网](https://incidentdatabase.ai) · 组织维护
 
 **AI 事件数据库：收录、定义并编目人工智能相关事件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "responsible-ai-collaborative/aiid 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-05"]
     y-axis "stars" 273 --> 283
     line [275, 274, 278, 279, 280, 281, 282, 282]
 ```
 
-2026-11-01 275 → 2026-12-04 282（+7）
+2026-11-02 275 → 2026-12-05 282（+7）
 
 
 ---

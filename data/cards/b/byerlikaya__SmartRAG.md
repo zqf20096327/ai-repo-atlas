@@ -1,6 +1,6 @@
 # byerlikaya/SmartRAG
 
-⭐ 32 · C# · MIT · 推送 2026-03-09 · [GitHub](https://github.com/byerlikaya/SmartRAG) · [官网](https://byerlikaya.github.io/SmartRAG/) · 个人维护
+⭐ 33 · C# · MIT · 推送 2026-03-09 · [GitHub](https://github.com/byerlikaya/SmartRAG) · [官网](https://byerlikaya.github.io/SmartRAG/) · 个人维护
 
 **.NET 多模态 RAG 库：自然语言查询数据库、文档、图像与音频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "byerlikaya/SmartRAG 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-01 31 → 2026-12-04 32（+1）
+2026-11-02 31 → 2026-12-05 33（+2）
 
 
 ---

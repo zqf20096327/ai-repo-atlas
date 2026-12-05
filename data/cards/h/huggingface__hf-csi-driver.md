@@ -1,6 +1,6 @@
 # huggingface/hf-csi-driver
 
-⭐ 17 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/hf-csi-driver) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/hf-csi-driver) · 组织维护
 
 **将 HF Hub 仓库/存储桶以 FUSE 卷挂载进 K8s Pod 的 CSI 驱动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/hf-csi-driver 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-05"]
     y-axis "stars" 13 --> 18
     line [15, 14, 15, 16, 17, 17]
 ```
 
-2026-11-01 15 → 2026-12-04 17（+2）
+2026-11-02 15 → 2026-12-05 17（+2）
 
 
 ---

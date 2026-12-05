@@ -41,6 +41,18 @@ Dawem 是一个学习规划平台：上传 PDF/TXT/MD 或粘贴笔记，生成�
 > L22:  - Upload a `.pdf`, `.txt`, or `.md` file (or paste notes) to generate a study plan grounded strictly in your mater
 > L49: |**Embeddings & RAG**|`sentence-transformers` + ChromaDB (local) / Gemini Embeddings + SQLite (cloud)|Per-user isol
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MohamedElmengah/dawem-app 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c805b6354024` · [字段定义](../../DATASET.md)*

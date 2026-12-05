@@ -1,6 +1,6 @@
 # transitive-bullshit/apple-music-effect
 
-⭐ 50 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/transitive-bullshit/apple-music-effect) · [官网](https://apple-music-effect.transitivebullsh.it) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/transitive-bullshit/apple-music-effect) · [官网](https://apple-music-effect.transitivebullsh.it) · 个人维护
 
 **浏览器中重建 Apple Music 液态 logo 动画的 WebGL 项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "transitive-bullshit/apple-music-effect 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 38 --> 52
-    line [48, 50, 39, 49, 50, 51, 50, 50]
+    title "transitive-bullshit/apple-music-effect 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 38 --> 53
+    line [50, 39, 49, 50, 51, 50, 52]
 ```
 
-2026-11-01 48 → 2026-12-04 50（+2）
+2026-11-02 50 → 2026-12-05 52（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # dovvnloading/Graphlink
 
-⭐ 36 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dovvnloading/Graphlink) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dovvnloading/Graphlink) · 个人维护
 
 **本地优先的图结构 AI 工作台：画布上分支对话并运行多步任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dovvnloading/Graphlink 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-04"]
+    title "dovvnloading/Graphlink 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-04", "2026-12-05"]
     y-axis "stars" 32 --> 38
-    line [33, 34, 35, 36, 37, 36]
+    line [33, 34, 35, 36, 37, 36, 37]
 ```
 
-2026-11-01 33 → 2026-12-04 36（+3）
+2026-11-02 33 → 2026-12-05 37（+4）
 
 
 ---

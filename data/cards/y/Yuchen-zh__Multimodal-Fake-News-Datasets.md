@@ -1,6 +1,6 @@
 # Yuchen-zh/Multimodal-Fake-News-Datasets
 
-⭐ 74 · Python · 推送 2026-09-03 · [GitHub](https://github.com/Yuchen-zh/Multimodal-Fake-News-Datasets) · 个人维护
+⭐ 76 · Python · 推送 2026-09-03 · [GitHub](https://github.com/Yuchen-zh/Multimodal-Fake-News-Datasets) · 个人维护
 
 **多模态假新闻数据集编目：33个数据集的结构化元数据与选型指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yuchen-zh/Multimodal-Fake-News-Datasets 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 66 --> 75
-    line [67, 68, 69, 70, 71, 72, 73, 74, 74]
+    x-axis ["2026-11-02", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 66 --> 77
+    line [67, 68, 69, 70, 71, 72, 73, 74, 76]
 ```
 
-2026-11-01 67 → 2026-12-04 74（+7）
+2026-11-02 67 → 2026-12-05 76（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # gpex-cloud/opengpex
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/gpex-cloud/opengpex) · [官网](https://gpex.cloud) · 组织维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/gpex-cloud/opengpex) · [官网](https://gpex.cloud) · 组织维护
 
 **浏览器端开源图像编辑器，含图层编辑与可选 AI 工具**
 
@@ -41,6 +41,18 @@
 > L6:  Non-destructive editing · Plugin architecture · Optional client-side AI
 > L29: OpenGPEX runs entirely in the browser — no server-side processing is involved in editing.
 > L65: ### AI Tools (Optional, Client-Side)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gpex-cloud/opengpex 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # it-at-m/mucgpt
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/it-at-m/mucgpt) · [官网](https://ki.muenchen.de/ki-systeme/mucgpt) · 组织维护
+⭐ 70 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/it-at-m/mucgpt) · [官网](https://ki.muenchen.de/ki-systeme/mucgpt) · 组织维护
 
 **面向公共行政的 LLM 助手 Web 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "it-at-m/mucgpt 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03", "2026-12-05"]
     y-axis "stars" 64 --> 71
     line [67, 65, 68, 69, 70, 70]
 ```
 
-2026-11-01 67 → 2026-12-04 70（+3）
+2026-11-02 67 → 2026-12-05 70（+3）
 
 
 ---

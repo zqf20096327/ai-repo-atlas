@@ -1,6 +1,6 @@
 # convertigo/convertigo
 
-⭐ 396 · Java · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/convertigo/convertigo) · [官网](https://www.convertigo.com) · 组织维护
+⭐ 396 · Java · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/convertigo/convertigo) · [官网](https://www.convertigo.com) · 组织维护
 
 **低代码/无代码全栈企业应用构建与自托管平台**
 
@@ -45,12 +45,12 @@ Convertigo Community Edition 是开源的 Low Code 与 No Code 平台，用于�
 ```mermaid
 xychart-beta
     title "convertigo/convertigo 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-05"]
     y-axis "stars" 386 --> 397
     line [387, 389, 388, 387, 396, 396]
 ```
 
-2026-11-01 387 → 2026-12-04 396（+9）
+2026-11-02 387 → 2026-12-05 396（+9）
 
 
 ---

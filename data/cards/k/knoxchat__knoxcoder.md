@@ -1,6 +1,6 @@
 # knoxchat/knoxcoder
 
-⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/knoxchat/knoxcoder) · [官网](https://knoxstudio.ai) · 组织维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/knoxchat/knoxcoder) · [官网](https://knoxstudio.ai) · 组织维护
 
 **内置受治理编码代理的企业 VS Code 衍生编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "knoxchat/knoxcoder 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 46 --> 50
-    line [47, 49, 49]
+    line [47, 49, 48]
 ```
 
-2026-11-02 47 → 2026-12-04 49（+2）
+2026-11-02 47 → 2026-12-05 48（+1）
 
 
 ---

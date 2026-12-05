@@ -1,6 +1,6 @@
 # Abdelhayali/CircuitPilot
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
 
 **对话式 PCB 设计助手：从描述生成原理图、布局与 Gerber**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abdelhayali/CircuitPilot 星数(近 9 点)"
-    x-axis ["2026-10-24", "2026-10-26", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-22", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 16
-    line [3, 4, 3, 4, 5, 4, 5, 12, 15]
+    title "Abdelhayali/CircuitPilot 星数(近 10 点)"
+    x-axis ["2026-10-25", "2026-10-26", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 3, 4, 5, 4, 5, 12, 15, 16]
 ```
 
-2026-10-24 3 → 2026-12-04 15（+12）
+2026-10-25 3 → 2026-12-05 16（+13）
 
 
 ---

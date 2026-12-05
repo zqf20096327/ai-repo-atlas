@@ -47,12 +47,12 @@ PRAXO-CORE 的 Lua 原生实现，以 LuaRocks 包发布。提供 agent 循环�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-lua 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-29", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-04 3（+0）
+2026-11-29 3 → 2026-12-05 3（+0）
 
 
 ---

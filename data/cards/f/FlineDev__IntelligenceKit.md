@@ -1,6 +1,6 @@
 # FlineDev/IntelligenceKit
 
-⭐ 15 · Swift · MIT · 推送 2026-02-17 · [GitHub](https://github.com/FlineDev/IntelligenceKit) · 个人维护
+⭐ 15 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/FlineDev/IntelligenceKit) · 个人维护
 
 **Swift 开发者接入 OpenAI API 的跨平台 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlineDev/IntelligenceKit 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

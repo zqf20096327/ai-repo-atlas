@@ -1,6 +1,6 @@
 # raphaelmansuy/edgecrab
 
-⭐ 95 · Rust · 推送 2026-07-24 · [GitHub](https://github.com/raphaelmansuy/edgecrab) · [官网](https://www.edgecrab.com) · 个人维护
+⭐ 96 · Rust · 推送 2026-07-24 · [GitHub](https://github.com/raphaelmansuy/edgecrab) · [官网](https://www.edgecrab.com) · 个人维护
 
 **Rust 编写的终端个人助理与编码 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raphaelmansuy/edgecrab 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 91 --> 96
-    line [93, 92, 93, 94, 95, 95]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 91 --> 97
+    line [93, 92, 93, 94, 95, 96]
 ```
 
-2026-11-01 93 → 2026-12-04 95（+2）
+2026-11-02 93 → 2026-12-05 96（+3）
 
 
 ---

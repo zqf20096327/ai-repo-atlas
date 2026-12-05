@@ -1,6 +1,6 @@
 # Cairn-Foundry/atlas
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Cairn-Foundry/atlas) · 个人维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Cairn-Foundry/atlas) · 个人维护
 
 **给开发者编排与监督多个 Claude Code 编码 agent 的桌面工厂**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cairn-Foundry/atlas 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-04"]
+    x-axis ["2026-11-27", "2026-12-05"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-27 5 → 2026-12-04 5（+0）
+2026-11-27 5 → 2026-12-05 5（+0）
 
 
 ---

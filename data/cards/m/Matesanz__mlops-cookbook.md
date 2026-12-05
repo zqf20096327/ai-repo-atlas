@@ -40,6 +40,18 @@ Codespace Academy 数据科学训练营模块的配套教学文档仓库，讲�
 > L3: Official Repository of the **documentation of the MLOps Cookbook**. The module I teach at Codespace Academy at the d
 > L5: 👉 You can find the documentation at https://matesanz.github.io/mlops-cookbook/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Matesanz/mlops-cookbook 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-04 13 → 2026-12-05 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d445babd8c17` · [字段定义](../../DATASET.md)*

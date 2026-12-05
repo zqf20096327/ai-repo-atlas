@@ -1,6 +1,6 @@
 # jameslemon2002/research-idea-explorer
 
-⭐ 138 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/jameslemon2002/research-idea-explorer) · 个人维护 · 中文 README
+⭐ 139 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/jameslemon2002/research-idea-explorer) · 个人维护 · 中文 README
 
 **文献驱动的研究选题探索工具：供 Codex CLI / Claude Code 生成研究 idea**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jameslemon2002/research-idea-explorer 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-16", "2026-12-04"]
-    y-axis "stars" 136 --> 139
-    line [137, 138, 138]
+    x-axis ["2026-11-02", "2026-11-16", "2026-12-05"]
+    y-axis "stars" 136 --> 140
+    line [137, 138, 139]
 ```
 
-2026-11-01 137 → 2026-12-04 138（+1）
+2026-11-02 137 → 2026-12-05 139（+2）
 
 
 ---

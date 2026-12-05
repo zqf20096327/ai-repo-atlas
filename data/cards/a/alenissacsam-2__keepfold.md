@@ -1,6 +1,6 @@
 # alenissacsam-2/keepfold
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/alenissacsam-2/keepfold) · [官网](https://github.com/alenissacsam-2/keepfold/releases/latest) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alenissacsam-2/keepfold) · [官网](https://github.com/alenissacsam-2/keepfold/releases/latest) · 个人维护
 
 **本地 Markdown 跨应用 AI 记忆库：各 AI 应用共享上下文**
 
@@ -46,13 +46,13 @@ Keepfold 是一个运行在用户电脑上的 AI 应用记忆层：把用户在�
 
 ```mermaid
 xychart-beta
-    title "alenissacsam-2/keepfold 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    title "alenissacsam-2/keepfold 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 5
-    line [4, 3]
+    line [4, 3, 3]
 ```
 
-2026-12-02 4 → 2026-12-04 3（-1）
+2026-12-02 4 → 2026-12-05 3（-1）
 
 
 ---

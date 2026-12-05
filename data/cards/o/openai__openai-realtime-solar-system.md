@@ -1,6 +1,6 @@
 # openai/openai-realtime-solar-system
 
-⭐ 518 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/openai/openai-realtime-solar-system) · 组织维护
+⭐ 519 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/openai/openai-realtime-solar-system) · 组织维护
 
 **语音驱动的 3D 太阳系交互 Demo：用 Realtime API 声控场景**
 
@@ -45,12 +45,12 @@ OpenAI 官方演示项目，展示如何通过 Realtime API 与 WebRTC 集成，
 ```mermaid
 xychart-beta
     title "openai/openai-realtime-solar-system 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 513 --> 519
-    line [514, 517, 518, 518]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 513 --> 520
+    line [514, 517, 518, 519]
 ```
 
-2026-11-01 514 → 2026-12-04 518（+4）
+2026-11-02 514 → 2026-12-05 519（+5）
 
 
 ---

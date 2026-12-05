@@ -1,6 +1,6 @@
 # mshtawythug/second-brain
 
-⭐ 18 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mshtawythug/second-brain) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mshtawythug/second-brain) · 个人维护
 
 **本地优先的个人知识库 CLI，供人与 AI agent 查询笔记与通信记录**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mshtawythug/second-brain 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03", "2026-12-05"]
     y-axis "stars" 14 --> 19
     line [16, 15, 16, 17, 18, 18]
 ```
 
-2026-11-01 16 → 2026-12-04 18（+2）
+2026-11-02 16 → 2026-12-05 18（+2）
 
 
 ---

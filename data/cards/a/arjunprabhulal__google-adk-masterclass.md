@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arjunprabhulal/google-adk-masterclass 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "arjunprabhulal/google-adk-masterclass 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 46 --> 50
-    line [47, 48, 47, 49, 49]
+    line [48, 47, 49, 49]
 ```
 
-2026-11-01 47 → 2026-12-04 49（+2）
+2026-11-02 48 → 2026-12-05 49（+1）
 
 
 ---

@@ -45,13 +45,13 @@ awsquick-2api 是一个本地运行的网关，将 AWS Quick（原 Amazon QuickS
 
 ```mermaid
 xychart-beta
-    title "Trash-Makers/awsquick-2api 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-04"]
+    title "Trash-Makers/awsquick-2api 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-05"]
     y-axis "stars" 9 --> 18
-    line [10, 17]
+    line [10, 17, 17]
 ```
 
-2026-11-25 10 → 2026-12-04 17（+7）
+2026-11-25 10 → 2026-12-05 17（+7）
 
 
 ---

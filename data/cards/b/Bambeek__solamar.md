@@ -1,6 +1,6 @@
 # Bambeek/solamar
 
-⭐ 8 · TypeScript · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/Bambeek/solamar) · [官网](https://solamar.app) · 个人维护
+⭐ 8 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Bambeek/solamar) · [官网](https://solamar.app) · 个人维护
 
 **开源浏览器：继承 Arc 空间管理，内置可选 AI 代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Bambeek/solamar 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-05"]
     y-axis "stars" 4 --> 9
     line [5, 6, 7, 8, 8]
 ```
 
-2026-10-30 5 → 2026-12-04 8（+3）
+2026-10-31 5 → 2026-12-05 8（+3）
 
 
 ---

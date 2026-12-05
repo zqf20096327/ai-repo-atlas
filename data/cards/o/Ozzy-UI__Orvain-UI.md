@@ -1,6 +1,6 @@
 # Ozzy-UI/Orvain-UI
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Ozzy-UI/Orvain-UI) · [官网](https://orvain.dev) · 组织维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Ozzy-UI/Orvain-UI) · [官网](https://orvain.dev) · 组织维护
 
 **面向 AI 产品的 React/Vue 免费组件与区块库**
 
@@ -39,6 +39,18 @@
 
 > L19:  Made for AI products Blocks for what AI features actually show: tool calls, plans, a context window, model choice,
 > L115: The paid library has 600+ blocks, a matching Figma library, a CLI and an MCP server for AI tools. See orvain.dev.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ozzy-UI/Orvain-UI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

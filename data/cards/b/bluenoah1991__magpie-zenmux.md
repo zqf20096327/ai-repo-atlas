@@ -1,6 +1,6 @@
 # bluenoah1991/magpie-zenmux
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/bluenoah1991/magpie-zenmux) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bluenoah1991/magpie-zenmux) · 个人维护
 
 **在 Magpie 中接入 ZenMux 模型的 provider 插件**
 
@@ -45,12 +45,12 @@ Magpie 的 provider 插件，让用户在 Magpie 中使用 ZenMux Builder Plan �
 ```mermaid
 xychart-beta
     title "bluenoah1991/magpie-zenmux 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-10", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-04 3（+0）
+2026-11-10 3 → 2026-12-05 3（+0）
 
 
 ---

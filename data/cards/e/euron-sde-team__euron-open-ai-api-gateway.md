@@ -41,6 +41,18 @@
 > L40: **Anthropic** SDK at it, change the base URL and the key, and keep your code. Behind the key, an
 > L114: - **One key, both formats.** `/v1/chat/completions` and `/v1/messages` both reach every chat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "euron-sde-team/euron-open-ai-api-gateway 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `bc92531dcec2` · [字段定义](../../DATASET.md)*

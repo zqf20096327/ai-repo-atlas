@@ -1,6 +1,6 @@
 # jedld/natural_20.py
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jedld/natural_20.py) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jedld/natural_20.py) · 个人维护
 
 **D&D 5e 规则引擎+Gymnasium 环境，供 AI 研究**
 
@@ -46,12 +46,12 @@ D&D 5e 模拟引擎，提供 Gymnasium 兼容的强化学习/LLM agent 环境、
 ```mermaid
 xychart-beta
     title "jedld/natural_20.py 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-04 10（+0）
+2026-12-02 10 → 2026-12-05 10（+0）
 
 
 ---

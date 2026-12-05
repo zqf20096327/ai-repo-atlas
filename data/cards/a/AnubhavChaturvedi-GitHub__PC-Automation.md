@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnubhavChaturvedi-GitHub/PC-Automation 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "AnubhavChaturvedi-GitHub/PC-Automation 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 38 --> 42
-    line [40, 41, 39, 41, 41]
+    line [41, 39, 41, 41]
 ```
 
-2026-11-01 40 → 2026-12-04 41（+1）
+2026-11-02 41 → 2026-12-05 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # luomufanye-cloud/draftseal
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/luomufanye-cloud/draftseal) · 个人维护 · 中文 README
+⭐ 21 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/luomufanye-cloud/draftseal) · 个人维护 · 中文 README
 
 **给 AI Agent 宿主用的 CAD/DXF 制图与几何质检工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luomufanye-cloud/draftseal 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-30 19 → 2026-12-04 20（+1）
+2026-11-30 19 → 2026-12-05 21（+2）
 
 
 ---

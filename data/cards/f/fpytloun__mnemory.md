@@ -1,6 +1,6 @@
 # fpytloun/mnemory
 
-⭐ 285 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/fpytloun/mnemory) · 个人维护
+⭐ 286 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/fpytloun/mnemory) · 个人维护
 
 **给 AI agent 提供自托管长期记忆的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fpytloun/mnemory 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 278 --> 286
-    line [281, 282, 279, 282, 283, 284, 285, 285]
+    title "fpytloun/mnemory 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 278 --> 287
+    line [282, 279, 282, 283, 284, 285, 286]
 ```
 
-2026-11-01 281 → 2026-12-04 285（+4）
+2026-11-02 282 → 2026-12-05 286（+4）
 
 
 ---

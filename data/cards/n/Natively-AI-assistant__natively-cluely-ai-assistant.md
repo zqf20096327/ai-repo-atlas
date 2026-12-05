@@ -1,10 +1,10 @@
 # Natively-AI-assistant/natively-cluely-ai-assistant
 
-⭐ 3,437 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://natively.software) · 组织维护
+⭐ 3,455 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
-**开源本地会议与面试 AI 助手，实时转录并生成回答**
+**本地运行的 AI 会议助手与面试 Copilot 桌面应用**
 
-Source-available 的桌面应用（macOS 12+、Windows 10/11），覆盖会议与面试场景：实时转录（本地 ONNX Whisper/Moonshine/Parakeet STT 与 Apple Speech）、滚动上下文与本地 SQLite RAG 记忆、屏幕截图分析、9 种内置模式（技术面试/销售/讲座等）、隐形模式（对屏幕共享隐藏）、笔记面板与连接器导出（Gmail/Slack/Notion 等）。开箱内置免费试用与付费计划，也可自带 API key 或本地 Ollama 离线运行。README 宣称对标 Cluely、Final Round AI 等付费产品。
+面向会议与面试场景的桌面应用：从本机录制系统声音与麦克风，实时转写并生成会议纪要、行动项与跟进邮件草稿；面试模式通过屏幕悬浮层给出回答，支持隐身模式避开屏幕共享。内置 9 种场景 persona，本地 RAG 用 SQLite 向量检索历史会议。语音识别采用端上 ONNX 模型（Moonshine/Whisper/Parakeet）；可配 Ollama 完全离线，或 BYOK 接入自有 API，也可订阅 Natively 托管服务。提供 macOS（Homebrew）与 Windows 安装包，个人非商业使用免费。
 
 ## 筛选速览
 
@@ -20,41 +20,40 @@ Source-available 的桌面应用（macOS 12+、Windows 10/11），覆盖会议�
 
 ## 能力要点
 
-- 本地端 STT：ONNX 模型（Moonshine/Whisper/distil/Parakeet，25 语言），CoreML/Metal/DirectML 硬件加速
-- 本地 RAG 记忆：SQLite 向量搜索历史会议，嵌入与重排模型可自选
-- 9 种内置模式（persona）与自定义 overlay 按钮
-- 隐形模式：对屏幕共享、Dock、任务栏隐藏进程
+- 端上语音识别（Moonshine/Whisper/Parakeet ONNX 模型，CoreML/Metal/DirectML 加速）
+- 支持 Ollama 本地模型实现完全离线运行，数据存于本机
+- 本地 RAG 记忆（SQLite 向量检索）与 9 种内置场景 persona
+- 隐身模式：对屏幕共享、Dock、任务栏隐藏
 
 ## 适用场景
 
-- 面试时实时获取回答与系统设计图示
-- 会议实时转录并生成 AI 笔记与待办清单
-- 完全离线使用本地模型记录与问答
-- 课后讲座录制与文件内问答（Seminar 模式）
+- Zoom/Meet/Teams 会议中无 bot 记录并生成纪要与行动项
+- 技术面试中实时获取编码与系统设计题回答
+- 完全离线环境下转写并整理讲座笔记
+- 跨历史会议提问（如某人上周关于某话题的发言）
 
 ## 场景标签
 
-`AI 助手` `语音识别` · 领域:对话与助手
+`AI 助手` `语音识别` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: # Natively — AI Interview Copilot & Meeting Assistant
-> L103: - **Local Whisper STT (On-Device):** 100% on-device speech-to-text using optimized ONNX models (Moonshine-tiny, Mo
-> L118: - **Local RAG Memory:** We embed your meetings locally using SQLite vector search so you can ask, "What did John s
-> L122: - **Fully Offline, If You Want It:** Rather nothing left your machine? Run Natively 100% offline with local Ollama
+> L90: Natively is a full AI meeting note taker too, in the same app. It records the call from your own computer (your mic
+> L120: - **Local Whisper STT (On-Device):** 100% on-device speech-to-text using optimized ONNX models (Moonshine-tiny, Mo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Natively-AI-assistant/natively-cluely-ai-assistant 星数(近 26 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 3038 --> 3473
-    line [3140, 3149, 3074, 3213, 3236, 3261, 3278, 3287, 3291, 3305, 3316, 3325, 3336, 3346, 3353, 3360, 3366, 3369, 3388, 3397, 3403, 3405, 3410, 3419, 3427, 3437]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 3036 --> 3493
+    line [3149, 3074, 3213, 3236, 3261, 3278, 3287, 3291, 3305, 3316, 3325, 3336, 3346, 3353, 3360, 3366, 3369, 3388, 3397, 3403, 3405, 3410, 3419, 3427, 3437, 3455]
 ```
 
-2026-11-01 3,140 → 2026-12-04 3,437（+297）
+2026-11-02 3,149 → 2026-12-05 3,455（+306）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `18991f7b1fe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1b0d4ef2de2f` · [字段定义](../../DATASET.md)*

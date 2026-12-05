@@ -1,10 +1,10 @@
 # pbakaus/impeccable
 
-⭐ 121,376 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
+⭐ 122,024 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
 
-**为编码 agent 提供 UI 设计词汇与设计审查的技能包**
+**为 AI 编码代理提供设计词汇与审查技能，拦截 AI slop**
 
-以技能形式安装在 Claude Code、Cursor、Codex CLI 等编码 agent 中的设计工具集，提供 24 个命令：bolder/polish 等引导命令调整界面风格，critique/audit 做 UX 评分与可访问性、性能检查；另含 62 条确定性规则的 slop 检测器（无 LLM、无 API key），可在 agent 钩子、CLI、CI（GitHub code scanning/SARIF）或 Chrome 扩展中运行。通过 npx 安装，也支持 git submodule、插件市场与手动复制。
+以编码代理技能（skill）形式安装的设计规范工具：从项目根目录运行 npx 安装后，向 Claude Code、Cursor、Codex CLI 等 20+ 编码工具注入 24 条命令，用于调整界面设计（bolder、quieter、typeset 等）与审查（critique 打分、audit 按优先级检查可访问性/性能/响应式）。另含 62 条确定性规则的 slop 检测器，无需 LLM 与 API key，可在代理内 hook、CLI/CI（SARIF 上传 GitHub code scanning）、Chrome 扩展三种方式运行。安装方式含 npx、各工具插件市场、git submodule 与手动复制。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 24 个设计命令：引导（steer）、审查（critique/audit）、收尾（polish/harden）、浏览器内实时迭代
-- 62 条确定性规则的 slop 检测器，无 LLM 与 API key
-- 检测器可在 agent 设计钩子、CLI、CI、Chrome 扩展四种方式运行
-- 兼容约 20 种编码 agent 工具，含 Claude Code/Copilot/Grok 插件安装途径
+- 24 条设计命令覆盖 steer/review/finish/iterate/planning 五类
+- 62 条确定性 slop 检测规则，无 LLM、无 API key
+- 设计 hook 自动扫描代理编辑的 UI 文件；CLI 支持 SARIF/GitHub code scanning 集成
+- live 模式在浏览器中选取元素热替换变体并写回源码
 
 ## 适用场景
 
-- 让编码 agent 生成页面时避免千篇一律的设计默认样式
-- 对已有页面/组件做 UX 评分与可访问性审计
-- 在 CI 中对前端代码做设计规则检查并阻断回归
+- 让 AI 代理生成的前端页面摆脱千篇一律的默认样式
+- 在 CI 中拦截设计问题并在 PR 上标注发现
+- 对已有页面或组件做设计审查与迭代打磨
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: The design vocabulary for your coding agent. Steer with `polish` and `bolder`, review with `critique` and `audit`, a
-> L13: Works with Claude Code, Cursor, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, Grok Build, OpenCode, G
+> L3: The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's
+> L11: It installs the skills for your coding tools. No account needed.
+> L31: - **A slop detector.** 62 deterministic rules flag the tells above, plus quality problems like cramped padding and 
+> L116: Node is only needed for `npx`. The skill itself runs a self-contained engine binary that ships next to it or downl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pbakaus/impeccable 星数(近 27 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 92336 --> 124016
-    line [94976, 96794, 98005, 99126, 106050, 107498, 108216, 108912, 109501, 110097, 110650, 111352, 112119, 112846, 113404, 113982, 114466, 114949, 115636, 116854, 117495, 118014, 118455, 118933, 119706, 120636, 121376]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 94271 --> 124547
+    line [96794, 98005, 99126, 106050, 107498, 108216, 108912, 109501, 110097, 110650, 111352, 112119, 112846, 113404, 113982, 114466, 114949, 115636, 116854, 117495, 118014, 118455, 118933, 119706, 120636, 121376, 122024]
 ```
 
-2026-10-30 94,976 → 2026-12-04 121,376（+26,400）
+2026-10-31 96,794 → 2026-12-05 122,024（+25,230）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `72e442f0c4f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f75dcd3415ae` · [字段定义](../../DATASET.md)*

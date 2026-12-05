@@ -1,6 +1,6 @@
 # Open-Athena/marin-dna
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Open-Athena/marin-dna) · [官网](http://openathena.ai/marin-dna/) · 组织维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Open-Athena/marin-dna) · [官网](http://openathena.ai/marin-dna/) · 组织维护
 
 **基因组语言模型的开放研发项目：数据、建模与评估**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Open-Athena/marin-dna 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 37 --> 43
-    line [39, 38, 40, 41, 42, 42]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 37 --> 44
+    line [39, 38, 40, 41, 42, 43]
 ```
 
-2026-11-01 39 → 2026-12-04 42（+3）
+2026-11-02 39 → 2026-12-05 43（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # RajithSundar/tetherlm
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/RajithSundar/tetherlm) · [官网](https://github.com/RajithSundar/tetherlm) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/RajithSundar/tetherlm) · [官网](https://github.com/RajithSundar/tetherlm) · 个人维护
 
 **把插在 USB 的 Android 手机变成编码代理的本地 MCP 副处理器**
 
@@ -40,6 +40,18 @@ TetherLM 是一个 MCP 服务器，将 Claude Code、Cursor 等编码代理的�
 > L9: TetherLM is an MCP server that offloads heavy context work from Claude Code, Cursor, or Antigravity to an Android ph
 > L11: When a coding agent inspects a long crash log or scans a large directory, it sends thousands of noisy lines and any
 > L44: 3. The scrubbed text travels over a local `127.0.0.1` USB port forward to your phone's Qualcomm Hexagon NPU (fallin
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RajithSundar/tetherlm 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

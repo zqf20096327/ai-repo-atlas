@@ -1,6 +1,6 @@
 # dominikbraun/openlune
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dominikbraun/openlune) · [官网](https://openlune.io) · 个人维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dominikbraun/openlune) · [官网](https://openlune.io) · 个人维护
 
 **用声明式清单为多个 AI 客户端统一配置指令、Agent、技能与 MCP**
 
@@ -45,12 +45,12 @@ OpenLune 是一款 CLI 工具：用户在一个 manifest.yaml 中声明 instruct
 ```mermaid
 xychart-beta
     title "dominikbraun/openlune 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-03", "2026-12-05"]
+    y-axis "stars" 2 --> 35
+    line [4, 33]
 ```
 
-2026-12-03 4 → 2026-12-04 4（+0）
+2026-12-03 4 → 2026-12-05 33（+29）
 
 
 ---

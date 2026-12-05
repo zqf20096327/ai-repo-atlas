@@ -1,6 +1,6 @@
 # vasilecampeanu/obsidian-weaver
 
-⭐ 223 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/vasilecampeanu/obsidian-weaver) · 个人维护
+⭐ 222 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/vasilecampeanu/obsidian-weaver) · 个人维护
 
 **Obsidian 笔记内嵌 ChatGPT 式 AI 对话插件**
 
@@ -45,12 +45,12 @@ Weaver 是一个 Obsidian 插件，在笔记工作流中嵌入类 ChatGPT 的聊
 ```mermaid
 xychart-beta
     title "vasilecampeanu/obsidian-weaver 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 221 --> 224
-    line [223, 222, 223, 223]
+    line [223, 222, 223, 222]
 ```
 
-2026-11-01 223 → 2026-12-04 223（+0）
+2026-11-02 223 → 2026-12-05 222（-1）
 
 
 ---

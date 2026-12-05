@@ -1,6 +1,6 @@
 # cyzus/suzent
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/cyzus/suzent) · [官网](https://suzent.com/) · 个人维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/cyzus/suzent) · [官网](https://suzent.com/) · 个人维护 · 中文 README
 
 **本地优先的个人 AI agent：记忆、权限与模型选择归用户所有**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cyzus/suzent 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 66 --> 71
-    line [68, 67, 69, 70, 70]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 66 --> 72
+    line [68, 67, 69, 70, 71]
 ```
 
-2026-11-01 68 → 2026-12-04 70（+2）
+2026-11-02 68 → 2026-12-05 71（+3）
 
 
 ---

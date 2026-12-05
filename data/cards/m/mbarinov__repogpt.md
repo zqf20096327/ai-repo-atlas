@@ -1,6 +1,6 @@
 # mbarinov/repogpt
 
-⭐ 363 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/mbarinov/repogpt) · 个人维护
+⭐ 364 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/mbarinov/repogpt) · 个人维护
 
 **本地运行的个人 GitHub 仓库问答助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mbarinov/repogpt 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 361 --> 364
-    line [363, 362, 363, 363]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 361 --> 365
+    line [363, 362, 363, 364]
 ```
 
-2026-11-02 363 → 2026-12-04 363（+0）
+2026-11-02 363 → 2026-12-05 364（+1）
 
 
 ---

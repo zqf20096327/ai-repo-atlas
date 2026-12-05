@@ -1,6 +1,6 @@
 # ruc-datalab/CoDA-Bench
 
-⭐ 45 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ruc-datalab/CoDA-Bench) · [官网](https://coda-bench.github.io/) · 组织维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ruc-datalab/CoDA-Bench) · [官网](https://coda-bench.github.io/) · 组织维护 · 中文 README
 
 **评测代码智能体数据密集任务能力的基准（1,009 任务）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruc-datalab/CoDA-Bench 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-05"]
     y-axis "stars" 43 --> 47
-    line [46, 44, 45, 45]
+    line [46, 44, 45, 46]
 ```
 
-2026-11-01 46 → 2026-12-04 45（-1）
+2026-11-02 46 → 2026-12-05 46（+0）
 
 
 ---

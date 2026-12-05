@@ -1,6 +1,6 @@
 # spk-c/ninfer-all-rtx4090
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
+⭐ 11 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
 
 **RTX 4090 专用本地 LLM 推理引擎，Windows 便携版**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "spk-c/ninfer-all-rtx4090 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 7, 8, 10]
+    title "spk-c/ninfer-all-rtx4090 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 7, 8, 10, 11]
 ```
 
-2026-11-27 3 → 2026-12-04 10（+7）
+2026-11-27 3 → 2026-12-05 11（+8）
 
 
 ---

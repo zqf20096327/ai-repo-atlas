@@ -1,6 +1,6 @@
 # nialljmiller/SED_Tools
 
-⭐ 25 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nialljmiller/SED_Tools) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nialljmiller/SED_Tools) · 个人维护
 
 **天文学工具包：获取/标准化恒星光谱网格并合成测光数据**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nialljmiller/SED_Tools 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-19", "2026-12-04"]
+    title "nialljmiller/SED_Tools 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-19", "2026-12-04", "2026-12-05"]
     y-axis "stars" 24 --> 30
-    line [29, 28, 25]
+    line [29, 28, 25, 25]
 ```
 
-2026-11-01 29 → 2026-12-04 25（-4）
+2026-11-02 29 → 2026-12-05 25（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Pipedream-cell/EchoQuill
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Pipedream-cell/EchoQuill) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Pipedream-cell/EchoQuill) · 个人维护 · 中文 README
 
 **录音转会议纪要与学习笔记的 Agent Skill，附证据溯源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Pipedream-cell/EchoQuill 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    x-axis ["2026-12-02", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-04 3（+0）
+2026-12-02 3 → 2026-12-05 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # flashlight/wav2letter
 
-⭐ 6,442 · C++ · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/flashlight/wav2letter) · [官网](https://github.com/facebookresearch/wav2letter/wiki) · 组织维护
+⭐ 6,441 · C++ · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/flashlight/wav2letter) · [官网](https://github.com/facebookresearch/wav2letter/wiki) · 组织维护
 
 **Facebook AI 的端到端语音识别工具包，已并入 Flashlight**
 
@@ -44,12 +44,12 @@ Facebook AI Research 的自动语音识别（ASR）工具包 wav2letter++。READ
 ```mermaid
 xychart-beta
     title "flashlight/wav2letter 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-20", "2026-11-29", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-20", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
     y-axis "stars" 6440 --> 6447
-    line [6443, 6444, 6441, 6445, 6446, 6445, 6444, 6443, 6442, 6443, 6442]
+    line [6444, 6441, 6445, 6446, 6445, 6444, 6443, 6442, 6443, 6442, 6441]
 ```
 
-2026-11-01 6,443 → 2026-12-04 6,442（-1）
+2026-11-02 6,444 → 2026-12-05 6,441（-3）
 
 
 ---

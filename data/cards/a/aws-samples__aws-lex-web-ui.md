@@ -1,6 +1,6 @@
 # aws-samples/aws-lex-web-ui
 
-⭐ 816 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/aws-samples/aws-lex-web-ui) · 组织维护
+⭐ 816 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/aws-samples/aws-lex-web-ui) · 组织维护
 
 **给网站开发者的 Amazon Lex 聊天机器人 Web 界面组件**
 
@@ -46,12 +46,12 @@ Amazon Lex 的示例聊天界面：提供可直接集成到网站的聊天 UI �
 ```mermaid
 xychart-beta
     title "aws-samples/aws-lex-web-ui 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-05"]
     y-axis "stars" 813 --> 817
     line [814, 816, 815, 816, 816]
 ```
 
-2026-11-01 814 → 2026-12-04 816（+2）
+2026-11-02 814 → 2026-12-05 816（+2）
 
 
 ---

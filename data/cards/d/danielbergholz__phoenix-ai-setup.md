@@ -1,6 +1,6 @@
 # danielbergholz/phoenix-ai-setup
 
-⭐ 15 · Elixir · MIT · 推送 2026-09-29 · [GitHub](https://github.com/danielbergholz/phoenix-ai-setup) · 个人维护
+⭐ 16 · Elixir · MIT · 推送 2026-09-29 · [GitHub](https://github.com/danielbergholz/phoenix-ai-setup) · 个人维护
 
 **六步教程：让新 Phoenix 应用适配 AI 编程 agent 的工程约定**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danielbergholz/phoenix-ai-setup 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # strands-agents/evals
 
-⭐ 270 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/strands-agents/evals) · [官网](https://strandsagents.com) · 组织维护
+⭐ 273 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/strands-agents/evals) · [官网](https://strandsagents.com) · 组织维护
 
 **为开发者提供 AI agent 与 LLM 应用的评测框架**
 
@@ -46,13 +46,13 @@ Strands Evals SDK 是面向 AI agent 与 LLM 应用评测的 Python 框架与 CL
 
 ```mermaid
 xychart-beta
-    title "strands-agents/evals 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 242 --> 272
-    line [250, 244, 252, 255, 258, 260, 261, 262, 263, 268, 270]
+    title "strands-agents/evals 星数(近 12 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 242 --> 275
+    line [250, 244, 252, 255, 258, 260, 261, 262, 263, 268, 270, 273]
 ```
 
-2026-11-01 250 → 2026-12-04 270（+20）
+2026-11-02 250 → 2026-12-05 273（+23）
 
 
 ---

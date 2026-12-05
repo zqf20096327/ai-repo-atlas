@@ -1,6 +1,6 @@
 # VictoriaMetrics/mcp-victorialogs
 
-⭐ 112 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/VictoriaMetrics/mcp-victorialogs) · [官网](https://victoriametrics.com/) · 组织维护
+⭐ 114 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/VictoriaMetrics/mcp-victorialogs) · [官网](https://victoriametrics.com/) · 组织维护
 
 **VictoriaLogs 的 MCP 服务器：让 AI 客户端查询和调试日志**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VictoriaMetrics/mcp-victorialogs 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-12-04"]
-    y-axis "stars" 104 --> 113
-    line [106, 107, 105, 110, 111, 112, 112]
+    title "VictoriaMetrics/mcp-victorialogs 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-12-05"]
+    y-axis "stars" 104 --> 115
+    line [107, 105, 110, 111, 112, 114]
 ```
 
-2026-11-01 106 → 2026-12-04 112（+6）
+2026-11-02 107 → 2026-12-05 114（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # sstina/meloie
 
-⭐ 10 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/sstina/meloie) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/sstina/meloie) · 个人维护 · 中文 README
 
 **Windows 实时 RVC 变声工具：麦克风经模型推理输出到虚拟声卡**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sstina/meloie 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-05"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-12-02 10 → 2026-12-04 10（+0）
+2026-12-02 10 → 2026-12-05 12（+2）
 
 
 ---

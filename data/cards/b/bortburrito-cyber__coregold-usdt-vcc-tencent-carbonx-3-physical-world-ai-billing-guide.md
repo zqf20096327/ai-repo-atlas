@@ -1,6 +1,6 @@
 # bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide
 
-⭐ 4 · 推送 2026-12-03 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 14 · 推送 2026-12-03 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向研发团队讲解用 CoreGold 虚拟卡管理跨境软件与算力支出的指南**
 
@@ -39,6 +39,18 @@ README 为一篇使用教程，内容围绕 CoreGold 虚拟卡服务：以 USDT 
 
 > L1: # coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide
 > L5: **Bringing AI into the Physical World: How R&D Teams & Builders Manage Cross-Border Compute and Tooling Spend with C
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 15
+    line [4, 14]
+```
+
+2026-12-04 4 → 2026-12-05 14（+10）
 
 
 ---

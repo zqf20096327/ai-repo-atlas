@@ -1,6 +1,6 @@
 # l1ngzi/pi-prime
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/l1ngzi/pi-prime) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/l1ngzi/pi-prime) · 个人维护 · 中文 README
 
 **Pi 编码代理的核心 harness 强化扩展：更低成本、更快执行**
 
@@ -40,6 +40,18 @@
 > L5: **A sharpened, zero-dependency core harness package for Pi.**
 > L58: `pi-prime` keeps Pi's minimalist philosophy—no heavyweight orchestration loops or hidden sub-agents—and hardens the
 > L69: - **Pi**: `@earendil-works/pi-coding-agent` `1.5.x–1.8.x`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "l1ngzi/pi-prime 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

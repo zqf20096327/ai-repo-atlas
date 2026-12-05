@@ -40,6 +40,18 @@
 > L3: A Python API for AVIS Engine (Autonomous Vehicles Intelligent Simulation Software) - a robust simulation platform fo
 > L11: AVIS Engine provides a realistic simulation environment for developing and testing autonomous vehicle algorithms. T
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AVISEngine/AVIS-Engine-Python-API 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-04 23 → 2026-12-05 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `0a3bec0a8faa` · [字段定义](../../DATASET.md)*

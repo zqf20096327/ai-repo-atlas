@@ -44,13 +44,13 @@ GROBID 模块形式的服务，识别学术文本、出版商 XML 和 PDF 中的
 
 ```mermaid
 xychart-beta
-    title "softcite/software-mentions 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    title "softcite/software-mentions 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 83 --> 86
-    line [85, 84, 85]
+    line [85, 84, 85, 85]
 ```
 
-2026-11-01 85 → 2026-12-04 85（+0）
+2026-11-02 85 → 2026-12-05 85（+0）
 
 
 ---

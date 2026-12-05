@@ -46,12 +46,12 @@ Agent Identity & Discovery (AID) 是一个开放标准：在域名下发布一�
 ```mermaid
 xychart-beta
     title "agentcommunity/agent-identity-discovery 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-01 48 → 2026-12-04 48（+0）
+2026-11-02 48 → 2026-12-05 48（+0）
 
 
 ---

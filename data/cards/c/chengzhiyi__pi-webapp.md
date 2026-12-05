@@ -44,13 +44,13 @@ pi-webapp 是围绕 Pi 编码 agent 的工作台界面：在同一工作区内�
 
 ```mermaid
 xychart-beta
-    title "chengzhiyi/pi-webapp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-04"]
+    title "chengzhiyi/pi-webapp 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-05"]
     y-axis "stars" 4 --> 11
-    line [5, 10]
+    line [5, 10, 10]
 ```
 
-2026-11-08 5 → 2026-12-04 10（+5）
+2026-11-08 5 → 2026-12-05 10（+5）
 
 
 ---

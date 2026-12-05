@@ -1,6 +1,6 @@
 # QuackbackIO/quackback
 
-⭐ 379 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
+⭐ 380 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
 
 **开源自托管客服与用户反馈平台，含 AI 回答与草稿**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QuackbackIO/quackback 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 373 --> 380
-    line [374, 375, 376, 377, 379]
+    title "QuackbackIO/quackback 星数(近 6 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 373 --> 381
+    line [374, 375, 376, 377, 379, 380]
 ```
 
-2026-11-29 374 → 2026-12-04 379（+5）
+2026-11-29 374 → 2026-12-05 380（+6）
 
 
 ---

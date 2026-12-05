@@ -1,6 +1,6 @@
 # Quantco/spox
 
-⭐ 101 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/Quantco/spox) · [官网](https://spox.readthedocs.io/en/latest/) · 组织维护
+⭐ 101 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/Quantco/spox) · [官网](https://spox.readthedocs.io/en/latest/) · 组织维护
 
 **用 Python 代码构建 ONNX 模型图的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Quantco/spox 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 100 --> 103
     line [102, 101, 101]
 ```
 
-2026-11-01 102 → 2026-12-04 101（-1）
+2026-11-02 102 → 2026-12-05 101（-1）
 
 
 ---

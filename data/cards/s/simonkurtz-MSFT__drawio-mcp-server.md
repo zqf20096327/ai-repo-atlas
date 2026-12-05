@@ -1,6 +1,6 @@
 # simonkurtz-MSFT/drawio-mcp-server
 
-⭐ 82 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/simonkurtz-MSFT/drawio-mcp-server) · 个人维护
+⭐ 83 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/simonkurtz-MSFT/drawio-mcp-server) · 个人维护
 
 **供 AI 客户端生成 Draw.io 图表的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "simonkurtz-MSFT/drawio-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 81 --> 83
-    line [82, 82]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 81 --> 84
+    line [82, 83]
 ```
 
-2026-11-01 82 → 2026-12-04 82（+0）
+2026-11-02 82 → 2026-12-05 83（+1）
 
 
 ---

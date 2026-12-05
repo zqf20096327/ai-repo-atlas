@@ -1,6 +1,6 @@
 # CNSeniorious000/free-chat
 
-⭐ 191 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CNSeniorious000/free-chat) · [官网](https://endless-chat.vercel.app) · 个人维护 · 中文 README
+⭐ 191 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CNSeniorious000/free-chat) · [官网](https://endless-chat.vercel.app) · 个人维护 · 中文 README
 
 **基于 chatgpt-demo 分叉的 LLM 聊天 Web UI，通过环境变量配置**
 
@@ -44,12 +44,12 @@ Fork 自 anse-app/chatgpt-demo 的 LLM 聊天界面，提供线上站点 free-ch
 ```mermaid
 xychart-beta
     title "CNSeniorious000/free-chat 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-28", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-05"]
     y-axis "stars" 190 --> 195
     line [194, 192, 191, 191]
 ```
 
-2026-11-01 194 → 2026-12-04 191（-3）
+2026-11-02 194 → 2026-12-05 191（-3）
 
 
 ---

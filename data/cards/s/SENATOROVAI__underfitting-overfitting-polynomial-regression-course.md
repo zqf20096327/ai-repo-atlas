@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SENATOROVAI/underfitting-overfitting-polynomial-regression-course 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "SENATOROVAI/underfitting-overfitting-polynomial-regression-course 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 15, 14, 14]
+    line [14, 15, 14, 14]
 ```
 
-2026-11-01 15 → 2026-12-04 14（-1）
+2026-11-02 14 → 2026-12-05 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sh4lu-z/Cipher-MD
 
-⭐ 14 · Shell · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/sh4lu-z/Cipher-MD) · [官网](https://md.s4z.top) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 WhatsApp AI 机器人引擎：多模型对话与自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

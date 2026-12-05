@@ -1,6 +1,6 @@
 # valentineRutto/StreamMarkdownComposeLibrary
 
-⭐ 5 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/valentineRutto/StreamMarkdownComposeLibrary) · 个人维护
+⭐ 6 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/valentineRutto/StreamMarkdownComposeLibrary) · 个人维护
 
 **Android 开发者的流式 Markdown Compose 渲染库**
 
@@ -41,6 +41,18 @@
 > L8: StreamMarkdownCompose turns incremental text—such as AI-generated responses—into structured, styled Compose UI. It s
 > L45: StreamMarkdownCompose is built for text that arrives a chunk at a time. It maintains the complete streamed response
 > L59: - Render streaming AI or chat responses naturally in Android apps
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "valentineRutto/StreamMarkdownComposeLibrary 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-04 5 → 2026-12-05 6（+1）
 
 
 ---

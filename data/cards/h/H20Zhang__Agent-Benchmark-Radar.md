@@ -1,6 +1,6 @@
 # H20Zhang/Agent-Benchmark-Radar
 
-⭐ 22 · Python · 推送 2026-12-03 · [GitHub](https://github.com/H20Zhang/Agent-Benchmark-Radar) · [官网](https://h20zhang.github.io/Agent-Benchmark-Radar/) · 个人维护 · 中文 README
+⭐ 22 · Python · 推送 2026-12-04 · [GitHub](https://github.com/H20Zhang/Agent-Benchmark-Radar) · [官网](https://h20zhang.github.io/Agent-Benchmark-Radar/) · 个人维护 · 中文 README
 
 **Agent 基准饱和度登记册：追踪 160+ 基准的进展与空白**
 
@@ -40,6 +40,18 @@
 > L3:  Agent Benchmark Radar bilingual evidence-first registry (160 benchmarks, discovery scan 2026-12-03)
 > L19: **160 benchmarks** · 🔵 **48** Frontier (<50%) · 🟡 **72** Climb (50–80%) · 🔴 **31** Saturated (≥80%) · ⚪ **9** Unbou
 > L24: > **Citations:** Sourced from OpenAlex / Semantic Scholar (checked **2026-12-03**); background context, not a ranki
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "H20Zhang/Agent-Benchmark-Radar 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-04 22 → 2026-12-05 22（+0）
 
 
 ---

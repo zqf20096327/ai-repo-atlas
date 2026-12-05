@@ -1,6 +1,6 @@
 # legostin/piomio
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/legostin/piomio) · [官网](https://piomio.io) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/legostin/piomio) · [官网](https://piomio.io) · 个人维护 · 中文 README
 
 **自托管的多智能体团队，代你处理邮件与日常事务**
 
@@ -41,6 +41,18 @@
 > L5:  A small team of AI agents that lives on your own computers.
 > L28: Piomio is a personal agent platform you run yourself. You get a small team of agents, each with a name, a face, a j
 > L106: - **Brains** are what agents think with: the official Claude Code, Codex and Kimi Code CLIs, signed in with your o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "legostin/piomio 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---

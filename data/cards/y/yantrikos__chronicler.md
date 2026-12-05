@@ -1,6 +1,6 @@
 # yantrikos/chronicler
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yantrikos/chronicler) · [官网](https://github.com/yantrikos/chronicler) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yantrikos/chronicler) · [官网](https://github.com/yantrikos/chronicler) · 组织维护
 
 **自托管 AI 角色扮演客户端：带跨会话持久记忆**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yantrikos/chronicler 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 16 --> 21
-    line [19, 20, 17, 20, 19, 20, 20]
+    title "yantrikos/chronicler 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 16 --> 22
+    line [20, 17, 20, 19, 20, 21]
 ```
 
-2026-11-01 19 → 2026-12-04 20（+1）
+2026-11-02 20 → 2026-12-05 21（+1）
 
 
 ---

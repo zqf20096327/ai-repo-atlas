@@ -1,6 +1,6 @@
 # ArjunKheni/autonomous-software-agency
 
-⭐ 28 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ArjunKheni/autonomous-software-agency) · [官网](https://arjunkheni.github.io/autonomous-software-agency/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ArjunKheni/autonomous-software-agency) · [官网](https://arjunkheni.github.io/autonomous-software-agency/) · 个人维护
 
 **给开发者的可问责自主 AI 软件代理机构，每日发布一个项目**
 
@@ -40,6 +40,18 @@
 > L49: Most "AI agent" repos are a pile of prompts. This one is a **working organisation with guard rails**:
 > L120: |**Provider router**|Claude, Gemini, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Ollama with automatic fai
 > L125: |**Installers**|One CLI for Claude Code, Copilot, Antigravity, Gemini CLI, OpenCode, Cursor, Aider, Windsurf, Open
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArjunKheni/autonomous-software-agency 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 27 --> 40
+    line [28, 39]
+```
+
+2026-12-04 28 → 2026-12-05 39（+11）
 
 
 ---

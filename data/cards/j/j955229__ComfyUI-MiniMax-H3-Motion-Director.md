@@ -1,6 +1,6 @@
 # j955229/ComfyUI-MiniMax-H3-Motion-Director
 
-⭐ 151 · JavaScript · GPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/j955229/ComfyUI-MiniMax-H3-Motion-Director) · 个人维护 · 中文 README
+⭐ 152 · JavaScript · GPL-3.0 · 推送 2026-08-20 · [GitHub](https://github.com/j955229/ComfyUI-MiniMax-H3-Motion-Director) · 个人维护 · 中文 README
 
 **ComfyUI 的 MiniMax H3 多段视频生成导演节点**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "j955229/ComfyUI-MiniMax-H3-Motion-Director 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 135 --> 152
-    line [141, 136, 141, 143, 144, 146, 147, 148, 151]
+    title "j955229/ComfyUI-MiniMax-H3-Motion-Director 星数(近 10 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 135 --> 153
+    line [141, 136, 141, 143, 144, 146, 147, 148, 151, 152]
 ```
 
-2026-11-01 141 → 2026-12-04 151（+10）
+2026-11-02 141 → 2026-12-05 152（+11）
 
 
 ---

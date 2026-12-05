@@ -1,6 +1,6 @@
 # inference-gateway/inference-gateway
 
-⭐ 212 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
+⭐ 212 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
 
 **面向开发者的 LLM 多供应商统一 API 网关**
 
@@ -47,12 +47,12 @@ Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、
 ```mermaid
 xychart-beta
     title "inference-gateway/inference-gateway 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-05"]
     y-axis "stars" 207 --> 218
     line [217, 216, 214, 212, 213, 212, 208, 210, 211, 212, 212]
 ```
 
-2026-11-01 217 → 2026-12-04 212（-5）
+2026-11-02 217 → 2026-12-05 212（-5）
 
 
 ---

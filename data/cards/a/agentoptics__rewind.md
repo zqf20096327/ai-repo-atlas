@@ -1,6 +1,6 @@
 # agentoptics/rewind
 
-⭐ 14 · Rust · MIT · 推送 2026-05-25 · [GitHub](https://github.com/agentoptics/rewind) · [官网](https://agentoptics.dev/) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-05-25 · [GitHub](https://github.com/agentoptics/rewind) · [官网](https://agentoptics.dev/) · 组织维护
 
 **AI agent 时间旅行调试器：任意步分叉重放验证修复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentoptics/rewind 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
     y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    line [13, 14, 13]
 ```
 
-2026-11-01 13 → 2026-12-04 14（+1）
+2026-11-02 13 → 2026-12-05 13（+0）
 
 
 ---

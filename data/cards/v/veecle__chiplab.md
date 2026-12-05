@@ -1,6 +1,6 @@
 # veecle/chiplab
 
-⭐ 19 · Nix · MIT · 推送 2026-12-03 · [GitHub](https://github.com/veecle/chiplab) · [官网](https://veecle.ai/) · 组织维护
+⭐ 19 · Nix · MIT · 推送 2026-12-04 · [GitHub](https://github.com/veecle/chiplab) · [官网](https://veecle.ai/) · 组织维护
 
 **让 AI 编码 agent 在虚拟芯片上运行与验证固件的托管 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "veecle/chiplab 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-01 18 → 2026-12-04 19（+1）
+2026-11-02 18 → 2026-12-05 19（+1）
 
 
 ---

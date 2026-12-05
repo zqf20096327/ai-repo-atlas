@@ -1,6 +1,6 @@
 # taovc/pr-cockpit
 
-⭐ 485 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/taovc/pr-cockpit) · 个人维护 · 中文 README
+⭐ 484 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/taovc/pr-cockpit) · 个人维护 · 中文 README
 
 **本地 AI PR 审阅工作台：批量审阅仓库 PR，人工把关后发布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "taovc/pr-cockpit 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-20", "2026-12-04"]
-    y-axis "stars" 484 --> 487
-    line [485, 486, 485, 485]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-20", "2026-12-05"]
+    y-axis "stars" 483 --> 487
+    line [485, 486, 485, 484]
 ```
 
-2026-11-01 485 → 2026-12-04 485（+0）
+2026-11-02 485 → 2026-12-05 484（-1）
 
 
 ---

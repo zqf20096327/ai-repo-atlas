@@ -1,6 +1,6 @@
 # H-ENES1/ai-assistant-claude
 
-⭐ 3 · HTML · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/H-ENES1/ai-assistant-claude) · [官网](https://h-enes1.github.io/ai-assistant-claude/) · 个人维护
+⭐ 3 · HTML · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/H-ENES1/ai-assistant-claude) · [官网](https://h-enes1.github.io/ai-assistant-claude/) · 个人维护
 
 **claude.ai 用量预测浏览器扩展：发送前预览消息将消耗的额度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "H-ENES1/ai-assistant-claude 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
+    x-axis ["2026-12-03", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-04 3（+0）
+2026-12-03 3 → 2026-12-05 3（+0）
 
 
 ---

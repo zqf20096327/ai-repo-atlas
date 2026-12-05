@@ -1,6 +1,6 @@
 # PaRaD1SE98/aoide
 
-⭐ 5 · Rust · MIT · 推送 2026-11-10 · [GitHub](https://github.com/PaRaD1SE98/aoide) · [官网](https://parad1se98.github.io/aoide/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地按键说话的语音输入工具，替代 Typeless/Wispr Flow**
 
@@ -11,7 +11,7 @@ Aoide 是 Windows/macOS 桌面语音打字应用：按住热键说话，本地�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

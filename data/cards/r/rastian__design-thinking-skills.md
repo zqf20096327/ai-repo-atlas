@@ -1,6 +1,6 @@
 # rastian/design-thinking-skills
 
-⭐ 21 · 推送 2026-08-31 · [GitHub](https://github.com/rastian/design-thinking-skills) · 个人维护
+⭐ 22 · 推送 2026-08-31 · [GitHub](https://github.com/rastian/design-thinking-skills) · 个人维护
 
 **Claude Code 设计思维技能包：引导团队完成六阶段设计流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rastian/design-thinking-skills 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-19", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-19", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-01 18 → 2026-12-04 21（+3）
+2026-11-02 18 → 2026-12-05 22（+4）
 
 
 ---

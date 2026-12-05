@@ -1,6 +1,6 @@
 # Cognilogical/NeuroStrata
 
-⭐ 10 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Cognilogical/NeuroStrata) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Cognilogical/NeuroStrata) · 个人维护
 
 **为 AI 编码代理提供统一记忆、任务与工作流的 MCP 系统**
 
@@ -41,6 +41,18 @@
 > L13: Through **one unified MCP interface**, NeuroStrata gives your coding agents **six distinct ways to think, remember,
 > L93: # 1. Build and install the single Rust binary (includes embedded LadybugDB + Tantivy + FastEmbed ONNX)
 > L58: - **Zero-Dependency Harness Interception:** Embedded plugins for **OpenCode**, **Claude Code**, **Hermes Agent**, *
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cognilogical/NeuroStrata 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
 
 
 ---

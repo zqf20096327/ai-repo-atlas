@@ -1,6 +1,6 @@
 # coati-os/coati-agent
 
-⭐ 11 · Kotlin · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/coati-os/coati-agent) · [官网](https://coati-os.com) · 组织维护 · 中文 README
+⭐ 12 · Kotlin · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/coati-os/coati-agent) · [官网](https://coati-os.com) · 组织维护 · 中文 README
 
 **Android 手机上的端侧 AI agent：操作应用并验证任务完成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coati-os/coati-agent 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-04"]
-    y-axis "stars" 4 --> 12
-    line [5, 7, 8, 10, 11, 11]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-05"]
+    y-axis "stars" 4 --> 13
+    line [5, 7, 8, 10, 11, 12]
 ```
 
-2026-11-10 5 → 2026-12-04 11（+6）
+2026-11-10 5 → 2026-12-05 12（+7）
 
 
 ---

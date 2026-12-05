@@ -1,6 +1,6 @@
 # SlashSci/slashsci
 
-⭐ 4 · 推送 2026-12-03 · [GitHub](https://github.com/SlashSci/slashsci) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向科研人员的本地优先文献管理与沉浸式译读工具**
 

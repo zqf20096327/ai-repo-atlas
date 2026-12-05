@@ -1,10 +1,10 @@
 # oceanbase/seekdb
 
-⭐ 3,265 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/oceanbase/seekdb) · [官网](https://seekdb.ai) · 组织维护 · 中文 README
+⭐ 3,265 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/oceanbase/seekdb) · [官网](https://seekdb.ai) · 组织维护
 
-**面向 agent 的 AI 原生搜索数据库：统一向量/全文/结构化检索**
+**面向 Agent 的 AI 原生搜索数据库，统一向量/全文/结构化检索**
 
-seekdb 是 OceanBase 团队构建的数据库，将向量、全文、结构化与半结构化数据统一在单一 SQL 引擎中，定位为 agent 的状态存储。关键机制包括：异步索引管线（Change Stream）将写入与索引构建解耦以保持并发下的 P99 稳定、两级 HNSW 使新写入向量立即可查、内核级 Copy-on-Write 的 FORK/MERGE 沙箱支持 agent 试错与回滚。支持嵌入式库、单机服务器与 OceanBase 分布式集群三种运行形态，兼容 MySQL 协议，提供 Python/Node.js/Go SDK。Apache 2.0 许可。
+OceanBase 团队开发的搜索数据库，将向量、全文、结构化与半结构化数据统一到单一 SQL 引擎中，定位为 Agent 的状态存储。关键机制包括异步索引流水线（Change Stream）与两级 HNSW 使新写入向量立即可查、内核级 Copy-on-Write 的 FORK/MERGE 沙箱支持 Agent 试验与回滚、单条 SQL 内完成混合检索。兼容 MySQL 协议，可作为嵌入式库、单机服务或分布式集群运行，提供 Python/Node.js/Go SDK 与 Docker、二进制等部署方式。
 
 ## 筛选速览
 
@@ -20,41 +20,41 @@ seekdb 是 OceanBase 团队构建的数据库，将向量、全文、结构化�
 
 ## 能力要点
 
-- 单条 SQL 内完成向量 + 全文 + 标量混合检索
-- FORK DATABASE / MERGE 提供内核级 COW 沙箱
-- 异步索引管线与两级 HNSW 支持写入后立即检索
-- 兼容 MySQL 协议，提供 Python/Node.js/Go 嵌入式 SDK
+- 向量+全文+标量过滤在单条 SQL 中执行，无需客户端合并
+- FORK DATABASE 秒级快照、MERGE 提交或 DROP 回滚的内核级 COW 沙箱
+- 异步索引流水线（Change Stream）解耦写入与索引构建
+- MySQL 协议兼容，提供 Python/JavaScript/Go 嵌入式 SDK
 
 ## 适用场景
 
-- 给 agent 做记忆与状态存储，写入后毫秒级检索
-- 用 FORK/MERGE 沙箱让 agent 安全试错再合并或回滚
-- 构建 RAG 与知识检索应用，混合过滤一条 SQL 搞定
-- 在嵌入式或边缘设备上本地运行数据库
+- 为 Agent 提供持续写入记忆并毫秒级检索的状态存储
+- 用 FORK/MERGE 沙箱让 Agent 安全探索并回滚
+- 构建需要向量+全文混合检索的 RAG 知识库
+- 在嵌入式或边缘设备上运行本地搜索数据库
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`RAG` `语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: # **Write. Search. Fork. The State Store for AI Agents.**
-> L127: Built on the proven OceanBase SQL engine. Works as an embedded library,
-> L127: Built on the proven OceanBase SQL engine. Works as an embedded library,
-> L300: - **MySQL protocol** — works with LangChain, LlamaIndex, Dify out of the box
+> L42: MySQL-compatible · Embedded or Server · Hybrid Vector + Full-text Search · COW Sandbox
+> L291:  🎯 Agentic AI — Memory, Sandbox & State
+> L299: - **Hybrid retrieval** — vector + full-text + relational in one SQL
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oceanbase/seekdb 星数(近 19 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 3169 --> 3273
-    line [3210, 3214, 3177, 3233, 3238, 3241, 3242, 3241, 3243, 3248, 3250, 3251, 3253, 3254, 3257, 3262, 3265, 3263, 3265]
+    line [3214, 3177, 3233, 3238, 3241, 3242, 3241, 3243, 3248, 3250, 3251, 3253, 3254, 3257, 3262, 3265, 3263, 3265, 3265]
 ```
 
-2026-11-01 3,210 → 2026-12-04 3,265（+55）
+2026-11-02 3,214 → 2026-12-05 3,265（+51）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `0d198445f25b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9b3763f27f22` · [字段定义](../../DATASET.md)*

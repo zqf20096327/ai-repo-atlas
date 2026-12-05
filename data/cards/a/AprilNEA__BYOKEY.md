@@ -1,6 +1,6 @@
 # AprilNEA/BYOKEY
 
-⭐ 143 · Rust · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/AprilNEA/BYOKEY) · 个人维护 · 中文 README
+⭐ 144 · Rust · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/AprilNEA/BYOKEY) · 个人维护 · 中文 README
 
 **本地网关：把 AI 订阅（Copilot/Cursor/Claude 等）转为标准 API 端点**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AprilNEA/BYOKEY 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 137 --> 144
-    line [138, 140, 141, 142, 143, 143]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 137 --> 145
+    line [138, 140, 141, 142, 143, 144]
 ```
 
-2026-11-01 138 → 2026-12-04 143（+5）
+2026-11-02 138 → 2026-12-05 144（+6）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SeekingDream/Static-to-Dynamic-LLMEval 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    title "SeekingDream/Static-to-Dynamic-LLMEval 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 491 --> 494
-    line [492, 493]
+    line [492, 493, 493]
 ```
 
-2026-11-01 492 → 2026-12-04 493（+1）
+2026-11-02 492 → 2026-12-05 493（+1）
 
 
 ---

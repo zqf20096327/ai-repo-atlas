@@ -1,6 +1,6 @@
 # anshcantcode/benchhand
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/anshcantcode/benchhand) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/anshcantcode/benchhand) · 个人维护
 
 **给个人用户在桌面端管理 AI 队友、模型与可审查操作的工作区**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anshcantcode/benchhand 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
+    x-axis ["2026-10-31", "2026-12-05"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-10-30 5 → 2026-12-04 5（+0）
+2026-10-31 5 → 2026-12-05 5（+0）
 
 
 ---

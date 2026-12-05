@@ -46,12 +46,12 @@ ACL 2026 Findings 论文项目，包含两部分：SWE-QA-Pro Benchmark 从长�
 ```mermaid
 xychart-beta
     title "TIGER-AI-Lab/SWE-QA-Pro 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

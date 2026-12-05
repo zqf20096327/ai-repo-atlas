@@ -1,6 +1,6 @@
 # strzhao/autopilot
 
-⭐ 34 · Shell · MIT · 推送 2026-11-21 · [GitHub](https://github.com/strzhao/autopilot) · 个人维护 · 中文 README
+⭐ 34 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/strzhao/autopilot) · 个人维护 · 中文 README
 
 **Claude Code/Codex 的状态机循环引擎插件：目标进、合并 PR 出**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "strzhao/autopilot 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-23", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-23", "2026-12-03", "2026-12-05"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-01 32 → 2026-12-04 34（+2）
+2026-11-02 32 → 2026-12-05 34（+2）
 
 
 ---

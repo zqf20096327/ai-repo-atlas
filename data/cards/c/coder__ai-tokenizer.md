@@ -1,6 +1,6 @@
 # coder/ai-tokenizer
 
-⭐ 64 · TypeScript · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/coder/ai-tokenizer) · [官网](https://coder.github.io/ai-tokenizer/) · 个人维护
+⭐ 65 · TypeScript · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/coder/ai-tokenizer) · [官网](https://coder.github.io/ai-tokenizer/) · 个人维护
 
 **JS/TS 令牌计数库：为使用 Vercel AI SDK 的开发者离线估算 token**
 
@@ -46,12 +46,12 @@ TypeScript 编写的分词器库，无 WASM 依赖，用于在本地估算各模
 ```mermaid
 xychart-beta
     title "coder/ai-tokenizer 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-28", "2026-12-04"]
-    y-axis "stars" 61 --> 65
-    line [62, 63, 64, 64]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-05"]
+    y-axis "stars" 61 --> 66
+    line [62, 63, 64, 65]
 ```
 
-2026-11-01 62 → 2026-12-04 64（+2）
+2026-11-02 62 → 2026-12-05 65（+3）
 
 
 ---

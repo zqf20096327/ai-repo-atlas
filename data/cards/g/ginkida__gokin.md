@@ -1,6 +1,6 @@
 # ginkida/gokin
 
-⭐ 110 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ginkida/gokin) · [官网](https://gokin.ginkida.dev) · 个人维护
+⭐ 111 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ginkida/gokin) · [官网](https://gokin.ginkida.dev) · 个人维护
 
 **终端里的开源 AI 编码 CLI：自然语言操作代码库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ginkida/gokin 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 106 --> 111
-    line [107, 108, 107, 110, 110]
+    title "ginkida/gokin 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 106 --> 112
+    line [108, 107, 110, 111]
 ```
 
-2026-11-01 107 → 2026-12-04 110（+3）
+2026-11-02 108 → 2026-12-05 111（+3）
 
 
 ---

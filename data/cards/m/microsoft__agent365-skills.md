@@ -1,6 +1,6 @@
 # microsoft/agent365-skills
 
-⭐ 57 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/agent365-skills) · 组织维护
+⭐ 57 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/agent365-skills) · 组织维护
 
 **为开发者把自家 agent 接入 Microsoft Agent 365 的 AI coding skills 包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agent365-skills 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-04"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-12-05"]
     y-axis "stars" 49 --> 58
     line [50, 51, 52, 53, 54, 55, 56, 57, 57]
 ```
 
-2026-10-31 50 → 2026-12-04 57（+7）
+2026-11-01 50 → 2026-12-05 57（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # anyin-ai/aperture
 
-⭐ 32 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/anyin-ai/aperture) · 组织维护 · 中文 README
+⭐ 32 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/anyin-ai/aperture) · 组织维护 · 中文 README
 
 **自托管的品牌 AI 搜索可见度监测与分析工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anyin-ai/aperture 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-05"]
     y-axis "stars" 28 --> 33
     line [29, 30, 31, 32, 32]
 ```
 
-2026-11-01 29 → 2026-12-04 32（+3）
+2026-11-02 29 → 2026-12-05 32（+3）
 
 
 ---

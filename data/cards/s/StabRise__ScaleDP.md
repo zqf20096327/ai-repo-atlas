@@ -1,6 +1,6 @@
 # StabRise/ScaleDP
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/StabRise/ScaleDP) · [官网](https://stabrise.com/scaledp/) · 组织维护
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/StabRise/ScaleDP) · [官网](https://stabrise.com/scaledp/) · 组织维护
 
 **基于 Apache Spark 的 AI/ML 文档处理库：OCR+LLM 提取结构化数据**
 
@@ -45,12 +45,12 @@ Python 库，把 PDF/图像读入 Spark DataFrame，结合 OCR 引擎（Tesserac
 ```mermaid
 xychart-beta
     title "StabRise/ScaleDP 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-01 19 → 2026-12-04 19（+0）
+2026-11-02 19 → 2026-12-05 20（+1）
 
 
 ---

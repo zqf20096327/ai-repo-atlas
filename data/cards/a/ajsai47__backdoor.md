@@ -1,6 +1,6 @@
 # ajsai47/backdoor
 
-⭐ 302 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/ajsai47/backdoor) · 个人维护
+⭐ 303 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/ajsai47/backdoor) · 个人维护
 
 **让 Claude Code 接入任意 OpenAI 兼容模型提供方的代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ajsai47/backdoor 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-10", "2026-11-20", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-20", "2026-11-26", "2026-12-05"]
     y-axis "stars" 300 --> 304
-    line [301, 302, 303, 302, 302]
+    line [301, 302, 303, 302, 303]
 ```
 
-2026-11-01 301 → 2026-12-04 302（+1）
+2026-11-02 301 → 2026-12-05 303（+2）
 
 
 ---

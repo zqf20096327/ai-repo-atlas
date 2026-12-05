@@ -1,6 +1,6 @@
 # wyc79/cheatsheet-creator-skill
 
-⭐ 12 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/wyc79/cheatsheet-creator-skill) · 个人维护
+⭐ 13 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/wyc79/cheatsheet-creator-skill) · 个人维护
 
 **面向学生的 agent 技能：从课程材料生成复习速查表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wyc79/cheatsheet-creator-skill 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-12-04"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-18", "2026-12-05"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-11 10 → 2026-12-04 12（+2）
+2026-11-11 10 → 2026-12-05 13（+3）
 
 
 ---

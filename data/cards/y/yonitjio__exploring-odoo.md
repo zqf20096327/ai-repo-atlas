@@ -1,6 +1,6 @@
 # yonitjio/exploring-odoo
 
-⭐ 79 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/yonitjio/exploring-odoo) · [官网](https://www.youtube.com/@exploring-odoo) · 组织维护
+⭐ 80 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/yonitjio/exploring-odoo) · [官网](https://www.youtube.com/@exploring-odoo) · 组织维护
 
 **Odoo 教学视频配套源码与节点式 UI 实验插件**
 
@@ -44,12 +44,12 @@ Exploring Odoo YouTube 频道的教学源码仓库，每个分支对应特定视
 ```mermaid
 xychart-beta
     title "yonitjio/exploring-odoo 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 77 --> 80
-    line [79, 78, 79, 79]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 77 --> 81
+    line [79, 78, 79, 80]
 ```
 
-2026-11-01 79 → 2026-12-04 79（+0）
+2026-11-02 79 → 2026-12-05 80（+1）
 
 
 ---

@@ -42,6 +42,18 @@ GraRe 是 AAAI 2027 论文的开源实现：在不修改检测器参数与候选
 > L31: the final ranking. Experiments on GraspNet-1Billion with five frozen detectors
 > L43: through FiLM. (c) A Transformer fuses the three representations to predict
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Minakanmi-Yuki/grare 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `436591dc33f7` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ Pinecone 官方维护的 TypeScript 教程工程，演示用向量相似度检�
 ```mermaid
 xychart-beta
     title "pinecone-io/recommender-example-typescript 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-01 57 → 2026-12-04 57（+0）
+2026-11-02 57 → 2026-12-05 57（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # GodMode-Team/godmode
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/GodMode-Team/godmode) · [官网](https://lifeongodmode.com) · 组织维护
+⭐ 67 · TypeScript · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/GodMode-Team/godmode) · [官网](https://lifeongodmode.com) · 组织维护
 
 **面向创业者的个人 AI 工作区：OpenClaw 一体化插件配置**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GodMode-Team/godmode 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 63 --> 67
-    line [65, 64, 66, 65, 66, 65]
+    title "GodMode-Team/godmode 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-27", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 63 --> 68
+    line [65, 64, 66, 65, 66, 65, 67]
 ```
 
-2026-11-01 65 → 2026-12-04 65（+0）
+2026-11-02 65 → 2026-12-05 67（+2）
 
 
 ---

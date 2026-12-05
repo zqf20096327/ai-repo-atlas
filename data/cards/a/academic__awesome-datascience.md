@@ -1,10 +1,10 @@
 # academic/awesome-datascience
 
-⭐ 30,386 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/academic/awesome-datascience) · 组织维护
+⭐ 30,388 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/academic/awesome-datascience) · 组织维护
 
-**数据科学学习与应用资源策展清单，供入门者按路径学习**
+**数据科学学习资源清单：入门路径与工具/文章汇编**
 
-开源的数据科学资源聚合仓库，回答“什么是数据科学、该学什么”的问题：以目录组织入门定义文章、Python/R 语言选择指引、初学者路线图（Python→核心库→项目练习→数学→ML）以及分类资源列表，另含 Agents 章节收录面向数据科学工作流的 agent 框架与工具（自然语言转 SQL、LLM 评测、RAG 检索基准等）。内容以外部链接与简介为主，本身不提供可运行的软件。欢迎社区贡献。
+一个开源的 Data Science 知识汇编仓库，面向想入门数据科学的学习者，按问题组织资源：什么是数据科学、从哪里开始、语言选择（Python/R）、推荐库（Scikit-Learn、Pandas、NumPy、Seaborn）与初学者路线图。正文以链接列表为主，收录课程、文章、教程及 AI Agent 框架/工具、研究检索工具等条目。仓库本身不提供可运行的数据科学功能，仅以 brew 形式提供自身安装入口。
 
 ## 筛选速览
 
@@ -27,38 +27,38 @@
 
 ## 能力要点
 
-- 数据科学入门定义文章与专家解答链接集合
-- 初学者路线图：Python→Pandas/NumPy/Sklearn→Kaggle 项目→数学→ML
-- Agents 章节收录数据科学工作流相关 agent 框架与工具
-- 提供 brew 安装的 academic 命令行工具
+- 按主题组织的数据科学资源链接汇编
+- 提供 Python/R 入门说明与初学者五步路线图
+- 含 Agents 章节，收录面向数据科学工作流的 agent 框架与工具
 
 ## 适用场景
 
-- 我想入门数据科学，找一条系统的学习路径
-- 为数据科学工作流寻找 agent 工具与评测框架
-- 了解数据科学领域的核心概念与职业发展资料
+- 我想系统入门数据科学，找一条学习路径
+- 我为数据科学工作流寻找 agent 框架和工具
+- 我想收集数据科学课程与文章作为参考资料
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: **An open-source Data Science repository to learn and apply concepts toward solving real- world problems.**
-> L11: This is a shortcut path to start studying **Data Science**. Just follow the steps to answer the questions, "What is
+> L7: **An open-source Data Science repository to learn and apply concepts toward solving real- world problems.**
+> L60: ## Agents
+> L62: This section contains agent frameworks and tools that are useful for data science workflows.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "academic/awesome-datascience 星数(近 23 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 30213 --> 30401
-    line [30257, 30261, 30228, 30304, 30314, 30318, 30321, 30328, 30331, 30334, 30337, 30343, 30346, 30351, 30354, 30356, 30364, 30375, 30377, 30379, 30382, 30386, 30386]
+    title "academic/awesome-datascience 星数(近 22 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 30212 --> 30404
+    line [30261, 30228, 30304, 30314, 30318, 30321, 30328, 30331, 30334, 30337, 30343, 30346, 30351, 30354, 30356, 30364, 30375, 30377, 30379, 30382, 30386, 30388]
 ```
 
-2026-11-01 30,257 → 2026-12-04 30,386（+129）
+2026-11-02 30,261 → 2026-12-05 30,388（+127）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `1d0ded4957be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ab7fc0ec9fc4` · [字段定义](../../DATASET.md)*

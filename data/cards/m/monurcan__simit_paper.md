@@ -1,6 +1,6 @@
 # monurcan/simit_paper
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/monurcan/simit_paper) · [官网](https://monurcan.github.io/simit) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/monurcan/simit_paper) · [官网](https://monurcan.github.io/simit) · 组织维护
 
 **SIMIT 测试时自改进 VLM 框架的论文官方实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "monurcan/simit_paper 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-04"]
-    y-axis "stars" 7 --> 11
-    line [8, 10, 10]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-05"]
+    y-axis "stars" 7 --> 12
+    line [8, 10, 11]
 ```
 
-2026-10-30 8 → 2026-12-04 10（+2）
+2026-10-31 8 → 2026-12-05 11（+3）
 
 
 ---

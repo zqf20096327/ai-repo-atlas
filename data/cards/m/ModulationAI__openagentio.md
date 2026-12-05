@@ -46,12 +46,12 @@ OpenAgentIO 是一个轻量级、可桥接的运行时总线（runtime bus），
 ```mermaid
 xychart-beta
     title "ModulationAI/openagentio 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 13（+0）
 
 
 ---

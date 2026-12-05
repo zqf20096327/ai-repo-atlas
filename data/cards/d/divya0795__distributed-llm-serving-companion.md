@@ -1,6 +1,6 @@
 # divya0795/distributed-llm-serving-companion
 
-⭐ 73 · TeX · CC-BY-4.0 · 推送 2026-05-28 · [GitHub](https://github.com/divya0795/distributed-llm-serving-companion) · 个人维护
+⭐ 74 · TeX · CC-BY-4.0 · 推送 2026-05-28 · [GitHub](https://github.com/divya0795/distributed-llm-serving-companion) · 个人维护
 
 **分布式 LLM 推理服务综述的机器可读配套数据存档**
 
@@ -40,6 +40,18 @@ ACM CSUR 综述论文的配套存档：提供 56 项技术的分类 CSV、120 �
 > L3: This folder is the machine-readable companion to the survey
 > L15: It exists so that any reader can audit the taxonomy assignments and the
 > L36: - **Recount included techniques.** `wc -l taxonomy.csv` returns 57
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "divya0795/distributed-llm-serving-companion 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
+```
+
+2026-12-04 73 → 2026-12-05 74（+1）
 
 
 ---

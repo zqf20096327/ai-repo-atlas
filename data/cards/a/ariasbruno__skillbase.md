@@ -46,12 +46,12 @@ Node.js CLI，用于在 AI 辅助开发环境中管理 agent 技能：在 ~/.ski
 ```mermaid
 xychart-beta
     title "ariasbruno/skillbase 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

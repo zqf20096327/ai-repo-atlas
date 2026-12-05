@@ -1,6 +1,6 @@
 # jawherr/machine-learning-algorithme
 
-⭐ 35 · Jupyter Notebook · 推送 2026-01-12 · [GitHub](https://github.com/jawherr/machine-learning-algorithme) · 个人维护
+⭐ 52 · Jupyter Notebook · 推送 2026-01-12 · [GitHub](https://github.com/jawherr/machine-learning-algorithme) · 个人维护
 
 **Jupyter Notebook 实现的多种机器学习算法集合**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jawherr/machine-learning-algorithme 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 20 --> 36
-    line [22, 21, 28, 35]
+    title "jawherr/machine-learning-algorithme 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 18 --> 55
+    line [22, 21, 28, 35, 52]
 ```
 
-2026-11-01 22 → 2026-12-04 35（+13）
+2026-11-02 22 → 2026-12-05 52（+30）
 
 
 ---

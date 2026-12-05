@@ -1,6 +1,6 @@
 # Samarth0211/awesome-claude-skills-2026
 
-⭐ 10 · 推送 2026-03-28 · [GitHub](https://github.com/Samarth0211/awesome-claude-skills-2026) · 个人维护
+⭐ 10 · 推送 2026-12-04 · [GitHub](https://github.com/Samarth0211/awesome-claude-skills-2026) · [官网](https://clskillshub.com) · 个人维护
 
 **面向开发者的 Claude Code 技能与 agent 策展清单（2300+）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Samarth0211/awesome-claude-skills-2026 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-04 10（+0）
+2026-11-02 10 → 2026-12-05 10（+0）
 
 
 ---

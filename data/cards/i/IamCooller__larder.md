@@ -1,6 +1,6 @@
 # IamCooller/larder
 
-⭐ 3 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/IamCooller/larder) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/IamCooller/larder) · 个人维护
 
 **让普通电脑本地运行大 MoE 模型的推理引擎与启动器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IamCooller/larder 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-04"]
+    x-axis ["2026-11-25", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-12-04 3（+0）
+2026-11-25 3 → 2026-12-05 3（+0）
 
 
 ---

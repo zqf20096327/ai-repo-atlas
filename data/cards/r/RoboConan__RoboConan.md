@@ -47,12 +47,12 @@ Fork 自 ConanCenter 的纯配方（recipes-only）仓库，聚焦 CUDA、计算
 ```mermaid
 xychart-beta
     title "RoboConan/RoboConan 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 13（+0）
 
 
 ---

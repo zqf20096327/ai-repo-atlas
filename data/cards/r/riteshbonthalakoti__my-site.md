@@ -1,6 +1,6 @@
 # riteshbonthalakoti/my-site
 
-⭐ 19 · HTML · 推送 2026-10-22 · [GitHub](https://github.com/riteshbonthalakoti/my-site) · [官网](https://riteshbonthalakoti.github.io/my-site/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人技术作品集网站：以书籍形式展示工程师项目与经历**
 

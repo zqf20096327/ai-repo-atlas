@@ -1,6 +1,6 @@
 # surveyjs/surveyjs-wordpress
 
-⭐ 47 · PHP · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/surveyjs/surveyjs-wordpress) · [官网](https://wordpress.org/plugins/surveyjs/) · 组织维护
+⭐ 47 · PHP · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/surveyjs/surveyjs-wordpress) · [官网](https://wordpress.org/plugins/surveyjs/) · 组织维护
 
 **WordPress 表单/问卷/测验插件，支持 AI 建表与 MCP 接入**
 
@@ -41,6 +41,18 @@ WordPress.org 上的免费插件，用于联系表单、问卷、测验和多页
 > L3: SurveyJS Forms is a WordPress plugin for contact forms, surveys, quizzes and multi-page forms. Forms run on the open
 > L28: - **Edit forms from your own AI app** (Claude Desktop, Claude Code, Cursor, Codex, GitHub Copilot in VS Code or ano
 > L30: - **AI chat** (AI assistant button on every SurveyJS Forms screen and in the form editor; Create with AI on Add New
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "surveyjs/surveyjs-wordpress 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-04 47 → 2026-12-05 47（+0）
 
 
 ---

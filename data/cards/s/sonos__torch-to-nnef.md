@@ -1,6 +1,6 @@
 # sonos/torch-to-nnef
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/sonos/torch-to-nnef) · [官网](https://sonos.github.io/torch-to-nnef) · 组织维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/sonos/torch-to-nnef) · [官网](https://sonos.github.io/torch-to-nnef) · 组织维护
 
 **把 PyTorch 模型导出为 NNEF 交换格式的工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sonos/torch-to-nnef 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-25", "2026-11-29", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-25", "2026-11-29", "2026-12-05"]
     y-axis "stars" 21 --> 24
     line [23, 22, 23, 23]
 ```
 
-2026-11-01 23 → 2026-12-04 23（+0）
+2026-11-02 23 → 2026-12-05 23（+0）
 
 
 ---

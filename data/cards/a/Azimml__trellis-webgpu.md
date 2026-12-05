@@ -1,6 +1,6 @@
 # Azimml/trellis-webgpu
 
-⭐ 11 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Azimml/trellis-webgpu) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Azimml/trellis-webgpu) · 个人维护
 
 **把 3-bit trellis 量化 8B 模型解码搬进浏览器 WebGPU 的推理实现**
 
@@ -40,6 +40,18 @@
 > L7: **The first trellis-coded LLM quantization decoder that runs outside CUDA — an 8B model executing its full forward p
 > L13: This project reimplements the full **encode → decode → inference** pipeline from scratch and ports the decoder to *
 > L94: # open http://localhost:8000/index.html in a WebGPU browser (Chrome/Edge 113+).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/trellis-webgpu 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-04 11 → 2026-12-05 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kevinthedang/discord-ollama
 
-⭐ 197 · TypeScript · CC-BY-4.0 · 推送 2026-10-22 · [GitHub](https://github.com/kevinthedang/discord-ollama) · 个人维护
+⭐ 197 · TypeScript · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/kevinthedang/discord-ollama) · 个人维护
 
 **连接本地 Ollama 模型的 Discord 聊天机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kevinthedang/discord-ollama 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 195 --> 199
     line [196, 197, 198, 197, 197]
 ```
 
-2026-11-01 196 → 2026-12-04 197（+1）
+2026-11-02 196 → 2026-12-05 197（+1）
 
 
 ---

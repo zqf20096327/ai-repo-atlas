@@ -1,6 +1,6 @@
 # SilkePilon/KnowledgeBook
 
-⭐ 57 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/SilkePilon/KnowledgeBook) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Minecraft 机器人管理平台：用 Web 界面和节点流创建控制机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

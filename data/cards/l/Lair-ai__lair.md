@@ -1,6 +1,6 @@
 # Lair-ai/lair
 
-⭐ 67 · Shell · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Lair-ai/lair) · [官网](https://dev.lair-ai.it) · 组织维护
+⭐ 68 · Shell · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Lair-ai/lair) · [官网](https://dev.lair-ai.it) · 组织维护
 
 **企业自托管私有 AI 基础设施：在自有服务器运行模型、RAG 与自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lair-ai/lair 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-01 67 → 2026-12-04 67（+0）
+2026-11-02 67 → 2026-12-05 68（+1）
 
 
 ---

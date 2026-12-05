@@ -1,6 +1,6 @@
 # byebyebruce/adk-go-openai
 
-⭐ 30 · Go · 推送 2025-12-08 · [GitHub](https://github.com/byebyebruce/adk-go-openai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 ADK-Go 框架提供 OpenAI 模型接入的 Go 库**
 

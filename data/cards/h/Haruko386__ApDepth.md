@@ -1,6 +1,6 @@
 # Haruko386/ApDepth
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Haruko386/ApDepth) · [官网](https://haruko386.github.io/research/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Haruko386/ApDepth) · [官网](https://haruko386.github.io/research/) · 个人维护
 
 **基于扩散模型的单目深度估计框架，确定性单步推理**
 
@@ -45,12 +45,12 @@ ApDepth 是基于 Marigold（Stable Diffusion）的单目深度估计框架，�
 ```mermaid
 xychart-beta
     title "Haruko386/ApDepth 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-01 17 → 2026-12-04 17（+0）
+2026-11-02 17 → 2026-12-05 17（+0）
 
 
 ---

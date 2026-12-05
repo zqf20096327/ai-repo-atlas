@@ -1,6 +1,6 @@
 # yotsuda/SplashShell
 
-⭐ 27 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yotsuda/SplashShell) · [官网](https://www.npmjs.com/package/@ytsuda/ripple) · 个人维护
+⭐ 27 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yotsuda/SplashShell) · [官网](https://www.npmjs.com/package/@ytsuda/ripple) · 个人维护
 
 **让 AI 与用户共享同一终端会话的 MCP 服务器**
 
@@ -40,6 +40,18 @@ SplashShell 是一个 REPL 共享型 MCP 服务器：AI 通过它启动真实可
 > L5: **A REPL-sharing MCP server for AI that actually holds a session.** Shell, Python, Node, a language debugger — whate
 > L67: |`start_console`|Open a visible terminal window. Pick any adapter — shells (bash, pwsh, zsh, cmd), REPLs (python, n
 > L123: splashshell runs as a stdio MCP server. When the AI calls `start_console`, splashshell spawns itself in `--console
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yotsuda/SplashShell 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-04 27 → 2026-12-05 27（+0）
 
 
 ---

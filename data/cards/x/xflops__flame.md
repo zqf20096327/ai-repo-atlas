@@ -1,6 +1,6 @@
 # xflops/flame
 
-⭐ 58 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/xflops/flame) · [官网](https://xflops.io) · 组织维护
+⭐ 58 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/xflops/flame) · [官网](https://xflops.io) · 组织维护
 
 **面向 AI Agent、强化学习等弹性工作负载的分布式运行引擎**
 
@@ -45,12 +45,12 @@ Flame 是一个分布式引擎，为 AI Agent、强化学习和量化计算等�
 ```mermaid
 xychart-beta
     title "xflops/flame 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-05"]
     y-axis "stars" 53 --> 59
     line [55, 54, 57, 58, 58]
 ```
 
-2026-11-01 55 → 2026-12-04 58（+3）
+2026-11-02 55 → 2026-12-05 58（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # a2sys-ai/jevfetch
 
-⭐ 57 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/a2sys-ai/jevfetch) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/a2sys-ai/jevfetch) · 组织维护
 
 **给编码 agent 的网页读取工具：返回与问题相关的原文段落**
 
@@ -46,12 +46,12 @@ jevfetch 面向 Claude Code、Codex 等编码 agent，解决整页抓取占用�
 ```mermaid
 xychart-beta
     title "a2sys-ai/jevfetch 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30", "2026-12-05"]
     y-axis "stars" 0 --> 62
     line [51, 3, 53, 55, 56, 57, 57]
 ```
 
-2026-11-01 51 → 2026-12-04 57（+6）
+2026-11-02 51 → 2026-12-05 57（+6）
 
 
 ---

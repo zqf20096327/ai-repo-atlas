@@ -1,6 +1,6 @@
 # RecursiveIntell/turbo-quant
 
-⭐ 28 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/RecursiveIntell/turbo-quant) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RecursiveIntell/turbo-quant) · 组织维护
 
 **Rust 向量压缩 sidecar 编解码库：近似候选生成+精确重排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RecursiveIntell/turbo-quant 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-01 27 → 2026-12-04 28（+1）
+2026-11-02 27 → 2026-12-05 28（+1）
 
 
 ---

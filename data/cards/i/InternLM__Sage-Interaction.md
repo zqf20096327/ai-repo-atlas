@@ -1,6 +1,6 @@
 # InternLM/Sage-Interaction
 
-⭐ 106 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/InternLM/Sage-Interaction) · 组织维护 · 中文 README
+⭐ 112 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/InternLM/Sage-Interaction) · 组织维护 · 中文 README
 
 **9B 全双工多模态交互模型，边对话边委派后台任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "InternLM/Sage-Interaction 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 29 --> 113
-    line [36, 58, 64, 70, 86, 97, 106]
+    title "InternLM/Sage-Interaction 星数(近 8 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 29 --> 119
+    line [36, 58, 64, 70, 86, 97, 106, 112]
 ```
 
-2026-11-26 36 → 2026-12-04 106（+70）
+2026-11-26 36 → 2026-12-05 112（+76）
 
 
 ---

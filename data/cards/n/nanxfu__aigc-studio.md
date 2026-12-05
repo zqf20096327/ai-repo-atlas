@@ -1,6 +1,6 @@
 # nanxfu/aigc-studio
 
-⭐ 27 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/nanxfu/aigc-studio) · [官网](https://aigc-studio-8rj.pages.dev/) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/nanxfu/aigc-studio) · [官网](https://aigc-studio-8rj.pages.dev/) · 个人维护 · 中文 README
 
 **无独显电脑调用云端免费 GPU 生图并处理游戏素材的桌面工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nanxfu/aigc-studio 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27]
+    title "nanxfu/aigc-studio 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 29]
 ```
 
-2026-11-29 25 → 2026-12-04 27（+2）
+2026-11-29 25 → 2026-12-05 29（+4）
 
 
 ---

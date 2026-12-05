@@ -1,6 +1,6 @@
 # ravixpanchal/prime-batch-apna-college
 
-⭐ 71 · Jupyter Notebook · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ravixpanchal/prime-batch-apna-college) · [官网](https://tech-wallah.vercel.app) · 个人维护
+⭐ 71 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ravixpanchal/prime-batch-apna-college) · [官网](https://tech-wallah.vercel.app) · 个人维护
 
 **面向学生的 AI/ML 学习笔记与代码仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ravixpanchal/prime-batch-apna-college 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-04"]
+    title "ravixpanchal/prime-batch-apna-college 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-05"]
     y-axis "stars" 62 --> 72
-    line [65, 66, 63, 68, 69, 70, 71, 71]
+    line [66, 63, 68, 69, 70, 71, 71]
 ```
 
-2026-11-01 65 → 2026-12-04 71（+6）
+2026-11-02 66 → 2026-12-05 71（+5）
 
 
 ---

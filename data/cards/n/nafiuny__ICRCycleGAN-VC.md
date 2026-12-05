@@ -46,12 +46,12 @@ ICRCycleGAN-VC 的官方 PyTorch 实现：基于循环生成对抗网络做非�
 ```mermaid
 xychart-beta
     title "nafiuny/ICRCycleGAN-VC 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

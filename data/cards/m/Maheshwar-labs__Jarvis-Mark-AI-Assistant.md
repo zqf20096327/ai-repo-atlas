@@ -1,6 +1,6 @@
 # Maheshwar-labs/Jarvis-Mark-AI-Assistant
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Maheshwar-labs/Jarvis-Mark-AI-Assistant) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Maheshwar-labs/Jarvis-Mark-AI-Assistant) · 个人维护
 
 **跨平台语音优先的桌面 AI 助手，支持本地与云引擎**
 
@@ -41,6 +41,18 @@
 > L4: A real-time, voice-first AI assistant that can hear, see, speak, remember, and control your computer across **Window
 > L34: |**Voice & Engines**|Gemini Live API (native audio streaming), plus pluggable local/cloud stack (**Ollama, LM Studi
 > L36: |**Desktop Automation**|Instant app launching & window raising, browser & YouTube control, file management, clipboa
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Maheshwar-labs/Jarvis-Mark-AI-Assistant 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-04 3 → 2026-12-05 4（+1）
 
 
 ---

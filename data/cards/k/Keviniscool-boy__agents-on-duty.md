@@ -1,6 +1,6 @@
 # Keviniscool-boy/agents-on-duty
 
-⭐ 3 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Keviniscool-boy/agents-on-duty) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Keviniscool-boy/agents-on-duty) · 个人维护 · 中文 README
 
 **LangGraph 多 Agent 客服学习项目：知识问答、售后受理与人工接管**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Keviniscool-boy/agents-on-duty 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-04"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-31", "2026-12-05"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-30 3 → 2026-12-04 3（+0）
+2026-10-31 3 → 2026-12-05 4（+1）
 
 
 ---

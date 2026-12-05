@@ -47,12 +47,12 @@ Python 框架，提供元启发式算法开发基类（含运行循环、精英�
 ```mermaid
 xychart-beta
     title "Data-Science-Big-Data-Research-Lab/MetaGen 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-01 33 → 2026-12-04 33（+0）
+2026-11-02 33 → 2026-12-05 33（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # hyperionaidev/smolmaxxing
 
-⭐ 1,205 · Objective-C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 组织维护
+⭐ 1,217 · Objective-C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 组织维护
 
-**在电视盒/旧手机/Kindle 等小设备上运行大模型的技术集合**
+**在电视盒/旧手机等小设备上运行大模型的方法与实测集**
 
-在电视盒、旧手机、越狱 iPad、Kindle、MacBook 等 9 种小内存设备上运行 LLM 的工程集合：主体是对 llama.cpp 的补丁（1-bit 查表内核、裁剪词表输出行、MoE 专家按需从闪存分页读取、稠密模型流式加载），M1 设备另用独立 Metal+NEON 引擎（inkling-metal）。仓库提供各设备的实测速度、设置文档、模型文件重建工具、基准日志与 171 次实验的实验记录，并接受社区提交设备数据。
+一个让 260K 到 80B 参数模型在 1 GB 级内存设备上运行的工程项目：基于对 llama.cpp 的补丁和独立的 Metal/NEON 引擎，通过 1-bit 查找表内核、裁剪词表、MoE 专家从闪存按需分页、稠密模型流式读取等手段扩展可运行模型规模；README 记录了 9 台设备（电视盒、越狱 iPad、Android 手机、Kindle、M1 Mac）的实测速度，提供各设备的设置文档、模型文件下载与重建脚本，并接受社区提交结果。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对 llama.cpp 的补丁：1-bit LUT 内核、headless 模式、MoE 专家闪存分页
-- 在约 1 GB RAM 设备上运行 8B/16B MoE，手机上运行 35B/80B 模型
-- M1 上独立 Objective-C++/Metal+NEON 引擎与 OpenAI 兼容 ink-server
-- 附实测基准（results.jsonl）、模型重建工具与 171 次实验的实验记录
+- 对 llama.cpp 的补丁：1-bit LUT 内核、无 dotdotprod 内核版本、专家分页与闪存流式读取
+- M1 设备使用独立 Objective-C++/Metal + ARM64 NEON/SDOT 引擎（inkling-metal/）并提供 OpenAI 兼容 ink-server
+- 9 台设备的实测数据（results.jsonl 与原始日志），171 个实验的完整记录
+- 提供 SmolChat TV 应用，开机即启动离线聊天服务
 
 ## 适用场景
 
-- 在手头的电视盒/旧手机/单板计算机上跑一个本地 LLM
-- 为无 dotprod 或 32 位 ARM 设备寻找可用的内核方案
-- 参考其实验记录学习小内存推理的工程技巧
+- 在闲置电视盒/旧平板上离线运行本地聊天模型
+- 在无 dotdotprod 扩展或 32 位 ARM 的旧设备上部署推理
+- 为超过内存的 MoE 模型配置闪存分页方案并复现基准
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
+> L3:  smolmaxxing: run the biggest model you can on the smallest hardware you own. 260K to 80B parameters.
 > L86: Most of the devices run on a patch over llama.cpp, while the 8 GB Apple M1 (`inkling-metal/`) uses a standalone het
-> L90: - **Experts paged from flash.** A mixture-of-experts model only uses a few experts per token. We keep the popular o
-> L97: The quickest start is a ready-made model file from Hugging Face. The TV box and iPad files need the patched llama.c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hyperionaidev/smolmaxxing 星数(近 19 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 570 --> 1262
-    line [627, 688, 740, 875, 963, 996, 1026, 1059, 1087, 1107, 1123, 1131, 1144, 1154, 1160, 1168, 1176, 1189, 1205]
+    title "hyperionaidev/smolmaxxing 星数(近 20 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 568 --> 1276
+    line [627, 688, 740, 875, 963, 996, 1026, 1059, 1087, 1107, 1123, 1131, 1144, 1154, 1160, 1168, 1176, 1189, 1205, 1217]
 ```
 
-2026-11-13 627 → 2026-12-04 1,205（+578）
+2026-11-13 627 → 2026-12-05 1,217（+590）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0408bea72512` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5c76cfd102fa` · [字段定义](../../DATASET.md)*

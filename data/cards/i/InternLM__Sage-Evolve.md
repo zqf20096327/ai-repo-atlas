@@ -1,6 +1,6 @@
 # InternLM/Sage-Evolve
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/Sage-Evolve) · [官网](https://sage-evolve.github.io/) · 组织维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/Sage-Evolve) · [官网](https://sage-evolve.github.io/) · 组织维护 · 中文 README
 
 **给模型训练者的自动化后训练自进化框架：诊断→建数据→训练→评测闭环**
 
@@ -39,6 +39,18 @@
 
 > L5:  An automated post-training loop where agents run <code>diagnosis → planning → data construction → training → evalua
 > L45: |Backends|`oss-sft-runner`, `oss-eval-runner`|Wrappers for 5 training frameworks (`xtuner`, `verl`, `slime`, `miles
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "InternLM/Sage-Evolve 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 20
+    line [10, 19]
+```
+
+2026-12-04 10 → 2026-12-05 19（+9）
 
 
 ---

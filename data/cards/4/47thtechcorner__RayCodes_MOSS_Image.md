@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_MOSS_Image
 
-⭐ 3 · Python · 推送 2026-10-19 · [GitHub](https://github.com/47thtechcorner/RayCodes_MOSS_Image) · [官网](https://youtu.be/MuwWxCOufQ8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地生成商业产品广告图的 AI 工作流工具**
 

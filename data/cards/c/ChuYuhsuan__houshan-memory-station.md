@@ -1,6 +1,6 @@
 # ChuYuhsuan/houshan-memory-station
 
-⭐ 3 · HTML · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ChuYuhsuan/houshan-memory-station) · 个人维护 · 中文 README
+⭐ 3 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ChuYuhsuan/houshan-memory-station) · 个人维护 · 中文 README
 
 **面向医学考研师生的本地优先 AI 复习与组卷桌面工具**
 
@@ -46,12 +46,12 @@ Electron 单页应用的 Windows 桌面端，分学生端与教师端：学生�
 ```mermaid
 xychart-beta
     title "ChuYuhsuan/houshan-memory-station 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-02 3 → 2026-12-04 3（+0）
+2026-11-02 3 → 2026-12-05 3（+0）
 
 
 ---

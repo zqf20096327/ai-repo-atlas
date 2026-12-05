@@ -44,12 +44,12 @@ CozyMantis 开发的 ComfyUI 自定义节点集，基于 Self-Correction for Hum
 ```mermaid
 xychart-beta
     title "cozymantis/human-parser-comfyui-node 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 137 --> 140
     line [139, 138, 139, 139]
 ```
 
-2026-11-01 139 → 2026-12-04 139（+0）
+2026-11-02 139 → 2026-12-05 139（+0）
 
 
 ---

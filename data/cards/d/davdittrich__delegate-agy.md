@@ -1,6 +1,6 @@
 # davdittrich/delegate-agy
 
-⭐ 20 · Shell · 推送 2026-11-29 · [GitHub](https://github.com/davdittrich/delegate-agy) · 个人维护
+⭐ 20 · Shell · 推送 2026-12-03 · [GitHub](https://github.com/davdittrich/delegate-agy) · 个人维护
 
 **让 Claude Code 会话接入 Gemini 与联网搜索的插件桥**
 
@@ -46,12 +46,12 @@ Claude Code 插件，由两部分组成：agy-bridge 脚本包装 Google Antigra
 ```mermaid
 xychart-beta
     title "davdittrich/delegate-agy 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 18 --> 21
     line [20, 19, 20, 20]
 ```
 
-2026-11-01 20 → 2026-12-04 20（+0）
+2026-11-02 20 → 2026-12-05 20（+0）
 
 
 ---

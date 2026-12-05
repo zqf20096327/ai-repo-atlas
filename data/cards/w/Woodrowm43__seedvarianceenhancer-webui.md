@@ -1,6 +1,6 @@
 # Woodrowm43/seedvarianceenhancer-webui
 
-⭐ 69 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Woodrowm43/seedvarianceenhancer-webui) · [官网](https://ayamgroupe.com/workspace.php?kit=seedvarianceenhancer-webui) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 便携版 Stable Diffusion 图像生成 WebUI 整合包**
 
@@ -11,7 +11,7 @@ SeedVarianceEnhancer 是一个面向 Windows 10/11 x64 的预配置便携分发�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # appatalks/eva-agent
 
-⭐ 28 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/appatalks/eva-agent) · [官网](https://appatalks.github.io/eva-agent/) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/appatalks/eva-agent) · [官网](https://appatalks.github.io/eva-agent/) · 组织维护
 
 **本地优先的桌面 AI 助手：对话、记忆、语音与自动化一体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "appatalks/eva-agent 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 26 --> 29
-    line [28, 27, 28, 28]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    y-axis "stars" 26 --> 30
+    line [28, 27, 28, 29]
 ```
 
-2026-11-01 28 → 2026-12-04 28（+0）
+2026-11-02 28 → 2026-12-05 29（+1）
 
 
 ---

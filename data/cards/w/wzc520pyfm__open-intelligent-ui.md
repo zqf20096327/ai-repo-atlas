@@ -1,6 +1,6 @@
 # wzc520pyfm/open-intelligent-ui
 
-⭐ 242 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护
+⭐ 304 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护
 
 **让模型基于 UI SDK 与 DESIGN.md 直接生成界面的 React/Vue 渲染框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wzc520pyfm/open-intelligent-ui 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 0 --> 265
-    line [4, 67, 82, 132, 200, 242]
+    title "wzc520pyfm/open-intelligent-ui 星数(近 7 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 334
+    line [4, 67, 82, 132, 200, 242, 304]
 ```
 
-2026-11-28 4 → 2026-12-04 242（+238）
+2026-11-28 4 → 2026-12-05 304（+300）
 
 
 ---

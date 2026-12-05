@@ -1,6 +1,6 @@
 # thuml/Neural-Solver-Library
 
-⭐ 351 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/thuml/Neural-Solver-Library) · 组织维护
+⭐ 350 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/thuml/Neural-Solver-Library) · 组织维护
 
 **神经 PDE 求解器的基准评测与复现代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thuml/Neural-Solver-Library 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-05"]
     y-axis "stars" 346 --> 352
-    line [348, 347, 350, 351, 351]
+    line [348, 347, 350, 351, 350]
 ```
 
-2026-11-01 348 → 2026-12-04 351（+3）
+2026-11-02 348 → 2026-12-05 350（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # vroomfondel/dgxarley
 
-⭐ 14 · Python · LGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/vroomfondel/dgxarley) · 个人维护
+⭐ 14 · Python · LGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/vroomfondel/dgxarley) · 个人维护
 
 **用 Ansible 部署 4 台 DGX Spark K3s 集群跑分布式 LLM 推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vroomfondel/dgxarley 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-12", "2026-12-03", "2026-12-05"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-01 12 → 2026-12-04 14（+2）
+2026-11-02 12 → 2026-12-05 14（+2）
 
 
 ---

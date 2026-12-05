@@ -1,6 +1,6 @@
 # duort-project/duort
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/duort-project/duort) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/duort-project/duort) · 组织维护
 
 **为机器人 System 1+System 2 策略提供低延迟推理服务的引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "duort-project/duort 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 11 --> 20
-    line [12, 19]
+    title "duort-project/duort 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 11 --> 29
+    line [12, 19, 28]
 ```
 
-2026-12-03 12 → 2026-12-04 19（+7）
+2026-12-03 12 → 2026-12-05 28（+16）
 
 
 ---

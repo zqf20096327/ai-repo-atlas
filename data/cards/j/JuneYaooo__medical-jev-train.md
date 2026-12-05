@@ -1,6 +1,6 @@
 # JuneYaooo/medical-jev-train
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/JuneYaooo/medical-jev-train) · [官网](https://huggingface.co/JuneYao/medical-jev-4b) · 个人维护 · 中文 README
+⭐ 35 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/JuneYaooo/medical-jev-train) · [官网](https://huggingface.co/JuneYao/medical-jev-4b) · 个人维护 · 中文 README
 
 **本地运行的医疗选择题判断模型：输入病例与选项，输出答案和概率**
 
@@ -44,13 +44,13 @@ medical-jev-4b 是基于 Qwen3.5-4B 的 LoRA 微调模型，面向医学教学�
 
 ```mermaid
 xychart-beta
-    title "JuneYaooo/medical-jev-train 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 10 --> 36
-    line [12, 26, 31, 32, 33, 34]
+    title "JuneYaooo/medical-jev-train 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 37
+    line [12, 26, 31, 32, 33, 34, 35]
 ```
 
-2026-11-23 12 → 2026-12-04 34（+22）
+2026-11-23 12 → 2026-12-05 35（+23）
 
 
 ---

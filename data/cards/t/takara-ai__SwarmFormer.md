@@ -1,6 +1,6 @@
 # takara-ai/SwarmFormer
 
-⭐ 16 · Python · 推送 2026-02-28 · [GitHub](https://github.com/takara-ai/SwarmFormer) · [官网](https://takara.ai/thinking/insights/swarmformer/) · 组织维护
+⭐ 15 · Python · 推送 2026-02-28 · [GitHub](https://github.com/takara-ai/SwarmFormer) · [官网](https://takara.ai/thinking/insights/swarmformer/) · 组织维护
 
 **SwarmFormer：结合群体智能与全局注意力的文本分类 PyTorch 实现**
 
@@ -45,12 +45,12 @@ PyTorch 实现的 SwarmFormer 架构，用于英文文本分类（情感分析�
 ```mermaid
 xychart-beta
     title "takara-ai/SwarmFormer 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-11-01 16 → 2026-12-04 16（+0）
+2026-11-02 16 → 2026-12-05 15（-1）
 
 
 ---

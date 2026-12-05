@@ -1,6 +1,6 @@
 # Dagbegnon229/opportunity-hunter
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Dagbegnon229/opportunity-hunter) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Dagbegnon229/opportunity-hunter) · 个人维护
 
 **帮学生和开发者自动搜集奖学金/远程职位并代写求职信的 Claude agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dagbegnon229/opportunity-hunter 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-04"]
-    y-axis "stars" 10 --> 16
-    line [11, 15]
+    title "Dagbegnon229/opportunity-hunter 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 10 --> 17
+    line [11, 15, 16]
 ```
 
-2026-12-03 11 → 2026-12-04 15（+4）
+2026-12-03 11 → 2026-12-05 16（+5）
 
 
 ---

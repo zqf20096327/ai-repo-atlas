@@ -1,6 +1,6 @@
 # sleeepeer/PoisonedRAG
 
-⭐ 312 · Python · MIT · 推送 2026-01-27 · [GitHub](https://github.com/sleeepeer/PoisonedRAG) · [官网](https://arxiv.org/abs/2402.07867) · 个人维护
+⭐ 313 · Python · MIT · 推送 2026-01-27 · [GitHub](https://github.com/sleeepeer/PoisonedRAG) · [官网](https://arxiv.org/abs/2402.07867) · 个人维护
 
 **面向科研：针对 RAG 系统的知识库投毒攻击复现代码**
 
@@ -45,12 +45,12 @@ USENIX Security 2025 论文 PoisonedRAG 的官方代码，实现针对检索增�
 ```mermaid
 xychart-beta
     title "sleeepeer/PoisonedRAG 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-22", "2026-12-04"]
-    y-axis "stars" 305 --> 313
-    line [306, 308, 309, 310, 311, 312, 312]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-22", "2026-12-05"]
+    y-axis "stars" 305 --> 314
+    line [306, 308, 309, 310, 311, 312, 313]
 ```
 
-2026-11-01 306 → 2026-12-04 312（+6）
+2026-11-02 306 → 2026-12-05 313（+7）
 
 
 ---

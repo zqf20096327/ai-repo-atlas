@@ -1,6 +1,6 @@
 # turri-oss/turri-cli
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
 
 **开发者用规格驱动的编码 Agent，从系统定义再生代码**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "turri-oss/turri-cli 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 51 --> 57
-    line [52, 56, 56]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 51 --> 60
+    line [52, 56, 59]
 ```
 
-2026-12-02 52 → 2026-12-04 56（+4）
+2026-12-02 52 → 2026-12-05 59（+7）
 
 
 ---

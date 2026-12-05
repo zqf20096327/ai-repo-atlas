@@ -1,6 +1,6 @@
 # fadiuniv1/contextpack
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/fadiuniv1/contextpack) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fadiuniv1/contextpack) · 个人维护
 
 **给开发者把仓库打包成 token 预算内 Markdown 文件的 CLI 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fadiuniv1/contextpack 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
+    title "fadiuniv1/contextpack 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-02 3 → 2026-12-04 4（+1）
+2026-12-02 3 → 2026-12-05 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DevanshDaxini/Sports-EV-Bot
 
-⭐ 15 · Python · 推送 2026-05-26 · [GitHub](https://github.com/DevanshDaxini/Sports-EV-Bot) · 个人维护
+⭐ 16 · Python · 推送 2026-05-26 · [GitHub](https://github.com/DevanshDaxini/Sports-EV-Bot) · 个人维护
 
 **多运动球员道具博彩分析引擎：XGBoost 预测对比盘口找正 EV 机会**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DevanshDaxini/Sports-EV-Bot 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-04"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-05"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-01 12 → 2026-12-04 15（+3）
+2026-11-02 12 → 2026-12-05 16（+4）
 
 
 ---

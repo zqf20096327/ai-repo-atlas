@@ -1,6 +1,6 @@
 # day-mon/sports-betting-ai
 
-⭐ 118 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/day-mon/sports-betting-ai) · [官网](https://accuribet.win) · 个人维护
+⭐ 119 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/day-mon/sports-betting-ai) · [官网](https://accuribet.win) · 个人维护
 
 **用神经网络预测 NBA 比赛胜负的体育下注网站**
 
@@ -43,12 +43,12 @@ Accuribet 是一个体育赛事预测网站，使用深度学习神经网络基�
 ```mermaid
 xychart-beta
     title "day-mon/sports-betting-ai 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-04"]
-    y-axis "stars" 114 --> 119
-    line [115, 117, 118, 118]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-12-05"]
+    y-axis "stars" 114 --> 120
+    line [115, 117, 118, 119]
 ```
 
-2026-11-01 115 → 2026-12-04 118（+3）
+2026-11-02 115 → 2026-12-05 119（+4）
 
 
 ---

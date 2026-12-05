@@ -1,6 +1,6 @@
 # xinrui-z/free-llm
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xinrui-z/free-llm) · [官网](https://free-llm-apis.pages.dev/) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xinrui-z/free-llm) · [官网](https://free-llm-apis.pages.dev/) · 个人维护 · 中文 README
 
 **免费 LLM API 提供商的实时状态监控仪表盘与清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xinrui-z/free-llm 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-21", "2026-12-04"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-01 26 → 2026-12-04 27（+1）
+2026-11-02 26 → 2026-12-05 28（+2）
 
 
 ---

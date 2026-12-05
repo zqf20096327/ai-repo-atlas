@@ -40,6 +40,18 @@
 > L12: > **LiquidAI/LFM3-1.7B** is a next-generation edge agent language model built on an automated hardware-in-the-loop 
 > L18: |**Browser Action Sequencer**|Automated web shopping & checkout steps|E-commerce web store catalog HTML|Interactive
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "47thtechcorner/RayCodes_LFM3-1.7B 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d9c19f49681f` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L18: AgnesCode is a terminal-native AI coding agent that comes with the **Agnes AI** provider built-in — free multimodal
 > L95: AgnesCode is built as a fork of OpenCode. It inherits OpenCode's core architecture (TUI, multi-provider, LSP, MCP, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ViviQuan/agnescode 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-04 10 → 2026-12-05 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `252c8784eba5` · [字段定义](../../DATASET.md)*

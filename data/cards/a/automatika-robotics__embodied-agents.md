@@ -1,6 +1,6 @@
 # automatika-robotics/embodied-agents
 
-⭐ 82 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/automatika-robotics/embodied-agents) · [官网](https://emos.automatikarobotics.com) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/automatika-robotics/embodied-agents) · [官网](https://emos.automatikarobotics.com) · 组织维护
 
 **ROS 2 机器人具身智能框架：把模型组成可重配置的智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "automatika-robotics/embodied-agents 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 71 --> 83
-    line [73, 72, 74, 75, 77, 78, 79, 80, 81, 82, 82]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05"]
+    y-axis "stars" 71 --> 84
+    line [73, 72, 74, 75, 77, 78, 79, 80, 81, 82, 83]
 ```
 
-2026-11-01 73 → 2026-12-04 82（+9）
+2026-11-02 73 → 2026-12-05 83（+10）
 
 
 ---

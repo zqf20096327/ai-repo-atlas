@@ -1,6 +1,6 @@
 # matinsizen/ai-3d-animator-skill
 
-⭐ 90 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/matinsizen/ai-3d-animator-skill) · [官网](https://matinsizen.github.io/ai-3d-animator-skill/) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/matinsizen/ai-3d-animator-skill) · [官网](https://matinsizen.github.io/ai-3d-animator-skill/) · 个人维护
 
 **让任意 LLM agent 掌握专业 3D 建模与动画制作的技能知识包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matinsizen/ai-3d-animator-skill 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04"]
-    y-axis "stars" 81 --> 91
-    line [82, 86, 88, 89, 90, 90]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05"]
+    y-axis "stars" 81 --> 93
+    line [82, 86, 88, 89, 90, 92]
 ```
 
-2026-11-26 82 → 2026-12-04 90（+8）
+2026-11-26 82 → 2026-12-05 92（+10）
 
 
 ---

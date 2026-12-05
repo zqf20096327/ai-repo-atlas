@@ -1,6 +1,6 @@
 # ystemsrx/Qwen2-Boundless
 
-⭐ 293 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ystemsrx/Qwen2-Boundless) · [官网](https://huggingface.co/ystemsrx/Qwen2-Boundless) · 个人维护 · 中文 README
+⭐ 294 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ystemsrx/Qwen2-Boundless) · [官网](https://huggingface.co/ystemsrx/Qwen2-Boundless) · 个人维护 · 中文 README
 
 **面向中文对话研究的 Qwen2-1.5B 敏感话题微调模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ystemsrx/Qwen2-Boundless 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-04"]
-    y-axis "stars" 292 --> 294
-    line [293, 293]
+    x-axis ["2026-12-02", "2026-12-05"]
+    y-axis "stars" 292 --> 295
+    line [293, 294]
 ```
 
-2026-12-02 293 → 2026-12-04 293（+0）
+2026-12-02 293 → 2026-12-05 294（+1）
 
 
 ---

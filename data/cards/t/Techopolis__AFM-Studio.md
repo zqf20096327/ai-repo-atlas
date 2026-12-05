@@ -1,6 +1,6 @@
 # Techopolis/AFM-Studio
 
-⭐ 22 · Swift · 推送 2026-06-14 · [GitHub](https://github.com/Techopolis/AFM-Studio) · 个人维护
+⭐ 23 · Swift · 推送 2026-06-14 · [GitHub](https://github.com/Techopolis/AFM-Studio) · 个人维护
 
 **iOS/macOS 应用：试用、对比与基准测试 Apple Foundation Models 框架下的语言模型**
 
@@ -45,12 +45,12 @@ SwiftUI 编写的 Mac 与 iOS 双端应用，通过 Apple Foundation Models 框�
 ```mermaid
 xychart-beta
     title "Techopolis/AFM-Studio 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-11-29", "2026-12-04"]
-    y-axis "stars" 17 --> 23
-    line [18, 20, 21, 22, 22]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-29", "2026-12-05"]
+    y-axis "stars" 17 --> 24
+    line [18, 20, 21, 22, 23]
 ```
 
-2026-11-01 18 → 2026-12-04 22（+4）
+2026-11-02 18 → 2026-12-05 23（+5）
 
 
 ---

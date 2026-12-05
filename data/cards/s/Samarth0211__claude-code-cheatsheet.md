@@ -1,6 +1,6 @@
 # Samarth0211/claude-code-cheatsheet
 
-⭐ 34 · 推送 2026-03-28 · [GitHub](https://github.com/Samarth0211/claude-code-cheatsheet) · 个人维护
+⭐ 34 · 推送 2026-12-04 · [GitHub](https://github.com/Samarth0211/claude-code-cheatsheet) · [官网](https://clskillshub.com/prompts) · 个人维护
 
 **100 条改变 Claude 回应方式的提示词快捷指令速查表**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Samarth0211/claude-code-cheatsheet 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 32 --> 35
     line [34, 33, 34, 34]
 ```
 
-2026-11-01 34 → 2026-12-04 34（+0）
+2026-11-02 34 → 2026-12-05 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # realactivity/tula
 
-⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/realactivity/tula) · 组织维护
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/realactivity/tula) · 组织维护
 
 **自托管个人健康 AI 助手的 OpenClaw 技能层**
 
@@ -46,12 +46,12 @@ RealActivity 维护的开源（Apache-2.0）项目，基于 OpenClaw 构建：�
 ```mermaid
 xychart-beta
     title "realactivity/tula 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-12", "2026-12-04"]
-    y-axis "stars" 46 --> 51
-    line [47, 49, 50, 50]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-12-05"]
+    y-axis "stars" 46 --> 52
+    line [47, 49, 50, 51]
 ```
 
-2026-11-01 47 → 2026-12-04 50（+3）
+2026-11-02 47 → 2026-12-05 51（+4）
 
 
 ---

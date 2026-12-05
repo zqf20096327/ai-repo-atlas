@@ -1,6 +1,6 @@
 # Yehua-1145/phone-botagent
 
-⭐ 6 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Yehua-1145/phone-botagent) · [官网](https://yehua-1145.github.io/-QQbot-/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把闲置安卓手机变成可接入 QQ 的 AI 助手机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

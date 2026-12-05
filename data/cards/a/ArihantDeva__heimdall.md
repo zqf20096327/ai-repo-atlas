@@ -1,6 +1,6 @@
 # ArihantDeva/heimdall
 
-⭐ 144 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ArihantDeva/heimdall) · [官网](https://www.npmjs.com/package/@arihantdeva/heimdall) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编码代理提供跨仓库持久记忆与可验证检索**
 
@@ -11,7 +11,7 @@ Heimdall 是一个本地守护进程形式的代理记忆工具：用 tree-sitte
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

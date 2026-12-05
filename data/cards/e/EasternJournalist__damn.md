@@ -43,12 +43,12 @@ Linux shell 工具，按 Alt+D 快捷键将随意描述的指令交给 AI 模型
 ```mermaid
 xychart-beta
     title "EasternJournalist/damn 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-01 13 → 2026-12-04 13（+0）
+2026-11-02 13 → 2026-12-05 13（+0）
 
 
 ---

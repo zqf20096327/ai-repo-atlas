@@ -1,6 +1,6 @@
 # 1337hero/faster-chat
 
-⭐ 179 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/1337hero/faster-chat) · [官网](https://www.fasterchat.ai) · 个人维护
+⭐ 180 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/1337hero/faster-chat) · [官网](https://www.fasterchat.ai) · 个人维护
 
 **自托管隐私优先的多提供商 LLM 聊天界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1337hero/faster-chat 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-22", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 174 --> 180
-    line [175, 176, 177, 179, 179]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-22", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 174 --> 181
+    line [175, 176, 177, 179, 180]
 ```
 
-2026-11-01 175 → 2026-12-04 179（+4）
+2026-11-02 175 → 2026-12-05 180（+5）
 
 
 ---

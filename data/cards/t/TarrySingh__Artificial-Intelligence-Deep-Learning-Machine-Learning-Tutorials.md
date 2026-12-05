@@ -1,10 +1,10 @@
 # TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
 
-⭐ 4,037 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) · [官网](https://synapsa.realai.eu) · 组织维护
+⭐ 4,036 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) · [官网](https://synapsa.realai.eu) · 组织维护
 
-**免费实操 AI 课程库：在 Colab/Jupyter 上做中学**
+**免费动手式 AI 课程库，在云端/本地 notebook 中学习**
 
-原 2017-2025 教程已退役，现改为 Synapsa Commons 课程集：108 个可自动评分的 notebook 课程，覆盖 EU AI Act 合规证据、模型验证、预测性维护、文档抽取、检索与 RAG、agent 与 MCP、模拟人形机器人等，按 7 个 programme 与 11 个 track 组织。课程在 Colab/Kaggle/Binder/Codespaces/本地 Jupyter 打开，每个练习运行即自检，部分 C/C++ 练习需 make 与编译器。
+由构建 Synapsa 平台的团队维护的免费课程库，包含 112 节动手式 notebook 课程，覆盖 EU AI Act 合规证据、模型验证、预测性维护、文档提取、检索与 RAG、AI agent 与 MCP、模拟人形机器人等方向。每课内置自动批改的练习，可在 Colab、Kaggle、Binder、Codespaces 或本地 Jupyter 运行；8 节为 C/C++ 练习，需要 make 与编译器。旧版 2017-2025 教程已退役，完整评分与解答需报名 Synapsa 平台。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 108 个课程均通过 14 项质量门并独立评审
-- 每个 notebook 在 Colab、Kaggle、Binder、Codespaces 或本地 Jupyter 打开
-- 练习自动评分：运行即判对错并给出两级提示
-- 每周一/三/五更新新课程
+- 112 节课程，每课通过 QUALITY.md 的 14 项门槛并经独立评审
+- 练习自动批改：运行单元格即时检查并给出错误提示与两层提示
+- 可在 Colab/Kaggle/Binder/Codespaces/本地 Jupyter 五种环境打开
+- 入门 track 仅需笔记本 CPU 与 8 GiB 内存，无 GPU、无下载
 
 ## 适用场景
 
-- 零基础按入门路径逐步学 Python 与 AI
-- ML 工程师按 track 学 agent、RAG、推理系统与治理
-- 行业专家学 EU AI Act 合规、信贷风控等领域课程
+- 从零开始按路径系统学习 AI 与机器学习
+- 学习 EU AI Act 合规证据与模型验证流程
+- 动手构建检索、RAG、agent 与推理系统
+- 在行业领域（金融/工业/蛋白质组学）应用 AI 的课程学习
 
 ## 场景标签
 
-`教程课程` `RAG` · 领域:知识与检索
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: Synapsa Commons: learn AI by building it
 > L3:  Free, hands-on AI courses that run anywhere , from the team building Synapsa, an AI-native learning platform.
-> L52: **108 lessons, every one passing all 14 gates in `QUALITY.md` and independently reviewed.** 8 are compiled C or C++
+> L42: - **New to AI.** Begin with some Python and take these in order, each needing only the lessons before it: The 8 GB 
+> L52: **112 lessons, every one passing all 14 gates in `QUALITY.md` and independently reviewed.** 8 are compiled C or C++
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials 星数(近 15 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
     y-axis "stars" 4015 --> 4039
-    line [4019, 4017, 4026, 4025, 4026, 4027, 4028, 4027, 4028, 4027, 4029, 4031, 4033, 4037, 4037]
+    line [4019, 4017, 4026, 4025, 4026, 4027, 4028, 4027, 4028, 4027, 4029, 4031, 4033, 4037, 4036]
 ```
 
-2026-11-01 4,019 → 2026-12-04 4,037（+18）
+2026-11-02 4,019 → 2026-12-05 4,036（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1577c1b5ee6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `52a4539a6461` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Anri-Lombard/Deep-Learning-NYU
 
-⭐ 59 · Jupyter Notebook · NOASSERTION · 推送 2026-10-04 · [GitHub](https://github.com/Anri-Lombard/Deep-Learning-NYU) · 个人维护
+⭐ 59 · Jupyter Notebook · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Anri-Lombard/Deep-Learning-NYU) · 个人维护
 
 **NYU 深度学习课程（LeCun/Canziani）PyTorch 实践笔记与解答合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anri-Lombard/Deep-Learning-NYU 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-01 59 → 2026-12-04 59（+0）
+2026-11-02 59 → 2026-12-05 59（+0）
 
 
 ---

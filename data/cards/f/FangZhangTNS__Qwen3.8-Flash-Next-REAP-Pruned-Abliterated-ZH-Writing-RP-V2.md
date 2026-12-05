@@ -42,6 +42,18 @@
 > L9: 与 V1 专注 24G+8G 纯中文写作/RP 不同，**V2 中文轨**按 **写作（35%）> RP（30%）> 世界知识（20%）> 逻辑推理（15%）** 四维均衡校准（独立英文轨见 Qwen3.8-Flash-Next-R
 > L54: ## V2 中文轨模型仓库（四档 GGUF，魔搭国内优先 + Hugging Face 同步）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-04 5 → 2026-12-05 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `77c9405012d6` · [字段定义](../../DATASET.md)*

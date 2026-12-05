@@ -1,6 +1,6 @@
 # rockywuest/qdrant-mcp-pi5
 
-⭐ 15 · JavaScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/rockywuest/qdrant-mcp-pi5) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rockywuest/qdrant-mcp-pi5) · 个人维护
 
 **树莓派 5 上的 AI agent 本地语义记忆方案（Qdrant+MCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rockywuest/qdrant-mcp-pi5 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-12-05"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-01 15 → 2026-12-04 15（+0）
+2026-11-02 15 → 2026-12-05 15（+0）
 
 
 ---

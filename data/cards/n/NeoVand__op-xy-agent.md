@@ -1,6 +1,6 @@
 # NeoVand/op-xy-agent
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/NeoVand/op-xy-agent) · [官网](https://neovand.github.io/op-xy-agent/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/NeoVand/op-xy-agent) · [官网](https://neovand.github.io/op-xy-agent/) · 个人维护
 
 **给 OP-XY 用户：可玩的浏览器复刻加读手册、能编程真机的 AI agent**
 
@@ -48,13 +48,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeoVand/op-xy-agent 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-11", "2026-11-23", "2026-12-04"]
-    y-axis "stars" 5 --> 13
-    line [6, 7, 10, 11, 12, 12]
+    title "NeoVand/op-xy-agent 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-23", "2026-12-05"]
+    y-axis "stars" 6 --> 14
+    line [7, 10, 11, 12, 13]
 ```
 
-2026-10-30 6 → 2026-12-04 12（+6）
+2026-10-31 7 → 2026-12-05 13（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # sunsky007007-tech/sky-memo
 
-⭐ 104 · C · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/sunsky007007-tech/sky-memo) · 个人维护 · 中文 README
+⭐ 149 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sunsky007007-tech/sky-memo) · 个人维护 · 中文 README
 
 **ESP32-S3 墨水屏口袋语音记事本：录音转写并归类为日程/待办/笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -41,6 +41,18 @@
 > L4: transcript, gets classified into a calendar entry, a todo or a plain note, and
 > L12:                  +-> qwen3-asr-flash   ->  .txt        transcript
 > L13:                  +-> qwen3.7-plus      ->  .meta.json  structured fields
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sunsky007007-tech/sky-memo 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 100 --> 153
+    line [104, 149]
+```
+
+2026-12-04 104 → 2026-12-05 149（+45）
 
 
 ---

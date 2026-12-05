@@ -1,6 +1,6 @@
 # piepiaspace/effect-tavern
 
-⭐ 4 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/piepiaspace/effect-tavern) · [官网](https://tavern.piepia.space) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/piepiaspace/effect-tavern) · [官网](https://tavern.piepia.space) · 个人维护 · 中文 README
 
 **面向 AI 角色扮演与交互叙事的桌面/Android 应用与全栈宿主**
 
@@ -40,6 +40,18 @@ Effect Tavern 是面向 AI 角色扮演与交互式小说的应用与全栈运�
 > L9: 面向 AI 角色扮演与交互叙事的新一代应用与全栈宿主。
 > L22: - **确定性世界，纯粹叙事。** 代码掌控回合流转、带种子的掷骰、状态结算与剧情门控。正文只管写好故事，不再往小说里硬塞状态栏，也不靠正则脚本做手术。
 > L42: **2 · 启动并连接模型。** 打开应用（或运行 `tavern start`），在 **设置 → 模型提供商** 中配置端点与密钥。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "piepiaspace/effect-tavern 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-04 4 → 2026-12-05 4（+0）
 
 
 ---

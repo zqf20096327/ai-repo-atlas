@@ -1,6 +1,6 @@
 # Babyhamsta/Yoable
 
-⭐ 77 · C# · 推送 2026-03-17 · [GitHub](https://github.com/Babyhamsta/Yoable) · 个人维护 · 中文 README
+⭐ 79 · C# · 推送 2026-03-17 · [GitHub](https://github.com/Babyhamsta/Yoable) · 个人维护 · 中文 README
 
 **带 AI 自动标注的 YOLO 图像标注桌面工具**
 
@@ -46,12 +46,12 @@ C# 开源图像标注工具，面向制作 YOLO 数据集的用户：支持手�
 ```mermaid
 xychart-beta
     title "Babyhamsta/Yoable 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-05"]
     y-axis "stars" 76 --> 82
-    line [81, 79, 78, 77, 77]
+    line [81, 79, 78, 77, 79]
 ```
 
-2026-11-01 81 → 2026-12-04 77（-4）
+2026-11-02 81 → 2026-12-05 79（-2）
 
 
 ---

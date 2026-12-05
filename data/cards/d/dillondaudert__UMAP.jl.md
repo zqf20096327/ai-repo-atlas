@@ -1,6 +1,6 @@
 # dillondaudert/UMAP.jl
 
-⭐ 145 · Julia · MIT · 推送 2026-08-19 · [GitHub](https://github.com/dillondaudert/UMAP.jl) · 个人维护
+⭐ 144 · Julia · MIT · 推送 2026-08-19 · [GitHub](https://github.com/dillondaudert/UMAP.jl) · 个人维护
 
 **UMAP 降维算法的纯 Julia 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dillondaudert/UMAP.jl 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-04"]
-    y-axis "stars" 144 --> 146
-    line [145, 145]
+    x-axis ["2026-11-02", "2026-12-05"]
+    y-axis "stars" 143 --> 146
+    line [145, 144]
 ```
 
-2026-11-01 145 → 2026-12-04 145（+0）
+2026-11-02 145 → 2026-12-05 144（-1）
 
 
 ---

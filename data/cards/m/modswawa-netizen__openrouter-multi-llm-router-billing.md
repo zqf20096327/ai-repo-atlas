@@ -1,6 +1,6 @@
 # modswawa-netizen/openrouter-multi-llm-router-billing
 
-⭐ 122 · 推送 2026-11-06 · [GitHub](https://github.com/modswawa-netizen/openrouter-multi-llm-router-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 127 · 推送 2026-11-06 · [GitHub](https://github.com/modswawa-netizen/openrouter-multi-llm-router-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡的文章：解决 AI 网关充值风控问题**
 
@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "modswawa-netizen/openrouter-multi-llm-router-billing 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04"]
-    y-axis "stars" 0 --> 133
-    line [5, 26, 40, 45, 51, 50, 47, 55, 69, 91, 116, 118, 122]
+    title "modswawa-netizen/openrouter-multi-llm-router-billing 星数(近 14 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 0 --> 139
+    line [5, 26, 40, 45, 51, 50, 47, 55, 69, 91, 116, 118, 122, 127]
 ```
 
-2026-11-08 5 → 2026-12-04 122（+117）
+2026-11-08 5 → 2026-12-05 127（+122）
 
 
 ---

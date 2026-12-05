@@ -1,6 +1,6 @@
 # arco-design/arco-design-skill
 
-⭐ 75 · MIT · 推送 2026-06-03 · [GitHub](https://github.com/arco-design/arco-design-skill) · 组织维护 · 中文 README
+⭐ 77 · MIT · 推送 2026-06-03 · [GitHub](https://github.com/arco-design/arco-design-skill) · 组织维护 · 中文 README
 
 **面向 AI agent 的 Arco Design 组件库技能文件集**
 
@@ -46,12 +46,12 @@ Arco Design 官方发布的 AI Skills 仓库：为 @arco-design/web-react（70 �
 ```mermaid
 xychart-beta
     title "arco-design/arco-design-skill 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-03", "2026-12-04"]
-    y-axis "stars" 71 --> 76
-    line [73, 72, 73, 74, 75, 75]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-03", "2026-12-05"]
+    y-axis "stars" 71 --> 78
+    line [73, 72, 73, 74, 75, 77]
 ```
 
-2026-11-01 73 → 2026-12-04 75（+2）
+2026-11-02 73 → 2026-12-05 77（+4）
 
 
 ---

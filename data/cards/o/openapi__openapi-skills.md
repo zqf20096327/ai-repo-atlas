@@ -1,6 +1,6 @@
 # openapi/openapi-skills
 
-⭐ 16 · Shell · MIT · 推送 2026-09-15 · [GitHub](https://github.com/openapi/openapi-skills) · [官网](https://openapi.com) · 组织维护
+⭐ 17 · Shell · MIT · 推送 2026-09-15 · [GitHub](https://github.com/openapi/openapi-skills) · [官网](https://openapi.com) · 组织维护
 
 **Openapi API 市场的 agent 技能集：公司数据/KYC/电子签等 12 个领域**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openapi/openapi-skills 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-12-04"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-02", "2026-11-12", "2026-12-05"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-01 15 → 2026-12-04 16（+1）
+2026-11-02 15 → 2026-12-05 17（+2）
 
 
 ---

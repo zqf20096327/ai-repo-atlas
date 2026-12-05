@@ -1,6 +1,6 @@
 # WaterGodFurina/Astrbot-golang
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/WaterGodFurina/Astrbot-golang) · 个人维护 · 中文 README
+⭐ 18 · Go · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/WaterGodFurina/Astrbot-golang) · 个人维护 · 中文 README
 
 **AstrBot 的 Go 移植版：多平台聊天机器人框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "WaterGodFurina/Astrbot-golang 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-04"]
-    y-axis "stars" 14 --> 18
-    line [16, 15, 16, 17]
+    title "WaterGodFurina/Astrbot-golang 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
+    y-axis "stars" 14 --> 19
+    line [16, 15, 16, 17, 18]
 ```
 
-2026-11-01 16 → 2026-12-04 17（+1）
+2026-11-02 16 → 2026-12-05 18（+2）
 
 
 ---

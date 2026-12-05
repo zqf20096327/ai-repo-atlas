@@ -44,13 +44,13 @@ Multi-Agent Quest（Agent Bar v2）是面向 Google Cloud 的多智能体运行�
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/agentsmithy 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04"]
+    title "GoogleCloudPlatform/agentsmithy 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
     y-axis "stars" 122 --> 125
-    line [123, 124, 123, 124, 124]
+    line [124, 123, 124, 124]
 ```
 
-2026-11-01 123 → 2026-12-04 124（+1）
+2026-11-02 124 → 2026-12-05 124（+0）
 
 
 ---

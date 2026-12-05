@@ -1,6 +1,6 @@
 # inklingfree/inkling
 
-⭐ 17 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/inklingfree/inkling) · [官网](https://inkling.free) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/inklingfree/inkling) · [官网](https://inkling.free) · 个人维护
 
 **自托管的 WhatsApp 个人 AI 助理，代管邮件/日历/事务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inklingfree/inkling 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-04"]
-    y-axis "stars" 13 --> 18
-    line [15, 14, 15, 16, 17, 17]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-05"]
+    y-axis "stars" 13 --> 19
+    line [15, 14, 15, 16, 17, 18]
 ```
 
-2026-11-01 15 → 2026-12-04 17（+2）
+2026-11-02 15 → 2026-12-05 18（+3）
 
 
 ---

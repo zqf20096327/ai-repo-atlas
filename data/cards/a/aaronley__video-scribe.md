@@ -1,6 +1,6 @@
 # aaronley/video-scribe
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/aaronley/video-scribe) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/aaronley/video-scribe) · 个人维护 · 中文 README
 
 **把屏幕录像和文档照片提取为结构化文档的 Python 工具**
 
@@ -39,6 +39,18 @@ Video-Scribe 从任意时长的屏幕录像（MP4/MKV/MOV/WebM）、有序照片
 
 > L13: **Video-Scribe** turns screen recordings of any length (MP4 / MKV / MOV / WebM), ordered photo or screenshot sets (
 > L19: - **Zero-Tutorial Web Studio v3 (`video-scribe-studio` / `video-scribe ui`)** — 3-step visual workflow with **17 bu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aaronley/video-scribe 星数(近 2 点)"
+    x-axis ["2026-12-04", "2026-12-05"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-04 3 → 2026-12-05 3（+0）
 
 
 ---
