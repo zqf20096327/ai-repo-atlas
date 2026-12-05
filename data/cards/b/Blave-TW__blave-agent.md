@@ -2,43 +2,45 @@
 
 ⭐ 391 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Blave-TW/blave-agent) · [官网](https://blave.org) · 组织维护 · 中文 README
 
-**让 Claude Code/Codex 把交易想法变成回测并实盘的量化桌面工作台**
+**面向交易者的量化桌面工作区：用 Claude Code/Codex 把交易想法变成回测策略并实盘运行**
 
-基于 Electron 的 macOS/Windows 桌面量化工作台：用户用自然语言描述交易想法，由 Claude Code、Codex、DeepSeek key 或 Blave AI 生成策略代码，在应用内完成回测、参数扫描、过拟合检验（MCPT p-value、参数平台、walk-forward）并接入交易所实盘/模拟盘。默认按真实费率计算并告警零费率回测；资金分配与恢复交易仅由用户操作，agent 只能停止。提供安装包下载与源码构建两条路径，云托管为付费服务。
+基于 Electron 的 macOS/Windows 桌面应用，将策略构建、回测、参数扫描与实盘交易集中在同一工作区，由 Claude Code、Codex、DeepSeek key 或 Blave AI 生成与执行策略。内置过拟合检测（MCPT p-value、参数平台、walk-forward）、默认计入手续费、模拟交易，并接入 Binance、OKX、Bybit 等交易所及台湾指数期货券商；资金分配与恢复交易仅限用户操作，订单经交易所校验并写入审计日志。提供付费云端运行方案与 Telegram 交互。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 回测内置过拟合检验：MCPT p-value、参数平台、walk-forward
-- 接入 Binance、OKX、Bybit、BingX、Bitget 等交易所及台湾股指期货（群益/永丰/統一）
-- 支持模拟盘（paper trading），无需 API key
-- 每笔订单与交易所核对并记录到 state/audit.jsonl
+- 策略回测、参数扫描、版本管理与实盘交易集中在一个应用
+- 过拟合检测：MCPT p-value、参数平台、walk-forward
+- 自动交易接入 Binance、OKX、Bybit、BingX、Gate.io、Bitget 等及台湾期货券商
+- AI 可选 Claude Code、Codex、DeepSeek key 或 Blave AI；支持网页读取生成回测想法
 
 ## 适用场景
 
-- 把一段均线交叉策略想法直接变成可回测的代码并查看结果
-- 用参数扫描和 walk-forward 检验策略是否过拟合
-- 策略回测通过后接入交易所做模拟盘或实盘
-- 电脑关机时用付费云托管让策略继续运行
+- 把一段交易想法描述成可回测的策略并检查过拟合
+- 接入加密货币交易所或台湾期货做自动交易
+- 先用模拟交易（无需 API key）验证策略
+- 关闭电脑后在云端继续运行策略并通过 Telegram 交互
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L3: **Turn Trading Ideas Into Quant Strategies with AI**
 > L4: Build, backtest and trade strategies live with Claude Code or Codex. Free and open source.
+> L18: - **All your strategies in one app.** Backtest, trades, parameter scan and saved versions for each.
 > L24: - **Pick your AI.** Claude Code, Codex, a DeepSeek key, or Blave AI.
 
 ## 星数曲线
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5a8b87ad81d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `03e7e6cc66ac` · [字段定义](../../DATASET.md)*

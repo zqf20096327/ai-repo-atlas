@@ -2,9 +2,9 @@
 
 ⭐ 269 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/facebookresearch/swe-sweep) · [官网](https://swesweep.com) · 组织维护
 
-**评测 LM agent 在真实仓库中发现并修复 bug 能力的基准**
+**评测 LM 在真实仓库中发现并修复 bug 数量的基准**
 
-SWE-sweep 是 Meta 研究团队发布的基准，考察语言模型 agent 在不给任何 bug 类型或位置提示的前提下，能在真实大型代码库中发现并修复多少 bug。本仓库是 harbor 框架之上的轻量封装：固定一个兼容版 Harbor 修订版，提供 uv/pip 安装、sweep infra doctor 环境自检、单任务评测命令与独立的 verifier 环境评分流程，最终按各任务解决 bug 数的微平均计算总分。评分公式、评测伪代码与引用信息均在 README 中给出。
+由 Meta 开源的研究者向基准框架：给定真实代码仓库，agent 在无任何 bug 类型或位置提示的条件下，自主发现并修复尽可能多的 bug。本仓库是 harbor 框架之上的薄封装，提供任务定义、补丁应用 agent 与独立 verifier 环境评测流程，最终得分按各任务 bug 数加权为微平均。支持 uv/pip 安装，含测试与 lint 钩子，评测结果写入 jobs/ 目录，提供 sweep eval/info 等 CLI 命令与论文引用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SWE-sweep 是 Meta 研究团队发布的基准，考察语言模型 agent 在不
 
 ## 能力要点
 
-- 给定真实仓库，agent 无提示自主发现并修复 bug
-- 基于 harbor 框架，使用独立 verifier 环境验证提交补丁
-- 总分按各任务 bug 解决数的微平均（加权平均）计算
-- 提供 sweep eval/info 命令与任务级评测结果汇总
+- agent 在真实仓库中无提示地发现并修复多个 bug
+- 独立的 verifier 环境对提交补丁做评测
+- 最终分数为按任务 bug 数加权的微平均
+- 提供 sweep infra doctor 环境自检与 CLI 汇总工具
 
 ## 适用场景
 
-- 评测我的 agent 在真实代码库中找修 bug 的能力
-- 复现论文基准结果并按任务查看得分明细
-- 为仓库维护者提供统一的基准提交与评分格式
+- 评测 agent 在大型代码库中的自主查修 bug 能力
+- 对比不同模型或 agent 提交的补丁质量
+- 为 LLM 软件工程能力研究提供可复现基准
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ SWE-sweep 是 Meta 研究团队发布的基准，考察语言模型 agent 在不
 ## 证据(README 行号)
 
 > L5: Given a real repository, an agent must discover & repair as many bugs as they can.
-> L22: > * **Final score**: We build a micro-average of the bugs resolved (equivalent to a weighted average of the
+> L16: > The code in this repo is only a thin wrapper around harbor, however see the warning below regarding harbor versio
+> L79: The command runs the corresponding Harbor task with a small patch-applying agent. Harbor
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b95d292802cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `86a575e37a27` · [字段定义](../../DATASET.md)*

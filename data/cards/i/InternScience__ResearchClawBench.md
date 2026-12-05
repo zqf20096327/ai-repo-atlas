@@ -2,9 +2,9 @@
 
 ⭐ 285 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/InternScience/ResearchClawBench) · [官网](https://internscience.github.io/ResearchClawBench-Home/) · 组织维护
 
-**评测 AI 编码 agent 能否独立完成科研并对照人类论文打分的基准**
+**评测 AI agent 能否独立完成科学研究的基准（40 任务）**
 
-ResearchClawBench 是一个两阶段基准：40 个来自已发表论文、覆盖 10 个学科的真实科研任务，AI agent 在给定科研工作区中自主探索数据、写代码、产出研究报告；第二阶段由 LLM 评委按专家编制的加权 checklist（含文本与图像双模态条目）对照原论文逐项打分，50 分以上表示复现原文，70 分以上表示超越原文。内置支持 Claude Code、Codex CLI、OpenClaw、ResearchClaw 等多种 agent，可一行接入自定义 agent；UI 为 Flask + 原生 JS 的轻量实现，支持实时流式查看 agent 运行，结果发布于公开排行榜。
+ResearchClawBench 是一个评测 AI coding agent 自主科研能力的基准：从 10 个学科的已发表论文中构建 40 个任务，每个任务提供含原始数据的工作区与专家设计的评分量表（rubric/checklist）。流程分两阶段：agent 在沙盒工作区内自主探索数据、写代码、产出研究报告；随后由 LLM 评审对照原论文按文本与图像双模式逐项打分，50 分为复现原论文、70 分以上为超越。内置 Claude Code、Codex CLI、OpenClaw、ResearchClaw 等多个 agent 支持，并提供 Flask + vanilla JS 的实时流式界面与排行榜。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ResearchClawBench 是一个两阶段基准：40 个来自已发表论文、覆�
 
 ## 能力要点
 
-- 40 个真实科研任务覆盖 10 个学科，数据集由领域专家从已发表论文整理
-- 两阶段流水线：自主科研 + 同行评审式 LLM 评分（文本+图像双模态 checklist）
-- Agent 无关设计，内置 Claude Code、Codex CLI、OpenClaw、ResearchClaw 等，可一行接入自定义 agent
-- 提供 rcB-eval 命令行评测工作流与 Hugging Face 数据集镜像及任务下载脚本
+- 40 个来自已发表论文的真实科研任务，覆盖 10 个学科
+- 两阶段流水线：自主研究 + 同行评审式 LLM 评分
+- 细粒度评分量表，含文本与图像（多模态）两类判据
+- 内置 Claude Code、Codex CLI、OpenClaw 等多种 agent，支持一行接入自定义 agent
 
 ## 适用场景
 
-- 测试自己的科研 agent 能否独立复现并超越已发表论文结果
-- 在统一工作流下横向评测不同 LLM/agent 的自主科研能力
-- 为 AI4Science 研究获取带专家标注 rubric 的科研任务数据集
+- 测试自己的科研 agent 在真实论文任务上的复现与超越能力
+- 以统一工作流对比不同 LLM 在同一科研任务下的表现
+- 获取各 agent 的排行榜分数、运行时间与成本估计
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ ResearchClawBench 是一个两阶段基准：40 个来自已发表论文、覆�
 ## 证据(README 行号)
 
 > L18: ResearchClawBench is a benchmark that measures whether AI coding agents can **independently conduct scientific rese
-> L46: - **Fine-grained, multimodal scoring.** A weighted rubric (checklist) with text and image criteria, judged by an LL
+> L29:  🤖 Multi-Agent Support Claude Code, Codex CLI, OpenClaw, ResearchClaw, ... & custom agents
 > L47: - **Agent-agnostic.** Ships with built-in support for Claude Code, Codex CLI, ARIS Codex, OpenClaw, Nanobot, EvoSci
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `7bf15a8d1c4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a349faa1b47b` · [字段定义](../../DATASET.md)*

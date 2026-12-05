@@ -2,15 +2,15 @@
 
 ⭐ 268 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/apissaj/humanizer-id) · 个人维护
 
-**面向 AI 代理的印尼语学术文本编辑规则集与审计 CLI**
+**面向 AI agent 的印尼语学术文本编辑规则库**
 
-以 SKILL.md 形式提供给 AI 代理读取的印尼语学术/专业文本编辑规则书：主规则加载后按需加载 14 个子规则集，共 790 条带出处的规范性条目，用于清理翻译腔、名词化堆叠、轻动词、AI 常见文本模式等。规则源自印尼官方语言教材与词典并标注页码，含 Delivery Gate 报告机制；另附无外部依赖的确定性审计 CLI 与 JSON 数据集。声明不用于绕过 AI 检测。安装方式包括 PyPI 包、skills.sh、代理安装器与手动复制。
+供 AI agent 每次编辑会话读取的印尼语学术与专业文本编辑规则集：包含 790 条带官方文献页码出处的规范性规则，按 1 个父级 SKILL.md 加 14 个子技能（五个层级、九个领域）分层加载以节省上下文。规则针对机器翻译腔、嵌套名词化、轻动词、句子碎片化等 LLM 输出特征，提供 During（边写边改）与 After（事后编号审计）两种模式，附带基于 Python 标准库的确定性审计 CLI。声明不含数据造假，且明确不是 AI 检测器绕过工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 790 条规则均标注官方文档出处与页码，按需分层加载节省上下文
-- 确定性审计 CLI（纯 Python 标准库），输出带 HIGH/MEDIUM/LOW 优先级的编号发现清单
-- 支持 During/After 两种工作模式与 Patch-Only 省 token 输出模式
-- 内置 18 个高校论文格式 preset 与开放 JSON 数据集
+- 790 条规则均标注官方文档出处与页码
+- 父级+14 个子技能按需分层加载，节省 agent 上下文
+- 纯标准库的确定性审计 CLI，输出编号审计报告
+- 提供 18 个高校论文格式的预设（ui/itb/ugm 等）
 
 ## 适用场景
 
-- 让我写印尼语论文初稿后按学校 preset 清理 AI 痕迹
-- 对已有印尼语文本做编号审计并选择性执行修改
-- 把规则集安装进 Claude Code 等 AI 编码代理持续使用
+- 用 Claude Code 等 coding agent 编辑印尼语论文初稿
+- 对已有印尼语稿件做编号审计后再逐条确认修改
+- 按所在高校的论文格式规范（如 UGM/ITB 预设）修改毕业论文
+- 将 PROMPT.md 粘贴到 ChatGPT/Claude 自定义指令中编辑文本
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`提示工程` `AI 写作` `编码 Agent` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Panduan penyuntingan bahasa Indonesia akademik & profesional untuk agen AI**
 > L17: **Humanizer ID** adalah buku aturan yang dibaca agen AI setiap sesi penyuntingan naskah Indonesia. Ia membersihkan 
-> L42: ## Arsitektur Skill
+> L44: Sejak v2.1.0 panduan editorial dipecah agar hemat konteks agen: induk dimuat dulu, sub-kaidah hanya yang relevan de
+> L119: Bila paket Python sudah terpasang, satu perintah memasang skill ke semua agen AI terdeteksi (Hermes Agent, Claude 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ec336a872679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ef610278ae60` · [字段定义](../../DATASET.md)*

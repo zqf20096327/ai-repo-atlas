@@ -2,9 +2,9 @@
 
 ⭐ 263 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tomlin7/Morsel) · [官网](https://morsel.tomlin7.com) · 个人维护
 
-**面向开发者的开源桌面代码编辑器（前身为 Biscuit）**
+**面向开发者的多平台开源代码编辑器（前身为 Biscuit）**
 
-Morsel（前称 Biscuit）是一个以 monorepo 形式组织的代码编辑器项目：主桌面编辑器基于 Tauri 2 (Rust) + React 19 + Monaco，另含 GPU 加速编辑器包 GPUIX、Next.js 文档站点，以及 Python + Tkinter 编写的 Biscuit v1 遗留版本。官方在每次 tagged release 生成 Windows (.exe/.msi)、macOS (.dmg，含 Apple Silicon 与 Intel universal binary)、Linux (.AppImage/.deb) 多平台二进制；从源码构建需要 Bun 与 Rust stable 工具链。仓库主题标签含 agents、copilot、ai、lsp、debugger、extensions。MIT 许可。
+Morsel 是一个以 monorepo 形式组织的代码编辑器项目：主桌面编辑器基于 Tauri 2 (Rust) + React 19 + Monaco，另含基于 Rust + GPUI 的 GPU 加速原生编辑器、Next.js 文档站点，以及 Python + Tkinter 的 Biscuit v1 遗留版本。官方在每次 tagged release 生成 Windows (.exe/.msi)、macOS (.dmg)、Linux (.AppImage/.deb) 多平台二进制，也可通过 Bun + Rust 工具链从源码构建。仓库主题标签包含 ai、copilot、cursor、lsp 等。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Morsel（前称 Biscuit）是一个以 monorepo 形式组织的代码编辑器�
 
 ## 能力要点
 
-- Tauri 2 (Rust) + React 19 + Monaco 桌面编辑器主包
-- 每次 tagged release 生成 Windows/macOS/Linux 多平台安装包
-- 包含 GPU 加速编辑器包 GPUIX 与 Biscuit v1 遗留代码
-- 支持源码构建（Bun + Rust 工具链）
+- 双编辑器实现：Tauri 2 (Rust)+React 19+Monaco 与 Rust+GPUI GPU 加速原生编辑器
+- 每次 tagged release 生成 Windows/macOS/Linux 多平台官方二进制
+- 含 Biscuit v1 遗留版本（Python + Tkinter，2000+ commits）
+- 主题标签含 ai、copilot、cursor、lsp
 
 ## 适用场景
 
-- 下载多平台安装包作为桌面代码编辑器使用
-- 从源码克隆并构建参与编辑器开发
-- 查看 Biscuit v1 遗留版本代码
+- 在 Windows/macOS/Linux 桌面环境使用开源代码编辑器
+- 从源码构建并参与编辑器开发贡献
 
 ## 场景标签
 
- · 领域:开发者工具/编辑器
+ · 领域:开发者工具/代码编辑器
 
 ## 证据(README 行号)
 
+> L3: A code editor that respects your taste *(previously known as Biscuit).*
 > L30: |`tauri/`|Primary desktop code editor|Tauri 2 (Rust) + React 19 + Monaco|
-> L41: |**Windows**|`.exe` / `.msi`|64-bit standalone installer and MSI package|
+> L31: |`gpui/`|GPU-accelerated native code editor|Rust + GPUI|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d798bf6dafd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ffdacd698a26` · [字段定义](../../DATASET.md)*

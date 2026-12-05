@@ -2,9 +2,9 @@
 
 ⭐ 291 · Java · 推送 2026-12-01 · [GitHub](https://github.com/OWWZO/cute-agent) · 个人维护 · 中文 README
 
-**面向全网研究与数据分析的多智能体云端工作台**
+**云端全网研究与数据分析智能体：跨平台采集、核验并交付报告**
 
-以 Java（Spring AI）为运行时、Python 为工具层、React 为工作台的三服务架构智能体应用：并行调度多个 Agent 采集 Reddit、X、YouTube、BiliBili、小红书等平台内容，结合多模态 RAG 私有知识库与 NL2SQL 问数，经 E2B 沙箱执行代码分析，最终以 GenUI 画布及 PDF/Word/PPT/HTML 报告交付。提供长期记忆、上下文压缩、Human-in-the-loop 审批与 MCP 工具发现机制。部署需 JDK 21、Maven、Node.js 20+、Python 3.11+ 与 MySQL 8，支持自定义 OpenAI-compatible LLM API。
+基于 Java 21 + Spring AI、Python 工具运行时与 React 工作台的多服务智能体系统。调度多个 Agent 并行采集公开网页、Reddit、X、YouTube、BiliBili、小红书、雪球等渠道内容，经交叉权重评分过滤噪音；通过多模态 RAG 解析用户私有 PDF/Word/PPT/图片纳入同一证据链；结合 E2B 沙箱执行代码完成数据分析，以 GenUI 画布与 PDF/Word/PPT/HTML 多格式报告交付，并沉淀长期记忆。部署需自建 MySQL、Python 运行时并配置 OpenAI-compatible LLM API。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 Agent 协作：同步/异步子 Agent、任务控制与上下文隔离
-- 可溯源多模态 RAG：文本/图片向量加 BM25，命中片段可追溯
-- CodeAct 数据分析 Agent 与 E2B 沙箱代码执行
-- GenUI 交互画布与多格式文档生成，支持主题模板导入
+- 调度多个智能体并行采集 Reddit/X/YouTube/BiliBili/小红书等多平台内容并交叉评分
+- 可溯源多模态 RAG：私有文档入库解析、OCR、向量与 BM25 检索，命中片段可追溯
+- E2B 沙箱内 CodeAct 数据分析循环与 Text2SQL 问数
+- 同步/异步子 Agent 协作、MCP 工具延迟加载、计划审批等人机协作节点
 
 ## 适用场景
 
-- 跨平台调研某话题在 Reddit、X、小红书上的真实讨论与舆论
-- 上传私有 PDF/Word 文档与公网情报交叉做事实核查
-- 用自然语言问数据库并生成可视化分析报告
-- 会议或出行前聚合目标人物/目的地的全网动态
+- 在行业会议前聚合目标嘉宾的全平台公开动态
+- 多信源交叉核实做热点舆情事件分析
+- 拉取实时数据做工具横向评测与竞品研究
+- 对业务数据库自然语言问数并生成分析报告
 
 ## 场景标签
 
-`多智能体` `RAG` `数据分析` · 领域:Agent 开发
+`多智能体` `RAG` `数据分析` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  一个面向全网研究与复杂数据分析的云端智能体，能在公开网络、YouTube、BiliBili、X、小红书、Hacker News上研究任何主题
+> L36: - **全域采集**：调度多个智能体并行采集网页信息、Reddit 社区讨论、X 平台动态、YouTube 字幕内容、小红书互动数据，以及由真实资金与内幕信息定价的 Polymarket 预测赔率。
 > L312: Cute 把实时 Agent 编排和重型工具执行拆开：Java 负责运行时、策略、会话、HITL 和执行账本；Python 负责搜索、RAG、数据处理、文档生成和代码沙箱；React 负责流式工作台、产物预览和 GenUI 渲染
-> L214: 仓库内置 `evals/agent` 评测侧车，支持同一题目集分别运行 Cute Agent 与 Codex CLI，
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `fdc24f22bfba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e8caee70e045` · [字段定义](../../DATASET.md)*

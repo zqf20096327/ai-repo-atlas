@@ -1,10 +1,10 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 365 · Kotlin · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 组织维护
+⭐ 365 · Kotlin · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
-**安卓手机上离线运行的节点式扩散模型图像/视频生成应用**
+**在 Android 手机 NPU 上以节点图运行图像/视频扩散模型**
 
-面向 Android 的本地扩散模型生成应用，以类 ComfyUI 的节点图组织图像与视频生成流程，支持文生图、图生图、局部重绘、外扩、ControlNet、LoRA、IP-Adapter 等，主要在骁龙 Hexagon NPU 上运行 20 余个模型（SD1.5、SDXL、FLUX、Wan 2.2 视频等），模型不经 APK 打包而按需下载。完全离线，无服务器与账号；构建需 JDK 17、Android SDK 35，NPU 后端为仓库外原生二进制，许可证为 CC BY-NC 4.0。
+面向 Android 手机的 ComfyUI 风格节点图应用，支持约 56 个文生图与视频扩散模型（SD1.5、SDXL、FLUX 系列、Z-Image、Qwen Image、Wan 2.2 视频等），在骁龙 Hexagon NPU 上离线运行，无需服务器或账号。内置 inpaint/outpaint、ControlNet、LoRA、IP-Adapter、ADetailer 等工具，可直接导入 CivitAI/Hugging Face 的 safetensors/GGUF 微调模型，并提供兼容 AUTOMATIC1111 /sdapi/v1 的本地 API。要求 Android 12 及以上且为骁龙芯片；非骁龙设备仅支持导入的 SDXL MNN 或 SD1.5 CPU 模型。以 APK 分发，许可证为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 类 ComfyUI 触屏节点图，结果可重新展开为生成流程
-- Wan 2.2 14B 通过从存储流式加载双专家运行于 12 GB 内存手机
-- CivitAI/Hugging Face 的 .safetensors/GGUF 微调可直接导入无需转换
+- ComfyUI 风格触控节点图，含一步 Default 视图
+- Wan 2.2 14B 通过双专家从存储流式加载，跑在 12 GB 手机上
+- 对 stable-diffusion.cpp 与 ggml Hexagon 后端的 85 个补丁公开在 backend-patches/
 - 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img
 
 ## 适用场景
 
-- 在安卓手机上完全离线生成图像与短视频
-- 触屏编排节点式扩散模型工作流
-- 直接运行自己的 CivitAI 微调模型与 LoRA
+- 在手机上离线生成图像和短视频
+- 用节点图编排 inpaint、ControlNet、LoRA 等工作流
+- 把手机当作其他应用的本地图像生成后端
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **ComfyUI-style image and video generation on an Android phone, running on the Snapdragon NPU.**
-> L5: touch. No server, no account, no cloud.
 > L23: - **A real node graph, made for fingers**: ComfyUI's nodes and wires, with a one-step Default view when you just
+> L68: Android 12 or newer and a Snapdragon with a Hexagon NPU. Models are not in the APK: each one downloads when you
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `645e0180b018` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a0ed79adfb0f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 552 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tugcantopaloglu/godot-mcp) · 个人维护
 
-**让 AI 助手全面控制 Godot 引擎的 MCP 服务器**
+**给 AI 助手全权控制 Godot 4.x 引擎的 MCP 服务器**
 
-一个 Model Context Protocol 服务器，向 AI 助手暴露 159 个工具，覆盖 Godot 4.x 的场景操作、运行时代码执行（game_eval 支持 await）、节点属性/信号读写、动画、物理、音频、网络、2D/3D 渲染与文件 I/O 等；支持 GDScript 语法/类型校验和 .NET/C# 项目脚手架与脚本生成。由原 godot-mcp（20 个工具）扩展而来，要求 Godot 4.4+，测试于 Godot 4.7。提供无头场景操作与无头导出构建（可接 CI/CD）。
+一个 Model Context Protocol 服务器，为 AI 助手提供对 Godot 4.x 引擎的 162 个工具，覆盖场景读写、运行时代码执行、节点属性/信号操作、动画、物理、音频、网络、3D/2D 渲染与项目创建等。在原版 20 工具的 godot-mcp 基础上扩展而来，支持 GDScript 与 C#/.NET 项目脚手架和脚本生成，提供 GDScript 无头诊断校验、GUT/gdUnit4 测试运行、调试输出分页读取，以及 compact 工具模式以减少客户端上下文占用。要求 Godot 4.4+，经 Godot 4.7 测试。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 159 个工具覆盖引擎运行时与无头操作两类路径
-- game_eval 在运行中的游戏里执行任意 GDScript 并返回值
-- validate_script/validate_scripts 无头校验 GDScript 语法与类型错误
-- create_project 支持 dotnet:true 生成 .NET/C# 项目脚手架
+- 162 个工具覆盖 Godot 引擎网络、渲染、UI、音频、动画、物理、场景与项目管理
+- 运行时执行任意 GDScript（game_eval，支持 await 与暂停状态下运行）
+- 无头 GDScript 语法/类型校验与 GUT、gdUnit4 测试套件运行
+- compact 工具模式将上下文占用从约 20,000 tokens 降至约 150 tokens
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等 AI 助手直接操作 Godot 工程与场景
-- AI 代理在运行中的游戏里读写节点属性、连接信号、模拟输入做测试
-- 无头批校验 git 变更的 GDScript 文件
-- 无头触发项目导出构建并接入 CI/CD
+- 让 AI 助手在会话中直接创建和修改 Godot 场景、项目设置与脚本
+- AI 驱动的游戏调试：读取运行中游戏的错误、日志与性能数据
+- 为 Godot .NET/C# 项目生成脚本并批量校验语法类型错误
+- 无头批量修改 .tscn 场景文件与 .tres 资源，适合 CI/CD 导出
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+ · 领域:游戏开发/开发工具
 
 ## 证据(README 行号)
 
 > L7: A comprehensive Model Context Protocol (MCP) server that gives AI assistants **full control** over the Godot game en
 > L13: The original godot-mcp provided 20 tools for basic project management and scene creation. This fork extends it to *
-> L29: - **Correctness and robustness fixes** across the headless scene operations and the runtime interaction server (res
+> L42: - **.NET / C# support** - Scaffold C# projects and generate C# scripts (`create_project` with `dotnet: true`, `crea
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `04adbd72fab4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0645a1abf137` · [字段定义](../../DATASET.md)*

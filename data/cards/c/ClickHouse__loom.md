@@ -1,10 +1,10 @@
 # ClickHouse/loom
 
-⭐ 278 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护
+⭐ 278 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ClickHouse/loom) · [官网](https://loom.clickhouse.com/docs) · 组织维护 · 中文 README
 
-**自托管的 AI agent 共享长期记忆与代码索引服务**
+**为 AI agent 提供共享长期记忆、文档检索与代码索引的 MCP 服务器**
 
-开源自托管的 MCP 服务器，为 AI agent 提供跨会话共享的长期记忆：一个 agent 学到的内容可被其他 agent 或工具检索。记忆关联到具体文件与代码符号，并在 agent 读取或编辑时浮现；还提供带引用的文档搜索（RAG）与仓库代码索引（定义/调用者/变更影响）。通过 MCP、HTTP、Python/TypeScript SDK 接入，数据存于 ClickHouse，支持 Docker 安装脚本或 Helm 部署，带命名空间、角色与 token 的多用户模式及仪表盘。默认本地嵌入模型、无 key 也可运行结构化功能。
+自托管的 MCP 服务器，为 coding agent 提供跨会话共享长期记忆：记忆指向代码文件与符号，agent 读取或编辑相关代码时自动浮现；附带文档检索（RAG，支持 PDF/docx/pptx）、仓库代码索引（定义/调用者/变更影响查询）与多 agent 共享上下文（任务收件箱、命名空间、角色令牌）。数据存储于 ClickHouse，可选 Postgres；提供 Docker 安装脚本、Helm chart 及 Python/TypeScript SDK，默认安装无需 API key 即可启动。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 跨 agent 共享长期记忆，关联文件与符号并随重构跟踪
-- 代码索引支持查询定义、调用者与变更影响
-- 带文档/修订/行级引用的文档搜索（支持 PDF、docx、pptx）
-- 命名空间、角色与 token 的多用户模式，可回滚到任意时间点
+- 记忆与代码符号关联，重构后跟随并变更告警
+- 带引文来源的文档检索（RAG），支持 PDF/docx/pptx
+- 多用户模式：命名空间、角色令牌与访问控制
+- Python/TypeScript SDK、MCP server 及 Claude Code/Codex 插件
 
 ## 适用场景
 
-- 为 Claude Code/Codex/Cursor 等 coding agent 提供跨会话记忆
-- 团队部署多用户 MCP 记忆服务器，按命名空间隔离
-- 为仓库建立代码索引供 agent 查询定义与调用者
-- 将运行手册与经验转为有来源支撑的知识库
+- 让多个 coding agent 在会话间共享决策与经验教训
+- 为多用户团队部署带权限控制的 MCP 记忆服务
+- agent 编辑代码时自动获取相关记忆上下文
+- 为 runbook 与经验文档构建带来源的问答检索
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` `RAG` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L26: Loom is an open-source, self-hosted MCP server that gives your agents long-term, shared
 > L31: Agents connect through MCP, HTTP, Python or TypeScript. Self-host with Docker or
-> L48: - **A multi-user MCP memory server** with namespaces, roles and tokens.
+> L52: - **A code index of your repositories** that coding agents query for definitions,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `0e1ea68e3aba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0b2cb3129235` · [字段定义](../../DATASET.md)*

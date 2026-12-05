@@ -2,9 +2,9 @@
 
 ⭐ 363 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dzianisv/opencode-mobile) · [官网](https://agentlabs.cc/opencode) · 组织维护
 
-**Android 手机客户端：远程操作自托管 opencode 编码 agent**
+**自托管 opencode 编码 agent 的开源安卓客户端，手机上运行 AI 编码会话**
 
-面向已自托管 opencode 服务器的开发者的 Android 客户端（React Native/Expo 构建），通过 opencode 的 HTTP + SSE API 提供会话浏览、逐 token 流式聊天、文件变更 diff 查看、工具调用审批与多连接管理。本身是薄客户端，所有模型调用由服务端完成，需用户自备 API key；支持经局域网、Cloudflare Tunnel、ngrok 或 Tailscale 连接，凭据存于 Android Keystore。提供离线演示模式；无 iOS 版本。
+React Native/Expo 构建的 Android 应用，作为 opencode AI 编码 agent 的瘦客户端：通过 opencode 的 HTTP + SSE API 列出/创建/恢复编码会话、流式发送消息、查看文件变更 diff，并在 agent 执行工具调用前审批。支持多服务器连接（局域网、Cloudflare Tunnel、ngrok、Tailscale），凭据存于 Android Keystore，支持生物识别解锁。模型调用由用户自托管的服务器处理，应用不代理代码或对话。提供离线演示模式。需自行运行 opencode 服务器；无 iOS 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 opencode HTTP+SSE API 实现流式聊天与文件变更事件订阅
-- 工具调用审批与内联 diff 查看器
-- 多连接管理：局域网/Cloudflare Tunnel/ngrok/Tailscale
-- 凭据经 Android Keystore 存储，含生物识别解锁
+- 多连接管理：局域网、Cloudflare Tunnel、ngrok、Tailscale 接入自托管 opencode 服务器
+- token 级流式聊天与文件变更 diff 查看
+- 工具调用审批 UI：执行前批准或拒绝
+- 离线演示模式无需服务器即可观看 bug 修复流程
 
 ## 适用场景
 
-- 在手机上查看和推进自托管 opencode 服务器上的编码会话
-- 外出时审批 agent 的工具调用并审查代码改动
-- 无服务器时用离线演示了解 agent 工作流程
+- 在手机上通过 Tailscale 连接自己的 opencode 服务器继续编码会话
+- 远程审批 agent 的工具调用并查看代码 diff
+- 离线演示了解 AI 编码 agent 的工作流程
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **The open-source Android client for the opencode AI coding agent.**
-> L94: OpenCode Mobile is a thin client. It speaks the opencode HTTP + SSE API: listing sessions, sending messages, stream
+> L99: OpenCode Mobile is a thin client. It speaks the opencode HTTP + SSE API: listing sessions, sending messages, stream
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `cecdb73ee3de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e85b0b39e1d4` · [字段定义](../../DATASET.md)*

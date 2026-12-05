@@ -2,9 +2,9 @@
 
 ⭐ 3,858 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/strelov1/freehire) · [官网](https://freehire.me) · 个人维护
 
-**面向求职者的开源职位搜索引擎：直采公司 ATS 的职位聚合与检索**
+**求职者的开源职位搜索引擎：直接从公司官网聚合职位**
 
-以 Go 编写的职位聚合与搜索系统，直接从 168 个 ATS 平台（Workday、Greenhouse、Lever 等）及聚合器、Telegram 频道共 437 个来源抓取职位，统一 schema 去重后经 Meilisearch 提供分面检索，并附公开 HTTP API、CLI 与 MCP server。除目录检索外，同一仓库还包含简历构建与打分、求职申请看板、收件箱、以及带五个预设的应用内 agent。Pro 订阅提供简历定制、表单填写扩展与自动投递。本地经 Docker Compose 一键启动整套服务。
+从公司 ATS（Workday、Greenhouse、Lever 等 184 个平台）直接抓取职位的聚合搜索引擎，聚合 8.2M+ 在招职位、100 万+公司、486 个源适配器，统一 schema 并按稳定键去重。提供分面搜索（地区、工作形式、资历、技能、薪资）、公开无密钥 HTTP API、CLI、Telegram 摘要与 MCP server。基于 Go + Fiber、PostgreSQL/pgvector、Meilisearch、langchaingo 构建，Docker Compose 一键启动整栈；爬取/富化/索引由独立的 cron 式 worker 完成。Pro 订阅提供 CV 定制、AI 助手与自动投递。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 从 700,000+ 公司直采 4.9M+ 在招职位，去重后链接回原始发布页
-- 分面全文搜索：地区、工作模式、资历、技能与薪资
-- 提供无密钥公开 HTTP API、CLI、Telegram 摘要与 MCP server
-- 内置简历构建、申请追踪看板与五个预设的应用内 agent
+- 从 486 个源适配器直接抓取公司 ATS 职位，统一 schema 去重
+- 分面全文搜索覆盖地区/工作模式/资历/技能/薪资
+- 公开无密钥 HTTP API、CLI、MCP server 与浏览器扩展
+- Go worker 架构：爬取、富化、索引、通知均为独立 cron 式任务
 
 ## 适用场景
 
-- 自托管一套职位搜索引擎并基于其 API 做二次开发
-- 按地区、远程模式、资历等条件检索公司官方在招职位
-- 追踪投递进度并将招聘者回复关联到对应申请
+- 按地区、工作形式与资历筛选直投公司官网的职位
+- 自托管整套职位聚合与搜索服务
+- 通过 API 或 MCP 让 agent 检索职位数据
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:招聘/求职工具
 
 ## 证据(README 行号)
 
-> L46: - **Search that understands jobs.** Faceted full-text search over region, work mode,
-> L68: **Pro — $5/month** adds the AI that does the applying with you:
-> L92: |**Ask**|An in-process agent with five presets — chat, browse, profile, CV tailoring, interview rehearsal — with no
+> L40: - **Straight from the source.** Every listing is crawled directly from a company's
+> L65: for good: every posting and every filter, AI search, alerts by email, Telegram and
+> L91: |**Apply**|CV builder with ATS-safe PDF templates, deterministic CV↔vacancy scoring, AI fit analysis, CV tailoring 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `06009e8cd89c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `93c3d1df3406` · [字段定义](../../DATASET.md)*

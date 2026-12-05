@@ -1,10 +1,10 @@
 # rajudandigam/agent-inspect
 
-⭐ 214 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 个人维护
+⭐ 214 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 组织维护
 
-**TypeScript AI agent 的本地证据调试与轨迹测试 CLI 工具**
+**TypeScript AI agent 运行的本地证据调试与轨迹测试工具包**
 
-面向 TypeScript agent 开发者的本地优先工具链：将 agent 运行记录捕获为本地 JSONL，生成可读执行树（嵌套步骤、工具调用、LLM 调用、token 元数据、错误）与确定性轨迹检查，可在 CI 中按预设规则（如必需工具、调用顺序）失败退出；支持生成脱敏、哈希可校验的 Evidence v2 离线证据包。无账户、无采集器、默认不上传，捕获默认仅元数据。提供 npm 包（18 包固定发布组）含 LangChain/LangGraph、AI SDK、OpenAI Agents JS 适配器及 Vitest/Jest reporter，需 Node.js 20+。
+面向 TypeScript agent 开发者的本地优先调试与 CI 工具：将 agent 运行记录为本地 JSONL，转化为可读执行树、确定性轨迹检查和可离线验证的 Evidence v2 证据包。核心三环节——view/report/explain 调试执行路径、check 在 CI 中对工具调用顺序与完成性断言、verify-safe/bundle 生成脱敏可校验的离线证据。默认仅捕获元数据，写入时脱敏，无需账号、collector 或默认上传。提供 CLI 与 18 个包的包族，含 LangChain/LangGraph、AI SDK、OpenAI Agents JS 适配与 Vitest/Jest 报告器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 将 agent 运行转为可读执行树与本地 JSONL 追踪
-- 确定性、无 provider 依赖的轨迹检查，可在 CI 中以退出码失败
-- 生成脱敏且离线哈希校验的 Evidence v2 证据包
-- 提供 LangChain/LangGraph、AI SDK、OpenAI Agents JS 等框架适配器与 Vitest/Jest reporter
+- 运行记录保存为本地 JSONL，生成可读执行树与首个因果失败定位
+- 确定性轨迹检查：同一 trace 与规则产生同一结果，可在 CI 中以退出码判失败
+- verify-safe/bundle 生成脱敏、可离线校验文件哈希的 Evidence v2 证据包
+- 提供 LangChain/LangGraph、AI SDK、OpenAI Agents JS 官方适配及 MCP 可选服务
 
 ## 适用场景
 
-- 在本地读取 agent 运行的因果路径并定位首个失败点
-- 在 CI 中拦截调错工具或顺序的 agent 回归
-- 为 PR/事故报告附带脱敏、可校验的离线运行证据
-- 复用已有结构化日志或 OpenInference/OTLP JSON 生成执行树
+- 调试本地 TypeScript agent 运行，查看嵌套步骤、工具与 LLM 调用
+- 在 CI 中拦截调用了错误工具或错误顺序的 agent 轨迹
+- 为 PR、事故或支持交接附带脱敏且可哈希校验的离线证据
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L10:  AgentInspect turns TypeScript agent runs into readable execution trees,
-> L53: ### Prevent — fail CI on the wrong trajectory
-> L67: A passing check exits `0`; a rule failure exits `1`. Invalid configuration and unreadable/unsupported inputs use se
+> L57: Checks are deterministic and provider-free: the same trace and rules produce the same result. Start with a preset, 
+> L107: |LangChain / LangGraph|`agent-inspect` + `@agent-inspect/langchain`|LangGraph guide|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `e3235356c5c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6f772065b7ff` · [字段定义](../../DATASET.md)*

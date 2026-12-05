@@ -1,10 +1,10 @@
 # AnotiaWang/awesome-decision-models
 
-⭐ 764 · Python · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/AnotiaWang/awesome-decision-models) · [官网](https://anotiawang.github.io/awesome-decision-models/) · 个人维护
+⭐ 764 · Python · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/AnotiaWang/awesome-decision-models) · [官网](https://anotiawang.github.io/awesome-decision-models/) · 个人维护 · 中文 README
 
-**决策模型（System One）资源清单：API、开源权重、运行时与论文**
+**决策模型（System One/typed）资源清单：API、开源权重、运行时与论文**
 
-社区维护的决策模型（System One / typed decision models）策展清单，声明不隶属于任何模型提供商。定义了决策模型的统一请求形态：读取文本/JSON/图像状态与预声明问题（Noul/Choice/Score 三种），为每个选项返回概率而非生成文本。条目按托管 API、开源权重模型（公司实验室与社区两部分）分类组织，涵盖 Jev 等多个模型及基准、论文链接，提供英文与简体中文双语页面。
+社区维护的策展清单，收录'决策模型'生态的资源：托管 API、可下载的开源权重模型、运行时、SDK、应用、基准与论文。清单按 Hosted APIs、Open Models（公司/社区模型）分类组织；决策模型被定义为读取输入状态（文本/JSON/媒体）并返回预定义答案选项概率、不生成自由文本的模型。多数条目遵循 TypeSafe AI 的 `/v1/systemone` 请求格式。清单声明与任何模型提供方无关，接受 PR 贡献，提供英文与简体中文版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按托管 API 与开源权重模型分类的策展清单
-- 定义 Noul/Choice/Score 三类问题的统一请求形态 /v1/systemone
-- 收录公司模型与社区模型两大板块及对应基准分数
-- 提供英文/简体中文双语与网站入口
+- 按托管 API、公司开源模型、社区模型三类组织决策模型条目
+- 覆盖 Noul（是/否）、Choice、Score 三类问题类型及 Box/grounding 等结构化输出
+- 标注各条目的许可证（如 Apache-2.0、CC BY-NC 4.0）与 `/v1/systemone` 兼容性
+- 提供英文与简体中文双语版本及网站
 
 ## 适用场景
 
-- 为 agent 的工具调用或路由环节选型决策模型
-- 查找可本地下载运行的开源决策模型权重
-- 调研 System One 模型类别的生态与基准
+- 为应用选型时查找可用的决策模型 API 或开源权重
+- 了解不同决策模型在各自基准上的报告分数
+- 寻找可本地部署、CPU 可跑的小型决策模型
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `318a8fa18bc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `75d67f516f99` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 246 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ServiceNow/eva) · [官网](https://servicenow.github.io/eva/) · 组织维护
 
-**语音智能体端到端自动评测框架：同时评任务准确与对话体验**
+**面向对话语音 Agent 的端到端自动评测框架**
 
-ServiceNow 开源的会话语音智能体评测框架，以 bot-to-bot 架构全自动运行多轮语音对话并打分，无需人工听审。评测覆盖两个维度：EVA-A（任务是否正确完成）与 EVA-X（对话是否自然、简洁、适合语音场景）。内置 213 个企业场景（3 个领域）、12 个级联与音频原生系统的结果、可施加背景噪声/口音/连接退化的扰动套件，并提供 Streamlit 配置编辑器与结果分析应用。需配置多个 LLM/STT/TTS 提供商的 API key 方可运行。
+EVA 由 ServiceNow 发布，用于对对话式语音 Agent 做端到端评测：以 bot-to-bot 架构运行完整多轮语音对话，无需人工听审，从语音输入到评分输出全程自动化。评分分两个维度——任务完成准确性（EVA-A）与交互体验（EVA-X），内置 213 个企业场景、扰动套件（背景噪声、口音、连接退化）与 Streamlit 配置/分析应用。运行需配置 LLM、STT、TTS 等多个 API key，支持 cascade 与两种替代 caller。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ServiceNow 开源的会话语音智能体评测框架，以 bot-to-bot 架构全
 
 ## 能力要点
 
-- EVA-A/EVA-X 双维度评分，覆盖级联与 speech-to-speech 两类系统
-- 213 个企业场景，针对语音特有失败模式
-- 扰动套件：背景噪声、口音变体、连接退化模拟
-- Streamlit 配置编辑器与结果可视化分析应用
+- bot-to-bot 自动化评测，输出 EVA-A/EVA-X 两类指标
+- 213 个企业场景与扰动套件（噪声/口音/连接退化）
+- 运行前对每个配置模型发送预检请求并即时中止失败配置
+- Streamlit 配置编辑器与结果分析应用，支持 Docker 运行
 
 ## 适用场景
 
-- 上线前对语音智能体做多轮对话自动化回归评测
-- 用扰动套件测试嘈杂环境与口音下的表现
-- 跨多个模型配置批量运行基准并对比结果
-- 扩展支持新语言的文化适配评测数据
+- 发布前对语音 Agent 做多轮对话自动化评测
+- 在噪声、口音等真实音频条件下测试语音 Agent
+- 在多个 LLM/STT/TTS 配置之间批量跑评测并对比结果
+- 扩展新语言并生成对应 WER 归一化规则
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ ServiceNow 开源的会话语音智能体评测框架，以 bot-to-bot 架构全
 
 > L11: **EVA** is an open-source evaluation framework for conversational voice agents that scores complete, multi-turn spo
 > L16: Using a realistic **bot-to-bot architecture**, EVA runs fully automated evaluations without human listeners — end t
-> L258: Existing benchmarks evaluate voice agent components in isolation — speech understanding, TTS quality, or conversat
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `dc28e0eae35d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dda2f8ce092f` · [字段定义](../../DATASET.md)*

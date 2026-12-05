@@ -2,9 +2,9 @@
 
 ⭐ 241 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/cuda-tutorials) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/chapter%2019%20-%20CUDA%20and%20GPU%20programming/05.%20CUDA%20tutorials%20-%20vectors%20and%20statistics/) · 个人维护
 
-**19 篇 CUDA C++ GPU 编程教程（已并入新仓库）**
+**CUDA C++ 教程集：已迁入智能系统手册第 19 章**
 
-本仓库为迁移占位页：原 CUDA 教程已整体并入 Cognition Compendium 的第 19 章「CUDA & GPU Programming」。内容包含 19 个 CUDA C++ 教程（.cu 源文件）与分步讲解，主题覆盖向量统计运算、矩阵与 CSR 稀疏核、融合注意力、2D 卷积、GPU 加速 Q-learning，以及 cuBLAS/cuFFT 等 NVIDIA 库，并提供本地 nvcc 与 Google Colab 两种运行指南。面向希望学习 GPU 编程的开发者。
+原 CUDA Tutorials 仓库已整体迁入 Intelligent Systems Compendium 的第 19 章（CUDA & GPU 编程），内容为 19 个 CUDA C++ 教程的 .cu 源码文件、分步讲解，以及本地 nvcc 与 Google Colab 运行指南。教程主题覆盖向量与统计核函数、稠密/稀疏矩阵运算、融合注意力、2D 卷积、GPU 加速 Q-learning 及 cuBLAS/cuFFT 等 NVIDIA CUDA 库使用。本 README 仅提供迁移说明与跳转链接，本仓库不再承载内容。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 19 个 CUDA C++ 教程及 .cu 源文件
-- 提供本地 nvcc 与 Google Colab 运行指南
-- 覆盖稀疏矩阵、融合注意力、Q-learning 等 GPU 核实现
-- 介绍 cuBLAS/cuFFT/cuRAND/cuSPARSE/cuSOLVER/Thrust 库
+- 19 个 CUDA C++ 教程源码（.cu）与分步讲解
+- 提供本地 nvcc 与 Google Colab 两种运行指南
+- 主题覆盖向量/矩阵核、稀疏 CSR、注意力融合与 CUDA 库
 
 ## 适用场景
 
-- 按教程用 nvcc 或 Colab 上手 CUDA C++ 编程
-- 学习矩阵乘法、稀疏核等 GPU 核的实现方式
-- 了解 NVIDIA CUDA 数学与稀疏库的用法
+- 按教程学习 CUDA C++ 核函数编写
+- 查找矩阵乘法与稀疏运算的 CUDA 示例实现
+- 通过 Colab 在无本地 GPU 时运行教程代码
 
 ## 场景标签
 
@@ -37,7 +36,8 @@
 
 ## 证据(README 行号)
 
-> L3: This repository has moved into **Chapter 19: CUDA & GPU Programming** of the Cognition Compendium.
+> L1: # CUDA Tutorials (Moved to Intelligent Systems Compendium)
+> L3: This repository has moved into **Chapter 19: CUDA & GPU Programming** of the Intelligent Systems Compendium.
 > L5: All 19 CUDA C++ tutorials (`.cu` source files), neatly split explanations, and local `nvcc` / Google Colab run guide
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `65c6281f57f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `425f1f4bf86c` · [字段定义](../../DATASET.md)*

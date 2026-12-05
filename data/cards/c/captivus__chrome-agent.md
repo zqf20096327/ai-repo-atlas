@@ -2,9 +2,9 @@
 
 ⭐ 315 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/captivus/chrome-agent) · [官网](https://pypi.org/project/chrome-agent/) · 个人维护
 
-**让 AI 编码代理通过 CDP 直接操作 Chrome 的 CLI**
+**让 AI 编码代理直接操作 Chrome DevTools 协议的 CLI**
 
-chrome-agent 是一个 CLI 工具，为 AI 编码代理提供对 Chrome DevTools Protocol 的直接访问：发送任意 CDP 命令、订阅事件流，不做协议子集封装，命令可用性跟随本机 Chrome 版本。支持多个代理与人类共享同一浏览器实例，各自拥有隔离的事件订阅。提供一次性命令与 attach 持久事件两种通道、实例注册表与 glob 匹配、会话保存/恢复、zsh 补全。通过 uv 安装，运行依赖 Chrome/Chromium 与 websockets 等库。
+chrome-agent 是一个 Python CLI，为 AI 编码代理提供对 Chrome DevTools Protocol 的直接访问：不加抽象层，把任意 CDP 命令与事件透传给运行中的 Chrome。支持多代理与人类共享同一浏览器实例，每个参与者拥有隔离的事件订阅。提供一次性命令模式（发送单条 CDP 命令）与 attach 模式（持久连接流式输出事件 JSON 行），并带实例注册表、glob 匹配、会话快照保存/恢复、虚拟显示托管等运维命令。通过 uv 从 PyPI 安装，运行依赖 websockets、cryptography、keyring，且系统需已安装 Chrome 或 Chromium。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ chrome-agent 是一个 CLI 工具，为 AI 编码代理提供对 Chrome DevTools
 
 ## 能力要点
 
-- 完整 CDP 协议直通：任意命令/事件/域随所装 Chrome 支持
-- 多代理与人类共享同一浏览器，事件订阅相互隔离
-- 一次性命令（~50-80ms）与 attach 持久事件流两种通道
-- 实例管理：glob 批量操作、会话 save/restore、孤儿清理
+- 完整 CDP 协议直通：不校验捆绑 schema，支持安装后新增的 Chrome 协议域
+- 多参与者共享浏览器，事件订阅彼此隔离
+- 一次性命令与 attach 事件流双通道模式
+- 会话快照（profile/标签/cookies/启动参数）的保存与恢复
 
 ## 适用场景
 
-- 让编码代理测试自己写的网页代码并检查页面状态
-- 代理运行时旁观者监控网络流量或页面错误
-- 多个代理对同一浏览器协同执行测试套件
-- 保存并恢复带 cookie 与登录态的浏览器会话
+- 让 AI 编码代理测试和调试自己写的网页代码
+- 人工浏览网页的同时让代理监控错误或网络事件
+- 多个代理协调对同一浏览器运行测试套件
+- 检查页面状态并截图做快速排查
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ chrome-agent 是一个 CLI 工具，为 AI 编码代理提供对 Chrome DevTools
 ## 证据(README 行号)
 
 > L8: A CLI tool that gives AI coding agents the ability to observe and interact with Chrome browsers via the Chrome DevTo
-> L10: Multiple agents and humans can share the same browser simultaneously, each with isolated event subscriptions. One a
 > L48: AI coding agents need to see and interact with browsers -- to test their code, debug automation, inspect page state
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `72cab742a08e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ce333edb770b` · [字段定义](../../DATASET.md)*

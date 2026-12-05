@@ -1,10 +1,10 @@
 # yiheng8023/antigravity-chinese
 
-⭐ 333 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yiheng8023/antigravity-chinese) · 个人维护 · 中文 README
+⭐ 333 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yiheng8023/antigravity-chinese) · 组织维护 · 中文 README
 
-**为中文用户汉化 Google Antigravity 桌面客户端与 VS Code 扩展**
+**给 Google Antigravity 桌面端与 VS Code 扩展打中文汉化补丁的工具**
 
-社区开源的本地化套件，通过对客户端 ASAR preload、原生菜单和弹窗打补丁实现中文化，覆盖 Antigravity App 桌面端与 VS Code 扩展，提供备份还原、安装副本校验和可选的社区中文交互插件；不修改 CLI 二进制，独立 IDE 不声明适配。以 Node.js CLI（cli.js）与 install.sh/install.bat 脚本分发，配套词库构建、自动化测试与前端文本扫描工具。官方更新后需重新执行安装，扩展更新会覆盖汉化。
+社区维护的本地化工具，通过 ASAR preload 补丁与外置文件替换为 Antigravity 桌面客户端、VS Code 扩展应用中文词库，并提供备份/还原、可选社区中文插件安装、安装状态检测与维护诊断。词库源在 dict/ 下经构建生成 bundle，带 13 套自动化测试入口与 CI（三平台×Node 18/20/22）。版本跟随上游维护，更新后需重跑安装命令；不修改 CLI 二进制，不分发官方专有资产。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ASAR preload/菜单/弹窗文本补丁，含版本备份与还原
-- 支持 Linux 便携解压版与 VS Code Server 扩展路径自动探测
-- 内容保护机制：消息正文、文件树、自定义扩展内容保留原文
-- 提供词库构建、13 套自动化测试与前端文本漂移扫描
+- 桌面客户端 ASAR 补丁、原生菜单/弹窗翻译与版本备份还原
+- VS Code 扩展汉化含 Webview 本地代理与独立备份/还原
+- npm test 聚合 13 套测试入口，CI 覆盖 Windows/macOS/Ubuntu
+- 词库源文件可构建，提供官方 bundle 候选文本漂移扫描
 
 ## 适用场景
 
-- 给 Antigravity 桌面客户端安装中文界面补丁
-- 汉化 VS Code 上的 Antigravity 扩展及远程 .vscode-server 场景
-- 官方版本更新后重新安装并还原适配的汉化
+- 在 Windows/macOS/Linux 上为 Antigravity 桌面客户端应用中文界面
+- 为 VS Code 及远端 vscode-server 环境中的扩展安装汉化
+- 官方客户端更新后重新适配汉化或还原原版
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L16: 这是社区开源项目，提供桌面客户端与 VS Code 扩展的本地中文补丁、备份还原，以及可选的中文交互插件。Google 官方及合作伙伴目录中已核实的短介绍，在市场、精选、已安装、详情和设置中复用同一译文。插件名、发布者提供的命令与
-> L24: |Antigravity App|ASAR preload、原生菜单和弹窗文本补丁；版本备份与还原|Windows x64 2.36.0 的原版前端核对、界面回归和安装副本验证。Linux x64 2.33.0 的安装验证见便携安
-> L34: 需要 Node.js **>=18** 及 npm/npx。首次安装开发依赖或 ASAR 工具可能需要联网。先保存工作并正常退出客户端，再在仓库目录运行：
+> L14: 当前源码版本 **v3.3.70**，维护目标为 **Antigravity App 2.38.0 / VS Code 扩展 1.14.0**。本版补译语音选择、通话与反馈、云端自动化凭据过期提示、插件 OAuth 连接提示，以及
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0773cf5d63d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4ea618e9066e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 382 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
 
-**Rust 的 agent 循环库：接入 7 种 LLM 协议，运行工具循环至完成**
+**Rust 的 agent 循环库：流式调用 7 种 LLM 协议并循环执行工具**
 
-面向 Rust 开发者的 agent 循环库（crates.io 发布，版本 0.27）：提供事件流、工具调用门控、循环终止检查与执行限制；通过 Extension 插件契约支持输入检查、工具决策、结果脱敏与审计；会话历史为树状结构，支持分支、检查点与重放，运行可记录为 GASP 事件日志。原生支持 7 种线上协议（Anthropic Messages、OpenAI Completions/Responses、Azure、Gemini、Vertex、Bedrock），可编译为 wasm32 运行于 Cloudflare Worker。不含向量存储与 RAG 管线，相关需求被引导至 rig/swiftide 等其他库。
+一个 Rust crate，将 agent 的核心循环——流式请求、工具调用、门控决策、结束判定、限制与重试——写成可复用的无状态函数，并以 Extension 契约在输入、模型调用、工具执行、最终回答各环节插入策略。原生实现 7 种线上协议（Anthropic Messages、OpenAI Completions/Responses、Azure、Gemini、Vertex、Bedrock），支持子 agent、会话树分叉、成本统计与 GASP 运行录制，可编译到 wasm32 运行于 Cloudflare Worker。以 cargo 依赖安装，附 22 个可运行示例，其中多个无需 API key（本地模型）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 7 种原生线上协议接入 20+ 提供商，而非单一 OpenAI 兼容层
-- Extension 单一契约：工具门控、输入检查、脱敏、fail-closed 语义
-- 会话历史为树状，支持 fork/checkpoint/seek 与中途转向
-- MockProvider 离线脚本化多轮工具调用测试，无需网络与 key
+- 7 种原生线上协议（Anthropic/OpenAI/Azure/Gemini/Vertex/Bedrock 等），保留协议特有特性
+- Extension 单一插件契约：输入检查、工具允许/修改/拒绝、结果脱敏、最终回答检查
+- 会话历史为树结构，支持分叉、检查点与重放；可用 MockProvider 离线测试整个循环
+- 同一代码库构建原生二进制与 wasm32（Cloudflare Worker，示例约 330 KiB gzipped）
 
 ## 适用场景
 
-- 用 Rust 构建自托管的编码 agent 循环
-- 需要工具调用策略门控与审计日志的 agent 应用
-- 将 agent 编译为 wasm32 部署到 Cloudflare Worker
+- 在 Rust 中构建需要调用工具的多轮 agent
+- 为 agent 工具调用实现统一的门控与策略层
+- 将 agent 部署到 Cloudflare Worker 等边缘环境
+- 用本地模型（如 Ollama）无 key 快速试用 coding agent
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 框架
 
 ## 证据(README 行号)
 
 > L12: **The agent loop for Rust.** Stream from any LLM protocol, run tools and extensions, loop until done.
-> L87: So it ships **no** vector stores, embedding pipelines, or task-graph layer — if your problem is
-> L98: - **The loop is a free function.** `agent_loop()` is stateless and takes
+> L83: test, and keeps one rule for what goes in: **does every agent need it, the same way?** Anything
+> L101: - **7 native wire protocols**, not one OpenAI-compat shim with adapters bolted on. Anthropic
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `6d02191b57d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5236dce18ba5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 262 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/oaslananka/kicad-mcp-pro) · [官网](https://oaslananka.github.io/kicad-mcp-pro/) · 个人维护
 
-**把 KiCad 原理图/PCB 工作流接入 AI agent 的 MCP 服务器**
+**把 AI agent 连接到 KiCad 原理图/PCB 工作流的 MCP 服务器**
 
-面向 KiCad EDA 的 Model Context Protocol 服务器，向 MCP 客户端暴露原理图、PCB、ERC/DRC 校验、DFM 检查、BOM 分析与制造导出（含 Gerber）等工具、资源与提示。默认以 25 个只读审阅工具的 bounded profile 启动，提供 build（受控写）、release（人工门禁交接）等扩展 profile；ERC/DRC 与导出调用 KiCad 自身引擎，信号完整性等工具为一阶估算（约 5-10% 精度）。支持 stdio 与 Streamable HTTP 传输、浏览器 dashboard、CLI 配置/体检命令，遥测默认关闭；AGPL-3.0 许可。
+面向 KiCad EDA 工作流的 Model Context Protocol 服务器，暴露原理图、PCB、ERC/DRC 校验、DFM 检查、BOM 分析与制造导出等工具，通过受控写入与人审门槛的 release 工作流连接 AI agent。默认以 25 个只读审查工具的 bounded profile 启动，可选 build/release/expert 档位；遥测默认关闭；ERC/DRC 调用 KiCad 自身引擎，信号完整性等工具为一阶估算（约 5-10% 精度）。提供 PyPI/npm 包、CLI 与本地浏览器 dashboard。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 通过 MCP 向任意 AI agent 暴露 KiCad 原理图/PCB/DRC/DFM/制造导出工具
-- 默认只读审阅 profile，受控编辑与人工门禁的发布工作流
-- 支持 stdio 与 Streamable HTTP 传输及浏览器 dashboard
-- 内置能力对等矩阵，报告可驱动的 KiCad 编程面比例（76.6%）
+- 默认 bounded profile 提供 25 个只读审查工具，写入需受控模式
+- ERC/DRC 与导出管线驱动 KiCad 自身引擎
+- 支持 stdio 与 Streamable HTTP 传输，含浏览器 dashboard
+- capability parity 工具报告可驱动 KiCad 程序化接口的覆盖比例（76.6%）
 
 ## 适用场景
 
-- 让 Claude Code 等 MCP 客户端读取并审阅 KiCad 项目
-- 对 PCB 设计做 ERC/DRC/DFM 第一轮检查
-- 导出 Gerber 并做 BOM 与制造准备
-- 以只读模式安全接入 AI 工具进行设计评审
+- 让 AI agent 读取和审查 KiCad 原理图与 PCB 设计
+- 在制造前运行 ERC/DRC、DFM 检查与 Gerber 导出
+- 通过浏览器 dashboard 本地管理 KiCad 项目审查流程
 
 ## 场景标签
 
- · 领域:EDA/硬件开发工具
+ · 领域:EDA/开发工具链
 
 ## 证据(README 行号)
 
-> L34: KiCad MCP Pro is a Model Context Protocol server for KiCad EDA workflows. It exposes tools, resources, and prompts 
-> L36: The server now starts with the bounded `default` profile: 25 read-only review tools instead of the complete expert 
-> L3:  Drive KiCad schematic, PCB, DRC/ERC, DFM, and manufacturing review from any MCP-capable AI agent.
+> L36: KiCad MCP Pro is a Model Context Protocol server for KiCad EDA workflows. It exposes tools, resources, and prompts 
+> L38: The server now starts with the bounded `default` profile: 25 read-only review tools instead of the complete expert 
+> L5:  Drive KiCad schematic, PCB, DRC/ERC, DFM, and manufacturing review from any MCP-capable AI agent.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9aa969645566` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `336245872959` · [字段定义](../../DATASET.md)*

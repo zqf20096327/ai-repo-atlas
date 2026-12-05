@@ -2,9 +2,9 @@
 
 ⭐ 310 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/xorbitsai/xagent) · [官网](https://docs.xagent.co) · 组织维护
 
-**企业自托管 agent 平台：构建、部署并运营 AI teammate**
+**企业级 agent 平台：构建、部署并运营 AI teammates**
 
-Xagent 是可自托管的企业级 agent 平台，将面向特定岗位的可复用 agent（teammate）集中配置模型、技能、工具与知识库，在工作区直接执行任务。发布路径覆盖分享链接、嵌入式 widget 与 REST API，支持定时运行、webhook、含 manager agent 的 Workforce 多专家协作，并提供会话日志、执行 trace 与工具沙箱用于运维审查。模型可接 API 提供商或经 Xinference 自托管。Python 3.11+ 提供 uv 安装包（含 Web UI），另支持 Docker Compose 部署；许可证为 source-available 而非 OSI 开源许可。
+Xagent 是可自托管的 AI teammate 平台：teammate 是针对特定工作配置的可复用 agent，含指令、模型、技能、工具与知识库。用户在工作区直接运行任务，或在 Builder 中配置 teammate，通过分享链接、嵌入式 widget 或 REST API 发布给终端用户；支持定时运行、webhook、以及由 manager agent 调度的 Workforce。运营侧提供会话日志、执行步骤/工具调用追踪、监控与工具沙箱。模型可接入 API 提供商或经 Xinference 自托管。注意：源码可用许可证（source-available），TobyBot 为其上的商业平台。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Xagent 是可自托管的企业级 agent 平台，将面向特定岗位的可复
 
 ## 能力要点
 
-- teammate 集中配置模型、技能、工具与知识库，可发布复用
-- 三种交付入口：分享链接、嵌入式 widget、REST API（agent API key）
-- Workforce 多 agent 协作与 manager agent 分工
-- 会话日志、执行 trace 与工具沙箱的可观测运维
+- Builder 中一站式配置 teammate 的模型、技能、工具、知识库
+- 多种交付入口：分享链接、嵌入式 widget、REST API、定时/webhook
+- Workforce 支持多个 teammate 由 manager agent 协调分派
+- 会话日志与工具调用轨迹追踪，工具调用可启用沙箱
 
 ## 适用场景
 
-- 把产品支持客服 agent 发布给同事或客户使用
-- 将重复性工作流做成定时运行的 teammate
-- 自托管部署并按用户账号管理团队内 agent
+- 搭建产品支持 teammate 回答客户安装、账户、计费问题
+- 把内部流程配置为可复用 teammate 并定时运行
+- 通过 REST API 把已发布的 teammate 接入自有应用
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `LLM 可观测性` `AI 助手` · 领域:Agent 开发
+ · 领域:企业级 AI agent 平台
 
 ## 证据(README 行号)
 
 > L21: Xagent is a self-hostable platform for **AI teammates**. A teammate is a reusable agent configured for a specific j
-> L72: - **Models.** Connect supported API providers or serve your own models through Xinference.
+> L97: - **Models.** Connect supported API providers or serve your own models through Xinference.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `67b5a45b2d26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ad5524059728` · [字段定义](../../DATASET.md)*

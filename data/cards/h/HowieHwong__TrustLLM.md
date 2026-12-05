@@ -1,10 +1,10 @@
 # HowieHwong/TrustLLM
 
-⭐ 637 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HowieHwong/TrustLLM) · [官网](https://trustllmbenchmark.github.io/TrustLLM-Website/) · 组织维护
+⭐ 637 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/HowieHwong/TrustLLM) · [官网](https://trustllmbenchmark.github.io/TrustLLM-Website/) · 个人维护
 
-**评测 LLM 可信度的研究工具包：六维度基准与评分**
+**LLM 可信度评估工具包，六维度基准测试**
 
-ICML 2024 论文配套的开源研究工具包，用于评估大语言模型在真实性、安全性、公平性、鲁棒性、隐私、伦理六个维度的可信度。通过 pip 从 GitHub 源码安装基础包即可用 API 模式生成回答，无需 GPU 库；安装 local 扩展可加载本地 Hugging Face 权重（Transformers 模型，支持 cpu/cuda/mps 设备选择），eval 扩展用于评分。提供 CLI（download/tasks/generate/evaluate）与 Python API，输出 JSON 与 HTML 报告；评分按任务使用规则、下载的分类器、嵌入或 API judge。限制：0.4 版生成格式与原论文设置不等价，原引擎已归档。
+TrustLLM 是开源研究工具包，用于从六个维度（真实性、安全性、公平性、鲁棒性、隐私、伦理）评估大语言模型的可信度。提供 Python/CLI 两种使用方式，支持通过 API 生成或加载本地权重（Transformers 因果语言模型，CPU/CUDA/MPS 设备）运行 ICML 2024 基准；评分流水线按任务使用规则、分类器、嵌入或 API judge，输出 scores.json 与 HTML 报告。0.4 版生成引擎归档于 legacy，新运行不自动等价于原论文设置。代码 MIT 许可，数据集条款归原来源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ICML 2024 论文配套的开源研究工具包，用于评估大语言模型在�
 
 ## 能力要点
 
-- 六维度可信度评测：真实性/安全/公平/鲁棒性/隐私/伦理
-- 支持 API 模式与本地权重（Transformers）两种生成后端
-- CLI 与 Python 双入口，JSON 配置、断点续跑与 HTML 报告
-- 评分方式按任务可为规则、分类器、嵌入或 API judge
+- 六维度可信度评估：Truthfulness/Safety/Fairness/Robustness/Privacy/Ethics
+- 支持 API 生成与本地权重两种后端，含 --resume 断点续跑与逐样本 checkpoint
+- 评分方式按任务区分：规则、下载分类器、嵌入或 API judge
+- 被 AI safety 报告、NIST、美国国家实验室等多项外部文献引用使用
 
 ## 适用场景
 
-- 对自有模型或 API 模型跑 ICML 2024 可信度基准
-- 研究幻觉、越狱、刻板印象等可信度子维度
-- 用 CLI/Python 编排自动化评测并获取 JSON 结果
+- 对本地部署的开源模型跑可信度基准测试
+- 通过兼容 API 评估自用模型服务的安全性表现
+- 科研论文中引用并复现 ICML 2024 基准
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ ICML 2024 论文配套的开源研究工具包，用于评估大语言模型在�
 ## 证据(README 行号)
 
 > L18: TrustLLM is an open research toolkit for evaluating the trustworthiness of large language models across **six dimen
-> L82: python -m trustllm evaluate --task safety --data runs/api-safety-full
-> L85: Replace the path with your **full-run** output directory. Scores are written to `scores.json` and `scores.html`; in
+> L20: Automating evaluations with an AI agent? See the agent integration guide for CLI/Python orchestration and JSON resu
+> L103: Replace the path with your **full-run** output directory. Scores are written to `scores.json` and `scores.html`; i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `1a0919e16b5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c41790432421` · [字段定义](../../DATASET.md)*

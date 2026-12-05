@@ -1,10 +1,10 @@
 # Aseiel/VideoHighlighter
 
-⭐ 528 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Aseiel/VideoHighlighter) · 组织维护 · 中文 README
+⭐ 528 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Aseiel/VideoHighlighter) · 组织维护
 
-**本地 AI 视频分析桌面应用：高光剪辑与检索不外传**
+**本地 AI 视频分析桌面应用：找出并剪辑高光片段**
 
-本地运行的桌面应用：放入原始视频后，综合场景、运动、音频、物体、动作与转写文本对片段打分，在信号时间线和报告中展示每段得分原因，并导出高光集锦与单独片段；分析过程不上传数据，基础流程无需 API key。支持组合规则自定义事件、CLIP 搜索、模型训练与社区模型分发。提供 Windows/macOS/Linux 安装包，另有付费 Pro 版提供实时叠加、开放词汇检测等实时功能；AGPL-3.0 许可。
+开源（AGPL-3.0）本地桌面应用：用户拖入原始视频，应用基于场景、运动、音频、物体、动作与转写文本对片段评分，在信号时间线与报告中展示每段评分依据，并导出高光集锦与单独片段；分析全部在本机完成，基础流程无需 API key。支持物体/动作检测、CLIP 搜索、自定义组合规则定义事件、本地 Whisper 转写与字幕生成；本地 LLM 经由 Ollama 或 LM Studio 后端运行，可跨两台 PC 分片。提供 Windows 安装包、macOS dmg 与 Linux/源码运行方式。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多信号打分并输出可解释报告：逐项列出各信号得分与转写来源声明
-- 组合规则引擎：将检测组合定义为命名事件，重跑开销毫秒级
-- Auto 流水线：读卡→导入→剪辑→配乐→成片，可断点续跑
-- 本地 Whisper 转写、章节与字幕生成，支持远程 Ollama
+- 多信号评分（场景/运动/音频/物体/动作/转写）并输出可解释的评分报告
+- 组合规则引擎：自定义检测组合定义命名事件，规则重跑开销毫秒级
+- 本地 LLM 可拆分到两台电脑的 GPU 上运行
+- Auto 流水线：读卡→导入→剪辑→配乐→成片，支持断点续跑
 
 ## 适用场景
 
-- 把几小时直播 VOD 或 GoPro 素材剪成几分钟高光
-- 本地筛查监控/野外相机 footage 中有物体移动的片段
-- 为访谈、课程、播客生成分章与字幕
-- 行车记录仪审查后产出可交出的测量依据报告
+- 把几小时的直播 VOD 压缩成几分钟高光
+- 本地筛查监控或野外相机录像中有物体移动的片段
+- 为长访谈、课程、播客生成章节与字幕
+- 行车记录仪/执法记录仪视频出具可核查的分析报告
 
 ## 场景标签
 
-`语音识别` `目标检测` `语义搜索` `图像视频处理` · 领域:知识与检索
+`语义搜索` `语音识别` `目标检测` `图像视频处理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11: A local desktop app. Drop in raw video; it scores strong moments from scene,
-> L14: the individual clips. Nothing is uploaded for analysis, and the basic pipeline
-> L112: **VideoHighlighter — this repository — is free software under AGPL-3.0, and
+> L117: ## Pro edition
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `bfca43234771` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bab701ae42ad` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 217 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
 
-**并行异步自进化 agent 框架：演化提示、技能与代码**
+**并行自进化 agent 框架：以 diff 为梯度迭代提示词与技能**
 
-将提示词、技能库、agent 目录、agent 代码与宿主插件作为被优化对象：N 个 worker 并行异步地对自身示例提出 diff 编辑，单一聚合器经五阶段合并流水线写入 git 账本，留出集门控决定保留项。可从 Python 的 evolve() 调用、CLI 或 Claude Code/Codex/OpenCode 等宿主使用。README 自述为研究参考实现而非生产系统，并注明吞吐前提是有待检验的假设；离线 demo 与测试无需 API key；[mcp] 需 Python ≥3.10，库本身支持 3.9。
+面向构建与优化 agent 的开发者：以自身任务数据为输入，N 个 worker 并行提出对提示词、多文件技能库、agent 目录与 agent 代码的修改 diff，单一聚合线程做五阶段合并并提交到 git 版本化账本，由 held-out 门控决定保留。提供 Python `evolve()`、CLI（plan/evolve/status/apply）与 MCP 服务器三种使用方式，可嵌入 Claude Code、Codex 等宿主。README 自称研究参考实现而非生产系统；凭据从环境变量读取，apply 前先备份。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- N worker 并行提出 diff、单一聚合器合并、留出集门控保留
-- 多文件技能库演化（skill_library），非单一 prompt
-- Python evolve()、CLI 与 Claude Code 等宿主三种使用方式
-- 离线确定性 demo 与 pytest，无需 API key
+- N workers 并行提议 diff，聚合器合并、held-out 门控保留
+- 演化对象含提示词、多文件技能库、agent 目录与代码
+- Python `evolve()` / CLI / MCP 服务器三种使用方式
+- 离线确定性 demo，无需 API key，约 10 秒完成
 
 ## 适用场景
 
-- 用自有数据集演化技能库或提示词
-- 从 Claude Code 等宿主内运行演化循环
-- 复现或注册演化算法端口做研究实验
+- 用自己的任务数据集迭代优化 agent 的提示词与技能库
+- 在 Claude Code 等 agent 宿主内调用演化能力
+- 对演化算法做研究与基准测量（CITATION.cff、bench 数据）
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L7: > **Gradient descent — but the parameters are agents.** AgentDescent evolves
 > L11: > kept. Use it from Python with one `evolve()` call, from the CLI, or from inside
-> L119: A **research reference implementation**, not a production system. The novelty is
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `63a17745c309` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `15f9f0d1e70a` · [字段定义](../../DATASET.md)*

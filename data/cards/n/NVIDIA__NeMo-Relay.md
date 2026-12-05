@@ -2,9 +2,9 @@
 
 ⭐ 279 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/NeMo-Relay) · [官网](https://docs.nvidia.com/nemo/relay) · 组织维护
 
-**给 agent 模型/工具调用加观测、管控与中间件的运行时库**
+**为 agent 的模型与工具调用提供观测、控制与中间件的运行时库**
 
-NVIDIA 开源的 agent 运行时库，将 agent 的模型调用与工具调用包进统一的运行时契约，提供作用域管理、生命周期事件与中间件。通过 CLI 附加到已支持的编码 agent，或通过 Python/Node.js/Rust SDK 嵌入自有代码；中间件可在调用执行前拦截、净化、脱敏或改写。输出统一事件流，可导出为 ATOF、ATIF、OpenTelemetry 或 OpenInference 格式。以插件机制启用可观测性、PII 脱敏、模型计价与自适应调优。目前为 beta 软件，API 与行为可能随版本变化。
+NVIDIA NeMo Relay 是一个多语言库与运行时，包裹 agent 的模型与工具调用以实现观测、控制与调优，无需重写既有 agent 栈。核心机制包括 Scopes 层级执行历史、生命周期事件、middleware/guardrail、插件配置，以及通过 ATOF/ATIF/OpenTelemetry/OpenInference 导出事件。支持通过 CLI 接入 Codex 与 Claude Code 等编码 agent，提供 Python/Node.js/Rust SDK 与 LangChain/LangGraph/Deep Agents/Google ADK 集成，并可部署为本地或远程 daemon 共享服务。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ NVIDIA 开源的 agent 运行时库，将 agent 的模型调用与工具调用�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在调用执行前施加中间件策略（阻断/净化/脱敏/改写）
-- 统一事件流导出 ATOF/ATIF/OpenTelemetry/OpenInference
-- Python、Node.js、Rust SDK 及 CLI，插件经 plugins.toml 启用
-- 模型计价估算每次调用成本，自适应插件调整缓存与请求提示
+- Python、Node.js、Rust 三个官方 SDK，Rust 为运行时行为基准
+- 单一事件流导出 ATOF/ATIF/OpenTelemetry/OpenInference
+- 中间件在调用点执行 guardrail、PII 脱敏与策略控制
+- CLI 网关捕获编码 agent 的 provider 流量，无需改应用代码
 
 ## 适用场景
 
-- 观测本地编码 agent 的模型与工具调用轨迹
-- 在企业 agent 中对工具调用执行安全与合规策略
-- 评估 agent harness 改动对行为的影响
-- 估算并调优 agent 运行的成本与延迟
+- 在本机观测 Codex 或 Claude Code 的模型与工具调用轨迹
+- 用 trace 证据评估 agent harness 的改动效果
+- 为自有应用的 LLM/工具调用加入策略与脱敏
+- 以 daemon 形式为多用户提供统一受管入口
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ NVIDIA 开源的 agent 运行时库，将 agent 的模型调用与工具调用�
 ## 证据(README 行号)
 
 > L14: NVIDIA NeMo Relay is a library that wraps your agents' model and
-> L22: - **Enforce policy at the call.** Middleware and guardrails can block,
-> L71: runtime contract for scopes, policy, plugins, and lifecycle events, instead of
+> L216: **Relay is not a dashboard.** Arize Phoenix, CoreWeave Weights & Biases, Langfuse, LangSmith, and other observabil
+> L257: Python, Node.js, and Rust are supported SDKs; Rust is the source of truth for
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `31dceead7175` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `384b3501ccd2` · [字段定义](../../DATASET.md)*

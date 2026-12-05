@@ -2,9 +2,9 @@
 
 ⭐ 269 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/genalyu/office-cursor) · 个人维护 · 中文 README
 
-**macOS Word/PPT 编辑助手：AI 建议先预览再采纳**
+**在 macOS 的 PowerPoint/Word 中预览 AI 修改建议，Tab 采纳**
 
-面向 Microsoft Word 和 PowerPoint 的开源 macOS 编辑助手：在文稿左下角显示 AI 修改预览，按 Tab 采纳。Word 支持段落改写、插入、对齐、标题设置与自动搜图；PowerPoint 支持页面修改建议、几何调整与公有领域素材插入。支持 Codex CLI、OpenAI、阿里云百炼三种模型连接，密钥存 macOS 钥匙串。当前为预览版，未做 Apple 公证，Intel Mac 需源码构建。
+一款 macOS 菜单栏应用：用户提交修改要求或提供素材后，应用生成对 .pptx/.docx 的编辑建议，在 Office 应用内以预览面板展示（如照片的大小与位置），原幻灯片保持可编辑；按 Tab 或点击采纳后写入正文/幻灯片，Word 中可对照原文与建议确认写入。需要 macOS 13+、桌面版 PowerPoint 或 Word，以及已登录的 Codex CLI 或应用内配置的模型 API。Apple Silicon 提供预编译安装包，Intel Mac 需从源码构建，当前安装包未经 Apple 公证。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 修改建议先预览、按 Tab 采纳，采纳后自动继续预测
-- 模型自行生成关键词搜索 Wikimedia Commons 公有领域/CC0 配图
-- 支持 Codex CLI、OpenAI、阿里云百炼三种模型连接
-- 输出原生可编辑对象，未采纳建议 15 秒自动更换
+- 在 PowerPoint/Word 原生界面内预览修改建议并按 Tab 采纳
+- 支持文字、布局与配图建议，采纳后对象可继续编辑
+- 通过 Codex CLI 一句话安装，应用自动检查 GitHub 新版
+- Office 在后台时继续准备建议，切回后重新核对当前页
 
 ## 适用场景
 
-- 在 Word/PPT 中按具体要求让 AI 改写文字或插入段落
-- 为幻灯片自动搜索公有领域配图并预览后插入
-- 保持对 AI 修改的逐步控制，逐条采纳或忽略
+- 给项目简报幻灯片自动补图并核对位置与大小
+- 在 Word 中逐条核对 AI 建议后写入正文
+- 通过菜单栏面板暂停/恢复自动预测或提交修改要求
 
 ## 场景标签
 
-`AI 助手` `AI 写作` `图像生成` · 领域:对话与助手
+`AI 助手` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: **Office Cursor 是用于 Microsoft Word 和 PowerPoint 的开源 macOS 编辑助手。** 留在文稿中查看左下角预览，按 Tab 采纳；需要提出具体要求时再打开控制窗口。
-> L90: 2. 在「模型连接…」选择 Codex CLI、OpenAI 或阿里云百炼。API 密钥保存在 macOS 钥匙串；Codex CLI 需先登录。
+> L5: **在 PowerPoint 里预览下一步修改，按 Tab 采纳。**
+> L37: 需要 macOS 13 或更高版本、桌面版 PowerPoint 或 Word，以及已登录的 Codex CLI 或在应用中配置的模型 API。预编译安装包适用于 Apple Silicon。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9e89ed00b1fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `635605c20011` · [字段定义](../../DATASET.md)*

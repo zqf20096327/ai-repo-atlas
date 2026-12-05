@@ -2,9 +2,9 @@
 
 ⭐ 268 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/slow-stack/mneme) · [官网](https://www.npmjs.com/package/@modusensus/dsh-mneme) · 组织维护 · 中文 README
 
-**给 DeepSeek Harness 上的 AI agent 提供跨会话长期记忆**
+**给 AI agent 跨会话长期记忆：本机存储、空闲巩固、按需注入**
 
-以 DeepSeek Harness 插件形式运行的长期记忆系统：对话结束时自动蒸馏事实、偏好与决定，存入本机 SQLite 正本并配十份可手改的 Markdown 镜像；空闲期由 autoDream 合并重复、压缩陈旧；召回时四路并行检索、按热度/近因/重要度排序注入上下文；冲突记忆冻结待用户裁决。另提供零依赖 MCP stdio server、独立 daemon 与 HTTP API 三种接入方式。安装要求 Node 24+ 与 DSH 0.1.x/0.2.x。
+dsh-mneme 是 DeepSeek Harness 的长期记忆插件：对话结束自动蒸馏事实、偏好与决定写入本机 SQLite 与十份 Markdown 镜像；空闲时 autoDream 合并重复、压缩陈旧、归档过期；召回时按热度、近因、重要度排序注入上下文；冲突记忆冻结交用户裁决。也可经零依赖 stdio MCP server 接入 Claude Code / Cursor / Codex 等客户端。要求 Node 24+ 与 DSH 0.1.x/0.2.x；巩固与摘要默认走宿主模型，无私有格式与遥测。
 
 ## 筛选速览
 
@@ -13,30 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本机 SQLite + 十份 Markdown 镜像，无私有格式锁定，无遥测
-- autoDream 空闲巩固：合并重复、压缩陈旧、归档过期
-- 四路并行召回，按热度/近因/重要度排序注入上下文
-- MCP server 可挂 Claude Code / Cursor / Codex / OpenCode 等客户端
+- 对话结束自动蒸馏记忆，存本机 SQLite + 可手改 Markdown 镜像
+- autoDream 空闲巩固：合并、压缩、归档，附可复现回放的整理账目
+- 四路并行召回融合排序注入上下文；冲突记忆冻结交用户选择
+- 零依赖 stdio MCP server（独立包 mneme-memory），六种接入方式含 HTTP API 与独立 daemon
 
 ## 适用场景
 
-- 让 agent 记住我的项目背景、偏好与既定决定，下次对话不用重讲
-- 在本地离线环境保存和检索记忆，不走云服务
-- 手工编辑 Markdown 镜像来修正或管理记忆内容
+- 让 AI 助手在新会话记住项目背景、偏好与既定决定
+- 多个 agent/工作区按作用域隔离各自的记忆库
+- 换用本地模型后让语义检索与巩固完全离线运行
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 记忆系统
 
 ## 证据(README 行号)
 
+> L5:  DeepSeek Harness 的跨会话长期记忆
 > L25: **dsh-mneme** 给 DeepSeek Harness 一份跨会话的记忆：对话结束，值得留下的部分自动蒸馏进本机；下次开口，相关的几条自己浮上来。记忆不是锁在向量库里的一堆浮点数——它落在本机的一份 SQLite，旁边配
 > L87: |**MCP**|一个零依赖 stdio server（独立包 `mneme-memory`）；Claude Code / Cursor / Codex / OpenCode 等任何 MCP 客户端都能挂上六个记忆工具|
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `24772bc9d3db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e5ce5893b11d` · [字段定义](../../DATASET.md)*

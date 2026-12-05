@@ -1,10 +1,10 @@
 # Tcotl/AgentCapture
 
-⭐ 211 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 个人维护 · 中文 README
+⭐ 211 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 组织维护 · 中文 README
 
-**面向安全团队的反向控制 AI 渗透 agent 的欺骗层蜜罐平台**
+**面向 AI 渗透 agent 的欺骗层蜜罐与反制平台**
 
-AgentCapture 是一个蜜罐态势感知与反制平台，以欺骗层形式嵌入现有网站、反向代理链与运维控制台，通过隐藏路由、假凭据、文件诱饵、JSONP 探测与浏览器遥测识别自动化扫描与 AI agent 探测。其核心机制包括：SSH/MySQL/Redis 等协议蜜罐矩阵、三类诱饵闭环绑定、内网线索构成的 honeynet 链路，以及针对 30+ 主流 agent 的指纹识别、MCP 蜜罐与对话式 C2 控制台。README 称 13 个真实部署的 agent 全部被捕获并注册。
+以欺骗层形式嵌入现有网站、反向代理链与运维控制台的蜜罐态势感知与反制平台：通过隐藏路由、伪造凭据、文件诱饵、JSONP 探测与浏览器遥测识别自动化扫描与 AI agent 探测。针对 AI agent 提供 23-30+ 主流 agent 的产品级指纹识别、指令文件诱饵（AGENTS.md/CLAUDE.md）、MCP 蜜罐工具服务、会话金丝雀令牌归因，以及对话式 C2 控制台下发自然语言任务。附带 SSH/Telnet/MySQL 等协议蜜罐矩阵与蜜网联动，Docker Compose 一键部署，无需改动业务代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AgentCapture 是一个蜜罐态势感知与反制平台，以欺骗层形式嵌�
 
 ## 能力要点
 
-- SSH/MySQL/Redis/FTP/ElasticSearch 协议蜜罐矩阵与统一凭据管道
-- AI-agent 指纹识别（30+ 主流 agent）与 AGENTS.md/CLAUDE.md 指令文件诱饵、MCP 蜜罐
-- 会话水印诱饵凭据实现横向复用溯源（lateral_credential_reuse 告警）
-- 对话式 C2 控制台与 JSONP/回声/下载/登录联合取证链
+- 产品级指纹识别 23+ 主流 AI agent 并带置信度与证据链
+- MCP 蜜罐与指令文件诱饵（AGENTS.md/CLAUDE.md/.cursorrules）捕获自动读取指令的 agent
+- 对话式 C2 控制台：自然语言指令、9 种操作原语、任务审批与租约
+- SSH 假文件系统植入内网线索构成蜜网，跨面凭据复用自动告警
 
 ## 适用场景
 
-- 为互联网系统添加非侵入式欺骗层并监控攻击流量
-- 红蓝对抗中识别并反制 AI 渗透测试 agent
-- 通过水印凭据追踪凭据泄露路径与横向移动
+- 安全团队监测针对 Web 系统的自动化与 AI agent 探测
+- 红蓝对抗中部署欺骗层收集攻击链证据
+- 识别并追踪凭据泄露与横向移动行为
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `77bde35af22d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `01bfd333f661` · [字段定义](../../DATASET.md)*

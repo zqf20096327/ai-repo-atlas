@@ -2,9 +2,9 @@
 
 ⭐ 289 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/gensecaihq/Wazuh-MCP-Server) · [官网](https://wazuhmcp.netlify.app/) · 组织维护
 
-**连接 LLM 客户端与 Wazuh SIEM 的 MCP 服务器**
+**把 Wazuh SIEM 接入 MCP 客户端的安全工具服务器**
 
-面向 SOC 场景的 Model Context Protocol 服务器：让 Claude、Open WebUI 等客户端通过 Streamable HTTP 查询 Wazuh 的告警、代理、漏洞与合规数据，并下发主动响应（封禁 IP、隔离主机等）。提供 55 个工具（41 读 / 14 写，写操作需显式授权 scope），内置 OAuth 2.0/OIDC 认证、RBAC 与审计日志。服务器自身不调用模型，可搭配 vLLM + Open WebUI 本地部署。仅支持 Wazuh 4.8.0–4.14.7，合规类工具需 Wazuh Indexer。
+面向 Wazuh SIEM 的 MCP 服务器：向 Claude、Open WebUI 等支持 Streamable HTTP 的 MCP 客户端提供 55 个安全工具，覆盖告警分诊、威胁狩猎、漏洞管理、合规检查（PCI-DSS/HIPAA/GDPR/NIST/ISO 27001）与主动响应（隔离、阻断、回滚、验证）。默认只读，写工具需显式 wazuh:write 作用域；支持 API key 换 bearer token、OAuth 2.0 + PKCE 及 OIDC 登录，带 RBAC 与审计日志。要求 Wazuh 4.8.0–4.14.11，5.x 不支持；Docker Compose 或 GHCR 多架构镜像部署。服务器本身不调用模型，本地模型需另配 vLLM + Open WebUI 栈。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 55 个工具覆盖告警分诊、威胁分析、合规检查与带验证/回滚的主动响应
-- 默认只读，14 个状态变更工具需 wazuh:write scope
-- OAuth 2.0+PKCE、OIDC 登录（Entra ID/Google/Okta/Keycloak）、JWT 令牌与作用域限制
-- 提供 vLLM + Open WebUI 本地模型组合与工具集过滤
+- 55 个工具分 8 个工具集：41 读 + 14 写，写工具需显式授权作用域
+- OAuth 2.0（授权码 + PKCE）、bearer token 与 OIDC 提供商（Entra ID、Okta、Keycloak 等）认证
+- 主动响应含隔离/阻断/回滚/验证四类工具，配审计日志
+- 本地化部署路径：vLLM + Open WebUI 组合栈与面向小模型的工具集过滤
 
 ## 适用场景
 
-- SOC 分析师用 Claude 等 AI 客户端分诊安全告警
-- 通过对话触发 Wazuh 主动响应（封禁 IP、隔离主机）并验证回滚
-- 本地模型环境下做 PCI-DSS/HIPAA/GDPR 等合规检查
+- 在 Claude Desktop 或 Open WebUI 中查询和分诊 Wazuh 告警与漏洞
+- 用对话式客户端执行主机隔离等主动响应操作并验证结果
+- 以本地模型对接 SOC 数据，避免 SIEM 数据出内网
+- 对 Wazuh 数据跑 PCI-DSS、ISO 27001 等合规检查
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
+> L3: **A Model Context Protocol (MCP) server for the Wazuh SIEM.**
 > L5: Lets an MCP client — Claude, Open WebUI backed by a local model, or any client that speaks Streamable HTTP — query a
-> L21: - **55 tools** in 8 toolsets: alerts, agents, vulnerabilities, threat analysis, compliance (PCI-DSS, HIPAA, SOX, GD
-> L112: The server does not call a model; it only executes tools. To keep SIEM data on-premises, pair it with a local mode
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `deab85c4bf21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `91d625061034` · [字段定义](../../DATASET.md)*

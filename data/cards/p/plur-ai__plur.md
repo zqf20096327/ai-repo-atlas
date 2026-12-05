@@ -2,9 +2,9 @@
 
 ⭐ 325 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/plur-ai/plur) · [官网](https://plur.ai) · 组织维护
 
-**给 AI agent 提供本地共享记忆的 MCP 记忆层**
+**为 AI agent 提供本地优先共享记忆的 MCP 记忆层**
 
-PLUR 为 AI agent 提供跨会话、跨工具、跨机器的持久化共享记忆：以本地纯文本 engram（YAML）存储纠错、偏好与约定，用户可直接读取、更正、删除。通过 MCP server 与 hooks 适配 Claude Code、Codex、Cursor、OpenCode、OpenClaw 等客户端，实现记忆自动注入；检索采用 BM25+本地嵌入混合，可完全离线运行，无云端调用。以 npm CLI 分发，提供 plur init/doctor 配置与诊断，支持 domain/scope 知识隔离及远程团队存储。
+面向 MCP 客户端的跨工具持久记忆层：agent 的纠正、偏好与约定以纯 YAML engram 存储在本地磁盘，可读取、更正与删除，无需云服务或 API 调用。检索默认 BM25 + 本地 BGE-small 混合，可选 BGE 重排序器提升召回，嵌入器不可用时回退 BM25。通过 npm 安装 CLI 与 MCP server，`plur init` 为 Claude Code、Codex、Cursor、OpenCode 等写入 hooks 与配置实现自动注入；支持 domain/scope 作用域与团队远程存储（PLUR Enterprise）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PLUR 为 AI agent 提供跨会话、跨工具、跨机器的持久化共享记�
 
 ## 能力要点
 
-- 本地纯文本 engram 存储，可读、可更正、可删除
-- 混合检索（BM25+本地嵌入），可完全离线、无需 API key
-- 7 个客户端带 hooks 自动注入，其余 MCP 客户端可用工具
-- domain/scope 按内容粒度的知识隔离与团队共享 scope
+- 记忆以纯文本 YAML engram 存于本地磁盘，开放格式可读改删
+- 混合检索（BM25+本地 BGE-small），嵌入器不可用时自动回退 BM25
+- 为 Claude Code/Codex/Cursor/OpenCode/Antigravity 等 8 类客户端提供 hooks 自动注入
+- 按 engram 内容设置 global/project/team 作用域，团队共享走远程存储
 
 ## 适用场景
 
-- 让 Claude Code 与 Codex 等多个工具共享同一份偏好与纠错记忆
-- 公司镜像/内网环境下本地运行 agent 记忆
-- 团队知识按 scope 隔离，避免全局记忆串项目
+- 让 Claude Code 与 Cursor 等多个 agent 工具共享同一份纠正与偏好记忆
+- 团队通过远程存储按 scope 共享项目知识
+- 离线/数据主权敏感环境下本地检索 agent 记忆
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ PLUR 为 AI agent 提供跨会话、跨工具、跨机器的持久化共享记�
 ## 证据(README 行号)
 
 > L13: Persistent, **open** memory for AI agents — local-first, zero-cost, shared across MCP tools (Claude Code, Codex, Cu
-> L56: ## Install
-> L157: Every MCP client can call PLUR's tools. Only some have an *adapter* — the hooks
+> L50: PLUR fixes this. Install it once, and corrections, preferences, and conventions persist — across sessions, tools, a
+> L87: **Set scope per engram, by content.** Scope is not a once-per-session setting — every `plur_learn` call takes its o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `accf419e4971` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7f214b2ab374` · [字段定义](../../DATASET.md)*

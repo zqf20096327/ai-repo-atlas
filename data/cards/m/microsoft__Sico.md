@@ -2,9 +2,9 @@
 
 ⭐ 287 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/Sico) · 组织维护
 
-**企业数字员工平台：构建、管理与持续进化 AI 劳动力**
+**企业 Digital Worker 平台：构建、管理与持续演进 AI 劳动单元**
 
-微软开源的 Digital Worker 基础设施，面向 BPO 提供商与希望用 AI 规模化运营流程的企业。平台以 Cortex（LLM 推理规划）/Action（技能与沙箱工具）/Memory（长期记忆与知识库）结构组织数字员工，通过执行、进化、评估三个循环实现人机共同进化：Reflector→Curator 管线从任务轨迹提炼 Playbook 注入下次运行（免训练），也支持回流模型训练。技术栈为 Go 后端 + Python Core + React 前端，经 gRPC 通信；提供 LLM Hub 统一模型接入、Android/Linux 沙箱、RBAC、技能版本管理与经验学习。部署需 Docker Compose 或 Kubernetes(Helm)，并需至少一个 LLM API key；评估循环为规划中功能。
+微软开源的平台，用于构建、管理和演进 Digital Worker——与人类操作员在生产任务中共同演进的 AI 执行单元。采用 Cortex（推理）/ Action（执行）/ Memory（记忆）架构，通过执行、演进、评估三个循环组织工作：执行循环产生带追踪的沙箱运行轨迹，演进循环以 Reflector→Curator 管道蒸馏为 Playbook 注入后续运行。支持多租户、RBAC、经验学习与沙箱（Android 模拟器/Linux 工作站）。技术栈为 Go 后端 + Python 核心 + React 前端，提供 Docker Compose 与 Kubernetes 部署方式。面向 BPO 服务商、企业与领域开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Cortex/Action/Memory 结构化数字员工架构与四类协作角色
-- Reflector→Curator 经验学习管线，免训练注入 Playbook 实现持续改进
-- LLM Hub 统一接入 OpenAI/Azure/Anthropic/Gemini/OpenRouter 等模型
-- Android 模拟器与 Linux 工作站沙箱池，含实时视图与操作轨迹
+- Cortex/Action/Memory 三层架构的 Digital Worker 能力单元
+- Reflector→Curator 经验学习管道，Playbook 免训练注入下次运行
+- LLM Hub 统一接入 OpenAI/Azure/Anthropic/Gemini/OpenRouter 等
+- 沙箱系统（Android 模拟器与 Linux 工作站）带实时视图与操作轨迹
 
 ## 适用场景
 
-- BPO 场景（黑盒测试、数据处理、客服、内容审核）中规模化运行 AI 劳动力
-- 企业构建带人机协同监督与持续进化的自动化工作流
-- 开发者注册、版本化管理并执行可复用的数字员工技能
+- 为 BPO 客户构建并运营 AI 工作团队
+- 将客户支持、内容审核等流程交给 Digital Worker 持续执行
+- 在操作员监督下让 agent 从真实任务中积累经验
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L28: Sico — Symbiotic Intelligence for CO-evolution— is an open-source platform for building, managing, and evolving **D
-> L109: - **Core**: agent reasoning, tool execution, LLM orchestration, experience accumulation.
-> L121: - **LLM Hub**: unified model runtime with adapters for OpenAI, Azure OpenAI, Anthropic, Gemini, OpenRouter, OpenAI
+> L29: Sico — Symbiotic Intelligence for CO-evolution— is an open-source platform for building, managing, and evolving **D
+> L122: - **LLM Hub**: unified model runtime with adapters for OpenAI, Azure OpenAI, Anthropic, Gemini, OpenRouter, OpenAI
+> L129: - **Deployable everywhere**: Docker Compose for local dev, Kind + Helm for local Kubernetes, Helm charts for produ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `cfe46067d5b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e15cf59e5a88` · [字段定义](../../DATASET.md)*

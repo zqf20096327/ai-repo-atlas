@@ -2,9 +2,9 @@
 
 ⭐ 263 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
 
-**给开发者的 AI 友好型全栈后台管理系统基座**
+**给开发者的 AI 友好后台管理基座：权限/审批/助手一体**
 
-FastAPI + React 19 的 monorepo 管理后台基础工程，包含后端、web 控制台、Electron 桌面模板与 Expo 移动模板。核心机制：RBAC 加行级数据权限、Feishu 风格审批工作流、权限绑定的 AI 助手（写操作预览确认并审计、经 MCP 网关暴露工具）、S3 断点续传、PostgreSQL/SQL Server/MySQL 三库切换。为 AI 协作开发设计：50+ 目录级 CLAUDE.md/AGENTS.md 规则文件、OpenAPI 生成类型契约、1600+ 真实依赖测试。
+基于 FastAPI + React 19 + shadcn/ui 的 monorepo 管理后台基座，覆盖登录、RBAC、行级数据权限、审批流（飞书式表单设计器）、文件上传、通知、定时任务与开放 API。AI 相关能力有两类：内置 AI 助手基于 pydantic-ai，工具调用受当前用户权限与数据范围约束、写操作需预览确认并留审计，外部系统可经 MCP 网关访问；仓库结构面向 AI 编码（50+ 目录级规则文件、OpenAPI 生成的类型契约、1600+ 真实依赖测试）。桌面端为 Electron，移动端为 Expo。要求 Node ≥22.13、Python ≥3.11、uv 与 Docker。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ FastAPI + React 19 的 monorepo 管理后台基础工程，包含后端、web �
 
 ## 能力要点
 
-- 行级数据权限：角色决定用户能看到哪些行
-- AI 助手权限与数据范围绑定，写操作预览确认并全程审计，附 MCP 网关
-- pnpm+turbo monorepo 覆盖 web/桌面/移动，一个 pnpm dev 启动前后端
-- 1,600+ 针对真实数据库与浏览器的测试，E2E 报告公开
+- 行级数据权限：同表按角色限定可见数据行
+- AI 助手权限绑定、写操作预览确认、调用审计，外接 MCP 网关
+- pnpm + turbo 单仓包含 web/桌面/移动/文档，pnpm arch:check 在 CI 强制分层
+- 1600+ 测试针对真实数据库与浏览器运行，无 mock
 
 ## 适用场景
 
-- 新管理系统项目跳过登录、权限、审批等通用模块，直接写业务逻辑
-- 需要按部门隔离数据可见范围的后台系统
-- 给已有后台接入权限受控的 AI 助手
-- 一套代码同时交付 web 管理台与桌面端
+- 为新业务系统快速搭起带权限与审批的后台
+- 让 AI 编码助手在单仓内同时改后端与前端
+- 需要桌面端（静默打印/自动更新）与移动端审批的管理系统
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` · 领域:效率与自动化
+ · 领域:后台管理系统/开发脚手架
 
 ## 证据(README 行号)
 
 > L9: Row-level permissions · multi-tab that keeps state · approval workflow · an AI assistant that can't overreach · S3 s
 > L71: - **An AI assistant that can't overreach** — it can do exactly what the signed-in user can do; write actions are pr
-> L41: The backend, the web admin console, a desktop template, a mobile template and the docs site live in one pnpm + turb
+> L100: |**AI assistant**|full-page chat + side drawer · tool calls bound by permissions and data scopes · preview + confi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7c4b420573a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7423989b7add` · [字段定义](../../DATASET.md)*

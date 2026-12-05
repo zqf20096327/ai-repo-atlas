@@ -1,10 +1,10 @@
 # WeftCut/WeftCut
 
-⭐ 491 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/WeftCut/WeftCut) · [官网](https://weftcut.com) · 组织维护 · 中文 README
+⭐ 491 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/WeftCut/WeftCut) · [官网](https://weftcut.com) · 个人维护 · 中文 README
 
-**可被任意 MCP 客户端驱动的开源桌面视频编辑器**
+**可由 AI agent 通过 MCP 驱动的开源视频编辑器**
 
-WeftCut 是一款跨平台（Windows/macOS/Linux）的开源非编（NLE）桌面应用，内置 localhost MCP server，发布全套编辑工具（放置、裁剪、分割、关键帧、字幕、混音等），由外部 agent 通过 MCP 连接驱动时间线，编辑实时落盘且可逐步撤销。核心机制：编辑器本体为完整 NLE，智能在应用外（不捆绑模型权重）；提供 Agent view 审查面板、Tack 评论协作、Timeline diff 审核与批量回滚，以及可由 agent 用 HTML/CSS 编写的时间线图层（Motif）。语音/视觉本地引擎为可选下载。Electron + Rust 技术栈，从源码构建需 Node 24+、Rust 与 Go。
+面向 macOS、Windows、Linux 的开源非线编（NLE）桌面应用：内置本地 MCP 服务器，将剪切、关键帧、字幕、混音、导出等编辑工具暴露给任意 MCP 客户端，agent 的编辑以时间线 diff 呈现，可一键全部批准或回滚；Tacks 机制支持在时间线区间上与 agent 留言交互。不捆绑任何 AI 模型，需用户自备 agent；也可完全手动编辑。Motif 功能让 agent 编写 HTML/CSS/SVG/WebGL 动效叠加层，逐帧确定性渲染。提供安装包与源码构建两条路径。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ WeftCut 是一款跨平台（Windows/macOS/Linux）的开源非编（NLE）桌�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,27 +20,26 @@ WeftCut 是一款跨平台（Windows/macOS/Linux）的开源非编（NLE）桌�
 
 ## 能力要点
 
-- localhost MCP server 暴露全套编辑工具，任意 MCP 客户端可驱动时间线
-- Agent view + Tacks + Timeline diff 提供编辑审查与一键 Approve/Revert
-- 完整 NLE 功能：A/B-roll 时间线、关键帧曲线、角色混音、硬件加速导出
-- Motif：以纯时间函数渲染的代码图层，agent 可编写新叠加元素
+- 本地 MCP 服务器暴露全部编辑工具（stdio 与 localhost HTTP，bearer token 认证）
+- 时间线 diff 与 Changes 面板：逐项审阅 agent 增删改，一键 Approve/Revert
+- Motif 代码动效：agent 写 HTML/CSS/SVG/WebGL，逐帧确定性渲染
+- 字幕转写支持本机 whisper.cpp、FunASR 或云端提供商，可导入 SRT/VTT/ASS
 
 ## 适用场景
 
-- 让编码 agent 直接在我正在观看的项目时间线上做剪辑
-- 对访谈素材自动找停顿、打标记，人工审核后批量裁剪
-- 用 agent 生成下三分之一字幕条、倒计时等动态叠加元素
-- 多 agent 协作剪辑，按连接隔离会话并锁定撤销历史
+- 用对话指令让 agent 完成粗剪、去气口、配乐调整等剪辑操作
+- 审阅 agent 的每条时间线改动后统一批准或回滚
+- 让 agent 为镜头编写下三分之一字幕条等动效叠加
+- 离线本机转写生成字幕并按角色混音
 
 ## 场景标签
 
- · 领域:视频创作/桌面工具
+ · 领域:视频创作工具
 
 ## 证据(README 行号)
 
-> L27: Most editors bolt AI on as a feature: a button that generates something, a sidebar that suggests a cut. WeftCut exp
-> L29: None of that rides on a stripped-down editor. Everything an agent can reach, you can do by hand, in a full NLE: A/B
-> L132: |**Agent surface**|MCP · streamable HTTP on localhost · stdio through the `weftcut` binary (Go, standard library o
+> L24: Most editors bolt AI on as a generate button or a sidebar. WeftCut hands your agent the editor itself: a local MCP 
+> L109: |**Agent surface**|MCP · streamable HTTP on localhost · stdio through the `weftcut` binary (Go, standard library o
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `79fb77459401` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5320735ecc17` · [字段定义](../../DATASET.md)*

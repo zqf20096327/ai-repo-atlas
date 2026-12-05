@@ -2,9 +2,9 @@
 
 ⭐ 246 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 组织维护 · 中文 README
 
-**给 AI 机器人与 agent 应用提供表情机器人头像组件**
+**为 AI 机器人提供可表达情绪状态的机器人头像组件**
 
-BoopFace（前身 Agent Robot Avatar）是一个基于 SVG 与原生 JavaScript 的 Web Component 机器人头像组件，零运行时依赖，用于为 AI 助手、agent 与聊天应用提供表情与状态反馈。30+ 表达覆盖思考、等待、成功、失败、语音监听/说话等状态；支持平面或 3D 头部、188 款皮肤、指针跟随与拖拽等交互。通过 connectAgent() 接入 AG-UI、OpenAI、Anthropic、Vercel AI SDK 等事件流自动切换表情，并支持语音对话的听/想/说表达序列。另有 BoopFace Embedded 可在 ESP32、STM32、Raspberry Pi Pico 板载屏幕运行。
+BoopFace 是一个以 SVG 与原生 JavaScript 构建的 Web Component 机器人头像组件，零运行时依赖，用于为聊天助手、编码 agent、桌面伴侣等界面提供表情与状态反馈。提供 30+ 种表情（等待、思考、成功、失败、语音监听/播报等），支持 2D/3D 两种视图与 188 个皮肤；AI 流事件（AG-UI、OpenAI、Anthropic Messages、Vercel AI SDK）可通过 connectAgent() 直接驱动表情切换，语音对话提供配套表情组合。嵌入式版本可在 ESP32/STM32/Raspberry Pi Pico 板载屏幕运行。lite 构建约 92 KB，MIT 许可。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@ BoopFace（前身 Agent Robot Avatar）是一个基于 SVG 与原生 JavaScript 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 Web Component + SVG + vanilla JavaScript，零运行时依赖，lite 版约 92 KB
-- 30+ 表达，AI 流事件（AG-UI/OpenAI/Anthropic/Vercel AI SDK）直接驱动表情
-- 语音对话表达序列（listening/waiting/speaking），音量驱动眼睛动画
-- BoopFace Embedded 支持 ESP32/STM32/Raspberry Pi Pico 板载屏幕
+- 30+ 种表情覆盖 agent 全部状态（等待/思考/成功/失败/语音）
+- connectAgent() 接入 AG-UI、OpenAI、Anthropic Messages、Vercel AI SDK 流事件
+- 188 个皮肤、17 个系列，2D/3D 双视图，零运行时依赖
+- BoopFace Embedded 在 ESP32/STM32/Raspberry Pi Pico 板载屏幕运行
 
 ## 适用场景
 
-- 给聊天机器人或 agent 界面加上会表达情绪的头像
-- 语音助手按听/想/说切换表情反馈
-- 在嵌入式开发板的小屏幕上显示机器人表情
+- 给聊天机器人或 AI 助手界面添加状态表情
+- 语音对话中显示监听/思考/播报状态
+- 在嵌入式设备屏幕上呈现机器人表情
+- 为桌面伴侣、虚拟宠物类应用提供头像
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:前端组件/AI 应用界面
 
 ## 证据(README 行号)
 
 > L13: BoopFace is a lightweight, expressive robot avatar component for AI bots, agents and interactive apps. Thinking, wa
-> L57: - Events from AI streams drive the expressions directly (AG-UI, OpenAI, Anthropic, Vercel AI SDK), voice conversati
+> L210: Hand the stream your AI SDK gives you to `connectAgent()`, and the avatar shows thinking, tool calls, replying, do
+> L221: Supports AG-UI, OpenAI (Responses, Realtime, Chat Completions), Anthropic Messages, the Vercel AI SDK and `useChat
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `826da4558996` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6c7acf0dffbe` · [字段定义](../../DATASET.md)*

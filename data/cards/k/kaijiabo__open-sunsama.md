@@ -2,9 +2,9 @@
 
 ⭐ 206 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/kaijiabo/open-sunsama) · [官网](https://opensunsama.com) · 个人维护
 
-**可被 AI 助手通过 MCP 控制的开源每日计划工具**
+**AI 可操控的开源日计划工具：看板、时间块、专注模式**
 
-开源每日计划应用，提供看板式任务管理、日历时间块拖拽、专注计时模式、任务滚动与例行任务；通过一键 MCP 连接器（OAuth 2.1 + PKCE）让 Claude、ChatGPT、Cursor 等 MCP 客户端读写任务与日程，共暴露 47 个带注解的工具，另有 JWT/作用域 API key 的 REST API。支持云端使用与 Docker 自托管，提供 Web、桌面（macOS/Windows/Linux）应用，移动端处于早期构建阶段；自托管时桌面与移动应用仅连接官方云。
+开源每日计划应用，核心为按日看板、拖拽时间块排程、带计时器的专注模式、任务滚动与想法板；通过 Google/Outlook/iCloud 日历同步、⌘K 命令面板与键盘优先导航组织一天。AI 侧暴露 MCP 服务器（托管端点与本地 stdio，共 47 个带只读/破坏性标注的工具）与 REST API，Claude、ChatGPT 等客户端经 OAuth 2.1 + PKCE 一键连接，无需 API key；本地服务器也可用 API key。支持 Docker 自托管，提供 Web 与桌面（macOS/Windows/Linux）应用及早期移动构建。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 47 个 MCP 工具覆盖任务、时间块、想法板、子任务、档案管理
-- OAuth 2.1 + PKCE 一键连接 Claude/ChatGPT，无 API key 配置
-- REST API 提供作用域 key（tasks:read 等 8 个 scope）
-- Docker Compose 一键自托管（PostgreSQL、Redis、API、Web）
+- MCP 服务器提供 47 个带只读/破坏性标注的工具，覆盖任务/时间块/想法/子任务
+- Claude 与 ChatGPT 一键 OAuth 连接器，一个 URL 无需 API key
+- REST API 覆盖全部功能，支持 JWT 与 scoped API key
+- Docker Compose 自托管，含 PostgreSQL、Redis、API 与 Web
 
 ## 适用场景
 
-- 用 Claude/ChatGPT 对话式规划今天的任务和时间块
-- 自托管计划工具并把数据留在自己服务器上
-- 以专注计时模式跟踪任务实际用时与估算差距
-- 与 Google Calendar/Outlook/iCloud 同步日程
+- 让 AI 助手读取日程、创建任务并按优先级做时间块排程
+- 自托管规划工具并保持数据在自己的服务器上
+- 看板+日历+专注计时器的方式安排每天的工作
 
 ## 场景标签
 
- · 领域:生产力/个人计划工具
+ · 领域:效率/个人任务管理
 
 ## 证据(README 行号)
 
 > L7: The open-source daily planner for time-blocking, focused work, and seamless AI integration.
+> L23: Most planners are closed boxes that your AI assistant can't see into. Open Sunsama is built to be driven by AI as m
 > L26: - **🗓️ Sunsama-style daily planning.** A kanban board of days, drag-and-drop time blocking, focus mode with a timer
-> L280: An open-source daily planner and task manager inspired by Sunsama. You plan each day on a kanban board, time-block
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e207f1fd0c27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a3a7a336febf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 194 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
 
-**为 llama.cpp/SGLang/vLLM 提供有界显存的稀疏 KV cache 卸载服务**
+**为三大推理引擎提供有界 VRAM 的稀疏 KV 缓存卸载服务**
 
-Zellige 开源的 KV cache 卸载引擎（OasisKV 架构的实现与扩展，v0.1 保留 oasiskv 命名空间）：将完整 KV 历史保存在 pinned 主存或 NVMe，GPU 上固定 W=2,048 token 工作集，在 GPU 上对逐出块打分并通过 PCIe 预取，驻留缓冲为静态形状，引擎的 FlashAttention/FlashInfer 内核与 CUDA 图无需修改即可运行。以 Python 包形式分发（pip install basinkv），通过补丁/插件分别接入三个推理引擎；MLA 架构（DeepSeek-V3/R1、GLM-5、Kimi K2）在初始化时被拒绝。README 的基准数字均来自其自测记录。
+面向 llama.cpp、SGLang 与 vLLM V1 的稀疏 KV 缓存卸载组件：将完整 KV 历史保存在锁定主机内存或 NVMe，每个注意力头在 GPU 上仅保留固定工作集（默认 2048 tokens），在 GPU 上对被驱逐块评分并通过 PCIe 预取。驻留 GPU 缓冲为静态形状，引擎原有注意力内核与 CUDA 图无需修改即可运行；无需重训练或新权重。Linux+CUDA 为主要验证目标，Apple Silicon Metal 已验证，Windows 为实验性，ROCm 编译通过。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@ Zellige 开源的 KV cache 卸载引擎（OasisKV 架构的实现与扩展，v0.
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- KV 历史卸载到主机内存或 NVMe，GPU 工作集固定（默认 W=2,048 token/头）
-- 以补丁或 KVConnectorBase_V1 插件方式接入 llama.cpp、SGLang、vLLM V1
-- 提供 Quest int8 与 SphereIndex wht_int4 两级压缩档位
-- 静态形状驻留缓冲，CUDA 图与原版注意力内核不改动
+- KV 历史卸载到主机 RAM/NVMe，GPU 工作集固定（默认 W=2048 tokens）
+- 静态形状驻留缓冲，兼容引擎原生注意力内核与 CUDA 图
+- 提供 int8 与 wht_int4 两档主机 KV 量化方案
+- 支持 llama.cpp、SGLang、vLLM V1 三种接入方式（补丁/安装器/插件）
 
 ## 适用场景
 
-- 在 24GB–80GB GPU 上本地跑 64K 到 256K+ 长上下文推理
-- 高并发多用户场景下的长上下文 serving
-- 未修改的 vllm serve 上启用 RAM/NVMe 前缀缓存
+- 在 24GB-80GB GPU 上运行 64K-256K+ 长上下文推理
+- 高并发多用户推理服务的 KV 内存优化
+- 为 vLLM 服务添加 RAM/NVMe 前缀缓存
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:LLM 推理基础设施
 
 ## 证据(README 行号)
 
 > L3: **Sparse KV offloading to host RAM and NVMe for `llama.cpp`, SGLang, and vLLM V1. No retraining, no new weights, and
-> L23: |**Local long context (64K to 256K+)** on 24 GB to 80 GB GPUs (`-np 1..256`)|`llama.cpp`|Pinned wiring patch (`ca12
-> L25: |**RAM/NVMe prefix caching** on unmodified `vllm serve`|vLLM V1|Out-of-tree `KVConnectorBase_V1` plugin (Mode 1)|`"
+> L5: Long-context serving hits a memory wall because the KV cache grows linearly with context. BasinKV caps each full-att
+> L20: ## Which engine should I use?
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2afc2c9b7da6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5fa07abeb4f7` · [字段定义](../../DATASET.md)*

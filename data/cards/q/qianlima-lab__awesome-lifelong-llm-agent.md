@@ -2,9 +2,9 @@
 
 ⭐ 339 · Python · 推送 2026-12-01 · [GitHub](https://github.com/qianlima-lab/awesome-lifelong-llm-agent) · [官网](https://arxiv.org/abs/2501.07278) · 组织维护 · 中文 README
 
-**为 LLM agent 终身学习研究提供论文与资源清单**
+**LLM Agent 终身学习论文清单：配套综述的资源库**
 
-配套综述论文《Lifelong Learning of Large Language Model based Agents: A Roadmap》（已被 IEEE TPAMI 接收）的论文集合仓库。按 Perception、Memory、Action 三个模块组织收录的论文，Memory 下再分工作记忆、情景记忆、语义记忆与参数记忆等子类，Action 下覆盖工具、Web、游戏环境及检索与推理类论文。条目以表格形式给出标题、发表场合与日期，收录工作含 ReAct、Reflexion、ToolLLM、Voyager 等，并提示通过 assets/paper.json 提交新论文，附中文版 README 与引用信息。
+该仓库是团队 TPAMI 综述论文《Lifelong Learning of Large Language Model based Agents: A Roadmap》的配套资源集合。按感知（Perception）、记忆（Memory）、行动（Action）三大模块组织论文条目，每个模块下再细分为单模态/多模态感知、工作记忆/情景记忆/语义记忆/参数记忆、工具/网页/游戏环境动作、检索与推理等子类；条目以标题/会议/日期表格呈现，收录从 2017 至 2026 年的相关论文。维护方提醒新增论文应通过 assets/paper.json 更新而非直接编辑 README。仓库提供中文版 README、BibTeX 引用信息，并发布了配套基准 LifelongAgentBench。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按感知/记忆/行动三模块组织论文清单，下设多个子类
-- 收录 ReAct、Reflexion、ToolLLM、Voyager 等 LLM agent 相关论文，附 venue 与日期
-- 提供配套 benchmark LifelongAgentBench 的论文、代码与数据集链接
-- 提供中文版 README 与 BibTeX 引用条目
+- 按感知/记忆/行动三模块及子类组织论文清单
+- 配套综述论文被 IEEE TPAMI 接收
+- 收录 2017-2026 年终身学习/持续学习相关论文
+- 提供中文版 README 与 LifelongAgentBench 基准链接
 
 ## 适用场景
 
-- 调研 LLM agent 终身学习/持续学习方向的相关工作
-- 按感知、记忆、行动模块查找对应研究论文
-- 追踪持续学习、增量学习与知识编辑方向的进展
+- 调研 LLM Agent 终身学习领域的研究脉络
+- 按感知/记忆/行动模块查找相关论文
+- 引用该综述作为研究综述参考
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Welcome to the repository accompanying our survey paper on **Lifelong Learning of Large Language Model based Agents:
-> L11: - **2025.06**: We are excited to release the first benchmark LifelongAgentBench for lifelong learning of LLM Agents
 > L21: ## 📒 Table of Contents
+> L26: ## Perception Module
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `edeb68a3a330` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d06772294b08` · [字段定义](../../DATASET.md)*

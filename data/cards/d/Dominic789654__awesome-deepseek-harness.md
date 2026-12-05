@@ -1,10 +1,10 @@
 # Dominic789654/awesome-deepseek-harness
 
-⭐ 453 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · 个人维护 · 中文 README
+⭐ 453 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · 组织维护 · 中文 README
 
-**面向 DSH 用户的 DeepSeek Harness 插件与技能生态目录**
+**DeepSeek Harness 插件/技能/MCP 生态策展清单**
 
-围绕 DeepSeek Harness（DSH，DeepSeek 官方 agent 运行时）的社区生态精选清单，按官方推荐、插件目录、Profiles 与 Patch 层等类别收录插件、技能、MCP 服务器、编排器与 UI 项目，多数条目附 star 数与安装命令（dsh plugin add）。维护方通过 #dsh GitHub topic 收录新插件，并有自动生成脚本汇总近 7 日新增；同时列出 deepseek-ai 官方仓库与团队负责人在 X 上的推荐系列链接。
+面向 DeepSeek Harness（DSH）agent 运行时的社区生态目录，收录插件、技能、MCP server、profile/patch 层、编排器与 UI 等条目，分官方精选、官方仓库、Rules、Profiles 等类别组织，标注 star 数与团队推荐日期。README 提供以 npx 启动 DSH Web UI 及用 `dsh plugin add` 安装社区插件的快速上手命令，并说明插件仓库需带 #dsh GitHub topic 方可被发现收录，中英双语维护，接受社区 PR。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按官方推荐/插件目录/Profiles 等类别组织的 DSH 生态条目
-- 条目多附 dsh plugin 命令、star 数与团队推荐日期
-- 以 GitHub #dsh topic 为收录依据，脚本自动汇总近 7 日新增
-- 提供英文/简体中文双语入口（README.zh-CN.md 同步）
+- 按插件/技能/MCP/编排器/UI/profile 层等类别组织的生态条目清单
+- 官方团队负责人 X 系列推荐的 Official Picks 条目与原文链接
+- 收录多个插件目录/市场站（dshfind、dsh-market、awesome-dsh-plugin）
+- 每 7 天自动生成新增条目区（脚本自动维护）
 
 ## 适用场景
 
-- 为 DeepSeek Harness 查找可安装的社区插件与技能
-- 了解 DSH 插件市场的目录站与评分体系
-- 为新插件作者提供发布与被收录的路径指引
+- 为 DSH 查找记忆、搜索、审批等社区插件
+- 插件作者了解 #dsh topic 规范并提交收录
+- 通过 profile/patch 层配置任务专用的 agent 运行形态
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L12: > A curated list of **plugins, skills, MCP servers, patch/profile layers, orchestrators, aggregators & UIs** for **
 > L18: This list collects the best of that ecosystem. Contributions welcome — see Contributing.
-> L55: ## Contents
+> L20: > **Tip for authors:** DeepSeek asks plugin repositories to carry the **`#dsh`** GitHub topic so they can be discov
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `f9ca2cf2b2d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ed0f45a51588` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 515 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/conductor) · 组织维护
 
-**开发者用 YAML 定义并运行多智能体工作流的 CLI 编排工具**
+**用 YAML 定义并运行多 Agent 工作流的 CLI 编排工具**
 
-微软出品的 Python CLI 工具，用单个 YAML 文件定义多智能体工作流（代码评审流水线、研究-综合流程、计划-实施循环等），通过 GitHub Copilot SDK、Anthropic Claude、Claude Agent SDK 等多后端驱动各 agent。路由基于 Jinja2 模板与表达式求值，编排环内不含 LLM，同一输入走相同路径；支持并行执行、子工作流组合、脚本与 MCP 步骤、条件路由、人在回路、迭代/超时限制，并提供实时 Web 仪表盘、Fleet Manager TUI 与 OpenTelemetry 追踪。要求 Python 3.12+。
+微软出品的命令行工具，基于 GitHub Copilot SDK 与 Anthropic Agents SDK 定义和运行多 Agent 工作流。工作流以单一 YAML 文件声明 Agent、提示词与路由，路由用 Jinja2 表达式求值实现确定性，不消耗编排决策的 token。支持并行执行、子工作流组合、shell/MCP 脚本步骤、条件路由、人机协同暂停、迭代与超时限制、Web 仪表盘与 OpenTelemetry 追踪。提供 curl 安装脚本及 uv/pipx/pip 从 GitHub 源码安装方式，要求 Python 3.12+。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- YAML 定义工作流，Jinja2 条件路由，编排决策不消耗 LLM token
-- 多 provider 后端（GitHub Copilot、Anthropic Claude、Claude Agent SDK 等）可切换
-- 并行执行、for_each 动态分组与可复用子工作流
-- Web 仪表盘 DAG 可视化、OpenTelemetry 追踪导出
+- YAML 定义多 Agent 工作流，Jinja2 条件路由，无 LLM 参与编排决策
+- 多后端：GitHub Copilot、Anthropic Claude、Claude Agent SDK、NousResearch Hermes、Azure Container Apps 沙箱（后两者实验性）
+- 并行执行、子工作流组合、MCP 步骤与 human-in-the-loop 暂停
+- Web 仪表盘 DAG 可视化、Fleet Manager TUI、OpenTelemetry 追踪导出
 
 ## 适用场景
 
-- 把代码评审流水线固化为版本可控、可复现的 YAML 工作流
-- 编排先研究后综合、先计划后实施的多 agent 流程
-- 在本地与 CI 中以相同方式运行同一份工作流定义
-- 通过 Web 仪表盘监控并行 agent 运行并在浏览器中处理人工审批
+- 把代码评审流水线定义成可版本控制、可在 CI 复现的 YAML 工作流
+- 搭建先研究后综合、先计划后实现的确定性多 Agent 流程
+- 用仪表盘监控运行中的工作流并处理人工审批节点
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L10: Conductor makes multi-agent workflows — code review pipelines, research-then-synthesize flows, plan-then-implement 
 > L13: - **Deterministic** — Routing uses Jinja2 templates and expression evaluation. First matching condition wins. No LL
-> L19: - **Multiple providers** - GitHub Copilot, Anthropic Claude, Claude Agent SDK (experimental), NousResearch Hermes (
+> L18: - **YAML-based workflows** - Define multi-agent workflows in readable YAML
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `31a1e44c7c7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `21e2c8390b2e` · [字段定义](../../DATASET.md)*

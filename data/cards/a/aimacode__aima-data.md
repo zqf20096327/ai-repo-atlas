@@ -2,9 +2,9 @@
 
 ⭐ 284 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-data) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**为 AIMA 教材算法配套的数据文件集**
+**AIMA 教材算法配套的数据文件集合**
 
-aima-data 是《人工智能：一种现代方法》（AIMA）教材算法配套的数据文件仓库，供 aima-java、aima-python、aima-lisp 等各语言实现共用同一批数据。内容分四类：机器人定位的距离数据、机器学习数据集（如 iris.csv）、英文文本语料，以及逻辑问题（如以 DIMACS/CNF 格式编码的斑马谜题供 SAT 求解）。仓库本身只提供数据文件及其来源说明，不包含算法实现或运行代码。
+Russell 与 Norvig《人工智能：一种现代方法》配套算法所用数据文件的仓库，设计为供 aima-java、aima-python、aima-lisp、aima-javascript 等多语言实现共用同一份数据。数据分为五类：机器人定位测距数据、机器学习数据集（iris.csv、orings.csv 等）、文本语料、逻辑问题（CNF 格式 Zebra 谜题）、OpenStreetMap 地图（柏林/罗马尼亚等样例）。仓库列出各文件清单与说明，接受贡献并记录作者信息。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ aima-data 是《人工智能：一种现代方法》（AIMA）教材算法配套
 
 ## 能力要点
 
-- 四类数据：机器人定位距离数据、机器学习数据集、英文文本、逻辑问题
-- 同一数据文件可在 aima-java/aima-python/aima-lisp 等多个实现间复用
-- 提供数据文件的来源描述（如 ascii-robotdata1.txt）
+- 五类数据：测距数据、机器学习数据集、文本、逻辑问题、OpenStreetMap 地图
+- 同一份数据文件可供 aima-java/aima-python/aima-lisp/aima-javascript 等实现共用
+- 含 CNF（DIMACS 风格）编码的 Zebra 谜题用于 SAT 求解
+- OpenStreetMap 地图样例来自 aima-java 的 aimax-osm 项目
 
 ## 适用场景
 
-- 为 AIMA 教材的算法实现提供标准测试数据
-- 教学场景下复现书中的机器学习与逻辑求解示例
+- 为 AIMA 教材各语言实现练习加载统一的测试数据
+- 教学场景中使用 iris、orings 等经典数据集演示机器学习算法
+- SAT 求解实验使用现成的 CNF 谜题数据
 
 ## 场景标签
 
- · 领域:AI 教育/数据集
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Data files for the algorithms of the book *Artificial Intelligence: A Modern Approach*.
-> L8: 1. Range data for Robot Localization
-> L45: `aima-python` · `aima-java` · `aima-csharp` · `aima-scala` · `aima-julia` · `aima-lisp` · `aima-javascript` · `aima
+> L6: The data is divided into five types:
+> L4: The idea is that the same data files can be used with any of the implementations: `aima-java`, `aima-python`, `aima-
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9bc5aaf7b2f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `245ace6ee385` · [字段定义](../../DATASET.md)*

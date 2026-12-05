@@ -2,9 +2,9 @@
 
 ⭐ 306 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
 
-**给 JVM 开发者的 GPU 上 LLM 推理与服务引擎**
+**JVM 上的 GPU LLM 推理与服务引擎，纯 Java 实现**
 
-纯 Java 编写的 JVM 原生 LLM 推理与服务引擎：Transformer 核由 Java 编写，经 TornadoVM 在运行时 JIT 编译为 CUDA、OpenCL 或 Metal，无需 JNI 与逐 GPU 原生重编译。读取 GGUF 模型文件，按模型家族加载，提供 CLI（run/chat/serve/bench）与 Java API；serve 暴露 OpenAI 兼容 HTTP 接口，支持流式、批式 prefill、多 GPU 层拆分与 NCCL 传输。可作为 LangChain4j 模型提供者与 Quarkus LangChain4j 推理引擎接入。需 JDK 21/22+ 与 GPU 厂商驱动。
+基于 TornadoVM 的 JVM 原生 LLM 推理与服务引擎：Transformer 内核以 Java 编写，运行时 JIT 编译到 CUDA/OpenCL/Metal，后端自动检测并可切换。读取 GGUF 模型（F16 至 4-bit），支持多 GPU 分层拆分、cuBLAS/cuDNN/MLX 库调用与 NCCL 传输。提供 CLI（run/chat/serve/bench）与 Java API，serve 暴露 OpenAI 兼容 HTTP 接口，并作为 LangChain4j 的模型提供者和 Quarkus LangChain4j 推理引擎。需 JDK 21 或 22+ 与 GPU 厂商驱动。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 同一 jar 在 NVIDIA、Intel、AMD、Apple Silicon GPU 上运行，后端经 TornadoVM 自动检测
-- OpenAI 兼容 HTTP 服务（/v1/chat/completions 等），支持流式与连续批处理（实验性）
-- 支持多 GPU 层级拆分（--tensor-split）与 NCCL 跨卡传输
-- 官方 LangChain4j 模型提供者与 Quarkus LangChain4j 推理引擎
+- TornadoVM JIT 编译 Java 内核到 CUDA、OpenCL、Metal，无需 JNI 与各 GPU 原生重编译
+- OpenAI 兼容 HTTP 服务（/v1/chat/completions 等，含流式与实验性 continuous-batching）
+- 支持 20+ 模型家族的 GGUF，包括 Qwen、Llama 3、GLM、DeepSeek-R1-Distill 等
+- 模型可按层拆分到多个 GPU，NCCL 或 host 传输
 
 ## 适用场景
 
-- 在 Java 应用中直接加载 GGUF 模型做本地文本生成
-- 用 Java 微服务对外提供 OpenAI 兼容的 LLM API
-- 将大模型按层拆分到多张 GPU 上运行
+- 在 Java 服务中嵌入本地 LLM 推理而不引入第二套原生工具链
+- 同一 jar 在 NVIDIA、Intel、AMD、Apple Silicon GPU 上运行推理
+- 为 LangChain4j/Quarkus 应用提供本地模型提供者
+- 用 bench 命令输出 llama-bench 风格的 pp/tg 表
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L16: **jitLLM** is a JVM-native LLM inference and serving engine. You write and ship plain Java; **TornadoVM** JIT-compi
 > L20: Serve it behind an **OpenAI-compatible API**, embed it in **LangChain4j** or **Quarkus**, or run it from the CLI in
-> L28: - ⚡ **Built to serve.** OpenAI-compatible HTTP server (`jitllm serve`) with streaming, batched prefill on tensor co
+> L27: - 🔌 **Drop-in for the Java AI stack.** Official LangChain4j model provider and Quarkus LangChain4j inference engine
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7d7ecc61d210` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0d6c8e463746` · [字段定义](../../DATASET.md)*

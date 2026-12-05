@@ -2,9 +2,9 @@
 
 ⭐ 293 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Tencent-Hunyuan/Hyra-results) · [官网](https://hy.tencent.com/research/hyra) · 组织维护 · 中文 README
 
-**腾讯混元研究 Agent Hyra 的科研成果工件合集仓库**
+**腾讯混元自主科研 Agent Hyra 的研究成果与开源模型合集**
 
-腾讯 Hyra（Hunyuan Research Agent）发布页的配套工件仓库，收录该 agent 在科学、数学、工程与创意设计等开放问题上产出的解决方案，随发布博客一同公开。每个目录存放最终解的工件及复现脚本，涵盖数学证明（Lean 4 形式化）、EEG/PDE/单细胞/力场等基础模型权重与代码包、量子码距离证书等；结果表逐项与先前已发表最优值对照并给出指标定义与来源引用。
+该仓库收录腾讯混元自主科研 Agent Hyra 与 Hyra 2.0 产出的研究工件：数学定理证明与反例、开源基础模型权重（力场、蛋白质语言模型、单细胞嵌入、PDE、EEG 等，附推理代码与技术报告）、基准纪录及研究工具（hyqec、HyProver）。每项结果附带可独立核验的工件（证明文件、论文、证书）。各任务文件夹含复现说明，模型包可通过 pip 从 GitHub 子目录安装。仓库采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录多个 AI4Science 基础模型的权重、包与代码（HyEEG、HyPDE、HyCell、HyFF、HyInv、HyPLM-Flash）
-- 数学结果附带 Lean 4 形式化与机器验证证明（如 drat-trim 检查的 SAT 证明）
-- 结果表逐项标注先前最优来源与指标定义，附复现脚本
+- 收录带可独立核验工件的研究成果：证明、论文、证书、模型权重
+- 6 个开源模型附权重、推理代码与技术报告，pip 可安装
+- 提供 hyqec、HyProver 等研究工具及任务级复现说明
 
 ## 适用场景
 
-- 查阅 Hyra agent 在各科学/数学问题上产出的结果工件
-- 下载并复现其发布的 EEG、PDE、单细胞等模型权重与代码
-- 核对各结果相对先前已发表值的指标与证明材料
+- 查阅 Hyra 在数学与 AI4Science 问题上的结果并复现验证
+- 下载并使用 HyFF/HyPLM-Flash 等开源科学模型
+- 跟踪各基准纪录的既往最优来源与测量口径
 
 ## 场景标签
 
@@ -36,9 +36,9 @@
 
 ## 证据(README 行号)
 
-> L3: Companion artifacts for **Hyra**: **H**un**y**uan **R**esearch **A**gent.
-> L5: This repository collects concrete solutions that Hyra produced across a range of
-> L139: |Track|Task|Metric|Prev best|Hyra|
+> L17: This repository is the official companion to both releases. Every result comes
+> L55: ## Open models
+> L113: │   ├── hyff/ hyplm_flash/ hyinv/ hycell/ hypde/ hyeeg/   # open models (pip-installable)
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67c3c2110089` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1611174042ce` · [字段定义](../../DATASET.md)*

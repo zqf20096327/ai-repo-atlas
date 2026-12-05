@@ -1,10 +1,10 @@
 # devlint/GitWand
 
-⭐ 201 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 个人维护
+⭐ 201 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 组织维护
 
-**给开发者的 Git 客户端：自动解决琐碎合并冲突并集成 AI 工作流**
+**原生 Git 客户端：确定性冲突自动解决与 AI 辅助工作流**
 
-基于 Tauri 2 + Vue 3 的原生桌面 Git 客户端，覆盖改动、历史、分支、push/pull 等日常流程。核心是确定性冲突解决引擎：12 个模式中 8 个自动应用，其余交由人工并给出完整追踪，每个 hunk 携带组合置信分。另集成 PR 代码审查（支持 GitHub/GitLab/Bitbucket/Azure DevOps/Gitea/Forgejo）、MCP Agent 会话、AI 终端标签页、内联 AI 审查等 AI 辅助功能。通过 GitHub Releases 提供安装包，MIT 许可。
+基于 Tauri 2 与 Vue 3 的桌面 Git 客户端，覆盖暂存、提交、分支、推送/拉取等日常工作流；核心是冲突解决引擎，按模式注册表（12 个模式、8 个自动应用）自动处理琐碎冲突，其余以完整 trace 呈现给用户。自 v1.3 起 AI 参与分支命名、PR 撰写、hunk 级审查、语义 squash 与自然语言提交搜索；v2.8 起支持 MCP Agent Sessions 与集成终端中的 Claude Code/Codex 标签页。提供 macOS/Linux/Windows 安装包与 winget 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 12 个确定性冲突解决模式，8 个自动应用，复杂冲突给出完整追踪
-- 合并前预览引擎基于 git merge-base/merge-file 模拟结果
-- PR 工作流支持 6 个代码托管平台，OAuth 设备流登录
-- 集成终端含 claude/codex 标签页，AI 任务在隔离 worktree 中运行
+- 冲突解决引擎：12 个模式注册表，8 个自动应用，每个 hunk 携带 ConfidenceScore
+- 跨 GitHub/GitLab/Bitbucket/Azure DevOps/Gitea/Forgejo 的 PR 浏览与内联审查
+- Agent Sessions（MCP）与集成终端中的 claude/codex 标签页，可在隔离 worktree 中运行 AI 任务
+- Git Tree 主视图以 SVG 渲染分支拓扑 DAG
 
 ## 适用场景
 
-- 日常 Git 操作中减少琐碎合并冲突的手工处理
-- 在一个应用内跨多个代码托管平台浏览与审查 PR
-- 在隔离 worktree 中启动 AI agent 完成任务后合并回主分支
+- 日常 Git 操作：暂存、提交、分支、推送/拉取与合并预览
+- 合并前预判冲突结果，自动解决琐碎冲突、手动处理其余
+- 在一个应用内完成多 forge 的 PR 创建与代码审查
+- 在隔离 worktree 中一键启动 AI 编码任务并合并回结果
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5:  A fast, native Git client with built-in smart conflict resolution
 > L23: GitWand is a lightweight, native Git client built with Tauri 2 and Vue 3. It covers the full daily workflow — chang
 > L99: Language (English, French, Spanish, Brazilian Portuguese, Simplified Chinese — OS auto-detected), theme (dark/light
-> L126: GitWand's core engine (`@gitwand/core`) automatically resolves trivial Git merge conflicts. It never touches compl
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e3c36a76b4a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7adeb7290d16` · [字段定义](../../DATASET.md)*

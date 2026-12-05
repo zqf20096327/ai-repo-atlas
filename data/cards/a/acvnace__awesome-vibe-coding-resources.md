@@ -1,10 +1,10 @@
 # acvnace/awesome-vibe-coding-resources
 
-⭐ 365 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/acvnace/awesome-vibe-coding-resources) · [官网](https://yangmao.ai) · 个人维护 · 中文 README
+⭐ 365 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/acvnace/awesome-vibe-coding-resources) · [官网](https://yangmao.ai) · 个人维护
 
-**面向用 AI 编程的开发者的 vibe coding 资源清单**
+**面向 AI 辅助开发者的 vibe coding 工具与资源清单**
 
-一个以 awesome list 形式维护的策划清单，收录 vibe coding 相关工具、资源与新闻，按浏览器工具、移动端优先工具、IDE 与代码编辑器等分区组织条目，每个条目附一句事实性简介。README 定义了贡献规则：提交需使用对应分区、附简短描述，排除广告与联盟链接，涉及自身利益须披露，且 PR 需 Star 仓库并通过审查。清单本身不提供可运行软件，仅做条目聚合与链接。
+以 awesome-list 形式组织的中立资源目录，收录 vibe coding 相关工具、资源与新闻，按浏览器工具、移动端工具、IDE 与代码编辑器等章节分类。每条目附一句话事实性描述，涵盖提示词构建的网站/应用/游戏/图书生成器、自托管的 agent 会话管理面板、AI 代码编辑器等。通过 Pull Request 接受社区贡献，要求贡献者 Star 仓库并通过审查检查，禁止广告、联盟链接与折扣码，涉及自身项目须披露。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按浏览器工具、移动端工具、IDE/编辑器等分区组织条目
-- 条目覆盖浏览器内应用构建器、AI 代码编辑器、自托管 agent 会话管理等类型
-- 明确贡献规范：事实性描述、排除广告与联盟链接、利益披露
+- 按 Browser-based / Mobile-first / IDE 等章节组织的资源分类
+- 贡献规则要求事实性描述并披露利益关联
+- 条目覆盖从提示词建站工具到自托管 agent 控制台的多种类型
 
 ## 适用场景
 
-- 查找可用的 vibe coding 工具与 AI 应用构建器
-- 了解 AI 编码编辑器和 agent CLI 管理工具的生态
-- 按分区向清单提交新的 AI 编程资源
+- 想找适合 vibe coding 工作流的工具时浏览目录
+- 想把自己发现的 AI 开发资源提交到公共清单
+- 了解 AI 应用构建器与 agent 远程控制工具的生态
 
 ## 场景标签
 
@@ -36,9 +36,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome Vibe Coding Resources
 > L3: > :clipboard: A curated list about vibe coding tools, resources and news
-> L13: ## Contents
+> L9: Add resources that help people build, test, or ship software with AI. Use the relevant section and give a short, fac
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `21ec55af56a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6e13df736d54` · [字段定义](../../DATASET.md)*

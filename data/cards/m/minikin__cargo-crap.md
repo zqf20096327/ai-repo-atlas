@@ -2,9 +2,9 @@
 
 ⭐ 439 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/minikin/cargo-crap) · 个人维护
 
-**为 Rust/TS/JS 代码计算 CRAP 分数并找出复杂未测函数**
+**为 Rust/TS/JS 代码计算 CRAP 分数、定位复杂未测函数的工具**
 
-提供 cargo-crap（Rust，syn 解析）与 crapts（TypeScript/JavaScript，oxc 解析）两个工具，按 CRAP 公式（圈复杂度与覆盖率）给函数打分，读取 LCOV 或 Istanbul 覆盖率文件，不自行运行测试。支持终端表格、markdown、pr-comment、SARIF 等输出格式，可在 CI 中按阈值或基线回归使构建失败，GitHub Action 可在 PR 上发布增量评论。另提供结构性重复函数分组与可选的 LLM triage（TypeSafe 或 OpenAI，需配置开关与 API key），以及六项可维护性结构信号。
+cargo-crap 与 crapts 分别计算 Rust 与 TypeScript/JavaScript 函数的 CRAP 分数（圈复杂度与行覆盖率的组合公式），从 LCOV 或 Istanbul 覆盖文件读取数据，不运行测试本身。支持本地报告、CI 门禁（基线回归、变更函数门）、PR 评论、SARIF 上传与六项结构信号；自 0.6.0 起可列出结构重复的函数组，并可通过 TypeSafe 或 OpenAI 对重复对做分类裁定，该功能需配置开启。MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 读取 LCOV/Istanbul 覆盖率文件计算函数级 CRAP 分数，不运行测试
-- CI 门禁：按阈值失败、基线回归失败、PR 增量评论与 SARIF 上传
-- 结构性重复函数分组，可选 TypeSafe/OpenAI triage（需配置与 API key）
-- 六项结构信号（嵌套深度、长度、bumps、复杂条件、stub、panic 位点）
+- 计算 CRAP 分数：comp² × (1−cov/100)³ + comp，定位复杂且未测的函数
+- 读取 LCOV（Rust）或 LCOV/Istanbul JSON（TS/JS），不运行测试
+- CI 门禁：阈值失败、基线回归、变更函数门与 PR 评论
+- 结构重复函数分组，可选 TypeSafe/OpenAI 三问 triage
 
 ## 适用场景
 
-- 在 CI 中拦截覆盖率下降或复杂度上升的函数变更
-- 找出 AI 生成代码中复杂且无测试的函数
-- 对比分支与 main，门禁仅针对被改动的函数
-- 对重复函数分组并判定哪些值得合并
+- 在 CI 中当 CRAP 分数越过阈值或上升时使构建失败
+- 查看代码库中哪些复杂函数缺少测试覆盖
+- 找出结构重复的函数并判断是否值得合并
 
 ## 场景标签
 
- · 领域:开发者工具/代码质量
+ · 领域:开发工具/代码质量分析
 
 ## 证据(README 行号)
 
 > L18: cargo-crap and crapts find the functions that are both complex and
-> L200: Triage sends both function bodies to the provider you pick, so it stays off
-> L232: `--format json` carries the same reasons for coding agents to act on.
+> L185: triage on, a model from TypeSafe (the default)
+> L201: Triage sends both function bodies to the provider you pick, so it stays off
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `594ca80eeae0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `32fa22fb28ed` · [字段定义](../../DATASET.md)*

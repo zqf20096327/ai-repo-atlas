@@ -2,9 +2,9 @@
 
 ⭐ 307 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
-**为开发者提供每日更新的免费 LLM API 排名与数据文件**
+**免费 LLM API 每日榜单：按质量排序并标注数据用途**
 
-每日重建的免费 LLM API 清单：按公开基准指数与 LM Arena 评分以 55/45 加权计算 0-100 分，无实测数据的模型按家族继承或规模估算并封顶；每行标注实际服务方是否会用提示词训练及保留时长。data/models.json 提供稳定 URL 与完整字段说明，历史快照存于 data/history。评分方法为 scoring/score.js 纯函数，可 clone 后用 npm 重跑、改权重并提交 PR。附各提供方免费层限流与数据政策对比表，另维护者提供基于该排名的 OpenAI 兼容路由服务 ZeroLimitAI。
+每日更新的免费 AI 模型清单（当前 13 个免费聊天模型），按仓库内开源评分脚本排名；评分结合 Artificial Analysis 基准指数与 LM Arena 评分，未测量模型按家族或参数量折算。每行标注服务方是否可能用你的提示词训练及保留时长，数据以 models.json 发布并保留每日快照，可用 jq/JS/Python 读取；评分方法为纯函数，可克隆后修改权重重跑。维护方另提供基于同一排名的 ZeroLimitAI 路由端点。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每日自动重建的免费模型排名，评分脚本可读可重跑
-- 逐行标注服务方的提示词训练与数据保留政策
-- data/models.json 稳定 URL，附 curl/jq、JS、Python 消费示例
-- OpenRouter、Groq、Google AI Studio 等免费层限流与数据政策对比表
+- 开源评分方法（scoring/score.js 纯函数）可修改权重重跑
+- 每行标注服务方数据政策：是否训练、保留时长
+- data/models.json 每日再生并保留历史快照，含 JSON 字段文档
+- ids 为 OpenRouter 格式，可直接用于 OpenAI SDK/LiteLLM/Cline 等工具
 
 ## 适用场景
 
-- 挑选支持工具调用且声明不训练提示词的免费模型
-- 在自己的代码里直接读取 models.json 获取今日排名
-- 查看各免费端点当前限流与数据使用条款再决定调用哪里
+- 为项目挑选免费 LLM 时查看质量排名与免费额度限制
+- 发送客户数据前确认免费端点是否会用提示词训练
+- 以 JSON 数据源程序化获取当日最佳免费模型 id
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L10: **A daily-updated list of every free AI model (free LLM API) available right now,
 > L26: - **It is data, not just a page.** `data/models.json` is
-> L175: The whole method is `scoring/score.js` (pure: no network,
+> L177: The whole method is `scoring/score.js` (pure: no network,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `85a392ee41cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c489faf1deef` · [字段定义](../../DATASET.md)*

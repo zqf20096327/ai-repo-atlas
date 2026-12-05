@@ -1,35 +1,35 @@
 # 122-syf-wcy/PhysicsOS
 
-⭐ 288 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/122-syf-wcy/PhysicsOS) · [官网](https://physics.dongsiwei.com) · 个人维护 · 中文 README
+⭐ 288 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/122-syf-wcy/PhysicsOS) · [官网](https://physics.dongsiwei.com) · 组织维护 · 中文 README
 
-**面向初高中物理学习的公益可视化 AI 智能体：AI 解题+物理引擎仿真**
+**面向初高中物理教学的开源可视化实验与学习平台**
 
-面向初高中物理教学的个人物理实验与学习平台（非学校 LMS）。AI 理解题面后调用物理引擎，将力学、电磁、光学、机械波等十二类物理过程转化为可交互、可校验的可视化场景；会话 Agent 通过 physics_solve_question 等七个工具解题、开实验、改条件，数值全部来自领域引擎并逐项验证。运行在 DeepSeek Harness Web Client 之上，含 80 道内置题、题转实验室与跨设备学习记录同步。公测阶段，单副本部署，需 Node.js>=24 与 Git submodule/overlay 流程启动。
+PhysicsOS 提供 Web 端（React/TypeScript/Vite）的助教、实验室、教学工具与管理后台，学生可修改参数、查看轨迹与受力、保存实验记录，教师可使用题库、组卷、画布和课件组织讲解。AI 助教负责理解题目、组织讲解和选择工具，数值仿真与物理结论由独立的 TypeScript 仿真服务和验证器计算，模型输出本身不作为核验结果。后端为 FastAPI 与 PostgreSQL/pgvector，提供 Docker 验证配置，按 Apache License 2.0 授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 十二类物理实验领域引擎（力学/电路/电磁感应/光学/机械波等），数值由引擎给出并带验证测试
-- Agent 通过七个工具调用物理引擎解题与仿真，数值不来自模型本身
-- 80 道内置题的 Question Runtime/Engine/Verifier/Observation 链，题与实验室共享同一 PhysicsScene
-- 用户侧公共模型背后为管理员可运维的模型通道与号池
+- AI 助教理解题目，独立物理引擎负责仿真与核验
+- 学生改参数看轨迹受力，教师用题库、组卷、画布和课件
+- 独立沙箱 Chromium 验证器与 Three.js 作品工具链
+- 含 Android 学生端与 Docker 验证部署配置
 
 ## 适用场景
 
-- 学生输入物理题，获得 AI 讲解与引擎给定的可视化可复现场景
-- 在实验中心调节参数观察电路、磁场、机械波等物理过程
-- 教师以个人账号演示实验与解题链路
+- 课堂上演示抽象物理过程的可交互仿真
+- 学生课后自己调参数观察轨迹和受力变化
+- 教师结合题库和组卷组织讲解
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L22: PhysicsOS 是一个面向初高中物理学习的公益可视化智能体，通过 AI 理解题目并结合物理引擎，将抽象物理过程转化为可交互、可观察、可计算、可验证的真实物理场景。
-> L83: - Harness 会话里的模型可以真正调用物理引擎：Agent 预设「物理学习模式」（`physics-student`）挂载 `@deepseek-ai/dsh-tool-physicsos`，模型通过 `physics_so
+> L5: PhysicsOS 是面向初高中物理教学的开源实验与学习平台。学生可以改参数、看轨迹和受力、保存实验与学习记录；教师可以结合题库、组卷、画布和课件组织讲解。它以个人学习和课堂演示为主，不替代学校的教务系统。
+> L7: AI 助教负责理解题目、组织讲解和选择工具。数值仿真和可核验的物理结论由独立引擎计算，模型输出本身不是核验结果。普通演示继续使用声明式播放器。Three.js 作品支持独立源码、离线编译和私有交付，默认关闭；只有独立执行域名、浏览器
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `127a66f7f9ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d5fa0b2bab3d` · [字段定义](../../DATASET.md)*

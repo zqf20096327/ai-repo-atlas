@@ -2,9 +2,9 @@
 
 ⭐ 306 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/seacen/meetcap) · [官网](https://meetcap.seacen.dev) · 个人维护 · 中文 README
 
-**Mac 端本地转录会议并生成纪要的会议助手**
+**本地实时转录会议、生成纪元并支持 AI agent 驱动的会议助手**
 
-macOS 桌面应用：录制任意会议（应用/浏览器标签/会议室/已有录音），在本机完成转录与说话人分离，音频不上传；会议中每隔数分钟生成解释生僻术语的实时摘要，结束后生成英文/中文纪要并导出 Word 或 PDF。纪要撰写可接入本机 agent（含 Claude Code、Codex 等 20+ 种）、自有 API key（Claude API 或任意 OpenAI 兼容服务）或自动下载的本地模型。记录以 Markdown 文件形式存储于用户目录，可放入 Obsidian vault。免费、无账号；非开源，仓库仅承载发布物与 agent skill。Windows 与 iPhone 版本开发中。
+面向参会者的桌面会议记录应用：录制任意应用、浏览器标签或会议室中的会议，实时生成摘要与术语解释，会后经二次转写修正误听后生成纪要，并导出 Word/PDF；支持中英混说转写、说话人自动区分与术语表学习。所有音频在本机转写不上传；纪要生成可选本机 agent、自有 API key 或内置本地模型。纪要为 Markdown 文件，可存于 iCloud/OneDrive/Obsidian vault。非开源，本仓库承载发行版与 agent skill。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ macOS 桌面应用：录制任意会议（应用/浏览器标签/会议室/已�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 录音在本机转录，音频不上传；纪要仅传文本给所选 AI
-- 纪要要点可链接回原句并点击回放，疑似误听处有标记
-- 说话人分离与词表学习：确认一次姓名后后续会议自动识别
-- 支持 agent（Claude Code/Codex 等）、自有 API key、本地模型三种纪要生成方式
+- 会议全程本机转写，录音不上传，本地模型下文本也不出本机
+- 中英混说实时字幕与二遍精转，纪要可导出 Word/PDF
+- 说话人自动区分，确认一次后在后续会议中识别同一人
+- 支持 Claude Code、Codex 等 20+ agent 驱动录制、检索与纪要
 
 ## 适用场景
 
-- 连续开会时自动录制并在结束后拿到可转发的会议纪要
-- 中文英文混说的会议需要准确转录与双语纪要
-- 涉密会议要求录音与文本都不离开本机
-- 让我已有的 AI agent 检索过去的会议记录
+- 开会走神或遇到陌生话题时靠实时摘要跟上进度
+- 保密会议在本机完成转写，纪要用公司自有 AI 或本地模型
+- 会后一键导出纪要发给团队
+- 事后用 AI 检索历次会议中谁说了什么、定了什么
 
 ## 场景标签
 
-`语音识别` `AI 助手` · 领域:对话与助手
+ · 领域:生产力/会议工具
 
 ## 证据(README 行号)
 
-> L20: Record any meeting you want, free, for as long as you like. If your mind drifts or the topic is new, live summaries
-> L72: - **From your agent.** Tell your agent "record this one" and it does. Mid-meeting, ask what you missed. Afterward, 
-> L75: - **A local model.** MeetCap downloads and sets up a model on your computer. It writes summaries and minutes right 
+> L21: Record any meeting you want, free, for as long as you like. If your mind drifts or the topic is new, live summaries
+> L28: - **Some meetings can't leave the room.** Your recording is transcribed, speaker by speaker, on your computer and s
+> L73: - **From your agent.** Tell your agent "record this one" and it does. Mid-meeting, ask what you missed. Afterward, 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `50590d70d93b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5bf81b42e618` · [字段定义](../../DATASET.md)*

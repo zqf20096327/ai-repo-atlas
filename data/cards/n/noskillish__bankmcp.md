@@ -4,7 +4,7 @@
 
 **自托管只读 MCP 服务器：让 AI 助手读取你的银行账户**
 
-开源 Node.js 服务器（npm 包 bankmcp），通过 Enable Banking 的 PSD2 API 连接 2,700+ 家欧洲银行，将余额与交易以 MCP 连接器形式暴露给任意 MCP 客户端。只读设计，无支付功能，不存储交易数据，不发遥测。支持本机 stdio 模式（Claude Desktop/Code、Cursor）与服务器部署（Railway/Fly.io/Render/Docker），内置 OAuth 2.1 单用户授权、余额/交易监控规则与 webhook 通知，另附 Claude Code 插件市场与本地 Ollama 桥接（实验性）。
+通过 npm 分发的 MCP 服务器，经 Enable Banking 的 PSD2 API 连接 2700+ 家欧洲银行，向任意 MCP 客户端暴露只读银行工具：查询余额、搜索交易、月度汇总、账户标签、带 webhook 通知的余额/付款监控规则，以及 IBAN 归属证明（默认关闭）。支持本机 stdio 运行或 Docker 部署到容器主机（Railway/Fly.io/Render），内置 OAuth 2.1 单用户登录，不存储余额与交易，不发送遥测。生产环境依赖 Enable Banking 账户及其受限模式。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 只读工具集：余额、交易、月度汇总、跨账户交易搜索
-- 服务器端监控规则（Watches），每日最多四次轮询，webhook 通知
-- 完整 OAuth 2.1 单用户授权服务器，令牌哈希存储
-- 提供 Claude Code 插件（安装/部署/数据分析技能）
+- 9 个只读工具：余额、交易、月度汇总、订阅审计等
+- 服务端 Watches 规则监控并发送 webhook 通知
+- 本地模式（npx）与容器部署（ghcr.io 镜像）双路径
+- npm run chat 可桥接 Ollama 本地模型使用同一套工具
 
 ## 适用场景
 
-- 用自然语言查询各银行账户余额与交易
-- 审计每月订阅费用与异常支出
-- 余额低于阈值时收到 webhook 通知
-- 向第三方出具 IBAN 归属证明（默认关闭）
+- 在 Claude/ChatGPT 等助手里直接查询账户余额和交易
+- 监控大额支出或余额低于阈值并收到通知
+- 用本地模型查询银行数据，避免数据经过 AI 厂商
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:金融/个人理财工具
 
 ## 证据(README 行号)
 
 > L5: BankMCP™ is not a bank. It is a small open-source server you host yourself
 > L8: European banks in one PSD2 API, and exposes them to any MCP client as a
-> L257: The server does not care which model asks. `npm run chat` bridges an
+> L173: with Claude, Claude Code and Ollama; the others follow the same standard.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2b1afcba657b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9186ba6720d6` · [字段定义](../../DATASET.md)*

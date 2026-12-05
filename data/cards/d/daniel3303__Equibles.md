@@ -2,9 +2,9 @@
 
 ⭐ 254 · C# · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/daniel3303/Equibles) · [官网](https://equibles.com) · 个人维护
 
-**自托管金融数据 MCP 服务器：让 AI agent 查询 SEC/FRED 等数据**
+**自托管金融数据 MCP 服务器，供 AI 代理查询 SEC/市场数据**
 
-自托管开源金融数据 MCP 服务器：抓取并存储 SEC 文件与 XBRL 财报、13F 持仓、内部人与国会议员交易、FRED 经济指标、CFTC/CBOE 头寸、欧洲上市证券及日线价格，通过 Model Context Protocol 暴露约 70 个工具，供 Claude、ChatGPT、Cursor 等 agent 直接查询。Docker Compose 启动 PostgreSQL（ParadeDB）、Web 门户、MCP 服务与爬虫 worker；FINRA 与 FRED 需免费 API key，缺失时对应爬虫跳过。另提供托管版 Equibles Cloud，在相同核心上增加电话会转录、实时报价、期权链等工具（免费层 100 次/天）。
+自托管、开源的金融数据 MCP 服务器：抓取并存储 SEC 文件与 XBRL 财报、13F 持仓、内部人与国会交易、FRED 经济指标、CFTC/CBOE 持仓、政府合同、欧洲上市股票及日线行情，以 70 个 MCP 工具暴露给 Claude、ChatGPT、Cursor 等 AI 代理查询。通过 Docker Compose 运行 PostgreSQL、Web 门户、MCP 服务与抓取 worker。部分数据（财报电话会转录、实时报价、期权链、LLM 提取 KPI）仅在云服务 Equibles Cloud 提供，云有每日 100 次请求的免费档。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 自托管核心提供约 70 个 MCP 工具，无需账号与 key
-- Docker Compose 一键启动 db/web/mcp/worker 四个服务
-- 数据覆盖 SEC 文件、XBRL 财报、13F、内部人与国会交易、FRED、CFTC/CBOE、欧洲上市证券
-- 可选启用向量嵌入（Embedding__Enabled）
+- 70 个自托管 MCP 工具，覆盖 SEC 文件、13F、内部人/国会交易、FRED、CFTC/CBOE 等
+- Docker Compose 一键启动数据库、Web 门户、MCP 服务与抓取 worker
+- 覆盖美股及欧洲主要交易所上市股票，按 MIC:TICKER 查询
+- 云版本提供电话会转录、实时报价、期权链等扩展工具
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 agent 直接查询 SEC 文件与财务数据
-- 本地自建金融数据库并浏览（Web 门户 8080 端口）
-- 研究内部人、机构与国会议员的交易动向
-- 按 ticker 白名单筛选同步范围以控制数据量
+- 让 Claude/Cursor 等 AI 代理直接查询 SEC 文件与财务数据
+- 自托管一套免费的美股与欧股基本面数据库
+- 查询内部人、国会交易与机构 13F 持仓变动
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L12: **Equibles is a self-hosted, open-source financial data MCP server** — an open-source alternative to a Bloomberg Te
 > L22: Everything marked **Self-hosted** is scraped, stored, and served by this repo — **70 MCP tools**, no account, no ke
-> L94: |**db**|5432|ParadeDB (PostgreSQL + pgvector + pg_search)|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c8a6348eb791` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f280d9719977` · [字段定义](../../DATASET.md)*

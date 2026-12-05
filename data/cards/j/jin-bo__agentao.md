@@ -2,9 +2,9 @@
 
 ⭐ 316 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
 
-**Python 可嵌入的治理型本地 Agent 运行时，含 CLI 与 ACP 服务**
+**Python 本地优先的受治理 AI agent 运行时，可嵌入/CLI/ACP**
 
-面向 Python 开发者的本地优先（local-first）Agent 运行时，可作为库嵌入应用、以 CLI REPL 运行，或作为 ACP（stdio JSON-RPC）服务器对外提供 Agent 能力。内置三块治理机制：约束（工具确认、四种权限模式、macOS sandbox-exec）、连接（MCP 工具协议、ACP、插件、hooks）、可观测性（实时思考展示、LLM 调用日志、JSONL 会话回放）。另提供 SQLite 持久记忆（含 jieba 中文分词）、技能自动发现与 GitHub 安装、子 Agent、会话恢复。要求 Python 3.10+，启动需配置 OpenAI 兼容的环境变量三件套。
+面向 Python 开发者的本地优先 agent 运行时，支持三种形态：以 Agentao 构造器嵌入宿主应用、以 CLI REPL 运行、以 ACP JSON-RPC 服务器提供完整 agent。三大支柱：权限治理（工具确认、四种权限模式、macOS sandbox-exec）、连接（MCP 三种传输、ACP、插件、hooks）、可观测（实时思考显示、LLM 全量日志、JSONL 会话重放）。SQLite 持久记忆含中文分词，技能可从 GitHub 安装。要求 Python 3.10+ 并显式配置 API 环境变量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 权限模式（read-only/workspace-write/full-access/plan）与工具确认、macOS sandbox
-- MCP（stdio/Streamable HTTP/SSE）与 ACP（JSON-RPC）双协议
-- SQLite 持久记忆（用户/项目双作用域，jieba 中文分词）与 JSONL 会话回放
-- 技能从 skills/ 自动发现，支持 agentao skill install 从 GitHub 安装
+- 四种权限模式加 macOS sandbox-exec 的工具确认治理
+- MCP（stdio/HTTP/SSE）与 ACP JSON-RPC 双协议支持
+- SQLite 持久记忆（用户/项目双作用域，rjieba 中文分词）
+- JSONL 会话录制与重放、多会话恢复/克隆
 
 ## 适用场景
 
-- 把带权限控制与审计回放的 Agent 能力嵌入自己的 Python 应用
-- 在终端用 CLI 驱动多会话 Agent 并通过 JSONL 回放复盘执行过程
-- 通过 MCP 接入外部工具、通过 ACP 与其他 Agent 互操作
+- 在自己的 Python 应用里嵌入一个带权限控制的 agent
+- 终端里用 CLI REPL 驱动本地编码/文件任务
+- 需要审计每个 LLM 调用与工具调用记录的场景
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L13: > **Agentao** is a **Governed Agent Runtime** — a local-first, private-first, embeddable agent harness for Python h
 > L86: |**Connectivity** (连接)|Agents must reach the world beyond training|MCP (stdio / Streamable HTTP / SSE) · ACP (full-
-> L103: |**Embedding**|`Agentao(...)` constructor · `events()` stream · `active_permissions()` · capability injection · AC
+> L89: How this compares with the Claude Agent SDK, the OpenAI Agents SDK and Strands — and when one of those is the bette
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `0c512adb3ac4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c0103aaf54a6` · [字段定义](../../DATASET.md)*

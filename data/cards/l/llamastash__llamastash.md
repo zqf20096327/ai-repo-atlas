@@ -2,9 +2,9 @@
 
 ⭐ 311 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/llamastash/llamastash) · [官网](https://llamastash.dev) · 个人维护
 
-**本地 LLM 编排器：一个代理统一管理多引擎与模型**
+**终端原生的本地 LLM 编排器：统一代理运行任意引擎与模型**
 
-用 Rust 编写的单二进制本地 LLM 编排工具，提供 TUI、CLI、守护进程与 OpenAI 兼容代理四种形态。默认驱动 llama.cpp 运行 GGUF 模型，通过通用 backend 声明接入任意 OpenAI 兼容服务器（Lemonade、FastFlowLM、whisper.cpp 等），vLLM 与 SGLang 以实验性支持运行 safetensors 仓库。init 向导检测硬件、安装 llama-server、下载入门模型并写配置；可扫描 HuggingFace、Ollama、LM Studio 缓存发现已有模型。提供 bash/zsh/fish 等 shell 补全与 Agent Skills 清单供 agent 调用。
+一个 Rust 单二进制工具，同时提供 TUI、CLI、按需守护进程与 OpenAI 兼容代理。它统一管理本地推理引擎：默认驱动 llama.cpp 运行 GGUF，实验性支持 vLLM/SGLang 运行 safetensors，并通过 generic 后端接入任意 OpenAI 兼容服务器（Lemonade、FastFlowLM、ds4、gufo、whisper.cpp 等）。负责端口分配、就绪探测、代理路由、模型目录扫描、上下文自动适配等；`llamastash init` 向导可安装 llama-server 并按硬件推荐模型。CLI 附带 Agent Skills 清单供 AI agent 调用。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 单二进制提供 TUI、CLI、守护进程与 OpenAI 兼容代理
-- llama.cpp 为默认引擎，通用 backend 可声明任意 OpenAI 兼容服务器
-- init 向导检测硬件、安装 llama-server 并下载入门 GGUF
-- 自动扫描 HuggingFace、Ollama、LM Studio 缓存发现已有模型
+- 默认内置 llama.cpp，实验性支持 vLLM/SGLang，generic 后端接入任意 OpenAI 兼容服务器
+- 自动扫描 HuggingFace/Ollama/LM Studio 缓存，GGUF 元数据解析与去重
+- 附带 Agent Skills 清单，可通过 npx skills 或 Claude Code 插件市场安装
 
 ## 适用场景
 
-- 在一台终端里用统一入口启动和管理多个本地推理引擎
-- 为本地模型暴露一个 OpenAI 兼容代理 URL 供客户端调用
-- 让 AI agent 通过 CLI 和 Agent Skills 管理本地模型
+- 在同一代理 URL 后统一管理多个本地 LLM 引擎与模型
+- 不用记各引擎的参数和端口，通过 TUI/CLI 启停模型
+- 让 AI agent 通过 CLI 清单管理本地模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L20: A fast TUI **and** CLI with init wizard for running local LLMs. One Rust binary that's a TUI, a CLI, a daemon, and 
-> L93: |llama.cpp|any GGUF|stable, default|built in; `llamastash init` installs `llama-server`|
-> L145: The CLI ships with an Agent Skills manifest so supported agents can load repo-specific instructions for using `lla
+> L30: Heavy abstractions (Ollama, LM Studio) hide the engine and tie you to the engines they bundle; running `llama-serve
+> L89: Any model, any engine, one proxy URL. Every launch gets the same treatment whatever runs it: a reserved port, a rea
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `34c36ef3f2bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `16f7174f3d6b` · [字段定义](../../DATASET.md)*

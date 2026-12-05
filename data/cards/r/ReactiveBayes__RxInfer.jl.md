@@ -2,9 +2,9 @@
 
 ⭐ 428 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ReactiveBayes/RxInfer.jl) · [官网](https://rxinfer.com/) · 组织维护
 
-**Julia 贝叶斯推断包：因子图上的反应式消息传递推断**
+**Julia 贝叶斯推断库：从概率模型自动生成消息传递推断算法**
 
-RxInfer.jl 是面向 Julia 语言的自动贝叶斯推断包，基于因子图表示与反应式消息传递生成由局部计算组成的推断算法。用户以 GraphPPL 的 @model 宏定义概率模型，调用 infer 函数对静态数据集做推断；支持共轭先验-似然对的解析后验以降低计算负载，也支持非共轭推断。生态含 ReactiveMP（推断引擎）、GraphPPL、ExponentialFamily、Rocket 四个核心包。为 NumFocus 附属项目，收集可关闭的匿名遥测数据。通过 Julia 包管理器安装。
+面向 Julia 用户的贝叶斯推断包：用户以 GraphPPL 的 @model 宏描述概率模型，RxInfer 在因子图上通过反应式消息传递自动执行推断，支持静态数据与流式场景；对共轭似然-先验组合利用解析后验，无精确规则时提供 LocalLaplace、ExpectationPropagation 等 fallback 近似方案。通过 Julia 包管理器安装，由 ReactiveMP、GraphPPL、ExponentialFamily、Rocket 四个核心包组成，隶属 NumFocus 支持的开源科学计算生态。默认收集匿名遥测，可选择性关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ RxInfer.jl 是面向 Julia 语言的自动贝叶斯推断包，基于因子图�
 
 ## 能力要点
 
-- 因子图上的反应式消息传递自动生成推断算法
-- 利用共轭配对已知解析后验，支持非共轭推断
-- @model 宏以接近数学公式的语法定义模型
-- 由 ReactiveMP/GraphPPL/ExponentialFamily/Rocket 四个核心包构成生态
+- 基于因子图消息传递的自动贝叶斯推断，支持静态与流式数据
+- @model 宏以接近数学公式的语法指定概率模型
+- 无精确消息规则时提供 LaplacePropagation、ExpectationPropagation 等近似方案
+- 由 ReactiveMP/GraphPPL/ExponentialFamily/Rocket 四个核心包构成
 
 ## 适用场景
 
-- 在 Julia 中做贝叶斯建模与隐变量估计（如硬币偏差、状态空间模型）
-- 对含共轭配对的模型做快速可扩展的变分/消息传递推断
-- 科研与教学中的概率编程与实时推断实验
+- 状态空间模型的潜变量估计
+- 估计硬币偏置等参数推断任务
+- 含无精确规则节点的逻辑回归类模型推断
+- 时变自回归模型的时间序列预测
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ RxInfer.jl 是面向 Julia 语言的自动贝叶斯推断包，基于因子图�
 
 > L17: `RxInfer.jl` is a Julia package for automatic Bayesian inference on a factor graph with reactive message passing.
 > L19: Given a probabilistic model, RxInfer allows for efficient message-passing-based Bayesian inference. It uses the mod
-> L23: RxInfer.jl has been designed with a focus on efficiency, scalability and maximum performance for running Bayesian i
+> L47: - RxInfer: A Julia package for reactive real-time Bayesian inference - a reference paper for the `RxInfer.jl` frame
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `04507818c594` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bb2782e799a1` · [字段定义](../../DATASET.md)*

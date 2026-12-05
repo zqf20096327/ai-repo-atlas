@@ -2,9 +2,9 @@
 
 ⭐ 305 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/k7cfo/remove-your-data) · [官网](https://github.com/k7cfo/remove-your-data) · 个人维护
 
-**让 AI agent 免费替你向数据经纪商提交删除请求的技能仓库**
+**免费自动向数据经纪人提交个人信息删除申请的 agent skill**
 
-一个供编码型 AI agent（Grok Bot、Claude Code、Codex、Cursor 等）使用的 agent skill：把仓库 URL 粘贴给 agent 即可启动。agent 以用户本人邮箱提交 people-search 站点与数据经纪商的第一方退出请求，处理验证邮件往来，追踪州隐私法时限并催办过期请求，加州居民先走 DROP 流程；附带 Python 脚本（ryd.py）维护本地 SQLite 日志、生成聊天内状态卡片、可选 SerpApi 残留扫描与 localhost 只读面板。与付费删除服务的对比表为用户自述结果，非法律建议。
+以 agent skill 形式分发的个人信息删除工具：用户把仓库 URL 粘贴进 Grok Bot、Claude Code、Codex、Cursor 等编码代理即可运行。引擎为约 9,388 行零依赖 Python 标准库 + SQLite 实现，覆盖加州 DROP（600+ 经纪人）、20 个美国州隐私法包及 GDPR/UK GDPR/PIPEDA/APP 流程，含多引擎搜索发现、自动填写 opt-out 表单、收件箱验证链接域名校验、10 类回复分类、法定期限时钟、五级升级流程与 90 天重新上架监控。支持最多 12 名家庭成员，全程本地运行、零遥测， Apache-2.0 许可，声明非法律建议。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以用户本人邮箱提交退出请求并自动处理验证码与经纪商回复
-- 本地 SQLite 日志记录每个请求，数据留在本机、无遥测
-- 可选 SerpApi 残留扫描（免费档、月度上限、watch-only）
-- ryd.py 提供 init/recap/report/serve 等命令与 PNG 状态卡片
+- 粘贴仓库 URL 即可在多种编码代理中运行，零依赖 Python + SQLite 引擎
+- 加州 DROP 一份请求覆盖 600+ 注册经纪人，另有 20 个州法包与 GDPR/PIPEDA/APP 流程
+- 10 类经纪商回复分类，验证链接须匹配经纪人官方域名，不自动发送政府 ID
+- 本地 SQLite vault（chmod 600）、零遥测、可选 127.0.0.1 本地 Web 界面
 
 ## 适用场景
 
-- 我想不花钱把自己从 Whitepages、Spokeo 等 people-search 站点删掉
-- 我希望 AI agent 替我跟进验证邮件和过期请求
-- 我想为全家成员分别提交退出请求并保留完整记录
+- 从 Spokeo、Whitepages、Radaris 等人物搜索网站删除自己的个人信息
+- 一次扫描为最多 12 名家庭成员提交删除申请（含跨州时钟、未成年人监护申报）
+- 替代付费订阅式删除服务，自己在本机行使法定删除权
 
 ## 场景标签
 
- · 领域:隐私保护/个人数据合规
+ · 领域:隐私/个人信息保护
 
 ## 证据(README 行号)
 
-> L16: An agent skill that removes a person's listings from people-search sites and data brokers without paying a deletion
-> L26: **Any other AI agent:** paste this link into Claude Code, Codex, Cursor, Hermes, OpenClaw, or any agent that can re
+> L28: > Remove your personal information (and your entire family's) from people-search sites and data brokers automatical
+> L83: The skill quietly detects whatever tools your AI host already has — browser, search, connected email, phone calling
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `9744b309bea9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `63ae8edcc4a3` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 747 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/filtalgo/Filtmall-Shopping-Skill) · [官网](https://www.filtalgo.com/) · 组织维护 · 中文 README
 
-**为 AI 助手提供筛电商城查货、比价、下单与售后的购物 Skill**
+**给 AI 助手装上在筛电商城查货、比价、下单的 Skill**
 
-筛电官方开源的 Agent Skill 插件（filtmall-shopping），装在支持 Skill 的 AI 助手中后，可对接筛电后台购物 Agent，在对话内完成商品筛选、规格与成分核对、同款比价、加购下单与售后跟进。浏览搜索免登录免 API Key，写操作（购物车、地址、下单、售后）需单独授权并先确认，付款由用户在官方收银台完成，Skill 不代付。运行需本机 Python 3.10+，npx 安装另需 Node.js 22.20+，也可从 GitHub Releases 离线包安装。
+筛电官方开源的购物技能插件（Agent Skill），让支持 Skill 的 AI 助手对接筛电购物 Agent，在对话中完成选品、规格成分核对、比价、下单与售后跟进。浏览搜索免登录免 API Key，购物车/下单/售后等会员操作需单独授权，写操作前逐项确认，付款走官方收银台、Skill 不代付。运行需本机 Python 3.10+，可通过 npx、技能市场或离线包安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提供商品发现、比价、成分核对、购物车、下单、物流与售后接口
-- 查货比价免注册、免 API Key；写操作前逐项确认
-- 凭据与未结算请求保存在本地状态目录，不写入对话日志
-- 支持 npx、技能市场一键安装与 GitHub Releases 离线包三种安装途径
+- 商品发现、比价、成分核对、下单与售后全流程对话化
+- 查货比价免注册免 API Key，写操作先确认且不代付
+- 凭据与未结算请求保存在本地私有状态目录
+- 支持 WorkBuddy、SkillHub、Claude Code 等多宿主安装
 
 ## 适用场景
 
-- 在对话里按预算和规格让 AI 帮我筛选比价商品
-- 让 AI 助手代管购物车、查订单物流
-- 下单前让 AI 核对成分与规格再确认
+- 在对话里按预算和用途让 AI 推荐高性价比商品
+- 让 AI 助手代为核对商品规格成分并比较同款价格
+- 在聊天中管理购物车、查订单物流与提交售后
 
 ## 场景标签
 
- · 领域:电商/Agent 技能
+ · 领域:电商/Agent 技能插件
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c1caaffc72d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e8158bca8240` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 463 · Kotlin · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Giton22/kyllene) · [官网](https://kyllene.app) · 个人维护
 
-**自托管 Hermes Agent 的 Android/手表客户端：聊天、审批命令**
+**管理自托管 Hermes Agent 网关的 Android 客户端**
 
-Kyllene 是连接用户自托管 Hermes gateway 的开源客户端（MIT），支持 Android 8.0+、Wear OS、Pebble 手表与实验性 Linux/Windows/macOS 桌面端。应用与 gateway 直连，无服务器无账号：提供流式对话（Markdown/代码/TeX/推理过程）、命令审批与 sudo/密钥提示处理、子代理与后台进程管理、成本与 token 统计、定时任务、bot/房间聊天，以及端到端加密推送与本地加密离线副本。要求 gateway 侧运行 Hermes Agent 0.22.0+ 的 dashboard。
+开源的 Hermes Agent Android 应用，连接用户自托管在服务器/家庭实验室/VPS 上的 Hermes dashboard 网关，无自有服务器与账号。功能覆盖流式聊天、命令审批与 sudo/密钥提示、子代理与后台进程管理、定时任务、MCP/技能开关、成本与用量统计，支持 Wear OS 与 Pebble 手表、免提语音通话、端到端加密推送与离线聊天副本。通过 GitHub release 的 APK 安装；桌面版为实验性，需 Gradle 从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kyllene 是连接用户自托管 Hermes gateway 的开源客户端（MIT），�
 
 ## 能力要点
 
-- 流式对话支持 Markdown、代码高亮、TeX、推理与工具活动展示
-- 命令审批/提问/sudo/密码提示，可从系统通知内直接处理
-- 子代理、后台进程与检查点的查看、停止与恢复
-- 支持 Wear OS 与 Pebble 手表端对话与提醒
+- 在手机/手表上聊天并审批 agent 命令、sudo 与密钥提示
+- 管理子代理、后台进程、检查点与定时任务，控制技能/toolset/MCP 服务器
+- 端到端加密推送（无需 Google 服务）与 Android Keystore 加密的离线聊天副本
+- Wear OS 与 Pebble 手表支持；Linux/Windows/macOS 桌面应用从源码构建
 
 ## 适用场景
 
-- 在手机或手表上远程查看并审批自托管 Hermes agent 的操作
-- 管理多个 gateway、bot 与定时任务
-- 在无法直连时读取本地加密的离线聊天记录
+- 在 Android 手机上随时查看和指挥自己的 Hermes agent
+- 通勤时用手表或语音与家用服务器上的 agent 对话
+- 在网关不可达时查看本地加密的近期聊天记录
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Kyllene 是连接用户自托管 Hermes gateway 的开源客户端（MIT），�
 
 > L3: **A free, open-source Android app for Hermes Agent.**
 > L22: Kyllene connects to the `hermes dashboard` you already run on a server, homelab, VPS or Tailnet, the
-> L129: |**Hermes Agent**|Hermes Agent 0.22.0 or newer (tested to 0.23.4), with the dashboard running (`hermes dashboard`)
+> L23: same way Hermes Desktop's "Remote gateway" connection does. There is no Kyllene server and no account:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `089141ac95f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c8513a796edb` · [字段定义](../../DATASET.md)*

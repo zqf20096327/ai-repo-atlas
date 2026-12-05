@@ -2,9 +2,9 @@
 
 ⭐ 318 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
 
-**给 AI 编程智能体提供任务包工作流与 Git 门禁管理**
+**给 AI 编程智能体的任务包工作流：冻结目标、证据门禁、Git 交付**
 
-以两相任务包工作流管理 AI 编程智能体的改动：先冻结目标与验收标准，再按证据执行、恢复和交付。提供 /spec 命令族（plan/run/check/push/doctor 等），通过状态报告、独立验证命令、证据记录与 Git 交付门禁约束长期改动。支持多宿主安装（Claude Code、Codex、Gemini、Cursor 等），提供 update 更新命令与国内镜像。代码采用 PolyForm Noncommercial 1.0.0，商业使用需另行书面授权。
+以两相任务包方式组织 AI 智能体的长期改动：规划阶段冻结目标与验收标准，执行阶段按证据推进，交付时通过 Git 门禁（worktree、hook、归档包）。提供单一 /spec 技能入口及 plan/run/repair/check/push/doctor/status/purge 子命令，支持断点恢复与动态续跑。安装器自动探测宿主并写入 hook，支持国内镜像更新。代码采用 PolyForm Noncommercial 许可，商业使用需另行授权。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 两相任务包：冻结目标与验收后按证据执行、恢复、交付
-- 10+ 智能体宿主可通过 INSTALL_HOSTS 一键安装 hook
-- /spec 命令族覆盖规划、续跑、修复、诊断与 Git 交付
-- update 支持版本校验、备份与国内镜像
+- 两相任务包工作流：先冻结目标与验收，再按证据执行与交付
+- 单一 /spec 入口含 plan/run/repair/check/push/doctor/status/purge 子命令
+- 安装器自动探测宿主，备份旧文件、只替换自身 hook
+- 更新命令支持 GitHub 失败时自动切换国内镜像
 
 ## 适用场景
 
-- 用可验证范围约束智能体的长期改动流程
-- 为团队规范 AI 编码的验收与交付门禁
-- 在多个智能体宿主间统一任务包规范
+- 用任务包和验收门禁约束 AI 智能体的长期改动
+- 跨多个编程智能体宿主统一工作流入口
+- 管理智能体产出的证据记录与 Git 交付授权
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: 面向 AI 编程智能体的两相任务包工作流：先冻结目标和验收，再按证据执行、恢复和交付。
-> L27: |Claude Code / Desktop|`claude` / `claude-desktop`|
+> L13: 需要 Python 3.9+、Git、Bash，以及能读写项目并执行命令的宿主。
+> L25: - **原生插件包**（适合 Claude Code / Gemini CLI / Codex CLI / Pi / Agent Plugins 1.0 / dsh）：从 GitHub Releases 下载对应插件压缩包，或在源
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `65a8ad4b79ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `775146585e84` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **为 AI agent 提供本地文件式长期记忆的插件族**
 
-五个 PyPI 包构成的记忆插件族：本地优先的 SDK（SQLite、五层分级 schema、FTS5 搜索、多租户）、CLI、MCP server、Hermes 适配器和 LangGraph BaseStore，不使用向量库与嵌入。提供会话结束保存（journal/实体/状态/归档）与上下文文件瘦身（debloat）功能。使用需注册账号激活，entitlement 需定期在线续期（离线最长 14 天）；本地引擎为 MIT，fork 可去除账号检查但失去托管端功能。
+Sibyl Labs 出品的一组五个 PyPI 包：本地记忆 SDK、CLI、MCP 服务器、Hermes 适配器和 LangGraph BaseStore。基于 SQLite 五层分层架构（HOT/WARM/COLD/REFERENCE/ARCHIVE）与 FTS5 搜索，不依赖向量数据库或嵌入模型，记忆数据保留在本地。需要注册账号并通过服务端签名授权（entitlement）使用记忆工具，免费档有容量上限，Pro 档开放自学习、记忆 linter 与自动保存/瘦身功能。支持 Linux、macOS 与 Windows WSL2。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- SQLite + FTS5 五层分级记忆，无向量数据库与嵌入模型
-- MCP server 供 Claude Code/Codex/Cursor/Continue 等接入
-- LangGraph BaseStore 适配器与 Hermes Agent 集成包
-- 会话保存与上下文文件瘦身（save/debloat）流程
+- SQLite + FTS5 五层分层记忆架构，无向量数据库与嵌入模型
+- 通过 MCP 服务器接入 Claude Code、Codex、Cursor、Continue 等客户端
+- 提供 LangGraph BaseStore 适配器与 Hermes Agent 集成包
+- 会话保存（save）与上下文文件瘦身（debloat）功能，含自动保存策略
 
 ## 适用场景
 
-- 给 Claude Code/Codex 等编码 agent 加跨会话长期记忆
-- 为 LangGraph 应用提供持久化跨线程 store
-- 在无向量基础设施的单机上运行 agent 记忆
+- 给 MCP 兼容的 coding agent 添加跨会话长期记忆
+- 在 LangGraph 应用中作为持久化 BaseStore
+- 本地保存 agent 会话决策与实体记录供后续召回
+- 自动精简 CLAUDE.md/AGENTS.md 等累积的上下文文件
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `cc04fd271a29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5486ae03cdb3` · [字段定义](../../DATASET.md)*

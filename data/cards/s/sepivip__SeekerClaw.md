@@ -1,10 +1,10 @@
 # sepivip/SeekerClaw
 
-⭐ 322 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 个人维护
+⭐ 322 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 组织维护
 
-**把 Android 手机（含 Solana Seeker）变成 24/7 个人 AI 代理的应用**
+**把 Android 手机变成 24/7 个人 AI agent 的应用**
 
-在 Android 应用内嵌 Node.js AI 代理（前台服务常驻运行），用户经 Telegram 或 Discord 与其交互：提问、控制手机、定时任务，以及在 Solana 链上用 USDC 交易与向 x402 付费 API 自主支付。内置 64 个工具、22 个技能，支持 MCP 远程工具与自定义技能（Markdown+YAML 格式）。AI 引擎为多供应商配置（Claude/OpenAI/xAI Grok/OpenRouter 或任意 OpenAI 兼容网关）。需自备 API key 或登录凭据；项目处于 Beta，从源码用 Android Studio 构建，也提供 APK 下载。
+面向 Android 14+（arm64）手机的个人 AI agent 应用，在后台持续运行，用户通过 Telegram 或 Discord 与其对话。Agent 部分是设备端的 Node.js harness（由 OpenClaw gateway 移植而来，保留其 workspace 文件与技能格式），模型本身以 bring-your-own-model 方式接入五类 provider。能力包括调用手机设备功能、长期记忆、定时任务、网页搜索、22 个内置技能与 MCP 远程工具，可选接入 Solana 钱包在限额内交易与支付。安装方式为 Google Play 或 APK。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内嵌 Node.js 运行时的前台服务代理，经 Telegram/Discord 交互
--  burner 钱包限额自主交易与 x402 付费 API 支付，主钱包始终由用户签名
-- 64 内置工具 + 22 技能 + MCP 远程工具，可在聊天中切换模型/供应商
-- 持久记忆、自然语言 cron 定时、多搜索后端网页情报
+- 设备端 agent harness，支持 Claude/OpenAI/xAI Grok/OpenRouter 及任意 OpenAI 兼容端点，可随时切换模型
+- 可调用手机设备：电池、定位、相机（含图像理解）、通讯录、应用、剪贴板、语音合成
+- 22 个内置技能、第三方伙伴技能、Markdown 自定义技能与 MCP 远程工具
+- 安全模型：owner gate、workspace 路径限制、Android Keystore 加密密钥、burner 钱包限额签名
 
 ## 适用场景
 
-- 把闲置 Android 手机变成长驻个人代理随时对话
-- 在 Telegram 里让代理执行手机操作与定时提醒
-- 在设定限额内让代理自主进行 Solana 代币交易
-- 让代理按需调用付费 API（行情、旅行、研究等）
+- 在 Telegram/Discord 里让 AI agent 帮我执行定时提醒和日常任务
+- 让手机上的 agent 帮我查资料、读网页、调用相机理解图片
+- 在设定限额内让 agent 自主操作 Solana burn 钱包做交易
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+ · 领域:移动端个人 AI agent
 
 ## 证据(README 行号)
 
-> L28: SeekerClaw — winner of the **Solana Mobile Hackathon (April 2026)** — embeds a Node.js AI agent inside an Android a
-> L34: **64 built-in tools** (plus MCP remote tools), **22 bundled skills + 5 partner skills**, two-wallet Solana with **c
+> L28: **SeekerClaw puts a personal AI agent on your Android phone.** It runs around the clock in the background, and you 
+> L30: Bring your own model: Claude, OpenAI, xAI Grok, OpenRouter, or any OpenAI-compatible endpoint. The model answers fr
+> L86: "Harness" means the code around a language model that makes it an agent: the loop that calls the model, runs the to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `03cb1c91f103` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `98202f6b7163` · [字段定义](../../DATASET.md)*

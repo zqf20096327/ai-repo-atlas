@@ -2,9 +2,9 @@
 
 ⭐ 560 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
-**给开发者提供把 AI 生成的 Three.js 编译为原生 3D/XR 的运行时**
+**把 AI 生成的 Three.js 编译为原生 3D/XR 应用的运行时**
 
-端上 JIT 编译器与运行时：将标准 Three.js 代码（含 CSG、userData.xr、KHR_interactivity）在沙箱 Rust VM 中编译，渲染到 Android 的 Google Filament/Jetpack XR SceneCore、iOS 与 visionOS 的 Apple RealityKit、以及 WebGL2/WebXR。面向 LLM 与开发者，因其写简洁 Three.js 而非平台原生 3D 代码。提供 Android/iOS/CLI/Web 四种快速上手路径；CLI 可无 GPU 渲染 4-up 校验图、编译为 .glb/.usdz，并作为 MCP stdio 服务器供 AI 编码代理调用；Web 端 Web 组件支持任意 Chat Completions 兼容后端驱动场景编辑、语音选择与图片转场景。
+端侧 JIT 编译器与运行时：将 Three.js 代码在沙箱化 Rust VM 中编译，原生渲染到 Android（Filament 与 Jetpack XR SceneCore）、iOS/visionOS（RealityKit）及 WebGL2/WebXR。提供 three-live-cli（无需 GPU 的 4 联渲染对比图、空间 linter、glb/usdz 转换、从参考图生成场景）与零依赖 MCP stdio 服务器供 coding agent 调用；Web 组件支持接入任意 LLM 端点做场景编辑、语音选择与 AI 纹理。安装覆盖 JitPack、SwiftPM、Cargo、npm。README 声明非 Google 官方支持产品。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 同一份 Three.js 代码编译运行于 Android Filament/Jetpack XR、iOS/visionOS RealityKit 与 WebGL2/WebXR
-- three-live-cli 可作为零依赖 MCP stdio 服务器，提供校验、渲染、转换、from-image 等工具及 agent gym
-- 场景编辑沙箱内先编译、失败自动修复一次后再热替换
-- 支持 Chat Completions/Realtime WebSocket 协议的任意后端驱动 AI 编辑与语音交互
+- 端侧沙箱 Rust VM 将 Three.js 编译为 Filament/RealityKit/WebXR 原生渲染
+- three-live-cli 提供 headless 渲染、glb/usdz 转换与 MCP 服务器（8 个工具及 agent gym）
+- Web 组件支持接入任意 Chat Completions 端点做场景编辑与语音操作
+- 从照片/草图/蓝图生成场景，含空间质量门与一轮自动修复
 
 ## 适用场景
 
-- 让 LLM 生成 Three.js 场景并渲染为 Android/iOS 原生 3D 或 AR
-- AI 编码代理通过 MCP 工具校验与编译生成的场景
-- 网页中嵌入可用自然语言/语音编辑的 3D 场景查看器
-- 从照片、草图或蓝图生成可运行的程序化 Three.js 场景
+- 让 AI coding agent 生成并验证可在 Android/iOS 原生运行的 3D 场景
+- 在 Web 页面嵌入可由 LLM 编辑的实时 3D/XR 场景
+- 将照片或蓝图转为可运行的程序化 Three.js 场景并导出 usdz
 
 ## 场景标签
 
-`代码生成` `多模态` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **AI-First Native 3D, CAD & Spatial Computing:** On-device JIT compiler turning live, AI-generated **Three.js** into
+> L26: `KHR_interactivity`) on-device in a sandboxed Rust VM and renders natively in
 > L63: `three-live-cli mcp` as a zero-dependency **Model Context Protocol (MCP)** stdio
-> L23: LLMs and developers excel at writing concise **Three.js** code—not hundreds of
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `578a0ad3bd54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0ac6b5c2bc9f` · [字段定义](../../DATASET.md)*

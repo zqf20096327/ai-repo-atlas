@@ -2,9 +2,9 @@
 
 ⭐ 615 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/mattersim) · [官网](https://microsoft.github.io/mattersim/) · 组织维护
 
-**跨元素/温度/压力的深度学习原子间相互作用模型**
+**面向材料研究者跨元素/温度/压力的深度学习原子模拟模型**
 
-微软开源的深度学习原子尺度模型（机器学习力场），覆盖元素周期表、温度与压力范围，用于块体材料的原子模拟。提供两个基于 M3GNet 架构的预训练版本（1M 快速版与 5M 精度版），通过 PyPI 安装，支持作为 ASE Calculator 调用，并提供微调脚本在自定义数据集上微调。限制：v1 专为块体材料设计，涉及表面、界面或长程相互作用的模拟结果仅定性适用，定量分析需先微调。macOS Apple Silicon 上建议用 CPU 后端规避 MPS 数值不稳定。更完整版本在 Azure Quantum Elements 中提供。
+微软开源的深度学习原子模型，可在宽泛的元素、温度与压力范围内执行原子模拟。基于 M3GNet 架构提供两个预训练 checkpoint（1M 快速版与 5M 高精度版），以 ASE calculator 形式接入 Python 工作流，支持加载自定义 checkpoint、在自定义数据集上微调，并提供声子、热输运、Materials Project 查询等可选工作流 extras。仅针对体相材料模拟，表面/界面场景官方声明需谨慎并建议微调。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖元素、温度与压力的原子间相互作用模型
-- 两个预训练版本：1M（较快）与 5M（精度更高）
-- 提供微调脚本支持自定义数据集微调
-- 以 ASE Calculator 接口供原子模拟调用
+- 两个 MatterSim-v1 预训练模型（1M/5M checkpoint，可切换 load_path）
+- ASE calculator 形式接入，支持 torchrun 微调脚本
+- extras 提供声子、热输运、Materials Project 可选工作流
+- macOS Apple Silicon 上建议使用 CPU 设备以避免 MPS 数值不稳定
 
 ## 适用场景
 
-- 对块体材料做原子尺度模拟与性质预测
-- 在自有数据集上微调力场模型以适配特定体系
-- 作为 ASE Calculator 集成到材料模拟工作流
+- 对体相材料做跨元素、跨温度压力的原子模拟
+- 在自己的数据集上微调预训练力场模型
+- 用 phonopy/phono3py 工作流计算声子与热输运性质
+- 结合 Materials Project 查找结构并做后续计算
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L7: MatterSim is a deep learning atomistic model across elements, temperatures and pressures.
-> L70: These models have been trained using the data generated through the workflows
+> L73: We currently offer two pre-trained **MatterSim-v1** models based on the **M3GNet** architecture in the pretrained_m
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d94f49a3594f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b1c3466f71d3` · [字段定义](../../DATASET.md)*

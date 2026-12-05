@@ -2,9 +2,9 @@
 
 ⭐ 611 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 个人维护
 
-**以 OCI 镜像存模型，一条命令让 agent 跑任意模型**
+**一条命令让 agent 跑在本地或托管模型上，模型以 OCI 镜像分发**
 
-面向 agent 用户的模型运行与分发管理工具：将模型打包为标准 OCI 制品存储于任意容器 registry（Docker Hub/GHCR/quay/Harbor），支持从 Hugging Face 一键 transfer 到自有仓库；launch 命令拉起 llama.cpp/vllm/sglang/mlx-lm 等推理后端并在其上运行 Claude Code、Codex、OpenCode 等 agent；serve 提供 Ollama/OpenAI/Anthropic 兼容端点，多 daemon 可聚合为统一节点池。附带 cosign 签名验证、静态恶意载荷扫描与 Kubernetes CSI 挂载。安装覆盖脚本、brew、scoop、cargo、docker、桌面应用与 Android APK。
+一个 CLI 与守护进程工具：为 Claude Code、Codex、OpenCode 等 agent 启动本地推理服务（自动获取对应 GPU 的 llama.cpp 发行版、vllm、sglang、mlx-lm），或将命令指向 --provider 指定的托管服务。模型以标准 OCI 制品存储于任意容器镜像仓库，支持 pull/transfer/push、cosign 格式签名与 pull 时信任策略校验、静态恶意载荷扫描，多个 serve 守护进程可聚合成一个端点。安装覆盖 Linux/macOS/Windows/Android，另有托盘桌面应用与 Kubernetes CSI 驱动。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 模型以标准 OCI Image Layout 存储于任意容器 registry，无自建仓库协议
-- launch 一条命令启动本地推理服务并 exec agent（Claude Code/Codex/OpenCode）
-- serve 端点同时兼容 Ollama、OpenAI、Anthropic 三种 API
-- cosign 签名验证与 llmman scan 静态扫描模型文件中的隐藏载荷
+- 模型打包为标准 OCI Image Layout，可推送到 Docker Hub/GHCR/quay/Harbor/自建仓库
+- llmman serve 提供 Ollama/OpenAI/Anthropic 兼容端点
+- cosign 签名与 [verify] pull 信任策略，llmman scan 静态检测模型内隐藏载荷
+- 多机 daemon 聚合：请求路由到已加载模型或资源最充裕的节点
 
 ## 适用场景
 
-- 在一台命令里让 Claude Code 使用本地 GPU 上的开源模型
-- 把模型从 Hugging Face 直推自有 registry，适配离线与合规环境
-- 多台机器组成一个推理端点，按负载分配请求
-- 在 Kubernetes 中以 CSI 卷方式给 vLLM/llama.cpp 挂载模型目录
+- 让本地模型驱动 Claude Code 等 agent，无需修改 agent 配置
+- 把模型从 Hugging Face 直传自有镜像仓库，服务离线/合规环境
+- 对拉取的模型做签名校验与恶意文件扫描
+- 用 Kubernetes CSI 卷把模型目录挂载给 vLLM/llama.cpp
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5:  Run any agent on any model.
-> L39: - **Vanilla everything.** Upstream `llama.cpp` releases (or the
-> L122: llmman serve                          # an Ollama/OpenAI/Anthropic-compatible endpoint
+> L14: That starts a local inference server, fetches the tested `llama.cpp` release for
+> L40: - **Vanilla everything.** Upstream `llama.cpp` releases (or the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `6d2023a90d21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `db46cee71399` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 232 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/matheusml/zsh-ai) · 个人维护
 
-**zsh 插件：输入自然语言注释即时生成 shell 命令**
+**zsh 插件：自然语言即时生成 shell 命令**
 
-zsh shell 插件：在提示符输入 `# ` 加自然语言描述，回车后在提示符处获得对应 shell 命令，可编辑后再次回车运行；也支持 `zsh-ai "..."` 直接询问。请求上下文包含目录路径、附近文件名、项目类型、git 状态与操作系统。模型来源可选托管服务商，或经 Ollama 运行本地模型，或在支持的 Mac 上经 Apfel 使用 Apple 端侧模型（免 API key）。通过 Homebrew 安装，需 zsh 5.0+、curl、perl，jq 可选。
+一个 zsh 插件，用户输入以 # 开头的自然语言描述后，插件生成对应 shell 命令供用户检查、编辑并再次回车执行，也可直接以 zsh-ai "..." 方式调用。请求上下文包含目录路径、邻近文件名、项目类型、git 分支/状态与操作系统信息。支持托管服务商 API key、复用 T3 Code 的 Claude 登录，或通过 Ollama/Apfel 使用本地模型（Apfel 使用支持的 Mac 上的设备端模型）。安装依赖 zsh 5.0+、curl、perl，jq 可选，提供 brew 安装及 Oh My Zsh/Antigen/手动安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ zsh shell 插件：在提示符输入 `# ` 加自然语言描述，回车后在�
 
 ## 能力要点
 
-- `# ` 触发：自然语言即时生成命令并可编辑后运行
-- 请求附带目录、文件、项目类型、git 状态与 OS 上下文
-- 支持 Ollama 本地模型与 Apple 端侧模型（Apfel，免 API key）
-- 可用 ZSH_AI_PROMPT_EXTEND 自定义命令偏好
+- 输入 # 加自然语言描述即生成 shell 命令，可编辑后再执行
+- 请求携带目录路径、文件名、项目类型、git 状态与 OS 上下文
+- 支持托管模型、复用 T3 Code Claude 登录，或 Ollama/Apfel 本地模型
+- 支持 ZSH_AI_PROMPT_EXTEND 自定义命令偏好与触发符配置
 
 ## 适用场景
 
-- 不记得命令语法时用自然语言快速生成 shell 命令
-- 先审阅再执行生成命令，避免误操作
-- 在支持的 Mac 上离线免 API key 生成命令
+- 忘了命令语法时用自然语言生成 shell 命令
+- 根据当前 git 上下文生成版本控制操作命令
+- 在无 API key 环境下用本地模型生成命令
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ zsh shell 插件：在提示符输入 `# ` 加自然语言描述，回车后在�
 ## 证据(README 行号)
 
 > L5: Type `# ` and describe a command. Press Enter to get it at your prompt.
-> L8: $ # find files larger than 100mb changed this week
-> L9: $ find . -type f -size +100M -mtime -7
+> L23: branch/status, and OS. Choose a hosted provider, or run a local model with
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `02ec641392e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5d95ee7cbc34` · [字段定义](../../DATASET.md)*

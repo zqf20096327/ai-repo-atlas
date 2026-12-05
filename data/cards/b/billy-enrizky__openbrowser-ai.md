@@ -2,9 +2,9 @@
 
 ⭐ 280 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
 
-**让 LLM 写代码驱动浏览器的自动化框架**
+**给开发者的 LLM 驱动浏览器自动化框架，用 CDP 执行代码完成任务**
 
-OpenBrowser 是一个浏览器自动化框架：结合 CDP（Chrome DevTools Protocol）直连与 CodeAgent 架构，由 LLM 在持久命名空间中生成并执行 Python 代码，完成网页导航、交互与信息抽取。提供 CLI 守护进程、批量抓取、无浏览器 HTTP 模式、工作流录制回放、视频录制、MCP Server 及 Claude Code 插件（8 个引导技能）。安装需 Python 3.12+，自动检测本机 Chromium 系浏览器；托管云版（仪表盘/定时任务）需加入等待名单。
+OpenBrowser 是一个浏览器自动化框架，将直接的 CDP（Chrome DevTools Protocol）通信与 CodeAgent 架构结合：LLM 在持久化命名空间中编写 Python 代码来导航、交互和抽取网页信息。提供 CLI 守护进程、MCP Server（面向 Claude Desktop/Claude Code 等客户端）、批量抓取、工作流录制回放、视频录制与插件系统，支持 15 家 LLM 提供商与本地模型。需 Python 3.12+，浏览器自动检测已装 Chromium 系浏览器，托管云版（cookie 保存、定时任务）需加入等待名单。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenBrowser 是一个浏览器自动化框架：结合 CDP（Chrome DevTools Pro
 
 ## 能力要点
 
-- CodeAgent 架构：LLM 在持久命名空间写 Python 代码驱动浏览器
-- 15 个 LLM 提供商接入（含 Ollama 本地模型），MCP Server 支持 Claude Desktop/Claude Code 等
-- 批量抓取与 --no-browser 纯 HTTP 模式，JSON/JSONL 输出
-- 工作流录制可导出为 Jupyter notebook 或 API 爬虫代码
+- CodeAgent 架构：LLM 在持久化 Jupyter 式命名空间编写 Python 代码
+- 直接 CDP 通信与显式生命周期状态（typed phases）
+- MCP Server 支持 Claude Desktop、Claude Code、Codex、OpenCode
+- 15 家 LLM 提供商，含 Ollama 等本地模型，本地模型无需托管 API key
 
 ## 适用场景
 
-- 自动抓取电商商品信息
-- 让 AI 自动完成表单填写与流程操作
-- 通过 Claude 等 MCP 客户端调用浏览器自动化
-- 录制浏览器操作并回放或导出为爬虫代码
+- 自动抓取电商商品页面数据
+- 自动化填写网页表单
+- 录制浏览器操作流程并导出为 Jupyter notebook 或爬虫代码
+- 把浏览器自动化能力通过 MCP 接入 AI 助手
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ OpenBrowser 是一个浏览器自动化框架：结合 CDP（Chrome DevTools Pro
 
 > L32: OpenBrowser is a framework for intelligent browser automation. It combines direct CDP communication with a CodeAgen
 > L42: - **CodeAgent Architecture** - LLM writes Python code in a persistent Jupyter-like namespace for browser automation
-> L46: - **15 LLM Providers** - OpenAI, Anthropic, Google, Groq, AWS Bedrock, Azure, Ollama, DeepSeek, Cerebras, OpenRoute
+> L47: - **MCP Server** - Model Context Protocol for Claude Desktop, Claude Code, Codex, OpenCode, and other AI assistants
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `21cf4a242291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1f3546bdb783` · [字段定义](../../DATASET.md)*

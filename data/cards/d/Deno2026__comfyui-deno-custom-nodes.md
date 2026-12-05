@@ -1,10 +1,10 @@
 # Deno2026/comfyui-deno-custom-nodes
 
-⭐ 244 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Deno2026/comfyui-deno-custom-nodes) · [官网](https://github.com/Deno2026/comfyui-deno-custom-nodes#readme) · 组织维护
+⭐ 244 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/Deno2026/comfyui-deno-custom-nodes) · [官网](https://github.com/Deno2026/comfyui-deno-custom-nodes#readme) · 个人维护
 
-**面向 ComfyUI 的自定义节点集，覆盖生成工作流全流程**
+**为 ComfyUI 用户提供图像视频生产流程的节点集合**
 
-一组 ComfyUI 自定义节点包，按生产流程组织为五个步骤：准备（多种图像加载器与裁剪缩放）、生成（LTX/MiniMax H3/Bernini 相关节点、LoRA 加载器、本地 LLM 加载器）、对比（图像/视频对比与预览）、收尾（胶片颗粒、RTX Video Super Resolution）、整理（节点折叠与浮动工具）。通过 ComfyUI Manager 安装，另提供三个浏览器端 Web 工具。RTX 节点要求 Windows、NVIDIA RTX 与 nvidia-vfx 0.2+。
+一组 ComfyUI 自定义节点，覆盖输入准备、生成引导、结果对比、后期处理与画布组织五个环节。提供的节点包括多种图像加载器与尺寸控制、Ideogram Director 版式框图、LTX/Bernini 提示词与 LoRA 装载、音频转录参考流程、图像/视频对比滑块、RTX Video Super Resolution 上采样（需 Windows 与 NVIDIA RTX）、Film Grain 以及节点折叠等画布工具。通过 ComfyUI Manager 安装，另提供浏览器端视频对比、GIF/WebP 导出与 Discord 压缩工具。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按 Prepare/Generate/Compare/Finish/Organize 五阶段组织的节点集
-- RTX Video Super Resolution 节点调用 NVIDIA VSR/High Bitrate/Denoise/Deblur（需 Windows + NVIDIA RTX + nvidia-vfx 0.2+）
-- MiniMax H3 Tiled Sampler 以重叠分块完成高分辨率视频推理，使 16GB GPU 可运行
-- 本地 LLM Loader 限定 Ollama 与 LM Studio 的固定本地地址（v0.7.129 安全调整）
+- 五阶段节点组织：准备、生成、对比、收尾、整理
+- RTX Video Super Resolution 节点依赖 NVIDIA VSR/nvvfx（Windows + RTX + nvidia-vfx 0.2+）
+- Ideogram Director 以 bbox 版式生成 Ideogram 4 JSON 描述
+- v0.7.129 起 Local LLM Loader 限定 Ollama 与 LM Studio 固定本地地址
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中做图像/视频的前后处理与结果对比
-- 用分块采样在 16GB 显存 GPU 上完成高分辨率视频生成
-- 在大规模 ComfyUI 图中用折叠与节点信息按钮保持可读性
+- 在 ComfyUI 工作流里加载多张参考图并统一尺寸
+- 生成后用滑块对比图像或视频再决定是否保存
+- 用 RTX 显卡对视频做超分辨率与去噪收尾
+- 折叠大型工作流节点保持画布可读
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9:  Practical ComfyUI nodes for the whole production loop.
 > L17: > **v0.7.129** limits Local LLM Loader to Ollama and LM Studio at their fixed local addresses on the computer runni
-> L27: Start with a working ComfyUI installation.
+> L29: 1. Open **ComfyUI Manager**, search for `Deno Custom Nodes`, and install the package.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `ab65457a7088` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9947115e6e03` · [字段定义](../../DATASET.md)*

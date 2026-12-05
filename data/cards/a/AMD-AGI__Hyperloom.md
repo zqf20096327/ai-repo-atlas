@@ -2,9 +2,9 @@
 
 ⭐ 302 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/AMD-AGI/Hyperloom) · [官网](https://rocm.docs.amd.com/projects/hyperloom) · 组织维护
 
-**在 AMD GPU 上自动优化 LLM 推理负载的多 agent 工具**
+**AMD GPU 上自动优化 LLM 推理负载的多智能体工具**
 
-面向 AMD Instinct GPU 的多 agent 优化框架：对每个推理负载先测量基线并做 roofline 分析，随后按阶段搜索服务框架参数、精度、注意力与批处理配置，并把热点 kernel 交给 GEAK 或 KernelForge 后端优化；每次变更经端到端基准验证，失败则回滚，成功结果写入 recipe 知识库供后续会话热启动。支持 vLLM、SGLang、xDiT 上的文本与图像生成负载；平台验证覆盖 MI300X、MI325X、MI355X。以 MIT 许可发布，通过 CLI 运行。
+ROCm Hyperloom 是一个多智能体编排工具，在 AMD Instinct GPU 上自主优化推理负载：剖析工作负载、搜索框架与 kernel 层面的优化、端到端验证每个候选，并把验证通过的结果写入配方知识库供后续会话复用。支持文本生成、图像生成与自定义管线，运行于 vLLM、SGLang、xDiT 框架。基准测试由协调器而非模型执行，未通过验证的更改会被回滚。面向需要在 AMD GPU 上调优推理服务的团队。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 闭环工作流：基线测量→优化→验证→写入 recipe 知识库
-- 26 项优化已合并回上游 vLLM 与 SGLang（截至 2026-11-02）
-- 框架与 kernel 两层搜索，kernel 委托 GEAK 或 KernelForge 后端
-- 基准由协调器执行，agent 预测的增益不作为保留依据
+- 闭环优化流程：测量基线→框架/kernel 搜索→端到端验证→写入配方知识库
+- 62 项优化已合并上游至 vLLM 与 SGLang（含吞吐与正确性修复）
+- kernel 优化对接 GEAK 与 KernelForge 两种 AMD 后端
+- 提供分区模式扫描与主机 CPU/BIOS 调优审计脚本
 
 ## 适用场景
 
-- 为部署在 AMD GPU 上的推理服务自动搜索更优的服务配置
-- 避免每个新模型、新框架版本重复人工调优
-- 积累可复用的优化 recipe，缩短后续模型的调优时间
+- 在 MI300X/MI325X/MI355X 上自动搜索推理服务的最优配置
+- 为新模型或新框架版本免去人工逐模型调优
+- 将验证过的优化经验沉淀为知识库供后续会话复用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: **ROCm™ Hyperloom** is a multi-agent harness that autonomously optimizes inference
-> L10: on AMD Instinct™ GPUs. It profiles each workload, searches framework and kernel
-> L127: |Framework|SGLang, vLLM, xDiT|
+> L14: It supports text generation, image generation, and custom pipelines on vLLM,
+> L128: |Framework|SGLang, vLLM, xDiT|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dbfce6950dd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `65399b72fa06` · [字段定义](../../DATASET.md)*

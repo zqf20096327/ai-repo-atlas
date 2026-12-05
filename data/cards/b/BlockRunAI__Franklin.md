@@ -2,9 +2,9 @@
 
 ⭐ 570 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
 
-**自带 USDC 钱包的自主经济 agent：按结果付费执行交易与研究任务**
+**带 USDC 钱包的自主经济 Agent，按成果付费执行交易与研究**
 
-Franklin 是 BlockRun 团队发布的 TypeScript 自主经济 agent，以 npm 包和终端 CLI 形式运行：持有用户掌控的 USDC 钱包，通过 x402 微支付协议按次结算，购买模型调用、行情数据、搜索与媒体生成，旗舰场景为交易——购买实时行情、生成交易计划待用户批准后才执行资金操作，并维护钱包绑定的交易日志与跨会话目标。支持 Solana/Base/Arc 三条链或预付费 API key 两种付费路由，提供 VS Code 扩展与 macOS/Windows 桌面 beta，需 Node.js 20.19+。
+Franklin Agent 是 BlockRun 团队以 TypeScript 发布的 npm 包（Apache-2.0），定位为持有 USDC 钱包的自主经济 Agent：购买实时行情数据、生成需人工批准的交易计划、跨会话执行带预算的长期目标，并按任务从 93 个模型中选型。付款走 x402 微支付协议（Solana/Base/Arc 链上结算）或预充值 API key 两种途径；默认可用无需钱包和 key 的免费模型。交易由 trade plan 硬性门控，批准的预算 15 分钟过期。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ Franklin 是 BlockRun 团队发布的 TypeScript 自主经济 agent，以 npm �
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 钱包即身份：USDC on-chain 按次结算，无需注册或 KYC
-- 交易计划需用户批准后资金才移动，钱包余额为硬性预算上限
-- 从 93 个模型中按任务选型，支持 Solana/Base/Arc 三链与预付费 key 双路由
-- x402 微支付协议逐笔记录实际结算金额，提供 franklin stats/balance 支出追踪
+- USDC 钱包或预充值两种付款途径，经 x402 协议按动作结算
+- 交易计划需人工批准，含场所/规模/止损条件等结构化字段
+- 自主目标带对抗性审核（adversarial reviewers）与支出上限
+- 钱包键控的交易日志与记忆跨会话可召回
 
 ## 适用场景
 
-- 让我设定预算与目标，由 agent 自主购买数据与模型完成交易研究
-- 不想订阅 AI 服务，只为实际完成的任务按结果付费
-- 在终端和 VS Code 之间共享同一钱包与配置管理 agent 任务
+- 让 Agent 用真实预算执行交易信号与行情研究
+- 按成果付费调用多家模型与图像/视频/音乐生成
+- 通过 Telegram 或 Slack 远程驱动常驻 Agent
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32: Franklin Agent is an **autonomous economic agent** — an AI that holds a USDC wallet and spends it to get real work 
-> L34: Funding it is your choice. Fund a **USDC wallet** and every paid action routes through the x402 micropayment protoc
+> L36: Built by the BlockRun team. Apache-2.0. TypeScript. Ships as one npm package.
+> L50: npm install -g @blockrun/franklin
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `d956bb3c1d8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `735763d559fb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 675 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
 
-**让 AI 把自然语言描述变成可 3D 打印零件的桌面 CAD 应用**
+**让 AI 通过对话生成可 3D 打印零件的桌面 CAD 应用**
 
-桌面应用（先发 Apple silicon，Windows/Linux 后续），用户用自然语言描述零件，接入的 AI agent（Claude Code、Codex、Gemini、Cursor、Grok，用用户自己的订阅）生成 Python 参数化模型，实时 3D 查看器展示每次改动。内置 15 条可打印性检查规则、27 个打印机配置、参数滑块、多点标注、多色与文字刻印、装配体与版本历史；建模与导出本地运行，AI 调用需联网。1.0 起移除 0.x 的命令行与 PyPI 包，改为本地数据库存储项目。
+nurb 是一款面向 3D 打印的桌面 CAD 应用：用户用自然语言描述零件，由接入的编码 agent（Claude Code、Codex、Gemini、Cursor、Grok）生成 Python 函数形式的参数化模型，实时在 3D 视图中呈现。每次改动运行 15 条可打印性检查（悬垂、薄壁、悬空等），参数提供滑块调节，支持多色零件、文字雕刻、装配体、版本历史与打印排板，导出内嵌打印设置的 3MF。基于 OCCT 内核生成 B-rep 实体，可导出 STEP 打开于 Fusion 或 FreeCAD。提供 Apple silicon 安装包与 iPhone/iPad 配套应用；建模与检查本地运行，AI 调用需联网。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 接入用户已有的 AI agent（Claude Code/Codex/Gemini/Cursor/Grok）生成参数化零件
-- 15 条可打印性检查规则针对精确 B-rep 实体运行，结论带坐标定位
-- 导出 3MF 内嵌打印设置，支持直连 Bambu Studio/OrcaSlicer/PrusaSlicer
-- 27 个打印机配置文件与多色、装配体、版本历史支持
+- AI 生成参数化零件，每个尺寸提供滑块，改动实时更新 3D 视图
+- 15 条针对精确 B-rep 实体的可打印性规则，结论定位到具体面
+- 27 个打印机配置档（Bambu Lab、Prusa、Voron、Creality、Anycubic），导出 3MF 内嵌切片设置
+- 打印耗时与耗材估算驱动已安装的 Bambu Studio/OrcaSlicer/PrusaSlicer
 
 ## 适用场景
 
-- 用自然语言快速生成适配实物尺寸的打印件
-- 长时打印前自动生成小尺寸配合测试件验证公差
-- 管理多个相关零件的项目并一键排盘导出多色 3MF
-- 通过分享链接让他人浏览并下载零件模型
+- 用对话生成并反复调整打印零件，如集尘口转接头
+- 长耗时打印前生成小尺寸适配测试件
+- 生成多色、带文字或装配结构的打印件并直接导出 3MF
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:3D 打印/CAD 工具
 
 ## 证据(README 行号)
 
 > L5: nurb turns the AI you already pay for into a CAD partner for 3D printing. You describe the part in plain words, the 
-> L21: The chat inside the app runs the agent you already have: Claude Code, Codex, Gemini, Cursor or Grok, on your own su
-> L90: You never have to read this, but for the curious: a part is a small Python function the AI writes, and its keyword 
+> L25: The chat inside the app runs the agent you already have: Claude Code, Codex, Gemini, Cursor or Grok, on your own su
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `ba2ac560aaa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f94aa1f9af9a` · [字段定义](../../DATASET.md)*

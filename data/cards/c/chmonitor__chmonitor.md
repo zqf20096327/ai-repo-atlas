@@ -2,9 +2,9 @@
 
 ⭐ 306 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
 
-**ClickHouse 集群的监控仪表盘与 AI 运维建议工具**
+**面向 ClickHouse 运维者的监控仪表盘与 AI 建议顾问**
 
-面向 ClickHouse 集群的仪表盘与顾问：读取 system.* 表展示查询、合并、复制、存储与健康状态，并提供 AI 建议（projections、skip indexes、PREWHERE、物化视图），明确不代为执行 DDL。支持多主机统一查看，带 chm CLI（TUI 与 chm doctor）、只读 SQL 控制台，内置 AI agent 并提供 MCP 接口供 Claude/Cursor 等客户端接入。可 Docker/K8s/Cloudflare Workers 等方式部署，GPL-3.0 自托管，另有可选商业许可（功能相同，提供发票与支持）。
+读取 ClickHouse `system.*` 表，展示集群的查询、合并、复制、存储与健康状态（30+ 图表），并给出 projections、跳数索引、PREWHERE、物化视图等优化建议；建议不自动执行 DDL。内置 AI agent 可用英文问答，并通过 MCP 接入 Claude / Cursor 等客户端；附带 `chm` CLI（TUI 与 doctor 检查）。以 Docker 镜像分发，支持 Docker/Kubernetes/Cloudflare Workers 等部署，GPL-3.0 自托管，另有付费商业许可（发票与支持服务，功能相同）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 读取 system.* 表展示集群查询、合并、复制、存储与健康状况
-- AI advisor 输出 projections、skip indexes、PREWHERE、物化视图建议，不自动执行 DDL
-- 内置 AI agent + MCP，可从 Claude/Cursor 提问
-- chm CLI 提供终端 TUI 与 chm doctor 检查
+- 读取 system.* 表的多主机集群监控（?host=0）
+- AI advisor 输出索引/分区/物化视图建议，不自动执行 DDL
+- 内置 AI agent + MCP 接入 Claude / Cursor
+- `chm` CLI 提供终端 TUI 与 `chm doctor`
 
 ## 适用场景
 
-- 实时查看 ClickHouse 集群的查询、副本与存储状态
-- 让 AI 对索引、分区和物化视图给出调整建议作第二意见
-- 在终端用 chm doctor 做集群体检
-- 通过 Claude/Cursor 以自然语言询问 schema、存储与健康状况
+- 集中查看多个 ClickHouse 主机的查询、复制与存储状态
+- 让 AI 给出索引与物化视图优化建议作为第二意见
+- 在终端用 chm doctor 快速做集群健康检查
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ab88621e771f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6e4dd2fcaae1` · [字段定义](../../DATASET.md)*

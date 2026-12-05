@@ -2,9 +2,9 @@
 
 ⭐ 210 · C++ · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/AlayaDB-AI/AlayaLite) · [官网](http://www.alayadb.tech/) · 组织维护
 
-**面向所有人的轻量级 Python 向量数据库，含内存与磁盘双索引路径**
+**轻量级 Python 向量数据库：提供内存图索引与磁盘量化图索引**
 
-以 Python 包形式提供的向量数据库：一条包内提供两条索引路径——基于图 + RaBitQ 的内存索引用于低延迟检索，LASER 磁盘量化图索引处理超 RAM 的十亿级数据（热数据驻留 SSD）。Collection 支持带文档 ID、元数据过滤的混合检索；多线程由 C++20 协程优化。通过 pip/uv 安装，LASER 为可选 extra 且有平台差异（Linux 需 libaio，macOS 需 libomp，Windows 需 VS2022 构建环境）；v1 中 LASER 仅支持 float32、raw_dim≥128、L2 度量。README 含与 DiskANN/Qdrant 等系统的基准对比。
+以 Python SDK 形式提供的向量数据库：包含两条索引路径——内存中的 graph+RaBitQ 路径用于低延迟检索，以及面向超出内存规模的亿级数据的 LASER 磁盘量化图索引。支持多线程扩展（基于 C++20 协程优化）、量化方法/度量/数据类型自定义，Collection 支持带元数据过滤的混合检索。通过 pip/uv 安装；LASER 在 Linux x86_64、macOS、Windows x64 平台提供，Linux 需 libaio 头文件，LASER extras 依赖 scikit-learn/faiss-cpu/tqdm。采用 AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内存图 + RaBitQ 索引与 LASER 磁盘量化图索引共存于一个包
-- Collection 混合检索：ANN 结果附带文档 ID 与元数据过滤
-- C++20 协程优化的多线程弹性扩展
-- 量化方法、度量与数据类型可自定义
+- 单一包内两条索引路径：内存 graph+RaBitQ 与磁盘 LASER 量化图索引
+- Collection 支持带文档 ID、文档与元数据过滤的混合检索
+- 基于 C++20 协程的多线程扩展
+- 附带 ANN-Benchmarks 与 VectorDBBench 复现说明
 
 ## 适用场景
 
-- 在 Python 应用中做低延迟向量近邻检索
-- 数据集超出 RAM 时用 LASER 在 SSD 上检索十亿级向量
-- 需要元数据过滤的混合检索场景（如文档库）
+- 为 RAG 应用存储和检索向量并按元数据过滤文档
+- 数据集超出内存时用 LASER 磁盘索引做大规模检索
+- 在本地复现其 ANN-Benchmarks/VectorDBBench 基准结果
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3:  AlayaLite – A Fast, Flexible Vector Database for Everyone .
 > L19: - **Two index paths in one package**: an in-memory graph + RaBitQ path for low-latency
-> L34: pip install alayalite             # with pip
-> L55: collection = client.create_collection("docs", indexed_fields=["category"])
+> L51: Use `Collection` when you want ANN results together with document IDs,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `6a0b900681d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `31f8401d7967` · [字段定义](../../DATASET.md)*

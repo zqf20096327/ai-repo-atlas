@@ -2,9 +2,9 @@
 
 ⭐ 205 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
-**为开源权重 LLM 自动去除拒答行为，无需训练**
+**给本地跑得动的开源 LLM 自动去拒答、改行为，免训练**
 
-Oathburn 是 Heretic 的维护分支，通过 ARA/abliteration 修改模型参数来移除拒答与审查，也可配置用于减少冗词、谄媚、缩短回复等行为。工作方式是 Optuna 驱动的 TPE 优化搜索，以拒答率和 KL 散度作为默认评分。支持稠密、多模态、MoE 与混合架构模型，提供可复现模型清单（约 9 KB/个）与 Heretic 2.x 配置/插件/环境变量的兼容迁移。需要 Python 3.10+ 与 PyTorch 2.6+，大模型运行依赖较大 GPU 显存；维护方另提供 OpenAI 兼容的托管 API。
+从 Heretic 分叉维护的模型修改工具：无需训练，通过参数搜索（TPE/Optuna 优化器）配合 ARA 或 abliteration 两种修改器，自动定位并修改模型中与拒答相关的成分，默认去除拒答与审查，也可换配置文件减少套话、谄媚、幽默或缩短回复。用户需自备 PyTorch 环境，处理后可保存、上传 Hugging Face 或复现字节级一致模型。维护方另提供 OpenAI 兼容的托管 API 供直接调用成品。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Oathburn 是 Heretic 的维护分支，通过 ARA/abliteration 修改模型参�
 
 ## 能力要点
 
-- 无训练方式移除拒答，支持 ARA 与 abliteration 两种修改器
-- 可自写 scorer 插件定义要优化或抑制的行为
-- 可复现模型：清单含环境校验与权重哈希验证
-- 与 Heretic 2.x 配置文件、插件、环境变量向后兼容
+- 免训练的 abliteration/ARA 自动修改，默认去除拒答与审查
+- scorer 插件机制，可自定义并共优化多个行为指标
+- 可复现模型：manifest 约 9KB，字节级重建通常只需数分钟
+- Heretic 2.x 配置文件、插件与检查点兼容（drop-in 替换）
 
 ## 适用场景
 
-- 在自己硬件上对开源模型做 abliteration 去拒答处理
-- 为已有模型移除特定行为倾向并导出可复现仓库
-- 通过托管 API 直接调用已去拒答的模型
+- 对自己能本地跑的模型批量生成 abliterated 版本并上传 Hugging Face
+- 按配置文件把模型的套话、谄媚、过长回复等行为调短调少
+- 用 9KB manifest 库重建或验证他人发布的可复现模型
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型修改工具
+ · 领域:LLM 基础设施/模型修改
 
 ## 证据(README 行号)
 
+> L1: Oathburn: remove refusals from open-weight LLMs, no training required. A maintained fork of Heretic, by Oathbreaker.
+> L12: ### Automatic abliteration and refusal removal for language models
 > L18: Oathburn is a maintained fork of Heretic,
-> L213: Oathburn combines a pluggable modifier (interface in
-> L215: by Optuna. The optimizer searches for the modifier
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d8dd966a758e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `de4e36e3dc9f` · [字段定义](../../DATASET.md)*

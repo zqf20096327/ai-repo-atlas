@@ -2,9 +2,9 @@
 
 ⭐ 698 · Java · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/SonarSource/sonarqube-mcp-server) · [官网](https://www.sonarsource.com/products/sonarqube/mcp-server/) · 组织维护
 
-**给 AI agent 接入 SonarQube 代码质量与安全数据的 MCP 服务器**
+**将 SonarQube 代码质量与安全数据接入 AI agent 的 MCP 服务器**
 
-SonarSource 官方的 Model Context Protocol 服务器，让 AI agent 客户端读取 SonarQube Server/Cloud 的代码质量与安全数据，并支持在 agent 上下文中直接分析代码片段。通过 Docker 容器镜像分发，以环境变量（SONARQUBE_TOKEN、SONARQUBE_URL 等）配置，README 提供 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、Copilot、Kiro、VS Code、Windsurf、Zed 等客户端的接入步骤，并可与 SonarQube for IDE 集成。token 属敏感凭据，README 强调避免硬编码与提交到版本控制。
+SonarSource 官方维护的 Model Context Protocol 服务器，使 AI agent 客户端可连接 SonarQube Server 或 Cloud 获取代码质量与安全信息，并支持在 agent 上下文中直接分析代码片段。提供交互式配置生成器，为 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、GitHub Copilot、Kiro、VS Code、Windsurf、Zed 等客户端给出各自的接入配置；分发以容器镜像 sonarsource/sonarqube-mcp 为主，通过环境变量配置 SonarQube token、URL、组织键等。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SonarSource 官方的 Model Context Protocol 服务器，让 AI agent 客户端�
 
 ## 能力要点
 
-- 官方 MCP 服务器，对接 SonarQube Server 与 SonarQube Cloud
+- 官方 MCP 服务器，连接 SonarQube Server / Cloud / Cloud US
 - 支持在 agent 上下文中直接分析代码片段
-- 提供交互式配置生成器与多个 agent 客户端的接入指引
+- 覆盖十余种 agent 客户端的逐步接入指引
 - 可与 SonarQube for IDE 集成（SONARQUBE_IDE_PORT 配置）
 
 ## 适用场景
 
-- 让 IDE 里的 AI 编码助手查询项目的质量门与安全问题
-- 在 GitHub Copilot coding agent 的 CI/CD 流程中调用 SonarQube 工具
-- 让 agent 直接分析待提交的代码片段
+- 让编码 agent 会话中查询项目的代码质量与安全问题
+- 在 CI/CD 的 GitHub Copilot coding agent 中接入 SonarQube 工具
+- 单项目场景下通过默认项目键简化工具调用
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ SonarSource 官方的 Model Context Protocol 服务器，让 AI agent 客户端�
 
 > L8: The SonarQube MCP Server is a Model Context Protocol (MCP) server that enables seamless integration with SonarQube S
 > L9: It also supports the analysis of code snippet directly within the agent context.
-> L33: If you prefer to configure things yourself, the simplest method is to use our container image at sonarsource/sonarq
+> L29: The fastest way to get started is the **SonarQube MCP Server Configuration Generator** – an interactive tool that p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `bd8d2c133484` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4c13bb5b1491` · [字段定义](../../DATASET.md)*

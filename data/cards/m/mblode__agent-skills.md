@@ -2,9 +2,9 @@
 
 ⭐ 236 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mblode/agent-skills) · [官网](https://blode.co/agent-skills) · 个人维护
 
-**给编码 agent 用的按需技能集：UI/文档/PR审查/发布**
+**给编码 agent 的按需技能包：UI 审计、写作、PR 审查与发布**
 
-为编码 agent 提供按需加载的技能集合，覆盖架构设计（agent-ready-repo、Next.js/CLI 脚手架）、设计（UI 审计、UI 验证、动画）、写作（eli5、ghostwriter）、质量（可访问性/开发者体验/排版审计、测试修剪）、发布（计划、PR 审查、PR 创建、CI 提速）与技能创作等类别。通过 npx skills add 安装到 Codex、Claude Code 等 agent，技能以指令/规则形式指导 agent 执行检查与产出报告；另提供面向人类的 Taste Training 课程。MIT 许可。
+面向编码 agent 的技能集合，按架构、设计、写作、质量、发布、创作六类组织，共 20 余个技能：如 ui-design 提供截图转标记与 UX 审计、typography-audit 含 78 条排版规则、tidy 做 diff/PR 审查、autoship 处理 changesets 发布。通过 npx skills 命令安装，可指定注入到 codex、claude-code 等 agent；另附面向人类的 Taste Training 课程（首单元免费）。MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 按类别组织的技能集合：架构/设计/写作/质量/发布/创作
-- npx skills add 一条命令安装到 Codex 与 Claude Code
-- 审计类技能带量化规则（如 typography-audit 78 条、dx-audit 38 条）
-- tidy 支持 report-only 默认模式与 apply 落地修复两种方式
+- 六个类别共 20+ 技能，覆盖架构、设计、写作、质量、发布、创作
+- npx skills add 一条命令安装并指定目标 agent（codex/claude-code）
+- 量化审计规则：typography-audit 78 条、dx-audit 38 条、ax-audit 24 条
+- tidy 审查按 confirmed/plausible 分级，默认仅报告、可选 apply 落地修复
 
 ## 适用场景
 
-- 给 Claude Code / Codex 加装 UI、排版、文档等专项审查能力
-- 让 agent 按 file:line 分级输出 PR 审查发现并按需落地修复
-- 用 changesets 与 OIDC 验证自动发布 npm 包
-- 为仓库编写与审计 AGENTS.md 指令文件
+- 让编码 agent 按规则审计 UI、排版与可访问性
+- 为 PR/代码差异生成结构化审查报告
+- 自动化 changesets 发布与 CI 流程加速
+- 为 Claude Code/Codex/Cursor 统一仓库级 AGENTS.md 指令
 
 ## 场景标签
 
-`编码 Agent` `教程课程` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # Agent Skills
 > L5: UI audits, typography, docs, PR review, and releases. On-demand skills for coding agents.
-> L24: ## Skills
+> L17: npx skills add mblode/agent-skills -g --agent codex claude-code -y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `8f3cdf72a0a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c78356e9fea8` · [字段定义](../../DATASET.md)*

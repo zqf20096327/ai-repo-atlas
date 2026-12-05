@@ -2,9 +2,9 @@
 
 ⭐ 407 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Tiberriver256/mcp-server-azure-devops) · 组织维护
 
-**让 AI 助手经 MCP 协议操作 Azure DevOps 的服务器**
+**让 AI 助手通过 MCP 操作 Azure DevOps 的服务器**
 
-实现 Model Context Protocol 的服务器，充当 AI 助手与 Azure DevOps API 之间的桥梁：提供 77 个工具、13 个工具集，覆盖项目、工作项、仓库、PR、流水线、Wiki、测试计划、OData 分析与实时事件。支持 stdio 与 Streamable HTTP 传输、Docker 打包、PAT/Azure Identity/Azure CLI 三种认证、只读模式与工具过滤预设，并默认启用 prompt-injection Spotlighting。README 注明微软另维护官方云版 MCP，本社区版适合本地部署（on-premises）或官方版未覆盖的功能。
+实现 Model Context Protocol 的服务器，充当 AI 助手与 Azure DevOps API 之间的桥接层，提供 77 个工具、13 个工具集，覆盖项目、工作项、仓库、PR、流水线、Wiki、测试计划、OData 分析与实时事件等操作。支持 stdio 与 Streamable HTTP 两种传输、PAT/Azure Identity/Azure CLI 三种认证，本地部署版仅支持 PAT；提供工具过滤、预设（pr-review/ci-debug 等）、只读模式与默认开启的 Spotlighting 提示注入防护。可经 npx 运行发布包，也可从源码构建，README 提示官方版由 Microsoft 维护，本项目定位覆盖 on-prem 旧版本等场景。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 77 个工具、13 个工具集，覆盖工作项/仓库/PR/流水线/测试计划等
-- 支持 stdio 与 Streamable HTTP 传输及 Docker 打包
-- 三种认证方式：PAT、Azure Identity、Azure CLI；on-prem 仅支持 PAT
-- 只读模式、工具过滤预设与默认启用的 Spotlighting 防注入机制
+- 77 个工具、13 个工具集覆盖 Azure DevOps 主要资源域
+- stdio 与 Streamable HTTP 双传输，支持 Docker 打包
+- 工具过滤/预设/只读模式，Spotlighting 防提示注入默认开启
+- 支持云端 Azure DevOps Services 与本地部署的 Azure DevOps Server
 
 ## 适用场景
 
-- 让 Claude Desktop 或 Cursor 通过自然语言创建工作项、审查 PR、触发流水线
-- 本地部署 Azure DevOps Server 团队接入 AI 助手
-- 以只读模式向 AI 暴露 DevOps 数据避免误操作
+- 在 Claude Desktop/Cursor 中用自然语言管理工作项、PR 与流水线
+- 以只读模式接入，阻止 AI 触发任何状态变更
+- 为本地部署的 Azure DevOps Server 提供旧版本 MCP 支持
+- 用 pr-review、ci-debug 等预设缩减工具集以适配客户端工具数量限制
 
 ## 场景标签
 
- · 领域:DevOps/AI 工具集成
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `d26d61251e67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c911fc0881dd` · [字段定义](../../DATASET.md)*

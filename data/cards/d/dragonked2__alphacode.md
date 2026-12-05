@@ -2,15 +2,15 @@
 
 ⭐ 735 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
 
-**终端里的免费 AI 编码 agent：读改代码、跑测试、验证结果**
+**终端里的免费开源 AI 编码 agent，无需 API key 即可启动**
 
-Rust 编写的终端 AI 编码 agent：理解代码库、规划任务、编辑文件、运行命令与测试、驱动真实 Firefox 会话与桌面应用，并以测试和 diff 审查自我验证后输出报告。工作循环为理解—规划—执行—观察—验证，风险操作需用户许可确认，会话持久化支持重启后恢复。内置免费模型无需 API key 即可启动，也可接入多家模型服务商。提供 Swarm 多 agent 并行、技能/MCP/钩子扩展机制，MIT 许可，支持 Windows/macOS/Linux。
+Rust 编写的终端 AI 编码 agent，可读取仓库、规划任务、编辑文件、运行命令与测试、搜索网页、驱动 Firefox 会话及控制桌面应用，并以测试和 diff 审查验证自身工作。内置免费模型可免 API key 使用，也可接入 Claude、GPT、Gemini、DeepSeek、Ollama 等 OpenAI 兼容端点。核心机制为 understand-plan-execute-observe-verify 循环，支持 Swarm 多 agent 并行、会话持久化恢复、权限提示与 MCP/技能扩展。提供 macOS/Linux/Windows 一键安装脚本与原生 GUI 工作台，单会话内存约 28 MB。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@ Rust 编写的终端 AI 编码 agent：理解代码库、规划任务、编辑�
 
 ## 能力要点
 
-- 内置免费模型，无 API key 即可启动
-- 40+ 内置工具，覆盖文件、shell、网页、Firefox 与桌面自动化
+- 内置免费模型，无需 API key 与注册即可开始
+- 40+ 内置 agent 工具，覆盖文件、shell、网页、Firefox 与桌面 UI 操作
 - Swarm 模式将大目标拆分给并行 agent
-- Rust 原生二进制，单会话约 28 MB 内存
+- 会话持久化，可在重启、崩溃或 SSH 断开后恢复
 
 ## 适用场景
 
-- 在终端中让 agent 修复 bug 并运行测试验证
-- 通过 Firefox 自动化测试 Web 应用的表单
-- 用 Swarm 模式从架构、安全、测试等角度并行分析项目
-- 配合任意编辑器，在项目目录内对话式完成编码任务
+- 让 agent 定位并修复 bug，同时补充回归测试并运行测试套件
+- 理解陌生代码库的结构与入口流程
+- 在 Firefox 中自动化测试 Web 应用的表单与页面
+- 用 /swarm 从架构、安全、测试、性能多角度并行分析应用
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `GUI 自动化` · 领域:Agent 开发
+`编码 Agent` `多智能体` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L111: **AlphaCode is a free, open-source AI coding agent written in Rust that runs in your terminal.** Instead of only s
-> L115: It is an open-source alternative to terminal coding agents such as Claude Code, Codex CLI, Aider, and OpenCode, wi
+> L112: **AlphaCode is a free, open-source AI coding agent written in Rust that runs in your terminal.** Instead of only s
+> L116: It is an open-source alternative to terminal coding agents such as Claude Code, Codex CLI, Aider, and OpenCode, wi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b2564ed3adb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1fd0ac214199` · [字段定义](../../DATASET.md)*

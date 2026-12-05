@@ -2,9 +2,9 @@
 
 ⭐ 367 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lacs-project/sysknife) · [官网](https://lacs-project.github.io/sysknife/) · 组织维护
 
-**经审批与审计的 Linux 系统管理 MCP 服务器**
+**让 AI 助手在审批与审计下安全执行 Linux 系统管理的 MCP 服务器**
 
-SysKnife 将 Linux 系统管理操作封装为带风险等级的类型化动作，通过 MCP 服务器接入 Claude Code、Cursor、Codex CLI，也提供独立 CLI。模型只生成类型化动作，命令由守护进程按动作定义构建；执行需用户在终端签发一次性回执批准，动作以 Ed25519 签名写入防篡改审计链，Fedora Atomic 主机变更失败自动回滚。需 Node 22+，默认下载预编译二进制；Tauri 桌面 GUI 开发已暂停。
+SysKnife 是一个 Linux 系统管理 MCP 服务器，也可作为独立 CLI 运行。核心机制是类型化操作目录：AI 模型只输出带风险等级的 typed action，命令行由守护进程按操作定义自行构建，模型不生成 shell 字符串；执行需用户在终端出具一次性回执（receipt），所有操作写入 Ed25519 签名的防篡改审计链，rpm-ostree 原子主机失败自动回滚。提供 npx 一键安装向导，下载预编译二进制，需 Node 22+，接入 Claude Code/Cursor/Codex CLI；桌面 GUI 开发已暂停。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ SysKnife 将 Linux 系统管理操作封装为带风险等级的类型化动作�
 
 ## 能力要点
 
-- 类型化动作机制：模型不生成命令，命令由守护进程从动作定义构建
-- 终端侧一次性回执审批，AI 客户端无法自批自执行
-- Ed25519 签名的防篡改审计链与 sysknife_audit_verify 校验
-- npx sysknife-setup 一条命令安装守护进程并写入客户端 MCP 配置
+- 模型只选 typed action，命令由守护进程构建，不经过受控 shell
+- 终端出具一次性回执的审批门，AI 无法自我批准（可配 --max-risk 无人值守上限）
+- Ed25519 签名审计链，sysknife_audit_verify 可验证完整性
+- 安装向导 SHA-256 校验预编译二进制，无需 Rust 工具链
 
 ## 适用场景
 
-- 让 AI 助手以受控方式执行服务器运维（装包、防火墙、服务管理）
-- 需要每次系统变更留有可验证审计记录的场景
-- 在 Fedora Atomic/rpm-ostree 主机上自动化且可回滚的系统变更
+- 在 Claude Code/Cursor 中用自然语言完成防火墙、软件包等系统管理操作
+- 需要每步人工审批与可验证审计记录的服务器运维
+- Fedora Atomic/rpm-ostree 主机上失败可自动回滚的变更管理
+- 无人值守场景下按风险上限自动审批的自动化运维
 
 ## 场景标签
 
- · 领域:系统管理/DevOps 工具
+`网络安全` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L7:  The Linux sysadmin MCP server. Plan. Approve. Audit.
 > L48: The AI never supplies a command. Every action is a **typed operation** with a
-> L52: your system directly. A privileged daemon executes only what you approve, writes
-> L65: SysKnife is an MCP server first. Point Claude Code, Cursor or Codex CLI at it and
+> L63: ## MCP server
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `7ff26ba29d57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3ede467a92b8` · [字段定义](../../DATASET.md)*

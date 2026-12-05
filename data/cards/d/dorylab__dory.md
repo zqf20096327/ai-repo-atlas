@@ -1,10 +1,10 @@
 # dorylab/dory
 
-⭐ 330 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dorylab/dory) · [官网](https://getdory.dev) · 组织维护
+⭐ 330 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dorylab/dory) · [官网](https://getdory.dev) · 组织维护 · 中文 README
 
-**面向人类与 AI agent 的 SQL 工作台客户端**
+**人机协作的数据分析工作台：SQL 客户端加 AI agent**
 
-多数据库 SQL 客户端（ClickHouse/PostgreSQL/MySQL/DuckDB/Snowflake 等 12 种），提供多标签 SQL 编辑器、Schema 可视化地图、结果集过滤与图表、保存查询。AI 侧：基于真实 Schema 与查询上下文的 SQL 生成/改写助手（OpenAI/Anthropic/Google/Qwen/xAI 等可切换），并通过 MCP 让 Claude Code、Codex CLI 等 agent 执行只读 SQL，agent 产出转为人类可编辑的工作区。提供 macOS/Windows 桌面安装包、Homebrew、Docker 与 Docker Compose 自托管，另有 @getdory/cli 无头运行时。ClickHouse 有深度集成（查询监控、用户/角色管理）。
+面向数据分析场景的桌面工作台，兼作日常 SQL 客户端与 AI agent 协作环境：提供数据库浏览器、多标签 SQL 编辑器、结果集检查/图表导出、执行历史与查询保存；agent 可按项目知识库中的指标定义查询数据库并生成报告，用户可打开图表背后的 SQL 修改后重跑。支持通过 MCP 将已配置的数据库连接提供给 Codex CLI、Claude Code 等外部客户端，提供 macOS Homebrew/安装包、Windows 安装包与 Docker Compose 自托管部署，ClickHouse 为深度集成对象。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 12 种数据库，ClickHouse 深度集成（查询监控、角色管理、集群权限）
-- agent 通过 MCP 生成的 SQL 标签页/结果集/图表可被人类继续编辑
-- 可切换 AI provider（OpenAI/Anthropic/Google/Qwen/xAI），改环境变量即生效
-- 交互式 Schema 关系图，可导出 PNG/SVG
+- SQL 工作区：schema 浏览、关系图、多标签编辑、结果图表与导出
+- agent 按项目知识库中的指标定义生成报告，可从图表下钻到 SQL
+- MCP 服务器将数据库连接暴露给 Codex CLI / Claude Code 等客户端
+- ClickHouse 深度集成：慢查询、错误、延迟监控与用户/角色管理
 
 ## 适用场景
 
-- 日常写 SQL、查数据、做图表的数据分析工作台
-- 让 Claude Code/Codex CLI 等 agent 在数据库上执行分析，人工复核其 SQL 与结果
-- ClickHouse 团队做查询监控与权限管理
-- 自托管部署作为团队的数据库执行层
+- 作为日常 SQL 客户端浏览 schema、写查询、出图表
+- 让 agent 用团队统一的指标定义做数据分析并写入报告
+- 把已有数据库连接通过 MCP 接入外部 coding agent
+- 用 Docker Compose 自托管部署团队数据分析环境
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: **Dory is an AI-native SQL client for humans and agents.**
-> L53: - Humans use Dory as a SQL client: write SQL, browse schema, run queries, filter results, create charts, and save q
+> L5:  A data analysis workspace where people and AI agents work together
+> L73: Use Dory as your daily SQL client to browse schemas, write queries, and inspect results. Open a query from a report
+> L128: Dory Desktop stores workspace data, including SQL tabs and saved queries, on your machine. A self-hosted Docker Co
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `c467dc59bd47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a21c19bec823` · [字段定义](../../DATASET.md)*

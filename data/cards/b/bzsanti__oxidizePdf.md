@@ -2,9 +2,9 @@
 
 ⭐ 199 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bzsanti/oxidizePdf) · [官网](https://bzsanti.github.io/oxidizePdf/) · 个人维护
 
-**为 AI/RAG 管道提供结构感知 PDF 分块的纯 Rust 库**
+**给 AI/RAG 流水线用的纯 Rust PDF 处理与结构化分块库**
 
-纯 Rust 实现的 PDF 工具箱：生成、解析、修改、提取与验证 PDF，无需 C 绑定。在常规 PDF 功能之外，rag_chunks 接口把文档切分为带页码、边界框、元素类型、标题上下文与 token 估算的元数据分块，供向量库摄取；Contextual Retrieval 采用无 ML 的确定性前缀方案，不调用 LLM 或 GPU。还提供 PDF/A 校验、数字签名检测与 PKCS#7 验证、加密读写、发票提取（ES/EN/DE/IT）等。限制：不做页面栅格化，证书式收件人加密不支持。
+纯 Rust 编写的 PDF 工具箱：支持 PDF 生成、解析、拆分合并旋转、加密读写、PKCS#7 签名验证与 PDF/A 校验（8 级），无 C 依赖。面向 AI/RAG 场景提供 rag_chunks 结构化分块：输出页码、包围盒、元素类型、标题上下文与 token 估计，可序列化为 JSON 供向量库摄入，并含确定性上下文前缀（无 LLM/GPU）与发票字段抽取（ES/EN/DE/IT）。限制：不做页面栅格化，不支持证书收件人加密，PAdES 不在范围内。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- rag_chunks 输出带页码、边界框、元素类型、标题上下文的分块
-- 无 ML 的 Contextual Retrieval 前缀方案，输出可复现
-- 纯 Rust 实现，无 C 依赖与原生加密库
-- 支持 JSON/Markdown 导出、6 种提取剖面与 133 个示例
+- rag_chunks 输出带页码、包围盒、元素类型与标题上下文的结构化分块
+- 确定性 Contextual Retrieval 前缀，无 LLM/GPU、可复现
+- PDF 解析/生成/加密/签名验证/PDF/A 校验集中于单一 Rust crate
+- 6 种抽取 profile 与 LLM 优化的 Markdown/JSON 导出格式
 
 ## 适用场景
 
-- 为 RAG 摄取管道生成结构化 PDF 分块并写入向量库
-- 需要页码引用与空间定位做溯源引用的文档问答
-- 在 Rust 服务中一站式处理 PDF 生成、解析与签名校验
-- 从西/英/德/意发票 PDF 提取数据
+- 为 RAG 流水线把 PDF 切成带溯源页码的结构化分块
+- 在无 C 依赖的环境中做 PDF 解析与文本抽取
+- 验证 PDF/A 合规性并检查数字签名
+- 从西/英/德/意发票 PDF 中抽取字段
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: **A comprehensive PDF toolkit written in pure Rust.** Generate, parse, modify,
+> L15: workflows or continue into structure-aware chunks for AI/RAG applications.
 > L23: |Build an AI/RAG ingestion pipeline|`rag_chunks`|
-> L30: Structure-aware RAG remains a first-class workflow:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `716916226615` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d776820875ee` · [字段定义](../../DATASET.md)*

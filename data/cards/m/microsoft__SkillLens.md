@@ -2,9 +2,9 @@
 
 ⭐ 197 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/SkillLens) · [官网](https://microsoft.github.io/SkillLens/) · 组织维护
 
-**研究模型生成 agent 技能全生命周期的评测框架**
+**研究模型生成 agent 技能全生命周期的实验框架**
 
-用于系统性研究模型生成 agent 技能的框架，覆盖经验生成→技能抽取→技能消费四个阶段，各阶段对应 CLI 子命令（infer/convert/extract）。统一加载五个 agent 基准（SWE-bench Verified、ALFWorld、SpreadsheetBench、BFCL v4、SEAL-0）的轨迹，提供 sequential 与 parallel 两种技能抽取方法，并支持 Extraction Efficacy 与 Target Evolvability 指标的可复现评测。LLM 后端可配置 openai/azure/vllm/gemini。需 git clone 源码并以 conda Python 3.10 环境安装，各基准另需各自的数据下载与沙箱准备。
+微软研究院 AgentOpt 系列中的研究框架，围绕「经验生成→技能抽取→技能消费」三阶段组织实验，分为四个阶段 CLI 子命令（infer/convert/extract/infer --skill-set）。提供五个 agent 基准（SWE-bench、ALFWorld、SpreadsheetBench、BFCL v4、SEAL-0）的统一轨迹加载，支持 sequential 与 parallel 两种抽取方法，并输出 Extraction Efficacy 与 Target Evolvability 的可复现评测流水线。配置通过 YAML 描述 LLM provider 与模型。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 四阶段流水线：经验生成、轨迹规范化、技能抽取、技能消费，各配 CLI 子命令
-- 五种 agent 基准的统一轨迹加载与集成
+- 五个 agent 基准的统一轨迹加载
 - sequential 与 parallel 两种技能抽取方法
-- 支持 openai/azure/vllm/gemini 多种 LLM provider 配置
+- skilllens infer CLI 支持带/不带技能注入的统一推理
+- Extraction Efficacy 与 Target Evolvability 可复现评测
 
 ## 适用场景
 
-- 研究抽取出的技能对目标模型效果的影响因素
-- 在不同 agent 基准上对比有/无技能注入的模型表现
-- 复现论文中 Extraction Efficacy 与 Target Evolvability 指标评测
+- 研究技能注入对目标模型在基准任务上的效用
+- 从 agent 轨迹中批量抽取可复用技能集
+- 对比不同抽取方法对评测指标的影响
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: **Skill***Lens* is a framework for systematically studying *model-generated agent skills* across their full lifecyc
-> L21: - 📊 **Reproducible evaluation pipeline** for *Extraction Efficacy* and *Target Evolvability* metrics
+> L14: **Skill***Lens* is a framework for systematically studying *model-generated agent skills* across their full lifecyc
+> L22: - 🚀 **Unified inference CLI** (`skilllens infer`) that runs any benchmark with or without skill injection
+> L76: SkillLens is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent sys
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `54327486d2c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `38e0b8d7698d` · [字段定义](../../DATASET.md)*

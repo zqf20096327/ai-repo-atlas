@@ -1,10 +1,10 @@
 # Zijian-Ni/awesome-ai-agents-2026
 
-⭐ 254 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · 个人维护 · 中文 README
+⭐ 254 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · 个人维护
 
-**面向构建 AI Agent 开发者的 2026 年资源策展清单**
+**面向开发者的 AI Agent 模型/框架/工具 2026 策展清单**
 
-按类别组织 AI 模型、Agent 框架、协议、工具与学习资源的策展清单，覆盖 26 个类别（基础模型、多模态、MCP/A2A 协议、框架、编码 Agent、安全、RAG、中文生态等），累计收录 800+ 条目。为每个条目提供状态标签体系（New/Stale/Archived/Unverified/Hot/China-first 等），并附场景指南、技术栈配方、反选清单与对比表，帮助读者按场景选型。条目含发布时间、定价与 API 可用性等事实信息。
+以 awesome-list 形式收录 2026 年的 AI 模型、Agent 框架、工具、协议与资源，按 26+ 个类别组织（基础模型、Agent 协议 MCP/A2A、框架、编码 Agent、计算机使用、安全、RAG、中文生态等），并附场景指南、技术栈配方、对比表与反选清单。条目带状态标签（New/Stale/Archived/Unverified/Hot/Experimental/中国生态等）帮助读者判断成熟度，MIT 许可、接受 PR。面向想了解或构建 Agent 的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 26 个类别组织的 Agent 生态条目（含 265+ 基础模型、60+ 框架）
-- 条目状态标签体系：New/Stale/Hot/Unverified/China-first 等 11 种
-- 场景指南（58 个场景映射）、Stack Recipes 与 Anti-Picks 反选清单
-- 含中文 AI 生态专节，支持中/日双语
+- 按 26+ 类别组织 1000+ 条目，含数量统计与官方链接
+- 状态标签体系：New/Stale/Archived/Unverified/Hot 等
+- 附场景指南、Stack Recipes、对比表与 Anti-Picks
+- 含中文 AI 生态专类（25+ 条目）
 
 ## 适用场景
 
-- 按场景查找合适的 Agent 框架或工具
-- 了解 2026 年 Agent 协议与生态项目的活跃状态
-- 评估某项目是否仍在维护或已被归档
+- 为 Agent 项目查找框架、协议或沙箱等组件
+- 按场景对照指南挑选合适的工具组合
+- 跟踪 2026 年模型发布与 Agent 生态动态
+- 评估某 Agent 项目是否仍在维护或已被归档
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L14: **A curated list of AI models, agent frameworks, tools, protocols, and resources for 2026 — the year agents went ma
-> L54: |🧠 Foundation Models|Latest LLMs from OpenAI, Anthropic, Google, Meta, and 22+ providers|265+|
-> L78: |🇨🇳 Chinese AI Ecosystem|Major projects from China-based teams|25+|
+> L52: |Category|Description|Count|
+> L57: |🏗️ Agent Frameworks|Libraries for building autonomous AI agents|60+|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c7c76b1e568c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `995d2ce9bfbc` · [字段定义](../../DATASET.md)*

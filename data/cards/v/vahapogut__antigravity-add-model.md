@@ -2,9 +2,9 @@
 
 ⭐ 280 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vahapogut/antigravity-add-model) · [官网](https://ipeclabs.com) · 个人维护
 
-**为 Antigravity 添加自定义/本地模型接入的代理补丁**
+**为 Google Antigravity 接入自定义 LLM 供应商的代理补丁**
 
-对 Google Antigravity 桌面应用与 IDE 的补丁工具：拦截内部 Cloud Code API，使其可在设置中添加 OpenAI、Anthropic、Gemini、OpenRouter 等托管 API 以及 Ollama、LM Studio、vLLM 等本地服务，通过聊天选择器切换模型。可选网关提供请求路由、回退链、历史记录与浏览器仪表盘；安装器保留版本备份并支持回滚。需 Node.js 22.13+ 从源码构建，Windows 部分语言服务器需可选二进制补丁。
+针对 Google Antigravity 的非官方插件：通过本地代理拦截其 Cloud Code API 流量，在设置中添加外部 API 供应商与本地模型，并在聊天选择器中切换。提供可选网关（请求历史、fallback 链、浏览器仪表盘）、Google 账号池、子代理自定义模型路由、请求重试与熔断。安装方式为源码构建后打补丁，带备份与回滚机制。README 明确警告该用法可能违反 Google 服务条款，账号存在被暂停的风险。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 拦截 Antigravity 内部 Cloud Code API，接入自定义模型提供方
-- 支持本地服务（Ollama/LM Studio/llama.cpp/vLLM 等）与托管 API 预设目录
-- 可选网关：请求路由、回退链、会话历史与浏览器仪表盘
-- 安装器保留版本备份并支持失败回滚
+- 本地代理拦截 Cloud Code API，添加 OpenAI/Anthropic/Gemini/Ollama 等供应商
+- 可选网关：路由、历史、fallback 链与浏览器仪表盘
+- 本地模型发现与供应商目录在线拉取
+- 安装器做版本备份并支持回滚
 
 ## 适用场景
 
-- 在 Antigravity 中使用自己的 API key 接入 OpenAI/Claude/Gemini
-- 把本地 Ollama/vLLM 模型接入 Antigravity 聊天
-- 多 Google 账号池管理配额与回退
-- 通过网关仪表盘查看请求历史与费用估算
+- 在 Antigravity 中使用本地 Ollama/LM Studio 模型
+- 接入自有 API key 的第三方模型供应商
+- 通过账号池管理多个 Google 账号的配额
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/代理工具
 
 ## 证据(README 行号)
 
+> L6:  Model management for the desktop app, Antigravity IDE, and an optional gateway.
 > L20: Add external API providers and local models alongside Antigravity's built-in models. Configure them in Settings, sw
-> L41: |**Connect your providers**|OpenAI, Anthropic, Gemini, OpenRouter, Cloudflare Workers AI, and other compatible APIs
-> L91: ## Installation
+> L44: |**Connect your providers**|OpenAI, Anthropic, Gemini, OpenRouter, Cloudflare Workers AI, and other compatible APIs
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2515c71d0857` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3d4c959f5f78` · [字段定义](../../DATASET.md)*

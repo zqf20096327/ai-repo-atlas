@@ -2,9 +2,9 @@
 
 ⭐ 407 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
 
-**MCP 桌面控制服务器：让 AI agent 以元素名操作 Windows/macOS/Linux GUI**
+**MCP 服务器：让任意 AI agent 安全操控桌面 GUI**
 
-开源 MIT 的本地 MCP 服务器，向任意 MCP 客户端（Claude、Codex、Cursor、本地模型等）提供 accessibility、system、window、browser、computer、batch 六个工具，用于操作真实桌面。按页面对象、无障碍树、OCR、截图的顺序读取屏幕，按元素名执行动作，并在每次动作后回报 confirmed/unverified/refused/failed 状态。自身不含模型、不需要 API key；提供 Stop 按钮、暂停/恢复、密码字段不读取、禁止锁屏按键、本地 127.0.0.1+token 等保护，无内置策略引擎。
+开源 MIT 的本地 MCP 服务器，为 Claude、Codex、Cursor 或本地模型等任意 MCP 客户端提供六个工具（accessibility/system/window/browser/computer/batch），在 Windows、macOS、Linux 上读取屏幕并以元素名称执行点击、输入等操作。按页面直连（Playwright/CDP）、无障碍树、OCR、截图的顺序选择读取方式，每次操作后回读屏幕并报告 confirmed/unverified/refused/failed。自身不含模型、不需要 API key；支持多显示器，需用户一次性授权，无内置策略引擎，依赖应用暴露无障碍信息。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六工具 MCP 接口，读取优先级为页面→无障碍树→OCR→截图
-- 每次动作后回报 confirmed/unverified/refused/failed，支持 expect 校验
-- Stop 按钮、屏幕状态提示、用户中途接管时等待等安全机制
-- npm 安装，跨平台（Linux 支持但未做基准测试）
+- 六个 MCP 工具按页面/无障碍树/OCR/截图四级顺序读取屏幕，按元素名称操作
+- 每次操作回读屏幕并报告 confirmed/unverified/refused/failed，支持 expect 偏差检测
+- Stop 按钮、暂停/恢复、屏幕状态提示、密码字段不读取等本机安全机制
+- 本地运行仅绑定 127.0.0.1 且需 bearer token，屏幕文本以不可信数据标记传递
 
 ## 适用场景
 
-- 让 AI agent 完成只能通过 GUI 操作的应用任务
-- 自动化包含登录、2FA 等需人工步骤的工作流
-- 为使用 AI 的桌面自动化流程添加动作核验与安全防护
+- 让 AI agent 在无 API/CLI 的 GUI 应用中代为完成操作
+- 自动化桌面流程时要求人工接管登录、2FA 等步骤
+- 通过无障碍树按名称操作应用而非依赖截图坐标
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L26: Clawd Cursor is a free, open-source (MIT) MCP server. Your AI (Claude, Codex, Cursor, a local model, any MCP client
 > L32: Clawd Cursor has no model and no API key of its own: your AI makes every decision. Use it for the steps that only e
+> L113: - **MCP** (Model Context Protocol): the standard way to plug tools into an AI app. Clawd Cursor is the tool side; 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `250f5040bf7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `86152f894461` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 206 · Rust · ISC · 推送 2026-12-01 · [GitHub](https://github.com/ad-si/cai) · [官网](https://crates.io/crates/cai) · 个人维护
 
-**终端用户的多模型 AI 任务 CLI：一条命令产出文本/图像/视频等结果**
+**命令行 AI 工具：终端直接调用多家模型获取结果**
 
-Rust 编写的命令行工具，用高层子命令（value/image/video/music/ocr/rewrite/box 等）直接调用多家模型服务，覆盖 Anthropic、OpenAI、Google、Groq、Cerebras、DeepSeek、xAI、Black Forest Labs、TypeSafe 等云端 API，以及 Ollama/Llamafile 本地模型和 Apple 端侧模型。支持同时向多个模型发提示、通过订阅（Codex/Claude Code CLI）计费而非 API key、设置首选提供商。使用前需配置 API key 或本地服务。
+用 Rust 编写的 CLI 工具，将文本问答、图像/视频/音乐生成、OCR、文本改写等 AI 任务封装为高级子命令（如 cai value、cai image、cai ocr），用户无需自行处理提示词。支持 Anthropic、OpenAI、Google、Groq、DeepSeek、xAI 等云服务商，以及本地 Ollama/Llamafile 与 Apple 端侧模型；可并发询问多个模型，输出带语法高亮。使用前需配置 API key；也可通过 Codex/Claude Code CLI 将调用计入订阅额度。通过 cargo 或 Homebrew 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | ISC |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@ Rust 编写的命令行工具，用高层子命令（value/image/video/music/ocr
 
 ## 能力要点
 
-- 高层子命令覆盖文本、图像、视频、音乐生成、OCR、改写等任务
-- 接入 10+ 云端提供商与 Ollama/Llamafile/Apple 本地模型
-- 可将 OpenAI/Anthropic 请求经 Codex/Claude Code CLI 计入订阅额度
-- 支持同时向多个模型发送提示
+- 文本、图像、视频、音乐生成、OCR 等高级子命令
+- 支持十余家云服务商及本地 Ollama/Llamafile/Apple 端侧模型
+- 可同时向多个模型发送 prompt 并对比结果
+- 可经 Codex/Claude Code CLI 复用 ChatGPT/Claude 订阅额度
 
 ## 适用场景
 
-- 在终端直接生成文本、图像、视频、音乐内容
-- 对剪贴板内容做改写、判断或对象定位
-- 用订阅额度而非 API key 日常调用模型
-- 在多个提供商与本地模型间切换
+- 在终端直接向 LLM 提问获取答案
+- 从命令行生成图像、视频或音乐
+- 对图片/PDF 执行 OCR 识别
+- 对剪贴板文本进行改写或判断
 
 ## 场景标签
 
-`AI 助手` `图像生成` `OCR` · 领域:对话与助手
+`OCR` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8:  - `cai value capital of Australia`
+> L1: # `cai` - User friendly CLI tool for AI tasks
+> L23: - Support for models by
 > L33:  - Local LLMs via [Ollama] and [Llamafile]
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `9bdf3de6154f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ee15a53edcae` · [字段定义](../../DATASET.md)*

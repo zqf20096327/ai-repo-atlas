@@ -2,9 +2,9 @@
 
 ⭐ 216 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/FlineDev/TranslateKitSDK) · [官网](https://translatekit.app) · 个人维护
 
-**Swift 应用预置本地化字符串 SDK：2000+ 条 40 语言**
+**给 Swift 开发者的预翻译字符串库：40 种语言 2000+ 条常用文案**
 
-面向 Apple 平台 Swift 开发者的本地化字符串库：提供 2,000+ 条覆盖约 40 种 iOS 系统语言的预翻译字符串，优先采用 Apple 官方系统翻译以保持与系统 UI 一致，直接以静态属性（如 TK.Action.save）调用，不写入 String Catalog。分为 250+ 条核心字符串与 26 个 App Store 类别的扩展模块（每类约 100 条，如 Finance/Productivity），按需导入对应模块即可，整体增加约 1MB。通过 Swift Package Manager 安装，包本身无依赖、无宏。2.0 版本移除了 1.x 的 #tk/#tkm 宏与 Lite 变体，迁移指南附带让 AI 助手转换宏调用的提示词。
+面向 Apple 平台的 Swift 本地化库：提供 2,000+ 条预翻译字符串，覆盖约 40 种 iOS 系统语言，可用语言尽量取自 Apple 官方翻译以保持与系统 UI 一致。字符串按 250+ 条核心集合与 26 个 App Store 类别扩展模块两层组织，每模块仅增加约 1MB 体积；配合 Xcode 自动补全按 `TK.` 前缀浏览与模糊匹配。通过 Swift Package Manager 安装，2.0 版移除了 1.x 的宏，迁移指南附有供 AI 助手转换调用点的提示词。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 2,000+ 预翻译字符串，覆盖约 40 种 Apple 平台语言
-- 采用 Apple 官方系统翻译，与系统 UI 文案一致
-- 核心字符串 + 26 个 App Store 类别扩展模块的分层结构
-- 包无依赖、无宏，通过 Swift Package Manager 安装
+- 2,000+ 预翻译字符串，覆盖约 40 种 Apple 平台语言，部分采用 Apple 官方翻译
+- 26 个 App Store 类别扩展模块，按类别单一 import 即含核心字符串
+- Xcode 自动补全浏览分类并模糊匹配，附英文预览与用法提示
+- 包无依赖、无宏，约 1MB 体积增量
 
 ## 适用场景
 
-- Swift 应用快速接入常用 UI 文案的多语言支持
-- 避免为通用字符串（保存/取消等）手工维护翻译
-- 按 App 类别（如财务、健康）导入领域定制文案
+- Swift 应用中直接调用常用按钮/提示文案，省去逐条翻译
+- 按应用所属 App Store 类别引入对应的文案扩展模块
+- 从 1.x 宏版本迁移到 2.0 时借助 AI 助手转换调用
 
 ## 场景标签
 
- · 领域:移动开发/本地化工具
+ · 领域:开发工具/本地化
 
 ## 证据(README 行号)
 
-> L7: Eliminate localization overhead in your Swift apps with 2000+ pre-localized strings. Make app localization simple, a
-> L12: Access 2,000+ ready-to-use strings in ~40 Apple platform languages across four categories. These match the official
+> L65: The package has no dependencies and no macros, so Xcode and CI never ask you to trust anything.
+> L69: Version 2.0 removed the `#tk` / `#tkm` macros and the `Lite` variants (`TranslateKitLite` is now simply `TranslateK
+> L89:  AI-powered app localization with unmatched accuracy. Fast & easy: AI & proofreading, 125+ languages, market insigh
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `ee2e0f80faa5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `60f52031dba1` · [字段定义](../../DATASET.md)*

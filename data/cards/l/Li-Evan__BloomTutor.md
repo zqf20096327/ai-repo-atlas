@@ -2,9 +2,9 @@
 
 ⭐ 348 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Li-Evan/BloomTutor) · [官网](https://bloomtutor.app/) · 个人维护 · 中文 README
 
-**给学习者的开源 AI 家教：生成大纲并按反馈自适应授课**
+**给自学者的开源 AI 一对一家教，提供苏格拉底式自适应课程**
 
-基于 Bloom 2-Sigma 研究的开源 AI 家教，流程为大纲→课程→批注→反馈→下一课→评估→总结。提供两种使用方式：作为 Claude Code skill/插件在终端运行，或自托管的单用户 Web 应用（Next.js + FastAPI，无账号无计费）。Web 模式可上传 PDF/Office/EPUB 等资料构建知识包并生成带引用的课程，支持高亮问答、知识地图、间隔复习；模型通过任意 OpenAI 兼容 API 接入，需自备 API key。
+个性化学习工具，提供两种使用形态：CLI 模式以 Claude Code（或 DeepSeek Harness）技能运行，Web 模式为自托管单用户应用（Next.js + FastAPI + Docker）。流程为大纲→课程→标注→反馈→评估→总结，支持上传 PDF/文档/网页作为学习材料并生成知识包与来源引用，课程依据用户反馈自适应调整。模型层接任意 OpenAI 兼容 API，用户自带 API key；数据存于本地 SQLite/Postgres。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CLI 与 Web 双模式：Claude Code 插件或自托管单用户 Web 应用
-- 自适应教学：根据批注、答案与反馈调整下一课内容
-- 上传 PDF/Office/EPUB/网页等资料构建知识包并带来源引用
-- 7 个可移植 Claude Code skills（learn-deep、learn-feynman 等）
+- CLI（Claude Code/DeepSeek Harness 技能）与自托管 Web 两种运行模式
+- 自适应课程流：大纲→课程→反馈→评估→总结
+- 支持 PDF/Office/EPUB/网页/文件夹导入并 grounded 到源引用
+- 知识图谱基于 Wikipedia Vital Articles 快照定位课程位置
 
 ## 适用场景
 
-- 给任意主题生成结构化大纲并逐课学习
-- 上传自己的 PDF 和教材做有出处的辅导问答
-- 在终端用 Claude Code skill 做深度学习、费曼式检验
+- 围绕任意主题生成个性化课程并逐课学习
+- 上传自己的 PDF/讲义，边读边提问并整理高亮笔记
+- 通过苏格拉底式提问掌握概念，含末课评估与总结
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: **Bloom solves this with AI.** It generates a structured syllabus, delivers lessons one at a time, reads your annot
-> L30: Both follow the same flow: **syllabus → lesson → annotate → feedback → next lesson → evaluation → summary**.
-> L66: The web app is a self-hosted, single-user tutor: no accounts, no billing. You bring an API key for any OpenAI-compa
+> L19: Open Bloom in your browser to start a topic course or ask questions as you read your own material. Public lessons a
+> L34: |**CLI**|Claude Code (or DeepSeek Harness) + terminal|Power users who like Markdown editors|
+> L73: The web app is a self-hosted, single-user tutor: no accounts, no billing. You bring an API key for any OpenAI-compa
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `4437e2ae6bd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `64d071adc9a6` · [字段定义](../../DATASET.md)*

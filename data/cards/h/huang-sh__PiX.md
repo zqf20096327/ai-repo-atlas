@@ -2,9 +2,9 @@
 
 ⭐ 249 · TypeScript · MPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huang-sh/PiX) · 个人维护 · 中文 README
 
-**非线性 AI agent 工作台：会话为树状图，可随时分支**
+**非线性 AI agent 工作台：会话成树，随时分叉且上下文跟随分支**
 
-PiX 将 AI agent 会话组织为向右生长的图结构：每轮对话是节点，任意节点可分出新分支，分支间上下文相互独立，切换分支无需重新配置。桌面端提供最多三列并排聊天面板比较分支，内嵌 Pi 1.5 及其 MCP、Codemode、tool-search 扩展，兼容既有 Pi v3 JSONL 会话。随安装包附带 FFF 文件搜索与桌面应用控制扩展，CLI 命令与 GUI 共享会话树与后台主机。Windows/macOS/Linux 提供安装包，安装包未签名。
+把 agent 会话组织为图结构：每轮对话是一个节点，任意节点可分叉出新分支，上下文随分支切换，支持最多三列并排对比分支。内嵌 Pi 1.6 运行时，兼容既有 Pi v3 JSONL 会话与 MCP 配置，捆绑文件搜索（fff）与桌面应用控制（computer-use）扩展，并提供 `pix` CLI，GUI 与 CLI 共享同一会话树与后台进程。提供 Windows/macOS/Linux 安装包，安装器自带运行时，无需单独安装 Node.js。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PiX 将 AI agent 会话组织为向右生长的图结构：每轮对话是节点
 
 ## 能力要点
 
-- 会话组织为图结构：每轮对话为节点，任意节点可分支
-- 分支自带上下文，支持最多三列并排聊天面板比较分支
-- 内嵌 Pi 1.5 的 MCP、Codemode、tool-search 扩展，兼容 Pi v3 JSONL 会话
-- 桌面安装包附带 FFF 文件搜索（Rust/SIMD）与桌面应用控制扩展
+- 会话为图结构：任意节点分叉、从任一回合并继续、克隆分支做存档点
+- 上下文跟随分支，最多三列并排聊天对比不同分支
+- 内嵌 Pi 1.6，支持 MCP 配置、Codemode 与工具搜索扩展
+- 捆绑 Rust 原生文件搜索与跨平台桌面应用控制扩展
 
 ## 适用场景
 
-- 对同一问题尝试不同提示词并保留各分支对比
-- 从任意历史节点继续对话而不破坏原分支
-- 在终端与桌面端之间共享并并发运行 agent 会话分支
+- 对同一提示尝试多种方案并保留所有分支以便回溯
+- 并排对比不同分支的 agent 回答质量
+- 在终端中用 CLI 运行和管理 agent 会话任务
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`Agent 框架` `AI 助手` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A non-linear AI agent workbench — sessions are graphs: branch anytime, and context follows the branch
 > L11: A PiX session is not a line — it is a graph that keeps growing: every conversation turn is a node, and any node can
-> L45: PiX embeds Pi 1.5, including its MCP, Codemode and tool-search extensions. Existing Pi v3 JSONL sessions keep worki
+> L22: - Sessions are real Pi sessions — no new format — so they remain usable outside PiX.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `6872cd24a019` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `661942002c6a` · [字段定义](../../DATASET.md)*

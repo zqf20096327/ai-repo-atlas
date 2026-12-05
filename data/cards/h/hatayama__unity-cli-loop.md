@@ -2,9 +2,9 @@
 
 ⭐ 612 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hatayama/unity-cli-loop) · 个人维护
 
-**让 LLM 工具经 CLI 驱动 Unity 项目的编译、测试与运行**
+**让 LLM 工具通过 CLI 编译、测试并操作 Unity 项目的集成工具**
 
-Unity 集成工具，通过 uloop CLI 与 Unity 包向 Claude Code、Codex 等 LLM 工具暴露 21 个技能，使 AI 代理自主执行编译、运行测试、读取日志、操作场景、截图核验 UI，并在 Play Mode 中模拟键鼠输入与回放录制输入。V3 提供 pause-point 在任意源码行暂停并读取变量、hot-reload 无需重编译即时应用方法体修改。需 Unity 2022.3+，支持脚本安装器、Homebrew、OpenUPM 与 Unity UI 安装，Linux 不支持 focus-window。
+Unity CLI Loop（uloop）是一个 Unity 集成工具，使 AI agent 能在已有 Unity 项目中自主完成编译、运行 Test Runner、读取日志、编辑场景、截图核对 UI、在 Play Mode 中操作新功能等任务。核心工具包括 compile、run-tests、get-logs、pause-point（不改动代码即可在源码行暂停并读取变量）、hot-reload（不重编译即替换方法体）、execute-dynamic-code、模拟鼠标键盘输入与输入回放等。V3 起无需 Node.js 配置或端口管理，提供 CLI 自动更新与按项目选版本。支持 Unity 2022.3+，仅限 Editor 内使用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Unity 集成工具，通过 uloop CLI 与 Unity 包向 Claude Code、Codex 等 L
 
 ## 能力要点
 
-- 21 个捆绑技能覆盖编译、测试、日志、场景、截图与输入模拟
-- pause-point 在任意源码行暂停并返回该帧变量与调用路径
-- hot-reload 在运行中的游戏中即时应用方法体修改
-- 提供 curl 脚本、Homebrew、OpenUPM 与 Unity UI 多种安装途径
+- pause-point 支持不编辑代码在任意源码行暂停并读取当时变量
+- hot-reload 无需属性标记即可在 Edit/Play Mode 替换方法体、新增成员与类
+- PlayMode 自动化测试：模拟鼠标/键盘、拖拽、回放录制输入并核验游戏行为
+- screenshot 可标注可点击 UI 元素与 3D 碰撞体的点击坐标
 
 ## 适用场景
 
-- 让 AI 代理在 Unity 项目中编译、修测试失败并验证运行效果
-- 在 Play Mode 中由 AI 点击按钮、按键并截图核验 UI 布局
-- 不停下重编译即在运行中的游戏里应用并测试代码修改
-- 断点暂停在指定源码行读取变量定位问题原因
+- 让 Claude Code 等 LLM 工具在 Unity 项目中自主完成编译—测试—修错循环
+- AI 通过截图核对并调整 UI 布局
+- 录制并回放 Play Mode 输入做自动化游戏行为验证
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: Let an AI agent compile, test, and operate your Unity project from popular LLM tools via CLI.
 > L25: Unity CLI Loop is a Unity integration tool designed so that **AI can drive your Unity project forward with minimal 
-> L95: This guide installs three things — the CLI, the Unity package, and the skills — so that your LLM tool can drive Uni
+> L36: The official Unity CLI (`unity`) and `uloop` are not competitors: they cover different parts of the work, so you ca
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `8a9ef284fa2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `dd00486b5d4f` · [字段定义](../../DATASET.md)*

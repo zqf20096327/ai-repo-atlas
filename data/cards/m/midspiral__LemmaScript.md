@@ -2,15 +2,15 @@
 
 ⭐ 219 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/midspiral/LemmaScript) · [官网](https://lemmascript.org) · 个人维护
 
-**TypeScript 验证工具链：从注释注解生成 Dafny/Lean 可验证代码**
+**为 TypeScript 生成可形式化验证代码的开发工具链**
 
-面向 TypeScript 开发者的程序验证工具链（Tech Preview）：在普通 TypeScript 中书写 `//@ ` 规格注解（requires/ensures/invariant/decreases 等），工具链据此生成可验证代码，后端支持 Dafny 或 Lean 4（配合 Velvet 2）。提供 `lsc gen/check/regen` 命令、按文件清单批量校验、可复用 GitHub Actions workflow 做持续验证，并附带 claimcheck（自然语言契约核对）与 guard（运行时前置条件检查）子包。声明为 Tech Preview，语义与易用性仍在演进。
+针对 TypeScript 程序的验证工具链：用户在普通 TypeScript 代码中添加 `//@ ` 规格注解（requires/ensures/invariant/decreases 等），工具生成 Dafny 或 Lean 4（Velvet 2）形式的可验证代码并执行检查。Dafny 后端生成 .dfy.gen 与 .dfy 两个文件，要求二者差异只能是新增证明内容；LLM 或人工可补充证明。附带 claimcheck（自然语言契约核对）与 guard（运行时前置条件检查）子包，并提供可复用的 GitHub Actions 工作流用于 CI 验证。当前为 Tech Preview，语义与支持仍在演进。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 从 `//@ ` 注解生成 Dafny 或 Lean 4（Velvet 2）可验证代码
-- 可复用 GitHub Actions workflow，生成物过期即构建失败
-- claimcheck 子包核对自然语言契约与形式化规格的一致性
-- guard 子包生成运行时前置条件检查的 sibling 模块
+- TypeScript 注解生成 Dafny 或 Lean 4 可验证代码
+- 支持 requires/ensures/invariant/decreases 等规格注解
+- 提供可复用 GitHub Actions 工作流，生成文件过期即失败
+- claimcheck 核对自然语言契约与形式规格的一致性
 
 ## 适用场景
 
-- 为 TypeScript 库的函数添加前置/后置条件并做形式化验证
-- 在 CI 中持续校验证明与生成文件未过期
-- 在应用边界对输入做运行时契约检查
+- 对 TypeScript 项目中的关键逻辑做形式化验证
+- 在 CI 中自动检查证明工件是否过期
+- 为生成的 Dafny/Lean 证明补充人工或 LLM 辅助的证明内容
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+ · 领域:开发工具/程序验证
 
 ## 证据(README 行号)
 
-> L5: A verification toolchain for TypeScript. Write ordinary TypeScript with `//@ ` specification annotations. The toolch
-> L21: **Prerequisites:** Node.js >= 18. For the Lean backend: elan. For the Dafny backend: Dafny >= 4.x.
+> L8: A verification toolchain for TypeScript. Write ordinary TypeScript with `//@ ` specification annotations. The toolch
+> L14: This is a **Tech Preview**: the core idea is there, but support, semantics, and ergonomics are still evolving.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `57719d204992` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `46c73141eccb` · [字段定义](../../DATASET.md)*

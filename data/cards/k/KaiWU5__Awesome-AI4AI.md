@@ -1,10 +1,10 @@
 # KaiWU5/Awesome-AI4AI
 
-⭐ 229 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 组织维护
+⭐ 229 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 个人维护
 
-**AI4AI（AI 改进 AI）论文策展清单：2521 篇按基准/框架/模型分类**
+**AI4AI（AI 改进 AI）领域论文策展清单，每周更新**
 
-面向 AI 研究者的文献聚合仓库：围绕"AI 改进 AI"主题收录 2521 篇论文，分为基准（1079）、harness 研究（1494）、模型研究（729）三类，源自一篇覆盖 223 篇论文的综述。每周更新新增论文并发布经来源核实的新闻与引用/GitHub star 排名（基于 Semantic Scholar 与 OpenAlex 快照），排名声明为发现辅助而非质量评分。仓库本身不提供软件，以清单与调研形式存在。
+面向 AI 研究者的论文聚合清单：维护 2707 篇论文的目录，覆盖基准（1142）、harness 设计（1585）、模型设计（796）三类，主题从长程 agent 到递归自我改进；配套一份 223 篇论文的综述与项目页。每周更新新闻榜与引用/GitHub star 排名，数据来自 Semantic Scholar、OpenAlex 与标题核验的 star 快照。仓库本体为文档型内容，不含可运行代码，README 未提供安装说明。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 2521 篇论文分三类组织：基准、harness 研究、模型研究
-- 引用数与 GitHub star 排名随维护者更新刷新（Semantic Scholar/OpenAlex）
-- 每周发布 Top 10 新闻，仅引用一手来源并保留发布方归因
-- 附带 AI4AI 综述论文与项目站点链接
+- 2707 篇论文按基准/harness/模型三类组织的动态目录
+- 每周新闻榜仅引用一手来源并标注性能声明归属
+- 引用数与 GitHub star 排名随维护者更新刷新
+- 配套 223 篇论文的综述、项目页与博客
 
 ## 适用场景
 
-- 调研 agent 基准与 harness 设计的代表性论文
-- 按年度引用排名快速了解领域高影响力工作
-- 跟踪 AI 自动化 AI 研究方向的每周进展
+- 跟踪 AI 自动化研究（AI4AI）方向的最新论文与发布
+- 为 agent 基准与 harness 研究查找参考文献
+- 按引用数和 star 数浏览年度高影响论文
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L14:  Living catalog: 2521 papers · 1079 benchmarks · 1494 harness studies · 729 model studies Collections overlap. The 
-> L25:  🔄 Refreshed rankings
-> L42: > **How we select:** The top stories from the trailing 30 days, scored on publisher authority, discussion volume, w
+> L14:  Living catalog: 2707 papers · 1142 benchmarks · 1585 harness studies · 796 model studies Collections overlap. The 
+> L29:  New papers added to the catalog, plus source-verified papers and releases selected every week.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `927cc26d6354` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `28cd25ed6282` · [字段定义](../../DATASET.md)*

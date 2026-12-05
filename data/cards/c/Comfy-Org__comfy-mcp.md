@@ -2,9 +2,9 @@
 
 ⭐ 389 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Comfy-Org/comfy-mcp) · 组织维护
 
-**让 AI agent 通过 MCP 驱动本地 ComfyUI 的服务器**
+**让 AI agent 通过 MCP 操作本地 ComfyUI 的服务器**
 
-基于 comfy-cli 构建的本地 MCP 服务器（stdio），把 42 个工具暴露给支持 MCP 的客户端。工具覆盖工作流执行（API 格式或 UI 导出 JSON）、异步任务监控与取消、输出文件收集、视频/音频的接触表与波形预览、对实际安装中节点/模型/模板的检索、工作流校验与变体派生，以及 ComfyUI 服务的启动/停止/日志查看。每个工具调用 `comfy --where local` 命令并解析 envelope 输出，默认指向本机 127.0.0.1:8188 的 ComfyUI；部分流程可调用托管 partner 模型。状态为 beta。
+基于 comfy-cli 构建的本地 MCP 服务器（stdio），共 42 个工具，覆盖运行 workflow JSON、异步任务监控与输出收集、节点/模型/模板的内省检索、workflow 校验与变体生成、ComfyUI 服务的启停与日志管理。默认驱动用户本机 127.0.0.1:8188 的 ComfyUI，另支持 partner 托管模型（Flux/Ideogram/Kling 等）与指向远程 ComfyUI。以 pip 包分发，状态为 beta，面向使用 Claude Code、Claude Desktop、Cursor 等 MCP 客户端的 ComfyUI 用户。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 42 个 MCP 工具：生成、任务监控、媒体预览、环境检索、工作流构建
-- 每个工具经 comfy-cli 的 `--where local --json` 调用并解析 envelope/1 输出
-- 检索的是本机实际安装的节点/模型/模板（含自定义节点）
-- 支持 Claude Code / Claude Desktop / Cursor 三种客户端的配置示例
+- 42 个 MCP 工具：生成、任务监控、输出收集、workflow 构建与校验
+- 对实时安装做内省：搜索实际存在的节点、模型与模板（含自定义节点）
+- 每个工具 shell 调用 comfy --where local，comfy-cli 为执行引擎
+- 支持本地与远程 ComfyUI、partner 托管模型，及 Cloud MCP 并行安装
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 直接运行本地 ComfyUI 工作流出图
-- 用自然语言让 agent 从模板搜索并组装可运行的工作流
-- 远程监控、取消任务并收集输出文件到指定目录
+- 在 Claude Code / Cursor 里用自然语言运行本地 ComfyUI workflow
+- 让 agent 搜索模板、改槽位并生成 workflow 变体
+- 从 agent 侧监控异步生成任务并收集输出文件
+- 通过对话启停 ComfyUI、查看日志与排障
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L33: Each tool shells out to the `comfy` command with `--where local --json`, parses comfy-cli's
 > L5: **Drive your own ComfyUI from Claude Code, Claude Desktop, Cursor, or any MCP-speaking AI agent — an MCP server buil
-> L13:  License: AGPL-3.0-or-later OR Commercial
+> L33: Each tool shells out to the `comfy` command with `--where local --json`, parses comfy-cli's
+> L44: **This server vs. Comfy Cloud MCP.** Two different servers, and running both is
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `84643ddff596` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7acfa01ac7c9` · [字段定义](../../DATASET.md)*

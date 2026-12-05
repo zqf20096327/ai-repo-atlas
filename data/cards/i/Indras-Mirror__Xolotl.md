@@ -2,9 +2,9 @@
 
 ⭐ 590 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
 
-**在单台游戏 PC 上本地运行 552B MoE 大模型的推理引擎与服务器**
+**在单台游戏 PC 上本地运行 552B MoE 大模型并提供兼容 API 的推理引擎**
 
-基于 Strata 引擎深度扩展的本地 LLM 推理引擎与服务器，提供 OpenAI 和 Anthropic 兼容接口。核心机制是 MoE 专家分层存储：把专家权重按层级分布在 VRAM、RAM 和 NVMe 上，使 DeepSeek-V4.1-Flash 全部 552B 参数在 RTX 4090 + 110 GB RAM 的机器上以约 33 tok/s 运行 agent 任务，512K 上下文。附带自有模型引擎（Inkling-2-Mini、GLM-5.3-Flash、ERNIE-5.5-Flash 等）、fast mode 有损加速、LoRA 加载与 abliteration 量化版本。面向希望在消费级硬件上本地运行大型 MoE 模型的用户，平台限定 Linux + NVIDIA。
+Xolotl 是一个 Linux/NVIDIA 平台上的本地 LLM 推理引擎与服务端，核心机制是把 MoE 模型的专家分层放置在显存、固定内存区和 NVMe 三级存储中，按 router 请求预取。为 DeepSeek-V4.1、GLM-5.3-Flash、ERNIE-5.5-Flash、Inkling-2-Mini、Qwen 系列等提供各自的引擎与量化方案，统一暴露 OpenAI/Anthropic 兼容接口。构建基于固定的 llama.cpp 版本加补丁，需 CMake/Ninja 从源码编译，要求 CUDA 12.x/13.x。性能数字均基于一台 RTX 4090 + 110 GB RAM 的实测机器。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MoE 专家分层分布于 VRAM/RAM/NVMe，单卡 4090 + 110 GB RAM 运行 552B 模型
-- OpenAI 与 Anthropic 兼容服务器接口
-- 第二块 GPU 可作 expert tier（--remote-device）扩展
-- fast mode 以 2-bit sidecar 文件加速解码（opt-in，约 1% token 变化）
+- MoE 专家在 VRAM/RAM/NVMe 三级存储间分层调度
+- 提供 OpenAI 与 Anthropic 兼容的本地服务端
+- DeepSeek-V4.1-Flash 552B 全参数在单卡 24 GB 上运行并支持 512K 上下文
+- 可选 fast mode（2-bit 专家副本）与 LoRA/Looped 适配器扩展
 
 ## 适用场景
 
-- 在一台游戏 PC 上本地运行超大 MoE 模型做编码 agent
-- 通过本地 OpenAI 兼容接口为 agent 工具提供模型服务
-- 在单张 24 GB 卡上运行 512K 上下文的小型模型（Inkling-2-Mini）
-- 加载 LoRA / 概念编辑做无重训练的模型行为调整
+- 在没有数据中心硬件的本地 PC 上运行大型 MoE 代码模型
+- 为本地开发工具提供 OpenAI 兼容的推理端点
+- 在 12 GB 级显卡上以更低速度运行这些模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5:  DeepSeek-V4.1-Flash, all 552 billion parameters, on one gaming PC at 33 tok/s on real agent tasks (41 in fast mode)
-> L18: > types - Xolotl's do; upstream llama.cpp does not. The plain XQ files use standard GGUF tiers.
-> L82: keeps a 2-bit (Q2_K) copy of the two biggest expert formats (about half of those bytes) in a ~40 GB sidecar file an
+> L132: Then point any OpenAI- or Anthropic-compatible client at `http://127.0.0.1:<port>/v1`.
+> L136: A mixture-of-experts model only uses a few experts per token. Xolotl keeps every expert somewhere - the hottest in
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `bc84e18e3388` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `66e45e0e0769` · [字段定义](../../DATASET.md)*

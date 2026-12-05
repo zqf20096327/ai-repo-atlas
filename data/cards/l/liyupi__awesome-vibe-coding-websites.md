@@ -2,9 +2,9 @@
 
 ⭐ 441 · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
 
-**给用 AI 建站的开发者提供 344 个带提示词的网站模板清单**
+**AI 编码代理生成的网站模板与提示词开源清单**
 
-收录 344 个原创 vibe coding 网站模板与 720 个在线演示，由 13 个 AI 模型生成，每个条目附完整提示词与 DESIGN.md；用户替换变量后粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具复现同类站点。按落地页、SaaS、作品集、电商、仪表盘等 10 类组织，提供同提示词双模型对比；模板使用 React、Tailwind CSS、Three.js 等前端栈，演示在桌面与移动端验证过。许可为 CC BY-NC 4.0，站点浏览依托 VibeFather 平台。
+一个收录 372 个 vibe coding 网站模板与 750 个在线演示的开源清单，模板由 14 个 AI 模型生成，每个条目附生成该演示的完整提示词与 DESIGN.md 文件，用户可替换变量后粘贴到 Claude Code、Cursor、Codex 等 AI 编码工具复现同类网站。覆盖落地页、SaaS、作品集、电商、仪表盘、3D 场景与浏览器游戏等 10 个类别，按网站类型、风格或模型浏览，并提供同名提示词在两个模型间的成对对比。许可为 CC BY-NC 4.0，非商用。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 344 个模板均附原始提示词与 DESIGN.md
-- 13 个 AI 模型生成、720 个可在线预览的演示
-- 同一提示词双模型对比（24 组模型对比）
-- 按落地页/SaaS/游戏/电商等 10 类组织
+- 372 个模板、750 个在线演示，均附生成提示词与 DESIGN.md
+- 同一提示词由两个模型生成的成对对比展示
+- 按 10 个类别组织：落地页、SaaS、游戏/3D、电商等
+- 使用 React、Tailwind CSS、Three.js、GSAP 等前端栈
 
 ## 适用场景
 
-- 为落地页、SaaS 官网找已测试过的提示词起点
-- 对比不同 AI 模型处理同一前端提示词的效果
-- 替换变量快速复现同类型网站模板
+- 为新产品找可复现的落地页/官网模板与提示词
+- 对比不同 AI 模型在同一前端提示词下的产出
+- 独立开发者从已验证的提示词启动下一个网站项目
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9:  344 original website templates and 720 live demos built by AI coding agents — each with the exact prompt and a DESI
-> L20: **Awesome Vibe Coding Websites** is a free, open library of 344 original vibe coding website templates and 720 live
-> L22: It's made for developers, designers, indie hackers and anyone who builds websites with AI. Browse by site type, sty
+> L9:  372 original website templates and 750 live demos built by AI coding agents — each with the exact prompt and a DESI
+> L20: **Awesome Vibe Coding Websites** is a free, open library of 372 original vibe coding website templates and 750 live
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `b7bcf4aba77b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `93043496007d` · [字段定义](../../DATASET.md)*

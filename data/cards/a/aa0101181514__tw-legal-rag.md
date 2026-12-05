@@ -2,9 +2,9 @@
 
 ⭐ 387 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aa0101181514/tw-legal-rag) · [官网](https://dr-legal.com.tw) · 个人维护 · 中文 README
 
-**给 AI 工具接入台湾法律检索的 MCP 服务器与 CLI**
+**台湾法律 MCP 服务器与 CLI：供 AI 工具检索裁判书并核验引用**
 
-提供 MCP 端点与命令行工具（twlegalrag），连接法律侦探的台湾法律语义检索服务：2,285 万笔裁判书、现行法规条文、行政函释与劳动裁决，支持自然语言检索、案号精确调卷、审级关联与全文调阅。检索结果打包为附引用白名单与验证指示的 bundle，供用户自己的 AI 工具使用；CLI 本身不调用 LLM、不生成法律意见。免费使用，连接需登录帐号，REST 自 2026-10-30 起需带凭据。
+由律师（Dr.Legal 创办人）维护的公开原始码 CLI 与 hosted MCP 服务器，连接其自建的 2,285 万笔台湾裁判语义检索后端；提供裁判检索、全文调阅、审级关联、现行法条、行政函释查询等六个工具。CLI 本身不调用 LLM、不生成法律意见，只负责检索并打包 bundle，附带 allowed_citations 白名单与 bundle 层级引用字串检查。免费使用，连接时需登入帐号或配置连线金钥，REST 自 2026-10-30 起需凭据。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 六个 MCP 工具：裁判检索、全文调阅、引用白名单 bundle、法条查询、函释查询与函释语义检索
-- 引用防护：allowed_citations 白名单、unread_candidates 标记与 CLI 端 citation check
-- 审级关联 case_history 含「废弃/驳回」旗标，引用前可见判决是否已被上级审废弃
-- CLI 零 LLM 依赖，仅依赖 httpx/typer/rich
+- MCP 端点可接入 Claude、ChatGPT、Gemini CLI、Codex、Cursor 等 AI 工具
+- 检索 22,846,886 笔台湾裁判书，附 case_history 审级关联与废弃旗标
+- allowed_citations 引用白名单与零依赖字串级 citation check（pass/needs_review/fail）
+- 现行法条精确查询与行政函释效力履历（已废止/停止适用/被取代追踪）
 
 ## 适用场景
 
-- 让 Claude/ChatGPT 等助手直接语义检索台湾判决与法条
-- 法律研究时核验 AI 引用的判决字号是否真实存在
-- 查询行政函释效力状态，引用前确认是否已废止
+- 用自然语言查找台湾判决并把检索结果喂给自己的 AI 工具
+- 核验 AI 法律回答引用的判决字号是否在检索 bundle 内
+- 引用法条前核验现行条文原文与修正日期
+- 查询行政函释字号的现行效力状态
 
 ## 场景标签
 
-`语义搜索` `科研工具` · 领域:知识与检索
+`语义搜索` `RAG` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L40: 提供六個工具：裁判檢索、裁判全文與審級關聯、附引用白名單的 bundle、現行法條查詢、行政函釋字號查詢、行政函釋語義檢索。
+> L13: > **免費、免 API key，連接時登入法律偵探帳號** 的台灣法律 MCP 伺服器：在 Claude、ChatGPT、Gemini CLI、Microsoft 365 Copilot、Codex、Cursor 加入
 > L45: does **not** generate legal advice, does **not** call any LLM, and does **not**
-> L356: 搜尋透過 **Remote MCP** 直接接進你的 AI 工具。兩者填同一個 MCP 端點
+> L355: 這個 CLI 是接 TLR 檢索服務的方式之一。同一個後端 `tlr.dr-legal.com.tw` 也支援把判決
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ead066f9294b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1691488b2693` · [字段定义](../../DATASET.md)*

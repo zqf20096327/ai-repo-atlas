@@ -2,9 +2,9 @@
 
 ⭐ 200 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Hash-7777/HashCortX) · [官网](https://hashcortx.com/) · 个人维护
 
-**本地优先的多模型 AI 桌面工作台：聊天、编码代理与多代理**
+**本地优先桌面 AI 工作台：多模型聊天与 agent 团队，数据不出机**
 
-基于 Tauri v2 的本地优先桌面应用，含七个工作区：多提供商聊天、编码代理 HashCoder、画布式 Agent Swarm、3D 零件生成、ERP 构建、财务数据处理与代码沙箱。模型通过用户自带密钥接入 21 家云提供商或 Ollama 等本地运行时；RAG 知识库用内嵌 bge-small-en-v1.5 模型在本机索引与检索；代理的每次文件改动以 diff 呈现并需用户批准，操作写入审计日志。macOS 提供 Apple Silicon 安装包，Windows 提供 10 安装包，MIT 许可。
+基于 Tauri v2 的原生桌面应用，将多提供商聊天、HashCoder 编码 agent、多 agent 协作画布、3D 建模（STL/OBJ/3MF/STEP）、ERP 生成与财务数据处理合并为七个工作区。RAG 知识库在本地完成索引与检索（bge-small-en-v1.5 经 ONNX Runtime 编译进应用），无后端、无遥测、无需账号，使用用户自备 API key。macOS 提供 DMG，Windows 提供安装包，构建未代码签名。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 21 家云提供商与 Ollama/本地模型并排接入，密钥由用户自持
-- HashCoder 编码代理：diff 审批、测试验证、按模型规模分三档 harness
-- 本地 RAG：bge-small-en-v1.5 经 ONNX Runtime 内嵌运行，关键词+语义混合检索
-- macOS 系统沙箱、Rust 块名单、本地审计日志
+- 21 家云提供商、Ollama 及任意通用聊天格式本地模型应用接入
+- RAG 完全本地运行：关键词索引与 384 维向量索引融合检索
+- HashCoder 按模型规模分档（light mode/focused tools/full harness），每次编辑为可保留或撤销的 diff
+- Agent Swarm 在画布上组建多模型 agent 团队并输出实时轨迹
 
 ## 适用场景
 
-- 在本地机器上比较并排使用多家云与本地模型对话
-- 让编码代理在真实项目上改代码并跑测试验证
-- 对本地 PDF 与笔记做离线语义检索问答
+- 在本地离线环境用自带模型处理 PDF 与笔记问答
+- 在自己的代码仓库里用带权限控制的编码 agent 改代码并跑测试
+- 用自然语言描述生成可打印的 3D 零件或业务 ERP 应用
+- 让多个模型组队协作完成建站等任务并逐步检查产出
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` `多智能体` `RAG` · 领域:Agent 开发
+`多智能体` `编码 Agent` `知识库管理` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Chat, a coding agent, agent teams, a 3D CAD forge and an ERP builder,
-> L32:  Every model, side by side Twenty-one cloud providers, Ollama, and any local model app that speaks the common chat 
-> L104: - **Every passage is indexed twice:** by its keywords, and as a 384-number meaning vector made by `bge-small-en-v1
+> L55:  Chats Every provider in one conversation, with projects, attachments, memory, a local knowledge base, a queue for 
+> L56:  HashCoder A coding agent on your real project: file tree, diffs, terminal, Undo
+> L89: HashCortx answers from your own files without sending them anywhere to be indexed. Retrieval-augmented generation (
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `329bae27827f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `59d89c0eee0d` · [字段定义](../../DATASET.md)*

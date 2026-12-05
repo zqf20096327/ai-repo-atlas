@@ -2,9 +2,9 @@
 
 ⭐ 247 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/google-marketing-solutions/vigenair) · 组织维护
 
-**用 Google Cloud 生成式 AI 将长视频广告改造为多格式短视频变体的 Web 应用**
+**面向广告主的生成式 AI 长视频广告改片工具**
 
-部署在 GCP 上的 Web 应用，使用多模态生成式 AI（Gemini、Vertex AI）自动将长视频广告转换为多种格式（竖屏、方形等）与长度的短视频变体，面向不同受众；同时生成视频、图像与文本资产供 Demand Gen 与 YouTube 视频 campaigns 使用。通过 Cloud Shell 运行 npm start 脚本部署 Cloud Function 后端与 Angular UI（Apps Script），需要 GCP 项目与相应 IAM 角色；处理流程包括视频分段、Smart Framing 动态裁剪、ABCD 评估打分与转述文本编辑。
+基于 GCP 多模态生成式模型的解决方案，将长视频广告自动转制为多格式、面向不同受众的短变体，生成视频、图像与文本素材用于 Demand Gen 与 YouTube 广告。用户在 Angular Web 应用中按片段剪辑、拖拽排序、生成变体并按 ABCD 目标评分。部署依赖 Google 账号、GCP 项目及多个 IAM 角色，通过 Cloud Shell 中 npm start 部署 Cloud Function 与 Apps Script UI，可用 Terraform 部署后端。README 声明非 Google 官方产品。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 长视频广告自动转换为多种格式与受众的短视频变体
-- 同时生成视频、图像与文本资产供 Demand Gen / YouTube campaigns 使用
-- Smart Framing 动态取景、ABCD 评估与自定义评分指南
-- 支持 3:4/4:3 等多种宽高比、VTT 转录编辑与 Terraform 可选部署
+- 自动将长视频广告转制为多种格式与受众的短变体
+- 生成视频、图像与 Demand Gen 文本素材（含多语言）
+- 按 ABCD 目标对变体进行评估、评分与改进建议
+- 支持 .mov 自动转 .mp4、3:4/4:3 比例与智能取景
 
 ## 适用场景
 
-- 把长视频广告批量改成竖屏/方形等短视频变体投放
-- 为 Demand Gen campaigns 自动产出图像与多语言文本资产
-- 按 ABCD 最佳实践评估生成的视频变体并获得改进建议
+- 把长视频广告快速产出竖版/方形等多格式短变体
+- 为 Demand Gen 和 YouTube 广告批量生成图像与文本素材
+- 对生成的视频变体做 ABCD 合规评估与打分
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L75: **ViGenAiR** *(pronounced vision-air)* harnesses the power of multimodal Generative AI models on Google Cloud Platf
-> L93:  * You will also be asked to specify a GCP region for Vertex AI access (defaults to `us-central1`).
-> L112: * GCP project
+> L8: **Disclaimer: This is not an official Google product.**
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `c738aa29cb52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `90e1e3741d11` · [字段定义](../../DATASET.md)*

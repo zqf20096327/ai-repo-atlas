@@ -2,9 +2,9 @@
 
 ⭐ 270 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/RoversX/ThinkTerm) · [官网](https://closex.org/thinkterm/) · 个人维护 · 中文 README
 
-**为多机终端与 AI agent 并行工作提供的 GPU 渲染终端多路复用器**
+**基于 WezTerm 的多端终端复用器，可跨设备接管 AI agent 会话**
 
-基于 WezTerm 构建的终端多路复用器：mux 服务器持有会话、标签页与分屏，客户端断开后会话继续运行，可从桌面、TUI、浏览器、iOS/Android 等多端接入同一会话；通过 ThinkTerm Connect 聚合多台机器的远程工作区，支持 SSH/Mosh、SFTP 文件浏览、Markdown 笔记与 Rust 插件 SDK。Agents 面板将识别到的编码 agent 汇总为状态列表，CLI 提供向面板发送输入/读取输出的自动化命令。会话持久性依赖 mux 服务器与主机可用，主机重启后不恢复运行中的进程。
+以 Rust 编写的终端复用器，构建于 WezTerm 之上：mux 服务器持有会话、标签页与分屏，客户端断开后会话继续运行，可从桌面端、TUI、浏览器、iOS/Android 重新接入。桌面端通过 GPU 绘制界面，不使用 Electron 或内嵌 Web 视图，并提供与 WezTerm/kitty/Ghostty 的吞吐基准数据。面向在多台机器上并行运行 shell 与编码 agent 的开发者，含 Agent 状态面板、SSH/Mosh 远程会话、内置 Tailscale、文件浏览与 Markdown 笔记。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@
 ## 能力要点
 
 - mux 服务器持有会话，多客户端（桌面/TUI/浏览器/移动端）可同时接入
-- 跨机器远程工作区聚合，支持 SSH/Mosh 与 SFTP 文件传输
-- Agents 面板汇总识别到的编码 agent 的工作状态与项目上下文
-- Rust 实现，桌面端经 GPU 渲染，无 Electron 或内嵌 WebView
+- Agents 面板汇总已识别的编码 agent 及其工作状态，可在设置中禁用
+- 基于 WezTerm 的终端核心：连字、真彩、内联图像、copy mode、shell integration
+- 插件 SDK（Rust）与 CLI 自动化命令（send-text/get-text/wait 等）
 
 ## 适用场景
 
-- 在多台机器上并行运行多个 AI 编码 agent 并统一查看状态
-- 断开连接后继续保留远程构建或 agent 任务会话
-- 从浏览器或手机接入桌面上的同一批终端会话
+- 在多台机器上并行管理 shell 与多个 AI agent 会话
+- 断开连接后回到同一构建或 agent 任务继续工作
+- 通过 SSH/Mosh 在远程主机上使用带分屏的持久会话
+- 在手机或浏览器上接管桌面终端里的运行任务
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `496a3cef84c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ef855a72c566` · [字段定义](../../DATASET.md)*

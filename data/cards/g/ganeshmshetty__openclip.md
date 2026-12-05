@@ -2,9 +2,9 @@
 
 ⭐ 849 · Swift · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ganeshmshetty/openclip) · [官网](https://getopenclip.app) · 个人维护
 
-**macOS 划词动作弹窗：对选中文本运行脚本与 AI 操作**
+**macOS 选中文本操作弹窗：脚本、AI 动作与扩展工作流**
 
-面向 macOS 14+ 的开源划词工具：在任意应用中选中文本后弹出上下文操作栏，支持大小写转换、搜索、复制剪切、数学求值、自定义脚本、快捷指令以及调用 AI 模型。扩展以文件夹形式放在 ~/.openclip/extensions/，用 JSON 清单定义，可用 JavaScript、Shell、AppleScript 或 URL scheme 编写，并通过内置 Extension Store 安装社区扩展。AI 操作为可选项，支持本地 Ollama、Apple Intelligence 或 OpenAI/Anthropic API key。默认无遥测、本地执行。
+Swift 编写的 macOS 文本操作工具：在任意应用中选中文本后弹出上下文操作栏，支持大小写转换、搜索、复制/剪切、数学表达式求值、运行 shell 脚本、触发快捷方式及查询 AI 模型。提供 ⌥⌘C 模糊搜索全部动作的搜索面板，扩展以 JavaScript/Shell/AppleScript/URL scheme 形式写入 ~/.openclip/extensions/ 目录，并有内置扩展商店。AI 动作为可选项，可调用本地 Ollama 模型、Apple Intelligence 或 OpenAI/Anthropic API key，执行全部在本地进行，无遥测。要求 macOS 14+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 划词弹出上下文操作栏，含搜索面板（⌥⌘C 模糊搜索动作目录）
-- 扩展系统支持 JavaScript/Shell/AppleScript/URL scheme，带 Extension Store
-- 可选 AI 操作：本地 Ollama、Apple Intelligence 或 OpenAI/Anthropic key
-- Swift 6 编写，零遥测，100% 本地执行
+- 任意应用中选中文本即弹出上下文操作栏
+- 扩展支持 JavaScript、Shell、AppleScript、URL scheme 四种形式
+- 可选 AI 动作：本地 Ollama、Apple Intelligence 或 OpenAI/Anthropic
+- ⌥⌘C 模糊搜索动作目录，零遥测全本地执行
 
 ## 适用场景
 
-- 对选中文本快速执行大小写转换、数学求值等操作
-- 调用本地 Ollama 模型处理选中文本
-- 编写自定义扩展接入自己的脚本工作流
+- 选中文字后一键转换大小写、查词典或搜索
+- 对选中文本运行自定义脚本与快捷指令
+- 用本地模型对选中文本做摘要、改写等 AI 处理
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e444b021423e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `20d9b605592f` · [字段定义](../../DATASET.md)*

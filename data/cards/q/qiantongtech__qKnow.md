@@ -2,9 +2,9 @@
 
 ⭐ 302 · Java · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/qiantongtech/qKnow) · [官网](https://community.qknow.ai/) · 组织维护 · 中文 README
 
-**面向企业知识场景的开源 AI Agent 构建平台**
+**面向企业的知识增强 AI agent 平台：知识库+知识图谱+可视化编排**
 
-qKnow 围绕知识增强构建：将手册、政策与业务数据整理为知识库和知识图谱，在可视化画布上连接模型、知识与工具节点编排 Workflow、Chatflow 与 Agent（Bot），再通过应用中心绑定 Bot 与知识资源生成可复用的应用实例。支持从文档或数据库抽取实体与关系构建图谱，提供全文/向量/混合检索测试与引用溯源。技术栈为 JDK 17 + Spring Boot 3 + Spring AI 后端、Vue 3 前端，依赖 MySQL、Redis、Neo4j、Weaviate 存储，提供 Docker Compose 与源码两种部署方式。
+qKnow 是一个以知识增强为核心的开源 AI agent 平台，将文档与业务数据整理为知识库和知识图谱，支持 RAG 检索问答、实体关系抽取与图谱可视化。通过可视化画布编排 Workflow、Chatflow 与 Agent，连接模型、知识、工具与 MCP 服务构建 Bot；应用实例机制可将一个 Bot 绑定不同知识资源复用到多个业务。技术栈为 JDK 17/Spring Boot 3/Vue 3，存储依赖 MySQL、Redis、Neo4j、Weaviate，提供 Docker Compose 与源码两种部署方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ qKnow 围绕知识增强构建：将手册、政策与业务数据整理为知�
 
 ## 能力要点
 
-- 知识库 RAG 与知识图谱问答结合，支持实体/关系抽取与图谱可视化
-- 可视化画布编排 Workflow、Chatflow、Agent，可接入 MCP 服务与业务 API
-- 检索测试支持全文/向量/混合搜索，可调 Top-K 与相似度阈值，答案附引用溯源
-- 应用复用机制：一个 Bot 可绑定不同知识资源生成多个应用实例
+- 知识库 RAG 与知识图谱（实体/关系/三元组抽取）结合的知识增强问答
+- 可视化画布编排 Workflow、Chatflow、Agent，支持接入 MCP 服务
+- 应用实例机制：同一 Bot 绑定不同知识资源复用到多个团队
+- 检索测试可查看命中片段并调整全文/向量/混合检索、Top-K 与相似度阈值
 
 ## 适用场景
 
-- 把产品手册、政策文件整理成知识库供团队问答
-- 构建能查工单进度、答产品问题的客服 Bot
-- 从文档和数据库抽取实体关系构建企业知识图谱
-- 多个团队复用同一问答逻辑但绑定各自的知识材料
+- 把产品手册、政策文档建成知识库做企业知识问答
+- 从文档和数据库抽取实体关系构建行业知识图谱
+- 搭建可查工单、调用业务 API 的客服支持 Bot
+- 多个团队共享同一问答逻辑但使用各自的知识材料
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ qKnow 围绕知识增强构建：将手册、政策与业务数据整理为知�
 
 > L18: **qKnow is an open-source AI agent platform built around knowledge augmentation.** It combines knowledge bases, kno
 > L42: Create a Workflow, Chatflow, or Agent in the AI Workspace, then drag and connect model, knowledge, tool, and logic 
-> L118: |Backend|JDK 17, Spring Boot 3, Spring Security, MyBatis-Plus, Spring AI|
+> L93: |Model Integration|Configure and manage large language model services in one place. Integrate different model provi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d6b43db7d815` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `74c01216b73a` · [字段定义](../../DATASET.md)*

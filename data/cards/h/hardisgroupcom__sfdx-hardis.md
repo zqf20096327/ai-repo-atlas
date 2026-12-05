@@ -2,9 +2,9 @@
 
 ⭐ 445 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
 
-**面向 Salesforce 管理员/开发者的 DevOps 工具箱 CLI 与 VS Code 扩展**
+**Salesforce DevOps 工具箱：CI/CD、备份监控与 AI 文档生成**
 
-由 Cloudity 维护的 Salesforce CLI 插件与 VS Code 扩展套件，提供 CI/CD 流水线编排、元数据备份、org 监控（含 Grafana 面板）、AI 生成的项目文档，以及面向管理员与开发者的交互式向导命令。原生集成多数 Git 平台、消息工具、工单系统与 AI 提供商（含 Agentforce）。提供三种安装方式：VS Code 扩展、Salesforce CLI 插件、CI/CD 用 Docker 镜像；依赖 Node.js 与 Git。附免费 DevOps 课程与徽章。
+Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件，提供交互式向导封装基础命令。核心功能：完整 CI/CD 流水线（支持 GitHub/GitLab/Azure/Bitbucket）、每日元数据备份与 org 监控（Grafana）、AI 生成的项目文档，以及省时的日常管理与开发命令。原生兼容多数 Git 平台、消息工具、工单系统与 AI 提供商。安装方式三选一：VS Code 扩展、Salesforce CLI 插件（需 Node.js 与 Salesforce CLI）、CI/CD 用 Docker 镜像（含标准与预装编码 agent CLI 两种）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 三种安装途径：VS Code 扩展、Salesforce CLI 插件、CI/CD Docker 镜像
-- CI/CD 镜像分标准版与预装编码 agent CLI 的 with-agents 版（Claude/Codex/Gemini/Copilot）
-- 元数据备份、org 监控（Grafana）与 AI 生成项目文档
-- 免费动手式 Salesforce DevOps 课程（27+ 实验，分三级）
+- CI/CD 流水线与每日元数据备份、org 监控（Grafana）
+- AI 生成项目文档；with-agents 镜像预装 Claude Code/Codex/Gemini CLI/GitHub Copilot 用于 AI 自动修复
+- VS Code 扩展提供菜单式交互，无需输入命令
+- 免费实操课程与可分享徽章
 
 ## 适用场景
 
-- 为 Salesforce 项目搭建完整 CI/CD 部署流水线
-- 定时备份元数据并监控多个 Salesforce org
-- 用 AI 生成项目文档并借助编码 agent 自动修复部署错误
-- 通过交互式向导减少日常管理与开发中的重复命令操作
+- 为 Salesforce 项目搭建完整 CI/CD 流水线
+- 定期备份 org 元数据并监控变更
+- 用 AI 自动生成项目文档
+- 部署报错时用编码 agent 自动修复
 
 ## 场景标签
 
- · 领域:DevOps 工具/Salesforce 生态
+ · 领域:开发者工具/DevOps
 
 ## 证据(README 行号)
 
 > L18: Sfdx-hardis is a **CLI and visual productivity tools suite for Salesforce**, by **Cloudity** & friends, natively co
 > L32: - Generate your **Project Documentation** with AI
-> L184: - **With-agents images** (`sfdx-hardis-with-agents`, `sfdx-hardis-ubuntu-with-agents`): Same as standard + coding 
+> L186: - **With-agents images** (`sfdx-hardis-with-agents`, `sfdx-hardis-ubuntu-with-agents`): Same as standard + coding 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f074ef48bfbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `950ae17a4a98` · [字段定义](../../DATASET.md)*

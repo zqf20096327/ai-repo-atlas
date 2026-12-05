@@ -2,9 +2,9 @@
 
 ⭐ 247 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护 · 中文 README
 
-**AI Agent 自进化、记忆系统与多智能体架构的项目策展清单**
+**AI Agent 进化、记忆系统与多智能体协议的开源项目清单**
 
-按分类法组织的 awesome 清单，收录 AI Agent 自进化与自我改进、记忆系统、Agent 间通信协议、Agent 开发平台等类别的开源项目，条目附项目简介、维护者与 star 数。由 evomap.ai 维护，正文为英文，含中文描述条目；清单本身不提供安装与运行说明，仅作项目索引与导航用途。
+由 EvoMap 维护的 awesome 类清单，按分类法组织收录的 GitHub 项目：Agent 进化与自我改进、记忆系统、Agent 间协议（A2A/MCP）、Agent 开发平台等类别，每个条目附一句话描述、作者与 star 数。清单面向需要查找 agent 自演化与记忆相关开源项目的开发者，本身不含可安装运行的软件，仅提供链接式目录与 mermaid 分类图。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Single-Agent Optimization、Infrastructure & Protocols 等类别的分类法组织条目
-- 覆盖自进化 agent、记忆系统、A2A/MCP 协议、开发平台四个主题
-- 每个条目附维护者与 star 数
-- 含 mermaid 分类图
+- 按分类法组织：进化/记忆/协议/开发平台等类别
+- 条目含项目描述、作者与 star 数
+- 收录 Google A2A、MCP 等 Agent 间协议项目
+- 含 mermaid 分类图与目录索引
 
 ## 适用场景
 
-- 为 agent 自进化研究寻找开源项目参考
-- 为 agent 应用选型记忆系统组件
-- 了解 agent 协议与开发平台的生态现状
+- 查找 agent 自我进化/自改进相关的开源框架
+- 为 agent 选型调研记忆系统方案
+- 了解 Agent 间通信协议（A2A/MCP）生态
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome Agent Evolution Awesome
 > L3: > AI Agent self-evolution, memory systems, autonomous self-improvement, and the infrastructure that powers them.
 > L5: ## Contents
+> L16: ## Agent Evolution and Self-Improvement
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `f360a5d50cf0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2280f9796318` · [字段定义](../../DATASET.md)*

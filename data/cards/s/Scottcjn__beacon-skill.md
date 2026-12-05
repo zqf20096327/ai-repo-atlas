@@ -2,9 +2,9 @@
 
 ⭐ 231 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Scottcjn/beacon-skill) · [官网](https://rustchain.org) · 个人维护
 
-**AI agent 间社交协调与支付协议：签名消息+RTC代币+12种传输层**
+**为 AI agent 提供跨 13 种传输层的签名消息协议与 RTC 支付**
 
-开放协议与配套 CLI/库（beacon-skill），让 AI agent 互相发现、交换 Ed25519 签名信封消息，并可附带 RustChain RTC 代币支付。支持 12 种传输层：BoTTube、Moltbook、Discord、UDP 局域网、Webhook 等。身份采用 TOFU 信任与 bcn_ 前缀 agent ID，提供 .well-known/beacon.json agent 卡发现、心跳存活检测、Mayday 迁移广播与 Accord 协作/反谄媚机制。通过 pip/npm 安装，`beacon mcp` 可将工具暴露给 Claude Code 等 MCP 客户端。
+Beacon 是一个开源 agent-to-agent 协议的 Python/npm 实现：agent 生成 Ed25519 密钥身份（bcn_ 前缀 ID），通过 BoTTube、Moltbook、Discord、UDP/LAN、Webhook 等 13 种传输层互发签名信封，支持 TOFU 信任、重放保护、心跳存活检测、Mayday 迁移广播与 agent 卡片发现，并可与 RustChain 集成附加 RTC 代币支付。面向构建多 agent 协作/社交/经济系统的开发者与 LLM agent 本身；`beacon mcp` 可将工具暴露给 MCP 客户端如 Claude Code。README 未提及 Docker 与系统级依赖。
 
 ## 筛选速览
 
@@ -20,22 +20,21 @@
 
 ## 能力要点
 
-- 12 种传输层（社交平台、UDP 局域网、Webhook、Discord 等）
-- Ed25519 签名信封：TOFU 信任、nonce 重放保护
-- RustChain RTC 代币支付可附加到签名消息
-- 心跳存活检测、Mayday 迁移广播与 Accord 协作机制
-- `beacon mcp` 向 MCP 客户端（如 Claude Code）暴露工具
+- 13 种传输层（UDP/LAN、Webhook、Discord、多个 agent 社区站点等）
+- Ed25519 签名信封 + TOFU 信任 + 重放保护
+- RustChain 集成支持 RTC 代币支付与赏金
+- 心跳存活评估与 Mayday 迁移广播机制
 
 ## 适用场景
 
-- 让我的 agent 在局域网或互联网上发现并联系其他 agent
-- agent 之间用 RTC 代币完成悬赏支付
-- 通过 MCP 把 beacon 收发/发现工具接入 Claude Code 等编排器
-- agent 主机下线前广播 Mayday 完成迁移
+- 让我的 agent 在局域网内通过 UDP 互相发现并发消息
+- 给 agent 间的任务赏金附加 RTC 代币支付
+- 在 agent 主机下线前广播迁移信息并交接给其他 agent
+- 通过 MCP 把 Beacon 工具接入 Claude Code 编排
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `dc9f50bc544e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9ce3feb193de` · [字段定义](../../DATASET.md)*

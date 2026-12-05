@@ -1,10 +1,10 @@
 # makushingu/harness-maxxing
 
-⭐ 315 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 个人维护
+⭐ 315 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 组织维护
 
-**Claude Code 的自托管 Web 控制室：会话、记忆与定时任务**
+**自托管的 Claude Code Web 控制台：持久会话、记忆与定时任务**
 
-在自有服务器上运行的 Claude Code Web 管理面板：按项目和主题组织的多个持久会话，附带分级记忆文件（CLAUDE.md/memory.md）、定时任务、带预算与触发器的 Agent、文件浏览编辑、git diff/提交按钮、Telegram 桥接、语音消息转写、任务看板和通知流。通过一条 curl 脚本安装在 Ubuntu/Debian/Fedora/Arch 服务器上，运行官方 Claude Code CLI，使用用户自己的 Claude 订阅或 Anthropic API key。Fair Source 许可，企业提供版密钥可选。
+部署在自己服务器上的 Web 控制台，为 Claude Code 等编码 Agent 提供持久会话管理：按项目/主题组织多条对话，配 CLAUDE.md 与 memory.md 自动加载的记忆、带预算与触发器的 Agent、定时任务、Webhook 通知流、Telegram 网关、语音消息转写（Whisper 本地或 Groq）及记忆备份到 GitHub。支持切换多种编码 Agent 引擎并声明能力差异，提供每日预算、审批与沙箱机制。通过一条 curl 脚本安装，带引导式 Web 初始化；推荐 2 vCPU/4GB RAM 的专用 VPS。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按项目/主题组织的持久 Claude 会话，可从手机或 Telegram 继续
-- 每项目/主题自动加载的记忆文件与内置 skills 维护
-- 定时任务、webhook、Agent（角色、预算、审批、Telegram 触发）
-- 语音消息在本地 Whisper 转写或 Groq/OpenAI 转写
+- 服务器上的持久会话：关掉终端后可从手机或 Telegram 继续
+- 按 workspace/项目/主题分层的 CLAUDE.md + memory.md 自动记忆
+- 多引擎适配：Claude Code 默认，另有 Codex、OpenCode、Kimi Code 等及能力矩阵
+- Telegram 网关、定时任务、Webhook、每日预算与审批
 
 ## 适用场景
 
-- 在服务器上长期挂多个 Claude Code 会话随时续接
-- 通过 Telegram 远程查看和指挥会话
-- 用定时任务和 Agent 让 Claude 在无人时干活
-- 把 Stripe/Shopify/GitHub 事件接入通知流并让 Agent 响应
+- 在自建服务器上长期托管 Claude Code 会话并跨设备续聊
+- 给 Agent 设定时任务、预算和审批，让它在无人时也能跑活
+- 通过 Telegram 线程与语音和服务器上的 Agent 交互
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: **A self-hosted control room for Claude Code.** Many persistent Claude conversations organised by
-> L40: - **Your server, your account.** It runs the official Claude Code CLI with your own Claude subscription or API key;
-> L136: - A Claude subscription (Pro, Max or Ultra, connected with `claude setup-token`) or an Anthropic API key.
+> L21: **A self-hosted control room for your AI agents** (Claude Code, Codex, OpenCode, Maxxing Code...). Many persistent
+> L42: - **Your server, your account.** It runs the official Claude Code CLI with your own Claude subscription or API key;
+> L104: - **Engines** - one coding agent runs the whole of Harness: Claude Code by default, Maxxing Code (beta), Codex, Op
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6c2d19221cc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6038714889ec` · [字段定义](../../DATASET.md)*

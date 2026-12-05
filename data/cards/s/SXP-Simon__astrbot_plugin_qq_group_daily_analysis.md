@@ -2,9 +2,9 @@
 
 ⭐ 564 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis) · [官网](http://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/) · 个人维护 · 中文 README
 
-**AstrBot 群聊分析插件：LLM 总结群聊并生成海报/漫画**
+**AstrBot 群聊分析插件：自动总结群聊并生成报告与漫画**
 
-运行于 AstrBot 宿主的插件，定时或手动拉取群聊消息，用 LLM 提取话题、生成活跃度统计、用户画像称号、金句，并输出 Typst/HTML 长图报告或外链；可将分析结果改编为 14 种内置风格的连环漫画，支持多家生图服务商预设与参考图。自带 WebUI 管理面板，提供任务链路、历史报告、Token 消耗看板、熔断状态与数据管理。支持 QQ 官方机器人、Telegram、Discord、OneBot v11 等平台，依赖宿主配置的 LLM Provider。
+运行于 AstrBot 宿主的插件，定时或手动拉取群聊消息后，用 LLM 提取话题、金句、用户画像与活跃度统计，生成图片或 HTML 格式的可视化报告，并可将分析结果改编为多风格连环漫画。内置 WebUI 管理面板，提供运行链路追踪、历史报告浏览、Token 消耗看板、模型熔断与断点续跑等机制。支持 QQ 官方机器人、Telegram、Discord、OneBot v11、Satori、飞书等平台，依赖宿主配置的大模型服务商提供分析能力。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLM 提取话题/金句/用户称号，生成 Typst 长图与 HTML 报告
-- 分析结果改编为 14 种内置风格连环漫画，支持图生图参考图
-- 内嵌 WebUI：任务链路、Token 消耗看板、熔断与重试链路可视化
-- LLM 函数调用：自然语言检索报告与触发按需分析
+- LLM 提取话题、金句与用户画像，生成图片/HTML 可视化报告
+- 分析结果改编为 14 种内置风格的连环漫画，支持参考图与多绘图后端
+- WebUI 控制台：任务链路、Token 消耗看板、模型熔断与断点续跑
+- LLM 函数调用工具，自然语言检索只读报告与触发分析
 
 ## 适用场景
 
-- QQ/TG 群里每天自动生成群聊日报发到群里
-- 把群聊话题改编成趣味漫画分享
-- 在管理后台查看分析任务的运行状态和 Token 消耗
+- QQ 群或 Telegram 群每日自动生成聊天总结报告
+- 把群聊话题改编成趣味漫画发到群里
+- 机器人管理员通过 WebUI 查看分析任务与模型消耗
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L16: _✨ 一个基于 AstrBot 的智能群聊分析插件，支持 **QQ 官方机器人**、**Telegram**、**Discord**、**OneBot v11**、**Satori**，未来支持更多平台。 ✨_
+> L16: _✨ 一个基于 AstrBot 的智能群聊分析插件，支持 **QQ 官方机器人**、**Telegram**、**Discord**、**OneBot v11**、**Satori**、**飞书**。 ✨_
 > L72: - **话题分析**: 使用LLM智能提取群聊中的热门话题和讨论要点
 > L76: - **LLM 函数调用**: 提供 AstrBot 原生 Tool Calling 的群聊分析工具，支持自然语言只读报告检索与按需异步分析触发
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `54d09d345867` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c58d4a11895a` · [字段定义](../../DATASET.md)*

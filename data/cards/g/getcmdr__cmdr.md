@@ -2,9 +2,9 @@
 
 ⭐ 242 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/getcmdr/cmdr) · [官网](https://getcmdr.com) · 个人维护
 
-**macOS 键盘驱动双栏文件管理器，AI 功能可选**
+**macOS 双栏键盘驱动文件管理器，可选 AI 功能**
 
-用 Rust+Tauri 与 Svelte/TypeScript 构建的 macOS 双栏文件管理器，主打键盘优先操作（复制/移动/重命名/删除快捷键）、明暗模式（对比度按 WCAG 2.2 AA 与 APCA 校验）。AI 功能默认关闭且可选开启：自然语言搜索与智能选择，本地与云端 AI 均需 opt-in，关闭 AI 时为类 Total Commander 体验。采用源码可得的 Business Source License 1.1：个人非商业免费，商业需付费许可，源码在发布 3 年后转为 AGPL-3.0。仅支持 macOS，Windows/Linux 未适配。
+用 Rust+Tauri+（前端 Svelte/TypeScript）编写的 macOS 双栏文件管理器，提供键盘快捷键驱动的复制、移动、重命名、删除等文件操作。AI 功能默认关闭且完全可选：开启后提供自然语言搜索与智能选择，支持本地或云端模型，关闭 AI 即为常规双栏管理器。通过 Homebrew 或官网 DMG 分发，个人使用免费，商业使用需付费许可。目前仅支持 macOS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双栏布局与全键盘操作（F5 复制/F6 移动等）
-- AI 功能默认关闭，本地与云端均 opt-in，隐私优先
-- 自然语言搜索与智能选择，智能重命名/自动整理在规划中
-- 个人非商业使用免费，商业需一次性付费许可
+- 双栏布局与键盘优先操作（Tab/F5-F8 快捷键）
+- 可选的自然语言文件搜索与智能选择（本地/云端均可）
+- AI 默认关闭，文件数据不离开 Mac 除非用户选择开启
+- 提供 Apple silicon 与 Intel 的 DMG 及 universal 包
 
 ## 适用场景
 
-- 用键盘高效完成文件复制、移动、重命名与删除
-- 从 Total Commander 迁移到 macOS 后延续双栏操作习惯
-- 可选开启自然语言搜索与智能选择文件
+- 在 macOS 上用键盘高效管理文件
+- 用自然语言搜索和批量选择文件
+- 寻找 Total Commander 风格的双栏管理器
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L28: Then there is AI. With LLMs, some really cool features became possible that never were. I'm experimenting with addi
-> L29: these features gradually. But the intention is that AI features remain fully **optional**. With AI features off, yo
 > L31: and (human-approved!) auto-organization coming soon. AI features are off by default, and both local and cloud AI ar
+> L84: Cmdr is **source-available** under the Business Source License 1.1.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `cfb8c30a63f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb48597b7566` · [字段定义](../../DATASET.md)*

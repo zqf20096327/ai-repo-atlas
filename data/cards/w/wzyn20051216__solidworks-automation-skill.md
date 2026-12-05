@@ -2,9 +2,9 @@
 
 ⭐ 2,987 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wzyn20051216/solidworks-automation-skill) · 个人维护 · 中文 README
 
-**让 AI Agent 通过 Skill/MCP 驱动 SolidWorks/AutoCAD 的自动化工具包**
+**让 Codex/Claude/Cursor 等 Agent 经 Skill/MCP 驱动桌面 CAD 并验证结果**
 
-面向 Windows 桌面的 CAD 自动化工具包：通过 Skill、MCP、CAD Studio 桌面版三个平级入口，让 Codex、Claude、Cursor 等 Agent 以自然语言驱动本机 SolidWorks（COM 接口）与可选 AutoCAD，覆盖建模、装配、GB/T 工程图、导出、运动算例、FEA 编排等能力，并按 capabilities.yaml 登记 verified/stable/pilot/blocked 状态。核心机制是验证优先交付与执行追踪：工具调用成功不视为任务完成，附 43 个确定性可靠性场景与结构化证据。原生格式依赖本机已许可的 SolidWorks；无 SolidWorks 时仅可经 OCCT 写入开放格式。
+面向 Windows 桌面 CAD 自动化的 AI Skill 与 MCP 工具包：Agent 经自然语言下发任务，通过 COM 操作 SolidWorks/AutoCAD，产出 SLDPRT/工程图/STEP 等文件并附带执行证据。核心机制是 verification-first completion（工具调用成功不等于任务完成）、Backend Router 失败恢复、Capability Gap 结构化交还与结构化执行 Trace；含 43 个确定性可靠性场景基准。提供 Skill、MCP、CAD Studio 桌面版三个平级入口；原生建模需本机 SolidWorks 许可，非 Windows 仅开放格式能力。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Skill / MCP / CAD Studio 三个平级入口，共用同一能力清单与证据系统
-- 验证优先交付：工具成功≠任务成功，附 43 个确定性可靠性场景与结构化 Trace
-- 完整模式暴露 69 个命名工具，默认发现模式仅暴露 3 个检索入口
-- 无 SolidWorks 时经 OCCT 隔离进程写入 STEP/STL/OBJ/GLB 等开放格式
+- 三个平级入口（Skill/MCP/CAD Studio）共享 capabilities.yaml 能力清单
+- 43 个 deterministic reliability scenarios 与验证分层（L1 离线回归到 L3 真机）
+- 完整模式 72 个命名工具，默认发现模式仅暴露 3 个检索入口
+- 无 SolidWorks 时经 OCCT 仍可写 STEP/STL/DXF 等开放格式
 
 ## 适用场景
 
-- 用自然语言让 Agent 自动生成 SolidWorks 零件、装配与 GB/T 工程图
-- DWG/DXF 二维绘图与导出 STEP/STL/PDF 等多种格式
-- 把 Agent 驱动的 CAD 任务结果做验证与追踪后再交付
-- 没有 SolidWorks 的机器上进行 OCCT 开放格式建模
+- 用自然语言让 Agent 生成 SolidWorks 零件、装配与 GB/T 工程图
+- 对 Agent 驱动的 CAD 任务做结果验证与执行追踪
+- 无 SolidWorks 环境下经 OCCT 写 STEP/STL/OBJ 等开放格式文件
+- DWG/DXF 二维绘图与制图检查报告生成
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:CAD/工程自动化
 
 ## 证据(README 行号)
 
 > L5: 让 Codex、Claude、Cursor 等 Agent 通过自然语言调用真实 CAD 软件，并对执行结果进行验证与追踪。
 > L23: User → Agent (Codex / Claude / Cursor) → Skill / MCP → Execution Core → CAD → Artifacts + Evidence
-> L129: |**Skill**|支持 skill 导入的 Agent 客户端|否|自然语言驱动 SolidWorks|
+> L149: |自然语言 → 真实操作|Skill / MCP 接入真实 COM 与后端|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `a8224a85aaeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f3c6e3220366` · [字段定义](../../DATASET.md)*

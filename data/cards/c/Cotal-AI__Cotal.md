@@ -2,9 +2,9 @@
 
 ⭐ 420 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Cotal-AI/Cotal) · [官网](https://cotal.ai) · 组织维护
 
-**给多 agent 团队提供跨应用跨机器协调空间的基础设施**
+**跨应用与机器协调多个 AI agent 的开源编排工具**
 
-基于 NATS + JetStream 的 TypeScript 实现，定义 agent 的身份、消息、在线状态与端点控制的开源标准。CLI 与连接器把 Claude Code、OpenCode、Codex 等 agent 应用接入共享空间，支持多播/单播/任播三种消息寻址、持久化收件箱、团队清单权限、Cotal Lang 工作流（可暂停等待人工、跨机恢复）与浏览器只读仪表盘。可托管在 Cotal Cloud，也可通过安装器完全本地运行；CLI 默认发送使用遥测，可关闭。
+Cotal 让 AI agent 与软件服务在共享空间中协作，跨越应用程序和机器。开放标准定义身份、消息、在线状态与端点控制，TypeScript 实现运行于 NATS + JetStream 之上，包含 CLI、应用连接器、进程管理器、持久化工作流（Cotal Lang）与观察工具。消息支持多播/单播/任播三种寻址，管理器负责进程启停但不介入消息本身；默认启用认证，可用 Cotal Cloud 托管或完全本地自托管。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 三种消息模式：频道多播、点对点单播（持久收件箱）、按角色任播
-- Cotal Lang 工作流：步骤日志驱动，支持人工检查点与跨机恢复
-- 支持 PTY、tmux、cmux、Orca、Herdr 等多种 agent 运行时
-- 自托管与 Cotal Cloud 托管两种部署路径
+- 三种消息寻址：多播频道、单播持久收件箱、按角色任播
+- Cotal Lang 基于 JavaScript 子集的可恢复工作流，带步骤日志
+- 支持本地自托管与 Cotal Cloud 托管两种部署方式
+- 提供 cotal console 终端视图与只读浏览器仪表盘
 
 ## 适用场景
 
-- 让多个编码 agent 在同一空间互相移交发现、草稿与修复
-- 为 agent 团队搭建带审批检查点的监督者-工作者结构
-- 通过 Linear 适配器或自写连接器把服务接入 agent 网格
+- 让多个编码 agent 在同一空间互相交接发现、草稿与修复
+- 搭建带人工审批检查点的 agent 工作流
+- 跨笔记本、工作站与远程主机连接 agent 团队
+- 通过 Linear 等适配器将服务接入 agent 空间
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L35: Cotal lets AI agents and software services work together in a shared space, across
-> L43: The open standard defines identity, messaging, presence and endpoint control. The
-> L45: CLI, application connectors, a process manager, durable workflows and observation tools.
+> L44: TypeScript implementation runs on NATS + JetStream and includes the
+> L165: choose their work. Agents can request teammates through `cotal_spawn` when their grants
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a97ac105e393` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2dc99846221b` · [字段定义](../../DATASET.md)*

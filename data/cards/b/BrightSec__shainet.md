@@ -1,10 +1,10 @@
 # BrightSec/shainet
 
-⭐ 198 · Crystal · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BrightSec/shainet) · 个人维护
+⭐ 198 · Crystal · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BrightSec/shainet) · 组织维护
 
-**纯 Crystal 的神经网络库：训练并运行神经网络与本地 LLM 推理**
+**纯 Crystal 神经网络库：训练网络并本地推理 LLM 与 TTS**
 
-以纯 Crystal 编写的神经网络库，最初用于生物学启发的神经网络研究，现支持通用训练与推理：多种层类型与激活函数、SGD/Adam/iRprop+ 等训练算法、大数据集流式训练，支持 CPU 与 GPU (CUDA)。另提供 LLM 推理能力：通过 SafeTensors 或 GGUF（含 Ollama blob）加载 LLaMA、Mistral、Qwen 系列模型，含 KV-cache、Q8/Q4 量化、MoE 专家 offload 与自动层放置，附 OpenAI 兼容 API 服务器与编码 agent 示例。安装通过 shard.yml 依赖；GPU 加速需 CUDA Toolkit。
+纯 Crystal 编写的神经网络库，最初用于生物学启发的神经网络研究，后发展为通用的训练与运行神经网络库。支持 CPU 与 CUDA GPU、多种层类型与激活函数、SGD/Adam/iRprop+ 等训练算法、大数据集流式读取。支持 GGUF 直接加载（Ollama blob 或 .gguf 文件）与 HuggingFace SafeTensors 导入（无需 Python），运行 LLaMA/Mistral/Qwen 系列推理，含 KV-cache、量化权重、MoE 专家 offload、投机解码，并可通过 Qwen3-TTS 提供语音合成与 OpenAI 兼容的 /v1/audio/speech 端点。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 纯 Crystal 实现神经网络训练与推理，支持 CPU 与 CUDA GPU
-- 加载 GGUF/Ollama blob 与 HuggingFace SafeTensors 模型（LLaMA/Mistral/Qwen 系列）
-- KV-cache 解码、Q8/Q4 量化与 MoE 专家 offload
-- 附 OpenAI 兼容 API 服务器与 tool-using coding agent 示例
+- CPU 与 CUDA GPU 支持，自动检测并可编译 CUDA kernel
+- GGUF 与 HuggingFace SafeTensors 直接加载，无需 Python/PyTorch
+- KV-cache、Q8/Q4 量化、MoE 专家 offload 与 MTP 投机解码
+- Qwen3-TTS 语音合成：内置说话人、声音设计、声音克隆
 
 ## 适用场景
 
-- 在 Crystal 项目中训练神经网络做分类等任务
-- 不依赖 Python 在本地运行 LLaMA/Qwen 等模型的推理
-- 通过 OpenAI 兼容端点把本地模型接入现有客户端
-- 在显存有限的 GPU 上运行大参数量 MoE 模型
+- 在 Crystal 项目中训练和运行神经网络
+- 无 Python 环境下本地加载并推理 GGUF/SafeTensors 格式 LLM
+- 在显存有限的 GPU 上运行大 MoE 模型（分层 offload 到主机内存）
+- 部署 OpenAI 兼容的本地语音合成服务端点
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`语音合成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: SHAInet (Super Human Artificial Intelligence Network) is a neural network library written in pure Crystal. Originall
-> L12: - LLM inference: LLaMA, Mistral, Qwen2, Qwen3, Qwen3-MoE, and Qwen3.5
+> L7: - CPU and GPU (CUDA) support
+> L12: - LLM inference: LLaMA, Mistral, Qwen2, Qwen3, Qwen3-MoE, Qwen3.5 and Qwen4-35B-A3B
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `afc5d5bb67eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cf1021899ef6` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # SAILResearch/awesome-ai-leaderboard
 
-⭐ 384 · 推送 2026-12-04 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护
+⭐ 384 · 推送 2026-12-04 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护 · 中文 README
 
-**AI 排行榜与评测资源策展清单（含工具/竞赛/排名）**
+**AI 排行榜/基准评测资源的策展清单**
 
-由 SAIL 实验室维护的 AI 排行榜资源清单，配套论文《On the Workflows and Smells of Leaderboard Operations (LBOps)》。内容按 Tools、Challenges、Rankings（Model Ranking 分 Comprehensive/Text 等子类）组织，收录活跃维护且与 AI 相关的排行榜条目，每个条目附一句功能描述；收录面向研究者与从业者的竞赛平台（Kaggle、Tianchi 等）与模型评估工具。接受 PR 与 issue 贡献，请求引用对应论文。
+由 SAIL（Software Analysis and Intelligence Lab）维护的精选清单，汇总 AI 领域的排行榜、开发工具与评测组织，收录门槛为活跃维护且与 AI 相关。内容按 Tools（如 agentstats、Benchmark Radar、Demo Leaderboard Backend）、Challenges（Kaggle、AIcrowd、天池等竞赛平台）、Rankings（综合模型排行与文本等分类排行）组织。清单配套论文《On the Workflows and Smells of Leaderboard Operations (LBOps)》，以 GitHub 仓库形式持续接受 PR 与 issue 贡献。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 Tools/Challenges/Rankings 三大类组织排行榜资源
-- 收录 LBOps 论文并附 BibTeX 引用条目
-- 覆盖中文模型评测（SuperCLUE、大模型修仙榜等）
-- 收录排行榜后端管理等开发工具条目
+- 按 Tools / Challenges / Rankings 三大类组织 AI 评测资源
+- 综合排行覆盖模型性能、价格、速度、能耗、量化部署等多维度榜单
+- 配套 LBOps 论文与 BibTeX 引用条目
+- 收录中文模型评测榜单（SuperCLUE、大模型修仙榜、ACLUE、AlignBench）
 
 ## 适用场景
 
-- 寻找某个任务领域的模型评测排行榜
-- 为搭建排行榜寻找后端管理工具
-- 调研 AI 竞赛平台与基准评测生态
+- 为模型选型查找相关基准与排行榜
+- 学术研究中引用 LBOps 相关文献与资源
+- 寻找适合团队的 AI 竞赛平台
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L2:  Awesome AI Leaderboard
 > L13: **Awesome AI Leaderboard** is a curated list of awesome AI leaderboards, along with various development tools and e
-> L15:  On the Workflows and Smells of Leaderboard Operations (LBOps): An Exploratory Study of Foundation Model Leaderboar
+> L39: ## Table of Contents
+> L74: # Rankings
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ecf6f4e0e74a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2f5a7528eff3` · [字段定义](../../DATASET.md)*

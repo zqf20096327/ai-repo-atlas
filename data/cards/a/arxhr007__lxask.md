@@ -2,9 +2,9 @@
 
 ⭐ 270 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
 
-**本地离线 Linux 命令助手：1.5B 模型生成并自校验命令**
+**离线 Linux 命令助手：本地 1.5B 模型生成命令并对照文档核查**
 
-Rust 编写的 Linux 命令行助手，内置经 LoRA 与强化学习微调的 Qwen2.5-Coder-1.5B 模型（GGUF，llama.cpp），将自然语言请求转为 shell 命令。安装后完全离线运行，约 1.1 GB 磁盘、峰值约 1.3 GB 内存，无需 GPU。每条命令会对照 man pages 与 tldr 做语法解析与文档校验，标注无法确认的部分，并保留“不用 X”等约束、对模糊请求追问。提供 Ctrl+G 集成、脚本模式与局域网共享服务模式。
+在本地 CPU 运行的 Linux 命令助手，基于 Qwen2.5-Coder-1.5B（LoRA 微调与强化学习），用 Rust 与 llama.cpp 构建，约 1.1 GB 磁盘、1.3 GB 峰值内存，安装后无需网络、账户或 API key。生成的命令会对照 man pages 与 tldr 核查、解析 shell 语法，并对无法确认的部分给出标记；README 同时声明它不执行命令、不保证命令可用。提供 install.sh 脚本安装、Nix 运行、手动部署与 Hugging Face 权重下载。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Rust 编写的 Linux 命令行助手，内置经 LoRA 与强化学习微调的 Q
 
 ## 能力要点
 
-- 微调 1.5B 模型本地 CPU 推理，安装后无需网络与 API key
-- 命令对照 man pages 与 tldr 自校验，标注无法确认的部分
-- Ctrl+G 将自然语言行直接替换为命令
-- 模型权重、训练管线、数据与评测集全部公开
+- 本地 CPU 推理，约 1.3 GB 峰值内存，无需 GPU
+- 命令对照 man pages 与 tldr 核查并标记无法确认的部分
+- 可选离线安全版本 lxask sec，含 177 个 Kali/Parrot 工具文档目录
+- 通过 Ctrl+G 集成到 shell，支持 --explain、--refine、局域网 serve 模式
 
 ## 适用场景
 
-- 忘记命令时用自然语言查询并得到可粘贴的 shell 命令
-- 无网络环境下的命令辅助与解释
-- 离线生成带约束条件的命令（如“不用 lsof”）
-- 在树莓派或低配机器上运行命令助手
+- 忘记命令时用自然语言询问并直接得到命令
+- 生成命令前核查其语法与文档依据
+- 离线/内网环境下辅助日常 Linux 操作
+- 渗透测试工作流中查询安全工具用法
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`网络安全` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6:  A Linux command assistant that runs on your own machine:
-> L30: - 🔒 **Private and offline.** Everything runs locally on your CPU. Nothing you ask leaves your machine.
-> L128: Qwen2.5-Coder-1.5B fine-tuned on tldr-pages, NL2Bash and questions and answers written by
+> L34: - ✅ **Checks its own work.** Commands are checked against the man pages and tldr and parsed for shell syntax, then 
+> L162: Qwen2.5-Coder-1.5B fine-tuned on tldr-pages, NL2Bash and questions and answers written by
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fde36f94e105` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `acd600a95345` · [字段定义](../../DATASET.md)*

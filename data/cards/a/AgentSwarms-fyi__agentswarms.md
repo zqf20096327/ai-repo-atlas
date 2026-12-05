@@ -2,9 +2,9 @@
 
 ⭐ 312 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
 
-**自托管代理 AI 与数据平台：agent、RAG、ETL、湖仓与 BI 一体**
+**自托管智能体与数据一体化平台：agent、RAG、ETL、湖仓与 BI**
 
-AgentSwarms 是一个自托管（self-hosted）的开源可用（source-available）代理 AI 与数据平台：一侧提供 agent 聊天、多 agent 工作流画布、RAG 知识库与 MCP；另一侧提供 ETL 管道、DuckDB+Parquet 湖仓、BI 仪表板、展示 SQL 的 AI 分析师与无代码机器学习。统一语义层、数据目录、IAM 与哈希链审计日志贯穿全部功能。许可为 Elastic License 2.0，运行依赖一个 Supabase 项目和一条 Docker 命令，使用用户自己的模型密钥。
+自托管的 agentic AI 与数据平台，包含 agent 聊天、多智能体 swarm 画布、RAG 知识库与 MCP、ETL 管道、DuckDB-Parquet 湖仓、BI 仪表盘、AI 分析师和无代码机器学习。统一语义层、数据目录、IAM 与哈希链审计贯穿全部模块；分析师输出附 SQL 引用，模型输出附指标与漂移报告。需一个 Supabase 项目与一条 Docker 命令部署，使用用户自己的模型密钥。许可证为 Elastic License 2.0。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ AgentSwarms 是一个自托管（self-hosted）的开源可用（source-availabl
 
 ## 能力要点
 
-- 多 agent 工作流画布：节点含 agent、路由、条件、循环、人工审批等，可从画布、API 或定时触发运行
-- AI Analyst 将问题规划为步骤、编写并执行 SQL，每个数字引用其来源步骤
-- 无代码 ML：自动特征准备、多算法训练、指标看板、漂移报告与模型卡
-- 40 个数据连接器（22 数据库/仓库 + 18 应用），RAG 支持 pgvector 或 Qdrant
+- 多智能体 swarm 画布：图式编排 agent/路由/条件/循环/审批节点，支持 API 与定时运行
+- 40 个数据连接器（22 数据库/仓库 + 18 SaaS 应用）与内置 DuckDB-Parquet 湖仓
+- 无代码 ML：自动训练、指标/排行榜/漂移报告，模型可作为 agent 工具与评分 API
+- RAG 知识库支持 pgvector 或 Qdrant、定时同步 Google Drive/Notion/SharePoint 等来源
 
 ## 适用场景
 
-- 在自己的基础设施上搭建带治理的 agent 与多 agent 工作流
-- 为业务数据搭建统一湖仓、ETL 管道与 BI 仪表板
-- 用 AI 分析师对自有数据做可核查的对话式分析
-- 在无代码界面训练与注册机器学习模型并回写湖仓
+- 在自己基础设施上搭建数据分析与 BI 仪表盘
+- 编排多智能体工作流并接入企业数据源
+- 通过 AI 分析师用自然语言查询数据并获得可核查的 SQL
+- 在湖仓表上做无代码的预测/聚类/异常检测训练
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` `聊天机器人` · 领域:Agent 开发
+`数据分析` `RAG` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `95113a25bf40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `789b28a9a9c9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 222 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Derrors/iphone-control) · [官网](https://derrors.github.io/iphone-control/en/) · 个人维护 · 中文 README
 
-**让 AI agent 通过 MCP 工具操控 USB 连接的 iPhone/iPad**
+**MCP 服务器：让 AI agent 经 USB/Wi-Fi 操控真机 iPhone/iPad**
 
-以单一 Rust 二进制运行的后台守护进程，通过 USB 驱动真实 iPhone/iPad，并把控制能力以 MCP 工具（18 个默认 + 6 个可选开发者工具）暴露给本机或远程的 AI 客户端。按 iOS 版本分两条路径：iOS 27+ 走系统无障碍/HID 原生控制，无需在手机上安装任何东西；iOS 17–26 需用免费 Apple ID 签名安装 WebDriverAgent 并在 7 天内重签。提供可选浏览器控制页实时观看屏幕，支持断连恢复、多设备切换、危险操作人工确认与 Telegram/Bark 通知，面向想在 Linux/macOS 上让 AI agent 自动化操作 iPhone 的用户。
+单个 Rust 二进制，在 Linux/macOS 上以守护进程形式持有 iOS 设备，向 Claude Code、Codex 等 MCP 客户端提供 18 个工具（截图、点按、滑动、文本输入、启动/关闭应用、批量执行等）。iOS 27+ 走系统辅助功能与 HID 的原生控制路线，无需 Apple ID 与签名；iOS 17–26 需用免费 Apple ID 签装 WebDriverAgent 并定期重签。支持多设备并行命名实例、人工接管与中途插话、Telegram/Bark 告警，附带浏览器控制页可实时观看屏幕并下发任务。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 18 个默认 MCP 工具覆盖截图、点击、滑动、输入、应用管理与元素树读取
-- iOS 27+ 原生控制路径无需 Apple ID、签名或越狱
-- 断连/重启自动恢复，支付删除等操作需人工确认且 agent 不能自批
-- 可选浏览器控制页提供约 60 fps 实时画面与任务分发
+- 18 个 MCP 工具，iphone_batch 单次调用最多 20 步
+- iOS 27+ 原生控制：免 Apple ID、免签名、约 60 fps 硬件视频
+- USB/Wi-Fi 双通道，多设备命名实例并行，断连与重启自恢复
+- 人工接管与 task say 中途插话，支付/删除类操作需人工确认
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等客户端自然语言操控手机上的应用
-- 无人值守的 iPhone 自动化任务并保留人工接管入口
-- 在 Linux 上远程通过 HTTP MCP 操控另一台机器连接的手机
+- 让 Claude Code 或 Codex 代为操作真实 iPhone 上的应用
+- 多台 iOS 设备由多个 agent 同时并行驱动
+- 浏览器控制页实时观看手机屏幕并远程下发/干预任务
+- 无人值守自动化（自动解锁、离线告警、重签 WDA）
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L33: iphone-control does it all in **one Rust binary** on Linux or macOS, built on idevice, Impactor and WebDriverAgent.
-> L40: |**Access**|AI clients on this machine connect over stdio; other machines over HTTP MCP (`/mcp`) or `mcp --url`|Loc
-> L122: |Tool|Description|
+> L34: iphone-control gives AI agents direct, reliable control over real iPhones and iPads in **one Rust binary** on Linux
+> L40: |**Device control** (core)|A long-running daemon owns the phone over USB or Wi-Fi and serves the MCP tools; recover
+> L73: - **On this machine**: Claude Code, Codex or any MCP client over stdio; ships with an official layered Agent Skill 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7ef8d442346e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `563e1cda0402` · [字段定义](../../DATASET.md)*

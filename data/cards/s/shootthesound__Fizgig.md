@@ -1,10 +1,10 @@
 # shootthesound/Fizgig
 
-⭐ 845 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
+⭐ 845 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护 · 中文 README
 
-**消费级 GPU 上的图像/视频/音乐模型 LoRA 训练与修复工作台**
+**面向消费级 GPU 的 LoRA 训练与微调工作室**
 
-面向消费级 GPU（最低 8 GB 显存）的 LoRA 与微调工作台，支持对 Flux、Krea 2、MiniMax H3、Qwen Image、Z-Image、SDXL、Anima、ACE-Step 等图像、视频与音乐基础模型进行训练、微调、性能分析与 LoRA/LoKR 修复提取。提供标注、训练预览、epoch 对比选择、渲染 Studio、队列管理、显存不足自动恢复等工具，可在本地安装或通过 RunPod 租用 GPU 一键部署运行。
+Fizgig 是一个用于图像、视频与音乐生成模型的训练工作台：支持对 Klein 9B、Krea 2、MiniMax H3、Qwen Image 2.1、Z-Image Turbo、SDXL、Anima、ACE-Step 等多个基础模型进行 LoRA/LoKR 训练与全模型微调，并配套修复损坏 LoRA、按 epoch 选优、遮罩训练、自动重打标、Studio 渲染预览等工具。支持 Windows/Linux 安装包及源码运行，也提供 RunPod 一键部署用于无 GPU 场景；最低支持 8 GB 显存，覆盖 NVIDIA 与 AMD 显卡。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 支持图像、视频与音乐模型的 LoRA/LoKR 训练与微调
-- 无需重新训练即可修复损坏的 LoRA
-- 提供标注、loss 监控、epoch 预览对比等训练工作台工具
-- 支持本地安装与 RunPod 一键云端部署
+- 支持图像、视频、音乐模型的 LoRA/LoKR 训练与整模型微调
+- 消费级 GPU 可运行，最低 8 GB 显存，含 NVIDIA 与 AMD 路径
+- LoRA 修复、epoch 选优、遮罩训练、自动重打标等工作台工具
+- 提供 RunPod 一键部署，无需本地安装
 
 ## 适用场景
 
-- 用自己的照片、视频或声音训练 LoRA 模型
-- 在 8–24 GB 显存的显卡上微调主流生图模型
-- 修复或提取已有的 LoRA/LoKR 文件
-- 通过预览图对比挑选最佳训练 epoch
+- 在消费级显卡上用自己的照片训练人像 LoRA
+- 修复训练效果不佳的 LoRA 而不重新训练
+- 在云端租用 GPU 上进行模型微调
 
 ## 场景标签
 
-`微调` `图像生成` `视频生成` · 领域:内容生成
+ · 领域:生成式AI/模型训练工具
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e0d1c7f99ad6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e03feeadf46b` · [字段定义](../../DATASET.md)*

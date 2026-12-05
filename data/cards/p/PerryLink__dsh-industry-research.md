@@ -2,15 +2,15 @@
 
 ⭐ 228 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 个人维护 · 中文 README
 
-**面向 DeepSeek Harness 的行业/公司研究领域包，产出可核查报告**
+**DeepSeek Harness 的行业/公司研究领域包：产出带来源的可核查研究报告**
 
-以 DeepSeek Harness 插件形式分发，注入四个工作区工具与两个方法论技能：先建产业链结构图，再经 ctx.web 跟踪公开源政策要闻，扫描公司数据文件出速览卡，最后组装报告。每个带值指标必须带 sourceRef，缺口为显式槽位；产物落盘写入 versions.jsonl 并做 SHA-256 校验，报告走封存引擎或内置降级路径并标注 claims unverified。只读公开源、不接交易、不解析 PDF、本地计算不调用模型。
+面向 DeepSeek Harness 的社区插件（v0.3.29），提供四个工作区工具与两个方法论技能：industry_map 建产业链结构图、industry_track 经 ctx.web 跟踪公开源政策/要闻、company_scan 生成公司速览卡、industry_report 组装报告。核心机制是证据纪律：带值指标必须带 sourceRef，缺口写成显式槽位，产物落盘记录 SHA-256 版本账本，报告经确定性契约校验后走封存或降级路径。工具为本地确定性计算，不调用模型；仅只读公开源，明确声明不构成投资建议，v1 不解析 PDF。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 四个工具（industry_map/track/scan/report）组成可回放的研究流水线
-- 证据登记簿逐份 SHA-256 溯源，versions.jsonl 读取时校验哈希
-- 交付契约校验不过即响亮失败，缺 ctx.web/researchReport 时如实降级
-- 含来源主机白/黑名单与离线模式配置
+- 四个工具覆盖产业链图、政策/要闻时间线、公司速览卡与可核查报告
+- 每个带值指标必须带 sourceRef，缺口为显式槽位，无来源数字即响亮失败
+- versions.jsonl 版本账本逐条记录 SHA-256，读取时校验哈希
+- 交付契约校验不通过即拒绝交付，支持封存引擎与内置降级双路径
 
 ## 适用场景
 
-- 为行业研究建立带来源与日期的产业链结构图
-- 跟踪某行业的公开政策与要闻并留快照哈希
-- 从工作区文本数据生成带来源的公司速览卡
-- 组装每个数字可回溯的证据链式研究报告
+- 对某行业做产业链拆解并跟踪相关政策与要闻
+- 批量扫描公司生成带来源与日期的速览卡
+- 组装每个数字可回溯来源的研究报告并保留证据链
+- 离线模式下用本地数据文件完成公司扫描与报告组装
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`金融量化` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: 面向 DeepSeek Harness 的行业/公司研究领域包：四个工作区工具 + 两个方法论技能，只读公开源，只做研究支持。
-> L40: `dsh-industry-research` 把行业研究拆成一条可回放的流水线：先建产业链结构图，再跟踪公开源政策与要闻，然后扫描公司出速览卡，最后组装成可核查报告。每个带值的指标必须带 `sourceRef`，每个缺口是显式槽
-> L90: - **`industry_report`** —— 汇总结构图、时间线与公司卡产出可核查报告。产出前跑确定性交付契约校验（区块、状态/价格断言、占位符残留；不通过即响亮失败，绝不交付半成品）。时间线条目按 `evidenceCa
+> L87: - **`industry_map`** —— 构建或更新产业链结构图（`chain.json`）：上/中/下游节点、边与指标槽位。带 `value` 的指标必须带 `sourceRef`；无值槽位即显式缺口。节点 `status
+> L232: 全是本地确定性计算：读写 Markdown/JSON、算 SHA-256、校验结构，不调用模型。联网只发生在 `industry_track`（以及 `industry_map` / `company_scan` 的 web 辅
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a9fef7e0c9b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b1ba3ceb9e39` · [字段定义](../../DATASET.md)*

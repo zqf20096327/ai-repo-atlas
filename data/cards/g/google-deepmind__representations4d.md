@@ -2,9 +2,9 @@
 
 ⭐ 442 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google-deepmind/representations4d) · 组织维护
 
-**Google DeepMind 4D 视觉基础模型代码与检查点集合**
+**DeepMind 4D 视觉表征模型库：跟踪/深度/位姿估计等任务**
 
-官方仓库收录 5 项 4D 时空视觉研究工作：Scaling 4D Representations（MAE 视频自监督，20M 到 22B 参数）、MooG（时空自由 token 的场景表征）、RVM（循环视频掩码自编码器）、Omnivorous DINO（多模态对齐后训练）、GenCeption（基于 WAN 2.1 扩散骨干的文本指令多任务感知）。面向科研用户，通过 git clone 后 pip install 安装，提供 6 个 Colab 演示 notebook 和 16 组模型检查点（34M 到 14B 参数，最大 26.7GB）。
+Google DeepMind 官方的 4D 时空视觉任务基础模型集合，包含六个方向：Scaling 4D Representations（自监督视频 MAE 缩放至 22B 参数）、MooG（脱离像素网格的对象中心视频表征）、RVM（循环视频掩码自编码器）、Omnivorous DINOv2（多模态对齐后训练）、GenCeption（基于 WAN 2.1 扩散骨干的文本驱动多任务感知模型）与 Frozen Forecasting 统一评测框架。提供 venv + pip 安装方式、多个 Colab 推理/评测演示，并公开从 34M 到 14B 参数的模型检查点。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 5 项 4D 视觉研究工作（自监督视频表征、跟踪、深度估计、多模态对齐、生成式感知）
-- 发布 16 组模型检查点，参数规模 34M 至 14B
-- 6 个 Google Colab 演示 notebook 覆盖深度估计、点跟踪、分割跟踪等任务
+- 开源 MooG、RVM、GenCeption 等多个视频表征模型的检查点（34M–14B 参数）
+- 提供深度估计、点/框跟踪、分割跟踪、关键点预测等任务的 Colab 演示
+- GenCeption 单模型经文本提示处理深度/法线/位姿/分割/关键点多任务
+- Frozen Forecasting 提供视频模型预测能力的统一评测框架
 
 ## 适用场景
 
-- 复现或扩展 4D 视频自监督表征研究
-- 用预训练 backbone 做深度估计、点/框跟踪等下游任务
-- 在 Colab 中快速试用各模型推理
+- 下载预训练检查点做视频跟踪或深度估计推理
+- 复现自监督视频表征学习研究并评测下游任务
+- 用 Colab 快速跑通 4D 视觉任务的推理演示
 
 ## 场景标签
 
-`科研工具` `多模态` · 领域:学习与行业
+`多模态` `模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L3: Welcome to the official Google DeepMind repository for 4D Representations.
 > L5: * Scaling 4D Representations focuses on evaluating self-supervised learning on non-semantic vision tasks that are mo
-> L21: * GenCeption leverages a pre-trained video generative diffusion backbone (WAN 2.1) to define a feed-forward percept
+> L63: ## Checkpoints
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `36d695099f88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `448ecbbb04df` · [字段定义](../../DATASET.md)*

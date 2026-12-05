@@ -2,9 +2,9 @@
 
 ⭐ 221 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/native-bond-lab/Jev-Interaction) · [官网](https://pupunpu-jev-interaction.hf.space/) · 组织维护 · 中文 README
 
-**全双工语音交互引擎：用可读的自然语言规则控制轮次决策**
+**全双工语音交互引擎：用自然语言决策控制话轮转换**
 
-级联式全双工语音交互引擎：语音识别信号送入 Jev 小模型，以毫秒级回答 plain-language 多选题判定轮次（等待/接话/插话/回应音），再交由任意语言模型生成话语、任意语音合成发声。轮次问题、策略与人设均为可读可改可回放的文本，不训练任何模型，决策全程记录日志与概率。提供 Web 服务界面、Python SDK 与 Claude Code/Codex 等编码代理插件形态。
+一个基于 Jev 判断模型的全双工语音交互引擎：级联架构连接语音识别、Jev 决策、任意语言模型与语音合成，将"谁等、谁让、是否插话"等话轮转换时刻写成可读的自然语言选择题，由 Jev 在数十毫秒内给出概率并映射为动作。定位为应用实验室从真实通话产品中开源的引擎，区分自身与传统级联及端到端双工模型（Moshi、GPT-4o Realtime、Gemini Live）。通过 PyPI、源码脚本或 Docker 安装，提供 Web 配置页、Python API 与面向 Claude Code/Codex/DeepSeek Harness 的插件，未在任何基准或用户数据上训练。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 轮次决策以自然语言选择题呈现，可读、可改、可对录音回放
-- 四个时刻（用户说话/安静/双方同时/代理说话）各配互斥动作集
-- 语音识别、语言模型、语音合成各环节均可替换为自选提供方
-- 零样本任务配置：任务画像为一页文本，无需训练
+- 话轮转换决策为自然语言问题+概率+策略，可读改并可在录音上重放
+- 级联架构：任意语言模型、任意合成器与声音可替换
+- 自动判断通话节奏（normal/listening/narrating/eager）并随对话切换
+- 提供 companion/support/tutor/interviewer 等任务画像与中文画像
 
 ## 适用场景
 
-- 搭建可打断、会回应音的全双工语音客服或陪伴代理
-- 为电话语音产品定制轮次风格（耐心倾听/快速接话）
-- 在编码代理会话中以语音下达后台任务并查询进度
+- 构建客服或陪伴类全双工语音 Agent
+- 在 coding agent 会话中以语音下达后台任务并获完成通知
+- 按产品或人设定制话轮转换策略并在真实录音上验证
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+ · 领域:对话式 AI/语音交互
 
 ## 证据(README 行号)
 
-> L24: **Full duplex from a cascade.** Speech recognition → Jev's decisions → any language model → any speech synthesis. T
-> L113: Jev-Interaction is an interaction engine, not a voice-activity detector. Jev never hears audio and never decides t
-> L146: - **A new task is a few knobs, zero-shot.** Nothing here is trained on any benchmark or on your data. A task profi
+> L3: **System-One-controlled full-duplex voice interaction.** Turn-taking as decisions you write — not a model you train.
+> L27: **Full duplex from a cascade.** Speech recognition → Jev's decisions → any language model → any speech synthesis. T
+> L54: pip install "jev-interaction[server]"     # add ,sound for the sound model and ,voiceprint for the caller's voicepr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `3728eda12f76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0b41548badcb` · [字段定义](../../DATASET.md)*

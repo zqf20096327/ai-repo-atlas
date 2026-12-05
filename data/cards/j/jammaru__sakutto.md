@@ -2,9 +2,9 @@
 
 ⭐ 325 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jammaru/sakutto) · [官网](https://chrome.google.com/webstore/detail/mhlbjjijfkoghmcjndgdimhdlfkhadfl) · 个人维护
 
-**本地 PLaMo 模型驱动的浏览器翻译扩展，全程设备端运行**
+**面向浏览器用户的本地 LLM 翻译扩展：页面/PDF/字幕全程本机翻译**
 
-非官方 Chrome/Firefox 扩展，在设备端翻译网页、选中文本、PDF（含扫描件）、图片、视频字幕与用户输入的文字。默认引擎为 PLaMo 3 Translate，通过固定版本的 wllama 构建在 WebGPU 或 CPU 上运行，模型从 Hugging Face 一次性下载（0.8B Q4_K_M 约 546 MB）并支持离线使用。功能包括保留版式的 PDF 阅读器翻译、PP-OCRv6 设备端 OCR、Gmail/Outlook 邮件翻译横幅、全局与按站点术语表（CSV 导入导出）、Easy Japanese 目标语言。无账户、无广告、无遥测；Chrome 对 PLaMo 覆盖之外的 11 个目标语言回退到 Chrome 内置翻译器。
+非官方的 Chrome 与 Firefox 扩展，默认引擎为 PLaMo 3 Translate，通过固定版本的 wllama 构建运行在 WebGPU 或 CPU 上，翻译全程在设备端完成。功能覆盖整页与选区翻译、输入框实时改写、布局保持式 PDF 阅读器、扫描件与图片的端侧 OCR（PP-OCRv6）、YouTube/X 视频字幕覆盖翻译、全局与分站术语表（CSV 导入导出）以及 Easy Japanese 目标。模型从 Hugging Face 下载并以 SHA-256 校验，无账号、无遥测；Chrome 上另有 11 个目标语言由 Chrome 内置翻译器处理。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- PLaMo 3 Translate 支持 53 种语言双向翻译，全程设备端运行且可离线
-- PDF 翻译保留栏位、表格与图注版式，扫描页用设备端 PP-OCRv6 识别
-- 全局与按站点术语表，单表最多 5,000 词条，可 CSV 导入导出
-- 实验性支持指向本地 OpenAI 兼容服务器（mlx_lm.server/LM Studio 等）
+- PLaMo 3 Translate 支持 53 种语言双向翻译，默认 0.8B 模型约 546 MB
+- 布局保持式 PDF 翻译，扫描页用端侧 PP-OCRv6 识别
+- 端侧运行：无账号、无广告、无遥测，模型下载后可离线使用
+- 实验性支持指向本机 OpenAI 兼容服务器（mlx_lm.server/LM Studio/llama-server 类）
 
 ## 适用场景
 
-- 在浏览器里整页翻译外文网页而不把文本发送到服务器
-- 翻译英文论文 PDF 并保留双栏与表格版式
-- 翻译 YouTube/X 视频字幕并叠加显示
-- 撰写邮件或文本框内容时实时替换为译文
+- 在浏览器里整页翻译网页并保留排版
+- 把英日文论文 PDF 逐页翻译成日文/英文
+- 看 YouTube 或 X 视频时实时翻译字幕
+- 写邮件时对草稿做本地改写，文本不出设备
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+ · 领域:浏览器工具/机器翻译
 
 ## 证据(README 行号)
 
 > L16: Sakutto is an unofficial Chrome and Firefox extension that translates web pages, PDFs (including scans), images, vi
+> L24: - **Local-first by default.** Page text, selections, your glossary, and translations stay on your device. There is 
 > L113: No. WebGPU is recommended for speed, and Sakutto uses it when the browser and GPU support it. If the GPU does not 
-> L117: The default 0.8B Q4_K_M model is about **546 MB**. The standard OCR detector/recognizer bundle is **22.9 MB**, and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `ae947f699796` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f621da3fe2b1` · [字段定义](../../DATASET.md)*

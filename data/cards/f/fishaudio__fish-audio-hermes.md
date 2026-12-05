@@ -2,15 +2,15 @@
 
 ⭐ 362 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
 
-**让 Hermes agent 说话与听写的 Fish Audio 官方语音插件**
+**为 Hermes agent 接入 Fish Audio 语音合成与语音识别的插件**
 
-Fish Audio 官方维护的 Hermes Agent 插件，为 Hermes CLI、消息应用与 Desktop 用户提供语音能力：支持 80+ 语言的表达式 TTS（情绪/语气标签、多说话人对话、自定义发音）、语音克隆与语音设计、语音库检索、实时听写与带说话人/时间戳/SRT 字幕的转写。通过 `hermes plugins install` 安装，需 Fish Audio API key，合成与转写按量计费；提供斜杠命令、脚本化 CLI 与 agent 工具集（fish_audio）。
+Fish Audio 官方维护的 Hermes Agent 插件，让 agent 具备语音输出与语音输入能力：支持 Fish Audio S3/S2/Drama 3 模型的情感与停顿标签合成、80+ 语言、流式语音回复、社区语音库检索、短样本克隆与文字描述设计语音、语音笔记与实时听写转录（含说话人、时间戳、SRT 字幕）。提供 /fish 系列聊天命令、hermes fish CLI 脚本命令与 fish_audio 工具集；合成、转录、克隆按量计费，需 Fish Audio API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Fish Audio 官方维护的 Hermes Agent 插件，为 Hermes CLI、消息应用�
 
 ## 能力要点
 
-- 表达式 TTS：情绪/语气标签、多说话人、drama-3 词级指令与自定义发音词典
-- 语音克隆与语音设计，删除等操作经 Hermes 审批门
-- 语音转写支持说话人分离、时间戳与 SRT 字幕；听写为实时逐词字幕
-- 斜杠命令与脚本化 CLI（--json、--out），流式语音回复
+- 通过 hermes plugins install 安装，一条命令启用插件与 Python 依赖
+- S3/S2 模型支持情感与停顿标签，80+ 语言合成与流式语音输出
+- 短样本语音克隆与文字描述设计语音，克隆删除经 Hermes 审批门
+- fish_transcribe 输出说话人、时间戳与 SRT 字幕，支持实时听写
 
 ## 适用场景
 
-- 给 Hermes agent 加上语音回复与朗读能力
-- 在聊天中让 agent 设计或克隆声音并试听
-- 转写会议音频并生成带说话人与字幕的文稿
-- 定时生成语音晨报（配合 Hermes cron）
+- 让 Hermes agent 用可配置语音朗读回复和语音笔记
+- 在聊天中搜索并切换社区语音或克隆自己的声音
+- 对会议音频转录并生成带说话人的 SRT 字幕
+- 用 cron 定时生成语音晨报简报
 
 ## 场景标签
 
@@ -38,10 +38,9 @@ Fish Audio 官方维护的 Hermes Agent 插件，为 Hermes CLI、消息应用�
 
 ## 证据(README 行号)
 
-> L5: **Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voice design, live dicta
 > L7: The official Fish Audio plugin for Hermes Agent,
-> L63: |**Expressive speech**|Fish Audio S3 and S2 models follow emotion and delivery cues such as `[excited]`, `[whisperi
-> L68: |**Speech-to-text**|Voice notes use `transcribe-1-pro`. Live dictation uses native realtime (Preview) for word-by-w
+> L8: maintained by Fish Audio. It works in the Hermes CLI, every messaging app Hermes supports and the Desktop app.
+> L56: at the prompt or pass `--yes`. Once Fish Audio is the provider, voice replies,
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4f25d096b9d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b38c556aac61` · [字段定义](../../DATASET.md)*

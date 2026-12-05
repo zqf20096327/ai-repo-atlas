@@ -2,15 +2,15 @@
 
 ⭐ 480 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Dodaios/Dodaios) · [官网](https://dodaios.ai) · 个人维护 · 中文 README
 
-**本地桌面 AI 助手工作区：语音指挥多个编码代理并行工作**
+**本地开源桌面助手：统一调度多个编码 agent 与模型**
 
-开源桌面应用，将 9 个编码代理（Claude Code、Codex 等）、工具与文档集成在同一工作区内，用户通过语音或文字向一个助手下达目标，助手撰写任务简报、在隔离 Git worktree 中并行运行代理并核对每条指令的执行结果。核心机制包括：不可编辑的 judge 内核基于用户历史工作测量自身改动（自称不训练模型）、自建课程发现重复任务、技能库沉淀技能与例程。数据与内存以文件形式留在本地计算机，支持 Windows/macOS/Linux，Apache 2.0 许可，无账号与付费层。
+面向每天使用多个 AI 编码工具的用户，把聊天、语音、文档与各编码 agent 收进一个本地工作区：语音或文字请求被转成基于代码库的 brief，在隔离 Git worktree 中并行运行最多四个编码线程，并对 diff 做测试删除、lint 禁用等独立校验后汇报。支持 10 个编码 agent 与 11 类模型提供方，用户自带订阅或 API key 登录，本地不售卖模型访问。附带可编辑文档/幻灯片节点、内置浏览器、48 个插件与 MCP 接入，以及基于固定 judge kernel 的自我调优机制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 为 9 个编码代理撰写简报并并行运行，本地或经 SSH，2-8 个代理成组协作
-- 对每条代理指令输出判定：运行结果、是否削弱检查项、改动是否落地
-- 自改进由不可编辑的 judge 内核把关：24 项提议中否决 20 项，附离线基准可复现
-- 唤醒词语音与任意应用听写（可本地无 API key）、48 插件、任意 MCP 服务器、文档/幻灯/白板
+- 最多四条编码线程并行运行于隔离 Git worktree
+- 对编码 agent 产出做 diff 校验并检查 GitHub CI 后给出裁定
+- 唤醒词与听写可在本地运行、无需 API key
+- 基于固定 judge kernel 的自我调优，带 Stop/Take back/Lock 控制
 
 ## 适用场景
 
-- 在一个桌面应用里同时指挥多个编码代理并查看判定报告
-- 用语音或听写与助手交互，跨设备（手机网页/Telegram/Slack）继续对话
-- 使用已有的订阅和 API key（或本地 Ollama 模型）接入各模型服务
-- 让助手识别重复性工作并生成技能、例程或后台代理以减少重复操作
+- 把分散在各窗口的 AI 编码工具收进一个本地工作区
+- 用语音下达编码任务并自动分配给多个 agent 并行执行
+- 用自有订阅和 key 接入不同厂商模型并随时替换
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  The open-source desktop app with a voice-controlled, self-improving AI agent.
-> L103: |**Directs coding agents**|Writes briefs for **9 coding agents**, runs them side by side locally or over SSH, chec
-> L114: Say or type what you want built. Dodaios writes the brief, starts coding agents in parallel in a built-in Agentic 
+> L53: Dodaios is a locally installed, open-source desktop app (and headless server) for Windows, macOS and Linux. Instead
+> L65: Out of the box it works with **10 coding agents** (Claude Code, Codex, Cursor CLI, OpenCode, Kimi Code, GLM Coding 
+> L57: Speak the goal — by wake word, live spoken conversation or dictation into any app — or type whenever you prefer (wa
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e368d93f9f45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `da4a44429036` · [字段定义](../../DATASET.md)*

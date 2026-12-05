@@ -2,9 +2,9 @@
 
 ⭐ 295 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR) · [官网](https://datadrivenconstruction.io/) · 组织维护
 
-**面向 AI Agent 的开放多语言工程造价数据库（5.5万+工作项）**
+**面向 AI Agent 的多语言建筑成本数据库：55K+ 分项与语义检索**
 
-由 DataDrivenConstruction 维护的建筑造价数据集：按国家组织的多国造价基准（如俄罗斯 GESN/FER/TER 55,719 条工作项、中国定额、巴西 SINAPI 等），每库提供 parquet/xlsx/csv 格式的 95 列规范数据与 48 个目标市场的重定价版本。内置预计算向量与 Qdrant 语义检索（11 种语言集合）、REST 定价查询 API，并附 4 个 n8n 工作流，支持从文本、照片/PDF、CAD(BIM) 三类输入生成估价。数据 CC BY-NC 4.0，代码 Apache-2.0，另有商业许可。
+按国家组织的建筑工项、构件与资源成本数据库：9 个国家级成本库（含 30 语言/市场版本），55,719 条工项、85 字段结构化模式，提供 parquet/xlsx/csv 格式与预计算向量快照（Qdrant，11 语言集合）。配套 4 个 n8n 工作流，从文本、照片/PDF 或 CAD/BIM 模型输入生成造价估算；另提供免费 REST 检索 API 与多语言代码示例。数据为 CC BY-NC 4.0，代码 Apache-2.0，并另有商业许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 55,719 条工作项、27K+ 资源、覆盖 30 地区的多国造价基准库
-- 预计算向量与 Qdrant 语义检索（11 种语言集合）
-- 4 个 n8n 工作流：文本/照片 PDF/CAD(BIM) 输入生成估价
-- 配 196 个 DDC Skills 供 AI Agent 直接调用
+- 55,719 条工项、85 字段结构化模式，9 个国家成本库与 48 个目标市场重定价版本
+- 预计算 embeddings 与 Qdrant 预建向量快照（11 语言集合），支持语义搜索
+- 4 个 n8n 工作流：文本/照片/PDF/CAD-BIM 输入生成估算
+- 免费 REST 检索 API 与 Python/JavaScript/Rust/R/Shell 示例
 
 ## 适用场景
 
-- 造价师或 AI 机器人按地区查询本地化工程单价
-- 从 Telegram 文本、现场照片或 Revit/IFC 模型自动生成 BoQ 估价
-- 为建筑 AI 应用提供结构化多语言造价语料与语义检索
+- 用 Telegram 机器人从工地照片或文字描述生成造价估算
+- 从 Revit/IFC/DWG 模型导出做 4D/5D 造价分解
+- 在 AI 编码助手中用自然语言查询工项单价与材料成本
+- 为造价应用接入现成的多国价格数据库
 
 ## 场景标签
 
-`语义搜索` `数据分析` · 领域:效率与自动化
+`工作流自动化` `语义搜索` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: DDC CWICR - Construction Work Items, Components & Resources
-> L152: The repository is organised by source country. Each top-level folder is one
 > L157: |`CIS-Russia-GESN-FER-TER/`|CIS base, 30 language and market editions, 55,719 work items|GESN / FER / TER|
+> L240: DDC CWICR is not just a database - it's **ready-to-use fuel for AI-powered applications**. Whether you're building
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `aed0d776b569` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c9e4d7ae8324` · [字段定义](../../DATASET.md)*

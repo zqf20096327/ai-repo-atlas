@@ -1,10 +1,10 @@
 # wzc520pyfm/open-intelligent-ui
 
-⭐ 304 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护
+⭐ 304 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护 · 中文 README
 
-**让模型基于 UI SDK 与 DESIGN.md 直接生成界面的 React/Vue 渲染框架**
+**无组件目录的生成式 UI 库：模型按 UI SDK 与 DESIGN.md 写界面**
 
-提供一套 IUI 标记语言与多框架渲染器：模型流式输出 MDX 风格标记，渲染器将其转为实时界面，行为由 UI SDK 的 55 个入口组件提供，外观由 DESIGN.md 设计令牌驱动（parseDesign/designToCss 转为 CSS 变量，文案进入系统提示）。提供 buildSystemPrompt、checkMarkup 与 repairMessage 组成的校验与自动修复回路，支持 React/Vue/Svelte/Solid/Web Components 五种渲染目标，npm 包形式分发，并附带面向编码 agent 的 SKILL.md。
+面向前端开发者与 agent 产品构建者的生成式 UI 工具包：模型生成 IUI 标记，渲染器把流式输出转为可交互界面；UI SDK 提供 55 个组件（367 个部件）的行为，模型负责布局、SVG 与 CSS 的形态设计。`parseDesign`/`designToCss` 将 DESIGN.md 设计令牌转为 CSS 变量并注入系统提示，切换 DESIGN.md 即切换主题。提供 `checkMarkup`+`repairMessage` 的输出校验与自动修复回路，支持 React/Vue/Svelte/Solid/Web Components 五种渲染器，附脚手架命令。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 模型书写 IUI 标记，渲染器流式生成界面，无需组件目录
-- DESIGN.md 令牌同时驱动 CSS 与系统提示，换文件即换主题
-- checkMarkup + repairMessage 在服务端校验并自动修复回复
-- 同一标记适配 React/Vue/Svelte/Solid/Web Components 五种渲染器
+- 模型生成 IUI 标记，渲染器流式转为交互界面，无预建组件目录
+- UI SDK 提供 55 个组件行为，DESIGN.md 令牌同时驱动渲染器与系统提示
+- checkMarkup/repairMessage 服务端校验并自动修复模型输出
+- 同一标记五种框架渲染器：React/Vue/Svelte/Solid/Web Components
 
 ## 适用场景
 
-- 让 LLM 应用在对话中动态生成带状态与工具调用的界面
-- 为 agent 产品搭建模型输出 UI 的渲染与校验管线
-- 在多个前端框架中复用同一套模型生成的界面标记
+- 为 agent 应用生成可交互的数据面板与工作台界面
+- 在自己的产品中接入模型驱动的动态 UI 渲染
+- 通过 DESIGN.md 让模型按指定设计系统产出界面
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:前端/LLM 应用开发工具
 
 ## 证据(README 行号)
 
 > L9: The model writes MDX-like markup; the renderer turns that stream into a live interface. UI SDK gives the behavior of
-> L22: This project separates the two. UI SDK supplies behavior only, and the model decides the shape with layout, SVG and
+> L76: Scaffold a Vite + React app that already has the prompt, stream, checker and repair loop:
 > L100: There is a renderer for each framework UI SDK supports. Each takes the same props, and each is installed with the 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `738ba4b42b9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1a0e1b140c7f` · [字段定义](../../DATASET.md)*

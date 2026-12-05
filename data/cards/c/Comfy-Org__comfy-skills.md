@@ -2,9 +2,9 @@
 
 ⭐ 280 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Comfy-Org/comfy-skills) · 组织维护
 
-**让 AI 编码代理调用 Comfy Cloud 生成图像/视频/音频/3D 的技能插件**
+**为 AI 编码 agent 提供生成图像/视频/音频/3D 的技能与 MCP 连接**
 
-为 AI 编码代理提供 Comfy Cloud 技能与 MCP 连接的仓库：comfy-cloud 插件托管 MCP 服务器并捆绑 12 个 Agent Skills（图像、视频、语音克隆、3D、模型/节点/模板搜索等），可通过斜杠命令或自然语言在 Claude chat、Cowork、Claude Code 三端加载；comfy-sdk 插件仅提供在 Comfy SDK 与 Comfy Router 上构建应用的指导文件，可复制到 Cursor 规则或 AGENTS.md。使用需 OAuth 登录，chat 插件需付费 Claude 计划。
+本仓库是 Comfy 官方维护的 agent 技能与插件合集，含三个 Claude Code 插件：comfy-cloud 通过托管 MCP 服务器生成图像、视频、音频、3D 并搜索模型/节点/模板；comfy-sdk 提供基于 Comfy SDK 与 Router 构建应用的指导文件；comfy-local 经 stdio MCP 驱动用户本地 ComfyUI 安装。安装走 /plugin marketplace 命令；comfy-local 依赖 uv（uvx）与 comfy-cli，comfy-mcp 按 PyPI 版本区间锁定；旧版 skills/ 平铺布局已被弃用冻结。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- comfy-cloud 插件一步安装 MCP 连接与 Agent Skills，三端共享
-- 12 个技能覆盖图像/视频/音频生成、语音克隆、3D、背景移除、图像放大与目录搜索
-- comfy-sdk 为单文件技能，可复制到 Cursor rules 或 AGENTS.md
-- 编写规则要求技能分层：稳定引导冻结、运行时细节由工具实时发现
+- comfy-cloud 插件捆绑托管 MCP 连接与 Agent Skills，OAuth 登录后可用
+- 12 个技能覆盖图像/视频/音频生成、语音克隆、3D 生成、背景移除、放大与模型/节点/模板搜索
+- comfy-local 通过 uvx 按需启动 comfy-mcp，驱动用户自己的 ComfyUI 安装
+- 编写规范要求技能分层：稳定方法可冻结，具体目录项运行时发现
 
 ## 适用场景
 
-- 在 Claude Code 中用斜杠命令生成或编辑图像、视频、音频
-- 让代理搜索 Comfy 模型、节点与工作流模板
-- 在 Comfy SDK 上构建应用时让代理遵循调用规范
+- 在 Claude Code/Cowork/chat 中用斜杠命令或自然语言生成图像与视频
+- 让 agent 基于本地 ComfyUI 工作流生成内容
+- 参照 SKILL.md 指南开发基于 Comfy SDK 的应用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: Home of **Comfy skills and plugins for AI coding agents**. **`comfy-cloud`** is the Agent Skills and MCP connection 
 > L11: The **`comfy-cloud`** plugin bundles the Comfy Cloud MCP connection **and** Agent Skills in one step. The same plug
+> L46: It launches `comfy-mcp` on demand via `uvx`, so it needs `uv` (for `uvx`) and a `comfy-cli` at or above the minimum
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b44f254200c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6913df62637d` · [字段定义](../../DATASET.md)*

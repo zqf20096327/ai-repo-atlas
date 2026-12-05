@@ -2,9 +2,9 @@
 
 ⭐ 197 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/StarRocks/mcp-server-starrocks) · 组织维护
 
-**官方 StarRocks MCP 服务器：让 AI 助手操作 StarRocks 数据库**
+**连接 AI 助手与 StarRocks 数据库的 MCP 服务器**
 
-StarRocks 官方维护的 Model Context Protocol 服务器，作为 AI 助手与 StarRocks 数据库之间的桥接层。提供 SQL 查询执行（SELECT 与 DDL/DML）、数据库/表结构浏览、系统指标访问（proc:// 资源）、表与库的汇总概览（含列定义、行数、样例数据）以及查询结果生成 Plotly 图表等工具。概览结果支持内存缓存。通过 uv 或 Docker 运行，支持 stdio/SSE/HTTP/Streamable HTTP 传输模式，连接参数经环境变量或连接 URL 配置，可选 Arrow Flight SQL 协议。
+StarRocks 官方 MCP 服务器，在 AI 助手与 StarRocks 集群（FE 服务，MySQL 协议，默认 localhost:9030）之间充当桥梁。提供 SELECT 与 DDL/DML 的 SQL 执行、库表与 schema 探索（starrocks:// 资源）、内部指标访问（proc://）、表/库概览摘要与内存缓存，以及查询结果生成 Plotly 图表。通过环境变量或连接 URL 配置，支持 stdio/SSE/HTTP/Streamable HTTP 四种传输模式，支持 Arrow Flight SQL（ADBC）协议、macOS Keychain 与 systemd 加密凭据存取密码。需 Python 3.11+ 与 uv，可用 Docker 构建运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ StarRocks 官方维护的 Model Context Protocol 服务器，作为 AI 助手与
 
 ## 能力要点
 
-- read_query/write_query 等 SQL 执行工具与 starrocks://、proc:// 资源
-- query_and_plotly_chart 从查询结果直接生成 Plotly 图表
-- 表/库概览内存缓存，可按需绕过
-- 支持 stdio/SSE/HTTP/Streamable HTTP 传输，可选用 Arrow Flight SQL 协议（ADBC）
+- read_query/write_query 直接执行 SQL，含库表与 schema 探索资源
+- query_and_plotly_chart 从查询结果生成 Plotly 图表
+- 表/库概览内存缓存，可配置输出字符上限（默认 20000）
+- 支持 Arrow Flight SQL、macOS Keychain 与 systemd 加密凭据
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端直接查询与分析 StarRocks 数据
-- 通过 AI 助手浏览数据库结构与表统计信息
-- 以对话方式生成查询结果可视化图表
+- 让 Claude 等 MCP 客户端直接查询和探索 StarRocks 数据库
+- 通过对话生成 SQL 并将结果绘制成图表
+- 以只读方式获取表结构与数据概览供 AI 分析
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ StarRocks 官方维护的 Model Context Protocol 服务器，作为 AI 助手与
 
 ## 证据(README 行号)
 
+> L3: # StarRocks Official MCP Server
 > L5: The StarRocks MCP Server acts as a bridge between AI assistants and StarRocks databases. It allows for direct SQL ex
-> L13: - **Direct SQL Execution:** Run `SELECT` queries (`read_query`) and DDL/DML commands (`write_query`).
+> L24: - A reachable **StarRocks** cluster (FE service). By default the server connects to `localhost:9030` over the MySQL
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `6a3c9380bf95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1b6855cbdfb9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ZumingHuang/awesome-ocr-resources
 
-⭐ 447 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 个人维护 · 中文 README
+⭐ 447 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 组织维护 · 中文 README
 
-**OCR 与文档 AI 资源策展清单（论文/模型/数据集/代码）**
+**OCR 与 Document AI 资源策展清单（论文/数据集/模型/代码）**
 
-人工维护的 OCR 与 Document AI 资源聚合清单，收录 371 篇论文、1349 个模型条目、588 个数据集、238 个代码库、315 个 agent 技能与 2 个平台。自动化流程每日发现并验证候选资源，经维护者人工审核后发布；数据以 data/ 下 YAML 文件为唯一事实来源，Markdown 列表自动生成。元数据以 CC0-1.0 发布，维护代码采用 MIT 许可。
+结构化的人工策展 OCR 与 Document AI 资源合集：收录 376 篇论文、1395 个模型、611 个数据集、244 个代码库、318 个 agent 技能与 OCR 平台信息。维护机制为每日自动发现候选并回溯七天，以 Draft PR 提交人工审核后发布；数据以 data/ 下 YAML 文件为源，Markdown 列表由其生成。元数据与编辑内容采用 CC0-1.0，维护代码为 MIT 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 收录论文/模型/数据集/代码/技能/平台六类资源，含计数统计
-- 每日自动化发现与链接健康检查，人工审核后发布
-- YAML 为数据源，Markdown 列表自动生成
+- 覆盖论文、模型、数据集、代码、技能与平台六类资源
+- 每日自动发现候选并经人工 PR 审核发布
+- YAML 数据为源，Markdown 列表自动生成
+- 链接与元数据健康每周审计
 
 ## 适用场景
 
-- 查找 OCR 与文档理解领域的数据集和评测基准
-- 调研 OCR 相关论文与开源代码库
-- 为 OCR 工作流寻找可安装的 agent 技能
+- 查找 OCR 与文档解析方向的论文和数据集
+- 调研可用的 OCR 模型与开源代码库
+- 为 OCR 文档工作流查找可安装的 agent 技能
 
 ## 场景标签
 
-`精选清单` `OCR` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: A structured and human-curated collection of OCR and Document AI resources. Automation discovers and validates candi
-> L13: |Papers|371|Research on OCR, document parsing, layout analysis, and document understanding|
+> L13: |Papers|376|Research on OCR, document parsing, layout analysis, and document understanding|
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `f60f5642e8b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f2a2ce761121` · [字段定义](../../DATASET.md)*

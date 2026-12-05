@@ -2,9 +2,9 @@
 
 ⭐ 257 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
 
-**编码 agent 的跨厂商中间件：统一网关记录每次模型调用与成本**
+**统一网关集中管理多个编码 agent 及其模型调用与成本**
 
-以 Go 编写的本地网关，介于既有编码 agent（Claude Code、Codex、Antigravity、OpenCode 或任意 OpenRouter 模型）与模型厂商之间，记录每轮对话与每次模型调用的内容及成本。支持多 agent 在同一会话中互相问答与复核；Copy 会话在文件夹副本中运行、由用户审阅后 Apply 或 Discard。通过订阅登录或 API key（含 OpenRouter）接入模型，数据保留在本机。需 macOS/Linux 且已安装相应 agent 工具。
+跨厂商的编码 agent 中间件：运行用户已有的 Claude Code、Codex、Antigravity、OpenCode 等工具，位于 agent 与模型厂商之间，记录每次模型调用、发送内容与成本。支持跨厂商 agent 在同一会话中互相提问、派任务与互检工作。提供 Direct/Copy/Sandbox 三种隔离模式，Copy 模式在独立副本中运行 agent、经 Review/Apply 写回原目录。本地运行，会话与密钥保存在本机数据目录。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 统一网关记录每次模型调用的完整请求、回复与成本
-- 多厂商 agent 同会话协作：一方提问、另一方复核并回写会话
-- Copy/Direct/Locked 三种会话模式，Copy 模式写入文件夹副本待审阅
-- 订阅或 API key 双通道接入，代理登录不改动 ~/.claude 等原有配置
+- 记录每次模型调用的完整内容与成本
+- 跨厂商 agent 同会话互问、互检（ask_agent）
+- Direct/Copy/Sandbox 三种隔离模式，Copy 默认经 Review/Apply 写回
+- Claude Code 可经 OpenRouter 换用任意模型
 
 ## 适用场景
 
-- 统一查看多个编码 agent 的模型调用与开销
-- 让 Claude Code 跑在 OpenRouter 提供的任意模型上
-- 让 agent 的改动先进副本，审阅后再应用到工作目录
-- 让不同厂商的 agent 互相检查彼此的答案
+- 集中查看多个编码 agent 的模型调用记录与花费
+- 让 Claude Code 与 Codex 在同一会话互相校验工作
+- 在沙箱副本中运行 agent，审查后再应用到项目目录
 
 ## 场景标签
 
-`多智能体` `LLM 可观测性` `模型网关` · 领域:Agent 开发
+`LLM 可观测性` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: AgentBus sits between your coding agents and every model vendor. It runs the agents you already
-> L18: - **You see every model call**, and what it cost: exactly what each model was sent, piece by piece,
+> L13: AgentBus runs the coding agents you already have: Claude Code, Codex, Antigravity, OpenCode or any
+> L14: OpenRouter model. It sits between them and the model vendors, and it records every step.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `80127b7ded5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c3b359039eaa` · [字段定义](../../DATASET.md)*

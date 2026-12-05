@@ -2,9 +2,9 @@
 
 ⭐ 221 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
 
-**ibl.ai 平台的 vibe coding 技能包：快速搭建 AI 应用**
+**ibl.ai 平台的 vibe coding 工具包：快速搭建带 AI 的应用**
 
-面向在 ibl.ai 托管平台上构建应用的工具集：通过 npx 安装技能到 Claude Code、Codex、Cursor 等编码代理，脚手架生成含 SSO 登录、AI 聊天、用户/管理员、自定义数据、记忆、分析、计费的 Next.js 应用。技能分 iblai-vibe-*（UI 组件）与 iblai-api-*（REST 无头）两族，覆盖 start/agents/users/organizations/billing/monetization/analytics/content/ship/security 十个目录。默认连接托管环境，本地自托管平台代码需另行联系获取许可。
+面向使用 Claude Code、OpenAI Codex、Cursor 等 coding agent 的开发者：通过 npx 安装一组技能后，由 Spec Kit 从需求描述生成规格与任务，脚手架产出基于 Next.js、TypeScript、Tailwind 的应用，内置 ibl.ai SSO 登录、AI 聊天、用户与组织管理、记忆、分析、计费，依托托管于 iblai.app 的后端；本地或自托管完整平台代码需联系获取许可。技能分 iblai-vibe-*（UI 组件）与 iblai-api-*（REST 无头）两族，并提供部署与跨平台构建命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- npx 一条命令安装技能到多种编码代理（Claude Code/Codex/Cursor/Copilot）
-- 两族技能：iblai-vibe-* 挂载 UI 组件，iblai-api-* 经 REST 无头调用
-- vibe-starter 脚手架开箱提供登录、聊天、管理区、记忆、分析、计费
-- 部署命令生成 URL，并可构建 macOS/Windows/iOS/Android 原生应用
+- npx skills add 一条命令为 Claude Code/Codex/Cursor 等 agent 安装全部技能
+- Spec Kit 从自然语言描述生成规格、计划与任务，经批准后生成代码
+- iblai-vibe-*/iblai-api-* 两族技能：UI 组件与 REST 无头调用对应
+- Vitest + Playwright 测试、部署与 macOS/Windows/iOS/Android 构建技能
 
 ## 适用场景
 
-- 在 ibl.ai 平台上从零生成一个带登录与 AI 聊天的 Next.js 应用
-- 给已有应用按需添加用户资料、记忆、分析、计费等模块技能
-- 为脚本或 CI 任务用 REST 技能无头调用平台功能
+- 从需求描述快速搭建带 AI 聊天与用户体系的 Next.js 应用
+- 在既有应用中添加 ibl.ai 的记忆、分析或计费功能
+- 将同一应用构建为桌面与移动多平台版本
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 ## 证据(README 行号)
 
 > L5: Ship AI-powered apps fast — and run the platform behind them. Backend included.
-> L27: **1. Install the skills** in the agent you already use.
-> L30: npx skills add iblai/base --all        # Claude Code, OpenAI Codex, Cursor, OpenCode, Copilot …
-> L89: Two families in one install: **🖥️ `iblai-vibe-*`** mounts a visual component in
+> L37: **1. Install the skills** in the agent you already use.
+> L40: npx skills add iblai/base --all        # Claude Code, OpenAI Codex, Cursor, OpenCode, Copilot …
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ed823bb3ea43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f4915d27407f` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 338 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nicosuave/memex) · 个人维护
 
-**检索并续接本地 AI 编码代理会话历史的索引工具**
+**给多工具 Agent 会话历史建索引的本地搜索与恢复工具**
 
-Memex 对本机多个编码代理工具（Claude Code、Codex、Cursor、OpenCode 等）保存的会话记录建立索引，提供 BM25 关键词检索，可选本地嵌入实现语义与混合搜索；支持读取原始转录、在原工具中续接会话、搜索已保存的 Claude/Codex 记忆文件、经 SSH 跨机器查询、从本地日志重建 token 用量。默认关闭嵌入、推理文本与用量跟踪；提供 CLI、TUI、Web UI、macOS/Qt 桌面应用、MCP server 与 agent skill 等多种接口。续接与导入依赖目标工具本身已安装且数据仍在。
+对 Claude Code、Codex、Cursor、OpenCode 等十多个编码 Agent 的本地会话记录建立索引，提供 CLI、TUI、Web UI、macOS 原生应用与 Qt 桌面应用等多入口，支持关键词检索（BM25）、可选本地嵌入的语义/混合搜索、读取原始 transcript、按引擎命令恢复原会话、跨机器 SSH 查询与本地日志的 token 用量统计；另提供 MCP server 与搜索 skill 供 Agent 调用，及实验性的会话跨工具导入。嵌入与 token 统计默认关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ Memex 对本机多个编码代理工具（Claude Code、Codex、Cursor、OpenCod
 
 ## 能力要点
 
-- 索引 18 种代理工具的本地会话记录，BM25 检索 + 可选本地嵌入混合搜索
-- 读取转录、按引擎命令在原工具中续接会话（resume）
-- MCP server 与可安装的 search skill，让代理检索自身历史
-- memex dream 生成带引用的跨代理历史摘要；SSH 跨机查询与 token 用量统计
+- BM25 关键词检索，可选本地嵌入实现语义/混合搜索
+- 支持按各引擎命令恢复原始会话与实验性跨工具导入
+- MCP server 与搜索 skill 让 Agent 具备带出处的历史回溯
+- 跨机器 SSH 查询与本地日志重建的 token 用量统计
 
 ## 适用场景
 
-- 找回之前让编码代理做过的某项工作并续接该会话
-- 通过 MCP 给代理提供检索历史转录的工具
-- 统计各代理工具的 token 用量与费用估算
-- 在多台机器间检索各自的代理会话记录
+- 找回之前在 Claude Code 或 Codex 里做过的调试工作并恢复会话
+- 让 Agent 通过 MCP 检索历史决策记录作为上下文
+- 统计各编码 Agent 的 token 用量与成本估算
+- 跨多台机器集中检索本地 Agent 会话
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Search, browse, and revisit your local agent history. Memex indexes conversations
-> L124: |MCP server|Give agents structured search and transcript retrieval tools|
+> L7: Keyword search uses BM25. Optional local embeddings add semantic and hybrid search.
+> L126: |Qt app|Native desktop browsing, lexical search, and conversation reading|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6a62bb7c3527` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `52a99ca4a128` · [字段定义](../../DATASET.md)*

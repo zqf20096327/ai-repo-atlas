@@ -2,9 +2,9 @@
 
 ⭐ 280 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hasso5703/alzeo) · [官网](https://alzeo.ai) · 个人维护
 
-**一条命令把 DGX Spark/GB10 机器装成本地私有 AI 服务器**
+**一条命令把 DGX Spark/GB10 装成私有 AI 服务器**
 
-开源安装器，通过 curl 一行命令或 clone 后运行 install.sh，在 NVIDIA DGX Spark 或其他 GB10 机器（ASUS、Dell、HP、Lenovo、MSI 等）上安装自启动的服务栈：15 条按统一内存池轮流加载的模型 lane，提供 OpenAI 与 Anthropic 兼容 API 和浏览器 Cockpit（笔记本/手机访问）。模型以 digest/revision 固定并在安装结束前验证。限制：面向 GB10 硬件，内存池耗尽会冻结系统需断电重启，README 未提供安装包以外的其他平台支持。
+面向 NVIDIA DGX Spark 及各厂 GB10 主机的开源安装器：一条 curl 命令装好带内存管理的推理服务栈（SGLang/vLLM 引擎）、OpenAI 与 Anthropic 兼容 API、浏览器驾驶舱（cockpit）与本地 coding agent 接线（opencode）。核心机制是统一内存池中的十六个可切换"模型泳道"：镜像按 digest 钉住、服务泳道安装前自证、Load 按钮在笔记本或手机上换道；并给出各模型实测吞吐与基准方法。README 另有型号对比数据与外部引用列表。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一条命令安装全部服务栈并支持同一命令更新
-- 15 条模型 lane 共享 128 GB 统一内存池轮流加载
-- 提供 OpenAI 与 Anthropic 兼容 API
-- 本地 Cockpit 从浏览器管理内存占用与 lane 切换
+- 一条命令安装并更新全套服务栈，含浏览器 cockpit
+- OpenAI 与 Anthropic 兼容 API，opencode 接本地模型
+- 统一内存池泳道机制：按 digest 钉版本、安装前自证、一键 Load 换道
+- 多模态泳道：文本、图像生成（Qwen-Image 2.1）、视频生成（MiniMax-H3）、ASR/TTS
 
 ## 适用场景
 
-- 把 DGX Spark/GX10 机器配置成不外发数据的私有 AI 服务器
-- 本地跑文本生成、图像生成、视频生成与语音识别
-- 在笔记本和手机上管理本地模型的加载与切换
+- 把 DGX Spark/GB10 盒子一键变成不出网关的私有模型服务器
+- 在一台 128 GB 统一内存机器上轮流跑多个大模型泳道
+- 让 Claude Code、Copilot、Cursor 等客户端指向本地模型
+- 从手机或笔记本浏览器管理盒子上的模型加载与显存占用
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音识别` `推理引擎` · 领域:内容生成
+`推理引擎` `图像生成` `视频生成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L1: # Alzeo: one command turns a DGX Spark into a private AI server
-> L36: **Why this rather than a recipe.** A recipe starts one model. On a Spark the hard part comes
-> L44: - **One pool, lanes that take turns.** The cockpit shows what holds the memory and loads a lane
+> L58: - **Clients that work out of the box.** OpenAI- and Anthropic-compatible APIs, opencode wired to
+> L98: One command installs a boot-persistent, hardened serving stack on a single DGX Spark,
+> L109: built at its first Load from the cockpit (`--all-weights` builds and proves them all at install). One cockpit driv
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `6a617cc5dca4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ca2f0712f0aa` · [字段定义](../../DATASET.md)*

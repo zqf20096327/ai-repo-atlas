@@ -2,9 +2,9 @@
 
 ⭐ 243 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
 
-**可部署的模型网关：为 agent 工作负载提供可审计的路由**
+**本地部署的 LLM 网关：为 agent 工作负载提供可审计的模型路由**
 
-用 Rust 编写的本地模型网关，在 agent 与模型提供方之间做路由：暴露 OpenAI 兼容 API 与 Anthropic Messages 协议并支持跨协议路由，agent 将 base URL 指向本地实例后可用 `bitrouter/auto` 选择器自动选模型。路由策略保存在用户自有的文件中，策略变更需操作者显式发布才生效；路由按配置的 provider 优先级排序并支持失败回退。通过 cargo 从源码安装，提供 `bitrouter` 服务与可选的 `bro` 本地 harness 两个包，另提供托管云版本与 BYOK 模式。
+用 Rust 编写的可部署模型网关，运行在本地并暴露 OpenAI 兼容 API，agent 将 base URL 指向本地实例后用 `bitrouter/auto` 选择器按策略路由到多个模型。路由策略存放在用户自有文件中，可检查、可 diff，需操作者显式发布才生效；支持跨协议路由（OpenAI 与 Anthropic 消息格式）、通过 `bitrouter mcp` 配置上游 MCP 服务器，以及安装 BRO 本地代理执行任务与 ACP 适配。提供 cargo 源码安装与各平台安装包，另有 BitRouter Cloud 托管服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地运行、暴露 OpenAI 兼容 API（默认 127.0.0.1:4356）
-- 路由策略以自有文件保存，可 diff、需显式发布
-- 支持 OpenAI Chat/Responses 与 Anthropic Messages 的跨协议路由
-- 通过 `bitrouter mcp` 配置上游 MCP 服务器工具
+- OpenAI 兼容 API，`bitrouter/auto` 自动路由选择器
+- 路由策略存于本地文件，可 diff、显式发布才生效
+- 跨协议路由：OpenAI Chat/Responses 与 Anthropic Messages
+- BYOK 或 BitRouter Cloud 免 key，支持订阅登录（Claude Pro/Max、Copilot、Codex）
 
 ## 适用场景
 
-- 给编码 agent 接入一个可控制路由策略的本地网关
-- 在多个模型间动态路由以降低 API 成本
-- 用 BRO 在本地以无头方式运行任务并委托 agent
+- 为 coding agent 配置按成本/优先级路由的模型网关
+- 在多提供商之间为模型请求做回退与故障重试
+- 通过本地文件策略审计和控制 agent 的模型选择
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L13: **A deployable model gateway with inspectable routing policies.**
-> L61: - **Model APIs** — OpenAI Chat Completions and Responses, and Anthropic Messages, with cross-protocol routing. Mete
+> L30: BitRouter runs locally and exposes an OpenAI-compatible API, so existing agents and tools can switch over with mini
+> L44: One Rust router sits between your agents and every model provider. Extend it
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `64c366b9c135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ff73320e2107` · [字段定义](../../DATASET.md)*

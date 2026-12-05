@@ -2,9 +2,9 @@
 
 ⭐ 212 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
 
-**面向开发者的 LLM 多供应商统一 API 网关**
+**统一多个 LLM 提供商的 OpenAI 兼容 API 网关**
 
-Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、DeepSeek 等多家 LLM 供应商收拢到单一 OpenAI 兼容端点之后，按 model 前缀或查询参数推断路由。支持函数调用、流式输出、视觉多模态、MCP 工具聚合与 A2A 中继，提供 OPA/Rego 守护策略、OIDC 认证、OpenTelemetry 指标。部署形态覆盖 Docker/Compose 与 Kubernetes（含 Operator 与 HPA），压缩后约 10MB，Apache 2.0、自托管、零数据收集。
+用 Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、llama.cpp、DeepSeek 等多家 LLM 提供商统一在单个 OpenAI 兼容端点之后；按模型名或查询参数推断并路由到对应提供商，支持流式输出、工具调用、MCP 与 A2A 协议、OPA/Rego 守护策略、OIDC 认证与 OpenTelemetry 监控。面向需要通过一个入口接入多家模型的开发者与运维方，可经 Docker Compose 部署，并提供 Kubernetes Operator 与 HPA 水平扩展方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、
 
 ## 能力要点
 
-- 统一 OpenAI 兼容端点接入 18 家 LLM 供应商
-- MCP 服务器聚合与 POST /mcp 服务端点（可选开关）
-- A2A Agent-to-Agent 服务端与注册表
-- OPA/Rego 守护策略、密钥与 PII 检测、OIDC 认证与 OpenTelemetry 指标
+- 单一 OpenAI 兼容端点覆盖 18 家提供商（含 Ollama、llama.cpp 等本地方案）
+- MCP 服务器聚合与 A2A agent 中继端点
+- OPA/Rego 策略、密钥与 PII 检测的请求/响应守护
+- Prometheus 指标与 OTLP 推送，Kubernetes Operator 部署
 
 ## 适用场景
 
-- 为应用提供单一 API 入口同时访问本地与云端多家 LLM
-- 在网关层统一做鉴权、限流策略与 PII 检测
-- 在 Kubernetes 上水平扩展 LLM 代理服务
-- 聚合多个 MCP 服务器的工具供 LLM 调用
+- 用统一 API 接入多家云端与本地 LLM 提供商
+- 为团队部署带认证与守护策略的模型网关
+- 通过 MCP 端点为客户端聚合多个 MCP 服务器的工具
+- 以 Kubernetes Operator 方式横向扩展模型访问层
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、
 ## 证据(README 行号)
 
 > L27: The Inference Gateway is a proxy server designed to facilitate access to various
+> L5:  An open-source, cloud-native, high-performance gateway unifying multiple LLM providers behind one OpenAI-compatible
 > L39: |🔀 **Unified API**|One OpenAI-compatible endpoint for OpenAI, Anthropic, Groq, Cohere, Ollama, Ollama Cloud, llama.
-> L48: |☸️ **Kubernetes Ready**|Deploy with the Inference Gateway Operator and scale horizontally with HPA|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2d1d5c3878c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `aa47419ba4a9` · [字段定义](../../DATASET.md)*

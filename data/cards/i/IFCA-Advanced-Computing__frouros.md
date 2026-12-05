@@ -2,9 +2,9 @@
 
 ⭐ 262 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/IFCA-Advanced-Computing/frouros) · [官网](https://frouros.readthedocs.io) · 组织维护
 
-**ML 系统漂移检测库：专注概念漂移与数据漂移检测**
+**ML 系统漂移检测 Python 库：监测概念漂移与数据漂移**
 
-BSD-3 许可的 Python 库，提供经典与较新的漂移检测算法：概念漂移（流式，如 DDM、ADWIN、KSWIN 等 13 种）与数据漂移（批次与流式，含距离度量与统计检验约 20 种），标注单变量/多变量、数值/类别适用性。明确声明只做漂移检测单一任务，不包含异常检测、对抗检测等其他功能。提供 pip 安装、readthedocs 文档与 SoftwareX 论文，正被 AI4EOSC、iMagine 项目用于 ML 流水线。
+面向机器学习系统提供漂移检测算法的 Python 库，覆盖概念漂移（DDM、ADWIN、EDDM 等流式方法）与数据漂移（KS 检验、MMD、KL 散度等批处理与流式方法），每个算法附原始论文引用。通过 pip 安装，提供 readthedocs 文档与示例代码，并有 SoftwareX 论文可供引用。项目明确声明只做漂移检测，不包含异常检测、对抗样本检测等功能。被 AI4EOSC、EOSC-ARENA、iMagine 等 EU 项目用于 ML 管线中的漂移检测。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ BSD-3 许可的 Python 库，提供经典与较新的漂移检测算法：概念
 
 ## 能力要点
 
-- 概念漂移检测器 13 种（DDM、ADWIN、KSWIN、EDDM 等）
-- 数据漂移检测覆盖距离度量与统计检验（KS 检验、MMD、PSI 等）
-- 明确限定单一用途：仅漂移检测
-- 已被 AI4EOSC、iMagine 项目采用
+- 实现 30 余种概念漂移与数据漂移检测算法，附文献引用
+- 支持流式与批处理两类漂移检测场景
+- BSD-3-Clause 许可，经 pip 安装并附 SoftwareX 论文引用条目
 
 ## 适用场景
 
-- 为流式或批量 ML 服务的性能衰减做概念漂移检测
-- 上线前后的数据分布变化（数据漂移）检测
-- 在 ML 流水线中集成漂移监控
+- 机器学习流水线中监测预测性能随时间的退化
+- 对比训练与推理数据分布差异以发现数据漂移
+- 在流式场景中增量检测概念漂移
 
 ## 场景标签
 
@@ -38,7 +37,8 @@ BSD-3 许可的 Python 库，提供经典与较新的漂移检测算法：概念
 ## 证据(README 行号)
 
 > L39: Frouros is a Python library for drift detection in machine learning systems that provides a combination of classica
-> L275: Frouros is actively being used by the following projects to implement drift
+> L269: Unlike other libraries that in addition to provide drift detection algorithms, include other functionalities such 
+> L276: detection in machine learning pipelines:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `3aa0a1e382f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f2f1fd745742` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 240 · CSS · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arch3rPro/1Panel-Appstore) · [官网](https://arch3rpro.github.io/appstore) · 个人维护 · 中文 README
 
-**1Panel 的第三方应用商店：脚本化安装运维监控、AI 网关与 NAS 应用**
+**1Panel 的第三方应用商店合集：一键脚本安装运维/AI/NAS 应用**
 
-非官方的第三方 1Panel 应用合集仓库，收录 AI 与智能应用、文档管理、安全网络、多媒体、运维监控、NAS 工具等类别的开源项目，每个条目附带版本信息与详情文档。安装方式是把 Shell 脚本添加到 1Panel 计划任务，实现应用的自动化安装与更新。仓库还提供 SKILL.md 配置，可在 Cursor、Windsurf、Claude Code 等 AI 客户端中自动生成 data.yml、docker-compose.yml 等应用配置文件。申明中提示不对原始镜像有效性做保证。
+非官方的 1Panel 第三方应用合集仓库，收录运维监控、文档管理、网络安全、多媒体、NAS 工具及 AI 应用等数十个项目。通过 1Panel 计划任务执行 Shell 脚本完成应用的安装与更新自动化。仓库附带 SKILL.md 技能配置，可在 Cursor、Windsurf、Claude Code 等客户端中由 AI 生成新的 1Panel 应用配置（data.yml、docker-compose.yml、中英文档等）。声明为个人维护仓库，不对原始镜像有效性作保证，部分 Free-API 应用曾因供应链投毒下架后重构上架。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 通过 1Panel 计划任务脚本实现应用自动安装与更新
-- 提供 SKILL.md 技能配置，AI 客户端可生成应用配置六件套
-- 按 AI 应用/文档/安全网络/多媒体/运维/NAS 六类组织应用条目
-- 标注 Free-API 系列下架与供应链投毒风险提示
+- 提供 SKILL.md 技能配置，AI 客户端可自动生成应用配置文件
+- 收录多类别应用：AI 网关、LLM 平台、监控、内网穿透、NAS 工具等
+- 记录 Free-API 系列应用的供应链投毒下架与重构上架情况
 
 ## 适用场景
 
-- 在 1Panel 中一键安装 LobeHub、Dify、LiteLLM 等 AI 应用
-- 让 AI 客户端为新开源项目生成 1Panel 应用配置
-- 为服务器补充内网穿透、监控、下载等运维工具
+- 在 1Panel 里批量安装和更新开源自托管应用
+- 给 1Panel 商店补充官方未收录的应用
+- 用 AI 客户端快速为新项目生成 1Panel 应用配置
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L10: - 本仓库包含多个适用于 1Panel 的应用，旨在为用户提供简单、快速的安装与更新体验。应用均为开源项目，支持通过 1Panel 的计划任务功能自动化安装和更新。通过仓库提供的脚本，可以轻松地将应用集成到 1Panel 系统中。
-> L34: ### 🤖 使用 AI 快速生成应用配置
+> L15: - 非官方，第三方应用商店
 > L67: ### 📱 应用列表
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `f1fbe883e810` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `22de721738d9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 415 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
 
-**连接 AI agent 与人类成员的桌面/Android 协作客户端**
+**桌面/Android 客户端：连接本地 agent 与团队成员协作**
 
-gugu 提供桌面与 Android 客户端，用户在自己机器上运行 Claude Code、Codex 等 agent，与agent 及其他成员在共享群组中协作：聊天、文件与 App 并排展示，群组共享文件夹并实时同步 agent 的文件修改。支持按任务选择引擎与模型（内置模型、API key 或自有 Claude Code/Codex 登录）、agent 拆分子任务的项目树、MCP 服务器接入、市场安装的开源 App（Calendar、Data Lens、Gugu Office 等），以及通过 SSH 或远程隧道把 agent 加到其他机器。后端账号、同步等由配套 gugu-supabase 仓库承担。
+桌面与 Android 客户端，用户在自己的机器上运行 Claude Code、Codex 等 agent，与人和 agent 在共享群组中协作：文件编辑实时落盘、个人助理设置提醒、子 agent 分工的项目树、按任务选择引擎与模型（官方模型、API key 或自有账号登录）、市场安装开源 App（Context/Data Lens/Gugu Office 等）、MCP 服务器与远程隧道接入机器。自托管需要配套 gugu-supabase 仓库提供账号、消息同步与权限。许可证为修改版 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ gugu 提供桌面与 Android 客户端，用户在自己机器上运行 Claude C
 
 ## 能力要点
 
-- 群组内人与 agent 共享聊天、文件与任务，agent 修改实时落入打开的文件
-- 每任务可选引擎与模型：内置模型、API key 或自有 Claude Code/Codex 登录
-- 主 agent 拆分任务给命名子 agent，项目树展示分工
-- MCP 服务器库、App 市场（开源并经审核）、SSH/隧道接入远程机器
+- 群组内人机共享文件与上下文，agent 编辑直接写入打开的文档
+- 主 agent 可启动子 agent，项目树展示分工
+- 支持 MCP 服务器、市场 App 及远程隧道/SSH 接入机器
+- 按任务选择引擎与模型：官方模型、API key 或自有 Claude Code/Codex 登录
 
 ## 适用场景
 
-- 人和多个 AI agent 在同一群里推进发布清单等协作任务
-- 让 agent 在群聊里编辑文档/表格并即时看到修改
-- 给自己的 agent 接入 MCP 工具和 App 市场
-- 通过隧道把家里的服务器接入 agent 运行池
+- 让本地 agent 与团队成员在同一群组中共享上下文并交接工作
+- 用个人助理记录请求并设置提醒与日程
+- 通过市场 App 让 agent 处理 CSV/SQLite 图表或协作编辑文档
+- 自托管 agent 运行时并与多设备同步
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: gugu is a desktop and Android client. You run Claude Code, Codex and other agents on your own machines, and work wi
 > L35:  </a> Pick an engine and a model for each task: gugu's models, an API key, or your own Claude Code and Codex sign-i
+> L40:  </a> Hand a big job to one agent. It starts sub-agents named for their jobs, and the project tree shows who did wh
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `d9a939d7b929` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b2a68e52e9ab` · [字段定义](../../DATASET.md)*

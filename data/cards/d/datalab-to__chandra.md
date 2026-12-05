@@ -2,9 +2,9 @@
 
 ⭐ 12,797 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/datalab-to/chandra) · [官网](https://www.datalab.to) · 组织维护
 
-**把图片/PDF 转为结构化 Markdown/HTML/JSON 的 OCR 模型**
+**OCR 模型：将图像与 PDF 转为保留版面的 HTML/Markdown/JSON**
 
-Datalab 开源的 OCR 模型（Chandra OCR 2），将图像与 PDF 转换为带版式信息的 Markdown/HTML/JSON，输出布局块边界框与标签、提取图片与图表并生成说明。支持 90+ 语言、表格、数学公式、手写与表单复选框。提供两种推理方式：本地 HuggingFace 与远程 vLLM 服务器，附带 CLI、Python SDK、交互式 Web 查看器与 AI agent skill 安装。代码 Apache 2.0，模型权重采用修改版 OpenRAIL-M 许可，商业自托管需另行授权。
+由 Datalab 开发的开源 OCR 模型，将图像和 PDF 转换为结构化的 HTML、Markdown 或 JSON 输出，同时保留版面信息，覆盖表格、表单（含复选框）、手写、数学公式与图表的识别，支持 90+ 语言。提供 CLI 与 Python SDK 两种使用方式，推理支持本地 HuggingFace 与远程 vLLM 服务器两种模式，输出包含边界框与标签的版块 chunks 及提取的图片。代码为 Apache 2.0，模型权重采用修改版 OpenRAIL-M 许可（研究/个人/小型创业公司免费，商业自托管需另行授权）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Datalab 开源的 OCR 模型（Chandra OCR 2），将图像与 PDF 转换为带�
 
 ## 能力要点
 
-- 图像/PDF 转 Markdown/HTML/JSON 并保留版式与布局块边界框
-- 支持 90+ 语言、表格、数学、手写与含复选框的表单
+- 图像/PDF 转 Markdown/HTML/JSON，保留版面与边界框信息
+- 支持 90+ 语言、手写、数学公式、表单与复杂表格
 - 两种推理模式：本地 HuggingFace 与远程 vLLM 服务器
-- 提供 CLI、Python SDK、零依赖交互式 Web 查看器
+- 自带交互式 Web 查看器与 AI agent skill
 
 ## 适用场景
 
-- 把扫描件和 PDF 批量转成结构化文本入库
-- 识别包含复杂表格与数学公式的文档
-- 转录手写笔记并保留版面结构
+- 把扫描版 PDF 批量转成结构化 Markdown
+- 识别含表格、公式的学术论文并保留版面
+- 处理多语言手写文档的数字化
+- 为文档解析流程提供本地或 vLLM 部署的 OCR 后端
 
 ## 场景标签
 
-`文档解析` `OCR` · 领域:知识与检索
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L19: Chandra OCR 2 is a state of the art OCR model that converts images and PDFs into structured HTML/Markdown/JSON whil
-> L41: - Convert documents to markdown, html, or json with detailed layout information
 > L47: - Two inference modes: local (HuggingFace) and remote (vLLM server)
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `4d3d11f271e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b619ed998396` · [字段定义](../../DATASET.md)*

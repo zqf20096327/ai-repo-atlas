@@ -2,9 +2,9 @@
 
 ⭐ 318 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
 
-**从终端为任意代码库生成 wiki 文档的 CLI 工具**
+**从命令行或浏览器为任意代码库生成 wiki 文档的工具**
 
-以 Python 包形式分发的代码库文档生成工具：扫描目录树并解析导入图，用 PageRank 排序文件重要性，经 4 次结构化 LLM 调用生成含 Mermaid 架构图与阅读路径的 wiki，支持 Markdown/JSON/HTML 三种导出及 Docsify 静态站点发布。附带 terminal Q&A（行级来源引用）、trace/impact/cycles 等无 LLM 的静态分析命令，结果缓存于 SQLite 以支持增量重扫。面向需要理解陌生代码库的开发者，模型经 litellm 接入 100+ 提供商。
+以 pip 包形式分发的 CLI 工具：对代码库做静态扫描（导入解析、PageRank 排序），调用 LLM 生成结构化 wiki——项目概览、模块文档、Mermaid 架构图、符号索引、测试映射与知识卡片，可导出 Markdown/JSON/HTML 或发布为 docsify 静态站。增量重扫依赖内容键控的 SQLite 缓存跳过未变更模块的 LLM 调用。另提供 repowiki chat 终端问答（带行级来源引用）及纯静态分析命令 trace/impact/cycles/check-imports/graph/diff。依赖 Python 与 SQLite，无需 Docker 或数据库服务器。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 扫描本地仓库生成含架构图与 PageRank 阅读路径的结构化 wiki
-- trace/impact/cycles 等不调用 LLM 的静态导入分析命令
-- 内容哈希 SQLite 缓存，增量重扫跳过未变更模块的 LLM 调用
-- chat 命令的多轮问答，回答附带 file:start-end 行级来源
+- LLM 生成结构化 wiki，支持 Markdown/JSON/HTML 三种导出
+- 增量重扫：SQLite 缓存使未变更模块不重复调用 LLM
+- 纯本地静态分析命令：trace 导入链、impact 影响面、cycles 循环检测、架构边界检查
+- 终端 chat 多轮问答，回答附带 file:start-end 行级来源
 
 ## 适用场景
 
-- 接手陌生开源仓库时生成阅读向导
-- 代码评审前用 diff 命令对变更文件按影响排序
-- 在 CI 中检查循环导入并输出 JSON 报告
-- 将生成的 wiki 发布到 GitHub Pages 供团队查阅
+- 为不熟悉的代码库生成入门 wiki 和阅读路径
+- 提交前按重要性排序查看 diff 涉及的文件
+- 在 CI 中检查循环导入与架构分层规则
+- 发布项目文档站到 GitHub Pages
 
 ## 场景标签
 
- · 领域:开发者工具/代码文档
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
-> L139: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, readin
-> L104: Detects Python, JavaScript, TypeScript, Go, Rust, Java, Kotlin, C/C++, C#, Ruby, PHP, Swift, and 30+ more. Any of 
+> L45: - **Incremental re-runs**: the output directory keeps a `.repowiki-state.json` mapping each page to the inputs that
+> L53: - **Web viewer + terminal chat**: a three-column browser UI, or `repowiki chat .` for grounded Q&A in the terminal.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `ef51cf357370` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `784b54018929` · [字段定义](../../DATASET.md)*

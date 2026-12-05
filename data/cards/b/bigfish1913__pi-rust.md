@@ -2,9 +2,9 @@
 
 ⭐ 355 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**Rust 编写的编码代理运行时与终端 CLI，可嵌入或插件扩展**
+**Rust 编写的 coding-agent 运行时与终端 CLI，供开发者嵌入或直接使用**
 
-以库为先的 Rust 编码代理运行时，附带基于它构建的终端代理。由 11 个可组合 crate 组成，覆盖 provider 适配器、崩溃可恢复的持久化 agent loop、可嵌入 runtime、终端 UI 与稳定的插件 ABI，同一代码可作为内嵌 SDK 或独立 `rpi` 命令运行。项目始于对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重实现，现包含自有插件 ABI。安装覆盖预编译脚本、npm、crates.io、brew/scoop 与源码；模型侧支持 Anthropic 与 OpenAI 兼容网关。
+以库为先的 Rust 编码代理运行时，附带基于它构建的终端代理 rpi。由 11 个 crate 组成，覆盖 provider 适配器、可崩溃恢复的 agent 循环、可嵌入运行时、终端 UI 与稳定插件 ABI，同一实现可作嵌入式 SDK、终端命令或 cdylib 插件使用。会话以 JSONL 持久化并支持崩溃后从最近提交帧恢复；提供 faux 确定性 provider 供离线测试。项目起始于对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重实现，自带 Rust 原生插件 ABI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 11 个单向依赖的 crate，可用作嵌入 SDK、CLI 或插件宿主
-- JSONL 会话持久化，崩溃后从最后提交帧恢复
-- 插件采用稳定 #[repr(C)] ABI 契约
-- 提供无 API key、离线确定性的 faux provider 用于测试与演示
+- 11 个单向依赖的 crate，共享同一实现供 CLI/SDK/插件三种用法
+- JSONL 会话持久化，崩溃后从最近提交帧恢复而非重放
+- faux provider 支持无 API key、无网络的确定性离线运行
+- 提供安装脚本、npm 分发、Homebrew/Scoop 及 Windows PowerShell 安装器，均含 SHA-256 校验
 
 ## 适用场景
 
-- 在终端中运行编码代理读取项目并执行工具
-- 在自己的进程内嵌入 agent loop 构建代理应用
-- 开发可被所有会话加载的工具/provider 插件
-- 对接 OpenAI 兼容网关运行自定义模型
+- 在项目目录中直接运行终端编码代理
+- 在自己的进程中嵌入 agent 循环构建自定义代理
+- 编写 tool/provider 插件扩展所有 rpi 会话
+- 用 OpenAI 兼容网关接入自定义模型
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L17: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
-> L20: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
-> L294: |`rpi-ai`|Provider-agnostic message, streaming and tool-schema types; Anthropic + OpenAI-compatible + `faux` provi
+> L23: rpi began as a Rust reimplementation of the Pi TypeScript SDK
+> L301: |`rpi-ai`|Provider-agnostic message, streaming and tool-schema types; Anthropic + OpenAI-compatible + `faux` provi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `36b74d95c3cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c5f738b85901` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 265 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**面向 MCP 客户端的 CPU 上下文压缩与任务记忆服务**
+**为 MCP 编码助手提供上下文压缩与任务记忆的服务器**
 
-以 MCP server 形式为 Codex、Claude Code、Cursor、TRAE、WorkBuddy 等客户端提供历史压缩与任务记忆：对用户提交的历史做基于词匹配的压缩，保留最新事实值并附来源行，改动的值标记 STATE? 待核；笔记存于本地 ~/.tomc/memory.sqlite3，可单删或全清。不缩小客户端自身正在进行的会话，短历史收益有限。提供 Claude Code 插件、Codex 安装器、通用 MCP 客户端源码安装与 Python API，附离线自测与基准数字及复现命令。
+以 MCP server 形式提供的任务型记忆压缩（TOMC）工具：从用户提供的项目历史与笔记中提取变化的键值事实，按预算压缩后交给助手的当前请求，使变更后的事实（如框架迁移的最终选择）能连同出处一起返回。提供 Claude Code 插件、Codex 安装包、通用 MCP 客户端源码安装与 Python API；笔记本地存于 SQLite，含 tomc doctor/try/erase 等命令。作者注明短历史收益有限、词面匹配可能漏改写表述、部分客户端未经真机验证、论文未公开。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- prepare_context/recall_memory 压缩后保留最新值与来源行，缺失核验标记 STATE?
-- 笔记本地存储于 memory.sqlite3，提供 forget_memory 与 tomc erase-all 清除
-- 提供 Claude Code 插件市场安装、Codex 安装器与任意 MCP 客户端源码路径
-- 提供 make reproduce 离线复现与证据清单，含失败结果
+- prepare_context 将历史压缩为含最新值与出处的消息
+- 本地 SQLite 存储笔记，提供 forget_memory 与 erase-all 清除
+- 提供离线回归题集与 make reproduce 复现路径
+- 默认预算随历史规模从 80% 滑动至 60%，下限 1,024 tokens
 
 ## 适用场景
 
-- 长项目对话中让助手拿到最新决策而不是旧版本
-- 在 Codex 与 Claude Code 之间切换时保留已存笔记
-- 控制发送给模型的请求输入大小
+- 多轮框架迁移后让助手拿到最新决策而非旧版本
+- 在 Codex 与 Claude Code 之间延续保存的任务笔记
+- 长项目历史下降低发送给模型的输入 token
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `388a291680bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7b2dcefd3e5d` · [字段定义](../../DATASET.md)*

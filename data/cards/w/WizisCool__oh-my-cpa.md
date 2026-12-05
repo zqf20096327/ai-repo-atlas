@@ -2,9 +2,9 @@
 
 ⭐ 525 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/WizisCool/oh-my-cpa) · [官网](https://omc.junze.dev) · 个人维护 · 中文 README
 
-**CLIProxyAPI v8+ 的自托管 Web 管理控制台与可观测层**
+**CLIProxyAPI 的自托管 Web 管理控制台：集中 OAuth、路由与用量观测**
 
-面向自托管 CLIProxyAPI v8+ 的 Web 控制台：集中管理 provider、OAuth 账号与可视化路由，提供实时请求记录（延迟/token/成本）、基于 OpenRouter 价格表的计费分析与多种货币显示，并内置对话式 Agent 与 MCP 工作流。安全机制包括 AES-GCM 加密存储、审计日志与写入前配置备份。单二进制（Go 控制面 + 内嵌 React SPA）+ SQLite WAL，支持 Docker Compose、独立二进制或并行于已有 CPA 实例部署，提供桌面与移动端布局。
+面向 CLIProxyAPI v8+ 的自托管 Web 控制台与可观测层，基于 shadcn/ui 构建，提供桌面与移动端布局。集中管理 API 连接、OAuth 账号与可视化路由，提供实时请求记录（延迟/Token/成本）、基于 OpenRouter 价格表的计费分析、配额窗口预热，以及内置 Agent/MCP 操作能力。安全机制包括 AES-GCM 加密、审计日志与写前配置备份。以单个 Go 二进制（内嵌 React SPA + SQLite）分发，Docker Compose 或独立二进制部署，依赖外部 CLIProxyAPI 实例运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 实时请求记录：按模型/provider/key/状态/成本过滤，SSE 流式展示
-- OpenRouter 价格表匹配、渠道倍率与自定义分层的成本分析
-- OAuth 账号状态与配额窗口预热管理
-- 内置对话 Agent 可查询用量并经人工批准操作控制台
+- 实时请求流与逐请求的延迟/Token/成本记录，可按模型/提供方/状态过滤
+- OpenRouter 价格表匹配、渠道乘数与自定义分层的计费分析，支持 11 种货币
+- OAuth 账号配额追踪与配额窗口预热调度
+- 内置对话式 Agent 与 MCP 工作流，操作需人工批准
 
 ## 适用场景
 
-- 统一管理多个 LLM provider 与 OAuth 账号的网关流量
-- 追踪各模型/key 的用量、配额与 30 天成本
-- 通过可视化路由与 Model Playground 调整模型调度
-- 通过 Agent/MCP 以对话方式操作网关控制台
+- 集中管理 CLIProxyAPI 的多个上游 API 连接与 OAuth 账号
+- 追踪 LLM 网关的请求量、费用与各模型 30 天支出
+- 通过可视化路由层级调整模型流量分配
+- 用 Agent 以自然语言查询用量并执行控制台操作
 
 ## 场景标签
 
-`LLM 可观测性` `模型网关` · 领域:Agent 开发
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L30: **Oh My CPA** (OMC) is a self-hosted web console and observability layer for
-> L102: - **Gateway & Routing**: Manage Codex, Claude, Gemini, Meta Muse, xAI, Vertex AI, DeepSeek, and OpenAI-compatible 
+> L109: - **Gateway & Routing**: Manage API connections for Codex, Claude, Gemini, Meta Muse, xAI, Vertex AI, DeepSeek, an
+> L122: - **Single binary**: Embedded SPA + Go control plane, one replica per local SQLite WAL directory.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `12fe30570ed2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f1c3baec3a1c` · [字段定义](../../DATASET.md)*

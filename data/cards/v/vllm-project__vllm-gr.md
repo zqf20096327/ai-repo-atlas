@@ -2,9 +2,9 @@
 
 ⭐ 237 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vllm-project/vllm-gr) · 组织维护 · 中文 README
 
-**vLLM 的生成式推荐模型推理扩展，产出排序物品ID**
+**面向生成式推荐模型的 vLLM 推理服务扩展框架**
 
-vLLM-GR 是 vLLM 的独立扩展，将 vLLM 从自回归文本生成扩展到生成式推荐场景：以用户交互历史（浏览、点击）作为输入，模型生成按似然排序的候选物品 ID（如语义 ID）。工程机制包括整段 beam search 单次提交、BeamAttn 与 KV cache 复用、异步调度、设备端 beam 后处理；同一 gr 配置可复用于离线 Python 推理、OpenAI 兼容 HTTP 服务与实验性 gRPC 服务。目前聚焦推理，候选集打分排序仍在规划中。当前支持 OneRec-1.7B，需从源码安装。
+vLLM 的独立扩展，将生成式推荐模型接入 vLLM 推理引擎。推荐模型根据用户交互历史（浏览、点击等）预测其感兴趣的物品，生成按序列似然排序的候选物品 ID（如语义 ID）。实现机制包括：整条 beam search 单次提交引擎、BeamAttn 与 KV 缓存复用、异步调度、设备端 beam 后处理。同一 gr 配置可复用于离线 Python 推理、OpenAI 兼容 HTTP 服务与实验性 gRPC 服务。目前支持自回归生成式推荐模型的推理，支持 OneRec-1.7B；候选集重排功能在规划中。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ vLLM-GR 是 vLLM 的独立扩展，将 vLLM 从自回归文本生成扩展到生
 
 ## 能力要点
 
-- 整段 beam search 单次提交 EngineCore，一次响应返回排序候选与得分
-- BeamAttn 与 beam KV cache 复用，跨请求前缀缓存跳过重复 prefill
-- 同一 gr 配置复用于离线推理、OpenAI 兼容 HTTP 与实验性 gRPC 服务
-- 复用 vLLM 平台抽象，支持 CUDA GPU 与昇腾 NPU
+- 整条 beam search 一次提交 EngineCore，单次响应返回排序候选与分数
+- BeamAttn 与 KV 缓存复用，结合 vLLM 前缀缓存跳过重复 prefill
+- 同一配置支持离线推理、OpenAI 兼容 HTTP 与实验性 gRPC 服务
+- 复用 vLLM 平台抽象层，支持 CUDA GPU 与 Ascend NPU
 
 ## 适用场景
 
-- 用 OneRec-1.7B 为用户交互历史生成排序候选物品列表
-- 通过 OpenAI 兼容 HTTP 接口在线提供生成式推荐服务
-- 在昇腾 NPU 环境部署生成式推荐模型推理
+- 根据用户交互历史生成排序的候选物品 ID 列表
+- 以 HTTP 服务形式部署生成式推荐模型
+- 在 NVIDIA GPU 或昇腾 NPU 上运行 OneRec-1.7B 推理
 
 ## 场景标签
 
-`推理引擎` `推荐系统` · 领域:学习与行业
+ · 领域:推荐系统/推理框架
 
 ## 证据(README 行号)
 
 > L3:  vLLM-GR brings generative recommendation models to vLLM.
-> L16: large language models that generate text autoregressively. vLLM-GR extends
-> L23: - **Model architectures.** The current implementation focuses on inference
-> L56: - Reuse vLLM's platform abstraction to support CUDA GPUs and Ascend NPUs with
+> L15: vLLM-GR is an independent extension of vLLM
+> L54: - Reuse vLLM's platform abstraction to support CUDA GPUs and Ascend NPUs with
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `347ee2f3bd18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9ae72257f952` · [字段定义](../../DATASET.md)*

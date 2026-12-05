@@ -2,9 +2,9 @@
 
 ⭐ 528 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/mobile-next/mobilewright) · [官网](https://mobilewright.dev) · 组织维护
 
-**移动端自动化测试框架：一套 API 驱动 iOS/Android 真机与模拟器**
+**移动端自动化测试框架：统一 API 驱动 iOS/Android 真机与模拟器**
 
-面向移动应用自动化与端到端测试的框架，提供四种使用路径：扩展 Playwright Test 的测试包、供终端与编码代理调用的 CLI、面向 AI 代理的 MCP 服务器、以及可在脚本中直接调用的 JavaScript/TypeScript 库。支持 iOS 与 Android 的模拟器、仿真器与真机，提供 Playwright 风格的定位器、自动等待、断言重试、截图、WebView 控制与 HTML 报告。前置条件包括 Node.js 22.12+，iOS 需 macOS/Xcode，Android 需 JDK 与 Android SDK；真机 iOS 需签名配置描述文件。
+面向移动端开发者的自动化与 E2E 测试框架，以 Playwright 风格 API 控制真实设备、模拟器与仿真器上的原生及混合应用。提供四种使用形态：扩展 Playwright Test 的测试框架、供编码代理经 shell 调用的 CLI（返回带元素引用的 accessibility 快照）、给 AI 代理提供结构化工具的 MCP 服务器，以及 JavaScript/TypeScript 库。附带代码生成、Inspector、HTML 报告等开发工具。要求 Node.js 22.12+，iOS 需 Xcode、Android 需 JDK 与 Android SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四种入口：Test 测试包、CLI、MCP 服务器、JS/TS 库
-- Playwright 风格 API：链式定位器、自动等待、重试断言
-- MCP 服务器向 AI 代理暴露设备发现、安装、手势、截图等工具
-- 支持混合应用 WebView 的 Playwright 兼容 Page/Locator API
+- 单套 API 覆盖 iOS/Android 真机、模拟器、仿真器自动化
+- Playwright 风格定位器、自动等待与重试断言
+- 提供 CLI 与 MCP 服务器供编码代理控制设备
+- Codegen 录制测试与 HTML 报告
 
 ## 适用场景
 
-- 对 iOS/Android 应用编写可重复运行的端到端测试
-- 让编码代理或 MCP 客户端探索设备流程并生成测试
-- 在真机、模拟器或云设备上批量自动化操作应用
+- 为 iOS/Android 应用编写可重复的端到端测试
+- 让 Claude Code/Cursor 等编码代理探索应用流程并生成测试
+- 在 CI 中运行多设备移动测试并生成报告
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **Mobilewright is a framework for mobile automation and testing.** Control iOS and Android devices, simulators, and 
-> L178: Mobilewright MCP gives AI agents device control through the Model Context Protocol. The `@mobilewright/mcp` packag
-> L246: - **iOS and Android** — automate native and hybrid apps on simulators, emulators, and real devices.
+> L193: Mobilewright MCP gives AI agents device control through the Model Context Protocol. The `@mobilewright/mcp` packag
+> L261: - **iOS and Android** — automate native and hybrid apps on simulators, emulators, and real devices.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `42af2343c01b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `333ca71eedf9` · [字段定义](../../DATASET.md)*

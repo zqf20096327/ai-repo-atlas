@@ -2,15 +2,15 @@
 
 ⭐ 209 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/FonaTech/Project_Chronos) · 个人维护 · 中文 README
 
-**面向 SSD+DRAM 混合推理的存储感知 MoE 训练与推理栈**
+**面向 SSD+DRAM 混合推理的 MoE 训练与运行栈**
 
-Project Chronos 提供一套存储感知的 MoE（混合专家）栈：针对 SSD+DRAM 混合推理场景，将专家权重 IO 提前到 prefill 阶段批量加载，按专家粒度做事件级同步（torch.cuda.Event），并用 lookahead 路由预测未来 token 所需专家、由 Prefetch/驻留策略管理专家页加载与淘汰。v3 内核采用循环深度架构（少量物理层复用多次），支持 MLA+滑窗注意力、自推测解码、int8 KV 缓存，提供 Torch 与 MLX 双后端、chronos tokenizer/serve/monitor 等工具与 Web UI，含六阶段训练流程。以 PyPI 包发布，提供完整文档体系与中英翻译 demo。
+Project Chronos 是一个面向 SSD+DRAM 混合存储环境的 MoE 模型栈，包含训练管线与推理运行时：通过 prefill 阶段批量预加载预测专家、专家级 CUDA Event 同步替代全局同步，缓解解码期从 SSD 加载专家权重导致的停顿。v3 内核采用循环深度结构（物理层复用为虚拟层）与自推测解码，支持 MLA/SWA 混合注意力、int8 KV 缓存、懒加载专家与 LRU 驻留策略，提供 Torch 与 MLX 双后端、chronos serve（Ollama/OpenAI 协议）、Web UI 与 50M en→zh 翻译示例。标注为实验性项目；推测解码在该规模实测不提速，默认关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@ Project Chronos 提供一套存储感知的 MoE（混合专家）栈：针对 SS
 
 ## 能力要点
 
-- Prefill 阶段批量加载预测专家 + 按专家粒度 CUDA Event 同步，消除解码期 SSD IO 停顿
-- 循环深度架构：6 物理层执行 18 虚拟层，支持自推测解码（无需额外参数）
-- Torch 与 MLX 双后端，MLX↔Torch bf16 桥接位精确
-- chronos serve 提供 Ollama/OpenAI 协议服务器，配套 Web UI 与训练监控
+- prefill 阶段预测并批量加载专家，专家级事件同步（M3）
+- 循环深度 MoE 内核与自推测解码（Torch/MLX 双后端共享算法）
+- chronos serve 提供 Ollama/OpenAI 协议服务，Web UI 含分词器与推理页
+- 懒专家加载、ram_budget_mb/max_resident_experts 内存上限与 LRU 驻留策略
 
 ## 适用场景
 
-- 在消费级硬件（SSD+有限显存）上运行超出显存容量的 MoE 模型
-- 从小规模训练 MoE 模型并验证循环深度/推测解码等机制
-- 通过 Ollama/OpenAI 协议对外提供本地模型推理服务
+- 在消费级硬件上用 SSD+DRAM 跑 MoE 模型推理
+- 训练小型 MoE 模型并做循环深度消融实验
+- 通过 Ollama/OpenAI 协议对外提供模型服务
+- 中英翻译等小规模任务的端到端训练示例
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `df47823340cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5b2b50e2ca43` · [字段定义](../../DATASET.md)*

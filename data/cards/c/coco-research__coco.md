@@ -2,9 +2,9 @@
 
 ⭐ 324 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/coco-research/coco) · [官网](https://cocoresearch.org/coco/) · 组织维护
 
-**为 Claude Code/Cursor/Codex 安装专家面板、技能与命令的工具**
+**为 Claude Code 等 AI 编码工具安装 239 技能与专家决策面板**
 
-以 npm 包分发的编码代理增强工具：通过一条命令向用户已有的 AI 编码工具（Claude Code、Cursor、Codex、VS Code 等）安装 493 个专家人格、231 个技能与 389 个斜杠命令。核心机制 /SI-Decide 由编排器按领域匹配度等人格 seating 16-32 人组成评审团，返回一个结论并列出具名异议；阶段状态写入磁盘以便 /clear 后延续。文件与状态留在本地，无遥测。前置要求 git、bash、Node.js 14+、python3。
+Coco 向用户已有的 AI 编码代理（Claude Code、Cursor、Codex、VS Code 等）安装一套技能、斜杠命令与子代理，核心是 /SI-Decide 决策流程：编排器按领域契合度、单元覆盖与观点冲突从 519 个专家人格中选 16-32 人组队，经可选 --debate 轮次后给出单一结论并列名 dissent，每条立场带公开来源引用；阶段状态写入磁盘，/clear 后可继续。安装走 npx 克隆固定 release 标签后运行 install.sh，文件留在本地、无遥测。核心 Apache-2.0，Super Intelligence 部分为专有。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 493 个跨 13 部门的专家人格面板，/SI-Decide 返回结论与具名异议
-- 231 个技能、389 个斜杠命令，一条 npx 命令装进已有编码代理
-- 两阶段路由（embed + keyword 降级回退）选取人格，附带评测数据
-- MCP server 支持任意 MCP 客户端经 stdio 接入
+- 519 个专家人格、13 个部门、239 个技能、389 个命令的目录
+- 两阶段路由（嵌入或关键词回退）选 16-32 人组队并输出具名异议
+- 阶段状态持久化到磁盘，聊天清空后决策可延续
+- 通过 MCP server（coco mcp）以 stdio 接入任意 MCP 客户端
 
 ## 适用场景
 
-- 在编码会话中对技术决策获得多人格评审与异议记录
-- 为 Claude Code / Cursor 批量安装技能与斜杠命令
-- 决策后继续用技能完成规划、评审与 PR 流程
+- 在编码会话中就架构/迁移类决策获取多视角委员会裁决
+- 决策后继续用配套技能做规划、评审、验证与 PRD
+- 为团队生成跨部门专家评审命令（如 GRC、法务、金融）
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`提示工程` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Agent skills, slash commands and subagents for Claude Code, Cursor, Codex and other AI coding agents. One command in
-> L24: A hard call in a coding session usually gets one model's opinion, with no name on it and no record of who disagreed
 > L72: - Install into Claude Code, Cursor, Codex, VS Code, or another adapter. Your model and your keys stay yours.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `aaaa1cf134fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `670e0e527b65` · [字段定义](../../DATASET.md)*

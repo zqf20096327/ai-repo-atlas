@@ -2,9 +2,9 @@
 
 ⭐ 413 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/mezmo/aura) · [官网](https://www.mezmo.com/aura) · 组织维护
 
-**面向 SRE 的生产级 agent 平台：在自有基础设施内运维排障**
+**可自托管部署的 SRE 智能体平台，用于生产基础设施运维**
 
-Mezmo 开源的 SRE agent 平台，提供预配置专家 agent 团队用于事故调查。核心机制包括：以可版本化评审的 TOML 定义模型、agent 团队、审批策略与护栏；通过 MCP（Streamable HTTP/SSE/STDIO）连接工具并以 Qdrant 或 Bedrock Knowledge Bases 做 RAG；敏感工具调用需人工审批且失败即拒绝（fail-closed）；输出 OpenTelemetry 追踪。支持 OpenAI/Anthropic/Bedrock/Gemini/Ollama/OpenRouter 多提供商切换，可本地 CLI、Web 服务、Docker、Helm 或嵌入 Rust 核心运行，Apache-2.0 许可。
+mezmo 开源的 SRE agent 平台：通过引导式接入配置将模型连接到生产工具，由预配置的智能体团队调查事件，支持 TOML 声明式配置模型、工具、审批策略与护栏，敏感操作可要求人工审批，并导出 OpenTelemetry 追踪。可在本地终端、守护进程、Docker、Kubernetes（Helm）或以库形式嵌入 Rust 核心运行，支持气隙环境部署。以安装脚本分发发布产物。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Mezmo 开源的 SRE agent 平台，提供预配置专家 agent 团队用于事�
 
 ## 能力要点
 
-- TOML 统一定义 agent 团队、审批策略与护栏，可版本化评审
-- MCP 工具发现 + Qdrant/Bedrock Knowledge Bases 的 RAG 接地
-- 敏感工具调用人工审批，失败按 fail-closed 处理
-- OpenAI 兼容 API，LibreChat/OpenWebUI 等客户端可直接使用
+- 以可版本化、可评审的 TOML 定义模型、智能体团队、提示词、工具与护栏
+- 支持 OpenAI、Anthropic、Bedrock、Gemini、Ollama、OpenRouter 多模型提供方切换
+- 敏感工具调用需 webhook 或对话内人工审批，失败时 fail-closed
+- 通过 MCP 发现工具，A2A 与其他智能体互操作，提供 OpenAI 兼容 API
 
 ## 适用场景
 
-- 让 agent 团队调查生产事故并给出回滚建议
-- 在自有或隔离网络环境内运行 AI 运维 agent
-- 通过现有聊天客户端接入 SRE agent
+- 让智能体团队在生产基础设施上调查事件并验证修复
+- 在气隙或强监管环境中自托管运行 SRE 智能体
+- 将智能体调查作为步骤嵌入 Kubernetes 或 Temporal 工作流
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L2:  AURA is a production-tested SRE agent platform you can deploy in minutes.
-> L19: AURA handles the guardrails, APIs, state management, streaming, failure handling, and observability needed to conne
-> L57: - **Connect tools and RAG.** Discover tools from compatible MCP servers over Streamable HTTP, SSE, or STDIO, and gr
+> L53: - **Use different model providers without rebuilding workflows.** Run OpenAI, Anthropic, Bedrock, Gemini, Ollama, o
+> L62: - **Interoperate or embed.** Connect AURA with other agents over A2A or embed its Rust core directly in your applic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `cd545fb87fae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c8101be4b52d` · [字段定义](../../DATASET.md)*

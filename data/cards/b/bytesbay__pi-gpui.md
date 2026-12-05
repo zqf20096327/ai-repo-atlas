@@ -1,10 +1,10 @@
 # bytesbay/pi-gpui
 
-⭐ 227 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
+⭐ 227 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护
 
-**pi 编码 agent 的原生桌面 GUI（Rust/GPUI）**
+**pi 编码代理的原生桌面 GUI（Rust/GPUI）**
 
-为终端编码工具 pi 提供的原生图形界面，用 Rust 与 Zed 的 GPUI 框架构建，不含 Electron 或 webview。通过 RPC 运行用户已安装的 pi，复用其模型、扩展、技能与会话；提供项目/会话侧栏、会话树、全局会话搜索、斜杠命令、插件系统（工具调用内嵌实时视图）、主题与 git 状态面板等。支持会话从终端迁入应用（/gpui 命令或 pi-gpui:// 链接）。仅支持 macOS（Apple silicon, 13+）与 Linux（beta，需 glibc 2.35+ 与 Vulkan 驱动），不支持 Windows。
+用 Rust 与 Zed 的 UI 框架 GPUI 编写的 pi 编码代理原生图形客户端，无 Electron/webview。通过 RPC 驱动用户已安装的 pi，沿用终端中的模型、扩展、技能与会话。提供多项目会话侧栏、会话树与分支、全库正则搜索、任意语言插件（可在工具调用内绘制实时视图）、模型登录与按会话的模型/思考级别设置。支持 macOS 13+（Apple silicon 与 Intel）与 Linux（beta，x86_64/arm64），需 pi 1.4+，不支持 Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原生 GPUI 界面：16 MB 应用、约 0.4 s 启动、空闲约 75 MB 内存
-- 每会话独立 pi 进程，经 RPC 复用既有模型/扩展/技能/会话
-- 任意语言插件：按钮、键绑定、pi 工具及工具调用内嵌实时视图
-- 支持 /gpui 命令或 pi-gpui:// 链接把终端会话迁入 GUI
+- 通过 RPC 运行已有 pi，共享终端侧的模型、扩展、技能与会话
+- 多项目并行会话，每个会话独立运行 pi，切换不中断
+- 插件可用任意语言编写，支持在工具调用内绘制实时视图
+- 应用自更新，发布版经 Developer ID 签名与公证
 
 ## 适用场景
 
-- 在图形界面中管理多个项目的 pi 编码会话
-- 跨所有会话全文/正则搜索历史对话
-- 用插件在工具调用中渲染自定义实时界面
+- 在图形界面中管理 pi 编码代理的多项目会话
+- 把终端里已开始的 pi 会话通过 /gpui 命令迁移到 GUI 继续
+- 跨会话按正则搜索历史消息与回答
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A native GUI for the pi coding agent, written in Rust with GPUI, the UI framework behind Zed. No Electron, no webvie
-> L37: Needs pi 1.4 or newer within pi 1.x. The app finds pi in `PI_EXECUTABLE`, `PATH` or your login shell (so nvm instal
+> L39: Needs pi 1.4 or newer within pi 1.x. The app finds pi in `PI_EXECUTABLE`, `PATH` or your login shell (so nvm instal
+> L68: - Log pi in to model providers from the app: Settings → Model providers, or `/login` in a chat. pi's own `pi auth l
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `36b61d63877a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9176d9c4a20d` · [字段定义](../../DATASET.md)*

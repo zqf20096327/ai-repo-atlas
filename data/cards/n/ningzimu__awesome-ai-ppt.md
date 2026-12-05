@@ -2,9 +2,9 @@
 
 ⭐ 201 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ningzimu/awesome-ai-ppt) · [官网](https://ningzimu.github.io/awesome-ai-ppt/) · 个人维护 · 中文 README
 
-**AI PPT 工具精选清单：帮开发者/agent 找演示文稿生成项目**
+**为 agent 与开发者精选 AI PPT 与 PPTX 自动化工具的清单**
 
-以 CC0 许可发布的精选清单，收录帮助 agent 或开发者创建、编辑、转换或检查演示文稿的 GitHub 项目，按 HTML 风格方案、图片生成式方案、PPTX 库生成式方案、PPTX 库与自动化基础设施四类组织，每个条目标注可编辑性与是否附带 Skill/MCP。仓库自身提供 awesome-ai-ppt skill，可通过 npx skills 命令安装，由 AI 结合清单为用户场景推荐工具，并辅助提交问题与 PR。网站版托管于 GitHub Pages。
+一个关于 AI PPT、PowerPoint 自动化、PPTX 编辑和幻灯片工作流工具的精选开源项目清单，声明只收录精选条目而非链接大全。条目按技术路线组织为 HTML 风格 PPT、图片生成式 PPT、PPTX 库生成式 PPT、PPTX 库与自动化基础设施四类，每条给出简介、标签、可编辑性与 Star 数。仓库自身提供 awesome-ai-ppt skill，可通过 npx skills 命令安装，由 agent 结合清单做个性化推荐与贡献辅助，并配有在线网站。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 按 HTML-first/图片式/PPTX-native/底层基础设施四类组织条目
-- 每个条目标注可编辑性与 Skill/MCP 支持情况
-- 提供可安装的 awesome-ai-ppt skill 供 agent 个性化推荐
-- 条目包含 Star 数、标签与许可证备注
+- 按 HTML-first、图片式、PPTX-native、基础设施四类组织条目
+- 每条标注可编辑性（源码可编辑/部分可编辑/可编辑/图片式）与 Skill/MCP 支持
+- 提供 awesome-ai-ppt skill 供 agent 安装并按场景推荐工具
 
 ## 适用场景
 
-- 为制作可编辑 PPT 的需求挑选合适的 AI PPT 项目
-- 给 coding agent 安装 skill 后按场景获取工具推荐
-- 了解 PPT 自动化与 PPTX 库生态的项目分布
-- 判断某个 GitHub PPT 项目是否值得加入清单
+- 为 agent 或开发流程挑选生成与编辑 PPTX 的技术方案
+- 对比 HTML 转换、图片式、库生成三类路线的可编辑性差异
+- 让 AI 根据材料与偏好推荐合适的 AI PPT 项目
 
 ## 场景标签
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `64fca689418c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a6f0c4742d1e` · [字段定义](../../DATASET.md)*

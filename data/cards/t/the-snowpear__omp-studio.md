@@ -2,9 +2,9 @@
 
 ⭐ 285 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
 
-**oh-my-pi 编码 Agent 的跨平台桌面 GUI 与可编排工作台**
+**oh-my-pi 编码代理的跨平台桌面 GUI 工作台**
 
-基于 Electron 与 React 的桌面应用，为 oh-my-pi（omp）AI 编码 Agent 提供图形化外壳：多会话并行对话、子 Agent 状态面板、Git/Worktree、终端、托管浏览器、电脑操作、MCP/Skills 管理与 SSH/WSL 工作区集成在同一窗口。窗口可拖动、吸附、分屏、钉为独立系统窗口，布局重启后恢复。通过类型化 Studio Bridge 直连 Runtime，不解析 TUI 文本；模型与登录沿用 OMP 的 models.yml / omp login，仓库不内置供应商密钥。另提供独立 Web 工作台用于局域网访问。
+基于 Electron 与 React 构建的桌面应用，为 oh-my-pi（omp）AI Coding Agent 提供图形界面与可摆放工作台：多会话并行对话、审批、子 Agent、Git/Worktree、文件、终端、托管浏览器、Computer Use、MCP/Skills 与模型配置集成于同一窗口，通过类型化 Studio Bridge 直接调用 Runtime，不解析 TUI 文本或模拟按键。支持窗口拖拽、吸附分屏、独立置顶与布局恢复，另提供无需桌面程序的独立 Web 工作台。模型与登录沿用 OMP 自身配置，本仓库不内置供应商密钥。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 对话与工具窗口可浮动、吸附分屏、钉成独立系统窗口，布局重启恢复
-- 通过类型化 Studio Bridge 对接 Runtime，Renderer 不接触 token 或进程句柄
-- Time Travel 按回合保存工作区快照，可分别恢复代码或对话
-- 统一模型配置页管理 Anthropic、OpenAI、OpenRouter、本地 LM Studio 等供应商
+- 类型化 Studio Bridge 直接对接 Runtime，不解析 TUI/ANSI 输出
+- 窗口可拖拽浮动、吸附分屏、钉成独立系统窗口，布局重启后恢复
+- 集成 Git/终端/浏览器/Computer Use/SSH/WSL2/MCP 等本机能力
+- 提供独立 Web 工作台，支持局域网 HTTPS 配对与设备授权管理
 
 ## 适用场景
 
-- 在同一窗口并行管理多场编码 Agent 对话与审批
-- 给子 Agent 的派生关系、Token 用量与花费做集中监控
-- 通过 SSH/WSL 工作区在远程主机上运行 Agent 与 Git 操作
-- 在局域网用手机或浏览器接管本机已有会话
+- 以图形界面并行管理多场编码代理会话与子 Agent
+- 在工作台内完成代码审查、diff、提交与 Worktree 操作
+- 通过局域网在手机或平板上接管本机代理会话
+- 为远程项目通过 SSH 工作区运行代理与 Git 操作
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+ · 领域:开发者工具/AI 编码代理界面
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `af2526fc9f66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `65cf38e67b66` · [字段定义](../../DATASET.md)*

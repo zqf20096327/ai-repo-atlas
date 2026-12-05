@@ -2,9 +2,9 @@
 
 ⭐ 449 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ChatLunaLab/chatluna) · [官网](https://chatluna.chat) · 组织维护 · 中文 README
 
-**Koishi 聊天机器人 LLM 对话插件，多平台模型接入**
+**Koishi 平台的多模型 LLM 聊天机器人插件**
 
-基于 LangChain 与 Koishi API 的聊天机器人插件，为 QQ、Telegram 等平台上的机器人提供大语言模型聊天服务。支持聊天、浏览、Agent 三种模式，可自定义 yaml 人格预设，具备上下文感知、长期记忆、速率限制、内容审核与多格式输出（文本、语音、图像、混合）。适配 OpenAI、Azure、Gemini、Claude、Deepseek、通义千问、智谱、Ollama、RWKV 等十余种模型/平台，并为模型提供 Google/Bing/DuckDuckGo/Tavily 网络搜索能力。以 Koishi 插件形式安装，二次开发需克隆并构建。项目自身不提供生成式 AI 服务，需使用者自行获取模型 API。
+基于 Koishi 框架与 LangChain 构建的机器人插件，为 QQ、Telegram 等聊天平台提供大语言模型对话服务。接入十余个模型平台（OpenAI、Gemini、Claude、Deepseek、通义千问、Ollama 等），支持聊天、浏览、Agent 三种模式，提供 yaml 配置的人格预设系统、多格式输出（文本/语音/图像）、上下文记忆、速率限制、黑名单与内容审核。部署方式为在 Koishi 中直接安装插件；二次开发需克隆源码并构建。项目声明自身不直接提供生成式 AI 服务，需使用者自备模型 API。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 适配十余种模型/平台（OpenAI/Azure/Gemini/Claude/Deepseek/通义千问/Ollama 等）
-- 聊天、浏览、Agent 三种模式，支持流式输出与 MCP 协议客户端
-- yaml 人格预设系统与长期记忆、上下文感知
-- 多格式输出：文本、语音（TTS）、图像渲染、混合
+- 支持十余个模型平台的官方 API 或自搭建 API 接入
+- 三种模式：聊天、浏览、Agent，支持 MCP 协议客户端
+- yaml 人格预设系统与多格式输出（文本/语音/图像/混合）
+- 速率限制、黑名单与基于 Koishi 审核服务的内容审核
 
 ## 适用场景
 
-- 给 QQ/Telegram 群聊机器人接入大语言模型对话
-- 通过预设系统自定义机器人人格
-- 使用 Agent 模式结合网络搜索回答问题
+- 在 QQ、Telegram 等平台部署可切换多模型的聊天机器人
+- 通过 yaml 预设自定义机器人人格并按需切换
+- 为机器人接入网络搜索（Google/Bing/DuckDuckGo/Tavily）能力
+- 基于源码进行 Koishi 插件二次开发
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L7: _多平台模型接入，可扩展，多种输出格式，提供大语言模型聊天服务的机器人插件。_
 > L25: * 🚀 高度可扩展（基于 LangChain 和 Koishi API）
-> L61: |OpenAI|本地 Client，官方 API 接入|可自定义人格，支持 Agent/浏览模式等聊天模式|
+> L57: 我们目前支持以下模型/平台：
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3bee3dbde6bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `884ca49b3a96` · [字段定义](../../DATASET.md)*

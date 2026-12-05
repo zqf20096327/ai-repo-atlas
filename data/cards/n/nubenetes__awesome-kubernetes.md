@@ -2,9 +2,9 @@
 
 ⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**为工程师提供 AI 编排的云原生资源精选档案**
+**面向工程师的 Kubernetes 与云原生资源智能策展档案**
 
-始于 2018 年的 Kubernetes/云原生/Agentic AI 精选清单，现为由 AI 编排引擎驱动的知识库：收录 21,109+ 链接、190 个分类页面，分 V1 全量档案（18,600+ 链接、162 类）与 V2 AI 精选门户（Impact≥3.5 评分、去重、成熟度徽章）两版。采集管线基于 Python 3.11 与 Google Gemini（含 MCP 实时网络对照），经 GitHub Actions 定时执行，含许可变更监控、社区声誉过滤与链接抢救机制。Python 3.11+ 为管线运行要求。
+始于 2018 年的 Kubernetes、云原生与 Agentic AI 生态资源策展档案，包含 V1 全量档案（18,600+ 链接、162 个分类）与 V2 AI 精选门户（AI 评分≥3.5、去重、成熟度徽章）双版本，附视频中心。自述采用自主 agentic 引擎：GitHub Actions 定时编排，Google Gemini 多模型做资源评估、评分与分类，MCP 提供实时网络校验，并有许可证监控、社区验证、失效链接抢救等机制。以文档仓库形式提供，未提供安装包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 21,109+ 链接、190 个专题页面的双版本知识库（V1 全量 / V2 AI 精选）
-- 基于 Google Gemini 与 MCP 的自动化采集、评分与分类管线
-- 许可变更自动标记（如转向 BSL 触发复核）、社区声誉过滤
-- 附 YouTube 技术短视频系列，含 20+ 语言自动字幕
+- V1/V2 双版本档案：18,600+ 链接、162 个分类、V2 AI 评分与去重
+- GitHub Actions + Google Gemini 多模型的自动策展流水线
+- MCP 实时网络校验与许可证变更监控（如 BSL 触发审查标记）
+- 附 YouTube 技术短视频系列（NotebookLM 合成，20+ 语言字幕）
 
 ## 适用场景
 
-- 查找 Kubernetes 及云原生领域的分类参考链接
-- 通过 V2 门户快速筛选高影响力、仍在维护的工具
-- 学习 GitOps、FinOps、eBPF 等云原生主题的入门路径
+- 查找 Kubernetes、GitOps、DevSecOps 等领域的分类参考资源
+- 了解云原生工具的成熟度与活跃度筛选结果
+- 通过视频与学习路径入门云原生架构主题
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
 > L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
-> L207: |**Automation**|Python 3.11|Core logic for parsing, gitops, and reporting.|
+> L200: |**Intelligence**|Google Gemini (Multi-model)|Resource evaluation, scoring, and classification.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e359d293ffc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `278ddb92c06e` · [字段定义](../../DATASET.md)*

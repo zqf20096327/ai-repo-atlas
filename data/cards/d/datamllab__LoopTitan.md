@@ -2,9 +2,9 @@
 
 ⭐ 259 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/datamllab/LoopTitan) · [官网](https://datamllab.github.io/LoopTitan/) · 组织维护
 
-**面向研究者的循环 MoE 语言模型开源 PyTorch 基础设施**
+**给 MoE 研究者提供的 looped MoE 开放研究基础设施**
 
-为 looped mixture-of-experts（MoE）语言模型研究提供的 PyTorch 基础设施：将循环位置、访问次数、专家布局等 9 种机制作为单个可读模型的配置字段，38 种配置以 lineage 树组织；提供训练前 CPU 上的预算等价估算（参数/FLOPs/KV cache 5% 匹配）、对 Transformers Qwen3-MoE 的独立数值校验、基于 TorchTitan 的 AdamW/Muon 训练与 Hugging Face 导出。每项研究与运行以公开 GitHub issue 记录，含失败路径，由 agent 按四技能规则执行。核心不依赖 Torch，模型本体需 Torch 2.14.0，训练需 CUDA 构建与 train extra。
+面向 looped mixture-of-experts 语言模型研究的 PyTorch 基础设施：将 9 类循环机制作为单一 ModelConfig 的字段，38 个配置通过 lineage 记录父子关系；训练前可在 CPU 上计算参数量、FLOPs 与 KV cache 三项预算以做等预算对照；提供与 Transformers Qwen3-MoE 的 logits/梯度/优化器步/缓存一致性校验，以及基于 TorchTitan 的训练与 Hugging Face 独立模型导出。每项研究与运行以公开 GitHub issue 记录，含失败路径，由 agent 按仓库自带规则执行；研究是否依赖循环本身受限于其报告的单种子设置。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 9 种循环 MoE 机制收敛为单模型配置字段，38 种配置带 lineage 谱系
-- CPU 上一条命令估算参数/FLOPs/KV cache 三项预算并判定 5% 匹配
-- 30 项数值对照 Transformers Qwen3-MoE 的独立校验与 checkpoint 转换测试
-- 11 项研究、29 个运行任务以公开 GitHub issue 记录，失败路径保留
+- 9 类循环机制为单一 PyTorch 模型的可配置字段，38 个配置带 lineage 溯源
+- CPU 上一条命令计算参数量/FLOPs/KV cache 三预算，等预算对照不占 GPU
+- 30 项数值与 Transformers Qwen3-MoE 容差校验，checkpoint 双向转换
+- 研究全程以公开 GitHub issue 记录，agent 按仓库规则执行四技能（plan/implement/review/run）
 
 ## 适用场景
 
-- 在同等预算下复现或扩展 looped MoE 的训练实验
-- 将自有 agent 研究结果以 pull request 形式提交进公开记录
-- 在训练前比较两种配置的参数/FLOPs/KV cache 预算是否匹配
-- 将训练完成的 checkpoint 导出为独立 Hugging Face 模型
+- 在同一代码库内实现并对比已发表的 looped MoE 设计
+- 训练前评估不同配置的参数量、FLOPs 与 KV cache 是否等预算
+- 复现或扩展 Phase 1 的 one-change 链实验
+- 让 agent 按 bench 工作流提交并核验新的实验结果
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L14: Open PyTorch infrastructure for looped mixture-of-experts (MoE) language models.
-> L115: Training runs on TorchTitan with AdamW or Muon. Initial weights, data order and validation samples do not depend o
 > L21: - **Every path on the record.** Each study and each run is a public issue, failures included, written by agents (op
+> L115: Training runs on TorchTitan with AdamW or Muon. Initial weights, data order and validation samples do not depend o
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `40601d6f2248` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2995253eed3d` · [字段定义](../../DATASET.md)*

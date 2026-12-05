@@ -2,9 +2,9 @@
 
 ⭐ 330 · Lean · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/code-verification) · [官网](https://google-deepmind.github.io/code-verification/) · 组织维护
 
-**Signal 协议编译后机器码安全性的 Lean 形式化证明仓库**
+**Signal 协议编译后机器代码安全性的 Lean 形式化证明集**
 
-Google DeepMind 发布的形式化验证项目：对 libsignal（Signal 协议的官方 Rust 实现）编译后的 AArch64 机器码给出两份 AI 生成的安全证明，分别基于符号模型与计算模型。仓库按 Computational/Symbolic/LibsignalBinary 组织，提供 lake 构建与内核校验流程，并通过 leanprover/comparator 从零重放证明、限定标准公理集，另附 trusted_closure 脚本审计公理与可信基础；comparator 校验仅支持 Linux。附带论文与 PAPER_MAP 章节到代码的映射。
+为 libsignal（Signal 协议官方 Rust 实现）编译出的 AArch64 机器代码提供两份 AI 生成的安全证明：一份基于符号模型，一份基于计算模型，以 CLI 工具的 ELF 为验证对象，覆盖链接的密码学原语、格式化、I/O 与 panic 路径。仓库组织为 Computational、Symbolic、BugInjection 等目录，提供 lake 构建、comparator 核验、可信闭包审计脚本，并配论文映射文档。面向形式化验证与安全研究者；README 明确列出多处 scope 限制与偏差目录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Google DeepMind 发布的形式化验证项目：对 libsignal（Signal 协议�
 
 ## 能力要点
 
-- 对编译后 AArch64 机器码的符号模型与计算模型双路安全证明
-- comparator 从 lean4export 输出在全新 Lean 内核重放证明并限定公理集
-- trusted-closure 脚本计算定理传递闭包并列出各定理内核公理
-- 文档记录偏差目录（DEVIATIONS）与可信基础（TRUSTED_BASE）
+- 符号模型与计算模型两份独立证明，11 个计算定理全部完成 kernel 检查（0 sorry）
+- lake comparator 核验定理与可信挑战声明一致并仅用标准 Lean 公理
+- trusted-closure.sh 脚本计算每条定理的传递声明闭包与公理报告
+- 31 个已证明 bug 注入反例覆盖历史、合成与自然套件
 
 ## 适用场景
 
-- 审计 libsignal 编译产物的形式化安全证明与可信基础
-- 研究密码协议机器码级别的符号/计算安全建模方法
-- 查阅论文定理到 Lean 形式化代码的对应关系
+- 复现或审计 libsignal CLI 机器代码的安全证明
+- 研究 Lean 中计算安全边界的机器代码级细化
+- 按 PAPER_MAP.md 从论文章节定位对应 Lean 形式化代码
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: We present two AI-generated proofs of security for compiled AArch64 machine code of
-> L46: ├── Computational/     # Computational (game-based) security specs, proofs, and headline theorems
-> L47: ├── Symbolic/          # Symbolic (Dolev–Yao) model, binary refinement, proofs, and theorems
+> L5: # Formal Verification of Signal's Security in Lean
+> L62: ├── Computational/     # Computational (game-based) security specs, proofs, and headline theorems
+> L55: For more information, please see the associated paper.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `9d6f42f69ece` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c8e981ce42ff` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 299 · Kotlin · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/fabrikt-io/fabrikt) · [官网](https://try.fabrikt.io) · 组织维护
 
-**从 OpenAPI 3 规范生成 Kotlin 数据类与 HTTP 客户端/控制器的代码生成库**
+**从 OpenAPI 3 规范生成 Kotlin 代码的工具**
 
-面向 OpenAPI 3 规范的 Kotlin 代码生成库，生成带 Jackson 或 kotlinx.serialization 注解的数据类，支持可空性、内联 schema、枚举、密封类、多态（@JsonSubTypes）、GraalVM 原生反射注册等特性；并为 OkHttp、OpenFeign、Ktor、Spring HTTP Interface 生成客户端，为 Spring MVC、Micronaut、Ktor 生成控制器接口。还可直接读取 JSON Schema（draft-04 至 2020-12）生成模型。以命令行 jar、Gradle 任务/插件、Maven 插件、Maven Central 依赖及 Docker 镜像形式提供，并可集成进构建工具使契约与代码保持一致。
+Fabrikt 读取 OpenAPI 3 规范或 JSON Schema 文档（draft-04 至 2020-12），生成 Kotlin 数据类，支持空安全、密封类、多态等建模特性，并为 OkHttp、OpenFeign、Ktor、Spring、Micronaut 等框架生成 HTTP 客户端与控制器。可通过 CLI 可执行 jar、Gradle 任务/插件、Maven 插件或 Docker 镜像运行，并可集成进构建工具以保持契约与代码一致。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 生成 Jackson/kotlinx.serialization 注解的 Kotlin 数据类，支持密封类与多态
-- 为 OkHttp/OpenFeign/Ktor/Spring 生成客户端，为 Spring MVC/Micronaut/Ktor 生成控制器
-- 支持直接从 JSON Schema（draft-04 至 2020-12）生成模型，无需 OpenAPI 规范
-- 提供 CLI、Gradle、Maven、Docker 镜像及在线 Playground 多种使用方式
+- 从 OpenAPI 3 或 JSON Schema 文档生成 Kotlin 数据类（Jackson/kotlinx.serialization）
+- 生成 OkHttp、OpenFeign、Ktor、Spring HTTP Interface 客户端
+- 生成 Spring MVC、Micronaut、Ktor 服务端控制器
+- 支持 CLI jar、Gradle/Maven 插件与 Docker 镜像多种运行方式
 
 ## 适用场景
 
-- 从 OpenAPI 3 规范生成 Kotlin API 客户端与服务端接口代码
-- 把代码生成集成进 Gradle/Maven 构建以保证契约与代码一致
-- 从 JSON Schema 或 Nakadi EventType 清单生成 Kotlin 模型
+- 根据团队 OpenAPI 契约生成 Kotlin 客户端与服务端骨架
+- 把代码生成集成进 Gradle/Maven 构建以同步 API 演进
+- 从 JSON Schema 或 Nakadi EventType 清单生成模型类
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: # Fabrikt `/ˈfa-brikt/` - Kotlin code from OpenAPI 3
 > L11: This library was built to take advantage of the complex modeling features available in OpenAPI 3. It generates Kotl
+> L79: The library can be used in a variety of ways, including as a command line tool, a Gradle task, or a Maven plugin.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `c1014499033b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ccef6f47fbb5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 449 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/david-xinyuwei/david-share) · 个人维护 · 中文 README
 
-**Azure 上的 AI Agents 与深度学习实践项目、基准与讲解合集**
+**面向工程师的 AI Agents 与深度学习代码、基准与讲解合集**
 
-微软工程师 Xinyu Wei（魏新宇）的个人实践仓库，按四个领域组织：在 Microsoft Foundry 与 Azure 上构建与运维 agents、微调与推理优化（vLLM/SGLang/投机解码/KV cache）、精度与量化（FP8/FP4）、NVIDIA 与 AMD GPU 选型基准，以及多模态模型。每个文件夹为自带 README 的独立项目，多数含脚本、原始结果与 CI 校验；已过时项目归档保留链接。仓库超过 3 GB，提供 sparse-checkout 按目录拉取。
+微软系统工程师魏新宇的动手实践合集，分四个板块：在 Microsoft Foundry 与 Azure 上构建、托管和运行 agent（含模型路由、AI 网关、语音 agent、检索与 MCP）；深度学习微调与推理优化、精度/量化、NVIDIA 与 AMD GPU 选型基准；多模态模型评测；单主题算法讲解。每个文件夹为独立项目并自带 README，含脚本、原始结果与 CI 校验；仓库超 3 GB，提供 sparse-checkout 方式拉取单个项目，大文件经 Git LFS 存储。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四个领域的独立项目集合：AI Agents、深度学习、算法讲解、多模态
-- 涵盖 Microsoft Foundry agents 部署、A2A 调用、沙箱冷启动等实测
-- GPU 基准覆盖 NVIDIA（H100/H200）与 AMD（MI300X）
-- 两本书（Edge-Side AI、LLM）的配套代码
+- 每个文件夹为自带 README 的独立项目，部分附脚本、原始结果与 CI 检查
+- 覆盖 agent 托管、模型路由与网关等 Azure 平台实测基准
+- 涵盖 vLLM/SGLang 推理优化、FP8/FP4 量化与 NVIDIA/AMD GPU 对比
+- 提供 sparse-checkout 按需拉取单个项目目录
 
 ## 适用场景
 
-- 查找在 Azure/Foundry 上部署和运维 agents 的可复现项目
-- 参考 LLM 推理优化与量化的实验数据和脚本
-- 为 GPU 选型查找 NVIDIA/AMD 基准结果
+- 在 Microsoft Foundry/Azure 上搭建和运行 agent 前查阅实测基准
+- 为 LLM 推理部署做 GPU 选型与量化方案比较
+- 学习 LoRA/GRPO 等微调与强化学习流程的项目参考
 
 ## 场景标签
 
-`微调` `教程课程` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: **Hands-on projects on building AI agents and on training, serving and measuring the models behind them, mostly on A
+> L11: This repository collects the hands-on work of **Xinyu Wei (魏新宇)**, Microsoft AI Lead Senior System Engineer, in two
 > L16: Each folder is a self-contained project with its own README. Many recent projects also include the scripts, raw res
-> L45: |🔬 DL Algorithm Insights|One algorithm or systems topic per folder, explained in depth with experiments|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `5268cd30ffe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `10a2fc6ec09a` · [字段定义](../../DATASET.md)*

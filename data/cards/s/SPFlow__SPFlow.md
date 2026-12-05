@@ -2,9 +2,9 @@
 
 ⭐ 315 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/SPFlow/SPFlow) · [官网](https://spflow.github.io) · 组织维护
 
-**构建与推理和积网络/概率电路的 Python 库**
+**构建与推理 Sum-Product Network 的 PyTorch 概率电路库**
 
-基于 PyTorch 的 Sum-Product Networks（SPN）与 Probabilistic Circuits（PC）构建与推理库，提供精确概率推理（边际、条件、最可能解释）、手动设计或自动结构学习、梯度下降/EM 等学习算法，支持缺失数据、多种分布类型与 GPU 加速，并附带含 Naive Bayes 的 spflow.zoo 现成模型。面向需要可 tractable 概率推断的研究者与开发者，以 PyPI 包提供，另有可选的 scikit-learn 兼容封装。
+SPFlow 是一个基于 PyTorch 的模块化库，用于构建 Sum-Product Networks（SPN）与概率电路并对其进行推理。此类模型支持多项式时间内的精确概率推断，包括边缘分布、条件分布与最可能解释。支持手动构建模型或自动结构学习，学习算法涵盖梯度下降、期望最大化与结构学习；`spflow.zoo` 提供含朴素贝叶斯的现成模型，支持缺失数据与多种分布类型，并通过 PyTorch 获得 GPU 加速。提供可选的 scikit-learn 兼容封装与 notebook 教程。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 精确概率推理：边际、条件、最可能解释
-- 支持梯度下降、期望最大化与自动结构学习
-- GPU 加速（基于 PyTorch）
-- spflow.zoo 提供现成概率电路模型（如 Naive Bayes）
+- 精确概率推断：边缘、条件、最可能解释（多项式时间）
+- 手动构建与自动结构学习；学习算法含梯度下降与 EM
+- spflow.zoo 提供现成模型（含朴素贝叶斯），支持密度估计与分类
+- 基于 PyTorch 的 GPU 加速，可选 sklearn 兼容封装
 
 ## 适用场景
 
-- 构建和积网络并做多项式时间的精确概率推断
-- 对含缺失数据的数据集做密度估计或分类
-- 研究与扩展概率电路结构学习算法
+- 对含缺失数据的数据集做精确概率推断
+- 构建或学习概率电路进行密度估计与分类
+- 在深度学习工作流中集成可解释的概率模型
 
 ## 场景标签
 
- · 领域:机器学习/概率图模型
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: **SPFlow** is a flexible, modular library for building and reasoning with **Sum-Product Networks (SPNs)** and **Pro
 > L14: - Exact probabilistic inference: marginals, conditionals, most probable explanations
+> L70: - A Naive Bayes model in `spflow.zoo` for density estimation and classification
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `cf4128939be2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4c15c4146a3a` · [字段定义](../../DATASET.md)*

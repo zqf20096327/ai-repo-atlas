@@ -2,9 +2,9 @@
 
 ⭐ 230 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Hkshoonya/nvidia-broadcast-linux) · [官网](https://nvbroadcast.com) · 个人维护
 
-**Linux/macOS 上的开源虚拟摄像头与麦克风 AI 效果工具**
+**Linux/macOS 开源虚拟摄像头与音频 AI 效果工具（NVIDIA Broadcast 替代）**
 
-非官方的开源 NVIDIA Broadcast 替代实现，面向 Linux 与 macOS 用户。提供 AI 背景模糊/替换、自动构图、人声降噪、麦克风测试等虚拟摄像头与音频效果，并支持 NVENC 硬编码录制 MP4、本地 Whisper 会议转录与本地会议摘要。提供 9 种处理模式（CUDA GPU 推理到纯 CPU 回退），依赖 RVM/IS-Net/BiRefNet 模型（自动下载），通过 install.sh 脚本安装，需要 NVIDIA GTX 1060+ GPU 或使用 CPU 模式。
+非官方的 NVIDIA Broadcast 开源替代，面向 Linux 与 macOS 用户。功能包括 AI 背景模糊/替换、绿幕、自动构图、眼神接触校正、麦克风降噪、本地 Whisper 会议转录与 AI 会议摘要。提供 9 种处理模式，从融合 CUDA 内核到 CPU 回退；分割模型 RVM/IS-Net/BiRefNet 自动下载。虚拟摄像头经 v4l2loopback 输出到浏览器与会议软件。GPU 模式需 NVIDIA GPU 与 ONNX Runtime CUDA provider，CPU 模式无需 CUDA。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AI 背景模糊/替换/绿幕、自动构图、眼神接触校正与面部补光
-- 麦克风/扬声器降噪与 6 种语音预设
-- 本地 Whisper 会议转录与本地会议摘要
-- 9 种处理模式覆盖 CUDA GPU 到纯 CPU 回退
+- 背景模糊/替换、自动构图、眼神接触校正、面部补光等视频效果
+- 本地 Whisper 转录与完全本地的会议 AI 摘要
+- 9 种处理模式，含无 CUDA 的 CPU 回退路径
+- 多模型分割：RVM（人物）、IS-Net（物体）、BiRefNet（边缘）
 
 ## 适用场景
 
-- Linux 上为 Zoom/Discord/OBS 等提供背景虚化与虚拟摄像头
-- 视频会议中去除键盘与风扇噪声
-- 本地录制会议并生成转录与行动项摘要
-- 无 CUDA 的旧硬件上以 CPU 模式运行视频效果
+- Linux 视频会议中实现背景模糊、虚拟背景与自动构图
+- 录制会议并生成本地转录与要点摘要
+- OBS 直播时进行绿幕抠像与麦克风降噪
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L14:  Open-source, unofficial NVIDIA Broadcast alternative for Linux and macOS. AI-powered virtual camera and audio tool
+> L42: - **Background Blur** — AI-powered, person stays crystal sharp
 > L65: - **AI Meeting Transcription** — Local Whisper speech-to-text (GPU-accelerated)
-> L155: |**GPU**|NVIDIA GTX 1060|RTX 3060 or newer|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `395d1618b286` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `333ccf5e74dc` · [字段定义](../../DATASET.md)*

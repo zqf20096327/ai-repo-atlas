@@ -2,9 +2,9 @@
 
 ⭐ 288 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/rentruewang/bocoel) · [官网](https://bocoel.rentruewang.com/) · 个人维护
 
-**用贝叶斯优化精选子集，低成本评测大语言模型**
+**用贝叶斯优化采样子集来加速 LLM 评测的 Python 库**
 
-Python 库，通过编码语料为嵌入向量，再用贝叶斯优化（高斯过程+采集函数）选取代表性样本子集，以少量样本对大语言模型做评测/基准测试，从而降低评测开销；提供管理评测结果的 manager 工具，支持 GPT2、Pythia、LLAMA 等（经 HuggingFace transformers/datasets 集成）。README 于 2025/09/14 声明归档，作者转向新项目。安装方式为 pip。
+面向需要评测大语言模型的研究者与开发者：先以嵌入模型编码语料库，再用贝叶斯优化（高斯过程+采集函数）挑选小的有代表性查询子集，用几十个样本对模型进行评测，从而降低评测成本。通过集成 huggingface transformers 与 datasets 支持 GPT2、Pythia、LLAMA 等模型；模块化设计，评测结果由提供的 manager 工具管理。pip 安装，可选依赖可整体安装。仓库已于 2025/09/14 归档，作者转入其他项目。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python 库，通过编码语料为嵌入向量，再用贝叶斯优化（高斯�
 
 ## 能力要点
 
-- 贝叶斯优化在嵌入空间中选取评测子集
-- 数十样本即可在选定语料上评测大语言模型
-- 支持 GPT2/Pythia/LLAMA（经 HuggingFace 集成）
-- 提供评测结果 manager 管理工具
+- 贝叶斯优化选择最优评测子集，几十个样本即可评测
+- 嵌入编码 + N-sphere 表示/隐空间白化增强评测质量
+- 通过 huggingface transformers 集成支持 GPT2/Pythia/LLAMA 等
+- 模块化设计，带评测管理工具
 
 ## 适用场景
 
-- 在大规模数据集上低成本评测大语言模型
-- 在有限评测预算下选取代表性样本子集
-- 管理并复用已生成的评测结果
+- 在预算有限时对 LLM 做基准评测
+- 大规模语料库上筛选有代表性的评测样本
+- 反向用语料库评估模型表现
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:LLM 评测/机器学习工具
 
 ## 证据(README 行号)
 
-> L11: ## Bayesian Optimization as a Coverage Tool for Evaluating Large Language Models
-> L35: 2. Use Bayesian optimization to select queries to evaluate.
-> L45: - 🎯 Accurately evaluate large language models with just tens of samples from your selected corpus.
+> L17: ## Bayesian Optimization as a Coverage Tool for Evaluating Large Language Models
+> L52: - 💂‍♂️ Uses the power of Bayesian optimization to select an optimal subset of samples for the language model to eva
+> L54: - 🤗 Support for `GPT2`, `Pythia`, `LLAMA` and more through integration with huggingface transformers and datasets
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `8a9fa24213fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dd6bba92da55` · [字段定义](../../DATASET.md)*

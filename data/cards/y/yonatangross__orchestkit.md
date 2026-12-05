@@ -2,9 +2,9 @@
 
 ⭐ 315 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
 
-**为 Claude Code 等编码 agent 提供 115 个技能、36 个 agent、163 个钩子的插件集**
+**为 Claude Code 等编码代理提供技能、子代理与钩子的插件包**
 
-以 MIT 许可开源的技能与 agent 集合，面向 Claude Code、Cursor、Codex、Devin 等 8 个编码 agent 宿主，提供工作流技能（FastAPI、React、测试、安全、数据库设计等）、专家型 agent（后端架构、安全审计等）与 163 个生命周期钩子（预提交检查、git 保护、质量门）。安装经插件市场或 npx skills，支持 ork 稳定通道与 ork-alpha 跟踪 main。数据写本地文件，远程同步默认关闭、需自行配置端点；Context7 MCP 服务器为前置依赖但不随包分发。
+MIT 许可的开源插件市场：面向 Claude Code、Cursor、Codex 等 8 个编码代理宿主，提供 81 个核心技能（FastAPI、React 19、测试、安全、数据库设计等）、33 个可选参考技能（RAG、LangGraph、MCP）、36 个专家子代理与 162 个生命周期钩子（预提交检查、git 保护、质量门）。钩子写入本地 JSONL 事件与遥测日志，默认无远程同步；推荐但自带不了的 Context7 MCP 服务器需用户自行配置。按宿主支持矩阵给出各安装通道。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 115 个技能按需加载，含 33 个 ork-extras 附加参考技能（RAG、LangGraph、MCP）
-- 163 个钩子覆盖 32 个生命周期事件，含密钥写入拦截与 git 保护
-- 支持 8 个宿主的兼容矩阵，各宿主接线方式经过实测并留审计文档
-- 遥测数据仅写本地文件，远程同步默认关闭且需用户自配端点
+- 114 技能、36 子代理、162 钩子，按宿主支持矩阵区分功能覆盖
+- 钩子跨 32 个生命周期事件，覆盖密钥写入阻断、git 安全、文件大小限制
+- 数据写入本地文件，无编译进产品的远程端点，遥测默认关闭
+- 提供 Claude Code 插件市场、Cursor 插件、npx skills.sh 三类安装通道
 
 ## 适用场景
 
-- 让编码 agent 记住项目技术栈与规范，避免每次会话重复说明
-- 在提交前自动执行测试、分支保护等质量门检查
-- 在 Cursor/Codex 等宿主中复用同一套技能目录
+- 让 Claude Code 跨会话记住项目的技术栈与编码模式
+- 为编码代理加装预提交质量门与 git 保护钩子
+- 按宿主（Cursor/Codex/Devin 等）选择性安装技能包
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编码生态
 
 ## 证据(README 行号)
 
 > L17: OrchestKit is free and open source (MIT, no account): skills and agents for Claude Code, Cursor, Codex and five mor
-> L33: Pick the host you actually use. Claude Code is the full plugin (skills + agents + hooks). Cursor gets the same `ork
-> L107: |** 115 Skills**|82 in core `ork` (workflows, FastAPI, React 19, testing, security, database design) and 33 opt-in
+> L41: |Claude Code|81 + 33 ork-extras|36|162|plugin (CLI)|Claude Code 2.1.332 or newer|
+> L107: |** 114 Skills**|81 in core `ork` (workflows, FastAPI, React 19, testing, security, database design) and 33 opt-in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `67e4ae850747` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `85f0241554f1` · [字段定义](../../DATASET.md)*

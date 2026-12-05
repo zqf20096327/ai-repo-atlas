@@ -2,9 +2,9 @@
 
 ⭐ 225 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/auto-ontology-eval) · 组织维护
 
-**量化 Auto-Ontology 本体对 text-to-SQL 准确率提升幅度的评测工具包**
+**衡量 Auto-Ontology 对 text-to-SQL 准确率提升的评测工具包**
 
-NVIDIA 开源的 text-to-SQL 评测工具包，用于度量 Auto-Ontology 本体在同一模型上带来的准确率差异。流程分三步：将数据库 schema 摄入 pgvector 目录并编译本体；在 NeMo Gym 上以双臂设计运行——对照臂仅给 schema、实验臂经 Auto-Ontology agent 检索本体上下文；再用确定性执行验证器对照 gold SQL 打分（BIRD 执行准确率 / BEAVER ex_acc），输出准确率差值及被修复/破坏的问题清单。内置 BIRD、BEAVER 等 5 个基准，支持自有数据集接入；依赖 uv、Python 3.13 与带 pgvector 的 Postgres。
+以对照实验方式评测 Auto-Ontology 本体对 text-to-SQL 准确率的贡献：同一模型分 control（仅 schema）与 treatment（经本体检索）两臂作答，用确定性 SQL 执行校验器对两臂与 gold SQL 对比打分，输出准确率差值及被修复/被破坏的问题清单。覆盖 BIRD、BEAVER、FDABench-Lite 等 5 个数据集，支持多轮对话基准与自定义数据集接入，运行依赖 NeMo Gym 与带 pgvector 的 Postgres。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA 开源的 text-to-SQL 评测工具包，用于度量 Auto-Ontology 本体
 
 ## 能力要点
 
-- 对照/实验双臂设计，隔离本体相对纯 schema 的增量贡献
-- 确定性 SQL 执行验证器打分，无 LLM 评审
-- 覆盖率超 5% 时拒绝输出头条数字，防止限流结果被误读
-- 支持自有数据集注册与多轮 BIRD-Interact 评测
+- control/treatment 双臂对照设计，确定性执行校验，无 LLM judge
+- 支持 BIRD、BEAVER、FDABench-Lite、WWI、BIRD-Interact 等基准
+- 支持自定义数据集接入与多轮对话类基准（rubric judge）
+- 健康计数器与限流检测，超 5% 无输出时 withheld 主指标
 
 ## 适用场景
 
-- 衡量知识本体层对 text-to-SQL 准确率的实际增益
-- 定位本体修复了哪些问题、又破坏了哪些问题
-- 在私有企业数据库上运行 text-to-SQL 基准评测
+- 量化本体/上下文增强对 text-to-SQL 准确率的实际增益
+- 在企业自有数据库与问题上建立可复现的评测基线
+- 定位模型答错的题目并分析两臂差异来源
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ NVIDIA 开源的 text-to-SQL 评测工具包，用于度量 Auto-Ontology 本体
 
 > L14: A trustworthy accuracy number needs a control. The eval asks one question: how
 > L29: 3. **Benchmark.** Run every question through two arms on
-> L30:  NeMo Gym, then compare them.
+> L47: is deterministic, with no LLM judge.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `62fed08287ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2a75e69eda73` · [字段定义](../../DATASET.md)*

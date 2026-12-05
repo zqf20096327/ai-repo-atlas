@@ -2,9 +2,9 @@
 
 ⭐ 337 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/timoncool/dub-studio) · [官网](https://timoncool.github.io/dub-studio/) · 个人维护
 
-**Windows 离线 AI 视频配音工作室：本地克隆配音+翻译+字幕**
+**Windows 离线 AI 视频配音工作台：克隆原声配音并翻译字幕**
 
-面向 Windows 的离线视频配音工具：读取视频后自动完成说话人分离、语音识别、翻译（本地 Gemma GGUF）与音色克隆配音，并在画面上替换内嵌文字。五种模式（全配音/旁白/字幕/趣味改写/带说话人转写）可在编辑器中即时切换。全流程默认本地运行（Rust + C++/CUDA 引擎，单个 .exe，无 Python），模型与 ffmpeg 由应用首次启动时下载；翻译、视觉、TTS 等重阶段可经 OpenRouter 可选上云。要求 NVIDIA GPU（8 GB+ 显存），非 NVIDIA 机器属未测试配置。开放 MCP 端口供 Agent 驱动。
+面向 Windows 用户的完全本地化视频配音工具：将视频按说话人分离、克隆音色并重配为目标语言，同时翻译字幕、对画面内嵌文字做 OCR 定位替换。管线为 Rust + 原生 C++/CUDA 引擎（GGUF/ONNX），单个 .exe 免 Python，模型与运行时由应用在首次运行时自行下载。支持五种模式（完整配音/画外音/字幕/趣味改写/转写）、批量处理、多语言导出，并内建 MCP 服务器供 Claude Code、Cursor 等代理驱动全部功能。重负载阶段可按需经 OpenRouter 卸载到云端，默认全部关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 音色克隆配音：Higgs Audio v3、Qwen3-TTS、Fish Audio Drama 3 等多个本地 TTS 引擎
-- 本地翻译与视觉分析用 Gemma（GGUF, llama.cpp）；OCR 内嵌文字替换为本地化标题
-- 五种模式与可组合管线（音频×字幕×烧录×改写），支持多语言批量导出
-- 开放 MCP 服务器（127.0.0.1:8793）供 Claude Code/Cursor 等 Agent 操控全部功能
+- 单原生 .exe，无 Python/torch，模型与 CUDA/ffmpeg 由应用一键下载
+- 本地音色克隆（Higgs Audio v3 等 4 个引擎）与说话人分离、角色选角
+- 画面内嵌文字 OCR 检测、模糊并在原位替换为本地化标题
+- 内建 MCP 服务器（127.0.0.1:8793），代理可完成建项到导出全流程
 
 ## 适用场景
 
-- 把视频整片重新配音成另一种语言并保留原说话人音色
-- 为视频生成翻译字幕并替换画面内嵌文字
-- 批量把一批视频导出为多种语言版本
-- 通过 MCP 让 AI Agent 自主完成配音项目并导出结果
+- 把外语视频整段配音成本地语言且保留说话人音色
+- 给视频烧录翻译字幕或卡拉OK样式转写
+- 把画面里的原文横幅/标题替换成目标语言
+- 通过 Claude Code 等代理批量驱动配音流水线
 
 ## 场景标签
 
-`语音合成` `语音识别` `OCR` · 领域:内容生成
+ · 领域:音视频处理/多媒体工具
 
 ## 证据(README 行号)
 
+> L5: **Free, offline AI video dubbing studio for Windows — re-voice any video into another language with a cloned voice, 
 > L21: **Dub Studio** turns any video into a dubbed version in another language — **with the speaker's own voice cloned, c
-> L25: It's a **fully native rewrite**. No embeddable Python, no torch, no CUDA wheels. The whole pipeline is **Rust + nat
+> L39: While Dub Studio is open it serves MCP at `http://127.0.0.1:8793/mcp`: an agent such as Claude Code, Claude Desktop
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `00c8a71354a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ff1594c80b0c` · [字段定义](../../DATASET.md)*

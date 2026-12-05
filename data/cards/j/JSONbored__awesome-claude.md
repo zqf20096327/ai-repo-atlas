@@ -1,10 +1,10 @@
 # JSONbored/awesome-claude
 
-⭐ 308 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 个人维护
+⭐ 308 · MDX · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**Claude 生态资源人工审编目录：1388+ 条 agent/技能/MCP 条目**
+**Claude 工作流资产的策展目录与注册表：收录并分发 agent/MCP/技能等资源**
 
-面向 Claude 生态建设者与使用者的策展注册表：以文件与源仓库为背书，人工审编收录 agents、MCP servers、skills、hooks、commands、rules、guides 等共 1388+ 条目，分 10 个板块组织。条目经 PR 优先、内容校验与 Superagent/维护者 agent 审核后合并，不接受社区 ZIP 包上传。注册表可通过 JSON/RSS/Atom/LLM 文本导出、Raycast 数据与只读 MCP server 形式被程序化消费，本地内容校验与构建使用 pnpm 命令。
+HeyClaude 是一个文件化、人工审核的 Claude 资产目录兼注册表，收录 1462+ 条目，分为 Agents、MCP 服务器、工具、技能、规则、命令、钩子、指南、合集、状态栏 10 个分区。条目同时面向人类浏览（awesome-list）与机器读取（JSON/RSS/Atom/LLM 文本导出、只读 MCP 端点、npm MCP 包、Raycast 数据）。社区贡献走 PR 优先的审核门禁，ZIP/MCPB 社区上传不发布，维护者构建的包附带校验和与信任元数据。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1388+ 文件背书条目，10 个板块（Agents/MCP Servers/Skills/Rules 等）
-- AI 审核合并门禁：内容校验 + Superagent + 私有维护者 agent 审查
-- 注册表以 JSON/RSS/Atom/LLM 导出、Raycast 数据与只读 MCP server 分发
-- PR 优先投稿流程，附 pnpm 本地校验与构建命令
+- 1462+ 条目覆盖 10 个分区（534 个 MCP 服务器、195 个技能包等）
+- 以 JSON/RSS/Atom/LLM 文本/Raycast/只读 MCP 服务器多种格式输出注册表
+- PR 优先的贡献门禁，含内容校验与 AI 审核合并环节
+- 提供 npm MCP 包与远程 MCP 端点作为分发面
 
 ## 适用场景
 
-- 查找 Claude agent、MCP server、技能等生态资源
-- 通过 MCP 或 JSON feed 将资源目录接入自己的工具链
-- 向社区提交自有 Claude 资源条目
+- 查找可复用的 Claude agent、技能包与 MCP 服务器
+- 以 JSON 或 MCP 端点形式在工具链中消费注册表数据
+- 提交 source-backed 的 Claude 资源进入目录
+- 在 Raycast 中浏览 Claude 工作流资源
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  HeyClaude is a file-backed, human-reviewed directory for Claude agents,
-> L9:  1388+ file-backed entries stay useful as both an
-> L28:  1388 entries
+> L9:  1462+ file-backed entries stay useful as both an
+> L29:  10 sections
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `1df7dad1dc59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `5957c8479ad1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # pbek/QOwnNotes
 
-⭐ 5,991 · C++ · GPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pbek/QOwnNotes) · [官网](https://www.qownnotes.org/) · 组织维护
+⭐ 5,991 · C++ · GPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pbek/QOwnNotes) · [官网](https://www.qownnotes.org/) · 个人维护
 
-**本地 Markdown 笔记与待办管理器，支持 Nextcloud 同步**
+**面向个人用户的本地 Markdown 笔记与待办管理软件**
 
-QOwnNotes 是开源纯文本记事本与待办清单管理器，运行于 GNU/Linux、macOS 和 Windows，笔记以 Markdown 纯文本文件存储，可经 Nextcloud/ownCloud 文件同步访问，移动端可通过配套 Android 应用或 WebDAV 客户端查看。功能包括多笔记文件夹、笔记版本与回收站恢复、脚本系统与在线脚本仓库、CalDAV 任务管理、AES-256 加密、便携模式与 Vim 模式。内置 AI 支持（OpenAI、Groq 脚本集成）与 MCP 服务器。安装走发行打包渠道或从源码构建，构建需 Qt 与编译工具链。
+用 C++/Qt 编写的开源纯文本记事本与待办管理器，跨 GNU/Linux、macOS、Windows 运行。笔记以 Markdown 纯文本文件存储，通过 Nextcloud/ownCloud 文件同步在移动设备上编辑检索，也支持 Syncthing、Dropbox。功能包括多笔记文件夹、wiki 式链接、脚本扩展与在线脚本仓库、AES-256 加密、Vim 模式、便携模式、60 多种语言；支持 CalDAV 待办与浏览器扩展摘录。内置 AI 支持：脚本可接入 OpenAI、Groq 等提供商，并内置 MCP 服务器供外部 AI agent 检索笔记。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ QOwnNotes 是开源纯文本记事本与待办清单管理器，运行于 GNU/Li
 
 ## 能力要点
 
-- 笔记存储为纯文本 Markdown 文件，可配合 Nextcloud/ownCloud 同步
-- 脚本系统与在线脚本仓库，支持扩展
-- 内置 AI 支持（OpenAI、Groq）与 MCP server，供外部 agent 检索笔记
-- 笔记版本/回收站恢复、AES-256 加密、便携模式与 Vim 模式
+- 笔记以纯文本 Markdown 文件存储，无需导入即可使用现有文件
+- 与 Nextcloud/ownCloud Notes 同步，支持版本恢复与回收站恢复
+- 内置 AI 支持（OpenAI、Groq 等脚本集成）与 MCP 服务器供外部 agent 读取笔记
+- C++/Qt 实现，支持脚本扩展、AES-256 加密、Vim 模式与便携模式
 
 ## 适用场景
 
-- 在本地以纯文本 Markdown 管理笔记与待办
-- 配合 Nextcloud 在移动设备上查看和编辑笔记
-- 通过浏览器扩展从网页选中文字快速收集笔记
+- 在桌面端管理纯文本 Markdown 笔记并同步到移动设备
+- 配合 Nextcloud/ownCloud 管理待办清单与笔记版本
+- 通过脚本接入 AI 提供商或让外部 AI agent 检索本地笔记
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ QOwnNotes 是开源纯文本记事本与待办清单管理器，运行于 GNU/Li
 
 > L27: QOwnNotes is the **open source notepad** with
 > L101: - built-in **AI support** with script integration for providers like **OpenAI** and **Groq**
-> L195: - A desktop operating system, that supports Qt
+> L102:  - includes a built-in **MCP server** so external AI agents can search and fetch notes securely
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `935b1ed27deb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8700d1afd6b0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 421 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huawei-csl/MACaQ) · [官网](https://huawei-csl.com/blog/macaq/) · 组织维护 · 中文 README
 
-**面向本地推理的模型无关量化工具：文本/图像/视频/音频模型压至低比特**
+**面向本地推理的多模态模型量化工具，支持文本/图像/视频/音频**
 
-MACaQ（Model Agnostic Calibrated Quantization）是一个量化工具与库，用于将文本、图像、视频、音频生成模型量化为 GGUF 或 W4A4 紧凑权重，并配套四种后端运行：llama.cpp（2/3/4-bit GGUF 文本生成）、vLLM（文本生成与 HTTP API 服务）、Diffusers（图像/视频/音频生成）、PyTorch（语音生成 WAV）。另提供 MACaQ-R，在保留原生格式的前提下精炼既有 GGUF 权重码，产物可在标准 llama.cpp 安装上直接运行。README 给出各后端的模型工作流链接与量化质量数据；Ascend 支持通过外部 CANN PR 提供内核。
+MACaQ 是华为 CSL 发布的模型无关校准量化工具：将文本、图像、视频、音频模型量化为低精度格式，输出 GGUF（2/3/4 位）或 W4A4 checkpoint，分别配合 llama.cpp、vLLM、Diffusers、PyTorch 运行。附带 MACaQ-R 流程，可在保持标准 llama.cpp 兼容的前提下精炼已有 GGUF 的权重编码。README 声称可在 32.5 GB 设备内存内 64 分钟量化 122B 参数模型；提供各后端独立环境（Python 3.12）的工作流文档与 Hugging Face 预量化权重下载。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MACaQ（Model Agnostic Calibrated Quantization）是一个量化工具与库，�
 
 ## 能力要点
 
-- 四种后端覆盖文本/图像/视频/音频模型量化与生成
-- MACaQ-R 精炼既有 GGUF 且兼容标准 llama.cpp 运行
-- 支持 2/3/4-bit GGUF 与 W4A4、weight-only 等精度方案
-- 各后端要求 Python 3.12 独立环境，llama.cpp 后端可 CPU 运行
+- 支持 llama.cpp、vLLM、Diffusers、PyTorch 四种后端，覆盖文本/图像/视频/音频模型量化
+- 输出 2/3/4 位 GGUF 及 W4A4 checkpoint，MACaQ-R 精炼后仍兼容标准 llama.cpp
+- 提供 Wan2.2 视频生成的 Diff4Diff 支持（融合 W4A4 kernel，可选 SVD 校正）
+- 提供 Ascend（CANN/torch_npu）W4A4 kernel 的 PR 通道
 
 ## 适用场景
 
-- 把大模型量化成 GGUF 后在本地用 llama.cpp 生成文本
-- 为 vLLM 服务压缩模型权重并输出低精度 checkpoint
-- 量化 Diffusers/PyTorch 的图像、视频、语音生成模型
-- 精炼社区已有 GGUF 以适配自己的负载
+- 将本地大模型量化为 GGUF 后用 llama.cpp 在本地运行
+- 为 vLLM 服务压缩文本模型权重（W4A4 或 weight-only）
+- 量化 FLUX.2/Wan2.2 等扩散模型用于图像与视频生成
+- 对已有 GGUF 做 MACaQ-R 精炼以降低 KL 散度
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ MACaQ（Model Agnostic Calibrated Quantization）是一个量化工具与库，�
 
 ## 证据(README 行号)
 
-> L11: Quantize and run text, image, video and audio models with llama.cpp, vLLM,
-> L28: ## Choose your backend
-> L31: - **llama.cpp**: text generation, 2/3/4-bit GGUF.
+> L14: Quantize and run text, image, video and audio models with llama.cpp, vLLM,
+> L31: ## Choose your backend
+> L34: - **llama.cpp**: text generation, 2/3/4-bit GGUF.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `74775016eb38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cde5f8d02f03` · [字段定义](../../DATASET.md)*

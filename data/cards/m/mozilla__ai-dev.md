@@ -2,17 +2,17 @@
 
 ⭐ 583 · Python · MPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/mozilla/ai-dev) · 组织维护
 
-**Mozilla 用机器学习辅助缺陷与质量管理的分类器工具集**
+**Mozilla 软件工程 AI/ML 工具合集 monorepo**
 
-面向软件工程任务的机器学习项目：从 Bugzilla 与 mozilla-central（Firefox）仓库挖掘数据，训练并提供约 18 个分类器，覆盖缺陷判定、回归检测、测试选择、指派建议、垃圾邮件识别等任务。提供训练脚本与分类脚本，未自行训练时会自动下载已训练模型；训练可经由 PR 描述触发 Mozilla 的 Taskcluster CI 执行。数据与训练好的模型可独立于本工具使用。需 Python 3.14+ 与 uv 管理依赖，libgit2 可能需要安装。
+Mozilla 维护的 monorepo，收录其在软件工程领域的 AI 与机器学习工具，包括 bugbug（用于缺陷分类、测试选择与风险分析的机器学习模型与工具）和 Hackbot（针对 Mozilla 工程系统运行自主 agent 的平台）。仓库按目录组织为 Python 包、agent、可部署服务（含 Hackbot API/UI 与 MCP server）、共享客户端库（Bugzilla/Phabricator/Lando/TestRail）、运维工具与文档，采用 Mozilla Public License 2.0 许可。面向参与 Mozilla 工程系统开发与维护的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MPL-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,24 @@
 
 ## 能力要点
 
-- 约 18 个软件工程分类器：缺陷判定、回归检测、测试选择、指派建议等
-- 未训练时运行分类器会自动下载已训练模型
-- 通过 PR 描述中的关键字在 Taskcluster CI 上触发模型训练
-- 训练数据与生成的模型可独立于工具本身使用
+- bugbug：提供缺陷分类、测试选择与风险分析的机器学习模型
+- Hackbot：面向 Mozilla 工程系统运行自主 agent 的平台
+- 包含可部署服务（Hackbot API/UI、MCP server）与共享客户端库
 
 ## 适用场景
 
-- 对 Bugzilla 缺陷自动分类缺陷类型与是否为回归
-- 为补丁选择需要运行的测试
-- 检测可能引发测试失败或被回退的补丁
-- 基于其生成的数据独立训练自己的模型
+- 为 Mozilla 的缺陷管理与代码评审流程接入机器学习工具
+- 部署 agent 对接 Bugzilla/Phabricator 等工程系统
+- 查找 Bugzilla、Phabricator 等系统的客户端库
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`代码审查` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: Bugbug aims at leveraging machine learning techniques to help with bug and quality management, and other software en
-> L52: - **testselect** - The aim of this classifier is to select relevant tests to run for a given patch.
-> L90: To use a model to classify a given bug, you can run `python -m scripts.bug_classifier MODEL_NAME --bug-id ID_OF_A_B
+> L3: A monorepo for Mozilla's AI and machine learning tools for software engineering: bug and
+> L11: - **Hackbot**: a platform for running autonomous agents against
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `bb80defb8998` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `797e487681cc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 257 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/alienplatform/alien) · [官网](https://alien.dev) · 组织维护
 
-**面向客户云外环境部署软件的基础设施与 CLI**
+**面向开发者：在客户云环境中部署并托管软件的数据平面基础设施**
 
-一套部署到客户自有环境（AWS/GCP/Azure 账户、Kubernetes 集群、离线站点）的数据平面基础设施：manager 作为控制平面中枢，通过 push（云 API 部署）或 pull（Operator 出站连接）两种方式交付更新，提供自动发布、日志回传、远程命令调用，支持最小权限派生与气隙环境的文件夹同步更新。Rust CLI 与 TypeScript SDK 驱动，manager 可自托管或使用 alien.dev 托管。
+Alien 提供BYOC（bring-your-own-cloud）部署基础设施：产品的部分组件可运行在客户的 AWS/GCP/Azure 账户、Kubernetes 集群或完全离线的环境（数据平面），并通过出站连接与厂商自管的控制平面保持通信，支持自动发布、日志回传与远程命令调用。部署方式分 Push（经云 API）与 Pull（客户侧 Operator）；提供 Helm chart、Terraform 模块与 docker 方式自托管 manager，或使用 alien.dev 托管服务。同一 CLI 支持本地开发与发布，另附 TypeScript/Python/Rust SDK，定义的存储/队列等资源映射到各平台原生服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- push/pull 两种部署模式，pull 模式仅需出站连接
-- 气隙环境通过 alien-deploy sync 在断网两侧同步签名更新与报告
-- 从 stack 定义派生最小权限，管理权限不含数据访问
-- 同一资源定义映射到 S3/GCS/Azure Blob/MinIO/Ceph 等平台原生服务
+- Push/Pull 两种部署模式，Pull 模式无需任何入站连接
+- 气隙环境通过 alien-deploy sync 文件夹同步增量更新与回滚
+- 从 stack 定义派生最小权限（provisioning/management/application 三层）
+- TypeScript/Python/Rust SDK 资源抽象映射到 S3/GCS/Azure Blob/MinIO 等
 
 ## 适用场景
 
-- 把服务交付到客户的 Kubernetes 集群或云账户
-- 向完全断网的站点分发与回传软件更新
-- 在客户内网运行 API 或数据连接器而不共享凭证
+- 向企业客户交付需要部署在其自有 AWS/K8s 环境的软件
+- 在无法联网的站点交付并持续更新应用
+- 在客户私有网络内运行 AI agent 的工具执行服务
+- 查询客户私有数据库而不共享凭证
 
 ## 场景标签
 
- · 领域:云基础设施/部署运维
+ · 领域:云基础设施/部署平台
 
 ## 证据(README 行号)
 
 > L9: Some of your product has to run where you don't control the infrastructure: a customer's AWS, Google Cloud or Azure 
-> L125: - remote-worker-ts: tool execution inside the customer's cloud for an AI agent
+> L127: - remote-worker-ts: tool execution inside the customer's cloud for an AI agent
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `f7b065237a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `b184c16b7f2e` · [字段定义](../../DATASET.md)*

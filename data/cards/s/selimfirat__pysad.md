@@ -1,10 +1,10 @@
 # selimfirat/pysad
 
-⭐ 323 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护 · 中文 README
+⭐ 323 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
 
-**Python 流式异常检测库：逐点打分学习，50+ 在线检测器**
+**Python 流式异常检测库：50+ 在线检测器逐点评分**
 
-面向多元与单变量数据流的在线异常检测库：每个到达的数据点即时打分与学习（fit_partial/score_partial），涵盖统计量、森林与草图、子序列、图等类别检测器及 10 种漂移监测器。通过 Conformal/SPOT 等校准器将任意原始分数归一到 [0,1] 并配合过滤器输出告警；提供流式回放器与逐点更新的 AUROC/AUPR 评估，支持用 | 和 & 组合管道、LODA 特征归因解释，并适配 PyOD、River、scikit-learn、CapyMoa。依赖 NumPy/SciPy/scikit-learn，核心无需 JVM。
+面向多变量与单变量数据流的在线异常检测库：每个数据点到达时即用 fit_partial/score_partial 评分与学习，提供 LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等 50+ 检测器，配合 conformal/SPOT 校准器将分数归一到 [0,1] 并生成告警，内置 10 个漂移监测器与 prequential 评估工具（AUROC/AUPR）。可用 `|`/`&` 组合流水线，提供 LODA 特征归因解释，并与 PyOD、River、scikit-learn、CapyMoa 互操作；含 pysad-live CLI、MCP server 及可选 PyO3 Rust 内核。以 pip/conda 包发布，支持 Python 3.11–3.14。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 50+ 在线检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等）与 10 种漂移监测器
-- Conformal/SPOT/高斯尾部校准器统一分数尺度并输出二元告警
-- prequential 评估：17 个 ODDS 数据集、58 条 NAB 序列、信用卡欺诈数据集
-- 可包装 PyOD 检测器、接入 River/scikit-learn/CapyMoa 管道，并提供 MCP server 与可选 PyO3 Rust 内核
+- 50+ 在线检测器覆盖多变量/单变量流，逐点 fit/score 接口统一
+- conformal/SPOT/高斯尾校准器将任意分数转为 [0,1] 概率并触发告警
+- prequential 评估：17 个 ODDS 数据集、58 条 NAB 序列、ULB 信用卡欺诈数据回放
+- 可选 PyO3 Rust 内核加速 4 个检测器，缺失时自动回退 NumPy
 
 ## 适用场景
 
-- 对传感器或日志流逐点做异常打分与告警
-- 含概念漂移的数据流监测（入侵检测、欺诈检测场景）
-- 在终端或浏览器仪表盘中实时观察流的异常分数
-- 复现论文中流式检测算法的 prequential 基准对比
+- 对传感器或日志流做逐点在线异常评分与告警
+- 处理存在概念漂移的长时间序列监测
+- 在 River/scikit-learn 现有流水线中嵌入流式异常检测
+- 通过 MCP server 让 agent 调用异常检测工具
 
 ## 场景标签
 
-`网络安全` `金融量化` · 领域:学习与行业
+ · 领域:机器学习/流式异常检测
 
 ## 证据(README 行号)
 
 > L7:  Streaming anomaly detection in Python for multivariate and univariate data streams.
-> L8:  PySAD scores and learns from each point as it arrives, with calibrated alerts, drift handling, and prequential eval
 > L50: Batch detectors train on a fixed dataset. Streaming detectors update as points arrive, without waiting for a comple
+> L54: Every detector learns from and scores one point at a time with `fit_partial`, `score_partial` and `fit_score_partia
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `77aceadff141` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `37a52ed48fe6` · [字段定义](../../DATASET.md)*

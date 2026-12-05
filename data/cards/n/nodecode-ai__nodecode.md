@@ -2,44 +2,44 @@
 
 ⭐ 297 · Common Lisp · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nodecode-ai/nodecode) · [官网](https://nodecode.ai) · 组织维护
 
-**可自我改写的 Lisp 终端编码 Agent，供开发者使用**
+**Lisp 编程环境中的自改写编码 agent，运行于 SBCL 单进程**
 
-运行于 SBCL Common Lisp 单进程的自我改写 Agent：模型唯一工具是在运行中的程序里 eval Lisp 表达式，定义即时生效、逐文件存为 git 提交，每次启动加载。支持热更新与代际回滚（generations/rollback），上下文自我编辑并逐字召回旧对话。以本地网关接入终端、浏览器、手机、Discord/Telegram/Slack bot 与 RPC 客户端。安装脚本分发，MIT 许可，使用用户自己的 provider key 计费。不提供沙箱，eval 以用户账户权限执行。
+Nodecode 是运行在 SBCL 上的常驻 agent：模型唯一的工具是在运行中的程序里求值 Lisp，定义即时生效并以 git 提交保存，因此它能自己写工具、改自身行为并带代际回滚。更新无需重启，逐个定义热替换；功能以 cell（文件夹单元）形式组织，自带 Discord/Telegram/Slack 机器人、浏览器、手机等客户端，全部连到同一本地网关。支持四种模型接入方言，数据存于 ~/.nodecode/。README 明确说明不带沙箱，eval 以当前用户全部权限运行，建议放容器/VM 中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型通过 eval Lisp 在运行中的程序里自我改写并持久化定义
-- cells 机制扩展聊天室、工具、MCP 服务器、定时任务与多会话协作
-- 上下文自我编辑，旧对话逐字召回而非摘要重写
-- 多客户端（终端/浏览器/手机/bot/RPC）共享同一运行实例
+- 模型唯一工具为 eval：在运行中的 SBCL 进程里求值并保留 Lisp 定义
+- 热更新与代际管理：nodecode generations / rollback N，无需重启
+- cell 机制：机器人、MCP、cron、多会话协作、PR 评审等可插拔单元
+- 本地网关统一终端/浏览器/手机/机器人多客户端
 
 ## 适用场景
 
-- 在终端用自然语言让 Agent 写代码并自行补齐缺失工具
-- 把 Agent 接入 Discord/Slack 聊天室协作
-- 从 Claude Code/Codex 等既有 Agent 导入配置与记忆
-- 多会话在同一任务上协作（team/board cell）
+- 让 agent 在终端里自己编写缺失的工具并长期保留
+- 通过 Discord/Telegram 机器人远程调用同一个 agent
+- 多会话在共享文件夹中协作完成一个任务
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: Nodecode is an agent that rewrites itself. It runs as one process in SBCL, a Common Lisp system, and shells attach 
 > L118: Any provider that speaks one of four wire dialects: `openai-completions`, `openai-responses`, `anthropic` or `goog
+> L126: Nodecode ships no sandbox. `eval` runs Lisp and shell commands with everything your user account can do. The `guar
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2d77b5c1d36e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `04a3fb8b2fbe` · [字段定义](../../DATASET.md)*

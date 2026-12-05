@@ -2,9 +2,9 @@
 
 ⭐ 678 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
-**本地优先的可视化 AI 工作台：连接模型与应用，构建、调试并自动化多 Agent**
+**本地优先的可视化多 Agent 构建与自动化工作台**
 
-FLUJO 是一个开源、本地优先的 AI 工作区：保存模型与应用连接后，以自然语言步骤或可视化流程图构建可复用 Agent，支持分支、循环、子流程与多专家交接。通过 MCP 协议接入文件、浏览器与 API 等工具，提供断点调试、工具审批、定时/Webhook/文件变更等自动化触发，并可通过 OpenAI 兼容 API 或 MCP transport 供 Cline、Cursor 等外部客户端复用。工作区存储在本机，提供 Windows 安装包、npm 与 Docker 等多种安装方式。
+FLUJO 是开源的本地优先 AI 工作区：保存模型与应用连接后，以自然语言步骤或图结构节点（Start/AI/连接应用/Subflow/Finish）构建可复用 Agent，支持分支、循环、子流程与多专家协调。内置可视化调试器（断点、单步、状态检查）、工具调用审批、定时/网页钩子/文件监控等自动化触发，并通过 OpenAI 兼容 API 与 MCP 传输对外暴露流程供 Cline、Cursor 等客户端调用。工作区数据存储在本机；Meetings、Personas、Waves 为实验性功能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ FLUJO 是一个开源、本地优先的 AI 工作区：保存模型与应用连�
 
 ## 能力要点
 
-- 可视化 Agent 构建器：分支、循环、子流程与模型交接
-- MCP 原生连接：工具检查器、交互式 Apps 与本地 MCP 代理
-- 自动化触发器：定时、Webhook、文件/网页变更、流程事件
-- 可视化调试器：断点、单步执行与上下文窗口计量
+- 图形化 Agent 构建器：分支、循环、子流程与 handoff 编排
+- MCP 连接管理：工具/资源/提示浏览、调用前检查器、本地 MCP 代理
+- 可视化调试器与可选工具审批
+- 定时、Webhook、文件、工具轮询、页面变更等多种自动化触发
 
 ## 适用场景
 
-- 把多个模型和工具组合成一个可复用的业务 Agent
-- 定时或事件驱动地在后台运行 Agent 自动化任务
-- 通过 MCP 接入文件、浏览器等本地工具并逐项检查调用
-- 把已配置的流程暴露给 Cursor/Cline 等外部客户端复用
+- 可视化搭建并调试多步骤 Agent 工作流
+- 把保存的流程定时或按事件自动运行
+- 通过 OpenAI 兼容 API 或 MCP 让外部客户端复用自有流程
+- 经 Ollama 使用本地模型构建私有 Agent
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0e772c57c78e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cf7f171b608c` · [字段定义](../../DATASET.md)*

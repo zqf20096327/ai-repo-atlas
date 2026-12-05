@@ -2,9 +2,9 @@
 
 ⭐ 421 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Alchemyst-ai/awesome-saas) · [官网](https://alchemyst-ai.github.io/awesome-saas/) · 组织维护
 
-**为开发者提供的 Alchemyst AI 平台模板与 Agent 项目清单**
+**基于 Alchemyst AI 平台构建 AI 应用的项目模板合集**
 
-由 Alchemyst AI 团队维护的模板合集（Cookbook）：收录社区构建的 5 个 AI Agent 与 20 余个基于 Alchemyst AI 平台的项目模板，涵盖邮件自动化、招聘、深度研究、爬虫营销、PDF 问答等场景；提供平台 API 文档、OpenAPI 链接与 curl 快速开始命令，并通过仓库 topic 与每日定时刷新的机制接收社区贡献，附贡献者排行榜。条目均链接到各自独立仓库，README 本身不含各模板的安装说明。
+Alchemyst AI 团队维护的模板与 agent 合集，收录官方模板与社区提交的基于 Alchemyst AI 平台构建的项目，涵盖邮件自动化、招聘、深度研究、营销、PDF 问答等场景。收录机制：贡献者 fork 仓库、添加指定 topic 后提交 PR，列表每日 UTC 0 点自动刷新，另有贡献者排行榜。README 提供 API 文档与 curl 快速开始示例。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录社区 AI Agent 与官方/社区模板两类条目
-- 提供平台 OpenAPI 与交互式 API 文档入口
-- curl 命令快速开始调用平台 API
-- 按 topic 提交 PR + 每日 UTC 0 点自动刷新收录
+- 收录官方与社区两类基于 Alchemyst 平台的模板
+- 按添加 topic 提交 PR 的社区收录流程，每日自动刷新
+- 提供 OpenAPI 文档、交互式 API Explorer 与 AI-native 文档入口
 
 ## 适用场景
 
-- 为下一个 AI 应用寻找基于 Alchemyst 平台的起步模板
-- 浏览社区已构建的 AI Agent 项目获取思路
-- 把自己做的 Alchemyst 项目提交进清单获得曝光
+- 查找用 Alchemyst 平台构建 AI 应用的起点模板
+- 把自己的 Alchemyst 项目提交到合集获得曝光
+- 参考邮件、招聘、营销等场景的 agent 实现示例
 
 ## 场景标签
 
@@ -37,9 +36,9 @@
 
 ## 证据(README 行号)
 
+> L1: # 🧪 Alchemyst Platform Cookbook
 > L48:  These agents are part of the awesome-saas collection.
 > L83:  ## 📦 Templates
-> L105: This is an ever expanding list - we'll keep on adding open source templates!
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `8d3ebbdde2b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `04d9fb8be002` · [字段定义](../../DATASET.md)*

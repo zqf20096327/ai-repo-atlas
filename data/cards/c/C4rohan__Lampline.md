@@ -2,9 +2,9 @@
 
 ⭐ 240 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/C4rohan/Lampline) · 个人维护
 
-**本机运行与测试电话语音 agent 的自托管平台**
+**在本地构建和测试电话语音 AI Agent 的开源平台**
 
-Lampline 是一个自托管的电话语音 agent 平台：agent 以 YAML/Markdown 文件形式定义（agents as code），可用 vk CLI 做离线 lint 与测试；Evals 功能通过真实电话线路拨打电话 agent，由 AI Test Caller 扮演来电者并按用户写的检查项对转写评分。支持导入/导出 Dialogflow CX 与 CX Agent Studio agent，运行时基于 Pipecat，通话经 Twilio、Telnyx 或 SIP trunk（经 jambonz）接入。免费模式在本机用 Ollama（Qwen3 4B）、Moonshine、Kokoro 运行模型与语音。提供 Claude Code 插件与面向 Claude Code/Cursor/Codex 的四个技能。
+Lampline 是一个开源平台，用于在自己电脑上编写、测试和运行电话语音 Agent。Agent 以 YAML+Markdown 文件形式定义，vk CLI 提供 lint/test/import/export；对话测试在 Claude Code 或 CI 中运行，AI Test Caller 拨打真实电话并按检查项逐条评分。支持从 Dialogflow CX/CX Agent Studio 导入导出，引擎基于 Pipecat，经 Twilio、Telnyx 或 SIP/jambonz 接入通话。可用 pipx 只装测试工具，或用 Docker 起完整平台；--free 模式本地运行 Qwen3/Ollama、Moonshine、Kokoro，无需 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Lampline 是一个自托管的电话语音 agent 平台：agent 以 YAML/Markdow
 
 ## 能力要点
 
-- YAML 定义的电话 agent，vk CLI 支持 lint/test/import/export
-- AI Test Caller 真实拨号并按检查项评分通话
-- 支持 Dialogflow CX 与 CX Agent Studio 双向导入导出
-- 免费路径：本机 Ollama + Moonshine + Kokoro，无需 API key
+- 对话测试以 YAML 编写，vk test 输出逐条通过/失败原因
+- AI Test Caller 经 Google Voice 桥接免费拨打真实电话并评分
+- Dialogflow CX 与 CX Agent Studio 双向导入导出
+- 支持 20 家模型供应商及本地 Ollama（--free 模式无 API key）
 
 ## 适用场景
 
-- 为电话语音 agent 编写对话回归测试并在 CI 中运行
-- 把 Google Dialogflow CX agent 迁移到自托管平台
-- 用编码 agent 自动构建、修复、审查电话 agent
+- 为自己的电话语音 Agent 编写回归测试并在 CI 中运行
+- 将 Dialogflow CX Agent 迁移到本地自托管平台
+- 用编码 Agent（Claude Code/Cursor）构建和修复语音 Agent
+- 对带电话号码的 Agent（Vapi/Retell/IVR）做免费通话评测
 
 ## 场景标签
 
-`语音 Agent` `编码 Agent` `模型评测` · 领域:编码与开发
+`语音 Agent` `模型评测` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L60: **Run it.** The same agents take real calls on hardware you control: a
+> L5:  Write conversation tests for your phone agents, including Dialogflow CX and CX Agent Studio agents,
+> L41: the agent must or must never say, which tools it calls. `vk test` runs them on
 > L69:  🧠 Any model Claude, OpenAI, Gemini, Vertex AI, Azure OpenAI, Bedrock, Groq, Mistral, DeepSeek, Grok and more, or O
-> L70:  🧩 Agents as code Every agent is a folder of YAML and Markdown: reviewed in git, tested with <code>vk</code>, expor
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `47195edc16f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d8af843e4806` · [字段定义](../../DATASET.md)*

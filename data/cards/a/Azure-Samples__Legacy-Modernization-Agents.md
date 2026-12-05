@@ -2,9 +2,9 @@
 
 ⭐ 237 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azure-Samples/Legacy-Modernization-Agents) · 组织维护
 
-**用 AI Agent 把 COBOL 主机代码迁移到 Java/C# 的开源框架**
+**用 AI 智能体将 COBOL 遗留系统迁移到 Java/C# 的框架**
 
-基于 Microsoft Agent Framework 的迁移框架，面向需要改造遗留主机系统的团队：先用无模型调用的 REKT 解析器解析 COBOL/CICS/JCL 并将结构载入 Neo4j，再由多个可编辑 persona 的 Agent（分析、业务逻辑逆向、Java/C# 转换、依赖映射）完成逆向工程与代码转换，支持 Quarkus 或 Spring 目标框架，产出迁移报告与编译状态。通过 doctor.sh 脚本编排流程，附带 Web 门户展示资产全景、AST 与转换过程。
+开源迁移框架，使用 Microsoft Agent Framework 的多个 Agent（分析、逆向工程、业务逻辑抽取、转换）将 COBOL/CICS/Db2/JCL 遗留代码转换为 Java（Quarkus 或 Spring Boot）或 C# .NET。工作流为：本地 .NET 解析器解析 COBOL 并加载 Neo4j 图谱（无模型调用），再经 AI 端点执行站点方言教学、逆向工程与逐程序转换，结果记录于迁移数据库并在 Portal（Estate Mission Control、AST Explorer）中可视化。运行需 .NET SDK 10+、Docker Desktop（Neo4j）与已登录的 AI 端点（Azure、GitHub Copilot 或 OpenAI API Key）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
+- 多 Agent 流水线：分析、逆向工程、业务逻辑抽取到 COBOL→Java/C# 转换
 - 多 Provider 架构：Azure OpenAI、GitHub Copilot SDK、直连 OpenAI
-- REKT 解析 + Neo4j 图谱步骤无模型调用，无需 AI 登录
-- Agent prompt 为 Markdown 文件可编辑，另提供 Prompt Studio 生成与评分
-- 支持按程序、调用闭包或 JCL 任务粒度选择性转换
+- 确定性解析与 Neo4j 依赖图谱（rekt-full 不调用模型）
+- Portal 提供 Estate Mission Control、AST Explorer 与转换波次规划
 
 ## 适用场景
 
-- 把 COBOL/CICS 遗留系统批量转换为 Java 或 C# .NET
-- 转换前解析并核查 AST 覆盖缺口，评估可迁移性
-- 生成业务规则与术语的逆向工程报告供团队阅读
-- 从 JCL 任务出发规划迁移切片与波次
+- 将 COBOL/CICS 主机程序批量转换为 Java Quarkus 或 Spring Boot
+- 迁移前扫描遗产代码库，生成程序、事务、表与数据存储的依赖图谱
+- 用逆向工程生成业务规则、用途与术语表文档
+- 教学站点专有 COBOL 方言以提升解析完整性
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L7: This open source migration framework was developed to demonstrate AI Agents capabilities for converting legacy code 
 > L8: The migration uses Microsoft Agent Framework with a multi-provider architecture supporting **Azure OpenAI** (Respons
-> L41: |**.NET SDK**|10.0+|Download|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `3b4879c792b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `cc0cd49797ec` · [字段定义](../../DATASET.md)*

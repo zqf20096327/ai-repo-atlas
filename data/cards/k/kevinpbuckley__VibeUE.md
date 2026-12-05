@@ -2,9 +2,9 @@
 
 ⭐ 847 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kevinpbuckley/VibeUE) · [官网](https://www.vibeue.com) · 个人维护
 
-**UE5.9 的 MCP 扩展与 AI 编辑器工具集**
+**为 UE5.9 MCP 端点扩展编辑器 AI 工具集的插件**
 
-面向 Unreal Engine 5.9+ 的插件，接入引擎内置 MCP 服务器并注册扩展工具集，覆盖地形/植被、音频、动画资产、Niagara 特效、UMG、高阶 Blueprint、StateTree 绑定与性能剖析等引擎自带工具集未覆盖的领域；提供 34 个 markdown 技能包，任何 MCP 兼容 agent（Claude Code、Cursor、Copilot 等）可通过引擎标准 MCP 端点驱动编辑器。需先启用 Unreal MCP 插件并启动服务器；通过 git clone 安装为项目插件并用构建脚本编译；真实地形工具需免费 API key。
+VibeUE 是面向 Unreal Engine 5.9+ 的 MCP 扩展与 AI 编辑器工具集插件，接入引擎内置的 MCP server 与 ToolsetRegistry，补充引擎自有工具集未覆盖的领域：地形与真实地貌、音频、动画资产、Niagara 特效、UMG、高阶 Blueprint、StateTree 绑定、性能分析（.utrace 解析、独立进程采样）等，并提供 34 个 markdown 技能包。任何 MCP 兼容 agent（Claude Code、Cursor、Copilot 等）可经 Unreal 标准 MCP 端点驱动编辑器。前提是先启用 Unreal MCP 插件并启动服务器；需 Git，经脚本构建项目。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 扩展 UE 5.9 内置 MCP 端点，无需独立服务器
-- 覆盖 landscape、foliage、动画、Niagara、StateTree 绑定、性能剖析等编辑器能力
-- 34 个 markdown 技能包经引擎 AgentSkill 系统按需加载
-- 工具同时注册为 BlueprintCallable，可从 Python 调用
+- 注册进引擎 ToolsetRegistry 的编辑器服务，可经 MCP 工具与 Python 双路径调用
+- 地形工具从 GPS 坐标生成真实世界高度图与要素掩膜
+- 性能分析：读取 .utrace 与日志生成性能摘要、独立进程采样、强制卡顿注入
+- 34 个 markdown 技能包经 Unreal 原生 AgentSkill 系统发现与懒加载
 
 ## 适用场景
 
-- 让 MCP agent 自动化编辑器中的地形与蓝图创作
-- 读取 .utrace 并生成性能摘要、分析卡顿帧
-- 通过 GPS 坐标生成真实世界地形高度图
+- 让 MCP agent 完成 Landscape 雕刻、植被与地形自动化编辑
+- 用 agent 修复稀疏的 Behavior Tree/EQS 图或重命名黑板键
+- 采集并分析 .utrace 里的掉帧、卡顿与线程/GPU 耗时分布
+- 通过 agent 批量移动/重命名资产并回读校验结果
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:游戏开发/AI 编辑器工具
 
 ## 证据(README 行号)
 
 > L17: **VibeUE is the MCP Expansion + AI Editor Toolset for Unreal Engine 5.9+.** Unreal 5.8 added a
+> L18: built-in MCP server and AI toolsets; VibeUE is an **MCP Expansion** that plugs straight into them and
 > L23: Unreal's native `AgentSkill` system. Any MCP-capable agent (Claude Code, Cursor, Copilot, …) drives
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `83326df130e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2b2408803ac0` · [字段定义](../../DATASET.md)*

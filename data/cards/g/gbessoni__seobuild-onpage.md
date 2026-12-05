@@ -2,9 +2,9 @@
 
 ⭐ 268 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gbessoni/seobuild-onpage) · 个人维护
 
-**面向 SEO 从业者的 Claude Code 技能：生成针对 Google 排名与 LLM 引用的页面草稿**
+**给 SEO 从业者的 Claude Code 技能：生成兼顾搜索排名与 LLM 引用的页面草稿**
 
-一个安装到 Claude Code、Codex、OpenClaw 等 agent 的开源技能（SKILL.md + 脚本）。输入关键词后拉取当前搜索结果、分析已排名页面的缺口，按 74 项质量清单生成或改写页面草稿，低于 63/74 分会被标记并输出评分卡。数据层采用 BYOK：核心依赖 DataForSEO 的 SERP/关键词数据，GSC、Ahrefs、SEMRush 可选，无 key 时回退到网页搜索。另提供托管 MCP 端点与免费 AI 可见性审计站点。
+以 Claude Code/Codex/OpenClaw 技能形式分发：按关键词拉取当前搜索结果，分析已排名页面的缺口，按 74 项质量清单生成或重写页面草稿，低于 63/74 分标记问题项并输出记分卡。数据层为 BYOK：核心依赖 DataForSEO，可选接入 GSC、Ahrefs、SEMRush（经 MCP），无 key 时回退到网页搜索。策略编码覆盖传统 SEO、GEO/LLM SEO（200 字符 AI Summary Nugget、500-token chunk 架构）、DOM 信号与本地 GBP 优化。提供免费在线可见性审计与托管 MCP 端点，托管付费计划即将推出。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 74 项质量清单打分，低于 63/74 标记待修复项并输出评分卡
-- GEO 策略：200 字 AI Summary Nugget、500-token chunk 架构、实体一致性事实核验
-- BYOK 数据接入：DataForSEO（核心）、GSC/Ahrefs/SEMRush（可选），无 key 回退网页搜索
-- 支持 Claude Code 插件一键安装及 Codex/OpenClaw/任意 agent 的手动克隆
+- 74 项质量清单，低于 63/74 的草稿被标记并输出记分卡
+- GEO 策略：200 字符 AI Summary Nugget 与 500-token chunk 架构
+- BYOK 数据集成：DataForSEO 核心，GSC/Ahrefs/SEMRush 可选，无 key 回退网页搜索
+- 支持 Claude Code 插件一键安装，另提供 Codex/OpenClaw 手动克隆路径
 
 ## 适用场景
 
-- 为关键词生成对标当前 SERP 前列竞品的页面草稿
-- 输入已有 URL，与排名前 3 竞品对比后改写并附修改说明
-- 本地服务商页面按类别/服务/城市结构化撰写
-- 审计页面在 AI 引擎中的可见性
+- 为新关键词生成对标当前排名页面缺口的内容草稿
+- 重写已有页面并生成逐项修改说明
+- 为本地服务页生成符合本地 SEO/GBP 要求的内容
+- 用免费在线审计检查页面的 AI 可见性
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L3: An open-source skill for Claude Code, Codex, and Grok Bot. It pulls current search results for a keyword, finds gaps
-> L5: The skill is free. You can bring your own DataForSEO key, or skip keys and let the skill fall back to web search. Up
+> L48: - 200-char AI Summary Nugget at top of every page, designed for Perplexity/Gemini/ChatGPT to cite as a consensus so
+> L153: Pages scoring below 63/74 get flagged with specific items to fix. The scorecard is printed at the end of every out
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `73fe56ab31c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2f6aec443743` · [字段定义](../../DATASET.md)*

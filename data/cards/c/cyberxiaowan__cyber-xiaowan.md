@@ -2,15 +2,15 @@
 
 ⭐ 418 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · 个人维护 · 中文 README
 
-**为 Personal Agent 安装的中文思考决策技能包**
+**给 Personal Agent 装的思考决策技能包，帮助理顺写作与业务判断**
 
-一套以 SKILL.md 与 references/ 组织的 Agent 技能包，通过 npx 安装器写入 Claude Code、Codex、Cursor、Qoder 等宿主的 skill 目录，为用户的判断、写作、业务与生活决策提供思考框架。包含 12 条判断原则、Witness/Clarify/Audit/Architect/Act 五种协作姿态路由，及咨询诊断资料包生成；带实验性桌宠模式与升级备份机制。不含私有记忆，不自动发帖或读取消息。
+以 SKILL.md 与 references/ 文件组织的技能包，通过 npx 安装器部署到 Claude Code、Codex、Cursor、Qoder 等宿主的 skill 目录，或以 ZIP 导入 Grok Bot 等支持 Skill 的环境。内部按 Witness/Clarify/Audit/Architect/Act 五种协作姿态路由，通用判断规则与对话、商业判断、隐私、诊断资料整理规则分文件渐进式加载。不自带读写工具与脚本，依赖宿主 Agent 已有的搜索、日历等能力；不诊断心理疾病，不收集遥测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个 npx 命令安装到多个宿主，自动检测本机可用 skill 目录并备份旧版
-- 五种协作姿态按需路由，规则渐进式加载（SKILL.md + references/）
-- 纯思考主脑：不自带读取私有消息或自动发帖脚本，安装器无上传/遥测代码
-- 实验性桌宠模式随 Codex/DSH 会话事件实时切换六种状态
+- npx 一行安装并自动检测本机可用宿主的 skill 目录，升级时自动备份旧版
+- 五种协作姿态按需路由，规则分 SKILL.md 与 references/ 渐进式加载
+- 实验性桌宠模式：六种状态动作，随 Codex/DSH 会话事件本地运行，零依赖
+- 声明隐私边界：不读取私人记忆，安装器无上传与遥测代码
 
 ## 适用场景
 
-- 用 Claude Code/Codex 等宿主时让 AI 帮我理顺混乱的想法并给出明确建议
-- 写长文或自媒体内容时获得点评、改稿和结构梳理
-- 预约咨询前自动整理链接、截图和数据成诊断资料包
+- 脑子里想法很乱时让 Agent 帮我区分事实、解释与未知
+- 做品牌、营销或内容业务中模糊决策时找搭档式判断
+- 写长文或自媒体稿件时让 Agent 点评和改稿
+- 预约咨询前让 Agent 帮我整理标准化诊断资料包
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L11: 我认为接下来就是 Personal Agent 的时代。我希望大家手里的 Agent 更轻一点、更聪明一点：你想做的各种事情、脑子里的需求，直接丢给它就好，让它作为另一个外挂大脑，帮你把各种东西梳理顺。
 > L19: > 面向 **Personal Agent（Grok Bot / Antigravity 等）** 以及 **Codex、Claude Code、Cursor、Qoder** 等环境。她不拥有小晚的私人记忆，也不会冒充小晚本人，但
-> L80: 核心规则仍在 `SKILL.md` 与 `references/`：路由、判断方式和隐私边界不随宿主改变。
-> L128: 详细规则采用渐进式加载：通用判断写在 `SKILL.md`，对话、商业判断、隐私和诊断资料整理分别放在 `references/` 中，只在相关场景读取。
+> L57: npx github:cyberxiaowan/cyber-xiaowan
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d5c831fa6feb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c58aef0e299c` · [字段定义](../../DATASET.md)*

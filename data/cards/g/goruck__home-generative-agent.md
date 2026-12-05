@@ -2,9 +2,9 @@
 
 ⭐ 389 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/goruck/home-generative-agent) · [官网](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) · 个人维护
 
-**Home Assistant 的生成式 AI agent 集成：对话控制家居并分析摄像头**
+**让 Home Assistant 用户用自然语言控制全屋并生成自动化的 AI agent 集成**
 
-一个 Home Assistant 集成，基于 LangGraph 构建 agent，通过工具调用控制 HA 实体、查询历史、分析摄像头画面并用自然语言创建自动化（由 agent 生成 YAML 并注册）。提供 pgvector 长期语义记忆、Sentinel 确定性异常规则引擎与人脸识别（可选 face-service）、内置 STT/TTS 流水线。支持云模型（OpenAI/Gemini/Anthropic）或全本地（Ollama/OpenAI 兼容服务器）。需 Home Assistant 2026.8+、HACS 或手动安装，以及 PostgreSQL with pgvector。
+一个 Home Assistant 集成（HGA），内置基于 LangGraph 的 agent：通过工具控制任意 HA 实体、用自然语言生成并注册自动化 YAML、分析摄像头画面与人脸、维护 pgvector 中的长期语义记忆，并提供 Sentinel 异常检测引擎（确定性规则告警，LLM 仅建议不执行）。支持 OpenAI/Gemini/Anthropic 云端模型或 Ollama/OpenAI 兼容服务器完全本地运行，含内置 STT/TTS 供应商。要求 HA 2026.8+、HACS 或手动安装，以及 PostgreSQL with pgvector。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 基于 LangGraph 的 agent，用工具控制实体、写真实 HA 自动化
-- pgvector 长期语义记忆，跨对话记住偏好
-- Sentinel 异常引擎：确定性规则告警，LLM 只建议不执行
-- 内置 STT/TTS，支持 OpenAI API 或本地 Speaches/faster-whisper
+- LangGraph agent 通过工具控制 HA 实体并生成真实自动化 YAML
+- pgvector 长期语义记忆，跨对话按人记忆偏好
+- Sentinel 异常引擎：确定性安全规则 + HA 安全审计，LLM 只建议不执行
+- 云端（OpenAI/Gemini/Anthropic）与本地（Ollama/OpenAI 兼容）模型均可
 
 ## 适用场景
 
-- 用自然语言对话控制家电并创建自动化
-- 摄像头运动触发分析与陌生人识别告警
-- 全本地部署让智能家居数据不出家门
-- 对家居安全状态做定期审计与异常提醒
+- 用对话直接控制灯光、开关等全屋设备
+- 用一句话生成并注册 Home Assistant 自动化
+- 摄像头画面分析、人脸识别与异常告警推送
+- 本地模型运行，家庭数据不出内网
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` `人脸识别` · 领域:对话与助手
+`AI 助手` `工作流自动化` `人脸识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: A Home Assistant integration that brings a generative AI agent into your smart home. Talk to your home, create auto
 > L21: Most AI conversation integrations are prompt passthroughs: they forward your words to an LLM and read back the answ
+> L37: |**Cloud and edge models**|Use OpenAI, Gemini, Anthropic, or run everything locally with Ollama or any OpenAI-compa
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `90e2965298ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1da077018a03` · [字段定义](../../DATASET.md)*

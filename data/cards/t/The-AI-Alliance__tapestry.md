@@ -2,9 +2,9 @@
 
 ⭐ 319 · Python · 推送 2026-12-04 · [GitHub](https://github.com/The-AI-Alliance/tapestry) · [官网](https://thealliance.ai/projects/tapestry/) · 组织维护
 
-**多方主权 AI 联盟：共同训练基础模型并构建衍生模型**
+**多国联合训练主权基础模型的开源协作项目**
 
-The AI Alliance 发起的全球联盟项目：伙伴组织与个人贡献数据集和算力，共同训练新的基础模型家族；数据与算力所有权保留在伙伴方，伙伴可基于联盟训练的底座模型，用 Tapestry 的开源训练平台构建自有主权衍生模型。当前工作流包括基于 Inglehart–Welzel 文化地图的 LLM 文化对齐、结合联邦学习的联盟训练、合规数据语料建设。仓库提供训练原型代码（src/tapestry/training/consortium/）、可运行示例与架构文档，使用 uv 与 GNU make 进行开发，处于早期协作建设阶段。
+The AI Alliance 发起的全球联盟项目：汇聚参与组织的专业知识、数据集与算力，联合训练一个基础模型家族，伙伴可基于该模型构建并拥有符合自身文化、社会与产业需求的主权衍生模型。仓库内容为项目代码与技术文档，当前处于早期工作流阶段：文化对齐技术、集中式与分布式结合的联盟训练原型（含可运行的 consortium-demo）、数据合规使用规范。开发环境基于 uv 与 GNU make，含测试、格式化、lint 与发布流程。README 面向贡献者，参与方式以提供需求、用例与代码为主。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ The AI Alliance 发起的全球联盟项目：伙伴组织与个人贡献数据�
 
 ## 能力要点
 
-- 伙伴共同训练基础模型家族，数据与算力所有权归伙伴方
-- 开源训练平台支持构建伙伴自有的主权衍生模型
-- 联盟训练原型代码位于 src/tapestry/training/consortium/，附 make consortium-demo 可运行示例
-- 工作流涵盖 LLM 文化对齐（Inglehart–Welzel 地图为初始度量）与联邦学习思路的分布式训练
+- 联盟联合训练基础模型家族，伙伴拥有主权衍生模型
+- 集中式与分布式结合的训练方案，含可运行原型（make consortium-demo）
+- 以 Inglehart–Welzel 文化地图为指标的文化对齐研究方向
+- src/docs/contrib 分层的代码、架构文档与外部贡献结构
 
 ## 适用场景
 
-- 机构加入联盟贡献数据与算力并获取主权衍生模型
-- 研究人员参与文化对齐、联盟训练、数据合规等方向共建
-- 查阅主权 AI 联盟训练的架构文档与技术要求
+- 组织或国家机构参与联合训练并构建自有主权模型
+- 贡献分布式训练或联邦学习相关技术代码
+- 提供符合许可与隐私要求的数据集加入训练语料
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L6: > Project Tapestry is a global consortium of partner organizations and individuals who bring expertise, data sets, a
 > L8: > Our aim is to enable truly _sovereign AI_ by ensuring that ownership of data and compute remains with partners, an
+> L23: * Consortium Training - Tapestry's approach to global model development relies on a balance between centralized and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `cebce11e18b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `8b3f3a6afed5` · [字段定义](../../DATASET.md)*

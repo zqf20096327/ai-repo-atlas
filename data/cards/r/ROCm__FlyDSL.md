@@ -2,9 +2,9 @@
 
 ⭐ 319 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ROCm/FlyDSL) · 组织维护
 
-**面向 GPU 开发者的布局代数 Python DSL 与 MLIR 编译栈**
+**AMD GPU 上编写高性能 kernel 的 Python DSL 与 MLIR 编译栈**
 
-FlyDSL 是 GPU kernel 编写工具链的 Python 前端：通过 layout 代数（Shape/Stride/Layout/Coord）在高层表达 tiling、分区、数据搬运与 kernel 结构，经 @flyc.kernel/@flyc.jit 将 Python 函数追踪为 MLIR 模块，走 Fly dialect 降级到 GPU/ROCDL，编译结果缓存至磁盘并可导出为可链接的 C 对象。用户为编写 AMD GPU kernel 的开发者；安装需 Python 3.10+，GPU 执行需 ROCm 6.x/7.x，源码构建需 LLVM/MLIR 与 C++ 工具链。
+FlyDSL 是面向 GPU kernel 编写的 Python 前端，通过 Fly dialect（MLIR 原生编译栈）以显式 layout 代数表达 tiling、分区、数据搬移与 kernel 结构，编译为可链接的 C 对象。面向在 AMD ROCm 平台上开发算子（GEMM、MoE、Attention、Norm 等）的开发者。多数用户通过 PyPI 安装 wheel 即可，内嵌 MLIR Python 绑定；GPU 执行、测试与基准测试需要 ROCm 环境，源码构建用于开发本工具或定制 MLIR/LLVM。另提供 Claude Code 插件形式的技能包用于 kernel 编写、调试与调优。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ FlyDSL 是 GPU kernel 编写工具链的 Python 前端：通过 layout 代数（
 
 ## 能力要点
 
-- layout 代数（composition/product/divide + 坐标映射）显式表达 tiling/swizzle/vectorization
-- @flyc.jit 追踪 Python 函数到 MLIR 并经 Fly dialect 降级到 GPU/ROCDL
-- JIT 磁盘缓存与 AOT 导出 linkable C 对象
-- 发布为 Claude Code plugin 提供 kernel 编写/调试/剖析技能
+- Python DSL + MLIR 编译栈，@flyc.kernel/@flyc.jit 编译并缓存 kernel
+- 显式 layout 代数：composition/product/divide 与坐标映射
+- 预置 GEMM、MoE、FlashAttention、LayerNorm 等测试覆盖
+- 以 Claude Code 插件发布 kernel 编写/调试/调优技能
 
 ## 适用场景
 
-- 为 AMD Instinct 与 Radeon GPU 编写自定义 GEMM/Attention/Norm kernel
-- 在 Python 中控制 block/warp/thread 各级 tiling 层次并调度 MFMA 指令
-- 导出编译产物供 C/C++ 工程链接调用
+- 在 MI300X/MI350 等 AMD GPU 上编写自定义算子
+- 为推理框架开发 GEMM、Attention 等 kernel
+- 用 @flyc.jit 在 Python 中即时编译并调优 kernel 性能
 
 ## 场景标签
 
- · 领域:深度学习/GPU 编译器
+ · 领域:GPU 编译器/深度学习基础设施
 
 ## 证据(README 行号)
 
-> L8: > A Python DSL and a MLIR stack for authoring high‑performance GPU kernels with explicit layouts and tiling.
-> L14: an end‑to‑end, MLIR‑native compiler stack for GPU kernels. Its core is the `fly` dialect—a first‑class
-> L19: - **FlyDSL (Python DSL)**: author kernels in Python, compile them through the Fly dialect,
-> L227: On first call, `@flyc.jit` traces the Python function into an MLIR module, then compiles it through `MlirCompiler`
+> L10: > A Python DSL and a MLIR stack for authoring high‑performance GPU kernels with explicit layouts and tiling.
+> L16: an end‑to‑end, MLIR‑native compiler stack for GPU kernels. Its core is the `fly` dialect—a first‑class
+> L21: - **FlyDSL (Python DSL)**: author kernels in Python, compile them through the Fly dialect,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e1fcf8efb2d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb3cc41e6477` · [字段定义](../../DATASET.md)*

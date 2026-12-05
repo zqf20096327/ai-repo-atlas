@@ -1,10 +1,10 @@
 # ANDRETRIPOL/OpenGhost
 
-⭐ 307 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ANDRETRIPOL/OpenGhost) · [官网](https://andretripol.github.io/OpenGhost/) · 组织维护
+⭐ 307 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ANDRETRIPOL/OpenGhost) · [官网](https://andretripol.github.io/OpenGhost/) · 个人维护
 
-**面向桌面用户的可视化 AI Agent，边执行边画图讲解**
+**面向桌面用户的可视化 AI agent：执行任务并绘图讲解**
 
-开源桌面 Agent 应用，覆盖 Windows、macOS 与 Linux，基于 Electron 构建，通过 Anthropic 官方 SDK 接入 Claude。Agent 可运行命令、编辑文件、操作 git，并在自带的浏览器工具中点击、输入、读取页面；其自研绘图引擎能解析模型输出，生成 43 类可交互、可编辑的图表与示意图。功能包括多步计划与结果检查、定时例行任务、分层记忆与上下文压缩、Agent Skills 格式、全局快捷聊天与并行迷你聊天。提供三平台安装包与网页试用版。
+基于 Electron 的开源桌面 AI agent，覆盖 Windows/macOS/Linux，发布安装包。自带 agent 引擎（命令执行、文件编辑、git、浏览器操作、计划与权限模式）、自研绘图引擎（43 种图形随回答生成并可就地编辑）与内嵌浏览器。支持多模型并排回答、routine 定时任务、多层记忆与对话压缩、Agent Skills 格式、全局快捷聊天与迷你聊天。依赖 Anthropic 官方 SDK 接入 Claude。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 自研绘图引擎，生成 43 类可交互、可原位编辑的图表
-- 自带浏览器工具，Agent 在用户登录的账号内执行操作
-- 多步计划与完成前检查（测试、构建、页面渲染核验）
-- 分层记忆与滚动摘要压缩，支持 Agent Skills 开放格式
+- 自研绘图引擎，读取模型输出生成 43 种可编辑图形
+- 内嵌浏览器由 agent 自主驱动，可在用户登录的账号内操作
+- 多模型并排回答与融合汇总，token 用量与缓存占比统计
+- routine 定时任务、记忆分层与长对话滚动压缩
 
 ## 适用场景
 
-- 让 Agent 操作浏览器完成登录账号内的批量任务
-- 学习概念时获得配套的可交互图表讲解
-- 设置每日检查、定时提醒等例行自动化任务
-- 在项目文件夹内让 Agent 执行代码修改并验证
+- 让 agent 在浏览器里用我的账号完成网页操作与信息整理
+- 学习新概念时获得配图与图表的解释
+- 定时让 agent 自动执行检查并汇报结果
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L28: OpenGhost is an open desktop agent for Windows, macOS and Linux. It runs commands, edits files, keeps git and works
-> L44: The app stands on two things only: Electron, which gives it a window, and Anthropic's official SDK, which talks to 
 > L38: - **The agent.** The loop, the tools (commands, files, git, web search, pages, PDFs, video frames), the approval ca
+> L44: The app stands on two things only: Electron, which gives it a window, and Anthropic's official SDK, which talks to 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d9127373b451` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d896281f78f6` · [字段定义](../../DATASET.md)*

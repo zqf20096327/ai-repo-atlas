@@ -4,13 +4,13 @@
 
 **Agnes AI 全模态 API 的非官方文档与 Agent 支持 Skill**
 
-面向接入 Agnes AI API 的开发者与 Agent 工具用户，提供两份核心文件：整合官方内容的完整 API 文档（带版本号）与可放入 Skill 目录的 SKILL.md。Skill 加载时自动检查 GitHub 最新 commit 提示更新；内容覆盖文本、图像、视频三模态模型的端点、参数、定价、RPM 与订阅体系，并随官方公告持续同步模型上线/下线状态。维护者为个人，声明为非官方资源。
+本仓库是 Agnes AI API 的非官方帮助资源集合，包含一份带版本号的完整 API 文档（agnes-ai-api-documentation.md）与一个通用支持 Skill（SKILL.md）。将 SKILL.md 放入 AI 工具的 Skill 目录后，Agent 可据此指导新用户接入 Agnes API、诊断 401/400/429 等错误、排查视频排队与图像生成失败，并指导 Thinking、流式输出、工具调用等用法。Skill 声称兼容 Claude Code、Codex、OpenClaw 等工具，加载时检查 GitHub 更新。内容覆盖文本、图像、视频模型的模型名、价格、RPM 与订阅规则，且为非官方维护，口径以官方文档为准。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SKILL.md 兼容 OpenClaw/Claude Code/Codex/Hermes 等 9 个工具，加载时自动检查更新
-- 文档覆盖三端点（Chat Completions/Responses/Anthropic 兼容 Messages）与 Thinking 模式
-- 持续同步官方模型上下线、定价与 RPM 调整（v1.3.6–v1.3.13）
-- 提供 Base URL、认证头与模型名称速记
+- SKILL.md 放入 Skill 目录即可让 Agent 自动完成接入指导与错误诊断
+- 完整 API 文档整合官方接口信息，覆盖文本/图像/视频三模态与价格、RPM、订阅规则
+- 支持版本检查与更新提醒（加载时检查 GitHub 最新 commit）
+- 提供国际站、国内站及国内网络镜像三组 Base URL
 
 ## 适用场景
 
-- 让 Agent 自动指导接入 Agnes AI 并诊断 401/429 等错误
-- 排查视频生成排队与图像生成失败问题
-- 查询模型定价、RPM 限制与订阅配额
+- 让编码 Agent（如 Claude Code）按文档接入 Agnes 全模态 API 生图、生视频
+- 排查 401/400/429 等调用错误与视频排队、图像生成失败问题
+- 查阅各模型价格、RPM、订阅套餐与下线迁移信息
 
 ## 场景标签
 
- · 领域:AI API 文档/知识资源
+`编码 Agent` `教程课程` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: 本仓库是 Agnes AI API 的**非官方帮助资源集合**，包含完整 API 文档与通用支持 Skill，帮助开发者快速接入 Agnes AI 全模态 API（文本、图像、视频）。
-> L50: |`agnes-ai-api-documentation.md`|完整 API 文档|整合官方全部接口信息，供 Agent 读取（**带版本号**）|
-> L51: |`SKILL.md`|通用支持 Skill|兼容 OpenClaw / Claude Code / Claude Desktop / Hermes / Codex / WorkBuddy / Cherry Studio / Op
+> L61: 将 `SKILL.md` 放入你的 AI 工具 Skill 目录，即可让 Agent 自动：
+> L54: |`agnes-ai-api-documentation.md`|完整 API 文档|整合官方全部接口信息，供 Agent 读取（**带版本号**）|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `733e2d8808d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1abf062ad6df` · [字段定义](../../DATASET.md)*

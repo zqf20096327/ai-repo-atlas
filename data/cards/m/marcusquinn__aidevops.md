@@ -2,9 +2,9 @@
 
 ⭐ 481 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
-**面向 AI 开发工作流的 agent 自动化框架与 OpenCode 插件**
+**OpenCode 插件框架：把 AI 编码任务管到可验证交付**
 
-aidevops.sh 是一个 OpenCode 插件与 AI DevOps 框架，将意图推进到经过验证的交付结果：包含 17 个主 agent、2,250+ 子 agent、2,218 个辅助脚本和 111 个 slash 命令，覆盖软件交付、自治运维（Pulse 调度与 worker）、知识留存、安全门控、基础设施与业务流程。通过模型路由按任务匹配能力档位，密钥与私有状态隔离于聊天与 Git 之外，重要操作需人工门控。安装后部署到 ~/.aidevops/agents/，以 CLI 命令进行状态检查与修复。
+aidevops.sh 是 OpenCode 插件与 DevOps 框架，将意图到验证结果的流程组织为共享工作系统：17 个主 agent、2,250+ 子 agent、110+ 斜杠命令、2,218 个辅助脚本；提供模型路由、Git 安全工作流、证据留存、Pulse 定时无人工调度、机密管理与审计。经 Homebrew 或 npm 全局安装，部署 agent 到 ~/.aidevops/ 并配置 OpenCode 运行时；Claude Code 与 Codex CLI 也可作为交互运行时。
 
 ## 筛选速览
 
@@ -16,29 +16,28 @@ aidevops.sh 是一个 OpenCode 插件与 AI DevOps 框架，将意图推进到�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 17 个主 agent、2,256 个子 agent、2,218 个辅助脚本、111 个 slash 命令的源码清单
-- Pulse 每 2 分钟调度无头 worker 处理标记 auto-dispatch 的 issue
-- provider-neutral 的 simple/standard/thinking 工作负载路由档位
-- 密钥管理与 prompt-injection 防御、操作验证与审计追踪
+- 17 主 agent / 2,250+ 子 agent / 111 斜杠命令的结构化 agent 体系
+- 模型路由按 simple/standard/thinking 工作负载分层，provider-neutral
+- Pulse 每 2 分钟调度 headless worker，按仓库 pulse 标记分发
+- 机密管理、提示注入防御、操作验证与审计轨迹
 
 ## 适用场景
 
-- 用 AI agent 从需求描述自动完成实现、验证到 PR 的全流程
-- 让仓库在授权范围内 24/7 自治处理分派的任务
-- 为团队建立带证据门控与知识留存的 AI 协作开发流程
+- 让 AI agent 按证据门控完成从实现到 PR 的完整交付
+- 为多个仓库配置无人值守的定时任务与 worker 调度
+- 把机密与受保护数据隔离在聊天和 Git 之外
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` `代码审查` · 领域:效率与自动化
+`编码 Agent` `模型网关` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **aidevops.sh** is an OpenCode
-> L8: workflows, model routing, operational automation, and service integrations for
 > L167: - **Recommended runtime:** OpenCode; Claude Code and Codex CLI are supported interactive runtimes
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e5ba19ef617f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4138ee5c3e98` · [字段定义](../../DATASET.md)*

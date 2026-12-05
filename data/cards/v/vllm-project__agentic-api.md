@@ -2,9 +2,9 @@
 
 ⭐ 369 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vllm-project/agentic-api) · [官网](https://vllm-project.github.io/agentic-api/) · 组织维护
 
-**vLLM 前的有状态网关，为 agentic 应用承载 Responses/Messages API**
+**面向 vLLM 的有状态 Agentic API 网关（Rust）**
 
-用 Rust 编写的网关层，部署在 vLLM 等推理后端之前，把会话状态、工具调用循环与多轮编排从客户端代码移到服务端。提供 OpenAI 兼容的 Responses API 与 Anthropic Messages API，通过 previous_response_id 或 Conversations API 管理历史；网关侧执行 web search、web fetch、MCP、file search 及可选内嵌代码解释器，工具归属（网关/客户端/上游）由显式模型决定。支持 HTTP/SSE/WebSocket 传输、服务端多 agent 编排、上下文压缩与 OpenTelemetry 观测。SQLite 为默认存储，可切换 PostgreSQL；提供 PyPI 包与 cargo 源码构建。
+以 Rust 编写的网关，置于 vLLM 等推理后端之前，提供有状态的 Agentic API 层：OpenAI 兼容 Responses API、Anthropic Messages API、服务端工具（网页搜索、网页抓取、MCP、file search、可选嵌入式代码解释器）、多 agent 编排、上下文压缩、后台响应与 OpenTelemetry 可观测性。支持 HTTP/SSE/WebSocket 三种传输，默认 SQLite 存储，可切换 PostgreSQL。通过 PyPI wheel 或 cargo 源码构建运行，面向在自己 GPU 上运行开源模型并接入 Codex/Claude Code 等客户端的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- OpenAI 兼容 Responses API 与 Anthropic Messages API，服务端管理会话状态
-- 网关侧工具执行：web search（You.com/Brave/Tavily/SearXNG 等）、web fetch、MCP、file search
-- 显式工具归属模型：网关执行/返回客户端/透传上游三分类
-- 服务端多 agent 编排、上下文压缩、HTTP/SSE/WebSocket 传输
+- OpenAI 兼容 Responses API 与 Anthropic Messages API（/v1/messages）
+- 服务端工具所有权模型：Gateway-owned/Client-owned/Provider-owned 三类路径
+- 服务端多 agent 编排与 previous_response_id 状态续接
+- PyPI wheel（Linux x86_64、macOS Intel/Apple Silicon，Python 3.10+）与 cargo 源码两种安装方式
 
 ## 适用场景
 
-- 用自有 GPU 上的开源模型驱动 OpenAI Codex
-- 让 Claude Code CLI 或 Agent SDK 接入自托管模型
-- 为 agentic 应用免去重复编写客户端工具循环
-- 服务端统一管理多 agent 会话历史与工具执行
+- 在自己的 GPU 上用开源模型驱动 Codex 或 Claude Code 会话
+- 为 agentic 应用集中管理会话状态与工具调用循环
+- 通过服务端编排运行多 agent 工作流
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/推理网关
 
 ## 证据(README 行号)
 
-> L14: vLLM gives you state-of-the-art inference throughput. But real agentic applications need more than raw tokens: they
 > L16: **Agentic API moves it server-side.** It is a Rust-native gateway that sits in front of vLLM and owns the stateful 
+> L36: - ⚡ **Direct vLLM inference**: source builds can call a managed headless vLLM EngineCore through the shared Rust fr
+> L110: The `agentic-api` package on PyPI bundles the Rust gateway, the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `c6b759a312fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `385ab2d5fe4c` · [字段定义](../../DATASET.md)*

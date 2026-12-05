@@ -4,7 +4,7 @@
 
 **面向 AMD Strix Halo 单机的开源推理引擎**
 
-针对 AMD Strix Halo（Ryzen AI MAX+ 395，gfx1151，最高 128 GiB 统一内存）的开源推理引擎，以单一二进制提供文本、嵌入、语音、图像与视频模型的推理服务，对外暴露 OpenAI 兼容 API。内核针对该芯片调优，每个模型附质量报告，缓存针对编码 agent 的长会话重发场景，扩展机制可引入自有模型。代码 MIT 许可，模型权重保留各自发布方条款；支持 Linux 与 Windows。
+针对 AMD Strix Halo（Ryzen AI MAX+ 395，Radeon 8060S/gfx1151，最高 128 GiB 统一内存）的推理引擎：单个二进制提供文本、嵌入、语音、图像与视频模型服务，暴露 OpenAI 兼容 API，内核针对该芯片调优。为重发长对话的编码 agent 设计缓存，通过扩展机制接入更多模型；每个模型附带质量报告，与独立参考输出对比。支持 Linux 与 Windows，通过 podman 容器或 Debian/Nix/源码方式安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一二进制服务文本/嵌入/语音/图像/视频模型，OpenAI 兼容 API
-- 内核针对 Strix Halo 芯片调优，附模型质量报告
-- 扩展注册表可安装社区模型扩展（gufo extension install）
-- 缓存面向编码 agent 的长会话重发场景
+- 单二进制提供文本/嵌入/语音/图像/视频模型的 OpenAI 兼容 API
+- 内核针对 Strix Halo 芯片调优，支持最高 128 GiB 统一内存
+- 为 coding agent 长对话重发场景设计的缓存
+- 扩展注册表可安装官方与社区扩展以新增模型
 
 ## 适用场景
 
-- 在 Strix Halo 单机上本地跑文本、图像、语音模型
-- 为 Open WebUI、OpenAI SDK、Codex 等 agent 提供本地推理后端
-- 通过扩展机制接入自定义模型
+- 在 Strix Halo 单机上本地部署并服务多模态模型
+- 为编码 agent 提供 OpenAI 兼容的本地推理端点
+- 运行 ASR、TTS、图像与视频生成等工作负载
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: Gufo is an open-source inference engine for one machine: AMD Strix Halo, the
 > L13: OpenAI-compatible APIs, from a single binary with kernels tuned for that chip.
-> L76: gufo serve llm --served-model-name flash-next \
+> L85: Any OpenAI client works with the base URL `http://localhost:8080/v1`: Open
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0669874ce60c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `57df0c0452ad` · [字段定义](../../DATASET.md)*

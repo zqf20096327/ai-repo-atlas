@@ -2,9 +2,9 @@
 
 ⭐ 248 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/onnx/turnkeyml) · 组织维护
 
-**面向 ONNX 工作流的 no-code CLI 工具链**
+**面向 ONNX 工作流的无代码 CLI 工具链**
 
-TurnkeyML 提供无代码 CLI `turnkey`，用于发现 PyTorch 模型、导出为 ONNX，并以可配置序列运行工具链。源码方式安装，要求 Python 3.11，测试覆盖 Windows 与 Linux；支持插件扩展自定义工具与设备，可选模型与 Slurm 依赖。项目由 ONNX Model Zoo SIG 赞助，Lemonade SDK 已拆分至独立仓库需单独安装。
+TurnkeyML 提供 `turnkey` 命令行工具，用于发现 PyTorch 模型、将其导出为 ONNX 格式，并按可配置序列运行工具链。要求 Python 3.11，支持 Windows 与 Linux，可从 PyPI 安装或源码检出开发；提供插件机制扩展自定义工具与设备，另附演示、工作流指南与 CLI/API 参考文档。原仓库中的 Lemonade SDK 已迁移至独立仓库，需单独安装。项目由 ONNX Model Zoo SIG 赞助维护，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ TurnkeyML 提供无代码 CLI `turnkey`，用于发现 PyTorch 模型、导出�
 
 ## 能力要点
 
-- no-code CLI 发现 PyTorch 模型并导出 ONNX
-- 以可配置序列运行工具链中的工具
+- 无代码 CLI 发现 PyTorch 模型并导出为 ONNX
+- 可配置序列运行工具链
 - 插件机制扩展自定义工具与设备
-- 支持 Slurm 可选依赖
+- 内置自测模型，支持 Bash 与 PowerShell
 
 ## 适用场景
 
 - 将 PyTorch 模型批量导出为 ONNX 格式
-- 为 ONNX 模型组织可配置的工具执行序列
-- 通过插件接入自定义工具与设备
+- 以命令行方式串联 ONNX 模型处理流程
+- 通过插件为自有设备/工具接入 Turnkey 工作流
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:AI 工具链/模型工作流
 
 ## 证据(README 行号)
 
 > L7: TurnkeyML provides a no-code CLI for ONNX workflows. Use `turnkey` to discover
 > L8: PyTorch models, export them to ONNX, and run tools in configurable sequences.
-> L46: - Plugins: extend Turnkey with custom tools and devices.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `017bca8a0af4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f5a12a74b40b` · [字段定义](../../DATASET.md)*

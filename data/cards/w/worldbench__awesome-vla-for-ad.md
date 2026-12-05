@@ -2,9 +2,9 @@
 
 ⭐ 535 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/worldbench/awesome-vla-for-ad) · [官网](https://worldbench.github.io/vla4ad) · 组织维护
 
-**自动驾驶 VLA/VA 模型综述论文配套的文献清单**
+**面向自动驾驶研究者的 VLA 模型综述与论文清单**
 
-面向自动驾驶领域的综述型清单，梳理 Vision-Action 与 Vision-Language-Action 模型的演进，将方法组织为端到端 VLA 与双系统 VLA 两大范式，并按 Action-Only、Perception-Action、图像世界模型等类别按时间顺序列出各模型及对应论文、会议、网站与 GitHub 链接。配套提供 arXiv 论文、项目页与 HuggingFace 排行榜。面向自动驾驶研究人员，供文献调研与论文引用。
+一份自动驾驶领域 Vision-Language-Action（VLA）模型综述配套的 awesome 清单，将方法组织为端到端 VLA 与双系统 VLA 两大范式，并按时间顺序分类收录 Vision-Action（动作模型、感知-动作模型、图像世界模型）等方向的论文条目，每条附论文出处、发表会议与代码/主页链接。提供 arXiv 论文、项目主页与 HuggingFace 排行榜，附 BibTeX 引用条目并接受社区 PR 补充。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 综述配套 awesome 清单，按两大 VLA 范式组织
-- 按时间顺序收录 Action-Only / Perception-Action / 世界模型等类别条目
-- 提供论文、项目页与 HuggingFace 排行榜入口
+- 按两大范式（End-to-End / Dual-System VLA）组织方法谱系
+- 分三类时间序列收录论文：动作模型、感知-动作模型、图像世界模型
+- 提供 arXiv 综述、项目页与 HuggingFace Leaderboard 入口
+- 含两篇综述的 BibTeX 引用并开放社区贡献
 
 ## 适用场景
 
-- 调研自动驾驶端到端与 VLA 模型的相关文献
-- 查找某个自动驾驶模型的论文与代码链接
-- 引用该综述作为研究背景材料
+- 调研自动驾驶 VLA / 端到端驾驶模型的研究进展
+- 为自动驾驶规划模型寻找基线方法与开源代码入口
+- 综述写作时查找按范式与年份组织的相关工作
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+ · 领域:自动驾驶/科研知识聚合
 
 ## 证据(README 行号)
 
-> L6: # :sunglasses: Awesome VLA for Autonomous Driving
 > L10: This survey reviews **vision-action (VA)** models and **vision-language-action (VLA)** models for autonomous drivin
-> L47: |Model|Paper|Venue|Website|GitHub|
+> L17: For more details, kindly refer to our :books: Paper, :globe_with_meridians: Project Page, and :hugs: HuggingFace Le
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `353be4c43243` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `36587de3225d` · [字段定义](../../DATASET.md)*

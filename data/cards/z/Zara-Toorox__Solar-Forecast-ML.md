@@ -2,9 +2,9 @@
 
 ⭐ 319 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Zara-Toorox/Solar-Forecast-ML) · [官网](https://solarforecastml.com/en/) · 个人维护
 
-**Home Assistant 本地 AI 光伏发电预测集成，数据不出户**
+**本地 AI 光伏发电预测的 Home Assistant 集成**
 
-运行在 Home Assistant 内的太阳能发电预测集成，用本地注意力 Transformer 在用户自家硬件上训练并每日重算，输出 72 小时逐小时预测、准确率与偏差等质量指标，结果发布为 HA 传感器。以多年气象气候数据预训练的模型为基础，再学习用户屋面（遮挡、逆电器限制、面板分组）。要求 DC 功率传感器与系统参数，不支持无 DC 读数或交流耦合电池系统。核心代码经 PyArmor 保护，专有非商业许可。
+运行在 Home Assistant 内的光伏发电预测集成，使用本地注意力 Transformer 模型，无需云 AI 服务。系统基于多年度天气与气候数据预训练，再在用户自身传感器测量上持续学习，构建发电数字孪生，生成 72 小时逐小时预测并度量预测质量。要求直流功率传感器、系统几何参数及 Home Assistant 2026.3.0+。通过 HACS 安装；可选 STATS 伴侣模块提供界面与仪表卡片（部分为付费功能），核心代码以 PyArmor 保护，许可为专有非商业。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本地注意力 Transformer，在 Home Assistant 硬件上训练与推理，无需 TensorFlow/PyTorch
-- 多年气象气候数据预训练模型，再学习用户自身安装条件
-- 72 小时逐小时预测并量化展示准确率、偏差与可用数据天数
-- 无遥测、无云训练，模型权重本地加密存储
+- 本地 Attention Transformer，在用户硬件上训练与推理，不经 TensorFlow/PyTorch
+- 基于多年度天气气候数据预训练，再学习用户自身安装特征（阴影、逆变器限幅）
+- 72 小时逐小时预测，每日重算并输出准确率与偏差度量
+- 数据完全本地：无遥测、无云训练，模型权重本地加密存储
 
 ## 适用场景
 
-- 不依赖云服务预测自家光伏每日发电量
-- 结合动态电价做电池智能充电排程
-- 在 Home Assistant 仪表盘展示发电预测与实时能量流
+- 在 Home Assistant 中获取本屋顶的 72 小时逐时光伏发电预测
+- 配合电池做低价时段智能充电与太阳能预留
+- 本地化分析家庭能耗、成本与回本周期
+- 为热泵、储能与壁挂充电桩获得本地计算的用电建议
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  The first and only Home Assistant integration that forecasts solar production with a local AI — a transformer with 
-> L35: Solar Forecast ML runs a complete local AI stack inside Home Assistant. It trains on your measurements, corrects it
+> L42: - **A transformer with attention, inside Home Assistant.** Not a call to a remote model — the architecture itself r
+> L50: Solar Forecast ML builds a **digital twin of your system** instead: solar physics, weather data, your system geomet
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `9d88c78d78a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c410730d8429` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 278 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
-**macOS 本地会议转录工具：自动录制并离线生成会议纪要**
+**macOS 本地会议转录工具：自动录制 Teams/Zoom/Webex 并生成纪要**
 
-面向 macOS 的菜单栏应用：自动检测 Teams/Zoom/Webex 会议并双轨录制（应用音频+麦克风），在本机用 WhisperKit 或 Parakeet TDT v3 转录，经 FluidAudio 声纹分离说话人，再通过 Claude Code CLI 或 OpenAI 兼容端点（Ollama、LM Studio 等）生成 Markdown 会议纪要；全程本地处理，无账户与订阅。支持自定义词表、说话人识别、Notion 导出、record-only 外接处理模式及本地 HTTP 自动化 API。需 macOS 14.2+，摘要需配置一个 LLM 提供方。
+面向 macOS 的菜单栏应用，检测到 Teams、Zoom 或 Webex 通话时自动录制，在设备端完成转录与说话人分离，并借助用户自己的 Claude Code CLI 或 OpenAI 兼容 API（如 Ollama、LM Studio）生成 Markdown 会议纪要。提供双引擎转录（WhisperKit、Parakeet TDT v3）、双轨说话人分离、自定义词表、语音识别与 Notion 导出。需要 macOS 14.2+，并要求配置一种摘要模型接入方式。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 本地双引擎转录：WhisperKit（99+ 语言）与 Parakeet TDT v3（25 种欧盟语言，~50 MB）
-- 双轨 diarization：应用音频与麦克风分别分离说话人，最多支持 8 人（Nemotron 3）
-- 摘要 LLM 可选：Claude Code CLI、Ollama、LM Studio 或任意 OpenAI 兼容 API
-- 本地自动化 API 与 live transcript 文件，可被本地 agent 调用
+- 自动检测 Teams/Zoom/Webex 通话并开始录制（基于 power assertion，无需屏幕录制权限）
+- 双引擎设备端转录：WhisperKit（99+ 语言）与 Parakeet TDT v3（25 种欧盟语言）
+- FluidAudio 说话人分离，支持最多 8 人的重叠说话模式
+- 纪要生成支持 Claude Code CLI、Ollama、LM Studio 等任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 开会时自动录制并生成本地会议纪要，音频不出本机
-- 法律/医疗/NDA 场景下替代云端记录服务
-- 用本地 Ollama 模型按自定义 prompt 生成结构化纪要
-- 通过本地 HTTP API 把转录流水线接入自己的工作流
+- 录制线上会议并自动生成结构化会议纪要
+- 音频不能离开本机的保密会议转录（法务、医疗、NDA 场景）
+- 从已保存的转录文本补生成会议纪要
+- 导入 WAV/MP3 等多格式音频做转录与说话人分离
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ef069c9783eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `179ab9b998a5` · [字段定义](../../DATASET.md)*

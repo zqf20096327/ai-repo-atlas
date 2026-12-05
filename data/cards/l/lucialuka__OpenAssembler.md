@@ -2,9 +2,9 @@
 
 ⭐ 234 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/lucialuka/OpenAssembler) · 个人维护
 
-**把 Python/CUDA ML 代码编译为 NVIDIA SASS/cubin 的编译器**
+**把 Python/CUDA ML 仓库编译为 NVIDIA SASS/cubin 的编译器**
 
-OpenAssembler 是一个开源编译器，将自定义 GPU kernel（PTX、@kernel 标注的 Python、CUDA C/C++ 设备源码）和 Python 模型图编译为 NVIDIA SASS 与 cubin，经 CUDA 驱动加载执行。提供交互式 shell 与 inspect/compile/run/cnr 命令，后端可选 Modal、本地 Linux 或 SSH。限制明确：仅针对 A100/SM80，只支持有界编译契约，不支持的算子显式报错。Apache 2.0，要求 Python 3.12+。
+OpenAssembler 是面向 A100/SM80 的 GPU 编译器：读取 PTX、@kernel 标注的 Python 内核、CUDA C/C++ 设备代码与 PyTorch 模型仓库，经 PTX 中间层由自研后端生成 SASS 与 cubin，通过 CUDA 驱动加载执行；提供 inspect/compile/run/cnr 交互式 CLI，后端可选 Modal、本地或 SSH。README 声明仅支持有界编译契约，任意 Python 程序及 SM80 以外架构不支持；macOS 仅支持本地编译，GPU 执行需经 Modal 或 SSH。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OpenAssembler 是一个开源编译器，将自定义 GPU kernel（PTX、@kernel
 
 ## 能力要点
 
-- 支持 PTX、@kernel Python、CUDA C/C++、PyTorch 模型图四类输入
-- 原生后端完成指令选择、寄存器分配、依赖调度与机器码编码
-- 交互式 shell 提供 inspect/compile/run/cnr 工作流与 Tab 补全
-- 后端可选 Modal 云 GPU、本地 Linux（需 CUDA 工具链）或 SSH
+- 读取 PTX、@kernel Python、CUDA C/C++ 与 PyTorch 模型仓库并编译为 SASS/cubin
+- 提供 inspect/compile/run/cnr 交互式 CLI，后端支持 Modal、本地与 SSH
+- 模型编译捕获 CPU PyTorch 图（torch FX）并生成原生内核
+- README 给出 20 项 A100 测量结果与对比数据
 
 ## 适用场景
 
-- 为自己的 ML 仓库中的自定义 kernel 生成原生 GPU 机器码
-- 无本地 NVIDIA 硬件时通过 Modal 在 A100 上编译验证
-- 对 GEMM 等有界形状契约生成专用 kernel
+- 为 A100 上的 LLM 训练/推理编译自定义 GPU 内核
+- 把现有 PyTorch 模型仓库编译为原生内核后运行
+- 没有 GPU 时通过 Modal 远程完成编译与执行
 
 ## 场景标签
 
- · 领域:开发工具/编译器后端
+ · 领域:机器学习基础设施/编译器
 
 ## 证据(README 行号)
 
 > L5: **Compile customized GPU kernels and Python model graphs to native NVIDIA SASS and cubins.**
-> L7: OpenAssembler targets **A100 / SM80**. Its native backend selects instructions,
 > L42: directory: `inspect`, `compile --backend modal --verify`, then
+> L54: Local Linux supports compilation and execution with the required CUDA toolkit,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ce2c0b8b4e24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8d43348924c6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 469 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/toolsdk-ai/toolsdk-mcp-registry) · [官网](https://toolsdk.ai) · 组织维护 · 中文 README
 
-**面向开发者的 MCP 服务器注册表与统一执行网关**
+**MCP 服务器注册表与统一网关，供 AI 应用发现并调用工具**
 
-自托管的 MCP Registry 与 Gateway：收录 6173 个 MCP 服务器的结构化 JSON 配置与工具元数据，通过统一 HTTP API 或标准 MCP 端点桥接本地 STDIO 包与远程 Streamable HTTP 服务器；内置沙箱执行（Sandock/Daytona/E2B）、OAuth 2.1 代理与 Meilisearch，支持 Docker Compose 一键部署，并提供 npm 包、公开 JSON 索引与 Vercel AI SDK 适配器供应用集成。目录贡献采取 PR 提交制，未验证条目与已验证（validated）条目分级展示。
+自托管的 MCP Registry 与 Gateway：收录 6275 个 MCP 服务器的结构化 JSON 配置与工具元数据，按类别组织目录。提供 Docker Compose 一键部署，包含 HTTP API、MCP Gateway 与 Meilisearch；网关将本地 STDIO 包与远程 Streamable HTTP 服务器统一暴露在 /mcp/<registry-key> 端点供 MCP 客户端连接。支持 OAuth 2.1 代理、沙箱执行（Sandock/Daytona/E2B）、联邦发现（本地与官方 MCP Registry），并通过 npm 包、公开 JSON 索引与托管 API 供集成，含 Vercel AI SDK 适配器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 6173 个 MCP 服务器的结构化 JSON 注册表，按类别组织
-- 统一网关：一个 HTTP API/标准 MCP 端点执行 STDIO 与远程服务器工具
-- 沙箱隔离执行（Sandock、Daytona、E2B）与 OAuth 2.1 代理
-- Docker Compose 自托管部署，含 Meilisearch 与 OpenAPI 文档
+- 6275 个 MCP 服务器的结构化 JSON 注册表与分类目录
+- 统一网关：STDIO 与 Streamable HTTP 经 HTTP API 或标准 MCP 端点访问
+- OAuth 2.1 代理与沙箱隔离执行（Sandock/Daytona/E2B）
+- npm 包 @toolsdk.ai/registry 与公开 JSON 索引提供注册表数据
 
 ## 适用场景
 
-- 为 AI 应用发现并接入 MCP 服务器工具
-- 自托管私有 MCP 网关统一管理内部工具
-- 构建 MCP 目录/发现服务时直接消费公开 JSON 索引
-- 将自己的 MCP 服务器提交到社区目录获取曝光
+- 为 AI 应用查找并接入现成的 MCP 工具
+- 自托管 MCP 网关统一管理内部与外部工具
+- 基于公开 JSON 索引构建自己的 MCP 目录/发现服务
+- 向社区目录提交自己的 MCP 服务器
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 生态
+ · 领域:AI 基础设施/MCP 生态
 
 ## 证据(README 行号)
 
 > L7: Discover MCP servers. Connect AI applications. Execute tools through one gateway.
-> L148: - **Structured Registry** - 6173 MCP servers organized by category, with reusable JSON configurations and tool met
+> L148: - **Structured Registry** - 6275 MCP servers organized by category, with reusable JSON configurations and tool met
 > L150: - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `711b2080fb58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2849f87d234b` · [字段定义](../../DATASET.md)*

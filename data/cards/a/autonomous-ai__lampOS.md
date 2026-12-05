@@ -2,9 +2,9 @@
 
 ⭐ 597 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/autonomous-ai/lampOS) · [官网](autonomous.ai/lamp) · 组织维护
 
-**为 Autonomous 台灯编写感知、移动、发光与对话程序的 SDK 与 OS**
+**给 Autonomous 台灯编程的开源 OS：感知、移动、发光、对话**
 
-lampOS 是 Autonomous 台灯随附的操作系统，本仓库为开发者指南：通过 Python 库与 `lm` CLI 连接台灯，读写其 eyes/ears/voice/body/tasks 等程序发布的 topics 与 services；支持快速思考（台灯内置聊天模型）与慢思考（OpenClaw 或 Hermes 代理，语音时也可用 Claude Code、Codex、OpenCode）。提供 CLI、无代码 Physical Skills、Python 教程与完整示例程序四部分，并支持把技能或程序部署到台灯上独立运行；无实体灯时可用 `lm sim` 模拟器。
+lampOS 是 Autonomous 台灯随附的操作系统，将灯体拆为多个程序：lamp-eyes 视觉、lamp-ears 听觉、lamp-voice 语音、lamp-body 运动、lamp-tasks 思考，程序间通过 topics/services 通信。开发者从笔记本经 Wi-Fi 以 Python 库或 WebSocket/JSON 桥接任意语言编程，可用 lm CLI 无代码操作，支持模拟器（lm sim）、3D 镜像、Physical Skills 与程序部署到灯上独立运行。快思考走灯内聊天模型，慢思考交给灯上的 agent（OpenClaw 或 Hermes），语音场景也可用 Claude Code、Codex、OpenCode。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ lampOS 是 Autonomous 台灯随附的操作系统，本仓库为开发者指南�
 
 ## 能力要点
 
-- Python 库 + `lm` CLI 访问台灯的 topics/services，其他语言可经 WebSocket/JSON 直连桥接
-- 快思考用台灯内置聊天模型，慢思考走 OpenClaw/Hermes 代理
-- 无代码 Physical Skills：动作、灯光与语音技能可推送到台灯自主触发
-- `lm sim` 模拟器与 `lm mirror` 3D 预览，无需实体灯即可开发
+- topics/services 消息架构连接视觉、听觉、语音、运动与思考程序
+- lm CLI 无代码操作：发现设备、读取传感、发布消息、部署程序
+- Physical Skills 以两个小文件定义动作、发光与语音，无需代码
+- lm sim 模拟器与 lm mirror 3D 镜像支持无硬件开发
 
 ## 适用场景
 
-- 为自己的台灯编写感知房间、点头、发光的定制程序
-- 用无代码 Physical Skills 做主动提醒（晚安、庆祝）
-- 在浏览器里实时观察台灯状态并回放 topic 记录
-- 把程序部署到台灯上脱离电脑长期运行
+- 为自己的台灯写 Python 程序控制动作、灯光与语音
+- 用模拟器在没有硬件时开发与调试
+- 部署程序到台灯上全天独立运行（如番茄钟助手）
+- 定义触发式 Physical Skill，如进门问候或深夜自动休眠
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b6a49445c90a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `17eb18e2b2b1` · [字段定义](../../DATASET.md)*

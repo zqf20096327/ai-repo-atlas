@@ -2,9 +2,9 @@
 
 ⭐ 842 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ls1intum/Artemis) · [官网](https://docs.artemis.tum.de) · 组织维护
 
-**高校可自托管的编程交互学习平台，提供自动反馈与测评**
+**供大学部署的交互式学习平台，提供自动评分与个别反馈**
 
-面向高校的交互式学习平台：支持编程、建模（UML）、测验、文本、文件上传等练习类型，提交自动构建、测试与分析并生成反馈；内置版本控制（LocalVC）与持续集成（LocalCI），含考试模式、查重、能力地图与学习路径等自适应功能。AI 能力（Iris 虚拟导师、Athena 反馈建议、Hyperion 练习创作）为可选、由配置门控。架构为 Angular 客户端 + Spring Boot 服务端，数据存 PostgreSQL，通过 Docker Compose/Ansible/Helm 部署，亦可由 TUM 团队托管。
+Artemis 是开源的交互式学习平台，支持编程、建模、测验、文本、文件上传等练习类型，内置版本控制与持续集成，编程提交自动构建、测试与评分，考试模式含变体题目与查重。面向大学与学校，各机构可自托管运行。AI 部分（Iris 虚拟导师、Athena 反馈建议、Hyperion 练习编写）为可选服务，需通过配置开启，教师保留最终评定责任。生产部署由服务端、PostgreSQL 数据库与构建代理组成，提供 Ansible 自动化方案。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 编程练习自动构建、测试与基于测试用例的反馈，模板覆盖 20 种语言
-- 内置 LocalVC 与 LocalCI，无需外部版本控制或 CI 系统
-- 考试模式含按学生的练习变体、试运行与抄袭检测（JPlag）
-- Iris/Athena/Hyperion 等 AI 服务为可选集成，配置门控
+- 编程练习自动构建、测试与评分，内置 LocalVC 与 LocalCI，无需外部版本控制或 CI 系统
+- 支持 20 种语言模板，任何可在构建容器中运行的语言均可添加
+- Iris/Athena/Hyperion AI 服务为可选、由配置门控
+- 提供在线考试模式：逐生变体、测试运行、查重与学生评审
 
 ## 适用场景
 
-- 高校为大规模编程课程提供自动评分与个性化反馈
-- 组织带变体题目与查重的在线考试
-- 接入 Moodle 等 LMS（通过 LTI）并自托管运营
-- 为学生提供可选的 LLM 虚拟导师与反馈建议
+- 大学在大规模编程课程中提供自动评分与个别反馈
+- 组织带查重与逐生变体的在线考试
+- 通过能力与学习路径做自适应学习
+- 通过 LTI 集成到 Moodle 等已有 LMS
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L34: - **Responsible AI support.** Iris, Athena, and Hyperion are optional, configuration-gated
-> L105: Artemis integrates with the EduTelligence suite of
-> L190: Artemis is decomposed into an application client (Angular) and an application server (Spring Boot).
+> L106: Artemis integrates with the EduTelligence suite of
+> L109: **Hyperion** is Artemis-native AI-assisted exercise authoring built on Spring AI. All of them are
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fd11be54c91e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e09cf1b8620a` · [字段定义](../../DATASET.md)*

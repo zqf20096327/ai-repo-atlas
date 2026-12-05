@@ -2,9 +2,9 @@
 
 ⭐ 704 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI 机器人团队服务：多机器人协作与任务核验**
+**自托管单二进制的多 AI bot 协作团队应用**
 
-以单个 Rust 二进制（内嵌 React 网页）分发的自托管机器人团队应用：机器人通过 @mention 交接工作，任务以卡片形式呈现在 Mission board，仅当本体验证通过才标记 Verified；支持多个空间、定时例程、审批卡（支付操作始终需确认）、带来源核验的事实引用、IMAP/GitHub 只读松散事项发现。可运行于 Mac/Linux/Windows 桌面应用或服务器，接入已有的 Claude、Codex、Grok CLI 账号或 API key。AGPL-3.0 许可，无遥测。
+以单个 Rust 二进制（内嵌 React Web 应用）提供的自托管 bot 团队运行环境：多个 bot 通过 @mention 交接任务，Mission 看板以卡片追踪，任务仅在 kwant 自身运行检查后标记 Verified。支持按空间隔离 bot、账号与审批规则，多引擎账号按优先级回退，定时例程与收件箱跟踪待办。接入方式为已有的 Claude/Codex/Grok CLI 登录或 Anthropic/OpenAI/xAI API key。付款命令始终弹审批。提供 Mac/Linux/Windows（beta）桌面应用与服务器部署，许可为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 ~40MB Rust 二进制，Web 应用内嵌，支持桌面与服务器部署
-- Mission board：仅当本体验证通过才标记 Verified，并保留证据收据
-- 多账号管理：多引擎账号、默认与优先级、用量耗尽自动切换
-- 风险步骤审批卡机制，支付操作在所有模式下均需确认
+- 单 ~40 MB Rust 二进制内嵌 Web 应用，无遥测、无注册
+- bot 间 @mention 交接，任务需 kwant 自跑检查才标记 Verified
+- 每引擎多账号与优先级回退（Claude/Codex/Grok CLI、Anthropic/OpenAI/xAI key）
+- 风险步骤审批卡与付款命令强制审批
 
 ## 适用场景
 
-- 在自有服务器或笔记本上运行一组协作 AI 机器人
-- 为高风险操作（如 git push、支付）设置审批控制
-- 按工作/个人/家庭分空间管理不同的机器人与账号
-- 定时例程与收件箱跟进未完成事项
+- 在一台笔记本或服务器上自托管一个多 bot 协作团队
+- 给定时任务配置 bot 例程（如每天早上检查错误日志）
+- 让 bot 写代码但推送 main、部署等生产步骤先人工审批
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
 > L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
+> L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `cd4bde7b5602` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `9dcc56b70f62` · [字段定义](../../DATASET.md)*

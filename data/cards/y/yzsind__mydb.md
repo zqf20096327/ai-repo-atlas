@@ -2,9 +2,9 @@
 
 ⭐ 266 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yzsind/mydb) · 个人维护 · 中文 README
 
-**为 HTAP 与 AI agent 提供原生向量检索的 MySQL 兼容数据库**
+**MySQL 兼容的 HTAP 数据库，为 AI agent 提供原生检索**
 
-用 Rust 编写的通用数据库，面向混合事务/分析处理（HTAP）、AI agent 与 MySQL 兼容三类目标；同一份数据上同时处理事务读写与分析查询，内置全文与向量检索（HNSW/IVF）、SQL 内外部模型调用（AI_GENERATE/AI_EMBED）、REST SQL 与 MCP 接口。默认 Zone Maps 自动摘要减少全表扫描。1.0.4 为公开预览版，定位为功能验证与受控环境评估；提供 macOS/Linux/Windows 预编译包、源码构建与 Docker 镜像。
+用 Rust 编写的通用数据库，面向 HTAP（事务与分析混合负载）与 AI agent 场景，兼容 MySQL 客户端与 JDBC 驱动。通过 SQL 提供原生全文与向量检索（HNSW/IVF）、RRF 混合检索与外部模型调用，并提供 REST SQL 与 MCP 接口供 agent 直接访问。具备自动 Zone Maps、在线 schema 变更、可查询备份、WAL 复制与 binlog 集成。当前版本 1.0.6 为公开预览，README 提供自测的性能数据与测试范围说明。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 原生向量与混合检索、SQL 模型调用、REST/MCP 接口对接 agent 数据流
-- 自动 Zone Maps：无需为每个过滤模式手工建索引即可跳过不匹配数据块
-- 复用 MySQL 客户端/JDBC 驱动，支持 ROW/FULL binlog 集成
-- 预编译包、源码构建、Docker Hub 镜像三种获取方式
+- 原生向量/全文检索与 RRF 混合检索，通过 SQL 调用外部模型
+- 可选 MCP Server 与 REST SQL 接口，供 agent 发现库表、执行参数化 SQL
+- MySQL 兼容：复用 MySQL 客户端、JDBC 驱动与 ROW/FULL binlog
+- 自动 Zone Maps 免建索引、在线 DDL、可查询备份
 
 ## 适用场景
 
-- 为 AI agent 提供业务数据的事务写入、向量检索与持久记忆
-- 在同一数据集上混合运行 OLTP 与分析查询
-- 复用现有 MySQL 客户端与驱动接入新引擎
-- 通过 MCP Server 让 agent 直接发现库表、执行参数化 SQL
+- 同一份业务数据上混合运行事务读写与分析查询
+- 为 AI agent 提供向量检索与业务数据的统一 SQL 访问入口
+- 复用现有 MySQL 客户端与驱动接入新数据库
+- 通过 MCP 让 agent 自动发现 schema 并执行查询
 
 ## 场景标签
 
-`RAG` `向量数据库` · 领域:知识与检索
+ · 领域:数据库/数据基础设施
 
 ## 证据(README 行号)
 
 > L13: MyDB is a general-purpose database built in Rust for **HTAP (hybrid
-> L30: |**Built for AI agents**|Native vectors, hybrid retrieval, SQL model calls, and REST/MCP access connect agents with
-> L259: An agent's data needs change with every task: add a column, build an index, write embeddings, then join retrieval 
+> L30: |**Built for AI agents**|Native vectors, RRF hybrid retrieval, SQL model calls, and REST/MCP access connect agents 
+> L259: The optional MCP Server gives agents native tools to discover
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5f87724f396f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c49aa0082c27` · [字段定义](../../DATASET.md)*

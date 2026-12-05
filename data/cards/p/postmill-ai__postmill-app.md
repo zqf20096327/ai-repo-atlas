@@ -2,15 +2,15 @@
 
 ⭐ 361 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/postmill-ai/postmill-app) · [官网](https://postmill.ai) · 组织维护
 
-**给代理和品牌团队的开源自助社交媒体管理与发布平台**
+**自托管社交媒体管理平台，45+ 渠道统一发布与 AI 设计**
 
-自托管社交媒体管理平台，整合设计、发布、排期、分析与互动：可视化发布日历、45+ 渠道统一编辑器、46 个内置媒体工具（含分层图像/视频编辑器与 38 个 BYOK 生成工作室）、持久化跨渠道分析、评论收件箱、活动中心与多品牌管理。AI 层采用 bring-your-own-key，按组织配置 31 个模型/媒体提供商，带提示注入/PII/品牌安全护栏与支出上限。提供自然语言 Agent 操作全平台，外部操作需确认卡片。AGPL-3.0 许可，可自托管或使用托管云。
+面向代理机构与多品牌团队的自托管社交媒体排程与设计平台：可视化发布日历、45+ 渠道发布、46 个内置媒体工具，以及按组织配置的 bring-your-own-key AI 层（31 个 provider，17 个直连模型商加 14 个网关/枢纽，不含内置额度）。内置分层图像编辑器与多轨视频时间线、每日快照的多渠道分析、跨渠道评论收件箱、Campaign Hub 与基于 RBAC 的团队权限。通过 Docker 镜像或源码运行，也可使用其托管云服务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 45+ 渠道单一编辑器排期发布，OAuth 或自有应用密钥接入
-- 内置分层图像/多轨视频编辑器与 46 个媒体工具，支持多渠道变体导出
-- BYOK AI 层：31 个提供商按组织配置，含 RAG 检索、护栏与审计日志
-- 自然语言 Agent 可在应用内或经 Slack/Telegram/Discord/Matrix/LINE 操作平台
+- 45+ 渠道单一 composer 排程发布，含投票、首评、thread 支持
+- 内置分层图像/多轨视频编辑器与对话式 AI Designer，46 个媒体工具
+- BYOK AI 层：31 个 provider 按组织配置，含 guardrails、花费上限与审计日志
+- 自然语言 Agent 可在应用内及 Slack/Telegram/Discord/Matrix/LINE 操作平台
 
 ## 适用场景
 
-- 为多个客户品牌集中排期和发布社交媒体内容
-- 在编辑器内生成素材并直接发布到多渠道
-- 通过聊天让 AI Agent 代为排期、生成素材和拉取分析
-- 自托管管理团队角色权限与跨渠道评论回复
+- 为多个客户品牌统一排程和发布社交媒体内容
+- 在编辑器内生成/编辑图片视频后直接多渠道发布
+- 用品牌语料约束 AI 辅助撰写与回复评论
 
 ## 场景标签
 
-`图像生成` `AI 写作` `工作流自动化` · 领域:效率与自动化
+`AI 写作` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L19: **Open-source, AI-native social media management, design and scheduling.**
+> L21: Postmill is a self-hostable social media scheduler for agencies and multi-brand teams: a visual publishing calendar
 > L98: Postmill is AI-native from the ground up. A single governed AI layer powers every surface, and you bring your own k
+> L106: A natural-language assistant that operates the whole platform: schedule and reschedule posts, generate images, vid
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a1e5e4ee8afa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a656a999ec5f` · [字段定义](../../DATASET.md)*

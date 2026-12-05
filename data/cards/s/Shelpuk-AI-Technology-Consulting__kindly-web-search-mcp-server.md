@@ -1,10 +1,10 @@
 # Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server
 
-⭐ 407 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) · [官网](https://www.shelpuk.com) · 组织维护 · 中文 README
+⭐ 407 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) · [官网](https://www.shelpuk.com) · 组织维护
 
-**给 AI 编码工具的网页搜索+内容抓取 MCP 服务器**
+**为 AI 编程工具提供网络搜索与全文内容获取的 MCP 服务器**
 
-面向 Claude Code、Codex、Cursor 等 AI 编码工具与 agent 的 MCP 服务器，提供 web_search 与 get_content 两个工具。核心机制是对 URL 走优先级处理链：StackExchange/GitHub Issues/Discussions/Wikipedia/arXiv 走专门 API 返回完整问答与评论，其余 URL 由无头 Chromium 抓取并转 Markdown，另有 markdown 快速路径跳过浏览器。搜索后端支持 Serper、SerpBase、Tavily、SearXNG、Sofya、You.com、Serply 按优先级回退。限制：需配置至少一个搜索 API key；通用网页抓取需本机装有 Chromium 系浏览器（否则仅专门源可用）；Python 3.13+。通过 uvx 从 git 运行，首次构建约 30-60 秒。
+面向 Claude Code、Codex、Cursor 等 AI 编程代理的 MCP 服务器，提供 web_search 与 get_content 两个工具。通过专用 API（StackExchange、GitHub Issues/Discussions、Wikipedia、arXiv）以 LLM 优化格式返回完整问答内容，其他 URL 经无头 Chromium 实时解析，单次调用即返回问题与答案全文，无需二次抓取。搜索后端支持 Serper、SerpBase、Tavily、SearXNG、Sofya、You.com、Serply 等多提供方并按优先级回退。需 Python 3.13+ 与 Chromium 系浏览器；经 uvx 从 git 仓库运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对 StackExchange/GitHub Issues/Wikipedia/arXiv 走专门 API，单次调用返回完整问答、评论与元数据
-- 任意网页用无头 Chromium（nodriver）实时解析并转 Markdown，免去二次抓取
-- 7 种搜索后端按优先级智能回退
-- httpx 处理链支持 HTTP/SOCKS5 代理环境变量，文档站可走 {path}.md 快速路径跳过浏览器
+- web_search/get_content 单次调用返回页面完整内容（问答、评论、代码片段）
+- 对 StackExchange、GitHub Issues、arXiv、Wikipedia 有专用结构化处理器
+- 支持 7+ 搜索提供方按优先级回退，含可自托管的 SearXNG
+- 无头浏览器前先尝试 Markdown 快速路径，减少浏览器启动
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编码助手调试时直接拿到 StackOverflow/GitHub Issue 的完整讨论内容
-- AI agent 检索最新 API 与包文档
-- 通过 SearXNG 自托管搜索后端避免商业 API 依赖
+- 让 AI 编程助手在调试时读取 StackOverflow 完整回答与评论
+- 代理内直接读取 GitHub Issue、arXiv 论文正文与 Wikipedia 内容
+- 团队为 AI 编码代理接入可配置多后端的搜索能力
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Works with **Claude Code**, **Codex**, **Antigravity**, **Cursor**, **Windsurf**, and any agent that supports skills
-> L67: ✅ **Integrates directly with APIs** for StackExchange, GitHub Issues, arXiv, and Wikipedia - presenting content in 
 > L97: - `web_search(query, num_results=3)` → top results with `title`, `link`, `snippet`, and `page_content` (Markdown, b
+> L130: - A search provider (priority order): `SERPER_API_KEY` (recommended) → `SERPBASE_API_KEY` (SerpBase, Google result
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `a47ea5c55da1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0b457afae484` · [字段定义](../../DATASET.md)*

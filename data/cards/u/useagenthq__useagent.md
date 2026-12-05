@@ -2,9 +2,9 @@
 
 ⭐ 494 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/useagenthq/useagent) · [官网](https://useagent.org) · 组织维护
 
-**自托管的 Devin 开源替代：给编码 agent 隔离云工作区**
+**自托管的编码 agent 云工作区：给 Claude Code 等隔离沙箱**
 
-UseAgent 为 Claude Code、Codex、OpenCode 和 Pi 四个编码 agent 提供隔离的 Linux 沙盒工作区，每个线程有独立终端与浏览器，产出 pull request 与文件。功能包括审批门控、Bot 常驻任务、定时例程、工件文件管理、GitHub 导入技能、团队 wiki 与记忆。所有运行步骤以 append-only 日志存于 Postgres，可重放；密钥保存在控制平面不进入沙盒。可托管使用，也可 Docker Compose 或源码自托管（AGPL-3.0，alpha 阶段）。
+为 Claude Code、Codex、OpenCode、Pi 四个编码 agent 提供隔离 Linux 沙箱的工作区平台：每个线程配备带终端与浏览器的独立计算机，运行过程可见、可接管，产出 pull request 与文件。支持 Slack/邮件/API/定时任务入口、审批门控、技能导入与 wiki 上下文；密钥留在控制平面不进入沙箱。以 AGPL-3.0 开源，可用托管版或 Docker Compose / 源码自托管，声明为 alpha 软件。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ UseAgent 为 Claude Code、Codex、OpenCode 和 Pi 四个编码 agent 提供隔�
 
 ## 能力要点
 
-- 四个 agent（Claude Code/Codex/OpenCode/Pi）共享统一事件格式，切换不丢上下文
-- 每线程隔离 Linux 计算机，全程命令可见可接管
-- 审批门控：风险操作等待用户批准，一次性能力绑定参数
-- Postgres 事件日志记录每步工具调用与审批，可重放
+- 四个 agent 共用一套线程、文件与记忆格式，可互换引擎
+- 审批门控：风险步骤等待一次性授权才执行
+- Postgres append-only 事件日志记录每步工具调用，可回放
+- 密钥 write-only 保存于服务器，凭据不进入 agent 沙箱
 
 ## 适用场景
 
-- 让 agent 修 bug 并直接产出 pull request
-- 把研究、做表、建网站等任务交给带审批的 agent 线程
-- 在 Slack 中 @机器人 查询仓库变更与生成周报
-- 在自有服务器上运行 agent 工作区并保留完整运行记录
+- 自托管一个给编码 agent 用的隔离云工作区
+- 通过 Slack 或 API 把修 bug、写报告类任务交给 agent 并取回 PR
+- 为仓库配置定时 bot，每周自动生成 changelog
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/agent 运行平台
 
 ## 证据(README 行号)
 
 > L5:  UseAgent gives Claude Code, Codex, OpenCode and Pi a computer of their own.
-> L99:  How UseAgent fits together: work from the web app, Slack, email, the API or a schedule enters the control plane on
 > L109: - **Four agents, one workspace.** Claude Code, Codex, OpenCode and Pi share one
+> L104: server and never enter the agent's computer, and sandboxes come from Daytona,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e006f153e89b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5b56c9d253b1` · [字段定义](../../DATASET.md)*

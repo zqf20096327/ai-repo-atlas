@@ -2,9 +2,9 @@
 
 ⭐ 483 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/taylorsatula/mira) · [官网](https://www.miraos.org) · 个人维护
 
-**自托管 AI 对话实体：以持久记忆与自我上下文管理实现长期连续性**
+**自托管个人 AI 助手：以记忆机制实现单一永久对话的持久实体**
 
-源自食谱生成器创意、后演化为持续数字实体近似的项目：全生命周期仅一条对话线程，旧对话按机制折叠为第一人称记忆，配合按使用频率衰减的记忆管理、语义检索预加载、加密文档（domaindocs）、每五轮介入的元认知观察层，以及基于反馈累积的系统提示演化（Text-Based LoRA）。工具从文件系统自发现注册，内置邮件、天气、搜索等约 20 个工具并支持自建。LLM 边界 provider-neutral，提供浏览器与终端客户端，另有 miraos.org 托管版本。
+从一个菜谱生成器想法扩展而来的持续型数字实体项目：全程只有一条永久对话线程，通过异步会话处理（类比 REM 睡眠的段收敛）与主动上下文窗口管理维持连续性。核心机制包括第一人称记忆生成（带绝对时间戳与跨段引用）、按使用天数衰减的记忆公式、可加密且不衰减的 domaindoc 文档、响应前检索的 Subcortical 层与响应后观察的 Peanut Gallery 层，以及基于对话反馈更新系统提示词的 Text-Based LoRA 循环。工具自注册，含邮件、家庭助理、图像生成等预置集合。仓库含浏览器与终端客户端及自托管认证路径，miraos.org 托管版另加管理服务。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 单一永久对话线程，旧内容折叠为第一人称记忆并带模糊连续性引用
-- 记忆按使用天数衰减，通过语义相似度、实体枢纽与重排序被动加载
-- Subcortical 回合前检索与 Peanut Gallery 每 5 轮的元认知观察双系统
-- Text-Based LoRA：每 7 个使用天将行为反馈合成进系统提示
+- 单一永久对话线程，旧内容折叠为第一人称记忆
+- 记忆按使用天数衰减，经访问/引用可保留
+- Text-Based LoRA：每 7 个使用日将对话反馈综合进系统提示词
+- 工具从文件系统自发现注册，支持临时启用与固定
 
 ## 适用场景
 
-- 想要一个跨会话记住我偏好与工作历史的个人 AI 助手
-- 自托管一个工具可扩展的长期对话代理
-- 研究对话折叠、记忆衰减与上下文压缩机制的实现
+- 自托管一个具备长期记忆的个人 AI 助手
+- 让 AI 跨会话记住项目进展与用户偏好
+- 通过 tools/ 目录的模式文档扩展自定义工具
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `Agent 记忆` · 领域:Agent 开发
+ · 领域:AI 助手/个人 AI
 
 ## 证据(README 行号)
 
 > L8: Mira accomplishes the end goal of continuity and recall through a blend of asynchronous conversation processing akin
-> L22: Memories are discrete synthesized information that is passively loaded into the context window through semantic sim
-> L85: The LLM boundary is provider-neutral. Provider-specific request formats, capabilities, failures, and streaming beha
+> L91: I decided to release MIRA as open source technology because I believe that what I’ve built here has the potential t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ba49ca0ed660` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `561dcf1a2a36` · [字段定义](../../DATASET.md)*

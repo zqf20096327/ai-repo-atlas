@@ -2,9 +2,9 @@
 
 ⭐ 290 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/alibaba/tair-kvcache) · 组织维护 · 中文 README
 
-**面向 LLM 推理的分布式 KVCache 管理与模拟系统**
+**阿里云面向 LLM 推理的 KVCache 管理与推理模拟系统**
 
-面向 LLM 推理场景的 KVCache 系统，包含两个已开源组件：KVCache Manager（KVCM）提供全局 KVCache 元数据管理，将缓存的位置、状态与容量管理从推理实例中分离，支持前缀匹配、两阶段写入、DRAM/SSD 分层存储、多租户配额、主备高可用与 Prometheus 指标；HiSim 提供 CPU 上运行的 LLM 推理模拟，通过回放真实负载 trace 预测 TTFT、TPOT、吞吐等指标，无需 GPU。传输库支持 vLLM、SGLang、RTP-LLM、TRT-LLM 等引擎及 C++/Python/Java 客户端。
+Tair KVCache 包含两个已开源组件：KVCache Manager（KVCM）是面向 LLM 推理的全局 KVCache 元数据管理服务，通过分布式内存池与多级缓存，把缓存的位置、状态、容量管理从推理实例中分离，支持前缀匹配、两阶段写入、多租户配额、DRAM/SSD 分层存储、主备高可用与 Prometheus 指标；统一传输库支持 vLLM、SGLang、RTP-LLM、TRT-LLM 等引擎，提供 C++/Python/Java 客户端。HiSim 为 CPU 上的 LLM 推理模拟器，通过回放 trace 预测 TTFT/TPOT/吞吐。主要面向推理服务运维与开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- KVCM 全局元数据管理：跨请求、跨节点复用 KVCache，降低重复计算与 TTFT
-- DRAM/SSD 分层存储与异步回收，多租户配额与公平回收策略
-- 统一传输库支持 vLLM、SGLang、RTP-LLM、TRT-LLM，提供 C++/Python/Java 客户端
-- HiSim 在 CPU 上模拟推理并回放 trace 预测性能指标
+- KVCM 采用元数据集中管理+数据面去中心传输架构，元数据服务不承载缓存负载
+- LLM 感知匹配：前缀匹配、滑动窗口、Mamba/SWA 混合注意力与批量块查询
+- 两阶段写入与多租户配额、异步回收不阻塞前台请求
+- HiSim 在 CPU 上回放真实推理 trace，预测 TTFT/TPOT/吞吐
 
 ## 适用场景
 
-- 为多实例 LLM 推理集群搭建全局 KVCache 复用与容量管理
-- 无 GPU 资源时预测不同模型、硬件与引擎配置下的推理性能
-- 对缓存淘汰与容量规划做离线 trace 回放与命中率分析
+- 为多实例 LLM 推理集群提供跨请求跨节点的 KVCache 复用
+- 以回放 trace 方式模拟不同模型/硬件/引擎组合的推理性能
+- 运维大规模 KVCache 集群的配额、迁移与故障转移管理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Tair KVCache is Alibaba Cloud's high-performance KVCache system designed for Large Language Model (LLM) inference sc
-> L10: Tair KVCache Manager (KVCM) is a global KVCache metadata management service for LLM inference. It separates KVCache
-> L85: A unified transfer library supports KVCache transfer for multiple inference engines and storage backends. It curren
+> L12: Tair KVCache Manager (KVCM) is a global KVCache metadata management service for LLM inference. It separates KVCache
+> L87: A unified transfer library supports KVCache transfer for multiple inference engines and storage backends. It curren
+> L99: HiSim is a high-performance CPU-based simulation system for LLM inference. It enables fast, low-cost, and high-fide
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `493db6d3063e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `74662a08ac86` · [字段定义](../../DATASET.md)*

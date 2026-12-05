@@ -2,9 +2,9 @@
 
 ⭐ 393 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
-**自托管 AI 代理管理服务器：运行、限制、审批并记录代理行为**
+**自托管 AI agent 管理服务器：限制行为、人工审批、全程审计**
 
-一个部署在自己服务器上的 AI 代理管理服务：代理以版本化 JSON 配置定义（模型、提示词、工具、知识、审批点），一个 Docker 镜像提供 REST API、管理后台与聊天界面。支持 19 家模型提供商与本地模型、多代理群组、RAG、持久记忆、每步 HMAC 签名的审计账本、人工审批门（Manager/Slack/MCP）、速率与成本预算，并内置 GDPR/CCPA 删除导出。面向需要在自有基础设施上以受治理方式运行代理的企业与开发者。
+EDDI 是部署在自有基础设施上的 AI agent 管理服务器：agent 以版本化 JSON 配置定义模型、提示词、工具、知识与审批点，通过一个 Docker 镜像提供 REST API、管理面板与聊天 UI。核心机制包括 19 个模型提供方接入、RAG（8 种嵌入、6 种向量库）、持久记忆、多 agent 群组讨论、审批门（Manager/Slack/MCP）、HMAC 签名的追加式审计账本与 GDPR/CCPA 删除导出。提供安装脚本、Docker Compose、Kubernetes/OpenShift 部署路径；生产环境需配置认证（Keycloak）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 代理即版本化 JSON 配置，可 diff、导出 ZIP、跨实例同步
-- 19 家模型提供商含本地 Ollama，支持 OpenAI 兼容端点
-- MCP 服务器（120 工具）与 MCP 客户端、A2A、OpenAI 兼容 /v1 API
-- append-only 审计账本（HMAC 签名）与每轮/每工具调用的人工审批门
+- agent 即配置：模型/提示词/工具/知识为版本化 JSON，可 diff 与导出 ZIP
+- 审批门覆盖整轮、单次工具调用与群组讨论阶段
+- 追加式审计账本，配置签名密钥后 HMAC 签名
+- MCP server（121 工具）与 MCP client，支持 A2A 与 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在自有服务器上运行受限且可审计的 AI 代理团队
-- 让已有 Claude/Cursor 等 MCP 助手代为创建和管理代理
-- 为需要人工审批与合规留痕的代理决策加治理层
+- 在自有服务器上运行受治理约束的 agent 团队
+- 关键操作需人工审批的企业 agent 流程
+- 需要每步留痕与成本记录的合规部署
+- 让 Claude/Cursor 等 MCP 助手代为创建和管理 agent
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L11: **The open-source AI agent management system.** Run teams of AI agents on your own infrastructure, limit what they 
-> L129: |🧠 **LLMs**|19 providers, among them OpenAI, Anthropic, Gemini, Mistral, Azure OpenAI, Bedrock, Vertex AI and Olla
-> L133: |🔗 **Protocols**|MCP server, A2A, an OpenAI-compatible API, SSE streaming, Slack|MCP server · A2A · OpenAI-compati
+> L29: - **Open protocols.** EDDI is an MCP server (121 tools) and an MCP client, speaks A2A, and can serve deployed agent
+> L31: EDDI is a service you deploy, not a library you import. If you want agent logic inside your own Java application, a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a10507381cab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `45f12c7272ff` · [字段定义](../../DATASET.md)*

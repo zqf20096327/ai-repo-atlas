@@ -2,9 +2,9 @@
 
 ⭐ 360 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/upgini/upgini) · [官网](https://upgini.com) · 组织维护
 
-**面向 ML 管道的外部数据特征搜索与增强库**
+**为 ML 管线从外部数据源检索并生成相关特征的 Python 库**
 
-Upgini 是一个 Python 数据搜索与增强库：用户以带标签的训练数据集发起搜索，通过 date、phone、email/HEM、IP、国家、邮编等搜索键，从数百个公共、社区与商业外部数据源中查找并生成能提升模型准确率的相关特征；内部使用 LLM、GNN、RNN 做特征生成与搜索键补全。提供 Scikit-learn 兼容接口（FeaturesEnricher），支持二分类/多分类/回归/时序预测任务，可计算增强后的准确率提升与稳定性验证，部分数据源需要 API key。给 ML/AI 流水线开发者和数据科学竞赛参与者使用。
+Python 库形态的数据搜索与特征增强引擎：以标注训练集为输入，用日期、邮箱、电话、邮编、IP 等搜索键匹配数百个公共/社区/付费外部数据源，自动筛选能提升模型精度的特征并计算精度提升指标；底层用 LLM 数据增强、GNN、RNN 生成特征并在多源间做集成。提供 Scikit-learn 兼容接口与拖拽搜索 UI，支持二分类/多分类/回归/时序预测。数据源访问需注册获取 API key，部分数据源为商业来源。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Upgini 是一个 Python 数据搜索与增强库：用户以带标签的训练�
 
 ## 能力要点
 
-- 从数百个外部数据源自动搜索相关特征并计算准确率提升
-- 基于 LLM/GNN/RNN 的自动特征生成与搜索键补全
-- 支持 239 国、最长 41 年历史的数据源与多源集成
-- Scikit-learn 兼容接口，支持分类/回归/时序预测任务
+- 用搜索键自动匹配并检索外部数据源，过滤仅与目标相关而不提升精度的特征
+- LLM 数据增强、GNN、RNN 自动特征生成与多源集成
+- 计算特征增强后的精度指标与 uplift，并做 out-of-time 稳定性检验
+- Scikit-learn 兼容接口，支持 6 类搜索键（date/phone/邮编/email/国家/IP）
 
 ## 适用场景
 
-- 为我的监督学习模型寻找能提升准确率的外部特征
-- Kaggle 竞赛中用现成外部特征加速特征工程
-- 验证外部数据对模型准确率提升的稳定性（out-of-time 检验）
+- 为 Kaggle 竞赛方案补充外部特征以提升榜单成绩
+- 零售销售预测等多变量时序任务引入外部数据特征
+- AutoML 流程外挂低代码特征工程（搭配 PyCaret 等教程）
+- 信用违约预测等表格监督学习任务的假设检验加速
 
 ## 场景标签
 
- · 领域:数据科学/特征工程
+ · 领域:机器学习/数据科学工具
 
 ## 证据(README 行号)
 
 > L19: **Upgini** is an intelligent data search engine with a Python library that helps you find and add relevant features
 > L27: ⭐️ Automated feature generation from the sources: feature generation with LLM‑based data augmentation, RNNs, and Gr
+> L130: %pip install upgini
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `092054e7cbac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5fe9e31fefed` · [字段定义](../../DATASET.md)*

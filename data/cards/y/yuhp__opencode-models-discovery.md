@@ -2,9 +2,9 @@
 
 ⭐ 232 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yuhp/opencode-models-discovery) · 个人维护
 
-**OpenCode 插件：自动发现 OpenAI 兼容供应商的模型列表**
+**OpenCode 插件：自动发现 OpenAI 兼容提供商的模型列表**
 
-面向 OpenCode 用户的插件：查询供应商的 /v1/models 端点，应用可选过滤器，把发现的模型自动注入 OpenCode。支持 OpenCode v2（主要集成路径，含 /connect 凭据、主机存储、刷新命令与模型控制台），并保留 v1 适配器用于旧配置。提供供应商级启用开关、端点覆盖、超时与模型过滤；元数据丰富为可选功能，支持 aiproxy、litellm、ollama、vllm、openrouter 等格式。通过 npm 分发，MIT 许可，非 OpenCode 官方构建。
+一个 OpenCode 插件，向提供商的模型列表端点（默认 /v1/models）发起查询，经可选过滤后将发现的模型注入 OpenCode 配置。区分 OpenCode v2（plugins/providers 配置，主推）与 v1（遗留适配，含 XDG 缓存与 Mimocode 兼容）。提供刷新/浏览命令与 agent 工具、按提供商的作用域配置（端点覆盖、超时、include/exclude 过滤、缓存），并可选启用元数据丰富以补充限制、推理、工具等字段；未启用时插件不访问外部元数据源。要求宿主 OpenCode 支持插件且至少一个 OpenAI 兼容提供商。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 从 /v1/models 或自定义端点动态发现模型并注入 OpenCode
-- 供应商级启用、端点覆盖、超时与 include/exclude 过滤
-- 可选元数据丰富，支持 10 种格式（litellm/ollama/vllm/openrouter 等）
-- v2 提供 /models-discovery-refresh、/models-discovery-console 命令与 agent 工具
+- 提供商级配置：端点覆盖、超时、模型过滤与可选缓存
+- 可选元数据丰富，支持 aiproxy/litellm/ollama/vllm 等 13 种格式
+- 提供 /models-discovery-refresh、/models-discovery-console 命令与 agent 工具
 
 ## 适用场景
 
-- 本地运行 Ollama/vLLM 时自动把模型列表接入 OpenCode
-- 多个 OpenAI 兼容供应商场景下统一发现并管理模型
-- 需要人类可读模型名与 limits/tools 等元数据补充的配置
+- 让 OpenCode 自动读取本地 LM Studio/Ollama/vLLM 等服务的模型列表
+- 统一管理多个 OpenAI 兼容提供商的模型接入
+- 为发现的模型补充元数据（限制、工具、模态等）
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L10: > Discover models from OpenAI-compatible providers and add them to OpenCode automatically.
 > L12: This plugin queries a provider's model endpoint, applies optional filters, and injects the discovered models into O
+> L22: - Works with any provider that returns an OpenAI-compatible model-list response
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c57385eef3c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ab93259700e6` · [字段定义](../../DATASET.md)*

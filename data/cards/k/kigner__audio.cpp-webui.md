@@ -2,9 +2,9 @@
 
 ⭐ 446 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/kigner/audio.cpp-webui) · 个人维护 · 中文 README
 
-**本地音频模型工作台：文字转语音、语音识别、视频翻译配音等**
+**本地音频工作台：语音合成、识别、翻译配音、实时语音与音乐生成**
 
-基于 C++（ggml）音频推理引擎的本地工作台，将语音合成与克隆、语音识别与字幕、视频翻译配音、实时语音对话、同传、全局听写、音乐与音效生成、人声分离降噪等任务集成在一个 WebUI 中。提供 Windows 便携包（内置 Python 与运行时），也可从源码编译 C++ 后端（CUDA/Vulkan/CPU 三种后端）并配置 Python 3.11 环境运行；对话与翻译可连接本地或云端语言模型。
+以 WebUI 形式整合本地音频模型，覆盖语音合成与克隆、语音识别与字幕导出、视频翻译配音、实时语音对话、全局听写、音乐/音效生成及人声分离等音频工具。音频推理由 ggml 驱动的纯 C++ 后端完成，按 CUDA→Vulkan→CPU 顺序自动选择后端；对话与翻译可接入用户自行配置的本地或云端语言模型。提供 Windows 便携包（内置 Python 依赖），也可从源码构建后端并自建 Python 环境；模型中心管理 158 个模型家族的下载与加载。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 覆盖 TTS、语音克隆、ASR/字幕、VAD、变声、说话人分离、音乐生成等音频任务
-- C++ 后端本地推理，支持 CUDA/Vulkan/CPU 后端自动选择或手动指定
-- 实时语音对话支持同一 Wi-Fi 下手机扫码接入，同传可输出 24 kHz WAV
-- 便携包通过 update.bat 更新，保留模型、音色与设置
+- 纯 C++（ggml）音频推理后端，无需 Python 即可推理
+- 模型中心 158 个家族 / 227 个条目的下载与加载管理
+- 实时语音对话支持同 Wi-Fi 手机扫码接入，自动跟随口说语言
+- 视频翻译配音流程含分段合成与可选背景音乐保留混音
 
 ## 适用场景
 
-- 把文字稿转成配音并导出字幕
-- 给视频做翻译配音并保留背景音乐
-- 本地跑语音对话或给其他应用做全局听写
-- 下载和管理本地音频模型与参考音频
+- 把文稿转成配音或播客语音
+- 给视频转录、翻译并生成配音字幕
+- 在本机进行语音克隆和实时角色语音对话
+- 生成音效音乐并做人声伴奏分离
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L22: Aixora Audio brings local audio models into one workspace. Turn text into voiceovers, transcribe recordings into su
 > L30: |Speech synthesis and voice cloning|Enter text, choose a preset voice or reference recording, generate and listen; 
-> L52: The portable package includes Python and runtime dependencies. The launcher selects an available backend in **CUDA 
+> L64: The main instructions below target **Windows x64 with PowerShell**. To run from source, build the C++ backend first
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `a78c24d5039a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `57170a74545e` · [字段定义](../../DATASET.md)*

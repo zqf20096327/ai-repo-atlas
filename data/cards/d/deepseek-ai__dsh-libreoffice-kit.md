@@ -2,45 +2,44 @@
 
 ⭐ 242 · JavaScript · MPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/deepseek-ai/dsh-libreoffice-kit) · [官网](https://deepseek.com/harness/) · 组织维护 · 中文 README
 
-**给 Node.js 开发者的 Office→PDF/PNG 转换库（预编译 LibreOffice 引擎）**
+**Node.js 的 Office 文档转 PDF/渲染/编辑库，注重字体控制**
 
-由 deepseek-ai 维护、供 DeepSeek Harness 内部使用的 Node.js 包，基于裁剪并预编译的 LibreOffice 引擎做 Office 文档转换：OOXML 与二进制 Office 97–2003（.doc/.xls/.ppt）导出 PDF，可直接将 Office/PDF 渲染为 PNG，支持电子表格重算与 CLI（dsoffice）。重点在字体控制：可配置字体目录、字体替换组、missingFonts 报告与字体预算。分发为 macOS/Windows 原生包与 Linux WASM 引擎，npm 安装无需自行编译。限制：不保证与 Microsoft Office 输出一致，字体需部署方自备，.wps 及改名的 RTF/HTML 不接受。
+@deepseek-ai/libreoffice-kit 是 DeepSeek Harness 的内部组件，以 npm 包形式提供 Node.js 中的 Office 文档处理：DOCX/XLSX/PPTX 转换为 PDF、电子表格重算、直接 PNG 渲染，以及经 editor 入口的持久化原生编辑。核心机制是裁剪版 LibreOffice 引擎按平台预编译分发（macOS/Windows/Linux 原生引擎与可移植 WASM 引擎），无需编译或依赖本机 LibreOffice；提供系统/自定义字体目录发现、字体替换组配置与 missingFonts 缺失字体报告。不捆绑字体，部署方需自行提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 预编译 LibreOffice 引擎（macOS/Windows 原生、Linux WASM），npm 安装无需编译
-- Office→PDF 转换、PNG 直接渲染、电子表格重算，附 dsoffice CLI
-- 字体目录/替换组/missingFonts 报告/字体数量与字节预算等显式字体控制
-- 每次渲染使用独立进程或 Worker 与私有 profile，同转换器上渲染串行化
+- 预编译 LibreOffice 引擎按平台分发，安装与转换均不编译、不下载额外引擎
+- 字体发现、可配置替换组（如 Carlito 对应 Calibri）与 missingFonts 报告
+- 支持 OLE 二进制 .doc/.xls/.ppt（Office 97–2003）转换
+- 原生引擎可选 Skia Ganesh/Graphite GPU 绘制后端并显式报告解析结果
 
 ## 适用场景
 
-- Node.js 服务中把 Word/Excel/PowerPoint 文档转为 PDF
-- 文档处理任务中将文档页渲染为 PNG 图片
-- 需要对中英文字体替换做显式控制的文档转换流水线
-- 在离线/容器环境中打包运行文档转换引擎
+- 在 Node.js 服务中把 Office 文档转换为 PDF
+- 桌面应用中渲染文档页面为 PNG 或编辑 DOCX/XLSX/PPTX
+- 批量文档处理任务中重算电子表格公式
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:文档处理/办公自动化
 
 ## 证据(README 行号)
 
-> L1: description: "Font-friendly Office-to-PDF conversion in Node.js, with prebuilt LibreOffice engines."
-> L13: The API supports Office export and recalculation plus direct PNG rendering of Office and PDF inputs. Use it in a No
-> L19: Requires Node.js **22.19.0 or newer**. Install the `0.1.3` package with its optional engines:
+> L2: description: "Font-friendly Office-to-PDF conversion in Node.js, with prebuilt LibreOffice engines."
+> L10: **Font-friendly Office conversion, rendering, and native editing in Node.js.** `0.2.5` provides persistent DOCX, XL
+> L22: Requires Node.js **22.19.0 or newer**. Install `0.2.5` with its optional engines once it is published. Before publi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `19e40fca68a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `fc192573ba37` · [字段定义](../../DATASET.md)*

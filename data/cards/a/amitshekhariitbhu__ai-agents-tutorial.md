@@ -2,9 +2,9 @@
 
 ⭐ 234 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI Agent 从零到多智能体的分步教程合集（博客/视频）**
+**从零学习 AI Agent 的图文视频教程系列目录**
 
-由 Outcome School 创始人 Amit Shekhar 编写维护的 AI Agent 学习系列，按从零开始的学习路径组织成多篇博客与视频：覆盖 LLM/RAG/MCP 基础、函数调用、Agent 循环、ReAct/Reflection/Plan-and-Execute 等单 Agent 模式、Agent 记忆、Context Engineering、Agentic RAG、GraphRAG、多智能体系统与编排、Agent 通信协议，以及 Computer-Use、浏览器、深度研究等具体 Agent 类型。每篇列出章节大纲并链接到对应内容，系列持续更新。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI Agent 学习教程索引，按主题组织成博客与视频链接，覆盖 AI 工程基础（LLM、RAG、MCP）、Function Calling、Agent Loop、ReAct/Reflection/Plan-and-Execute 等模式、Agent Memory、Context Engineering、Agentic RAG、GraphRAG、多智能体系统、编排、Agent 通信、Computer-Use 与 Browser Agent 等。README 本身为目录页，实际学习内容在外部链接中，系列仍在持续更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从函数调用到多智能体、编排与评测的完整学习路径
-- 每篇附章节大纲与博客/视频入口，系列持续扩充
-- 含 ReAct、Reflection、Plan-and-Execute 等多种 Agent 模式讲解
-- 涵盖 Agent 记忆、Context Engineering、Agentic RAG、GraphRAG 等专题
+- 按主题组织的博客与视频链接索引，从 Function Calling 到多智能体与评测
+- 覆盖 ReAct、Reflection、Plan-and-Execute 等 Agent 模式讲解
+- 包含 MCP、Agentic RAG、GraphRAG、Context Engineering 等专题
+- 声明系列随新博客与视频持续增长
 
 ## 适用场景
 
-- 从零学习 AI Agent 的核心概念与实现原理
-- 了解不同类型 Agent（ReAct、Reflection、浏览器/电脑操作）的工作机制
-- 为构建多智能体系统学习通信与编排模式
+- 系统学习 AI Agent 的概念与架构
+- 理解 Function Calling 与 Agent Loop 的底层机制
+- 了解多智能体系统与编排的常见模式
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: **Learn AI Agents step by step, from scratch - from function calling to agent loops to multi-agent systems, orchestr
 > L44: Let's get started: AI Agent Explained
-> L65: ## AI Agent Loop
+> L63: Let's get started: How does Function Calling work in LLMs?
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `1d9ba94e49c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5ab68085b262` · [字段定义](../../DATASET.md)*

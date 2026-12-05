@@ -2,9 +2,9 @@
 
 ⭐ 305 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/computesdk/computesdk) · [官网](https://computesdk.com) · 组织维护
 
-**为应用运行他人代码的沙箱路由工具包**
+**为应用与 agent 提供沙箱运行他人代码的路由工具包**
 
-ComputeSDK 提供统一的沙箱路由器与 Actions 两类执行方式：前者通过 compute CLI、TypeScript SDK 或 API 在隔离沙箱中运行生成的代码、测试与脚本，支持自动选择 provider、手动指定或设置 fallback 顺序，可选择托管计算或自带 provider 密钥（BYOK）；后者在同一路由器上运行支持的 GitHub workflow，可跟踪日志、下载产物与重跑失败任务。提供 npm 安装的 CLI 与 SDK、macOS/Linux/Windows 安装器，并支持通过 MCP server 连接 AI 助手。创建沙箱需要可用额度或配置 BYOK 路由。
+ComputeSDK 是一个沙箱路由与执行工具包，支持通过 CLI、TypeScript SDK 或 API 在隔离沙箱中运行生成的代码、测试与脚本，可自动选择 provider、手动指定或设置回退顺序，支持托管计算或自带 provider 密钥（BYOK）。另提供 Actions 功能在同类路由上运行 GitHub 工作流，支持查看日志、下载产物与重跑失败任务。提供 agent skills 安装（含 MCP server 接入）。创建沙箱需可用额度或配置 BYOK 路由，沙箱持续计费直到销毁或到期。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ComputeSDK 提供统一的沙箱路由器与 Actions 两类执行方式：前者
 
 ## 能力要点
 
-- 统一路由器在多 provider 沙箱中运行代码，支持 fallback 顺序
-- 支持托管计算与 BYOK（自带 provider 密钥）两种模式
-- compute CLI 提供 login/route/exec/destroy 等命令行管理
-- 提供 MCP server 供 AI 助手连接
+- Sandbox Router：通过 CLI、TypeScript SDK 或 API 在隔离沙箱运行代码
+- 支持 provider 自动选择、手动指定与回退顺序，以及 BYOK 模式
+- 提供 MCP server 与 agent skills 安装方式（npx skills add）
+- Actions 支持在沙箱 provider 上运行 GitHub 工作流
 
 ## 适用场景
 
-- 在应用中安全运行 AI agent 生成的代码
-- 在隔离沙箱中执行测试与脚本
-- 通过统一路由器在沙箱 provider 上运行 GitHub workflow
+- 在应用或 agent 中安全执行 AI 生成的代码
+- 按回退顺序在多个沙箱 provider 之间路由执行
+- 在沙箱 provider 上运行 GitHub 工作流并管理产物
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `19685b80e297` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6ff55176e4bc` · [字段定义](../../DATASET.md)*

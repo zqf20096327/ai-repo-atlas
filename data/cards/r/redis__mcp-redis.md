@@ -2,9 +2,9 @@
 
 ⭐ 649 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
 
-**给 AI agent 提供自然语言管理 Redis 数据的 MCP 服务器**
+**Redis 官方 MCP 服务器：让 AI agent 用自然语言管理检索 Redis 数据**
 
-Redis 官方 MCP 服务器，为 agentic 应用提供自然语言接口以管理和检索 Redis 数据。提供覆盖 string、hash、list、set、sorted set、pub/sub、streams、JSON 文档的工具集，另含向量索引与向量搜索、Redis 文档搜索、数据库信息查询等附加工具。支持 stdio 传输（streamable-http 待加入），支持 EntraID 认证与 Redis ACL，可通过 MCP_REDIS_ALLOWED_TOOLS 白名单限制暴露的工具。以 PyPI 包、GitHub 源码及 Docker 镜像形式分发，可配置到 Claude Desktop 等 MCP 客户端。
+Redis 官方维护的 MCP 服务器，为 agentic 应用提供操作 Redis 的自然语言接口。工具覆盖 string/hash/list/set/sorted set/pub-sub/streams/JSON 等数据类型，另含向量索引与检索、Redis 文档搜索、服务器信息查询。默认 stdio 传输，可选 streamable-http 以远程服务运行（带 token 鉴权、DNS rebinding 防护）。支持工具白名单（MCP_REDIS_ALLOWED_TOOLS）与 Redis ACL 限权。以 PyPI 包、GitHub 源码和 Docker 镜像分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Redis 官方 MCP 服务器，为 agentic 应用提供自然语言接口以管理
 
 ## 能力要点
 
-- 覆盖 Redis 全部主要数据结构的 MCP 工具集（含 pub/sub 与 streams 消费组）
-- 向量索引管理与向量搜索工具
-- 工具白名单 MCP_REDIS_ALLOWED_TOOLS 与 Redis ACL 组合控制权限
-- 支持 uvx 直接运行、pip 安装、git 源码与官方 Docker 镜像
+- 覆盖 8 类 Redis 数据结构的 MCP 工具，含向量索引与检索
+- 支持 stdio 与 streamable-http 两种传输，远程模式带 token 鉴权
+- 工具白名单机制控制暴露面，配合 Redis ACL 限权
+- PyPI/GitHub/Docker 三种分发方式，MIT 许可
 
 ## 适用场景
 
-- 让 AI agent 用自然语言读写和检索 Redis 中的数据
-- 为 agent 应用存储会话、缓存与向量嵌入
-- 通过工具白名单与 ACL 限制 agent 可执行的操作范围
+- 让 Claude Desktop 等 MCP 客户端用自然语言读写 Redis 数据
+- 为 AI agent 提供会话存储、缓存、向量搜索等 Redis 操作能力
+- 以远程 HTTP 服务方式给多个客户端共用 Redis MCP 工具
+- 通过工具白名单和 ACL 用户限制 agent 的操作范围
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Redis 官方 MCP 服务器，为 agentic 应用提供自然语言接口以管理
 
 > L18: The Redis MCP Server is a **natural language interface** designed for agentic applications to efficiently manage an
 > L29: - **Seamless MCP Integration**: Works with any **MCP client** for smooth communication.
-> L34: - The Redis MCP Server supports the `stdio` transport. Support to the `stremable-http` transport will be added in t
+> L34: - The Redis MCP Server supports the `stdio` transport (the default) and the `streamable-http` transport for running
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `fe64406f2acb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d8d16a4e65f4` · [字段定义](../../DATASET.md)*

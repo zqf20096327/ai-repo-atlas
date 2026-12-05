@@ -2,9 +2,9 @@
 
 ⭐ 290 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/deepgram/deepgram-js-sdk) · [官网](https://developers.deepgram.com) · 组织维护
 
-**开发者接入 Deepgram 语音识别/TTS/语音代理 API 的官方 JS SDK**
+**Deepgram 官方 JS/TS SDK：在应用中接入语音识别、TTS 与语音 Agent API**
 
-Deepgram 官方的 JavaScript/TypeScript SDK，封装其语音识别（实时流式与文件转写）、文本转语音、文本分析与语音代理（Voice Agent）API。基于 Fern 生成 REST 客户端，另提供 WebSocket 流式客户端，支持事件回调与 for-await 异步迭代两种消费方式、AbortSignal 取消、自动重连策略配置、自定义 HTTP 代理与 fetch 实现。认证支持 API Key、访问令牌与环境变量自动发现，并导出完整 TypeScript 请求/响应类型。需要 Node.js 18+ 及 Deepgram API Key。
+Deepgram 官方 JavaScript/TypeScript SDK，封装其语音识别（STT）、文本转语音（TTS）、语言理解与 Voice Agent API。提供 REST 方法封装与流式 WebSocket 客户端，覆盖 Listen v1/v2、Speak v1/v2（Flux）与 Agent v1 服务，支持 API key 与 access token 认证、环境变量自动发现、自托管服务器 baseUrl 指向、async iterable 消费、AbortSignal 取消与 TypeScript 类型导出。可在 Node.js 18+ 与现代浏览器运行；浏览器 REST 调用需代理服务器。MIT 许可。
 
 ## 筛选速览
 
@@ -24,26 +24,26 @@ Deepgram 官方的 JavaScript/TypeScript SDK，封装其语音识别（实时流
 
 ## 能力要点
 
-- 覆盖 STT v1/v2（Flux）、TTS v1/v2（Flux）、Voice Agent v1 的流式 WebSocket 客户端与类型化发送方法
-- 流式连接支持 async iterable 消费，带 1,000 条/16 MiB 队列上限保护
-- AbortSignal 取消、自定义重连策略、自定义 fetch 与 https-proxy-agent 代理支持
-- 支持 Node.js 18+/Deno/Bun/Cloudflare Workers/Vercel/React Native 等运行时
+- 覆盖 STT、TTS、文本分析与 Voice Agent 的统一客户端
+- 流式 WebSocket 客户端支持 async iterable、using 释放与 AbortSignal 取消
+- 支持 API key/access token 认证与自托管服务器 baseUrl 配置
+- 浏览器 CDN 引入可用，WebSocket 功能可直连
 
 ## 适用场景
 
-- 在 Node 或浏览器应用中接入实时语音转写
-- 为应用生成文本转语音输出
-- 构建可对话的语音代理（Voice Agent）
-- 对文本做情感、话题与意图分析
+- 在 Node 应用中转录实时音频流或录音文件
+- 为应用添加文本转语音能力
+- 构建交互式语音 Agent 并处理函数调用回传
+- 浏览器端实现实时转写（REST 走代理）
 
 ## 场景标签
 
-`语音识别` `语音合成` `语音 Agent` · 领域:对话与助手
+`语音 Agent` `语音识别` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L8: The official JavaScript/TypeScript SDK for Deepgram's automated speech recognition, text-to-speech, and language und
-> L44: |Voice Agent v1|`client.agent.v1.connect()` or `.createConnection()`|`sendSettings`, `sendUpdateListen`, `sendUpdat
+> L22: ## Installation
 
 ## 星数曲线
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `51fd65d1f06a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `224be857fb5f` · [字段定义](../../DATASET.md)*

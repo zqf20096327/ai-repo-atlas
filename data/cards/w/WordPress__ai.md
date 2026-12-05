@@ -2,15 +2,15 @@
 
 ⭐ 405 · PHP · GPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/WordPress/ai) · [官网](https://wordpress.org/plugins/ai/) · 组织维护
 
-**为 WordPress 用户提供可选 AI 功能与开发者参考实现**
+**WordPress 官方 AI 插件：为站点提供可选启用的 AI 功能与实验**
 
-WordPress 官方 AI 插件，以模块化框架形式提供一组默认关闭、按需开启的 AI 功能与实验，包括图像生成与编辑、Alt 文本/摘要/标题/翻译生成、评论审核、Markdown 订阅、MCP 接入等。面向 WordPress 用户、内容创作者、站点管理员与开发者；开发者可将其作为参考实现，复用 PHP AI Client SDK 与 Abilities API 构建或扩展 AI 工作流。仅支持区块编辑器，AI 功能需另行安装 AI Connector 插件并配置凭据。
+WordPress AI 团队维护的规范化插件，以 Features as Plugins 模式构建，整合 PHP AI Client SDK 与 Abilities API 等 AI Building Blocks。默认全部关闭，用户在 Settings → AI 中按需开启稳定 Feature（如图像生成与编辑）或 Experiment（如摘要、翻译、Alt 文本生成、AI Workspace 站点对话、MCP Access 等约 25 项实验）。插件本身不含任何 provider 凭据或实现，需另装 AI Connector 插件并配置 API key；API key 可经 libsodium 加密存储。仅支持 Block Editor，不支持 Classic Editor。定位为开发者、机构与主机的参考实现，可分叉扩展。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ WordPress 官方 AI 插件，以模块化框架形式提供一组默认关闭、
 
 ## 能力要点
 
-- 默认关闭的 opt-in 功能与实验体系，实验可随时变动或移除
-- 稳定功能：图像生成与编辑；20+ 实验覆盖摘要、翻译、审核、TTS 等
-- 多提供商支持，通过 AI Connector 插件接入 OpenAI、Google、Anthropic 等
-- 基于 AI Building Blocks（PHP AI Client SDK、Abilities API）的可扩展框架
+- 约 25 项 opt-in 实验：标题/摘要/翻译/Alt 文本生成、AI Workspace 站点对话、Text to Speech 等
+- 多 Provider 支持：通过 AI Connector 插件接入 Anthropic、Google、OpenAI 等
+- MCP Access 与 WebMCP 实验控制 AI agent 可用的能力
+- API key 使用 libsodium 静态加密，实验框架按需启用功能
 
 ## 适用场景
 
-- 在 WordPress 编辑器中生成与编辑文章配图
-- 为图片生成替代文本、为长文生成摘要与标题建议
-- 通过 MCP 或 Markdown 订阅向 AI 代理暴露站点能力
-- 作为插件开发者构建自有 AI 实验的参考实现
+- 在 Gutenberg 编辑器中生成/编辑文章配图
+- 为图片批量生成替代文本与 SEO 元描述
+- 让 AI 助手读取站点内容并起草修改建议
+- 将站点内容以 Markdown 形式提供给 AI agent
 
 ## 场景标签
 
-`图像生成` `语音合成` `AI 写作` · 领域:内容生成
+`AI 助手` `图像生成` `语音合成` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L15: The AI plugin provides a set of opt-in AI features for authors, editors, and admins directly within WordPress. It s
-> L24: * **Purpose:** Demonstrate and deliver AI features by combining the AI Building Blocks (PHP AI Client SDK, Abilitie
-> L93: * **Multi-Provider Support** - Works with AI Connector plugins for providers such as OpenAI, Google, and Anthropic.
+> L54: * **Image Generation and Editing** - Create and edit images from post content in the editor, also via the Media Lib
+> L61: * **Alt Text Generation** - Generates descriptive alt text for images using AI vision models.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c6dc8393cb99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `557e15d6e13c` · [字段定义](../../DATASET.md)*

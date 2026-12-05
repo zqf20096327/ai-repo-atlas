@@ -2,15 +2,15 @@
 
 ⭐ 431 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://astraquant.top) · 个人维护 · 中文 README
 
-**自托管 OKX 永续合约的 LLM 多模型量化交易决策与执行系统**
+**自托管的 OKX 永续合约 AI 量化决策与执行系统**
 
-自托管算法交易与运维系统，原生对接 OKX V5 API 的 USDT 本位永续合约。将确定性的 Python 微观结构分析与硬性风控闸门（32 项风险参数）同可配置的多席位 LLM 审议（Macro/Tech/Risk/CIO 模型委员会）结合，提供 Web 工作站（实时K线、AI 决策时间线、CoT 审计、交易台账）与对话式管理控制台（配置 diff 提案、一键回滚）。含 DEMO/LIVE 硬隔离机制，避免模拟账户误发真实订单。以 AGPL-3.0 + Commons Clause 等附加条款授权。
+面向 OKX USDT 本位永续（V5 API）的自托管算法交易与运营系统：Python 微观结构分析与 32 项确定性风控闸门执行硬性约束，LLM 多席位议事（Macro/Tech/Risk/CIO）提供可配置、可旁路的推理层；配备实时行情工作站（K 线、持仓遥测、AI 决策时间线、CoT 审计、交易台账）与管理控制台（配置 diff 提案、策略快照、一键回滚）。提供 Docker Compose 部署与本地开发两种运行方式，DEMO/LIVE 账户加密隔离。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多席位 LLM 委员会审议，可按席位绑定模型并回退到单一主模型
-- 确定性 Python 风控闸门与硬性 DEMO/LIVE 账户隔离
-- AI 助手通过只读工具检查持仓、漏斗与日志，配置变更为 diff 提案卡并支持一键回滚
+- 多席位 LLM 议事（Model Council）支持逐席位绑定模型并可回落单模型
+- 32 项确定性物理风控闸门与 DEMO/LIVE 加密隔离
+- 配置变更以 Diff 提案卡片呈现，含应用前策略快照与一键回滚
 - 交易后自动归因并将经验规则注入后续 prompt
 
 ## 适用场景
 
-- 自托管运行 OKX 永续合约的 AI 辅助量化交易
-- 审计每笔 AI 交易决策的推理链与风控状态
-- 在模拟账户中先验证策略再切换实盘
+- 自托管运行 OKX 永续合约的量化交易与风控
+- 通过对话式 AI 助手查询持仓、漏斗与运行日志
+- 在模拟 DEMO 账户先行验证策略再切换实盘
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L17: **AstraQuant** is a self-hosted algorithmic trading and operations system built natively for **OKX USDT-Margined Pe
 > L62:  - **Model Council**: Enable or bypass multi-seat deliberation (`Macro`, `Tech`, `Risk`, `CIO`) with per-seat model
-> L19: - **Public Live Workstation (`/`)**: Real-time OKX equity & margin telemetry, interactive candlestick chart with li
+> L99: - Configure an LLM provider in `/admin/llm` and OKX V5 DEMO API credentials in `/admin/security`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6926a0287645` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4c86eea17113` · [字段定义](../../DATASET.md)*

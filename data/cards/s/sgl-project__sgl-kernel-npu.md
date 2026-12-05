@@ -1,10 +1,10 @@
 # sgl-project/sgl-kernel-npu
 
-⭐ 210 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sgl-project/sgl-kernel-npu) · 组织维护
+⭐ 210 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sgl-project/sgl-kernel-npu) · 组织维护 · 中文 README
 
-**为 Ascend NPU 提供 SGLang LLM 推理算子库**
+**为 SGLang 提供 NPU 推理算子的内核库**
 
-SGLang 框架在华为 Ascend NPU 上的官方算子库，面向 LLM 推理，由两部分组成：DeepEP-Ascend 提供 MoE 模型专家并行的 all-to-all 通信算子（Normal 与 Low-Latency 两种模式）；SGLang-Kernel-NPU 提供注意力（MLA/GQA）、Flash Linear Attention、归一化、激活函数、LoRA 适配器、投机解码树构建、KV Cache 管理等推理算子。README 给出从源码构建的两种入口，并列出 A3 SuperPOD 上的带宽与延迟测试数据。
+SGLang-Kernel-NPU 提供 SGLang 在 NPU 上使用的推理算子，覆盖注意力、MoE 路由、归一化与采样，按域从 sgl_kernel_npu.operators 导入。基于仓库根目录 setup.py 构建 wheel，需 Linux 环境配置 CANN 工具链、C++17 编译器、CMake 3.20+ 及匹配的 PyTorch 与 torch_npu，支持 arch 2201/3510 两种目标架构；releases 页提供预构建包，legacy kernels 打包方式已标记废弃。另含 DeepEP、Torch Memory Saver 等独立组件的构建。
 
 ## 筛选速览
 
@@ -12,35 +12,33 @@ SGLang 框架在华为 Ascend NPU 上的官方算子库，面向 LLM 推理，�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- DeepEP-Ascend 专家并行通信算子，支持 Normal 与 Low-Latency 模式
-- MLA/GQA 注意力、RMSNorm、SwiGLU、LoRA、KV Cache 管理等推理算子集
-- INT8/FP8/BF16 量化以降低显存带宽
-- 提供 build.sh 与 setup.py 两种源码构建入口
+- 提供注意力、MoE 路由、归一化、采样等 NPU 推理算子
+- 支持 arch 2201 与 3510 两种架构目标，可按算子 ID 单独编译
+- releases 页提供预构建包，需匹配 NPU/CPU 架构/CANN/PyTorch/Python 版本
+- 另含 DeepEP 与 Torch Memory Saver 独立组件
 
 ## 适用场景
 
-- 在 Ascend NPU 上运行 SGLang 的 LLM 推理
-- 为 MoE 模型配置专家并行通信算子
-- 为 SGLang 适配新的昇腾推理算子
+- 在华为 NPU 环境下运行 SGLang 推理
+- 为特定 NPU 架构构建定制算子 wheel
+- MoE 模型的专家间 token 分发与合并（DeepEP 组件）
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:AI 推理基础设施/算子库
 
 ## 证据(README 行号)
 
-> L5: **SGLang-Kernel-NPU** is the official kernel library of the SGLang framework for Ascend NPU. It delivers high-perfor
-> L9: The library consists of two main components:
-> L10: - **DeepEP-Ascend**: Ascend implementation of DeepEP, providing highly optimized Expert Parallelism (EP) communicat
-> L11: - **SGLang-Kernel-NPU**: A comprehensive collection of optimized inference kernels including attention mechanisms, 
+> L5: SGLang-Kernel-NPU provides NPU inference operators for SGLang, including attention, mixture-of-experts routing, norm
+> L9: Use the **repository-root `setup.py`** to build `sgl-kernel-npu`. Start in the repository root on Linux with the CAN
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2b2f29ec758c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `861791235bba` · [字段定义](../../DATASET.md)*

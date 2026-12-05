@@ -1,10 +1,10 @@
 # Crokily/pi-durable-bot
 
-⭐ 330 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护
+⭐ 330 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
-**自托管的开源 AI 同事机器人：读全渠道消息并自主行动**
+**在自己账号与聊天应用里运行的持久个人 AI agent 机器人**
 
-基于 pi-durable 与 Chat SDK 构建的自托管 agent 机器人：读取用户接入的频道消息、邮件与日程，通过三类唤醒机制（被 @、judge 分类器判定、定时巡检）自主决定是否行动，在本机用自己的 shell/浏览器/文件完成研究、报表、监控、填表等任务，并将所有消息存入本地 SQLite 日志供 SQL 查询。模型可用订阅登录、40+ 提供商 API、OpenAI 兼容端点或 Ollama 等本地模型。MIT 许可，支持 Slack、Discord、Telegram 与 Teams（预览）。
+基于 pi-durable 构建的开源机器人（MIT），把个人 AI agent 接入用户已有的聊天应用：Slack、Discord、Telegram、飞书/Lark、微信，Teams 与 WhatsApp 为预览。用户以已有订阅登录（ChatGPT、Claude、Grok、Kimi 等）、40+ 提供商 API key 或本地模型运行；agent 在自己的机器上以 code mode 编写并执行脚本完成任务，带单一收件箱（本地 SQLite 日志）、自主唤醒判断、用量耗尽自动恢复、子 agent 协作与网页化输出页面。依赖 Node 24+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三类唤醒机制：@提及、judge 分类器预筛、自主定时巡检
-- code mode：read/write/bash/screen 等通用工具，自己写脚本完成任务
-- 崩溃后从断点恢复，不重复发送消息
-- 本地 SQLite 日志保存全部消息，支持多 bot 各自人设与记忆
+- 接入 Slack/Discord/Telegram/飞书/微信等 5+ 聊天平台，多 bot 共享一份记忆
+- 订阅登录、40+ 提供商 API key、OpenAI 兼容端点或本地模型（Ollama/LM Studio/llama.cpp）多路径接入
+- code mode：agent 用 read/write/bash 等通用工具自写脚本完成任务
+- 本地 SQLite 消息日志 + 三种唤醒方式 + 子 agent 后台分工
 
 ## 适用场景
 
-- 在 Slack 里让 bot 自动回答定价类问题并附对比页面
-- 让 bot 自己定时检查客户报价并跟进提醒
-- 自托管环境下用本地模型处理团队频道事务，数据不出机器
+- 在手机聊天里派活，让 bot 在自己电脑上跑腿并回报结果
+- 让 bot 盯群聊，判断哪些消息与自己职责相关再回应
+- 在自建服务器上运行不依赖厂商云端的个人 agent
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: **The open-source Grok Bot alternative: an AI coworker that acts on its own.**
-> L44: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
-> L83: It has a real machine with a shell, files, the internet, and a screen it uses like a person: the browser and the ap
+> L7: The full personal agent, right inside the chat apps you already use,
+> L42:  Already pay for ChatGPT or Claude? It runs on that. Your subscription: ChatGPT, Claude, Google AI Pro, GitHub Copi
+> L97: |**How it works**|Calls the tools someone wired in|Writes and runs its own code on its own computer|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3165fa065574` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `580abe0809d9` · [字段定义](../../DATASET.md)*

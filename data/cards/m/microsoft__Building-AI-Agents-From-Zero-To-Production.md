@@ -2,9 +2,9 @@
 
 ⭐ 204 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production) · 组织维护
 
-**微软出品的 AI Agent 开发全周期教学课程**
+**教开发者从零到生产构建 AI Agent 的课程**
 
-由 Microsoft 团队维护的课程仓库，教授构建与部署 AI Agent 的基础知识，共 7 节递进式课程，涵盖 Agent 设计、开发、评估、部署、生产托管、工具箱治理及多 Agent/A2A 协议。每课附可本地运行的代码示例，基于 Microsoft Agent Framework（MAF）、Microsoft Foundry、Azure OpenAI Service、Azure CLI 与 Python 3.12+。提示用户注意 Azure 资源成本清理，提供 Discord 社区答疑与 50+ 语言翻译版本。
+微软官方出品的 AI Agent 开发全生命周期教程，共 7 课，围绕一个 Developer Onboarding Agent 用例展开：设计、用 Microsoft Agent Framework 开发、用 Microsoft Foundry 评估与部署、托管 Agent 生产化、Toolbox 工具治理、多 Agent 与 A2A 协议。每课含可本地运行的代码样例，需 Python 3.12+、Azure CLI 与 Microsoft Foundry 项目中的 GPT-5 系列模型部署，实操会创建真实 Azure 资源并产生费用，需按指引清理。提供 devcontainer/GitHub Codespaces 开发环境与 50+ 语言翻译。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 7 节递进式课程覆盖 AI Agent 全开发生命周期
-- 每课附可本地运行的代码示例
-- 50+ 语言翻译版本，支持稀疏克隆以减小下载体积
-- 以『开发者入职』Agent 为统一贯穿用例
+- 7 课覆盖 Agent 设计、开发、评估、部署到生产托管全流程
+- 涵盖 MCP Toolbox、A2A 协议、多 Agent 组合等主题
+- 提供 devcontainer 与 Codespaces 一键开发环境
+- 50+ 语言翻译，支持 sparse checkout 减小克隆体积
 
 ## 适用场景
 
-- 系统学习从零到生产部署 AI Agent 的流程
-- 了解 Microsoft Agent Framework 与 Foundry 的实际用法
-- 学习多 Agent 编排与 A2A 协议实践
+- 系统学习用 Microsoft Agent Framework 构建 Agent
+- 了解如何将 Agent 部署到企业生产环境
+- 学习通过 MCP 单端点集中治理工具
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L31: ## A course teaching you the fundamentals of the AI Agent Development Lifecycle
-> L43: This course has lessons covering the fundamentals of building and deploying AI Agents.
-> L45: Each lesson builds on the previous one, so we recommend starting from the beginning and working your way through to
+> L57: This course currently uses the following:
+> L122: |**Lesson**|**Description**|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `1584d9fafbde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `347e6c88984d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ccarter01011/traxagent-claude-plugin
 
-⭐ 250 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 个人维护
+⭐ 250 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 组织维护
 
-**给团队用 AI 助手查询与治理 AI 支出的 MCP 插件**
+**让 AI 助手回答团队 AI 开销与省钱建议的只读 MCP 服务器**
 
-TraxAgent 提供一个只读 MCP 服务器（https://www.traxagent.io/mcp）和 Claude Code 插件，将 Anthropic、OpenAI、Gemini API 及 Claude Code、Codex、Cursor 等渠道的使用与成本数据按团队和个人汇总，供用户在 Claude、ChatGPT、Cursor、VS Code 等客户端用自然语言提问，获得支出明细、按工作量排序的省钱建议，并可将修复步骤生成为拉取请求。插件本地命令 /spend-audit 直接读取 Claude Code 会话日志，无需账号。MCP 服务器依赖 TraxAgent 账号，采用 OAuth 只读接入，服务有付费方案。
+TraxAgent 聚合 Anthropic、OpenAI、Gemini API 及 Claude Code、Codex、Cursor 等多种 AI 工具的用量与成本数据，按团队和个人汇总，提供排名的省钱建议（含月度金额与具体改动步骤）、按任务类型对比模型成功率与单位成本、AI 资产登记、支出上限预警等功能。本仓库是其 Claude Code 插件，内含本地 /spend-audit 命令、演示与正式两个 MCP 服务器及两个 skill；同一只读 MCP 端点也可接入 Claude、ChatGPT、Cursor、VS Code 等 MCP 客户端。MCP 服务器在 TraxAgent 付费计划上提供，月度 AI 开销 $100 以内免费。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ TraxAgent 提供一个只读 MCP 服务器（https://www.traxagent.io/mcp）和 
 
 ## 能力要点
 
-- 只读 MCP 服务器 + Claude Code 插件，OAuth 2.1 (PKCE) 接入
-- 支持按团队/个人汇总多厂商 AI 支出并输出排序的省钱建议
-- /spend-audit 本地读取 Claude Code 日志，按模型/项目/会话出报告，不上传数据
-- 附任务成功率与单位成本对比、支出上限预警、AI 资产登记表
+- 只读 MCP 服务器聚合多供应商 AI 用量与成本数据
+- 按工作量排序的省钱建议清单，含月度金额与具体改动
+- 按任务类型对比各模型成功率与每次成功成本
+- /spend-audit 命令本地读取 Claude Code 日志，无需账号
 
 ## 适用场景
 
-- 月末预算会前用一句话问清各团队 AI 花费与可削减项
-- 审计长期未用或无归属的 API key 并建议吊销
-- 对比贵价模型与低价模型在自家任务上的效果与单位成本
-- 为工程师设置日/周/月 AI 支出上限并提前预警
+- 预算会议前汇总各团队 AI 开销与可削减项
+- 审计无主或 30 天未用的 API key
+- 给工程师设置日/周/月 AI 支出上限并提前预警
 
 ## 场景标签
 
-`数据分析` `LLM 可观测性` · 领域:效率与自动化
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L13: TraxAgent pulls them into one place every night, by team and by person. Then an AI review goes through your usage a
 > L15: This repo is the Claude Code plugin. The same read-only server, `https://www.traxagent.io/mcp`, also works in Claud
-> L153: |`ai-spend` MCP server|Read-only tools: `get_spend_summary`, `get_spend`, `get_people_spend`, `list_fixes`, `get_f
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `c81a59384295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a666a14fa8e6` · [字段定义](../../DATASET.md)*

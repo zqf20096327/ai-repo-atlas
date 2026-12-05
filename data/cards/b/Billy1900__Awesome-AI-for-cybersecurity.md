@@ -2,9 +2,9 @@
 
 ⭐ 278 · 推送 2026-12-01 · [GitHub](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) · 个人维护
 
-**AI 用于网络安全的研究与资源清单（按五层组织）**
+**面向安全从业者的 AI 网络安全研究资源清单**
 
-一份按 PPDR 五类安全任务与技术层双维度组织的 awesome 清单，覆盖网络（流量分析/入侵检测）、终端（反恶意软件）、应用（WAF/代码分析）、用户行为（UBA）与流程行为（反欺诈）五个层面；每层给出 ML 任务示例（回归/分类/聚类）并附论文、书籍与综述条目；另含 LLM 应用防火墙与 AI 安全 Agent 的项目条目（Darkmoon、EnigmAgent、Koma 等）。不提供可运行代码，定位为论文与工具导航。
+一份按 PPDR 任务维度与安全技术层级组织的论文/书籍/工具清单，覆盖网络流量分析与入侵检测、终端反恶意软件、应用层 WAF、用户行为分析（UBA）、流程行为反欺诈等方向，并收录 AI 安全 Agent、LLM 应用防火墙等新兴条目。面向安全领域初学者与开发者，提供 ML 博客、安全知识清单入口及各层级的代表性研究论文与书籍。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 PPDR 五类任务×五技术层组织内容
-- 每层给出可用的 ML 任务示例与论文/综述/书单
-- 收录 LLM 应用防火墙与 AI 安全 Agent 条目
+- 按 network/endpoint/application/user/process 五个技术层级组织内容
+- 收录入侵检测、恶意软件分类等方向的论文、书籍与综述
+- 含 AI Security Agents 与 LLM Application Firewalls 等条目板块
+- 附机器学习入门博客与安全工具知识清单入口
 
 ## 适用场景
 
-- 入门 AI 安全时按层查找相关论文与综述
-- 为入侵检测/反恶意软件研究寻找参考工作
-- 了解 AI 安全 Agent 与 LLM 防火墙的项目生态
+- 入门 AI 在网络安全中的应用时按层级查找研究论文
+- 为入侵检测或反欺诈研究寻找综述与书籍
+- 调研 AI 安全 Agent 与 LLM 防火墙类工具生态
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L1: # Awesome AI for cybersecurity
 > L2: This is a list of AI for cybersecurity, including **network** (network traffic analysis and intrusion detection), **
+> L33: And here are some research papers:
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `02f80c4f53ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7fab67b5a483` · [字段定义](../../DATASET.md)*

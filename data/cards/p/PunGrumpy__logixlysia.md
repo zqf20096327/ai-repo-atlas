@@ -2,9 +2,9 @@
 
 ⭐ 277 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/PunGrumpy/logixlysia) · [官网](https://logixlysia.vercel.app) · 个人维护
 
-**ElysiaJS 框架的请求日志插件：记录、过滤与结构化请求日志**
+**面向 ElysiaJS 的 Bun 请求日志插件**
 
-面向 Bun 生态 ElysiaJS 框架的日志中间件插件，通过 bun add 安装后注册为插件即可在 handler 中写日志。提供请求上下文字段累积（mergeContext）、按路径通配符过滤路由日志（logFilter）、dev/prod/json 三种输出预设、按大小/时间/数量轮转的文件日志、头尾采样、PII 自动脱敏、请求 ID、WebSocket 生命周期日志，以及测试用内存 transport。适配器支持 Axiom、Datadog、Loki、OTLP 等 9 个日志后端；OpenTelemetry 追踪关联与 AI usage 指标出现在访问日志中。MIT 许可。
+以 Elysia 插件形式提供的日志库，运行在 Bun 与 ElysiaJS 上：在 handler 中通过 log 记录并可用 mergeContext 附加请求字段到访问行；支持 dev/prod/json 输出预设、按路径 glob 过滤路由（include/exclude）、按大小/时间/数量轮转的文件日志、9 种远端目的地适配器（Datadog、Loki、ClickHouse 等）、采样与 PII 掩码；内置测试用内存 transport；兼容 Elysia 1.4 与 2 预发布版，WebSocket 日志需 Bun 1.4.4+。MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- logFilter 按路径通配符过滤，exclude 优先于 include
+- logFilter 按路径 glob 排除健康检查与静态资源
 - 文件日志支持按大小/时间/数量轮转
-- 内置 9 个日志后端适配器（Axiom/Datadog/Loki/OTLP 等）
-- logixlysia/testing 提供内存 transport 供测试断言
+- 9 种远端目的地适配器（Datadog/Loki/ClickHouse/OTLP 等）
+- logixlysia/testing 内存 transport 便于断言路由日志
 
 ## 适用场景
 
-- 为 ElysiaJS/Bun 后端 API 记录请求访问日志
-- 按路径过滤健康检查与静态资源的日志噪音
-- 将请求日志接入 Datadog、Loki 等日志平台
-- 在测试中断言路由产生的日志记录
+- 为 ElysiaJS/Bun 后端服务接入结构化请求日志
+- 把日志投递到 Datadog、Loki 等现有观测平台
+- 测试中断言某路由写入了哪些日志
 
 ## 场景标签
 
- · 领域:Web 开发/日志与可观测性
+ · 领域:开发工具/日志与可观测性
 
 ## 证据(README 行号)
 
 > L2:  Logixlysia is a logging library for ElysiaJS
-> L17: Add the plugin, then log from a handler with `log`. Fields you add with `log.mergeContext` land on that request's a
-> L64: ## `✨` Features
+> L8: bun add logixlysia
+> L72: - **Redaction**: `autoRedact` masks PII by pattern; `logixlysia/desertant` adds neural redaction. Config docs, Neur
+> L75: - **OpenTelemetry**: trace correlation and AI usage metrics on the access log. Docs
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9aea31affeb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c31986d0f2a7` · [字段定义](../../DATASET.md)*

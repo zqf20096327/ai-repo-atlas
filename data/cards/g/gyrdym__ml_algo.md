@@ -2,9 +2,9 @@
 
 ⭐ 198 · Dart · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/gyrdym/ml_algo) · [官网](https://gyrdym.github.io/ml_algo/) · 个人维护
 
-**Dart 原生机器学习算法库，供 Dart/Flutter 开发者做分类回归**
+**为 Dart 开发者提供原生机器学习算法的库**
 
-面向 Dart 语言与数据科学交叉开发者的机器学习库，提供逻辑回归（SGD/BGD/Newton）、Softmax 回归、决策树、KNN、线性回归（lasso/SGD/BGD/Newton）、KDTree 与局部敏感哈希等算法，以及 k 折交叉验证的模型选择工具。面向 Dart VM 与 Flutter，核心功能可通过 WebAssembly 用于 Web 应用。限制：分类回归器只处理数值数据，不处理字符串、布尔与空值，需配合 ml_preprocessing 预处理；线性分类器要求数据线性可分。模型可保存为 JSON 并重新读取。
+面向 Dart/Flutter 开发者的机器学习算法库，覆盖分类（逻辑回归 SGD/BGD/Newton、Softmax 回归、决策树、KNN）、回归（Lasso、多种梯度下降线性回归、KNN 回归）、聚类与检索（KDTree、局部敏感哈希），并内置交叉验证做超参数选择。目标是 Dart VM 与 Flutter，核心功能可在 Web 应用中经 WebAssembly 使用。模型可序列化为 JSON 并从文件读回做预测。依赖同生态的 ml_preprocessing、ml_dataframe、ml_linalg 包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多种求解器的逻辑回归与线性回归实现（SGD/BGD/Newton/lasso）
-- 决策树、KNN、KDTree、局部敏感哈希（随机二进制投影）等算法
-- CrossValidator 支持 k 折交叉验证与超参数调优
-- 模型可保存为 JSON 文件并读取复用
+- 分类/回归/检索算法的 Dart 原生实现，含 L2/Lasso 正则化变体
+- CrossValidator 交叉验证用于超参数选择与模型评估
+- 模型支持保存为 JSON 文件并读回进行预测
+- 支持 Dart VM、Flutter，核心功能可经 WebAssembly 用于 Web
 
 ## 适用场景
 
-- 在 Flutter 应用内训练并运行分类/回归模型
-- 在 Dart 桌面应用中做数据科学建模
-- 通过交叉验证评估超参数与模型泛化误差
+- 在 Flutter 移动应用中训练分类或回归模型
+- 用 Dart 做数据科学实验与模型交叉验证
+- 在本地保存训练好的模型并加载后做批量预测
 
 ## 场景标签
 
- · 领域:机器学习/软件开发
+ · 领域:机器学习/通用算法库
 
 ## 证据(README 行号)
 
-> L8: - ml_algo library - implementation of popular machine learning algorithms
 > L19: The main purpose of the library is to give native Dart implementation of machine learning algorithms to those who a
 > L20: interested both in Dart language and data science. This library aims at Dart VM and Flutter. It is also possible to
+> L32:  - LogisticRegressor.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `29023c8ebccf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `92628d0e02ee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 256 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/greatfrontend/black-friday-cyber-monday-deals) · [官网](https://ctrlfriday.com) · 组织维护
 
-**面向开发者与设计师的 2026 黑五促销优惠清单**
+**面向开发者与设计师的 2026 黑五优惠清单网站**
 
-Ctrl Friday 维护的黑五/网络星期一优惠聚合清单，按类别组织：技术面试备考、开发者课程、开发工具、基础设施、AI 工具、书籍、UI/设计套件、设计课程、主机服务等，每条列出产品描述、折扣详情、优惠码与有效期。配套网站支持按关键词或优惠码搜索、按类别过滤排序、浏览器保存优惠并一键复制。内容为表格形式的条目列表，通过 PR 接受贡献。
+Ctrl Friday 维护的 Black Friday / Cyber Monday 2026 优惠信息汇编，按技术面试、开发者课程、开发工具、基础设施、AI 工具、图书、UI/设计资源等 20 多个分类组织条目；每条记录产品简介、折扣详情、优惠码与有效期。网站端支持按产品、关键词或优惠码搜索，按类别过滤并按折扣排序，可在浏览器保存优惠与一键复制优惠码。README 本身以表格形式列出各分类的折扣条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Ctrl Friday 维护的黑五/网络星期一优惠聚合清单，按类别组织�
 
 ## 能力要点
 
-- 按 20+ 类别组织的开发者/设计师优惠条目表
-- 每条含优惠码、折扣详情与有效期
-- 配套网站支持搜索、过滤、排序与一键复制优惠码
-- 开放社区贡献渠道
+- 按 20+ 分类组织的开发者与设计师优惠条目
+- 每条包含折扣码、折扣幅度与有效期信息
+- 网站支持搜索、过滤、按折扣排序与一键复制优惠码
+- 包含 Developer AI 与 AI tools 两个 AI 相关分类
 
 ## 适用场景
 
-- 黑五期间查找开发工具与课程的折扣码
-- 对比同类产品的优惠力度与有效期
-- 发现自己项目可用的 UI 套件或主机服务折扣
+- 黑五期间查找开发工具和课程的折扣与优惠码
+- 比较 AI 工具、托管服务等产品的促销价格
+- 收藏优惠条目并快速复制优惠码下单
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Ctrl Friday 维护的黑五/网络星期一优惠聚合清单，按类别组织�
 ## 证据(README 行号)
 
 > L1: # Ctrl Friday — Black Friday & Cyber Monday Deals 2026
-> L5: - Search by product, keyword, or coupon code. Filter by category and sort by discount or name.
-> L10: ## 📚 Quick navigation
+> L16: - 🤖 Developer AI
+> L23: - 🧠 AI tools
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b90b767e6053` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d1442015280e` · [字段定义](../../DATASET.md)*

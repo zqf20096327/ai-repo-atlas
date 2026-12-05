@@ -2,9 +2,9 @@
 
 ⭐ 620 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/citizenhicks/mobius) · [官网](https://mobius.thinkingsand.dev) · 个人维护
 
-**给开发者的 Rust 编码 agent 运行时：框架+网关+客户端**
+**Rust 编写的编码 agent 运行时：框架+网关+终端/桌面客户端**
 
-面向编码 agent 的前端中立 Rust 生态：mobius crate 提供 session、模型路由与工具循环，可嵌入自建 agent；mobius-gateway 以无头服务承载 agent、Bot、会话与定时任务；附终端客户端与原生 macOS 应用，多端通过配对码接入同一网关共享会话。命令在沙盒中运行（macOS Seatbelt / Linux Bubblewrap），Bot 具审批策略。内置多家 provider 与任意 OpenAI Responses API 端点；MCP 与 app connectors 尚不支持。Apache-2.0 许可，Rust 1.100+。
+面向编码 agent 的开源运行时，包含四部分：Rust agent 框架（session 与模型/工具循环，可插拔模型、沙箱、存储、能力）、自托管 gateway（托管 Bot、聊天、定时任务）、终端客户端与原生 macOS 应用。多设备通过配对码连接同一 gateway，会话在客户端关闭后仍持续。命令在 Seatbelt/Bubblewrap 沙箱中执行，由 Bot 审批策略控制确认；MCP 与 app connector 尚不支持。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Rust 框架可嵌入：实现 Model/Middleware/协议 Op-Event 组装 agent
-- 本地网关统一承载多客户端（终端/macOS/iPhone/iPad）配对与会话
-- 内置 OpenAI、Anthropic、DeepSeek、Kimi、Mistral、OpenRouter 等 provider，支持任意 OpenAI Responses API 端点
-- 沙盒执行（Seatbelt/Bubblewrap）与 Bot 审批策略
+- Rust 框架支持通过 ModelRouter/Middleware/SandboxBackend 组合自定义 agent
+- 自托管 gateway 支持多客户端配对、Bot 配置与定时 Routine
+- 命令在 macOS Seatbelt / Linux Bubblewrap 沙箱中执行并 fail closed
+- 内置多家 provider 并兼容 OpenAI Responses API 端点
 
 ## 适用场景
 
-- 在 Rust 中构建自己的编码 agent 或前端
-- 在自己的机器上托管 agent 并从多设备接续同一对话
-- 用 Bot 配置可复用的 agent 档案与定时任务
+- 在终端或 macOS 上运行编码 agent 并跨设备续接会话
+- 用 Rust 嵌入 agent 框架构建自己的前端
+- 自托管 gateway 为多个客户端托管 agent 与定时任务
 
 ## 场景标签
 
-`Agent 框架` `模型网关` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6:  An open-source runtime for coding agents.
-> L7:  A Rust framework, a gateway that runs your agents, a terminal client, and a native macOS app. Run it on your own ma
-> L24: |`mobius`|`crates/mobius/`|The agent framework: one session and its model and tool loop, with pluggable models, san
+> L23: |`mobius`|`crates/mobius/`|The agent framework: one session and its model and tool loop, with pluggable models, san
+> L24: |`mobius-gateway`|`crates/mobius-gateway/`|The headless server that runs the agents: pairing, Bots, chats, and sche
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a5d4fc49ba69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3a5e0f920509` · [字段定义](../../DATASET.md)*

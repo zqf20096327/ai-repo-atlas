@@ -1,10 +1,10 @@
 # Fzkuji/OpenProgram
 
-⭐ 410 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 组织维护 · 中文 README
+⭐ 410 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
-**面向开发者的开源 agent harness：用 Python 程序构建可自主编程的 agent**
+**面向开发者的 Agent 编排框架：Agent 即 Python 程序，可自编程构建应用**
 
-OpenProgram 是一个开源 agent harness，agent 本身即 Python 程序：分支、重试与校验是普通代码，self(...) 是一次模型调用。agent 可向自身类写入新方法，下一轮即成为可调用工具；每次模型/函数调用是可检查、分支与重放的图节点。提供桌面 App、Web UI、终端 UI 与 CLI 四种界面，支持定时任务、后台操作计算机，以及从 Telegram、Discord、Slack、微信收发消息。以 AGPL-3.0 发布，附论文引用。
+开源 agent harness，将 agent 定义为 Python 程序：分支、重试与校验为普通代码，self(...) 触发模型调用，agent 可向自身类写入新方法作为后续可调用工具。每次模型/函数调用是图上可检查、分支与重放的节点。支持桌面 App、Web UI、终端 UI 与 CLI 四种界面，可操作桌面应用、浏览器页面与远程 VM，内置定时任务与 Telegram/Discord/Slack/WeChat 消息接入。macOS/Linux/Windows 提供安装脚本与桌面安装包，许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ OpenProgram 是一个开源 agent harness，agent 本身即 Python 程序：分�
 
 ## 能力要点
 
-- agent 即 Python 程序，agent 可向自身写入新方法作为工具
-- 每次模型/函数调用构成可检查、分支、重放的图
-- 桌面 App/Web UI/终端 UI/CLI 四种界面与后台计算机操作
-- 支持 300+ provider 与本地模型，多 key 限额自动切换
+- Agent 即 Python 程序，self(...) 为模型调用入口
+- Agent 可向自身类写入新方法，下一轮成为可调用工具
+- 300+ 模型提供方与本地模型，多 key 自动切换
+- 图结构会话：每步可检查、分支与重放
 
 ## 适用场景
 
-- 用 Python 编写带分支、重试与校验的 LLM agent
-- 在统一工作区里让多个 agent 长期运行定时任务
-- 通过 Telegram/Slack/微信远程与常驻 agent 对话
+- 用 LLM 构建工作流、内置 AI 的小型应用与完整应用
+- 在桌面/网页/终端工作区中运行常驻定时 agent
+- 让 agent 在后台操作桌面应用、浏览器与远程 VM
+- 通过 Telegram/Slack 等聊天渠道与 agent 交互
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `360e9e34779c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1d33947e8fd4` · [字段定义](../../DATASET.md)*

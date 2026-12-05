@@ -2,9 +2,9 @@
 
 ⭐ 319 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/runpod/runpod-python) · [官网](https://pypi.org/project/runpod/) · 组织维护
 
-**Runpod 云 GPU 的 Python API 客户端与 Serverless Worker SDK**
+**让开发者用 Python 装饰器在 Runpod 云端运行 GPU 函数**
 
-Runpod 官方 Python 库，提供两条用法：一是作为 Runpod API 的客户端，通过装饰器在 Python 中定义 GPU 函数并部署到云端运行，附 rp CLI（登录、密钥存储、开发会话、生产端点部署）；二是作为 Serverless Worker SDK，将包含模型定义的 Python 脚本打包为可部署到 Runpod 的自定义端点 API，支持部署前本地测试 worker。需要 Python 3.10+。
+Runpod 官方 Python 库与 CLI（rp），提供两条使用路径：一是通过装饰器定义 GPU 函数并部署到 Runpod 云端，支持实时开发会话（编辑后重跑、日志回传）与生产端点部署；二是作为 Serverless Worker SDK，把含模型定义的 Python 脚本打包为可部署到 Runpod 的自定义端点 API，支持容器模板与 Dockerfile 方式启动，并可在部署前本地测试 worker。需 Python 3.11+，可通过 rp CLI 管理密钥。周期性调度不被 runpod.apps 支持，需外部调度器。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Runpod 官方 Python 库，提供两条用法：一是作为 Runpod API 的客�
 
 ## 能力要点
 
-- 一个装饰器即可将 Python GPU 函数部署到 Runpod 云端
-- 附带 rp CLI：登录认证、密钥存储、流式日志开发会话与部署
-- Serverless Worker SDK 可将模型封装为自定义端点 API
-- 支持本地测试 worker（--rp_serve_api）再部署
+- pip 安装后附带 rp CLI，一条命令完成登录认证
+- rp flash dev 提供编辑-重跑-日志回传的实时开发会话
+- Serverless Worker SDK 可将 Python 脚本部署为 Runpod 端点 API
+- 支持部署前本地测试 worker（--rp_serve_api）
 
 ## 适用场景
 
-- 把模型推理脚本封装为 Runpod Serverless API 端点
-- 用 Python 直接调用和管理 Runpod 云端 GPU 任务
-- 部署前在本地调试 worker 再推上云
+- 把 Python 中的模型推理函数部署为云端 GPU 端点
+- 为 Runpod Serverless 编写自定义 worker 并先在本地调试
+- 通过 CLI 管理云端密钥并部署队列函数
 
 ## 场景标签
 
- · 领域:云计算/GPU 基础设施
+ · 领域:云计算/模型部署基础设施
 
 ## 证据(README 行号)
 
 > L3: **Define GPU functions in Python. Run them in the cloud with one decorator.**
-> L42: This python package can also be used to create a serverless worker that can be deployed to Runpod as a custom endpo
+> L43: ## ⚡ | Serverless Worker (SDK)
+> L45: This python package can also be used to create a serverless worker that can be deployed to Runpod as a custom endpo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `a6f965f5905f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `428569250593` · [字段定义](../../DATASET.md)*

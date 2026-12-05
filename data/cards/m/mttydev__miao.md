@@ -2,9 +2,9 @@
 
 ⭐ 333 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
 
-**终端里的开源 AI 编程代理：自选模型、会话持久、成本可见**
+**终端里的开源 AI 编码代理，自带会话与成本可见**
 
-miao 是运行在终端的 AI 代理，用用户自选的模型执行写代码、调研、文件管理与任务自动化。核心工程围绕模型之外的部分：上下文效率（Context Epochs、剪枝与压缩）、持久会话（列出/重开/fork/导出）、子代理协作与会话间消息、逐轮用量与成本遥测。长任务通过 opt-in 自主循环与预算（费用/tokens/轮次/时间）控制。支持本地与远程 MCP、LSP、HTTP server 与浏览器 UI。安装脚本支持 macOS/Linux/Windows；Windows 二进制未签名，终端渲染仍在验证。
+以 Rust/TypeScript 实现的终端 AI 代理，支持多提供商接入、会话内切换模型、子代理任务委派、文件编辑与 shell 执行、可选 LSP 诊断与 MCP 集成。核心机制围绕模型外围工程：durable 会话历史（列出/重开/分叉/导出）、Context Epochs 缓存前缀保持、逐轮用量与成本遥测、带预算上限的可选自主循环。当前 pre-1.0，V1 运行时已移除。macOS/Linux 用 bash 脚本安装，Windows 用 PowerShell 脚本，二进制未签名。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ miao 是运行在终端的 AI 代理，用用户自选的模型执行写代码�
 
 ## 能力要点
 
-- 多 provider 单接口使用，会话内切换模型并按代理配置专属模型
-- 持久会话：重开、fork、导出，事件驱动的历史记录
-- 逐轮用量、成本估算与 prompt-cache 遥测，Context Epochs 保持缓存前缀可复用
-- Rust 加速组件与公开的性能基准
+- 多提供商接口，会话内切换模型，可按代理配置专属模型与权限
+- durable 会话：可列出、重开、分叉、导出，事件化历史
+- 逐轮用量、估算成本、首 token 时间与 prompt-cache 遥测
+- 可配置预算（成本/token/轮次/时长）约束的自主循环
 
 ## 适用场景
 
-- 在终端里让 AI 代理定位并修复失败的测试
-- 长任务中途追加约束而不打断当前工作
-- 按费用/轮次/时间预算控制自主长任务
-- 与 mtty 组成集成工作区，按面板查看代理状态
+- 在终端里让代理理解陌生仓库并修复失败的测试
+- 长时间任务中途补充约束而不打断当前执行
+- 按成本与 token 预算控制代理的自主运行
+- 对比不同模型在同一工作流下的表现
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ miao 是运行在终端的 AI 代理，用用户自选的模型执行写代码�
 
 ## 证据(README 行号)
 
-> L9: **miao is an open-source AI agent that works with you in the terminal.** Use the models you choose to write code, re
-> L35: Use multiple providers in one interface, switch models within a session, and configure specialist agents with their
-> L157: miao is pre-1.0. The V1 session runtime and its legacy `/session/*` routes have been removed, so every shipped cli
+> L11: **miao is an open-source AI agent that works with you in the terminal.** Use the models you choose to write code, r
+> L37: Use multiple providers in one interface, switch models within a session, and configure specialist agents with their
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c49d25053e4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f746169c4ae7` · [字段定义](../../DATASET.md)*

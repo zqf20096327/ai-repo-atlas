@@ -2,15 +2,15 @@
 
 ⭐ 283 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tangosdev/sm64ds-decomp) · [官网](https://tangos.dev) · 组织维护
 
-**面向开发者的 Super Mario 64 DS 逐字节等价 C/C++ 反编译工程**
+**将 Super Mario 64 DS 反编译为 C/C++ 的字节级匹配工程**
 
-对 Super Mario 64 DS 进行从头反编译，目标是生成与原 ROM 逐字节匹配的 C/C++ 源码；仓库提供源码与匹配工具，进度图显示 11,389 个函数全部完成匹配（含 107 个手写汇编）、数据部分完成 78.1%。项目依赖用户自备的卡带转储在本地运行，仓库本身不含 ROM 与任天堂资产；提供 GitHub Pages 上的交互式进度树图、按人统计的贡献数据，并通过 Discord 与 CREDITS.md 组织协作。
+对 Super Mario 64 DS 进行从零开始、字节级匹配的反编译工程，将游戏代码还原为 C/C++ 源码与配套工具。仓库本身不包含 ROM 与任天堂资产，运行需用户自备卡带转储文件且该文件被 git-ignore。提供实时进度图谱（treemap，可按函数查看名称、地址、大小与状态）、按翻译单元分组的 TU 图谱、贡献者匹配计数，并给出法律范围说明与贡献流程。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11,389/11,389 函数 MATCHED，其中 107 个为字节级精确汇编
-- 数据（DATA）匹配进度 78.1%，由 notes/data-tracking.md 跟踪
-- GitHub Pages 提供可交互的函数级进度树图
-- chaos-data 分支提供未匹配函数的标注反汇编文本供贡献者使用
+- MATCHED 与 LINKED 进度均达 100%（11,389 / 11,388 个函数）
+- 交互式进度 treemap 支持悬停查看函数名称、地址与状态
+- 按重建翻译单元分组并链接到各源文件与 TU manifest
+- 仓库不含 ROM 与任天堂资产，基于用户自备卡带转储运行
 
 ## 适用场景
 
-- 参与反编译贡献，从标注反汇编中认领未匹配函数
-- 基于自备卡带转储在本地重建与验证匹配结果
-- 通过进度树图查询函数名、地址、大小与匹配状态
+- 查看 Super Mario 64 DS 反编译的完成进度与函数匹配状态
+- 以贡献者身份参与剩余数据匹配或代码还原工作
+- 在本地用自有卡带转储构建和研究反编译源码
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L7: A decompilation of Super Mario 64 DS
 > L9: This repo holds source code and tooling. It contains no ROM and no Nintendo assets.
-> L20: MATCHED    ██████████████████████████████  100.0%   11,389 / 11,389 functions
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 low · 依据 README sha `ea65e109e2b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0de609f22c13` · [字段定义](../../DATASET.md)*

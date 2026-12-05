@@ -2,9 +2,9 @@
 
 ⭐ 330 · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/google/deepsomatic) · 组织维护
 
-**深度学习体细胞变异检测流程：从肿瘤测序数据产出 VCF**
+**面向基因组研究的体细胞变异检测深度学习流程**
 
-DeepVariant 的扩展流程：读取肿瘤-正常或仅肿瘤的比对数据（BAM/CRAM），生成 pileup 图像张量，经卷积神经网络分类后在标准 VCF/gVCF 中报告体细胞变异，并通过 FILTER 字段区分体细胞、胚系、参照等类别。代码与 DeepVariant 集成，提供 make_examples、call_variants、postprocess 等核心脚本。官方以 Docker 镜像方式运行，要求 Unix-like 系统与 Python 3.10，不可在 Windows 上运行。覆盖 Illumina/PacBio/ONT 及 FFPE 样本的多组案例研究。
+DeepVariant 的扩展，用于从肿瘤-正常配对或仅肿瘤测序数据中检测体细胞变异：读取 BAM/CRAM 格式的比对序列，生成 pileup 图像张量，经卷积神经网络分类后输出标准 VCF/gVCF 文件。与 DeepVariant 集成以复用其端到端测试与功能开发体系。支持 Illumina WGS/WES、PacBio、ONT、FFPE 等多种测序技术的案例研究。以 Docker/Singularity 运行，要求 Unix-like 系统与 Python 3.10。声明非医疗设备、不可用于临床。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ DeepVariant 的扩展流程：读取肿瘤-正常或仅肿瘤的比对数据（B
 
 ## 能力要点
 
-- CNN 分类 pileup 图像张量进行体细胞变异检测
-- 支持 tumor-normal 与 tumor-only 两种模式
-- 输出标准 VCF/gVCF，FILTER 区分 GERMLINE/RefCall/PASS 等类别
-- 覆盖 Illumina、PacBio、ONT 与 FFPE 样本的案例研究
+- 从 tumor-normal 与 tumor-only 测序数据检测体细胞变异
+- 读取 BAM/CRAM 比对序列，输出 VCF/gVCF 标准格式
+- 覆盖 Illumina WGS/WES、PacBio、ONT、FFPE 等测序平台案例
+- 内置基于 gnomAD/CoLoRSdb/1000 Genomes 的 GRCh38 Panel of Normals 数据集
 
 ## 适用场景
 
-- 肿瘤-正常配对测序数据的体细胞变异检测
-- 仅肿瘤样本的变异检测
-- 不同测序平台产出的 BAM/CRAM 数据分析
+- 对肿瘤-正常配对测序数据做体细胞变异检测
+- 仅肿瘤样本的变异检测并区分 germline/somatic
+- 跨多种测序技术（短读/长读/FFPE）的变异调用流程复现
 
 ## 场景标签
 
- · 领域:生物信息学/基因组学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: DeepSomatic is an extension of deep learning-based variant caller
 > L10: tensors from them, classifies each tensor using a convolutional neural network,
+> L13: DeepSomatic supports somatic variant-calling from tumor-normal and tumor-only
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `46176153e83a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0e6b6912baf8` · [字段定义](../../DATASET.md)*

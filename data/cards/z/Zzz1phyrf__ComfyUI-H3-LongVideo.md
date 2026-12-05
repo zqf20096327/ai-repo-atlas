@@ -2,9 +2,9 @@
 
 ⭐ 208 · Python · 推送 2026-12-02 · [GitHub](https://github.com/Zzz1phyrf/ComfyUI-H3-LongVideo) · 个人维护 · 中文 README
 
-**ComfyUI 长音频分段生成长视频的插件（MV 与口播）**
+**ComfyUI 长视频分段生成插件：MV 与数字人口播**
 
-面向 MiniMax H3 工作流的 ComfyUI 自定义节点插件，提供 MV Generator 与 Talking Avatar 两个控制节点：上传完整音频后进行分段审核、生成、单段重做、预览与合并，支持本地运行或 RunningHub 云端执行两种模式。仓库附带 MV 与口播两份完整示例工作流，Key 保存在本地用户目录，错误日志汇总分段、节点与堆栈信息并脱敏。安装需放入 custom_nodes 并依赖 ffmpeg/ffprobe 与工作流所需节点。
+面向 ComfyUI 的 MiniMax H3 长音频分段生成插件，含 MV Generator 与 Talking Avatar 两个控制节点，覆盖分段审核、生成、单段重做、预览与合并；支持本地或 RunningHub 执行，附带 MV 与口播两份示例工作流。Key 保存在本地用户目录，输出按项目缓存并汇总脱敏错误日志。使用前需自备模型/LoRA/VAE 权重、ffmpeg 及扩写 API；RH 模式不在本地加载生成权重。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两个控制节点覆盖 MV 与口播两类长视频工作流
-- 分段审核、单段重做与旧结果保留的任务管理机制
-- 本地与 RunningHub 双执行模式，RH API Key 本地保存
-- 附带两份完整示例工作流与统一错误日志下载
+- MV 与口播两类长视频分段生成与合并流程
+- 本地 / RunningHub 双模式，支持分段审核与单段重做
+- 种子随任务保存，失败重试与暂停恢复沿用种子
+- 错误日志汇总与脱敏，密钥不写入工作流
 
 ## 适用场景
 
-- 用歌曲音频分段生成 MV，逐段编辑分镜与提示词
-- 基于人物参考图与口播音频生成长视频数字人
-- 使用 RunningHub 云端算力执行分段生成任务
+- 将长音频分段生成完整歌曲 MV 视频
+- 用一张参考图生成数字人口播长视频
+- 在本地与 RunningHub 云端之间切换执行生成
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: MiniMax H3 长音频分段生成插件，包含两个独立控制节点：**MiniMax H3 · MV Generator** 和 **MiniMax H3 · Talking Avatar**。两者均支持本地 / RunningHub
-> L22: 示例模型名是参考，必须选择自己环境已有的权重。MV 使用 SelfLift-Avatar、ComfyUI-KJNodes 和 ComfyUI-YCNodes-MiniMax-H3 等画布节点；口播使用 ComfyUI 原生 H3 
+> L22: 示例模型名是参考，必须选择自己环境已有的权重。MV 使用 SelfLift-Avatar、ComfyUI-KJNodes 和 ComfyUI-YCNodes-MiniMax-H3 等画布节点；口播使用 ComfyUI 原生 H3、
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c66609c1d653` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c50f9c29c5e1` · [字段定义](../../DATASET.md)*

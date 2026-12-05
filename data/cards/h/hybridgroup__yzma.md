@@ -2,9 +2,9 @@
 
 ⭐ 686 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/hybridgroup/yzma) · [官网](https://yzma.ai) · 组织维护
 
-**Go 应用直接集成 llama.cpp 做本地推理的绑定库**
+**Go 库：直接集成 llama.cpp 实现本地推理**
 
-面向 Go 开发者的本地推理库：通过 purego/ffi 直接链接 llama.cpp 库，在 Go 程序内完成 LLM/VLM 推理，无需外部模型服务器，也无需 CGo 与 C 编译器。支持 Linux/macOS/Windows，并可通过 TinyGo + WebAssembly 在浏览器运行（WebGPU/CPU）。yzma 命令行工具按平台下载 llama.cpp 预编译库（自动探测 CUDA/ROCm，SHA-256 校验），并提供模型下载命令。文档给出与 llama.cpp 各版本号一一对应的兼容表。
+yzma 让 Go 开发者通过绑定 llama.cpp 在应用内实现完全本地的大模型与视觉语言模型推理，覆盖 Linux/macOS/Windows，并可通过 TinyGo 与 WebAssembly 在浏览器运行。采用 purego/ffi，无需 CGo 与 C 编译器；命令行工具按平台下载 llama.cpp 预编译库并校验 SHA-256，支持 CUDA/Metal/OpenVINO/Vulkan 等硬件加速。模型使用 GGUF 格式，附 VLM 多模态、交互聊天、WASM 等示例。需自行获取 llama.cpp 库文件并注意版本兼容表。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Go 直接同进程调用 llama.cpp，无需外部服务器、CGo 或 C 编译器
-- 支持 CUDA/Metal/OpenVINO/Vulkan 等硬件加速，含 Raspberry Pi/Jetson/Arduino UNO Q 安装指引
-- TinyGo+WebAssembly 浏览器运行，三种构建（WebGPU/多线程/单线程）自动选择
-- yzma CLI 下载预编译库与 GGUF 模型，带 SHA-256 校验与版本兼容表
+- 无需 CGo，purego/ffi 直接同进程调用 llama.cpp，无外部服务器
+- 支持 CUDA、Metal、OpenVINO、Vulkan 硬件加速与跨平台编译
+- TinyGo + WebAssembly 在浏览器运行文本与图像推理，模型不出本机
+- 命令行工具下载 GGUF 模型与 llama.cpp 预编译库，SHA-256 校验
 
 ## 适用场景
 
-- 在 Go 应用中内嵌本地 LLM/VLM 推理，不部署模型服务
-- 纯本地推理，模型不离开用户机器
-- 在浏览器端运行文本生成或图片理解
-- 跨平台（含树莓派/Jetson）分发无容器依赖的应用
+- 在 Go 应用中直接嵌入本地 LLM/VLM 推理
+- 在浏览器端实现无需服务器的本地模型聊天与图像问答
+- 在 Raspberry Pi、Jetson 等设备上用 Go 做本地推理
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: `yzma` lets you write Go applications that directly integrate `llama.cpp` for fully local inference using hardware a
 > L12: - `yzma` uses the `purego` and `ffi` packages so CGo is not needed.
-> L216: The idea is to make it easier for Go developers to use language models as part of "normal" applications without ha
+> L48: The `yzma` command line tool downloads the `llama.cpp` prebuilt libraries for your platform. Your application can a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `e7e1e03d4d04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d5e3d89f0137` · [字段定义](../../DATASET.md)*

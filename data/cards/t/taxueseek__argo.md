@@ -1,10 +1,10 @@
 # taxueseek/argo
 
-⭐ 291 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/taxueseek/argo) · 组织维护 · 中文 README
+⭐ 291 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/taxueseek/argo) · 个人维护 · 中文 README
 
-**为 AI agent 提供多引擎搜索、深度研究与证据核验的本地引擎**
+**为 AI agent 提供多引擎搜索与证据核验的本地工具**
 
-面向 AI agent 的本地+网页搜索引擎与证据核验工具，覆盖数百来源与 18 种语言，通过 MCP/CLI/Skill 接入 Claude Code、Cursor、DeepSeek Harness 等 agent 宿主。按查询领域与语言路由到学术、金融、代码等来源，无 API key 时回退到免密引擎；通过抓取全文与数值交叉核对做事实核验，输出紧凑的 agent 格式以减少 token。另含本地文件/代码检索（BM25F+FTS5）、深度研究 dossier 生成及浏览器版 Workbench UI。
+Argo 是面向 AI agent 的本地+网络搜索、网页抓取与证据核验引擎：按查询的领域与语言路由到 300+ 来源（学术、财经、代码、新闻），无 API key 时回退到免 key 引擎，可选 key（DeepSeek/Tavily/Exa 等）增强。通过 RRF 融合与全文抓取评分做事实核验（--verify/--numverify），输出面向 agent 上下文的紧凑格式（--yaml/--agent）。以 MCP server、Skill、CLI 三种方式运行于 Claude Code、Codex、Cursor 等 host，附浏览器 Workbench UI。需 Python 3.9+ 与 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 跨数百来源的领域+语言路由与 RRF 多引擎融合
-- 全文抓取核验（--verify/--numverify）与证据评分
-- 无 key 免费回退引擎 + 可选 BYOK 引擎
-- 19 个 MCP 工具与 3 个 Skill，含本地笔记/代码检索
+- 跨 300+ 来源、18 种语言的查询路由与 RRF 多引擎融合
+- 全文抓取的证据核验（--verify/--numverify 数值交叉校验）
+- 免 key 回退引擎，可选 API key 自动跳过
+- 19 个 MCP 工具 + Skill + CLI 三种接入方式
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 具备可核验的联网搜索能力
-- 生成带引用与质量门控的深度研究 dossier
-- 在本地笔记、markdown 和代码中做混合检索
-- 金融/学术/法律场景的多来源取证与数值核对
+- 让 Claude Code/Cursor 等 agent 联网搜索并核验来源
+- 生成带引用清单的深度研究报告（deep research）
+- 检索本地笔记与代码（local-seek）
+- 无 API key 的低成本高频 agent 查询
 
 ## 场景标签
 
-`语义搜索` `科研工具` `RAG` · 领域:知识与检索
+ · 领域:AI 基础设施/搜索与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `4c63066fae5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6bfd2a049611` · [字段定义](../../DATASET.md)*

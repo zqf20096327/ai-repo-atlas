@@ -2,9 +2,9 @@
 
 ⭐ 220 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/pivoshenko/kasetto) · [官网](https://kasetto.dev) · 个人维护
 
-**声明式 AI agent 环境管理器：用 YAML 统一管理 skills/MCP/命令**
+**给开发团队声明式管理 AI agent 环境的 Rust CLI**
 
-用 Rust 编写的 CLI 工具，将 skills、commands、subagents、MCP、instructions、plugins 六类资产声明在一份 YAML 配置中，同步到 23 种 agent（Claude Code、Cursor、Codex 等）各自的目录格式。支持 extends 继承组合团队配置、GitHub/GitLab 等私有仓库拉取、${kst_...} 占位符从 1Password/Vault 等密钥管理器注入令牌、lock 文件版本锁定与内容哈希增量同步，并提供 kst audit 安全审计（skills.sh/OSV/deps.dev）。单一静态二进制，支持 CI 的 --json 输出。
+以单个 YAML 声明 skills、commands、subagents、MCP、instructions 与 plugins 五类资产，同步到 Claude Code、Cursor、Codex 等 20 余个 agent 的原生目录并生成 lock 文件保证可复现；支持 extends 组合全局/团队/项目配置，从 GitHub、GitLab、Gitea 等公共或私有仓库拉取，同步时通过 ${kst_...} 占位符从环境变量、1Password、Vault 等注入密钥且不落盘。Rust 编写，单静态二进制，提供 kst audit 基于 skills.sh 与 OSV 的安全检查。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一份 YAML 声明六类 agent 资产，同步为各 agent 原生格式并自动合并
-- lock 文件与内容哈希实现可复现、增量同步；--locked 供 CI 强制校验
-- 占位符密钥注入：环境变量/credentials 文件/1Password/Vault/AWS/GCP/Azure 等 10 类来源
-- kst audit 对已装 skills 与 MCPs 输出安全判定
+- 一份 YAML 声明五类资产，transforms 成各 agent 原生格式并自动合并
+- lock 文件与 --locked/--update 模式实现可复现同步（类 cargo/uv 风格）
+- 从 GitHub/GitLab/Bitbucket/Codeberg/Gitea/自托管实例拉取私有仓库
+- 密钥占位符机制支持 1Password/Vault/AWS/GCP/Azure 等 10 种来源且不写入 lock
 
 ## 适用场景
 
-- 团队用一份共享配置让所有成员的 agent 环境保持一致
-- 在多个 AI 编辑器/CLI 之间迁移 skills 与 MCP 配置而无需重建
-- 企业从私有 Git 仓库分发内部指令、工具与提示词资产
+- 让团队所有成员一条命令获得一致的 agent 环境
+- 在 Claude Code 与 Cursor 等 agent 之间迁移 skills 配置
+- CI 中用 --locked 校验环境版本一致
+- 集中管理 MCP 服务器的 token 注入而不提交明文
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/开发者工具
+ · 领域:开发者工具/AI agent 环境
 
 ## 证据(README 行号)
 
 > L25: Kasetto is a **community-first** project that solves a different problem: **declarative, reproducible AI environmen
-> L29: - **Agent-agnostic**: use Claude Code, Cursor, Codex, Windsurf, Copilot, Gemini CLI, or any supported agent, and sw
-> L133: |`kst sync`|Install skills, MCPs, commands, subagents, and instructions, enable plugins, honoring the lock|
+> L27: - **Declarative**: skills, commands, subagents, MCPs, instructions, plugins, and agents in one YAML file. Apply glo
+> L196: ## Supported Agents
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `72790823fd25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3531af342207` · [字段定义](../../DATASET.md)*

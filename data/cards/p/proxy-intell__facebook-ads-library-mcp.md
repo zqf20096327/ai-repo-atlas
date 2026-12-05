@@ -2,9 +2,9 @@
 
 ⭐ 335 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/proxy-intell/facebook-ads-library-mcp) · [官网](https://useproxy.dev/) · 组织维护
 
-**把 Facebook 广告资料库接入 MCP 客户端的查询服务器**
+**把 Meta 广告库接入 Claude/Cursor 的 MCP 服务器**
 
-一个面向 Facebook（Meta）广告资料库的 Model Context Protocol 服务器，提供品牌广告检索、全库关键词搜索、广告图片/视频分析、跨公司策略对比与竞品追踪等工具，并内置五个研究 playbook。视频分析依赖 Google Gemini API，广告数据通过 ScrapeCreators API 获取并按调用计费。自托管版仅覆盖 Meta 平台，维护方另提供覆盖四平台的托管版 Proxy（useproxy.dev）。支持 Python/Docker 安装及 Render 云部署，客户端为 Claude Desktop、Claude Code 或 Cursor。
+开源 Model Context Protocol 服务器，将 Claude、Cursor 等 AI 客户端连接到 Meta Ad Library，支持按品牌名查询在投广告、按关键词全库搜索（可按国家/格式/日期/投放时长过滤），并让模型分析广告图片与视频素材。视频拆解依赖 Gemini API；广告数据经 ScrapeCreators 付费接口获取。提供 git clone 安装脚本、手动 venv 安装、Docker 与 Render 云部署，另有官方托管版（useproxy.dev）覆盖更多平台。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 品牌检索、全库关键词搜索与'自上次拉取以来的变化'追踪
-- analyze_ad_video 借助 Gemini 做视频广告分析（需 GEMINI_API_KEY）
-- 五个内置研究 playbook 与媒体缓存管理工具
-- 提供 git clone 安装脚本、手动安装、Docker 与 Render 部署四种途径
+- 按品牌名或关键词检索 Meta Ad Library 在投广告，支持 min_duration_days 过滤长投广告
+- 11 个内置研究 playbook（UGC 脚本、竞品拆解、广告审计等）
+- 视频广告逐镜头拆解经由 Gemini，图片广告直接交给模型视觉分析
+- 支持 Docker/Render 云部署为远程 MCP 服务器，HTTP 模式要求 16+ 位鉴权 token
 
 ## 适用场景
 
-- 在 Claude Desktop/Cursor 里查询某品牌当前投放的广告与素材策略
-- 按关键词搜索全库并按广告主分组分析
-- 定期拉取竞品广告并对比新增内容
-- 批量对比多家公司的广告量、信息主题与创意手法
+- 在 AI 对话中查询竞品当前投放的全部广告素材
+- 按关键词寻找某品类下有哪些广告主
+- 定期回查品牌广告，对比新增与停投条目
+- 用长投广告作为 UGC 脚本与创意参考素材
 
 ## 场景标签
 
-`数据分析` `科研工具` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L13: This is a Model Context Protocol (MCP) server for the Facebook Ads Library.
-> L204: 1. Claude sends requests to the Python MCP server
+> L13: **Facebook Ads Library MCP** is an open-source Model Context Protocol server that connects Claude, Cursor and other
+> L64: |Setup and updates|None, managed for you|Python or Docker; `git pull` for updates|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `26e70f96d81b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `378aaf5260cb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 291 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
 
-**Vim 风格终端代码编辑器：让 Codex agent 在编辑器内工作**
+**给 Vim 用户的 Rust 终端编辑器，可接入 coding agent**
 
-用 Rust 编写的终端模态编辑器，单个自包含二进制，开箱即用无需配置。编辑部分提供 Vim 模式/动作/操作符兼容、Tree-sitter 语法高亮、LSP 支持、模糊文件搜索、Git 工作区、插件与主题系统、可分离会话与崩溃恢复。AI 部分为可选功能：需安装并登录 Codex CLI（0.144.1+），agent 通过编辑器事务读写文件，支持带编辑器上下文的 Agent 工作区与针对选区/函数的内联审查、解释、重构，内联编辑以未保存、可撤销的事务形式呈现。安装覆盖 Homebrew、Nix、Scoop、DEB/RPM 及安装脚本，支持自动更新。
+Rust 编写的单二进制 Vim 风格终端编辑器，无需配置即可使用：提供 Vim 模式/动作/操作符、Tree-sitter 高亮、LSP 支持、Git 工作区、Lua 插件运行时、主题与会话管理，支持 macOS/Linux 的可分离会话。AI 部分为可选的 Agent 面板与内联辅助：Agent 通过编辑器工具读写文件并保留上下文，内联辅助可对选中代码做解释/重构，二者依赖外部安装的 Codex 或 Claude Code CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Vim 模态编辑兼容契约（versioned behavior contract）+ Tree-sitter 高亮与内置 LSP 默认配置
-- Codex agent 仅通过编辑器工具读写文件，编辑经过事务与保存路径并落盘
-- 内联辅助（Space i）针对选区或封闭函数，改动为未保存可撤销事务
-- 原生 Git 工作区（暂存/提交/分支/rebase）与 macOS/Linux 可分离会话
+- 自包含 Rust 单二进制，默认配置即可运行
+- Agent 面板支持 Codex 或 Claude Code，经编辑器事务保存修改
+- 内置 Tree-sitter 高亮与多语言 LSP 默认配置
+- 内嵌 Lua 5.5 运行时与文件树、Git、主题等插件
 
 ## 适用场景
 
-- 在终端里用 Vim 操作习惯编辑代码并获得 LSP/语法高亮
-- 让 Codex agent 基于打开缓冲区、未保存改动与诊断进行代码修改
-- 在 SSH 断开后恢复编辑会话与运行中的 agent
-- 用 Markdown 渲染模式阅读表格、链接与图片并同时可编辑源码
+- 在终端中用 Vim 键位进行代码编辑
+- 让 coding agent 在编辑器内读写代码并保留上下文
+- 在单一终端工作流中完成文件搜索、Git 操作与语言服务
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: > The Vim-style terminal editor where your coding agent works through your editor.
-> L14: configuration; optional agent support requires an installed, authenticated Codex CLI.
-> L115: Agent support is optional. It requires Codex CLI 0.144.1 or newer and a
+> L13: modern code intelligence in one self-contained Rust binary. Red works without
+> L115: The Agent pane defaults to Codex CLI 0.144.1 or newer. Run `codex login` to
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `9122aaac50d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `694648dae917` · [字段定义](../../DATASET.md)*

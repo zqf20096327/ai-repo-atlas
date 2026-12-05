@@ -2,9 +2,9 @@
 
 ⭐ 317 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/m92vyas/llm-reader) · 个人维护
 
-**把网页转为 LLM 友好输入文本的 Python 库**
+**把网页转为 LLM 友好文本的 Python 库，服务于 RAG 与抓取**
 
-在网页内容交给 LLM 前做预处理：将任意 URL 或 HTML 源码转为 LLM 友好的文本，保留网站/图片链接、表格等结构信息，用于 RAG 与网页抓取场景。基于 Playwright 提供异步/并发抓取（自 Selenium 迁移），支持三种代理配置方式（代码直传、环境变量、配置文件）以及媒体/字体/跟踪器阻断以节省代理流量。通过 pip 从 GitHub 仓库安装，另提供 URL/HTML 转 Markdown 的免费工具。
+一个 Python 库，提供 url_to_llm_text 一行式调用，将任意网页 URL 或 HTML 源码处理为适合 LLM 输入的文本，重点保留电商抓取所需的商品链接、图片链接与表格信息。底层从 Selenium 切换到 Playwright 以支持异步/并发抓取；支持代码传入、环境变量、配置文件三种代理配置方式，并可屏蔽媒体/字体/跟踪器以节省代理流量；通过 crawl_url 提供带 BFS 深度控制、关键词/正则过滤与失败 URL 报告的全站爬取。以 MIT 许可开源，文档存于 GitHub Wiki。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- URL/HTML 到 LLM 友好文本的转换，保留链接与表格结构
-- 基于 Playwright 的异步/并发网页抓取
-- 三种代理配置方式与环境变量零代码接入
-- block_media/block_fonts/block_trackers 省流量选项
+- 一行式 URL→LLM 文本转换，可拆分 get_page_source 与 get_processed_text 两步使用
+- Playwright 并发抓取与三种代理配置方式（代码/环境变量/YAML 或 JSON 配置文件）
+- crawl_url 全站爬取：BFS 深度/数量控制、URL 过滤、重试与失败 URL 报告
+- block_media/block_fonts/block_trackers 节省代理流量
 
 ## 适用场景
 
-- 为 RAG 流程准备网页内容的 LLM 输入文本
-- 抓取电商页面中的产品名、价格、图片链接
-- URL 与 HTML 文件批量转 Markdown
+- 抓取电商页面并提取商品名、链接、图片与价格给 LLM
+- 为 RAG 管道预处理网页内容
+- 配合代理对目标站点进行全站爬取
 
 ## 场景标签
 
-`网页抓取` `RAG` `文档解析` · 领域:效率与自动化
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Use this library to turn any webpage/url to LLM friendly text. Fully open source alternative to firecrawl and jina r
 > L3: Pre-processing webpage before giving it as input to the LLM improves extraction/scraping accuracy especially if you 
+> L5: Use this library to turn any webpage/url to LLM friendly text. Fully open source alternative to firecrawl and jina r
+> L131: `llm-reader` also supports full website crawling via `crawl_url` with BFS depth/limit controls, keyword & regex UR
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a6456e15cb14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eefa168f4498` · [字段定义](../../DATASET.md)*

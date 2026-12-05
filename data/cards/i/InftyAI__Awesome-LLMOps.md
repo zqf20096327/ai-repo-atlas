@@ -2,9 +2,9 @@
 
 ⭐ 274 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
 
-**LLMOps 工具分类策展清单，供开发者选型**
+**LLMOps 工具清单：面向运维 LLM 应用者精选各环节项目**
 
-一份以 awesome-list 形式维护的 LLMOps 工具目录，按推理引擎、推理平台、中间件、LLM 路由、AI 网关等章节组织条目，每条列出项目名与一句功能描述及 Stars/Contributors 元信息；接受社区通过 issue 提交新条目。README 本身不含安装与运行内容，仅作清单聚合，服务需要查找模型部署、服务与网关工具的开发者。
+按目录形式组织的 LLMOps 项目聚合清单，条目覆盖推理引擎、推理平台、中间件、LLM 路由、AI 网关、输出等环节，每个条目附一句话描述及 Stars/Contributors/LastCommit 标记。欢迎通过开 issue 提交新项目。清单本身不提供工具的安装与运行说明，仅作为选型索引；收录范围以英文生态为主，描述均为条目原文摘录。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Inference Engine / Platform / Middleware / Router / Gateway 等类别组织的 LLMOps 条目
-- 每个条目附一句功能描述与 Stars、Contributors、LastCommit 元信息
-- 社区可通过 issue 提交新项目收录
+- 按推理引擎/平台/中间件/路由/网关等目录分类组织
+- 每个条目附一句话描述与 Stars/Contributors/LastCommit 标记
+- 支持通过 issue 提交收录新项目
 
 ## 适用场景
 
-- 为 LLM 推理部署选型时按类别浏览候选工具
-- 查找 Kubernetes 上的模型服务与推理平台方案
-- 调研 LLM 网关与路由类工具生态
+- 为部署与运维 LLM 服务挑选推理引擎或推理平台
+- 调研 LLM 网关与路由类工具的生态分布
+- 按分类浏览 LLMOps 各环节的开源项目
 
 ## 场景标签
 
@@ -36,9 +36,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome-LLMOps Awesome
 > L3: 🎉 An awesome &amp; curated list of best LLMOps tools.
 > L9: ## Inference
+> L65: ### LLM Router
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `724d906ead4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4aba30671df0` · [字段定义](../../DATASET.md)*

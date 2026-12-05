@@ -2,15 +2,15 @@
 
 ⭐ 195 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/AI-WorkDeck/aiworkdeck) · [官网](https://www.aiworkdeck.com) · 组织维护 · 中文 README
 
-**面向律师的开源 AI 法律文档工作台**
+**面向律师的开源法律文档 AI 工作台**
 
-以 IDE 形态组织的法律文档工作空间：按 matter（案件）管理文件，AI 直接向真实 Word 文件写入修订，用户逐条接受或拒绝；每个结论带来源链接，可点击跳转原文并在锚点变更/缺失时标记；历史基于 Git，支持三方文档合并与段落级溯源。内置 LibreOffice WASM 编辑器，提供插件 SDK 与市场一键安装 Skills/插件/MCP 服务器。提供 Windows/macOS 安装包与浏览器试用，AGPL-3.0 许可外另有商业许可。
+仿程序员 IDE 的法律工作台：以案件（matter）组织文件、编辑、版本与 AI。AI 直接编辑真实 Word 文件并以修订（tracked changes）呈现，逐条接受或拒绝；每个结论带来源链接，点击引文跳转到原文高亮处，锚点变动会被标记。内置 Git 式历史与三方文档合并、段落级溯源；支持手机照片/录音按日期归档到案件；提供 Skills/插件/MCP 市场与插件 SDK。免费社区版覆盖 Windows/macOS，另有浏览器试用；教程目前为中文。AGPL-3.0 许可，商业许可由托管公司提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 编辑以 tracked changes 写入真实文档，逐条接受/拒绝
-- 来源链接跳转原文，锚点变更或缺失自动标记
-- Git 支撑的项目历史、三方合并与段落级溯源
-- 插件市场一键安装 Skills/插件/MCP 服务器，附插件 SDK
+- AI 编辑以修订形式写入真实 Word 文件，逐条接受/拒绝
+- 结论→来源文档高亮段落的引文跳转与锚点变动检测
+- Git 支撑的历史、三方文档合并与段落级溯源
+- 内嵌 LibreOffice WASM 编辑器与插件/Skill/MCP 市场
 
 ## 适用场景
 
-- 律师起草和修订起诉状等法律文书并逐条审阅 AI 修改
-- 核查报告中的引用并跳转到源文档相应段落
-- 按案件管理照片、录音等现场证据并按日期归档
-- 开发法律工作流插件或 Skill 发布到市场
+- 在案件卷宗上下文中让 AI 起草和修改诉状等法律文书
+- 核验 AI 报告中每条引文是否真实对应卷宗原文
+- 团队协作管理案件文件版本与编辑记录
+- 开发法律场景插件或 Skill 并发布到市场
 
 ## 场景标签
 
- · 领域:法律/文档管理
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8:  AI WorkDeck brings that infrastructure to lawyers — organised by matter, every answer sourced, every change on the 
 > L39:  AI edits the document itself. It writes straight into the real Word file as tracked changes, and you accept or rej
-> L69: The repository contains the desktop app, workbench, agent backend, document-editor integration and plugin runtime. 
+> L70: The repository contains the desktop app, workbench, agent backend, document-editor integration and plugin runtime. 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `21ee300deb59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `764f1bf78e5a` · [字段定义](../../DATASET.md)*

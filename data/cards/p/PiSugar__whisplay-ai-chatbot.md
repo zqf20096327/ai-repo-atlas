@@ -1,10 +1,10 @@
 # PiSugar/whisplay-ai-chatbot
 
-⭐ 547 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护
+⭐ 547 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护 · 中文 README
 
-**基于树莓派 Zero 2W/5 的掌上语音 AI 聊天机器人**
+**基于树莓派 Zero 2W/5 的掌上 AI 语音聊天机器人设备**
 
-以 Raspberry Pi Zero 2W/5 为核心的口袋尺寸 AI 聊天机器人设备：按下按钮说话后设备语音回应。需搭配 PiSugar Whisplay HAT（SPI LCD）或 HAT+（MIPI 触摸屏）及电池使用，支持唤醒词、自动聆听（Zipformer 离线 ASR 显示实时字幕）、文生图、摄像头拍照等功能。提供预构建镜像可直接烧录，也可在 Raspberry Pi OS 上通过安装脚本手动部署，另支持多款 AI 加速卡用于离线推理。
+运行在 Raspberry Pi Zero 2W / 5 与 PiSugar Whisplay HAT 扩展板上的口袋尺寸语音聊天机器人：按键或唤醒词说话，经 ASR、本地或云端聊天模型、TTS 后语音回答。提供 GitHub Actions 预构建镜像（Basic 与 Pi 5 离线版，离线版捆绑本地语音识别、聊天与语音合成模型），也支持从源码以 Node.js 22 与 Python 脚本安装。支持唤醒词、自动听写、文生图、摄像头拍照、触摸屏 UI、GPIO 按键与多种 AI 加速卡（EAI182X-M2、LLM8850、Hailo-10H）。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按键说话的掌上语音对话设备（HAT 板载麦克风与扬声器）
-- Zipformer 离线 ASR 与实时字幕、唤醒词免提交互
-- 支持文生图、摄像头拍照预览与触摸屏 UI（HTTP 访问端口 17881）
-- 支持 EAI182X-M2、LLM8850、Hailo-10H 等 AI 加速卡运行离线聊天/ASR/TTS
+- 按键/唤醒词触发的语音问答（ASR+聊天+TTS）
+- 预构建镜像含 Pi 5 离线版，捆绑本地识别、聊天与合成模型
+- 支持 EAI182X-M2、LLM8850、Hailo-10H 三种 AI 加速卡
+- 触摸屏 UI、摄像头拍照与文生图功能
 
 ## 适用场景
 
-- 给孩子或朋友做一个能对话的口袋玩具
-- 离线环境下在树莓派上运行本地语音助手
-- 开发基于树莓派 HAT 的语音交互硬件项目
+- 做一个可随身携带的语音对话小玩具
+- 在树莓派上搭建离线语音助手
+- 给 Whisplay HAT 设备装上聊天机器人固件
 
 ## 场景标签
 
-`语音 Agent` `图像生成` `语音识别` `语音合成` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: This is a pocket-sized AI chatbot device built using a Raspberry Pi Zero 2w / 5. Just press the button, speak, and i
-> L25: - Raspberry Pi zero 2w (Recommand RRi 5, 8G RAM for offline build)
-> L183: wake word share the automatic recording and conversation timeouts. Zipformer
+> L38: The Pi 5 Offline images require a Raspberry Pi 5 and bundle models for local speech recognition, chat, and speech s
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `80150328a846` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1873049c6499` · [字段定义](../../DATASET.md)*

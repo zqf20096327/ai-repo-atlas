@@ -2,9 +2,9 @@
 
 ⭐ 257 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/theBGuy/GitDesktop) · [官网](https://gitdesktop.app) · 个人维护
 
-**键盘优先的 AI Git 桌面客户端，覆盖 PR/CI/issue 管理**
+**面向开发者的 AI 原生键盘优先 Git 桌面客户端**
 
-基于 Tauri 2 + React 19 的跨平台（Windows/macOS/Linux）开源 Git 客户端，Apache-2.0 许可。功能覆盖暂存、diff、分支、rebase、worktree 管理、离线本地 PR、GitHub Actions 运行管理，以及 GitHub/GitLab/Bitbucket 三大代码托管的 PR/CI/issue 流程（Bitbucket issue 经 Jira）。AI 部分包括提交信息生成、迭代式代码审查、CI 失败调试，并可将任务交给 Claude Code/Codex/Copilot/opencode 等编码 agent 在隔离 worktree 或容器中执行；支持本地模型，AI 界面可用开关整体隐藏。所有 GitHub 访问经 `gh` CLI 完成，不存储 token。
+基于 Tauri 2 与 React 19 的跨平台 Git 桌面客户端，覆盖 GitHub、GitLab、Bitbucket 三大托管的 PR/MR、CI 与仓库管理，并通过 gh CLI 访问 GitHub。AI 功能贯穿提交信息生成、代码评审、CI 调试与编码代理编排（Claude Code、Codex、Copilot、opencode），支持本地模型与多提供商，且提供一键隐藏全部 AI 界面的开关。支持交互式 rebase、本地 PR、worktree 管理等深度 git 工具。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三大代码托管平台（GitHub/GitLab/Bitbucket）的 PR/CI 一体化管理
-- AI 提交信息、迭代审查与 CI 调试，支持本地模型，可一键隐藏 AI 界面
-- 离线本地 PR：任意两分支间生成可一键提升为真实 PR
-- 双向 MCP：自带 MCP server，或将仓库只读暴露给 Claude Desktop/Cursor/Claude Code
+- 三大托管平台 PR 生命周期管理与离线本地 PR
+- AI 提交信息、迭代式 AI 评审与 CI 调试
+- 编码代理在隔离 worktree/容器中运行并可审查每次编辑
+- 双向 MCP：接入自有服务器或以只读方式暴露仓库给 Claude Desktop/Cursor
 
 ## 适用场景
 
-- 不打开浏览器完成代码审查、评论、批准与合并
-- 用一个收件箱跨仓库、跨平台跟踪 PR/issue/审查请求
-- 把编码任务交给 agent 在隔离 worktree 中执行并保留结果分支
-- 在本地管理 GitHub Actions 运行、日志与失败重跑
+- 在应用内完成跨平台 PR 评审、合并与 CI 跟踪
+- 用 AI 生成提交信息与 PR 描述
+- 将任务交给编码代理并在隔离环境中审查其产出
+- 键盘驱动的日常 Git 操作工作流
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/版本控制
 
 ## 证据(README 行号)
 
-> L11: GitDesktop is a free, open-source (Apache-2.0) Git client for Windows, macOS,
+> L5:  An AI-native, keyboard-first Git desktop client
 > L20: AI runs through commits, reviews, and CI debugging, with the provider you
-> L21: choose (local models included). It's also optional: one switch hides every AI
+> L59: - **Coding agents with guardrails**: hand tasks to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `c67a3d31a8dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a915025198bc` · [字段定义](../../DATASET.md)*

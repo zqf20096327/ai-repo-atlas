@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 563 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
+⭐ 563 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
 
-**本地优先的开源 AI 代理桌面应用，执行文件/邮件/浏览等实际任务**
+**本地优先的开源 AI 代理桌面应用：执行文件、邮件、浏览器等实际任务**
 
-面向 macOS 与 Windows 的开源 AI agent 桌面应用，可操作文件与文档、浏览器、收件箱并运行定时机器人，通过 WhatsApp/Telegram/Slack 与其对话。核心机制是时间线展示每一步操作，默认 Ask for approval 配置下工作区内自由执行、越界操作（发送、联网、凭据、导出）需用户批准；访问配置档与硬性限制控制权限。本地优先：工作区、记忆、技能与历史保存在本机，模型经 API key、OpenRouter 登录或本地 Ollama/LM Studio 接入。另提供 cowork CLI 与 Linux headless 服务器。
+面向 macOS 与 Windows 的开源桌面应用，代理可操作本地文件与文档、控制可见浏览器窗口、整理邮箱草拟回复、按计划运行 bot，任务通过时间线逐步展示，默认 Ask for approval 配置下越出工作区的操作（发送、联网、凭据）需人工批准。接入 OpenRouter、ChatGPT 登录、API key 或本地 Ollama/LM Studio 模型；工作区、记忆、历史保存在本机，记忆为本地 git 目录中的 markdown；支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置，提供 cowork CLI 与 Linux 无头服务器。安装包未经 Apple 公证或 Windows 代码签名。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 时间线逐步展示文件读取、命令与编辑，越界操作需批准
-- 本地 Ollama/LM Studio 或 OpenRouter/ChatGPT 登录/API key 多种模型接入，可随时切换
-- 记忆为本地 git 文件夹中的 markdown，可读取编辑删除
-- 支持导入 Hermes/OpenClaw/Claude Code/Cursor 的配置、技能与 MCP 服务器
+- 审批卡机制：发送/联网/凭据等出工作区操作先批准再执行
+- 多模型接入：OpenRouter 免 key 模型、ChatGPT 登录、API key、本地 Ollama/LM Studio
+- 可读可编辑的本地 markdown 记忆（git 文件夹存储）
+- 从 Hermes/OpenClaw/Claude Code/Cursor 导入记忆、技能、MCP 与定时任务
 
 ## 适用场景
 
-- 让 agent 把一批发票整理成带合计的电子表格并就地修改
-- 邮件分类、摘要与回复草稿，发送前由我批准
-- 在可见浏览器窗口中做研究并返回带来源的报告
-- 部署定时机器人向 Telegram/Slack/Discord 发晨间摘要
+- 让代理把文件夹里的发票整理成带汇总的表格
+- 邮箱由 AI 分类、起草回复，发送前逐条批准
+- 给 Telegram/Slack/Discord 挂一个定时汇报的 bot
+- 在桌面应用里跑本地模型处理文档与代码任务
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8cd87ac0f42d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bd0e9b06985b` · [字段定义](../../DATASET.md)*

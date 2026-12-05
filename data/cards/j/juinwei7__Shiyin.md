@@ -2,16 +2,16 @@
 
 ⭐ 215 · C# · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
 
-**macOS 会议记录应用：本地转录录音并生成带时间戳的会议纪要**
+**给 Mac 用户：本地录音转写、识别发言人并生成带时间戳会议纪要**
 
-面向 macOS 用户的会议记录应用：录制线上或线下会议并显示实时转写，结束后在本机用 whisper.cpp/Breeze ASR 等模型转录、识别说话人，再由 Claude Code、Codex CLI 或各家 API/OpenAI 兼容接口生成含摘要、决定、行动项的纪要，每条内容带可点击回放的时间戳。录音不上传；支持导入音视频与字幕、Markdown/PDF/Word 导出、MCP 只读接口、声纹记忆与术语表校正。要求 Apple Silicon 与 macOS 26，模型约 1.7 GB 首次下载。
+macOS 会议笔记应用：录制线下或 Zoom/Meet/Teams 线上会议（无需 bot 接入），录音在本机完成转写（whisper.cpp + Breeze ASR 25，可切换 llama.cpp + Qwen3-ASR 或 macOS 内置识别）、声纹识别发言人，再调用用户自备的 Claude Code/Codex/API 生成含摘要、决议、行动项的纪要，每条可点击跳回录音。录音不上传，转写与说话人识别全程本地；需 Apple Silicon 与 macOS 26。提供 DMG 安装包，亦可从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 录音、转录与说话人识别全部本地运行，录音不上传
-- whisper.cpp + Breeze ASR 25 本地转录，可切换 llama.cpp + Qwen3-ASR 或 macOS 内置识别
-- 纪要生成支持 Claude Code、Codex CLI、Anthropic/OpenAI/Gemini API 及 OpenAI 兼容接口（含本地 Ollama/LM Studio）
-- 支持 MCP：让 Claude Code/Claude Desktop 等工具跨会议只读检索
+- 本地转写：whisper.cpp + Breeze ASR 25，可选 llama.cpp + Qwen3-ASR 1.7B
+- 声纹记忆发言人，姓名跨会议自动填充且仅存本机
+- 纪要每条带时间戳，可点击跳回录音对应位置
+- MCP 只读接口让 Claude Code/Codex/Claude Desktop 检索会议内容
 
 ## 适用场景
 
-- 无机器人录制 Zoom/Meet/Teams 会议并本地转写
-- 生成带时间戳、可点击回放原文的会议纪要
-- 多语言会议（中/英/日）的说话人分离与术语校正
+- 线上会议不开 bot、不上传录音的本地纪要
+- 中英日混合会议转写与发言人区分
+- 用自有 Claude/OpenAI API key 生成摘要与行动项
+- 跨会议全文搜索并向 AI 工具开放会议数据
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: A meeting-notes app for macOS. Record a meeting (in person or online) and watch a live transcript as it happens. Aft
+> L9: - Recording, transcription and speaker identification all run locally; recordings are never uploaded
 > L38: - **Local transcription**: whisper.cpp + Breeze ASR 25 (MediaTek), with your glossary as the prompt. In Settings yo
-> L51:  - Summarizers: Claude Code, Codex CLI, Anthropic API, OpenAI API, Gemini API, an OpenAI-compatible API (Groq, Open
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f6024a2b92ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `929a5d92f3d1` · [字段定义](../../DATASET.md)*

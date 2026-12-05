@@ -2,9 +2,9 @@
 
 ⭐ 301 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/robertkarl/UnbiasedStrata) · 个人维护
 
-**去安装器化的 Strata 分支：源码编译后本地服务 OpenAI 风格聊天 API**
+**Strata 的极简分支：单 NVIDIA GPU 本地推理服务**
 
-PolyStrata v0.1.45-poly.1 的分支，保留其两个推理引擎不变，替换周边全部组件：去除安装器与构建/启动时下载，前端由 llama.cpp 服务器代码构建为 C++ 程序 unbiased-strata，提供 /v1/chat/completions 等端点。面向拥有 NVIDIA GPU（Pascal 或更新、CUDA 12.x）Linux x86-64 机器的用户，可在完全离线环境运行。支持 Qwen3.8-Flash-Next、Qwen3.6-35B-A3B、DeepSeek-V4.1 等模型与图像输入，附带与上游的基准对比记录。
+PolyStrata v0.1.45 的分支，保留其两个推理引擎不变，移除安装器、构建/启动下载和请求到 token 之间的 Python 层；在 Linux + NVIDIA GPU 机器上一次 make build 产出引擎与基于 llama.cpp server 代码的 C++ 前端 unbiased-strata，提供 OpenAI 风格聊天 API（/v1/chat/completions、/v1/models 等）。支持图片输入（mtmd 编码）、推测解码、Metal（Apple Silicon）与多款 Qwen/DeepSeek/Inkling 模型的打包与离线部署，模型文件需人工下载拷贝，fork 本身不做下载。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ PolyStrata v0.1.45-poly.1 的分支，保留其两个推理引擎不变，替换
 
 ## 能力要点
 
-- 单条 make build 在 Linux+NVIDIA 机器上产出引擎与 C++ 前端
-- 从 llama.cpp 服务器代码提供 OpenAI 风格聊天 API，请求与 token 之间无 Python
-- 支持图像输入（mtmd 编码）与推理输出 reasoning_content、函数调用
-- 保留与上游 PolyStrata 在同一硬件上的逐项基准对比数据
+- 一次 make build 产出引擎与 C++ 前端，无安装器、无运行时 Python
+- 提供 OpenAI 风格 HTTP API（流式与非流式、函数调用、reasoning_content）
+- 支持图片输入与 CUDA/Metal 两种推测解码路径
+- 附带测试命令与同卡对上游的逐 workload 实测记录
 
 ## 适用场景
 
-- 在离线内网机器上本地部署聊天推理服务
-- 以更少构建期步骤克隆并编译 Strata 类推理栈
-- 在 Pascal 老卡（GTX 1080 Ti）上运行量化 GGUF 模型
+- 在离线/内网的单卡 Linux 机器上自托管 OpenAI 兼容聊天 API
+- 本地跑量化 GGUF 与 Strata 原生打包模型并对比性能
+- 带仪表盘图片的图文问答推理服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:LLM 基础设施/推理运行时
 
 ## 证据(README 行号)
 
 > L36: unchanged and replaces everything around them: no installer, no downloads at build or start, no Python between a
-> L38: `unbiased-strata`, that serves an OpenAI-style chat API from llama.cpp's own server code. The target is one NVIDIA 
+> L37: request and a token. One `make build` on a Linux box with an NVIDIA card produces the engines and a C++ front end,
 > L90: modes: docs/MEMORY_LAYOUT.md. The server answers `/v1/chat/completions` (streaming and not), `/v1/models`,
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `d51ba1835cd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0b33f75176a5` · [字段定义](../../DATASET.md)*

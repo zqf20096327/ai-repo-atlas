@@ -2,9 +2,9 @@
 
 ⭐ 249 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lethe044/hermes-life-os) · 个人维护
 
-**本地优先的个人生活管理 OS：记录并关联情绪、睡眠、习惯与任务**
+**本地优先的个人生活 OS：AI Agent 记录并连接你的情绪、睡眠、习惯与任务**
 
-基于 Python 的本地优先个人生活管理系统：追踪情绪、睡眠、营养、习惯、任务、支出等 14 类数据，通过自然语言调用 320 个内置工具完成记录、日程规划与周回顾；关联引擎计算指标间的 Pearson 相关（含 1-2 天滞后分析）并自动检测模式。通过 Cron 定时生成晨间简报与晚间反思，支持加密、多档案隔离与多用户账号；LLM 后端可自动检测，也可完全脱离语言模型从命令行直接运行工具，并提供插件系统扩展自定义工具。
+面向个人的本地优先生活管理工具，覆盖情绪、睡眠、营养、习惯、任务、日程、财务、社交等 14 类追踪（384 个工具），通过自然语言对话调用对应工具完成记录与查询。基于 Hermes Agent 的记忆、技能、定时简报（Cron）、子代理与奖励函数机制；相关性引擎用纯 Python 标准库计算 Pearson 相关及滞后相关。支持四种 LLM 后端（含完全本地免 API key 的 Ollama），也可不经模型直接用 CLI 运行每个工具。数据存于本地，可选加密，无需账号。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 320 个自然语言可调用工具，覆盖记录、规划、实验与回顾
-- 关联引擎计算 Pearson 相关与滞后预测分析，无外部依赖
-- 支持 Ollama 本地运行（免 API key）与 Docker 部署
-- 多档案/多用户数据隔离，Salted PBKDF2 存储用户密钥
+- 384 个自然语言可调用的生活管理工具（实验、提醒、日历导出、周回顾等）
+- Hermes Agent 记忆+技能+Cron 定时简报+子代理并行模式检测
+- 纯标准库实现的相关性引擎，含 1-2 天滞后的预测性相关
+- 支持 Ollama 本地运行（免 API key），也可通过 CLI 完全脱离模型使用
 
 ## 适用场景
 
-- 用自然语言记录睡眠、饮食、情绪等日常数据并自动追踪习惯
-- 让系统分析睡眠与情绪等指标之间的关联模式
-- 每天自动生成简报与周回顾，规划一天的安排
-- 家庭多人共用一套实例但各自数据隔离
+- 每天用自然语言记录情绪、睡眠、饮食并获取模式分析
+- 让 Agent 围绕空闲时间规划一天并做每周回顾
+- 用自建实验和滞后相关找出影响睡眠/精力的因素
+- 与 Ollama 搭配在完全离线、无账号的环境下使用
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L12: **The personal OS that grows with you.** Track how you feel, plan your day, keep your life
-> L117: `demo/analytics.py` computes real Pearson correlation coefficients between
-> L169: Every tool also runs straight from the shell, with no language model and no API key:
+> L21: Ask in plain language; Hermes calls the right tool and answers from your own data.
+> L84: Every morning it briefs you. Every evening it reflects with you.
+> L176: Works with four LLM backends - pick whichever you already have. The
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `2743f592e6f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `828b0a0da431` · [字段定义](../../DATASET.md)*

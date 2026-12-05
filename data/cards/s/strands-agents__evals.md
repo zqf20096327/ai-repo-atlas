@@ -2,9 +2,9 @@
 
 ⭐ 273 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/strands-agents/evals) · [官网](https://strandsagents.com) · 组织维护
 
-**为开发者提供 AI agent 与 LLM 应用的评测框架**
+**面向 AI Agent 与 LLM 应用的评测 SDK：量化、诊断与优化**
 
-Strands Evals SDK 是面向 AI agent 与 LLM 应用评测的 Python 框架与 CLI：支持输出评测、轨迹分析、工具使用评估、多轮对话模拟、LLM-as-a-Judge 打分、基于 OpenTelemetry 轨迹的评估、失败检测与根因分析、混沌注入、agent 配置优化与红队安全测试。实验以 JSON 序列化管理，CLI 提供运行、校验、报告、诊断、优化等 8 个子命令，并带本地 UI 浏览实验与报告、可导出 Markdown 给编码 agent 使用。安装经 pip，optimization 为可选 extra。
+Strands Evals 是一个 Python 评测框架，覆盖输出评估、轨迹分析、工具使用评估与多轮交互评估；内置 LLM-as-a-Judge 与多模态 MLLM 评审器、基于 OpenTelemetry 轨迹的评估、自动实验生成、失败检测与根因分析、混沌故障注入以及红队安全测试。安装后附带 strands-evals 命令行（8 个子命令）用于 CI 场景，并带本地 UI 浏览实验、报告、会话与优化运行，支持以 Markdown/JSON 形式供编码 Agent 读取。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Strands Evals SDK 是面向 AI agent 与 LLM 应用评测的 Python 框架与 CL
 
 ## 能力要点
 
-- 多种评测类型：输出、轨迹、工具使用、多轮交互、多模态 LLM-as-a-Judge
-- 失败检测与根因分析，附修复建议
-- 通过 Strands 插件钩子做确定性故障注入的混沌测试
-- 内置 CLI（8 个子命令）与本地 UI，支持 Copy as Markdown 供编码 agent 读取
+- 多种评测类型：输出、轨迹、工具使用、交互评估
+- LLM-as-a-Judge 与多模态 MLLM-as-a-Judge 评审器
+- 失败检测、根因分析与修复建议
+- 红队对抗测试（Crescendo、GOAT、PAIR 等）与混沌故障注入
 
 ## 适用场景
 
-- 上线前对 agent 的轨迹与工具调用做自动化评测
-- 在 CI 中以 CLI 校验并运行实验文件
-- 对 agent 会话做失败检测与根因诊断
-- 以红队攻击策略做对抗性安全测试
+- 在 CI 中对 Agent 实验做 schema 校验与回归评测
+- 分析 Agent 会话失败原因并定位根因
+- 对 Agent 做红队安全测试
+- 在本地 UI 中浏览、比较评测报告并复制失败行为提示词
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+ · 领域:LLM 基础设施/评测监控
 
 ## 证据(README 行号)
 
 > L9:  A comprehensive evaluation framework for AI agents and LLM applications.
 > L31: Strands Evaluation is a powerful framework for evaluating AI agents and LLM applications. From simple output valida
-> L43: - **Custom Evaluators**: Extensible framework for domain-specific evaluation logic
+> L41: - **Trace-based Evaluation**: Analyze agent behavior through OpenTelemetry execution traces
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `f47ec189ca92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7ed56b4a7c5e` · [字段定义](../../DATASET.md)*

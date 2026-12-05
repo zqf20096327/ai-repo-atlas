@@ -2,15 +2,15 @@
 
 ⭐ 440 · PHP · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/minthcm/minthcm) · [官网](https://minthcm.org/) · 组织维护
 
-**开源 AI 原生 HCM 平台：面向企业用 AI agent 管理 HR 流程**
+**开源 HCM 平台：企业以 AI Agent 驱动 HR 流程并保有数据主权**
 
-基于 SugarCRM CE 与 SuiteCRM 代码重建的开源人力资本管理（HCM）系统，覆盖招聘、入离职、考勤、休假、绩效、组织架构等完整 HR 功能，提供 Open API 与移动端应用。AI 部分提供内置 agent、MCP/WebMCP、A2A 多 agent 编排与自定义 agent 支持，LLM 可接入 OpenAI、Anthropic、Mistral、本地 Llama 等任意模型。部署支持本地、云端与混合环境；系统要求 Apache2、PHP 8.2、MySQL/MariaDB 与 ElasticSearch。AGPL v3 许可，安装步骤见官网指南。
+基于 SugarCRM CE 与 SuiteCRM 代码重构的开源人力资本管理系统，覆盖招聘、入离职、员工档案、考勤、请假、绩效、组织架构、资源预订、报表分析等 HR 功能，并提供 iOS/Android 移动端。AI 相关机制包括：原生 MCP/WebMCP 接口把 HR 数据接入兼容的 AI agent、A2A 多 agent 编排、内置开箱即用的 AI agent 与自定义 agent 支持，模型与供应商不锁定（OpenAI/Anthropic/Mistral/本地 Llama 等）。依赖 Apache2、PHP 8.2、MySQL/MariaDB、ElasticSearch，采用 AGPL v3，宣称无企业专属闭源分支。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 招聘、考勤、休假、绩效、组织管理等完整 HR 功能集
-- MCP/WebMCP、A2A 多 agent 编排与自定义 agent 支持
-- LLM 无绑定：可接 OpenAI/Anthropic/Mistral/本地 Llama 等任意模型
-- 基于 SuiteCRM 代码重构，提供 Open API 与 iOS/Android 应用
+- MCP/WebMCP 接口将 HR 数据与流程接入任意 MCP 兼容 AI agent
+- A2A 多 agent 工作流编排与内置 AI agent
+- LLM-agnostic：支持 OpenAI、Anthropic、Mistral、本地 Llama 等
+- AGPL v3 单一开源许可，可本地/云/混合部署
 
 ## 适用场景
 
-- 企业在自有基础设施上部署完整的 HR 管理系统
-- 为 HR 数据与流程构建和编排 AI agent 自动化
-- 需要数据主权、无厂商锁定的组织替代 SaaS HR 方案
+- 为复杂 HR 流程的企业搭建可定制的开源人力资本管理系统
+- 在自有基础设施上部署接入 AI agent 的招聘或员工生命周期平台
+- 构建内部 HR copilot 与自动化 HR 工作流
 
 ## 场景标签
 
- · 领域:企业级人力资源管理系统
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: minthcm.org is an **open-source, AI-native HCM platform** designed for **Agentic Engineering**.
+> L44: - 🔗 MCP / WebMCP — connect HR data and processes to any MCP-compatible AI agent
 > L47: - 🧠 Built-in AI agent — ready to use out of the box
-> L77: MintHCM provides a full set of HR functionalities, including:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `858decdd7c43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9d99abfe0e8f` · [字段定义](../../DATASET.md)*

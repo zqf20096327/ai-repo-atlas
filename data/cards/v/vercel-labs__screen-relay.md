@@ -2,9 +2,9 @@
 
 ⭐ 487 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vercel-labs/screen-relay) · [官网](https://screen-relay.dev) · 组织维护
 
-**供人类与 AI agent 观看并控制桌面的低延迟流式工具**
+**面向人类与 AI Agent 的低延迟桌面流送与控制工具**
 
-screen-relay 在 Linux VM/沙箱/容器中启动桌面，或接入 macOS/Windows 已登录桌面，以 H.264 流式传输到浏览器；同一会话可通过 CLI、Node SDK、HTTP/WebSocket API 由 agent 逐步执行截图、点击、输入等操作。引擎在用户机器上由 screen-relay install 构建，要求 Node 22+；支持 X11 与 Wayland 后端，慢链路自动降低码率，本地默认监听 loopback，远程需 token。
+screen-relay 在 Linux VM/沙箱/容器中启动桌面，或接入 Mac 显示器与 Windows 已登录桌面，以 H.264 流送至浏览器，并提供截图、点击、输入等 shell 控制命令。CLI、Node SDK 与 HTTP/WebSocket API 访问同一会话。要求 Node 22+，`screen-relay install` 在本机安装系统包并构建引擎；会话默认仅监听 loopback，远程访问需 token，同一时刻只有一个输入控制者。CLI 内置面向 Agent 的 skills 与 JSON 输出。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ screen-relay 在 Linux VM/沙箱/容器中启动桌面，或接入 macOS/Windows
 
 ## 能力要点
 
-- CLI/Node SDK/HTTP+WebSocket API 三种方式访问同一会话
-- 附带与版本匹配的 agent skills，供 AI agent 引用控制流程
-- 支持 X11/Wayland 后端，覆盖 Linux/macOS/Windows
-- 单输入所有者机制与 token 鉴权
+- CLI、Node SDK 与 HTTP/WebSocket API 访问同一会话
+- 以 H.264 WebCodecs 在浏览器中观看桌面，慢链路下自动降低码率
+- CLI 内置与版本匹配的 agent skills（skills get core）
+- 每个命令支持 --json 输出，错误携带 reason
 
 ## 适用场景
 
-- 在浏览器中远程观看沙箱或 VM 里的桌面
-- 让 AI agent 通过截图-操作-再截图的循环控制桌面
-- 对另一台机器的桌面会话做截图与键鼠操作
+- 让 AI Agent 通过截图-操作-再截图的循环控制桌面
+- 在浏览器中远程观看 VM 或沙箱内的桌面
+- 从 shell 对远端桌面执行截图、点击、键入操作
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:开发者工具/远程桌面与 Agent 基础设施
 
 ## 证据(README 行号)
 
 > L3: Desktop streaming and control for humans and AI agents: watch a desktop in a browser, and click, type, and take scre
 > L9: screen-relay starts a desktop on a Linux VM, sandbox, or container, or attaches to the display of a Mac or the signe
-> L49: The CLI ships skills that match its version:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d9930a5a8175` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `fe2f884259d8` · [字段定义](../../DATASET.md)*
