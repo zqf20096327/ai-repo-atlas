@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
 
-**离线优先的 Python AI agent：模拟经营一个自带利润门控的小型研究业务**
+**离线优先的 Python AI agent，模拟自融资研究业务的报价与支出管控**
 
-SOLVENT 是一个 CLI 形式的 AI agent，模拟研究业务的完整商业闭环：对每个任务先按自身成本报价，低于利润下限即拒单并给出反向报价，通过 Stripe（测试模式/模拟）收款、在支出策略内支付供应商账单，并记录损益。默认无 API key 时以确定性 stub 离线运行；可选启用 NVIDIA Nemotron 真实推理、Stripe test-mode Payment Links、FastAPI webhook 与 Telegram 通道。内置 SQLite 账本、支出策略沙箱（供应商白名单、单笔上限、24h 滚动预算）与 HTML 仪表盘。所有金额为模拟数据，非真实收入。
+SOLVENT 以 CLI 形式运行一个模拟的研究业务闭环：对每个任务先做利润门控报价（低于利润率下限则拒绝并给出反向报价），通过 Stripe（测试模式）收款、按支出策略支付供应商账单，并记录 P&L 与资产负债。默认无 API key 时以确定性 stub 离线运行；可选 extras 启用 Stripe 测试支付、FastAPI webhook、Telegram 机器人与 QR 配对。运行数据写入 ~/.solvent，SQLite 记账。附带基于其支出策略的 SpendAudit 基准研究。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SOLVENT 是一个 CLI 形式的 AI agent，模拟研究业务的完整商业闭�
 
 ## 能力要点
 
-- 利润门控：margin 低于下限的任务在触碰 Stripe 前即拒单并给出反向报价
-- NemoClaw 风格支出策略沙箱：供应商白名单、单笔上限、滚动 24h 预算、最低现金储备
-- 离线优先：无 key 时以确定性 stub 跑通完整演示，30 秒完成 5 个任务
-- SQLite 账本与审计追踪：checkout session 与 PaymentIntent ID 全量记录
+- 利润门控：报价前计算单位成本，低于利润率下限的任务不进入支付环节
+- 支出策略沙箱：供应商白名单、单笔上限、24 小时滚动预算、最低现金储备
+- 离线优先：无 key 时全部以确定性 stub 运行，Stripe 测试模式与 Nemotron 为可选
+- 完整 CLI：报价、财务报表、漏斗统计、任务管理与诊断等十余个子命令
 
 ## 适用场景
 
-- 演示一个带支出约束与利润门控的自主 agent 闭环
-- 作为 SpendAudit 基准的标签来源研究 LLM 审计行为
-- 本地复现 agent 收支流程并查看损益仪表盘
+- 在浏览器或终端离线体验完整 agent 业务闭环
+- 研究如何给 agent 加上支出安全策略
+- 基于其策略标注做 LLM 审计器评测（SpendAudit 基准）
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: **A Python agent that runs a tiny research business: it quotes each job against its own costs, gets paid through Str
+> L28: > **Demo by default.** With no keys set, `solvent` runs an **offline, zero-key simulation** of the whole loop. Doll
+> L104: Every job is **profit-gated before it starts**. Unprofitable work is declined without touching Stripe. Vendor paym
 > L147: |**Analyst / reasoning**|NVIDIA Nemotron (Llama-3.1-Nemotron-Ultra)|`solvent/nemotron.py`|
-> L159: - **Offline-first** — without API keys the demo runs on deterministic stubs. Add `NVIDIA_API_KEY` + `STRIPE_API_KE
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e405232ca91e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bfda41b0adab` · [字段定义](../../DATASET.md)*

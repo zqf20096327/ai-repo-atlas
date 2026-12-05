@@ -2,15 +2,15 @@
 
 ⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kukucaiCndy/Corum-Harness) · 个人维护 · 中文 README
 
-**基于 DeepSeek Harness 底座的桌面版 Agent 软件**
+**基于 DeepSeek Harness 的桌面 Agent 产品发行版**
 
-将 DeepSeek Harness Agent 运行时产品化为可直接使用的桌面应用：dsh 内核 + Electron 承载层 + 38 个自研插件 + 默认配置，继承底座的 context 管理、工具系统、LLM 适配、会话存储与 subagent 机制。提供多 Agent 编排（子 Agent 在独立 git worktree 工作并自动集成）、只读指挥者带队的指挥模式、Agent 预设与三档独立模型路由、记忆底座、MCP 集成与技能库，编程场景落地为 Monaco 编辑器 + 文件树 + 终端工作台。open core 模式：任务模式开源，项目模式闭源独立维护。当前早期开发阶段，打包链路仅面向 macOS Apple Silicon。
+将 DeepSeek Harness（dsh）Agent 运行时内核产品化为 Electron 桌面应用：继承底座的 agent loop、工具系统、多 Agent 编排、记忆与 MCP 集成，附加 38 个自研插件与默认配置，落地形态为编程工作台（Monaco 编辑器 + 文件树 + 终端 + 对话区）。采用 open core 模式，仓库仅含任务模式，项目模式已迁至独立闭源仓；打包链路当前面向 macOS Apple Silicon。环境要求 Node 与 pnpm，从源码启动或打包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 Agent 编排：orchestrate 声明式 fan-out，子 Agent 独立 git worktree 工作并自动集成
-- 指挥模式：指挥者恒只读，子 Agent 报告视为主张、验收亲自看 diff
-- Cordis 插件框架支持不修改宿主源码的第三方插件（dsh.bundle 形态）
-- MCP 服务管理、技能库、记忆底座与 Ollama 本地 provider 支持
+- orchestrate 声明式多 Agent 编排，子 Agent 在独立 git worktree 工作并自动集成
+- 指挥模式：指挥者恒只读，三阶段调研与亲自验收 diff
+- MCP 服务管理与授权，工具自动装配进 Agent；支持 Ollama 等本地 provider
+- 第三方插件机制：dsh.bundle 分发 + cordis.patch.yml 挂载，提供 plugin-sdk 脚手架
 
 ## 适用场景
 
-- 在桌面端使用编程助手完成多 Agent 协作的编码任务
-- 通过 MCP 与技能库扩展 Agent 工具能力
-- 用脚手架 SDK 开发并分发 Corum 第三方插件
-- 配置本地 Ollama 模型离线运行 Agent
+- 在桌面端使用编程助手完成编码任务
+- 用多 Agent 编排拆解并并行处理开发任务
+- 接入 Ollama 本地模型在本地运行 Agent
+- 开发第三方插件扩展宿主能力与 UI 区域
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  通用 Agent 软件 ——把 agent loop、工具系统、多 Agent 编排、记忆、技能打包成开箱即用的产品，
 > L20: Corum Harness 把 DeepSeek Harness 从一个 **Agent 运行时**，扩展成一个**可直接使用的 Agent 产品**：
-> L27: 本项目的价值集中在**把 Agent 能力做成可直接使用的产品**——编程助手是最先落地的场景。
+> L21: dsh 运行时内核 + Electron 桌面承载层 + 38 个自研插件 + 一套默认配置。
+> L224: |角色|Agent 运行时内核|Agent 产品发行版|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8130814ef308` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7663bcbedd93` · [字段定义](../../DATASET.md)*

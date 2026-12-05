@@ -1,10 +1,10 @@
 # 1mrnewton/cutlass
 
-⭐ 88 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护 · 中文 README
+⭐ 88 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
 
-**Rust 编写的跨平台时间线视频剪辑器，内置对话式剪辑助手**
+**开源时间线视频编辑器：可用自然语言助手驱动剪辑**
 
-Cutlass 是一个时间线视频编辑器，支持轨道剪辑、速度曲线、调色、LUT、特效转场、绿幕抠像、字幕导出 SRT 等功能，提供 macOS/Windows/Linux 安装包。编解码器（H.264、HEVC、AV1、ProRes 等）以 Rust 实现于本仓库，不捆绑 FFmpeg。内置助手通过本地模型运行时（Ollama、llama.cpp server、LM Studio）驱动时间线编辑，每次改动可一步撤销，并可作为 MCP server 供外部 agent 操作项目。语音降噪、生成式工具、MKV/WebM 支持等尚未实现。
+以 Rust 编写的时间线视频编辑器，覆盖轨道剪辑、变速/关键帧、调色、200 种效果与 180 种转场、字幕与贴纸、导出等，支持 macOS/Windows/Linux 及移动端。编解码器（H.264、HEVC、AV1、ProRes 等）以 Rust 自研于仓库内，不打包 FFmpeg。内置可对话的剪辑助手，通过本机模型运行器（Ollama、llama.cpp server、LM Studio）驱动，改动可逐步撤销；并经 `cutlass mcp` 以 MCP 暴露编辑工具供外部 agent 调用。机器学习工具在本机运行，不上传素材。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Cutlass 是一个时间线视频编辑器，支持轨道剪辑、速度曲线、
 
 ## 能力要点
 
-- 助手用本地模型运行时（Ollama/llama.cpp/LM Studio）在时间线上执行剪辑，每轮改动一步撤销
-- cutlass mcp 命令以 MCP server 形式让 Claude 等 MCP 客户端读取和编辑项目
-- 编解码器以 Rust 自研于 crates/codecs 与 crates/containers，不捆绑 FFmpeg
-- 图片工具（稳定、降噪、光流慢动作、补光）在本地运行，不上传素材
+- 剪辑助手在本机模型运行器上运行，提示词不出本机
+- `cutlass mcp` 经 stdio 提供 MCP 工具，Claude 等 MCP 客户端可列出/打开/编辑项目
+- H.264、HEVC、AV1、ProRes 等编解码器为仓库内 Rust 实现，不打包 FFmpeg
+- 助手可截取指定时间帧自查排版与效果，并内置 captions 等技能
 
 ## 适用场景
 
-- 在本地离线环境下剪视频并导出 MP4/MOV
-- 用自然语言描述剪辑意图，由助手生成时间线后手动调整
-- 让外部 MCP 客户端程序化读取和编辑项目文件
+- 用自然语言描述剪辑意图，让助手在时间线上完成操作
+- 离线/本地环境下完成视频剪辑、调色、字幕与导出
+- 让外部 MCP 客户端批量创建和编辑 Cutlass 项目
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Cutlass 是一个时间线视频编辑器，支持轨道剪辑、速度曲线、
 ## 证据(README 行号)
 
 > L22: Cutlass is a timeline video editor. Bring in footage, sound and pictures, cut them on tracks, add text, effects and
-> L66: - **It runs on your machine.** The assistant talks to a model runner on your own computer, such as Ollama, the llam
+> L68: - **It runs on your machine.** The assistant talks to a model runner on your own computer, such as Ollama, the llam
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `68597610e2ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c221503fbd8e` · [字段定义](../../DATASET.md)*

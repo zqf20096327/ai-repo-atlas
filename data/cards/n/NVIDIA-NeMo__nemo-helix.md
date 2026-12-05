@@ -2,9 +2,9 @@
 
 ⭐ 160 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA-NeMo/nemo-helix) · [官网](https://docs.nvidia.com/nemo-helix) · 组织维护
 
-**面向已上线 agent 的评测与加固开源控制平面**
+**生产 Agent 的评估加固控制平面：评估、优化与安全护栏**
 
-NeMo Helix 是部署在自有基础设施上的 agent 改进控制平面：接入 agent 运行进行可观测性与追踪采集，生成训练/评测数据，做 prompt 优化、超参搜索与模型路由，支持 LoRA/SFT/DPO/GRPO 微调，提供评测套件、LLM-as-judge 与 guardrails/garak 红队等安全能力；本地或 Kubernetes 运行，通过 CLI、REST API、Python SDK 及 NeMo Studio Web UI 访问，基础设施以可替换的模块化插件提供。
+面向已在生产环境部署 Agent 的团队：NeMo Helix 是运行在自有基础设施（本地或 Kubernetes）的开源控制平面，用于评估 Agent 行为、测试变更并通过可重复工作流度量结果。机制上采用模块化插件提供 Agent 执行、沙箱、文件存储、密钥、认证、模型管理与推理中间件，各能力均有默认实现且可替换为自有设施。通过 REST API、CLI、Python SDK 与 NeMo Studio Web UI 访问；内置 Compass（分析生产 trace 定位失败）与 Eval Author（将失败转为评估任务）两个 Agent。限制：默认本地模式依赖 Docker。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NeMo Helix 是部署在自有基础设施上的 agent 改进控制平面：接�
 
 ## 能力要点
 
-- 能力覆盖观测、数据合成、优化、微调、评测与安全六大域
-- 内置 Compass（生产 trace 失败定位）与 Eval Author（生成评测任务）两个 agent
-- skills 可装入 Claude Code/Cursor/Codex/OpenCode 由编码 agent 驱动
-- 基础设施默认实现均可替换（存储、数据库、IdP/OIDC、OpenAI 兼容网关）
+- 评估能力：NeMo Gym 环境、Harbor 评估套件、LLM-as-judge 与 RAG 指标
+- 安全能力：内容安全/越狱检测/PII 脱敏护栏与 garak 红队测试
+- 优化与微调：Prompt 优化、超参搜索、LoRA/SFT/DPO/GRPO
+- 技能可安装进 Claude Code/Cursor 等编码 Agent，用自然语言驱动平台
 
 ## 适用场景
 
-- 上线前对 agent 做基准评测与红队测试
-- 从生产 trace 定位 agent 失败原因并转化为评测任务
-- 微调与部署自定义模型并接入推理网关
+- 上线前对候选 Agent 按基准打分评估
+- 为生产 Agent 添加内容安全护栏与红队测试
+- 微调开源模型并评估后部署
+- 从生产 trace 中定位 Agent 失败原因
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` `模型评测` `微调` · 领域:Agent 开发
+`模型评测` `微调` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: NeMo Helix is an open source control plane for improving and hardening production agents. It runs on your infrastru
-> L103: |**Evaluation**|Score candidates against your benchmarks before you ship them|NeMo Gym environments, Harbor eval s
-> L104: |**Safety**|Catch unsafe behavior before and during production|Guardrails (content safety, jailbreak detection, PI
+> L18: **Prerequisites:** Python 3.12-3.14, uv, and an API key for an inference provider (OpenRouter, OpenAI, Anthropic, G
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `68ecdaeee5a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9e7ff40d26da` · [字段定义](../../DATASET.md)*

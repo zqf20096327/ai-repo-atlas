@@ -2,9 +2,9 @@
 
 ⭐ 90 · PowerShell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
 
-**让 Claude Code/Cursor 等 AI agent 直接操作 Roblox Studio 的 MCP 服务器**
+**把 Claude Code 等 AI 代理接入 Roblox Studio 的 MCP 服务器与插件**
 
-由 MCP 服务器与 Roblox Studio 插件组成的工具包：将外部 AI agent 接入 Studio，使其直接创建和修改实例、脚本、属性、地形、光照与资产，并通过 Roblox Open Cloud 上传图片资产。支持最多五个 Studio 窗口的多 Place 路由、本地镜像的双向同步与变更审查、Luau 语法校验。安装器自动注册到 Claude Code、Cursor、Codex、Gemini CLI 等，需要 Node.js 22+ 与 Roblox Studio。
+由 MCP Server 与 Roblox Studio 插件组成的开发工具：通过 MCP 协议让外部 AI 代理直接读取和修改 Studio 内的实例、脚本、属性、地形、光照、音频与动画，并提供双向项目同步、最多五个 Studio 窗口的 multi-Place 路由、资产生成与 Open Cloud 上传、Luau 语法校验、自动 playtest 与仪表盘连接视图。支持 Claude Code/Desktop、Cursor、Codex、Gemini CLI、Antigravity 等 MCP 客户端；部分工作流（五窗口、历史等）区分 Basic 与 Pro 层级。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- AI agent 通过 MCP 直接在 Studio 内创建/修改实例、脚本、地形、光照
-- 生成图片保存到 Asset Library 并经 Roblox Open Cloud 上传应用
-- 最多五个 Studio 窗口的多 Place 工作与 Studio ID 路由
-- 本地镜像双向同步、变更/冲突审查与 Luau 语法校验
+- MCP 工具支持自然语言直接在 Studio 内执行脚本、地形、资产、光照等操作
+- 双向同步模式（Studio First/双向评审/本地代码等）与冲突对比评审
+- 最多五个 Studio 窗口按 Studio ID 路由的 multi-Place 工作流
+- 资产生成→本地 Asset Library→Roblox Open Cloud 上传→应用到属性
 
 ## 适用场景
 
-- 用自然语言让 AI 在 Roblox Studio 里搭建场景和编写脚本
-- 管理拆分在多个 Place 的 Roblox 项目并同步本地代码
-- 生成图标/贴图并自动上传应用到 Studio
+- 让 AI 代理在 Roblox Studio 里直接建场景、写脚本而无需手动粘贴代码
+- 一个 Place 拆成 Lobby/Game/Shop 等多窗口时一次请求同步更新
+- 生成图标贴图并自动上传 Roblox 应用到 Studio 属性
+- 游戏测试前用 Luau 语法校验拦截坏脚本
 
 ## 场景标签
 
-`编码 Agent` `图像生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: > **WEPPY Roblox AI Toolkit** is a Roblox Studio AI development product. It includes the **WEPPY MCP Server** for AI
 > L15: The **WEPPY MCP Server** connects AI agents to the **WEPPY Roblox Studio Plugin**. AI directly creates and modifies
-> L103: **Requirements:** Node.js 22+, Roblox Studio, Windows 10+ or macOS 12+
+> L66: > Any MCP-compatible AI client works. The server command is `npx -y @weppy/roblox-mcp@latest`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ff1b9fe5ed69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b8d7113f452b` · [字段定义](../../DATASET.md)*

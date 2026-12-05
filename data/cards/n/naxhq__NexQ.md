@@ -1,10 +1,10 @@
 # naxhq/NexQ
 
-⭐ 184 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/naxhq/NexQ) · [官网](https://getnexq.com) · 组织维护
+⭐ 184 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/naxhq/NexQ) · [官网](https://getnexq.com) · 个人维护
 
-**本地优先的会议助手：实时转写双方语音并基于你的笔记作答**
+**Windows/macOS 桌面 AI 会议助手：实时转录双方对话并基于笔记作答**
 
-面向 Windows 与 macOS（beta）的开源桌面应用（Tauri 2 构建），以 MIT 许可发布。将麦克风与系统音频分为两路分别转写，支持问题检测、按键或自动作答、实时翻译、要点提示、会议记录与摘要导出。3.0 版引入工作区机制，按客户、课程或项目隔离会议、文件与记忆，工作区聊天回答带引用并可追溯至会议时间点。支持 12 种语音转写引擎、10 个 LLM 提供商与 5 个翻译提供商，可全离线运行；密钥存于系统凭证存储，数据存于本地数据库。
+基于 Tauri 2 的开源会议助手，实时采集麦克风与系统音频两条流并分别转写，可在通话中按键或自动基于工作区笔记、文档生成回答。按客户/课程/项目组织工作区，内含会议记录、文件库、聊天（带来源引用）、记忆与要点提示。提供安装包，MIT 许可，无需账号；可用本地模型或自有云厂商密钥。安装包未签名/未公证，macOS 系统音频需 14.2+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 麦克风与系统音频双路独立转写，可各自设置引擎、语言与静音
-- 10 个 LLM 提供商与 12 种语音转写引擎，含 Ollama 自动发现与全离线预设
-- 工作区隔离机制：会议、文件、记忆互不串扰，聊天回答带 [S1] 引用
-- 本地 RAG 支持 PDF/DOCX/TXT/MD（SQLite FTS 加嵌入），可隐藏出屏共享
+- 麦克风与系统音频分开转写，各自引擎/语言/静音设置
+- 12 个语音转写引擎与 10 个 LLM 提供商，可全本地运行
+- 工作区隔离，聊天回答带 [S1] 来源引用并可跳转原时刻
+- 本地 RAG 索引 PDF/DOCX/TXT/MD，密钥存于系统凭据库
 
 ## 适用场景
 
-- 面试、网课、讲座中实时获得基于自己笔记的回答
-- 为客户或项目维护独立的会议记录与知识库
-- 无机器人加入、可完全离线地进行通话转写与问答
-- 会后检索、回放与导出带引用的会议摘要
+- 面试/网课/团队会议中实时获得基于自己资料的回答
+- 按客户或课程分工作区，管理会议记录与文件并在其中提问
+- 通话实时翻译（微软/谷歌/离线 OPUS-MT）
+- 会后回放录音转写、生成摘要与行动项
 
 ## 场景标签
 
-`语音识别` `RAG` `知识库管理` `AI 助手` · 领域:对话与助手
+`知识库管理` `RAG` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: **Free, open-source AI meeting assistant, with a workspace for every client, class and project.**
-> L42: - **Bring your own models.** 12 speech-to-text engines and 10 LLM providers, including your existing Claude or Chat
-> L112: - **A Library** of documents, notes, folders and tools. Folders are indexed and kept up to date by a file watcher.
+> L38: - **Two sides, one transcript.** Your mic ("You") and the call audio ("Them") are separate streams. Each has its ow
+> L124: - 12 speech-to-text engines, 10 LLM providers and 5 translation providers. Run everything on your PC, or use your 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `94355043efef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `192d79943d08` · [字段定义](../../DATASET.md)*

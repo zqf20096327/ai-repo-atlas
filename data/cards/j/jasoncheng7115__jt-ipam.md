@@ -2,9 +2,9 @@
 
 ⭐ 140 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
 
-**面向网络管理员的自托管 IPAM，集成 DNS/DHCP/监控与本地 LLM**
+**自托管 IPAM：管理 IP 地址并深度集成 DNS/防火墙/监控与本地 LLM**
 
-自托管的 IP 地址管理（IPAM）系统，操作流程面向熟悉 phpIPAM 的用户，基于 Python/FastAPI、Vue 与 PostgreSQL 构建。深度集成多种 DNS 与 DHCP 服务器、LibreNMS/Zabbix/Checkmk 监控、主流防火墙与虚拟化平台、Kubernetes、Wazuh 等，读取方式多为只读。AI 部分提供本地 LLM 的自然语言查询与语义搜索、聊天式 IP 取证，以及 MCP server 供外部 LLM 客户端驱动 IPAM。通过扫描代理采集在线状态与 MAC 信息，提供 IP 变更影响评估并输出 PDF/Word/ODF 报告。
+以 Python/FastAPI 与 Vue 构建的自托管 IP 地址管理（IPAM）系统，操作流程参照 phpIPAM 但独立开发。核心机制是对 DNS、DHCP、LibreNMS、Zabbix/Checkmk、Kubernetes、Proxmox/VMware/Hyper-V/OpenStack、OPNsense/pfSense/FortiGate/Palo Alto 等设施的大量只读集成，用于地址盘点、IP 变更评估与监控覆盖缺口检测；扫描代理通过 SNMP 采集 ARP/MAC/拓扑。AI 部分：本地 LLM 提供自然语言查询与语义搜索（默认自托管 LLM Server，数据不出主机），并附带 MCP 服务器供外部 LLM 客户端驱动 IPAM，另有防火墙规则变更哨兵与 IP 取证对话。
 
 ## 筛选速览
 
@@ -13,28 +13,27 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 LLM 自然语言查询与语义搜索，数据默认不出主机
-- MCP server（stdio 与 Streamable HTTP）供外部 LLM 客户端驱动 IPAM
-- IP 变更影响评估：跨 DNS/DHCP/防火墙/监控等集成点列出引用与受影响服务
-- 扫描代理支持大子网真实掩码扫描与拓扑绘制
+- 对 DNS、DHCP、防火墙、监控、虚拟化、Kubernetes 等设施的只读深度集成
+- 本地 LLM 自然语言查询与语义搜索（默认自托管，可选 OpenAI 兼容端点）
+- 内置 MCP 服务器，外部 LLM 客户端可驱动 IPAM
+- IP 变更评估：列出地址引用位置并输出 PDF/Word/ODF 报告
 
 ## 适用场景
 
-- 集中管理多站点子网、IP 与主机名记录
-- 变更 IP 前评估 DNS/DHCP/防火墙等所有引用点
-- 通过自然语言查询 IP 归属与历史变更
-- 发现未被监控覆盖的地址缺口
+- 集中管理企业内网 IP 地址与子网
+- 变更前评估某 IP/设备在各集成系统中的引用与影响
+- 通过自然语言查询与 AI 分流卡片定位可疑 IP
 
 ## 场景标签
 
- · 领域:网络运维/IP 地址管理
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9b4a678f8279` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `722a4069bf3c` · [字段定义](../../DATASET.md)*

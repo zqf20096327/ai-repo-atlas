@@ -2,9 +2,9 @@
 
 ⭐ 164 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aaronchong888/DeepFake-Detect) · [官网](https://deepfake-detect.com/) · 个人维护
 
-**开源深度伪造检测训练管线：TensorFlow/Keras/EfficientNet**
+**检测照片人脸伪造痕迹的网页工具与研究训练管线**
 
-用于从零训练深度伪造与人脸伪造检测模型的开源管线，基于 Python、Keras、TensorFlow 与 EfficientNet B0 骨干网络，将检测任务建模为 128×128 人脸图像的二分类问题。管线覆盖帧提取、人脸裁剪（MTCNN 或可选 Azure Computer Vision API）、数据集平衡与划分、模型训练四步，支持 FaceForensics++、Celeb-DF、DFDC、DFDC、DFD、DeepFake-TIMIT 五个公开数据集，并可通过 deepfake-detect.com 在线试用。用户可将自己的数据与公开数据集混合训练。
+DFDetect 提供面向静态照片的换脸痕迹检测：网页端支持图片上传（JPEG/PNG ≤2 MiB）、截图裁剪公共头像、扫描 Bluesky 头像三种方式，逐人脸返回 0-1 分的 real_face_score；私域扫描不保存图像文件。另提供公开 REST API 与 MCP 工具端点（analyze_image_for_face_manipulation），响应含 model_version、人脸框与分数。仓库内含供研究者自行训练二分类器的 Python 管线：EfficientNet-B0 + MTCNN 人脸裁剪 + 80/10/10 数据划分，托管检测器则使用独立的 EfficientNet-B7 检查点。训练脚本依赖 Windows 风格路径与较旧 Keras API，依赖未严格锁定版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- EfficientNet B0 骨干 + 全局最大池化 + Sigmoid 二分类头
-- 四步端到端管线：帧提取→人脸裁剪→数据平衡划分→训练
-- 支持 5 个公开深度伪造数据集、约 20 种合成方法
-- 提供 deepfake-detect.com 在线演示
+- 网页/桌面检查器逐人脸标记并输出模型分数
+- 公开 API 与 MCP 端点，接受 base64 图像输入
+- 训练管线：EfficientNet-B0、MTCNN 裁脸、80/10/10 划分
+- 内置无上传样例与 46 次扫描的评估集展示失败模式
 
 ## 适用场景
 
-- 用自己的数据集训练深度伪造检测模型
-- 检测人脸图像是否为深度伪造（在线演示或运行训练好的模型）
-- 在公开基准数据上复现深度伪造检测训练流程
+- 检查社交平台头像照片是否存在伪造痕迹
+- 通过 API 或 MCP 在自己的应用里调用图像扫描
+- 研究者用自己的数据训练和评估假脸分类器
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L18: **DeepFake-Detect** is an open-source pipeline for training **deepfake detection** and **face forgery detection** m
-> L130: EfficientNet is used as the backbone for the development work. Given that most of the deepfake videos are synthesi
+> L3: DFDetect is a free web tool for checking still photos for signs of face manipulation. It marks the faces it finds an
+> L46: For **MCP**, connect a client that supports stateless Streamable HTTP to `https://api.deepfake-detect.com/v1/upload
+> L56: The public training example uses an ImageNet-initialized **EfficientNet-B0**, 128 × 128 RGB face crops, and a binar
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `6dea8f099476` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `879b5781b11b` · [字段定义](../../DATASET.md)*

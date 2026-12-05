@@ -2,9 +2,9 @@
 
 ⭐ 164 · Python · 推送 2026-12-01 · [GitHub](https://github.com/yeasy/harness_engineering_guide) · [官网](https://yeasy.gitbook.io/harness_engineering_guide) · 个人维护 · 中文 README
 
-**面向工程师的智能体 Harness 工程开源图书与实战指南**
+**面向工程师的 Agent Harness 工程指南书，附 MiniHarness 实战**
 
-一本开源电子书，讲述如何设计智能体的运行时、工具、记忆与安全机制，并提供 Python 实战项目 MiniHarness 供读者跟做实现。全书分 14 章覆盖 Harness 基础、核心子系统、系统集成、安全与评估，并以 OpenAI Codex、Claude Code、OpenClaw 三个生产级系统作为参考案例进行架构比较。目标读者为具备 AI Agent 基础与 Python 经验的工程师、架构师和技术决策者，内容以 GitBook 在线阅读、GitHub 目录与发布页 PDF 形式提供。
+一本开源电子书，主题为智能体的 Harness 工程：设计运行时、工具层、记忆、输出治理与安全机制，全书贯穿用 Python 从零实现的实战项目 MiniHarness。目标读者是具备 AI Agent 基础与 Python 经验的工程师、架构师与技术决策者。内容按基础、核心子系统、集成实践、安全评估四部分组织，并以 Codex、Claude Code、OpenClaw 三个生产级系统为参考案例进行架构对比。本地预览需安装 mdPress，正文采用 CC BY-NC-SA 4.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Python 实战项目 MiniHarness 逐章构建完整 Harness 子系统
-- Codex/Claude Code/OpenClaw 三个参考系统的多维度架构对比表
-- 按 Agent 平台工程师、架构师、全栈开发者等角色给出选读路径
-- mdPress 本地预览支持
+- 14 章结构覆盖 Harness 基础、核心子系统、集成实践与安全评估
+- 贯穿 Python 实战项目 MiniHarness，逐步实现各子系统
+- 以 Codex、Claude Code、OpenClaw 为三大参考系统做架构对比
+- 提供 GitBook 在线阅读、PDF 与本地 mdPress 预览
 
 ## 适用场景
 
-- 系统学习智能体运行时、工具层、记忆与安全的设计方法
-- 按角色查阅生产级 Harness 的构建、可靠性、安全与评估章节
-- 跟做 MiniHarness 掌握从脚手架到安全层的完整实现
+- 系统学习如何为智能体设计运行时、工具与记忆等工程基础设施
+- 对照三大参考系统的取舍，为自家 Agent 平台选技术路线
+- 跟随 MiniHarness 项目在本地动手实现一个最小 Harness
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # 智能体 Harness 工程指南
-> L3: 设计智能体的运行时、工具、记忆与安全机制，并用 Python 逐步实现 MiniHarness。
-> L25: 本书面向具备 AI Agent 基础的工程师、架构师和技术决策者。跟做 MiniHarness 需要 Python 编程经验。
+> L49: 全书贯穿一个从零构建的实战项目 **MiniHarness**：一个最小但完整的 Agent Harness 系统，使用 **Python** 实现。
+> L115: 本书采用 CC BY-NC-SA 4.0 许可证。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `4402820eccb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `08af2ea49751` · [字段定义](../../DATASET.md)*

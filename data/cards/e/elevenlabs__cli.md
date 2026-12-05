@@ -2,15 +2,15 @@
 
 ⭐ 114 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/elevenlabs/cli) · [官网](https://www.elevenlabs.io) · 组织维护
 
-**访问 ElevenLabs 语音平台的命令行工具：全 API 接入与 Agents as Code**
+**面向开发者的 ElevenLabs 平台 CLI：全 API 接入与 Agents as Code 管理**
 
-Rust 编写的 ElevenLabs 平台官方 CLI，提供两条主线：一是把 ElevenLabs 每个 API 端点映射为子命令，实现全量 API 访问，认证用 API key 或 CI/云环境下的 workload identity federation（OIDC 令牌换短时令牌）；二是 Agents as Code，将 Conversational AI agent 配置以 JSON/YAML/TOML 存于本地，支持脚手架、push/pull 无损同步、分支管理与 ASCII/Mermaid 工作流图。另含 elevenlabs say 文字转语音播放与 Flows 后台任务的轮询等待命令。
+ElevenLabs 平台的命令行客户端，提供两类能力：将平台全部 API 端点映射为子命令；以及 Agents as Code——以本地 JSON/YAML/TOML 配置文件管理 Conversational AI agent，支持 init 脚手架、push/pull 无损同步、分支与模板、workflow 流程图绘制（本地读取、无需 API key）。认证支持环境变量、.env 文件、单次传参及 CI 场景下的 workload identity federation（OIDC 换取短时 token）。通过 Homebrew/Scoop/npm/安装脚本分发，也可从 Rust 源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@ Rust 编写的 ElevenLabs 平台官方 CLI，提供两条主线：一是把 Elev
 
 ## 能力要点
 
-- 全部 ElevenLabs API 端点映射为 `elevenlabs <resource> <method>` 子命令
-- Agents as Code：本地 JSON/YAML/TOML 配置与 ElevenLabs 无损同步
-- workload identity federation 支持 GitHub Actions/GCP/AWS/Azure/K8s OIDC 令牌认证
-- elevenlabs say 文字转语音并调用本地播放器；agents workflow diagram 生成流程图
+- 全部 ElevenLabs API 端点均可作为子命令调用
+- Agents as Code：本地配置文件与云端 agent 的无损 push/pull 同步
+- workload identity federation：CI/云环境免存储 API key 认证
+- agents workflow diagram 将 workflow 配置绘制为 ASCII/mermaid 流程图
 
 ## 适用场景
 
-- 在终端里朗读文本或管道输出（如构建完成提示音）
-- 以配置文件方式版本化管理语音 agent 并推送到 ElevenLabs
-- CI 流水线中无密钥认证调用 ElevenLabs API
-- 将 agent 工作流转成流程图用于代码评审
+- 在终端直接调用语音合成、图像生成等 ElevenLabs API
+- 以配置文件版本化管理对话式 AI agent 并同步到云端
+- 在 CI 中免密认证调用 ElevenLabs API
+- 审阅 agent workflow 的 diff 时生成流程图
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -57,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `84f1e0e85b39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3a7866870b1f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 85 · Shell · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sebastienrousseau/dotfiles) · [官网](https://doc.dotfiles.io/) · 个人维护
 
-**为开发者的多平台工作站提供 chezmoi 管理的 dotfiles 配置框架**
+**基于 chezmoi 的跨平台开发者工作站配置管理框架**
 
-基于 chezmoi 的声明式 dotfiles 发行版，覆盖 macOS、Linux、WSL 与 Windows PowerShell。核心是 `dot` 命令行框架：从壁纸用 K-Means 提取终端配色主题、age/SOPS 加密密钥管理、SSH 批量下发（fleet）、自愈修复与回滚、亚秒级 shell 启动。AI 相关部分包括管理多个 CLI agent 的 TUI 面板、MCP 服务器白名单审计、只读 MCP server 及多 agent 上下文配置生成。安装脚本以 SHA-256 校验锁定，Homebrew/AUR/Scoop/Nix/npm/源码多种途径。
+以 chezmoi 为引擎的 dotfiles 发行版，提供 `dot` 命令行框架与五个卫星组件：壁纸驱动的主题生成（CIELAB K-Means）、AI CLI 管理面板（dot-ai-tui）、MCP 策略审计与只读 MCP server、WASM 沙箱内的证明校验、加密密钥管理（age/SOPS/Keychain）与 SSH 集群应用。安装器经 SHA-256 校验，发布带 SLSA 证明与 Cosign 签名。面向希望声明式管理 macOS/Linux/WSL/Windows 工作站配置的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 壁纸驱动主题：CIELAB K-Means 提取配色，生成 296 个主题，WCAG AAA
-- `dot ai` Bubble Tea 面板：安装、运行、对话与计量多个 CLI agent
-- `dot mcp`：MCP 策略与注册表审计，附只读 JSON-RPC MCP server
-- fleet over SSH 多节点管理与 drift 检测、SLSA L3 供应链证明
+- 壁纸驱动主题：K-Means 聚类生成 296 个调色板，WCAG AAA 约束
+- dot-ai-tui 面板统一安装、运行、对话与计量多个 AI CLI 工具
+- 只读 MCP server（四个工具、五资源）供客户端审计工作站策略
+- Fleet 多节点管理与 drift 修复，亚秒级 shell 启动并在 CI 中设预算
 
 ## 适用场景
 
-- 在 macOS/Linux/WSL 多台机器间统一管理 shell 配置与工具链
-- 在一个界面里安装和管理 Claude Code、Codex 等 AI CLI 工具
-- 对工作站的 MCP 服务器做白名单与供应链审计
-- 通过 SSH 批量给多台主机下发并校验配置
+- 在多台 macOS/Linux 机器间同步并声明式管理 shell 与工具链配置
+- 从一个界面集中管理 Claude、Codex、Copilot 等 AI CLI 工具
+- 为接入的 agent 限定 MCP server 白名单并做供应链审计
+- 用 age/SOPS/Keychain 策略加密管理工作站密钥
 
 ## 场景标签
 
- · 领域:开发者工具/工作站配置
+ · 领域:开发者工具/工作站配置管理
 
 ## 证据(README 行号)
 
 > L5:  Declarative dotfiles for macOS, Linux, WSL, and Windows-native
+> L91: |**`dot`** (`bin/dot` + `lib/dot`)|Bash dispatcher and shared library — lifecycle, diagnostics, themes, secrets, fl
 > L175: |AI and MCP native|Agent profiles (`dot agent mode`), MCP policy and registry audit (`dot mcp`), agent card, check
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2d0d39f06205` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `389bd2813521` · [字段定义](../../DATASET.md)*

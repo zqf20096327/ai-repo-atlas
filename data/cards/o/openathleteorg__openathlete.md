@@ -2,9 +2,9 @@
 
 ⭐ 163 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/openathleteorg/openathlete) · [官网](https://openathlete.org) · 个人维护
 
-**面向跑者/骑手的开源可自托管耐力训练平台**
+**开源自托管耐力训练平台，跑者与教练的替代方案**
 
-自托管耐力训练平台：提供训练日历、结构化 workout 同步到 Garmin/COROS/Suunto 手表、活动分析（爬坡检测、区间时间、CTL/ATL/TSB）与教练多学员面板。数据可随时导出，代码为 AGPL-3.0。AI 为可选功能：按句生成/编辑训练课、活动解读，采用 BYOK 模式接入多家模型服务商或本地模型，另提供 MCP server 供 Claude/ChatGPT/Cursor 读取训练数据。移动端有 App Store/Google Play 原生应用。
+面向跑者、铁三运动员、骑行者及其教练的耐力训练平台，AGPL-3.0 开源、可自托管。功能覆盖按赛季规划训练日历、向 Garmin/COROS/Suunto 手表下发结构化训练、读取多品牌活动与 FIT/GPX/TCX 文件做区间与体能分析（CTL/ATL/TSB）、教练多学员仪表盘。AI 部分基于自带密钥（BYOK）或 Supporter 额度：从一句话生成/编辑训练课、生成活动解读，并提供 MCP server 供 Claude 等客户端读写训练计划。教练高级功能按月订阅收费，自托管免费无限制。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 结构化 workout 同步至 Garmin、COROS、Suunto 手表
-- AI 功能 BYOK：OpenAI/Anthropic/Google/Mistral 等多服务商或本地模型，按功能选模型
-- MCP server 支持 Claude、ChatGPT、Cursor 读取训练并直接排课
-- Docker 一键自托管脚本，支持域名 HTTPS 自动证书
+- 结构化训练下发至 Garmin、COROS、Suunto 手表
+- BYOK 接入 OpenAI/Anthropic/Google/Mistral 等多家模型，可按功能选模型
+- 内置 MCP server，支持 Claude/ChatGPT/Cursor 读取训练并写入计划
+- 支持导入 Garmin、COROS、Suunto、Polar、Strava 及 FIT/GPX/TCX 文件
 
 ## 适用场景
 
-- 跑者/铁三选手规划赛季并同步训练课到手表
-- 教练在一个面板管理多名学员并实时沟通
-- 从 Garmin/Strava 等导入活动做负荷与恢复分析
-- 注重隐私的用户自托管并保留全部训练数据
+- 自托管管理自己的多年训练数据并随时导出
+- 把赛季训练计划自动同步到运动手表
+- 教练在同一仪表盘管理多名学员并发消息
+- 用自然语言生成训练课并写入日历
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:运动训练/健康量化
 
 ## 证据(README 行号)
 
+> L7:  The open-source training platform for runners, trail runners, triathletes, cyclists and their coaches.
 > L58: **AI, on your terms.** Generate or edit a session from a sentence, get a short read of each activity and three ques
 > L66: |Open source, self-hostable|✅ AGPL-3.0|❌|❌|❌|
-> L7:  The open-source training platform for runners, trail runners, triathletes, cyclists and their coaches.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `9de7b25e3f71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2697ab82db7a` · [字段定义](../../DATASET.md)*

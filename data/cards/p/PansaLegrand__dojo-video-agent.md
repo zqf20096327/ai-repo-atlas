@@ -2,9 +2,9 @@
 
 ⭐ 150 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/PansaLegrand/dojo-video-agent) · [官网](https://github.com/PansaLegrand/dojo-video-engine) · 个人维护
 
-**本地运行的开源视频编辑器，可与 AI 代理在同一时间线协作剪辑**
+**本地运行的 AI 代理视频剪辑器：聊天与手动共编辑时间线**
 
-基于 TypeScript 的单用户本地视频编辑器：导入素材后在时间线上手动剪辑或通过对话让 AI 代理生成修改，经命令验证后直接应用，提供 Compare 与 Undo 检查或撤销编辑，浏览器内完成预览与 MP4 导出。手动剪辑、字幕导入、预览与导出无需 API key；对话编辑、语音转录、音乐生成为可选 BYOK 配置。通过 git clone 与 npm 脚本启动本地服务，要求 Node 20.19+ 与支持 WebCodecs 的浏览器。
+开源视频编辑器，用户与 AI 代理在同一时间线协作：导入素材后可手动剪辑，也可通过聊天让代理修改标题、字幕、转场等，普通编辑直接应用并提供 Compare 与 Undo。渲染与 MP4 导出在浏览器内完成，手动剪辑、字幕导入与导出无需 API key；聊天编辑与语音识别需自行配置 provider key。以 Node 驱动的本地单用户应用运行，需 Node 20.19+ 与支持 WebCodecs 的浏览器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- AI 代理与用户在同一时间线协作，对话修改经验证后直接应用，带 Compare/Undo
-- 手动剪辑、字幕导入、预览与 MP4 导出无需任何 API key
-- BYOK 模式：自行配置 GPT Responses API、ASR 与音乐生成密钥
-- 时间线历史、字幕、可编辑图形、浏览器预览与导出内置
+- 聊天指令驱动的时间线编辑，带 Compare 与 Undo 回溯
+- 手动剪辑、预览与 MP4 导出无需 API key
+- 浏览器内渲染导出，支持 WebCodecs 的 Chromium 为测试路径
+- Windows（含 Win11）/PowerShell、macOS、Linux 均支持启动
 
 ## 适用场景
 
-- 在本地剪辑素材并导出 MP4，不上传到云端
-- 通过对话增改标题、字幕与片头片尾
-- 为语音片段生成并翻译字幕
-- 研究或扩展视频编辑代理的工具与技能
+- 导入素材在时间线上手动剪辑并导出 MP4
+- 通过对话修改标题、加字幕并翻译
+- 给素材加 3D 倒计时片头或致谢片尾
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L6: **An open-source video editor where you and an AI agent work on the same timeline.** Run locally, bring your own mod
-> L95: Dojo Video Agent includes the shared editor UI, command validation, timeline history, captions, editable graphics, 
 > L111: Create a project and import a short clip. **Manual editing, subtitle import, preview, and MP4 export need no API k
+> L95: Dojo Video Agent includes the shared editor UI, command validation, timeline history, captions, editable graphics, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `04ef9220e974` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `716d15ca90b9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 124 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/h5i-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
-**为人类/编译器/AI 生成的机器码提供 Lean 4 形式化验证的类型化汇编框架**
+**面向机器码的形式验证汇编框架，供系统/嵌入式开发者使用**
 
-面向 RV64 与 AArch64 机器码的形式化验证框架：用带函数签名、内存权限与循环不变式的类型化汇编，静态验证内存安全与转换前后功能等价，检查器的可靠性在 Lean 4 中证明，从而最小化可信计算基。提供 nocompiler CLI，可从 Rust 与 C/C++ 生成带标注的 RV64 汇编，并附带反汇编与结构分析工具包；基准部分评估 musl 机器码的内存安全验证与 AI 驱动的超越 -O3 的改写。
+基于类型化汇编与 Lean 4 证明的机器码验证框架：检查器以形式机器语义为基础，验证内存安全（算术约束与内存能力）与代码变换的功能等价（类型不变式与关系推理）。支持从 Rust 与 C/C++ 函数生成带类型标注的 RV64 汇编，覆盖 RISC-V RV64 与 AArch64，并提供反汇编、反编译与结构化分析的二进制分析工具。通过 nocompiler CLI 使用，提供安装脚本、Cargo 与源码构建三种安装方式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 类型化汇编：函数签名、内存权限、循环不变式
-- 检查器 soundness 在 Lean 4 中证明，最小化 TCB
-- 从 Rust/C-C++ 自动生成带类型标注的 RV64 汇编
-- 二进制分析工具包：反汇编、反编译、结构分析
+- 检查器健全性在 Lean 4 中证明，缩小可信计算基（TCB）
+- 从 Rust/C-C++ 函数自动生成带类型的 RV64 汇编
+- 验证编译器或 AI agent 生成机器码的内存安全与功能等价
+- 附带反汇编/反编译/结构分析的二进制分析工具集
 
 ## 适用场景
 
-- 验证编译器或 AI 生成的机器码是否内存安全
-- 证明机器码优化改写与原指令功能等价
-- 对二进制做反汇编与结构分析
+- 对编译器生成的机器码做内存安全形式验证
+- 证明 AI agent 提出的机器码优化改写与原代码等价
+- 对二进制文件进行反汇编与结构化分析
 
 ## 场景标签
 
- · 领域:系统软件/编译器与程序验证
+ · 领域:系统软件/编译与程序验证
 
 ## 证据(README 行号)
 
 > L3: NoCompiler is a typed assembly framework for formally verifying memory safety and functional equivalence at the mach
-> L7: - **Can we go beyond compilers?** AI agents can optimize machine code beyond conventional compiler passes. Formal ve
+> L20: - **Verifiable compilation target:** Auto-generates typed RV64 assembly from supported Rust and C/C++ functions.
 > L82: **Machine-Code Equivalence & AI-Driven Optimization:** AI agents can optimize machine code beyond `-O3`, cutting es
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `d6d7b4a97c75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dd8ae1ca47a8` · [字段定义](../../DATASET.md)*

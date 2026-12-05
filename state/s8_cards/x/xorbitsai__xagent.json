@@ -1,1 +1,78 @@
-{"fn": "xorbitsai/xagent", "sha": "ad5524059728", "source": "readme", "identity": {"one_liner": "企业级 agent 平台：构建、部署并运营 AI teammates", "review": "Xagent 是可自托管的 AI teammate 平台：teammate 是针对特定工作配置的可复用 agent，含指令、模型、技能、工具与知识库。用户在工作区直接运行任务，或在 Builder 中配置 teammate，通过分享链接、嵌入式 widget 或 REST API 发布给终端用户；支持定时运行、webhook、以及由 manager agent 调度的 Workforce。运营侧提供会话日志、执行步骤/工具调用追踪、监控与工具沙箱。模型可接入 API 提供商或经 Xinference 自托管。注意：源码可用许可证（source-available），TobyBot 为其上的商业平台。", "highlights": ["Builder 中一站式配置 teammate 的模型、技能、工具、知识库", "多种交付入口：分享链接、嵌入式 widget、REST API、定时/webhook", "Workforce 支持多个 teammate 由 manager agent 协调分派", "会话日志与工具调用轨迹追踪，工具调用可启用沙箱"], "use_cases": ["搭建产品支持 teammate 回答客户安装、账户、计费问题", "把内部流程配置为可复用 teammate 并定时运行", "通过 REST API 把已发布的 teammate 接入自有应用"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "none", "deploy": "self-host", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "企业", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["agent平台", "企业AI", "自托管", "agent编排"], "domain": "企业级 AI agent 平台", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "company", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L21: Xagent is a self-hostable platform for **AI teammates**. A teammate is a reusable agent configured for a specific job, w", "L97: - **Models.** Connect supported API providers or serve your own models through Xinference."], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "xorbitsai/xagent",
+ "sha": "ad5524059728",
+ "source": "readme",
+ "identity": {
+  "one_liner": "企业级 agent 平台：构建、部署并运营 AI teammates",
+  "review": "Xagent 是可自托管的 AI teammate 平台：teammate 是针对特定工作配置的可复用 agent，含指令、模型、技能、工具与知识库。用户在工作区直接运行任务，或在 Builder 中配置 teammate，通过分享链接、嵌入式 widget 或 REST API 发布给终端用户；支持定时运行、webhook、以及由 manager agent 调度的 Workforce。运营侧提供会话日志、执行步骤/工具调用追踪、监控与工具沙箱。模型可接入 API 提供商或经 Xinference 自托管。注意：源码可用许可证（source-available），TobyBot 为其上的商业平台。",
+  "highlights": [
+   "Builder 中一站式配置 teammate 的模型、技能、工具、知识库",
+   "多种交付入口：分享链接、嵌入式 widget、REST API、定时/webhook",
+   "Workforce 支持多个 teammate 由 manager agent 协调分派",
+   "会话日志与工具调用轨迹追踪，工具调用可启用沙箱"
+  ],
+  "use_cases": [
+   "搭建产品支持 teammate 回答客户安装、账户、计费问题",
+   "把内部流程配置为可复用 teammate 并定时运行",
+   "通过 REST API 把已发布的 teammate 接入自有应用"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "none",
+  "deploy": "self-host",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "企业",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "agent平台",
+   "企业AI",
+   "自托管",
+   "agent编排"
+  ],
+  "domain": "Agent 开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "agent-framework",
+   "multi-agent",
+   "llm-observability"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "company",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L21: Xagent is a self-hostable platform for **AI teammates**. A teammate is a reusable agent configured for a specific job, w",
+   "L97: - **Models.** Connect supported API providers or serve your own models through Xinference."
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

@@ -1,1 +1,79 @@
-{"fn": "yuhp/opencode-models-discovery", "sha": "ab93259700e6", "source": "readme", "identity": {"one_liner": "OpenCode 插件：自动发现 OpenAI 兼容提供商的模型列表", "review": "一个 OpenCode 插件，向提供商的模型列表端点（默认 /v1/models）发起查询，经可选过滤后将发现的模型注入 OpenCode 配置。区分 OpenCode v2（plugins/providers 配置，主推）与 v1（遗留适配，含 XDG 缓存与 Mimocode 兼容）。提供刷新/浏览命令与 agent 工具、按提供商的作用域配置（端点覆盖、超时、include/exclude 过滤、缓存），并可选启用元数据丰富以补充限制、推理、工具等字段；未启用时插件不访问外部元数据源。要求宿主 OpenCode 支持插件且至少一个 OpenAI 兼容提供商。", "highlights": ["从 /v1/models 或自定义端点动态发现模型并注入 OpenCode", "提供商级配置：端点覆盖、超时、模型过滤与可选缓存", "可选元数据丰富，支持 aiproxy/litellm/ollama/vllm 等 13 种格式", "提供 /models-discovery-refresh、/models-discovery-console 命令与 agent 工具"], "use_cases": ["让 OpenCode 自动读取本地 LM Studio/Ollama/vLLM 等服务的模型列表", "统一管理多个 OpenAI 兼容提供商的模型接入", "为发现的模型补充元数据（限制、工具、模态等）"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": null, "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["模型发现", "OpenCode插件", "OpenAI兼容", "LLM网关"], "domain": "LLM 基础设施/模型接入", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["openrouter", "ollama", "vllm"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L10: > Discover models from OpenAI-compatible providers and add them to OpenCode automatically.", "L12: This plugin queries a provider's model endpoint, applies optional filters, and injects the discovered models into OpenCo", "L22: - Works with any provider that returns an OpenAI-compatible model-list response"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "yuhp/opencode-models-discovery",
+ "sha": "ab93259700e6",
+ "source": "readme",
+ "identity": {
+  "one_liner": "OpenCode 插件：自动发现 OpenAI 兼容提供商的模型列表",
+  "review": "一个 OpenCode 插件，向提供商的模型列表端点（默认 /v1/models）发起查询，经可选过滤后将发现的模型注入 OpenCode 配置。区分 OpenCode v2（plugins/providers 配置，主推）与 v1（遗留适配，含 XDG 缓存与 Mimocode 兼容）。提供刷新/浏览命令与 agent 工具、按提供商的作用域配置（端点覆盖、超时、include/exclude 过滤、缓存），并可选启用元数据丰富以补充限制、推理、工具等字段；未启用时插件不访问外部元数据源。要求宿主 OpenCode 支持插件且至少一个 OpenAI 兼容提供商。",
+  "highlights": [
+   "从 /v1/models 或自定义端点动态发现模型并注入 OpenCode",
+   "提供商级配置：端点覆盖、超时、模型过滤与可选缓存",
+   "可选元数据丰富，支持 aiproxy/litellm/ollama/vllm 等 13 种格式",
+   "提供 /models-discovery-refresh、/models-discovery-console 命令与 agent 工具"
+  ],
+  "use_cases": [
+   "让 OpenCode 自动读取本地 LM Studio/Ollama/vLLM 等服务的模型列表",
+   "统一管理多个 OpenAI 兼容提供商的模型接入",
+   "为发现的模型补充元数据（限制、工具、模态等）"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "模型发现",
+   "OpenCode插件",
+   "OpenAI兼容",
+   "LLM网关"
+  ],
+  "domain": "LLM 基础设施/模型接入",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "openrouter",
+   "ollama",
+   "vllm"
+  ],
+  "scenario_tags_v2": []
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L10: > Discover models from OpenAI-compatible providers and add them to OpenCode automatically.",
+   "L12: This plugin queries a provider's model endpoint, applies optional filters, and injects the discovered models into OpenCo",
+   "L22: - Works with any provider that returns an OpenAI-compatible model-list response"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

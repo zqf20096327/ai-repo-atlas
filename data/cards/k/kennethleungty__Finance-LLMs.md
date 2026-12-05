@@ -2,9 +2,9 @@
 
 ⭐ 150 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kennethleungty/Finance-LLMs) · [官网](https://medium.com/datadriveninvestor/how-llms-are-reshaping-financial-services-real-world-examples-d07bc74ad4bd) · 个人维护
 
-**金融服务业 LLM 与 AI Agent 落地案例清单**
+**金融行业 LLM 与 AI Agent 真实落地案例汇编清单**
 
-按银行、财富与资管、资本市场、支付、保险、研究/开源模型六个板块组织，收录全球金融机构实际部署的 LLM 与 Agent 应用案例；每个条目按 Enterprise Platform、Fine-Tuned Model、Integrated Solution 三类标注，表格字段包含名称、类型、日期、描述、站点与论文链接，并欢迎通过 pull request / issue 提交新案例。仓库本体为索引型清单，不含可安装运行的自有代码。
+按银行、财富管理、资本市场、支付、保险、研究与开源模型六个领域组织，收录全球金融机构部署的 LLM 与 Agent 实现；每个条目按企业平台、微调模型、集成方案三类归档，以表格列出名称、类型、日期、描述及站点/论文链接，并接受 PR 与 issue 补充案例。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按银行、财富资管、资本市场、支付、保险等金融子领域分类组织条目
-- 每个案例标注 Enterprise Platform / Fine-Tuned Model / Integrated Solution 三类
-- 条目附站点与论文链接字段
-- 收录未商业部署的开源金融模型（如 FinGPT、FinMA、InvestLM）专设板块
+- 六大金融子领域分类组织条目
+- 三类用例归档：企业平台/微调模型/集成方案
+- 条目含站点与论文链接，支持社区 PR 贡献
 
 ## 适用场景
 
-- 调研金融行业真实的 LLM/Agent 部署案例与效果指标
-- 为金融 AI 采购或方案设计寻找同类先例
-- 查找金融领域开源模型与 agent 框架线索
+- 调研金融业 LLM 落地案例与部署模式
+- 了解各家机构的 Agent 与微调模型实践
+- 为金融 AI 项目寻找参考实现与论文
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 
 > L3:  Compilation of Real-World LLM & AI Agent Use Cases in Financial Services
 > L8: This repository curates real-world LLM and agentic AI implementations in finance, showcasing enterprise platforms, s
-> L13: ### 📑 Table of Contents
+> L27: Each example can be classified into one of 3 categories based on type of use case:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `8fd63b951247` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e79590a38e3b` · [字段定义](../../DATASET.md)*

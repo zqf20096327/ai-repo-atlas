@@ -2,9 +2,9 @@
 
 ⭐ 145 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KaelLee335/enterprise-support-agent-v2) · 个人维护 · 中文 README
 
-**电商售后场景的多租户智能客服 Agent 全栈演示**
+**电商售后场景的 Python 全栈客服 Agent 工程演示**
 
-将订单查询、政策 RAG 问答、模拟物流查询与退款人工审批组织为带租户隔离的工作流：FastAPI 提供接口，LangGraph 做路由编排，Chroma 做政策检索并在回答中展示证据来源，Langfuse（默认关闭）记录请求、节点与模型调用。含 Vue 3 工作台、七种演示身份令牌、pytest 157 项测试与评估脚本。所有订单、身份、物流均为虚构数据，退款只更新演示状态不调用真实平台；当前不支持 token 流式输出。
+面向电商售后的 Agent 工程：把订单查询、政策 RAG 问答、物流查询与人工审批组织成带租户边界的工作流，由 FastAPI 与 LangGraph 路由实现，Vue 3 工作台提供客服、订单、审批、知识库、评估与可观测性页面。检索默认用 Chroma，另提供 pgvector 对照；审批通过 LangGraph checkpoint 暂停恢复；评估含路由、安全与 RAG 检索脚本，Langfuse 可选记录链路。模型服务需自配 SiliconFlow API Key，当前不支持 token 流式输出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- LangGraph 路由 + Chroma Top-K 检索，回答附带政策来源与证据
-- 人工审批流程：请求暂停于 checkpoint，仅分配的审批人可处理
-- 角色与租户隔离，通过数据库查询和 API 双重校验
-- Langfuse 可观测性与评估脚本（路由、安全性、RAG 回归）
+- 租户与角色隔离的订单/工单/审批工作流（LangGraph 路由 + Bearer 演示令牌）
+- Chroma 默认政策 RAG 与 pgvector 隔离向量检索对照，回答附带引用证据
+- 人工审批中断/恢复与 MockShop、模拟物流 API、Webhook 幂等
+- pytest（243 用例）、路由/安全/RAG 评估脚本与可选 Langfuse 可观测
 
 ## 适用场景
 
-- 搭建带权限边界的企业客服 Agent 学习参考
-- 体验人工审批介入的退款申请流程
-- 复现含可观测性与评估口径的 Agent 工程实践
+- 演示带租户权限与人工审批环节的企业客服 Agent 实现
+- 作为 LangGraph + RAG + 评估/可观测的全栈工程参考
+- 本地体验订单查询、政策问答、物流轨迹与退款审批流程
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: 一个面向电商售后场景的 Python 全栈 Agent 工程演示：把订单查询、政策问答、物流查询与人工审批组织成可观察、可评估、带租户边界的工作流。项目将 Dify 原型迁移为代码实现，覆盖 FastAPI、SQLite、LangC
-> L7: - **业务流程**：身份与租户校验 → FastAPI → LangGraph 路由 → 订单查询、政策 RAG、模拟物流或审批流程。
-> L20: |智能客服|订单查询、政策问答、引用证据和节点执行事件|
+> L3: 一个面向电商售后场景的 Python 全栈 Agent 工程演示：把订单查询、政策问答、物流查询与人工审批组织成可观察、可评估、带租户边界的工作流。项目将 Dify 原型迁移为代码实现，覆盖 FastAPI、PostgreSQL、p
+> L7: - **业务流程**：身份与租户校验 → FastAPI → LangGraph 路由 → PostgreSQL 订单/工单查询、政策 RAG、模拟物流或审批流程。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `7885764611d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ccd2068480e3` · [字段定义](../../DATASET.md)*

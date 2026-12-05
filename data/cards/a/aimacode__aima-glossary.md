@@ -1,10 +1,10 @@
 # aimacode/aima-glossary
 
-⭐ 102 · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 102 · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 个人维护
 
-**《人工智能：一种现代方法》全部术语的词汇表**
+**AIMA 教材 1,703 个术语的术语表，供查阅与贡献**
 
-为 Russell 与 Norvig 教材《人工智能：一种现代方法》第 4 版定义的全部 1,703 个术语提供词汇表，以数据/术语条目的形式供查阅与引用，与 aimacode 组织下的多语言代码实现项目（aima-python、aima-java 等）并列。README 未给出安装或运行说明。
+收录 Russell 与 Norvig《人工智能：一种现代方法》第四版中定义的全部 1,703 个术语的词汇表项目，以纯静态术语表形式发布，无运行时代码。项目由 Peter Norvig 及社区贡献者维护，属于 aimacode 项目族的一员，同族还有 aima-python、aima-java、aima-exercises 等配套代码与数据仓库。README 提供贡献指南入口。
 
 ## 筛选速览
 
@@ -20,22 +20,24 @@
 
 ## 能力要点
 
-- 收录教材第 4 版定义的 1,703 个术语
-- 属于 aimacode 项目族，与多语言实现仓库配套
+- 覆盖第四版教材全部 1,703 个术语
+- 由 Peter Norvig 参与编写
+- 属于 aimacode 多语言项目族（python/java/csharp 等）
 
 ## 适用场景
 
-- 查阅 AI 教材术语的定义
-- 为课程或翻译工作核对术语
+- 查阅 AIMA 教材术语的定义与对应译法
+- 为术语表贡献修正或补充条目
+- 配合 aima-python 等配套代码仓库学习时对照术语
 
 ## 场景标签
 
- · 领域:教育/知识聚合
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This project provides a glossary of all 1,703 terms defined in *Artificial Intelligence: A Modern Approach*, 4th edi
-> L5: ## Other aimacode projects
+> L13: `aima-python` · `aima-java` · `aima-csharp` · `aima-scala` · `aima-julia` · `aima-lisp` · `aima-javascript` · `aima
 
 ## 星数曲线
 
@@ -51,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e22aa860f43e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9f4a2780fd2e` · [字段定义](../../DATASET.md)*

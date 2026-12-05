@@ -2,34 +2,34 @@
 
 ⭐ 86 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BradPita/Win-AI-Wheelhouse) · [官网](https://huggingface.co/BradPita/Win-AI-Wheelhouse) · 个人维护 · 中文 README
 
-**为 Windows AI 开发者提供免编译的预编译 Python 轮子集合仓库**
+**为 Windows AI 开发者聚合预编译 Python wheel 的目录仓库**
 
-以仓库形式集中收录 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、Nunchaku、Triton、bitsandbytes 等库的 Windows 预编译 wheel 链接，用户无需自行编译，按 Python/PyTorch/CUDA/CXX11 ABI 版本对照表查找后用 pip 安装直链。通过 GitHub Actions 定期自动抓取更新，聚合 Wildminder、lldacing、mjun0812、Kijai 等多个社区来源，并提供 CXX11 ABI 检测脚本与选择指南。项目自称学习实践性质，依赖 Python 3.9-3.14。
+通过 GitHub Actions 自动抓取并整理面向 Windows 的预编译 Python 轮子链接，覆盖 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention 等库，按 Python/PyTorch/CUDA 版本与 CXX11 ABI 元数据分类成表，附 pip 直链安装示例与 ABI 检测脚本。多来源聚合（Wildminder、lldacing、mjun0812、Kijai 等），适合 ComfyUI/Stable Diffusion 用户免本地编译直接安装。wheel 链接多为外部托管，本仓库本身是链接目录而非构建产物宿主。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 Python/PyTorch/CUDA/CXX11 ABI 版本分类的 wheel 对照表
-- GitHub Actions 自动抓取与更新 wheel 链接
-- 多社区来源聚合（Wildminder、lldacing、mjun0812、Kijai 等）
-- 提供 CXX11 ABI 检测代码与匹配指南
+- GitHub Actions 自动抓取更新 wheel 链接（L43、L7）
+- 按 Python/PyTorch/CUDA/CXX11 ABI 版本结构化分类
+- 提供 ABI 检测脚本与快速选择指南
+- pip 安装 .whl 直链示例，免本地编译
 
 ## 适用场景
 
-- 在 Windows 上安装 Flash Attention、xformers 等无官方 wheel 的库
-- 为 ComfyUI / Stable Diffusion 环境快速补齐依赖
-- 按自己的 Python/PyTorch/CUDA 组合查找匹配的预编译版本
+- 在 Windows 上安装 Flash Attention/xformers 等无官方 wheel 的库
+- ComfyUI/Stable Diffusion 环境按版本匹配依赖
+- 查询 PyTorch 各 CUDA 版本安装命令
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f38b3465aaf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `09e3eeaa4cfb` · [字段定义](../../DATASET.md)*

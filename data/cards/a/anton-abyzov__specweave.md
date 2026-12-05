@@ -2,9 +2,9 @@
 
 ⭐ 179 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/anton-abyzov/specweave) · [官网](https://spec-weave.com) · 个人维护
 
-**开发团队的 spec 驱动 CLI：跨 AI 编码工具交接任务**
+**规范驱动的开发 CLI：spec/任务/证据存于 git，供多 AI 编码代理接力**
 
-一个 npm 安装的 CLI，把规格（spec.md）、任务与完成证据记录在 git 仓库内，使 Claude Code、Codex、Cursor、Copilot 等编码 agent 能通过 hand off/pick up 两步在不同工具、账号或机器间续接工作。机制包括任务认领与拒绝失败测试的 ledger.jsonl、自动交接阈值、HTML 时间线报告、7 个核心技能与 4 个可选技能（含 GitHub/Jira/Azure DevOps 同步），并支持多 agent 并行与增量自动提交。
+一个以规范（spec）为核心的 CLI 工具：每个功能增量以 spec.md 声明问题、范围、验收标准，任务领取与完成通过 ledger.jsonl 追加记录，测试证据未通过则拒绝关闭任务。核心机制是 'hand off'/'pick up' 命令，使工作可在 Claude Code、Codex、Grok 等不同工具、账号或机器之间交接，并支持达到用量阈值时自动交接。init 生成 AGENTS.md 与技能文件供各代理读取；可选技能支持 GitHub/Jira/Azure DevOps 同步与术语表。需 Node.js 20.12.0+，通过 npm 全局安装。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- hand off/pick up 两步在任意工具/账号/机器间交接任务
-- 任务完成须通过测试并将证据存入 ledger.jsonl
-- 7 核心+4 可选技能，同一来源适配 Claude Code/Codex/Grok
-- 可选同步 GitHub、Jira、Azure DevOps
+- spec.md + ledger.jsonl 增量结构：任务领取、测试证据、追加式账本存于 git
+- 'hand off'/'pick up' 两词交接，支持 auto-handoff 达 90% 用量阈值自动触发
+- 7 个核心技能 + 4 个可选技能，以 /sw: 或 $sw: 前缀供 Claude Code/Codex/Grok 调用
+- specweave review 将 diff 交给另一模型族做新上下文评审
 
 ## 适用场景
 
-- 多人多工具开发时让不同 AI agent 续接同一任务
-- 需要规格、验收标准与测试证据留档的团队开发
-- 用量耗尽前自动把会话交接给另一个订阅
+- 在不同 AI 编码代理（如账号额度耗尽）之间无缝交接进行中的开发任务
+- 以验收标准和测试证据约束 AI 代理完成功能开发
+- 多代理并行开发：每个代理一个 worktree，通过账本文件协调任务声明
+- 与 GitHub/Jira/Azure DevOps 同步任务状态
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6:  Intent-first development: settle what you want before the code, hand the work between Claude, Codex, Grok and any o
-> L16: npm install -g specweave        # Node.js 20.12.0+
 > L79: The CLI is the product and runs in any tool or in CI. The skills expose it to coding agents: the plugin answers to 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `f927f6e0e19f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0c418e25e1dd` · [字段定义](../../DATASET.md)*

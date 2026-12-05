@@ -2,9 +2,9 @@
 
 ⭐ 146 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
 
-**给数据科学者做全相关特征选择的 Python 库**
+**给机器学习开发者的全相关特征选择 Python 库**
 
-提供 All Relevant Feature Selection 方法的 Python 库，实现 Leshy、BoostAGroota、GrootCV 等选择器：GrootCV 通过 LightGBM 将各预测变量重要性与其打乱副本对比来筛选特征，另支持 MRMR、Lasso、离散化与自分箱等流程。面向需要回归/分类特征选择的机器学习从业者，通过 PyPI 安装，提供入门示例与回归分类、时间序列、Poisson 损失等教程文档，选择结果依赖数据、模型与训练划分。
+ARFS 提供 Python 特征选择工具集：包含 Leshy（基于 Boruta/BorutaPy）、BoostAGroota（基于 BoostARoota）、GrootCV（用 LightGBM 在交叉验证折间比较 SHAP 贡献与打乱副本）等方法，另支持 MRMR、Lasso/GLM 选择及树预处理式数值分箱与类别分组。面向做特征工程的机器学习开发者，提供方法选择器、教程与 Web 文档；提示选择结果依赖数据、模型与训练划分，需用保留数据评估下游模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Leshy、BoostAGroota、GrootCV 等 all-relevant 选择方法
-- GrootCV 基于 LightGBM SHAP 贡献跨折对比打乱副本
-- 支持 MRMR、Lasso、关联分析与离散化预处理
-- 提供 PyPI 安装与方法选择指南
+- GrootCV 通过 LightGBM SHAP 贡献与打乱副本比较做选择
+- 提供 Leshy、BoostAGroota、MRMR、Lasso 等多种选择器
+- 树预处理学习数值分箱与类别分组
+- 提供方法选择器与成套教程文档
 
 ## 适用场景
 
-- 回归/分类建模前筛选全相关特征
-- 处理类别型预测变量与共线性筛选
-- 时间序列场景下做特征选择与行采样评估
+- 为回归或分类任务筛选全相关特征
+- 对数值与类别特征做自动分箱离散化
+- 按数据与任务挑选合适的特征选择方法
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L1: # ARFS feature selection
 > L43: GrootCV uses LightGBM to compare each predictor's importance with shuffled
+> L55: - Apply explicit rules or a quick LightGBM importance screen with basic feature selection. See how the rules measur
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9c8118fd10cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e8c87e0e3544` · [字段定义](../../DATASET.md)*

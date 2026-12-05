@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/123Cx330Yrx/riftcoach-agent) · 个人维护 · 中文 README
 
-**英雄联盟赛后复盘教练 Agent：数据计算+RAG+LLM 生成带门控的中文报告**
+**为英雄联盟玩家生成质量门控赛后复盘报告的 Agent 引擎**
 
-基于 Riot 公开赛后数据的复盘与训练助手：Riot API 与 Data Dragon 提供对局事实与静态映射，MatchAnalyzer 计算补刀/经济/伤害/视野等确定性指标，本地 RAG v1（BM25+hashing embedding 混合召回）提供解释证据，智谱 GLM 生成教练式中文报告；独立评测检查数字忠实度与过度推断，Harness 状态机决定是否发布，未过门控则降级发布确定性报告。包含 FastAPI 异步任务基座、PostgreSQL 持久化任务、受限 Agent Loop、Skill Router 与两个用户 Skill。边界：正式 Auth/RSO、SSE/前端、多源融合与真实模型领域能力准入尚未实现。需 Python 3.11、Riot API Key 与智谱 GLM 配置。
+基于 Riot 公开赛后对局与 Timeline 数据的 Python 复盘 Agent 后端，采用"程序计算事实、RAG 提供依据、LLM 组织表达、独立评测控制发布"的分工架构：MatchAnalyzer 纯函数计算 KDA/经济/时间线，混合 RAG（BM25+向量基线+RRF）检索知识库，ReviewHarness 状态机独占发布权并拦截编造引用。提供零 API Key 的离线验证路径，也可填入 Riot 开发者 Key 与智谱 GLM Key 生成真实战绩复盘；支持双向 MCP（stdio Server 可被 Cursor/Claude Desktop 调用）与 FastAPI+PostgreSQL 异步控制面。当前分支未做多用户鉴权，不作公网 SaaS 开放。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 确定性指标计算与版本化 Player Summary Schema v1.0
-- 本地 RAG v1：BM25+RRF 混合召回、证据门控、拒答与独立保留集门禁
-- Harness 质量门控状态机：生成→评测→受限修订→再评测→发布决策
-- 受限 Agent Loop 与 Skill Contract/Router（声明式确定性路由）
+- 确定性统计核心计算比赛事实，缺失数据显式标记而非补零
+- ReviewHarness 状态机独占发布权，产物以 SHA-256 存证不可覆盖
+- 轻量父子块混合 RAG（BM25+RRF）带独立保留集防污染门禁
+- 双向标准 MCP：stdio Server 可被官方 MCP Client / Cursor / Claude Desktop 调用
 
 ## 适用场景
 
-- 我打完排位后想要一份基于真实对局数据的复盘报告
-- 我想让 AI 教练依据我的近期表现给出训练建议
-- 我想本地跑一套带质量门控的 RAG+LLM 报告生成流水线
+- 赛后查看自己排位对局的确定性指标与复盘建议
+- 以零 API Key 离线方式验证 Agent 引擎与评测门禁
+- 将本引擎作为 MCP Server 接入 Cursor 或 Claude Desktop
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: RiftCoach 是一个基于 Riot 公开赛后数据的英雄联盟复盘与训练助手。项目坚持“程序计算事实、知识库提供解释依据、模型负责组织表达、独立评测决定是否发布”的设计原则。
-> L27: - 智谱 GLM：依据事实与检索证据生成教练式中文报告；
+> L3: **基于公开赛后数据的质量门控 Python 复盘 Agent 引擎**
+> L26: RiftCoach 从零演进出一套**可独立验证、可离线复现、全流程留痕**的 Python Agent 后端引擎，覆盖从确定性事实统计、轻量混合 RAG、双向标准 MCP、YAML 配置驱动 Skill、异步持久控制面到独立评测
+> L116: 如果你有外服账号（韩服/日服/美服/台服等 Riot 公开接口支持区服），复制 `.env.example` 为 `.env`，填入免费的 **Riot 开发者 API Key**（在 `developer.riotgames.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `039c846f7b12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1d17b897ef0e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 113 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/Egv2/awesome-agentos) · 个人维护
 
-**面向自主计算的 AgentOS/AI agent 开源项目策展清单**
+**构建智能体操作系统与 AI Agent 的开源项目清单**
 
-一个 awesome 风格的策展清单，收录构建 agentic 操作系统、AI agent 与自主计算工具相关的开源项目。内容按七大类组织：Agent 框架与编排、桌面/计算机使用自动化、Web agent 与浏览器自动化、语音与对话 AI、视觉与创作 AI、开发者工具与编码助手、LLM 基础设施与模型服务，另含安全攻防章节；每个条目为一句话简介。面向希望选型与了解 agent 生态的开发者，仓库本身不提供可运行代码。
+以 awesome list 形式编目的资源聚合仓库，收录用于构建 agentic operating systems、AI agents 及相关工具的开源项目。条目按六大类别组织：Agent 框架与编排器、计算机使用与桌面自动化、Web/浏览器自动化 Agent、语音与对话式 AI、视觉与创意 AI、开发者工具与代码助手，另含 LLM 基础设施与模型服务类目。每条目为一行名称加一句话功能描述，并附外链，仓库本身不提供可安装的软件。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 7+ 个类别组织 agent 生态开源项目条目
-- 覆盖框架、桌面自动化、浏览器 agent、语音、视觉、编码助手与 LLM 基础设施
-- 每个条目附一句话功能描述
+- 按 Agent 框架、计算机使用、浏览器自动化、语音 AI、视觉 AI、开发工具等类别组织条目
+- 每个条目附一句话功能描述与项目链接
+- 覆盖从多智能体编排到 TTS/视频生成的智能体生态图谱
 
 ## 适用场景
 
-- 为构建 agent 应用挑选框架或运行时
-- 了解计算机使用与浏览器自动化 agent 的开源选项
-- 按类别浏览语音/视觉/编码等方向的 AI 开源项目
+- 为构建多智能体系统寻找可用的开源框架
+- 按类别浏览计算机使用、语音、视觉等方向的 agent 项目
+- 调研开源 agent 生态的组成与覆盖范围
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 > L1: # Awesome AgentOS Awesome
 > L7: ## Agent Frameworks & Orchestrators
-> L9: Frameworks for building, deploying, and managing multi-agent systems.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `17b92d34ae86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a93fa9d68cfd` · [字段定义](../../DATASET.md)*

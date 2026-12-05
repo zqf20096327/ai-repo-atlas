@@ -1,1 +1,81 @@
-{"fn": "toolsdk-ai/toolsdk-mcp-registry", "sha": "2849f87d234b", "source": "readme", "identity": {"one_liner": "MCP 服务器注册表与统一网关，供 AI 应用发现并调用工具", "review": "自托管的 MCP Registry 与 Gateway：收录 6275 个 MCP 服务器的结构化 JSON 配置与工具元数据，按类别组织目录。提供 Docker Compose 一键部署，包含 HTTP API、MCP Gateway 与 Meilisearch；网关将本地 STDIO 包与远程 Streamable HTTP 服务器统一暴露在 /mcp/<registry-key> 端点供 MCP 客户端连接。支持 OAuth 2.1 代理、沙箱执行（Sandock/Daytona/E2B）、联邦发现（本地与官方 MCP Registry），并通过 npm 包、公开 JSON 索引与托管 API 供集成，含 Vercel AI SDK 适配器。", "highlights": ["6275 个 MCP 服务器的结构化 JSON 注册表与分类目录", "统一网关：STDIO 与 Streamable HTTP 经 HTTP API 或标准 MCP 端点访问", "OAuth 2.1 代理与沙箱隔离执行（Sandock/Daytona/E2B）", "npm 包 @toolsdk.ai/registry 与公开 JSON 索引提供注册表数据"], "use_cases": ["为 AI 应用查找并接入现成的 MCP 工具", "自托管 MCP 网关统一管理内部与外部工具", "基于公开 JSON 索引构建自己的 MCP 目录/发现服务", "向社区目录提交自己的 MCP 服务器"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": "self-host", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["MCP", "注册表/目录", "AI工具网关", "自托管", " awesome-list"], "domain": "AI 基础设施/MCP 生态", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "company", "zh_origin": true, "zh_origin_signals": ["目录中收录繁体中文描述的 MCP 服务器条目"]}, "trust": {"confidence": "mid", "evidence": ["L7: Discover MCP servers. Connect AI applications. Execute tools through one gateway.", "L148: - **Structured Registry** - 6275 MCP servers organized by category, with reusable JSON configurations and tool metadata.", "L150: - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP endpoi"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "toolsdk-ai/toolsdk-mcp-registry",
+ "sha": "2849f87d234b",
+ "source": "readme",
+ "identity": {
+  "one_liner": "MCP 服务器注册表与统一网关，供 AI 应用发现并调用工具",
+  "review": "自托管的 MCP Registry 与 Gateway：收录 6275 个 MCP 服务器的结构化 JSON 配置与工具元数据，按类别组织目录。提供 Docker Compose 一键部署，包含 HTTP API、MCP Gateway 与 Meilisearch；网关将本地 STDIO 包与远程 Streamable HTTP 服务器统一暴露在 /mcp/<registry-key> 端点供 MCP 客户端连接。支持 OAuth 2.1 代理、沙箱执行（Sandock/Daytona/E2B）、联邦发现（本地与官方 MCP Registry），并通过 npm 包、公开 JSON 索引与托管 API 供集成，含 Vercel AI SDK 适配器。",
+  "highlights": [
+   "6275 个 MCP 服务器的结构化 JSON 注册表与分类目录",
+   "统一网关：STDIO 与 Streamable HTTP 经 HTTP API 或标准 MCP 端点访问",
+   "OAuth 2.1 代理与沙箱隔离执行（Sandock/Daytona/E2B）",
+   "npm 包 @toolsdk.ai/registry 与公开 JSON 索引提供注册表数据"
+  ],
+  "use_cases": [
+   "为 AI 应用查找并接入现成的 MCP 工具",
+   "自托管 MCP 网关统一管理内部与外部工具",
+   "基于公开 JSON 索引构建自己的 MCP 目录/发现服务",
+   "向社区目录提交自己的 MCP 服务器"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": "self-host",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "MCP",
+   "注册表/目录",
+   "AI工具网关",
+   "自托管",
+   " awesome-list"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "curated-list"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "company",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "目录中收录繁体中文描述的 MCP 服务器条目"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L7: Discover MCP servers. Connect AI applications. Execute tools through one gateway.",
+   "L148: - **Structured Registry** - 6275 MCP servers organized by category, with reusable JSON configurations and tool metadata.",
+   "L150: - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP endpoi"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

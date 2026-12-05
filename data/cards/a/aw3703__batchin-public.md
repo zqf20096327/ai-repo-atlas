@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
 
-**给 Agent 与企业负载提供高可用推理网关与可验证执行凭证**
+**面向 AI Agent 的推理网关与可验证控制面，降低尾延迟与故障**
 
-BatchIn 是一个 AI 推理控制平面与多模型网关：通过对冲双派发（P90 TTFT 超阈值时并发竞速备用集群）、流式令牌指纹审计、零额外令牌的截断 JSON AST 自动修复，以及 Ed25519 签名并锚定 Base Sepolia L2 的执行凭证（VaaS）来处理上游 API 的延迟尖峰、供应商替换模型与输出截断问题。接入方式为 OpenAI 兼容 API、Vercel AI SDK、FastMCP（Cursor/Claude Desktop）与 cURL，提供 Docker Compose 本地部署与 make 发布检查命令。基准数据由其自述表格给出。
+BatchIn 定位为 AI 推理控制面/网关：通过双路对冲分发在 P90 TTFT 超阈值时并发竞速主路由与备用集群，提供流式输出指纹审计的防伪造检查器、零额外 token 的截断 JSON AST 自动修复，以及基于 Ed25519 签名并锚定 Base Sepolia L2 的执行回执（VaaS）。支持 HTTP 402 微支付与 ERC-8004 结算。兼容 OpenAI SDK/Vercel AI SDK 调用，提供 FastMCP 工具接入 Cursor 与 Claude Desktop，Docker Compose 本地部署，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ BatchIn 是一个 AI 推理控制平面与多模型网关：通过对冲双派�
 
 ## 能力要点
 
-- 对冲双派发路由与 32 个模型的已验证路由矩阵
-- 零额外令牌的流式 JSON AST 自动修复引擎
-- Ed25519 签名、锚定 Base Sepolia L2 的执行凭证（VaaS）
-- OpenAI SDK drop-in、FastMCP 工具与 ERC-8004/x402 微支付协议
+- Hedged Dual-Dispatch 双路竞速路由与 504 超时治理
+- 零额外 token 的流式 JSON AST 自动修复
+- Ed25519 签名回执锚定 Base Sepolia L2 的可验证审计（VaaS）
+- OpenAI SDK 兼容 drop-in 与 FastMCP 工具接入
 
 ## 适用场景
 
-- 为自主 Agent 集群降低上游 API 的尾部延迟与 504 超时
-- 审计并隔离伪造模型或降级的上游供应商
-- 修复流式输出中被截断的 JSON 结构
-- 为 Agent 执行记录生成链上可验证凭证
+- 给自主 Agent 集群提供低尾延迟的多模型路由
+- 对上游供应商输出做防伪造/降级审计
+- 需要可验证执行回执的企业 AI 审计场景
 
 ## 场景标签
 
@@ -40,7 +39,6 @@ BatchIn 是一个 AI 推理控制平面与多模型网关：通过对冲双派�
 
 > L11: ### High-Availability AI Inference Control Plane, Hedged Multi-Model Gateway & Verifiable Agent Infrastructure.
 > L30: **BatchIn** solves this through a unified, evidence-driven control plane:
-> L34: - 📜 **Verifiable AI as a Service (VaaS)**: Cryptographic execution receipts signed via RFC 8032 Ed25519 and anchore
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `438ed1c63676` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `63d3fd12c66b` · [字段定义](../../DATASET.md)*

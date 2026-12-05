@@ -1,1 +1,81 @@
-{"fn": "zellige-ai/basinkv", "sha": "5fa07abeb4f7", "source": "readme", "identity": {"one_liner": "为三大推理引擎提供有界 VRAM 的稀疏 KV 缓存卸载服务", "review": "面向 llama.cpp、SGLang 与 vLLM V1 的稀疏 KV 缓存卸载组件：将完整 KV 历史保存在锁定主机内存或 NVMe，每个注意力头在 GPU 上仅保留固定工作集（默认 2048 tokens），在 GPU 上对被驱逐块评分并通过 PCIe 预取。驻留 GPU 缓冲为静态形状，引擎原有注意力内核与 CUDA 图无需修改即可运行；无需重训练或新权重。Linux+CUDA 为主要验证目标，Apple Silicon Metal 已验证，Windows 为实验性，ROCm 编译通过。", "highlights": ["KV 历史卸载到主机 RAM/NVMe，GPU 工作集固定（默认 W=2048 tokens）", "静态形状驻留缓冲，兼容引擎原生注意力内核与 CUDA 图", "提供 int8 与 wht_int4 两档主机 KV 量化方案", "支持 llama.cpp、SGLang、vLLM V1 三种接入方式（补丁/安装器/插件）"], "use_cases": ["在 24GB-80GB GPU 上运行 64K-256K+ 长上下文推理", "高并发多用户推理服务的 KV 内存优化", "为 vLLM 服务添加 RAM/NVMe 前缀缓存"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "none", "deploy": "library", "model_dep": "local-ok", "hardware": "cpu-ok", "install_friction": "medium", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["KV缓存", "推理优化", "llama.cpp", "长上下文", "vLLM"], "domain": "LLM 推理基础设施", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["vllm", "llama.cpp"]}, "intel": {"maintainer_type": "company", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L3: **Sparse KV offloading to host RAM and NVMe for `llama.cpp`, SGLang, and vLLM V1. No retraining, no new weights, and sto", "L5: Long-context serving hits a memory wall because the KV cache grows linearly with context. BasinKV caps each full-attenti", "L20: ## Which engine should I use?"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "zellige-ai/basinkv",
+ "sha": "5fa07abeb4f7",
+ "source": "readme",
+ "identity": {
+  "one_liner": "为三大推理引擎提供有界 VRAM 的稀疏 KV 缓存卸载服务",
+  "review": "面向 llama.cpp、SGLang 与 vLLM V1 的稀疏 KV 缓存卸载组件：将完整 KV 历史保存在锁定主机内存或 NVMe，每个注意力头在 GPU 上仅保留固定工作集（默认 2048 tokens），在 GPU 上对被驱逐块评分并通过 PCIe 预取。驻留 GPU 缓冲为静态形状，引擎原有注意力内核与 CUDA 图无需修改即可运行；无需重训练或新权重。Linux+CUDA 为主要验证目标，Apple Silicon Metal 已验证，Windows 为实验性，ROCm 编译通过。",
+  "highlights": [
+   "KV 历史卸载到主机 RAM/NVMe，GPU 工作集固定（默认 W=2048 tokens）",
+   "静态形状驻留缓冲，兼容引擎原生注意力内核与 CUDA 图",
+   "提供 int8 与 wht_int4 两档主机 KV 量化方案",
+   "支持 llama.cpp、SGLang、vLLM V1 三种接入方式（补丁/安装器/插件）"
+  ],
+  "use_cases": [
+   "在 24GB-80GB GPU 上运行 64K-256K+ 长上下文推理",
+   "高并发多用户推理服务的 KV 内存优化",
+   "为 vLLM 服务添加 RAM/NVMe 前缀缓存"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "none",
+  "deploy": "library",
+  "model_dep": "local-ok",
+  "hardware": "cpu-ok",
+  "install_friction": "medium",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "KV缓存",
+   "推理优化",
+   "llama.cpp",
+   "长上下文",
+   "vLLM"
+  ],
+  "domain": "训练与推理",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "vllm",
+   "llama.cpp"
+  ],
+  "scenario_tags_v2": [
+   "inference-engine"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "company",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L3: **Sparse KV offloading to host RAM and NVMe for `llama.cpp`, SGLang, and vLLM V1. No retraining, no new weights, and sto",
+   "L5: Long-context serving hits a memory wall because the KV cache grows linearly with context. BasinKV caps each full-attenti",
+   "L20: ## Which engine should I use?"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

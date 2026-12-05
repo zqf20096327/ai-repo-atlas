@@ -2,17 +2,17 @@
 
 ⭐ 113 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Stability-AI/arbor) · [官网](https://arbor.jdihlmann.com) · 组织维护
 
-**带显式几何约束的文生 3D 资产生成管线**
+**用约束网格控制文本生成 3D 资产的模型与工具**
 
-Stability AI 发布的推理专用 text-to-3D 生成工具：用户提供提示词与约束网格（hull 占据、avoidance 避让、touch 接触三类信号），Arbor 生成遵循约束的 3D 资产，最终输出使用 TRELLIS mesh decoder。含推理 CLI、Python API、Blender 插件与条件指标评估工具（arbor-evaluate 计算 hull 重叠、避让违规、接触等指标）；不含训练代码与基准启动器。要求 Linux + NVIDIA GPU，参考环境为 Python 3.10、PyTorch 2.4.0、CUDA 11.8。模型文件托管于 Hugging Face（StabilityLabs/arbor），采用 Stability AI Community License。
+Arbor 基于 TRELLIS（text-to-3D XL）构建，保持其权重冻结，新增几何路由器与适配器读取用户放置的约束网格（hull 覆盖面、avoidance 避让体、touch 接触面），从文本提示加约束生成 3D 网格资产，输出 PLY/GLB。提供 CLI（arbor-generate）、Python 管线、Gradio demo 与 Blender 描述文件插件（远程经 SSH 隧道桥接）。推理需 Linux + NVIDIA GPU（峰值约 14 GB 显存），权重从 Hugging Face 首次使用时下载。代码与权重采用 Stability AI Community License。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,25 +20,25 @@ Stability AI 发布的推理专用 text-to-3D 生成工具：用户提供提示�
 
 ## 能力要点
 
-- hull/avoidance/touch 三类显式几何约束信号
-- 推理 CLI、Python API 与 Blender 插件三种使用方式
-- arbor-evaluate 输出条件遵循指标与四视角面板
-- 生成结果为 mesh.ply 与稀疏结构占用网格
+- 三类约束（hull/avoidance/touch）几何条件控制生成，hull 部件可带文本标签
+- 冻结 TRELLIS 主干 + 可训练适配器与 hull 解码适配器，约束体素化于 512³
+- 提供 Blender 插件：在 Blender 内画约束、生成后回导场景
+- 附带两个 benchmark 切分（32 手工 + 128 生成约束集）与复现脚本
 
 ## 适用场景
 
-- 按指定占位/避让/接触区域生成 3D 资产
-- 在 Blender 内直接指定约束网格并提交生成任务
-- 对生成结果做条件遵循度评估与迭代调整
+- 让生成的家具贴合已规划的包围体并避开障碍区域
+- 在 Blender 里画简单约束块迭代产出可摆入场景的 3D 资产
+- 按 benchmark 指标复现论文结果或训练自己的适配器
 
 ## 场景标签
 
- · 领域:3D 生成/计算机图形学
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L15: Arbor is an inference-only release for text-to-3D generation with explicit geometry controls. You provide a prompt 
-> L31: The commands below install Arbor, download the public model files, and run a first example. Linux with an NVIDIA GP
+> L9: Arbor generates a 3D object from a text prompt **and** constraint meshes you place in 3D:
+> L17: Hull parts can carry a text label ("seat", "handle") that tells the model what that part is. Arbor is built on TREL
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `fc7f1ca86dd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ba564e4376c0` · [字段定义](../../DATASET.md)*

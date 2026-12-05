@@ -2,9 +2,9 @@
 
 ⭐ 101 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/wuch-ai) · [官网](https://wuch-ai.net) · 个人维护 · 中文 README
 
-**对话生成可交互画布 UI 的 Web 应用**
+**对话生成界面的画布应用：一句话在画布上流式长出 UI**
 
-聊天面板输入一句话，左侧画布流式渲染出图表、表格、地图等交互界面；滑块、复选框等控件在本地就地更新，无需额外模型调用。支持多模型端点切换、图片/表格/文档附件、对话中蒸馏知识条目并按索引检索、工具预算与上下文压缩。提供托管站点 wuch-ai.net 与本地运行方式（bun install / bun run dev，可选 mock 上游无 key 体验），可部署到 Cloudflare Workers；设置中填写 OpenAI 兼容 base URL 与 API key。
+wuch-ai 是一个生成式 UI 应用：用户在右侧聊天面板输入自然语言，左侧画布流式渲染出图表、表格、滑块等可交互组件；控件就地更新，不需额外的模型往返。支持登录账户隔离的会话、记忆与知识条目检索、多模型多端点切换、附件与工具预算/上下文压缩。可 `bun run dev` 本地运行，也可部署到 Cloudflare Workers；无模型 key 时可跑 mock 上游或查看预制 demo 回放。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自然语言生成画布 UI，流式渲染图表/表格/地图等控件
-- 控件本地就地编辑，无需额外模型往返
-- 知识条目蒸馏与按索引检索，上下文近限时压缩
-- 支持 OpenAI 兼容端点切换与无 key 的 mock/demo 回放模式
+- 自然语言生成可交互 UI，画布流式渲染，控件就地编辑无需额外模型调用
+- 支持多模型与 OpenAI 兼容 base URL/key 配置及本地代理解决 CORS
+- 账户隔离的会话、记忆与知识条目索引检索
+- 无 key 场景提供 mock 上游与 canned demo 回放
 
 ## 适用场景
 
-- 用一句话生成销售看板或产品数据面板并继续对话细化
-- 导入 Excel 表格后对话式分析目标与预算
-- 无 API key 时通过 demo 回放预览生成式界面效果
+- 用一句话生成销售分析页面或产品数据仪表盘并继续对话细化
+- 本地部署一个自托管的生成式 UI 聊天应用
+- 没有模型 key 时先通过 demo 回放了解交互流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: **Say what you want — the UI grows on the canvas.**
+> L15: No drag-and-drop builder, no hand-written frontend. One message in the chat pane; the left canvas streams and rende
 > L27: |Natural language → interactive UI|Say “build a Q3 sales page” and charts, tables, and controls appear on the left|
-> L60: |`/`|Live UI left, chat right; set model base URL and key in Settings|
+> L74: 2. In the main UI, open Settings and fill an OpenAI-compatible base URL and API key
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `1f5f9d03b40c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c314bca4a560` · [字段定义](../../DATASET.md)*

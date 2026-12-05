@@ -2,9 +2,9 @@
 
 ⭐ 155 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) · [官网](https://professional.wiki/en/mediawiki-mcp-server) · 组织维护
 
-**连接 LLM 客户端与任意 MediaWiki 的 MCP 服务器**
+**让 LLM 客户端读写任意 MediaWiki 的 MCP 服务器**
 
-一个 MCP（Model Context Protocol）服务器，让支持 MCP 的 LLM 客户端读取和操作任意 MediaWiki 站点。提供页面读取（搜索、历史、差异、随机页、最近更改、站点信息）、页面写入（创建/编辑/删除/移动/保护、文件上传）等工具，支持多 wiki 配置与动态添加/移除 wiki，带 OAuth 浏览器认证。对装有特定扩展（NeoWiki、Semantic MediaWiki、Cargo、Bucket、Wikibase）的 wiki 提供扩展工具包。写入工具在只读 wiki 上被拒绝，需认证的工具标记 🔐。
+实现 Model Context Protocol 的服务器，使 LLM 客户端可对任意 MediaWiki 站点执行读取与写入操作：页面读取（检索、对比差异、历史版本、文件获取等 18 个工具）、页面写入（创建/删除/移动/保护/上传，需 OAuth 认证并按权限控制）、多 wiki 管理与 OAuth 令牌管理；并按站点安装的扩展（NeoWiki、Semantic MediaWiki、Cargo、Wikibase 等）动态注册扩展包工具。通过 stdio 或 http 传输运行，NPM 分发，MIT 许可，支持环境变量与 config.json 配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20+ 页面读取工具与 11 个写入工具，覆盖搜索、差异、历史、上传
-- 支持配置多个 wiki，工具可用 wiki 参数切换目标站点
-- 扩展工具包：NeoWiki/Semantic MediaWiki/Cargo/Bucket/Wikibase 的专属查询与编辑工具
-- stdio/http 双传输、浏览器 OAuth 认证、每响应字节上限等可调环境变量
+- 18 个页面读取工具与 10 个认证后写入工具（创建/删除/移动/上传等）
+- 多 wiki 配置，每个工具可用 wiki 参数指向目标站点
+- 按站点扩展动态注册工具包（NeoWiki、Semantic MediaWiki、Cargo、Wikibase、Bucket）
+- 支持 stdio/http 传输、OAuth 认证与只读站点保护
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等客户端直接查询和编辑 MediaWiki 页面
-- 对 Semantic MediaWiki/Wikibase 类知识库做结构化查询
-- 私有 wiki 的认证读写接入
+- 让 Claude Code、Cursor 等客户端查询和编辑公司内部 MediaWiki 知识库
+- 通过 AI 客户端批量检索维基页面、对比版本差异
+- 对装有 Wikibase/Semantic MediaWiki 的站点执行结构化查询
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `29f4eaadd372` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cf4141595782` · [字段定义](../../DATASET.md)*

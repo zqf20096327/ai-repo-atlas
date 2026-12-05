@@ -2,9 +2,9 @@
 
 ⭐ 125 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/seuros/action_mcp) · 个人维护
 
-**给 Rails 应用提供 MCP 服务器能力的 Ruby gem**
+**为 Rails 应用提供 MCP 服务端能力的 Ruby gem**
 
-ActionMCP 是一个 Ruby gem，以 Rails Engine 形式为 Rails 应用提供 Model Context Protocol 服务端能力，面向生产环境的网络部署，明确不支持 STDIO 传输。它提供 Prompt、Tool、ResourceTemplate 等基类，处理 JSON-RPC 2.0 传输、能力协商、会话管理、敏感操作的用户同意流程、异步任务与进度上报等协议细节。要求 Ruby 3.4.8+/Rails 8.1.1+，数据库支持 PostgreSQL、MySQL 或 SQLite3。客户端功能仅用于连接远程 MCP 服务器，不支持本地进程。
+ActionMCP 是面向生产环境 Rails 应用的 MCP 协议实现 gem，聚焦服务端并附带连接远程 MCP 服务器的客户端功能。提供 Prompt、Tool、ResourceTemplate 三个基类抽象，处理 JSON-RPC 2.0 传输、能力协商、会话管理、错误码等协议细节；支持敏感操作的同意管理、structured output、资源链接返回与基于 MCP Tasks 的异步工具执行。明确不支持 STDIO 传输，仅面向网络部署；要求 Ruby 3.4.8+/Rails 8.1.1+ 及 PostgreSQL/MySQL/SQLite3。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ActionMCP 是一个 Ruby gem，以 Rails Engine 形式为 Rails 应用提供 Mod
 
 ## 能力要点
 
-- 实现 MCP 2025-11-25 协议：JSON-RPC 2.0 传输、能力协商、有状态会话管理
-- 通过继承 Prompt/Tool/ResourceTemplate 基类暴露应用能力给 LLM
-- 敏感工具的会话级用户同意管理（错误码 -32002）
-- MCP Tasks 异步执行，支持进度上报、轮询与取消
+- 提供 Prompt/Tool/ResourceTemplate 基类，子类化即可暴露应用能力给 LLM
+- 面向 MCP 2025-11-25 协议，含 JSON-RPC 2.0、能力协商与有状态会话管理
+- 敏感工具的会话级同意管理（错误码 -32002）
+- MCP Tasks 异步执行，支持进度上报与任务取消/分页
 
 ## 适用场景
 
-- 让 Rails 应用的功能通过 MCP 协议暴露给 AI 助手调用
-- 为需要用户同意的敏感工具调用实现授权流程
-- 需要异步执行并汇报进度的长时间工具任务
+- 在 Rails 应用中把业务功能以 MCP 工具/资源形式暴露给 AI 客户端
+- 搭建生产环境的网络化 MCP 服务器
+- 用客户端功能连接远程 MCP 服务器
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ ActionMCP 是一个 Ruby gem，以 Rails Engine 形式为 Rails 应用提供 Mod
 
 > L3: **ActionMCP** is a Ruby gem focused on providing Model Context Protocol (MCP) capability to Ruby on Rails applicatio
 > L23: **ActionMCP** is targeted at developers building MCP-enabled Rails applications. It simplifies the process of integ
-> L48: Instead of implementing MCP support from scratch, you can subclass and configure the provided **Prompt**, **Tool**,
+> L52: In short, ActionMCP helps you build an MCP server (the component that exposes capabilities to AI) more quickly and 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b31160c5a272` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `35ff5b4655cd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 223 · Python · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/pwc-cli) · 组织维护
 
-**为 agent 和人类提供 Papers with Code 目录检索的 CLI、Skill 与 MCP 服务器**
+**面向 agent 与人类的 Papers with Code 目录 CLI 与 MCP 服务器**
 
-由 Hugging Face 维护的命令行工具，用于检索 Papers with Code 论文目录：搜索论文、按领域查找 SOTA、读取论文元数据与 Markdown、发现近期/趋势/相关工作、追踪论文谱系，以及浏览任务、方法、会议、机构、框架与基准榜单。配套生成编码 agent 的 Skill 与匿名只读的 MCP 服务器（托管端点无需 API key），支持对单篇论文的认证编辑流程（批量操作、幂等重试、每日 20 篇限额）。提供预编译二进制与源码安装（需 Python 3.10+），公开读取匿名。
+命令行客户端，用于探索和编辑 Papers with Code 论文目录；同时提供供编码 agent 使用的 Skill 与托管 MCP 服务器（每条研究命令对应一个工具）。支持论文搜索、SOTA 基准浏览、论文元数据与 Markdown 读取、相关/趋势论文发现、论文谱系追踪，以及任务、方法、会议、组织、框架的检索。公开读取匿名、只读、无需 API key 或 Python 环境；论文编辑需认证且限定单篇，含每日 20 篇 distinct-paper 限额。提供预编译二进制安装器（含 SHA-256 校验与来源证明）与源码安装（Python 3.10+）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个命令覆盖论文/任务/方法/会议/机构/框架/基准目录
-- 托管 MCP 服务器匿名只读，支持 Claude Code、Codex、Cursor 等客户端接入
-- 自动生成与本地 CLI 版本匹配的 agent Skill（pwc skills add）
-- JSON/TSV/Markdown 多种输出格式与稳定退出码，便于脚本化
+- 托管 MCP 服务器（Streamable HTTP），每条 pwc 研究命令对应一个工具，兼容新版与 legacy 客户端
+- 预编译二进制安装器：SHA-256 校验、GitHub build-provenance 证明，支持 Linux x86-64 与 macOS 双架构
+- Skill 由本地 CLI 生成并与版本匹配，可安装到 Codex/Cursor/OpenCode 等 agent 的 Skills 目录
+- 机器可读输出：任意数据命令支持 --json，含 schema_version，稳定退出码 0/2/3/4
 
 ## 适用场景
 
-- 让编码 agent 查论文、找某个领域的 SOTA 方法
-- 脚本化批量检索论文元数据与评测表
-- 通过 agent 认证登录后编辑补全单篇论文的评测条目
+- 让编码 agent 检索论文、查 SOTA 基准与排行榜评估
+- 在终端按 arXiv ID 或标题查看论文元数据、代码链接与评估表
+- 追踪论文的前驱与后续工作（lineage）
+- 通过 agent 以带认证流程批量提交论文评估修正
 
 ## 场景标签
 
@@ -40,7 +41,6 @@
 > L3: A fast command-line client for exploring and editing the
 > L5: coding agents and a hosted Model Context Protocol server.
 > L9: The `mcp_server` package exposes an anonymous, read-only,
-> L79: It's recommended to also install the Skill so your coding agent knows how to use the CLI.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `329122dc42ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f341e19828f0` · [字段定义](../../DATASET.md)*

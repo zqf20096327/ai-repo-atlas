@@ -2,9 +2,9 @@
 
 ⭐ 184 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/GrayboxTech/weightslab) · [官网](https://www.graybx.com) · 组织维护
 
-**ML 团队实时监控并中途干预 PyTorch 训练的平台**
+**给 ML 团队的训练监控平台：实时发现坏数据并在线修复**
 
-WeightsLab 通过包装参数、模型、优化器与数据集接入现有 PyTorch 训练循环，提供浏览器 UI，可在不重启训练的情况下按样本损失排序定位错标/类别不平衡/异常样本，实时改标、删样本或调学习率后从同一 checkpoint 继续。以 pip/uv 安装，CLI 启动本地 Studio UI，支持分类/分割/检测/聚类示例，并内置两个 agent 入口（SDK 数据操作 agent 与 OpenCode 本地 agent）。许可为非商业免费、商业需付费授权。
+WeightsLab 挂接到现有 PyTorch 训练循环，提供实时 UI 查看逐样本损失信号，可在训练不重启的情况下重标注或删除样本、调整学习率并从同一 checkpoint 继续训练；支持分类、分割、检测、聚类等任务的示例。通过 pip/uv 安装，以 SDK 包装训练脚本或 CLI 启动，浏览器访问本地 UI；另带 OpenCode 支持的 Agent 可编辑代码、重启训练与周期监控。许可为非商业免费、商业需付费。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ WeightsLab 通过包装参数、模型、优化器与数据集接入现有 PyTor
 
 ## 能力要点
 
-- 暂停训练、按损失信号排查错标与异常样本，无需重启
-- 训练中途改标/删样本/调超参后从同一 checkpoint 恢复
-- 支持图像、视频、文本与 LiDAR 数据
-- 内置 SDK agent 与 OpenCode 本地 agent，可指向本地模型
+- 挂接现有 PyTorch 训练循环，实时暴露逐样本损失信号
+- 训练中重标注/删除样本并从同一 checkpoint 恢复，无需重启
+- 内置 OpenCode 支持的 Agent：bash/文件工具、/loop 周期监控、可指向本地模型
+- 提供 Images、VLA、LiDAR 三个在线 Demo 与沙箱示例
 
 ## 适用场景
 
-- 训练中发现脏数据时暂停并现场修复后继续训练
-- 排查错标、类别不平衡与异常样本
-- 通过逐样本损失轨迹定位模型退化的位置
+- 训练中发现错标与离群样本并在线修正
+- 通过逐样本损失轨迹定位模型退化的阶段
+- 图像、视频、文本与 LiDAR 数据的整理与质量排查
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ WeightsLab 通过包装参数、模型、优化器与数据集接入现有 PyTor
 ## 证据(README 行号)
 
 > L26: WeightsLab hooks into your existing PyTorch training loop and exposes a live UI where you can inspect per-sample si
-> L131: WeightsLab ships two distinct agent surfaces: the backend SDK agent for data-manipulation
-> L158: WeightsLab is free for noncommercial use. Commercial use needs a paid licence.
+> L3:  Built for ML Teams working with messy real-world data
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `678584747441` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cfa19a5295cd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 172 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Easonyesheng/A2PM-MESA) · 个人维护 · 中文 README
 
-**给研究者的高分辨率图像点匹配增强框架**
+**给点匹配器先匹配区域再配点的研究框架**
 
-A2PM 家族（SGAM/MESA/DMESA）的官方 Hydra 实现：先用 SAM 生成的区域掩码做区域匹配，再在每个裁剪图像对上运行点匹配器，最后用几何区域匹配融合结果。即插即用地封装 7 种点匹配器（SP+SG、LoFTR、ASpanFormer、ELoFTR、DKM、DUSt3R、MASt3R），无需重训练。附带 ScanNet1500/MegaDepth1500 基准脚本、单图像对 demo 与评测指标（pose AUC、MMA）。预训练权重不含在仓库内，需自行下载并在 yaml 中配置路径。
+A2PM 系列的 Hydra 实现仓库，收录 SGAM（PR 2026）、MESA（CVPR 2024）与 DMESA（TPAMI 2026）三种区域匹配方法，流程为：先用区域匹配缩减冗余，再在裁剪后的区域对上运行点匹配器，最后以几何区域匹配（GAM/EGAM）融合结果。MESA-free 变体免训练，DMESA 为稠密版本。仓库以 git submodule 形式集成 SAM 与 7 种点匹配器适配器，预训练权重需自行下载，面向做特征匹配、SfM/SLAM 研究的科研用户。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ A2PM 家族（SGAM/MESA/DMESA）的官方 Hydra 实现：先用 SAM 生成的区
 
 ## 能力要点
 
-- 即插即用封装 7 种点匹配器，无需重训练
-- 区域匹配先行以减少点匹配冗余
-- 每个组件为 class+yaml 对，可一行配置组合
-- 提供 ScanNet1500/MegaDepth1500 基准与评测脚本
+- plug-and-play、matcher-agnostic：任何输出 2D 对应关系的点匹配器可封装为适配器，无需重训练，仓库内置 7 种集成
+- 三种区域匹配器（SGAM/MESA-free/DMESA），组件均为 class+yaml 组合，可用一行配置拼接
+- 提供 ScanNet1500/MegaDepth1500 数据加载器、位姿 AUC/MMA 评测脚本与基准 shell 脚本
+- 支持 SAM 与 SAM2 作为分割预处理
 
 ## 适用场景
 
-- 在高分辨率、大视角或尺度变化下做特征匹配
-- 在 ScanNet/MegaDepth 上复现相对位姿估计基准
-- 接入自定义区域匹配器或点匹配器做实验
+- 在高分辨率图像、大视角或尺度变化下增强现有点匹配器的对应点输出
+- 在 ScanNet1500/MegaDepth1500 上复现位姿估计基准数字
+- 为自己的点匹配器接入区域匹配前端
+- SfM/SLAM 前端的特征对应生成实验
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3:  Match areas first, then points.
 > L4:  A training-free, plug-and-play framework that boosts any point matcher on high-resolution images and large viewpoin
-> L27: - 🔌 **Plug-and-play**: wraps **7 point matchers** (SP+SG, LoFTR, ASpanFormer, ELoFTR, DKM, DUSt3R, MASt3R) without 
+> L18: This repository is the official, Hydra-based implementation of the **A2PM** family:
+> L147: - Adapters live in `point_matchers/` (each subclasses `AbstractPointMatcher` and implements a single `match()` met
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d5ed7af77bd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `49b110fbaf0c` · [字段定义](../../DATASET.md)*

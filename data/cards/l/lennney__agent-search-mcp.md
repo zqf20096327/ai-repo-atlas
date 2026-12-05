@@ -2,9 +2,9 @@
 
 ⭐ 114 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lennney/agent-search-mcp) · [官网](https://take-a-deep-breath0.com/en/agent-search-mcp) · 个人维护 · 中文 README
 
-**零 key 中英文网页搜索 MCP 服务器：给 AI agent 提供可检验的多源证据**
+**给 AI agent 提供免密钥中英文网页搜索的 MCP 服务器与 CLI**
 
-Node.js 实现的 MCP 服务器与 CLI，默认无需 API key 即可运行：注册 17 个搜索引擎适配器（9 个零 key、8 个需凭据），按 free_first/free_only/quality_escalation/paid_first 等路由策略执行带预算约束的搜索；每次响应携带证据包，包含执行的适配器、停止原因、质量门、预算与 partialFailures 失败记录，防止上游失败被隐藏为空结果。支持 stdio 与 Streamable HTTP 两种接入方式，可配置代理池、缓存与可选的 Python 语义去重/重排。
+Node.js 实现的 MCP 服务器与命令行工具，聚合 20 个搜索适配器（12 个零密钥、8 个可选 API），面向中文与英文网页检索。返回带独立来源计数、预算与部分失败的证据包；路由策略含 free_first/free_only/quality_escalation/paid_first，请求与证据预算约束输出规模。通过 stdio 或 Streamable HTTP 接入 MCP 客户端，无需浏览器、数据库、Python 或搜索 API 账号；可选语义去重/重排需 Python 与 Model2Vec。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Node.js 实现的 MCP 服务器与 CLI，默认无需 API key 即可运行：注
 
 ## 能力要点
 
-- 17 个引擎适配器：9 个零 key（DuckDuckGo/搜狗/必应/百度等）+ 8 个可选 API 提供方
-- 响应内含 Search Evidence Packet 与 partialFailures，上游失败对 agent 保持可见
-- 请求预算（适配器尝试/耗时/结果数）与证据字符预算控制 token 成本
-- 提供 7 个 MCP 工具：多引擎搜索、URL 提取、GitHub README 与中文技术文章抓取等
+- 20 个适配器：12 个零密钥源（DuckDuckGo/搜狗/百度/必应等）+ 8 个可选 API 提供商
+- Search Evidence Packet：记录 stop_reason、quality_gate、budget 与 partialFailures
+- 四种路由策略与请求/证据双重预算控制成本
+- 7 个 MCP 工具，含 URL 提取 Markdown、GitHub README/CSDN/掘金文章抓取
 
 ## 适用场景
 
-- 让 Claude Desktop/Cursor 等 MCP 客户端直接进行免 key 中英文搜索
-- 验证事实声明时引用带独立来源计数的证据
-- 在中文查询上直接走搜狗/百度，不经过翻译层
-- 自托管一个可控制付费策略与成本的搜索服务
+- 为 Claude Desktop/Cursor 等 MCP 客户端提供免密钥的中英文网页搜索
+- 要求每条检索结果可见来源与失败原因的 agent 工作流
+- 控制 token 与 API 成本的 agent 搜索接入
+- 抓取并提取指定 URL 或中文技术社区文章为 Markdown
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Node.js 实现的 MCP 服务器与 CLI，默认无需 API key 即可运行：注
 ## 证据(README 行号)
 
 > L3: **A Node.js MCP server and CLI for English and Chinese web search.**
-> L157:     A["AI agent"] --> M["MCP search tools"]
-> L178: The runtime registers 17 adapters: 9 zero-key adapters and 8 optional API adapters.
+> L5: Agent Search MCP starts without an API key. It returns compact multi-source
+> L88: |Lightweight self-hosting|Pure Node.js runtime with stdio, Streamable HTTP, and CLI access|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b1b46c841e1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7c27b0a00eef` · [字段定义](../../DATASET.md)*

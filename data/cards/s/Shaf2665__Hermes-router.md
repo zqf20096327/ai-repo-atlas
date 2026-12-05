@@ -2,9 +2,9 @@
 
 ⭐ 113 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Shaf2665/Hermes-router) · [官网](https://hermes-router.vercel.app) · 个人维护
 
-**面向应用开发者的多提供商 LLM 路由与故障转移代理**
+**面向开发者的多提供商 LLM 路由代理：故障转移与免费额度拼接**
 
-位于应用与 AI 提供商池之间的路由代理，实现 OpenAI 兼容的 chat/embeddings/models 端点与 Anthropic Messages 端点，客户端改 base URL 即可接入。核心机制：跨提供商故障转移、密钥轮换与冷却、按难度评分选最便宜可用模型的智能路由、响应缓存（含可选语义缓存）、熔断器、用量分析与成本跟踪、Web 仪表盘及 Docker 多实例管理。单 Python 文件实现，Python 3.10+，需至少一个云提供商密钥或本地模型。
+位于应用与 AI 提供商池之间的路由器：实现 OpenAI 兼容的 chat/embeddings/models 端点与 Anthropic Messages 端点，客户端改 base URL 与 API key 即可接入。核心机制包括凭据池轮询与限速冷却、按请求难度与模型能力评分选最便宜模型的智能路由、提供商故障转移与熔断、响应缓存（含可选语义缓存）、按 key 预算与限速、Web 仪表盘与 Prometheus 指标。要求 Python 3.10+ 及至少一个云提供商 key 或本地模型；所有配置项用尽时请求仍会失败。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容 chat/embeddings/models + Anthropic Messages 端点
-- 自动密钥轮换、提供商故障转移与熔断器
-- 本地模型（Ollama / LM Studio）配合云端回退
-- Web 仪表盘、Prometheus /metrics 与成本跟踪
+- OpenAI 兼容端点 + Anthropic Messages，改 base URL 即可接入
+- 自动 key 轮换、提供商故障转移与熔断器
+- 本地模型（Ollama / LM Studio）接入并支持云回退
+- Web 仪表盘、用量分析与成本追踪、VS Code 扩展
 
 ## 适用场景
 
-- 把多个免费额度提供商串成池子，一个限流自动切下一个
-- 应用只需改 base_url 即可接入多家模型
-- 本地 Ollama 模型为主、云端兜底的混合推理
-- 监控多实例路由器的用量与花费
+- 把多个免费提供商额度拼接起来供应用持续调用
+- 为本地 Ollama/LM Studio 模型配置云端回退
+- 集中管理多个 API key 并按 key 设预算与限速
+- 在 VS Code Copilot Chat 中将路由器作为模型使用
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L8: **Stretch free AI quotas across providers.** hermes-router sits between your app and a pool
 > L13: It implements the commonly used OpenAI-compatible chat, embeddings, and models endpoints,
+> L68: A single Python file (`router.py`) running a small Flask/Waitress server. One request
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2333df4e3ecd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0657de767d1c` · [字段定义](../../DATASET.md)*

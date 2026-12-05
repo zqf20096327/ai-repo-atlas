@@ -2,9 +2,9 @@
 
 ⭐ 158 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Pikselkroken/pixlstash) · [官网](http://pixlstash.dev/) · 个人维护
 
-**给摄影师和创作者的桌面图片库：本地 AI 搜索、打标与生成**
+**摄影师与创作者的桌面图库：本地 AI 搜索、标注与整理图片**
 
-PixlStash 是面向摄影师与创作者的图片库桌面应用，用于搜索、打标、评分和整理大型图片集合，另提供带完整浏览器界面的 headless 服务器形态。AI 部分包括 CLIP 语义搜索（含图片内文字）、InsightFace 人脸识别分组、多种打标/描述引擎、对象检测与分割，以及异常检测评分。全部模型在本机运行、无云 API，可连接 ComfyUI 做生成与编辑、用 AI-toolkit 训练 LoRA，并支持 GPU 调度与多库管理。
+面向摄影师和创作者的桌面图像库应用，对大图片集合进行搜索、打标、评分与组织：CLIP 语义搜索、InsightFace 人脸检测识别、多种打标/描述引擎（PixlStash Tagger、WD14、Florence-2、JoyCaption），并通过 ComfyUI 双向集成做图像生成与局部重绘，通过 AI-toolkit 从人物或集合训练 LoRA。所有模型在本机运行，无云端 API；除桌面应用外还维护一个浏览器界面的 headless 服务器形态。
 
 ## 筛选速览
 
@@ -13,34 +13,36 @@ PixlStash 是面向摄影师与创作者的图片库桌面应用，用于搜索�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CLIP（OpenCLIP ViT-B-32）语义搜索覆盖全库，含图片内文字的匹配
-- InsightFace 人脸检测与识别并按人物分组，支持按人脸/相似度搜索
-- 双向 ComfyUI 集成与工作流卡片、recipe 保存复用，接入 AI-toolkit 训练 LoRA
-- 全部模型在本机硬件运行（CPU/CUDA/Apple Silicon/ROCm），无云 API
+- CLIP 语义搜索覆盖全库，图片内文字（文档/收据/截图）也参与检索
+- 人脸检测与识别（InsightFace）并按命名人物分组、按相似度排序
+- ComfyUI 双向集成：工作流卡片、配方复跑、缺失模型自动替换
+- 连接 AI-toolkit 在本地 GPU 上训练 LoRA，带损失曲线与训练集挑选
 
 ## 适用场景
 
-- 整理包含大量人像的图片集合并按人物检索
-- 批量给图片打标签和描述，并通过复核队列校对自动标签
-- 在图库内直接调用 ComfyUI 工作流生成、重绘和放大图片
-- 从某个人物或集合出发训练 LoRA 并跟踪训练进度
+- 给数千张照片按内容、人脸和图中文字做语义检索
+- 用本地模型批量自动打标并人工复核可疑标签
+- 从人物照片集训练 LoRA 并把成品挂回该人物下
+- 通过 ComfyUI 工作流生成、重绘和放大图片并保留生成配方
 
 ## 场景标签
 
-`语义搜索` `人脸识别` `图像生成` `微调` · 领域:内容生成
+`图像生成` `语义搜索` `人脸识别` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L13: PixlStash is an image library for photographers and creators. It searches,
+> L15: generate and edit pictures, and AI-toolkit to train LoRAs. Every model runs on
 > L40: - Semantic search with CLIP (OpenCLIP ViT-B-32) across the whole library,
 > L57: - Every model runs on your own hardware: the CPU, an NVIDIA GPU (CUDA), the
+> L68: - **Two-way ComfyUI integration.** Run ComfyUI workflows from PixlStash, or
 
 ## 星数曲线
 
@@ -56,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 low · 依据 README sha `11c098d41d7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `30035a12df3c` · [字段定义](../../DATASET.md)*

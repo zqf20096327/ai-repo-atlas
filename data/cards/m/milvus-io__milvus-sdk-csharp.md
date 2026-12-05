@@ -2,9 +2,9 @@
 
 ⭐ 140 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/milvus-io/milvus-sdk-csharp) · 组织维护
 
-**面向 .NET 开发者的 Milvus 向量数据库官方 C# 客户端**
+**给 .NET 开发者提供 Milvus 向量数据库的官方客户端 SDK**
 
-Milvus 向量数据库的官方 C# SDK，仓库内含两代客户端：V2（Milvus.Client.V2）为当前的请求/响应式 API，V1（Milvus.Client）处于维护模式。SDK 经 NuGet 分发，支持 .NET 8（V2）与 .NET Core 2.1+/Framework 4.6.1+（V1）。README 提供连接示例、8 个进阶式教程工程、示例程序目录，以及连接诊断、日志配置（基于 Microsoft.Extensions.Logging）与故障排查指引。V1 另附 Jupyter 笔记本。
+Milvus 官方 C# SDK，包含 V1（Milvus.Client，维护模式）与 V2（Milvus.Client.V2，当前版本）两代 API。通过 NuGet 分发，覆盖集合创建、Schema、索引、DML/DQL、数据库与 RBAC 等操作；V2 支持文本嵌入函数、Large TopK、快照、RLS、外部集合与 BM25 相关功能（v3.0.0 起部分破坏性变更）。支持 .NET 8（V2）及 .NET Core 2.1+/Framework 4.6.1+（V1），仓库内含 8 个递进式教程项目、示例代码与 V1 Jupyter notebooks，依赖外部运行的 Milvus 服务器（默认 localhost:19530）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Milvus 向量数据库的官方 C# SDK，仓库内含两代客户端：V2（Milv
 
 ## 能力要点
 
-- V2/V1 两代客户端并存，V2 与 Java/C++/Rust V2 SDK 的 API 对齐
-- NuGet 包分发，dotnet add package 安装
-- tutorial 目录提供 8 个从入门到进阶的独立控制台教程工程
-- 内置诊断日志：记录重试、健康检查与 RPC 失败，不记录凭据与向量数据
+- V1/V2 两代客户端 API，V2 与 Java/C++/Rust V2 SDK 对齐
+- NuGet 分发：dotnet add package Milvus.Client.V2
+- 8 个递进式教程项目（Quickstart 到 RBAC）与示例程序
+- 基于 Microsoft.Extensions.Logging 的 SDK 诊断日志
 
 ## 适用场景
 
-- 在 C#/.NET 应用中连接并操作 Milvus 向量数据库
-- 按教程工程从建集合、插入向量学到搜索与 RBAC
-- 在 .NET 项目中接入向量检索能力做应用开发
+- 在 .NET 应用中连接并操作 Milvus 向量数据库
+- 对 Milvus 执行向量插入、索引构建与搜索/查询
+- 按教程从入门到进阶学习 Milvus C# 客户端开发
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:数据库/向量检索基础设施
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `3544384853ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d3637d209185` · [字段定义](../../DATASET.md)*

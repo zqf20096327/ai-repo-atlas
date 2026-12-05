@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
 
-**为 Plex 服务器每位用户生成私人推荐行的自托管工具**
+**为 Plex 每个用户生成私人推荐行的媒体服务器工具**
 
-Shortlist 读取每个 Plex 用户的观看历史，从本库中挑选未看过的影片，以带标签集合的形式发布为仅本人可见的 Home 推荐行（Picked for You、Because you watched 等），依赖 Plex 2026 年后标签隐藏机制保证隐私。核心排序与推荐理由由代码生成，无需 AI key；可选接入 AI 提供商做网络搜索补充候选或按描述生成主题行。仅容器部署，仅支持 Plex，需 Plex Pass 与 TMDB key。
+从服务器内每位用户各自的观看历史与媒体库内容生成个性化推荐行（Picked for You、Because you watched、节日/主题行等），通过标签与分享过滤器将行只展示给目标用户，服务器主人无法在首页看到他人推荐行。以单个 Docker 容器运行，支持 amd64/arm64 与 Unraid，需 Plex Pass 与免费 TMDB API key；AI 可选（Claude/GPT/Gemini 或本地模型），并支持通过 MCP 由 AI 助手管理。卸载可恢复原始分享过滤器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Shortlist 读取每个 Plex 用户的观看历史，从本库中挑选未看过�
 
 ## 能力要点
 
-- 按用户观看历史生成仅本人可见的私人推荐行
-- 推荐与理由由代码生成，推荐均为库内已验证存在的条目
-- 可选 AI 提供商（Claude/GPT/Gemini/本地 Ollama 等）驱动网络搜索与 AI 行
-- 支持对接 Radarr/Sonarr、Overseerr/Jellyseerr 补齐缺失片源
+- 六类推荐行，每行可设独立受众与排期
+- 按账号隔离显示，其他账号的分享过滤器隐藏行标签
+- 可选 AI 与网络搜索（Claude/GPT/Gemini/Ollama/LM Studio）
+- safe mode 预览变更不写入 Plex，支持 Radarr/Sonarr/Overseerr 自动请求
 
 ## 适用场景
 
-- 家庭 Plex 服务器给每个成员生成各自的推荐行
-- 把推荐行接入 Radarr/Overseerr 自动补片
-- 用 AI 网络搜索补充 TMDB/Trakt 覆盖不到的新片
+- 给家庭 Plex 服务器的每个成员生成各自的推荐行
+- 节日季自动上线 Halloween/Christmas 等季节性推荐
+- 缺片时自动提交给 Radarr/Sonarr/Overseerr 请求下载
 
 ## 场景标签
 
@@ -37,10 +37,8 @@ Shortlist 读取每个 Plex 用户的观看历史，从本库中挑选未看过�
 
 ## 证据(README 行号)
 
-> L14:  Shortlist is a free, open-source, self-hosted tool that gives each person on your
-> L43: **Shortlist gives every user their own rows.** For each person it reads their own Plex watch history,
-> L100: - 🧠 **Picks that exist, with no AI key needed.** Every pick is a title verified to be in your library,
-> L101:  never invented. Ranking and the reasons are written in code. An optional AI provider (Claude, GPT,
+> L12:  One Docker container. AI optional.
+> L39: - **AI (optional):** Claude, GPT, Gemini, or a local model through Ollama or LM Studio.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7a69c6a3fe0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1eb63333062a` · [字段定义](../../DATASET.md)*

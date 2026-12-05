@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
 
-**面向机器学习的 EEG/MEG 数据目录与 PyTorch 数据集库（700+ 数据集）**
+**为神经科学研究者提供 985+ BIDS 格式脑电数据集的目录与 Python 库**
 
-EEG-DaSh 是 MEEG（EEG、MEG） recordings 的数据共享归档与 Python 库：聚合 25 个实验室、27,053 名被试（含健康对照与 ADHD、抑郁、精神分裂症等临床组）的数据，另含 330 个从 NEMAR 转换的 BIDS 格式数据集。查询结果返回 PyTorch Dataset，可直接接入 DataLoader 进行批处理与并行加载；数据集即 braindecode 数据集，支持其全部预处理方式。需 Python 3.10+，通过 pip 安装。由 UCSD Swartz 中心与本古里安大学合作，NSF 支持。
+EEG-DaSh 是数据共享档案与 Python 库：索引来自 OpenNeuro、NEMAR 及合作实验室的 985+ 个 BIDS 格式数据集，覆盖 EEG、iEEG、MEG、fNIRS、EMG 五类模态，含 49,000+ 名被试、315,000+ 条记录，被试包括健康对照与多种临床群体。查询结果返回 PyTorch Dataset，可直接接入 PyTorch DataLoader；数据集兼容 braindecode 预处理流程。要求 Python 3.11+，通过 pip 安装，BSD-3-Clause 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ EEG-DaSh 是 MEEG（EEG、MEG） recordings 的数据共享归档与 Python 库�
 
 ## 能力要点
 
-- 聚合 25 个实验室、27,053 名被试的 EEG/MEG 数据
-- 330 个 BIDS 格式数据集转换自 NEMAR
-- 查询返回 PyTorch Dataset，可直接用于 DataLoader 训练
-- 兼容 braindecode 全部预处理方法
+- 索引 985+ BIDS 格式数据集，覆盖 EEG/iEEG/MEG/fNIRS/EMG
+- 查询返回 PyTorch Dataset，直接接入 DataLoader
+- 兼容 braindecode 的预处理流程
+- 提供在线目录浏览（eegdash.org）
 
 ## 适用场景
 
-- 用现成 PyTorch Dataset 训练 EEG/MEG 深度学习模型
-- 查找含临床组（ADHD、抑郁等）的脑电数据集
-- 获取 BIDS 格式、可直接加载的脑信号数据
+- 为深度学习模型训练批量获取标准化脑电数据集
+- 查找特定临床群体（如癫痫、ADHD）的神经生理数据
+- 复用 braindecode 流程做数据预处理
 
 ## 场景标签
 
- · 领域:神经科学/脑信号数据基础设施
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L11: EEG-DaSh is a data-sharing archive for MEEG (EEG, MEG) recordings contributed by collaborating labs. It preserves p
-> L19: EEGDash queries return a **PyTorch Dataset**. The format plugs directly into PyTorch's `DataLoader` for batching, s
+> L11: EEG-DaSh is a data-sharing archive and Python library for 950+ BIDS-first EEG, iEEG, MEG, fNIRS, and EMG datasets c
+> L15: The catalog indexes 985+ BIDS-formatted datasets across 49,000+ participants and 315,000+ recordings from OpenNeuro
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `f5ab6ccbfd33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `21eacb8a52b6` · [字段定义](../../DATASET.md)*

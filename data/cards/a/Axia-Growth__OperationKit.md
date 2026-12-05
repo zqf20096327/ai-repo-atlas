@@ -2,9 +2,9 @@
 
 ⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Axia-Growth/OperationKit) · [官网](https://operationkit.com) · 组织维护
 
-**面向 AI 实施顾问的自托管企业 AI 基础设施**
+**给 AI 实施顾问的自托管 agent 工作台：把业务任务交给编排 harness**
 
-为 AI 实施顾问提供的开箱即用基础设施：在客户自有服务器上按客户逐一安装，提供文档知识库（Excel/CSV/PDF/Word 转为可问答的关联笔记并引用来源）、看板式 AI 工作卡（每张卡在独立沙箱中运行编码 agent 并由独立 AI 审查者复核）、可选 bot 对话、MCP 连接（Claude/ChatGPT/Grok/Cursor 等应用以受限 key 接入同一知识库与看板）、agent 模板与多工作区隔离。每客户使用其自有 Claude 订阅或 API key，数据不落厂商系统，README 明确声明无 SOC 2 认证、无内置双因素与 SSO（Cloudflare Access 除外）。Apache-2.0 许可。
+面向 AI 实施顾问的自托管 harness：顾问以自然语言在卡片上陈述业务目标，planner 读取客户知识库生成带验收标准的计划，人工批准后由沙箱中的编码 agent（默认 Claude Code）执行，独立的 AI reviewer 按标准复核，人工签收。内置知识库（Excel/PDF/Word 等编译为带出处的 markdown 笔记）、卡片并行拆分、跨重启记忆、定时 Workflows、GitHub/Google Workspace 连接与加密密钥库。每客户独立部署在其自有服务器，无共享云。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 知识库支持多格式导入，答案逐条引用来源，夜间清理标记矛盾与过期事实
-- 看板式 AI 工作卡：沙箱运行编码 agent，独立 AI 审查者复核后人工签收
-- MCP 接入：Claude/ChatGPT/Grok/Cursor 等应用以命名受限 key 共用知识库、agent 与看板
-- 每客户独立安装与自有 AI 账户，无共享云、无集中多客户数据库
+- 三步工作循环：陈述目标→批准计划→harness 执行与复核
+- 每张卡片在独立沙箱运行编码 agent，独立 AI reviewer 对照验收标准评分
+- 客户文件（Excel/CSV/PDF/Word/聊天记录）编译为带出处的 markdown 知识库
+- 每客户一个独立安装，数据与 AI 账号归客户所有，模型可切换
 
 ## 适用场景
 
-- 为每个客户在其服务器上快速部署私有 AI 工作台
-- 把超过几分钟的业务任务做成看板卡片交由 AI worker 执行并复核
-- 让团队已有的 Claude/ChatGPT 应用接入公司知识库与 agent
-- 在一套安装内为多个团队/业务单元隔离工作区与知识库
+- 为每个客户在其服务器上部署一套 AI 工作环境
+- 把'新线索进 CRM 并起草跟进'这类业务目标交给 agent 执行
+- 用 Workflows 定时跑重复性业务流程
+- 让多个团队在同一安装里用 Workspaces 分区协作
 
 ## 场景标签
 
-`Agent 框架` `模型网关` `知识库管理` `文档问答` · 领域:Agent 开发
+`Agent 框架` `知识库管理` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: app with a knowledge base of their own documents, AI workers that run jobs as cards on a board, an
-> L36: |**Connect any AI app (MCP)**|Claude, ChatGPT, Grok, Codex, Cursor and other MCP apps connect with a named, limited
+> L19: 3. **The harness owns the plumbing.** Each card runs a coding agent (Claude Code by default; Codex and
+> L41: |**Connections**|Link GitHub and Google Workspace once in Settings, add remote MCP servers, and store API keys in a
+> L124: |Agent / HTTP / MCP API reference|docs/api/README.md|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `cb6034cb0522` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `02aee8796c85` · [字段定义](../../DATASET.md)*

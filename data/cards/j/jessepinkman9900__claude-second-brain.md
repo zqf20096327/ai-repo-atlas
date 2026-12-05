@@ -2,9 +2,9 @@
 
 ⭐ 190 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jessepinkman9900/claude-second-brain) · [官网](https://jessepinkman9900.github.io/claude-second-brain/) · 个人维护
 
-**脚手架工具：为个人知识库生成 Obsidian+AI 代理+本地搜索的结构**
+**脚手架工具：搭建由 AI agent 维护的个人知识库**
 
-一个 npm CLI 脚手架，运行后通过四个提示完成初始化：安装依赖、注册搜索、安装 agent 技能并初始化 git 仓库。产出一个由 AI 编码代理维护的交叉链接 wiki（含摘要、主题页、矛盾标记）、基于 qmd 的本地搜索索引，以及配置好 graph view、反向链接与 git 同步的 Obsidian vault。需要 Node 22+ 与支持 Agent Skills 的代理，Obsidian 可选；首次建索引导入约 2GB 模型。
+通过 npx 命令初始化一套 LLM 驱动的个人知识库：将文章、PDF、笔记交给支持 Agent Skills 的 AI agent 读取、归类并写成带交叉链接的 wiki，含摘要、主题页、矛盾标记；搜索由本地 qmd 索引提供，知识库以 git 仓库为准并生成 Obsidian vault（图视图、反向链接、git 同步）。运行需 Node 22+，Obsidian 可选；建索引首次下载约 2GB 模型；兼容 Claude Code、Codex、Cursor、GitHub Copilot 等 10 余个 agent。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一条 npx 命令完成知识库脚手架搭建（四提示初始化）
-- /brain-ingest、/brain-search 等 5 个 agent 技能实现读取、问答与索引维护
-- 兼容 Claude Code、Codex、Cursor、GitHub Copilot 等 15+ 代理
-- 以 git 仓库为唯一事实源，支持 GitHub、Cloudflare Artifacts 等远程
+- 一条 npx 命令完成安装依赖、注册搜索、安装技能与初始化 git
+- 6 个技能命令：/brain-ingest、/brain-search、/brain-remember、/lint 等
+- qmd 本地全文搜索，回答附 wiki 页引用
+- git 仓库为唯一事实源，Obsidian 与多设备同步
 
 ## 适用场景
 
-- 把文章、PDF、笔记整理成交叉链接的个人 wiki 并长期提问
-- 在手机 Obsidian 上阅读与同步知识库
-- 让任意 AI 编码代理读取并扩展同一份知识库
+- 把零散文章和 PDF 沉淀成可检索的交叉链接 wiki
+- 数月后向 agent 提问并获取带引用的回答
+- 用 Obsidian 图视图浏览个人知识网络
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: Drop in an article, PDF or note. Your AI agent reads it, files it into a cross-linked wiki, and answers questions ab
 > L17: Needs Node 22+ and an agent that supports Agent Skills. Obsidian is optional.
-> L19: Running npx claude-second-brain: answer four prompts, and it installs dependencies, registers search, installs skil
+> L54: Your sources go in on the left. Your brain in the middle is a wiki your agent writes and cross-links, with qmd inde
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7eaf6bed6f74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `63009c0e08a9` · [字段定义](../../DATASET.md)*

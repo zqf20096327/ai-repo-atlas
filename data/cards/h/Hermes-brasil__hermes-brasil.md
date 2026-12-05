@@ -1,10 +1,10 @@
 # Hermes-brasil/hermes-brasil
 
-⭐ 162 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Hermes-brasil/hermes-brasil) · [官网](https://chat.whatsapp.com/DIDJlL9yQdlBY0fa4pABbe) · 个人维护
+⭐ 162 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Hermes-brasil/hermes-brasil) · [官网](https://chat.whatsapp.com/DIDJlL9yQdlBY0fa4pABbe) · 组织维护
 
-**面向巴西葡语社区的 Hermes Agent 技能与指南资源库**
+**面向巴西社区的 Hermes Agent 葡语 skills、指南与集成资源库**
 
-Nous Research 开源 AI agent Hermes Agent 的巴西社区仓库，以葡萄牙语汇集 skills、指南与集成资源。仓库按 SKILL.md 格式（agentskills.io 标准）组织技能，可通过 Hermes 的 tap/install 命令或克隆后复制到 ~/.hermes/skills/ 使用；另提供安装、VPS 部署、Cron、MCP 服务器、n8n 与 WhatsApp 集成等 9 篇推荐指南，并汇总社区验证的 pt-BR 语言包等外部项目。skills 目录之外部分（community/）尚在规划中。
+Nous Research 开源项目 Hermes Agent 的巴西社区仓库，以葡萄牙语聚合 SKILL.md 格式的 agent 技能、安装/生产部署/Cron/MCP 等主题指南及集成示例。提供 hermes skills tap/install 命令添加本仓库技能源，也支持克隆仓库后复制 skills 目录使用。仓库另收集葡语生态的第三方本地化项目与社区频道（WhatsApp/Telegram/Discord）。Hermes Agent 本体的安装不在此仓库内完成。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Nous Research 开源 AI agent Hermes Agent 的巴西社区仓库，以葡萄牙�
 
 ## 能力要点
 
-- 以 SKILL.md 格式（agentskills.io 标准）收录葡萄牙语技能
-- 9 篇推荐指南：安装、VPS 生产部署、Cron、MCP、n8n/WhatsApp 集成等
-- 汇总社区验证的 pt-BR 语言包与桌面本地化项目
-- 提供 WhatsApp/Telegram/Discord 社区频道与贡献流程
+- 按 agentskills.io SKILL.md 格式组织葡萄牙语技能
+- 支持 hermes skills tap/add 与按 SKILL.md URL 安装
+- 收录 VPS 生产、Cron、MCP、n8n/Telegram/WhatsApp 集成等指南
+- 汇总三个独立 pt-BR 语言包项目及官方 Desktop 本地化 PR
 
 ## 适用场景
 
-- 为 Hermes Agent 安装葡萄牙语技能
-- 在 VPS 上部署 Hermes Agent 并配置定时自动化
-- 将 Hermes 接入 Telegram 或 WhatsApp 通道
-- 为巴西葡语社区贡献技能或指南
+- 为 Hermes Agent 查找和安装葡萄牙语技能
+- 按指南在 VPS 上部署 Hermes Agent 并配置定时自动化
+- 了解葡语社区围绕 Hermes Agent 的生态与本地化进展
 
 ## 场景标签
 
-`工作流自动化` `精选清单` `教程课程` · 领域:效率与自动化
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `63685b246d43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5659e47858c6` · [字段定义](../../DATASET.md)*

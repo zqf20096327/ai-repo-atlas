@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Comet-zzz/CheckPause) · [官网](https://checkpause.com) · 个人维护 · 中文 README
 
-**免费国际象棋桌面工具：引擎分析+AI 语言讲解+训练**
+**面向棋手的桌面棋局分析工具，用 LLM 解说引擎数据**
 
-基于 Stockfish 与 OpenAI 兼容模型的国际象棋桌面应用：逐步评分棋局、判定走法质量并给出准确率；将引擎数据作为上下文传给 LLM，用户可对任意走法用自然语言提问。另含习题训练、对弈（100–3000 分级）、基础课程与对局记录。提供 Windows 安装包与 macOS dmg，自带 Stockfish 与开局库，无需 Python。分析与棋盘功能无需 API key，仅 AI 问答需要；本产品为专有软件。
+桌面国际象棋应用：以 Stockfish 在后台逐手评分并识别局面优劣（Brilliant/Blunder 等 12 类标注与准确率），将引擎数据作为上下文传给任意 OpenAI 兼容模型，生成自然语言的着法解说，支持对棋局提问。另含在线/离线习题、分级对弈、交互课程与历史统计。Windows/macOS 提供安装包，引擎与开局库捆绑分发；分析与对弈可离线使用，仅 AI 对话需 API key 或云账户托管的 AI 层。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Stockfish 后台逐 ply 评分，走法判定含 Blunder 至 Brilliant 等类别
-- 引擎数据传给 LLM，用自然语言解释走法，支持 OpenAI/OpenRouter/本地模型等 OpenAI 兼容端点
-- 内置 Polyglot 开局库识别与 Lichess 习题数据（CC0）
-- 本地分析不出机器，API key 存于本地 secrets.dat
+- Stockfish 逐手评分与 12 类着法判定及准确率评级
+- 引擎数据作为上下文传给 OpenAI 兼容模型生成解说
+- 捆绑 Stockfish、Polyglot 开局库与 Lichess 习题集，免 Python 环境
+- 本地分析离线可用，API key 保存在本机
 
 ## 适用场景
 
-- 复盘自己的棋局，理解关键走法与决策偏差
-- 离线训练习题并追踪准确率与主题表现
-- 与不同等级的电脑对弈后一键转入分析
+- 复盘自己的对局，理解关键着法的决策偏差
+- 配置 API key 后向教练式 AI 提问具体着法
+- 离线练习习题、按分级与电脑对弈
+- 跟踪自己的准确率与进步历史
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 ## 证据(README 行号)
 
 > L8: CheckPause uses Stockfish for analysis, then lets any OpenAI-compatible model translate the engine data into natural
+> L26: - Engine data is passed to the LLM as context.
 > L81: > Analysis and board features work without an API key; only AI chat needs one.
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `a2fc49c55182` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `11a093c9b1f9` · [字段定义](../../DATASET.md)*

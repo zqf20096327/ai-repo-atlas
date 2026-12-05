@@ -2,9 +2,9 @@
 
 ⭐ 335 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kris-hansen/comanda) · [官网](https://comanda.sh) · 个人维护
 
-**终端原生的 AI coding agent 工作流编排器**
+**终端内编排多个编码 Agent 的 YAML 工作流运行时**
 
-Comanda 以声明式 YAML 程序编排既有 coding agent CLI（Claude Code、Gemini CLI、Codex、Kimi Code）与 API/本地模型，通过 comanda generate 从自然语言生成工作流，支持带检查点恢复的 agentic loop、质量门、重试/中止/跳过策略、多 agent 并行与 Git worktree 隔离。附代码库索引、SQLite FTS5 语义记忆、知识图谱构建与 localhost 可视化浏览，可经 MCP、HTTP、shell 管道运行。MIT 许可，Go 实现，提供 brew/go install 与预编译二进制。
+面向终端的 Agent 工作流运行时：用英文描述目标后生成可检视、可版本化的 YAML 工作流，在同一流程中调度 Claude Code、Gemini CLI、OpenAI Codex、Kimi Code、API 模型及本地模型。核心机制包括带状态持久化与检查点续跑的 agentic loop、可配置的质量门（测试/lint/安全检查）、Git worktree 并行实现、代码库索引与知识图谱、SQLite FTS5 语义记忆、MCP 服务暴露。通过 brew/go install/预编译二进制安装。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Comanda 以声明式 YAML 程序编排既有 coding agent CLI（Claude Code、Ge
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,26 @@ Comanda 以声明式 YAML 程序编排既有 coding agent CLI（Claude Code、Ge
 
 ## 能力要点
 
-- agentic loop 支持持久化状态、检查点恢复与质量门
-- 统一编排 Claude Code/Gemini CLI/Codex/Kimi Code 及 API/本地模型
-- 代码库索引可转为知识图谱并提供 localhost-only 可视化
-- 工作流可作为 MCP 工具、HTTP 端点或 shell 管道环节运行
+- 从自然语言生成可检视、可版本化的 YAML 工作流
+- agentic loop 支持状态持久化、检查点恢复与质量门
+- 编排 Claude Code/Gemini CLI/Codex/Kimi Code/本地模型
+- 代码库索引转知识图谱，附 localhost 可视化
 
 ## 适用场景
 
-- 让 coding agent 迭代执行任务直到测试与安全检查通过
-- 多个 agent 以不同角色并行评审代码变更
-- 把既有 agent 工作流以声明式文件纳入版本管理与 CI
+- 让编码 Agent 迭代实现功能直至测试与安全检查通过
+- 多个 Agent 并行评审 git diff
+- 把工作流暴露为 MCP 工具或 HTTP 端点在 CI 中运行
+- 构建并可视化代码库知识图谱辅助 Agent 回忆上下文
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: > Comanda is the terminal-native runtime for durable, self-improving agent work in a repository. Describe a workflow
+> L52: Coordinate Claude Code, Gemini CLI, OpenAI Codex, Kimi Code, API models, and local models in one workflow. Give age
 > L109: Comanda sits between a coding agent and an agent framework: it turns agent work into a durable, reviewable program
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `a93b8324ad8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `680084939331` · [字段定义](../../DATASET.md)*

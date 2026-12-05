@@ -1,10 +1,10 @@
 # marcuspat/turbo-flow
 
-⭐ 185 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/marcuspat/turbo-flow) · [官网](https://www.turboflow.online/) · 组织维护
+⭐ 185 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/marcuspat/turbo-flow) · [官网](https://www.turboflow.online/) · 个人维护
 
-**给 AI 写代码的仓库加跨模型审查门禁的治理工具包**
+**给 AI 编码代理的跨模型审查门与治理规则包**
 
-turbo-flow v5 起定位为「规则层」：一个放入任意仓库即可用的 rig-lite 治理套件，仅依赖 bash、不自带 agent。核心机制是 gate.sh 跨模型审查门禁——先跑确定性检查，再要求与构建者不同模型家族的 reviewer 返回 APPROVED/REVISE，fail-closed、永不自动合并，裁决写入 JSONL 日志并钉在所审查的 SHA 上；配套 branch protection 设置、git 版本化记忆、加密密钥存储、worktree 隔离、token 消耗面板与 tmux 多窗口工作环境。v1–4 曾是围绕 Claude Code 的 agentic 开发环境，v5.2 起移除了编排栈。
+turbo-flow 是一个以 bash 依赖为唯一依赖的治理工具包 rig-lite，可放入任意仓库：gate.sh 先跑确定性检查，再由不同模型家族的审查代理给出 APPROVED/REVISE，fail-closed、永不自动合并；裁决写入本地 JSONL 日志并钉在对应 SHA。配套 protect.sh 分支保护、tf 命令入口、worktree 隔离、加密密钥存储、git 版本化记忆与 token 用量面板。v1–4 为围绕 Claude Code 的 agentic 开发环境，v5 起移除编排栈仅保留规则层，后继 Turbo Rig 处于私有测试。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ turbo-flow v5 起定位为「规则层」：一个放入任意仓库即可用的
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨模型审查门禁：reviewer 必须来自与 builder 不同的模型家族，自动拒绝同家族审查
-- fail-closed 设计：门禁从不合并代码，裁决钉在所审查的具体 commit SHA 上，轮次上限默认 3
-- git-versioned 记忆模式（index/decisions/gotchas）与 JSONL 裁决日志
-- tf 单命令入口：gate/test/status/tokens/digest/wt/secrets 等子命令
+- 跨模型审查门：builder ≠ reviewer，fail-closed，裁决钉定 SHA
+- protect.sh 将门裁决设为 GitHub 必需状态检查
+- tokens.py 只读读取各 CLI 本地用量数据
+- encrypt-at-rest 密钥管理，后端自动探测（Keychain/libsecret/age）
 
 ## 适用场景
 
-- 给团队中 AI agent 产出的 PR 加强制跨模型审查门禁
-- 管理多个编码 agent（builder/reviewer 分工）的并行开发流程
-- 统计多个 AI 编码 CLI 的 token 消耗与仓库健康度
+- 让 AI 写的代码必须经另一模型家族审查后才能进入 main
+- 在任意仓库一键接入 AGENTS.md 与治理脚本
+- 团队追踪 gate 裁决与仓库健康状态
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `4cdaa1556c2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e98cbddde978` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 129 · Julia · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-julia) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**AIMA 教科书算法的 Julia 实现集合**
+**AIMA 教材算法的 Julia 实现库，供学习者运行验证**
 
-Russell 与 Norvig《人工智能：一种现代方法》书中伪代码算法的 Julia 实现，运行于 Julia 1.10 及以上。按主题组织为 agents、search、games、csp、logic、planning、probability、mdp、learning、rl、nlp 等文件，每个主题配测试套件与 Jupyter 讲解/应用笔记本。README 给出算法索引表并注明项目尚在开发中，不作为标准 Julia 包发布，通过 include 方式使用。
+《Artificial Intelligence: A Modern Approach》一书中算法的 Julia 实现包（`aima`），按教材章节顺序组织，覆盖智能体、搜索、博弈、CSP、逻辑、规划、概率推理、马尔可夫决策过程等约两百个算法，每个条目附教材图号/章节号与测试脚本，并链接 aima-pseudocode 伪代码。需从包含 aima-data 子模块的克隆安装，测试读取子模块数据集；另提供 5 个 Jupyter notebook 并可在 Binder 在线运行。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ Russell 与 Norvig《人工智能：一种现代方法》书中伪代码算法�
 
 ## 能力要点
 
-- 实现书中各章伪代码算法，覆盖搜索、逻辑、规划、概率、机器学习等主题
-- 每个主题附测试套件与 Jupyter 讲解及示例应用笔记本
-- 通过 include("aimajulia.jl") 方式引入使用，非标准 Julia 包
+- 按教材第 4 版章节索引的算法表，条目关联伪代码仓库与测试脚本
+- 覆盖搜索、博弈（MCTS/α-β）、CSP、逻辑定理证明、规划、概率推理、MDP 等领域
+- 附带 5 个 Jupyter notebook，可在 Binder 在线运行
+- 安装需包含 aima-data 子模块的 git clone，Pkg.add 不适用
 
 ## 适用场景
 
-- 配合 AIMA 教材学习各章节算法的代码实现
-- 在 Julia 中调用 A*/极小极大/粒子滤波等经典算法做练习
-- 作为教学示例参考各算法的 Jupyter 笔记本
+- 按教材章节边学边运行对应的算法实现
+- 运行 Pkg.test 验证搜索/CSP/逻辑等算法的正确性
+- 通过 notebook 交互式理解概率推理与规划算法
 
 ## 场景标签
 
@@ -36,8 +37,8 @@ Russell 与 Norvig《人工智能：一种现代方法》书中伪代码算法�
 
 ## 证据(README 行号)
 
-> L3: Julia code for the book *Artificial Intelligence: A Modern Approach*; it runs on Julia 1.10 (LTS) and later.
-> L11: When complete, this project will have Julia implementations for all the pseudocode algorithms in the book, as well 
+> L3: Julia code for the book *Artificial Intelligence: A Modern Approach*.
+> L28: The table has one row per algorithm, in the order of the book, and the same rows in all the aimacode repositories. 
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `54befa4f7396` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `351851f193eb` · [字段定义](../../DATASET.md)*

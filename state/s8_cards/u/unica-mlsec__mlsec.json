@@ -1,1 +1,77 @@
-{"fn": "unica-mlsec/mlsec", "sha": "5768317f513c", "source": "readme", "identity": {"one_liner": "卡利亚里大学机器学习安全课程的资料仓库", "review": "卡利亚里大学机器学习安全（PhD/MSc）课程的官方教学材料仓库，由 Battista Biggio 等讲授。内容涵盖威胁建模、逃逸攻击、投毒攻击、隐私攻击、认证防御、可解释 AI 与 LLM 安全等专题讲义，配有基于 SecML-Torch 的实操教程（DNN 训练、PGD 攻击、对抗补丁等）。课程考核由读书报告/口试与 Python 项目构成，仓库用于发布讲义与教程材料。", "highlights": ["覆盖逃逸、投毒、隐私攻击与认证防御的完整讲义系列", "基于 SecML-Torch 的 PGD 攻击等实操教程", "包含 LLM 安全与 AI Agents 专题及客座讲座", "考核含 Python 实践项目"], "use_cases": ["修读或自学对抗机器学习课程内容", "复现课程中的 PGD 攻击与鲁棒性评估教程", "了解机器学习安全的威胁建模与防御方法体系"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "none", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["课程资料", "对抗机器学习", "安全", "教程"], "domain": "教育/机器学习安全", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "university", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L27: The objective of this course is to provide students", "L45: **Course materials (2025/2026)**", "L59: Machine learning:"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "unica-mlsec/mlsec",
+ "sha": "5768317f513c",
+ "source": "readme",
+ "identity": {
+  "one_liner": "卡利亚里大学机器学习安全课程的资料仓库",
+  "review": "卡利亚里大学机器学习安全（PhD/MSc）课程的官方教学材料仓库，由 Battista Biggio 等讲授。内容涵盖威胁建模、逃逸攻击、投毒攻击、隐私攻击、认证防御、可解释 AI 与 LLM 安全等专题讲义，配有基于 SecML-Torch 的实操教程（DNN 训练、PGD 攻击、对抗补丁等）。课程考核由读书报告/口试与 Python 项目构成，仓库用于发布讲义与教程材料。",
+  "highlights": [
+   "覆盖逃逸、投毒、隐私攻击与认证防御的完整讲义系列",
+   "基于 SecML-Torch 的 PGD 攻击等实操教程",
+   "包含 LLM 安全与 AI Agents 专题及客座讲座",
+   "考核含 Python 实践项目"
+  ],
+  "use_cases": [
+   "修读或自学对抗机器学习课程内容",
+   "复现课程中的 PGD 攻击与鲁棒性评估教程",
+   "了解机器学习安全的威胁建模与防御方法体系"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "none",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "课程资料",
+   "对抗机器学习",
+   "安全",
+   "教程"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "tutorials"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "university",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L27: The objective of this course is to provide students",
+   "L45: **Course materials (2025/2026)**",
+   "L59: Machine learning:"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

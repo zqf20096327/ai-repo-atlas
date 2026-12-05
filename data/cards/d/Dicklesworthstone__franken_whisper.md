@@ -2,9 +2,9 @@
 
 ⭐ 98 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
-**Rust ASR 编排工具：统一多 Whisper 后端，agent 友好流式输出**
+**面向 Agent 的 Rust ASR 统一编排栈：内置纯 Rust Whisper 引擎与统一 JSON 接口**
 
-单一 Rust 二进制，内置纯 Rust 实现的 Whisper 推理引擎（无 FFI/Python/子进程），解析 ggml 模型完成语音转文字，并可编排 whisper.cpp、insanely-fast-whisper、whisper-diarization 等后端，按贝叶斯决策契约自动选路。面向 LLM agent 与开发者：所有命令输出带版本化 schema 的 NDJSON 事件流，13 个结构化错误码，SQLite 持久化运行历史，进程内解码常见音频格式，TTY 音频传输与协作式取消。内置 Sortformer 说话人分离默认最多四路且自称未认证。提供 SHA-256 校验的预编译二进制与一键安装脚本。
+单个 Rust 二进制，统一封装多个 Whisper 后端并自带进程内纯 Rust Whisper 引擎（无 FFI、无 Python、无子进程）。核心机制：跨 whisper.cpp/insanely-fast-whisper/说话人分离后端的自适应贝叶斯路由、schema v1.1.0 的实时 NDJSON 流式事件、DTW 词级时间戳、SQLite 运行历史与可重放包、13 个精确 FW-* 错误码、协作式取消。默认内置 Rust Sortformer 说话人分离（上限 4 人，标注为 development-uncertified）。提供 curl 安装脚本、预编译二进制及本地 WASM 浏览器转写页面。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 进程内纯 Rust Whisper 引擎（ggml 解析、FrankenTorch CPU 内核、DTW 词级时间戳）
-- 贝叶斯后端自动路由与实时 NDJSON 流式事件（schema v1.1.0）
-- SQLite 运行历史持久化与 JSONL 回放包
-- 进程内解码 MP3/AAC/FLAC/WAV/OGG/ALAC，ffmpeg 仅作视频/特殊编解码回退
+- 进程内纯 Rust Whisper 引擎与 FrankenTorch CPU 内核，无 FFI/Python/子进程
+- 自适应贝叶斯后端路由：Beta 后验、Brier 校准评分与确定性回退
+- Agent-first robot 接口：全命令输出带 schema 版本的 NDJSON 流式事件
+- SQLite 持久化运行历史、重放包与 JSONL 导出/导入
 
 ## 适用场景
 
-- LLM agent 以机器可读事件流做语音转文字编排
-- 批量转录并保留可回放的运行历史
-- 带说话人分离的会议转写（四路以内）
+- 让 LLM Agent 通过结构化 JSON 流调用语音转写并可靠解析错误
+- 长会议录音转写并附说话人分离与词级时间戳
+- 需要崩溃后仍保留转写历史与事件日志的批处理流水线
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L72: - **A real in-process Whisper engine, in pure Rust.** ggml model parsing, log-mel frontend, encoder/decoder transfo
-> L110: franken_whisper transcribe --input meeting.mp3 --json
+> L10: **Agent-first Rust ASR stack with a real in-process pure-Rust Whisper engine (no FFI, no Python, no subprocess), ad
+> L102: `franken_whisper` is a single Rust binary that wraps every major Whisper backend behind a unified, agent-first int
+> L107: - **Real-time NDJSON streaming.** Every pipeline stage emits sequenced, timestamped events on stable schema `v1.1.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `c7a1759727fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `956b3d635aee` · [字段定义](../../DATASET.md)*

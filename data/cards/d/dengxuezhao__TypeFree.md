@@ -2,9 +2,9 @@
 
 ⭐ 123 · Kotlin · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/dengxuezhao/TypeFree) · 个人维护 · 中文 README
 
-**面向 Android 用户的中文码表全键盘与 BYOK AI 语音输入法**
+**Android 双引擎输入法：librime 中文码表 + BYOK/端侧 AI 语音**
 
-Android 原生输入法，将 librime 码表引擎与 AI 语音/写作引擎合并到同一应用：打字侧内置 librime 1.17.0 + librime-lua、6 种双拼、九键 T9、五笔 86/键道 6/虎码码表导入、离线智能英文滑行输入；AI 侧支持零 Key 端侧离线（sherpa-onnx 语音识别 + llama.cpp 运行 Qwen 0.8B 净写）或用户自带 API Key 直连多家云端模型，并配备悬浮语音胶囊、划词问 AI、零读屏帮写。采用 Open-Core 模式：GPL-3.0 开源核心加官方完整版的 Pro 席位增值功能，提供 APK 下载与源码编译。
+面向 Android 用户的原生输入法，将 librime 1.17.0 码表引擎（全拼、6 种双拼、九键 T9、五笔、虎码、逸码等方案导入）与英文 QWERTY 滑行输入合并为一套键盘；语音与写作部分支持零 Key 离线运行（sherpa-onnx 语音识别 + llama.cpp 本地 Qwen 0.8B 净写），也可填入自己的 API Key 直连 Gemini Live、DeepSeek、阿里云百炼、豆包、OpenAI、本地 Ollama。提供官方完整版与纯开源 foss-libre 两种 APK，完整版含 14 天体验与 Pro 一次买断席位解锁进阶模块。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Android 原生输入法，将 librime 码表引擎与 AI 语音/写作引擎合�
 
 ## 能力要点
 
-- 内置 librime 1.17.0 引擎与 6 种双拼、九键 T9、多格式 Rime 方案包导入
-- 零 Key 端侧离线：sherpa-onnx 语音识别 + llama.cpp 本地 Qwen 0.8B 净写
-- BYOK 直连 Gemini Live / DeepSeek / 阿里云百炼 / 豆包 / OpenAI / 本地 Ollama
-- 悬浮语音胶囊、划词问 AI、零读屏帮写与端侧隐私脱敏
+- 内置 librime 1.17.0 引擎，支持雾凇拼音、6 种双拼、五笔 86、虎码、逸码顶功等方案与 Rime .zip 自愈导入
+- 端侧零 Key 离线链路：sherpa-onnx 语音识别 + llama.cpp 本地 Qwen 0.8B 净写
+- BYOK 直连 Gemini Live / DeepSeek / 百炼 / 豆包 / OpenAI / 本地 Ollama，支持 1-Token 测速与混合/离线/云端路由
+- 悬浮语音胶囊、划词问 AI、零读屏帮写与本地隐私脱敏（LocalPiiRedactor）
 
 ## 适用场景
 
-- 需要五笔、双拼、音形等中文码表方案的 Android 输入
-- 不想数据出设备的离线语音听写与文本净写
-- 用自己的 API Key 在键盘中直接调用 AI 改写与问答
+- 在 Android 上使用全拼/双拼/形码码表输入并导入自己的 Rime 方案包
+- 断网环境下完成语音听写与口语净写
+- 用自己的 API Key 在键盘中实现边说边写、划词问答与帮写
+- 需要零中心服务器、无埋点的输入法环境
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Android 原生输入法，将 librime 码表引擎与 AI 语音/写作引擎合�
 
 > L7:  Android 原生「智能英文 / librime 中文码表全键盘 + 端侧离线 / BYOK AI 语音与创作」双引擎输入法
 > L33: - **想打字时**：原生 C++ `librime 1.17.0`（含 `librime-lua`）+ 26 键三向手势 / 9 键拼音（T9）+ **智能英文 QWERTY（滑行输入、自动纠错、下一词预测）** + 中英混输与
-> L109: 2. **纯打字与端侧离线语音零 Key 可用**：智能英文、离线中文打字、26 键手势、剪贴板、计算提示与 Rime 方案导入开箱即用；在 **语音与 AI → 离线模型** 下载本地语音模型与 `Qwen 0.8B` 后，断
+> L34: - **想说话或求助 AI 时**：既可**零 Key 纯端侧离线运行**（`sherpa-onnx` 离线语音 + `llama.cpp` 本地 Qwen 0.8B 净写/基础改写），也可用你自己的 API Key 直连 Gem
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `af07150b710e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b1c5118d0c04` · [字段定义](../../DATASET.md)*

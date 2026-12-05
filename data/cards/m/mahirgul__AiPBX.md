@@ -2,9 +2,9 @@
 
 ⭐ 155 · PHP · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
-**自托管企业 IP PBX 管理门户与统一通信平台，内置 AI 语音代理**
+**自托管企业 IP PBX：内置 AI 语音客服的 unified 通信系统**
 
-基于 Asterisk 22 的自托管电话系统管理门户：提供分机、中继、IVR、队列、传真等 PBX 管理，附浏览器 WebRTC 软电话、团队聊天、呼叫中心报表及 Android/iOS 应用。AI 部分包括 Cascade/Realtime 语音代理（ARI 或 AudioSocket 媒体通道）、知识库 RAG、语音留言摘要与通话评分，可对接云端 LLM 或任意 OpenAI 兼容服务器。通过 bash 脚本在 Ubuntu/Debian 一键安装，MIT 许可，支持 23 种界面语言。
+基于原生 Asterisk 22 的自托管企业电话系统，MIT 许可、无按席位收费。功能覆盖 PJSIP 分机/中继/IVR/会议/T.38 传真、呼叫中心（队列、监听/耳语/强插、报表导出）、WebRTC 网页软电话与 SFU 视频会议、Go WebSocket 聊天及 Android/iOS 原生应用。AI 部分：Cascade（STT→LLM→TTS）与 Realtime 语音 agent、知识库 RAG、本地 CPU TTS（Piper/Kokoro）、语音信箱摘要与话务评分。安装脚本面向 Ubuntu Server 26.04 LTS+，门户支持 23 种语言。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 原生 Asterisk 22 + PJSIP：分机、中继、IVR、队列与传真管理
-- AI 语音代理与知识库 RAG、留言摘要、通话评分
-- 浏览器 WebRTC 软电话、视频会议与原生 Android/iOS 应用
-- 支持 OIDC/SAML/LDAP 等企业认证与 REST API、webhooks
+- 内置 Cascade（STT→LLM→TTS）与 Realtime AI 语音 agent（ARI/AudioSocket）
+- 知识库 RAG、本地 CPU TTS（EMA/Piper/Kokoro）、语音信箱摘要与话务评分
+- 呼叫中心：实时队列、监听/耳语/强插、PDF/XLSX 报表
+- 443 端口多路复用：HTTPS/WebRTC/TURNS/SIP-TLS 单端口穿透防火墙
 
 ## 适用场景
 
-- 企业自托管电话系统并管理分机与呼叫队列
-- 搭建带 AI 语音代理的呼叫中心
-- 统一管理桌面话机、浏览器与移动端通话端点
+- 企业自托管替换商业 PBX，零按席位费用
+- 搭建带 AI 语音客服与呼叫中心的客服系统
+- 浏览器与移动端统一的通话、聊天、视频会议
+- 需 GDPR/HIPAA 等合规预设的通话录音与隐私管理
 
 ## 场景标签
 
-`语音 Agent` `RAG` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  Open-Source Enterprise IP PBX Management Portal & Unified Communications
-> L50: - **Built-in AI Voice & Analytics** — interactive Cascade and Realtime voice agents with ARI or AudioSocket media, 
+> L31: **AiPBX** is a self-hosted enterprise phone system built on **native Asterisk 22** with built-in AI voice agents, c
+> L34: - **Built-in AI** — Cascade (STT → LLM → TTS) and Realtime voice agents (ARI/AudioSocket), Knowledge Base RAG, loca
+> L36: - **Unified Communications** — in-browser WebRTC softphone, SFU video meetings with guest links, Go WebSocket chat,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4feb940a7585` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `369dea3b5d6e` · [字段定义](../../DATASET.md)*

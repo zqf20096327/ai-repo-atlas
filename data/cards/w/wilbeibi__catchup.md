@@ -2,9 +2,9 @@
 
 ⭐ 86 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
-**本地优先 CLI：在编码 Agent 间交接并恢复会话上下文**
+**在多个 AI 编码代理间移交并恢复会话上下文的本地 CLI**
 
-catchup 是一个本地优先的 CLI 工具，用于在 AI 编码 Agent 之间交接会话上下文：将本地会话读取为 Markdown，支持 catchup fork 在同一或另一 Agent 中恢复工作（如把 Claude Code 会话交给 Codex），并提供关键词搜索历史会话、配额到达前交接、状态栏配额显示等能力。面向使用多个编码 Agent 的开发者。支持 14 个 Agent，其中部分工具仅支持读取交接、不支持原生启动；Devin 通过 API key 导入 web 会话。
+catchup 是一个本地优先的命令行工具，用于在 AI 编码代理之间交接会话上下文：读取本地会话记录生成干净的 Markdown，通过 fork 在同一代理或不同代理中恢复工作（如把 Claude Code 会话交给 Codex）。支持按关键词搜索历史会话、按 id 打开会话、保留失败的工具调用记录；提供配额到期前的提示（statusline 显示与 Codex 回合结束提醒）。只读除 fork 外，一次只处理一个代理，不合并历史。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ catchup 是一个本地优先的 CLI 工具，用于在 AI 编码 Agent 之间�
 
 ## 能力要点
 
-- catchup fork --into 可将一个 Agent 的会话交接给另一 Agent
-- 关键词搜索跨项目跨 Agent 的历史会话（catchup -q / --list）
-- 支持 14 个编码 Agent 的会话读取与交接
-- 配额可见性：状态栏显示与可选的 Codex 回合结束提醒
+- 读取本地会话生成 Markdown，跨代理恢复工作（fork --into）
+- 按关键词跨项目、跨代理搜索会话并列出最近会话
+- 支持 14 种代理（Claude Code、Codex、Cursor、Cline、Kimi 等）
+- Devin 网页会话导入：API key 仅发送到 api.devin.ai 且不存储
 
 ## 适用场景
 
-- Claude Code 用量达到上限时，一条命令把会话交给 Codex 继续
-- 中途切换工具或拾起较早工作时，不再重复解释任务背景
-- 生成一份干净的会话记录留存发生了什么
+- 代理达到用量上限时，把当前会话一键移交到另一个代理继续
+- 中途切换工具或捡起旧任务时，避免重新解释整个工作背景
+- 在干净上下文中回顾过去会话的工作内容
+- 为 shell 脚本与 CI 集成 fork 并处理其退出状态
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ac9067ca7c39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4fd86048a33a` · [字段定义](../../DATASET.md)*

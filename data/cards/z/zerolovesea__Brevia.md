@@ -1,10 +1,10 @@
 # zerolovesea/Brevia
 
-⭐ 96 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 组织维护 · 中文 README
+⭐ 96 · JavaScript · ISC · 推送 2026-12-02 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 个人维护 · 中文 README
 
-**本地优先的 AI 会议助手：手机录音、电脑转写生成纪要**
+**本地优先的 AI 会议助手：手机录音，电脑转写生成纪要**
 
-桌面端（macOS/Windows/Linux）与手机端（iOS/Android）配合的会议工具：录制麦克风与电脑声音，实时转写并显示双语字幕，可导出 SRT；逐字稿按说话人分段并支持声纹识别，长会议按议题生成纪要并附鱼骨图回溯原话；AI 笔记建议待办，术语库积累词条复用；手机可作无线麦克风或独立录音后回传。数据保存在本机，可离线使用，提供 CLI 与 MCP 供本机 Agent 调用。
+桌面与手机协同的会议助手：桌面端录制麦克风和电脑声音并实时转写，手机扫码后在局域网内充当无线麦克风或独立录音后回传电脑。核心功能包括双语实时字幕、按说话人分段的逐字稿与声纹识别、按议题生成会议纪要并关联原话回听、AI 笔记建议待办、术语库积累复用，以及导出 SRT 字幕。本地路径使用 sherpa-onnx 识别说话人、llama.cpp 生成纪要，Apple Silicon 上经 MLX 运行转写模型；也可选择在线 AI。桌面端为 Tauri/Rust 构建，会议记录存于本地 SQLite，无需账号，提供 macOS/Windows/Linux 安装包与 iOS/Android 应用。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 实时转写、双语字幕与 SRT 导出，支持说话人分段与声纹识别
-- 本地生成会议纪要，附鱼骨图回溯并回听原话
-- 手机扫码配对作无线麦克风，或独立录音回传转写
-- 提供 CLI 与 MCP 接口，供本机 Agent 调用转写/翻译/检索
+- 实时转写与双语字幕，可导入录音并导出 SRT
+- 声纹保存与说话人分段，逐字稿按发言人筛选修正
+- 本地纪要可按需下载 Gemma 4 E4B，Agent/MCP 与 CLI 可编程调用
+- 手机扫码充当无线麦克风，数据保存在本地设备
 
 ## 适用场景
 
-- 开会时在电脑上看实时双语字幕并记录决定与待办
-- 导入访谈录音生成逐字稿和字幕文件
-- 手机外出录音，回电脑后转写整理成纪要
+- 开会时在电脑上看双语字幕并记录决定与待办
+- 访谈录音导入后转写、按说话人整理并导出 SRT 字幕
+- 让本机 Agent 通过 CLI 批量转写和翻译音频文件
+- 离线环境下在本地完成转写与会议纪要
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  Brevia 2.1 · 本地 AI 会议助手 会中看双语字幕、记下决定，会后从纪要回到每一句原话。
-> L97: - **本地 AI** 使用 sherpa-onnx 识别说话人，使用 llama.cpp 生成会议纪要。在 Apple Silicon Mac 上，Brevia 使用 MLX 运行 Fun-ASR-Nano、Qwen3-ASR 
+> L99: - **本地 AI** 使用 sherpa-onnx 识别说话人，使用 llama.cpp 生成会议纪要。在 Apple Silicon Mac 上，Brevia 使用 MLX 运行 Fun-ASR-Nano、Qwen3-ASR 
+> L93: 无需账号。录音和会议保存在自己的设备上，下载模型后可离线使用。选择在线 AI 时，相关文字会发送给你配置的服务商。隐私政策
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `310fb70a741a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8e112814443c` · [字段定义](../../DATASET.md)*

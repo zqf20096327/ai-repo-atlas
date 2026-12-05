@@ -2,9 +2,9 @@
 
 ⭐ 304 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/asigalov61/Tegridy-MIDI-Dataset) · [官网](https://soundcloud.com/aleksandr-sigalov-61/) · 个人维护
 
-**面向 MIR 与音乐 AI 的多乐器 MIDI 数据集与资源目录**
+**面向 MIR 与音乐 AI 研究者的多乐器 MIDI 数据集与资源目录**
 
-本体是一个符号音乐数据资源仓库：提供多个自建 MIDI 数据集（如 Tegridy Piano、Tegridy Children Songs 等，CC BY-NC-SA 许可），并作为目录页收录数十个外部 MIDI 数据集（Discover、Godzilla、MAESTRO、GiantMIDI、LAKH 等）的链接与说明，另整合 FluidSynth、soundfont、Colab 形式的音乐 AI 工具（audio-to-MIDI、MIDI captioning、生成等）。安装方式为 git clone。面向 MIR 研究者与音乐 AI 模型开发者。
+仓库提供自有的规范化多乐器 MIDI 数据集（Tegridy MIDI Dataset、Tegridy Piano、Tegridy Piano-Violin、Tegridy Children Songs 等，采用 CC BY-NC-SA 许可），同时作为中心目录汇总链接外部数据集（如 Discover 超 674 万 MIDI、Godzilla 超 580 万 MIDI、MAESTRO、GiantMIDI、LAKH 等）、软件工具（FluidSynth、MIDI 编辑器）、soundfont 以及音频转 MIDI、MIDI 描述、生成等在线与 Colab 工具。安装方式为 git clone 克隆仓库。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 自建多个多乐器/钢琴主题 MIDI 数据集，CC BY-NC-SA 许可
-- 收录 Discover（6.74M）、Godzilla（5.8M）等大规模外部数据集索引
-- 附带软件、soundfont 与 Colab 形式的音乐 AI 工具链接
+- 自有规范化多乐器 MIDI 数据集，CC BY-NC-SA 许可
+- 汇总链接数百万级外部 MIDI 数据集与元数据说明
+- 附带软件工具、soundfont 与音频转 MIDI、生成等 AI 工具目录
 
 ## 适用场景
 
-- 为符号音乐模型训练寻找大规模 MIDI 语料
-- 做多乐器、钢琴等特定任务的 MIR 研究
-- 查找 audio-to-MIDI、MIDI captioning 等工具
+- 为符号音乐生成模型下载训练用 MIDI 语料
+- MIR 研究中查找带对齐标注的钢琴数据集
+- 寻找音频转 MIDI、MIDI 描述等处理工具
 
 ## 场景标签
 
- · 领域:音乐/数据集
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3: ## Ultimate Multi-Instrumental MIDI Dataset for MIR and Music AI purposes
 > L17: > The Tegridy MIDI Dataset is a comprehensive, multi-instrumental symbolic music resource specifically designed for
-> L23: * **Massive, Curated Datasets (e.g., Discover, Godzilla, Meta):** These are enormous collections (often millions of
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `016b5eff8bad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a9728564598a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AcademiaSD/AcademiaSD_LoRAlab-TrainerStudio) · 组织维护
 
-**低显存 GPU 上为多种图像/视频模型训练 LoRA 的工作室**
+**低显存 NVIDIA GPU 上的多模型 LoRA 训练工作台**
 
-面向 4–8 GB VRAM 的 NVIDIA GPU 的 LoRA 训练工具：一次安装、一个启动器，提供 Qwen-Image 2.1、FLUX.2 Klein 9B、LTX 2.5、SDXL（Pony/Illustrious/NoobAI）等多个模型的专属训练器，采用 NF4 量化模型并支持 block swap 与 VRAM Profile 降低显存峰值。内置数据集分析、BiRefNet 掩码损失、训练前设置助手、自动挑选最佳 checkpoint、XY 网格预览。支持 Windows、Linux 与 RunPod，产物可在 ComfyUI 中加载。
+面向图像、视频与音乐扩散模型的 LoRA 训练工具，支持 Qwen-Image、FLUX 系列、SDXL、LTX、Wan 2.2、YuE2 等多类基础模型。以 GUI 启动器形式提供一站式安装，采用 NF4 模型降低显存占用，可在 4–8 GB VRAM 的 NVIDIA GPU 上运行，支持 Windows、Linux 与 RunPod。内置数据集分析、masked loss、自动选最佳 checkpoint 与 XY 网格评测等功能，需 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- NF4 量化加 block swap/VRAM Profile，支持 4–8 GB VRAM 训练
-- 覆盖图像、视频、音视频与编辑（IC-LoRA）多类 LoRA 训练器
-- 数据集分析器检查重复/模糊/缺 caption 等问题并一键修复
-- 训练结束自动测试 checkpoint 并输出推荐的最佳 LoRA 文件
+- 支持 17 个以上图像/视频/音乐基础模型的 LoRA 训练
+- NF4 量化模型使 4–8 GB VRAM GPU 可参与训练
+- 数据集分析器检测重复、模糊图片与缺失 caption
+- 训练结束自动测试并推荐最佳 checkpoint，输出 XY 网格
 
 ## 适用场景
 
-- 在消费级低显存显卡上训练人物或风格的 LoRA
-- 为 LTX 视频模型训练带音频预览的 LoRA
-- 用数据集分析器清理训练图片与 caption
+- 在消费级低显存 GPU 上训练人物或风格 LoRA
+- 为 ComfyUI 等工作流产出自定义 LoRA 权重
+- 用数据集分析器在训练前清理图片与 caption
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `模型量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L34: - **Krea 2 from 8 GB of VRAM** — the block swap and **VRAM Profile** of FLUX.1 and Klein 9B. At 1024² Krea 2 peaked
-> L50: - NEW TRAINER **LTX 2.5: image, video, video + audio and edit (IC-LoRA) LoRAs, from 8 GB of VRAM** — images, clips 
+> L1: AcademiaSD LoRAlab Trainer Studio
+> L3:  LoRA trainer for
+> L8:  AcademiaSD LoRAlab Trainer Studio
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `284d52310ef9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d148a43e30e9` · [字段定义](../../DATASET.md)*

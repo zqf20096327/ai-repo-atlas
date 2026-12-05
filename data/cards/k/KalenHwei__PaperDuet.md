@@ -1,10 +1,10 @@
 # KalenHwei/PaperDuet
 
-⭐ 94 · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/KalenHwei/PaperDuet) · [官网](https://paperduet.com) · 个人维护
+⭐ 94 · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/KalenHwei/PaperDuet) · [官网](https://paperduet.com) · 个人维护 · 中文 README
 
-**研究者的本地 AI 论文翻译与阅读工具，原文译文逐页对照**
+**给研究者的本地 AI 论文对照翻译与阅读管理工具**
 
-面向研究者的桌面应用：拖入 PDF 即开始翻译，原文与译文左右对照逐页排列，公式、图表保持原位，段落互相对应高亮。内置六个开源翻译模型完全离线运行，也可接入在线 API。附带可视化文献库、AI 语义检索、双语标注笔记、AI 全文摘要，译文可导出为带标准 PDF 注释的文件。支持 Mac/Windows/Linux 安装包。许可为 PolyForm Noncommercial 1.0.0，商业用途需联系获取商业许可。
+桌面端论文阅读器：PDF 拖入即开始翻译，原文与译文左右对照、逐页对齐，公式/图表/栏位/脚注自动识别保留位置，段落联动高亮，支持双语大纲、笔记导出标准 PDF 注释。七个开源翻译模型内置本地运行（llama.cpp 生态），也可接入 OpenAI 等在线 API；翻译、摘要、AI Search 与图书馆整理均由此驱动。个人与非营利使用免费，商业用途需购买商业许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 原文与译文逐页对照，公式图表与布局保持原位
-- 六个开源翻译模型本地离线运行，论文数据不离开电脑
-- AI Search 按语义在标题、原文、译文与摘要中检索文献
-- 标注自动同步到原文对应句，导出标准 PDF 注释
+- 七个开源翻译模型本地运行，翻译引擎内置于应用，可复用 LM Studio/llama.cpp/Hugging Face 已有模型文件
+- 原文译文逐页对照，公式图表表格位置保留，段落联动定位
+- AI Search 以自然语言在标题、原文、译文与摘要中检索并显示匹配段落
+- 质量检查：公式、数字、语序校验、自动重试与每篇术语表
 
 ## 适用场景
 
-- 逐页对照阅读外文论文并做双语笔记
-- 把读过的论文整理成可视化个人文献库
-- 非中文母语研究者用母语快速通读论文结构
+- 逐页对照阅读英文论文并生成中文译文
+- 在个人文献库中用一句话搜索找到某篇论文
+- 为论文导出带笔记的批注原文与 Markdown 译文
 
 ## 场景标签
 
-`知识库管理` `语义搜索` `科研工具` · 领域:知识与检索
+`知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L22:  Six open-source AI translation models run on your computer, or connect an online API.
-> L25: PaperDuet is a tool for managing, studying and understanding papers: the original and its translation sit side by s
-> L86: Pick a model the first time you open PaperDuet, and switch anytime in Settings › Model › Change Model. Every one of
+> L26: PaperDuet is a tool for managing, studying and understanding papers: the original and its translation sit side by s
+> L87: Pick a model the first time you open PaperDuet, and switch anytime in Settings › Model › Change Model. Every one of
+> L103: Computer too slow for a local model? Pick **Use an API** in the model choice and enter your own API key to use Ope
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6929ef0ff261` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `60f4cc54b40d` · [字段定义](../../DATASET.md)*

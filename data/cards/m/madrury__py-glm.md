@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/madrury/py-glm) · 个人维护
 
-**Python 广义线性模型库：拟合、推断与模拟统计模型**
+**Python 广义线性模型拟合库：含推断、公式与加权**
 
-py-glm 是一个用于在 Python 中拟合、检查和模拟广义线性模型的库。模型使用 Fisher scoring 拟合，支持 R 风格公式（基于 formulaic 库）、offset、频率权重与精度权重、线性约束的 Wald 假设检验、岭正则化与 bootstrap 重采样；fit/predict 采用 sklearn 风格接口，predict 始终返回条件期望估计。需要 Python 3.13+，从 GitHub 安装，缺失值需用户自行处理。
+py-glm 提供 Python 中广义线性模型的拟合、检验与模拟：用 Fisher scoring 拟合，支持 R 风格公式（基于 formulaic）、offset、频率权重与精度权重、线性约束的 Wald 检验、ridge 正则化与 bootstrap 重采样。拟合与预测接口采用 sklearn 风格，但 predict 始终返回条件期望而非类别标签。支持多种指数族及含离散参数的族（QuasiPoisson、Gamma）。需 Python 3.13+，从 GitHub 安装，示例为教程 notebook。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ py-glm 是一个用于在 Python 中拟合、检查和模拟广义线性模型�
 
 ## 能力要点
 
-- Fisher scoring 拟合，支持 Gaussian/Bernoulli/Poisson/Gamma 等指数族及含散度参数的族
-- R 风格模型公式（formulaic），含分类变量、三次样条与状态化变换
-- 系数推断：标准误、p 值、置信区间与线性约束/嵌套模型的 Wald 检验
-- 模拟模块支持参数与非参数 bootstrap
+- Fisher scoring 拟合，支持 R 风格模型公式与 offset、频率/精度两种权重
+- 线性约束的 Wald 检验，支持约束式与嵌套模型两种指定方式
+- 系数估计、协方差、标准误、p 值与置信区间的参数推断输出
+- 支持 ridge 正则化与 bootstrap 重采样
 
 ## 适用场景
 
-- 拟合带 exposure offset 的保险索赔频率模型
-- 对回归系数做 Wald 检验与嵌套模型比较
-- 用频率/精度权重处理压缩记录或比率数据
-- 通过 bootstrap 重采样做非参数推断
+- 车险等带暴露期的计数数据建模（Poisson GLM + offset）
+- 对回归系数做假设检验与置信区间推断
+- 带类别变量与样条变换的表格数据回归
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ py-glm 是一个用于在 Python 中拟合、检查和模拟广义线性模型�
 ## 证据(README 行号)
 
 > L3: `py-glm` is a library for fitting, inspecting, and simulating from generalized
-> L4: linear models in Python. Models are fit with Fisher scoring, and support R-style
-> L6: linear constraints, ridge regularization, and bootstrap resampling.
+> L5: model formulas, offsets, frequency and precision weights, hypothesis tests on
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `1e3375214e1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `35b2fb0f6f98` · [字段定义](../../DATASET.md)*

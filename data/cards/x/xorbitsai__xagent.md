@@ -33,7 +33,7 @@ Xagent 是可自托管的 AI teammate 平台：teammate 是针对特定工作配
 
 ## 场景标签
 
- · 领域:企业级 AI agent 平台
+`Agent 框架` `多智能体` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

@@ -2,9 +2,9 @@
 
 ⭐ 138 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-deepmind/envlogger) · 组织维护
 
-**RL 环境交互轨迹录制工具：dm_env 包装器记录与回读数据**
+**给强化学习研究者记录环境交互轨迹的工具**
 
-EnvLogger 是 DeepMind 开发的 dm_env.Environment 包装器，用于录制智能体与真实环境之间的交互，以轨迹形式保存到磁盘，支持整体读取、按时间步或按回合读取。默认使用 Riegeli 后端存储压缩格式，支持每步与每回合自定义元数据回调，录制的数据集与 RLDS 兼容。包装后每环境步增加约 2 毫秒开销。仅支持 Linux 与 Python 3，运行时需要 GMP 库，源码构建须使用 Bazel。
+EnvLogger 是 dm_env.Environment 的包装类，记录智能体与环境的交互并保存为轨迹文件，支持按整段、单时间步或 episode 检索；可附加 step/episode 级元数据。默认使用 Riegeli 压缩格式存储，生成的数据集兼容 RLDS/TFDS，并提供 TFDS 到 Riegeli 的转换工具（不在 PyPI 包内）。仅支持 Linux 与 Python 3，运行时依赖 GMP 库，源码构建需 Bazel；包装环境每步增加约 2 毫秒开销。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ EnvLogger 是 DeepMind 开发的 dm_env.Environment 包装器，用于录制智�
 
 ## 能力要点
 
-- dm_env.Environment 包装器录制智能体-环境交互轨迹
-- 默认 Riegeli 后端压缩存储，无需复杂数据集 schema
-- 支持逐步/逐回合自定义元数据回调
-- 数据集兼容 RLDS，可用 Reader 回读
+- dm_env 包装类，记录并按时间步/episode 检索轨迹
+- 默认 Riegeli 压缩格式存储，兼容 RLDS/TFDS 数据集
+- 支持自定义 step 与 episode 级元数据回调
+- 提供 Docker 镜像运行测试
 
 ## 适用场景
 
-- 为强化学习实验保存可回读的交互轨迹数据
-- 离线 RL 数据集录制并转换为 RLDS/TFDS 格式
-- 为每个训练步与回合附加时间戳等自定义元数据
+- 保存强化学习训练中智能体与环境的交互数据
+- 录制人类操作环境的数据（配合 RLDS Creator）
+- 将旧 TFDS/RLDS 数据集转换为 Riegeli 格式
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: `EnvLogger` is a standard `dm_env.Environment` class wrapper that
-> L108: > EnvLogger currently only supports Linux based OSes and Python 3.
+> L4: records interactions between a real environment and an agent. These interactions
+> L69: By default, `EnvLogger` uses the `RiegeliBackendWriter`, which efficiently
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `cf99f328aabd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1001ba41d20d` · [字段定义](../../DATASET.md)*

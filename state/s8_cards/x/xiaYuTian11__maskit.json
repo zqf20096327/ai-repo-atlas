@@ -1,1 +1,81 @@
-{"fn": "xiaYuTian11/maskit", "sha": "6f92bb8ce7cf", "source": "readme", "identity": {"one_liner": "为大模型调用提供本地隐私脱敏与流式还原的网关", "review": "运行于本地的反向代理网关，拦截发往大模型的请求，按 21 类内置规则与自定义正则将密钥、连接串、PII 等替换为占位符，图片按字符级物理涂黑，回复以 SSE 流式增量还原占位符为原文。支持 OpenAI/Anthropic/DeepSeek 协议端口映射，接入方式为将客户端 Base URL 指向本地端口；含 Word/PDF/图片文件脱敏工作台、浏览器扩展与可选 ONNX 本地 OCR/NER 引擎。桌面安装包与 Docker 镜像分发，源码运行需 Python 3.13+、Node.js 20+。", "highlights": ["21 类内置脱敏规则 + 自定义敏感词与正则，多轮会话占位符一致性复用", "图片/Word/PDF 的 OCR 字符级物理打码，PDF 敏感页栅格化并清除文本层", "SSE 流式增量还原，保留打字机输出体验", "100% 本地运算，零遥测，免装自签名根证书"], "use_cases": ["使用 Cursor/Claude Code 等编码助手时防止代码密钥与内网信息出网", "团队通过 Docker 部署共享脱敏网关", "对含敏感信息的截图与文档先本地脱敏再发给大模型"]}, "filters": {"ai_role": "ai-enhanced", "license_risk": "viral", "deploy": "desktop", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["隐私/安全", "数据脱敏", "本地代理", "LLM基础设施"], "domain": "隐私安全/LLM 代理网关", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["anthropic", "deepseek"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["全中文 README", "微信支付/支付宝赞助", "微信/支付宝收款码"]}, "trust": {"confidence": "high", "evidence": ["L23: **Maskit 的使命**：在你的开发终端与大模型之间架设一道透明的本地网关 —— **出网前在本地打码成结构化占位符（图片则物理涂黑），模型回答时毫秒级流式无感还原为原文！**", "L117: - **开发终端全兼容**：Cursor、Claude Code、Codex、Pi、OpenCode、Aider 及任意可配 Base URL 的 CLI / SDK；"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "xiaYuTian11/maskit",
+ "sha": "6f92bb8ce7cf",
+ "source": "readme",
+ "identity": {
+  "one_liner": "为大模型调用提供本地隐私脱敏与流式还原的网关",
+  "review": "运行于本地的反向代理网关，拦截发往大模型的请求，按 21 类内置规则与自定义正则将密钥、连接串、PII 等替换为占位符，图片按字符级物理涂黑，回复以 SSE 流式增量还原占位符为原文。支持 OpenAI/Anthropic/DeepSeek 协议端口映射，接入方式为将客户端 Base URL 指向本地端口；含 Word/PDF/图片文件脱敏工作台、浏览器扩展与可选 ONNX 本地 OCR/NER 引擎。桌面安装包与 Docker 镜像分发，源码运行需 Python 3.13+、Node.js 20+。",
+  "highlights": [
+   "21 类内置脱敏规则 + 自定义敏感词与正则，多轮会话占位符一致性复用",
+   "图片/Word/PDF 的 OCR 字符级物理打码，PDF 敏感页栅格化并清除文本层",
+   "SSE 流式增量还原，保留打字机输出体验",
+   "100% 本地运算，零遥测，免装自签名根证书"
+  ],
+  "use_cases": [
+   "使用 Cursor/Claude Code 等编码助手时防止代码密钥与内网信息出网",
+   "团队通过 Docker 部署共享脱敏网关",
+   "对含敏感信息的截图与文档先本地脱敏再发给大模型"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-enhanced",
+  "license_risk": "viral",
+  "deploy": "desktop",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "隐私/安全",
+   "数据脱敏",
+   "本地代理",
+   "LLM基础设施"
+  ],
+  "domain": "隐私安全/LLM 代理网关",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "anthropic",
+   "deepseek"
+  ],
+  "scenario_tags_v2": []
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "全中文 README",
+   "微信支付/支付宝赞助",
+   "微信/支付宝收款码"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L23: **Maskit 的使命**：在你的开发终端与大模型之间架设一道透明的本地网关 —— **出网前在本地打码成结构化占位符（图片则物理涂黑），模型回答时毫秒级流式无感还原为原文！**",
+   "L117: - **开发终端全兼容**：Cursor、Claude Code、Codex、Pi、OpenCode、Aider 及任意可配 Base URL 的 CLI / SDK；"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

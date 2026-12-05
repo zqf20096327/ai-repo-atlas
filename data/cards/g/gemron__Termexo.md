@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 123 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
+⭐ 123 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**让一个 AI 操作其他编码 agent 的本地工作台**
+**让一个 AI 通过 MCP 操作其他编码 agent 的本地工作台**
 
-基于 Tauri 2 与 Angular 22 的桌面工作台，将 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity 六个编码 agent 运行在真实 PTY 终端中，按 workspace 组织项目。通过本地 MCP 服务器让已连接的 AI 查找终端、发送 prompt、提交并读取回复；提供浮动 HUD 显示运行状态与 token 用量、任务板、原生会话恢复、交接包，以及经自建 relay/局域网/VPN 的手机远程接入。MIT 许可，不含模型订阅。
+基于 Tauri 2 与 Angular 的本地优先桌面工作台，运行于 Windows、macOS 与 Linux。它将 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity 六种 agent 的真实终端集中到一个界面，提供本地 MCP 服务器使接入的 AI 可查找终端、发送提示、提交并读取回复；同时提供工作区组织、原生会话恢复、任务看板、浮动 HUD 状态显示、模型/账户配置管理，以及通过自托管 relay、LAN 或 VPN 从手机重连的远程访问。MIT 许可，无需账号；不包含模型订阅。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地 MCP 服务器让 AI 操作六个编码 agent 的终端（查找/发送/提交/读取回复）
-- 浮动 HUD 显示各终端运行状态、token 用量与待审批提醒
-- 支持恢复原生会话、handoff 交接包与 1–6 网格终端布局
-- 自建 HTTPS relay 或信任局域网/VPN 实现手机重连，会话帧使用 AES-256-GCM
+- 本地 MCP 服务器让 AI 查找终端、发送提示并读取 agent 实际回复
+- 六种 agent 的真实终端并列展示，按项目分组为工作区
+- 浮动 HUD 显示运行中的 agent、token 用量与等待批准提醒
+- 自托管 relay 加 AES-256-GCM 加密帧，支持从手机重连
 
 ## 适用场景
 
-- 多个编码 agent 并行跑任务时统一查看状态、处理审批
-- 让一个 AI 自动查找并向另一个 agent 终端发送指令并读取实际回复
-- 离开工位后用手机查看长任务进度并回复审批
-- 用 workspace 按项目分组管理终端、布局与模型配置
+- 同时运行多个编码 agent，用 AI 代为发送请求和读取回复
+- 通过任务看板和状态提醒跟进 agent 的执行与审批
+- 外出时用手机查看进度、处理批准并发送指令
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L27: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
-> L53: With several AI coding tools running, you spend time sending requests, checking progress, and copying replies betwe
+> L34: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
+> L60: With several AI coding tools running, you spend time sending requests, checking progress, and copying replies betwe
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5dda3116acfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b764dcb545df` · [字段定义](../../DATASET.md)*

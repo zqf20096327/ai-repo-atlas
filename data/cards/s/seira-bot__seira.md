@@ -2,9 +2,9 @@
 
 ⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
 
-**把 20+ AI agent 引擎作为机器人团队运行在单一聊天应用中**
+**把 Claude Code、Codex 等 20+ AI agent 以 bot 团队形式放进一个聊天应用**
 
-开源桌面应用（Windows/Linux/macOS），将本机已安装的 agent 程序（Claude Code、Codex、Gemini 等 30+ 引擎）以机器人形式汇聚到一个聊天界面，复用用户已有的账号与订阅。每个 bot 有独立名称、指令、模型与工作目录，支持群聊、任务移交、审批卡片、定时/事件自动化、MCP 应用连接与 Android 手机配对。架构上由本地 harness 服务器统一管理 agent 进程，也可通过 npm 包或 Docker 镜像部署到服务器自托管。README 声明项目处于早期开发阶段。
+免费开源的桌面应用（Windows/Linux/macOS 安装包），把本机已有的 agent 程序（Claude Code、Codex、Gemini、Cursor、GitHub Copilot 等 30+ 引擎）作为 bot 团队在单一聊天界面运行。每个 bot 有独立名称、指令、模型与文件夹，支持群聊、任务交接、审批卡片、定时自动化、SKILL.md 技能与记忆。架构为 React/Electron 前端加本地 127.0.0.1 harness 服务器，统一各引擎协议为 SSE 事件流并记录 NDJSON。服务器端提供 npm 包与 Docker 镜像，手机端 App 用于远程审批。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 30+ 引擎接入：agent 程序、ACP 协议、API 及任意 OpenAI 兼容端点
-- 审批卡片机制：shell 命令、文件编辑等风险步骤需用户允许或拒绝
-- bot 团队协作：群聊、任务移交、并行分工、SKILL.md 技能文件
-- 多形态分发：Store/安装包/AppImage/Flatpak/npm 服务器/Docker 镜像
+- 一个聊天界面运行 30+ 引擎，可混搭引擎与模型
+- 审批卡片机制：shell 命令、文件编辑等风险步骤需允许或拒绝
+- 本地优先：harness 服务器运行在 127.0.0.1，聊天与密钥留在本机
+- 支持 MCP 服务器接入、无头 CLI 与 CI 脚本调用
 
 ## 适用场景
 
-- 把已有的 Claude Code、Codex 等 agent 订阅整合到一个界面统一管理
-- 通过审批卡片控制 agent 执行风险命令
-- 在手机上查看 bot 进度并远程批准任务
-- 在自有 VPS 上自托管 agent 团队服务器
+- 把已有订阅的 agent 程序组成团队协同干活
+- 手机上远程审批 bot 的风险操作
+- 自托管服务器部署 bot 团队供多人使用
+- 用定时任务或 webhook 自动启动 bot 例程
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Your own team of AI agents in one chat app.
-> L54:  Bots run on the agent programs on your computer: Claude Code, Codex, Gemini, Cursor, GitHub Copilot, and more.
-> L155: Seira has more than 30 engines. Install an agent program and sign in, or add an API key.
+> L8: It runs more than 20 AI agents, such as Claude Code, Codex, and Gemini, as a team of bots in one chat.
+> L56:  Bots run on the agent programs on your computer: Claude Code, Codex, Gemini, Cursor, GitHub Copilot, and more.
+> L190: Seira has more than 30 engines. Install an agent program and sign in, or add an API key.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `33111cd486a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `22e6e49906d2` · [字段定义](../../DATASET.md)*

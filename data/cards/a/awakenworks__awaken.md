@@ -2,9 +2,9 @@
 
 ⭐ 102 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.com) · 组织维护
 
-**给开发者的 Rust AI agent 运行时：会话持久化、多协议接入与工具权限**
+**自托管持久化 AI Agent 平台，可内嵌 Rust SDK 运行**
 
-以 Rust Runtime 为核心的 agent 应用开发框架，包含本地 Console、Agent 发布、持久化 Session 与工具权限控制。通过 Managed Agents、AI SDK、AG-UI、A2A、MCP 等接口连接前端/后端，支持 Native、ACP 或远程 A2A 等执行方式；工具可配置为允许、拒绝或等待人工决策。会话历史在重连或重启后可读取，中断任务按恢复策略续行。运行可执行文件时无需 Node.js；Linux Namespace 执行需要 bwrap。
+自托管的持久化 AI Agent 平台与内嵌 Rust SDK：提供可崩溃恢复的持久 Session、工具调用的人工审批门控、隔离沙箱、不可变 Agent 发布，以及 Managed Agents、AI SDK、AG-UI、A2A、MCP 多协议接口。采用单执行核心两种模式：自托管平台（单二进制/Docker Compose/Kubernetes Helm）或把 awaken-runtime 直接嵌入 Rust 进程而无需独立守护进程。Linux/macOS/Windows 提供签名发布档案与容器镜像，本地启动使用 BYOK 凭据、无需云账户。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 持久化 Session：重连/重启后可读取已提交的历史，中断任务按恢复策略续行
-- 工具权限控制：允许/拒绝/等待人工决策（human-in-the-loop）
-- 多协议接入：Managed Agents、AI SDK、AG-UI、A2A、MCP 接口
-- 支持 Files、MemoryStores、Skills、定时任务、生命周期 webhook 与 Session 预算
+- 持久化 Session 与崩溃恢复，中断工作按恢复策略续跑
+- 工具审批门控：允许/拒绝/等待人工决定后继续
+- 多协议接口：Managed Agents、Vercel AI SDK/AG-UI、MCP、A2A、ACP
+- 单执行核心两种部署：自托管平台或内嵌 awaken-runtime Rust SDK
 
 ## 适用场景
 
-- 在自己的基础设施上构建并托管 AI agent 应用
-- 前端集成 React 聊天界面并保持会话历史
-- 为需要人工审批的工具调用配置权限流程
-- 在 Rust 应用中嵌入 agent 执行能力
+- 在自己的基础设施上运行带审批与沙箱的长时 AI Agent
+- 为 Rust CLI/桌面应用嵌入持久化 Agent 执行核心
+- 搭建需要会话恢复与多人审批的内部 Agent 平台
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Build and run AI agent applications on your own infrastructure.
-> L84: An Agent defines published behavior; an Environment declares execution needs.
-> L86: use Managed Agents; AI SDK and AG-UI connect application UIs; MCP connects tools;
+> L3: **Self-hosted durable AI agent platform & embedded Rust SDK.**
+> L24:  (single binary, Docker Compose, or Kubernetes Helm chart) or embed `awaken-runtime`
+> L31: |**Self-Hosted Platform**|Building an AI product or internal platform in TypeScript, Python, Go, or Rust and wantin
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `965cb2b7e926` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e84d1857d063` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # mlx-node/mlx-node
 
-⭐ 173 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 个人维护
+⭐ 173 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
 
-**从 Node.js 运行 MLX 模型的推理运行时与 CLI**
+**让 Node.js 在 Mac 上本地运行 MLX 模型的引擎与库**
 
-MLX-Node 提供在 Node.js 中运行 MLX 模型的能力，包含语言与多模态推理、HTTP 服务器、模型转换和 GRPO/SFT 训练；公开 API 为 TypeScript，原生层为 Rust/C++，运行时无需 Python。主要面向 Apple Silicon/Metal，Linux NVIDIA GB10 与 Windows ARM64 上提供实验性 CUDA 源码构建。通过 npm 安装 CLI 与 @mlx-node/lm 等包，服务器实现 /v1/responses、/v1/messages、音频转写与合成等端点，支持连续批处理与分页 KV cache。
+mlx-node 是从 Node.js 运行 MLX 模型的原生引擎与 TypeScript 库集合，提供 CLI、HTTP 服务器和十个 @mlx-node 包，覆盖聊天、图像、OCR、语音识别、语音合成、重排序、PII 脱敏与 GRPO/SFT 训练。原生层为 Rust 和 C++，运行时不需要 Python。主目标为 Apple Silicon + Metal；Linux arm64 与 Windows ARM64 的 NVIDIA CUDA 为仅推理预览版。当前版本 0.0.x，API 可能在版本间变更。仓库同页提供基于它的菜单栏应用 Portato。
 
 ## 筛选速览
 
@@ -15,30 +15,32 @@ MLX-Node 提供在 Node.js 中运行 MLX 模型的能力，包含语言与多模
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Node.js/TypeScript API 的 MLX 推理，含流式输出、工具调用与 KV cache 管理
-- 内置 HTTP 服务器，实现 /v1/responses、/v1/messages、rerank 与音频转写/合成端点
-- GRPO 与 SFT 训练器，支持自定义奖励、梯度累积与断点续训
-- 本地编码 agent（mlx agent / mlx launch claude）
+- CLI 提供 download/serve/agent/convert/tts/rerank 等命令，HTTP 服务器支持 OpenAI Responses API 与 Anthropic Messages API
+- 十个 npm 包覆盖聊天、多模态、OCR、ASR、TTS、重排序、PII 脱敏与 GRPO/SFT 训练
+- 支持加载 GGUF 文件与超出内存的大模型（专家权重从 SSD 读取），部分模型支持推测解码
+- 不依赖 Python；macOS 主路径提供预编译 npm 二进制与自更新的 Portato 桌面应用
 
 ## 适用场景
 
-- 在 Node.js 应用中本地运行 LLM、VLM、ASR、TTS 与重排模型
-- 部署兼容 /v1/responses 与 /v1/messages 协议的本地推理服务
-- 在 Apple Silicon 上用 TypeScript 做 GRPO/SFT 微调
+- 在 Mac 上通过 Node.js 或 HTTP 服务本地运行 Qwen、Gemma 等模型
+- 本地跑 OCR、语音识别、语音合成与文档重排序任务
+- 用 GRPO/SFT 在 Apple Silicon 上训练 Qwen3 系列
+- 通过 Portato 在菜单栏进行本地聊天与文件夹内编码代理工作
 
 ## 场景标签
 
-`推理引擎` `语音识别` `语音合成` `微调` · 领域:内容生成
+`语音合成` `语音识别` `OCR` `强化学习` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L8: MLX-Node runs MLX models from Node.js. It includes language and multimodal inference, an HTTP server, model conversi
-> L10: The main target is Apple Silicon with Metal. CUDA source builds are available for Linux on NVIDIA DGX Spark and Win
+> L13:  Run MLX models from Node.js: a CLI, an HTTP server and TypeScript packages on one native engine.
+> L15: The public APIs are TypeScript. The native layer is Rust and C++ on top of MLX, and nothing needs Python at runtime
+> L77: `mlx serve` starts the same server. It speaks the OpenAI Responses API (`POST /v1/responses`) and the Anthropic Mes
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `99cc5f803722` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a3fc7cf45f0b` · [字段定义](../../DATASET.md)*

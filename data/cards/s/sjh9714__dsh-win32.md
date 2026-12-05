@@ -2,9 +2,9 @@
 
 ⭐ 172 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sjh9714/dsh-win32) · [官网](https://www.npmjs.com/package/dsh-win32) · 个人维护 · 中文 README
 
-**在原生 Windows 上诊断与修复 DeepSeek Harness 环境的 CLI**
+**在原生 Windows 上检测并修复 DeepSeek Harness 的 CLI**
 
-一个独立 npm CLI（dsh-win32），用于检查并修复 DeepSeek Harness（DSH）在原生 Windows 上的运行环境：校验官方持久 PowerShell 与 Workspace Write 包、检测已知损坏的 koffi 运行时并修复、创建桌面快捷方式。提供 setup/verify/doctor/fix/preflight 子命令，verify 在隔离临时环境中对已安装的 DSH 依赖树做无模型、无 API key 的实机验收。不安装 Git/PowerShell/WSL/DSH 本体，要求原生 Windows 与受支持 Node 版本（Node 23 不支持）。
+面向原生 Windows 环境的 DeepSeek Harness（DSH）诊断与修复命令行工具：检查官方 PowerShell 7 与 koffi 组件栈、修复已知损坏的 koffi 绑定、创建桌面快捷方式，并在隔离沙箱中对已安装的 DSH 栈做无模型、无 API key 的验收探测（PTY 持久性、Workspace Write、Windows ACL 限制）。另提供 doctor/preflight 只读检查与升级前兼容性预判。通过 npx 分发，不支持 Node 23。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- setup/doctor/fix/verify/preflight 五个子命令的诊断-修复-验收流程
-- verify 为无模型、无 API key 的组件链实机验收，输出 JSON 可选
-- 仅修复已知损坏的 koffi 运行时版本，修复后重新验证加载
-- preflight 支持跨平台只读检查目标 DSH 版本的插件/Node/Windows 兼容性
+- setup/doctor/verify/fix/preflight 六类子命令，含 JSON 输出与退出码约定
+- 隔离验收探测：无模型调用、无 API key、不留用户配置改动
+- 只修复可证明损坏的 koffi 绑定，不改动官方 profile 与 preset
+- CI 在真实 Windows 上对 npm 与严格 pnpm 布局做每周上游跟踪验收
 
 ## 适用场景
 
-- DSH 在 Windows 上无法启动或检查失败时按流程排查
-- 升级 DSH 版本前预检插件与 Node 兼容性
-- 对已安装的 DSH Windows 组件链做无密钥验收
+- DSH 在 Windows 上无法启动或检查失败时按排错流程定位问题
+- 升级 DSH 前预判插件与 Node 版本兼容性
+- 验证已安装 DSH 栈的沙箱与终端组件是否真实可用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: Current DeepSeek Harness already includes persistent PowerShell and a Windows ACL sandbox. dsh-win32 checks that of
-> L72: `verify` is a model- and API-key-free acceptance run against an **already installed** `@deepseek-ai/dsh` dependency
-> L93: The repository CI installs `@deepseek-ai/dsh@latest` from scratch and runs this acceptance on real Windows. Pushes,
+> L9: **Fix and live-verify DeepSeek Harness on native Windows. Official PowerShell. Workspace Write. No WSL.**
+> L17: Current DeepSeek Harness already includes persistent PowerShell and a Windows ACL sandbox. `dsh-win32` checks that 
+> L43: |`npx dsh-win32 doctor [--json]`|Read-only|Win · macOS · Linux|Verifies published Windows package contract & local 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `38922c0702af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fd0a6632ec5d` · [字段定义](../../DATASET.md)*

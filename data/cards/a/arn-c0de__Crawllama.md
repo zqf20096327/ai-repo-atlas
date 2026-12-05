@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/arn-c0de/Crawllama) · 个人维护
 
-**本地 AI 研究代理：结合 Ollama、网络搜索与 RAG 回答问题**
+**本地运行的 AI 研究代理：结合 Ollama 推理、网络搜索与 RAG 回答问题**
 
-以 Python 实现的本地研究代理，通过多步工作流（Router→Search→Analyze→Follow-Up→Synthesize→Critique）结合网络搜索与 RAG 回答问题；默认依赖本地 Ollama 后端运行模型，可选接入云 LLM API。功能覆盖多跳推理、按查询复杂度自适应选择代理、OSINT 模块（邮箱/电话/IP 情报、12 个平台社交分析）、FastAPI REST API（40+ 端点）、插件系统与 TTL 缓存。需 Python 3.11+，安装后含虚拟环境约需 1.2–1.5 GB 磁盘空间。
+CrawlLama 是一个本地优先的 AI 研究代理：默认通过 Ollama 在本地运行 LLM 推理（可选 OpenAI/Anthropic/Groq 云端后端），配合 ddgs/Brave/Serper 多源网络搜索与内嵌 ChromaDB RAG，查询经自适应复杂度路由（LOW/MID/HIGH）与 LangGraph 多跳推理后给出答案。附带 OSINT 套件（邮箱/电话/IP/域名/社交平台）、Tor 匿名模式、SSRF 加固抓取器、FastAPI REST 服务器（API key、RBAC、CSRF、审计日志）及健康监控与模型评测面板。以 Python/uv 从源码安装，面向需要本地化研究与 OSINT 查询的用户。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 LangGraph 的多跳推理与按复杂度自适应的代理选择
-- OSINT 模块：邮箱/电话/IP 情报与 12 个平台社交分析
-- FastAPI REST API 提供 40+ 端点，支持插件动态加载
-- 多源搜索（DuckDuckGo、Brave、Serper）与混合检索 RAG
+- 本地 Ollama 推理 + 可选 OpenAI/Anthropic/Groq 云后端切换
+- 多源网络搜索（ddgs/Brave/Serper）与内嵌 ChromaDB 混合检索 RAG
+- OSINT 套件覆盖邮箱、电话、IP、域名、12 平台社交情报
+- Tor 模式（fail-closed 电路校验）与 FastAPI 服务器的 RBAC/CSRF/审计日志
 
 ## 适用场景
 
-- 本地运行一个结合网络搜索与知识库的问答研究代理
-- 对邮箱、电话、IP、社交账号做 OSINT 情报收集
-- 通过 REST API 将问答代理集成到其他系统
+- 离线环境下让本地模型结合网络检索回答多跳问题
+- 对邮箱、电话、IP、域名等做 OSINT 情报查询
+- 通过 REST API 将研究代理集成到自有工作流
+- 在隐私敏感场景下经 Tor 匿名执行外发查询
 
 ## 场景标签
 
-`网页抓取` `RAG` · 领域:效率与自动化
+`网页抓取` `RAG` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L14: **AI Research Agent with OSINT and Multi-Hop Reasoning**
-> L22: A locally-capable AI research agent with advanced intelligence features (local processing requires a local LLM back
-> L36: - **Multi-hop reasoning** – LangGraph-based agent with a multi-step workflow (Router → Search → Analyze → Follow-Up
+> L12: **Local-first AI research agent combining Adaptive Multi-Hop Reasoning, OSINT intelligence, ChromaDB RAG, Tor mode,
+> L20: CrawlLama runs LLM inference locally via **Ollama** by default (with optional **OpenAI**, **Anthropic**, and **Groq
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `531b27a3261d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1dd234c4e70f` · [字段定义](../../DATASET.md)*

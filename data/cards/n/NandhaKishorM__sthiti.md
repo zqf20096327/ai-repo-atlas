@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
 
-**给研究者的持续学习实验框架：冻结模型在使用中被逐条校验地学习**
+**不改权重、在使���中持续学习的模型训练方法**
 
-实现一种免梯度下降的持续学习方法：冻结语言模型答题时读取第 46 层隐状态，用三个闭式线性探针判断对错、模型选择与主题，构造按主题门控的"课程"写入前向过程，仅当在 2,400 道保留题上修复数明显多于破坏数时保留。仓库含方法文档、代码、全部运行日志与失败记录，只适用于多选题场景，基准分数（GPQA Diamond/MMLU-Pro/HLE）在实验前后基本不变。附 pytest 测试与单卡 B200 约 45 分钟的复现命令。
+Sthiti 是一个以代码与实验记录形式发布的训练方法项目：在不修改任何权重的前提下训练冻结模型，通过闭式线性探针读取隐状态并生成可检验、可删除的 lesson；另有 Imprint 组件以三次前向传播存储新事实。附带逐轮实验记录、未成功尝试的记录与复现脚本。面向机器学习与 AI 安全研究者，运行需 torch/transformers，主实验需一块 B200 GPU，测试可无 GPU 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 闭式线性探针（正则化线性判别）读取隐状态，无需梯度下降
-- 每条课程单独存储，可单独测试或移除
-- 保留课程需通过固定−破坏统计检验与跨主题无害检验
-- 保留全部运行日志与未奏效方法的记录
+- 不改权重的持续学习：lesson 写入前向计算，可逐条保留、测试或移除
+- 每条 lesson 须在 2,400 道未见题上满足 fixed − broken ≥ 2·√(fixed + broken) 才被保留
+- Imprint 组件以三次前向传播存储新事实，支持逐事实删除
+- 含 Imprint 与 LoRA 的对比实验数据及未成功方法的记录
 
 ## 适用场景
 
-- 复现论文中的持续学习实验结果
-- 研究推理时干预与模型内部状态探针
-- 在多选题任务上验证带校验的在线学习流程
+- 复现冻结模型在不改权重下持续学习的实验
+- 在科研中比较 lesson、Imprint 与 LoRA/微调的效果
+- 研究带逐项检验的模型自更新安全机制
 
 ## 场景标签
 
-`科研工具` `模型评测` · 领域:评测与运维
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L36:  One lesson inside the model: the question passes through the frozen model; the state after each option at layer 46
-> L113:  pip install -e . # numpy, torch, transformers, datasets
-> L115:  python -m sthiti.run # the run behind the table above: one B200, about 45 minutes
+> L16: **In short.** Sthiti is a training method beyond fine-tuning: it trains a frozen model without changing a single
+> L164:  pip install -e . # numpy, torch, transformers, datasets
+> L166:  python -m sthiti.run # the run behind the table above: one B200, about 45 minutes
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `5347d2b3a33f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `42610c35caf5` · [字段定义](../../DATASET.md)*

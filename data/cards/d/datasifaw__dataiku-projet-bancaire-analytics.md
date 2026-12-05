@@ -2,9 +2,9 @@
 
 ⭐ 104 · 推送 2026-11-30 · [GitHub](https://github.com/datasifaw/dataiku-projet-bancaire-analytics) · 个人维护
 
-**基于 Dataiku 的银行数据分析项目文档**
+**银行数据分析项目文档：Dataiku 上的数据准备与机器学习流程**
 
-README 仅包含项目标题与改进说明：一个使用 Dataiku 平台进行银行数据分析的项目，描述提及数据准备、机器学习、客户评分与自动化流水线等环节，提供项目文档与版本（Version_1）记录。可见内容以文档说明为主，未给出安装步骤、运行方式或使用对象等具体信息。
+这是一个 Dataiku 银行数据分析项目的文档仓库，README 为法语，内容为项目文档记录与版本演进说明（当前 Version_3）。仓库主题标签显示覆盖数据分析、数据工程、数据科学与数据可视化。README 本身仅含项目名称与文档改进说明，未提供安装步骤、运行方法或技术细节，具体内容需查看仓库其余文件。
 
 ## 筛选速览
 
@@ -20,23 +20,23 @@ README 仅包含项目标题与改进说明：一个使用 Dataiku 平台进行�
 
 ## 能力要点
 
-- 使用 Dataiku 平台开展银行数据分析
-- 涉及数据准备、机器学习、客户评分与自动化流水线
-- 提供项目文档与版本演进记录
+- 基于 Dataiku 平台的银行分析项目文档
+- 主题标签覆盖数据准备、机器学习、客户评分与自动化流水线
+- 文档处于迭代维护中（Version_3）
 
 ## 适用场景
 
-- 作为 Dataiku 银行业务分析项目的参考文档
-- 了解数据准备到客户评分的流水线结构
+- 参考 Dataiku 银行业分析项目的结构做学习
+- 作为数据科学作品集项目展示的参考
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `教程课程` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Documentation du projet bancaire Dataiku
-> L11: Dataiku pour l'analyse bancaire
+> L3: Documentation du projet bancaire Dataiku
+> L7: Dataiku pour l'analyse bancaire
 
 ## 星数曲线
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `ecbbe94becb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `e4b0b12949a0` · [字段定义](../../DATASET.md)*

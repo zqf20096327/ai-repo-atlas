@@ -2,9 +2,9 @@
 
 ⭐ 151 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/epam/ai-dial) · [官网](https://docs.dialx.ai/) · 组织维护
 
-**EPAM 开源企业级 AI 平台 DIAL 的官方文档站**
+**EPAM 开源企业级 AI 平台 DIAL 的官方文档仓库**
 
-本仓库是 DIAL 平台文档（docs.dialx.ai）的源码，用 Docusaurus 构建，附带示例应用与适配器教程成品。DIAL 本体由多个仓库组成：核心组件 DIAL Core 提供 OpenAI 兼容的统一 API 网关，统一管理访问控制、用量与成本限制及可观测性；配套 DIAL Chat 网页端、DIAL Admin 管理控制台、各家模型适配器、SDK 与评测、RAG 应用等组件。可通过 Docker 本地运行整套平台或使用托管版，无需 API key 的样例内置小型开源模型。
+本仓库是 DIAL 平台文档（docs.dialx.ai）的源码，用 Docusaurus 构建，并含示例应用与适配器教程成品。DIAL 本体由多个仓库组成：核心组件 DIAL Core 是 API 网关，提供 OpenAI 兼容的 Unified API，统一管理访问控制、成本限额与可观测性；外围包括面向终端用户的 DIAL Chat、管理控制台 DIAL Admin、各模型供应商的适配器、Python/TypeScript SDK、RAG 应用、拦截器与分析组件。本地体验可经 Docker samples 运行，无需 API key；生产部署提供 Helm charts。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- DIAL Core 提供 OpenAI 兼容统一 API，集中管理访问控制、成本限制与可观测性
-- 提供 Azure OpenAI、AWS Bedrock、Vertex AI、Anthropic 等模型适配器
-- Docker 本地样例内置小型开源模型，无需 API key 与云账号
-- 配套 Python/TypeScript SDK、Helm 部署图表与 Terraform Provider
+- DIAL Core 暴露单一 OpenAI 兼容 Unified API，接入任意供应商的模型与嵌入模型
+- 按供应商提供模型适配器（OpenAI/Bedrock/Vertex AI/Anthropic）
+- 提供 Python 与 TypeScript SDK、RAG 评测库及拦截器框架
+- Helm charts 支持 Kubernetes 部署，含 AWS/Azure/GCP 示例
 
 ## 适用场景
 
-- 为企业统一接入多家模型供应商并集中管理权限与成本
-- 在组织内部署带管理面板与聊天界面的 AI 平台
-- 在统一 API 之上构建应用、agent 与 RAG 问答
+- 企业内统一接入多家模型供应商并集中管理访问控制与成本
+- 为组织部署自托管的聊天与 agent 平台
+- 基于 DIAL SDK 构建应用、agent 或自定义适配器
+- 本地用 Docker 起一套含小型开源模型的完整环境做开发调试
 
 ## 场景标签
 
-`教程课程` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: **DIAL** (Deterministic Integrator of Applications and Language Models) is an open-source, enterprise-grade AI plat
 > L61: |DIAL Core|The central and only required component. An API gateway that exposes the Unified API to models, applicat
+> L110: |DIAL Helm|Helm charts to deploy DIAL to Kubernetes, with examples for AWS, Azure, and GCP. Stable DIAL releases a
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `b3562470865a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bc3132ce47f3` · [字段定义](../../DATASET.md)*

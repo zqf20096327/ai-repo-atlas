@@ -2,9 +2,9 @@
 
 ⭐ 119 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
 
-**为 AI 编码代理接入 SonarQube 质量检测的插件集合**
+**让 AI 编码代理接入 SonarQube 代码质量检查的插件集合**
 
-SonarSource 官方发布的 SonarQube 代理集成插件，帮助 Claude Code、Copilot CLI、Codex、Cursor、Antigravity、Devin 等编码代理连接 SonarQube CLI 与 MCP Server，用于检测问题、查看测试覆盖率与重复度、获取依赖风险、检查质量门禁，以及在代理循环内运行 secrets 扫描与 Vortex 分析（按账号权益）。每个代理有对应插件包与安装命令，并提供 sonar-integrate、sonar-fix-issue、sonar-quality-gate 等斜杠技能。需要已有 SonarQube 账号（Cloud/Server/Community Build）、SonarQube CLI 与容器运行时。许可证为 SSAL-1.0。
+由 SonarSource 维护的 SonarQube agent 插件，帮助 Claude Code、Copilot CLI、Codex、Cursor、Antigravity、Devin、Kiro、OpenCode、Pi 等 AI 编码代理连接 SonarQube CLI 与 MCP Server，执行问题检测、质量门检查、测试覆盖率与重复度查询、依赖风险获取和密钥扫描；部分场景支持 Vortex 分析在每次编辑后自动运行。各 agent 均有对应的插件安装方式与 sonar integrate 命令，需先完成 sonar auth login。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ SonarSource 官方发布的 SonarQube 代理集成插件，帮助 Claude Code、
 
 ## 能力要点
 
-- 支持 9 种代理客户端的插件安装（Claude Code/Copilot CLI/Codex/Cursor/Antigravity/Factory Droid/Devin/Kiro/OpenCode/Pi）
-- 通过 SonarQube MCP Server 提供 issue 检测、覆盖率、重复度、依赖风险等查询
-- 在代理循环内安装 secrets 扫描与 Vortex 分析 hooks（部分客户端支持）
-- 提供 sonarqube-reviewer 代理将质量门禁、问题、依赖风险等组合为单次 PR/diff 审查（Claude Code/Copilot CLI/Cursor）
+- 为 9 种 AI 编码代理提供插件包与 sonar integrate 一键接线
+- 通过 MCP Server 与 CLI 提供问题检测、覆盖率、重复度、依赖风险查询
+- 提供 /sonarqube:sonar-* 技能集（onboard、fix-issue、quality-gate 等）
+- 支持的 agent 上可启用密钥扫描与 Vortex 分析钩子
 
 ## 适用场景
 
-- 让编码代理在提交前检查质量门禁与漏洞
-- 在代理会话中用自然语言查询项目的 SonarQube 问题
-- 代理每次编辑后自动运行代码分析
+- 在 agent 编码循环中自动执行 SonarQube 质量门与密钥扫描
+- 用自然语言让代理查询开放问题、覆盖率或修复指定 issue
+- 对 PR/diff 做一次性的质量、依赖与重复度综合审查
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `网络安全` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5: SonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vu
 > L11: The Plugin helps agents connect to SonarQube CLI and SonarQube MCP Server for issue detection, checking project met
-> L13: How to use: Run `/sonarqube:sonar-integrate` after installation to walk through setup — CLI installation, authentic
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ba79f57b51db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d88927db37b7` · [字段定义](../../DATASET.md)*

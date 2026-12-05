@@ -2,9 +2,9 @@
 
 ⭐ 142 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alamops/agetor) · [官网](https://agetor.dev) · 个人维护
 
-**为并行运行 Claude Code 等 CLI 编码 agent 提供看板编排**
+**本地铁看板：并行运行多个 CLI 编码代理并用 git worktree 隔离**
 
-本地优先的看板应用，把用户已有的编码 agent CLI 纳入统一控制面：每张任务卡对应一个 prompt、仓库与 harness，运行时自动创建隔离的 git worktree 并在 tmux 中启动 agent 原生 CLI，输出以结构化组件流式展示。支持 8 种 harness 的多账号堆叠与配额耗尽自动切换，可把多个 Agent 编排为 Pipeline 图。基于 Bun 构建，桌面应用自带更新与原生通知；不含云端中继与遥测。部分 harness 标注为 experimental。
+本地优先的桌面看板应用，把编码代理任务组织为卡片，覆盖 Backlog→Running→Blocked→Review 流转。按下 Run 时为每个任务创建独立 git worktree（独立分支），在其中启动用户已安装的代理 CLI（Claude Code、Codex、Cursor、Gemini CLI、fx、Antigravity、GitHub Copilot、OpenCode 共 8 种），并将结构化会话流式显示在侧栏。支持把多个 Agent 串成 Pipeline 图、双账号 failover（Stacks）、用量面板与 GitHub/GitLab/Bitbucket 集成。不含云中继、遥测与账号系统；六个非默认 harness 标注为 experimental。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每任务独立 git worktree，支持同仓库多 agent 并行
-- 8 种 harness（Claude Code/Codex/Cursor 等）同板运行，运行时发现各 CLI 可用模型
-- 多账号堆叠：配额耗尽时同会话续接到备用账号
-- Pipeline 将 Agent 串成可复用图（分支/扇出/循环）
+- 每任务独立 git worktree（分支 agetor/<id>-<slug>）避免并行冲突
+- 8 种 harness 接入，保留各 CLI 原有登录、skills、MCP 与配置
+- 同款 harness 多账号 Stack，配额耗尽自动切换并延续会话
+- Pipeline 画布将 Agent 链为 Plan→Implement→Review 类图结构
 
 ## 适用场景
 
-- 在一张看板上并行推进多个仓库的编码任务
-- 为同一 harness 配置多个账号并在限流时自动续跑
-- 把 Plan→Implement→Review 流程固化为 Pipeline
+- 同时用多个编码代理在同一仓库并行开发互不干扰
+- 用看板统一查看、回复与审查多个代理会话的产出
+- 多账号场景下代理配额耗尽时自动切到备用账号继续任务
+- 通过 issue 评论发起任务并用 PR 流程交付代理工作
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **The harness orchestrator.**
 > L6: A local-first kanban for running Claude Code, Codex, Cursor, Gemini CLI, fx, Antigravity, GitHub Copilot and OpenCod
+> L20: Coding agents are good enough now that the limiting factor is you: one terminal, one conversation, one branch at a 
 > L62: A **harness** is the agent CLI Agetor drives. Agetor launches the real binary on your `PATH` with your existing log
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `e4b1e85f735d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1f6fceef2e77` · [字段定义](../../DATASET.md)*

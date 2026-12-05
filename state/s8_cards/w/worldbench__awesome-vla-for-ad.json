@@ -1,1 +1,77 @@
-{"fn": "worldbench/awesome-vla-for-ad", "sha": "36587de3225d", "source": "readme", "identity": {"one_liner": "面向自动驾驶研究者的 VLA 模型综述与论文清单", "review": "一份自动驾驶领域 Vision-Language-Action（VLA）模型综述配套的 awesome 清单，将方法组织为端到端 VLA 与双系统 VLA 两大范式，并按时间顺序分类收录 Vision-Action（动作模型、感知-动作模型、图像世界模型）等方向的论文条目，每条附论文出处、发表会议与代码/主页链接。提供 arXiv 论文、项目主页与 HuggingFace 排行榜，附 BibTeX 引用条目并接受社区 PR 补充。", "highlights": ["按两大范式（End-to-End / Dual-System VLA）组织方法谱系", "分三类时间序列收录论文：动作模型、感知-动作模型、图像世界模型", "提供 arXiv 综述、项目页与 HuggingFace Leaderboard 入口", "含两篇综述的 BibTeX 引用并开放社区贡献"], "use_cases": ["调研自动驾驶 VLA / 端到端驾驶模型的研究进展", "为自动驾驶规划模型寻找基线方法与开源代码入口", "综述写作时查找按范式与年份组织的相关工作"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "permissive", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": "research"}, "eval": {"target_user": "科研", "paper_url": "arXiv:2512.16760", "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["awesome清单", "自动驾驶", "VLA", "综述/论文集"], "domain": "自动驾驶/科研知识聚合", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "team", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L10: This survey reviews **vision-action (VA)** models and **vision-language-action (VLA)** models for autonomous driving. We", "L17: For more details, kindly refer to our :books: Paper, :globe_with_meridians: Project Page, and :hugs: HuggingFace Leaderb"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "worldbench/awesome-vla-for-ad",
+ "sha": "36587de3225d",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向自动驾驶研究者的 VLA 模型综述与论文清单",
+  "review": "一份自动驾驶领域 Vision-Language-Action（VLA）模型综述配套的 awesome 清单，将方法组织为端到端 VLA 与双系统 VLA 两大范式，并按时间顺序分类收录 Vision-Action（动作模型、感知-动作模型、图像世界模型）等方向的论文条目，每条附论文出处、发表会议与代码/主页链接。提供 arXiv 论文、项目主页与 HuggingFace 排行榜，附 BibTeX 引用条目并接受社区 PR 补充。",
+  "highlights": [
+   "按两大范式（End-to-End / Dual-System VLA）组织方法谱系",
+   "分三类时间序列收录论文：动作模型、感知-动作模型、图像世界模型",
+   "提供 arXiv 综述、项目页与 HuggingFace Leaderboard 入口",
+   "含两篇综述的 BibTeX 引用并开放社区贡献"
+  ],
+  "use_cases": [
+   "调研自动驾驶 VLA / 端到端驾驶模型的研究进展",
+   "为自动驾驶规划模型寻找基线方法与开源代码入口",
+   "综述写作时查找按范式与年份组织的相关工作"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "research"
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": "arXiv:2512.16760",
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "awesome清单",
+   "自动驾驶",
+   "VLA",
+   "综述/论文集"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "curated-list",
+   "research-tools"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "team",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L10: This survey reviews **vision-action (VA)** models and **vision-language-action (VLA)** models for autonomous driving. We",
+   "L17: For more details, kindly refer to our :books: Paper, :globe_with_meridians: Project Page, and :hugs: HuggingFace Leaderb"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

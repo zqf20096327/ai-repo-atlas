@@ -2,9 +2,9 @@
 
 ⭐ 220 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/autohandai/code-cli) · [官网](https://www.autohand.ai/code/) · 组织维护
 
-**终端原生 AI 编码 agent：读代码、规划、编辑、测试并自动化工程任务**
+**终端原生 AI 编码 agent：读代码库、规划并执行修改**
 
-终端中运行的 AI 编码 agent：读取项目上下文、规划变更、编辑文件、执行 shell 命令，并在高风险操作前请求确认。提供交互式 REPL（文件提及、斜杠命令、技能、权限控制、会话历史）与面向 CI/CD 的命令模式（JSON 流输出）。支持 15+ 模型提供商及本地模型，可从 Claude Code 导入设置、技能与会话；附带 VS Code 扩展、Zed/ACP 集成与多语言 Agent SDK。要求 Node.js 22+，跨 macOS/Linux/Windows。安装器会替换 PATH 上的 agent 命令，并附带 ahtraces 与 Computer Use 组件。
+运行在终端中的 AI 编码 agent，读取项目上下文、规划变更、编辑文件、运行 shell 命令与测试，风险操作前请求确认。提供交互式 REPL（文件提及、斜杠命令、技能包、权限模式）、非交互命令模式与 JSON 流式输出，支持 Git 自动提交、会话恢复，可导入 Claude Code 的设置、技能与记忆。通过 15+ 模型提供商或自有 API key 使用，附带 VS Code 扩展、Zed/JetBrains ACP 集成与多语言 Agent SDK。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 终端 REPL 与非交互命令模式，支持 stream-json 事件输出
-- 15+ 模型提供商接入，含 Ollama/llama.cpp/MLX 本地模型
-- plan/edit/YOLO/auto 模式切换与 --dry-run 预览
-- autohand import claude 导入 Claude Code 的设置、技能与记忆
+- 支持 15+ 提供商及本地 Ollama/llama.cpp/MLX，可用自有 key
+- 编辑前规划模式，风险操作前请求批准
+- `autohand import claude` 导入 Claude Code 设置、技能与记忆
+- 交互 REPL 与命令模式（`--prompt`）含 JSON Lines 事件流输出
 
 ## 适用场景
 
-- 在终端用自然语言让 agent 完成代码修改与测试补充
-- 在 CI/CD 脚本中用 --prompt 跑单条自动化编码任务
-- 从 Claude Code 迁移已有配置与技能继续使用
-- 通过 VS Code/Zed/JetBrains 的集成在编辑器内调用 agent
+- 在终端里用自然语言让 agent 修改和测试代码
+- 在 CI/CD 中以命令模式自动化重复工程任务
+- 从 Claude Code 迁移已有配置继续使用
+- 通过 SDK 把 agent 能力嵌入自己的工具或编辑器
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `74030a1f85e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5edf7091d7ce` · [字段定义](../../DATASET.md)*

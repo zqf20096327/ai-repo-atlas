@@ -2,9 +2,9 @@
 
 ⭐ 165 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Scottcjn/ram-coffers) · [官网](https://rustchain.org) · 个人维护
 
-**面向自托管推理的 NUMA 内存分库路由：在二手 POWER8 上跑 LLM**
+**在旧 POWER8 服务器上做 NUMA 权重分库的本地 LLM 推理优化**
 
-RAM Coffers 是一套针对 llama.cpp/GGML 推理路径的 NUMA 感知内存路由架构：将模型权重按领域分区到多个 RAM bank（coffer），查询经嵌入与余弦相似度选择目标 coffer，再做非双射剪枝与 PowerPC DCBT 缓存预取，宣称在 IBM POWER8 S824 上达到 147 tokens/sec。代码为 C 头文件与 Flash Attention 补丁，需在 POWER8 上用 cmake 编译；非 POWER8/单 NUMA 系统行为见 FALLBACK_BEHAVIOR.md。项目同时与 RustChain 'Proof of Physical AI' 挖矿生态绑定。
+一个面向 LLM 推理的成本优化项目：将模型权重按领域分片存放在 NUMA 内存库中，通过嵌入余弦相似度路由选择库，配合路径剪枝与缓存预取，在 CPU-only 的 IBM POWER8 上运行推理。README 自报 147 t/s（8.8x 原版 llama.cpp），并明确注明结果为作者单机自报、无原始日志、未获第三方独立复现。以 C 头文件形式提供构建说明，同一机器还参与 RustChain 硬件证明生态赚取代币。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ RAM Coffers 是一套针对 llama.cpp/GGML 推理路径的 NUMA 感知内存路�
 
 ## 能力要点
 
-- NUMA 权重分库 + 余弦相似度共振路由（O(1) 知识检索路径）
-- vcipher 硬件 AES 指令复用为注意力坍缩算子（4 种运行模式）
-- GGUF 模型跨 NUMA 节点 mmap 分片
-- 提供 6 篇 Zenodo DOI 论文与 BENCHMARK.md 复现说明
+- NUMA 分布式权重分库 + 嵌入相似度路由选择内存库
+- 自报 POWER8 上 pp128 147.54 t/s（8.8x 原版 llama.cpp，未独立复现）
+- CPU-only 推理，无云 API 依赖，支持 x86_64/ARM64/Apple Silicon 回退路径
+- 提供 BENCHMARK.md 复现命令与单机拓扑自采集指引
 
 ## 适用场景
 
-- 在无 GPU 的二手企业级 POWER8 服务器上自托管 LLM 推理
-- 研究 NUMA 拓扑与缓存预取对推理吞吐的影响
-- 复现/审计其基准数据（BENCHMARK.md 提供命令）
+- 在翻新 POWER8 等多 NUMA 企业服务器上本地运行 LLM 推理
+- 复现或验证其 POWER8 基准数字并自行采集拓扑数据
+- 在无 GPU、无云 API 条件下做边缘推理部署
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ RAM Coffers 是一套针对 llama.cpp/GGML 推理路径的 NUMA 感知内存路�
 ## 证据(README 行号)
 
 > L3: RAM Coffers is LLM infrastructure for inference cost reduction: a NUMA-aware conditional memory architecture that ro
-> L36: This work introduces **RAM Coffers**, a NUMA-aware conditional memory architecture for efficient Large Language Mod
-> L141: **Running on non-POWER8 or single-NUMA systems?** See FALLBACK_BEHAVIOR.md for details on what works, what doesn't
+> L16: Source of everything below: BENCHMARK.md, `benchmarks/BENCHMARK_REPORT.md` and `QUICK_START.md`. These are the auth
+> L22: |Build flags|`cmake .. -DCMAKE_BUILD_TYPE=Release -DGGML_OPENMP=ON -DCMAKE_C_FLAGS="-mcpu=power8 -mvsx -maltivec -O
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `08908823bdb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `57a245f87eda` · [字段定义](../../DATASET.md)*

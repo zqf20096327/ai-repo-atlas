@@ -1,10 +1,10 @@
 # zmyybc/AlphaNet
 
-⭐ 122 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/zmyybc/AlphaNet) · 个人维护
+⭐ 122 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/zmyybc/AlphaNet) · 组织维护
 
-**局域标架等变机器学习原子间势，用于原子体系模拟**
+**面向原子体系模拟的等变局域坐标架机器学习势模型**
 
-面向计算材料与催化模拟研究者的神经网络原子间势模型：通过构建等变局域标架与可学习标架变换利用原子环境几何结构，以矩阵_product_state_缩并实现多体消息传递，预测能量、力与应力。基于 PyTorch Lightning 提供训练、checkpoint 转换与评估三套命令行工具，另有 JAX 实现与 ASE calculator，支持 torch→JAX checkpoint 转换、ZBL 势叠加及 LAMMPS 集成分支（triton 加速版）。提供 MPtrj/OMAT24/MATPES/AQCAT25 等预训练模型。限制：训练需开启梯度裁剪并将 weight decay 设为 0，LAMMPS 分支持续合并中，损失权重需按数据能量涨落手动调整。
+基于局域坐标架的等变神经网络原子间势，通过等变局域坐标架与可学习坐标架变换利用原子环境的局域几何结构，并以矩阵积态收缩实现多体消息传递。基于 PyTorch Lightning 提供 alpha-train/alpha-conv/alpha-eval 命令行训练、转换与评估流程，另提供 JAX 实现与 torch→flax→haiku 检查点转换脚本、ASE calculator、deepmd/extxyz 数据集转换脚本，以及覆盖材料与催化场景的多个预训练模型。在 LAMMPS 中使用需切换到 lammps 分支。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 等变局域标架与可学习标架变换的多体消息传递模型
-- 训练/转换/评估三套命令行工具，基于 PyTorch Lightning
-- JAX 实现与 ASE calculator，torch→JAX checkpoint 转换，作者实测 2.5-3 倍加速
-- 提供材料与催化领域的多个预训练模型及 LAMMPS 分支
+- 基于 PyTorch Lightning 的命令行训练/评估/检查点转换流程（alpha-train 等）
+- 提供 JAX 版实现与 torch→flax→haiku 检查点转换脚本
+- 发布多个预训练模型（MPtrj/OMAT24/MATPES-r2scan/AQCAT25 等）
+- 提供 ASE calculator 并支持 ZBL 势与非周期边界条件
 
 ## 适用场景
 
-- 为分子动力学模拟训练机器学习力场
-- 直接使用预训练通用势预测材料或催化体系的能量、力与应力
-- 通过 ASE calculator 接入现有原子模拟工作流
+- 训练用于材料能量/力/应力预测的机器学习势
+- 在 LAMMPS 分支中部署机器学习势做原子模拟
+- 使用预训练模型对材料表面吸附与催化反应体系做推理
+- 将自训练的 torch 检查点转换为 JAX 版以加速推理
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: We present **AlphaNet**, a local frame-based equivariant model designed to tackle the challenges of achieving both a
-> L192:  The output (energy forces stress) difference from torch model would below 0.001. I ran speed tests on a 4090 GPU,
+> L120: Our code is based on pytorch-lightning, and in this version we provide command line interaction, which makes Alpha
+> L216: - AlphaNet-MPtrj-v1: A model trained on the MpTrj dataset.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `22dad08416fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `681b88baf32b` · [字段定义](../../DATASET.md)*

@@ -1,1 +1,85 @@
-{"fn": "useagenthq/useagent", "sha": "5b56c9d253b1", "source": "readme", "identity": {"one_liner": "自托管的编码 agent 云工作区：给 Claude Code 等隔离沙箱", "review": "为 Claude Code、Codex、OpenCode、Pi 四个编码 agent 提供隔离 Linux 沙箱的工作区平台：每个线程配备带终端与浏览器的独立计算机，运行过程可见、可接管，产出 pull request 与文件。支持 Slack/邮件/API/定时任务入口、审批门控、技能导入与 wiki 上下文；密钥留在控制平面不进入沙箱。以 AGPL-3.0 开源，可用托管版或 Docker Compose / 源码自托管，声明为 alpha 软件。", "highlights": ["四个 agent 共用一套线程、文件与记忆格式，可互换引擎", "审批门控：风险步骤等待一次性授权才执行", "Postgres append-only 事件日志记录每步工具调用，可回放", "密钥 write-only 保存于服务器，凭据不进入 agent 沙箱"], "use_cases": ["自托管一个给编码 agent 用的隔离云工作区", "通过 Slack 或 API 把修 bug、写报告类任务交给 agent 并取回 PR", "为仓库配置定时 bot，每周自动生成 changelog"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "viral", "deploy": "self-host", "model_dep": "locked-api", "hardware": null, "install_friction": "low", "maturity": "idea"}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": true, "lines": [130]}}, "links": {"scenario_tags": ["coding-agent", "沙箱工作区", "自托管", "agent平台", "自动化"], "domain": "开发者工具/agent 运行平台", "alternative_to": ["Devin"], "competitors_mentioned": [], "ecosystem_compat": ["anthropic", "openrouter"]}, "intel": {"maintainer_type": "company", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L5:  UseAgent gives Claude Code, Codex, OpenCode and Pi a computer of their own.", "L109: - **Four agents, one workspace.** Claude Code, Codex, OpenCode and Pi share one", "L104: server and never enter the agent's computer, and sandboxes come from Daytona,"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "useagenthq/useagent",
+ "sha": "5b56c9d253b1",
+ "source": "readme",
+ "identity": {
+  "one_liner": "自托管的编码 agent 云工作区：给 Claude Code 等隔离沙箱",
+  "review": "为 Claude Code、Codex、OpenCode、Pi 四个编码 agent 提供隔离 Linux 沙箱的工作区平台：每个线程配备带终端与浏览器的独立计算机，运行过程可见、可接管，产出 pull request 与文件。支持 Slack/邮件/API/定时任务入口、审批门控、技能导入与 wiki 上下文；密钥留在控制平面不进入沙箱。以 AGPL-3.0 开源，可用托管版或 Docker Compose / 源码自托管，声明为 alpha 软件。",
+  "highlights": [
+   "四个 agent 共用一套线程、文件与记忆格式，可互换引擎",
+   "审批门控：风险步骤等待一次性授权才执行",
+   "Postgres append-only 事件日志记录每步工具调用，可回放",
+   "密钥 write-only 保存于服务器，凭据不进入 agent 沙箱"
+  ],
+  "use_cases": [
+   "自托管一个给编码 agent 用的隔离云工作区",
+   "通过 Slack 或 API 把修 bug、写报告类任务交给 agent 并取回 PR",
+   "为仓库配置定时 bot，每周自动生成 changelog"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "viral",
+  "deploy": "self-host",
+  "model_dep": "locked-api",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "idea"
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": true,
+   "lines": [
+    130
+   ]
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "coding-agent",
+   "沙箱工作区",
+   "自托管",
+   "agent平台",
+   "自动化"
+  ],
+  "domain": "编码与开发",
+  "alternative_to": [
+   "Devin"
+  ],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "anthropic",
+   "openrouter"
+  ],
+  "scenario_tags_v2": [
+   "coding-agent"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "company",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L5:  UseAgent gives Claude Code, Codex, OpenCode and Pi a computer of their own.",
+   "L109: - **Four agents, one workspace.** Claude Code, Codex, OpenCode and Pi share one",
+   "L104: server and never enter the agent's computer, and sandboxes come from Daytona,"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

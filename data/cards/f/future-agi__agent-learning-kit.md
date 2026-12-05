@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
 
-**AI agent 本地优先的测试/仿真/红队/优化 SDK 与 CLI**
+**面向 AI agent 开发者的本地优先测试、仿真、红队与优化 SDK/CLI**
 
-面向 AI agent 开发者的 Python SDK 与 CLI（agent-learn），整合三个引擎：simulate（本地世界/任务/框架适配器/回放）、evals（提示词、任务输出、trace、检索、安全等评测）、optimize（提示词/agent/工作流搜索优化），并以 harness 读取 agent 源码自动生成经验证测试场景。提供红队 campaign、本地 release-proof 门禁，默认全离线运行无需 API key，可选接入 Future AGI 平台。附带 TypeScript 评测包（npm 版本发布于 v1）。
+Agent Learning Kit 是 Future AGI 开源的本地优先 SDK 与 CLI（Python 包 agent-learning-kit、CLI agent-learn、TypeScript 包），将 simulate、evals、optimize 三个引擎合并为一个可复现的循环：仿真 agent 工作流、评估提示/输出/运行时契约/轨迹/记忆/检索/安全、优化薄弱层，并生成可回放的发布工件与本地发布门禁。提供 harness：指向 agent 源码即自动构建世界与测试场景，可经终端或 localhost:8777 网页对话驱动。快速起步完全离线、无需 API key；接入 Future AGI 平台评测为可选模式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- simulate/evals/optimize 三引擎合一的本地优先 CLI
-- harness 读取 agent 源码自动构建世界与经验证测试场景
-- 默认完全离线运行，无需 API key
-- release-check/release-proof 本地发布证明门禁
+- simulate/evals/optimize 三引擎四工作流（红队复用 simulate 与 evals）
+- harness 指向 agent 源码自动构建环境与已验证的测试场景
+- 本地发布门禁 release-check/release-proof 产出可回放发布证据
+- 框架适配探针覆盖 LangChain/LangGraph/LlamaIndex/AutoGen/CrewAI/MCP 等
 
 ## 适用场景
 
-- 为 LangChain/LlamaIndex/AutoGen 等框架的 agent 做评测与回归回放
-- 对 agent 工作流跑红队 campaign 与健壮性检查
-- 在 CI 中以本地门禁证明 agent 发布就绪
+- 在 CI 中对 agent 工作流做仿真、评估与回归回放
+- 对提示、记忆、检索、安全与鲁棒性做证据化评估
+- 运行红队活动检查 agent 的持久状态与自适应行为
+- 搜索优化提示、多 agent 交互与工作流配置
 
 ## 场景标签
 
-`模型评测` `提示工程` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L21: Agent Learning Kit is the local-first SDK and CLI for testing, simulating,
-> L30: - `evals`: evaluate prompts, task outputs, runtime contracts, traces, memory,
-> L193: The public SDK is `agent-learning-kit`, the Python namespace is
+> L31:  retrieval, safety, and robustness evidence.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `53656c31e70c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b5dc692d9a54` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 96 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hooosberg/AgentLimb) · [官网](https://agentlimb.com/) · 个人维护 · 中文 README
 
-**让任意 MCP AI agent 驱动真实 Chrome 的浏览器控制扩展**
+**给 MCP AI 代理提供浏览器多标签后台控制的本地桥接扩展**
 
-由 Chrome 扩展与本地 MCP host 组成的浏览器控制层：agent 通过 stdio MCP 经本地 HTTP/SSE 桥接与扩展通信，扩展以 CDP 持久调试会话操作页面。首次授权方式是复制一段连接提示词，30 分钟窗口内第一个连接的 AI 自动被信任，无需确认页与配对码。提供 16 个浏览器工具（含批量提交 20 个动作的 browser_batch），支持多 Chrome 配置文件路由、后台标签页操作、每客户端独立信任与单控制器串行执行。全部本地运行，零 npm 依赖。
+由 Chrome 扩展与本地 MCP 桥接（127.0.0.1）组成的工具：让任何支持 MCP 的 AI 客户端控制用户真实登录的 Chrome 浏览器。支持后台多标签并发操作（焦点仿真，不抢占前台）、多 Chrome Profile 路由（browser 参数）、无系统弹窗的后台文件上传、网络/控制台捕获、17 个内置工具及单次最多 20 个动作的批量调用。零 npm 运行时依赖，仅用 Node 内置模块；扩展可从 Chrome Web Store 安装或离线 zip 加载，支持 Windows/macOS/Linux 与 Chrome/Edge/Brave/Arc。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 16 个浏览器控制工具，browser_batch 单次提交最多 20 个动作
-- 复制提示词即完成首次授权，30 分钟窗口内首个连接的 AI 自动信任
-- 多 Chrome 配置文件自动识别与 browser 参数路由
-- SSE 长连接推送 + 持久 CDP 会话，后台标签页可操作
+- 后台多标签并发控制，焦点仿真不抢占前台
+- 原生后台文件上传（upload_file），不弹 OS 文件对话框
+- 多 Chrome Profile 路由与 17 个原生工具（含 browser_batch 20 动作批量）
+- 100% 本地：零云中继、零遥测、零 npm 运行时依赖
 
 ## 适用场景
 
-- 让 Claude Code、Codex、Cursor 等 MCP 客户端操作我本地的 Chrome
-- 多账号场景下让 AI 按配置文件分别操作不同浏览器
-- 自动化网页表单填写与页面信息读取
+- 让 AI 代理用我已登录的浏览器自动填表和批量上传文件
+- 同时操作多个 Chrome Profile 做内容发布流程
+- 在不干扰我浏览的情况下让代理在后台标签页工作
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L12: A universal browser-control extension: it gives any MCP-capable agent hands, so it can drive your Chrome.
-> L67: Three roles, zero dependencies (Node built-ins and plain JS only — no npm packages):
+> L14: **AgentLimb is a cross-platform, MIT open-source Chrome extension + 100% local MCP bridge (`127.0.0.1`) that lets a
+> L18: - **MIT Open Source & 100% Local**: Standard OSI MIT license (safe for personal and commercial use), zero cloud rel
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9c6825f00717` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cb195fcf7e3f` · [字段定义](../../DATASET.md)*

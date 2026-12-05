@@ -2,9 +2,9 @@
 
 ⭐ 160 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
 
-**Qdrant 官方文档站的语义搜索服务**
+**驱动 qdrant.tech 文档站的语义搜索服务与索引器**
 
-驱动 qdrant.tech 搜索框的服务与索引器集合：Rust 编写的 service 从 Qdrant collection 响应搜索请求，Python/Rust 索引器每夜抓取 qdrant.tech 与 skills.qdrant.tech 内容并写入 collection。提供文档搜索、供 agent 使用的 Markdown 页面 /md、技能与代码示例搜索，以及文档 MCP 服务器 /mcp，在线运行于 search.qdrant.tech。六个 collection 分别支撑站点搜索、短查询前缀缓存、页面/章节/技能/代码片段检索。
+Qdrant 官网背后运行的开源搜索系统（https://search.qdrant.tech），提供文档搜索框、面向 agent 的 Markdown 页面接口 /md、技能与代码示例搜索，以及 /mcp 的 docs MCP server。分为两部分：Rust 编写的 service 从 Qdrant collections 应答请求；Python/Rust 混合的 indexer 每晚抓取 qdrant.tech 与 skills.qdrant.tech 并填充多个 collection。通过按日期新建 collection 再切换 -live 别名的方式完成夜间重建，避免搜索期间读到未完成的索引。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 文档搜索 API 与 docs MCP 服务器（/mcp）
-- 供 agent 使用的 Markdown 页面端点 /md
-- 每夜自动抓取与重建索引的 workflow
-- 覆盖站点、章节、页面、技能、代码片段六类 collection
+- Rust service + Python 索引器的两段式架构，读取 Qdrant collections
+- 提供 /md Markdown 接口、/skills 技能搜索与 /mcp docs MCP server
+- 夜间重建新 collection 并切换 -live 别名，搜索不感知重建过程
+- GitHub Actions 工作流每晚跑索引、每次 push 到 master 部署
 
 ## 适用场景
 
-- 在 Qdrant 文档站内做语义搜索
-- 让 agent 通过 /md 或 MCP 读取文档内容
-- 检索代码示例与技能片段
+- 为 qdrant.tech 的文档和技能站点提供站内语义搜索
+- 让 agent 通过 /md 和 MCP server 读取 Qdrant 文档内容
+- 参考 collection 别名切换方案实现零感知的索引夜间重建
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: The search behind qdrant.tech: the search box of the
-> L5: search, and a docs MCP server at `/mcp`. It runs at `https://search.qdrant.tech`.
 > L9: - **The service**, in Rust, in `service`. It answers every
+> L12: - **The indexers**, which crawl qdrant.tech and skills.qdrant.tech every night and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `7f335f1bbc75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c994e3c23a01` · [字段定义](../../DATASET.md)*

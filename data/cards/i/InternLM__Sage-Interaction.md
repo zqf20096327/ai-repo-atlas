@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/InternLM/Sage-Interaction) · 组织维护 · 中文 README
 
-**9B 全双工多模态交互模型，边对话边委派后台任务**
+**9B 全双工多模态交互模型：边对话边委托后台任务**
 
-基于 MiniCPM-o 4.5 的 9B 全双工全模态交互模型，可一边持续对话并感知音视频流，一边将任务提交给后台异步执行（需持续推理或工具调用），完成后将结果融入对话。权重发布于 Hugging Face 与 ModelScope。附带实时语音 demo：前端运行本模型、后端连接 OpenAI 兼容 API 执行委派任务；demo 要求 Linux、BF16 NVIDIA GPU、Python 3.12 与 CUDA 12.8。代码与权重均以 Apache 2.0 发布。
+基于 MiniCPM-o 4.5 的 9B 全双工多模态交互模型，可连续感知音频与视频流并实时响应，同时将可延后任务异步委托给后台（OpenAI 兼容 API 后端）执行，完成后将结果并入对话。权重发布于 Hugging Face 与 ModelScope，仓库提供实时语音 Demo 前端与 SFT 训练代码（支持 chat/duplex 两种数据格式）。运行需 Linux、BF16 NVIDIA GPU、Python 3.12 与 CUDA 12.8。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 全双工交互：持续感知音视频输入并保持对话连续性（打断/附和/背景语音）
-- agentic 任务委派：识别可委派任务异步后台执行，结果回流对话
-- 流式视频理解：对实时视频流中事件主动响应
-- 基于角色扮演多智能体系统生成场景化交互轨迹用于训练
+- 全双工交互：持续感知音视频同时生成回复，支持打断与背景语音
+- 任务委托：识别可延后任务，异步后台执行后并入对话
+- 流式视频理解与主动响应
+- 提供 SFT 训练管线，支持自定义 JSONL 数据
 
 ## 适用场景
 
-- 构建可实时打断的语音交互助手
-- 在对话中将耗时任务（旅行规划/科学计算）委派后台执行
-- 对实时视频流做主动理解与提醒
-- 实验室辅助等科研工作流中的多模态协作
+- 实时语音助手场景中边聊天边处理耗时任务
+- 基于直播视频流的事件理解与主动提醒
+- 基于自有数据对模型做全双工/对话微调
 
 ## 场景标签
 
-`语音 Agent` `多模态` · 领域:对话与助手
+`语音 Agent` `多模态` `微调` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L34: We introduce **Sage-Interaction**, a **9B-parameter omni interaction model** built on **MiniCPM-o 4.5**. It combine
-> L81: The real-time voice demo runs Sage-Interaction as the frontend model and connects to an OpenAI-compatible API as th
+> L36: We introduce **Sage-Interaction**, a **9B-parameter omni interaction model** built on **MiniCPM-o 4.5**. It combine
+> L83: The real-time voice demo runs Sage-Interaction as the frontend model and connects to an OpenAI-compatible API as th
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b0f7cbd4d244` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `70c83611faa1` · [字段定义](../../DATASET.md)*

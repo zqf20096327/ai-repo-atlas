@@ -1,1 +1,81 @@
-{"fn": "songshikang0111/awesome-REA-cases", "sha": "26716d1f2011", "source": "readme", "identity": {"one_liner": "AI 辅助逆向工程案例与项目策展清单（3337 条）", "review": "收录 AI 辅助逆向工程（REA）相关的案例、实验与想法，覆盖设备互操作、行为保持式应用重建与游戏保存，含失败尝试与作者更正。共 3337 个案例与项目，按游戏与保存、硬件与互操作、应用与客户端、算法与特征恢复四类组织；每 4 小时（每日 6 次）自动更新索引，案例页记录来源日期、证据边界与项目状态。声明为非官方集合，仅收录原创摘要与公开链接，策展内容 MIT 许可。", "highlights": ["3337 个案例按 4 个类别组织，每日更新 6 次", "收录失败尝试与作者更正，标注验证状态（如 Unverified here / In progress）", "每个案例记录来源日期、证据边界与项目状态", "提供英文/简体中文双语与全文索引"], "use_cases": ["查找 AI 辅助逆向工程的参考案例与方法", "了解驱动重建、游戏保存等领域的 agent 工作流", "为设备互操作项目寻找类似实践与工具组合"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "permissive", "deploy": "desktop", "model_dep": null, "hardware": null, "install_friction": "medium", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["awesome清单", "逆向工程", "AI辅助分析", "游戏保存"], "domain": "逆向工程/知识聚合", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["简体中文版本", "北京时间（UTC+8）标注维护时间"]}, "trust": {"confidence": "high", "evidence": ["L9: A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability", "L11: # 3337 cases & projects", "L53: |:---|---:|"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "songshikang0111/awesome-REA-cases",
+ "sha": "26716d1f2011",
+ "source": "readme",
+ "identity": {
+  "one_liner": "AI 辅助逆向工程案例与项目策展清单（3337 条）",
+  "review": "收录 AI 辅助逆向工程（REA）相关的案例、实验与想法，覆盖设备互操作、行为保持式应用重建与游戏保存，含失败尝试与作者更正。共 3337 个案例与项目，按游戏与保存、硬件与互操作、应用与客户端、算法与特征恢复四类组织；每 4 小时（每日 6 次）自动更新索引，案例页记录来源日期、证据边界与项目状态。声明为非官方集合，仅收录原创摘要与公开链接，策展内容 MIT 许可。",
+  "highlights": [
+   "3337 个案例按 4 个类别组织，每日更新 6 次",
+   "收录失败尝试与作者更正，标注验证状态（如 Unverified here / In progress）",
+   "每个案例记录来源日期、证据边界与项目状态",
+   "提供英文/简体中文双语与全文索引"
+  ],
+  "use_cases": [
+   "查找 AI 辅助逆向工程的参考案例与方法",
+   "了解驱动重建、游戏保存等领域的 agent 工作流",
+   "为设备互操作项目寻找类似实践与工具组合"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "permissive",
+  "deploy": "desktop",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "medium",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "awesome清单",
+   "逆向工程",
+   "AI辅助分析",
+   "游戏保存"
+  ],
+  "domain": "效率与自动化",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "curated-list",
+   "workflow-automation"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "简体中文版本",
+   "北京时间（UTC+8）标注维护时间"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L9: A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability",
+   "L11: # 3337 cases & projects",
+   "L53: |:---|---:|"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

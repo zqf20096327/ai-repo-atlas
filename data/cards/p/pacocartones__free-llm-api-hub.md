@@ -2,9 +2,9 @@
 
 ⭐ 142 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pacocartones/free-llm-api-hub) · [官网](https://freellmapihub.com/) · 个人维护
 
-**面向开发者的免费 LLM API 数据集：核实各家免费额度**
+**为开发者提供持续核验的免费 LLM API 数据集**
 
-持续核验的免费层级与试用额度 LLM API 数据集，覆盖 95 家提供商，含文本、语音、嵌入、重排、图像与 OCR 类目。每条记录标注核验日期并溯源到提供商官方文档，无法确认的条目明确标记。提供按需求筛选的合集（无需信用卡、无需手机验证、OpenAI 兼容等）、基于评分的排序、机器可读的 providers.json 以及可查询的 API 端点。社区维护，声明与任何提供商无关联。
+社区维护的免费层/试用额度 LLM 及邻近模型 API（图像、语音、嵌入、rerank、OCR）数据集，覆盖 95 家服务商，每条注明核验日期并溯源到服务商官方文档，数据存于 data/providers.json 供机器读取。提供按需筛选的交互式浏览器、按场景分类的集合页与评分排序的榜单，并单列
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 95 家提供商，每条含核验日期与官方文档来源链接
-- 机器可读 data/providers.json 与可 curl 查询的 API 端点
-- 按需求组织的合集：无卡、无手机验证、OpenAI 兼容等
-- 设有 Not free 栏目澄清 OpenAI/Anthropic/xAI 等无免费 API 层级
+- 95 家服务商条目均注明核验日期并溯源官方文档
+- 数据文件 data/providers.json 机器可读
+- 提供 API 端点返回 JSON 筛选结果
+- 含 NOT free 反向清单与已下架条目追踪
 
 ## 适用场景
 
-- 为副业项目找无需信用卡的免费 LLM API
-- 需要 OpenAI 兼容端点的免费服务做开发测试
-- 查询某家 API 免费额度的具体限制条款
+- 给副业项目找免信用卡或免手机验证的免费 API
+- 查找支持 OpenAI 兼容端点的免费服务商
+- 确认某家 API 是否真有免费层及其限制条款
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 聚合数据集
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: A continuously-verified dataset of free LLM & AI-model APIs.
-> L10: Every entry is dated and sourced to the provider's own docs, and what we could not confirm is marked. Just what's a
+> L49: > Independent, community-maintained dataset — **not affiliated with, endorsed by, or sponsored by any provider belo
+> L69: That's the shortlist. The full dataset — all 95 providers, every ongoing tier and one-time credit, filterable and m
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a6995a191e0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f9beef6501b6` · [字段定义](../../DATASET.md)*

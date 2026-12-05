@@ -1,10 +1,10 @@
 # vincemakes/kiso
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
+⭐ 99 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护
 
-**崩溃后可恢复的持久化 agent 框架与终端/浏览器编码 agent**
+**面向开发者的持久化 agent 运行框架与终端编码 agent**
 
-以 2,200 行 TypeScript 内核为底座的持久化 agent 框架：会话以 JSONL 日志落盘，崩溃或 kill -9 后 kiso resume 从已提交前缀继续，结果未知的副作用交人工裁决；支持后台任务、四种审批模式与持久化的免询问规则、会话互发消息（预览）。终端版与浏览器版（kiso web，仅 macOS/Linux）基于同一内核，另提供 SDK 供自建 agent。需要 Node ≥ 22，暂不支持 Windows 与离机云端运行。
+kiso 是一个持久化 agent 框架：会话以 JSONL 日志存储，崩溃或 kill -9 后可通过 kiso resume 从已提交前缀继续，副作用结果未知时转交人工处理。核心是一个上限 2,200 行的 TypeScript 内核（@vincemakes/kiso-runtime：持久会话存储、agent 工厂、类型化事件流），其上构建了终端与浏览器（kiso web）两个编码 agent，支持后台任务、四级审批模式、MCP/skills/subagents 等扩展，可接入多个模型提供商。要求 Node ≥ 22，仅支持 macOS 与 Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- kill -9/崩溃后 kiso resume 从持久化已提交前缀继续会话
-- deny > allow > ask 审批链与持久化规则，任何模式下拦截不可恢复的破坏性命令
-- npm 一键安装，含终端 TUI 与本机浏览器版两种前端
-- 内核上限 2,200 行、49 个 ADR、每版本基准测试
+- 会话持久化：崩溃后从已提交前缀恢复，未知结果的副作用交由人工确认
+- 2,200 行 TypeScript 内核，49 个 ADR 记录设计决策
+- 终端与浏览器（kiso web）同一 agent，支持 Work 间消息通信（preview）
+- 四级审批模式与 deny>allow>ask 规则链，破坏性命令硬性拒绝
 
 ## 适用场景
 
-- 长时间编码任务中途中断后从断点恢复会话
-- 以不同审批等级控制 agent 的文件编辑与 shell 执行
-- 在浏览器中查看每个运行的改动、文件与后台任务
-- 用 kiso-runtime SDK 构建自己的持久化 agent
+- 运行长任务编码 agent，崩溃后无需重跑已完成部分
+- 在 DeepSeek/Claude/GPT 及自定义网关间切换模型
+- 以库形式（SDK）自行构建持久化 agent
+- 在浏览器界面查看每次运行变更、文件与后台任务状态
 
 ## 场景标签
 
@@ -38,9 +38,10 @@
 
 ## 证据(README 行号)
 
+> L3: ### A durable agent harness that picks up where it left off.
 > L6: A TypeScript kernel capped at 2,200 lines, and a coding agent built on it.
-> L19: - **Your tasks are long, and things die.** A crash, a `kill -9`, a closed laptop: `kiso resume` continues from what
 > L21: - **You build agents yourself.** The harness is a library: a durable session store, an agent factory and a typed ev
+> L126: The agent is built on `@vincemakes/kiso-runtime`: a durable, append-only session store, an agent factory and a typ
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d8f39bea691d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9828d675ee8d` · [字段定义](../../DATASET.md)*

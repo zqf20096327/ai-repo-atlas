@@ -2,9 +2,9 @@
 
 ⭐ 188 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/naumov-alex/LinkedIn-AI-Job-Applier-Ultimate) · 个人维护
 
-**用 AI 自动投递 LinkedIn/Indeed 职位并生成定制简历的机器人**
+**求职者的 LinkedIn/Indeed 自动投递机器人**
 
-基于 Python 的求职自动化机器人：用 Patchright（Playwright 补丁版）驱动浏览器在 LinkedIn 与 Indeed 上自动投递职位；用 LLM（Gemini/OpenAI/Claude/Ollama）解析简历、按职位描述生成定制简历、回答申请表问题，并支持 LLM 筛选最匹配职位。发往 LLM 前对个人数据做匿名化替换。附带技能需求统计、Telegram 报告、本地监控面板、自动人脉拓展与每 24 小时定时运行。为原 AIHawk 项目的活跃 fork；README 声明目标网站 UI 变化可能导致功能随时失效，Indeed 支持存在 Easy Apply 占比低与 CAPTCHA 频繁等限制，推荐以 LinkedIn 为主。
+基于浏览器自动化（Patchright/Playwright 补丁版）的求职机器人：解析用户简历，按职位生成定制简历，用 LLM 回答申请表问题，统计职位描述中的技能需求，并通过 Telegram 发送运行报告。支持 LinkedIn 与 Indeed 双平台，本地用 Microsoft Presidio 对简历做匿名化后再发送给 LLM 提供商（非 Easy Apply 职位不匿名化）。提供本地 Web 监控面板、LinkedIn 消息分类、自动加联系人等辅助工作流。作者声明站点 UI 变动可能导致功能随时失效；Indeed 因 CAPTCHA 与外跳链接限制自动化效果。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自动投递 LinkedIn（含非 Easy Apply）与 Indeed 职位
-- LLM 按职位描述生成定制简历并回答申请问题，支持 Gemini/OpenAI/Claude/Ollama
-- 个人数据发往 LLM 前做匿名化替换
-- 本地监控面板、Telegram 报告与每 24 小时自动运行
+- LLM 定制简历生成与申请表问答，支持跳过信息不足的问题
+- Microsoft Presidio 本地匿名化简历后再发给 LLM
+- Patchright 浏览器自动化与 headless 模式，支持 Docker 部署
+- 技能需求统计与 Telegram 报告、本地监控面板
 
 ## 适用场景
 
-- 自动化批量投递 LinkedIn 职位并按岗位定制简历
-- 统计目标职位市场需求最高的技能以调整简历
-- 通过 Telegram 接收投递运行报告与错误通知
+- 自动筛选并投递 LinkedIn 上的合适职位
+- 按职位描述批量生成定制简历
+- 统计目标岗位的高频技能以调整简历
+- 手动浏览职位但让 AI 辅助填写申请表
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `24d35eb34947` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `54d9f06a9ad9` · [字段定义](../../DATASET.md)*

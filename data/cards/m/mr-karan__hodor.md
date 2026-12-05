@@ -2,9 +2,9 @@
 
 ⭐ 118 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
 
-**面向开发者的 Agentic 代码审查工具，自动审查 PR/MR**
+**AI 代码审查 Agent：自动审查 GitHub/GitLab PR 与本地 diff**
 
-Hodor 是一个 Agentic 代码审查工具，支持 GitHub PR、GitLab MR、Gitea/Forgejo PR 以及本地 git diff。它检出变更后，给 LLM agent 提供受限的只读检查工具（git_diff、read、grep、find、ls），要求其产出结构化发现，并以行内评论和总结形式发布或本地打印。支持通过 AGENTS.md/CLAUDE.md 注入项目审查规范、--profile security 安全专项审查、增量审查与已修复验证、CI 指标推送（Prometheus/VictoriaMetrics）及按优先级失败退出等机制。零安装可通过 npx 直接运行，也提供 npm 全局安装与 Docker 镜像。
+面向 GitHub PR、GitLab MR、Gitea/Forgejo PR 及本地 git diff 的 LLM 代码审查工具。检出代码后给 agent 提供只读检查工具（git_diff/read/grep/find/ls），要求其输出结构化发现，以行内评论与摘要形式回贴或本地打印。支持增量审查（区分新旧发现）、修复确认回读、安全审查 profile、模型与推理强度可配，CI 中可推送 Prometheus 指标（token 用量、成本、发现分级）。通过 npm/npx 运行或 Docker 镜像部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Hodor 是一个 Agentic 代码审查工具，支持 GitHub PR、GitLab MR、Gite
 
 ## 能力要点
 
-- 支持 GitHub/GitLab/Gitea/Forgejo PR/MR 及本地 diff 审查
-- LLM agent 配备只读检查工具（git_diff/read/grep/find/ls）产出结构化发现
-- 支持 AGENTS.md/CLAUDE.md 项目规范加载与 security profile
-- CI 指标推送（Prometheus Pushgateway/VictoriaMetrics）与 Grafana dashboard
+-  confined 检查工具（git_diff/read/grep/find/ls）驱动的多步 agent 审查
+- 增量审查：区分新发现与未解决的既有线程，支持修复确认
+- --profile security 提供安全漏洞专项审查（opt-in）
+- CI 指标推送：token/成本/turn/工具调用/发现分级至 Prometheus 或 VictoriaMetrics
 
 ## 适用场景
 
-- CI 中自动审查每个 PR/MR 并行内评论
-- 推送前对本地未提交变更做预审查
-- 为安全专项设置独立的审查 job
+- CI 中自动审查每个 PR/MR 并回贴行内评论
+- 推送前本地审查未提交改动
+- 安全专项审查任务（--profile security）
+- 用 Grafana 面板跟踪审查成本与发现指标
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d738e422f6f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d2af83d01850` · [字段定义](../../DATASET.md)*

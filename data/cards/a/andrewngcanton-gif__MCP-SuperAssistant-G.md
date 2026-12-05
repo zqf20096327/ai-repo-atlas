@@ -2,9 +2,9 @@
 
 ⭐ 225 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
-**让 Gemini 网页版/AI Studio 连接本地 MCP 工具的 Chrome 扩展**
+**把 Gemini 网页版与 AI Studio 接入本地 MCP 工具的 Chrome 扩展**
 
-基于原版 MCP SuperAssistant v0.7.3 的社区增强 Chrome 扩展，在 Gemini 网页版与 Google AI Studio 页面注入侧栏，通过 SSE 连接本地 MCP 服务器（如 WebCodex Proxy），使网页对话中的模型可读取/修改本地项目文件并执行构建测试命令，支持工具调用自动执行、自动插入与自动发送的多轮闭环。相比原版修复自动发送卡住、历史对话重复回放等问题，新增 RTK 输出压缩开关。通过 GitHub Releases 预构建包加载或从源码构建。
+基于原版 MCP SuperAssistant v0.7.3 的社区增强 Chrome 扩展，通过 MCP 协议把 Google AI Studio 与 Gemini 网页版订阅连接到本地项目：读码/搜码、编辑文件、运行终端命令，并自动完成多轮工具调用闭环。内置 Compact 精简工具说明、可选 RTK 压缩冗长命令输出，适配 WebCodex 桌面端，提供 Windows/macOS 一键启动脚本。免构建 .zip 安装，需 Node.js 启动本地 Proxy；暂不支持 Linux 与 Firefox。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 Gemini/AI Studio 网页注入 MCP 工具调用侧栏，支持自动执行/插入/发送三开关闭环
-- 连接本地 MCP 服务（WebCodex），模型可读改本地代码并运行命令
-- RTK 开关压缩长输出，兼容 WebCodex v0.5.0/v0.5.1
-- 修复原版多工具并发合批、自动发送卡住与历史误回放问题
+- 多轮工具调用自动闭环：合批并发调用、拦截历史回放、跨会话隔离
+- Compact 精简工具说明与可选 RTK 输出压缩以控制上下文占用
+- 深度适配 WebCodex（v0.5.0/v0.5.1），提供 Windows/macOS 一键接入脚本
+- 免构建 .zip 安装，兼容任意标准 MCP 服务器
 
 ## 适用场景
 
-- 用 Gemini 网页版对话直接操作本地代码项目
-- 在 AI Studio 里自动跑构建测试并回传结果迭代
-- 通过 RTK 压缩工具输出节省 token
+- 用已有的 Gemini 网页版订阅驱动本地编程助手，不额外购买 API
+- 让网页端 AI 直接读写本地项目文件并运行构建与测试
+- 同时管理多个 MCP 服务器的工具接入与自动执行
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: **MCP SuperAssistant G** 是一款社区增强版 Chrome 扩展（基于 原版 MCP SuperAssistant v0.7.3），**让 Gemini 网页版与 Google AI Studio 也能像 AI
-> L9: 相比原版，本项目重点修复了多工具并发合批、自动发送卡住与历史对话误回放等高频断点，大幅精简了省 token 的工具说明，并针对 WebCodex 与 RTK 输出压缩做了开箱适配。你可以直接下载 GitHub Releases 中的
-> L87: 网页 AI（Gemini / AI Studio） ←→ 本浏览器扩展 ←→ 本地 Proxy（SSE） ←→ WebCodex（本地项目）
+> L21: **MCP SuperAssistant G** 是一款社区增强版 Chrome 扩展（基于 原版 MCP SuperAssistant v0.7.3），把已有的大模型订阅直接接到本地项目上。三条核心价值：
+> L23: 1. **零 API 账单焦虑，直连顶级长上下文模型。** 复用 Google AI Studio 免费额度，或直接使用你已订阅的 Gemini 网页版额度，无需另行购买 API。内置 **Compact** 精简工具说明控制上下
+> L25: 3. **零构建 `.zip` 安装，兼容任意 MCP 服务器。** 解压 `.zip` 后在 Chrome 直接加载，无需 Git 或 pnpm 源码构建；内置 Windows / macOS 一键启动脚本打通 WebCodex
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `d5fcca8ef0ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `df2dd206325f` · [字段定义](../../DATASET.md)*

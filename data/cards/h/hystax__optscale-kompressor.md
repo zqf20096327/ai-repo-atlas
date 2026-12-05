@@ -2,9 +2,9 @@
 
 ⭐ 86 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
 
-**面向编码 agent 的确定性提示压缩 Rust 二进制，降低 LLM 账单**
+**为编码 agent 压缩 API 账单的本地确定性提示压缩代理**
 
-以代理形式部署在编码 agent 与模型提供方之间，确定性压缩每轮重复发送的工具输出（同一输入每轮压缩为相同字节），并保持 prompt cache 不失效；被移除的内容保留可检索性。针对 Claude Code 提供 Anthropic 专属 profile：仅压缩未缓存尾部、以 max_tokens:1 每 4.5 分钟 ping 保活缓存、按真实缓存价格决策。单个 Rust 二进制，本地运行；README 给出 Terminal-Bench 2.1 上的自测账单数据。
+以单个 Rust 二进制实现的本地代理，位于编码 agent 与模型提供方之间：移除 agent 每轮重复发送的工具输出，并在 Claude Code 场景下维持提供方的提示缓存以减少缓存失效。README 称在 Terminal-Bench 2.1 上按真实账单测得 Codex 与 Claude Code 账单下降约 20%+，确定性运行、不含模型。安装覆盖 Linux/macOS/Windows/FreeBSD 的多种包格式，也支持 cargo 与源码构建；`wrap` 子命令支持 codex、claude、opencode、aider 等客户端接入。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 确定性压缩：同一输入每轮输出相同字节，不破坏 prompt cache
-- Anthropic profile：仅压缩未缓存尾部、缓存保活 ping、按缓存价格计价
-- 移除的内容可检索还原，支持 codex/Claude Code 包装运行
-- 单 Rust 二进制本地运行，无需上传数据
+- 单个 Rust 二进制，本地确定性压缩，不含模型
+- 支持 OpenAI 24 小时提示缓存保留（可配置，默认关闭）
+- wrap 子命令接入 codex/claude/opencode/aider/cursor 等客户端
+- 可作为 MCP 服务器前置并压缩工具返回结果
 
 ## 适用场景
 
-- 降低 Codex/Claude Code 长任务的 API 账单
-- 减少长日志任务下的上下文窗口占用
-- 团队多人多 agent 共用一套压缩代理
+- 降低 Codex / Claude Code 编码会话的 API 账单
+- 在订阅计划下腾出更多可用上下文空间
+- 为任意客户端配置本地代理以压缩请求流量
+- 查看单文件压缩的解释与省略标记输出
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L9: OptScale Kompressor sits between a coding agent and its model provider. It
-> L68: Kompressor's Anthropic profile answers it in three parts:
-> L51: which has grown into a platform? Kompressor is deliberately just a compressor,
+> L277: kompressor serve                                    # every surface on 127.0.0.1:8817
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bacb39c596ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `996479143266` · [字段定义](../../DATASET.md)*

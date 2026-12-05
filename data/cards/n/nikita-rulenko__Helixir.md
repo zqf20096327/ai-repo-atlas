@@ -2,9 +2,9 @@
 
 ⭐ 91 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nikita-rulenko/Helixir) · 个人维护
 
-**给 AI agent 用的跨 harness 持久记忆与治理控制平面**
+**为 AI agent 提供跨 harness 的持久化记忆控制平面**
 
-以 Rust 实现的 MCP 兼容记忆控制平面：将写入内容抽取为原子事实并分类为八种类型，经决策矩阵执行新增/更新/取代/矛盾等操作，构建 HelixDB 存储的推理图；检索融合向量、BM25 与图遍历并用 Personalized PageRank 排序，读取路径不调用生成式 LLM。支持 Codex、Claude Code、Cursor 等 MCP 客户端，通过统一 MCP gateway 接入，RBAC 常开。分为完整宿主包 helixir 与瘦客户端包 helixir-client 两种部署形态，本地路径默认配置 Ollama 的 nomic-embed-text 嵌入。
+基于 HelixDB 的类型化知识图谱记忆系统：把 agent 输入拆为原子事实并按八种固定类型分类，写入时执行抽取与关系推断，读取时融合向量、BM25、图遍历与 Personalized PageRank，读取路径不调用生成式 LLM。通过 MCP 网关为 Codex、Claude Code、Cursor 等客户端提供单一共享记忆，附带 HelixDB RBAC 权限治理、事件时间窗口查询（flashbacks）与管理控制面。提供完整主机版与仅客户端两个安装包，支持 macOS/Linux 的 brew 与 apt 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 写入时原子事实抽取与八类型分类，决策矩阵支持 ADD/UPDATE/SUPERSEDE/CONTRADICT 等转换
-- 混合检索：向量 + BM25 + 图遍历 + Personalized PageRank，读取路径无生成式 LLM 调用
-- 事件时间窗口检索与跨时间的 flashback 关联结果（metadata.flashback 标注）
-- MCP gateway 统一接入 Codex/Claude Code/Cursor，HelixDB 存储 RBAC，暴露 23 个 MCP 工具
+- 写入时抽取与关系推断，读取路径不做生成式 LLM 调用
+- 混合检索：向量 + BM25 + 图遍历 + Personalized PageRank
+- 八种固定类型的原子事实本体与 SUPERSEDE/CONTRADICT 等写入决策
+- 基于 HelixDB 的 RBAC 治理与事件时间窗口 flashback 查询
 
 ## 适用场景
 
-- 让多个 AI agent 客户端共享同一份持久记忆与推理图
-- 在时间窗口内检索记忆并保留图关联的跨期上下文
-- 对共享记忆按用户/组/角色做权限治理与审计
-- 远程机器上的 agent 通过瘦客户端接入中心记忆服务
+- 让多个 agent 客户端共享同一份持久推理记忆
+- 团队场景下按 RBAC 控制不同 agent 的记忆可见范围
+- 按时间段查询记忆同时保留图上的因果关联上下文
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A governed, cross-harness memory control plane for AI agents.
-> L10:  MCP compatible
 > L51: For Codex, Claude Code, and Cursor, use one managed MCP gateway per host instead
+> L170: |A cross-harness memory data plane and governance control plane|A replacement for the agent's execution loop, tool
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `b587c446efeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5a52a1b1f1e4` · [字段定义](../../DATASET.md)*

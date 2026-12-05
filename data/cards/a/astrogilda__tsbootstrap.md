@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/astrogilda/tsbootstrap) · [官网](https://tsbootstrap.readthedocs.io/en/latest/) · 个人维护
 
-**时序重采样与不确定性量化 Python 库：块自助法+共形预测**
+**给时序分析者的自助法重采样与不确定性量化库**
 
-面向时间序列（含不等长面板数据）的重采样与不确定性估计库：提供 IID、移动块、循环块、平稳块自助法及频率域相位随机化、AR/ARIMA/VAR/sieve 模型法等；通过 conf_int、forecast_intervals、EnbPIEnsemble 等接口生成置信区间与预测区间，含静态/滑动窗口/ACI/AgACI/NexCP 校准器。可选 numba 编译后端流式融合归约以降低内存；提供 sktime 适配器与只读 MCP 服务器（单系列≤500 观测、≤500 次重复）。需 Python 3.10+；共形模块需 scikit-learn，ARIMA 需 models extra。
+tsbootstrap 是一个 Python 库，对时间序列与不等长面板数据提供块自助法、模型法与 wild 重采样，输出置信区间、预测区间与 conformal 校准。通过类型化的方法规范暴露统一入口 `bootstrap()`，支持 NumPy/pandas/Polars 输入，可选编译后端在生成重采样时流式计算统计量以降低内存。提供 sktime 适配器类与只读 MCP server 供 LLM agent/IDE 调用诊断与置信区间计算。需要 Python 3.10+；MCP 工具限制 500 观测与 500 次重复。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 统一入口 bootstrap() 配类型化方法规格，Politis-White 自动块长选择
-- EnbPI 与自适应共形校准（ACI/AgACI/NexCP）预测区间
-- 可选编译后端流式归约，面板 API 支持不等长序列
-- 内置只读 MCP 服务器，供 LLM agent/IDE 调用诊断与区间计算
+- 统一 `bootstrap()` 入口与类型化方法规范，覆盖 IID/移动/循环/平稳块等方法
+- uq 层提供 EnbPI 与 ACI/AgACI/NexCP 等 conformal 校准的预测区间
+- 可选编译后端流式 reduce，避免存储重采样路径张量
+- 内置只读 MCP server，暴露两个诊断与置信区间工具
 
 ## 适用场景
 
-- 对自相关时间序列估计统计量的置信区间
-- 为 sklearn 回归器生成预测区间并做共形校准
-- 对上万条不等长时间序列批量做融合统计
-- 在 MCP 客户端中不写 Python 直接诊断序列并算自助置信区间
+- 对自相关时间序列统计量计算置信区间
+- 为 sklearn 风格回归器生成预测区间并做漂移校准
+- 在大规模不等长时间序列面板上计算分位数与尾部统计
+- 通过 MCP 客户端对短序列做自助法诊断而不写 Python
 
 ## 场景标签
 
- · 领域:统计/机器学习工具库
+ · 领域:统计学/机器学习工具库
 
 ## 证据(README 行号)
 
 > L3:  Fast, dependence-aware uncertainty for one time series or ten thousand.
+> L34: `tsbootstrap` makes the sampling design explicit through typed method specifications,
 > L107: The `uq` layer turns resampled series into prediction intervals. `forecast_intervals`
-> L243: |Uncertainty quantification|`uq/`|classical confidence intervals (percentile, basic, studentized, BCa) via `conf_i
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0794da31b9ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c9d291affd6e` · [字段定义](../../DATASET.md)*

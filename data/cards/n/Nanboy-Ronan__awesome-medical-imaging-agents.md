@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) · 个人维护
 
-**医学影像 Agent 研究策展清单：论文/基准/数据集**
+**医学影像 Agent 研究论文与基准的资源清单**
 
-面向医学影像分析的 Agentic AI 系统清单，收录放射、病理、超声、内镜、眼科等领域的论文、基准、数据集与开源系统。按四个独立轴组织条目：应用与输入、临床任务、Agent 机制、评估与资源，并提供可检索的论文目录、20 篇对比的证据台账与分类投稿指南。内容以研究与教学资源为主，覆盖工具调用、多 Agent 协作、报告生成与安全性评估等主题。
+面向医学影像领域的 Agentic AI 系统资源聚合仓库，按四轴分类法（应用与输入、临床任务、Agent 机制、评估与资源）组织放射、病理、超声、内镜、眼科等方向的论文、基准、数据集与开源系统，覆盖 CT/MRI/X 光/PET 等模态，涉及工具调用、RAG、多智能体协作、报告生成、安全与评估等主题，并提供可检索的论文目录、20 篇对比的证据台账与分类指南。使用者主要是研究者与临床 AI 开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按应用/临床任务/Agent 机制/评估四轴交叉组织的分类体系
-- 收录基准、数据集、可复现代码与综述的入口索引
-- 提供可按领域、年份、模态、任务筛选的论文目录
-- 含 20 篇研究的对比与证据台账
+- 四轴独立分类体系：应用输入/临床任务/Agent 机制/评估资源
+- 提供可按领域、年份、模态、任务过滤的可检索论文目录
+- 附 20 篇对比的证据台账（机制、训练、评估控制、代码可用性）
+- 收录基准（AgentClinic、ABRA）、数据集与开源系统链接
 
 ## 适用场景
 
-- 为医学影像 Agent 研究选题查找相关论文与基准
-- 按模态或临床任务浏览已有系统与评估方法
-- 准备综述或投稿时核对领域覆盖与代码可用性
+- 调研医学影像 Agent 的最新论文与基准
+- 按模态或临床任务查找相关开源系统与代码
+- 为研究选题参考证据台账中的机制与局限分析
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: This repository curates research papers, agent benchmarks, and open-source systems for medical imaging agents. It fo
-> L52: - Research resources including peer-reviewed papers, arXiv preprints, agent benchmarks, reproducible code, and rela
+> L9: Browse the searchable paper catalog to filter by domain, year, modality, task, and theme.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `20b5863cb237` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5cf105f9a6ab` · [字段定义](../../DATASET.md)*

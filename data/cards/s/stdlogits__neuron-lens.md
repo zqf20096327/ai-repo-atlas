@@ -1,10 +1,10 @@
 # stdlogits/neuron-lens
 
-⭐ 115 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/stdlogits/neuron-lens) · [官网](https://neuron-lens.com) · 组织维护
+⭐ 115 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/stdlogits/neuron-lens) · [官网](https://neuron-lens.com) · 个人维护
 
-**Qwen3-8B 与 Gemma 4 12B 全部神经元与注意力头的可解释性目录**
+**Qwen3/Gemma4 每个神经元与注意力头的机制可解释性目录**
 
-通过对模型权重施加两种 Jacobian 透镜（R-lens 与 S-lens），结合 15M token 真实文本上的激活统计与精确 token 驱动测量，为 Qwen3-8B（442,368 神经元、1,152 头）与 Gemma 4 12B（737,280 神经元、768 头）的每个单元生成条目，含 reads/acts/drivers/sources/labels 表；Gemma 4 另有图像与声音读取，Pythia、OLMo 3 7B 及 Qwen3 全系亦被编目。产出为公开目录（neuron-lens.com）、透镜权重仓库与 findings/design 文档。透镜拟合在单张 H100 上每文档 11-16 秒，目录浏览通过网站进行。
+对 Qwen3-8B 与 Gemma 4 12B（及其余 Qwen3 规模、Pythia、OLMo 3）的每个 MLP 神经元和注意力头进行三路读取：仅从权重经 R-lens/S-lens 两种 Jacobian 透镜、15M token 的激活统计、以及逐 token 的精确驱动测量；Gemma 4 另含图像与声音读取。产出公开目录、透镜工具（stdlogits/rs-lenses）、findings 文档与网站，并支持经 MCP 服务器在 AI 助手中查询。透镜拟合在单张 H100 上每文档 11-16 秒。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三种读取途径：权重透镜、15M 位置激活统计、精确 token 驱动
-- R-lens/S-lens 权重覆盖 Qwen3 0.6B-14B、Gemma 4 12B（文本/图像/声音）、Pythia、OLMo 3
-- 每模型提供分层深度带的 reading plan 与发现文档
-- 标签由 Claude Haiku 以文字生成
+- 884 万+神经元条目按 +/− 极性组织，含 reads/acts/drivers/labels 等表
+- R-lens/S-lens 仅从权重读取，无需运行模型
+- MCP 服务器（neuron-lens.com/mcp）供 AI 助手接入
+- 按深度给出 reading plan（sensory/association/workspace/motor 四段）
 
 ## 适用场景
 
-- 查询 Qwen3/Gemma 4 某个神经元或注意力头对哪些 token 放电、写向什么概念
-- 研究 logit lens 之后的 Jacobian 透镜方法并复现拟合
-- 比较大模型不同规模下神经元目录的差异
+- 查某个神经元或注意力头对哪些 token/概念做出响应
+- 为某个概念或行为定位背后的模型内部单元
+- 把同一透镜管线跑在其他开源模型上
 
 ## 场景标签
 
-`多模态` · 领域:感知与多模态
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: public catalog, the lenses that produced it, and measurements of how far each way of reading goes.
-> L14: - **Catalog:** `stdlogits/neuron-lens`: every neuron's and
-> L93: Every neuron has a `+` and a `−` pole, so the catalog has 884,736 neuron entries and 1,152 heads for Qwen3-8B, and
+> L19: - **Catalog:** `stdlogits/neuron-lens`: every neuron's and
+> L23: - **Browse it:** neuron-lens.com, or from an AI assistant through its MCP server,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5e4fdc2e5c71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `3e9614ed5378` · [字段定义](../../DATASET.md)*

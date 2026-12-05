@@ -4,7 +4,7 @@
 
 **面向 AI 编码 agent 的任务优先技能库**
 
-为 AI 编码助手设计的可复用技能库：收录工作流、推理方法、MCP 配置、UI 设计、移动端、Excel、视频处理等能力，通过目录索引机制让助手按任务匹配条目、只加载命中的指南而非全量注入上下文。技能分 Stable 与 Experimental 两级标注成熟度；公开技能托管在 GitHub，PRO 技能需经站点订阅认证后使用。安装方式为将仓库作为 Agent Skill 装入 Cursor 等支持 SKILL.md 的助手，附本地校验与更新脚本。
+以 Agent Skill 形式安装到 AI 编码助手中的可复用技能库：按「任务→目录→单个技能」的检索路径组织，agent 先读 capabilities/index.md 目录再按命中加载对应 SKILL.md，避免启动时载入全部指南。内容覆盖工作流、推理方法、MCP 配置、UI 设计、移动端、Excel、视频处理等约 20 个能力条目，分为 Stable 与 Experimental 两级成熟度。提供 Python 脚本做本地校验与源码检出更新；部分技能标注 PRO，需通过站点订阅认证获取。许可为保留所有权利，仅限个人使用。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@
 ## 能力要点
 
 - 任务→目录→命中单个技能的按需加载机制
-- Stable/Experimental 双索引标注技能成熟度
-- GitHub 公开技能 + 站点订阅 PRO 技能的分发模式
-- 提供 validate.py 校验与 update_skills.py 增量更新脚本
+- Stable/Experimental 两级成熟度索引
+- git clone 作为 Agent Skill 安装，含本地校验与更新脚本
+- 部分技能为 PRO 订阅制，经站点认证使用
 
 ## 适用场景
 
-- 为 Cursor 等 agent 安装可复用的编码技能集
-- 让 AI 助手按任务自动匹配并加载对应工作流指南
-- 查阅 MCP 数据库接入、UI 风格生成等能力的操作指南
+- 给 Cursor 等编码助手安装可复用工作流技能
+- 让 agent 按需检索 UI 设计、Excel、移动端等任务指南
+- 为团队沉淀可复用的 agent 技能条目
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **A task-first skill library for AI coding agents.**
 > L11: Reusable workflows, reasoning methods, MCP setup, UI design, mobile, Excel, and video—indexed so the assistant find
-> L44: The assistant should **not** load every capability body up front. Use capabilities/index.md (and the experimental i
+> L41: User task → Read catalog → Select a match → Load its guide → Do the work
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8195cc41f8d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `be2e46a3d1b4` · [字段定义](../../DATASET.md)*

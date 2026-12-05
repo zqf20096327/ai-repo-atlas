@@ -2,9 +2,9 @@
 
 ⭐ 114 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/BerriAI/litellm-skills) · [官网](https://github.com/BerriAI/litellm-skills) · 组织维护
 
-**管理 LiteLLM 代理部署的 Agent Skills 集合**
+**管理 LiteLLM proxy 部署的 Agent 技能集**
 
-BerriAI 维护的 Agent Skills 集合，用于管理运行中的 LiteLLM proxy 部署：通过 22 个技能覆盖用户、团队、API key、组织、模型、MCP 服务器、AI agent 及用量查询的增删改操作，技能调用依赖 curl 向代理 API 发起请求。安装方式为 curl 运行 install.sh 脚本；运行需本机已装 curl、一个运行中的 LiteLLM proxy 及代理管理员 key（非 llm_api_routes 范围的 virtual key）。以 MIT 许可发布。
+面向 LiteLLM proxy 运维场景的 Agent Skills 集合，通过 curl 安装脚本部署后，供 agent 调用以管理运行中的部署：用户、团队、API key、组织、模型、MCP 服务器、AI agent 的增删改，以及用量查询和升级风险检查（只读，需 git 与 python3）。运行依赖已安装的 curl、运行中的 LiteLLM proxy 及 proxy admin key。MIT 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ BerriAI 维护的 Agent Skills 集合，用于管理运行中的 LiteLLM proxy �
 
 ## 能力要点
 
-- 覆盖用户/团队/key/组织/模型/MCP/agent 七类管理操作与用量查询
-- 通过 install.sh 一键安装技能
-- 运行要求：curl、运行中的 LiteLLM proxy 与管理员 key
+- 覆盖 users/teams/keys/orgs/models/MCP servers/agents 的增删改技能
+- view-usage 查询按用户/团队/组织/模型的日花费与 token 活动
+- upgrade-risk 基于配置、流量、发布说明与迁移信息检查升级影响（只读）
+- add-model 支持接入多种 LLM provider 并测试
 
 ## 适用场景
 
-- 让 AI agent 代为在 LiteLLM proxy 上创建用户、团队与 API key
-- 通过 agent 添加任意 LLM 提供商的模型并测试连通性
-- 查询按用户/团队/组织/模型的日消费与 token 用量
+- 通过 agent 对话方式管理 LiteLLM proxy 的用户与预算
+- 为部署注册与轮换模型凭证
+- 评估版本升级或配置变更对现有部署的影响
 
 ## 场景标签
 
- · 领域:LLM 基础设施/网关管理
+ · 领域:LLM 基础设施/运维
 
 ## 证据(README 行号)
 
 > L3: Agent Skills for managing live LiteLLM proxy deployments. Requires `curl`.
-> L69: - A running LiteLLM proxy
+> L74: - A running LiteLLM proxy
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `9ebd36bb5d41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8a9b4c53c392` · [字段定义](../../DATASET.md)*

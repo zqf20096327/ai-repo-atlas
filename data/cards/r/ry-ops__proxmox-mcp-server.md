@@ -2,9 +2,9 @@
 
 ⭐ 127 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ry-ops/proxmox-mcp-server) · 个人维护
 
-**给 Proxmox 集群管理员的 MCP 服务器：用自然语言管理虚拟机**
+**让 AI 助手通过 MCP 管理 Proxmox 虚拟化集群的服务器**
 
-基于 Python 与 MCP SDK 2 的 Model Context Protocol 服务器，把 Proxmox VE REST API 暴露为 371 个工具，覆盖节点、QEMU 虚拟机、LXC 容器、存储、集群与 HA、Ceph、防火墙、SDN 等 14 个领域；接入 Proxmox Datacenter Manager 可增加 89 个跨集群工具。通过 stdio 或 HTTP 与 MCP 客户端通信，支持只读模式、破坏性工具隐藏、受保护 VMID、审计日志、角色（read/operator/admin）与任务等待；按询问部署 Ubuntu/Kali/Windows 11 等虚拟机，附带 5 个 MCP prompts 与集群状态资源。需 Python 3.10+，可经 uv 源码或 ghcr.io Docker 镜像运行。
+一个 Model Context Protocol 服务器，向 Claude 或任意 MCP 客户端暴露 Proxmox VE API：371 个工具覆盖 VM、LXC 容器、存储、集群/HA、Ceph、SDN、防火墙、证书等 14 个领域，接入 Datacenter Manager 另有 89 个工具。通过 stdio 或 HTTP 与客户端通信，经 HTTPS 调用 Proxmox REST API（8006 端口），支持 API token 或密码认证。安全机制包括只读模式（159 个读工具）、工具只读/破坏性标注、protected guests 与审计日志；内置 5 个 MCP prompts 与 live 状态 resources。需 Python 3.10+ 与 uv 或 Docker，面向 Proxmox VE 6.0+。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 371 个工具覆盖 14 个 API 领域（VM、容器、存储、Ceph、SDN 等）
-- 只读开关、破坏性工具隐藏、受保护 VMID 与逐条写操作审计日志
-- 接入 Datacenter Manager 获得 89 个跨集群工具，含跨集群迁移
-- deploy_kali_vm 等按询问部署：官方镜像、校验、无人值守安装
+- 371 个工具覆盖 14 个 API 领域，含集群、HA、Ceph、SDN
+- 只读模式在服务器内拦截写请求，破坏性工具带标注
+- 自然语言部署 Ubuntu/Kali/PDM 等 VM 的 appliance 工具
+- 内置 prompts（cluster_health_check 等）与 MCP resources
 
 ## 适用场景
 
-- 在 Claude Desktop/Code 中用对话查询、克隆、迁移、快照 Proxmox 虚拟机
-- 一条连接管理 Datacenter Manager 下的多个集群与备份服务器
-- 以只读模式把集群监控交给 MCP 客户端而不授予写权限
-- 为 K3s 集群批量准备带静态 IP 的 Ubuntu 虚拟机
+- 在 Claude 里用对话管理家庭实验室的 Proxmox 集群
+- 让 AI 助手执行快照、克隆、迁移等虚拟机运维操作
+- 通过对话批量部署带 SSH 密钥和固定 IP 的 VM
+- 用只读模式让助手检查集群健康与容量报告
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L12:  Talk to your Proxmox cluster. A Model Context Protocol server that gives Claude, or any MCP client, the whole Prox
-> L103: - **The server** (Python, `httpx`, the MCP SDK) turns each tool call into a request to the **Proxmox VE REST API**
+> L13:  Talk to your Proxmox cluster. A Model Context Protocol server that gives Claude, or any MCP client, the whole Prox
+> L89: - **The server** (Python, `httpx`, the MCP SDK) turns each tool call into a request to the **Proxmox VE REST API** 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6f573ed51401` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `457b7d364f62` · [字段定义](../../DATASET.md)*

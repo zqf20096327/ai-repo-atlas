@@ -2,9 +2,9 @@
 
 ⭐ 119 · OCaml · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/ahrefs/ocannl) · [官网](https://ahrefs.github.io/ocannl/docs/) · 组织维护
 
-**OCaml 编译型深度学习框架：自动微分+形状推断+多后端**
+**OCaml 从零编译的深度学习框架：自动微分+形状推断**
 
-从零实现的 OCaml 编译型深度学习框架，实现反向传播（一阶逆向模式自动微分）与形状推断，可将张量计算编译到 for 循环级别，规划 CUDA、Metal、HIP 等多个底层后端。提供扩展的 einsum 记法、混合精度双向精度推断、%op/%cd 两级抽象语法扩展，编译单元范围由用户显式定义。提供 makemore 教程、迁移指南与配置预设（reproducible/performance/approximate）；README 披露其基准结果慢于 torch.compile 与 tinygrad。
+从零构建的编译型深度学习框架，实现反向传播（一阶反向模式自动微分）与形状推断，可将高层张量表示编译至 for 循环级代码。张量轴分为 batch/input/output 三类，支持扩展 einsum 记法、静态索引、混合精度与双向精度推断。提供 %op/%cd 两个语法扩展抽象层，后端包括 CUDA、Metal、HIP。通过 opam pin 方式安装，尚未发布到 opam 仓库；文档含教程、幻灯片与 workshop 文章。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 从零实现的编译式自动微分与形状推断
-- 扩展 einsum 记法、静态索引与混合精度推断
-- CUDA/Metal/HIP 后端及调试追踪工具
-- 含教程、技术报告与端到端编译走查文档
+- 从零实现的编译型深度学习框架，含反向传播自动微分与形状推断
+- 显著扩展的 einsum 记法与形状推断集成，支持静态索引
+- 混合精度计算与双向精度推断
+- 多后端：CUDA 12.8+、Metal MSL 3.1+、HIP/ROCm
 
 ## 适用场景
 
-- 用 OCaml 构建和训练神经网络
-- 学习自动微分与形状推断的编译实现
-- 在 CUDA/Metal/AMD GPU 上运行张量程序
+- 在 OCaml 生态中构建与训练神经网络
+- 需要形状推断与维度语义校验的张量程序开发
+- 在 CUDA/Metal/HIP 后端上编译执行训练步骤
 
 ## 场景标签
 
- · 领域:机器学习/深度学习框架
+ · 领域:机器学习框架/开发工具
 
 ## 证据(README 行号)
 
 > L7: * A from-scratch, compiled Deep Learning framework.
-> L9: * The long-term goal is to provide several "low-level" backends, aiming to seek inspiration from projects such as ti
-> L10:  * OCANNL starts with a high-level representation, but can compile everything down to `for` loops.
+> L8: * Implements backpropagation (i.e. first-order reverse mode autodiff) and shape inference.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0061f6a017f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a044eb42add7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 92 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CloudLLM-ai/mentisdb) · [官网](https://mentisdb.com) · 组织维护
 
-**给 AI agent 提供持久记忆与版本化技能注册的守护进程**
+**给 AI agent 提供持久记忆与版本化技能注册库的引擎**
 
-MentisDB 是面向 AI agent 的持久语义记忆引擎与版本化技能注册表：以 append-only、哈希链方式存储语义分型的思考记录，技能以类 git 的不可变版本存储（Ed25519 签名、diff 存储、历史可重建）。通过 MCP/REST 供 Claude Code、Codex、Copilot CLI 等宿主共享同一记忆；提供安装向导、TUI 界面、仪表盘与 bearer token 等安全配置。以 cargo 安装、预编译二进制或 Docker 镜像分发。
+MentisDB 以守护进程形式为 AI 编码代理提供两类存储：append-only 的哈希链式语义记忆日志，以及类 git 的技能版本注册库（每次上传为新不可变版本，可用 Ed25519 密钥签名）。支持上下文压缩时的 Summary 检查点、会话恢复、多 agent 共享同一 chain、以及跨工具接入：通过 MCP 协议连接 Claude Code、Codex、Copilot CLI、Cursor 等。安装方式含 cargo 源码编译、GitHub Release 预编译二进制与 Docker/GHCR 镜像，Docker 部署文档强调回环端口发布与 bearer token 认证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MentisDB 是面向 AI agent 的持久语义记忆引擎与版本化技能注册�
 
 ## 能力要点
 
-- append-only 哈希链记忆日志，跨上下文重置与模型切换保留知识
-- 类 git 的技能版本注册表，上传需 Ed25519 签名，历史版本可重建
-- 多 agent 共享同一链，按 agent 身份/类型/标签/时间过滤查询
-- 提供 MCP、REST、HTTPS 端口与 HTTPS 仪表盘
+- append-only 哈希链记忆日志与类 git 技能版本注册库
+- 通过 MCP 连接 Claude Code、Codex、Copilot CLI、Cursor 等多个宿主共享同一记忆
+- Ed25519 签名的技能上传与不可变版本历史
+- 提供 cargo、预编译二进制、Docker/Compose 三种部署方式
 
 ## 适用场景
 
-- 让多个编码 agent（Claude Code/Codex 等）共享同一份项目记忆
-- 多 agent 编排团队逐波并行协作并沉淀经验
-- 项目交接时新成员或新 agent 直接继承历史决策与教训
+- 让多个 AI 编码代理共享跨会话的项目记忆与决策记录
+- 多 agent 编排时 specialists 预热共享上下文并回写经验
+- 对 agent 技能做带审计历史的版本管理与撤销
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `da8b87cf5746` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `26d5cbb95204` · [字段定义](../../DATASET.md)*

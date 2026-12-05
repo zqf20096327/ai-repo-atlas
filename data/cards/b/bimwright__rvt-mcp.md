@@ -1,10 +1,10 @@
 # bimwright/rvt-mcp
 
-⭐ 184 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bimwright/rvt-mcp) · [官网](https://github.com/bimwright/rvt-mcp) · 个人维护
+⭐ 184 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bimwright/rvt-mcp) · [官网](https://github.com/bimwright/rvt-mcp) · 组织维护 · 中文 README
 
-**让 AI agent 通过 MCP 操作本地 Revit 的网关**
+**连接 MCP AI 客户端与本地 Revit 的 .NET 网关**
 
-连接 MCP 客户端与本机 Revit 会话的桥接网关：.NET 10 服务器经 stdio 提供 MCP 协议，逐年份的 Revit 插件在 Revit 内部经 localhost TCP（≤2024）或命名管道（≥2025）通信，数据不出本机。提供 257 个类型化工具覆盖查询、创建、视图、明细表、注释、导出（PDF/DWG/IFC/NWC）、结构/机电等领域操作，无合适工具时可经 revit_send_code_to_revit 在 Revit 内编译 C#；ToolBaker 可将重复调用固化为个人工具。安装提供 Setup 安装包与 Claude Desktop MCPB，支持 agent 代装流程；家族编辑器暂不在范围内。
+通过 Revit 原生 .NET API 将 MCP stdio 客户端接入本地 Autodesk Revit 2022-2027 会话，提供 24 个工具集共 257 个类型化工具（默认 63 个裸启动），覆盖 BIM 元素查询与建模、视图/图纸/注释、明细表与参数、MEP 与结构、几何计算、多格式导出及 Roslyn C# 脚本执行。本地传输采用回环 TCP 与命名管道并按会话令牌认证，写入需 PID/文档确认，警告默认回滚，支持 --read-only（105 工具）。仅支持 Revit 桌面完整版（Viewer 不支持）。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 257 个类型化 MCP 工具，按 20+ toolset 组织，可裁剪至 63 个
-- revit_send_code_to_revit 在 Revit 内编译 C# 作为逃生舱
-- ToolBaker 将重复调用模式固化为个人工具，自适应建议默认关闭
-- 会话健康检查 revit_health 与参数错误的 INVALID_ARGUMENT 结构化反馈
+- 257 个 MCP 工具覆盖查询、建模、明细表、MEP、导出等 24 个工具集
+- 本地回环传输 + 会话令牌认证，写入前需 PID/文档确认，警告默认回滚
+- Roslyn C# 脚本（revit_send_code_to_revit）与 ToolBaker 自定义工具
+- 支持 2022-2027 六个 Revit 年度版本，各年度 add-in 自动部署
 
 ## 适用场景
 
-- 用 Claude Code/Claude Desktop 等 agent 客户端批量操作 Revit 模型
-- 导出 PDF/DWG/IFC/NWC 与房间数据等自动化交付
-- 将团队常用的重复 Revit 操作固化为可复用的个人工具
-- 多视图/明细表/参数等项目的查询与检查工作流
+- 让 Claude 等 AI 客户端直接查询与审计本地 Revit 模型
+- 通过自然语言批量修改元素、排布图纸并导出 PDF/IFC/CSV
+- 在只读模式下让 AI 巡检模型警告与视图命名规范
+- 用 C# 脚本扩展 Revit 自动化流程
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:AEC/BIM 工具链
 
 ## 证据(README 行号)
 
-> L22: `rvt-mcp` is a **local** bridge between an MCP client and a running Revit session. A .NET 10 server talks MCP over 
-> L30: **Let an AI agent install it for your target client.** Use an agent that can run PowerShell and edit local files on
-> L72: Counts below describe **v2.5.2**: 257 tools with `all`, 260 with adaptive bake and 63 bare defaults.
+> L5:  Local Model Context Protocol (MCP) gateway for Autodesk Revit 2022-2027.
+> L17: `rvt-mcp` connects MCP-capable AI clients (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Herme
+> L26: |MCP protocol|MCP stdio (Tools, Prompts, Resources, permission hints, response budgets)|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `19d9f4f7a7ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `03be983b7c56` · [字段定义](../../DATASET.md)*

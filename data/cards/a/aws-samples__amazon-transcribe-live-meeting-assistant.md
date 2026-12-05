@@ -2,9 +2,9 @@
 
 ⭐ 175 · Python · MIT-0 · 推送 2026-12-04 · [GitHub](https://github.com/aws-samples/amazon-transcribe-live-meeting-assistant) · [官网](https://aws-samples.github.io/amazon-transcribe-live-meeting-assistant/) · 组织维护
 
-**加入会议的 AI 助手：实时转录、翻译、问答与纪要**
+**加入在线会议的 AI 助手：实时转写、翻译、问答与摘要**
 
-部署在用户自有 AWS 账户的会议助手方案：Virtual Participant 以客人身份加入 Zoom、Teams、Google Meet、Webex、Chime 会议，实时生成带说话人标注的转录并翻译 75+ 种语言，可在会议聊天中回答提问，会后输出摘要、行动项、议程覆盖情况与可检索的幻灯片截图。语音引擎默认用 Amazon Transcribe，也可选自托管 ASR MicroVM；助手基于 Bedrock 模型与 Strands Agents SDK 构建，支持 MCP 双向集成。含会议同意记录与保留策略功能。
+以虚拟参会者身份加入 Zoom、Teams、Google Meet、Webex、Chime 会议，或通过网页、Chrome 扩展、桌面采集应用捕获音频。提供带说话人标注的实时转写与 75+ 语言翻译，会议中可提问的 Agent 助手（带工具、MCP 双向集成）、语音助手与同传模式，会后生成可编辑摘要、行动项、议程覆盖检查与可检索的会议幻灯片。含同意记录与保留期管理。整个方案部署在用户自己的 AWS 账户，MIT-0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Virtual Participant 以客人身份加入多平台会议并实时转录、翻译 75+ 种语言
-- 共享房间内区分并标注每位说话人，支持声纹注册（Beta）
-- 带工具的会议 Agent：搜索本次/历史会议、文档与网页，可在会议聊天中提问
-- 会议同意记录、保留策略与逐会议成本估算
+- 虚拟参会者自动加入五大会议平台并区分共享麦克风下的多个说话人
+- 实时转写与 75+ 语言翻译，可选 Amazon Transcribe 或自托管 ASR 引擎
+- 带工具的会议 Agent 助手，支持 LMA 聊天指令与双向 MCP 集成
+- 会议同意记录与数据保留策略、逐会议成本估算
 
 ## 适用场景
 
-- 远程会议实时转录、翻译并区分说话人
-- 会议进行中向 AI 提问并自动生成纪要和行动项
-- 需要留存参会者同意记录的合规录音场景
+- 让 AI 参会并在我开会时实时提问和翻译
+- 会后获取摘要、行动项与议程覆盖情况
+- 跨所有历史会议检索并引用答案
+- 对会议录制做参与者同意留痕与合规管理
 
 ## 场景标签
 
-`AI 助手` `语音识别` · 领域:对话与助手
+`AI 助手` `语音 Agent` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **An AI teammate in your meetings, not just a note taker.** LMA joins your Zoom, Microsoft Teams, Google Meet, Webex
-> L63: Audio streams over a secure WebSocket to the transcriber service on AWS Fargate. That service sends it to the meeti
+> L24: - **Live transcript:** each line appears seconds after it's spoken, labelled with its speaker, with live translatio
+> L30: - **Meeting assistant:** an agent with tools, not a chatbot over a transcript. It searches this meeting, past meeti
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `32eeecee9763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f064ee940692` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers
 
-⭐ 168 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers) · 组织维护
+⭐ 168 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers) · 个人维护
 
-**面向研究者的资源高效 LLM 论文策展清单**
+**面向研究者整理资源高效 LLM 论文的分类清单**
 
-配套 ACM Computing Survey 综述论文（Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models）维护的论文清单，持续更新。条目按 LLM 架构设计（高效 Transformer、非 Transformer 架构）、预训练（显存/数据效率、混合精度）、微调（参数高效/全参数）、推理（剪枝等模型压缩）分类，每条含年份、关键词、论文名与发表 venue，以表格形式组织。
+资源高效大语言模型论文的策展清单，配套发表于 ACM Computing Survey 的综述论文，并持续更新。条目按主题组织为架构设计（高效注意力、非 Transformer 架构）、预训练（分布式训练、混合精度、数据效率）、微调（参数高效与全参数微调）与推理（模型压缩、剪枝），每条以表格形式给出年份、关键词、论文名与发表会议。面向需要按研究方向查找相关文献的科研人员。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按架构设计/预训练/微调/推理四阶段组织论文条目
-- 每条记录年份、关键词与发表 venue
-- 配套发表于 ACM Computing Survey 的系统性综述
-- 标注为持续更新（constantly updated）
+- 按架构设计、预训练、微调、推理四大主题组织的论文分类目录
+- 每条记录年份、关键词、论文名与发表会议
+- 配套 ACM CSUR 综述论文 Beyond Efficiency
+- 持续更新中
 
 ## 适用场景
 
-- 查找特定阶段（预训练/微调/推理）的效率优化论文
-- 按关键词快速定位 LoRA、Mixture-of-Experts、剪枝等主题文献
-- 了解资源高效 LLM 方向的综述脉络
+- 按研究方向查找资源高效 LLM 的相关论文
+- 了解高效注意力、MoE、LoRA 等方向的代表文献脉络
+- 撰写综述或调研时作为文献索引起点
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  A curated list of high-quality papers on resource-efficient LLMs. (constantly updated)
 > L7: This is the GitHub repo for our survey paper Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Lang
-> L13:  ## LLM Architecture Design
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c60adeba8e97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `05ff80951ebf` · [字段定义](../../DATASET.md)*

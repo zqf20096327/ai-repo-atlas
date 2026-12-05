@@ -2,15 +2,15 @@
 
 ⭐ 108 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
-**本地知识库引擎：把阅读积累成 wiki，供团队与 agent 跨会话复用**
+**把文档沉淀为可拥有的 markdown 知识库并供 agent 跨会话读取**
 
-一个本地优先的桌面应用（Windows/macOS 安装包，Linux 以本地服务器在浏览器打开），把用户读入的 PDF、Markdown 和文本整理成互相链接的 markdown wiki，页面随新来源更新而非复制；知识分三层——个人 wiki、可选的团队 Shared Brain、以及供编码 agent 通过 MCP 或 my-curator 命令读写的工作状态与基础文档。数据以纯 markdown 存于用户自己的 GitHub 私有仓库，可用 Obsidian 打开；需要配置 AI 厂商 API key（如 Google Gemini 免费档）。
+本地应用，将用户放入的 PDF、Markdown、文本等阅读材料整理为相互链接的 markdown wiki，新来源更新既有页面而非复制；wiki 可在 Obsidian 中阅读，通过用户自己的 GitHub 私有仓库同步，支持团队共建（Shared Brain）。同时以 MCP 桥与 my-curator 命令行为 agent 提供项目工作状态与基础文档，使工作跨会话、模型、机器延续。依赖 AI 公司 API key，Windows/Mac 提供安装包，Linux 以本地服务器运行于浏览器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 新来源更新既有 wiki 页面而非新增副本，知识持续累积
-- 通过 MCP stdio 子进程向 Claude Desktop、Claude Code、Cursor 等 MCP 客户端提供项目上下文
-- 三类上下文分治：知识累积、状态被取代、基础文档整篇替换
-- my-curator 命令行支持离线读取/保存交接状态与安装 hooks
+- 新来源增量更新既有 wiki 页面，形成跨链接知识图
+- 三类上下文分层管理：积累型知识、可覆盖的工作状态、逐字保留的基础文档
+- 经 MCP 或 my-curator 命令行为 agent 提供会话启动上下文与保存交接
+- 数据为本地明文 markdown，存于用户自有 GitHub 仓库
 
 ## 适用场景
 
-- 把长期阅读整理成个人 wiki 并用 Obsidian 浏览
-- 团队共建共享知识库
-- 让编码 agent 在跨会话、换模型或换机器后恢复工作状态
+- 把长期阅读的文章与笔记沉淀成个人 wiki
+- 团队或课题组共建共享知识库
+- 让编码 agent 在新会话中恢复上次工作进度
+- 更换模型或工具时保留积累的项目上下文
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L74: The building half is what you touch first. You drop in the things you read — PDFs, Markdown and
 > L108: before it can start — the state and the canonical documents — arrive in a single MCP call.
-> L132: local MCP client — an AI assistant allowed to launch a small helper program on your machine, like
-> L133: Claude Desktop, Claude Code or Cursor — reads and writes them.
+> L118: |work across sessions with agent harnesses|a **project**: foundations → working state → agents over MCP or the `my
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `ce36018b531f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `6b48f68fb4c0` · [字段定义](../../DATASET.md)*

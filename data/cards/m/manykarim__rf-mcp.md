@@ -2,9 +2,9 @@
 
 ⭐ 119 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/manykarim/rf-mcp) · 个人维护
 
-**让编码 agent 发现/编写/调试/运行 Robot Framework 测试的 MCP 服务器**
+**让编码 Agent 通过 MCP 发现、编写、调试 Robot Framework 测试**
 
-基于 RobotCode CLI 与 FastMCP 构建的 Model Context Protocol 服务器，向 Claude Code、OpenAI Codex、GitHub Copilot 等编码 agent 提供 8 个 MCP 工具：套件发现、语义静态分析、关键字文档、测试执行、结果查询/合并、有状态 REPL 编写（rf_repl）、实时调试（rf_debug）与错误恢复提示（rf_diagnose）。支持本地、远程测试运行器与零守护远程 MCP 三种拓扑，通过 MCP 提供 SKILL.md 技能目录与自定义 hints.toml 错误提示，内置 OpenTelemetry 观测。需 Python 3.10+ 与 uv 0.12+，当前 2.0 版本尚未发布到 PyPI，PyPI 上仍为 0.36.x。
+基于 RobotCode CLI 与 FastMCP 的 Model Context Protocol 服务器，面向 Claude Code、Codex、Copilot 等编码 Agent，提供 8 个工具覆盖测试的发现、语义分析、文档、执行、结果查询、REPL 编写与断点调试，并按库给出错误恢复提示。支持本地、远程测试容器与零守护进程三种拓扑，通过 SKILL.md 分层提供技能，内置 OpenTelemetry 指标。2.0 版基于 RobotCode CLI 重写，尚未发布到 PyPI。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 8 个基于 robotcode 的 MCP 工具（发现/分析/文档/执行/结果/REPL/调试/诊断）
-- 三种执行拓扑：本地、远程测试运行器、零守护远程 MCP（无额外客户端守护进程）
-- 通过 MCP 提供 SKILL.md 技能目录，支持项目级自定义技能与 hints.toml 错误恢复规则热加载
-- 提供 Docker 镜像（含浏览器/Selenium/Requests 库与 VNC 显示）与 OpenTelemetry 指标
+- 3 种执行拓扑：本地、远程测试容器、零守护进程远程 MCP
+- SKILL.md 技能分层服务（项目本地/插件目录/内置），支持热加载
+- 内置 OpenTelemetry 子 span 与指标
 
 ## 适用场景
 
-- 在 Claude Code/Codex 等编码 agent 中直接编写和调试 Robot Framework 测试
-- 在 CI 管道或远程测试容器中由 agent 触发测试执行并查询结果
-- 为团队自定义库与页面对象模式编写项目级技能供 agent 使用
+- 在 Claude Code 等 Agent 中直接编写和调试 Robot Framework 测试
+- 通过远程测试容器在带浏览器的环境执行测试
+- 为团队定制项目专属技能与错误恢复提示
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `890dda05bc76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a2437c961125` · [字段定义](../../DATASET.md)*

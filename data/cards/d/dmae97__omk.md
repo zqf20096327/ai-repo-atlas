@@ -2,9 +2,9 @@
 
 ⭐ 155 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dmae97/omk) · 个人维护
 
-**给开发者的终端 AI 编码代理：以自定检查通过才算完成目标**
+**终端里的开源 AI 编码 agent：以自定义检查判定目标完成**
 
-以 TypeScript 编写、MIT 许可的终端 CLI 编码代理，核心机制是 /goal verify：用户先指定检查命令（如 npm test），代理每轮结束后重新运行该命令，仅当退出码为 0 时目标才标记完成。支持同一会话内用 /model 切换模型、/resume 恢复会话、按需加载 subagents/MCP/技能/扩展；内置 bash 默认在 sandbox-exec 或 bwrap 沙箱中无网络运行。需 Node.js 22.19+，也提供免 Node 的独立二进制。首次运行需订阅登录、API key 或本地模型。
+TypeScript 编写的终端 CLI 编码 agent，核心机制是 /goal verify 验收门：用户指定检查命令，OMK 在每个 settled turn 后重复运行，仅当退出码为 0 才判定目标完成。支持同一会话内用 /model 切换模型、/resume 恢复会话、可选的 subagents/MCP/skills 扩展。内置 bash 默认在 sandbox-exec 或 bwrap 沙箱中无网络运行。提供独立二进制（免 Node.js，macOS/Linux）与 npm 安装两种途径，Windows 构建随 release 附带；验证运行（omk run）仅在 Linux + bwrap 下可用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- /goal verify 验证门：目标仅在用户指定检查通过后完成
-- 同一会话内 /model 切换模型，/resume 或 omk -c 恢复
-- 内置 bash 默认沙箱化（sandbox-exec/bwrap），无网络、失败即关闭
-- subagents、MCP、技能与扩展均为可选配置，默认单代理循环
+- /goal verify 验收门：目标仅在自定义检查通过后完成
+- 一个会话内通过 /model 切换模型，支持 /resume 恢复
+- 默认沙箱化 bash（sandbox-exec/bwrap，无网络，fail closed）
+- subagents、MCP、skills、扩展均为 opt-in 配置加载
 
 ## 适用场景
 
-- 让代理修复失败测试，且必须通过回归检查才算完成
-- 在同一会话中对比不同模型对同一代码任务的回答
-- 在沙箱环境中让代理读取、编辑代码并运行命令
+- 让 AI 修复失败测试，以项目自身测试命令作为验收门
+- 在同一编码会话中按任务阶段切换不同模型
+- 在沙箱中限制 agent 的 shell 命令权限与网络访问
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L116: OMK is a lightweight, MIT-licensed AI coding agent for your terminal, written in
-> L119: can serve as an open-source alternative to a single-provider agent such as
-> L157: An AI saying “done” is not an acceptance check. With `/goal verify`, you choose
+> L124: OMK is a lightweight, MIT-licensed AI coding agent for your terminal, written in
+> L126: mark a goal done only when your own check passes. It is a standalone CLI, so it
+> L156: - **Done means a passing check.** `/goal verify <command>` completes a goal only when your check passes on the cur
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `cfa5f515c4dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `654ee32d5463` · [字段定义](../../DATASET.md)*

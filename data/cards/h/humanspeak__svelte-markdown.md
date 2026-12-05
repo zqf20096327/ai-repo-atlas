@@ -2,9 +2,9 @@
 
 ⭐ 148 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/humanspeak/svelte-markdown) · [官网](https://markdown.svelte.page) · 组织维护
 
-**面向 Svelte 5 的 Markdown/HTML 渲染组件，支持 LLM 流式输出**
+**Svelte 5 的 Markdown/HTML 渲染器组件，面向流式 AI 输出**
 
-Svelte 5 组件库，将 Markdown 与 HTML 渲染为 Svelte 组件输出。面向渲染 AI agent（Claude Code、ChatGPT 等）流式输出的场景：提供增量解析与 token 复用的流式 API（writeChunk/resetStream）、乱序分片重组、默认 URL 与属性消毒（协议白名单、on* 处理器剥离）、LRU token 缓存。依赖 Svelte 5 与 Marked/HTMLParser2，支持 marked 扩展与自定义渲染器/snippet 覆盖，可选 Shiki 或 TanStack Highlight 语法高亮。
+Svelte 5 组件库，用 HTMLParser2 + Marked 解析 Markdown 与混合 HTML 并渲染为 Svelte 组件。为流式 LLM 输出设计：增量解析与 LRU token 缓存、writeChunk 支持乱序分片重组、流式过程中持续执行 URL 与属性消毒（协议白名单、去除 on* 事件处理器）。提供 renderer 映射、Svelte 5 snippet 内联覆写、自定义 HTML 标签路由到自定义组件，以及 allow/exclude 辅助函数。要求 Svelte 5 与 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Svelte 5 组件库，将 Markdown 与 HTML 渲染为 Svelte 组件输出。面�
 
 ## 能力要点
 
-- LLM 流式渲染：增量解析、token 复用与乱序分片重组（writeChunk 带 offset）
-- 默认 XSS 消毒：javascript: URL 与 on* 处理器剥离，流式渲染中同样生效
-- LRU token 缓存避免重复解析；可选 Shiki/TanStack Highlight 高亮
-- 支持自定义 HTML 标签路由到自有组件及 marked 扩展（如 KaTeX）
+- LLM 流式渲染：增量解析 + LRU token 缓存，writeChunk 支持乱序/迟到分片
+- 默认 XSS 消毒：javascript: 协议拦截与 on* 处理器剥离，流式期间同样生效
+- 完整 TypeScript 类型与 Svelte 5 runes 兼容
+- 支持 KaTeX 等 Marked 扩展及可选语法高亮（Shiki/TanStack）
 
 ## 适用场景
 
-- 在 Svelte 5 应用中渲染 ChatGPT/Claude 等 agent 的流式 Markdown 回答
-- 渲染含 HTML 片段的 agent 输出并保持 XSS 消毒
-- 按白名单限制可渲染的 HTML 标签或 markdown 元素
-- 自定义 <tool-call>、<thinking> 等 agent 标签到业务组件
+- 在 Svelte 应用中渲染 ChatGPT/Claude Code 等 agent 的流式 Markdown 输出
+- 渲染 agent 产出的混合 Markdown+HTML 内容并防止 XSS
+- 将 <tool-call>、<thinking> 等自定义标签路由到自定义组件
 
 ## 场景标签
 
- · 领域:前端开发/LLM 输出渲染
+ · 领域:前端组件/LLM 应用开发
 
 ## 证据(README 行号)
 
 > L32: - 📡 LLM streaming with incremental parsing and token reuse (about 2–3 ms per frame on the mixed-prose benchmark bel
-> L78: ## Rendering AI Agent Output
+> L80: Modern AI coding agents — Claude Code, Codex, agentic workflows — increasingly emit HTML alongside markdown for ric
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `85a248be1608` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `09c0acc84bf6` · [字段定义](../../DATASET.md)*

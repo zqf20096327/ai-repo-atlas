@@ -2,9 +2,9 @@
 
 ⭐ 110 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/UpstandPlatform/OpenRive) · [官网](https://openrive.upstand.dev) · 组织维护
 
-**开源本地优先的 Rive .riv 动画编辑器，支持 AI 助手接入**
+**面向开发者的开源 Rive 动画编辑器，附带 CLI 与 MCP 服务器**
 
-开源的 Rive 动画编辑器：读写真实 .riv 运行时格式（未修改文件可逐字节往返，经 437 个运行时测试文件校验），画布由官方 Rive WASM 运行时渲染。功能覆盖设计、时间线动画、状态机、数据绑定、主题色与自动化脚本。项目存储在内嵌 PostgreSQL（自托管时用服务器数据库），本地用户与角色替代账号体系。提供 Web 应用、Electrobun 桌面版、终端 UI/CLI、REST API，以及带 42 个工具的 MCP server 供 AI 助手调用；描述中提到可由 AI agent 通过 CLI 生成创作。需 Bun 1.4+ 从源码运行，或使用预编译安装包与 Docker 镜像。
+开源、本地优先的 Rive (.riv) 动画工具套件：编辑器支持矢量设计、时间轴动画、状态机与数据绑定，可导出运行于 Web、React、Flutter、iOS、Android 及游戏引擎的 .riv 文件。运行形态包括 Web/Desktop 应用、终端 UI/CLI、42 工具的 MCP 服务器（供 Claude Code、Cursor 等代理程序化生成与检查 .riv），以及支持角色权限与 Docker 部署的自托管团队实例。运行需 Bun 1.4+，内嵌 PostgreSQL，无需强制账号或云同步。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 读写真实 .riv 格式，未修改文件逐字节往返，对照 437 个运行时测试文件校验
-- MCP server（42 个工具）+ REST API + CLI，供 AI 助手与自动化接入
-- Web / 桌面（Electrobun）/ 终端 UI 共享同一编辑核心
-- 预览可导出为独立 bundle（index.html + runtime）随处播放
+- 读写器由 rive-runtime 类型定义生成，通过 437 个官方运行时测试文件校验，与官方 .riv 格式字节级兼容
+- 42 工具 MCP 服务器与 agent skills，供 Claude Code、Cursor 等程序化生成/检查 .riv
+- 本地优先：内嵌 PostgreSQL 存储，无需账号、遥测或云同步；支持 Docker 自托管（amd64/arm64）
+- 提供 Web/Desktop、CLI、MCP 多种使用形态，桌面端有预编译安装包
 
 ## 适用场景
 
-- 本地或自托管环境设计、制作 Rive 动画与状态机
-- 让 AI 助手通过 MCP 或 CLI 操作动画项目
-- 为 Web、React、Flutter、iOS、Android 生成嵌入代码并导出 .riv 文件
+- 设计可在多平台原生运行的矢量动画与交互式 UI 状态机
+- 让 AI agent 通过 MCP/CLI 批量生成或校验 .riv 动画
+- 自托管共享实例供团队协作编辑（Admin/Editor/Viewer 角色）
+- 在 CI 流水线中 headlessly 校验与导出 .riv 文件
 
 ## 场景标签
 
- · 领域:创意工具/动画与交互设计
+ · 领域:设计/开发工具
 
 ## 证据(README 行号)
 
-> L30: - **Everywhere you work.** A web app, a desktop build (Electrobun), a terminal UI, an MCP server for AI assistants 
-> L48: |**Tools**|`openrive` terminal UI and CLI, MCP server (42 tools), REST API, Docker, desktop builds|
+> L3:  An open-source, local-first editor, CLI, and MCP server for Rive (<code>.riv</code>) animations.
+> L34: * **Multi-Surface Workflow:** Edit visually in the Web or Desktop app (macOS, Windows, Linux), automate via the Ter
+> L55: OpenRive ships with a **42-tool Model Context Protocol (MCP) server** and agent skills so Claude Code, Cursor, or c
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `28ce5ed90f97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e90431e3e58b` · [字段定义](../../DATASET.md)*

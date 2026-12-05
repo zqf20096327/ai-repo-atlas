@@ -1,10 +1,10 @@
 # PurrPod/purrcat
 
-⭐ 100 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 组织维护 · 中文 README
+⭐ 100 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 个人维护
 
-**开发者自定义与扩展 Agent 的开源基础框架**
+**面向开发者的可定制 Agent 基础框架**
 
-PurrCat 是以信息论为设计思路的 Agent 基础框架：通过 UI 插件构建信息输入通道、以 yaml 编排 DAG 工作流与 Agent Loop、分层注入短期记忆与 PurrMemo 的情景/语义记忆及知识图谱；SubAgent 共享上下文并独立运行。插件系统兼容 MCP 服务器与 Agent Skills 格式技能，内置市场安装，进化工厂支持自动生成技能并经评估器校验。执行环境运行于 Docker 沙箱，通过目录允许/拒绝列表限制宿主文件访问。目前仅提供源码安装。
+PurrCat 是一个以信息论为设计理念的 Agent 基础框架，提供 Electron 桌面应用与端口 8000 的 API。核心机制包括：UI 插件架构作为交互通道、yaml 配置的 DAG 工作流编排 Agent Loop、多层混合记忆、共享上下文的 SubAgent。支持插件扩展（skill/ui-plugin/mcp/agentloop 等），兼容 MCP server 与 Agent Skills 格式；带自演化系统（自动生成技能并评估）与 Docker 沙箱隔离执行。README 建议从源码安装以跟进迭代。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ PurrCat 是以信息论为设计思路的 Agent 基础框架：通过 UI 插件�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ PurrCat 是以信息论为设计思路的 Agent 基础框架：通过 UI 插件�
 
 ## 能力要点
 
-- yaml 编排 DAG 工作流与 Agent Loop
-- 兼容 MCP 服务器与 Agent Skills 格式技能的插件生态
-- Trace2Skill 自动生成技能并经评估器校验，支持热重载与回滚
-- Docker 沙箱隔离执行环境与宿主文件访问控制
+- yaml 可配置的 DAG 工作流与 Agent Loop 编排
+- 兼容 MCP server 与 Agent Skills 格式技能，内置插件市场
+- Agent 在 Docker 容器沙箱中执行命令与操作文件
+- 按需向量检索工具与技能以保持长会话缓存命中
 
 ## 适用场景
 
-- 搭建可自定义工作流与记忆机制的 Agent
-- 为 Agent 开发并评估技能、MCP 工具与 UI 插件
-- 在隔离沙箱中让 Agent 自主执行命令与文件操作
+- 以插件化方式定制自己的 Agent 工作流与交互界面
+- 让 Agent 自动生成、评估并迭代自身技能扩展
+- 在沙箱环境中安全地让 Agent 执行命令与操作文件
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ PurrCat 是以信息论为设计思路的 Agent 基础框架：通过 UI 插件�
 
 ## 证据(README 行号)
 
+> L3: An Agent foundation designed around information theory
 > L7: **Build an Agent That Works Your Way**
-> L65: - **Extensibility from tools to execution paradigms**: Tools, skills, sensors, Agent Loops, workflows, and UI panel
-> L67: - **Open plugin ecosystem**: Compatible with MCP servers and Agent Skills-format skills, installable through the bu
+> L100: PurrCat aims to be a customizable, extensible, and sustainably evolving Agent foundation.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `b5548585d7ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5eb23f5bc090` · [字段定义](../../DATASET.md)*

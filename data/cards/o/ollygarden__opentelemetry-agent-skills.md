@@ -2,9 +2,9 @@
 
 ⭐ 127 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ollygarden/opentelemetry-agent-skills) · [官网](https://ollygarden.com/resources/agent-skills) · 组织维护
 
-**给 AI 编码代理提供 OpenTelemetry 知识的开源技能包**
+**给 AI 编码代理提供 OpenTelemetry 知识的技能集**
 
-一组遵循 Agent Skills 规范的开源技能包，为支持该规范的编码代理提供 OpenTelemetry 知识：覆盖 Go/Java/JS/Python/.NET/Ruby/浏览器的 SDK 设置、Collector 配置与 OTTL、语义约定、升级评估与 CI/CD 观测等 20 个技能。设计为 token 高效的检索结构（查找表、索引、指向上游来源的脚本），声明不预设使用约定。提供 npx skills CLI、Claude Code 插件市场与 GitHub Packages npm 包三种安装途径。
+一组遵循 Agent Skills 规范的开源技能包，向 Claude Code、Cursor、Codex、GitHub Copilot 等编码代理提供 OpenTelemetry 知识：覆盖 Go/Java/JavaScript/Python/.NET/Ruby/浏览器的 SDK 配置、Collector 组件与 OTTL、语义约定、版本升级等 20 个技能。设计为 token 高效的检索结构（查找表、索引与指向上游文档的脚本），内容随上游演进保持更新；自身定位为非规范性（non-opinionated）。提供 skills CLI、Claude Code 插件市场与 GitHub Packages npm 三种安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 20 个技能覆盖 OTel SDK、Collector、OTTL、语义约定、升级与 CI/CD 观测
-- 遵循 Agent Skills 规范，支持任何兼容该规范的代理
-- token 高效检索：小型查找表与指向上游真实来源的脚本
-- 三种安装途径：npx skills CLI、Claude Code 插件市场、npm 包
+- 20 个技能覆盖多语言 SDK、Collector、OTTL、语义约定与升级评估
+- 面向代理检索优化：小型查找表与指向上游真源的脚本，答案随项目演进保持最新
+- 遵循 Agent Skills 规范，兼容任何支持该规范的代理
+- 提供 skills CLI、Claude Code 插件市场、npm 包三种安装路径
 
 ## 适用场景
 
-- 让编码代理在项目中正确配置 OpenTelemetry SDK 与 Collector
-- 评估 OpenTelemetry 包与 Collector 升级的兼容性与风险
-- 查找语义约定属性与 span 命名规则并检查合规性
-- 编写与调试 OTTL 转换、过滤、采样语句
+- 让编码代理在写代码时查询准确的 OpenTelemetry 配置与语义约定
+- 排查与迁移 Span Event 到 Logs API 等弃用变更
+- 评估 OpenTelemetry SDK/Collector 升级路径与兼容性
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:可观测性/开发工具
 
 ## 证据(README 行号)
 
 > L6: OllyGarden Agent Skills for OpenTelemetry are open source skills that give coding agents such as Claude Code, Cursor
 > L10: They are designed for **token-efficient, agent-friendly retrieval**: small fetch tables, lookup indexes, and script
+> L44: ## Installation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a61ef85a1ef9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4958dc0e0cee` · [字段定义](../../DATASET.md)*

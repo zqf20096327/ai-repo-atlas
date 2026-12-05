@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**常驻本机的 Claude Code 常驻 agent 插件**
+**在本地机器常驻运行 Claude Code agent 的插件**
 
-作为 Claude Code 插件安装，在用户自己的机器或服务器上运行一个持续在线的编码 agent：通过心跳检查持续职责、例程执行定时任务、watch 感知变化，任务与待决事项跨重启保留。支持经 Discord、Telegram、iMessage 或自定义频道派发与接收工作，agent 自带浏览器可随时接管。运行在用户的 Claude 订阅上而非 API 计费，可用 MCP 服务器、技能与插件扩展，提供仪表盘、用量上限与审计式设置管理。
+hermitd 是一个 Claude Code 插件，让用户在自己机器上运行常驻 agent，服务个人或团队。机制上不新增 wrapper，直接运行于 Claude Code 内；提供跨项目会话编排、跨重启的任务/监视/待决策状态持久化、心跳例行任务、Discord/Telegram/iMessage 聊天通道接入、内置 agent 浏览器、看门狗会话恢复与用量预算上限。需要已有 Claude 订阅，依赖 Claude Code 2.1.330+ 与 Bun，本地运行需 tmux。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 心跳/例程/watch 机制支持无需每次请求的主动式工作
-- 通过 Discord/Telegram/iMessage 等聊天频道派发与回收任务
-- 持久会话状态与外部 watchdog 跨重启恢复
-- Monitor 与预检可在模型外运行以跳过无谓的 token 消耗
+- 多项目会话编排，任务与决策状态跨重启保留
+- 心跳、例行任务与 watches 让 agent 在无请求间隙主动跟进
+- 接入 Discord、Telegram、iMessage 或自定义聊天通道
+- 每日/每周/每月用量预算，静默检查不消耗模型 token
 
 ## 适用场景
 
-- 给自己或团队维护一个常驻后台的编码 agent
-- 在聊天软件里给 agent 派活并接收进度更新
-- 定时执行系统监控与研究整理等例行任务
-- 在无人值守场景下通过预算上限与审批策略控制 agent 行为
+- 给 agent 分派持续职责：维护调研、监控系统、跑例行任务
+- 在团队聊天里 @ agent 分派工作并接收结果
+- 让 agent 在 Docker 中自托管运行，通过聊天远程交互
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2514fab832eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `373ab5610dd7` · [字段定义](../../DATASET.md)*

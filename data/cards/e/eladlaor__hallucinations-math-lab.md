@@ -2,9 +2,9 @@
 
 ⭐ 182 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/eladlaor/hallucinations-math-lab) · [官网](https://huggingface.co/eladlaor/SEP-gemma-4-E2B-it) · 个人维护
 
-**面向研究者的 LLM 幻觉检测实验场：评测语义熵方法**
+**研究型实验场：用语义熵等检测开放权重模型的幻觉**
 
-研究型 playground：对同一问题采样 N 个回答，用 NLI 模型（DeBERTa-MNLI）按含义聚类计算 Semantic Entropy，评测其与 Predictive Entropy、Semantic Entropy Probe 等检测器在开放权重模型（gemma）上识别幻觉的效果。提供 Web demo 与 CLI 两种使用方式；按熵阈值将高不确定性问题升级给更强的 judge 模型（Gemini on Vertex AI）。demo 模式无需 GPU 与 LLM，仅下载 1.6GB 含义检查模型；已发布可从 Hugging Face 加载的 SEP probe。MIT 许可，要求 Python 3.12–3.13，以 uv 安装。
+实现并评估 Farquhar/Kossen 等论文中的幻觉检测方法：对同一问题采样 N 个回答，用 DeBERTa-MNLI 按含义聚类计算语义熵（SE），并与预测熵（PE）、语义熵探针（SEP）按 AUROC 对比。已在 gemma-4-E2B-it 上用 TriviaQA 1000+ 题给出基准结果；超过阈值的题目默认升级交给 Vertex AI 上的 Gemini 判定。演示模式无需 GPU 与 LLM；SEP 探针发布在 Hugging Face Hub。仅适用于事实型短回答与开放权重模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 实现 Semantic Entropy、Predictive Entropy、SEP 三种检测器并给出 AUROC 对比
-- SEP probe 单次前向传播即可近似 SE 的排序能力
-- 高熵问题可升级给 Vertex AI 上的 Gemini judge
-- 已发布 gemma-4-E2B-it 的 SEP probe 与校准数据集到 Hugging Face Hub
+- 三种检测器（SE/PE/SEP）在 1000+ TriviaQA 题上的 AUROC 对比
+- NLI（DeBERTa-MNLI）含义聚类计算语义熵，演示模式无需 GPU 与 LLM
+- SEP 探针发布于 Hugging Face Hub（eladlaor/SEP-gemma-4-E2B-it）
+- 可配置升级策略：强模型判定或补充检索
 
 ## 适用场景
 
-- 在自建模型答案上评测幻觉检测器的效果
-- 用语义熵分数决定何时升级问题到更强模型或检索
-- 基于隐藏状态 probe 在生成前预测幻觉风险
+- 评估不同检测器在我的模型回答上抓幻觉的效果
+- 给低置信回答配置升级流程（强模型或检索）
+- 复现或扩展语义熵/SEP 相关研究
 
 ## 场景标签
 
-`模型评测` `科研工具` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: Ask a model the same question n times. If it knows the answer, the n answers
 > L9: Entropy** turns this concept into a continuous measurement, and this repo evaluates how well
-> L10: that number can catch hallucinations in open-weight models (compared to other types of detectors).
+> L24: On `google/gemma-4-E2B-it`, over 1000 held-out TriviaQA questions, the model
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6411f147508b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `34d71808325f` · [字段定义](../../DATASET.md)*

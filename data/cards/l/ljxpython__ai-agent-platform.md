@@ -2,9 +2,9 @@
 
 ⭐ 174 · Python · 推送 2026-12-04 · [GitHub](https://github.com/ljxpython/ai-agent-platform) · 个人维护 · 中文 README
 
-**企业二次开发自建 AI Agent 平台的工程底座**
+**给企业团队的开箱即用 AI Agent 平台二次开发底座**
 
-基于 LangGraph 生态二次开发的 AI Agent 平台底座，面向需要搭建企业私有 Agent 平台的团队。系统分为平台控制面（FastAPI + PostgreSQL，负责认证鉴权、RBAC、审计、模型 Catalog）与运行时执行面（LangGraph 状态机 + Redis），通过短时委托 JWT 通信；配套 Vue 3 管理控制台、LightRAG 知识中台、MLflow/Langfuse 可观测中心与基于 EvalFlow 的持续评测飞轮。内置三套示例智能体与 20+ 技能矩阵。要求 Python 3.11+、Node.js 18+、PostgreSQL 14+、Redis 6.0+。
+基于 LangGraph/LangChain 生态的 AI Agent 平台工程底座，定位为可直接二次开发、搭建企业私有 Agent 平台的模板。控制面提供认证鉴权、双层 RBAC、多租户隔离、模型 Catalog 与预算熔断；运行面以 LangGraph 状态机驱动 Agent，内置上下文防爆、Token 预算停机、Docker 沙箱、HITL 审批与状态持久化；另含 LightRAG 知识中台、MLflow/Langfuse 可观测与独立评测模块。技术栈 FastAPI + Vue 3 + PostgreSQL + Redis。README 未含安装步骤细节（快速开始为目录链接）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 平台治理与 Agent 运行时解耦，60 秒受管委托凭证通信
-- 上下文防爆体系：溢出落盘、历史视口虚拟折叠、Token 预算软停机
-- 内置教学 Demo、DeerFlow Agent 与平台运维排障助手三套智能体
-- 真实业务会话一键转评测集的持续评测飞轮
+- 平台治理与 Agent 运行时解耦，60 秒 Delegation JWT 受管通信
+- 内置多类 Agent：教学 demo、DeerFlow 生产级、运维排障助手、评测双专家
+- 上下文防爆体系：Spill-to-Disk、历史工具折叠、Head+Tail 截断
+- AI 网关 USD 预算控制与逐调用记账熔断
 
 ## 适用场景
 
-- 为企业搭建私有 AI Agent 平台作为二开模板
-- 治理多租户、多项目的 Agent 运行与审计
-- 对生产环境的 Agent 会话持续构建评测集
+- 企业搭建自有垂直业务的 Agent 平台
+- 需要多租户权限与审计的 Agent 落地
+- 对 Agent 运行做评测、归因与可观测监控
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L37: 本项目为解决这一痛点而生，提供一个**可直接用于二次开发、快速搭建企业私有 AI Agent 平台**的工程底座：
 > L40: - **拥抱主流开源生态，不造封闭轮子**：全面基于 `LangGraph / LangChain` 系列生态设计，深度吸收 `open-swe`、`deepagents` 与 `deer-flow` 的工程思想，原生支持复杂图编
-> L52: |**Runtime Service**|`apps/runtime-service`|**Agent 执行引擎**：LangGraph 图注册、工具与 MCP 装配、会话调度、六大防爆中间件、SSE 事件流保活推送|Python
+> L52: |**Runtime Service**|`apps/runtime-service`|**Agent 执行引擎**：LangGraph 图注册、工具与 MCP 装配、会话调度、六大防爆中间件、评测双专家（出题/诊断）、KV Ca
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `71a3eff73e06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e864d0ceb3ec` · [字段定义](../../DATASET.md)*

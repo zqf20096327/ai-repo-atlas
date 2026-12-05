@@ -2,9 +2,9 @@
 
 ⭐ 168 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/labstack/pitot) · [官网](https://pitot.dev) · 组织维护
 
-**单二进制可观测性平台：接收 OTLP 并以 DuckDB 查询**
+**单二进制可观测平台：接收 OTLP、存 Parquet、用 DuckDB 查询**
 
-Pitot 将 OpenTelemetry 的 traces、logs、metrics 接收（OTLP/gRPC 与 HTTP）并存入本地 Parquet，用 DuckDB 做查询分析，全部打包为一个 Go 二进制加一个数据目录，无外部存储服务。提供 PitotQL 查询语言（无需 AI 提供商）、内置调查 agent、MCP server（供外部 agent 连接）、跨三信号的仪表盘与服务错误率/延迟等告警。配置仅通过环境变量，修改需重启。定位单节点：无集群、无复制、无对象存储层。当前为 pre-release/alpha，接口可能无迁移路径地变动。
+用 Go 编写的单二进制可观测性平台：通过 gRPC 和 HTTP 接收 OpenTelemetry 的 traces、logs、metrics，本地存储为 Parquet，以 DuckDB 做分析查询，提供内置查询语言 PitotQL、仪表盘与错误率/延迟告警。内置自然语言调查 agent，并暴露 MCP 服务器供外部 agent 使用。运行时不依赖外部存储服务，但为单节点设计，无集群与复制。预发布阶段，接口变更不保证迁移路径。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Pitot 将 OpenTelemetry 的 traces、logs、metrics 接收（OTLP/gRPC 与 HTTP�
 
 ## 能力要点
 
-- OTLP/gRPC 与 HTTP 接收，本地 Parquet 存储 + DuckDB 分析
-- 内置调查 agent 与 MCP server，供外部 agent 以自然语言查询遥测
-- PitotQL/Explore 查询不依赖 AI 提供商
-- 一个二进制 + 一个数据目录，单进程含接收、存储、查询、告警、MCP 与 React 客户端
+- 单进程集成 OTLP 接收、Parquet 存储、DuckDB 查询、告警与 Web 客户端
+- 内置调查 agent 与 MCP 服务器，共享同一套类型化查询工具
+- 无 AI provider 时 PitotQL 查询、仪表盘等功能仍可运行
+- 基准测试在 8 vCPU/32GB 机器上每秒接收 507,311 条遥测项
 
 ## 适用场景
 
-- 自托管接收并查询 OpenTelemetry 遥测数据
-- 通过 MCP 让外部 agent 以自然语言调查服务故障
-- 在单机环境中替代多组件遥测栈的部署方式
+- 为微服务收集 traces、logs、metrics 并排查事故
+- 让 AI agent 通过 MCP 查询和调查遥测数据
+- 在单机自托管场景替代多组件存储栈
 
 ## 场景标签
 
- · 领域:可观测性/监控运维
+ · 领域:可观测性/监控
 
 ## 证据(README 行号)
 
-> L20: Pitot keeps OpenTelemetry traces, logs, and metrics in one binary and one data directory, with no
-> L28: - An investigation agent that answers questions about your telemetry in plain language.
+> L27: - Explore and PitotQL for querying telemetry without an AI provider.
+> L97: requires its key at startup. With no provider, chat is disabled and the other features still work.
 > L29: - An MCP server for external agents using the same typed query tools.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `13a3db73db8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d216060e0e8e` · [字段定义](../../DATASET.md)*

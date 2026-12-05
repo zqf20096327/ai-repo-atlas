@@ -2,16 +2,16 @@
 
 ⭐ 90 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
 
-**本地运行的开源 Clay 替代品：表格化线索富集与外联自动化**
+**自托管的 Clay 替代品：本地运行的线索 enrichment 与冷邮件自动化表格**
 
-自托管的表格式数据富集与外联工具，前端已部署、后端 API 在本机运行：每列可配置自主网页研究 agent、AI 邮箱查找（多验证 API 瀑布）、双 agent 外联迭代写作（writer/prospect 循环审稿）、Puppeteer 隐身抓取或 JavaScript 公式。后端内置 OpenAI 兼容网关，跨 6 个免费档推理服务商自动 failover；支持自带 API key 或经 Ollama 运行本地模型。安装需 Node 18+ 与 npm 克隆启动后端，Chromium 浏览器需手动放行本地网络访问。
+Bricks 是一个自托管的数据表格工具，每列可配置为 AI 提示、自主网页搜索 agent、Puppeteer 脚本或 JavaScript 公式，用于线索 enrichment、邮箱查找验证与外联邮件生成。核心机制包括：双 agent（writer/prospect）循环打磨外联文案、验证 API 瀑布（Hunter→MillionVerifier→QuickEmailVerification）、本地 Puppeteer 隐身浏览器池，以及一个 OpenAI 兼容的免费推理网关（6 个免费层级服务商自动故障转移）。需 Node 18+ 与 npm，后端本地运行，前端已部署或可自托管；使用 Chromium 浏览器需关闭本地网络访问限制。AGPL-3.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 列级配置：AI 提示、搜索 agent、Puppeteer 脚本、JS 公式
-- OpenAI 兼容网关 /api/ai/v1 跨 6 个免费档服务商瀑布 failover
-- 双 agent 外联系统：writer 写作、prospect 扮演线索角色审稿直至通过
-- 邮箱查找走 Hunter→MillionVerifier→QuickEmailVerification 验证瀑布
+- 每列可编程：AI 提示、搜索 agent、Puppeteer 脚本、JS 公式
+- 双 agent（writer/prospect）循环直到文案被 persona agent 认可
+- OpenAI 兼容网关 /api/ai/v1，瀑布式调用 6 个免费层级推理服务商
+- 本地 Puppeteer 隐身浏览器池，网络层屏蔽 30+ 分析/追踪域名
 
 ## 适用场景
 
-- 上传 CSV 给公司列批量补全最新融资信息
-- 为销售线索批量查找并验证可送达邮箱
-- 在发送前用扮演式 agent 压测冷外联话术
+- 给 CSV 中的公司列表补充最新融资信息等字段
+- 批量查找并验证可送达的潜在客户邮箱
+- 在本地压力测试后生成外联邮件文案
+- 用本地模型零成本运行 AI enrichment 列
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` `模型网关` · 领域:Agent 开发
+`网页抓取` `AI 写作` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > Bricks is the open-source Clay alternative for lead enrichment and outreach automation, running entirely on your o
+> L3: > Bricks is the open-source Clay.com alternative for lead enrichment, cold email and outreach automation, running en
 > L9: Bricks runs the same workflows — web scraping, AI agents, browser automation, data synthesis — entirely on your own 
-> L16: Bricks spins up a search agent that creates queries, hits the `/api/search` and `/api/reader` backend endpoints, re
+> L26: Two agents run in a loop:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6d5186f7daab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f2fdab8dbfee` · [字段定义](../../DATASET.md)*

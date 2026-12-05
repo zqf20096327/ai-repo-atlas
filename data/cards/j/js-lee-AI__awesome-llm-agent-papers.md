@@ -1,10 +1,10 @@
 # js-lee-AI/awesome-llm-agent-papers
 
-⭐ 122 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护 · 中文 README
+⭐ 122 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护
 
-**LLM 智能体论文精选清单：规划/记忆/工具/多智能体等 228+ 篇**
+**面向构建 LLM agent 者的 200+ 篇论文导读清单**
 
-作为配套综述《LLM Agents: A Survey》的论文清单仓库，收录 228 篇综述参考文献及后续新增论文，按综述结构分为 Surveys、Architectures、Planning、Memory、Tool Use、Multi-Agent、Environments、Applications、Evaluation、Safety 共 10 个章节。每条条目附一句话贡献说明、发表会议/年份，有官方实现时附 [code] 链接。另提供 10 篇入门 Starter Kit、2026 年关注列表、可折叠目录索引，并以 MIT 许可发布，接受 PR 更新。
+作为配套综述《LLM Agents: A Survey》的参考文献超集，收录 228+ 篇论文并持续补充，按 Surveys、Architectures、Planning、Memory、Tool Use、Multi-Agent、Environments、Applications、Evaluation、Safety 十个板块组织。每条目附一句话贡献说明、发表会议/年份，有官方实现时附 [code] 链接。另提供 10 篇入门 Starter Kit、2026 年值得关注论文表、可折叠目录索引，仓库内含综述 PDF，并有 GitBook 在线版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 228+ 篇论文按综述分类法组织为 10 个功能章节
-- 每条附一句话注释、venue/年份与官方实现 [code] 链接
-- 10 篇 Starter Kit 入门清单与按章节计数的可折叠目录
-- 配套 GitBook 在线书籍与后续 Agent Loop 论文清单（524 篇）
+- 228+ 篇论文按综述分类的 10 个板块组织
+- 每条目附一句话注释、发表信息与 [code] 实现链接
+- 10 篇入门 Starter Kit 及 2026 关注名单
+- 多语言版本（英/韩/中/日/葡/西）
 
 ## 适用场景
 
-- 系统入门 LLM agent 研究领域，按 Starter Kit 顺序阅读
-- 为规划、记忆、工具调用等具体方向查找代表性论文与官方代码
-- 撰写综述或调研报告时快速定位相关文献
+- 入门 LLM agent 研究时按 Starter Kit 顺序阅读
+- 为 agent 规划/记忆/工具使用方向查找文献
+- 调研 agent 评测基准与安全（提示注入）相关工作
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b5442399a48c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `df99f6a6ea5e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 158 · jq · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/volcengine/ark-cli) · [官网](https://console.volcengine.com/ark/region:cn-beijing/arkcli) · 组织维护 · 中文 README
 
-**把火山方舟能力接入终端与本地 AI Agent 的 CLI 工具**
+**把火山方舟能力装进终端与本地 AI Agent 的 CLI**
 
-火山引擎出品的命令行工具，将方舟平台的模型调用、图片/视频生成、多模态理解（OCR/语音转写/字幕打轴）、Plan 管理、精调、Endpoint 部署、用量账单与诊断能力封装为 arkcli 命令；并通过 +connect 安装 Ark Skills、配置 Harness/MCP，使 Claude Code、OpenCode、Codex 等本地 Agent 能以自然语言调用这些能力。经 npm 全局安装，支持无浏览器环境的认证登录，单命令即可从提示词得到生成结果或已部署服务。
+火山引擎官方的命令行工具，将火山方舟 MaaS 平台能力封装为 CLI 命令与 Agent Skills：覆盖模型调用、Seedream 生图、Seedance 生视频、OCR/视频总结/语音转写等多模态理解、Plan 套餐管理、精调训练、Endpoint 一键部署、用量账单与诊断。通过 `arkcli +connect` 将 Skills 注入 Claude Code、OpenCode、Codex 等本地 Agent，由 Agent 选择命令并组合调用。经 shell 脚本或 npm 全局安装，支持 SSO 登录与无浏览器环境认证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条命令完成模型调用、图片/视频生成或多模态理解，产物自动下载到本地
-- +connect 将 Ark Skills 注入本地 Agent，支持清理卸载恢复环境
-- 覆盖精调、Endpoint 一键部署、Usage/Billing/Doctor 治理闭环
-- 支持 SSO 登录自动配置身份与 API Key，提供 --no-browser 无浏览器认证
+- 生成媒体、多模态理解、部署 Endpoint 均可单命令完成
+- 内置 Agent Skills，可注入 Claude Code 等本地 Agent
+- 覆盖精调、部署、用量、账单、doctor 诊断全链路
+- 支持 SSO 登录与 --no-browser 无头环境认证
 
 ## 适用场景
 
-- 让 Claude Code 等本地 Agent 通过自然语言调用火山方舟模型与生成能力
-- 在远程开发机、CI 或 Agent 沙箱等无浏览器环境中完成方舟认证
-- 一条命令把基础或精调模型部署为 Endpoint 并管理用量与账单
+- 让本地 Agent 用自然语言调用方舟的生图生视频能力
+- 命令行完成模型选型、Plan 开通到 Endpoint 部署
+- 在远程开发机或 CI 沙箱中管理方舟资源与用量
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L9: 火山方舟模型、生成、多模态理解、Plan、精调、部署、用量、账单和诊断能力，都可以通过 Ark CLI + Skills 交给 Claude Code、OpenCode、Codex 等本地 Agent 调用。
-> L30: Ark CLI 不是让你记住更多命令，而是把火山方舟 MaaS 平台能力变成 Agent 可以调用的工具箱。
+> L28: Ark CLI 不是让你记住更多命令，而是把火山方舟 MaaS 平台能力变成 Agent 可以调用的工具箱。
+> L21: - **Agent 接入**：安装 Ark Skills，配置 Harness / MCP，让本地 Agent 调用方舟能力
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `49e009958ff0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `429fbb381a35` · [字段定义](../../DATASET.md)*

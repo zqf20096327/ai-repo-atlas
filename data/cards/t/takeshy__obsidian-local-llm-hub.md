@@ -2,9 +2,9 @@
 
 ⭐ 102 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
 
-**Obsidian 本地 AI 插件：本地 LLM 聊天、RAG 与工作流自动化**
+**Obsidian 本地 AI 插件：聊天、RAG、MCP 与工作流全离线**
 
-一个 Obsidian 插件，将工作流自动化、RAG、MCP 集成与 agent skills 全部运行在本地环境：聊天历史存为 vault 内 Markdown，RAG 索引存本地，LLM 请求仅指向 localhost（Ollama / LM Studio / vLLM / AnythingLLM），MCP 服务器以本地 stdio 子进程运行。支持自然语言创建与修改工作流（plan→generate→review 流程，无效 YAML 自动重试）、23 种节点的可视化编辑器、事件触发与热键、带文件引用与 Vault 工具（function calling）的流式聊天、语音输入与朗读、本地加密文件与编辑历史。面向安全策略禁止云 API 的用户。
+一个 Obsidian 插件，把 LLM 聊天、RAG 索引、MCP 服务器、工作流自动化、加密与编辑历史整合进本地环境，所有请求仅指向 localhost，聊天记录与索引保存在仓库内。核心是工作流自动化：用自然语言由 AI 生成工作流计划（plan→generate→review，YAML 解析失败自动重试），并提供 23 种节点的可视化编辑器、事件触发器与快捷键。通过 Ollama/LM Studio/vLLM/AnythingLLM 等本地服务接入模型；支持 function calling 的模型可直接读写笔记。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 自然语言生成/修改工作流，含 plan→generate→review 流程与 YAML 解析错误自动重试
-- 23 种节点、12 类别的可视化工作流编辑器，支持事件触发与热键
-- 流式本地聊天：@ 笔记引用、附件、RAG、Vault 工具（12 个 function calling 工具）
-- 语音输入、朗读、语音对话（配合 speech-popup 插件）与本地文件加密
+- 自然语言生成工作流，plan→review 流程带自动重试
+- 23 种节点 / 12 类别的可视化工作流编辑器
+- Vault Tools：function calling 模型直接执行 12 种笔记操作
+- RAG 索引本地保存，支持 rag-sync 节点开机同步
 
 ## 适用场景
 
-- 公司禁止云 API 时在笔记库中运行 AI 自动化
-- 用自然语言把重复笔记操作建成可触发的工作流
-- 对笔记内容做本地 RAG 问答
-- 通过语音与本地下拉模型进行对话式笔记操作
+- 在公司禁止云端 API 的环境里用本地模型做笔记自动化
+- 用事件触发器在启动时自动同步笔记到 RAG 索引
+- 通过语音输入和朗读与本地 LLM 对话
 
 ## 场景标签
 
-`工作流自动化` `RAG` `知识库管理` `聊天机器人` · 领域:效率与自动化
+`聊天机器人` `知识库管理` `RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Local LLM Hub brings the full power of Gemini Helper's workflow automation, RAG, MCP integration, and agent skills t
-> L125: Streaming chat with your local LLM. Thinking display, file attachments, `@` mentions for vault notes, multiple ses
+> L11: Every byte stays on your machine. No API keys sent to the cloud. No vault contents uploaded anywhere. This isn't a 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5d677a457ee5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `28183639afc3` · [字段定义](../../DATASET.md)*

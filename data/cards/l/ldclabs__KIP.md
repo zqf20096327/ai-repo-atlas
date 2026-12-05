@@ -1,10 +1,10 @@
 # ldclabs/KIP
 
-⭐ 92 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ldclabs/KIP) · [官网](https://anda.ai) · 组织维护 · 中文 README
+⭐ 92 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ldclabs/KIP) · [官网](https://anda.ai) · 组织维护
 
-**AI Agent 的持久记忆与学习开放协议**
+**AI agent 持久记忆与学习的开放协议**
 
-KIP（Knowledge Interaction Protocol）是面向 AI Agent 持久记忆与学习的开放协议：将经验、证据、知识与技能组织为可携带、可审计的认知状态。核心机制包括真值中立的 Proposition 与携带立场/证据的 Assertion 分离、读取时经 Epistemic Projection 计算 Belief、三类变更保留独立历史、Watch/action_gate 等主动层机制，以及通过 Outcome Evidence 与 Skill 生命周期连接结果反馈。协议只定义信号，策略由 Brain 实现层持有。当前默认版本 2.0 为规范草案，v1.0 已冻结供迁移参考；仓库不含生产引擎。
+KIP 2.0 定义 agent 记忆的线协议与数据模型：区分命题、断言与信念（读时投影计算），支持三种不可变历史变更、证据溯源、版本化 schema 包，以及 Watch/action_gate/依赖遍历/负载清除四项主动机制；后果通道记录决策结果并支撑 Skill 的 proposed→trialed→adopted→revoked 生命周期。提供 TypeScript 工具链、MCP 服务器、VS Code 扩展与参考实现 Anda Brain，面向构建带持久记忆 agent 的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ KIP（Knowledge Interaction Protocol）是面向 AI Agent 持久记忆与学习�
 
 ## 能力要点
 
-- Proposition 与 Assertion 分离，Belief 为读取时计算结果而非存储字段
-- 三类变更（世界变化/声明有误/记录错误）保持各自历史可审计
-- 认知状态可导出为签名 Cognitive Capsule，导入由目的地治理
-- 协议定义信号，准入/巩固等策略归可替换的 Brain 实现
+- 命题/断言/信念三层模型，信念在读时由 Epistemic Projection 计算
+- 三种变更各自保留历史：世界变化、论断纠错、记录修复
+- 后果通道：Outcome Evidence 由非行动方写入，支撑 Skill 试炼生命周期
+- 提供 MCP 服务器、TypeScript 工具包与 VS Code 扩展等开发工具
 
 ## 适用场景
 
-- 为 AI Agent 提供持久、可审计的记忆服务
-- 需要区分'说过的话'与'当前采信内容'的知识管理
-- 在不同部署间迁移 Agent 认知状态
-- 记录决策的真实结果以修正后续行为
+- 为 agent 提供可审计、可移植的持久记忆层
+- 需要在证据与信念分离前提下管理知识的状态系统
+- 通过真实结果反馈修订 agent 技能与偏好的学习流程
 
 ## 场景标签
 
-`知识图谱` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: # KIP 2.0 — Cognitive State Protocol for Agent Memory
-> L89: KIP does not define an admission threshold, an interruption policy, a salience algorithm, a consolidation schedule,
-> L105: This repository defines the protocol and its tooling; it does not contain a production engine or Brain. Each imple
+> L21: - **Agent integration:** Memory Interface, the Agent memory card, the native KIP 2.0 MCP server (`@ldclabs/kip-mcp`
+> L88: KIP does not define an admission threshold, an interruption policy, a salience algorithm, a consolidation schedule,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7271097df188` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3a53c8310962` · [字段定义](../../DATASET.md)*

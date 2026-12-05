@@ -2,9 +2,9 @@
 
 ⭐ 107 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
 
-**网页忍者游戏的官方源码，供开发者本地搭建运行**
+**网页忍者游戏 TheNinja-RPG Core 4 的官方源码**
 
-TheNinja-RPG.com 游戏的官方源码仓库，技术栈为 Next.js/T3（Clerk 认证、tRPC、Drizzle ORM、Planetscale/数据库、Redis）。README 提供本地开发流程：注册外部服务账号、配置 .env、通过 Makefile 命令安装 Bun 依赖、建表、填充种子数据并启动开发服务器；支持并行 Git worktree 后台服务器管理与测试套件。AI 推理经由 Replicate 服务接入，标记为可选。注意：源码无许可证声明，保留排他版权，不允许大量网络副本传播。
+网页游戏 www.TheNinja-RPG.com 的官方源代码，供想本地搭建与参与开发的用户使用。技术栈基于 T3（Next.js、tRPC、Drizzle 等），本地运行依赖 Clerk 认证等外部服务账号，通过 Make 命令配合 Bun 安装依赖、初始化数据库并启动开发服务器；支持 Git worktree 并行开发、测试套件与多种游戏界面布局。代码未附带开源许可，处于专有版权状态。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ TheNinja-RPG.com 游戏的官方源码仓库，技术栈为 Next.js/T3（Clerk �
 
 ## 能力要点
 
-- 提供 Makefile 一键式本地搭建流程（setup/install/dbpush/seed/start）
-- 支持并行 Git worktree 的后台开发服务器管理（dev-up/dev-status/dev-down）
-- 提供 5 种游戏与欢迎页布局设计，可在设置中选择
-- AI 推理通过 Replicate 可选接入
+- 通过 make setup/install/dbpush/seed/start 完成本地开发环境搭建
+- 可选接入 Replicate 进行 AI 推理
+- 提供五种游戏与欢迎页布局选择器
+- 支持 Git worktree 并行开发与后台服务器管理命令
 
 ## 适用场景
 
-- 本地搭建并运行 TheNinja-RPG 游戏站点
-- 为该游戏贡献代码或研究其 T3 技术栈实现
-- 开发者在真实游戏代码库中学习 Next.js/tRPC/Drizzle 协作方式
+- 在本地运行并开发 TheNinja-RPG 的功能
+- 为游戏贡献代码或研究其技术栈实现
+- 本地复现游戏数据库与开发服务器
 
 ## 场景标签
 
- · 领域:游戏/娱乐
+ · 领域:游戏
 
 ## 证据(README 行号)
 
-> L11: - https://replicate.com/ - for AI inference (optional)
 > L3: This is the official source code for the game www.TheNinja-RPG.com.
+> L15: - https://replicate.com/ - for AI inference (optional)
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `05f94f551b18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `596b39150637` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 130 · Rust · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/yes999zc/home-mate) · [官网](https://mymate.homes) · 个人维护 · 中文 README
 
-**自托管 AI 家庭语音助手核心：音箱/NAS 上运行语音大脑**
+**给旧智能音箱与ESP32/Android设备装上本地语音大脑**
 
-以纯 Rust + Vue 3 重写的自托管家庭语音助手核心：可整体运行于 ARM64 智能音箱（Echo Dot 2、LX06）内部，或在 NAS/家庭服务器以 Docker 模式运行并连接多个瘦网关。语音链路包含唤醒词（hm-kws Zipformer、Silero VAD）、流式语音交互、问答与 Home Assistant 闭环控制；长时任务通过 brain.delegate 异步委托给 Hermes/OpenAI 兼容的家庭主脑 Agent。限制：128 MB LX06 模式为实验性且未经硬件验证；全双工仍在开发中。
+纯 Rust 编写的边缘语音中枢：hm-core 可完整运行于 ARM64 智能音箱（Echo Dot 2、小米 LX06）内部，或以 Docker 形式部署在 NAS/家庭服务器上，统一管理多种异构网关。提供本地唤醒词（Zipformer KWS + Silero VAD）、全双工实时语音对话、DisplayImage 投屏 API、Web 控制台，以及将复杂任务异步委派给 Household Master Brain Agent（兼容 OpenAI 接口的网关）并通过 Home Assistant 闭环控制家居。128 MB 版 LX06 模式标注为实验性且未经硬件验证。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- hm-core 可 100% 运行于 ARM64 音箱内或 NAS Docker 多房间中枢
-- 多网关严格隔离：按设备会话隔离、按硬件族 KWS 灵敏度隔离
-- 复杂任务异步委托家庭主脑 Agent（Hermes/OpenAI 兼容网关）并语音回调
-- 双唤醒词切换：小爱同学原生应答、自定义唤醒词进入 Home Mate
+- hm-core 可 100% 运行在 ARM64 音箱内，无需外部流式服务器
+- 按需全双工 S2S 实时语音对话（火山豆包 Realtime 或 OpenAI-Realtime 兼容本地服务）
+- 四仓库生态：核心 + Linux/ESP32-S3/Android 网关，Northbound v2 协议
+- Master Brain 异步委派长时任务，不阻塞日常语音轮次
 
 ## 适用场景
 
-- 把闲置 Echo Dot 2 或小爱音箱改造成本地语音助手
-- NAS 上部署多房间全屋语音中枢并控制 Home Assistant
-- 用 Android 手机/平板/86 面板作为语音终端
+- 把 Echo Dot 2 / 小米音箱改造成本地可控的语音助手
+- 用 NAS Docker 中枢同时管理音箱、ESP32 屏显终端和多台 Android 设备
+- 通过语音闭环控制 Home Assistant 智能家居
+- 多房间音箱唤醒仲裁与设备隔离部署
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11: ## What is Home Mate (XiaoRui / 小瑞)?
+> L13: **Home Mate (小瑞)** is the next-generation evolution of rui (小瑞), rewritten from scratch in **pure Rust** with a thr
 > L16:  - Unlike first-generation `rui`, Home Mate compresses the voice runtime (`hm-core` + Vue 3 Web Console `:8930` + `
-> L19:  - The edge speaker handles low-latency wake, instant Q&A, music/stories/reminders, and closed-loop Home Assistant 
 > L20:  - Complex long-horizon tasks, cross-tool research, briefings, and fleet diagnostics (`skills/home-mate-fleet`) are
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1ed34eb12757` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `628e664a44f3` · [字段定义](../../DATASET.md)*

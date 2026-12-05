@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/miquido/draive) · [官网](https://www.miquido.com/) · 组织维护
 
-**Python LLM 框架：构建带类型化输出与可观测性的生产级 agent**
+**Python LLM agent 框架：构建生产级 agent 与工作流**
 
-Draive 是由 Miquido 开发的 Python 框架，面向开发者构建 LLM agent 与工作流。核心机制包括：默认生成经过校验的类型化 State 对象、通过 ctx.scope 提供显式状态与依赖生命周期、以 Python 函数加注解方式定义工具、内置 embeddings 与 VectorIndex 支持 RAG、提供 guardrails（moderation 与运行时评估）以及 OpenTelemetry 兼容的日志/指标/追踪。要求 Python 3.15+，通过 pip 安装，各第三方服务以可选 extras 集成。
+由 Miquido 开发的 Python 框架，用于构建生产级 LLM agent 与工作流：默认类型化输出（State 模型）、ctx.scope 显式状态与依赖生命周期管理、Python 函数注解即工具、多模态内容模型、内置检索（embeddings/VectorIndex）、guardrails（审核与运行时评估）、OpenTelemetry 遥测与 CI 评估器。模型可移植，通过 extras 接入 OpenAI/Anthropic/Gemini/Mistral/Cohere/Ollama/vLLM/Bedrock 等，另支持将 Claude Code、Codex 作为托管 agent 运行。要求 Python 3.15+。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Draive 是由 Miquido 开发的 Python 框架，面向开发者构建 LLM agent 
 
 ## 能力要点
 
-- 类型化输出：生成经校验的 State 对象而非字符串
-- Python 函数加注解即定义 LLM 可调用工具
-- 内置 embeddings 与 VectorIndex 支持 RAG 工作流
-- 可选 extras 集成 OpenAI/Anthropic/Gemini/Mistral/Cohere/Ollama/vLLM/Bedrock 等
+- Python 函数注解即可定义为 LLM 可调用工具
+- 类型化结构化输出（schema-aware State 解码）
+- 内置 embeddings 与 VectorIndex 支持检索工作流
+- OpenTelemetry 遥测、评估器与 guardrails
 
 ## 适用场景
 
-- 构建自主 agent 与可复用的 Step 工作流管道
-- 文档信息抽取、音频与图像等多模态处理
-- 为 LLM 应用接入评估、guardrails 与遥测监控
+- 构建自主 agent 并将任意 Python 函数接入 LLM 调用
+- 在 OpenAI/Claude/Gemini/Mistral 等提供方之间切换而不改业务代码
+- 为 LLM 应用接入审核、运行时评估与可观测性
+- 构建含 RAG 检索与结构化 Step 流水线的应用
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a11e2635e5ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4a8a0c5a9331` · [字段定义](../../DATASET.md)*

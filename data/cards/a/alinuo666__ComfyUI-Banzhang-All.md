@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/alinuo666/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
-**ComfyUI 中文插件：低显存跑 MiniMax H3 高清视频生成**
+**面向 ComfyUI 的 MiniMax H3 视频生成中文节点包**
 
-面向 MiniMax H3 视频模型的 ComfyUI 自定义节点包，含 100 个节点，主打三采工作流，可在 6GB 显存 GPU 上生成高清视频。内置多段续写、导演台、AI 制片中枢、钉帧漂移控制、显存管理、深度估计、人脸修复与文本字幕工具。以源码放入 custom_nodes 目录方式安装，需重启 ComfyUI；模型权重与 NVIDIA/Topaz 专有引擎不随仓库分发，需按各自许可获取，缺失时相关节点不生效。仓库采用 GPL-3.0-or-later 许可。
+面向 MiniMax H3 视频模型的 ComfyUI 自定义节点包，以中文为主，围绕"三采工作流"组织，README 说明可在 6 GB 显存环境运行高清视频流程。内置多段续写、导演台、AI 制片中枢、钉帧漂移控制、显存管理、文本与字幕工具，更新日志显示包含人脸修复、深度估计、重播种、分镜切片等节点。安装方式为放入 ComfyUI custom_nodes 目录并重启；MiniMax H3 权重与部分专有引擎不随仓库分发，需按各自许可获取。仓库采用 GPL-3.0-or-later，闭源打包分发需另行联系作者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三采工作流支持 6GB 显存生成高清视频
-- 100 个节点，含导演台、多段续写与 AI 制片中枢
-- 二采纯 img2img 路线不再装载 15GB Qwen 文本编码器
-- ffmpeg 查找统一（系统 PATH/插件自带/自动下载）
+- 三采工作流：二采阶段从 4 分 14 秒降至约 1 分 40 秒，不再装载 15 GB Qwen 文本编码器
+- 首次公开版本包含 100 个节点，覆盖导演台、文案台、媒体架等界面
+- ffmpeg 统一查找：系统 PATH／插件自带／首次自动下载缓存，无需手动安装
+- 模型镜像汇总于夸克网盘，直接下载
 
 ## 适用场景
 
-- 低显存显卡上用 ComfyUI 生成 H3 高清视频
-- 多段续写制作 MV 或短剧并按节拍排片
-- 视频深度估计与人脸修复后处理
+- 在 ComfyUI 里用 MiniMax H3 做多段视频续写与成片制作
+- 低显存环境跑高清视频生成工作流
+- 配合音频波形按节拍制作 MV 分段视频
 
 ## 场景标签
 
-`视频生成` `图像视频处理` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: A Chinese-language ComfyUI custom node pack for video generation with the MiniMax H3 model. Built around the "three-
-> L127: 一个面向 MiniMax H3 视频模型视频生成的 ComfyUI 中文插件。主打三采工作流，6GB 显存也能跑高清视频。
+> L134: 一个面向 MiniMax H3 视频模型视频生成的 ComfyUI 中文插件。主打三采工作流，6GB 显存也能跑高清视频。
+> L136: 内置多段续写、导演台、AI 制片中枢、钉帧漂移控制、显存管理、文本与字幕工具。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `37489c034499` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5e26c44a5f99` · [字段定义](../../DATASET.md)*

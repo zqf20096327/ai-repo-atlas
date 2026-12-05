@@ -2,9 +2,9 @@
 
 ⭐ 97 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Bike4Mind/bike4mind) · [官网](https://bike4mind.com/) · 组织维护
 
-**开源核心的 AI 工作台：notebook、agent、RAG、多模型接入**
+**自托管 AI 工作台：笔记本+智能体+RAG 多模型工作区**
 
-面向用户的 AI 知识平台，提供 notebooks 工作区、自主 ReAct agent、Quest Master 多步任务规划、RAG 知识引擎与 artifact 发布层；可在 Anthropic、OpenAI、Google Gemini、xAI、Ollama 等模型间切换，并支持图像模型。开源核心（BUSL-1.1，两年后转为 Apache-2.0）可 Docker 自托管，含 app、MongoDB、对象存储与队列；多租户托管服务为商业闭源部分。开发侧为 pnpm + Turborepo monorepo（Node 24）。
+开源核心（open-core）的 AI 知识平台，将笔记本、ReAct 自主智能体、RAG 知识引擎（分块、向量检索、集合与标签）、语音图像与多步任务规划（Quest Master）整合在同一工作区，支持在 Anthropic、OpenAI、Gemini、xAI 及本地 Ollama 间切换模型。提供托管服务、桌面客户端与 Docker 自托管三条使用路径；仓库以 pnpm + Turborepo 单体仓库组织，核心引擎以 @bike4mind/* 包发布。商业闭源部分限定为多租户托管服务与增值组件。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- notebook/agent/RAG/图像生成集成于单一工作区
-- 多模型切换：Anthropic、OpenAI、Gemini、xAI、Ollama 本地等
-- Quest Master 多步任务规划，支持并行与 human-in-the-loop
-- Docker Compose 自托管全栈（app + MongoDB + 对象存储 + 队列）
+- 多模型接入：Anthropic/OpenAI/Gemini/xAI/本地 Ollama 及图像模型
+- Quest Master 多步并行任务规划，含视觉审查、联网搜索与人工介入步骤
+- RAG 知识引擎：智能分块、向量搜索、集合与标签
+- 自托管 Docker 部署与桌面客户端（可接 OpenAI 兼容推理服务器）
 
 ## 适用场景
 
-- 在一个工作区里跨多模型做笔记、对话与文档处理
-- 让自主 agent 基于 RAG 知识库执行多步任务
-- 自托管部署于自己的硬件，数据不出本地基础设施
+- 在同一工作区跨多家模型服务商进行对话与知识管理
+- 对自有文档建立 RAG 知识库并让智能体检索作答
+- 在自己的服务器上自托管 AI 工作台并保留数据
 
 ## 场景标签
 
-`RAG` `知识库管理` `图像生成` `AI 助手` · 领域:对话与助手
+`知识库管理` `RAG` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: An open-core AI knowledge platform — a multi-model workspace where notebooks, autonomous agents, and a RAG knowledge
-> L16: - **Notebooks** — the core workspace: chat, documents, and context in one place, across any model.
+> L14: Bike4Mind is an AI-powered knowledge platform that wires a superset of AI technologies together behind one workspac
 > L19: - **AI Agents** — autonomous ReAct-style agents that carry out complex tasks against your tools and knowledge.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `36dbb03e6bf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `11f390f631da` · [字段定义](../../DATASET.md)*

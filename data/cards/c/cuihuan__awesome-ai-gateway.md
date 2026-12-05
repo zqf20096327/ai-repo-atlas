@@ -2,9 +2,9 @@
 
 ⭐ 164 · Python · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
 
-**为工程师提供 240+ AI 网关的选型决策树与成本基准**
+**AI 网关选型清单：280+ 网关的决策树与可复现成本基准**
 
-一份 AI 网关（AI Gateway）选型清单，覆盖 240+ 个托管与自托管开源网关（LiteLLM、OpenRouter、Portkey、Kong、Higress、new-api、Bifrost 等）。按路由、成本、可观测性、合规、缓存、K8s、MCP/agents 等需求组织决策树，附五轴评分、可复现成本基准（单元测试脚本计算、CI 每日刷新 stars）、8 章工作原理手册（兼容性、路由、可观测性、故障转移、缓存经济学、计量、MCP），并追踪 2026 年该领域的整合动态。CC0 许可、双语、声明无厂商赞助；标注部分数据集的复核已逾期。
+面向需要在多个 LLM 服务间做路由、成本与合规取舍的工程师的 awesome 清单：以决策树组织 280+ 个托管与自托管 AI 网关，按成本、可观测性、合规、缓存等需求给出推荐；配套九章手册讲解网关的工作机制与失效模式；成本数据由带单元测试的脚本从公开定价数据计算，附标注日期的证据；CC0 许可、双语、声明无厂商赞助与联盟链接。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 240+ 网关的需求导向决策树，按成本/合规/自托管等分支推荐
-- 可复现成本基准：同一 100K-token 报告在不同模型间存在 106 倍价差
-- 8 章手册讲解网关工作原理与失效模式，每条结论附日期化证据
-- 2026 年行业整合追踪（归档、收购事件表）与独立延迟实测数据
+- 280+ AI 网关的决策树与分场景快速推荐
+- 九章手册讲解网关路由、缓存、计费、故障转移机制
+- 成本基准由带单元测试的脚本计算，数字可自行验证
+- 含网关延迟独立测量与协议兼容性测试数据
 
 ## 适用场景
 
-- 我要自托管一个多模型接入网关，需要按功能与开销挑选
-- 我想降低 Claude Code / Cursor 的账单，需要知道哪些路由方案兼容
-- 我关心提示词数据的留存与训练政策，需要对照数据保留矩阵选网关
-- 我需要了解 AI 网关领域 2026 年的归档与收购动态
+- 为项目挑选一个 AI 网关并理解取舍依据
+- 降低多模型调用的成本并核验计费数字
+- 评估网关对 Claude Code 等编码代理的兼容性
+- 审计现有网关的缓存折扣与提示词数据保留策略
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI Gateway Awesome
-> L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 240+ gateways, 
-> L61: > **Why this matters:** the same task can cost **100× more** depending on the model behind your gateway. An **AI ga
+> L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 280+ gateways, 
+> L26:  Decision tree: which AI gateway should you use? Hosted (OpenRouter, Vercel, Cloudflare, Bedrock, Azure, Vertex, Po
+> L101: _The list tells you **which** gateway; these chapters teach you **how they work and why they fail** — same evidenc
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `38ac17a12b05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `bac0bae90374` · [字段定义](../../DATASET.md)*

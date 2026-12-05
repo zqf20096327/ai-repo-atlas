@@ -2,16 +2,16 @@
 
 ⭐ 99 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
 
-**自托管工作区：人与 AI agent 协作完成任务**
+**自托管的成员与 AI bot 协作工作区**
 
-Sugabots 是自托管的多人与 AI agent 协作工作区：用户创建 bot 并组织进共享 pod，线程内可使用内置工具与 MCP 连接，bot 之间可互相求助且过程留痕。每个 bot 可绑定不同模型（Anthropic、OpenAI、兼容服务或本地模型），支持定时/webhook/GitHub 事件触发任务、工具调用审批、代码沙箱、用量计费统计与角色权限。数据存于用户自有数据库；通过一键脚本或 Docker 部署，需 Docker 与 Docker Compose。
+自托管工作区：用户创建 bot，与团队成员一起加入项目，运行可调用内置工具与 MCP 连接器的聊天。每个 bot 可绑定不同模型（Anthropic、OpenAI、兼容服务或本地模型），bot 之间可在同一聊天中互相引用协作；连接 Linear、Notion、Stripe 等服务时支持工具执行审批；支持 webhook/GitHub 事件触发的自动化，bot 可在专属计算机上运行代码与浏览网页。数据存于本地安装，提供按 bot 与模型的用量成本统计。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,25 @@ Sugabots 是自托管的多人与 AI agent 协作工作区：用户创建 bot �
 
 ## 能力要点
 
-- 共享 pod 中多人可见相同的聊天、结果与审批记录
-- 每个 bot 可配置不同模型，包括本地模型服务器
-- 支持 Linear、Notion、Stripe、Jira、任意 MCP server 与 HTTP API 接入，工具调用可设审批
-- 定时任务/webhook/GitHub 事件触发，bot 可在隔离沙箱运行代码
+- 每个 bot 可绑定不同模型，含本地模型与 OpenAI/Anthropic 兼容服务
+- bot 可在同一聊天中互相引用协作
+- 工具连接器支持人工审批（哪些立即执行、哪些需确认）
+- webhook/GitHub 事件触发自动化，bot 可运行代码并浏览网页
 
 ## 适用场景
 
-- 团队在共享空间里与多个 bot 协作起草回复、核对折扣
-- 给 bot 安排每日定时任务并回看其产出
-- 接入自有 API 与 MCP server，让 bot 在审批下执行工作
-- 自托管并统计各 bot/模型的用量与成本
+- 团队与多个 AI bot 在同一项目中共享聊天与结果
+- 让 bot 定时或按事件执行例程并汇报给团队
+- 接入 Linear/Jira/Stripe 等 API 让 bot 代为执行工作并可控审批
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `聊天机器人` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Sugabots is a self-hosted workspace where people and AI agents work together.
-> L9: Everything stays in your own database. Bots use the model providers you choose,
-> L51: Connect Anthropic, OpenAI, any OpenAI- or Anthropic-compatible service, or a
+> L3: Sugabots is a self-hosted workspace where members and bots work together.
+> L52: Connect Anthropic, OpenAI, any OpenAI- or Anthropic-compatible service, or a
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2ccb153db1a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4ba7a1788a71` · [字段定义](../../DATASET.md)*

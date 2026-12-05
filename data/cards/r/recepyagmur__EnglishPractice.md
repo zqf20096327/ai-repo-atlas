@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/recepyagmur/EnglishPractice) · 个人维护
 
-**为土耳其语使用者提供的本地离线 AI 英语口语/写作练习应用**
+**面向土耳其语者的本地离线英语口语/写作练习应用**
 
-面向土耳其语使用者的完全离线、可移植英语练习应用：本地 AI 语音/文字对话并即时纠错，A1–C1 分级课程与水平测试，土耳其语配音教师讲解，词汇表与间隔重复，YDS 风格限时测验及进度跟踪。所有组件（Python、Ollama、模型、数据）均存放于单一文件夹内，不写入系统；通过双击脚本或 bash 脚本运行安装向导，包含硬件扫描、模型适配评估、断点续传及维护模式。支持 Windows 10/11、Linux 和 Apple Silicon macOS（macOS 支持未经真实设备测试）。
+便携式本地应用：将 Python、Ollama、模型与数据全部置于单一文件夹内，不向系统安装组件，安装后无需联网。功能包括与本地 AI 的语音/文字英语对话与即时纠错（错误类型固定列表、更自然表达建议）、A1–C1 分级课程与测试、土耳其语语音教师、发音标记、词汇间隔重复、YDS 风格限时测试与进度跟踪。语音链路为 Whisper 语音识别与 Kokoro 语音合成，翻译用 TranslateGemma。提供 Windows 双击脚本与 Linux/macOS 的 bash 脚本及浏览器安装向导，含硬件扫描、模型适配性评级与速度测试。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 AI 语音/文字对话、即时纠错（错误类型固定列表与统计）
-- A1–C1 共 50 课，含商务英语与约 23 种即时判题练习
-- 安装向导：硬件扫描、模型适配标识（推荐/可运行/缓慢/无法容纳）、断点续传
-- 土耳其语配音教师（Kokoro TTS）、Whisper 语音识别与发音提示
+- 语音/文字对话与逐句即时纠错（错误类型列表、发音置信度标记）
+- 本地 Ollama 运行语言模型，Whisper 转录 + Kokoro 合成土耳其语语音教师
+- A1–C1 课程（50 课）、单词列表、间隔重复与 YDS 风格限时测试
+- 安装向导含硬件扫描与模型适配评级，支持跨计算机文件夹搬迁与 Google Drive 同步
 
 ## 适用场景
 
-- 在无网络环境下练习英语口语并获得纠错
-- 按 A1–C1 级别系统学习并做 YDS 风格限时测验
-- 在一台离线的笔记本电脑和一台台式电脑之间通过 Google Drive 同步进度
+- 工作成年人在无网环境下练英语口语并获得纠错反馈
+- 按 A1–C1 等级系统学习语法与商务英语课程
+- 备考 YDS 类限时笔试
+- 在外接硬盘/笔记本之间携带整套学习环境
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: Tamamen ücretsiz, çevrimdışı ve **taşınabilir** İngilizce konuşma/yazma pratiği uygulaması.
 > L6: Türkçe konuşan, özellikle çalışan yetişkinler için: yerel bir yapay zekâyla sesli ya da yazılı İngilizce sohbet ve a
 > L104: **`Baslat.bat`'a çift tıklayın.** Uygulama içindeki Ollama'yı başlatır, modeli belleğe yükler ve
+> L118: - Konuşma tanıma (Whisper) dili İngilizce'ye sabittir; hatalarınız düzeltilmeden yazıya dökülür,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `0c437b76d47b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ee5bb226fe5e` · [字段定义](../../DATASET.md)*

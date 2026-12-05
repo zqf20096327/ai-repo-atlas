@@ -2,9 +2,9 @@
 
 ⭐ 165 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/y0sif/whisrs) · [官网](https://y0sif.github.io/whisrs/) · 个人维护
 
-**Linux 桌面语音工具：听写、朗读、会议转录与语音驱动编码代理**
+**Linux 桌面语音工具：按键说话即输入，可云端或离线**
 
-面向 Linux 桌面的语音工具守护进程与 CLI：按热键说话，文字以真实按键输入到光标处，覆盖 Wayland 与 X11（Hyprland、Sway、Niri、GNOME、KDE）。功能含听写、朗读选中文本、LLM 改写、语音驱动编码代理（Claude Code、OpenCode、Codex、GitHub Copilot），以及录制麦克风与系统音频生成带说话人名的 Markdown 会议转录。语音识别可选云后端（Groq、Deepgram、OpenAI、OpenRouter）或经 whisper.cpp 完全离线。Rust 编写，MIT 许可，另提供安装脚本、AUR、Nix 与预编译包。
+用 Rust 编写的 Linux 桌面语音后台守护进程与 CLI：按热键口述后文字以真实按键形式输入光标处；支持 Wayland 与 X11（Hyprland、Sway、Niri、GNOME、KDE）。功能覆盖听写、选中文本朗读（TTS）、LLM 改写指令、给 Claude Code/OpenCode/Codex/Copilot 等 coding agent 的语音入口，以及把麦克风与系统音频转成带时间戳与说话人标注的会议记录。语音识别后端可选 Groq/Deepgram/OpenAI/OpenRouter 云服务或本地 whisper.cpp 完全离线运行。安装提供安装脚本、AUR、cargo、Nix 与预编译 tarball，MIT 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 听写以键盘布局真实按键输入，支持 AltGr 与死键
-- 云后端与 whisper.cpp 本地离线（Vulkan/CUDA/HIP GPU 加速）双模式
-- 语音驱动编码代理与只读 MCP 服务器供 agent 检索录音
-- 会议转录输出带时间戳与说话人名的 Markdown，可附 LLM 摘要
+- 听写以真实键盘按键输入，支持各键盘布局（含 AltGr 与死键）
+- whisper.cpp 本地离线运行，可经 Vulkan/CUDA/HIP 移到 GPU
+- 语音驱动 LLM 改写与 coding agent 语音入口（可配热键与浮窗）
+- 会议录音生成带时间戳、说话人名的 Markdown 记录，并提供 MCP 只读服务器
 
 ## 适用场景
 
-- 在 Wayland/X11 任意应用中按热键语音输入文字
-- 完全离线环境的本地语音识别与朗读
-- 用语音向编码代理下达任务并听取口头回复
-- 录制并转录线上会议为带说话人名的文本
+- 在任意应用里按键说话完成文字输入
+- 完全离线环境下做语音听写与转录
+- 用语音给 coding agent 下达任务并听其口头回复
+- 录制会议并生成带说话人名的文字记录
 
 ## 场景标签
 
-`语音识别` `语音合成` · 领域:内容生成
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `c6c2c37801fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f85cf6d177f3` · [字段定义](../../DATASET.md)*

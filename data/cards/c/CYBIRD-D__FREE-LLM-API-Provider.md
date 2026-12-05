@@ -2,9 +2,9 @@
 
 ⭐ 129 · 推送 2026-12-01 · [GitHub](https://github.com/CYBIRD-D/FREE-LLM-API-Provider) · 个人维护 · 中文 README
 
-**免费 LLM API 平台汇总清单：含限额与账号要求（含中国平台）**
+**免费 LLM API 平台汇总清单：含速率限制与中国平台**
 
-以目录形式追踪可通过 API 免费调用的 LLM 推理平台，逐条记录各平台的账号条件、速率限制（RPM/TPM/RPD）、免费额度类型、OpenAI 兼容端点与模型目录，并提供通用接入指引（注册、获取 API Key 与 Endpoint）。区分免费调用、一次性试用额度与 $0/月按量付费三类形态；标注各条目最后核查日期。覆盖 Google、NVIDIA、Groq 等国际平台与 AMD 中国站、魔搭、火山引擎等中国平台，并注明额度可能变动、不构成保证。
+以目录形式跟踪可通过 API 免费调用的 LLM 推理平台，逐平台记录官方链接、OpenAI 兼容端点、免费额度刷新方式、速率限制（RPM/TPM/RPD）与模型/价格表，覆盖 Google、NVIDIA、Groq、Cerebras、AMD 等，并单列中国大陆平台（AMD 中国站、ModelScope、火山引擎、B站 Index-Translate 等）。区分免费调用、一次性试用额度与免月费按量付费三类，条目标注最近核查日期，已失效免费层用删除线标注并说明变更（如 Ollama 转为按量付费）。多语言版本，纯文档清单，无代码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 逐平台记录免费额度类型、速率限制与端点地址
-- 区分免费调用/一次性试用额度/$0 月费按量付费
-- 包含中国平台（AMD 中国站、ModelScope、火山引擎等）
-- 标注最后核查日期并说明额度可能变动
+- 逐平台记录 OpenAI 兼容端点与速率限制表
+- 区分免费调用、一次性试用额度与按量付费三类
+- 包含中国大陆平台专节与中文版本
+- 条目带核查日期，失效免费层以删除线标注
 
 ## 适用场景
 
-- 想找有免费额度的 LLM API 做个人项目
-- 对比各平台免费层的速率限制再注册账号
-- 接入支持 OpenAI 兼容端点的工具时寻找免费后端
+- 为应用寻找可免费调用的 LLM API 平台
+- 比较各平台免费额度和速率限制
+- 查找中国大陆可直连的 LLM API 渠道
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: This directory tracks **free LLM inference APIs**, their account requirements and rate limits (including CN provider
+> L11: 免费 LLM API 平台汇总（包括中国大陆平台）。**免费调用、一次性试用额度和按量付费（免月费）应分别判断**。
 > L39: ## Content/目录
-> L44: ## Global Platform
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e934dcbd46de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f6dbe2a79bd9` · [字段定义](../../DATASET.md)*

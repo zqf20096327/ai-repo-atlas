@@ -2,9 +2,9 @@
 
 ⭐ 172 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhenHaoFu810/StataFlow) · [官网](https://pypi.org/project/StataFlow/) · 个人维护 · 中文 README
 
-**面向研究者的 Stata 对齐计量经济学 Python 库**
+**对齐 Stata 的 Python 计量经济学回归库，供研究者拟合模型**
 
-Python 计量经济学库，提供 14 个 Stata 风格估计命令（regress、reghdfe、ivregress_2sls、logit、csdid、rdrobust 等），覆盖高维固定效应、工具变量、PPML、DID 与断点回归。双层 API：Stata 兼容命令层与 Python 原生估计层。开发以验证为先：40 个用例与 Stata 17 做系数与标准误的字段级比对（最大偏差 2.48e-7），不支持的参数会被硬性拒绝。需 Python 3.10+，核心依赖 NumPy/pandas/SciPy/scikit-learn/PyYAML；复现 Stata 验证用例需本地 Stata 17。
+面向经济学/金融研究者的 Python 计量库：提供 14 条与 Stata 命令对齐的估计命令（OLS/固定效应、IV、Logit/Probit/Poisson/PPML、DID、断点回归），含 Stata 兼容命令层与 Python 原生估计器两层 API，支持高维固定效应 MAP 吸收、聚类稳健 VCE 与弱工具诊断。按文档化支持面做字段级 Stata 17 验证并公布偏差报告。运行无需 Stata 许可，要求 Python 3.10+，从 PyPI 用 pip 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 计量经济学库，提供 14 个 Stata 风格估计命令（regress、r
 
 ## 能力要点
 
-- 14 个 Stata 风格估计命令，含 reghdfe、ivreghdfe、ppmlhdfe、csdid、rdrobust
-- Stata 兼容命令层与 Python 原生估计层双层 API
-- 40/40 用例与 Stata 17 做系数/标准误字段级验证，最大偏差 2.48e-7
-- Stata 风格自适应结果表，notebook 输出转义 HTML
+- 14 条估计命令与 Stata 17 对照验证，公布系数/标准误最大偏差
+- Stata 兼容命令层与 Python 原生估计器双层 API
+- 高维固定效应（MAP 吸收）、IV（2SLS/GMM2S/LIML）、DID 与 RD 等因果推断方法
+- result.display()/to_html() 输出完整 Stata 风格结果表
 
 ## 适用场景
 
-- 从 Stata 迁移到 Python 工作流时保持既有实证惯例
-- 经济学/金融研究中做固定效应、IV、DID、RD 估计并核验与 Stata 的一致性
-- 在 notebook 中生成 Stata 风格的回归结果表
+- 在 Python 中复现 Stata 计量结果并核对系数与标准误
+- 做 DID 事件研究、IV 或断点回归的因果推断分析
+- 处理带高维固定效应的面板数据回归
 
 ## 场景标签
 
-`金融量化` `科研工具` · 领域:学习与行业
+ · 领域:科研工具/计量经济学
 
 ## 证据(README 行号)
 
-> L32: - **14 estimation commands in Python**: `regress`, `xtreg_fe`, `areg`, `reghdfe`, `ivregress_2sls`, `ivreghdfe`, `l
-> L40: - **Causal inference**: BJS DID imputation, Sun-Abraham event-study interactions, Callaway-Sant'Anna DID, and sharp
+> L19: StataFlow lets researchers fit models in Python with familiar Stata commands and inspect coefficients, standard err
+> L23: - **14 estimation commands in Python**: `regress`, `xtreg_fe`, `areg`, `reghdfe`, `ivregress_2sls`, `ivreghdfe`, `l
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `e06bc7f69f13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e627f9c565db` · [字段定义](../../DATASET.md)*

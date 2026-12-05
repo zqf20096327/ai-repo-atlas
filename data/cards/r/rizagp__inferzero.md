@@ -1,10 +1,10 @@
 # rizagp/inferzero
 
-⭐ 130 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护 · 中文 README
+⭐ 130 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护
 
-**在 Intel 核显笔记本上运行本地 LLM 的推理引擎**
+**在 Intel 核显上本地运行 LLM 的 C++ 推理引擎**
 
-用 C++ 基于 Level Zero 从零编写的推理引擎，面向 Intel 集成 GPU（Xe-LPG/Xe2/Xe3），直接加载 GGUF 模型文件，提供兼容 OpenAI、Anthropic 与 Ollama 的 API 及带网页搜索与语音对话的 Web UI，可一条命令接入 Pi 编码 agent。通过 DP4a 单元构建矩阵运算、从 SSD 流式读取 MoE 专家权重、支持投机解码；所有模型对照独立 f32 CPU 实现校验精度，并公布困惑度与延迟对比数据。
+用 C++ 基于 Level Zero 从零编写的推理引擎，面向 Intel 集成显卡（Xe-LPG/Xe2/Xe3）及 Arc 独显。直接读取 GGUF 文件，提供兼容 OpenAI、Anthropic、Ollama 的 API 与 Web UI（含网页搜索、语音对话、PDF/图像 OCR、长文档读取），一条命令接入 Pi 编码代理。通过 int8 DP4a、MoE 专家从 SSD 流式加载、投机解码（MTP/DFlash2）等机制运行，并与 llama.cpp 的速度和困惑度对照。Windows 提供打包发布，Linux 提供压缩包、Docker 与 compose 文件。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 加载 GGUF（IQ1-IQ4、Q2_K-Q8_0、MXFP4、NVFP4 等量化类型）
-- 提供 OpenAI/Anthropic/Ollama 兼容 API 与 Web UI（搜索、语音对话、转录）
-- MoE 专家权重从 SSD 流式读取，支持大于显存的模型
-- 投机解码（MTP 块 + DFlash2 drafter）并给出确定性输出保证
+- 直接加载 GGUF，提供 OpenAI/Anthropic/Ollama 兼容 API 与 Web UI
+- MoE 专家从 SSD 流式加载，可运行超过 GPU 显存的模型
+- MTP 与 DFlash2 投机解码，输出与普通解码一致
+- 每个模型对照独立 f32 CPU 实现校验精度并测量困惑度
 
 ## 适用场景
 
-- 在无独立显卡的 Intel Core Ultra 笔记本上本地运行 LLM
-- 为 Pi 编码 agent 提供本地模型后端
-- 通过 Web UI 在浏览器或手机上进行网页搜索问答与语音对话
-- 在 Arc B580/A770 等独立显卡上做实验性推理
+- 在没有独显的 Intel Core Ultra 笔记本上本地运行大模型
+- 为编码代理接入本地 LLM 服务
+- 通过 Web UI 进行带网页搜索和语音的对话
+- 转写并总结音视频会议录音文件
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L6: **Fast local LLMs on an Intel laptop iGPU.** A from-scratch inference engine for **Intel integrated GPUs
-> L8: C++ on **Level Zero**. It loads GGUF files directly, serves an **OpenAI-, Anthropic- and Ollama-compatible API with
-> L30: - **Built for agents and long documents**: prompt and session caches (a new message only processes itself), system
+> L3: **Fast local LLMs on an Intel laptop iGPU.** A from-scratch inference engine for **Intel integrated GPUs
+> L5: C++ on **Level Zero**. It loads GGUF files directly, serves an **OpenAI-, Anthropic- and Ollama-compatible API with
+> L16: - **Prompts 2.7-7.4x faster than llama.cpp** (Vulkan / SYCL) on the same GGUF files and laptop, by building every
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5993af708393` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3746b72a5add` · [字段定义](../../DATASET.md)*

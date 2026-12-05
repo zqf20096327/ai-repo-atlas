@@ -2,15 +2,15 @@
 
 ⭐ 119 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管开源社交监听：本地 LLM 筛选平台上的相关帖子**
+**开源自托管社交监听：本地 LLM 筛选社媒提及**
 
-自托管社交监听工具：将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用户用自然语言描述关注点，由任意 OpenAI 兼容端点（Ollama、vLLM、llama.cpp、LM Studio 或托管 API）运行的 LLM 对新帖评分，匹配项经 semantic_filter 门槛后通过 webhook、OpenBower 信号或日志送达。Docker+uv 一键 quickstart，magpie CLI 管理认证、feed、watch 与 action 链，后台调度用 make 启停，Apache 2.0 许可，UI/托管版在路上。
+自托管的社会化监听工具：将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用自然语言描述相关性标准，由任意 OpenAI 兼容端点（本地或托管）的 LLM 对每条新帖评分，命中的内容经 webhook、OpenBower 信号或日志交付。提供 magpie CLI 管理 feed、watch、token 与交付记录，后台调度分四阶段运行，升级时保留数据库数据。UI 尚在开发中，当前结果输出到终端与日志。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 自然语言描述监听标准，本地 LLM 对每条新帖评分过滤
-- 支持 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 来源
-- action 链架构：semantic_filter 门控后 webhook/OpenBower/日志交付，含即时与摘要两种模式
-- BYO LLM：任何 OpenAI 兼容 /v1 端点均可，交付调用可逐条检查
+- 自然语言相关性描述 + LLM 语义过滤评分，替代人工刷帖
+- BYO LLM：Ollama/vLLM/llama.cpp/LM Studio 等 OpenAI 兼容端点均可接入
+- Feed/Watch 抽象与 action chain（semantic_filter→webhook/bower/log），支持即时与摘要两种交付
+- curl 一键 quickstart，Docker + uv 运行，Apache 2.0 全栈开源
 
 ## 适用场景
 
-- 监控社媒上关于自己产品的讨论与提问并当天回应
-- 监听用户对竞品的不满与替代品求推荐
-- 自托管替代付费社交监听 SaaS，数据与模型自己掌控
+- 监控社媒上关于自己产品的提及并及时回应
+- 发现正在遭遇我的产品所解决问题的潜在用户提问
+- 自托管替代闭源 SaaS 社交监听工具，用自己的模型控制成本
 
 ## 场景标签
 
- · 领域:社交监听/舆情监控
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L21: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
 > L67: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
+> L186: Social listening is a crowded market (Brand24, Mention, Octolens, Syften, and tools like OutX that pair monitoring
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0012a46594e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6848c1514ffe` · [字段定义](../../DATASET.md)*

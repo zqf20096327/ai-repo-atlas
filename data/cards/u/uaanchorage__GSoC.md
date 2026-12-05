@@ -2,9 +2,9 @@
 
 ⭐ 119 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/uaanchorage/GSoC) · [官网](https://www.uaa.alaska.edu/research) · 组织维护
 
-**阿拉斯加大学 GSoC 项目创意清单：为贡献者提供可申请课题**
+**阿拉斯加高校 GSoC 研究课题清单，含海岸线提取等 AI 项目**
 
-University of Alaska（UAA/UAF）研究者和阿拉斯加开源组织作为导师方发布的 Google Summer of Code 项目创意页面，2027 年为第四次参与。清单列出 3 个具体项目（海岸线自动提取、DREAMS 地点-情感邻近性建模、WATER 边缘工作流分配框架），每个条目含导师联系方式、现状、预期成果、所需技能、源码链接、工作量与难度，并提供贡献者指南、AI 使用政策和自行提案模板。面向全球开源贡献者，部分课题含研究成分，可成为论文作者或合著者。
+阿拉斯加大学（UAA/UAF）作为 Google Summer of Code 指导组织的课题列表页，收录面向全球贡献者的开源项目构想，覆盖医疗、气候科学、极地科学等研究领域。每个课题给出导师联系方式、概述、现状、预期成果、所需技能、工作量与难度，部分课题支持以第一作者发表研究论文。已列出的课题包括基于卫星影像的海岸线自动提取（Python/机器学习）与基于 Elixir 的人畜共患病预测仪表盘。页面另附贡献者指南与 AI 工具使用政策链接。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ University of Alaska（UAA/UAF）研究者和阿拉斯加开源组织作为导�
 
 ## 能力要点
 
-- 3 个 2027 GSoC 项目条目，含导师、技能要求与难度标注
-- 每个项目给出源码仓库与讨论区链接
-- 提供贡献者指南、申请模板与 AI 工具使用政策
-- 课题聚焦医疗健康、气候/极地科学等领域，含研究成分
+- 收录多个带研究成分的 GSoC 课题，可合作发表论文
+- 课题[1]：从 PlanetLabs 影像自动提取海岸线并建模侵蚀变化（DeepWaterMap/NDWI）
+- 课题[2]：GUARDA Elixir 网关扩展为疾病预测与管理仪表盘
+- 每个课题标注导师、技能要求、工作量与难度等级
 
 ## 适用场景
 
-- 查找可申请的 GSoC 课题并与导师建立联系
-- 了解海岸线提取、医疗工作流等研究方向的开放问题
-- 按模板提交自己与阿拉斯加相关的开源项目提案
+- 查找可申请 GSoC 并参与科研的课题
+- 寻找医疗/气候/极地方向的开源研究合作机会
 
 ## 场景标签
 
@@ -37,9 +36,8 @@ University of Alaska（UAA/UAF）研究者和阿拉斯加开源组织作为导�
 
 ## 证据(README 行号)
 
-> L7: We represent the 49th state, Alaska. Anchorage, the largest city in Alaska, has a vibrant open-source community. Thr
-> L13: # Project Ideas
-> L14: Many of the ideas proposed here have a research component. Contributors who work on these ideas have the potential 
+> L11: # Project Ideas
+> L3:  2027 will be our fourth time participating in the Google Summer of Code (GSoC) as a mentoring organization, and we 
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `59f5a98ca95c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bc5f6a4309c6` · [字段定义](../../DATASET.md)*

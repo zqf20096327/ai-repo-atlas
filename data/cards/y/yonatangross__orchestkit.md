@@ -33,7 +33,7 @@ MIT 许可的开源插件市场：面向 Claude Code、Cursor、Codex 等 8 个�
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码生态
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

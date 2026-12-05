@@ -2,9 +2,9 @@
 
 ⭐ 122 · C++ · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
 
-**让音乐人在 DAW 内直接调用 AI 音乐模型的 VST3/AU 插件**
+**在 DAW 内直接调用 8 个 AI 音乐模型生成音频的 VST3/AU 插件**
 
-基于 JUCE 的音频插件（VST3/AU + 独立运行版），将 8 个 AI 音乐模型（YuE2、stable-audio-3、MusicGen、stable-audio-open-small、Foundation-1、ACE-Step、Melodyflow、Magenta Realtime）与一个基于 stems.cpp 的本地 stem 分离器集成进 Ableton、FL Studio、Logic 等 DAW 工作流。支持录制缓冲送入模型做生成、续写、变换与循环，输出可作为 MIDI 拖入工程。后端可选远程自托管（DGX Spark）或通过配套 gary4local 本地运行（需 GPU，10GB+ VRAM）。Windows/macOS 提供安装包，Linux 为 preview。
+基于 JUCE 的音频插件（VST3/AU/独立版），面向在 Ableton、FL Studio 等 DAW 中工作的音乐人，把 yuey(YuE2)、sa3(stable-audio-3)、gary(musicgen)、jerry(stable-audio-open-small)、rc-jerry(foundation-1)、carey(ace-step)、terry(melodyflow)、darius(magenta-realtime) 八个音乐生成/变换模型接入音轨，并内置基于 stems.cpp 的本地分轨器。后端可选远程托管或本地 gary4local 应用（Windows CUDA/Vulkan、Linux Vulkan、macOS Metal）。插件本体无需编译，从发布包安装。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 个 AI 音乐模型嵌入 DAW：文本生成音乐、音频续写、变换、BPM/调性感知循环
-- 内置 stems.cpp stem 分离器，在本机拆分输出或录音缓冲
-- 生成的乐谱可编辑并以 MIDI 拖入 DAW，支持 .mid/.midi/.alc 文件
-- 远程后端与本地 gary4local（CUDA/Vulkan/Metal）双路径，支持局域网配对
+- 在 DAW 内直接生成、续写、变换音频并可作为 MIDI 拖入工程
+- 八模型接入与内置本地 stem separator（stems.cpp）
+- 远程后端与本地 gary4local 双路径，支持跨机部署（端口 8020 + 配对令牌）
+- yuey 支持记录转谱、乐谱编辑、BPM/调性感知与 LoRA 风格
 
 ## 适用场景
 
-- 在 Ableton/FL Studio 会话内直接生成或续写音频片段
-- 把自己录制的吉他/人声用 AI 变换为其他音色或完整编排
-- 从录音转录生成乐谱并导出 MIDI 继续编曲
-- 分离生成结果或录音的各个 stem 做后期处理
+- 在 DAW 会话内用文本提示生成/续写音乐片段
+- 把录音 buffer 变换为其他音色或重制为不同风格
+- 将生成乐谱拖入工程作为 MIDI 继续编辑
 
 ## 场景标签
 
- · 领域:音乐制作/音频 AI
+ · 领域:音乐制作/AI 音频工具
 
 ## 证据(README 行号)
 
+> L5: a VST3/AU plugin for musicians who want AI to meet them where they actually
 > L44: gary4juce now gives you **eight AI music models** directly in your DAW:
-> L55: and one thing that isn't a model you prompt: a **stem separator**, built on
-> L162: - **remote backend** - self-hosted on a DGX Spark, free for now, limited to the models I have loaded
+> L169: - **localhost** - your machine, requires GPU, full control
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `eb2ec62d432b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b9cad926e05e` · [字段定义](../../DATASET.md)*

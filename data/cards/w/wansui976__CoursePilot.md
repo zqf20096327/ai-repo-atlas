@@ -2,15 +2,15 @@
 
 ⭐ 101 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wansui976/CoursePilot) · [官网](https://wansui976.github.io/CoursePilot/) · 个人维护 · 中文 README
 
-**本地优先 AI 网课学习工作台：生成字幕笔记并复习**
+**面向网课学习者的本地优先 AI 学习工作台**
 
-基于 Tauri（React/Rust）的桌面与移动应用，导入网课视频后自动走完语音识别、字幕纠错、章节、笔记、脑图、课件截取与 OCR、练习题等处理流程，问答带时间戳出处，内置 FSRS-4.5 间隔复习与费曼复述。支持 B 站/YouTube/本地文件/网盘导入，四端（macOS/Windows/iOS/Android）通过 WebDAV 网盘同步。本地转写内置 SenseVoice/Qwen3-ASR，大模型需自配 API Key，仅用本地识别与 OCR 可完全离线。
+基于 Tauri（React+Rust）的本地优先学习应用：导入 B 站、YouTube、本地文件或网盘中的课程视频后，自动走完语音识别、字幕纠错、章节划分、笔记、脑图、练习题与课件 OCR 的处理流水线；提供带时间戳与课件页码出处的课程问答、FSRS-4.5 间隔复习、费曼复述与拍题找讲解。语音识别支持 SenseVoice/Qwen3-ASR 本地模型，LLM 通过用户自己的 API Key（支持 OpenAI 兼容、Anthropic、Gemini、Ollama、Azure 五种协议）调用；全部资料存本地。提供 macOS/Windows/Android/iOS 安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 导入视频自动生成章节、笔记、脑图、练习题与知识点
-- 带时间戳与课件页码出处的课程问答
-- 内置 SenseVoice / Qwen3-ASR 本地转写与 PaddleOCR 本地 OCR
-- FSRS-4.5 间隔复习、错题本与学习热力图
+- 导入一节课自动生成章节、笔记、脑图、练习题、知识点，可改可导出
+- 本地语音识别（SenseVoice/Qwen3-ASR，电脑端可用显卡加速）与 PaddleOCR 本地课件识别
+- 问答与要点均带时间戳/课件页码出处，FSRS-4.5 间隔复习与错题本
+- 通过自有 WebDAV 网盘在四端间同步，支持局域网直连播放
 
 ## 适用场景
 
-- 把 B 站网课批量导入并生成整套学习资料
-- 用带出处问答和间隔复习备考一门课程
-- 只用本地模型在离线环境下转写和整理课件
+- 批量导入 B 站课程/合集，自动生成笔记、脑图与练习题
+- 对整门课提问并跳转到视频出处核对讲解
+- 用间隔复习卡片和错题本巩固课程知识点
+- 本地离线转写课件与音频，学习数据不出本机
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: 开源、本地优先的 AI 网课学习工作台：导入一节课，得到字幕、笔记、脑图、课件 OCR、练习题，
+> L39: - 🔒 **数据留你手里**：资料全部存在本地，用你自己的 API Key；只用本地转写和 OCR 的话可以完全离线。
 > L184: 2. **配一个大模型**：在 **设置 → 大模型** 填一个API Key（DeepSeek 等都行），解锁全部AI 功能。
-> L38: - 🎙️ **不联网也能转写**：内置 SenseVoice / Qwen3-ASR 本地识别；电脑、iPhone、iPad、Android 都能跑。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `06b7f10ff749` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `48d171c178e9` · [字段定义](../../DATASET.md)*

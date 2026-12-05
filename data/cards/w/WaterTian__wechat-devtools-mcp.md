@@ -2,9 +2,9 @@
 
 ⭐ 173 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/WaterTian/wechat-devtools-mcp) · [官网](https://pypi.org/project/wechat-devtools-mcp/) · 个人维护 · 中文 README
 
-**把微信开发者工具封装为 MCP 服务，供编辑器 AI 操作小程序**
+**把微信开发者工具封装为 MCP，让编辑器内 AI 编译调试小程序**
 
-该工具将微信开发者工具封装为 MCP Server，并提供配套 Skill，使编辑器中的 AI 可完成小程序的编译、预览、调试与自动化测试。MCP Server 提供 7 个聚合工具（IDE 生命周期、构建发布、自动化交互、日志采集、长图截图、页面跳转、文件读取），操作流程写在配套 Skill 的 9 条 SOP 中，两者需一起安装。运行依赖 Python ≥ 3.10、Node.js ≥ 18、微信开发者工具 2.x 或 1.06.x，需在 IDE 中开启服务端口并提供 CLI 与项目绝对路径。README 说明与官方 IDE 内建 MCP（49 个原子工具）互补而非替代。
+以 MCP Server + Skill 两者配套的形式，将微信开发者工具封装为 7 个聚合工具（IDE 生命周期、构建发布、自动化交互、日志采集、长图截图、页面跳转、文件读取），使编辑器内的 AI 能完成小程序的编译、预览、调试与自动化测试闭环；配套 Skill 提供 9 条 SOP 与故障手册。前置要求微信开发者工具 2.x/1.06.x、Node.js ≥ 18、uv，通过 uv tool install 安装，支持 Windows 与 macOS，已上架官方 MCP Registry。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 7 个聚合 MCP 工具覆盖编译、预览、上传、自动化交互、日志与截图
-- 配套 Skill 含 9 条 SOP、全 action 速查、CDP 排查策略与故障手册
-- 支持 Claude Desktop、Claude Code、Cursor、Trae、Kiro 等客户端配置
-- automator 连接失败自动重试，CDP 端口被占用可切换 WECHAT_CDP_PORT
+- 7 个聚合工具覆盖编译、预览、上传、自动化交互与运行时日志
+- 长图截图自动滚动拼接整页并识别固定头尾
+- 「瘦 MCP + 胖 Skill」：9 条 SOP 与工具速查在配套 Skill 中
+- CDP 结构化日志可回放采集前的历史并按页面去噪
 
 ## 适用场景
 
-- 让编辑器里的 AI 编译、预览并上传小程序
-- 对小程序做自动化点击、输入与运行时查询测试
-- 采集 CDP 结构化日志并按页面排查异常
-- 对长页面小程序做拼接截图核验
+- 让编辑器里的 AI 代为编译、预览和上传小程序
+- 用 AI 执行点击、输入、mock wx API 等自动化测试
+- 对小程序做全页面巡检与异常排查
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: > 把微信开发者工具封装为 MCP 服务，让编辑器里的 AI 直接完成小程序的**编译、预览、调试、自动化测试**闭环。Windows / macOS，已上架官方 MCP Registry。
-> L13: > 「瘦 MCP + 胖 Skill」：MCP Server 只提供 7 个聚合工具，操作流程与最佳实践都在配套的 wechat-devtools Skill 里。**两者必须一起装**。
+> L9:  wechat-devtools-mcp：让编辑器里的 AI 直接编译、预览、调试、自动化测试小程序
+> L11: > 把微信开发者工具封装为 MCP 服务，让编辑器里的 AI 直接完成小程序的**编译、预览、调试、自动化测试**闭环。Windows / macOS，已上架官方 MCP Registry。
+> L146: |`wechat_ide`|IDE 生命周期与环境诊断 `open` `login` `is_login` `close` `quit` `status`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `996687ecd261` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `08577b95844c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/maxgfr/csv-ai-analyzer) · [官网](https://maxgfr.github.io/csv-ai-analyzer) · 个人维护
 
-**自托管浏览器端 AI CSV/Excel 分析应用：多 LLM 生成洞察与图表**
+**自托管浏览器端工具：用多家 AI 分析 CSV/Excel 数据**
 
-基于 Next.js 的浏览器端 CSV/Excel 分析应用：拖拽上传后自动检测分隔符、推断列类型，支持交互表格浏览；AI 部分接入 OpenAI、Anthropic、Google、Mistral 等多个 API 提供商，也支持自定义 OpenAI 兼容端点（Ollama、LM Studio、vLLM）实现本地处理。AI 可生成数据摘要、异常检测、自然语言问答与 5 类图表建议，API key 在浏览器内 AES-GCM 加密存储。提供 Docker 自托管与 npm 库 csv-charts-ai 两种形态；导入、质量检查在 Web Worker 中运行，测试场景至 10 万行。
+基于 Next.js 的浏览器端 CSV/Excel 分析应用：文件解析（自动/自定义分隔符、编码、表头）、数据表格预览、AI 生成数据摘要/异常检测/图表建议（柱/线/饼/散点/面积）。支持 OpenAI、Anthropic、Google、Mistral 等云厂商及 Ollama、LM Studio、vLLM 等 OpenAI 兼容自定义端点；API key 在浏览器内加密存储，数据不经服务端存储。可通过 Docker 自托管，核心另发布为 npm 库 csv-charts-ai。本地端点需允许应用 CORS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 AI 提供商接入与自定义 OpenAI 兼容端点（Ollama/LM Studio/vLLM）
-- AI 生成摘要、异常检测、自然语言问答与图表建议（Bar/Line/Pie/Scatter/Area）
-- API key 浏览器内 AES-GCM 加密存储，不存储数据、无追踪
-- 核心能力另发布为独立 npm 包 csv-charts-ai，可在 React/Node/CLI 中使用
+- 支持 CSV 与 Excel (.xlsx) 解析，自动检测分隔符与列类型
+- 多家 AI 提供商及 OpenAI 兼容自定义端点（Ollama/LM Studio/vLLM）
+- AI 生成数据摘要、异常检测与图表建议，流式 Markdown 渲染
+- 核心以 npm 库 csv-charts-ai 独立发布，Provider 可插拔
 
 ## 适用场景
 
-- 上传 CSV/Excel 文件让 AI 生成分析洞察和可视化图表
-- 通过自定义端点连接本地 LLM，数据不出本地
-- 在自有基础设施上用 Docker 自托管数据分析工具
+- 拖入 CSV 让 AI 生成数据摘要与异常检测报告
+- 自然语言提问数据集并得到图表建议
+- 自托管部署后用本地 Ollama/vLLM 在本地分析敏感数据
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L16: A modern, elegant application to analyze your CSV and Excel (.xlsx) files with Artificial Intelligence using multip
-> L32: - **Multiple AI providers**: OpenAI, Anthropic Claude, Google Gemini, Mistral, and more
+> L34: - **Intelligent analysis** of your data with AI-generated insights
+> L140: Click "Run Complete Analysis" and the AI will analyze your data, detect anomalies, and suggest relevant visualizat
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `09dee9abe84d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dc5d9e1e60e0` · [字段定义](../../DATASET.md)*

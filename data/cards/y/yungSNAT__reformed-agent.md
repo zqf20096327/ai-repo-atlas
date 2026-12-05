@@ -33,7 +33,7 @@ Hermes Agent 的 Rust 移植，以 Rust 二进制形式分发，提供命令行�
 
 ## 场景标签
 
- · 领域:开发者工具/AI Agent
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 

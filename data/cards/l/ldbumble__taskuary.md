@@ -1,10 +1,10 @@
 # ldbumble/taskuary
 
-⭐ 156 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
 
-**本地运行的 AI 收件箱工作台：代理代办，用户审批后发出**
+**把邮件、聊天、工单汇成一列并由 AI 代办的本地桌面工具**
 
-Taskuary 把邮件（Gmail/Outlook）、聊天（Slack/Teams/WhatsApp/Telegram）、GitHub、告警与定时报告汇入单一任务列表，按需处理/可等待/仅知会排序；代理读取线程、使用系统与真实浏览器完成草稿、表格、表单等，产出以卡片等待用户按下 Send/Pay/Post。数据存于本地单文件，可选本地模型使数据不出本机。针对提示注入采取分级限制：分诊无工具、陌生发件人需 Trust 确认、凭证不进入托管模型提示。提供 Windows 安装包、pip、Docker 与浏览器演示。
+Taskuary 将邮件（Gmail/Outlook）、聊天（Slack/Teams/WhatsApp/Telegram）、GitHub、告警与定时报告汇入同一任务列表，由 agent 读取上下文、查资料、使用真实浏览器完成工作，产出待发送的回复、帖文或付款，用户按键批准后才发出。支持自带 AI（Claude Code、Codex、Gemini、API key 或本地模型），数据保存在本地单文件；针对提示注入设置分级限制：分诊模型无工具、陌生发件人需信任确认、凭证不进入提示。v0.4.7.1，1.0 前可能有破坏性变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Taskuary 把邮件（Gmail/Outlook）、聊天（Slack/Teams/WhatsApp/Telegram�
 
 ## 能力要点
 
-- 邮件/聊天/工单/报告汇入统一任务列表并自动排序
-- 代理产出以卡片等待用户审批，未按下按钮不发出
-- 提示注入缓解：分诊无工具、陌生发件人触发 Trust 确认、DMARC/DKIM 校验
-- 本地单文件存储，支持本地模型；学习用户写作风格生成 LEARNED.md
+- 邮件、聊天、工单、报告汇入单一任务列表并自动分类
+- 每项任务以对话形式呈现 agent 的执行过程与结果
+- 人工批准才发送：Send/Pay/Post 等待卡片确认
+- 针对提示注入的分步限制与 LEARNED.md 记忆机制
 
 ## 适用场景
 
-- 把多渠道消息整理成一个待办列表逐一处理
-- 让代理起草回复/表格/发帖后由我审批发送
-- 在本地运行 AI 助手处理收件箱且数据不出机
+- 用一个界面处理多个收件箱和工单，由 AI 起草回复
+- 让 agent 填表、做表格、发布帖文后人工一键批准
+- 通过 WhatsApp/Telegram 在手机上处理任务列表
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Taskuary 把邮件（Gmail/Outlook）、聊天（Slack/Teams/WhatsApp/Telegram�
 
 ## 证据(README 行号)
 
+> L11: **AI agents that work your inbox. You approve what leaves.**
 > L13: Taskuary pulls mail, chats, tickets and reports into one list. An agent works each item - researches, drafts the
-> L17: Runs on your computer. Free, open source, bring your own AI (Claude Code, Codex, Gemini, an API key, or a local
+> L91: Taskuary reads text written by strangers, so it assumes some of it is written to steer the AI. No model reliably
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `176d9477a820` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `97980c2116b8` · [字段定义](../../DATASET.md)*

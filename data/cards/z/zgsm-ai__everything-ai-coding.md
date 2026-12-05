@@ -2,9 +2,9 @@
 
 ⭐ 206 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
 
-**AI 编程资源聚合库：检索并一键安装 MCP/Skills/Rules/Prompts**
+**给编程 AI agent 用户聚合精选 MCP/Skills/Rules/Prompts 资源并一键安装**
 
-聚合 9+ 上游来源的 AI 编程资源知识库，收录 MCP Servers（5258 条）、Skills（31300 条）、Rules（243 条）、Prompts（984 条）与 Plugins（3371 条）。每条目经 LLM 六维评分与健康信号（新鲜度、star 数、来源信誉）合成 0-100 分，按分数排序展示 Top 100。管道每周自动同步、去重、评估并发布。附带 Coding Hub CLI，可在 Claude Code、Costrict、Opencode、VSCode Costrict (Roo Code) 四个平台内以斜杠命令搜索、浏览、安装资源，提供 shell/PowerShell 安装脚本。
+以知识库形式持续从 9+ 上游来源收集、去重、评分 MCP Server（5254 条）、Skills（31198 条）、Rules（243 条）、Prompts（1035 条）、Plugins（3357 条）五类资源。每条目带 LLM 六维评分与新鲜度、星标等健康信号，复合分 `LLM×0.85 + health×0.15`，周更流水线经同步、合并、评估、下载、打包、发布六步维护。另以 CLI（Coding Hub）形式安装在 Claude Code、Costrict、Opencode、VSCode Costrict 四个平台内，提供 search/browse/install 等斜杠命令，install.sh/install.ps1 一键安装。插件机制主要面向 Claude Code，opencode 部分兼容。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 聚合 50200+ 资源：MCP Servers、Skills、Rules、Prompts、Plugins 五类
-- LLM 六维评分 + 健康信号合成 0-100 分，接受阈值 ≥65
-- 每周自动同步上游 9+ 来源并跨源去重
-- Coding Hub CLI 支持 /eac:search、/eac:install 等斜杠命令
+- 聚合 5 类共 5 万余条编程 AI 资源，9+ 上游来源去重后带质量评分
+- 评分公式 final_score = LLM×0.85 + health×0.15，含新鲜度与星标健康信号
+- 以 CLI 形式嵌入 Claude Code/Costrict/Opencode/VSCode Costrict 四平台，支持 search/install/uninstall/evo 命令
+- install.sh/install.ps1 自动检测宿主平台，支持 agent 自动安装流程
 
 ## 适用场景
 
-- 为 AI 编程 agent 查找可靠的 MCP server 或可复用 skill
-- 在 Claude Code 等编辑器内用命令搜索并安装编程资源
-- 按质量评分筛选编程 prompt 模板与规范规则
+- 在 AI 编码工具里用一条命令搜索并安装可用的 MCP server 或 skill
+- 安装前查看条目的评分、新鲜度与社区热度再决定是否采用
+- 搭建自研 agent 时寻找可复用的规则集与提示词模板
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L24: Everything AI Coding is a **curated knowledge base** that continuously collects, deduplicates, enriches, and scores
 > L193: Everything AI Coding supports four AI coding platforms. The resource catalog is shared, while command names and in
-> L195: ||Claude Code|Costrict|Opencode|VSCode Costrict (Roo Code)|
+> L108: |MCP|awesome-mcp-servers · Awesome-MCP-ZH · mcp.so · registry.modelcontextprotocol.io (official registry, `active`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `3992163c48e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0fa1b564996d` · [字段定义](../../DATASET.md)*

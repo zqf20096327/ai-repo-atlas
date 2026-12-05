@@ -2,9 +2,9 @@
 
 ⭐ 118 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/OneYoungMean/KimodoUnityBridge) · 个人维护 · 中文 README
 
-**Unity 插件：为已有项目添加本地 AI 人形动画生成**
+**为 Unity 项目添加本地 AI 生成角色动画的工具**
 
-基于 NVIDIA Kimodo 的 Unity 包，向已有 Unity 项目添加本地运行的 AI 人形动画生成能力，支持提示词驱动动作、姿态与末端执行器约束、分析、烘焙、重定向、Animator 内容、Timeline 编排与运行时动作播放。运行时由项目自持，支持 Windows/macOS/Linux，CUDA 为主加速路径并有 CPU 回退；生成与资产保留在 Unity 项目工作流内。需 Unity 2022.3+、Humanoid Animator 角色与至少 8 GB 内存。
+基于 NVIDIA Kimodo 的 Unity 插件，为已有 Unity 项目接入本地人形动画生成，支持提示词驱动动作、姿态与末端执行器约束、动作分析、烘焙、重定向、Animator 内容、Timeline 编辑与运行时播放。本地运行时随项目部署，生成与资产保留在 Unity 工作流内。要求 Unity 2022.3+、至少 8 GB 内存与模型所需磁盘空间；CUDA 为主要加速路径，提供 CPU 回退。通过 Unity Package Manager 的 git URL 安装。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提示词驱动的动作、姿态与末端执行器约束生成
-- 本地项目自持运行时，CUDA 主加速、CPU 回退
-- 覆盖烘焙、重定向、Animator、Timeline 编排与运行时播放
-- 可选 QuickServer 渲染生成动作为 MP4，并提供异步命令接口
+- 提示词驱动的人形动作生成，支持姿态与末端执行器约束
+- 本地 QuickServer 运行时随项目部署，CUDA 加速为主、CPU 回退可用
+- 集成 FlowHMR 视频转动捕与 UniMate 骨架渲染组件
+- 提供 SKILL.md 的 AI Agent 使用手册与异步命令接口
 
 ## 适用场景
 
-- 在 Unity 中用提示词生成角色动画并烘焙到 Timeline
-- 为项目内人形角色做动作重定向与运行时播放
-- 将生成动画渲染导出为 MP4 视频
+- 在 Unity 项目中通过输入提示词生成角色动作
+- 从视频提取动作捕捉数据用于角色动画
+- 在 Timeline 中编辑并烘焙生成的动画内容
 
 ## 场景标签
 
- · 领域:游戏开发/AI 动画
+ · 领域:游戏开发/动画
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `439a5b39906c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `bbdbecb87a6b` · [字段定义](../../DATASET.md)*

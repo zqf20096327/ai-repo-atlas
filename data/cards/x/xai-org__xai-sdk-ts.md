@@ -2,9 +2,9 @@
 
 ⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
 
-**为 TypeScript 开发者提供的官方 SpaceXSI API SDK**
+**TypeScript 开发者接入 xAI API 的官方 SDK**
 
-基于 SpaceXSI REST API 构建的类型化 ESM 客户端，无运行时依赖。覆盖 Responses API、图像/视频生成、文件上传、批处理、语音合成与转录、多轮对话、tokenization 及用量查询。提供流式事件（文本/推理/工具调用/引用/结构化输出）、JSON Schema 结构化输出与流式部分解析、函数工具循环执行、对话压缩等机制。默认阻止浏览器与 Worker 使用以保护 API key。标注 Experimental，接口在 1.0 前可能变更。
+面向 TypeScript/Node.js 开发者的官方 SDK，基于 REST API 提供带类型的 ESM 客户端，无运行时依赖。覆盖 Responses API、流式输出、结构化输出（支持 Zod/Valibot/ArkType 等 Standard Schema 校验）、函数工具调用、图像输入、图像与视频生成、文件上传、批处理、语音合成与转录、多轮对话（含 toInput/compact 压缩）以及用量与 HTTP 元数据访问。默认阻止浏览器端使用以保护 API key。要求 Node.js 22.13+、ESM 项目。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 流式事件模型：text/reasoning/tool_call/json/citation 等类型化事件
-- 结构化输出支持 Zod/Valibot/ArkType/Effect Schema 校验
-- parsePartialJson() 处理流式中途截断的 JSON
-- responses.compact() 将长对话压缩为单个加密项
+- 流式事件（text/reasoning/json/tool_call 等）与流式结构化输出
+- toJson() 支持标准模式校验器一步校验与类型化
+- 函数工具调用循环、服务端工具事件与对话压缩 responses.compact()
+- 图像/视频生成、文件上传、批处理、语音合成与转录
 
 ## 适用场景
 
-- 在 Node.js 服务端调用 Grok 模型生成文本
-- 构建带流式结构化输出的 LLM 应用界面
-- 实现模型调用外部函数的工具循环
-- 为长对话压缩 token 用量
+- 在 Node.js 后端接入 Grok 模型生成文本与结构化数据
+- 构建带函数工具调用的 agent 应用
+- 处理图像输入、生成图像视频或调用语音 API
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `de51ca2caaf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4c757274bb3a` · [字段定义](../../DATASET.md)*

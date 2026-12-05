@@ -1,1 +1,81 @@
-{"fn": "wh000wh000/awesome-jev-live", "sha": "b494e32635a1", "source": "readme", "identity": {"one_liner": "面向开发者的 Jev/System One 生态证据分级索引（每2小时重建）", "review": "一个自动维护的 awesome 类目录：收录 786 条与 TypeSafe AI 的 Jev（System One 决策模型）相关的条目，涵盖官方 SDK、社区客户端、MCP 工具、agent 与开源项目，按 official/observed/inferred/unverified 四级证据分级标注验证程度，并按类别给出 Picks 排名。索引由仓库内流水线每两小时重建，支持 20 种语言的界面与条目。Jev 本体是返回带概率分布的类型化决策值的 API 模型，目录围绕其生态组织。", "highlights": ["786 条条目按 4 级证据分级（official/observed/inferred/unverified）", "每 2 小时自动重建，数据与时间戳来自来源而非手工快照", "20 种语言界面（含简繁中文）", "按类别给出 Picks 排名并注明为排序而非背书"], "use_cases": ["查找接入 TypeSafe System One API 的各语言官方 SDK", "筛选经源码核验的 Jev 生态社区工具与 MCP 服务", "跟踪 Jev 相关项目的 star 与更新时间"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "none", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "medium", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["awesome-list", "模型生态目录", "决策模型", "MCP工具索引", "自动更新索引"], "domain": "AI 生态/知识聚合", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "team", "zh_origin": true, "zh_origin_signals": ["界面含简体/繁體中文等 20 种语言", "收录中文精选列表 yzfly/awesome-jev-zh（全中文摘要）"]}, "trust": {"confidence": "mid", "evidence": ["L5:  The evidence-graded Jev index that rebuilds itself every two hours.", "L17: > **Live index** · Last sync: `2026-12-05T06:00:08+08:00` (UTC+8)", "L85: |`official`|Published by TypeSafe AI itself.|"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "wh000wh000/awesome-jev-live",
+ "sha": "b494e32635a1",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向开发者的 Jev/System One 生态证据分级索引（每2小时重建）",
+  "review": "一个自动维护的 awesome 类目录：收录 786 条与 TypeSafe AI 的 Jev（System One 决策模型）相关的条目，涵盖官方 SDK、社区客户端、MCP 工具、agent 与开源项目，按 official/observed/inferred/unverified 四级证据分级标注验证程度，并按类别给出 Picks 排名。索引由仓库内流水线每两小时重建，支持 20 种语言的界面与条目。Jev 本体是返回带概率分布的类型化决策值的 API 模型，目录围绕其生态组织。",
+  "highlights": [
+   "786 条条目按 4 级证据分级（official/observed/inferred/unverified）",
+   "每 2 小时自动重建，数据与时间戳来自来源而非手工快照",
+   "20 种语言界面（含简繁中文）",
+   "按类别给出 Picks 排名并注明为排序而非背书"
+  ],
+  "use_cases": [
+   "查找接入 TypeSafe System One API 的各语言官方 SDK",
+   "筛选经源码核验的 Jev 生态社区工具与 MCP 服务",
+   "跟踪 Jev 相关项目的 star 与更新时间"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "none",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "medium",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "awesome-list",
+   "模型生态目录",
+   "决策模型",
+   "MCP工具索引",
+   "自动更新索引"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "curated-list"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "team",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "界面含简体/繁體中文等 20 种语言",
+   "收录中文精选列表 yzfly/awesome-jev-zh（全中文摘要）"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L5:  The evidence-graded Jev index that rebuilds itself every two hours.",
+   "L17: > **Live index** · Last sync: `2026-12-05T06:00:08+08:00` (UTC+8)",
+   "L85: |`official`|Published by TypeSafe AI itself.|"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

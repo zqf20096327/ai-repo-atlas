@@ -4,7 +4,7 @@
 
 **管理 Claude Code 项目的跨平台桌面终端应用**
 
-基于 Electron 的跨平台桌面应用，面向使用 Claude Code 的开发者，提供集成终端、聊天界面（基于 Claude Agent SDK，流式输出、权限卡片、计划模式、子代理可视化）、多标签终端与分屏、git 工作流（PR 列表、CI 状态）、会话成本追踪、多账户绑定与 claude.ai/手机端远程接管等。安装途径包括下载 Releases 安装包或源码构建；前置要求 Node.js 18+ 与全局安装的 Claude Code；Linux 下 AppImage 需 libfuse2，GitHub token 存储需 libsecret。
+基于 Electron 与 TypeScript 的桌面应用，为使用 Claude Code 的开发者提供集成环境：每个项目可开多个 Claude Code 终端标签页，内置由 Claude Agent SDK 驱动的聊天界面（流式输出、Markdown 渲染、权限卡片、计划模式、子代理可视化、成本与 token 统计），并覆盖 git 工作流、插件管理、文件 diff 审阅、多账号凭据隔离，以及将会话镜像到 claude.ai 与移动端的远程控制。前置要求 Node.js 18+ 与全局安装的 Claude Code。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 Claude Agent SDK 的聊天界面：权限卡片、计划模式、子代理可视化、文件回滚
-- 多标签 Claude Code 终端，xterm.js + WebGL 渲染，最多四窗格分屏
-- 按项目绑定独立 Claude 账户与凭据隔离，成本与用量追踪
-- 会话可共享到 claude.ai/code 与 Claude 手机端，支持只读镜像或完全接管
+- 内置 Claude Agent SDK 聊天界面：流式响应、权限卡片、计划模式、子代理任务追踪
+- 多 Claude Code 终端标签页，xterm.js + WebGL 渲染，最多四分屏
+- 每个项目绑定独立 Claude 账号，凭据隔离存储
+- 会话可镜像到 claude.ai 与 Claude 移动端，支持只读或完全驱动
 
 ## 适用场景
 
-- 在同一桌面应用中管理多个 Claude Code 项目与会话
-- 通过图形界面审批 Agent 工具调用与执行计划
-- 在手机上跟进或驱动桌面上的 Claude 会话
-- 按项目切换 Claude 账户并查看各账户用量
+- 在一个桌面界面里同时管理多个项目的 Claude Code 会话
+- 通过聊天 UI 审批代理的工具调用与执行计划
+- 按项目切换 Claude 账号并跟踪各会话的 token 与费用
+- 在手机上接续或操控桌面上的 Claude 会话
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L34:  A cross-platform desktop application for managing
-> L98: - Claude Code installed globally
 > L126: ### Chat UI (Claude Agent SDK)
+> L98: - Claude Code installed globally
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5d896497654c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cf179c22cd3d` · [字段定义](../../DATASET.md)*

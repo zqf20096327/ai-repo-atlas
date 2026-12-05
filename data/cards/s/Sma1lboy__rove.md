@@ -1,10 +1,10 @@
 # Sma1lboy/rove
 
-⭐ 192 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
+⭐ 192 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护 · 中文 README
 
-**在终端集中运行多个编码 agent 的管理环境**
+**在终端统一编排多个编码 agent 的工作区工具**
 
-面向终端的 agentic 开发环境：把 Claude Code、Codex、Copilot 等多个编码 agent CLI 并排放在一个窗口中运行，每个任务分配独立 git worktree 与分支，断开连接后 agent 在主机上继续运行并可重新接入。内置 7 个 agent 引擎，目录中另有十余个可选引擎；提供 rove api 供脚本与其他 agent 调用、插件系统扩展面板与引擎，支持 Web、iOS/Android 应用与 SSH 访问。运行依赖 Bun ≥ 1.3.11 与 git。
+Rove 是一个运行于终端的 agentic 开发环境：一个 agent 可将任务拆分并交给 Claude Code、Codex、Gemini 等多个编码 agent CLI，每个任务运行在独立的 git worktree 与分支上。任务可切换引擎（如配额用尽时改用另一 agent）、通过 Agent API 互相派活、断线后会话继续运行。同一会话可在终端 TUI、浏览器、桌面应用和手机上查看，支持定时任务、SSH 远程机器、插件与看板。安装途径包括 curl 脚本与 npm/bun/npx。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个任务独立 git worktree 与分支，支持多任务并行
-- 会话脱离终端存活，重开终端可查看 agent 完成的回合
-- rove api 提供脚本与其他 agent 调用的任务模型
-- 插件系统支持添加面板、注册引擎与命令
+- 多 agent 并行，每任务独立 git worktree 与分支
+- 任务中途切换引擎，新 agent 读取前序进度续跑
+- rove api 提供 shell 脚本与 agent 的编程接口
+- TUI/浏览器/桌面/手机/微信与飞书多端访问同一会话
 
 ## 适用场景
 
-- 在一个终端里同时管理多个编码 agent 的任务
-- 某个 agent 用量到限时把任务切换给另一个引擎继续
-- 通过定时提示词让 agent 无人值守执行任务
+- 同时跑重构、修 bug、代码审查等多个任务而不互相覆盖
+- Claude Code 配额用尽时把任务切给 Codex 继续
+- 通过定时或 CI 触发让 agent 无人值守工作
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Gemin
 > L5: Rove is an agentic development environment (ADE) for your terminal. Claude Code, Codex, Copilot and a dozen more wor
 > L40: - **The real CLIs.** Each task picks its engine; Rove runs that CLI with its own auth, permissions and models (Engi
-> L60: `rove api` gives shell scripts and coding agents the same task model:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `5d2ce028f2f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `891e40e4eb3d` · [字段定义](../../DATASET.md)*

@@ -1,1 +1,76 @@
-{"fn": "rentruewang/bocoel", "sha": "dd6bba92da55", "source": "readme", "identity": {"one_liner": "用贝叶斯优化采样子集来加速 LLM 评测的 Python 库", "review": "面向需要评测大语言模型的研究者与开发者：先以嵌入模型编码语料库，再用贝叶斯优化（高斯过程+采集函数）挑选小的有代表性查询子集，用几十个样本对模型进行评测，从而降低评测成本。通过集成 huggingface transformers 与 datasets 支持 GPT2、Pythia、LLAMA 等模型；模块化设计，评测结果由提供的 manager 工具管理。pip 安装，可选依赖可整体安装。仓库已于 2025/09/14 归档，作者转入其他项目。", "highlights": ["贝叶斯优化选择最优评测子集，几十个样本即可评测", "嵌入编码 + N-sphere 表示/隐空间白化增强评测质量", "通过 huggingface transformers 集成支持 GPT2/Pythia/LLAMA 等", "模块化设计，带评测管理工具"], "use_cases": ["在预算有限时对 LLM 做基准评测", "大规模语料库上筛选有代表性的评测样本", "反向用语料库评估模型表现"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["LLM评测", "贝叶斯优化", "基准测试"], "domain": "LLM 评测/机器学习工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L17: ## Bayesian Optimization as a Coverage Tool for Evaluating Large Language Models", "L52: - 💂‍♂️ Uses the power of Bayesian optimization to select an optimal subset of samples for the language model to evaluate", "L54: - 🤗 Support for `GPT2`, `Pythia`, `LLAMA` and more through integration with huggingface transformers and datasets"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "rentruewang/bocoel",
+ "sha": "dd6bba92da55",
+ "source": "readme",
+ "identity": {
+  "one_liner": "用贝叶斯优化采样子集来加速 LLM 评测的 Python 库",
+  "review": "面向需要评测大语言模型的研究者与开发者：先以嵌入模型编码语料库，再用贝叶斯优化（高斯过程+采集函数）挑选小的有代表性查询子集，用几十个样本对模型进行评测，从而降低评测成本。通过集成 huggingface transformers 与 datasets 支持 GPT2、Pythia、LLAMA 等模型；模块化设计，评测结果由提供的 manager 工具管理。pip 安装，可选依赖可整体安装。仓库已于 2025/09/14 归档，作者转入其他项目。",
+  "highlights": [
+   "贝叶斯优化选择最优评测子集，几十个样本即可评测",
+   "嵌入编码 + N-sphere 表示/隐空间白化增强评测质量",
+   "通过 huggingface transformers 集成支持 GPT2/Pythia/LLAMA 等",
+   "模块化设计，带评测管理工具"
+  ],
+  "use_cases": [
+   "在预算有限时对 LLM 做基准评测",
+   "大规模语料库上筛选有代表性的评测样本",
+   "反向用语料库评估模型表现"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "LLM评测",
+   "贝叶斯优化",
+   "基准测试"
+  ],
+  "domain": "评测与运维",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "model-evaluation"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L17: ## Bayesian Optimization as a Coverage Tool for Evaluating Large Language Models",
+   "L52: - 💂‍♂️ Uses the power of Bayesian optimization to select an optimal subset of samples for the language model to evaluate",
+   "L54: - 🤗 Support for `GPT2`, `Pythia`, `LLAMA` and more through integration with huggingface transformers and datasets"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

@@ -1,10 +1,10 @@
 # sky-valley/pi
 
-⭐ 96 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sky-valley/pi) · 个人维护
+⭐ 96 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sky-valley/pi) · 组织维护
 
-**pi 多供应商 LLM API 与编码代理的纯 Go 移植，面向 Go 团队**
+**pi 的纯 Go 移植：多提供商 LLM API 与编码 agent，无 Node.js**
 
-将 Mario Zechner 的 pi（统一多供应商 LLM API、agent 循环、编码代理 CLI）移植为纯 Go 实现，无需 Node.js 运行时。按上游模块结构组织为 ai（统一 API 与供应商注册）、agent（AgentLoop/工具调用/steering 队列）、coding（8 个内置编码工具、AGENTS.md/CLAUDE.md 上下文、JSONL 会话持久化）与 pi CLI。内嵌 1,599 个模型目录，另有基于 SSH 的远程执行环境模块 env。未移植上游的交互式 TUI、扩展运行时及部分供应商 wire API，项目信任机制默认不扫描未信任项目的技能。
+将 pi（统一多提供商 LLM API、pi-agent-core agent 循环、pi-coding-agent CLI）移植为纯 Go 实现，无需 Node.js 运行时。包含四个模块：`ai`（多提供商消息/流式/工具类型与提供商注册）、`agent`（AgentLoop 与状态化 Agent）、`coding`（8 个内置编码工具、AGENTS.md/CLAUDE.md 上下文、JSONL 会话持久化）与 `pi` CLI（print 模式、交互 REPL、会话恢复）。另含 difftest 差分对照真实 pi 请求体验证一致性，及 SSH 远程执行环境模块。TUI、扩展运行时与部分提供商 wire API 尚未移植。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一多供应商流式协议与供应商注册：Anthropic/OpenAI/Google wire API 覆盖约 816 个目录模型
-- agent 循环支持工具批处理、串行/并行执行、steering/follow-up 队列与 before/afterToolCall 钩子
-- 内置 read/write/edit/bash/powershell/ls/find/grep 八个编码工具与 AGENTS.md/CLAUDE.md 上下文
-- JSONL 会话持久化兼容 pi 磁盘格式，支持 resume/continue 与 compaction
+- 统一多提供商 LLM API：内置 Anthropic、OpenAI（Chat Completions + Responses）、Google 提供商
+- agent 循环支持工具调用、steering/follow-up 队列、串行+并行工具执行
+- 编码 agent 含 read/write/edit/bash/grep 等 8 个内置工具与 JSONL 会话持久化
+- difftest 差分测试对照真实 pi 构建的 HTTP 请求体
 
 ## 适用场景
 
-- Go 技术栈团队在无 Node.js 环境下运行 pi 编码代理
-- 通过 SDK 把多供应商 LLM 会话嵌入自有应用
-- 用 difftest 差分测试核验与上游 pi 的请求体一致性
+- 在 Go 技术栈中嵌入多提供商 LLM 调用与 agent 循环
+- 构建不依赖 Node.js 的编码助手 CLI
+- 以 SDK 方式为应用添加可持久化、可恢复的 agent 会话
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `194502edf061` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f3cfa0a202e5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 92 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**AI agent 动作授权引擎：每次调用前置检查并留审计**
+**AI agent 的开源授权引擎：动作前检查、人审与审计**
 
-位于 agent 与外部动作之间的开源授权引擎：agent 执行退款、发邮件、删记录等操作前调用 Lelu，返回 allow/deny/human_review/compute 四种决策，全部写入签名哈希链审计日志。管道包含提示注入过滤、置信度门控、YAML/OPA-Rego 策略评估、风险模型、人工审核队列（Slack/Teams/PagerDuty）与行为异常评分。README 明确声明其为建议层而非强制层、单进程 SQLite 存储、默认单 API key 等限制，17 项独立审计发现已关闭。
+位于 AI agent 与外部动作之间的授权引擎，对每个动作（退款、发邮件、删记录等）返回 allow/deny/human_review/compute 四种决策之一，并通过签名、哈希链的审计日志记录每条决策。决策管线包含提示注入筛查、置信度门控、YAML/Rego/CEL 策略、风险模型与会话污染跟踪，人工审批支持多审核人法定人数与standing grants。引擎以 HTTP API 或 MCP 代理形式接入，自身不强制执行决策，需 agent 侧组件遵守；单进程，状态存于 SQLite。MIT 许可，可自托管，另有托管版。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种决策输出：allow/deny/human_review/compute，全部写入签名审计日志
-- 5 层提示注入过滤与置信度门控（仅能收紧决策）
-- 人工审核暂停→批准→恢复流程，支持 Slack/Teams/PagerDuty
-- Claude Code 插件经 PreToolUse 钩子接入每次工具调用，默认影子模式
+- 四种决策结果：allow/deny/human_review/compute
+- 签名哈希链审计日志，支持回放、导出与 SIEM 流送
+- 人工审批绑定到具体调用，支持多审核人法定人数
+- 分层管线：注入筛查、置信度门控、YAML/Rego/CEL 策略、风险模型
 
 ## 适用场景
 
-- 给能执行删库、退款、发邮件的 agent 加人工审批关卡
-- 给 Claude Code 编码 agent 配置危险命令拦截与影子模式
-- 自托管记录 agent 每个决策的审计日志
+- 为 agent 的敏感动作（退款、部署、删除）加入人工审批环节
+- 为 Claude Code 等编码 agent 设置编辑放行、安装推送需审核的护栏
+- 留存可验证的决策审计记录用于合规与 SIEM 导出
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
-> L45: Lelu sits next to your policy engine, not in place of it. OPA, Cedar, Cerbos and your identity provider decide who 
-> L118: **Four outcomes. Every decision audited. No other changes to how you build.** Works with OpenAI, Anthropic, LangCh
+> L29: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
+> L36: It's one HTTP call from any language or framework, every decision is written to a signed, hash-chained audit log, a
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a25aa061523e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `15ab2ae40d9e` · [字段定义](../../DATASET.md)*

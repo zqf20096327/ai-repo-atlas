@@ -2,9 +2,9 @@
 
 ⭐ 95 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
-**本地与跨设备协作运行开源聊天模型的桌面应用**
+**本地运行开源聊天模型，多台电脑联网协作运行大模型**
 
-用 Rust 编写的免费应用，在本机运行开源模型（Meta、Google、Alibaba、Mistral 等发布）提供网页聊天界面；模型过大时通过 libp2p 与其他互联网上的计算机分层接力运行。提供 OpenAI 与 Anthropic 兼容 API，可接入 Claude Code、Continue、Home Assistant 等工具。提供 Windows/macOS/Linux 安装包、.deb/.rpm 与 Docker 镜像，支持 21 种语言，自动更新。公共群集参与时对话部分可见，README 明确提示勿传敏感内容。
+基于 Rust 的桌面应用，提供网页聊天界面与 OpenAI/Anthropic 兼容 API，运行来自 Meta、Google、Alibaba 等的开放模型；当单个机器装不下模型时，多台电脑经互联网组成 swarm，按层切分模型接力推理。支持 Windows/macOS/Linux 二进制包、.deb/.rpm 与 Docker 镜像，自动更新（Docker 与 .deb/.rpm 除外）。限制：需保持联网参与 swarm，Intel 芯片 Mac 暂不支持，旧处理器需 baseline 包。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型按层切分由多台计算机接力运行，每台只保存一部分
-- 提供 OpenAI/Anthropic 兼容 API，第三方工具可直接接入
-- 模型分块校验，损坏副本被替换
-- 完全本地运行时对话不离开本机，提供 Private Mode
+- OpenAI 与 Anthropic 兼容 API，可接入 Claude Code、Home Assistant 等工具
+- 模型按层切分、多机接力推理，可运行 27–70B 参数模型
+- 无中央服务器，节点自动发现（基于 libp2p），模型分片到达时校验
+- 支持 Private Mode，本地运行时对话不离开本机
 
 ## 适用场景
 
-- 在本机运行开源模型作为私人助手
-- 给 Claude Code/Continue 等编码工具接本地开源模型
-- 运行单机放不下的 27B-70B 模型
-- 家庭/办公室/学校内网多台设备组队共享算力
+- 在自己电脑上获得不外传的私人聊天助手
+- 给 Claude Code 等编码工具接一个本地模型后端
+- 把家里的多台电脑组成一组运行大模型
+- 接入支持 OpenAI API 的自建应用与 agent
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12: SwarmLLM is a free app that gives you a ChatGPT-style assistant running on
-> L100: - **A free coding assistant.** Point Claude Code, Continue, Cline or another
-> L114:  or Anthropic's API — chat apps, agent frameworks, Home Assistant, OpenClaw —
+> L15: SwarmLLM team up over the internet and run it together, each holding part of
+> L113: - **Your own apps, agents and smart home.** Anything that works with OpenAI's
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fb0272badd9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `de7a2f1a5732` · [字段定义](../../DATASET.md)*

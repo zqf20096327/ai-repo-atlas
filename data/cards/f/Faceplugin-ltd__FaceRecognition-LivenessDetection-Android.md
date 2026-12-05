@@ -2,9 +2,9 @@
 
 ⭐ 474 · Kotlin · 推送 2026-12-04 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Android) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
-**为 Android 开发者提供端侧人脸识别与活体检测 SDK 及演示应用**
+**Android 端离线人脸识别与活体检测 SDK，用于 eKYC**
 
-FacePlugin 的 Android SDK 仓库，包含引擎二进制（facerecognitionsdk.aar）、两个辅助库模块和演示应用，全部在设备端运行，数据不上传服务器。核心能力为 1:N 身份识别（本机底库检索并返回排序候选）、被动活体检测、人脸检测与属性（姿态/表情/年龄/性别/关键点）、模板提取与相似度比对、录入查重及引导式拍摄。引擎约 80 MB，需从 Releases 下载；许可密钥与 applicationId 绑定，演示应用自带示例密钥，自建应用需联系获取。
+FacePlugin 面向 Android 的人脸识别与被动活体检测 SDK：提供 1:N 人脸识别（设备内 gallery 检索）、1:1 相似度比对、人脸检测（边界框/关键点/姿态/属性）、图像质量评估与重复检查注册。全部计算在设备本地完成，不向服务器发送数据。以 AAR 引擎加两个辅助 library 模块提供，附演示应用；引擎需下载（约 80 MB），许可证离线激活并绑定 applicationId，需联系厂商获取自己的 key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FacePlugin 的 Android SDK 仓库，包含引擎二进制（facerecognitionsdk.a
 
 ## 能力要点
 
-- 端侧 1:N 识别：底库存于本机 SQLite，人脸数据不出设备
-- 被动活体检测（anti-spoofing）与图像质量评估
-- 检测/关键点/姿态/属性/年龄/性别一次性输出
-- CallReport 记录每次引擎调用的步骤、结果与耗时
+- 1:N 人脸识别，gallery 存于设备本地，人脸数据不离机
+- 被动活体/反欺骗检测（Passive Liveness / PAD）
+- 注册重复检查、阈值可配置（FaceLimits）与调用报告 CallReport
+- 提供 iOS/React Native/Flutter/MAUI 等多平台版本仓库
 
 ## 适用场景
 
-- 银行、门禁等需要在设备本地完成人脸身份核验的场景
-- eKYC 流程中的活体检测与证照人脸比对
-- 离线环境下的人员录入与 1:N 查询
+- 在银行或门禁应用中做离线人脸核身
+- eKYC 身份验证流程中防止照片/屏幕攻击
+- 在无网络的设备上做人脸黑白名单识别
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `64b44b8810ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8b5b5acbdaf3` · [字段定义](../../DATASET.md)*

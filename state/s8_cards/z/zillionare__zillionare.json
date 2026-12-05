@@ -1,1 +1,80 @@
-{"fn": "zillionare/zillionare", "sha": "9808d3616d43", "source": "readme", "identity": {"one_liner": "量化投资博客索引页：为量化研究者导航文章资源", "review": "该仓库主页是匡醍量化（Quantide）的文章目录，列出近期发布的量化投资与 Python 量化交易文章，主题涵盖事件驱动套利、夏普比率与风险指标拆解、无风险利率、回测陷阱、数据源架构（多源插件化接入与 Parquet/DuckDB 本地存储）、AI 量化交易系统拆解及对冲基金行业动态。正文仅提供文章列表与博客链接，未包含可安装运行的代码、安装说明或软件功能描述，内容以教程与观点文章为主。", "highlights": ["按时间列出量化投资与 Python 量化交易文章", "覆盖回测陷阱、风险指标、套利定价等教程主题", "提供博客主站链接 ke.quantide.cn 与 quantide.cn"], "use_cases": ["查找 A 股量化回测与数据工程的教程", "了解量化投资领域的概念解析文章"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "none", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": "https://www.quantide.cn", "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["量化投资", "博客/文章集", "金融数据", "教程"], "domain": "量化金融/知识聚合", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "company", "zh_origin": true, "zh_origin_signals": ["全中文 README", "A股/国内期货交易所内容", "公众号 Quantide"]}, "trust": {"confidence": "high", "evidence": ["L3: > 专注量化投资研究与 Python 量化交易实战。", "L5: > 📖 博客正站：https://www.quantide.cn。", "L24: *更多文章请访问 https://www.quantide.cn · 文章分类*"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "zillionare/zillionare",
+ "sha": "9808d3616d43",
+ "source": "readme",
+ "identity": {
+  "one_liner": "量化投资博客索引页：为量化研究者导航文章资源",
+  "review": "该仓库主页是匡醍量化（Quantide）的文章目录，列出近期发布的量化投资与 Python 量化交易文章，主题涵盖事件驱动套利、夏普比率与风险指标拆解、无风险利率、回测陷阱、数据源架构（多源插件化接入与 Parquet/DuckDB 本地存储）、AI 量化交易系统拆解及对冲基金行业动态。正文仅提供文章列表与博客链接，未包含可安装运行的代码、安装说明或软件功能描述，内容以教程与观点文章为主。",
+  "highlights": [
+   "按时间列出量化投资与 Python 量化交易文章",
+   "覆盖回测陷阱、风险指标、套利定价等教程主题",
+   "提供博客主站链接 ke.quantide.cn 与 quantide.cn"
+  ],
+  "use_cases": [
+   "查找 A 股量化回测与数据工程的教程",
+   "了解量化投资领域的概念解析文章"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "none",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": "https://www.quantide.cn",
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "量化投资",
+   "博客/文章集",
+   "金融数据",
+   "教程"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "quant-finance",
+   "tutorials"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "company",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "全中文 README",
+   "A股/国内期货交易所内容",
+   "公众号 Quantide"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L3: > 专注量化投资研究与 Python 量化交易实战。",
+   "L5: > 📖 博客正站：https://www.quantide.cn。",
+   "L24: *更多文章请访问 https://www.quantide.cn · 文章分类*"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

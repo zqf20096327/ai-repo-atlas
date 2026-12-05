@@ -2,9 +2,9 @@
 
 ⭐ 124 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/surrealdb/docs.surrealdb.com) · [官网](https://surrealdb.com/docs/surrealdb) · 组织维护
 
-**SurrealDB 官方文档站的源码与贡献指南**
+**SurrealDB 及其 Agent Memory 的官方文档站点源码**
 
-SurrealDB 与 SurrealDB Agent Memory 的官方文档站点源码，部署于 surrealdb.com/docs。站点以 Vike+React 构建，页面为 Markdown/MDX 文件。README 面向文档贡献者，给出 Bun/Node 环境下的本地运行步骤，并提供大量质检命令：链接检查、SurrealQL 示例测试配置、SDK 页面一致性、搜索文本抽取验证、内容陈旧度报告等，另含 llms.txt 生成与 Cloudflare/Vercel 部署命令。
+SurrealDB 与 SurrealDB Agent Memory 的文档站点，部署于 surrealdb.com/docs，用 Vike、React 和 Mantine 构建，页面为 src/content 下的 Markdown/MDX 文件。README 面向文档贡献者：给出 Bun/Node 环境要求与本地启动命令，并提供一系列质量检查脚本，包括内部链接检查、SurrealQL 示例测试配置校验、多语言 SDK 代码片段的类型/编译校验（JS/Python/Go/Rust/PHP）、内容写作规则与页面陈旧度报告等，另支持生成 llms.txt 供 agent 读取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SurrealDB 与 SurrealDB Agent Memory 的官方文档站点源码，部署于 sur
 
 ## 能力要点
 
-- 页面为 src/content 下的 Markdown/MDX，Vike+React+Mantine 构建
-- 内置十余项机械性质检命令（链接、示例测试、SDK 一致性、陈旧度等）
-- 可生成 public/llms.txt 供 LLM 读取文档
-- 支持本地搜索 API 服务与内容索引
+- 基于 Vike + React + Mantine，页面为 Markdown/MDX 文件
+- 多语言 SDK 片段校验：JS/Python/Go/Rust/PHP 代码块逐块编译或类型检查
+- 链接、SurrealQL 示例、协议页与版本一致性的批量检查命令
+- bun run generate:llms 生成 llms.txt
 
 ## 适用场景
 
 - 为 SurrealDB 文档贡献或修订页面
-- 本地预览文档站并运行质量检查
-- 维护 SurrealQL 示例的测试配置
+- 本地运行并预览文档站点
+- 用 llms.txt 让编码 agent 读取文档内容
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ SurrealDB 与 SurrealDB Agent Memory 的官方文档站点源码，部署于 sur
 
 > L8:  The documentation for SurrealDB and SurrealDB Agent Memory, served at surrealdb.com/docs.
 > L45: The site is built with Vike and React, and its pages are Markdown and MDX files in `src/content`. You need Bun 1.3 
+> L95: |`bun run generate:llms`|After a page is added, moved or renamed, or its `description` changes. Writes `public/llms
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c1c050f03f56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `930b834bb6e0` · [字段定义](../../DATASET.md)*

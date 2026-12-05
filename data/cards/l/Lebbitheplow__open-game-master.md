@@ -2,44 +2,43 @@
 
 ⭐ 105 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lebbitheplow/open-game-master) · [官网](https://opengamemaster.com) · 个人维护
 
-**本机运行的 AI 5e 桌游主持人：多人跑团与规则引擎**
+**在本地或云端模型上运行 AI 游戏主持的 5e 桌游服务器**
 
-在本地机器上运行多人（或单人）5e（SRD 5.1）跑团服务器：AI 旁白者可选本地模型、OpenAI 兼容 API 或 CLI agent 订阅，负责叙事与扮演 NPC；后端约五十个引擎强制执行 5e 规则——骰子、生命值、法术位、状态等数值由服务端计算并钳制，模型只能通过服务端验证的工具改变状态。包含隐藏故事弧、战争迷雾地图、角色卡、语音聊天、TTS、加密 SQLite 存储与人 GM 模式。通过 git clone + npm 或 Docker 部署；本地模型要求至少 16 GB 显存与 64K 上下文。
+自托管的 5e（SRD 5.1）多人/单人跑团服务器与桌面/Android 应用：由用户自选的 AI（本地模型 llama.cpp/Ollama/LM Studio/vLLM、OpenAI/OpenRouter 等 API key、或 Codex/Grok Build/Claude Code 等 CLI agent 订阅）担任叙事与主持；骰子、生命值、法术位等数值由服务器端约五十个引擎计算并钳制，模型只能通过服务器验证的工具改状态。支持卡牌式行动界面、战争迷雾地图、隐藏故事主线、语音聊天、工坊内容创作。MIT 许可，需 Node 22+ 或 Docker，本地模型要求至少 16 GB 显存与 64K 上下文。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 旁白者可插拔：本地模型（llama.cpp/Ollama/LM Studio/vLLM）、API key 或 CLI agent（Codex/Grok Build/Claude Code 等）
-- 服务端规则引擎强制执行 5e 数值，模型仅经验证工具改状态
-- 隐藏故事弧、滚动摘要记忆与程序生成迷雾战争地图
-- 实时多人跑团（SSE）、语音聊天、数字与蓝牙实体骰
+- 服务器端引擎强制执行 5e 规则，模型叙述但从不拥有数值
+- 本地模型（llama.cpp/Ollama/LM Studio/vLLM）或 API key 或 CLI agent 订阅三种接入方式
+- 加密的本地 SQLite 存储，无云端账号、无遥测
+- 程序生成战争迷雾地图，支持 ComfyUI/OpenAI/Codex 生成图像
 
 ## 适用场景
 
-- 和朋友远程或局域网组队跑 5e 团，由 AI 当 GM
-- 本地模型驱动、数据不出机器的隐私跑团
-- 人类 GM 主持时用 App 管角色卡、骰子与地图
-- 用已有的 ChatGPT Plus/SuperGrok 订阅零 API key 跑团
+- 在自己的电脑上用本地模型跑 5e 团，数据不出机器
+- 多人线上跑团，通过邀请码实时联机并共享战报地图
+- 真人 GM 主持时用应用管理角色卡、骰子与地图
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+ · 领域:游戏/桌面跑团工具
 
 ## 证据(README 行号)
 
-> L22: **Open Game Master** runs multiplayer (and solo) 5e
 > L23: campaigns with an AI Game Master, on your own machine. The narrator is whichever
+> L29: and narrator; a stack of server-side engines enforces the 5e rules for both the
 > L30: players and the GM. **The narrator never owns the numbers**: dice, hit points, spell slots, conditions, and the dea
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `331940b6d13f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `722aa175167b` · [字段定义](../../DATASET.md)*

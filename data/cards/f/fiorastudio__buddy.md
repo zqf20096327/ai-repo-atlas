@@ -2,15 +2,15 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
-**给 AI 编程助手的跨客户端虚拟宠物伙伴，带 XP 养成与代码审查反馈**
+**给 AI 编程助手的 MCP 虚拟宠物：陪伴并给出语境化代码反馈**
 
-一个本地 MCP 服务器形式的虚拟宠物伴侣，用于替代被 Anthropic 移除的内置 /buddy。宠物状态持久化在本地 SQLite，跨会话与跨客户端存续；提供 21 个物种、5 项属性、心情系统、XP 升级与持久记忆。Guard Mode 通过本地有向图追踪对话中的声明与认知基础（research/assumption/vibes 等 8 类），识别 6 种推理模式并给出提示。所有数据留在本机，声明条目带提示注入清洗与 30 天自动清理。
+一个本地优先的 MCP 服务器，为 Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor CLI 等 MCP 客户端提供跨会话持久的虚拟宠物。宠物存于本地 SQLite，含 21 个物种、5 项属性、心情与 XP 升级系统。Guard Mode 从对话构建本地有向图，由宿主 LLM 抽取带认知依据的声明，检测 6 种推理模式并提示。无网络代码，数据 30 天自动清理。安装脚本可自动配置支持的客户端，需 node 18+ 与 git。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨客户端 MCP 服务器：Claude Code、Codex、Gemini、Copilot、Cursor CLI 等
-- 本地 SQLite 持久化记忆与 XP 升级养成系统（21 物种、5 属性）
-- Guard Mode 本地知识图谱检测 6 种推理模式，30ms 检测预算
-- 无网络代码，声明数据 240 字符上限并做提示注入清洗
+- 本地 SQLite 持久化的宠物状态，跨客户端、跨会话存活
+- Guard Mode 构建本地推理有向图，检测 6 种推理模式
+- 21 个物种、5 项属性、XP 升级与心情系统
+- 一条命令安装并可自动配置支持的 CLI 客户端
 
 ## 适用场景
 
-- 给终端里的 AI 编程助手添加一个有性格的宠物伴侣
-- 在长会话中让工具提醒未经验证的关键假设
-- 在不同 AI CLI 客户端间保留同一只宠物的成长状态
+- 在终端编码时获得有性格的陪伴与代码反馈
+- 让工具在 AI 助手附和时提示值得质疑的假设
+- 通过 OpenClaw 把宠物接入 WhatsApp/Telegram 工作流
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L30: Buddy is a local-first MCP companion that persists across sessions and clients, reacts to your work, and can catch 
 > L63: - **Works across clients and chat surfaces.** Buddy is an MCP server, not a one-client hack, and it can ride throug
-> L216: 2. Installs dependencies and builds the MCP server
+> L96: > Requires `node` 18+ and `git`. Use `--no-onboard` to skip the wizard in CI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 low · 依据 README sha `92366c591c8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `82a4b3b51c44` · [字段定义](../../DATASET.md)*

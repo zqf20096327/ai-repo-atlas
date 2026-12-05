@@ -2,9 +2,9 @@
 
 ⭐ 237 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/agent-sh/agent-workspace-linux) · 个人维护
 
-**给 AI agent 提供隔离 Linux 隐藏桌面的 MCP 服务器**
+**给 AI agent 提供隔离 Linux 桌面工作区的 MCP 服务器**
 
-在 Linux 上为 agent 创建私有 X11 或 Wayland 显示（含独立窗口管理器、应用、剪贴板与浏览器），agent 通过 MCP over stdio 调用工具在其中启动应用、输入、点击、截图和浏览，不占用用户真实桌面；用户可通过浮动查看器观察、暂停或停止。支持 X11/i3/KWin/GNOME/Hyprland/COSMIC 六种后端，提供 doctor 环境检查与权限上限控制。限制：workspace 本身不是沙箱，其中应用以用户身份运行；默认 X11 后端需安装一组系统包。
+通过 MCP（stdio）向 agent 提供其专属的隐藏 Linux 桌面：私有 X11 或 Wayland 显示、独立窗口管理器/合成器、剪贴板与浏览器，agent 可在其中启动应用、打字、点击、截图和浏览，宿主机的鼠标、键盘、焦点与浏览器不受影响。支持 X11、i3、KWin、GNOME、Hyprland、COSMIC 六种后端，并提供悬浮查看器供用户观察、暂停或停止。以 npm 包、预编译二进制或源码安装，需先安装 X11 等系统包；GNOME 46 运行时准备需 Docker 与 bubblewrap。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 六种桌面后端（X11/i3/KWin/GNOME 46/Hyprland/COSMIC），GNOME 46 独立版本运行时
-- MCP over stdio 接入 Claude Code、Codex 等 MCP 宿主
-- workspace 专属 Chrome 与 DevTools 浏览器自动化命令
-- 浮动查看器可观察、暂停或停止 agent 操作
+- 六种桌面后端（X11/i3/KWin/GNOME/Hyprland/COSMIC）可按会话选择
+- 通过 MCP over stdio 接入 Claude Code、Codex 等 MCP 宿主
+- 工作区专属 Chrome 与 loopback DevTools 的浏览器自动化命令
+- GNOME 46 独立运行时可脱离宿主 GNOME 版本准备，使用缓存镜像启动
 
 ## 适用场景
 
-- 让 agent 做应用或网站的 GUI/网页测试而不占用我的桌面
-- 后台浏览与购物任务在可观看、可停止的隔离浏览器中运行
-- 为无人值守的长时任务提供一个专属 Linux 桌面
+- 让 agent 测试 GUI 应用或网站而不占用你的桌面和 Chrome 会话
+- 后台网页浏览/购物任务在可观察可停止的隔离浏览器中进行
+- 为无人值守的长任务 agent 提供专属桌面
+- 需要干净的 Linux 桌面运行、截图并检查应用后销毁
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L9:  A hidden Linux desktop that an AI agent controls over MCP. Your mouse, keyboard, focus and browser stay yours.
 > L29: Agents that "use a computer" usually take over *your* screen. They move your mouse, steal focus and drive your logg
+> L65: **3. Register the MCP server.** Run `command -v agent-workspace-linux` and use its absolute path as `command` in yo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a78514eb1ba5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `da95e0c90e9b` · [字段定义](../../DATASET.md)*

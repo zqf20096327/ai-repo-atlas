@@ -2,9 +2,9 @@
 
 ⭐ 131 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RustamovAkrom/JARVIS) · 个人维护
 
-**模块化桌面 AI 助手：语音、记忆与桌面自动化**
+**面向桌面用户的模块化 AI 助手：语音、记忆与电脑操作合一**
 
-跨平台桌面 AI 助手，将实时语音交互、可配置 AI 引擎、持久记忆、桌面操作工具、插件与外部集成整合在一个 PyQt6 应用中。架构上模型只发起工具请求，本地运行时负责校验与执行，带权限与确认门控。支持 Gemini Live 引擎与可组合 STT/LLM/TTS 管线，可接本地模型服务器实现全本地语音工作流。稳定打包版本目前仅覆盖 Windows，macOS/Linux 需从源码运行。
+跨平台桌面 AI 助手（PyQt6），将语音对话、AI 引擎、持久记忆、桌面工具与外部集成整合到单一应用。支持 Gemini Live 实时语音，或自配 STT/LLM/TTS 的 Pipeline 引擎；提供屏幕捕获、鼠标键盘窗口操作、项目文件与终端工作区、长期记忆与后台研究任务。模型请求的工具由本地运行时验证并派发，配合权限与确认机制；通过插件与 MCP/Connected Apps 扩展。目前仅 Windows 提供打包版本，macOS/Linux 需从源码运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地 Hey JARVIS 唤醒词检测与实时语音对话（Gemini Live）
-- 模型提议、本地运行时校验执行的工具调用生命周期
-- MCP STDIO/HTTP/SSE、OAuth 连接与原生适配器（GitHub、Google Calendar、Telegram）
-- 持久对话与长期记忆分离存储，可搜索管理
+- Gemini Live 实时语音或 STT/LLM/TTS 可配置 Pipeline 双路径
+- 工具调用经本地运行时验证派发，含权限与审批门控
+- 支持 Ollama/LM Studio/llama.cpp/vLLM 等本地模型服务接入
+- MCP STDIO/HTTP/SSE 连接与 GitHub、Google Calendar、Telegram 原生适配
 
 ## 适用场景
 
-- 通过语音和文本与桌面助手交互，控制应用与系统设置
-- 接入 Ollama 等本地模型构建全本地语音助手
-- 连接 GitHub、日历等外部服务并让助手调用其工具
-- 在项目工作区中让助手读取、解释、修改并运行代码
+- 通过语音与桌面助手对话并让它操作电脑
+- 在选定的项目目录中用 AI 创建、解释、修改并运行代码
+- 接入本地模型服务实现全本地语音工作流
+- 通过 MCP 服务器为助手接入外部服务工具
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `Agent 记忆` `GUI 自动化` · 领域:Agent 开发
+`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L6:  A modular desktop AI assistant that brings voice, AI models, memory, automation and connected services into one wor
 > L26: JARVIS is a cross-platform desktop AI assistant built to connect conversational AI with the user's desktop environm
-> L171: Providers are selected through the Engine & Providers settings. Depending on the provider, the pipeline can use lo
+> L44: - Real-time voice conversations with Gemini Live.
+> L174: Providers are selected through the Engine & Providers settings. Depending on the provider, the pipeline can use lo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c75afd52cb18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `85a0ac71c02a` · [字段定义](../../DATASET.md)*

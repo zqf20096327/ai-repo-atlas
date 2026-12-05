@@ -2,9 +2,9 @@
 
 ⭐ 329 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
 
-**官方 MCP 服务器：让 LLM 客户端接入 Hugging Face Hub 与 Gradio 应用**
+**把 LLM 客户端连接到 Hugging Face Hub 与 Gradio 应用的 MCP 服务器**
 
-Hugging Face 官方 MCP Server，将 LLM 客户端连接到 Hugging Face Hub 与数千个 Gradio AI 应用。支持 STDIO 与 StreamableHTTP（无状态 JSON 模式）两种传输，默认端口 3000，提供 `/metrics` 管理页面展示服务器状态、方法指标与 Skills/Events 活动看板。通过 `bouquet` 参数切换工具集：openai 套件提供 Hub 文件系统、仓库搜索与创建、Space、Jobs、沙箱工具；ptc 套件提供 53 个类型化函数。可通过 npx、Docker 运行，或直接在 Claude Desktop、Claude Code、Gemini CLI、VSCode、Cursor 中添加。
+Hugging Face 官方 MCP 服务器，让 Claude Desktop/claude.ai、Claude Code、Gemini CLI、VSCode、Cursor 等客户端通过 MCP 协议访问 Hub API、搜索端点及数千个 Gradio 应用。工具按 token 权限自动启用：匿名只读发现，认证后开放写入、仓库创建与 Jobs/Sandbox；支持 STDIO 与 StreamableHTTP 两种传输，提供 ?bouquet 参数选择工具集（含 53 个类型化函数的 PTC 工具集），并自带 /metrics 管理页面查看状态与调用指标。本地可通过 npx 或 docker 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hugging Face 官方 MCP Server，将 LLM 客户端连接到 Hugging Face Hub 与
 
 ## 能力要点
 
-- 官方 MCP 端点 https://huggingface.co/mcp，支持 STDIO 与 StreamableHTTP 传输
-- bouquet 工具集切换：Hub 文件系统/仓库搜索/Space/Jobs/沙箱，PTC 套件含 53 个类型化函数
-- 内置管理 Web 界面：服务器状态、方法指标、Skills 与 Events 活动看板
-- 提供 npx 包与 Docker 镜像两种本地运行方式
+- STDIO 与 StreamableHTTP（Stateless JSON 模式）两种传输
+- 工具按 token scopes 动态启用，匿名只读、认证可写
+- ?bouquet=ptc 提供 53 个类型化函数、hf:// URI 关联结果
+- 自带管理 Web 界面：Skills/Events 活动、PTC 用量统计
 
 ## 适用场景
 
-- 在 Claude Desktop/Claude Code 中接入 Hugging Face Hub 搜索与读写仓库
-- 通过 MCP 让客户端调用 Gradio Spaces 与 HF Jobs、沙箱工具
-- 本地或自托管部署 MCP Server 并通过 /metrics 页面监控
+- 在 Claude Desktop 或 Cursor 中检索和操作 Hugging Face 仓库与数据集
+- 让编码类 LLM 客户端调用 HF Jobs 与 Sandbox 工具
+- 自托管 MCP 服务器并按 bouquet 定制暴露的工具集
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 工具服务
+`模型网关` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Welcome to the official Hugging Face MCP Server 🤗. Connect your LLM to the Hugging Face Hub and thousands of Gradio 
 > L80:  - (`/mcp`) MCP Implementations of Hub API and Search endpoints for integration with MCP Servers.
-> L117: You can run the MCP Server locally with either `npx` or `docker`.
+> L87: - STDIO
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `195760f6c42b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `643c799fdb4a` · [字段定义](../../DATASET.md)*

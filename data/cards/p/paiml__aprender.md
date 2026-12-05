@@ -2,9 +2,9 @@
 
 ⭐ 146 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/paiml/aprender) · [官网](https://paiml.github.io/aprender/) · 组织维护
 
-**纯 Rust 的机器学习框架与 CLI：本地推理、训练、量化到发布**
+**纯 Rust 的机器学习框架与 CLI：运行/训练/量化/检查模型**
 
-以单个 apr 二进制与 cargo install 交付的纯 Rust ML 框架，覆盖推理（run/chat/serve REST API）、训练（train/finetune/distill）、模型操作（quantize/convert/export）、性能分析与模型注册发布。支持从 HuggingFace 拉取 safetensors 与 GGUF 模型，默认 CPU 编译，CUDA 为可选 feature。README 用 YAML 契约对文档中的数字做漂移检查，部分能力按版本标注为尚未全部可用。面向 Rust 开发者与需要在本地运行/训练模型的使用者。
+以 `cargo install aprender` 安装后得到单一二进制 `apr`，可运行、推理服务、微调、量化、合并、导出与检查 GGUF、SafeTensors 及自有 .apr 格式模型，同一代码也可作为 Rust 库使用。命令覆盖推理、训练（LoRA/QLoRA、蒸馏）、模型操作、性能分析、GPU 状态、注册表与可观测性等阶段；`apr serve` 暴露 OpenAI 风格的 chat completions 端点。默认构建仅 CPU，GPU 后端为 feature flag；README 注明部分命令尚未在当前版本可用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单一 apr 二进制覆盖 115 条 CLI 命令（推理/训练/量化/剖析/发布）
-- 支持拉取并运行 HuggingFace safetensors 与 GGUF 格式模型，含 REST serve
-- 默认 CPU 编译，CUDA 经 --features cuda 启用
-- YAML provable contracts 与脚本对 README 数字做漂移校验
+- 单一二进制覆盖推理、训练、量化、转换、检查与基准测试等约百个子命令
+- 支持 GGUF、SafeTensors 与自有 .apr 格式的读取与互转
+- 从 Hugging Face 拉取模型自动下载并缓存
+- OpenAI 风格的本地推理服务端点与 MCP 服务器
 
 ## 适用场景
 
-- 在本地命令行拉取、运行和量化 Qwen 系列 LLM
-- 用 Rust 库做回归、树模型、聚类、PCA 等经典 ML 任务
-- 起一个 OpenAI 风格 /v1/chat/completions 的本地服务
-- 训练后导出 GGUF 并发布到 HuggingFace Hub
+- 在本地以命令行运行和对话 Hugging Face 上的开源模型
+- 对模型做量化、剪枝、蒸馏等训练后处理
+- 搭建本地 OpenAI 风格推理端点
+- 检查、验证与对比模型文件
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`微调` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L36: A complete ML framework in pure Rust. One `cargo install`, one `apr` binary,
-> L112: |**Inference**|`apr run`, `apr chat`, `apr serve`|
-> L118: |**GPU**|`apr gpu`, `apr parity`, `apr ptx`|
+> L17: A machine-learning framework in pure Rust. One `cargo install` gives you `apr`, a single binary that runs, serves, 
+> L53: |Inference|`apr run`, `apr chat`, `apr serve`|
+> L102: |`apr code`|Sovereign AI coding assistant — all inference local via realizar (PMAT-182)|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `60ec76997aa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d88babe59732` · [字段定义](../../DATASET.md)*

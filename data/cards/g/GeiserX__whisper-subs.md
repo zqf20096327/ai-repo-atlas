@@ -2,9 +2,9 @@
 
 ⭐ 132 · C# · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/GeiserX/whisper-subs) · [官网](https://geiserx.github.io/whisper-subs/) · 个人维护
 
-**Jellyfin 插件：用本地 Whisper 模型为媒体库自动生成字幕**
+**Jellyfin 字幕插件：本地 Whisper 模型为无字幕影片生成字幕**
 
-运行在 Jellyfin 内部的插件，为库中没有字幕的条目用本地 AI 模型转录音频生成 SRT 字幕，保存在媒体文件旁并即时刷新条目。默认通过旁路部署的 akou 服务器（Docker 容器）承载模型，也可在本机安装 whisper-cli 引擎独立运行；有 GPU 时使用 CUDA、Vulkan 或 ROCm。支持仅覆盖外语对白的强制字幕、跨自定义 worker 分发转录任务、断点续转与用户按需请求（需批准才消耗 CPU）。支持 Jellyfin 10.11 与 12.1。
+运行在 Jellyfin 内部的插件，扫描媒体库中无字幕的条目，用本地 AI 模型转录音轨生成 .srt 字幕文件，保存在媒体文件旁并即时刷新。默认通过旁置的 akou 服务器运行模型（支持 30 种语言），也可切换为本机 whisper-cli 引擎；英文音轨可译为 24 种欧洲语言（实验性）。支持按需生成请求、夜间批量扫描断点续传、多 worker 分发。Linux 从设置页下载引擎与模型，macOS/Windows 需自行安装 whisper-cli；兼容 Jellyfin 10.11 与 12.1。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按音频语言生成字幕，可译为英文或从英文译为 24 种欧洲语言
-- 默认 akou 服务器承载转录，媒体不离开自控硬件
-- 转录任务可分布到多个自建 worker 或托管端点
-- 中断任务从最后时间戳恢复，夜间扫描跳过已检查条目
+- 为无字幕条目在音频原语言生成字幕并即时刷新
+- 支持 CUDA/Vulkan/ROCm GPU 加速
+- 可配置远程 worker 池或托管端点分发转录任务
+- 中断任务从上次时间戳恢复，夜间扫描跳过已检查条目
 
 ## 适用场景
 
-- 家庭媒体服务器上为无字幕影片自动补字幕
-- 为外语电影生成英文翻译字幕
-- macOS/Windows 之外的平台（TrueNAS、unRAID 等）上自托管字幕生成
+- 家庭媒体服务器自动为缺字幕的影片生成字幕
+- 为外语影片补充英文字幕
+- 对少量外语对白生成强制字幕
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+ · 领域:媒体服务器/字幕自动化
 
 ## 证据(README 行号)
 
-> L9: **WhisperSubs** is a Jellyfin plugin that writes subtitles for the titles in your library that have none, by transcr
-> L20: - The engine and a model download from the settings page on Linux (macOS and Windows servers install `whisper-cli` 
+> L10: **WhisperSubs** is a Jellyfin plugin that writes subtitles for the titles in your library that have none, by transc
+> L21: - The engine and a model download from the settings page on Linux (macOS and Windows servers install `whisper-cli` 
+> L46: A few minutes later the player offers a subtitle track named **WhisperSubs**, and `<title>.<lang>.WhisperSubs.srt` 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `63421a3c550b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b25556fb128d` · [字段定义](../../DATASET.md)*

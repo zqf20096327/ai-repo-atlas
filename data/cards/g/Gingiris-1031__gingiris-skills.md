@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · 个人维护 · 中文 README
 
-**面向创始人与增长运营的 Claude Code Agent 技能合集**
+**为 AI agent 提供 66 个增长与内容运营技能包的开源库**
 
-收录 65 个 SKILL.md 格式的 Agent 技能包，覆盖增长路由、AI 内容运营、SEO/GEO、竞品研究、用户访谈、社区运营、Product Hunt 发布、B2B 增长等增长与营销任务；每个包含指令文件与参考/模板，用户输入产品上下文与证据后获得可审阅的草稿、研究报告或行动方案。通过 npx skills 安装到支持 Skills 的 agent 宿主，README 明确说明这些是 Agent 工作流而非训练模型或托管服务，另提供微信社群与付费资料包。
+面向创始人和增长团队的开源技能库：收录 66 个 SKILL.md 格式的工作流包，覆盖竞品研究、用户访谈、AI 内容运营、小红书创作、SEO/GEO 策略、产品发布、开源增长与 B2B 首单诊断等场景。每个包含英文与中文使用指南，通过 Node.js/npm CLI 安装到支持 Skills 的 agent，用户需自行提供产品事实与素材；缺失证据由 agent 标记为问题或假设而非编造。不支持自动发布连接，也不替代项目自身的客户证据。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 65 个技能包按交付目标组织（路由、内容、研究、发布、社区等）
-- npx skills 命令安装到支持 Skills 的 agent 宿主
-- 核心说明支持中英双语，部分历史包含日韩参考
-- MIT 许可，Hugging Face 分发
+- 66 个按任务组织的技能包，含兼容名称与特化变体
+- 中英双语使用指南，任务指令可中英文
+- Growth Workflow Router 按具体问题选择单一专家工作流
+- 支持 npx use 免安装试用与 Hugging Face 镜像浏览
 
 ## 适用场景
 
-- 为早期 SaaS 选择合适的增长工作流并明确所需证据
-- 将文章改编为多平台社媒草稿
-- 规划 Product Hunt 发布与发布日运营
-- 组织用户访谈与冷启动运营方案
+- 把用户访谈观察转成可测试的需求与跟进清单
+- 为 AI 语音接待产品生成博客与 LinkedIn 草稿
+- 为开源项目准备发布与 README 改写
+- 诊断 B2B 买家、定价与交付瓶颈
 
 ## 场景标签
 
- · 领域:增长营销/Agent 技能合集
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: 面向创始人与增长运营团队的 Agent Skills：围绕内容、用户研究、SEO/GEO、发布与社区任务，交付可审阅的草稿、研究和行动方案。
-> L60: Each package contains a `SKILL.md` instruction file, with references, templates or scripts where available. The hum
-> L66: **65 source packages**, checked 2026-11-17. Related and compatibility entries are retained; use the task table abov
+> L7: An open-source library for founders and growth teams working with AI agents. Bring your product context and source m
+> L129: The repository contains **66 packages**, including compatibility names and specialized variants. Each has English 
+> L133: ├── SKILL.md              Agent instructions and workflow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `56c2aabb9300` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6b2451734417` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 226 · TypeScript · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/yogthos/chiasmus) · 个人维护
 
-**为 LLM 提供形式化验证能力的 MCP 服务器（Z3/Prolog）**
+**给 LLM 接入 Z3/Prolog 形式化验证能力的 MCP 服务器**
 
-MCP 服务器，向语言模型开放形式化验证与代码分析工具：Z3（SMT）与 SWI-Prolog（WASM，含 clpfd）在子进程中求解，支持 SMT-LIB/Prolog 输入、UNSAT core 与推导 trace；tree-sitter 提取调用图后用 Prolog 做可达性、死代码、影响分析等 16 种分析，覆盖 TS/JS/Python/Go/Rust/Lisp 系 8 种语言。提供模板库与 chiasmus_solve 端到端流程，把自然语言问题转成形式逻辑并验证。支持 Claude Code、Crush、OpenCode 客户端及 stdio/HTTP 两种传输；求解器崩溃仅损失单次调用，daemon 无鉴权（仅限本机 Host 校验）。
+以 MCP 服务器形式运行，通过 Z3 SMT 求解器与 SWI-Prolog（prolog-wasm-full，含 clpfd）向语言模型提供形式化验证能力，并基于 tree-sitter 做源码调用图分析。自然语言问题经模板化管线转为形式逻辑，返回带数学确定性的验证结果；支持 RBAC 冲突检测、依赖约束求解、污点路径追踪、死代码与影响分析等。提供 stdio 与 HTTP 两种传输方式，求解在子进程中运行并带崩溃隔离、队列与超时控制，含持久缓存与 PR diff 快照。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ MCP 服务器，向语言模型开放形式化验证与代码分析工具：Z3�
 
 ## 能力要点
 
-- Z3 与 SWI-Prolog（WASM）子进程隔离求解，支持 UNSAT core 与推导 trace
-- tree-sitter 调用图 + Prolog 的 16 种分析（可达性/死代码/影响/层违规等）
-- Mermaid 图直接解析为 Prolog 事实；8 个起步验证模板与端到端 chiasmus_solve 流程
-- 支持 stdio 与 Streamable HTTP daemon 两种运行方式，含快照 diff 与 PR 范围审查
+- Z3 UNSAT 结果附带 unsatCore，Prolog 支持 explain 推导轨迹
+- chiasmus_graph 支持 9 种语言的调用图分析（可达性/死代码/影响/分层违规等 16 种）
+- 求解器运行在子进程中，崩溃只影响当次调用
+- 支持 Mermaid 流程图直接解析为 Prolog 事实，可做 PR diff 与快照对比
 
 ## 适用场景
 
-- 让 agent 验证 RBAC 规则冲突、依赖版本约束、前后端校验一致性
-- 对代码库做调用图分析：死代码、污点可达、修改影响范围
-- 在 PR 审查中按快照 diff 限定分析范围
-- 让 agent 在批量读文件前先取仓库结构概览（chiasmus_map）
+- 用自然语言提问让模型调用 Z3 验证 RBAC 规则是否冲突
+- 在 AI 编码助手中做调用图影响分析与死代码检查
+- 验证前后端校验逻辑是否一致并给出反例输入
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: MCP server that gives LLMs access to formal verification via Z3 (SMT solver) and SWI-Prolog (via `prolog-wasm-full`,
-> L61: Instead of every client session starting its own `npx chiasmus` stdio process, you can run one Chiasmus process as 
+> L22: ### Claude Code
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `6814f16546b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ea9584270caa` · [字段定义](../../DATASET.md)*

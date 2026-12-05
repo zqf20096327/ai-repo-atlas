@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/finchtoys/finch-releases) · [官网](https://www.finchwork.app) · 组织维护 · 中文 README
 
-**Finch 桌面 AI Agent 的发布与扩展社区仓库**
+**Finch 桌面 AI Agent 的发布与扩展社区中心**
 
-该仓库是 Finch Agent 的公开发布中心，托管桌面应用的 GitHub Releases 资产、官方扩展源码，以及应用运行时拉取的社区扩展与技能注册表（mini-tools.json、categories.json）。README 给出扩展（mini tool）发布清单：npm 发布前运行类型检查与 doctor 命令、SemVer 版本管理、图标与权限声明要求；并提供 Finch UI 组件库（React/Vue 两套）用于构建风格一致的扩展面板。应用本身在 macOS/Windows/Linux 提供 安装包，永久免费，模型令牌单独计费。
+finchtoys/finch-releases 是 Finch Agent 的公开发布仓库，托管桌面应用安装包（macOS/Windows/Linux）、官方扩展源码、社区扩展与技能注册表及文档。Finch Agent 支持自然语言交互、读取授权本地文件、跨会话记忆，并通过 mini tools、skills 与 MCP 集成扩展。本仓库本身面向扩展开发者：提供 mini tool 发布检查清单（npm 发布流程）、Finch UI 组件库安装指引，以及通过 Issue 提交社区扩展的流程。桌面应用永久免费，云服务与模型 token 单独计费。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 托管桌面应用 Releases 与官方扩展源码
-- 社区扩展注册表由应用运行时拉取，中文元数据覆盖
-- mini tool 发布清单与 npx 校验/安装命令
-- Finch UI 组件库支持 React 与 Vue 3，自动适配主题
+- 托管 Finch 桌面应用（macOS/Windows/Linux）发布资产
+- 提供 mini tool 发布检查清单与 npm 发布流程
+- 发布 Finch UI 组件库（React 44 组件/Vue 3 40 组件）
+- 社区扩展注册表在运行时拉取，中文元数据覆盖
 
 ## 适用场景
 
-- 下载 Finch 桌面应用安装包
-- 开发并发布 Finch mini tool 扩展
-- 用 Finch UI 构建风格一致的扩展面板
-- 通过 Issue 申请扩展进入社区推荐列表
+- 下载 Finch 桌面 AI Agent 安装包
+- 开发并向社区注册表提交 Finch mini tool 扩展
+- 为 Finch 扩展面板搭建与主应用风格一致的 UI
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `63d9fa5e5997` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `57524c597f70` · [字段定义](../../DATASET.md)*

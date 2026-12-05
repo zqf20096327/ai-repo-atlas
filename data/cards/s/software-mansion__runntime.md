@@ -2,9 +2,9 @@
 
 ⭐ 131 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/software-mansion/runntime) · [官网](http://docs.swmansion.com/runntime/) · 组织维护
 
-**Web 开发者在浏览器 GPU 上运行 AI 模型的 TypeScript 推理引擎**
+**在 Web/Electron/React Native 上本地 GPU 运行 AI 模型的框架**
 
-基于 TypeGPU 构建的 AI 模型运行框架：将 GPU kernel 组合成 attention、卷积、归一化等模型层，以 TypeGPU 代码在运行时编译为 WGSL，无需下载 WASM 二进制；同一套代码可在支持 WebGPU 的浏览器、React Native 和 Electron 中运行。提供 zoo 入口，通过单个工厂函数加载语音识别、目标检测、深度估计、嵌入等任务模型，权重从 Hugging Face Hub 下载并支持 OPFS 缓存。运行需 WebGPU 支持，部分任务需 shader-f16 特性。
+基于 TypeGPU 构建的 Web 端神经网络推理引擎，支持在浏览器、Electron 与 React Native 中于本地 GPU 运行模型。以单一 npm 包提供两个入口：zoo 提供 19 个覆盖 9 类任务（语音转文字、文生语音、目标检测、实例分割、姿态估计、深度估计、图像分类、嵌入、隐私过滤）的即用模型；core 提供 PyTorch 风格语义的组合构建块（Beta，API 可能变动）。模型直接从 PyTorch 权重运行，无需转换，纯 TypeScript 实现，无 WASM 与本地二进制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个任务一个工厂函数（如 createObjectDetector），单次调用获得加载好的模型
-- kernel 以 TypeGPU 代码在运行时编译为 WGSL，无需 WASM 二进制
-- 可作为 transformers.js 的后端替换，保留 pipeline() 代码
-- 覆盖嵌入、语音转文字、目标检测、分割、姿态、深度估计、图像分类等任务
+- zoo 提供 19 个模型、9 类任务，一次函数调用加载运行
+- 数据全程留在 GPU，输入到输出不经 CPU
+- 模型直接从 PyTorch 权重运行，无需导出转换
+- 纯 TypeScript 实现，同一代码运行于 Web/Electron/React Native
 
 ## 适用场景
 
-- 在浏览器端侧运行目标检测或图像分类模型
-- 为 React Native / Electron 应用添加本地语音转文字能力
-- 在现有 transformers.js 项目中替换推理后端
+- 在浏览器中本地运行语音识别、目标检测等模型，数据不出设备
+- 在 React Native/Electron 应用中集成本地推理能力
+- 用 core 构建块以 PyTorch 风格语义组合自定义模型
+- 从 transformers.js 迁移到本引擎而保留现有代码
 
 ## 场景标签
 
-`语音识别` `目标检测` `推理引擎` · 领域:感知与多模态
+`推理引擎` `语音识别` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: **ruNNtime** is a framework for running AI models on the user's own GPU,
-> L15: - **`runntime/zoo`** - ready-to-run model implementations for commonly used tasks: speech, vision, and natural lang
-> L16: - **`runntime/core`** - this package is not yet exposed to the public. It is a set of pre-built kernels for buildin
+> L7: **ruNNtime is a high-performance framework for running AI
+> L14: - **`runntime/zoo`** - ready-to-run models for speech, vision and text. One function call gives you a running model
+> L15: - **`runntime/core`** - the building blocks behind them, for composing your own models with PyTorch-like semantics.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `87dc5b24e050` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ce1054065b57` · [字段定义](../../DATASET.md)*

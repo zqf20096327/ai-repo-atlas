@@ -2,15 +2,15 @@
 
 ⭐ 116 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shepsci/kaggle-skill) · [官网](https://github.com/shepsci/kaggle-skill) · 个人维护
 
-**让 AI 编码代理查询与操作 Kaggle 竞赛的技能插件**
+**给 AI 编码 agent 接入 Kaggle 的技能插件：查赛况、管提交**
 
-一个非官方的 `kaggle` 技能/插件，供 Claude Code、Codex 及其他加载 SKILL.md 的代理使用，经由 skills.sh、ClawHub 分发。功能包括：读取竞赛信息、方案总结与讨论，查询账号排名/配额，下载数据集与模型，检查并提交文件（默认先 dry run、需确认），推送与运行 notebook。账户操作需 Kaggle 凭证；公开读取仅需 Python 3.11+。提供只读环境变量开关与提示注入防护，本地保存提交记录。
+一个名为 kaggle 的非官方 SKILL.md 技能与插件，供加载技能包的编码 agent 调用：查询竞赛信息与方案 writeup、下载数据集与模型、检查提交文件、确认后提交、推送与运行 notebook、发布数据集/模型、收集 badge。公开内容读取无需凭据；账户操作需 Kaggle 凭据并依赖 pip 安装的 kaggle 与 kagglehub。所有写操作默认先 dry run，需 --yes 才执行；支持只读与隐藏账户的环境变量开关；本地记录提交历史，含可选遥测面板原型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多通道安装：Claude Code 插件市场、Codex、skills.sh、ClawHub、手动克隆
-- 提交/发布等写操作默认 dry run，需 --yes 确认，支持 READ_ONLY 环境变量
-- 将来自 Kaggle 的文本标记为数据以降低提示注入风险
-- 公共内容读取无需凭证，本地留存提交与得分记录
+- 覆盖竞赛查询、数据下载、提交检查、notebook 推送与 badge 收集
+- 写操作默认 dry run，需 --yes 确认；KAGGLE_SKILL_READ_ONLY=1 可全部拒绝写入
+- 公开读取无需凭据，公开数据下载上限 20 GB 例外需确认
+- 通过 Claude Code 插件市场、Codex、skills.sh、OpenClaw 或手动克隆安装
 
 ## 适用场景
 
-- 让代理列出当前有奖金的竞赛及其指标与截止日期
-- 提交前检查 submission.csv 格式并先试运行
-- 下载竞赛数据集、推送 notebook 并等待得分
+- 让编码 agent 回答 Kaggle 竞赛的截止日期、奖金与评测指标
+- 在提交前让 agent 检查提交文件格式并 dry run 预览
+- 下载竞赛数据集与 top 方案 writeup 做研究
+- 跟踪自己的排名、剩余提交次数与 GPU 配额
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L8: Ask your coding agent about a Kaggle competition and get a short, sourced
 > L12: An independent, unofficial skill and plugin named `kaggle`, for Claude Code,
-> L13: Codex and other agents that load `SKILL.md` packages. Not affiliated with,
+> L97: |The skill|`SKILL.md` and Python commands under `skills/kaggle/`|The Kaggle credential on your machine|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8afb190bc05d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4217096b68aa` · [字段定义](../../DATASET.md)*

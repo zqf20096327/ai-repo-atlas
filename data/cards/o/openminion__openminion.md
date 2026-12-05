@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/openminion/openminion) · 组织维护
 
-**本地优先的 Python 工具调用 AI agent 运行时**
+**本机运行的工具型 AI agent 运行时，提供 CLI/API/HTTP 多种入口**
 
-在用户本机运行可检视 agent 的运行时，提供 CLI、Python API、本地 HTTP API 与 daemon 四种执行面，统一编排模型与结构化工具；内置会话、运行、产物与记忆记录的持久化本地状态，权限分 Read only/Ask/Workspace auto/Full 四级并受 action_policy 约束，支持 MCP 命令与多 agent Focus room。0.1.x 公开预览阶段，明确不提供无人值守长时自主、托管云控制面或签名桌面安装包。面向在本地构建工具型 agent 工作流的开发者和运维者。
+OpenMinion 是一个以 Python 实现的本地优先 agent 运行时，可在自有机器上运行可检查的 agent，统一覆盖 CLI、Python API、本地 HTTP API 与守护进程四种运行面，内置持久会话、结构化工具、记忆记录与策略门控执行。面向需要在本地运行有界工具调用工作流的开发者与运维者。当前为 0.1.x 公开预览阶段，不提供完全自主长时间任务或托管云服务；未配置沙箱时主机命令默认禁用。安装支持 pipx/uv/pip 与源码方式，需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- CLI / Python API / 本地 HTTP / daemon 四种运行面共享一套编排模型
-- 本地持久化 session、run、artifact、memory-record 状态
-- 策略门控的结构化工具执行与四级权限模式
-- MCP 命令、多 agent 房间与 OpenTelemetry-ready 追踪
+- 统一运行面：CLI、Python API、本地 HTTP API、守护进程执行共享同一编排模型
+- 结构化工具带模型侧契约与策略门控执行，@tool 装饰器区分只读与写入确认
+- 本地持久状态：session、run、artifact、memory record、conversation
+- 权限分级（Read only/Ask/Workspace auto/Full access）与授权持久化、可撤销
 
 ## 适用场景
 
-- 在本机以 CLI 或 Python 嵌入方式运行工具调用 agent
-- 通过本地 HTTP API 或 daemon 接入外部进程提交任务
-- 以权限策略和可检视运行状态管理 agent 的文件与命令操作
+- 在本机运行有界的工具调用 agent 工作流
+- 用 Python SDK 将 agent 会话嵌入自有应用
+- 通过守护进程或 HTTP API 让其他进程提交 agent 轮次
+- 多个 agent 在同一 Focus 房间内协作并路由消息
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  Python-first, local-first runtime for tool-using AI agents.
 > L18: OpenMinion is the public preview of a runtime for running inspectable
-> L19: agents on your own machine. One shared runtime spans CLI, Python API, HTTP API,
 > L256: - one orchestration model across CLI, Python, HTTP, and daemon-backed paths
-> L257: - provider abstraction for local and hosted model backends
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `91c5400da77e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b7ec5f98238a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
 
-**裸金属 LLM 推理/训练操作系统：开机即以 HTTP 服务模型**
+**面向 GPU 机器的 LLM 推理裸金属操作系统**
 
-用 Rust 编写、面向模型的操作系统，无进程、用户空间与文件系统，内核直接管理模型权重、KV 缓存、专家与 GPU 程序，并从 ring 0 驱动 GPU，复用生产二进制中的 GPU kernel（cuBLAS 等），在单一内核上完成 tokenization、批处理与 HTTP/SSE 响应。面向拥有 GPU 裸机或 KVM 直通环境的用户。当前推理可完整服务列出的 Qwen 系列模型，训练的前向/反向步骤仍在开发中；构建需固定版本的工具链、固件与权重等本地输入。
+用 Rust 编写的以模型为管理对象的操作系统：无进程、无用户态、无文件系统，内核直接从 ring 0 驱动 GPU，通过 HTTP/SSE 提供模型服务。以对象组统一管理权重、KV 缓存、专家与 GPU 程序，用 Images/Instances 与 Steps 替代进程与调度器抽象，全机共享 VRAM/RAM 预算，空闲模型可停驻并在请求到达时唤醒。GPU 需通过裸金属或 KVM/VFIO 直通提供；训练模块处于开发中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 ring 0 直接驱动 GPU，开机即通过 HTTP/SSE 服务模型
-- 以 Objects/Steps/Image 等抽象替代页表、进程与调度器等通用 OS 概念
-- 机器级 VRAM/RAM 预算，多模型共卡、闲置模型驻留 RAM 并可快速唤醒
-- 附带基准场景与评测工具，结果带可复现的任务 ID
+- 内核直接在 ring 0 驱动 GPU，沿 NIC→TCP→HTTP→tokenizer→GPU launch 单核流水线处理请求
+- 以 Images/Instances/Steps 替代进程与调度器，权重经 DMA 在磁盘/RAM/VRAM 间放置
+- 全机统一 VRAM/RAM 预算，支持多模型共享一张 GPU 与空闲模型停驻/唤醒
+- README 给出与 llama.cpp、SGLang、vLLM 的基准数据及 job ID 收据
 
 ## 适用场景
 
-- 在裸机或 GPU 直通的虚拟机上直接启动模型服务
-- 在单张 32GB 显卡上运行长上下文的 27B 模型
-- 在同一 GPU 上并行服务多个模型并按需分配显存
+- 在单卡 GPU 机器上以裸金属或 KVM 直通方式直接启动模型服务
+- 在一块 GPU 上同时服务多个模型并按需分配显存
+- 需要低冷启动延迟、模型可停驻唤醒的服务场景
 
 ## 场景标签
 
@@ -37,9 +37,10 @@
 
 ## 证据(README 行号)
 
-> L6: ModelOS is an operating system built for models, written in Rust. It has no
+> L3:  A bare-metal operating system for LLM inference and training.
 > L10: unchanged from production binaries (cuBLAS, Strata, SGLang), and answers
-> L122: - **Inference** serves complete HTTP/SSE requests for every model above, one
+> L11: HTTP/SSE requests with tokenization, batching and GPU launch all on one core.
+> L135: - **Inference** serves complete HTTP/SSE requests for every model above, one
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c38ebb56fff7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f9e75dcc77ed` · [字段定义](../../DATASET.md)*

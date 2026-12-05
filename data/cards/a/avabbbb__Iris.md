@@ -2,9 +2,9 @@
 
 ⭐ 149 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/avabbbb/Iris) · [官网](https://iris.avabbbb.com) · 个人维护 · 中文 README
 
-**人与 Agent 共同创作的开源无限画布 AIGC 工作台**
+**人与 Agent 共创的无限画布工作台，本地优先 BYOK 生成图像/视频**
 
-AgentOS 定位的创作工作区，由三个模块组成：Canvas 无限画布组织图像/视频/音频/文本节点并按节点调用生成模型，Cut 提供浏览器内多轨视频时间线剪辑（WebCodecs 解码、MP4 导出），Agent 通过 iris_* 工具与审批分级（读/写/exec，含费用与删除硬门控）操作画布。本地优先，项目数据存于浏览器 IndexedDB，API 密钥存加密本地保险库（BYOK）。提供 Web、源码运行、Tauri 桌面包（闭测）三种形态，可通过 CLI/stdio MCP 让 Codex、Claude Code 等外部编码 Agent 接入。多数生成通道与外部 Agent 集成处于 Beta/Experimental 状态。
+开源的 AgentOS 式创作工作区，分 Chat/Canvas/Connections 三个标签：无限画布以图像、视频、音频、文本节点组织素材与生成，节点级提示、@引用与逐节点模型选择；内置 Agent 通过 iris_* 工具调用与 UI 相同的业务函数操作画布，带读写执行三级审批、花费与删除硬门槛、后台任务账本与按需 Skill 加载；同时提供 iris CLI、MCP 与 Claude Code/Codex 等外部编码 Agent 接入。项目数据存于浏览器（IndexedDB），API 密钥存本地加密库，模型服务由用户自带密钥（BYOK）。Web 版为纯静态应用，Windows/macOS 提供桌面构建（0.1.1 封测）；Cut 视频编辑器自 2026-12-01 起未在 UI 挂载。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AgentOS 定位的创作工作区，由三个模块组成：Canvas 无限画布�
 
 ## 能力要点
 
-- Canvas/Cut/Agent 三模块：节点式生成、多轨视频剪辑、Agent 工具化操作
-- 每次变更携带 projectId+expectedRevision+mutationId，人与 Agent 编辑同一可见状态
-- 审批分级与硬门控：付费生成先出成本预估与计划卡，删除需确认，预算原子预留
-- 本地优先：数据存浏览器，密钥存加密 localforage，无云同步承诺
+- 内置 Agent 通过 iris_* 工具与人编辑同一可见画布状态
+- BYOK：OpenAI-compatible、Gemini、Seedance、RunningHub 等服务自带密钥
+- 本地优先：项目数据存浏览器 IndexedDB，密钥存加密本地库
+- iris CLI + stdio MCP 接入 Codex/Claude Code 等外部 Agent
 
 ## 适用场景
 
-- 在无限画布上串联提示词节点批量生成图像与视频
-- 用内置 Agent 代为执行节点生成、剪辑与任务管理
-- 让 Codex/Claude Code 等编码 Agent 通过 CLI 驱动同一画布协作
-- 离线/本地保存项目数据，自带模型密钥管理生成服务
+- 在无限画布上组织图像/视频生成与节点级编辑
+- 让编码 Agent（Codex/Claude Code）按 Skill 驱动画布工作流
+- 自带模型密钥进行本地优先的 AIGC 创作
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ AgentOS 定位的创作工作区，由三个模块组成：Canvas 无限画布�
 
 ## 证据(README 行号)
 
-> L4:  An open-source AgentOS on an infinite canvas · 人与 Agent 共同创作的无限画布
 > L5:  An agent-native creative production workspace: the Canvas organizes assets and generation, Cut edits the video time
+> L44: - Image, video, audio, text / note and script nodes; prompt directly on a node, `@`-mention connected references, p
 > L63: - BYOK: RunningHub image + video is the only provider path in certification (**Beta, pending certification**); Open
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `8bdb05565675` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `69956028f89f` · [字段定义](../../DATASET.md)*

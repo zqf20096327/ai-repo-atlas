@@ -2,9 +2,9 @@
 
 ⭐ 119 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cnblogs/dashscope-sdk) · [官网](https://www.nuget.org/packages/Cnblogs.DashScope.AspNetCore) · 组织维护 · 中文 README
 
-**给 .NET 开发者的非官方 DashScope（百炼）服务 SDK**
+**为 .NET 开发者提供的非官方 DashScope 服务 SDK**
 
-由博客园维护的非官方阿里云百炼/DashScope .NET SDK，提供控制台与 ASP.NET Core 两种接入方式，并适配 Microsoft.Extensions.AI 的 IChatClient 接口。覆盖文本生成、多模态、TTS、ASR、图像/视频生成、嵌入、重排、微调、批量任务等 API 目录；内置多模态端点白名单与 AutoSyncModelList 模型列表同步机制，支持区域/业务空间切换、内容巡检头与原始消息回退。README 提示项目处于活跃开发中，小版本也可能有破坏性变更。
+由博客园团队维护的非官方 DashScope（百炼）.NET SDK，以 NuGet 包分发三个组件：通用客户端、ASP.NET Core 集成包，以及实现 Microsoft.Extensions.AI 接口的适配包。支持文本补全、聊天、嵌入、语音合成、语音识别、实时会话、图像生成与托管文件上传下载；按模型白名单自动选择多模态或文本端点，并提供 OpenTelemetry 遥测、工具调用与联网搜索引用。README 提示项目处于开发中，小版本也可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 提供 DashScopeClient、ASP.NET Core 注入包与 Microsoft.Extensions.AI IChatClient 适配三层接入
-- 覆盖文本生成、多模态、TTS、ASR、图像/视频生成、嵌入、重排、微调、模型部署等 API 目录
-- 内置多模态端点白名单，支持 AutoSyncModelList 按服务模型列表自动判定端点
-- 支持多区域端点、业务空间切换与 X-DashScope-DataInspection 内容巡检配置
+- 提供 DashScopeClient、ASP.NET Core 依赖注入与 Microsoft.Extensions.AI 三种接入方式
+- 覆盖聊天、嵌入、TTS、语音识别、实时会话、图像生成与托管文件 API
+- 按模型白名单或服务端模型列表自动映射多模态/文本端点
+- 支持 OpenTelemetry 遥测、函数调用与联网搜索引用标注
 
 ## 适用场景
 
-- 在 .NET 项目中调用通义千问等百炼模型做文本生成
-- 在 ASP.NET Core 应用中通过依赖注入接入 DashScope
-- 用 IChatClient 接口统一调用 Qwen/DeepSeek/Kimi 等模型
-- 管理百炼上的微调任务、模型部署与吞吐预留
+- 在 .NET 应用中接入 DashScope/百炼的通义系列模型
+- 在 ASP.NET Core 中通过依赖注入统一管理 DashScope 客户端
+- 为聊天、语音、图像等能力接入 OpenTelemetry 可观测性管道
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`图像生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9: A non-official DashScope (Bailian) service SDK maintained by Cnblogs.
-> L53: ### Using `Microsoft.Extensions.AI` Interface
-> L189: ## Supported APIs
+> L7: A non-official DashScope (Bailian) service SDK maintained by Cnblogs.
+> L15: Install NuGet package `Cnblogs.DashScope.Sdk`
+> L52: ### Using `Microsoft.Extensions.AI` Interface
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `41f03e3b93dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fabb85299421` · [字段定义](../../DATASET.md)*

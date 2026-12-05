@@ -2,15 +2,15 @@
 
 ⭐ 168 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
 
-**本地 TypeScript AI agent：把消息与定时事件转为任务**
+**本地运行的个人 AI 代理：跨会话记忆、定时任务与原生桌面端**
 
-LofiBot 是本地运行的 TypeScript agent：Router 维持对话进程，Workers 在独立会话中执行任务，SQLite 持久化任务状态以支持重启恢复。输入来源包括 CLI、Feishu、iMessage、GitHub 与 A2A；定时触发与渠道消息共用同一入口。提供跨会话的 scoped notes 记忆机制，可用 pnpm lofibot memory 检查索引或读取历史快照。运行需 Node.js 22+、pnpm 与 OpenAI 兼容模型；另有 Rune 桌面客户端连接同一 Agent 运行时。
+以本地运行为核心的个人 AI 代理：TypeScript 运行时由 Router 分派消息给后台 Workers，各任务在独立异步 ReAct 会话中执行，状态存于 SQLite，回复经 Outbox 投递到桌面端、CLI 及已接入渠道（Feishu、iMessage、GitHub、A2A）。常驻 daemon 处理例行任务与渠道事件，Watchdog 监测停滞任务；记忆系统保存会话转录、可编辑笔记与主题页，发布新记忆版本前核查来源证据；工具在沙箱中运行，支持可选 MCP 服务器、本地专家代理与所有者审批流；可选 OpenTelemetry 在本地 Phoenix 收集器记录模型与工具调用。要求 Node.js 22.15+、pnpm 与 OpenAI 兼容模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ LofiBot 是本地运行的 TypeScript agent：Router 维持对话进程，Worker
 
 ## 能力要点
 
-- Router/Workers 架构：任务在独立会话中运行，结果由 Outbox 投递
-- SQLite 持久化任务状态，重启后可恢复
-- 跨会话记忆：自动整合 scoped notes，可导出历史快照
-- 多渠道接入：CLI、Feishu、iMessage、GitHub、A2A
+- Router/Workers 架构：后台 ReAct 会话执行任务，Outbox 统一投递回复
+- 跨会话记忆：转录、笔记、主题页，发布新版本前核查来源证据
+- 常驻 daemon 定时任务与渠道事件，Watchdog 检测停滞任务
+- Rust/Rune 原生桌面客户端，支持流式回复、任务审批与项目终端
 
 ## 适用场景
 
-- 把飞书/iMessage 等渠道消息自动转化为待执行任务
-- 配置定时触发任务并由本地 agent 后台执行
-- 用桌面客户端与本地 agent 对话
+- 在本地保存一个能记住上下文的个人助手
+- 让代理按计划处理例行工作和渠道消息
+- 接入 Feishu、iMessage、GitHub 等渠道收发代理回复
+- 通过 MCP 服务器与专家代理扩展任务能力
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: LofiBot is a local TypeScript agent that turns messages and scheduled events into tasks. Its Router keeps the conver
-> L11: Requires Node.js 22+, pnpm, and an OpenAI-compatible model. Replace the example values with your model settings.
-> L24: ## Architecture
+> L7: LofiBot is a personal AI agent that runs locally. It remembers context across sessions, handles scheduled work, and 
+> L11: - **Conversation and execution:** the Router receives messages and assigns work. Workers run tasks in separate asyn
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `74b2873bbe5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ec38acf5475b` · [字段定义](../../DATASET.md)*

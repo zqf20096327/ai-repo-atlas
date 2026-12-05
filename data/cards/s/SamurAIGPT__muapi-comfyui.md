@@ -2,15 +2,15 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SamurAIGPT/muapi-comfyui) · [官网](https://muapi.ai/playground/nano-banana) · 组织维护
 
-**ComfyUI 节点包：经 MuAPI API 调用 Seedance/Wan 等视频生成模型**
+**在 ComfyUI 中通过 MuAPI 调用 Seedance/Wan 等视频生成模型的节点包**
 
-面向 ComfyUI 用户的自定义节点集合，共 12 个节点，通过 MuAPI 聚合 API 的单一 key 调用 600+ 图像、视频、音频与增强模型；覆盖文本/图像到视频、图像增强、视频编辑、口型同步、音乐生成等，并提供通用节点以 raw JSON 调用任意 MuAPI 端点。其中 Spicy 类路由（Seedance 2/2.5、Wan 3.0、MiniMax H3）为放宽审核路由，README 注明仍受 Provider 条款约束。安装走 ComfyUI Manager 或 git clone；Save Video 节点仅接受 cdn.muapi.ai 的 HTTPS URL 以限制写入范围。
+一套 ComfyUI 自定义节点，通过 MuAPI 聚合 API 接入 600+ 生成模型，覆盖文生图、图生图、文/图生视频、视频延展与编辑、口型同步、音频生成及图像增强等 12 类节点；其中 Seedance 2/2.5 Spicy、Wan 3.0 Spicy 与 MiniMax H3 为放宽审核路由。用户需自备 MuAPI API key，节点通过 HTTPS 调用云端服务，Save Video 节点仅接受 cdn.muapi.ai 的输出 URL。安装走 ComfyUI Manager 或 git clone。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 12 个 ComfyUI 节点，单一 API key 调用 MuAPI 600+ 模型
-- 通用节点可用 raw JSON 调用任意 MuAPI 端点，支持 __file_1__ 占位自动上传
-- Save Video 节点限制仅接受 cdn.muapi.ai HTTPS URL，输出路径限定在 ComfyUI 输出目录
-- Spicy 路由（Seedance 2/2.5、Wan 3.0、MiniMax H3）为放宽审核而非无规则服务
+- 12 个节点覆盖文生图、图生视频、视频编辑、音频与增强任务
+- 通过单一 MuAPI API key 调用 600+ 模型（Seedance、Kling、Veo3、Flux 等）
+- 提供 Generic 节点：任意 MuAPI 端点 + 原始 JSON 调用
+- Save Video 节点仅接受 cdn.muapi.ai 的 HTTPS 输出 URL，路径限制在输出目录
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中经 API 生成 Seedance/Wan/Kling 视频
-- 批量做图像增强（放大、去背景、风格化、擦除对象）
-- 视频生成后接续口型同步、延长、编辑等处理
+- 在 ComfyUI 工作流中生成 Seedance/Wan/Kling 视频
+- 用放宽审核的 Spicy 路由生成视频（遵守服务商条款）
+- 通过 Generic 节点调用任意 MuAPI 端点做自动化
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4: > Run 600+ state-of-the-art AI models inside ComfyUI with a single API key.
-> L35: |🎬 MuAPI Text-to-Video|🎬 MuAPI|Seedance, Kling, Veo3, Wan, HunyuanVideo, Grok …|
-> L92: The generic MuAPI generation node can call available **Spicy** routes for Seedance 2, Seedance 2.5, Wan 3.0, and Mi
+> L1: # ComfyUI Spicy and Uncensored-Style AI Video: Seedance 2/2.5 and Wan 3.0 via MuAPI
+> L14: **This repo:** ComfyUI nodes for Seedance, Wan and MiniMax spicy routes via MuAPI.
+> L40: MuAPI is a generative media API aggregator giving you access to 600+ cutting-edge models: Seedance 2.0, Kling, Veo3
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `15afebbaeeaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `55422524af16` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 111 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/FFatTiger/hob) · 个人维护 · 中文 README
 
-**自托管个人助手：后台任务执行、多助手协作、行动前确认**
+**自托管个人 AI 助手：后台任务执行、多助手协作、行动前征询**
 
-单用户自托管的个人助手应用：主助手处理即时请求，长任务转为后台 job 并以 job card 展示实时过程；请求按职责转交给专属助手并以 delegation card 追踪；全局与助手级规则决定哪些动作需人工确认，确认后可固化为规则。支持助手群组协作、带前置检查脚本的时间调度、插件市场（GitHub/Cloudflare/Gmail/IMAP 等 MCP 工具与 provider 插件）、知识库、记忆、本地密码库与可选云桌面。单 Node 进程运行，数据集中于 HOB_HOME 目录。
+以 Node.js 单进程运行的自托管个人助手：主助手将耗时请求交给后台作业执行，侧栏实时展示作业步骤并把结果回传对话；每个助手拥有独立的职责、规则、技能与定时任务，规则决定哪些操作需人工确认。支持多助手群组协作与请求转派，完成任务可沉淀为版本化技能，提供结构化卡片交互、插件市场（GitHub/Cloudflare/Gmail 等工具插件）、知识库、记忆、本地密码库与可选云端桌面。单用户设计，数据存于本地，使用自己的模型 API key。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 后台 job 卡片实时展示执行过程，可中途追加指令或停止
-- 规则驱动的确认机制：批准的动作可保存为规则免重复询问
-- 插件市场支持 MCP 服务器作为自定义插件接入
-- 完成的做法可固化为带版本管理的技能供后续复用
+- 后台作业执行长任务，规则决定哪些操作需确认
+- 多助手群组协作、请求转派与定时任务（带检查脚本）
+- 插件市场含工具插件、provider 插件与任意 MCP 服务器接入
+- 内置知识库（混合检索与引用溯源）、本地密码库与记忆存储
 
 ## 适用场景
 
-- 把重复性工作交给后台任务并随时查看进度
-- 按自己的审批规则控制助手哪些操作需要确认
-- 将多个助手组成团队分工处理较大任务
-- 用自带密码库安全地让助手代为登录网站
+- 把耗时任务交给后台作业，随时查看进度并接收结果
+- 让多个专职助手分工协作处理日常事务
+- 自托管环境下用自己的模型 key 搭建个人助手
+- 在手机浏览器上跟进助手的工作与通知
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A self-hosted personal assistant. Tell it what you need: it handles small things on the spot,
 > L21: - **You talk to assistants.** Each assistant has its own duties, rules, skills and schedules. It handles small requ
+> L74: - **Models**: built-in providers such as Anthropic, OpenAI, Google, DeepSeek and OpenRouter only need an API key; a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `89c6807bdb89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb3548293ff6` · [字段定义](../../DATASET.md)*

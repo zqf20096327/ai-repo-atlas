@@ -2,9 +2,9 @@
 
 ⭐ 85 · Go Template · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
 
-**给 Claude Code 装 140 个专家 agent，按 S/M/L 范围规划工作**
+**为 Claude Code 提供的 140 个专业 Agent 团队插件，先给方案与成本再执行**
 
-安装到 Claude Code 的开源 agent 团队插件：140 个专家 agent 分属 15 个团队（工程、产品、营销、财务、法律等），外加 573 个 SKILL.md 工作流文档。用户向 lead agent（Apex/Helm）描述任务，系统按 S/M/L/XL 深度分层给出方案，列出参与的专家、token 预算与成本后再执行。每个专家支持 Build/Review/Recon 三种模式。提供精简版 tonone-core（15 agent/85 skills）、MCP 服务器 tonone-mcp 与 skills CLI 安装方式。需 Claude Code v1.0+。
+一个安装到 Claude Code 等编程助手的开源插件，包含 15 个团队共 140 个专业 Agent 与 574 个技能，覆盖工程、产品、收入、市场、财务、法务、设计、数据科学等领域。工程负责人 Apex 接收需求后按 S/M/L/XL 深度分层给出方案，列出各层使用的专家、token 预算与成本，用户选择后执行。可用 /apex-profile 裁剪名单以降低上下文占用；另提供 tonone-core 精简版（15 Agent + 85 技能）与只读 MCP 服务器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 140 个专家 agent 覆盖 15 个职能团队（工程/产品/收入/营销/财务等）
-- lead agent 先给出 S/M/L 深度分层方案、token 预算与成本再执行
-- 573 个 SKILL.md 格式技能，可通过 npx skills 单独安装到其他 agent
-- tonone-mcp 只读 MCP 服务器推荐适配任务的 agent 与技能
+- 140 个专业 Agent 分 15 个团队，574 个技能
+- S/M/L/XL 分层方案，执行前显示涉及的专家、token 预算与成本
+- tonone-core 精简版约 5,600 token 上下文，可用 /apex-profile 裁剪至 ~3,300 token
+- 同一插件支持 Copilot CLI、Grok Build、Codex、Cursor、Antigravity 等宿主
 
 ## 适用场景
 
-- solo founder 借助专家 agent 团队完成从工程到法务的多职能工作
-- 接手陌生代码库时用 /apex-takeover 做并行侦察
-- 按项目需求用 /apex-profile 裁剪 agent 名单以控制上下文开销
+- 独立创始人用 Agent 团队完成从工程到法务的多领域工作
+- 继承陌生代码库时用 /apex-takeover 并行侦察系统
+- 让 Agent 先报成本与范围，再选定深度层级执行
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: 140 specialist agents in 15 teams for Claude Code, plus 573 skills. Tell the lead what you're building. It scopes th
+> L5: 140 specialist agents in 15 teams, plus 574 skills, for Claude Code, GitHub Copilot CLI, Grok Build, Codex, Cursor a
 > L26: Tonone is an open-source AI team you install into Claude Code. Not a generalist assistant — specialists. Each agent
+> L32: **Prerequisites:** Claude Code v1.0+
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a8af0b7fb60a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `eb12cfa7088d` · [字段定义](../../DATASET.md)*

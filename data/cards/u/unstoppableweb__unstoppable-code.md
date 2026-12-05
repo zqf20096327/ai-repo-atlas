@@ -2,9 +2,9 @@
 
 ⭐ 91 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/unstoppableweb/unstoppable-code) · [官网](https://unstoppable.ai) · 组织维护
 
-**并行运行多个编码 agent 的 AI IDE**
+**并行运行多个编码 agent 的 AI IDE，含移动端提醒**
 
-一个桌面与移动客户端，让用户在单个应用中并行运行 Claude Code、Codex、Cursor 及本地模型，每个任务使用独立 worktree、终端与浏览器，按仓库分组。提供后台静默运行、需要审批时手机推送、用量达到限额时切换 provider 继续会话、多模型混排的流水线编排与定时触发、以及从 Claude Code 与 Codex 导入项目和会话。桌面端支持 Apple Silicon/Intel、Windows x64、Linux x64/arm64 安装包，也可从源码构建；账户与云服务为托管闭源服务。
+一款桌面/移动端应用，让用户在单一 IDE 中并行运行多个编码 agent（Claude Code、Codex、Cursor、本地模型），每个任务使用独立 worktree、终端和浏览器。提供多模型混合工作流编排、订阅额度用尽时切换 provider、定时任务流水线、手机推送与远程回复，以及自托管服务器（Docker Compose）。客户端与服务器源码以 MIT 许可发布，但部分托管服务（如云聊天）闭源，仓库不接受 PR。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -21,16 +21,15 @@
 ## 能力要点
 
 - 多 agent 并行运行，每个任务独立 worktree、终端和浏览器
-- 用量达限时同一会话切换到其他 provider 或自有 AI 网关
-- 多模型混排流水线（如 Claude 构建、GPT 审查、末尾跑测试），可共享给团队
-- 移动端推送审批，脱离桌面也能回复 agent
+- 混合模型工作流：不同步骤分配不同模型并可分享给团队
+- 额度受限时切换 provider 或经自有 AI 网关（如 OpenRouter）继续
+- 移动端推送回复与定时流水线
 
 ## 适用场景
 
-- 同时开多个编码任务，手机上审批 agent 的提问
-- 按订阅计划混合使用 Claude Code、Codex、Cursor
-- 订阅达到用量上限时切到 OpenRouter 网关继续任务
-- 设置定时触发的多 agent 流水线
+- 同时让多个编码 agent 在不同仓库并行干活
+- 在不同模型订阅之间切换以继续未完成任务
+- 用手机远程审批和回复正在运行的 agent
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7:  Run Claude Code, Codex, Cursor, and local models in parallel, each in its own
+> L6:  Run a fleet of coding agents without babysitting them.
 > L52: - **Every agent, on your subscription:** run Claude Code, Codex, and Cursor on
-> L145: - `clients/desktop/`: the desktop app for macOS, Windows, and Linux
+> L69: The desktop and mobile apps and our server are MIT-licensed, and you can run
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5ef1be9d3d6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `034780f67f46` · [字段定义](../../DATASET.md)*

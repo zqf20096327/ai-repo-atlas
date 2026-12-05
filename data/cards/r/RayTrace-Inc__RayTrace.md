@@ -2,9 +2,9 @@
 
 ⭐ 149 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护
 
-**为编码 agent 提供本地沙箱隔离与行为审计记录的工具**
+**为编码 agent 提供本地沙箱隔离与行为取证的面板工具**
 
-RayTrace 将 Claude Code 或 Codex 运行在隔离沙箱中——Docker 容器套 gVisor，再置于 Lima 创建的 Linux VM 内——由沙箱外的采集器记录每条命令的真实退出码、文件读写与网络连接，agent 无法关闭或篡改记录。仪表盘分两层呈现：agent 报告的 Tool calls 与机器记录的 Sandbox evidence，可导出文件差异为补丁，支持从任意步骤分叉重跑并对比结果。本地沙箱免费且 MIT 许可、不上传数据；云端沙箱为可选。链路概率归因等部分功能需自行配置模型 key。
+RayTrace 将 Claude Code 或 Codex 运行在由 Docker 容器（gVisor）、Lima Linux VM 构成的隔离沙箱中，项目副本进入沙箱，外部采集器记录每条命令的真实退出码、文件读写与网络连接，agent 无法关闭或篡改。仪表盘分两层展示：agent 报告的 Tool calls 与机器看到的 Sandbox evidence，并可导出文件差异为补丁、从任意步骤 fork 重放会话。本地沙箱免费且 MIT 许可，云端沙箱为可选；命令严重度评级与链式归因概率需自行配置模型密钥。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ RayTrace 将 Claude Code 或 Codex 运行在隔离沙箱中——Docker 容器�
 
 ## 能力要点
 
-- 沙箱外采集器记录命令、退出码、文件变更与网络连接，agent 无法关闭
-- Tool calls 与 Sandbox evidence 双层对照仪表盘，支持导出补丁
-- Playground 从任意步骤分叉重跑，可换模型/消息/文件并按检查命令评分
-- Initial scan 按风险 1-5 级评估文件并可限制 agent 修改
+- 沙箱外采集器记录命令、真实退出码、文件改动与网络连接
+- Tool calls 与 Sandbox evidence 双层对照展示 agent 报告与实际行为
+- 任意步骤 fork 重放（Playground），可加 npm test 等检查对比结果
+- Initial scan 对文件按改动风险评分并支持限制 agent 修改
 
 ## 适用场景
 
-- 核验编码 agent 是否真的只做了它声称的操作
-- 在不信任 agent 权限的前提下安全运行自动编码任务
-- 对比不同模型或提示在相同步骤下的运行结果
+- 在隔离环境中运行编码 agent 并核对其报告与实际执行的差异
+- 检查 agent 是否访问了任务外文件或发起外部网络连接
+- 将沙箱内完成的工作以补丁形式取回本地仓库
+- 重放会话对比不同模型或修改后的结果
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L53: RayTrace runs Claude Code or Codex in that isolated copy, records what actually
 > L56: Each local sandbox is a Docker container under gVisor,
-> L58: machine's files or private networks. A collector outside the sandbox — which
+> L63: The dashboard has two layers. **Tool calls** are what the agent reported.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `67898e6946d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c5a1ceaa4ac4` · [字段定义](../../DATASET.md)*

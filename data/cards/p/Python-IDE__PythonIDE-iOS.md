@@ -2,9 +2,9 @@
 
 ⭐ 93 · 推送 2026-12-04 · [GitHub](https://github.com/Python-IDE/PythonIDE-iOS) · [官网](https://pythonide.xin/) · 组织维护 · 中文 README
 
-**在 iPhone/iPad 上编写运行 Python 并发布网站的 IDE**
+**给 iPhone/iPad 用户的 Python 与 Web 开发工作台**
 
-App Store 分发的 iOS/iPadOS 应用（完整商业源代码不在本仓库公开），内置 Python 3.15.2 与 104 个发行包，提供脚本与 Notebook 编辑运行、多文件 Web 项目预览、静态网站发布为短链接、MiniApp/Widget/快捷指令、SSH/Git/WebDAV 远程开发等。AI Agent 部分读取修改项目文件、运行代码并分析错误，支持平台额度或 BYOK；官方另提供面向 Codex/Cursor/Claude Code 的 Skills 仓库与 pythonide-cli 桌面协作入口。
+iOS/iPadOS 上的 Python 3.15.2 运行时与开发环境：内置 104 个发行包（NumPy、pandas、OpenCV、MLX 等），支持脚本与 Notebook 的编辑、断点调试、Tkinter/Turtle 离线运行，并可发布静态网站生成短链接。AI Agent 可读写项目文件、运行代码并按错误修复，支持平台额度或用户自备 API Key（BYOK）。通过 App Store 分发，商业源码不在本仓库公开，本仓库仅承载文档与官网。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ App Store 分发的 iOS/iPadOS 应用（完整商业源代码不在本仓库公�
 
 ## 能力要点
 
-- 内置 Python 3.15.2 与 104 个发行包（含 NumPy/SciPy/pandas/OpenCV/MLX）
-- 静态网站发布并生成可分享短链接
-- AI Agent 多步骤任务：读改文件、运行代码、按错误修复，支持额度或 BYOK
-- SSH/SFTP/WebDAV/Git 远程开发与 iOS 原生能力 Python 接口
+- 内置 Python 3.15.2 与 104 个发行包，含 Tkinter/Turtle 离线运行
+- AI Agent 多步骤执行：读改文件、运行代码、按错误继续修复，支持 BYOK
+- 静态网站部署生成短链接，SSH/SFTP/WebDAV/Git 远程开发工作流
+- MiniApp/Widget/快捷指令接入 iOS 原生能力（相机、位置、HealthKit 等）
 
 ## 适用场景
 
-- 在 iPad 上运行 Python 脚本和 Jupyter Notebook
-- 编写 HTML/CSS/JS 网页并一键发布成短链接
-- 用 AI Agent 辅助修改调试移动端 Python 项目
-- 通过 SSH/Git 在 iOS 设备上进行远程开发
+- 在 iPhone/iPad 上编写并运行 Python 脚本与 Notebook
+- 在移动设备上编辑 HTML/CSS/JS 项目并一键发布成短链网站
+- 用 Python 构建带原生界面的 MiniApp 和主屏小组件
+- 通过 SSH/Git 在手机上进行远程开发与部署
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ App Store 分发的 iOS/iPadOS 应用（完整商业源代码不在本仓库公�
 
 > L22: PythonIDE 支持在 iPhone 和 iPad 上运行 Python 脚本和 Notebook，编辑、预览多文件 Web 项目，并把静态网站发布成可分享的短链接。AI Agent、MiniApp、小组件、快捷指令、SSH、
 > L38: |**AI Agent**|读取和修改项目文件、运行 Python、分析错误、调用 Git/SSH/MiniApp/网页及原生工具；支持平台额度与 BYOK|
-> L20: 这是 PythonIDE 的官方产品介绍与公开文档仓库，承载官网、用户文档和公开项目入口。App 的完整商业源代码不在此仓库公开。
+> L145: - 在 App Store 下载 PythonIDE
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4b09a0da7f7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `878eab032320` · [字段定义](../../DATASET.md)*

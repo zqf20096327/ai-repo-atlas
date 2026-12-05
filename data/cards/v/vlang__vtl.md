@@ -2,9 +2,9 @@
 
 ⭐ 175 · V · MIT · 推送 2026-12-03 · [GitHub](https://github.com/vlang/vtl) · [官网](https://vlang.github.io/vtl) · 组织维护
 
-**V 语言的张量库：数值计算与神经网络训练**
+**V 语言张量库：n维数组+自动微分+神经网络训练**
 
-VTL 是用 V 编写的张量库，面向数值计算与机器学习：提供 n 维数组、切片/广播/einsum、反向模式自动微分、VSL 支撑的线性代数（矩阵乘、特征分解、QR/SVD 等）、FFT、统计模块以及完整的神经网络模块（Sequential API、Dense/Conv2D/LSTM/Attention 层、多种损失与优化器）。CPU 路径为主，CUDA 与 Vulkan 为可选的实验性加速后端。支持 MNIST、CIFAR-10、IMDB 数据加载，并可读写 NumPy .npy/.npz 与 CSV。通过 v install 安装，MIT 许可。
+面向 V 语言的纯 V 实现张量库，用于数值计算与机器学习。提供 n 维数组、反向模式自动微分、VSL 支持的线性代数及神经网络模块（Sequential、Linear、Conv2D、LSTM、Attention，多种损失与优化器）。CPU 训练为稳定路径，CUDA 与 Vulkan 后端标记为实验性 opt-in 加速路径；支持 NumPy .npy/.npz/CSV 数据交换及 MNIST/CIFAR-10/IMDB 数据加载器。核心模块无需系统 BLAS/LAPACK，线性代数功能需安装 VSL。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ VTL 是用 V 编写的张量库，面向数值计算与机器学习：提供 n �
 
 ## 能力要点
 
-- 纯 V 实现的张量库，n 维数组与 einsum、复数运算
-- 反向模式自动微分，支持任意计算图
-- 神经网络模块含 Sequential API、Conv2D/LSTM/Attention 与多种优化器
-- VSL 支撑的线性代数（QR、LU、Cholesky、SVD）与 FFT
+- 纯 V 实现：n 维数组、广播、einsum、complex128 存储
+- 反向模式自动微分与任意计算图
+- VSL 支持的线性代数（matmul、SVD、QR、LU、Cholesky）
+- 可选 CUDA/Vulkan 训练后端（实验性）
 
 ## 适用场景
 
 - 用 V 语言训练小型神经网络
-- 做张量数值计算与线性代数运算
-- 实验自动微分与反向传播
-- 读写 NumPy 数组与数值 CSV 数据
+- 做自动微分与反向传播实验
+- 在 V 中读写 NumPy .npy/.npz 数组与数值 CSV
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习/数值计算库
 
 ## 证据(README 行号)
 
 > L20: **VTL** is a pure-V tensor library for numerical computing
 > L22: VSL, and a full neural network module.
-> L67: - **Neural networks** — `Sequential` API; Linear, Conv2D, LSTM, Attention, …
+> L66: - **Autograd** — reverse-mode AD; arbitrary computational graphs
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `7b8f3aa8d081` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb6368cb0ae5` · [字段定义](../../DATASET.md)*

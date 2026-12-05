@@ -1,10 +1,10 @@
 # JK-Ai-Era/octopi
 
-⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/JK-Ai-Era/octopi) · [官网](https://octopi-agent.com/en/) · 组织维护 · 中文 README
+⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/JK-Ai-Era/octopi) · [官网](https://octopi-agent.com/en/) · 个人维护 · 中文 README
 
-**面向开发者嵌入产品的 agent 运行时引擎**
+**可嵌入的 agent 引擎：为产品提供运行时、记忆与治理**
 
-Octopi 定位为可嵌入的 agent 引擎：宿主产品持有身份与 IAM，引擎提供会话、运行、记忆/认知/智慧基座（SQLite 存储）、上下文管线、工具治理与监督等运行时能力。安装方式为 npm 全局安装 octopi-agent，需 Node.js ≥24；通过 CLI/Web 向导完成初始化，支持 personal/organization/multi-organization 三种部署模式；代理以 Markdown 目录定义人格与技能，并支持宿主注册工具与 MCP 服务器接入。
+Octopi 定位为可嵌入到自有产品中的 agent 引擎，而非独立应用或编排 DSL：宿主负责身份（Principal）与 IAM，引擎负责会话、Run、记忆、上下文、工具、安全、预算与监督等运行时本体。Agent 以目录形式定义（Markdown 人格与技能文件），记忆/认知/智慧基底存于每 agent 的 SQLite 存储；工具来自内置、宿主注册与 MCP 服务器三类，并受 effectPolicy 治理。提供 CLI 向导（octopi init）、网关与 Web 控制台（octopi serve）、TUI 聊天与 CI 场景的 headless 单次运行（octopi run），退出码与 JSON 摘要可编程消费。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Octopi 定位为可嵌入的 agent 引擎：宿主产品持有身份与 IAM，�
 
 ## 能力要点
 
-- 会话连续性与学习基座（Memory/Cognition/Wisdom）作为一等对象，存储于每代理 SQLite
-- 结构化 Intent 与 Principal 边界：引擎不做权限 NLU，宿主持有 IAM
-- 六条可执行不变量（I1-I6）构成宪法式治理，附失效测试
-- 工具来源三类：内置 harness 工具、宿主注册、MCP 服务器（名称空间 {serverId}__{toolName}）
+- 可嵌入引擎：宿主持有边界，引擎负责运行时、连续性与治理
+- 会话连续性为一等聚合，SQLite 记忆/认知/智慧基底跨会话持久
+- 工具三大来源（内置/宿主注册/MCP），effectPolicy 约束工具可触碰范围
+- headless 单次运行（octopi run）带结构化退出码契约与 JSON 摘要
 
 ## 适用场景
 
-- 在自有产品中嵌入带会话与记忆的 agent 运行时
-- 搭建需要多组织隔离与共享知识库的部署
-- 为 agent 定义 Markdown 人格与技能并通过 MCP 扩展工具
+- 在自己的产品中嵌入带会话记忆与治理的 AI agent 运行时
+- 通过 CLI 向导或 Web 向导快速搭建个人/组织/多组织部署
+- 在 CI 或脚本中 headless 运行 agent 并按退出码处理结果
+- 用 Markdown 文件定义和组合 agent 人格与技能
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Octopi 定位为可嵌入的 agent 引擎：宿主产品持有身份与 IAM，�
 ## 证据(README 行号)
 
 > L34: Octopi is an **embeddable agent engine** — a component you build AI-powered
-> L40: - **The engine keeps the runtime.** Session, Run, memory, context, tools,
+> L44: Your product ── Principal / Intent / IAM ──► Octopi engine ──► Model, Tools, World
+> L50: **Prerequisites**: Node.js ≥ 24.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7fb63d204143` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6ea1696228dd` · [字段定义](../../DATASET.md)*

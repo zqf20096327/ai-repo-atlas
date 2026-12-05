@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
-**自托管企业 AI 助手运行时：沙箱执行、凭据隔离、审批与记忆**
+**自托管企业 AI 助手运行时：沙箱执行+审批+密钥隔离**
 
-HybridClaw 是一个自托管的 AI 助手运行时，内置 79 个覆盖 CRM、营销、分析、财务、办公等业务的技能包，技能以确定性辅助函数实现并带评测场景与审批分级，宣称以 Qwen3.6-27B-FP8 为小模型验证基线。核心机制包括：凭据存于加密存储并通过 SecretRef 在执行时解析，使模型上下文不含原始密钥；LLM 输出视为不可信，敏感操作走审批策略；支持多智能体间端到端加密 A2A 通信。通过 Node.js 网关一个服务提供 web chat、TUI、管理控制台、Apps 画廊与 OpenAI 兼容 API，可接 Discord/Slack/Teams/Telegram/邮件等渠道。要求 Node.js >=22.23.4 <23，沙箱推荐 Docker。
+HybridClaw 是一个自托管 AI 助手运行时，通过网关服务向 Web 聊天、TUI、Discord、Slack、Teams、Telegram、邮件、语音等界面提供同一套内存、策略与审计模型。内置 79 个业务技能（CRM、营销、分析、财务等），以确定性助手与评测场景实现，并针对 Qwen 小模型基线验证。安全机制包括加密密钥存储、SecretRef 执行时解析、审批策略、沙箱边界、哈希链审计；支持端到端加密 A2A 多代理通信、Apple silicon 上的 MLX 本地推理，以及迁移自 OpenClaw/Hermes 的预览导入。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ HybridClaw 是一个自托管的 AI 助手运行时，内置 79 个覆盖 CRM、
 
 ## 能力要点
 
-- 凭据加密存储、SecretRef 执行时解析，模型上下文不含原始密钥
-- 审批策略、沙箱边界、输出防护栏与哈希链审计
-- 本地/代理/对等实例间端到端加密 A2A 多智能体通信
-- Apple silicon 上托管的 MLX 本地模型安装与选择
+- 79 个内置业务技能，带评测场景、凭据边界与审批分级
+- 凭据隔离：密钥存于加密存储，模型上下文不含原始 API key
+- 本地代理、HybridAI 托管代理与可信对等实例间的加密 A2A 通信
+- Web 聊天描述即可生成 HTML 应用/仪表盘并存入 Apps 画廊
 
 ## 适用场景
 
-- 让小型模型通过结构化技能操作 Salesforce、GA4、Microsoft 365 等业务工具
-- 在企业内部署带审批与审计的自托管助手
-- 跨实例编排多个角色化智能体协作
-- 在 Mac 上运行本地 MLX 模型驱动助手
+- 自托管运行企业助手并接入 Slack/Discord/邮件等渠道
+- 让小型本地模型通过结构化助手完成 CRM、发票等业务操作
+- 多代理协同：按角色分配 coworker 并跨实例派发工作
+- 在 Apple silicon Mac 上运行本地 MLX 模型驱动助手
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ HybridClaw 是一个自托管的 AI 助手运行时，内置 79 个覆盖 CRM、
 
 > L13: HybridClaw - Enterprise-ready self-hosted AI assistant runtime
 > L68: |Assistants that can act, not just chat|A gateway, web chat, Apps gallery, TUI, admin console, scheduler, tools, an
-> L133: |Runtime|Gateway service, TUI client, web chat with Ideas, Outputs and notifications, Apps gallery, searchable adm
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c155f0307418` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cff566f3dbec` · [字段定义](../../DATASET.md)*

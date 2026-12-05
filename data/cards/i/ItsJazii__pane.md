@@ -2,9 +2,9 @@
 
 ⭐ 96 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ItsJazii/pane) · [官网](https://trypane.xyz) · 个人维护 · 中文 README
 
-**在 Windows 托盘汇总各 AI 订阅用量与花费的追踪工具**
+**Windows 托盘应用：聚合跟踪 20+ AI 订阅的用量与花费**
 
-Pane 是 OpenUsage 的 Windows 移植版，以系统托盘应用形式聚合多个 AI 订阅工具的用量与花费。机制：读取本地 CLI/编辑器的登录凭据文件或用户粘贴的 API key，定时调用各厂商的用量 API 刷新额度卡片；扫描本地请求日志按实时模型价格计算花费；按重置窗口做消耗速率投影并给出颜色预警与 Windows 通知。Tauri v2 构建，数据全程留在本机，无账号。支持 25 个提供商、Claude/Codex 多账户、三语界面与签名自动更新。
+基于 Tauri v2（Rust 核心 + TypeScript UI）的 Windows 系统托盘应用，为 OpenUsage 的 Windows 移植。它读取本机各 AI CLI/编辑器已有的登录凭据文件，定期调用各厂商自己的用量接口，把 Claude、Codex、Copilot、Grok 等订阅的会话额度、周窗口、余额与重置时间汇总为一张张用量卡片；并扫描本地请求日志按模型计价，生成今日/30 天花费环形图与按消耗速率的额度预警。全部数据留在本机，无账号。安装方式为 winget、PowerShell 脚本或 .exe 安装包，另可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pane 是 OpenUsage 的 Windows 移植版，以系统托盘应用形式聚合多�
 
 ## 能力要点
 
-- 读取本地凭据文件与 CLI 日志，聚合 25 个 AI 订阅/服务的用量与花费
-- 按消耗速率做重置窗口投影，超额前发出颜色预警与 Windows 通知
-- 多账户支持：通过 CLAUDE_CONFIG_DIR / CODEX_HOME 分目录展示每账户独立卡片
-- 数据全程本地处理，无账号；自动更新签名校验
+- 支持 24 个 provider：读取各 CLI 凭据文件并调用厂商用量 API
+- 本地日志按实时模型价格计价，生成花费环形图与按模型分解
+- 多账号支持（CLAUDE_CONFIG_DIR / CODEX_HOME 分目录）
+- 基于消耗速率的额度投影预警与 Windows 通知
 
 ## 适用场景
 
-- 同时使用多个 AI 编码订阅时统一查看剩余额度与重置时间
-- 追踪每日/30 天本地请求花费与逐模型分解
-- 在额度耗尽前根据消耗速率收到预警
+- 同时订阅多个 AI 编码工具时在一个托盘里查看剩余额度
+- 重置窗口结束前收到"将耗尽"预警，避免任务中断
+- 按模型统计本地 CLI 请求折算的 API 花费
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Pane 是 OpenUsage 的 Windows 移植版，以系统托盘应用形式聚合多�
 
 ## 证据(README 行号)
 
-> L5: **Pane tracker: all your AI plans and subscriptions in one Windows tray.**
 > L11: Pane is the OpenUsage port for Windows: a free
-> L100: Pane is a small Tauri v2 app: a Rust core doing the data work, a vanilla
+> L154: ## Providers (24 and counting)
+> L156: |Provider|How Pane connects|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a85fdcedd041` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `25ee37802643` · [字段定义](../../DATASET.md)*

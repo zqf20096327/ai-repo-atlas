@@ -4,7 +4,7 @@
 
 **为量子纠错解码器提供 AI 训练配方与预训练模型**
 
-该仓库提供构建、定制和部署可扩展量子纠错解码器的 AI 训练配方：神经网络读取跨空间和时间的探测子综合征，预测降低综合征密度的修正，再由全局解码器（表面码用 PyMatching，色码用 Chromobius）产生最终逻辑判定。支持 surface 和 color 两种码族，共用一个配置文件和一个运行脚本；预训练模型以 fp16 SafeTensors 发布在 Hugging Face（需 token 访问授权），并支持导出 ONNX 与 INT8/FP8 量化。
+NVIDIA 发布的量子纠错（QEC）解码器训练配方库：神经网络读取跨空间与时间的探测器征兆，预测修正以降低征兆密度，再由全局解码器（表面码用 PyMatching、色码用 Chromobius）给出最终逻辑判定。支持 surface 与 color 两个码族，共用一份公开配置与一个运行脚本；预训练模型以 SafeTensors 发布在 Hugging Face（需 token 访问）。依赖 Python 3.11+ 与 PyTorch/CUDA 栈，提供训练与推理两条路径，附带 NCCL/Windows 等故障排查指引。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 神经网络跨空间和时间读取探测子综合征并预测修正
-- 两种码族共用单一公开配置（conf/config_public.yaml）与单一运行脚本
-- 预训练模型发布于 Hugging Face，支持 .pt 到 SafeTensors 转换及 ONNX/量化导出
-- 推理时可更改码距与轮数而无需重新训练
+- 表面码与色码共用单一公开配置（conf/config_public.yaml）与运行脚本
+- 预训练解码模型发布于 Hugging Face，含 Fast/Accurate/Experimental-Ultra 档位
+- 色码运行于 Torch + cuStabilizer 运行时，训练需 cuquantum-python CUDA 构建
+- 支持将 .pt 检查点导出为 SafeTensors
 
 ## 适用场景
 
-- 为表面码/色码实验训练或下载预训练的 AI 预解码器
-- 对量子电路级噪声模拟数据运行推理评估逻辑错误率
-- 导出量化模型用于部署管线
+- 为表面码/色码量子纠错实验部署预训练预解码器
+- 在自定义噪声模型下训练自己的 QEC 解码模型
+- 对解码管线做逻辑错误率评估
 
 ## 场景标签
 
-`模型训练` `模型量化` · 领域:训练与推理
+`模型训练` `模型评测` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L12: This repo offers AI training recipes to build, customize and deploy scalable quantum error correction **decoders**:
-> L15: - It predicts corrections that reduce syndrome density / improve decoding
+> L14: This repo offers AI training recipes to build, customize and deploy scalable quantum error correction **decoders**:
+> L17: - It predicts corrections that reduce syndrome density / improve decoding
+> L22: - **Surface code** — the primary path, with pre-trained models published on Hugging Face. PyMatching is the global 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `d28f3bab5ecf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `fdbff2342007` · [字段定义](../../DATASET.md)*

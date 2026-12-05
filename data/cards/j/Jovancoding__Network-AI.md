@@ -2,9 +2,9 @@
 
 ⭐ 91 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
-**给 AI agent 技术栈提供协调、护栏与治理的多 agent 编排器**
+**TypeScript/Node 多智能体编排库：共享状态、护栏与跨框架适配**
 
-TypeScript/Node.js 编写的多 agent 编排器，为任意 agent 技术栈提供共享黑板（带原子 propose→validate→commit 锁）、护栏与预算、审计追踪和跨框架协调。提供 32 个适配器连接 LangChain、AutoGen、CrewAI、MCP 等框架。可作为库、MCP 服务器、CLI、Claude Code 插件、Gemini CLI 扩展使用。v5.13 引入 GovernedModelGateway 处理模型拒绝、回退与计费链路；v6 提供可选的 ASI 严格模式（证明携带动作、BFT 共识、审计回执、终止开关）与操作员签核租约的持久运行时。
+为 AI agent 技术栈提供协调层的 TypeScript/Node.js 编排器：以原子 propose→validate→commit 的共享黑板解决并行 agent 写竞争，提供 FSM 治理、token 预算、审计签名与权限门控；含 32 个框架适配器（LangChain、AutoGen、CrewAI、MCP 等）以库、MCP server、CLI、插件等形式使用。v5.13 的 GovernedModelGateway 将模型拒绝→回退→计费链路收拢为单次治理调用。提供 OWASP Agentic AI Top 10 覆盖表与可选的 ASI 严格模式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ TypeScript/Node.js 编写的多 agent 编排器，为任意 agent 技术栈提�
 
 ## 能力要点
 
-- 带锁的共享黑板，防止并行 agent 写入竞争
-- 32 个框架适配器（LangChain/AutoGen/CrewAI/MCP 等），无需胶水代码
-- GovernedModelGateway 治理模型拒绝→回退→计费链路
-- 可选 ASI 严格模式：证明携带动作、BFT 共识、终止开关
+- 共享黑板加锁的原子 propose→validate→commit 写入
+- 32 个跨框架适配器，覆盖 LangChain/AutoGen/CrewAI/MCP 等
+- GovernedModelGateway 治理拒绝检测、跨模型回退与预算计费
+- 可选 ASI 严格模式：证明携带动作、BFT 共识、审计回执与停机开关
 
 ## 适用场景
 
-- 协调多个并行 agent 共享状态并防止写入冲突
-- 为 agent 的模型调用加预算、审计与回退策略
-- 对接已有的 LangChain/AutoGen/CrewAI 项目做跨框架编排
-- 需要人类可控租约与终止机制的长时运行 agent 系统
+- 为多个并行 agent 构建带锁的共享状态协调
+- 对 agent 与模型交互做预算、审计与回退治理
+- 让一套编排代码接入 32 种 agent 框架与模型端点
+- 对高能力 agent 部署启用审批与停机控制
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ TypeScript/Node.js 编写的多 agent 编排器，为任意 agent 技术栈提�
 
 > L26: Network-AI is a TypeScript/Node.js multi-agent orchestrator that adds coordination, guardrails, and governance to a
 > L31: - **32 adapters** — LangChain (+ streaming), AutoGen, CrewAI, OpenAI Assistants, OpenAI Responses (Assistants succe
-> L44: - An **MCP server** — `npx -y -p network-ai@6.0.1 network-ai-server --port 3001`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `673b0a9cd21d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9fd0fab64a6a` · [字段定义](../../DATASET.md)*

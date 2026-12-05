@@ -2,9 +2,9 @@
 
 ⭐ 86 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
-**为 AI 编程 Agent 省流与账单透视的零依赖 CLI 套件**
+**为 AI 编程 Agent 省减 Token 消耗的 CLI 套件**
 
-tokless 是挂在 Antigravity、Claude Code、Codex CLI 等编程 Agent 上的 Node.js CLI（>=18，零外部依赖）：skeleton/slice 用 AST 提取函数/类/类型定义与行号骨架并按符号切片，减少整文件盲读；audit 离线解析本地会话账单，定位 Top 5 花费步骤、缓存断层与闲置 MCP；install 自动检测宿主并挂载技能与规则，可选 PreToolUse 盲读护栏（>800 行无行号时返回骨架）。README 内附一次 Tauri/Rust/React 工程 A/B 对照数据，需 Node.js >= 18。
+纯 Node.js（>=18）零外部依赖的 CLI 套件，挂载到 Antigravity、Claude Code、Codex CLI 等 AI 编程 Agent 宿主。核心机制：毫秒级提取函数/类/类型定义与行号骨架及按符号跨目录切片，减少整文件盲读；离线解析本地会话账单定位高消耗步骤与缓存断层；审计闲置 MCP 与规则开销。README 给出 A/B 对比数据（Token 净省 53.2%）。支持 npx 一键安装或 npm 全局安装后手动配置规则文件。
 
 ## 筛选速览
 
@@ -16,28 +16,29 @@ tokless 是挂在 Antigravity、Claude Code、Codex CLI 等编程 Agent 上的 N
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AST 提取函数/类/类型骨架与 [L起-L止] 行号地图，支持 JS/TS、Python、Go、Rust、Java、C/C++ 等多语言
-- tokless audit 离线解剖会话账单，定位最烧钱步骤与 Prefix Cache 断层
-- npx tokless install 一键自动检测并挂载 Antigravity / Claude Code / Codex CLI
-- 零外部依赖，仅基于 Node.js 标准库实现
+- 零外部依赖 AST 骨架提取与 [L起-L止] 行号切片，支持 JS/TS、Python、Go、Rust、Java 等多种语言
+- 可选 PreToolUse 盲读护栏：对超 800 行无行号盲读返回骨架
+- 0 模型 Token 离线审计本地会话账单，定位 Top 消耗步骤与 Prefix Cache 断层
+- 自动检测并挂载本机 Antigravity / Claude Code / Codex CLI，支持一键卸载还原
 
 ## 适用场景
 
-- AI 编程工具反复整文件读代码导致上下文膨胀时提取骨架按需切片
-- 排查 AI 编程会话中 Token 与账单异常消耗的来源
-- 给 Cursor / Windsurf 等非原生宿主适配省流规则
+- AI 编程工具消耗周额度过快时降低上下文读取开销
+- 排查会话账单中最烧钱的步骤与缓存断层
+- 给 Cursor / Windsurf 等非原生宿主手动追加省流规则
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` · 领域:编码与开发
+ · 领域:开发工具/AI 编程辅助
 
 ## 证据(README 行号)
 
 > L13: `tokless` 是面向主流 AI 编程 Agent（原生一键挂载 **Google Antigravity**、**Claude Code**、**Codex CLI**，通用支持 Cursor / Windsurf / Cl
+> L15: 1. **防盲读省探索（`tokless skeleton` / `tokless slice`）**：IDE 的 `@Codebase` 只管找到文件，不管怎么读；AI 拿到文件名后常把上千行源码整份塞进上下文，在多步循环中引发
 > L17: 3. **查真账捉黑洞（`tokless audit`）**：0 模型 Token 离线解剖本地会话账单，一眼定位最烧钱的 Top 5 步骤、跨模型切换/闲置引起的 Prefix Cache 断层，并自动体检项目规则、MCP 空载
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a6ea4502402a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5766589c3a94` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 150 · HTML · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NingyuSUN/bioai-evidence-validator) · [官网](https://ningyusun.github.io/bioai-evidence-validator/) · 个人维护
 
-**为生物策展的 AI 输出提供证据校验与准入决策的引擎**
+**给生物文献策展流程校验 AI 生成声明证据的门控引擎**
 
-面向 AI 辅助生物策展的校验层：对模型生成或 agent 提交的记录（文献声明、本体注释、基因/变异条目）逐条核对固定版本的来源快照，按 profile 规则输出 admitted/review/rejected 三种准入判定，并以退出码区分。机制包括 LinkML schema 校验、YAML 配置的 profile、五类 grounder（文献/本体/基因/表格/参考资源）复核、可回传修正理由的反馈回路以及记录输入与规则版本哈希的审计报告。以 PyPI 包、CLI 和 GitHub Action 形式提供，README 亦列明实测的局限与一项外部验证失败的检查。
+面向 AI 辅助生物医学文献策展的确定性校验与策略引擎：将 AI 生成的声明对照 SHA-256 固定的来源逐条审计，按用途（research_summary/curated_catalog/training_data）独立判定准入、拒绝或转人工。核心机制为 5 层流水线——LinkML 记录契约、六个离线来源 grounders、语义支持守卫、带防博弈反馈回路的逐用途策略、含 Krippendorff's α 的分级参考层；不可修复的冲突直送人工，可修复错误返回精确替换 ID。提供 PyPI 包、CLI、Python API 与 GitHub Actions 门控，离线复算在本地 CPU 运行。临床诊断用途声明在范围之外。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 五类 grounder 对照固定快照复核 PMID/本体 ID/基因符号/引用原文
-- 反馈回路将可修正错误回传模型，验证过的证据不可在修订中撤回
-- YAML profile 定义各用途的准入规则，新领域无需改引擎
-- 每个报告记录输入、schema 与 profile 的哈希及版本，含 26 个规则码
+- 5 层确定性校验流水线，27 条规则码，逐用途准入判定
+- SHA-256 快照固定来源，离线字节级复算（本地 CPU，0.48 ms/item）
+- 可修复错误返回精确替换 ID，冲突与语义漂移直送人工
+- 提供 CLI、Python API 与 GitHub Actions PR 门控
 
 ## 适用场景
 
-- 对 LLM 抽取的文献声明做准入校验与人工分流
-- 校验单细胞注释中的 Cell Ontology ID 与标记基因
-- 在 pull request 中用 GitHub Action 自动检查策展记录
+- 在文献综述/策展目录中拦截 AI 生成的错误 PMID、错误术语或伪造引文
+- 将声明校验嵌入 CI 对策展记录 YAML 做 PR 门控
+- 按下游用途区分准入策略并保留 SHA-256 审计痕迹
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L27: Bioevidence checks every AI-produced record against pinned sources and reference releases, and decides,
-> L109:     R --> P["Profile rules<br/>per intended use"]
-> L129: - **Feedback loop:** `feedback.revise` wraps any model or agent.
+> L17: **BioAI Evidence Validator** deterministically audits AI-generated biomedical claims against SHA-256-pinned sources
+> L52: **LinkML is only Layer 1 (the typed record contract).** A **5-layer deterministic verification pipeline** separates
+> L61: |**L4 · Per-Use Policy & Feedback**|`engine.py`, `profiles/*.yaml`, `feedback.py`|Evaluates `research_summary`, `cu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `2a7822426c62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `37ec51ec54d2` · [字段定义](../../DATASET.md)*

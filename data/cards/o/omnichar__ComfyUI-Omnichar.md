@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/omnichar/ComfyUI-Omnichar) · [官网](https://omnichar.org) · 组织维护
 
-**让 ComfyUI 用户跨模型保持角色一致的 .char 节点**
+**ComfyUI 节点：跨模型保持角色一致的 .char 角色文件**
 
-ComfyUI 的 .char 角色格式官方集成节点：.char 文件封装角色的参考图、锁定描述、可选 LoRA 与语音片段。提供 Load/Decode/Encode 等节点，把角色转成 conditioning、参考图列表或 latent，接入 FLUX.2、MiniMax H3、Krea 2 等模型的图像与视频工作流；角色可在本地 Studio、Cloud 或节点内构建，带许可证密钥机制支持授权角色。另提供独立 Python 库 omnichar-sdk（Apache-2.0）。安装需已有 ComfyUI 与 Python 3.10+。
+ComfyUI 的 .char 格式官方集成插件：把角色的参考图、锁定描述、训练好的 LoRA 与语音片段封装为单个 .char 文件，通过 Encode/Decode Character 等节点在 FLUX.2 dev、klein 9B/4B、MiniMax H3、Krea 2 等模型间复用，保持同一角色的脸、身体、服装与声音一致。支持参考图编号槽位、conditioning 直出、参考 latent 接线、带许可密钥的授权角色。需 ComfyUI 与 Python 3.10+，以 git clone 源码方式安装；另提供独立 omnichar-sdk Python 包。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@ ComfyUI 的 .char 角色格式官方集成节点：.char 文件封装角色的�
 ## 能力要点
 
 - .char 文件封装参考图、描述、LoRA 与语音，跨模型复用
-- Decode Character 输出 conditioning/参考图/latent 适配不同模型的引用方式
-- 语音片段按对话检测自动发送给 MiniMax H3（auto/never/always）
-- 支持云授权角色：许可证内嵌于 .char，需输入密钥
+- 支持批量参考与编号槽位参考、参考图顺序保持
+- 语音片段随对话提示词自动发送至 MiniMax H3
+- 独立的 omnichar-sdk Python 包，可在 ComfyUI 之外读取 .char
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中让同一角色在图像/视频模型间保持一致
-- 给角色配置声音生成说话视频
-- 使用或分发带授权的角色文件
+- 在多个生成模型中保持同一角色的外观一致
+- 从脸部/身体/服装参考图构建可移植的角色文件
+- 生成带角色固定声音的对话视频
+- 在 ComfyUI 中使用 Omnichar Cloud 授权的角色文件
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ ComfyUI 的 .char 角色格式官方集成节点：.char 文件封装角色的�
 ## 证据(README 行号)
 
 > L5: Official `.char` integration for ComfyUI. Build a character once and keep the same face, body,
-> L39: - **Python Library**: Omnichar's standalone package for `.char` integration, no dependencies
+> L43: - ComfyUI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `a5b23cc5fb24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5175c3acced3` · [字段定义](../../DATASET.md)*

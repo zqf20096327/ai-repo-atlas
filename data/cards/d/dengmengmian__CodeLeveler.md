@@ -2,9 +2,9 @@
 
 ⭐ 162 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/dengmengmian/CodeLeveler) · 个人维护 · 中文 README
 
-**在本地仓库工作的编码 agent CLI，留下可审查的改动**
+**在本地仓库工作的编码 agent CLI，改动可审查**
 
-用 Rust 编写的本地优先编码 agent：读取代码、编辑文件并运行测试，在终端 UI 中检查工具输出与 diff，支持稍后恢复会话或从 CLI 直接执行任务。权限分 Auto/Restricted/Full 三档，风险操作需批准；会话记录保存在本机。安装器覆盖 macOS（Apple Silicon/Intel）、Linux x86_64 与 Windows x86_64，提供 SHA-256 校验；模型接入通过 OpenAI 兼容接口或各官方 provider。
+以 Rust 编写的本地优先编码 agent：读取代码、编辑文件并在本地工作区运行测试，用户可在终端 UI 中检查工具输出与 diff，会话可恢复（resume），也可通过 CLI 直接执行任务。模型负责语义理解与执行决策，harness 提供权限、安全、持久化环境；权限分 Auto/Restricted/Full 三档，会话记录留在本地。提供安装脚本、Homebrew 与 Windows 压缩包分发。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本地仓库内读取代码、编辑文件、运行测试并输出可审查 diff
-- Auto/Restricted/Full 三档权限模式与受限命令沙箱（Linux 需 bubblewrap）
-- 终端 UI 交互、CLI 一次性任务（leveler run）与会话恢复（resume）
-- 支持 BigModel、DeepSeek、Moonshot/Kimi、OpenAI、Anthropic 及 OpenAI 兼容 provider
+- 读取代码、编辑文件、运行测试，改动以 diff 形式可审查
+- 终端交互 UI、CLI 单任务运行与会话恢复三种入口
+- 三级权限模式（Auto/Restricted/Full），Linux 用 bubblewrap 限制命令
+- 支持 OpenAI 兼容接口的多个模型提供商配置
 
 ## 适用场景
 
-- 让 agent 在本地项目里查找并修复失败的测试
-- 在终端逐条检查工具调用与 diff 后再接受改动
-- 在脚本中直接运行带验收标准的编码任务
+- 让 agent 在本地项目中查找并修复失败的测试
+- 交互式检查每一步工具输出与文件改动后再合入
+- 从脚本中直接运行带验收标准的编码任务
+- 断点续作：之后重新打开上一个会话继续工作
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L5:  A coding agent that works in your local repository
 > L8: CodeLeveler reads code, edits files, and runs tests in your local workspace. Inspect tool output and diffs in the te
-> L53: The default Auto mode allows ordinary development actions and asks for approval for risky operations. Restricted ap
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `0ca694eb8f2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `15dd25aa9ed1` · [字段定义](../../DATASET.md)*

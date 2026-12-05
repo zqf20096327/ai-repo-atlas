@@ -1,10 +1,10 @@
 # NeverSight/NeverD
 
-⭐ 119 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NeverSight/NeverD) · 组织维护 · 中文 README
+⭐ 119 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护 · 中文 README
 
-**面向 AI agent 的二进制分析与反编译引擎，基于 LLVM 一对一提升**
+**基于 LLVM 的二进制分析与反编译引擎，面向 AI/集成者**
 
-NeverD 是围绕指令级 1:1 提升构建的原生程序与智能合约分析/反编译引擎，读取 PE/ELF/Mach-O、EVM 字节码与 Solana SBF ELF，解码后经 Low/Med/High IR 输出 LLVM IR、C、Rust、Solidity 或重写二进制，默认严格模式下未支持的指令抛出异常而非猜测。CLI、集成方与 AI agent 通过纯 C API 使用同一引擎库 libneverd，另提供 C 与 Python SDK。构建需 CMake/Ninja/C++20 编译器，LLVM fork 需本地编译（约 30–60 分钟）或使用预编译包。
+NeverD 是一个原生程序与智能合约的分析与反编译引擎，采用手工编写语义的 1:1 指令级 lifting，支持 PE/ELF/Mach-O/EVM/SBF 格式与 x86-64、AArch64、ARM32、EVM256 等架构，输出 LLVM IR、C、Solidity、Rust 或重写后的二进制。CLI、集成者与 agent 通过 libneverd 的纯 C API 共享同一引擎，输出确定性错误与结构化 JSON。默认严格模式：未覆盖的指令抛出异常而非跳过。首次构建需本地编译 LLVM fork，耗时 30-60 分钟；当前标注 WIP，桌面工作 bench 尚有平台验证未完成。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ NeverD 是围绕指令级 1:1 提升构建的原生程序与智能合约分析/�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 1:1 指令级提升，手写语义，严格模式默认开启
-- 一条流水线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
-- 纯 C API 供 CLI、集成方与 AI agent 共用，输出结构化 C/IR/JSON
-- 实验性移动端源码恢复：Android APK/DEX→Java，iOS IPA→C/Objective-C/Swift
+- 1:1 指令级 lifting，严格模式下未覆盖指令抛 UnliftedInstruction 而非跳过
+- 一条流水线多个出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
+- 纯 C API（libneverd）供 CLI、集成者与 agent 共享，支持 C/LLVM IR/JSON 结构化输出
+- 支持 EVM 150 个操作码反编译为 Solidity、SBF 输出 Rust
 
 ## 适用场景
 
-- 对 PE/ELF/Mach-O 二进制做反编译与控制流恢复
-- 反编译 EVM 智能合约字节码与 Solana SBF 程序
-- 让 AI agent 通过 C API 读取结构化分析结果
-- Android/iOS 应用做实验性源码恢复
+- 恶意软件分析中加载多格式二进制并反编译为 C/伪代码
+- EVM/SBF 智能合约字节码的语义还原与源码恢复
+- 通过 C API 将二进制分析能力集成到自动化 agent 流程
+- 二进制补丁与机器码重写（跳板或原地覆盖）
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ NeverD 是围绕指令级 1:1 提升构建的原生程序与智能合约分析/�
 
 ## 证据(README 行号)
 
-> L22: NeverD is a native and smart-contract analysis/decompilation engine built around **1:1 instruction-level lifting**.
-> L26: CLI tools, integrators, and AI agents use one engine — **`libneverd`** — through a **pure C API**. They do not link
-> L33: - **LLM-friendly** — structured C, LLVM IR, and JSON analysis through a pure C API with deterministic errors
+> L32: - **Built for AI and integrators** — the CLI, integrators and agents share one engine, **`libneverd`**, through a p
+> L28: NeverD is a native and smart-contract analysis and decompilation engine built on **1:1 instruction-level lifting**:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `9514ab007004` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e395e87ad7a6` · [字段定义](../../DATASET.md)*

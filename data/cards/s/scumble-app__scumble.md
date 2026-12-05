@@ -2,9 +2,9 @@
 
 ⭐ 191 · JavaScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/scumble-app/scumble) · [官网](https://scumble-app.github.io/scumble/) · 个人维护
 
-**AI 图像局部重绘/生成桌面编辑器，结果以图层返回**
+**面向 AI 图像修补的桌面编辑器：框选、写提示词、生成分层结果**
 
-面向桌面端的图像编辑器，围绕 AI 模型组织：框选区域或空画布上画框并输入提示词，生成/重绘/放大结果作为独立图层返回并与周边色彩匹配，可继续遮罩、混合、加滤镜后导出。渲染走自己的 ComfyUI（本地或远程）、Comfy Cloud，或直接粘贴 Black Forest Labs、OpenAI、Google、fal.ai、Replicate、OpenRouter 等 API key；无任何后端时仍可绘画、分层、滤镜与导出，内置模型在本地下载后运行。全部命令暴露为 MCP server（124 个工具），支持 PSD/OpenRaster 图层导出。版本 0.1.x，作者自述部分功能未经端到端测试。
+一款 GPL-3.0 开源桌面图像编辑器，围绕 AI 模型构建：在图片上框选或在空画布画框并描述内容，生成结果以独立图层返回并做颜色匹配，可继续蒙版、混合、加滤镜，最后才拍扁合并。渲染走用户自己的 ComfyUI（本地或远程）、Comfy Cloud，或直接粘贴各家 API key。全部功能以命令形式暴露为 MCP 服务器（135 个工具），供 Claude Code、Claude Desktop 等 MCP 客户端驱动编辑器。支持 PSD/OpenRaster 分层导出、瓦片引擎处理超大文档。当前版本 0.1.x，作者自述功能未必全部经过端到端测试。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每次 AI 结果都是独立图层，带 Match 滑杆做色彩匹配与独立撤销
-- 渲染后端可选：自建 ComfyUI、Comfy Cloud 或多家 API key（无需 ComfyUI）
-- 全部功能命令化为 MCP server，可被 Claude Desktop/Claude Code 等 MCP 客户端驱动
-- PSD/OpenRaster 图层导出，Rust 瓦片引擎支持 15,000×10,000 像素文档
+- 每次生成结果落为独立图层，带颜色匹配滑杆与独立撤销步骤
+- 框选+@img1 引用层的位置化提示（FLUX 3 Image、Ideogram 4 等支持）
+- 全部功能作为 MCP 服务器暴露，135 个工具可被 Agent 调用
+- PSD/OpenRaster 分层导出，Rust 内核瓦片引擎支持 15,000×10,000 文档
 
 ## 适用场景
 
-- 在图片中框选区域做局部重绘并保留图层结构
-- 用 API key 或本地 ComfyUI 生成完整图像，逐层叠加编辑
-- 通过 MCP 让 agent 代为执行选区、生成与导出
+- 对照片做局部重绘、扩图、换脸换物，逐层叠加而不破坏原图
+- 用自己的 ComfyUI 工作流作为渲染后端进行图像生成与放大
+- 让 Claude Desktop/Code 等 MCP 客户端以工具形式操控编辑器
+- 导出带图层的 PSD 供后续修图流程使用
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L36: Scumble is a desktop image editor built around AI models. Select part of a picture, or draw boxes on an empty
 > L39: remote one), on Comfy Cloud, or through the API keys you may already have for FLUX, GPT Image, Nano Banana, Seedrea
+> L77: Every feature is a command, and the commands are an MCP server: *Help › Copy MCP registration* (or, for Claude
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `6e98782f5adc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6e387ca7cb6d` · [字段定义](../../DATASET.md)*

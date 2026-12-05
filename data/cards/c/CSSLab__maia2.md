@@ -2,9 +2,9 @@
 
 ⭐ 165 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CSSLab/maia2) · [官网](https://www.maiachess.com/) · 组织维护
 
-**跨 Elo 等级的类人国际象棋走子预测模型实现**
+**跨 Elo 水平预测人类走棋的统一国际象棋模型**
 
-Maia-2 是多伦多大学 CSSLab 发布的统一技能感知国际象棋模型，依据棋盘局面与双方 Elo 等级预测人类走子与对局结果，覆盖 Rapid 与 Blitz 两种时间制。以 Python 包形式提供，支持从预训练权重推理（批量与逐局面两种模式），并开放在 Lichess 月度对局数据上的完整训练与断点恢复流程；另附可解释性工具仓库，可提取中间激活并训练 172 个棋类概念的 Elo 条件探针。推荐新项目改用 Maia-3。
+Maia-2 是一个技能感知的国际象棋模型，输入棋盘局面与对局双方 Elo 等级分，预测人类走法与对局结果，覆盖 Rapid 与 Blitz 两种时间制。仓库为 NeurIPS 2024 论文的官方实现，以 Python 包形式提供 PyPI 安装，支持预训练模型加载推理与基于 Lichess 数据库 PGN 档案的自定义训练，附带论文测试集与可解释性工具指引。README 注明新项目建议改用 Maia-3。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Maia-2 是多伦多大学 CSSLab 发布的统一技能感知国际象棋模型�
 
 ## 能力要点
 
-- 按局面与双方 Elo 预测人类走子与期望得分
-- 提供 Rapid 与 Blitz 预训练权重，device 支持 CUDA/MPS/CPU
-- 开放完整训练管线：Lichess 数据下载脚本、Rapid/Blitz 训练配置与断点恢复
-- 附可解释性仓库：172 个棋类概念的 Elo 条件探针
+- 按 Rapid/Blitz 提供预训练模型，跨 Elo 等级分预测人类走法与结果
+- 支持批量推理与逐局面推理，输出白方视角期望得分
+- 提供基于 Lichess 月度 PGN 档案的完整训练流程与断点恢复
+- 配套技能自适应仓库，提取中间激活并训练 172 个棋类概念的探针
 
 ## 适用场景
 
-- 研究不同棋力等级的人类走子模式
-- 训练自己的 Maia-2 模型并复现论文流程
-- 分析模型内部表示与棋类概念的关系
+- 研究人类与 AI 对齐时模拟不同水平的棋手走法
+- 分析棋局中某等级分玩家的期望结果
+- 复现论文测试集上的模型评估
+- 在 Lichess 数据上训练自定义等级分感知模型
 
 ## 场景标签
 
- · 领域:机器学习/博弈与人类行为建模
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L14: Maia-2 is a unified, skill-aware chess model for predicting human moves and
-> L15: outcomes across Elo levels. This repository is the official implementation of
-> L16: the NeurIPS 2024 paper
+> L20: Maia-2 is a unified, skill-aware chess model for predicting human moves and
+> L22: the NeurIPS 2024 paper
+> L28: Maia-2 supports Python 3.10–3.12 and runs on CUDA, Apple MPS, or CPU.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `fbcb690d9151` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `56f269898c05` · [字段定义](../../DATASET.md)*

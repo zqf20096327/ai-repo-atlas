@@ -2,9 +2,9 @@
 
 ⭐ 143 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EvanZhang008/open-walnut) · [官网](https://openwalnut.dev) · 个人维护 · 中文 README
 
-**给开发者的自托管网页：在浏览器里运行并管理 Claude Code 会话**
+**给开发者的自托管网页工作台：在浏览器里运行和管理 Claude Code 会话**
 
-自托管、本地优先的单页 Web 应用，把任务、Markdown 笔记、日历与长期记忆和编码会话放在同一页面。以组织图机制组织 agent：一个 CEO agent 看全部项目，每个项目有 lead 管理自己的 Claude Code 会话与 worker。会话在浏览器断开、SSH 掉线或服务器重启后持续运行，每个会话的改动从自身历史重建 diff 并可回传评审；同时支持 Codex、Gemini、OpenCode、Goose 会话（需先装各自 CLI）与通过 SSH 管理远程开发机。
+一个 MIT 许可的自托管 Web 应用，把 Claude Code 会话与任务、Markdown 笔记、长期记忆合并到同一网页。核心机制：CEO/lead/worker 的组织式 agent 结构，每个改动以独立会话 diff 呈现并支持行级评论回传；本地与 SSH 远程主机通过常驻 daemon 承载长跑会话，浏览器或 SSH 断开后进程继续运行，重连后从磁盘会话日志恢复历史。默认依赖已登录的 Claude Code，首次启动后台下载本地嵌入与语音模型。提供一行安装脚本、Homebrew、Mac 应用、npm 与源码五条安装途径。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CEO/lead/worker 组织图结构，每个项目一个 lead 管理 Claude Code 会话
-- 会话跨浏览器断开、SSH 掉线与服务器重启持续运行（SSH 部署 daemon，无需 tmux）
-- 按会话重建 diff、逐行评论并回传同一会话；工作流以实时图展示 subagent 状态
-- 本地优先存储于 ~/.open-walnut/，本地嵌入与语音模型（Qwen3-Embedding-0.6B / Qwen3-ASR）
+- 会话在浏览器断开、SSH 掉线或服务器重启后持续运行，重连恢复历史
+- 按会话重建 diff 并支持行级评论回传到原会话
+- CEO/lead/worker 组织结构，每个项目一个 lead 管理其 Claude Code 会话
+- 同一网页运行本地与 SSH 远程会话，daemon 经 SSH 自动部署
 
 ## 适用场景
 
-- 在浏览器里同时运行和监控多个本地与远程 Claude Code 会话
-- SSH 掉线后继续跟踪长时间运行的编码任务
-- 把任务、笔记和会话改动评审集中在一个自托管页面管理
+- SSH 断开后继续监控远程开发机上的编码会话
+- 在浏览器里并行管理多个 Claude Code 会话并逐行审查改动
+- 用任务、笔记和记忆把多个项目的工作组织在一处
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L23: Walnut runs its agents on Claude Code, signed in once.
+> L36: coding session in one web page: Claude Code, Codex, Gemini, OpenCode, and Goose, on your
 > L48: - **Claude Code workspace**: Run and monitor multiple Claude Code sessions side by side
-> L52: - **Durable sessions**: Sessions keep running across browser disconnects, dropped SSH
+> L76: That is the whole AI setup. Every AI turn Walnut runs is a Claude Code session: Quick question (the Walnut agent), 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `e22a94689bbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eab9b583ace2` · [字段定义](../../DATASET.md)*

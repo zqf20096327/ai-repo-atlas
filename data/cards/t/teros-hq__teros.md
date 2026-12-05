@@ -2,17 +2,17 @@
 
 ⭐ 103 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/teros-hq/teros) · [官网](https://teros.ai) · 组织维护
 
-**给开发者的自托管 AI agent 操作系统：构建并运行带工具的智能体**
+**自托管的 AI agent 操作系统：构建、运行并扩展带工具能力的 agent**
 
-以 TypeScript/Node.js 与 MongoDB 构建的 fair source 平台（FSL-1.1，每次发布两年后转为 Apache 2.0），用于构建和运行具备工具调用能力的 AI agent。agent 持久化、可配置系统提示与 LLM 提供方；工具系统称为 MCA，内置 43 个（Gmail、GitHub、Notion、Playwright 等），提供 MCA SDK 供自行开发新工具；支持多 agent 协作的 Workspace 与看板任务管理。需 Docker 与 Docker Compose 部署，前端为 React Native/Expo 应用。
+以 fair source（AGPL v3）许可发布的平台，用于构建和运行可持久化、多工具、自主执行的 AI agent。核心机制包括：带个性、记忆与工具的 Agent，名为 MCA（Model Context Apps）的工具系统（内置 70+ 应用，覆盖邮件/日历/GitHub/部署等），多 agent 协作的 Workspaces，以及可按 agent 配置的 LLM 后端（Anthropic/OpenAI/Gemini/Ollama 等及任意 OpenAI 兼容端点）。技术栈为 TypeScript + Node.js + MongoDB + React Native/Expo，通过 Docker Compose 自托管，每 24 小时发送一次可关闭的遥测报告。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | AGPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 许可风险 | `viral` | AGPL-3.0 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 43 个内置 MCA 工具包覆盖生产力、开发、AI 与媒体、平台、集成五类
-- 支持多 LLM 提供方（Anthropic、OpenAI、OpenRouter、Ollama 本地、智谱、xAI 等），每个 agent 可用不同模型
-- 提供 MCA SDK，通过 manifest.json 与 tools.json 定义新工具
-- Workspace 支持多 agent 共享上下文与看板任务管理
+- MCA 工具系统开箱内置 70+ 应用，可自行构建扩展
+- 多 agent Workspaces 共享上下文与 Tasks 列表
+- 支持多家 LLM 提供商及任意 OpenAI 兼容端点，每个 agent 可配不同模型
+- 内置本地 Whisper 与 Qdrant，端口冲突自动协商迁移
 
 ## 适用场景
 
-- 搭建可调用邮件、日历、GitHub 等服务的持久化 AI 助手
-- 本地部署多 agent 协作的工作台并做任务看板管理
-- 通过 MCA SDK 为 agent 开发自定义工具
+- 搭建可自主执行任务的私人 AI 助手（邮件、日历、代码、部署）
+- 为团队自托管多 agent 协作工作区
+- 通过本地 Ollama 或自建 vLLM 端点运行本地模型的 agent 平台
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `AI 助手` · 领域:Agent 开发
+`AI 助手` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: Teros is a fair source platform for building and running **AI agents with real tool capabilities**. Think of it as 
-> L55: ### 🧠 Providers
-> L56: LLM backends. Teros supports Anthropic, OpenAI, OpenRouter, Ollama (local), Zhipu, and OAuth-based providers like C
+> L35: Teros is a fair source platform for building and running **AI agents with real tool capabilities**. Think of it as 
+> L55: LLM backends. Teros supports Anthropic, OpenAI, Google Gemini, OpenRouter, Ollama (local and cloud), Zhipu, MiniMax
+> L49: The tool system, called **Agent Apps** in the app (MCAs, Model Context Apps, in the code). An MCA is a self-contain
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9ee8603a10d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f67ea1cb56d2` · [字段定义](../../DATASET.md)*

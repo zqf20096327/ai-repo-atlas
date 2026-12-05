@@ -2,9 +2,9 @@
 
 ⭐ 116 · Lean · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/haimengzhao/quantum-oracle-sketching) · 个人维护
 
-**论文配套代码：量子oracle sketching 算法的 JAX 实现**
+**量子预言机草拟论文的代码仓库与教程基准**
 
-论文 "Exponential quantum advantage in processing massive classical data" 的代码仓库，实现 Quantum Oracle Sketching（QOS）量子算法：用随机经典样本实例化量子查询算法所需的 oracle，将经典数据载入量子叠加态，无需全数据集内存开销。提供 JAX 实现（含 QSVT、振幅放大等）、快速入门 notebook、合成基准脚本，以及在 IMDb/20 Newsgroups/PBMC68k/Dorothea 四个真实数据集上的 SVM 分类与 PCA 降维实验流水线，并与特征哈希、稀疏 JL 等经典 sketch 方法对比。
+论文《Exponential quantum advantage in processing massive classical data》的配套代码库：提供基于 JAX 的量子预言机草拟（QOS）两种模拟实现、QSVT 的 JAX 实现、合成基准套件，以及在 IMDb、20 Newsgroups、PBMC68k、Dorothea 四个真实数据集上的分类与降维实验脚本；另附交互式教程 Notebook 与 Lean 形式化说明。面向复现论文结果或学习 QOS 的量子机器学习研究者，实验依赖 Python/JAX 环境，GPU 为可选。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- QOS 两种模拟模式：主动随机采样（qos_sampling.py）与期望酉实现（qos.py）
-- JAX 实现的 QSVT，含振幅放大、求逆、阈值等
-- 四个真实数据集的 SVM/PCA 实验与多种经典 oblivious sketch 基线对比
-- 计算任务支持断点续跑与多核并行
+- JAX 实现的量子预言机草拟两种模拟模式（随机采样与期望幺正）
+- QSVT 的 JAX 实现，含振幅放大、反演、阈值等
+- 真实数据集实验管线（SVM/PCA），支持 bucket、稀疏 JL 等多种草拟模式
+- 带 Lean 形式化：六个固定重复上限下的量子—经典分离定理
 
 ## 适用场景
 
-- 复现论文的基准图与真实数据集实验
-- 通过 notebook 学习量子 oracle sketching 基本用法
-- 对比量子方法与经典 sketching 方法的机器规模-性能关系
+- 复现论文中的量子机器学习基准图
+- 通过 Notebook 学习 QOS 基本原语
+- 在经典数据集上运行量子机器规模对照实验
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`教程课程` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `e410cf8cbd49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `c762ba8a44e2` · [字段定义](../../DATASET.md)*

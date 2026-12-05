@@ -2,15 +2,15 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LMTYdotcom/skills) · [官网](https://lmty.com) · 组织维护
 
-**给 GTM/销售从业者的 Agent 技能包：竞争情报与销售赋能**
+**面向 GTM 工作的 AI 助手技能包：战卡、赢单/丢单、定位、定价等**
 
-一组可安装到 AI 助手的 Agent Skills/插件，覆盖竞争简报、竞品深挖、battlecard、定位与信息审计、定价与包装评审、发布准备、赢单输单分析、deal prep 与公司调研、社交聆听等场景。通过自然语言请求触发，助手自动选择匹配技能并按固定方法执行；可作为插件安装进 Claude Code、Codex、GitHub Copilot、Cursor、Gemini CLI 等客户端，也提供无需安装的 playbook 提示词短版。可选连接 LMTY 账号以读取已追踪的竞品与历史数据，不连接时从零调研并标注为快照。
+LMTY 提供的 Agent Skills 插件包，收录 competitive-（市场简报、竞品深潜、定位压测、定价复盘、战卡、异议应对、赢单/丢单分析等 16 个）、company-（公司简报、定价历史、招聘信号等 12 个）与 social-（社媒倾听）三类技能；安装后由 AI 助手按请求自动选择技能并执行。技能可独立运行，company- 技能读取 LMTY 免费公开档案，social- 技能中两个有免账号形式，连接 LMTY 账号后可使用已跟踪的竞品与历史数据。提供 Codex/Claude/Copilot 插件安装与 playbooks/ 免安装提示词两种形态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 约 38 个技能按 competitive-/company-/social- 三类组织，自然语言触发自动路由
-- 安装为 Claude Code/Codex/Copilot CLI 等的 Agent Plugin，含 LMTY MCP 服务器配置
-- company- 类技能读取 LMTY 公开公司档案，无需账号；social- 类技能需账号
-- 每个技能提供 playbooks/ 下的精简提示词版，可复制到任意助手使用
+- 39+ 技能按 competitive-/company-/social- 三类组织，覆盖 GTM 全流程
+- 自动匹配技能：无需用户挑选，多步任务时提示下一个技能
+- 免安装 playbooks/ 短提示词形式，可在任意接 LMTY server 的助手使用
+- 连接 LMTY 后引用带日期的公开来源与变更历史；不连接则现场检索并标注快照
 
 ## 适用场景
 
-- 开销售会议前快速准备竞品 battlecard 与 objection 应对
-- 产品发布前用市场证据做定位压力测试与发布就绪评估
-- 每周生成竞争市场简报并追踪竞品定价与产品变动
-- 以投研视角整理目标公司的客户、招聘与合作伙伴信号
+- 开会前快速研究一家公司并生成一页简报
+- 为与竞品对垒的销售准备战卡与异议应对话术
+- 定价或上线前获取市场证据与决策要点
+- 每周生成竞品与市场变化简报（可用于定时任务）
 
 ## 场景标签
 
- · 领域:商业/市场与销售
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: Use your AI assistant for work you already do: researching a company
 > L17: a repeatable method for completing the work. The skills work in Claude Code,
-> L138: The installed skill is the full method, with its reference files and output
+> L91: Without LMTY, a skill researches the competitor from scratch each time and
+> L147: If your assistant installed the skills through `npx skills add`, it did not
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `aec568b3f1cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `229b593c4fa9` · [字段定义](../../DATASET.md)*

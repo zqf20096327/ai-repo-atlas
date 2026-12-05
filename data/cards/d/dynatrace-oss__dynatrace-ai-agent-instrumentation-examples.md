@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**给 AI Agent 接入 Dynatrace 可观测性的示例集**
+**为 AI Agent 接入 Dynatrace 可观测性的 OTel 埋点示例集**
 
-Dynatrace 开源示例仓库，演示如何用 OpenTelemetry 或 OneAgent 为 AI Agent 工作负载接入遥测，覆盖运行时监控、执行链路追踪、token 与成本计量、LLM 评估（faithfulness/PII/bias 等指标）。内容按三类组织：模型 SDK 演示、Agent 框架演示（CrewAI、LangGraph、LlamaIndex 等）、零代码接入的 AI 编码 Agent（Claude Code、Cursor 等）设置指南。每个 demo 用 make install/run/request 运行，需 uv、make、Docker 与 Dynatrace 租户。面向构建或运维 AI 系统的开发者与平台工程师。
+Dynatrace 官方示例仓库，演示如何对 AI Agent 工作负载做埋点以获得运行时可观测性。覆盖三种路径：OneAgent、OpenTelemetry SDK、经 OTel Collector（Dynatrace 发行版/Bindplane 发行版）路由。内容包括 SDK 级监控示例（各模型 Provider SDK）、Agent 框架示例（LangGraph、CrewAI、MCP 等）以及零代码接入的 AI 编码 Agent（Claude Code、Cursor 等）配置指南。前提条件包括 make、uv、Docker 和 Dynatrace 租户（可免费试用）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Dynatrace 开源示例仓库，演示如何用 OpenTelemetry 或 OneAgent 为 AI
 
 ## 能力要点
 
-- 三类演示：模型 SDK、Agent 框架、AI 编码 Agent 可观测性
-- 编码 Agent 零代码接入，捕获内置 OTel 信号
-- LLM 评估：faithfulness、PII、bias、上下文相关性等指标
-- 统一 make install/run/request 的 demo 接口
+- 三类遥测接入路径：OneAgent / OTel SDK / OTel Collector
+- SDK 级示例覆盖 9 个模型 Provider，框架级覆盖约 17 个 Agent 框架
+- AI 编码 Agent（Claude Code、Cursor、Copilot 等）零代码变更接入
+- 内置 LLM 评估：faithfulness、PII 泄露、bias、上下文相关性等
 
 ## 适用场景
 
-- 为生产中的 Agent 应用接入链路追踪与成本监控
-- 按模型/用户/团队统计 token 消耗与支出
-- 对 Agent 回答批量做质量与安全评估
-- 监控团队内 AI 编码 Agent 的行为与产出
+- 为 LangGraph/CrewAI 等框架构建的 Agent 应用接入运行时追踪
+- 按模型、用户、团队统计 AI 编码 Agent 的 token 消耗与成本
+- 排查分布式 Agent 工作流中的工具调用与依赖问题
+- 对生产环境所有 prompt 做 faithfulness 与 PII 泄露评估
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
-> L9: Telemetry can be shipped directly via OneAgent or the OpenTelemetry (OTel) SDK, or routed through an **OTel Collecto
-> L45: - Developers building AI-powered applications
+> L7: By integrating Dynatrace with AI agents, developers can monitor agent execution, understand tool interactions, trace
+> L15: Monitor AI agent interactions, tool usage, service dependencies, performance metrics, token consumption, and cost d
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9c5e99d03727` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb96b03a46ab` · [字段定义](../../DATASET.md)*

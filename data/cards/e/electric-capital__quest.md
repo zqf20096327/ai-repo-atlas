@@ -2,15 +2,15 @@
 
 ⭐ 87 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
 
-**自托管隐私优先的 AI agent 工作台：让非工程师安全运行 LLM agent**
+**面向非工程师的自托管隐私优先 AI Agent 工作台**
 
-Quest 是一个自托管的 ChatGPT 风格 Web 应用：用户连接邮箱、文档、Slack 等已有服务，通过 per-user OAuth 或 API key 让 LLM agent 在其上工作，面向处理敏感数据的非技术用户。核心机制包括 private/public 模式互斥（私有没有公网出口、公共无内部资源）、写操作需人工批准的 action request 卡片、无网络出口的 Podman 脚本沙箱、插件架构接入上游服务，以及凭据、模型健康与成本报告的管理面板。
+自托管的 ChatGPT 风格 Web 应用，用户接入已有的邮件、文档、Slack、金融工具等服务，让 LLM Agent 在其上工作。围绕多 Provider 推理核心，提供共享工作区、定时例程、技能库、Agent 记忆、子 Agent、无外联沙箱脚本运行器，以及凭证、功能门控、模型健康与成本报表的管理面板。安全机制在服务端强制：私有/公共模式互斥、写操作需人工批准、插件化接入上游服务。要求独占的加固主机运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Quest 是一个自托管的 ChatGPT 风格 Web 应用：用户连接邮箱、文
 
 ## 能力要点
 
-- private/public 模式互斥，保证敏感数据与开放网络通道不同时存在
-- 写操作走 action request 人工批准卡，带 diff 预览
-- 脚本在无网络出口的临时 Podman 容器中执行
-- 插件目录式接入上游服务，含 GitHub/Twitter 参考插件
+- 多 LLM Provider 抽象：API key、Vertex AI、OpenRouter 及自托管推理服务器
+- 私有/公共模式互斥：无通用 URL 抓取，脚本在无外联 Podman 容器中执行
+- 所有对外写操作经 action request，需用户人工批准
+- 文件系统发现的插件架构，可接入自有专有服务
 
 ## 适用场景
 
-- 让 agent 基于团队邮件、文档、Slack 数据工作而不外泄
-- 非工程团队成员通过 Web UI 配置并使用 AI agent
-- 需要人工审批 agent 对外写操作的场景
-- 自托管部署一个面向内部用户的 LLM agent 平台
+- 让 Agent 处理公司内部的邮件、日历、Slack 等敏感数据
+- 团队需要成本报表与凭证管理的自托管 AI 部署
+- 定时例程让 Agent 自动处理例行事务
+- 非技术成员通过 Web UI 使用 Agent 工作流
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ Quest 是一个自托管的 ChatGPT 风格 Web 应用：用户连接邮箱、文
 
 ## 证据(README 行号)
 
-> L5: A self-hosted AI agent workbench: a ChatGPT-style web app where people connect the services they
 > L17: Quest runs agentic conversations against multiple LLM providers and gives the agent carefully
-> L74: Everything happens in the web UI: OAuth connect buttons in Settings, approval cards instead of
+> L28: LLM provider abstraction makes adding providers and models
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6a8aace1013c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d5d557894fce` · [字段定义](../../DATASET.md)*

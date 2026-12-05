@@ -1,1 +1,81 @@
-{"fn": "tugcantopaloglu/godot-mcp", "sha": "0645a1abf137", "source": "readme", "identity": {"one_liner": "给 AI 助手全权控制 Godot 4.x 引擎的 MCP 服务器", "review": "一个 Model Context Protocol 服务器，为 AI 助手提供对 Godot 4.x 引擎的 162 个工具，覆盖场景读写、运行时代码执行、节点属性/信号操作、动画、物理、音频、网络、3D/2D 渲染与项目创建等。在原版 20 工具的 godot-mcp 基础上扩展而来，支持 GDScript 与 C#/.NET 项目脚手架和脚本生成，提供 GDScript 无头诊断校验、GUT/gdUnit4 测试运行、调试输出分页读取，以及 compact 工具模式以减少客户端上下文占用。要求 Godot 4.4+，经 Godot 4.7 测试。", "highlights": ["162 个工具覆盖 Godot 引擎网络、渲染、UI、音频、动画、物理、场景与项目管理", "运行时执行任意 GDScript（game_eval，支持 await 与暂停状态下运行）", "无头 GDScript 语法/类型校验与 GUT、gdUnit4 测试套件运行", "compact 工具模式将上下文占用从约 20,000 tokens 降至约 150 tokens"], "use_cases": ["让 AI 助手在会话中直接创建和修改 Godot 场景、项目设置与脚本", "AI 驱动的游戏调试：读取运行中游戏的错误、日志与性能数据", "为 Godot .NET/C# 项目生成脚本并批量校验语法类型错误", "无头批量修改 .tscn 场景文件与 .tres 资源，适合 CI/CD 导出"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": "desktop", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["游戏开发", "MCP服务器", "Godot引擎", "AI辅助开发"], "domain": "游戏开发/开发工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["anthropic"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L7: A comprehensive Model Context Protocol (MCP) server that gives AI assistants **full control** over the Godot game engine", "L13: The original godot-mcp provided 20 tools for basic project management and scene creation. This fork extends it to **162 ", "L42: - **.NET / C# support** - Scaffold C# projects and generate C# scripts (`create_project` with `dotnet: true`, `create_cs"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "tugcantopaloglu/godot-mcp",
+ "sha": "0645a1abf137",
+ "source": "readme",
+ "identity": {
+  "one_liner": "给 AI 助手全权控制 Godot 4.x 引擎的 MCP 服务器",
+  "review": "一个 Model Context Protocol 服务器，为 AI 助手提供对 Godot 4.x 引擎的 162 个工具，覆盖场景读写、运行时代码执行、节点属性/信号操作、动画、物理、音频、网络、3D/2D 渲染与项目创建等。在原版 20 工具的 godot-mcp 基础上扩展而来，支持 GDScript 与 C#/.NET 项目脚手架和脚本生成，提供 GDScript 无头诊断校验、GUT/gdUnit4 测试运行、调试输出分页读取，以及 compact 工具模式以减少客户端上下文占用。要求 Godot 4.4+，经 Godot 4.7 测试。",
+  "highlights": [
+   "162 个工具覆盖 Godot 引擎网络、渲染、UI、音频、动画、物理、场景与项目管理",
+   "运行时执行任意 GDScript（game_eval，支持 await 与暂停状态下运行）",
+   "无头 GDScript 语法/类型校验与 GUT、gdUnit4 测试套件运行",
+   "compact 工具模式将上下文占用从约 20,000 tokens 降至约 150 tokens"
+  ],
+  "use_cases": [
+   "让 AI 助手在会话中直接创建和修改 Godot 场景、项目设置与脚本",
+   "AI 驱动的游戏调试：读取运行中游戏的错误、日志与性能数据",
+   "为 Godot .NET/C# 项目生成脚本并批量校验语法类型错误",
+   "无头批量修改 .tscn 场景文件与 .tres 资源，适合 CI/CD 导出"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": "desktop",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "游戏开发",
+   "MCP服务器",
+   "Godot引擎",
+   "AI辅助开发"
+  ],
+  "domain": "编码与开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "anthropic"
+  ],
+  "scenario_tags_v2": [
+   "code-generation",
+   "coding-agent"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L7: A comprehensive Model Context Protocol (MCP) server that gives AI assistants **full control** over the Godot game engine",
+   "L13: The original godot-mcp provided 20 tools for basic project management and scene creation. This fork extends it to **162 ",
+   "L42: - **.NET / C# support** - Scaffold C# projects and generate C# scripts (`create_project` with `dotnet: true`, `create_cs"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

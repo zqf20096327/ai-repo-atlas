@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vincentkoc/dotskills) · 个人维护
 
-**面向 Codex/OpenClaw 等 agent 的可安装技能集合仓库**
+**面向 Codex/OpenClaw 等 agent 的个人可复用技能集合仓库**
 
-作者个人的 .skills 仓库，将原本的一次性 prompt 组织为可安装、版本化、可测试的技能单元（SKILL.md/AGENT.md 加捆绑脚本与参考资源），通过 npx skills add 按技能安装，并通过 make sync 同步到 Codex、Cursor 等 agent 目标的斜杠命令目录。公开收录 24 个技能，覆盖工作流自动化、技术调试、代码库索引、tmux 多 agent 编排等；另支持 private-skills/ 本地私有技能与仓库策略校验（make validate）。本地 sync 仅支持 macOS/Linux。
+作者以 dotfiles 思路管理 AI 执行技能：每个技能是可安装、可版本化、可校验的模块，捆绑提示逻辑（SKILL.md/AGENT.md/AGENTS.md）、知识资产与确定性执行脚本。仓库收录 24 个公开技能，覆盖工作流自动化、技术调试、GitHub 运维、tmux agent 编排等场景；通过 npx skills add 单装或 make sync 批量同步到 codex/cursor 目标，并附带 AgentSkills 规范与 OpenAI 元数据的校验流程。macOS/Linux 提供 make sync；本地私有技能放在被忽略的 private-skills/ 目录且不入库。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 24 个公开技能，npx skills add 按需安装并列出（--list）
-- make sync 支持 codex/cursor 目标的技能与斜杠命令同步
-- make validate 提供仓库策略、AgentSkills 规范与 OpenAI 元数据三类校验
-- 提供 managed_sync.py 的显式源迁移与恢复目录机制
+- 24 个公开技能，npx skills add 逐个安装
+- 技能捆绑提示逻辑、参考资源与确定性脚本，支持子模块引入外部技能
+- make validate 校验 AgentSkills 规范与 OpenAI 元数据
+- managed_sync.py 支持带恢复机制的受控源迁移
 
 ## 适用场景
 
-- 为 Codex/Cursor/OpenClaw 等 agent 工具复用安装现成技能
-- 把个人常用 prompt 沉淀为可版本管理的技能仓库
-- 批量维护 GitHub 组织的 issue 去重、PR 合入、分支清理等运营流程
-- 对技能包做规范校验后发布复用
+- 为 Codex/Cursor/OpenClaw 积累跨项目可复用的 agent 技能
+- 用 tmux 技能编排多路 coding agent 并生成管理摘要
+- 批量清理 GitHub 组织的陈旧分支与去重 issue/PR
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `编码 Agent` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: We are moving from "prompt as text" to **skill as runtime module**. Each skill acts like a lightweight, containeriz
 > L17: This is my personal **.skills** repository for Codex, Cursor, OpenClaw and agent-first tooling. `.skills` is the do
+> L43: ## Public skills
 > L45: |Skill|What it does|Install|
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ea9b9a5e984d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ca90ce637ca8` · [字段定义](../../DATASET.md)*

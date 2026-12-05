@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
 
-**自托管 AI agent 治理控制平面：管控工具与模型调用**
+**给 AI agent 的自托管管控平面：治理工具与模型调用**
 
-一个可自托管的服务，置于 AI agent 与其访问的资源之间：MCP 防火墙按 YAML+CEL 策略允许、拒绝或暂扣工具调用；模型网关提供预算与按模型/agent/会话/API key 的用量归因；每个会话生成统一运行时间线。软件工厂部分在 GitHub/GitLab/Jira 等事件触发时于容器或私有 runner 运行 agent，附带 21 个预设流程（PR 审查、工单分诊、CI 修复等），支持从控制台、手机、手表介入运行中的 agent。开源版无用户间角色与访问控制，该能力在企业版/云版。
+Preloop 是一个可自托管的服务，位于 AI agent 与其工具/模型之间：MCP 防火墙允许、拒绝或挂起工具调用以供人工审批；AI 模型网关按模型、agent、会话、API key 归集支出并施加预算；策略以 YAML + CEL 声明；每个会话有一条运行时时间线。另有软件工厂：GitHub/GitLab/Jira/CI 事件触发托管容器或自有 runner 上的 agent 运行，产出可评审的 PR。面向平台/安全团队与运行编码 agent 的工程团队，多用户协作，但 OSS 版没有用户间角色与访问控制（在 Cloud/Enterprise 版）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- MCP 防火墙：允许/拒绝/要求人工审批每个工具调用（YAML + CEL 策略）
-- AI 模型网关：预算、允许模型清单、token 计量与用量归因
-- 软件工厂：事件触发的 agent 流程，21 个预设，产出可审查的 pull request
-- 人工审批渠道覆盖移动端、手表、Slack、Teams、邮件、webhook
+- MCP 防火墙：对工具调用允许/拒绝/要求人工审批，YAML+CEL 策略
+- AI 模型网关：OpenAI/Anthropic/Gemini 兼容，预算与按维度归因
+- 事件驱动的 agent 流：21 个预设（PR 评审、issue 实现与分诊、CI 修复等）
+- 移动端/手表/Slack 等渠道的人工审批与会话实时接管
 
 ## 适用场景
 
-- 平台/安全团队在生产系统接入前治理 agent 的工具调用
-- 工程团队追踪编码 agent 的成本并保留审计轨迹
-- 把工单和事件转化为有边界、可审查的 agent 任务
-- 为 CRA/AI Act 类审查收集证据包
+- 编码 agent 上生产前统一管控工具调用与成本
+- 把工单和事件转成有预算边界、可评审的 agent 任务
+- 为 CRA/AI Act 类合规评审收集证据包
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L11: **The open-source AI agent control plane and software factory.**
 > L17: - **Control plane.** An MCP firewall that allows, denies or holds any tool call for human approval; an AI model gat
+> L28: MCP clients connect to `/mcp`. See the tested MCP protocol matrix for modern discovery, legacy initialization, and 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5e69e34b3c2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `94c7814bc0fe` · [字段定义](../../DATASET.md)*

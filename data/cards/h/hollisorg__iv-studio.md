@@ -2,9 +2,9 @@
 
 ⭐ 174 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
 
-**在本地 PC 上用 AI 生成短片的桌面工作室，支持循环角色与剪辑**
+**本地运行的 AI 短片制作桌面应用：角色一致、镜头生成与剪辑**
 
-Infinite Variance 出品的免费桌面应用（Electron），用于在个人电脑上制作短片：为循环角色设定面孔与声音，写镜头、预览、全尺寸渲染，生成图片、歌曲与台词，并在内置编辑器中剪辑导出。渲染由用户自己的 ComfyUI 驱动，也可切换到 RunPod/Modal 云 GPU 或 Comfy Cloud。内置 247 个 MCP 工具，Claude Code、Codex 或 Hermes 可通过聊天控制应用操作；本地语音识别用 Whisper。首次 H3 渲染前需同意携带 MiniMax 使用限制的条款。
+Infinite Variance 出品的桌面应用（Electron），在个人 PC 上制作短片：为反复出现的角色设定脸与声音，生成镜头、图片、歌曲与台词，并在内置编辑器中剪辑导出。生成通过用户自己的 ComfyUI 或 RunPod/Modal/Comfy Cloud 渲染；1.2 起可接入 Comfy 账户、Higgsfield、fal.ai、OpenRouter 等付费服务。内置 Claude Code/Codex/Hermes 聊天代理与 MCP 工具，本地 Whisper 做语音输入与字幕。需同意 MiniMax H3 使用限制条款。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@ Infinite Variance 出品的免费桌面应用（Electron），用于在个人电
 
 ## 能力要点
 
-- 循环角色系统：给角色设定面孔与声音后跨镜头复用
-- 聊天集成 Claude Code/Codex/Hermes 与本地 Ollama 模型，247 个 MCP 工具
-- 内置 Whisper 语音识别、Stable Audio 3 音效与多模型 LoRA 管理
-- 支持本地 ComfyUI、RunPod/Modal 云 GPU 与 Comfy Cloud 多种渲染后端
+- 提供 Windows/Mac(Apple Silicon/Intel)/Linux(AppImage) 桌面安装包
+- 247 个 MCP 工具，可由 Claude Code、Codex、Hermes 驱动；支持本地 Ollama 聊天代理
+- 本地 Whisper 语音输入与字幕生成，本地语音识别不出机
+- 镜头可渲染在自有 RunPod/Modal/Comfy Cloud 账户，按秒计费
 
 ## 适用场景
 
-- 在自己的电脑上制作带固定演员的 AI 短片
-- 用 Claude Code 等编码 agent 通过对话驱动镜头生成与剪辑
-- 没有强显卡时按秒计费地在云 GPU 上渲染镜头
+- 在自己的电脑上制作带反复出现角色的 AI 短片
+- 从剧本、分镜到成片由导演代理逐步执导生成
+- 给商业片配品牌素材、字幕与配乐
+- 让 Claude Code 等代理通过 MCP 代为渲染和剪辑
 
 ## 场景标签
 
-`视频生成` `图像生成` `语音合成` `编码 Agent` · 领域:编码与开发
+`视频生成` `图像生成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L19: A free Infinite Variance desktop app for making short films with
 > L22: pictures, songs and spoken lines, cut it all together and export. IV Studio drives your own
-> L68: - **Local AI.** Pick Local AI and the chat runs on a model in your own Ollama, free and on your
+> L48: **IV Studio 1.1** brings your own Claude Code or Codex into the app as a chat that can make, edit and fix things
+> L118: - **Chat.** The **Chat** button in the title bar opens a conversation with your own Claude Code, Codex or Hermes, 
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `22571f75b017` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fc6824656426` · [字段定义](../../DATASET.md)*

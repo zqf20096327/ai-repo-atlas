@@ -1,1 +1,80 @@
-{"fn": "wzdnzd/harvester", "sha": "de5726454601", "source": "readme", "identity": {"one_liner": "面向 GitHub 与网络空间数据源的通用采集框架，以 AI 服务密钥发现为例", "review": "分层架构的通用数据采集框架：CLI 入口 + YAML 配置，以插件化流水线（Search/Gather/Check/Inspect 四阶段）从 GitHub API 与网页抓取信息，内置正则解析、查询枚举优化、令牌桶限速、凭证轮换、NDJSON 分片存储与快照恢复。当前实现聚焦 AI 服务商密钥的发现与有效性验证，FOFA、Shodan 等数据源处于规划状态。面向安全研究与数据采集场景的开发者，需 Python 3.10+，从源码安装运行。", "highlights": ["四阶段流水线：搜索、抓取、密钥验证、能力探测", "基于正则解析与数学枚举策略的查询优化引擎", "令牌桶限速、凭证轮换与 API key 脱敏日志", "NDJSON 分片、快照备份与任务恢复机制"], "use_cases": ["扫描 GitHub 上暴露的 AI 服务密钥并验证其有效性", "为新的网络空间测绘数据源开发插件接入采集流水线", "大规模抓取并结构化存储 GitHub 代码与接口信息"]}, "filters": {"ai_role": "ai-enhanced", "license_risk": "none", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["数据采集", "密钥发现", "GitHub爬取", "安全审计"], "domain": "数据采集/安全", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["README 提供中文文档入口", "支持百度文心一言、智谱AI"]}, "trust": {"confidence": "low", "evidence": ["L5: A universal, adaptive data acquisition framework designed for comprehensive information acquisition from multiple source", "L185: ### 🔍 Current Implementation (AI Service Discovery)"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "wzdnzd/harvester",
+ "sha": "de5726454601",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向 GitHub 与网络空间数据源的通用采集框架，以 AI 服务密钥发现为例",
+  "review": "分层架构的通用数据采集框架：CLI 入口 + YAML 配置，以插件化流水线（Search/Gather/Check/Inspect 四阶段）从 GitHub API 与网页抓取信息，内置正则解析、查询枚举优化、令牌桶限速、凭证轮换、NDJSON 分片存储与快照恢复。当前实现聚焦 AI 服务商密钥的发现与有效性验证，FOFA、Shodan 等数据源处于规划状态。面向安全研究与数据采集场景的开发者，需 Python 3.10+，从源码安装运行。",
+  "highlights": [
+   "四阶段流水线：搜索、抓取、密钥验证、能力探测",
+   "基于正则解析与数学枚举策略的查询优化引擎",
+   "令牌桶限速、凭证轮换与 API key 脱敏日志",
+   "NDJSON 分片、快照备份与任务恢复机制"
+  ],
+  "use_cases": [
+   "扫描 GitHub 上暴露的 AI 服务密钥并验证其有效性",
+   "为新的网络空间测绘数据源开发插件接入采集流水线",
+   "大规模抓取并结构化存储 GitHub 代码与接口信息"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-enhanced",
+  "license_risk": "none",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "数据采集",
+   "密钥发现",
+   "GitHub爬取",
+   "安全审计"
+  ],
+  "domain": "效率与自动化",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "web-scraping",
+   "cybersecurity"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "README 提供中文文档入口",
+   "支持百度文心一言、智谱AI"
+  ]
+ },
+ "trust": {
+  "confidence": "low",
+  "evidence": [
+   "L5: A universal, adaptive data acquisition framework designed for comprehensive information acquisition from multiple source",
+   "L185: ### 🔍 Current Implementation (AI Service Discovery)"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

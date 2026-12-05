@@ -1,10 +1,10 @@
 # SapienXai/AgentOS
 
-⭐ 143 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 组织维护
+⭐ 143 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SapienXai/AgentOS) · [官网](https://agentos.sapienx.app/) · 个人维护
 
-**OpenClaw 的代理运行控制平面：集中管理 AI 数字员工团队**
+**OpenClaw 的数字员工控制台：集中管理 agent、任务与审批**
 
-AgentOS 是一个开源的操作层，构建于 OpenClaw 代理运行时之上，面向需要同时运行多个 AI 代理的人员。功能包括创建工作区与数字员工、分配即时/定时/周期性任务、查看执行记录与 token 用量、连接 Telegram/Discord/Slack 等渠道，以及通过审批与诊断机制保持人工监督。自身不替代 OpenClaw，仅读取其 Gateway 状态并转发操作；浏览器账户等功能处于 MVP 阶段，部分账户访问规则被有意阻断。提供 CLI、桌面安装包与 Railway 部署路径。
+AgentOS 是构建在 OpenClaw 运行时之上的开源操作层，以 Next.js/React/TypeScript 应用形式提供。用户可创建工作区与数字 worker，为其配置身份、上下文、记忆、策略、工具与模型访问；以即时、定时、周期或一次性方式分派任务；检视运行活动、transcript、输出、token 用量与生成文件；通过审批机制保持人对敏感操作的控制。OpenClaw 负责 Gateway、agent 运行时与执行原语，AgentOS 不替代 OpenClaw，只提供其上的人类操作界面与诊断控制。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ AgentOS 是一个开源的操作层，构建于 OpenClaw 代理运行时之上�
 
 ## 能力要点
 
-- 基于 Next.js/React/TypeScript 的操作界面，读取 OpenClaw Gateway 实时状态
-- 支持即时、cron 定时、间隔与未来一次性任务分发
-- 通过 ClawHub 提供 OpenClaw 插件，暴露 agentos status/doctor 命令
--  Railway 模板自动配置双持久卷与私有浏览器 worker 服务
+- 集中管理多个 OpenClaw agent 的工作区、任务与运行状态
+- worker 构建器可配置身份、模型、心跳、文件访问与网络策略
+- 任务支持即时、cron 定时、间隔与未来一次性执行
+- 提供 CLI（npm/shell 安装器）、OpenClaw 插件与 Railway 部署模板
 
 ## 适用场景
 
-- 集中管理多个 OpenClaw 代理的工作区、任务与模型访问
-- 定时调度代理执行周期性工作并查看运行历史
-- 对敏感操作保留人工审批与诊断能力
+- 把多个 AI agent 组成团队并按项目工作区组织协作
+- 需要审批与审计机制管控 agent 的敏感操作
+- 检视 agent 任务的运行记录、token 消耗与产出文件
+- 通过 Railway 一键部署含浏览器 worker 的 agent 运行环境
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `37db81440e93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6fb8d6031564` · [字段定义](../../DATASET.md)*

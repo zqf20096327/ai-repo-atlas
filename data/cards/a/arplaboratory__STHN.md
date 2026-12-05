@@ -2,9 +2,9 @@
 
 ⭐ 88 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arplaboratory/STHN) · [官网](https://xjh19971.github.io/STHN/) · 组织维护
 
-**无人机热成像对齐卫星图像的单应估计地理定位方法（RA-L 2024）**
+**无人机热红外与卫星影像单应性估计的研究实现库**
 
-RA-L 2024 论文 STHN 的官方代码库。提出基于深度单应估计的无人机热成像地理定位方法：通过单阶段或两阶段模型估计 UAV 热图像与卫星图像间的单应变换矩阵，实现定位；特征提取器由多层 CNN 残差块与组归一化构成，迭代更新模块求解变换，DLT 用于由四对对应点解 3x3 单应矩阵（采用 kornia 实现）。以 conda 环境提供，含推理 demo（自动从 Hugging Face 下载模型）、训练/评估脚本（面向 slurm sbatch）与 122 GB 扩展数据集。面向科研复现与遥感/无人机定位研究。
+RA-L 2024 论文 STHN 的官方代码库，提供深度单应性估计模型的推理、训练与评估流程，用于无人机热红外图像与卫星影像的地理定位对齐。支持单阶段与两阶段两种模型，演示脚本自动从 Hugging Face 下载模型；附带基于 Boson-nighttime 扩展的 122 GB 数据集（含 TGM 生成的热成像数据），训练脚本面向 slurm 系统（sbatch）。conda 环境通过 env.yml 创建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ RA-L 2024 论文 STHN 的官方代码库。提出基于深度单应估计的无�
 
 ## 能力要点
 
-- 单阶段/两阶段深度单应估计，实现 UAV 热图像与卫星图像对齐定位
-- STHN_demo.py 一键推理，自动从 Hugging Face 下载模型
-- 提供扩展 Boson-nighttime 数据集（122 GB，含 TGM 生成的热图像）
-- 面向 slurm 的训练/评估脚本，含 coarse 对齐与 refinement 两阶段训练流程
+- 提供单阶段与两阶段模型的推理 demo，自动从 Hugging Face 下载模型
+- 扩展 STGL Boson-nighttime 数据集并附带 TGM 生成的热成像数据（122 GB）
+- 支持 W_S=512 与 W_S=1536 两种分辨率的粗对齐与精化训练
+- 基于 kornia 实现的 DLT 求解 3x3 单应性矩阵
 
 ## 适用场景
 
-- 复现 RA-L 2024 论文的 UAV 热成像地理定位实验
-- 在扩展数据集上训练/评估热-卫星图像单应估计模型
-- 与 anyloc、STGL 等图像匹配基线做对比实验
+- 无人机热红外影像与卫星图像的地理定位对齐研究
+- 复现或对比热成像单应性估计方法
+- 基于该数据集训练评估图像匹配基线模型
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ RA-L 2024 论文 STHN 的官方代码库。提出基于深度单应估计的无�
 
 ## 证据(README 行号)
 
-> L1: # STHN: Deep Homography Estimation for UAV Thermal Geo-localization with Satellite Imagery
 > L8: This is the official repository for STHN: Deep Homography Estimation for UAV Thermal Geo-localization with Satellite
 > L29: To quickly get started with STHN, we provide a `STHN_demo.py` script. This demo automatically downloads the model f
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `550cdd404961` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `542a7927facd` · [字段定义](../../DATASET.md)*

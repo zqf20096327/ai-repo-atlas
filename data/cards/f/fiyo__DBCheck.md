@@ -2,9 +2,9 @@
 
 ⭐ 187 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/fiyo/DBCheck) · [官网](https://raccoonx.cn) · 个人维护 · 中文 README
 
-**面向 DBA 与运维团队的数据库巡检与运维平台，含 AI 辅助诊断**
+**DBA 与运维团队的数据库巡检与运维平台**
 
-RaccoonX（原名 DBCheck）是开源、跨平台的数据库巡检与运维平台，支持 22 种数据库和 839 条巡检规则，覆盖慢查询分析、锁诊断、索引健康、配置基线、实时监控、定时任务与 Word 巡检报告等。AI 部分包括：本地 Ollama 或兼容云 API 的辅助分析、巡检自然语言对话、RAG 知识库，以及暴露 12 个工具的 MCP Server。提供 Docker、Linux 二进制与源码三种部署方式，支持 amd64/arm64 与麒麟等国产服务器环境，采用 Apache 2.0 许可。
+面向 DBA、数据库工程师、DevOps 与基础设施团队的跨平台数据库巡检与运维平台（前身为 DBCheck）。核心机制为配置驱动的巡检引擎：连接数据库采集元数据、配置、性能、资源与安全信息，按 839 条规则评估并生成 Word 巡检报告。支持 22 种数据库与数据系统，提供数据源管理、慢查询与锁诊断、索引健康、配置基线、定时巡检、MCP Server、工作流编排及信创合规评分。AI 部分包括基于本地 Ollama 或云 API 的辅助诊断、巡检对话与 RAG 知识库。提供 Docker 镜像、Linux 二进制与源码三种运行方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ RaccoonX（原名 DBCheck）是开源、跨平台的数据库巡检与运维平�
 
 ## 能力要点
 
-- 支持 22 种数据库类型与 839 条巡检规则，自动生成 Word 巡检报告
-- AI 诊断支持本地 Ollama 或兼容云 API，含 RAG 知识库与巡检对话
-- MCP Server 暴露 12 个工具（9 只读 + 3 写操作需审批）供 Claude、Cursor 等 MCP 客户端调用
-- 多架构镜像与 Linux 二进制支持麒麟/ARM64 国产服务器部署
+- 支持 22 种数据库类型与 839 条巡检规则，自动生成 Word 报告
+- AI 诊断支持本地 Ollama 或兼容云 API，含 RAG 运维知识库
+- MCP Server 暴露 12 个工具（9 只读 + 3 审批写）供 Claude、Cursor 等客户端调用
+- 多架构 Docker 镜像（amd64/arm64）支持麒麟 ARM64 服务器部署
 
 ## 适用场景
 
-- 对生产环境的多种数据库执行批量巡检并生成报告
-- 用 AI 辅助分析慢 SQL 与锁等待问题
-- 通过 MCP 客户端以自然语言查询巡检系统
-- 在麒麟/ARM64 国产服务器上部署数据库运维平台
+- 对生产环境的多种数据库定期自动巡检并生成报告
+- 通过慢查询、锁与索引分析定位数据库性能问题
+- 上传运维文档构建 RAG 知识库辅助 AI 诊断
+- 信创环境下的国产数据库合规评分与替代清单管理
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ RaccoonX（原名 DBCheck）是开源、跨平台的数据库巡检与运维平�
 
 > L7: > **RaccoonX** is an open-source, cross-platform database inspection and operations platform designed for DBAs, data
 > L115: |🤖 AI Diagnostics|Local Ollama or compatible cloud APIs for AI-assisted analysis|
-> L122: |📚 RAG Knowledge Base|Upload operational documentation for AI-assisted diagnosis|
+> L130: |🛡️ Xinchuang Compliance|Compliance scoring by DB type with replacement checklist and mapping|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `5e66be88ff65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b4ef3e61b431` · [字段定义](../../DATASET.md)*

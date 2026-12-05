@@ -1,10 +1,10 @@
 # Manimaran-tech/bridge
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
+⭐ 98 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护
 
-**把本地代码目录通过 MCP 隧道安全接入网页版 AI 编码客户端的工具**
+**把本地代码目录安全接入网页版 AI 客户端的 MCP 工具**
 
-一个 Node.js CLI 守护进程：在本地为选定的项目文件夹启动 MCP 服务器，自动创建 Cloudflare HTTPS 隧道并生成带 Bearer token 的端点，供 Claude Web、ChatGPT、Gemini、DeepSeek 等网页 AI 客户端粘贴使用，使其获得对本地项目的读写、编辑、shell 执行、git 操作等工具。提供目录白名单（jail）、审批模式、撤销与回收站、SSE 流式长调用、终端仪表盘与 diff 审查面板；可选 Docker 沙箱将 shell 执行隔离在容器内。需要 Node.js >=18。
+以 Node.js CLI 形式运行：启动后选定本地项目文件夹，自动创建 Cloudflare HTTPS 隧道并附带令牌认证，生成一个可粘贴到 Claude Web、ChatGPT、Gemini、DeepSeek 等 AI 客户端的 MCP 端点，让模型对本地项目执行文件读写、编辑、检索、shell 命令与 git 操作。安全机制包括目录监禁、Bearer 令牌认证、审批模式、撤销快照与回收站，可选 Docker 沙箱隔离 shell 执行。需要 Node.js ≥18；隧道依赖 cloudflared。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自动创建 Cloudflare Anycast 隧道，复制带 token 的 MCP URL 到剪贴板
-- 目录 jail + Bearer token 认证 + 回收站/撤销快照等安全机制
-- 文件读写/编辑、shell、git、规划与文档抓取等 MCP 工具集
-- 可选 Docker Compose 沙箱（非 root、只读根文件系统、资源限额）
+- 自动创建带认证的 Cloudflare HTTPS 隧道，端点直接复制到剪贴板
+- 工具集覆盖文件读写/编辑/检索、shell 命令、git 操作、SSE 流式长调用
+- 审批模式、撤销快照与回收站目录、可选 Docker 沙箱（只读根文件系统、资源限额）
+- 支持 Cloudflare 命名隧道配置固定 MCP URL
 
 ## 适用场景
 
-- 让网页版 Claude/ChatGPT/Gemini 直接操作本地项目文件并跑测试
-- 不开端口、不复制粘贴代码地把云端 AI 接到本地开发环境
-- 用 Docker 沙箱隔离 AI 对本机 shell 的执行
+- 在网页版 AI 客户端里直接读写和修改本地项目代码
+- 不想开放端口或手动复制粘贴代码片段地让云端模型操作本地环境
+- 用 Docker 沙箱隔离 AI 的 shell 执行以保护宿主机
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Universal Local-to-Web AI Coding Harness**
 > L15:  Securely connect your local codebases and development environments to Claude Web, ChatGPT, Gemini, and DeepSeek in
-> L177: Cloud-based AI models cannot safely access files on your physical machine without open ports or copy-pasting code 
+> L122: Bridge automatically creates an Anycast HTTPS tunnel, attaches your auth token, and copies the authenticated endpo
+> L180: * **Native Tool Suite:** Files (`read_file`, `read_files`, `write_file`, `write_files`, `edit_file`, `str_replace_
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `43f8007b7dd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `53a282d64bb5` · [字段定义](../../DATASET.md)*

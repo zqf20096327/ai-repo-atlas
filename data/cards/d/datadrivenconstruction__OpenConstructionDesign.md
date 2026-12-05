@@ -2,9 +2,9 @@
 
 ⭐ 125 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
-**开源 CAD-BIM 编辑器：AI 生成建筑模型草稿，IFC 进出，MCP 可驱动**
+**开源 CAD-BIM 编辑器：AI 驱动建筑建模并支持 IFC 往返**
 
-Rust 编写的开源 CAD-BIM 编辑器，自带几何内核与文件读取器。用户通过内置聊天、MCP 或 JSON brief 描述建筑，编辑器生成墙体、房间、门窗、楼梯与机电管线的高亮预览，按下 Apply 前模型不变；模型与完整变更历史存于本地单个 SQLite 文件，IFC 可进可出。云模型自带 key（存于系统凭据存储），本地模型经 Ollama 运行，支持完全离线。提供 Windows/Linux/macOS 安装包、浏览器在线版、ddc CLI 与沙箱 Lua 脚本。注：项目文件格式与 API 仍可能在版本间变化。
+用 Rust 编写的 CAD-BIM 编辑器，自带几何内核，运行于 Windows/Linux/浏览器。用户通过内置 AI 对话、MCP 或 JSON brief 描述建筑，编辑器生成墙体、房间、门窗与机电设施的预览，按 Apply 后才写入模型；模型及变更历史存于本地 SQLite 文件，支持 IFC2X3/4/4.3 导入导出、Lua 脚本建模、DWG/DXF 读取、PDF/SVG 出图与碰撞检查。通过 ERP 链接（ddc gen/publish）与同团队的 OpenConstructionERP 同步工程量与估算。未按 Apply 前模型不变，项目格式与 API 仍可能在版本间变动。
 
 ## 筛选速览
 
@@ -13,35 +13,34 @@ Rust 编写的开源 CAD-BIM 编辑器，自带几何内核与文件读取器。
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- JSON brief/Lua 脚本一键生成整栋建筑，Apply 确认后写入，整体一个撤销步骤
-- IFC2X3/4/4.3 导入导出；读取 DWG/DXF；导出 glTF/STEP/STL/OBJ/3MF/BCF
-- OpenAI/Anthropic 风格接口与 MCP，本地模型走 Ollama，无绑定厂商
-- 与 OpenConstructionERP 联动：模型元素与工程量直通估算/4D/采购
+- AI 预览 + Apply 确认机制，生成结果不改模型
+- IFC2X3/4/4.3 全程导入导出，模型存于单一 SQLite 文件
+- JSON brief 一键生成整栋建筑，Lua 脚本参数化建模
+- MCP 接入，云端模型自带 key 或本地模型均可
 
 ## 适用场景
 
-- 建筑与机电设计人员在本地离线编辑器中生成和修改 BIM 模型
-- 用简短 brief 生成住宅、场馆、塔楼等方案预览再手工细化
-- 通过 MCP 让外部 AI 客户端驱动模型编辑
-- 基于模型出图、做碰撞检测与规则检查，并对接 ERP 更新估算
+- 用自然语言或 brief 生成住宅、场馆等建筑模型
+- 在浏览器里零安装试编辑 IFC 项目
+- 把模型工程量发布到 OpenConstructionERP 生成估算
+- 用 Lua 脚本批量生成穹顶、塔楼等参数化结构
 
 ## 场景标签
 
- · 领域:建筑工程/设计软件
+ · 领域:建筑工程/CAD-BIM
 
 ## 证据(README 行号)
 
 > L5:  A free, open-source CAD-BIM editor that your AI can drive.
-> L61: OpenConstructionDesign is a CAD-BIM editor written in Rust, with its own geometry kernel and file
-> L63: produces real walls, rooms, doors, stairs and building services as a highlighted preview, and
-> L263: The editor runs no AI service of its own and is not tied to a vendor. It speaks OpenAI-style chat
+> L62: OpenConstructionDesign is a CAD-BIM editor written in Rust, with its own geometry kernel and file
+> L63: readers. You describe a building in the built-in chat, over MCP or as a JSON brief; the editor
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4fcaf3dd11c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `96e92287a640` · [字段定义](../../DATASET.md)*

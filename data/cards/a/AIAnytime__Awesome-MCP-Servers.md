@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AIAnytime/Awesome-MCP-Servers) · [官网](https://mcp.aianytime.net) · 组织维护
 
-**MCP 服务器目录加 Python 参考实现的教学仓库**
+**MCP 服务器编目清单加可运行的 Python 参考实现**
 
-仓库包含两部分：一是按类别组织的社区 MCP 服务器目录，托管服务器每晚接收真实 MCP 握手检测，站点展示存活状态、是否需要认证、工具数量及其 token 上下文开销，并提供复制粘贴的安装命令与上下文预算计算器；二是多个可本地运行的 Python 参考实现（weather、pubmed、wiki、HTTP/SSE 模板、Streamlit host 等），供克隆、运行与复制学习。目录声明清单本身不是安全审查，提示用户自行阅读源码与权限。MIT 许可。
+该仓库包含两部分：一是分类的 MCP 服务器社区目录，托管站点每夜对收录服务器发送真实 MCP 握手，展示在线状态、鉴权要求、工具数量与工具定义占用的上下文 token，并提供上下文预算计算器和免账号服务器清单；二是教学仓库，提供 7 个可克隆运行的 Python 参考实现（天气、LinkedIn、PubMed、Wikipedia、SSE 模板等），其中含一个用本地 Ollama 模型做摘要的 Streamlit MCP host。面向要接入或编写 MCP 服务器的开发者。目录声明列表本身不做安全审查。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 托管服务器每晚 MCP 握手检测，输出存活状态与 uptime 历史
-- 展示每个服务器的工具列表、输入 schema 与上下文 token 开销
-- 提供上下文预算计算器与免账号零配置服务器清单
-- 7 个自包含的 Python 参考实现可本地运行
+- 每夜对托管服务器做真实 MCP 握手并记录在线状态与 uptime 历史
+- 展示每个服务器工具的名称、描述、输入 schema 及上下文 token 开销
+- 7 个自包含的 Python 参考实现，可本地运行与复制
+- 提供 context budget 计算器与 copy-paste 安装命令
 
 ## 适用场景
 
-- 为 MCP 客户端挑选当前可用的服务器并查看工具开销
-- 克隆示例工程学习编写 stdio 与 HTTP/SSE MCP 服务器
-- 接入前核验某个 MCP 服务器是否在线及需要何种认证
+- 接入 AI 助手前查看某个 MCP 服务器当前是否在线、需要什么鉴权
+- 评估一套 MCP 配置会占用多少上下文 token
+- 克隆最小示例学习如何编写自己的 MCP 服务器
+- 在 MCP 客户端内按关键词和状态搜索可用服务器
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `26f272b5ea8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `adbd589b8ac3` · [字段定义](../../DATASET.md)*

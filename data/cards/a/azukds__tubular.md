@@ -1,10 +1,10 @@
 # azukds/tubular
 
-⭐ 110 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 个人维护
+⭐ 110 · Python · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 组织维护
 
-**给 ML 开发者的表格数据特征工程与预处理库**
+**面向 polars/pandas 数据框的 ML 特征工程与预处理库**
 
-实现表格数据机器学习流程中常用预处理步骤的 Python 库，转换器兼容 scikit-learn Pipeline（fit/transform 接口）。基于 narwhals 编写，同一代码可运行于 pandas 或 polars 数据框；提供封顶、日期处理、缺失值填补、映射、类别编码、数值运算等转换器，并支持将转换器与管线以 JSON 格式保存与读取。正逐步支持 polars lazyframe。通过 PyPI 安装，文档托管于 readthedocs，示例位于各转换器 docstring。
+Python 库，为表格数据实现机器学习流程中常用的预处理步骤：封顶、日期处理、缺失值填充、映射、类别编码、数值运算等 36 个 transformer。每个 transformer 提供 fit/transform 方法，可嵌入 scikit-learn Pipeline；实现基于 narwhals，在 pandas 与 polars 数据框间通用，并支持将 transformer 与 pipeline 保存/读取为 json。正在推进 polars lazyframe 支持，README 中附有各 transformer 的兼容性进度表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 narwhals，同一转换器在 pandas 与 polars 间通用
-- 兼容 scikit-learn Pipelines 的 fit/transform 接口
-- 支持将转换器与管线保存/读取为 JSON 格式
-- 提供封顶、填补、日期提取、编码等约 30 种转换器
+- 36 个预处理 transformer 覆盖封顶/填充/编码/日期/数值运算等
+- 基于 narwhals 在 pandas 与 polars 间通用
+- transformer 兼容 scikit-learn Pipeline
+- 支持 transformer 与 pipeline 的 json 序列化存储
 
 ## 适用场景
 
-- 在机器学习流程中做表格数据的预处理与特征工程
-- 在 pandas 与 polars 之间保持同一套预处理代码
-- 以 JSON 格式保存和复用预处理管线
+- 为机器学习建模前的表格数据做特征工程流水线
+- 在 pandas 与 polars 之间复用同一套预处理代码
+- 把预处理 pipeline 以 json 格式持久化与加载
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2e4e75315889` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6f0c6243df6b` · [字段定义](../../DATASET.md)*

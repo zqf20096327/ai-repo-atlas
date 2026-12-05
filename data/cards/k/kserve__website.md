@@ -2,9 +2,9 @@
 
 ⭐ 113 · MDX · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kserve/website) · [官网](https://kserve.github.io/website/) · 组织维护
 
-**KServe 官方文档网站源码仓库（Docusaurus 构建）**
+**KServe 模型推理平台的用户文档站点源码仓库**
 
-存放 KServe 项目用户文档的源文件仓库，用 Docusaurus 构建文档网站。网站含各发布版本（0.3 起）的版本化文档、博客、社区资源链接及治理与贡献者指南。本地运行需 Node.js 18+ 与 npm，通过 npm install 与 npm run start 启动开发服务器。README 同时给出目录结构说明与文档贡献规范（相对链接、Docusaurus 格式等）。注意：本仓库是文档站源码，非 KServe 推理服务本体。
+该仓库存放 KServe 文档网站的源文件，网站基于 Docusaurus 构建，包含版本化文档（0.11 起各版本快照）、博客与社区资源链接。README 说明如何在本地用 Node.js 18+/npm 运行站点（npm install、npm run start），描述目录结构与版本快照维护方式（/versioned_docs/ 冻结快照、/docs/ 仅供 nightly 版），并给出文档贡献规范与问题反馈渠道。
 
 ## 筛选速览
 
@@ -20,23 +20,23 @@
 
 ## 能力要点
 
-- Docusaurus 构建的文档网站源码
-- 含 0.3 起各 KServe 版本的版本化文档
-- 本地开发服务器：npm install / npm run start
+- 基于 Docusaurus 构建的文档网站，支持本地运行（npm install / npm run start）
+- 维护自 0.11 起的版本化文档快照，早期版本冻结于归档站点
+- 文档版本编辑需分别修改 /versioned_docs/ 各版本副本与 /docs/
 
 ## 适用场景
 
-- 查阅 KServe 的版本化文档与代码示例
-- 为 KServe 文档提交修正或新增内容
-- 了解 KServe 社区治理与贡献流程
+- 查阅 KServe 各发布版本的文档与代码示例
+- 为 KServe 文档修复内容或贡献新页面
+- 在本地预览文档网站的构建效果
 
 ## 场景标签
 
- · 领域:机器学习基础设施/文档
+ · 领域:MLOps/模型推理平台文档
 
 ## 证据(README 行号)
 
-> L1: # KServe Documentation
+> L3: Welcome to the source file repository for our documentation on KServe website.
 > L7: The KServe documentation website is built using Docusaurus.
 
 ## 星数曲线
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `902dcdd76755` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c54f5fd4a3d2` · [字段定义](../../DATASET.md)*

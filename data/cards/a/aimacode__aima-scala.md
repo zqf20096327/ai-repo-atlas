@@ -2,9 +2,9 @@
 
 ⭐ 90 · Scala · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-scala) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**《人工智能：现代方法》书中算法的 Scala 教学实现**
+**AIMA 教材算法的 Scala 实现：为学习者复现书中算法**
 
-aimacode 系列的 Scala 分支，将 Russell 与 Norvig 教材（第 3/4 版）中的算法逐一实现并按书中图表编号索引，覆盖真空吸尘器智能体、各类搜索（广度/一致代价/迭代加深/递归最佳优先）、爬山法、模拟退火、遗传算法、And-Or 搜索、在线 DFS、LRTA*、Minimax 等。定位为配合 AI 课程教学或自学使用，以 sbt 构建与测试，附代码格式化与覆盖率报告流程。issues 列表跟踪尚未实现的算法。
+aimacode 组织下《人工智能：一种现代方法》一书的 Scala 实现库，按书中章节顺序以表格索引各算法及其对应代码与测试，覆盖搜索、博弈、约束满足、逻辑推理、规划、贝叶斯网络、时序模型、马尔可夫决策过程等部分。需 JDK 11 与 sbt，跨构建 JVM 与 Scala.js，通过 sbt test 运行测试，publishLocal 后可作为库被其他 sbt 项目引用，与 aima-pseudocode 仓库的伪代码相互链接。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@ aimacode 系列的 Scala 分支，将 Russell 与 Norvig 教材（第 3/4 版）
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按第 3/4 版图表编号索引已实现算法
-- 覆盖搜索、局部搜索、博弈搜索等多类算法
-- 提供 sbt 格式化与测试覆盖率报告命令
-- 关联 aima-python/java/csharp 等多语言姊妹项目
+- 按教材章节组织的算法索引表，每行对应代码与测试
+- 覆盖搜索、CSP、逻辑、规划、概率推理、MDP 等多章算法
+- 交叉构建 JVM 与 Scala.js，publishLocal 后可作依赖引用
+- 算法名链接到 aima-pseudocode 的伪代码
 
 ## 适用场景
 
-- 配合 AI 课程做算法练习与作业
-- 自学教材时对照 Scala 代码理解算法
-- 查看 issues 了解哪些图表算法待实现
+- 学习 AIMA 教材时对照 Scala 代码理解算法实现
+- 在 JVM 或 Scala.js 项目中引用书中算法实现
+- 通过 sbt 测试验证各算法行为
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:教育/人工智能算法
 
 ## 证据(README 行号)
 
-> L3: Scala code for the book *Artificial Intelligence: A Modern Approach*. You can use this in conjunction with a course 
-> L7: The figures are those of the 3rd edition, with the matching figure of the 4th edition; the issues list the algorithm
+> L3: Scala code for the book *Artificial Intelligence: A Modern Approach*.
+> L20: The table has one row per algorithm, in the order of the book, and the same rows in all the aimacode repositories. 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `41f46c7e25fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `467c608ebbe2` · [字段定义](../../DATASET.md)*

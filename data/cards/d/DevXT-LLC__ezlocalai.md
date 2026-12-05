@@ -2,9 +2,9 @@
 
 ⭐ 100 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
 
-**面向本地部署的 C++ AI 推理服务器，提供 OpenAI 兼容 API**
+**本地 AI 推理服务器，提供 OpenAI 兼容 API**
 
-ezlocalai 的 C++ 实现版本：一个本地 AI 推理服务器，通过 OpenAI 兼容的 HTTP API 提供对话与视觉、 embeddings、语音识别、语音合成、图像/音乐/视频生成及唤醒词训练能力。LLM 推理默认经 llama-server（llama.cpp）本地执行，并与独立的 Rust WorkerRouter 服务协同做集群路由与请求队列。提供 CPU 与 CUDA 两种 Docker Compose 部署路径，带 parity_report 工具对照 Python 参考实现跟踪功能覆盖情况与剩余缺口。
+以 OpenAI 兼容 HTTP API 暴露的本地 AI 推理服务器，本仓库是其 C++17 实现，替换原 Python worker 并接入 Rust WorkerRouter 做机群路由。通过原生 llama.cpp 提供本地 LLM 与嵌入推理，覆盖 chat/vision、嵌入、语音转文字、文字转语音、图像、音乐、视频生成及唤醒词训练。需从源码用 CMake 编译，Docker 提供 CPU 与 CUDA 两种 compose 部署；CPU 基线要求 AVX2/FMA/F16C，ROCm、多 GPU、Jetson 等硬件验证仍在进行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ezlocalai 的 C++ 实现版本：一个本地 AI 推理服务器，通过 OpenAI
 
 ## 能力要点
 
-- OpenAI 兼容端点覆盖 chat/vision、embeddings、STT、TTS、图像/音乐/视频生成与唤醒词训练
-- 默认通过 llama-server 本地运行 LLM 推理，支持 pin 上游 llama.cpp 分支构建
-- CPU 与 CUDA 两套 Docker Compose 部署，CPU 基线要求 AVX2/FMA/F16C
-- parity_report 工具对照 Python 参考实现检查覆盖并可在有缺口时使构建失败
+- OpenAI 兼容 API 覆盖 chat/vision、嵌入、STT、TTS、图像、音乐、视频生成
+- 通过原生 llama.cpp 运行本地 LLM 与嵌入推理
+- C++17 实现，含 C ABI、请求队列与 Rust WorkerRouter 机群路由注册
+- Docker Compose 提供 CPU 与 CUDA 两种部署路径
 
 ## 适用场景
 
-- 在内网或本机搭建 OpenAI 兼容的本地推理服务
-- 需要语音、图像、视频等多种生成能力的本地一体化部署
-- 参与 C++ 重写版与 Python 参考实现的功能对齐与验收测试
+- 在本地或内网部署 OpenAI 风格端点的推理服务
+- 需要本地语音、图像、视频生成能力的自托管场景
+- 多 worker 机群下的模型推理路由部署
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `语音合成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: ezlocalai is a local AI inference server with an OpenAI-compatible HTTP API:
+> L6: LLM and embedding inference through native llama.cpp. It replaces the Python
 > L130: - A pluggable `InferenceBackend` interface. The native executable defaults to llama.cpp through `llama-server` for
-> L8: WorkerRouter for fleet routing.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8cdf0d66b6c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4fc726e16972` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 117 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AkashPriyadarshii/jev-curate) · [官网](https://jev-curate.vercel.app) · 个人维护
 
-**用 Jev 模型按 rubric 过滤打分 Parquet/JSONL 训练数据集**
+**面向 LLM 训练数据筛选的 Parquet/JSONL 数据集过滤 CLI**
 
-Rust/Python 双语言 CLI 与库，流式读取 Parquet/JSONL 大数据集，逐行调用 TypeSafe 的 Jev 模型（jev-latest）做 rubric 判定，输出 clean/rejected/errors 三类文件；内置 reasoning-math、anti-sycophancy、code-correctness 预设与自定义 YAML rubric。核心机制是每行单次请求完成全部 rubric 问题（speculative fan-out）、主机侧 secret_scan 与坏行预过滤、令牌桶限速与 --resume 断点续跑。不重写内容、无本地嵌入/向量库。模型判定走 api.typesafe.ai 远程 API，需 API key；--dry-run 可零 API 调用运行。
+以 Rust 流式核心加 Python 绑定实现的数据集筛选工具：逐行读取 Parquet/JSONL，先在本地做 secret_scan 与畸形行预筛（--dry-run 零 API 调用），再调用 TypeSafe Jev 模型按 YAML rubric 打分（Noul 概率、Score 0–4、Choice），单请求并发评估全部问题（speculative fan-out）。输出 clean/rejected/errors/audit/manifest 五类文件，支持 --resume、Parquet schema 保留与限流。评估依赖 api.typesafe.ai 的付费模型端点，本地不含向量库或推理运行时。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Rust/Python 双语言 CLI 与库，流式读取 Parquet/JSONL 大数据集，逐
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每行单 HTTP 请求并发评估全部 rubric 问题（fan-out），输出 Noul/Score/Choice 判定
-- 三个预建 YAML rubric 预设，支持自定义 rubric.yaml
-- 有界流式通道 + --resume，支持断点续跑与 --format parquet 保留 Arrow schema
-- 主机侧 secret_scan 与 sanity 预过滤，--dry-run 零 API 调用
+- 单轮 speculative fan-out：一行的全部 rubric 问题在一个 HTTP 请求内并发评估
+- 本地 secret_scan 与 sanity 预筛，--dry-run 零 API 调用
+- 五路输出：clean/rejected/errors/audit/manifest，fail-closed 评估策略
+- 支持 YAML 自定义 rubric、--resume 断点续跑与 Arrow schema 保留
 
 ## 适用场景
 
-- 为微调/pretraining 清洗百万级 Parquet/JSONL 样本
-- 按数学推理深度或代码质量等 rubric 批量筛掉低质行
-- 先 dry-run 本地扫敏感信息与坏行再决定是否调 API
+- 微调前清洗合成数据集与预训练语料
+- 按数学推理/代码质量/反谄媚 rubric 过滤训练样本
+- 生成逐行评估审计日志与成本估算清单
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+ · 领域:LLM 数据工程/数据清洗
 
 ## 证据(README 行号)
 
 > L3: High-throughput synthetic & pretraining dataset sifter in Rust and Python, powered by TypeSafe AI's Jev model (`jev-
-> L67: - **Single-round-trip rubrics per row**: Evaluates all rubric questions concurrently in one HTTP request per row vi
-> L155: |Jev `Choice` / `Score` / `Noul` judgments|TypeSafe System One (`api.typesafe.ai`)|~$4.20 per 100M tokens ($0.042/
+> L65: - **Single-round-trip rubrics per row (speculative fan-out)**: Evaluates all rubric questions for a row concurrentl
+> L160: |Jev `Choice` / `Score` / `Noul` judgments|TypeSafe System One (`api.typesafe.ai`)|~$4.20 per 100M tokens ($0.042/
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3883cde40d10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `24ce829857a7` · [字段定义](../../DATASET.md)*

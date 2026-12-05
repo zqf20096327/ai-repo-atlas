@@ -33,7 +33,7 @@ Ratel 是自托管平台：agent 通过 OTLP/API 发送 traces、工具与技能
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/可观测性
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 

@@ -2,9 +2,9 @@
 
 ⭐ 156 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ubc-provenance/PIDSMaker) · [官网](https://ubc-provenance.github.io/PIDSMaker/) · 组织维护
 
-**用神经网络构建主机溯源与网络入侵检测系统的框架**
+**帮科研者用神经网络构建入侵检测系统的框架**
 
-PIDSMaker 提供单一代码库与七阶段流水线，可在 17 个数据集上运行 17 个基于深度学习的入侵检测系统（PIDS/NIDS），并通过 YAML 配置继承、CLI 参数与超参搜索定制出新变体；数据集从 Hugging Face 自动下载并以 DuckDB 就地读取，支持 W&B 监控与可复现设置。面向安全与机器学习研究者，配套文档、两篇论文与 NDSS 教程；README 提醒各系统对训练扰动敏感，评估前需调参。
+面向主机溯源数据（PIDS）与网络事件（NIDS）的深度学习入侵检测系统构建框架：单一代码库与流水线在 17 个系统与 17 个数据集上运行实验，各系统通过 YAML 配置文件描述并可继承改造为新变体。提供 CLI 运行、W&B 实验监控、后台并行、超参调优模式，以及交互式 3D 节点嵌入查看器；数据集经 pip 安装后自动从 Hugging Face 下载并以 DuckDB 就地读取，输出可复现（固定随机种子配置）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PIDSMaker 提供单一代码库与七阶段流水线，可在 17 个数据集上
 
 ## 能力要点
 
-- 单一代码库运行 17 个 SOTA 检测系统与 17 个数据集
-- YAML 配置继承 + CLI 参数定制新系统
-- 内置超参搜索与 W&B 实验监控
-- 交互式 3D 节点嵌入查看器
+- 单一流水线运行 17 个已发表系统（Velox、Kairos、ThreaTrace 等）
+- YAML 配置继承机制快速定制/新建检测系统变体
+- 17 个数据集自动从 Hugging Face 下载，含 Parquet 预处理格式
+- 超参网格调优与 --training.stable_optim 降低训练不稳定性
 
 ## 适用场景
 
-- 复现论文中的溯源/网络入侵检测系统实验结果
-- 在现有系统上修改组件快速构造新检测变体
-- 为检测模型做超参数网格搜索与调优
-- 可视化探索训练产出的节点嵌入空间
+- 复现论文中的溯源/网络入侵检测实验结果
+- 在现有 PIDS 基础上改组件做新系统研究
+- 在公开 APT 攻击数据集上训练并评估检测模型
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`科研工具` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L25: The first framework to build and experiment with deep learning intrusion detection systems, on **host provenance** 
 > L26: A single codebase and pipeline runs 17 state-of-the-art systems on 17 datasets of both families, and makes them eas
+> L34: pip install pidsmaker
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `3685085f1de7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `61347e3dc038` · [字段定义](../../DATASET.md)*

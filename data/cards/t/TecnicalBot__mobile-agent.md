@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/TecnicalBot/mobile-agent) · [官网](https://mobileagent.technicalbot.in/) · 个人维护
 
-**完全在手机上运行的 Android 开源 AI agent 应用**
+**在手机上本地运行的开源 AI agent 应用**
 
-面向移动设备的开源 AI agent，以 Android 应用分发，声明完全在本机运行、无需外部服务器。功能包括 MCP 支持、技能系统、持久记忆、多模态、语音转文字、手机内部存储的权限化访问与社区插件；可在无视频生成模型的情况下生成/编辑视频，并提供可完全离线运行的本机模型。桌面侧可通过 ACP harness 桥接 Antigravity 与 Claude，经局域网配对二维码连接。安装方式为从 GitHub Releases 下载 APK。
+面向 Android 设备的开源 AI agent 应用，完全在手机端运行、无需外部服务器。功能包括设备端离线模型、MCP 支持、技能系统、持久记忆、多模态输入、语音转文字、直接访问手机内部存储，以及生成不依赖外部视频模型的应用并安装到主屏幕。可通过 npx mabridge 桥接连接主机侧的多种 CLI harness（OpenCode、Claude、Gemini CLI 等），经 LAN 扫码配对或 Cloudflare 隧道远程接入。应用经 GitHub Releases 以 APK 分发，需授予 Android 权限。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 完全本机运行，无需外部服务器，支持离线本机模型
+- 完全端侧运行，无外部服务器，支持离线设备端模型
+- 通过 npx mabridge 桥接连通十余种主机侧 CLI harness，扫码一键配对
 - MCP 支持、技能系统与持久记忆
-- 语音转文字、多模态与手机内部存储权限化访问
-- 通过 ACP harness 桥接连接 Antigravity/Claude（LAN 配对二维码）
+- 直接访问手机内部存储，按 Android 权限控制访问
 
 ## 适用场景
 
-- 在手机上本地运行个人 AI 助手，数据不出设备
-- 离线环境下使用语音、多模态等 agent 功能
-- 将手机作为终端连接桌面侧 Antigravity/Claude harness
+- 在 Android 手机上运行本地 AI agent 助手
+- 将主机上的 Claude/Gemini CLI 等 harness 桥接到手机使用
+- 不联网环境下使用离线端侧模型完成任务
 
 ## 场景标签
 
-`AI 助手` `多模态` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1dd43bcee09d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `0da8e3d243f2` · [字段定义](../../DATASET.md)*

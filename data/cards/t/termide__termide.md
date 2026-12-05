@@ -2,9 +2,9 @@
 
 ⭐ 193 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护
 
-**面向开发者与服务器的终端一体化工作台，内置编码 Agent**
+**给开发者的终端一体化工作台：编辑器/文件/git/数据库/编码 Agent 合一**
 
-单一 Rust 静态二进制实现的终端工作台，集成 LSP 代码编辑器、双窗格文件管理器（SFTP/FTP/FTPS/SMB/NFSv3）、PTY 终端、git 面板、数据库查看器与编码 Agent。Agent 部分默认关闭，需用户自行配置模型端点（OpenAI/Anthropic 兼容接口或本地运行时），支持逐工具权限审批、检查点回退、计划模式、子代理、MCP 服务器与 `--prompt` 无头模式。无遥测，密码经加密保管库存储。
+单个 Rust 静态二进制实现的终端 TUI 工作台，整合带 LSP 的代码编辑器、双栏文件管理器（SFTP/FTP/FTPS/SMB/NFSv3）、PTY 终端、git 面板、数据库查看器（SQLite/PostgreSQL/MySQL）、Hex 编辑器、资源监控与 detached 会话保持。内含编码 Agent：可接任意 OpenAI/Anthropic 兼容端点，按工具调用授权、支持 plan 模式、子代理、MCP 服务器与 headless 脚本模式；未配置模型时 Agent 关闭，其余功能独立可用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 编码 Agent 支持任意 OpenAI/Anthropic 兼容端点与本地运行时（llama.cpp/Ollama/vLLM）
-- 支持 Claude Code/Codex/Gemini CLI 经 Agent Client Protocol 接入同一面板
-- 纯 Rust 静态二进制，无运行时依赖，可在 Alpine、distroless 容器与 Termux 运行
-- detached 实例使 SSH 断开后编辑器、shell 与任务保持运行
+- 编码 Agent 支持任意 OpenAI/Anthropic 兼容端点及本地 llama.cpp/Ollama/vLLM
+- 通过 ACP 在同一面板运行 Claude Code、Codex、Gemini CLI
+- 双栏文件管理器含 SFTP/FTP 等纯 Rust 远程文件系统与加密密码库
+- termide --detached 保持会话在 SSH 断开后存活；支持 headless CI 运行 Agent
 
 ## 适用场景
 
-- 在服务器上通过 SSH 使用一体化编辑器与文件管理器
-- 在终端内让模型代为修改代码并逐步审批
-- 在不可靠网络下保持远程开发工作区不中断
+- 在 SSH 服务器上获得编辑器/终端/文件传输/数据库查看合一的工作环境
+- 在终端里调用本地或托管模型让 Agent 修改代码
+- 用 headless 模式在脚本和 CI 中运行编码 Agent
+- 替代分散的 tmux/文件传输/git 工具组合做日常开发
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: An all-in-one terminal workspace for your workstation and your servers: code editor with LSP, dual-pane file manager
+> L74: ### Coding agent
 > L121: **Do I have to use the AI agent?** No. No provider or model is set by default, so the agent does nothing and sends
-> L76: - **Bring your own model** - Any OpenAI- or Anthropic-compatible endpoint: llama.cpp, Ollama, vLLM, omlx on your ma
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6a4f9b7b9d15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fc9bbbcd8a05` · [字段定义](../../DATASET.md)*

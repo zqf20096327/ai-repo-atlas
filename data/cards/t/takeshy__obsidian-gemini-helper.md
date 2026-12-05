@@ -2,9 +2,9 @@
 
 ⭐ 119 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
 
-**Obsidian 插件：提供 Gemini 驱动的聊天、工作流自动化与 RAG 搜索**
+**Obsidian 笔记用户的免费 AI 助手插件：聊天、工作流与 RAG 检索**
 
-面向 Obsidian 用户的免费开源 AI 助手插件，接入 Google Gemini API（免费或付费 key）。核心功能包括：流式 AI 聊天（支持文件附件、@ 引用笔记与 PDF、斜杠命令模板）、可视化节点编辑器构建的多步骤工作流（24 种节点类型）、跨 vault 的 RAG 检索、OKF 知识源加载，以及函数调用形式的 vault 操作（读/建/改/删/搜索笔记）。支持 Gemini Live 实时语音对话、聊天记录加密、AI 修改的 diff 追踪与文件夹访问限制，桌面与移动端均可用。
+面向 Obsidian 的开源 AI 插件，基于 Google Gemini API 提供三类核心功能：流式聊天（含语音输入与朗读、斜杠命令模板、@ 引用笔记与 PDF）、可视化节点编辑器构建的多步工作流（24 种节点类型、支持 MCP 工具）、以及跨 vault 的 RAG 检索。需要用户自备 Google Gemini API key（免费或付费，功能随 key 类型有差异，如图像生成仅付费 key 可用）。提供聊天记录加密、AI 文件夹访问限制、编辑历史 diff 回溯等机制，桌面与移动端可用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 聊天支持 @ 引用 vault 笔记与 PDF，模型按行/页范围读取以控制 token
-- 可视化 Workflow Builder 提供 24 种节点类型，并支持 MCP 工具
-- RAG 全库检索与 OKF 知识源按需文档加载
-- 14 种 vault 操作工具（读取/编辑/删除/搜索等）带确认对话框
+- 流式 AI 聊天：文件附件、斜杠命令模板、@ 引用笔记/PDF
+- 可视化工作流构建器：24 种节点类型，支持 MCP 工具与 UI 资源渲染
+- 基于 RAG 的 vault 智能检索与 OKF 开放知识格式文档加载
+- 聊天记录加密、AI 文件夹访问限制、AI 改动 diff 历史回溯
 
 ## 适用场景
 
-- 在笔记库内直接与 Gemini 对话并让它读写笔记
-- 批量整理、重写或生成 vault 中的 Markdown 笔记
-- 对个人知识库做语义搜索（RAG）
-- 用可视化节点编排多步骤自动化任务
+- 在 Obsidian 笔记中直接与 Gemini 对话并引用 vault 内笔记
+- 用节点编辑器把多步 AI 任务串成自动化工作流
+- 对整个知识库做语义检索（RAG）
+- 用 Gemini Live 进行语音对话并生成转录笔记
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` `语音 Agent` `知识库管理` · 领域:效率与自动化
+`工作流自动化` `AI 助手` `图像生成` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Free and open-source** AI assistant for Obsidian with **Chat**, **Workflow Automation**, and **RAG** powered by Go
 > L17: - **RAG** - Retrieval-Augmented Generation for intelligent search across your vault
-> L131: The AI can interact with your vault using these tools:
+> L15: - **Workflow Builder** - Automate multi-step tasks with visual node editor and 24 node types
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 low · 依据 README sha `ce21281b73e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `c818463c680d` · [字段定义](../../DATASET.md)*

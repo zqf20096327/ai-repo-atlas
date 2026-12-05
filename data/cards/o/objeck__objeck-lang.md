@@ -1,10 +1,10 @@
 # objeck/objeck-lang
 
-⭐ 167 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 组织维护
+⭐ 167 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
-**内置 Agent/MCP 工具与本地模型接入的编程语言及 JIT 运行时**
+**带内置 Agent/MCP 与本地模型支持的面向对象编程语言及 JIT 运行时**
 
-Objeck 是一门面向对象与函数式编程语言，配套 JIT 编译的虚拟机，支持 AMD64 与 ARM64。v2026.11.4 起内置 agent 工具链：函数可用 `@tool` 等注释声明为 MCP 工具，`obr --mcp` 直接提供 MCP 服务端与类型化客户端，`API.Agent` 提供带预算、取消与审批的工具调用循环，并通过 Ollama 运行本地模型（无需 API key），另有 ONNX、OpenCV、机器学习库与 LSP/DAP 开发工具。平台提供 .deb/.msi/.pkg/.tgz 安装包，Linux 依赖 glibc 2.28+，musl 发行版不受支持。
+一种面向对象与函数式编程语言，配备 JIT 编译的 VM，支持 AMD64 与 ARM64。v2026.11.4 引入 Agent 工具集：函数通过 `@tool` 等注解声明即成为 MCP 工具，`obr --mcp` 启动服务器，`API.Agent` 提供多后端工具调用循环，含预算、取消与审批机制；另内置 Ollama 本地模型接入、ONNX GPU 推理、梯度提升与时间序列库。通过 .deb/.pkg/.tgz 安装包分发，提供在线 Playground 与 LSP/DAP 开发工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Objeck 是一门面向对象与函数式编程语言，配套 JIT 编译的虚�
 
 ## 能力要点
 
-- `@tool`/`@prompt` 注释声明函数即 MCP 工具，编译器生成 JSON Schema
-- API.Agent 提供 provider-neutral 工具循环，支持预算、取消与审批
-- OllamaBackend 无需 API key 运行本地模型的 agent 循环
-- REPL、LSP（VSCode/Sublime/Kate）、DAP 调试器与在线 Playground
+- 函数经 @tool 注解声明即可作为 MCP 工具，含类型化客户端与 AgentScope 预算限制
+- OllamaBackend 支持本地模型运行 Agent 循环，无需 API key
+- 内置 ONNX GPU 推理、梯度提升、时间序列预测与计算机视觉库
+- REPL、VSCode/Sublime/Kate 的 LSP 插件与 DAP 调试器
 
 ## 适用场景
 
-- 把已有 Objeck 程序暴露为 MCP 服务端供 Claude Code 调用
-- 通过 Ollama 在本机无 key 运行 agent 与工具调用
-- 用内置库做计算机视觉、Web 服务与机器学习原型
+- 把现有 Objeck 函数暴露为 MCP 工具供 Claude 等 agent 调用
+- 在本地 Ollama 模型上运行带预算与取消机制的 agent 程序
+- 开发 AI/ML 原型、计算机视觉与 Web 服务程序
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Objeck 是一门面向对象与函数式编程语言，配套 JIT 编译的虚�
 
 ## 证据(README 行号)
 
-> L21: A function is a tool, a program is an MCP server, and an agent is a loop with limits. A doc comment with `@tool` is
-> L38: Serve it to Claude Code, Claude Desktop or any MCP client with `obr --mcp tool.obe`. Then call servers through type
+> L1: An agentic language and runtime
+> L43: - 🤖 **Agents built in**: `@tool`/`@resource`/`@prompt` declarations, `obr --mcp` servers, typed MCP clients, budget
 > L242:  * **A toolkit for AI agents** &mdash; `API.Agent` is a provider-neutral tool-use loop for Claude, OpenAI, Gemini 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f4f0ce5efb47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b10b5b8a416d` · [字段定义](../../DATASET.md)*

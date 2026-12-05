@@ -2,15 +2,15 @@
 
 ⭐ 103 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/getumbrel/murmur) · 组织维护
 
-**面向 Hermes Agent 的多端聊天界面，随处连接你的 AI 代理**
+**自托管 Hermes agents 的统一聊天界面客户端**
 
-Murmur 是开源代理 Hermes Agent 的前端应用：以 Buddy 角色形式管理多个代理，支持单聊、群聊、任务计划展示、语音通话、WhatsApp/Telegram 接入，并可连接 Notion、Linear 等外部应用。代理与记忆数据保留在用户的 Hermes 实例中，Murmur 仅做读写同步。提供 umbrelOS 应用、macOS/Windows/Linux 桌面安装包、Docker 部署和源码开发方式。要求 Hermes Agent 0.21.4 或更新版本，模型可接入 ChatGPT 计划、本地模型、Ollama 或各 API key。
+Murmur 是开源 agent Hermes Agent 的前端应用：将 Hermes 的 profiles 与 sessions 呈现为带彩色角色（Buddy）的聊天界面，支持单独或群聊多个 agent、流式回复、计划打勾、语音通话朗读、WhatsApp/Telegram/Matrix 收发消息，并可为每个 agent 连接 Notion、Linear 等外部应用。它内置 Hermes，也可发现网络中已有的 Hermes 实例；通过 Umbrel App Store、桌面安装包（macOS/Windows/Linux）或 Docker 运行，数据留在用户自有硬件上。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@ Murmur 是开源代理 Hermes Agent 的前端应用：以 Buddy 角色形式管�
 
 ## 能力要点
 
-- 同一代理与聊天记录在浏览器、桌面端与手机间同步
-- 内置 Hermes 0.23.4，或连接网络上已有的 Hermes 实例
-- 支持 WhatsApp/Telegram 短信接入与代理群聊
-- 敏感操作前以自然语言询问并等待用户允许
+- 多端同一体验：浏览器、macOS/Windows/Linux 桌面应用、手机主屏添加
+- 支持 WhatsApp、Telegram、Matrix 等渠道与 agent 文字交互
+- 每个 agent 可连接 Notion、Linear、Todoist、Figma、Canva 等应用
+- 敏感操作前以明文询问并等待 Allow/Don't allow 确认
 
 ## 适用场景
 
-- 在自己的硬件上运行并与多个个性化 AI 代理聊天
-- 通过手机 WhatsApp/Telegram 随时与家中代理对话
-- 让代理连接 Notion、Linear 等应用代为执行任务
-- 多个 Hermes 实例的代理集中在一个列表管理
+- 在手机和电脑上随时与自己的 Hermes agents 对话和派活
+- 把多个 agent 放进群聊协作完成一个计划
+- 通过 WhatsApp/Telegram 随时向 agent 发消息并远程审批操作
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Murmur 是开源代理 Hermes Agent 的前端应用：以 Buddy 角色形式管�
 
 ## 证据(README 行号)
 
-> L7:  Chat with your own AI agents, one at a time or all together.
 > L22: Murmur is the app for Hermes Agent, the open-source agent that runs on your own hardware, remembers what matters, u
-> L48: Sign in with your ChatGPT plan, or run a model right on your Umbrel: Murmur picks one that fits its memory and sets
+> L137: - **Murmur is the experience.** A mobile-first React app and a tiny Node server with no dependencies. The browser 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1e4122c2e762` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `db291c64ebe1` · [字段定义](../../DATASET.md)*

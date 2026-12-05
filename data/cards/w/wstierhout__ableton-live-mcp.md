@@ -2,9 +2,9 @@
 
 ⭐ 116 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wstierhout/ableton-live-mcp) · [官网](https://abletonmcp.com) · 个人维护
 
-**让 AI 助手通过 MCP 控制 Ableton Live 的本地服务器**
+**让 AI 助手通过 73 个 MCP 工具控制 Ableton Live**
 
-基于 Model Context Protocol 的本地服务器，向 Claude、Cursor、Codex 等 MCP 客户端提供 156 个类型化工具，用于在运行中的 Ableton Live 里建轨、编辑 MIDI、加载乐器效果器、混音和母带处理。机制：一个运行在 Live 内的 Remote Script 通过本地 socket（127.0.0.1:9877，无鉴权）暴露 Live API，服务器转为带参数校验和读写提示的工具；另有离线工具可读取与 diff 已保存的 .als/.adg/.adv 文件。需 Ableton Live 11/12、Python 3.10+、uv；部分工具会做破坏性编辑；Live API 不支持导出/冻结操作。
+一个 Model Context Protocol 服务器：在 Ableton Live 内运行 Remote Script 经本地 socket 暴露 Live API，并将其封装为带校验、逐工具文档与破坏性提示的 73 个类型化 MCP 工具，供 Claude、Cursor、Codex 等 MCP 客户端调用。功能覆盖传输/混音、MIDI 剪辑与音符编辑、设备与插件、编曲、节奏/和弦生成器、BS.1770-4 音频分析，以及在 Live 关闭时离线读取/对比 .als/.adg 文件。发布验证环境为 macOS + Live 12.4.16 + Python 3.10+；Windows 与 Live 11 兼容代码包含但未验证。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 156 个类型化工具，带参数校验、读写提示与 5 个工作流 prompt
-- Live 内 Remote Script 经本地 socket 暴露 Live API
-- 离线读取/diff/lint .als 项目与 .adg/.adv rack 文件
-- 内置鼓组样式、和弦进行、旋律与贝斯线等音乐生成器，支持 ABLETON_TOOLSETS 按组加载工具
+- 73 个合并类型化 MCP 工具，覆盖 11 个域组，可用 ABLETON_TOOLSETS 按需加载
+- 音频分析：BS.1770-4 LUFS、真峰值、频谱、立体声相位，支持 8 种格式本地解码
+- 离线工具可在 Live 关闭时读取、校验与 diff .als/.adg 工程文件
+- 提供 5 个工作流 prompt 与服务器指令，向模型传授调用约定
 
 ## 适用场景
 
-- 在 Claude/Cursor/Codex 中用自然语言指挥 Ableton Live 建轨、编 MIDI、混音
-- 不启动 Live 时检查、diff 已保存的 .als 工程
-- 本地分析音频文件的峰值/RMS 并扫描混音问题
+- 用自然语言让 AI 在 Ableton Live 中搭建、编辑、混音音轨
+- 让具备视觉能力的 agent 查看频谱图并分析混响、音高轮廓
+- 在 Live 关闭时离线检查和对比保存的 .als 工程文件
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L11: Control Ableton Live from an AI assistant. This is a Model Context Protocol (MCP)
 > L17: A Remote Script runs inside Live and exposes the Live API over a local socket. The
+> L18: MCP server turns that into typed, validated tools that an AI can call correctly,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ec44feae95e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cb7e91c52d74` · [字段定义](../../DATASET.md)*

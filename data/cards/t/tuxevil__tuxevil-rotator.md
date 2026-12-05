@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
-**面向非技术用户的多供应商多账号 LLM 本地代理网关**
+**多提供商多账号 AI 代理轮换网关：统一端点做配额路由**
 
-OpenAI 兼容的本地网关，将 Google Antigravity、Ollama Cloud、OpenAI Codex、OpenCode Zen 等免费额度供应商的多账号凭证统一到单一本地端点，提供多账号负载均衡、按模型配额路由、账号健康评分、Virtual Key 访问控制与成本审计。非技术用户可让 AI agent 依照 docs/agent-install-prompt.md 完成安装、登录、后台服务与接线。README 明确警告多账号轮换可能触发供应商条款执行、导致账号受限或封禁。
+以 OpenAI 兼容单端点形式提供的本地 LLM 网关：对 Google Antigravity、Ollama Cloud、OpenAI Codex、OpenCode Zen 等免费额度提供商做多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。提供 Web 仪表盘（Playground 测试、请求历史、用量分析）、install-agent 自动配置本地或 SSH 远程的 agent，并附 docs/agent-install-prompt.md 供非开发者让 AI agent 代为安装。README 明确警告使用该代理可能触发提供商 ToS 风险包括封号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 兼容的本地网关，将 Google Antigravity、Ollama Cloud、OpenAI Co
 
 ## 能力要点
 
-- 多账号负载均衡与按模型配额路由，单账号亦可使用
-- OpenAI/Anthropic Messages 兼容路由，支持 Gemini 图像输出与音频转录
-- Virtual Key 访问控制、请求历史与成本审计仪表盘
-- 提供 agent 自动安装提示文档与旧镜像迁移指南
+- 多账号轮换与按模型配额路由、健康评分、Virtual Keys 访问控制
+- OpenAI 兼容单端点，兼容 Chat/Responses/Anthropic Messages 三种请求格式
+- install-agent 可本地或经 SSH 自动配置 agent 接入
+- 仪表盘含 Playground 测试、请求历史、成本审计与遥测
 
 ## 适用场景
 
-- 聚合多个免费额度账号供本地编码 agent 调用
-- 按配额与账号健康自动切换模型与账号
-- 通过仪表盘审计 token 用量与成本
+- 把多个免费额度账号轮换接入我的 AI 编码 agent
+- 不想手动安装，让 Claude Code 或 Codex 按提示文件帮我部署
+- 集中审计各账号的 token 用量与成本
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `59b366af296f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `84fd664a896c` · [字段定义](../../DATASET.md)*

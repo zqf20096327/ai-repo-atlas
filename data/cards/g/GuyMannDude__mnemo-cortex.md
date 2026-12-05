@@ -2,9 +2,9 @@
 
 ⭐ 162 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
 
-**给 AI agent 提供持久化本地记忆的 MCP 服务器**
+**为 AI agent 提供本地持久记忆与跨 agent 共享的 MCP 服务器**
 
-以 MCP 服务器形式运行的本地优先记忆层：为 agent 提供跨会话持久记忆、语义检索、跨 agent 记忆共享、隔夜整合（dreaming）、带置信度阶梯的键值事实库与 USB 加密离线同步。通过 stdio MCP 接入 Claude Code/Claude Desktop 等客户端，ChatGPT 走带鉴权的 REST 网关接入。安装指引集中在 INSTALL.md，另提供 .mcpb 一键包与非交互式 robot-install 脚本。作者自述为个人开发者，靠捐助维持，无云端依赖。
+以 MCP 服务器形式为 AI agent 提供本地持久记忆：保存时自动分类为 Tier-1 提炼笔记与 Tier-2 会话日志两层，召回走语义搜索与结构化事实键值存储，并附带记忆账本防篡改校验、隔夜整理（dreaming）、USB 加密同步和 agent 间消息总线。支持 Claude Code/Desktop、ChatGPT（经 gate）及任何 stdio MCP 客户端。安装通过 robot-install.sh 非交互脚本或 .mcpb 包，SQLite FTS5 做文档索引。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 服务器形式，支持 stdio 传输的任意本地 MCP 客户端
-- 双层记忆分类：Smart Notes 与 Session Logs 分层召回
-- 键值事实库带三态置信度追踪与防篡改 Memory Ledger
-- USB 离线同步（可选 AES-256），无云端依赖
+- 双层记忆：Tier-1 分类提炼笔记优先召回，Tier-2 保留原始会话日志
+- 跨 agent 隔夜整理与 USB 加密同步（可选 AES-256）
+- 结构化事实键值存储，带三态置信度与亚毫秒精确查找
+- 记忆账本提供防篡改校验链
 
 ## 适用场景
 
-- 让 Claude Code 或本地 LLM 客户端跨会话记住上下文
-- 多 agent 之间共享记忆与消息（Disco-Bus）
-- 在不暴露服务器的条件下给 Custom GPT 接入自有记忆
+- 让多个 agent 在本机共享同一份持久记忆
+- 为本地 LLM（Ollama/llama.cpp 等）接入记忆能力
+- 在不暴露服务器到公网的前提下给 Custom GPT 加记忆
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 low · 依据 README sha `c40213c592be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d11f17d16bc4` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 112 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/calebevans/mulder) · 个人维护
 
-**自动化数字取证与应急响应调查的 Agent 管线**
+**本地 DFIR MCP 服务器：让 AI 调查磁盘镜像、内存与流量证据**
 
-Mulder 读取磁盘镜像、内存转储、PCAP 和事件日志等取证证据，运行五阶段自主调查（编目、提取、跨系统分析、对抗性替代叙事、报告），阶段间设置质量门。全部 140+ 工具调用经类型化 MCP 接口，禁用 shell 与内置工具；append-only 审计日志在 API 边界校验 evidence_refs，结构性阻止伪造证据引用的报告。输出含 MITRE ATT&CK 映射的 Markdown/HTML 报告、FTS5 案例数据库、STIX 2.1 IOC 导出。可通过 pipx/uv 安装或 Docker 运行，也可作为 MCP server 接入。README 展示了三款模型在 NIST CFReDS 案例上的评分结果，Apache-2.0 许可。
+面向数字取证与事件响应（DFIR）的 MCP 服务器：本地运行的取证工具可编目证据目录、从磁盘镜像/内存转储/网络抓包/事件日志提取记录、关联 Windows 登录与进程活动，每个案件带可搜索的 SQLite 数据库与工具调用审计日志。可作为 stdio MCP 服务器供客户端连接（Docker 或 uvx/PiP 原生安装），也可运行内置 agent 自主完成编目、提取、关联并输出 Markdown/HTML 报告，支持导出 IoC 与 ATT&CK Navigator 层。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Mulder 读取磁盘镜像、内存转储、PCAP 和事件日志等取证证据�
 
 ## 能力要点
 
-- 五阶段调查管线与对抗性『替代叙事』自审阶段
-- 全 MCP 类型化工具调用，禁用 shell 与网络访问，append-only 审计日志校验证据引用
-- 集成 35+ 开源取证工具（Volatility 3、Sleuthkit、EZ Tools、Zeek 等）
-- 支持多模型分配三个 pipeline 角色以做成本优化
+- MCP 服务器以 stdio 运行，兼容支持本地 stdio 服务器的客户端
+- 证据工具全部本地运行，案件数据含 SQLite 数据库与 JSONL 审计日志
+- agent 调查要求结论引用已记录的工具调用，输出 Markdown/HTML 报告
+- 支持导出 IoC 与 ATT&CK Navigator 层
 
 ## 适用场景
 
-- 对磁盘镜像、内存转储、PCAP 证据做自动化事件调查
-- 生成带 MITRE ATT&CK 映射与 IOC 导出的事件报告
-- 威胁狩猎中跨系统关联事件并识别覆盖缺口
-- 作为 MCP server 为 Claude Desktop 等提供取证工具
+- 用 MCP 客户端连接后交互式调查磁盘镜像或抓包证据
+- 对 Windows 事件日志与进程活动做关联分析
+- 给自主 agent 一份证据目录，产出带出处的调查报告
+- 调查结束后导出 IoC 与 ATT&CK 层用于威胁追踪
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Mulder 读取磁盘镜像、内存转储、PCAP 和事件日志等取证证据�
 
 ## 证据(README 行号)
 
-> L6: Mulder takes a directory of forensic evidence (disk images, memory dumps, PCAPs, event logs) and runs a five-phase a
-> L32: Each investigation runs through five phases with quality gates between them. Phases 2-4 use a plan-and-execute pipe
-> L46: **Anti-hallucination at the API boundary.** Every finding must cite `evidence_refs` that are real `tool_call_id` va
+> L10: mulder is an MCP server for examining disk images, memory dumps, packet captures, and event logs.
+> L14: ## Use as an MCP server
+> L58: The full distribution includes an agent that catalogs evidence, extracts records, correlates events across systems,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f34653ed2b49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `efda42143a46` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 161 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Epistates/turbovault) · 个人维护
 
-**给 AI agent 提供安全读写 Obsidian 笔记库的 MCP 服务器**
+**让 AI agent 安全读写 Obsidian 笔记库的 MCP 服务器与 Rust SDK**
 
-Rust 编写的 MCP 服务器加一组处理 Obsidian Flavored Markdown 的 crate，以单二进制形态运行，无运行时依赖。为 AI agent 提供笔记读写、全文搜索、链接图谱、相似度、frontmatter SQL、canvas/任务/周期笔记等 40 余个工具；写入走原子重命名加哈希前置条件或 Git 提交路径，服务前比对增量索引，破坏性操作在客户端支持时请求用户确认，并带审计日志与回滚。提供预编译二进制、cargo 安装与 Docker 镜像。
+TurboVault 以单个二进制形式提供 MCP 服务器与一组 Rust crates：AI agent 可通过注册的 vault 对 Obsidian 笔记执行读取、写入、编辑、移动等操作，写入走原子重命名加哈希前置条件的统一路径，Git 后端可逐次提交。服务前先比对增量索引，外部编辑可被感知。提供全文搜索、链接图分析、相似度、vault 健康评分、canvas、任务与周期笔记、frontmatter SQL 等约 50 个工具，笔记作为可订阅的 MCP 资源暴露，破坏性操作支持客户端确认。面向使用 Claude Desktop/Claude Code 等客户端管理知识库的用户。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Rust 编写的 MCP 服务器加一组处理 Obsidian Flavored Markdown 的 crate
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 40+ MCP 工具：笔记读写、BM25 搜索、链接图谱、相似度、frontmatter SQL
-- 单二进制无运行时依赖，原子写入/每次写入一个 Git 提交，含审计日志与回滚
-- 服务前比对增量，可感知 Obsidian、同步客户端或 git pull 造成的外部编辑
-- 安全机制：路径限制、受保护目录、网络传输认证、read-only 档位
+- 统一写入路径：原子重命名+哈希前置条件，或 Git 逐次提交
+- 增量索引：服务前比对变更，覆盖网络/云同步 vault
+- 约 50 个知识工具：BM25 搜索、链接图、相似度、健康评分、frontmatter SQL
+- 破坏性操作在客户端支持时请求用户确认
 
 ## 适用场景
 
-- 让 Claude Desktop/Code 等 MCP 客户端直接读写和管理我的 Obsidian 笔记库
-- 用 agent 做笔记库的断链修复、质量体检与结构分析
-- 在 Git 支持的库上让 agent 批量改写并保持链接一致
+- 让 Claude Desktop 或 Claude Code 读写和管理我的 Obsidian 笔记库
+- 对 vault 做全文搜索、链接图分析与健康检查
+- 自动修复断链、重命名笔记并同步改写引用
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f4f9cb263ae7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b88d30985dcf` · [字段定义](../../DATASET.md)*

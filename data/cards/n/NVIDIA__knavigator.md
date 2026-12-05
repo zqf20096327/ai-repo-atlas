@@ -2,9 +2,9 @@
 
 ⭐ 91 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/knavigator) · 组织维护
 
-**面向平台与调度开发者的 Kubernetes AI/ML 调度测试工具集**
+**面向 AI/ML 负载调度系统的 Kubernetes 测试与优化工具包**
 
-Knavigator 是一个用于分析、优化和比较 Kubernetes 上调度系统的工具包，聚焦 AI/ML 工作负载场景，覆盖测试、故障排查、基准测试、混沌工程与性能分析。它通过 Kubernetes API 操作集群对象、执行 PromQL 查询，支持以 CLI、HTTP 服务器或 Go 包三种形态运行；工作流按 YAML 定义、任务顺序执行且前序失败即整体失败；借助 KWOK 创建虚拟节点以低成本支撑大规模实验，并通过 Helm charts 部署集群内组件。
+Knavigator 用于在 Kubernetes 集群上分析、测试、对比和优化调度系统，聚焦 AI/ML 工作负载，覆盖测试、故障排查、基准测试、混沌工程、性能分析与优化。它通过 Kubernetes API 管理任务与操作对象，可用 KWOK 创建虚拟节点开展大规模实验；以命令行、HTTP 服务器或 Go 包三种方式运行，按顺序执行 YAML 工作流，任一任务失败即整次测试判定失败。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Knavigator 是一个用于分析、优化和比较 Kubernetes 上调度系统的
 
 ## 能力要点
 
-- 以 CLI、HTTP 服务器（POST /workflow）或 Go 包三种方式运行工作流
-- 利用 KWOK 创建虚拟节点，低成本模拟大规模集群实验
-- 提供 Helm charts 部署 virtual-nodes 与 node-resource-exporter，输出 Prometheus 指标
-- 任务顺序执行，任一失败即整体标记失败并报告结果
+- 以 CLI、HTTP 服务器或 Go 包三种方式运行工作流
+- 借助 KWOK 虚拟节点支持大规模低开销实验
+- Helm 图表部署虚拟节点与 node-resource-exporter
+- 采集调度性能与资源利用率指标并配合 Prometheus 展示
 
 ## 适用场景
 
-- 对 Kubernetes 上的 AI/ML 调度器做基准测试与对比
-- 在不运行真实用户负载的情况下进行大规模调度实验
-- 对调度系统做混沌工程与故障排查
-- 采集调度性能与资源利用率的指标并接入仪表盘
+- 对 Kubernetes 上的 AI/ML 批处理调度器做基准测试
+- 在不运行真实负载的情况下模拟大规模集群实验
+- 对调度系统进行混沌工程与故障排查
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ Knavigator 是一个用于分析、优化和比较 Kubernetes 上调度系统的
 ## 证据(README 行号)
 
 > L10: Knavigator is a project designed to analyze, optimize, and compare scheduling systems, with a focus on AI/ML worklo
-> L14: Knavigator interfaces with Kubernetes clusters to manage tasks such as manipulating with Kubernetes objects, evalua
+> L14: Knavigator interfaces with Kubernetes clusters to manage tasks such as manipulating Kubernetes objects as well as e
+> L27: - **Scheduling Framework**: cloud-native job scheduling system for batch, HPC, AI/ML, and similar applications in a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ab21fc515475` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7d1b95d467b2` · [字段定义](../../DATASET.md)*

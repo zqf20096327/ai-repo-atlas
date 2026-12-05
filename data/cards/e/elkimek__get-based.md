@@ -2,9 +2,9 @@
 
 ⭐ 170 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/elkimek/get-based) · [官网](https://getbased.health) · 个人维护
 
-**个人健康数据仪表盘：整合化验、DNA、穿戴与光照记录**
+**本地优先的个人健康仪表盘：聚合化验、DNA、可穿戴数据**
 
-开源、local-first 的浏览器端健康仪表盘，无账户要求。可导入化验报告（数值/单位/参考区间）、原始 DNA、穿戴设备与人体测量数据，追踪日晒、UV、室内光照与 EMF，记录病史、饮食、睡眠与用药史，支持多档案、Biology Scores 与趋势对比。核心追踪功能无需 AI；AI 问答为可选项，支持 PPQ、OpenRouter、本地 OpenAI 兼容服务器等路径。数据默认存于浏览器存储，提供加密同步、密码保护分享与备份导出。部署方式为一键 Vercel/Cloudflare 或本地 Node.js 运行；声明 AI 解释不替代医疗诊断。
+开源、本地优先的健康仪表盘，将化验报告、原始 DNA、可穿戴设备数据、光照暴露、生活方式记录汇入浏览器工作台，无需账号。提供趋势浏览、计算指标、Biology Scores、多档案与加密同步/分享；AI 分析、语音、外部知识库与 Agent Access 均为可选功能，启用前需确认目标服务。核心为纯前端 PWA，健康数据留存于浏览器存储；定位为健康自教育工具，非医疗器械。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 化验报告、DNA、穿戴、光照与生活方式数据整合入一个浏览器工作区
-- 数据默认存于浏览器存储，支持加密同步与密码保护分享
-- 可选 AI 问答支持多服务商路径与本地 OpenAI 兼容服务器
-- 纯 PWA，无需终端即可一键部署自有 HTTPS 副本
+- 化验报告导入、趋势对比与 Biology Scores 计算
+- 可选 AI 问答：支持 OpenRouter、本地 OpenAI 兼容服务器、CLI Agent 等多种路径
+- 浏览器端加密同步与密码保护分享
+- 纯 PWA 形态，健康数据留在浏览器存储，无需账号
 
 ## 适用场景
 
-- 集中管理历次血液化验指标并查看趋势
-- 导入 DNA 数据并按 SNP 记录健康信息
-- 自托管个人健康仪表盘且数据不出本地
+- 导入化验单并长期追踪指标趋势
+- 结合 DNA 与可穿戴数据做健康自我记录
+- 自托管一个私人健康仪表盘
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **getbased** is an open-source, local-first health dashboard. Bring labs, DNA,
-> L22: - Ask optional AI questions using selected health context, your documents and interpretive lenses. Voice can run on
-> L26: **Insight**. Biology Scores and AI explanations support learning and wellness;
-> L59: Normal tracking works without AI. Supported AI paths include PPQ, Routstr,
+> L26: **Insight**. getbased is a general wellness and self-education tool, not a
+> L60: Normal tracking works without AI. Supported AI paths include PPQ, Routstr,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `da50c78d3549` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `844701adb2b4` · [字段定义](../../DATASET.md)*

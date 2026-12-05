@@ -2,9 +2,9 @@
 
 ⭐ 160 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/skills) · [官网](https://docs.videodb.io) · 组织维护
 
-**让 AI agent 通过自然语言处理视频的技能与 MCP 集成包**
+**让 AI agent 用自然语言完成视频处理的服务端技能包**
 
-VideoDB 官方发布的 agent 技能包与 MCP 服务器：提供 6 个 SKILL.md 技能（video-search、video-clips、video-subtitles、video-edit、video-live、videodb），教授 agent 使用 VideoDB Python SDK；并托管一个提供 89 个工具的 MCP 端点。视频的上传、转写、搜索、剪辑、字幕、直播等处理全部在 VideoDB 服务器端完成，结果以 CDN 流链接或下载形式返回。支持一键接入 Claude/ChatGPT 插件，或通过 npx 安装到任意读取 SKILL.md 的编码 agent。需 VideoDB 账号与 API key。
+video-db/skills 提供一组 SKILL.md 技能文件与 MCP 服务器配置，使 Claude、ChatGPT 及各类编码 agent 通过自然语言调用 VideoDB 的服务端视频能力：上传、转录、字幕翻译、搜索问答、剪辑裁切、时间线编辑、直播流处理与会议录制，结果以可播放流链接或下载形式返回。视频处理在 VideoDB 服务器端完成；本地文件上传、AI 生成、配音、沙箱计算需通过 Python SDK 在编码 agent 中执行。免费账户附带 $10 额度，SDK 运行需 Python 3.9+ 与 API key。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ VideoDB 官方发布的 agent 技能包与 MCP 服务器：提供 6 个 SKILL.md
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 个技能覆盖搜索、剪辑、字幕、编辑、直播等视频工作流
-- 托管 MCP 服务器提供 89 个工具（Streamable HTTP + OAuth）
-- npx skills add 安装到 Claude Code、Cursor、Codex、Copilot 等编码 agent
-- 处理在服务器端进行，本地仅需 Python 3.9+ 的 SDK
+- 托管 MCP 服务器提供 89 个工具（上传、转录、剪辑、直播、会议录制等）
+- 六个技能覆盖搜索、剪辑、字幕、编辑、直播与 SDK 参考
+- 支持 Claude/ChatGPT 一键接入，无需安装与 API key
+- 隐私声明：插件本身不收集数据，视频处理在服务端完成
 
 ## 适用场景
 
-- 粘贴 YouTube 链接让 agent 剪辑、加字幕、翻译
-- 对视频提问并返回带时间戳的片段
-- 接入摄像头直播流并在检测到人时触发 webhook
-- 录制会议并生成可分享的剪辑
+- 粘贴 YouTube 链接让 agent 生成字幕、翻译与剪辑片段
+- 为短视频平台生成竖版裁切与高光集锦
+- 接入 RTSP 摄像头并在检测到人时触发 webhook
+- 录制 Zoom/Meet/Teams 会议并检索内容
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L12: VideoDB does the video work on its servers. The agent asks for it in plain language.
-> L23: |**A coding agent with a shell** (Claude Code, Cursor, Codex, Copilot, others)|`npx skills add video-db/skills`|The
+> L22: |**Any other MCP client** (Cursor, Claude Code, MCP Inspector, your own agent)|Connect `https://mcp.videodb.io/mcp`
+> L118: Use the VideoDB connector tools when they are present. Load the skill that matches the job (the table above). With
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `ed71175ee68f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `641e3be7d108` · [字段定义](../../DATASET.md)*

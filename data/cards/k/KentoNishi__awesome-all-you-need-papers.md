@@ -2,9 +2,9 @@
 
 ⭐ 162 · Python · 推送 2026-12-04 · [GitHub](https://github.com/KentoNishi/awesome-all-you-need-papers) · [官网](https://kentonishi.github.io/awesome-all-you-need-papers/) · 个人维护
 
-**机器学习研究者：汇集标题含 "all you need" 的论文清单**
+**收录标题含 "all you need" 的论文清单，每日经 arXiv API 更新**
 
-以 awesome-list 形式维护的论文清单：收录标题包含 "all you need" 的 arXiv 论文，按表格列出标题、作者与日期，从 2015 年的初始化方法论文到 2021 年底的对抗防御等工作。清单通过 arXiv API 每日自动更新（更新时间由 GitHub Action 定时触发）。内容仅包含论文条目列表，不含安装、运行或 API 接入说明，面向需要检索这一命名系列论文的读者。
+该仓库维护一份标题包含 "all you need" 的论文列表，以表格形式列出标题、作者与日期，覆盖注意力机制、剪枝、少样本学习、语音、分割等多个机器学习方向。列表通过 arXiv API 每日自动更新，README 顶部有 Last Added 与 Update Paper List 区块。仓库本身不提供代码或模型，仅作为论文条目的聚合清单。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录标题含 "all you need" 的论文，按标题/作者/日期表格组织
-- 通过 arXiv API 每日自动更新清单
-- 覆盖 2015-2021 年间的论文条目
+- 按日期排列的论文表格（标题/作者/日期）
+- 使用 arXiv API 每日自动更新
+- 条目覆盖 CV、NLP、RL、语音等多个机器学习领域
 
 ## 适用场景
 
-- 查找某篇记不清全名的 "all you need" 系列论文
-- 浏览这一命名梗下的机器学习论文列表
-- 按日期追踪新收录的相关论文
+- 检索标题含 "all you need" 的相关论文
+- 跟踪该命名风格的机器学习研究新收录条目
+- 为文献调研提供按时间排列的切入点
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9480b9db829f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e4896db8c45b` · [字段定义](../../DATASET.md)*

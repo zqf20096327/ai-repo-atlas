@@ -1,10 +1,10 @@
 # diqierjia/StrataGate-AgentMemory
 
-⭐ 121 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/diqierjia/StrataGate-AgentMemory) · 个人维护 · 中文 README
+⭐ 121 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/diqierjia/StrataGate-AgentMemory) · 个人维护
 
 **为 DeepSeek Harness 提供跨会话分层记忆的插件**
 
-StrataGate 是 DeepSeek Harness 的跨会话记忆插件：对话按每 6 轮封存为 Block 并保留 L0–L5 六级视图，旧对话默认精简、原文可展开；每日 Markdown 笔记记录进度与下一步并默认载入最近三天；重要事实抽取为带来源链接的 Event，组织成 Topic 目录，可选知识图谱、向量检索与重排。回答前做证据充分性检查，仅实际用于最终答案的 Event 更新权重。通过 dsh plugin 命令安装，MIT 许可。
+StrataGate 是 DeepSeek Harness 的跨会话记忆插件，将对话按 Block 封存为 L0–L5 六级视图，旧对话逐级精简且原始记录可按需展开；每日笔记记录进展与待办，重要信息提炼为带来源链接的 Event 并组织成 Topic 目录，可选启用知识图谱、语义向量检索与重排序。回答前经证据门校验证据充分性，仅最终答案实际使用的 Event 增加采纳计数。通过 dsh plugin 命令安装，以 npm 包分发。README 给出 LoCoMo conv-26 子集上的评估数据（152 题，判定均值 80.46%）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ StrataGate 是 DeepSeek Harness 的跨会话记忆插件：对话按每 6 轮封
 
 ## 能力要点
 
-- 对话记忆 Block 六级视图（L0–L5），旧对话精简且原文可展开
-- 长期 Event 携来源链接，配 Topic 目录与可选知识图谱
-- 证据门控：回答前校验证据充分性，不足则继续检索或声明不确定
-- 仅最终答案实际使用的 Event 增加采用计数并减缓衰减
+- 对话记忆 Block 保留 L0–L5 六级视图，旧内容精简但原始记录可展开
+- 重要信息成为带来源引用的 Event，按 Topic 目录浏览与定位
+- 证据门：检索证据不足时继续搜索或明示不确定性
+- 仅最终答案实际使用的 Event 才更新权重（采纳计数与衰减）
 
 ## 适用场景
 
-- 让 agent 在新会话中恢复此前工作进度与待办
-- 跨会话查找历史决策、偏好与变更及其原始出处
-- 压缩 agent 长对话的默认上下文占用并按需展开细节
+- 让 agent 在多会话间延续项目进展与历史决策
+- 回忆早期讨论时按目录和来源追溯原始上下文
+- 控制长对话注入 token 预算（默认约 900 token 自动召回）
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: StrataGate is a cross-session memory plugin for DeepSeek Harness. Daily notes help resume recent work, layered conve
-> L47: ## Quick start: DeepSeek Harness
+> L7: StrataGate is a cross-session memory plugin for DeepSeek Harness. Daily notes help resume recent work, layered conve
+> L45: ## Quick start: DeepSeek Harness
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eb07857cb4cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `301ca9dff067` · [字段定义](../../DATASET.md)*

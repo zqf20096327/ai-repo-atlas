@@ -2,9 +2,9 @@
 
 ⭐ 170 · Ruby · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lalabase/lalabase) · [官网](https://lalabase.com) · 组织维护
 
-**自托管客户项目协作空间，AI 助手回答带出处**
+**给软件机构自托管的项目协作空间，AI 回答引用出处**
 
-面向软件机构、自由职业者和小型软件公司的自托管项目管理平台，覆盖客户与项目组织、任务看板、工时记账、文档（可对接 GitHub/GitLab 目录）、会议转录与摘要。AI 助手基于自身项目数据回答问题并引用票据、会议等来源，默认关闭，由管理员选择模型提供方。提供 MCP server 与 REST API、macOS/Linux 终端 CLI。通过 Docker Compose 自托管，另有德国托管的云版本。
+面向服务客户项目的软件机构、自由职业者和小型软件公司的自托管协作平台，整合客户/项目组织、任务看板、工时记录、文档、会议转写与摘要等功能。AI 助手基于自身工单、文档、会议等数据回答并附来源引用；AI 默认关闭，启用后可自选提供商或本地端点。通过 Docker Compose 自托管，需至少 2 vCPU、4 GB 内存的服务器，另提供 REST API、MCP server 与 CLI。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- AI 助手跨票据、文档、工时、会议回答并引用来源，默认关闭可自选提供方
-- 支持 OpenAI 兼容端点，可用内网自有模型
-- MCP server 与 REST API 可接入 Claude、Cursor 等客户端
-- 自带工时记账、会议转录与任务看板
+- AI 助手跨工单、文档、工时与会议回答并附来源引用
+- AI 默认关闭，可自选 OpenAI/Anthropic/Gemini/Mistral 或自建 OpenAI 兼容端点
+- MCP server 与 REST API 可接入 Claude、Cursor 或自建 agent
+- Docker Compose 一键部署，含 PostgreSQL/pgvector、Valkey、Caddy
 
 ## 适用场景
 
-- 软件机构与客户共享项目空间，管理需求、票据与文档
-- 按票据记账并导出开票工时
-- 让 AI 助手基于自有项目数据回答问题并核验出处
-- 通过 CLI 或 MCP 在终端处理票据与对接 agent
+- 软件机构把工单、维基、工时和客户沟通放到一个自托管空间
+- 让 AI 回答项目相关问题时给出可核查的来源
+- 客户以受控角色参与需求提交和缺陷报告
+- 通过 MCP/CLI 让 agent 读写工单和知识库
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `知识库管理` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L14: tickets, docs and time tracking, with an AI assistant that answers from your own project data and
+> L5:  A self-hosted project brain for devs and customers.
 > L55: - **AI assistant.** One question across tickets, docs, time and meetings, or about the one ticket
 > L57: - **Your data, your AI.** The AI stays off until you switch it on. Then you pick the provider:
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `fc79db2538c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9f7b86518b53` · [字段定义](../../DATASET.md)*

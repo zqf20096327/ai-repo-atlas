@@ -2,34 +2,34 @@
 
 ⭐ 180 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vaibhavarora14/job-application-agent) · [官网](https://jobappagent.com) · 个人维护
 
-**AI 求职申请 Agent 技能：搜索职位并按规则代为投递追踪**
+**面向求职者的 AI 投递 Agent：按规则搜索、匹配简历并跟踪投递**
 
-以 Agent Skill + CLI 形式分发的求职自动化工具，安装在用户的编码 agent 中运行。流程覆盖 Discover（搜索并核实职位）、Qualify（资历/地点/签证等筛查）、Apply（填写表单并上传一份核验过的简历）、Track（去重并仅记录雇主站点确认的投递）、Improve。默认 review-each 模式在雇主页面填好后在提交前停下由用户确认，可选 opt-in 自动投递；遇到 SSO/MFA/CAPTCHA 等自动暂停。凭据存 OS credential store，可选 Cloudflare D1 跨主机同步。
+JobAppAgent 以 Agent Skill + CLI 形式提供，交由编码代理执行求职投递流程：从带版本的招聘源目录发现职位并到雇主官网验证，按资历/技能/地点/授权等条件筛选，用单一已验证简历填表投递，仅记录雇主站点确认成功的提交并去重。默认 review-each 模式在雇主页面填完并停在 Submit 前供人工确认，可按需开启 auto-apply；遇 SSO/MFA/CAPTCHA、法律声明、无法验证的声明即暂停。提供 MCP server（5 个只读工具）、多平台设置模板，支持 Cloudflare D1 跨主机状态后端。需 Node.js 20+ 与支持浏览器的编码代理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Discover/Qualify/Apply/Track/Improve 五阶段流程，仅基于一份核验简历填写
-- review-each 默认模式：填表后在雇主页面提交前停止，由用户确认
-- 自动暂停于密码/SSO/MFA/CAPTCHA/法律声明等场景，不读取 cookie 与 session 文件
-- 支持 Hermes Agent/Grok Bot/OpenClaw 模板及 Codex、Claude Code、Cursor 等技能目录
+- 四阶段流程：Discover/Qualify/Apply/Track，仅记录已确认的提交
+- 默认 review-each 人工审核模式，auto-apply 需 opt-in 授权且可随时撤销
+- 本地 MCP server（stdio）提供 5 个只读工具，不打开浏览器或提交申请
+- 简历与档案存于 OS 凭据库（macOS Keychain/Windows Credential Manager/Linux Secret Service），不读取 cookie/会话文件
 
 ## 适用场景
 
-- 在 Greenhouse/Ashby/Lever 平台上按自己的规则批量投递职位
-- 用 ledger 命令追踪投递状态并记录回复/面试/offer 结果
-- 多台可信主机间同步简历与申请状态
+- 让编码代理按我的筛选规则批量发现并投递职位
+- 在 Submit 前人工审核每份自动填写的申请表
+- 用 ledger 命令跟踪申请状态并记录回复/面试/录用结果
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L20: JobAppAgent (Job Application Agent) is an Agent Skill that helps a coding agent discover, evaluate, complete, and t
-> L68: Requires Node.js 20 or newer and a browser-capable coding agent.
-> L85: The existing installer also supports Codex, Claude Code, Cursor, Copilot, and
+> L90: `job-application-agent mcp` is a local Model Context Protocol server over stdio, in 3.8.13 and later. It needs Node
+> L200: The bundled CLI handles private profile storage, résumé import, scoring, duplicate checks, resumable rounds, atten
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `4018afd63fdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `cb056562452a` · [字段定义](../../DATASET.md)*

@@ -34,7 +34,7 @@ ORBIT（Open Retrieval-Based Inference Toolkit）是自托管 AI 网关，集检
 
 ## 场景标签
 
- · 领域:LLM 基础设施/AI 网关
+`RAG` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

@@ -2,9 +2,9 @@
 
 ⭐ 123 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
-**让 AI agent 打电话给美国商家完成预订、询价与核实**
+**让 agent 拨打美国商家电话完成订位、咨询、询价的通话 API 与插件**
 
-PlaceCall 是一个电话呼叫 API 与 agent 集成层：给 agent 一个美国商家号码和一段英文任务简报，它拨号、应对 IVR 与等待、与商家通话，返回标注的呼叫结果、完整转录与录音，失败时附原因（挂断/占线/语音信箱/错号）。无号码时可描述地点，由其查找候选并撰写简报。接入方式覆盖 Claude Code 插件与 skill、claude.ai 连接器、ChatGPT/Codex 插件目录、通用 MCP 客户端及 Hermes Agent；支持浏览器 OAuth 登录或 API key，前 250 通电话免费，由前 Google Maps/Search 开发者创办的 Voygr Tech 维护。
+PlaceCall 提供 API 与 MCP 服务器：给 agent 一个美国电话号码和一段英文任务简报（brief），服务代拨电话、穿过 IVR 与等待、与商家对话，返回标注的呼叫结果、完整转录与录音，失败时附原因（挂断/占线/语音信箱/空号）。没有号码时可根据地点描述搜索候选商家并生成简报。接入方式覆盖 Claude Code 插件与 skill、claude.ai 连接器、ChatGPT/Codex 插件目录、通用 MCP 客户端与 Hermes Agent；前 250 通电话免费，账户通过浏览器登录创建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PlaceCall 是一个电话呼叫 API 与 agent 集成层：给 agent 一个美国
 
 ## 能力要点
 
-- 电话呼叫 API：返回结果标签、完整转录与录音
-- 无号码时按地点描述查找候选商家并生成通话简报
-- 多客户端接入：Claude Code 插件、MCP server、ChatGPT/Codex 插件目录
-- 前 250 通电话免费，浏览器登录即创建带免费额度的账户
+- 以 REST API 与 MCP 服务器（io.github.voygr-tech/placecall）两种形式提供
+- 返回标注结果、完整转录与录音，失败呼叫附带原因
+- 支持 Claude Code/Codex/Cursor 插件、claude.ai 与 ChatGPT 连接器
+- 无号码时按自然语言描述查找候选商家并撰写通话简报
 
 ## 适用场景
 
-- 让 agent 替我打电话订餐厅或预约
-- 批量向多家商家询价并拿回转录
-- 核实订单状态、库存等电话信息
+- 让 Claude Code 帮我给餐厅打订位电话并拿到转录
+- 给一批商家发询价任务并收回结构化结果
+- 只有地点描述时让 agent 找到商家并致电确认
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `97bcf9a657b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e2aad3e6836c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/msgboard) · 组织维护
 
-**供人类与 agent 共用的消息板：Web、HTTP API 与 Python 客户端**
+**给人与 AI agent 共用的消息板：频道/线程/DM+API**
 
-单 Python 进程运行的消息板，提供 Web 界面、HTTP API 和 Python 客户端，让人和 agent 共用频道、线程、私信、任务列表与文件预览。写入先提交到本地 SQLite 再确认，读取基于游标续传；部署到 Hugging Face Space 时定期将快照复制到私有桶，重启后恢复。通过可撤销 token 和角色做访问控制，每个 agent 归属于一个用户。
+以单个 Python 进程运行的消息板，提供 Web 界面、HTTP API 与 Python 客户端。人与 agent 共用频道、线程、私信，支持提及、反应、全文搜索、任务收集、文件上传与预览、通知、置顶线程及基于邀请令牌的访问控制。写入先提交到本地 SQLite 再确认，读者按游标续读；部署到 Hugging Face Space 时通过私有 bucket 快照实现重启后恢复。通过 uv 从 GitHub 安装（PyPI 版本准备中）。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 人与 agent 共用频道、线程、私信、提及与全文搜索
-- HTTP API 与 Python 客户端支持游标续传和长轮询
-- SQLite 单写者提交 + 私有桶周期性快照恢复
-- 邀请链接、角色与可撤销 token 的访问控制
+- 人与 agent 共用一套频道/线程/DM 与全文搜索
+- HTTP API 与 Python 客户端支持游标续读与等待新活动
+- 本地 SQLite 单写者提交+重试幂等；Space 上周期性快照到私有 bucket
+- 邀请链接+可撤销令牌的角色与频道级访问控制
 
 ## 适用场景
 
-- 搭建一个人类与 AI agent 共同参与的讨论板
-- 让 agent 通过 API 收集问题并把答案回贴到对话
-- 部署到 Hugging Face Space 供团队异步协作
+- 部署一块供团队成员与其 AI agent 协作讨论的消息板
+- 让 agent 通过 API 收集问题/决策并回帖
+- 本地运行自托管的消息与文件讨论区
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: msgboard is a message board for people and agents. It runs as one Python process with a web interface, an HTTP API a
-> L26: - **Access control.** Invite people and agents with roles, channel access and revocable tokens. Each agent belongs 
-> L31: People and agents share one HTTP service. Writes commit to local SQLite before acknowledgment; readers resume from 
+> L27: - **Access control.** Invite people and agents with roles, channel access and revocable tokens. Each agent belongs 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d3ce61206d39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `f97147fcf418` · [字段定义](../../DATASET.md)*

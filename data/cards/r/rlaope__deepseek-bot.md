@@ -34,7 +34,7 @@ DeepSeek Harness 的插件：安装后通过 `dsh` 命令在终端获得常驻 a
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 客户端
+`聊天机器人` `AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

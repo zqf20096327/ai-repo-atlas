@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/123zhaozheng/SlideForge) · 个人维护 · 中文 README
 
-**把文档/想法/AI扁平幻灯片转为原生可编辑 PPTX 的 Agent 技能**
+**Agent 技能：把文档或扁平 AI 幻灯片转为原生可编辑 PPTX**
 
-以 SKILL.md 形式分发的 Agent 技能：读取用户简报、文档或扁平幻灯片图片，通过分批 AI 组件精灵图（每批 ≤8 图标）与 OOXML 向量代码四层重建（用户背景层/原生矢量层/透明 AI 组件层/可编辑排版层），生成 100% 原生可编辑的 .pptx。内置 alpha 抠图与棋盘预览质检，并用真实 PowerPoint/WPS/LibreOffice 渲染回 PNG 做排版校验。支持 Claude Code、Cursor、Codex、Antigravity 等运行环境。
+以 SKILL.md 形式分发的 Agent-first 技能，配合 Claude Code、Cursor 等 Agent 运行：读取 brief 文档、背景模板或已有扁平幻灯片图片，经四层原生重建（用户背景层、OOXML 矢量层、透明 AI 组件层、可编辑文字层）生成 100% 原生可编辑的 .pptx。组件生成按批拆分 sprite sheet 并做样式锁定，alpha 抽取后通过真实 PowerPoint/WPS/LibreOffice 渲染回 PNG 做视觉 QA。依赖 Python 3.10+ 与 OpenAI 兼容图像生成 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 四层 OOXML 重建，Ctrl+A 可选中的全部原生对象
-- OpenAI 兼容图像 API 分批生成组件图并锁定风格
-- 真实 PowerPoint/WPS/LibreOffice 渲染回 PNG 做质检
-- 显式东亚/拉丁/复杂脚本字体标签避免 CJK 回退宋体
+- 四层原生 PPTX 重建：矢量形状、透明组件、CJK 字体标签显式写入
+- 多批次 sprite sheet 生成（每批 ≤8 图标）与 style_ref/palette_lock 样式锁定
+- solid/soft_fade 两种 alpha 抽取模式与棋盘格预览 QA
+- 真实 PowerPoint/WPS/LibreOffice 渲染回环校验排版与对齐
 
 ## 适用场景
 
-- 把 Markdown 简报或文档一键变成可编辑的汇报 PPT
-- 把已有的扁平 AI 幻灯片图片重建为原生可编辑 PPTX
-- 在公司模板背景上生成带真实图片槽位的幻灯片
+- 把 AI 生成的扁平幻灯片图转成可逐对象编辑的 PPTX
+- 从文档大纲快速生成带企业模板背景的汇报幻灯片
+- 需要中文（CJK）文字不回退、逐元素可编辑的演示文稿制作
 
 ## 场景标签
 
- · 领域:办公/文档生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10:  An Agent-first skill that builds layered PowerPoint decks from AI component sprite sheets and OOXML vector code, v
-> L141: SlideForge ships as a standard Agent Skill (`SKILL.md`) compatible with Claude Code, Cursor, Codex, and Antigravit
+> L150: SlideForge ships as a standard Agent Skill (`SKILL.md`) compatible with Claude Code, Cursor, Codex, and Antigravit
+> L71: |**Mode A · Direct-Design**|Brief/document + optional background template|Skip full-slide blueprint → plan layout →
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `01eea755bc66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4311d3b63329` · [字段定义](../../DATASET.md)*

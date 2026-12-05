@@ -2,9 +2,9 @@
 
 ⭐ 97 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
-**给 OpenClaw agent 加 X/Twitter 搜索、导粉与发帖能力的插件**
+**OpenClaw 的 X (Twitter) 插件：搜索推文、导出粉丝、代发帖**
 
-TweetClaw 是 OpenClaw 平台的 X (Twitter) 插件，让 agent 通过自然语言完成推文搜索、时间线读取、粉丝/关注列表导出、关键词监控与发帖回复等操作。后端调用 Xquik 的第三方 REST API，无需 X 官方开发者账号；计费走 Xquik 预付额度或 MPP 机器支付。安全机制上采用双层控制：tweetclaw 工具默认关闭需显式加入 allow 列表，且写操作、私密读取与付费调用均触发逐次审批提示。通过 openclaw plugins install 或 Skills.sh 的 SKILL.md 安装，MIT 许可。
+TweetClaw 是 OpenClaw 的 Twitter 插件，把 Xquik 的 REST API 接入 OpenClaw agent，提供两个工具：免费本地目录搜索 `explore` 和调用 API 端点的 `tweetclaw`，覆盖搜索、时间线、粉丝/关注导出、监控、发帖与 DM 等 192 个操作。写入与付费调用需经 OpenClaw 工具暴露开关和逐次审批两道门禁。依赖 Xquik 付费 API（预付积分或 MPP），非官方 X API，与 X Corp 无关联。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ TweetClaw 是 OpenClaw 平台的 X (Twitter) 插件，让 agent 通过自然语�
 
 ## 能力要点
 
-- 通过 openclaw plugins install 安装的 OpenClaw 插件，支持 SKILL.md 技能分发
-- explore 免费本地目录检索 + tweetclaw 结构化调用，共覆盖 192 个 API 操作
-- 写操作、私密读取与付费调用触发逐次审批提示
-- 支持预付额度与 MPP（Machine Payments Protocol）两种付费方式
+- 通过 OpenClaw agent 以自然语言搜索推文、导出粉丝与关注列表
+- 两道安全门禁：工具需加入 alsoAllow，写入/付费/私有读取逐次审批
+- 支持预付积分与 MPP（无账户按次支付）两种计费接入
+- 轮询监控每 60 秒推送新推文/回复/转推事件，并提供 /xstatus、/xtrends 命令
 
 ## 适用场景
 
-- 让 agent 自动回复感谢帖或定时发布推文
-- 搜索并导出某账号的粉丝列表做抽奖活动
-- 监控指定账号或关键词的新推文/回复事件
-- 查询 X 趋势话题与情感分析
+- 用 agent 批量搜索和抓取推文、导出账号粉丝列表
+- 让 agent 代管 X 账号发帖回复（每步人工审批）
+- 监控指定账号或关键词并接收事件通知
+- 抽奖活动（giveaway）抽取与数据导出
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L1: # TweetClaw, the OpenClaw X (Twitter) Bot Plugin
-> L16: openclaw plugins install clawhub:@xquik/tweetclaw
-> L121: TweetClaw is an OpenClaw plugin, not an MCP server.
+> L5: TweetClaw brings the Xquik API to OpenClaw.
+> L125: TweetClaw is an OpenClaw plugin, not an MCP server.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7e56f75615c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `aabcc59a8deb` · [字段定义](../../DATASET.md)*

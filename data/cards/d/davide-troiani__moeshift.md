@@ -2,34 +2,34 @@
 
 ⭐ 155 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/davide-troiani/moeshift) · 个人维护
 
-**Apple Silicon 上以 SSD 流式读取运行的 MoE 本地大模型推理服务器**
+**在 Apple Silicon 上以 SSD 流式读取方式本地运行超出内存的 MoE 大模型**
 
-面向 Apple Silicon Mac 的本地大模型推理工具：将完整 MoE 模型放在 SSD 上，运行时按需读取所需部分，使内存小于模型体积的 Mac 也能运行本地模型并释放内存给其他应用。提供安装向导下载三个预设模型，启动 localhost 服务器，暴露 OpenAI 兼容 API（一次处理一个推理请求）。README 给出 M5/M5 Pro 上的基准数据；要求至少 10 GB 内存、快速 SSD 与 Homebrew。基于 llama.cpp-omni/llama.cpp/ggml 构建。
+MoEShift 面向 Apple Silicon Mac 用户，将完整 MoE 模型保存在 SSD 上、运行时按需读取所需部分，使 24 GB 内存的机器可运行 35B 级模型，同时为其他应用保留内存。提供 setup wizard 选择模型并下载准备文件，启动 localhost 服务器暴露 OpenAI 兼容 API（127.0.0.1:8080/v1），可配合 OpenCode 等 OpenAI 兼容客户端使用；单次处理一个推理请求。通过 Homebrew 安装，内置基准测试流程并收集用户实测结果。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SSD 流式读取，使模型体积可超过物理内存
-- OpenAI 兼容 API（http://127.0.0.1:8080/v1）
-- 安装向导提供三个预设模型及 SSD 空间需求表
-- 内置基准测试并可分享结果
+- SSD 流式加载：完整模型存于 SSD，按需读取所需部分
+- 提供 setup wizard 下载模型并启动 OpenAI 兼容 localhost 服务器
+- 三个 wizard 预设均支持 SSD streaming，其他 GGUF 模型可直接加载
+- 内置基准测试流程并收集不同配置 Mac 的实测分享
 
 ## 适用场景
 
-- 在 24 GB 内存的 MacBook 上本地运行 125B 级 MoE 模型
-- 作为编码 Agent（如 OpenCode）或 API 客户端的后端
-- 边运行本地助手边保留内存给编辑器/浏览器
+- 在内存有限的 Mac 上本地运行超过物理内存的 MoE 模型
+- 为 OpenCode 等编码代理提供本地 OpenAI 兼容 API 后端
+- 在不影响编辑器、浏览器的前提下运行本地助手
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Run a local language model that’s bigger than your Mac’s memory.**
-> L39: and starts a localhost server that handles one inference request at a time.
-> L41: Configure your coding agent or API client with the OpenAI-compatible base URL
+> L5: On Apple Silicon, MoEShift keeps the full model on your SSD and reads the
+> L31: and starts a localhost server that handles one inference request at a time.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `2df778599bab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b35ae4986d3e` · [字段定义](../../DATASET.md)*

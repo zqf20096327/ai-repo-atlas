@@ -2,9 +2,9 @@
 
 ⭐ 173 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DareDev256/fcp-mcp-server) · [官网](https://pypi.org/project/fcp-mcp-server/) · 个人维护
 
-**让 Claude 读写与编辑 Final Cut Pro 时间线（FCPXML）的 MCP server**
+**把 Claude 接入 Final Cut Pro 读写与生成 FCPXML 时间线的 MCP 服务器**
 
-以 MCP server 形式运行的工具，读取 Final Cut Pro 导出的 FCPXML 并生成可回导的 XML：提供 15 组共 102 个操作，覆盖剪切、拆分、静音删除、标记、粗剪、关键帧与变速曲线、转录编辑及跨 NLE 导出。写操作带 sha256 日志且可撤销，生成类操作采用报价后确认机制并设单次上限。通过 uvx 或 pip 安装，支持 Live Mode 经 Apple 事件推送至运行中的 Final Cut Pro；macOS 专用，需 FCP 10.4–12.4。
+一个 Python 实现的 MCP 服务器，通过 FCPXML 读写让 Claude 读取、编辑并生成 Final Cut Pro 时间线，无需插件或补丁。提供 15 组工具、107 种操作：剪切检测、批量标记、粗剪、关键帧与变速、基于转录的编辑、跨 NLE 导出，以及经 Apple 官方 Open Document 事件把 FCPXML 推入正在运行的 Final Cut Pro（Live Mode）。每次写入有 sha256 日志且可撤销，生成采用报价-确认模式并设单次调用上限。面向使用 Final Cut Pro 的剪辑师与开发者，要求 Python 3.10+ 与 Final Cut Pro 10.4–12.4。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 15 组工具 / 102 个时间线操作（修剪、标记、粗剪、关键帧、变速）
-- 全部写操作带 sha256 日志、可撤销，生成采用 quote-then-confirm 与单次上限
-- Live Mode 经 Open Document Apple 事件推送 FCPXML 至运行中的 Final Cut Pro
-- 时间值全程以有理分数表示，避免帧率舍入误差
+- 15 组工具、107 种时间线操作（修剪、拆分、去静音、标记、关键帧、变速等）
+- Live Mode 通过 Apple 官方 Open Document 事件零点击推送 FCPXML 进运行中的 Final Cut Pro
+- 所有写入带 sha256 日志并可撤销，生成采用 quote-then-confirm 与单次调用上限
+- 有理数时间表示避免任意帧率下的舍入误差
 
 ## 适用场景
 
-- 让 Claude 批量删除静音段、按转录或节拍加标记
-- 生成粗剪后直接推送到运行中的 Final Cut Pro
-- 对婚礼等项目时间线做健康检查与批量 QC
-- 把 Frame.io 评论转成标记
+- 批量去除素材静音、逐个镜头自动打标记
+- 从访谈片段生成粗剪并推入 Final Cut Pro
+- 基于本地 Whisper 转录做逐句剪辑编辑
+- 把 Frame.io 评论转为时间线标记
 
 ## 场景标签
 
- · 领域:视频剪辑工具/AI 工作流
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L14: claude mcp add fcpxml -e FCP_PROJECTS_DIR=~/Movies -- uvx fcp-mcp-server
-> L217: - **Not a plugin** — it doesn't run inside Final Cut Pro
+> L1: # AI tools for Final Cut Pro: fcp-mcp-server
+> L16: claude mcp add fcpxml -e FCP_PROJECTS_DIR=~/Movies -- uvx fcp-mcp-server
+> L60: **Cut it.** 15 grouped tools, 107 operations: trims, splits, silence removal,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `203126fe36a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `8a2ae81d1c2d` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 150 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lbedner/aegis-stack) · [官网](https://aegis-stack.io) · 个人维护
 
-**生成含 AI 能力的 FastAPI 全栈应用脚手架与控制平面**
+**生成完整 FastAPI 应用的项目脚手架与控制平面工具**
 
-基于 Copier 模板的 Python 项目生成器：一条命令产出已连通的 FastAPI 应用（API、worker、调度器、数据库、auth、AI），组件与服务可事后增删且改动按合并处理。附带 Twin（从代码与运行状态建模）、Overseer 控制平面（系统地图、部署、错误与成本）与 Illiana 对话操作员，CI 校验规则违规。部署面向自有 Hetzner/DigitalOcean 账户，走 rsync+Docker。README 以英文撰写，CLI 支持 9 种语言含简繁中文。
+基于 Copier 模板的 Python 全栈项目生成器：一条命令产出带 API、worker、调度器、数据库、认证的可运行 FastAPI 应用，组件（数据库/缓存/MCP/可观测性等）与业务服务（AI/支付/会议等）可后加后删并自动合并用户修改。生成后配套 Twin 控制平面：Overseer 展示实时系统状态，Illiana 以对话与图表解读系统，CI 校验变更，部署走自有 VPS 的 rsync+Docker。CLI 支持 9 种语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- uvx 一条命令生成 FastAPI 全栈应用，组件/服务可增可删并合并编辑
-- Inference 组件支持 Ollama 或 llama.cpp 本地模型，Kokoro 语音与 speaches 语音识别
-- AI 服务提供对话 agent、RAG、模型目录、TTS/STT（PydanticAI/LangChain 跨 7 家供应商）
-- Overseer 控制平面可视化系统运行状态，数据经 MCP 暴露给 agent
+- uvx 一条命令生成可运行的 FastAPI 全栈应用（API/worker/scheduler/数据库/auth/AI）
+- 组件与服务可选可增删，用户修改被合并不覆盖
+- Overseer 控制平面展示系统实时状态，同一数据经 MCP 暴露给 agent
+- 可选 Inference 组件接 Ollama/llama.cpp 本地模型，AI 服务覆盖 PydanticAI/LangChain 7 家提供商
 
 ## 适用场景
 
-- 快速生成带计费与登录的 SaaS MVP 项目骨架
-- 生成接入本地 Ollama 模型的应用
-- 用 Overseer 集中查看应用错误、任务、部署与成本
-- 让 coding agent 通过 MCP 调用应用自身的工具
+- 快速生成带认证、支付、数据库的 SaaS MVP
+- 生成接 Ollama 本地模型的 AI 应用
+- 在自己的 Hetzner/DigitalOcean VPS 上一键部署并备份回滚
 
 ## 场景标签
 
- · 领域:开发者工具/应用框架
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `db759c10d9a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `3a6c057d3b0a` · [字段定义](../../DATASET.md)*

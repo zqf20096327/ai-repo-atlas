@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/CADFit) · [官网](https://ghadinehme.github.io/cadfit.github.io/) · 组织维护
 
-**从水密网格恢复可编辑 CAD 程序的混合优化框架（ICML 2026 论文官方代码）**
+**从网格重建可编辑 CAD 程序的优化框架（科研代码）**
 
-MIT 与 Siemens 合作的论文官方代码库。CADFit 将网格重建 CAD 构造序列问题表述为对可执行 CAD 程序的 IoU 驱动优化：通过 CadQuery 内核逐步拟合与验证参数化操作（拉伸/旋转/圆角/倒角/布尔并/差），并做迭代残差修正与向后剪枝，输出重建 STL、等价 CadQuery Python 脚本与 IoU 报告。网格来源不限（STL、点云、图像转 3D，示例搭配 Hunyuan3D），无需重训练。以 conda+pip 源码方式运行，许可证为 CC BY-NC 4.0（限非商业/学术用途）。
+ICML 2026 论文的官方代码库：CADFit 将网格到 CAD 的重建表述为对可执行 CAD 程序的 IoU 优化，通过增量拟合与几何反馈验证参数化操作（拉伸、旋转、倒角、布尔并/差）恢复可编辑的构造序列；候选程序经 CadQuery 构建验证，输出可执行的 Python 脚本与最终 STL。支持 STL、点云、图像转 3D（配合 Hunyuan3D）等多种网格来源。安装需 conda 环境加 pip 依赖，提供命令行与 Python 调用方式。
 
 ## 筛选速览
 
@@ -24,26 +24,26 @@ MIT 与 Siemens 合作的论文官方代码库。CADFit 将网格重建 CAD 构�
 
 ## 能力要点
 
-- IoU 驱动的可执行 CAD 程序优化，CadQuery 内核验证，基准切片 Invalid Ratio 为 0
-- 算子集覆盖 Extrude/Revolve/Fillet/Chamfer/Union/Cut
-- 模态无关：同一算法处理 STL、点云、图像转 3D 网格，无需重训练
-- 输出等价 CadQuery Python 脚本，可直接编辑复现实体
+- IoU 驱动的优化，候选程序经 CadQuery 内核验证
+- 操作集含 Extrude/Revolve/Fillet/Chamfer 与布尔 Union/Cut
+- 模态无关：STL、点云、图像转 3D（Hunyuan3D）网格均可处理
+- 输出可复现实体的 CadQuery Python 程序
 
 ## 适用场景
 
-- 把 STL 网格反推为可编辑的参数化 CAD 程序
-- 结合图像转 3D 模型搭建端到端 image-to-CAD 流程
-- 为下游学习模型生成更紧凑的 CAD 程序监督数据
+- 将 STL 网格批量重建为可编辑 CAD 程序
+- 配合图像转 3D 模型搭建图像到 CAD 端到端流程
+- 为下游学习模型生成紧凑的构造序列监督数据
 
 ## 场景标签
 
- · 领域:三维几何/CAD 逆向工程
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: **CADFit** is a hybrid optimization-based framework that recovers complex, editable CAD construction sequences from
-> L27: CADFit is agnostic to where the mesh comes from. Pairing it with a pretrained image-to-3D model — we use Hunyuan3D 
-> L33: ## Quick Start
+> L36: conda create -n cadfit-env python=3.10 && conda activate cadfit-env
+> L103: ## License
 
 ## 星数曲线
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `446ae09a55e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `12f52fa8c7ad` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 143 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/rsnk96/Ubuntu-Setup-Scripts) · 个人维护
 
-**快速配置 Ubuntu 开发环境的 shell 脚本集**
+**为数据科学/AI 工作站快速配置 Ubuntu 的脚本集**
 
-个人维护的 Ubuntu 初始化脚本集：1-BasicSetUp.sh 配置 Zsh+Zim、aria2、Anaconda、Docker、Nvidia 驱动（检测到时安装）、Neovim+LazyVim 等；2-GenSoftware.sh 安装 VS Code、Cursor、浏览器、gh/glab、xhisper、dltop、VLC、Surfshark 等常用软件；另有 coding-setup 层（CLIProxy、T3 Code、Tailscale）与 add_new_user.sh。已测试 Ubuntu 24.04/26.04 LTS、64 位 Intel/AMD、NVIDIA GPU。附别名、tmux 快捷键说明和示例 Dockerfile。
+一组按文件名顺序执行的 Ubuntu 环境搭建脚本：脚本一安装 Zsh+Zim、aria2、Anaconda Python、Docker、NVIDIA 驱动（检测到 GPU 时）、Neovim/LazyVim 等；脚本二安装 VS Code、Cursor、浏览器、GitHub/GitLab CLI、xhisper 语音转录等常用软件，并配置别名、tmux 与 GNOME 快捷键。经 CI 在 Ubuntu 24.04/26.04 LTS 验证，另含 coding-setup 子目录构建 Agent 工作站层（CLIProxy、T3 Code、Tailscale）。面向数据科学与 AI 方向的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 两条主脚本按文件名顺序执行完成系统与应用安装
-- 检测到 NVIDIA GPU 时自动安装驱动与 Nvidia Container Toolkit
-- 预置 jupyter、git、下载加速等 shell 别名
-- 提供 add_new_user.sh 为多用户复用 zsh/conda 配置
+- 顺序执行两个脚本完成系统级环境配置，CI 验证 Ubuntu 24.04/26.04 LTS
+- 自动安装 NVIDIA 驱动与 Nvidia Container Toolkit（检测到 GPU 时）
+- 默认 Python 切换为 Anaconda，shell 切换为 Zsh+Zim
+- xhisper 语音转录与自动编辑走 Groq API，需自行导出 API key
 
 ## 适用场景
 
-- 重装 Ubuntu 后快速恢复数据科学/AI 开发环境
-- 批量初始化多用户的开发工作站配置
-- 参考示例 Dockerfile 构建自己的环境镜像
+- 重装 Ubuntu 后快速恢复数据科学/深度学习开发环境
+- 为多用户机器统一配置 conda、zsh 等基础工具
+- 搭建带语音转录与远程桌面的 Agent 工作站
 
 ## 场景标签
 
- · 领域:开发环境工具
+ · 领域:开发环境/系统工具
 
 ## 证据(README 行号)
 
+> L4: These are the scripts that I use to set my Ubuntu up as quick as possible. Feel free to fork it and create your own 
 > L18: * `1-BasicSetUp.sh` - Sets up terminal configuration (Zsh + Zim), download accelerator (aria2), Anaconda Python, sh
-> L19: * `2-GenSoftware.sh` - Installs general purpose software including VS Code, Cursor IDE, browsers (Brave, Chrome), G
+> L17: The agent workstation (CLIProxy, the quota console, T3 Code, and Tailscale) is a separate layer. After the two scri
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 low · 依据 README sha `8adc9bd23e61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `334fae7f64e2` · [字段定义](../../DATASET.md)*

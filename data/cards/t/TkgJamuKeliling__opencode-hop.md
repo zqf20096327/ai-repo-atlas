@@ -2,9 +2,9 @@
 
 ⭐ 122 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
 
-**opencode 的非官方构建：自备免费账号池轮换，无需自带 key**
+**免配置免费账号池的非官方 opencode 构建，开箱即用**
 
-基于 opencode 项目的非官方构建（非 fork，上游为 anomalyco/opencode），在原 TUI 基础上加入账号池机制：首次运行自动准备免费账号并在后台持续补充，请求按轮换取 key，临时耗尽的 key 被跳过；网络不佳时自动重连并重发同一请求，过程写入日志。免费模型以 TH- 前缀出现在模型选择器中。用户提供 Node.js 20+，通过安装脚本或手动下载二进制安装，支持 macOS/Linux/Windows 多架构。
+在 opencode 之上的构建版本：首次运行自动准备免费账号并持续在后台补充，请求按账号池轮换发出，用尽的 key 被跳过；整个网络不可用时自动换地址重连并继续同一请求，过程记录到日志。免费模型以 `TH-` 前缀出现在模型选择器中。使用方无需注册或粘贴 key，机器侧唯一依赖是 Node.js 20+（供账号助手使用）。提供 macOS/Linux/Windows 安装脚本与手动安装二进制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 首次运行自动准备免费账号并后台持续补充账号池
-- 请求按轮换取 key，耗尽的 key 自动跳过
-- 全网络不佳时自动重连并重发请求，写入 warp.log
-- 提供 TUI 与一次性命令两种运行方式
+- 首次运行自动准备免费账号，后台持续补充账号池
+- 请求按池内 key 轮换，用尽即静默跳过
+- 网络异常时自动换地址重连并重放请求，日志另行记录
+- 支持 TUI 与一次性 `run` 命令两种使用方式
 
 ## 适用场景
 
-- 不想注册或提供 API key 就使用 opencode TUI
-- 免费额度不稳定时让请求自动切换账号继续
-- 用一行命令快速向仓库提问（one-shot 模式）
+- 不想自行注册或配置 API key 直接使用 opencode TUI
+- 免费额度频繁受限时保持编码会话连续
+- 用一行命令对仓库做一次性解释/提问
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: All credit for the editor, the TUI and the whole foundation goes to the opencode project —
-> L13: - You run `opencode-hop` and get the usual opencode TUI, with your own settings and folders.
-> L16: - Requests go out on a free key taken in turn from that pool, so a key that temporarily runs out is
+> L8: <https://github.com/anomalyco/opencode>. This is a build on top of it, not a fork of its authors;
+> L15: - You run `opencode-hop` and get the usual opencode TUI, with your own settings and folders.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `19bb60b75e82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `671113e4a1b5` · [字段定义](../../DATASET.md)*

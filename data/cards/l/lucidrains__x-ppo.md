@@ -2,9 +2,9 @@
 
 ⭐ 133 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucidrains/x-ppo) · 个人维护
 
-**研究者的 PyTorch PPO 强化学习算法实现库**
+**面向强化学习研究者的 PyTorch PPO 算法实现库**
 
-以 PyTorch 实现的近端策略优化（PPO）库，汇集多篇近期论文的改进：PPO/SPO/HPO actor 损失、序列级 GSPO 损失、clipped value critic、广义优势估计（含有限时间修正与 Semi-Markov GAE）、多 critic 分组优势组合，以及无需环境的 DAgger 蒸馏模块。提供训练示例脚本与 gymnasium 环境对接；作者声明移除了 phasic 部分。面向 RL 研究与实验用户。
+以 PyTorch 实现 PPO 及多项近期改进的 Python 库：提供 PPO/SPO/HPO actor loss、GSPO 序列级 loss、clipped value loss、GAE 与 Semi-Markov GAE 优势估计、multi-critic 优势组合，以及可将任意 teacher 蒸馏到任意 student 的 DAgger 模块（支持复合动作空间与 repa 对齐）。附 train.py 与 train_sequence_wise.py 端到端示例，兼容 gymnasium 环境信号。README 说明 phasic 部分已移除。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 ppo/spo/hpo 三种 actor 损失及序列级 GSPO 损失
-- calc_gae 支持有限时间修正、Semi-Markov GAE 与 gymnasium 信号
-- 多 critic：按奖励组归一化优势再组合
-- DaggerDistiller 支持任意 teacher→student 蒸馏与复合动作空间
+- 提供 ppo/spo/hpo 三种 actor loss 及序列级 GSPO loss
+- calc_gae 支持 gymnasium 的 terminated/truncated 信号与 Semi-Markov GAE
+- DaggerDistiller 单模块实现 teacher→student 蒸馏，支持复合动作空间
+- multi-critic 按奖励组分别归一化优势后组合
 
 ## 适用场景
 
-- 在 gymnasium 环境中训练策略梯度强化学习智能体
-- 对 PPO 类算法的不同改进做对照实验
-- 把已有 teacher 策略蒸馏到任意结构的 student 网络
+- 训练 CartPole 等 gymnasium 环境的策略梯度智能体
+- 将已训练的教师策略蒸馏到学生网络
+- 在 LLM/序列任务上按轨迹级比率做策略优化实验
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: An implementation of PPO with recent random improvements
-> L31: $ python train.py
+> L39: import torch
+> L104: For gymnasium environments, pass `terminated` and `truncated` directly and let `calc_gae` derive the masks - boots
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `eac8b2556f90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c19751587b5b` · [字段定义](../../DATASET.md)*

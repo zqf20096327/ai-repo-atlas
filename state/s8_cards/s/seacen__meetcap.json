@@ -1,1 +1,85 @@
-{"fn": "seacen/meetcap", "sha": "5bf81b42e618", "source": "readme", "identity": {"one_liner": "本地实时转录会议、生成纪元并支持 AI agent 驱动的会议助手", "review": "面向参会者的桌面会议记录应用：录制任意应用、浏览器标签或会议室中的会议，实时生成摘要与术语解释，会后经二次转写修正误听后生成纪要，并导出 Word/PDF；支持中英混说转写、说话人自动区分与术语表学习。所有音频在本机转写不上传；纪要生成可选本机 agent、自有 API key 或内置本地模型。纪要为 Markdown 文件，可存于 iCloud/OneDrive/Obsidian vault。非开源，本仓库承载发行版与 agent skill。", "highlights": ["会议全程本机转写，录音不上传，本地模型下文本也不出本机", "中英混说实时字幕与二遍精转，纪要可导出 Word/PDF", "说话人自动区分，确认一次后在后续会议中识别同一人", "支持 Claude Code、Codex 等 20+ agent 驱动录制、检索与纪要"], "use_cases": ["开会走神或遇到陌生话题时靠实时摘要跟上进度", "保密会议在本机完成转写，纪要用公司自有 AI 或本地模型", "会后一键导出纪要发给团队", "事后用 AI 检索历次会议中谁说了什么、定了什么"]}, "filters": {"ai_role": "ai-native", "license_risk": "none", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["会议纪要", "本地转写", "说话人分离", "AI agent", "隐私"], "domain": "生产力/会议工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["anthropic"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["提供简体中文界面", "中英混合转写支持"]}, "trust": {"confidence": "high", "evidence": ["L21: Record any meeting you want, free, for as long as you like. If your mind drifts or the topic is new, live summaries catc", "L28: - **Some meetings can't leave the room.** Your recording is transcribed, speaker by speaker, on your computer and stays ", "L73: - **From your agent.** Tell your agent \"record this one\" and it does. Mid-meeting, ask what you missed. Afterward, get t"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "seacen/meetcap",
+ "sha": "5bf81b42e618",
+ "source": "readme",
+ "identity": {
+  "one_liner": "本地实时转录会议、生成纪元并支持 AI agent 驱动的会议助手",
+  "review": "面向参会者的桌面会议记录应用：录制任意应用、浏览器标签或会议室中的会议，实时生成摘要与术语解释，会后经二次转写修正误听后生成纪要，并导出 Word/PDF；支持中英混说转写、说话人自动区分与术语表学习。所有音频在本机转写不上传；纪要生成可选本机 agent、自有 API key 或内置本地模型。纪要为 Markdown 文件，可存于 iCloud/OneDrive/Obsidian vault。非开源，本仓库承载发行版与 agent skill。",
+  "highlights": [
+   "会议全程本机转写，录音不上传，本地模型下文本也不出本机",
+   "中英混说实时字幕与二遍精转，纪要可导出 Word/PDF",
+   "说话人自动区分，确认一次后在后续会议中识别同一人",
+   "支持 Claude Code、Codex 等 20+ agent 驱动录制、检索与纪要"
+  ],
+  "use_cases": [
+   "开会走神或遇到陌生话题时靠实时摘要跟上进度",
+   "保密会议在本机完成转写，纪要用公司自有 AI 或本地模型",
+   "会后一键导出纪要发给团队",
+   "事后用 AI 检索历次会议中谁说了什么、定了什么"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "none",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "会议纪要",
+   "本地转写",
+   "说话人分离",
+   "AI agent",
+   "隐私"
+  ],
+  "domain": "知识与检索",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "anthropic"
+  ],
+  "scenario_tags_v2": [
+   "asr",
+   "document-qa"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "提供简体中文界面",
+   "中英混合转写支持"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L21: Record any meeting you want, free, for as long as you like. If your mind drifts or the topic is new, live summaries catc",
+   "L28: - **Some meetings can't leave the room.** Your recording is transcribed, speaker by speaker, on your computer and stays ",
+   "L73: - **From your agent.** Tell your agent \"record this one\" and it does. Mid-meeting, ask what you missed. Afterward, get t"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

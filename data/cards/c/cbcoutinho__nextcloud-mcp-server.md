@@ -2,9 +2,9 @@
 
 ⭐ 432 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/cbcoutinho/nextcloud-mcp-server) · 个人维护
 
-**将 AI 助手接入 Nextcloud 数据的独立 MCP 服务器**
+**把 AI 助手接入 Nextcloud 实例的 MCP 服务器**
 
-面向 Claude Code、IDE 等外部 MCP 客户端的独立 MCP 服务器，可部署于 Docker、VM、Kubernetes 或本地，与 Nextcloud 实例解耦运行。提供覆盖 10+ 个 Nextcloud 应用的 110+ 个 MCP 工具，支持笔记、日历、联系人、文件（WebDAV）、Deck、邮件、Talk 等的 CRUD 操作。认证支持应用专用密码（Basic Auth）及 Login Flow v2 多用户模式；可选实验性语义搜索（RAG）依赖 Qdrant 与嵌入服务；支持 PDF/DOCX/图像的 OCR 与文本抽取。
+独立的 Model Context Protocol 服务器，运行在 Nextcloud 之外（Docker、Kubernetes、VM 或本地），供 Claude Code、IDE 等外部 MCP 客户端调用，通过自然语言对 Nextcloud 数据执行增删改查。提供 110+ 个工具覆盖 Notes、Calendar、Contacts、Files、Deck 等 10+ 应用，支持 Basic Auth 应用密码与 Login Flow v2 多用户认证，可选启用基于 Qdrant 与 Ollama 的语义搜索实验性 RAG 管线及 PDF/DOCX/图像的 OCR 文本提取。需自备 Nextcloud 实例与应用密码。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 110+ MCP 工具覆盖 Notes、Calendar、Contacts、Files 等 10+ 个 Nextcloud 应用
-- 多用户认证支持 Basic Auth 与 Login Flow v2（OAuth 接入客户端）
-- 实验性语义搜索：向量检索笔记/文件/新闻/Deck 卡片/邮件（需 Qdrant + Ollama）
-- PDF、DOCX、图像的 OCR 与文本抽取，支持 streamable-http 与 stdio 传输
+- 110+ MCP 工具覆盖 10+ 个 Nextcloud 应用的 CRUD 操作
+- 可选语义搜索（实验性）：需 Qdrant 向量库与 Ollama 嵌入服务
+- PDF/DOCX/图像 OCR 与文本提取，带进度通知
+- 支持 streamable-http 与 stdio 两种传输方式及按工具名禁用、标签排除敏感文件
 
 ## 适用场景
 
-- 让 Claude 等 AI 助手通过自然语言创建笔记、管理日历与联系人
-- 通过 MCP 客户端检索和操作 Nextcloud 中的文件与邮件
-- 为 Nextcloud 内容搭建语义检索（RAG）管道
+- 用 Claude 等 AI 助手通过对话管理我的 Nextcloud 笔记、日历与联系人
+- 让 AI 助手在我的 Nextcloud 文件上做 OCR 与语义检索
+- 团队多用户场景下通过 OAuth/Login Flow v2 接入 AI 客户端
 
 ## 场景标签
 
-`RAG` `语义搜索` `文档解析` · 领域:知识与检索
+`RAG` `语义搜索` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: **A production-ready MCP server that connects AI assistants to your Nextcloud instance.**
 > L11: This is a **dedicated standalone MCP server** designed for external MCP clients like Claude Code and IDEs. It runs 
-> L60: - **110+ MCP Tools** - Comprehensive API coverage across 10 Nextcloud apps
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `6f5eaaa365ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cbac4447aa2f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Weaxs/stock-analysis-plugin) · [官网](https://www.npmjs.com/package/stock-analysis-plugin) · 个人维护 · 中文 README
 
-**给 AI Agent 用的多市场股票研究工具箱**
+**给 AI Agent 用的六市场股票研究工具箱**
 
-以插件/MCP 服务器形式供 AI Agent 调用的股票研究工具集，覆盖 A 股、港股、美股、日股、韩股、台股六个市场，包含 76 个工具与 21 个 Skills，功能涵盖个股分析、全市场多因子选股、YAML 策略回测与盘后复盘。11 个数据源按优先级自动容灾，大部分功能无需 API Key。同一套 Python 工具通过不同安装命令接入 Pi Agent、Hermes、OpenClaw、DeepSeek Harness，或作为 MCP 服务器供 Claude Desktop、Cursor 等客户端使用；另有 dsh 侧栏股票仪表盘。
+以 Python 工具集形式发布的股票研究插件：77 个工具覆盖行情/K线、财务、资金流、龙虎榜、SEC 申报等数据获取，技术指标分析、多因子选股、YAML 策略回测、盘后复盘、持仓风控与 DCF 估值，另附 22 个按需调用的方法论 Skill。同一套工具通过插件机制接入 Pi Agent、Hermes、OpenClaw、DeepSeek Harness，也可作为 MCP 服务器供 Claude Desktop、Cursor 等客户端调用。需 Python ≥ 3.10，大部分功能无需 API Key；未配置的数据源自动跳过。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 76 个工具 + 21 个 Skills，覆盖分析、筛选、回测、复盘
-- 11 个数据源按优先级自动 Failover，未配 Key 的自动跳过
-- 同时适配 Pi/Hermes/OpenClaw/dsh 及任意 MCP 客户端
-- 无状态研究与风险计算工具不保存账户数据
+- 77 个工具 + 22 个 Skills，覆盖 A/HK/US/JP/KR/TW 六市场
+- 11 个数据源按优先级 Failover，未配 Key 自动跳过
+- YAML 描述策略回测，支持组合再平衡与定投 DCA
+- 无状态研究工具不保存账户与持仓数据
 
 ## 适用场景
 
-- 用自然语言让 Agent 分析个股并生成研报
-- 按估值、市值等条件做多因子全市场选股
-- 用 YAML 描述策略做回测与参数优化
-- 每日盘后复盘指数、板块与市场情绪
+- 用自然语言让 Agent 汇总个股的行情、财务、资金流与舆情研报
+- 按 PE/市值等条件做多因子全市场选股
+- 用 YAML 定义策略做回测与参数优化
+- 盘后做指数、涨停池、龙虎榜与市场情绪复盘
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L8: 给 AI Agent 用的股票研究工具箱，覆盖 **A 股、港股、美股、日股、韩股、台股**。装进你常用的 Agent 后，直接用自然语言查行情、做个股分析、全市场选股、写策略回测、做盘后复盘。
 > L10: 同一套 Python 工具同时支持 Pi Agent、Hermes Agent、OpenClaw、DeepSeek Harness (dsh)，也能作为 MCP 服务器接入 Claude Desktop、Cursor、WorkBu
-> L27: 一共 76 个工具、21 个 Skills，11 个数据源自动容灾。大部分功能不需要任何 API Key。
+> L31: 需要本机有 **Python ≥ 3.10**。插件安装时会在包目录下创建 `.venv` 并装好依赖；dsh 和 OpenClaw 默认不执行安装脚本，处理方法见下方注意事项。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8c035bd49abd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9b5d86cee67d` · [字段定义](../../DATASET.md)*

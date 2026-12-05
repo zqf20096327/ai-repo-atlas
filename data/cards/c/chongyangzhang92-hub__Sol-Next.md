@@ -2,9 +2,9 @@
 
 ⭐ 130 · Kotlin · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next) · [官网](https://solnext.app) · 个人维护 · 中文 README
 
-**Android 手机 AI 智能体：后台虚拟屏自动操作真实 App**
+**把安卓手机变成后台自主操作应用的 AI 智能体**
 
-面向 Android 10–16 的移动端 AI 智能体应用，通过后台独立虚拟屏自动执行跨应用任务（如搜索、沟通、消息、表格处理），支持多任务并发与长期后台任务。采用 Rust 2024 + Kotlin 构建，内置 54 项本地离线工具（语音、地图、二维码、办公、音频等），高危操作（支付、发消息）默认暂停交由人工确认。公开版零内置 API 密钥（BYOK），支持 DeepSeek、OpenAI 等云端及本地 Ollama 接入。以 ARM64/universal APK 分发，源码在 Source-Available 许可下公开，二次开发与商用须获作者书面授权。
+面向安卓用户的手机自动化 agent：在一台手机上运行四个独立后台虚拟屏（Android 10–17，1080p），通过读取屏幕、点击与输入执行跨应用任务，覆盖购物比价、游戏挂机、日程、办公文件编辑、来电处理与个人记忆索引等场景，提供 460+ 预置工作流与本地 mini-app 生成。支付类操作会中断并要求人工确认。以 ARM64/通用 APK 分发，支持 BYOK 自带 API key 或指向私有服务器，54+ 工具可无模型运行。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 后台独立虚拟屏执行真实 App 操作，不占用前台主屏
-- 54 项本地离线核心工具零 Token 完成，高危动作人工确认
-- BYOK 接入 DeepSeek/OpenAI/Anthropic/Gemini/本地 Ollama
-- 提供 APK 下载与 SHA-256 签名校验
+- 一台手机运行四个独立后台虚拟屏，主屏幕不被占用
+- 屏幕读取与自校验的跨应用自动化，弹窗自动恢复
+- 游戏可在后台画中画自主游玩，内置充值锁防止误付费
+- BYOK：自带 API key 或私有服务器，54+ 本地工具可无模型运行
 
 ## 适用场景
 
-- 让智能体在后台代为操作手机 App 完成搜索与沟通流程
-- 在主力机上运行不干扰日常使用的自动化任务
-- 断网环境下使用离线语音、地图、二维码等本地工具
+- 一句话完成跨应用操作：从聊天取地址、查地图、写入日程
+- 后台自动跑游戏日常任务，主屏同时使用手机
+- 两个虚拟屏同时打开电商 App 做比价
+- 生成离线可用的迷你应用并固定到主屏
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **手机智能体 · 智能 App · 面向 Android 10–16 的原生 Rust 2024 + Kotlin 移动 AI 智能体与自研端侧套件（`v0.2.0` 正式版）**
-> L20: **Sol Next 是一款能真正放进 Android 主力机日用的手机 AI 智能体与原生自研端侧套件。**
-> L56: > **最佳性能与性价比体验建议**：推荐使用 **DeepSeek 官方直连 API**（`https://api.deepseek.com/v1`）——输入完 API Key 后点击**「拉取模型」**，优先选择 **Flas
+> L9: **Your pocket productivity agent.**
+> L13: Sol Next turns the Android phone in your hand into four more phones. Real apps. Real games. Real taps, real typing,
+> L15: You give it one sentence. Sol finds the right buttons, handles the pop-ups, reads the screen to check its own work,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `59047cf0033f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dfd39fc83c71` · [字段定义](../../DATASET.md)*

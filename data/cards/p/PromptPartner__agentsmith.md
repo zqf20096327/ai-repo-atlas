@@ -2,9 +2,9 @@
 
 ⭐ 145 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护 · 中文 README
 
-**给编码 agent 的通用运行框架：任务界定+验证证据+交接**
+**给编码 agent 加验证与凭据的开源约束工具**
 
-围绕 Claude Code、Codex 等编码 agent 的开源运行框架，通过向导式安装脚本将项目规则、完成定义与验证检查写入仓库，生成 AGENTS.md、verify.conf 与状态文件，记录失败测试、验证输出、回执与可续接的交接信息，并提供九类按工作类型的配置档案（软件开发、DevOps、文档、数据、安全审计等）。支持 macOS/Windows/Linux 独立构建包、由 agent 读取安装指南自动安装、以及源码构建三种途径。
+AgentSmith 是一个面向编码 agent 的开源 harness：在 Claude Code、Codex 等 agent 外围提供精简规则层与项目自有检查。核心机制包括 `agentsmith verify` 运行 `.harness/verify.conf` 中的检查并记录回执、无人值守 maker/checker 沙箱运行（无网络、预算与次数上限）、以及对比 lean/guided/无规则三种配置的事前固定评测。提供独立可执行文件安装（含运行时，无需 Python），另有向导式引导设置与让 agent 按 AGENT-INSTALL.md 自装的路径。安装脚本未签名，macOS/Windows 可能需系统确认。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 九类工作档案与 autonomous-loops 高级修饰符
-- 独立构建包含自带运行时，无需 Python
-- 自动生成 AGENTS.md 并为 Claude Code 生成 CLAUDE.md
-- 本地记忆检索 agentsmith memory 与配置审计 agentsmith audit-config
+- `agentsmith verify` 运行项目检查并写回执（proof before done）
+- 精简规则约 100 行，`--tier guided` 为小型/本地模型保留完整流程规则
+- 无人值守 maker/checker：沙箱、无网络、预算与尝试上限
+- 9 种工作 profile 定义'完成'的证明标准
 
 ## 适用场景
 
-- 让编码 agent 在修改代码前先定义完成检查并保留验证证据
-- 为现有项目添加可随仓库协作评审的 agent 规则与验证脚手架
-- 为不同工作类型（文档、数据、营销、安全审计）配置对应的验收标准
-- 以 maker/checker 方式进行限定范围的受控 agent 运行
+- 给现有项目的编码 agent 加最小规则与可复核检查
+- 带预算与合并人把关的无人值守 agent 运行
+- 对比不同规则档位对任务通过率的实际影响
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: # AgentSmith — the open-source harness for coding agents
-> L26: AgentSmith: project rules and configured checks around Claude Code or Codex; understand and bound the task, verify 
-> L36: ## Set up AgentSmith
+> L22: Your agent can do the work. AgentSmith makes it prove the result. It runs your project's own
+> L40: AgentSmith, state December 2026: lean rules and your project's checks around Claude Code or Codex; understand and b
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `43d6ad4e4aab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5afc0b00056a` · [字段定义](../../DATASET.md)*

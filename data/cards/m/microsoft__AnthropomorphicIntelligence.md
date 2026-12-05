@@ -2,15 +2,15 @@
 
 ⭐ 159 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/AnthropomorphicIntelligence) · 组织维护
 
-**微软拟人化智能研究项目集：评测与推进类人心智的 AI**
+**微软拟人化智能研究集合：模型、基准与社交模拟技术**
 
-微软维护的研究仓库，围绕“拟人化智能”收集并开发多项技术：PCC 嵌入式上下文压缩技术；MotiveBench（200 场景/600 任务的类人动机评测）、SocialCC（3,060 个跨 60 国文化能力场景）、LearnArena（LLM 学习能力评测）、PersonaArena（角色扮演模拟与多智能体评审）四个基准；HumanLLM 人类行为建模基础模型（基于 Cognitive Genome 数据集）；Proact-VL 实时主动交互 VideoLLM 框架（基于 Qwen-VL 系列）。README 未给出安装运行说明，各子项目细节需见各自目录。
+微软维护的研究项目集合，围绕拟人化智能目标组织 8 个子项目：PCC 上下文压缩、MotiveBench/LearnArena/SocialCC 动机·学习·文化能力基准、PersonaArena 角色扮演模拟评估、HumanLLM 个性化人类行为理解与模拟基础模型、Proact-VL 实时视频 companion 框架、Social-R1 轨迹级强化学习社交推理。面向 AI 研究者，README 未给出各子项目的安装与运行说明，仅介绍技术原理与目标。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 4 个评测基准：动机、文化能力、学习能力、角色扮演
-- HumanLLM：基于多平台真实用户记录的人类行为建模模型
-- PCC：嵌入式的长上下文压缩框架
-- Proact-VL：基于 Qwen-VL 系列的实时主动视频交互框架
+- 8 个子项目：模型（HumanLLM、Proact-VL、Social-R1）与基准（MotiveBench、SocialCC、LearnArena）并存
+- MotiveBench 提供 200 个场景与 600 个推理任务的多层动机评测
+- SocialCC 含 60 国 3,060 个人工编写的跨文化交互场景
+- HumanLLM 基于 Reddit/Twitter/Blogger/Amazon 等平台记录构建的 Cognitive Genome Dataset
 
 ## 适用场景
 
-- 评测 LLM 的类人动机与文化胜任力
-- 构建拟人化 AI 陪伴或社会模拟研究
-- 跟进微软在人类中心 AI 方向的研究产出
+- 评估 LLM 的类人动机、文化能力与学习能力
+- 构建角色扮演与大规模社会模拟场景
+- 训练能预测用户行为与偏好的个性化模型
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L21: This repository gathers and develops various techniques that contribute toward these objectives.
 > L23: ## Techniques & Sub-Projects
+> L78: **HumanLLM** is a human-centric foundation model designed to enable large language models to understand and simulat
+> L89: **Proact-VL** is a general framework that shapes multimodal language models into proactive, real-time interactive a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `c9d0e4dc355a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9888f23c19ca` · [字段定义](../../DATASET.md)*

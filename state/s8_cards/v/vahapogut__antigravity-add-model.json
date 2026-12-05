@@ -1,1 +1,84 @@
-{"fn": "vahapogut/antigravity-add-model", "sha": "3d4c959f5f78", "source": "readme", "identity": {"one_liner": "为 Google Antigravity 接入自定义 LLM 供应商的代理补丁", "review": "针对 Google Antigravity 的非官方插件：通过本地代理拦截其 Cloud Code API 流量，在设置中添加外部 API 供应商与本地模型，并在聊天选择器中切换。提供可选网关（请求历史、fallback 链、浏览器仪表盘）、Google 账号池、子代理自定义模型路由、请求重试与熔断。安装方式为源码构建后打补丁，带备份与回滚机制。README 明确警告该用法可能违反 Google 服务条款，账号存在被暂停的风险。", "highlights": ["本地代理拦截 Cloud Code API，添加 OpenAI/Anthropic/Gemini/Ollama 等供应商", "可选网关：路由、历史、fallback 链与浏览器仪表盘", "本地模型发现与供应商目录在线拉取", "安装器做版本备份并支持回滚"], "use_cases": ["在 Antigravity 中使用本地 Ollama/LM Studio 模型", "接入自有 API key 的第三方模型供应商", "通过账号池管理多个 Google 账号的配额"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": null, "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["LLM代理", "IDE工具", "模型接入", "本地模型"], "domain": "LLM 基础设施/代理工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["openrouter", "ollama", "vllm", "together", "deepseek", "groq"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L6:  Model management for the desktop app, Antigravity IDE, and an optional gateway.", "L20: Add external API providers and local models alongside Antigravity's built-in models. Configure them in Settings, switch ", "L44: |**Connect your providers**|OpenAI, Anthropic, Gemini, OpenRouter, Cloudflare Workers AI, and other compatible APIs; loc"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "vahapogut/antigravity-add-model",
+ "sha": "3d4c959f5f78",
+ "source": "readme",
+ "identity": {
+  "one_liner": "为 Google Antigravity 接入自定义 LLM 供应商的代理补丁",
+  "review": "针对 Google Antigravity 的非官方插件：通过本地代理拦截其 Cloud Code API 流量，在设置中添加外部 API 供应商与本地模型，并在聊天选择器中切换。提供可选网关（请求历史、fallback 链、浏览器仪表盘）、Google 账号池、子代理自定义模型路由、请求重试与熔断。安装方式为源码构建后打补丁，带备份与回滚机制。README 明确警告该用法可能违反 Google 服务条款，账号存在被暂停的风险。",
+  "highlights": [
+   "本地代理拦截 Cloud Code API，添加 OpenAI/Anthropic/Gemini/Ollama 等供应商",
+   "可选网关：路由、历史、fallback 链与浏览器仪表盘",
+   "本地模型发现与供应商目录在线拉取",
+   "安装器做版本备份并支持回滚"
+  ],
+  "use_cases": [
+   "在 Antigravity 中使用本地 Ollama/LM Studio 模型",
+   "接入自有 API key 的第三方模型供应商",
+   "通过账号池管理多个 Google 账号的配额"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "LLM代理",
+   "IDE工具",
+   "模型接入",
+   "本地模型"
+  ],
+  "domain": "Agent 开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "openrouter",
+   "ollama",
+   "vllm",
+   "together",
+   "deepseek",
+   "groq"
+  ],
+  "scenario_tags_v2": [
+   "model-gateway"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L6:  Model management for the desktop app, Antigravity IDE, and an optional gateway.",
+   "L20: Add external API providers and local models alongside Antigravity's built-in models. Configure them in Settings, switch ",
+   "L44: |**Connect your providers**|OpenAI, Anthropic, Gemini, OpenRouter, Cloudflare Workers AI, and other compatible APIs; loc"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

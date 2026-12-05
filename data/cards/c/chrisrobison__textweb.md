@@ -2,9 +2,9 @@
 
 ⭐ 104 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chrisrobison/textweb) · [官网](https://textweb.net) · 个人维护
 
-**为 AI agent 渲染网页文本网格的工具，无需截图与视觉模型**
+**给 AI agent 用的网页文本网格渲染器，无需截图**
 
-TextWeb 将网页渲染为保留空间布局的结构化文本网格，交互元素带 [ref] 编号供 agent 点击/输入，替代截图+视觉模型路径。基于真实 Chromium 渲染（Playwright），支持完整 JS 执行；提供 MCP Server、OpenAI/Anthropic function calling 工具定义、LangChain/CrewAI 集成、HTTP API 与 Node.js 库五种接入方式；支持增量 diff 快照、模态隔离、会话状态持久化与稳定 CSS 选择器生成。MIT 许可，npm 全局安装。
+基于 Playwright 的 Node 库/CLI/服务：用真实浏览器执行 JavaScript 后，将网页映射为保留空间布局的文本网格，交互元素以 [ref] 编号标注，供 LLM 直接读取并发出 click/type 等指令。提供 CLI、HTTP API、Node 库、MCP 服务器及 14 个 textweb_* 工具，另有 OpenAI/Anthropic function calling、LangChain、CrewAI 集成。README 中标注了未验证部分（live 测试、速度与体积数字），并声明仅文本输出丢失图像与颜色信息。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ TextWeb 将网页渲染为保留空间布局的结构化文本网格，交互元
 
 ## 能力要点
 
-- 将网页渲染为 2-5KB 文本网格，保留空间布局并标注可交互 [ref] 元素
-- 真实 Chromium 渲染，完整 JS/CSS/动态内容支持，无需视觉模型
-- MCP Server、function calling、LangChain/CrewAI、HTTP API、Node.js 库五种接入方式
-- diff 快照下 ref 编号跨快照稳定，模态隔离阻止无效点击
+- 将网页渲染为保留空间布局的文本网格，交互元素带 [ref] 编号
+- 提供 CLI、HTTP API、Node 库与 MCP 服务器（14 个 textweb_* 工具）多种集成方式
+- 支持弹性列压缩、模态隔离、快照 diff 与 ref 稳定编号
+- 完整 JavaScript 执行，无需视觉模型
 
 ## 适用场景
 
-- 让 LLM agent 直接读取网页并按 ref 编号执行点击/输入操作
-- 替代截图+视觉模型方案，降低 token 与成本开销
-- 为 Claude Desktop/Cursor 等客户端添加网页浏览能力
-- 多步表单/ATS 申请流程等需要会话保持与异步等待的 agent 工作流
+- 让 agent 以文本方式浏览和操作网页，替代截图+视觉模型流程
+- 通过 MCP 给 Claude Desktop/Cursor 等客户端添加网页浏览工具
+- 多步表单填写等需要稳定 ref 编号与 diff 的 agent 流程
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ TextWeb 将网页渲染为保留空间布局的结构化文本网格，交互元
 ## 证据(README 行号)
 
 > L3: **A text-grid web renderer for AI agents — see the web without screenshots.**
-> L45: TextWeb works with any AI agent framework. Pick your integration:
+> L28: `AgentBrowser` (`src/browser.js`) wraps Playwright. The CLI, HTTP server and MCP server are thin front-ends over th
+> L109: TextWeb works with any AI agent framework. Pick your integration:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ecd0ab2be40c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c2e494c4774e` · [字段定义](../../DATASET.md)*

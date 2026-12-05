@@ -33,7 +33,7 @@ ANGRA 是 Oblivion 开发的 Windows 桌面 AI 工作台，将语言模型接入
 
 ## 场景标签
 
- · 领域:AI 桌面应用/agent 编排
+`网络安全` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 

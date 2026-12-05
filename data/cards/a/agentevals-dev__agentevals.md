@@ -2,9 +2,9 @@
 
 ⭐ 172 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
 
-**基于 OpenTelemetry 遥测为 agent 行为打分的评测工具**
+**给 agent 开发者的 OpenTelemetry 轨迹评测工具**
 
-agentevals 接收 agent 已产出的 OpenTelemetry OTLP 遥测（HTTP/gRPC、实时或文件），将 GenAI span 与日志事件解析为轮次、工具调用、token 与回答，对黄金评测集打分，结果以 gen_ai.evaluation.result 事件回传管道。评分读取已录制遥测，不需重跑 agent、不消耗 agent token。提供 CLI（CI 用）、Web UI、REST/gRPC API、MCP server 与 Helm chart；内置工具轨迹与响应匹配判定、LLM judge 与 rubric，可自定义任意语言的 evaluator。项目处于活跃开发期，README 声明可能有破坏性变更。
+作为 OTLP 目的地运行的 agent 行为评测框架：接收 agent 已产生的 OpenTelemetry 遥测（HTTP/gRPC、实时或文件），将 GenAI span 与日志事件解析为轮次、工具调用与回答，对照黄金评测集打分，结果以 gen_ai.evaluation.result 事件回传。评测不重跑 agent、不消耗 agent token；提供确定性指标（工具轨迹、回答匹配）、LLM judge 与 rubric、任意语言的自定义评测器。提供 CLI、Web UI、gRPC API、MCP server，可 pip 安装或 Docker/Helm 部署。项目处于活跃开发期，可能存在破坏性变更。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ agentevals 接收 agent 已产出的 OpenTelemetry OTLP 遥测（HTTP/gRPC、实
 
 ## 能力要点
 
-- 从既有 OTLP 遥测评分，无需 SDK 重跑 agent
-- 确定性指标（工具轨迹/响应匹配）与 LLM judge、rubric、自定义 evaluator
-- CLI 离线评分、Web UI 检查、MCP server、gRPC API 与 Helm/Kubernetes 部署
-- 结果以 gen_ai.evaluation.result 事件回传原管道
+- 从已有 OTel 遥测打分，无需重跑 agent 或托管平台
+- OTLP HTTP/gRPC 输入，结果以 gen_ai.evaluation.result 事件输出
+- 内置指标源自 Google ADK，支持 LLM judge、rubric 与自定义评测器
+- CLI/REST/gRPC/Web UI/MCP server 多种运行形态，可离线评测文件
 
 ## 适用场景
 
-- 在 CI 中对 trace 文件评分，用退出码门控部署
-- 不重跑 agent、不耗 token 地重复评测同一 run
-- 在 Web UI 实时查看 live session 的工具调用并打分
-- 把评测结果作为 OTel 事件接入现有可观测管道
+- 在 CI 中用轨迹文件与阈值门控 agent 部署
+- 对已录制 trace 离线重复评测，不消耗 token
+- 接入现有 OpenTelemetry 管道，在 Collector 后挂载评测
+- 通过 Web UI 实时观察 live agent 会话并打分
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ agentevals 接收 agent 已产出的 OpenTelemetry OTLP 遥测（HTTP/gRPC、实
 
 > L22: agentevals scores AI agent behavior from the OpenTelemetry telemetry your agent already produces. It is an OTLP des
 > L27: * **Gates and judges.** Tool trajectory and response matching for deterministic pass/fail, LLM judges and rubrics f
+> L28: * **Local first.** One `pip install`. CLI for CI, web UI for inspection, MCP server for assistants, Helm chart for 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `028ef02e25bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `66689eb7b2a5` · [字段定义](../../DATASET.md)*

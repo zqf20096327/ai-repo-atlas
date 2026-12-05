@@ -2,9 +2,9 @@
 
 ⭐ 144 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rustytensor/pi-thinking-steps) · [官网](https://www.npmjs.com/package/pi-thinking-steps) · 个人维护
 
-**Pi 终端扩展：以三种模式结构化展示模型推理步骤**
+**Pi 终端代理的思考过程可视化扩展：三模式展示与审查导出**
 
-面向 Pi（终端 AI 代理）的 TypeScript 扩展，将提供商返回的推理流渲染为 TUI 面板，提供 collapsed/summary/expanded 三种显示模式、可切换的 token 速率页脚（Alt+Shift+T）。支持通过 /thinking-steps 命令导出会话推理树为 JSON/Markdown（含分支结构、模式 0600 权限），提供只读的会话内 review 浏览器、verbatim 查看与字面量搜索。不改动原文、不生成推理内容，无法恢复被提供商隐藏的思考块；导出功能要求持久化会话。
+面向 Pi 终端代理的扩展，将提供商返回的原始推理流渲染为结构化 TUI 视图，保持源文本含义不变。提供 collapsed/summary/expanded 三种显示模式、会话内审查浏览器、JSON/Markdown 导出（按当前分支或全部分支）、可选择的自动快照（默认关闭）、页脚令牌速率显示，以及字面文本搜索与原文查看。模式设置支持会话/项目/全局三级持久化；导出文件为 owner-only 权限，包含隐私范围说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三种思考面板模式：collapsed/summary/expanded，Alt+T 切换
-- JSON/Markdown 导出会话推理树，支持当前分支或全部分支
-- 只读 review 浏览器与 verbatim 原文查看、字面量搜索
+- 三种显示模式（collapsed/summary/expanded）与 Alt+T 切换
+- JSON/Markdown 会话思考树导出与内置只读审查浏览器
+- 页脚与消息区令牌速率统计（Alt+Shift+T 切换会话均值）
 - 会话/项目/全局三级模式持久化与恢复优先级
 
 ## 适用场景
 
-- 在终端里快速浏览模型的长推理流程
-- 导出会话推理记录供事后审阅
-- 查看每条回复的输入/输出 token 速率
+- 在终端中快速浏览模型的推理路径而不读完整转录
+- 导出会话思考树供离线审查或存档
+- 按字面关键词在会话的提示/回复/思考文本中定位内容
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5:  Faithful, terminal-native thinking visualization for Pi.
 > L16: Pi already exposes provider thinking, but raw reasoning streams are hard to scan in a real terminal. Pi Thinking St
-> L31: - **Three focused modes** — `collapsed`, `summary`, `expanded`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `d0475c0ea798` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4d6b29b62456` · [字段定义](../../DATASET.md)*

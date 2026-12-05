@@ -2,9 +2,9 @@
 
 ⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/intelligo-dev/intelligo) · [官网](https://intelligo.dev) · 组织维护
 
-**为垂直 AI SaaS 提供鉴权、计费、执行边界等应用层框架**
+**为垂直 AI SaaS 提供认证/工作区/计费/额度/审计的应用框架**
 
-Intelligo 自述为垂直 AI SaaS 的应用框架，补齐 agent 之外的部分：认证、多租户工作区、计划/功能门控、额度预留与结算、计量计费、审计。AI 路由保持用户框架原写法，框架只做 admit→run→settle 边界记录，不提供 agent 抽象。页面以 shadcn registry 区块源码安装，配置与文案隔离以保留升级能力。技术栈 Next.js 16/TypeScript/PostgreSQL+pgvector，单库无 Redis。限制：非 AI 框架、非组件库、非托管平台，需自行部署为 Next.js 应用；无运行时插件系统。
+面向构建垂直 AI SaaS 的应用框架：把模型之外的部分——认证与多租户工作区、计划与功能门控、额度预留与按用量结算、Stripe 计费、审计事件、Postgres 任务队列——做成可升级的 npm 包，以 Next.js 应用形式部署。Agent 部分由开发者自带框架（如 Vercel AI SDK、Mastra），Intelligo 只在执行两侧做准入（额度持有、计划校验）与结算（CAS 防重复计费）。页面以 shadcn registry block 形式安装为源码，变体隔离在配置与多语言消息文件中。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Intelligo 自述为垂直 AI SaaS 的应用框架，补齐 agent 之外的部分
 
 ## 能力要点
 
-- 执行边界：admit 检查计划并冻结额度，settle 按实际 token 用 compare-and-swap 结算
-- 页面以 registry 区块安装为源码，定制内容隔离在配置与消息文件中
-- 模型 id 为注册表键，无定价的 id 在准入时拒绝并触发架构测试失败
-- services 以可升级 npm 包交付，带单元、真实数据库与架构测试
+- 执行边界机制：begin→你的框架→complete/settle，最坏成本预持有、CAS 结算防重复计费
+- 模型 id 作为带单价的 registry key，未注册价格在准入时拒绝并触发架构测试
+- 认证、计费、审计、任务队列等 11 个 npm 包，单一 PostgreSQL（pgvector），无 Redis
+- 页面以 shadcn registry block 安装为源码，配置文件保留自定义变体
 
 ## 适用场景
 
-- 搭建垂直领域 AI SaaS，直接获得租户、计费、额度与审计能力
-- 用 Vercel AI SDK 或 Mastra 写 agent，同时接入用量结算与扣费
-- 从脚手架创建带 chat、dashboard、billing 设置页的应用
-- 以多租户工作区+ Stripe 订阅/额度包方式向客户收费
+- 从零搭建面向特定行业的 AI SaaS，复用租户与计费层
+- 自带 agent 框架，只需补齐额度控制与按 token 计费
+- 需要审计记录每次 AI 运行的成本与拒绝原因
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Intelligo 自述为垂直 AI SaaS 的应用框架，补齐 agent 之外的部分
 
 ## 证据(README 行号)
 
+> L3: **The application framework for vertical AI SaaS.**
 > L36: Intelligo ships the second half finished and stays out of the first. There is no `IntelligoAgent`, no wrapper aroun
 > L53: It is **not** an AI framework or a wrapper over one, not a component library, not a hosted platform — you deploy it
-> L89: - **Admit** — the plan is checked through a port, the worst-case cost is held against the workspace's credits, and 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `e1803d9eefca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `869e06c83b1c` · [字段定义](../../DATASET.md)*

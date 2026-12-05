@@ -2,9 +2,9 @@
 
 ⭐ 184 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
 
-**面向个人投资者的 DeepSeek 多资产投资顾问 agent**
+**DeepSeek 驱动的多资产个人投资顾问 agent：风险画像与配置方案**
 
-以 DeepSeek tool-calling 驱动的多资产投资顾问 agent，覆盖股票/基金、债券、黄金、加密货币与期货。量化核心完全确定性（无 LLM 也可运行），LLM 仅作为对话接口，通过 27 个工具调用核心；按投资者适当性分层（C1–C5）与资金规模分层双重约束输出配置方案，并集成宏观/地缘情报、因子库自进化、家族办公室全球布局与 Streamlit 仪表盘。声明为研究/工程材料，输出不构成持牌投资建议。
+面向个人投资者的多资产投资顾问 agent，覆盖股票/基金/债券/黄金/加密货币/期货。核心量化部分完全确定性（无需 LLM 也可运行），LLM 作为对话接口通过 27 个工具驱动：问卷加对话推断完成 C1–C5 适当性分级，按分层次约束做配置，融合宏观/地缘/因子情报，支持因子自进化、家族办公室全球布局、蒙特卡洛模拟与风险归因。含工具调用的参数校验、预算限制与提示注入防护。输出不构成持牌投资建议。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 确定性量化核心 + LLM 作为对话接口，27 个工具调用
-- C1–C5 适当性分层与资金规模双重门槛校验
-- 因子自进化（KB 导入、实证 IC 学习）与 Factor Forge 集成
-- 工具流量按不可信输入处理：参数校验、预算上限与提示注入防护
+- 27 个 LLM 工具驱动的确定性量化核心（无 LLM 也可出计划）
+- 问卷 + 对话推断的 C1–C5 适当性双门槛约束
+- 可选接入 Kairos 量化套件与 factor-forge 因子管线
+- 工具流量双向不可信处理：JSON schema 校验、预算上限、提示注入清洗
 
 ## 适用场景
 
-- 为个人投资组合生成多资产配置方案
-- 按适当性等级筛选匹配的投资策略
-- 构建并验证自定义因子并做横截面打分
-- 家族办公室场景下的全球资产布局评估
+- 按资金规模与风险等级生成多资产配置计划
+- 对持仓做 X-Ray 分析与再平衡交易建议
+- 将券商研报因子转为可执行代码并做 IC 验证
+- 蒙特卡洛模拟目标达成概率与压力测试
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: > A DeepSeek tool-calling agent for personal investing across **equities/funds,
-> L41: Key principle: **the quant core is fully deterministic** (plans work with no LLM —
-> L43: interface**, driving the core through **27 tools**:
+> L9: > A DeepSeek tool-calling agent for personal investing across **equities/funds,
+> L43: Key principle: **the quant core is fully deterministic** (plans work with no LLM —
+> L45: interface**, driving the core through **27 tools**:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2083acad006f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `84b3ee4211a3` · [字段定义](../../DATASET.md)*

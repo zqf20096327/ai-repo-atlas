@@ -1,1 +1,91 @@
-{"fn": "yijiejiang/kaogong-school", "sha": "8d0403a1daa6", "source": "readme", "identity": {"one_liner": "本地优先的考公备考多智能体 AI 学习系统", "review": "面向中国公务员考试备考者的自托管学习系统：上传 PDF、网页、截图、音频、B 站/YouTube 视频，解析成可检索知识与题库，支持按细粒度标签组卷、自动判分、逐题错因讲解、纸质试卷拍照批改，以及基于真实作答的技能地图与学情周计划。对话入口由辅导员路由到出卷、答疑、学情等角色，每个角色可单独配模型。数据默认存本机，SQLite 默认、可换 PostgreSQL，无 API Key 时可运行演示模式。", "highlights": ["资料解析：PDF/网页/音频/B 站视频转可检索知识，扫描件配 DeepSeek OCR", "题库自动抽题打标（如「牛吃草」），按标签组卷与 AI 网上选题", "多智能体路由：辅导员转接答疑、出卷、学情等角色，执行过程可见", "纸卷拍照批改（多模态识别）与基于真实作答的技能地图/学情看板"], "use_cases": ["把自己的讲义、网课丢进去变成能检索能出题的资料库", "按薄弱知识点自动组卷、限时刷题并逐题讲错因", "拍照批改纸质试卷并同步学情", "生成技能地图和周计划跟踪备考进度"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "library", "model_dep": "local-ok", "hardware": null, "install_friction": "high", "maturity": "idea"}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": true, "lines": [57]}}, "links": {"scenario_tags": ["考公备考", "多智能体", "RAG问答", "教育/edtech", "自托管"], "domain": "教育/考试备考", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["deepseek", "openrouter", "ollama"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["全中文 README", "考公/花生十三体系/国考省考内容", "B 站视频与国内模型预设（DeepSeek/硅基流动/Kimi/GLM/通义）"]}, "trust": {"confidence": "mid", "evidence": ["L3: 考公私塾 · 多智能体考公辅导系统", "L5: 自己做的一个考公学习系统。资料、题库、知识、技能、出卷、改卷、学情都放在一个对话框里，数据默认存在本机。", "L61: 对话只有一个入口。问什么由辅导员判断该谁接：找资料、整理知识、出卷、讲错题、看学情，各有对应老师。考试公告、报名时间、政策变化这类不属于任何老师、又依赖最新信息的问题，辅导员会自己联网查，并在回答末尾附上资料来源。"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "yijiejiang/kaogong-school",
+ "sha": "8d0403a1daa6",
+ "source": "readme",
+ "identity": {
+  "one_liner": "本地优先的考公备考多智能体 AI 学习系统",
+  "review": "面向中国公务员考试备考者的自托管学习系统：上传 PDF、网页、截图、音频、B 站/YouTube 视频，解析成可检索知识与题库，支持按细粒度标签组卷、自动判分、逐题错因讲解、纸质试卷拍照批改，以及基于真实作答的技能地图与学情周计划。对话入口由辅导员路由到出卷、答疑、学情等角色，每个角色可单独配模型。数据默认存本机，SQLite 默认、可换 PostgreSQL，无 API Key 时可运行演示模式。",
+  "highlights": [
+   "资料解析：PDF/网页/音频/B 站视频转可检索知识，扫描件配 DeepSeek OCR",
+   "题库自动抽题打标（如「牛吃草」），按标签组卷与 AI 网上选题",
+   "多智能体路由：辅导员转接答疑、出卷、学情等角色，执行过程可见",
+   "纸卷拍照批改（多模态识别）与基于真实作答的技能地图/学情看板"
+  ],
+  "use_cases": [
+   "把自己的讲义、网课丢进去变成能检索能出题的资料库",
+   "按薄弱知识点自动组卷、限时刷题并逐题讲错因",
+   "拍照批改纸质试卷并同步学情",
+   "生成技能地图和周计划跟踪备考进度"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "high",
+  "maturity": "idea"
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": true,
+   "lines": [
+    57
+   ]
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "考公备考",
+   "多智能体",
+   "RAG问答",
+   "教育/edtech",
+   "自托管"
+  ],
+  "domain": "Agent 开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "deepseek",
+   "openrouter",
+   "ollama"
+  ],
+  "scenario_tags_v2": [
+   "multi-agent",
+   "rag",
+   "document-parsing"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "全中文 README",
+   "考公/花生十三体系/国考省考内容",
+   "B 站视频与国内模型预设（DeepSeek/硅基流动/Kimi/GLM/通义）"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L3: 考公私塾 · 多智能体考公辅导系统",
+   "L5: 自己做的一个考公学习系统。资料、题库、知识、技能、出卷、改卷、学情都放在一个对话框里，数据默认存在本机。",
+   "L61: 对话只有一个入口。问什么由辅导员判断该谁接：找资料、整理知识、出卷、讲错题、看学情，各有对应老师。考试公告、报名时间、政策变化这类不属于任何老师、又依赖最新信息的问题，辅导员会自己联网查，并在回答末尾附上资料来源。"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

@@ -2,9 +2,9 @@
 
 ⭐ 137 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/reporails/cli) · [官网](https://reporails.com/) · 组织维护
 
-**为 AI 编码代理的指令文件做诊断与修复的 CLI 工具**
+**为 coding agent 的指令文件提供诊断与评分的 CLI**
 
-针对 Claude、Codex、Copilot、Cursor、Antigravity 等编码代理，用 120+ 条规则（核心包+各代理专属包）检查 agentic 指令系统，输出 Quality 分数与问题清单。提供 xray 本地页面展示 Claude Code 会话上下文窗口的占用来源；可安装为各代理插件，Pro 账户支持自动改写指令文件；提供 GitHub Action 在 PR 中做回归检查，分析模型（约 275 MB）可缓存于 Actions cache。许可为 BUSL 1.1，每版发布三年后转 Apache 2.0。
+面向使用 AI coding agent（Claude Code、Codex、Copilot、Cursor、Antigravity 等）的开发者的指令系统诊断工具：对 agentic 指令文件按 120+ 规则、6 个规则包进行检查，输出 Quality 评分与整改建议；提供 xray 本地页面查看 Claude Code 会话上下文窗口占用，可安装为 Claude Code/Codex 插件并经 MCP 连接，支持 GitHub Actions 在 PR 中做回归检查。分析模型约 275 MB 在本地运行。免费匿名 5 次/小时，Pro 订阅解锁自动改写与完整修复细节。License 为 BUSL 1.1，三年后转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 120+ 规则、六类规则包检查 AI 指令文件质量
-- xray 从 ~/.claude/projects 转录生成上下文占用视图
-- GitHub Action 集成，支持 strict/min-score 阈值退出
-- Claude Code 与 Codex 可自动安装插件，Pro 支持自动修复
+- 120+ 规则、6 个规则包对指令文件做静态检查并给出 Quality 评分
+- xray 从 Claude Code 本地 transcripts 生成上下文窗口占用视图
+- npx/uvx 免安装运行，支持 CI（GitHub Action，strict/min-score 门禁）
+- MCP 服务器与 Claude Code/Codex 插件集成
 
 ## 适用场景
 
-- 在 CI 中像 lint 一样拦截指令质量回退
-- 排查 Claude Code 会话上下文窗口被什么占满
-- 检查并修写跨文件重复、含糊或过大的 agent 指令
+- 在 PR 中拦截指令质量的回归（模糊指令、跨文件重复）
+- 审查 Claude Code 会话上下文窗口被什么占用
+- 为团队统一维护 agent 指令文件并持续评分
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码辅助
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3c7dc31cecfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5da33ad2804e` · [字段定义](../../DATASET.md)*

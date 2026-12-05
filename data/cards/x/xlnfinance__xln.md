@@ -1,10 +1,10 @@
 # xlnfinance/xln
 
-⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
+⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 个人维护
 
-**给金融机构账户做可证明、可验证的 L2 结算网络**
+**面向 EVM 与 CBDC 辖区的信贷+抵押净额结算 L2 协议**
 
-xln（Cross-Local Network）是一个基于 J/E/A（管辖区/实体/双边账户）模型的 Layer2 结算网络，将既有金融账户的状态复制并验证，账户义务在可编程 J-machine 上签名并可争议；RCPAN 模型把授信、抵押与可编程条件合并到统一账户模型中。仓库提供 Rust 实现与 TypeScript 核心、独立可打包的 BrainVault 钱包派生模块，以及审计阅读路径与发布验证流程。README 标注 0.1 草稿状态，主网上线有明确验收门槛。
+xln（Cross-Local Network）提出 J/E/A（辖区/实体/双边账户）结构，将既有金融账户状态变为可复制、可验证，账户义务在可编程 J-machine 上签名并可争议；RCPAN 模型将授信、抵押与可编程条件合并于单一账户模型。架构为确定性状态机：Runtime 单一写入方并持有 WAL 提交，Entity、Account、Jurisdiction 分层路由与执行。仓库含 TypeScript core 与 Rust rscore，另有独立可打包的 BrainVault 钱包派生模块。许可证 AGPL-3.0，描述标注为 0.1 DRAFT。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ xln（Cross-Local Network）是一个基于 J/E/A（管辖区/实体/双边账�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- J/E/A 模型：账户状态可复制、义务可签名与争议
-- 确定性状态机架构：Runtime/Entity/Account/Jurisdiction 分层
-- BrainVault 独立内存困难钱包派生模块，可单独安装审计
-- 提供审计阅读路径与 E2E/Solidity 测试命令
+- J/E/A 账户结构与 RCPAN 信贷+抵押账户模型
+- 确定性状态机架构：Runtime 单写入方 + WAL 提交边界
+- BrainVault：memory-hard 钱包派生独立模块，含冻结字节规范、向量与 CLI
+- TypeScript core 与 Rust rscore 双实现，Solidity 合约测试
 
 ## 适用场景
 
-- 在 EVM 及未来 CBDC 管辖区构建可证明的链下结算网络
-- 审计支付通道与抵押清算的核心状态机实现
-- 独立部署 BrainVault 做钱包密钥派生
+- 在链下通道中运行双边账户的支付与互换
+- 为 EVM 及未来 CBDC 辖区做净额结算与争议证明
+- 审计者按 Canonical cascade 路径审阅共识与提交代码
 
 ## 场景标签
 
- · 领域:金融科技/区块链基础设施
+ · 领域:区块链/金融基础设施
 
 ## 证据(README 行号)
 
-> L8: The Reserve-Credit Provable Account Network (RCPAN) combines chosen credit,
-> L151: AGPL-3.0 · xln.finance
+> L5: xln starts with the structure of existing finance: Jurisdictions, Entities and
+> L35: ├── core/             deterministic Runtime, Entity, Account, and boundaries
+> L36: ├── rscore/           Rust implementation of the canonical financial machines
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6d1618c7386d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `5784cd560bba` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 420 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jrz97619761/test-model-thing) · 个人维护
 
-**基于 MLX 的语言模型架构实验与训练框架**
+**基于 MLX 的语言模型架构实验与训练 CLI 框架**
 
-TMT 是一个处于早期阶段的 MLX 框架与命令行工具，用于实验替代性语言模型架构和分布式/去中心化训练。当前包含 RTU 启发的 RNN 块、可插拔层/损失函数基础框架、BPE 分词支持（需自行导入 BPE 文件）以及 CoLA 和 bit-per-byte 基准测试。CLI 支持训练、基准测试及尺寸/块组合扫描。运行于 macOS（Apple Silicon）和 Linux/WSL（CUDA GPU 或 CPU）；AMD 暂不支持，Linux/WSL 安装说明尚在编写中。采用 MIT 许可证。
+TMT 是一个进行中的 MLX 框架与命令行工具，用于实验替代性语言模型架构与分布式/去中心化训练。已内置 RTU 启发的 RNN 块（替代 BPTT）、可插拔层/损失函数框架、BPE 分词、CoLA 与 bit-per-byte 基准，CLI 支持训练、基准测试及多尺寸/多块组合扫描。当前仅支持 Apple Silicon macOS 与 CUDA GPU/CPU 的 Linux/WSL，Linux 安装文档尚在编写，作者自述处于非常早期阶段、大量功能仅在路线图中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ TMT 是一个处于早期阶段的 MLX 框架与命令行工具，用于实验�
 
 ## 能力要点
 
-- MLX 框架，支持替代性语言模型架构实验
-- CLI 工具用于训练、基准测试及超参数扫描
-- 包含 RTU 启发的 RNN 块，替代 BPTT
-- 支持 BPE 分词（需自行导入 BPE 文件）
+- CLI 支持训练、基准测试与多尺寸/多块组合扫描
+- RTU 启发的 RNN 块替代 BPTT 的概念验证
+- 层/块/损失函数可直接插入默认编码器与解码器
+- 承诺训练代码与数据永久宽松开源（MIT）
 
 ## 适用场景
 
-- 实验 RTU 等替代性 RNN 架构的语言模型训练
-- 在 Apple Silicon 上进行小规模模型训练与基准测试
-- 通过扫描不同尺寸与块组合进行架构对比实验
+- 在 Apple Silicon 上训练和对比小型语言模型架构
+- 扫描不同模型尺寸与块组合做实验对比
+- 在 CoLA 和 bit-per-byte 基准上评测自研架构
 
 ## 场景标签
 
-`模型评测` `模型训练` · 领域:评测与运维
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: TMT is a work-in-progress MLX-based framework and command-line tool for experimenting with alternative language mod
-> L29: * A command-line tool for training and benchmarking language models using these alternative designs, alongside swee
+> L15: TMT runs on macOS (any Apple Silicon) and Linux and WSL (any CUDA-supported GPU, or CPU). AMD support is not availa
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `879512dfa932` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1dd8206ea627` · [字段定义](../../DATASET.md)*

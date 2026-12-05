@@ -2,9 +2,9 @@
 
 ⭐ 192 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/khromov/svelte-bench) · [官网](https://khromov.github.io/svelte-bench/benchmark-results-merged.html) · 个人维护
 
-**评测 LLM 生成 Svelte 5 组件能力的基准测试工具**
+**评测 LLM 生成 Svelte 5 组件能力的基准工具**
 
-基于 OpenAI HumanEval 论文方法论构建的基准，通过向 LLM 发送提示、生成 Svelte 5 组件并运行 Vitest 测试套件验证功能，计算 pass@1/pass@10 指标。支持十余家 LLM 接入商及本地 Ollama 运行时，提供 CLI（环境变量/.env 配置）、可选 Go 编写的 TUI 交互界面、批量脚本与结果 HTML 可视化。需 Node.js 24 与 pnpm；支持断点续跑、指数退避重试、上下文文件注入，测试集可在 src/tests/ 下自行扩展。
+基于 OpenAI HumanEval 论文方法构建的 LLM 基准，通过向模型发送提示、生成 Svelte 5 组件并用预定义 Vitest 测试套件自动验证，计算 pass@k 指标。支持约 19 家 LLM 服务商与本地 Ollama，提供环境变量、调试模式与可选 Go TUI 三种执行方式，含上下文文件注入、检查点续跑、指数退避重试与 HTML 结果可视化。要求 Node.js 24 与 pnpm。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- HumanEval 方法论的 pass@k 指标（每测试默认 10 个样本）
-- 支持 OpenAI/Anthropic/Gemini/Ollama 等十余家提供商
-- 样本级 checkpoint 自动保存与断点续跑
-- pnpm run build 生成交互式 HTML 结果可视化
+- 基于 HumanEval 方法计算 pass@1/pass@10 指标
+- 接入多家服务商 API，Ollama 本地模型无需 API key
+- 支持上下文文件注入与检查点续跑、指数退避重试
+- 输出 JSON 结果并生成 HTML 交互可视化
 
 ## 适用场景
 
-- 比较不同 LLM 生成 Svelte 5 runes 组件的正确率
-- 在选型前批量评测多个模型对现代 Svelte 特性的掌握
-- 用 Ollama 本地跑分并测量 tokens/秒生成速度
+- 评测各 LLM 编写 Svelte 5 runes 组件的通过率
+- 本地批量跑分多个 Ollama 模型并对比生成速度
+- 添加自定义测试扩展基准覆盖范围
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `038e0a9df7d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0c4bffd0ceb7` · [字段定义](../../DATASET.md)*

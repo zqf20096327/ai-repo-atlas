@@ -2,9 +2,9 @@
 
 ⭐ 109 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护 · 中文 README
 
-**面向企业的 Kubernetes 上 LLM 部署与计量计费平台**
+**Kubernetes 上的开源 LLM 推理与计量计费平台**
 
-在 Kubernetes 上部署开源大模型并提供 OpenAI 兼容 API 的推理与计费平台：管理员按模型×加速卡类型定价，网关侧对每把 API Key 做令牌计量、凭证记录与结算。含模型目录一键部署、vGPU 切片、路由组与故障转移、批量推理、多租户 RBAC、SSO、用量分析与成本优化建议。前后端控制台分离，网关鉴权/计量/路由以 Wasm 插件运行，微信 SSO 尚未实现。
+面向 AI agent 与应用的 LLM 推理与计量/计费平台，构建于 Kubernetes：管理员注册并部署开源模型（Qwen、DeepSeek、LLaMA 等）到异构加速卡，按模型×卡型定价；租户与 SDK 经 OpenAI 兼容 API 消费，网关在 Wasm 插件中完成认证与 token 计量，按 API Key 结算。含端用户与管理员双控制台、vGPU 切片池、路由策略、批量推理、多集群管理与故障自恢复。声明基于 Docker Compose 栈的端到端测试套件；微信 SSO provider 未实现。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- OpenAI 兼容推理 API（chat/completions/embeddings），网关侧令牌计量与结算
-- HAMI vGPU 切片池：多个小推理任务共调度到单张物理 GPU
-- 路由组虚拟模型名，按权重/成本/延迟策略路由并记录实际服务模型
-- 模型×卡型价格矩阵、预付/后付账户、发票与自动充值
+- OpenAI 兼容 API（chat/completions、completions、embeddings），认证/计量/路由在 Envoy Wasm 插件内运行
+- 模型×卡型价格矩阵，token 计量以防篡改凭证记录并异步结算
+- 基于 HAMi 的 vGPU 切片池，多小推理任务共调度单卡
+- 路由组虚拟模型名与加权/成本/延迟优先策略，响应记录实际服务模型
 
 ## 适用场景
 
-- 企业在自建 GPU 集群上向内部 Agent/应用提供计量计费的模型服务
-- 多租户隔离管理 API Key、配额与模型授权
-- 按令牌用量生成组织/模型维度的账单与成本报表
+- 在企业 Kubernetes 集群中统一部署与定价多个开源 LLM
+- 为租户提供带计量计费的 OpenAI 兼容 API 网关
+- 按组织做配额、模型授权与用量成本分析
+- 多集群注册与推理工作负载跨集群路由
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `696af2531b29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e13b86980fb9` · [字段定义](../../DATASET.md)*

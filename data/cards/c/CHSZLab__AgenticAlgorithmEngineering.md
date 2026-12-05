@@ -2,15 +2,15 @@
 
 ⭐ 184 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
 
-**让自主 agent 按算法工程循环优化代码并产出补丁与 PDF 报告的方法论/技能**
+**把 AI Agent 变成算法工程优化者的 Claude Code/Codex 技能**
 
-Agentic Algorithm Engineering 是一套方法论及其技能/插件实现：将算法工程循环（设计、分析、实现、实验评估）交给自主 AI agent 执行，每个实验前提出可证伪假设与预测，每次改动后运行正确性断言，接受的改动各生成一个编号 Git 补丁，并输出含指标轨迹与逐假设记录的 PDF 报告。以 Claude Code 插件或 Codex 技能形式安装，附社区贡献的优化知识库；PDF 报告依赖 Python 3 与 LaTeX，无 LaTeX 时仅跳过 PDF。
+Agentic Algorithm Engineering（AAE）是一套方法论与其对应的 agent 技能/插件：让自主 agent 遵循算法工程循环（设计、分析、实现、实验评估），以可证伪假设驱动对既有代码库的性能优化。每次会话产出编号补丁（patches/）与含指标轨迹和每条假设记录的 PDF 报告，正确性断言在每次修改后校验。通过 Claude Code 插件市场安装，或作为 Codex 技能安装；也支持其他 agent 阅读 AAE.md 执行。PDF 报告需 Python 3 与 LaTeX，缺 LaTeX 时仅跳过 PDF。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@ Agentic Algorithm Engineering 是一套方法论及其技能/插件实现：将�
 
 ## 能力要点
 
-- 可证伪假设驱动的实验循环：假设、预测、测量、判定逐条记录
-- 每次改动后正确性断言检查，接受改动输出编号 Git 补丁
-- 自动生成 PDF 报告（指标轨迹 + 每假设一页）
-- 社区知识库沉淀优化经验，支持多组件共享基准模式
+- 可证伪假设驱动的自主优化循环：假设、预测、修改、测量、判定
+- 每条被接受的修改生成一个编号 Git 补丁与一页报告，可用 git am 按子集合并
+- 每次修改后运行与用户约定的正确性断言（如逐实例验证输出）
+- 附社区贡献的优化技术知识库（knowledge-base/INDEX.md）
 
 ## 适用场景
 
-- 对现有代码库中的求解器做自动化性能优化
-- 在优化过程中保持输出正确性可验证
-- 需要可审查补丁与实验报告的算法研究迭代
-- 长耗时系统上用共享基准一次测试多假设
+- 对既有图算法求解器做自动化性能优化并保留可审查补丁
+- 无人值守的长时间实验循环，按预算运行并输出实验报告
+- 在 Claude Code/Codex 之外，让其他 agent 按 AAE.md 执行同一方法
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Agentic Algorithm Engineering 是一套方法论及其技能/插件实现：将�
 ## 证据(README 行号)
 
 > L7: This repository contains the program definition for **Agentic Algorithm Engineering (AAE)**, a methodology that turn
-> L53: Agentic Algorithm Engineering takes this methodology and hands the cycle to an autonomous AI agent. The agent formu
-> L70: |How it runs|an agent prompted with `program.md`|a Python framework calling language models|a skill or plugin in Cl
+> L49: /plugin install aae --marketplace CHSZLab/AgenticAlgorithmEngineering
+> L74: Agentic Algorithm Engineering takes this methodology and hands the cycle to an autonomous AI agent. The agent formu
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `af2da1997a37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `fc716339b59a` · [字段定义](../../DATASET.md)*

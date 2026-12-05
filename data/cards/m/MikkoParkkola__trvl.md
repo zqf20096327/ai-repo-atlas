@@ -2,9 +2,9 @@
 
 ⭐ 97 · Go · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
 
-**给 AI 助手接入实时旅行搜索的 MCP 服务器与 CLI**
+**给 AI 助手提供真实旅行搜索的 MCP 服务器与 CLI**
 
-单一 Go 二进制，本机运行，通过 MCP 向 Claude、Cursor、Windsurf、Codex 等客户端提供航班、酒店、火车、租车、渡轮、价格提醒等搜索：查询供应商来源后合并、去重并优化（拆分航司、换日定价、里程甜点），返回单个结果。以 1 个 travel 路由工具（约 378 token）替代逐域工具列表，兼容 66 个旧工具名。默认搜索无需个人 API key；部分被反爬保护的站点会读取本机浏览器会话 cookie，构建版每日发送一次心跳遥测，可用环境变量关闭。
+单二进制 Go 程序，以 MCP 服务器和独立 CLI 两种形态运行，向 Claude、Cursor、Windsurf、Codex 等 MCP 客户端提供机票、酒店、火车、租车、轮渡、巴士、价格提醒等实时搜索。机制上只暴露 1 个自然语言 travel 路由工具（约 412 tokens）并保留 66 个旧工具名兼容；默认搜索无需个人 API key，部分受 bot 保护的数据源复用用户浏览器会话 cookie。支持 2025-11-25 与 2026-07-28 两个 MCP 协议版本。不执行预订，仅返回结果与预订链接。免费供非商业用途使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 1 个 travel 路由工具 + 66 个旧别名，tools/list 体积缩减约 98.9%
-- 支持 MCP 2025-11-25 与 2026-07-28 两版协议握手
-- 免费公共端点为主，默认搜索无需申请 API key
-- brew 安装单二进制，trvl mcp install 自动配置 10 种客户端
+- 1 个 travel 路由工具替代全量工具列表，tools/list 体积缩小约 98.8%
+- 机票合并 Google Flights、Kiwi、Skiplagged；欧洲 23 个火车/巴士/轮渡数据源
+- 36 个并行省钱检测器（hidden-city、positioning、error-fare 等）与分程比价
+- trvl mcp install 自动识别 10 种 AI 客户端并完成接线
 
 ## 适用场景
 
-- 让已有 AI 助手搜索真实航班、酒店与地面交通而非猜测
-- 按预算与日期让助手规划门到门的多模式行程
-- 设置低价错价机票的价格监控与告警
+- 让 AI 助手按预算搜索并组合真实机票与酒店方案
+- 设置低价航线监控，价格低于阈值时收到提醒
+- 在自建应用中接入旅行搜索而不申请付费旅行 API
 
 ## 场景标签
 
- · 领域:旅行/工具基础设施
+ · 领域:旅行/搜索工具
 
 ## 证据(README 行号)
 
 > L20: **Ask your AI assistant to plan a real trip, and it actually can.** trvl gives Claude, Cursor, Windsurf, Codex, or 
 > L31: trvl is a single binary that runs on your machine. Your AI client talks to it over MCP; it queries flight, hotel, t
-> L49: |**MCP tools**|1 smart `travel` router — a natural-language tool that advertises a single tool (~378 tokens) instea
+> L80: Restart your client. `trvl mcp install --client <name>` targets a specific one (10 supported: Claude Desktop/Code, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d0c400bf6d33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b04eca25915f` · [字段定义](../../DATASET.md)*

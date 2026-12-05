@@ -2,9 +2,9 @@
 
 ⭐ 175 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/zhangxjohn/LLM-Agent-Benchmark-List) · 个人维护 · 中文 README
 
-**面向 LLM/Agent 评测研究者的基准论文分类清单**
+**面向研究者的 LLM 与 Agent 评测基准论文清单**
 
-以论文清单形式组织的大模型与 Agent 评测资源汇编，按 Survey、ToolUse、Reasoning、Knowledge、Graph、Video、Code、Alignment、Agent、Multimodal 等类别收录基准与综述条目，每条附作者、机构、发表渠道与论文/项目页链接。欢迎通过 PR、issue 或邮件贡献补充，README 标注持续更新。仅提供条目索引，不包含可运行的评测代码或安装说明。
+持续更新的论文清单，按 Survey、ToolUse、Reasoning、Knowledge、Graph、Video、Code、Alignment、Agent、Multimodal 等类别整理针对大语言模型与智能体（Agent）的评测基准，每条条目附论文、项目页、代码或数据集链接，并标注作者机构与发表时间。内容为文献编目而非可运行软件，无安装或运行说明，通过 PR、issue 或邮件接受社区贡献。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 按工具使用、推理、知识、图、视频、代码、对齐、Agent 等类别组织的基准条目
-- 每条条目附作者、机构、arXiv/会议出处及论文与项目页链接
-- 接受 PR、issue、邮件等多种贡献方式，标注持续更新
+- 按工具使用、推理、代码、对齐、Agent 等类别组织的基准论文清单
+- 每条附论文/项目页/代码/数据集链接
+- 标注作者机构（清华、浙大、CMU 等）与发表时间
+- 声明持续更新并接受 PR/issue/邮件贡献
 
 ## 适用场景
 
-- 为 LLM 评测寻找合适的基准数据集与论文
-- 调研 Agent 评测领域的已有工作
-- 在论文写作时检索相关评测方法条目
+- 为 LLM 或 Agent 研究挑选合适的评测基准
+- 了解各能力维度上已有基准的分布
+- 检索某个基准的论文与代码入口
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `83fc20ac748d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `adc206e11aee` · [字段定义](../../DATASET.md)*
