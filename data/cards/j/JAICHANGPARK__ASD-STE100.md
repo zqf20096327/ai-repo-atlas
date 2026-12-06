@@ -2,9 +2,9 @@
 
 ⭐ 51 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JAICHANGPARK/ASD-STE100) · [官网](https://github.com/JAICHANGPARK/ASD-STE100#readme) · 个人维护
 
-**给 Claude Code 用户的 ASD-STE100 受控英语插件、技能与 CLI**
+**把 ASD-STE100 简明技术英语规范打包为 Claude Code 插件、技能与 linter**
 
-将 ASD-STE100（简化技术英语，Issue 9）打包为 Claude Code 生态工具：插件形式提供 /asd 命令、系统提示注入与 STE 面板（小模型将回答改写为维护手册样式的 STE 文档，含检查评分）、可被 Claude Code 与 Google Antigravity 加载的 Agent 技能，以及独立 CLI 和基于轻量启发式规则（非官方词典）的 linter，检查句长、被动语态、未批准词等。提供 Karpathy 80% 务实模式与 100% 严格模式两种强度。插件需 Claude Code v2.1.287 及以上。
+将航空航天维护文档用的受控语言规范 ASD-STE100（Issue 9）封装为多个形态：Claude Code Mod（/asd 命令、STE 面板、系统提示词规则）、可安装插件、agent 技能文件，以及独立 CLI linter。核心规则引擎检查句长、被动语态、动词形式、未批准词、拉丁缩写等（启发式实现，不含官方约 900 词词典）。提供 100% 严格模式与 Karpathy 80% 实用模式两种口径，产出 STE 版本改写、检查评分与会话记录。需要 Claude Code v2.1.287 及以上版本才能启用 mod 功能。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Claude Code 插件/mod/Agent 技能/独立 CLI 四种形态
-- STE 面板用小模型将回答改写为 ASD-STE100 文档并给出检查评分
-- 规则引擎检查句长、被动语态、未批准词、短语动词等（轻量启发式，非官方词典）
-- 严格模式与 Karpathy 80% 务实模式可切换
+- /asd 命令切换 100% 严格模式与 80% 实用模式
+- STE 面板将每条回答改写为维护手册格式的 ASD-STE100 文档
+- lib/ste-engine.js 提供 8 类写作规则的启发式检查（无词性标注）
+- 独立 CLI 可对文本文件做 lint 并格式化系统提示词
 
 ## 适用场景
 
-- 让 Claude Code 的回答自动改写为受控技术英语以降低审阅负担
-- 在终端用 CLI 检查或改写技术文本
-- 为 Claude/Antigravity 等 agent 加载 ASD-STE100 技能
+- 让编码助手以 ASD-STE100 风格解释或重写技术逻辑
+- 对技术文档做受控英语合规检查
+- 把整个开发会话生成一份 STE 格式的会话记录
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > **Claude Code Plugin · Mod · Agent Skill · Linter & CLI**
 > L23: This repository packages **ASD-STE100** into a complete ecosystem:
+> L24: 1. **Claude Code Mod (`hooks/register.js`)**: An internal Claude Code extension that adds `/asd` commands, UI statu
 > L27: 4. **Core Rule Engine & Linter (`lib/ste-engine.js`)**: Checks sentence and paragraph length, passive voice (with t
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `7029ee6428d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `45194cf48626` · [字段定义](../../DATASET.md)*

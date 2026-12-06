@@ -1,10 +1,10 @@
 # nshkrdotcom/claude_agent_sdk
 
-⭐ 39 · Elixir · MIT · 推送 2026-11-26 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
+⭐ 39 · Elixir · MIT · 推送 2026-11-26 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 个人维护
 
-**Elixir 的 Claude Code SDK：以编程方式驱动 Claude CLI**
+**给 Elixir 开发者接入 Claude Code CLI 的 SDK**
 
-面向 Elixir 开发者的 Claude Code SDK，以 Claude Code CLI 为运行时契约，提供 query、流式输出、Client 三层 API，支持生命周期 hooks、权限控制回调、MCP 工具执行、子 agent 流式事件与三种认证方式（OAuth/API Key/CLI 登录），并可接入 AWS Bedrock、Google Vertex 或 Ollama 后端。需单独安装 Claude Code CLI（依赖 Node.js）与 cli_subprocess_core 库，要求 Elixir 1.19 以上。追踪与 Python/TypeScript SDK 的 parity。
+面向 Elixir/Erlang (BEAM) 生态的 SDK，将 Claude Code CLI 作为运行时契约，声称对标官方 claude-agent-sdk-python。以 Hex 包形式通过 mix.exs 安装；不捆绑 CLI，需另行以 npm 安装 Claude Code CLI（依赖 Node.js）。提供流式消息处理、生命周期 hooks、权限回调、SDK MCP 路由与 query/Streaming/Client 三层 API；认证支持 API key、OAuth token、CLI 登录三种方式；后端支持 Anthropic 直连及 AWS Bedrock、Google Vertex、Ollama 环境变量接入。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- query/Streaming/Client 三层 API 覆盖简单查询到多轮 agent 控制
-- 生命周期 hooks 与权限控制（set_permission_mode/interrupt/rewind_files）
-- 通过 MCP 进行进程内工具执行
-- 支持 OAuth/API Key/CLI 登录认证及 Bedrock/Vertex/Ollama 后端
+- 以 Claude Code CLI 为权威运行时，流式消息处理与会话管理
+- 生命周期 hooks、权限回调与 SDK MCP 工具执行
+- 支持 AWS Bedrock、Google Vertex 云后端及 Ollama 本地后端
+- query/Streaming/Client 三层 API：批量查询、实时输出、多轮控制
 
 ## 适用场景
 
-- 在 Elixir/BEAM 应用中构建 AI 编码助手或自动化代码审查流水线
-- 构建带流式输出的多 agent 工作流与聊天界面
-- 通过 MCP 接入自定义工具构建工具增强型应用
+- 在 Elixir 应用中构建流式输出的 AI 编码助手
+- 编排多 agent 工作流与工具增强应用
+- 以自定义权限策略构建自动化代码审查管线
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: An Elixir SDK aiming for high parity with the official claude-agent-sdk-python while treating the Claude Code CLI as
-> L171: Claude Agent SDK 0.20 requires Elixir 1.19 or later and
+> L10: An Elixir SDK aiming for high parity with the official claude-agent-sdk-python while treating the Claude Code CLI a
+> L12: > **Note:** This SDK does not bundle the Claude Code CLI. You must install it separately (see Prerequisites).
+> L194: Install the Claude Code CLI (requires Node.js):
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `bc495f6dc2a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2e2beb1be0dd` · [字段定义](../../DATASET.md)*

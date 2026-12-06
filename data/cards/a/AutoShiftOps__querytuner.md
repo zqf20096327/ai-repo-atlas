@@ -2,44 +2,45 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/AutoShiftOps/querytuner) · [官网](https://querytuner.com) · 组织维护
 
-**免连库的 SQL 查询诊断工具：粘贴即分析性能问题**
+**给开发者的 AI SQL 查询诊断工具：无需连库即可分析**
 
-面向开发者的 SQL 查询诊断 Web 应用：用户粘贴查询文本（可选附 CREATE TABLE DDL），无需连接数据库即可获得分析。两层机制：12 条确定性规则组成的启发式引擎（默认启用、不需 API key），加上可选 AI 层（HuggingFace Qwen2.5-Coder 默认免费，或 OpenAI gpt-4o-mini）生成 CTE 改写、CREATE INDEX 建议与自然语言诊断。支持 PostgreSQL/MySQL/Oracle/SQL Server/SQLite 五种方言，提供 REST API、可分享报告 URL、客户端查询脱敏器。已知限制：无实时数据库连接、分析无状态、依赖 HuggingFace 免费额度可用性。
+以粘贴文本方式诊断 SQL 查询的 Web 服务与 REST API，无需连接数据库。两层机制：17 条确定性规则的启发式引擎（无外部 API 依赖，始终可用）；可选的 AI 层调用 Anthropic Claude（默认）或 OpenAI 生成 CTE 重写、建索引 DDL 与自然语言诊断。支持 5 种方言（PostgreSQL、MySQL、Oracle、SQL Server、SQLite），粘贴 DDL 可升级为确认级建议。提供客户端脱敏器、可分享报告 URL、SQL 注入检测。限制：不连接实时数据库，AI 功能依赖 Anthropic/OpenAI API 可达。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 条确定性启发式规则，无需 API key 或数据库连接
-- 可选 AI 层：HuggingFace Qwen2.5-Coder（默认免费）或 OpenAI，结构化 JSON 输出
-- 5 种数据库方言并生成各自语法正确的索引 DDL
-- 客户端查询脱敏器：真实表名/列名不离开浏览器
+- 启发式引擎 17 条确定性规则，无需 API key 即可分析
+- 双 AI 供应商：Anthropic Claude（默认）或 OpenAI，结构化 JSON 输出
+- 客户端查询脱敏器，真实表名列名不出浏览器
+- REST API 可集成到 CI/CD 流水线
 
 ## 适用场景
 
-- 开发者粘贴慢 SQL 快速获得索引与改写建议
-- CI/CD 流水线中通过 REST API 自动检查 SQL
-- 在不连接生产数据库的前提下审查查询性能与注入风险
+- 上线前诊断慢 SQL 查询的性能反模式
+- 生成方言正确的建索引 DDL 语句
+- 代码评审中量化查询可读性与安全隐患
+- 把 SQL 分析接入 CI/CD 工具链
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L27: 1. **Heuristic Engine** (always on, instant) — rule-based detection of common performance
-> L31: 2. **AI Layer** (optional) — powered by HuggingFace (`Qwen/Qwen2.5-Coder`) or OpenAI
-> L38: - ⚡ **Heuristic Engine** — 12 deterministic rules, always available, no external API calls required
+> L18: **No database connection required. Paste-in and analyze.**
+> L31: 2. **AI Layer** (optional) — powered by Anthropic Claude (default) or OpenAI
+> L38: - ⚡ **Heuristic Engine** — 17 deterministic rules, always available, no external API calls required
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `64a974ebd7c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `54329e046621` · [字段定义](../../DATASET.md)*

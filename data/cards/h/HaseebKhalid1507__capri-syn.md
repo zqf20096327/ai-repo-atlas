@@ -2,9 +2,9 @@
 
 ⭐ 41 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HaseebKhalid1507/capri-syn) · 个人维护
 
-**Linux/Windows 桌面伴侣宠物，内置 Synaps agent 会话与语音对话**
+**把 Edgerunners 的 Capri 做成桌面宠物，接 agent 会话陪你干活**
 
-用 Rust + GPUI 编写的桌面伴侣应用：角色形象栖息在窗口上、随窗口切换移动、在锁定屏幕时入睡，并通过两个后台驱动（漫游/求关注）决定行为。语音与对话部分："Hey Capri" 唤醒，whisper.cpp 做本地语音识别，Kokoro 做本地语音合成，均在 CPU 上运行；文字通过 $mod+C 快捷键的 Line 输入。其智能来自独立的 Synaps agent 会话（由安装器一并安装），支持账号登录、API key 或本地模型三种接入方式。非官方粉丝项目，形象素材来自第三方 Capri 项目。
+Rust + GPUI 编写的桌面伴侣应用，角色为《赛博朋克：边缘行者》中 Capri 的非官方粉丝项目。核心行为：栖于窗口边缘、漫游、打盹、扑咬光标等由两个后台驱动循环控制；同时内置一个 Synaps agent 会话，通过快捷键唤起的 Line 输入、语音唤醒 "Hey Capri"（whisper.cpp 语音识别 + Kokoro 语音合成，均在本地 CPU 运行）与用户交互，可代为执行命令和编辑文件。支持 Linux（X11/Wayland）与 Windows 11。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 栖息/漫游/求关注/召唤等行为由双驱动机制决定，非脚本预设
-- 本地语音链路：whisper.cpp 语音识别 + Kokoro 语音合成，CPU 运行
-- 三种模型接入方式：ChatGPT/Claude 等账号登录、API key、Ollama/LM Studio 本地模型
-- agent 需要确认时（如危险工具调用）会移动到当前窗口请求用户批准
+- 栖窗、漫游、打盹、扑光标等自主桌面行为（45 次/小时上限）
+- 内置 Synaps agent 会话，可运行命令、编辑文件，风险工具调用需长按确认
+- 语音链路：whisper.cpp 语音识别 + Kokoro 语音合成，本地 CPU 运行
+- 登录账号、API key 或本地模型三种接入方式
 
 ## 适用场景
 
-- 桌面养成式宠物陪伴，与窗口和工作区联动
-- 通过桌面形象与 agent 会话对话并代为执行机器上的操作
-- 本地离线语音问答（麦克风 + CPU）
+- 在桌面上养一只会自主活动的桌面宠物
+- 通过语音或快捷键与 agent 对话，让它在你机器上执行任务
+- agent 需要确认时，宠物走到当前窗口提醒你
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  A living desktop companion with a real agent's brain.
-> L37: on your machine, and comes over when she needs a yes from you. Her brain is the real thing: an agent
-> L164: |**Her brain**|Synaps 0.11.0 or newer (the installers fetch 0.12.0) and one of: an account (ChatGPT, Claude, Copil
+> L35: **Capri lives on your desktop.** She sits on your windows, wanders off when she's bored, naps when you're
+> L39: on your machine, and comes over when she needs a yes from you. Her brain is the real thing: an agent
+> L119: - **She's a real agent. Treat her like one.** Her session can run commands and edit files as you. A
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `9735fa738206` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fce54e3463c4` · [字段定义](../../DATASET.md)*

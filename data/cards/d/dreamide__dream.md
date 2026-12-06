@@ -1,10 +1,10 @@
 # dreamide/dream
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamdream.ai) · 组织维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamdream.ai) · 个人维护
 
-**管理多个 AI 编码 agent 的桌面 IDE**
+**桌面 IDE：统一管理多个 AI 编码代理 CLI**
 
-Dream 是一个 Electron 桌面 IDE，用于同时使用多个 AI 编码 agent CLI：提供多项目工作区、并排多聊天视图、Git 工作流、文件浏览与 diff 渲染、集成终端、浏览器预览面板，以及 SSH 远程主机与 dream-host 后台运行支持。通过 composer 中输入 $ 发现并加载各 CLI 的 Agent Skills（按各家 CLI 自身的发现方式读取 Claude Code/Codex/OpenCode/Cursor 技能目录）。运行前提是至少安装一个受支持的 agent CLI；源码用 pnpm 开发构建，另提供各平台安装包与自动更新。
+基于 Electron 的桌面 IDE，用于同时操作多个 AI 编码代理。要求本机至少安装一个受支持的代理 CLI（Codex、Claude Code、OpenCode、Grok Build、Google Antigravity），IDE 提供多项目工作区、多会话并行聊天、Git 工作流、文件浏览器与 diff 渲染、集成终端、浏览器预览面板，以及 SSH 远程主机与 dream-host 后台运行能力；技能系统按各 CLI 原生方式发现技能目录，可在设置中浏览与生成技能。macOS/Windows/Linux 提供安装包，源码需 pnpm 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Dream 是一个 Electron 桌面 IDE，用于同时使用多个 AI 编码 agent C
 
 ## 能力要点
 
-- 多项目工作区与多聊天同时查看
-- Agent Skills 发现、切换与脚手架管理（Settings > Skills）
-- SSH/配对主机与 dream-host 使 agent 在无桌面应用时持续运行
-- macOS/Windows/Linux 安装包，electron-updater 自动更新
+- 多项目工作区与多个代理聊天会话并排查看
+- Agent Skills：$ 符号调用，按各 CLI 原生方式发现 Claude Code/Codex/OpenCode/Antigravity 技能目录
+- SSH/配对主机与 dream-host 让代理在无桌面应用时继续运行
+- electron-builder 打包并支持 GitHub Releases 自动更新
 
 ## 适用场景
 
-- 在多个 AI 编码 agent 间切换协作开发
-- 同时在多个项目上运行 AI 编码会话
-- 通过远程主机让 agent 长时间运行任务
+- 在同一个界面里并行使用多个 AI 编码代理
+- 远程机器上保持代理运行并跨设备接入
+- 集中管理多个项目的代理会话与 Git 工作流
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7d369aff3c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2ee7b65ef125` · [字段定义](../../DATASET.md)*

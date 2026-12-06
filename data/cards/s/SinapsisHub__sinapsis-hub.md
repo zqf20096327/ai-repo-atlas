@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/SinapsisHub/sinapsis-hub) · [官网](https://sinapsis.tech/) · 组织维护
 
-**用统一契约组合模型、API 与代码构建 AI 系统的框架**
+**用统一契约组合模型/框架/API 的 AI 系统构建框架**
 
-Sinapsis 提供以 Templates 与 Agents 为核心组件的 AI 系统构建框架：模型、框架、API、数据处理与自定义 Python 代码通过统一契约组合，各组件可保留各自的依赖栈与执行环境。以 monorepo 组织 100+ 独立发布的包，按需以 pip/uv 安装；Agent 定义与运行环境分离，支持本地、多进程与分布式执行。需要 Python 3.13+，同一步骤可通过 Python、CLI、VS Code、UI 与 API 使用。UI 尚未发布；商业化部分为 Sinapsis Cloud 托管平台。
+Sinapsis 是一个 AI 系统组合框架：把模型、库、API 与自定义 Python 代码封装为可复用的 Template，再组合成 Agent，通过统一接口与共享数据模型互联，各组件可保持各自的依赖栈与执行环境。以 100+ 独立包构成 monorepo 生态，按需安装（如 sinapsis-doctr、sinapsis-openai），提供 CLI、Python、API、VS Code 等访问方式，UI 尚未发布，Cloud 托管平台提供隔离环境、分布式执行与部署能力。面向构建生产级 AI 系统的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Sinapsis 提供以 Templates 与 Agents 为核心组件的 AI 系统构建框架
 
 ## 能力要点
 
-- Templates/Agents 统一契约，组合不同依赖栈的组件而不强制同一 runtime
-- 生态含 100+ 独立发布的包，按需安装所需能力
-- 同一 Agent 模型可通过 Python、CLI、UI、VS Code 与 API 访问
-- 计算与执行分离，支持并发、多进程、远程与分布式策略
+- Template/Agent 模型：组件组合、统一契约、计算与执行分离
+- 100+ 独立包生态，按需安装，各包独立依赖与版本
+- 同一 Agent 模型可通过 Python/CLI/UI/VS Code/API 访问
+- Sinapsis Cloud 提供隔离环境、分布式执行与托管部署
 
 ## 适用场景
 
-- 把 OCR、目标检测、LLM 调用等能力组合成一条处理管线
-- 在不统一各组件依赖的前提下构建多模型 AI 应用
-- 从本地原型扩展到分布式或多机执行
-- 以 CLI 快速浏览与运行生态中的可用 Templates
+- 组合 OCR、目标检测等 CV 模型与数据处理构建流水线
+- 组合 OpenAI/Anthropic 等模型与自定义逻辑构建 agent 工作流
+- 在本地开发后将 Agent 分布式部署到自有基础设施或云
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `OCR` `目标检测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L10: A single contract for the AI ecosystem.
 > L14: Compose and build AI systems from reusable components. Combine models, frameworks, APIs, data, and custom code thro
-> L185: Package capabilities as reusable **Templates**. Combine them into **Agents**, reuse them across applications, and 
-> L231: Each package can have its own dependencies, optional features, version, and release lifecycle.
+> L160: - AI agents and workflows — Compose models, APIs and custom Python logic into real-time or event-driven applicatio
+> L197: **No forced model provider. No single required runtime.**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `01d1a6b6e618` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9d23ef2025d4` · [字段定义](../../DATASET.md)*

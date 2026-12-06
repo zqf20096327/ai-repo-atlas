@@ -2,9 +2,9 @@
 
 ⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/RicterZ/AL1S-WMS) · 个人维护 · 中文 README
 
-**家庭自托管库存管理系统，带 MCP 接口供 AI agent 协助**
+**给家庭管理库存/采购/开支的自托管系统，支持 AI agent 经 MCP 协助**
 
-面向家庭场景的轻量级仓库/库存管理 Web 应用：以批次为核心管理食品、药品、日用品等消耗品的收货、领用、转移、盘点与 FEFO 效期出库；采购计划、实际支出、预算与库存估值共用同一条数据链路；支持多家庭数据隔离。内置 MCP 接口（Streamable HTTP + 作用域 token），让 AI agent 在授权范围内查询库存、效期与财务并代为执行操作，重大操作需确认、库存写入用幂等键。不面向商业仓储/专业财务场景。通过 Docker Compose 部署，SQLite 存储，可接入 Home Assistant。
+面向家庭场景的自托管仓库管理器：库存按批次与流水记录、支持 FEFO 出库与临期提醒，采购与财务共用一条数据链路（收货生成批次与交易，成本回写预算与价格历史）。系统暴露 Streamable HTTP MCP 接口，配合家庭级/账户级令牌让 AI agent 在授权范围内查询与操作，敏感写入需确认并使用幂等键。部署依赖 Docker Compose，数据存 SQLite，可经 HACS 作为 Home Assistant 自定义集成接入。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 批次化库存模型与完整交易历史（收货/领用/转移/盘点）
-- 库存、采购与家庭预算（含分类预算、支出预测）数据联动
-- MCP 接口暴露库存/采购/财务能力，token 可限定家庭作用域，写入带幂等键
-- Home Assistant HACS 自定义集成，提供库存提醒与在用物品卡片
+- 批次级库存模型：FEFO 出库、临期高亮、盘点差异入账
+- MCP 端点覆盖库存/采购/财务分析，家庭级令牌隔离
+- 月度总预算与父子类别预算，实际/计划/预测支出联动
+- HACS 自定义集成，提供 Home Assistant 看板卡片与自动化状态
 
 ## 适用场景
 
-- 家庭统一管理食品、药品、日用品的库存、效期与存放位置
-- 把采购计划、实际花费和月度预算连在一起，替代分散的表格
-- 让 AI agent 帮忙查库存、提补货建议，关键操作仍由我确认
+- 记录家里的食品、药品、耗材在哪、还剩多少、何时过期
+- 把购物计划、收货成本和月度预算连在一张流水上
+- 让 AI agent 代查库存与补货建议，同时保留关键操作的审批
 
 ## 场景标签
 
- · 领域:家庭管理/库存与财务
+ · 领域:家庭管理/个人 ERP
 
 ## 证据(README 行号)
 
-> L5: AL1S WMS is a lightweight, self-hosted warehouse manager for the home.
 > L17: Stocktaking, purchasing, and finance share one data trail. Receiving a purchase creates a stock batch and transacti
+> L89: - MCP covers home status, items, locations, categories, batches, receipts, issues, transfers, stocktakes, purchasin
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `4d30913edb57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8074107e0c1f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 49 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
 
-**连接 RealPLC AI 与 CODESYS/TIA 的本地验证组件**
+**给 PLC 工程师用 AI 在 CODESYS/TIA 里验证生成代码**
 
-运行在 Windows 本地的连接组件，负责在 RealPLC AI 与本机 PLC 开发环境（CODESYS V3.5、Siemens TIA Portal）之间建立链路：AI 生成 Structured Text/SCL 程序后，Agent 在本地工程副本或 Target Project 中完成导入、原生编译与诊断回传，并支持根据诊断继续修复与再次编译（Generate→Validate→Diagnose→Fix→Validate Again）。以 Windows x64 安装包发布，当前为公开测试版本，需本机已安装对应 IDE 及 Scripting/Openness 组件。
+运行在 Windows 本地的连接组件，负责把云端 RealPLC AI 与本机 CODESYS / Siemens TIA Portal 工程环境接通：AI 生成 Structured Text 程序后，由本机环境执行导入、编译、诊断回传，并支持在同一流程中修复候选程序后再次编译，形成 Generate → Validate → Diagnose → Fix → Revalidate 闭环。通过安装包分发，需本机装有 CODESYS V3.5 SP15+ 与对应 TIA Portal Openness 组件，当前为公开测试版本，云端与本地工程环境保持分离。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 在真实 CODESYS/TIA 工程环境中完成 AI 生成程序的编译验证与诊断回传
-- Generate → Validate → Diagnose → Fix → Validate Again 闭环流程
-- 云端 AI 与本地工程环境分离，验证在本机执行
-- 支持 CODESYS Scripting 缺失时的安装修复与 TIA Openness 多版本入口
+- CODESYS 工程闭环验证：导入 AI 生成的 ST 程序并回传真实编译诊断
+- TIA Portal Openness 集成：Target Project 导入、SCL Validation/Compile、块级诊断
+- 云端 AI 与本地工程环境分离，工程验证在本机执行
+- CODESYS Scripting 缺失时可从 Agent 内安装或修复
 
 ## 适用场景
 
-- 让 AI 生成的 PLC 程序在真实 IDE 中编译验证后再交付
-- 在测试工程或 Target Project 中做多轮诊断与自动修复
-- 隔离云端与本地工程数据，避免源码与密钥外泄
+- 让 AI 生成的 PLC 程序在本机 CODESYS 工程中编译验证后再采用
+- 在 TIA Portal Target Project 中做 SCL 导入与编译诊断
+- 维护本地多套 TIA/CODESYS 版本的自动化验证环境
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+`代码生成` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L16: **RealPLC Agent** 是运行在 Windows 本地的工业软件连接组件。
 > L18: 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
-> L50: - 🤖 AI 生成 PLC Structured Text 程序
+> L106: **Generate → Validate → Diagnose → Fix → Validate Again**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `503930f49f3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `88994e25eeca` · [字段定义](../../DATASET.md)*

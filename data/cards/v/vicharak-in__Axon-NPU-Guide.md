@@ -2,9 +2,9 @@
 
 ⭐ 39 · Shell · 推送 2026-10-29 · [GitHub](https://github.com/vicharak-in/Axon-NPU-Guide) · 组织维护
 
-**在 Axon SBC 的 NPU 上运行 AI 模型的工具链配置指南**
+**Axon 单板机 NPU 工具链配置与模型部署教程**
 
-面向 Vicharak Axon（RK3576/RK3588）单板机用户的操作指南仓库：说明如何通过 max_freq.sh 脚本解锁 NPU 及各计算单元的最大频率，给出 LLM 与 CNN 模型（Llama3.2、Qwen2-VL、YOLO 系列、Whisper 等）在 NPU 上的吞吐基准数据，并分步讲解在 PC 与 Axon 上安装 rknn-toolkit2 / rknn-toolkit-lite2、将 ONNX 或 HuggingFace/gguf 模型转换为 .rknn/.rkllm 格式、用 C API 编译运行 LLM 的流程。仓库本身为文档，不含可安装软件。
+面向 Axon（RK3576/RK3588）单板机使用者的指南仓库：讲解如何安装 rknn-toolkit2 完成自定义 CNN 模型到 .rknn 格式的转换（支持在 x86 PC 或 Axon 上转换），在板上安装 rknn-toolkit-lite2 与 librknn.so 运行模型；另含将 HuggingFace/GGUF 格式 LLM 转为 rkllm 格式并用 RKLLM C API 编译运行的步骤。附 LLM 与 CNN 模型（YOLO、Whisper、TTS 等）在该硬件上的基准数据，以及散热与频率脚本建议。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 包含 LLM（Llama3.2-1B 21.23 tok/s 等）与 CNN（YOLO 最高 648.9 FPS）的 NPU 基准数据
-- 覆盖 ONNX→.rknn 与 HuggingFace/gguf→.rkllm 的模型转换全流程
-- 提供 rknn-toolkit2 在 x86 PC 与 Axon(arm64) 上的分环境安装步骤
-- 包含零拷贝视频管线（MPP 解码 + RGA + DMA-BUF）的 YOLO 速度/精度对比表
+- rknn-toolkit2 模型转换与 rknn-toolkit-lite2 板上运行的分步安装指南
+- HuggingFace/GGUF 模型转 rkllm 并用 C API 编译运行的流程
+- Axon 上 LLM 与 CNN 模型的 tokens/s、FPS 基准数据
+- max_freq.sh 脚本与主动散热建议
 
 ## 适用场景
 
-- 我想在 Axon 板子的 NPU 上跑自己的 CNN 模型
-- 查看 LLM 在 RK3588/RK3576 NPU 上的实际 tokens/s 参考数据
-- 把 HuggingFace 或 gguf 模型转成 rkllm 格式并在板端编译运行
+- 为 Axon 板子的 NPU 配置 RockChip 工具链
+- 把自定义 CNN 模型转成 .rknn 在板上跑推理
+- 在 Axon 上量化并运行小型 LLM
+- 评估 Axon NPU 跑视觉/语音模型的吞吐
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `模型量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Axon-NPU-Guide
 > L2: This repository contains guide on how to setup toolkits to use NPU present on Axon for running various AI/ML/DL mode
-> L62: ### How to convert your custom CNN model to rknn format to run it on NPU
+> L139: ### How to convert LLM models from huggingface or gguf file to rkllm format and run on Axon
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `53aaf48935d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ca40c7f96ffd` · [字段定义](../../DATASET.md)*

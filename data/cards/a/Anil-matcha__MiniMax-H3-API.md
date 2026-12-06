@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Anil-matcha/MiniMax-H3-API) · [官网](https://muapi.ai/minimax-h3) · 个人维护
 
-**访问 MiniMax H3 视频/图像生成 API 的 Python SDK**
+**开发者的 MiniMax H3 视频/图像生成 API Python SDK**
 
-封装 Muapi 上 MiniMax H3 视频生成端点的 Python SDK，基于 requests 构建，支持文本生成视频、图像驱动视频动画、多模态参考生成视频、首尾帧引导，以及通过 REST 调用 MiniMax H3 图像 API 的文本生成图像（支持 13 种宽高比、1K–4K 分辨率）。采用提交-轮询-异步工作流，任务结果经 Muapi result 端点读取。使用单一 Muapi API key，需 Python 3.9+，MIT 许可。
+封装 Muapi 上 MiniMax H3 系列端点的 Python 客户端：提供文生视频、图生视频（含首尾帧引导）、多模态参考生成视频三类工作流，并给出通过 REST 调用 MiniMax H3 Image 文生图的示例（支持 13 种宽高比、1K–4K 分辨率）。任务采用提交、轮询与 webhook 的异步流程，客户端基于 requests 构建，依赖一个 Muapi API key。安装方式为 pip 或源码，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 文本/图像/参考/首尾帧四种视频生成工作流封装
-- H3 Image API 文本生成图像 REST 示例（1K/2K/4K、13 种宽高比）
-- 提交-轮询异步工作流，兼容 webhook
-- first_last_frame() 兼容别名映射到 image_to_video()
+- 文生视频、图生视频、多模态参考生成视频三类工作流封装
+- 异步任务提交、轮询与 webhook-ready 流程
+- H3 Image 文生图 REST 示例（13 种宽高比，1K/2K/4K）
+- first_last_frame() 兼容别名映射到新端点
 
 ## 适用场景
 
-- 在 Python 项目中批量生成 MiniMax H3 视频
-- 把静态图片做成带镜头运动的视频
-- 用文本提示生成 2K/4K 分辨率图像
+- 在 Python 应用中接入 MiniMax H3 生成视频
+- 用一张静帧图生成动画或指定首尾帧的过渡视频
+- 通过 REST 端点生成高分辨率文生图
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: Python SDK for the **MiniMax H3 API** on Muapi, with a REST example for the **MiniMax H3 Image API**. Generate video
-> L34: - Simple Python client built on `requests`
+> L34: - Submit, poll, and webhook-ready asynchronous workflow
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0d2c880458cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `81d12a3771e6` · [字段定义](../../DATASET.md)*

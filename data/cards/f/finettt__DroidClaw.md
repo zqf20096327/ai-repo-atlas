@@ -2,9 +2,9 @@
 
 ⭐ 40 · Java · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/finettt/DroidClaw) · [官网](https://finett.undo.it/droidclaw) · 个人维护
 
-**无 root 的 Android 原生个人 AI 助手应用**
+**手机端本地运行的 Android 个人 AI 助理应用**
 
-以原生 Android/Java 实现的个人 AI 助手，安装包约 48MB，内嵌 Python 3.11 解释器，无需 Node.js 与 root。支持 OpenAI、Anthropic、OpenRouter、Moonshot、Fireworks、Llama.cpp、vLLM 等多种 API 提供方接入。Agent 能力包括沙箱内执行 Python 与 shell（可经 SSH 走远程主机）、文件管理、设备控制（点按/滑动/读 UI 树）、日历读写与多子代理 workflows。作者声明为教育项目、不与 OpenClaw 竞争。安装方式为 releases 页下载或自行克隆构建。
+以原生 Android/Java 应用形式在手机上运行个人 AI 助理，无需 root。接入 OpenAI 与 Anthropic 兼容 API，用户可配置任意提供商与模型。Agent 通过 PRoot 运行的 Ubuntu 24.04 镜像执行 shell 命令（带 apt/pip），具备沙盒文件系统、屏幕操作（点击/滑动/输入/读取 UI 树）、日历读写、子 Agent 工作流等工具；也支持经 SSH 在远程主机执行命令。安装来自 releases 页面下载，开发者需 Java 21 与 Python 3.11 或 Nix 构建。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 无需 root，约 48MB 包体且内嵌 Python 3.11
-- 沙箱文件系统中执行 Python 与 shell（本地或 SSH 远程）
-- 设备控制：列开应用、点按/滑动/输入/读 UI 树
-- Workflows：单个请求分发给多个限定工具的子代理
+- 无 root 运行 on-device Ubuntu 镜像（PRoot），提供真实 shell 与 apt/pip
+- 接入 OpenAI/Anthropic API，支持配置多个提供商与模型
+- Agent 可操作设备：打开应用、点击/滑动/输入、读取 UI 树
+- 从 JSON 模板扇出到多个带限定工具的子 Agent 工作流
 
 ## 适用场景
 
-- 在没有服务器硬件时把手机变成个人 AI 代理
-- 通过对话让代理操作手机应用、日历与文件
-- 在沙箱中让代理执行 Python 脚本或经 SSH 管理远程主机
+- 把手机变成可执行 shell 与文件操作的 AI 助理
+- 通过自然语言让 Agent 控制手机应用与屏幕
+- 在手机上让 Agent 管理日程与日历事件
+- 用子 Agent 工作流拆解并并行处理请求
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `aa2b306efea0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2baf8c272bb3` · [字段定义](../../DATASET.md)*

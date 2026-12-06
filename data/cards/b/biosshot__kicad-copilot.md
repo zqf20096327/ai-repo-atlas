@@ -2,9 +2,9 @@
 
 ⭐ 49 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/biosshot/kicad-copilot) · 个人维护
 
-**面向 AI agent 的 KiCad MCP 服务器：自然语言生成原理图与 PCB**
+**面向 KiCad 的 MCP 服务器：让 AI agent 用自然语言操作原理图与 PCB**
 
-作为 MCP 服务器为 AI agent 提供文件级的 KiCad 操作接口：直接读写 .kicad_pro/.kicad_sch/.kicad_pcb 文件，无需 KiCad 内插件。支持原理图元件增删改与连接、按 MPN/UUID 检索真实元件、层级工程管理、可恢复检查点、PCB 布局 DSL（含 PNG/SVG 预览）、本地布线（eda-copilot-router）与敷铜；通过发现 kicad-cli 执行 ERC/DRC 与导出，并集成 kicad-happy 做设计分析。要求 Node.js 20+、KiCad 9 或 10、Python 3。以 npx 方式接入 Codex、Claude Code 等客户端。
+以 MCP 服务器形式接入 AI agent，直接读写 .kicad_pro/.kicad_sch/.kicad_pcb 文件，无需 KiCad 插件或 IPC。功能覆盖元件级原理图生成与修改、层级工程管理、可恢复检查点、通过 JavaScript DSL 描述约束的 PCB 布局生成、本地布线（自托管 KRT 后端）、覆铜创建，以及调用原生 kicad-cli 完成 ERC/DRC/导出。设计分析工具返回紧凑的 token 高效结果；要求 Node.js 20.19+、KiCad 9/10、Python 3，仅支持 KiCad 9 与 10，其他主版本被拒绝。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自然语言驱动的原理图生成/修改与真实元件检索（MPN/UUID）
-- JavaScript 布局 DSL + 预览审批流程 + 本地布线与敷铜
-- 可恢复的文件级检查点与原子化应用
-- kicad-cli 集成（ERC/DRC/导出）与 kicad-happy 离线设计分析
+- 通过 MCP 接口让 agent 按元件操作原理图，无需逐个编辑 KiCad 对象
+- PCB 布局经 checkpoint 原子应用，布线使用本地管理的 KRT 后端
+- 分析工具首次使用时下载经 SHA-256 校验的固定版本 kicad-happy
+- 兼容 KiCad 9/10，文件格式与 CLI 行为覆盖范围之外的主版本被拒绝
 
 ## 适用场景
 
-- 让编程类 agent 按自然语言指令搭建和修改 KiCad 工程
-- 从原理图到 PCB 布局、布线的 agent 化工作流
-- 对现有原理图/PCB 做设计检查与报告
+- 让 AI agent 按自然语言修改现有 KiCad 工程中的电路模块
+- 用约束 DSL 生成 PCB 布局并在本地完成布线
+- 批量导出 Gerber、BOM、3D 渲染等制造文件
+- 对原理图与 PCB 做跨域检查与热/EMC 分析
 
 ## 场景标签
 
- · 领域:EDA/硬件设计工具
+ · 领域:EDA/电子设计自动化
 
 ## 证据(README 行号)
 
 > L3: AI-powered MCP server for KiCad. Create and modify schematics from natural language, search real components, work wi
 > L24: KiCad Copilot gives AI agents a high-level, file-oriented interface to KiCad:
-> L100: codex mcp add kicad-copilot -- npx -y kicad-copilot-mcp
+> L95: Add the MCP server to your AI agent.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `1ee030a47f88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c5b2a34f7410` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # wasabihu/sessfork
 
-⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
-**把已登录的 Chrome 会话无头派生给 AI agent 浏览器**
+**将 Chrome 登录会话分叉给无头 AI 浏览器的工具**
 
-以一条命令把正在运行的 Chromium 登录态（SQLite Cookies 与 LevelDB LocalStorage）快照为 Playwright storageState 文件，供无头 AI agent 浏览器复用，主浏览器窗口不受干扰。通过 OS 原生 API 在内存中解密 cookie，默认仅提取用户指定的域名白名单，文件以 0600 权限落盘；自动检测 Antigravity/Claude Code/Cursor 并注册 sessfork-browser MCP 服务器。纯 Python 标准库实现，零运行时依赖；macOS 完整支持，Linux 实验性，Windows 不支持。
+sessfork 将本机 Chrome/Edge/Brave/Arc 的 Cookies 与 LocalStorage 认证状态快照为 Playwright storageState 文件，并注册后台 sessfork-browser MCP 服务器供 AI 编码代理使用，避免代理连接主 Chrome 实例抢占窗口焦点。核心机制包括：通过 OS 原生 API 内存解密 cookie、解析 LevelDB LocalStorage（含 tombstone 处理）、无锁快照、零运行时依赖（Python 标准库）。另提供约 929 KiB 的 Rust CDP MCP 服务器（sessfork-mcp），宣称在认证 SaaS 操作中减少约 85% token 消耗，可通过 Homebrew 或 install.sh 安装。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条命令 fork Cookies + LocalStorage 双层登录态，输出标准 Playwright storageState
-- 零运行时依赖：纯 Python 3.9+ 标准库，macOS Keychain 解密 + 内置 LevelDB 读取器
-- 自动注册 sessfork-browser 无头 MCP 服务器到已装的 AI agent 工具
-- 域名白名单最小权限提取，状态文件 0600，诊断输出脱敏
+- 无锁快照 Chrome SQLite Cookies 与 LevelDB LocalStorage，写入 0600 权限的 storageState 文件
+- 自动检测 Antigravity/Claude Code/Cursor 等 AI 工具并注册后台 MCP 服务器
+- 提供零依赖的纯 Python 实现与可选 Rust CDP MCP 双栈
+- 支持 chrome/canary/brave/edge/arc 多浏览器来源与指定 profile
 
 ## 适用场景
 
-- 让 AI agent 无头访问我已登录的 GitHub/Notion/Linear 而不抢占我的 Chrome 窗口
-- SPA/JWT 应用以 --no-cookies 只派发 LocalStorage 令牌避免 Keychain 弹窗
-- 为本地开发环境的已登录 dashboard 做无头自动化验证
+- 让 AI 代理在不打断当前 Chrome 窗口的情况下使用已登录会话检查 GitHub PR 通知
+- 后台汇总 Linear/Notion/Jira 任务
+- 为本地 RAG 爬虫提供已认证的浏览器会话
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L16: `sessfork` decouples **your UI viewport** from **browser auth state** in a single command: it takes lock-free snaps
-> L117: - **One-Command Auto-Wiring**: `sessfork <domain>` and `sessfork --setup` auto-detect Antigravity, Claude Code, an
+> L15: **Fork live Chrome auth sessions (Cookies + LocalStorage) into headless AI agent browsers — zero window focus theft
+> L21: `sessfork` decouples **your UI viewport** from **browser auth state** in a single command: it takes lock-free snaps
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `61cd3b823290` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `a86007d041bd` · [字段定义](../../DATASET.md)*

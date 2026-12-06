@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/ProofAgent-ai/proofagent-harness) · 组织维护
 
-**AI agent 对抗性评测与治理工具：红队压测、合规映射、发布门禁**
+**AI agent 的对抗性多轮测试与评估工具**
 
-面向部署前 AI agent 的评测框架：以对抗性多轮对话压测 agent 行为，用陪审团机制在六项指标（任务成功、幻觉抵抗、安全性等）上打分，每项附带 agent 原话作为证据；另含上下文工程评估（七项标准）、合规映射（25 个监管框架与 5 个安全框架）、治理门禁（本地 pass/review/block 决策与 CI 退出码）。内置 183 个陷阱（11 族），支持自定义陷阱与确定性种子复现，可导出 PER 格式评测记录，附 arXiv 论文。带自有 LLM 调用，本地或 CI 运行，数据默认不出机。
+以 CLI（proof 命令）形式运行的开源 agent 评测框架：对运行中的 agent 发起多轮红队对话（183 个陷阱、11 个家族），或对已完成的交付物（代码、报告等）按真值语料打分，用三人陪审团机制给出任务成功、幻觉抵抗、安全、指令遵循、操纵抵抗、工具使用六项 0–10 指标。另含上下文工程评分（--assess-context）、合规控制映射（30 个框架）与 YAML 治理档位的 CI 发布门禁（pass/review/block 退出码），评估可导出为 PER 标准记录。数据默认不出本机，--upload 需 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 对抗性多轮红队评测：183 个陷阱、11 族，六项指标 0–10 打分并附 agent 原话证据
-- 46 个检查映射 165 个控制项、30 个框架（470 个行为-控制对），提供 crosswalk 双向查询
-- 治理门禁：YAML 风险档案 + 本地 pass/review/block 决策 + CI 退出码
-- 评测结果可导出为 PER（EIO-Agents）可验证记录格式
+- 多轮红队对话：183 个陷阱、--seed 可复现、--extra-traps 自定义陷阱
+- 六项生产指标由 2-of-3 陪审团共识评分并附 agent 原话证据
+- 46 项检查映射到 30 个框架的 165 个合规控制（crosswalk 双向查询）
+- 评估导出为 PER（Portable Evaluation Record）开放记录格式
 
 ## 适用场景
 
-- 上线前对我的 agent 跑对抗性红队压测，看它在压力下是否守住行为边界
-- 把评测接入 CI，作为发布门禁自动 pass/review/block
-- 向审计方出示行为到法规控制项（EU AI Act、SOC 2 等）的证据映射
-- 评估并改进 agent 的系统提示词与工具 schema 质量
+- 在 CI 流水线中对生产 agent 做发布前的红队压力测试
+- 按 EU AI Act / SOC 2 等框架生成合规覆盖表
+- 审计编码 agent（proof watch）在仓库中的实时行为
+- 为 agent 上下文（系统提示、工具 schema）评分并定位缺陷
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Infrastructure for auditable AI agent evaluation and governance.**
-> L47: `proofagent-harness` puts an adversary and an auditor in front of your AI agent before your users do. It runs reali
+> L54: `proofagent-harness` puts an adversary and an auditor in front of your AI agent before your users do. It runs reali
+> L56: Bring your own LLM, bring your own traps, run locally or in CI. Your code, prompts, and data never leave your machi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `895370430ee0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `191876bcbc53` · [字段定义](../../DATASET.md)*

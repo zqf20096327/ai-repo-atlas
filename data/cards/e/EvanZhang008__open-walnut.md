@@ -2,9 +2,9 @@
 
 ⭐ 143 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/EvanZhang008/open-walnut) · [官网](https://openwalnut.dev) · 个人维护 · 中文 README
 
-**给开发者的自托管网页工作台：在浏览器里运行和管理 Claude Code 会话**
+**为开发者提供单网页管理本地与远程 Claude Code 会话**
 
-一个 MIT 许可的自托管 Web 应用，把 Claude Code 会话与任务、Markdown 笔记、长期记忆合并到同一网页。核心机制：CEO/lead/worker 的组织式 agent 结构，每个改动以独立会话 diff 呈现并支持行级评论回传；本地与 SSH 远程主机通过常驻 daemon 承载长跑会话，浏览器或 SSH 断开后进程继续运行，重连后从磁盘会话日志恢复历史。默认依赖已登录的 Claude Code，首次启动后台下载本地嵌入与语音模型。提供一行安装脚本、Homebrew、Mac 应用、npm 与源码五条安装途径。
+自托管、本地优先的 Web 应用，将 Claude Code 会话组织为 CEO/lead/worker 的组织结构，每个项目由 lead 运行会话。会话在 SSH 断开或浏览器关闭后持续运行（依赖每主机的常驻 daemon），每个会话有独立 diff 审查、行内评论、任务/项目层级、Markdown 笔记与长期记忆，支持本地向量与关键词检索（Qwen3-Embedding-0.6B 与 Qwen3-ASR 本地模型）。提供一行安装脚本、Homebrew、Mac 应用与 npm 包，也可从源码检出运行，MIT 许可、无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 会话在浏览器断开、SSH 掉线或服务器重启后持续运行，重连恢复历史
-- 按会话重建 diff 并支持行级评论回传到原会话
-- CEO/lead/worker 组织结构，每个项目一个 lead 管理其 Claude Code 会话
-- 同一网页运行本地与 SSH 远程会话，daemon 经 SSH 自动部署
+- CEO/lead/worker 组织结构，每个项目独立运行 Claude Code 会话
+- 会话跨浏览器断开、SSH 掉线与服务器重启持续运行
+- 按会话独立 diff 审查，可加行内评论并回传同一会话
+- 本地嵌入与语音模型（Qwen3-Embedding-0.6B / Qwen3-ASR）支持笔记检索
 
 ## 适用场景
 
-- SSH 断开后继续监控远程开发机上的编码会话
-- 在浏览器里并行管理多个 Claude Code 会话并逐行审查改动
-- 用任务、笔记和记忆把多个项目的工作组织在一处
+- 在浏览器中同时监控本地与远程开发机上的多个 Claude Code 会话
+- SSH 掉线后无需 tmux 继续保持编码会话运行
+- 以任务、笔记与记忆为中心组织 AI 编码工作流
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L36: coding session in one web page: Claude Code, Codex, Gemini, OpenCode, and Goose, on your
 > L48: - **Claude Code workspace**: Run and monitor multiple Claude Code sessions side by side
-> L76: That is the whole AI setup. Every AI turn Walnut runs is a Claude Code session: Quick question (the Walnut agent), 
+> L52: - **Durable sessions**: Sessions keep running across browser disconnects, dropped SSH
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eab9b583ace2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8c93902ef4de` · [字段定义](../../DATASET.md)*

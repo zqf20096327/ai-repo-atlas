@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护 · 中文 README
 
-**官方 Codex app-server 的自托管 Web 前端与 SSH 网关**
+**为官方 Codex app-server 提供自托管 Web 前端与 SSH 网关**
 
-用 Nuxt/Vue/TypeScript 实现的自托管网关：通过 SSH 连接远程主机，管理官方 Codex app-server 守护进程（下载、验证、升级 standalone 归档并经 SFTP 上传），在浏览器中渲染会话、审批、文件变更、推理、工具与子代理活动，并保持 Codex app-server 为状态唯一来源。面向需从浏览器访问多台远程服务器上 Codex 会话的开发者，附带主机资源与 GPU 监控、跨主机 tmux 监视、远程终端与文件工作区。目前 Codex 是唯一实现的 provider。
+用 Nuxt/Vue 构建的自托管网关：通过 SSH 连接远程主机，下载并管理官方 Codex app-server 守护进程，在浏览器中渲染会话、审批、文件改动、推理、工具与子代理活动。每个账户独立管理主机、固定会话与通知偏好；提供跨主机 tmux 监控、CPU/内存/GPU 指标、浏览器与 Bark 完成通知。线程状态以官方 app-server 为唯一事实源，协议基线锁定 Codex 0.170.0。支持 Linux/macOS x64/arm64 远程目标，远程端无需 Node/npm。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- SSH 网关管理多台远程主机上的官方 Codex app-server 生命周期
-- 浏览器工作区渲染会话、Plan/Goal 模式、diff、终端与子代理面板
-- 跨主机 CPU/内存/磁盘/GPU 监控与 tmux 作业监视、完成通知
-- 支持 keyboard-interactive MFA 主机与断线后线程状态恢复
+- SSH 连接远程主机并管理官方 Codex 守护进程的生命周期
+- 浏览器工作台渲染 agent 循环：审批、流式 diff、MCP/工具调用、子代理面板
+- 跨主机 tmux 监控与 CPU/内存/网络/磁盘/GPU 指标流
+- MFA 主机经键盘交互认证检测，支持断线恢复与会话固定同步
 
 ## 适用场景
 
-- 在浏览器中同时使用多台远程服务器上的 Codex 会话
-- 远程管理 Codex 守护进程安装与升级并跟踪训练/推理长任务
-- 在对话工作区旁直接打开 SSH 终端检查远程环境
+- 在浏览器中从任意服务器打开 Codex 会话
+- 集中管理多台 SSH 主机上的 Codex 线程与项目
+- 监控远程主机上长时间运行的训练/推理任务并接收完成通知
+- 在 agent 工作台旁直接打开 SSH 终端排查远程环境
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L15: Codex Gateway is a web frontend and connection gateway for the official Codex app-server.
 > L89: The stack is Nuxt 4.6 / Vue 3 / TypeScript, with Pinia for browser state, Dockview for workspace layout, TanStack V
+> L135: - **Codex runtime management**: standalone installation, resumable SFTP upgrades, official daemon lifecycle manage
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `19b5cf97c506` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `4551e7a570dd` · [字段定义](../../DATASET.md)*

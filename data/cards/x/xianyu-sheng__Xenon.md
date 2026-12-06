@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
-**可验证交付的 AI 编码代理框架：让"完成"可核查**
+**可验证的 AI 编码代理框架：以证据账本核验每步声明**
 
-Xenon 是一个 Python 编写的 AI 编码代理 harness，围绕单循环内核（LoopRuntime）与追加式账本组织执行：模型只能提出动作，确定性策略决定是否执行，只有 Finalizer 可提交交付；每个工具调用记录为带哈希链的回执，声明必须绑定事实，不可验证的要求标记为 abstain，缺口成为阻止交付的 debt。支持双向 MCP（消费其他 MCP 服务器并可被 Claude Code 调用）、TypeScript/Ink 终端 UI 与本地 dashboard。要求 Python 3.10–3.12 与 Node.js 20+，README 自称 research beta，不建议生产使用。
+Python 实现的 AI 编码代理运行框架（harness）：模型提出动作，确定性策略决定执行，所有工具调用记为类型化回执，声明须绑定账本事实才能交付；不可验证的工作记为债务或弃权。采用单循环内核与七条不变量，账本含哈希链、可字节级重放。可通过 MCP 双向集成：既能消费其他 MCP 服务器，也作为 MCP 服务器供 Claude Code 等调用，并提供审计其他代理日志的能力。要求 Python 3.10–3.12 与 Node.js 20+，README 标注为研究测试版，不建议生产使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Xenon 是一个 Python 编写的 AI 编码代理 harness，围绕单循环内核
 
 ## 能力要点
 
-- 每个工具调用生成 typed receipt，账本支持 /evidence 复核与字节级重放（I7）
-- 单向交付边界：仅 Finalizer 提交，preflight 审计失败即回滚
-- 双向 MCP：可被 Claude Code 注册调用，也可消费其他 MCP 服务器
-- git push 与破坏性命令需人工批准，无审批通道时 fail-closed
+- append-only 证据账本绑定声明与回执，哈希链防篡改、可重放
+- 确定性策略拦截越权写入；git push 等破坏性命令需显式人工批准
+- hollow-answer gate：不可验证的声明标记为弃权，不伪装为通过
+- 双向 MCP：可注册进 Claude Code，也可审计 Claude Code/Codex/DeepSeek 会话日志
 
 ## 适用场景
 
-- 需要每步操作留痕、可审计回放的编码代理任务
-- 通过 Claude Code 以 MCP 方式调用可核查的子代理
-- 审计其他 agent 的 transcript，区分矛盾与不可验证声明
+- 需要每个'完成'声明都有可回放证据的编码任务
+- 审计其他 AI 编码代理的会话日志与工作区差异
+- 作为 MCP 服务器向其他代理提供验证与证据读取工具
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `代码审查` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L30: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
-> L42: - **Bidirectional MCP**: Xenon consumes other MCP servers and **runs as one** for Claude Code and friends.
-> L150: Xenon exposes "run a task / read the evidence / audit someone else's transcript" to other agents:
+> L14:  The model proposes; it cannot turn an unverified effect into a delivery. Xenon records every tool call as a typed 
+> L43: - **Bidirectional MCP**: Xenon consumes other MCP servers and **runs as one** for Claude Code and friends.
+> L152: Requires **Python 3.10–3.12** and **Node.js 20+** (the interactive UI is a TypeScript front-end; the wheel ships i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c2f4d37f7c40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `da2714060ade` · [字段定义](../../DATASET.md)*

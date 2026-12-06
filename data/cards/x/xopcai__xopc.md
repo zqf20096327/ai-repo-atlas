@@ -1,10 +1,10 @@
 # xopcai/xopc
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 组织维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 个人维护 · 中文 README
 
-**本地优先的个人 AI 助手，记住上下文并代办任务**
+**本地优先的个人 AI 助手：记住上下文并代办任务**
 
-开源的桌面与终端 AI 助手，内置个人 Agent「Ada」与工作区两种入口：用户委托任务、接收交付物并核验验收标准；工作区将文件、笔记、执行记录与项目上下文保存在本地 ~/.xopc/ 下。支持技能、MCP、连接器、浏览器控制、图像与语音，可接入桌面、Web、终端、移动端及 Telegram、微信、飞书、Slack、Discord 等渠道。模型可用自带 API key、XOPC Cloud 或本地服务；非所有数据均不出本机，取决于所选模型。
+开源、本地优先的个人 AI 助手，运行在用户自选的计算机上，状态默认存于 ~/.xopc/。内置个人 Agent（Ada）与工作区两种入口：对话中可委派任务并追踪交付与验收标准，工作区中整理文件、分析数据、修改代码、生成报告。支持桌面、Web、终端、移动端及 Telegram、微信、飞书、Slack、Discord 等渠道；可接入技能、MCP、连接器、浏览器控制、图像与语音。模型可接 XOPC Cloud、自有 API key 或本地模型服务。Computer Use 目前为 macOS/Windows x64 桌面预览。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 内置个人 Agent Ada，支持任务委托、追问与交付物验收
-- 上下文与记忆可查看、更正、删除，状态默认存于 ~/.xopc/
-- 支持 MCP、连接器、浏览器控制、图像与语音等工具按需启用
-- 桌面/Web/终端/移动端及多个消息渠道跨设备使用
+- 本地优先：核心状态默认存于用户机器的 ~/.xopc/ 目录
+- 个人 Agent Ada 支持委派任务、追踪交付与验收标准
+- 支持 MCP、技能、连接器、浏览器控制、图像与语音
+- 桌面、Web、终端、移动端与多消息渠道接入
 
 ## 适用场景
 
-- 委托 AI 整理资料、分析数据、生成报告并验收结果
-- 在项目工作区中保存上下文，后续继续推进
-- 通过微信、Telegram 等渠道远程向本机助手发指令
+- 让 AI 助手把重复请求整理为可追踪的任务并交付文件
+- 把项目笔记与任务交给 Agent 分析阻塞点并建议下一步
+- 合并销售文件生成带来源与计算的汇总报告
+- 通过手机或 Telegram/微信等渠道远程继续任务
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `知识库管理` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L28: **Talk with Ada.** Ada is the personal Agent inside xopc; no separate installation is needed. Share your background
-> L32: Conversation and the workspace are two ways to begin; both can help with work and everyday life. From organizing wo
-> L125: **Do I need a paid cloud model?** — No. Bring your own keys, or use local models (Ollama, LM Studio, vLLM).
+> L5:  Your AI assistant for work and everyday life.
+> L8:  Open-source. Local-first. Runs on a computer you choose.
+> L59: |**Access across devices**|Desktop, web, terminal, mobile, Telegram, WeChat, Feishu/Lark, Slack, and Discord|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8a41f761f7cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `01f17e5ba6df` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/TDK-99/SnapplAI) · 个人维护
 
-**AI 自动筛选 LinkedIn 职位并按 CV 匹配打分，邮件推送最优岗位**
+**为求职者自动抓取 LinkedIn 职位并用 AI 评分匹配 CV 邮件推送**
 
-面向求职者的自动化流水线：按用户配置定时抓取 LinkedIn 新职位（python-jobspy），调用 Gemini 提取结构化字段并对照用户 PDF 简历逐条打分，将高分职位连同申请链接、Excel 附件和分析报告通过 SMTP 发送到邮箱。LLM 调用带指数退避重试与固定模型回退链（gemini-3.5-flash-lite → gemini-3.1-flash-lite）。无数据库，全程在单个 pandas DataFrame 内存流转。支持本地、Docker 与 GitHub Actions 定时部署，需自备 Google AI Studio API key 与邮箱应用密码。
+四步自动化流水线：用 python-jobspy 按 user 设置抓取 LinkedIn 新职位；将每个职位描述发给 Gemini 提取结构化字段 JSON；再读取用户 CV（PDF）对每条职位打匹配分，JSON schema 中强制先写 analysis 再写 score；最后经 SMTP 把高分职位邮件发送给用户，附 Excel 与统计文本。Gemini 调用带指数退避重试和固定模型回退链。无中间数据库，全流程经内存中的 pandas DataFrame。部署方式含本地、Docker、GitHub Actions 定时运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四步流水线：抓取→Gemini 结构化摘要→CV 匹配打分→SMTP 邮件投递
-- chain-of-thought 约束：模型先写 analysis 再写 score
-- LLM 调用带指数退避重试与固定模型回退链
-- 支持本地运行、Docker 与 GitHub Actions 定时调度三种部署方式
+- 四步流水线：抓取→Gemini 摘要→CV 匹配评分→SMTP 邮件投递
+- 重试与回退机制：指数退避处理 429/500/503，固定模型链降级
+- 无匹配时也发送邮件，附过滤统计与搜索优化建议
+- 支持 GitHub Actions 定时运行，凭据以 repository secrets 配置
 
 ## 适用场景
 
-- 定时获取与简历匹配的 LinkedIn 新职位邮件提醒
-- 用 AI 批量摘要和打分，筛掉不相关职位
-- 通过 GitHub Actions 免服务器定时跑职位监控
+- 自动监控 LinkedIn 新职位并第一时间收到匹配岗位邮件
+- 用自己的 CV 让 AI 对职位逐条打分排序
+- 通过 GitHub Actions 定时跑职位筛选流水线
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L27: **1. Scrape** → `job_scraper()` pulls fresh listings from LinkedIn based on your search settings (role, location, f
 > L29: **2. Summarize** → `agentic_summarize()` sends each job description to Gemini, which extracts structured fields (ti
 > L31: **3. Analyze** → `agentic_analyze()` reads your CV and scores each listing on how well it matches your profile. Cha
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d40b283a5342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c6c83d407731` · [字段定义](../../DATASET.md)*

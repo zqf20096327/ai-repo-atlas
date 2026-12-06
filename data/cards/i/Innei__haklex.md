@@ -2,15 +2,15 @@
 
 ⭐ 50 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Innei/haklex) · [官网](https://haklex.innei.dev) · 个人维护 · 中文 README
 
-**基于 Lexical 的富文本编辑器生态，内置 AI 写作 agent 协议**
+**面向开发者的 AI 原生 Lexical 富文本编辑器生态**
 
-面向开发者的 monorepo 编辑器生态：核心编辑器、静态渲染器、服务端无头解析（Lexical JSON → Markdown）、插件与扩展以多个 @haklex/* 包组织。AI 侧提供 LiteXML 双向序列化（Lexical JSON ↔ XML，供 LLM 读写结构化文档）、无头 agent 协议、diff 审阅面板与聊天 UI。支持静态/编辑分离做 tree-shaking、SSR 渲染、三种排版预设与明暗配色。从源码以 pnpm 构建，仅输出 ESM。
+基于 Lexical 的 monorepo 富文本编辑器生态，提供编辑、静态渲染、SSR 与服务端解析（Lexical JSON → Markdown）能力，全部源自同一 schema。AI 侧包含内置写作 agent（diff 审查浮层、流式文档编辑）、LiteXML 双向 Lexical JSON↔XML 序列化以便 LLM 以紧凑 XML 读写文档，以及无头 agent 协议与聊天面板 UI。要求 Node.js 22.18+ 与 pnpm 12，通过 git clone 后以 pnpm 构建，输出仅 ESM 格式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- LiteXML 双向 Lexical JSON ↔ XML 序列化，token 紧凑供 LLM 读写文档
-- rich-ext-ai-agent：diff 审阅浮层、选区上下文捕获、流式文档编辑
-- 静态/编辑分离 + RichRenderer SSR 渲染，无头包支持服务端转 Markdown
-- 丰富块类型：Mermaid、KaTeX、Excalidraw、代码高亮、嵌入卡片等
+- LiteXML 双向 Lexical JSON ↔ XML 序列化，供 LLM 读写结构化文档
+- 内置 AI 写作 agent：diff 审查浮层、选区上下文捕获、流式文档编辑
+- Static/Edit 分离与 RichRenderer 支持 SSR，无需加载编辑器运行时
+- 模块化插件架构与多种富块类型（Mermaid、KaTeX、Excalidraw 等）
 
 ## 适用场景
 
-- 在 React 应用中嵌入支持 AI 协作的富文本编辑器
-- 服务端将 Lexical JSON 转换为 Markdown
-- 让 LLM 通过 LiteXML 格式读取和编辑结构化文档
-- 构建博客/文档/评论等不同排版场景的内容编辑与展示
+- 在 React 应用中集成支持 AI 协作的富文本编辑器
+- 在后端将 Lexical JSON 转换为 Markdown
+- 让 LLM 以 XML 形式读写结构化文档内容
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  An AI-agent-native rich text editor ecosystem built on Lexical.
-> L8: - **AI Agent Integration** — Built-in AI writing agent with LiteXML serialization, diff review overlay, selection-aw
-> L13: - **Server-Side Parsing** — `@haklex/rich-headless` provides a zero-React node registry for backend use (Lexical JS
+> L9: - **LiteXML Bridge** — Bidirectional Lexical JSON ↔ XML serialization (`@haklex/rich-litexml`) enables LLMs to read 
+> L162: |`@haklex/rich-agent-core`|Headless AI agent protocol, LiteXML-backed edits, and document/session state|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `6a4238b1cd04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d369c9c7c316` · [字段定义](../../DATASET.md)*

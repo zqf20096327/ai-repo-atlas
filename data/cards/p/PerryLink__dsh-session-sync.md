@@ -1,10 +1,10 @@
 # PerryLink/dsh-session-sync
 
-⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 组织维护 · 中文 README
+⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 用户的跨设备会话同步插件**
+**DSH 用户跨设备同步 AI 会话的 git 镜像插件**
 
-面向 DeepSeek Harness 的主机端插件：把 $DSH_HOME/sessions 按不透明字节镜像进专用 git 工作树并推送到用户自己的远端；拉取时逐文件做 append-only 三方合并，分歧时两边都保留（远端版本存为 fork 文件），绝不强推或静默覆盖。提供 /sync 命令与 sync_status/sync_pull/sync_push 工具，写操作经确认门，可选 age 加密后端。需要 git 可执行文件与 subprocess 服务，无云服务。
+DeepSeek Harness 的社区主机端插件，把 $DSH_HOME/sessions 的会话文件按不透明字节镜像进专用 git 工作树并推送到用户自有远端。冲突采用 append-only 三方合并，分歧两边都保留（远端版本存为 fork 文件），绝不 force-push。提供 /sync 命令与 sync_* 工具，写操作经确认门；默认明文 git 后端，可选 age 加密。需 Node ^22.19.0||>=24.9.0 与 git 可执行文件；两端 DSH 版本需接近。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- append-only 三方合并：分歧两边都留，fork 文件永不被删除或覆盖
-- /sync 命令与 sync_* 工具两套同步入口，写操作走确认门
-- 可选 backend: encrypted 的 age 加密，缺失时显式告警并降级明文
-- cwdMap 路径投影支持 Windows↔Linux 跨平台会话恢复
+- append-only 三方合并：分歧两边保留，fork 文件永不被删除或覆盖
+- /sync 命令与 sync_status/sync_pull/sync_push 工具双界面
+- 可选 age 加密后端，age 缺失时显式告警并降级明文
+- 写操作走确认门，远端 URL 与密钥输出脱敏
 
 ## 适用场景
 
-- 在两台设备之间同步 DeepSeek Harness 会话记录
-- 用自己控制的私有 git 仓库存放会话，不经第三方云服务
-- 需要对会话远端副本做加密同步的场景
+- 在桌面与笔记本两台设备间同步 DSH 会话记录
+- 用自有私有 git 仓库托管会话而不依赖云服务
+- 跨 Windows/Linux 设备恢复会话并用 cwdMap 投影路径
 
 ## 场景标签
 
- · 领域:开发者工具/AI Agent 会话管理
+ · 领域:开发者工具/AI 会话管理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9b10bb550635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `012d0689f700` · [字段定义](../../DATASET.md)*

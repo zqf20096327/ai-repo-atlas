@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/theiskaa/hedos) · [官网](https://hedos.ai) · 个人维护
 
-**本地模型的 headless 运行与 HTTP 网关：扫描、安装并统一供服**
+**无头本地模型引擎：统一发现、安装并以适配运行时服务本机已有模型**
 
-面向本地已有模型的无界面引擎：扫描机器上的 Ollama 存储、Hugging Face 缓存、LM Studio 库与散落的 GGUF/safetensors 文件并统一编目，不移动物理文件；按模型解析到 llama-server、Ollama、OpenAI 兼容端点或 Python sidecar（mlx-lm、diffusers、whisper 等）运行。单二进制加本地 HTTP 网关，兼容 OpenAI/Ollama/Anthropic API 格式，另提供终端 shelf 界面与 coding harness 一键启动。网关绑定 loopback 且不要求 token，README 提示保持本机使用。
+单二进制加本地 HTTP 网关的 Rust 工具：扫描机器上已有的模型存放点（Ollama store、Hugging Face cache、LM Studio、散置 GGUF/safetensors），不移文件统一展示；每个模型按运行时（llama-server、Ollama、OpenAI 兼容端点、Python sidecar）解析，并标注真实上下文长度、聊天模板与工具调用方言。提供终端 TUI（shelf）、下载管理（断点续传、后台 worker）、模型删除、基准测试，以及绑定 loopback 的 OpenAI/Ollama/Anthropic 兼容 HTTP 服务。无图形界面，全部离线运行于本机硬件。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 扫描多来源本地模型并统一编目，不移文件、不建自有权重目录
-- 按模型解析运行时：llama.cpp 内置、Ollama 可选、Python sidecar 经 uv 构建环境
-- 本地网关兼容 OpenAI、Ollama、Anthropic 三种 API 格式
-- hedos launch 一键启动 Claude Code/OpenCode/Aider/Goose/Crush 等编码 harness
+- 扫描本机多个模型存放点并统一上架，不移动文件
+- 网关同时兼容 OpenAI、Ollama、Anthropic 三种 API 格式，绑定 127.0.0.1
+- 内置 llama.cpp 构建（Apple Silicon Metal / Linux CPU），可另装 CUDA/Vulkan 版本
+- hedos launch 一键将本地模型接入 Claude Code/Codex/Aider 等编码工具
 
 ## 适用场景
 
-- 把散落在各存储里的本地模型汇总到一个列表统一调用
-- 给编辑器、脚本或本机 agent 提供 OpenAI 兼容的本地模型端点
-- 用一条命令让编码 harness 接上本地模型
-- 转写音频、看图问答、测试模型在本机的内存适配度与速度
+- 把散落各处的本地模型统一编排并提供 HTTP 服务
+- 为编码 harness 配置无需手动设置的本地模型后端
+- 在终端查看模型适配度、内存占用与用量统计
+- 批量下载与暂停续传 Hugging Face 模型
 
 ## 场景标签
 
-`推理引擎` `模型网关` `语音识别` · 领域:Agent 开发
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: hedos is a headless engine for the local models already on your machine. It finds them wherever they live, installs
-> L15: Each model is resolved to the runtime that serves it: llama-server, Ollama, an OpenAI-compatible endpoint, or a man
 > L116: `hedos serve` binds an OpenAI-, Ollama-, and Anthropic-compatible HTTP server to loopback (`127.0.0.1:43367` by de
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `753e64e00182` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1f3f26009afc` · [字段定义](../../DATASET.md)*

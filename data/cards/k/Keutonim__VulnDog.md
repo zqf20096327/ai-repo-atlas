@@ -2,15 +2,15 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Keutonim/VulnDog) · 个人维护
 
-**给漏洞猎手的本地被动代理：标记流量中值得追查的请求**
+**给漏洞猎手用的被动本地代理：标记值得深挖的可疑请求**
 
-本地运行的被动观测代理：用户自己向目标发送请求，VulnDog 捕获流经代理的流量，对每个请求与离线知识库（456,460 条 CVE/CWE/exploit 记录的 SQLite 库）做混合匹配（确定性规则加本地 Ollama 嵌入的语义匹配），输出 advisory 候选高亮，不自动定性也不主动发请求。带 scope/SSRF 默认拒绝轨道、持久化前脱敏、远程绑定强制凭证等安全机制；提供 stdio MCP server 供 AI agent 查询匹配结果。仅 CLI，MIT 许可，零运行时依赖；尚无公开 release，漏洞库需自行构建。
+运行在本机的被动观察代理：用户把浏览器/扫描器流量路由经它，它将每个请求与 456k 条离线 CVE/CWE/exploit 记录库做规则加本地嵌入的混合匹配，输出 advisory 候选清单（highlights.jsonl/md），自身从不向目标发请求。仅支持纯 HTTP 请求级检查，CONNECT 隧道只看元数据；嵌入匹配依赖本地 Ollama 且无降级回退。零运行时依赖、stdlib Python、默认全离线，提供 MCP 服务器供 AI agent 查询匹配结果。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 离线 456k 记录知识库与规则+本地嵌入的混合匹配引擎
-- 被动观测语义：从不自己发请求，输出仅为 advisory 候选
-- stdio MCP server（vuln_query/highlights/run_status）供 AI agent 查询
-- SSRF 默认拒绝轨道与持久化前脱敏（fail-closed）
+- 离线知识库 456,460 条 CVE/CWE/exploit 记录，混合规则+本地嵌入匹配
+- 被动观察：不发送任何目标请求，输出仅为 advisory 候选
+- MCP 服务器暴露 vuln_query/highlights/run_status 工具供 AI agent 使用
+- 内置 SSRF 防线、持久化前脱敏、非回环绑定需凭证
 
 ## 适用场景
 
-- bug bounty 挖洞时过滤代理历史里的噪声请求
-- 内网渗透测试中监控自己发出的流量并提示已知漏洞模式
-- 让 AI agent 通过 MCP 查询哪些请求命中已知漏洞模式
+- 漏洞赏金挖掘时过滤值得人工深挖的请求
+- 渗透测试中让 AI agent 依匹配结果定向 fuzz 而非盲测
+- 仅限授权目标的被动流量监控
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L13: it, and scores each request against an offline knowledge base of 456k CVE/CWE/exploit
-> L18: Zero dependencies, stdlib Python, local Ollama embeddings for semantic matching,
-> L71:  There is no chat completion, no prompt, no per-request LLM verdict anywhere in
+> L72: |7|**MCP server**|first-class consumers are AI agents: stdio JSON-RPC MCP server exposing `vuln_query`, `highlights
+> L50: - **No cloud LLM calls, ever.** The only model service is a local Ollama
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `2928f6d450bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b92bcf0f3987` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 49 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cyanide-burnout/TurboJedi) · 个人维护
 
-**终端里的 journald 日志查看器，带 LLM 解释与 MCP 接入**
+**systemd journal 的 TUI 日志查看器，内置 LLM 客户端解释日志**
 
-基于 Turbo Vision 的 systemd journal TUI 查看器：多窗口各自持有过滤条件（unit、级别、正则、时间范围等），支持跟踪/暂停、时间线、高亮规则、书签、布局持久化与剪贴板导出。AI 部分双向工作：内置 Arrakis LLM 客户端解释选中的条目、窗口错误或书签并支持追问，可通过 OpenAI/Anthropic 兼容 API 使用 llama.cpp、Ollama、vLLM 等本地服务；另提供 turbojedi-mcp.py（MCP 服务器）把打开的窗口暴露给 Claude Code 等代理。可用 Lua 5.4 插件扩展，提供多发行版安装包与源码构建。
+基于 Turbo Vision 的 journald TUI 查看器：每个窗口是独立的 journal 客户端，支持按 unit、级别、时间、正则等过滤，多窗口并排、时间线视图、Lua 5.4 插件与 Watches。AI 部分：内置 Arrakis LLM 客户端解释条目与错误、给出根因排查建议，支持 OpenAI/Anthropic 兼容 API 及本地 llama.cpp/Ollama/vLLM，自带 0.5-5GB 的日志解释专用小模型（CPU 本地运行）；另以 MCP server 向 Claude Code、Codex 等 agent 开放当前窗口。需 systemd，Alpine 不支持。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多窗口独立过滤的 journald TUI 查看器，支持跟踪/暂停与时间线
-- 内置 Arrakis LLM 客户端，解释条目/错误/书签并支持对话追问
-- turbojedi-mcp.py MCP 服务器将窗口暴露给 Claude Code 等代理
-- Lua 5.4 插件系统，条目动作与 journal 监视可扩展
+- Arrakis LLM 客户端解释条目/错误并支持追问对话
+- 可记录大模型输出作为自有小模型训练数据
+- 自带日志专用小模型（0.5-5GB，CPU 本地运行，一键脚本配置 llama-server）
+- MCP server 将打开的窗口开放给 Claude Code/Codex 等 agent
 
 ## 适用场景
 
-- 在终端中并排查看和过滤多个 systemd journal 窗口
-- 让 LLM 解释日志错误并给出排查建议
-- 通过 MCP 让 AI 代理定位屏幕上的日志条目
+- 在终端里多窗口跟踪系统日志并只读感兴趣的 unit
+- 让模型解释报错条目并给出排查建议
+- 通过 AI agent 远程定位屏幕上的日志条目
 - 用 Lua 插件为日志条目添加自定义操作
 
 ## 场景标签
 
- · 领域:运维工具/日志分析
+ · 领域:运维/日志工具
 
 ## 证据(README 行号)
 
 > L3: Turbo Journald Interface (J[e]DI) — a TUI log viewer of the systemd journal (journald) in Turbo Vision, with AI-powe
 > L13: - **TurboJedi asks a model itself.** Arrakis, a client of LLMs built in, explains the entries you mark, the errors 
-> L18: - **An agent asks TurboJedi.** `turbojedi-mcp.py`, a server of the Model Context Protocol, gives Claude Code, Codex
+> L26: - **An agent asks TurboJedi.** `turbojedi-mcp.py`, a server of the Model Context Protocol, gives Claude Code, Codex
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `bd4a15b76603` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `90d2dc6e4eae` · [字段定义](../../DATASET.md)*

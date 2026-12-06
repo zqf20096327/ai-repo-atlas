@@ -2,44 +2,44 @@
 
 ⭐ 84 · Kotlin · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
 
-**在 Android 手机上本地运行 OpenCode 服务端的 AI 编程代理客户端**
+**在 Android 手机上运行完整 OpenCode 服务器的非官方客户端**
 
-非官方 Android 客户端：通过 proot（免 root）解包 Ubuntu 24.04，在手机上启动 OpenCode 1.x 服务端（127.0.0.1）并以 Jetpack Compose 移动 UI 呈现，也可扫码连接电脑上的 OpenCode。功能含多子代理团队、技能（SKILL.md，可导入 Claude/ChatGPT 技能）、GitHub 登录与 PR 操作、手机工具 MCP 服务器（通知/拍照/定位等）、markdown 记忆与用量统计。模型经 OpenCode Zen/Go、Copilot、Pollinations 或自备 key。当前为 v0.0.1 beta-4，Android 8+ arm64，targetSdk 28、仅以 APK 分发。
+在 Android 手机（8+，需 arm64）上通过 proot 免 root 解包 Ubuntu 24.04 并启动 `opencode serve`，为触屏构建的 Compose 客户端。Agent 可写代码并运行、即时预览生成的站点、在回复中绘制折线/柱状/饼图与 SVG、以 subagent 并行协作、经 MCP 调用手机工具（通知/相机/剪贴板等），支持 GitHub 设备码登录进行 clone/commit/PR。OpenCode 固定为 1.19.4；armv7 版仅作连接电脑的客户端，不含本地服务器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- proot 内运行完整 OpenCode 服务端，无需电脑与 root
-- 技能兼容 SKILL.md，可导入 Claude/ChatGPT 技能与自定义 GPT 指令
-- MCP 服务器向代理开放手机能力（通知、拍照、定位、剪贴板等）
-- 扫码连接同网络的电脑上运行的 OpenCode
+- 手机内 proot 运行 Ubuntu 24.04 + `opencode serve`，无需 root
+- 回复内绘制图表/SVG，artifacts 即时预览与全屏运行
+- 多 subagent 并行、SKILL.md 技能导入（兼容 Claude/ChatGPT 技能）
+- 经 MCP 提供手机工具，支持 GitHub clone/commit/PR
 
 ## 适用场景
 
-- 不带电脑时用手机完成 AI 编程代理任务
-- 把手机作为代理的操作对象（设提醒、拍照、保存分享文件）
-- 导入已有 Claude/ChatGPT 技能在手机上复用
+- 没有电脑时在手机上让 agent 写代码并运行项目
+- 手机上即时预览 agent 搭建的网页和图表
+- 用手机工具（提醒/相机/位置）扩展 agent 能力
+- 扫码连接电脑上的 OpenCode，聊天与记忆同步
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: An Android app that runs its own OpenCode server on the phone. It unpacks Ubuntu 24.04 in proot (no root), starts `o
-> L15: **Team of agents.** Turn on a team in Settings → Capabilities → Team. Either define the helpers yourself (name, rol
-> L35: **Models.** OpenCode Zen and Go (sign in from the app), the free models, GitHub Copilot, Pollinations without an ac
+> L19: cl0udly runs a full OpenCode server on your Android phone. It unpacks Ubuntu 24.04 in proot (no root), starts `open
+> L68: **Any model.** OpenCode Zen and Go, the free models, GitHub Copilot, a key for any provider OpenCode supports, or y
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6df749a84651` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0481ecfe3308` · [字段定义](../../DATASET.md)*

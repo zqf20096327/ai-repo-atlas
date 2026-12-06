@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/rbidou/pyrasp) · [官网](https://pyrasp.paracyberbellum.io) · 个人维护
 
-**Python Web 与 MCP 服务器的运行时自防护（RASP）安全包**
+**给 Python Web/Serverless/MCP 服务提供运行时自我防护**
 
-PyRASP 是面向 Python Web 框架（Flask、FastAPI、Django）、Serverless 函数与 MCP 服务器（FastMCP）的运行时应用自防护包，从应用内部防护 Web 应用常见攻击。提供 CPU/内存等基础遥测，并实现 Zero-Trust Application Access 限制仅授权且最新的浏览器连接。AI 方面：防护 MCP 服务器工具免受恶意输入注入与数据泄露（PII、凭据），防护 LLM 前端免受提示注入。检测不依赖签名，结合诱饵、阈值、系统/应用内部状态与机器学习。注意：自 0.8.3 起不再支持 AWS Lambda。
+PyRASP 是面向 Python 生态的应用运行时自我防护（RASP）包，以库形式嵌入 Flask、FastAPI、aiohttp、Django 等 Web 服务、ASGI/WSGI 网关及 MCP 服务器，从应用内部抵御常见 Web 攻击；同时提供 CPU/内存、请求数等遥测，并实现零信任应用访问控制。AI 相关能力包括防护 MCP 服务器工具免遭恶意输入注入与 PII/凭据泄露，以及保护 LLM 前端免受提示注入。检测不依赖签名，采用诱饵、阈值、系统与应用内部信息及机器学习。配置支持本地文件或远程服务器，日志与遥测可外发；0.8.3 起不再支持 AWS Lambda。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PyRASP 是面向 Python Web 框架（Flask、FastAPI、Django）、Serverless �
 
 ## 能力要点
 
-- 应用内 RASP 防护，覆盖 Flask/FastAPI/Django、Serverless 与 FastMCP
-- MCP 工具输入注入与数据泄露（PII/凭据）防护及 LLM 提示注入防护
-- Zero-Trust Application Access 与基础遥测（CPU/内存/请求数）
-- 无签名检测：基于诱饵、阈值、系统内部状态与机器学习
+- 嵌入 Flask/FastAPI/Django/aiohttp 及 ASGI/WSGI 网关的运行时防护
+- 防护 MCP 服务器工具的恶意输入注入与 PII/凭据泄露
+- 防护 LLM 前端的提示注入攻击
+- 无签名检测：诱饵、阈值、系统内部信息与机器学习
 
 ## 适用场景
 
-- 为 FastAPI/Flask/Django 应用添加运行时自防护
-- 保护 MCP 服务器工具免受输入注入与数据泄露
-- 通过零信任访问控制限制关键应用的浏览器连接
+- 为 Flask/FastAPI/Django 应用加运行时攻击防护
+- 为 MCP 服务器增加注入与数据泄露防护
+- 为关键应用启用零信任浏览器访问控制
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ PyRASP 是面向 Python Web 框架（Flask、FastAPI、Django）、Serverless �
 
 ## 证据(README 行号)
 
-> L10: `PyRASP` is a **Runtime Application Self Protection** package for Python-based Web Servers (Flask, FastAPI and Djan
+> L10: `PyRASP` is a **Runtime Application Self Protection** package for Python-based Web Servers (Flask, FastAPI, aiohht 
 > L12: `PyRASP` provides full agentic AI security by protecting MCP servers tools from malicious inputs injections and dat
+> L16: One specificity of `PyRASP` relies on the fact that it does not use signatures. Instead it will leverage decoys, th
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `e12c3f69f9dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bd6fa69d2095` · [字段定义](../../DATASET.md)*

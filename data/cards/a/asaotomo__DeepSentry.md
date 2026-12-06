@@ -1,10 +1,10 @@
 # asaotomo/DeepSentry
 
-⭐ 42 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/asaotomo/DeepSentry) · [官网](https://www.hx0.store/products/deepsentry) · 组织维护 · 中文 README
+⭐ 42 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/asaotomo/DeepSentry) · [官网](https://www.hx0.store/products/deepsentry) · 个人维护 · 中文 README
 
-**本地运行的安全应急与智能运维 AI Agent，中文下达安全巡检任务**
+**本机运行的 AI 安全应急与运维 Agent，用自然语言做巡检与处置**
 
-用 Go 实现的 AI 安全运维 Agent，以中文任务描述驱动：规划步骤、调用 79 个内置工具，对本地、SSH、Telnet、FTP、Fleet 多主机及 WebShell 场景执行巡检、日志审计、WebShell 排查、暴露面检查与 CTF/AWD 辅助，并生成 Markdown/Word 报告与 SHA256 证据链。可从微信、QQ、飞书、钉钉私聊指挥，适配 DeepSeek 官方 Search 与思考模式，深度对接 Hx0 鹰眼与 FofaMap 的 MCP。需自备大模型 API；要求目标系统已获授权；Linux 桌面功能依赖 X11。
+用 Go 编写的安全应急/智能运维 Agent，跑在自有电脑或服务器上：用中文描述目标后由 Agent 规划步骤、调用 82 个内置工具（15 个协作角色），连接本地、SSH/SFTP、Telnet、FTP、串口 Console、Fleet 多机与 WebShell。覆盖系统巡检、SSH 登录日志审计、WebShell 排查、暴露面检查与 CTF/AWD 辅助。敏感内容可在发往模型前用正则或本地小模型脱敏；支持微信/QQ/飞书聊天指挥、高危操作分级确认，结果输出 Markdown/Word 报告与 SHA256 证据链。需自备大模型接口，仅限授权环境使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 79 个内置工具覆盖主机巡检、日志审计、WebShell 排查、端口与服务探测
-- 支持本地/SSH/Telnet/FTP/SFTP/Fleet 多目标与 WebShell 后台执行
-- 微信、QQ、企业微信、飞书、钉钉私聊指挥，含验证码回传与高危操作分级确认
-- 生成 Markdown/Word 报告并保存 SHA256 串联的可审计证据档案
+- 82 个内置工具，支持本地/SSH/SFTP/Telnet/FTP/Console/Fleet 连接与热切换
+- 敏感数据发往模型前在本机脱敏（正则或 LM Studio/Ollama/vLLM 本地小模型）
+- 微信/QQ/企业微信/飞书/钉钉聊天渠道下发任务，高危操作分级确认
+- 任务结果生成 Markdown/Word 报告，证据用 SHA256 串链
 
 ## 适用场景
 
-- 用一句话让 Agent 排查服务器的系统、端口和登录异常并出报告
-- 值班时通过微信/飞书私聊远程指挥巡检任务
-- 多台授权主机批量只读巡检与风险汇总
-- CTF 初筛与 AWD 比赛中的批量检查、取证和值守
+- 对授权服务器做日常巡检，输出带证据的报告
+- 审计 SSH 登录日志，排查爆破与异常来源 IP
+- 排查 Web 目录中的 WebShell 和可疑外连
+- CTF/AWD 比赛中做初筛、值守与多靶机批量检查
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L16: DeepSentry 是一个跑在你自己电脑或服务器上的 **AI 安全应急 / 智能运维 Agent**。用中文说清目标，它会规划步骤、调用工具、连本地或远程主机，并留下可审计的报告。
-> L78: 核心能力：中文全屏终端、本地 / SSH / Telnet / FTP / 多主机、79 个内置工具、DeepSeek 联网搜索与三协议思考模式适配、会话恢复、定时任务、聊天机器人、Office/PDF 结构化阅读与生成、对 **
+> L32: 本版新增 **智能脱敏、Console 串口管理、连接热切换与自然语言设置**，继续保留多 Agent、远程巡检、聊天机器人、Office/PDF 文档与审计证据。当前共 **82 个内置工具、15 个协作角色**。随附 Hawk
+> L63: 1. **一个可用的大模型接口**（DeepSeek / 国产或国际云，或本机 Ollama、LM Studio 等）。云端通常需要 Key；本地无鉴权服务可按配置使用。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `c914ec8b6611` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `5e3fe601c0de` · [字段定义](../../DATASET.md)*

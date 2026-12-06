@@ -1,10 +1,10 @@
 # saddam213/TensorStack
 
-⭐ 51 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/saddam213/TensorStack) · [官网](https://www.tensorstack.ai) · 个人维护
+⭐ 51 · C# · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/saddam213/TensorStack) · [官网](https://www.tensorstack.ai) · 组织维护
 
-**面向 Windows 的 .NET 生成式 AI 开发 SDK**
+**Windows 上构建 AI 应用的模块化 .NET SDK**
 
-模块化 .NET SDK，用于在 Windows 上构建 AI 应用：提供本地 AI 推理、文本生成与 LLM 集成、Stable Diffusion 图像生成、图像放大与提取管线、图像/视频/音频处理、硬件加速、Python 互操作与可扩展 provider 架构。以多个 NuGet 包形式分发（如 TensorStack.Common、TensorStack.Media），外部依赖包括 FFmpeg、Serilog、CSnakes、SkiaSharp、OpenCvSharp4、Diffusers、Transformers 与 StableDiffusion.cpp。
+面向 Windows 的模块化 .NET SDK，提供本地 AI 推理的复用组件：文本生成（流式、thinking、tool calls、图像/音频输入）、图像与视频生成、音乐与语音及语音识别、图像超分与边缘/深度/背景移除/姿态提取、视频补帧及媒体处理。通过统一后端模式封装多个运行时（stable-diffusion.cpp、llama.cpp、audio.cpp、vision.cpp、ncnn、HuggingFace），支持 Nvidia/AMD/Intel/CPU 硬件加速与 Python 互操作，以 Nuget 包分发。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 AI 推理与文本生成/LLM 集成
-- Stable Diffusion 图像生成与放大管线
-- 图像、视频与音频处理组件
-- 硬件加速与 Python 互操作（CSnakes）
+- 统一后端模式封装 llama.cpp、stable-diffusion.cpp、audio.cpp、vision.cpp、ncnn 等运行时
+- 文本生成支持流式、thinking、tool calls 及图像/音频输入
+- 图像/视频生成、语音识别、背景移除与姿态提取等管线
+- Nvidia、AMD、Intel 与 CPU 硬件加速，支持 Python 互操作
 
 ## 适用场景
 
-- 在 .NET 应用中集成本地文本与图像生成能力
-- 构建图像放大与媒体处理管线
-- 通过 Python 互操作复用 Diffusers/Transformers 生态
+- 在 Windows 上用 .NET 开发本地 LLM/文生图应用
+- 给应用加入语音识别或图像背景移除能力
+- 跨多个推理后端保持统一开发接口
 
 ## 场景标签
 
-`图像生成` `语音识别` `图像视频处理` `推理引擎` · 领域:内容生成
+`图像生成` `视频生成` `语音识别` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: A modular .NET SDK for building AI-powered applications on Windows OS.
-> L9: TensorStack provides reusable components for local AI inference, text generation, image generation, media processing
+> L9: TensorStack provides reusable components for local AI inference, text generation, image, video and audio generation,
+> L30: Each backend wraps a native or Python runtime behind the same pattern: create a backend for a `VendorType`, initial
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `22250c7de8cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `549e6a426c23` · [字段定义](../../DATASET.md)*

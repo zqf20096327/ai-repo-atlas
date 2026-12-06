@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/vikonix/Mimora) · [官网](https://github.com/vikonix/Mimora/releases/latest) · 个人维护
 
-**面向英语/西语学习者的本地离线发音训练器**
+**本地离线的英语/西语发音训练器，录音即评分**
 
-桌面发音训练应用：本地 LLM 从用户提供的练习文本生成短语，TTS 朗读（英语用 Kokoro、西语用 Supertonic），用户跟读后录音与参考音频比对打分（0-100 分）并标注需改进的单词。评分默认 phoneme 引擎（espeak 参考音素对 wav2vec2 识别结果），另有 acoustic 引擎；可切换 no-LLM 模式与 none 评分引擎在无模型下运行。全部在本地运行，需 16 GB RAM、无需 GPU，Windows 为主目标，macOS/Linux 亦支持。英语评分已校准，西班牙语校准尚在开发中，暂用英语校准。
+桌面端发音训练应用：本地 LLM 从用户自选文本生成练习短语，Kokoro/Supertonic TTS 合成参考语音，用户朗读后由 phoneme 或 acoustic 双引擎对比打分（0-5 级 + 词级反馈），并支持参考与本人录音回放对比。全流程在本机运行，无需云服务、账号或 API key。支持英语（美/英音）与西班牙语。提供 Windows 安装包与 macOS/Linux 一键脚本；需 16 GB 内存，GPU 可选加速；低配机器可关闭 LLM 与识别模型。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 LLM 依据用户文本生成练习短语，练习不重复
-- 词级 0-100 评分并标注需改进单词，支持参考与录音对比回放
-- 两种可切换评分引擎（phoneme/acoustic），可按用户声音校准
-- 100% 离线运行，无云服务、无账号、无 API key
+- 本地 LLM 从用户文本无限生成练习短语，支持无 LLM 模式
+- phoneme（wav2vec2 音素对比）与 acoustic 双评分引擎，词级反馈与 0-5 评分
+- 参考语音与用户录音背靠背回放对比
+- 安装后 100% 离线，语音数据不出本机
 
 ## 适用场景
 
-- 英语或西班牙语学习者练习发音并获得即时词级反馈
-- 口音矫正与影子跟读练习
-- 用自己的材料（段落、歌词、剧本）生成无限练习短语
+- 语言学习者练英语/西语发音并定位需改进的词
+- 口音纠正与影子跟读练习
+- 隐私敏感用户在离线环境下训练口语
 
 ## 场景标签
 
- · 领域:语言学习/桌面应用
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **A local, offline pronunciation trainer.** Mimora speaks a phrase, you repeat it, and it scores how close you were,
-> L43: 1. **Prompt** - the local LLM writes a phrase from your *practice text*, and the TTS voice of the language speaks i
-> L45: 3. **Analyze** - your recording is compared with the reference, and prosody (pitch and energy) is added to the resu
+> L9: **Free, offline pronunciation trainer for English and Spanish.** Mimora says a
+> L61: 1. **Prompt** - the local LLM writes a phrase from your *practice text*, and the TTS voice of the language speaks i
+> L63: 3. **Analyze** - your recording is compared with the reference, and prosody (pitch and energy) is added to the resu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4f6bc7e87f94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `48471142d0a3` · [字段定义](../../DATASET.md)*

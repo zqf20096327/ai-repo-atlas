@@ -2,9 +2,9 @@
 
 ⭐ 46 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/volekerb/hivemill) · [官网](https://hivemill.dev) · 个人维护
 
-**自托管 Claude Code 代理运行器：证明门与评判合并**
+**自托管的 Claude Code 任务流水线：验收证明与 judge 合并门控**
 
-以 Go 编写的自托管运行器，为 Claude Code 会话提供编排：每个任务一个会话实现变更并开 PR，Stop-hook 门在会话停止前重跑 test:/cmd: 形式的验收证明，再由一个全新只读评判会话将 diff 中每个行为变化映射到验收标准并给出 MERGE/REJECT/HOLD 判定，代码侧机械合并。包含规划器、任务预算与用量上限、daemon 守护、会话恢复与 SQLite/Litestream 备份、所有者问题队列与晨报。面向用 GitHub 仓库管理开发流程的团队或个人。旧版 Python 多代理管线已暂停并将移除；web UI 属旧管线，不显示 runner 状态。
+一个用 Go 编写的自托管运行器，围绕 Claude Code 会话组织软件工厂：每个任务启动一个实现会话，Stop-hook 门用代码重跑 test:/cmd: 验收证明，再由一个全新的只读 judge 会话将 diff 中每处行为变化映射到验收标准并给出 MERGE/REJECT/HOLD，全部通过后机械合并。四个 AI 角色（boss/planner/任务会话/judge）之外的工作由无模型的确定性运行器完成，含任务预算、用量上限、守护进程、会话恢复、备份与晨报。旧版 Python 聊天 agent 链路已暂停并计划移除。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每任务一个 Claude Code 会话，验收标准须命名 test:/cmd:/flow:/manual: 证明
-- 只读评判会话将 diff 行为变化映射到标准，输出 MERGE/REJECT/HOLD
-- 按任务/项目/日的预算与 Claude 计划 5 小时、7 天用量上限控制成本
-- daemon 每分钟一轮，支持重启后会话恢复与 SQLite/Litestream 备份
+- spec 门要求每条验收标准命名其证明形式（test:/cmd:/flow:/manual:）
+- judge 会话只读且未参与写码，映射每个行为变化到标准后裁决
+- 任务级预算、项目级日/周上限与 Claude 计划 5 小时/7 天用量上限控制
+- 守护进程 + reconcile 修复丢失会话，SQLite 快照或 Litestream 备份
 
 ## 适用场景
 
-- 按验收标准自动化 PR 的实现、审查与合并流程
-- 为每个合并 PR 追踪成本与用时报告
-- 在笔记本、homelab 或服务器上无人值守运行开发代理
+- 用自然语言规格驱动多任务自动实现与 PR 合并
+- 给自动生成的代码加一道独立 judge 审查门
+- 限制每个任务的模型调用成本并跟踪合并耗时
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
+`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Every merged PR proven against its spec, at a known cost. A self-hosted runner for Claude Code: one session per tas
-> L40: There are three AI roles. A deterministic Go runner, `hivemill`, does everything else.
+> L40: There are four AI roles. A deterministic Go runner, `hivemill`, does everything else.
+> L49: The runner does the rest, with no model in the loop: the spec gate, the Stop-hook gate that re-runs the proofs, CI 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `82b2d5b1e358` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ea9444b228dd` · [字段定义](../../DATASET.md)*

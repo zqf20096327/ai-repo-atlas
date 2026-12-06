@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
 
-**让编码工具用 Kaggle 免费 GPU 跑开源大模型的本地 API 中继**
+**给开发者的免费 GPU 网关：在 Kaggle T4 上以本地 API 跑 GGUF 模型**
 
-kllm 在 Kaggle 免费 Tesla T4 GPU 上通过 llama.cpp 运行 Qwen 等 GGUF 开源模型，并在本机 127.0.0.1 提供 OpenAI 与 Anthropic 兼容端点。本机只保留约 55 MB 的 Python 中继进程，工具经它访问 GPU；支持会话保持在同一 GPU 以复用提示缓存、在 Kaggle 12 小时限制前自动交接新 notebook、空闲 GPU 自动停止。需已验证手机号的 Kaggle 账号（约每周 30 GPU 小时），首次冷启动约 8–10 分钟，超过约 30 GB 权重+缓存的模型无法运行。
+kllm 在用户本机运行一个中继进程，按需在 Kaggle 免费 T4 笔记本上通过 llama.cpp 启动 GGUF 模型，并在 127.0.0.1:8080 提供 OpenAI 与 Anthropic 兼容端点；自动处理冷启动、12 小时时限前的笔记本接力、空闲关机与提示缓存保持。安装为 PyPI 包（pipx/uv/pip 或一键脚本），需已验证手机号的 Kaggle 账号。附 Agents 工作区：git worktree、检查点、审批与防误删护栏。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ kllm 在 Kaggle 免费 Tesla T4 GPU 上通过 llama.cpp 运行 Qwen 等 GGUF 开
 
 ## 能力要点
 
-- 本机 127.0.0.1 提供 OpenAI 与 Anthropic 兼容 API，无需本地 GPU
-- 在 Kaggle 双 T4 上经 llama.cpp 运行 GGUF 模型，面板列出 46 个模型并可添加任意 Hugging Face GGUF 仓库
-- 12 小时限制前自动启动后继 notebook 并预热缓存交接会话
-- 同一管道支持 SDXL Turbo、LTX-Video 等图像视频模型（OpenAI Images API）
+- 本机 OpenAI + Anthropic 双兼容端点（127.0.0.1:8080），无本地 GPU 也可用
+- 12 小时上限前自动启动继任笔记本并保持提示缓存
+- Agents 工作区：git worktree 隔离、检查点、审批收件箱与护栏（禁触 .env/.pem、拒绝 rm -rf）
+- 模型库含 46 个模型，可加载任意 Hugging Face GGUF
 
 ## 适用场景
 
-- 无 GPU 笔记本上让 Claude Code 对接 35B 开源模型做代码重构
-- 为 opencode、Cursor 等编码工具接入本地 OpenAI 兼容端点
-- 不产生 API 账单地跑长上下文编码代理会话
+- 让 Claude Code / opencode 在免费 T4 上的 35B 模型跑长编码会话
+- 笔记本无 GPU 时为任意 OpenAI 客户端提供本地模型端点
+- 用工作区并行运行多个编码 agent 并保留检查点
 
 ## 场景标签
 
-`模型网关` `推理引擎` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L12: **kllm runs open-weight LLMs on Kaggle's free GPUs and gives your coding tools a local API for them.**
-> L118: The relay speaks both the OpenAI and the Anthropic API at `http://127.0.0.1:8080`. Requests from your own
-> L179: **How is this different from Ollama or LM Studio?** Those run models on your own hardware. kllm runs them on
+> L32: **kllm runs open-weight LLMs on Kaggle's free GPUs and gives your coding tools a local API for them.**
+> L142: The relay speaks both the OpenAI and the Anthropic API at `http://127.0.0.1:8080`. Requests from your own
+> L36: **You never open a Kaggle notebook.** The relay on your PC starts the GPU when a request arrives, keeps the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `7fd8fe463edc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d978b402ad66` · [字段定义](../../DATASET.md)*

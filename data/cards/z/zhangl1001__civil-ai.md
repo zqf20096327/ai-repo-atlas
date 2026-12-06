@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/zhangl1001/civil-ai) · [官网](https://github.com/zhangl1001/civil-ai/releases/latest) · 个人维护 · 中文 README
 
-**面向 iOS/Web 的本地优先自适应教育 Agent 基础框架**
+**面向教育开发者的本地优先自适应教学 Agent 基础实现**
 
-用 TypeScript/Vue 3 实现的可复用教育 Agent 基础层：提供供应商中立的 Agent 运行时（循环、工具/技能注册、检查点、恢复、取消）、学习者证据、掌握度投影、自适应规划、结构化内容生成与 SQLite/IndexedDB 本地持久化。附带中国公考应用作为端到端参考适配，另含教师招聘考试包验证课程与评分以数据形式装载。构建门禁含 39 项检查；跨学习域的可移植性尚未验证，部分契约仍带考试域标识符。给维护者和构建者使用。
+为 iOS 与 Web 构建自适应教育 Agent 提供可复用基础层，涵盖提供方中立的 Agent 运行时、学习证据、掌握度投影、规划、结构化内容、SQLite/IndexedDB 持久化与安全边界；内置的中国公务员考试应用是端到端参考适配器。技术栈为 Vue 3 + TypeScript + Capacitor。需要 Node.js 20.19+/npm 10，iOS 构建需 macOS 与 Xcode 16+；跨学习领域的可移植性尚未验证，模型凭据需自行在应用设置中配置。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 供应商中立的 Agent 运行时（检查点、租约、取消、恢复、并发控制）
-- 学习者证据、掌握度投影与自适应规划契约
-- SQLite/IndexedDB 本地优先持久化，含 43 个校验迁移
-- 公考与教师招聘两个考试包以数据而非代码形式装载
+- 提供方中立的 Agent 运行时：工具/技能注册、检查点、取消与恢复
+- 学习证据驱动的掌握度投影与自适应规划契约
+- SQLite/IndexedDB 持久化适配器，含迁移、恢复、导入导出
+- 构建门禁：40 项仓库检查 + vue-tsc + 生产构建，随每次推送强制执行
 
 ## 适用场景
 
-- 在 iOS/Web 上构建基于学习证据的自适应辅导 Agent
-- 替换模型供应商同时保持确定性校验与持久化
-- 通过版本化课程、能力图与评分策略添加学习域
+- 构建基于持久学习证据而非聊天记录的教育 Agent
+- 在移动端或本地优先客户端运行可恢复的 Agent 工作流
+- 通过数据化课程与教学策略接入新的学习领域
+- 参考公考应用研究生产形态的自适应辅导实现
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: Civil AI is a reusable, local-first foundation for building adaptive education Agents on iOS and Web. It separates 
-> L39: - build an education Agent that acts on durable learning evidence instead of chat history alone;
 > L65: |Portable Agent runtime|Agent loop, provider gateway, Tool/Skill registries, context assembly, cancellation, recove
+> L74: - Provider-neutral Agent runtime with tools, skills, checkpoints, leases, cancellation, recovery, and controlled co
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7f83aa74eb25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `0c3591edd3e4` · [字段定义](../../DATASET.md)*

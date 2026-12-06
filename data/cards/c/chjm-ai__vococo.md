@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chjm-ai/vococo) · 个人维护 · 中文 README
 
-**基于 Claude 订阅的单用户常驻语音 AI 私人助理**
+**基于 Claude 订阅的个人常驻语音 AI 助理**
 
-以 Claude 订阅令牌为默认后端的个人助理：语音优先（按住说话 STT、TTS、Omni 实时可打断通话），TUI/CLI/Web 三端共享同一会话，支持定时任务推送、Agent 分层委托、Markdown 长期记忆库与多供应商热切换。内置三档危险操作审批闸与手机审批、doctor 自检和看门狗。需要 Python ≥3.11、uv 与 Claude Pro/Max 订阅或 Anthropic 兼容端点；macOS/Linux 已验证，Windows 未测；订阅令牌仅限个人自用，商用需改回 API key 计费。
+单用户、常驻、语音优先的个人 AI 助理框架，基于 claude-agent-sdk 构建：TUI/CLI/Web 多渠道共享同一主会话，支持按住说话 STT、TTS 朗读与 Omni 实时通话；提供定时任务调度、Agent 分层委托（最多两层五任务）、Markdown 长期记忆、三档危险操作安全闸与手机审批。依赖 Claude Pro/Max 订阅或 Anthropic 兼容端点，可热切换 DeepSeek/Kimi 等供应商。常驻脚本仅覆盖 macOS，Linux 需自行编写 systemd unit。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 语音优先交互：STT 按住说话、TTS 朗读、Omni 实时可打断通话
-- TUI/CLI/Web 三端共用一个主会话与记忆（~/AI_BRAIN，纯 Markdown）
-- 多供应商热切换：DeepSeek/Kimi/Anthropic 兼容中转，Web 设置页添加即生效
-- 三档安全闸 + 手机审批 + doctor 自检 + 看门狗防假死
+- 语音优先：STT、TTS 与可打断的 Omni 实时通话
+- TUI/CLI/Web 多渠道共用一个会话，Web 支持 PWA 手机直达
+- Agent 分层委托与 Git worktree 会话隔离
+- 定时任务支持 cron/interval/once 与固定脚本模式
 
 ## 适用场景
 
-- 语音通话给助理派活并管理日常任务
-- 定时任务（cron/interval/once）主动推送结果
-- 多渠道接入一个常驻私人助理大脑
-- 个人订阅账号搭建自用 AI 助理
+- 用语音通话给个人助理派活并管理任务
+- 定时让助理主动推送分析或执行脚本
+- 通过飞书 CLI 处理文档与消息
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e337c5d3882e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6c0f020afcd8` · [字段定义](../../DATASET.md)*

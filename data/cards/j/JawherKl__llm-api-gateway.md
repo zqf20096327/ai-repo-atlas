@@ -2,9 +2,9 @@
 
 ⭐ 56 · Go · 推送 2026-11-28 · [GitHub](https://github.com/JawherKl/llm-api-gateway) · [官网](https://medium.com/@jawherkl/unified-llm-api-gateway-one-api-to-rule-them-all-f9c585d20923) · 个人维护
 
-**统一多 LLM 后端的可扩展 API 网关**
+**为开发者聚合多家 LLM API 的 Go 网关：统一端点+缓存+限流**
 
-以 Go/Gin 实现的 API 网关，将 OpenAI、Hugging Face、Groq、Anthropic、Gemini 等多个 LLM 后端的调用聚合到统一 /query 端点，并为每个 provider 提供微服务形式的适配器。内置 Redis 缓存（prompt+参数为键）、按键限流、API key/JWT 认证、JSON 结构化日志、Prometheus 指标，附 Docker Compose 与 Kubernetes 部署清单及 NestJS 管理后台。部分高级功能（配额计费、流式、fallback）仍处于规划阶段。
+用 Go/Gin 编写的 LLM API 网关，将 OpenAI、Hugging Face、Groq、Anthropic、Gemini、OpenRouter 等后端聚合为单一 /query 端点，各 provider 由独立微服务适配器封装。内置 Redis 结果缓存（prompt+参数作键）、基于 Redis 的每键限流、API key/JWT 认证、JSON 结构化日志与 Prometheus 指标，提供 Docker Compose 与 Kubernetes 清单部署，并附 NestJS 管理后台。用量计费、追踪、多 provider 扇出、流式等能力标注为计划中。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一 /query 端点聚合 6 个已接入的 LLM provider
-- 每个 provider 以微服务适配器封装，统一内部接口
-- Redis 结果缓存与跨实例共享的令牌桶限流
-- 提供 Docker 镜像、Kubernetes 清单与 Prometheus 指标端点
+- 单一 /query 端点聚合多家 LLM 后端，各 provider 独立适配器微服务
+- Redis 结果缓存与每键限流（跨实例共享）
+- API key/JWT 认证与 Prometheus 指标端点
+- 提供 Docker Compose 与 Kubernetes 部署清单
 
 ## 适用场景
 
-- 为应用提供单一入口访问多家 LLM 服务
-- 在网关层统一做认证、限流与用量日志
-- 用 Docker Compose 或 K8s 部署生产级 LLM 接入层
+- 为应用提供统一入口接入多家 LLM 服务
+- 对 LLM 调用做统一缓存、限流与监控
+- 在 Kubernetes 上部署多后端 LLM 网关
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L13: **Unified LLM API Gateway** is a scalable, extensible platform that aggregates and normalises calls to multiple LLM
 > L14: It provides a unified API with built-in caching, rate limiting, authentication, logging, metrics, and production-re
-> L78: - **Adapters:** Microservices for each provider
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ad4e849b76cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d4133791e61f` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://codeably.ai) · 个人维护
 
-**给开发团队的工单到 PR 自动化代理工厂，自托管运行**
+**自托管的 agentic 软件工厂：工单进去，验证过的 PR 出来**
 
-codeably（2026 年 11 月前名 Agent Smith）是一个开源的代理式软件工厂：从工单跟踪器读取工单，派生规格说明，在每个仓库的沙箱中构建，由独立 reader 逐条核验完成标准并引用分支证据，最终开出 PR 并回写工单。流程落盘为 specs、决策日志与含 token 用量和美元成本的运行记录。提供 CLI 单二进制、Docker Compose、Kubernetes 三种托管方式，并附带 pr-review、security-scan 等多条管线。MIT 许可，另有专业服务合作方提供 SLA。
+codeably 是一个开源 agentic 软件工厂：从任务跟踪器读取工单，推导出规范，在每仓库独立沙箱（.NET/Node/Python 各自工具链镜像）中构建，由独立 reader 逐条核验完成标准并引用分支证据，最终按仓库开出交叉链接的 pull request 并回写工单。生命周期落在 .codeably/ 目录：规范、决策日志、成本与 token 记录。接入 Azure DevOps、Jira、GitHub、GitLab，支持 CLI 单二进制、Docker Compose 与 Kubernetes 部署。另有 pr-review、security-scan 等多条流水线复用同一编排器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@ codeably（2026 年 11 月前名 Agent Smith）是一个开源的代理式软件
 
 ## 能力要点
 
-- 工单→规格→沙箱构建→PR 的端到端闭环，回写工单链接
-- 独立 reader 逐条核验完成标准并引用分支证据，输出交付账目
-- 决策日志落盘至 .codeably/decisions/，含每次运行的 token 用量与成本
-- Azure DevOps 端到端支持，无需 GitHub 镜像
+- 工单→规范→沙箱构建→独立核验→PR 的闭环流程
+- 独立 reader 逐条核验完成标准并须引用分支证据
+- 决策日志、交付说明、token 用量与成本落盘可查
+- CLI 单二进制、Docker Compose、Kubernetes 三种部署方式
 
 ## 适用场景
 
-- 把跟踪器里的工单自动变成已验证的 PR
-- 在自托管基础设施上运行 AI 编码管线
-- 事后追溯某次修复为什么选择了方案 A 而不是方案 B
-- 对 PR diff 做行级评论式的代码与安全评审
+- 把跟踪器里的工单自动转成带规范的 PR
+- 要求每项完成标准都有分支证据才判定交付
+- 自托管环境下让 agent 流水线跑在自己的基础设施上
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L19: codeably is an open source agentic software factory, a project led by its creator, Holger Leichsenring. You drop a 
-> L59: |Azure DevOps Boards|Anthropic Claude|CLI single-binary|
+> L17: codeably is an open source agentic software factory, a project led by its creator, Holger Leichsenring. You drop a 
+> L55: |Trackers|AI providers|Hosting|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `90a9162f511c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a721979e7601` · [字段定义](../../DATASET.md)*

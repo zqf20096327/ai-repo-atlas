@@ -2,15 +2,15 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
 
-**面向 SRE/运维的人类审批制 Kubernetes AI 诊断与操作助手**
+**Kubernetes 的对话式 AI SRE：诊断根因并审批后执行修复**
 
-开源的 LLM 编排多 agent 框架，用自然语言对 Kubernetes 集群做根因分析与诊断：协调器分派子 agent 实时查询 kubectl、Prometheus（PromQL）、Loki（LogQL）并关联证据作答；对 scale/restart/delete 等变更操作设有 RBAC（admin/operator/readonly）分级的人工审批门。面向平台工程师、DevOps、SRE。仓库含 v1–v4 四代实现，v4 为当前版本。要求 LLM API key（OpenAI/Azure OpenAI 开箱即用），集群上下文会外发除非指向自托管端点；默认自主级别封顶 A1，自动修复需显式白名单。
+面向平台/DevOps/SRE 工程师的自然语言 Kubernetes 运维框架：协调器将问题分派给 pod、metrics、logs、events 子代理，实时查询 kubectl、Prometheus（PromQL）与 Loki（LogQL），关联证据后给出根因解释；scale/restart/delete 等变更操作在 RBAC（admin/operator/readonly）与人工审批门控下执行。读操作即时运行，需 OpenAI 或 Azure OpenAI API key 与 Python 3.12+；仓库含 v1–v4 四代实现，v4 为当前支持版本，自托管运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 自然语言问答关联 kubectl + Prometheus + Loki 三源证据
-- 变更操作需人工审批，RBAC 三级权限控制
-- v4 平台版含检测引擎、记忆层级、飞行记录器与自主阶梯（A1 默认）
-- 提供 CLI（kq）、Docker 镜像、浏览器 Demo 与 Snap 包
+- 多代理协调器关联 kubectl 状态、Prometheus 指标与 Loki 日志做根因分析
+- 变更操作需显式人工审批，带 RBAC 角色门控，自主级别默认封顶 A1
+- 提供 kq CLI 客户端与自托管 API 服务器，容器镜像带 sigstore 证明与 SBOM
+- v1–v4 四代实现共存，v4 为当前平台版，init 向导可部署故障场景供练习
 
 ## 适用场景
 
-- 排查 pod 崩溃循环时用一句话拿到根因分析
-- 对集群执行受审批门保护的扩缩容/重启/删除操作
-- 用 init 向导部署故障场景做学习和演练
+- 事故响应时用自然语言询问 pod 崩溃原因并拿到关联证据的根因分析
+- 对话式探索集群状态、重启次数、资源压力与 PromQL/LogQL 结果
+- 在审批门与 RBAC 约束下执行 scale/restart/delete 等受控变更
+- 通过 init 向导部署故障 pod 场景进行诊断演练
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32: KubeIntellect is an open-source, LLM-orchestrated multi-agent framework — **the human-governed AI SRE for Kubernete
-> L45: - **It is for** platform engineers, DevOps engineers, SREs, and Kubernetes operators who want to troubleshoot and m
+> L44: - **KubeIntellect is an open-source framework for conversational, natural-language Kubernetes operations** — root-c
+> L172: - **Incident response** — "why is this pod crashlooping?" correlates events, logs, and metrics into a root-cause a
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7d82ea7eaddd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dd7a33a7242b` · [字段定义](../../DATASET.md)*

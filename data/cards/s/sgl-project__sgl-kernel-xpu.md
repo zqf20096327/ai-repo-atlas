@@ -4,7 +4,7 @@
 
 **SGLang 框架面向 Intel XPU 的官方 kernel 库**
 
-sglang-kernel-xpu 是 SGLang 框架在 Intel XPU 平台上的官方计算 kernel 库，为推理框架提供 MoE group gemm、Flash attention、Gated DeltaNet、MLA 与 QSA 稀疏注意力等算子。默认 AOT 编译，可开启 USE_SYCL_JIT 运行时按需编译以缩短构建；构建需先安装 Intel GPU 驱动并 source oneAPI 环境，通过 pip 源码构建安装。面向在 Intel GPU 上开发/运行 SGLang 的开发者。
+SGLang 框架的官方 kernel 库，为 Intel XPU 平台提供计算原语，覆盖 MoE grouped-GEMM、Flash Attention、MLA、Gated DeltaNet 等内核组，可在构建时通过环境变量选择性启停。默认 AOT 编译，可选运行时 JIT 路径按需编译内核并缓存，支持 ccache 与 Ninja 并行构建加速。仅支持从源码构建，使用前需安装 Intel GPU 驱动，主要供 SGLang 用户与内核开发者使用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ sglang-kernel-xpu 是 SGLang 框架在 Intel XPU 平台上的官方计算 kernel
 
 ## 能力要点
 
-- MoE group gemm / Flash attention / MLA / QSA 等算子集合
-- USE_SYCL_JIT 可选运行时 JIT 编译（icpx 按需编译并缓存 .so）
-- 构建期开关可按功能组禁用（USE_MOE/USE_FMHA/USE_GDN 等）
-- 提供 make_pytorch_shim 处理第三方库与 PyTorch 的数据类型转换
+- 提供 MoE/Flash Attention/MLA/GDN 等 Intel XPU 计算内核
+- 构建开关可选择性禁用内核组（USE_MOE/USE_FMHA 等）
+- 支持运行时 JIT 编译路径并缓存为 .so
+- 提供内核开发流程与 pytest/基准测试规范
 
 ## 适用场景
 
-- 在 Intel GPU 上运行 SGLang 推理框架
-- 为 Intel XPU 开发/扩展 SYCL kernel
-- 缩短构建时间或裁剪 wheel 体积
+- 在 Intel GPU 上运行 SGLang 时安装配套内核
+- 为 SGLang 添加新的 XPU 内核
+- 按硬件场景裁剪构建以缩短编译时间
 
 ## 场景标签
 
- · 领域:AI 基础设施/推理 kernel
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `8848d447305f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b87533f9173c` · [字段定义](../../DATASET.md)*

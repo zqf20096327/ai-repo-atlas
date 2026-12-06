@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/huggingface/hf-discover) · 组织维护
 
-**面向 agent 的资源发现客户端/服务器：检索技能与 MCP Server 目录**
+**给用户与其 Agent 搜索发现 ARD 兼容资源目录的客户端与服务器**
 
-实现 ARD（Agent Resource Discovery）规范的客户端与服务器。CLI 通过 `hf discover` 命令搜索或导航任意 ARD 兼容注册表；服务器将 Hugging Face Spaces 语义搜索与 skills 索引合并为 ARD 目录条目，可生成 Space 的 skill 产物与 MCP server 卡片，仅返回运行状态为 RUNNING 的 Spaces。客户端导航模式通过 `.well-known/ai-catalog.json` 发现并跟随联邦注册表，做来源均衡的结果合并。另附本地挑战注册表（challenge registry）用于客户端开发测试，遵循 ARD v0.5 规范（含字段路径过滤、federation referrals），通过 PyPI 发布并由 GitHub Actions 自动发布。
+实现 ARD（Agentic Resource Discovery）v0.91 规范的客户端与服务器：CLI 提供 search/list/navigate/validate 等命令，可查询 Hugging Face 默认目录或任意 `--registry-url` 指定的 ARD 兼容注册表；服务器提供 `POST /search`、`GET /agents` 等端点，合并 Meilisearch 索引的 skills 与 Hugging Face Spaces 语义搜索，返回技能文件或 MCP Server Card 条目，并生成 SKILL.md 工件供客户端按常规流程加载。附 REST API 与 MCP 工具端点、HMAC 签名分页与一致性测试服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- CLI 搜索/导航任意 ARD 兼容注册表，支持联邦注册表跟随与深度控制
-- 服务器将 Hugging Face Spaces 语义搜索暴露为 ARD 目录，生成 skill 与 MCP server 卡片条目
-- 仅返回 runtime stage 为 RUNNING 的 Spaces，状态暴露在结果元数据中
-- 内置本地确定性挑战注册表，覆盖 skills、MCP servers、A2A agents、嵌套注册表等混合结果类型
+- 符合 ARD v0.91 / AI Catalog v0.9 的 Client 与 Server 实现
+- CLI 支持 search、list、navigate、validate、mcp-server-json、serve 等命令
+- 合并 Meilisearch skills 索引与 Hugging Face Spaces 语义搜索
+- HMAC 签名 pageToken 无状态分页与确定性排序
 
 ## 适用场景
 
-- 用 CLI 或 REST API/MCP 工具为 agent 查找可用的技能与 MCP Server
-- 从某网站出发发现联邦 AI 目录并做来源均衡的跨注册表检索
-- 在本地用挑战注册表测试 ARD 客户端的注册表树遍历能力
+- 让我的 Agent 语义搜索可用的 skills 与 MCP Server
+- 从一个网站出发自动发现并遍历联邦注册的 AI 目录
+- 校验某个域名或文件是否符合 ARD 清单规范
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/资源发现
+`语义搜索` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: An Agent Resource Discovery (ARDs) compliant Client and Server.
+> L5: The CLI can be used by you - or your agent - to search, discover and navigate any ARDs compliant registry.
 > L17: The Server provides semantic search to thousands of Skills and MCP Servers to connect to your agent.
-> L56: `hf-discover` exposes Hugging Face Spaces semantic search in the primary `/search` endpoint
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9ea6d0a47a32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `72b043a0c34c` · [字段定义](../../DATASET.md)*

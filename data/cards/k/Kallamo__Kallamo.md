@@ -2,9 +2,9 @@
 
 ⭐ 49 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Kallamo/Kallamo) · [官网](https://kallamo.com) · 组织维护
 
-**本地优先的角色扮演与长篇写作桌面应用**
+**本地优先的角色扮演与长篇写作桌面工作室**
 
-Kallamo 是一个本地优先的 Electron 桌面应用，面向角色扮演和长篇写作用户。核心机制是 Narrative State：每轮回复后自动记录场景、时间、人物关系与各角色的知识/信念，下轮回复基于该记录生成。包含角色扮演聊天、Writing Desk 章节编辑、Worldbuild 世界设定（.klwb 文件）与记忆/知识库四部分；嵌入、搜索和打标在本地离线运行，数据存于本机 SQLite，用户自带模型 key。提供三平台安装包，可从源码构建。
+Kallamo 是一个本地优先的 Electron 桌面应用，面向角色扮演与长篇写作用户：每次回复后记录场景、时间、人物关系与角色所知内容（Narrative State），按单一视角构建下一轮回复；写作台只修改选定段落并以建议形式呈现，Worldbuild 管理角色、地点、阵营与世界规则并可整体导出为 .klwb 文件。用户自带模型与密钥（BYOK），章节、聊天、世界与记录全部存于本机 SQLite 数据库，嵌入、检索与打标在本机离线运行。提供 Windows/macOS/Linux 安装包与源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Kallamo 是一个本地优先的 Electron 桌面应用，面向角色扮演和�
 
 ## 能力要点
 
-- Narrative State 在每轮回复后记录场景、时间、库存与各角色知识信念
-- 本地嵌入与混合搜索（multilingual-e5-small），数据存于本机 SQLite
-- Writing Desk 只对选定段落给出建议，由作者接受或拒绝
-- 支持接入多家云模型服务或本地模型服务器
+- Narrative State 在每轮回复后记录场景、时钟、物品与关系，事实与角色信念分开保存
+- BYOK：接入 OpenAI、Anthropic、Google AI、Bedrock、OpenRouter、Ollama、LM Studio 等后端
+- 嵌入、搜索与打标在本机离线运行（multilingual-e5-small），一次性下载后免费
+- Worldbuild 世界（角色/地点/阵营/日历）以 .klwb 文件整体迁移
 
 ## 适用场景
 
-- 带有持续世界观与角色记忆的 AI 角色扮演
-- 在章节写作中按段落获取 AI 修改建议
-- 把人物、地点、派系等设定整理为可导出的世界文件
+- 用自有 API key 或本地模型进行角色扮演式互动叙事
+- 长篇小说章节写作时保持世界设定与角色记忆一致
+- 构建带日历与规则的虚构世界并整体分享给他人
+- 数据不出本机的本地优先创作环境
 
 ## 场景标签
 
@@ -39,7 +40,6 @@ Kallamo 是一个本地优先的 Electron 桌面应用，面向角色扮演和�
 
 > L16: Kallamo is a local-first studio for roleplay and long-form writing. After every reply it writes down what happened,
 > L71: Connect OpenAI, Anthropic, Google AI, Vertex AI, AWS Bedrock, OpenRouter, Ollama, LM Studio or any compatible serve
-> L186: |**Runtime**|Electron 31|Desktop shell, native OS integration|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5b3a18b0e144` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f07d2c7d3f32` · [字段定义](../../DATASET.md)*

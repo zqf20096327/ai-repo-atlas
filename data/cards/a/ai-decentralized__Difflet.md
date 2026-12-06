@@ -1,10 +1,10 @@
 # ai-decentralized/Difflet
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-decentralized/Difflet) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-decentralized/Difflet) · 组织维护
 
-**面向多加速器的扩散 Transformer 推理运行时（CLI/API/服务器）**
+**跨加速器运行扩散 Transformer 推理的引擎：CLI、Python API 与 OpenAI 兼容服务**
 
-统一的扩散 Transformer 推理运行时，覆盖下载、按硬件编译、内容寻址产物缓存与多设备执行三个入口：difflet CLI、OpenAI 兼容 HTTP 服务器、仿 diffusers 的 Python API。通过 backend-neutral 的 difflet.ops 抽象，各加速器（NVIDIA GPU/Trainium/TPU）提供各自实现；支持 TP/CP/SP/CFG-parallel/DP 等并行布局、多 shape 编译缓存、TeaCache 步跳过与 JSONL 批处理。CPU 后端仅用于数值测试与 CI，不用于生成。
+统一运行 FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3 等扩散 Transformer 模型的推理引擎，覆盖模型下载、按需编译、内容寻址产物缓存与多设备执行。通过 backend-neutral 算子层（difflet.ops）适配 NVIDIA GPU、AWS Trainium（AOT 与原生 torch-neuronx 两种后端）及实验性 Cloud TPU，提供 TP/CP/SP/CFG-parallel/DP 并行、TeaCache 步跳过、JSONL 批处理与常驻 OpenAI 兼容 HTTP 服务三个入口：CLI、Python API（镜像 diffusers）与 serve。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三入口共用一个引擎：CLI、OpenAI 兼容服务器、Python API
-- backend-neutral op 层适配 NVIDIA GPU、AWS Trainium（AOT/原生 PyTorch）与实验性 Cloud TPU
-- 支持 TP/CP/SP/CFG-parallel/DP 多种并行策略与多 shape 桶化编译缓存
-- 支持 FLUX、Qwen-Image、Wan、HunyuanVideo、LTX-2、MiniMax-H3 共 7 个图像/视频模型
+- 一套 CLI/Python API/OpenAI 兼容服务运行 CUDA、Trainium、TPU 多后端
+- 支持 TP、CP（all-gather/ring/ulysses）、SP、CFG-parallel、DP 多种并行布局
+- Trainium AOT 编译产物缓存，编译一次后直接加载去噪
+- 支持文生图与文生视频（含 MiniMax-H3 带立体声音频的 MP4 输出）
 
 ## 适用场景
 
-- 在 AWS Trainium 上以 TP/CP 并行批量生成图像与视频
-- 通过 OpenAI 兼容服务器常驻提供图像/视频模型服务
-- 用 JSONL 批处理在单卡上跑完一批 prompt 请求
+- 在 AWS Trainium 实例上批量生成图像与视频
+- 通过 OpenAI 兼容 HTTP 服务部署扩散模型
+- 单机多卡 GPU 上并行运行 Wan/HunyuanVideo 等视频模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L4: **Run diffusion transformers on NVIDIA GPUs, AWS Trainium and (experimentally) Cloud TPU: FLUX, Qwen-Image, Wan, Hun
-> L35: Difflet handles the full lifecycle of a diffusion model: model download, compilation where the
-> L51: - **`difflet serve`** — a resident, OpenAI-compatible HTTP server for image and video models.
+> L50: - **`difflet` CLI** — `run` for one-shot generation, or `download → compile → generate` staged.
+> L56: |Backend|`DIFFLET_BACKEND`|Status|Models|Parallelism|Details|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `cbeaf92ca18c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fb944cd7b332` · [字段定义](../../DATASET.md)*

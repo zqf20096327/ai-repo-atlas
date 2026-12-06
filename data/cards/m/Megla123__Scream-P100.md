@@ -2,9 +2,9 @@
 
 ⭐ 47 · Cuda · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
-**在两张退役 Tesla P100 上运行大 MoE 模型的推理引擎移植**
+**让两张退役 Tesla P100 跑大型 MoE 模型的推理方案**
 
-Strata split engine (strata-split-2) 到 NVIDIA Tesla P100 (Pascal, sm_60) 的移植版本，用于在两张 16 GB P100 上运行 Qwen3.8-Flash-Next 与 Edge0-145B（512k 上下文）。机制：分层切分（非流水线）让两张卡同时读取权重，约 60% 专家驻留 RAM 按需经 PCIe 流入，MTP 层与 prompt lookup 两种草稿机制实现投机解码；默认精确输出（KL 0），有损开关默认关闭。通过 git clone 后 build.sh 编译、setup.sh 下载模型、run.sh 提供 OpenAI 兼容 API。仅支持 Linux 与恰好两张 P100，拒绝其他卡。
+在两张 Tesla P100 16GB（sm_60）上运行大型 MoE 模型的推理项目：包含移植自 Strata 的分层引擎 strata-split-2、自研的 Inkling 2 引擎 ink2（含 CUDA kernel、GGUF 读取器与服务器），通过 MTP 草稿层与 prompt lookup 加速解码，专家权重从 RAM 经 PCIe 流式载入。提供 OpenAI 兼容 API、调优脚本与基准测试，面向想在旧显卡上本地部署 LLM 的用户。需要 Linux、CUDA 12 与大容量 RAM。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Strata split engine (strata-split-2) 到 NVIDIA Tesla P100 (Pascal, sm_60) 的�
 
 ## 能力要点
 
-- 双卡分层切分设计，两张卡同时读取权重
-- MTP 草稿层 + prompt lookup（至多 15 tokens）投机解码
-- 默认精确输出，有损开关默认关闭
-- 另含 branch m40-2x 的双 Tesla M40 测试构建
+- 两个引擎：移植的 strata-split-2 与从零编写的 ink2（自研 CUDA kernel 与服务器）
+- OpenAI 兼容 API（Strata v0.2.9 服务器提供）
+- MTP 草稿层与 prompt lookup 双草稿加速，支持图片输入
+- tune/check.py 与 tune/tune.py 用于探测机器瓶颈与测量参数
 
 ## 适用场景
 
-- 在家用服务器上本地运行 145B 级 MoE 模型
-- 通过 OpenAI 兼容 API 接入本地应用
-- 为老款 Pascal/Maxwell GPU 适配本地推理
+- 在退役 P100 上本地运行大型 MoE 模型
+- 通过 OpenAI 兼容 API 接入本地模型
+- 在低显存条件下运行 512k-768k 长上下文
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Strata split engine (strata-split-2) 到 NVIDIA Tesla P100 (Pascal, sm_60) 的�
 
 ## 证据(README 行号)
 
-> L18: Scream P100 is a port of Strata's all-cards split engine (`strata-split-2`, from
-> L20: built for. Both cards work on every layer at once, the experts that do not fit in VRAM stream in from RAM over PCIe
-> L50: bash run.sh /data/flash-next     # OpenAI-compatible API on http://127.0.0.1:8080/v1 after about 5 minutes
+> L12: API: OpenAI-compatible
+> L50: |**`strata-split-2`** (`engine/`)|A port of Strata's all-cards split engine (from sFNX) to the P100, served by Stra
+> L103: bash run.sh /data/qwen4-35b                      # OpenAI-compatible API on http://127.0.0.1:8080/v1 after about a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `4be9d5b8310a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `71cb3424144f` · [字段定义](../../DATASET.md)*

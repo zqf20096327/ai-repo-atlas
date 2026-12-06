@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/firekern/zusia) · 个人维护
 
-**Zotero 内的论文阅读 AI 助手：连本地 CLI 问答当前论文**
+**Zotero 内的论文问答面板：向已有 AI 助手提问正在读的论文**
 
-Zotero 7-10 的侧栏插件：在 PDF 旁开聊天，把论文全文（按页切分）、当前页、选中段落与元数据/批注发给本机已登录的 Claude Code、Codex 或 Antigravity CLI，答案以 LaTeX 公式、绘图和带跳转链接的编号定理框呈现，并引用页码。支持附当前 PDF 页/截图提问、答案存为 Zotero 笔记、跨论文聊天搜索、可视化设置向导与界面定制。无服务器、无 API key，聊天数据存于 Zotero 数据目录。以 .xpi 插件文件安装，需先装好任一助手 CLI。
+一个 Zotero 7–10 插件（.xpi 安装），在 PDF 侧边提供聊天面板：读取整篇论文并按页拆分、生成公式/图表的阅读地图，助手按需打开所需页码并引用；回答支持 KaTeX 渲染的定理编号框与可保存为 Zotero 笔记的绘图。模型来源复用用户已有的 Claude Code、Codex、Antigravity、ACP agent 登录，或通过 /v1 URL 接入 Ollama/Unsloth 本地服务；无 Zusia 服务器与账号，不要求 API key。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ Zotero 7-10 的侧栏插件：在 PDF 旁开聊天，把论文全文（按页切
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取论文全文/当前页/选中段落，答案按 (p. N) 引用页码
-- 答案含 LaTeX、绘图与可点击跳转的编号定理框
-- 通过本机 Claude Code/Codex/Antigravity CLI 运行，无需 API key
-- 答案可存为 Zotero 笔记，支持跨论文聊天搜索
+- 整篇论文分页读取与公式/图表阅读地图，追问不重复发送全文
+- LaTeX 定理编号框与 \ref 跳转链接（Back 返回）
+- 绘图与推导同答案返回，可存为 PNG/SVG/Zotero 笔记
+- 支持 ACP registry 一键添加 agent 及 Ollama/Unsloth 本地 /v1 端点
 
 ## 适用场景
 
-- 读论文时逐节提问并跟随定理证明
-- 针对图表或选中段落即时提问
-- 把 AI 解答沉淀为 Zotero 笔记与批注记录
+- 读论文时对当前页、选中文段或图表直接提问
+- 让 AI 检查论文中定理证明的步骤是否成立
+- 把推导和示意图保存到 Zotero 笔记中供后续复习
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Zotero 7-10 的侧栏插件：在 PDF 旁开聊天，把论文全文（按页切
 ## 证据(README 行号)
 
 > L5:  Your study buddy inside Zotero. Ask about the paper you're reading. Get maths, drawings and proofs back.
-> L16: - 💬 A chat **next to the PDF** that reads the **whole paper** and fills Zotero's side pane.
-> L18: - 🔑 Uses **Claude Code, Codex or Antigravity** with your own login. No API keys.
+> L29:  How Zusia works: the paper open in Zotero goes to the Zusia panel, which asks the assistant you already use with y
+> L153: CLI assistants remain the default and need no API key. Optionally, start Ollama or Unsloth, open **Settings → Zusi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `92affa1200fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `9234f909f864` · [字段定义](../../DATASET.md)*

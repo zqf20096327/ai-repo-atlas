@@ -2,9 +2,9 @@
 
 ⭐ 113 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/AutoFA) · 组织维护
 
-**面向 agent 评测运行的自动化失败分析工具包**
+**面向评测者的 agent 失败原因分析工具包**
 
-NVIDIA AutoFA 读取已完成的评测运行（本地 NeMo Gym、Harbor 目录或远程 EvalRDL），从两个互补角度解释失败：自底向上的失败发现（由编码代理挖掘轨迹、生成可复用 Python 检测器并度量覆盖率）与自顶向下的分类法标注（用 LLM/代理裁判归入固定失败模式），并支持作弊预检、效率指标对比与本地失败库浏览发布。通过 Claude Code/Codex 代理驱动或终端交互菜单运行。处于 research preview，输出未经审查可能不准确，检测器执行无操作系统级沙箱。
+AutoFA 读取已完成的评测运行结果（本地 NeMo Gym/Harbor 目录或远程 EvalRDL 运行），从两个方向解释 agent 失败：自底向上的失败发现（由 Claude Code/Codex 挖掘 trace 中反复出现的失败机制并生成可复用 Python 检测器）与自顶向下的固定分类法标注（区分模型故障与 harness 故障）。附带预检作弊筛查、效率指标对比、本地 failure library 仪表盘，支持 YAML 批处理与编码 agent 驱动。当前为研究预览版，无生产就绪承诺；发现结果由 AI agent 生成，需人工复核。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ NVIDIA AutoFA 读取已完成的评测运行（本地 NeMo Gym、Harbor 目录�
 
 ## 能力要点
 
-- 自底向上失败发现生成可复用 Python 检测器并度量覆盖与证据
-- 自顶向下分类法标注区分模型故障与 harness 故障
-- preflight 作弊检查标记刷分/篡改评分器的 rollout
-- 本地失败库浏览失败卡片、源轨迹与证据，支持发布与复用
+- 自底向上失败发现：挖掘 trace 生成带覆盖率与证据的可复用检测器
+- 自顶向下分类法标注：每个失败 rollout 归入已知失败模式并引用事件
+- 预检作弊筛查、效率指标（token/轮次/成本对比）与本地失败卡片库
+- 可通过 Claude Code/Codex 等编码 agent 以技能方式驱动全流程
 
 ## 适用场景
 
 - 分析 agent 评测日志中反复出现的失败机制
-- 按固定分类法统计各失败模式在运行中的分布
-- 对比正确与错误 rollout 的 token、轮次与成本差异
-- 通过编码代理委托完成分析流程的搭建与运行
+- 对失败 rollout 按固定分类法批量标注并区分模型与 harness 责任
+- 筛查在评测中作弊（查答案或篡改评分器）的 rollout
+- 对比正确与错误 rollout 的 token、上下文、轮次与成本差异
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ NVIDIA AutoFA 读取已完成的评测运行（本地 NeMo Gym、Harbor 目录�
 
 ## 证据(README 行号)
 
-> L3: **Automated failure analysis for models and agent harnesses.**
 > L13: A reward tells you *that* an agent failed, not *why*. AutoFA is a toolkit for
 > L103: LLM judges and LLM detectors use an OpenAI-compatible endpoint that you configure
+> L146: > AutoFA is in research preview and is not yet ready for production use. Its code,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `9e4e3a313110` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `663ab25a5804` · [字段定义](../../DATASET.md)*

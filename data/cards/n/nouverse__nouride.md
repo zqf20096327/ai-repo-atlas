@@ -1,16 +1,16 @@
 # nouverse/nouride
 
-⭐ 126 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/nouverse/nouride) · [官网](https://nouride.com) · 组织维护
+⭐ 126 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/nouverse/nouride) · [官网](https://nouride.com) · 组织维护 · 中文 README
 
-**单守护进程托管多个 AI agent，面向小型设备与家庭服务器**
+**在小盒子/迷你服务器上运行多 agent 的单进程 AI 守护程序**
 
-以单一二进制守护进程形式在本机运行多个 AI agent，每个 agent 有独立的个性、模型、聊天渠道与工具配置。支持通过 Telegram、Discord、WhatsApp 或内置 Web 仪表盘对话；含风险操作审批、自主任务（Missions）、定时任务、webhook 触发、本地记忆与技能/连接器池。内置 Nougate LLM 网关，可用已有订阅账号登录替代 API key。数据保存在本机。面向 Homelab 与迷你设备用户。
+以单个二进制守护进程形式在自有小型设备（树莓派、Orange Pi、NUC、LXC 等）上运行多个 AI agent，每个 agent 有独立人格、模型、聊天应用与工具配置；内存起点 64 MB，空闲 CPU 占用低于单核 1%。通过 Telegram/Discord/WhatsApp/网页面板对话，支持高风险命令审批、自主 Mission、定时任务、webhook、本地记忆与技能池。内置 Nougate 网关，可用已有 Claude/ChatGPT/Copilot/Gemini/Kiro 订阅账号登录替代 API key；数据留在本机，密钥加密存储。提供 Linux/macOS 一行安装脚本、Docker 镜像与各平台 tarball；许可证为 FSL-1.1-ALv2，Pro 版组件不在开源仓库内。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单守护进程运行多个 agent，起步占用 64 MB 内存
-- 风险命令在聊天或仪表盘中逐次/永久审批
-- 内置 Nougate LLM 网关，可用 Claude/ChatGPT/Copilot/Gemini/Kiro 订阅账号登录
-- 本地存储对话、记忆与密钥，密钥静态加密
+- 单二进制守护进程，64 MB 内存起步，适合迷你设备
+- 多 agent 共享一个进程，各 agent 独立配置模型与聊天渠道
+- 高风险命令需在聊天或面板中逐次/永久审批
+- 内置 Nougate LLM 网关，支持订阅账号登录而非 API key
 
 ## 适用场景
 
-- 在树莓派或迷你服务器上自托管常驻 AI agent
-- 通过 Telegram/Discord/WhatsApp 与自己的 agent 对话
-- 让 agent 按目标自主完成任务并留存本地记忆
+- 在家庭 homelab 小设备上自托管 AI 助手
+- 通过 Telegram/Discord/WhatsApp 与自建 agent 对话
+- 给 agent 下达目标后由其按清单自主完成 Mission
+- 本地保存对话、记忆与密钥的数据主权场景
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: ### AI agents that live on your box
+> L7: Nouride runs a few AI agents on a small box you own, and uses very little of it.
+> L8: Chat with them on Telegram, Discord, WhatsApp or right in your browser.
 > L25:  A few agents, each its own. Every agent has its own personality, model, chat apps and tools. They all run in
-> L146: Every install carries the Nougate LLM gateway in the same process: model calls answered from inside the daemon, wi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ba3c2da40e6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `424e9aaf582a` · [字段定义](../../DATASET.md)*

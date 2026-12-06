@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lovetimo0421/yumina-oss) · 个人维护
 
-**AI 原生互动叙事引擎：让模型驱动游戏世界状态与界面**
+**AI 原生互动小说引擎：让模型驱动剧情、状态与视听**
 
-开源互动叙事引擎，最初是 SillyTavern 与 Godot 的集成 fork，现为独立引擎、编辑器与播放器。创作者在 world 文件中以数据声明故事条目、类型化变量、规则/反应、空间/战斗/多 agent 等系统、界面组件与音频轨道；模型不执行代码，只发出指令（如 [variable: op value]、[audio: track play]），由引擎应用效果并重新渲染界面。支持导入 V2/V3 角色卡与 worldbook，本地版单用户免登录。需 Node.js 22+ 与 pnpm，另提供 Docker 镜像。
+开源互动小说引擎，创作者可用 AI 直接驱动叙事玩法，并集成到游戏、书籍、视觉小说、电影等媒介。仓库包含引擎库（跑卡片的世界书/提示词/状态/行为）、本地服务器与应用（编辑器+播放器）及面向 AI 编码工具编写的 world-spec 卡片规范。一轮交互中服务端组装提示词、流式获取模型回复、解析指令并应用到状态管理器。本地版用自己的模型 key，无登录；数据存嵌入式 PostgreSQL。运行需 Node.js 22+ 与 pnpm，动图封面上传另需 Python+Pillow 与 FFmpeg。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- world 文件声明式架构：故事/状态/规则/系统/界面/音频均为数据
-- 模型仅发出指令、由引擎应用，含沙箱 iframe 内 React 自定义界面
-- 会话记忆、分支、回溯与检查点内置
-- 支持导入社区 V2/V3 角色卡与 worldbook，导出 PNG 卡
+- 模型只输出指令不执行代码，引擎据结构化数据应用效果
+- world 文件可声明状态变量、规则触发器、回合制战斗与多智能体社交模拟
+- 支持导入社区 V2/V3 角色卡与世界书，导出为内嵌 JSON 的 PNG 卡片
+- 提供 `POST /api/ai/v1/turns` API，游戏可调用本地服务器跑卡片
 
 ## 适用场景
 
-- 制作 AI 驱动的互动小说、视觉小说或游戏原型
-- 在本地自托管运行互动叙事世界并接入自有模型 key
-- 通过导入社区角色卡复用现有创作资产
+- 在编辑器里写角色与世界书并直接游玩导出
+- 把引擎打包进自己的游戏，用玩家的 key 调用模型
+- 自托管服务器，用自己的 key 和数据跑完整应用
 
 ## 场景标签
 
@@ -38,9 +38,7 @@
 ## 证据(README 行号)
 
 > L3: An open-source engine for AI-native interactive fiction. Yumina is a toolset that allows creators to use AI as a gam
-> L5: Yumina started as a personal project - a fork of SillyTavern, integrated with the Godot game engine, that let AI con
-> L11: Everything below is data in a world file. The model never executes code; it emits directives, and the engine applie
-> L59: Keys are added in the app, not in config files. Supported: OpenRouter, Anthropic, OpenAI, Google, Ollama (local, de
+> L74: Keys are added in the app, not in config files. Supported: OpenRouter, Anthropic, OpenAI, Google, Ollama (local, de
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `bbbd5e7df39e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c2960ae00022` · [字段定义](../../DATASET.md)*

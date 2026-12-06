@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Peuqui/AIfred-Intelligence) · [官网](https://peuqui.github.io/AIfred-Intelligence/) · 个人维护
 
-**自托管多智能体 AI 助手：本地推理、语音、工具链与多渠道触达**
+**自托管多智能体个人助理：工具链、辩论模式、语音与本地推理**
 
-运行在用户自己硬件上的 AI 助手：多个预置智能体（AIfred/Sokrates/Salomo 等）支持五种讨论模式与子智能体委派；通过插件提供自主工具链（邮件、Google 套件、文件管理、沙箱代码执行、Web 研究、长期记忆），后端可选 llama.cpp/vLLM/Ollama 并按 VRAM 自动校准。语音能力由独立的 STT-Suite（Whisper/Parakeet）与 TTS-Suite（七个引擎、语音克隆）服务提供，另含图像分析与摄像头人脸识别监控。用户经 Web UI、Telegram、Discord、邮件或 Echo Dot 语音终端交互；框架内建权限分级与审计日志。
+运行在用户自有硬件上的自托管 AI 助理，通过 Web UI、Telegram、Discord、邮件与语音终端（Echo Dot）接入。核心机制：LLM 自主决定工具调用的链式执行（邮件、Nextcloud、Google Suite、文件索引、沙盒代码执行、网络研究），多智能体系统提供六种讨论模式（含 Symposion/Tribunal 辩论与子代理委派），语音覆盖 STT、多引擎流式 TTS 与声音克隆，另有摄像头人脸识别监控与 ChromaDB 长期记忆。推理默认走 llama.cpp/vLLM/Ollama 本地后端，按 VRAM 自动校准上下文。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多智能体系统：5 种讨论模式（Standard/Critical Review/Auto-Consensus/Tribunal/Symposion）与子智能体委派
-- 自主工具链跨插件执行（单次请求最多 100 次工具调用），支持邮件/Google 套件/文件/沙箱代码/Web 研究
-- 本地推理后端 llama.cpp、vLLM、Ollama，多 GPU 下按 VRAM 校准上下文
-- TTS-Suite 七引擎与 STT-Suite（Whisper/Parakeet，Docker）提供语音、语音克隆与会议转写管线
+- 跨插件自主工具链：一个提示词完成名片识别→建联系人→查日历→订日程→Telegram 回传
+- 六种多智能体讨论模式与 delegate_task 子代理委派
+- 语音栈：STT + 七引擎流式 TTS + 声音克隆
+- 本地推理 llama.cpp/vLLM/Ollama，多 GPU VRAM 感知校准
 
 ## 适用场景
 
-- 在自己硬件上运行可处理邮件、日程、文件与数据库的个人 AI 助手
-- 通过 Telegram/Discord/语音终端在任意渠道指挥智能体完成连续任务链
-- 让多个智能体辩论、评审后再给出综合结论
-- 长期记忆与摄像头监控、语音交互一体化的家庭自托管部署
+- 在自有服务器上托管不依赖云端的个人助理
+- 通过 Telegram/Discord/邮件随时下达多步骤任务
+- 让多个智能体辩论或互相评审后给出结论
+- 在本地局域网内做摄像头监控与图像分析
 
 ## 场景标签
 
-`AI 助手` `多智能体` `语音 Agent` `人脸识别` · 领域:Agent 开发
+`AI 助手` `多智能体` `Agent 记忆` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **A self-hosted AI assistant that gets things done — tool chains, sub-agents, multi-agent debates, voice, camera sur
 > L9: AIfred runs on your own machine and works for you across every channel you use: it reads and answers e-mail, books a
-> L17: - 🎩 **Multi-agent system** — AIfred, Sokrates, Salomo and your own agents debate, criticise, judge — or take delega
+> L24: - ⚙️ **Local inference, tuned automatically** — llama.cpp, vLLM and Ollama with VRAM-aware context calibration acro
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `477f151a95bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `427097eb4e8a` · [字段定义](../../DATASET.md)*

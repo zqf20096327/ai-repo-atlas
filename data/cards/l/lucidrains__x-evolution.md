@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucidrains/x-evolution) · 个人维护
 
-**PyTorch 进化算法库：进化策略训练与分布式运行**
+**基于 PyTorch 的进化算法实现库（ES/CMA-ES）**
 
-由 lucidrains 实现的进化算法库，首个算法为进化策略（EvoStrategy）。以 Python 库形式提供，基于 PyTorch，支持通过 HuggingFace accelerate CLI 或 torchrun 进行多进程 CPU 分布式训练；附带 LunarLander 快速演示与 Microduck 双足机器人 sim-to-real 步态训练脚本（CPG 控制、命令条件化、checkpoint 恢复与评估视频渲染）。README 引用多篇进化策略相关论文作为算法出处。
+以 Python 库形式提供多种进化算法实现，从进化策略（EvoStrategy）起步，包含低秩适配器上的全协方差 CMA-ES 与 LM-MA-ES 变体。提供 Anchored Weight Decay 机制缓解持续微调预训练模型时的灾难性遗忘，支持通过 accelerate/torchrun 做多进程分布式训练，附 LunarLander 训练脚本与双足机器人步态 sim-to-real 训练示例。面向研究者与开发者，用于黑盒优化与模型微调。
 
 ## 筛选速览
 
@@ -20,24 +20,27 @@
 
 ## 能力要点
 
-- 进化策略（EvoStrategy）的 PyTorch 实现
-- 支持 accelerate 与 torchrun 多进程 CPU 分布式训练
-- 提供 LunarLander 与 Microduck 双足机器人 sim-to-real 训练示例
+- 提供 EvoStrategy 与 CMAEvoStrategy 两种策略实现
+- 低秩适配器上的 CMA-ES，(m,n) 权重降至 r*(m+n) 维
+- Anchored Weight Decay 减缓微调时遗忘旧能力
+- 支持 accelerate 与 torchrun 多进程分布式运行
 
 ## 适用场景
 
-- 用进化策略替代反向传播/强化学习训练策略
-- 在多核 CPU 上并行运行进化策略训练
-- 训练双足机器人步态并导出评估视频
+- 对量化 LLM 做低精度进化策略微调
+- 在 LunarLander 等环境跑进化策略强化学习实验
+- 为双足机器人从头训练行走步态
+- 做无反向传播的模型训练研究
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`微调` `强化学习` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Implementation of various evolutionary algorithms, starting with evolutionary strategies
 > L16: import torch
+> L37: `CMAEvoStrategy` implements full-covariance CMA-ES over a low-rank adapter, so an `(m, n)` weight costs `r * (m + n
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3d4bba84640a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c626c92e29bf` · [字段定义](../../DATASET.md)*

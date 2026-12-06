@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/diegovasquez-ai/builder-crm) · 个人维护
 
-**给代理机构的多渠道 CRM：每客户一实例，内置 AI 销售代理**
+**给代理/服务商的 AI 客服 CRM：自动回复线索并推进管道**
 
-Next.js + TypeScript 自托管 CRM，将 WhatsApp、Instagram、Messenger 消息聚合到一个收件箱；AI 代理（经 OpenRouter，模型可配）读取对话历史、回复消息、更新联系人档案、推进看板阶段并转人工。设计为每客户一个实例：客户定制放在 modules/ 与 config/，通过 Claude Code 技能用自然语言完成适配、构建、部署与验证。本地模式内嵌 WebAssembly Postgres 免账号试用；正式实例需 Supabase 或自托管 Postgres+GoTrue，部署支持 Coolify/Vercel/docker compose。无 OpenRouter 密钥时 CRM 功能仍可用，仅代理不回复。
+自托管的 agentic CRM（自称 ARM），在一个收件箱中聚合 WhatsApp、Instagram、Messenger，AI 代理读取会话历史后通过渠道回复、评定线索、补全客户资料、移动看板阶段并在需要时转人工。核心含角色登录、可配置管道、报告看板、无渠道模拟器与按客户的模块化定制区。MIT 许可，本地模式内置 WebAssembly 版 Postgres 可零账号试用，部署走 Coolify/Docker 或 Vercel；代理响应需配置 OpenRouter key，真实实例需 Supabase 或自建 Postgres+GoTrue。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Next.js + TypeScript 自托管 CRM，将 WhatsApp、Instagram、Messenger 消息
 
 ## 能力要点
 
-- 三渠道统一收件箱（经 Zernio）+ 看板管线 + 代理自动推进阶段
-- AI 代理可回复、更新档案、记录活动、暂停转人工
-- 客户定制隔离在 modules/config，经 Claude Code 技能流程适配部署
-- npm run local 内嵌 Postgres，免账号两分钟本地试用
+- AI 代理读历史后回复渠道、更新资料、移动阶段并按会话转人工
+- 本地模式内置 Postgres（WASM）+ 演示数据 + 免登录，2 分钟试用
+- Claude Code 技能链（adaptar-a-cliente / deploy-coolify）按提示词适配与部署每客户实例
+- 客户定制隔离在 config/ 与 modules/，含房地产 nicho 模板
 
 ## 适用场景
 
-- 代理机构为每个客户交付一个可定制 CRM 实例
-- 统一收发 WhatsApp/Instagram/Messenger 消息并让 AI 代理跟单
-- 用 Claude Code 以自然语言为客户构建垂直模块（如房产）并部署
+- 给多个客户各部署一套带 AI 客服的 CRM 实例
+- 统一收件箱管理 WhatsApp/Instagram/Messenger 线索
+- 用模拟器在不接渠道的情况下调试代理话术
 
 ## 场景标签
 
- · 领域:企业应用/CRM
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L24: - **Agente de IA** (OpenRouter, modelo por variable): lee el historial, responde por
-> L78: funciona igual (los mensajes entran a la bandeja y crean el contacto), solo que nadie
+> L9: **ARM** (Agentic Relationship Management) es el CRM operado por agentes de IA. El CRM
+> L31: - **Agente de IA** (OpenRouter, modelo por variable): lee el historial, responde por
+> L41: - **Simulador**: chatear con el agente sin ningun canal conectado (demos y
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ae72ec4b0996` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2ce6539d2237` · [字段定义](../../DATASET.md)*

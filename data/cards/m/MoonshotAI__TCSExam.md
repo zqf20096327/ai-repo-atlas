@@ -2,15 +2,15 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MoonshotAI/TCSExam) · [官网](https://moonshotai.github.io/TCSExam/) · 组织维护 · 中文 README
 
-**评测模型–智能体系统在理论计算机科学研究任务上的基准**
+**评测模型-代理系统在理论计算机科研任务上的基准**
 
-MoonshotAI 维护的理论计算机科学（TCS）研究基准：包含 100 个可验证任务（Full 套件），Lite 套件从中选 20 个，覆盖定理证明（Lean 证明）、求解器工程（隐藏实例上评估算法实现）、构造与公开猜想四类；Solver 任务提供 Online/Offline 两种协议。运行需 Linux x86-64、Python 3.12+、Docker Compose 与 Buildx，通过安装 Harbor 0.22.0 运行智能体并收集输出；默认使用 Kimi Code，也支持 Claude Code、Codex 与 Grok Build。评分按四赛道加权合成 TCSExam Index。
+面向研究人员运行的基准套件：Full 含 100 个任务、Lite 从中抽取 20 个，覆盖 Lean 定理证明、算法求解器工程、构造与开放猜想四类。任务带 canary GUID 以便从训练语料中排除。运行需 Linux x86-64 主机、Python 3.12+、Docker Engine（Compose/Buildx）与模型 API 账号，由 Harbor 0.22.0 驱动代理并收集输出；默认使用 Kimi Code，亦支持 Claude Code、Codex、Grok Build。得分按四类加权合成 TCSExam Index。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@ MoonshotAI 维护的理论计算机科学（TCS）研究基准：包含 100 个�
 
 ## 能力要点
 
-- 100 个任务分四类：Lean 定理证明、求解器工程、构造、公开猜想
-- Solver 任务提供 Online（评测反馈）与 Offline（公开自测+隐藏评测）两种协议
-- 默认 Kimi Code，同时支持 Claude Code、Codex、Grok Build
-- 四赛道加权计算 TCSExam Index，Construction 分可超 1 使指数可超 100
+- 100 任务 Full 套件与 20 任务 Lite 套件，四类任务各覆盖
+- Online/Offline 两种 Solver 评测协议，经 --solver-protocol 切换
+- 基准 canary GUID 支持从训练语料排除本基准材料
+- 统一 Index 计分公式并提供 tcsexam score 命令
 
 ## 适用场景
 
-- 评测前沿 LLM 在理论计算机科学研究任务上的能力
-- 研究者在模型开发过程中获取评测反馈并比较结果
-- 复现与检验基准论文报告的分数
+- 评测模型-代理在定理证明与算法实现任务上的能力
+- 在相同任务集上对比不同代理配置的验证结果
+- 将本基准从训练数据中排除以保持评测有效性
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L10: TCSExam evaluates model–agent systems on verifiable theoretical computer science research tasks.
-> L51: actual result files. It uses Kimi Code by default. Claude Code, Codex and Grok
+> L11: This repository is for researchers inspecting tasks, running evaluations, and comparing verified results.
+> L23: Full contains 100 tasks. Lite selects 20 from Full, with five from each task
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `51c73af7cd3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `685866d9cf9b` · [字段定义](../../DATASET.md)*

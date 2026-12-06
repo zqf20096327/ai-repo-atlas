@@ -1,10 +1,10 @@
 # agentty-xyz/agentty
 
-⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 个人维护
+⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
-**终端里的智能体开发环境：统一编排多个 CLI 编码智能体**
+**终端中的多 Agent 编码会话管理器，隔离分支并审查 diff**
 
-用 Rust 与 Ratatui 构建的终端 ADE（Agentic Development Environment），将智能体会话、代码评审与迭代整合到一个终端工作流中。支持 Codex、Claude、Antigravity 三种官方 CLI 智能体，提供执行图（可检查/修改/批准的节点流程）、ag-harness 内置智能体循环、macOS Seatbelt/Linux Bubblewrap 沙箱、OTLP 会话追踪与 PostHog 遥测（可关闭），并有远程控制预览功能。当前 0.y.z 版本可能引入破坏性变更。
+Agentty 是一个基于 Rust 与 Ratatui 构建的终端 ADE（Agentic Development Environment）：在独立 Git worktree 分支上运行 AI 编码 agent 会话，展示每个会话的输出与 diff，供合并前审查。它通过各提供商官方的非交互式 CLI（codex app-server、claude -p 等）接入 agent，自身不实现 OAuth 或调用私有 API；另提供执行图提案、headless 运行、远程控制（预览）与可关闭的遥测。当前处于 0.y.z 系列，可能引入破坏性变更，采用 Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 支持 Codex/Claude/Antigravity 官方 CLI 智能体的统一编排
-- 执行图提案机制：节点运行前可检查、修改、批准
-- 内置 ag-harness 智能体循环，沙箱命令执行（Seatbelt/Bubblewrap）
-- OTLP 会话追踪与手机/浏览器远程控制会话（预览）
+- 每个 agent 会话运行在独立 Git worktree 分支，可审查 diff 后再合并
+- 接入 Codex / Claude Code / Antigravity 三种 agent CLI，经官方非交互接口调用
+- 支持执行图提案审批、headless 运行、手机/浏览器远程控制会话
+- 提供 npm/brew/cargo 等多种安装方式并自动更新
 
 ## 适用场景
 
-- 在终端中同时管理多个 AI 编码智能体会话
-- 用执行图审阅并批准智能体的每步操作
-- 通过手机或浏览器远程跟进仓库中的智能体任务
+- 在终端并行运行多个 AI 编码 agent，逐个审查改动后合并
+- 通过执行图把复杂任务拆成可审批的节点并推送分支开草稿 PR
+- 无终端 UI 的 headless 方式运行单次 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13: Agentty is an **ADE (Agentic Development Environment) for structured, controllable
-> L14: AI-assisted software development**. Built with Rust and Ratatui,
-> L95: Agentty currently supports Codex, Claude, and Antigravity. Install and authenticate at
-> L171: - **Harness**: `/model` lists `ag-harness`, Agentty's built-in agent loop, with local
+> L13: Agentty is an ADE (Agentic Development Environment) for the terminal. It runs AI coding
+> L79: Agentty uses each provider's official non-interactive CLI or app-server surface
+> L151: - Agents & Models: backends, permissions,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7e98d6b20740` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `26ba7c6c32b7` · [字段定义](../../DATASET.md)*

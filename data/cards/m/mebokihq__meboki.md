@@ -1,10 +1,10 @@
 # mebokihq/meboki
 
-⭐ 50 · Swift · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mebokihq/meboki) · [官网](https://meboki.com/) · 个人维护
+⭐ 50 · Swift · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mebokihq/meboki) · [官网](https://meboki.com/) · 组织维护
 
-**macOS 本地私有语法检查工具：开源 LLM 在本机运行**
+**macOS 本地私有语法检查器：开源 LLM 在本机改写英文**
 
-面向 macOS 的菜单栏应用：通过 Accessibility API 读取各应用文本框内容，由本机运行的开源模型（经 llama.cpp 服务器的 Gemma 4）或 Apple Intelligence 在设备端检查拼写与语法，用户以波浪下划线和弹卡逐条应用修正。支持任意应用中的文本框、⌃⌥G 按需检查、英美式英语与 casual 模式、按应用开关。可选配置自己的 OpenRouter/OpenAI key 走云端，默认关闭。无账号、无遥测；源码 GPL-3.0，签名版应用为试用+许可模式。
+菜单栏应用，通过系统辅助功能读取任意应用文本框中的英文，用开源模型标注并修复拼写与语法错误，文本不出本机。默认经打包的 llama.cpp 服务器运行 Gemma 4，macOS 26 可用 Apple 端上模型免下载；也可选填自己的 OpenRouter/OpenAI key 走云端（默认关闭）。随打随查或 ⌃⌥G 手动触发，支持美/英式英语与按应用开关。需 Apple Silicon、macOS 14+、约 5 GB 磁盘。签名版应用带 7 天试用，之后部分功能需购买许可；GPL-3.0 源码可自行构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 llama.cpp 在本机运行 Gemma 4，文本不出设备，下载模型后可离线使用
-- 支持任意应用文本框（Safari/Chrome/Gmail/Notion/Slack 等）与 ⌃⌥G 按需检查
-- macOS 26 上可选用 Apple Intelligence 设备端模型，无需下载
-- 可选自有 OpenRouter/OpenAI key 的云端检查，默认关闭
+- 本地 llama.cpp 服务器运行 Gemma 4，离线可用，文本不离开 Mac
+- 任意应用内生效：原生文本框、Safari、Chrome、Gmail/Notion/Slack 等
+- 可选 Apple 端上模型（macOS 26，免下载）或自带 key 的 OpenRouter/OpenAI 云端
+- 按应用 On/Casual/Off、波浪线分类标注、快捷键与多种弹窗样式
 
 ## 适用场景
 
-- 在写邮件、文档或聊天时获得本地语法修正而不上传文本
-- 无网络环境下离线检查英文拼写与语法
-- 按应用单独启用或关闭语法检查
+- 不想把文字上传云端地在 Mac 上校对英文
+- 在邮件、Notion、Slack 等各种应用里随打随改语法
+- 离线环境下用本地模型做拼写和语法检查
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  A private grammar checker for macOS.
+> L6:  An open-source AI model runs on your Mac and fixes your English in any app. Your text never leaves your Mac.
 > L18: - **Runs on your Mac:** Gemma 4 through a bundled llama.cpp server. Works offline after the model download.
+> L75: The source code is free under GPL-3.0. The signed app from meboki.com has a 7-day full trial, counting only days yo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `02722861d9c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a6b2be63fcc4` · [字段定义](../../DATASET.md)*

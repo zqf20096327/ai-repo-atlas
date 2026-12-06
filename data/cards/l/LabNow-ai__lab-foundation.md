@@ -1,10 +1,10 @@
 # LabNow-ai/lab-foundation
 
-⭐ 41 · Shell · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/LabNow-ai/lab-foundation) · [官网](https://labnow.ai) · 组织维护 · 中文 README
+⭐ 41 · Shell · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/LabNow-ai/lab-foundation) · [官网](https://labnow.ai) · 组织维护
 
-**开箱即用的数据科学与 AI 容器环境镜像栈**
+**为 Agent 运行时提供可复用容器镜像栈的底层项目**
 
-Lab Foundation 是 LabNow 提供的容器镜像栈，通过 Quay.io 与 DockerHub 分发预置数据科学与 AI 工具的环境镜像，覆盖 Python、R、Julia、Go 等语言与机器学习、NVIDIA GPU 相关主题。面向希望快速获得可用分析环境的开发者和科研用户，拉取镜像即可运行，无需自行搭建依赖。README 提供英文与中文文档入口，中文指引包含中国网络镜像配置。仓库徽章显示许可证与持续构建状态，具体包含的工具清单需查阅 Wiki 文档。
+LabNow 背后的容器镜像基础仓库，将操作系统依赖、语言运行时与工作负载工具打包为可复用镜像，供平台作为 agent 执行环境启动或按需提供（EaaS）。镜像目录覆盖基础运行时（python/node/jdk/go/rust/julia 等）、数据科学栈、GPU 变体（torch/tf2/paddle/core-cuda）、PostgreSQL 及离线 Kubernetes 安装工具包。编排、会话生命周期、鉴权与沙箱安全策略明确不属于本仓库职责，由启动镜像的运行时或平台承担。镜像发布在 Quay.io 与 DockerHub。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Lab Foundation 是 LabNow 提供的容器镜像栈，通过 Quay.io 与 DockerHu
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@ Lab Foundation 是 LabNow 提供的容器镜像栈，通过 Quay.io 与 DockerHu
 
 ## 能力要点
 
-- 以容器镜像形式分发预置的数据科学/AI 环境
-- 镜像同时发布于 Quay.io 与 DockerHub
-- 主题覆盖 Python/R/Julia/Go 与 NVIDIA GPU 支持
-- 提供中文使用指引（含中国网络镜像配置）
+- 提供按用途分组的镜像目录：基础运行时、专注执行环境、广工具链、GPU 变体、数据库、K8s 工具
+- 含 k3s-ctk/k0s-ctk 离线（air-gapped）安装资产镜像
+- 支持通过 Dockerfile build-arg 与 profile 组合构建自定义 Python 环境
+- GitHub Actions 工作流分四组构建并发布镜像
 
 ## 适用场景
 
-- 通过拉取镜像快速获得数据科学/AI 开发环境
-- 在 GPU 环境中运行机器学习工作流
-- 国内网络环境下使用镜像加速配置环境
+- 给 agent 会话提供标准化、可复制的执行环境模板
+- 搭建按需环境服务（EaaS）时作为底层镜像
+- 为数据科学/NLP/CV 工作负载选用预装工具的 GPU 镜像
+- 离线环境安装 k3s/k0s 时导出打包资产
 
 ## 场景标签
 
- · 领域:数据科学/AI 开发环境
+ · 领域:AI 基础设施/容器环境
 
 ## 证据(README 行号)
 
-> L17: In a nutshell, `LabNow` (
-> L21: ) brings **out-of-box Data Science / AI environments and platform** to your fingertip to make data science accessib
+> L22: ## Reusable container environments for Agent Runtime, Sandbox, and Environment as a Service (EaaS)
+> L24: Lab Foundation is the container image foundation behind LabNow. It packages operating-system dependencies, language
+> L33: - **EaaS-ready substrate** — use the published images as templates for an environment service that provisions envir
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `b66595bd2c22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f387a959a23e` · [字段定义](../../DATASET.md)*

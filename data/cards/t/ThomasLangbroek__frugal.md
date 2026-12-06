@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ThomasLangbroek/frugal) · [官网](https://thomaslangbroek.github.io/frugal/) · 个人维护
 
-**Claude Code 的成本优化 agent 路由插件：子任务走廉价模型**
+**Claude Code 的成本优化路由插件：子任务分级派给更便宜的模型**
 
-面向 Claude Code 用户的插件，由一个路由技能、五个 agent 定义和两个 hook 组成。决策表将定位、提取、机械编辑等子任务派给 Haiku/Sonnet 层的 worker，仅在确定性校验失败时逐级升级。通过 SessionStart/PreToolUse hook 注入策略并实施内联搜索预算、昂贵层封锁与美元预算熔断；SubagentStop hook 记录本地 jsonl 指标，/frugal:router-stats 输出分层成本与节省估算。无框架、无运行时、无需 API key，仅限 Claude Code（多 provider 为文档配方非测试路径）。
+以 Claude Code 插件形式分发，由一个路由技能、五个 agent 定义和两个 hook 组成，无框架、无运行时、无 API key。主模型按决策表把子任务派给确定性工具、Haiku/Sonnet worker，仅在校验失败后逐级升级；hook 提供策略注入、内联探索预算、昂贵档位拦截与可选会话预算控制，SubagentStop hook 本地记录 jsonl 指标并生成按档位的成本报告。仅支持 Claude Code，多提供商只是文档配方；升级事件不计入指标。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 决策表路由：确定性工具 → Haiku → Sonnet → 主模型 → 顶层（升级需验证失败）
-- hook 级强制：内联搜索预算（默认 5）、昂贵层封锁、FRUGAL_BUDGET_USD 预算熔断（80% 警告/100% 停止确认）
-- 本地 jsonl 指标记录与 /frugal:router-stats 成本报告（含委托下限估算）
-- 每项目可覆盖路由规则与模型映射（.claude/routing-overrides.md、/frugal:models）
+- 决策表路由：确定性工具 → Haiku → Sonnet → 主模型 → Fable 升级链
+- 四层强制执行：策略注入、内联搜索预算、昂贵档位 hook 拦截、FRUGAL_BUDGET_USD 预算恒温器
+- 本地 jsonl 指标与 /frugal:router-stats 成本报告（按档位与估算节省）
+- 指标仅存本地（模型名、token 数、金额），不含提示词内容与遥测
 
 ## 适用场景
 
-- 降低 Claude Code 会话中廉价子任务的模型调用成本
-- 团队统一部署路由策略并用统计报告调优决策表
-- 为会话设置美元预算上限并阻止高价模型层的调用
+- 降低 Claude Code 会话中机械性子任务的模型开销
+- 为会话设置美元预算并在 80%/100% 分级提醒与确认
+- 团队按真实使用数据审查委派率与档位组合并调整路由表
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8dd749449983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dc15c0fa8002` · [字段定义](../../DATASET.md)*

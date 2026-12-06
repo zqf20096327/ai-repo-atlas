@@ -2,15 +2,15 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alexshpunt/explicit-edit-benchmark) · [官网](https://huggingface.co/spaces/alexshpunt/benchmark-explorer) · 个人维护
 
-**评测编码代理文件编辑精度的开源基准（226 项字节级任务）**
+**评测编码 agent 文件编辑能力的基准：226 个字节级校验任务**
 
-面向编码代理与 agent 框架的文件编辑精度基准：226 个确定性任务（替换/插入/删除/复制/移动/大文件/Unicode 边界），验证器逐字节比对结果。提供 Pi、Codex CLI、OpenCode、GitHub Copilot CLI、DeepSeek Harness 等现成适配器，也可自写适配器；运行后以 PR 形式提交至 Hugging Face Dataset，结果进入公开排行榜并按 harness 家族授予徽章。要求 Linux/WSL2、Node.js 24+、Python 3 与 Bubblewrap。运行在 GitHub Actions 验证路径或本地路径两种方式下，均由一条命令完成。
+包含两套基准：Explicit Edit 1.0 用 226 个确定性、字节级精确校验的编辑任务（替换/插入/删除/复制/移动、大文件、Unicode 边界情形）测量编码 agent 与 harness 的编辑准确度；Multi-Agent 版让最多 25 个 agent 同时编辑同一生成的 C++ 文件，通过隔离与共享两次运行计算 precision、resilience、integrity 与 final 四项指标。面向基准贡献者与 harness 开发者，结果提交至 Hugging Face 数据集并进入公开排行榜，区分 verified 与 unverified 观测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 226 个确定性任务，验证器逐字节比对编辑结果
-- 内置 9 类 agent CLI 适配器（Pi/Codex CLI/OpenCode/Copilot CLI 等）
-- 公开排行榜与 Hugging Face Dataset 存储，按 harness 家族发布徽章
-- GitHub Actions 验证运行与本地运行两种提交路径
+- 226 个确定性编辑任务，逐字节校验验证结果
+- Multi-Agent 场景：最多 25 个 agent 同时编辑一个文件，避免冲突由 harness 自行处理
+- trap/control 变体设计，隔离单类编辑失误方式
+- 支持本地观测与官方观测两种提交模式，内置 10 个 CLI 适配器
 
 ## 适用场景
 
-- 我开发了新的 agent 编辑工具，想在公开基准上量化它
-- 对比不同模型/工具/框架组合对文件编辑的准确率
-- 为自己的编码代理项目在 README 中展示基准徽章
+- 测量自己的 coding agent 或 harness 的文件编辑准确度
+- 对比不同模型在相同编辑任务上的表现
+- 测试 harness 在多 agent 并发编辑下的抗干扰能力
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Explicit Edit is an open benchmark for measuring how accurately coding agents and agent harnesses edit files across
-> L127: For anything not in this list you write your own adapter. Benchmark automation and public data documents the confi
+> L92: Explicit Edit (`explicit-edit`) is an open benchmark for measuring how accurately
+> L93: coding agents and agent harnesses edit files across **226 deterministic,
+> L94: byte-exact tasks**.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `66a0d8f4c0d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2ed7a42414c8` · [字段定义](../../DATASET.md)*

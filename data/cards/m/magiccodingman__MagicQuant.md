@@ -2,9 +2,9 @@
 
 ⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
 
-**面向 llama.cpp 的混合精度 GGUF 量化搜索与基准工具**
+**为 llama.cpp 搜索最优混合精度 GGUF 量化方案的 .NET 工具**
 
-MagicQuant 是一个 CLI 工具与流程，用于为 LLM 发现混合精度 GGUF 量化方案：读取基线（llama.cpp）及可选外部 GGUF（如 Unsloth）的张量分配，按架构感知组（embedding/attention/前馈/输出头/MoE）组织，测量孤立组替换的影响，用预测器与 DuckDB 搜索候选组合，构建并基准实测真实 GGUF，以体积与输出分布散度（KLD）筛选留存方案；同时导出模型卡、测量结果与可克隆的张量映射清单，供在兼容微调上重建。面向本地量化实验的开发者，以 .NET/NuGet 形式提供。
+MagicQuant 是面向 llama.cpp 的混合精度 GGUF 发现引擎：读取现有量化配方中的张量精度分配，测量候选组合的实际文件体积与保真度（KLD），预测并验证有价值的组合，导出 GGUF 模型、测量数据与可复用张量配方。支持将已发布配方克隆到兼容微调权重、冻结受保护张量、配置压缩锚点等工作流。需 .NET 10 SDK，Linux 为经测试平台，Windows 未验证完整流程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MagicQuant 是一个 CLI 工具与流程，用于为 LLM 发现混合精度 GGUF
 
 ## 能力要点
 
-- 从现有 GGUF 学习张量配方并按架构感知分组
-- 孤立测量+预测搜索+真实 GGUF 基准的发现流程
-- 以体积/KLD 贸易筛选留存方案并剔除被支配项
-- 导出 clone manifest，可在兼容微调上重建与重测配方
+- 基于实测 KLD 与文件体积的混合精度发现流水线（学习→测量→预测→验证→导出）
+- 将已发布张量配方克隆到兼容源权重并本地基准测试
+- 支持精确张量冻结与 NVFP4/MXFP4 等受保护载荷保留
+- 导出 model card、测量结果与张量清单供复用
 
 ## 适用场景
 
-- 为本地模型寻找比固定 Q4/Q5/Q6 标签更优的体积-保真权衡
-- 把发现的量化配方克隆到相关微调或变体模型上重建
-- 发布带测量证据与可复现配方的 GGUF 系列
+- 在给定存储预算下为本地硬件挑选量化模型
+- 将公开量化方案迁移到自己的微调模型
+- 在压缩时保留已优化的张量表示
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ MagicQuant 是一个 CLI 工具与流程，用于为 LLM 发现混合精度 GGUF
 
 ## 证据(README 行号)
 
-> L12: MagicQuant discovers **mixed-precision GGUF quantizations for llama.cpp** that offer better measured tradeoffs betw
-> L16: MagicQuant investigates those opportunities for your model. It measures group changes, predicts promising combinati
+> L12: MagicQuant is an open-source, benchmark-driven **mixed-precision GGUF discovery engine for llama.cpp**. Instead of 
+> L88: Linux is the tested campaign platform. Windows has automated build, regression and packaged CLI checks; full Window
+> L93: dotnet tool install --global MagicQuant
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f7e3a322e58e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e90485d47bac` · [字段定义](../../DATASET.md)*

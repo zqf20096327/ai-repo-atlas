@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
 
-**用声明式方式组合并生成 agent 的 Rust 框架**
+**声明式 Agent 编排框架：让 coding agent 通过 CLI/MCP 构建并运行其他 agent**
 
-面向开发者的 agent 构建框架：以声明方式组合模型、工具、工作流、记忆、权限与会话，让编码 agent 通过 CLI 或 MCP 创建、构建、发布、运行其他 agent，并导出源码与依赖清单。所有 agent 共享同一 Rust 内核、Loader、执行路径与持久状态；内核授权、审批、预算与取消构成边界。当前为可用开发者预览版：CLI、入站 MCP 服务器、模块化会话已实现，无前端，完整自主改进闭环尚未端到端验收。从仓库用 cargo 构建运行，Linux 为主要评估平台，详细技术文档以中文为主。
+基于 Rust 内核的声明式框架，将模型、提示、工具、上下文、策略、预算与会话组合为 agent 源项目；通过 104 个操作的开发协议（含 102 个入站 MCP 工具）完成创建、构建、验证、发布、激活与回滚。支持 Rhai、外部脚本、HTTP 与外部 MCP 工具接入，会话状态持久化且可暂停恢复。定位为可用开发者预览：无前端，完整 pi/Codex/OpenCode 行为预设未发布，完整自主改进闭环尚未端到端验收。面向希望以声明式方式构建 agent 系统的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CLI/HTTP/MCP 编辑同一事实源，98 个操作（含 96 个入站 MCP 工具）
-- 十七种会话操作覆盖准入、后续轮次、归档与轮间策略变更
-- 凭据仅经独立私有入口注入，不出现在命令行与日志
-- 源码归档含声明、模块源码与依赖清单，可回滚到指定 release
+- 声明式源项目：模型、工具、策略、预算、会话均可组合与导出（含普通依赖清单）
+- CLI、HTTP 与 MCP 编辑同一源；inbound MCP server 暴露 run/development/operations/full 工具集
+- 递归自我改进以受控声明式循环实现，内核授权、审批、预算与取消作为强制边界
+- 会话状态持久化，支持事件游标续读、审批决策与发布回滚
 
 ## 适用场景
 
-- 让编码 agent 通过 CLI/MCP 自动创建并测试新 agent
-- 以声明式方式组合模型、工具与权限构建 agent 系统
-- 导出可移植的 agent 源码与依赖清单供交付
+- 让 coding agent 通过 MCP 创建、组合并验收新的 agent
+- 以声明式源项目形式构建、发布并回滚 agent 部署
+- 需要会话持久化、审批与预算控制的 agent 运行管理
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **A declarative framework for composing models, tools, workflows, memory, permissions, and sessions.**
-> L26: 2. **Declarative improvement.** Agents turn improvements into data through the 79 CLI/MCP operations — creating sou
+> L13: - **Create and compose agents.** Configure models, prompts, tools, context, policies, budgets, and sessions. CLI an
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2ad50c2845ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `74f01cab02f1` · [字段定义](../../DATASET.md)*

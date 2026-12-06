@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/eracle/OpenOutFind) · [官网](https://openoutreach.app) · 个人维护
 
-**自托管 AI Agent CLI：按产品描述生成并筛选匹配的 B2B 潜在客户**
+**自托管 CLI：为 B2B 销售生成带理由的潜在客户 CSV**
 
-自托管的开源潜在客户查找 CLI：用户输入产品描述与目标市场，LLM 生成多组检索查询，从持牌数据源（BetterContact Lead Finder）翻页发现候选人；每个候选由 LLM 按 ICP 判定并用自然语言写出入选理由，再以 CSV/JSON Lines 输出，字段与 Instantly/Smartlead 等群发工具的导入格式对齐。付费邮箱查询按置信度门控、按验证命中计费。不发送邮件、无浏览器与账号，依赖 LLM key 与 BetterContact key 两个环境变量；学习循环为自述的实验性功能。
+自托管的开源线索发现工具：用户输入产品描述与目标市场，LLM 生成检索式并从持牌数据源（BetterContact Lead Finder）分页拉取企业画像，逐个对照从描述学到的 ICP 出具书面理由的合格判定；嵌入模型上的高斯过程根据判定学习并选择下一个评估对象。运行结束输出 CSV，字段与 Instantly/Smartlead 导入器对齐，另提供 JSON Lines 输出与状态查询命令。自身不发邮件；邮件查找为按命中计费的付费接口，可切换 Apollo。需要 LLM API key 与 BetterContact key，无容器要求。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLM 资格判定并为每个 lead 写出文字理由（reason 列）
-- best-first 多轮检索策略发现持牌数据源中的候选
-- 活动学习组件：Gaussian Process 基于画像嵌入学习判定并挑选下一个候选
-- CSV/JSONL 输出对齐 Instantly/Smartlead 导入字段，无需列映射
+- LLM 逐人判定并写出入选理由，理由随 CSV 导出
+- 高斯过程（画像嵌入）主动学习选择下一个评估对象
+- CSV 列名与 Instantly/Smartlead 导入格式对齐，免列映射
+- 无浏览器、无社交账号、无爬取，检索免费、付费查找按命中计费
 
 ## 适用场景
 
-- 为冷邮件campaign生成带理由的合格 lead 列表
-- 按 ICP 从持牌数据中筛出目标客户并导出到群发工具
-- 以脚本或 agent 方式调用 status/find 的 JSON 输出
+- 为冷邮件工具生成带理由的合格线索清单
+- 通过修改产品描述修正 ICP 判定并重新导出
+- 用 JSON Lines 输出把线索管道接到自有发送流程
 
 ## 场景标签
 
- · 领域:销售/营销自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `30ee52671e13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e9aecf7dcb84` · [字段定义](../../DATASET.md)*

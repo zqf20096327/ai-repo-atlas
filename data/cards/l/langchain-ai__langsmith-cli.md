@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/langsmith-cli) · 组织维护
 
-**面向编码 Agent 的 LangSmith 资源查询管理 CLI**
+**面向编程 Agent 的 LangSmith 资源查询与管理 CLI**
 
-LangSmith 官方 CLI，以 Agent 优先设计，提供对 projects、traces、runs、datasets、evaluators、experiments、threads 等资源的可脚本化查询与管理。关键机制包括：`langsmith setup` 为编码 Agent 安装技能与 MCP 服务器；gateway wrap 通过本地代理将 Anthropic/OpenAI 请求路由到 LangSmith LLM Gateway；输出支持 JSON/--jq 过滤与结构化退出码以供脚本与 Agent 判断可重试失败；多 profile 凭据管理支持 OS keychain 存储。
+用于查询和管理 LangSmith 资源（项目、trace、运行、数据集、评估器、实验、线程）的命令行工具，设计目标用户是 AI 编程 Agent 与需要脚本化访问的开发者。提供安装脚本、Homebrew、Scoop、PyPI、GitHub Releases 多种安装方式，支持多 profile 凭据管理（API key 环境变量、OAuth、OS keychain）。内置实验性 LLM Gateway 命令可代理 Anthropic/OpenAI 请求，`langsmith setup` 可为编程 Agent 配置技能与 MCP server，输出支持 JSON 与 --jq 过滤，并定义了供脚本使用的退出码体系。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ LangSmith 官方 CLI，以 Agent 优先设计，提供对 projects、traces、ru
 
 ## 能力要点
 
-- langsmith setup 为 Claude Code/Cursor/Codex 等编码 Agent 配置技能与 MCP 服务器
-- gateway wrap 本地代理转发 Anthropic/OpenAI 请求并自动刷新 OAuth 令牌
-- 全部命令支持 --json/--jq 输出过滤，管道输出默认 JSON（1.0.0 起）
-- 结构化退出码区分认证/限流/服务器错误等失败类型
+- 为编程 Agent（Claude Code/Cursor/Codex 等）提供技能与 MCP server 一键配置（langsmith setup）
+- gateway wrap 在本地启动代理，将 Anthropic/OpenAI 请求经 LLM Gateway 转发并注入凭据
+- 面向任务的 Agent 参考文档（docs/agent-reference.md），可由 langsmith docs agents 生成
+- 管道输出默认 JSON，内置 --jq 过滤，无需单独安装 jq
 
 ## 适用场景
 
-- 让编码 Agent 直接查询和分析应用的 traces 与实验结果
-- 脚本化批量管理 LangSmith 项目、数据集与评估器
-- 通过 gateway 统一给本地 Agent 工具注入模型凭据
+- 让编程 Agent 查询 trace、数据集与实验结果
+- 脚本化批量管理 LangSmith 项目与评估流程
+- 通过 LLM Gateway 统一管理 Agent 的 Anthropic/OpenAI 凭据
 - 自托管部署生成恢复管理员密码哈希
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: An agent-first CLI for querying and managing LangSmith resources.
 > L5: Built for AI coding agents (deepagents, Claude Code, Cursor, etc.) and developers who need fast, scriptable access t
-> L193: docs/agent-reference.md is a task-oriented reference for coding agents (Claude Code, Codex, Cursor and others): wh
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `62fc924a37bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `bbf9202e99b6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/ayanoby/hexanima) · 个人维护
 
-**在骁龙 8 Gen 1 NPU 上离线生成动漫图像的安卓应用**
+**在骁龙 8 Gen 1 NPU 上离线生成动漫图的 Android 应用**
 
-Android 应用，在 Snapdragon 8 Gen 1 / 8+ Gen 1 的 Hexagon V69 NPU 上本地运行扩散模型：Anima 系列（2B/2.9B）、MOSS-Image 5B、Qwen-Image 2.1 Turbo、Mage-Flow-Edit-Turbo、MiniMax-H3-Image、FLUX.3 Klein 及 LTX-2.5 视频，全部离线执行，无需 root、云服务或账号。扩散 transformer 由自定义 HMX 内核在 NPU 运行，文生图 512x768 约 7-12 秒（Anima），部分模型权重约 14-48 GB 从存储流式读取。支持 LoRA 折叠、Danbooru 标签补全、提示词照片编辑、历史管理与 13 种语言。限制：仅限指定 SoC，部分模型许可为非商用。
+Android 应用，将 Anima 扩散模型及其微调版运行在骁龙 8 Gen 1 / 8+ Gen 1 的 Hexagon NPU 上（自定义 HMX 内核执行 DiT，文本编码器与采样器在 CPU），免 root、完全离线。另可下载运行 MOSS-Image、Qwen-Image、Mage-Flow-Edit-Turbo、MiniMax-H3-Image、FLUX.3 Klein、LTX-2.5 Video 等模型，支持文生图、按提示编辑照片、视频生成、LoRA 加载、Danbooru 标签补全、历史管理、13 种语言界面。512x768 图在 2B 模型下约 7 秒。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Android 应用，在 Snapdragon 8 Gen 1 / 8+ Gen 1 的 Hexagon V69 NPU 上本地
 
 ## 能力要点
 
-- 多模型在手机 NPU 上离线运行（自定义 HMX 内核）
-- 支持用户自有 LoRA 在端侧校验与折叠（Anima/MOSS-Image）
-- Qwen-Image/Mage-Flow 提供按提示词的照片编辑
-- 模型下载后完全离线，数据不离开手机
+- DiT 由自定义 HMX 内核在 Hexagon NPU 上执行，免 root
+- 支持多个可下载模型：文生图、照片编辑、文生视频
+- 支持用户自选 .safetensors LoRA，在手机上校验并折叠进权重
+- 模型管理器含搜索、断点续传、sha256 校验；低内存流式模式
 
 ## 适用场景
 
-- 在支持的骁龙手机上离线生成动漫图像与照片
-- 用自己的 LoRA 文件切换画风且不离开设备
-- 按提示词编辑手机照片或生成含文字的图片
+- 在手机上无网络生成动漫图片
+- 用一句提示编辑手机里的照片
+- 加载自己训练的 LoRA 风格模型出图
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `dcc261d5d268` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b04e22c56f2b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/HippoxHQ/hippoxOS) · [官网](https://hippoxos.vercel.app) · 组织维护 · 中文 README
 
-**以自然语言为核心交互的 AI 原生桌面操作系统**
+**以自然语言为交互层的 AI 原生桌面操作系统**
 
-基于 Tauri 的 AI 原生桌面操作系统，由自研 Hippox Kernel 作为调度引擎，将自然语言意图解析为系统可执行指令，编排驱动程序、工作流与系统资源访问。内置通用对话子系统（ReAct/Batch/Chain/PlanAndExecute 四种工作流模式）以及视频编辑、像素动画、3D 沙盒、地理信息、金融分析、代码开发、容器管理等专业子系统；视频子系统含 NLE 引擎、屏幕录制、绘图画布与多模态模型媒体生成。提供 Windows/macOS/Linux 安装包，面向希望用对话驱动专业软件的终端用户。
+HippoxOS 是一个 AI 原生桌面操作系统，以自然语言作为中央交互媒介，让用户通过对话控制与编排计算机资源。其自研 Hippox Kernel 不直接调度硬件，而是编排语言模型能力、驱动执行、工作流与资源访问控制；通过驱动系统将自然语言翻译为可执行指令。内置通用对话子系统（支持 ReAct、Batch、Chain、PlanAndExecute 四种工作流模式）与视频剪辑子系统（自研 NLE 引擎，含多轨时间线、多机位渲染、调色面板、混音器、录屏/摄像头/录音采集等）。Windows/macOS/Linux 提供安装包下载。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自研 Hippox Kernel 编排语言模型能力、驱动与资源访问控制
-- 自然语言驱动视频剪辑（NLE 引擎、多机位、关键帧动画、实时预览）
-- 四种工作流模式：ReAct / Batch / Chain / PlanAndExecute
-- 集成屏幕/摄像头录制、绘图画布与定时自动化任务
+- 自研 Hippox Kernel 负责语言模型编排、驱动调度、工作流编排与资源访问控制
+- 支持 ReAct、Batch、Chain、PlanAndExecute 四种工作流模式
+- 对话驱动的非线性视频剪辑：多轨时间线、多机位渲染、帧级剪辑、调色面板、音频混音器
+- 内置全屏/窗口/区域/跟随鼠标录屏与摄像头、音频录制，直接进入时间线
 
 ## 适用场景
 
-- 用自然语言描述意图完成视频剪辑等专业任务
-- 通过对话管理文件、容器、代码等系统资源
-- 设置定时任务让自然语言指令自动执行
+- 用自然语言完成视频剪辑、调色与字幕叠加
+- 通过对话调度文件系统与自动化定时任务
+- 非专业人员降低视频剪辑等专业软件的使用门槛
 
 ## 场景标签
 
-`金融量化` `视频生成` `AI 助手` · 领域:对话与助手
+`AI 助手` `视频生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: A native LLM operating system.
 > L62: HippoxOS is an AI-native desktop operating system. It is not a collection of applications in the traditional sense,
-> L66: In HippoxOS, natural language is no longer merely an input form for chatbots; it is elevated to the primary interfa
+> L64: HippoxOS is powered by the proprietary **Hippox Kernel**, an operating system kernel purpose-built for natural lang
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `c81ccf45e696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `0ceca4573785` · [字段定义](../../DATASET.md)*

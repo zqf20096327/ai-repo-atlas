@@ -1,10 +1,10 @@
 # bxmaximum/bitrix-framework-skills
 
-⭐ 84 · PHP · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bxmaximum/bitrix-framework-skills) · [官网](https://t.me/bxmaximum) · 组织维护
+⭐ 84 · PHP · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bxmaximum/bitrix-framework-skills) · [官网](https://t.me/bxmaximum)
 
-**给 1С-Битрикс 开发者的 AI 编码代理技能集**
+**让 AI 编码代理按 1С-Битрикс D7 规范写代码的 51 个技能包**
 
-由 BXMax 社区维护的 50 个技能（SKILL.md + rules 文件），安装到 Claude Code、Cursor、Codex 等代理中，使其按 1С-Битрикс D7 规范而非旧 API 编写代码。技能覆盖 ORM、控制器、缓存、安全、信息块、商店与 Битрикс24 REST/MCP 等主题，通过 npx skills CLI 一条命令安装到任意项目，代理按任务自动读取对应技能以避免填满上下文。PHP 示例经 php -l 与 verify-skills.php 脚本对照核心源码校验。非官方文档。
+由 BXMax 社区维护的 1С-Битрикс D7 技能集，供 Claude Code、Cursor、Codex 等 AI 编码代理加载。包含 51 个覆盖 ORM、控制器、缓存、安全、信息块、商城、Битрикс24 REST 等主题的技能，引导代理使用 D7 API 而非旧式写法（如 CIBlockElement::GetList、$DB->Query）。技能以 SKILL.md 与 rules/*.md 组织，通过 npx skills add 一条命令安装，代理按任务自行打开对应技能。提供 verify-skills.php 脚本核对 PHP 示例与内核源码，示例在 main 26.1100.0 上验证；附带 BXMax 的 Bitrix AI Challenge 基准。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 50 个技能覆盖 ORM/控制器/缓存/安全/商店/Битрикс24 等领域
-- 一条 npx 命令安装到 ~60 种支持的代理，可选装单个技能
-- PHP 示例经 php -l 与 verify-skills.php 对照核心源码校验
-- 附官方 Битрикс24 REST 文档 MCP 服务器接入方式
+- 51 个技能覆盖 D7 ORM、控制器、缓存、安全、信息块、商城与 Битрикс24
+- 一条 npx 命令安装到 Claude Code/Cursor/Codex 等约 60 种代理
+- verify-skills.php 脚本对内核源码核对类、方法与常量
+- 可接入官方 Битрикс24 REST 文档 MCP 服务器
 
 ## 适用场景
 
-- 让 AI 代理在 Bitrix 项目中按 D7 规范生成代码
-- 为 Claude Code/Cursor 配置 Bitrix 领域规则与 AGENTS.md
-- 接入 MCP 服务器在代理中查询 Битрикс24 REST 文档
+- 让 AI 代理生成符合 D7 规范的 Битрикс 模块与组件代码
+- 团队统一代理生成的 PHP 代码风格与安全实践
+- 查阅 Битрикс24 REST 技能并接入文档 MCP 服务器
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Скиллы для Claude Code, Cursor и Codex, чтобы ИИ писал код на 1С-Битрикс по канону D7, а не legacy. 50 скиллов: ORM,
-> L91: ## Каталог скиллов
-> L93: Каждый скилл — `skills/<name>/SKILL.md`. Большие скиллы разбиты на темы в `rules/*.md`: агент читает только нужный 
+> L1: # Bitrix Framework Skills: скиллы для ИИ-агентов на 1С-Битрикс D7 и Битрикс24
+> L3: Скиллы для Claude Code, Cursor и Codex помогают писать и проверять код на 1С-Битрикс D7. В наборе 51 скилл по ORM, к
+> L7: Без подсказок нейросеть пишет для Битрикса старым API: `CIBlockElement::GetList`, `$DB->Query` со склейкой SQL, глоб
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d27e4f10e94d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f2173d72ef6e` · [字段定义](../../DATASET.md)*

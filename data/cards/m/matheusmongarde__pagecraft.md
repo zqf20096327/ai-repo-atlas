@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
 
-**Claude Code/Codex 内的落地页可视化编辑器，鼠标编辑不耗 token**
+**在 Claude Code/Codex 内运行的落地页可视化编辑器**
 
-运行在 Claude Code 或 Codex 环境内的落地页可视化编辑器：输入 /pagecraft 命令后在浏览器打开页面，以 Canva/Figma 式的鼠标操作直接编辑文本、布局、对齐与撤销，编辑过程不调用模型。内置 248 个预设区块、194 套配色与 61 组字体、42 种动效、9,161 个图标，以及 32 条识别「AI 味」文本的修正规则。仅当用户主动请求时才调用 AI，在独立进程中只接收单个元素的上下文与页面设计 DNA；保存的 HTML 无外部库依赖，每次保存写入历史备份。
+在 Claude Code 或 Codex 终端内以 /pagecraft 命令启动的落地页可视化编辑器，浏览器中用鼠标直接编辑文本、布局、248 个预制区块、194 组配色、42 种动效与滚动视频，编辑过程不消耗 token；仅在用户主动请求时才让模型改写单个元素，且模型只看到该元素上下文。产出为纯 HTML，无外部运行时库依赖。安装需 Node 18+ 与 Claude Code 或 Codex，通过 git clone 源码后执行安装脚本；不接受 Pull Request，仅接受 issue。
 
 ## 筛选速览
 
@@ -15,32 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 鼠标直接编辑页面，编辑操作不消耗 token
-- 248 个预设区块、194 套配色、61 组字体、42 种动效
-- AI 请求在独立进程运行，仅接收单个元素上下文
-- 32 条规则一键清理「AI 生成感」文本与样式
+- 248 个预制区块、194 配色、42 种动效与 9,161 个图标库
+- 编辑不消耗 token，AI 按需介入且仅读取单个元素上下文
+- 32 条规则批量去除 AI 生成痕迹
+- 滚动视频转码在本机用 ffmpeg 完成，无需 AI
 
 ## 适用场景
 
-- 在 Claude Code 工作流里可视化搭建落地页
-- 反复微调页面文案与布局而不消耗模型额度
-- 批量套用配色、字体与动效到已有 HTML 页面
-- 检查并修正页面上明显的 AI 生成痕迹
+- 在终端工作流中用鼠标可视化编辑落地页
+- 为零依赖的静态落地页添加滚动视频与动效
+- 检查并批量修正页面的 AI 生成痕迹
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:开发工具/页面构建
 
 ## 证据(README 行号)
 
-> L3:  Editor visual de landing page dentro do Claude Code e do Codex. Editar é de graça; a IA só entra quando você pede.
-> L18: estilo Canva/Figma/Elementor. **Editar não gasta token nenhum.** A IA só entra quando você pede
-> L20: (nunca a sua conversa).
+> L5:  Editor visual de landing page dentro do Claude Code e do Codex. Editar é de graça; a IA só entra quando você pede.
+> L18: Editor visual de landing page que abre dentro do **Claude Code** ou do **Codex**.
+> L20: estilo Canva/Figma/Elementor. **Editar não gasta token nenhum.** A IA só entra quando você pede
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9fbd6fc11125` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cb9d7561b1e5` · [字段定义](../../DATASET.md)*

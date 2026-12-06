@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
-**为多智能体系统提供按 run 的 token 预算治理**
+**面向多 Agent 系统的运行级 Token 预算治理库**
 
-TokenOps 是 Python 包（PyPI 名 agent-tokenops），为整个 agent 工作流设置单一预算，并在每次模型调用前检查与执行预算策略，超限可抛出 Halt。内置十种策略且支持自定义，工具调用也计入消耗。单进程内传配置即可用，无需服务器；跨进程共享预算需接入 AgentPlane 控制平面（其自带配置、共享账本与网页界面，TokenOps 本身不含服务器与 UI）。面向构建多 agent 应用的开发者。
+以 Python 包（PyPI 名 agent-tokenops）形式提供的 Token 治理工具：为一次完整的 Agent 运行设置单一预算，在每次模型调用前检查余量，超限时抛出 Halt，除停止外还可通过 10 个内置策略调整下一次调用（mutate/inject）。预算可经 agentplane-control-plane 在多进程间共享，工具调用同样计入开销。另提供 `uvx tokenops doctor` 分析 Claude Code 会话日志中的用量分布，本地运行、不发送数据。不含服务器、数据库与 UI，控制面板由配套项目提供。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ TokenOps 是 Python 包（PyPI 名 agent-tokenops），为整个 agent 工作流
 
 ## 能力要点
 
-- 以 run（完整 agent 工作流）为单位设置单一预算，每次调用前强制执行
-- 内置十种策略并可扩展自定义策略与执行器
-- 工具调用同样计入预算消耗
-- 提供 Claude Code 插件分析本地会话日志的用量分布
+- 以运行（run）为单位设置预算，每次调用前强制检查，超限抛出 Halt
+- 10 个内置治理策略，支持自定义扩展
+- 通过 control plane 在多进程间共享同一预算账本（ETag 缓存拉取）
+- tokenops doctor 读取本地 Claude Code 会话日志分析用量，不发送数据
 
 ## 适用场景
 
-- 为多步骤 agent 工作流设置预算上限并在超支前停止
-- 多个 agent 进程共享一份预算账本
-- 按 agent 统计每次运行的 token 花费
+- 为多步骤 Agent 工作流设置总预算，防止费用失控
+- 在多个 Agent 进程间共享并强制执行同一预算
+- 分析 Claude Code 的用量结构，找出消耗限额的提示
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: a single budget for the whole workflow and enforces it before every step,
-> L147: TokenOps is not a gateway or a tracing dashboard. It governs the **run**, a full agent workflow, and sits alongsid
+> L19: TokenOps: one budget for one whole agent run, enforced before every model call
+> L34: An AI agent's workflow can run up cost fast: dozens of small, individually
+> L155: TokenOps is not a gateway or a tracing dashboard. It governs the **run**, a full agent workflow, and sits alongsid
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f1699da58df4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e950c625fd65` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/giantswarm/muster) · [官网](https://giantswarm.github.io/muster/) · 组织维护
 
-**MCP 服务器聚合网关：单端点统一接入组织全部 MCP 工具**
+**MCP 聚合网关：为组织提供一个端点接入所有 MCP 服务器**
 
-面向团队与平台的 MCP（Model Context Protocol）聚合服务器：连接 stdio、streamable-http、sse 后端 MCP 服务器，健康检查与重连，把全部工具通过单一 MCP 端点暴露；客户端经 13 个元工具（list_tools/filter_tools/call_tool 等）分页发现并以少量 token 定位工具。提供 Toolset 工具面控制、OAuth 2.1 + Dex 单点登录与身份透传、Kubernetes 自定义资源（MCPServer/Workflow/WorkflowExecution）与 Helm 部署、OpenTelemetry/Prometheus 可观测性。可作为单二进制在本机桥接 IDE，也可作为组织级网关运行。
+muster 是一个聚合型 Model Context Protocol 服务器，把组织内运行的多个 MCP 服务器（MES、服务台、CRM、Kubernetes、Prometheus 等）的工具汇总到单一经过认证的 MCP 端点。AI agent 通过 13 个元工具（list_tools/filter_tools/describe_tool/call_tool 及资源与提示对应物）做分页发现与调用，按请求头声明的工具集限定可用面，以用户身份转发调用。支持 OAuth 2.1 + Dex SSO、Kubernetes 自定义资源（MCPServer/Workflow）、多步工作流、OpenTelemetry/Prometheus 可观测性。单二进制可本地运行，也可经 Helm 部署为集群服务。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 聚合 stdio/streamable-http/sse 三类 MCP 服务器并自动重连
-- 13 个元工具实现分页、按相关性排序的低 token 工具发现
-- OAuth 2.1 资源服务器 + Dex SSO，下游调用以本人身份执行
-- Kubernetes 自定义资源与 Helm chart 部署，含 Prometheus 规则与 Grafana 面板
+- 13 个元工具做分页/相关性排序的工具发现，降低上下文占用
+- OAuth 2.1 资源服务器 + Dex SSO，按用户身份转发下游调用
+- MCPServer/Workflow Kubernetes 自定义资源与 Helm chart（含 RBAC、网络策略、监控面板）
+- 确定性多步工作流工具，支持 forEach/parallel、运行存储与恢复
 
 ## 适用场景
 
-- 为组织内多个 MCP 服务器提供统一认证入口
-- 让 AI agent 在不加载全部工具定义的前提下发现和调用工具
-- 把多步操作定义为确定性 workflow 工具并追踪执行记录
-- 本机桥接 IDE 到本地与远程 MCP 服务器
+- 为组织的多个 MCP 服务器提供统一认证端点，agent 连接一次即可用全部工具
+- 在 IDE（Cursor、VS Code、Claude Code）中通过一个入口访问本地与远程 MCP 服务器
+- 把多步骤运维流程封装为可重试、可恢复的确定性工具
+- 以 Kubernetes 原生方式集中管理平台工具面并做审计与观测
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L14: muster is an aggregating Model Context Protocol server.
 > L17: serves all of their tools through a single MCP endpoint. AI agents
-> L21: It runs as a single binary on a laptop, bridging an IDE to local and remote MCP servers, and as a
+> L33: - **Discovery that fits a context window.** Clients see thirteen meta-tools: `list_tools`,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ef2835468600` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c0ddb15750c4` · [字段定义](../../DATASET.md)*

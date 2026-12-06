@@ -2,15 +2,15 @@
 
 ⭐ 45 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/AlemTuzlak/skills) · 个人维护
 
-**面向开发者的个人 AI agent 技能集：把 PR/想法变成内容与课程**
+**为 AI 编码助手提供的个人技能集：把 PR/想法转成营销与内容产物**
 
-一组以 SKILL.md 格式打包的个人 agent 技能集合，可从 PR、git ref 或自由文本生成营销简报、博客、changelog、社交文案、newsletter、视频脚本与渲染视频、Slidev/Three.js 演示、课程、文档、RFC 与 PRD 等，另含 /build-feature 驱动的功能开发技能包（规划、复用、测试、调试、验证）。打包为 Claude Code 插件，但技能为标准 YAML frontmatter 的 SKILL.md 文件，放入各工具的 skills 目录即可使用。
+作者个人使用的 agent 技能集合，输入可以是 PR URL、git ref 范围、文件路径或自由文本，输出营销简报、博客、changelog、社交文案、新闻信、视频脚本、渲染 mp4 视频、架构影响文档、Slidev/Three.js 演示、课程与文档。打包为 Claude Code 插件，但技能本身是标准 SKILL.md 文件，README 声明可直接放入 Claude Code、Copilot CLI、Codex CLI、Gemini CLI、Cursor、Grok 的技能目录。营销技能可经 /marketing-pipeline 组合串联，另有 8 个功能实现类技能由 /build-feature 驱动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 40+ 个 SKILL.md 技能，输入支持 PR URL、git ref 范围、文件路径或自由文本
-- 营销技能可互相串联，/marketing-pipeline 一条命令组合运行
-- 支持 Remotion 与 HyperFrames 两种渲染 mp4 视频路径
-- build-feature 技能包：规划 DAG、并行实现、浏览器验证
+- 40+ 个 SKILL.md 格式技能，覆盖营销、文档、演示、课程、视频
+- 每个技能接受 PR URL、git ref 范围、文件路径或自由文本等多种输入
+- /marketing-pipeline 串联营销技能，前一步输出作为下一步输入
+- transcribe-video 技能用本地 Whisper 做词级时间戳转录
 
 ## 适用场景
 
-- 把一个 PR 转成营销简报、博客文章与社交文案
-- 为发布生成 Keep-a-Changelog 风格的 release notes
-- 从零构建带互动练习的完整课程或 workshop
-- 用 agent 技能包驱动一次完整功能开发流程
+- 发布新版本时自动生成 changelog、博客与社交文案
+- 把一个 PR 转成 30 秒宣传视频并渲染为 mp4
+- 为技术分享生成研究过的 Slidev 或 3D 演示文稿
+- 按标准流程实现新功能（规划、测试、修复 bug）
 
 ## 场景标签
 
-`编码 Agent` `AI 写作` `教程课程` · 领域:编码与开发
+`编码 Agent` `AI 写作` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2097760d7ff5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6a9867796206` · [字段定义](../../DATASET.md)*

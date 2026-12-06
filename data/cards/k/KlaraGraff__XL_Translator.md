@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KlaraGraff/XL_Translator) · [官网](https://github.com/KlaraGraff/XL_Translator/releases/latest) · 个人维护 · 中文 README
 
-**面向桌面用户的 LLM 文档翻译应用：批量翻译 Excel/Word/PDF/CAD 图纸，双语对照输出**
+**用大模型翻译文档的桌面应用，译文写回原格式**
 
-开源桌面应用（Tauri 2 + TypeScript + Python），供 macOS 与 Windows 用户批量翻译 Excel、Word、PPT、PDF、图片、CAD 图纸（DWG/DXF）及字幕文件。文本翻译与图像翻译可分别配置云端（OpenAI、Claude、DeepSeek、智谱 GLM 等）或本地（Ollama、LM Studio）模型，文件读写均在本机完成。内置翻译记忆库复用译法、译后核对数字日期人名一致性、59 种语言与按文档类型的提示词补充要求。可作为 MCP 服务器供 Claude Desktop/Cursor 等智能体调用，同一程序亦可命令行使用。MIT 许可。
+开源桌面应用，将 Excel、Word、PPT、PDF/图片、CAD 图纸（DWG/DXF）、字幕和文本用大模型翻译，译文写回原文件并保留格式、公式、编号，可选双语对照或仅译文。质量机制包括翻译前通读全文定术语、逐条规则检查与模型复查、全文审校和翻译记忆库；支持自定义翻译规则并可导出分享。文件在本机处理，使用本地模型时文档不离开本机；可扩展新格式，并可作为 MCP 服务器供智能体调用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- CAD 图纸（DWG/DXF）翻译写回，保留图层与排版，支持 GBK 中文编码旧图纸
-- PDF 三种翻译方式：转 Word、原位替换、整页图像翻译（图像模型重绘）
-- 翻译记忆库自动保存并复用译法，支持导入导出与清洗
-- 可作为 MCP 服务器供 Claude Desktop/Claude Code/Cursor 等智能体调用
+- 支持 Excel/Word/PPT/PDF/CAD/字幕/文本翻译，译文写回原格式
+- 支持云端模型（OpenAI、Claude、DeepSeek 等）与本地模型（Ollama、LM Studio）
+- 自定义翻译规则、术语与记忆库，规则可导出为 .xltrules 分享
+- 可作为 MCP 服务器供 Claude Code、Cursor 等智能体调用
 
 ## 适用场景
 
-- 批量翻译工程 CAD 图纸并生成双语对照图纸
-- 翻译 Excel/Word/PPT 文档并保留格式，输出双语对照文件
-- 通过智能体或命令行调用翻译能力自动处理文件
-- 用本地模型（Ollama/LM Studio）翻译，使文档内容不离开本机
+- 翻译保持原格式的学术论文和工程文档
+- 翻译 CAD 图纸中的标注与表格
+- 用本地模型离线翻译涉密文档
+- 批量翻译文件夹中多种格式的文件
 
 ## 场景标签
 
- · 领域:文档翻译/桌面生产力工具
+ · 领域:文档翻译工具
 
 ## 证据(README 行号)
 
-> L5: Translator 是一款开源的、基于大语言模型的桌面文档翻译应用，支持批量翻译 **Excel、Word、PPT、PDF、图片、CAD 图纸（DWG / DXF）及字幕（SRT / VTT / ASS）**，适用于 macOS 
-> L151: |云端|OpenAI / ChatGPT、Claude（Anthropic）、DeepSeek、智谱 GLM、阿里百炼（通义）、硅基流动，以及其他 OpenAI 兼容接口|
+> L5: **开源免费的文档翻译软件：Excel、Word、PPT、PDF、CAD 图纸、字幕、文本都能翻，译文直接写回原文件。你要的格式不在其中？写个扩展就能加。**
+> L20: - **模型自己选**：云端或本地模型都行（OpenAI、Claude、DeepSeek、Ollama 等），文件在本机处理。
+> L96: |云端|OpenAI、Claude、DeepSeek、智谱 GLM、阿里百炼、硅基流动，以及其他 OpenAI 兼容接口|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `b1aa1b374c5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fd64a6a6d5d0` · [字段定义](../../DATASET.md)*

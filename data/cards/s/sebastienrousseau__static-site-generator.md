@@ -2,9 +2,9 @@
 
 ⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sebastienrousseau/static-site-generator) · [官网](https://docs.static-site-generator.com/) · 个人维护
 
-**面向 Rust 开发者的静态站点生成器，内置可访问性校验与本地 LLM 内容流水线**
+**面向开发者的 Rust 静态站点生成器，构建时内置可访问性与安全检查**
 
-用 Rust 编写的静态站点生成器：读取 Markdown 内容、YAML frontmatter 与 MiniJinja 模板，经 32 个插件流水线输出含 SEO 元数据、WCAG 2.2 AA 校验、多语言可读性评分与 feed 的静态 HTML。安全机制包括构建期 CSP 提取与 SRI 哈希、零 unsafe 代码、每次构建生成 CycloneDX SBOM。AI 部分为可选的 agentic 流水线：通过本地 LLM（Ollama）审计、诊断并修复内容可读性，自动生成 alt 文本与 JSON-LD。支持 100K+ 页的有界内存批量编译、28 语言 i18n、增量构建与 Cloudflare Workers/Vercel Edge 部署适配。
+用 Rust 编写的静态站点生成器，从 Markdown、YAML frontmatter 与 MiniJinja 模板生成静态 HTML，经 32 插件流水线处理 SEO、i18n、搜索、图片与 CSP/SRI。核心特点是把 WCAG 2.2 AA 校验、15 项审计门等检查放入每次构建而非 CI 阶段。另含基于本地 LLM（Ollama）的 agentic 可读性修复流水线（--ai-fix）。无预置 async 运行时（tokio-free），用 Rayon 并行；提供预编译二进制，从源码构建需 Rust 1.89+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 构建期 WCAG 2.2 AA 校验与 axe-core CI 门禁，含 15 项审计门
-- 本地 LLM（Ollama）驱动的 --ai-fix 可读性审计/修复流水线
-- CSP/SRI 自动提取、零 unsafe 代码、CycloneDX SBOM 供应链机制
-- 有界内存批量编译支持 100K+ 页面，28 语言 i18n
+- WCAG 2.2 AA 校验与 15 项审计门在每次构建时执行
+- --ai-fix 经本地 Ollama 审计、诊断并修复内容可读性
+- 有界内存批处理编译支持 100K+ 页面站点
+- 编译到 wasm32，提供 Cloudflare Workers/Vercel Edge 适配器
 
 ## 适用场景
 
-- 用 Markdown 构建对可访问性合规有要求的多语言网站
-- 在本地用 LLM 批量改进站点内容的可读性与元数据
-- 构建十万页级别的大型静态站点并部署到 Edge 运行时
+- 从 Markdown 构建多语言静态网站并输出可访问性报告
+- 在构建阶段拦截违反 WCAG 或 CSP 的页面
+- 用本地 LLM 自动生成替代文本与 meta 描述
 
 ## 场景标签
 
- · 领域:Web 开发/构建工具
+ · 领域:Web 开发/静态站点生成
 
 ## 证据(README 行号)
 
-> L71: SSG generates static websites from Markdown content, YAML frontmatter, and `MiniJinja` templates. It compiles every
-> L74: - **Agentic AI pipeline** -- audit, diagnose, fix, and verify content readability via local LLM
-> L169: |**AI Pipeline**|Agentic LLM pipeline (`--ai-fix`): audit content readability, diagnose failing files, generate fi
+> L5:  AI-augmented, accessibility-first static site generator built in Rust.
+> L75: - **Agentic AI pipeline** -- audit, diagnose, fix, and verify content readability via local LLM
+> L170: |**AI Pipeline**|Agentic LLM pipeline (`--ai-fix`): audit content readability, diagnose failing files, generate fi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3c871d4b2a81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `129a67e8907e` · [字段定义](../../DATASET.md)*

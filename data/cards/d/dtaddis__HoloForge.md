@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/dtaddis/HoloForge) · 个人维护
 
-**本地将单张照片转为 Looking Glass 光场全息图的转换器**
+**本地将单张照片生成 Looking Glass 全息光栅图的转换工具**
 
-面向 Looking Glass 光场显示器用户的本地工具：把一张照片交给运行在本地 ComfyUI 中的 MiniMax H3 视频模型，用其首尾帧模式与 360° 环绕 LoRA 生成围绕定格场景的相机轨道视频，再从 48 个视角打包成 quilt 全息图；连接 Looking Glass Portrait 时可直接复现其透镜着色器并编码 HEVC 加入设备播放列表。提供 Web 界面与命令行两种使用方式，Windows/Linux/macOS 均通过安装脚本部署，模型约 34 GB。声明为早期原型，非 Looking Glass Factory 官方产品；照片视角之外的内容由模型生成，属解释性内容。
+在本地 ComfyUI 中调用 MiniMax H3 视频模型，以首尾帧模式加 360° 轨道 LoRA 生成绕场景环视的视频，再从环视帧中按视锥角度采样 48 个视图、打包为光栅拼图；连接 Looking Glass Portrait 时可直接生成播放视频并写入设备播放列表，无需 Looking Glass Studio。无设备时可用 --orbit-only 仅输出环视视频与视图图片。安装脚本基于 uv，渲染侧需 ComfyUI 与约 34 GB 模型文件，RTX 4090 24 GB 上一段 768p 轨道约 15 分钟。声明为早期原型，非 Looking Glass Factory 官方产品。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- MiniMax H3 FL2VA + 360° 环绕 LoRA 生成多视角轨道而非深度图扭曲
-- 48 视角 quilt 输出，支持 Portrait/lg16/musubi 三种显示器预设
-- 独立复现 Looking Glass Studio 的 lenticular 着色器与 HEVC 编码，无需 Studio
-- Web 应用与 CLI 双入口，H3 片段缓存复用使改参数后约一分钟出图
+- 通过 FL2VA 首尾帧模式与轨道 LoRA 生成 360° 相机环绕，基于真实视图而非深度图变形
+- 从 Portrait 校准文件读取视锥角度，生成正交立体拼图（默认 48 视图 40° 视角范围）
+- 自动检测两类生成失败（背景未动/主体被动画化）并换种子重渲染一次
+- 复现 Looking Glass Studio 的透镜着色器，自行编码 HEVC 播放文件并管理 Portrait 播放列表
 
 ## 适用场景
 
-- 把自己的老照片转成可裸眼观看的 Looking Glass 全息图
-- 批量转换照片文件夹并直接推送到 Portrait 播放列表
-- 在本地 ComfyUI 环境中离线生成光场内容，不依赖云端服务
+- 把手头照片转成 Looking Glass Portrait 可直接播放的全息视频
+- 没有 Looking Glass 设备时生成可环视的轨道视频与逐视图图片
+- 批量处理一个文件夹的照片并推送到 Portrait 播放列表
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3: HoloForge turns one ordinary photograph into a Looking Glass hologram, privately on your own
 > L4: PC. It asks the MiniMax H3 video model,
-> L5: running in your local ComfyUI, to fly a camera round the frozen moment in the photo, then
 > L7: photo over a depth map. With a Looking Glass Portrait plugged in, results go straight onto
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4069d57c159f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9de9eba36fe2` · [字段定义](../../DATASET.md)*

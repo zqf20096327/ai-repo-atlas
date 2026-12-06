@@ -1,10 +1,10 @@
 # dalisoft/awesome-ai-coding
 
-⭐ 48 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dalisoft/awesome-ai-coding) · 个人维护
+⭐ 48 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dalisoft/awesome-ai-coding) · 个人维护 · 中文 README
 
-**按最低套餐价格分类整理的 AI 编程工具清单**
+**按最低套餐价格分类的 AI 编码工具清单**
 
-一个 awesome 类策展清单，收录 AI 编程工具并按最低套餐价格排序，分为代理服务、订阅计划、模型路由器、订阅用量追踪器、IDE 与编辑器、扩展、SaaS、AI Agent、命令行编程 Agent、编排器及杂项工具等类别；每条条目记录最低价、试用、免费计划与开源状态等字段，并用作者自定义徽章标注可信度（✅/⚠️/⛔️/❌/🛑 生命周期结束）。内容为表格化链接聚合，不提供软件本体。
+一个 awesome 类策展清单，收录 AI 驱动的 CLI、代码编辑器与 IDE，按用途分类并按最低套餐价格排序。条目覆盖代理服务、订阅套餐、模型路由器、IDE/编辑器、插件、SaaS、编码代理与编排器等类别，用作者自定义的信任状态徽章（已验证/不推荐/停止维护等）标记条目状态，表格字段含最低价格、试用、免费方案与开源与否。无安装或运行内容，属导航性资源清单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 条目按最低套餐价格排序并记录试用/免费计划/开源状态
-- 覆盖代理服务、订阅、模型路由、IDE、扩展、SaaS、Agent、编排器等类别
-- 以作者自定义徽章标注条目可信度与生命周期状态
-- 附代理服务合法性与条款风险提示
+- 按最低套餐价格排序的 AI 编码工具分类清单
+- 覆盖代理服务、订阅、模型路由器、IDE、扩展、SaaS、CLI 代理、编排器等类别
+- 用状态徽章标注条目可信度与维护状态（含停止维护标记）
+- 表格字段包含价格、试用、免费方案、开源与否
 
 ## 适用场景
 
-- 按预算查找可用的 AI 编程订阅或代理服务
-- 对比各 IDE、扩展与命令行编程 Agent 的价格与开源状态
-- 了解订阅套餐用量限制与追踪工具
+- 挑选 AI 编码 IDE 或 CLI 代理前对比价格与免费方案
+- 查找支持 BYOK 或开源的编码代理工具
+- 了解 Claude Code、Cursor 等工具的套餐价位
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A curated list of AI-powered CLI, code editor and IDE's categorized by their usage,
-> L4: sorted by minimal plan price.
 > L24: ## Contents
+> L44: ## Providers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `c5f8db6d1147` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6d3c7ee3c73b` · [字段定义](../../DATASET.md)*

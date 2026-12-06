@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
 
-**面向 agent 的浏览器引擎：HTML 转结构化 SOM 供 LLM 使用**
+**为 AI agent 提供网页解析的浏览器引擎，输出结构化 SOM**
 
-Plasmate 用 Rust 实现一个面向 agent 的浏览器引擎，将 HTML 编译为 Semantic Object Model（SOM）结构化 JSON，供 LLM 直接推理；通过内嵌 V8 运行 JavaScript，并实现一个有文档的 CDP 子集以支持 Puppeteer 工作流。提供原生 CLI（fetch/serve/agent-run/mcp 子命令）、原生 MCP 与 AWP 协议服务器，以及 npm/PyPI 客户端 SDK（不捆绑原生引擎）。带逐步确认的工作流执行机制与 robots.txt 策略评估工具。Apache-2.0 许可。
+Plasmate 以 Rust 编写，将 HTML 编译为 LLM 可直接推理的结构化 Semantic Object Model（SOM），内置 V8 运行 JavaScript，并实现文档化的 CDP 子集以兼容 Puppeteer 工作流。原生支持 MCP 与 AWP 协议，可作为 stdio 或带令牌鉴权的 HTTP MCP 工具服务器，提供 fetch_page、extract_text、click、type_text 等工具。工作流计划版本化且有界，变更步骤需逐步确认。安装方式包括 shell 脚本、Cargo、npm/PyPI 客户端 SDK。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Plasmate 用 Rust 实现一个面向 agent 的浏览器引擎，将 HTML 编译�
 
 ## 能力要点
 
-- HTML 编译为 SOM JSON，去除展示与运行时标记
-- 原生 MCP 工具服务器：页面抓取、交互、cookie、trace、截图等约 25 个工具
-- 实现有文档的 CDP 子集，可被 Puppeteer 连接（puppeteer-core）
-- 带版本与边界约束的 agent 工作流：变更步骤需 --confirm-step 审批
+- HTML 编译为结构化 SOM JSON，去除呈现与运行时标记
+- 原生 MCP 工具服务器（stdio 与 Streamable HTTP）及 AWP v0.1 协议
+- 实现文档化 CDP 子集，可通过 puppeteer-core 连接
+- 有界工作流执行，变更步骤需 --confirm-step 审批
 
 ## 适用场景
 
-- 为 LLM agent 提供结构化的网页内容与可交互元素
-- 通过 MCP 接入 Claude Desktop/Cursor 等 client 做网页读取与操作
-- 用 Puppeteer 兼容接口驱动无头浏览器流程
-- 以审批制工作流执行有状态的多步网页任务
+- 让 MCP 客户端（Claude Desktop/Cursor 等）抓取网页并获得结构化内容
+- 用 Puppeteer 通过 CDP 端口驱动无头浏览器执行页面操作
+- 为 agent 流水线提供低 token 的页面区域与可交互元素清单
 
 ## 场景标签
 
@@ -41,6 +40,7 @@ Plasmate 用 Rust 实现一个面向 agent 的浏览器引擎，将 HTML 编译�
 > L5:  The browser engine for agents.
 > L24: Plasmate compiles HTML into a **Semantic Object Model (SOM)**, a structured
 > L105: ### Run as an MCP tool server (Model Context Protocol)
+> L167: ## For AI Agents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `32acbefff9c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6f6afc14da16` · [字段定义](../../DATASET.md)*

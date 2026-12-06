@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/goldmar/openclaw-code-agent) · [官网](https://www.npmjs.com/package/openclaw-code-agent) · 个人维护
 
-**OpenClaw 聊天插件：托管编排 Claude Code/Codex/OpenCode 编码代理**
+**把 OpenClaw 聊天变成编码 agent 会话的控制插件**
 
-面向 OpenClaw 用户的编码代理编排插件：将 Claude Code、Codex、OpenCode 作为受管后台会话运行，补充裸 CLI 缺少的能力——计划审批、会话生命周期（挂起/恢复/分叉/中断/跨 Gateway 重启恢复）、隔离 git worktree、合并与 PR 后续跟进、验证器驱动的目标循环。支持从 Telegram、Discord 等 OpenClaw 渠道发起任务并通过按钮审批，结果回传同一会话线程。要求 OpenClaw 2026.10.1 与 Node >=24.16.0。
+面向 OpenClaw 用户的插件，将 Claude Code、Codex、OpenCode 作为受管后台会话运行，提供计划审批、会话生命周期管理、隔离 git worktree、合并与 PR 跟进及目标循环。用户从 Telegram、Discord 等 OpenClaw 渠道发起任务，按按钮批准计划后在同一线程获得合并分支或 PR。安装依赖 OpenClaw 2026.10.1，Node 版本有下限要求，Codex 会话需本地 Codex CLI 0.156.1 或更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 计划→审批→执行的默认评审流程，三种 harness 共用同一审批 UX
-- 委托式 worktree 隔离与合并/开 PR/丢弃决策按钮
-- 持久化会话生命周期与 `agent_sessions`/`agent_stats` 状态与成本查看
-- 每个后端运行在各自原生协议：Claude Agent SDK、Codex App Server、OpenCode server API
+- 以 Claude Agent SDK、Codex App Server、OpenCode server API 三种原生协议接入同一控制面
+- worktree 隔离与 merged/released 生命周期状态及安全清理
+- 会话支持挂起、恢复、分叉、中断与 Gateway 重启后恢复
+- agent_sessions/agent_output/agent_stats 显示状态、输出、时长与美元成本
 
 ## 适用场景
 
-- 从聊天渠道发起编码任务并在同一线程拿到合并结果或 PR
-- 团队需要人工审批代理执行计划后再实施
-- 用隔离 worktree 让代理改动不触碰主检出目录
+- 从 Telegram/Discord 聊天发起编码任务并在同一线程审批计划与合并
+- 多个编码 agent CLI 共享统一的审批、路由与通知管线
+- 隔离 worktree 中执行代码修改并跟进 PR 流程
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L7: `openclaw-code-agent` (OCA) turns your OpenClaw chat into a control room for real coding agents. Claude Code, Codex,
 > L21: - **Multiple harnesses, one control plane**. Claude Code, Codex, and OpenCode share the same tools, routing, notifi
-> L96: openclaw plugins install openclaw-code-agent
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a4ee2d33fe96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `21dcb856b960` · [字段定义](../../DATASET.md)*

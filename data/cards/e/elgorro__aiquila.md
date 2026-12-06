@@ -2,9 +2,9 @@
 
 ⭐ 41 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
 
-**自托管 Nextcloud 的私有 AI：MCP 服务器+内置应用+一键部署**
+**让 AI 助手安全读写自托管 Nextcloud 数据的 MCP 服务器与应用**
 
-将 AI 接入自托管 Nextcloud 的三层组件体系，可独立或组合使用：MCP 服务器向任意 MCP 兼容客户端开放 402 个工具（覆盖文件、日历、任务、联系人、Talk、Deck、Mail、照片等 47 类）；原生 Nextcloud 应用在界面内提供聊天、文本改写与 Coworkers 可复用任务；另有 Hetzner 一键部署脚本（含 Traefik、CrowdSec、TLS）。数据留在自有服务器，由管理员决定可用的 AI 提供商并按用户/组限制。MCP 服务器本身不含模型。
+AIquila 由三个可独立使用的组件组成：MCP 服务器提供 402 个工具、覆盖 47 个类别，向任意 MCP 兼容客户端暴露 Nextcloud 的文件、日历、任务、联系人、Talk、Deck、Mail 等数据；原生 Nextcloud 应用在 Nextcloud UI 内提供聊天、文本摘要改写、可保存重复运行的 Coworkers 任务以及项目级会话范围控制；另附单命令 Hetzner 云部署工具（含 Traefik、CrowdSec、TLS）。服务器本身不带模型，由管理员选择允许的 AI 提供商并可按用户/组限制。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- MCP 服务器提供 402 个工具、47 类 Nextcloud 操作
-- 支持本地模型后端（Ollama/LM Studio/llama.cpp），数据不出自有基础设施
-- Coworkers 保存可复用 AI 任务，对话可限定到指定文件夹
-- aiquila-hetzner 单命令部署含反代、入侵防护与 TLS
+- MCP 服务器提供 402 个工具、47 个类别，覆盖 Nextcloud 文件/日历/任务/联系人/Talk/Deck/Mail
+- 原生 Nextcloud 应用内聊天、Coworkers 重复 AI 任务与项目范围会话
+- 支持托管 API 与本地模型（Ollama/LM Studio/llama.cpp）多种提供商
+- aiquila-hetzner 单命令部署生产环境（Traefik/CrowdSec/TLS/监控）
 
 ## 适用场景
 
-- 让 AI 助手直接读写我的 Nextcloud 文件、日历与任务
-- 在 Nextcloud 界面内对文档提问和改写文本
-- 用本地模型搭建不外发数据的私有 AI
+- 让 Claude 等 MCP 客户端直接读写我的 Nextcloud 文件、日历和任务
+- 在 Nextcloud 界面里对文档提问、摘要和改写文本
+- 用自有硬件上的本地模型处理 Nextcloud 数据，数据不出服务器
+- 在 Hetzner 云上一键部署带反向代理和防护的完整服务
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L16: **MCP Server** — A Model Context Protocol server that gives any MCP-compatible AI assistant secure access to your N
-> L10: AIquila brings AI to your self-hosted Nextcloud. Instead of keeping your files, notes, tasks and recipes locked ins
+> L24: The Nextcloud app supports these providers for chat. Each user can pick a provider and model per conversation, with
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `131ed799c25e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b941ef7bf5ab` · [字段定义](../../DATASET.md)*

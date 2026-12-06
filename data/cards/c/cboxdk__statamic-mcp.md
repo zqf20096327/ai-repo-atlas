@@ -4,7 +4,7 @@
 
 **让 AI 助手结构化操作 Statamic CMS 内容的 MCP 服务器**
 
-面向 Statamic CMS v6 的 MCP 服务器，通过 11 个领域路由器（蓝图、条目、术语、全局、表单、结构、资产、用户、系统等）以 action 路由方式向 AI 客户端暴露约 140+ 项操作，工具发现机制将 JSON schema 延迟加载以节省上下文窗口。安装后默认启用 Web MCP 端点，支持作用域 API token（21 项权限）、OAuth 2.1、速率限制与审计日志，并在 Statamic CP 内提供 Vue 3 管理面板。依赖 PHP 8.3+、Laravel 12+ 与 Statamic 6.6+，经 Composer 安装。
+基于 Laravel MCP 的 Statamic CMS v6 MCP 服务器，通过基于路由器的架构把蓝图、条目、分类、全局、结构、资产、用户、表单与系统管理等能力组织为带 -read/-write/-admin 工具分面的域路由器，供 Claude、Cursor 等客户端调用。提供作用域令牌、OAuth 2.1 + PKCE、限速、审计日志与路径遍历防护等安全机制；Web 端点默认关闭，需显式启用。依赖 PHP 8.3+、Laravel 12+ 与 Statamic 6.44+，通过 Composer 作为 Statamic 插件安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 11 个领域路由器覆盖蓝图/条目/资产/用户/系统等 CMS 操作
-- 工具按需发现，避免每次连接加载全部 schema
-- 作用域 token、OAuth 2.1、速率限制与审计日志
-- CP 内置管理面板：token 管理、调用审计、端点配置
+- 域路由器架构：read 与 write/admin 工具分面分离
+- 作用域令牌、OAuth 2.1/PKCE、限速与审计日志
+- statamic-discover 按意图发现授权工具与输入输出 schema
+- 支持第三方包通过 BaseRouter 集成注册自定义工具
 
 ## 适用场景
 
-- 用自然语言让 AI 助手创建和发布 Statamic 条目
-- 让 AI 生成蓝图字段定义的 TypeScript 类型
-- 通过 AI 客户端批量审计和校验站点内容
+- 让 AI 助手代为创建、发布与翻译 CMS 条目
+- 用自然语言查询蓝图并生成 TypeScript 类型
+- 对站点存量内容做审计、校验与交叉引用分析
+- 通过 AI 清理缓存并查看系统状态
 
 ## 场景标签
 
- · 领域:CMS/AI 工具集成
+ · 领域:开发者工具/内容管理
 
 ## 证据(README 行号)
 
 > L3: A comprehensive MCP (Model Context Protocol) server for Statamic CMS v6 that provides AI assistants with structured 
-> L53: The MCP server organizes Statamic's capabilities into domain routers with action-based routing:
-> L131: - **11 domain routers** instead of 140+ individual tools
+> L56: The MCP server organizes capabilities into domain routers. Clients see separate
+> L130: ### Router-Based Design
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0cda6d8d573c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `374149aeabe5` · [字段定义](../../DATASET.md)*

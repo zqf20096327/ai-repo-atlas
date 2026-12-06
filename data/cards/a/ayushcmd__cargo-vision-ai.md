@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/cargo-vision-ai) · 个人维护
 
-**本地优先的铁路货车视觉检测平台：车厢计数、编号OCR、缺陷检测**
+**铁路货车视频的本地视觉检测平台：识别车号与缺陷**
 
-面向铁路货运场站的自动化滚动库存检测引擎：YOLOv8 定位车厢并防重复计数，专用子检测器裁剪 11 位编号牌，EasyOCR 识别后按印度铁路 Modulo-10 校验和验证；Zero-DCE/NAFNet 做低光增强与去模糊，缺陷检测器标记门未关、弹簧断裂、轴盖故障，结果写入 SQLite 审计库并可一键生成 FPDF2 PDF 合规报告。全部推理本地运行，无需云 API。FastAPI 后端 + React 19 前端，含 Python/Node.js 依赖，从源码运行。README 声明其为辅助人工检查的技术研究原型，非认证安全系统。
+本地运行的铁路货车巡检软件：读取轨道旁摄像头视频，级联执行 YOLOv8 货车定位与计数、11 位车号模板定位与 EasyOCR 识别（含 Modulo-10 校验）、Zero-DCE/NAFNet 低照度与去模糊增强、结构缺陷检测，并将结果写入 SQLite、生成 PDF 合规报告。面向铁路场站巡检与研究者提供技术原型，README 明确声明非认证安全联锁系统，调度决策仍由认证机构负责。前后端分别为 FastAPI 与 React。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 级联流水线：亮度路由（Zero-DCE/SCI）→ 车厢检测 → 编号裁剪 → NAFNet 去模糊 → OCR → 校验和验证
-- 11 位编号解析车厢类型、所属路局、制造年份与序列号（Modulo-10 校验）
-- 结构缺陷检测（未关门、弹簧断裂、轴盖故障）关联到车厢 ID
-- SQLite 不可变审计台账与一键 PDF 合规报告，8 个模型权重随仓库提供（147.78 MB）
+- YOLOv8 级联管线：货车检测计数、车号模板定位、缺陷检测
+- EasyOCR 识别 11 位车号并做 Modulo-10 校验与字段解码
+- Zero-DCE/NAFNet/SCI 低照度增强与运动去模糊
+- 8 个模型权重随仓库提供（共 147.78 MB），含示例视频
 
 ## 适用场景
 
-- 轨道旁相机视频自动计数货车并登记编号
-- 夜间或低光环境下的车厢编号识别与增强
-- 自动标记结构缺陷并生成巡检报告供人工复核
+- 自动化轨道旁货车车号识别与清点
+- 检测破损弹簧、开盖、开舱门等结构异常并关联车号
+- 生成带截图与校验徽章的多页 PDF 检查报告
 
 ## 场景标签
 
-`目标检测` `OCR` `图像视频处理` · 领域:感知与多模态
+`目标检测` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L40: **CargoVision AI** is a specialized computer-vision inspection engine designed to automate trackside rolling stock 
-> L27: > **Local-First Architecture:** CargoVision AI executes entirely on your local workstation without external cloud s
+> L97: - **Automated Rolling Stock Detection & Counting:** Custom-trained YOLOv8 models localize wagons as they enter the 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4c1960104d83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b3434de87b1c` · [字段定义](../../DATASET.md)*

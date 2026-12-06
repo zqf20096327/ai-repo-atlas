@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
-**DeepSeek Harness 中的 React 视频创作插件工作台**
+**DeepSeek Harness 的 React 视频创作插件：生成并导出 MP4**
 
-以 DSH 插件形式提供的 Remotion 视频创作工具：将 React 工程渲染为 MP4 视频。提供 OP-DSH 虚拟导演台界面（实时监看屏、24-LED 矩阵、三轨可擦洗时间轴）、13 个官方 Remotion 技能（固定 4.0.545）、多场景模板库、素材上传排序、Studio 预览与本地高清导出。安装依赖 DSH 桌面版/网页版插件面板或命令行，宿主版本要求 >=0.2.2-rc.3；首次使用需显式准备官方渲染环境，修改工程后需重新渲染。
+面向 DeepSeek Harness 宿主的插件，将 React 工程制作为视频：内置 OP-DSH 多轨导演台界面（实时监看屏、24-LED 矩阵、可擦洗三轨时间轴）、13 个官方 Remotion 技能（固定 4.0.545）、模板库与素材排序，支持 Remotion Studio 预览与本机渲染导出高清 MP4 并保留可编辑工程备份。通过 DSH 插件面板或 `dsh plugin` 命令安装，要求宿主版本 >=0.2.2-rc.1，首次使用需显式准备官方渲染环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OP-DSH 导演台：监看屏、LED 矩阵与三轨时间轴，1 键切回表单视图
-- 内置 13 个官方 Remotion 技能与多场景模板，版本固定 4.0.545
-- Remotion Studio 预览核对动效，本地导出高清 MP4 并保留可编辑源码备份
+- OP-DSH 多轨导演台：实时监看屏、24-LED 矩阵与可擦洗三轨时间轴
+- 内置 13 个官方 Remotion 技能（固定版本 4.0.545）与多场景模板库
+- 启动官方 Remotion Studio 预览，本机渲染导出高清 MP4 并保留可编辑备份
 - 13 套明亮风格主题与 8 套中英双层字体，跨插件实时同步
 
 ## 适用场景
 
-- 在 DeepSeek Harness 中通过对话创建并导出 React 动效视频
-- 逐行编辑分镜字幕并拖动多轨时间轴实时预演
-- 上传图片/音频素材生成带背景音的视频成片
+- 在 DSH 中把 React 工程制作成视频并导出 MP4
+- 用模板批量产出标题、产品介绍或图片轮播短片
+- 通过多轨时间轴擦洗预演分镜后再渲染成片
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9288b138c5e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `1ebb5bdae763` · [字段定义](../../DATASET.md)*

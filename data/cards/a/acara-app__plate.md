@@ -2,9 +2,9 @@
 
 ⭐ 42 · PHP · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/acara-app/plate) · [官网](https://plate.acara.app) · 组织维护
 
-**可自托管的健康 AI 代理平台：问答、健康数据接入与营养指导**
+**可自托管的健康 AI 问答与营养规划平台**
 
-基于 Laravel 13 + React/Inertia 的自托管健康 AI 代理平台：以对话形式回答症状、用药、营养等健康问题，接入用户授权的血糖、睡眠、活动等个人数据作为上下文，提供 AI 营养师、AI 健康教练、AI 餐食规划、Telegram 聊天与记录、Apple Health 同步（配套 iOS 应用）及食物照片多模态分析（营养估算基于 USDA FoodData Central）。异步代理执行、WebSocket 流式输出、PostgreSQL 单一事实源。许可证为 O'Saasy，限制提供竞争性托管 SaaS；声明非医疗设备。
+基于 Laravel 13 + React/Inertia 的自托管健康 AI agent 平台：回答健康问题、接入个人健康数据（血糖、睡眠、活动、用药等）、提供 AI 营养师、AI 膳食规划、食物照片识别、Telegram 聊天记录入口及 Apple Health 同步。架构上 web 层无状态、AI 调用走队列异步执行、结果经 WebSocket 流式返回。定位既是面向个人的健康助手，也是开发者的参考实现；附带医疗免责声明，非医疗器械，iOS 伴侣应用源码未公开。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- AI 代理整合个人健康数据上下文回答健康问题
-- Telegram 自然语言健康记录（血糖/胰岛素/用药等转结构化条目）
-- 食物照片多模态分析，营养值标注参考来源或模型估算
-- Apple Health 经配套 iOS 应用加密同步至 Plate 实例
+- AI agent 支持健康问答、AI 营养师、AI 膳食规划与购物清单生成
+- Telegram bot 将自然语言（如血糖、胰岛素记录）解析为结构化条目
+- 多模态食物照片识别：识别条目、估算份量与热量/宏量营养素
+- 异步 agent 架构：队列执行模型调用，WebSocket 流式输出，状态存于 PostgreSQL
 
 ## 适用场景
 
-- 自托管一个整合我个人健康数据的 AI 健康问答助手
-- 通过 Telegram 记录血糖、饮食、用药并获取指导
-- 获得面向代谢健康与糖尿病的营养和餐食规划建议
+- 自托管个人健康问答与日常信号追踪
+- 为糖尿病等人群生成血糖感知的膳食建议与食物清单
+- 通过 iPhone 同步 Apple Health 数据并纳入 AI 上下文
+- 开发者参考如何用 Laravel 构建带安全防护的健康 agent
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Acara Plate is a self-hostable health AI agent platform for asking health questions, connecting personal health dat
-> L30: - Answer health questions in plain language about symptoms, conditions, medications, vaccines, nutrition, mental he
+> L24: For developers, Plate is a working reference: a Laravel app that shows how to build health agents, ingest device an
+> L65: Acara Plate is a Laravel 13 application with a React/Inertia frontend and a comprehensive health AI agent built on 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c95910ea69bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0c34a927ab8b` · [字段定义](../../DATASET.md)*

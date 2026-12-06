@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/prestonlogan/Qwen3.8-Flash-Next-Single-DGX-Spark-Ultrafast) · 个人维护
 
-**在单台 DGX Spark 上以 100+ tok/s 服务 Qwen3.8-Flash-Next 的部署配方**
+**单台 DGX Spark 上运行 Qwen3.8-Flash-Next 的提速部署配方**
 
-基于 dedene 的 Hibana Docker 配方改进的本地推理部署方案：在单台 NVIDIA DGX Spark（GB10）上以 Hibana 引擎的 fast 档位（3-bit 量化专家 + FP8 主干 + MTP 投机解码）运行 Qwen3.8-Flash-Next，并新增两个补丁启用图像输入与图像请求的投机解码。通过 Docker Compose 一键启动，在 8888 端口提供 OpenAI 与 Anthropic 兼容 API，支持思考模式、工具调用与流式输出。限制：fast 档位输出略有损、仅支持单卡、不支持视频、非英文文本需关闭草稿词表。
+面向 NVIDIA DGX Spark（GB10）单机部署 Qwen3.8-Flash-Next 的配方仓库：基于 dedene 的 Hibana 引擎方案，默认使用 `fast` profile（3-bit 专家 + FP8 主干），叠加蒸馏草稿头、GB10 内核与重叠补丁，README 记录 144 tok/s（prose，temperature 0）等基准数据。通过 Docker Compose 部署，在端口 8888 提供 OpenAI/Anthropic 兼容 API，支持思考、工具调用与图像输入。硬件限定为 GB10、驱动 580、CUDA 13，约 200 GB 磁盘空间。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Hibana fast 档位：3-bit 专家副本 + FP8 主干 + MTP 投机解码，英文 prose 101.3 tok/s
-- 两个自研补丁为 Flash-Next 添加图像输入（M-RoPE 多模态位置编码）与图像请求的 CUDA graphs
-- OpenAI 与 Anthropic 兼容 API，支持思考开关、工具调用与流式输出
-- Docker Compose 一键部署，环境变量可配置档位、草稿词表、并发数与上下文长度
+- 基于 Hibana 引擎 fast profile，含 MTP 投机解码与蒸馏草稿头
+- 新增图像输入支持（上游 Hibana 不加载），VISION_MAX_PIXELS 可配置
+- 提供 OpenAI/Anthropic 兼容 API（端口 8888），支持思考与工具调用
+- 多种运行模式：TUNING=v1.1 / v1.1-exact / stock，PROFILE=fast / exact / throughput
 
 ## 适用场景
 
-- 在 DGX Spark 本地部署多模态 LLM 并通过 API 给应用调用
-- 本地运行带图像输入的代理编码任务（DeepSeek Harness 场景）
-- 按吞吐或精度需求在 fast/exact 档位间切换部署
+- 在单台 DGX Spark 上本地部署 Qwen3.8-Flash-Next 推理服务
+- 通过 OpenAI/Anthropic 兼容 API 供应用调用本地模型
+- 本地运行支持图像输入与工具调用的多模态 agent 任务
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: and adds **image input** for Flash-Next, which upstream Hibana does not load. OpenAI- and Anthropic-compatible API o
-> L64: docker compose up -d --wait   # first run: ~15 min image build, 186 GB download, ~3 min kernel builds
+> L8: Hibana, Cornell's GB10 inference engine, in its `fast` profile,
+> L147: **Hardware:** DGX Spark (GB10, sm_121, aarch64), driver 580, CUDA 13, Docker with the NVIDIA Container Toolkit,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `0dac0e3473bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f5d29fc31696` · [字段定义](../../DATASET.md)*

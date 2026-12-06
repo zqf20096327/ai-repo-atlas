@@ -2,15 +2,15 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/jcommaret/kodia) · 个人维护
 
-**基于 VS Code 的 AI 代码编辑器，自带模型接入**
+**基于 VS Code 的开源 AI 代码编辑器，可接入云端或本地模型**
 
-Kodia 是构建于 VS Code 之上的 AI 代码编辑器，起始为 Void（Cursor 的开源替代）的分支。用户自行配置模型：可直接连接云端服务商，或连接本机运行的模型，不经过 Kodia 服务器。功能包括三种模式的聊天侧栏、Ctrl+K 就地编辑与 diff 确认、检查点回滚、fill-in-the-middle 补全、长时间运行的 agent 会话、MCP 工具与项目记忆等。支持从 VS Code、Cursor 或 Windsurf 导入设置与扩展。桌面端从 releases 下载安装，也可用 Node.js 24.18.0 从源码构建。
+从 Void 分叉而来、构建于 VS Code 之上的 AI 代码编辑器，提供聊天侧栏（普通/检索/Agent 三模式）、Apply 与 Ctrl+K 行内编辑（diff 确认）、检查点回退、FIM 补全、长时会话 Agent 窗口。用户自带模型：通过 API key 接入云服务商，或连接本机运行的模型，不经过 Kodia 服务器。支持 MCP 工具、附件、提交信息生成，兼容 .cursorrules/AGENTS.md 等既有规则文件，可从 VS Code/Cursor/Windsurf 导入设置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ Kodia 是构建于 VS Code 之上的 AI 代码编辑器，起始为 Void（Curso
 
 ## 能力要点
 
-- 直连用户配置的云端或本地模型，不经中间服务器
-- Chat 三模式（Normal/Gather/Agent）与检查点回滚
-- 支持 MCP 服务器、项目记忆与项目规则文件（.voidrules 等）
-- 从 VS Code、Cursor 或 Windsurf 导入设置和扩展
+- 聊天侧栏三模式：Normal/Gather/Agent，Agent 修改文件需批准
+- 云端与本地模型均可接入（Ollama/LM Studio/vLLM/MLX）
+- 兼容 .voidrules、AGENTS.md、CLAUDE.md、.cursorrules、.windsurfrules
+- 上下文超限时自动摘要旧消息以延续长线程
 
 ## 适用场景
 
-- 在编辑器内通过聊天与 agent 完成代码修改和命令执行
-- 用本地模型（Ollama/LM Studio/vLLM）做代码补全与对话
-- 从 Cursor 或 Windsurf 迁移现有设置继续开发
+- 在不经第三方服务器的前提下用自有 API key 做代码补全与对话
+- 在 Apple Silicon 上用 MLX/Ollama 本地模型辅助编码
+- 从 Cursor/Windsurf/VS Code 迁移设置与扩展继续工作
+- 让 Agent 执行跨文件的代码修改并逐个确认 diff
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`代码生成` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Kodia is an AI code editor built on VS Code. It started as a fork of Void, the open-source alternative to Cursor.
 > L7: You bring the models: Kodia talks directly to the providers you configure, or to models running on your machine, wit
-> L11: - **Chat sidebar** with three modes: **Normal** (questions), **Gather** (reads and searches your code) and **Agent*
+> L20: - **Local models**: Ollama, LM Studio and vLLM, plus MLX on Apple Silicon.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f6dbfa1a00b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bcf6293b7e6d` · [字段定义](../../DATASET.md)*

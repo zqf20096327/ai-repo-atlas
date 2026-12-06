@@ -2,9 +2,9 @@
 
 ⭐ 56 · Swift · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
 
-**原生 macOS 编码代理应用：描述改动即自动探索、编辑、运行测试**
+**给 macOS 开发者的本地编码 Agent：探索仓库、改码、跑测试直至完成**
 
-基于 SwiftUI 的原生 Mac 编码代理，用户描述改动后自动探索仓库、编辑代码、运行测试并修复问题，所有编辑以 diff 形式呈现供审查。与多数代理调用模型原生 tool-calling API 不同，其使用自定义纯文本协议（模型在回复中批量给出 JSON 动作），减少往返轮次与 token 开销，可在任意聊天模型上运行。提供 Ask/Auto-accept/Plan only/Bypass 四种权限模式、每请求检查点回退、第二模型审查 diff、失败后切换模型家族等机制。要求 macOS 15+ 与 Xcode 26+，目前无签名发行版，需从源码构建。
+Anvil 是用 SwiftUI 构建的原生 macOS 编码 Agent 应用，另附跨平台终端 CLI。用户描述改动后，Agent 读取仓库、编辑文件、运行命令与测试并修复失败项。核心机制是不依赖模型原生 tool-calling 的纯文本协议：一次回复可批量执行多个动作，读操作并行，因此可在任意 OpenAI 兼容聊天模型上运行。每次编辑以 diff 呈现待审，四种权限模式控制执行边界；测试通过才接受完成，另有一次二次审查调用。应用需从源码构建（macOS 15+、Xcode 26+），CLI 提供安装脚本。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 纯文本协议批量动作：一次回复读多文件、做多次编辑并跑测试，减少往返
-- 任意 OpenAI 兼容 API 接入，另支持 ChatGPT/Gemini 网页账号登录
-- 子会话在独立 git worktree 并行运行并支持冲突检查合并
-- 语法/LSP 检查、done 前跑测试、第二调用审查 diff
+- 自定义纯文本协议，单回复批量/并行执行动作，无需原生 tool-calling
+- 任意 OpenAI 兼容 API、ChatGPT/Gemini 网页账号均可作为模型来源
+- 每次编辑先出 diff、按请求设 checkpoint 可撤销，四种权限模式
+- 子会话在独立 git worktree 中并行，合并时做冲突检查
 
 ## 适用场景
 
-- 描述一个 bug 或功能，让代理在本地仓库自动完成修改和测试
-- 把一个特性拆成子会话在多个 worktree 并行开发后合并
-- 通过 headless CLI 在脚本和评测中运行编码代理
+- 让 Agent 修一个 failing test 并补上回归测试
+- 把功能拆成子会话在多个 worktree 里并行开发
+- 用小快模型降低编码任务的耗时与开销
+- 通过 headless CLI 把 Agent 接入脚本与评测流程
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: Anvil is a native Mac coding agent in the spirit of Claude Code and Codex, built with SwiftUI. Describe a change an
-> L7: 5x faster and 12x cheaper than opencode on the same model. 1 A native Mac app that reads, edits, runs and tests unti
+> L19: Anvil is a native Mac coding agent in the spirit of Claude Code and Codex, built with SwiftUI. Describe a change an
+> L40: - **Bring your own model.** Any OpenAI-compatible API in one JSON file, community provider plugins installed from a
+> L91: - Headless CLI mode for scripts and evals
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a7b63523db54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `66da717d291d` · [字段定义](../../DATASET.md)*

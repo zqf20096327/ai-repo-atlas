@@ -2,9 +2,9 @@
 
 ⭐ 40 · PHP · GPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/JonImmsWordpressDev/stratawp-seo) · [官网](https://stratawpseo.com) · 个人维护
 
-**WordPress 四合一 SEO 插件：AI 内容引擎+技术 SEO+AEO 引用追踪+自动化**
+**WordPress SEO 插件：AI 内容生成、技术 SEO 与 AEO 引用追踪**
 
-单个免费 WordPress 插件集成四部分：AI 内容引擎（用户自带 Anthropic/OpenAI/Google/xAI key 生成站点感知的文章与页面，含语音档案、内容评分、批量生成与 Auto-Optimize 循环）；AI 可见性与 AEO 层（4 维 AEO 评分、动态 llms.txt、15 个 AI 爬虫 robots.txt 管理、AI 引用追踪与爬取→访问→引用漏斗）；完整技术 SEO 套件（站点地图、重定向、schema @graph、10 模块审计、站内爬虫）；自动化层（月度预算上限、内容衰减看护、Topic Autopilot、白标邮件摘要）。可一键从 Yoast/Rank Math 迁移，或与之共存（检测到时自动停用 schema/meta 输出）。
+单插件形式提供四组功能：①AI 内容引擎——通过用户自有 API key 调用 Anthropic/OpenAI/Google/xAI 生成站点感知的博客与页面，含语音档案、模板、内容评分与 Auto-Optimize 审阅循环；②AEO 层——4 维 AI 可引用性评分、动态 llms.txt、15 个 AI 爬虫的 robots 管理、爬取→访问→引用漏斗分析；③技术 SEO 套件——站点地图、重定向、schema @graph、10 模块审计、站点爬虫；④自动化层——月度 AI 预算上限、内容衰减监控、基于 Search Console 的选题建议。可替代或与 Yoast/Rank Math 共存。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多 provider AI 内容生成（自带 key），模型列表每日自动发现并标注成本档位
-- AEO 评分 + 动态 llms.txt + 15 个 AI 爬虫管理 + ChatGPT/Claude/Gemini/Grok 引用追踪
-- 10 模块技术 SEO 审计与礼貌限速站内爬虫，一键自动修复
-- Autopilot Guardian 月度 AI 预算上限与成本追踪，Topic Autopilot 基于 GSC 数据提议选题
+- 多供应商 AI 内容生成（Anthropic/OpenAI/Google/xAI），模型列表从各 API 实时发现
+- AEO 评分与 AI 引用追踪：检查 ChatGPT/Claude/Gemini/Grok 是否引用站点
+- llms.txt 与 15 个已知 AI 爬虫的 robots.txt 访问管理
+- Autopilot Guardian 按月度预算上限控制 AI 支出
 
 ## 适用场景
 
-- 用自带 API key 在 WordPress 内生成 SEO 优化的文章与落地页
-- 追踪内容是否被 ChatGPT、Claude 等 AI 回答引擎引用
-- 替代或迁移 Yoast/Rank Math 做全站技术 SEO 管理
-- 设定 AI 预算上限并自动化内容更新与选题流程
+- 用自有 API key 在 WordPress 后台批量生成与优化博客内容
+- 追踪站点是否被 AI 回答引擎引用并分析 AI 来源流量
+- 一站式管理站点地图、重定向与结构化数据
+- 在预算上限内自动化内容更新流水线
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L14: **AI-powered SEO that knows your WordPress site — and knows how AI search works.** Generate site-aware blog posts, 
-> L26: StrataWP SEO is four products in one plugin:
+> L28: StrataWP SEO is four products in one plugin:
+> L32: 3. **A complete technical SEO suite** — XML sitemaps, redirect manager, breadcrumbs, a unified schema.org `@graph` 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a30ff142756e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c70de0018251` · [字段定义](../../DATASET.md)*

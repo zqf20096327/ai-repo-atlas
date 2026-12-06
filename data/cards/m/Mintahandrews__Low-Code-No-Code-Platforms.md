@@ -2,9 +2,9 @@
 
 ⭐ 39 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Mintahandrews/Low-Code-No-Code-Platforms) · [官网](https://codemintah.dev) · 个人维护
 
-**低代码/无代码平台策展清单：开源与商业工具对比**
+**面向低代码/无代码快速开发者的开源与商业平台策展清单**
 
-一个 Awesome 风格的策展清单，收录低代码与无代码平台，按开源（可视化开发、工作流自动化、数据库与后端、前端构建器、设计系统工具）与商业平台分类组织。开源部分收录 Appsmith、Tooljet、Budibase、n8n、Node-RED、Supabase、NocoDB、Strapi 等数十个项目，每个条目给出简介、关键特性与适用场景。同时包含特性对比与学习资源板块，面向为应用开发、自动化和数字化转型选型的开发者和业务用户。清单中部分收录工具带 AI 能力（如 ILLA 连接 AI agents、Webstudio AI 辅助建站、Convex AI-agent 组件），但清单本体不含 AI 功能。
+以 Awesome 清单形式组织的低代码/无代码平台汇总，先给出低代码与无代码的概念界定，再按视觉开发、工作流自动化、数据库与后端、前端构建器、设计系统工具等类别收录开源与商业工具，每条含星标数、关键特性与适用场景说明，并包含功能对比与学习资源板块。清单本身不提供软件，供选型者查阅；收录对象含 Appsmith、n8n、Supabase、GrapesJS 等项目，其中部分条目提到 AI 相关能力（如连接 AI agents、AI 辅助建站）。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按可视化开发/自动化/数据库后端/前端构建器/设计系统分类收录数十个开源平台
-- 每个条目提供简介、关键特性与 Best For 适用场景
-- 覆盖开源与商业工具，含特性对比与学习资源板块
+- 按视觉开发/自动化/数据库后端/前端/设计系统分类收录平台
+- 每条目列出星标数、关键特性与 Best For 适用场景
+- 覆盖开源与商业工具并含对比与学习资源
 
 ## 适用场景
 
-- 为内部工具或业务应用选型低代码/无代码平台
-- 对比开源与商业自动化方案（如 Zapier 替代品）
-- 按类别（后端、前端构建器、数据库 UI）浏览候选工具
+- 为内部工具项目挑选低代码平台
+- 对比工作流自动化工具（n8n、Node-RED、Windmill 等）
+- 寻找 Firebase/Airtable/Zapier 的开源替代方案
 
 ## 场景标签
 
@@ -36,9 +36,9 @@
 
 ## 证据(README 行号)
 
-> L3: # 🚀 Awesome Low-Code/No-Code Platforms
 > L14: > A comprehensive, curated list of low-code and no-code platforms that are revolutionizing how we build application
 > L63: ## 🌟 Open Source Platforms
+> L24: Low-Code/No-Code platforms are transforming software development by enabling rapid application creation with minima
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `c7b20f510e4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ddd49da02f6d` · [字段定义](../../DATASET.md)*

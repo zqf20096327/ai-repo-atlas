@@ -2,9 +2,9 @@
 
 ⭐ 40 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cavaldos/pitago) · 个人维护
 
-**pi 编码 agent 的终端 TUI 前端：聊天、会话与工具管理**
+**pi AI 编码代理的终端 TUI 前端：聊天、会话与多提供商管理**
 
-用 Go 与 Bubble Tea 构建的终端界面，作为 `pi` agent（以 `pi --mode rpc` 运行）的前端，通过 JSONL 通信。pi 后端提供多 provider 模型、工具、会话与上下文压缩，pitago 负责终端交互：命令面板（/model、/mcp、/tree、/theme 等）、快捷键、本地 shell 模式、消息复制、截图粘贴与只读附加到运行中的会话。安装提供 curl 脚本、Windows 可执行文件下载与源码构建，发布覆盖 linux/darwin/windows。
+pitago 是 pi agent 的终端用户界面（tview/tcell 构建）：pi 以 `--mode rpc` 作为后端提供多提供商接入、工具、会话与上下文压缩，pitago 通过 JSONL 与之通信，提供聊天、模型切换、会话树导航、MCP 服务器管理、本地 shell 模式、鼠标交互与文本复制等界面能力。面向在终端使用 pi 的开发者，需安装 Go 工具链或通过安装脚本获取二进制；退出时只控制自身管理的 pi 进程，外部 pi 会话不受其控制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 JSONL RPC 与 `pi --mode rpc` 后端通信
-- 内置 MCP server 管理器（添加/登录/重连/启停）
-- 本地 shell 模式：命令独立于模型运行且保留 cwd 与变量
-- 会话树、运行轨迹追踪与只读附加到运行中会话
+- 经 JSONL 与 pi RPC 后端通信，支持模型切换、会话树与上下文压缩
+- /mcp 管理界面：添加/移除 MCP 服务器、逐服务器登录与工具重连
+- 本地 shell 模式：命令不经 pi 处理，支持持久会话与进程管理
+- /quota 提供商配额面板（只读端点、90s 缓存）
 
 ## 适用场景
 
-- 在终端里以图形化界面使用 pi 编码 agent
-- 管理多个 LLM provider 登录与模型切换
-- 边跑 agent 边在本地 shell 执行命令并保留上下文
+- 在终端里以图形化界面使用 pi 编码代理聊天与执行工具
+- 管理多个 LLM 提供商的 API key 与订阅登录
+- 回看和切换会话分支、恢复历史会话
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L14: _A polished Terminal User Interface (TUI) frontend for the `pi` agent, built with Bubble Tea. `pi --mode rpc` serve
-> L67: Type `/` to open the command popup. Builtins are intercepted locally and re-implemented over
+> L14: _A polished Terminal User Interface (TUI) frontend for the `pi` agent, built with tview and tcell. `pi --mode rpc` 
+> L79: |`/mcp`|MCP server manager: add/remove servers, per-server login, tools, reconnect, exposure, enable/disable|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `65538610cac3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2b1eaf5bc16f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/SandeepAi369/SearchWala) · [官网](https://sandeepai369.github.io/SearchWala/) · 个人维护
 
-**面向个人与 AI agent 的本地元搜索：19 引擎共识检索并输出带引用答案**
+**本地运行的元搜索与网页抓取 MCP 服务器，生成带引用的答案**
 
-以单个 Rust 二进制运行的私有元搜索与网页抓取服务：并行查询 19 个搜索引擎，按独立索引共识排序结果，抓取并清洗整页内容（Markdown 表格、LaTeX、发布日期），生成带可点击引用的 AI 答案；无 LLM 时仍返回排序来源与逐字引用的简答。内置零依赖 MCP 服务器（stdio 或 /mcp），供 Claude、Cursor 等客户端调用 search_web/extract_url 等工具。聊天记录存本地 SQLite，默认仅监听 127.0.0.1，搜索无需 API key。
+用 Rust 编写的单二进制程序，聚合 19 个搜索引擎做共识排序，读取网页全文后生成带可点击引用的答案，可不接任何 LLM 运行。内置零依赖 MCP 服务器，可通过 stdio 或 Streamable HTTP 接入各类 AI 客户端与 agent。聊天记录存于本地 SQLite，默认仅监听 127.0.0.1，搜索无需 API key；提供 Fast/Auto/Deep/Study/Academic 五种模式，语音朗读依赖 edge-tts。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 19 引擎并行搜索，按独立索引共识数排序来源
-- 带引用的 AI 答案，每个 [n] 链接到模型看到的原文；无 LLM 也可运行
-- 零依赖 MCP 服务器（stdio/Streamable HTTP），提供 search_web、extract_url、search_passages 等工具与域名级过滤
-- 聊天与记忆全部存本地 SQLite，默认 127.0.0.1 且无遥测
+- 19 个搜索引擎并行检索，按独立索引共识排序
+- 内置零依赖 MCP 服务器，一条命令接入 AI 客户端
+- 不接 LLM 仍可获得排名来源与逐字快答
+- 聊天记录本地 SQLite 存储，可配置记忆轮数
 
 ## 适用场景
 
-- 为 AI agent/客户端提供多引擎共识搜索与网页提取工具
-- 本地私有化的带引用问答与深度研究报告生成
-- 学术模式下检索 OpenAlex 与 arXiv 文献综述
-- 不希望搜索历史上传给搜索引擎的日常检索
+- 为 AI agent 提供多引擎共识搜索与网页提取工具
+- 本地隐私环境下的带引用问答检索
+- 学术模式下检索 OpenAlex 与 arXiv 文献
+- 按域名过滤做聚焦式资料抓取
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: ### A private meta-search, web scraper, and MCP server — in one Rust binary
 > L5: Ask a question or connect an AI agent. SearchWala searches 19 engines at once,
+> L7: any LLM or none.
 > L39: - **Built-in MCP server (zero dependencies).** Plug SearchWala into Claude, Cursor, VS Code, Antigravity, Gemini CL
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `8b9404f1e592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6cda97873e48` · [字段定义](../../DATASET.md)*

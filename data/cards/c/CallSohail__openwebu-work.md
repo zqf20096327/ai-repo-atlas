@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CallSohail/openwebu-work) · [官网](https://openwebui.com/u/callsohail_) · 个人维护
 
-**面向 Open WebUI 的可复用扩展集合：工具、过滤器、管道、动作与事件**
+**为 Open WebUI 提供的 15 个插件扩展集合**
 
-为 Open WebUI 服务器组织的扩展合集，覆盖 Tool/Filter/Pipe/Action/Event 五类插件 API。收录 Rich Email Composer（富 UI 邮件起草）、Study Mode（苏格拉底式导学过滤器）、Quick Actions（消息级快捷动作）、Secure Dynamic Onboarding（多语言权限感知引导事件）与 RAGFlow Advanced Connector（RAGFlow 检索接入）五个扩展，各自独立语义化版本并附专属 README。扩展通过 Workspace > Tools 或 Admin Panel > Functions 导入，以 Python 在服务器端执行；仓库要求不含密钥与部署私有信息。部分扩展声明需 Open WebUI 0.11.1/0.11.3 以上版本。
+面向 Open WebUI 平台的 15 个扩展（Tools/Filters/Actions/Event functions），源自一所大学的部署。每个扩展为单个 Python 文件，粘贴进 Open WebUI 的 Tools 或 Functions 即可启用，各文件夹附 README、CHANGELOG、测试与架构图。功能覆盖答案结构化与图标渲染、生成式 UI 卡片、邮件撰写、RAGFlow 检索接入、Zimbra 邮件/日历代理、引导式学习与测验、用户自定义 Mods（沙箱内生成并试运行）等。不同扩展对 Open WebUI 版本有不同最低要求（0.11.1–0.13.4）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 Open WebUI 五类插件 API（Tool/Filter/Pipe/Action/Event）
-- 五个扩展独立语义化版本，各自带专属 README 与安装步骤
-- RAGFlow Advanced Connector 提供 RAGFlow 检索、数据集发现与文档搜索
-- 明确安全策略：凭据放 Valves/环境配置，扩展视为可信服务器端代码
+- 15 个单文件 Python 扩展，覆盖 Filter/Tool/Action/Event 四种插件位
+- Mods：用户描述功能，模型生成代码，沙箱试运行后才可用
+- Generative UI：模型输出 JSON spec，工具端校验并自渲染卡片，无 CDN 依赖
+- Chat Inspector 估算并可视化上下文窗口占用与工具调用
 
 ## 适用场景
 
-- 在 Open WebUI 中添加邮件起草、学习辅导等交互功能
-- 通过 Filter/Event 拦截请求、控制系统引导流程
-- 将 RAGFlow 检索能力接入 Open WebUI 对话
+- 在自托管 Open WebUI 中添加邮件/日历代理与检索连接器
+- 为聊天回答添加图表卡片、图标与导出面板
+- 给大学或团队的部署配置引导式用户上手流程
+- 让用户用自然语言为自己生成小型自定义功能
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`AI 助手` `RAG` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: A structured collection of reusable Open WebUI Tools and Functions.
-> L28: - **Tool**: gives a model a callable capability, such as an API or data source.
-> L30: - **Pipe**: exposes a custom model, provider, router, or full workflow.
+> L3: Fifteen extensions for Open WebUI, built for a university deployment and written so anyone can install them. Some ch
+> L143: Open the extension's README for its steps. In short: copy its `.py` file into Open WebUI (Tools under **Workspace 
+> L19: Open WebUI gives plugins four places to run, and this repository uses all of them.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ebd02b66fb49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a7fb4b0bdb61` · [字段定义](../../DATASET.md)*

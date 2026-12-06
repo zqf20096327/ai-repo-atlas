@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
 
-**基于 DSPy RLM 的递归 AI agent 工作区，用沙箱跑代码分析大文件**
+**在沙箱中运行递归语言模型处理文件与代码的工作区**
 
-由 FastAPI 后端与 React 前端组成的工作区应用：不将大文件塞入提示窗口，而是把上传的 CSV/Excel/PDF/代码存入每会话持久工作区，让 agent 编写并运行 Python 完成分析与交叉核对，通过递归子代理分解任务，并跨会话维护长期记忆。状态由 Neon Postgres 与对象存储承载，执行在 Daytona microVM 沙箱内隔离运行，支持 dspy.GEPA 离线编译与 MLflow 追踪。面向需要程序化长上下文处理的开发者与团队自部署。
+Fleet-RLM 是运行递归语言模型（RLM）的开源工作区：agent 在 Daytona 隔离沙箱中编写并执行 Python，将任务分派给子 agent 并把活动流回工作区。支持上传最大 100 MiB 的表格、CSV、Parquet、PDF 与代码文件，可生成图表、报告等可下载产物；会话可回放并续接；支持钉选/安装技能与过程记忆复用。执行基于 DSPy 的 dspy.RLM，后端 Python/uv，前端 Node/pnpm，Postgres 存储会话与记忆。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 文件存工作区+沙箱跑 Python 的程序化长上下文方案（支持至 100 MiB 上传）
-- 递归子代理（spawn_agent）与 map-reduce 式 llm_query_batched，可配置递归深度与调用预算
-- 4 层记忆体系：执行上下文/回合历史/全文检索记忆/版本化编译程序，低置信记忆需人工审核
-- @skill 渐进披露技能目录，可安装生成的 SKILL.md 跨会话复用
+- Daytona 隔离沙箱中的 Python 执行与子 agent 任务分派
+- 基于 DSPy dspy.RLM 的递归语言模型执行
+- 上传文件（CSV/Parquet/PDF 等，≤100 MiB）并生成图表与报告产物
+- 会话可回放续接，支持技能（@xlsx 等）与过程记忆复用
 
 ## 适用场景
 
-- 上传大型数据集或 PDF，让 agent 在沙箱中分析并生成可下载产物
-- 把复杂任务拆成并发子代理运行并实时查看嵌套执行轨迹
-- 跨会话积累与审核长期记忆，离线优化编译 agent 程序
+- 上传电子表格让 AI 检查缺失数据、绘制趋势并导出清洗结果
+- 需要沙箱隔离执行代码的数据与研究任务
+- 将任务拆解给子 agent 并追踪执行过程
 
 ## 场景标签
 
-`Agent 记忆` `数据分析` `多智能体` · 领域:Agent 开发
+`数据分析` `多智能体` `编码 Agent` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Fleet-RLM** is a stateless, recursive AI agent workspace powered by **DSPy 3.5 (`dspy.RLM`)**, isolated **Daytona*
-> L96: |**DSPy**|`dspy==3.5.0`|`dspy.RLM`, `dspy.Flex`, `dspy.History`, `dspy.GEPA`, `ReAnchor`, `Noul`/`Choice`|
-> L97: |**Daytona**|`daytona[otel]==2.1.0` (`.v2`)|Linux microVMs and one streamed Python worker per RLM invocation|
+> L3: Fleet-RLM is an open-source workspace for running recursive language models on files, research, and code. The agent 
+> L11: Fleet uses DSPy’s `dspy.RLM` for execution. Postgres stores sessions and memories, and private object storage keeps
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `821f87a18e1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `deb79c6bb28c` · [字段定义](../../DATASET.md)*

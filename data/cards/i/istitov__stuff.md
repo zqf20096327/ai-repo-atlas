@@ -2,45 +2,45 @@
 
 ⭐ 50 · Shell · GPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/istitov/stuff) · [官网](https://istitov.github.io/stuff/) · 个人维护
 
-**Gentoo ebuild 多领域软件仓库：AI/GPU 计算与材料科学打包**
+**面向 Gentoo 用户的 ebuild 覆盖层：打包本地 AI、科学计算等软件**
 
-一个 Gentoo Portage ebuild overlay，将难以打包的软件作为一等 Portage 公民提供：通过 emerge 安装、依赖可解析、尽量从源码构建或采用上游二进制发行版。覆盖多个领域：AMD Ryzen-AI/NPU 栈、本地 LLM 工具（llama.cpp、Ollama、llama-swap 等的 ebuild）、语音音频 ML、PyTorch/ONNX 拆分栈、ROCm 与 CUDA 补充包、生成式 AI 应用、材料科学（电子显微、SAXS/SANS、微磁学、Rietveld）、TeX Live 2025、Qt5 保留镜像与 Python 2 遗留层。主要面向 ~amd64 架构的 Gentoo 用户，需接受 testing keywords。
+一个 Gentoo Portage ebuild 覆盖层，将上游难以打包的软件以依赖可解析、可 emerge 管理的形式提供。范围包括本地 LLM 运行时与代理（llama-cpp、ollama、llama-swap、aichat 等）、AMD Ryzen-AI/NPU 与 ROCm/CUDA 栈、PyTorch/ONNX 生态、语音/生成式 AI 包，以及材料科学（HyperSpy、Mantid、XAFS）、pf-sources 内核、TeX Live、Qt5 镜像等非 AI 内容。通过 eselect repository 启用后以 emerge 同步安装，包以 ~amd64 为主并有部分 ~arm64。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AMD Ryzen-AI/NPU 驱动与 LLM 运行时（FastFlowLM、Lemonade、GAIA 等）的 ebuild
-- 本地 LLM 工具链打包：llama.cpp、Ollama、llama-swap、hollama、aichat、评测 harness
-- 拆分式 PyTorch 栈：caffe2 拥有 libtorch，pytorch 只装 Python 包不重复编译
-- 材料科学栈：HyperSpy 全家、Mantid、微磁学模拟、Rietveld 精修
+- 通过 eselect repository + emerge 接入，GitHub/GitLab/Codeberg 三镜像自动同步
+- 打包 NPU 驱动与 LLM 运行时（fastflowlm、xdna-driver、llama-cpp、ollama）及 systemd/openrc 服务文件
+- 提供 ROCm 源码构建补充包与 zluda（AMD GPU 上的 CUDA 兼容运行时）
+- 除 AI 外还覆盖材料科学分析、TeX Live 与 Qt5 LTS 镜像
 
 ## 适用场景
 
-- 在 Gentoo 上用 emerge 统一管理本地 LLM 与 GPU 计算软件，替代手动 git 构建
-- 为 AMD Ryzen AI NPU 硬件安装 NPU 优先的 LLM 运行时与驱动
-- 在 Gentoo 上安装中子/X 射线散射、电子显微等科研软件包
-- 在官方仓库移除后继续使用 Qt5 与 TeX Live 2025
+- 在 Gentoo 上以包管理器方式安装 ollama/llama.cpp 等本地 LLM 运行时
+- 为 AMD Ryzen AI NPU 或 ROCm GPU 搭建推理环境
+- 安装 HyperSpy、Mantid 等::-gentoo 缺失的科学分析软件
+- 继续使用已被 ::gentoo 移除的 Qt5 依赖包
 
 ## 场景标签
 
- · 领域:系统打包/科学软件仓库
+ · 领域:操作系统/软件打包
 
 ## 证据(README 行号)
 
 > L3: A Gentoo ebuild overlay that
+> L11: No single flagship — a curated, multi-niche overlay. The front-door slices:
 > L13: - **Local AI & GPU compute** — AMD Ryzen-AI / NPU, AMD ROCm, NVIDIA CUDA,
-> L73: Pairs with `fastflowlm` / `lemonade` above as well as `vllm` and any
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b5a7966c9161` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e719e4536cf8` · [字段定义](../../DATASET.md)*

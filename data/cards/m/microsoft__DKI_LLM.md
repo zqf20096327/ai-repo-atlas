@@ -2,9 +2,9 @@
 
 ⭐ 42 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/DKI_LLM) · 组织维护
 
-**微软 DKI 组 LLM 论文与对应代码的汇总仓库**
+**微软 DKI 组的 LLM 论文与配套代码集合仓库**
 
-微软 DKI LLM 组的论文代码合集：按 Deep Research、强化学习、代码生成、广告推荐四个方向组织，收录多篇发表于 ICML/ICLR/ACL/KDD 的论文，点击标题可定位对应开源代码。内容涵盖深度研究知识探索、LLM 奖励学习、文生图强化学习重提示、端到端微服务生成基准与用户画像生成等，MIT 许可，通过 issue 与邮件提供联系方式。
+微软 DKI（Data, Knowledge, Intelligence）组用来托管其开源 LLM 相关研究代码的索引仓库：按 Agent Harnesses、Deep Research、RL、Code Gen、Ads 等方向列出论文条目，每条附作者、发表会议（ICML/ICLR/ACL/KDD）与 arXiv 信息，标题链接跳转到对应代码；通过 News 区块同步论文录用进展，问题反馈走 GitHub issue 或邮件联系作者。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@
 
 ## 能力要点
 
-- 收录多篇 ICML/ICLR/ACL/KDD 论文及对应代码入口
-- 按 Deep Research / RL / Code Gen / Ads 四类组织
-- 微软 DKI LLM 组维护，MIT 许可
+- 按研究方向分类索引论文与对应代码链接
+- 覆盖 Agent、Deep Research、RL、代码生成、推荐广告五个方向
+- 以 News 列表同步论文录用动态（ICML/ICLR/ACL/KDD）
 
 ## 适用场景
 
-- 查找 LLM 相关论文的开源实现
-- 跟踪微软 DKI 组研究进展与代码发布
+- 查找微软 DKI 组某篇 LLM 论文的官方开源代码
+- 跟踪该组在深度研究、强化学习等方向的最新论文
+- 遇到代码 bug 时通过 issue 与作者沟通
 
 ## 场景标签
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9ab3690788f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c4750d14b6a3` · [字段定义](../../DATASET.md)*

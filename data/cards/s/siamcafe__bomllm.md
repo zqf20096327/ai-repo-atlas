@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/siamcafe/bomllm) · [官网](https://huggingface.co/bomllm/turbo-thai-config) · 个人维护
 
-**个人自托管泰语 AI 基础设施：8 机集群的配置、规则与运维文档**
+**自托管泰语 AI 基础设施的机群配置与运维文档集**
 
-作者公开的自托管 AI 集群仓库：以 Mac Mini M4 Pro 本地运行 27B MLX 模型（约 18.5 tok/s），配合 Open WebUI、LiteLLM、Ollama 组成 8 机、Tailscale 互联的机群，用于推理、代码、图像、语音与音乐生成，替代云端 LLM 账单。仓库主体是版本更新日志、锁定的生成参数配置（GOD CONFIG）、机群蓝图文档（BLUEPRINT/HOW-TO）与 57 条 IRON 安全运维规则，附 docker-compose 生产版本固定。README 未提供面向第三方的安装或部署入口。
+记录一套 8 台机器自托管 AI 推理机群的架构与运维资料：以 Mac Mini M4 Pro 等硬件运行 MLX/GGUF 量化模型，组合 Open WebUI、LiteLLM、Ollama、ComfyUI、Qdrant、Valkey 等组件，经 Tailscale 组网与 Cloudflare Tunnel 暴露服务。仓库提供 GOD CONFIG 锁定参数、BLUEPRINT 架构文档、HOW-TO 操作手册、57+ 条 IRON 运维规则，并按版本记录机群审计、事故处置与组件升级。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 8 机机群：RAM 1,200+ GB、8 GPU、Tailscale 互联、Cloudflare Tunnel 暴露
-- Mac Mini M4 Pro 48GB 运行 27B nvfp4 MLX 模型，实测 17–20 tok/s
-- GOD CONFIG 锁定生成参数（keep_alive 24h 策略）与 IRON 57+ 安全运维规则
-- docker-compose 固定生产版本：Open WebUI、LiteLLM、Qdrant
+- 8 台机器、1,200+ GB RAM、8 GPU 的 Tailscale 组网机群文档
+- GOD CONFIG v12 锁定生成参数（keep_alive 24h 策略）与 BLUEPRINT/HOW-TO 文档
+- 57+ 条 IRON 运维安全规则与事故记录（34 起）
+- 提供 BOM AI 分层模型（GGUF 格式，Ollama 标签拉取）
 
 ## 适用场景
 
-- 参考他人的本地 LLM 机群架构与运维经验
-- 自建 Open WebUI + LiteLLM + Ollama 生产栈时对照配置
-- 制定自托管集群的安全规则与事件处置流程
+- 参考如何在 Mac Mini/混合 GPU 机器上搭建本地推理栈
+- 搭建 Open WebUI + LiteLLM + Ollama 生产组合时借鉴配置
+- 自托管机群的运维规则与事故处置流程参考
 
 ## 场景标签
 
- · 领域:AI 基础设施/自托管运维
+ · 领域:AI 基础设施/自托管部署
 
 ## 证据(README 行号)
 
 > L1: # BOM LLM — Self-Hosted Thai AI Infrastructure
-> L33: ## Architecture
+> L23: It now does **inference, coding, image generation, voice synthesis, music, and live streaming** — all self-hosted.
 > L35: Full fleet architecture and policies live in BLUEPRINT.md (GOD BLUEPRINT v8.0 — full fleet survey, priority matrix,
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1429db21e74b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `0b1474b83067` · [字段定义](../../DATASET.md)*

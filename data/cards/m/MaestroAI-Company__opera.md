@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/MaestroAI-Company/opera) · [官网](https://maestroai.company/opera/) · 组织维护
 
-**隐私优先的开源 AI 助手，支持手机与桌面多端本地运行**
+**隐私优先的多端本地 AI 助手，模型跑在自有设备上**
 
-Opera 是一个隐私优先的跨平台 AI 助手应用，内置助手 Maestro，覆盖 Android、Windows、macOS 和 Linux。模型可在设备本地（Android AICore 的 Gemini Nano、LiteRT-LM 运行 Hugging Face 模型）、自建 Ollama 服务器或任意 OpenAI 兼容端点上运行，无账户要求。功能包括工具调用、MCP 服务器接入、附件读取、语音输入与朗读、屏幕文字选择与物体检测、多设备通过 Sampler Hub 配对共享模型与对话、Nextcloud/Google Drive 加密同步、隐身模式。移动/Web 端基于 Expo/React Native，桌面端基于 Tauri 2。语言支持英语和法语。
+Maestro Opera 是一款覆盖 Android、iOS、Windows、macOS、Linux 和 Web 的隐私优先 AI 助手应用，内置助手名为 Maestro。模型可运行于设备端（LiteRT-LM、Android AICore 的 Gemini Nano、Apple Foundation Models）、自有 Ollama 服务器、Ollama Cloud 或任意 OpenAI 兼容端点；通过 Sampler Hub 在自有电脑/服务器上运行模型并配对手机、平板等设备共享。功能含工具调用、MCP 支持、附件、语音听写与唤醒词、实时通话、Nextcloud/Google Drive 加密同步、隐身模式。无账户、无追踪，不选在线模型则数据不出设备。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Opera 是一个隐私优先的跨平台 AI 助手应用，内置助手 Maestro�
 
 ## 能力要点
 
-- 多模型来源：内置 AICore（Gemini Nano）、本地 LiteRT-LM 模型、Ollama、OpenAI 兼容端点
-- MCP 服务器接入，OAuth 感知，工具可在聊天中 @提及
-- Sampler Hub QR 配对实现多设备共享模型与语音
-- 屏幕捕获文字选择与 ExecuTorch 物体检测
+- 多后端模型接入：设备端 LiteRT-LM/AICore/Apple Foundation Models、Ollama、OpenAI 兼容端点、Sampler Hub
+- Sampler Hub 通过 QR 码配对，在局域网或远程共享自托管模型
+- MCP 工具接入（执行前询问）、DuckDuckGo 网页搜索等可开关工具
+- 语音：系统识别器、Whisper（Web）、Supertonic 设备端神经语音、唤醒词
 
 ## 适用场景
 
-- 在无网络环境下在手机或电脑上本地使用 AI 助手
-- 通过一个助手在手机、平板和电脑间接续对话
-- 将手机设为默认系统助手，在任意应用上唤起对话
+- 在手机和电脑上使用不经过第三方服务器的 AI 聊天助手
+- 用自有电脑/服务器上的模型供手机等配对设备调用
+- 将 Opera 设为 Android 默认助手，在任意应用上方唤起 Maestro
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Opera 是一个隐私优先的跨平台 AI 助手应用，内置助手 Maestro�
 
 ## 证据(README 行号)
 
-> L16: Opera is a privacy-first AI assistant. Run a model on the device itself, on your own Ollama server, or on any OpenA
-> L45: |Model providers|**Built-in** (Gemini Nano via Android AICore, or the browser's built-in model on web), **On-Device
+> L16: Maestro Opera is a privacy-first AI assistant. Run a model on the device itself, on your own Ollama server, on Olla
+> L47: |Model providers|**Built-in** (Gemini Nano via Android AICore, Apple Foundation Models on iOS and macOS, or the bro
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `889bd602d6ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7f0ab120915d` · [字段定义](../../DATASET.md)*

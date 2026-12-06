@@ -2,9 +2,9 @@
 
 ⭐ 49 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mozex/anthropic-php) · [官网](https://mozex.dev/docs/anthropic-php) · 个人维护
 
-**面向 PHP 开发者的 Anthropic API 社区 SDK**
+**社区维护的 PHP SDK：接入 Anthropic API 发消息流式调用工具**
 
-社区维护的 PHP SDK，接入 Anthropic API：发送消息、流式响应、工具调用、扩展思考、网页搜索、代码执行与批处理等。基于 PSR-18 HTTP 客户端构建，可与 Guzzle、Symfony HTTP Client 等配合使用；内置 ClientFake 测试客户端无需 HTTP mocking 库；参数原样透传实现向前兼容；响应为带类型的只读对象并附带速率限制元数据。需 PHP 8.2+，通过 Composer 安装，另有 Laravel 包装包。
+社区维护的 Anthropic API PHP SDK，通过 PSR-18 适配任意 HTTP 客户端（Guzzle/Symfony 等）。提供 messages、流式输出、工具调用、extended thinking、web search、code execution、批处理等接口的封装。内置 ClientFake 测试客户端，可在测试中排队假响应并断言请求而无需 HTTP mock；参数透传保证 API 新特性无需等待 SDK 发版；响应为带类型属性的不可变对象并提供限流元信息。要求 PHP 8.2+，经 Composer 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖 messages、streaming、tool use、extended thinking、web search、code execution、batches 等接口
 - 内置 ClientFake 测试客户端，无需 HTTP mocking 库即可断言请求
-- 参数原样透传 API，新功能无需等待 SDK 发版
-- 基于 PSR-18，支持 Guzzle/Symfony HTTP Client 等多种 HTTP 客户端
+- 参数透传 Anthropic API，新特性当天可用、无需等待 SDK 更新
+- 基于 PSR-18，兼容 Guzzle、Symfony HTTP Client 等任意 HTTP 客户端
+- 响应为 readonly 类型化对象并附带限流/令牌余量元信息
 
 ## 适用场景
 
-- 在 PHP 项目中调用 Claude 消息与流式输出
-- 为 PHP 应用集成工具调用与扩展思考
-- 对 API 调用编写无需 mock 服务器的单元测试
-- 批量处理消息请求并读取速率限制信息
+- 在 PHP 项目中接入 Anthropic API 发送消息与流式响应
+- 为 Claude 配置工具调用并回传执行结果
+- 在测试中用假响应验证对 Anthropic API 的请求
+- 以批处理方式处理大批量消息请求
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:LLM 基础设施/API 客户端
 
 ## 证据(README 行号)
 
 > L11: A community-maintained PHP SDK for the Anthropic API. Send messages, stream responses, call tools, use extended thi
-> L51: composer require mozex/anthropic-php
+> L44: **Any HTTP client.** Built on PSR-18, so it works with Guzzle, Symfony HTTP Client, Buzz, or whatever your project 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8c345a47cf15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1330676362c7` · [字段定义](../../DATASET.md)*

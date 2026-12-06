@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AsfandyarKhan72/PINNStudio) · [官网](https://asfandyarkhan72.github.io/PINNStudio/) · 个人维护
 
-**科研与工程用户的 PINN 图形化求解桌面应用**
+**PINN 图形化桌面平台：无需写脚本配置训练物理信息神经网络**
 
-开源桌面应用（PySide6），通过图形界面配置、训练与评估物理信息神经网络（PINN），支持 1D-3D 的常微分/偏微分方程正问题与反问题，包括耦合系统。用户无需编写问题专用 Python 脚本即可定义方程、几何、边界条件、网络结构与训练策略；底层基于 DeepXDE 与 PyTorch，可生成可独立运行的训练脚本，并提供实时训练监控、解可视化、误差分析与模型恢复。需 Python 3.11+；GPU 可选。
+开源桌面应用，通过图形界面配置、训练和评估物理信息神经网络（PINN），支持常微分与偏微分方程的正向和逆向问题，覆盖 1D 到 3D 耦合系统。用户可在界面中定义控制方程、几何域、初始/边界条件、网络结构与训练策略而无需编写 Python 脚本。基于 DeepXDE 和 PyTorch 构建，生成可独立运行的训练脚本，提供实时训练监控、解可视化、参考误差分析与模型恢复，并内置 64 个示例与参数扫描、贝叶斯搜索功能。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 图形化配置 PINN 正/反问题，覆盖 ODE 与 1D-3D PDE 耦合系统
-- 内置 64 个示例（含 DeepXDE 文档示例与论文基准模板）
-- 每个问题可导出 DeepXDE/PyTorch 独立脚本，且官方核对了导出脚本与内置求解结果的一致性
-- 参数扫描与贝叶斯搜索，多轮结果在同一图上比较
+- 正向/逆向问题：可从测量数据学习未知系数或未知场
+- 内置 64 个示例（49 个 DeepXDE 示例 + 15 个自带模板）
+- 导出 DeepXDE/PyTorch 独立脚本，89/93 配置与界面训练 bitwise 一致
+- 参数扫描支持逐一变量、全组合与贝叶斯搜索
 
 ## 适用场景
 
-- 不写 Python 脚本求解 Burgers、Navier-Stokes 等方程的正问题
-- 从实验数据反演 Lorenz 系统等模型的未知系数或未知场
-- 对网络、采样、训练策略做参数扫描并比较精度
-- 导出训练脚本供独立复现与检查
+- 不解偏微分方程编程也能求解 ODE/PDE 正问题
+- 从实验数据反演 Lorenz 系数等未知参数
+- 教学场景中演示 PINN 训练过程与误差分析
+- 批量扫描网络与训练超参并对比结果曲线
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:科学计算/机器学习
 
 ## 证据(README 行号)
 
 > L17: PINNStudio is an open-source desktop application for configuring, training, and evaluating physics-informed
 > L23: Built on DeepXDE and PyTorch, PINNStudio generates executable training scripts and provides live training
-> L110: A GPU is optional. On the test PC (RTX 4090) the GPU trained four of the five timed problems 3 to 19 times faster 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f9d4c4c761a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b5a3ffc0ecfc` · [字段定义](../../DATASET.md)*

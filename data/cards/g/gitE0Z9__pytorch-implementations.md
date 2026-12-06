@@ -2,9 +2,9 @@
 
 ⭐ 52 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/gitE0Z9/pytorch-implementations) · 个人维护 · 中文 README
 
-**用 PyTorch 复现多种深度学习模型的学习型仓库**
+**PyTorch 深度学习模型实现合集，配 notebook 与文章供学习**
 
-作者多年学习深度学习模型的 PyTorch 实现合集，按一般方法、图像分类、目标检测、语义分割、OCR、姿态检测、图像生成、风格迁移、序列数据、语言模型、图神经网络、强化学习等约 20 个领域组织为多个套件，每个模型配 notebook 与 Medium 文章。作者声明其定位是学习实现而非特定领域的 production-ready 库。通过 uv 或 pip 安装，依赖以 extras 分组（ocr/text/notebook/graph/3d/dev），提供 cpu 与 cuda 12.6 两种安装变体，安装后构建为 torchlake 包。
+作者实现历年学习的深度学习模型的 monorepo，明言目标是学习用途而非面向特定领域的 production-ready 库。按应用领域组织为 torchlake 包：图像分类、目标检测、语义分割、OCR、姿态估计、图像生成、风格迁移、序列/文本、图神经网络、强化学习等数十个包，每条附 notebook 与 medium 文章。以 uv/pip 从源码安装，区分 CPU 与 CUDA 12.6 依赖组，并用 pydantic 管理配置、pytest 做单元测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按约 20 个应用领域组织为 torchlake 套件
-- 每个模型提供 notebook 与 Medium 文章对照学习
-- uv/pip 双安装路径，extras 按领域分组依赖
-- controller 分 trainer/evaluator/predictor，config 用 pydantic 控制
+- 覆盖图像分类、检测、分割、生成、图网络等数十种模型的 PyTorch 实现
+- 每个模型配有 notebook 示例与 medium 文章链接
+- 提供 torchlake 包，统一 trainer/evaluator/predictor 的 adapter-controller 结构
+- uv 依赖分组：cpu/cu126 及 ocr/text/graph/3d 等可选组
 
 ## 适用场景
 
-- 对照论文和文章学习各深度学习模型的 PyTorch 实现
-- 以 torchlake 套件作为模型代码参考
-- 运行 notebook 复现训练、评估、预测流程
+- 对照 notebook 和文章学习某个经典模型的 PyTorch 实现
+- 复用 torchlake 中某一领域的模型结构与损失函数
+- 按领域阅读模型 config 与训练/推理代码组织方式
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: 此專案初衷是實作多年來學習的深度學習模型，並提供 notebook 跟 medium 文章學習，而非一個專注於特定領域的 production-ready 庫
-> L28: |ResNet50, ResNet-B, ResNet-C, ResNet-D|medium|``resnet``|
+> L364: `torchlake`: 由不同應用領域組成的深度學習包.
+> L383: `models`: 模型定義，`network.py`是模型區塊，`model.py`是最後組裝的模型，`loss.py`是損失函數
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0a5e49b04c89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2c231213cdb2` · [字段定义](../../DATASET.md)*

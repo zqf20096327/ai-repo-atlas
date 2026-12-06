@@ -2,9 +2,9 @@
 
 ⭐ 49 · 推送 2026-11-13 · [GitHub](https://github.com/Tangkfan/Awesome-Temporal-Video-Grounding) · 个人维护 · 中文 README
 
-**时序视频定位（TVG/VMR）论文清单，覆盖2017-2026**
+**时序视频定位（TVG/VMR）领域论文清单**
 
-按年份与监督范式组织的 Temporal Video Grounding 论文列表：收录综述、数据集（Charades-STA、TACoS、QVHighlights 等）与自 2017 年起的论文条目，传统方法部分按全监督（Proposal-based/Proposal-free/DETR-based/RL-based）、弱监督、点监督、零样本等类别划分，另设 LLM for TVG 章节（2023-2026）汇集多模态大模型相关工作。部分条目标注作者团队、[code] 链接与中文方法注释，面向视频理解方向的科研人员查阅。
+按时序视频定位（Temporal Video Grounding）研究脉络组织的论文清单，收录该任务（亦称 VMR、TSG、TALL）的综述、数据集与各年份论文，按全监督/弱监督/零样本等范式及 proposal-based、proposal-free、DETR-based 等方法类别分层。条目标注会议/期刊、年份，部分附代码与网站链接；分节覆盖 LLM 增强方法（2023 起）与传统方法（2017 起），并在条目下补充首次提出任务等背景说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按监督范式（全监督/弱监督/点监督/零样本）分类组织传统 TVG 论文
-- 独立 LLM for TVG 章节收录 2023-2026 多模态大模型论文
-- 条目含会议标签、作者团队与代码链接标注
-- 附中文方法演进注释（如首次提出 2D map、DETR 引入 VMR 等）
+- 按年份（2017-2026）与方法范式组织论文条目
+- 分 LLM for TVG 与 Traditional TVG 两大脉络
+- 收录综述与 Charades-STA、QVHighlights 等数据集信息
+- 部分条目附 code/website 链接及团队出处
 
 ## 适用场景
 
-- 查找视频时刻检索/时序定位方向的论文与代码
-- 了解 TVG 各监督范式的方法演进脉络
-- 调研 LLM 在时序视频定位中的应用工作
+- 调研时序视频定位领域的研究进展
+- 查找 TVG/VMR 论文的原始代码实现
+- 了解 LLM 引入视频定位任务的方法演进
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: List of Temporal Video Grounding (TVG) papers.
-> L10: TVG was initially introduced in 2017 as a novel task designed to localize specific moments in videos that are seman
+> L13: # Content
+> L28: # 3 LLM for TVG
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cc60ed31a361` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `851c235f772a` · [字段定义](../../DATASET.md)*

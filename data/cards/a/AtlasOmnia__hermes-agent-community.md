@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AtlasOmnia/hermes-agent-community) · [官网](https://hermesagenttools.com/) · 组织维护
 
-**Hermes Agent 社区内容的镜像知识库：教程与资源索引**
+**Hermes Agent 社区指南与资源的镜像知识库**
 
-对 r/hermesagent Reddit 社区内容做 SEO 优先镜像的参考仓库，属于 AtlasOmnia Hermes Agent 工具集的一部分。收录实践教程、社区自动化方案与定期 megathread，按指南索引组织，覆盖 Windows 安装、模型选择、技能、定时任务、Telegram/Discord/Matrix 接入等主题；另维护桌面插件、技能、皮肤三类社区扩展目录，条目带源链接但未做安全审计。面向使用 Hermes Agent 构建自动化工作流的操作者、团队与评估者，内容以 CC-BY-SA 4.0 发布。
+镜像自 r/hermesagent 子版的社区内容聚合库：收录 Hermes Agent（Nous Research 的本地优先 AI agent 框架）的教程、社区自动化方案、周期性 megathread 与扩展目录（Desktop 插件、Skills、Skins），并做元数据规范化使其保持可检索、可版本化。定位为面向使用 Hermes Agent 做终端自动化与系统集成操作者的本地优先参考。内容为社区策展、未经安全审计；仓库本身以 CC-BY-SA 4.0 发布。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 镜像 r/hermesagent 高信号内容并做元数据规范化，保持可抓取与版本化
-- 指南索引覆盖安装、模型、技能、定时任务、多平台接入等主题
-- 维护插件/技能/皮肤三类社区扩展目录（源链接策展，非安全审计）
+- 镜像 r/hermesagent 高信号内容并做元数据规范化以便搜索引擎索引
+- 维护 Desktop 插件、Skills、Skins 三类社区扩展目录（源链接、未安全审计）
+- 覆盖安装、配置、模型指南、Cron 自动化、Telegram 接入等指南索引
 
 ## 适用场景
 
-- 搜索 Hermes Agent 的安装与配置教程
-- 查找社区贡献的自动化 recipe 与扩展插件
-- 评估 Hermes Agent 时查阅社区构建案例
+- 查找 Hermes Agent 的安装与配置模式
+- 浏览社区自动化配方与扩展插件
+- 避免 Reddit 帖子沉没后丢失的持久化文档入口
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Hermes Agent Community Resources is an SEO-first mirror of the highest-signal r/hermesagent content for people searc
-> L26: **What is Hermes Agent?** Hermes Agent is an open-source, local-first AI agent framework by Nous Research. It conne
+> L34: ## Community Extension Directories
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `68c5c535134f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7bfbb7cdba77` · [字段定义](../../DATASET.md)*

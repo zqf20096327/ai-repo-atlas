@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/Kenshiro-28/MAGI) · 个人维护
 
-**本地开源 LLM 驱动的自主 AI 助手，含工具链与长期记忆**
+**本地运行的个人自主 AI agent 对话系统**
 
-MAGI 是基于开源大模型（GGUF，经 llama-cpp-python 运行）的对话式 AI 系统，面向消费级硬件本地部署。功能包括可定制的 Core Protocol 推理框架、模块化工具链（Python 代码执行、网页浏览、SDXL 图像生成）、基于嵌入检索的长期记忆 Codex，以及 Telegram 远程操作。提供 Normal/Mission/NERV（多 agent）/MAGI 全自主四种模式，空闲时可自主决定是否继续任务。推荐在 Debian stable 上运行，其他系统用 Docker。上下文窗口默认最小 131072 tokens，推荐模型为 30.2GB 的 Q8_0 量化版本。
+基于开源大语言模型的 AI 系统，通过对话界面运行，目标是在消费级硬件上高效运行。关键机制：可定制的 Core Protocol 推理框架、模块化工具链插件（Python 代码执行、网页浏览、SDXL 图像生成）、基于嵌入检索的长期记忆 Codex、Telegram 远程遥控。提供四种 AI 模式：Normal 对话、Mission、NERV 多 agent 协作与 MAGI 全自主执行。模型端使用 llama-cpp-python 加载 GGUF 模型，要求 ChatML 格式且模型输出 <think> 扩展推理。非严格沙箱的代码执行存在安全注意事项。
 
 ## 筛选速览
 
@@ -14,31 +14,33 @@ MAGI 是基于开源大模型（GGUF，经 llama-cpp-python 运行）的对话�
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种 AI 模式，含 NERV 多 agent 协作与 MAGI 全自主模式
-- 长期记忆 Codex：跨会话嵌入检索保存代码片段与研究结论
-- 工具链插件：Python 代码执行（隔离虚拟环境、最多 10 轮审查）、网页浏览、SDXL 图像生成
-- 空闲时后台思考循环自主决定继续任务或保持沉默
+- 模块化插件工具链：代码执行、网页浏览、图像生成
+- 长期记忆 Codex 基于嵌入检索，跨会话保存与复用知识
+- NERV 多 agent 模式与 MAGI 全自主模式
+- llama-cpp-python 加载任意 ChatML 格式 GGUF 模型
 
 ## 适用场景
 
-- 在本地消费级硬件上运行可自主执行任务的 AI 助手
-- 通过 Telegram 远程操作获得移动端 AI 支持
-- 需要长期记忆与多步代码执行的研究或自动化任务
+- 在本地消费级硬件上运行带长期记忆的 AI 助手
+- 通过 Telegram 远程遥控个人 AI 系统
+- 给 AI 派发任务让其全自主执行
+- 配置多个 AI agent 协作完成目标
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `AI 助手` · 领域:Agent 开发
+`聊天机器人` `AI 助手` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **MAGI (マギ)** is an advanced AI system powered by open-source large language models. It operates through a conversa
 > L13: Key features include a customizable Core Protocol for enhanced reasoning, a modular Toolchain for dynamic tool chai
+> L121: This is a fully autonomous mode.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `2fc1911d2df1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2d64393a62ce` · [字段定义](../../DATASET.md)*

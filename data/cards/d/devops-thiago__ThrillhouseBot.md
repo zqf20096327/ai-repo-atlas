@@ -2,9 +2,9 @@
 
 ⭐ 40 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
-**自托管的 AI 代码审查 GitHub App：审 PR diff 并给内联建议**
+**自托管 GitHub App：用 LLM 审查 PR 并贴出内联建议**
 
-基于 Quarkus 构建的 GitHub App，以 GraalVM 原生二进制分发，可 Docker Compose 自托管。它把 PR diff 分批发送到任意 OpenAI 兼容聊天 API（默认 DeepSeek，本地可配 Ollama），审查正确性、安全、回归与代码质量，按 critical/high/medium/low 分级，输出可一键应用的行内建议、每 PR 一条汇总评论、二次核验与跟进审查。另提供 20 余条评论命令（/review、/improve、/generate-tests 等）、仓库记忆学习、泄露凭据与 IaC 风险的确定性扫描、WebSocket 实时仪表盘与 OpenTelemetry/Prometheus 指标。运行需创建 GitHub App、PostgreSQL 与 AI 提供商 API key。
+以 Quarkus 构建并分发为 GraalVM 原生二进制的 GitHub App，读取 PR diff 送入 OpenAI 兼容 chat API（含 Ollama 本地模型）做代码审查，按 critical/high/medium/low 标注发现并贴内联可应用建议。机制包括大批量 diff 分批并行评审、二次校验发现与 diff 的一致性、跟进评审追踪历史发现状态、每 PR 一条就地更新的总结评论，以及 /review、/summary、/improve、/generate-tests、/fix 等评论命令。提供 Next.js 实时仪表盘与 OpenTelemetry/Prometheus 指标。命令消耗操作者的 AI 预算，除 /help 外需写权限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- diff 按 token 预算分批并行审查，二次核验发现与修复建议
-- 行内建议可一键应用；/improve、/generate-tests、/add-docs 等评论命令
-- 无需模型调用的泄露凭据与 Terraform/K8s/CloudFormation 风险确定性扫描
-- WebSocket 实时仪表盘、成本/token 统计与 OpenTelemetry/Prometheus 可观测性
+- diff 分批并行评审与 token 预算控制，超限文件被列出
+- 二次校验 pass 对照 diff 检查发现、建议修复与描述矛盾
+- /fix 可自动开修复 PR（opt-in）；学习记忆 /remember、/forget
+- OpenTelemetry 追踪、成本计数与 Prometheus /metrics 暴露
 
 ## 适用场景
 
-- 在自托管环境中让 AI 自动审查团队 PR 并给出行内修复建议
-- 通过 /improve、/generate-tests 等命令按需生成改进与测试
-- 追踪审查成本、token 消耗与历史发现的处理状态
+- 给自托管仓库接入自动化 AI 代码审查
+- 用本地 Ollama 模型在离线环境审查 PR
+- 让机器人在 PR 中生成 changelog、doc comments 与单测建议
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L15: ThrillhouseBot is a GitHub App that reviews pull requests. It is built with
 > L17: OpenAI-compatible chat API, including local models served by Ollama. The model
+> L33: - Reviews diffs for correctness, security, regressions, stale comments and code quality, and tags every finding `cr
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d9e049996e0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `91acbe82920b` · [字段定义](../../DATASET.md)*

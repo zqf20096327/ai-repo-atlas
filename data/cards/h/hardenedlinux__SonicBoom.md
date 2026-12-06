@@ -1,10 +1,10 @@
 # hardenedlinux/SonicBoom
 
-⭐ 41 · C++ · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护 · 中文 README
+⭐ 41 · C++ · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
 
-**C++/CUDA 原生张量运行时，面向消费级 GPU 的本地 LLM 推理**
+**无 Python 的本地 LLM 张量运行时与 OpenAI 兼容推理服务器**
 
-用 C++/CUDA 从零编写的张量框架与 LLM 推理运行时，无 Python 依赖，通过稳定 C ABI 暴露为单个 libsonicboom.so，GNU Guile 为一等语言。内部含图规划器与 MLIR 编译层（可生成 GPU kernel），每个 decode 步骤以单次 CUDA Graph replay 执行，KV cache 常驻显存，前缀缓存复用与全量重算逐 token 一致。读取 GGUF 模型，v0.0.3 仅在 sm_86（RTX 30 系）上构建并验证了 Gemma 4 E4B-it 与 Qwen2.5-0.5B 两个模型。需从源码编译，依赖 CUDA toolkit、Guile 3.0 与构建期工具 SonicCross；LLVM/MLIR 为必需。GPL-3.0-or-later。
+以 C++/CUDA 从零实现、经稳定 C ABI 暴露、以 GNU Guile 为一等语言的张量运行时与编译栈，读取 GGUF 模型执行文本生成、投机解码与图像生成，并通过 GNU Artanis 提供 OpenAI 兼容的 HTTP 服务。面向需要在本地 NVIDIA GPU 上运行和基准测试 LLM 的开发者。支持种子化可复现输出、预热表跨机迁移、路由专家模型权重从主机内存流式加载。构建要求 Linux x86-64、CUDA 与特定工具链，无 pip/docker 安装路径。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 无 Python 的 C ABI 单库设计，Guile 为一等绑定语言
-- MLIR 编译层生成 GPU kernel（融合算子、attention、bf16 GEMM）
-- decode 步骤单次 CUDA Graph replay，KV cache 常驻设备，前缀复用逐 token 精确
-- 支持按 GPU 运行时自动调优与无损投机解码（默认关闭）
+- 投机解码开启与否输出位级一致，支持种子化采样与回复指纹复现
+- 8 GB 卡上流式运行 35B 参数路由专家模型（专家驻留主机内存 DMA）
+- OpenAI 兼容服务器（GNU Artanis），自动共享前缀复用，无 API key 校验
+- 从 Guile/C 调用，或经 libsonicboom.so 与 Boom IR 编译器
 
 ## 适用场景
 
-- 在消费级 NVIDIA GPU 上本地运行 GGUF 量化 LLM 推理
-- 需要可审计、无 Python 依赖链的可链接推理运行时
-- 用 Scheme 编写并编译张量计算图（通用张量框架用途）
+- 在本地 NVIDIA GPU 上跑 GGUF 模型做推理和代码编辑
+- 需要位级可复现的 LLM 输出与基准对比
+- 为使用 OpenAI API 的写作工具提供本地后端
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: SonicBoom is an AI framework written from the ground up in C++ and CUDA,
-> L59: **More than an LLM runner.** SonicBoom is a general tensor framework: a
-> L62: defined in the C++ core and served from any language. LLM inference is the first
+> L3: **A native tensor runtime. No Python. One `.so`.**
+> L14: SonicBoom is written from the ground up in C++ and CUDA, exposed through a
+> L156: ### Serve an OpenAI-compatible API
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `5b4ace03127b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a02946c0b51d` · [字段定义](../../DATASET.md)*

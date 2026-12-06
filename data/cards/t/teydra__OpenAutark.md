@@ -1,16 +1,16 @@
 # teydra/OpenAutark
 
-⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/teydra/OpenAutark) · [官网](https://openautark.com) · 个人维护
+⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/teydra/OpenAutark) · [官网](https://openautark.com) · 组织维护
 
-**在个人电脑上运行 AI 团队的开源桌面应用：管理者分派任务给专家 agent**
+**在个人电脑上运行 AI 代理团队的桌面应用**
 
-Electron 桌面应用，本地运行一个由管理者与专家 agent 组成的团队：用户给管理者一个目标，其规划、分派任务并回报。agent 通过已有的 Claude Code/Codex 订阅、API key 或本地模型服务运行。安全上分 Trust AI 与 Secure 两种模式，后者在运行时层关闭文件、shell、web、花钱等能力。提供 Windows/macOS/Linux 安装包与 Android 客户端（iOS 经 PC 提供的 web app 接入），含设备互联的 meeting server 可自托管。源码以 Apache-2.0 发布。
+Electron 桌面应用（含 Android 瘦客户端）：由一个 manager 代理规划目标、雇用 specialist 代理、分发任务并回传结果，附代理聊天、任务与日历视图、内嵌浏览器。模型接入走用户已有的 Claude Code/Codex 订阅、API key 或本地模型服务。安全上分 Trust AI 与 Secure 两种模式，能力关闭在运行时层而非提示词层；支持 Windows/macOS/Linux 安装包与 Android APK，iPhone 经 PC 提供的 web app 接入。Secure mode 声明尚未经外部审计。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@ Electron 桌面应用，本地运行一个由管理者与专家 agent 组成的�
 
 ## 能力要点
 
-- 管理者规划并委派任务给专家 agent，含技能共享库
-- Secure mode 在运行时层（非提示词）关闭文件/shell/web/支付等能力
-- 支持 Claude Code、Codex 计划、API key 与本地模型服务接入
-- 提供 Windows/macOS/Linux 安装包与 Android 客户端及自托管 meeting server
+- manager 雇用并调度 specialist 代理的多代理架构
+- Trust AI / Secure 双模式，能力开关由运行时强制执行
+- 支持 Claude Code/Codex 订阅、API key 与本地模型服务接入
+- 跨设备：Android 客户端、自托管 meeting server、SHA-256 校验与签名发布
 
 ## 适用场景
 
-- 在本地 PC 上运行多 agent 团队完成目标
-- 复用已有的 Claude Code/Codex 订阅或本地模型跑 agent
-- 需要按能力开关控制 agent 权限的场景
-- 跨设备（手机/多台 PC）接入同一 agent 团队
+- 给 manager 一个目标，让代理团队自动拆解执行并汇报
+- 在本地 PC 上用已有模型订阅跑多代理任务
+- 通过手机远程查看和接入 PC 上的代理团队
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Electron 桌面应用，本地运行一个由管理者与专家 agent 组成的�
 ## 证据(README 行号)
 
 > L3: **Open-source desktop app that runs a team of AI agents on your own PC: a manager agent hires specialists, hands out
+> L13: **Autark** is a desktop app that runs a small AI company for you: a personal manager as your right hand, teams of a
 > L15: work through the AI plans you already have (Claude Code, Codex and others), API keys or local model servers. Everyt
-> L178: Autark adds no sandbox of its own (in Secure mode, Codex runs in its write sandbox). Secure mode closes capabiliti
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `a619f52a81cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `cf9204e39f1f` · [字段定义](../../DATASET.md)*

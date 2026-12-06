@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/volcengine/volcengine-agent-toolkit) · 组织维护 · 中文 README
 
-**给 AI coding agent 安装火山引擎云资源管理 skill 的市场**
+**给 AI coding agent 用的火山引擎云资源管理技能市场**
 
-火山引擎团队维护的 skill marketplace，面向 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等 AI coding agent。默认只安装核心插件（账单、ve CLI、排障、文档检索、skill 发现、反馈），其他 skill 按火山引擎产品域（方舟、存储、数据库、容器等）拆分为可选插件，由 volcengine-find-skills 按 catalog 按需精确安装。内置远程 MCP 服务提供 API 检索调用与沙箱脚本，支持 tiny/read/confirm/full 四档调用策略，调用需注入调用方标识环境变量。安装脚本支持 GitHub 与 CDN 双下载源，MIT 许可。
+火山引擎团队维护的 skill marketplace，面向 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等 AI coding agent。默认安装 volcengine-core 核心插件（账单管理、ve CLI、故障诊断、文档检索、find-skills、反馈），其余按产品域拆为可选插件（方舟、存储、数据库、容器、安全、网络等），由 volcengine-find-skills 统一发现并按需安装单个 skill。内置远程 MCP 服务，支持 tiny/read/confirm/full 四种调用模式；Agent 调用 ve 时须注入调用方标识环境变量，依赖 ve CLI ≥ 1.1.11。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 核心插件默认安装，产品域 skill 由 finder 按 catalog 按需安装并校验
-- 内置远程 MCP 服务，提供 API 调用、沙箱脚本与文档检索工具，带四档调用策略
-- 安装脚本自动探测 GitHub，不通时走 CDN 并校验 SHA-256
-- 支持 9 类宿主（Claude Code/Codex/Gemini CLI/Cursor/豆包工作模式等）
+- 核心插件默认安装，产品域 skill 由 finder 按 catalog 按需精确安装
+- 内置远程 MCP（Streamable HTTP + OAuth），提供 API 检索/调用、沙箱脚本与文档检索工具
+- tiny/read/confirm/full 四种模式控制 API 调用策略，confirm 模式下危险操作需用户确认
+- 安装脚本支持 GitHub 与火山引擎 CDN 双通道，校验 SHA-256
 
 ## 适用场景
 
-- 让 AI coding agent 直接管理火山引擎的账单、存储、日志和数据库资源
-- 在 Agent 对话中检索火山引擎官方文档与 API 规格并调用接口
-- 把本地目录或 Git 仓库部署到火山引擎并排障
+- 在 Claude Code/Codex 等对话中直接查询账单、诊断云资源故障
+- 让 Agent 检索火山引擎官方文档并调用 OpenAPI
+- 按需为 Agent 安装对象存储、日志服务、方舟等产品域技能
+- 通过 veFaaS/Terraform skill 部署本地项目到火山引擎
 
 ## 场景标签
 
- · 领域:云计算/Agent 工具链
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: 火山引擎团队维护的 skill marketplace，面向 Claude Code / Codex / OpenCode / Cursor / Gemini CLI
-> L10: 等 AI coding agent。仓库默认只安装核心插件；其他技能按火山引擎产品域拆分为可选插件，由
-> L11: `volcengine-find-skills` 统一发现和安装。
+> L5: 火山引擎团队维护的 skill marketplace，面向 Claude Code / Codex / OpenCode / Cursor / Gemini CLI
+> L25: |`volcengine-core`|核心|`volcengine-billing-and-cost-management`、`volcengine-cli`、`volcengine-troubleshooting`、`volce
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `63ed09e8c21c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `df484fb6522f` · [字段定义](../../DATASET.md)*

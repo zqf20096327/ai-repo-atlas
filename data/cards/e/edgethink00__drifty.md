@@ -1,10 +1,10 @@
 # edgethink00/drifty
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/edgethink00/drifty) · [官网](https://drifty.so) · 个人维护
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/edgethink00/drifty) · [官网](https://drifty.so) · 组织维护
 
-**macOS/Windows 的 AI 自动时间追踪应用，免手动计时**
+**Mac/Windows 用户的自动时间追踪桌面应用，AI 命名工作块**
 
-Drifty 自动记录前台应用、窗口和受支持的浏览器标签页，由 AI 将每段时间分类为专注、分心或中性，用户无需手动启动计时或打标签。分类依据屏幕内容而非仅应用名；项目可按一句描述自动归类。AI 连接支持本地模型、自托管端点、自有 API key、Codex CLI、Claude Code 或 Drifty Cloud。数据默认保存在本地，官方版需登录 Drifty 账户，源码构建可完全离线运行。Cloud 服务器与 iPhone 应用不在本仓库内。
+Drifty 记录用户的 Apps 与浏览器标签，AI 为每段时间块命名并标记为专注/分心/中性；项目计时只需描述一次项目即可自动填充，分心时 Companion 卡片提供提醒选项。AI 运行方式包括本地 AI、自定义端点、Claude Code、Codex CLI、自带 OpenAI/Anthropic/OpenRouter 密钥或 Drifty Cloud。数据本地存储，仅在分类/同步等功能触发时外发最小化字段。桌面端为 Tauri 2 应用，仓库不含云服务与 iPhone 端。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Drifty 自动记录前台应用、窗口和受支持的浏览器标签页，由 
 
 ## 能力要点
 
-- 自动记录应用、窗口与浏览器标签并按屏幕内容分类专注/分心
-- 支持本地模型、自托管端点、OpenAI/Anthropic/OpenRouter key 等多种 AI 连接
-- 聊天问答与供 Claude Code 等读取记录的只读 skill/connector
-- 本地优先：源码构建无需账户即可完整运行
+- 自动记录 Apps 与标签，AI 命名工作块并标注 focus/drift
+- 多种 AI 运行方式：本地 AI、自定义端点、自带密钥或 Drifty Cloud
+- MCP/Agent skill 支持 Claude Code 等 agent 读取追踪记录
+- 本地优先：无登录时追踪、本地历史与自有 AI 连接均可使用
 
 ## 适用场景
 
-- 不想手动计时、想自动生成分心/专注时间线
-- 用一个描述让 AI 自动把相关工作归入项目
-- 通过聊天查询自己一天的时间记录
-- 在本地保存活动历史、按需选择 AI 端点
+- 不想手动记账地统计各项目花费的时间
+- 追踪专注/分心并在分心时获得提醒
+- 用 Claude Code 等 agent 查询自己的时间记录
+- 隐私敏感场景下将活动历史保留在本机
 
 ## 场景标签
 
- · 领域:生产力/时间追踪
+ · 领域:效率工具/个人数据
 
 ## 证据(README 行号)
 
-> L8: in front of you, and AI sorts each stretch into focus, drift or neutral. You
-> L19: - **Bring your own AI.** A local model Drifty downloads for you, a self-hosted
-> L33: Your activity history stays on your computer unless you use a feature that
+> L3: AI time tracker for Mac and Windows.
+> L10: Drifty records your apps and tabs. AI names each block of work and marks it focus or drift.
+> L75: Without Supabase settings a source build runs signed out: tracking, local
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `62f1d9b7e246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `37fd7a8d875e` · [字段定义](../../DATASET.md)*

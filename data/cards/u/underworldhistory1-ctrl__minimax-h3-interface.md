@@ -1,10 +1,10 @@
 # underworldhistory1-ctrl/minimax-h3-interface
 
-⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/underworldhistory1-ctrl/minimax-h3-interface) · [官网](https://underworldhistory1-ctrl.github.io/minimax-h3-interface/) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/underworldhistory1-ctrl/minimax-h3-interface) · [官网](https://underworldhistory1-ctrl.github.io/minimax-h3-interface/) · 个人维护
 
-**自托管 MiniMax H3 视频生成与 Qwen 图像创作的浏览器工作台**
+**自托管 ComfyUI 工作台：生成 MiniMax H3 带音频视频与 Qwen 图像**
 
-基于 ComfyUI 构建的本地创作界面：在自有 NVIDIA 机器或 GPU 服务器上运行，提供 MiniMax H3 文生视频（含原生音频）、图像动画化、参考图/视频/音频引导生成、分镜引导，以及 Qwen Image 2.1 的图像创建与编辑（最多十个参考图、LoRA）。用户在 Studio 中做选择，系统编译为连接的 ComfyUI 图，含能力检查与冲突拒绝；支持项目/场景/复用管理、布局自定义与更新校验。权重不随附，需自行下载；模型需要较大磁盘、内存与 VRAM。
+基于 ComfyUI 的自托管浏览器工作台，运行于 Windows/Linux NVIDIA GPU 机器或服务器。支持文生视频（含原生音频）、图生视频、参考视频、视频延长与精修，以及 Qwen Image 2.1 的文生图与图像编辑（最多十个参考图）。从用户选择构建 ComfyUI 图并预检缺失能力与不兼容组合；Pika Flex Turbo 以本地 LoRA 提供 2/4/8 步加速档位；附带 MCP 桥（预览）供助手客户端检查与准备生成任务。源码克隆加启动器脚本安装，模型权重需较大存储、内存与显存。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- FL2VA/Ref2VA 视频生成，原生音频输出
-- 参考限制：12 文件、9 图、3 视频 15 秒、3 音频 15 秒
-- 选择项自动编译为 ComfyUI 图，含能力检查与不兼容阻断
-- Qwen Image 2.1 图像创建/编辑，支持角色、任务工作流与图像 LoRA
+- 文本/图像/参考到视频生成，MiniMax H3 原生音频
+- Pika Flex Turbo 以本地 LoRA 提供 8-step HD 等 4 个加速档位
+- Qwen Image 2.1 文生图与图像编辑，支持至多十个参考图
+- MCP 桥提供 h3_get_status 等 9 个工具检查与提交生成任务
 
 ## 适用场景
 
-- 在本机 GPU 上生成带原生音频的视频
-- 用分镜与角色参考控制镜头产出
-- 在同一工作台内制作配套图像并作为参考复用
+- 自建 GPU 服务器上生成带音频的视频短片
+- 用参考图与角色组做一致性视频与故事板
+- 通过 MCP 客户端远程检查和准备生成任务
 
 ## 场景标签
 
-`视频生成` `图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **MiniMax H3 video with native audio. Qwen Image 2.1 creation and editing. One browser workspace on your own NVIDIA 
-> L27: Start directly in Production, write a prompt, attach inputs and generate. **Save scene** or **Generate** creates a 
-> L33: |Text to video|Original FL2VA generation with native audio|
+> L3: **A self-hosted ComfyUI studio for MiniMax H3 video with native audio, Pika Flex Turbo acceleration, and Qwen Image 
+> L37: |**Text to video**|MiniMax H3 video and native audio from a prompt|
+> L41: |**Qwen Image 2.1**|Text-to-image and image editing with up to ten references, per-image instructions and reusable 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2eba5e698aa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5cd140dbaf42` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zainsharief/torchvulkan) · 个人维护
 
-**为 PyTorch 注册跨平台 Vulkan GPU 后端的扩展库**
+**为 PyTorch 注册 Vulkan 设备：任意 GPU 上无 CUDA 训练推理**
 
-Python 包，import 后在 PyTorch 中注册 'vulkan' 设备，把张量操作以 Vulkan compute shader 形式在 GPU 上运行，覆盖 Linux/macOS/Windows 上 AMD、Intel、NVIDIA 及 Apple（经 MoltenVK）的 GPU。未原生实现的算子默认回退 CPU，可用 TORCHVULKAN_STRICT 转为报错。自带 MLP/小语言模型/ResNet 端到端训练示例与基准脚本。项目自述为实验性早期阶段，1.0 前可能有破坏性变更；macOS wheel 内置 MoltenVK，其他平台需 Vulkan 1.3+ 驱动。
+torchvulkan 是 PyTorch 的后端扩展，向 PyTorch 注册原生 'vulkan' 设备，使模型可在任何 Vulkan 1.3 GPU（AMD、Intel Arc、NVIDIA、Apple Silicon）上训练和运行，无需安装 CUDA、ROCm 或厂商工具包。用法与 cuda 设备一致：.to("vulkan")、"vulkan:1" 选卡、torch.autocast 混合精度。提供 Linux/Windows/macOS 轮子，macOS 捆绑修改版 MoltenVK；含自动调优、管线缓存与 VRAM 预算控制。限制：不支持 torch.distributed，Inductor 不可用。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@ Python 包，import 后在 PyTorch 中注册 'vulkan' 设备，把张量操作�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 注册 vulkan 设备，像使用普通 PyTorch 设备一样训练模型
-- 单一厂商中立后端覆盖 AMD/Intel/NVIDIA/Apple GPU 与三大桌面系统
-- 未覆盖算子自动 CPU 回退，模型在部分覆盖下仍可运行
-- 提供 pipeline 缓存、Khronos 验证层等环境变量控制
+- 注册 'vulkan' 设备，API 与 torch.cuda 镜像
+- 支持 AMD/Intel Arc/NVIDIA/Apple Silicon 的 Vulkan 1.3 GPU，无需 CUDA/ROCm
+- 含逐操作自动调优与管线/调优缓存机制
+- macOS 捆绑修改版 MoltenVK
 
 ## 适用场景
 
-- 在没有 CUDA 的 GPU（AMD/Intel/Apple）上运行 PyTorch 训练
-- 用一套代码跨 Linux/macOS/Windows 的多厂商 GPU 后端
-- 验证工作流在特定 GPU 上的算子覆盖情况（STRICT 模式）
+- 在没有 CUDA/ROCm 工具链的机器上训练 PyTorch 模型
+- 在 Apple Silicon 或 Intel Arc 上跑训练与推理
+- 多品牌 GPU 环境下统一用一套 PyTorch 后端
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L10: `torchvulkan` registers a `vulkan` device with PyTorch and runs tensor operations as Vulkan compute shaders. Vulkan
-> L144: 1. Importing the package registers a PyTorch `PrivateUse1` backend and renames it to `vulkan`.
+> L10: **torchvulkan** registers a native 'vulkan' device with PyTorch. It lets you train and run models on any Vulkan 1.3
+> L61: `torchvulkan` mirrors `torch.cuda` and is also available as `torch.vulkan`:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `c9fae3a32f02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3495e37b31fc` · [字段定义](../../DATASET.md)*

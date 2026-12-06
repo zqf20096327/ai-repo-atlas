@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/yehudaaadev/RustMatte) · 个人维护
 
-**本地离线的 AI 图片背景移除桌面应用与 CLI**
+**本地离线运行的 AI 图片背景移除桌面应用与 CLI**
 
-基于 Rust 内核与 ONNX Runtime 的背景移除工具，含 Tauri 2 + Svelte 5 桌面应用（Windows 为主）与单文件 CLI。模型权重需一次确认下载或从本地 .onnx 导入（SHA-256 校验），此后 100% 离线运行，无遥测与上传。发布 v1.0.0 提供 Fast（U-2-Netp）与 Balanced（BiRefNet Lite 512）两档模型，含批量处理、退出码规范、SHA256 校验指引；main 分支的 v1.1.0 未发布，DirectML/CoreML 等功能标为未验证。
+以 Rust 为核心、基于 ONNX Runtime 的本地背景移除工具，提供 Tauri 2 + Svelte 5 桌面应用与单一 CLI 二进制。模型权重不随安装器捆绑，首次使用经用户确认后从 GitHub Releases（Hugging Face 兜底）下载并以 SHA-256 校验，也可导入本地 .onnx 文件；之后完全离线运行，可选开启不联网模式。提供 Fast（U-2-Netp）与 Balanced（BiRefNet Lite 512）两个模型档位，支持 CPU，DirectML/CoreML GPU 执行提供者在默认关闭的 gpu feature 之后。GPL-3.0-or-later，macOS/Linux 构建为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型下载后 100% 本地离线运行，支持本地 .onnx 导入
-- 桌面 GUI：缩略图队列、Before/After 对比滑块、批量导出 PNG
-- CLI 提供批量模式与退出码（0/1/2）区分成功/失败/部分失败
-- 提供与 rembg、remove.bg 等工具的对比表与实测 CPU 基准数据
+- 模型下载确认或本地 .onnx 导入后 100% 离线运行，零遥测、不上传图片
+- 两个模型档位：Fast（U-2-Netp, 4.36 MB）与 Balanced（BiRefNet Lite 512, 183 MB）
+- 桌面应用含抠图队列、前后对比滑块、PNG 导出；另有 CLI 与批量模式退出码
+- 支持 Apple HEIC/HEIF 解码与相机 RAW 内嵌 JPEG 预览提取
 
 ## 适用场景
 
-- 在无网络环境下批量给图片抠图
-- 处理含隐私内容的照片且不上传云端
-- 在脚本/流水线中用 CLI 做背景移除并按退出码处理
+- 在不上传照片的前提下本地批量去除图片背景
+- 受限网络或隐私要求环境下做离线图像处理
+- 用 CLI 脚本化批量抠图工作流
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: Offline, privacy-first AI background remover for desktop and CLI, built with a Rust core and ONNX Runtime.
-> L17: RustMatte removes image backgrounds locally on your device. No accounts, no cloud uploads, no analytics, and no tel
+> L8: **Offline, privacy-first AI background remover** — built with a Rust core and ONNX Runtime. No accounts, no cloud up
+> L25: RustMatte removes image backgrounds **locally** on your device. Once the AI model weights are downloaded (once, wit
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `9261b5deb4fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `330389b0d941` · [字段定义](../../DATASET.md)*

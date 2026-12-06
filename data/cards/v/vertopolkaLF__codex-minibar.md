@@ -1,10 +1,10 @@
 # vertopolkaLF/codex-minibar
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护 · 中文 README
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
 
-**给 AI 订阅用户在 Windows/Linux 托盘监控各家用量限额**
+**Windows/Linux 托盘工具：聚合显示 AI 订阅用量与重置时间**
 
-Rust 编写的 Windows/Linux 系统托盘应用，从本地已认证的各家服务会话读取配额数据，在通知区显示订阅限额、五小时/周窗口、重置倒计时与用量速度。支持同一服务多账号、Home 布局自定义、成本与 token 图表、限额通知、多主题与十种语言；凭据经 DPAPI/Secret Service 本地存储，数据不离开本机。需要本地安装并登录受支持的服务，或提供 OpenRouter API key。
+用 Rust 与 GPUI 编写的系统托盘伴侣应用，从本地已认证的 provider 会话读取配额数据，在通知区域常驻显示各订阅的套餐、五小时/周窗口、积分、重置倒计时与用量节奏。支持为每个 provider 添加多账户、独立刷新间隔，本地扫描历史生成费用与 token 图表，全部数据留在本机。要求本地安装并登录受支持的 provider CLI/桌面端，或提供 OpenRouter API key。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Rust 编写的 Windows/Linux 系统托盘应用，从本地已认证的各家服
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单个弹窗聚合 Codex/Claude/Cursor 等 10 家订阅的配额与重置时间
-- 多账号管理：每账号独立刷新间隔、标签页与独立限额
-- 本地历史扫描生成成本/token 图表与按模型分解
-- codex-minibar status 输出 JSON/Waybar/Polybar 格式供脚本调用
+- 一个弹窗聚合 Codex、Claude、Cursor、OpenRouter、Grok、Kiro 等 12 个 provider 的配额
+- 支持单 provider 多账户管理，各账户独立限额与刷新
+- 本地费用/token 图表、按模型拆分与 provider 排名，数据不出本机
+- 托盘/任务栏小组件、限额通知、10 种界面语言（含简繁中文）
 
 ## 适用场景
 
-- 同时订阅多家 AI 编码服务时集中查看剩余额度
-- 管理同一服务的多个账号配额
-- 限额重置或余量偏低时接收通知
-- 在任务栏脚本中展示当前配额状态
+- 不用反复登录网页就查看 Codex/Claude 订阅额度还剩多少
+- 同时管理同一 provider 的多个账户并汇总配额
+- 额度重置或用量吃紧时收到托盘通知
+- 把配额以 JSON/Waybar 模块输出给状态栏或脚本
 
 ## 场景标签
 
- · 领域:开发者工具/AI 服务监控
+ · 领域:开发者工具/AI 用量监控
 
 ## 证据(README 行号)
 
 > L5:  Free, open-source Windows and Linux tray companion for AI subscription usage limits with configurable tray widgets,
 > L20: Codex Minibar reads quota data from locally authenticated provider sessions and keeps subscription limits and reset
-> L31: credits, reset countdowns and usage pace of every enabled provider: Codex, Claude, Cursor,
+> L131: The app does not copy provider credentials into its ordinary settings file. It talks to the local
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `900ee4659e13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `45387db73fc9` · [字段定义](../../DATASET.md)*

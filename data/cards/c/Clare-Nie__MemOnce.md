@@ -2,16 +2,16 @@
 
 ⭐ 43 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Clare-Nie/MemOnce) · [官网](https://clare-nie.github.io/MemOnce/) · 个人维护
 
-**面向研究者的长上下文记忆架构：单次检索的紧凑全局记忆**
+**面向研究者的长上下文 LLM 记忆架构实现与训练/推理代码**
 
-论文官方实现，提出一种用于长程持续语言建模的基础架构：仅缓存末层隐状态的 1/r 子集作为紧凑全局记忆，并通过 memory sparse attention 每次输入仅检索一次，在深度与时间上实现 L×r 压缩。仓库提供从零预训练（158M–945M）、基于冻结 Qwen3.5-2B/4B 骨干的 LoRA 后训练适配，以及长上下文基准评测脚本（membench、locomo、longmemeval 等），推理时支持将记忆库卸载至 CPU/SSD。以 pip 安装依赖运行。
+论文《MemOnce》的官方实现：一种面向长程持续语言建模的记忆架构，核心机制为仅缓存一份压缩的全局记忆并在输入时检索一次——记忆编码-解码器只保留末层隐状态的 1/r 子集并按需解码为各层 KV 缓存，记忆稀疏注意力共享路由索引以保持活跃 GPU 状态恒定。代码提供从零预训练（158M–945M）、基于冻结 Qwen3.5-2B/4B 骨干的后训练适配，以及长上下文基准评测脚本。检查点 264 MB 需搭配 Qwen3.5-4B 基座模型下载运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 缓存并单次检索全局记忆，保持线性时间复杂度与常数活跃 GPU 显存
-- 预训练缩放脚本覆盖 158M–945M 规模，支持压缩比 r=1–8
-- 基于冻结 Qwen3.5-4B 骨干的 LoRA 后训练与 KV 读出解码
-- 评测脚本支持 membench/locomo/longmemeval 等 6 个长上下文基准
+- 单次缓存+单次检索的全局记忆机制，活跃 GPU 缓存保持常量、持久库可扩展至 CPU/SSD
+- 提供从零预训练（158M–945M）与 Qwen3.5 骨干后训练两条路径
+- 支持 6 个长上下文基准（membench/locomo/longmemeval 等）评测脚本
+- 记忆索引描述子可零样本迁移至检索与上下文重排序任务
 
 ## 适用场景
 
-- 复现论文中的长上下文记忆基准实验
-- 对自有 JSONL 对话数据做长上下文后训练适配
-- 在超长序列场景下运行低显存占用的记忆推理
+- 复现论文中的长上下文记忆实验与基准评测
+- 在超长文档场景下基于 Qwen3.5 骨干做后训练适配
+- 研究 KV 缓存压缩与稀疏记忆检索机制
 
 ## 场景标签
 
-`模型评测` `微调` `模型训练` · 领域:评测与运维
+`模型评测` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: **MemOnce** is a foundation architecture designed for long-horizon continual language modeling.
-> L23: - 🧠 **Scalable Architecture:** Caches and retrieves memory **only once**, simultaneously achieving **accurate recal
-> L159:  🔥 Pre-training from Scratch (158M – 945M)
+> L36: - **Memory Encoder-Decoder:** Caches only a trailing `1/r` subset of final-layer hidden states as compact memory an
+> L155: │   ├── memonce.py                   #   Self-contained model (torch + fla)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `911a0fc599b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `de2baff337d5` · [字段定义](../../DATASET.md)*

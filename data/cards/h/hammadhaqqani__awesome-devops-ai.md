@@ -2,9 +2,9 @@
 
 ⭐ 46 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/hammadhaqqani/awesome-devops-ai) · [官网](https://hammadhaqqani.com) · 个人维护
 
-**面向 DevOps/SRE/平台工程师的 AI 工具与 MCP 资源清单**
+**DevOps/SRE 人员的 AI 工具与 Agent 策展清单**
 
-收录 DevOps、SRE、平台工程领域 AI 工具的精选清单，按 20 个类别组织，覆盖 AI 编码代理、Kubernetes 运维、监控、日志分析、安全、CI/CD、GitOps 等，含按角色推荐的快速入门指南与每周工具推荐栏目。内容为目录型条目：每条为工具名加一句功能描述，不提供本产品安装或运行方式。README 中工具数量表述不一致：标题描述写 474，正文 L9 写 541。
+一份面向 DevOps、SRE 与平台工程方向的 AI 工具聚合清单，收录编码 Agent、MCP 服务器、监控与日志分析等类别的项目条目，按 20 个类别组织并标注 GitHub 星数与简介。提供按角色推荐的快速入门指引、每周工具推荐与最新项目动态。清单本身不提供安装或运行功能，读者需前往各条目对应仓库获取工具；条目简介为编者自述性描述。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 20 个类别组织 AI DevOps 工具条目
-- 提供 Quick Start Guide 按角色推荐工具
-- Tool of the Week 每周推荐与 Most Starred 排名
-- 收录 agent 框架、编码代理、K8s 运维、监控等多类工具
+- 收录数百条 DevOps 方向 AI 工具与 Agent 条目
+- 按 20 个类别（编码 Agent、Kubernetes、监控、安全等）组织
+- 提供 Most Starred 排名与按角色的快速入门指引
+- 持续更新并设每周工具推荐栏目
 
 ## 适用场景
 
-- 为 DevOps/SRE 工作流查找 AI 工具
-- 了解 AI 编码代理在基础设施领域的生态全景
-- 按角色快速定位适合的 DevOps AI 工具
+- 为运维与平台工程团队查找可引入的 AI 工具
+- 了解 AI 在 Kubernetes 管理与故障排查领域的项目分布
+- 按角色参考清单的快速入门推荐选型
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > AI tools, agents, and MCP servers for DevOps, SRE, and Platform Engineering.
-> L9: **541 tools** across **20 categories** — updated November 2026. See the Quick Start Guide for role-based recommendat
+> L1: # Awesome DevOps AI Awesome
+> L7: **Why this list?** Engineers are adopting AI tooling faster than any technology shift in history, but the landscape 
+> L9: **543 tools** across **20 categories** — updated December 2026. See the Quick Start Guide for role-based recommendat
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `4510709f6e02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b15120b3a970` · [字段定义](../../DATASET.md)*

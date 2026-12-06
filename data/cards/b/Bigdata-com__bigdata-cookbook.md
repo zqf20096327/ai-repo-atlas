@@ -2,9 +2,9 @@
 
 ⭐ 39 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Bigdata-com/bigdata-cookbook) · [官网](http://www.bigdata.com) · 组织维护
 
-**基于 Bigdata API 的金融文本分析即用笔记本合集**
+**基于 Bigdata API 的金融文本分析示例笔记本库**
 
-Bigdata.com 维护的金融研究 notebook 库：将新闻、财报、电话会等非结构化金融文本转化为主题评分、风险筛查、叙事挖掘、信用监控与自动化报告。每个 cookbook 自包含，指向自己的股票池或主题即可产出分数、仪表盘与可分享简报，覆盖股票、主权债、加密货币、宏观等。依赖 Bigdata API 与 Bigdata-Research-Tools 库，支持 Docker 或本地安装，部分带 MCP/CLI 入口，面向投研团队与组合经理。
+该仓库是一组可直接运行的 Jupyter 笔记本与工作流集合，调用 Bigdata.com API 与 Bigdata-Research-Tools 库，将非结构化的财经新闻、公告与电话会议记录转化为主题筛选、风险监测、情绪分析、叙事挖掘与报告生成结果。每个笔记本自包含，附带安装指南，多数提供可在 GitHub 浏览的静态 HTML 预览。面向研究团队、投资组合经理与策略分析师。使用需 Bigdata API 访问权限，笔记本按主题组织为约 20 个独立项目。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Bigdata.com 维护的金融研究 notebook 库：将新闻、财报、电话会�
 
 ## 能力要点
 
-- 20+ 个自包含即用 notebook，覆盖主题筛选、信用、叙事挖掘与每日简报
-- Thematic Screener CLI 可在终端或经 MCP 使用
-- 批量组合简报生成（数百至上千公司，CSV 输入）
-- 多数 notebook 附静态 HTML 预览，无需运行即可浏览
+- 覆盖股票、主权、加密、信贷、宏观等主题的约 20 个笔记本项目
+- 多数项目提供 GitHub 上可浏览的静态 HTML 结果预览
+- 基于 RAG 与 LLM 的情绪评分、叙事挖掘与报告生成
+- 支持 Docker 或本地安装，笔记本自包含
 
 ## 适用场景
 
-- 按主题对公司池做暴露度评分与排序
-- 监控信用评级事件与主权债风险
-- 每天为组合生成带来源的多维度晨报
-- 从电话会中做管理层语气打分与趋势跟踪
+- 对公司池做主题敞口筛选与打分排名
+- 监测信贷评级事件与信用风险叙事
+- 批量生成组合内公司的分析师简报
+- 跟踪央行与原油市场的每日话题摘要
 
 ## 场景标签
 
-`RAG` `金融量化` `教程课程` · 领域:知识与检索
+`RAG` `金融量化` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L1: # Bigdata Cookbook
 > L3: Turn unstructured financial news, filings, and transcripts into investment-ready intelligence. This repository is a 
 > L104: - Grounded Q&A over the tearsheet via traditional RAG (OpenAI chat completions)
+> L110: - LLM-based tone scoring with quarter-over-quarter comparability
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `849f46b2d92e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `43cc5b796aa3` · [字段定义](../../DATASET.md)*

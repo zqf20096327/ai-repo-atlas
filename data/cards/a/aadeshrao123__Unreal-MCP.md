@@ -2,9 +2,9 @@
 
 ⭐ 41 · C++ · MPL-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/aadeshrao123/Unreal-MCP) · [官网](https://codefizz.dev) · 个人维护
 
-**用 AI 客户端控制 Unreal Engine 5 编辑器的 MCP/CLI 桥**
+**让 MCP 客户端直接控制 Unreal Engine 5 编辑器的桥接工具**
 
-在 UE5 编辑器内运行 C++ 插件并通过 TCP 暴露 288 个命令，覆盖蓝图、材质、Niagara、StateTree、数据表、Actor、输入、UMG 与性能分析；提供两种入口：npm 安装的 CLI（单二进制）与 pip 安装的 MCP Server（Python 3.10+），可接入 Claude Code、Cursor、Windsurf、VS Code、Gemini CLI、Rider、Zed、Amazon Q 等 MCP 客户端。本仓库为社区版，功能稳定但不再新增子系统；新功能进入商业版 CodeFizz Editor Agent（900+ 命令）。MIT 许可。
+由编辑器内运行的 C++ 插件通过 TCP 暴露 288 条命令，社区版覆盖 15 个类别：资源管理、蓝图、材质图、数据表、Actor/关卡、Enhanced Input、UMG、Niagara VFX、StateTree、Mass Config trait、性能剖析等。提供两种入口：npm 分发的单二进制 CLI（经 Bash 配合 Claude Code）与 pip 分发的 MCP 服务器（stdio 协议），后者为 Claude Code、Cursor、Windsurf、VS Code、Gemini CLI、Rider、Zed、Amazon Q 提供配置说明。要求 UE 5.3+（MCP 路径注明 5.7）与 Python 3.10+，插件需自行克隆编译；Command Rig、PCG、Sequencer 等不在社区版范围。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 288 个命令、15 个类别，覆盖蓝图/材质/Niagara/StateTree/数据表/UMG 等
-- CLI 与 MCP Server 两种入口，同一 C++ 插件
-- 支持 8 种 MCP 客户端配置（Claude Code/Cursor/Windsurf/VS Code 等）
-- 社区版稳定但停止新功能开发，后续进入商业版 CodeFizz Editor Agent
+- 288 条命令、15 类别，经 TCP 与编辑器内 C++ 插件通信
+- CLI（npm 单二进制，无 Python 依赖）与 MCP 服务器（pip）两种使用方式
+- 覆盖蓝图图编辑、材质图构建、Niagara 96 条命令、StateTree 33 条命令
+- 为 8 种 AI 工具/客户端提供 MCP 配置示例与自动配置脚本
 
 ## 适用场景
 
-- 在终端里用自然语言让 AI 创建蓝图、材质和 Niagara 特效
-- 用 Cursor/Claude Code 等编辑器代理直接操作 UE 编辑器
-- 通过 CLI 批量管理资产与数据表、做性能 trace 分析
+- 在 Claude Code/Cursor 里用自然语言搭蓝图、材质与 Niagara 特效
+- 用命令行批量管理资产、数据表与 Actor
+- 录制 .utrace 并做性能剖析分析
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Control the Unreal Engine 5 editor from Claude Code, Cursor, Windsurf, or any MCP client.**
-> L91: The C++ plugin runs inside the editor and exposes 288 commands over TCP. The CLI and MCP server are two different f
-> L55: |**Works with**|Claude Code (via Bash)|Claude Code, Cursor, Windsurf, VS Code, Gemini CLI, Rider, Zed, Amazon Q|
+> L101: The C++ plugin runs inside the editor and exposes 288 commands over TCP. The CLI and MCP server are two different 
+> L65: |**Works with**|Claude Code (via Bash)|Claude Code, Cursor, Windsurf, VS Code, Gemini CLI, Rider, Zed, Amazon Q|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `15c4028dfdcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a7cc8a3793fd` · [字段定义](../../DATASET.md)*

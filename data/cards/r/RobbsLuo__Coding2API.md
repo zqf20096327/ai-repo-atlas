@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
 
-**把十个编程渠道封装成 OpenAI/Anthropic 兼容 API 的网关**
+**为个人/团队把 12 个编程渠道凭证池封装成 OpenAI 兼容 API**
 
-将 CodeBuddy（国内/国际）、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀等上游渠道的凭证封装为公共凭证池，对外提供 /v1/chat/completions、/v1/messages、/v1/responses 等多协议端点。核心机制包括按健康度与到期额度的调度、多轮会话粘性、模型名归一、额度探测与签到自动化、三角色权限与审计日志、按人用量与月度账单统计。README 声明其为逆向接口，仅供学习研究，未做安全审计。部署要求 Python 3.12+/uv/Node.js，支持 Docker。
+FastAPI 网关服务，将 CodeBuddy 国内/国际、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀、GitHub Copilot、Qwen Code 等渠道的账号凭证统一入池，对外暴露 OpenAI/Responses/Anthropic/Gemini 兼容端点；提供健康度调度与会话粘性、三角色权限、审计日志、用量统计与月度账单、Prometheus 指标。凭证通过设备码/OAuth/粘贴会话方式导入；支持源码运行与 Docker 部署（amd64/arm64 镜像）。README 声明为逆向接口，仅供学习研究，未做安全审计。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多协议出口：OpenAI、Responses、Anthropic、Gemini SDK 兼容端点
-- 公共凭证池：健康度调度、会话粘性、到期额度优先
-- 额度探测、每日签到与成长中心自动化
-- 三角色权限、审计日志、脱敏用量统计与月度账单
+- 多协议出口：OpenAI、Responses、Anthropic、Gemini SDK、embeddings 端点
+- 公共凭证池：健康度调度、额度探测、签到、会话粘性
+- 三角色（admin/operator/viewer）用户管理与审计日志、脱敏统计
+- 提供 Docker 镜像（linux/amd64 与 linux/arm64）与管理台 Web 界面（中/英文）
 
 ## 适用场景
 
-- 团队把多渠道凭证汇成一个 API 供成员共享使用
-- 用 OpenAI 兼容客户端统一调用多个上游编程渠道
-- 按人统计 token 用量与成本并导出账单
+- 把多个编程助手的订阅凭证汇聚成统一 API 供客户端调用
+- 团队内按人统计各渠道模型的用量与成本
+- 自托管管理凭证池并以角色权限分发给成员使用
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: 把十路渠道——**CodeBuddy**（国内 / 国际两个独立渠道）、**TRAE SOLO**、**OpenCode Zen**、**Kilo**、**Qoder**、**CodeArts**、**OfficeAce**、**小
-> L15: - **多协议出口**：`/v1/chat/completions`（流式 / 非流式）、`/v1/responses`（Codex CLI）、`/v1/messages`（Claude Code）、`/v1beta/models
+> L8: 把 12 个内置渠道（CodeBuddy 国内 / 国际、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀、GitHub Copilot、Qwen Code）与可
+> L15: - **多协议出口**：`/v1/chat/completions`（流式 / 非流式）、`/v1/completions`、`/v1/responses`（Codex CLI）、`/v1/messages`（Claude Cod
+> L16: - **统一调度**：扁平名按健康度选号，`模型@渠道` 强制。顺序：免费渠道 → 在途最少 → 到期额度（36h 主窗口，打平比 7 天）→ 健康度 / 分级冷却 → 同分按 id。凭证**权重**（`-1000..1000`）
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `e5e60216b0de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ea0907037d51` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # vyact/vyact
 
-⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/vyact/vyact) · 组织维护 · 中文 README
+⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/vyact/vyact) · 组织维护
 
-**本地优先的个人 AI 工作台：文档问答、邮件、写作与浏览器辅助**
+**本地优先的个人 AI 工作站，覆盖文档问答、邮件、写作与股票分析**
 
-一款桌面端（Electron）本地优先 AI 工作区应用，用户可下载 GGUF 或 Apple Silicon MLX 模型在本地运行，并可选接入云供应商。功能覆盖带来源核验的文档问答（RAG）、Gmail/Outlook 邮件草拟、Chrome 扩展网页写作校正与翻译、代码工作、Novel Studio 写作、股票分析、语音对话、MCP 工具接入及 OpenAI 兼容本地 API。支持 Apple Silicon Mac、Windows、Linux x64，AGPL v3 许可，提供安装包下载。
+开源桌面应用（Electron），将本地运行的 LLM 引入日常工作：对本地 PDF 与知识库问答并核验来源、配合 Gmail/Outlook 起草回复、Chrome 扩展在网页上做写作检查/翻译/学习，另含股票分析面板与市场聊天室、Novel Studio 写作空间、MCP 工具与 OpenAI 兼容本地 API。支持 GGUF 与 Apple Silicon MLX 模型，可按内存估计选择并基准测试；云端 provider 可选。Google/Microsoft 集成需 OAuth 配置。以 AGPL v3 许可发布。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地运行 GGUF/MLX 模型，带内存估算与性能基准测试
-- 文档问答可打开来源对照原文核验
-- Chrome 扩展提供网页写作校正、翻译与 Netflix 双字幕学习
-- 支持 MCP 工具接入与 OpenAI 兼容本地 API
+- 文档问答支持打开来源对照原文核验
+- 本地模型选择：GGUF 与 MLX，含内存估计与基准测试
+- MCP 工具接入与 OpenAI 兼容本地 API
+- Chrome 扩展提供网页写作检查、翻译与 Netflix 双字幕学习
 
 ## 适用场景
 
-- 向本地 PDF 提问并核对支持段落
-- 结合文件让 AI 草拟 Gmail/Outlook 回复
-- 在网页编辑器中获得拼写语法校正与改写建议
-- 用本地模型管理笔记、待办与项目记忆
+- 对本地 PDF 提问并核对原文支撑段落
+- 阅读 Gmail/Outlook 线程并让 AI 起草回复
+- 在 Chrome 中对网页文本做翻译、释义与写作改写
+- 跟踪指数与财报，用 AI 辅助股票研究并在聊天室交流
 
 ## 场景标签
 
-`AI 助手` `文档问答` `知识库管理` · 领域:对话与助手
+`文档问答` `RAG` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: Vyact brings local AI into your everyday work. Ask questions about your files, reply to email, work on code, and rea
-> L13: Open source. Run models on your computer, with optional cloud providers.
-> L54: 2. Choose **Vyact** for a local model. Use the memory estimate and its color guide to help choose a model, download
+> L80: |**AI chat**|Chat with local or cloud models, attach files and supported images, and return to past conversations.|
+> L84: |**Local model selection**|Find GGUF or Apple Silicon MLX models, compare memory estimates, and benchmark supported
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9358bf05d323` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `55a676f2f5ef` · [字段定义](../../DATASET.md)*

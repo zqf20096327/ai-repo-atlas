@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hyeonsangjeon/Repolis) · [官网](https://hyeonsangjeon.github.io/Repolis/) · 个人维护
 
-**把公开 GitHub 仓库变成可漫步 3D 小镇的可视化工具**
+**把 GitHub 公共仓库变成可漫步 3D 小镇的可视化模板**
 
-输入 GitHub 用户名、owner/repo 或仓库 URL，读取公开元数据（星标、fork、访问、克隆、活跃度）映射为建筑高度、宽度、装饰与夜景窗光，按主题分区生成可步行浏览的 3D 城镇；内置自然语言搜索 Gitber，搜索后以出租车形式开到对应仓库并展示真实仓库卡片。基于 Three.js，零构建，fork 模板后启用 GitHub Actions + Pages 即可发布自己的城镇，可选配置 GH_PAT 补充流量数据。不要求登录或 token。
+Repolis 将 GitHub 公共元数据投影为可漫游的 3D 城镇：访问量决定楼高、fork 决定地块宽度、clone 决定装饰，仓库按主题分区；内置自然语言搜索助手 Gitber、出租车导航、城市卡片生成、成长回放、开源任务推荐等功能。用户输入 GitHub 用户名即可秒级生成城镇，也可 fork 模板通过 GitHub Actions + Pages 部署自己的版本；可选配置 GH_PAT 以获取流量数据。仅使用公开元数据，无需注册或 token。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 流量信号（访客/fork/克隆/星标/活跃度）映射为建筑与城镇形态
-- Gitber 自然语言搜索并以出租车带路到仓库卡片
-- ?user=<login> 用任意公开账号重建城镇，无需 token 或登录
-- 城市卡片/画廊可嵌入 profile README 并分享链接
+- 公共 GitHub 元数据→建筑形态的映射（访客数=楼高、fork=地块、stars=屋顶装饰）
+- Gitber 自然语言搜索并驾车导航到目标仓库
+- ?user=<login> 任意账号即时生成城镇，无需 token
+- Fork 模板 + GitHub Actions/Pages 即可发布自己的城镇
 
 ## 适用场景
 
-- 把自己的开源作品集展示成可交互的 3D 城镇
-- 在 README 里嵌入 GitHub 城市卡片
-- 为访客推荐可贡献的 good first issue 路线
-- 回放仓库逐年建成的成长时间线
+- 把我的开源作品集做成可漫游的 3D 展览
+- 在个人主页 README 中嵌入城市卡片分享仓库
+- 为访客推荐可入手的开源贡献任务
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: **Public GitHub repos become a walkable 3D town. Traffic shapes the buildings, residents live there, and Gitber driv
 > L33: |Gitber searches in natural language, then drives to the result|repository discovery becomes an interaction rather 
-> L69: Forks automatically infer `<owner>.github.io` as the town owner and do **not** call the upstream AI or realtime Wor
+> L66: |publish my own Repolis|use the template, enable Actions + Pages, run **Refresh Repolis data** once|your fork owner
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `026de53d74bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `70ed30526aef` · [字段定义](../../DATASET.md)*

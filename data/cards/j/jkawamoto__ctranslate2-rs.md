@@ -2,9 +2,9 @@
 
 ⭐ 65 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jkawamoto/ctranslate2-rs) · [官网](https://docs.rs/ct2rs) · 个人维护
 
-**CTranslate2 推理运行时的 Rust 绑定库**
+**CTranslate2 的 Rust 绑定：让 Rust 程序运行转换后的推理模型**
 
-为 OpenNMT/CTranslate2 提供 Rust 绑定的 crate（ct2rs），供 Rust 程序加载模型并运行推理，同时提供 ct2rs-sys 低阶原始绑定与基于回调的流式 API。通过 Cargo feature 选择后端（CUDA、MKL、oneDNN、OpenBLAS、Accelerate 等）与 tokenizer（SentencePiece、Hugging Face Tokenizers），支持 Whisper 与 Hugging Face Hub 集成；已列明 BART、T5、NLLB、GPT-2 等 11 种可用模型。构建需 CMake 与 C++ 编译器，模型须先转换为 CTranslate2 格式。
+为 OpenNMT/CTranslate2 提供 Rust 绑定的 crate（ct2rs），通过 Cargo feature 选择 CUDA、MKL、oneDNN、OpenBLAS 等计算后端，支持加载转换为 CTranslate2 格式的模型并运行推理，提供流式回调 API。支持 BART、BLOOM、GPT-2、T5、Whisper、NLLB 等模型，另有 sentencepiece/Hugging Face Tokenizers 分词器特性与 Hugging Face Hub 集成。构建需 CMake 与 C++ 编译器；模型须先转换为 CTranslate2 格式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 提供 ct2rs 高阶 API 与 ct2rs-sys 原始绑定两个层次
-- 通过 feature 选择 CUDA/cuDNN、MKL、oneDNN、OpenBLAS、Accelerate 等后端
-- 支持 SentencePiece 与 Hugging Face Tokenizers，含 whisper 与 hub feature
-- 提供基于回调的流式 API，列明 11 种已测模型
+- 通过 Cargo.toml feature 启用 CUDA/cuDNN/MKL/oneDNN/OpenBLAS/Accelerate 等后端
+- 支持 BART、BLOOM、FALCON、GPT-2、T5、Whisper 等 11 种模型推理
+- 提供基于回调的流式 API 与 sentencepiece/HF Tokenizers 分词器支持
+- ct2rs-sys 提供独立发布的底层 raw bindings
 
 ## 适用场景
 
-- 在 Rust 项目中运行已转换为 CTranslate2 格式的模型推理
-- 为翻译或 Whisper 类模型接入 Rust 服务并启用流式输出
-- 按硬件选择 CPU/GPU 后端特性进行构建
+- 在 Rust 服务中运行已转换为 CTranslate2 格式的翻译/生成模型
+- 为 Whisper 语音转录构建 Rust 推理流程
+- 按硬件平台选择 CPU/GPU 加速后端部署模型
 
 ## 场景标签
 
- · 领域:LLM/推理基础设施
+`推理引擎` `语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L8: This library provides Rust bindings for OpenNMT/CTranslate2.
-> L21: CMake and a C++ compiler are required to build the library from source. Some backends have
 > L44: See the examples for loading models and running inference. Models must first be converted to the
+> L131: ## Supported Models
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2270932908c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d4bd66d6c605` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 69 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/moooossee/moose) · [官网](https://moooossee.github.io/) · 个人维护
 
-**Linux 桌面本地与云端 AI 聊天客户端**
+**Linux 原生 GTK 桌面应用：统一管理本地与云端 AI 对话**
 
-面向 Linux 的原生 GTK4/libadwaita 聊天应用：可浏览并下载本地模型，本地推理由其托管的 Ollama 完成，也可选用 Ollama Cloud、OpenRouter、Groq、OpenAI、Anthropic、Gemini 等云端提供方。支持在对话中附加图片、PDF、文本、Markdown 或代码，并维护可检索的本地文档库；聊天记录与草稿保存在本机，可导出。提供 Local Only 模式阻止远程推理，云端请求需用户确认；API 密钥存于桌面 keyring。Flatpak 发布，也可源码编译。
+面向 Linux 用户的 GTK4/libadwaita 原生 AI 聊天客户端，可连接本地模型（内置管理 Ollama）或可选云端服务商。功能包括应用内浏览下载模型、附带图片/PDF/文本/代码文件对话、本地文字识别（Tesseract）、本地图像生成与编辑、从对话生成 PDF/表格/演示文稿、聊天文件夹组织、消息编辑重试与版本回退，以及联网搜索与计算工具调用。提供 Local Only 模式阻断远程推理，云端凭据存于桌面密钥环，聊天与文档保存在本机。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 应用内浏览并下载本地模型，Flatpak 版可代为安装并托管 Ollama
-- 支持附加图片、PDF、文本、Markdown、代码进行对话
-- Local Only 模式阻止远程推理，远程请求需逐次确认
-- API 密钥保存在桌面 keyring，聊天记录与草稿本地保存
+- 通过 Flathub 分发，Flatpak 版可自动安装并管理 Ollama
+- 支持本地图像生成、编辑与放大（可下载模型）
+- 文字识别支持多语言下载，读取照片与扫描 PDF
+- Local Only 模式与密钥环存储凭据的隐私控制
 
 ## 适用场景
 
-- 在 Linux 上离线与本地模型聊天
-- 就本地文档与图片向模型提问
-- 在本地优先与云端提供方之间切换使用
+- 在 Linux 桌面离线使用本地模型聊天与生成图像
+- 向 AI 提问自己的 PDF、截图与代码文件
+- 同一客户端内按需切换本地/云端服务商
+- 用文件夹组织聊天并把对话导出存档
 
 ## 场景标签
 
-`聊天机器人` `文档问答` · 领域:对话与助手
+`聊天机器人` `文档问答` `图像生成` `OCR` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: Moose lets you chat with local AI models or an optional cloud provider in a native
-> L29: - **Choose your connection.** Use Ollama managed by Moose, an existing Ollama instance,
-> L44: Chats and your document library are stored on your computer. Local model inference
+> L40: - **Choose your connection.** Use Ollama managed by Moose, an existing Ollama instance,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6811e0bec4b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0b743b9b52ce` · [字段定义](../../DATASET.md)*

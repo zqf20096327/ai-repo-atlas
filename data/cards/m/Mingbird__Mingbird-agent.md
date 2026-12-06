@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Mingbird/Mingbird-agent) · 个人维护 · 中文 README
 
-**本地优先的桌面 agent 执行器：让 2–9B 小模型在核显笔记本上完成实际任务**
+**本地优先 agent 工具：让 2–9B 小模型在你已有的电脑上完成任务**
 
-Windows（Linux/macOS 实验性）桌面客户端，围绕本地小模型做 agent 任务执行：写代码并跑测试、文件整理、网络检索、数据分析、调用 MCP 工具。面向拥有普通核显笔记本、不想依赖云端模型的个人用户。关键机制包括：harness 代跑测试并回传精确失败信息、逐次修改自动备份与一键回滚、防工具循环的分级处置、按类别扁平注入工具说明以控制 prefill token 数、单次输出上限与分段反馈、交付前自检门。默认引擎 Ollama，也支持任意 OpenAI 兼容本地服务；带一键断网模式、零遥测、中英双语 UI 与本地中英文语音输入；自带 17 个技能，捆绑 Python 运行时免去环境安装。
+面向 Windows（Linux/macOS 实验性）的本地 agent 应用，默认连接 Ollama，也支持 LM Studio、llama-server、vLLM 等 OpenAI 兼容本地引擎，用 2–9B 小模型执行写代码跑测试、整理文件、网页调研、数据分析、调用 MCP 工具等任务。机制上针对小模型缺陷做了工程补偿：自动回滚备份、重复调用拦截、防循环、上下文预算控制、语言自适应回复；提供一键断网零外发模式、内置语音输入、双语文本/浏览器界面。附公开基准与论文，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ Windows（Linux/macOS 实验性）桌面客户端，围绕本地小模型做 age
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- harness 代跑测试并把 file:line 级失败反馈给模型，改动自动备份可一键回滚
-- 一键断网模式：web 工具不进入 prompt，构造上零外联
-- 默认 Ollama，亦支持 LM Studio / llama-server / vLLM 等 OpenAI 兼容本地服务
-- 内置 17 个技能（编码/文件/检索/Word/Excel/图像），MCP 以 JSON 配置接入
+- 一键离线模式：本地模型推理，Web 工具不进入提示词，零外发
+- 17 个内置 skills 与 MCP 工具支持，自带 Python 运行时无需安装 Office
+- 针对小模型的防循环/重复拦截/自动备份回滚等 harness 机制
+- 公开 288 单元基准矩阵与两篇论文，763 个测试的回归套件
 
 ## 适用场景
 
-- 在没有独显的笔记本上让本地小模型写代码并自跑测试
-- 整理文件、做数据分析、网络检索等日常任务，全程不出本机
-- 需要断网或零遥测环境下使用 AI agent 完成工作
+- 在没有独显的笔记本上用本地小模型跑代码与文件整理任务
+- 要求任务数据不出本机的离线 agent 使用
+- 用中文/英文语音输入驱动本地 agent
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `数据分析` · 领域:效率与自动化
+`数据分析` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L46: - **Real tasks**: write code and run the tests, organize files, web research, analyze data, call MCP tools.
-> L3: **A local-first agent harness that finishes real tasks on the laptop you already own — 2–9B models on integrated gra
+> L3: **A local-first agent harness that finishes real tasks on the machine you already own — 2–9B models on integrated gr
+> L50: - **Real tasks**: write code and run the tests, organize files, web research, analyze data, call MCP tools.
+> L58: - **Multiple local engines** — Ollama is the default (auto-started, keep-alive, thinking tri-state), and any OpenAI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `b45ff5c203c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `54fe71019b88` · [字段定义](../../DATASET.md)*

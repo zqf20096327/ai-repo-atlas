@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 个人维护
 
-**macOS 桌面工作台：为 Claude Code/Codex 等编码代理提供运行环境**
+**给 Claude Code/Codex/Antigravity 用的开源 Mac 桌面 GUI**
 
-Electron/macOS 桌面应用，作为 Claude Code、Codex 与 Antigravity 编码代理的宿主工作台：每个对话在项目副本上运行，提供代理可驱动的真实浏览器窗格、串流进窗口的 iOS Simulator、可分屏的持久聊天（最多八窗）、iPhone 配对远程应答（端到端加密经中继）、定时例程、看板与上下文用量显示等。全部本地运行，使用用户已有订阅，无中间服务器，自身不含模型。macOS Apple Silicon 供下载，MIT 许可。
+一个免费开源的 macOS（Apple Silicon）桌面应用，为 Claude Code、OpenAI Codex 和 Google Antigravity 提供 GUI 运行环境：聊天面板旁内置可被 agent 驱动的真实浏览器与流式 iOS Simulator，每个对话在独立的 git 分支副本中工作，Conductor 主聊天可并行调度多个 agent 并管理提问、审查与合并确认。全部在本地运行，复用用户已有的 agent 订阅，不需要 API key；另提供 iPhone/iPad 配套应用，通过端到端加密的 relay 同步对话。MIT 许可。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Electron/macOS 桌面应用，作为 Claude Code、Codex 与 Antigravity 编码�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同时支持 Claude Code、Codex、Antigravity，可按对话切换
-- 代理驱动的真实浏览器窗格与 iOS Simulator 串流（约每秒一帧）
-- iPhone 配对远程应答，端到端加密，中继不存储内容
-- 每对话独立项目副本与分支；支持最多八窗分屏
+- 支持 Claude Code、Codex、Antigravity 三种 agent，可按聊天切换
+- 内置真实浏览器与 iOS Simulator，agent 可直接操作
+- Conductor 主聊天并行管理多个 agent，各自独立 git 分支
+- iPhone/iPad 配套应用，端到端加密 relay 同步
 
 ## 适用场景
 
-- 在 Mac 上给编码代理一个带浏览器和模拟器的可视化工作环境
-- 离开桌面时通过 iPhone 继续跟进代理对话并回答其提问
-- 用定时例程让代理按计划检查网站或持续迭代
+- 在桌面 GUI 中同时运行多个 AI 编码 agent 并行开发
+- 让 agent 操作真实浏览器和 iOS 模拟器并实时观察
+- 通过手机远程查看和回应 agent 的提问
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  A Mac app where your coding agent lives: a real browser it drives, an iPhone in the window, chats that survive rest
-> L34: — Claude Code, Codex or Antigravity, switchable per chat. No middleman server, no API key, no
-> L35: AI of its own — and the whole app is open source, so you can read exactly how it
+> L7:  A free, open-source Mac app for Claude Code , OpenAI Codex and Google Antigravity : a desktop GUI where your AI cod
+> L72: — Claude Code, Codex or Antigravity, switchable per chat. No middleman server, no API key, no
+> L73: AI of its own — and the whole app is open source, so you can read exactly how it
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `8b49eef94ced` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `563cd5404eb7` · [字段定义](../../DATASET.md)*

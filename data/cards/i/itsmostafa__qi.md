@@ -2,9 +2,9 @@
 
 ⭐ 43 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/itsmostafa/qi) · 个人维护
 
-**本地混合检索 CLI：为 AI agent 与人类提供低 token 消耗的查询引擎**
+**本地搜索 CLI：把笔记/文档索引成可引用检索结果供人与 AI agent 使用**
 
-用 Go 编写的命令行查询引擎：将目录或集合索引进单个 SQLite 文件（FTS5 全文 + 可选向量嵌入），提供 BM25、混合 RRF 融合两种检索模式，输出带 SHA-256 哈希、source_uri 与行号范围的检索结果供引用。面向希望把检索工作从 Agent 上下文中卸载、节省 token 的开发者和 agent 用户。完全本地离线运行，向量搜索为可选增强，未配置 provider 时 BM25 开箱即用。限制：get 读取索引快照而非实时文件，重索引前不反映修改。
+将笔记与文档按标题、代码块、段落切分为 chunk，索引进单个本地 SQLite 文件（FTS5）；检索返回每文档一条最佳命中，附带标题路径、SHA-256 内容哈希、qi:// URI 与行号区间，agent 可用 `qi get --lines` 只取命中的那几行而非读取整个文件。支持 BM25 关键词、向量（需配置 OpenAI /v1/embeddings 兼容的 embedding 服务，如 Ollama/llama.cpp）与 RRF 混合检索，提供 JSON/text/markdown 输出、日期过滤、git pull 后自动重建索引的 hook。macOS/Linux 离线运行。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- BM25（SQLite FTS5）+ 可选向量搜索的混合检索，RRF 融合排序
-- 单一 SQLite 文件存储，内容寻址（SHA-256）自动去重
-- 检索结果携带 hash/source_uri/行号范围，支持按片段精确引用
-- 以 Claude Code 插件形式提供，可配合 Ollama/LM Studio/llama.cpp/OpenAI 嵌入
+- 命中带哈希、URI 与行号区间，可被 agent 精确引用
+- BM25+向量+RRF 混合检索，向量侧需 embedding 服务
+- 支持 Claude Code plugin 与 agent skill
+- 单 SQLite 文件索引，离线运行，增量重建索引
 
 ## 适用场景
 
-- 给编码 agent 挂一个本地知识检索后端，省 token 并获得可引用出处
-- 在离线环境对本地文档库做全文与语义混合搜索
-- 按内容哈希与行号精确取回索引过的源文档片段
+- 让 Claude Code 等 agent 检索本地笔记并按行号引用原文
+- 本地知识库的快速关键词与混合检索
+- 在 git pull 后自动保持索引最新
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: Save tokens by delegating some of your AI Agent's work to qi. Agent skills included.
-> L15: - 🧩 Works with Ollama, LM Studio, Claude, OpenAI, MLX, etc.
+> L9: qi indexes your notes and docs into one local SQLite file and answers searches with the exact file and line range of
+> L23: qi does the retrieval up front. `qi index` splits each document into chunks at headings, code fences and paragraph 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `89abe5f9967f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9b792ccba267` · [字段定义](../../DATASET.md)*

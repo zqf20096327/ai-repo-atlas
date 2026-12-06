@@ -2,9 +2,9 @@
 
 ⭐ 42 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/songqiang321/Time-Series-Papers) · 个人维护
 
-**时间序列领域论文与代码的收录清单**
+**时序领域论文与代码的收录清单，按模型结构分类**
 
-个人维护的时间序列研究论文聚合仓库：按模型架构与主题分 8 大类收录论文，包括 Linear、RNN/CNN、Transformer、GNN、LLM Framework、Diffusion Model、Benchmark and Dataset 等。条目以论文标题+作者+发表会议/年份格式组织，多数附带论文链接与代码链接，覆盖经典工作（Informer、Autoformer）到时间序列基础模型（TimesFM、Chronos、Time-MoE、Sundial）。条目为英文，含 2017 至 2026 年的文献。
+收录时间序列领域论文及其开源代码链接的清单仓库，按 Linear、RNN/CNN、Transformer、GNN、LLM Framework、Diffusion Model、Benchmark and Dataset 等类别组织条目。每条以论文标题、作者、发表会议/年份和 paper/code 链接呈现，覆盖预测、异常检测、分类、基础模型等任务方向，供研究者按类目检索文献与实现。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 8 个类别组织的时间序列论文清单
-- 覆盖预测、异常检测、分类、生成等多个任务方向
-- 收录时间序列基础模型与 LLM 用于时序的文献
-- 多数条目附论文与代码链接
+- 按模型结构（Linear/RNN-CNN/Transformer/GNN/Diffusion）分类组织条目
+- 单设 LLM 与时序基础模型板块（TimeGPT、Chronos、TimesFM 等）
+- 收录基准与数据集条目（TFB、GIFT-Eval、Time-MMD 等）
+- 条目附论文与代码双链接
 
 ## 适用场景
 
-- 查找时间序列预测方向的论文与开源实现
-- 跟进时间序列基础模型的研究进展
-- 了解 LLM 与时序分析结合的文献脉络
+- 查找时序预测方向的论文与开源实现
+- 调研 LLM 在时间序列上的应用文献
+- 寻找时序异常检测与分类的相关研究
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L2: This is a repository for collecting papers and code in time series domain.
-> L64: ## LLM Framework
+> L4: ## Table of Content
+> L115: ## Benchmark and Dataset
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9f1d516eec0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `199fe7b8782b` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AI-SDC/SACRO-ML) · [官网](https://ai-sdc.github.io/SACRO-ML/) · 组织维护
 
-**对已训练 ML 模型做统计披露控制评估的工具包**
+**面向研究者的 ML 模型统计披露控制评估工具包**
 
-面向训练完成的机器学习模型，提供统计披露控制（SDC）管理工具：safemodel 包在训练前评估超参数、数据集与架构组合的理论披露风险，并在可用时采用差分隐私优化器；attacks 包在训练后通过成员推断攻击（LiRA、QMIA）、属性推断及结构化攻击评估实际披露风险，输出人类可读报告。支持 scikit-learn 与 PyTorch 的分类/回归模型，部分攻击仅需模型预测概率的 CSV 文件即可运行。由 DARE UK 等英国科研项目支持。
+sacroml 包用于管理训练后 ML 模型的统计披露控制（SDC），分两条路径：safemodel 在训练前评估训练方案的理论披露风险并支持差分隐私优化器；attacks 在训练后通过模拟攻击评估实证披露风险，集成统一 API 的多种成员推断攻击（LiRA、QMIA）、属性推断、结构指标攻击及元攻击聚合，并生成人类可读报告。支持 scikit-learn 与 PyTorch 模型，ClassifierAttack 可仅凭概率信号运行。由英国 UKRI/DARE UK 等项目资助。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- safemodel 训练前评估理论披露风险并遵循差分隐私最佳实践
-- attacks 提供统一 API 的攻击套件（LiRA、QMIA、属性推断、结构攻击）
-- 结构攻击提供低成本指标，可在昂贵 MIA 之前指示披露性
-- 支持 scikit-learn/PyTorch 模型，部分攻击可仅凭预测概率 CSV 运行
+- 训练前 ante-hoc 风险评估与训练后 post-hoc 攻击测试两条 SDC 路径
+- 统一 API 集成 8 种攻击（LiRA/QMIA/属性推断/结构指标等）
+- 输出人类可读的披露风险报告
+- 支持 scikit-learn、PyTorch 及 OpenDP/diffprivlib 模型
 
 ## 适用场景
 
-- 在贵重模型训练前评估配置的披露风险以节省资源
-- 对已训练分类模型运行成员推断等模拟攻击评估披露风险
-- 生成模型披露风险的报告供数据环境审批参考
+- 发布 ML 模型前评估成员推断与属性推断披露风险
+- 训练前用 safemodel 筛选低风险的超参数与数据组合
+- 在可信研究环境中对研究成果输出做 SDC 检查
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: The `sacroml` package is a collection of tools and resources for managing the statistical disclosure control (SDC) 
-> L15: * An **attacks** package that provides *post-hoc* SDC by assessing the empirical disclosure risk of a classificatio
-> L18: Classification and regression models from scikit-learn and PyTorch are broadly supported within the package. Some a
+> L15: * An **attacks** package that provides *post-hoc* SDC by assessing the empirical disclosure risk of a model through
+> L75: This work was supported by UK Research and Innovation as part of the Data and Analytics Research Environments UK (D
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d59bef82cea4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9937e16e6722` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # EricRhysTaylor/radial-timeline
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护 · 中文 README
 
-**为小说作者把稿件场景排成环形时间线的 Obsidian 插件**
+**给小说作者的 Obsidian 插件：以放射状时间线可视化全书场景结构**
 
-Obsidian 桌面端插件，将手稿场景按幕、副线、叙事或时间顺序排布为径向时间线，提供四种视图模式（进度/叙事/时间线/Gossamer），并以 Obsidian Bases 表格与 Canvas 分支呈现同一数据。支持导出 Word/PDF（基于 Pandoc，四种内置版式或自定义 LaTeX 模板）、社区分享与读者逐幕反馈。AI 功能（场景故事分析）默认关闭，需在设置中启用并配置云端 API key 或本地 AI 服务器。许可为非商业专有许可，GitHub 上的增强内容分开放与闭源两类。
+Obsidian 桌面插件，将手稿场景按幕、支线情节、叙事顺序或时间顺序排布成放射状时间线，每个环代表一条支线情节，悬停显示梗概与 AI 故事脉动；提供四种视图模式（进度/叙事/纪年/Gossamer）、Timetable 表格视图、Canvas 支线泳道、四条时间线追踪（叙事/纪年/写作进度/修订阶段）。AI 功能默认关闭，需在设置中启用并配置云端 API key 或本地 AI 服务器。支持导出 Word/PDF（Pandoc）、社区分享与读者反馈，桌面端专用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Obsidian 桌面端插件，将手稿场景按幕、副线、叙事或时间顺�
 
 ## 能力要点
 
-- 径向布局呈现幕/副线/叙事顺序/时间顺序四种核心时间线
-- AI 故事分析默认关闭，支持云端 API key 或本地 AI 服务器两种配置
-- 通过 Pandoc 导出 Word/PDF，可导入自定义 LaTeX 模板
-- 提供 9 种语言的界面目录，含简体中文
+- 场景按幕、支线、叙事或时间顺序的放射状可视化，四视图模式切换
+- AI 功能默认关闭，可配置云端 API key 或本地 AI 服务器
+- 导出 Word/PDF，支持自定义 Pandoc LaTeX 模板
+- 时间线可分享至社区，逐场景向读者开放并收集反馈
 
 ## 适用场景
 
-- 在环形视图里检查 B 线与主线的交织结构
-- 按写作进度与修订阶段追踪场景状态
-- 把 Obsidian 笔记整理成书稿并导出 Word/PDF
-- 将进行中的书稿逐场景分享给选定的读者收集反馈
+- 把整本小说的幕结构与支线情节摊在一张可视化图上检视
+- 追踪各场景的写作进度与修订阶段
+- 将手稿导出为 Word 或 PDF 出版格式
+- 向读者逐场景分享进行中的书稿并收集逐条反馈
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:写作/创意工具
 
 ## 证据(README 行号)
 
-> L110: Radial Timeline is a **desktop-only** Obsidian plugin.
-> L124: - AI ships **off by default** — new installs make no AI connection and transfer no data until you enable **Setting
+> L26: Radial Timeline® arranges your scenes by act, subplot, narrative or chronological order in a striking radial layout
+> L109: Radial Timeline is a **desktop-only** Obsidian plugin.
+> L123: - AI ships **off by default** — new installs make no AI connection and transfer no data until you enable **Setting
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6e82d47f2a8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cb1f8e05c922` · [字段定义](../../DATASET.md)*

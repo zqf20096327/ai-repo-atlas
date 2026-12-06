@@ -2,9 +2,9 @@
 
 ⭐ 40 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
 
-**让编码 agent 通过 MCP 读写 OutSystems 11 应用的技能包**
+**让编码代理经本地 MCP 服务器读取与演进 OutSystems 11 应用的技能包**
 
-OutSystems 官方发布的 MCP 技能仓库：分发 SKILL.md 技能与跨工具 agent 指令，使 Claude Code、GitHub Copilot、Cursor、Kiro、Codex CLI 等编码 agent 通过内嵌于 Service Studio（11.55.91 及以后）的本地 MCP server，经 OutSystems Model API 读取与修改 O11 应用模型。读取能力已 GA，写入能力为 Beta 且每次写入需经 Compare-and-Merge 窗口审查。运行需本机安装 Service Studio 并手动启动 MCP server，安装脚本仅面向 Claude Code，其他工具需手动复制。
+OutSystems 官方发行的技能仓库：通过内嵌于 Service Studio（11.55.91+）的本地 MCP 服务器，向 MCP 兼容编码代理暴露 O11 应用模型的读取与写入工具。读取能力（数据模型、界面、Server Action、查询等）已 GA，模型写入（实体/界面/操作变更及 oml 合并、发布）为 Beta，写入默认经 Service Studio 的 Compare-and-Merge 窗口人工审核。仓库提供 SKILL.md 技能、AGENTS.md 指令及各代理的 MCP 配置示例，全部本地运行，支持离线环境。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ OutSystems 官方发布的 MCP 技能仓库：分发 SKILL.md 技能与跨工具
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 Service Studio 内嵌本地 MCP server 读写 O11 应用模型
-- 读取能力 GA，写入能力 Beta 且经 Compare-and-Merge 审查
-- SKILL.md/AGENTS.md 跨工具标准，支持 Claude Code、Copilot、Cursor、Kiro、Codex 等
-- 本地运行，支持 on-premises 与 air-gapped 环境
+- 本地 MCP 服务器内嵌于 Service Studio 11.55.91 及以后版本，无需单独安装
+- 读取工具（getDataModel/getScreen/runQuery 等）GA，模型写入为 Beta 并经 Compare-and-Merge 审核
+- 同一技能适配 Claude Code、Copilot、Antigravity、Kiro、Codex CLI、Cursor 等多种代理
+- 提供 MCP 契约号版本机制，技能可随 Service Studio 版本自动提示更新
 
 ## 适用场景
 
-- 让编码 agent 分析、梳理现有 OutSystems 11 模块结构与依赖
-- 通过 agent 生成模块文档、发现死代码与安全风险
-- 在 O11 生命周期治理下用 agent 新建或修改实体、屏幕与动作
+- 让 AI 代理解释模块结构、梳理依赖关系并生成文档
+- 在既有 OutSystems 系统上做就地演进，不迁移不重写
+- 在本地/离线环境中让编码代理访问应用模型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ OutSystems 官方发布的 MCP 技能仓库：分发 SKILL.md 技能与跨工具
 
 ## 证据(README 行号)
 
-> L5: OutSystems 11 is the stable, trusted foundation your core operations run on. The OutSystems 11 MCP lets you moderniz
 > L20: |**Tool**|A local MCP server, embedded in Service Studio (11.55.91 and later) — the entry point for your agent.|
-> L22: |**Reach**|Any MCP-compatible agent; optimized today for Claude Code, and packaged for GitHub Copilot (CLI and VS C
+> L51: This repo distributes the OutSystems 11 MCP skill — it teaches your agent how to read and evolve the OutSystems 11 
+> L14: - **Open and neutral** — works with any MCP-compatible coding agent. Optimized today for Claude Code, with GitHub C
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `51763bd2398d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c7a5ced2813b` · [字段定义](../../DATASET.md)*

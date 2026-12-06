@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
 
-**为 AI 编程代理加装治理层的 CLI：TDD 方法、跨 AI 评审与 git 门禁**
+**给 AI 编码代理装上治理层：TDD 优先、跨 AI 审查与 git 门禁**
 
-面向使用 Claude Code、Codex、Copilot 等 AI 代理写代码的开发者，Karajan Code 安装一套代理须遵循的开发方法并用 git 钩子强制执行：先写失败测试、卡片先行、分支隔离；pre-commit 门禁要求另一个 AI 的评审结论绑定到 diff 的 sha256 才放行提交，第三 AI 仲裁分歧；Sentinel 钩子在 Claude Code 宿主上可在回合内阻断违规，其他宿主仍保持 git 门禁级别。另含本地 RAG 查询（Ollama 或内置 ONNX 嵌入）、隐私扫描、策略三层执行与 headless 多代理流水线。要求 git 和至少一个 AI 代理 CLI。
+Karajan 是运行在 AI 编码代理之上的开发治理环境：它为代理安装一套方法（先建卡、先写失败测试再写代码），并用 git 门禁强制执行——无另一 AI 对该 diff sha256 的批准 verdict，提交不得进入。机制包括提交前 SonarQube 静态扫描、跨 AI 审查与第三 AI 仲裁（安全发现不可覆盖）、RAG 代码库查询（本地 Ollama 或内置 ONNX 嵌入）、代理子进程最小权限、哈希链政策日志与三级强制层级。需 git 和至少一个代理 CLI；同步阻塞钩子目前仅 Claude Code 提供。npm/脚本安装，AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 跨 AI 评审绑定 diff sha256，无批准结论则提交被 pre-commit 拒绝
-- Sentinel 确定性钩子（零 LLM）阻断代理在违规未清时结束回合（限 Claude Code 宿主）
-- 本地 RAG：Ollama 或内置 ONNX 嵌入器，云端嵌入需敏感声明并 PII 脱敏
-- 九个内置评审代理，配额耗尽时带提示切换候选
+- pre-commit 门禁绑定跨 AI verdict 与 diff sha256，防止虚假通过
+- 内置九个审查代理，配额耗尽自动切换并提示
+- RAG 索引查询作为 MCP 工具接入代理（本地 Ollama 或内置 ONNX 嵌入）
+- 三级政策强制（工具时/提交时/合并时）与哈希链审计日志
 
 ## 适用场景
 
-- 让 AI 代理写代码时强制执行 TDD 与跨 AI 评审流程
-- 在 CI 中无人值守运行多代理流水线并阻止违规 diff 进入主干
-- 对 AI 产出的提交做隐私与安全门禁（密钥、个人数据拦截）
+- 让 AI 代理写代码的同时保持 TDD 流程与强制审查
+- 多代理开发团队需要交叉审查与仲裁机制
+- 防止个人数据或硬编码令牌随提交外泄
+- 对已有项目以 git 门禁形式接入治理而不更换代理
 
 ## 场景标签
 
-`代码审查` `RAG` · 领域:编码与开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5:  The environment that governs AI-driven development — your agent orchestrates, Karajan governs.
 > L15: Your AI agent (Claude Code, Codex, Copilot, Antigravity, Cursor…) writes the code. **Karajan governs how it happens
 > L20: - **Deterministic first, then cross-AI review** — `kj review --staged` runs SonarQube on the changed files before a
-> L25: - **Installing IS activating** — `kj env install` performs the enforcement itself (git hooks, verdict gate, tool ga
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cdb4ac52049e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `615efff1a840` · [字段定义](../../DATASET.md)*

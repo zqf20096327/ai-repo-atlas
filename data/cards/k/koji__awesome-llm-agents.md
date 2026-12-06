@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · 推送 2026-12-05 · [GitHub](https://github.com/koji/awesome-llm-agents) · [官网](https://koji.github.io/awesome-llm-agents/) · 个人维护
 
-**LLM agent 相关资源的策展清单，含框架、应用与提示工程**
+**面向 LLM/Agent 开发者的分类资源链接清单与浏览站**
 
-由 koji 维护的 awesome 类资源清单：聚合 ChatGPT、LLM、提示工程、agent 框架、编码工具、库及相邻资源的链接，条目以 data/entries.yml 为唯一数据源，经 scripts/generate.py（仅标准库）再生成分目录页面并构建可搜索过滤的浏览站点，部署于 GitHub Pages。条目按 16 个类别组织，覆盖 Agent 框架、应用、桌面应用、IDE/CLI 工具、MCP、闭源/开放权重/小型模型、提示工程等。面向寻找 LLM 生态资源的开发者和研究者。
+以链接策展形式组织的资源清单：覆盖 agent 框架、LLM 应用、桌面应用、IDE/CLI 工具、库与 SDK、MCP 资源、闭源/开源权重模型、本地推理引擎、prompt engineering 等十余个类别。数据以 data/entries.yml 为唯一来源，用仅依赖标准库的 Python 脚本重新生成分类页面，并自动部署到 GitHub Pages 形成可搜索、可筛选的浏览站点；维护者通过模板和 schema 文档保持新增条目格式一致。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 条目数据集中于 data/entries.yml，脚本再生成分目录页面（仅标准库）
-- 16 个类别组织，覆盖框架、应用、MCP、模型与提示工程
-- 提供可搜索过滤的在线浏览站点（GitHub Pages 自动部署）
+- 17 个类别的资源分类索引，含 Agent Frameworks、MCP、Local LLM Inference Engines 等
+- data/entries.yml 作为唯一数据源，脚本化生成分类页面
+- 基于 GitHub Pages 的可搜索可筛选浏览站点
+- 提供条目 schema 与模板规范以约束新增条目
 
 ## 适用场景
 
-- 查找 agent 框架、编码工具与 LLM 库的入口资源
-- 了解提示工程与 MCP 生态的资料分布
-- 按类别浏览开放权重与小型模型资源
+- 查找构建 agent 系统的框架与参考实现
+- 检索本地部署 LLM 的推理引擎与开源权重模型
+- 按类别浏览 ChatGPT 相关应用与工具生态
 
 ## 场景标签
 
@@ -37,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Curated links for ChatGPT, LLMs, prompt engineering, agent frameworks, coding tools, libraries, and adjacent resourc
+> L11: - `readme.md`: entry point and category index.
 > L21: |Category|Contents|Page|
 
 ## 星数曲线
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7b725b4c655b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e1ec363e10e3` · [字段定义](../../DATASET.md)*

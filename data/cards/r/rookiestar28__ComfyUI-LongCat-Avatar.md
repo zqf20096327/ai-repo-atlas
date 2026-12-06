@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rookiestar28/ComfyUI-LongCat-Avatar) · 个人维护
 
-**将 LongCat Avatar 音频驱动人像视频生成接入 ComfyUI 的自定义节点**
+**把 LongCat Avatar 音频驱动数字人生成接入 ComfyUI 的自定义节点包**
 
-把官方 LongCat Avatar 1.5/1.6 管线适配为 ComfyUI 自定义节点（共 9 个节点），支持 CUDA 推理、Whisper-large-v3 音频条件、蒸馏 LoRA 加载、单/多音频人像生成、.safetensors 单文件与分片 INT8 DiT 权重加载，并对官方 checkpoint 提供有界的自动下载。发行格式为 Registry 或 Git 自定义节点目录（非独立 wheel），提供示例 workflow，另有面向 Apple Silicon 的 macOS-MLX 测试分支。README 明确其验证仅为完成性与基本媒体健全性检查，未声称口型同步或画质指标。
+将官方 Avatar 1.5/1.6 管线适配为 ComfyUI 自定义节点，覆盖 Whisper-large-v3 音频条件、蒸馏 LoRA 推理、单/多音频头像视频生成、官方分片与 INT8 DiT 权重加载。提供有界的 DiT 块流式加载与 prefetch、已知官方权重的受限自动下载、常驻模型显存协调等运行时管理。支持九个节点与示例工作流，经 Registry/Git 目录分发；CUDA 推理为主，另提供 macOS-MLX 测试分支。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 适配 Avatar 1.5 与 1.6 两条官方管线为 ComfyUI 节点
-- 支持单音频与多音频（1.5）人像视频生成与 INT8 分片权重
-- 可选 comfy_kitchen 预构建 INT8 注意力内核，不满足时回退 SDPA
-- 提供 macOS-MLX 分支用于 Apple Silicon 测试
+- Avatar 1.5 与 1.6 双版本支持，五种权重加载模式（含 ConvRot INT8 单文件）
+- DiT 块流式加载与 CUDA stream prefetch，shard 级释放权重内存
+- 受限自动下载官方 checkpoint，含索引/分片/tensor-key 等校验
+- Apple Silicon MLX 测试分支（macOS-MLX）
 
 ## 适用场景
 
-- 在 ComfyUI 中用一段音频驱动生成人像说话视频
-- 用已有工作流编排 Avatar 1.5/1.6 的生成节点
-- 在 Apple Silicon 上试用 MLX 推理分支并反馈
+- 在 ComfyUI 中用一段音频加图片生成口型同步的头像视频
+- 多段音频拼接生成分段说话视频
+- 在显存受限主机上通过 INT8 权重与块流式加载运行生成
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # ComfyUI LongCat Avatar
 > L3: This repository adapts the official Avatar 1.5 and Avatar 1.6 pipelines to ComfyUI. It focuses on CUDA inference, Wh
-> L99: |Avatar 1.5 multi audio|Supported with `ai2v` only|
+> L62: A macOS inference branch, `macOS-MLX`, is available for Apple Silicon MLX testing. If you have a suitable Mac, plea
+> L76: Generation was observed separately, on a different host, on 2026-11-26: Windows, ComfyUI Core 0.46.0 (frontend pack
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d4b9fc2d0c72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8f86ad7193e6` · [字段定义](../../DATASET.md)*

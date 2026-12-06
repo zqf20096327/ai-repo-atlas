@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/molecule-dev/molecule) · [官网](https://www.molecule.dev/) · 组织维护
 
-**面向 AI 编码代理的可组合全栈 npm 包库，一行换供应商**
+**供 AI agent 接线的全栈可换装组件包目录（1900+ 包）**
 
-由 1,900+ 个 Apache-2.0 的 @molecule/* 包组成的 JavaScript/TypeScript 全栈包库，每个能力（auth、数据库、支付、邮件、AI、搜索等 80+ 类别）都藏在抽象接口后，通过 bond 机制在 src/bonds/ 中接线供应商，换供应商只改 import 不改调用代码。提供 mlcl CLI（search/add/swap/create/check）、molecule MCP 服务器与 molecule.dev IDE（内置 Synthase agent）。运行 npx mlcl setup 可为 Claude Code、Cursor 等编码代理一次性配置 MCP 服务器、技能与约定。
+一个面向 AI 编码 agent 的 TypeScript 全栈组件集：1900+ 包覆盖 150+ 类别，含后端服务、多框架前端、UI、移动端与 CI 等。核心机制是 Core+Bond 模式——能力拆为核心接口与厂商实现，换供应商只改一处 import；配套 `mlcl` CLI 与 MCP server，让 agent 搜索、读文档、安装并接线包，附源码生成的文档以降低模型接错概率。要求 Node.js >= 22，Apache-2.0 许可，可从 molecule.dev 导出项目。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 1,900+ 个 @molecule/* 包，全部发布在 npm，Apache-2.0 许可
-- bond 系统将供应商接线集中在 src/bonds/，npx mlcl swap 一行换供应商
-- 每个包的 README 从源码 JSDoc 生成，保证文档与代码一致
-- npx mlcl setup 为多种编码代理注册 MCP 服务器与约定
+- Core+Bond 抽象接口：一行 import 切换供应商（如 PostgreSQL→MySQL→SQLite）
+- mlcl CLI 与 MCP server：setup/search/docs/add/swap/check/create 工作流
+- React/Vue/Svelte/Solid/Angular/React Native 共享同一核心接口
+- 源码生成文档，面向 agent 的接线约定（--inject 写入 src/bonds/）
 
 ## 适用场景
 
-- 在已有 JS/TS 项目中按能力查找并一键接入 auth、支付、数据库等包
-- 让 AI 编码代理优先复用现成包而不是手写通用能力
-- 更换数据库或邮件供应商而不改动应用代码
-- 从模板或文字描述生成完整 Express + 前端项目并随时导出
+- 让 AI 编码 agent 按需为项目添加数据表、订阅支付、邮件等功能
+- 以后需要换邮件/数据库供应商时不重写应用
+- 用 npx mlcl create 从零搭建一个全栈应用
+- 为内部服务按同一契约编写私有 bond
 
 ## 场景标签
 
- · 领域:开发工具/全栈框架
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: - **What it is.** An open-source library of 1,900+ composable `@molecule/*` packages for JavaScript and TypeScript 
-> L57: AI coding tools work best with clean, consistent, well-documented codebases. Molecule is an AI-first composable pac
+> L147: ## For AI Agents
+> L149: Fits almost any JS/TS project (existing or new, B2B SaaS, API, web, mobile, internal tools). Use `@molecule/*` pac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d40036bd84e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e0d2dd2c9fd1` · [字段定义](../../DATASET.md)*

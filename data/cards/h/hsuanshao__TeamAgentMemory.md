@@ -2,16 +2,16 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/hsuanshao/TeamAgentMemory) · 个人维护 · 中文 README
 
-**团队 AI agent 的自托管长期记忆服务，Rust 编写**
+**自托管团队级 AI agent 长期记忆服务（Rust）**
 
-面向团队场景的自托管记忆服务器：为 Claude Code、Codex、Antigravity、Hermes 及任意 MCP 客户端提供跨会话持久记忆。采用 L0→L3 分层记忆（原始对话→事实→场景→persona），后台异步调用任意 OpenAI 兼容 LLM 或本地 CLI 做蒸馏，召回时组合 BM25 与向量检索（RRF 融合）。提供部门/团队/成员三级隔离，私有对话不出成员、共享场景与 persona 由团队共用。存储默认 SQLite，可扩展到 PostgreSQL+pgvector+Redis，通过 install.sh 与 Docker Compose 部署，含 Monitor Panel 与 amem CLI。许可为 BUSL-1.1。
+用 Rust 编写的自托管记忆服务，为在团队中协作的 agent（Claude Code、Codex、Antigravity、Hermes 及任意 MCP 客户端）提供跨会话的持久记忆。捕获每次对话并在后台蒸馏为 L0→L3 分层结构（对话、事实、场景、persona），召回采用 BM25+向量混合检索与 RRF 融合；按部门/团队/成员做隔离，个人对话保持私有，agent 学到的知识在使用者间共享。存储支持 SQLite 或 PostgreSQL(pgvector)，LLM 端点可为任意 OpenAI 兼容 API 或本地 CLI，部署走 Docker 与 install.sh。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- L0→L3 分层记忆：对话→事实→场景→persona 的后台蒸馏
-- BM25+向量混合召回（RRF k=60，无 embedding 时回退 BM25）
-- 部门/团队/成员三级隔离，服务端授权层强制执行
-- 中文全文检索用重叠 CJK bigram 分词，无需词典
+- L0→L3 分层记忆：对话→事实→场景→persona 后台异步蒸馏
+- BM25+向量+RRF 混合召回，中文 FTS5 使用 CJK bigram 分词
+- 部门/团队/成员/agent 四级隔离与授权层，共享与私有可配置
+- amem CLI 通过 hooks 接入 Claude Code/Codex 等并以 MCP 提供召回
 
 ## 适用场景
 
-- 让团队的编程 agent 记住项目约定、决策与常见问题
-- 每个成员保留私有对话，同时共享 agent 积累的团队上下文
-- 在企业内网自托管记忆服务，数据不离开自己的服务器
+- 为团队协作的 AI agent 建立跨会话共享的长期记忆
+- 保持成员个人对话私有同时沉淀团队共同知识
+- 内网自托管部署记忆与蒸馏模型，数据不出内部网络
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L15: **Self-hosted long-term memory for teams that work with AI agents.** AgentMemory gives Claude Code, Codex, Antigrav
-> L44: - **Your data stays with you.** Memory, database and even the distillation model can all run inside your network. T
 > L46: - **Memory that compounds.** Raw turns (L0) are distilled into facts (L1), consolidated into scenes (L2) and summar
+> L51: - **One client for every agent.** The `amem` CLI plugs into Claude Code, Codex, Antigravity and Hermes hooks, and s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `dc7698d6c111` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `01047bd7c6a7` · [字段定义](../../DATASET.md)*

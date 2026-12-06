@@ -2,9 +2,9 @@
 
 ⭐ 42 · HTML · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/MaxonT/awesome-agent-workflows) · 个人维护 · 中文 README
 
-**按星标排名的 AI agent 框架与工作流项目清单（中英双语）**
+**按星标排序的 AI agent 框架与工作流项目双语目录，定时自动更新**
 
-从 GitHub 收集知名 agent、harness 与 workflow 项目，去重、链接校验后按 star 数排名，分 Top Picks、Coding Agents & Harnesses、Agent Frameworks、Workflow Platforms、Patterns & Guides 五大类组织，每条含星数、语言、更新时间与描述。中英双语呈现，由程序定时自动再生成以保持数据新鲜。面向需要选型或了解 agent 生态的开发者，本身不提供安装或运行方式。
+从 GitHub 采集、去重、链接校验后按星标数排名（新旧度破平局）生成的双语清单，分四类组织条目：Coding Agents & Harnesses、Agent Frameworks、Workflow Platforms、Patterns & Guides，每条目含星标、语言、更新日期与描述。清单按计划任务自动重新生成以保持数据新鲜，提供演示视频与交互式版本，README 为英文与简体中文双语。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五大类别组织条目并按 star 排名
-- 去重与链接校验的自动化收集流程
-- 定时自动重新生成保持数据新鲜
-- 中英双语列表与交互式版本
+- 四类组织：coding agent harness、agent 框架、工作流平台、设计模式指南
+- 中英双语 README
+- 从 GitHub 采集、去重并做链接校验，按星标排名
+- 按计划任务自动刷新星标数据
 
 ## 适用场景
 
-- 挑选 AI agent 框架或工作流平台时按星标浏览候选
-- 了解 coding agent 与 harness 生态的项目分布
-- 查找 agent 设计模式与学习资源
+- 寻找可用的开源 agent 框架或 coding agent 工具
+- 了解 agent 工作流平台的生态分布与热度
+- 查找 agentic 设计模式与学习教程资源
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e5b8f888104a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e68f1f2527cb` · [字段定义](../../DATASET.md)*

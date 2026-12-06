@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
 
-**面向研究者的嵌入向量 ANN 搜索算法基准框架**
+**向量索引/ANN 算法的可扩展基准测试框架**
 
-使用现代嵌入数据集对近似最近邻搜索算法进行基准评测的可扩展框架，覆盖 30 余种算法实现，区分分布内与分布外数据集，支持 8 位整数与二进制量化数据集。评测在单核 CPU 与 NVIDIA GPU 上运行，通过 Apptainer/Singularity 容器构建各算法镜像，支持 Slurm 与 NUMA 的 HPC 环境。结果发布于项目网站，评测方法发表于 DMLR 期刊。明确不评测向量数据库或云服务。
+用现代 embedding 数据集对近似最近邻搜索算法做基准测试的框架。提供 11 个同分布与 8 个异分布数据集（含量化与多向量），收录 30 余种算法实现；支持 8-bit 整数与二进制量化数据、Slurm/NUMA 的 HPC 环境及 GPU 算法。通过 Apptainer 容器构建各算法镜像，run.py 驱动基准、export/plot 脚本导出与绘图，结果发布在配套网站上。明确不对向量数据库或云服务做基准。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 30 余种 ANN 算法的统一评测，含 graph/clustering/tree/hashing/quantization 标签过滤
-- 19 个分布内 + 8 个分布外嵌入数据集，含文本、图像、多向量与注意力数据
-- 支持 8-bit 与 binary 量化数据集评测及 GPU 算法
-- 支持 Slurm/NUMA 的 HPC 环境与容器化算法镜像构建
+- 30+ 种 ANN 算法的统一基准与按标签（graph/quantization 等）筛选
+- 同分布与异分布共 19 个 embedding 数据集，含多向量与 Attention 类型
+- 支持 Slurm/NUMA 的 HPC 运行与 NVIDIA GPU 算法
+- 可扩展：按指南添加新算法、新数据集
 
 ## 适用场景
 
-- 为新增向量索引算法提供标准化评测与对比
-- 在 HPC 集群上批量运行 ANN 基准任务
-- 按 quantization 等标签筛选同类算法绘制对比图
+- 在自建数据集上评测新 ANN 算法与已有实现
+- 在 HPC 集群上批量运行向量索引基准
+- 复现或浏览官方发布的基准结果并绘图对比
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `736cc97fb07a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `41c833e54948` · [字段定义](../../DATASET.md)*

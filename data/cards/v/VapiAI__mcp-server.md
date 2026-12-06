@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VapiAI/mcp-server) · [官网](https://vapi.ai/) · 组织维护
 
-**让任意 MCP 客户端接入 Vapi 构建语音助手与电话 Agent 的服务器**
+**让任意 MCP 客户端接入 Vapi 构建语音助手与电话 agent**
 
-Vapi 官方的 Model Context Protocol 服务器，将 Vapi 平台能力封装为 29 个工具供 MCP 客户端调用：助手 CRUD、发起/查询外呼电话、电话号码与自定义工具管理、公共技能检索、以及针对语音助手的模拟测试套件。支持官方托管端点（Bearer API key 认证）和本地 stdio 运行（npx 启动，需设置 VAPI_TOKEN）。提供 Codex、Claude Code、Claude Desktop、Cursor 等客户端的配置示例；工具输入校验基于 Vapi 公开 OpenAPI 规范的本地快照。
+Vapi 官方提供的 MCP 服务器，封装 31 个工具，使支持 Model Context Protocol 的客户端（Claude Code、Codex、Cursor、VS Code 等）能通过自然语言管理 Vapi 语音 agent 平台：创建/更新助手、发起外呼、管理电话号码、自定义函数工具、搜索公开技能，以及对助手运行模拟测试与目标/通话健康分析。默认使用 Vapi 托管的远程服务器（仅需 API key），也可经 npx 在本地以 stdio 运行；本地开发需 npm 环境与构建测试脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Vapi 官方的 Model Context Protocol 服务器，将 Vapi 平台能力封装为
 
 ## 能力要点
 
-- 提供托管端点 mcp.vapi.ai/mcp，无需本地安装即可接入
-- 29 个工具覆盖助手、外呼、电话号码、函数工具与模拟测试
-- 支持动态变量注入（{{variableName}}）与默认日期时间变量
-- 本地 stdio 服务器经 npx 运行，与托管端点使用同一套工具
+- 31 个 MCP 工具覆盖助手、外呼、号码、函数工具与模拟测试管理
+- 提供托管远程服务器（Streamable HTTP），无需本地安装
+- 支持 create_call 中的动态变量注入与默认日期/时间变量
+- Goals 与 Call Health 工具默认关闭，需环境变量开启
 
 ## 适用场景
 
-- 在 Claude Code/Cursor 等 MCP 客户端中创建和管理 Vapi 语音助手
-- 通过对话发起外呼电话（如预约提醒）
-- 为语音助手配置模拟来电测试脚本与评估
+- 在 Claude Code/Cursor 中对话式管理 Vapi 语音助手
+- 通过 agent 发起和管理外呼（如预约提醒）
+- 用模拟调用者批量测试语音助手的应答表现
+- 查询 Vapi 文档获取当前接口用法
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Vapi 官方的 Model Context Protocol 服务器，将 Vapi 平台能力封装为
 ## 证据(README 行号)
 
 > L3: Build AI voice assistants and phone agents with Vapi from any agent or app that speaks the Model Context Protocol.
-> L7: **You don't need to clone, install or run anything.** Vapi hosts this server for you:
 > L110: npx -y @vapi-ai/mcp-server
+> L228: The catalog contains 31 tools. Simulation lists default to 50 results.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `264a10dc630a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `01d1c9e8eaba` · [字段定义](../../DATASET.md)*

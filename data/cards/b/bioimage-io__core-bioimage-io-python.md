@@ -2,15 +2,15 @@
 
 ⭐ 40 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bioimage-io/core-bioimage-io-python) · [官网](https://bioimage-io.github.io/core-bioimage-io-python) · 组织维护
 
-**加载、运行与打包 bioimage.io 模型的 Python 库**
+**生物图像模型的加载、预测与打包 Python 库**
 
-bioimageio.core 是实现 bioimage.io 模型预测的 Python 包，包含标准化的前处理与后处理操作，模型以 bioimageio.spec 资源描述格式表示。另提供模型权重格式转换和用于预处理的选定数据集统计计算功能。面向生物影像分析开发者，提供 Colab 示例笔记本与 bioimageio CLI；日志基于 loguru，可用 LOGURU_LEVEL 环境变量控制。
+bioimageio.core 是一个 Python 包，实现对 bioimage.io 模型的预测，包含标准化的前后处理操作；模型以 bioimageio.spec 资源描述表示。此外提供模型权重格式转换功能与用于预处理的数据集统计量计算。通过 PyPI 与 conda 分发，提供 Colab 示例笔记本演示资源描述的保存、加载与格式校验，开发环境可用 conda 加 pip install -e 搭建，日志基于 loguru 并可通过 LOGURU_LEVEL 环境变量控制。项目声明使用 AI 辅助开发（aidecl.yaml）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ bioimageio.core 是实现 bioimage.io 模型预测的 Python 包，包含标准�
 
 ## 能力要点
 
-- 实现 bioimage.io 模型预测，含标准化前/后处理
-- 模型权重格式转换功能
-- 计算用于预处理的选定数据集统计
-- 提供 bioimageio CLI 与 Colab 示例笔记本
+- 实现 bioimage.io 模型的预测及标准化前后处理
+- 提供模型权重格式转换与数据集统计量计算
+- 模型以 bioimageio.spec 资源描述标准化表示
+- 提供 Colab 示例笔记本与 bioimageio CLI
 
 ## 适用场景
 
-- 在 Python 中加载并运行 bioimage.io 格式的生物影像模型
-- 转换模型权重格式以适配不同推理环境
-- 为模型预处理计算数据集统计量
+- 加载并运行 bioimage.io 上的生物图像分析模型
+- 在不同权重格式间转换模型
+- 校验和打包生物图像模型资源描述
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L11: `bioimageio.core` is a python package that implements prediction with bioimage.io models
-> L15: In addition bioimageio.core provides functionality to convert model weight formats
+> L12: including standardized pre- and postprocessing operations.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4d11e52c17e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `90fa6b7ced55` · [字段定义](../../DATASET.md)*

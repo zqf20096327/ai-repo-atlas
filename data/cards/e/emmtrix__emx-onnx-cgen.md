@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/emmtrix/emx-onnx-cgen) · [官网](https://www.emmtrix.com/wiki/emmtrix_ONNX-to-C_Code_Generator) · 组织维护
 
-**面向嵌入式与安全关键系统的 ONNX 转 C 编译器**
+**把 ONNX 模型编译为嵌入式可审计 C 代码的确定性编译器**
 
-将 ONNX 模型编译为可移植、确定性的 C 代码，生成的代码不依赖操作系统服务或外部运行时，可通过静态存储类选项实现完全免动态分配，适用于裸机、RTOS 及需认证的资源受限目标。提供 CLI（compile/verify 两个子命令）、ONNX backend 接口两种使用方式，可与 ONNX Runtime 做端到端数值验证；作为 emmtrix Edge AI Compiler 的正确性优先前端，后者再做目标优化。模型需静态形状导出。
+面向嵌入式与安全关键系统的 ONNX 转 C 编译器：将模型编译为静态、可审计的 C 代码，默认无动态内存分配、无操作系统依赖与外部运行时，支持标准 ONNX opset 26。覆盖从微控制器小型网络到十亿参数级小型语言模型（含 KV cache 持久状态缓冲）的场景，输出内存报告并可与 ONNX Runtime 做端到端验证比对。PyPI 安装，GitHub 发布另附免 Python 的独立二进制；面向深度嵌入式、RTOS 及边缘设备开发者。
 
 ## 筛选速览
 
@@ -15,31 +15,32 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 编译生成无 OS 依赖、仅用标准 C 头文件的静态 C 代码
-- 支持 ONNX opset 26 标准算子集，覆盖率 >99%，列入官方 ONNX Backend Scoreboard
-- 位稳定代码生成，输出适合认证与代码审查
-- GitHub release 附独立二进制包与 CycloneDX 1.6 SBOM
+- 静态、编译期已知内存布局，默认无需分配器
+- 确定性控制流与位级可复现的代码生成，生成可审计 C 代码
+- 支持 opset 26，官方 ONNX 后端模型覆盖 >99%
+- 模型动物园提供 270M–1.2B 十个 SLM 的一键编译
 
 ## 适用场景
 
-- 把深度学习模型部署到微控制器裸机固件
-- 为需要认证的安全关键系统生成可审计的推理代码
-- 在 flash 受限的嵌入式场景将大权重外置为 .bin 文件加载
+- 把 ONNX 模型部署到无 OS 的裸机固件或 RTOS 设备
+- 在边缘设备上以自包含 C 代码运行小型语言模型
+- 需要可审计生成代码的安全关键认证项目
+- 用 ONNX Runtime 验证编译输出的正确性
 
 ## 场景标签
 
- · 领域:AI 编译器/边缘部署
+ · 领域:嵌入式/编译工具链
 
 ## 证据(README 行号)
 
-> L7: **emmtrix ONNX-to-C Code Generator (emx-onnx-cgen)** compiles ONNX models to portable, deterministic C code for deep
-> L40: - Serve as the correctness-first ONNX front end for the emmtrix Edge AI Compiler, which takes this C code and optim
-> L50: - CLI for ONNX-to-C compilation and verification.
+> L7: **emmtrix ONNX-to-C Code Generator (emx-onnx-cgen)** compiles ONNX models to portable, deterministic C code: from ti
+> L41: - Clean, pass-based compiler architecture (import → normalize → optimize → lower → emit).
+> L54: - CLI for ONNX-to-C compilation and verification.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d638a9dfecd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d903aa1a4b54` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # zhixuli0406/DuDuClaw
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 个人维护 · 中文 README
 
-**把 AI 编码 CLI 接入 11 个聊天渠道的托管网关**
+**把 AI 编码 CLI 接入 11 个聊天渠道的自托管 Agent 网关**
 
-DuDuClaw 是一个 Rust 单二进制网关，将 Claude Code、Codex 等 AI 命令行工具接入 Telegram、LINE、Discord 等 11 个消息平台，附独立评审器审查产出、成本日志与本地记忆（SQLite 时序记忆 + HippoRAG-lite 检索）。核心机制：MCP（JSON-RPC 2.0）桥接 AI 运行时，253 个 MCP 工具跨后端共享，多账号轮换与跨提供商 failover。不自带 LLM，需先装受支持的 CLI 或提供 OpenAI 兼容 API key。提供 Tauri 桌面应用、npm 安装、Yocto 整机镜像（pre-GA）与源码构建四种安装路径。
+以单个 Rust 二进制运行的自托管网关：将 Claude Code、Codex 等 CLI 后端作为『AI 员工』接入 Telegram、LINE、Discord、Slack、飞书等 11 个消息渠道，内置多账号轮换与跨提供商故障转移、SQLite 时序记忆与知识图谱检索、253 个 MCP 工具、Web 仪表盘。结果由独立评审环节复核，成本逐条记录，配置与记忆留在本地。需自备 AI 后端（CLI、API key 或本地 OpenAI 兼容服务），本体不含 LLM。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ DuDuClaw 是一个 Rust 单二进制网关，将 Claude Code、Codex 等 AI 命�
 
 ## 能力要点
 
-- 11 个消息渠道接入，per-agent bot token，热启动/停止
-- 253 个 MCP 工具（stdio 与 HTTP/SSE 传输），跨 Claude/Codex/Grok/OpenAI 兼容运行时共享
-- SQLite 时序记忆 + HippoRAG-lite 知识图谱检索 + 艾宾浩斯遗忘曲线归档
-- 本地推理支持 llama-server/Ollama/vLLM/llamafile 等 OpenAI 兼容服务器
+- 单 Rust 二进制内置渠道路由、记忆、安全策略与 Web 仪表盘
+- 11 个运行时后端可切换，上下文在后端切换后保留
+- 253 个 MCP 工具通过 stdio 与 HTTP/SSE 传输，可作独立 MCP 记忆服务器
+- SQLite 时序记忆 + HippoRAG-lite 图检索 + 遗忘曲线归档
 
 ## 适用场景
 
-- 让团队通过 Telegram/LINE/Discord 与 AI agent 协作交付任务
-- 在多个 LLM CLI 后端间切换并保留会话上下文
-- 自托管部署，配置与记忆数据留在本机
-- 通过 OpenAI 兼容服务器接入本地模型，无需云账号
+- 让团队在 Telegram/Discord/飞书里直接使用编码 Agent
+- 多个 Agent 分担不同岗位任务并支持定时派发
+- 本地运行模型时无需云账号即可驱动 Agent
+- 用任务板把工作交接给 AI 并跟踪进度
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` · 领域:编码与开发
+`编码 Agent` `聊天机器人` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: DuDuClaw turns AI command-line tools such as Claude Code and Codex into AI employees who actually deliver: they staf
+> L9: All you need is one Rust binary. Channel routing, conversation memory, multi-account rotation, behavioral guardrails
 > L47: The AI runtime is the brain, DuDuClaw is the plumbing, and MCP (JSON-RPC 2.0) is the bridge. Swap the brain, keep t
-> L50: AI Runtime (brain) — Claude Code / Codex / Grok / … (10 CLIs) / OpenAI-compat
+> L152: |Channels|11 channels (Telegram / LINE / Discord / Slack / WhatsApp / Feishu / Google Chat / Teams / WeCom / DingT
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d5eece111cbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e0d0e86e2c75` · [字段定义](../../DATASET.md)*

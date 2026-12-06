@@ -2,9 +2,9 @@
 
 ⭐ 39 · F# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Neftedollar/FsLangMCP) · 个人维护
 
-**给 AI 编程 Agent 的 F# 语义工具 MCP 服务器**
+**为 AI 编码代理提供 F# 语义级编译器智能的 MCP 服务器**
 
-面向 Claude Code、Cursor、Copilot、Codex 等 AI 编程代理的 MCP 服务器，通过 F# 编译器服务（FCS 进程内 + FSAC LSP）提供语义级代码智能，替代文本搜索：跨项目符号查找、可信编译判定（clean/errors/unknown）、类型查询、重命名预览、死代码与公共 API 分析等，共 35 个工具、8 组。安装需 .NET SDK 10+，通过 dotnet tool 全局安装，bootstrap 命令会安装指定版本的 FSAC、ProjInfo 与 Fantomas。支持多 agent 并行使用（FCS 工具按项目缓存），LSP 工具强制串行。
+FsLangMCP 是一个 MCP 服务器，通过进程内 FCS（F# Compiler Service）与 FSAC LSP，为 Claude Code、Cursor、Copilot、Codex 等编码代理提供基于真实编译器的 F# 语义工具，共 35 个工具分 8 组，覆盖跨项目符号查找、编译检查、类型解析、语义重命名预览、死代码清单、诊断解释、项目概览、NuGet 程序集类型枚举等。安装方式为 dotnet 全局工具，前置要求 .NET SDK 10+，通过 --bootstrap-tools 安装匹配版本的 FSAC、ProjInfo、Fantomas。A/B 测试报告称可降低代理回退到 grep 的比例。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 基于 FCS/FSAC 真实编译器语义的符号解析，替代 grep
-- 35 个工具覆盖查找、编译判定、诊断修复、重构预览、公共 API 与 NuGet 类型枚举
-- bootstrap 机制按发行版固定 FSAC/ProjInfo/Fantomas 版本
-- 支持多 agent 并行（FCS 工具按 projectPath 隔离缓存）
+- 35 个 MCP 工具分 8 组：find/check、导航理解、诊断修复、重构预览、审查清理、分析器、NuGet 类型、精确位置辅助
+- 基于 FCS 进程内编译与 FSAC LSP 双通道，check 返回 clean/errors/unknown 类型化判定
+- 重构影响预览（blast-radius）与语义重命名预览，不写入磁盘
+- 内置 Workstation GC + Concurrent GC 配置，支持并行代理使用的项目路径隔离缓存
 
 ## 适用场景
 
-- 让 AI 编程 Agent 用语义搜索定位 F# 符号而非文本 grep
-- Agent 编辑 F# 代码后快速获得编译判定与诊断修复建议
-- 重构前预览语义重命名与影响范围
-- 审计 F# 项目的死代码与公共 API 变化
+- 让 AI 编码代理对 F# 项目做跨项目语义查找与编译验证
+- 在重构前预览符号重命名与影响的测试/公共 API 范围
+- 为代理解释编译器诊断代码并建议修复与 open 指令
+- 扫描死代码与 API 签名漂移用于代码审查清理
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: # FsLangMCP — semantic F# for your AI coding agent
-> L3: **Stop your agent grepping F#.** Give it the real compiler: cross-project `find`, a trustworthy `check` verdict, typ
 > L20: Text search misses the semantics F# depends on — partial application, aliased `open`s, shadowed bindings, cross-pro
+> L41: Add to your MCP client config:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9954569305f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `18202a23ae7c` · [字段定义](../../DATASET.md)*

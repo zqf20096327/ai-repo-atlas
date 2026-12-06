@@ -4,7 +4,7 @@
 
 **Milvus 向量数据库的 C++ 客户端 SDK**
 
-为 Milvus 数据库提供 C++ 接入的客户端开发包，提供 MilvusClientV2 请求/响应式 API 与保留兼容的旧版 MilvusClient。以源码构建方式交付，使用 CMake 与 Conan 2 管理依赖，安装后导出 CMake 包供应用链接；仓库附带 tutorial 目录下 8 个由浅入深的独立项目示例与 examples 目录中的可运行示例，覆盖连接、建集合、插入、加载、检索等流程。要求 C++14 编译器（GCC 9.4+/Clang 5+/MSVC 2017+）、CMake 3.16+ 与 Python 3。
+为 Milvus 提供的 C++ 客户端开发包，支持连接 Milvus 服务器、创建集合、插入数据、加载与搜索等操作。提供 V1（维护模式）与 MilvusClientV2 两套 API，推荐新应用使用 V2。通过 CMake 或 Conan 2 构建安装，支持 gRPC 消息 gzip 压缩，附带从入门到进阶的 8 个独立教程项目与多个可运行示例，并给出 SDK 版本与 Milvus 各发行版的兼容对照表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 MilvusClientV2 当前 API 与维护模式的旧版 MilvusClient API
-- 支持 Conan 2 与 CMake/FetchContent 三种集成方式
-- 连接级 gRPC gzip 消息压缩配置
-- 8 个独立 CMake/Conan 教程项目与多个可运行示例
+- MilvusClientV2 请求/响应式 API，V1 API 保留兼容并处于维护模式
+- 源码构建（CMake/Conan 2）与 make install 安装
+- gRPC 出站消息 gzip 压缩支持
+- 8 个独立 CMake/Conan 教程项目与 v2 示例集
 
 ## 适用场景
 
-- 在 C++ 应用中连接 Milvus 并执行向量数据的增删查
-- 按教程项目学习集合、Schema、索引、DML/DQL 等操作流程
-- 将 SDK 作为 Conan 包或 CMake 目标集成进现有工程
+- 在 C++ 应用中连接 Milvus 进行向量数据写入与检索
+- 从源码构建并集成 SDK 到现有 CMake/Conan 项目
+- 按教程学习集合、Schema、索引与 DML/DQL 操作
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Milvus C++ SDK
 > L6: The C++ SDK for Milvus.
 > L99: New applications should use `MilvusClientV2`, which provides the current request/response-style
-> L134: The following program connects to Milvus and then closes the connection:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `901ff6296300` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bdee87a1ba9b` · [字段定义](../../DATASET.md)*

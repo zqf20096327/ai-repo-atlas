@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/Aeroscience-Computations-Analysis-Lab/underPINN) · [官网](http://docs.underpinn.dev/) · 组织维护
 
-**给科研与工程用户：基于 JAX 的物理信息神经网络（PINN）求解 PDE 的模块化框架**
+**科研用户的 JAX 物理信息神经网络（PINN）求解框架**
 
-基于 JAX + Flax + Optax 的物理信息神经网络研究框架，用于 PDE 约束的学习与求解。提供 MLP/GatedMLP/FourierMLP/FBPINN 等网络架构，以及 FNO/DeepONet/CViT 神经算子；训练机制含 lax.scan 融合内核、RBA 自适应加权、多种残差自适应采样、可学习人工黏性激波捕捉、时间推进迁移学习、Gauss-Newton 二阶优化与完整的重启/恢复系统。内置 PDE 库覆盖 Burgers、扩散、Helmholtz、不可压/可压 Navier-Stokes、Carreau 血液流变等案例，几何模块含 NACA 翼型、圆柱、AAA 瘤体等。通过 XLA 在 CPU/GPU/TPU 上 JIT 编译运行，经 PyPI 安装。
+基于 JAX + Flax + Optax 的模块化 PINN 引擎，将经典配点法 PINN 与 FBPINN 域分解、注意力网络、KAN、残差自适应加权/重采样、冲击捕捉（可学习人工粘性）、反问题求解、时间步进迁移学习与断点续训系统组合在一起，经 XLA 在 CPU/GPU/TPU 上 JIT 编译并可微。内置 PDE 案例库覆盖 Burgers、扩散、波动、Helmholtz、不可压/可压 Navier-Stokes、湍流模型、Carreau 血液流变学及若干 ODE，另提供 FNO/DeepONet/CViT 神经算子与对应求解器、示例与 CLI。面向求解偏微分方程约束学习问题的研究者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- MLP/GatedMLP/FourierMLP/FBPINN 与 HybridAttention 架构，FBPINN 支持重叠子域分解
-- FNO1D/FNO2D/DeepONet/CViT 神经算子，一次训练泛化到 IC/PDE 参数分布
-- RBA 加权、RAR-D/RAD/QR-DEIM 自适应配点重采样、可学习人工黏性激波捕捉
-- RestartManager 完整断点续训：参数、优化器状态、损失历史与 MD5 配置校验
+- 多种网络架构可配置：MLP/GatedMLP/FourierMLP/FBPINN/PirateNet/PINNsFormer/PINNMamba/KAN
+- 神经算子支持：FNO1D/2D、DeepONet、CViT，配 OperatorLoss/DeepONetLoss 求解器
+- 训练机制：lax.scan 融合内核、RAR/RAD/QR-DEIM 自适应重采样、L-BFGS 精修、因果训练
+- RestartManager 断点续训与 resume CLI，自动关闭 XLA 预分配按需增长显存
 
 ## 适用场景
 
-- 求解流体力学 PDE（圆柱绕流、NACA 翼型、可压缩激波问题）
-- 做反问题，如从数据恢复热扩散率
-- 长时程非定常问题用时间推进迁移学习逐窗口训练
-- 用神经算子训练跨初始条件/参数泛化的代理模型
+- 求解正/逆问题，如从数据反推热扩散系数
+- 研究长时间非定常流动的窗口式时间步进迁移学习
+- 训练跨初始条件/参数分布泛化的神经算子
+- 复现激波捕捉与激波-边界层干扰等可压缩流算例
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `eb27be51ff24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1242026475d3` · [字段定义](../../DATASET.md)*

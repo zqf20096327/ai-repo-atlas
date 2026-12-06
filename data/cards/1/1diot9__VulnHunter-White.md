@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/1diot9/VulnHunter-White) · 个人维护 · 中文 README
 
-**面向安全研究者的 LLM 白盒漏洞挖掘 Agent**
+**给安全研究者的 LLM 白盒漏洞挖掘 Agent 平台**
 
-导入 GitHub 仓库或源码 zip 后，经多角色流水线（Recon→四条挖掘路径→Reviewer→可选 Verifier）完成漏洞挖掘与审核：支持启发式、快速扫描 Sink 回溯、历史漏洞绕过、无约束四种挖掘路径，靶场动态/局部 harness/纯静态三种验证方式，可选 FOFA 互联网复现与攻击链串联；产出中文报告、Advisory 与 CVE JSON。兼容 OpenAI Chat Completions/Responses、Anthropic Messages 协议接入模型商池（测试过 GLM、DeepSeek、百炼）。需 Python 3.11+、Node 20、Git，另提供 Docker 一键启动；模型需自行在设置页配置 API 才能运行。
+导入 GitHub 仓库或源码 zip 后，经 Recon→多路径挖掘（启发式/快速扫描 Sink 回溯/历史漏洞绕过/无约束）→Reviewer 审核→可选 FOFA 互联网验证与攻击链串联的多角色流水线产出漏洞报告。验证方式分纯静态、局部 harness 沙箱与 Docker 靶场动态三种；产出支持中文报告、Advisory 与 CVE JSON 格式，含产出日历与误报统计。需自行配置兼容 OpenAI/Anthropic 协议的 LLM 接口，可选功能（沙箱镜像、Semgrep、Debug MCP）需提前构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四条挖掘路径：启发式/快速扫描 Sink 回溯/历史漏洞绕过/无约束
-- 三种验证方式：Docker 靶场动态、局部 harness（L1/L2/L3）、纯静态
-- 可选 FOFA 互联网复现与攻击链串联，Human-in-the-loop 确认
-- 产出中文报告、Advisory、CVE JSON 与产出日历
+- 四条挖掘路径与三种审核验证方式（靶场动态/局部 harness/纯静态）
+- 支持赏金/全量/自定义三种挖掘模式，审计对象涵盖 Web 应用/组件库/混合
+- 漏洞产出含产出日历、中文报告/Advisory/CVE JSON，可追问报告
+- 模型商池多服务商配置，每项目可设 Token 用量上限与 Human-in-the-loop 确认
 
 ## 适用场景
 
-- 对开源仓库做白盒漏洞挖掘并生成报告/Advisory
-- 按历史漏洞绕过思路复检已修复代码
-- 通过靶场动态或局部 harness 验证漏洞可利用性
-- 串联多个漏洞形成攻击链并做互联网复现确认
+- 对 GitHub 开源仓库做白盒漏洞挖掘并生成 CVE/Advisory 报告
+- 结合 Docker 靶场对候选漏洞做动态复现验证
+- 通过 FOFA 对漏洞做互联网复现并串联攻击链
+- 从公开 GHSA 筛选可审计仓库进行批量审计
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L9: 基于 LLM 的白盒漏洞挖掘 Agent。四条挖掘路径（启发式、快速扫描 Sink 回溯、历史漏洞绕过、无约束）+ Docker 靶场 / 局部 harness / 静态验证，支持互联网复现与攻击链串联。
 > L13: **流水线概要**：Recon（代码地图、鉴权、历史漏洞、文件定权）完成后开始挖掘；创建时可勾选代码库（CodeGraph 源码图 + 可选 Jar Analyzer 业务 jar 图，默认关），开启后与 Recon 并列、地图 
+> L143: |LLM 接口|兼容 OpenAI Chat Completions、OpenAI Responses 或 Anthropic Messages|启动后在设置页填 Base URL、API Key、模型；没有模型无法跑 Agen
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `766b6a0e3e2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `499ba326aa2f` · [字段定义](../../DATASET.md)*

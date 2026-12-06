@@ -2,15 +2,15 @@
 
 ⭐ 57 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
 
-**AI agent 记忆跨系统传输与共享的开放协议规范**
+**AI agent 记忆可移植互操作的开源协议规范工作区**
 
-AI Disclosures Project 托管、IBM 与 Mozilla 共同召集的开放协议制定工作，目标是定义 AI 系统间传输与转换记忆的通用格式。仓库内容为工作规范（v0.6 编辑草案）、各方提案（Letta、IBM、Cognee 等 7 份）、原型代码与治理文档。规范聚焦记忆对象、交换语义、生命周期操作与来源追溯，存储后端与内部架构留给实现方。目前处于 1.0 之前阶段，尚无参考实现，首个目标场景为 coding-agent harness。
+AI Disclosures Project 托管、与 IBM 和 Mozilla 共同召集的开源协议倡议，目标是制定在 AI 系统间传输与转换 agent 记忆的协议 OMP。仓库内容为规范草案（v0.6）、多方提交的提案（Letta、IBM、Cognee 等）、原型代码与治理文档；pre-1.0 阶段尚无参考实现，首个目标是 coding-agent harness。规范文档采用 CC BY 4.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ AI Disclosures Project 托管、IBM 与 Mozilla 共同召集的开放协议制�
 
 ## 能力要点
 
-- 规范定义记忆对象的交换形式、CRUD 生命周期与选择检索语义
-- 收录 Letta、IBM、Cognee、Sapience Labs 等 7 份提案及先例调研
-- 提供 Python loader/validator、Cloudflare 网关、多系统同步等多个原型
-- TSG 治理：懒惰共识 + 多数投票，规范文档采用 CC BY 4.0
+- 托管规范工作草案 v0.6 及记忆对象威胁模型等配套文档
+- 收录 Letta、IBM、Block/goose 等 7 份提案及背景调研文档
+- 提供 Cloudflare gateway、Python loader/validator 等原型代码
+- 由 TSG 治理，贡献需 DCO 签署
 
 ## 适用场景
 
-- 为 coding-agent harness 之间迁移有状态 agent 的记忆
-- 企业更换记忆提供商时避免重新摄取派生记忆对象
-- 为记忆项目提供统一的对象模型与来源追溯格式
+- 为 coding-agent 的记忆格式迁移与互操作寻找协议规范
+- 参与或跟踪 agent 记忆协议的提案与讨论
+- 参考原型实现 OMP 网关或记忆同步工具
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ AI Disclosures Project 托管、IBM 与 Mozilla 共同召集的开放协议制�
 
 ## 证据(README 行号)
 
-> L22: The Open Memory Protocol Initiative (OMPI) is building an open protocol to *transport* and *convert* memory between
+> L22: The Open Memory Protocol Initiative (OMPI) is building the Open Memory Protocol (OMP), an open protocol to *transpo
 > L26: Pre-1.0, no reference implementation yet. First target: coding-agent harnesses.
-> L38: The coding-agent harnesses surveyed (Claude Code, Codex, goose, OpenClaw, Letta Code, and others) all implement mem
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `bb27f4b7714e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `79795eb34b43` · [字段定义](../../DATASET.md)*

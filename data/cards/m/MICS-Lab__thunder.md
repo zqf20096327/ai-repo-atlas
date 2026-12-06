@@ -2,15 +2,15 @@
 
 ⭐ 50 · Python · CC-BY-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/MICS-Lab/thunder) · [官网](https://mics-lab.github.io/thunder/) · 组织维护
 
-**病理图像基础模型评测基准：23 个模型 16 个数据集横向评测**
+**病理基础模型评测基准：23个模型在16个数据集上比较**
 
-THUNDER 是发表于 NeurIPS 2025 D&B Track（Spotlight）的 tile 级数字病理学图像理解基准，用于对比计算病理学基础模型：覆盖下游任务性能、特征空间比较、不确定性与鲁棒性三个维度，集成 23 个基础模型（UNI、Virchow、Phikon、CONCH、DINOv2 等）与 16 个数据集，支持用户自定义模型与自定义数据集。提供 Python API 与 CLI 下载模型/数据并运行基准，另含 get_model_from_name 接口可在自有数据上提取 embeddings；提供 SLURM 脚本复现排行榜。以 PyPI 包（thunder-bench）分发，需设置 THUNDER_BASE_DATA_FOLDER 环境变量，分割任务需至少 32GB 显存的 GPU。
+THUNDER 是发表于 NeurIPS 2025 Datasets & Benchmarks Track 的瓦片级病理图像理解基准，从三个维度评测计算病理学基础模型：下游任务性能、特征空间比较、不确定性与鲁棒性。当前集成 23 个基础模型（纯视觉与视觉-语言、病理或自然图像训练），覆盖 16 个数据集，支持用户自定义模型接入。提供 Python API 与 CLI 用于下载数据集、模型和运行 benchmark，附带 SLURM 脚本复现排行榜结果，并提供排行榜与结果复现指南。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ THUNDER 是发表于 NeurIPS 2025 D&B Track（Spotlight）的 tile 级数字病�
 
 ## 能力要点
 
-- 23 个基础模型 × 16 个数据集的三维度评测（性能/特征空间/不确定性）
-- 支持自定义模型与自定义数据集运行任一任务
-- API 与 CLI 下载模型数据并运行基准，含零样本 VLM 分类任务
-- 提供 SLURM 脚本复现排行榜结果
+- 集成 23 个病理/自然图像基础模型，覆盖 16 个数据集
+- 三个评测维度：下游任务、特征空间、不确定性与鲁棒性
+- 提供 API 与 CLI 下载数据/模型并运行 benchmark
+- 支持自定义模型接入与 SLURM 批量复现排行榜
 
 ## 适用场景
 
-- 横向比较病理学基础模型在下游任务上的表现
-- 在自有病理数据集上评测已支持或自定义的模型
-- 用任一支持的基础模型提取自身数据的 embeddings
+- 在统一任务集上评测自研病理基础模型
+- 提取任意支持模型在自己数据上的嵌入
+- 复现或查阅病理基础模型排行榜结果
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ THUNDER 是发表于 NeurIPS 2025 D&B Track（Spotlight）的 tile 级数字病�
 ## 证据(README 行号)
 
 > L12: We introduce **THUNDER**, a comprehensive benchmark designed to rigorously compare foundation models across various
-> L34: We propose a benchmark to compare and study foundation models across three axes: (i) downstream task performance, (
+> L37: We propose a benchmark to compare and study foundation models across three axes: (i) downstream task performance, (
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b2b27f7a3c41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d35daf2ff466` · [字段定义](../../DATASET.md)*

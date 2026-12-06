@@ -2,9 +2,9 @@
 
 ⭐ 39 · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/local-ai-inference-recipes) · [官网](https://nvidia.github.io/local-ai-inference-recipes/) · 组织维护
 
-**NVIDIA 本地硬件上运行模型的推荐配方清单**
+**NVIDIA 本地硬件上运行模型推理的配方集**
 
-NVIDIA 维护的本地 AI 推理配方（recipes）集合：每条配方给出确切的模型 checkpoint、推理后端与推荐设置，用户按步骤选择模型与硬件配置、设置环境变量、复制运行 setup 与 launch 命令，并用附带客户端示例测试端点。recommended_catalog.json 按 backend 与操作系统分组列出精选配方。仓库声明为进行中、不接受外部 PR；文件以 Apache-2.0 许可为主，.yaml/.html 文件为 NVIDIA 专有许可。
+面向在 NVIDIA 本地硬件上运行模型推理的用户，收录一系列配方：每条配方给出确切的模型检查点、推理后端与推荐设置。仓库提供 recommended_catalog.json 精选清单，按后端与操作系统分组；容器配方需先完成容器前置条件。使用流程覆盖选择模型与硬件配置、设置环境变量（如 HF token）、运行 setup 与 launch 命令、用示例客户端测试端点。不接受外部贡献（无 PR），仅接受 issue 反馈。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ NVIDIA 维护的本地 AI 推理配方（recipes）集合：每条配方给出�
 
 ## 能力要点
 
-- 每条配方含确切模型 checkpoint、推理后端与推荐设置
-- recommended_catalog.json 按后端与操作系统分组精选配方
-- 面向 NVIDIA 本地硬件的运行步骤（环境变量/setup/launch/客户端示例）
+- 每条配方含模型检查点、推理后端与推荐设置
+- recommended_catalog.json 精选清单按后端与操作系统分组
+- 提供配方运行的七步使用流程与示例客户端
 
 ## 适用场景
 
-- 在 NVIDIA 本地硬件上查找特定模型的推荐推理配置
-- 按后端与操作系统筛选经过验证的模型运行配方
-- 获取可直接复制的启动命令与端点测试示例
+- 在我的 NVIDIA 本地硬件上按推荐设置运行指定模型
+- 按操作系统与后端挑选合适的推理配方
+- 通过示例客户端测试本地推理端点
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Local AI Inference Recipes
 > L3: This repository contains recommended recipes for running models on NVIDIA local hardware. Each recipe contains the e
-> L22: `recommended_catalog.json` lists a curated set of standout recipes, grouped by backend and operating system.
+> L24: `recommended_catalog.json` lists a curated set of standout recipes, grouped by backend and operating system.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `eb4ed2498d12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `979be322eb2f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # earthai-tech/pycsamt
 
-⭐ 47 · Python · LGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 组织维护 · 中文 README
+⭐ 47 · Python · LGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 个人维护
 
-**电磁地球物理科研工具箱：数据处理、反演与 AI 辅助**
+**电磁地球物理科研工具库：处理、反演、AI 辅助解释一体化**
 
-pyCSAMT v2 是覆盖受控源与天然源电磁地球物理（CSAMT/AMT/MT/TDEM）全流程的 Python 工具箱：从 EDI、Zonge 等野外文件读取，经质量控制、校正、正演模拟，到 Occam2D/ModEM/MARE2DEM 反演与成果成图。AI 部分包括学习型去噪、补缺、异常检测，PINN 与混合深度学习反演器，以及由 Anthropic/OpenAI/Gemini 驱动的 LLM Agent。提供 Python API、CLI、Web 仪表盘与桌面 GUI 四种接口；需 Python 3.10+，ML 后端与 agent SDK 为可选安装项。
+面向可控源与天然源电磁地球物理（CSAMT、AMT、MT、TDEM）的全流程 Python 工具包，采用类 scikit-learn API：从野外原始文件经质量控制、校正、正演、反演到出图。核心机制包括 25 种处理校正方法目录、Occam2D/ModEM/MARE2DEM 经典反演器、物理信息（PINN）与混合深度学习反演器、IoT 野外遥测接入，以及由 Anthropic/OpenAI/Gemini 驱动的 LLM agent。提供 Python API、CLI、Web 仪表盘与桌面 GUI 四种接口；桌面版为试用+许可模式，核心库为 LGPL-3.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ pyCSAMT v2 是覆盖受控源与天然源电磁地球物理（CSAMT/AMT/MT/TDEM�
 
 ## 能力要点
 
-- 覆盖 CSAMT/AMT/MT/TDEM 数据 I/O、QC、校正、正演、反演全流程
-- 25 种处理方法目录与 Occam2D/ModEM/MARE2DEM 经典反演
-- PINN 与混合深度学习反演器（torch/tensorflow 可选后端）
-- Python API、CLI、Web 仪表盘、桌面 GUI 四种接口
+- EDJ/Zonge/J/MARE2DEM/EMTF-XML 等多格式数据读写与质控
+- 经典反演器（Occam2D/ModEM/MARE2DEM）+ PINN 与混合深度学习反演
+- 自然语言驱动的 AI agent 与可复现 YAML/JSON 管线
+- Python API、CLI、Web 仪表盘、桌面 GUI 四种接口共用同一引擎
 
 ## 适用场景
 
-- 处理与反演野外电磁勘探数据并出出版级断面图
-- 用 PINN 从站点数据做物理约束反演
-- 用自然语言让 AI Agent 代跑处理与反演流程
-- 野外 IoT 遥测采集与边缘质控接入处理管线
+- 处理与反演野外电磁勘测数据并生成出版级图件
+- 用 PINN/深度学习做去噪、补缺、异常检测与不确定性估计
+- 通过自然语言让 agent 代跑地球物理处理流程
+- 接入 IoT 野外遥测做边缘质控与采集监控
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ pyCSAMT v2 是覆盖受控源与天然源电磁地球物理（CSAMT/AMT/MT/TDEM�
 
 ## 证据(README 行号)
 
-> L54: - 🧠 **AI-assisted processing & inversion** — learned denoising, gap-filling,
-> L63:  LLM-driven agents (Anthropic, OpenAI, Gemini), a web dashboard, and a
-> L148: inv = PINN2D(n_layers=64, epochs=3000, backend="torch")
+> L56: - 🧠 **AI-assisted processing & inversion** — learned denoising, gap-filling,
+> L65:  LLM-driven agents (Anthropic, OpenAI, Gemini), a web dashboard, and a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3d4580fbdd3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a1426bc94651` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bluebear-io/baloo-bear) · [官网](https://bluebear.io/projects/baloo-bear) · 组织维护
 
-**面向团队的自托管 AI 代码审查 GitHub App**
+**自托管的 GitHub PR AI 代码审查 Agent，供开发团队使用**
 
-开源的 GitHub App，安装到仓库后由 FastAPI 服务接收 PR webhook，使用 PI agent 运行时读取 PR diff 与仓库上下文（AGENTS.md/CONTRIBUTING.md、计划文档等），生成带严重级别分级的行内审查评论，覆盖 bug、安全风险、缺失错误处理与仓库规范违规。面向需要自托管而非 SaaS 审查服务的团队，自行部署 Docker 服务、控制 GitHub App 安装范围并提供 Anthropic、Amazon Bedrock、Google、OpenAI 或 Databricks AI Gateway 的模型凭据。支持二级 LLM 假阳性校验、Dependabot 感知审查与本地 dry-run。
+以 GitHub App 形式部署的代码审查服务：读取 PR diff 与仓库上下文，基于 PI 运行 agent 探索代码文件，按严重级别（CRITICAL/HIGH/MEDIUM/LOW）路由审查结果，发出行内评论并可选自动批准。读取仓库 AGENTS.md/CONTRIBUTING.md 强制执行项目规范，支持按 PR 提供审查指引、讨论线程跟踪、第二次 LLM 校验以降低误报，以及可选的 PostgreSQL 审查历史面板。部署方式为 Docker Compose，模型凭证由使用方自行提供。不阻塞合并，人类决定是否通过。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 PI 的 agent 式审查：读文件、grep、探索仓库而非仅看 diff
-- 多 provider：Anthropic / Amazon Bedrock / Google / OpenAI / Databricks AI Gateway
-- CRITICAL/HIGH/MEDIUM/LOW 严重级别路由与二级 LLM 假阳性校验
-- local_review.py 可对本地 git diff 做不发布评论的 dry-run
+- Agent 审查：用 PI 读文件、grep、探索仓库，而非仅看 diff
+- 多模型提供方：Anthropic、Amazon Bedrock、Google、OpenAI、Databricks AI Gateway
+- 严重级别路由与第二次 LLM 误报校验（默认开启）
+- 本地 dry-run 脚本可对本地 git diff 运行同一审查流水线
 
 ## 适用场景
 
-- 团队在 PR 流程中获得自动 AI 代码与安全审查
-- 强制执行 AGENTS.md / CONTRIBUTING.md 中的仓库规范
-- 对依赖更新 PR（Dependabot）做专项审查
-- 开 PR 前本地跑同一审查管线预检
+- 团队自托管 AI 代码审查，代码不经过第三方托管后端
+- 在人类审查前捕获安全漏洞、缺失错误处理与规范违规
+- 对依赖更新 PR 使用 Dependabot 专用审查逻辑
+- 开 PR 前在本地对工作区 diff 做预审查
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L9: Baloo is an open source **GitHub App for AI pull request review**. It installs on your repositories, reads PR diffs 
-> L55: |**Multi-provider**|Runs every agent through the configured Anthropic, Amazon Bedrock, Google, OpenAI, or Databrick
+> L11: Baloo is built for teams that want a **self-hosted AI code review agent** instead of a hosted SaaS reviewer. You ru
+> L63: |**FP reduction**|Second LLM pass (on by default) that verifies findings and drops false positives|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `e544240f1c39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `4e6e2cf5fecc` · [字段定义](../../DATASET.md)*

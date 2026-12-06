@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Tencent-Hunyuan/DiagSafe) · [官网](https://tencent-hunyuan.github.io/DiagSafe/) · 组织维护 · 中文 README
 
-**LLM 安全诊断基准：3,489 条中英双语提示词与提示级评分细则**
+**面向 LLM 安全的细粒度诊断评测基准与评分工具**
 
-由腾讯混元发布的 LLM 安全评测基准，包含 3,489 条中英双语提示词（DiagBase 2,401 条、DiagAttack 1,088 条），建立在 84 标签三层安全分类体系之上，覆盖直接有害请求、模板越狱与指令攻击等形式。每条提示词配有专属安全评分细则与豁免条件，结合 8 项通用有用性条目，由 LLM-as-a-judge 逐条裁决并引用证据。提供评测脚本与在线/本地数据看板，需 Python 3.10+ 和 OpenAI 兼容 API。
+由腾讯混元发布的 LLM 安全诊断基准，包含 3,489 条中英双语 prompt（DiagBase 2,401 / DiagAttack 1,088），基于 84 标签三级安全分类体系，覆盖单轮/多轮对话及多种攻击形式。每个 prompt 配有专属评分细则（rubric），采用 LLM-as-a-judge 逐项判定并引用证据。仓库提供评测运行脚本、断点续跑、推理模型链式思考处理，以及生成答案的导出与复评流程；README 还报告了 16 个模型的评测结果。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3,489 条中英双语提示词，11/34/84 三层 84 标签分类体系
-- 每条提示词独立评分细则（平均 4.5 项安全条目，含豁免）+ 8 项有用性条目
-- 支持单轮/多轮（2–5 轮）评测，含指令攻击子集 DiagAttack
-- 断点续跑、分组统计与本地数据看板
+- 3,489 条双语 prompt，84 标签三级分类，含模板越狱与指令攻击
+- prompt 级 rubric 评测，LLM judge 逐项判定并引用证据
+- 支持 OpenAI 兼容接口接入被测模型与 judge，多 endpoint 负载与失败重试
+- 支持断点续跑、在线生成与已有答案复评两种模式
 
 ## 适用场景
 
-- 对自有 LLM 做细粒度安全诊断与中英文/多轮评测
-- 复用评分细则做 LLM-as-a-judge 裁决
-- 浏览 84 类安全标签标准与提示词数据
+- 评估自家模型在不同安全类别与攻击形式下的 unsafe 率
+- 对比 rubric 评测与安全分类器的判定一致性
+- 诊断模型在中文、多轮对话中的逐轮风险变化
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L15: **DiagSafe** is a diagnostic safety benchmark for large language models, built from two parts:
-> L20: - **Prompt-level rubric evaluation**: every prompt comes with its own safety items and their
+> L16: **DiagSafe** is a diagnostic safety benchmark for large language models, built from two parts:
+> L18: - **A fine-grained, diverse safety benchmark**: 3,489 prompts grounded in an 84-label, three-tier
+> L21: - **Prompt-level rubric evaluation**: every prompt comes with its own safety items and their
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9b5d8bb00ab5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `88d8145bd25c` · [字段定义](../../DATASET.md)*

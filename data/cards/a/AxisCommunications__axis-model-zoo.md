@@ -2,9 +2,9 @@
 
 ⭐ 39 · C · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/AxisCommunications/axis-model-zoo) · 组织维护
 
-**Axis 网络摄像机可用的机器学习模型集合及性能基准**
+**Axis 网络摄像头可用的机器学习模型集合清单**
 
-由 Axis Communications 维护的模型清单仓库：收录与 Axis 摄像机兼容的图像分类与目标检测模型，按硬件平台（ARTPEC-7/8/9、CV25、CV75）列出推理速度与精度指标，随每次 AXIS OS 版本更新速度数据。模型多为公开现成模型，链接模型文件并在公开处附 ckpt 供继续训练；附带 larod 测试框架与 model_performance_tester.py 脚本，可经 SSH 连接摄像机测量自有模型速度。README 声明这些模型仅供对比与演示，非生产级质量。
+Axis Communications 维护的模型集合，收录可在 Axis 网络摄像头（ARTPEC-7/8/9、CV25、CV75 等平台）上运行推理的模型，涵盖图像分类与目标检测两类，并给出各平台上的速度与精度测量值。模型文件及公开的 ckpt 链接随仓库提供，随 AXIS OS 版本更新速度数据；附带 model_performance_tester.py 脚本，通过 SSH 调用 larod-client 在相机上测量推理时间。README 注明这些模型非生产级，仅用于对比与演示。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按摄像机平台列出的速度/精度基准表，随 AXIS OS 版本更新
-- 公开模型附 ckpt 文件链接可继续训练
-- model_performance_tester.py 经 SSH 与 larod-client 测量自有模型推理速度
-- 覆盖图像分类（MobileNet/EfficientNet）与目标检测（SSD/YOLOv5/YOLOv8）
+- 按相机平台（ARTPEC-7/8/9、CV25、CV75）列出图像分类与目标检测模型的速度/精度数据
+- 提供模型文件与公开 ckpt 链接用于继续训练
+- model_performance_tester.py 通过 SSH 调用 larod-client 测量推理时间
+- YOLOv5/YOLOv8 模型文件按 Ultralytics 许可条款以 AGPL-3.0-only 提供
 
 ## 适用场景
 
-- 为我的 Axis 摄像机选择可运行的视觉模型
-- 比较不同硬件平台上模型的推理速度与精度
-- 用提供的脚本测试自有模型在摄像机上的性能
+- 为 Axis 相机上的计算机视觉应用选取兼容模型
+- 在自有相机上对比不同模型的推理速度与精度
+- 基于公开 ckpt 继续训练适配自己场景的模型
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Axis network cameras can be used for computer vision applications and can run machine learning models to make infere
-> L68: This repository aims to showcase two key performance indicators: inference speed and accuracy. In
+> L14: ## Models
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c40e25b151aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0ea8fa22dd89` · [字段定义](../../DATASET.md)*

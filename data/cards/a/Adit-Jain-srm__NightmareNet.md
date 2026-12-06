@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Adit-Jain-srm/NightmareNet) · [官网](https://frontend-aj5.vercel.app) · 个人维护
 
-**对抗鲁棒性训练平台：Wake/Dream/Nightmare/Compress 循环强化模型**
+**面向研究者的循环式对抗鲁棒性训练平台**
 
-面向 NLP 与视觉分类模型的对抗鲁棒性训练平台：以受睡眠记忆巩固启发的四阶段循环（Wake 监督微调、Dream 数据增强、Nightmare 课程式对抗训练、Compress 鲁棒蒸馏+剪枝）迭代产出更鲁棒的模型，学生模型进入下一轮循环。提供 pip 包与 CLI（distort/train/evaluate）、FastAPI 后端与 Next.js 前端的 Docker 部署、GitHub Action 鲁棒性门禁，以及签名的 EU AI Act 合规报告生成。自称非运行时护栏（Lakera）或评测库（TextAttack），而是训练范式加编排平台。开发目标硬件为 4GB VRAM 笔记本 GPU。
+以 Wake→Dream→Nightmare→Compress 四阶段循环训练模型鲁棒性：监督微调、生成式增强、课程式对抗训练、RSLAD 蒸馏与剪枝，学生模型作为下一轮学习者累积鲁棒性。提供 PyPI 包与 CLI（distort/train/evaluate），支持 NLP 与图像分类（ResNet-18/CIFAR-10），附 FastAPI 后端与 Next.js 前端的 Docker 部署、GitHub Action 鲁棒性门禁，以及签署版 EU AI Act 合规报告生成。开发目标为 4 GB VRAM 笔记本 GPU。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 四阶段循环训练（监督微调→生成增强→对抗训练→鲁棒蒸馏+剪枝）
-- 文本与视觉双管线（TextFooler 类攻击 / FGSM、PGD 像素扰动）
-- CLI 提供 distort/train/evaluate 命令，SST-2 单 GPU 十分钟内跑通全循环
-- 生成签名的 EU AI Act 合规报告与 robustness-check GitHub Action
+- 四阶段睡眠周期训练循环（对抗训练+蒸馏+剪枝）
+- pip 安装的 CLI：distort/train/evaluate 命令
+- 生成签署版 EU AI Act 合规报告
+- GitHub Action 鲁棒性门禁与 Docker/GHCR 部署
 
 ## 适用场景
 
-- 在发布前对 NLP/视觉分类模型做对抗鲁棒性强化训练
-- 在 CI 中用鲁棒性阈值门禁 PR
-- 为高风险 AI 系统生成 EU AI Act Article 15 合规报告
-- 在不遗忘旧防御的前提下迭代积累模型鲁棒性
+- 为文本或图像分类模型做循环对抗训练以累积鲁棒性
+- 在 CI 中用 robustness-check 门禁拦截鲁棒性回退的 PR
+- 为高风险 AI 系统生成 EU AI Act 第 15 条合规报告
+- 在单张消费级 GPU 上 10 分钟内跑通 SST-2 训练周期
 
 ## 场景标签
 
-`微调` `模型评测` · 领域:评测与运维
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L13: *A cyclic adversarial training platform that continuously strengthens model robustness through the Wake → Dream → N
 > L38: > NightmareNet is not a runtime guardrail (Lakera) or evaluation library (TextAttack). It is a **training paradigm*
 > L63: pip install nightmarenet                              # core (CLI + library)
-> L152: ## Running the API + Dashboard Locally (Docker)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `63a73228be33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `18051276fb30` · [字段定义](../../DATASET.md)*

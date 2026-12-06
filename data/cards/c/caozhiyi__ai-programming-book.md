@@ -2,9 +2,9 @@
 
 ⭐ 47 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/caozhiyi/ai-programming-book) · 个人维护 · 中文 README
 
-**从第一性原理推导 AI 编程系统的开源技术书（4 部分 15 章）**
+**面向工程师的 AI 编程原理开源书（22万字，中英双语）**
 
-面向已在使用 AI 编程工具的工程师与团队技术负责人的免费在线书籍。全书不做具体工具教程，而是从大模型的物理约束（如 attention 的 O(n²) 成本）出发逐步推导上下文窗口、Agent、MCP、RAG、记忆与上下文工程、团队组织等主题的成因与边界。共 4 部分 15 章及 4 篇随笔附录与 3 个参考附录，配手工 SVG 结构图。提供 mkdocs 在线版与可选的本地构建方式，采用 CC BY-NC-SA 4. 许可，禁止商业使用。
+一部从大模型底层约束推导 Agent 运行机制与 AI 编程工程实践的开源书籍，全书 4 卷 15 章约 22 万字，附 20+ 张自绘 SVG 架构图。内容覆盖大模型工作原理、Agentic 机制、MCP/Skill 协议、多 Agent 协作、记忆与上下文工程、Token 经济学、代码评审与团队/组织落地，配套速查卡片与 30 天实践路径。以 Markdown 章节形式在 GitHub 开放，可用 MkDocs 本地构建或在线阅读，采用 CC BY-NC-SA 4.0 协议。面向有一线项目经验的工程师、架构师与研发管理者。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 4 部分 15 章的递进式结构，每部分是下一部分的前置
-- 每章结论由底层原理推导（上下文窗口、Agent 架构、RAG 权衡等）
-- 第 7 章专门讨论 Agent 失败模式与边界
-- 附录含速查卡片与 30 天实践路径
+- 4 卷 15 章、约 22 万字原创工程书，附 20+ 张自绘 SVG 架构图
+- 从 Token 化、注意力机制等底层原理推导 Agent 设计与工程决策
+- 覆盖 MCP/Skill 交互原理、上下文工程、Token 经济学、代码评审与组织治理
+- 附快速参考卡片与 30 天实践路径，支持 MkDocs 在线阅读与本地构建
 
 ## 适用场景
 
-- 理解 RAG、Agent、MCP 等概念背后的原理与适用边界
-- 为团队选型 AI 编程工具或设计 agent 架构前建立判断框架
-- 按问题跳读：Agent 失败排查、RAG vs 微调选型等
+- 系统学习 Agent 失败模式、权限划分与长任务稳定性设计
+- 排查 Token 成本与长对话效果退化问题，设计上下文排版
+- 制定团队 AI 编程规范、Skill 治理与 Code Review 流程
+- 为组织引入 AI 编程能力做工程化与治理规划
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10:  📖 A first-principles book for serious users of AI coding tools · Free to read online
-> L31: > **Every concept here isn't a product feature dropped from the sky — it's a consequence derived, step by step, fro
+> L5: **不教具体工具怎么用，而是从底层原理出发，讲透 AI 编程的机制、边界与工程落地**
+> L24: 这本书不教具体工具怎么使用，也不给现成的 Prompt 模板，而是从底层机制出发，顺着一条完整的逻辑主线，一路讲到 Agent 架构、上下文设计、代码评审、团队协同与组织落地。
+> L104: - **适合**：有真实项目经验的一线工程师、Tech Lead、系统架构师、研发管理者。
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `bf84c5725926` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1018cda3eb81` · [字段定义](../../DATASET.md)*

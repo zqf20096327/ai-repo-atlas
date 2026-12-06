@@ -2,9 +2,9 @@
 
 ⭐ 46 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-auto-research) · [官网](https://openecon.ai) · 个人维护
 
-**经济学自主研究系统的愿景仓库：从问题到工作论文的规划**
+**给经济学者的AI研究流水线愿景：从问题到工作论文**
 
-处于愿景阶段、尚无代码的仓库：规划一个经济学家主导的 AI 研究流水线，覆盖文献阅读、数据准备、因果识别策略的提出与辩护、预注册分析、估计与稳健性检验、论文起草，以及对自身草稿的对抗性自我评审。README 论述现有自动研究系统的三项空白（识别判断、评审级自我检查、自主性差距），并说明其依托已发布的 OpenEcon 工具链（econ-paper-review-skill、stata-mcp 等）作为构建模块。路线图分四阶段，从收集需求到端到端工作论文；当前仅收集 issue 与 Star，MIT 许可。
+该仓库处于愿景阶段，尚无代码，只有一份规划文档：设想由经济学者主导的 AI 系统，将研究问题推进到工作论文——包括识别策略的提出与辩护、对抗式自我审稿门控、以及每个数字到代码/数据/种子的溯源。规划者已发布配套工具链（审稿技能、写作技能、数据层、stata-mcp），本仓库计划将它们连接为端到端流水线，并通过 issue 收集需求排定路线图。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 愿景为文献→数据→识别→估计→草稿→自我评审的经济学研究流水线
-- 强调经济学家主导、总数字溯源、预注册与规范曲线
-- 依托已发布的 econ-paper-review-skill / stata-mcp 等 OpenEcon 组件
-- 仓库处于愿景阶段，尚无代码，通过 issue 收集需求
+- 规划从研究问题到工作论文的端到端流水线（文献→数据→识别→估计→草稿→自审）
+- 已有的审稿组件提供证据锚点、修改计划与门控拦截
+- 承诺每个系数可溯源至代码、数据与种子
+- 路线图含复现审计，评分对照公开基准
 
 ## 适用场景
 
-- 关注经济学研究自动化的研究者在早期提出功能需求
-- 跟踪复现与稳健性审计里程碑的进展
-- 了解现有自动研究系统在因果识别上的空白论述
+- 让 AI 辅助完成实证经济学的稳健性与复现审计
+- 在识别策略选择上保留研究者签核权的同时自动化其余环节
+- 跟踪经济学自动化研究工具的进展并提交功能需求
 
 ## 场景标签
 
@@ -37,8 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: **An economist-directed AI system that takes a research question all the way to a working paper — with the identific
-> L15: your question ──► literature ──► data ──► identification ──► pre-specified
+> L10: > **This repository is at the vision stage** — there is no code here yet. There is a plan, a measured gap, and a re
 > L21: You bring the research question and the judgment calls. The system does the labor: it reads the literature, finds a
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a032c6fce09c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `70162e24465f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 51 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/push-based/ai-life-performance-coach) · [官网](https://push-based.github.io/ai-life-performance-coach/) · 组织维护
 
-**在 Obsidian 仓库中组织笔记、AI 陪练学习并规划日程的系统**
+**基于 Obsidian 笔记库的 AI 目标规划与深度学习教练系统**
 
-运行在用户自有 Obsidian 仓库上的 CLI 与本地服务组合，功能分四块：按 PARA 方法组织笔记与任务链接；七步学习流程（读、分组、生成、检索、精炼、间隔、教学），由本地 Gemma 模型做离线陪练、Gemini 做在线判卷（可选，无 key 时仅 coach judge 不可用）；浏览器端展示笔记图谱与学习进度；配合 Claude Code/Codex 等 AI 编码代理执行周/年规划。依赖 Node.js 24+、Obsidian 与 Ollama，通过 npm 从源码构建运行。README 声明其为个人项目且仍在变动。
+直接运行在用户自己的 Obsidian vault（纯 Markdown 文件）上的个人知识管理与学习系统：通过 AI agent 辅助规划技能，将想法拆解为从年到日的项目/习惯/任务工作流；完成的产出可沉淀为 Intermediate Packets 复用；将书籍 PDF 转为章节笔记，通过七步学习阶梯配合离线陪练模型（本地 Gemma）与在线判分模型（Gemini）实现深度掌握，并提供浏览器中的 vault 可视化视图。需 Node.js 24+ 与本地 Ollama 运行。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 Gemma（Ollama）离线陪练，仅问答文本发送给在线 Gemini 判卷
-- PDF 按章节转笔记，标注后经 coach synthesize 生成概念笔记
-- 目标-周-月-年逐级链接的规划与习惯打卡、多周期回顾
-- 单一 vault server 读写网关，变更先预览后写入
+- 基于 PARA 方法的 Obsidian vault 组织结构（Inbox/Projects/Areas/Resources/Archives）
+- 七步学习阶梯从 Read 到 Teach，离线 AI 陪练不给答案、在线 judge 指出解释遗漏
+- vault view 浏览器视图展示计划、目标时间线与笔记图谱
+- 本地运行（Ollama + Gemma），可选 Gemini API 用于判分
 
 ## 适用场景
 
-- 把读书/课程/论文笔记整理成 PARA 结构并互链
-- 用 AI 陪练把读过的内容练到能教给别人
-- 在浏览器中查看笔记图谱与每个想法的学习进度
-- 让 AI 编码代理按目标体系滚动规划每周任务与习惯
+- 把年度目标拆解为每日可执行的任务并坚持习惯
+- 深度精读书籍/论文并用自己的话复述检验掌握程度
+- 将完成项目中的清单与笔记沉淀为可复用的知识资产
+- 在无网环境（如长途火车）下继续学习流程
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: ai-coach works on your own notes in an Obsidian vault. It does four things:
-> L59: A local model (Gemma on Ollama) does the sparring, offline. It pushes back on vague answers and buzzwords, and name
-> L68: An online judge (Gemini) then checks your answers for gaps. It sees only the questions and your answers, never your
+> L21: `ai-coach` works directly on your own Obsidian vault (plain Markdown files) to carry an idea from first note to a s
+> L33: - **Learn what your project needs.** Turn PDFs of books, courses, and papers into chapter notes. Mark what matters 
+> L44: You need Node.js 24+, an Obsidian vault, and Ollama with a Gemma model (plus an optional Gemini API key for the jud
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ef036c9167d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8e9600434375` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 43 · Elixir · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lessthanseventy/excessibility) · [官网](https://hexdocs.pm/excessibility) · 个人维护
 
-**为 Phoenix LiveView 测试提供无障碍快照检测与 AI 友好调试时间线**
+**Phoenix LiveView 无障碍快照测试库，支持 AI 调试**
 
-Elixir 测试辅助库：测试中用 html_snapshot/2 保存渲染 HTML，mix 任务用 Playwright 浏览器中的 axe-core 扫描每个快照，把 WCAG 违规报告附在测试失败旁；基线对比（review）指出某次变更新引入的问题，输出文本或 JSON 供 CI 使用。mix excessibility.debug 通过 Telemetry 记录 LiveView 测试逐步的事件、assigns 与 Ecto 查询，生成时间线与摘要报告，并可通过 MCP 服务器把同一证据提供给 agent。需 LiveView 1.1+ 与 Igniter。
+面向 Phoenix/LiveView 开发者的 Elixir 测试库：测试中保存渲染 HTML，通过 mix 任务在 Playwright 浏览器中运行 axe-core 扫描，并在测试失败旁报告 WCAG 违规；支持基线对比、review 差异报告与 CI JSON 输出。另提供 mix excessibility.debug 记录测试逐步时间线（事件、assigns、Ecto 查询），该证据可通过 MCP 服务器提供给 agent，并附带 Claude Code skills。需 Elixir 1.18+、Erlang/OTP 27+、LiveView 1.1+，依赖 npm 安装 Playwright 与 axe-core。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Elixir 测试辅助库：测试中用 html_snapshot/2 保存渲染 HTML，mix �
 
 ## 能力要点
 
-- 测试中捕获 HTML 快照，axe-core 扫描并将 WCAG 违规写入测试失败报告
-- 基线 diff 工作流（mix excessibility.review）标出变更新引入的无障碍问题
-- debug 模式生成事件/assigns/查询的逐步时间线与模式分析报告
-- 内置 MCP 服务器，向 agent 提供调试证据，附 Claude Code skills
+- 测试捕获 HTML 快照并经 Playwright 浏览器运行 axe-core 扫描 WCAG 违规
+- 基线锁定与 review 差异报告，输出文本或 CI 用的 JSON
+- debug 模式记录 LiveView 测试逐步时间线（事件/assigns/查询）与模式分析
+- 通过 MCP 服务器（Excessibility.MCP.Server）向 agent 提供调试证据
 
 ## 适用场景
 
-- 为 Phoenix LiveView 项目补充 WCAG 合规的快照测试
-- 在 CI 中拦截新引入的无障碍违规
-- 让 AI agent 读取测试执行时间线来定位 LiveView 问题
+- 在 Phoenix 测试中检测 WCAG 无障碍违规
+- CI 中对比基线，报告变更新引入的无障碍问题
+- 通过 MCP 让 AI agent 读取测试时间线辅助调试
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Elixir 测试辅助库：测试中用 html_snapshot/2 保存渲染 HTML，mix �
 ## 证据(README 行号)
 
 > L8: Accessibility snapshot testing for Phoenix. Your tests save the HTML they render; one mix task
-> L104: The same evidence is served to an agent over MCP (`Excessibility.MCP.Server`, started with
-> L111: package excessibility_storybook adds
+> L106: The same evidence is served to an agent over MCP (`Excessibility.MCP.Server`, started with
+> L131: MIT © Andrew Moore
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `5bb3539837a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `eb8fea7cc52a` · [字段定义](../../DATASET.md)*

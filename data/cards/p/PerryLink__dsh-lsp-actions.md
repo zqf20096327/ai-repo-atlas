@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 补齐 LSP 动作面的 agent 插件**
+**为 DeepSeek Harness 提供 LSP 动作工具面的社区插件**
 
-面向 DeepSeek Harness 的社区插件，把八个语言服务器动作（诊断、格式化、补全、代码动作、符号、签名提示、内联提示、重命名）接入真实语言服务器，供 agent 在写代码时调用；另提供 lsp.actions.* JSON-RPC 编辑器协议，VS Code 扩展可将其作为 IDE 后端。写操作走官方 fs/write-intent 与沙箱审批，默认只读、结果有界、不发起网络请求；默认 servers 为空不激活任何服务器，需配置至少一条语言服务器条目。
+以 DSH 插件形式挂载（id: lsp-actions），把诊断、格式化、补全、代码动作、符号、签名、内联提示与重命名八类操作接到真实语言服务器（如 typescript-language-server、gopls、pyright、rust-analyzer）上。动作优先走官方 ctx.lsp seam，缺席时回落到插件内置 stdio 客户端。附带 JSON-RPC 编辑器 action 协议（lsp.actions.*）供 VS Code 等编辑器消费。六个工具只读，格式化与重命名经官方 fs/write-intent 与沙箱审批写盘。默认 servers 为空时不激活任何服务器。
 
 ## 筛选速览
 
@@ -21,19 +21,19 @@
 ## 能力要点
 
 - 八个 lsp_* 工具由真实语言服务器应答，六个只读、两个写盘
-- 编辑器 action 协议 v1（JSON-RPC，字段与错误码冻结承诺）
-- 写操作经 fs/write-intent waterfall 与沙箱审批，只读会话拒绝写入
-- 服务器进程按需懒启动，结果条数/字节/超时均有上限
+- 稳定编辑器 action 协议 v1（JSON-RPC），带冻结版本与稳定错误码
+- 写操作走官方 fs/write-intent waterfall 与沙箱审批，read-only 会话拒绝写入
+- 结果条数、字符数、字节与超时均有上限；不发起任何网络请求
 
 ## 适用场景
 
-- 让 agent 在编码循环中获取诊断与快速修复
-- 通过编辑器协议把 VS Code 连接到 DSH 会话
-- 对受控会话执行带审批的格式化与重命名
+- 让 agent 在写代码时获得诊断、补全、快速修复等语言服务器反馈
+- 让 VS Code 等编辑器通过 JSON-RPC 直接消费 LSP 动作能力
+- 在只读沙箱会话中安全地查询符号、签名与内联提示
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/Agent 工具链
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `897542d7b815` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `248804eb06ba` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 48 · PowerShell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/intel/aipc-devkit-install) · [官网](https://www.intel.com/content/www/us/en/ai-pc/overview.html) · 组织维护
 
-**统一安装 Intel AI PC 开发环境的一体化安装器**
+**为开发者在 Intel AI PC 上一键搭建开发环境的安装器**
 
-Intel 维护的 AI PC 应用安装器（v3.0），用于在研讨会、活动与交付场景中标准化 Windows 和 Linux 的开发环境搭建：按依赖顺序安装与配置开发工具和运行时，跟踪已安装组件以支持维护与卸载，并输出日志用于排障与验证。Windows 流程覆盖 VS Code、Python 3.12、Ollama、Intel AI Playground 等 15 项应用；Linux 流程（Ubuntu 24.04）覆盖 Intel GPU/NPU 驱动、OpenVINO 工具链、Ollama 本地 LLM 环境等。具体安装步骤分散在子目录 README 中。限制：仅面向 Intel AI PC 硬件生态。
+Intel 维护的统一安装器，用于在 Windows 与 Linux 上部署 Intel AI PC 开发环境，覆盖开发工具（VS Code、Python 3.12、CMake、Git、uv、Vulkan SDK 等）、驱动与推理运行时（OpenVINO、Ollama、Foundry Local）。特性包括依赖感知的安装顺序、组件追踪与卸载、日志排障。OVMS 与 Hermes agent skills 为独立能力，不随主安装流程安装，后者仅限 Windows。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Intel 维护的 AI PC 应用安装器（v3.0），用于在研讨会、活动与
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Windows 与 Linux 统一安装框架，依赖感知的安装顺序
-- 安装跟踪与卸载支持，附日志用于排障
-- Linux 流程包含 Intel GPU/NPU 驱动与 OpenVINO/OpenVINO GenAI 环境
-- Windows 流程覆盖 15 项应用（VS Code、Ollama、Intel AI Playground 等）
+- Windows/Linux 统一安装框架，依赖感知的安装顺序
+- 组件追踪与卸载工作流
+- Linux 流程含 Intel GPU/NPU 驱动与 OpenVINO GenAI 配置
+- 附带 Hermes agent skills 可安装/校验 Dev Kit 并接入本地推理
 
 ## 适用场景
 
-- 为 Intel AI PC 批量搭建标准化开发环境
-- 在研讨会或活动中快速完成 Windows/Linux 开发工具链部署
-- 配置含 OpenVINO 与 Ollama 的本地 LLM 开发环境
+- 为 Intel AI PC 准备开发者机器的完整工具链
+- 为工作坊和活动批量统一环境配置
+- 本地运行 LLM 工作流前配置 Ollama 与 OpenVINO
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Intel 维护的 AI PC 应用安装器（v3.0），用于在研讨会、活动与
 
 ## 证据(README 行号)
 
-> L9: The AI PC Application Installer provides a unified way to set up Intel AI PC development environments for engagement
-> L60: - Intel GPU and NPU driver setup (Ubuntu 24.04)
+> L9: The AI PC Application Installer provides a unified way to set up Intel AI PC development environments for developers
+> L14: - Install and configure required development tools and runtimes
+> L20: - Unified installer framework for Windows and Linux setup flows
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b894914b856a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2116d20929bd` · [字段定义](../../DATASET.md)*

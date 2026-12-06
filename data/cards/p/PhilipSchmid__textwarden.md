@@ -2,9 +2,9 @@
 
 ⭐ 54 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/PhilipSchmid/textwarden) · [官网](https://textwarden.io) · 个人维护
 
-**macOS 端上隐私语法检查器，全程本地运行**
+**macOS 全系统离线语法检查器：本机实时拼写与风格建议**
 
-面向 macOS 用户的免费开源英文语法、拼写、标点与文风检查工具：读取文本框内容后用内置的 Harper 本地检查并以下划线或悬浮指示器给出建议，支持多种英语方言、自定义词汇与可读性评分。可选 AI 功能（风格建议、Quick Rewrite、AI Compose）通过 Apple Intelligence 在设备端运行，默认关闭。仅支持 macOS 14+，Apple Intelligence 功能需 macOS 26 与 M 系列芯片，无 Windows/Linux/iOS/Android 版本。从 GitHub Releases 下载 .dmg 安装，授予辅助功能权限后使用。
+面向 macOS 用户的免费开源语法检查与写作辅助工具，实时检查英语拼写、语法、标点与风格。默认使用内置 Harper 引擎完全离线运行，可选配置本地 LanguageTool 服务器实现多语言检查；可选 AI 功能（改写、按风格重写、AI Compose 起草）调用 Apple Intelligence 在设备上运行。通过 Accessibility 权限读取并修改各应用的文本框，提供浏览器扩展覆盖 Chrome/Firefox/Safari 等，支持应用级暂停、自定义词典与可读性评分。仅提供 macOS 版本，无 Windows/Linux/iOS/Android。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内置 Harper 本地语法检查，文本不上传
-- 可选 Apple Intelligence 设备端 AI 写作工具（默认关闭）
-- 支持 5 种英语方言、自定义词汇与 69 种非英语语言检测抑制
-- 覆盖 Slack、Office、浏览器等大量 Mac 应用的实时检查
+- 默认离线：Harper 引擎本地检查，无账户、无遥测、无订阅
+- 可选本地 LanguageTool 服务器支持多语言校对
+- Apple Intelligence 本机 AI 改写与 AI Compose（默认关闭，需 M 系列芯片）
+- 浏览器扩展与 30+ 应用支持列表，含按应用暂停控制
 
 ## 适用场景
 
-- 在聊天、邮件、笔记等 Mac 应用中边写边查英文语法
-- 隐私敏感场景下不联网使用语法与拼写检查
-- 用 Apple Intelligence 对选中文本按写作风格改写
+- 在 Mail/微信/Slack 等应用中输入时实时获得拼写和语法修正
+- 离线环境下对英文写作做校对和风格改写
+- 本地 LanguageTool 服务器上校对多语言文档
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L23: - **Your writing stays on your Mac:** Grammar checks run locally with Harper, and optional AI features use Apple In
-> L52: These features are off by default. Grammar checking, spell checking, custom dictionaries, language detection, and r
+> L8: TextWarden is a free, open-source grammar checker and writing assistant for macOS. It checks English spelling, gramm
+> L23: - **On-device proofreading:** Choose the bundled Harper engine or a local LanguageTool server in **Preferences → Gr
+> L59: These features are off by default. Grammar checking, spell checking, custom dictionaries, language detection, and r
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a14c52e200ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `11356ca36bbc` · [字段定义](../../DATASET.md)*

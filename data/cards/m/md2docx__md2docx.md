@@ -2,9 +2,9 @@
 
 ⭐ 43 · MDX · MIT · 推送 2026-12-05 · [GitHub](https://github.com/md2docx/md2docx) · [官网](https://md2docx.js.org/) · 组织维护
 
-**将 Markdown/AST 转换为 DOCX 的 Node.js 插件化文档编译生态**
+**为开发者把 Markdown/MDAST 编译成高保真 DOCX 的转换引擎**
 
-基于 Unified/MDAST 架构的 Monorepo 文档转换引擎：将 Markdown 抽象语法树转换为 Word OpenXML 原生元素（表格、MathML 公式、图片、多级编号），供需要把 Generative AI 产出的 Markdown 结构化输出渲染为 Word 文档的开发者使用。提供约 18 个包：all-in-one 包、核心引擎、CLI、表格/列表/公式/Mermaid/图片/HTML 等插件，区分浏览器端（Blob 零服务器）与 Node.js 端（Buffer/sharp/linkedom）实现，含语法自修复与缓存层。MIT 许可。
+面向 Node.js 与浏览器的 Markdown 转 Word 引擎：将 MDAST 转换为原生 Word OpenXML 元素（表格、可编辑公式、Mermaid 图、图片栅格化），采用 Unified/MDAST 可插拔架构，官方提供 core、CLI、table、math、mermaid、image、html、react-markdown、cache 等约 17 个 npm 包组成的 monorepo。浏览器端以 Blob 零服务器生成，Node 端以 Buffer 批量生成；对失败图表提供降级回退与语法自修复。MIT 许可。README 提到其动机之一是生成式 AI 工具产出的 Markdown 输出需要转成文档。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Markdown/MDAST 转换为原生 Word OpenXML 元素（docx.Table/docx.Math 等）
-- 插件化架构：all-in-one 包、CLI 或按需选配 @m2d/* 官方插件
-- 浏览器端零服务器生成与 Node.js 高吞吐批量生成双运行时
-- LaTeX 公式转原生可编辑 Word MathML，Mermaid 图带语法自动修复
+- Markdown 直接转换为原生 Word OpenXML 元素（docx.Table、docx.Math 等）
+- Unified/MDAST 可插拔架构，官方 @m2d/* 插件套件+自定义插件
+- 同构运行时：浏览器 Blob 客户端生成与 Node.js Buffer 批量生成
+- 提供约 17 个 npm 包的 monorepo（含 CLI 与 React 渲染器）
 
 ## 适用场景
 
-- 把 AI 工具输出的 Markdown 渲染为格式规范的 Word 文档
-- 在浏览器端或服务端批量生成 DOCX 报告
-- 为技术文档平台集成 Markdown 到 Word 的导出功能
+- 把生成式 AI 工具输出的 Markdown 转成格式化的 Word 文档
+- 在浏览器端零服务器地导出 DOCX 文件
+- Node 服务端批量将 Markdown 内容生成为可编辑报告
 
 ## 场景标签
 
- · 领域:文档处理/开发工具
+ · 领域:开发者工具/文档处理
 
 ## 证据(README 行号)
 
-> L29: Modern applications, technical platforms, and **Generative AI** tools produce structured output in **Markdown**. `M
-> L31: - 📐 **Authentic Word Elements**: Converts Markdown directly into native Microsoft Word OpenXML elements (`docx.Tabl
+> L28: > **Md2Docx**: A powerful, pluggable, and extensible Markdown to Microsoft Word (`.docx`) document engine for Node.
+> L32: Modern applications, technical platforms, and **Generative AI** tools produce structured output in **Markdown**. `M
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `8b17ba3ef0a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a4b652ebf6e1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/darkroomengineering/cc-settings) · 组织维护
 
-**为 Claude Code 与 Codex 安装团队规范、工作流与安全检查的配置包**
+**给 Claude Code/Codex 安装 Darkroom 团队工作流与安全配置**
 
-一个配置分发工具：通过安装器（npx/curl/PowerShell/git clone）将 Darkroom Engineering 团队的 agents、skills、hooks 与设置写入 Claude Code 与 Codex 的用户级配置，覆盖调试、审查、构建、验证、合入等任务工作流与破坏性命令拦截等安全规则。不安装订阅或账户，不替换未纳管的个人配置，提供 --light 精简层、--status 健康检查与 --rollback 回滚。维护者文档要求新增 skill 附带 eval 用例。
+以配置分发形式存在：通过 npx/curl/PowerShell 安装器把 Darkroom 工程团队的 agents、skills、hooks 与设置写入 Claude Code 和 Codex CLI 的用户作用域配置，不替换其未管理的个人配置。内置 explore/fix/build/review/land 等技能，按自然语言匹配工作流；后台聚焦 agents（探索、实现、测试、评审、安全）处理跨文件任务；权限规则与 hook 拦截破坏性命令；支持 --light 精简档、回滚、健康检查与 macOS 定时自动更新。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键安装器将配置写入 Claude Code/Codex 用户级配置，并保留非纳管的个人配置
-- 任务工作流技能：/fix、/build、/dr-review、/proof-of-work、/land、/handoff
-- 后台聚焦 agents（explore/implement/test/review/security）分担跨文件与安全敏感任务
-- 权限规则与 hooks 阻止 git push --force、rm -rf 等破坏性命令执行
+- npx/curl/PowerShell 一条命令安装，支持 --light 精简档与回滚
+- skills/agents/hooks 三类配置：/fix、/dr-review、/proof-of-work、/land 等工作流
+- 权限规则拒绝 git push --force，hook 在执行前拦截 rm -rf 等破坏性命令
+- 通过 /handoff、/share-learning、/harvest、/retro 沉淀团队知识与周回顾
 
 ## 适用场景
 
-- 新机器一键获得与团队一致的 Claude Code/Codex 配置
-- 让代码审查与合入流程经过统一的检查清单与构建/测试验证
-- 将可复用的工作会话沉淀为团队共享的 skill 与规则
+- 新成员机器上快速对齐团队工程规范与工作流
+- 让 Claude Code 修改前先复现、推送前跑真实构建与测试
+- 在多个 worktree 间共享后台 dev server（process-lease 脚本）
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: cc-settings gives Claude Code and Codex the Darkroom engineering team's standards, task workflows,
-> L20: Codex CLI, or both. cc-settings configures those
-> L209: - Settings live in `config/` as fragments that the installer merges into
+> L19: Install and authenticate Claude Code,
+> L100: You do not need to memorize commands. Describe the outcome in plain language and cc-settings picks
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8a24658a4bce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bf559c81d97b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · [官网](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · 个人维护
 
-**面向初学者的教育问答聊天机器人，LangChain 构建多路由并发管道**
+**基于 LangChain 与 Streamlit 的学习问答聊天机器人**
 
-基于 Streamlit 与 LangChain Expression Language 构建的教育助手聊天机器人。通过关键词规则和 RunnableBranch 将问题路由到编程、数学或通用三条提示管道；RunnableParallel 并发生成详细回答、简短摘要和关键词；使用 Pydantic BaseModel 与 with_structured_output 严格模式输出验证过的结构化结果（answer/summary/confidence/category/keywords 五字段）。聊天模型接入 Groq，API key 经 .env 配置。安装方式为克隆源码、虚拟环境、pip 安装依赖后以 streamlit run 运行。
+使用 Streamlit 与 LangChain Expression Language 构建的教育问答应用：通过 RunnableBranch 按关键词规则将问题路由到编程、数学或通用管线，RunnableParallel 并发生成详细回答、摘要与关键词，输出经 Pydantic schema 严格校验的结构化结果并在 UI 中展示与可展开 JSON 查看。聊天模型经 .env 配置 Groq API key，Python 3.10+ 从源码克隆安装运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- RunnableBranch 三路路由：编程/数学/通用提示管道
-- RunnableParallel 并发生成回答、摘要与关键词
-- Pydantic 严格结构化输出，含二次 model_validate 验证
-- Streamlit 聊天界面，带会话历史与 JSON 查看视图
+- RunnableBranch 按关键词规则路由编程/数学/通用三条管线
+- RunnableParallel 并发产出回答、摘要与关键词
+- Pydantic json_schema 严格结构化输出与二次校验
+- Streamlit 聊天界面并保存会话历史
 
 ## 适用场景
 
-- 学生学习时提问编程、数学或一般性知识问题
-- 获得带摘要、关键词和置信度的结构化回答
-- 初学者参考 LangChain LCEL 的路由与并发管道实现
+- 向 AI 助手提问编程或数学问题并获得分步解答
+- 学习时同时获取回答、摘要与关键词
+- 作为 LangChain LCEL 管线的入门示例项目运行
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: StudyMate AI is a beginner-friendly chatbot built with Streamlit and the latest
-> L11: - Groq chat model configured through a `.env` file
-> L59: `answer`, `summary`, `confidence`, `category`, and `keywords`. The Groq model is
+> L13: - Programming, mathematics, and general routes with `RunnableBranch`
+> L14: - Concurrent answer, summary, and keyword pipelines with `RunnableParallel`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `4707036df533` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bf0e566296f4` · [字段定义](../../DATASET.md)*

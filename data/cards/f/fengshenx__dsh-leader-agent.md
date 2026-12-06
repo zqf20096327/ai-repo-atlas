@@ -2,9 +2,9 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fengshenx/dsh-leader-agent) · [官网](https://fengshenx.github.io/dsh-leader-agent/) · 个人维护 · 中文 README
 
-**为 dsh 提供 Leader/worker 编排的插件：一人并行管理多个 agent 会话**
+**给开发者并行编排多个编码 Agent 的 Leader/Worker 插件**
 
-面向 DeepSeek Harness（dsh）的编排插件：用户设定目标后，由 Leader 会话拆分任务、spawn_worker 派发 worker、跟踪完成情况、核验交付并组织 review；每个项目一块交付看板，卡片带执行槽与实时状态灯，可点击槽位进入 worker 会话继续对话。机制上由运行时决定工具面（仅 Leader 有 spawn_worker/message_worker）、worker 回合结束自动唤醒 Leader、worker 为持久根会话可冷恢复；编排协议由 LEADER.md/SLOTS.md/leader-mode skill 三个文件承载，worker 静默 15 分钟触发后台巡查通知。限制：Leader 不能停止 worker，初始化需手写配置文件。
+DeepSeek Harness（dsh）的 leader/worker 编排插件：Leader 会话拆卡、派工、验收并组织审查，worker 以常驻会话在后台执行并自动回报，任务以看板（列表/线路图两种视图）按项目组织。行为由宿主工具面裁剪与轮次结算机制保证；编排规则写在 LEADER.md/SLOTS.md 两份文件中。支持按任务选模型与 effort，多项目各绑一个 Leader。限制包括需长驻宿主、不能强杀 worker、客户端与宿主版本耦合。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个 Leader 拆分、派发、跟踪并核验多个并行 worker 的任务
-- 每项目一块交付看板，卡片带执行槽与实时状态灯
-- 运行时裁剪工具面：Leader 与 worker 的可用工具由身份决定
-- read_worker_session 只读回放 worker 会话，不唤醒、不触发模型调用
+- Leader 拆卡、派工、盯完成、收产物、组织审查的完整编排流程
+- worker 超时自动触发巡查提醒，完成由机制结算并自动回报
+- 工作/炫酷两种看板呈现，可下钻 worker 会话
+- 编排规则写进 LEADER.md/SLOTS.md，改文件即改行为
 
 ## 适用场景
 
-- 同时推进多个功能开发，由 Leader 代管各 agent 会话
-- 通过看板跟踪每个任务的执行者与状态
-- 调试时只读回看 worker 的执行过程而不打扰它
+- 一人并行推进 10 个 feature 的开发与 Review
+- 把 PR 交给 Leader 接手后续 Review 与修 Bug
+- 多项目场景下每个项目各绑一个 Leader 集中管理任务
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L17: > A leader / worker orchestration bundle for DeepSeek Harness (dsh). The Leader splits work, dispatches it, tracks 
-> L83: - **Identity decides the tool surface.** The Leader gets `spawn_worker` / `message_worker`; workers don't. The host
-> L90: - This project does not aim to rebuild dsh's own super agent. It solves one concrete problem: letting one person ma
+> L17: > DeepSeek Harness（dsh）的 leader / 执行者编排 bundle。Leader 拆解、派工、盯完成、收产物、组织审查；worker 在后台各自干活、完成自动回报，任务事实落进按项目组织的看板。一人一个 
+> L105: - **身份决定工具面**：Leader 拿得到 `spawn_worker` / `message_worker`，worker 拿不到；工具面在会话创建时由宿主裁剪，不是靠提示词约束模型。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `ea6b7078bf65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8ab27e5a9782` · [字段定义](../../DATASET.md)*

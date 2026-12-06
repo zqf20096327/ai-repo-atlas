@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Anil-matcha/seedance2-comfyui) · [官网](https://muapi.ai/playground/seedance-2.0-mini-image-to-video) · 个人维护
 
-**ComfyUI 自定义节点：经 MuAPI 调用字节 Seedance 生成视频**
+**在 ComfyUI 中调用 Seedance 2.0/2 Mini 生成视频的节点包**
 
-面向 ComfyUI 用户的自定义节点包，通过 muapi.ai API 接入字节跳动 Seedance 2.0 与 2 Mini 视频生成模型，提供文生视频、图生视频（最多 9 张参考图）、Omni Reference 多模态参考（图/视频/音频）、一致角色表生成与角色视频、视频续延、保存下载等约 10 个节点，并附带可加载的示例工作流 JSON。生成任务经 muapi.ai 端点完成，需注册获取 API key；Seedance 2.5 的原生节点位于另一配套仓库。安装方式为 ComfyUI Manager 或手动 git clone。
+提供一组 ComfyUI 自定义节点与示例工作流，通过 MuAPI 调用 ByteDance Seedance 2.0 与 2 Mini 模型，支持文生视频、图生视频（最多 9 张参考图）、多模态 Omni Reference（图/视频/音频引用）、角色一致性表与视频续写、结果保存。需要 muapi.ai 的 API key，计费按秒计。Seedance 2.5 原生节点在另一个配套仓库提供；Seedance 3.0 尚未上线。MIT 许可，通过 ComfyUI Manager 或 git clone 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 文生视频/图生视频/Omni Reference/一致角色/视频续延等约 10 个节点
-- 一致角色流程：1-3 张参考照生成 4K 角色表，可经 @character:<id> 或 sheet_image 保持身份
-- 提供 2 个示例工作流 JSON 文件（T2V、一致角色）
-- 经 muapi.ai API（x-api-key 认证）调用，无需本地模型
+- 文生视频/图生视频节点，图生视频支持最多 9 张参考图
+- Omni Reference 节点可组合图片、视频片段与音频引用
+- 角色一致性：生成 4K 角色表并在提示词中以 @character:<id> 引用
+- Save Video 节点下载视频并输出 IMAGE 帧供后续节点使用
 
 ## 适用场景
 
-- 在 ComfyUI 中用文本或参考图生成 Seedance 视频
-- 用参考照片保持角色一致性并生成角色视频
-- 批量快速迭代场景下使用 Seedance 2 Mini 生成视频
+- 在 ComfyUI 工作流里用文本或参考图生成 Seedance 视频
+- 从参考照片生成角色表并批量产出角色一致的视频场景
+- 续写已生成的视频或下载输出帧做后期处理
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > **Seedance 2.5 ComfyUI and Seedance 2.0 custom nodes** — generate ByteDance Seedance videos directly inside ComfyU
-> L45: - **Text-to-Video** — generate video from a text description
+> L5: > **Seedance 2.5 ComfyUI and Seedance 2.0 custom nodes** — generate ByteDance Seedance videos directly inside ComfyU
+> L18: **This repo:** ComfyUI nodes and workflows for Seedance 2.0, 2.5 and 2 Mini.
+> L59: Seedance 2.0 is ByteDance's latest video generation model, capable of producing high-quality, photorealistic videos
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `e81dc80bcf47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4a9f2880be40` · [字段定义](../../DATASET.md)*

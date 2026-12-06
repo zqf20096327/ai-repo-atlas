@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/loryanstrant/ESPHome-MCP) · 个人维护
 
-**对接 ESPHome Device Builder 仪表盘的 MCP 服务器（17 个工具）**
+**让 MCP 客户端管理 ESPHome 设备的 WebSocket 协议服务器**
 
-为 ESPHome 2026.6+ 的 Device Builder 仪表盘提供 MCP 服务器：通过新的 WebSocket 命令协议让 Claude 等 MCP 客户端列出设备、读写与校验设备 YAML、流式读取日志、编译并 OTA 刷写固件，另有迁移旧配置、解码崩溃回溯等 5 个上游尚无对应的工具。以 Docker 容器（Streamable HTTP :8080）或 stdio 方式运行，配置走环境变量。README 声明 Device Builder 1.15+ 将自带 MCP 服务器，本项目届时可能归档。
+面向 ESPHome 2026.6+ Device Builder 面板的 MCP 服务器，通过复刻面板的 WebSocket 命令协议，提供 16 个工具：设备清单、YAML 读取/编辑/校验、日志流、连通性诊断、崩溃回溯解码、配置迁移/搜索及编译烧录。因 ESPHome 2026.10 内置了自带 MCP 端点，本项目的定位转为诊断补充件（6 个工具无内置等价物），并计划将工具上游化后退役仓库。凭据自 `.env` 读取，自身 `:8080` 端口无认证，需避免暴露在不可信网络。由 kdkavanagh/esphome-mcp 分叉而来，重写了传输层。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 17 个工具覆盖设备清单、YAML 读写/校验/迁移、日志流、编译与 OTA 刷写
-- 针对 ESPHome 2026.6 的 WebSocket 命令协议重写传输层，兼容 1.14.x 协议
-- Docker 部署，HEALTHCHECK 执行完整 MCP 握手验证仪表盘可达
-- 支持 Streamable HTTP 与 stdio 两种 MCP 接入方式
+- 16 个 MCP 工具覆盖设备清单、YAML 编辑校验、日志流与诊断
+- 6 个内置端点没有的工具：日志流、连通性探测、回溯解码、配置迁移/搜索、按版本 schema
+- 支持 ESPHome 2026.6 起 WebSocket 命令协议（逆向并经实测验证）
+- Docker 部署带 MCP 握手健康检查
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端直接管理 ESPHome 设备与固件
-- 用对话方式编辑、校验和迁移设备 YAML 配置
-- 通过 MCP 排查设备连接问题并解码崩溃回溯
+- 让 Claude 等 MCP 客户端列出、读取、编辑并校验 ESPHome 设备配置
+- 对设备做连通性诊断和崩溃回溯解码
+- 批量搜索所有设备配置并迁移旧版 YAML 键名
 
 ## 场景标签
 
- · 领域:智能家居/物联网 · MCP 服务器
+ · 领域:智能家居/IoT 运维工具
 
 ## 证据(README 行号)
 
-> L3: An MCP server for the **ESPHome 2026.6+ "Device
-> L4: Builder"** dashboard. It lets an MCP client (Claude, etc.) list devices, read/edit/validate
-> L5: device YAML, stream logs, and compile/flash firmware — speaking the dashboard's new
+> L3: An MCP server for the **ESPHome "Device Builder"**
+> L6: speaking the dashboard's WebSocket command protocol.
+> L10: built-in server: six of its tools have no built-in equivalent, and it stays useful for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `75f2d1c12fb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b7b3763aea1e` · [字段定义](../../DATASET.md)*

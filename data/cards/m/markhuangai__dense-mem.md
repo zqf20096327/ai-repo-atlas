@@ -1,10 +1,10 @@
 # markhuangai/dense-mem
 
-⭐ 41 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护
+⭐ 41 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护 · 中文 README
 
-**自托管 MCP 记忆服务器：为 AI 客户端保存带出处的长期记忆**
+**自托管 MCP 记忆服务器：为 AI 客户端提供带证据溯源的记忆存取**
 
-用 Go 编写的独立 HTTP MCP 记忆服务器（Streamable HTTP）：AI 客户端提交 Evidence，服务器保留其来源与生命周期，跨会话检索授权记忆，提供 Recall 与 Trace 等操作。以 PostgreSQL+pgvector 为持久存储，多实例部署需 Redis 做协调；单实例可用进程内存。通过 Docker Compose 部署，提供控制门户与用户门户创建团队和凭证，嵌入模型默认用 OpenAI，可换其他 provider。附托管演示站点与预印论文。
+以 Go 编写的独立 HTTP MCP 服务器（Streamable HTTP）：AI 客户端提交 Evidence，服务器保留来源、修订与 append-only 生命周期，跨会话检索授权范围内的记忆，并提供 Recall/Trace 工作流、类型化声明与冲突/撤回谱系。存储以 PostgreSQL + pgvector 为持久层；单实例可用进程内存协调，多实例部署需 Redis 或等价分布式协调。提供托管演示、控制门户/用户门户、OAuth 登录接入及 Grafana 等部署示例。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Evidence 保留出现位置、来源版本与 append-only 生命周期
-- 私有与团队共享记忆有显式目标，共享可见不等于可修改
-- Recall 返回合格 Evidence，Trace 解释其来源与谱系
-- Docker Compose 一键部署，镜像发布于 GHCR
+- MCP 协议服务器（Streamable HTTP 与 stdio 代理），接入 Claude Desktop 等客户端
+- Evidence 溯源机制：保留出现位置、来源修订与 append-only 生命周期
+- 私有/团队共享记忆的显式权限控制
+- PostgreSQL + pgvector 持久化；多实例部署需 Redis 协调
 
 ## 适用场景
 
-- 为接入 MCP 的 AI 客户端提供跨会话记忆
-- 团队内共享有权限控制的记忆库
-- 需要记忆带来源与修正谱系的合规场景
-- 先试用托管演示再决定自托管
+- 为团队部署跨会话共享且带权限的 AI 助手记忆库
+- 需要记忆可追溯、可撤回的合规场景
+- 在自建基础设施内运行记忆服务以控制数据外流
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: Dense-Mem is a standalone HTTP MCP memory server using Streamable HTTP. AI
 > L25: PostgreSQL with pgvector is the durable authority. Redis is coordination only:
+> L93:  the MCP connection details. The local MCP endpoint is `http://127.0.0.1:8080/mcp`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5870180ae828` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8838b53c6e77` · [字段定义](../../DATASET.md)*

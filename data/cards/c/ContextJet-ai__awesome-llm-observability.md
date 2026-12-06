@@ -2,15 +2,15 @@
 
 ⭐ 53 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/ContextJet-ai/awesome-llm-observability) · 组织维护
 
-**LLM 可观测性工具清单+26个 agent 技能，帮开发者构建可靠 LLM 应用**
+**面向 LLM 应用开发者的可观测性工具清单与 Agent 技能包**
 
-手工核验的 LLM 可观测性工具清单（100+ 条），按 tracing、evals、监控、guardrails 等主题组织，标注开源/商业与许可证，star 数由 CI 每周自动刷新。除链接外还附带 26 个 SKILL.md 格式的 agent 技能，覆盖加追踪、建评估集、降成本、漂移告警等任务；其中若干技能附带通过 CI 单元测试的 Python 脚本，另有 skillvitals 工具测量技能触发率。安装方式支持 Claude Code 插件、复制到任意 agent 技能目录或运行安装脚本。面向开发与运维 LLM 应用的工程师。
+人工核验的 LLM 可观测性工具清单，条目按 tracing、evals、guardrails 等类别组织，标注开源/开放核心/商业属性，星标数由 CI 每周自动刷新。除链接外附带 26 个 SKILL.md 格式的 agent 技能，覆盖接入 tracing、构建评测集、幻觉检测、成本优化、红队测试等任务；部分技能带 Python 实现与单元测试，并附 skillvitals 触发率校验工具。另含平台对比表与金融合规指南。安装途径为 Claude Code 插件、npx 拷贝或 git clone 脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 100+ 条手工核验的 LLM 可观测性工具，star 数 CI 每周自动刷新
-- 26 个 SKILL.md agent 技能，含带单元测试的可运行 Python 脚本
-- skillvitals 工具测量技能触发 F1（自报 llama-3.1-8b 上平均 0.99）
-- 平台对比表覆盖 Langfuse/Phoenix/Opik/LangSmith 等的自托管与许可证信息
+- 100+ 条人工核验的 LLM 可观测性工具，星标数由 CI 每周自动刷新
+- 26 个 agent 技能，部分带可运行且经单元测试的 Python 实现
+- skillvitals 工具校验技能触发率（报告平均触发 F1 0.99）
+- OpenTelemetry GenAI 规范对齐与供应商中立 tracer（genai_trace.py）
 
 ## 适用场景
 
-- 为 LLM 应用选型可观测性/追踪平台
-- 让 coding agent 自动给应用加追踪、评估或 guardrails
-- 定位 agent 出错、变慢或烧 token 的原因
-- 治理 LLM 调用成本与 PII 合规
+- 为 LLM 应用选型 tracing/评测平台时避免重新调研全生态
+- 让编码 agent 直接完成加 tracing、建评测集、降成本等任务
+- 上线前对 LLM 应用做幻觉检测、guardrails 与红队测试
+- 评估技能对指令的触发准确性
 
 ## 场景标签
 
-`LLM 可观测性` `精选清单` · 领域:评测与运维
+`精选清单` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: **A current, hand-checked list of 100+ LLM observability tools, plus 26 agent skills you install in one command.**
-> L35: Most lists stop at links. This one also ships 26 agent skills, the `SKILL.md` kind, so your coding agent knows how 
-> L121: ## Tracing & Observability Platforms
+> L16: The tooling for watching LLM apps in production is a fast-moving mess of overlapping projects, and every list I fou
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0a26b5a60161` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a915c85d1408` · [字段定义](../../DATASET.md)*

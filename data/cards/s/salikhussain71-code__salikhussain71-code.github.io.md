@@ -2,9 +2,9 @@
 
 ⭐ 48 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/salikhussain71-code/salikhussain71-code.github.io) · [官网](https://salikhussain71-code.github.io/) · 个人维护
 
-**低资源乌尔都语 NLP 研究者的个人学术主页**
+**AI/乌尔都低资源 NLP 方向的个人学术作品集主页**
 
-一个用纯 HTML/CSS/原生 JavaScript 编写的静态个人网站，托管于 GitHub Pages，作为作者的在线学术与研究档案：包含个人简介、研究方向、实习经历、论文、技能、认证、奖项、项目、日志与教育经历等板块，并附可验证的来源链接（GitHub 仓库、证书编号、在线演示）。无框架、无构建步骤，单一静态文件配合 robots.txt 与 sitemap.xml 做搜索引擎收录，内容持续更新而非一次性快照。面向教授、招生委员会与合作者展示其真实成果。
+Salik Hussain 的个人学术与研究作品集：围绕低资源乌尔都语 NLP、双语检索、引用溯源 RAG、LLM 微调（LoRA/QLoRA）与机器学习项目组织，列出 PAKGOV-RAG 等旗舰项目、实习经历、技术栈与路线图。以 GitHub Pages 静态站点（HTML/JavaScript）形式发布，面向招生与学术展示，本人为 IQRA University 计算机科学本科生。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 单一 HTML 静态文件，无框架、无构建步骤、无依赖
-- 涵盖 profile/research/experience/publications 等十个板块
-- 含 SEO 配置：robots.txt、sitemap.xml、Google Search Console 验证
-- 内容持续更新，板块留空直至有可验证条目
+- 旗舰项目 PAKGOV-RAG：乌英双语政府/法律文档 RAG（OCR、混合检索、引用溯源）
+- 项目清单覆盖 RAG、Agent、微调、QA、摘要、NER、情感分析等方向
+- 记录两段 ML 实习成果与学习路线图
 
 ## 适用场景
 
-- 向教授或招生委员会展示学术背景与研究成果
-- 集中查阅个人认证、项目与工作日志
-- 作为低资源乌尔都语 NLP 研究方向的个人主页
+- 了解乌尔都语低资源 NLP 的项目实践
+- 作为计算机本科生申请 MS in AI 的作品展示
+- 查找 RAG 与文本转 SQL 等 agent 项目入口
 
 ## 场景标签
 
- · 领域:个人网站/学术档案
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: This site is the canonical home for my academic and research identity online. It tracks my work in real time — proje
-> L30: Built deliberately simple — no framework, no build step, so it stays fast, dependency-free, and easy to maintain fo
-> L35: - **Hosting:** GitHub Pages (free, static)
+> L7: Portfolio
+> L23: - 🔬 **Research focus:** low-resource **Urdu NLP**, bilingual retrieval, and citation-grounded RAG
+> L21: I'm **Salik Hussain**, a BS Computer Science student at **IQRA University Islamabad**, building AI systems that wor
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7a59d3ac701c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a193eb998f0c` · [字段定义](../../DATASET.md)*

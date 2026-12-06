@@ -2,15 +2,15 @@
 
 ⭐ 44 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/BennyDaBall930/comfyui_hyperflow_int8_nodes) · 个人维护
 
-**ComfyUI 加载 HyperFlow H3 Flash INT8 检查点的自定义节点包**
+**在 ComfyUI 中加载 HyperFlow H3 Flash INT8 模型生成视频**
 
-非官方 ComfyUI 节点包，在 ComfyUI 原生 INT8 convrot 内核上运行 HyperFlow H3 Flash 的 fl2va 与 ref2va 两个 INT8 检查点，实现文本/首帧/首末帧/参考图到视频（含同步立体声）生成。提供 HyperFlow INT8 Loader、可让原生 MiniMax H3 LoRA 适配剪枝模型的 HyperFlow LoRA 节点及 6 个工作流模板。需配套官方 ComfyUI-HyperFlow-Flash 包，权重常驻约需 16 GB VRAM（峰值 24.2 GB，RTX 5090）。
+ComfyUI 自定义节点包，提供 HyperFlow INT8 Loader、HyperFlow LoRA 与 pi-H3 Adapter 三个节点，在 ComfyUI 原生 int8_tensorwise + convrot 内核上运行 fl2va 与 ref2va 两种 INT8 检查点，覆盖文生视频、首帧/首尾帧生视频、参考图生视频，附带九个模板工作流。依赖官方 ComfyUI-HyperFlow-Flash 包，从 Hugging Face 下载权重。README 记录了 RTX 5090 上的耗时与峰值显存数据，并说明 pi-H3 路线的台词输出可靠性下降的测试结果。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- INT8 Loader 节点支持 fl2va 与 ref2va 两个检查点
-- HyperFlow LoRA 节点重编号块索引，使 MiniMax H3 LoRA 适配剪枝后的低秩模型
-- 提供 6 个即用工作流模板（文生视频/首帧/首末帧/参考图等）
-- 检查点以 ComfyUI 原生 int8_tensorwise+convrot 方案量化，托管于 Hugging Face
+- HyperFlow INT8 Loader 节点读取 fl2va 与 ref2va 两种检查点
+- HyperFlow LoRA 节点重映射块编号使完整 MiniMax H3 LoRA 可用于剪枝模型
+- 九个开箱即用工作流，注册于 Workflow > Browse Templates
+- README 提供 RTX 5090 多组耗时与峰值 VRAM 数据
 
 ## 适用场景
 
-- 在 ComfyUI 中以 INT8 内核运行 HyperFlow H3 Flash 视频生成
-- 在剪枝模型上使用为完整 MiniMax H3 训练的 LoRA
-- 通过模板快速跑通 4-8 步蒸馏采样的视频工作流
+- 在 ComfyUI 工作流中用 INT8 量化权重生成带音频的视频
+- 在 HyperFlow H3 Flash 模型上使用为完整 MiniMax H3 训练的 LoRA
+- 用 pi-H3 的 2 步/4 步适配器减少采样步数
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L5: Run HyperFlow H3 Flash in ComfyUI on ComfyUI's own INT8
 > L24: - **HyperFlow INT8 Loader**, a ComfyUI node that runs both HyperFlow checkpoints: `fl2va` (text, first frame, first
-> L191: |Model detection, MiniMax-H3 blocks, INT8 weight loading and GEMMs, attention, sampler|ComfyUI core, unchanged|
-> L194: |`HyperFlow INT8 Loader` node|This pack (`loader.py`)|
+> L63: - A ComfyUI build with native MiniMax-H3 support and the `int8_tensorwise` + `convrot` quantized ops (the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `d50cfaa4d2d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `0f6f7e2059b9` · [字段定义](../../DATASET.md)*

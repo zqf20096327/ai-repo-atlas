@@ -2,15 +2,15 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/KRLabsOrg/rulechef) · [官网](https://krlabsorg.github.io/rulechef/) · 组织维护
 
-**从标注示例学习规则模型的Python库，用LLM合成、推理免调用**
+**用 LLM 从示例合成规则的 Python 库，推理期免 LLM**
 
-Python 库，通过 LLM 合成从标注示例中学习 regex、Python 代码与 spaCy 模式三类规则，支持抽取、NER、分类、转换四种任务类型；学到的规则在本地推理运行，无需 LLM 调用。机制包括缓冲区优先架构、纠错反馈、增量修补、Agentic 协调器、观察模式（自动捕获 OpenAI 兼容客户端调用并自动发现任务）与规则报告工具。兼容任意 OpenAI 兼容 API，提供 CLI 与 FastAPI+React Web 界面。限制：纯语义类任务上 LLM 仍领先，规则定位为高精度层而非完全替代。
+RuleChef 从用户提供的标注示例出发，通过 LLM 合成 regex、Python 代码或 spaCy 模式规则，规则在本地运行，推理时无需任何 LLM 调用。支持抽取、NER、分类、转换四类任务，提供缓冲区批量学习、纠错反馈、增量补丁、观察模式（从已有 LLM 调用自动采集训练数据）、规则级 precision 报告与内置评估。pip 安装，附交互式 CLI 与 FastAPI+React Web UI。README 指出语义类型上 LLM 仍占优，规则定位为高精度层。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@ Python 库，通过 LLM 合成从标注示例中学习 regex、Python 代码与 
 
 ## 能力要点
 
-- LLM 合成 regex/code/spaCy 规则，推理零 LLM 调用
-- 观察模式可捕获任意 OpenAI 兼容客户端调用并自动发现任务
-- 内置实体级 P/R/F1 评测与逐规则精度 HTML 报告
-- 增量修补与纠错驱动再学习，无需全量重合成
+- 从标注示例合成 regex/code/spaCy 规则，推理期无 LLM 调用
+- synth="search" 提供无 LLM 调用的 beam search 规则合成
+- 观察模式自动捕获 LLM 调用为训练数据（OpenAI 兼容客户端 monkey-patch）
+- 可读规则报告与内置 entity-level P/R/F1 评估
 
 ## 适用场景
 
-- 用少量示例生成可读可编辑的抽取/分类规则，替代推理期 LLM 调用
-- PII/匿名化等格式结构化实体的高精度抽取
-- 记录现有 LLM 调用并学规则以削减后续调用量
+- 把高频 LLM 抽取/分类调用替换为本地确定性规则
+- 法律文书 PII 匿名化等格式化实体抽取
+- 从现有 LLM 调用日志中自动学习规则
+- 在浏览器中上传数据、学习规则并纠正错误
 
 ## 场景标签
 
- · 领域:NLP/信息抽取
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L23: RuleChef learns regex, Python code, and spaCy patterns from labeled examples using LLM-powered synthesis. You provi
-> L102: |Type|Output|Use Case|
-> L104: |`EXTRACTION`|`{"spans": [...]}`|Find text spans (untyped)|
+> L316: Works with any OpenAI-compatible API (Groq, Together, Ollama, etc.) via the base URL prompt.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `c54cb7e672bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2b64c5cbf108` · [字段定义](../../DATASET.md)*

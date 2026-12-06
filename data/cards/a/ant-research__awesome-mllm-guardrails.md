@@ -2,9 +2,9 @@
 
 ⭐ 44 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ant-research/awesome-mllm-guardrails) · 组织维护 · 中文 README
 
-**面向从业者的 LLM/MLLM 安全护栏资源策展清单**
+**面向从业者的 LLM/MLLM 安全护栏资源清单**
 
-一个按实践工作流组织的开源清单，收录 LLM 与 MLLM 安全护栏相关资源：基准与数据集、护栏模型与论文、越狱攻击方法、审核数据集与评估工具。条目按模态（文本/图像/视频/多模态/对话）打标，组织顺序对应对齐从业者的实际流程：选模态、选数据集、选护栏基线、对抗攻击测试、接入运行时。接受社区以 issue 或 pull request 形式补充缺失的论文、数据集、模型与工具。README 提供中英双语入口。
+一份按从业者工作流程组织的开源清单：覆盖文本、多模态与 AI Agent 三个领域的安全护栏资源，包括安全基准、数据集、护栏模型、越狱攻击方法、评估套件与部署框架，并附热点事件动态跟踪（收录 NeurIPS/OWASP/信通院等发布的安全相关进展）。条目以表格形式列出论文、会议、模态标注与数据集/代码链接。欢迎通过 issue 或 PR 提交补充条目。README 提供英文与中文双语版本。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录文本、多模态、对话三类安全基准与数据集条目
-- 收录护栏模型与论文（LLM Guards 等章节）
-- 按从业者工作流组织：数据集→基线→攻击测试→运行时接入
-- 按模态 [T]/[I]/[V]/[M]/[D] 统一打标
+- 按使用流程组织：选领域→选数据集→选护栏基线→对抗测试→接入运行时
+- 条目带模态标注（文本/图像/视频/音频/多模态/对话）
+- 收录基准、数据集、护栏模型、攻击方法、评估工具与部署框架六类资源
+- Hot Events 板块持续更新行业安全发布动态
 
 ## 适用场景
 
-- 为模型上线前的安全评估挑选合适的基准与数据集
-- 调研当前主流的护栏模型与攻击方法
-- 为多模态模型选择对应模态的安全测试集
+- 为 LLM 应用选型安全护栏模型和数据集
+- 查找越狱攻击与红队测试的评估基准
+- 调研多模态安全方向的论文与开源工具
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: A curated map of recent **LLM and MLLM safety guardrail** resources: benchmarks, datasets, guard models, attack meth
-> L13: ## 📊 Benchmarks & Datasets
+> L7: A curated map of recent **LLM, MLLM, and AI Agent safety guardrail** resources: benchmarks, datasets, guard models, 
+> L9: Contributions are welcome. If you find missing papers, datasets, models, or tools, please open an issue or submit a 
+> L46: |Benchmark|Paper|Venue & Year|Modality|Description / Highlights|Links|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `26b2b8cd3629` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8030ea478725` · [字段定义](../../DATASET.md)*

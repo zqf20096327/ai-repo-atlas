@@ -2,9 +2,9 @@
 
 ⭐ 63 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
 
-**编码 agent 会话的本地桌面管理与成本追踪应用**
+**统一运行和追踪多个编码 agent 会话及成本的开发者桌面应用**
 
-开源（Apache-2.0）桌面应用，在 macOS/Windows/Linux 上将 Claude Code、Codex、OpenCode、Gemini CLI 等编码 agent 会话集中到标签页与分屏中运行和追踪：按仓库统计 API 列价估算的花费、显示订阅计划用量余量、保存可搜索的历史会话、捕获权限请求通知、对重复工具调用发出循环告警。附带 `caprock mcp` 只读 MCP 服务器与 Claude Code 插件，支持手机配对远程审批；数据存于本地 SQLite，无账号无遥测。
+Caprock 是一款 Apache-2.0 许可的桌面应用（macOS/Windows/Linux）加本地守护进程，将 Claude Code、Codex、OpenCode、Gemini CLI 等编码 agent 会话集中到标签页与分屏中运行和查看。它读取各 agent 写入的转录或遥测数据，按 API 牌价估算每个仓库的支出、显示订阅计划的用量上限，聚合 PR/CI 状态并支持从卡片、通知或手机批准权限请求。数据保存在本地 SQLite，无账号、无遥测；还提供 `caprock mcp` 只读接口、会话历史检索与成本报告命令。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多 agent 会话并排运行：标签页、分屏、按项目与 git worktree 组织
-- 按仓库/服务以 API 列价估算成本并显示 Claude/Codex 计划限额预警
-- 权限请求可在应用卡片、通知、菜单栏或手机上批准
-- `caprock mcp` 让 MCP 客户端只读访问会话、成本与 CI 数据
+- 多 agent 会话同屏运行与审批：标签页/分屏、菜单栏与手机端 Yes/No 批准
+- 按 API 牌价估算每个仓库、每个服务的支出并预警计划用量上限
+- PR 从 agent 到 release 的流水线视图，含 Fix CI/conflict with agent 入口
+- 本地 SQLite 存储、环回访问、无账号无遥测；`caprock mcp` 提供只读 MCP 接口
 
 ## 适用场景
 
-- 同时开多个 Claude Code/Codex 会话并统一管理审批
-- 按仓库追踪 agent 花费与订阅计划限额余量
-- 保留超过 Claude Code 30 天清理期限的会话历史
-- 通过手机远程批准或继续 agent 会话
+- 同时运行多个 Claude Code/Codex 会话并统一管理审批
+- 监控订阅计划的用量上限和各仓库的 agent 花费
+- 从 PR 列表发现 CI 失败或冲突后一键交给 agent 修复
+- 突破官方 30 天清理限制，长期检索历史会话
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Caprock is a free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs and tracks every
-> L105: - **Your agents can ask it.** `caprock mcp` lets Claude Code, Codex or any MCP
-> L120: Caprock is a desktop app; under it runs a local daemon that also serves a
+> L6: Claude Code, Codex, OpenCode and Gemini CLI session on your machine in one place: agents side by side in tabs,
+> L122: Caprock is a desktop app; under it runs a local daemon that also serves a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `8138262c3a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c88901c18fee` · [字段定义](../../DATASET.md)*

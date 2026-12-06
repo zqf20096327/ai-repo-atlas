@@ -2,9 +2,9 @@
 
 ⭐ 43 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/frangelbarrera/Artificial-Intelligence-Universe) · 个人维护
 
-**面向开发者与研究者的 AI 工具/模型/资源策展目录**
+**面向开发者的 AI 工具/模型/MCP 资源策展目录**
 
-以 awesome-list 形式维护的 AI 资源聚合仓库：宣称收录 700+ 工具、120+ 目录资源，按 12 个核心板块与 70+ 子板块组织，覆盖开发编码、文本写作、图像设计、音视频、行业工具、模型与 Agent、前沿方向。提供快速导航索引与描述性目录；包含一个标注日期的前沿模型快照表（OpenAI/Anthropic/Google DeepMind/Moonshot 条目及一手来源链接），并声明该表为带日期的编辑快照而非统一排名。MIT 许可，接受社区贡献并按文档化标准审核。
+一个策展式 AI 资源目录（awesome-list）：收录 700+ AI 工具、agent、模型与学习资源，分为 12 个核心章节、70+ 子类，覆盖开发工具、文本写作、图像音视频、行业工具、模型与 agent、前沿领域等；另含按日期标注来源的前沿模型快照表（注明非排行榜）。以 Markdown 清单形式提供，MIT 许可，社区贡献按既定策展标准审核。无安装与运行环节，属知识聚合型仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 700+ 策展条目、12 个核心板块、70+ 子板块
-- 前沿模型快照表附一手来源链接并标注核验日期
-- 快速导航索引跳转各板块
-- 社区贡献按文档化策展标准审核
+- 收录 700+ AI 工具、agent、模型与学习资源
+- 120+ AI 目录与发现资源
+- 12 个核心章节、70+ 子类组织条目
+- 带来源标注的前沿模型快照表（2026-12-05）
 
 ## 适用场景
 
-- 查找某一类 AI 工具（如代码助手、语音合成）的候选清单
-- 按类别浏览开源模型与 Agent 框架资源
-- 寻找 AI 学习课程与目录类发现资源
+- 按类别查找适合自己需求的 AI 工具
+- 为 agent 开发寻找框架与评测资源
+- 查找 AI 学习课程与教育资源
+- 提交自己的 AI 工具到目录
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: A curated directory of AI tools, agents, large language models, MCP servers, and learning resources for developers,
 > L13: - **700+** curated AI tools, agents, models, and learning resources
-> L15: - **12** core sections and **70+** focused subsections
+> L14: - **120+** AI directories and discovery resources
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6be15c5f22fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fd7402f6ab4c` · [字段定义](../../DATASET.md)*

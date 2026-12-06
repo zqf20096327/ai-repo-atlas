@@ -2,9 +2,9 @@
 
 ⭐ 69 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book) · [官网](https://nasa-earthrise.github.io/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book/) · 组织维护
 
-**NASA 出品的遥感深度学习实践指南（Quarto 电子书）**
+**面向从业者的遥感 AI/深度学习应用教程书（NASA EarthRISE）**
 
-NASA EarthRISE 计划出版的应用型开源电子书，面向遥感与地球科学从业者，按章节给出语义分割（水稻制图、伐木检测、森林砍伐分割）、目标检测、时间序列（大豆产量预测）、贝叶斯神经网络火灾检测、地球观测基础模型评测与 GeoAI 伦理等应用案例，覆盖 NASA Earth Action 主题领域。使用 Quarto 构建，章节由预计算输出渲染，无需 Python 环境，PDF 渲染需安装 TinyTeX；采用 CC BY 4.0 许可，提供 DOI 引用。
+NASA EarthRISE 项目发布的 Quarto 在线书籍，为地球观测领域的从业者提供应用型深度学习示例。每章围绕一个具体问题：语义分割（作物制图、选择性采伐与森林砍伐检测）、时间序列（大豆产量预测）、生态过程模拟（贝叶斯网络火点检测、自编码器研究城市热岛）、基础模型评估与基准测试、LLM Agent 用于野火监测，以及 GeoAI 伦理指南。用 Quarto 构建，可本地渲染 HTML/PDF；章节由预计算输出渲染，构建时无需 Python 环境。部分章节标注即将发布。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ NASA EarthRISE 计划出版的应用型开源电子书，面向遥感与地球�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 以章节为单位的遥感 AI 应用案例集（分割/检测/时序/火灾检测）
-- 含地球观测基础模型评测与基准化章节
-- Quarto 构建，预计算输出渲染，无需 Python 环境即可本地构建
-- CC BY 4.0 许可，含 Zenodo DOI 与逐章 DOI
+- 章节按具体问题组织，覆盖分割、检测、时间序列、融合与降尺度等主题
+- 含基础模型评估与 EOFM 基准测试章节
+- 含 LLM Agent 用于地球观测野火监测的章节与 GeoAI 伦理指南
+- Quarto 构建，notebook 执行关闭，无需 Python 环境即可渲染
 
 ## 适用场景
 
-- 查找遥感深度学习任务（如语义分割、产量预测）的实践参考
-- 了解地球观测基础模型的评测方法
-- 作为 GeoAI 课程或自学的教学材料
+- 学习用 U-Net 等模型做卫星影像语义分割的完整流程
+- 参考地球观测基础模型的评估与基准测试方法
+- 了解 GeoAI 应用中的伦理准则与最佳实践
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ NASA EarthRISE 计划出版的应用型开源电子书，面向遥感与地球�
 
 ## 证据(README 行号)
 
-> L9: The NASA EarthRISE program harnesses NASA Earth Action capabilities to deliver trusted solutions for sustained benef
+> L9: The NASA EarthRISE Project harnesses NASA Earth Action capabilities to deliver trusted solutions for sustained benef
 > L13: ## Book Outline
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `65ab8a9d753f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `57655aa7e607` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 40 · Jupyter Notebook · 推送 2026-11-16 · [GitHub](https://github.com/devstermarts/Notebooks) · 个人维护
 
-**在 Kaggle 上训练神经音频与隐空间扩散模型的笔记本集合**
+**在 Kaggle 上训练神经音频与潜扩散模型的笔记本集**
 
-提供一组 Jupyter 笔记本，用于在 Kaggle 平台上训练 RAVE、VSCHAOS2、MSPrior、AFTER、RAVE-Latent Diffusion、Stable Audio Tools 自编码器及 LoRA 微调等神经音频与隐空间扩散模型。使用方式为在 Kaggle 中通过 GitHub 导入笔记本，挂载自有数据集后以 GPU 会话运行；针对 Kaggle 12 小时会话上限，提供将历史输出转为数据集以续训的流程。作者声明不维护所适配的源仓库代码（RAVE-Latent Diffusion Flex'ed 除外），不提供支持。
+收录一组 Jupyter 笔记本，用于在 Kaggle 平台上训练多个神经音频与潜扩散模型，包括 RAVE、VSCHAOS2、MSPrior、AFTER、RAVE-Latent Diffusion、Stable Audio Tools 自编码器、Stable Audio 3 LoRA 微调及 PLAUD 等。README 提供在 Kaggle 中通过 GitHub 导入笔记本、挂载数据与模型、启用 GPU 会话的逐步操作说明，并给出利用 Kaggle 12 小时运行上限的断点续训流程。作者声明不维护各模型源仓库，不提供支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 覆盖 RAVE / VSCHAOS2 / AFTER / RAVE-Latent Diffusion 等多种模型的 Kaggle 训练笔记本
-- Stable Audio 3 LoRA 微调笔记本（dadabots Colab 的 Kaggle 适配）
-- 跨 12 小时会话限制的断点续训流程（输出转数据集再挂载）
+- 覆盖 RAVE、VSCHAOS2、AFTER、Stable Audio Tools 等 8 项模型的 Kaggle 训练笔记本
+- 14 步 Kaggle 导入与 GPU 会话配置操作指南
+- 针对 Kaggle 12 小时运行上限的断点续训流程
 
 ## 适用场景
 
-- 在 Kaggle 免费 GPU 上训练神经音频合成模型
-- 微调 Stable Audio 类生成模型
-- 受限于 Colab 资源时改用 Kaggle 跑长时训练并分段续训
+- 在 Kaggle 免费 GPU 上训练神经音频模型
+- 对 Stable Audio 3 做 LoRA 微调
+- 需要跨会话续训长时音频模型训练任务
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 ## 证据(README 行号)
 
 > L3: This repo contains Jupyter notebooks for training the following neural audio and latent diffusion models on Kaggle:
-> L32: Kaggle notebooks run for 12h max before terminating automatically. In case you need to run a longer training, here'
+> L14: ## How to use on Kaggle (exemplary)
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f8e74182319b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6877fd3a1420` · [字段定义](../../DATASET.md)*

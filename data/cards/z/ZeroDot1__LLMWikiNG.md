@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · 个人维护
 
-**本地隐私优先的 AI 维护个人 Wiki 平台（OKF v0.2）**
+**本地 LLM 维护的个人知识库 wiki 平台，浏览器读取管理**
 
-基于 Karpathy LLM-Wiki 模式的本地知识库平台：将原始文档一次性编译为结构化、互链的 Markdown Wiki，由本地 LLM 与 agent 生成摘要、更新页面、记录矛盾，替代逐次 RAG 检索。支持 OKF v0.2 摄取（含 EPUB/PDF），提供 wiki.sh CLI（ingest/search/lint/history 等约 18 个命令）与 FastAPI Web 界面（WYSIWYG 编辑器、交互式知识图谱、BM25 跨 Wiki 搜索、标签云、周报邮件、审计日志、用户/API Key/MCP Key 管理、Tailscale 集成）。AI 后端通过 Ollama 端点配置。
+基于 Karpathy LLM Wiki Pattern 与 Open Knowledge Format (OKF) v0.2 的本地知识库系统：将原始文档一次性编译为结构化、互链的 Markdown wiki，由本地 LLM agent 摄入新来源、生成摘要、更新页面并记录矛盾。提供 wiki.sh CLI（init/ingest/search/lint/sync/export 等）与 FastAPI WebUI，含 BM25 全文检索、知识图谱可视化、版本历史、SMTP 周报、MCP/API-Key 管理、Tailscale 集成与服务器备份。本地运行、无广告，PDF 导出依赖可选的 weasyprint。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 文档一次性编译为互链 Markdown Wiki，LLM 增量更新并记录矛盾
-- OKF v0.2 摄取支持 WebUI/REST API/MCP，含 EPUB 与 PDF
-- wiki.sh CLI 覆盖 ingest、FTS5 搜索、lint、版本历史等操作
-- Web 界面含知识图谱、跨 Wiki BM25 搜索、审计日志与用户/密钥管理
+- 按 OKF v0.2 将原始文档编译为互链 Markdown wiki，LLM 持续更新并记录矛盾
+- CLI（wiki.sh）与 WebUI 双入口：ingest、FTS5/BM25 搜索、lint 健康检查、自更新
+- 无外部依赖的 Canvas 知识图谱，支持 1,000+ 页面的懒加载与物理布局
+- WebUI 集成用户管理、M-Key/Per-User MCP-Key、Tailscale/Funnel 与服务端备份
 
 ## 适用场景
 
-- 把文章、PDF、笔记沉淀为可持续更新的个人知识库
-- 在浏览器中阅读、搜索、编辑本地 Wiki 并可视化页面关系
-- 通过 REST API 或 MCP 远程提交文档自动生成摘要入 Wiki
+- 用本地 LLM 把零散 PDF/文章沉淀为长期维护的个人知识库
+- 在浏览器中检索、编辑、导出多 wiki 内容并查看知识图谱
+- 通过 API/MCP 让远程 agent 访问本地 wiki 数据
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `40d0b8c4ff9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `239d23232f0c` · [字段定义](../../DATASET.md)*

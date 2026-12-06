@@ -1,1 +1,85 @@
-{"fn": "Michaelzhao9/cms-harness", "sha": "549765d4442e", "source": "readme", "identity": {"one_liner": "单二进制自托管 CMS/后端环境：AI 搭建草稿，人工审核发布", "review": "用 Rust 编写的单个约 13 MB 二进制程序，可在一台服务器上托管多个独立系统（各自的数据、后端、前端与人员），数据存于 SQLite 文件。核心流程：前端项目按原样接入，AI 读取其 fetch 请求与表单后在 _server/ 下生成路由、JS 函数、SQL 迁移与 interface.md，全部以草稿形式运行，发布需人工确认；发布前由 check_system 做一致性校验。内置 MCP server 供外部 agent 调用工具（wrap_project、read_front_end 等）。无模型时后台与 API 仍可用，仅无聊天功能。面向为客户交付系统的开发者/工作室及自托管数据的学校、小机构。", "highlights": ["AI 读取前端请求生成 routes.json、JS 函数、SQL 迁移与 interface.md，草稿可预览运行", "内置 MCP server，提供 wrap_project/read_front_end/check_system 等工具供 agent 调用", "草稿/发布机制：发布前校验迁移与接口文档，数据先备份，发布失败则整体不生效", "单二进制多系统隔离，支持 Let's Encrypt 自动 HTTPS、子域名表面与 Postgres/MySQL 外挂数据表"], "use_cases": ["为客户搭建可交接的网站后端与后台，交接后客户通过对话自行修改", "已有前端项目的开发者让 AI 自动补齐 API、数据库与后台", "学校/小企业自托管数据，管理内容与表单", "为小程序和 App 提供与页面共用的 token 登录 API"]}, "filters": {"ai_role": "ai-native", "license_risk": "viral", "deploy": "self-host", "model_dep": "locked-api", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["headless CMS", "后端生成", "MCP", "自托管", "低代码"], "domain": "应用开发/CMS 基础设施", "alternative_to": [], "competitors_mentioned": ["Lovable"], "ecosystem_compat": ["anthropic"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["提供中文版入口（L23）"]}, "trust": {"confidence": "high", "evidence": ["L43: A front end is only half of a web product. The other half is writing the API, setting up the database, doing sign-in and", "L117: - 🔌 **A front end comes in untouched; the back end grows to fit it.** Upload a project's zip (or have your agent call `w", "L13:  MCP server built in"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-06", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "Michaelzhao9/cms-harness",
+ "sha": "549765d4442e",
+ "source": "readme",
+ "identity": {
+  "one_liner": "单二进制自托管 CMS/后端环境：AI 搭建草稿，人工审核发布",
+  "review": "用 Rust 编写的单个约 13 MB 二进制程序，可在一台服务器上托管多个独立系统（各自的数据、后端、前端与人员），数据存于 SQLite 文件。核心流程：前端项目按原样接入，AI 读取其 fetch 请求与表单后在 _server/ 下生成路由、JS 函数、SQL 迁移与 interface.md，全部以草稿形式运行，发布需人工确认；发布前由 check_system 做一致性校验。内置 MCP server 供外部 agent 调用工具（wrap_project、read_front_end 等）。无模型时后台与 API 仍可用，仅无聊天功能。面向为客户交付系统的开发者/工作室及自托管数据的学校、小机构。",
+  "highlights": [
+   "AI 读取前端请求生成 routes.json、JS 函数、SQL 迁移与 interface.md，草稿可预览运行",
+   "内置 MCP server，提供 wrap_project/read_front_end/check_system 等工具供 agent 调用",
+   "草稿/发布机制：发布前校验迁移与接口文档，数据先备份，发布失败则整体不生效",
+   "单二进制多系统隔离，支持 Let's Encrypt 自动 HTTPS、子域名表面与 Postgres/MySQL 外挂数据表"
+  ],
+  "use_cases": [
+   "为客户搭建可交接的网站后端与后台，交接后客户通过对话自行修改",
+   "已有前端项目的开发者让 AI 自动补齐 API、数据库与后台",
+   "学校/小企业自托管数据，管理内容与表单",
+   "为小程序和 App 提供与页面共用的 token 登录 API"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "viral",
+  "deploy": "self-host",
+  "model_dep": "locked-api",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "headless CMS",
+   "后端生成",
+   "MCP",
+   "自托管",
+   "低代码"
+  ],
+  "domain": "编码与开发",
+  "alternative_to": [],
+  "competitors_mentioned": [
+   "Lovable"
+  ],
+  "ecosystem_compat": [
+   "anthropic"
+  ],
+  "scenario_tags_v2": [
+   "code-generation"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "提供中文版入口（L23）"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L43: A front end is only half of a web product. The other half is writing the API, setting up the database, doing sign-in and",
+   "L117: - 🔌 **A front end comes in untouched; the back end grows to fit it.** Upload a project's zip (or have your agent call `w",
+   "L13:  MCP server built in"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-06",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

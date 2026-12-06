@@ -2,9 +2,9 @@
 
 ⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/b-data/jupyterlab-python-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/python/docker-stack) · 组织维护
 
-**面向 Python 数据科学的 JupyterLab 多架构 Docker 镜像栈**
+**多架构 GPU 加速 JupyterLab Python Docker 镜像集**
 
-提供 linux/amd64 与 linux/arm64/v8 双架构的 JupyterLab Python Docker 镜像（base 与 scipy 两级构建链），镜像内预装 code-server（浏览器中的 Code - OSS）、Git/Git LFS、Neovim、Pandoc、Quarto、TinyTeX 与 Zsh，并为 code-server 预装约 20 个扩展。提供 devtools/docker/root 等子标签组合，Python 版本 ≥ 3.10.5 视为稳定。运行需先安装 Docker，也给出 Podman rootless 与 Docker Desktop 用法；GPU 加速版本在另一 CUDA 镜像栈中提供。
+提供 linux/amd64 与 linux/arm64/v8 双架构的 JupyterLab Python Docker 镜像，含 base 与 scipy 两条构建链；镜像内预装 code-server、Git、Neovim、Pandoc、Quarto、TinyTeX、Zsh 等工具，并预配置数十个 code-server 扩展。README 说明通过 docker build 自行构建或从 GitLab Container Registry 拉取运行，另支持 Podman rootless 模式。另有基于 CUDA 的变体提供 GPU 加速。Python ≥3.10.5 的镜像标记为稳定。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@
 
 ## 能力要点
 
-- 多架构镜像（linux/amd64、linux/arm64/v8，可在 Apple M 系列 Docker Desktop 上运行）
-- base → scipy 构建链，内含 code-server、Git、Pandoc、Quarto、TinyTeX 等工具
-- devtools/docker/root 子标签组合可选
-- 提供在线 demo 与自建/注册表两种运行方式
+- 多架构镜像：linux/amd64 与 linux/arm64/v8（支持 Apple M 系列）
+- 镜像内集成 JupyterLab 与浏览器版 Code-OSS（code-server）
+- 提供 CUDA-based GPU 加速镜像变体
+- 支持 Podman rootless 运行及多个功能子标签（devtools/docker/root）
 
 ## 适用场景
 
-- 在容器中快速获得带 IDE 的 Python 数据科学开发环境
-- 在 ARM 机器（如 Apple M 系列）上运行统一的 JupyterLab 环境
-- 通过 code-server 在浏览器中使用 Code - OSS 进行开发
+- 搭建开箱即用的 Python 数据科学 JupyterLab 环境
+- 在 Apple M 系列/arm64 机器上运行容器化开发环境
+- 需要 GPU 加速的 JupyterLab 工作负载
+- 需要 JupyterLab 与 code-server 双 IDE 的容器环境
 
 ## 场景标签
 
- · 领域:开发环境/容器化
+ · 领域:开发工具/容器化环境
 
 ## 证据(README 行号)
 
+> L6: # JupyterLab Python docker stack
 > L8: Multi-arch (`linux/amd64`, `linux/arm64/v8`) docker images:
 > L26: * **JupyterLab**: A web-based interactive development environment for Jupyter
-> L28:  * **code-server**: `Code - OSS` in the
+> L270:  :information_source: CUDA-based images use Ubuntu.
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `90f262e4d27d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `378f5272753c` · [字段定义](../../DATASET.md)*

@@ -1,36 +1,36 @@
 # cyrus-cai/notchi
 
-⭐ 40 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护 · 中文 README
+⭐ 40 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护
 
-**在 MacBook 刘海处记笔记、设提醒、问 AI 的 macOS 应用**
+**Mac 用户在刘海/菜单栏使用的个人 AI 助手应用**
 
-开源 macOS 应用，把 MacBook 刘海（notch）变为输入入口：一行文字可存为 Apple Notes、含时间的行转为 Apple Reminders、问题发给 AI 模型对话（支持联网搜索、读截图、记忆），也可将项目任务交给 Codex/Claude Code 等编码 CLI 后台运行。模型可用 Notchi 自有按量计费通道、自带 API key（OpenRouter/Anthropic/本地 OpenAI 兼容端点等）或已登录的 CLI。支持无刘海 Mac（绘制虚拟刘海），需 macOS 14+。
+Notchi 是一款开源 macOS 应用，驻留在菜单栏/刘海位置，用户可直接向其提问：联网搜索回答、追问保留上文、统一会话记忆、按时间文本生成提醒事项、数字以图表呈现，并可执行系统命令完成任务。通过 BYOK（自带 API key）直连用户自己的模型服务商，聊天与记忆数据保留在本地，无需注册，设置中的 Audit 页面列出其发出的每个请求。通过 Homebrew cask 安装，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 刘海处一行输入分流到 Notes/Reminders/AI 对话
-- 后台运行 Codex、Claude Code、Cursor、Grok、pi 等编码 CLI 并显示进度
-- 自带 key 支持 OpenRouter/OpenAI/Anthropic/Gemini/DeepSeek 及 Ollama/LM Studio/vLLM 等本地端点
-- 本地存储 Notes、提醒、记忆与剪贴板，无注册账号
+- 驻留 Mac 刘海/菜单栏的问答入口，支持联网搜索与追问上下文
+- 将含时间的文本转为提醒事项，数字答案渲染为图表
+- 可调用系统命令自主完成任务
+- 本地数据存储、无注册、自带 API key、请求可审计
 
 ## 适用场景
 
-- 随手在刘海处记录想法或安排定时提醒
-- 不切换窗口直接向 AI 提问并延续对话
-- 把软件任务交给编码 agent 在项目文件夹后台执行
-- 对任意应用中选中文本运行翻译、润色等提示词
+- 在菜单栏随时向 AI 提问并保留会话记忆
+- 把带时间的指令快速变成系统提醒
+- 把项目任务交给 Codex/Claude Code/Cursor 等 agent 处理
+- 在不经过第三方中转的情况下直连自己的模型服务商
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: Save **notes**, set **reminders**, **ask AI**, and **hand tasks to coding agents**, all from your Mac's notch.
-> L18: Notchi is a free, open-source macOS app that turns the MacBook notch into a place to type. A thought can become an 
+> L7: **Your personal AI, 100% in your control.** Born in the Mac notch — now beyond it.
+> L46: **Agents** — Hand a project to Codex, Claude Code or Cursor
+> L58: - **Bring your own key** — Connect your model provider directly, without Notchi in between
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `eb303b168851` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bdd81728f320` · [字段定义](../../DATASET.md)*

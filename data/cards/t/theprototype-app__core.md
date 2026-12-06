@@ -2,9 +2,9 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/theprototype-app/core) · [官网](https://theprototype.app) · 组织维护
 
-**浏览器端 P2P 协作 3D 原型编辑器，含可选 AI 助手**
+**浏览器内多人协作 3D 原型编辑器，P2P 无后端**
 
-纯浏览器运行的协作 3D 编辑器：搭建几何体或导入模型、节点图编排行为、Rapier 物理、WebXR 全 VR 编辑；通过 peerjs mesh 点对点同步对象、语音、光标与文件，无后端，可自托管或指向自有信令服务器。AI 为可选功能：场景助手按提示词创建/移动/连线对象，经 ComfyUI/TRELLIS 或 Meshy 做文本生成 3D，需用户自带端点与密钥。技术栈 Svelte 5 + three.js。
+运行于浏览器的协作 3D 编辑器：放置基础体或导入 glTF/OBJ/FBX 等模型，用节点图驱动事件、物理与音效，配合 Rapier 物理与 WebXR VR 编辑；场景通过 WebRTC（peerjs mesh）在浏览器间直接同步，加入需逐次批准。服务器仅承担信令、TURN 中继、可选账号与云保存（PocketBase）、资源分发等浏览器无法独立完成的工作，引擎可自托管并指向自己的信令服务器。AI 场景助手与 text-to-3D 为可选功能，需用户自行配置端点与密钥。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- peerjs mesh 点对点实时协作，对象/节点图/语音/文件全量同步
-- WebXR 全功能 VR 编辑（非仅查看模式）
-- 节点图行为编排 + Rapier 物理 + 网格编辑与地形雕刻
-- 可选 AI：提示词构建场景、ComfyUI/TRELLIS/Meshy 文本生成 3D，自带端点与密钥
+- P2P 实时协作：对象、材质、节点图、物理、语音全量同步
+- WebXR VR 编辑支持手部/控制器，含激光键盘与头显内网格编辑
+- 节点图 flow 编辑器驱动事件、物理、声音与脚本
+- 可选 AI 场景助手与 ComfyUI/TRELLIS、Meshy text-to-3D 导入
 
 ## 适用场景
 
-- 和他人无账号实时协作搭建 3D 原型并在 VR 中漫游
-- 用提示词让 AI 助手创建和连线场景对象
-- 自托管整个应用并接入自有信令服务器
+- 与伙伴通过 peer ID 实时共同编辑同一 3D 场景
+- 在 VR 中以第一人称构建并预览 3D 原型
+- 自托管信令与资源服务搭建私有协作环境
+- 通过提示词生成 3D 资产并直接导入场景
 
 ## 场景标签
 
- · 领域:3D 创作/协作工具
+ · 领域:3D 工具/原型设计
 
 ## 证据(README 行号)
 
 > L19: A collaborative 3D editor that runs entirely in the browser. Drop in primitives or your
-> L54: **AI, if you want it 🤖**
-> L57: - Text-to-3D through ComfyUI/TRELLIS or Meshy, imported straight into the scene
+> L68: **AI, if you want it 🤖**
+> L88: **Just use it:** open theprototype.app. Nothing to install, no
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f72466a8622f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `74b92b185d52` · [字段定义](../../DATASET.md)*

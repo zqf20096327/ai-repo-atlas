@@ -2,9 +2,9 @@
 
 ⭐ 40 · Dart · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/sebytzr16/on-device-llm) · [官网](https://github.com/sebytzr16/on-device-llm/releases/latest) · 个人维护
 
-**Android/Windows 本地离线 AI 助手：手机或 PC 上运行 GGUF 模型**
+**Android 与 Windows 上的本地离线 AI 助手应用**
 
-基于 Flutter 与 llama.cpp 构建的开源本地 LLM 应用，在 Android（CPU/OpenCL）与 Windows（CUDA/Vulkan/CPU）上直接运行 GGUF 模型，支持流式聊天、照片与文档问答（OCR 与视觉模型）、本地 RAG 知识库、Whisper/Parakeet 语音转写、Kokoro 语音合成、带引用核验的网页检索（默认关闭）及 Windows 端文生图/视频。Windows 版提供 OpenAI/Anthropic 兼容本地服务器，可作为手机端远程后端，也可连接 LM Studio、Ollama 或托管 API。无账号、无遥测，MIT 许可，提供 APK 与 Windows 安装包；尚无 iOS/macOS 版本，Windows 构建未签名。
+基于 Flutter 与 llama.cpp 构建的本地 LLM 应用，运行 GGUF 模型（含模型目录、Hugging Face 搜索与任意 GGUF 导入），支持 CPU 或 GPU（CUDA/Vulkan/OpenCL）。功能包括本地聊天、多 agent 并行协作、带引用来源的联网检索、本地 RAG 文档问答、语音输入输出，以及图像与视频生成。Android 侧可运行 0.8B–4B 模型，PC 侧可运行 35B 级 MoE 模型。Windows 提供安装包或 ZIP，Android 提供 APK；模型下载后可在飞行模式下使用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地运行 GGUF 模型，支持 CPU/CUDA/Vulkan/OpenCL 加速，可离线工作
-- 照片/文档问答、本地 RAG 知识库与引用核验的网页检索
-- 端侧语音链路：Whisper/Parakeet 转写 + Kokoro 语音合成
-- Windows 端提供 OpenAI/Anthropic 兼容本地服务器，可与手机配对
+- 运行 GGUF 模型，引擎为 llama.cpp，支持 CUDA/Vulkan/OpenCL
+- 最多 4 个本地 agent 并行工作并由主模型合并结果
+- 带逐句来源核验的联网检索与本地 RAG 知识库
+- 本地 OpenAI/Anthropic 兼容 API 服务器，手机与 PC 配对
 
 ## 适用场景
 
-- 在手机或 PC 上离线进行私密对话，数据不离开设备
-- 对照片和 PDF/Office 等文档提问，建立可检索的个人知识库
-- 用手机调用 PC 上的大模型，或让 PC 充当本地 API 服务器
+- 在手机或 PC 上离线运行本地大模型聊天
+- 在本地硬件上生成图像与视频
+- 不依赖云端的语音对话与文档问答
+- 多 agent 拆分并并行处理复杂任务
 
 ## 场景标签
 
-`AI 助手` `文档问答` `RAG` · 领域:对话与助手
+`AI 助手` `文档问答` `图像生成` `视频生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: **Run open AI models (Gemma 4, Qwen) on your own phone or PC.** Chat, ask
-> L9: llama.cpp. It runs GGUF models on
-> L92: - Runs GGUF models locally. Answers stream as they are written. You can
+> L10: OnDevice LLM is a free, open-source **local LLM app** for **Android** and
+> L11: **Windows**, built with Flutter on llama.cpp.
+> L13: works in airplane mode, and is a private alternative to cloud chatbots such as
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `7c5626f6d175` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `977767c8dd1a` · [字段定义](../../DATASET.md)*

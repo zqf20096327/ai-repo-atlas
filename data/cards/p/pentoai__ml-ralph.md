@@ -2,15 +2,15 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/pentoai/ml-ralph) · 组织维护
 
-**面向 ML 工程师的终端自主实验 agent**
+**面向 ML 研究者的自主实验循环 agent，以 Claude 为执行引擎**
 
-带终端 UI 的自主 ML 工程 agent，通过 PRD 接收目标后自动执行实验循环：验证数据、生成假设、运行实验、记录指标并跨迭代积累结构化结论。内置 4 阶段认知循环（UNDERSTAND→STRATEGIZE→EXECUTE→REFLECT）、评估前强制 git 提交、密封 holdout 与独立 verifier 的完成门控，以及墙钟/美元/GPU 小时的运行预算上限。基于 Bun 与 tmux 运行，依赖已认证的 Claude Code CLI。
+ml-ralph 是一个后台运行的自主 ML 实验编排工具：用户以 CLI、MCP 客户端或 TUI 三种方式操作同一组操作集，后台进程在断连后继续运行。核心机制是不信任 agent 自报结果的验证层：要求项目提供 PRD、eval 契约与可选的密封 holdout，每次 eval 绑定 git commit SHA，由 runner 自行评分、审查并决定晋升与完成。采用 4 阶段认知循环（UNDER→STRATEGIZE→EXECUTE→REFLECT），支持双 worker 并行（各自 git worktree）与 USD/GPU 时长/迭代数预算上限。依赖 Bun、git、Python 及已认证的 Claude Code CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 4 阶段认知循环与 300 词上限的可修订结论文件
-- 评估绑定 git commit、密封 holdout 与独立 verifier 门控
-- 支持双 worker 并行迭代与 git worktree 隔离
-- 墙钟/美元/GPU 小时多维度运行预算控制
+- runner 独立评分与晋升裁决，agent 只能提交候选（<candidate_complete>）
+- 每次 eval 绑定 git commit，未提交更改时拒绝评分
+- MCP server 暴露 15 个 typed 工具、8 类资源与 3 个 prompt
+- 双 worker 并行迭代，共享预算并以 seed-noise margin 仲裁
 
 ## 适用场景
 
-- 让 agent 自主迭代 ML 实验并追踪指标
-- 在固定预算内运行实验搜索与调参
-- 防止过拟合：通过 holdout 与 verifier 门控确认结果
+- 让 agent 在后台自主迭代跑 ML 实验并产出经过验证的候选
+- 为实验配置密封 holdout 与预算上限防止过拟合晋升
+- 通过 MCP 在 Claude Code 或 IDE 中让 agent 操作实验流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L6: An autonomous ML engineering agent with a terminal user interface. ml-ralph automates the experiment loop — planning
-> L22: - Claude Code CLI, installed and authenticated
+> L6: An autonomous ML research loop that does not take the agent's word for its results. ml-ralph runs the experiment loo
+> L8: You operate it from the **CLI**, from any **MCP client** (Claude Code, pi, an IDE) or in a small **TUI**. All three 
+> L54: - Claude Code CLI, installed and authenticated (it is the research agent)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `5759d43cd782` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `06c758aeb8e1` · [字段定义](../../DATASET.md)*

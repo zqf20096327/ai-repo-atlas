@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/daisybio/drevalpy) · [官网](https://www.nature.com/articles/s41467-026-72903-w) · 组织维护
 
-**癌症细胞系药物响应预测模型的评测与基准工具包**
+**药物响应预测模型的标准化评估与基准测试工具包**
 
-面向药物响应预测研究者的 Python 工具包：提供基线模型目录、金标准数据集、标准化评测协议（LCO 等切分策略、交叉验证）、置换检验消融分析与跨数据集泛化评测，并生成论文可用的可视化报告（含 Nemenyi 检验的临界差异图）。支持灵活模型接口接入各类 ML/统计/网络模型，可选用 Ray Tune 并行调参，提供 Nextflow 流水线（nf-core/drugresponseeval）用于计算密集任务与可复现性。安装支持 pip、Docker 与源码（poetry），由慕尼黑工业大学与柏林自由大学合作维护，论文发表于 Nature Communications。
+面向癌细胞系药物响应预测的 Python 评估套件：提供维护的基线模型目录、金标准数据集、统一评估协议与预处理流程、置换检验消融分析、跨研究泛化评估与超参数调优；通过 Nemenyi 检验绘制临界差异图并生成 HTML 报告。用户通过命令行或 Python API 运行实验，也可使用配套 Nextflow 流水线复现完整分析。论文发表于 Nature Communications，由 TUM 与 FU Berlin 合作维护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 维护的基线模型目录与金标准基准数据集
-- 标准化评测协议：LCO 切分、7 折交叉验证、跨数据集泛化分析
-- 置换检验消融研究与论文级可视化报告（临界差异图）
-- Nextflow 流水线（nf-core/drugresponseeval）用于高计算量实验
+- 维护基线模型目录与金标准基准数据集
+- 基于 Nemenyi 检验的临界差异图与 HTML 报告
+- 支持 leave-cell-line-out 等交叉验证划分策略
+- 配套 nf-core/drugresponseeval Nextflow 流水线
 
 ## 适用场景
 
-- 我用新模型在金标准数据集上做标准化药物响应预测评测
-- 我把文献基线模型直接从目录调用，无需自行复现
-- 我做跨数据集泛化与消融分析并生成论文图表
+- 为新提出的药物响应预测模型做标准化基准对比
+- 在多个数据集上评估模型的跨研究泛化能力
+- 用置换检验做消融分析并生成论文用图表
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L19: - DrEval is a toolkit that ensures drug response prediction evaluations are statistically sound, biologically meani
-> L29: 1. Maintained, up-to-date baseline catalog, no need to re-implement literature models
+> L20: - Focus on model innovation while using our automated standardized evaluation protocols and preprocessing workflows
 > L31: 3. Consistent application-driven evaluation
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ffdc7b690bc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1db66af944fc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Dami-wq-k03/nano-lmcache) · 个人维护 · 中文 README
 
-**教学项目：逐步实现 LLM KV cache 复用并接入 nano-vLLM**
+**教学级 KV 缓存复用实现：分步讲解前缀缓存原理**
 
-面向学习者的 KV cache 复用教学实现：从纯 Python 原型出发，逐步构建前缀匹配、chunk key、内存/磁盘/分层存储与淘汰机制，每个概念配测试与可运行示例（含命中/未命中指标与缓存检查工具）。支持加载真实模型（如 Qwen3-0.6B）演示 KV 卸载到 CPU RAM/磁盘，并可作为 nano-vLLM 推理引擎的外部 KV cache（需 Linux+NVIDIA GPU）。项目自述为教学用途、非 LMCache 的替代实现，优先清晰性与可测试性而非生产性能。
+以小而可读的 Python 模块逐步实现 LMCache 式的 KV 缓存复用：从无依赖的字符串前缀缓存演示，到 Hugging Face 真实张量、CPU offload、INT8 压缩，再到 nano-vLLM 外置 KV 与重启恢复。面向希望通过可运行示例、正确性测试和实测报告学习前缀缓存、分块键、分层存储与淘汰策略的开发者；核心包零运行时依赖，引擎路径需 Linux、NVIDIA GPU 与本地模型权重，明确声明不追求生产性能与 LMCache API 兼容。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从纯 Python 原型到 GPU tensor 的分步教学实现
-- 前缀缓存、chunk key、分层存储与磁盘缓存示例
-- 可充当 nano-vLLM 推理引擎的外部 KV cache
-- 提供缓存检查工具（nano_lmcache.inspect，支持 JSON 输出）
+- 前缀感知分块键与命中即停的增量计算
+- 内存/磁盘/分层存储与 leaf-only LRU/LFU 淘汰策略
+- HTML 缓存路径可视化：前缀树、命中/淘汰/晋升事件回放
+- nano-vLLM 外置 KV 存取与重启后 KV 块恢复
 
 ## 适用场景
 
-- 系统学习 LLM KV cache 复用与缓存设计概念
-- 阅读 LMCache/vLLM 等生产系统前的入门实践
-- 在 nano-vLLM 上体验外部 KV cache 复用
+- 按学习路径分步理解前缀缓存的实现原理
+- 复现 TTFT、重启恢复、INT8 压缩等实测实验
+- 调试时可视化缓存命中与淘汰决策过程
+- 对接 vLLM 0.33.0 连接器研究外置 KV 复用
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L7: An educational, step-by-step implementation of KV cache reuse, from a
-> L11: nano-lmcache is a teaching project, not a reimplementation or replacement
-> L19: - Understand KV cache reuse and prefix matching.
+> L14: The goal is to explain each principle with as little code as practical,
+> L150: This is a teaching implementation for understanding LMCache-style systems.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `b04f2e8c3dee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `82a9bb90fafc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 40 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/whtsky/copilot2api) · 个人维护
 
-**把 GitHub Copilot 代理为 OpenAI/Anthropic/Gemini 兼容 API 的 Go 代理**
+**把 GitHub Copilot 转成 OpenAI/Anthropic 等兼容 API 的本地代理**
 
-用 Go 编写的本地代理：通过 GitHub Device Flow OAuth 认证并自动刷新 Copilot API token，将 GitHub Copilot 暴露为 OpenAI、Anthropic、Gemini 与 AmpCode 兼容的 API 端点，支持 SSE 流式输出、embeddings、模型缓存与配额查询（/usage）。提供 Docker、docker compose 与多平台预编译二进制安装；README 声明仅面向本地开发，不实现 API key 校验，公开暴露会消耗 Copilot 配额。附带 Claude Code、Codex、Gemini CLI、AmpCode 等客户端接入示例。
+用 Go 编写的轻量代理，通过 GitHub Device Flow OAuth 登录并自动刷新 Copilot 令牌，将 Copilot API 以 OpenAI、Anthropic、Gemini、AmpCode 四种兼容端点形式暴露，支持流式 SSE、embeddings、模型路由与用量查询。面向已有 GitHub Copilot 订阅、希望在其他工具与 SDK 中复用该订阅的开发者。README 明确说明该代理仅供本地开发使用，不实现 API key 校验，不应公开暴露。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic/Gemini/AmpCode 四种兼容 API 端点，含流式与 embeddings
-- GitHub Device Flow OAuth 认证与 token 自动刷新
-- 内置 /usage 配额查询与 5 分钟模型列表缓存
-- 可配置的精确匹配模型路由（默认 codex-auto-review → gpt-5.6-luna）
+- OpenAI/Anthropic/Gemini/AmpCode 四类兼容 API 端点
+- GitHub Device Flow 登录与令牌自动刷新
+- 内置 codex-auto-review 模型路由与自定义精确匹配路由
+- 仅限本地使用，无 API key 校验
 
 ## 适用场景
 
-- 用 Claude Code/Codex/Gemini CLI 等客户端接入自己的 Copilot 订阅
-- 让仅支持 OpenAI/Anthropic SDK 的工具复用 Copilot 额度
-- 本地查看 Copilot 使用量与配额
+- 让 Claude Code/Codex/Gemini CLI 走本地代理调用 Copilot
+- 用 OpenAI/Anthropic Python SDK 直接请求 Copilot 模型
+- 本地开发环境中统一多个编码工具的后端地址
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A lightweight Go proxy that exposes GitHub Copilot as OpenAI-compatible, Anthropic-compatible, Gemini-compatible, an
-> L224: 4. Proxies OpenAI-format requests directly to Copilot API
+> L225: 1. Authenticates with GitHub via Device Flow OAuth
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6a1e9df1bc32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f2815ba56013` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **面向 Vim 用户与 AI agent 的终端网页浏览器**
 
-用 Go 编写的终端网页浏览器，自带 HTML 渲染引擎与 JavaScript 支持，含 ANSI 渲染与内联图片（kitty/iterm/blocks），无需 GUI 工具包。提供 Vimium 式链接提示、阅读模式、深色模式、内置 PDF 文本查看器与 JS 控制台。可通过 `-mcp` 以 stdin/stdout 运行无头 MCP 服务器，供脚本与 AI 工具导航、快照、点击、填表。定位为内容浏览器，对重 JS 应用与反爬页面支持受限，无视频/WebGL/iframe。提供 GitHub Releases 静态二进制、Docker 与源码构建。
+以 Go 编写的终端网页浏览器，内置 HTML 渲染引擎、JavaScript 运行时、ANSI 渲染与内联图片支持，提供 Vim 式按键、鼠标操作与浏览器式导航；定位为内容浏览器，面向文本型页面，不渲染 YouTube 等重 JavaScript 应用。通过 `mob3 -mcp` 以 headless 模式运行 Model Context Protocol 服务器，提供 navigate/snapshot/links/form 等约 30 个工具供脚本与 AI agent 无 GUI 操控网页。提供 Linux/macOS 静态二进制、Docker 镜像与源码构建；配置文件为可选，不启用时不落盘。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自带 HTML 渲染引擎，支持 JavaScript、CSS、内联图片与文本 PDF 查看
-- `-mcp` 无头模式以 MCP 服务器形式暴露 navigate/snapshot/click/evaluate 等工具
-- Vimium 式链接提示、阅读模式、深色模式、会话内缓存
-- GitHub Releases 提供多架构静态二进制，另支持 Docker 运行
+- 内置 HTML 渲染引擎、JavaScript 运行时与 ANSI/内联图片支持
+- `-mcp` 启动 headless MCP 服务器，提供约 30 个页面操控工具
+- 单静态二进制，发布覆盖 Linux/macOS 多架构
+- 可选加密 profile 文件保存历史/cookie，不启用则不写入磁盘
 
 ## 适用场景
 
-- 在终端里阅读文档、博客、新闻与维基页面
-- 让 Claude Code、Cursor 等 AI 工具通过 MCP 控制无头浏览器抓取页面文本
-- 在无法使用 GUI 的环境中浏览与截图网页
+- 在终端内以 Vim 按键浏览文本型网页
+- 让 Claude Code/Cursor 等 MCP 客户端 headless 操控网页（导航、填表、读文本）
+- 脚本中用 -png 截取网页为终端栅格 PNG
+- 低资源环境下替代图形浏览器阅读内容
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: # MOB³ is a small indie web browser for the terminal
-> L136: - Headless MCP automation (`-mcp`): navigate, snapshot page text and links,
-> L219: `mob3 -mcp` runs a headless browser as a Model Context Protocol server over
+> L5: MOB3 is a lightweight terminal web browser with a built-in HTML rendering engine, JavaScript runtime, ANSI renderer 
+> L96: `mob3 -mcp` runs a headless browser as a Model Context Protocol server over stdin/stdout. It accepts an optional st
+> L105: MOB3 MCP is a compact, text-first browser over stdio for agents: navigate, read paged page text, inspect links and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `499214c168dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `494cd5233666` · [字段定义](../../DATASET.md)*

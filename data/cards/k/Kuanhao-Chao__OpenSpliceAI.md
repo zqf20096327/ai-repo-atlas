@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Kuanhao-Chao/OpenSpliceAI) · [官网](https://khchao.com/OpenSpliceAI/) · 组织维护
 
-**剪接位点预测框架：跨物种预测剪接与变异影响**
+**跨物种剪接位点深度学习预测工具，供基因组学研究者使用**
 
-基于 PyTorch 的剪接位点预测开源框架，是 SpliceAI 的重新实现与扩展。面向基因组学研究人员，提供数据预处理（FASTA/GFF 转 HDF5）、残差卷积网络训练、迁移学习、模型校准、FASTA 序列预测（输出 BED）与 VCF 变异 delta 评分等子命令。内置更新到 GRCh38/MANE 注释的人源预训练模型及小鼠、拟南芥、蜜蜂、斑马鱼模型，可在单 GPU 上进行全基因组预测。由 Johns Hopkins University 团队开发，有 eLife 论文。
+基于 PyTorch 重新实现并扩展 SpliceAI 的剪接位点预测框架，提供从数据预处理（FASTA/GFF/GTF 转 HDF5）、模型训练、迁移学习、模型校准到剪接位点预测与变异影响分析的完整命令行流程。内置人类（GRCh38/MANE）、小鼠、拟南芥、蜜蜂、斑马鱼等预训练模型，variant 子命令输出 delta 分数并识别隐匿剪接位点。通过 PyPI 与 Bioconda 安装，平台为 macOS/Linux，可在单 GPU 上运行全基因组预测。
 
 ## 筛选速览
 
@@ -14,31 +14,32 @@
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 人源 GRCh38/MANE 预训练模型及小鼠、拟南芥、蜜蜂、斑马鱼等多物种模型
-- 变异子命令计算 delta 评分，评估 SNP/INDEL 对剪接的影响并预测隐匿剪接位点
-- create-data/train/transfer/calibrate/predict/variant 完整工具链
-- 单 GPU 支持大基因组区域与全基因组预测
+- retrainable 残差 CNN 框架：create-data/train/transfer/calibrate/predict/variant 六个子命令
+- 内置 GRCh38/MANE 人类模型及小鼠、拟南芥、蜜蜂、斑马鱼预训练模型
+- variant 子命令计算 delta 分数并预测隐匿剪接位点
+- 支持在单 GPU 上处理大基因组区域与全基因组预测
 
 ## 适用场景
 
-- 预测 DNA 序列中的剪接位点（供体/受体）
-- 评估遗传变异对剪接的影响并预测隐匿剪接位点
-- 在非模式物种数据上重训练或迁移学习自定义剪接预测模型
+- 基于最新人类注释做剪接位点预测
+- 用迁移学习在非人物种上训练自己的剪接模型
+- 评估 SNP/INDEL 遗传变异对剪接的影响并注释 VCF
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9:  OpenSpliceAI is an open‐source, efficient, and modular framework for splice site prediction. It is a reimplementati
-> L42:  Prediction ( predict ):
+> L37: Trains deep residual convolutional neural networks on the preprocessed datasets. OpenSpliceAI supports training fro
+> L69:  OpenSpliceAI was developed by Kuan-Hao Chao, Alan Mao, and collaborators at Johns Hopkins University. For further 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f1c11a9dd979` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0c8616b9513a` · [字段定义](../../DATASET.md)*

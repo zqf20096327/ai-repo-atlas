@@ -1,10 +1,10 @@
 # invertibleMatrix/filament
 
-⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/invertibleMatrix/filament) · [官网](https://filamentdev.com) · 组织维护
+⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/invertibleMatrix/filament) · [官网](https://filamentdev.com) · 个人维护
 
-**开发者的 agent 编排桌面应用：多模型多 agent 共享一份记忆**
+**开发者的 agent 编排桌面应用：多模型多编码 agent 共享一份记忆**
 
-面向开发者的开源 agent harness，提供 Windows/macOS/Linux 桌面应用与 Linux 服务器版本。自带编码 agent 可接任意有 key 或订阅的模型，把大任务拆成任务图并行分发；Claude Code、Codex、Cursor、Antigravity、Devin 及 ACP agent 可在其中用已有订阅运行；所有模型与 agent 共享一份本地加密记忆。另提供 Anthropic/OpenAI 格式的本地 API 端口供其他工具接入。自我报告的缓存命中率与加速数据来自作者自用，非公开基准。
+开源的 agent harness，提供 Windows/macOS/Linux 桌面应用与 Linux 服务器形态。自带编码 agent 可接任意模型，Claude Code、Codex、Cursor 等 coding agent 也可在其内部以已有订阅运行；所有 agent 共享一份本地加密记忆，任务以 task graph 拆分并在各自 git worktree 并行执行。另提供本地 Anthropic/OpenAI 格式 API 端点（127.0.0.1:20300/20301），供其他工具接入已连接的全部模型。记忆引擎约 500 MB，首次启动离线自带安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自带编码 agent：任务图拆解 + git worktree 并行施工
-- 一份跨模型/跨 agent 的共享记忆，本地加密存储
-- Claude Code/Codex/Cursor/Devin/ACP agent 可在应用内运行
-- 提供 Anthropic/OpenAI 格式本地 API，供外部 SDK 接入已连接的全部模型
+- 自带编码 agent 支持 task graph 拆分与多 agent 在独立 git worktree 并行
+- 所有模型与 agent 共享一份本地加密记忆，可在界面中确认/修正/删除
+- 本地 API 网关以 Anthropic/OpenAI 格式暴露所有已连接 provider 与 agent
+- Agent loop 保持请求前缀逐字节一致以命中 provider prompt cache，Overview 页实时显示 cache 与上下文窗口
 
 ## 适用场景
 
-- 把一个大需求拆给多个编码 agent 并行完成
-- 让多个模型/agent 会话间延续项目记忆与规则
-- 通过本地 API 让既有工具统一访问已配置的多家模型
-- 查看每轮上下文窗口、缓存命中与文件 diff 并可回退
+- 把一个大任务拆给 Claude Code、Codex 等多个 agent 并行完成且互不冲突
+- 让多个会话和模型之间延续项目上下文，不重复交代规则
+- 给其他 SDK 工具一个统一本地端点访问全部已连接模型
+- 导入既有 Claude Code/Codex/Cursor 聊天记录继续工作
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: Filament is an open-source agent harness for developers: a desktop app for Windows, macOS and Linux, and a server f
 > L31: 3. **A local API for your other tools**: one address on your computer for any Anthropic- or OpenAI-format client, w
-> L49: ## Claude Code, Codex, Cursor, Antigravity, Devin and Any ACP Agent inside Filament with any number of accounts sig
+> L102: - **One address for your other tools**: Claude Code, Codex or any SDK pointed at Filament reaches every model you 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `99f1abc23093` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `632f1615775c` · [字段定义](../../DATASET.md)*

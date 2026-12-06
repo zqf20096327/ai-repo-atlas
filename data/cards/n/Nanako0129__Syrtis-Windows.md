@@ -2,9 +2,9 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · 个人维护 · 中文 README
 
-**给 AI 编码助手用户监控 token 用量、费用与订阅额度的托盘工具**
+**AI 编码代理 token 用量与配额的 Windows 托盘监控器**
 
-TokenBar 的 Windows 移植版，采用相同的 Rust 解析核心（tokscale-core，Git 子模块）加 WinUI 3 原生外壳。托盘常驻，读取七个 agent CLI 已写入本地的登录凭据来展示配额，不做代理请求；凭据只发送到对应厂商端点。提供八种视图（总览/额度/模型/月/日/小时/统计/Agents）、七种托盘图标显示模式、D3D11 渲染的 3D 贡献图、Velopack 驱动的应用内更新，界面支持繁体中文与英文。安装走四个发布渠道（x64/arm64 的 Full/Lite，Lite 版安装时获取 .NET 10），另支持 Scoop；也给出从源码构建的完整流程（Rust 1.96.1 + .NET SDK 10.0.301）。
+TokenBar 的 Windows 移植版，保留同一 Rust 解析核心，外壳为 WinUI 3。应用常驻系统托盘，读取七个 AI 编码代理 CLI 已写入本机的登录凭据，解析 token 用量、费用与订阅配额，提供 Overview/Quota/Models 等 8 个面板、7 种托盘图标显示模式、D3D11 渲染的 3D 贡献图，基于 Velopack 的应用内更新，界面支持英语与繁体中文。安装提供 x64/arm64 四个通道（Full 内置 .NET，Lite 安装时获取）；WSL 内运行 Claude Code 时需配置 TOKSCALE_EXTRA_DIRS 指向 Linux 侧转录目录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TokenBar 的 Windows 移植版，采用相同的 Rust 解析核心（tokscale-co
 
 ## 能力要点
 
-- 读取七个 agent CLI 的本地凭据展示配额，含 WSL 内 Claude Code 转录目录扫描支持
-- 托盘图标七种显示模式（今日/累计 token、费用、token/分钟、剩余额度）
-- 额度视图含热力图、按客户端窗口归属与用量归因子系统
-- Full 渠道捆绑 .NET 运行时；Scoop 官方 bucket 安装与更新
+- 读取七个代理 CLI 的本地凭据，解析 token 用量、费用与订阅配额
+- Quota 面板含热力图、每客户端窗口与用量归属子系统
+- 7 种托盘图标模式与 D3D11 实时 3D 贡献图
+- Scoop 安装与 Velopack 应用内更新，繁体中英双语界面
 
 ## 适用场景
 
-- 使用多个 AI 编码 CLI 时在托盘统一查看 token 用量与花费
-- 监控各厂商订阅额度窗口与剩余配额
-- WSL 里跑 Claude Code 但 Windows 端显示 0 token 时配置跨目录扫描
+- 同时使用多个 AI 编码代理 CLI 时集中查看 token 消耗
+- 跟踪订阅配额余量与用量窗口
+- 统计各模型的月度/日/小时用量明细
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ TokenBar 的 Windows 移植版，采用相同的 Rust 解析核心（tokscale-co
 ## 证据(README 行号)
 
 > L3: Windows port of TokenBar — the
+> L19: - **Eight lenses** in the flyout: Overview, Quota, Models, Monthly, Daily, Hourly, Stats, Agents —
 > L72: The app reads quota for seven agent CLIs, using credentials already written to disk by a login
-> L122: |Rust core|`crates/tb_core_ffi` + `vendor/tokscale-core`|Public shared engine pinned as a Git submodule; consumer 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2f03d4d16d80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `be754deea3c8` · [字段定义](../../DATASET.md)*

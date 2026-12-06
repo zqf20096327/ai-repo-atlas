@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
 
-**本地自托管 AI 编程智能体，同一核心提供六种运行形态**
+**面向开发者的跨端自托管编码 Agent，浏览器即执行面**
 
-Spark 是自托管的 AI coding agent：控制流基于 LangGraph，LiteLLM 统一接入任意 OpenAI 兼容端点（DeepSeek/Qwen/GLM/Kimi/Ollama 等）。同一 AgentLoop 以 Web UI、桌面窗口、TUI、CLI、ACP（IDE）和 MCP server 六种形态运行，内置审批模式与沙箱分级、工作区检查点回滚、task 分支工具、AI 审查 diff、凭据池与模型回退链、AGENTS.md 与向量长期记忆。安装提供一行 curl 脚本，无 API key 时以 mock 演示模式启动。
+Spark 将浏览器、桌面、CLI/TUI、IDE/ACP、手机与 HTTP API 收拢到同一个 AgentLoop，共享审批、沙箱、规则与账本。浏览器自动化基于 Playwright 提供 24 个 browser_* 工具；写入须经审批、沙箱与通配规则三层收窄，每轮快照工作区可回滚。Autopilot 以 build/repair/audit/done 状态机自动执行任务并持久化每轮状态；手机通过二维码配对远程审批。MIT 许可，可自托管，支持任意 OpenAI 兼容端点与回退模型链。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Spark 是自托管的 AI coding agent：控制流基于 LangGraph，LiteLLM 统�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 六种形态共享同一 AgentLoop 与权限策略
-- 六级审批×四级沙箱与通配符规则引擎（deny 优先）
-- 每轮工作区 tar.gz 快照，可回滚文件与对话（含非 git 目录）
-- 同时作为 MCP 客户端与 MCP server（暴露 36 个工具）
+- 六个入口共享同一 AgentLoop、审批、沙箱与回滚账本
+- Playwright 驱动的 24 个 browser_* 工具与按域名 allow/read/prompt/deny 规则
+- Autopilot 四阶段状态机，--resume/--max-cost-usd 等参数约束无人值守运行
+- OS 级沙箱：bwrap/Job Objects/sandbox-exec 按平台启用
 
 ## 适用场景
 
-- 在本地/SSH 终端或桌面窗口中让 AI 读写代码并执行命令
-- 通过 CLI 的 NDJSON 事件流接入 CI 自动化任务
-- 把内置工具作为 MCP server 暴露给其他 agent
-- 审查未提交 diff 并输出 JSON 结果用于 CI
+- 让 Agent 在真实仓库里改代码、跑测试并逐步提交
+- 浏览器自动化任务配合登录态与敏感站点二次确认
+- 手机扫码远程审批桌面上的 Agent 写入操作
+- 通过 spark exec 的 NDJSON 输出接入 CI/队列
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: An AI coding agent where **approval, sandboxing, rollback and provider resilience are
-> L30: |**Six surfaces, one brain**|Web UI · native desktop window · Textual TUI · scriptable CLI · ACP (Zed & co.) · MCP 
+> L14: Spark is not a chat box bolted onto an editor. It folds the browser, terminal, desktop, IDE, phone and API into one
+> L35: Web, desktop, CLI/TUI, IDE/ACP, phone and HTTP API share the same `AgentLoop`, approvals, sandbox, rollback and led
+> L53: MIT licensed. Providers, tools, MCP servers, Skills, slash commands, plugins, themes and workflows are replaceable,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3d3b0937521b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d9f3c236b906` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 55 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dwim-sh/dwim) · [官网](https://dwim.sh) · 个人维护
 
-**本地优先可控的终端编码 agent，自带模型与引擎**
+**本地优先、可上云的编码 agent CLI，一体化自带模型与引擎**
 
-用 Rust 编写的单一程序，将编码 agent、模型与推理引擎整合在一起：默认在本地运行 Inkling-2-Mini（26B/3.4B 激活），无需 API key、数据不出机器；也可将 session 切到 OpenRouter 等云端或自建 llama.cpp/vLLM 服务器。模型约 17.6 GB，首次使用时下载到 Hugging Face 缓存，需 32 GiB 内存。agent 不经确认直接运行 shell 命令，README 建议在沙箱/容器/虚拟机中使用。亦可被 Claude Code、Codex 等主 agent 通过 skills 委派为子 agent，按任务文件逐步执行并自审提交。
+单个 Rust 程序内集成 agent、模型与运行引擎：默认在本机运行 Inkling-2-Mini（26B/3.4B 激活），无 API key、数据不出机器，支持 Metal/CUDA/Vulkan 后端；可将会话切换到 OpenRouter、Vercel AI Gateway 等托管，或接入自建 llama.cpp/vLLM 服务器运行 Inkling 2 或 Qwen3.8。不先询问即执行 shell 命令，README 建议在沙箱中运行。模型 17.6 GB，需 32 GiB 内存，首次使用时下载到 Hugging Face 缓存。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- agent、模型、推理引擎合于一个 Rust 程序，本地默认运行
-- session 可在本地与云（OpenRouter/Vercel AI Gateway）间移动且不丢对话
-- 支持 Metal、CUDA 或 Vulkan 后端，含性能基准命令 --bench
-- 提供 /dwim plan 与 /dwim do 子 agent 工作流，按任务文件逐步执行并审阅提交
+- agent、模型与引擎合一的 Rust 单程序，本地默认无 API key
+- 会话可在本机、云端托管与自建 llama.cpp/vLLM 服务器间迁移且不丢上下文
+- 支持 Metal、CUDA、Vulkan 三种本地推理后端
+- 通过 skills 供 Claude Code 或 Codex 作为子 agent 调用
 
 ## 适用场景
 
-- 在本地离线环境下用终端 agent 修改代码
-- 把重活委派给自己的 GPU，让主 agent 专注规划与审阅
-- 在本地与云端模型间按需切换同一会话
+- 在终端里对项目目录下指令，让模型读文件、改代码、跑命令
+- 无网络或不愿上传代码时本地完成编码任务
+- 主 agent 负责规划与审查，把代码编写委托给本地 GPU 上的 dwim
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `68b8242ba5fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8f0923685b3b` · [字段定义](../../DATASET.md)*

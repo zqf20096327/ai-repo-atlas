@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/relore) · 组织维护
 
-**为 AI agent 服务的 GitHub 仓库历史索引与查询服务**
+**为 coding agent 索引仓库 issue/PR 历史并核对当前代码**
 
-relore 索引仓库完整的 issue 与 PR 历史，并在服务端维护工作克隆，通过一个 HTTP API 提供三类查询：inflight 查开放认领者避免重复工作；thread/why/search 返回带作者与信任层级（maintainer/contributor/bot）的评论级历史决策；grep/symbol/copies 针对服务端克隆运行以核验陈述。查询全部走 Postgres，不发 GitHub 请求。运行需 Postgres 与只读 GitHub token，deploy/ 提供 Helm chart；局限是索引新鲜度。面向接入 agent harness 的开发者。
+relore 将一个仓库完整的 issue 与 pull-request 历史建索引，并在服务端维护一份工作克隆，通过单一 HTTP API 提供。面向 agent 与做分诊的人，回答三类问题：是否已有人在处理（inflight/brief）、为什么代码如此（thread/why/search，带作者与信任层级）、结论是否仍成立（grep/symbol/copies 对照 HEAD）。每次查询为 Postgres 查询，不发起 GitHub 请求。限制：索引存在新鲜度滞后，之后的 GitHub 变更不可知；运行需 Postgres 与只读 GitHub token。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ relore 索引仓库完整的 issue 与 PR 历史，并在服务端维护工作�
 
 ## 能力要点
 
-- 索引 issue/PR 全历史并在服务端保留工作克隆
-- 信任层级过滤（仅保留有写权限者确认的内容，默认排除机器作者）
-- 所有查询为 Postgres 查询，无 GitHub API 请求
-- 词法索引与排序，无 embedding
+- 评论级检索结果附带作者、信任层级、时间与 URL
+- 信任层级（maintainer/contributor/bot）作为过滤器，默认排除机器作者
+- 服务端保留工作克隆，why/grep/symbol/copies 直接对照 HEAD
+- 每查询一次 Postgres 查询、零 GitHub 请求，支持多 agent 并行
 
 ## 适用场景
 
-- agent 开工前检查是否已有人在处理同一问题
-- 查询某段代码为何如此设计的历史决策
-- 用服务端 grep/symbol 核验历史评论是否仍成立
+- 让 agent 先查是否已有在审的修复，避免重复打补丁
+- 查询某函数历史上被说过什么、哪些方案被否决
+- 核对三年前的 review 结论在当前代码里是否仍成立
+- 分诊新 issue 时一页查看相关线程与人物背景
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: `relore` indexes a repository's complete issue and pull-request history and keeps a working
 > L27: Relore connects project history with current code to answer an agent's three questions.
-> L70: - `docs/agents.md` — wiring it into a harness (not to be confused with
+> L71: - `docs/agents.md` — wiring it into a harness (not to be confused with
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `6ecd433c9e60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8dca7883c731` · [字段定义](../../DATASET.md)*

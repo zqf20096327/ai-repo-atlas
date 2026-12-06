@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openslop/openslop) · [官网](https://openslop.ai) · 组织维护
 
-**对话式 AI 视频/有声书制作工作室：一站式生成成片**
+**开源 AI 影音制作工作室：对话式生成影片/有声书/MV**
 
-开源 AI 制作工作室，通过聊天界面串联图像、视频、语音、音乐模型，产出视频、剧集、有声书等成片。核心机制为分镜卡片画布（台词/图像/视频/声音/音乐五类卡片）、逐卡片选模型、依赖图驱动的批量生成与 Stale 标记、四轨时间线播放器，导出经 Remotion Lambda 渲染最高 4K MP4。用户自带各家 API key（存于 Supabase Vault），未配置的 provider 回退到 mock。在线版需邀请，本地模式可在 macOS/Windows/Linux 运行。
+将多个 AI 服务接入同一工作流的网页端内容生产工具：输入一句话或已有剧本，由左侧 copilot 读取并生成大纲、剧本与分场，每个场景以语音、图像、视频、音效、音乐卡片组织，可逐卡选择模型并按依赖顺序批量生成，带四轨时间线播放器、逐词字幕、Remotion 云端/本地渲染导出最高 4K MP4。提供在线托管版（邀请制）与本地模式（npm 运行于本机），模型接入采用自带账号密钥方式，密钥存于 Supabase Vault。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 分镜卡片画布：每卡片独立选模型、拖拽重排、插入五类元素
-- Generate all 按依赖图排队生成，改提示词后卡片标记 Stale 及原因
-- 自带密钥接入 Runware/ElevenLabs/Cartesia/Anthropic，未配置则回退 mock
-- 导出 4K MP4，经 Remotion Lambda 分块并行渲染
+- 场景卡片化分镜：语音/图像/视频/音效/音乐逐卡选模型，拖拽排序
+- Generate all 按依赖图排队生成，改动提示词后标记 Stale 及原因
+- 自带密钥接入 Anthropic、OpenAI、fal.ai、Runware、Cartesia、ElevenLabs，密钥存 Supabase Vault
+- 支持通过 MCP 连接外部 agent 操作；Remotion Lambda 并行渲染导出最高 4K
 
 ## 适用场景
 
-- 用一句话描述生成带配音、音乐、字幕的短视频
-- 制作有声书或故事类视频并保持角色与画风一致
-- 本地模式用自己的 API key 离线管理项目数据
+- 用一句话或现成剧本生成短片、有声书、音乐视频
+- 在分镜画布上逐卡调整模型与提示词后一键批量生成
+- 本地模式在自己电脑上运行，项目与视频保存在本机
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L30: OpenSlop wires all your favorite AI tools into one workflow so you can make good-looking video in minutes, no more 
-> L110: ## Supported providers
-> L63: Every scene is a stack of cards: speech, image, video, sound, music. Edit any prompt, pick a model per card, drag t
+> L4:  The open-source AI production studio. Chat your way to finished films, shows, audiobooks, music videos, documentari
+> L87: Hosted models come with your account. Paste a key for Anthropic, OpenAI, fal.ai, Runware, Cartesia, or ElevenLabs a
+> L95: Run OpenSlop on your own Mac, Windows or Linux computer. Your projects and videos stay with you.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8d3235f85bc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `684373b610fd` · [字段定义](../../DATASET.md)*

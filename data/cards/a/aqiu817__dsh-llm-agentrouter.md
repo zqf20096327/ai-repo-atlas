@@ -2,9 +2,9 @@
 
 ⭐ 40 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aqiu817/dsh-llm-agentrouter) · 个人维护 · 中文 README
 
-**把 AgentRouter 中转站接入 DeepSeek Harness 的 profile 插件**
+**把 AgentRouter 中转站接入 DeepSeek Harness 的路由插件**
 
-DeepSeek Harness 的 profile bundle：在 llm-pi-ai 上声明单条 agentrouter 路由，收录三个模型（gpt-5.6-sol / gpt-6-astra / gpt-6.1-sol）及推理档位，通过「插件」页卡片切换国内/国际端点。围栏在出站路径上改写哨兵主机、替换 User-Agent、为国内端点绕过进程代理直连、补齐工具 schema 的 required 数组，并提供静默重试（应对中转站多渠道方言不一致）、路由自愈（对抗 profile 补丁覆盖）与 402 配额提示。密钥存于凭据文件或环境变量，附 69 项行为测试。
+以 DeepSeek Harness（DSH）插件/bundle 形式发布：在 cordis.patch.yml 声明一条 pi-ai 路由指向 AgentRouter 中转站，出站时把哨兵主机改写为国内/国际端点、替换 User-Agent、按端点绕过进程代理直连，并为工具 schema 补齐 required 数组。提供设置页端点开关、静默重试（重发中转站渠道方言拒绝的 400/5xx）与桌面端路由自愈。依赖宿主进程与 Node 22，支持 GPT/DeepSeek 类模型的 /v1/responses 协议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DeepSeek Harness 的 profile bundle：在 llm-pi-ai 上声明单条 agentrouter 
 
 ## 能力要点
 
-- 单条路由 + 端点开关（cn/intl），避免模型选择器重复条目
-- 国内端点自动绕过代理直连，规避中转站 WAF 对代理出口 IP 的质询
-- 静默重试重发渠道方言导致的瞬时 400/5xx，200ms 递增退避
-- 桌面端 profile 覆盖路由时在配置解析期自动合并回（claimRoute）
+- 单条路由 + 设置页在国内/国际端点间切换，模型选择器不重复
+- 静默重试重发中转站渠道方言拒绝（5xx/特定 400），默认关闭
+- 桌面端 profile 补丁覆盖路由时在配置解析期自动合并回去
+- 69 项行为测试覆盖改写、直连、重试与路由自愈
 
 ## 适用场景
 
-- 在 DeepSeek Harness 中使用 AgentRouter 中转站的模型
-- 国内/国际网络环境间一键切换端点而不重复声明路由
-- 应对中转站多上游渠道的请求方言差异与瞬时拒绝
+- 在 DeepSeek Harness 中经 AgentRouter 中转站调用 GPT/DeepSeek 模型
+- 国内/国际网络环境下切换中转站端点并处理代理直连差异
+- 桌面端 profile 被覆盖后恢复中转站路由
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ DeepSeek Harness 的 profile bundle：在 llm-pi-ai 上声明单条 agentrouter 
 
 ## 证据(README 行号)
 
-> L6: 把 AgentRouter 中转站接入 DeepSeek Harness 的 profile bundle：一条 provider 路由、三个模型及其推理档位，一个在「设置 → 插件」里切换国内 / 国际端点的开关，以及一层让出站请
+> L6: 把 AgentRouter 中转站接入 DeepSeek Harness 的 profile bundle：一条 provider 路由、当前模型及其推理档位，一个在「设置 → 插件」里切换国内 / 国际端点的开关，以及一层让出站请
 > L22: |路由声明|`cordis.patch.yml`|覆盖 `llm-pi-ai` 行，声明单条 `agentrouter` 路由，`baseURL` 指向一个哨兵主机|
+> L34: 本插件使用兼容方式支持了 AgentRouter 中转站请求。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b1d35f74024e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d656ad544eb2` · [字段定义](../../DATASET.md)*

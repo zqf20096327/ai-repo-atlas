@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/acoyfellow/my-ax) · 个人维护
 
-**自托管于 Cloudflare 的单操作者个人 AI agent 运行环境**
+**自托管在 Cloudflare 上的单人个人 AI Agent 运行环境**
 
-部署到用户自己 Cloudflare 账号的个人 agent 环境：agent 在容器沙箱写文件、通过安装在自有机器上的 companion 执行命令、在云端启动有界运行、用无头浏览器打开公开网页。采用“主人循环”模式——通过 Check-in/Attention/Desk 页面返回查看与审批，每个动作写可读回执。内置循环任务、最多 1000 个并行只读子任务委派、可复用的 Work Code、Svelte 5 UI artifact 构建。单一 Access 身份拥有全部会话与工具调用，MCP 连接器需 HTTPS 端点与 allowlist。需 Node 22、Docker、Python3 等依赖与付费 Cloudflare 资源授权。
+部署在用户自己的 Cloudflare 账户内、由 Cloudflare Access 登录保护的单操作者个人 Agent。它可跨多个执行面行动：持久沙箱容器（快照到 R2）、通过出站 companion 连接的本地机器、Cloudflare Browser Rendering 渲染的公开网页，以及沙箱化的 Svelte UI 产物/PWA。核心机制包括可终止的工具调用（SIGKILL 进程组）、每个动作生成可查收据、定时任务与可复用程序、最多 1,000 个并行只读子任务、全双工语音模式，以及人工审批卡（ask_user）。依赖 Cloudflare Workers/Containers/D1/KV/R2/Workers AI/Browser Rendering 等服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 沙箱/自有机器/云端有界运行/无头浏览器四类执行位置，动作均写回执
-- Check-in、Attention、Desk 构成的异步审批循环，含 Web Push 通知
-- 单次调用最多 1000 个只读子任务并行委派（自适应窗口 32）
-- create_svelte_artifact 编译自包含 Svelte 5 组件并在沙箱 iframe 中运行
+- 跨沙箱容器、已连接机器、无头浏览器与沙箱 UI 产物四个执行面运行
+- 每个动作生成可查看的收据，Stop/abort 真正终止沙箱进程组与工具调用
+- 单次调用最多派生 1,000 个只读子任务，自适应窗口与退避
+- 全双工语音模式与 Web Push 注意事项推送
 
 ## 适用场景
 
-- 在自己 Cloudflare 账号上运行一个以本人身份行事的个人 agent
-- 让 agent 在自有机器上以指定 OS 账户执行命令并留存回执
-- 设置循环任务与并行委派批处理，异步回来审批结果
+- 部署一个仅自己可访问的个人 Agent 处理日常任务
+- 让 Agent 在本地机器上执行命令并随时取消
+- 为常用流程设置定时任务和可复用脚本
+- 让 Agent 同时处理多项只读子任务
 
 ## 场景标签
 
-`Agent 框架` `浏览器自动化` `工作流自动化` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: **My AX is a single-operator agent. It acts with your authority. It works in a container, on a machine you connect, 
-> L7: The agent does these tasks:
+> L3: **A single-operator personal agent on Cloudflare.** You deploy it in your own Cloudflare account behind your own Clo
+> L24: - **Async owner loop.** You do not babysit turns — you return to **Check-in** (`GET /api/check-in` or MCP `my_ax_ch
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f3e70334e06f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `902272a64b38` · [字段定义](../../DATASET.md)*

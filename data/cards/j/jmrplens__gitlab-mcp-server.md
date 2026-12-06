@@ -2,9 +2,9 @@
 
 ⭐ 58 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
 
-**让 AI 助手执行 GitLab 操作的 MCP 服务器**
+**让 AI 助手通过 MCP 操作 GitLab 的服务器**
 
-用 Go 编写的 MCP 服务器，将 GitLab REST 与 GraphQL API 封装为两工具动态查找/执行模式，覆盖 850+（企业版 1,000+）操作，检测 GitLab 版本层级并适配目录。提供 stdio/HTTP 两种传输与 OAuth，支持只读模式、安全模式（写操作先预览）、按名排除工具与破坏性操作确认。默认启动上下文约 11,396 tokens（最小表面 1,994），并发布带签名校验和、SBOM 的二进制。
+以单个自包含二进制提供的 GitLab MCP 服务器，通过两个动态工具（发现/执行）覆盖 850+ 项 GitLab 操作（企业版可达 1,388 项），自动检测版本与实例层级生成目录。支持 stdio 与 HTTP 两种传输、HTTP 模式下 OAuth，并提供只读模式、safe 模式（写入前预览）、按名称排除工具及破坏性操作确认等防护。默认启动上下文约 11,396 tokens，可用环境变量缩减至 1,994。安装覆盖 Docker、npm、PyPI、NuGet、Homebrew、winget 等渠道。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 2 个动态工具覆盖 850+ GitLab 操作（企业版 1,000+），默认启动上下文 11,396 tokens
-- stdio/HTTP 传输与 OAuth；HTTP 模式下各凭据相互隔离
-- 只读模式、安全模式预览写入、破坏性操作前确认
-- 发布物带签名校验和、SBOM 与构建溯源
+- 两个动态工具覆盖 850+ GitLab 操作（企业版 1,388 项）
+- 只读模式与 safe 模式（写入前预览）等防护机制
+- stdio/HTTP 两种传输，HTTP 模式支持 OAuth
+- 提供签名校验和、SBOM 与构建溯源的可验证发布物
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP 客户端用自然语言操作 GitLab 合并请求、流水线与 issue
-- 只读方式让 AI 助手查询项目状态与生成发布说明
-- 自托管 GitLab 实例与 GitLab.com 的接入
+- 让 Claude、Cursor 等 MCP 客户端用自然语言操作 GitLab
+- 审查合并请求、分析流水线失败原因
+- 批量查询与生成版本发布说明
+- 团队共享部署一个带凭据隔离的 HTTP MCP 端点
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 
 ## 证据(README 行号)
 
-> L12: **All of GitLab for your AI assistant.** Up to 1,115 actions over GitLab's REST and GraphQL APIs, from Free to Ulti
+> L1: GitLab MCP Server: GitLab for your AI assistant, one action catalog, three MCP tool surfaces
+> L12: **All of GitLab for your AI assistant.** Up to 1,388 actions over GitLab's REST and GraphQL APIs, from Free to Ulti
 > L23: - **Three surfaces, two transports.** Two discovery tools by default, one tool per domain or one per action; stdio 
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5722b8bcbfed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3ec4094ce6d5` · [字段定义](../../DATASET.md)*

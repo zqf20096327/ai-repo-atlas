@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/gonzaroman/IHMT-MEMORY) · [官网](https://github.com/gonzaroman/IHMT-MEMORY) · 个人维护
 
-**给 AI 编码代理的跨会话长期记忆：本地纯文件树 MCP 服务器**
+**给 AI 编码 agent 提供跨会话长期记忆的 MCP 服务器**
 
-面向 Claude Code、Codex、opencode 等 AI 编码代理的长期记忆系统，以 stdio MCP 服务器形式提供，多个代理可共享同一份记忆。知识存储为本地磁盘上的递归纯文件树（文本叶子 + 递归 JSON 摘要 + root.json），检索沿树下行（beam × log_B(n) 次文件读取），无需向量数据库；核心仅依赖 Python 3.10+ 标准库，MCP SDK 为可选组件。支持过期事实标记（OUTDATED）、歧义询问、双语图形界面；官方支持 Claude Code，Codex 与 opencode 已测试，Windows 指南包含但未测试。
+以 stdio MCP 服务器形式为 AI 编码 agent 提供长期记忆：记忆存储为本地磁盘上的纯文本/JSON 文件树，查询按树结构逐层下降（root→branch→leaf），打开文件数随深度而非总量增长。支持多 agent（Claude Code/Codex/opencode）共享同一记忆，记录变更历史并标记 OUTDATED，歧义查询返回候选而非猜测。零第三方依赖，仅需 Python 3.10+ 标准库；提供 GUI 浏览器界面（ES/EN 双语）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 记忆以纯文本文件树存储，可复制、备份、版本控制，无云无数据库
-- 检索走树结构（beam × log_B(n) 文件读取），典型返回 200–900 tokens
-- 多个代理（Claude Code/Codex/opencode 等）共享同一份记忆
-- 过期事实自动标记 OUTDATED，歧义查询返回候选而非猜测
+- 记忆为本地纯文本文件树，可复制、备份、版本控制
+- 多 agent 共享同一记忆：Claude Code、Codex、opencode 互通
+- 时间感知：旧记忆保留为历史并标记 OUTDATED
+- 检索成本为 beam × log_B(n) 文件读取，检索量约 200–900 tokens
 
 ## 适用场景
 
-- 让编码代理记住我的决策、环境与纠错，跨会话跨项目复用
-- 多个 AI 编码工具共享同一份长期记忆
-- 本地私有存储记忆并可用 GUI 浏览与诊断检索过程
+- 让编码 agent 记住技术决策与环境配置，新会话不再重复说明
+- 在多个 agent 工具间共享同一份长期记忆
+- 把项目笔记/源码摄入记忆树并检索历史变更
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: **Long-term memory for your AI coding agents.** Tell your agent something once — a decision, how
-> L35: > (setup). IHMT is a standard stdio MCP server, so any
 > L150: A universal, domain-agnostic long-term memory for LLMs, stored as a recursive tree of plain files on
+> L215: `mcp_server.py` exposes the tree to Claude Code as nine tools in three families: long-term memory,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d97fe48cc7d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `65761e8b6269` · [字段定义](../../DATASET.md)*

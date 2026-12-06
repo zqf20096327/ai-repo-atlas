@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Quat3rnion/halogen-dashboard) · 个人维护
 
-**Halogen LLM 推理服务器的实时监控仪表盘**
+**为 Halogen LLM 推理服务器提供实时监控面板**
 
-针对 Halogen LLM 推理服务器（基于 metrics 接口）的实时监控看板：单一 Rust 进程（Collector）每秒读取 Halogen 的 /metrics，历史数据存入 SQLite 并推送到 Web 页面。展示状态与停机原因、生成速度、吞吐、Busy Slots、KV pool 使用率、prompt-cache 命中率等指标，支持 Live 到 30 天的多个时间范围、明暗主题与手机视图。限制：Collector 必须是 Halogen /metrics 的唯一读取方，不可同时添加 Prometheus 直接抓取 Halogen。以 Docker Compose 方式部署，附带 fake-halogen 模拟器用于演示。
+由单个 Rust 进程（Collector）每秒读取 Halogen 推理服务器的 /metrics，历史数据存入 SQLite，并向网页推送实时数据。面板展示状态、生成速度、吞吐、Prefill 速度、Busy Slots、队列请求、KV 池使用率、Prompt 缓存命中率、Draft 接受率等指标，支持 Live 到 30 天的时间范围、深浅主题与自定义布局。限制：Collector 必须是唯一读取 Halogen /metrics 的客户端，Prometheus 只能读取 Collector 的 /metrics。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Rust Collector 每秒读取 Halogen /metrics，SQLite 存储历史
-- 覆盖状态/吞吐/生成速度/KV pool/缓存命中率等推理指标
-- 7 档时间范围，停机显示为图表间隙、重启显示为标记
-- 内置 fake-halogen 模拟器（可注入停机/重启/劣化事件）
+- Rust Collector 每秒采集指标，SQLite 存储历史数据，网页实时展示
+- 指标覆盖生成/吞吐/Prefill/队列/KV 池/Prompt 缓存/Draft 接受率
+- 支持 Live 5 分钟至 30 天时间范围，图表可拖拽调整布局
+- 内置 fake-halogen 模拟器可无真实服务器试用，并支持注入故障事件
 
 ## 适用场景
 
-- 运维人员实时观察 Halogen 推理服务器的负载与健康状态
-- 回看过去 24 小时至 30 天的吞吐与停机历史
-- 无真实服务器时用模拟器体验仪表盘功能
+- 运行 Halogen 推理服务器时实时监控状态与吞吐
+- 排查推理服务的队列积压与 KV 池饱和问题
+- 查看 24 小时/7 天/30 天的历史运行曲线与宕机记录
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A live dashboard for the Halogen LLM inference server. One Rust process (the Collector) reads Halogen each second, k
-> L19: - Status (Up, Degraded or Down) with the reason, Uptime, model and version.
-> L20: - Generation speed, Throughput, Prefill speed and Prefill throughput.
+> L30: ## Important: one reader only
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `9e63f3172b82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2b0d0df72691` · [字段定义](../../DATASET.md)*

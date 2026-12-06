@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/V-Songbird/hush) · [官网](https://github.com/V-Songbird/foundry) · 个人维护
 
-**让 Claude Code 回答更简短、格式一致的插件**
+**Claude Code 插件：把长回复折叠为一份可扫读的简短答案**
 
-Hush 是 Claude Code 的附加插件，通过 plugin marketplace 安装，控制 AI 助手的回答形态：折叠过程中的进度消息为一行卡片，最终只输出一条包含结果、失败项与下一步的简短消息。提供 /hush:config 从 minimal 到 explainer 调节详细程度，可用自然语言自定义输出形状，支持 hush off/on 暂停与恢复。需 Claude Code 2.1.323+ 与 Node.js 22+；作者声明会略微增加每会话成本（约 8%），且输出形状是请求式约束而非强制。
+面向 Claude Code 的附加插件：在用户设定的长度档位（minimal/standard/explainer，经 /hush:config 配置）内输出单条结构化答案，含加粗结论、精确到文件与行的链接、阻塞项与 Next: 步骤；中间步骤折叠与噪声日志裁剪仅在 Claude Desktop 中运行，且不隐藏错误。安装需 Claude Code 2.1.323+ 与本地 Node.js 22+，通过 /plugin marketplace 两条命令装入。README 另附 180 个任务的对照测试结果与成本数据。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hush 是 Claude Code 的附加插件，通过 plugin marketplace 安装，控制
 
 ## 能力要点
 
-- 将工作过程消息折叠为单行，最终只留一条结果消息
-- /hush:config 支持 minimal 至 explainer 五档及自然语言自定义
-- 不阻断 blocker、待审批与未验证声明的展示
-- 提供带全量批次数据的 benchmark 页面
+- 三种长度预设，经 /hush:config 以自然语言自定义
+- 答案内嵌精确到 auth.js:58 形式的文件行链接
+- 会话级暂停/恢复（hush off / hush on）
+- README 附 180 任务对照基准与盲测可读性数据
 
 ## 适用场景
 
-- 编码过程中减少 Claude Code 的过程性叙述
-- 让多次会话的回答保持一致格式
-- 专注阅读结果与下一步而非中间步骤
+- 让 Claude Code 修 bug 后只看结论、改动位置和下一步
+- 长会话中减少刷屏与 token 消耗
+- 按需切换 minimal/explainer 档位控制信息量
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编程助手插件
 
 ## 证据(README 行号)
 
 > L10:  Hush works in Claude Code only.
-> L16: Hush is an add-on for Claude Code, the AI assistant that writes code for you. It makes every answer short, clear an
-> L45:    /plugin marketplace add V-Songbird/foundry
+> L16: Hush is an add-on for Claude Code, the AI assistant that writes code for you. Long replies turn into walls of text 
+> L18: Prompts ask for brief answers, but rarely stick. Hush delivers one scannable answer at your chosen length: bold res
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `920f816125cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e208b8acfa99` · [字段定义](../../DATASET.md)*

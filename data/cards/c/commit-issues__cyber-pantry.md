@@ -2,9 +2,9 @@
 
 ⭐ 49 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/commit-issues/cyber-pantry) · [官网](https://www.cyberpantry.org) · 个人维护
 
-**325+ 条免费网络安全学习资源清单，按初学到进阶组织**
+**面向安全学习者的 350+ 免费网络安全资源分级清单**
 
-由 SudoChef 维护的网络安全资源聚合库，收录 325+ 条免费资源，按从初学者到进阶的路径分步组织，提供 cyberpantry.org 在线站点浏览。内容覆盖蓝队、漏洞赏金、云安全、恶意软件分析、认证、AI 安全等主题，并推介 Hack The Box Academy 作为合作方资源。仓库本身不提供工具或代码，许可限制为仅限个人使用，禁止未经书面许可的复制、修改与再分发。
+Cyber Pantry 是由 SudoChef 维护的网络安全资源聚合库，收录 350+ 免费资源，按从入门到进阶的步骤式路径组织，主题覆盖蓝队、漏洞赏金、云安全、密码学、恶意软件分析、认证备考等，提供在线站点 cyberpantry.org 浏览。仓库标注 Hack The Box 为特色合作伙伴。许可为仅限个人使用，未经书面许可禁止复制、重用、修改或转售。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 收录 325+ 条免费网络安全资源
-- 按初学者到进阶的分步路径组织
-- 提供 cyberpantry.org 在线浏览站点
+- 350+ 免费网络安全资源，按入门到进阶分级组织
+- 覆盖蓝队、漏洞赏金、云安全、密码学、恶意软件分析等主题
+- 提供在线站点 cyberpanthy.org 访问
+- 标注 Hack The Box 为特色合作伙伴
 
 ## 适用场景
 
-- 网络安全入门者按步骤寻找免费学习资源
-- 蓝队、漏洞赏金、云安全等方向查找资料
-- 备考安全认证时收集免费学习材料
+- 按学习路径系统入门网络安全
+- 备考安全相关认证时查找免费资料
+- 在恶意软件分析、云安全等专题下找资源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`网络安全` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: Cyber Pantry — a Cyber Resource library of 325+ free cybersecurity resources, by SudoChef. Laid out step by step, fr
-> L5: 🌐 **Live site:** https://cyberpantry.org
+> L3: Cyber Pantry — a Cyber Resource library of 350+ free cybersecurity resources, by SudoChef. Laid out step by step, fr
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1d6bcaefb74e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `3af53bc858f7` · [字段定义](../../DATASET.md)*

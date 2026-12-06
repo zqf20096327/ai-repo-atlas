@@ -1,10 +1,10 @@
 # partarstu/agentic-qa-framework
 
-⭐ 39 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/partarstu/agentic-qa-framework) · 组织维护
+⭐ 39 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/partarstu/agentic-qa-framework) · 个人维护
 
-**AI 多智能体软件测试自动化框架：从需求评审到测试报告**
+**面向 QA 团队的多 Agent 软件测试自动化框架**
 
-开源多智能体框架 QuAIA™，覆盖软件测试生命周期：需求评审、测试用例设计（生成-评审-修复-发布循环，含重复检测与严重度分级）、事件报告创建与 Allure 测试报告。中央编排器按 A2A/MCP 协议路由任务至专职智能体；集成 Jira/Confluence RAG 同步（Qdrant 向量库）、EmbeddingGemma 2 嵌入服务、ProtectAI 提示注入检测微服务、Web 监控面板与 JWT 认证。面向质量工程/测试团队与开发者。
+QuAIA 是一个开源多 Agent 框架，覆盖从需求评审到生成测试执行报告的软件测试生命周期流程。包含需求评审、测试用例设计（生成-评审-修复循环）、事件报告创建等专职 Agent，由中央编排器管理注册、任务路由与工作流；符合 A2A 与 MCP 规范，通过 MCP server 集成 Jira、Zephyr、Xray，用 Qdrant 做向量检索与 RAG（Jira/Confluence 同步），带监控仪表盘、JWT 认证与提示注入防护服务，并生成 Allure 报告。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 测试用例设计智能体：生成-评审-修复-发布循环，含覆盖缺口与重复覆盖检查
-- A2A 与 MCP 协议兼容的编排层与专职智能体架构
-- Jira/Confluence RAG 同步到 Qdrant，含变更检测与附件离线 OCR
-- 提示注入检测微服务与实时 Web 监控面板
+- 模块化多 Agent 架构：需求评审、测试用例设计（生成/评审/分类代理在进程内协作）、事件报告创建
+- Jira 与 Confluence 的 RAG 同步：Qdrant 向量库、版本/哈希变更检测、附件离线 OCR
+- 符合 A2A 与 MCP 协议，通过 MCP server 集成 Jira/Zephyr/Xray
+- 提示注入检测微服务（ProtectAI 模型）与 JWT 认证的监控仪表盘
 
 ## 适用场景
 
-- 自动评审用户故事需求并生成、修复、发布测试用例
-- 将 Jira/Confluence 项目知识同步进向量库供智能体检索
-- 实时监控多智能体状态、任务历史与执行日志
+- 从 Jira 用户故事自动生成、评审并发布测试用例到测试管理系统
+- 将 Confluence 文档与 Jira 工单摄入向量库做 RAG 检索
+- 通过仪表盘监控各 Agent 状态、任务历史与执行日志
+- 为测试执行结果生成 Allure 报告
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: QuAIA™ is an open-source framework for intelligent automation of the most important software testing life cycle
-> L21:  * Test Case Design: generates the test cases of a user story, reviews and fixes them in a loop, then saves, classi
-> L42: * **A2A and MCP - compliant:** Adheres to the specifications of Agent2Agent and Model Context protocols.
+> L43: * **Orchestration Layer:** A central orchestrator manages agent registration, task routing, and workflow execution.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `3375d0c672e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b1b509480076` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
 
-**面向开发者的 OpenAI 兼容免费 LLM 网关，聚合 8 家提供商自动切换**
+**聚合 5 家免费 LLM 提供方的 OpenAI 兼容网关**
 
-TypeScript 编写的 API 网关，以 OpenAI 兼容端点聚合 Groq、Gemini、Mistral、Cerebras、NVIDIA NIM、Cloudflare Workers AI、GitHub Models 与本地 Ollama 共 32+ 模型，全部运行于免费额度。核心机制包括自动故障转移、熔断器、多密钥轮换、响应缓存、三个元模型路由策略（free/free-fast/free-smart）、虚拟子密钥与按用户限流、隐私策略路由，并附实时仪表盘。可通过 Docker 或源码运行，支持 Railway/Render 一键部署。
+TypeScript 实现的 OpenAI 兼容 API 网关，把 Groq、Gemini、NVIDIA NIM、Cloudflare Workers AI 与本地 Ollama 的免费额度汇入统一端点；某家限流或宕机时自动故障转移到下一家，附带熔断器、多 key 轮换、响应缓存、令牌预算跟踪与实时仪表盘。提供 free/free-fast/free-smart 三个元模型策略，也支持直连具体模型。可 Docker 运行、源码运行或一键部署到 Railway/Render。面向不想为测试调用付费的个人开发者与侧项目作者。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ TypeScript 编写的 API 网关，以 OpenAI 兼容端点聚合 Groq、Gemini、
 
 ## 能力要点
 
-- OpenAI SDK 兼容端点，替换 base URL 即接入
-- 自动故障转移与熔断，多密钥轮换叠加免费 RPM
-- 三个元模型：free/free-fast/free-smart 路由策略
-- 虚拟子密钥、按用户限流与浏览器短时令牌
+- OpenAI SDK 改 base URL 即可接入，兼容任一 OpenAI 客户端
+- 自动故障转移、熔断器与多 key 轮换（每 key 独立冷却）
+- 响应缓存：相同提示约 23ms 返回且不消耗配额
+- 虚拟子密钥、按用户限流与浏览器短期 HMAC 令牌
 
 ## 适用场景
 
-- 零成本测试和迭代提示词
-- 为个人项目向访客安全开放 LLM 端点
-- 在静态网站嵌入聊天机器人而无需自建鉴权后端
-- 统一多家免费 API 的速率限制与切换逻辑
+- 用免费额度跑通原型与提示词迭代，不绑卡
+- 把网关暴露给自己应用的终端用户并做按用户限流
+- 在静态站点嵌入聊天机器人而无需自建鉴权后端
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ TypeScript 编写的 API 网关，以 OpenAI 兼容端点聚合 Groq、Gemini、
 
 ## 证据(README 行号)
 
-> L15: FreeLLM is an OpenAI-compatible gateway that routes across Groq, Gemini, Mistral, Cerebras, NVIDIA NIM, Cloudflare 
+> L15: FreeLLM is an OpenAI-compatible gateway that routes across Groq, Gemini, NVIDIA NIM, Cloudflare Workers AI, and Oll
 > L50: - **Drop-in OpenAI SDK.** Swap your base URL. Keep your code.
+> L108: API runs on `http://localhost:3000`. Dashboard on `http://localhost:5173`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5b6b1ef6f50a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d64426a0391c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/luckwalter/JavSP-fork) · 个人维护 · 中文 README
 
-**带 Web 界面的 AV 元数据刮削器，多站点汇总并生成媒体库 NFO**
+**自用 AV 元数据刮削器 fork：Web 界面、多站汇总、本地 LLM 翻译**
 
-Yuukiy/JavSP 的派生分支：汇总 19 个刮削源的数据自动识别番号、生成 NFO 与封面，供 Emby/Jellyfin/Kodi 媒体库使用。本 fork 新增 Vue3 Web 界面（FastAPI+SSE 后端）与 Windows 桌面 exe，支持渠道健康熔断、译文审阅后落盘、应用内一键升级。翻译功能支持百度/必应/Google/Claude/OpenAI 兼容（含本地 Ollama）引擎，项目本身不内置任何大模型，仅提供标准 OpenAI 兼容接口。Docker/NAS 与本地 Python 两种服务部署方式，明确不支持公网部署。
+Yuukiy/JavSP 的派生分支，原命令行刮削器之上新增 WebUI 与 Windows 桌面 exe。功能：番号识别、19 个站点数据汇总生成 NFO 与封面（Emby/Jellyfin/Kodi 兼容）、多线程抓取、渠道健康监控与熔断、结果审阅页、命名规则构建器、应用内一键升级。翻译引擎含百度/必应/Google/Claude/OpenAI 兼容（可接本地 Ollama），仅翻译标题与简介。交付形态为 Docker/NAS、pip 本地运行、Windows exe；GPL-3.0，仅建议内网使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Yuukiy/JavSP 的派生分支：汇总 19 个刮削源的数据自动识别番号
 
 ## 能力要点
 
-- 19 个刮削源汇总数据，死源自动熔断与半开恢复
-- Web 界面 + Windows 桌面 exe 双形态交付，应用内一键升级（sha256 校验）
-- 标题/简介翻译支持 OpenAI 兼容接口直连本地 Ollama，译文可审阅后再落盘
-- 输出项（poster/fanart/剧照/NFO）可逐项关闭
+- 19 个刮削源汇总生成 NFO，每站点字段贡献透传
+- 渠道健康监控：连续失败 2 次熔断，冷却递增半开恢复
+- 标题/简介翻译支持五类引擎，译文可审阅后落盘
+- 多形态交付：Docker/NAS、pip、Windows 桌面 exe，应用内一键升级
 
 ## 适用场景
 
-- 给 Emby/Jellyfin/Kodi 媒体库批量刮削并整理影片元数据
-- 在 NAS 上以 Docker 方式扫描和整理媒体目录
-- 用本地 Ollama 翻译标题与简介后再入库
+- 为 Emby/Jellyfin/Kodi 媒体库批量整理影片元数据与封面
+- 在 NAS 上用 Docker 挂载 share 目录刮削整理
+- 用本地 Ollama 模型翻译标题与剧情简介
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Yuukiy/JavSP 的派生分支：汇总 19 个刮削源的数据自动识别番号
 
 ## 证据(README 行号)
 
-> L9: > **本项目是 Yuukiy/JavSP 的派生分支。** 原项目是一个非常优秀的命令行刮削器，但自 **2025 年 2 月起已停止更新**（大量 issue 与 PR 无人处理，多个站点改版后失效无人修复）。本 fork 完整
-> L211: **设计决策：只做自定义接口，不在项目内集成任何大模型**。把某个模型/推理框架内置进本项目会让软件迅速臃肿（模型文件、依赖、GPU/CPU 适配都是无底洞），且用户的硬件与网络条件千差万别。因此本项目只提供**标准 OpenA
+> L11: 本项目基于 Yuukiy/JavSP 派生改造。原项目是一个命令行工具，本 fork 在其成熟的爬虫与元数据能力之上，**新增了 Web 界面与桌面程序**：打开浏览器（或桌面窗口）即可扫描影片目录、刮削元数据、预览信息并整理入库
+> L25: - **标题与剧情简介翻译**：支持百度 / 必应 / Google / Claude / OpenAI 兼容（含本地 Ollama）五类引擎，目标语种可选 7 种
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `c6f55622eedc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c2d1e4bb52ad` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 43 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/spatie/laravel-openapi-cli) · [官网](https://spatie.be/open-source) · 组织维护
 
-**把 OpenAPI 规格生成为 Laravel artisan 命令的 CLI 工具包**
+**把 OpenAPI 规格生成为 Laravel artisan 命令的 PHP 包**
 
-spatie 维护的 Laravel 扩展包：读取 OpenAPI 规格文件（YAML，可来自 URL），为每个 endpoint 生成带类型化选项（路径参数、查询参数、请求体）的独立 artisan 命令，如 bookstore:get-books、bookstore:post-books 等，并自动生成 list 命令。配合 Laravel Zero 可构建面向任意 OpenAPI API 的独立 CLI 工具。面向 PHP/Laravel 开发者，MIT 许可。README 未提及任何 AI 功能。
+spatie 出品的 Laravel 扩展包：读取 OpenAPI spec（YAML），为每个端点注册独立的 artisan 命令，路径参数、查询参数与请求体以带类型选项的形式暴露；配合 Laravel Zero 可打包为独立 CLI 工具。要求 PHP 8.4.1+ 与 Laravel 13，使用 Symfony YAML 解析 spec 并拒绝重复键；Laravel 11/12 需停留在 1.5.0 版本。README 未给出安装命令，文档在外部站点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,14 +20,15 @@ spatie 维护的 Laravel 扩展包：读取 OpenAPI 规格文件（YAML，可来
 
 ## 能力要点
 
-- 读取 OpenAPI 规格并为每个 endpoint 生成独立 artisan 命令
-- 命令选项覆盖路径参数、查询参数与请求体且带类型
-- 可与 Laravel Zero 组合构建独立 CLI 工具
+- 每个 API 端点生成对应的 artisan 命令（如 bookstore:get-books）
+- 路径/查询参数与请求体映射为带类型的命令选项
+- 配合 Laravel Zero 可构建独立 CLI 工具
+- Symfony YAML 解析 spec 并拒绝重复映射键
 
 ## 适用场景
 
-- 我想为有 OpenAPI 规格的 API 快速生成命令行调用工具
-- 在 Laravel 项目中以 artisan 命令直接调试 API endpoint
+- 为已有 OpenAPI spec 的 API 快速生成命令行客户端
+- 用 Laravel Zero 打包面向某个 API 的独立 CLI 工具
 
 ## 场景标签
 
@@ -37,6 +38,7 @@ spatie 维护的 Laravel 扩展包：读取 OpenAPI 规格文件（YAML，可来
 
 > L7:  Create Laravel commands for your OpenAPI specs
 > L14: Turn any OpenAPI spec into dedicated Laravel artisan commands. Each endpoint gets its own command with typed option
+> L39: This package requires PHP 8.4.1 or newer and Laravel 13. It uses Symfony YAML 8.1 or newer within the 8.x series fo
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `b5f0a02bfafc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f160debf3514` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/mi4uu/brain.md) · 个人维护
 
-**本地优先 Markdown 笔记库，内置 MCP 服务器供 AI 代理读写**
+**面向个人与 AI agent 的本地优先 Markdown 笔记库，内置 MCP 服务器**
 
-单文件 Bun 二进制形式的本地 Markdown 笔记应用：CodeMirror 6 编辑器 + 实时预览，兼容 Obsidian 风格语法（wikilinks、callouts、mermaid、frontmatter 等），每次保存自动 git 提交并提供版本历史。AI 相关：内置每库嵌入式向量存储（纯 JS 余弦检索），默认本地 WASM ONNX 运行 bge-small-en-v1.5 嵌入模型，可切换 Ollama/LM Studio/OpenAI 等任意 /v1/embeddings 端点；同端口挂载 streamable HTTP MCP 服务器（17 工具 + 2 资源），供 Claude Desktop、Claude Code、Cursor 等 MCP 客户端按文件夹级读写权限访问笔记。面向希望让 AI 代理安全接入个人笔记库的开发者与知识工作者。
+本地运行的 Markdown 笔记应用：Obsidian 兼容语法（wikilink、mermaid、frontmatter）、图形视图、实时编辑预览、表格可视化编辑、视图查询等。内置 MCP 服务器（streamable HTTP），提供 20 个工具与 2 个资源，Claude Desktop、Claude Code、Cursor 等 MCP 客户端可读写笔记；支持按文件夹的 agent 读写权限、写入冲突检测、git 自动提交审计与 agent 改动回滚。可选语义检索（bge-small-en-v1.5 本地 WASM ONNX 嵌入），开箱无需 API key。单一 Bun 二进制分发，AGPL-3.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- streamable HTTP MCP 服务器：17 工具 + 2 资源，文件夹级读写权限控制
-- 内置每库向量存储，默认本地 WASM ONNX 运行 bge-small-en-v1.5，零 API key 离线可用
-- 单文件二进制（bun --compile），vault 为磁盘上普通 .md 文件夹，无专有格式
-- 每次保存自动 git 提交，笔记历史、diff 与一键恢复
+- MCP 服务器暴露 20 工具/2 资源，支持按文件夹的 agent 读写权限
+- 每次保存分块嵌入建立本地向量索引，默认本地 WASM ONNX 嵌入器
+- git 自动提交记录作者归属，可查看并回滚 agent 的改动
+- 单文件二进制，无 Electron、无原生依赖，完全可离线运行
 
 ## 适用场景
 
-- 把个人笔记库变成 AI 代理可读写的记忆层
-- 完全离线的 Markdown 笔记编辑与语义搜索
-- 通过手机经 LAN/Tailscale/Cloudflare Tunnel 访问自托管笔记
+- 作为 Obsidian 兼容的本地 Markdown 笔记库管理个人知识
+- 让 Claude Code/Cursor 等 agent 通过 MCP 读写、搜索、查询笔记
+- 把私有笔记作为 agent 的记忆层，按文件夹隔离敏感内容
+- 审计并回滚 agent 对笔记做出的修改
 
 ## 场景标签
 
-`知识库管理` `语义搜索` · 领域:知识与检索
+`知识库管理` `语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: |🛰️ &nbsp; **MCP server (streamable HTTP)**|17 tools + 2 resources mounted on the same port. Claude Desktop, Claude
-> L73: designed from day one as a memory layer for AI agents over the
-> L311: ### 🔍 Semantic search (RAG)
+> L5: **A local-first second brain for you, and for your AI agents.**
+> L27: |**MCP server (streamable HTTP)**|20 tools and 2 resources mounted on the same port. Claude Desktop, Claude Code, C
+> L82: Model Context Protocol.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ace3a859b6f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `af76cd12b03b` · [字段定义](../../DATASET.md)*

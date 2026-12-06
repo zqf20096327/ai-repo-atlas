@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Provider-Verifier) · 组织维护 · 中文 README
 
-**验证第三方 MiniMax M2 部署正确性与可靠性的评测工具包**
+**验证第三方 MiniMax M2 部署是否正确可靠的评测工具**
 
-由 MiniMax 提供的验证工具包，用于检验第三方对 Minimax M2 系列模型的部署是否正确可靠。它通过 JSONL 测试集并发发请求，输出查询成功率、工具调用匹配率、Schema 准确率、触发相似度、仅推理错误率、语言遵循率与场景检查通过率等指标，并给出参考阈值（如 ToolCalls-Match-Rate ≈98%、Error-Only-Reasoning-Rate 应为 0%）。README 附带多个模型版本按月更新的评测结果表，以官方平台部署为基线。支持增量重跑与 pass@10 批量测试。
+MiniMax 官方提供的验证工具：以 JSONL 测试集向各 Provider 端点并发请求，输出工具调用行为、Schema 正确性、错误式推理率、语言遵循率等指标及聚合摘要，并给出各指标的参考阈值（如 ToolCalls 触发相似度 ≥98%）与官方部署基线结果。面向使用或托管开源 M2 系列模型的部署方与集成方。通过仓库内 verify.py 脚本运行，需提供模型名、base-url 与 API key。README 未提供 pip/docker 安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 类量化指标：查询成功率、工具调用匹配率、Schema 准确率、触发相似度等
-- 以官方 MiniMax 平台部署为基线的触发相似度 F1 对比
-- 提供参考阈值解释供应商部署表现（如仅推理输出率应为 0%）
-- 支持 --incremental 增量重跑与 pass@10 批量测试脚本
+- 7 类量化指标：Query-Success-Rate、ToolCalls-Match-Rate、Schema-Accuracy、Trigger Similarity 等
+- 各指标给出参考阈值与错误模式说明（如仅输出推理无最终答案）
+- 提供官方部署基线结果与多批次历史评测数据
+- verify.py 支持并发、重试、超时与 extra-body 解码参数注入
 
 ## 适用场景
 
-- 验证我从 OpenRouter/自建 vllm 等渠道接入的 M2 部署是否行为正确
-- 排查工具调用格式错误或仅输出推理无结果的部署问题
-- 用 pass@10 批量测试获取有统计意义的指标
+- 部署/代理 M2 模型后核验工具调用与 Schema 行为是否与官方一致
+- 排查解码参数（如 top-k、JSON key 重排）导致的部署配置错误
+- 对比自有部署与官方基线在各指标上的差异
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **MiniMax-Provider-Verifier** offers a rigorous, vendor-agnostic way to verify whether third-party deployments of th
-> L144: `verify.py` runs the validation pipeline against a JSONL test set (each line is an entire request body), issues re
+> L149: `verify.py` runs the validation pipeline against a JSONL test set (each line is an entire request body), issues re
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b23f812c24b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d4b8addd24b2` · [字段定义](../../DATASET.md)*

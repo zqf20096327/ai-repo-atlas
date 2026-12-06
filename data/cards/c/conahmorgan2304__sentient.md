@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
 
-**为 Home Assistant 语音助手提供共享记忆与家居规则的组件**
+**为 Home Assistant 语音助手提供共享记忆与家庭规则**
 
-一个 Home Assistant 自定义集成，为多个 Assist 语音代理提供共享家庭记忆、公告路由、提醒/例行程序、时间线记录与摄像头问答等能力。通过用户在 Home Assistant 中已配置的 AI 提供方运行，无需单独账号或 API key。支持设置向导、Setup doctor 配置检查、访客模式与敏感操作的强制确认机制。经 Marketplace 或 HACS 安装，要求 Home Assistant 2025.10 或更新版本。
+一个 Home Assistant 自定义集成：为已配置的 Assist 语音代理提供跨代理共享的记忆库、按房间定位的播报规则（静音时段、去重、排队）以及基于设备历史的学习建议。功能涵盖时间线记录、提醒与例程、Telegram 问答、摄像头事件观察等，每项功能均可在设置中独立开关。使用 Home Assistant 中已配置的 AI 提供商，无需单独账号或 API key，要求 HA 2025.10 以上。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨多个 Assist 代理共享家庭记忆并可用侧边栏审阅/编辑/遗忘
-- 按房间活动选择音箱播报、支持静音时段与去重
-- 可选学习功能从设备历史中识别重复模式并提出例行程序
-- 提供 guarded 机制对敏感设备操作要求单独确认
+- 多个 Assist 代理共享同一记忆库，可在侧边栏审阅、编辑或遗忘
+- 播报按房间活动定位、遵守静音时段、去重并排队等待
+- 学习模块在选定设备历史中寻找模式并给出可采纳的例程建议
+- Mind 页面与 What leaves the house 展示已学内容与出站 AI 请求
 
 ## 适用场景
 
-- 让家里不同房间的语音助手共享同一份家务记忆和提醒
-- 自动化公告按房间活动路由到合适的音箱并避开静音时段
-- 询问摄像头当前画面或设置基于传感器事件的监视
-- 在自动化中调用 sentient.say 等服务发送播报与提醒
+- 让全屋多个语音助手共享家庭事实与偏好
+- 在所在房间的音箱播报提醒而不打扰全家
+- 用 Telegram 按钮回答设备提问或私聊助手
+- 回顾外出期间家中发生的变化并询问原因
 
 ## 场景标签
 
-`语音 Agent` `Agent 记忆` · 领域:Agent 开发
+`语音 Agent` `Agent 记忆` `知识库管理` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Assist agents with Sentient enabled can share household memories and use its tools. Automations can use the same spe
-> L61: **Requirements.** Home Assistant **2025.10 or newer**. For voice, configure a compatible Home Assistant conversatio
+> L13: Assist agents with Sentient enabled share the same memories and tools, and automations can use the same speech rule
+> L77: **Requirements.** Home Assistant **2025.10 or newer**. For voice, configure a compatible Home Assistant conversatio
+> L79: 1. On **2026.11 or newer**, open **Settings → Marketplace** and install **Sentient**. On **2025.10–2026.10**, searc
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7b66163abd78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1bdebb9fa666` · [字段定义](../../DATASET.md)*

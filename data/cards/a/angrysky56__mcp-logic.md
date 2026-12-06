@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/angrysky56/mcp-logic) · 个人维护
 
-**一阶逻辑推理 MCP 服务器：为 AI 客户端提供定理证明与模型求解工具**
+**面向 AI 客户端的一阶逻辑推理 MCP 服务器（Prover9/Mace4）**
 
-基于 Model Context Protocol 的逻辑推理服务器：封装 Prover9 定理证明、Mace4 有限模型查找与反例生成、语法校验、范畴论推理、HCC 命题判定与 VFE 溯因推理共 9 个工具。可选的 Logic Advisor 使用本地 TwIL-LM3 3B 模型（Q8_0 GGUF，约 3.3GB，经 llama-cpp-python 加载）将英文问题转译为一阶逻辑并解释求解结果，支持 CUDA/Metal/CPU，模型许可为非商业。支持 Claude Desktop 与 Codex 接入，提供 Linux/Windows 一键安装脚本。
+基于 Python MCP 协议的服务器，向 Claude Desktop、Codex 等 AI 客户端提供 9 个逻辑工具：Prover9 定理证明、Mace4 有限模型与反例查找、公式语法校验、范畴论公理与交换图验证、HCC 命题偶然性检查、基于 VFE 的溯因解释排序。v0.4.0 加入板载 3B 参数 LLM（TwIL-LM3 GGUF），可用自然语言端到端完成形式化、求解与解释。安装脚本自动下载构建 LADR 与依赖；LLM 加速按平台自动选择 CUDA/Metal/CPU，模型懒加载，可用 --no-advisor 关闭。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- Prover9 定理证明与 Mace4 模型查找/反例生成
-- 9 个 MCP 工具：证明、语法校验、范畴论交换律验证、HCC 命题判定、VFE 溯因等
-- 可选 TwIL-LM3 本地 3B 顾问 LLM：英文提问→形式化→求解→解释
-- 自动检测 CUDA/Metal/CPU 并编译 llama-cpp-python
+- 9 个 MCP 工具覆盖定理证明、模型/反例查找、语法校验、范畴论推理
+- 板载 TwIL-LM3 3B LLM 以自然语言端到端求解逻辑问题
+- 按平台自动检测 GPU 并编译 llama-cpp-python（CUDA/Metal/CPU 回退）
+- 模型懒加载，prove/find_model 调用不占用显存
 
 ## 适用场景
 
-- 在 Claude Desktop 或 Codex 中调用定理证明与反例查找工具
-- 用自然语言提问并由本地 LLM 顾问形式化并求解逻辑问题
-- 范畴论公理获取与图的交换律验证
+- 在 Claude Desktop 或 Codex 中直接用自然语言提问逻辑问题并获得证明
+- 验证一阶逻辑论证的有效性或寻找反例
+- 校验公式语法并对命题公式做偶然性检查
+- 对范畴论交换图生成 FOL 前提并证明交换性
 
 ## 场景标签
 
- · 领域:AI 工具/形式逻辑
+ · 领域:AI 工具集成/形式逻辑
 
 ## 证据(README 行号)
 
 > L5: An MCP server for automated first-order logic reasoning using Prover9, Mace4, and an onboard reasoning LLM.
-> L246: │   ├── server.py              # Main MCP server (9 tools)
+> L129: Add to your Claude Desktop MCP config (auto-generated at `claude-app-config.json`):
+> L146: Register the stdio server globally with absolute paths:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `284a18505f2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `92341936f5d0` · [字段定义](../../DATASET.md)*

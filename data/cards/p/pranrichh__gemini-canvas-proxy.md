@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/pranrichh/gemini-canvas-proxy) · [官网](https://github.com/pranrichh/gemini-canvas-proxy) · 个人维护
 
-**把 Gemini Canvas 会话转为本地 OpenAI 兼容 API 端点**
+**将免费 Gemini Canvas 会话转为本地 OpenAI 兼容端点**
 
-由 Chrome 扩展、Canvas 内嵌 HTML 与本地代理组成的工具链：将免费的 Gemini Canvas 会话封装为 http://127.0.0.1:8765/v1 的 OpenAI 兼容接口，任何 OpenAI 客户端可指向该端点、以生成的 token 作为 API key 调用。支持聊天补全、工具调用、多模态输入与图像生成，默认仅监听回环地址并以 Bearer 认证，通过 Private MessageChannel 桥接而非 WebSocket。提供 setup 脚本安装与 Docker/noVNC 部署方式，README 注明将 Canvas 凭据用于 Canvas 之外可能违反 Google 服务条款。
+通过 Chrome 扩展与本地代理把 Gemini Canvas 会话封装为 OpenAI 兼容的本地 API（127.0.0.1:8765/v1），任何 OpenAI 客户端指向该端点并用生成的 token 鉴权即可调用。支持 chat completions、tool calling、多模态输入与图像生成，默认仅回环监听并使用 Bearer 认证；通过 MessageChannel 桥接而非 WebSocket。提供 setup.sh 源码安装与 Docker Compose（含 noVNC）两种运行方式。README 提示在 Canvas 外使用凭据可能违反 Google 服务条款。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 将 Gemini Canvas 会话转为 OpenAI 兼容本地端点
-- 支持工具调用、多模态输入与图像生成
-- 兼容 Hermes Agent、OpenClaw、LiteLLM、LangChain、OpenAI SDK 等
-- Bearer 认证、默认仅回环地址，Private MessageChannel 桥接
+- 将 Gemini Canvas 会话转换为本地 OpenAI 兼容端点
+- 支持 tool calling、多模态输入与图像生成
+- 提供 Chrome 扩展 + 本地代理与 Docker Compose（noVNC）两种运行方式
+- Bearer 认证、默认仅回环监听
 
 ## 适用场景
 
-- 让现有 OpenAI 客户端通过本地端点调用 Gemini
-- 在不支持 Gemini 的应用中以 OpenAI API 形式接入
-- 通过 Docker/noVNC 在无浏览器桌面环境部署
+- 让 OpenAI SDK 客户端调用 Gemini Canvas 会话
+- 接入 Hermes Agent、OpenClaw、Opencode 等兼容工具
+- 本地开发环境中免费使用 Gemini 模型能力
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Turns a free Gemini Canvas session into a local OpenAI-compatible endpoint at `http://127.0.0.1:8765/v1`. Point any 
-> L32: - Compatible with Hermes Agent, OpenClaw, LiteLLM, LangChain, the OpenAI SDK, curl
+> L32: - Compatible with Hermes Agent, OpenClaw, Opencode, OMP, the OpenAI SDK, curl
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `46a28aac1e5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `292350dd3729` · [字段定义](../../DATASET.md)*

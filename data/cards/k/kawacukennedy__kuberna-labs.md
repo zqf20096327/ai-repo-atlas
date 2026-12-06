@@ -2,9 +2,9 @@
 
 ⭐ 51 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/kawacukennedy/kuberna-labs) · [官网](https://kuberna-labs.onrender.com) · 个人维护
 
-**面向 Web3 开发者的自主 AI agent 全栈平台：构建/部署/认证/变现**
+**Web3 开发者构建、部署并变现自主 AI 代理的全栈平台**
 
-TypeScript + Solidity 全栈平台，供 Web3 开发者部署在多链上执行任务的自主 AI agent：自然语言意图解析（GPT-4/Claude/本地模式）、链上托管结算、x402 支付（EIP-3009）、跨链意图、SilentVerify 后量子证书、Intel SGX TEE 执行与链上声誉系统（ERC-8004）。提供 npm SDK、docker-compose 本地环境和 Sepolia/Base 测试网部署脚本，MIT 许可，README 附大量测试与结算数据作为公开验证。
+面向 Web3 开发者的自主 AI 代理全栈平台，由 SDK 与可自托管 monorepo 组成（backend/frontend/contracts）。代理解析自然语言意图、经链上托管结算、通过 x402 轨道付款，并可获取 SilentVerify 后量子证书用于可验证声誉。支持 Ethereum/Base/Polygon/Arbitrum/Solana 多链、Intel SGX TEE 执行、ERC-8004 对齐的声誉系统；本地 AI 模式提供零依赖意图解析器（RAG 记忆）无需 API key。SDK 通过托管 API 访问，npm 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TypeScript + Solidity 全栈平台，供 Web3 开发者部署在多链上执行�
 
 ## 能力要点
 
-- 自然语言意图解析（GPT-4 / Claude Opus 4 / 零依赖本地模式）
-- x402 agent 支付（EIP-3009），Base 主网已有真实结算记录
-- SilentVerify 后量子证书与 Intel SGX TEE 安全执行
-- 跨链支持 Ethereum/Base/Polygon/Arbitrum/Solana
+- 自然语言意图解析为链上操作，含本地零依赖解析模式（无需 API key）
+- x402 代理支付（EIP-3009）与链上托管结算
+- SilentVerify 后量子证书与 ERC-8004 对齐的链上声誉系统
+- 多链支持与 Intel SGX TEE 执行环境
 
 ## 适用场景
 
-- 部署在多链上自动交易、监控与执行任务的 AI agent
-- 通过自然语言创建链上操作意图并经托管结算
-- 为 agent 签发可验证的链上声誉与合规证书
+- 部署在多条链上执行套利、收益优化、止损策略的自主代理
+- 为代理添加可验证的支付与结算能力
+- 为代理签发可验证的执行与声誉证书
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `金融量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **The Full-Stack Platform for Agentic Web3.** Build, deploy, certify, and monetize autonomous AI agents that execute
-> L38: **Target users:** Web3 developers and teams deploying autonomous AI agents that trade, monitor, and execute on any 
-> L121: - **🤖 Autonomous Agent Orchestration** — LLM-powered task execution with full decision tracing
+> L55: **Target users:** Web3 developers and teams deploying autonomous AI agents that trade, monitor, and execute on any 
+> L128: |Package|Directory|Description|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1408691b7a2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `28922d39cc64` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Azure-Samples/azure-finops-agent) · [官网](https://azure-finops-agent.com/) · 组织维护
 
-**面向 Azure 的 FinOps/InfraOps AI agent：用对话完成成本评估与治理**
+**面向 Azure 用户的 FinOps/InfraOps AI 代理，对话式完成成本评估与治理**
 
-开源 Azure AI 代理应用：以自然语言问答 Azure 价格、AI 成本治理与预算管控，数据来自微软文档与 Azure 实时价格；连接租户后可查询自有成本、发现节省项、输出 FinOps 成熟度评分（Crawl/Walk/Run）、生成图表、Excel 报告与 Azure CLI/PowerShell/Bicep 脚本。代理使用用户委托权限运行，代码层面阻断删除等破坏性操作；变更需在应用内显式批准。技术栈为 Vue 3 SPA + .NET 10 API，单 Linux 容器部署到 Azure App Service，模型经 Microsoft Foundry 提供。每次部署需通过 23 个真实 AI 场景评估。
+开源 Azure AI 代理应用：用自然语言提问 AI 治理、AI 成本与 Azure 支出，回答来自 Microsoft 文档与 Azure 实时价格 API，并展示每个回答背后的调用来源。连接自有租户后可分析成本、给出节省建议、对 FinOps 成熟度打分，并生成 Azure CLI/PowerShell/Bicep/ARM 修复脚本，破坏性操作在代码中阻止、只生成脚本由用户审核。.NET API + Vue 3 SPA 架构，通过 azd 一键部署到 Azure App Service 容器，23 个实时 AI 场景评测通过才放行部署。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 从微软文档与 Azure Retail Prices API 回答价格与治理问题，展示每次调用来源
-- 连接租户后基于自有权限做成本分析、节省发现与成熟度评分
-- 生成图表/Excel/HTML 演示与 Azure CLI/PowerShell/Bicep 修复脚本
-- 代码级阻断删除与破坏性操作，变更需显式批准
+- 16 个工具的工具目录与可核查的调用来源展示
+- 连接租户后提供成本分析、节省建议与 FinOps 成熟度评分
+- 删除等破坏性操作在代码中阻止，脚本需用户审核执行
+- 23 个实时 AI 场景评测作为部署门禁
 
 ## 适用场景
 
-- 用对话替代多周人工评估，获得成本节省测算与成熟度评分
-- 查询 Azure 各服务价格对比与三层层级应用月成本估算
-- 治理 AI 代理与 AI 支出：预算、上限与审计问答
-- 每日成本摘要、预算守护等计划任务
+- 对话式获取 Azure 成本分析与节省建议
+- 对 Azure 环境做 FinOps 成熟度评估并生成报告
+- 查询 AI 产品计费方式与成本预测
+- 上传成本导出文件生成图表与报告
 
 ## 场景标签
 
-`数据分析` `代码生成` · 领域:效率与自动化
+`数据分析` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: Azure FinOps Agent is an open-source AI agent for Azure. Ask it in plain words how to govern your AI agents, how to
-> L55: - **Spend:** costs by service, subscription, resource group, tag and region, with forecasts and budgets.
-> L60: - **Deliverables:** charts, Excel and CSV reports, HTML presentations, and Azure CLI, PowerShell, Bicep or ARM scri
+> L114: The app runs as one Linux container on Azure App Service. The Azure Developer CLI provisions Azure Container Regis
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `522f9fa79dab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d475365d91c9` · [字段定义](../../DATASET.md)*

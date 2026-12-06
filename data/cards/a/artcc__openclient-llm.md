@@ -2,9 +2,9 @@
 
 ⭐ 39 · Swift · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
 
-**iOS/iPadOS/macOS 原生 LLM 聊天客户端，连接自有服务器**
+**面向自带服务器的 iOS/iPadOS/macOS 原生 LLM 聊天客户端**
 
-SwiftUI 编写的开源 Apple 平台 LLM 客户端：直连用户配置的 LiteLLM、Ollama 或 OpenAI 兼容服务器，无官方托管代理。功能含流式 Markdown 对话、图片/PDF 附件、语音输入输出、图像生成、函数调用与 MCP 工具（经 LiteLLM 配置）、对话分支、iCloud 同步、快捷指令与桌面小组件。需 Xcode 26+/iOS 26+ 从源码构建，或经 App Store/TestFlight/macOS dmg 获取。AGPL v3.0 许可。
+SwiftUI 编写的原生 Apple 平台 LLM 客户端，直接连接用户自配置的 OpenAI 兼容服务器（LiteLLM、Ollama 或其他），无托管代理与订阅。提供流式 Markdown 聊天、图片/PDF 多模态输入、语音转文字与文字转语音、图像生成、函数调用与 MCP 工具、iCloud 同步、Shortcuts/小组件/菜单栏等系统集成。AGPL v3.0 开源，也可经 App Store/TestFlight 获取。运行需 Xcode 26+ 与 iOS/macOS 26+，并依赖用户已运行的 LLM 服务器。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ SwiftUI 编写的开源 Apple 平台 LLM 客户端：直连用户配置的 LiteL
 
 ## 能力要点
 
-- 直连 LiteLLM / Ollama / OpenAI 兼容服务器，凭据存于 Keychain
-- 支持流式对话、多模态附件、语音输入输出与图像生成
-- 函数调用与经 LiteLLM 配置的 MCP 工具
-- Apple 生态集成：iCloud 同步、快捷指令、Siri、小组件、菜单栏伴随程序
+- 连接 LiteLLM、Ollama 及 OpenAI 兼容服务器，BYOK 无托管代理
+- 函数调用与 MCP 工具（经 LiteLLM 后端配置）
+- iCloud 同步、Shortcuts、小组件、Control Center、macOS 菜单栏
+- 对话分支、私有会话、记忆与提示模板库
 
 ## 适用场景
 
-- 在 iPhone/iPad/Mac 上使用自建 LiteLLM 或 Ollama 服务器聊天
-- 用自有 API key 通过自托管网关访问多提供商模型
-- 经 MCP 在对话中调用外部工具与服务
+- 用本地或自托管 LLM 服务器在 iPhone/iPad/Mac 上聊天
+- 通过 LiteLLM 统一端点混合使用本地与云端模型
+- 在聊天中调用 MCP 服务器连接 GitHub、文件系统等外部服务
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: OpenClient connects directly to the AI server you configure, without an OpenClient-hosted proxy or subscription.
-> L13: It works with LiteLLM, Ollama, and OpenAI-compatible
+> L13: It works with LiteLLM, Ollama, and OpenAI-compatible servers that provide the endpoints used by your selected featu
+> L40: |**Tools and agents**|Use server-configured web search, function calling, and MCP tools exposed through LiteLLM.|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `e654f3e5e356` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `39c8fde9a3fd` · [字段定义](../../DATASET.md)*

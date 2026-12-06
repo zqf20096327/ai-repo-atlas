@@ -2,9 +2,9 @@
 
 ⭐ 43 · Nim · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/cryybash/Void) · 个人维护
 
-**给 Vim 用户的终端编辑器：本地编码 agent 编辑需逐条确认**
+**终端 Vim 风格文本编辑器，内置可逐条审批的本地编程 agent**
 
-用 Nim 从零重写的终端文本编辑器，提供 Vim 动作、模态编辑、多标签缓冲、内嵌 shell 面板、模糊文件查找、语法高亮、崩溃恢复、主题与自定义键位。另有本地运行的编码 agent Arwen：以面板形式展示修改，用户逐条接受或拒绝其编辑，模型在本机运行。提供 Nim 构建与 Python 构建两个版本共享一份配置；Nim 构建需 Nim 2.2.x 与 C 编译器从源码编译，Python 构建需 Python 3.11+。项目声明处于开发中状态，无遥测、无网络调用。
+用 Nim 从零构建的终端文本编辑器，提供 Vim 动作/操作符、多标签缓冲、内置 shell 面板、模糊文件查找、正则搜索替换、崩溃恢复与 29 种语言语法高亮。Nim 构建为静态二进制，Python 构建（void-py）仅依赖标准库作为参考实现保留。特色机制是 Arwen 本地编码 agent：读取打开的缓冲区，所有修改以变更形式供用户接受或拒绝；模型由用户自带，编辑器本身不带模型。声明无遥测、无网络调用。项目自述为进行中的工作，功能仍在演进。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Vim 兼容性以 558 个用例对照真实 Vim 验证
-- 本地编码 agent Arwen 的编辑以变更形式等待用户接受或拒绝
-- 无遥测、无网络调用，状态数据存于本地 XDG 目录
-- Nim 构建产出单个静态二进制，无运行时依赖
+- Arwen 本地编码 agent，每次修改需用户接受或拒绝（A/Y/r/R/S/Q）
+- Vim 动作与操作符一致性经 558 个用例对照真实 Vim 校验
+- Nim 构建输出静态二进制，无运行时依赖；Python 构建仅用标准库
+- 崩溃日志恢复（:recover）与无遥测、无网络调用的隐私设计
 
 ## 适用场景
 
-- 在终端内以 Vim 键位编辑和管理多个文件
-- 在编辑器内直接开 shell 面板执行命令
-- 让本地 agent 辅助编码且每次修改需人工确认
-- 注重隐私、不希望编辑器联网的场景
+- 在终端里用 Vim 按键编辑并管理多标签文件
+- 编辑中调用本地模型辅助改代码并逐条审批改动
+- 需要无遥测、离线运行的终端编辑环境
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L26: Void is a terminal-native text editor built from scratch. Although inspired by Vim/Neovim, it does not aim to clone
 > L58: - **Arwen, a local coding agent** — `Ctrl+A` opens her panel. She sees your open buffers live; her edits arrive as 
-> L78: - **Private by design** — no telemetry, no network calls; everything Void keeps about you lives owner-only in `$XDG
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fe494ccdacbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6d3b06566992` · [字段定义](../../DATASET.md)*

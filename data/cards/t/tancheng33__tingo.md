@@ -2,9 +2,9 @@
 
 ⭐ 51 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
 
-**给 Mac 用户的本地会议纪要应用：录音不上传、逐句可溯源**
+**Mac 本地优先会议纪要应用：录音离线转写并生成可溯源纪要**
 
-Tingo 是一款本地优先的 macOS 会议纪要应用：录制 Zoom/Teams/Google Meet/腾讯会议/飞书等系统音频与麦克风，在设备端完成转写与说话人分离（SenseVoice、Paraformer、Fun-ASR-Nano、Apple Speech 可切换），再由用户配置的 LLM 生成结构化纪要（议题、决定、行动项、风险、鱼骨图），每条结论带时间戳可回跳原话。音频全程不离开本机；纪要生成时转写文本发送至所配置的 LLM 端点（本地 Ollama 则全程离线）。桌面版约 13 MB（Tauri+Rust），另提供基于 Python/FunASR 的命令行版。
+面向 Mac 用户的本地优先会议纪要工具：录制 Zoom/Teams/腾讯会议等系统音频与麦克风，在设备上完成语音识别与说话人分离，再由用户配置的 LLM 生成含主题、决议、行动项的结构化纪要。每行纪要带时间戳可跳转原声，因果分析渲染为绑定原文引用的鱼骨图并标记无依据分支。桌面版为 Tauri+Rust 的 DMG 安装包，另提供基于 Python 的命令行版本；语音模型一次性下载后可完全离线使用。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Tingo 是一款本地优先的 macOS 会议纪要应用：录制 Zoom/Teams/Goog
 
 ## 能力要点
 
-- 设备端多语言转写与说话人分离，音频不上传
-- 纪要逐行绑定时间戳，鱼骨图分支标注无证据项
-- 每 2 分钟滚动生成 Live minutes，会中实时纪要
-- 导出 PDF/Word/SRT/Obsidian 及飞书、钉钉、企业微信群机器人分享
+- 端上转写与说话人分离，录音不上传；纪要可由本地 Ollama 全离线生成
+- 纪要每行绑定时间戳可回听，鱼骨图分支标记 no evidence
+- 四种本地可切换识别模型：SenseVoice、Paraformer-large、Fun-ASR-Nano、Apple Speech
+- 支持 PDF/Word/SRT/Obsidian/群机器人/Markdown 导出与全文检索
 
 ## 适用场景
 
-- 不想让会议录音上传云端的本地会议记录
-- 中文会议需要标点、数字、人名识别更好的转写
-- 事后核对纪要结论在录音里的原始出处
-- 把会议纪要归档进 Obsidian 或分享到群聊机器人
+- 不希望会议录音上传云端的本地会议记录
+- 中文会议纪要需要准确的标点、数字与人名
+- 核验纪要结论在录音中是否有原文依据
+- 将会议纪要归档到 Obsidian 或分享到群聊
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L5:  Every meeting, heard. Local-first AI meeting notes for Mac. Your audio stays on your machine, and every conclusion 
 > L15: Tingo records the audio of Zoom, Teams, Google Meet, Tencent Meeting or Feishu calls together with your microphone,
 > L17: - **Audio never leaves your Mac.** Speech recognition and speaker diarization run locally; nothing is uploaded. Min
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `acb8b63f54b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e985593de0bb` · [字段定义](../../DATASET.md)*

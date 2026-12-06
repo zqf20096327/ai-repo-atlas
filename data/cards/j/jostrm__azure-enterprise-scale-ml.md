@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jostrm/azure-enterprise-scale-ml) · 组织维护
 
-**Azure 上企业级 AI 落地环境的自动化部署与管理方案**
+**给企业在 Azure 上部署隔离 AI 落地环境与 MLOps/GenAI 模板的工厂方案**
 
-面向 Azure 公有云（可配置用于 Government/Sovereign Cloud）的应用落地环境模板：通过 Azure CLI、Bicep 与 GitHub Actions/Azure DevOps 流水线自动化创建 Dev/Stage/Prod 多环境隔离的基础设施，支持 Microsoft Foundry、Azure Machine Learning、AI Search 等 54+ 资源的开关式启用，附带 DataOps/MLOps/GenAIOps 运维模板与 147 个用例模板。部署为 Azure 资源而非本地软件，含 Agent Chat、MCP Server 等可选自动化组件。
+一个面向 Azure 的应用级落地区方案，自动化创建与管理 Dev/Stage/Prod 三环境隔离的 AI 基础设施：通过 CLI、Python SDK、Factory API、向导或 GitHub Actions/Azure DevOps 管道运行 Bicep IaC，可选启用 Foundry、Azure Machine Learning、Databricks、AI Search 等 50+ Azure 资源，配套 DataOps/MLOps/GenAIOps 模板与 147 个可复用用例模板。仅使用 GA 技术（移除 AZD/AVM），支持 Hub-Spoke 与 Virtual WAN 网络拓扑。面向企业平台团队与数据科学团队，要求已有 Azure 订阅。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 147 个可复用用例模板（agent-factory 与 ml-factory）
-- +54 个 Azure 资源通过 feature flag 增量启用
-- 完全私有网络部署（Private Endpoints、DNS、Hub-Spoke/VWAN）
-- 只使用 GA 版 Azure CLI，移除 AZD/AVM
+- 一条受治理的生命周期 API 管理 Factory 创建、扩缩与删除
+- Dev/Stage/Prod 三环境隔离 + 私有网络（Hub-Spoke/Virtual WAN）
+- 147 个可复用用例模板覆盖 MLOps 与 GenAIOps（RAG 带引用溯源）
+- 支持 Azure Government 与 Sovereign Cloud 按配置启用
 
 ## 适用场景
 
-- 为多个团队隔离部署生产级 AI/ML 开发环境
-- 在 Azure 上搭建 MLOps 与 GenAIOps 全流程流水线
-- 按 WAF 规范从 PoC 迁移到生产就绪的 AI 应用
+- 为企业多团队搭建隔离的 AI 开发生产环境
+- 从 PoC 迁移到符合 WAF 的生产级 AI 应用
+- 按用例模板快速搭建 RAG 或 ML 端到端方案
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+`MLOps` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L32: Governed Microsoft Foundry, Azure Machine Learning and up to +54 Azure resources for full-stack development, isolat
-> L49: - **Operating models included.** DataOps, MLOps and GenAIOps templates that run on the secure infrastructure, with 
-> L69: This `Enterprise Scale Azure Factory` repo is a plug and play solution that automates the provisioning, deployment,
+> L47: - **One governed lifecycle.** Create a factory, add scale sets and projects, update or delete them through one revi
+> L105: - **Supports both Github Actions or Azure Devops** as orchestrator to kick-off network calculation and the IaC (BI
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `731a0348b30b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cd27e7e6f97d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch) · [官网](https://cambridge-iccs.github.io/practical-ml-with-pytorch/) · 组织维护
 
-**面向科研人员的 PyTorch 机器学习入门教学材料库**
+**面向科研人员的 PyTorch 机器学习教学材料与工作坊**
 
-剑桥 ICCS 团队设计与讲授的 PyTorch 机器学习入门课程仓库：包含幻灯片（quarto 生成）、练习用 Jupyter notebook、参考答案、YouTube 视频与配套网站；内容覆盖分类与回归、ANN 与 CNN、表格与图像数据处理，并强调研究软件工程实践与数据理解。提供本地安装（git clone + pip install .）、Google Colab 与 binder 三种参与方式；成果发表于 JOSE（DOI: 10.21105/jose.00239）。要求 Python 3.9+，假设读者具备基础 Python、数学与 git 知识。
+剑桥 ICCS 设计并交付的 Introduction to Machine Learning with PyTorch 培训课程资料，曾在 ICCS 与 NCAS 夏季学校讲授。内容覆盖 PyTorch 模型与 ML 流水线结构、分类任务、人工神经网络、表格数据处理及科研软件工程实践，主题标签含气候应用。提供幻灯片（quarto 生成）、教学视频、Jupyter notebook 及配套网站。安装支持本地 venv + pip、Google Colab（推荐）与 binder 三种途径，需 Python ≥3.9 及微积分、矩阵代数、Python 基础。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 课程材料含幻灯片、练习 notebook、参考答案与视频
-- 内容覆盖分类/回归、ANN/CNN、表格与图像数据
-- 支持本地安装、Google Colab、binder 三种运行方式
-- 发表于 JOSE 开源教育期刊，带 DOI
+- 提供幻灯片、视频与 Jupyter notebook 全套教学材料，可自学完成课程
+- 本地 venv/pip、Google Colab、binder 三种参与方式
+- 已以 JOSE 论文形式发表（DOI: 10.21105/jose.00239），代码采用 MIT 许可
 
 ## 适用场景
 
-- 自学用 PyTorch 开发机器学习模型
-- 暑期学校/培训课程的教学材料
-- 复习 ML 流水线与研究软件工程实践
+- 夏季学校或研究组的 PyTorch 入门培训
+- 自学 PyTorch 模型开发与科研软件工程实践
+- 面向气候应用场景的 ML 教学参考
 
 ## 场景标签
 
@@ -38,7 +37,8 @@
 ## 证据(README 行号)
 
 > L8: This repository contains documentation, resources, and code for the Introduction to
-> L20: The key learning objective from this workshop could be simply summarised as:
+> L19: ## Learning Objectives
+> L21: _Provide the ability to develop ML models in PyTorch_.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1c1d47a78fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d5a1d0e9f459` · [字段定义](../../DATASET.md)*

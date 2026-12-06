@@ -2,9 +2,9 @@
 
 ⭐ 42 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wso2/product-agent-builder) · 组织维护
 
-**给开发者的开源 AI agent 构建平台，可视化+代码双向开发**
+**构建 AI agent 的开源 IDE：可视化设计、编码与 Copilot 辅助**
 
-Choreo Agent Builder 是一个开源 IDE，可通过可视化设计器、编写 Ballerina 代码或借助内置 Copilot 三种方式构建 AI agent；图中触发器、模型、记忆、工具与代码双向同步。支持多 agent 系统、可暂停恢复的持久化 agent、向量知识库、从 OpenAPI 生成 MCP 服务器、离线评估，并可连接自托管 Agent Manager 部署。提供 macOS/Windows/Linux 安装包；源码分布在另外两个仓库中。
+面向 agent 开发者的桌面 IDE，支持三种构建方式：可视化设计器（连接触发器、模型、记忆与工具）、Ballerina 代码编写，或通过 Copilot 描述需求自动生成，图与代码双向同步。内置离线评估、多 agent 系统、durable agent（暂停/恢复/故障恢复）、MCP server 生成与知识库工具，并可对接自托管 Agent Manager 部署。本仓库仅承载发布安装包与 issue 跟踪，源码位于其他仓库。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ Choreo Agent Builder 是一个开源 IDE，可通过可视化设计器、编写 
 ## 能力要点
 
 - 可视化设计器与 Ballerina 代码双向同步
-- 支持多 agent 系统与持久化 agent（暂停/恢复/失败恢复）
-- 可从 OpenAPI 规范生成 MCP 服务器
-- 内置离线评估，Copilot 可生成评估数据集
+- durable agent：暂停恢复、等待外部事件、故障后不丢失进度
+- 从 OpenAPI 规范生成 MCP server
+- Copilot 可生成评估数据集并协助修复失败的评估
 
 ## 适用场景
 
-- 用可视化方式搭建连接 chat/WhatsApp/Slack 的 AI agent
-- 构建需要等待外部事件或人工介入的持久化 agent
-- 为 agent 配置自选 embedding 提供商和向量库的知识库
+- 通过可视化方式连接 WhatsApp/Slack 等触发器搭建 agent
+- 构建需要人工介入和故障恢复的长流程 agent
+- 为 agent 建立向量知识库并运行离线评估
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Choreo Agent Builder 是一个开源 IDE，可通过可视化设计器、编写 
 ## 证据(README 行号)
 
 > L9: Choreo Agent Builder is an open source IDE for building AI agents in code, in a visual designer or with Copilot. Des
-> L13: ## Key Features
-> L42: - wso2/product-integrator – The desktop application and its installers.
+> L22: - **Agent Manager integration** – Connect to a self-hosted Agent Manager to use its LLM service providers and MCP p
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7caa6fea3462` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8fc54b7b60e4` · [字段定义](../../DATASET.md)*

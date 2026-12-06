@@ -2,9 +2,9 @@
 
 ⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rozx/Tsukuyomi) · [官网](https://tsukuyomi.rozx.moe/) · 个人维护 · 中文 README
 
-**面向小说读者的 AI 导入、阅读与翻译工作台**
+**给小说读者的 AI 导入、阅读与翻译工作台**
 
-Tsukuyomi（月詠）是一个 AI 小说翻译与阅读应用：从小说网址或 TXT/Markdown/HTML/EPUB 文件提取正文并整理卷章导入书库，按段落对照原文与译文，支持整章或单段的翻译、润色、校对，同一段落可保留多模型版本。术语表、角色设定与记忆库在翻译时提供上下文，可选本地嵌入做语义检索。自带密钥（BYOK），数据保存在本机 IndexedDB，可同步到 GitHub Gist。提供网页版与 Windows/macOS/Linux Electron 桌面版。
+Tsukuyomi（月詠）是一个面向小说的 AI 工作台：提供小说网址或 TXT/Markdown/HTML/EPUB 文件后自动提取正文并整理卷章导入书库，支持原文译文逐段对照阅读、整章或单段翻译/润色/校对。翻译时自动携带术语表、角色设定与记忆库上下文，可开启本地嵌入做语义检索；任务中心管理批量翻译队列。BYOK 模式使用用户自己的 API Key，数据保存在本机 IndexedDB，提供网页版与 Electron 桌面版。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Tsukuyomi（月詠）是一个 AI 小说翻译与阅读应用：从小说网址�
 
 ## 能力要点
 
-- 小说网址与 TXT/Markdown/HTML/EPUB 文件导入，日文网文与轻小说有内置抓取规则
-- 术语、角色与记忆库提供翻译上下文，支持本地嵌入语义检索（WebGPU 优先、WASM 回退）
-- 整章任务队列：批量启动、并发控制、暂停停止与实时日志
-- MCP 接入外部 Agent（如 Claude Code），分只读/翻译与编辑/完全控制三档权限
+- 术语表、角色设定与记忆库作为翻译上下文，支持本地嵌入语义检索
+- BYOK 接入 OpenAI 兼容接口、Gemini 和 Anthropic，按任务分别指定模型
+- 通过 MCP 让 Claude Code 等本地 Agent 读写书库与分块翻译
+- 网页版与 Windows/macOS/Linux 桌面版共用一套代码
 
 ## 适用场景
 
-- 把日文网络小说或轻小说批量翻译成中文阅读
-- 导入 TXT/EPUB 小说并保持术语译名一致
-- 让 Claude Code 等本地 Agent 通过 MCP 分块翻译整本书
-- 多设备间通过自己的 GitHub Gist 同步书库与译文
+- 把日文网络小说和轻小说翻译成中文或英文阅读
+- 按段落对照原文与多个版本的译文并润色校对
+- 用术语表和角色设定保持长篇翻译译名一致
+- 多设备间通过 GitHub Gist 同步书库和记忆
 
 ## 场景标签
 
- · 领域:翻译/阅读工具
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: **面向小说的 AI 导入、阅读与翻译工作台**
-> L28: 提供小说网址，或 TXT、Markdown、HTML、EPUB 文件，月詠会检查来源、提取正文、整理卷章。确认导入方案后才写入书库，导入后还能撤销。
 > L52: 接入 OpenAI 兼容接口、Gemini 和 Anthropic。翻译、校对 / 润色、术语翻译和助手可以分别指定默认模型，单本书还能单独覆盖。
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e905ecda9298` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5c2fcc36f1da` · [字段定义](../../DATASET.md)*

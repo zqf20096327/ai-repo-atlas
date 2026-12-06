@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Qinling-Melon-Farmers/dsh-memoir) · [官网](https://www.npmjs.com/package/dsh-memoir) · 组织维护 · 中文 README
 
-**给 DSH Agent 提供跨会话本地项目记忆的插件**
+**给 DSH Agent 用户跨会话项目记忆的本地插件**
 
-DeepSeek Harness（DSH）的本地优先项目记忆插件：保存已确认的工作结论、经验教训与后续行动，以有界 Hot Memory 注入新会话 system prompt，并用 BM25 按需召回完整历史。提供 memoir_record/update/read 三个 Agent 工具、自动蒸馏提醒、来源溯源、快照冻结前缀与查询 LRU 缓存，附带中英双语 Web/Desktop GUI 与诊断面板。无 embedding、无向量库、无云端服务，npm 包零捆绑运行时依赖，需宿主提供 DSH 与 Zod 4。
+DeepSeek Harness（DSH）的本地优先项目记忆插件：保存已确认结论、经验教训与后续行动，以有界 Hot Memory 注入新会话，并按需用 BM25 召回完整历史。提供 memoir_record/update/read 三个工具与 Web/Desktop 双语 GUI，支持自动蒸馏提醒、生命周期治理（置顶/归档/替代）与诊断。无 embedding 与外部服务，npm 包零运行时依赖；数据存于 DSH_HOME 本地文件，适合个人本地开发工作流。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DeepSeek Harness（DSH）的本地优先项目记忆插件：保存已确认的�
 
 ## 能力要点
 
-- 有界 Hot Memory 注入与 BM25 本地召回，无需 embedding 或外部服务
-- memoir_record/update/read 工具带相似/冲突候选、supersede 等治理机制
-- session/turn 来源溯源与自动蒸馏提醒（AND 门控、可取消）
-- 中英双语 Web/Desktop GUI 与索引/缓存/快照诊断
+- 有界 Hot Memory 注入与 BM25 本地召回，无 embedding 或向量库
+- 三个 Agent 工具（record/update/read）带来源与生命周期治理
+- Web/Desktop 中英 GUI 支持浏览、检索、快照预览与诊断
+- 提供 dsh-memoir-repair 旧会话日志恢复 CLI
 
 ## 适用场景
 
-- 让新的 Agent 会话继续理解项目既定结论与上下文
-- 本地检索项目历史中的经验教训与后续行动
-- 在 Web/Desktop 界面浏览、编辑与治理项目记忆
+- 让新会话直接延续此前项目上下文，不用重复交代背景
+- 本地保存工作结论与教训并随时检索
+- 控制注入新会话的记忆 token 预算以利缓存
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ DeepSeek Harness（DSH）的本地优先项目记忆插件：保存已确认的�
 
 > L3: **让新的 Agent 会话继续理解你的项目。** dsh-memoir 是 DeepSeek Harness（DSH）的本地优先项目记忆插件：保存已确认的工作结论、经验教训和后续行动，以有界 Hot Memory 注入新会话，并用
 > L5: 无需 embedding、向量数据库或云端记忆服务；npm 包不捆绑运行时依赖，DSH 与 Zod 4 peer 由宿主提供。适合个人和本地开发工作流，不是原始聊天备份或多人云同步服务。
+> L63: ### 工作原理
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2e02bc6a2137` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c9563d1496fa` · [字段定义](../../DATASET.md)*

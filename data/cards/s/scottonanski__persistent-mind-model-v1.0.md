@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/scottonanski/persistent-mind-model-v1.0) · 个人维护
 
-**为 AI 系统提供可重建的身份、记忆与承诺的事件溯源运行时**
+**为 LLM agent 提供可重建身份与记忆的事件溯源运行时**
 
-Persistent Mind Model 是一个事件溯源运行时：将模型与用户的交互记录为带哈希链接的规范事件（SQLite 存储），据此确定性重建 Mirror、MemeGraph、ConceptGraph 投影，并在后续回合中选择有界上下文，实现可追溯的身份、记忆、反思与承诺结构。提供交互式客户端、一次性 JSON 命令与 MCP STDIO 服务器三种入口，可通过 Ollama 或 OpenAI 模型驱动。README 同时声明其局限：不证明系统具有意识，引用策略不完全统一、关系角色仅部分强制。
+PMM 将心智建模为可重建的连续性：以 SQLite 记录规范事件，构建可重建的 Mirror/MemeGraph/ConceptGraph 投影，并为后续回合选择有界上下文。提供承诺的开启/关闭/重开与历史、检索来源追踪（说明事件为何进入模型可见上下文）、结构化声明与身份转变的条件验证。入口包括交互式客户端 pmm、单次 JSON 命令与 MCP STDIO 服务器，并可桥接 Codex CLI。README 明确指出局限：引用策略不统一、关系角色仅部分强制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Persistent Mind Model 是一个事件溯源运行时：将模型与用户的交�
 
 ## 能力要点
 
-- 哈希链接事件账本与确定性可重建投影（Mirror/MemeGraph/ConceptGraph）
-- 检索溯源：显示事件为何进入模型可见上下文
-- 结构化承诺的开启/关闭/重开与 episode 历史
-- 交互式、一次性 JSON 与 MCP 三种入口
+- 哈希链式事件账本与可重建投影（Mirror/MemeGraph/ConceptGraph）
+- 检索来源追踪：显示事件为何进入模型可见上下文
+- 交互式、单次 JSON、MCP STDIO 三种入口，支持 Codex CLI 桥接
+- 结构化承诺与身份转变的条件验证与晋升机制
 
 ## 适用场景
 
-- 为 agent 搭建可审计的长期记忆与身份连续性结构
-- 通过 MCP 让 Codex CLI 读取事件历史或执行记录回合
-- 导出会话与遥测数据做事后审查
+- 为 LLM agent 构建可追溯、可重建的长期记忆与身份结构
+- 审计 agent 历史中的承诺、解释与身份转变链条
+- 通过 MCP 将记忆能力接入现有 agent 客户端
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Persistent Mind Model 是一个事件溯源运行时：将模型与用户的交�
 ## 证据(README 行号)
 
 > L21: The current implementation is an event-sourced runtime beneath that aspiration.
-> L22: It records canonical events in SQLite, rebuilds deterministic projections, and
-> L55: - Interactive, one-shot JSON, and MCP entry points.
+> L59: - Interactive, one-shot JSON, and MCP entry points.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e6d4f9af6760` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4a300e5195a9` · [字段定义](../../DATASET.md)*

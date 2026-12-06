@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Kronic90/Mimirs-Memory-Hub) · [官网](https://kronic90.github.io/Mimirs-Memory-Hub/) · 个人维护
 
-**本地 AI 陪伴/角色平台：跨会话持久拟人记忆**
+**本地运行的 AI 陪伴/角色应用，跨会话持久记忆**
 
-面向终端用户的免费本地 AI 陪伴与角色平台，在用户自己的 PC 上运行（无显卡的普通笔记本亦可）。核心机制是模拟人类记忆：情绪标记（42 标签分类器）、重要性评分、神经递质调制、遗忘曲线衰减、'睡眠'巩固周期（Huginn/Muninn/Völva 三阶段），检索采用 BM25+语义嵌入+扩散激活的混合方式。支持 10 种 LLM 后端（Ollama、GGUF/llama.cpp、vLLM、OpenAI、Anthropic 等），可导入 SillyTavern/Character.ai 角色卡与聊天记录；支持图像与语音输入、多角色群聊，另提供可选的 Agent 模式（21 个工具、MCP）。Windows 提供免安装便携包（内置 Python），macOS/Linux 需看安装章节；README 列出基准数据（LongMemEval Recall@5 93.9%）并声明较弱类别见 BENCHMARKS.md。
+在本地 PC 运行的免费 AI 陪伴与角色平台：角色对用户建立跨会话的持久记忆，记忆带情绪权重、按遗忘曲线衰减、并在"睡眠"周期中合并/剪枝/生成跨主题洞察。支持图像分享与语音消息输入、TTS 与语音转文字、群聊、记忆图谱可视化与记忆浏览器。提供 11 种 LLM 后端接入，角色卡可从 SillyTavern/Chub/TavernAI/Character.ai 导入。Windows 提供免安装便携包，macOS/Linux 需另行安装。另有可选的 Agent 工具（21 个工具、MCP、自主任务模式），默认关闭。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 持久记忆：情绪权重、遗忘曲线衰减、召回增强稳定度、闪光灯记忆不衰减
-- '睡眠'巩固周期：合并近重复、剪枝、跨主题梦境式综合
-- 10 种 LLM 后端（Ollama/GGUF/llama.cpp/vLLM/OpenAI/Anthropic/OpenRouter 等）
-- 导入 SillyTavern / Chub / TavernAI 角色卡及 Character.ai 角色+聊天记录
-- 语音（Gemma 4 直接听音、Whisper 转写）与图像视觉输入
+- 跨会话持久记忆：情绪标记、重要性评分、遗忘曲线衰减与睡眠巩固周期
+- 混合记忆检索：BM25、情绪感知嵌入、扩散激活与情绪一致性召回
+- 11 种 LLM 后端：Ollama、本地 GGUF、Transformers、OpenAI、Anthropic、Google、OpenRouter、vLLM 等
+- 导入 SillyTavern/Chub/TavernAI 角色卡及 Character.ai 角色与聊天历史
 
 ## 适用场景
 
-- 在本地与有长期记忆的 AI 角色持续对话，不依赖云端
-- 把 SillyTavern 或 Character.ai 的角色和聊天历史迁移过来
-- 通过记忆浏览器与 8 种可视化查看、编辑角色记忆
-- 切换到 Agent/Assistant 预设使用 21 个可选工具与 MCP 做助手任务
+- 在本电脑上运行一个能长期记住我的 AI 角色陪伴
+- 把 SillyTavern 或 Character.ai 的角色迁移到本地并保留记忆
+- 无独显的笔记本上通过入门模型本地运行 AI 陪伴
+- 浏览和编辑角色的记忆图谱与个体记忆条目
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Mimir's Memory Hub is a free AI companion and character platform that runs on your own PC — **even a laptop with no
-> L98: |🖥️ **10 LLM backends**|Ollama, Local GGUF, Transformers/SafeTensors (GPU), OpenAI, Anthropic, Google, OpenRouter, 
+> L98: |🖥️ **11 LLM backends**|Ollama, Local GGUF, Transformers/SafeTensors (GPU), OpenAI, Anthropic, Google, OpenRouter, 
+> L99: |🎤 **Voice**|Voice messages the model actually hears (Gemma 4), text-to-speech (Edge TTS, Piper, Kokoro) and Whispe
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4ba32245eeec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `22714a1b2927` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 组织维护 · 中文 README
 
-**DeepSeek Harness (dsh) 插件与工具的社区精选目录**
+**面向 DeepSeek Harness（dsh）用户的插件、工具与技能策展目录**
 
-社区维护的 DeepSeek Harness（dsh）生态资源清单，声明为独立目录而非官方产品。按插件市场、视觉、网页与浏览器、记忆、Web UI 与桌面宠物等类别分表收录项目，每条含仓库、描述与 star 数；提供 catalog.json 与 llms.txt 供结构化读取，并维护可搜索的双语目录网站。收录条目的安装通过各自仓库的 dsh plugin 命令完成，目录本身注明官方处于 Developer Preview、API 与插件契约可能变化。
+由社区维护的双语精选清单，收录为 DeepSeek Harness (dsh) 构建的插件、工具、技能与学习资源，按市场发现、视觉、Web/浏览器、记忆、Web UI/皮肤/桌面宠物等类别以表格组织，附星标数与项目描述。目录本身为独立项目，非 DeepSeek 官方产品；提供可搜索的插件目录网站以及 catalog.json 与 llms.txt 供结构化访问。收录的插件通过 dsh plugin 命令安装，部分项目带各自的 setup 脚本。官方仓处于 Developer Preview，README 提示兼容性变更可能发生。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按视觉、记忆、浏览器、Web UI 等类别组织的插件清单，条目含 star 数与安装命令
-- 提供 catalog.json 与 llms.txt 结构化访问接口
-- 双语（English | 中文）可搜索目录网站
-- 声明独立社区维护，非 DeepSeek 官方产品
+- 按类别组织的 dsh 插件精选清单，双语呈现，附目录网站与 catalog.json / llms.txt 结构化入口
+- 覆盖插件市场、视觉、Web/浏览器、记忆、Web UI 等多个类别
+- 收录项目多提供 dsh plugin 一键安装命令
+- 声明为社区独立维护的非官方目录
 
 ## 适用场景
 
-- 为 dsh 查找特定类别（视觉/记忆/浏览器）的插件
-- 按 star 数与描述比较 dsh 插件候选
-- 浏览 dsh 生态的插件发布与收录情况
+- 为 dsh agent 环境查找和挑选插件
+- 对比同类插件的功能描述与社区热度后再进入原仓库安装
+- 浏览视觉、记忆、浏览器操作等类别的生态现状
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: A curated collection of the best plugins, tools, skills, and resources built for DeepSeek Harness (`dsh`) — the open
 > L28: This is an independent, community-maintained directory, not an official DeepSeek product. Start with the searchable
-> L41: ## 📦 Plugins (The Core)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `6a8bfc4d838e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6fb6b6c33746` · [字段定义](../../DATASET.md)*

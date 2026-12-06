@@ -2,9 +2,9 @@
 
 ⭐ 44 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/barbarabax/sonora-studio) · [官网](https://barichord.com) · 个人维护
 
-**本地优先的 ACE-Step 1.5 AI 音乐创作工作台**
+**面向音乐创作者的本地优先 AI 音乐工作室界面**
 
-围绕 ComfyUI 与 ACE-Step 1.5 构建的音乐创作界面：提供提示词与歌词工作室、歌曲库、编辑与分轨工具、音频分析与母带工作区、可选 RunPod LoRA 训练器。本体不运行模型，需自备 ComfyUI（本机 GPU）或租用 RunPod/Vast.ai 实例执行生成；可自动检查并下载约 19.9 GB 模型文件（校验 SHA-256）。可选接入 OpenAI API 以解锁提示词润色、写词、母带建议等功能，无 key 仍可生成音乐。以 Node.js 应用形式本地运行。
+本地优先的音乐创作工作台，通过 ComfyUI 调用 ACE-Step 1.5，或在 RunPod/Vast.ai 租用机器上运行，另支持 YuE2（先写旋律与和弦再演唱，可经量化的 yue2.cpp 在本地 GPU 运行）。包含提示词与歌词创作器、歌曲库、Remix/编辑、stem 分离混音、分析与母带工作区，以及可选的 RunPod LoRA 训练器。自身是控制台而非一键安装器：需用户自行安装 ComfyUI、Node.js 22+、FFmpeg 与 NVIDIA 驱动；AI 辅助功能需自备 DeepSeek 或 OpenAI API key。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提示词/歌词工作室、歌曲库、编辑、分轨与母带工具
-- 自动检查并下载 ACE-Step 1.5 模型文件（SHA-256 校验、断点续传）
-- 三种生成后端：本机 ComfyUI / RunPod Serverless / Vast.ai SSH 隧道
-- API 密钥 AES-256-GCM 本地加密，仅监听 loopback
+- 支持 ACE-Step 1.5 与 YuE2 两条生成本地路径
+- YuE2 先生成可编辑的旋律与和弦计划，再演唱；支持参考音频与 MIDI 导入
+- 歌曲库/收藏/工作区数据保存在本地 data/ 目录
+- Setup check 检测 Node.js、FFmpeg、ComfyUI、模型缺失项
 
 ## 适用场景
 
-- 用自然语言风格提示与歌词生成歌曲
-- 在本地 GPU 上管理并生成 AI 音乐，避免云端上传
-- 无本地 GPU 时通过 RunPod/Vast.ai 租用算力生成
+- 在本地 GPU 上用 ACE-Step 1.5 生成歌曲
+- 用 YuE2 自定义和弦、调性与曲式后再演唱
+- 对生成的音频做 stem 分离、混音与母带处理
+- 无合适 GPU 时租用 RunPod/Vast.ai 运行模型
 
 ## 场景标签
 
- · 领域:AI 音乐创作工具
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: Sonora Studio is a local-first music creation workspace built around ComfyUI and ACE-Step 1.5. It includes a music p
-> L19: Sonora Studio is the control room, not a one-click installer. It needs a separate machine that actually runs the AC
+> L3: Sonora Studio is a local-first music creation workspace. It makes songs with **ACE-Step 1.5** (through ComfyUI on yo
+> L7: - **Create music**: new songs with ACE-Step or YuE2, plus Remix and Edit for songs you already made.
+> L34: Sonora Studio is the control room, not a one-click installer. It needs a separate machine that actually runs the AC
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `f9f7134c03f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `750790ddbf38` · [字段定义](../../DATASET.md)*

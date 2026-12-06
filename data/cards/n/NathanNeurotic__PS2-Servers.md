@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · AFL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/NathanNeurotic/PS2-Servers) · [官网](https://nathanneurotic.github.io/PS2-Servers/) · 个人维护
 
-**为 PS2 家庭brew提供局域网游戏/文件服务器的桌面工具**
+**为 PS2 网络自制软件运行游戏与文件服务器**
 
-为支持网络加载的 PS2 家庭brew程序运行游戏与文件服务器，提供 UDPFS、SMBv1、SMBv2/3、HTTP、NFS、UDPBD 等协议模式，配套 RetroAchievements 控制台模式与 SQLite 游戏库编目（扫描镜像、读取盘 ID、转换封面 PNG）。发行形态包括 Windows/Linux/macOS 桌面包、Android APK、面向路由器/NAS 的 Go 版 Edge 以及终端 Core 版。默认端口与加载器配置均需用户自行核对，游戏元数据目录不包含游戏文件本体。
+为支持网络的 PlayStation 2 自制软件（OPL、RiptOPL、NHDDL/Neutrino 等）运行游戏与文件服务器，提供 UDPFS、SMBv1/v2/v3、HTTP、NFS 4.0、UDPBD 等协议模式。发行形态包括 Tkinter 图形界面的 Desktop、终端运行的 Core、面向路由器/NAS/树莓派的无头 Edge（Go 编写）以及 Android 原生应用。Desktop 附带 SQLite 游戏库、ISO/CSO/ZSO/CHD 索引与封面转换功能；README 中未描述任何 AI 功能，主题标签中的 ai/llm 与正文内容不符。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 支持 UDPFS/SMBv1/SMBv2/3/HTTP/NFS/UDPBD 多协议服务器模式
-- 提供 Desktop（Tkinter GUI）、Core（终端）、Edge（Go，路由器/NAS）与 Android 四种运行形态
-- SQLite 游戏库：镜像扫描、盘 ID 读取、封面转 8-bit PNG、JSON 元数据导入导出
-- 内置更新检查并校验 SHA-256 后安装
+- 支持 UDPFS、SMBv1/v2/v3、HTTP、NFSv4、UDPBD 七种服务器模式
+- Desktop/Core/Edge/Android 四种发行形态，覆盖 Windows/Linux/macOS/Android 及无头设备
+- 提供 Docker 镜像（Core 与 Edge，amd64/arm64）
+- Desktop 含 SQLite 游戏库、光盘 ID 检查与 8-bit PNG 封面转换
 
 ## 适用场景
 
-- 在局域网内为 OPL/RiptOPL 等 PS2 加载器提供游戏文件服务
-- 在路由器、NAS 或树莓派上以 Edge 版无头运行服务器
-- 用 Android 手机通过 USB 网络共享让 PS2 联网
-- 批量整理 PS2 镜像的标题、盘 ID 与封面图
+- 在局域网内为 PS2 的 OPL/RiptOPL 提供游戏文件服务
+- 在路由器、NAS 或树莓派等无头设备上运行 PS2 服务器
+- 在 Android 手机上通过热点/USB 网络共享为 PS2 供游戏或联网
 
 ## 场景标签
 
- · 领域:游戏/网络服务工具
+ · 领域:游戏/网络工具
 
 ## 证据(README 行号)
 
-> L13: PS2 Servers runs game and file servers for network-capable PlayStation 2
-> L14: homebrew. **Desktop** provides a Tkinter launcher; **Core** runs the same Python
-> L15: servers from a terminal; **Edge** is a separate Go server for routers, NAS,
+> L16: PS2 Servers runs game and file servers for network-capable PlayStation 2
+> L17: homebrew. **Desktop** provides a Tkinter launcher; **Core** runs the same Python
+> L18: servers from a terminal; **Edge** is a separate Go server for routers, NAS,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `bddb1965542a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `456408dd6733` · [字段定义](../../DATASET.md)*

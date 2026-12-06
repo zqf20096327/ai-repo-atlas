@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
 
-**供开发者用编码 agent 构建并优化定制 LLM 推理引擎的工具包**
+**给编码 agent 构建与优化定制 LLM 推理引擎的工具包**
 
-crit 为编码 agent 提供构建推理引擎所需的运行时基础、可复用优化策略、可调优 GPU kernel 与物理基准评测：核心提供请求调度、内存、采样、模型文件读取等引擎基础能力；推理策略以插件形式沉淀为条目，kernel 以模板形式在用户机器上按 GPU 和模型调优；crit-eval 测量硬件极限并对比引擎表现。使用方式是向编码 agent（如 Claude Code、Codex）给出提示词，由 agent 组装候选引擎并逐轮评测选择。README 未提供直接安装命令，入口为文档站与 Hugging Face 页面。
+crit 为编码 agent 提供构建和优化推理引擎所需的运行时基础、推理技术与内核资源：Core 提供请求调度、内存、采样、模型文件读取等原生 SDK 基础组件；Techniques 将既有推理引擎的加速策略整理为带测试与消融开关的插件；kernels 以模板形式在本机针对用户 GPU 与模型调优；crit-eval 基于硬件物理上限做速度与质量评估。工作流中每个候选引擎按哈希记录、逐步测量。面向需要定制推理引擎的开发者。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ crit 为编码 agent 提供构建推理引擎所需的运行时基础、可复�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 将成熟推理引擎的加速策略蒸馏为带测试的可复用插件条目
-- 自带 GPU kernel 模板，在用户机器上按模型 shape 调优并对照 FP64 参考校验
-- 物理极限评测：测量 GPU 带宽与矩阵乘速率给出引擎剩余性能空间
-- 每个候选引擎经质量冒烟检查与消融实验，步骤经 CLI 记录并按 hash 冻结源码
+- Core 提供请求调度、内存、采样、分词、结构化输出等引擎基础组件的原生 SDK
+- 推理加速策略整理为带测试与消融开关的插件，可逐项测量收益
+- GPU 内核以模板形式在本机针对模型 shapes 调优并对照 FP64 参考校验
+- crit-eval 测量硬件带宽与矩阵乘上限，做基于物理限制的引擎评估
 
 ## 适用场景
 
-- 为特定 GPU 和目标 LLM 构建一个定制推理引擎
-- 在已有自研推理引擎上定位瓶颈并叠加优化策略
-- 用统一基准对比多个自研推理引擎的速度与质量
+- 让编码 agent 为指定 GPU 与模型构建一个定制推理引擎
+- 优化自己已有的推理引擎性能
+- 对多个自研推理引擎做可比的速度与质量测量
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ crit 为编码 agent 提供构建推理引擎所需的运行时基础、可复�
 
 > L4: ### Agentic toolkit for building and optimizing high-performance inference engines tailored to your GPU and desired 
 > L14: **Your coding agent builds the engine; `crit` gives it the runtime, the techniques, the kernels and the measurement
-> L79: **Inference is the engine itself: a core every engine runs on, and a curated collection of high-performance
+> L216: `crit-eval` is a speed and quality measurement tool to compare inference engines honestly.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `44c9267058df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e63eb93d453a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 52 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/jdaln/dgx-spark-inference-stack) · 个人维护
 
-**DGX Spark 单机 LLM 推理栈：按需启动模型并提供 API**
+**DGX Spark 单机 LLM 推理栈：按需启停模型并提供 OpenAI 兼容 API**
 
-面向单台 NVIDIA DGX Spark（GB10，128GB 内存）的本地 LLM 服务栈：nginx 网关暴露 OpenAI 兼容 API，请求校验 API key 后由 waker 服务按需启动对应模型容器，模型独占 GPU、闲置 20 分钟后停止，可另驻留一个小型工具模型处理会话标题等轻任务。GPU 被占用时返回 429 并附带释放时间。含 11 个模型的目录、下载权重脚本、测试与基准脚本及安全加固文档。项目自述为业余项目，仅支持单机，双机未测试。
+面向单台 NVIDIA DGX Spark（GB10）的本地 LLM 推理编排栈：nginx 网关统一接收请求，验证 API key 后由 waker 服务按需启动对应模型容器，模型独占 GPU、闲置 20 分钟后自动停止，可保留一个小型工具模型常驻处理会话标题等轻任务；GPU 被占用时返回 HTTP 429 并附带释放时间。内置 13 个模型目录，提供权重下载、镜像构建、测试与压测脚本。依赖 Docker Compose、NVIDIA Container Toolkit 及 NGC 账号获取基础镜像。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- OpenAI 兼容 API 网关，API key 校验与请求规范化
-- 模型按需启动，闲置 20 分钟自动停止，GPU 独占
-- 被占用时返回 HTTP 429 并附带占用模型与释放时间
-- 支持 chat、streaming 与 tool calls 的测试脚本
+- OpenAI 兼容 API 网关（127.0.0.1:8009），按需启动模型、闲置 20 分钟自动停止
+- GPU 独占调度：占用时返回 HTTP 429 及模型释放时间
+- 13 个模型目录，四个本地构建的 vLLM 运行时镜像
+- 提供 chat/stream/tool call 测试脚本与 ComfyUI 共享 GPU 共存文档
 
 ## 适用场景
 
-- 在桌面 DGX Spark 上给局域网内应用提供 LLM 服务
-- 多个模型按需切换、控制显存占用
-- 通过 SSH 端口转发从远程机器访问本地推理网关
+- 在桌面 DGX Spark 上通过统一 API 端点服务多个本地 LLM
+- 按需加载模型以节省显存与内存
+- 通过 SSH 端口转发安全地从局域网其他机器访问本地模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: Serves LLMs from one NVIDIA DGX Spark over an OpenAI-compatible API. A model starts on the
-> L10: This is a hobby project for a single DGX Spark. Two-node setups are untested.
 > L14: An nginx gateway on port `8009` takes every request. A request validator checks the API
+> L22: - NVIDIA DGX Spark (GB10). Tested on DGX OS 7 (Ubuntu 24.04).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c59baf0d9cce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `337a539efe5b` · [字段定义](../../DATASET.md)*

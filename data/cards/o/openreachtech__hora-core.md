@@ -2,9 +2,9 @@
 
 ⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
 
-**向 Claude Code 等 agent 工具投放技能与子代理定义的 npm 载具包**
+**向仓库分发 Claude Code 技能与 agent 定义的工具包**
 
-Hora Kit 的核心模块容器：携带 agents 与 skills 定义（kit/ 目录），通过唯一可执行命令 hora-core install 将其复制到仓库的 .claude/ 目录，供 Claude Code 等 agent 工具读取并以斜杠命令调用。通常经 GitHub 模板项目引入，也可手动 npm 安装并配置 postinstall；install 可重复执行，按 .hora/equip-core.json 记录清除旧安装；拒绝符号链接路径。包内无可导入代码，npm 发布的是 dist/ 构建产物。
+Hora Kit 的核心模块包，承载 skills 与 agents 两种定义文件，通过可执行命令把它们放置到目标仓库的 `.claude/` 目录（agents/ 与 skills/），使技能以 `/hora` 等斜杠命令方式被 Claude Code 调用。新项目不从本包手动安装，而是从 `hora-boilerplate` 等 GitHub 模板起步；本包主要面向手动装备到既有仓库的场景。支持 postinstall 钩子或 `npx --no` 一次性放置，提供 install/list/uninstall/help 四个命令，要求 Node.js 20+，拒绝符号链接路径，Apache 2.0 许可，由 Open Reach Tech Inc. 维护。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Hora Kit 的核心模块容器：携带 agents 与 skills 定义（kit/ 目录�
 
 ## 能力要点
 
-- 单一可执行命令将 kit/ 载荷安装到 .claude/（install/list/uninstall/help）
-- 安装可重复：按 equip-core.json 清除上次安装并替换为新版
-- 支持 --dir 指定非 .claude 目标目录
-- 符号链接路径一律拒绝写入并失败退出
+- 将 kit/ 目录中的 agents 与 skills 定义复制进仓库 .claude/ 目录
+- install/list/uninstall/help 四个命令，可重复安装并清除上一次残留
+- 通过 postinstall 钩子使 npm install 即完成装备
+- 检测到符号链接时不写入不删除，返回失败退出码
 
 ## 适用场景
 
-- 为基于 Claude Code 的仓库装备 Hora 技能库与子代理定义
-- 通过 GitHub 模板起步的 web/移动项目随 npm install 自动装备 kit
-- 升级时清理被改名或移除的旧技能
+- 为基于 Claude Code 的仓库装备 Hora 技能
+- 从非模板来源的仓库手动接入 Hora 方法
+- 在共享 .claude/ 目录场景下用 --dir 安装
 
 ## 场景标签
 
- · 领域:AI agent 工具链/开发者工具
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Hora builds an application from its spec, one feature at a time, through an AI agent tool.
+> L7: This package is the container that carries its core — the skills and agents that tool reads — to the repositories th
 > L19: `kit/` is named after what it holds rather than after any one tool, so the same payload can be delivered to whichev
+> L59: The kit lands in your repository's `.claude/`, the directory an agent tool reads from — `dist/agents/` at `.claude/
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d0d701425bc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `21b9be4831b4` · [字段定义](../../DATASET.md)*

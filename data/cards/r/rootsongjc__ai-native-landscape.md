@@ -2,9 +2,9 @@
 
 ⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rootsongjc/ai-native-landscape) · [官网](https://landscape.jimmysong.io) · 个人维护 · 中文 README
 
-**手工策展的开源 AI Native 项目清单站（600+ 项目）**
+**为开发者提供开源 AI 原生项目的人工策展目录**
 
-以 Astro 构建的双语（中/英）项目目录网站：以双语 Markdown + YAML frontmatter 收录 agents、MCP 服务器、RAG 框架、AI 运行时等开源项目，按类别组织，含项目详情页与分类页；评分（activity/community/quality/sustainability→health 五维）在运行时从外部 API 拉取并客户端缓存。提供 JSON/CSV 导出、JSON Schema 校验脚本，部署到 Cloudflare Pages；另提供面向 6 种 AI 编码工具的自然语言搜索技能包（npx 安装），以及仅限仓库内使用的批量维护技能。社区通过 GitHub Issues 提交项目。
+一个由人工维护并打分的开源 AI Native 项目目录：收录 agents、MCP servers、RAG 框架、AI 运行时与基础设施等项目，提供网格/热力图浏览、按类别筛选、项目详情页（含评分与 GitHub 指标）、作者页与双语（中/英）描述。评分在运行时从外部 API 获取（健康度、活跃度、社区、质量、可持续性五维，0-100）。数据以双语 Markdown + YAML frontmatter 存储，支持 JSON/CSV 导出，通过 CI 工作流每日刷新指标并自动清理已删除/归档仓库。本地以 npm 构建，部署在 Cloudflare Pages；另提供可在 AI 编码工具中安装的自然语言检索 skill。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双语 Markdown + YAML frontmatter 数据模型，JSON Schema 校验
-- 五维评分体系（健康度为加权综合），运行时从外部 API 获取
-- JSON/CSV 数据导出与搜索索引构建脚本
-- npx 安装的自然语言搜索技能，支持 6 种 AI 编码工具
+- 600+ 开源 AI 项目的人工策展与五维评分体系
+- 双语（中/英）项目数据与 JSON/CSV 导出
+- 每日 CI 工作流刷新 GitHub 指标并自动发起删除/改名 PR
+- 提供 landscape-search skill 供 6 种 AI 编码工具内自然语言检索
 
 ## 适用场景
 
-- 浏览和筛选开源 AI Native 项目（agent、RAG、运行时等）
-- 通过 AI 编码助手用自然语言查询 600+ 项目
-- 作为开源 AI 生态选型参考，查看项目健康度评分
+- 查找和筛选特定类别的开源 AI 工具与基础设施项目
+- 按健康度/活跃度等维度了解项目的维护状态
+- 在 AI 编码工具中用自然语言查询合适的开源 AI 框架
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: > A curated, scored directory of open-source AI Native projects — agents, MCP servers, RAG frameworks, AI runtimes, 
-> L89: Search 600+ curated open-source AI projects by natural language, directly inside your AI coding tool.
+> L16: - **Scoring system** — 5-dimension evaluation (activity, community, quality, sustainability → health)
+> L36: │   ├── projects/          # Bilingual markdown files (.en.md, .zh.md)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ae1904e9f1b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e75d26c03063` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/hawkinslabdev/mealie-planner) · 组织维护
 
-**自托管的 Mealie 周餐计划应用，支持 Home Assistant**
+**为 Mealie 用户提供自托管周视图膳食计划应用**
 
-基于 Mealie 的自托管周视图餐计划器：浏览 Mealie 食谱库，将食谱拖放到周网格安排每日餐食，提供随机推荐（sparkle）、多用户共享访问与多语言界面。quick-add 功能可从视频、网页或图片导入食谱。以 Home Assistant 应用（add-on）形式安装，也可通过 Docker Compose 运行，启动后需配置 Mealie 实例地址与 API key。项目采用 AGPL 3.0 许可，声明与 Mealie 无隶属关系。
+面向 Mealie 用户的开源自托管膳食计划器：浏览食谱库、将餐食拖拽到周视图网格、共享访问权限，支持多语言界面。包含 sparkle 功能随机推荐菜品，quick-add 功能可从视频、网页或图片导入食谱。通过 Home Assistant 附加应用或 Docker Compose 安装，启动后需配置 Mealie 实例地址与 API key；采用 AGPL 3.0 许可，与 Mealie 项目无隶属关系。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 周网格拖拽式餐计划管理，浏览并选用 Mealie 食谱库
-- sparkle 功能随机推荐菜品
+- 周视图网格拖拽安排每周膳食
 - quick-add 从视频、网页或图片导入食谱
-- 提供 Home Assistant add-on 与 Docker Compose 两种安装方式
+- sparkle 功能随机推荐菜品
+- 支持 Home Assistant 附加应用与 Docker Compose 两种安装方式
 
 ## 适用场景
 
-- 配合自托管 Mealie 安排每周餐食
-- 家庭多用户共享查看周餐计划
-- 从视频、网页或图片快速导入新食谱
+- 管理家庭每周膳食计划并共享给家人访问
+- 从视频或网页快速导入已有食谱
+- 在 Home Assistant 生态中统一管理厨房应用
 
 ## 场景标签
 
- · 领域:家庭自动化/生活工具
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: Mealie Planner is a self-hosted week-view meal planner for Mealie. Browse your recipe library, drag meals onto your 
-> L44: This project is licensed under the **AGPL 3.0** license. See LICENSE for details. This project is not affiliated wi
+> L19: Open your Home Assistant instance and show the add app repository dialog with a specific repository URL pre-filled.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `de6b3aa5512b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a46d95d4494e` · [字段定义](../../DATASET.md)*

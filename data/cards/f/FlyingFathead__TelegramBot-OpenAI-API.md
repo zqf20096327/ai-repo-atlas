@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · 推送 2026-11-04 · [GitHub](https://github.com/FlyingFathead/TelegramBot-OpenAI-API) · [官网](https://github.com/FlyingFathead/TelegramBot-OpenAI-API) · 个人维护
 
-**接入 OpenAI/Perplexity API 的多功能 Telegram 聊天机器人**
+**接 OpenAI/Perplexity 的多功能 Python Telegram 机器人**
 
-基于 Python 的 Telegram 机器人，接入 OpenAI API 与 Perplexity API 提供对话，附带语音转写（gpt-4o-transcribe/whisper-1）、实时天气与地理查询、导航、定时提醒、股价与 RSS 新闻获取、DuckDuckGo/网页浏览的函数调用、计算器、Elasticsearch RAG（自建文档问答）、每日 token 用量追踪与限额、premium/fallback 模型自动切换。面向自行部署的个人/社区用户：需自备 Telegram Bot token 与 OpenAI 项目 key，支持 pip 源码运行或 Docker 部署；语音转写需额外安装 ffmpeg，DuckDuckGo 搜索需 lynx。
+基于 Python 的 Telegram 机器人，通过 OpenAI API 与 Perplexity API 提供对话与语音转写（可配置 Whisper/gpt-4o-transcribe 等 STT 模型）。附带天气与地理信息（OpenWeatherMap/WeatherAPI/NWS/MapTiler/Openrouteservice）、定时提醒、token 用量统计与限流、每日额度超限后自动在高级与轻量模型间切换、Elasticsearch RAG 与 RSS 触发的搜索、DuckDuckGo 网页检索与页面抓取、计算器函数调用。需 Telegram bot token 与 OpenAI 项目密钥，支持 Linux 直装或 Docker 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- OpenAI 与 Perplexity 双模型接入，含语音转写（多 STT 模型可配）
-- Elasticsearch RAG：用自有文档增强回答并生成 Q&A 对
-- 每日 token 用量追踪、限额与 premium/fallback 模型自动切换
-- 天气/导航/股价/RSS/DuckDuckGo/网页浏览等函数调用模块
+- Telegram 语音消息经 OpenAI speech-to-text 转写，STT 模型可配置
+- Perplexity API 模型与 OpenAI 模型并用
+- 内置 Elasticsearch RAG 步骤与 Q&A 对生成
+- 每日 token 用量追踪、限流与高级/轻量模型自动切换
 
 ## 适用场景
 
-- 在 Telegram 群组或私聊中部署一个接入 GPT 与 Perplexity 的问答机器人
-- 用自己的文档建立 RAG 知识库供机器人检索
-- 控制 API 成本：限额、用量追踪与自动降级到 mini 模型
+- 在 Telegram 群组/私聊中提供 AI 对话与语音转写
+- 接入自有文档做 RAG 问答与知识补充
+- 通过 bot 查询天气、地图导航与股价
+- 需要按用户限额控制 API 成本的部署
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `语音识别` · 领域:对话与助手
+`聊天机器人` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: - **A simple-to-use, quick-to-deploy Python-based Telegram bot for OpenAI API & Perplexity API**
 > L8: - **🎙 Transcribed Telegram voice messages via OpenAI speech-to-text models (Whisper and others)**
-> L17: - **🔍 Perplexity API models alongside OpenAI models**
+> L16: - **📊 Daily token usage tracking & rate limiting for API usage / cost management**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `b90957c1fea0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b9789a97d89b` · [字段定义](../../DATASET.md)*

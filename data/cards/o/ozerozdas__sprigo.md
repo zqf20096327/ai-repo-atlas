@@ -2,9 +2,9 @@
 
 ⭐ 51 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ozerozdas/sprigo) · [官网](https://mehmetozer.dev/sprigo) · 个人维护
 
-**本地运行的桌面语言学习应用，AI 生成课程与对话练习**
+**本地运行的桌面语言学习应用，AI 导师生成课程与对话练习**
 
-面向语言学习者的免费开源桌面应用（Duolingo 替代），课程覆盖英/西/法/德/土/匈语 A1→C2。课程、故事与实时对话练习由本地模型（Ollama 或 LM Studio）生成，也可用 OpenAI/Anthropic/Gemini/OpenRouter API key。语音识别内置 whisper.cpp，可选 Piper/Kokoro 本地语音合成；进度存于本地 SQLite，数据不出本机。提供 macOS（Homebrew/安装包）、Windows 安装包与 .deb/.rpm 包。
+开源（MIT）的桌面语言学习应用，覆盖英语、西班牙语、法语、德语、土耳其语等语言的 A1–C2 课程，内容（练习、故事、对话）由本机运行的本地模型生成，支持 Ollama 或 LM Studio 作为模型服务端，语音部分使用 whisper.cpp 本地语音识别与 Piper/Kokoro 本地语音合成。数据存于本地 SQLite，无需账号与订阅；也可在设置中改用 OpenAI/Anthropic/Gemini/OpenRouter 云端 API。提供 macOS（Homebrew/脚本）、Windows 安装包及 .deb/.rpm。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 6 门语言课程，A1→C2 结构化路径，课程内容由本地 LLM 生成
-- 视频通话式实时对话课，含字幕、口语评估与即时纠错
-- 内置 whisper.cpp 语音识别，Piper/Kokoro 本地语音合成
-- 本地 SQLite 存储、系统钥匙串保存 API key、支持多用户配置
+- 课程、故事与对话练习由本机本地模型生成，数据不离开设备
+- 视频通话式 AI 导师对话，带实时字幕，可随时打断
+- whisper.cpp 本地语音识别与 Piper/Kokoro 本地语音
+- A1–C2 课程、游戏化（连续打卡/XP/任务/商店）与本地 SQLite 存储
 
 ## 适用场景
 
-- 在本机离线学外语，不注册账号不上传数据
-- 与 AI 导师实时对话练习口语并获得纠正
-- 通过手机浏览器经 Tailscale 远程使用桌面上的实例
+- 在本机离线练习外语口语与听力对话
+- 按 A1–C2 路径系统学习多门语言
+- 不想注册账号或订阅付费的语言学习
+- 通过 Tailscale 在手机上使用学习内容
 
 ## 场景标签
 
-`教程课程` `语音 Agent` · 领域:对话与助手
+ · 领域:教育/语言学习
 
 ## 证据(README 行号)
 
 > L5:  A free, open-source Duolingo alternative that runs on your own computer. Lessons, stories and live conversation pra
-> L37: - **Live lesson:** a video-call style lesson with one of six animated tutors who talks with you, with live captions
+> L24: - **Live lessons** with an animated AI tutor: a video-call style conversation with live captions, and you can inter
+> L62: - **Cloud:** you can also use OpenAI, Anthropic, Gemini or OpenRouter with your own API key. Pick one in **Settings
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1515ce315177` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a00b3b5da39f` · [字段定义](../../DATASET.md)*

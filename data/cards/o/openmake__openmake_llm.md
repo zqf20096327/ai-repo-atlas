@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
-**自托管 AI 工作台：协调多模型、agent 与 MCP 工具执行任务**
+**自托管 AI 工作区：编排本地模型、Agent 与工具执行任务**
 
-OpenMake 是一个自托管的 AI 工作区与 agent 运行时：Planner 将用户请求拆分为搜索、推理、图像生成等任务，路由到按角色/能力分配的模型，经 LiteLLM 网关访问 vLLM、Ollama 或任意 OpenAI 兼容端点，并支持 BYOK（AES-256-GCM 加密密钥）。agent 任务在 Docker 沙箱中执行代码与浏览，带审批策略与检查点持久化；提供 Deep Research 引用报告、23 个内置工具、MCP 目录、导出 PDF/DOCX，以及 OpenAI 兼容 API 与 Discord bot。单机架构：应用跑在 PM2，PostgreSQL/Redis/沙箱跑在 Docker。
+OpenMake 是一个自托管的 AI 工作区与 agent 运行时，通过 Planner 将用户请求拆分为检索、推理、图像生成等子任务并路由到按角色/能力分配的模型，最终由聊天模型综合结果作答。模型后端由 LiteLLM 网关统一，支持 vLLM、Ollama 或任意 OpenAI 兼容端点及 BYOK。Agent 具备多轮工具调用、审批门控、Docker 沙箱代码执行与检查点恢复。安装脚本部署全栈（PostgreSQL、Redis、SearXNG、沙箱镜像），单主机架构，应用运行在 PM2 下，依赖 Node.js 26 与 Docker。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ OpenMake 是一个自托管的 AI 工作区与 agent 运行时：Planner 将用�
 
 ## 能力要点
 
-- Planner 将单请求拆分为多模型任务并汇总答案
-- 模型按角色（agent/judge/planner 等）与能力（视觉/语音/图像）分配
-- agent 沙箱执行代码，带审批策略与可恢复任务状态
-- MCP 目录、Claude Code 式插件适配与 Deep Research 引用报告
+- Planner 将一个请求拆分为多模型并行子任务，按模型角色（agent/judge/planner 等）与能力分配模型
+- Agent 运行时：多轮工具调用、审批策略、Docker 沙箱执行、子 Agent 并行、检查点与重启恢复
+- Deep Research 并行检索多来源并生成带引用的 PDF/DOCX 报告；23 个内置工具与 MCP 服务器目录
+- 提供 OpenAI 兼容 API、Discord bot、OpenMake Code 桌面/CLI 本地执行
 
 ## 适用场景
 
-- 在自有基础设施上用本地开源模型搭建多模型工作台
-- 给 agent 下达多步目标，自动浏览、写代码并产出文件
-- 跨多个搜索源生成带引用的深度研究报告
-- 通过 OpenAI 兼容 API 或 Discord bot 接入自托管模型服务
+- 在自有服务器上用本地模型搭建多人 AI 工作区
+- 让 Agent 在沙箱中执行代码、浏览网页并交付 Excel/PDF 成果
+- 跨多个搜索源做深度研究并导出带引用的报告
+- 为不同能力（视觉/语音/图像/代码）分别指定模型并统一编排
 
 ## 场景标签
 
-`模型网关` `AI 助手` · 领域:Agent 开发
+`模型网关` `多智能体` `AI 助手` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Open-source AI workspace and agent runtime for local, open-weight, and OpenAI-compatible models.
 > L42: Most self-hosted AI interfaces help you **talk to a model**. OpenMake is designed to **coordinate models, tools, an
-> L50: |**OpenMake**|**Orchestrate models, agents, and tools for general AI work**|
+> L180: |LLM|vLLM, LiteLLM gateway, `openai` SDK|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `345b854e204c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `bfd9d0a0448d` · [字段定义](../../DATASET.md)*

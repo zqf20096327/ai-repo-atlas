@@ -2,9 +2,9 @@
 
 ⭐ 46 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
 
-**安卓离线研究助手：断网也能问答并给出本地出处**
+**离线可用的 Android 本地 AI 研究助手，答案带本地出处引用**
 
-开源 Android 原生应用（Kotlin + Jetpack Compose），内置 llama.cpp 通过 JNI 做本地推理，首次启动下载答案模型（Qwen3 4B 或 1.7B，按手机内存选择）、BGE Small 检索模型与 Wikipedia Vital Articles 知识包，此后在飞行模式下回答问题，引用内置维基条目、知识包与用户文档并可点开原文。无账号、无服务器、无 Google Play Services 依赖；提供 Boar Labs 实验插件系统（含 stable-diffusion.cpp 绘图）。需 Android 8+ 的 64 位 ARM 手机。
+一款原生 Android 应用：首次设置下载小型语言模型与用户选择的知识包后，可在无网络状态下回答问题。答案引用本地来源（内置维基百科条目、知识包、用户文档），点击引文可查看原文段落。推理通过 JNI 调用 llama.cpp，检索模型为 BGE Small，答案模型为 Qwen3 1.7B/4B（按手机内存自动选择）。无账号、无服务器、无 Google Play Services 依赖；实验性插件系统（Boar Labs）通过编译开关启用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地 llama.cpp 推理，断网状态下问答、搜索与来源查看
-- 回答附带本地引用，可点击查看原文段落
-- 按手机内存自动选择 Qwen3 4B（约 2.5GB）或 1.7B（约 1.1GB）
-- Boar Labs 插件系统与离线完整 APK 打包分支
+- 飞行模式下回答问题，答案引用本地来源并可点击查看原文
+- llama.cpp 经 JNI 本地推理，Qwen3 模型按手机内存自动选择
+- 可选完全离线 APK（模型与知识包内置，无需网络）
+- Boar Labs 插件系统，含 stable-diffusion.cpp 绘图插件
 
 ## 适用场景
 
-- 飞行模式或无网络环境下查阅资料并获得带出处的回答
-- 在无 Google Play Services 的手机（如 GrapheneOS）上使用本地 AI 助手
-- 在手机上检索自己的文档与内置维基知识包
+- 无网络环境下查阅带出处的资料问答
+- 在手机上基于个人文档做离线研究
+- 搜索并加载 Hugging Face 上的 GGUF 模型
 
 ## 场景标签
 
-`AI 助手` `图像生成` `推理引擎` · 领域:对话与助手
+`图像生成` `推理引擎` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L12:  An open-source research assistant that runs on your phone and shows where every answer came from.
-> L22: BOAR downloads a small language model and the knowledge you pick once, then answers
 > L27: It is a native Android app written in Kotlin with Jetpack Compose. Inference is
+> L28: llama.cpp, called through JNI. What we
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `df42d42ab675` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3ec80b018d7e` · [字段定义](../../DATASET.md)*

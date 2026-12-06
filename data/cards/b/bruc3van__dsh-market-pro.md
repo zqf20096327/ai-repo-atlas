@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的 AI 原生插件·技能·MCP 市场**
+**面向 DeepSeek Harness 用户的一站式插件/技能/MCP 市场与 AI 选型助手**
 
-作为 DeepSeek Harness（DSH）的第三方市场插件，聚合每日核实的社区插件目录（29,000+）、100 个精选 Agent 技能与 100 个精选 MCP 服务器，提供界面化的浏览、安装、启停、批量更新与卸载管理。安装后自动向会话注册内置技能 /market-pro 与三个工具，用户可在对话中自然语言选型插件/技能/MCP，安装与更新均经宿主原生审批；第三方元数据经防注入处理，密钥以凭据模板引用。可在设置中关闭 AI 助手以回归零常驻 Token。
+以 DSH 插件形式安装的市场管理插件：聚合每日核实的 30,000+ 社区插件目录、100 个精选 Agent 技能与 200 个精选 MCP，提供目录浏览、兼容性校验、安装/批量更新/卸载与连接诊断。内置 /market-pro 技能向会话注册三个工具，实现对话内自然语言选型、环境盘点去重与原生审批直装；写入操作需用户确认，检索只读并做防注入处理与零明文密钥凭据模板。安装走 DSH 插件页或对话内提示词，无独立运行入口。
 
 ## 筛选速览
 
@@ -13,34 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对话内 /market-pro 选型：跨插件/技能/MCP 联合检索与去重
-- 插件一键批量更新，绑定确认过的精确包名与版本并强制原生审批
-- 精选技能免 npx 直装，GitHub 失败自动回退 jsDelivr 镜像
-- 第三方元数据防注入（Unicode 剥离 + 边界隔离）与零明文密钥凭据模板
+- 对话内 /market-pro 选型：环境盘点、去重推荐与双向 DSH 版本兼容校验
+- 100 精选技能免 npx 直装（GitHub 主源 + jsDelivr 镜像回退），支持全局/项目级目录
+- 200 精选 MCP 托管安装与连接诊断，明文密钥自动转 ${credential:REF} 凭据模板
+- 批量更新/卸载、安装后只读 AI 安全审查与插件分享卡片
 
 ## 适用场景
 
-- 在 DSH 里对话式查找并安全安装插件、技能和 MCP
-- 批量检查并更新已安装的 DSH 插件版本
-- 粘贴 Claude/Cursor 风格 JSON 快速导入并托管 MCP 配置
-- 安装插件后让 AI 只读排查联网请求等潜在风险
+- 在 DSH 中一站式浏览、安装和批量更新插件
+- 用自然语言让 Agent 推荐并安全安装合适的 MCP 或技能
+- 团队内通过分享卡片复刻同款插件配置
 
 ## 场景标签
 
- · 领域:AI 生态/插件与 MCP 市场
+ · 领域:AI 生态/插件市场
 
 ## 证据(README 行号)
 
-> L14: > **DSH Market Pro** is an AI-native plugin, Agent Skills, and MCP marketplace for **DeepSeek Harness (DSH)** — fea
-> L22: - **面向 Agent 的 AI 原生选型与批量更新（统一内置 Skill `/market-pro` + 插件 · 技能 · MCP 三大工具）**：
-> L16: DeepSeek Harness（DSH）的 AI 原生第三方插件市场（官网与在线目录：dsh-market-pro.com）。基于每日核实的社区目录 awesome-dsh-plugin-pro（覆盖 29,000+ 社区插件）
+> L10: **面向 Agent 的 DSH 插件、技能与 MCP 市场：30,000+ 已核实插件、100 个精选技能与 200 个精选 MCP 目录，内置 `/market-pro` AI 选型助手、一键批量更新与安装后安全审查。**
+> L41: - **统一内置技能与三大底层工具**：安装启用 `dsh-market-pro` 后，自动向当前 DSH 会话注册统一内置技能 **`market-pro`** 以及 **`dsh_market_pro`**（插件选型、兼容性检
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `425b69d2e404` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d2416b3c25c2` · [字段定义](../../DATASET.md)*

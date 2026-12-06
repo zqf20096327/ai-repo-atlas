@@ -1,10 +1,10 @@
 # RayTrace-Inc/RayTrace
 
-⭐ 149 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护
+⭐ 149 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
 
-**为编码 agent 提供本地沙箱隔离与行为取证的面板工具**
+**为编码 agent 提供本地沙箱隔离与全程行为审计记录**
 
-RayTrace 将 Claude Code 或 Codex 运行在由 Docker 容器（gVisor）、Lima Linux VM 构成的隔离沙箱中，项目副本进入沙箱，外部采集器记录每条命令的真实退出码、文件读写与网络连接，agent 无法关闭或篡改。仪表盘分两层展示：agent 报告的 Tool calls 与机器看到的 Sandbox evidence，并可导出文件差异为补丁、从任意步骤 fork 重放会话。本地沙箱免费且 MIT 许可，云端沙箱为可选；命令严重度评级与链式归因概率需自行配置模型密钥。
+将 Claude Code 或 Codex 运行在 Docker+gVisor+Lima 构建的 Linux VM 隔离沙箱中，由沙箱外的采集器记录每条命令的真实退出码、文件读写与网络连接，并与 agent 上报的 tool calls 双层对照展示于本地仪表盘（默认 127.0.0.1:8797）。支持文件风险评估与限制、逐步快照 fork 重放（Playground）、会话搜索与 PR 报告。本地沙箱免费且 MIT 许可，云端沙箱可选；链路归因与解释功能需用户自行配置模型。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ RayTrace 将 Claude Code 或 Codex 运行在由 Docker 容器（gVisor）、Lima
 
 ## 能力要点
 
-- 沙箱外采集器记录命令、真实退出码、文件改动与网络连接
-- Tool calls 与 Sandbox evidence 双层对照展示 agent 报告与实际行为
-- 任意步骤 fork 重放（Playground），可加 npm test 等检查对比结果
-- Initial scan 对文件按改动风险评分并支持限制 agent 修改
+- 沙箱外采集器记录命令、退出码、文件变更与网络连接，agent 无法关闭
+- Tool calls 与 Sandbox evidence 双层对照，文件 diff 可导出为 patch
+- Playground 从任意步骤 fork 重放并对比结果（可加 npm test 检查）
+- 提供 npm/PyPI CLI 与 MCP 接入，本地数据不上传
 
 ## 适用场景
 
-- 在隔离环境中运行编码 agent 并核对其报告与实际执行的差异
-- 检查 agent 是否访问了任务外文件或发起外部网络连接
-- 将沙箱内完成的工作以补丁形式取回本地仓库
-- 重放会话对比不同模型或修改后的结果
+- 在本地隔离环境中运行 Claude Code/Codex 而不暴露本机文件
+- 核对 agent 声称的测试结果与真实执行记录是否一致
+- 比较不同模型或消息修改下 agent 行为的差异
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c5a1ceaa4ac4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `37bc45aac172` · [字段定义](../../DATASET.md)*

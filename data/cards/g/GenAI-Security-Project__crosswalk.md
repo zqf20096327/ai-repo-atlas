@@ -2,9 +2,9 @@
 
 ⭐ 40 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/GenAI-Security-Project/crosswalk) · [官网](https://genai-security-project.github.io/crosswalk/) · 组织维护
 
-**OWASP GenAI 安全风险到 26 个合规框架的控件映射知识库**
+**面向安全合规人员：OWASP GenAI 风险到 26 个行业框架控制项的映射库**
 
-将 4 个 OWASP 源列表（LLM Top 10、Agentic Top 10、DSGAI 2026、Agentic Skills Top 10）的 51 条风险逐条映射到 26 个行业框架（EU AI Act、NIST、ISO、SOC 2、FedRAMP、DORA 等），生成 77 个 Markdown 映射文件。提供浏览器端 Web 应用（覆盖率评分、条目浏览、事件库）、Node.js 脚本（合规差距报告、事件分析，支持 OSCAL/STIX 导出）与 npm 包供编程查询。面向 CISO、安全工程师、红队、GRC 审计师与开发者。
+将 4 份 OWASP GenAI 风险清单（LLM Top 10、Agentic Top 10、DSGAI、Agentic Skills）中的 51 个漏洞逐条映射到 EU AI Act、NIST、ISO、SOC 2 等 26 个行业框架的控制项，产出 77 个映射文件、26 份合规报告与 166 条事件记录。提供纯浏览器运行的 Web 应用（打分/浏览/搜索）、Node 脚本（差距评估、OSCAL/STIX 导出）与 npm 包供编程查询。许可证为 CC BY-SA 4.0，隶属 OWASP Lab；多数映射条目状态为 unreviewed。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@
 
 ## 能力要点
 
-- 51 条 OWASP GenAI 风险映射到 26 个框架的 77 个映射文件
-- 浏览器端 Web 应用提供覆盖率评分与差距报告，无需安装登录
-- 脚本支持 OSCAL（GRC 平台）与 STIX 2.1（SIEM/SOAR）格式导出
-- 收录 147 个真实/研究事件并附 MAESTRO 层级归因
+- 51 个 OWASP GenAI 漏洞 × 26 个框架的控制项映射，77 个 Markdown 映射文件
+- Web 应用纯浏览器运行，无需安装与登录，可生成覆盖度评分卡
+- Node 脚本支持 OSCAL（GRC 平台）与 STIX 2.1（SIEM/SOAR）格式导出
+- 可将候选风险与映射控制项写入 CycloneDX 格式的 AIBOM
 
 ## 适用场景
 
-- 合规官评估我在用的框架对 OWASP GenAI 风险的覆盖与缺口
-- 红队按 LAAF 六阶段执行攻击并将结果映射到 OWASP 条目
-- 开发者通过 npm 包编程查询风险与控件映射
-- 威胁情报分析师将 147 个 AI 事件以 STIX 导入 Sentinel/Splunk
+- CISO 选定已实施的框架后导出差距报告
+- 安全工程师按风险检索所有对应控制项
+- GRC/审计人员将合规报告导入 ServiceNow/Archer
+- ML 工程师在模型 AIBOM 中附上候选风险与控制项
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:安全/合规治理
 
 ## 证据(README 行号)
 
-> L27: > The most comprehensive publicly available mapping of OWASP GenAI security risks to industry frameworks —
-> L133: Every file answers one question: **which controls from framework X address vulnerability Y?**
+> L8:  Which controls from framework X address GenAI risk Y?
+> L9:  Every OWASP GenAI risk, mapped control by control to the frameworks you already have to satisfy.
+> L48: **This repo solves that.** Every OWASP GenAI vulnerability
+> L207: ## What this repository provides
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `1b0adc543cb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2715098d515c` · [字段定义](../../DATASET.md)*

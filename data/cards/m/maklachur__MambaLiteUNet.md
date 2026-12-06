@@ -1,10 +1,10 @@
 # maklachur/MambaLiteUNet
 
-⭐ 45 · Python · 推送 2026-11-18 · [GitHub](https://github.com/maklachur/MambaLiteUNet) · [官网](https://openaccess.thecvf.com/content/CVPR2026/html/Rahman_MambaLiteUNet_Cross-Gated_Adaptive_Feature_Fusion_for_Robust_Skin_Lesion_Segmentation_CVPR_2026_paper.html) · 组织维护
+⭐ 45 · Python · 推送 2026-11-18 · [GitHub](https://github.com/maklachur/MambaLiteUNet) · [官网](https://openaccess.thecvf.com/content/CVPR2026/html/Rahman_MambaLiteUNet_Cross-Gated_Adaptive_Feature_Fusion_for_Robust_Skin_Lesion_Segmentation_CVPR_2026_paper.html) · 个人维护
 
-**CVPR 2026 论文官方代码：皮肤病变分割模型 MambaLiteUNet**
+**皮肤病变分割模型 MambaLiteUNet 的论文代码库**
 
-论文 'MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segmentation' 的官方仓库，作者来自德州农工相关团队。基于 Mamba/状态空间模型的轻量级 U 形分割网络，提供环境搭建、依赖安装、数据集准备（ISIC2017/2018、HAM10000、PH2 及自定义数据）、训练与测试脚本。需 Python 3.9 Conda 环境、PyTorch 2.6.0+cu118 与 CUDA 11.8，部分旧依赖需另建 Python 3.7 环境处理。
+提供 CVPR 2026 论文 MambaLiteUNet 的完整实验代码，覆盖环境搭建、依赖安装、四个皮肤病变数据集（ISIC2017/2018、HAM10000、PH2）及自定义数据集的预处理脚本、训练与测试流程。模型基于 Mamba/SSM 组件与跨门控特征融合构建轻量 UNet 结构。README 另给出模型复杂度测量方法（thop, 256×256 输入）与复现差异说明，按 Conda + pip 流程安装，需 CUDA 11.8 环境运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于 Mamba（SSM）的皮肤病变分割网络官方实现
-- 提供 ISIC2017/2018、HAM10000、PH2 数据准备脚本
-- 训练脚本默认在 epoch 末自动运行测试，输出至 ./results/
-- 支持自定义数据集的组织与划分
+- 皮肤病变分割模型代码，支持 ISIC2017/2018、HAM10000、PH2 及自定义数据集
+- 提供数据预处理、训练（train.py）、测试（test.py）完整脚本
+- 基于 Mamba/SSM 架构的轻量分割模型
+- 说明 thop 复杂度测量口径与结果可变性因素
 
 ## 适用场景
 
-- 复现论文的皮肤病变分割训练与测试流程
-- 在自有医学影像数据上训练轻量级分割模型
-- 对比 Mamba 架构在医学分割任务中的用法
+- 在 ISIC 等皮肤病变数据集上复现论文分割结果
+- 用自己的皮肤镜图像数据训练并测试分割模型
+- 作为 Mamba/SSM 在医学图像分割中的应用代码参考
 
 ## 场景标签
 
- · 领域:医学影像/计算机视觉
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: This is the official repository for **MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segm
-> L6:  MambaLiteUNet CVPR 2026 Poster
+> L3: This repository provides code for **MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segmen
+> L108: Run the training script:
+> L128: Since MambaLiteUNet incorporates Mamba-based components, we adopted a profiling approach similar to those used in 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `5acd1d270e11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d9024c736681` · [字段定义](../../DATASET.md)*

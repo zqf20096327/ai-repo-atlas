@@ -2,34 +2,34 @@
 
 ⭐ 44 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
 
-**可疑包运行时行为分析工具：沙箱执行并映射进程级联树检测供应链攻击**
+**可疑包运行时行为沙箱分析工具，生成行为树与恶意判定**
 
-TraceTree 在隔离的 Docker 沙箱（默认断网）中以 strace 追踪 PyPI/npm 包、DMG、EXE 的安装执行过程，解析系统调用后用 NetworkX 构建进程/文件/网络有向图，结合 8 条行为签名、5 种时序模式、YARA 签名与随机森林异常检测输出恶意判定，并提供 JSON/SARIF 行为回执供审查门禁使用。附带 macOS 隐私离线验证器（cascade-audit）与本地 Workbench 仪表盘。支持 OpenAI/Anthropic/OpenRouter/Ollama 作为 LLM 后端，未配置时可回退到启发式模式。
+TraceTree 在隔离的 Docker 沙箱中安装并运行目标包，通过 strace 捕获系统调用，解析后构建 NetworkX 有向行为图，结合 8 种行为签名、5 种时序模式、严重度加权评分与 RandomForest/IsolationForest 模型输出三态判定（CLEAN/NEEDS_REVIEW/MALICIOUS）。支持 PyPI、npm、DMG、EXE 四类目标，附带 FastAPI Workbench 仪表盘与 JSON/SARIF 行为回执导出。eBPF 采集仅在 Linux aarch64 验证，判定与评分声明为实验性。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Docker 沙箱断网执行 + strace 全量系统调用追踪
-- NetworkX 有向行为图 + 8 条行为签名与 5 种时序模式
-- RandomForest/IsolationForest 异常检测与严重度加权评分
-- 输出 JSON/SARIF 行为回执，MCP 服务器安全分析
+- 沙箱内执行目标并用 strace 捕获全量系统调用，构建进程/文件/网络有向行为图
+- 8 种行为签名与 5 种时序模式检测（反弹 shell、容器逃逸、凭据窃取、DNS 隧道等）
+- RandomForest 10 特征向量判定，无训练模型时回退到 IsolationForest
+- 离线验证器通过 macOS 辅助功能/CDP 自动探索应用 UI 并关联内核套接字检测外传
 
 ## 适用场景
 
-- 安装新 PyPI/npm 包前审查其运行时行为是否恶意
-- 检测 typosquat、凭证窃取、反向 shell 等供应链攻击
-- 审计桌面应用的零遥测与本地执行声明
+- 在信任并安装陌生 PyPI/npm 包之前做运行时行为审查
+- 分析 DMG/EXE 安装包中的脚本与二进制行为
+- 为 AI agent 自动安装包的流程增加审核门禁
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ TraceTree 在隔离的 Docker 沙箱（默认断网）中以 strace 追踪 PyPI/
 
 ## 证据(README 行号)
 
-> L28: 1. **Leg 1: Sandbox Isolation (The Trap)** — Executes targets in isolated Docker containers (or a high-performance 
-> L164: On a fresh clone, TraceTree installs the frontend and orchestrator dependencies, then opens the local Workbench. T
+> L47: 4. **Leg 4: ML Anomaly Detection (The Intuition)** — A custom-trained Random Forest model (trained on a small, repr
+> L79: 7. **ML** (`ml/detector.py`) — Extracts a 10-feature vector from the graph and parsed data. Uses a RandomForestClas
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 low · 依据 README sha `c6f8ade77c14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c33a8a1359b1` · [字段定义](../../DATASET.md)*

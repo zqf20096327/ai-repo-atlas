@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护
 
-**让 AI agent 经 MCP 操作 macOS 应用（邮件/日历/短信等）的服务器**
+**给 AI 客户端提供 macOS 应用本地访问的 MCP 服务器**
 
-一组 MCP 服务器，为 AI 客户端提供对 macOS 十个应用的本地访问：Mail、Calendar、Reminders、Messages、Contacts、Notes、Shortcuts、Files、System 和 Maps，可创建提醒、发消息、查日历、搜邮件、管理文件、获取路线。提供合并全部应用的统一服务器 Apple-Tools-MCP 及按应用拆分的独立服务器。经 uvx/uv 安装运行，Claude Desktop 也可用 Releases 中的 .mcpb 安装包。每域有安全模式（safe_readonly 等）、健康检查与权限指引工具；HTTP 传输仅允许本机绑定，无远程认证。需 macOS 与 Python 3.11+。
+一组 Model Context Protocol 服务器，让 MCP 客户端在 macOS 上操作 Mail、Calendar、Reminders、Messages、Contacts、Notes、Shortcuts、Files、System 与 Maps 十个域；提供统一服务器 Apple-Tools-MCP 与按域拆分的独立服务器。安装依赖 Python 3.11+、uv/uvx，支持 stdio 与本机回环 HTTP 传输；按域设置安全模式，含健康检查工具、权限指引与撤销审计记录。README 提示数据并非必然留在本地。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 10 个 macOS 应用的统一服务器 + 单应用独立服务器两种形态
-- 按域配置安全模式（如 Mail 的 safe_manage/full_access），带审计与撤销记录
-- 支持 stdio 与 Streamable HTTP（仅限本机绑定），提供 search_tools 工具发现
-- 提供日报/周报生成、通信分诊等跨应用工作流工具
+- 统一服务器覆盖 10 个 macOS 应用/工具域，可拆为独立服务器
+- 按域安全模式（safe_readonly/safe_manage/full_access）与 allowed roots 限制
+- 各域提供 health 工具、权限指引工具与 undo 审计记录
+- 支持 stdio 默认传输与本机回环 HTTP，附官方一致性测试流程
 
 ## 适用场景
 
-- 让 Claude Code、Codex 等 MCP 客户端代为收发邮件、管理日程与提醒
-- 通过 iMessage/SMS/RCS 发送消息或整理通讯记录
-- 限定目录白名单下让 agent 读写文件、执行快捷指令
-- 用自然语言生成每日/每周简报并跨应用整理待办
+- 让 Claude Code/Claude Desktop 等客户端代为创建提醒、查日历、搜邮件
+- 通过统一服务器跨应用生成每日/每周简报与通信分拣
+- 仅向客户端暴露部分应用时使用独立服务器
+- 在安全模式限制下管理代理可读写的目录与发送权限
 
 ## 场景标签
 
- · 领域:macOS 自动化/AI agent 基础设施
+ · 领域:AI 生态/MCP 工具集成
 
 ## 证据(README 行号)
 
 > L7: MCP servers that let an AI client use Apple apps and macOS tools. Create reminders, send messages, check calendars, 
 > L11: Requires Python 3.11+ and macOS. Uses MCP specification `2026-07-28` and Python SDK 2.x, with support for older cli
-> L40: Run `uvx apple-tools-mcp` to start the server directly. Standalone servers use the same approach, such as `uvx appl
+> L71: MCP `tools/list` returns each tool's schemas and read or write annotations. Use `search_tools` to search names, des
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `1103f96f0eb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `916c8e0a3be0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/awslabs/AutoHelix) · 组织维护
 
-**让 AI agent 在验证回路中迭代改进代码与模型的工具**
+**用协议文件驱动 coding agent 自动迭代优化代码的框架**
 
-AutoHelix 是一个轻量 harness，把 agent 放入验证改进回路：用户定义目标、约束（须通过测试/类型检查等命令）与度量指标，agent 在独立 git worktree 中提出修改，通过检查才合并，否则丢弃；支持跨迭代的持久笔记、预算控制（迭代/时间/成本）、HTML 仪表盘、LLM reviewer 与可选 Docker 沙箱。默认配合 Claude Code，也支持 Codex 与 OpenCode，面向开发者执行代码优化、模型训练等可度量任务。
+AutoHelix 以一个协议配置文件定义目标、可修改范围、通过门槛（测试、类型检查、指标）与观测项，让 Claude Code、Codex 或 OpenCode 在代码的私有副本上迭代尝试，由外部检查决定取舍；每次尝试的 prompt、diff、指标、成本均记录在文件与 web 视图中，支持运行中查看、中断续跑与多模型对比。以 pip 安装的 CLI 提供，含 stop 条件、agent 评审、并行 group 与可选 Docker 沙箱；README 提醒弱检查可能被 reward hacking 绕过，普通副本并非安全沙箱。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ AutoHelix 是一个轻量 harness，把 agent 放入验证改进回路：用户�
 
 ## 能力要点
 
-- 每迭代独立 git worktree 隔离，未通过约束的尝试被干净丢弃
-- 仅 editable 标记文件可改，其余冻结的 scope 强制
-- 迭代/时间/成本三种维度的预算控制
-- 跨迭代持久笔记与自包含 HTML 仪表盘
+- 协议文件定义目标、scope、gates、observations 与 stop 条件
+- 每次迭代在干净副本上运行并通过外部检查裁决，记录全部尝试
+- 运行状态全部存于文件，支持 watch/resume/compare 与 web 视图
+- 支持 agent 评审门、hint 中途注入、并行 group 与可选 Docker 沙箱
 
 ## 适用场景
 
-- 让 agent 在测试与类型检查约束下迭代优化代码性能
-- 用固定评测自动跑多轮模型训练/后训练实验
-- 长时间无人值守地推进可度量目标并控制成本
+- 让 agent 在预算内持续优化代码性能并以基准指标验收
+- 用带评审 agent 的门槛批量完成规格清单中的任务
+- 对比多个模型在同一协议下跑同一任务的结果与成本
 
 ## 场景标签
 
-`编码 Agent` `模型训练` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L23: AutoHelix is a lightweight harness that lets you point an agent at a goal and leave it
-> L24: looping unattended. It provides the isolation, validation, scope, and budget control to
-> L63: AutoHelix uses Claude Code by default (looks for `claude` on your `PATH`). Codex and
+> L9:  works with Claude Code · Codex · OpenCode
+> L54: A protocol is a config file that consists of four main parts:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7068151ad27d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8be2abf9ded8` · [字段定义](../../DATASET.md)*

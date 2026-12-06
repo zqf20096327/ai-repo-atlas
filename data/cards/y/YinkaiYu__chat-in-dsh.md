@@ -2,9 +2,9 @@
 
 ⭐ 52 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/YinkaiYu/chat-in-dsh) · 个人维护 · 中文 README
 
-**DSH 插件：在 DeepSeek Harness 内提供原版网页聊天**
+**在 DeepSeek Harness 内运行原版 DeepSeek 网页聊天的插件**
 
-面向从 DeepSeek 官网转向 DeepSeek Harness 的普通聊天/写作用户，以 DSH 插件形式在独立面板中提供官方 chat-demo 前端的完整聊天体验：复用 DSH 已登录账户、请求走 API 计费以绕开官网限额，保留智能搜索、深度思考、引用角标、公式图表与深色模式。补齐会话搜索、轮次进度条、置顶批量管理、长文本转附件、语音输入与朗读等交互；支持从官网导出 ZIP 或 DSH 会话导入，并提供官网增量同步（实验性）。
+一个 DSH 插件，在 DeepSeek Harness 中新增独立面板，加载 DeepSeek 官方开源的 chat-demo 前端，复现网页版聊天界面。用户直接复用 DSH 中已登录的 DeepSeek 账户，无需填写 API Key，请求改走 API 计费以绕开官网限额。支持从官网导出 ZIP 导入历史对话、从 DSH 会话复制对话，并有官网会话单向增量同步（实验性）。限制：需已安装 DSH 且登录 DeepSeek 账户，增量同步为实验性功能，导入会覆盖面板内现有对话。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 DSH 内提供官方开源 chat-demo 前端的独立聊天面板
+- 基于 DeepSeek 官方开源 chat-demo，在 DSH 内复刻网页版界面与交互
 - 复用 DSH 已登录账户，无需填写 API Key，请求走 API 计费
-- 支持官网 ZIP 导入、DSH 会话导入与官网单向增量同步
-- 补齐会话搜索、轮次进度条、批量管理、语音输入与朗读等交互
+- 支持官网 ZIP 导入、DSH 会话复制与官网增量同步
+- 补齐会话搜索、置顶批量管理、语音输入、用量明细等网页版交互
 
 ## 适用场景
 
-- DSH 用户想要与官网一致的聊天/写作体验
-- 官网限额后通过 API 计费继续使用网页版界面
-- 把 chat.deepseek.com 的历史对话迁移到本地面板管理
+- 在 DSH 工作流中同时使用开发者形态和网页版聊天
+- 官网限额期间通过 API 计费继续网页版聊天体验
+- 把官网历史对话迁移到本地面板管理
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3:  在 DeepSeek Harness（DSH）里，用原汁原味的网页版对话。
 > L19: 本插件在 DSH 里加一个独立面板，面板里就是原汁原味的 DeepSeek 网页版本身：官方极简系统提示词、官方的服务端工具、官方界面。在这小小的一方天地，只有 DeepSeek，没有 Harness，它不再被工具束缚，也不再有限
-> L23: - **原汁原味**：界面就是 DeepSeek 官方开源的那份前端，交互、排版、动效都按官网复刻
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `68abd6d55fff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `db0cf1cc3e09` · [字段定义](../../DATASET.md)*

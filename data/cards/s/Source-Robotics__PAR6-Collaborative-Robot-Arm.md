@@ -2,9 +2,9 @@
 
 ⭐ 43 · G-code · CERN-OHL-S-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/Source-Robotics/PAR6-Collaborative-Robot-Arm) · [官网](https://docs.source-robotics.com/par6/) · 组织维护
 
-**3D 打印开源六轴协作机械臂平台，面向教育、科研与具身智能**
+**面向具身/物理 AI 研究教育的开源 3D 打印协作机械臂**
 
-PAR6 是一个 3D 打印的协作机械臂开源项目，提供可打印的 STL 零件文件、BOM 物料清单、装配文档（含视频手册）以及用于仿真的 URDF/XML 资源，控制需搭配同组织的 RCB Robot Control Box 与 STEPFOC 控制器仓库。设计用途包括具身智能实验验证、遥操作、示教学习（LfD）、模仿学习数据集生成与 VLA 数据采集。项目处于 Beta 阶段，硬件规格章节尚未完成，采用 CERN-OHL-S v2 强互惠开源硬件许可，涉及高电压装配风险需自担。
+PAR6 是一个 3D 打印六轴协作机械臂的开放硬件平台，仓库提供 STL/3MF 打印文件、BOM、装配手册、线缆与供电图、URDF 与 MuJoCo 模型，配合 RCB-Robot-Control-Box（内含 Raspberry Pi 5）与 RCB-Runtime（Python 客户端与仪表盘）运行。面向科研、教育与快速原型开发，覆盖遥操作、示教学习、模仿学习与 VLA 数据采集流程。当前处于 beta 阶段，文档与打印文件可能变动；涉及高危电压，需自行承担风险。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PAR6 是一个 3D 打印的协作机械臂开源项目，提供可打印的 STL 
 
 ## 能力要点
 
-- 提供 STL 打印文件、BOM、装配文档与视频手册
-- 包含用于仿真的 URDF/XML 描述资源
-- 面向具身 AI、遥操作、LfD、模仿学习与 VLA 数据采集
-- 需配套 RCB 控制盒与 STEPFOC 步进控制器仓库
+- 全部机械件以 STL/3MF 开源，含 BOM 与装配手册
+- 提供六种机器人与末端配置的 URDF 和 MuJoCo 模型
+- 支持遥操作、示教学习、模仿学习与 V-style 数据采集流程
+- 采用 CERN OHL v2-S 许可与 STEPFOC 闭环步进驱动
 
 ## 适用场景
 
-- 科研与教育中搭建低成本的具身智能实验机械臂
-- 通过遥操作采集模仿学习/VLA 训练数据
-- 快速原型开发与机器人全栈学习
+- 搭建物理 AI 实验平台做模仿学习与数据采集
+- 机器人课程教学与快速原型验证
+- 在 MuJoCo 仿真中验证后再部署到实体臂
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ PAR6 是一个 3D 打印的协作机械臂开源项目，提供可打印的 STL 
 
 ## 证据(README 行号)
 
-> L95: PAR6 is a 3D-printed collaborative robot arm platform designed for research, education, and rapid prototyping in ph
-> L101: - Embodied AI and physical AI experiments and validation
-> L105: - VLA-style data collection for AI-native robotics
+> L5:  Open-source 3D-printed collaborative robot arm.
+> L6:  Designed for embodied and physical AI, safety and ease of use.
+> L24:  PAR6 is a 3D-printed collaborative robot arm platform designed for research, education, and rapid
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `dbe24cf250cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fa89a5423919` · [字段定义](../../DATASET.md)*

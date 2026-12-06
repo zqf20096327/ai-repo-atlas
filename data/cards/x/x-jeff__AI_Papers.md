@@ -2,9 +2,9 @@
 
 ⭐ 40 · 推送 2026-11-19 · [GitHub](https://github.com/x-jeff/AI_Papers) · 个人维护 · 中文 README
 
-**AI 经典论文中英链接清单（104 篇）配博客讲解**
+**AI 经典论文清单：107 篇附原文与博客讲解链接**
 
-以表格形式收录 104 篇人工智能领域论文，每条包含序号、论文题目、关键字、原文链接与博客讲解链接，覆盖 CNN 架构（LeNet5/ResNet/EfficientNet）、目标检测（R-CNN 系列/YOLO 系列）、分割（U-Net/Mask R-CNN）、人体姿态估计、GPT 与 BERT、Transformer 等方向。仓库为纯阅读资源，不含代码或安装步骤，供读者按主题查找论文原文与配套中文博客讲解。
+以 Markdown 表格组织的计算机视觉与深度学习论文集合，收录 107 篇论文，每条包含序号、题目、关键字、原文链接与配套中文博客讲解链接。内容覆盖卷积网络架构（LeNet5、ResNet、ViT、Swin Transformer）、目标检测（YOLO/R-CNN 系列）、姿态估计、图像分割、医学影像以及 GPT/BERT 等语言模型论文。仓库本体为索引清单，不包含可安装的软件。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 104 篇论文按表格组织，含原文与博客讲解双链接
-- 覆盖 CNN 架构、目标检测、分割、姿态估计、NLP 等方向
-- 每条目附关键字便于检索（如 YOLOv4、ViT、Focal Loss）
+- 107 篇 AI 论文按编号列表组织，覆盖 CV、检测、姿态估计、NLP 等方向
+- 每篇论文同时提供原文链接与博客讲解链接
+- 关键字列标注模型名称与核心算法（如 Batch Normalization、Focal Loss）
 
 ## 适用场景
 
-- 按关键字查找某篇经典论文的原文与讲解
-- 系统浏览 CV 与 NLP 领域代表性论文清单
-- 结合博客讲解理解论文内容
+- 系统学习深度学习经典论文时按列表查找原文与讲解
+- 查阅目标检测/图像分割方向代表性论文的出处
+- 按关键字快速定位某模型或算法的原始论文
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: |序号|论文题目|关键字|原文|博客讲解|
-> L5: |1|Gradient-Based Learning Applied to Document Recognition|LeNet5|🔗|🔗|
+> L27: |23|Attention Is All You Need|Transformer，Multi-Head Attention|🔗|🔗|
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0d62aa9b4d28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `03e9d3c0915e` · [字段定义](../../DATASET.md)*

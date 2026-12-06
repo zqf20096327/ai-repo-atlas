@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/pooops15/muse-bridge) · 个人维护
 
-**把 Muse agent 桥接成 9Router 内 OpenAI 兼容模型的文件队列桥**
+**把 Muse agent 变成 9Router 内可用模型供 Hermes 调用的桥接器**
 
-面向自建 VPS 用户的桥接程序：把无 API 的 Muse agent 包装为 9Router 中名为 ms/muse 的模型，供 Hermes 像调用普通 API 模型一样使用。机制为文件队列桥——请求写入 pending 文件夹，Muse 侧 courier 脚本经 SSH 长轮询取单并唤醒 worker，回答写回后经 9Router 返回 Hermes；支持原生 tool calls、图像理解、并行 worker 与用量估算。每轮约 20-30 秒，非实时 API 速度；要求已有 9Router+Hermes 的 VPS 及支持 hooks 的 Muse 环境。提供 Linux/macOS/Windows 自动安装脚本与中英印尼语（英/印尼）教程。
+基于文件队列的桥接程序：在无 API 的 Muse agent 与自托管 9Router 之间中转请求，使 Hermes 能像调用普通 API 模型一样使用 `ms/muse`，支持原生 tool calls、批量处理与图像理解。工作方式为 bridge 将请求写入 pending 队列文件，Muse 侧的 courier hook（长轮询）每秒检查并唤醒 worker，答案写回 done 队列。每轮约 20–30 秒，单轮上限 240 秒；需要 Muse 环境支持 hooks、VPS root 与 SSH 密钥。提供 Linux/macOS/Windows 自动安装脚本及英文/印尼语新手教程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 文件队列桥：Muse 无 API 也可作为 9Router 模型被调用
-- 支持原生 tool calls、图像理解与并行 worker（一人一单）
-- SSH 长轮询 courier，约 1 秒内发现新请求，空轮询不耗 token
-- 提供 Linux/macOS/Windows 自动安装脚本与分步教程
+- 文件队列桥接，无需开放新端口
+- 支持原生 tool calls 与图像理解，队列上限 20
+- 自动安装脚本（Linux/macOS/Windows）并注册为常驻服务
+- 英文与印尼语零基础教程及 7 项测试脚本
 
 ## 适用场景
 
-- 让 Telegram 上的 Hermes 使用 Muse agent 作为模型
-- 通过 tool calls 让 Muse 实际检查/操作自己的 VPS
-- 在不开新端口的前提下把外部 agent 接入自建模型路由
+- 让 Hermes 在 Telegram 上通过 9Router 调用 Muse agent
+- 让 agent 真实检查 VPS 状态（磁盘、服务、日志）而非编造回答
+- 在不开放新端口的前提下把 agent 接入模型路由
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L13: **Turn Muse (an AI agent) into a model inside 9Router, so Hermes can use
 > L95: |**Bridge**|The small go-between program. In this project: receives requests and stores them as queue files|
+> L203: 3. **Register the `muse` provider in 9Router** — through the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `c802392a7458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `19489b56b8e2` · [字段定义](../../DATASET.md)*

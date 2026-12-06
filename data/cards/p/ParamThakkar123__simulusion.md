@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://simulusion.co/docs) · 个人维护
 
-**统一 PyTorch API 训练和部署多种世界模型的模块化库**
+**面向 RL 研究者的 PyTorch 世界模型库：多算法统一 API 训练与部署**
 
-以统一 PyTorch API 聚合多个世界模型家族的模块化库：通过 create_config/create_model/make_env 工厂训练 Dreamer V1-V3、PlaNet、IRIS、JEPA、DIAMOND、DiT、Genie 等 13 个注册算法，也可用其编码器、解码器与 latent-dynamics 骨干自行组合架构。提供 Gym/Gymnasium、DeepMind Control、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配，支持 ONNX/TorchScript/TensorRT 导出、YAML 统一训练配置、从 LeRobot 转换的机器人数据训练、检查点复现（run.json 记录 git commit 与包版本）。面向研究者与 RL 开发者。
+一个模块化 PyTorch 库，将 Dreamer（v1-v3）、PlaNet、IRIS、JEPA、DIAMOND、DiT、Genie 等世界模型算法族纳入统一的 create_config/create_model/make_env 工厂 API，支持同代码切换算法对比、共享 Trainer 与 YAML 运行配置、从录制数据（含 LeRobot 机器人数据）训练世界模型，并提供 ONNX/TorchScript/TensorRT 导出与 Gymnasium、DMC、MuJoCo、Atari 等环境适配。原名为 TorchWM，1.0 起更名并以 simulusion 包发布于 PyPI。示例 demo 在笔记本 GPU 上可复现。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 13 个世界模型算法注册表，同一工厂 API 可切换对比
-- 统一 Trainer 与 YAML 运行配置，支持恢复训练与检查点
-- 环境适配覆盖 Gym/DMC/MuJoCo/Brax/Atari/Unity ML-Agents
-- 支持 ONNX/TorchScript/TensorRT 导出与 LeRobot 数据读取
+- 统一 WorldModel 协议与 Trainer，算法经工厂函数一键切换
+- 支持 12 种算法注册表条目，含 DreamerV3 跨域固定超参与 12M-400M 尺寸预设
+- 内置 Gym/Gymnasium、DMC、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配
+- 支持 ONNX / TorchScript / TensorRT 导出与 LeRobot 数据读取
 
 ## 适用场景
 
-- 在同一代码框架下对比不同世界模型算法
-- 基于模型强化学习训练像素控制策略
-- 从录制的视频或机器人数据训练世界模型
-- 将训练好的模型导出为 ONNX/TorchScript 部署
+- 在同一 API 下对比多个世界模型 RL 算法的表现
+- 用 DreamerV3 在 Gymnasium/Atari 任务上训练智能体
+- 从录制的视频或机器人数据训练世界模型用于规划
+- 将训练好的世界模型导出为 ONNX/TorchScript 部署
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d268bc6bd029` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7e6f49aebbb6` · [字段定义](../../DATASET.md)*

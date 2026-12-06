@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 组织维护
 
-**印度开放地理数据目录：182 个图层浏览下载，并提供 LLM MCP 服务器**
+**印度开放地理数据目录：182 个图层可浏览、筛选、下载，附 MCP 服务器**
 
-bharatlas 汇集印度的开放地理图层，从国家边界到村庄、城市 ward，以及水系、环境、基础设施、交通、卫生、农业、公共财政等主题，共 182 个图层。每个图层可在 MapLibre 地图上浏览、按 schema 过滤切片，并整层下载为 GeoParquet、PMTiles、GeoJSON、KML、Shapefile。同一数据通过 REST API 和 MCP 服务器（npm 包 bharatlas-mcp，19 个工具）提供，读取无需账号和 API key；社区可提交图层或用 collect 工具从手机采集点线面，提交经审核后上线。发布版本按 SHA-256 固定并带 w3id 永久地址。
+bharatlas 将印度开放地理图层（行政边界、市镇选区、水体、环境、基础设施、交通、卫生、财政等 182 层）集中于一处：网页端在 MapLibre 地图上查看、按 schema 切片筛选，并可整层下载为 GeoParquet、PMTiles、GeoJSON、KML、Shapefile；同一数据通过 REST API 与 19 个工具的 stdio MCP 服务器暴露给 LLM。社区可在开放许可下提交图层，经审核后发布；发布版本按 SHA-256 固定并提供 w3id.org 持久标识。读取无需账号与 API key。托管版地址 bharatlas.com，MCP 包发布于 npm。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ bharatlas 汇集印度的开放地理图层，从国家边界到村庄、城市 
 
 ## 能力要点
 
-- 182 个印度开放地理图层，按边界、水系、环境、交通等主题组织
-- 每层支持 GeoParquet/PMTiles/GeoJSON/KML/Shapefile 多格式下载与过滤切片导出
-- MCP 服务器提供 19 个工具（10 个只读），托管端点无需安装、无 key
-- 发布版本按 SHA-256 固定，附 w3id.org 永久引用地址
+- 182 个图层覆盖边界、选区、水体、环境、交通、卫生、财政等主题，各标注来源与许可
+- 下载格式含 GeoParquet（181/181）、PMTiles、GeoJSON、KML、Shapefile，由 Cloudflare R2 分发
+- MCP 服务器提供 19 个工具：读取图层、点定位、ground/surface 查询及 collect 地图协作
+- REST API 支持 filter、group_by、point-in-polygon、nearby 等查询
 
 ## 适用场景
 
-- 为印度城市或行政边界的分析项目下载 GeoParquet 数据
-- 让 AI 助手通过 MCP 查询行政边界、定位坐标所在 ward
-- 在浏览器预览校验本地 GeoJSON/KML/GPX/Parquet 文件
-- 用 collect 设计表单从野外手机采集地理点线面数据
+- 下载印度行政区、选区或水体边界做 GIS 分析（DuckDB、GeoPandas、QGIS）
+- 在浏览器中定位自己所在的市镇选区并分享地图
+- 通过 Claude 等 MCP 客户端用自然语言查询地理图层
+- 用 collect 表单从手机收集野外点位并提交为新图层
 
 ## 场景标签
 
- · 领域:地理空间/开放数据
+ · 领域:地理信息/开放数据
 
 ## 证据(README 行号)
 
 > L29: bharatlas is an atlas of India's open geo layers, from the national boundary down to villages and city wards, with 
 > L47: - **MCP server** (`bharatlas-mcp`): 19 tools for LLMs, for reading layers and for authoring collect maps. Also ship
-> L51: bharatlas has 182 layers (checked 21 November 2026): the curated layers, plus the community submissions that have b
+> L84: `bharatlas-mcp` is a stdio MCP server published on npm and in the official MCP Registry as `io.github.sathya-sankar
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6c09b8d75a46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e916116a54c6` · [字段定义](../../DATASET.md)*

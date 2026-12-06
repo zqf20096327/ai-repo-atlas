@@ -1,16 +1,16 @@
 # sune-org/sune
 
-⭐ 51 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 个人维护
+⭐ 51 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 组织维护
 
-**BYOK 的多模型聊天应用：浏览器与安卓端使用自有 API key**
+**自带 API key 的多模型聊天前端，浏览器与 Android 可用**
 
-Sune 是一个浏览器聊天应用与 Android App（apk），用户自带 API key 接入 OpenRouter、OpenAI、Google、Anthropic 等模型，无账号、本地存储对话。核心机制是 Sune 模块：每个 sune 封装模型、采样设置、系统提示词及可选 HTML/JS 脚本，可创建、切换和分享，内置商店可安装现成 sune。支持多附件（图片/PDF/音视频）、LaTeX 与图表渲染、联网搜索、思维链与图像生成，线程与 sune 可通过 GitHub 仓库手动同步备份。回复经由开源代理中转以保持流式，代理不记录提示词。
+Sune 是一个面向终端用户的聊天应用：通过 OpenRouter、OpenAI、Google、Anthropic 的 API key 接入各家模型，按模型名前缀选择 provider。每个 "sune" 模块封装模型、采样设置、系统提示及可选 HTML/脚本，可切换与分享，并有内置商店。会话与配置存于浏览器本地，回复经小型开源代理转发以在锁屏时保持流式输出，支持 GitHub 同步备份。以静态站点（Vite）提供网页版，另有 Android APK 封装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@ Sune 是一个浏览器聊天应用与 Android App（apk），用户自带 API k
 
 ## 能力要点
 
-- 模型名前缀选择 provider，一个 OpenRouter key 即可使用多种模型
-- Sune 模块：模型+设置+系统提示词+可选 HTML/JS 界面，可分享并可从内置商店安装
-- 锁屏或切换应用后回复继续生成，不中断
-- GitHub 同步：每个线程存为可浏览的 JSON 文件
+- 支持 OpenRouter/OpenAI/Google/Anthropic key，前缀选择 provider
+- sune 模块：模型+设置+系统提示+自定义 HTML/脚本，可分享与商店安装
+- 聊天内渲染 LaTeX、图表、分子结构与乐谱
+- GitHub 同步线程与 sune 配置
 
 ## 适用场景
 
-- 在手机浏览器或安卓上用自有 key 与任意模型聊天
-- 为不同任务创建不同 persona/模型配置并跨设备同步
-- 在聊天中直接渲染公式、图表与分子结构
+- 在浏览器或手机上用自备 key 与各家模型对话
+- 创建不同模型与 persona 的聊天模块并在设备间同步
+- 为某个用途定制带独立界面和脚本的聊天模块
 
 ## 场景标签
 
-`聊天机器人` `提示工程` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  A chat app for every AI model, in your browser or on your phone.
-> L6:  Bring your own API key. No account, no tracking, and your chats stay on your device.
 > L17: - **Any model, your key.** OpenRouter, OpenAI, Google and Anthropic keys all work. A prefix on the model name picks
+> L71: Sune runs in your browser. Threads, sunes, settings and keys are stored there, not on Sune's servers. Replies are r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `bff223bacf79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a28095fb22e0` · [字段定义](../../DATASET.md)*

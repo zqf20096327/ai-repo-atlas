@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/LeeJuOh/claude-code-zero) · 个人维护
 
-**Claude Code 插件市场：提供 agents/skills/hooks/MCP 等插件**
+**为 Claude Code 用户提供插件与技能的市场合集**
 
-作者在使用 Claude Code 过程中构建的插件市场仓库，收录多个插件：codex-advisor（二次代码评审）、one-minute-pr（缩短 PR 描述）、worktree-plus（worktree 环境文件管理）、vision-powers（diff 追踪与文档转图表报告）、skill-creator-pro（技能效果对比测试）、toolbox、notebooklm-connector 等，另有 4 个实验性插件。安装走 Claude Code 官方 plugin marketplace 机制或 npx skills CLI（仅装 skills），支持插件启停、更新与卸载管理。MIT 许可，README 有英文与韩文版本。
+作者在使用编码 agent 过程中构建的个人插件与技能合集，以 Claude Code 插件市场形式分发。包含 PR 描述生成与解释、Codex 第二意见代码评审、Git worktree 配置同步、diff 可视化与图表报告、技能描述触发测试、会话上下文交接、NotebookLM 查询连接器等插件。支持通过 plugin marketplace 完整安装（含 hooks/agents/MCP），或用 npx skills 仅安装技能；另设不再活跃维护的弃用插件区。部分插件亦支持 Codex 与 Antigravity。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 提供 Claude Code 插件市场安装（/plugin marketplace add）与 npx skills 两种安装途径
-- 插件形式覆盖 skills、hooks、agents、MCP servers、脚本
-- 包含 codex-advisor 二次评审、PR 精简、worktree 管理、diff 追踪等开发工作流插件
-- 提供插件 enable/disable/update/uninstall 管理命令
+- open-pr/explain-pr 生成 PR 描述并汇总需人工判断的决策
+- codex-advisor 调用 Codex 做第二意见评审并用独立校验器核实发现
+- worktree-setup 自动复制 gitignored 配置文件并符号链接大目录
+- notebooklm-connector 经 Chrome 查询 NotebookLM 并返回带引用的答案
 
 ## 适用场景
 
-- 给 Claude Code 增加代码二次评审与验证流程
-- 让 agent 生成的 PR 描述更精简可审阅
-- 在多 worktree 开发中自动复制 .env 与共享缓存
-- 在编码会话中查询 NotebookLM 笔记本并带回引用
+- 给 agent 生成的大型 PR 写人类可读的描述
+- 在 Claude Code 中直接查询 NotebookLM 笔记本
+- 为自建 skill 测试触发与输出质量
+- 新 worktree 自动带上本地环境配置
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: > A plugin marketplace I built from what I needed while using Claude Code.
-> L8: Claude Code Plugin Marketplace
-> L16: Full install: skills, hooks, agents, MCP servers, scripts — everything the plugin ships.
+> L5: > Personal plugins and skills I built from what I needed while using coding agents.
+> L73: |Plugin marketplace|Skills, hooks, agents, MCP servers, and scripts|Recommended. Choose the marketplace for a full 
+> L104: Plugins that also support Codex or Antigravity include those install commands in their own README.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8578283425f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4a3bb033bc08` · [字段定义](../../DATASET.md)*

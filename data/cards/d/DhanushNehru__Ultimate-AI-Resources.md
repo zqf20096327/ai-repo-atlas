@@ -2,9 +2,9 @@
 
 ⭐ 44 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
 
-**500+ 条 AI 工具与学习资源策展清单（awesome list）**
+**AI 学习与工具资源合集：收录 500+ 工具、课程、数据集与路线图**
 
-由 Dhanush Nehru 个人维护的 AI 资源聚合清单：收录 500+ 链接，按学习课程、框架库、MLOps、数据集、AI 工具应用、伦理治理、社区等板块组织，另含快速上手代码示例（LangChain 聊天机器人、Hugging Face 图像分类、RAG）、30 天学习挑战、10-15 个月学习路线图、LLM 与向量数据库对比表及面试题。清单自动同步至配套 Web 门户，通过 PR 贡献。本身无可安装产物。
+以 awesome-list 形式维护的 AI 资源清单，按学习课程、书籍论文、框架库（深度学习/LLM/视觉/语音/强化学习）、MLOps 部署、数据集、AI 应用工具、伦理治理等类别组织链接。除资源列表外，提供三个入门代码示例（LangChain 聊天、Hugging Face 图像分类、LlamaIndex RAG）、30 天学习计划、LLM 与向量数据库对比表、学习路线图、面试题与安全实践建议，并说明仓库与网页门户自动同步。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 500+ 条 AI 工具、框架、数据集、论文与课程链接
-- 分类覆盖学习、框架、MLOps、数据集、工具应用、伦理与社区
-- 附 30 天学习挑战与 10-15 个月零基础路线图
-- 含 LLM 提供商与向量数据库对比表及入门代码示例
+- 500+ 分类组织的 AI 工具与资源链接
+- LLM 提供商与向量数据库对比表格
+- 三个快速上手代码示例（LangChain/Hugging Face/LlamaIndex）
+- 从基础到 MLOps 的分阶段学习路线图与面试准备材料
 
 ## 适用场景
 
-- 系统性地查找 AI 各领域工具与学习资料
-- 按路线图从零基础学习到能落地 ML 工程
-- 准备 AI 技术与系统设计面试
-- 了解 2025-2026 趋势 AI 工具
+- 按类别查找 AI 课程、论文与数据集资源
+- 参考对比表选择 LLM 或向量数据库
+- 跟着路线图与 30 天计划安排 AI 学习
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A curated list of Artificial Intelligence Tools, Resources, References etc. for all of your needs
+> L19: ## Contents
 > L5: > **The ultimate curated collection of AI tools, frameworks, datasets, papers, courses and communities** — everythin
-> L405: > This repository is automatically synced with our Interactive Web Portal. Any changes merged into the `main` bran
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `897033864fa7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e4097455bb25` · [字段定义](../../DATASET.md)*

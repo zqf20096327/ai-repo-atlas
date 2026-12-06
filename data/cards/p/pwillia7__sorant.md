@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/pwillia7/sorant) · [官网](https://sorant.dev) · 个人维护
 
-**基于自有 ComfyUI 的文生视频/音乐 Web 前端**
+**自有 ComfyUI 的视频/音乐/图片生成 Web 前端**
 
-部署在 Vercel（或本地运行）的 Next.js Web 应用，连接用户自己的 ComfyUI 机器生成视频与音乐：提供 6 种 MiniMax H3 视频工作流（文生视频、图生视频、参考生成、Remix、Extend、音乐视频）、文生图、MiniMax Music 3 音乐生成、RTX 超分/SeedVR2 放大与 FLUX Kontext 图片编辑。模型权重与渲染留在本地 GPU，前端不含模型与数据库。提示词可由语言模型改写，支持编码 agent（Claude Code/Cursor 等）按 runbook 自动安装。硬件要求 12–24 GB NVIDIA GPU、64 GB 内存，全量磁盘约 337 GB。
+为已部署 ComfyUI 的用户提供 Web 界面：输入提示词、可选附图，由本地 GPU 上的 MiniMax H3 系列模型渲染视频（文生视频、图生视频、参考生视频、重混、角色替换、续写、音乐视频、多场景视频），并支持文生图（H3 Image）、音乐生成（Music 3）、RTX/SeedVR2 超分与 Voice swap（Seed-VC/Vevo2）。应用本身无模型权重、无数据库，可部署到 Vercel 或本地运行（Node 20.9+/pnpm）；提供编码代理引导安装（docs/agent-setup.md）与手动 pnpm 流程，队列任务在断开后继续运行。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 种 MiniMax H3 视频工作流，含按节拍切分的音乐视频
-- MiniMax Music 3 音乐生成与 FLUX Kontext 图片编辑
-- 模型与渲染留在用户自己的 GPU，应用部署到 Vercel 或本地
-- 支持编码 agent 按 docs/agent-setup.md 自动完成安装与部署
+- 七种视频工作流（MiniMax H3）+ 文生图/音乐/超分/换声
+- 提示词由语言模型改写，可在本地 ComfyUI 机器上免账号运行
+- 队列任务后台续跑，历史记录可重放/重跑/转交其他工作流
+- 提供面向编码代理的安装 runbook（CLAUDE.md/AGENTS.md）
 
 ## 适用场景
 
-- 在自己的 GPU 上用 Web 界面生成带配乐的视频片段
-- 用一首歌自动切分场景并生成音乐视频
-- 对已生成片段做 Remix、续接与超分放大
+- 在自己的 GPU 上跑文本/图片生成视频，不经第三方托管
+- 把照片中的人物替换进已有视频片段
+- 根据一首歌的节拍生成完整音乐视频
+- 将视频配音替换为他人声线并保持口型同步
 
 ## 场景标签
 
-`视频生成` `图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: A web front end for making video and music on **your own ComfyUI**. Type a
-> L15: Six video workflows on MiniMax H3, each producing a clip with a generated
-> L31: Plus **Music** (MiniMax Music 3, a song from a description), **Upscale**
+> L85: It is only a front end: no model weights, no database, nothing expensive.
+> L91: |**GPU (VRAM)**|NVIDIA. **12 GB** minimum, **24 GB** recommended. 24 GB runs everything at full size (tested, RTX 3
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `cd3bcedabcd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `38d64b2e04f9` · [字段定义](../../DATASET.md)*

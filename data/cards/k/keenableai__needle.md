@@ -2,15 +2,15 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
 
-**面向搜索与检索引擎的实时评测基准 CLI（新闻/金融/学术/法律）**
+**面向开发者评测搜索引擎的检索基准 CLI 工具集**
 
-Keenable.ai 发布的搜索与检索基准工具集，包含 news、finance、scholar、legal、agentic_rare 五个基准模块，每个模块提供 generate 与 run 两个子命令：前者从 RSS、Google Trends、SEC 文件、arXiv、Europe PMC、CourtListener 等公共来源按需生成查询与 gold 数据，后者对多个搜索引擎的返回结果评分（nDCG@5、recall@K、MRR@K），评分由确定性匹配器与可选 LLM 相关性裁判组成。安装依赖 uv，LLM 与各引擎需配置对应 API key；仓库本身不提交任何 gold 数据。
+Keenable.ai 发布的搜索与检索基准工具集，含 news/finance/scholar/legal/agentic_rare 五个基准模块，统一提供 generate（生成查询集）与 run（评测引擎并输出 JSON 报告）两个子命令。gold 数据按需从 RSS、Google Trends、SEC 文件、arXiv、Europe PMC 等公开来源生成，仓库不提交任何 gold。评分采用 LLM 相关性判定 + nDCG@5 或确定性 recall@K/MRR@K，通过 OpenRouter 调用 LLM，支持按 --engines 指定数十种搜索/检索引擎进行对比评测。使用 uv 安装运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@ Keenable.ai 发布的搜索与检索基准工具集，包含 news、finance、sc
 
 ## 能力要点
 
-- 五个基准模块统一 generate/run 双子命令接口，输出 JSONL 查询与 JSON 评测报告
-- gold 数据按需从 RSS、Google Trends、SEC XBRL、arXiv、Europe PMC、CourtListener 等公共来源生成，仓库不提交 gold
-- 评分结合确定性匹配器（精确/容差匹配）与 LLM 相关性裁判（Google Needs Met 0–4）
-- 支持 20 余个搜索引擎作为被测引擎，按厂商限速节流并带 429 退避重试
+- 五个基准模块（news/finance/scholar/legal/agentic_rare），统一 generate/run 子命令接口
+- gold 按需从 RSS、Google Trends、SEC XBRL、arXiv、Europe PMC 等公开来源生成
+- 确定性评分为主，finance 可选 LLM backstop，news/scholar/legal 输出 nDCG@5 或 recall@K/MRR@K
+- 支持数十种搜索/检索引擎，含 claude-search 与 chatgpt-search 的服务端 web search 通道
 
 ## 适用场景
 
-- 横向评测多个网页搜索 API 在时事新闻查询上的排序质量
-- 评估检索系统对 SEC 财报事实与论文全文细节的召回能力
-- 测量各引擎在法律判例与法规检索中的延迟与命中表现
+- 评测各搜索 API 对时效性新闻查询的排序质量
+- 检验检索引擎对 SEC 财报事实的答案召回率
+- 对比学术搜索引擎在全文本检索与语义检索上的表现
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ Keenable.ai 发布的搜索与检索基准工具集，包含 news、finance、sc
 ## 证据(README 行号)
 
 > L6: Search and retrieval benchmarks from Keenable.ai. A
-> L7: benchmark is a query set plus a scoring method. Each one is a module under
-> L11: needle <benchmark> generate ... --out queries.jsonl   # produce query rows (JSONL)
-> L12: needle <benchmark> run --queries queries.jsonl ...    # evaluate engines on them (JSON report)
+> L17: |`news`|fresh, time-sensitive queries from live RSS + Google Trends|LLM relevance judge → nDCG@5|
+> L29: Uses uv: `uv sync`, then `uv run needle ...`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3fcf1f9bcd55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9c4b7c9dd552` · [字段定义](../../DATASET.md)*

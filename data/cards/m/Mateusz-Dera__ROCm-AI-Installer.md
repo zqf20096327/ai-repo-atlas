@@ -2,9 +2,9 @@
 
 ⭐ 52 · Shell · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Mateusz-Dera/ROCm-AI-Installer) · 个人维护
 
-**AMD GPU (ROCm) 上安装各类 AI 应用的 Linux 一键安装脚本集**
+**在 Linux AMD GPU 上安装 AI 应用的 ROCm 脚本集**
 
-面向 Linux + AMD Radeon GPU 用户的 Bash 安装器，通过 Podman 容器按需安装并运行约 17 个 AI 应用，覆盖文本生成（llama.cpp、vLLM、SillyTavern、KoboldCPP、Strata）、图像/视频生成（ComfyUI、Krea 2）、音乐（ACE-Step）、语音、3D 生成等类别。安装器读取 GPU 架构预选 ROCm 包，每个应用固定到指定显卡（HIP_VISIBLE_DEVICES）。所有应用在 24GB VRAM 显卡上测试，更低显存可能不可用；仅在单卡环境验证。
+为使用 AMD GPU 的 Linux 用户提供的 ROCm AI 应用安装脚本：通过 Podman 容器封装 ROCm 环境，以菜单式 Bash 脚本按 GPU 架构安装 ROCm 包，一键部署文本生成（SillyTavern、llama.cpp、KoboldCPP）、图像/视频生成（ComfyUI 及插件）、音乐生成、语音（TTS/ASR）与 3D 生成等多类应用，每个应用以 run.sh 从宿主侧启动，多卡时可为应用指定 GPU。模型与应用在 24GB 显存 GPU 上测试，低显存 GPU 上部分应用可能不可用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单脚本安装 17 个 ROCm AI 应用（文本/图像/音乐/语音/3D 生成）
-- 按 GPU 架构自动预选 ROCm 包构建容器
-- 每应用可绑定不同显卡（HIP_VISIBLE_DEVICES 写入 run.sh）
-- llama.cpp 与 trellis.cpp 提供 ROCm 或 Vulkan 构建选项
+- Bash 菜单式安装器，按内核读取的 GPU 架构预装 ROCm 包
+- Podman 容器封装，应用从宿主侧经 run.sh 启动
+- 覆盖文本/图像/音乐/语音/3D 生成等多类 AI 应用清单
+- 多 GPU 场景可按应用指定显卡（HIP_VISIBLE_DEVICES）
 
 ## 适用场景
 
-- AMD 显卡用户在 Linux 上一键部署本地 AI 应用
-- 在一台机器的不同显卡上分别运行不同 AI 应用
-- 搭建本地文本、图像、语音、3D 生成工具集
+- 在 AMD Radeon 显卡的 Linux 机器上部署本地 AI 应用
+- 为不同应用分配不同 GPU（如独显跑图像生成）
+- 用容器隔离方式管理多套 AI 应用环境
 
 ## 场景标签
 
- · 领域:AI 部署工具/AMD GPU 计算
+`图像生成` `视频生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L2: Installation scripts for an AI applications using ROCm on Linux.
-> L101: 4\. Clone repository.
+> L78: 1\. Install Podman.
+> L109: 5\. Run installer.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0d237483802a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `88279de4ed98` · [字段定义](../../DATASET.md)*
