@@ -2,9 +2,9 @@
 
 ⭐ 167 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/nexus-research-lab/nexus) · [官网](https://www.nexusos.cn) · 组织维护 · 中文 README
 
-**面向企业/科研团队的多 Agent 协作平台**
+**面向个人与研究团队的多 Agent 协作工作台平台**
 
-Go/Node.js 实现的多 Agent 协作平台：每个 Agent 拥有独立身份、工作区与运行时管理的文件式记忆（MEMORY.md 索引与主题文件），房间支持多 Agent 围绕任务讨论分工，DM 支持单人聚焦协作；提供 Echo 跟进、定时任务与环境感知等主动执行机制。内置 Skills 可读写 Word/PDF/PowerPoint/Excel，Connectors 集成飞书、钉钉多维表、腾讯文档、语雀及自定义 MCP 服务。默认捆绑闭源 nxs 运行时，也可切换 claude 后端经 Claude Code 运行 Agent；支持桌面应用与 Docker/源码部署。
+Nexus 是开源 Agent 工作空间，将个人助理、目录级项目绑定、多 Agent Room 协作整合于一体。主会话即时响应并把编码、研究、文件生成委派给并行后台线程；每个 Agent 拥有独立工作区与文件记忆，配合定时任务、Goal 与 WorkGraph 跟进。默认运行时 `nxs` 为闭源可执行文件（不属本仓库），`claude` 后端依赖另装的 Claude Code；提供 macOS/Windows 桌面安装包与 Docker Compose 服务器部署，Control 默认用 SQLite、可切换 PostgreSQL。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Go/Node.js 实现的多 Agent 协作平台：每个 Agent 拥有独立身份、�
 
 ## 能力要点
 
-- 多 Agent 房间协作：@提及、定向回复、多线程进度
-- 文件式持久记忆：MEMORY.md 索引与主题文件跨会话延续
-- 双运行时后端：捆绑 nxs（默认）或经 Claude Code 运行 claude 后端
-- Skills 支持 Office 文件读写，Connectors 接入飞书/钉钉/腾讯文档/语雀/MCP
+- 多 Agent Room 协作：独立身份、工作区、文件记忆、@mentions 与 WorkGraph
+- 主窗口前台加并行后台线程，Outputs 面板即时预览交付文件
+- 双运行时后端：`nxs`（默认闭源）与 Claude Code（`claude`）可替换
+- 集成 Chrome 扩展、Computer Use、办公 Skills 与飞书/钉钉/腾讯文档等 Connectors
 
 ## 适用场景
 
-- 组织多个 Agent 在同一房间分工完成复杂任务
-- 为团队搭建带持久记忆与外部服务连接的 Agent 工作区
-- 通过定时任务与环境感知让 Agent 主动推进工作
-- 私有化部署企业内部 Agent 协作平台
+- 在 Room 里组织多个具名 Agent 分工、交接并审查长任务
+- 把本地代码库目录绑定为项目，配独立记忆与定时任务长期推进
+- 部署为团队共享的 Web 服务并管理成员与订阅
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Nexus is a multi-agent collaboration platform for enterprises, research teams, and developers. Agents can be named 
-> L22: Nexus brings agent management, task collaboration, and external service connections into one unified platform for a
+> L13: Nexus is an open-source Agent workspace for individuals, research teams, and developers—bringing a personal assista
 > L45: Nexus supports two Agent runtime backends: `nxs` and `claude`. Official Nexus
+> L48: replaceable subprocess behind the open-source Agent SDK Bridge contract.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `aec51aab49f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8f37e6a7e3ee` · [字段定义](../../DATASET.md)*

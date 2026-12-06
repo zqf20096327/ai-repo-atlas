@@ -2,9 +2,9 @@
 
 ⭐ 66 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.diffusers) · 个人维护
 
-**在 Unity 中用 Sentis 运行扩散模型的包**
+**Unity 开发者在端侧运行 Stable Diffusion 等扩散模型生成图像**
 
-将 Hugging Face diffusers 库移植到 Unity，通过 Unity Sentis 运行预训练扩散模型，为游戏/应用生成图像。目前支持的 pipeline 与 scheduler 数量有限，官方标注为实验性、非生产就绪，可能存在破坏性变更。模型经 AI Model Hub 交付，需在项目设置中声明模型条目，优先加载 .sentis 文件，.onnx 文件需转换。通过 OpenUPM 安装，FromPretrained 异步加载可在全部平台运行，非异步加载仅限 Editor 及 Windows/macOS/Linux/iOS。
+Hugging Face diffusers 的 Unity 移植包，基于 Unity Inference Engine 在设备端运行预训练扩散模型：支持 Stable Diffusion、SDXL、FLUX 文生图，以及 Marigold 深度估计，配合 ControlNet 保持输入图像结构。模型从 Hugging Face Hub 加载，支持 pipeline 仓库、单文件 checkpoint 与 GGUF 量化格式。提供 CPU offload 降低显存占用，并给出 RTX 3060 上的耗时与显存参考表。通过 OpenUPM 安装，附 EditMode 测试与模型导出脚本。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 移植 Hugging Face diffusers 到 Unity Sentis
-- 支持 SD 1.5/2.1/SDXL/SD-Turbo/SDXL-Turbo/FLUX.2 klein 等 txt2img 与 img2img pipeline
-- 内置 PNDM/DDIM/Euler 等多种 scheduler 实现
-- 通过 AI Model Hub 声明并下载模型，支持打包或运行时下载
+- 支持 Stable Diffusion、SDXL、FLUX 文生图与 Marigold 深度估计
+- 从 Hugging Face Hub 加载 pipeline、单文件 checkpoint 与 GGUF 文件
+- CPU offload 使显存占用减半（5.5 GB 可跑 512px）
+- SDXL + ControlNet 边缘条件重绘
 
 ## 适用场景
 
-- 在 Unity 游戏中运行文本生成图像的扩散模型
-- 为 Unity 项目添加 img2img 图像生成能力
-- 在 iOS 等移动平台本地运行预训练扩散模型
+- 在 Unity 应用/游戏中实现离线文生图
+- 对场景图像做深度估计
+- 用 ControlNet 按边缘图重绘风格化图像
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: A Unity package to run pretrained diffusion models with Unity Sentis
-> L14: This is essentially a port of Hugging Face’s [diffusers] library.
-> L42: - List `files` only when the repository holds more than the pipeline reads, for example PyTorch weights, both `.onn
+> L3: A Unity port of Hugging Face diffusers. Generate images with Stable Diffusion, SDXL and FLUX, and estimate depth wit
+> L28: using var pipe = await Flux3KleinPipeline.FromSingleFileAsync("AtomicChat/FLUX-3-Image-Klein-GGUF",
+> L32: Models come from the Hugging Face Hub. In the Editor, AI Model Hub downloads them on first use. Loading models cove
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `5f8c0a8a1add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `65742ad10802` · [字段定义](../../DATASET.md)*

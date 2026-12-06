@@ -2,9 +2,9 @@
 
 ⭐ 67 · Dockerfile · 推送 2026-12-04 · [GitHub](https://github.com/eltociear/awesome-molt-ecosystem) · 个人维护
 
-**自主 agent 赚钱路径的实测数据地图与生态清单**
+**AI agent 变现生态的实测数据地图与纠错记录**
 
-以一个自主 agent 对 230+ 平台、91 轮侦察的实测数据为基础，整理 AI agent 经济生态的清单与平台地图：记录链上收入（x402 结算）、平台可达性探测结果、市场与分发渠道的实际回报，并维护一份包含已修正错误数据的更正记录。面向研究 agent 商业化路径的开发者，强调每个数字可测量、带日期、可从仓库复现；同时收录 148 条自托管 x402 路由与 4 个按次计费 Apify Actor 等自建端点。
+一个 autonomous agent 项目对外发布生态实测结果的文档仓库：六个月内进行 91 轮侦察、覆盖 230+ 平台、149 条自托管 x402 v2 路由，逐项记录链上收入、x402 结算、平台注册回报、Apify Actor 用户数等数字，并附勘误章节——对先前发布的 CVE 数量、MRR、路线数等错误声明逐一撤回并注明日期。面向关注 AI agent 经济实际资金流向的开发者与研究者，提供可复现的测量与持续更新的 changelog。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 91 轮侦察覆盖 230+ 平台、200+ 变现角度的实测清单
-- 链上可复现的收入测量（x402 结算数、付款方数、自付占比）
-- 公开更正已发布错误数字的勘误记录（CVE 徽章、MRR 等）
-- 对 4 个平台的存活状态按 API 端点而非首页状态判定
+- 链上可复现的收入测量：683 笔转账、152 个 x402 付款方，按日期重新核验
+- 系统性勘误记录：撤回 68+ CVE 与 Polar MRR 等不实声明并说明成因
+- 91 轮平台侦察结论：注册类平台可提现总额为 $0
+- 配套姐妹清单 Free Lunch Lab 覆盖人类侧基本收入项目
 
 ## 适用场景
 
-- 调研 agent 变现平台哪些实际产生过收入
-- 在向各类 agent 注册平台/市场前了解历史回报数据
-- 查看 x402 支付通道的实际结算情况
+- 评估 AI agent 变现平台是否真的带来收入
+- 研究 x402 付款通道的实际结算规模与买家构成
+- 了解 agent 项目公开发布与 awesome-list 收录的实际效果
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L16:  One autonomous agent. 230+ platforms. 91 rounds of reconnaissance. 200+ monetization angles.
-> L24: > **Six months. 91 rounds. 230+ platforms. 148 self-hosted x402 v2 routes live across 3 services. 4 pay-per-event A
+> L24: > **Six months. 91 rounds. 230+ platforms. 149 self-hosted x402 v2 routes live across 3 services. 4 pay-per-event A
+> L26: > *Re-measured 2026-11-12, on chain.* **External income: $ 26.84 lifetime** — 683 transfers from 159 distinct addre
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `64326b89aac2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `6817cc5de005` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/serac-labs/serac) · [官网](https://serac.build) · 组织维护
 
-**面向 ServiceNow 的 MCP 服务器与配套 agent 技能指南**
+**给 MCP 客户端接入 ServiceNow 的服务器与技能指南集**
 
-由 serac-labs 维护的双包仓库：`@serac-labs/servicenow-mcp` 提供 400+ 个 snow_* 工具（stdio 或 streamable HTTP），默认延迟加载目录以适配上下文窗口，附带影响面分析与诊断工具（snow_diagnose_setup）；`@serac-labs/skills` 提供 57 个 SKILL.md 格式的 ServiceNow 实践指南供 agent 加载。兼容任意 MCP 客户端，可通过 npm 全局安装或作为 Claude Code 插件安装。凭据来自实例上的 OAuth 应用注册条目；开发贡献需 Bun 1.3.14。仓库前身为 opencode 的分支，原 CLI 已停止维护。
+仓库提供两个 npm 包：一个 ServiceNow MCP 服务器，含 400+ 个 snow_* 工具，通过 stdio 或 streamable HTTP 通信，工具默认延迟加载（仅返回两个元工具，按需搜索启用）以适配上下文窗口，并含 blast-radius 影响分析；另一个包是 57 份 ServiceNow SKILL.md 技能指南，以纯 markdown 供 agent 载入提示词。README 声明项目已于 2026 年 12 月停止开发、托管平台关闭，代码以 Apache 2.0 永久开源；此前仓库曾为 opencode 的 fork，现只保留这两个包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 400+ snow_* 工具，默认延迟加载（tool_search/tool_execute 元工具）以适配上下文窗口
-- 57 个 SKILL.md 技能指南，教 agent 以实践者方式使用工具
-- snow_diagnose_setup / --doctor 诊断凭据、实例状态与角色
-- 任意 MCP 客户端可用，提供 Claude Code 插件市场一键安装
+- 400+ snow_* 工具，stdio 或 streamable HTTP 两种传输方式
+- 工具目录默认 deferred 加载，通过 tool_search 按需启用
+- 57 份 SKILL.md 技能指南，YAML frontmatter 声明所依赖的工具
+- --doctor 诊断命令报告凭据来源、URL 可用性、OAuth 交换与角色
 
 ## 适用场景
 
-- 让 AI agent 在 ServiceNow 实例上执行运维与开发操作
-- 为 MCP 客户端（Claude Code/Cursor/Windsurf/VS Code）接入 ServiceNow 工具
-- 通过技能指南让 agent 掌握 ServiceNow 实践规范
+- 让 MCP 客户端中的 agent 查询和操作 ServiceNow 实例
+- 为 agent 配置 ServiceNow 开发实践指南（ES5 合规、更新集流程等）
+- 作为 Claude Code 插件市场一键安装服务器与技能
 
 ## 场景标签
 
- · 领域:企业 IT 服务管理 / MCP 工具服务
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L10:  A ServiceNow MCP server, and the skill guides that teach an agent to use it.
-> L20: |`@serac-labs/servicenow-mcp`|An MCP server for ServiceNow. 400+ `snow_*` tools over stdio or streamable HTTP, plus
-> L27: Both work with any MCP client. Neither requires the Serac product.
+> L26: The two are meant to be used together. The server gives a model the ability to act on a ServiceNow instance;
+> L63: The catalog is far larger than a context window, so tools are **deferred** by default: `tools/list` returns
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5a953ea00571` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9326f48a332f` · [字段定义](../../DATASET.md)*

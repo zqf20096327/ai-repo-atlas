@@ -2,9 +2,9 @@
 
 ⭐ 72 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
 
-**给 AI agent 团队提供共享记忆与工作区的 CLI 工具**
+**把仓库变成 agent 工作区的 CLI：给 agent 团队提供共享记忆与验证流程**
 
-atris 是一个面向 AI agent 工作的命令行工具：把任意代码仓库转换为 agent 可操作的 workspace，通过仓库内的纯文本文件（MAP.md、wiki、日志、任务）为 Claude Code、Codex、Cursor 等 agent 提供跨会话的共享项目记忆，并以 git 审查方式管理。核心机制是 plan→do→review 循环、带验证命令的任务系统、双引擎交叉审查与自落地的分支/PR 流程。npm 全局安装，需 Node.js 18+（任务功能需 22+）；云 workspace、集成与 Atris 2 聊天 CLI 需额外 setup 或使用托管云。
+atris 是一个 npm 安装的 CLI 工具，将任意仓库转化为 agent 可操作的工作区：以纯文本文件（MAP.md、wiki、日志、任务）形式实现跨会话的项目记忆，供 Claude Code、Codex、Cursor 等编码 agent 读取，多个 agent 与人共享同一份记忆并经 git 审查。核心是 plan→do→review 循环、任务验证与证据（proof）机制，member 任务需通过测试并由另一个引擎复查后才可落地。附带 aeo scan 网站可读性检查、ax 聊天 CLI、AgentXP 游戏化任务与商业 owner 工作区管理。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ atris 是一个面向 AI agent 工作的命令行工具：把任意代码仓库�
 
 ## 能力要点
 
-- 以仓库内纯文本文件（MAP.md/wiki/logs/task）实现多 agent 共享项目记忆
-- plan→do→review 循环与任务验证命令，未过检查不落地
-- 成员（member）系统：run/wake/sleep 调度多 agent 拉取任务，双引擎交叉审查
-- atris aeo scan 检测 answer engines 对站点的可读取性并生成 llms.txt
+- 以仓库内纯文本文件实现跨会话、git 审查的项目记忆
+- plan→do→review 循环，任务以测试通过为验证标准
+- member 引擎执行后由另一引擎复查，三次失败即停止等待人
+- aeo scan 检查 ChatGPT/Claude/Perplexity 等答案引擎对站点的可读性并生成 llms.txt
 
 ## 适用场景
 
-- 为团队代码仓库建立多 agent 可共享的持久记忆
-- 让多个 agent 在同一仓库认领并完成带验证的任务
-- 检查 ChatGPT/Claude/Perplexity 等能否读取自己网站内容
+- 给多个编码 agent 提供共享的项目上下文与任务队列
+- 让 agent 只完成有测试验证的任务并出具工作凭证
+- 检查并优化网站在答案引擎中的可读性
+- 为团队或业务建立共享的 agent 工作区与运营流程
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Under the hood it is an operating system for AI work. It turns any repo into a workspace an agent can actually opera
 > L19: Atris gives Claude Code, Codex, Cursor and any other agent a memory that lasts across sessions. The memory is plain
-> L109: Core loop: `plan` -> `do` -> `review`
+> L111: Integrates with any agent.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b6563326451d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6e43f09813f3` · [字段定义](../../DATASET.md)*

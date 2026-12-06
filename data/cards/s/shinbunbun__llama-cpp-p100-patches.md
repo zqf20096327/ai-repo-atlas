@@ -2,9 +2,9 @@
 
 ⭐ 70 · Nix · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护
 
-**为 Tesla P100 上运行的 llama.cpp 提供的 43 个性能补丁集**
+**为 Tesla P100 等 sm_60 GPU 提升 llama.cpp 推理性能的补丁集**
 
-针对 llama.cpp 的一组补丁（43 个，基于 v0.6.0 生成），在 Tesla P100（GP100, sm_60）上开发并测量，多数补丁不限定 Pascal 硬件。提供 nix build 构建方式与 nix flake 校验，README 给出各模型 A/B 吞吐与困惑度测量结果，并以 docs/patches.md 按作用域分组说明；部分补丁默认关闭，需通过环境变量启用。补丁未提交上游，HIP 构建下部分内核被条件排除。
+针对 llama.cpp 的 39 个性能补丁，在 Tesla P100（GP100，sm_60）上开发并逐项测量；其中 7 个限定 Pascal 世代硬件，其余为通用内核融合、调度器、采样器路径等改动，部分默认关闭、经环境变量启用。补丁按 v1.1.0 生成，nix flake 校验零偏移应用；README 逐版本记录 rebase 前后的吞吐、困惑度与长上下文召回测量。未提交上游，适用范围以测量数据为准。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 43 个补丁基于 llama.cpp v0.6.0 生成，nix flake check 校验零偏移应用
-- 其中仅 8 个限定 Pascal 硬件，其余为内核融合、调度器等通用补丁
-- README 附带 llama-bench 与 test-backend-ops 的逐项测量记录
-- 通过 nix build 一条命令构建
+- 39 个补丁，全部逐项附带测量数据
+- 7 个补丁限定 Pascal（无 DP4A）硬件，其余不限硬件
+- nix flake 一条命令构建并校验补丁零偏移应用
+- 针对长上下文 MoE 的补丁组（32–47）经环境变量默认关闭
 
 ## 适用场景
 
-- 在 Tesla P100 上以补丁版运行 llama.cpp 推理
-- 为无 DP4A 的 GP100 卡启用专用量化矩阵乘路径
-- 参考补丁内注释与 docs/patches.md 查看各补丁的测量依据
+- 在 Tesla P100 上运行 llama.cpp 时应用性能补丁
+- 在无 DP4A 的 sm_60 GPU 上加速量化矩阵乘
+- 参考逐补丁测量数据评估是否引入特定改动
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: 43 performance patches for llama.cpp,
-> L148: - All 43 patches are generated against llama.cpp **`v0.6.0`**, where they
-> L164:  handle. 28 `top-k-partial` is CUDA-only instead: its `__shfl_xor_sync` call
+> L3: 39 performance patches for llama.cpp,
+> L17: **But only 7 of the 39 are gated to Pascal-era hardware.** One more changes an
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e640cd9b0c15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d6b811c26faa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ErisPulse/ErisPulse) · [官网](https://www.erisdev.com) · 组织维护 · 中文 README
 
-**多平台机器人框架：一次编写接入 15+ 平台**
+**多平台机器人框架：一次编写，接入 QQ/Telegram 等 15+ 平台**
 
-基于 OneBot12 标准接口与事件驱动架构的模块化异步机器人框架：适配器层将各平台原生协议转换为统一事件，业务代码无需改动即可运行于 QQ、Telegram、Kook、云湖、微信公众号、邮件等 15+ 平台。提供事件总线与中间件链、五种事件处理器、插件热插拔与热重载、链式发送 DSL、多轮对话管理、三维权限 Scope、TOML 配置、SQLite 存储，并附带 Dashboard 管理面板、模块市场与 epsdk 命令行脚手架。
+基于 OneBot12 标准接口的事件驱动异步机器人框架：适配器层将各平台原生协议转换为统一事件，业务代码一次编写即可运行在 QQ、Telegram、Kook、云湖、微信公众号、Matrix、邮件等 15+ 平台。提供插件热插拔、热重载、SendDSL 链式发送、多轮对话、三维 Scope 权限控制与事件覆盖机制，附带 Dashboard 管理面板、模块市场与 epsdk 脚手架 CLI。AI Builder 支持以自然语言生成可用模块。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 基于 OneBot12 统一事件模型，一次编写接入 15+ 平台
+- 适配器层统一 OneBot12 事件模型，15+ 平台零改动复用业务代码
 - 插件热插拔与保存即生效的热重载
-- 链式发送 SendDSL：@、回复、重试、超时、批量一行完成
-- Dashboard 管理面板与模块市场、epsdk 脚手架
+- SendDSL 链式发送（@/回复/重试/超时/批量一行完成）与多轮对话系统
+- AI Builder：自然语言描述需求直接生成可用模块
 
 ## 适用场景
 
-- 用同一套代码为 QQ、Telegram、Discord 等平台部署机器人
-- 通过模块市场和热重载快速迭代机器人插件
-- 用多轮对话模块收集信息并校验输入
-- 用 Docker 一键部署带 Dashboard 的机器人实例
+- 为 QQ、Telegram、Kook 等多个平台同时部署同一套机器人业务逻辑
+- 通过 Dashboard 管理面板可视化管理插件、日志与配置
+- 用 Docker 快速部署机器人并持久化模块与配置
+- 从模块市场安装社区功能模块即插即用
 
 ## 场景标签
 
- · 领域:聊天机器人/开发框架
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: A modular, asynchronous robot framework based on the OneBot12 standard interface and event-driven architecture. Busi
-> L76: - The **Event Bus** executes middleware chains first, then distributes events to five types of handlers based on ev
-> L337: ## Ecosystem
+> L9: A modular, asynchronous bot framework based on the OneBot12 standard interface, event-driven. Business code is writt
+> L56: Describe requirements in natural language, directly generate usable modules
+> L239: The official and community-maintained module ecosystem includes the Dashboard management panel, MyServer AI-native
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `61e57e0d2b20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a93c2c2a5129` · [字段定义](../../DATASET.md)*

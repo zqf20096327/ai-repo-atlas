@@ -2,9 +2,9 @@
 
 ⭐ 60 · Shell · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ashleykleynhans/comfyui-docker) · 个人维护
 
-**预装 ComfyUI 的 Docker 镜像：简化部署运行**
+**为 ComfyUI 提供预装环境的 Docker 镜像**
 
-为 ComfyUI 打包的 Docker 镜像，预装 CUDA 12.4/12.8 两种 CUDA、Python 3.11/3.12 共四个镜像变体，并内置 Jupyter Lab、code-server、runpodctl、rclone、CivitAI Downloader 等组件。主要面向 RunPod 云 GPU 平台提供部署模板，也支持本地通过 docker run 启动，映射 ComfyUI、Code Server、Jupyter Lab 等端口，提供 JUPYTER_LAB_PASSWORD、EXTRA_ARGS 等环境变量；构建镜像时需编辑 docker-bake.hcl 配置，缓存模型需至少 32GB 系统内存。
+提供包含 ComfyUI 的 Docker 镜像，预装 Ubuntu 22.04、Python、Torch、CUDA、Jupyter Lab、code-server 等组件，覆盖 CUDA 12.4 与 12.8 两类镜像变体以适配不同 GPU 型号（含 RTX 5090）。提供 RunPod 部署模板、本地 docker run 启动方式、端口映射表与环境变量（如 --lowvram 参数注入）。构建镜像需编辑 docker-bake.hcl，缓存模型要求至少 32GB 系统内存。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四个镜像变体：CUDA 12.4/12.8 与 Python 3.11/3.12 组合
-- CUDA 12.8 变体针对 RTX 5090 GPU 类型，12.4 对应非 5090
-- 镜像内置 Jupyter Lab、code-server、runpodctl、CivitAI Downloader 等组件
-- 提供 RunPod 部署模板与本地 docker run 两种运行方式
+- 提供 CUDA 12.4/12.8 与 Python 3.11/3.12 的多种镜像变体
+- 内置 ComfyUI、Jupyter Lab、code-server、rclone 等组件
+- 提供 RunPod 一键部署模板
+- 支持 EXTRA_ARGS 传入 ComfyUI 命令行参数
 
 ## 适用场景
 
-- 在 RunPod 上按 GPU 类型一键部署 ComfyUI 模板
-- 本地用 Docker 运行 ComfyUI 而不手动装环境
-- 需要 Python 3.11 兼容特定 ComfyUI 自定义节点时选择对应镜像
+- 在 RunPod 上快速部署带 ComfyUI 的 GPU 容器
+- 本地 NVIDIA GPU 上以容器方式运行 ComfyUI
+- 为不同 GPU 型号选择对应 CUDA 版本的镜像
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `28279da15348` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cc9b9f964e0b` · [字段定义](../../DATASET.md)*

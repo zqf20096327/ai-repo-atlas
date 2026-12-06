@@ -2,44 +2,44 @@
 
 ⭐ 103 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/gracelungu/cosprite) · [官网](https://cosprites.openviewport.com) · 个人维护
 
-**与 Claude Code 等 agent 协作制作像素精灵的编辑器**
+**AI 协作像素画编辑器：Agent 画图，你来审阅修改**
 
-本地运行的像素美术编辑器：Claude Code、Codex CLI 或 Gemini CLI 在项目文件夹中设计、绘制并动画化游戏素材，cosprite 提供查看、组织、审查与精细修改的界面，agent 的改动实时显示且支持撤销。内置图层、帧、洋葱皮、时间轴、调色板与 PNG/精灵表/GIF 导出，支持 Godot、Unity、Unreal、GameMaker、Phaser 等引擎的素材目录结构；编辑器功能不依赖 agent CLI，AI 功能需另行安装并登录至少一个 CLI。
+本地运行的像素精灵编辑器与 Agent 工作台：Claude Code、Codex CLI、Gemini CLI 或 OpenCode 在项目文件夹里生成与动画化游戏美术，用户在浏览器编辑器（图层、帧、标签、洋葱皮、时间轴、场景合成、导出 PNG/精灵表/GIF）中查看、整理并做小幅修改，全部改动可通过 ⌘Z 撤销。支持 Godot/Unity/Unreal/GameMaker/Phaser 等引擎目录布局，定义了可 diff 的 *.sprite.json 格式与供 Agent 读取的指南，预览覆盖音频、地图、体素等多种资源。编辑器无需 Agent CLI 也可独立使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过用户已登录的 CLI 运行 agent，不请求或存储 API key
-- 支持 Godot/Unity/Unreal/GameMaker/Phaser 引擎素材布局
-- 内置 sprite.json/scene.json 文件格式与 helper CLI，供 agent 读写
-- 聊天模式与终端模式两种驱动 agent 的方式，含 skills 与 MCP connectors 管理
+- 通过用户自有账号运行 Agent CLI，不请求或存储 API key
+- 图层/帧/洋葱皮/时间轴编辑器与 PNG、精灵表、GIF 导出
+- 自定义 *.sprite.json 逐像素行字符串格式，便于 diff 与 Agent 写入
+- 按 Godot/Unity/Unreal/GameMaker/Phaser 引擎规范归档资源
 
 ## 适用场景
 
-- 让 agent 按描述生成精灵动画再手动精修
-- 为 Godot/Unity 项目按引擎目录规范整理游戏素材
-- 在编辑器中浏览与预览游戏资产（音效、地图、字体、体素模型等）
+- 让 AI 为游戏项目生成并动画化精灵图，自己再做精修
+- 在既有 Godot/Unity 项目目录里直接管理 AI 产出的美术资源
+- 查看并继续项目文件夹中已有的 Claude Code 会话
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`编码 Agent` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **Cooperative sprite making with AI.** Claude Code (or Codex, or Gemini CLI) designs, draws and animates
+> L3: **Cooperative sprite making with AI.** Claude Code (or Codex, Gemini CLI, or OpenCode) designs, draws and animates
 > L29: |**An agent CLI** *(optional)*|Needed only for the AI features; the editor works without one. Install at least one 
-> L36: cosprite runs these CLIs with your own sign-in; it never asks for or stores API keys.
+> L109: **Ask Claude.** Open the chat (⌘J, or *Ask Claude*). Describe what you want: *"a 32×32 knight idle
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `05b62b3a3308` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `736a3f0bdfde` · [字段定义](../../DATASET.md)*

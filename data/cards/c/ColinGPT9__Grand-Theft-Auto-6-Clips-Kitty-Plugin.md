@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin) · 个人维护
 
-**GTA 直播录像的 AI 精彩片段检测插件**
+**GTA 直播流高光片段检测插件，供 Clips Kitty 生成竖屏剪辑**
 
-Clips Kitty 桌面应用的 GTA V/VI 亮点检测插件：读取直播 VOD 及其转录文本，结合画面与声音变化，识别追逐、任务胜利、角色扮演场景、搞笑对话等时刻并生成竖版片段。通过 Clips Kitty Marketplace 或手动从 GitHub 安装，运行依赖宿主应用 2.1.0 以上；复用宿主内已有的 Ollama 本地模型复核与建议台词，无网络访问，渲染与发布由宿主完成。
+Clips Kitty 桌面应用的插件（版本 0.5.3，MIT 许可），作为 Gaming 检测器替换内置高光查找：读取 Clips Kitty 生成的直播转录文本，结合画面与声音变化，识别追逐、碰撞、特技、任务完成、角色扮演场景与对话笑点，并排除流水账与致谢内容。通过 Clips Kitty Marketplace 安装，或从 GitHub 仓库手动安装；经 Ollama 调用宿主已有的本地模型复核挑选结果并建议台词，无本地模型时回退到内置规则。插件只读取视频与转录，无网络访问；渲染与发布由 Clips Kitty 完成。GTA VI 实机画面未经测试。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Clips Kitty 桌面应用的 GTA V/VI 亮点检测插件：读取直播 VOD 及�
 
 ## 能力要点
 
-- 基于转录文本与画面/声音变化检测精彩时刻，带前因与反应保留
-- 复用 Clips Kitty 内置的 Ollama 本地模型复核与建议搞笑台词，无新下载
-- 无网络访问，仅读取视频与转录，渲染发布由宿主应用负责
-- 提供 min_score、max_highlights 等流水线设置与每次选取的报告
+- 基于直播转录文本与画面/声音变化的高光片段挑选，保留前后语境不截断句子
+- 通过 Ollama 使用宿主已有本地模型复核挑选并建议台词，可配置指定模型名
+- 无本地模型时回退到内置规则运行，无需额外下载模型
+- 可调参数：分数阈值、片段数上限、启用类别、角色扮演开关等
 
 ## 适用场景
 
-- 把 GTA 直播 VOD 自动切出可发布的竖版短视频
-- 分发到 Twitch、YouTube Shorts、TikTok 和 Instagram Reels 的片段工作流
-- 在 Clips Kitty 中替换内置 Gaming 检测器以贴合 GTA 内容
+- 把 GTA 直播 VOD 自动切出高光竖屏片段
+- 给直播录像中的追逐、任务、角色扮演场景配台词建议
+- 开发者通过 Clips Kitty SDK 本地测试自定义检测插件
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f312a2d854df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `269dba164f60` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · Rust · 推送 2026-12-05 · [GitHub](https://github.com/Asutorufa/dictdeck) · 个人维护 · 中文 README
 
-**自托管 AI 词典：LLM 释义、翻译与生词复习卡**
+**自托管 AI 词典与翻译应用，含生词本、记忆卡与 Telegram bot**
 
-自托管的词典、翻译与词汇卡片应用，内置多部词典（Weblio、コトバンク、沪江、Google Translate）查询，并可接入流式 LLM 生成释义与翻译。提供 Web 应用、划词翻译浏览器扩展（Chrome/Firefox/Safari）、Rust 编写的 CLI 查词工具、Telegram bot、MCP 词典服务器。部署目标为 Cloudflare Workers（含 D1 数据库与定时任务），也可本地 npm 运行开发环境。支持生词本与拖拽复习卡片。
+自托管的 AI 词典、翻译与词汇闪卡应用：内置词典查询（Weblio、コトバンク、沪江、Google Translate）配合流式 LLM 词语解释，提供 Master-Detail 生词本与带拖动手势的复习闪卡。分发形态包括 Web 应用、Chrome/Firefox/Safari 浏览器扩展、Rust CLI、Telegram bot，以及部署在 Cloudflare Workers 上的 bot/HTTP API/MCP 服务器（支持 OAuth 2.1 与静态 token 授权）。LLM 供应商需自行配置；Safari 打包依赖 macOS 的 Xcode 工具。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 内置 Weblio/コトバンク/沪江/Google Translate 多词典查询
-- 流式 LLM 释义，可管理多个 LLM provider
-- 跨浏览器划词翻译扩展（Chrome/Firefox/Safari）
-- Streamable HTTP MCP 词典服务器，支持 token 权限控制
+- Web 查词、生词本、复习闪卡三合一的自托管词典应用
+- 接入多 LLM 供应商的流式解释，含思考过程折叠显示
+- 浏览器扩展划词翻译并一键存入生词/语法本
+- 暴露 Streamable HTTP MCP 端点，支持 OAuth 2.1 接入
 
 ## 适用场景
 
-- 查日语/英语/韩语词汇并保存生词本
-- 网页划词即时翻译并流式查看解释
-- 通过复习卡片做词汇记忆回顾
-- 为 MCP 客户端提供词典查询工具
+- 自学日语时查词、记生词并用闪卡复习
+- 在网页上划词翻译并保存到自己的生词本
+- 把词典能力通过 MCP 接入 Claude Code 等客户端
+- 通过 Telegram bot 随时查词并定时提醒复习
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1a03e503e99e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5e9c449a8ce9` · [字段定义](../../DATASET.md)*

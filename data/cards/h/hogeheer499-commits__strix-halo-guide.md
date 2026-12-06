@@ -2,9 +2,9 @@
 
 ⭐ 376 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
-**AMD Strix Halo 本地 LLM 部署脚本与实测基准指南**
+**AMD Strix Halo 本地大模型搭建指南与基准数据集**
 
-面向 AMD Ryzen AI MAX+ 395（Strix Halo，128GB 统一内存）主机的本地 LLM 部署指南：提供一键 setup.sh 脚本（修改 GRUB 启动参数、升级 Mesa/RADV、配置 Ollama Vulkan 环境变量），附带 boot/answer 两步校验脚本，以及 llama-bench 直测的单流生成速度基准表。数据来自一台 Beelink GTR9 Pro 与 13 台社区系统的证据汇总，覆盖 Vulkan/RADV、ROCm RPC、MTP 推测解码等路径。限制：脚本仅支持 128GB 内存 + Ubuntu 24.04，无自动回滚，全新硬件完整安装尚未验证。
+面向 AMD Ryzen AI MAX+ 395（Strix Halo）硬件的本地 LLM 搭建指南与基准数据集：提供 128GB 内存机型的 Ubuntu 24.04 安装脚本（GRUB 参数、Mesa/RADV 升级、Ollama Vulkan 配置）、启动与答案自检脚本，并汇总单机与 13 台社区系统的 llama-bench 实测数据。脚本限定 128GB 级 Ubuntu 24.04 系统运行，无自动回滚，全量硬件验证尚未完成。指南代码 MIT、文本与数据 CC BY 4.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一键 setup 脚本配置 Ollama Vulkan 并含启动与已知答案校验
-- 基于 llama-bench 的单流基准：gpt-oss-120b 55.6 t/s 等实测行
-- 汇总 13 台 Strix Halo 系统的社区实测与踩坑经验
-- 维护者有 13 个开源项目的 19 个上游 PR 被合并
+- 一键 setup.sh 配置 Vulkan/RADV + Ollama 本地推理环境
+- 附 boot/answer 自检脚本验证模型是否 100% GPU 运行
+- 收录 13 台 Strix Halo 系统的跨 OEM 实测基准与原始日志
+- 维护者向上游 13 个开源项目合并了 19 个 PR
 
 ## 适用场景
 
-- 在 Strix Halo 迷你主机上部署本地 LLM 并确认模型跑满 GPU
-- 选购前按 RAM 容量和任务挑选模型与配置
-- 排查 llama.cpp 批量参数、散热、IOMMU 等性能问题
+- 在 Strix Halo 小主机上按步骤跑通本地大模型
+- 购机前按 RAM 大小与任务选择合适型号与配置
+- 复现或提交跨 OEM 的性能基准数据
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Strix Halo Guide: AMD Ryzen AI MAX+ 395 Local LLM Setup & Benchmarks
-> L10: This guide gives you one setup script and measurements from one 128GB Beelink GTR9 Pro. Community results are kept 
-> L29: Run a local LLM on the GPU of a 128GB AMD Strix Halo / Ryzen AI MAX+ 395 (Radeon 8060S) with Ubuntu 24.04, Ollama a
+> L12: This guide gives you one setup script and measurements from one 128GB Beelink GTR9 Pro. Community results are kept 
+> L32: Run a local LLM on the GPU of a 128GB AMD Strix Halo / Ryzen AI MAX+ 395 (Radeon 8060S) with Ubuntu 24.04, Ollama a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `c912cdcb41b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4b6b7897aa61` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/hermes-labs-ai/zer0dex) · [官网](https://hermes-labs.ai/zer0dex) · 组织维护
 
-**AI agent 双层长期记忆参考实现：可读索引+本地向量检索**
+**给 AI agent 的本地双层记忆：Markdown 索引+语义检索**
 
-为长期运行 agent 提供双层记忆模式：一层是人工可读可编辑的 Markdown 索引（项目/类别/指针地图，保留在 agent 上下文中），另一层是本地向量存储（mem0+Chroma），agent 宿主在每次模型请求前调用 POST /query 按语义检索细节。默认路径用本地 Ollama 模型做嵌入与记忆抽取，配置与存储留在本机目录。提供 CLI 与回环 HTTP 服务，附 TypeScript 宿主适配器示例，但不自动挂接 agent。定位为该模式的参考实现，处于 0.1.x 开发者预览阶段，非托管团队服务或完整 agent 框架。
+为长期运行的 agent 提供本地记忆组件：一个人类可读可编辑的 Markdown 索引（放入 agent 上下文），配合本地向量存储按语义检索细节。CLI 可从 Markdown 播种记忆、追加文本、查询本地 HTTP 服务；agent 宿主在模型请求前调用 POST /query 并决定纳入哪些匹配。默认嵌入与抽取用本地 Ollama 模型，存储用 mem0 与 Chroma。需 Python 3.11/3.12 与 Ollama；处于 0.1.x 开发者预览阶段，非托管团队服务或完整 agent 框架。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Markdown 索引+本地向量存储的双层记忆结构
-- 默认本地 Ollama 嵌入与记忆抽取，数据留在本机
-- CLI 播种/追加/查询 + 回环 HTTP 服务（POST /query）
-- 内置 86 条记忆、97 个用例评测（平均召回 91.2%）
+- 双层结构：可读可编辑的 Markdown 索引 + 本地向量记忆存储
+- 提供 CLI 与回环 HTTP 服务（POST /query），由 agent 宿主决定何时查询
+- 默认路径使用本地 Ollama 嵌入与抽取模型，存储用 mem0 与 Chroma
+- 内置 86 条记忆、97 例的评测集，平均召回 91.2%
 
 ## 适用场景
 
-- 笔记已超出单个 MEMORY.md 的本地长期 agent 需要跨项目回忆
-- 想保留一张可读记忆地图同时做语义检索
-- 在自有 agent 宿主中实现请求前记忆查询的集成点
+- 为本地长期运行的 agent 添加超出单个 MEMORY.md 的长期记忆
+- 保持 agent 记忆可人工审阅与编辑
+- 在本地机器上保存检索存储而不上传数据
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L35: The CLI can seed memories from Markdown, add more text, and query a loopback HTTP server. Your agent host calls `PO
-> L37: The default path uses local Ollama models for embeddings and memory extraction, with mem0 and Chroma for storage. Y
+> L37: The CLI can seed memories from Markdown, add more text, and query a loopback HTTP server. Your agent host calls `PO
+> L43: zer0dex is a fit for developers building a local, long-running agent whose notes have outgrown one `MEMORY.md`, but
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8e9e1a62b129` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `83c8e2d9f9f4` · [字段定义](../../DATASET.md)*

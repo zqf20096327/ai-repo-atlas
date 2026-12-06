@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile) · [官网](https://hermesagenttools.com/) · 组织维护
 
-**面向 Hermes Agent 的非官方诊断 profile 分发**
+**Hermes Agent 诊断配置档：检查、答疑、监控与救援**
 
-为 Hermes Agent 用户提供一个以临床诊断口吻运行的 profile 分发：诊断、分诊、安全修复、验证并记录 Hermes 在 profile、记忆、Kanban、插件、gateway、providers、skills 等层面的故障。机制上默认只读调查，修改配置、安装组件或发送数据前需逐项显式同意；证据按 Observed/Reproduced/Hypothesis 等标签分级。包含六个 emh-* skill、检查脚本与日志扫描器，以 git clone + hermes profile install 方式分发，MIT 许可，非官方且未捆绑任何凭据。
+面向 Hermes Agent 用户的非官方诊断 profile：提供只读检查脚本（逐 profile 检查并扫描日志中的脱敏问题模式）、常见问题问答、无模型调用的免费夜间监控、每周社区帮助线程收集与人工审核的知识沉淀，以及可选的救援 USB 基线比对流程。任何修复动作均需用户显式批准，默认不自动更新、重启或修改配置。通过 git clone 后经 hermes profile install 安装，支持 macOS/Windows/Linux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 默认只读调查，破坏性操作需显式同意并先备份
-- 六项证据标签分级（Observed/Reproduced/Hypothesis 等）
-- emh_check/logscan/nightly 脚本提供离线只读检查与快照对比
-- 六个 emh-* skill 覆盖运行时、gateway、扩展、救援等域
+- 只读优先的检查脚本，输出 plain/verbose/JSON 三种格式
+- 无模型调用的免费夜间监控，仅在出现新增/恶化/已解决发现时输出
+- 证据分级标注（Observed/Reproduced/Confirmed 等）与显式批准的修复流程
+- 六个分类技能：triage/runtime/gateway/extensions/rescue/release
 
 ## 适用场景
 
-- Hermes Agent 行为异常时生成只读诊断报告
-- 排查跨 profile 配置漂移、cron 与 MCP 命令解析问题
-- 以 cron 方式夜间对比新旧发现并只报告变化项
+- 诊断 Hermes Agent 安装、内存、provider、插件与 MCP 问题
+- 定时比对夜间检查快照，及早发现新增故障
+- 需要在不自动改动配置的前提下安全排查故障
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: EMH is an unofficial, fan-inspired Hermes Agent profile distribution with a clinical diagnostic voice. It is not aff
-> L11: Its purpose is to diagnose, triage, safely repair, verify, and document Hermes Agent failures across profiles, memo
+> L3: **A read-only-first diagnostic profile that checks, answers, watches, learns, and helps rescue Hermes Agent.**
+> L17: - **Checks** — From the repository root, run `python skills/emh-triage/scripts/emh_check.py --all-profiles` to chec
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `20f14be8f96e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c01b3c8fb7a2` · [字段定义](../../DATASET.md)*

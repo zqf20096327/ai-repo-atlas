@@ -2,9 +2,9 @@
 
 ⭐ 114 · 推送 2026-12-05 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
-**给任意 LLM 用的 32 行通用系统提示词文件**
+**给任意模型粘贴的 44 行通用系统提示词文件**
 
-由 Royan 构建的 32 行、模型无关的系统提示词文件 Lyceum.md，为语言模型设定统一身份（Lumen）、工作区范围、八类任务类别与输出风格，按 9 阶段依赖顺序组织段落。无 API 封装、无插件、无需微调，直接粘贴到系统提示词槽位或以 AGENTS.md/CLAUDE.md/GEMINI.md 命名放入 agent harness。附带 15 个模型上的单次验证记录（12/15 完成、0 次策略拒绝），并说明硬化宿主环境中的已知上限。
+Lyceum 是一个 44 行、模型无关的系统提示词文件，为任意语言模型提供统一身份（Lumen）、环境范围、八类能力类别与响应格式。不包含 API 封装或插件，用户将文件粘贴到聊天应用的系统提示槽位，或保存为 AGENTS.md/CLAUDE.md 等 agent 工具的项目指令文件。文件章节按依赖顺序组织（身份→请求处理→能力→响应格式）。作者提供 15 个模型的一次性执行验证记录，并声明对更高权限系统指令加固的环境无法覆盖。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 32 行模型无关系统提示词，粘贴即用于任意模型
-- 9 阶段依赖式段落结构（身份/推理/工作区/请求处理/输出规则等）
-- AGENTS.md/CLAUDE.md/GEMINI.md 命名支持 agent harness 自动读取
-- 15 模型单次验证记录归档于 Proof Page
+- 44 行、模型无关的系统提示词文件（2,299 字节）
+- 章节按 9 阶段依赖管线顺序组织
+- 15 个模型的一次性验证记录存档于 Proof 页
+- 提供聊天应用粘贴与 agent 工具 curl 下载两种使用方式
 
 ## 适用场景
 
-- 给任意聊天模型设定统一的会话框架与输出风格
-- 为 agent harness 提供项目级系统指令文件
-- 参考其段落组织方式构建自己的系统提示词
+- 为聊天应用配置统一的系统提示词
+- 在 agent 工具中作为项目级指令文件加载
+- 研究提示词框架对不同模型的输出影响
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: **Lyceum** is a 32-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear fra
+> L24: **Lyceum** is a 44-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear fra
 > L26: No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1b7e118da316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `a56f8d995bcf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 192 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/khromov/svelte-bench) · [官网](https://khromov.github.io/svelte-bench/benchmark-results-merged.html) · 个人维护
 
-**评测 LLM 生成 Svelte 5 组件能力的基准工具**
+**面向 Svelte 5 组件生成的 LLM 评测基准**
 
-基于 OpenAI HumanEval 论文方法构建的 LLM 基准，通过向模型发送提示、生成 Svelte 5 组件并用预定义 Vitest 测试套件自动验证，计算 pass@k 指标。支持约 19 家 LLM 服务商与本地 Ollama，提供环境变量、调试模式与可选 Go TUI 三种执行方式，含上下文文件注入、检查点续跑、指数退避重试与 HTML 结果可视化。要求 Node.js 24 与 pnpm。
+SvelteBench 基于 HumanEval 方法论评测 LLM 生成 Svelte 5 组件的能力：向模型发送提示词生成组件，通过预置的 Vitest 测试套件验证功能正确性，计算 pass@1/pass@10 指标，并以 JSON 与 HTML 可视化报告输出。支持 OpenAI、Anthropic、Ollama 等约 19 家 provider，提供环境变量、批量脚本与可选 TUI 三种执行方式，具备断点续跑、指数退避重试、模型校验，并支持附带上下文文件（如 Svelte 文档）运行。需 Node.js 24 与 pnpm。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 基于 HumanEval 方法计算 pass@1/pass@10 指标
-- 接入多家服务商 API，Ollama 本地模型无需 API key
-- 支持上下文文件注入与检查点续跑、指数退避重试
-- 输出 JSON 结果并生成 HTML 交互可视化
+- pass@k 指标评测 LLM 生成 Svelte 5 组件（runes 等现代特性）
+- 支持约 19 家 provider，含 Ollama 本地模型免 API key 运行
+- 样例级 checkpoint 断点续跑与指数退避重试
+- 支持附加上下文文件与内置 HTML 可视化报告
 
 ## 适用场景
 
-- 评测各 LLM 编写 Svelte 5 runes 组件的通过率
-- 本地批量跑分多个 Ollama 模型并对比生成速度
-- 添加自定义测试扩展基准覆盖范围
+- 评测不同 LLM 生成 Svelte 5 组件的正确率
+- 用本地 Ollama 模型批量跑基准并生成对比报告
+- 为 Svelte 组件生成任务添加自定义测试用例
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0c4bffd0ceb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `57e520cbda09` · [字段定义](../../DATASET.md)*

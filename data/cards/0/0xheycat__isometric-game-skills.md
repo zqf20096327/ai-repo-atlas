@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/0xheycat/isometric-game-skills) · [官网](https://0xheycat.github.io/isometric-game-skills/demo/) · 个人维护
 
-**等距游戏开发 AI agent 技能集（21 个 SKILL.md，覆盖美术到引擎）**
+**为 AI 编码 agent 编写等距游戏技能的知识库（21 个 SKILL.md）**
 
-面向 AI 编程 agent（Claude Code/Cursor/Codex）的等距（isometric）游戏开发技能库：21 个 SKILL.md 格式技能，按阶段覆盖 ComfyUI 低显存 SDXL 美术生成、无缝地形与精灵资产、透明度清理与图集打包、Canvas2D 渲染与深度排序、A* 寻路、性能优化与资产管线自动化。技能通过复制到 agent 的 skills 目录或粘贴到上下文加载；附带单文件 Canvas2D 演示（GitHub Pages 可玩）、带单元测试的 iso.js 引擎与 CI 校验脚本。
+将资深等距游戏开发流程编码为 21 个 SKILL.md 文件的知识集，供 Claude Code、Cursor、Codex 等 AI 编码 agent 按需加载。覆盖四条主线：ComfyUI/SDXL 美术生成（无缝地形、物件/建筑/8 向角色精灵）、资产处理（抠图、图集打包、autotiling）、引擎与渲染（2:1 网格数学、Canvas2D 渲染循环、深度排序）、玩法系统（A* 寻路、相机控制）。附带一个无依赖的单文件 Canvas2D demo、带单元测试的 iso.js 数学库与 CI 校验脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 21 个 SKILL.md 技能覆盖美术生成→资产处理→引擎渲染→玩法系统→上线全流程
-- 含 ComfyUI 12GB 显存 SDXL 设置与无缝等距地形生成技能
-- 附带依赖为零的单文件 Canvas2D 等距渲染器在线演示
-- engine/iso.js 网格数学带单元测试，validate_skills.py 做 CI 校验
+- 21 个 SKILL.md 组成从美术到可玩场景的流水线，含任务路由 meta-skill
+- comfyui-lowvram-setup 提供可复现的 SDXL 12GB GPU 配置
+- demo/ 提供单文件无依赖 Canvas2D 渲染器，GitHub Pages 可在线运行
+- engine/iso.js 网格数学带单元测试并在 CI 中运行
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 按流程生成风格一致的等距游戏资产
-- 搭建带深度排序与拾取交互的 Canvas2D 等距渲染器
-- 用 ComfyUI 管线批量产出无缝地形与精灵图集
+- 让 Claude Code/Cursor 等 agent 按流程生成等距游戏资产与渲染代码
+- 参考 SKILL.md 规范为自己项目编写 agent 技能
+- 直接运行 demo 学习等距网格数学与深度排序
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `提示工程` · 领域:Agent 开发
+`图像生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5: The missing toolkit that teaches AI coding agents how senior game artists and engine programmers actually build isom
 > L17: This repo is that knowledge, encoded as **SKILL.md** files an agent can load on demand. Point Claude Code, Cursor, 
 > L65: **21 skills** covering the full isometric game pipeline, grouped by phase. Run them in order, or load just the one 
-> L130: Each skill is a single `SKILL.md` with YAML frontmatter and a fixed anatomy designed to **stop an agent from cutti
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f766b647879a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0fb088524ba0` · [字段定义](../../DATASET.md)*

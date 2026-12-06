@@ -2,9 +2,9 @@
 
 ⭐ 70 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ashfaaq98/awesome-genai-cyberhub) · 个人维护
 
-**面向安全从业者的 LLM 网络安全资源精选清单**
+**面向安全从业者的 LLM 网络安全资源清单**
 
-以 awesome list 形式聚合网络安全领域的 LLM 相关资源，按 AI SOC、威胁情报（CTI）、恶意软件分析、漏洞分析、蜜罐、攻防等主题组织链接，收录论文、综述、工具、MCP 服务器、安全领域模型与基准数据集。内容为外部资源目录，本身不提供可安装运行的软件，面向构建安全分析或攻防工作流的从业者、研究者与爱好者，通过贡献方式持续补充条目。
+按主题组织的网络安全领域 LLM 资源聚合清单，收录文章、论文、PoC、框架、数据集与社区项目，分为 AI SOC、威胁情报、恶意软件分析、漏洞分析、检测工程、钓鱼分析、蜜罐、攻击性安全、数字取证等主题目录。内容以条目链接形式呈现，含综述论文、MCP 服务器、安全领域微调模型与基准数据集列表。本仓库为链接目录，不提供可运行代码或安装步骤，收录内容由维护者策展并接受贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 10+ 安全主题（AI SOC、CTI、恶意软件、攻防等）组织的资源目录
-- 收录 MCP 服务器专区（VirusTotal、OpenCTI 等查询接口）
-- 汇总安全领域模型条目（SecureBERT、Foundation Sec 8B 等）
-- 收录 20+ LLM 安全基准与数据集条目
+- 按 9+ 个安全主题目录组织的资源链接（论文/工具/数据集/MCP 服务器）
+- 收录安全领域微调模型条目（SecureBERT、Foundation Sec 8B 等 HuggingFace 链接）
+- 汇总 20+ 个 LLM 安全基准与数据集条目
+- 安全相关 MCP 服务器专列章节
 
 ## 适用场景
 
-- 查找网络安全方向的 LLM 论文与综述
-- 为安全运营工作流寻找 agent 工具与 MCP 服务器
-- 评估模型时查找现有的 LLM 安全基准数据集
+- 查找网络安全方向的 LLM 综述论文与基准数据集
+- 调研安全领域微调模型与 MCP 服务器资源
+- 为 AI SOC / 威胁情报方向的项目选型收集候选清单
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L23: > A curated collection of the best **LLM-based** resources for cybersecurity practitioners, researchers, and enthus
 > L25: Welcome to **Awesome GenAI CyberHub**, your focused repository for Agentic AI Large Language Model (LLM) applicatio
-> L46: This repo aggregates the most impactful LLM‑centric work in cybersecurity, grouped by real‑world problem domains. W
+> L112: ### 🥈 Models
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fc72619281ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4e4e8adb151a` · [字段定义](../../DATASET.md)*

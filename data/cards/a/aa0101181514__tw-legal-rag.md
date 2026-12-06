@@ -2,9 +2,9 @@
 
 ⭐ 387 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/aa0101181514/tw-legal-rag) · [官网](https://dr-legal.com.tw) · 个人维护 · 中文 README
 
-**台湾法律 MCP 服务器与 CLI：供 AI 工具检索裁判书并核验引用**
+**台灣法律檢索 MCP 伺服器與 CLI：為 AI 工具提供裁判書與法條檢索**
 
-由律师（Dr.Legal 创办人）维护的公开原始码 CLI 与 hosted MCP 服务器，连接其自建的 2,285 万笔台湾裁判语义检索后端；提供裁判检索、全文调阅、审级关联、现行法条、行政函释查询等六个工具。CLI 本身不调用 LLM、不生成法律意见，只负责检索并打包 bundle，附带 allowed_citations 白名单与 bundle 层级引用字串检查。免费使用，连接时需登入帐号或配置连线金钥，REST 自 2026-10-30 起需凭据。
+由律師主持的法律偵探（Dr.Legal）提供的台灣法律檢索工具，包含 hosted MCP 伺服器與公開原始碼 CLI（twlegalrag）。後端為自建的 22,887,127 筆台灣裁判書語義檢索服務，另涵蓋現行法條、行政函釋與勞動裁決，提供語義檢索、案號精確調卷、審級關聯與引用白名單等機制。CLI 本身不呼叫 LLM，檢索結果打包成 bundle 供使用者接入自己的 AI 工具，並附 bundle 層級的引用字號檢查。免費使用，連接需登入法律偵探帳號，查詢記錄綁定帳號。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 端点可接入 Claude、ChatGPT、Gemini CLI、Codex、Cursor 等 AI 工具
-- 检索 22,846,886 笔台湾裁判书，附 case_history 审级关联与废弃旗标
-- allowed_citations 引用白名单与零依赖字串级 citation check（pass/needs_review/fail）
-- 现行法条精确查询与行政函释效力履历（已废止/停止适用/被取代追踪）
+- 2,289 萬筆台灣裁判書語義檢索，附審級關聯與廢棄標記
+- allowed_citations 引用白名單與 citation check 檢查引用字號是否在 bundle 內
+- 支援 Claude、ChatGPT、Gemini CLI、Codex、Copilot 等 MCP 接入
+- CLI 僅依賴 httpx/typer/rich，不呼叫 LLM
 
 ## 适用场景
 
-- 用自然语言查找台湾判决并把检索结果喂给自己的 AI 工具
-- 核验 AI 法律回答引用的判决字号是否在检索 bundle 内
-- 引用法条前核验现行条文原文与修正日期
-- 查询行政函释字号的现行效力状态
+- 在 Claude 或 ChatGPT 中用自然語言檢索台灣判決
+- 核對 AI 回答引用的判決字號是否真實存在於檢索結果
+- 查詢現行法條條文原文與行政函釋效力狀態
+- 追蹤判決的上下審級關聯與是否被廢棄
 
 ## 场景标签
 
-`语义搜索` `RAG` `科研工具` · 领域:知识与检索
+`RAG` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: > **免費、免 API key，連接時登入法律偵探帳號** 的台灣法律 MCP 伺服器：在 Claude、ChatGPT、Gemini CLI、Microsoft 365 Copilot、Codex、Cursor 加入
 > L45: does **not** generate legal advice, does **not** call any LLM, and does **not**
-> L355: 這個 CLI 是接 TLR 檢索服務的方式之一。同一個後端 `tlr.dr-legal.com.tw` 也支援把判決
+> L52: 繁中：Taiwan Legal RAG CLI 是一個公開原始碼命令列工具,連接法律偵探建置的 2,289 萬筆
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1691488b2693` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eb966f7f9ae9` · [字段定义](../../DATASET.md)*

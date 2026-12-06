@@ -2,9 +2,9 @@
 
 ⭐ 64 · Kotlin · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 个人维护 · 中文 README
 
-**在 Android 上运行 AI Agent 的全栈开发环境（PRoot/Termux）**
+**Android 上的 AI 全栈开发应用：Agent 在本机 Linux/Termux 里写码构建调试**
 
-Lyra Code 将 Android 设备变为 AI 辅助的全栈开发环境：Agent 可在应用自管的 PRoot Linux 环境或既有 Termux 环境中编辑项目、安装工具链、执行命令、构建测试、启动服务与调试。支持 OpenAI 兼容、Anthropic、Gemini API，提供 Sora Editor 代码编辑、MCP 客户端/服务器、Web 访问、GUI 图形转发等配套工具。通过源码构建 APK（需 JDK 17 与 Android SDK），最低支持 Android 8.0。
+将 Android 设备转变为 AI 辅助全栈开发环境的 Android 应用。核心是可调用工具的 Agent：在应用自管的 PRoot Linux 环境（支持 Debian/Ubuntu/Alpine rootfs）或既有 Termux 环境中搜索与编辑项目文件、安装工具链、执行命令、构建测试、启动服务并调试。接入 OpenAI 兼容、Anthropic、Gemini API；另提供 Sora 代码编辑器、MCP 客户端/服务端、SSH/WebDAV/FTP、内嵌 HTTP 预览服务器、设备交互（Shizuku/无障碍）与 ComboLite 插件系统。源码以 Gradle 从源码构建，需 JDK 17 与 Android SDK。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Lyra Code 将 Android 设备变为 AI 辅助的全栈开发环境：Agent 可在
 
 ## 能力要点
 
-- Agent 通过 proot_command/run_command 在 Linux/Termux 中执行编码循环（搜索、编辑、diff、TODO 计划）
-- 两条本地执行路径：应用内 PRoot Linux 与 Termux RUN_COMMAND 集成
-- 设备交互：浮窗聊天结合 Shizuku Shell 与无障碍控制操作应用
-- 内置 HTTP/HTTPS 迷你服务器预览静态站点并查看请求/JS 错误日志
+- Agent 通过 proot_command 与 run_command 在 PRoot Linux/Termux 中编辑、构建、测试、调试代码
+- 支持导入 Debian/Ubuntu/Alpine rootfs，多 Linux 环境共存与共享终端
+- MCP 客户端/服务端、SSH、WebDAV/FTP、Skills 导入与 ComboLite 插件系统
+- 设备交互模式结合 Shizuku Shell、无障碍控制与图像识别验证操作结果
 
 ## 适用场景
 
-- 在手机上让 Agent 搭建工具链并完成构建、测试、调试
-- 复用已有 Termux 包与脚本让 Agent 代为执行命令
-- 在移动端调试带 GUI 的 Linux 项目
-- 通过桌面浏览器远程接入手机上的会话
+- 在手机上让 AI Agent 搭建工具链并完成前后端开发、构建与调试
+- 在无 Termux 的情况下用 PRoot Linux 运行 Debian/Ubuntu/Alpine 工具链
+- 复用既有 Termux 包与脚本，让 Agent 直接调用现有工作区
+- 通过桌面浏览器访问手机上的会话并上传文件协同操作
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: Lyra Code turns an Android device into an AI-assisted full-stack development environment. Its core is not just chat
 > L29: - **Agent-driven coding loop:** use OpenAI-compatible, Anthropic, or Gemini APIs to search, read, edit, and review 
+> L63: 2. Open **Settings > PRoot Linux**, then download Debian or import a compatible rootfs. No Termux installation is r
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6ec37ffdf338` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `07647e958c4a` · [字段定义](../../DATASET.md)*

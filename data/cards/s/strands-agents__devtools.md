@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/strands-agents/devtools) · [官网](https://strandsagents.com) · 组织维护
 
-**Strands Agents 组织共享的 CI/CD 工作流与工具仓库**
+**为 Strands Agents 组织提供复用 CI/CD 工作流与共享工具**
 
-汇集 Strands Agents 组织各仓库共用的 GitHub Actions 与工作流：可复用的构建、测试、发布 CI/CD 流程，以及跨仓库共享的脚本工具。包含三个 Action：issue-labeler 用 LLM 对 issue 分类并按白名单打标签；authorization-check 校验工作流触发者的授权；strands-command 在 GitHub Actions 中运行 Strands agent。面向维护或贡献 Strands Agents 项目的开发者，采用 Apache-2.0 许可证。
+Strands Agents 组织内部的共享仓库，集中放置跨项目复用的 GitHub Actions 与工作流，覆盖构建、测试、发布等 CI/CD 环节，并收纳多个仓库共用的脚本与工具。提供的 Actions 包括基于 LLM 的 issue 自动打标、工作流触发权限检查，以及在工作流中运行 Strands agent / Strands Factory agent 的入口；另含 strands-factory——可部署到自有 AWS 账户的自主维护 agent 参考架构。采用 Apache-2.0 许可，无面向终端用户的安装步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可复用的构建/测试/发布 CI/CD 工作流
-- issue-labeler：LLM 驱动的 issue 分类与白名单打标
-- strands-command：在 GitHub Actions 中运行 Strands agent
-- 跨仓库共享的脚本与工具集
+- 提供可复用的构建/测试/发布 CI/CD 工作流
+- issue-labeler：用 LLM 分类 issue 并按白名单打标签
+- strands-command / strands-factory action：在 GitHub Actions 中运行 Strands agent，支持 OIDC 认证
+- strands-factory：部署到自有 AWS 账户的自主维护 agent 参考架构
 
 ## 适用场景
 
-- 为 Strands Agents 各仓库复用统一 CI/CD 流程
-- 自动分类和标注 GitHub issue
-- 在 CI 中运行 Strands agent 执行任务
+- 为 Strands Agents 系列仓库统一 CI/CD 流程
+- 在 GitHub 工作流中自动为 issue 分类打标
+- 在 GitHub Actions 中运行 Strands agent 完成自动化任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `86e2029645c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c2b11b42bbad` · [字段定义](../../DATASET.md)*

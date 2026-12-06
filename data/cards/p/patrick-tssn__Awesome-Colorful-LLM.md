@@ -2,9 +2,9 @@
 
 ⭐ 132 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/patrick-tssn/Awesome-Colorful-LLM) · 个人维护
 
-**LLM 多模态研究资源清单：覆盖视觉、音频、Agent、机器人等域**
+**面向研究者的 LLM 多模态研究论文与资源策展清单**
 
-以 awesome 清单形式组织的 LLM 驱动多模态研究资源汇编，按视觉（图像/视频/3D/文档/视觉编码器）、音频、Agent、机器人、基础科学等章节组织；每章节收录相关仓库链接（多为其他 awesome 清单、论文列表与综述）并附教程链接，正文以链接列表为主，定期更新相关合集。
+一个 awesome 类知识聚合仓库，按 Vision（图像/视频/3D/文档/视觉编码器）、Audio、Agent、Robotics 等领域组织 LLM 相关的论文清单、数据集与基准、开源项目及教程（如 CVPR2020-2024 Tutorial 链接）。主体为论文阅读列表的分类目录，并收录大量同类 awesome 清单作为相关资源索引，各条目附带 GitHub 动态徽章。内容以英文组织，本身不提供可运行的软件或安装流程。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 Vision/Audio/Agent/Robotic 等领域分章节组织资源链接
-- 收录大量其他 awesome 清单与综述仓库并附说明
-- 包含 CVPR2020-2024 多模态教程链接
+- 按 Vision/Audio/Agent/Robotics 等领域分类组织论文与资源
+- 覆盖图像理解、生成、视频、3D、文档理解与视觉编码器子类
+- 收录 CVPR2020-2024 相关 Tutorial 链接
+- 聚合数十个同类 awesome 清单作为相关资源索引
 
 ## 适用场景
 
-- 查找多模态 LLM 各方向的论文与资源清单
-- 调研 vision-language、agent、机器人等方向的综述
-- 了解 CVPR 近年多模态教程内容
+- 查找某个多模态方向（视觉/音频/机器人）的论文阅读清单
+- 调研 LLM 驱动的 Agent 研究进展时获取论文索引
+- 为综述或课题调研寻找相关数据集与基准的入口
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: awesome-colorful-ai Colorful Multimodal Research
 > L7: Welcome to our meticulously assembled anthology of vibrant multimodal research, encompassing an array of domains inc
-> L9: ## 📚 Table of Contents
+> L17: Collection of works about Image + LLMs, Diffusion, see Image for details
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f8ebf9705e39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8c6f1099511b` · [字段定义](../../DATASET.md)*

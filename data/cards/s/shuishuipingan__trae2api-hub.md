@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shuishuipingan/trae2api-hub) · [官网](https://trae2api-hub-eybpg15659n.qoder.zone/) · 个人维护 · 中文 README
 
-**为自托管用户提供 Trae 双区多账号的 OpenAI 兼容网关**
+**自托管者的 Trae 双区多账号 OpenAI 兼容反代网关**
 
-将 Trae 国际版与国内版的原生模型服务封装为 OpenAI 兼容 API 的反向代理网关，支持 Chat Completions、Responses（Codex/Claude Code）与 Anthropic Messages 三种协议。核心机制包括：浏览器 OAuth 导入账号的双区账号池、按模型归属自动换区路由、API Key 级白名单与日配额、额度预警与自动降级，以及带 8 个页签的 Web 监控看板。标准库实现，CN/INTL 推理链路零 pip 依赖；国际版 1.0.0 起直连官方接口，不再依赖 Trae 桌面版。企业版账号未接入。
+将 Trae 国际版与国内版的原生模型服务封装为 OpenAI 兼容 API 的自托管网关，提供 /v1/chat/completions、/v1/responses 与 /v1/messages 三种协议端点。机制上维护双区账号池（权重、冷却、自动轮换、会话亲和），支持按 Key 的模型白名单与日配额、额度预警与自动降级、配置备份恢复、版本一键更新，并内置 8 页签 Web 看板。限制：仅支持个人账号，企业版账号显式拒绝；可选 Qoder CN 上游需额外凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 双区账号池：多账号、权重、冷却、失败重试与自动轮换
-- API Key 治理：模型通配白名单、日配额、用量透视
-- 额度预警 + 自动降级，响应头 X-Trae-Degraded 标记
-- 玻璃拟态 Web 看板与配置一键备份/恢复
+- 双区账号池：权重、冷却、失败重试、自动轮换与会话亲和
+- OpenAI Chat Completions/Responses 与 Anthropic Messages 协议端点
+- Key 级模型白名单（fnmatch 通配）、日请求/Token 配额
+- 额度预警与自动降级，响应头 X-Trae-Degraded 标记
 
 ## 适用场景
 
-- 把 Trae 账号封装成 OpenAI 兼容接口供 Cursor、Claude Code 等客户端调用
-- 团队内分发受白名单与日配额约束的 API Key
-- 管理多个 Trae 账号的额度并在耗尽时自动切换备用模型
+- 给 Cursor、Claude Code 等客户端接入 Trae 双区账号
+- 团队内按 Key 分配模型白名单与每日配额
+- 额度耗尽时自动切换备用模型保持服务可用
+- 通过看板监控各 Key 的 Token 用量与延迟
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L11: **Trae2API-Hub** 把 Trae **国际版**与**国内版**的原生模型服务封装成标准 **OpenAI 兼容 API**，支持 Chat Completions、Responses（Codex / Claude 
 > L67: - OpenAI **Chat Completions**：`/v1/chat/completions`
-> L77: - 单进程、标准库实现，CN/INTL 推理链路零 pip 依赖
+> L78: - Docker Compose / GHCR 多架构镜像（amd64 + arm64）
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b2be9e3bc4eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `0f3874a6140c` · [字段定义](../../DATASET.md)*

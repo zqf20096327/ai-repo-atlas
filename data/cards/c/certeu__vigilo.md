@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · EUPL-1.2 · 推送 2026-12-03 · [GitHub](https://github.com/certeu/vigilo) · 组织维护
 
-**对自有应用做 AI 驱动安全评估的多用户平台**
+**面向自有应用的 AI 智能体安全评估平台，出具证据支撑的报告**
 
-CERT-EU 开发的安全评估平台，以 API、worker 与 UI 的多用户 Web 平台运行，提供两种模式：白盒模式接收代码仓库（上传或 GitLab），由 agent 团队走 survey→plan→investigate→prove→review→patch→report 流程，产出带证据的发现与经复核的补丁分支；灰盒模式无需源码，仅提供应用地址与测试账号，由自治 agent 探索并验证。每条发现附可复现证据、严重性依据、修复与复测流程，另输出 ModSecurity/nginx/Apache 防御规则。README 标注为实验性软件，容器、云与 AI-agent 评估尚未实现。
+由 CERT-EU 构建的多用户 Web 平台（API、worker、UI），用 AI 智能体对自有应用做安全评估并提供证据。两种模式：白盒模式接收源码仓库（上传或 GitLab），经 survey/plan/investigate/prove/review/patch/report 流水线产出经验证的补丁分支；灰盒模式只需应用地址与登录方式，由推理智能体按观察-假设-验证循环自主测试。智能体通过 append-only findings ledger 协调，方法学存于 Markdown playbook，每条发现附带可复现证据、独立复测、严重性依据与修复/重测步骤，并为防御者生成 ModSecurity/nginx/Apache 规则。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ CERT-EU 开发的安全评估平台，以 API、worker 与 UI 的多用户 Web �
 
 ## 能力要点
 
-- 白盒七阶段流水线：survey、plan、investigate、prove、review、patch、report
-- 灰盒 agent 循环 observe→understand→hypothesise→act→analyse→verify，每条发现附请求/响应证据
-- 以 findings ledger 协调多 agent，方法论以 Markdown playbook（12 个技能）而非硬编码检查存在
-- Safe by design：范围在引擎层于线缆处强制、默认非破坏性、运行可恢复
+- 白盒模式产出每个发现对应的经验证修复分支，可推送为 GitLab merge request
+- 灰盒模式由推理智能体在授权范围内自主探索，引擎层强制执行 scope 与 IP 策略
+- 每条发现附可复现证据、独立复测、分类与重测步骤，报告明确标注覆盖盲区
+- 方法学以 12 个 Markdown playbook 形式组织，运行可中断恢复
 
 ## 适用场景
 
-- 对自有代码仓库做白盒安全评审并获取已验证补丁
-- 无源码的应用（供应商产品/遗留系统）做灰盒安全评估
-- 对自己运营的网络段做主机与服务清单及 TLS/认证检查
+- 对自己负责的 Web 应用、API 或网段做安全评估
+- 无源码的第三方或遗留系统通过灰盒模式评估
 - 为防御方生成 WAF、Web 服务器与检测规则
 
 ## 场景标签
 
-`多智能体` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **AI-driven security assessment of your own applications, built by security people for
-> L17: - **White-box**, when you have the source code: a team of agents reviews it, proves
-> L96: (dedicated test accounts, or a session). Autonomous agents then work through it the way
+> L14: Vigilo is built by **CERT-EU**. It runs as a multi-user web platform (API, worker and
+> L112: Grey-box is not a scanner with a fixed checklist. One reasoning agent works through
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `1638239cc2eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `7b4ed8796616` · [字段定义](../../DATASET.md)*

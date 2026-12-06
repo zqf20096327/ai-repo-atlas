@@ -2,9 +2,9 @@
 
 ⭐ 94 · Dart · MIT · 推送 2026-12-05 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
-**Dart/Flutter 跨端本地 LLM 推理包，统一封装 llama.cpp 与 LiteRT-LM**
+**面向 Dart/Flutter 开发者的端侧 LLM 推理库**
 
-一个 Dart package，通过统一 API 在 Android、iOS、macOS、Linux、Windows 与 Web（实验性）上运行本地 GGUF 模型（llama.cpp 后端）与 .litertlm 包（LiteRT-LM 后端）。功能覆盖流式对话与文本生成、结构化 JSON 输出、工具调用、嵌入、重排、多模态输入、语音识别与合成、文生图（预览）、LoRA 适配器与逐请求 token 统计。构建钩子自动解析原生运行时归档，消费者无需本地 C++ 工具链；模型载入设备后原生推理无需网络。
+llamadart 是一个 Dart 包，通过统一的 Dart API 在 Android、iOS、macOS、Linux、Windows 与 Web 上运行 GGUF 模型（llama.cpp 运行时）与 .litertlm 包（LiteRT-LM 运行时），支持流式生成、结构化 JSON 输出、工具调用、嵌入、重排序、多模态输入、语音转文本/文本转语音与文本生成图像（Preview）。消费者无需本地 C++ 工具链，构建钩子会在首次构建时解析原生运行时归档；Web 支持为实验性。通过 pub.dev 以包形式分发，附带 Genkit 集成包与 agent skills 安装命令。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一 Dart API 路由 GGUF（llama.cpp）与 .litertlm（LiteRT-LM）两类模型格式
-- 支持流式生成、结构化 JSON、工具调用、嵌入、重排与多模态输入
-- 语音识别（含原生实时 PCM 流式）、语音合成与文本生图（预览）
-- 运行时 LoRA、per-request token 用量与能力检查；Android 支持 NPU/Hexagon HTP
+- 统一 Dart API 背后路由 llama.cpp 与 LiteRT-LM 两种运行时，按模型文件类型自动选择
+- 支持流式生成、JSON Schema 输出、工具调用、嵌入、重排序与多模态输入
+- 原生平台支持语音转文本（含 PCM 实时流）、文本转语音与文本生成图像（Preview）
+- Web 端经 WebGPU 桥运行，支持单线程回退与 COOP/COEP 共享内存配置
 
 ## 适用场景
 
-- 在 Flutter 应用中离线运行本地 LLM 对话与文本生成
-- 移动端集成语音识别、语音合成等多模态能力
-- 在浏览器中通过 WebGPU 桥运行 GGUF 模型
+- 在 Flutter 移动/桌面应用中离线运行本地 GGUF 模型
+- 在浏览器中通过 WebGPU 桥加载并推理 GGUF 模型
+- 在端侧构建带工具调用与结构化输出的聊天助手
+- 在 Android NPU/DSP 上部署 LiteRT-LM 或 Hexagon 加速推理
 
 ## 场景标签
 
-`推理引擎` `语音识别` `语音合成` `多模态` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: `llamadart` is a Dart package for on-device inference. It runs GGUF models
+> L9: macOS, Linux, Windows and the web, behind one Dart API. Web support is
 > L54: Choose direct llamadart, Genkit, or Flutter Edge AI
-> L164: `LlamaBackend()` routes by model file type. After a model loads,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cb26163e5ed6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dd62d0bf81e0` · [字段定义](../../DATASET.md)*

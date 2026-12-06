@@ -2,9 +2,9 @@
 
 ⭐ 75 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/satellite-image-deep-learning/model-training-and-deployment) · 个人维护
 
-**卫星/航拍影像深度学习训练与部署的资源与教程清单**
+**遥感影像深度学习训练与部署的资源清单**
 
-由 satellite-image-deep-learning 维护的链接清单，汇总卫星与航拍影像深度学习的训练最佳实践、大图处理（滑窗、sahi）、评价指标、云 GPU 环境（Colab/Kaggle/lightning.ai/AWS）以及模型部署方式（REST API、gRPC、TorchServe、框架专用 serving）。本体是教程与资源集合，不提供可安装运行的软件，条目指向外部项目与文章。
+以链接列表形式组织的学习资源集：前半部分汇总卫星/航空影像模型训练的最佳实践与教程（多波段数据适配、迁移学习、图像切片与增广、数据集规模、评价指标等），后半部分按部署路径分类（REST API 封装、gRPC、TorchServe、框架专属服务）并收录 Colab/Kaggle 等 GPU 环境。本体为资源索引，不含可运行代码，无安装步骤。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 汇总多波段影像（如 13 波段 Sentinel-2）训练适配的实践与教程
-- 大图推理方法：滑窗、边缘裁剪、sahi 框架合并检测框
-- 列出免费/付费云 GPU 训练环境（Colab、Kaggle、lightning.ai）
-- 覆盖 REST API、gRPC、TorchServe 等模型部署路径
+- 训练最佳实践条目：多波段通道适配、切片处理、增广与批量大小建议
+- 评价指标详解：Precision/Recall/F1/IoU/mAP 及其在目标检测中的适用性
+- 部署路径分类收录：REST API、gRPC、TorchServe、框架专属服务
+- 列出 Google Colab、Kaggle、lightning.ai 等免费/付费 GPU 环境
 
 ## 适用场景
 
-- 查找卫星影像模型训练的实践指南与教程
-- 了解大尺寸遥感影像推理的切片与拼接方案
-- 调研深度学习模型部署到生产的多种 serving 方式
+- 入门卫星影像深度学习时查找训练教程
+- 训练好的模型需要部署为推理 API 时找参考实现
+- 选择目标检测/分割任务的评价指标时查阅定义
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dadd702d746d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e5630a08f9e2` · [字段定义](../../DATASET.md)*

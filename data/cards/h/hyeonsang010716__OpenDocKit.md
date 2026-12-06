@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
 
-**为开发者把各类文档转成 LLM-ready Markdown 的解析库**
+**给开发者的文档转 LLM 可用 Markdown 工具，含韩国 HWP 解析**
 
-Python 库与 CLI，将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、email、图片等格式转换为带结构的 Markdown（表格合并单元格、公式转 LaTeX、图表转数据表）。默认离线确定性运行，无需 GPU 与模型调用；可选接入视觉模型描述图片。内置 IsolatedConverter 以独立 worker 进程限制内存与时间处理不可信上传。提供 LangChain/LlamaIndex loader、MCP server 及 Hermes/Claude Code/Dify/Open WebUI 插件。
+提供单函数 convert_file 的 Python 库与 CLI，将 PDF、Office、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与图片转换为 Markdown，保留表格合并单元格、脚注、公式转 LaTeX 等结构。自带 HWP 5.x 解析器与基于内容的格式检测；不可信文件在带内存/时间限制的隔离 worker 进程中处理。图片与扫描页可接 OpenAI/Claude/Gemini 视觉模型描述；提供 LangChain/LlamaIndex/LightRAG loader、MCP server 及 Dify/Open WebUI 等插件。需 Python 3.12+；遗留 .doc/.ppt 的图片需装 LibreOffice。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Python 库与 CLI，将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTM
 
 ## 能力要点
 
-- 从零编写的 HWP 5.x 解析器与 CP949 检测，支持韩式表格文档
-- 默认离线确定性转换，无 ML 模型与 GPU，依赖均为 MIT/BSD/Apache 类许可
-- IsolatedConverter 以 worker 进程隔离，限制内存/时间应对 zip 炸弹等风险
-- 提供 LangChain/LlamaIndex 集成、MCP server 与 Dify/Hermes/Claude Code/Open WebUI 插件
+- 从头实现的 HWP 5.x/HWPX 解析器，支持 CP949 检测与 NFC 归一化
+- 按内容而非扩展名检测格式，对 zip 炸弹等做边界限制并在隔离进程运行
+- 图片可接 OpenAI/Claude/Gemini 视觉模型描述或仅转录文字
+- 提供 LangChain/LlamaIndex/LightRAG loader 与 MCP server
 
 ## 适用场景
 
-- 把 HWP/老 Office 等格式文档转成 Markdown 供 RAG 系统索引
-- 在服务端安全解析用户上传的不可信文档
-- 通过 MCP server 让 Claude/Cursor 等 agent 读取本地文档
-- 在 Dify 工作流中为 LLM 节点准备文件内容
+- 把韩国办公的 HWP 报告转成 LLM 可读的 Markdown
+- 为 RAG 流水线按页/幻灯片/工作表切分文档
+- 在服务端安全处理用户上传的不可信文件
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Python 库与 CLI，将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTM
 ## 证据(README 行号)
 
 > L3:  Turn any document into clean, LLM-ready Markdown.
-> L122: ### LangChain, LlamaIndex and MCP
-> L133: opendockit-mcp --root ~/Documents     # MCP server: Claude, Cursor and other agents read your documents as Markdow
+> L45: - **At home in Python.** One `pip install` and one function. There are loaders for LangChain, LlamaIndex and
+> L141: opendockit-mcp --root ~/Documents     # MCP server: Claude, Cursor and other agents read your documents as Markdow
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `188ff5504601` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `cafb70e17b96` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
 
-**本地 LLM 推理引擎：CLI 与 OpenAI 兼容 API 网关，面向 Agent 与边缘场景**
+**给开发者和 Agent 场景的本地 LLM 推理引擎与 API 网关**
 
-用 Rust 与 C 编写的本地推理引擎，运行 Safetensors decoder 模型，提供 CLI 聊天与 OpenAI 兼容的 /v1/chat/completions 端点（SSE 流式、tool calls、API keys）。核心机制包括 Ant 分层内存（按页在 VRAM/RAM/Disk 间调度张量常驻）、原生 CPU 后端（mmap BF16 权重、AVX2、int8 KV cache、LRU KV-prefix 缓存）与可选 Vulkan GPU 后端；内置 MCP server 与 client，支持 agentic 循环调用 MCP 工具。不支持 GGUF；需从源码编译，Windows 走 WSL2。
+用 Rust 和 C 编写的本地语言模型推理工具，提供 CLI 聊天与 OpenAI 兼容 API 网关两种形态。核心机制包括 Ant 分层内存（按张量在 VRAM/RAM/Disk 间调度真实页）、双后端（原生 CPU 与可选 Vulkan GPU）、Safetensors 权重输入与自描述 prepared 模型格式（cheetah init 转换，不支持 GGUF）。内置 MCP 双向支持（serve 内置 MCP server，CLI 可作为 MCP client 进入 agentic loop）。构建需 Rust 工具链、C 编译器与 Git，Linux/macOS/WSL2 可用，无预编译安装包。
 
 ## 筛选速览
 
@@ -14,26 +14,26 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Ant 分层内存：按 tensor 页级管理 VRAM/RAM/Disk 常驻
-- OpenAI 兼容 API 与双向 MCP（serve 内置 MCP server，CLI 可作 MCP client）
-- 原生 CPU 后端 + 可选 Vulkan GPU 后端，支持 F32/F16/BF16/Q8/Q4 精度
-- 声明式模型注册表，覆盖 Qwen2/Qwen3/Llama/Gemma/Mistral/Mixtral/Phi
+- OpenAI 兼容 /v1/chat/completions 端点，支持 SSE 流式、tool calls 与 API keys
+- Ant 分层内存：按页在 VRAM/RAM/Disk 间调度张量驻留
+- CPU 与 Vulkan 双后端，支持 Qwen2/Qwen3/Llama/Gemma/Mistral/Mixtral/Phi 架构
+- MCP 双向支持：serve 内置 MCP server，CLI 亦可作 MCP client
 
 ## 适用场景
 
-- 在无网络的本地环境运行小型模型做推理
-- 为本地 Agent 提供 OpenAI 兼容端点或 MCP 服务
-- 在 VRAM 有限的设备上通过分层内存运行较大模型
+- 在本地机器上运行小参数量 LLM 进行聊天推理
+- 为本地 Agent 提供 OpenAI 兼容的推理后端
+- 通过 Vulkan 在有 GPU 的设备上运行推理并控制 VRAM 占用
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2ad0c55020eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `36bd3a463f91` · [字段定义](../../DATASET.md)*

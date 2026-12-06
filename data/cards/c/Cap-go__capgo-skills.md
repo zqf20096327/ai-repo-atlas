@@ -2,9 +2,9 @@
 
 ⭐ 79 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Cap-go/capgo-skills) · [官网](https://capgo.app) · 组织维护
 
-**为 AI 编码 agent 提供的 Capacitor 应用开发技能包**
+**为 AI 编码 agent 提供 Capacitor 移动开发技能包**
 
-由 Capgo 维护的 agent 技能集合：将构建、插件、迁移、升级、调试、测试、安全、发布、热更新等 Capacitor 全生命周期任务封装为技能指令，供 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等 AI 编码 agent 加载使用。安装方式包括 npx skills.sh、Claude Code 插件市场、Gemini CLI 扩展及 Cursor/Codex 市场清单；可另连接 Capgo MCP 服务器管理应用、渠道与构建。版本随 Capacitor 大版本对齐，仅最新大版本持续维护。
+Capgo 维护的 Capacitor 技能集合，将移动应用开发各环节打包为可安装的技能指令，覆盖构建、插件、迁移、升级、调试、测试、安全、发布与热更新等生命周期阶段。通过 npx skills.sh、Claude Code 插件市场、Gemini CLI 扩展、Cursor/Codex 插件市场安装，并可连接 Capgo MCP 服务器管理应用、渠道、bundle 与构建。版本跟随 Capacitor 主版本，仅最新大版本持续维护。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 Build/Plugins/Migrate/Upgrade/Debug/Test/Security/Publish/Live updates 等生命周期阶段的技能
-- 支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 多种 agent 安装通道
-- 提供托管与本地两种 Capgo MCP 服务器接入方式
-- 技能按任务自动激活（如安全扫描、单元测试、Capgo CLI 使用）
+- 按生命周期组织的技能目录：构建/插件/迁移/升级/调试/测试/安全/发布/热更新
+- 支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 多种 agent 安装方式
+- 提供 Capgo MCP 服务器（托管与本地）管理应用、渠道与构建
+- 含 Capacitor v4 到 v9 的逐版本升级技能
 
 ## 适用场景
 
-- 用 Claude Code 等编码 agent 开发和维护 Capacitor 应用
-- 把现有 Web 应用/PWA 或 Cordova 项目迁移为 Capacitor 应用
-- 通过 agent 执行热更新发布、渠道与包管理
-- 为 Capacitor 应用配置推送、深链、离线优先等功能
+- 用 AI 编码 agent 从 Web 应用迁移生成 Capacitor 应用
+- 让 agent 执行 Capacitor 大版本升级与插件迁移
+- 通过 agent 管理 Capgo 热更新发布流程
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9: Agent skills for building, shipping, and maintaining Capacitor apps with AI coding agents (Claude Code, Codex, Curso
-> L13: **Build Capacitor apps with AI, ship updates instantly.** Browse the catalog at capgo.app/skills and the agent setu
-> L31: 1. Install the skills (see Installation for Claude Code, Codex, Cursor, and Gemini CLI plugin options):
+> L11: These skills are maintained by Capgo, the AI-ready platform to build, ship, and maintain Capacitor apps: Capacitor 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eb5c07050036` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c96f95fa6f6c` · [字段定义](../../DATASET.md)*

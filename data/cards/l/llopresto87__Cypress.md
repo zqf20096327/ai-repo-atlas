@@ -2,9 +2,9 @@
 
 ⭐ 133 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/llopresto87/Cypress) · 个人维护
 
-**给 AI 编码工具安装多角色专家工作流与知识图谱的种子包**
+**给 AI 编码工具安装一套多角色 Agent 工作流规范的种子文件**
 
-CYPRESS 是一个安装器，向用户已有的 AI 编码工具（Claude Code、opencode、Prime Agent 等）所在仓库写入指令文件、Markdown 方法文件和少量 Python 脚本（仅需 Python 3.14 标准库）。它本身不是库、服务或模型。安装后用户粘贴一条入口提示，会话读取仓库并构建渐进发现的知识图谱；方法要求按风险分级（T0-T3）决定流程、先写规格与失败测试、把需要干净上下文的步骤交给子 agent。多数规则由模型自愿遵循，仅少数由 linter/hook 校验。
+一个面向既有 AI 编码工具（Claude Code、opencode、Prime Agent 等）的安装器：向仓库写入指令文件、Markdown 方法文本与少量仅依赖 Python 标准库的脚本，为会话提供按角色划分的专家团队、命名协议和渐进式发现的知识图谱。会话按任务风险分级（T0–T3）决定流程强度，要求先写规格、变更附证据、干净上下文的步骤交给子 Agent。多数机制是对模型的请求而非工具强制；每次会话约有 66 949 字节的常载内容开销，实测单任务多耗约 11% token。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ CYPRESS 是一个安装器，向用户已有的 AI 编码工具（Claude Code、
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 向仓库写入内核指令文件、协议方法与渐进发现知识图谱
-- architect/tester/reviewer 等按角色定义的多 agent 分工
-- 按 T0-T3 风险分级决定规格、测试与评审流程强度
-- README 明确列出多数机制为「请求而非强制」及未测量项
+- 写入 CLAUDE.md/AGENTS.md 内核文件、.claude/ 目录与 docs/graph/ 知识图谱骨架
+- 按风险分级（T0–T3）的协议化工作流，含 architect/tester/reviewer 等子 Agent 角色
+- 渐进式披露：会话先读路由索引，仅加载任务所需的图谱节点
+- install.sh 仅放置文件，不修改应用源码、.gitignore、git 历史或 CI
 
 ## 适用场景
 
-- 在已有 AI 编码工具的仓库中建立规格先行、测试先行的流程
-- 让多个会话共享渐进加载的项目知识图谱以控制上下文
-- 按任务风险决定多 agent 评审与委派的严格程度
+- 在现有仓库中为 AI 编码会话建立规格先行、测试先做的工作流程
+- 让多会话共享知识图谱，避免每次重读代码
+- 按任务风险控制 AI 编码的流程开销
 
 ## 场景标签
 
-`多智能体` `知识图谱` · 领域:Agent 开发
+`编码 Agent` `知识图谱` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: CYPRESS is an installer that gives the AI coding tool you already use a written way of working on your repository. I
 > L11: It is for developers who work in a code repository through a coding harness the installer supports: Claude Code, Pr
-> L56: CYPRESS is a written workflow, not a program. The session reads which steps a task needs and in what order, carries
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `40deaeb2492b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aeff868c6fc9` · [字段定义](../../DATASET.md)*

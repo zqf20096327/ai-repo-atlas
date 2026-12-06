@@ -2,9 +2,9 @@
 
 ⭐ 87 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
-**在多个 AI 编码代理间移交并恢复会话上下文的本地 CLI**
+**跨 AI 编码代理传递会话上下文并恢复工作的 CLI**
 
-catchup 是一个本地优先的命令行工具，用于在 AI 编码代理之间交接会话上下文：读取本地会话记录生成干净的 Markdown，通过 fork 在同一代理或不同代理中恢复工作（如把 Claude Code 会话交给 Codex）。支持按关键词搜索历史会话、按 id 打开会话、保留失败的工具调用记录；提供配额到期前的提示（statusline 显示与 Codex 回合结束提醒）。只读除 fork 外，一次只处理一个代理，不合并历史。
+本地运行的命令行工具，读取 Claude Code、Codex、Cursor、Cline 等编码代理的本地会话记录，转为 Markdown 并支持用 fork 在同一或另一代理中恢复工作；提供关键词检索历史会话、按 ID 打开、读取压缩后上下文、配额用尽前提示等机制。免账号、无托管服务，MIT 许可；部分代理（如 Amp、Grok Bot）不能作为交互式启动目标。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ catchup 是一个本地优先的命令行工具，用于在 AI 编码代理之�
 
 ## 能力要点
 
-- 读取本地会话生成 Markdown，跨代理恢复工作（fork --into）
-- 按关键词跨项目、跨代理搜索会话并列出最近会话
-- 支持 14 种代理（Claude Code、Codex、Cursor、Cline、Kimi 等）
-- Devin 网页会话导入：API key 仅发送到 api.devin.ai 且不存储
+- 跨代理会话交接：catchup fork --into 可在不同代理间迁移会话
+- 关键词检索历史会话（--all-dirs -q）并按 ID 打开
+- 读取本地会话为干净 Markdown，支持 --agent 详细形式含失败工具调用
+- 配额可见性：状态栏显示与用尽前提醒
 
 ## 适用场景
 
-- 代理达到用量上限时，把当前会话一键移交到另一个代理继续
-- 中途切换工具或捡起旧任务时，避免重新解释整个工作背景
-- 在干净上下文中回顾过去会话的工作内容
-- 为 shell 脚本与 CI 集成 fork 并处理其退出状态
+- Claude Code 用量达到限制后把会话交给 Codex 继续
+- 任务中途换用另一个编码代理而不重新描述需求
+- 按关键词找回并恢复较早的工作会话
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: `catchup` is a local-first CLI that hands off session context between AI coding agents. It reads a local session int
-> L11: Works with **Claude Code**, **Codex**, **Copilot CLI**, **Cursor**, **Cline**, **Kimi**, **Antigravity**, **OpenCod
+> L5: Coding agents pass a session transcript through a handoff machine
+> L7: `catchup` is a local-first CLI for cross-agent session handoff: move a coding session from Claude Code to Codex, Cur
+> L11: Works with **Claude Code**, **Codex**, **Copilot CLI**, **Cursor**, **Cline**, **Antigravity**, **OpenCode**, **Pi 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4fd86048a33a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5855c41b657b` · [字段定义](../../DATASET.md)*

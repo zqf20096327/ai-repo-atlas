@@ -2,15 +2,15 @@
 
 ⭐ 116 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/26zl/cybersec-toolkit) · 个人维护
 
-**为安全从业者一键安装 670+ 工具并由 AI agent 经 MCP 沙箱驱动**
+**一条命令装 670+ 安全工具，MCP 沙箱供 AI 客户端调用**
 
-面向 Linux/Termux 的安全工具集：一条命令在 Debian/Ubuntu/Kali/Parrot、Fedora/RHEL、Arch、openSUSE 与 Termux 上安装 670+ 工具（18 模块、15 profile）。核心机制是 MCP 服务器：Claude Code、Codex、Gemini CLI、OpenCode 等客户端经其发现、推荐并执行工具，默认在每会话一次性 Kata Containers VM 中运行，配有 allowlist、参数检查、网络策略、哈希链审计日志与默认关闭的外部目标/脚本执行开关。另含 880 个 agent skills（31 自著、849 策展）覆盖 CTF、渗透、赏金、DFIR、蓝队。安装器不支持 macOS/原生 Windows。
+面向 Linux/Termux 的网络安全工具集：一条命令安装 670+ 工具（18 模块、15 配置档、12 种安装方式），覆盖 Debian/Ubuntu/Kali/Parrot、Fedora/RHEL、Arch、openSUSE 与 Termux。核心机制是 MCP 服务器（15 个工具），让 Claude Code、Codex、Gemini CLI 等 MCP 客户端在默认的一次性 Kata Containers 沙箱 VM 中发现、推荐并执行工具，带 allowlist、参数校验、网络策略与哈希链审计日志；另含 880 个 agent 技能。C2/钓鱼框架默认关闭，需 --include-c2。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一条命令安装 670+ 工具（18 模块、15 profile、12 种安装方式）
-- MCP 服务器提供 15 个工具，默认在一次性 Kata VM 沙箱中执行
-- 880 个 agent skills 覆盖 CTF、渗透测试、赏金、DFIR、蓝队
-- governed execution：allowlist、无 shell 调用、速率限制、哈希链审计日志
+- 一条命令安装 670+ 安全工具（18 模块/15 配置档）
+- MCP 服务器提供 15 个工具的受治理执行路径
+- 默认在带独立内核的一次性 VM 沙箱中运行工具
+- 880 个 agent 技能（31 自著 + 849 策展）
 
 ## 适用场景
 
-- CTF 比赛中让 AI agent 推荐并运行对应工具链
-- 授权渗透测试中在沙箱内对目标做攻击面梳理
-- DFIR/蓝队场景下对二进制做分诊分析
-- 在 Termux 或已有 Kali/Parrot 机器上补充工具集
+- 在 Kali/Ubuntu 上一键部署 CTF 与渗透测试工具集
+- 让 Claude Code 等 AI 客户端在沙箱里安全地跑扫描与取证工具
+- 按 blueteam/redteam/DFIR 等配置档组织工具链
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: Cybersec Toolkit by 26zl: the security toolkit AI agents can drive. One command installs 670+ tools, and an MCP ser
 > L12: __A security toolkit that AI agents can drive, under rules you set.__ One command installs 670+ security tools on L
-> L21: > __What makes it different:__ most toolkits stop at _installing_ tools. Here an AI can also _drive_ them: infer th
+> L17: |MCP server|15 tools for discovery, advice, and governed execution; external targets and script execution are off b
+> L48: Two entry points share one tool registry. An __operator__ runs the bash installer to put tools on disk: on the host
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `0c821d845520` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c872d50a3a09` · [字段定义](../../DATASET.md)*

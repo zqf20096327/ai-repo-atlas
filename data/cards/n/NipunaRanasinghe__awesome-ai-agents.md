@@ -2,9 +2,9 @@
 
 ⭐ 64 · HTML · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 个人维护
 
-**构建与部署 AI agent 的框架工具策展清单**
+**构建与部署 AI Agent 的框架、工具策展清单**
 
-社区维护的 awesome 清单，收录用于构建和管理 AI agent 的框架、工具与资源。按核心框架、专用 agent（编程/科研/创意/网页与桌面操作/编程语言/语音）与 agent 运维（记忆等）分类组织，每个条目附一句话描述；提供网站浏览入口并接受社区贡献提交项目。清单本身不安装、不运行，仅做条目索引。
+社区维护的 awesome 清单，收录用于构建和部署 AI agent 的框架、工具与资源。按类别组织：核心框架（AutoGen、CrewAI、LangGraph 等多智能体框架）、专项 agent（编码、研究、创意、网页与计算机操作、语音）以及 agent 运维部分。条目以表格形式列出名称、stars 与功能描述，并提供网页版浏览与社区贡献入口。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按核心框架、编程/科研/创意/网页操作/语音等类别组织的条目分类
-- 每条附一句话描述，部分标注语言与 Stars 链接
-- 提供网页版浏览入口与社区贡献渠道
+- 覆盖核心框架、编码/研究/创意/语音/网页操作 agent 等多类条目
+- 提供网页版浏览与社区贡献渠道
+- 条目含 stars 数与一句话功能描述
 
 ## 适用场景
 
-- 为构建多 agent 应用挑选框架
-- 查找特定任务的现成开源 agent（如编码、深度研究）
-- 了解 agent 运维生态（记忆、监控、MCP 工具）
+- 为构建 AI agent 应用选型框架
+- 了解编码类和研究类 agent 生态的现有项目
+- 查找语音 agent 或浏览器自动化 agent 的开源实现
 
 ## 场景标签
 
-`精选清单` `多智能体` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L15: ## Contents
 > L17: ## 🌟 Core Frameworks
-> L67: ## 🚀 Specialized Agents
+> L19: Frameworks for building and managing AI agents.
+> L9: Built by the community — Add your project
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `62a686e98b88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e18694fcdf21` · [字段定义](../../DATASET.md)*

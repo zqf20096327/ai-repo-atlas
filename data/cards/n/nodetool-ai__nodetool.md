@@ -2,9 +2,9 @@
 
 ⭐ 678 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护 · 中文 README
 
-**开源 AI 创作工作室：一句话生成短片并节点化编排**
+**面向创作者的开源 AI 影片工作室，用节点工作流生成并剪辑视频**
 
-NodeTool 是面向 macOS、Windows、Linux 的开源 AI 创作工作室，围绕可编辑节点图组织工作流：Agent 根据一句话生成故事板、角色、分镜与剪辑成片。提供七个编辑器（故事板、剧本、时间线、草图、3D、游戏、节点图），Agent 以工具形式调用各编辑器操作。运行方式包括本地模型、自有 API key 或登录 ChatGPT/Claude/Gemini 订阅计划；支持 MCP 暴露工具、内置向量存储文档检索、TypeScript/Python 自定义节点、Docker 自托管。许可为 AGPL v3；Cloud 版处于 alpha。
+NodeTool 是一个开源（AGPL-3.0）的桌面 AI 工作室，覆盖 macOS/Windows/Linux。用户从一句话生成故事节拍、分镜静帧、视频片段并在时间线上剪辑；Agent 可通过自然语言搭建工作流、改写分镜、配音、修补失败步骤，各编辑器将操作暴露为工具。项目底层是节点图：拖入类型化端口连接图像/视频/音频/文本模型，工作流可复用和批量运行。模型可通过自有 API key 按列表价付费、登录 ChatGPT/Claude/Gemini 订阅计划使用，或在本机硬件运行开放权重模型（Ollama/MLX/GGUF）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ NodeTool 是面向 macOS、Windows、Linux 的开源 AI 创作工作室，围绕
 
 ## 能力要点
 
-- 一句话生成故事板、分镜静帧与视频剪辑，按镜头批准后才生成视频
-- 节点工作流支持类型化端口、运行时失效标记与重复运行
-- 通过 MCP 将工具暴露给 Claude Desktop/Claude Code/Codex 等外部 agent
-- 支持 OpenAI、Anthropic、Gemini、FAL、KIE、Replicate、ElevenLabs、HuggingFace 及 Ollama/MLX/GGUF 本地运行
+- 七个共享项目的编辑器：分镜、剧本、时间线、画板、3D、游戏、节点图
+- Agent 将编辑器操作暴露为 MCP 工具，可由 Claude Desktop/Claude Code/Codex 驱动
+- 支持自有 API key、订阅计划登录或本地开放权重模型（Ollama/MLX/GGUF）
+- 提供 Docker 自托管、RunPod/Vast GPU worker 扩展
 
 ## 适用场景
 
-- 从一句话剧本生成带分镜与配音的短片
-- 搭建可复用的多模态图像/视频/音频生成工作流
-- 用自有 API key 或订阅计划控制生成成本
-- 自托管部署并租用 GPU worker 扩展工作流
+- 从一句话生成短片并逐镜头分镜、配音、剪辑
+- 保存可复用的工作流批量生成视频变体
+- 在分层画板上绑定模型进行局部生成与修补
+- 构建 2D/3D 小游戏并导出独立网页播放器
 
 ## 场景标签
 
-`工作流自动化` `图像生成` `视频生成` `多模态` · 领域:效率与自动化
+`工作流自动化` `视频生成` `图像生成` `图像视频处理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: **The open-source AI studio you actually control.** Storyboard, generate, and
-> L65: Underneath, a planner turns an objective into a DAG of steps, executors walk it
+> L26: One sentence becomes a short film. The agent outlines the story, designs the
+> L257: |**Every major provider**|OpenAI, Anthropic, Gemini, FAL, KIE, Replicate, ElevenLabs, HuggingFace, plus generated 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b3cbc8026525` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6299592dece5` · [字段定义](../../DATASET.md)*

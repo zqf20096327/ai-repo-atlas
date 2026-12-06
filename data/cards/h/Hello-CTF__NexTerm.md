@@ -2,9 +2,9 @@
 
 ⭐ 67 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Hello-CTF/NexTerm) · [官网](https://nexterm.work) · 组织维护 · 中文 README
 
-**可自托管的运维终端工作台，带 AI 助手排查问题**
+**面向服务器运维者的自托管一体化终端工作台**
 
-面向服务器运维的一体化终端工作台：提供持久终端、命令块与历史回放、分屏与布局模板、SFTP 远程文件、Docker、MySQL/PostgreSQL/Redis 管理、端口转发、主机监控、RDP/VNC 连接，以及从 Termius/PuTTY 等迁移导入主机。AI 部分为可选功能：AI 助手读取终端、文件与容器内容辅助排查，写操作需用户确认；用户可自行接入任意 OpenAI 兼容模型或经 Anthropic Messages API 接入 Claude。桌面端提供多平台安装包，服务端可自托管并支持多用户、双因素认证与审计日志。
+一个可自托管的终端工作台，覆盖 SSH、WinRM、Telnet、SFTP、Docker、MySQL/PostgreSQL/Redis 管理与端口转发、主机监控等运维功能。AI 部分：助手可读取终端、文件和容器排查问题，写操作需用户确认；模型可在设置中接入任意 OpenAI 兼容接口或 Anthropic Messages API 的 Claude。支持多用户、双因素认证、审计日志与加密同步。桌面端提供 Windows/macOS/Linux/Android/iOS 安装包，服务端通过脚本部署。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- AI 助手读取终端、文件和容器排查问题，写操作经用户确认
-- 支持接入任意 OpenAI 兼容模型与 Anthropic Messages API
-- 持久终端：断网或关闭 App 后继续运行并补回输出
-- 从 OpenSSH 配置、Termius、PuTTY、MobaXterm、Xshell、SecureCRT 导入主机
+- AI 助手读取终端、文件和容器排查问题，写操作需确认
+- 持久终端：断网或关闭后回来接管并补回输出
+- 支持 OpenSSH、Termius、PuTTY 等多种来源导入主机
+- 多平台安装包与服务端自托管（多用户、2FA、审计日志）
 
 ## 适用场景
 
-- 统一管理多台服务器的 SSH/WinRM 终端与凭据
-- 用 AI 助手在终端里辅助定位容器或日志问题
-- 自托管多用户环境，带双因素认证与审计日志
-- 从 Termius/PuTTY 等工具迁移主机配置
+- 集中管理多台服务器的 SSH/WinRM 终端会话
+- 让 AI 助手帮忙排查服务器与容器问题
+- 用服务端在多设备间同步主机配置与凭据
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发运维/终端工具
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2b8952a34691` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `746c5c68d524` · [字段定义](../../DATASET.md)*

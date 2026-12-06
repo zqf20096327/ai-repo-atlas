@@ -1,10 +1,10 @@
 # cold-atom/Orca
 
-⭐ 70 · GDScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cold-atom/Orca) · [官网](https://aiorca.dev) · 个人维护
+⭐ 70 · GDScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cold-atom/Orca) · [官网](https://aiorca.dev) · 组织维护
 
-**面向 Godot 开发者的 AI 编码 agent 编辑器插件，受控改代码**
+**嵌入 Godot 编辑器的安全优先 AI 开发 Agent 插件**
 
-以 Godot EditorPlugin 形式内嵌于编辑器的 AI 开发 agent：可检查活动场景、节点、脚本、项目设置与依赖，提出 Godot 感知的修改并在应用前验证。工作流分只读 Plan 模式与默认逐条审阅的 Work 模式，修改前检查过期/未保存文件，可回滚；运行游戏在受限的 Orca 自有进程内完成。接入方式支持 Orca Cloud、自带 API key 或本地 OpenAI 兼容服务器；项目访问限制在 res:// 内，需 Godot 4.7.2。
+以 Godot EditorPlugin 形式运行在编辑器内的 AI 编码 Agent：可读取活动场景、节点、脚本、项目设置与依赖诊断，生成 Godot 感知的修改提案；Plan 模式只读，Work 模式默认逐项 Apply/Reject 审核后才写入，应用前校验过期或未保存文件，支持带检查点的 Auto apply 与有界运行时验证。接入方式包括 Orca Cloud、自备 API key 或 Ollama/LM Studio 等本地 OpenAI 兼容服务器。仅面向 Godot 4.7.2 项目，不定位为通用聊天机器人。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Plan（只读）/Work（审阅后应用）双模式，变更可回滚
-- 支持 Ollama/LM Studio 等本地 OpenAI 兼容服务器，无需 API key
-- 项目访问限定 res://，保护符号链接与自身插件目录
-- 受限的 Orca 自有进程运行场景并捕获诊断
+- Plan 只读 / Work 审核写入的两阶段工作流，变更可回退
+- 项目访问限定在 res:// 内，保护符号链接与自身插件目录
+- 支持 Orca Cloud、多家托管 Provider 及 Ollama/LM Studio 本地模型
+- 有界的 Orca 自有游戏进程运行与诊断捕获
 
 ## 适用场景
 
-- 在 Godot 编辑器内让 AI 提出并审阅场景/脚本修改
-- 用本地模型在不暴露 API key 的情况下驱动编码 agent
-- 多步骤任务中维护检查清单并回看项目对话历史
+- 在 Godot 编辑器内让 AI 提出并经审核后修改场景与脚本
+- 接入本地 Ollama/LM Studio 模型做离线开发辅助
+- 需要逐项审批 AI 代码改动、防止误写未保存文件的工作流
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L26: Orca is an MIT-licensed AI agent built directly into the Godot editor. It combines project exploration, editor awar
-> L40: - **Plan mode** is read-only. **Work mode** defaults to reviewed changes with Apply and Reject decisions.
+> L46: - **Plan mode** is read-only. **Work mode** defaults to reviewed changes with Apply and Reject decisions.
+> L97: Orca can connect to local models served by **Ollama**, **LM Studio**, or another OpenAI-compatible server. Start th
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `27550adfddb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fea7482ab077` · [字段定义](../../DATASET.md)*

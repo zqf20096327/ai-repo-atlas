@@ -2,9 +2,9 @@
 
 ⭐ 103 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Stravia-AI/StraviaPlatform) · [官网](https://www.stravia.cn/) · 组织维护 · 中文 README
 
-**本地自托管的 AI 客户端统一网关：接入、路由、观测一站管理**
+**给 AI 编码客户端统一接入点与路由/凭据保护的本地自托管网关**
 
-面向使用 AI 编码客户端或构建 agent 应用的开发者：将 Claude Code、Codex CLI、Gemini CLI、OpenCode 等客户端指向单一本地端点，提供协议转换（OpenAI/Anthropic/Gemini 互转）、优先级分层路由与故障转移、平台执行的内置工具（读取/网页搜索/媒体理解与生成）、461 条离线规则实现的本地凭据脱敏与还原、按 Key 的限流与消费控制、实时请求记录与调试包导出。以 Tauri 桌面应用或无头服务器二进制/容器分发，默认 SQLite，团队可配 PostgreSQL+Redis。
+面向使用 AI 编码客户端或构建 agent 应用的开发者：客户端保持 OpenAI/Anthropic/Gemini 原生协议，指向单一本地监听端口（127.0.0.1:23471），平台负责协议转换、优先级路由与故障转移、平台侧工具执行、按 key 的用量与花费控制、以及出站请求中的密钥替换与还原（461 条离线规则）。以 Rust 编写，提供 Tauri 桌面应用、Docker 容器或无头服务器二进制；默认 SQLite，团队可用 PostgreSQL+Redis。Pre-1.0 阶段，配置格式与数据库兼容性可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一本地端点为多种 AI 客户端提供协议转换、路由与自动故障转移
-- 461 条离线规则实现出站凭据检测、占位符替换与端到端还原
-- 平台工具经 POST /mcp 暴露或按 Key 透明注入，带硬性预算限制
-- 模型供应商以 Wasm 插件形式运行，支持离线导入与签名校验
+- 四种客户端协议的统一端点与跨协议转换、自动故障转移
+- 平台侧运行的工具（文件读取/网页搜索/媒体理解与生成）经 POST /mcp 或透明注入提供
+- 本地凭据保护：461 条离线规则检测替换密钥，答案与工具调用中还原
+- 按 key 的模型绑定、RPM/花费限额与实时请求记录画布
 
 ## 适用场景
 
-- 统一管理多个 AI 编码客户端的模型接入与上游路由
-- 本地保护 API key/凭据不出明文地发给第三方服务
-- 观测每个请求的模型调用、重试、故障转移与工具执行
-- 为团队配置按 Key 的限流、消费额与模型绑定
+- 让 Claude Code/Codex CLI 等客户端共用一个本地网关接入多家模型
+- 多个上游账号间做优先级路由与自动故障转移
+- 在出站模型请求中自动掩码 API 密钥等敏感凭据
+- 团队内做按 key 的花费与 RPM 控制、请求可观测性
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Local-first agent infrastructure — one endpoint for every AI client.**
 > L23: Stravia is local, self-hostable **agent infrastructure** for developers using AI coding clients or building agent-p
+> L36: - **Drop-in endpoint for AI coding clients** — Point Claude Code, Codex CLI, Gemini CLI, or OpenCode at `127.0.0.1:
+> L104: Built-in and plugin-backed support for **OpenAI** *(incl. Codex OAuth)*, **Anthropic** *(API key; Claude Pro/Max s
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d5e018e31e28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `42d4118bf60f` · [字段定义](../../DATASET.md)*

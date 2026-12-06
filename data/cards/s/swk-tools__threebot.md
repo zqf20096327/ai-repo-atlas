@@ -1,10 +1,10 @@
 # swk-tools/threebot
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://bot.swk.tools/) · 个人维护
+⭐ 73 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://bot.swk.tools/) · 组织维护
 
-**自托管个人 AI Agent 应用：在自有机器上运行常驻 Bot**
+**自托管个人 AI agents 应用：在自己机器和订阅上运行 Bot**
 
-基于 T3 Code 构建的开源自托管个人 AI Agent 应用：每个 Bot 是一个长生命周期 T3 线程，带头像、Markdown 记忆文件、定时例程、加密登录保险库、连接应用（Gmail/GitHub/Slack）以及可安装到手机的 PWA 消息应用。Bot 运行在 T3 Code 已登录的订阅或本地模型上，产品本身不转售 AI 服务；需同一机器安装 T3 Code 与 Node 22.18+。提供 macOS/Linux 安装脚本、Windows 安装包与源码运行方式，作为后台服务运行于 127.0.0.1:3780。
+基于 T3 Code 构建的开源自托管个人 AI agents 应用。每个 Bot 是一个长驻的 T3 线程，带头像、Markdown 记忆文件、定时例程、加密登录保管库、可连接应用（Gmail/GitHub/Slack 等），并配有一个可安装到手机的消息 PWA。Bot 运行在 T3 Code 所支持的模型与 agent 上（如 Claude、Codex、本地模型等），Threebot 自身不转售 AI，复用用户已有的 T3 Code 订阅。安装脚本后以 `threebot up` 启动为后台服务，浏览器访问 127.0.0.1:3780，无需数据库，无 Bot 仅是文件夹加 T3 工程。README 声明项目处于早期阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每个 Bot 为长生命周期 T3 线程，含 Markdown 记忆与定时例程
-- 加密 Vault：Bot 可向网站输入密码但不读取密码
-- 可安装 PWA 消息应用，支持通知、搜索与 @ 提及
-- 远程访问支持 Tailscale、Cloudflare 与自有域名+Google 登录
+- 每个 Bot 是长驻 T3 线程：记忆、定时例程、加密 Vault、独立决策
+- 可安装到手机的 PWA 消息应用，支持通知、搜索与 @Bot
+- 远程访问一键配置：Tailscale / Cloudflare / 自有域名+Google 登录
+- 运行在 T3 Code 已接入的 provider 与本地模型上
 
 ## 适用场景
 
-- 在自己机器上运行常驻个人助理 Bot，复用已有 AI 订阅
-- 为 Bot 配置定时例程处理每日任务
-- 通过手机 PWA 与家中运行的 Bot 对话
-- 给 Bot 托管网站登录凭据并限制其询问范围
+- 在自己机器上托管一个有记忆、会定时干活的个人 AI 助手
+- 通过手机消息应用随时与家中的 Bot 对话
+- 让 Bot 连接 Gmail/GitHub/Slack 代办事务
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **Threebot** is an open-source, self-hosted personal AI agents app built on T3 Code. Think Grok Bot, but you host i
-> L74: A Bot is a T3 thread, so it runs on whatever T3 Code runs: Claude, Codex, Cursor, Grok Build, OpenCode, Antigravity
-> L104: The browser app talks only to a small Node gateway, and the gateway talks to T3 Code. There is no database: a Bot 
+> L13: An open-source alternative to Grok Bot, OpenClaw, and hosted personal AI assistants: each Bot is a long-lived T3 th
+> L92: - **A messaging app.** An installable PWA built for phones, with notifications, search, themes and `@` mentions of 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2852963b0bbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `50338704bd3a` · [字段定义](../../DATASET.md)*

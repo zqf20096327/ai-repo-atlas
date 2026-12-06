@@ -1,10 +1,10 @@
 # THUSI-Lab/Awesome-LFMs-Play-Games
 
-⭐ 62 · Python · 推送 2026-11-30 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护 · 中文 README
+⭐ 62 · Python · 推送 2026-11-30 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护
 
-**游戏基础模型研究综述论文的资源清单，面向科研者**
+**游戏领域基础模型综述：研究者的论文资源清单**
 
-随 TMLR 论文《Towards Generalist Game Agents》发布的研究资源集合：收录 210 条唯一资源，按 Dataset、Model、Harness、Benchmark 四个支柱组织，覆盖虚拟世界中的玩家智能体与游戏世界模型研究，以阅读清单和交互式网站形式提供。主收录 2025 年以来的工作，并有按月更新的增量目录（如 2026 年 10 月新增 32 条）。各条目记录日期、来源、发布状态与精度说明。限制：为文献编目，不含可运行代码本体。
+伴随 TMLR 2026 论文《Towards Generalist Game Agents》发布的研究资源聚合仓库，收录 210 条去重资源、257 条类别记录，并持续追加更新（截至 2026 年 10 月新增 32 条）。内容按四个支柱组织：Dataset（可学习经验）、Model（策略与世界模型）、Harness（规划/记忆/控制/适应）、Benchmark（评估协议），每个条目附日期、标题、发表渠道、关键词与论文/项目/代码链接。仓库主体收录 2025 年以来的工作，并注明资源日期精度与发布状态。面向从事游戏智能体与世界模型研究的读者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 210 条唯一资源，按 Dataset/Model/Harness/Benchmark 四支柱组织
-- 伴随 TMLR 2026 论文发布，含 arXiv 链接与项目页
-- 持续更新的增量目录，记录日期精度与发布状态
-- 涵盖世界模型、VLA、游戏智能体 RL 等方向
+- 210 条去重资源按 Dataset/Model/Harness/Benchmark 四支柱组织
+- 收录 2025-2026 年游戏智能体与世界模型论文条目及链接
+- 持续更新的十月增补目录，记录日期与发布状态
+- 提供项目主页与视频概览
 
 ## 适用场景
 
-- 调研游戏智能体与世界模型研究进展
-- 为游戏 AI 论文查找相关工作与引用
-- 跟踪 VLA、世界模型方向的最新发布
+- 调研游戏智能体（game agent）方向的最新论文
+- 查找世界模型与 VLA 相关的代码和模型发布
+- 为综述写作或开题收集基准与数据集线索
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5:  [TMLR 2026] Towards Generalist Game Agents
-> L34: How does one player become more capable across a wider range of games? This survey follows the experience it learns
 > L13:  210 unique resources
+> L34: How does one player become more capable across a wider range of games? This survey follows the experience it learns
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0b2eef0f0e61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `194432b3eac1` · [字段定义](../../DATASET.md)*

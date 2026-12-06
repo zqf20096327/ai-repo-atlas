@@ -2,15 +2,15 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
-**给开发者的终端 LLM 客户端：一个二进制接入 14 家模型**
+**终端里的多模型 LLM CLI：接入 14 家 provider 并内置 coder agent**
 
-Go 编写的命令行 LLM 客户端，以单个二进制分发，可在终端、编辑器（ACP）、MCP 客户端、Telegram/Slack/Discord/WhatsApp、webhooks、gRPC 服务器与 Kubernetes 上运行并共享会话。内置 14 家 provider 与故障转移链、带 50 个工具和 allow/ask/deny 策略的 coder agent、七种质量模式（ReAct、CoVe、Self-Refine 等）与多模型交叉评审的 Mixture-of-Agents、APM 风格仪表盘、记忆/压缩与调度器。提供 Homebrew、go install 等安装方式，Apache-2.0 许可。
+以单个 Go 二进制发布的命令行 AI 客户端：通过统一接口接入 14 个 LLM provider，支持对话中途切换模型与自动故障转移。内置 ReAct 循环的 /coder agent（50 个工具、allow/ask/deny 策略、shadow 仓库检查点）、/moa 多模型交叉评审、七种质量模式、APM 风格实时仪表盘、MCP/ACP 客户端与服务端、Telegram/Slack 等聊天网关、Kubernetes operator，以及本地加密存储的长期记忆（Obsidian vault 形式）。交互、单次管道、浏览器 UI 等多种运行面共享会话。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@ Go 编写的命令行 LLM 客户端，以单个二进制分发，可在终端、
 
 ## 能力要点
 
-- 14 个内置 provider 单一接口，含 fallback 链与 provider 插件扩展
-- coder agent：ReAct 循环 + 50 个内置工具 + 策略门控 + 影子仓库检查点
-- 七种可组合质量模式（ReAct/CoVe/Self-Refine/RAG+HyDE 等）与 /moa 多模型交叉评审
-- 数据 AES-256-GCM 加密存储、无遥测、签名发布与 SBOM
+- 14 个内置 provider 统一接口，支持 fallback 链与 prompt caching
+- /coder agent：50 个工具经 allow/ask/deny 策略管控，编辑有可回退检查点
+- /moa 多模型交叉评审与七模式质量 harness（Self-Refine、CoVe、RAG+HyDE 等）
+- 会话/记忆/工具跨终端、浏览器、聊天应用、gRPC、Kubernetes 共享
 
 ## 适用场景
 
-- 在终端里用一条命令调用不同厂商的 LLM 并中途切换
-- 让 coder agent 在受控策略下读写代码、跑测试并回滚检查点
-- 通过 Telegram/Slack 等渠道访问同一个代理会话
-- 在 Kubernetes 中运行 AIOps operator 监控负载并生成事后报告
+- 在终端里与多个 LLM 对话并随时切换 provider 或模型
+- 让 coder agent 在受控策略下读写代码、跑测试并生成提交信息
+- 通过 Telegram/Slack/Discord/WhatsApp 接入同一个 agent 会话
+- 在 Kubernetes 上运行 AIOps operator 处理事故与修复提案
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`Agent 框架` `Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10:  14 LLM providers · an autonomous coder agent · a seven-pattern quality harness
-> L50: - **The same brain everywhere.** The terminal, a browser UI, editors over ACP, any MCP client, Telegram, Slack, Dis
 > L138: 14 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7e1b997fe4be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3a7093dbfac0` · [字段定义](../../DATASET.md)*

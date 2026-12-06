@@ -2,9 +2,9 @@
 
 ⭐ 3,624 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**让 Claude Code 在用量耗尽后切换本地模型继续工作的代理服务器**
+**让 Claude Code 在用量耗尽后切换到本地模型继续工作**
 
-本项目由一个 Python 代理服务器（proxy/server.py）构成：用 Apple MLX（Linux/Windows 用 llama.cpp）在本地运行开源模型，直接以 Anthropic Messages API 格式（含流式与工具调用解析修复）响应 Claude Code，从而无需 API key 与云端。附带的 keepgoing 脚本可在达到用量限制后于同一终端恢复上次 Claude Code 会话，可选接入 OpenRouter 免费云模型；安装脚本按机器内存自动选模型并生成桌面启动器；还提供 Doctor 诊断脚本、Native Engine 单文件终端编码 agent 及可选插件（语音/浏览器/手机等）。
+一个 Python 代理服务器（proxy/server.py），以 Anthropic Messages API 格式直接响应 Claude Code，用 Apple MLX（Mac）或 llama.cpp（Linux/Windows）在本地运行开源模型，无需 API key。附带的 keepgoing 命令在 Claude 用量达到上限后于同一终端恢复上一次对话到本地或免费云模型；setup 按机器内存自动选模型，并提供 Doctor 诊断脚本、桌面启动器与语音/浏览器/手机等附加组件。依赖已安装的 Claude Code。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 以 Anthropic Messages API 格式直连 Claude Code，无需翻译层
-- keepgoing 命令在同一终端恢复上次 Claude Code 会话
-- 安装脚本按 Mac 内存（8GB–96GB+）自动匹配模型
-- 修复工具调用 JSON 并复用 prompt cache
+- 代理服务器直接说 Anthropic API 格式，无需中间转换层
+- keep going：同一会话从 Claude 恢复到本地或免费云模型
+- 按 Mac 内存自动选择模型档位（8GB 到 96GB+）
+- 支持流式输出、工具调用 JSON 修复与 prompt 缓存复用
 
 ## 适用场景
 
-- Claude Code 用量达到限制后在本地模型上继续同一任务
-- 无网络或不愿将代码发往云端的离线编码环境
-- 在小内存 MacBook 上运行适配的本地编码助手
+- Claude Code 5 小时/每周用量达到上限后继续编码
+- 在离线或隐私要求环境下运行 Claude Code 工作流
+- 在 8-16GB 小内存 Mac 上运行本地编码助手
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` `模型网关` · 领域:Agent 开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L44: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
 > L51:  01. What I built. The glue that makes local models usable inside Claude Code
-> L56: - ⚡ **`proxy/server.py`**: the MLX server. Speaks the Anthropic Messages API with streaming, turns each model's own
+> L148: - 🍎 A Mac with **Apple Silicon** (M1 or newer). On Linux or Windows, see below
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `9be4db06b31b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `5ec12526cf87` · [字段定义](../../DATASET.md)*

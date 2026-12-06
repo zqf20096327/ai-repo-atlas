@@ -2,9 +2,9 @@
 
 ⭐ 93 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**AI agent 的开源授权引擎：动作前检查、人审与审计**
+**为 AI agent 动作提供授权门控与人工审批的开源引擎**
 
-位于 AI agent 与外部动作之间的授权引擎，对每个动作（退款、发邮件、删记录等）返回 allow/deny/human_review/compute 四种决策之一，并通过签名、哈希链的审计日志记录每条决策。决策管线包含提示注入筛查、置信度门控、YAML/Rego/CEL 策略、风险模型与会话污染跟踪，人工审批支持多审核人法定人数与standing grants。引擎以 HTTP API 或 MCP 代理形式接入，自身不强制执行决策，需 agent 侧组件遵守；单进程，状态存于 SQLite。MIT 许可，可自托管，另有托管版。
+Lelu 是部署在 AI agent 与真实操作之间的授权引擎：agent 在执行退款、发邮件、删记录等动作前调用它，返回 allow/deny/human_review/compute 四种决策之一。决策经分层管线（注入检测、置信度门控、YAML/Rego 策略、风险模型），全部写入带哈希链签名的审计日志。提供 TypeScript/Python/Go SDK、MCP server、Next.js 仪表盘，Go 引擎可自托管；不支持自行强制执行决策，需 agent 侧配合。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四种决策结果：allow/deny/human_review/compute
-- 签名哈希链审计日志，支持回放、导出与 SIEM 流送
-- 人工审批绑定到具体调用，支持多审核人法定人数
-- 分层管线：注入筛查、置信度门控、YAML/Rego/CEL 策略、风险模型
+- 四种决策输出：allow/deny/human_review/compute，最严格结果优先
+- 带哈希链签名的可验证审计日志，支持重放、导出证据与 SIEM 流
+- 人工审批绑定具体调用，支持多人法定人数、Slack/Teams/PagerDuty 通知
+- 一次 HTTP 调用即可从任意语言/框架接入，MIT 许可可自托管
 
 ## 适用场景
 
-- 为 agent 的敏感动作（退款、部署、删除）加入人工审批环节
-- 为 Claude Code 等编码 agent 设置编辑放行、安装推送需审核的护栏
-- 留存可验证的决策审计记录用于合规与 SIEM 导出
+- 给 Claude Code 等编码 agent 加护栏：安装/推送/部署动作转人工审批
+- 企业 agent 执行敏感操作前要求人工审核
+- 对 agent 行为留存可审计的决策记录
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI agent 安全/基础设施
 
 ## 证据(README 行号)
 
 > L29: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
 > L36: It's one HTTP call from any language or framework, every decision is written to a signed, hash-chained audit log, a
+> L84: Works with OpenAI, Anthropic, LangChain, LangGraph, CrewAI, Strands Agents, Vercel AI SDK and MCP.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `15ab2ae40d9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c74a95dce13f` · [字段定义](../../DATASET.md)*

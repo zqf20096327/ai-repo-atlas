@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/forjd/better-writing) · [官网](https://skills.sh/forjd/better-writing) · 个人维护
 
-**让 AI agent 写出清晰、具体、有人味文字的 agent 技能**
+**为 AI agent 提供清晰、具体、有人味文风的写作改写技能**
 
-以 SKILL.md 形式分发的 agent 技能，供 Claude Code、Codex、Cursor 等支持 skills 的 agent 调用，用于改写、起草与审阅散文。机制上以用户提供的写作样本作为文风依据，按体裁调节直接度、温度、密度等参数；审计 AI 常见写作套路时带误报白名单；通过预检与护栏禁止编造事实，缺失信息改为占位符或提问。明确声明降低 AI 检测分数不是目标。附带评测工具集（固定样本、检查器、真实模型 runner）与 Claude Code 插件市场安装方式。
+一个供 Claude Code、Codex、Cursor 等可加载技能的 agent 使用的 SKILL.md 写作技能，用于改写、起草和审阅散文：去除 significance inflation、vague attribution、slop 结构等 AI 写作痕迹。核心机制包括以用户写作样本作为风格基准的 voice 校准、按文体调节的 directness/warmth/density/polish 旋钮、禁止编造事实的 guardrails 与 preflight 检查（缺失事实用占位符标注），并自带含 fixtures/checker/model runner 的评估工具。明确声明不以绕过 AI 检测器为目标。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 用户写作样本作为文风依据，按体裁调节直接度/温度/密度/打磨度参数
-- 护栏禁止编造：缺失事实以占位符或提问呈现，不虚构数字与轶事
-- 附带评测 harness：固定样本、检查器与真实模型 runner
-- 支持 npx/bunx CLI、Claude Code 插件市场与手动复制三种安装方式
+- 以用户写作样本为风格基准，按文体设置 directness/warmth/density/polish 旋钮
+- 事实保全 guardrails：缺失信息标注占位符而非编造
+- 附 evaluation harness（fixtures、checker、model runner）
+- 可经 skills.sh CLI、Claude Code 插件或手动复制安装
 
 ## 适用场景
 
-- 让 agent 改写听起来过于模板化、冗长或像 AI 写的邮件与文档
-- 以自己的写作样本为参考，让 agent 按个人文风润色文章
-- 审阅落地页文案、发布公告等营销文本中的 AI 套路表达
+- 让 agent 改写邮件、报告、文案中听起来像 AI 生成的段落
+- 在保持作者个人文风的前提下做润色编辑
+- 检查营销文案中的套话与空洞修饰
 
 ## 场景标签
 
-`AI 写作` `提示工程` `模型评测` · 领域:Agent 开发
+`AI 写作` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: An agent skill for prose that sounds clear, specific, and human.
-> L13: Any agent that reads skills (Claude Code, Codex, Cursor, and others):
+> L5: Agent Skill
+> L36: Better Writing is an agent skill for rewriting, drafting, and reviewing prose. Most de-slop skills delete AI tells 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8126e5bd5bd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `125893ca206b` · [字段定义](../../DATASET.md)*

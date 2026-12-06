@@ -2,9 +2,9 @@
 
 ⭐ 82 · Java · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 个人维护 · 中文 README
 
-**面向业务人员的自然语言数据分析智能体（Text-to-SQL）**
+**面向业务人员的中文自然语言查数与数据分析智能体**
 
-用中文自然语言提问，通过 LLM + ReAct 工具调用生成 SQL 并在目标数据库执行，支持 Python 统计分析（相关性、回归、分布检验）与交互图表。核心机制是语义层：以'域'组织表，由 LLM 推理业务问题所属域并主动选表，不使用向量检索与 embedding 索引。数据源层基于 JDBC 标准接口，内置八种数据库类型支持，但默认发布包仅内置 MySQL 驱动，其他数据库需添加驱动依赖并重新构建。支持多模型提供商切换、角色与表列级数据权限、OpenTelemetry 可观测性，并可通过 CLI 与 Skill 目录接入 Claude Code 等外部 Agent。
+Java 后端 + Vue3 前端的数据分析智能体：用户以中文提问，系统经 LLM ReAct 工具调用将问题转为 SQL 在目标库执行，并对查询结果自动运行 Python 统计分析（相关性、回归、分布检验），以 SSE 流式对话返回。核心机制是语义层：以'域'组织表，由 LLM 推理选表而非向量召回。基于 JDBC 抽象接入多种数据库，提供角色权限、表列授权、图表生成、CSV 导入、OTel 可观测性，并可通过 CLI 与 Skill 目录接入外部 Agent。快速启动需 JDK 17+、Maven、Node.js 22 与 MySQL 8。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语义层用 LLM 域推理替代向量召回，零 embedding 索引维护
-- JDBC 多数据源：MySQL/PostgreSQL/Oracle/ClickHouse/SQL Server/达梦/OceanBase/SQLite
-- 查询结果自动执行 Python 统计分析（相关性、回归、分布检验）
-- OpenTelemetry 全链路 trace，支持 Jaeger/Tempo/SigNoz/Langfuse 等后端
+- 语义层由 LLM 推理域与选表，不使用向量检索，无需维护 embedding 索引
+- JDBC 标准接口覆盖 MySQL / PostgreSQL / Oracle / ClickHouse / SQL Server / 达梦 / OceanBase / SQLite
+- 查询结果自动执行 Python 统计分析并生成交互图表
+- 提供 data-agent-cli 与可复制到 Claude Code、Cursor 等目录的问数 Skill
 
 ## 适用场景
 
-- 用中文直接向数据库提问并获得图表与分析
-- 在同一会话中跨多个数据源查询
-- 把问数能力作为只读工具接入 Claude Code 等外部 Agent
+- 业务人员用中文直接查询数据库获取统计结果与图表
+- 企业内网部署按角色与表白名单管控数据访问
+- 让 Claude Code / Cursor 等外部 Agent 通过只读工具接入企业数据
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Data Agent** 是一个面向业务人员的自然语言数据分析智能体：你用中文提问，它把问题理解成 SQL 或 Python 分析代码、执行查询与统计计算，并以流式对话的方式把结果与分析返回给你。它内置**语义层**，把"业务语
-> L16: - **自然语言查数**：基于 LLM + ReAct 工具调用，把自然语言转为 SQL 并在目标库执行，全程流式输出。
-> L18: - **多模型可切换**：内置 OpenAI 兼容接口 / Ollama / 通义 DashScope / Anthropic 等提供商，换底座模型不影响已沉淀的业务知识。
+> L18: - **自然语言查数**：基于 LLM + ReAct 工具调用，把自然语言转为 SQL 并在目标库执行，全程流式输出。
+> L25: - **语义层（无向量召回）**：以"域（Domain）"组织表，由 LLM 在工具调用时**推理出业务问题所属域、主动选表**，而非向量相似度召回——更精准、更稳定，也无需维护任何 embedding 索引。维度包括领域描述、逻
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `098a00a0ebef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bcb776876e43` · [字段定义](../../DATASET.md)*

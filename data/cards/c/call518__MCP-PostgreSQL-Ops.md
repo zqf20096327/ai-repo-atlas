@@ -1,10 +1,10 @@
 # call518/MCP-PostgreSQL-Ops
 
-⭐ 165 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/call518/MCP-PostgreSQL-Ops) · [官网](https://deepwiki.com/call518/MCP-PostgreSQL-Ops) · 个人维护
+⭐ 165 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/call518/MCP-PostgreSQL-Ops) · [官网](https://deepwiki.com/call518/MCP-PostgreSQL-Ops) · 组织维护
 
-**让 AI 助手通过 MCP 检查 PostgreSQL 运维状态的只读服务器**
+**MCP 服务器：让 AI 客户端以自然语言只读巡检 PostgreSQL**
 
-一个 MCP 服务器，向 Claude Desktop、OpenWebUI 等 MCP 客户端提供 30+ 个只读 PostgreSQL 监控工具，覆盖慢查询、锁、膨胀、VACUUM/autovacuum、索引、复制、WAL 与容量等，通过自然语言提问转成预定义只读 SQL 并返回诊断证据。支持 PostgreSQL 12–18 并自动检测版本差异视图与列；核心工具无需扩展，pg_stat_statements 等可选。安装方式含 Claude Desktop 扩展（.mcpb）、uvx、Docker Compose（含 OpenWebUI 演示栈）与源码运行。
+一个 MCP 服务器，提供 30+ 只读工具，把 AI 客户端（Claude Desktop、OpenWebUI 等）的自然语言问题转换为预定义的只读 SQL，用于检查 PostgreSQL 的慢查询、锁、膨胀、VACUUM/autovacuum、索引、复制、WAL 与容量。支持 PostgreSQL 12–18 并自动适配版本视图差异，核心工具无需扩展。安装方式包括 Claude Desktop 扩展（.mcpb）、uvx、Docker Compose（含 OpenWebUI 与演示库）与源码检出；生产环境建议使用最小权限监控账号。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 30+ 只读工具：锁监控、膨胀检测、autovacuum、WAL、复制与容量统计
-- 自动适配 PostgreSQL 12–18 的版本差异视图与列
-- 仅执行预定义只读 SQL，不做任意 SQL 执行或数据修改
-- 支持 Claude Desktop 扩展、uvx、Docker Compose、源码四种部署方式
+- 30+ 只读工具：无任意 SQL 执行或改数据操作
+- 支持 PostgreSQL 12–18，自动检测版本专属视图与列
+- 核心监控无需扩展即可工作，pg_stat_statements/pg_stat_monitor 可选增强
+- 多种部署：Claude Desktop 扩展 / uvx / Docker Compose / 源码
 
 ## 适用场景
 
-- 通过自然语言向 AI 助手查询数据库当前连接与阻塞会话
-- 定位需要 VACUUM 的表和索引使用情况
-- 在生产中用最小权限监控账号做只读健康巡检
-- 兼容 RDS/Aurora 等托管数据库的监控
+- 用自然语言向 AI 客户端查询数据库当前连接与阻塞会话
+- 定位消耗执行时间最多的慢查询并获取诊断证据
+- 巡检表膨胀、VACUUM 与 autovacuum 状态
+- 管理 RDS/Aurora 等托管服务的常规监控
 
 ## 场景标签
 
- · 领域:数据库/运维工具
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L21: MCP-PostgreSQL-Ops lets Claude, OpenWebUI, and other MCP clients inspect a
-> L31: - **Deployment choice:** install a Claude Desktop extension, run with `uvx`, or
+> L26: - **Read-only tools:** no arbitrary SQL execution or data-changing operations.
 > L184: - **Multiple clients:** Claude Desktop, OpenWebUI, any Streamable HTTP MCP
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `b17f29976300` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `734fa426a953` · [字段定义](../../DATASET.md)*

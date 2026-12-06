@@ -2,9 +2,9 @@
 
 ⭐ 112 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
 
-**本地优先个人助理：把模糊请求转为可验证的持久任务**
+**本地优先个人助手：把模糊请求变成可核验、可恢复的持久任务**
 
-以对话驱动工作的个人助理系统：用自然语言接收非正式请求，将其转为明确任务并长期运行，交付带来源的对比、文件、测试代码或操作回执。核心机制包括按租户隔离的 Rust Runtime、Go 网关、26 个内置工具（15 常开、11 需开关）、MCP 连接器、FTS5 语义记忆库、任务审批回执与桌面窗口接管；以 `just local-up` 自托管或托管部署运行，发布由确定性 eval 门控。
+以对话方式接收自然语言请求，将其转化为带审批、回执与恢复机制的持久任务，交付来源化对比、文件、已测代码或授权操作回执。架构分 Go 网关与 Rust Runtime，按租户隔离任务与数据；支持云端托管与本地自托管（just local-up）。内置 26 个工具（15 个默认开启）加 MCP 服务器，任务浏览器支持人工接管与紧急停止，每次发布由确定性可回放评测把关。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 26 个内置工具（15 常开、11 需开关）并支持 MCP 服务器接入
-- 任务回执记录每次运行中被批准或拒绝的操作
-- FTS5 语义事实、带日期片段与程序性 Skills 的本地记忆
-- 12 家 LLM 提供商预适配，含本地 Ollama，支持热切换模型配置
+- 26 个内置工具加 MCP 连接器，工具调用前后可挂自定义检查钩子
+- 任务带审批流、发送回执与文件交付校验，重启后可恢复原配置
+- 记忆中心：语义事实（FTS5，支持 CJK）、带日期的情景与技能，每轮本地关键词检索
+- 确定性可回放 evals 门禁发布，judge 对回答质量评分
 
 ## 适用场景
 
-- 在对话中布置可跨天运行的长期任务并回看结果
-- 让助理监控比价结果并从手机调整阈值
-- 通过审批卡片管理日历、邮件与飞书业务操作
-- 用可复放 eval 验证助理回答质量后发布
+- 让助手持续跟踪商品价格并在达到阈值时通知我
+- 把模糊的研究需求变成带引用出处的报告并在飞书交付
+- 在手机或 Mac 上审批 AI 提出的收发邮件、下单等敏感操作
+- 本地自托管管理日程、邮件与文档的隐私优先助理
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: Tell Jeeves what you need in your own words. It can answer a quick question, compare current prices, improve a progr
-> L57: - **Act**: 26 built-in tools (15 always on, 11 behind switches) plus MCP servers (docs/configuration.md)
-> L99: Twelve LLM providers are pre-adapted (`jeeves-provider`), including local Ollama. `<home>/models-catalog.json` patc
+> L61: Tell Jeeves what you need in your own words — even if the request is still vague. It turns an informal goal into a 
+> L69: - **Act**: 26 built-in tools (15 always on, 11 behind switches) plus MCP servers (docs/configuration.md)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `effc3e2a8772` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `64c720bf8697` · [字段定义](../../DATASET.md)*

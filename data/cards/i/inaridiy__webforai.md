@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/inaridiy/webforai) · [官网](https://webforai.dev) · 个人维护
 
-**给人类与 AI Agent 用的 HTML 转 Markdown 库/CLI/API**
+**HTML 转 Markdown 的 TypeScript 库/CLI/API，服务人类与 AI agent**
 
-TypeScript 编写的 HTML→Markdown 转换工具，提供三种使用形式：npm 库、npx CLI（附带 Agent Skill）、托管爬取 API。Reader 模式提取正文用于阅读、摘要、RAG 与嵌入；Agent 模式附加链接区段供 Agent 决定下一步访问，作者给出的基准显示 token 约减半。库本身不发请求，可在 Node.js、Cloudflare Workers 与浏览器运行；需要浏览器渲染或代理时用托管 API（每月 1,000 免费额度）。README 含与 Trafilatura、Defuddle、Readability+Turndown 等转换器的基准对比数据。
+提供库、CLI 与托管 API 三种形态的 HTML→Markdown 转换工具：Reader 模式抽取正文（用于阅读、摘要、RAG），Agent 模式额外输出站点链接供 agent 决定下一页。库本身无 Node 内置依赖、零运行时依赖，可在 Node.js、Cloudflare Workers 与浏览器运行，页面抓取交给可选 loaders（fetch/Playwright）。README 附基准对比数据，CLI 带 Agent Skill，可装入 Claude Code/Codex/pi。托管 API 提供浏览器渲染、代理与整站爬取，每月 1,000 免费额度。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ TypeScript 编写的 HTML→Markdown 转换工具，提供三种使用形式：n
 
 ## 能力要点
 
-- Reader 模式输出正文 Markdown，Agent 模式追加导航链接区段
-- 可在 Node.js、Cloudflare Workers、浏览器运行，库自身不 fetch
-- CLI 附带 Agent Skill，可通过 Claude Code / Codex / pi 插件安装
-- 代码块保留为代码块、表格保持 GFM、KaTeX/MathJax 转 LaTeX
+- Reader 模式输出正文、Agent 模式追加链接区段
+- 库零运行时依赖，可运行于 Node.js、Cloudflare Workers 与浏览器
+- CLI 附 Agent Skill，支持装为 Claude Code/Codex/pi 插件
+- 托管 API 支持浏览器渲染、代理与整站爬取为 Markdown 和 llms.txt
 
 ## 适用场景
 
-- 为 RAG 与嵌入流水线把网页正文转成 Markdown
-- 让编码 Agent 用 CLI 读取网页文档内容
-- 托管 API 批量爬取整站并生成 llms.txt
-- 保留代码块与表格的网页归档转写
+- 为 RAG 与嵌入管道抓取网页并转成正文 Markdown
+- 给编码 agent 装上网页转 Markdown 的 CLI 技能
+- 整站爬取生成 llms.txt
 
 ## 场景标签
 
-`网页抓取` `RAG` `文档解析` · 领域:效率与自动化
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  Any HTML to the cleanest Markdown, for humans and AI agents.
-> L64:  breadcrumbs — so an agent can decide which page to open next.
-> L78: rate-limited demo without a key). Coding agents learn the CLI from its Agent Skill:
+> L72: - The snippet runs as-is in Node.js, Cloudflare Workers and browsers: the library uses no Node.js
+> L129: |**CLI** — `webforai-cli`|`npx webforai-cli <url>`|The shell, scripts and AI agents (it ships an Agent Skill). CLI
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2d6780cfb3a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a1108eb74866` · [字段定义](../../DATASET.md)*

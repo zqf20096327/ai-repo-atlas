@@ -2,9 +2,9 @@
 
 ⭐ 124 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dualverse-ai/pocketrl) · [官网](https://dualverse-ai.github.io/pocketrl/) · 组织维护
 
-**低显存 RLVR 训练库：单张 RTX 5090 训 7B 模型 RL**
+**面向 LLM 调优者的低成本 RLVR 训练库：7B 单卡 RTX 5090 可训**
 
-PocketRL 是一个 RLVR（可验证奖励强化学习）训练代码库，用于对 Qwen 系列模型做低成本 RL 训练与数学基准评测。核心机制：ActGRA 梯度投影压缩优化器状态（7B 优化器显存从 56.7 GiB 降至 0.6 GiB），并以 16-bit 权重加舍入余量替代 32-bit 主权重，生成与训练共享权重，使 7B 训练显存从 113 GiB 降至 18 GiB。提供 CLI 训练/评测命令、配方 YAML、W&B 跟踪及自定义数据集与奖励函数接口；需 Linux、Python ≥3.10、PyTorch ≥2.6。
+PocketRL 是一个内存高效、面向 RLVR（可验证奖励强化学习）训练的开源代码库。通过 ActGRA 梯度投影（rank-128 基、QR 分解、每 8 次更新刷新）压缩优化器状态，并用 16-bit 权重加 4-bit 舍入余量替代 32-bit 主权重、让生成与训练共享同一份权重，将 7B 训练的常驻显存从 113 GiB 降到 18 GiB。提供 CLI 训练/评测命令、YAML 配方、超参覆盖、自定义任务奖励接口和 Weights & Biases 日志集成；模型检查点发布在 Hugging Face。支持 Apple Silicon 的 MPS 后端，训练默认在 RTX 5090/H100 上进行，无 Docker 安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PocketRL 是一个 RLVR（可验证奖励强化学习）训练代码库，用于
 
 ## 能力要点
 
-- 7B RL 训练可在单张 RTX 5090 上运行，27B 用四张 RTX 5090
-- ActGRA/LoGRA/Dense 三种梯度压缩方法，默认 ActGRA
-- 支持自定义 prompt 数据集与 Python 奖励函数（bring your own task）
-- 提供三份论文级配方（1.5B/7B/27B）与命令行超参覆盖
+- 7B RL 单张 RTX 5090 训练，27B 用四张 RTX 5090，无需 CPU offload
+- ActGRA 梯度投影使 7B 优化器显存从 56.7 GiB 降至 0.6 GiB
+- 生成与训练共享 16-bit 权重，用打包余量保留小更新
+- 支持自定义任务：传入 JSONL 数据与 Python 奖励函数即可训练
 
 ## 适用场景
 
-- 在消费级 GPU 上对 7B 模型做 RLVR 数学推理训练
-- 用自有数据集和奖励函数训练其他任务
-- 复现论文中的低成本 RL 训练结果并评测六个数学基准
+- 在消费级 GPU 上对 Qwen 数学模型做 RLVR 训练
+- 在自己的 prompt/奖励任务上复用 RL 训练流程
+- 在 H100 上运行 RL 训练并对比多种梯度压缩方法
 
 ## 场景标签
 
-`强化学习` `模型评测` · 领域:评测与运维
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L12: PocketRL is a memory-efficient, low-cost RLVR code base. It trains a 7B model with RL on **one RTX 5090** in **7.3 
-> L339: 1. **ActGRA** compresses the gradient. Each layer's gradient is a sum of outer products with its input activations
-> L357: PocketRL needs Linux, Python 3.10 or later and PyTorch 2.6 or later. On RTX 5090s, use a PyTorch build for CUDA 12
+> L353: ## Quickstart
+> L451: Pass a dataset of `prompt` rows and a Python function that scores the sampled answers. Any extra fields, such as `
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `461497129b87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `225eef30e82d` · [字段定义](../../DATASET.md)*

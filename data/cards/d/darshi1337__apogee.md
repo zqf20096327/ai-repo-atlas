@@ -2,9 +2,9 @@
 
 ⭐ 129 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
-**浏览器内本地 AI 摘要扩展：文章/视频/PDF/DOCX 本地总结**
+**本地优先的浏览器 AI 摘要扩展：文章/视频/PDF/DOCX 离线总结**
 
-一款本地优先的浏览器扩展，为网页文章、YouTube/Bilibili 视频、PDF、DOCX 文件与粘贴文本生成摘要与问答。推理在设备上通过 WebGPU 或 WebAssembly 完成，也可连接本机 127.0.0.1 上的 Ollama 或 llama-server；远程生成（OpenRouter/OpenCode）需单独授权并使用用户自己的 key，本地生成无需账户或 API key。功能含带时间戳的视频时间线、句子级来源定位、37 种语言翻译、敏感站点缓存排除。以 Chrome 商店与 Firefox Add-ons 安装包分发。
+受 Mozilla Orbit 启发的浏览器扩展，对文章、视频（含 Bilibili）、PDF、DOCX 及粘贴文本生成本地摘要与问答。生成通过 WebGPU（Chromium）或 WebAssembly（Firefox 默认）在设备端运行，也可连接本机 127.0.0.1 上的 Ollama 或 llama.cpp llama-server；远程生成（OpenRouter/OpenCode）需单独授权。本地使用无需账号与 API key，无遥测后端；敏感站点不入盘缓存。通过 Chrome Web Store 与 Firefox Add-ons 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- WebGPU/WebAssembly 浏览器内推理，本地生成无需后端、API key 或云账户
-- 可选连接本机 Ollama 或 llama-server（仅限 127.0.0.1 回环）
-- 摘要要点点击定位到页面原文句子，支持 37 种输出语言翻译
-- 可选 OpenRouter/OpenCode 远程生成，需逐项单独授权
+- 设备端推理：WebGPU / WebAssembly，本地生成无需后端与 API key
+- 支持本地 Ollama 与 llama.cpp llama-server 回环连接（仅限 127.0.0.1）
+- 覆盖文章、YouTube/Bilibili 视频、PDF/DOCX 等文档与社媒讨论串
+- 37 种输出语言翻译及摘要要点到原文的句子定位
 
 ## 适用场景
 
-- 阅读长文章或论文 PDF 时在浏览器内直接生成本地摘要
-- 看 YouTube/Bilibili 视频时点击时间线跳转关键片段
-- 对 Reddit/Hacker News 等讨论帖生成结构化 Markdown 摘要
-- 不希望页面内容上传云端、需要离线摘要能力的场景
+- 在浏览器中离线总结文章、PDF 或 DOCX 文件
+- 生成 YouTube/Bilibili 视频的时间戳要点并跳转关键片段
+- 对 Reddit、Hacker News 等讨论串提取结构化 Markdown 并提问
+- 不联网、不上传页面内容的前提下做隐私敏感页面的摘要
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L5: A local-by-default AI summarizer in your browser for articles, videos, PDFs, DOCX files, and pasted text. It runs on
-> L23: For power users, Apogee also talks straight to a local Ollama instance over `127.0.0.1`. It also talks to a `llama-
+> L19: Apogee is an AI browser assistant for articles, videos, emails, and more. In-browser generation uses your GPU with 
 > L25: > Apogee summarizes pages, videos, PDFs, DOCX files, and pasted text locally by default. Local generation needs no 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e3eff3a5b023` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `47f81db32dc8` · [字段定义](../../DATASET.md)*

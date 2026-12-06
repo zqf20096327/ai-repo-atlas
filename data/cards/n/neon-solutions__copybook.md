@@ -2,9 +2,9 @@
 
 ⭐ 69 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/neon-solutions/copybook) · [官网](https://copybook.dev) · 组织维护
 
-**为开发者管理与测试复制给用户的代码片段和 agent 提示词**
+**供开发团队定义、测试与追踪用户复制的代码片段和 agent 提示词**
 
-Copybook 将开发者产品中散落在组件字符串里的代码片段、命令与 agent 提示词定义为带类型与版本的定义对象，并通过 CLI 提供快照渲染、过期检查、片段解析/类型检查/运行、提示词交给编码 agent 评测、用量统计与本地浏览等命令。monorepo 含零依赖 core 包、CLI 包与 shadcn registry 组件，提供 examples/acme 示例可在无账号下运行全部命令。声明处于 0.x，minor 版本可能包含破坏性变更。
+面向开发者工具团队的提示词与代码片段管理工具：将散落在组件中的复制粘贴内容（多语言连接片段、模型页示例、'粘贴到 coding agent' 的提示词）定义为带类型与版本的条目，提供 list/snapshot/check/test/eval/usages/report/studio 等 CLI 子命令；snapshot 做渲染快照并可在 CI 中检测过期，test 解析、类型检查并运行片段，eval 将提示词交给 coding agent 或经 Gauge 在 Docker 中按标准评判每次运行。以 @copybook/core（零依赖定义与渲染）与 @copybook/cli 两个包发布，另提供 shadcn registry 组件。处于 0.x，小版本可能含破坏性变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Copybook 将开发者产品中散落在组件字符串里的代码片段、命�
 
 ## 能力要点
 
-- 片段/命令/提示词统一为 typed、versioned 定义
-- CLI 提供 snapshot/check/test/eval/usages/report/studio 命令
-- eval 命令将提示词交给编码 agent 评测（仅 CI）
-- @copybook/core 为零依赖同构定义与渲染库
+- 片段与提示词的类型化、版本化定义（@copybook/core 零依赖）
+- snapshot/check 快照测试：CI 中检测过期渲染结果
+- eval 子命令经 Gauge 在 Docker 中按标准评判提示词运行
+- shadcn registry 组件：agent prompts、code variants、command tabs
 
 ## 适用场景
 
-- 管理产品文档中多语言安装代码示例并验证其仍可运行
-- 追踪 agent 提示词在每次 PR 中的变更与使用页面
-- 在 CI 中检测提示词随编码 agent 演进的性能表现
+- 追踪产品文档里各页面展示了哪些片段与提示词
+- 在 CI 中保证代码示例仍然可运行
+- 对提示词做版本变更报告并评审渲染前后差异
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Copybook 将开发者产品中散落在组件字符串里的代码片段、命�
 
 ## 证据(README 行号)
 
-> L34: |`@copybook/cli`|`list`, `snapshot`, `check`, `test`, `eval`, `usages`, `report`, and `studio`.|
-> L47: npx copybook eval       # give prompts to coding agents (CI only)
+> L7: Define, test, and track the code snippets and agent prompts your users copy. Docs and examples are at copybook.dev.
+> L20: Copybook answers these by making every snippet, command, and prompt a typed, versioned definition:
+> L34: |`@copybook/cli`|`list`, `snapshot`, `check`, `test`, `eval`, `usages`, `report`, and `studio`. `eval --engine gaug
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6009ac94ea90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2437d0249c10` · [字段定义](../../DATASET.md)*

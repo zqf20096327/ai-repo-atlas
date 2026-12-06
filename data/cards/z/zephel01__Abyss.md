@@ -2,9 +2,9 @@
 
 ⭐ 61 · Cuda · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**单张消费级 GPU 运行 50-280 GB MoE 大模型的本地推理引擎**
+**在单张消费级 GPU 上运行 50-280 GB MoE 大模型的本地推理引擎**
 
-在单台 PC 上运行大型 MoE 模型的推理引擎：将常用专家保留在 VRAM、次常用放在锁定内存、其余放在 NVMe SSD，并随对话按需搬运，使超过显存容量的模型以可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用，全部本地运行。Windows 与 Linux 可用，支持 NVIDIA CUDA、AMD ROCm/HIP 与 DGX Spark；无编译器时可下载预编译引擎（RTX 30/40/50）。
+Abyss 是面向单机的 MoE 大模型推理引擎：将常用专家放在 VRAM，其余放在锁定 RAM 与 NVMe SSD 上按需迁移，使超过显存容量的模型可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用。按 GPU/RAM 组合提供预量化 GGUF 与一键 setup 脚本（git clone 源码、编译引擎、校验下载模型）；无编译器时可下载预编译引擎。MIT 许可，fork 自 Project Maya。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家分层存储于 VRAM/内存/NVMe SSD 并按需调度
-- 提供 OpenAI 与 Anthropic 兼容 API 及浏览器聊天
-- 按 GPU 显存+内存组合提供预量化 GGUF 文件与一键 setup 脚本
-- 支持 CUDA、ROCm/HIP 与 DGX Spark (aarch64/sm_121)
+- 专家权重分层存放于 VRAM/RAM/NVMe 并按需迁移
+- 提供浏览器聊天与 OpenAI/Anthropic 兼容 API
+- 按 GPU+RAM 尺寸组织的官方 GGUF 量化与一键 setup 脚本
+- 支持 CUDA、ROCm/HIP 与 DGX Spark
 
 ## 适用场景
 
-- 在没有大显存显卡的个人电脑上本地运行大型 MoE 模型
-- 本地起服务后用 OpenAI 兼容接口接入自己的应用
-- 在 DGX Spark 上运行 Qwen/GLM/DeepSeek 模型
+- 在单张消费级 GPU 上本地运行超大 MoE 模型
+- 本地起 OpenAI 兼容 API 给应用调用
+- 按自己硬件配置挑选对应量化模型一键部署
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
-> L21: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
-> L137: |OS|Linux (tested on Ubuntu); Windows 11, run by users (`setup-deepseek.bat`; RTX 4090 with DeepSeek V4 Flash 0731
+> L23: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
+> L25: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
+> L123: 2. installs the Python packages into `.venv` and fetches llama.cpp's source at the pinned commit
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `111363528193` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5c855bb54193` · [字段定义](../../DATASET.md)*

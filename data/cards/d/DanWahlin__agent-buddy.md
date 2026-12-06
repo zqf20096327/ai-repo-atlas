@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DanWahlin/agent-buddy) · [官网](https://getagentbuddy.com) · 个人维护
 
-**把 ESP32 小屏变成显示 AI 编码代理状态的桌面伴侣**
+**把 ESP32 小设备或桌面窗口变成 AI 编程 agent 的状态桌宠**
 
-Agent Buddy 将 Waveshare ESP32-S3 触摸屏设备（或桌面透明窗口应用）变成一个动画角色，通过各编码代理的 lifecycle hooks 读取 GitHub Copilot、Claude Code、Codex、Grok Build、Hermes Agent、OpenClaw 的工作状态，以 Idle/Working/Needs attention/Complete 等动画与代理徽标显示，并展示 AI credits 与 token 用量。全部本地运行，无云服务与账号；支持 USB 或本地 Wi-Fi 连接，桌面应用可一键安装固件与配置 hooks，也可用 Python flash.py 与 Node.js 伴生服务手动部署。
+Agent Buddy 是一个动画桌面伴侣：通过读取各编程 agent 的生命周期钩子（启动工具、等待批准、完成等事件），在 Waveshare ESP32-S3 触屏设备或桌面透明窗口中显示对应角色的动画状态与 agent 徽章。支持六个 agent（GitHub Copilot、Claude Code、Codex、Grok Build、Hermes Agent、OpenClaw），全部本地运行、无云服务与账号。安装途径：桌面应用（macOS/Windows/Linux 安装包）、flash.py 刷固件、或克隆仓库用 npm 运行后台伴随服务。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Agent Buddy 将 Waveshare ESP32-S3 触摸屏设备（或桌面透明窗口应用
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 6 个编码代理的 lifecycle hooks 并合并为统一状态动画
-- 支持 Waveshare ESP32-S3 AMOLED/LCD 多款板型固件安装
-- 无云服务、无账号，全部本地运行（USB 或本地 Wi-Fi）
-- 桌面应用自动安装代理 hooks，可换装自定义角色
+- 通过 agent 生命周期钩子驱动 Working/Needs attention/Complete 三种状态动画
+- 支持六个编程 agent，各 agent 有独立徽章，可显示 Copilot AI credits 与 token 用量
+- ESP32 设备或纯桌面应用两种运行形态，USB 或本地 Wi-Fi 连接
+- 可换装角色（Copilot/Blobby/Claude/Grok 等），本地网页设置界面
 
 ## 适用场景
 
-- 让硬件小屏实时显示 AI 编码代理是否在等我审批
-- 不用盯着终端也能知道代理何时完成任务
-- 在没有设备时用桌面透明窗口获得同样的状态动画
+- 使用多个 AI 编程 agent 时，一眼看出哪个在干活、哪个在等我批准
+- 把 ESP32 做成桌面状态摆件，不用切窗口就能看到 agent 进展
+- 完全本地化部署，不想要云服务或订阅
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Agent Buddy 将 Waveshare ESP32-S3 触摸屏设备（或桌面透明窗口应用
 
 ## 证据(README 行号)
 
+> L12: and turns it into a character that reacts to your AI coding agents. When GitHub Copilot,
 > L36: - **Agent-aware states:** Working, Needs attention, and Complete animations driven
-> L63:     A["AI agents<br/>Copilot, Claude, Codex,<br/>Grok, Hermes, OpenClaw"] -- lifecycle hooks --> D["Companion servi
 > L70: 2. **Hooks** in each agent's config report events such as "started a tool",
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `43ab0b0c8de4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `952b098cec69` · [字段定义](../../DATASET.md)*

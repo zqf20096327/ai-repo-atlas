@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/christiandoxa/prodex) · [官网](https://github.com/christiandoxa/prodex/releases) · 个人维护
 
-**为多账号 Codex CLI 用户提供配额轮换与多供应商接入的包装器**
+**多账号多提供商的 Codex CLI 包装器与代理网关**
 
-Prodex 是 Codex CLI 的包装层与 OpenAI 兼容网关：管理多个持久化 profile，配额耗尽前在合规 profile 间自动轮换，并保持会话与创建它的 profile 绑定。通过统一前端启动 Codex/Super 模式对接 Gemini、Claude、Copilot、DeepSeek 等供应商；网关支持 Responses、Chat Completions、Messages 等路由。要求单独安装官方 Codex CLI（0.153.2+），提供 macOS/Linux/Windows 安装脚本。
+prodex 是 Codex CLI 的包装器与代理层：管理多个 Codex 配置文件（auth.json 隔离），在配额用尽时于提交请求前自动轮换到其他可用 profile；通过 `prodex s` 以临时 provider bridge 启动 Gemini、Anthropic、Copilot、DeepSeek、本地 OpenAI 兼容端点等非 OpenAI 后端；`prodex gateway` 提供本地 OpenAI 兼容桥接；附配额查询、Doctor 诊断与可选工具栈（RTK、Playwright MCP、Presidio）。本身不内置 Codex，需另装 Codex CLI 0.153.2+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Prodex 是 Codex CLI 的包装层与 OpenAI 兼容网关：管理多个持久化
 
 ## 能力要点
 
-- 配额感知的 profile 路由与提交前自动轮换，会话保持亲缘绑定
-- OpenAI 兼容网关支持 Responses/Chat Completions/Messages/embeddings 路由
-- 供应商矩阵覆盖 OpenAI、Gemini、Claude、Copilot、Kiro、DeepSeek、本地端点等
-- 安装脚本基于 SHA256SUMS 校验并进行恶意软件扫描
+- 配额感知的 profile 自动轮换（仅请求提交前轮换，保持会话亲和）
+- 支持的提供商矩阵覆盖 OpenAI、Gemini、Anthropic、Copilot、Kiro、DeepSeek、本地端点等
+- 本地 OpenAI 兼容网关，支持 Responses/Chat Completions/Messages/embeddings 路由
+- 安装器带 SHA256 校验与发布资产恶意软件扫描
 
 ## 适用场景
 
-- 用多个 Codex 账号在配额耗尽时自动切换继续工作
-- 不改前端地在 Codex CLI 中使用 Gemini/Claude/DeepSeek 等供应商
-- 本地开发时把请求桥接到自建 OpenAI 兼容端点
+- 单机管理多个 Codex 账号并在配额耗尽时自动切换
+- 用 Codex/前端对接 Gemini、DeepSeek、Anthropic 等其他提供商
+- 查询各账号/密钥的配额与余额状态
 
 ## 场景标签
 
-`模型网关` `编码 Agent` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: `prodex` is a multi-account, multi-provider Codex wrapper with quota-aware profile routing.
 > L61: `prodex gateway` starts the OpenAI-compatible provider bridge in the foreground. The listener defaults to loopback
-> L81: - Prodex stays a scoped Codex gateway, not a general-purpose LLM SDK.
+> L82: - Prodex stays a scoped Codex gateway, not a general-purpose LLM SDK.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `298506436886` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c4d20cb6ae5c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30,259 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/simstudioai/sim) · [官网](https://www.sim.ai) · 组织维护
 
-**面向构建者的 AI agent 与工作流搭建、部署、监控平台**
+**给开发/运营者的可视化 AI agent 构建与部署工作台**
 
-Sim 提供一个协作工作区，用于构建、部署和管理 AI agent 与工作流，支持可视化、对话式或代码方式构建 agent。平台内置数据库表、文件存储与知识库，接入 280+ 集成（5,800+ 动作、530+ 触发器）及主流 LLM，可监控运行、日志、调度与工作流活动。提供云托管（sim.ai）、自托管（npx sim-setup，需 Node.js 20+ 与 Docker）以及 macOS 桌面版三种形态；安全治理功能（SSO、SCIM、审计日志）归入企业版。
+Sim 提供一个协作工作区，用于可视化、对话式或代码方式构建 AI agent 与工作流，并部署、监控其运行。支持接入 280+ 集成（5,800+ 操作、530+ 触发器）与主流 LLM，内置数据库表、文件存储与知识库供 agent 查询；提供运行日志、调度与权限管理，企业计划含 SSO、SCIM、审计日志等治理功能。可云端使用（sim.ai）、npx 自托管或下载 macOS 桌面版，并暴露 MCP server 供 Claude/Codex 等客户端管理工作流。企业治理控制仅限 Sim Cloud 的 Enterprise 计划。
 
 ## 筛选速览
 
@@ -12,8 +12,8 @@ Sim 提供一个协作工作区，用于构建、部署和管理 AI agent 与工
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,17 @@ Sim 提供一个协作工作区，用于构建、部署和管理 AI agent 与工
 
 ## 能力要点
 
-- 可视化、对话式或代码方式构建 agent 与工作流
-- 280+ 集成（5,800+ 动作、530+ 触发器）及主流 LLM 接入
-- 内置表、文件、知识库与运行监控
-- 提供 MCP 服务器，可从 Claude/Codex 等客户端管理工作区与工作流
+- 可视化/对话/代码三种方式构建 agent 与工作流
+- 280+ 集成（5,800+ 操作、530+ 触发器）与主流 LLM 接入
+- MCP server 支持 Claude、Claude Code、Codex 等客户端管理工作区与工作流
+- 云端、自托管（npx sim-setup + Docker Compose）与 macOS 桌面版三种部署形态
 
 ## 适用场景
 
-- 低代码搭建并部署自动化 AI agent 工作流
-- 自托管管理团队的 agent 运行、日志与调度
-- 通过 MCP 客户端代为管理工作区与工作流
+- 用低代码画布搭建自动化 AI 工作流并监控运行
+- 为 agent 接入 Slack、Notion、Salesforce、数据库等外部服务
+- 团队共享知识库与表格数据作为 agent 的记忆来源
+- 通过 MCP 让编码代理代为部署和管理工作流
 
 ## 场景标签
 
@@ -46,7 +47,7 @@ Sim 提供一个协作工作区，用于构建、部署和管理 AI agent 与工
 
 > L13:  A workspace to build, deploy and manage AI agents and workflows.
 > L39: - Build agents visually, conversationally, or with code
-> L113: Sim also supports local models via Ollama, vLLM, and LiteLLM. See the self-hosting docs for details.
+> L80: `npx sim-setup` needs Node.js 20+ and Docker. It writes a `sim/` directory with the Compose file and a generated `.
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a8472019ee31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4909101d6793` · [字段定义](../../DATASET.md)*

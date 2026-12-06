@@ -2,9 +2,9 @@
 
 ⭐ 180 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
-**单卡 Windows/Linux 本地 LLM 推理引擎，带浏览器聊天界面与 OpenAI 兼容 API**
+**单卡 Windows/Linux PC 上本地运行 Qwen/Gemma 系列模型的推理引擎**
 
-面向 Windows/Linux PC 的本地推理引擎，运行 Qwen3.8-27B、Qwen4-35B-A3B 等模型，支持 4-bit RotG4 KV 缓存、双卡 TP=2 张量并行、2×V100 与 AMD RDNA 3/4 ROCm HIP 源码构建。通过 START.cmd/START.sh 启动零终端浏览器向导完成模型下载与自检，浏览器内支持对话分支、文件附件、代码编辑，并提供 http://127.0.0.1:8765/v1 的 OpenAI 兼容 API 接入外部工具。Windows 提供发行包，Linux/V100/HIP 需源码构建；速度数据仅在 RTX 5090 上实测。
+YASAKANI 是本地 LLM 推理引擎，支持在单张 NVIDIA RTX GPU 的 Windows/Linux PC 上运行 Qwen3.8-27B、Qwen4-35B-A3B，以及实验性支持 Inkling-2 Mini 和 Gemma 4 31B。提供零终端浏览器向导安装、浏览器内聊天/分支对话/文件附件/代码编辑，并通过 OpenAI 兼容 API（127.0.0.1:8765/v1）接入 Cursor、Cline 等工具。机制上采用 4-bit RotG4 KV 缓存、.yskn 分级量化包（32/24/16/12 GB 档）、2-GPU TP=2 张量并行、DFlash2 投机查找。开发者在 RTX 5090 上实测，物理 RTX 30/40 卡未经开发者测试。
 
 ## 筛选速览
 
@@ -14,31 +14,32 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 硬件要求 | `gpu-8g` | |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 API（127.0.0.1:8765/v1）与结构化输出（json_object/json_schema、tool_choice）
-- 4-bit RotG4 KV 缓存与 2-GPU TP=2（50/50 权重与 KV 拆分，P2P 与主机回退）
-- 零终端浏览器安装向导与离线聊天工作区（分支、附件、代码编辑、Prometheus /metrics）
-- NVIDIA RTX 30/40/50 与 V100（CUDA 12.x 源码）、AMD RDNA 3/4（ROCm HIP 源码）多后端
+- OpenAI 兼容 API 供 Cursor/Cline/Claude Code 等工具接入
+- 浏览器向导安装与离线聊天界面（分支对话、文件附件、诊断）
+- 4-bit RotG4 KV 缓存与 32/24/16/12 GB 四档量化包
+- 2-GPU TP=2 张量并行与 2×V100 支持
 
 ## 适用场景
 
-- 在单张 RTX 显卡的 PC 上完全离线运行本地大模型
-- 把本地模型通过 OpenAI 兼容 API 接入 Cursor、Claude Code 等编码工具
-- 在双卡或 V100/AMD ROCm 环境下构建并运行量化模型
+- 在本地 RTX GPU 上离线运行 Qwen3.8-27B 等模型对话
+- 给本地代码工具接一个 OpenAI 兼容的本地模型端点
+- 用双显卡分摊 27B 级模型的显存压力
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
-> L57: * **Multi-GPU (`TP=2`), V100 & Linux**: Select one GPU with `--device N` (#20), or split **Qwen3.8-27B** / **Inklin
+> L19:  * **Qwen4-35B-A3B Day-0 Support (`yskn_qwen4.dll`, RTX 30 / 40 / 50 multi-arch)**: Adds a dedicated CUDA engine (`
+> L22:  * **Full AMD Radeon RDNA 3 / RDNA 4 Engine Build (`-DYSKN_HIP=ON`)**: Promotes AMD support from standalone kernels
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2e65a3539afc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4b092a316524` · [字段定义](../../DATASET.md)*

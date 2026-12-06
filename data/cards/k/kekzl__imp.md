@@ -2,9 +2,9 @@
 
 ⭐ 80 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kekzl/imp) · 个人维护
 
-**在 RTX 50/PRO Blackwell 单卡上本地运行大模型的推理服务器**
+**在 NVIDIA Blackwell 显卡上本地私有运行 AI 聊天模型**
 
-面向 NVIDIA Blackwell（GeForce RTX 50 与 RTX PRO）单卡的本地大模型推理引擎，以 Docker 容器形式交付，暴露 OpenAI 与 Anthropic 兼容 API、内置网页聊天界面，支持工具调用、JSON 输出、流式与多模态。仅支持 NVFP4/FP8 格式的 SafeTensors 模型；可将超出显存的 MoE 专家放至主机内存运行。README 声明仅支持该一代显卡、无多 GPU/CPU/AMD 路径，由单人维护。
+imp 是一个 LLM 推理服务器：在单张 NVIDIA GeForce RTX 50 或 RTX PRO Blackwell 显卡上本地运行聊天模型，提供 OpenAI 与 Anthropic 兼容 API 和内置网页聊天，数据不离开本机。通过一个 docker run 容器启动，无需 CUDA toolkit 或 Python；模型需为 SafeTensors 格式（NVFP4 或 FP8）。仅支持 Blackwell 一代显卡，不支持多 GPU、CPU、AMD；由单个维护者开发，在一台 RTX 5090 上测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个 docker run 启动，提供 OpenAI/Anthropic 兼容 API 与内置网页聊天
-- 支持把超出显存的模型（123.6 GiB）以专家驻留主机内存方式在 32 GB 卡上运行
-- 支持工具调用、JSON 输出、思考模型与流式输出
-- 附带与 vLLM 0.31.0 的公开基准数据与原始日志
+- 提供 OpenAI 与 Anthropic 兼容 API，ChatGPT/Claude 类应用可直接接入
+- 单容器 docker run 部署，无需 CUDA toolkit 与 Python
+- 支持大于显存的模型：专家权重驻留主机内存（如 123.6 GiB 模型在 32 GB 卡上运行）
+- 支持工具调用、JSON 输出、思维模型、流式输出与图像输入
 
 ## 适用场景
 
-- 在自己的 RTX 50/RTX PRO 卡上本地运行 Qwen 系列模型，数据不出机器
-- 让 Claude Code、Codex 等 OpenAI 兼容客户端接入本地模型
-- 在 32 GB 显存卡上运行远大于显存的大模型
+- 在没有云端的本机运行大模型聊天
+- 让 Claude Code、Codex 等编程 agent 指向本地 API 使用
+- 单张 RTX 50/RTX PRO 显卡上为多个用户同时提供推理服务
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L10: **imp runs AI chat models on your own NVIDIA graphics card** (any GeForce RTX 50 or RTX PRO Blackwell). Chat apps a
-> L27: **You need:** an RTX 50 or RTX PRO Blackwell card, Linux or Windows with WSL2, Docker with the NVIDIA Container Too
-> L66: - **Your apps and coding agents** (Claude Code, Codex, any OpenAI app): set the base URL to **`http://localhost:808
+> L29: **You need:** an RTX 50 or RTX PRO Blackwell card, Linux or Windows with WSL2, Docker with the NVIDIA Container Too
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `56a61080343a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d72842e948eb` · [字段定义](../../DATASET.md)*

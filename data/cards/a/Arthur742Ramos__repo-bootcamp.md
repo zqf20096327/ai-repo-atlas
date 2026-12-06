@@ -2,15 +2,15 @@
 
 ⭐ 149 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Arthur742Ramos/repo-bootcamp) · 个人维护
 
-**为开发者把任意仓库生成一套 Day 1 入职文档套件**
+**把 GitHub 仓库转成新人入职文档套件的 CLI 工具**
 
-基于 GitHub Copilot SDK 的 CLI 工具，输入 GitHub/GitLab/Bitbucket 仓库 URL，由 agent 自主浏览代码库后生成 14+ 份互链 markdown 文档（概览、架构、代码地图、入门任务、依赖、安全等）。机制上使用多轮对话与工具调用（读文件、搜索、元数据）、模型自动回退、Zod schema 校验与失败重试、流式输出；另含交互式问答、缓存、健康/指标评分与 Web UI。需 Node.js ≥24，通过 npm 安装发布版本。
+基于 GitHub Copilot SDK 的 TypeScript CLI，读取 GitHub/GitLab/Bitbucket 仓库，由 Claude 自主探索代码库并生成 14+ 份关联 Markdown 文档（BOOTCAMP、ONBOARDING、ARCHITECTURE、FIRST_TASKS 等）。输出经 Zod schema 校验并自动重试；另提供 22 个命令：交互问答、健康/指标/安全评分、耦合图、循环依赖检测、任务发现、Web UI 等。要求 Node.js ≥24，模型按 claude-opus-4-5 → claude-sonnet-4-5 自动回退；README 自述生成耗时未做新鲜基准验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- agent 工具调用：Claude 自主读文件、搜索并追踪引用，而非整库塞入上下文
-- 生成 14+ 份互链 markdown 文档，含 Mermaid 架构图
-- Zod schema 校验 LLM 输出并自动重试
-- 22 个 CLI 命令：交互问答、健康/指标/安全评分、耦合图、缓存管理等
+- 通过 Copilot SDK 工具调用让 Claude 自主读文件、搜索、跟随引用
+- 生成 14+ 份相互关联的 Markdown 入职文档
+- 22 命令 CLI：交互问答、健康评分、循环依赖检测、任务发现等
+- 支持 GitHub/GitLab/Bitbucket 与 TypeScript/Python/Go/Rust/Java 等语言
 
 ## 适用场景
 
-- 新人加入项目时快速生成环境搭建与架构入门材料
-- 为大型陌生仓库生成导航与起步任务清单
-- 检测仓库文档与代码的漂移并自动修复
-- 对外开源项目为贡献者补充 onboarding 文档
+- 新人加入项目时快速生成环境搭建与架构入门文档
+- 检测已有文档与代码库的漂移并自动修复
+- 分析模块耦合、循环依赖与变更影响
+- 从仓库 starter 任务自动生成 GitHub issues
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L50: **Repo Bootcamp** uses agentic AI to analyze repositories from GitHub, GitLab, or Bitbucket and generate comprehens
 > L86: 1. **Powered by GitHub Copilot SDK** - Leverages the official SDK for agentic AI with tool-calling
-> L117: The SDK enables Claude to autonomously explore repositories using custom tools:
+> L156: - **GitHub Copilot SDK Integration** - Built on the official SDK for agentic AI capabilities
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3cde03b9934e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d90d0ab5aae2` · [字段定义](../../DATASET.md)*

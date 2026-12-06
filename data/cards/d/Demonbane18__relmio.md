@@ -2,9 +2,9 @@
 
 ⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
 
-**为自托管 n8n 用户提供本地向导安装 OpenAI OAuth sidecar**
+**面向自托管 n8n 用户的本地浏览器向导，安装 OAuth 凭据 sidecar**
 
-Relmio 是一个本地浏览器安装向导，帮助用户在自托管 n8n 旁边部署 ChatGPT、Codex 客户端与 SuperGrok 的本地 OAuth 集成。其流程基于 OpenAI 的 Sign in with ChatGPT 协议分别核验身份、计划权限与模型访问，凭证保留在本地（~/.n8n-openai-oauth）。通过 npx 或全局 npm 命令运行，仪表盘管理九个连接服务的状态。Claude 适配器为实验性，要求用户自行在官方 Claude Code CLI 登录；README 明确声明不承诺 OpenAI/Anthropic 条款合规，VPS 持久 token 存储等问题保持开放。
+Relmio 是一个本地浏览器向导（npm 包），帮助自托管 n8n 用户接入 ChatGPT 登录、Codex 客户端与 SuperGrok 会话等凭据通道：通过 OpenAI 文档化的 Sign in with ChatGPT 协议在本地 127.0.0.1 起向导，检查身份、计划授权与模型访问；凭据保存在本地用户控制的目录，不转换为 Platform API key。提供 Test AI Chat 流式控制台、带语音友好状态提示的向导引导、API-key 旧端点退役流程，以及实验性的 Claude Code 与 SuperGrok 适配器。VPS 持久令牌存储等条款问题在 README 中标注为未解决。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Relmio 是一个本地浏览器安装向导，帮助用户在自托管 n8n 旁�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地浏览器向导在 127.0.0.1 运行，逐步引导安装与排错
-- ChatGPT/Codex/SuperGrok 三套独立本地集成，凭证互不混用
-- 仪表盘管理九个服务状态，不显示存储的密钥
-- 安装与升级前展示审查计划，旧凭证卷保持不动
+- 基于 Sign in with ChatGPT 协议的本地 OAuth sidecar 安装向导
+- 支持 ChatGPT、Codex、SuperGrok、Claude Code（实验）多通道接入 n8n
+- 凭据仅本地保存，不转换为 OpenAI Platform API key
+- 提供 npm/NPX 与托管安装器、全局命令与生命周期管理（start/status/open/stop）
 
 ## 适用场景
 
-- 为自托管 n8n 接入 ChatGPT 订阅的本地 OAuth sidecar
-- 在同一台机器或 VPS 上管理多个 AI 会话连接服务
-- 在本地安全地完成 Claude Code 订阅与 n8n 的配套部署
+- 给自托管 n8n 工作流接入 ChatGPT 登录凭据
+- 在本地或 VPS 上管理 OAuth sidecar 的安装与升级
+- 为 n8n 添加 SuperGrok 或 Claude 订阅的私有伴随连接
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Relmio 是一个本地浏览器安装向导，帮助用户在自托管 n8n 旁�
 
 ## 证据(README 行号)
 
+> L5:  Bring your AI sign-ins to your tools. Keep every credential where it belongs.
 > L13: Relmio provides separate local integrations for ChatGPT, Codex clients, and
-> L191: **Refresh status** shows nine dashboard services: Codex App Server, Codex Chat
-> L206: ## Claude subscription (experimental)
+> L171: OpenAI documents dynamic registration for local open-source apps without a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e1cb70329c64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5843676ae650` · [字段定义](../../DATASET.md)*

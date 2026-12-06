@@ -2,9 +2,9 @@
 
 ⭐ 104 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
 
-**多编码 Agent 的桌面统一管理窗口：编排、执行与检查**
+**在桌面窗口统一编排多个编码 CLI agent**
 
-基于 Electron 的桌面应用，将 Claude Code、Codex、Gemini CLI、Kimi、Hermes 等编码 CLI 汇聚在同一窗口，为每个 CLI 提供真实 PTY 会话；支持一个 Agent 编排其他 Agent（分配编号任务与文件、任务不重叠）、统一 harness（共享 AGENTS.md 与 MCP 服务器）、命令执行前的 guardrails 检查与提交密钥扫描、文件读写实时图谱、会话恢复与 checkpoint、基于本地日志的 token 统计。需用户自备各 CLI 的订阅账号；免费版最多 4 个并发会话，完整版 69 欧元一次性买断，软件为专有许可。
+Electron 桌面应用，将 Claude Code、Codex、Gemini CLI、Kimi、Hermes 等编码 CLI 以真实 PTY 会话并排运行，支持一个 agent 编排其他 agent（分配编号任务与文件集合）、shell 命令守卫规则与提交密钥扫描、文件读写实时图谱、会话恢复与检查点、按日/模型/项目统计 token 用量。为所有 agent 提供统一的 AGENTS.md、MCP 服务器与 A-D 分级 harness。依赖用户已有的各 CLI 订阅，本地运行无遥测。免费版支持 4 个并发会话，完整版 69 欧元买断。原开源平台已停续，代码保留在 legacy 分支。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一个窗口管理多个编码 CLI，每 CLI 可多账号分离会话
-- 编排器分配任务并限制 Agent 写入范围，防止任务重叠
-- 命令执行前的规则检查（阻止/询问/警告）与提交密钥扫描
-- 从本地日志统计各 CLI 的 token 用量，无遥测、本地运行
+- 多 CLI agent 并排会话，支持 agent 间任务编排与文件隔离
+- 统一 harness：AGENTS.md、MCP 服务器与 A-D 分级检查
+- shell 命令守卫（block/ask/warn）与提交前密钥扫描
+- 本地日志统计各 CLI token 用量，无遥测
 
 ## 适用场景
 
-- 同时使用多个编码 CLI 并希望统一管理会话
-- 让一个 Agent 编排其他 Agent 分工完成编码任务
-- 对 Agent 要执行的 shell 命令做安全审查后再放行
-- 统计团队各项目每天消耗的编码 Agent token
+- 同时管理多个编码 CLI agent 的会话
+- 让一个 agent 编排其他 agent 分工完成任务
+- 在 agent 执行 shell 命令前按规则审批拦截
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side, let one of them orchestrate the others, and have e
-> L26: - **An orchestrator that hands out work.** One agent starts others, gives each a numbered task and its own set of f
-> L36: Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top: the same
+> L27: - **Many agents, one place.** Real PTY sessions for each CLI, in a focus view or a grid. Several logins per CLI (wo
+> L34: ## One harness for every agent
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d3bd527e7a59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `11436a2609a7` · [字段定义](../../DATASET.md)*

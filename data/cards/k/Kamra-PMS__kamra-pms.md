@@ -1,10 +1,10 @@
 # Kamra-PMS/kamra-pms
 
-⭐ 126 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Kamra-PMS/kamra-pms) · [官网](https://kamrapms.com) · 组织维护 · 中文 README
+⭐ 126 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Kamra-PMS/kamra-pms) · [官网](https://kamrapms.com) · 组织维护
 
-**给酒店/度假村的开源免费 PMS，前台、账务、POS 一体**
+**酒店前台、预订、账务与 AI 助手于一体的开源 PMS**
 
-基于 Frappe 构建的酒店物业管理系统的完整套件，覆盖前台入住/退房、房态板、客房清洁、账单与税务、夜审、餐厅 POS、宴会管理、自助预订页与渠道管理适配器（Channex.io、STAAH、AioSell）。内置多国税务合规模块（印度 GST、沙特 ZATCA 等 11 地）。AI 部分：应用内 Kamra Agent 助手与 178 个 MCP 工具，使 Claude 或 ChatGPT 能以与员工相同的权限操作前台；所有调用经统一权限与日志控制。Apache-2.0，可自托管、Frappe Cloud 或托管安装。
+基于 Frappe 构建的开源酒店物业管理系统（Apache-2.0），覆盖前台入住与房态板、客房清洁、账单与税费/夜审、餐厅 POS 与宴会、预订引擎与渠道管理适配器（Channex.io/STAAH/AioSell），并提供多国税务合规模块。AI 部分：内置 Kamra Agent 助手，支持自带各家 provider 的 API key，暴露 178 个 MCP 工具供 Claude、ChatGPT 等 MCP 客户端以员工同等权限操作前台；写入路径经统一治理函数，按角色与物业校验并记录活动日志。面向酒店、度假村、别墅与短租运营者。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 178 个 MCP 工具，Claude/ChatGPT 可作为前台操作员使用
-- 单一写路径：UI、REST API、Agent 与 MCP 客户端共用同一受治理函数，全部进 Activity Log
-- 自带免佣预订引擎 /book 与三个渠道管理适配器
-- 按国家打包的税务与发票合规模块
+- 178 个 MCP 工具供 Claude/ChatGPT 以员工权限操作前台
+- 统一治理写入路径：AI 调用与员工操作同权限校验并记入日志
+- 前台、客房清洁、账务夜审、POS、宴会、预订引擎一站式功能
+- 多国税务合规包（印度 GST、沙特 ZATCA 等）
 
 ## 适用场景
 
-- 独立酒店/度假村替换按房收费的商业 PMS
-- 让 Claude 或 ChatGPT 代办入住、收款、开账单等前台操作
-- 自营渠道直连 Booking.com、Expedia、Airbnb 等 OTA
-- 多国物业的本地化税务与发票合规
+- 替代按年付费的商业 PMS，自有服务器保存酒店数据
+- 让 Claude 或 ChatGPT 在受控权限下代办前台操作
+- 通过渠道管理适配器对接 Booking.com、Expedia、Airbnb
+- 多国物业的税费与发票合规管理
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:酒店管理/企业应用
 
 ## 证据(README 行号)
 
 > L6:  A complete property management system for hotels, resorts, villas and short-term rentals.
-> L96: - Kamra Agent, the in-app assistant, with action cards to check in, collect or open a folio.
-> L114: - **One write path.** The desk, the REST API, Kamra Agent and MCP clients all call the same governed functions. Ea
+> L98: - Kamra Agent, the in-app assistant, with action cards to check in, collect or open a folio.
+> L116: - **One write path.** The desk, the REST API, Kamra Agent and MCP clients all call the same governed functions. Ea
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `700be6db68de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6adddc56cf11` · [字段定义](../../DATASET.md)*

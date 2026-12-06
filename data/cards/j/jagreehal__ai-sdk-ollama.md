@@ -2,9 +2,9 @@
 
 ⭐ 135 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jagreehal/ai-sdk-ollama) · [官网](https://www.npmjs.com/package/ai-sdk-ollama) · 个人维护
 
-**面向 Vercel AI SDK 的 Ollama 接入 provider 库**
+**让 Vercel AI SDK 接入 Ollama 的 provider 库**
 
-TypeScript 库，基于官方 ollama 包实现，为 Vercel AI SDK 提供 Ollama 模型接入通道，支持跨 provider 使用并暴露 mirostat、num_ctx 等原生参数。提供增强版 generateText/streamText 包装、JSON 级联修复、内置 web search 工具（需 OLLAMA_API_KEY）、嵌入重排序、experimental_decide 决策模型、中间件与 ToolLoopAgent 等功能。通过 npm 安装，要求本地运行 Ollama 与 Node.js 22+，可在 Node.js 与浏览器运行。按 AI SDK 主版本维护多条发布线（4.x/3.x/2.x）。
+基于官方 ollama 包构建的 Vercel AI SDK provider，开发者通过统一的 AI SDK 接口调用本地或云端 Ollama 模型。在标准 provider 之上提供包装函数：工具调用后合成完整响应、级联 JSON 修复、网页搜索工具、基于嵌入的文档重排、带概率的 typed 决策模型、中间件系统与 ToolLoopAgent 循环。类型安全，Node.js 与浏览器均可运行。版本与 AI SDK 主版本一一对应，旧主版本仅维护性修复。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TypeScript 库，基于官方 ollama 包实现，为 Vercel AI SDK 提供 Ollama
 
 ## 能力要点
 
-- 基于官方 ollama 包构建的 AI SDK provider，暴露 mirostat/num_ctx 等原生参数
-- 增强版 generateText/streamText 包装与 JSON 级联修复
-- 内置 web search/fetch 工具与嵌入重排序
-- 支持 MCP 集成、中间件系统与 ToolLoopAgent
+- 提供 generateText/streamText 包装函数，为工具调用合成完整响应
+- 级联 JSON 修复（jsonrepair + Ollama 专属回退）处理畸形输出
+- 内置基于 Ollama web search API 的搜索/抓取工具与嵌入重排
+- 暴露 mirostat、repeat_penalty、num_ctx 等 Ollama 原生参数
 
 ## 适用场景
 
-- 在 Vercel AI SDK 应用中调用本地 Ollama 模型
-- 构建带工具调用与结构化输出的 RAG/Agent 流程
-- 在浏览器端直接连接 Ollama 生成文本
+- 用 Vercel AI SDK 统一接口调用本地 Ollama 模型
+- 构建需要工具调用与结构化输出的 agent 应用
+- 为 RAG 流水线添加文档重排
+- 接入 MCP 工具并在浏览器中运行 AI 应用
 
 ## 场景标签
 
@@ -38,8 +39,7 @@ TypeScript 库，基于官方 ollama 包实现，为 Vercel AI SDK 提供 Ollama
 ## 证据(README 行号)
 
 > L8: A Vercel AI SDK provider for Ollama, built on the official `ollama` package. Type-safe, cross-provider compatible, w
-> L33: import { ollama } from 'ai-sdk-ollama';
-> L107: import { generateText, streamText, Output, embed, tool } from 'ai';
+> L12: > Each `ai-sdk-ollama` major targets one AI SDK major. Every line stays published on npm, so pick the one that matc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `678747de0f0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `89bb64c67492` · [字段定义](../../DATASET.md)*

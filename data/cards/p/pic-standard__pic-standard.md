@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
 
-**AI agent 工具调用前的意图与证据验证标准及参考实现**
+**为 AI agent 的高风险工具调用提供意图与溯源验证门**
 
-开放协议 PIC：在 agent 执行高危工具调用（支付、隐私、不可逆操作）前插入验证门。Action Proposal 以结构化合约携带 intent、impact、provenance、claims、evidence 与 action；验证器校验签名证据（Ed25519/SHA-256）、规范证明与提案绑定、信任清洗与过期。本地运行，无需托管账户或模型 API key。提供 Python 参考实现（pip 安装）、CLI、TypeScript 实现、91 个一致性测试向量，以及 MCP 守卫、LangGraph 节点、OpenClaw 插件与 HTTP API 集成。规范在 v1.0 冻结前仍为草案。
+PIC 是一个开放协议及其 Python 参考实现：在 agent 执行工具前插入验证门，要求动作提案包含 intent、impact、provenance、claims、evidence、action 七个字段，并用 Ed25519 签名与规范化 attestation 将证据绑定到具体动作。提供 pic-cli 命令行、MCP 工具守卫、LangGraph PICToolNode、OpenClaw 插件与 HTTP 验证 API。验证在本地代码中运行，无需托管账户或模型 API key；协议规范在 v1.0 冻结前仍为草案，v0.9.2 为当前包版本。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Action Proposal 合约：intent/impact/provenance/claims/evidence/action 七类字段
-- Ed25519 规范证明绑定工具、参数摘要与声明摘要，支持过期与撤销密钥
-- Python MCP 守卫与 HTTP 桥接做实时参数与已验证提案比对，不符即拒绝
-- 91 个共享一致性测试向量，Python/TypeScript 双实现差分 CI
+- 七类影响分级（money/privacy/irreversible 等强制证据绑定）
+- Ed25519 签名证据与规范化 PIC-ATT/1.0 attestation 动作绑定
+- MCP 守卫与 HTTP bridge 校验实参和已验证提案的一致性
+- 91 条一致性测试向量与 Python/TypeScript 双实现
 
 ## 适用场景
 
-- 在 agent 执行支付、数据导出、删除等不可逆操作前核验签名批准
-- 防止 agent 基于伪造签名或被篡改的证据执行工具调用
-- 为多语言服务通过 HTTP API 统一接入 PIC 验证
+- agent 发起付款、退款、数据导出前强制验证签名批准
+- 将 PIC 作为 LangGraph/MCP 工作流的执行前置门
+- 拦截提示注入或伪造发票驱动的越权工具调用
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L21: PIC adds a verification gate before tool execution. It checks the action proposal, verifies supporting evidence aga
-> L138: |Python MCP server|Synchronous and asynchronous tool guards, evidence verification, live-argument binding, decisio
-> L40: PIC gives your application a contract for checking the proposed action and its supporting evidence before execution
+> L139: |LangGraph|`PICToolNode` verifies proposals and tool names before invoking tools|Integration guide|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d7b3f8daa4ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `588be587c855` · [字段定义](../../DATASET.md)*

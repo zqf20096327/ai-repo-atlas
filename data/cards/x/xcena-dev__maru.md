@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
 
-**面向 LLM 推理的 CXL/RDMA 共享内存 KV 缓存存储引擎**
+**为 LLM 推理提供 CXL 共享内存上的 KV cache 存储引擎**
 
-Maru 是构建在 CXL 或 RDMA 共享内存池上的 KV cache 存储引擎，供多个 LLM 推理实例共享已计算的 KV 而非重复计算。提供 `cxl`（CXL 节点直接映射）与 `remote_cxl`（无 CXL 的 GPU 节点经单边 RDMA 访问内存节点 CXL）两种后端；由 Resource Manager、Metadata Server 与嵌入推理实例的 MaruHandler 客户端库组成。可作为 LMCache 存储后端或以 MaruKVConnector 直接接入 vLLM，支持插件机制与 marutop 监控工具。需 Ubuntu 24.04+、Python 3.12+、CXL DAX 设备或仿真环境。
+Maru 是一个 KV cache 存储引擎，将可复用的 KV cache 存放在共享内存（DRAM、本地 CXL 或远端内存池）中供 LLM 推理使用，提供 node 与直映射 cxl 两类后端，支持 vLLM 原生 connector、LMCache 与 SGLang。KV 数据绕过元数据服务，远端 worker 通过 RDMA READ/WRITE 直接访问；内存节点在 COMMIT 后发布 key，满载时 GPU 本地跳过新写入、内存节点使用共享 LRU。安装需 Ubuntu 24.04+、Python 3.12+、gcc/cmake 及 CXL DAX 设备，随包提供 marutop 监控与设备管理工具。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@ Maru 是构建在 CXL 或 RDMA 共享内存池上的 KV cache 存储引擎，供
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- `cxl` 与 `remote_cxl` 双后端：CXL 直接映射或经单边 RDMA（NIXL/UCX）访问内存节点
-- 以 `maru_path` 配置作为 LMCache 原生存储后端，支持 P2P KV 共享与 disaggregated prefill
-- MaruKVConnector 可不经 LMCache 直接接入 vLLM（v0.14+）
-- vendor-neutral 插件入口与 marutop 监控/设备管理命令行工具
+- 原生 vLLM connector（MaruKVConnector，需 vLLM v0.14+）
+- LMCache 原生存储后端（maru_path/maru_pool_size 配置）
+- KV 载荷绕过元数据服务，远端经 RDMA 直接读写
+- marutop 提供 DAX 池/实例用量、延迟吞吐监控与设备管理
 
 ## 适用场景
 
-- 多推理实例共享 KV cache 以复用已计算前缀
-- 无 CXL 的 GPU 节点经 RDMA 使用内存节点的 CXL 内存池
-- LMCache 的 disaggregated prefill 场景接入共享存储
+- 单 GPU 节点上两个 vLLM 引擎间共享 KV cache
+- 通过 CXL 共享内存做跨节点 KV cache 共享
+- LMCache 场景下的 P2P KV 共享与分离式 prefill
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Maru 是构建在 CXL 或 RDMA 共享内存池上的 KV cache 存储引擎，供
 
 ## 证据(README 行号)
 
-> L8: **Maru** is a high-performance **KV cache storage engine built on shared memory pools**, designed for LLM inference 
-> L166: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
-> L71: |**MaruHandler**|Client library embedded in LLM instances|`maru` Python package|
+> L8: **Maru** stores reusable KV cache in shared memory for LLM inference. The native vLLM connector supports the node ba
+> L124: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d340cfcb5963` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `98c946e0d5b3` · [字段定义](../../DATASET.md)*

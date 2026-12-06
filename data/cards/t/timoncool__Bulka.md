@@ -1,10 +1,10 @@
 # timoncool/Bulka
 
-⭐ 79 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护 · 中文 README
+⭐ 79 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
 
-**面向音乐人与程序员：浏览器内实时代码创作音乐并带 AI 助手**
+**带 AI 代理的浏览器端 live-coding 音乐平台**
 
-Strudel 的俄语社区分支，以浏览器编辑器形态提供实时代码音乐创作：写代码即触发 Web Audio 播放，内置采样与合成器、WAV 录制、Hydra 同步视觉、内置俄语文档。AI 助手可生成/编辑代码、检索文档并解释机制，免费模式经 OVHcloud AI Endpoints 匿名调用开放权重模型（限 2 次/分钟/IP），也可接入自备 API key。桌面版内置 MCP 服务器，可被外部客户端控制。遵循 AGPL-3.0。
+Bulka 是 Strudel 的浏览器化 fork，用于在浏览器里写代码实时生成音乐：打开网页输入代码即出声，内置数百采样与合成器，基于 Web Audio API，支持一键录制 WAV、Hydra 同步 live 视觉、内置俄语交互文档与离线 WAV 导出。内置 AI 代理可生成/编辑代码并检索文档；免费模式经 OVHcloud AI Endpoints 直连开源权重模型，无需 API key（每 IP 每分钟 2 次），也可接入自有 key。桌面版（Windows/Linux/macOS）内置 MCP 服务器，可被外部代理客户端控制。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Strudel 的俄语社区分支，以浏览器编辑器形态提供实时代码音
 
 ## 能力要点
 
-- 浏览器内实时代码音乐播放（Web Audio API，内置数百采样与合成器）
-- AI 助手生成/编辑代码、检索文档，免费模式无需 API key 与注册
-- 内置 Hydra 同步 live 视觉与 WAV 一键录制/导出
-- 桌面版内置 MCP 服务器，可被外部客户端控制编辑器
+- 浏览器内即时播放，代码改动经 Ctrl+Enter 即生效（Web Audio API）
+- AI 代理生成/编辑代码、检索文档，免费模式走 OVHcloud 开源权重模型
+- 内置 Hydra 视觉同步与 WAV 录制/导出
+- 桌面版内置 MCP 服务器，可由 Claude Desktop/ChatGPT/Cursor 控制
 
 ## 适用场景
 
-- 音乐人通过写代码做 live 演出与 algorave 实验
-- 程序员用代码生成音乐与生成式作品
-- VJ 将声画代码同步用于现场演出
-- 以音乐为切入点的编程入门教学
+- 音乐人做 live 演出与 algorave 实验的代码化演奏
+- 程序员通过写代码创作生成式音乐
+- VJ 同步驱动声音与实时视觉
+- 新手以音乐为入口学习编程
 
 ## 场景标签
 
- · 领域:音乐/创意编程工具
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **Платформа для лайв-кодинга музыки с AI-агентом — пиши код, создавай музыку в реальном времени.**
 > L29: Встроенный ассистент на базе GPT-5.2, Claude Opus 4.5 или Gemini 3 Pro. Пишешь "сделай техно-бит" — получаешь готов
-> L81: **🔌 Встроенный MCP-сервер (только в десктоп-версии).** Приложение поднимает MCP-сервер прямо внутри себя — твой вне
+> L32: Агент работает бесплатно через OVHcloud AI Endpoints: запросы идут прямо из браузера, без API-ключа и без регистрац
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `03ed2cb972d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6d4cb954f301` · [字段定义](../../DATASET.md)*

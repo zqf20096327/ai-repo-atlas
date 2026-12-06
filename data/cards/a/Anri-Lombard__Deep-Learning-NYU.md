@@ -2,9 +2,9 @@
 
 ⭐ 59 · Jupyter Notebook · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Anri-Lombard/Deep-Learning-NYU) · 个人维护
 
-**NYU 深度学习课程（LeCun/Canziani）PyTorch 实践笔记与解答合集**
+**NYU 深度学习课程（Yann LeCun）学习笔记与习题解答集**
 
-个人学习者对 NYU DS-GA 1008 深度学习课程（2020 春季，Yann LeCun 与 Alfredo Canziani 授课）的笔记本、幻灯片与笔记整理，按课程周组织。笔记本来自课程的 Alfredo Canziani NYU-DLSP20 仓库，全部端到端运行并保存了输出，含作者对开放练习的自写解答（如第 1 周逻辑神经元练习）。支持本地 git clone + pip 安装依赖运行，或通过 Colab 徽章运行。部分周需要额外依赖（librosa、torchviz、dgl 等），代码基于 2020 年版 PyTorch，新版库可能需小改 API。内容按 CC BY-NC-SA 4.0 许可共享，作者声明与 NYU 无隶属关系。
+作者按周整理 NYU DS-GA 1008 深度学习课程（Yann LeCun 与 Alfredo Canziani 授课）的学习记录：课程 notebook 在本地完整运行并保存输出，附作者对开放习题的解答。原始教材与 notebook 来自 Atcold/NYU-DLSP20 仓库，遵循 CC BY-NC-SA 4.0 许可。提供 git clone 加 pip 安装依赖的本地运行方式，部分 notebook 可在 Colab 上运行，并标注了 2020 年版 PyTorch 依赖的兼容性注意事项。
 
 ## 筛选速览
 
@@ -16,20 +16,19 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 课程笔记本端到端运行并保存输出，含练习解答
-- 按课程周组织（ Week 1 至 Week 14）
-- 提供本地运行命令与 Colab 徽章两种运行方式
-- 基于 2020 年版 PyTorch，部分依赖需额外安装
+- 按课程周组织的 notebook、幻灯片与笔记
+- notebook 端到端运行并保存输出，附开放习题解答
+- 提供本地与 Colab 两种运行途径
 
 ## 适用场景
 
-- 跟随 NYU 深度学习课程学习并参考他人练习解答
-- 在本地或 Colab 上复现课程实践笔记本
-- 查阅深度学习各主题（含 DCGAN、图网络等）的代码示例
+- 跟着 NYU 深度学习课程边学边运行 notebook
+- 对照作者的习题解答核对练习
+- 查阅 2020 年 PyTorch 时期的课程实现
 
 ## 场景标签
 
@@ -37,9 +36,8 @@
 
 ## 证据(README 行号)
 
-> L3: My notebooks, slides and notes from working through **NYU DS-GA 1008 Deep Learning** taught by
-> L6: The notebooks come from the course's practica in Alfredo Canziani's
-> L7: NYU-DLSP20 repository. Here they are run end to end, with outputs saved,
+> L7: My notebooks, slides and notes from working through **NYU DS-GA 1008 Deep Learning** taught by
+> L11: NYU-DLSP20 repository. Here they are run end to end, with outputs saved,
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b024bfad512a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b5410e538ed1` · [字段定义](../../DATASET.md)*

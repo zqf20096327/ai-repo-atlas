@@ -2,9 +2,9 @@
 
 ⭐ 181 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/garan0613/pawwake) · 个人维护 · 中文 README
 
-**给任意 LLM 客户端加长期记忆的转发网关**
+**给任意 LLM 客户端加长期记忆的轻量转发网关**
 
-在客户端与 LLM 服务商之间部署的 OpenAI 兼容转发网关：对话时检索并注入相关记忆，回复后用小模型在后台提取关键信息存入 PostgreSQL。提供碎片/事件/核心三层记忆架构、常驻标记、关键词+向量混合搜索、九个 MCP 记忆工具，以及通过 A/B 区轮转+摘要压缩利用 prompt caching 降低 token 开销的分区缓存。支持 Render/Railway 一键部署，可退回纯转发模式，可部署在免费额度内。
+部署在用户与 LLM 服务商之间的代理网关：转发 OpenAI 兼容请求的同时，从对话中自动提取记忆并存入 PostgreSQL，下次对话检索注入。采用碎片→事件→核心三层记忆架构，支持常驻标记、手动合并/撤回、向量混合搜索（可选 Embedding API）与 MCP 记忆工具；另提供 A/B 区轮转加摘要压缩的分区缓存以利用 prompt caching 降低 token 开销。支持 Render/Railway 一键部署，可退回无数据库的纯转发模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 三层记忆架构（碎片→事件→核心），支持手动合并、撤回与来源查看
-- 九个 MCP 记忆工具（/mcp），支持软删除与恢复
-- 分区缓存 A/B 区轮转+摘要压缩，正常轮次 90% token 走缓存读取（0.1x 价格）
-- 兼容任何 OpenAI 格式客户端与 API 服务商，Dashboard 热更新配置
+- 三层记忆架构（碎片/事件/核心）与常驻注入机制
+- 通过 /mcp 提供九个记忆管理工具
+- 分区缓存 A/B 轮转 + 摘要压缩，利用 prompt caching 降低 token 费用
+- 兼容所有 OpenAI 格式客户端与 API 服务商
 
 ## 适用场景
 
-- 给 Kelivo/ChatBox/NextChat 等客户端的 AI 聊天加跨会话长期记忆
-- 通过分区缓存压缩上下文，节省 token 费用
-- 用固定 session ID 在多平台衔接同一条对话线
-- 批量导入预置记忆，让 AI 一开始就知道特定信息
+- 给 Kelivo/ChatBox/NextChat 等客户端接入跨会话长期记忆
+- 在 Render/Railway 免费额度上低成本部署个人 AI 网关
+- 通过分区缓存节省高频对话的 token 开销
+- 跨平台固定 session ID 衔接同一对话线
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: 一个轻量级转发网关，在你和 LLM 之间加一层记忆系统。支持任何 OpenAI 兼容客户端（Kelivo、ChatBox、NextChat 等）和任何 LLM 服务商（OpenRouter、OpenAI、本地 Ollama 等）。
-> L17: Give your AI long-term memory. A lightweight proxy gateway that adds a memory layer between you and any LLM.
 > L232: |`/v1/chat/completions`|POST|核心转发接口（OpenAI 兼容）|
+> L283: 只要兼容 OpenAI 聊天格式就行。改 `API_BASE_URL` 环境变量即可切换：
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1afb120d6f15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2a577aa7323c` · [字段定义](../../DATASET.md)*

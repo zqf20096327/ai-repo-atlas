@@ -2,9 +2,9 @@
 
 ⭐ 74 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/matteotitta/repo-structure-in-house) · [官网](https://genesysgrowth.com) · 个人维护
 
-**给 B2B 营销人员的 Claude Code 上下文目录模板**
+**给企业内部营销者的 Claude Code 上下文目录模板**
 
-一个仓库结构模板：通过 GitHub template fork/克隆后，用户在 context/ 文件夹填入公司信息（ICP、竞品、定位、语气、消息），Claude Code 写作前会先读取这些上下文，使产出内容保持一致的公司口吻。每个文件夹附一页 CLAUDE.md 说明用途，附带一个填好的虚构 B2B SaaS 示例（pulse-analytics）。研究/写作类 skills 本身不随仓库提供，随付费课程 Marketing Engineering University 提供；仓库 MIT 许可。
+一个仓库模板（Use this template 复制使用）：为内部营销团队提供文件夹结构，把 ICP、竞品、定位、信息、品牌语调等公司上下文写入 context/，使 Claude Code 每次生成营销稿件前先读取这些文件，避免每次会话重复解释产品。仓库自带一个虚构 B2B SaaS 公司的填写示例（example/pulse-analytics/），每个文件夹含一页 CLAUDE.md 说明用途。填写类 skills 与 outputs 流水线 skills 不在本仓库内，需另行随课程获取。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 folder layout + 每个目录的 CLAUDE.md 说明
-- 含一个完整填写的示例公司 pulse-analytics
-- context/ 与 outputs/ 分离的结构约定，context 先读后写
-- MIT 许可，通过 gh repo create --template 一键克隆
+- context/ 目录承载公司背景，Claude Code 写作前先读取
+- 含虚构 B2B SaaS 公司的完整填写示例
+- 每个文件夹附一页 CLAUDE.md 说明填写内容
+- 通过 GitHub 模板一键复制（gh repo create --template）
 
 ## 适用场景
 
-- 让 Claude Code 生成营销文案前先加载公司上下文
-- 为营销团队组织 ICP、竞品、定位、语气等资料
-- 参考示例文件确定自己公司上下文文档的写法
+- 营销团队让 Claude Code 生成符合公司语气的落地页与发布计划
+- 集中维护 ICP、竞品与定位信息供 AI 写作引用
+- 为多个营销产出（landing page、LinkedIn 帖）保持一致的上下文来源
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: The folder layout that gives Claude Code your company's context before it writes anything. Fork it, fill `context/` 
-> L29: **The idea:** `context/` is written once and kept current. `outputs/` is where work happens. Because Claude reads `
+> L17: 2. **Read the example first.** `example/pulse-analytics/` is a made-up B2B SaaS company with every context file fil
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `785ad243be42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `bbdb0859fc21` · [字段定义](../../DATASET.md)*

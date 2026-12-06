@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wolfjkd/tradex-hub) · 个人维护 · 中文 README
 
-**为 AI Agent 提供统一 A 股数据接入的本地 MCP/REST 中台**
+**为 AI Agent 提供本地 A 股数据统一接入的 MCP/REST 金融数据中台**
 
-本地运行的金融数据中台，将通达信、腾讯财经、东方财富、同花顺、新浪、巨潮、财联社、AKShare 等多个数据源的 A 股数据封装为 194 个 MCP 工具与 85 个 REST 端点，供 AI Agent（WorkBuddy/Claude Code/Cursor/Dify/LangChain）与前端看板调用。核心机制是 SmartRouter：按封禁风险把 161 个注册数据源分梯队排序，自动健康检查与故障降级。另提供技术指标/多因子/条件选股等量化计算与交易信号生成接口。要求 Python 3.13+，仅本地部署，国内数据源需直连。
+本地运行的金融数据中台，把通达信、腾讯财经、东方财富、同花顺、新浪、巨潮等 80+ 上游数据源统一封装为 202 个 MCP 工具与 90 个 REST 端点，供 AI Agent 与前端看板调用。SmartRouter 按封禁风险分梯队路由，自动健康检查、故障隔离与降级；附带技术指标计算、交易信号生成、Prometheus 监控、SQLite 写操作持久化与 TypeScript/Python 双 SDK。需 Python 3.13+，仅本地部署，不含云服务。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 194 个 MCP 工具 + 85 个 REST 端点双协议并存，共享同一业务逻辑层
-- SmartRouter 按梯队自动选源、健康检查与故障降级
-- 内建技术指标（MACD/KDJ/RSI/BOLL）、多因子分析、条件选股与交易信号生成
-- Prometheus 指标、监控看板、三层令牌桶限流与访问日志双写
+- 202 个 MCP 工具 + 90 个 REST 端点，双协议共享同一业务逻辑层
+- SmartRouter 按封禁风险三梯队自动选择数据源并自动降级
+- 内置 MACD/KDJ/RSI/BOLL 指标计算、条件选股、交易信号生成
+- Prometheus 指标、监控看板、访问日志双写与三层令牌桶限流
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等 MCP 客户端直接调用 A 股行情与财务数据
-- 为量化回测脚本提供统一的行情/财务 REST 接口
-- 短线盯盘场景获取五档盘口、涨停复盘与题材轮动数据
-- 自建看板或前端通过 REST 端点展示 A 股市场数据
+- 让 Claude Code、Cursor 等 AI Agent 直接调用 A 股行情与财务数据
+- 量化研究/短线复盘时获取多源股票数据与涨停信息
+- 为前端看板或自定义脚本提供统一 REST 数据接口
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L17: tradex-hub 是一个**本地运行的金融数据中台**，把分散在多个数据源（通达信、腾讯财经、东方财富、同花顺、新浪、巨潮、财联社、AKShare 等）的 A 股数据，统一封装成 **194 个 MCP 工具** + **85
+> L17: tradex-hub 是一个**本地运行的金融数据中台**，把分散在多个数据源（通达信、腾讯财经、东方财富、同花顺、新浪、巨潮、财联社、AKShare 等）的 A 股数据，统一封装成 **202 个 MCP 工具** + **90
+> L58: |**MCP**|AI Agent 对话式调用（工具描述可被 LLM 理解）|JSON-RPC over HTTP，202 个工具|
 > L19: **核心定位**：让 AI Agent **不用关心数据从哪儿来、怎么反爬、怎么降级** —— 只管调一个统一接口，tradex-hub 自动选最优数据源、自动健康检查、自动故障隔离。
-> L58: |**MCP**|AI Agent 对话式调用（工具描述可被 LLM 理解）|JSON-RPC over HTTP，194 个工具|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5d6ac3670f3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `582b57d0691e` · [字段定义](../../DATASET.md)*

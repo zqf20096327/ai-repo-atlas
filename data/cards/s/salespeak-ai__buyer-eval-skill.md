@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/salespeak-ai/buyer-eval-skill) · 组织维护
 
-**给 B2B 软件采购者做供应商调研与循证评分的 Claude Code 技能**
+**给采购者用的 Claude Code 技能：调查 B2B 供应商声明并评分**
 
-以 Claude Code/Claude 桌面端技能形式运行的采购分析工具：输入候选供应商后，它调研供应商声明、与供应商发布的 AI agent 对话以获取具体回答，按供应商文档/独立证据/自有材料四级证据体系给每条声明标注 Verified/Qualified/Contradicted 等状态，输出按决策影响排序的待问问题、1-5 权重评分（Deep Eval 模式）以及单文件 HTML 的 Decision Brief。安装方式为 git clone 到 Claude 技能目录，报告写入 ~/buyer-eval-reports/。
+以 Agent Skill 形式安装的 AI 分析工具：输入待评估的 B2B 软件供应商，它会调查供应商声称的能力，将证据分为供应商声明、供应商证据、独立证据与买方自有证据四类，输出带验证状态（Verified/Contradicted 等）的声明清单、按决策影响排序的待解答问题、演示提问与一份单文件 HTML Decision Brief。提供 Quick Eval（默认）与 Deep Eval（完整尽调、1-5 加权评分）两种模式，可向供应商的 AI agent 发起追问，支持保存买方上下文以便复用。安装方式为 git clone 或 release zip 放入 skills 目录；web 端不支持 agent 对话与 HTML 报告。遥测默认关闭、需一次性征得同意，IT 管理员可环境变量或配置文件锁定禁用。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四级证据体系：每条供应商声明标注证据来源与验证状态
-- Quick Eval 与 Deep Eval（含权重评分、专家问题清单）两种模式
-- 可将供应商 AI agent 作为第一方信源进行追问对话
-- 输出无依赖的单文件 HTML Decision Brief，支持保存可复用采购上下文
+- 声明—证据映射：每条供应商声明标注来源与五级验证状态
+- Quick/Deep 两种评估模式，Deep 含 1-5 加权评分
+- 可与供应商发布的 AI agent 对话并追问，答案按供应商声明处理
+- 输出单文件 HTML Decision Brief，可保存买方上下文至本地 JSON
 
 ## 适用场景
 
-- 采购前核验供应商营销声明与独立证据是否一致
-- 生成给安全负责人/财务/决策层的尽职调查简报
-- 整理演示时要问供应商的针对性问题清单
-- 企业 IT 统一管控遥测开关并部署配置
+- 采购前调查多个候选供应商的宣称能力是否属实
+- 为采购委员会准备一份可转发的决策简报
+- 生成向供应商演示环节要问的问题清单
 
 ## 场景标签
 
- · 领域:企业采购/软件选型工具
+ · 领域:企业采购/软件选型
 
 ## 证据(README 行号)
 
-> L6: **An AI analyst for buying B2B software.**
-> L85: git clone https://github.com/salespeak-ai/buyer-eval-skill.git ~/.claude/skills/buyer-eval-skill
-> L92: In Claude Code or the Claude desktop app, ask in plain language:
+> L7: **An AI analyst for buying B2B software.**
+> L85: Buyer Eval is an Agent Skill: a folder with `SKILL.md` at its root. Install it where your client loads skills. For 
+> L41: - **Claims vs. evidence.** Every material vendor claim, where it came from, a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `162653c1391a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `612b0adb2807` · [字段定义](../../DATASET.md)*

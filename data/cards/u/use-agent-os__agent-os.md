@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
-**本地优先的加密货币交易 AI 代理：链上 swap、跨链、DCA 与止损**
+**本地运行的 AI 交易代理：聊天下单做 DCA 与止损**
 
-开源的 agentic 交易工具：内置 EVM 钱包，私钥以密码加密保存在本地磁盘，签名在本地完成，服务端不持有密钥。支持 Base 与 Robinhood Chain 上的 swap、跨链桥、定时 DCA、价格触发与止盈止损，附带成本与盈亏账本；交易经 AgentOS DEX 执行并收取 20/5 bps 手续费。网关强制执行订单护栏（单笔 100 USD、日上限 1000 USD、5% 价格冲击需审批）。同一助手具备通用 agent 能力：Pilot Router 分层路由、20+ 模型供应商、50+ 技能与 MCP、本地记忆与沙箱。提供 macOS dmg、Windows 便携包、uv 安装与源码构建，需 Python 3.12+。
+开源、local-first 的 AI 交易代理：代理持有本机加密金库中的 EVM 钱包，通过 AgentOS DEX 在 Base 与 Robinhood Chain 上执行 swap、bridge、DCA 定投、价格触发与止盈止损。密钥不出本机，签名在本地完成；网关侧设置每单 100 USD 审批阈值、每钱包每日 1,000 USD 上限与 5% 价格冲击护栏，大额订单需人工审批。同一代理可做代币研究、定时报告，支持 20+ 模型供应商、50+ 技能与 MCP。提供 macOS dmg、Windows 便携包、uv 安装与源码路径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 私钥本地加密保管，签名在本地完成，网关强制订单护栏
-- 支持 Base/Robinhood Chain 的 swap、跨链、DCA 与止盈止损及 Uniswap V4 流动性管理
-- Pilot Router 默认用本地小模型分类消息，按消息难度选模型层级
-- 提供桌面 App、Web UI、CLI、Telegram/Slack/Discord/Email 多入口
+- 密钥存于本机加密金库，签名本地完成，服务端不持钥
+- 网关强制执行护栏：每单审批阈值、每日上限、价格冲击限制
+- Pilot Router 按消息分类选择四档模型，默认本地小模型离线运行
+- 可作 stdio MCP server，被其他 MCP 客户端调用
 
 ## 适用场景
 
-- 在本地保管私钥的前提下让 AI 代理执行链上交易
-- 设置定投与止盈止损策略自动执行
-- 通过 Telegram/Slack 等渠道远程下达并审批交易指令
+- 在 Base / Robinhood Chain 上用聊天指令执行 swap 与跨链
+- 设置每周定投与跌破 10% 自动减仓等定时策略
+- 让代理研究代币并定时推送报告到 Telegram/Slack/Discord
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L25: AgentOS is an open-source AI agent that holds its own EVM wallets and
+> L5:  Local-first agentic trading.
 > L95: Trading runs on a general-purpose agent, so the same assistant can research
 > L101: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e3509d58f5f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3c835dad5c3b` · [字段定义](../../DATASET.md)*

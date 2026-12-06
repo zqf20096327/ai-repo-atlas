@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ThalesGroup/fred) · [官网](https://fredk8.dev) · 组织维护
 
-**企业内部部署 AI agent 平台：团队在自己的数据上运行受治理的智能体**
+**企业级开源 AI Agent 平台：在私有数据与权限管控下部署运行团队 Agent**
 
-Fred 是一个开源平台，用于在组织自有文档上部署和运营 AI agent，包含控制平面（团队/会话/agent 注册）、知识流后端（文档摄取、向量化、检索）和 React 聊天前端，以及可独立部署的 agent pod（SDK + 运行时，支持 ReAct 与图 agent、HITL、执行契约）。面向数据不能外泄、需要身份认证、访问控制、审计与评估的受监管团队场景。默认本地 SQLite + ChromDB 存储，模型需通过 OpenAI/Ollama/Azure 等外部 API 接入；本体验证为 mock，原生模式仅支持 Unix 系统。
+由 Thales 开源的企业级 Agent 平台，面向数据不能外泄、需要身份认证、访问控制、审计与评测的受监管团队场景。结构上分为托管平台（控制平面、知识流后端、React 聊天前端、Kubernetes 部署）与开放的 Agent 模型（fred-sdk 编写 SDK、fred-runtime 运行时，可独立部署第三方 Agent pod 并向控制平面注册）。知识流负责文档摄取、向量化与检索，默认使用 SQLite 与 ChromDB 本地存储，Apache 2.0 许可，可离线气隙部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Fred 是一个开源平台，用于在组织自有文档上部署和运营 AI ag
 
 ## 能力要点
 
-- 三层平台应用 + 可独立部署的 agent pod（fred-sdk/fred-runtime）
-- 文档摄取管线：pypdf/Docling/pypdfium2，PPTX 经 LibreOffice 转换
-- 身份认证、访问控制、审计与评估内置于平台
-- 模型配置通过 profiles 声明 provider/模型/参数，支持 per-agent 覆盖
+- 控制平面 + 知识流 + 前端平台与可独立部署的 Agent pod 架构
+- fred-sdk/fred-runtime 支持团队自主发布 Agent pod 而不改核心
+- 内置文档摄取、向量化与检索（pypdf/Docling 管线）
+- 默认 SQLite + ChromDB 本地存储，支持气隙集群部署
 
 ## 适用场景
 
-- 在隔离（air-gapped）集群内部署团队 AI 助手
-- 为受监管行业的团队搭建带权限与审计的 agent 平台
-- 用 fred-sdk 开发并注册自己的 agent pod
+- 在合规要求下让团队基于内部文档使用 AI Agent
+- 私有化部署带审计与访问控制的 Agent 平台
+- 为团队开发并注册自研 Agent pod
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `RAG` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: Fred is an open-source platform for putting a **team** to work with AI agents on
 > L36: - **A hosted platform** — control plane, knowledge flow, chat frontend, auth, team access control, observability, a
 > L48: |Libraries|`libs/fred-sdk`|Agent authoring SDK — ReAct and graph agents, tools, HITL, execution contracts|
+> L10: Fred is an open-source platform for putting a **team** to work with AI agents on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eae9dce08f3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `13bb519990aa` · [字段定义](../../DATASET.md)*

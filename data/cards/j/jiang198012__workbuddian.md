@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jiang198012/workbuddian) · [官网](https://obsidian.md/plugins?id=workbuddian) · 个人维护 · 中文 README
 
-**Obsidian 插件：把本机 CodeBuddy/Hermes agent 接入 Vault 对话**
+**Obsidian 插件：在 vault 内接入本地 CodeBuddy CLI 或 Hermes agent 聊天**
 
-Obsidian 社区插件，将本机运行的 AI agent（CodeBuddy CLI、WorkBuddy 桌面端内置 CLI 或 Hermes Agent）接入 Vault，在侧栏或编辑区面板中流式对话。支持 @ 引用笔记与文件作为上下文、agent 每步操作的气泡批准卡、三种权限模式、对 Vault 文件编辑的行级 diff 与一键撤销、会话管理与导出。仅支持 Windows/macOS 桌面端（Obsidian 1.7.2+），Linux 暂不支持；两种后端均通过 ACP 运行，Hermes 在远程 gateway 场景下降级为纯对话的轻量模式。
+Obsidian 社区插件，把本机运行的 AI agent（CodeBuddy CLI、WorkBuddy 桌面端内置 CLI 或 Hermes Agent）接入 vault，在侧栏或主编辑区提供流式聊天面板。支持 `@` 引用笔记与文件作为上下文、`/` 命令与 Skills 补全、MCP 服务器可视化管理、子代理 JSON 定义；工具调用前在气泡中弹批准卡，三种权限模式可切换；文件改动以行级 diff 展示并可一键撤销；提供会话管理、模板常驻指令、回复写回笔记等能力。仅支持 Windows/macOS 桌面端，需 Obsidian 1.7.2+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Obsidian 社区插件，将本机运行的 AI agent（CodeBuddy CLI、WorkBuddy 
 
 ## 能力要点
 
-- 双后端切换：CodeBuddy CLI 与 Hermes Agent，均通过 ACP 运行
-- agent 写文件/执行命令/MCP 调用前弹出批准卡，三种权限模式
-- 行级 diff 展示与 Vault 内局部编辑一键撤销
-- @ 引用笔记、文件、子代理与 MCP 服务器作为上下文
+- 双后端设计：CodeBuddy CLI 与 Hermes Agent 均通过 ACP 运行
+- 批准卡与三种权限模式（每步询问/计划模式/完全访问）
+- 行级 diff 展示 agent 文件改动，vault 内局部编辑一键撤销
+- `@` 引用笔记/文件/子代理/MCP 服务器，选中文字自动作为上下文
 
 ## 适用场景
 
-- 在 Obsidian 笔记旁直接与本地 agent 对话并引用笔记内容
-- 让 agent 编辑笔记，逐条批准并随时撤销改动
-- 用模板发起翻译、代码审查、笔记整理等任务
+- 在 Obsidian 笔记旁直接与本地 AI agent 对话
+- 让 agent 修改笔记并用 diff 审查、撤销改动
+- 通过模板做翻译、代码审查、笔记整理等任务
 
 ## 场景标签
 
-`知识库管理` `聊天机器人` · 领域:对话与助手
+`编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L12: **Workbuddian** 是一个 Obsidian 社区插件，把你本机的 AI agent 接进 Vault：**Hermes Agent**，或 **CodeBuddy CLI**（也可以直接用 **WorkBuddy**
 > L27: |**两种后端**|**CodeBuddy CLI**（官方 CLI，或 WorkBuddy 桌面端内置的 CLI）与 **Hermes Agent**。两者都通过 ACP 运行，工具调用、批准卡、思考过程、上下文用量、会话分叉都
-> L14: > ⚠️ **仅桌面端**（Windows / macOS），需要 Obsidian 1.7.2+。Linux 暂不支持。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67559f02d992` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `a824ed7beb9b` · [字段定义](../../DATASET.md)*

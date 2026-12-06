@@ -2,9 +2,9 @@
 
 ⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
 
-**给 Elixir 开发者的本地优先代码智能守护进程，供 LLM 客户端调用**
+**面向 Elixir 开发者的本地代码智能守护进程，为 AI 客户端提供持久上下文**
 
-用 Elixir/OTP 编写的长驻后台守护进程，面向单人 Elixir/Phoenix 项目开发者：对代码库做 Sourceror AST 解析、构建属性图、依赖与影响面（blast radius）分析、复杂度与死代码检测，并支持经分布式 Erlang 连接运行中 BEAM 节点做运行时内省；数据经 88 个 REST 端点与原生 MCP（75 个工具）暴露给 Claude Code 等外部 LLM 客户端，自身不调用 LLM、不改文件。三层存储（ETS/CubDB/ArcadeDB）实现重启后热恢复，以 Docker 双容器（worker+monitor）运行，需约 7GB 内存。v0.3.8 为 pre-1.0，API 可能变化；早期内置的本地 LLM 推理层已声明弃用，将在 v0.4.0 移除。
+以 Elixir/OTP 构建的常驻后台守护进程，为 Phoenix/OTP 代码库提供 AST 级代码智能、属性图、BEAM 运行时内省与语义搜索，经 88 个 REST 端点与 MCP（75 工具）对外提供只读数据；自身不调用 LLM、不修改文件，由外部客户端（如 Claude Code）作推理方。状态分三层存储（ETS/CubDB/ArcadeDB）支持跨会话热恢复；单用户单主机，pre-1.0 阶段 API 可能变动。v0.3.8 起弃用内置本地推理层。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- AST 级静态分析 + 属性图：依赖、中心度、影响面、耦合热图、死代码分类
-- 经分布式 Erlang 连接运行中 BEAM 节点做运行时内省并与静态数据融合
-- 88 个 REST 端点 + 原生 MCP（75 工具、bearer token）暴露只读数据面
-- CubDB/ArcadeDB 三层存储支持跨重启热恢复与增量重扫
+- 80+ REST 端点与原生 MCP 集成（75 工具 + 5 资源模板）
+- 三层存储（ETS + CubDB + ArcadeDB）跨会话热恢复，无冷启动重扫
+- 静态分析与分布式 Erlang 运行时内省融合
+- 可插拔接入 Credo/Dialyzer 等外部工具产出并挂载到图顶点
 
 ## 适用场景
 
-- 让 Claude Code 等 AI 助手跨会话保持对大型 Elixir 项目的上下文
-- 重构前查询某函数的影响面与调用者数量
-- 可视化浏览模块依赖拓扑与风险热图
+- 让 AI 编码助手跨会话保留 50k+ LOC Elixir 项目的上下文
+- 查看依赖图、爆炸半径与耦合热力图辅助重构决策
+- 连接运行中的 BEAM 节点做性能剖析
+- 集中呈现 Credo/Dialyzer 警告与死代码信息
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: > **Giulia is the eyes, not the brain.** It analyzes your codebase and serves structured data over REST and MCP. You
 > L13: Giulia is a persistent, local-first code intelligence daemon built in Elixir/OTP. It runs as a long-lived backgroun
-> L185: Canonical LLM integration is now external clients (Claude Code, Claude Desktop, etc.) calling Giulia over REST or 
+> L17: Solo Elixir developers and consultants working on real-world Phoenix / OTP codebases who want their AI assistant to
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e23621f29539` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `86e4681c844d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 164 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/glowbom/glowbom-oss) · [官网](https://glowbom.com) · 组织维护
 
-**手机/Vision Pro 远程操控多编码 agent 的编排器**
+**手机/Vision Pro 控制多个编码 agent 并行构建本地项目**
 
-本地编码 agent 编排器：在浏览器启动一个构建，再从手机或 Apple Vision Pro 给同一项目文件夹里的不同 agent 分派任务，每个构建保留各自的提示、进度与结果。内置支持 Claude Code、Codex CLI、OpenCode、Grok Build 四个 agent 的登录接入，并通过 Agent Client Protocol (ACP) 接入 Cline、Goose、Hermes、Kilo、OpenClaw 等；可经 OpenCode 使用 Ollama 本地模型或 OpenAI 兼容服务器。本仓库为 OSS 版，另有关闭源码的 Glowbom Desktop。
+面向本地项目的编码 agent 编排工具：在浏览器发起构建，并通过手机或 Apple Vision Pro 在同一项目文件夹中给不同 agent 分派任务，每个构建保留各自的提示词、进度与结果。提供 Tasks 共享任务列表，agent 可领取任务、提交成果、互发消息并交接子任务。内置支持 Claude Code、Codex、OpenCode、Grok Build 等 agent，另经 ACP 协议接入 Cline、Goose、Hermes、Kilo、OpenClaw。通过 shell 脚本安装 CLI，依赖 Go 与 Bun，agent 使用用户已有的订阅或 API key 登录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 浏览器与手机/Vision Pro 并行操控同一项目的多个构建
-- 内置 Claude Code、Codex CLI、OpenCode、Grok Build 接入
-- 经 ACP 协议接入 Cline、Goose、Hermes、Kilo、OpenClaw
-- 支持 Ollama 本地模型与 OpenAI 兼容服务器
+- 浏览器与手机/Apple Vision Pro 控制同一项目的多 agent 构建
+- Tasks 共享任务列表：agent 领取任务、互发消息、交接子任务
+- 经 ACP 协议接入 Cline/Goose/Hermes/Kilo/OpenClaw
+- 支持本地 Ollama 或 OpenAI 兼容模型服务器
 
 ## 适用场景
 
-- 在手机上远程查看和推进电脑上运行的编码任务
-- 同一项目里让不同 agent 并行处理不同改动
-- 用本地 Ollama 模型驱动 OpenCode 完成构建
+- 在手机上给本地项目里的多个编码 agent 分派任务
+- 让不同 agent 协作完成同一项目的子任务交接
+- 用本地 Ollama 模型驱动 OpenCode 在项目文件夹内工作
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5:  A simple coding agent orchestrator for your phone and Vision Pro.
 > L13: Glowbom OSS is a simple agent orchestrator for local projects. Start one build in your browser, then give a differe
+> L17: Glowbom Tasks gives coding agents a shared task list for the current project. From the command line, any connected 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ce45f75150f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b22f750038fd` · [字段定义](../../DATASET.md)*

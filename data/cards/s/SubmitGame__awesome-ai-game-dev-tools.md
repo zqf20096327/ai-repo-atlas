@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
-**游戏开发与改包用 AI 工具的策展清单（144 个活跃条目）**
+**面向游戏开发者的 AI 工具清单：做游戏与重制游戏**
 
-面向游戏开发者与 mod 制作者的开源 AI 工具聚合清单：收录 144 个活跃 GitHub 仓库（100+ star、近一年有提交），每日通过 GitHub API 刷新星标数据，数据存于 data/tools.json，支持在网站上按标签筛选。内容按反编译/混搭、AI 逆向工程、agent 驱动改包、AI 替换素材、Coding Agent 与 MCP 服务器等分类组织，另附手工挑选的教程视频与指南链接。
+收录 AI 游戏开发与游戏反编译/重混工具的策展清单：收录标准为 GitHub 仓库 100+ 星且一年内有更新，星数取自 GitHub API 并每日刷新，数据存于 data/tools.json，另提供带标签筛选的网站。内容分为两大板块：反编译、重混与混搭游戏（AI 逆向工程、decomp/recomp 项目、Agent 驱动 mod、重混合集、AI 资产生成），以及编程 Agent 与 MCP 服务器（接入 Unity、Godot、Unreal、Blender 等）。同时收录讲解视频与指南。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 收录 144 个活跃工具与 61 个非活跃条目，数据每日刷新
-- 按反编译/混搭、逆向、改包、素材替换、Agent/MCP 分类组织
-- 附带真实播放量数据的教学视频与指南精选
-- 提供配套的 Awesome Decomp Games 清单与网站标签筛选
+- 收录 144 个活跃工具，星数经 GitHub API 校验并每日刷新
+- 覆盖 AI 逆向工程：rea、Ghidra MCP、IDA Pro MCP、radare2 等条目
+- 覆盖 Agent/MCP 接入 Unity、Godot、Unreal、Blender 的桥接工具
+- 配套讲解视频、指南与趋势观察栏目
 
 ## 适用场景
 
-- 找用 AI agent 反编译或混搭自己拥有的游戏的工具
-- 查 Unity/Godot/Unreal/Blender 的 MCP 服务器与桥接插件
-- 找游戏贴图超分与重制工具
-- 按分类浏览游戏开发向 coding agent 清单
+- 查找可控制 Unity/Godot/Unreal 编辑器的 MCP 工具
+- 寻找对自有游戏做反编译、重混、混搭的 AI Agent 方案
+- 为游戏纹理、模型、光照查找 AI 升采样与重制工具
+- 入门了解 AI 游戏逆向与 modding 的教程视频
 
 ## 场景标签
 
-`编码 Agent` `精选清单` · 领域:编码与开发
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L7: **144 active tools** · 61 inactive · updated 2026-12-04 · browse with tag filters on the **website** · data in `data
-> L11: ## 1. Decompile, remix & mash up games
+> L7: **144 active tools** · 61 inactive · updated 2026-12-05 · browse with tag filters on the **website** · data in `data
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7f6dbe349162` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `82b908d2baa5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
 
-**自托管 AI 代码审查平台：PR 时先建全仓索引再产出审查意见**
+**自托管的整仓库索引 AI 代码审查平台**
 
-面向自托管部署的 GitHub 原生代码审查平台：PR 事件经 HMAC 校验的 webhook 触发，克隆仓库并构建全仓索引（17 个检测器、8 类代码图），检索与 diff 相关文件进入提示词，再经验证引擎对每条发现复检并打上 Machine Verified 标记，结果以 PR 评论与仪表盘呈现。通过 LiteLLM 路由多提供商，自带密钥（BYOK）加密存储；审查历史、成本与 token 用量持久化在 PostgreSQL。Docker Compose 为受支持部署路径，项目处于 pre-release 阶段。
+Revora 是一个开源、自托管的 AI 代码审查平台：在每次 pull request 时克隆仓库，构建整仓库索引（8 类代码图谱与仓库智能分析），检索与 diff 相关的文件并压缩进预算化提示词，再调用用户配置的 LLM 产出审查意见；发布前由验证引擎对照代码复核发现项，去重并排序。架构为 FastAPI 后端 + Next.js 前端 + PostgreSQL，经 GitHub App 接收 webhook。自带聊天工作区、kLLM 本地推理管理、管理后台。要求 BYO API key，无托管配额。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 全仓索引（17 检测器 + 代码图）检索 diff 相关文件后再审查
-- 验证引擎复检 AI 发现并打 Machine Verified 标记
-- BYOK：密钥加密存储、按提供商/模型路由，无托管密钥
-- 审查进度经 SSE 实时流式展示，用量与成本持久化
+- 每次 PR 构建整仓库索引与 8 类代码图谱，再检索 diff 相关上下文
+- 验证引擎在发布前对照代码复核模型发现项
+- BYOK 多供应商路由（LiteLLM），key 加密存储且执行上下文不可变
+- Docker Compose 自托管，数据存于自有 PostgreSQL
 
 ## 适用场景
 
-- 在自托管环境中对 GitHub PR 产出基于代码库上下文的审查意见
-- 用自有 LLM API key 运行团队代码审查流水线
-- 在仪表盘跟踪审查历史、成本与 token 用量
+- 自托管替代托管型审查 bot，保留数据与模型选择权
+- 让 PR 审查意见基于仓库全量上下文而非仅 diff
+- 团队为不同仓库配置不同供应商与模型路由
 
 ## 场景标签
 
-`代码审查` `RAG` · 领域:编码与开发
+`代码审查` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: Revora is an open-source, self-hosted AI code review platform. On every pull request, it clones the repo, builds a 
-> L95: Providers are configured in-app with your own keys and routed through LiteLLM — no Revora-hosted keys, no fallback 
+> L5:  Self-hosted AI code review that indexes your whole repo before commenting on your PR.
+> L30: Most AI review bots see only the diff. Revora is built around the idea that useful review
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `fcef2d49c177` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eefea9cb2d9d` · [字段定义](../../DATASET.md)*

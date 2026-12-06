@@ -2,9 +2,9 @@
 
 ⭐ 62 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Beledarian/mcp-local-memory) · 个人维护
 
-**本地优先的 MCP 记忆服务器：为 AI agent 提供共享持久记忆**
+**给 AI agent 提供本地持久记忆的 MCP 服务器**
 
-面向 AI agent 的本地记忆 MCP 服务器：以单一 SQLite 数据库为 Codex、Claude、桌面客户端、IDE 集成等多种 MCP 客户端提供共享记忆，数据默认保存在本地 SQLite 文件，无需 Docker 或云服务。检索机制为混合式：语义向量（本地 all-MiniLM-L6-v2 嵌入 + sqlite-vec）与 FTS5 关键词独立检索后合并，FTS 为显式回退；排序综合相关性、时间衰减重要性、标签与有界的熟悉度信号。支持实体/关系知识图谱、自然语言时间检索、记忆生命周期（强化/标记过期/恢复/遗忘）。可选 LLM 功能通过配置的 OLLAMA_URL 端点实现实体关系抽取。支持 stdio 与 SSE 两种传输模式，后者可用于 Docker Compose 部署。限制：升级迁移不保证零丢失，需自行备份。
+本地优先的 MCP 服务器，用 SQLite 存储（FTS5 关键词 + 可选 sqlite-vec 语义向量）和知识图谱（实体/关系/观察）为 AI agent 提供跨会话持久记忆。支持自然语言时间检索、时间衰减重要性排序、记忆强化/抑制/恢复/导出的生命周期管理，以及对话、任务、待办等结构化上下文。以 npm 包分发，支持 stdio 与 HTTP/SSE 传输，可 Docker 部署；可选 LLM 抽取功能需配置 Ollama 端点。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单一 SQLite 数据库跨多个 MCP 客户端共享记忆
-- 语义向量与 FTS5 关键词混合检索，FTS 为显式回退
-- 实体/关系/观察的知识图谱与一到两跳图探索、聚类
-- 记忆生命周期管理：强化、标记过期/错误、恢复、遗忘
+- 混合检索：FTS5 关键词与本地嵌入（默认 all-MiniLM-L6-v2）合并排序
+- 实体/关系知识图谱，支持自动抽取、别名、重命名与合并
+- 记忆生命周期可审计：reinforce、outdated/incorrect 抑制、restore、export、forget
+- 单库可被 Codex、Claude、IDE 集成等多个 MCP 客户端共享
 
 ## 适用场景
 
-- 让多个 coding agent 共享对代码库和用户偏好的持久记忆
-- 团队在多台工作站通过 SSE 模式集中部署记忆服务
-- 用知识图谱记录项目、人物等命名概念间的关系
-- 按自然语言时间（如 last week）检索历史记忆
+- 让编码 agent 跨会话记住代码库结构与决策
+- 多个 agent/客户端共享同一份记忆数据库
+- 管理用户偏好与长期任务/待办上下文
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A local-first MCP server that gives AI agents shared, durable memory through
-> L11: - **Shared across agents:** one SQLite database can serve Codex, Claude,
-> L105: |`OLLAMA_URL`|`http://localhost:11434/api/generate`|Optional LLM generation endpoint.|
+> L12:  desktop clients, IDE integrations, and custom MCP clients.
+> L206: |Memory|`remember_fact`, `remember_facts`, `recall`, `reinforce_memory`, `list_recent_memories`, `forget`, `export
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d34e0408faba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `21d154f1f09a` · [字段定义](../../DATASET.md)*

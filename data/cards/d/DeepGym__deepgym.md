@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
-**可验证奖励的 RL 环境库：沙箱运行答案并隔离校验**
+**构建可验证奖励的 RL 环境库并记录 agent 轨迹**
 
-为 LLM 强化学习训练提供带可验证奖励的环境：把模型产出（代码、补丁、shell 命令、桌面操作）放入沙箱（Docker/Daytona/Modal/E2B/Apple 容器）运行，由与答案隔离的校验器打分；基础设施失败不计入训练而非记 0，内置 QA 门检查 reward hacking。提供 31 个内置环境、HumanEval/SWE-bench Pro 等基准导入器、Claude Code/Codex/计算机使用 agent 框架，并集成 verl、TRL、OpenRLHF、Axolotl 与 lm-evaluation-harness。面向做 GRPO 等 RL 训练与评测的开发者，许可为 PolyForm Noncommercial。
+Python 库，面向构建 gym 与轨迹数据集的团队和在其上训练模型的研究者。核心机制：QA 门在训练前用空答案、桩答案、奖励劫持答案攻击环境；验证器与答案进程隔离、无网络；基础设施故障不给判定而非计 0 分。内置 38 个环境与基准导入（SWE-bench Pro、Terminal-Bench 2.0 等），支持 TRL/verl/OpenRLHF/Axolotl 训练集成，逐步记录 agent 轨迹（token 用量与成本）并导出 JSONL/Parquet/ATIF，附带本地 Web UI 与 HTTP API。许可证为 PolyForm Noncommercial，本地 Linux 运行需 bubblewrap。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 沙箱隔离运行答案，校验器经 deepgym_solution 在无网络独立进程打分
-- 基础设施失败返回无判定样本，训练集成可将其排除在训练外
-- 31 个内置环境与 HumanEval/MBPP/SWE-bench Pro/Terminal-Bench 等基准导入器
-- deepgym qa 检查参考通过、空答案与 reward hack 不给分，支持 --mutants
+- QA 门用奖励劫持答案攻击环境，未通过即判失败
+- 答案与验证器进程隔离运行，基础设施故障返回无判定
+- 轨迹逐步记录出处、token 用量与成本，导出 JSONL/Parquet/ATIF
+- 38 个内置环境、5 个 computer-use 桌面与多基准导入
 
 ## 适用场景
 
-- 为 GRPO 训练循环提供防 reward hacking 的可验证奖励
-- 在 Docker 或云沙箱中评测模型生成的代码与补丁
-- 把 SWE-bench Pro 等基准接入 verl/TRL/OpenRLHF 训练
-- 评测计算机使用 agent 在锁定桌面上的任务完成状态
+- 为 RLHF/GRPO 训练构建带可信奖励的代码与 agent 环境
+- 记录并导出 agent 轨迹作为训练数据集
+- 对比两个模型或 agent 在同一任务集上的通过率与显著性
+- 组织专家盲评队列并校准 LLM 判分
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: DeepGym runs a model's answer (code, a patch, shell commands or desktop actions) in a
-> L13: computer use, and plugs into verl, TRL, OpenRLHF, Axolotl or your own GRPO loop.
-> L114: - **Trainer integrations:** [verl][verl] (reward function and agent loops), [TRL][trl],
+> L11: DeepGym is a Python library for teams that build gyms and trace datasets, and for
+> L65: |A QA gate|Before you train, `deepgym qa` attacks each environment with answers that should earn nothing: empty, st
+> L216: |Training and eval|[verl][verl] (reward function and agent loops), [TRL][trl], [OpenRLHF][openrlhf], [Axolotl][axo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `a7879640e66b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a27ed773971d` · [字段定义](../../DATASET.md)*

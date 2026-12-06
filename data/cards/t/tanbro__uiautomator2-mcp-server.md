@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tanbro/uiautomator2-mcp-server) · 个人维护 · 中文 README
 
-**让 AI 通过 MCP 控制安卓设备的工具服务器**
+**让 AI 通过 MCP 控制 Android 设备的服务器**
 
-基于 uiautomator2 与 fastmcp 的 MCP 服务器，向 Claude/GPT 等 AI 助手暴露 70+ 个安卓设备操作工具（点击、滑动、输入、应用管理、截图等），支持多设备连接、XPath 过滤 UI 元素以节省 token、按标签过滤工具。提供 STDIO 与 HTTP 两种运行模式，TOML/YAML/JSON 配置文件自动发现，内置 AI 驱动的 UI 测试框架。前置要求 Python 3.11+、adb 与开启 USB 调试的安卓设备；提供预编译二进制（Linux x64/macOS arm64/Windows x64），也可 uvx 直接运行或 pip 安装。
+基于 uiautomator2 的 MCP 服务器，向 MCP 客户端暴露 70+ 工具，覆盖点击/滑动/输入、应用管理、截图与 UI 层级读取、XPath 元素交互等 Android 设备操作。用户在 Claude Desktop 等 MCP 客户端中配置后，用自然语言驱动设备自动化。支持 STDIO 本地与 HTTP 远程两种运行模式、基于标签的工具过滤以减少暴露给 LLM 的工具数量、TOML/YAML/JSON 配置文件自动发现，可用 PyInstaller 打包为免 Python 运行时的独立可执行文件，并内置 AI 驱动的 UI 测试框架。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 70+ 安卓设备控制工具，支持多设备
-- XPath 过滤 UI 元素与标签化工具过滤
-- STDIO/HTTP 双运行模式，TOML/YAML/JSON 配置自动发现
-- 可用 PyInstaller/Nuitka 打包为独立可执行文件
+- 70+ 工具：点击、滑动、输入、应用管理、截图、XPath 元素交互
+- STDIO 本地与 HTTP 远程两种运行模式，HTTP 支持鉴权
+- 基于标签的工具过滤，控制暴露给 LLM 的工具集
+- 可用 PyInstaller/Nuitka 打包为独立可执行文件，或经 uvx 免安装运行
 
 ## 适用场景
 
-- 用自然语言让 AI 助手操作安卓手机完成任务
-- 通过对话式指令做安卓应用 UI 自动化测试
-- 远程查看设备 UI 层级与截图进行调试
+- 用自然语言执行 Android UI 自动化测试
+- 不写代码快速验证 App 交互原型
+- 自动化重复性任务如表单填写、页面导航
+- 远程读取 UI 层级与截图做调试
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: An MCP server that provides tools for controlling Android devices using uiautomator2.
-> L69:     AI[AI Assistant<br/>Claude/GPT/etc.] --> MCP[MCP Protocol]
-> L70:     MCP --> Server[u2mcp Server]
+> L20: > Use AI to automate your Android device: take screenshots, tap/swipe, manage apps, send text, and more.
+> L50: - 🔄 **Two Modes** - STDIO for local, HTTP for remote
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `c69b6688e7fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `dd58b3e9afb1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/StreamIntelligenceLab/Kolibrie) · [官网](https://streamintelligencelab.github.io/Kolibrie-website/) · 组织维护
 
-**面向开发者/研究者的 Rust SPARQL 引擎与 RDF 流处理工具包**
+**Rust 实现的 SPARQL 引擎与 RDF 流处理工具，供图数据处理者使用**
 
-Rust 实现的 SPARQL 查询引擎与 RDF 流处理（RSP）工具包，提供 RDF/XML、Turtle、N3、N-Triples 解析，SPARQL SELECT/Update 查询、查询构建器 API、Volcano 代价优化器、滑动窗口流操作，以及带 ABox/TBox 断言、规则推理与 backward chaining 的知识图谱推理器。通过 PyO3 与 Python ML 框架集成，提供 Python 绑定与 Web UI（HTTP 服务器）。由 KU Leuven Stream Intelligence Lab 开发，面向语义数据处理与流推理研究场景。
+以 Rust 编写的 SPARQL 查询引擎与 RDF 流处理引擎：支持 RDF/XML、Turtle、N3、N-Triples 解析，SPARQL SELECT/Update 查询、FILTER、聚合、嵌套查询与流式滑动窗口；内置 Volcano 成本优化器、字典编码与基于规则的知识图谱推理（前向/后向链）。由 KU Leuven Stream Intelligence Lab 开发，面向 IoT 与边缘场景的流推理研究。提供 Rust API、Python 绑定与 Web UI，需 Rust 1.85+，ML 功能依赖 uv 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 实现的 SPARQL 查询引擎与 RDF 流处理（RSP）工具包，提供 R
 
 ## 能力要点
 
-- SPARQL 查询与六种 Update 形式，Volcano 代价优化器选执行计划
-- 知识图谱推理：ABox/TBox 断言、动态规则推理、backward chaining
-- RDF 流处理：时间戳三元组与滑动窗口操作
-- PyO3 Python 绑定与 ml feature 运行 Python 模型
+- 支持 SPARQL 1.2 RL 规则集执行与 W3C 测试套件
+- Rayon/Crossbeam 并行处理与 SIMD 加速查询过滤聚合
+- 通过 PyO3 绑定在引擎内运行 Python ML 模型（ml feature）
+- 提供 Docker Compose 的 Web UI 与开发环境两种部署 profile
 
 ## 适用场景
 
-- 解析、存储并查询大规模 RDF 数据集
-- 对带时间戳的三元组流做滑动窗口分析
-- 构建知识图谱并做基于规则的推理
-- 从 Python 调用查询 API 与推理功能
+- 对大规模 RDF 数据集执行 SPARQL 查询与聚合分析
+- 构建知识图谱并做基于规则的动态推理
+- 处理带时间戳三元组的流数据与滑动窗口分析
+- 在 Python ML 工作流中调用 RDF 查询与推理能力
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Rust 实现的 SPARQL 查询引擎与 RDF 流处理（RSP）工具包，提供 R
 
 > L9: **Kolibrie** is a high-performance, concurrent, and feature-rich SPARQL query engine implemented in Rust. Designed f
 > L15: **Kolibrie** is developed within the Stream Intelligence Lab at KU Leuven, under the supervision of Prof. Pieter Bo
-> L26: - **Reasoner**: Provides robust support for building and querying knowledge graphs, including ABox (instance-level)
+> L29: - **Machine Learning Integration**: Seamlessly integrates with Python ML frameworks through PyO3 bindings.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d0fcc14114c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `52fc1e962ac2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rakeshnitb23/toolism) · [官网](https://pypi.org/project/toolism/) · 个人维护
 
-**为 Agent 开发者测量并削减 LLM 工具/MCP Schema 的 token 成本**
+**面向 agent 开发者：测量并安全削减 LLM 工具/MCP schema 的 token 成本**
 
-面向把工具定义随请求发给 LLM 的 Agent 开发者：以 Python 库与 CLI 形式提供 measure/slim/diff/check 四个子命令，自动识别 OpenAI、Anthropic、MCP 与 Bedrock Converse 格式的 JSON Schema，删除模型已知冗余字段（重复 title、nullable anyOf 包装、default: null、未用 $defs 等），并提供基于 hypothesis-jsonschema 的等价性验证与按 baseline 的 CI 门禁（含 GitHub Action）。支持从文件、stdin、stdio MCP 命令或 HTTP 端点读取工具。
+一个 Python CLI 与库，读取 OpenAI/Anthropic/MCP/Bedrock Converse 格式的工具定义 JSON，测量每次请求随 schema 发送的 token 开销；通过一组默认等价改写规则（去除重复 title、冗余 anyOf、无用 $defs 等）压缩 schema，输出与输入同格式的精简结果；可选 --verify 用 hypothesis-jsonschema 反例搜索验证等价性，等价失败时回滚对应规则。提供 diff 预览、CI 基线门禁（check 命令与 GitHub Action）防止成本回升。需安装 toolism[mcp] 扩展才能直连 MCP 服务器；精简效果依赖原始 schema 的冗余程度，手工精调的 schema 节省有限。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 10 条默认安全规则均为 validation-equivalent，可选用 --verify 做双向等价检查
-- 支持 --mcp/--mcp-config/--mcp-url 直连本地或远程 MCP 服务器列出工具
-- check 子命令配合 baseline 文件与 --max-increase/--max-total 阈值形成 CI 门禁
-- 提供 Python API（slim_tools）与 GitHub Action 及 14 条文档化重写规则
+- 测量 OpenAI/Anthropic/MCP/Bedrock Converse 工具定义 token 成本，格式自动检测
+- 默认安全规则压缩 schema，声称在基准语料上总计削减 33.2%
+- --verify 双向等价校验，命中反例时按规则回滚
+- check 命令与 GitHub Action 提供基线门禁，退出码区分超支/错误/分词器缺失
 
 ## 适用场景
 
-- 给 Agent 削减随每次请求发送的工具定义 token 开销
-- 在 CI 中监控工具 schema 体积增长并阻止成本回升
-- 直接测量自己 MCP 客户端已配置的全部服务器工具成本
-- 审查 Pydantic/FastMCP 生成的 schema 冗余并预览 diff
+- 压缩 MCP 服务器的工具定义，降低 agent 每次请求的 token 开销
+- 在 CI 中用基线门禁防止工具 schema 成本随迭代增长
+- 评估 Pydantic/FastMCP 生成 schema 的冗余程度
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: **Your agent pays for its tool definitions on every single request. toolism measures that cost
-> L16: `$defs`. toolism removes exactly that, proves or tests that the result accepts the same tool
-> L17: calls, and gives you a CI gate so the cost can't creep back up.
+> L12: Every tool you give an LLM (OpenAI function, Anthropic tool, MCP server tool) is sent as JSON
+> L237: `slim_tools` is cached by input and returns fresh objects each call. See
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5d240189e588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `203b13ddb2d0` · [字段定义](../../DATASET.md)*

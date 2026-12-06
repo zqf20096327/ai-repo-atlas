@@ -2,9 +2,9 @@
 
 ⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
 
-**面向 AI 编程 Agent 的 Windows/WSL 统一桌面工作台**
+**给开发者的 AI 编码 agent 统一桌面工作台**
 
-基于 Electron + React 的桌面 GUI，作为 UI 宿主与最小终端桥接，统一运行 Codex、Claude、Gemini、Antigravity CLI、Grok Build 及自定义 CLI 引擎。功能包括按项目目录组织会话与跨引擎历史中心（只读增量索引）、Git Worktree 并行任务工作流（创建/运行/合并/清理）、完整 Git 面板（diff、暂存、提交、推送）、GUI 输入框（粘贴图片/拖拽文件/@项目文件）。推荐 Windows 11 + WSL 或 PowerShell 7 环境，需至少一个 Agent CLI 可运行。支持从 Releases 下载安装包或本地构建。
+基于 Electron + React 的桌面工作台，把 Codex / Claude / Gemini / Antigravity CLI / Grok Build 等多个 AI 编码 CLI 集中在同一界面：按项目目录组织会话，通过 Git Worktree 并行运行任务，跨引擎只读索引并检索历史会话（Markdown 渲染、搜索、一键恢复），提供增强输入框（贴图/拖拽文件/@项目文件）。要求本机已安装至少一个 agent CLI；推荐 Windows 11 + WSL 环境，提供安装包下载或本地构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 统一切换 Codex/Claude/Gemini/Antigravity/Grok Build 引擎并可自定义启动命令
-- Git Worktree 单/混引擎并行任务工作流（创建→运行→合并→清理）
-- 跨引擎只读历史索引与 Markdown 渲染、一键恢复会话
-- GUI 输入：粘贴图片、拖拽文件、@项目文件、全屏长提示词
+- 一键切换多引擎并支持自定义引擎启动命令
+- 跨引擎历史中心：增量索引、全文搜索、一键恢复会话
+- Git Worktree 并行任务流与完整 Git 面板（diff 审阅、提交、推送）
+- 增强输入框：贴图/拖拽文件/@ 快速引用与定时消息
 
 ## 适用场景
 
-- 在一个窗口里管理多个 AI 编程 Agent CLI 的项目会话
-- 用 Git Worktree 让多个 Agent 并行处理不同任务后合并
-- 查看 Agent 改动并在 Git 面板中完成审查与提交
-- 跨引擎检索历史对话并一键恢复继续
+- 在同一界面切换使用多个 AI 编码 CLI 并按项目管理会话
+- 用 Git Worktree 同时并行运行多个 agent 任务
+- 检索和恢复跨引擎的历史对话
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: > A "Unified Workbench" crafted for **AI Coding Agents** — switch between **Codex / Claude / Gemini / Antigravity C
-> L16: - **Project Structure**: **UI Host with a Minimal Terminal Bridge** (Electron + React + Vite + node-pty + xterm).
 > L22: 1. **Unified Multi-Engine Workbench (Codex / Claude / Gemini / Antigravity CLI / Grok Build / Terminal + Custom)**
+> L65: - At least one AI Programming Agent CLI runnable in WSL or PowerShell (for example `codex`, `claude`, `gemini`, `ag
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9de043e78cde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `94e07093f486` · [字段定义](../../DATASET.md)*

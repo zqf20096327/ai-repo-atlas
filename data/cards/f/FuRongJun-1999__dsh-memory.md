@@ -2,9 +2,9 @@
 
 ⭐ 778 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/main/docs/灵枢使用教程.md) · 个人维护 · 中文 README
 
-**给 AI Agent 挂载可审计长期记忆的 MCP 记忆基础设施**
+**为 AI Agent 提供本地长期记忆的 MCP 插件**
 
-灵枢（LINGSHU）是一套长期记忆基础设施：对话沉淀为纯文本 md 认知图，写入按层级设复核闸门（contextual 直写、knowledge 需反思、structural 需验证、self/anchor 需人工），记什么、取什么、能否写入由确定性规则裁决，不依赖 LLM 判断，自称无幻觉、可审计、结果可复现。以 stdio MCP server 形式运行，任何支持 MCP 的 Agent 宿主可挂载；含 Rust 检索内核、多智能体并发与权限三层（读/写/裁）。需自行接入 Agent，完整评测需 Rust 工具链与 Node。
+灵枢 LINGSHU 是一个 DSH 插件/MCP 后端，把 Agent 对话中的内容以 Markdown 文件保存在用户本机，支持跨会话检索召回。记忆分四层（情景/知识/结构/自我），知识层及以上写入需反思、验证凭据与复核，自我层还需使用者授权；首次启动自动签发写入凭据，签发不可用时降级为只读。通过 `dsh plugin` 命令安装，官方教程覆盖安装、写入、读回与宿主接线。面向给桌宠、陪伴、社交或工作类 Agent 接入记忆能力的用户。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 写入按层复核闸门（MDCG_WRITE_GATE 三态）与只读 guest 默认权限
-- 零 LLM 确定性规则裁决，写入以 committed 确认
-- stdio MCP server，README 列出 DSH/CodeBuddy/ZCode/Codex CLI/Claude Code 五端接入目录
-- Rust 检索内核 --serve 进程实例支撑多智能体并发
+- 记忆以 Markdown 落盘，可用记事本查看与备份
+- 四层记忆模型，写入按层级需复核凭据与授权
+- 跨会话检索召回（`cg(op=read)` / `mdcg_recall`）
+- 作为 DSH 插件分发，适配 MCP 宿主
 
 ## 适用场景
 
-- 给 MCP Agent 加跨会话长期记忆与审计留痕
-- 多智能体共享同一份记忆库并发读写
-- 按层控制记忆写入的复核与人工裁定流程
+- 让聊天 Agent 在新对话中找回以前保存的记忆
+- 为 Agent 单独保存一份可确认修改的人设设定
+- 以只读方式查询历史记忆而不开放写入权限
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `多智能体` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: **灵枢是一套可运行的长期记忆基础设施**——对话自动沉淀为纯文本 md 认知图，记什么、取什么、能不能写入全部由确定性规则裁决，全程可审计、结果可复现。它不训练模型，做的是**模型之外的那一整套**：记忆怎么存、取的时候依据什么
-> L125: - **🔌 多智能体适用**——同一份大脑 + 同一份纪律，接入 DSH · CodeBuddy · ZCode · Codex CLI · Claude Code，任何 MCP 宿主可直接挂载
+> L13: Awesome DSH Plugin DSH 0.2.2-rc.5 · verified with LINGSHU 0.11.3 Downloads Protocol Node License: MIT
+> L50: 首次启动自动签发写入凭据，签发不可用时降级为只读 guest。DSH 默认自动召回本会话的近期记忆，跨会话查询用 `cg(op=read)` / `mdcg_recall`。
+> L52: 情景层可读可写；知识层、自我层需复核，自我层还需使用者授权确认。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 low · 依据 README sha `3b98bb88d444` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b30be5e2d345` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 536 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护
 
-**给移动/游戏开发者的端侧 LLM、语音 SDK**
+**为开发者提供的跨平台端侧 LLM/ASR/TTS 运行工具包**
 
-跨平台端侧推理工具包，提供 Flutter、Swift、Kotlin、React Native、Unity、Rust、Python、Web、CLI 多种 SDK 形态，在 iOS/Android/macOS/Linux/Windows 上本地运行 LLM、语音识别与语音合成模型，模型首次下载后可离线工作。核心机制包括：多模型推理管线（MMP）用 YAML 将 ASR→LLM→TTS 串联、运行时从 registry 解析模型并缓存、tool calling、可选云端回退与遥测。支持 ONNX、GGUF、SafeTensors 自定义模型。 limitations：Android/Windows 目前为 CPU 推理，Embeddings 尚未在 registry 提供。
+提供多语言 SDK（Flutter/Swift/Kotlin/React Native/Unity/Rust/Python/Web）与 CLI，使应用与游戏在本地运行 LLM、语音识别与语音合成模型，无需云端。核心机制：模型注册表按 ID 加载、GGUF/ONNX/SafeTensors 自带模型支持、YAML 多模型推理管线（MMP）、本地工具调用。限制：部分能力为实验性（MMP、BYM），Kotlin 需 Android 10+，Expo Go 不支持原生模块。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一套 API 覆盖 iOS/Android/macOS/Linux/Windows 五个平台
-- YAML 定义多模型推理管线，串联 ASR→LLM→TTS
-- 运行时从 registry 解析模型并缓存，可不发版换模型
-- 支持 ONNX/GGUF/SafeTensors 任意自定义模型（BYM）
+- 7 种语言/平台 SDK 与 CLI 覆盖 iOS/Android/macOS/Linux/Windows
+- YAML 定义多模型推理管线（如语音助手 ASR→LLM→TTS）
+- GGUF 直接运行：读取模型头设置，支持 Hugging Face 或本地文件加载
+- 本地工具调用：模型可调用开发者定义的函数
 
 ## 适用场景
 
-- 在 App 或游戏里内置离线语音助手（识别+对话+合成）
-- 隐私敏感场景下本地运行 LLM，不依赖云 API key
-- 运行时切换模型而无需重新发布应用
+- 在移动应用中离线运行语音识别与语音合成
+- 在 Unity 游戏中本地跑 LLM 生成内容
+- 用 YAML 串接 ASR+LLM+TTS 构建本地语音助手
+- 加载自己微调的 GGUF 模型到多端应用
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L7:  Run LLMs, ASR, and TTS natively in apps and games.
-> L361: - **Many backends, one API** — ONNX Runtime, llama.cpp (GGUF), whisper.cpp,
-> L377: ||Xybrid|Ollama|llama.cpp|ONNX Runtime|
+> L8:  Flutter · Swift · Kotlin · React Native · Unity · Rust
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `dacebb26c761` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a88a67459d43` · [字段定义](../../DATASET.md)*

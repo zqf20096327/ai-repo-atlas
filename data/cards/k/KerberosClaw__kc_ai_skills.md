@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KerberosClaw/kc_ai_skills) · 个人维护 · 中文 README
 
-**中文优先的 Claude Code/Codex agent skills 合集，覆盖开发工作流**
+**中文優先的 Claude Code/Codex agent skills 實用合集**
 
-面向使用支持 skill/prompt 加载的 LLM 客户端的开发者，收录 26 个自包含 skill 文件夹（SKILL.md + scripts），按工作流入口、生成创作、文档演示、规格交付、工程纪律分组，另以 kc_ai_plugins 提供 doc-qa 与 owl 两个一键安装插件。skill 遵循 Claude Code skill 约定但概念与框架无关，支持云端或本地模型。许可为 MIT；README 标注其面向本地开发与可信局域网环境，未实现额外认证层。
+以 SKILL.md + scripts 約定組織的 agent 技能資料庫，收錄 26 個本體技能，另拆出 doc-qa 與 owl 兩個插件包，可透過 /plugin marketplace 一步安裝。技能覆蓋工作流路由、PRD 撰寫與 Azure DevOps 工作項拆分、文件對齊、Markdown 轉 PDF/PPTX、雙語圖像生成提示、角色 LoRA 訓練流程、台灣繁體中文潤稿、程式碼審查閘門與除錯紀律等；概念框架無關，可搭配任何支援 skill/prompt 載入的 LLM 客戶端，雲端或本地均可。以 MIT 授權發布。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 26 个 skill + 2 个插件（doc-qa/owl），通过 /plugin marketplace 一键安装
-- skill 遵循 Claude Code 的 SKILL.md + scripts 约定，概念上框架无关
-- workflow-router 作为入口，按问题类型分派到专职 skill
-- 部分 skill 纯 prompt 驱动（如 prd-create），部分配套 Python 脚本
+- 26 個技能按工作流分組，附 workflow-router 入口與完整技能地圖
+- 插件化打包：技能與所需 MCP 伺服器一步安裝於 Claude Code 與 Codex
+- 覆蓋規格→實作→審查→文件→發布的軟體交付流程
+- 繁體中文優先的技能內容與潤稿、簡報產出技能
 
 ## 适用场景
 
-- 推送前扫描仓库中泄露的 API key
-- 把会议记录整理成结构化 PRD 并拆分为 Azure DevOps 工作项
-- 把 Markdown 报告转成 PDF/PPTX 演示文稿
-- 对繁体中文技术文案做只读校对报告
+- 在 Claude Code 中用結構化流程寫 PRD 並拆分工作項
+- 把 Markdown 報告批次轉成 PDF/PPTX 簡報
+- 推送前掃描倉庫中的外洩 API key
+- 為原創角色訓練跨場景一致的 LoRA
 
 ## 场景标签
 
-`提示工程` `代码审查` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `6a8c38fc5494` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `64b1bbcfffe9` · [字段定义](../../DATASET.md)*

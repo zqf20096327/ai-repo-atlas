@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NeuroBrix/neurobrix) · [官网](https://neurobrix.org) · 组织维护
 
-**统一引擎在本地 GPU/CPU 上运行语言、语音、图像、视频模型**
+**本地 GPU 推理引擎：单引擎运行语言/语音/图像/视频模型**
 
-本地模型推理引擎与容器格式：模型以 `.nbx` 容器（计算图、权重、连接方式、运行时默认值）从 hub 导入，由同一引擎通过通用执行流运行语言、语音识别、语音合成、图像与视频扩散等 49 个模型。提供两条计算分支：默认 PyTorch（ATen/cuDNN/cuBLAS）与免 PyTorch 的 Triton 引擎（nbxtensor）。引擎根据硬件画像自动规划组件放置（单卡/多卡/流式/主机卸载），放不下的请求报错并给出数字。支持 serve 常驻守护、多轮 chat、KV 会话缓存，以及 OpenAI 兼容 HTTP API。需要 Python 3.10+。
+本地推理运行时：将模型打包为 .nbx 容器（计算图、权重、运行时默认值），通过统一引擎运行语言、语音、图像与视频模型，hub 提供 54 个模型。含两条计算分支：PyTorch 分支与基于自研 nbxtensor/Triton 内核的免 PyTorch 分支；根据硬件画像自动规划组件放置（单卡/多卡/流式/主机卸载），放不下的请求带数据拒绝。支持 serve 常驻、chat 多轮对话、KV 缓存与会话压缩、OpenAI 兼容 API。需 Python 3.10+。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,28 +20,26 @@
 
 ## 能力要点
 
-- 一个引擎和一个 .nbx 容器格式运行 49 个多模态模型
-- 两条独立计算分支：PyTorch 引擎与免 PyTorch 的 Triton 引擎（nbxtensor）
-- 根据硬件画像自动计算放置计划，--explain-plan 可打印
-- serve --http 提供 OpenAI 兼容 API，非回环地址需 --api-key-file
+- 单一 .nbx 容器格式与统一引擎运行 54 个多模态模型
+- Triton 引擎无需 PyTorch，内核设置按 GPU 类别对照 float64 参考认证
+- 按硬件画像自动计算放置计划，--explain-plan 可打印被拒方案
+- 会话 KV 缓存、超限压缩与 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在没有云 API 的本地 GPU 上运行语言/语音/图像模型
-- 多模态模型统一管理，避免每个模型一套 pipeline
-- 通过 OpenAI 兼容接口把本地模型接入现有应用
-- 在装不下模型的机器上得到明确拒绝并附资源数字而非静默降级
+- 在没有云 API 的自有 GPU 上运行语言与多模态模型
+- 同一套流程管理语音识别、TTS、图像与视频生成模型
+- 在显存不足的机器上把模型部分卸载到主机内存运行
 
 ## 场景标签
 
-`推理引擎` `多模态` · 领域:感知与多模态
+`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6:  Language, speech, image and video models from one engine and one container format.
-> L69: - **Two independent compute branches over the same container.** The default branch runs
-> L74: - **Placement is computed, not configured.** NeuroBrix reads the machine's devices and
-> L228: `neurobrix serve --http` opens an HTTP server that speaks the OpenAI API on the same daemon: the same loaded model
+> L63: - **One engine and one container format for every family it runs.** A model is shipped as
+> L70: - **Two independent compute branches over the same container.** The default branch runs
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0290ec40e34c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f529f51ed22a` · [字段定义](../../DATASET.md)*

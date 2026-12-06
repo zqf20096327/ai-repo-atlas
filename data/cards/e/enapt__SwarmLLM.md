@@ -2,9 +2,9 @@
 
 ⭐ 96 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
-**本地运行开源聊天模型，多台电脑联网协作运行大模型**
+**在本地电脑运行 AI 聊天模型，并可多机联网协同运行大模型**
 
-基于 Rust 的桌面应用，提供网页聊天界面与 OpenAI/Anthropic 兼容 API，运行来自 Meta、Google、Alibaba 等的开放模型；当单个机器装不下模型时，多台电脑经互联网组成 swarm，按层切分模型接力推理。支持 Windows/macOS/Linux 二进制包、.deb/.rpm 与 Docker 镜像，自动更新（Docker 与 .deb/.rpm 除外）。限制：需保持联网参与 swarm，Intel 芯片 Mac 暂不支持，旧处理器需 baseline 包。
+免费开源应用，在本机运行开放模型提供 ChatGPT 风格聊天界面；当模型超出单机容量时，多台安装该应用的电脑通过互联网各持有模型一部分（按层切分），接力完成推理。无需账号、无订阅、无加密货币，支持自动更新，提供 OpenAI 与 Anthropic 兼容 API 供外部工具接入。分发形式包括 Windows/macOS/Linux 预编译包、.deb/.rpm 包、Docker 镜像；模型分片在传输与启动时做校验。限制：Intel 芯片 Mac 不支持，.deb/.rpm 与 Docker 镜像不能自动更新。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 兼容 API，可接入 Claude Code、Home Assistant 等工具
-- 模型按层切分、多机接力推理，可运行 27–70B 参数模型
-- 无中央服务器，节点自动发现（基于 libp2p），模型分片到达时校验
-- 支持 Private Mode，本地运行时对话不离开本机
+- 模型按层切分多机分布式推理，无中心服务器，节点自动发现
+- 提供 OpenAI 与 Anthropic 兼容 API，可接 Claude Code、Continue、Cline、Home Assistant 等
+- 应用自带 21 种语言界面，显示每个回答所用的模型与耗时
+- GPU/CPU 多版本安装包，并提供 .deb/.rpm 与 Docker 镜像
 
 ## 适用场景
 
-- 在自己电脑上获得不外传的私人聊天助手
-- 给 Claude Code 等编码工具接一个本地模型后端
-- 把家里的多台电脑组成一组运行大模型
-- 接入支持 OpenAI API 的自建应用与 agent
+- 在本地运行模型作为不外传对话的私人助手
+- 把本地模型接到编码工具替代按 token 计费
+- 家中或办公室多台电脑组队运行单机放不下的大模型
+- 利用无独显的旧电脑参与共享算力
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12: SwarmLLM is a free app that gives you a ChatGPT-style assistant running on
-> L15: SwarmLLM team up over the internet and run it together, each holding part of
 > L113: - **Your own apps, agents and smart home.** Anything that works with OpenAI's
+> L128: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `de7a2f1a5732` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `3ee9bb37f3c1` · [字段定义](../../DATASET.md)*

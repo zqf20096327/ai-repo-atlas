@@ -1,10 +1,10 @@
 # aofp/yume
 
-⭐ 155 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aofp/yume) · [官网](https://aofp.github.io/yume/) · 个人维护
+⭐ 155 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aofp/yume) · [官网](https://aofp.github.io/yume/) · 组织维护
 
-**Claude Code 的原生桌面 GUI，含编排流程与多后端模型**
+**多 agent CLI 的桌面工作台：并排管理 Claude Code 等会话**
 
-基于 Tauri + React 构建的 Claude Code 桌面前端：以子进程方式运行官方 claude CLI 二进制，复用用户现有 Claude 订阅与认证，不直接调用 Anthropic API。提供编排流程（理解→分解→执行→验证）、4 个内置前台 agent、4 个并发后台 agent（git worktree 隔离、30 分钟超时）、插件/skills/hooks 系统、多 provider 接入（claude/gemini/openai/kiro 经 yume-cli shim）、可视化 diff 与回滚、限流常驻显示、语音听写与 vim 模式。需本机已安装 Claude Code CLI 及 Claude 账户；免费版限制 2 标签页，Pro 为付费升级。
+基于 Tauri + React 的桌面应用，在同一工作区内运行 Claude Code、Codex、Gemini CLI、Kiro CLI：支持会话分窗排列、Git worktree 并行改动、查看 agent 的工具调用与内联 diff、后台任务（/schedule 与 /loop）、上下文与用量统计，以及按 lo/med/high 路由自动选模型。提供 macOS/Windows/Linux 安装包（x64 与 ARM64），模型访问由用户自己的 provider 账号提供；免费版限制两标签两窗格，Pro 版（$4/月或 $49 终身）扩展容量。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 以子进程运行官方 Claude Code CLI，保持 100% CLI 兼容（subagents/MCP/hooks/skills）
-- 4 内置 agent + 4 并发后台 agent（worktree 隔离、合并冲突检测）
-- 多 provider 支持：claude/gemini/openai/kiro，15+ 模型，统一 stream-json 接口
-- 编排流程内置于每个会话：理解→分解→执行→验证
+- 一个桌面工作区并排运行 Claude Code、Codex、Gemini CLI、Kiro CLI
+- lo/med/high 模型路由：按回合自动选择模型与思考强度
+- 流式回复、thinking、分组工具调用、内联 diff 的逐回合检视
+- 后台 agent 与 /schedule、/loop 定时检查，重启后可恢复会话
 
 ## 适用场景
 
-- 在原生桌面应用中运行 Claude Code，替代终端界面
-- 并行运行多个会话与后台 agent 处理多任务
-- 跨模型切换（claude/gemini/openai/kiro）而不改变工作流
-- 常驻查看 5 小时/7 天用量限额避免超额计费
+- 同时推进多个编码 agent 会话并互相对照改动
+- 在宽屏上用六个窗格并行管理不同项目的 agent
+- 按项目统计各模型的用量与剩余上下文
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L31: yume is **not** an alternate harness or api wrapper. we spawn the **official claude code cli** as a subprocess.
-> L34: yume app → spawns real cli binary → cli handles auth → anthropic servers
-> L67: - **15+ models, 4 providers** - non-claude providers via yume-cli shim
+> L3: Run **Claude Code, Codex, Gemini CLI, and Kiro CLI** in one desktop workspace. Put related sessions side by side, in
+> L30: 2. Install and sign in to a supported provider CLI. Check its detected path in **Settings → Providers**.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `f42305d1e4dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eab9d8606ae4` · [字段定义](../../DATASET.md)*

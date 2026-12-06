@@ -2,9 +2,9 @@
 
 ⭐ 69 · ABAP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
 
-**SAP GUI 调试脚本：记录每步变量变化，支持回溯调试**
+**SAP GUI 的 ABAP 调试脚本：记录每步变量变化并支持回退调试**
 
-项目 ARIADNA（beta 0.9.600）是一个运行于 SAP GUI New Debugger 的调试脚本，不改被检代码。打开多窗口工作区，一次性展示当前程序的全部变量、结构、内表与对象实例；运行时记录每一步与每次变量变更，可向后回放执行。提供 Mermaid 调用图、控制结构图、各栈层执行覆盖率、双击即建 watchpoint、多内表并排 ALV 等功能。快照以增量存储，每 20 次变更做一次全量快照。AI 面板为可选项，依赖独立的 ABAP-AI-Code 项目，未配置时不显示。仓库已停止开发，项目迁移至 VERTEX。
+运行于 SAP GUI New Debugger 的调试器脚本（Project ARIADNA），打开多窗口工作区一次性展示当前程序的全部变量、结构、内表与对象实例；运行时记录每一步与每次变量变更，可切换 Backward 模式向已执行的历史回退单步或回退到上一停止条件。提供表快照按增量存储、Mermaid 调用图（需可选 abapMermaid）、覆盖率高亮、监视点与流程树。安装方式为粘贴单个脚本文件或经 abapGit 部署，不改被检代码。注：该仓库已停止开发，项目迁至 VERTEX。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 记录每步与每次变量变更，支持 Step back 回溯调试
-- 变量层级树一次展示全部 locals/globals/SY/CLASS-DATA/LDB
-- Mermaid 调用图、控制结构图与全栈层代码覆盖率（需 abapMermaid）
-- 粘贴单文件即用，abapGit 安装为可选
+- 记录每步与每次变量变更，支持 Backward 回退调试（时间机器）
+- 多窗口同时打开多个内表，双击变量即建监视点
+- Mermaid 调用图、控制结构图与逐行执行覆盖率
+- 粘贴单个脚本即用，不修改被检代码，无需系统内安装
 
 ## 适用场景
 
-- 分析深层结构与同时查看多个内表的调试
-- 单步过头后不重启事务，向前回退找变量来源
-- 查看哪些分支实际执行过的代码覆盖分析
+- 分析深层 ABAP 结构与对象实例而不必逐个展开
+- 多个内表同时并排对比查看
+- 单步走过头后回退到历史状态查找值的来源
+- 查看哪些分支实际执行过（覆盖率）
 
 ## 场景标签
 
- · 领域:开发工具/调试器
+ · 领域:开发者工具/调试器
 
 ## 证据(README 行号)
 
 > L10: Smart Debugger is a **debugger script** for the SAP GUI New Debugger. It opens its own multi-window
-> L229: ## AI assistant (optional)
-> L235: - Requires the separate **ABAP-AI-Code** project, which supplies the LLM client and the tool factory,
+> L84: |**Left**|AI panel — hidden until the `AI` button is pressed|
+> L137: |`AI`, `AI Log`|See AI assistant. Hidden when no AI configuration is present|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8bfd6bc1ed76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f587c4ed4df8` · [字段定义](../../DATASET.md)*

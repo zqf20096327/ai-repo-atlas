@@ -1,16 +1,16 @@
 # Beancount-Trans/Beancount-Trans
 
-⭐ 82 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Beancount-Trans/Beancount-Trans) · [官网](https://trans.dhr2333.cn/) · 组织维护 · 中文 README
+⭐ 82 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Beancount-Trans/Beancount-Trans) · [官网](https://trans.dhr2333.cn/) · 个人维护 · 中文 README
 
-**上传账单自动生成可审计 Beancount 复式记账与报表的平台**
+**给记账用户：账单自动转 Beancount 复式账本并出报表**
 
-面向复式记账用户的账单转换服务：上传账单后解析为 Beancount 格式数据，可查看与分析财务报表。分类环节在本地由 bert-base-chinese 模型完成，不经大模型，解析页不保留上传文件。提供云平台（注册即用）与自托管两条路径：自托管需 git clone、拉取 Hugging Face 模型并以 docker compose 启动，通过 localhost:38001 访问。项目为 open-core 结构，多仓库组成。
+Web 平台，用户上传支付宝/微信等账单后自动转换为可审计的 Beancount 复式记账数据，并提供财务报表分析。分类在本地完成、不经大模型，解析页不保留上传文件；使用 bert-base-chinese 预训练模型（需从 Hugging Face 拉取）。提供云平台注册使用与自托管两种路径，自托管通过 git clone 加 docker compose 运行；另提供 DeepSeek Harness 插件用于账本查询与分析。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 账单自动解析为 Beancount 复式记账数据并生成报表
-- 分类在本地由 bert-base-chinese 完成，不经大模型
-- 提供云平台与 Docker 自托管两种使用方式
-- 解析页不保留上传文件
+- 上传账单自动转换为可审计的 Beancount 复式记账数据
+- 分类在本地完成，不经大模型，账单隐私不出本机
+- 提供云平台与 docker compose 自托管两种使用方式
+- 提供 DeepSeek Harness 插件（账本查询工具、分析预设、日记账面板）
 
 ## 适用场景
 
-- 把支付宝/银行等账单转换为 Beancount 记账数据
-- 在几分钟内查看个人财务报表
-- 在本地自托管以保证账单隐私
+- 把导出的账单快速转成 Beancount 账本而少手工录入
+- 自托管一套私有记账转换服务，账单数据留在本地
+- 在 AI 客户端中直接查询和分析自己的账本
 
 ## 场景标签
 
-`文档解析` `数据分析` · 领域:效率与自动化
+ · 领域:个人财务/记账工具
 
 ## 证据(README 行号)
 
 > L9: **上传账单，自动转换为可审计的 Beancount 复式记账数据，并在几分钟内分析财务报表**。
 > L15: 解析页不保留上传文件；分类在本地完成，不经大模型，无需担心账单隐私。
-> L39: git clone https://huggingface.co/google-bert/bert-base-chinese ./Beancount-Trans-Backend/pretrained_models/bert-bas
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `ea7d0c50e03f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5f95e31181d2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 65 · Elixir · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/caudena/beam_weaver) · [官网](https://docs.weavescope.com/beamweaver) · 组织维护
 
-**Elixir 开发者构建可追踪 LLM agent 与持久工作流的框架**
+**Elixir 原生 LLM Agent 与工作流框架**
 
-BeamWeaver 是一个 Elixir 原生的 agent 与工作流框架：声明式定义 agent、将应用操作暴露为带类型的工具、通过 graph DSL 编排步骤/分支/并行工作，并提供流式输出、短期/长期记忆、人工审批、检查点持久化与中间件策略。自带 WeaveScope 追踪，按 trace 树展示每次运行的输入、输出、时延与 token/成本。依赖以 Hex 包发布，文档面向 1.0.0 版本，最小依赖设计。
+面向 Elixir/OTP 开发者的库，提供声明式 Agent、类型化工具、结构化输出、有向图状态工作流、Ecto 持久化检查点、人机协同审批、中间件、deep-agent 工作区、确定性测试与 WeaveScope 追踪。运行于 OTP 监督树，无需 Python sidecar 与托管控制面；需 Elixir 1.19+，通过 mix.exs 引入。检查点支持 PostgreSQL 与 SQLite。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@ BeamWeaver 是一个 Elixir 原生的 agent 与工作流框架：声明式定义
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 声明式 agent 定义与带类型工具、结构化输出
-- graph DSL 编排步骤、分支与并行，支持检查点与持久执行
-- WeaveScope 追踪：trace 树/瀑布图、p95 时延、token 与成本统计
-- Fake models 与 replay transport 支持确定性测试
+- Graph DSL 支持并行分支、join、map-reduce、有界循环与静态校验
+- Checkpoint.Ecto（PostgreSQL/SQLite）与 ETS 检查点，支持故障恢复与重放
+- 人机协同 interrupt_on 暂停与 :approve/:edit/:reject/:respond 恢复
+- 内置 OpenAI、Anthropic、Google Gemini、xAI、DeepSeek、Moonshot 等 adapter
 
 ## 适用场景
 
-- 在 Elixir 应用中构建客服 agent 与业务工作流
-- 需要人工审批环节的 agent 流程
-- 排查 agent 运行中卡住的工具调用与成本来源
+- 在 Phoenix/OTP 应用中构建多步 LLM Agent 工作流
+- 高风险工具调用前插入人工审批环节
+- 需要跨进程重启恢复的长时工作流编排
+- 用 fake:chat 与 YAML cassettes 做确定性测试
 
 ## 场景标签
 
-`Agent 框架` `LLM 可观测性` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Build AI agents and durable workflows inside your Elixir application.
-> L61: OpenAI, Anthropic, Google Gemini, xAI, DeepSeek, Moonshot, Z.ai and TypeSafe.
+> L10: BeamWeaver goes beyond basic chat wrappers and linear tool loops. In one
+> L28: BeamWeaver ships the full agent and workflow runtime on one execution engine,
+> L149: Built-in adapters cover **OpenAI** (Responses, Chat Completions, Embeddings,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `82ba9cc9645e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `02e9a41fed4c` · [字段定义](../../DATASET.md)*

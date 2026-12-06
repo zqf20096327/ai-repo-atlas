@@ -2,15 +2,15 @@
 
 ⭐ 84 · C · GPL-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/BrightRaider/universal-gpu-unlock) · [官网](https://www.igorslab.de/community/threads/community-projekt-universal-1-klick-uefi-booter-ada-4090-rate-limiter-unlock-40-tensor-compute-212-tflops-%E2%80%93-ram-only-kein-vbios-flash.15158/) · 个人维护 · 中文 README
 
-**为 RTX 40/30/20 系显卡解锁 Tensor Core FP32 速率限制的 UEFI 前置工具**
+**给 RTX 20/30/40 显卡解锁 Tensor Core FP16 累加限速的 UEFI 工具**
 
-通过 UEFI 预启动阶段写入寄存器，解除 NVIDIA GeForce 消费级显卡固件中 FP16/BF16→FP32 Tensor Core 累加（FMLA32）的速率限制，支持易失性解锁、跨 ACPI S3 睡眠持久化与写入 NVRAM 的无 U 盘自动解锁三种模式。提供 Windows 侧 GUI Dashboard（功耗滑条、SM 频率上限、S3 状态指示）与 CLI 基准检查脚本。依赖 BIOS CSM 关闭；RTX 50（Blackwell）、GTX 16 系与 USB4 外接显卡盒不支持。
+通过 UEFI 预启动修改解除消费级 GeForce 固件中的 FMLA32（FP16/BF16→FP32 累加）限速，覆盖 RTX 40/30/20 系列的约 60 个 PCI 设备 ID。提供 USB 启动菜单（标准解锁/S3 睡眠持久化/NVRAM 免 USB 自动解锁三种模式）、Windows 下的 Dashboard GUI 与 gpu-unlock.exe CLI 校验及基准测试，并附社区实测的 FP16 TFLOPS 数据表。无需刷 VBIOS，重启断电后非持久模式恢复原状；RTX 50 与 GTX 16 系列不支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三种解锁模式：RAM 易失性解锁、S3 睡眠持久化、NVRAM 无 U 盘自动解锁
-- 不刷写 VBIOS（0 次永久写入），带 Boot-Loop 保护机制
-- GUI Dashboard 支持英/中/德三语与 1-W 功耗上限调节
-- 附 Secure Boot 密钥追加与 Riot Vanguard 兼容流程
+- 免刷 VBIOS 的预启动解锁，支持 RAM-only 易失、S3 持久、NVRAM 免 USB 三种模式
+- 支持 RTX 40/30/20 系列多型号、Intel/AMD 平台、多 GPU 与 Headless 计算
+- Windows Dashboard 与 CLI 提供 verify 校验与 FMLA32/16 基准测试
+- UEFI 菜单支持 EN/简体中文/DE 三语切换
 
 ## 适用场景
 
-- 在消费级 RTX 显卡上跑本地 LLM/ComfyUI 时解除 FP32 累加限速
-- 需要解锁在睡眠/冷启动后持续生效的日常使用机
-- Secure Boot 与反作弊环境下的无 VBIOS 刷写解锁
+- 跑本地 AI 推理与 ComfyUI 出图时提升 FP16 Tensor 吞吐
+- LoRA/SDXL 训练前解锁显卡的 FP32 累加限速
+- 游戏与 AI 共用一台主机时保持解锁在睡眠唤醒后生效
 
 ## 场景标签
 
- · 领域:硬件/系统工具
+ · 领域:硬件固件工具/深度学习加速
 
 ## 证据(README 行号)
 
 > L5: Pre-boot UEFI Tensor Core unlocker for NVIDIA RTX 40 (Ada), RTX 30 (Ampere) & RTX 20 (Turing) GPUs.
 > L18: I built Universal GPU Unlock as a PC gamer who runs local AI workloads on the same machine. NVIDIA limits **`FP16/B
+> L44: ## Supported Hardware
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `647839fd9a81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5f30a7a1483a` · [字段定义](../../DATASET.md)*

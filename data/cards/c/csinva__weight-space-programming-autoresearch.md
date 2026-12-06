@@ -1,10 +1,10 @@
 # csinva/weight-space-programming-autoresearch
 
-⭐ 152 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/csinva/weight-space-programming-autoresearch) · [官网](https://arxiv.org/abs/2611.18114) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/csinva/weight-space-programming-autoresearch) · [官网](https://arxiv.org/abs/2611.18114) · 组织维护
 
-**让 LLM agent 以代码直接编写模型权重的科研实验代码库**
+**用 LLM agent 手写权重构建可解释 transformer 与脑编码模型的论文代码**
 
-iWSP（interpretable weight-space programming）方法的配套代码库：LLM agent 不经训练、直接以代码形式编写 transformer 的权重与可解释特征，依据单一验证分数迭代保留最优版本，用于构建可读的算法任务模型、NLP 分类模型与神经科学脑编码模型。仓库提供实验框架、agent 提示词、完整运行日志与五个实验目录，附带 arXiv 论文、BibTeX 与在线报告。运行需 uv 管理环境，agent 侧依赖 Claude Code。
+iWSP（interpretable weight-space programming）的方法实现仓库：LLM agent 不经训练，直接以代码形式书写 transformer 的权重与特征，通过单一验证分数迭代保留最佳版本；应用于算法任务、NLP 分类以及狨猴电生理、人类 fMRI、ECoG 等神经科学编码模型。仓库包含实验代码、agent prompt 与完整运行日志，实验按 evolve/nl-bottleneck/evolve-neuro/vision/ecog 等目录组织，每次运行保存独立快照文件夹。运行需 uv 与 Claude Code。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ iWSP（interpretable weight-space programming）方法的配套代码库：LLM a
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 以代码手写 transformer 权重，训练流程被禁止
-- 每次迭代仅向 agent 提供一个验证分数
-- 提供 Claude Code 启动脚本，每次运行独立文件夹并保存全部尝试模型与对话记录
-- 覆盖算法任务、NLP、fMRI、电生理、ECoG 五类实验目录
+- agent 以代码直写权重、禁止训练，按验证分数迭代
+- 覆盖算法任务、NLP 分类与多种脑编码模型实验
+- 提供可读性重建测试：从 200 词描述重建模型
+- 仓库含论文代码、agent prompt 与完整运行日志
 
 ## 适用场景
 
-- 复现论文中权重空间编程相关实验
-- 研究 agent 无训练迭代构建可解释模型的方法
-- 在神经科学数据上构建可读的脑编码模型
+- 复现论文中的可解释 transformer 与脑编码实验
+- 研究无训练、由 agent 手写权重的建模流程
+- 为神经科学编码模型构建可解释特征
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ iWSP（interpretable weight-space programming）方法的配套代码库：LLM a
 
 ## 证据(README 行号)
 
-> L11:  Animated overview of interpretable weight-space programming (iWSP): an LLM agent writes an interpretable brain enc
-> L17: **Interpretable weight-space programming (iWSP)** takes a different route: an LLM agent builds the model by writing
-> L19: This repo holds the code, agent prompts and full logs behind the paper.
+> L13:  Animated overview of interpretable weight-space programming (iWSP): an LLM agent writes an interpretable brain enc
+> L19: **Interpretable weight-space programming (iWSP)** takes a different route: an LLM agent builds the model by writing
+> L21: This repo holds the code, agent prompts and full logs behind the paper.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `7d971a9a8e94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8e5c5f0b6910` · [字段定义](../../DATASET.md)*

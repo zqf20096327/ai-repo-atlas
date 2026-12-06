@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
 
-**为 LLM 推理引擎提供 CUDA 图快速冷启动恢复的系统**
+**持久化 CUDA 图状态到磁盘，加速 LLM 推理引擎冷启动**
 
-Foundry 通过模板式上下文物化将捕获的 CUDA 图及其执行上下文持久化到磁盘：拦截 CUDA driver 调用，强制确定性内存布局并序列化内核二进制，使恢复过程与具体内核无关、无需手写修补规则。LLM 推理引擎（SGLang、vLLM、TensorRT-LLM）可直接从磁盘重载 CUDA 状态、跳过预热，数秒完成启动。通过推理引擎集成使用，提供预编译 wheel，也支持源码编译。
+Foundry 通过基于模板的上下文物化持久化 CUDA 图状态：拦截 CUDA driver 调用，强制确定性内存布局，序列化图的二进制内核；LOAD 时预映射 VMM 区域并按模板重建图，恢复后的图以原生速度回放。供 LLM serving 引擎在启动时跳过 warmup，从磁盘直接加载 CUDA 状态，数秒内启动。已提供 SGLang、vLLM、TensorRT-LLM 引擎集成，其中 SGLang 适配器已进入上游，以 sglang[foundry] 可选依赖形式使用。要求 Linux x86_64、CUDA 12.0+、PyTorch>=2.14；部分引擎的 DP/TP 等配置仍在验证中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Foundry 通过模板式上下文物化将捕获的 CUDA 图及其执行上下文
 
 ## 能力要点
 
-- 拦截三类 CUDA driver 调用，序列化 VMM 内存布局、模块 fatbin 与捕获图
-- 图按拓扑分组，一个模板图加上按需成员参数重建全部图
-- SGLang/vLLM/TensorRT-LLM 引擎集成与验证状态表
-- 8×H100 实测恢复 256 张 decode 图约 2-3.5 秒
+- 拦截 CUDA driver 调用，物化图结构与执行上下文到磁盘
+- 按拓扑分组以模板图加按需成员的方式存储与重建 CUDA 图
+- 提供 SGLang/vLLM/TensorRT-LLM 引擎集成与各引擎 recipe 文档
+- 预编译 wheel 经 PyPI 发布（包名 foundry-core），无需 Boost 等 C++ 运行时依赖
 
 ## 适用场景
 
-- Serving 引擎频繁扩缩容时缩短 GPU 节点冷启动时间
-- 弹性调度场景下跳过 vLLM/SGLang 的图捕获预热
-- 多 GPU 拓扑（TP/EP）下恢复推理引擎运行状态
+- SGLang/vLLM 服务扩容或迁移时缩短 CUDA 图 warmup 时间
+- 配合 CRIU 做引擎进程的快速恢复
+- 需要确定性恢复 CUDA 图状态的 GPU serving 部署
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Foundry 通过模板式上下文物化将捕获的 CUDA 图及其执行上下文
 
 ## 证据(README 行号)
 
-> L10: With Foundry, LLM serving engines can directly reload CUDA states from disk and skip the warmup process to start in
-> L38: Foundry ships engine integrations under `foundry/python/foundry/integration/`. Per-engine setup instructions live u
-> L152: Foundry is used through an inference engine, not by calling its Python API
+> L8: Foundry is a system that persists CUDA graph states through *template-based context materialization*. It materialize
+> L38: Foundry ships engine integrations under `python/foundry/integration/`. Per-engine setup instructions live under `re
+> L142: Foundry is used through an inference engine, not by calling its Python API
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `74e8e3593205` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `628d3fc6745c` · [字段定义](../../DATASET.md)*

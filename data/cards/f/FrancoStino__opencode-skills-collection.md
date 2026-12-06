@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FrancoStino/opencode-skills-collection) · [官网](https://www.npmjs.com/package/opencode-skills-collection) · 个人维护
 
-**为 OpenCode 用户自动下载并同步 2400+ AI 技能的插件**
+**OpenCode 插件：自动下载并同步 2400+ AI 技能**
 
-OpenCode 插件，捆绑 2400+ 通用技能的预打包快照并在启动时自动同步。采用 SkillPointer 架构：技能存放在按类别组织的隐藏 vault 中，仅注册约 100 个轻量指针技能以控制上下文占用；模型在推理时通过 skill 工具加载指针，再用 read 读取所选 SKILL.md。支持按风险等级过滤技能（默认全量加载、过滤需配置）、CI 阶段的内容安全扫描与配置驱动的技能内容补丁。依赖 Bun ≥ 1.3，通过 OpenCode 配置文件安装。
+面向 OpenCode 用户的插件，内置 2400+ 通用技能的预打包快照，并在启动时自动通过 npm/Bun 下载同步更新。采用 SkillPointer 架构：技能存放在按类别组织的隐藏 vault 中，仅注册约 100 个轻量指针技能，模型在推理时通过 `skill` 工具加载指针、再经 `read` 读取具体 SKILL.md，以控制每步广告条目数量。支持基于风险等级的可选过滤、CI 阶段内容安全扫描与配置驱动的技能补丁。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@ OpenCode 插件，捆绑 2400+ 通用技能的预打包快照并在启动时自�
 
 ## 能力要点
 
-- SkillPointer 架构：约 100 个指针技能替代 2450 条注册项，控制上下文占用
-- 按风险等级（safe/critical/offensive 等）的可配置技能过滤
-- CI 阶段检测并剥离递归调用等危险技能模式
-- 配置驱动的 Skill Patcher 可中性化问题指令
+- SkillPointer 架构：2400+ 技能仅注册约 100 个指针，按需经 skill/read 加载
+- 启动时自动下载并保持技能同步更新（npm 包，经 Bun 加载）
+- 可配置的风险等级过滤、CI 内容安全扫描与技能补丁机制
 
 ## 适用场景
 
-- 为 OpenCode 会话提供按需加载的技能库
-- 避免数千条技能说明涌入模型上下文
-- 屏蔽含攻击性安全工具的技能内容
+- 为 OpenCode 一次性引入大量技能而无需逐个注册
+- 通过过滤配置屏蔽含敏感或攻击性内容的技能
+- 用补丁在不 fork 上游的情况下修改技能指令
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `07dcc61cd298` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `74c09afb1f88` · [字段定义](../../DATASET.md)*

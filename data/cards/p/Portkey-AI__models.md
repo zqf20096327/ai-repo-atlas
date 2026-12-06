@@ -2,9 +2,9 @@
 
 ⭐ 147 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Portkey-AI/models) · [官网](https://portkey.ai/models) · 组织维护
 
-**2,000+ LLM 的定价与配置开放数据库，免费 API 提供**
+**社区维护的 LLM 价格与配置数据库：2,000+ 模型免费 API**
 
-由 Portkey 维护的社区数据库，收录 2,000+ 模型、40+ 提供商的定价与配置数据，为 Portkey AI Gateway 的成本归因提供支撑。提供免认证的 REST API，可按提供商获取 JSON 定价数据或查询单个模型配置。Schema 覆盖输入/输出 token、缓存读写、音视频与图像等计费维度，并含各提供商特有计费单位与 Batch 定价字段。价格单位为美分每 token，需除以 100 换算美元。
+开源的 LLM 定价与配置数据仓库，覆盖 40+ 提供商的 2,000+ 模型，为 Portkey AI Gateway 的成本归因提供数据，供 200+ 企业在每日 400B+ token 流量中使用。提供无需认证的免费 HTTP API，按提供商/模型返回 JSON 价格数据；价格单位为每 token 美分，模式包含缓存读写、音频、图像、批量 API（batch_config）等维度，并记录 web_search、thinking_token 等提供商特有计费单元。维护方式为社区贡献。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 覆盖 2,000+ 模型、40+ 提供商的定价与配置数据
-- 免认证免费 API：按提供商或按模型查询 JSON 定价
-- Schema 覆盖缓存读写、音频/图像/视频等附加计费单位
-- 支持 OpenAI/Anthropic/Google 的 batch_config 批量定价字段
+- 覆盖 40+ 提供商、2,000+ 模型的定价数据，免费 API 无需认证
+- 价格维度含缓存读写、音频 token、图像按质量/尺寸、批量 API
+- 记录 thinking_token、web_search、video_seconds 等提供商特有计费单元
+- 每 token 美分定价，提供换算公式
 
 ## 适用场景
 
-- 为 LLM 应用做成本核算与价格换算，替代自维护表格
-- 网关或计费系统接入统一的多提供商定价数据源
-- 查询某模型含缓存、附加能力的完整计费维度
+- 为 LLM 应用构建成本归因与计费系统
+- 查询各提供商模型的输入/输出/缓存单价
+- 跟踪批量 API 定价与折扣规则
 
 ## 场景标签
 
- · 领域:LLM 基础设施/数据
+ · 领域:LLM 基础设施/数据集
 
 ## 证据(README 行号)
 
-> L3:  Accurate pricing for 2,000+ models across 40+ providers. Free API, no auth required.
 > L11: This repository contains comprehensive pricing and configuration data for LLMs. It powers cost attribution for 200+
-> L22: We built this as an open, community-maintained database to solve that problem.
+> L3:  Accurate pricing for 2,000+ models across 40+ providers. Free API, no auth required.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `9628edf34886` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6154a340c98c` · [字段定义](../../DATASET.md)*

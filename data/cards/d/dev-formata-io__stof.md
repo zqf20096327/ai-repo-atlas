@@ -1,16 +1,16 @@
 # dev-formata-io/stof
 
-⭐ 68 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 组织维护
+⭐ 68 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 个人维护
 
-**给需要运行外部逻辑的团队：带函数的 JSON 沙箱文档**
+**给开发者一个数据与逻辑同文档的沙箱 DSL，AI 按需补全函数体**
 
-Stof 是一种带函数的 JSON 数据格式及其多语言运行时：逻辑与数据放在同一文档中，应用以 Rust、JavaScript/TypeScript、Python SDK 调用文档中的函数，在进程内沙箱执行。默认无文件系统、网络、环境访问，网络可按主机白名单放行，每次调用有时间与内存限制，支持 seal 与 untrusted 解析隔离不可信代码。文档间可带 sha256 校验的固定版本依赖，并可与 JSON/YAML/TOML 互导入导出。适合运行模型或客户编写的规则、过滤与 agent 工具；重计算与常驻服务仍需在宿主语言实现。
+Stof 是一种数据与逻辑共存于单一文档的 DSL 及其多语言运行时：文档可在 Rust、JavaScript/TypeScript、Python 中进程内沙箱执行，支持从 JSON/YAML/TOML/CSV 等格式解析、合并、导出，可序列化为二进制在主机间传输。其 Intent Programming 机制允许函数只声明意图，首次调用时由模型生成函数体并通过示例/检查验证后固化，此后调用为纯代码；模型生成的代码默认运行在无网络、无文件访问、带时间与内存限制的沙箱中，并可被 seal 封锁。提供 npm/cargo/pip 安装与 CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ Stof 是一种带函数的 JSON 数据格式及其多语言运行时：逻辑与
 
 ## 能力要点
 
-- JSON 语法文档内嵌函数，Rust/JS/Python 三语言 SDK 进程内调用
-- 沙箱默认无文件系统/网络/环境访问，网络可按主机白名单开放
-- 每次调用带默认 2 分钟时间与 256 MB 内存限制，支持 seal 与 untrusted 解析
-- 提供单位、类型校验、文档内测试及 JSON/YAML/TOML 互转
+- intent 函数首调用由模型生成、测试并固化，后续调用不再调用模型
+- 模型生成代码默认沙箱化：无文件/网络/env，带时间与内存上限
+- 文档即堆：可二进制序列化并在主机间迁移、结果一致
+- 同时提供 Rust、JavaScript/TypeScript、Python 嵌入库与 CLI
 
 ## 适用场景
 
-- 让模型或客户提交的定价规则、过滤器、评分逻辑在沙箱里每次请求时运行
-- 每个客户一份文档存规则与状态，无需部署即可按客户改变行为
-- 配置文件自带校验与计算，仍可导出纯 JSON/YAML/TOML
-- 把含逻辑的文档发给浏览器、服务器或 worker 得到相同结果
+- 在应用内嵌一段带逻辑的数据文档并在沙箱中执行
+- 为每个用户/账号在运行时生成个性化页面或逻辑
+- 跨服务传输携带逻辑的数据包，在远端沙箱执行
+- 让模型按意图补全函数体并用测试约束产出
 
 ## 场景标签
 
- · 领域:编程语言/数据格式与运行时
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L81: - **Logic someone else writes.** A model, a user, or a customer gives you rules, filters, transforms, scoring, or
-> L82:  agent tools. Check them, test them, and run them in-process on every request.
-> L148: **Is it safe to run a document a model wrote?**
+> L21: AI writes the function body to satisfy the intent as it runs. The first call has a model write it, test it, and kee
+> L36: Stof is data with its logic inside (everything-as-data), and it goes where JSON already does: into your TypeScript,
+> L91: Every doc is its own sandbox, personalized at runtime, for AI-driven interfaces and a lot more.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7098e64e76ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `26c6866ce493` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 125 · Swift · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
 
-**给 Mac/Win 用户的本机语音听写与翻译工具**
+**给桌面用户的按键说话语音输入工具，本机识别后写入光标处**
 
-TypeLeast 是一款开源桌面应用：按快捷键说话，语音在本机识别（SenseVoice/sherpa-onnx），可再经文本模型整理后直接粘贴到光标处，另支持选中文本的快捷翻译与 Skill/MCP 管理面板（Harness EQ）。免费无账号、无听写配额；本地识别搭配本地 Ollama 可完全避免按次 API 费用。要求 Apple silicon + macOS 14 及以上或 Windows 11 x64，官网提供安装包与搭建指南，采用 GPL-3.0 许可。
+一款开源桌面应用：按快捷键开始说话，再次按下即把整理后的文字插入光标处，macOS 与 Windows 11 x64 均提供安装包。语音识别可在本机运行（SenseVoice / sherpa-onnx），也可路由到云端（如豆包）；转写文本可通过本地 Ollama 或云端模型做整理与翻译，翻译支持选中文本快捷触发。免费、无账号、无听写配额，支持 Skill 与 MCP 条目的导入管理，采用 GPL-3.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,25 @@ TypeLeast 是一款开源桌面应用：按快捷键说话，语音在本机识�
 
 ## 能力要点
 
-- 按一下快捷键说话、再按写入光标处的本机听写流程
-- 支持本地语音识别与本地 Ollama，避免按次 API 计费
-- 选中文本快捷翻译（Quick Translate）
-- Harness EQ 面板导入管理 Skill 与 MCP 条目
+- 按一下快捷键说话、再按即插入文字的系统级听写流程
+- 本机语音识别可搭配本地 Ollama，无需按次付费 API
+- 选中文本快捷翻译，输出语言可配置
+- Harness EQ 面板导入并管理 Skill 与 MCP 条目
 
 ## 适用场景
 
-- 在任何应用的光标处语音输入文字，替代打字
-- 选中一段文本快捷翻译成指定语言
-- 语音口述后用自有 API Key 的模型整理成通顺文稿
+- 不想打字时按键说话，把语音内容直接写进任意输入框
+- 选中一段外文文本用快捷键快速翻译
+- 全程本地识别与本地模型，避免语音内容上传云端
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L9:  Press your dictation shortcut, speak, then press again. A clean draft appears at the cursor.
-> L15:  TypeLeast architecture. Swift records audio and routes it to local MLX or cloud Doubao recognition. Node.js can cl
+> L7:  A free, open-source alternative to Typeless, with system-wide translation and Skill management.
+> L17: **Free to use.** TypeLeast requires no account or subscription and sets no dictation quota. Use on-device speech re
 > L43: Choose a local or cloud text model in **Settings → Model** for translation. If you use a cloud provider for speech 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `947fbc276b92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c0e560f9d9fd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yatuk/multi-model-orchestra) · 个人维护 · 中文 README
 
-**为 Claude Code 用户提供多模型分工路由的 agent 技能集**
+**把编码任务在多个模型间路由分配并强制校验结果的技能集**
 
-一组以 SKILL.md 形式安装到 Claude Code（或其他读取 SKILL.md 的环境）的技能：由一个主编排模型规划、撰写任务简报并审查，把编码工作分发给 Claude、GPT、Kimi、DeepSeek 等 32 条模型通道（agent CLI 或 API）。核心机制包括按难度与校验结果逐级路由、所有写入仅限 git worktree、硬性状态码与超时、以及盲评 council。安装需 bash、git、timeout 与 Python 3，Windows 用 Git Bash；MIT 许可。
+面向 Claude Code（及任何读取 SKILL.md 的宿主）的技能集：由一个主导模型（conductor）规划、写任务简报并审查，其他模型的 lane 执行编码工作；按难度把任务路由到能通过检查的最便宜档位，执行统一走 mmo-run（硬状态码、超时、仅在 git worktree 内写入），结果需通过 mmo-check 全量 diff 审查。附带盲评 council、无人值守 otomode 与 lane 基准测试。依赖 bash、git、timeout、Python 3，Windows 需 Git Bash。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 32 条模型通道，统一 runner（mmo-run）带硬性状态码与超时
-- 写入仅发生在含当前分支的 git worktree，不触碰主 checkout
-- mmo-check 由编排模型读取完整 diff 做检查，盲评 council 处理判断类决策
-- mmo-preflight 不调用模型，仅探测本机可用通道
+- 统一 runner mmo-run：硬状态码、每次调用超时、仅 git worktree 写入
+- 按难度路由到能通过检查的最便宜档位，失败才升档
+- mmo-check 全量 diff 审查与盲评 council
+- 约 32 条 lane：各 agent CLI 加 OpenAI 兼容 API lane
 
 ## 适用场景
 
-- 把修 bug、迁移、批量标注等任务分给更便宜的模型并经校验后采纳
-- 合并前让 GPT 对方案给出第二意见
-- 通过 otomode 在无人值守下连续执行带检查的任务
+- 把 bug 修复交给较便宜的模型并自动校验 diff
+- 合并前向 GPT 请求对迁移方案的二次意见
+- 用 council 对架构决策做多模型盲评
+- otomode 无人值守批量执行带测试检查的任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: Skills for Claude Code (or anything that reads <code>SKILL.md</code> files) that hand work to Claude Opus, Sonnet a
-> L26:  32 lanes: agent CLIs and APIs
+> L27:  Runs on bash, Git Bash on Windows
+> L43:  <code>mmo-run</code> is the one runner for every lane, with hard status codes and a timeout on every call. Writing
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4d6b64e4896a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bde08723a047` · [字段定义](../../DATASET.md)*

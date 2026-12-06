@@ -2,9 +2,9 @@
 
 ⭐ 65 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.midas) · 组织维护
 
-**Unity 中运行 MiDaS 单目深度估计的 Sentis 资产包**
+**Unity 开发者在设备端用 MiDaS 从单张图估计深度**
 
-基于 Unity Sentis 推理引擎运行 MiDaS 模型的 Unity 资产，从单张图像生成单目深度估计（ONNX 格式模型），面向在 Unity 项目中集成深度估计功能的开发者。项目采用双许可：GitHub 上以 MIT License 提供，同时在 Unity Asset Store 付费发售；也可通过 OpenUPM 获取。使用方法与文档另附于外部链接，README 本体不含使用细节。
+一个 Unity 包（tools.doji.midas），将 Intel ISL 的 MiDaS 单目深度估计模型通过 Unity Inference Engine（Sentis）在设备端运行：输入一张图像，输出深度图。提供 OpenUPM 包管理器安装与 C# API（FromPretrainedAsync / EstimateDepth），首次运行时由 AI Model Hub 从 julienkay/sentis-MiDaS 下载模型，示例覆盖单图、网络摄像头与视频输入，共提供 11 个 MiDaS 模型变体（v2.1 Small 至 DPT BEiT Large）可选。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 通过 Unity Sentis 推理引擎运行 MiDaS 模型
-- 从单张图像生成单目深度估计
-- MIT License 与 Unity Asset Store 双许可分发
-- 可通过 OpenUPM 或 Asset Store 获取
+- 单张图像输入、深度图输出的设备端推理
+- 提供 11 个 MiDaS 模型变体，通过名称加载（ONNX 格式）
+- 示例覆盖图像、网络摄像头与视频的深度估计
+- 经 OpenUPM 分发的 Unity 包，含 EditMode 测试工程
 
 ## 适用场景
 
-- 在 Unity 游戏或应用中为图像添加深度估计能力
-- 原型验证 MiDaS 模型在 Unity Sentis 上的运行效果
+- 在 Unity 项目中对单张图片生成深度图
+- 对摄像头或视频流做实时深度估计
+- 按性能/精度需求切换不同 MiDaS 模型变体
 
 ## 场景标签
 
@@ -36,7 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: Monocular Depth Estimation with Unity Inference Engine using MiDaS[^1] models
+> L3: Depth estimation from a single image in Unity, with the MiDaS models of Intel ISL, on-device with Unity Inference En
+> L28: var midas = await Midas.FromPretrainedAsync();
+> L29: midas.EstimateDepth(texture);
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `459d1826ea7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d2d2f4a6236c` · [字段定义](../../DATASET.md)*

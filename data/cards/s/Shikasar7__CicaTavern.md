@@ -2,9 +2,9 @@
 
 ⭐ 129 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Shikasar7/CicaTavern) · [官网](https://github.com/Shikasar7/CicaTavern/releases/latest) · 个人维护 · 中文 README
 
-**兼容酒馆角色卡的本地 AI 角色扮演客户端，用自己的 API**
+**Agent 式 SillyTavern 角色卡酒馆，用自有 API 跑剧情**
 
-面向个人玩家的 SillyTavern 角色卡运行客户端：导入已有角色卡、世界书、预设、正则、MVU 变量与状态栏后，接入用户自备的模型 API（DeepSeek、OpenRouter、Anthropic、OpenAI、Gemini、本机 Ollama）进行对话式角色扮演。机制上采用固定前缀加追加的提示词结构以获得高缓存命中；提供记忆簿式长期记忆、一键配图（OpenAI 兼容接口/Gemini/NovelAI/ComfyUI/SD WebUI）、云/浏览器/本机音色朗读、视觉小说模式与开发中的掷骰战斗游戏规则模式，以及引导式角色卡创作向导（可导出 PNG）。数据存于本地设备。
+导入 SillyTavern 的角色卡、世界书和预设，通过用户自己的模型 API（DeepSeek、OpenRouter、Anthropic、OpenAI、Gemini、本机 Ollama 等）运行角色扮演对话。角色卡与预设置于固定前缀、每轮只追加以获得高缓存命中；旧剧情人物与约定记入记忆簿供后续唤回。提供视觉小说模式、掷骰与回合制战斗规则、一键配图与朗读，以及逐步引导生成角色卡并导出 PNG。支持 Windows/Mac/Android/iPhone，数据存于本地设备。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 固定前缀追加式提示词，长对话缓存命中九成以上
-- 兼容 SillyTavern 角色卡、世界书、预设与酒馆助手脚本
-- 支持配图（NovelAI/ComfyUI/SD WebUI 等）与分音色朗读
-- 引导式角色卡创作向导，导出 PNG 兼容 SillyTavern
+- 固定前缀+逐轮追加，长对话缓存命中九成以上
+- 兼容 SillyTavern 角色卡、世界书、预设、正则、MVU 变量与状态栏
+- 长期记忆簿召回被压缩的旧剧情，不破坏缓存、不需额外接口
+- 引导式角色卡创作，导出 PNG 可在 SillyTavern 使用
 
 ## 适用场景
 
-- 用已有的 SillyTavern 角色卡和世界书在手机或电脑上跑剧情
-- 接入自己的 DeepSeek/OpenRouter API 控制长对话成本
-- 一步步引导创作一张带状态栏和世界书的角色卡
-- 给对话配图和朗读，玩视觉小说式角色扮演
+- 用已有的 SillyTavern 角色卡在手机上跑剧情
+- 为长对话控制 API token 费用
+- 一步步引导生成可导出的角色卡
+- 把文字剧情变成带配图、朗读和掷骰战斗的游戏画面
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `def396512882` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `98c33bdb2fca` · [字段定义](../../DATASET.md)*

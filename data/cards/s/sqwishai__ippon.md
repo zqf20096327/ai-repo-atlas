@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
-**在 Apple silicon Mac 上本地运行决策模型并输出概率的推理运行时**
+**Mac 本地决策模型运行时：让 agent 低延迟获取概率判定**
 
-ippon 是面向 macOS（Apple silicon）的决策模型本地运行时：加载支持文本、图像、音频、视频输入的模型，对请求输出 yes/no 概率、选项概率或分值，不生成文本、不依赖 PyTorch 或云 API。提供 CLI（decide/serve/status/verify/eval）、Python 库（Decider）与 HTTP 服务（/v1/decide、/v1/systemone、/v1/decisions），可接入 Claude Code、Codex、Cursor 等编码 agent，并通过 MCP 服务器共享模型。每个模型构建与创作者参考代码按公开容差校验；自带模型 Kettei Core/Dot 需确认其社区模型许可，运行时本身为 Apache-2.0。
+面向 Apple silicon Mac 的本地推理运行时，运行『决策模型』并对文本、图像、音频、视频输出 yes/no 概率、选项分布与分数。提供 CLI（ippon decide）、Python 库（ippon.Decider）、本地 HTTP 服务器（ippon serve）与 MCP 服务器，可在 Claude Code、Codex、Cursor 等 agent 中调用；兼容 TypeSafe System One、Perplexity Decisions 与 SGLang 的 API 格式，并可复用 llama.cpp 模型列表接口。每个模型构建与创作者自身代码的输出概率做容差校验（ippon verify/eval）。模型许可由下载时确认。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ ippon 是面向 macOS（Apple silicon）的决策模型本地运行时：加载�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CLI、Python Decider 与 HTTP 服务三种调用方式，支持一次读取多个问题
-- 答案缓存：Kettei Dot 重复请求默认 0.5 ms 返回，可 --answer-cache 0 关闭
-- 每个模型构建与创作者代码按公开容差比对，提供 verify 与 eval 阈值工具
-- MCP 服务器与 ippon claude/codex/cursor 等命令接入编码 agent
+- 多模态读取：文本/图像/音频/视频按模型自身代码的预处理方式输入
+- 多进程共享一个本地服务器（ippon serve/start），带吞吐与缓存监控（ippon status）
+- 内置答案缓存，重复请求返回首次结果，可用 --answer-cache 0 关闭
+- ippon verify/eval 对模型构建做创作者容差校验与阈值评估
 
 ## 适用场景
 
-- 在 Mac 本地对客户消息做退款/分类/评分等概率判定
-- 让编码 agent（Claude Code、Cursor 等）通过 MCP 调用本地决策模型
-- 多个 agent 共享同一本地模型服务并按客户端监控流量
-- 用自有标注数据评估模型并选取判定阈值
+- 让 coding agent（Claude Code/Cursor 等）对 issue、评论批量做分类判定
+- 本地对客服消息判定退款意向、紧急度并拿到概率
+- 通过兼容 API 让已有 System One/SGLang 客户端改走本机推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L1: ippon, run decision models on your mac
-> L28: - Made for agents, with many questions in one read, growing conversations and one model shared by all your agents.
-> L124: To share one model with every app and agent on your Mac, serve it. In a terminal, `ippon serve kettei-core` prints
+> L47: - Made for agents, with many questions in one read, growing conversations and one model shared by all your agents.
+> L130: To share one model with every app and agent on your Mac, serve it. In a terminal, `ippon serve kettei-core` prints
+> L204: From another process, language, or the Sqwish Labs SDK, `ippon serve` answers the
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `01a2e4b6a052` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `46e2eae1ade6` · [字段定义](../../DATASET.md)*

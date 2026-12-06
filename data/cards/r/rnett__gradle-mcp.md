@@ -2,9 +2,9 @@
 
 ⭐ 70 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rnett/gradle-mcp) · [官网](https://gradle-mcp.rnett.dev/) · 个人维护
 
-**面向 AI agent 的 Gradle MCP 服务器：探索项目、跑构建、审依赖**
+**面向 AI agent 的 Gradle MCP 服务器：探索项目、运行任务、审计依赖**
 
-为 Gradle 提供的 Model Context Protocol 服务器，向 AI agent 提供一组构建工程工具：多项目结构映射、后台任务执行与输出捕获、过滤测试运行与日志栈迹访问、依赖与源码搜索、可交互 Kotlin REPL、Compose UI 组件渲染为图片、Gradle 文档索引检索、Develocity Build Scans 发布，以及引导 agent 完成 Gradle 工作流的内置 Agent Skills。使用紧凑数据格式以降低上下文占用。运行需 JDK 21 及以上，通过 JBang 启动，并以 MCP 服务器配置接入客户端。
+一个 Model Context Protocol (MCP) 服务器，为 AI agent 提供操作 Gradle 项目的工具集，包括项目结构映射、后台构建运行与输出捕获、过滤测试执行及日志/堆栈读取、依赖与源码搜索、持久 Kotlin REPL、Compose UI 渲染审计，以及可索引检索的 Gradle 官方文档。内置多个 Agent Skills 引导 agent 完成 Gradle 工作流。运行需 JDK 21 或更高版本，通过 jbang 安装运行。数据格式经压缩以降低 token 上下文占用。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多项目结构、任务与属性的项目映射工具
-- 后台运行构建、过滤测试套件并获取每用例日志与栈迹
-- 持久化 Kotlin REPL 与 Compose UI 渲染为图片
-- 内置 using-gradle、authoring-gradle-builds 等 5 个 Agent Skills
+- 项目映射、任务执行、依赖审计、REPL、文档检索等 MCP 工具集
+- 内置 Agent Skills 引导 agent 完成 Gradle 工作流（5 个内置技能）
+- 后台运行构建并捕获指定任务输出，支持过滤测试与逐用例日志
+- 紧凑数据格式以降低 token 上下文占用
 
 ## 适用场景
 
-- 让 AI agent 探索和诊断 Gradle 多模块项目
-- 通过 agent 运行构建与测试并分析失败原因
-- 审计依赖与查阅 Gradle 文档、DSL 参考
+- 让 AI agent 检查、运行并诊断现有 Gradle 构建
+- 通过 agent 修改构建定义、模块结构与依赖声明
+- 让 agent 诊断涉及 variants/capabilities 的复杂依赖问题
+- agent 实时执行并验证项目逻辑或可视化审计 Compose UI
 
 ## 场景标签
 
- · 领域:开发工具/构建自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: A Model Context Protocol (MCP) server for Gradle. It gives AI agents the tools they need to explore project structur
 > L15: * **Agent Skills**: Built-in workflows that guide AI agents through complex Gradle tasks.
+> L72: Agent Skills are specialized guides that help AI agents navigate common Gradle workflows reliably.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7f51fbb19316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `441675bc7868` · [字段定义](../../DATASET.md)*

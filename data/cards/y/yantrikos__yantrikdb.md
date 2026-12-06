@@ -2,9 +2,9 @@
 
 ⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yantrikos/yantrikdb) · [官网](https://yantrikdb.com) · 个人维护
 
-**给 AI agent 提供持久记忆引擎：衰减、矛盾检测与召回**
+**为 AI agent 提供带遗忘与矛盾检测的认知记忆引擎**
 
-以嵌入式 Rust 库（含 Python 绑定）形式提供的认知记忆引擎，提供时间衰减、自主整合、矛盾检测、知识图谱与 HNSW 向量召回五种索引；配套 yantrikdb-server 提供 HTTP API、MCP server 与基于 openraft 的多节点集群。默认嵌入模型 potion-base-8M 首次运行下载并自托管，离线时回退到内置 64 维模型；README 附带可复现的基准测试命令与并发/完整性约束说明。
+以可嵌入 Rust 库（含 Python 绑定）形式提供的记忆管理引擎，提供时间衰减、矛盾检测、自主整合、知识图谱与 HNSW 向量召回，五个索引共用一个单文件存储。默认捆绑 potion-base-8M 嵌入模型（离线时回退到内置 64 维小模型），无外部嵌入服务依赖。配套 yantrikdb-server 提供 HTTP API、MCP server 与 openraft 多节点集群。安装走 pip / crates.io；需避免同进程内第二个 SQLite 库写入同一文件。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 五种索引：HNSW 向量、知识图谱、时间索引、衰减堆、KV 存储
-- MCP 接入 Claude/Cursor/Windsurf/Copilot，pip install 后免提示词自动回忆与记忆
-- 默认嵌入模型自托管，无 HuggingFace 依赖；离线可用内置 64 维模型
-- 提供 benchmark/graph_lift/competitors 三条可复现评测命令并在 CI 门控
+- 五个索引：HNSW 向量、知识图谱、时间索引、衰减堆、KV 存储
+- 内置嵌入模型，离线可回退到 64 维捆绑模型，无下载强制
+- MCP server 支持 Claude/Cursor/Windsurf/Copilot 客户端接入
+- 自带可复现评测脚本（benchmark/graph_lift/competitors）
 
 ## 适用场景
 
-- 让 agent 跨会话保留决策与上下文记忆
-- 在长对话场景下做低 token 消耗的选择性召回
-- 为 agent 记忆系统选型做同语料对比评测
-- 多节点部署下维护带 read-your-writes 的记忆集群
+- 给 MCP 兼容的 AI agent 添加持久记忆与自动矛盾检测
+- 在本地单文件场景下替代纯文件式记忆（CLAUDE.md 等）
+- 用知识图谱与时间查询做实体关联和日程类回忆
+- 多节点部署时用 openraft 集群保证 read-your-writes
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `向量数据库` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: Want a server instead of a library? yantrikdb-server wraps this engine with an HTTP API, a live demo, and multi-nod
+> L8: YantrikDB is the engine that manages memories instead of just storing them —
 > L22: ### For AI agents (MCP — works with Claude, Cursor, Windsurf, Copilot)
-> L226: - **Cognitive operations, not SQL** — `record()`, `recall()`, `relate()`, not `SELECT`
+> L18: Want a server instead of a library? yantrikdb-server wraps this engine with an HTTP API, a live demo, and multi-nod
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `37f45c2138b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ab828967791b` · [字段定义](../../DATASET.md)*

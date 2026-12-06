@@ -2,9 +2,9 @@
 
 ⭐ 67 · HCL · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langfuse/langfuse-terraform-aws) · 组织维护
 
-**在 AWS 上以 Terraform 部署 Langfuse 可观测平台的模块**
+**在 AWS 上一键部署 Langfuse LLM 可观测平台的 Terraform 模块**
 
-面向在 AWS 上自托管 Langfuse 团队的 Terraform 模块：通过 EKS/Fargate、RDS、ClickHouse、EFS 等 AWS 托管服务部署 LLM 可观测平台 Langfuse，提供 Route53 DNS、复用已有 VPC、容器资源配置、代码评估 Lambda 隔离执行环境与 Agent 沙箱（MicroVM）等可选项。README 给出模块引用、terraform init/apply 部署步骤，以及首次安装的两类调度竞态问题的处理命令。
+Langfuse 官方维护的 Terraform 模块，在 AWS 上以托管服务部署 Langfuse（开源 LLM 可观测平台）：创建 EKS Fargate 集群，可选复用已有 VPC，自动处理 Route53 DNS、ACM 证书与子网标记。资源分配可配置（默认 Langfuse 容器 2 CPU/4GiB）。可选启用代码评测执行器（隔离 VPC 中的 Lambda）、AI 功能（应用内 Agent 与 Ask AI，支持 Bedrock/Anthropic/OpenAI 模型）及 Agent 沙箱 MicroVM。文档列出首次安装的 CoreDNS 与 ClickHouse 调度竞态问题及处理命令。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个 Terraform 模块完成 Langfuse 全栈 AWS 部署（EKS/Fargate、Route53 DNS、ClickHouse 等）
-- 支持接入已有 VPC 并自动打上 Load Balancer Controller 所需子网标签
-- 可选启用代码评估执行器与 Agent 沙箱 Lambda MicroVM（隔离 VPC、deny-all 安全组）
-- 内置容器资源配置默认值（web/worker 2 CPU、4 GiB 等）
+- Terraform 模块在 AWS 托管服务上部署 Langfuse 全栈
+- 支持复用已有 VPC 并自动配置子网标签与 DNS
+- 可选代码评测执行器：租户隔离 Lambda 运行 Python/TypeScript 评估代码
+- AI 功能支持 Bedrock/Anthropic/OpenAI 模型与 Agent 沙箱 MicroVM
 
 ## 适用场景
 
-- 在 AWS 上自托管生产级 Langfuse 可观测平台
-- 把 Langfuse 部署进企业已有 VPC
-- 为 Langfuse 的代码评估与 Agent 沙箱配置隔离执行环境
+- 在自有 AWS 账户中自托管 Langfuse 可观测平台
+- 复用现有 VPC 部署并保持高可用多可用区布局
+- 启用代码评测执行器运行隔离的评估任务
 
 ## 场景标签
 
- · 领域:云基础设施/LLM 可观测性部署
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
-> L6: This module aims to provide a production-ready, secure, and scalable deployment using managed services whenever poss
+> L96: When `enable_ai_gateway = true`, the module also deploys the Langfuse AI gateway in EKS Fargate behind a dedicated 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1e0025f11ba9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `46a48064ef53` · [字段定义](../../DATASET.md)*

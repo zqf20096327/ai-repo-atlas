@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
 
-**AI 编码工作流控制层：先审计划再动代码**
+**给 AI 编码代理加计划审批与验证门的工作流工具**
 
-面向开发者的编码 agent 工作流工具：读取仓库后由 Planner agent 生成计划，用户在浏览器 UI 中批注、修改并批准后才允许改代码；请求按六类意图分流，只有高风险工作才进入计划流程。执行在隔离 git worktree 中进行，完成后需通过 CI、多轮独立审查，并由 Git 确认提交落在记录分支才算完成。每次变更生成 Work Record 与项目记忆，工件以纯 markdown 存于仓库。核心免费本地运行，提供 CLI+TUI、ACP 服务器与 Claude Code/Codex 插件适配。
+RunWield 是一个面向工程团队的 AI 编码工作流工具（CLI/TUI/本地 Workspace/ACP 服务器，MIT 开源）：在代理改代码前先生成计划供人工审批，由专职角色代理（Planner/Engineer/Reviewer）执行，用真实 CI 与多轮语义评审验证 diff 是否符合计划，经 Git 确认落地后生成 Work Record 与 QA 清单。请求按六种意图分流，风险高的才走完整流程。核心本地运行，支持任意模型（含 LM Studio 等本地 OpenAI 兼容服务）。可作为 Claude Code 插件或独立运行。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 计划先行：Planner 生成计划，浏览器内批注/批准后才执行
-- 六类意图分流，流程开销随风险伸缩
-- 完成证明：CI 验证、独立审查轮次、Git 确认合并
-- Work Record 与项目记忆以纯 markdown 存于仓库
+- 计划审批前置：实现前先在浏览器 UI 中评审、修订并批准 Plan
+- 完成证明机制：CI 机械验证 + 多轮收敛式 diff 对计划评审 + Git 落地确认
+- 六类意图分流，按风险调整流程开销
+- Work Record、PRD、ADR 以纯 markdown 存于仓库，可 grep/diff/版本化
 
 ## 适用场景
 
-- 让 AI agent 改代码前先审查并批准其计划
-- 对高风险变更要求通过 CI 与独立审查后才能落地
-- 让团队的项目决策沉淀为可检索的工作记录
+- 让 AI 代理改代码前先确认实施方案，避免事后重读 40 文件 diff
+- 团队希望留存每次变更的决策与验证记录供后续规划复用
+- 在 Claude Code/Codex 中以插件形式引入计划与验证门
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: they were building. RunWield fixes that. It's a senior tech lead in a box: it reads your repo, writes a plan you app
-> L66: **RunWield Core** owns local workflow truth. **RunWield Connect** brings those gates into an external agent host.
-> L202: RunWield is built on Pi and ships as a single compiled binary.
+> L63: Choose a supported subscription or API provider on first run, or connect a local OpenAI-compatible server such as
+> L83: **RunWield Core** owns local workflow truth. **RunWield Connect** brings those gates into an external agent host.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `32399686afb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2a8b952ebfea` · [字段定义](../../DATASET.md)*

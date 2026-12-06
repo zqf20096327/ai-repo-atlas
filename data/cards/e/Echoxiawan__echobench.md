@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Echoxiawan/echobench) · 个人维护 · 中文 README
 
-**给移动 QA/开发的本机优先测试台：录制、回放、多端同步与 AI 导出**
+**面向 QA 与开发者的本机优先移动端录制回放测试工作台**
 
-本机优先的 Android/iOS 移动测试工作台：在本地浏览器操作设备镜像，通过 Appium 控件树识别元素，把点击、输入、滑动等动作记录为可编辑、可回放的 YAML DSL；支持实时定位器校验、一台操作多台同步执行、断言、附加已有 Appium 会话，以及 WebdriverIO/Python/Java 三种脚本导出。AI 为可选能力：配置 OpenAI 兼容接口后按步骤导出用例 CSV。可源码运行或打包为 Electron 桌面版，数据、日志与 AI 配置均留在本机，无账号与云依赖；iOS 自动化仅限 macOS。
+本机优先的 Android/iOS 移动测试工作台：在浏览器中操作设备镜像，通过 Appium UI 树识别目标，将点击、输入、滑动等操作录制为可编辑、可回放的 YAML DSL。提供多设备同步（一端操作多端执行）、定位器候选实时校验、断言编辑、批量 YAML 回放与 webhook 报告，并可导出 WebdriverIO/Python/Java 脚本。AI 功能为可选的测试用例 CSV 导出，需自行配置 OpenAI 兼容端点。从源码运行或打包为 Electron 桌面应用，数据保留在本地。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 录制操作为可编辑、可回放的 YAML DSL，并可导出 WebdriverIO/Python/Java 脚本
-- 多策略候选定位器生成与实时唯一性校验，主定位失效按安全候选降级
-- 一台设备操作广播到多台 Android/iOS 设备同步执行
-- scrcpy-server 经 ADB reverse 推 H.264，浏览器 WebCodecs 直接解码画面
+- 操作录制为可回放的 YAML DSL，支持定位器优先与相对坐标
+- 多设备同步：操作一台，其余设备执行相同动作
+- 定位器候选生成与实时唯一性校验，失败时回退到安全候选
+- 导出可在 EchoBench 外运行的 WebdriverIO/Python/Java 脚本
 
 ## 适用场景
 
-- 在本机录制手工操作步骤并回放，替代纯手点测试
-- 同一操作流程在多台真机/模拟器上同步执行做兼容性对比
-- 把录制步骤导出为 Python/Java 脚本过渡到代码化测试
-- 配置本地模型或 OpenAI 兼容接口导出测试用例 CSV
+- 为 Appium 手工调试录制并生成可维护的测试脚本
+- 在多台 Android/iOS 设备上同步执行兼容性操作
+- 本机环境下做定位器校验与单步调试回放
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L18: EchoBench 是一个**本机优先**的移动测试工作台。人在浏览器中点击设备镜像，工具同步操作真机或模拟器，通过 Appium 控件树识别目标，并把点击、输入、滑动、返回等动作记录为可编辑、可回放的 YAML DSL。它同时支
-> L44: - **AI 自主可控** — AI 只是可选能力，支持任意 OpenAI 兼容接口，也可接本地模型。
-> L47: 适合需要本机调试、兼容性对比和从手工步骤过渡到脚本的 QA/开发；不适合大规模云真机矩阵或企业级测试管理。完整对比见 同类产品对比。
+> L18: EchoBench is a **local-first** mobile test studio. You click on a device mirror in the browser; EchoBench sends the
+> L44: - **Controllable AI** — AI is optional and works with any OpenAI-compatible endpoint, including local models.
+> L101: - **AI test-case export** — configure an OpenAI-compatible endpoint globally, enter the test-case title manually, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `949dd335fbd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `93d06bfd7d81` · [字段定义](../../DATASET.md)*

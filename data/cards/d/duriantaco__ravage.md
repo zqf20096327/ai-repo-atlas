@@ -2,15 +2,15 @@
 
 ⭐ 60 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
 
-**面向授权目标的证据优先 AI Web 安全测试 CLI**
+**对授权目标的 Web 安全测试 CLI：确定性侦察+可选模型驱动攻击**
 
-针对自有的或明确授权测试的运行中 Web 应用做评估的命令行工具：确定性侦察与验证为核心，可选接入模型驱动的攻击循环，范围、认证、流量记账与证据均保持在代码级边界内。首次扫描无需模型密钥、浏览器或 Docker；模型驱动命令需要 provider API key，付费模型需显式确认，进程类攻击默认在 Docker 中运行。远程执行 fail-closed 需显式标志。当前为 pre-1.0 研究alpha，只产出发现不修复。
+Ravage 是面向自有权或明确授权应用的命令行安全评估工具，将确定性侦察与验证和可选的模型驱动攻击循环结合，范围、认证、流量记账与证据均在代码边界内控制。首次扫描无需模型 key、浏览器或 Docker；模型驱动攻击需配置 provider API key，且所有结论需差异运行时证据，模型断言不作为确认发现。提供 report.json/Markdown/SARIF 输出、认证身份测试、流量检查回放与 XBEN/TestFire 演示。当前为 pre-1.0 研究alpha，建议用一次性环境。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 确定性侦察/表面扫描无需模型密钥即可运行
-- 模型驱动攻击采用证据门控，未验证的模型断言不作为确认发现
-- 托管认证：表单登录、bearer token、角色感知映射与授权矩阵
-- 源码引导验证：本地映射 Flask/FastAPI 路由到 sink 流，边界受限
+- 确定性侦察与探测无需模型 key（ravage scan）
+- 模型驱动攻击带范围锁定、请求预算与证据门槛
+- 支持表单登录、bearer token 及多身份授权矩阵测试
+- 输出 report.json/Markdown/SARIF，含 CWE 标签与证据完整性
 
 ## 适用场景
 
-- 对自己开发或获授权的 Web 应用做安全评估
-- 用受控身份测试登录后的多角色权限差异
-- 用 XBEN 基准做本地化的模型攻击能力评测
+- 对自有开发/测试环境做授权安全评估
+- 带认证身份的角色越权路由映射与验证
+- 本地 XBEN 基准上评测模型驱动的攻击能力
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Ravage is an evidence-first CLI for assessing a running web application that
 > L7: reconnaissance and validation with an optional model-driven attack loop, while
-> L82: Add a supported provider key, such as <code>OPENAI_API_KEY</code>, to
+> L35: The normal first scan needs no model key, browser, Docker daemon, or external
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0b393eefc545` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c6a69d04978e` · [字段定义](../../DATASET.md)*

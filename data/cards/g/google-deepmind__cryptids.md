@@ -2,9 +2,9 @@
 
 ⭐ 77 · Lean · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
 
-**给数学研究者的 Lean 4 形式化库：将著名猜想归约到小图灵机停机问题**
+**将数论与可计算性猜想形式化为 Lean 4 图灵机停机等价证明的库**
 
-包含两个 Lean 4 形式化库：Cryptids 库为 Goldbach、黎曼假设、ZF 一致性、Erdős 三元猜想、Brocard 问题、Tao 弱 Collatz、Legendre、Kurepa、Oppermann 等猜想提供认证的状态归约与端到端停机等价证明；BusyBeaver 库为 BB(6) 与 BB(3,3) holdout 机器提供内核验证的行为证明。所有证明由内核检查且无 sorry，CI 按零公理/构造性/经典三个公理层级审计。通过 lake 构建，配 leanprover/comparator 审计与独立 Python 验证脚本。
+包含两个 Lean 4 形式化库：Cryptids/ 为 Goldbach、黎曼假设、ZF 一致性、弱 Collatz、Legendre、Kurepa、Oppermann 等猜想提供小图灵机的认证状态归约与端到端停机等价证明（Halts M ↔ 命题）；BusyBeaver/ 提供 BB(6) 与 BB(3,3) holdout 机器的内核验证行为证明，部分加速来自其论文所述自主 agentic 流程。全部证明经 Lean 内核检查且 CI 中按三种公理层级审计，无 sorry；使用 lake 构建，需先拉取 Mathlib 预编译缓存。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 两个 Lean 4 库：猜想检查图灵机（Cryptids/）与 Busy Beaver holdout 证明（BusyBeaver/）
-- 全部证明由内核检查、无 sorry，CI 按 0 公理/构造性/经典三级审计
-- 包含多个新构造机器（brocard_27、legendre_21、kurepa_19、oppermann_22 等）与状态归约链
-- artifacts/ 提供规范转移表与归约文档，verify.py 提供独立验证脚本
+- 两个 Lean 4 库：猜想归约与 Busy Beaver holdout 行为证明
+- 证明无 sorry，CI 按零公理/构造/经典三档公理层级审计
+- 附带 verify.py 独立 Python 验证脚本与机器转移表 artifacts
 
 ## 适用场景
 
-- 在 Lean 4 中检查与复验知名数学猜想的停机归约
-- 研究 Busy Beaver holdout 机器的行为证明与 Collatz 类加速
-- 为可计算性理论教学或研究获取带出处的机器转移表
+- 复核各猜想对应图灵机的停机等价形式化证明
+- 研究 Busy Beaver holdout 机器的加速与归约
+- 基于现有机器表扩展新的状态归约证明
 
 ## 场景标签
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1c99b72f6c76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `93915b039f7f` · [字段定义](../../DATASET.md)*

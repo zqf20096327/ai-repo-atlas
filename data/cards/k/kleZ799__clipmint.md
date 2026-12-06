@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kleZ799/clipmint) · [官网](https://clipmint.dev) · 个人维护
 
-**本地运行的 AI 长视频切条工具，生成带字幕的短视频**
+**在本地把长视频生成带字幕 Shorts/Reels/TikTok 剪辑的桌面工具**
 
-开源桌面应用，把播客、访谈、vlog、教程和游戏直播 VOD 切成 9:16 的 Shorts/Reels/TikTok：本地 faster-whisper 转录，按视频类型（直播/vlog/播客/教程/体育）用不同规则挑选片段，逐词烧录字幕、剪掉冷场、生成标题与标签，可直接或定时上传 YouTube。视频不出本机，仅转录文本发给排名用 AI；提供 Gemini→Groq→OpenRouter→Ollama→OpenAI→Claude 的降级链。自带打包版，无需安装 Python 或 ffmpeg。Mac/Linux 构建为未实测的 beta。
+开源桌面应用，将播客、访谈、vlog、教程、游戏直播 VOD 自动切成 9:16 短视频：本地 faster-whisper 转写、按视频类型选取高光片段、生成逐词字幕、裁剪摄像头画中画、撰写标题与标签，并可上传或定时发布到 YouTube。排名阶段调用云端 LLM（含多提供商回退链）或本地 Ollama 模型，仅转写文本上传。提供 Windows（经测试）、macOS 与 Linux（均为 beta）安装包，无需安装 Python 或 ffmpeg。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 faster-whisper 转录，视频不上传，仅转录文本发给排名 AI
-- 按视频类型（直播/vlog/播客/教程/体育）分别排名并解释每条片段的得分理由
-- 多 AI 供应商降级链：Gemini→Groq→OpenRouter→Ollama→OpenAI→Claude
-- 摄像头叠加游戏画面、人脸跟随裁剪、定时批量上传 YouTube
+- 本地 faster-whisper 转写，仅转写文本发送给排名用 AI
+- 多提供商回退链：Gemini → Groq → OpenRouter → Ollama → OpenAI → Claude
+- 自动识别视频类型（直播/vlog/播客/教程/体育）并按对应规则选片段
+- 支持摄像头叠放、面部跟随裁剪与四种逐词字幕样式
 
 ## 适用场景
 
-- 把游戏直播 VOD 当天切成带字幕的 Shorts
-- 把播客/访谈自动切成多平台短视频并定时发布
-- 全本地化处理（Ollama），转录与画面不出本机
+- 把游戏直播 VOD 当天剪成带本人反应的 Shorts
+- 为播客自动生成高光片段并排期发布到 YouTube 频道
+- 在本地离线处理视频、不把素材上传云端
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` `语音识别` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: A free, open-source AI clip generator for podcasts, interviews, vlogs,
-> L163: Transcribes the audio locally with faster-whisper, then ranks every moment for
-> L122: **Gemini → Groq → OpenRouter → Ollama → OpenAI → Claude**, free before paid, switching on a spent quota *or* on
+> L9: A free, open-source AI clip generator for podcasts, interviews, vlogs,
+> L16: uploaded unless you press Upload — transcription runs on your PC, and only the
+> L151: **Gemini → Groq → OpenRouter → Ollama → OpenAI → Claude**, free before paid, switching on a spent quota *or* on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `32fa145a2b08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `398cd789b77b` · [字段定义](../../DATASET.md)*

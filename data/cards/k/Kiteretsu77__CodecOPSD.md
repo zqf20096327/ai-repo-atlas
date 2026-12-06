@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
 
-**视频/图像生成的条件 token 剪枝与自蒸馏加速方法及代码**
+**视频生成模型的条件 token 剪枝与自蒸馏加速库**
 
-CodecOPSD 针对 MiniMax-H3 Ref2VA 与 MiniMax-H3-Image 等序列式生成器，用视频编解码器在 DiT 前剪除冗余条件 token，并通过 on-policy 自蒸馏训练小 LoRA；宣称平均剪掉 70% 条件 token、去噪最高 8.4 倍加速。提供推理与训练代码、Gradio demo、ComfyUI 两个自定义节点及消费级 GPU（12–32 GB）优化路径。完整模型运行要求 NVIDIA 80 GB 以上 GPU，消费级路径针对 RTX 3090/4090/5090。
+CodecOPSD 针对序列式生成器（MiniMax-H3 Ref2VA、MiniMax-H3-Image 等）用视频编解码器剪除冗余条件 token，再通过在线策略自蒸馏训练小型 LoRA；README 给出在 MiniMax-H3 Ref2VA 上平均剪除 70% 条件 token、 denoising 提速的数字，并提供推理脚本、Gradio demo、ComfyUI 节点示例与面向 12-32 GB 消费级 GPU 的 INT8/FP8 优化路径。需 Linux x86_64、Python 3.12、NVIDIA GPU（完整版 80 GB+），权重约 212 GB。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ CodecOPSD 针对 MiniMax-H3 Ref2VA 与 MiniMax-H3-Image 等序列式生成器，
 
 ## 能力要点
 
-- 用视频 codec 剪除条件 token + on-policy 自蒸馏训练 LoRA
-- 提供 Gradio demo、CLI 推理脚本与 ComfyUI 两节点示例工作流
-- 面向消费级 GPU（12–32 GB）的 INT8/FP8 与显存计划优化
-- 支持 H3-Ref2VA 视频与 H3-Image 参考图生成两条管线
+- 用视频 codec 剪枝条件 token，配合 on-policy 自蒸馏 LoRA
+- 支持消费级 GPU（12-32 GB）运行 480p 视频，含 INT8/FP8 内核与 CPU offload
+- 提供 ComfyUI 集成示例（仅需替换两个节点）
+- 提供 CLI 推理（可自定义分辨率、帧数、采样器、剪枝阈值）与 Gradio demo
 
 ## 适用场景
 
-- 在参考图/参考视频条件下生成视频或图像并降低去噪耗时
-- 在 12–32 GB 显存的 RTX 显卡上跑 480p 参考到视频生成
-- 在 ComfyUI 中以示例工作流运行带 codec 剪枝的 H3 Ref2VA
-- 复现或扩展 LoRA 自蒸馏训练（训练代码待发布）
+- 用多张参考图/参考视频生成视频时减少推理耗时
+- 在消费级显卡上跑 MiniMax-H3 Ref2VA 视频/图像生成
+- 在 ComfyUI 工作流中接入剪枝加速的参考生成节点
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ CodecOPSD 针对 MiniMax-H3 Ref2VA 与 MiniMax-H3-Image 等序列式生成器，
 
 ## 证据(README 行号)
 
+> L3:  On-Policy Codec Distillation for Efficient All-in-One Video Generation
 > L13: We propose **CodecOPSD** to prune the redundant condition tokens with a video codec, and we train a small LoRA on t
-> L118: **Video:** MiniMax-H3 $\color{#4493F8}{\textsf{Ref2VA}}$ (reference-to-video generation) with
-> L171: ## ComfyUI ComfyUI logo
+> L97: Linux x86_64, Python 3.12, and an NVIDIA GPU with 80 GB or more (141 GB or more keeps every model on the GPU). On a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cb96055ac2ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9a1a68e78612` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AmineDjeghri/generative-ai-project-template) · [官网](http://aminedjeghri.com/generative-ai-project-template/) · 个人维护
 
-**生成式 AI 项目的启动模板：前后端与本地/云端 LLM 接入脚手架**
+**生成式 AI 项目脚手架：FastAPI+NiceGUI 聊天模板**
 
-以模板仓库形式提供的生成式 AI 项目脚手架：FastAPI 后端与 NiceGUI 前端构成聊天应用，模型调用经 LiteLLM 路由到云厂商或本地 Ollama（CPU/GPU），并集成 uv 工作区工具、测试、Docker Compose、GitHub Actions 发布与 MkDocs 文档。通过 Make 命令完成安装、运行、本地 Ollama 准备、容器化部署与文档预览；模型提供方经 .env 中的 INFERENCE_*/EMBEDDINGS_* 配置。限制：仅面向新项目初始化，需自备 Git/uv/Make 环境。
+以模板仓库形式提供的生成式 AI 项目脚手架：内置 FastAPI 后端与 NiceGUI 前端的聊天应用，模型调用经 LiteLLM 路由到本地 Ollama 或云端 provider，通过 .env 配置 INFERENCE_*/EMBEDDINGS_* 切换。工程侧包含 uv workspace、just 任务脚本、Ruff、pre-commit 钩子、测试、Docker Compose、GitHub Actions 发布与 MkDocs 文档。使用前需安装 just、uv 等工具链。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- FastAPI + NiceGUI 聊天应用模板，经 LiteLLM 接入云/本地模型
-- make install-ollama / run-with-ollama 一键准备本地 Ollama
-- Docker Compose 提供 CPU 与 CUDA GPU 两种栈（Compose 2.24+）
-- uv 工作区、pre-commit 钩子、测试与 GitHub 发布流程内置
+- LiteLLM 统一接入本地 Ollama 与云端模型
+- Docker Compose 提供 CPU 与 CUDA GPU 两种运行栈
+- uv workspace + just 任务脚本 + pre-commit 钩子的工程化模板
+- MkDocs 文档站与 GitHub Actions 发布流程内置
 
 ## 适用场景
 
-- 初始化一个带聊天前后端的生成式 AI 新项目
-- 本地用 Ollama 跑模型、需要容器化与可观测性基建
-- 团队需要统一的项目结构、测试与发布规范
+- 从模板快速初始化一个聊天类生成式 AI 项目
+- 本地 Ollama 与云端模型间切换开发环境
+- 需要带测试、发布与文档流程的项目起点
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发模板
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: A FastAPI backend and NiceGUI frontend for chat, with local Ollama
 > L19: or cloud models through LiteLLM. Includes uv workspace tooling, tests,
-> L43: For local Ollama, install it with `make install-ollama`, then use `make run-with-ollama`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f6129be1b7d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `af83c37a46b7` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # rulith-dev/rulith-inference
 
-⭐ 61 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rulith-dev/rulith-inference) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rulith-dev/rulith-inference) · 个人维护 · 中文 README
 
-**在单台 AMD Strix Halo 机器上本地运行 125B MoE 模型的桌面推理服务**
+**在单台 AMD Strix Halo Windows 机器上本地运行 125B MoE 模型的桌面应用**
 
-面向 Ryzen AI Max+ 395 (Radeon 8060S/gfx1151) 的 Windows 桌面应用与本地服务器，提供 Qwen3.8-Flash-Next（125B MoE）的下载、加载与对话服务；底层为改动 181 个文件的 llama.cpp 补丁版，含专家内核、MTP 投机解码、多会话槽位与显存溢出放系统内存的机制。服务器暴露 OpenAI/Anthropic 兼容 API 供 Codex、Claude Code 等客户端接入。仅支持 Windows 11 与 gfx1151 GPU；安装包内置运行时，源码构建需 ROCm SDK。
+由打补丁的 llama.cpp（针对 gfx1151 与目标模型改动 181 个文件）、管理器与桌面应用组成的本地推理方案：应用自带运行时，从 Hugging Face 下载模型并校验 SHA-256，在本地 8080 端口提供 OpenAI Chat Completions/Responses 与 Anthropic Messages 兼容 API，支持流式、工具调用、MTP 投机解码、八会话并发槽位与图像输入；另含 Rulith Brain 长期记忆页（独立许可、30 天试用）。限制为仅 Windows 11 与 Radeon 8060S。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 针对 gfx1151 改动 181 个文件的 llama.cpp 补丁引擎，附逐项测量记录
-- MTP 投机解码与多会话槽位（8 路）共享长系统提示的显存缓存
-- 提供 OpenAI Chat/Responses 与 Anthropic Messages 兼容 API（含流式与工具调用）
-- 安装包内置运行时，无需 Python/ROCm/构建工具，支持签名校验的自更新
+- 本地服务器暴露 OpenAI/Anthropic 兼容 API（127.0.0.1:8080/v1），含流式与工具调用
+- 针对 gfx1151 的专家内核、EXL3 权重流式与 MTP 投机解码
+- 八会话槽位复用与 prompt 缓存（GPU 复制、磁盘持久化）
+- 模型文件 SHA-256 校验，可复用已有 LM Studio 文件夹
 
 ## 适用场景
 
-- 在 Strix Halo 机器上离线运行 125B MoE 模型对话
-- 为 Codex/Claude Code 等编码 agent 提供本地 API 后端
-- 多会话 agent 工具共用一条长系统提示并行推理
+- 在 Ryzen AI Max+ 395 上离线运行 Qwen4-35B-A3B 等大模型
+- 把本地模型接入 Codex、Claude Code 等编码 agent
+- 本地多会话 agent 场景下共享长 system prompt
+- 本地文档问答（配合 Rulith Brain 长期记忆）
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`Agent 记忆` `编码 Agent` `文档问答` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Rulith Inference is a desktop app and a local server for **Qwen3.8-Flash-Next** (125B parameters, 6B active per toke
+> L5: Rulith Inference is a desktop app and a local server for **Qwen4-35B-A3B** and **Qwen3.8-Flash-Next** (125B paramete
+> L7: app downloads the model itself and serves it to its own chat window and to any OpenAI- or Anthropic-compatible
 > L8: client, coding agents included. Underneath is llama.cpp with 181 files changed for this GPU and this model.
-> L83: While a model is loaded the server answers at `http://127.0.0.1:8080/v1`: OpenAI's Chat Completions and Responses
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8a9f7b552400` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `09930dfe4795` · [字段定义](../../DATASET.md)*

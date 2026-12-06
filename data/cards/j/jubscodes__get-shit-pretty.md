@@ -2,9 +2,9 @@
 
 ⭐ 60 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jubscodes/get-shit-pretty) · [官网](https://gsp.jubs.studio/) · 个人维护
 
-**面向 AI 编码工具的设计工程技能系统：从品牌到代码**
+**为 AI 编程工具注入设计工程流程的 CLI 技能包**
 
-以 npm 包分发的命令行技能与 agent 体系，运行于 AI 编码工具（Claude Code 类）中。提供双菱形流程：品牌侧含品牌简报、市场研究、策略、视觉识别与设计系统；项目侧含简报、研究、界面设计、Nielsen 启发式+WCAG 2.2 AA 评审、七阶段并行构建与 QA。含 35 个样式预设（生成 W3C 格式设计 token）、7 个独立设计技能、11 个专业 agent；产物写入 .design/ 目录并以 STATE.md 跟踪状态。跨 Mac/Windows/Linux。
+以 npm 分发、在终端运行的技能包，安装后向 Claude Code 等 AI 编程工具提供双钻设计流程：品牌钻（简报→调研→策略→视觉识别→设计系统）与项目钻（范围→调研→设计→评审→构建→QA），产出 W3C 格式 design tokens、STYLE.md 等工件存于 .design/ 目录。内置 35 个风格预设与 7 个可独立运行的专家技能（色彩、字体、图标、可访问性等），通过 11 个专业 agent 并行执行构建。状态记录在 STATE.md 并支持会话恢复。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双菱形流程：品牌定义到项目构建的完整管线
-- 35 个内置样式预设，模糊匹配生成 W3C 设计 token
-- 11 个设计学科 agent，并行波浪构建（Opus/Sonnet 轮询分配）
-- WCAG 2.2 AA 无障碍审计与 Nielsen 启发式评审
+- 35 个内置风格预设，支持模糊匹配生成 design tokens
+- 7 个可独立运行的专家设计技能（OKLCH 色彩、字体、可访问性等）
+- 11 个专业 agent 并行执行，round-robin 模型分配分摊速率限制
+- 工件统一写入 .design/ 目录，STATE.md 自动恢复会话
 
 ## 适用场景
 
-- 在 AI 编码工具里补足设计流程：品牌、设计系统、无障碍评审
-- 快速为项目生成设计 token 与样式基础
-- 对已实现的界面做设计与无障碍 QA 审计
+- 用 AI 编程工具构建应用时补齐品牌与设计系统流程
+- 设计师将设计决策输出为 tokens 与组件规范而非 Figma 文件
+- 对已构建界面做 Nielsen 启发式与 WCAG 2.2 AA 审计
+- 已有品牌时做品牌审计并演进设计系统
 
 ## 场景标签
 
- · 领域:设计工程/AI 编码工具
+`提示工程` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **Design engineering system for AI coding tools.**
-> L32: GSP brings design fundamentals into the tools developers already use. Research. Brand. Design systems. UI patterns.
+> L101: These are the knowledge owners in GSP's two-layer architecture. Pipeline skills invoke them during orchestration, 
+> L282: Pipeline skills own workflow — state management, phase gates, agent spawning. Expertise skills own domain knowledg
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `04b7b52fe5e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `361b5a0850a5` · [字段定义](../../DATASET.md)*

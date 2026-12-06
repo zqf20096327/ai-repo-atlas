@@ -2,15 +2,15 @@
 
 ⭐ 63 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sugurutakahashi-1234/ai-chat-md-export) · [官网](https://www.npmjs.com/package/ai-chat-md-export) · 个人维护
 
-**将 ChatGPT/Claude 聊天记录转为 Markdown 的离线 CLI 工具**
+**将 ChatGPT/Claude 聊天记录导出为可读 Markdown 的离线 CLI 工具**
 
-本地运行的隐私优先 CLI 工具，读取 ChatGPT 与 Claude 导出的 conversations.json，转换为带时间戳、角色标记的 Markdown（或 JSON）文件。支持按日期范围过滤、关键词搜索、合并或拆分文件、文件名编码选择、dry-run 预览，跨 Windows/macOS/Linux 分发。提供 Homebrew、npm（需 Node.js 26+）与预编译二进制三种安装途径，转换过程完全离线、无数据外传。
+本地运行的命令行工具，读取 ChatGPT 或 Claude 官方导出的 conversations.json，转换为带时间戳、角色标记和格式保留的 Markdown（或 JSON）文件，按日期与清洗后的标题命名。支持日期范围过滤、关键词搜索、单文件合并、dry-run 预览。全程离线处理，无数据传输；npm 分发要求 Node.js 26+，另提供 Homebrew 与预编译二进制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 离线本地处理 ChatGPT 与 Claude 的 conversations.json 导出
-- 按日期范围过滤与关键词搜索
-- 输出 Markdown/JSON，支持单文件合并与文件名编码选项
-- Homebrew、npm、预编译二进制多渠道安装
+- 读取 ChatGPT/Claude 官方导出的 conversations.json 并转为格式化 Markdown
+- 日期范围过滤与大小写不敏感的关键词搜索
+- 全本地处理，无数据外传
+- 支持 dry-run 预览与多会话合并输出
 
 ## 适用场景
 
-- 备份并永久保存自己的 AI 对话记录
-- 把聊天记录导入笔记应用或用脚本/文本工具处理
-- 在大体量历史中按日期或关键词筛选特定对话
+- 把 AI 聊天记录永久存档为本地纯文本文件
+- 用 grep/文本工具搜索和分析自己的对话历史
+- 导入笔记应用或纳入版本控制管理对话记录
 
 ## 场景标签
 
- · 领域:开发工具/数据转换
+ · 领域:个人数据管理/工具
 
 ## 证据(README 行号)
 
 > L14: Command-line tool for converting ChatGPT and Claude chat history to readable Markdown files
 > L24: `ai-chat-md-export` is a **privacy-first** CLI tool that converts ChatGPT and Claude conversations into organized, 
-> L42: - 💻 **Cross-Platform** - Available for Windows, macOS, and Linux
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `da0642d187ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d9ec360f7b74` · [字段定义](../../DATASET.md)*

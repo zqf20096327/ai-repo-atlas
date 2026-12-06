@@ -2,9 +2,9 @@
 
 ⭐ 133 · Swift · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/SyntheticAutonomicMind/SAM) · 个人维护
 
-**面向非开发者的本地优先 macOS AI 助手**
+**给非开发者的本地优先 macOS AI 助手：文档问答/研究/图像/语音**
 
-SAM 是一款原生 macOS 桌面应用，面向非开发者用户提供文档问答、在线购物调研、写作辅助、图像生成、语音控制与文件管理等功能。通过「Hey SAM」唤醒词免手操作，支持上传 PDF/Word/Excel 提问，接入 MLX 或 llama.cpp 运行本地模型使数据留在本机，也可切换到多家云服务商。对话历史本地存储、API key 存于 macOS Keychain、无遥测。通过 Homebrew cask 或 GitHub Releases 安装，需 macOS 14+。
+原生 macOS 桌面应用，面向非技术用户，提供文档问答（PDF/Word/Excel）、联网购物与旅游研究、经 ALICE 的文生图、语音唤醒与语音识别、个性化人格、本地历史语义搜索与文件管理。模型接入采取本地与云端双路径：MLX 或 llama.cpp 本地推理保证数据不出机，也可切换 OpenAI/Gemini/DeepSeek 等云服务商，会话中可随时切换。Homebrew 安装，需 macOS 14+。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ SAM 是一款原生 macOS 桌面应用，面向非开发者用户提供文档问
 
 ## 能力要点
 
-- 本地模型（MLX/llama.cpp）运行，数据不出本机，零遥测
-- 「Hey SAM」唤醒词语音控制，含语音识别与 TTS，可离线工作
-- 十余家 AI 服务商可中途切换，含本地与 OpenAI 兼容自定义接入
-- 内置数学计算用 Python 求值而非模型近似
+- 本地 MLX / llama.cpp 推理，数据保留在 Mac 上，零遥测
+- 同一会话中切换云/本地多个 OpenAI 兼容服务商
+- "Hey SAM" 语音唤醒与离线语音识别/合成
+- 文档问答、LoRA 适配器与自定义模型训练
 
 ## 适用场景
 
-- 上传 PDF/Word/Excel 并就内容提问
-- 在一次对话中跨 Amazon/Walmart/eBay 调研购物
-- 用本地模型离线使用语音助手功能
-- 生成图像并应用 LoRA 风格适配器
+- 上传 PDF 或表格文件后用自然语言提问
+- 在一个对话里跨 Amazon/Walmart/eBay 做购物调研
+- 在离线环境下用语音与本地模型完成写作辅助
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `文档问答` `图像生成` · 领域:对话与助手
+`AI 助手` `文档问答` `图像生成` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L3: **A native macOS AI assistant that remembers, gets work done, and keeps your data on your Mac.**
 > L15: SAM is a native macOS app for people who aren't developers. Say "Hey SAM" to go hands-free. Upload a PDF and ask qu
 > L17: **Your data stays on your Mac.** Run local models with MLX or llama.cpp and nothing leaves your machine. Switch to 
-> L70:  Choose from local models (MLX, llama.cpp) or cloud providers (OpenAI, GitHub Copilot, Google Gemini, DeepSeek, Min
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cdd286d1c974` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c60fe3efaf27` · [字段定义](../../DATASET.md)*

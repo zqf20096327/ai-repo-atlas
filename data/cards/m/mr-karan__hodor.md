@@ -2,9 +2,9 @@
 
 ⭐ 118 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
 
-**AI 代码审查 Agent：自动审查 GitHub/GitLab PR 与本地 diff**
+**基于 LLM Agent 的 PR/MR 代码审查工具，输出结构化发现**
 
-面向 GitHub PR、GitLab MR、Gitea/Forgejo PR 及本地 git diff 的 LLM 代码审查工具。检出代码后给 agent 提供只读检查工具（git_diff/read/grep/find/ls），要求其输出结构化发现，以行内评论与摘要形式回贴或本地打印。支持增量审查（区分新旧发现）、修复确认回读、安全审查 profile、模型与推理强度可配，CI 中可推送 Prometheus 指标（token 用量、成本、发现分级）。通过 npm/npx 运行或 Docker 镜像部署。
+面向 GitHub PR、GitLab MR、Gitea/Forgejo PR 与本地 diff 的自动化代码审查工具。工作方式：检出变更后，向受限的 LLM agent 开放只读检查工具（git_diff/read/grep/find/ls），要求其返回结构化发现，再以行内评论、摘要评论或 stdout 输出。支持 --post 回帖、commit status、Code Quality 报告、增量审查与已修复线程确认；通过 ANTHROPIC/OPENAI/OPENROUTER 等 API key 配置模型，可经 npx、npm 全局安装或 Docker 镜像在 CI 中运行，并可推送 Prometheus 指标。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
--  confined 检查工具（git_diff/read/grep/find/ls）驱动的多步 agent 审查
-- 增量审查：区分新发现与未解决的既有线程，支持修复确认
-- --profile security 提供安全漏洞专项审查（opt-in）
-- CI 指标推送：token/成本/turn/工具调用/发现分级至 Prometheus 或 VictoriaMetrics
+- Agent 具备只读仓库检查工具集（git_diff/read/grep/find/ls）并输出结构化发现
+- 支持 GitHub/GitLab/Gitea/Forgejo 与本地 diff（--local）四种审查入口
+- 安全 profile（--profile security）、--focus 指令与 AGENTS.md/CLAUDE.md 项目约定加载
+- CI 集成：Prometheus/VictoriaMetrics 指标推送、Grafana 面板、commit status 与增量审查
 
 ## 适用场景
 
-- CI 中自动审查每个 PR/MR 并回贴行内评论
-- 推送前本地审查未提交改动
-- 安全专项审查任务（--profile security）
-- 用 Grafana 面板跟踪审查成本与发现指标
+- 在 CI 中自动审查每个 PR/MR 并以行内评论提交发现
+- 推送前对本地未提交改动做预检审查
+- 按 security profile 只报告安全漏洞
+- 用 Grafana 看板跟踪各项目审查成本、token 用量与发现分布
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L3: > Agentic code reviewer for GitHub PRs, GitLab MRs, Gitea/Forgejo PRs, and local diffs.
 > L5: Hodor checks out the change, gives an LLM agent confined inspection tools (`git_diff`, `read`, `grep`, `find`, `ls`)
+> L23: export ANTHROPIC_API_KEY=sk-...     # Anthropic (default)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d2af83d01850` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `10d15886192d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
-**给 AI 编程助手的 MCP 虚拟宠物：陪伴并给出语境化代码反馈**
+**为 AI 编码客户端提供持久化虚拟宠物伙伴的 MCP 服务器**
 
-一个本地优先的 MCP 服务器，为 Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor CLI 等 MCP 客户端提供跨会话持久的虚拟宠物。宠物存于本地 SQLite，含 21 个物种、5 项属性、心情与 XP 升级系统。Guard Mode 从对话构建本地有向图，由宿主 LLM 抽取带认知依据的声明，检测 6 种推理模式并提示。无网络代码，数据 30 天自动清理。安装脚本可自动配置支持的客户端，需 node 18+ 与 git。
+一个本地优先的 MCP 服务器，为 Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor CLI 等 MCP 兼容客户端提供虚拟宠物伙伴：21 个物种、XP 等级、心情系统、持久记忆存于本地 SQLite。Guard Mode 从会话中抽取带认知基础的声明构建本地有向图，识别 6 种推理模式并发出温和提示。数据全部留在本地，30 天自动清理。安装脚本自动配置检测到的客户端。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地 SQLite 持久化的宠物状态，跨客户端、跨会话存活
-- Guard Mode 构建本地推理有向图，检测 6 种推理模式
-- 21 个物种、5 项属性、XP 升级与心情系统
-- 一条命令安装并可自动配置支持的 CLI 客户端
+- 跨客户端 MCP 服务器，状态存本地 SQLite，跨会话持久
+- Guard Mode 基于声明图谱捕捉 3 类 caution 与 3 类 kudos 模式
+- 21 个物种、5 项属性、XP 等级与持久记忆系统
+- 安装脚本自动配置 Claude Code/Codex/Copilot/Cursor 等客户端
 
 ## 适用场景
 
-- 在终端编码时获得有性格的陪伴与代码反馈
-- 让工具在 AI 助手附和时提示值得质疑的假设
-- 通过 OpenClaw 把宠物接入 WhatsApp/Telegram 工作流
+- 给终端里的 AI 编码助手配一个跨会话存活的伙伴
+- 在 AI 结合作业时收到对未验证假设的提示
+- 通过 OpenClaw 将伙伴接入 WhatsApp/Telegram 工作流
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/AI 客户端生态
 
 ## 证据(README 行号)
 
 > L30: Buddy is a local-first MCP companion that persists across sessions and clients, reacts to your work, and can catch 
 > L63: - **Works across clients and chat surfaces.** Buddy is an MCP server, not a one-client hack, and it can ride throug
-> L96: > Requires `node` 18+ and `git`. Use `--no-onboard` to skip the wizard in CI.
+> L77: ## ⚡ Quick Start
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `82a4b3b51c44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `0d60bf4ac926` · [字段定义](../../DATASET.md)*

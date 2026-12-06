@@ -2,9 +2,9 @@
 
 ⭐ 70 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/it-at-m/mucgpt) · [官网](https://ki.muenchen.de/ki-systeme/mucgpt) · 组织维护
 
-**面向公共行政的 LLM 助手 Web 平台**
+**面向公共行政部门的 LLM 网页对话与助手共享平台**
 
-由慕尼黑市政府 IT 部门 it@M 开发的 LLM 交互系统：用户通过 Web 界面与 LLM 对话，核心服务基于 LangGraph 构建 agent 架构，可调用工具并生成回复。用户可创建个性化助手（工具与系统提示词的配置）并在组织内分享。架构为微服务：React 前端经 AG-UI 协议接收事件流，FastAPI 后端、Spring Cloud Gateway 网关、PostgreSQL 数据库、Keycloak 认证（OpenID Connect SSO）。文档解析当前仅支持 Xberg 后端；Langfuse 观测为可选组件。
+由慕尼黑市政府 it@M 构建的面向公共行政的 LLM 网页界面：用户与一个可调用工具（含 MCP）的智能体系统对话，支持共享画布协作，并可创建和分享可复用的 assistants（含各自系统提示词与启用工具的智能体配置）。采用微服务架构：React 前端以 AG-UI 事件流接收 agent 运行、Java RefArch API 网关、两个 Python FastAPI 服务（核心编排与助手配置）、PostgreSQL、Redis/Valkey 与 Keycloak，通过 OpenID Connect 做角色权限管理。镜像发布至 GitHub Container Registry 并镜像到 openCode 注册表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 用户可创建并分享个人助手（工具集+系统提示词配置）
-- LangGraph agent 架构，通过 AG-UI 协议向前端流式传输工具调用与状态事件
-- 集成 Keycloak 实现 OpenID Connect 单点登录与角色权限管理
-- 镜像发布至 GitHub Container Registry 与 openCode registry
+- 可调用工具（含 MCP）的智能体对话与共享画布
+- 创建并分享可复用的 assistants 配置（系统提示词+工具）
+- 通过 OpenID Connect 提供方实现角色与权限管理
+- 微服务架构：React 前端 + Java 网关 + 两个 Python FastAPI 服务
 
 ## 适用场景
 
-- 为公共机构部署组织内部的 LLM 助手平台
-- 为不同业务场景创建并分享配置化的专属助手
-- 需要 SSO 认证与权限管控的 LLM 接入场景
+- 为政府/公共部门部署内部 LLM 对话平台
+- 为不同业务科室创建并共享专属 AI 助手
+- 需要 SSO 与角色权限管控的组织内 AI 应用
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L42: MUCGPT is a system that enables users to interact with a large language model (LLM) through a web interface. This i
-> L95: - **Core Service**: LLM agent orchestration and tool integration
-> L46: Users can create their own assistants and share them within the organization. A personal assistant is a configurati
+> L41: MUCGPT is a web interface to large language models (LLMs) for public administration, built by it@M (City of Munich)
+> L83: MUCGPT uses a modern microservices architecture: a React frontend that receives agent runs as an AG-UI event stream
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `02846bec073b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `266cc248af91` · [字段定义](../../DATASET.md)*

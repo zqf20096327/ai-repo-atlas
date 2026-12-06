@@ -2,9 +2,9 @@
 
 ⭐ 483 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/taylorsatula/mira) · [官网](https://www.miraos.org) · 个人维护
 
-**自托管个人 AI 助手：以记忆机制实现单一永久对话的持久实体**
+**自托管个人 AI 助手：单线程对话+自管理长期记忆实现持久性**
 
-从一个菜谱生成器想法扩展而来的持续型数字实体项目：全程只有一条永久对话线程，通过异步会话处理（类比 REM 睡眠的段收敛）与主动上下文窗口管理维持连续性。核心机制包括第一人称记忆生成（带绝对时间戳与跨段引用）、按使用天数衰减的记忆公式、可加密且不衰减的 domaindoc 文档、响应前检索的 Subcortical 层与响应后观察的 Peanut Gallery 层，以及基于对话反馈更新系统提示词的 Text-Based LoRA 循环。工具自注册，含邮件、家庭助理、图像生成等预置集合。仓库含浏览器与终端客户端及自托管认证路径，miraos.org 托管版另加管理服务。
+MIRA 起源于作者的食谱生成器项目，后演进为一个力求连续持久存在的数字实体应用：全生命周期仅一条对话线程，旧消息经睡眠式异步处理折叠为第一人称记忆，并按使用天数衰减或通过访问保活。记忆经语义相似度、实体图与重排序被动注入上下文；附带 Subcortical 检索准备层、Peanut Gallery 会话监督层，以及通过提示词迭代实现行为适配的 Text-Based LoRA 机制。含浏览器与终端客户端及自托管认证路径，另存在 miraos.org 托管版本。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 单一永久对话线程，旧内容折叠为第一人称记忆
-- 记忆按使用天数衰减，经访问/引用可保留
-- Text-Based LoRA：每 7 个使用日将对话反馈综合进系统提示词
-- 工具从文件系统自发现注册，支持临时启用与固定
+- 永久单线程对话与第一人称记忆折叠机制
+- 按使用天数衰减的记忆自管理系统，无需人工清理
+- Text-Based LoRA：基于对话反馈迭代更新系统提示词
+- 工具从文件系统自动发现注册，支持临时启用与固定
 
 ## 适用场景
 
-- 自托管一个具备长期记忆的个人 AI 助手
-- 让 AI 跨会话记住项目进展与用户偏好
-- 通过 tools/ 目录的模式文档扩展自定义工具
+- 搭建一个能跨会话记住我偏好与历史的个人助手
+- 让助手自动整理长期项目中的决策与待办
+- 接入 Home Assistant、邮件、天气等日常工具的对话入口
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` `聊天机器人` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Mira accomplishes the end goal of continuity and recall through a blend of asynchronous conversation processing akin
+> L22: Memories are discrete synthesized information that is passively loaded into the context window through semantic sim
 > L91: I decided to release MIRA as open source technology because I believe that what I’ve built here has the potential t
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `561dcf1a2a36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `727d5efa78d0` · [字段定义](../../DATASET.md)*

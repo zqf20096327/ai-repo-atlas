@@ -2,9 +2,9 @@
 
 ⭐ 71 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
 
-**面向学生的 Brightspace MCP 服务器：让 AI 助手读取课程、成绩与作业**
+**让学生通过 AI 助手读取 Brightspace 课程数据的 MCP 服务器**
 
-实现 D2L Brightspace 的 MCP 服务器，通过 npx 安装并运行 setup 命令完成学校地址、账号与双因素配置，密码存入系统凭据存储。注册约 30 个只读工具，覆盖课程、成绩、作业与评分标准、公告、讨论、课程内容与文件下载、Kaltura/YouTube 视频字幕、日历与人员名单等；另提供整课文件同步 CLI（增量下载、清单与锁机制、300 文件/5 GB 上限、目录保护规则）。支持 9 所学校的一键登录参数，其他 D2L 学校可手动粘贴地址。仅读取数据，不提交、编辑或删除任何内容。
+面向使用 D2L Brightspace 平台学校的 MCP 服务器，将课程、成绩、作业、公告、讨论、日历等内容以 MCP 工具暴露给支持 MCP 的 AI 应用。仅读取数据，不提交、编辑或删除。安装通过 npx 一条命令完成设置，密码存入系统凭据存储；内置十余所学校的自动登录支持，其他 D2L 学校可手动完成登录流程，并区分 macOS 通知、定时同步与按 id 追踪新文件等机制。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 注册约 30 个只读 MCP 工具，覆盖成绩、作业、公告、课程内容、视频字幕等
-- npx setup 命令自动连接 Claude Desktop/Cursor/Codex 等客户端，密码存入系统凭据存储
-- 整课文件同步 CLI：增量下载、每日定时、macOS 通知与目录安全规则
-- 内置 Purdue、SUNY、McGill 等 9 所学校的自动登录支持
+- 注册约 40 个只读 MCP 工具，覆盖成绩、作业、公告、课程文件、花名册等
+- npx 一条命令完成设置并自动写入 Claude Desktop/Cursor 等客户端的 MCP 配置
+- 支持 10 所学校的自动登录，其余 D2L 学校可手动补全登录流程
+- 提供 sync/schedule 命令行：按 id 增量下载课程文件、每日定时同步、macOS 通知
 
 ## 适用场景
 
-- 问 AI 助手本周到期作业与成绩情况
-- 让助手把整门课程的课件与 PDF 下载到本地文件夹
-- 从课堂录像字幕里查询教授讲过的内容
-- 生成每周学习计划与一周概要简报
+- 向 AI 助手询问本周截止任务与各科成绩
+- 让助手下载整套课程文件到本地文件夹
+- 总结公告与讨论帖、从录课视频获取文字稿
+- 把讲义幻灯片交给 AI 转为学习材料
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:教育/LMSP 数据接入
 
 ## 证据(README 行号)
 
 > L15: Works with Claude Desktop, Claude Code, Cursor, ChatGPT Desktop, Windsurf, and any other app that supports MCP. It 
-> L24:    npx -y brightspace-mcp-server@latest setup
-> L114: - **Courses and grades:** `get_my_courses`, `get_my_grades`, `get_upcoming_due_dates`, `get_calendar_events`
+> L113: Every tool the server registers. Each tool's arguments and response fields are in docs/reference/tools.md.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `89156a312976` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `86f4036689cd` · [字段定义](../../DATASET.md)*

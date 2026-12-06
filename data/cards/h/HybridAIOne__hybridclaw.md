@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
-**自托管企业 AI 助手运行时：沙箱执行+审批+密钥隔离**
+**自托管企业 AI 助手运行时，提供沙箱执行与审批治理**
 
-HybridClaw 是一个自托管 AI 助手运行时，通过网关服务向 Web 聊天、TUI、Discord、Slack、Teams、Telegram、邮件、语音等界面提供同一套内存、策略与审计模型。内置 79 个业务技能（CRM、营销、分析、财务等），以确定性助手与评测场景实现，并针对 Qwen 小模型基线验证。安全机制包括加密密钥存储、SecretRef 执行时解析、审批策略、沙箱边界、哈希链审计；支持端到端加密 A2A 多代理通信、Apple silicon 上的 MLX 本地推理，以及迁移自 OpenClaw/Hermes 的预览导入。
+HybridClaw 是一个可自托管运行的 AI 助手运行时，围绕一个本地网关提供 web 聊天、TUI、管理控制台、Apps 画廊和 OpenAI 兼容 API 等多种交互面。内置 79 个面向 CRM、营销、财务、办公等业务的技能包，带评测场景与审批分级。安全机制包括加密凭据存储（SecretRef 使密钥不进入模型上下文）、沙箱边界、审批策略与哈希链审计。支持本地代理与对等实例间的加密 A2A 通信，可从 OpenClaw/Hermes 迁移导入。要求 Node.js >=22，Docker 用于默认沙箱。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ HybridClaw 是一个自托管 AI 助手运行时，通过网关服务向 Web 聊
 
 ## 能力要点
 
-- 79 个内置业务技能，带评测场景、凭据边界与审批分级
-- 凭据隔离：密钥存于加密存储，模型上下文不含原始 API key
-- 本地代理、HybridAI 托管代理与可信对等实例间的加密 A2A 通信
-- Web 聊天描述即可生成 HTML 应用/仪表盘并存入 Apps 画廊
+- 79 个内置业务技能，经 Qwen/Qwen3.6-27B-FP8 基线验证
+- SecretRef 凭据隔离：密钥不进入模型上下文
+- 网关统一支持 Discord、Slack、Teams、Telegram、邮件、语音等多渠道
+- 本地代理与可信对等实例间的端到端加密 A2A 通信
 
 ## 适用场景
 
-- 自托管运行企业助手并接入 Slack/Discord/邮件等渠道
-- 让小型本地模型通过结构化助手完成 CRM、发票等业务操作
-- 多代理协同：按角色分配 coworker 并跨实例派发工作
-- 在 Apple silicon Mac 上运行本地 MLX 模型驱动助手
+- 在企业内网自托管多渠道 AI 助手并控制敏感操作审批
+- 让小参数模型通过结构化技能完成 CRM、财务等业务流程
+- 在 Mac 上通过 MLX 运行本地模型驱动的助手
+- 将多个代理组成可互相通信的协作网络
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cff566f3dbec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dcbae4373f28` · [字段定义](../../DATASET.md)*

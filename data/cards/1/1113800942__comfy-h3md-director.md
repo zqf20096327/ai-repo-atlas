@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/1113800942/comfy-h3md-director) · [官网](https://registry.comfy.org/nodes/comfyui-h3md-director) · 个人维护 · 中文 README
 
-**给 ComfyUI 用户的 MiniMax H3 长视频生成节点包**
+**ComfyUI 节点集：用 MiniMax H3 单次生成 2 分钟以上 1080p 长视频**
 
-一组 ComfyUI 自定义节点，围绕 MiniMax H3 模型组织多镜头长视频生成：用可视 Director 规划分镜，CCW（链式上下文窗口）把接续镜头在同一时间线上渲染为无接缝长片，单次运行可产出 2 分钟以上 1080p 视频。支持运动复制（depth+SAM3+Fun ControlNet）、局部重绘几秒片段、lowres_anchor 防长片色彩漂移、按显存自动分块与磁盘缓存续跑。不含模型权重，需自行获取；README 以英文撰写并附中文版链接。
+ComfyUI 自定义节点包，围绕 MiniMax H3 模型做长视频生成：在可视化 Director 中规划多镜头，接续镜头经 CCW（Chained Context Windows）在同一时间线上渲染以避免接缝与漂移；支持每镜头 LoRA、参考视频运动复用（depth + SAM3 + Fun ControlNet）、局部重绘数秒片段、磁盘缓存续跑与按 VRAM 自动切分。不包含模型权重，需 ComfyUI 0.43+（无缝长视频需 0.44+），另提供供 Claude Code/Codex/Cursor 等 agent 使用的提示词 skill。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- CCW 链式上下文窗口：接续镜头同一时间线渲染，无接缝、无漂移
-- 局部重绘：只重渲染出错秒段，其余帧保持不变
-- 运动复制：参考视频驱动运动（depth + SAM3 + Fun ControlNet）
-- 按显存自动分块、条带平铺、磁盘缓存与断点续跑
+- CCW 链式上下文窗口：接续镜头单时间线渲染，无接缝、无双重图像
+- redraw/rerun_segments 局部修复：只重渲出错片段或数秒内容，缓存复用
+- 运动复用：参考视频经 depth+SAM3+Fun ControlNet 驱动动作
+- lowres_anchor 抑制长镜头色彩漂移；按 VRAM 自动切分与磁盘缓存
 
 ## 适用场景
 
-- 在 ComfyUI 里一次生成 2 分钟以上的 1080p 长视频
-- 用照片替换实拍视频中的 1-5 个人物并保留动作与口型
-- 制作与锁定歌曲对口的音乐视频
-- 对成品视频的某几秒修改提示词后局部重绘
+- 在 ComfyUI 中生成 2 分钟以上的多镜头 1080p 视频
+- 用参考视频驱动动作、自己的照片决定角色外观
+- 对已生成的长视频做局部片段重绘修复
+- 与锁定歌曲对嘴型的音乐视频制作
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Long, multi-shot MiniMax H3 video in ComfyUI — **2+ minutes at 1080p in one run**. Plan shots in a visual Director;
-> L29: - **Long video in one run**: 2–3 minutes at 1080p (measured: a 2 min 20 s music video at 1920×1088 in 2 h 18 min on
-> L45: > git clone https://github.com/1113800942/comfy-h3md-director ComfyUI-H3MD-Director
+> L35: - **Seamless long video (0.4.0, CCW)**: tick one switch on the Director and continued shots are rendered together o
+> L60: 2. You need a ComfyUI version with MiniMax H3 support (0.43 or newer; **0.44 or newer for Seamless long video**).
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d98339eb6b9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ce6a34087dfb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 84 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/doanbactam/awesome-stable-diffusion) · 个人维护
 
-**面向图像生成用户的 Stable Diffusion 资源清单**
+**Stable Diffusion 与扩散图像模型的资源策展清单**
 
-收录 Stable Diffusion 及现代扩散图像模型相关工具的策展清单，按 UI、库、训练、控制条件、放大修复、本地边缘部署、桌面应用、视频与 3D 等类别组织条目，覆盖 ComfyUI 节点插件、LoRA 训练工具、ControlNet 扩展、Mac/浏览器推理等方向。以清单形式维护，License 为 CC0，含贡献指引。
+收录 Stable Diffusion 及现代扩散图像模型相关的工具、界面、库与资源：按 UI（ComfyUI、WebUI、Forge 等及配套节点）、库（Diffusers、LyCORIS、FLUX）、训练（LoRA/DreamBooth 脚本与工具）、ControlNet 条件控制、放大修复、本地/边缘推理、创意软件集成、视频与 3D、桌面应用等类别组织条目，每条附一句话说明。以清单形式提供，采用 CC0 许可，社区可按 Contributing 规则贡献条目。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 按用途分类组织条目：UI、库、训练、控制、放大修复、本地/边缘、视频/3D
-- 收录 ComfyUI 生态大量扩展节点（ControlNet、IPAdapter、GGUF、视频插帧等）
-- 覆盖 Mac 原生（MochiDiffusion、mflux）与浏览器 WebGPU 运行方案
-- License 为 CC0
+- 按 UI/库/训练/控制/放大/本地/集成/视频 3D/桌面应用等类别组织的资源清单
+- 覆盖图像、视频、3D 生成与模型训练工具链
+- CC0 许可并接受社区贡献
 
 ## 适用场景
 
-- 寻找适合自己需求的 Stable Diffusion 界面或本地部署方案
-- 查找 LoRA/DreamBooth 训练工具
-- 浏览扩散模型的视频、3D 生成生态
+- 为文生图工作流挑选合适的界面与节点工具
+- 查找 LoRA/DreamBooth 训练与数据集整理工具
+- 了解本地/边缘端扩散模型推理方案
 
 ## 场景标签
 
-`图像生成` `精选清单` · 领域:内容生成
+`精选清单` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: > A curated list of high-quality tools, UIs, libraries, and resources for Stable Diffusion and modern diffusion imag
-> L5: ## Contents
+> L107: CC0
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a7ac5724790f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `72eced71bad6` · [字段定义](../../DATASET.md)*

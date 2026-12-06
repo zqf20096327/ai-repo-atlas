@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Microck/discord.py-self-mcp) · [官网](https://www.npmjs.com/package/discord-selfbot-mcp) · 个人维护
 
-**让 AI 助手操作个人 Discord 账号的 MCP 服务器**
+**把个人 Discord 账号接入 AI 助手的 MCP 服务器**
 
-基于 discord.py-self 库的本地 MCP 服务器（默认 stdio 传输，可选 Streamable HTTP），在 Claude Code、OpenCode、Codex 等 AI 客户端与用户个人 Discord 账号之间充当桥接：以 selfbot 方式运行，暴露约 60 个工具，覆盖消息读写、频道与角色权限管理、DM、语音、斜杠命令、按钮/菜单/模态交互、服务器文件夹整理与 discrawl 检索等。提供 npm 包装器与 pip/uv 两种安装路径，并带交互式 setup 脚本提取 token 生成配置。README 明示自动化用户账号违反 Discord ToS，需自担风险。
+基于 discord.py-self 库构建的本地 MCP 服务器，以用户账号（selfbot）身份运行，为 Claude Code、OpenCode、Codex 等 MCP 客户端提供约 70 个工具，覆盖消息收发与搜索、DM 管理、频道与线程操作、语音频道、好友关系、角色与权限管理、邀请、服务器文件夹整理、斜杠命令与模态交互等。默认 stdio 传输，亦支持 Streamable HTTP。README 明确提示：自动化用户账号违反 Discord 服务条款，使用风险自负。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 以 selfbot 身份运行，AI 可读取 DM、回复消息、管理服务器与交互组件
-- 约 60 个工具覆盖消息、角色权限、线程、邀请、服务器文件夹与 discrawl 检索
-- 支持 stdio 与 Streamable HTTP 两种传输，默认仅监听 localhost
-- npm 包装器与 pip/uv 安装，setup 脚本自动生成 MCP 客户端配置
+- 约 70 个 MCP 工具覆盖消息、DM、频道、角色权限、邀请等账号操作
+- 支持斜杠命令、按钮、菜单与模态表单等交互类工具
+- 提供 npm wrapper、uv/pip 安装及交互式配置向导（含浏览器提取 token）
+- 默认 stdio 本地传输，可选 Streamable HTTP（默认仅监听 localhost）
 
 ## 适用场景
 
-- 让 AI 助手代为整理大型服务器列表与文件夹
-- 通过 AI 读写 DM 与频道消息、执行审核操作
-- 让 AI 调用其他机器人的斜杠命令、按钮与模态交互
+- 让 AI 助手代为读取和回复个人 DM 与服务器消息
+- 用自然语言整理服务器角色、权限与文件夹布局
+- 让 AI 代理点击按钮、提交模态、调用斜杠命令
 
 ## 场景标签
 
- · 领域:AI 工具接入/聊天平台自动化
+ · 领域:AI 生态/工具集成
 
 ## 证据(README 行号)
 
 > L16: this is a local mcp server (stdio transport). your mcp client spawns it as a process, and you provide secrets (like
 > L28: discord-py-self-mcp acts as a bridge between your ai assistant (Claude Code, OpenCode, Codex, etc) and your persona
+> L30: built on the discord.py-self library by dolfies.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6edf26ce0877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3e504e4c3e00` · [字段定义](../../DATASET.md)*

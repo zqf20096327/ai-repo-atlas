@@ -2,9 +2,9 @@
 
 ⭐ 111 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FFatTiger/hob) · 个人维护 · 中文 README
 
-**自托管个人 AI 助手：后台任务执行、多助手协作、行动前征询**
+**自托管个人助手：后台任务执行、多助手协作、行动前征询**
 
-以 Node.js 单进程运行的自托管个人助手：主助手将耗时请求交给后台作业执行，侧栏实时展示作业步骤并把结果回传对话；每个助手拥有独立的职责、规则、技能与定时任务，规则决定哪些操作需人工确认。支持多助手群组协作与请求转派，完成任务可沉淀为版本化技能，提供结构化卡片交互、插件市场（GitHub/Cloudflare/Gmail 等工具插件）、知识库、记忆、本地密码库与可选云端桌面。单用户设计，数据存于本地，使用自己的模型 API key。
+单用户、可自托管的个人助手应用：主助手将请求分为即时处理与后台任务，任务卡片展示实时过程并回传结果；全局与助手级规则决定哪些操作需用户确认。支持多助手分组协作、委托与定时任务、技能沉淀版本化、知识库与引用溯源、插件市场（含 GitHub/Gmail/Bitwarden 等工具插件与 MCP 自定义插件）、云桌面浏览器接管。需 Node.js 22 或 Docker 部署，使用用户自己的模型 API key。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 后台作业执行长任务，规则决定哪些操作需确认
-- 多助手群组协作、请求转派与定时任务（带检查脚本）
-- 插件市场含工具插件、provider 插件与任意 MCP 服务器接入
-- 内置知识库（混合检索与引用溯源）、本地密码库与记忆存储
+- 后台任务机制：任务卡片实时显示执行过程，结果回到对话
+- 规则驱动的行动审批，可把确认保存为规则
+- 多助手分组协作、定时任务带检查脚本、技能版本化
+- 插件市场含工具插件、provider 插件与任意 MCP server 接入
 
 ## 适用场景
 
-- 把耗时任务交给后台作业，随时查看进度并接收结果
-- 让多个专职助手分工协作处理日常事务
-- 自托管环境下用自己的模型 key 搭建个人助手
-- 在手机浏览器上跟进助手的工作与通知
+- 让助手在后台执行长任务并跟踪进度
+- 设置审批规则控制哪些操作需要我确认
+- 多个专门助手分工处理不同领域的请求
+- 定时让助手检查信息源变化并主动汇报
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: A self-hosted personal assistant. Tell it what you need: it handles small things on the spot,
 > L21: - **You talk to assistants.** Each assistant has its own duties, rules, skills and schedules. It handles small requ
-> L74: - **Models**: built-in providers such as Anthropic, OpenAI, Google, DeepSeek and OpenRouter only need an API key; a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb3548293ff6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9f2e511bd48c` · [字段定义](../../DATASET.md)*

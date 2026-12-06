@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/iurysza/herdr-tab-smart-rename) · 个人维护
 
-**Herdr 终端插件：按标签页内运行任务自动生成命名**
+**为 Herdr 终端标签页自动生成任务语义名称的插件**
 
-为 Herdr 终端应用提供标签页自动命名的插件/后台服务：读取标签页当前运行任务，由 Pi、OpenCode 或 Direct 方式调用的 OpenAI 兼容 API 生成 2–4 个词的英文短名；已知进程走确定性标签，模型命名在新 Pi 或 Claude Code 会话等待可读请求后触发，手动命名的标签保持不变，按 ctrl-shift-r 可显式重命名。每次请求发送不超过 4,500 字符的上下文并做密钥模式脱敏。macOS 提供原生服务安装脚本，另有旧版 daemon 插件与 Windows 安装路径，运行依赖 Bun 1.2.23+。
+面向 Herdr 终端的标签页命名插件：读取标签页中正在运行的任务上下文，生成 2–4 个 Title Case 英文单词（30 字符以内）的名称，已知进程走确定性标签，其余交给模型生成并在格式与归属校验后更新标签；手动命名的标签保持不变，模糊上下文时放弃命名。支持 Pi、OpenCode 或 Direct OpenAI 兼容 API 三种模型来源，Direct 可配置一次回退 provider，对常见密钥模式与 home 路径做尽力脱敏。macOS 提供原生服务安装脚本，另有 legacy daemon 与 Windows 安装路径。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 三种模型来源：Pi、OpenCode、Direct OpenAI 兼容 API，支持可选 fallback 提供方
-- 已知进程用确定性标签，模型命名在新会话等待可读请求后再触发
-- 4,500 字符上下文上限，尽力脱敏密钥模式与本地 home 路径
-- 通过安装脚本注册 LaunchAgent 并注册 ctrl-shift-r 触发键
+- 读取标签页任务上下文自动生成 2–4 词英文标签，模糊时放弃命名
+- 三种模型来源：Pi、OpenCode、Direct OpenAI 兼容 API（含回退 provider）
+- 本地与远程机器的标签页均可从单一安装点命名
+- naming-prompt.md 可自定义命名指令，兼作运行时默认系统提示词
 
 ## 适用场景
 
-- 在代码评审、失败测试、远程 shell 等多个标签页间快速分辨各标签内容
-- 让远程机器上接入 core 的标签页也获得自动命名
-- 在运行 agent 会话的终端里避免启动横幅产生噪音标签
+- 在多个并行 agent 会话间快速分辨各标签页内容
+- 为本地测试、开发服务器、远程 shell 等任务自动打标签
+- 对包含敏感文本的标签页手动命名以保护内容
 
 ## 场景标签
 
- · 领域:开发工具/终端
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f7a615fd8312` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `633beca51337` · [字段定义](../../DATASET.md)*

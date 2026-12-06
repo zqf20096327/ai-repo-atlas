@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/0xTaoZ/onebrain-rooms) · [官网](https://tzheng.dev/projects/onebrain/) · 个人维护 · 中文 README
 
-**把 Claude Code/Codex/Gemini 放进一个群聊并共享 git 记忆的 Mac 桌面应用**
+**让多个编程 Agent 在 Mac 群聊共享一份记忆的桌面应用**
 
-macOS（Apple Silicon）桌面应用，将本机已装的编码 CLI（Claude Code、Codex、Gemini CLI）汇入同一个群聊，用 @ 提及路由到单个或全部 agent。核心机制是每个 agent 会话维护读取游标，增量提示只注入未见过的消息；另在 ~/OneBrain/brain 维护遵循 AGENTS.md 约定的 git 版本化 Markdown 团队记忆，每次运行以 agent 为作者提交。运行走用户已有订阅，不需要 API key，agent 运行可撤销，越界写入命令需逐次审批。
+macOS Apple Silicon 桌面应用（Tauri/Rust/React 构建），把本机已有的 Claude Code、Codex、Gemini CLI、DeepSeek Harness、Antigravity 等编程 Agent 汇入同一本地群聊，用户用自己的订阅而无需 API key。机制：为每个 Agent 记录读取游标实现增量提示以减少重复读取历史 token；跨厂商配额自动故障转移（vendor/模型/effort 链）；双层共享记忆（brain-recall）——git 版本化的 Markdown 热层 + 本地 SQLite FTS5 冷层证据检索，含 16 条密钥脱敏规则与历史会话一键导入；另有文件回滚、行级 diff 批注、定时任务。限制：需 Apple Silicon Mac 且至少一个已登录的编程 CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ macOS（Apple Silicon）桌面应用，将本机已装的编码 CLI（Claude Cod
 
 ## 能力要点
 
-- 每 agent 读取游标的增量提示，100 轮对话输入 token 从 649k 降至 124k（自测基准）
-- git 跟踪的共享团队记忆（~/OneBrain/brain），每次变更以 agent 为作者提交并可一键回滚
-- 检测本机已有编码 CLI，使用用户自身订阅，无需 API key
-- agent 运行可撤销，超出项目的写入命令只能逐次批准、不可永久放行
+- 多 Agent 群聊协作与跨厂商配额自动故障转移
+- 双层共享记忆：git 版本化 Markdown + 本地 FTS5 证据检索（brain-recall）
+- 增量提示：每个 Agent 只读未见过的消息，README 报告 100 轮线程节省 80.9% 输入 token
+- Agent 运行文件回滚、行级 diff 批注回传修复、密钥脱敏写入
 
 ## 适用场景
 
-- 让 Claude、Codex、Gemini 在同一任务上分工协作（规划/实现/评审）
-- 多个编码 agent 间交接工作而无需重复粘贴上下文
-- 长线程多 agent 会话中降低重复读取历史的 token 开销
+- 在同一个任务上让 Claude、Codex、Gemini 分工构建、评审、记录决策
+- 一个订阅达到限额时自动切换到另一个厂商的模型继续任务
+- 把多个 Agent 的会话历史导入统一团队记忆，避免重复上下文
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L39:  It finds the coding CLIs you already use. No API keys, your own subscriptions.
-> L49: |**Needs**|A Mac with Apple Silicon (M1 or later) and at least one coding CLI you are signed in to: Claude Code, Co
-> L123: |Incremental prompts|The runner records a read cursor for each agent session. It checks the stable prefix and find
+> L6:  Claude Code, Codex, Gemini CLI, DeepSeek Harness and Antigravity work in one local Mac group chat.
+> L50:  Finds Claude Code, Codex, Gemini CLI, DeepSeek Harness, Antigravity and more on your Mac. No API keys, your own su
+> L54: ## Install
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `06459b02ca23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `09bf5df13ab5` · [字段定义](../../DATASET.md)*

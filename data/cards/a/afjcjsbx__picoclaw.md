@@ -2,9 +2,9 @@
 
 ⭐ 71 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/afjcjsbx/picoclaw) · [官网](https://afjcjsbx.github.io/picoclaw/) · 组织维护 · 中文 README
 
-**面向嵌入式/SBC 的超轻量自托管个人 AI 助手**
+**为 RISC-V/嵌入式设备提供的自托管个人 AI 助手（Go）**
 
-用 Go 编写的自托管个人 AI 助手，编译为单个静态二进制，宣称在 10–20 MB 内存、$10 级硬件上运行，秒级启动；支持 RISC-V/ARM/MIPS/x86-64/LoongArch。通过 model_list 配置接入 30+ LLM 提供商（含 Ollama/vLLM 本地部署），提供 19+ 聊天通道、MCP 服务器接入、插件系统、A2A 协议、基于规则的模型路由与 SQLite 会话记忆（Seahorse），带 Web UI 启动器。本仓库为 sipeed/picoclaw 的社区维护分支。
+以 Go 编写的自托管个人 AI 助手，面向低资源硬件与嵌入式板卡：单二进制运行，README 报告 10–20 MB 内存占用、亚秒级启动。通过 model_list 配置接入 30+ LLM 提供商，支持 19+ 聊天渠道（Telegram、Discord、Slack、微信等）、MCP 服务器接入、插件系统、A2A 代理互调、基于规则的模型路由与内置 SQLite 记忆系统（Seahorse，可用构建标签裁剪）。提供 Web UI 启动器、脚本安装、预编译二进制、源码构建与 Docker 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单静态二进制，覆盖 RISC-V/ARM/MIPS/x86-64/LoongArch
-- 19+ 聊天通道（Telegram/Discord/Slack/WhatsApp/Matrix/微信等）
-- MCP 原生接入与 Agent 插件 1.0.0 打包机制
-- Seahorse 本地 SQLite+FTS5 会话记忆，可用 no_seahorse 构建标签裁剪
+- 30+ LLM 提供商接入，含本地部署（Ollama/vLLM）
+- 19+ 聊天渠道与 MCP 服务器原生接入
+- A2A 1.0 代理互调与插件打包（技能+MCP）
+- 单静态二进制，支持 RISC-V/ARM/MIPS/x86-64/LoongArch
 
 ## 适用场景
 
-- 在树莓派或 RISC-V 开发板上自托管个人 AI 助手
-- 通过 Telegram/微信等聊天软件与本地配置的 LLM 对话
-- 用 MCP 服务器为 agent 扩展浏览器自动化等工具能力
-- 按规则将简单问题路由到更便宜的模型以降低成本
+- 在 $10 级别的旧板卡上跑一个私人 AI 助手
+- 通过 Telegram/微信等聊天渠道与助手交互
+- 本地自托管模型（Ollama/vLLM）驱动助手
+- 用插件扩展技能与浏览器自动化能力
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` `模型网关` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L28: **PicoClaw** is an ultra-lightweight personal AI assistant written entirely in **Go** — not a fork of OpenClaw, Nan
 > L55: |💬 **19+ chat channels** Telegram, Discord, Slack, WhatsApp, Matrix, WeChat, and many more.|🔗 **30+ providers** Ope
-> L171: **Getting started:** open the Web UI, then **1)** configure a provider (add your LLM API key) → **2)** configure a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0126dbe220f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c366e9c87c48` · [字段定义](../../DATASET.md)*

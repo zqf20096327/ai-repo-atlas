@@ -2,9 +2,9 @@
 
 ⭐ 11,007 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/makecindy/cindy) · [官网](https://cindy.app) · 组织维护 · 中文 README
 
-**开箱即用的跨设备 AI Agent 客户端，手机接管电脑干活**
+**开源跨设备 AI Agent 客户端：在电脑和手机上执行实际任务**
 
-Cindy 是 Apache-2.0 的开源 AI Agent 客户端（桌面 Electron + 移动 Expo/React Native，pnpm monorepo），面向在个人电脑和手机上让 Agent 执行实际任务的用户。核心机制：同一账户下设备互为服务器、无需自托管；任务中可切换 Claude Code/Codex/Pi 等 harness 并交接上下文；支持多模型接入（订阅、自有 API key、Ollama/llama.cpp/LM Studio 本地模型或官方模型服务）；多 Agent 团队可在 Git worktree 中并行开发，并跟踪 PR/CI。提供
+Cindy 是一个开源（Apache-2.0，客户端免费）的 AI Agent 应用，覆盖 macOS、Windows、Linux、iOS、Android。核心机制：以内置方式集成 Claude Code、Codex 和 Pi 三种 agent harness，任务中途可切换并由新 harness 接手已有工作；一个电脑上配置的模型提供方可供其他设备复用，电脑即服务器，无需自托管。支持多 agent 并行（Git worktree 隔离、评审/测试角色）、PR 跟进、远程桌面、自动化调度、持久记忆与 Skills/MCP 扩展。官方构建版含 TapDB 匿名统计，可在设置中关闭。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Cindy 是 Apache-2.0 的开源 AI Agent 客户端（桌面 Electron + 移动 Exp
 
 ## 能力要点
 
-- 任务中途切换 harness（Claude Code/Codex/Pi），带工作交接机制
-- 手机端内置远程桌面与文件浏览，电脑即服务器无需自托管
-- 多 Agent 团队并行开发，支持 Git worktree、reviewer/tester 角色
-- 接入 WeChat/飞书/钉钉/Slack/Telegram 等聊天渠道与自动化调度
+- 内置安装 Claude Code、Codex 与 Pi，任务中途可切换 harness 并交接上下文
+- 手机端内置远程桌面，可接管电脑操作；电脑作为服务器无需自托管
+- 多 agent 并行：lead agent 分工 Workers，可选独立 Git worktree，混合引擎与模型
+- 接入 WeChat、飞书、Slack、Telegram 等聊天渠道，支持 Cron/webhook 自动化
 
 ## 适用场景
 
-- 在电脑上开始任务，用手机继续对话或远程接管操作
-- 已订阅 Claude Code/Codex，想统一入口并按任务切换引擎
-- 让一组 Agent 在多个 worktree 并行写代码并跟进 PR
-- 通过聊天软件给 Agent 派任务、设置定时自动化
+- 在电脑上启动编码任务，用手机继续对话或接管屏幕
+- 让一个 lead agent 带多个 Worker 并行改代码并跟进 PR
+- 通过微信/Slack/Telegram 给 agent 派发任务和定时自动化
+- 用已有的 Claude/ChatGPT 订阅或本地 Ollama 模型驱动 agent
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: Cindy is a **free, open-source (Apache-2.0) AI agent for your computers and phone**.
+> L30: |**Switch harness mid-task**|Claude Code, Codex and Pi are installed for you. Start with one, hand the task to anot
 > L31: |**Models**|Existing Claude and ChatGPT/Codex plans, your own API keys, local models (Cindy can set up Ollama or ll
-> L143: This repository contains Cindy's open-source **desktop and mobile clients** and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c9f12b7fada5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `551ab389c7f2` · [字段定义](../../DATASET.md)*

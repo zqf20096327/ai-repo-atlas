@@ -2,9 +2,9 @@
 
 ⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/apify/actor-rag-web-browser) · [官网](https://apify.com/apify/rag-web-browser) · 组织维护
 
-**为 LLM/RAG 管道抓取网页并输出 Markdown 的 Apify Actor**
+**为 RAG 管道抓取网页并提供清洗后 Markdown 内容的 Apify Actor**
 
-Apify 平台上的 Actor 单仓，包含两个组件：RAG Web Browser 接受搜索查询或 URL 列表，执行网络搜索或加载指定 URL，返回清洗后的 Markdown 文本；URL to Markdown 将网页转换为干净的 Markdown 内容。产物用于向 LLM 应用与 RAG 管道供给实时的网页文本。详细文档位于 actors/ 子目录下各自的 README 中。
+Apify Actor 形式的网页抓取组件：接受搜索查询或 URL 列表，执行网络搜索或加载指定 URL，将网页内容清洗后以 Markdown 返回，供 LLM 应用与 RAG 管道摄取。仓库包含该 Actor 的源代码，详细文档位于仓库内的子目录 README 中。运行于 Apify 平台生态，面向构建检索增强生成应用的开发者。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ Apify 平台上的 Actor 单仓，包含两个组件：RAG Web Browser 接受搜
 
 ## 能力要点
 
-- 接受搜索查询或 URL 列表，抓取网页内容
-- 输出清洗后的 Markdown 文本
-- 单体仓库含两个 Actor：RAG Web Browser 与 URL to Markdown
+- 接受搜索查询或 URL 列表两种输入方式
+- 返回清洗后的 Markdown 格式内容
+- 作为 Apify Actor 提供源代码
 
 ## 适用场景
 
-- 为 RAG 管道供给最新的网页文本内容
-- 把指定 URL 的网页转成 Markdown 喂给 LLM 应用
-- 在 Apify 平台运行作为数据抓取节点
+- 为 RAG 应用实时抓取网页文本内容
+- 按 URL 列表批量提取网页为 Markdown
+- 为 LLM 应用补充最新的网络资料
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: - **RAG Web Browser** — Web browser for RAG pipelines that accepts a search query or URL list, searches the web or l
-> L6: - **URL to Markdown** — Converts web pages to clean Markdown content.
+> L3: This repository contains the source code for the Apify Actor **RAG Web Browser** — Web browser for RAG pipelines tha
 
 ## 星数曲线
 
@@ -53,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ed8d308047cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `9c219827977b` · [字段定义](../../DATASET.md)*

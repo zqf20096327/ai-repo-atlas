@@ -2,9 +2,9 @@
 
 ⭐ 71 · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/fabriziosalmi/DevGPT) · [官网](https://chat.openai.com/g/g-eN7HtAqXW-code-togheter) · 个人维护
 
-**面向开发者的编码助手自定义 GPT/提示词包**
+**面向开发者的 GPT 编程提示词包：对话式生成完整项目代码**
 
-一个提示词包（非可安装软件），以自定义 GPT 形式通过 ChatGPT/OpenWebUI 使用，或将提示词复制到用户自有 LLM。提供约 18 个斜杠命令（/project、/complete、/improve、/debug 等）驱动 LLM 完成项目初始化、文件生成、代码优化、调试与资源估算等编码辅助流程。另提供面向机器学习项目构建的增强版本与兼容 Llama-3-8B、Mistral 等模型的 OpenWebUI 提示词。仓库内无可构建或运行的代码。
+Code Together（原 DevGPT，因 OpenAI 政策更名）是一套自定义 GPT/提示词包，非可安装软件，仓库中无代码需构建或运行。用户通过 ChatGPT 或 OpenWebUI 链接调用，或自行复制提示词到任意 LLM。提供 /project、/complete、/debug、/improve、/env、/dim 等 17 个命令，覆盖项目初始化、文件生成、环境配置、调试与 README 生成等流程；OpenWebUI 版提示词适配 Stable-Code-3B、Llama-3-8B 等开源模型。许可为 GPL-3.0。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 约 18 个斜杠命令覆盖项目初始化到调试的编码流程
-- 以自定义 GPT 形式通过 ChatGPT/OpenWebUI 直接使用
-- OpenWebUI 提示词兼容 Llama-3-8B、Mistral、GPT4o 等模型
+- 17 个斜杠命令覆盖项目初始化到 README 生成流程
+- OpenWebUI 提示词适配 Stable-Code-3B、Llama-3-8B、WizardLM2-7B、Mistral 等模型
+- 提供面向机器学习项目构建的专门版本
+- 纯提示词形态，无安装与运行步骤
 
 ## 适用场景
 
-- 通过对话让 LLM 从零搭建并补全项目文件
-- 对现有代码做优化、调试与日志增强
-- 估算项目运行所需的内存与磁盘资源
+- 在 ChatGPT 中对话式初始化并生成完整项目文件
+- 在 OpenWebUI 中用本地开源模型跑编程助手提示词
+- 对已有代码片段做拆分、加日志、调试和优化
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `8941ef05024d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `77074e3bb683` · [字段定义](../../DATASET.md)*

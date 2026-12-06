@@ -2,9 +2,9 @@
 
 ⭐ 58 · JavaScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
 
-**让小群体把各自 GPU 拼起来在浏览器里跑一个 27B 模型**
+**把一群人的 GPU 拼成浏览器里共享的一个 27B 模型**
 
-ClusterChat 将一个 27B 模型（Qwen3.8-27B q8）按层拆分到群组成员的多台机器上，通过 WebGPU 在浏览器标签页中各借出部分显存，WebRTC 点对点互联组成集群，无中心主机，成员中途退出可由其他持有者接续。使用者打开邀请链接即可在浏览器聊天，或通过 npx 安装的 CLI 从终端借出 GPU，并以本地 Anthropic/OpenAI 兼容 API 供 opencode、Claude Code 等编码 agent 使用。采用推测解码加速跨机传输，邀请码存于链接 fragment 不经过服务器；聊天为分片处理而非端到端加密，公开 demo 不宜发送私人内容。
+ClusterChat 将一个 27B 模型（Qwen3.8-27B q8）切分到群组成员的机器上，各机器从浏览器标签页或终端命令借出 GPU 显存，共同运行整个模型。用户打开邀请链接即可在浏览器聊天（每集群最多 64 人），或通过 npm 包以本地 Anthropic/OpenAI API 接入 opencode、Claude Code 等编码代理。模型分片可冗余持有，成员中途退出回复不中断；邀请码存于链接 fragment 不经服务器，握手经签名，链接默认走中继以隐藏 IP。聊天需浏览器（WebGPU/WebRTC），终端借出需 Node 18+ 及 Dawn 可用的 GPU。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ ClusterChat 将一个 27B 模型（Qwen3.8-27B q8）按层拆分到群组成员�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型分片到多个浏览器/终端节点，单机装不下的 27B 模型可集体运行
-- 提供本地 Anthropic 与 OpenAI 兼容 API（127.0.0.1:4747）供编码 agent 接入
-- 推测解码（prompt lookup + 多 token 预测头）每趟最多校验 7 个 token
-- 浏览器零安装使用，终端节点经 Dawn 运行同一套内核，输出逐 token 一致
+- 模型分片跨成员机器聚合，单机无法运行的大模型可群体运行
+- 无主机设计：分片多浏览器冗余，成员中途离开回复继续
+- 本地 Anthropic/OpenAI API 桥接，供 opencode、Claude Code 等编码代理接入
+- 投机解码（prompt lookup + 多 token 预测头）每趟检查最多 7 个 token
 
 ## 适用场景
 
-- 朋友/实验室/社团成员合凑 GPU 共用一个本地大模型聊天
-- 小团队用自己的闲置 GPU 给多个编码 agent 提供推理服务
-- 无浏览器服务器通过一条命令借出 GPU 参与集群
+- 实验室/朋友圈合凑 GPU 共享运行一个开源大模型聊天
+- 团队用自己的 GPU 给多个编码代理提供本地推理后端
+- 无需安装任何软件、开浏览器标签即可参与模型推理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ ClusterChat 将一个 27B 模型（Qwen3.8-27B q8）按层拆分到群组成员�
 
 > L34: ClusterChat splits a 27B model across the machines of everyone in a group, so
 > L38: coding agents** on it through local Anthropic and OpenAI APIs. Many people and
-> L83: the same time. It works like a torrent, except people share the work of
+> L238: with no GPU or browser needed, and serves it to your agent as local Anthropic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d496b5be0916` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c9828cef23e1` · [字段定义](../../DATASET.md)*

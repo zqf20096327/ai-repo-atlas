@@ -1,10 +1,10 @@
 # flohoeller/affectui
 
-⭐ 1,137 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
+⭐ 1,137 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护 · 中文 README
 
-**面向 AI agent 应用的 React UI 组件库：可视化运行、工具调用与审批**
+**为 AI agent 应用提供展示组件的 React 组件库**
 
-affectUI 是一个开源 React 组件库，针对 AI agent 界面提供 agent 树、工具调用卡片、trace 时间线、handoff、审批与上下文窗口可视化等组件，同时包含按钮、表单、图表等通用 UI 组件。每个组件为单个 .tsx 文件、样式内置，无需 Tailwind 或 CSS 配置。可通过 shadcn CLI 的 registry URL 安装，也可由 Claude Code、Cursor、Codex 等编码助手经 MCP 服务器检索并添加组件。MIT 许可，仓库含 75 个免费组件，另有 Pro 付费部分不在仓库内。要求 React 19。
+affectUI 是一套 React 组件库，覆盖 agent 场景的运行、工具调用、追踪、移交、审批、上下文窗口展示，以及聊天、图表等通用界面元素。每个组件为单个 .tsx 文件、样式内置，不依赖 Tailwind 或动画库。通过 shadcn CLI 安装，或经 MCP 服务器由 Claude Code、Cursor、Codex 自动添加。要求 React 19，支持 Next.js/Vite/Remix；标注 Pro 的条目不在本仓库内。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ affectUI 是一个开源 React 组件库，针对 AI agent 界面提供 agent �
 
 ## 能力要点
 
-- agent 专属组件：agent 树、工具调用、trace 时间线、handoff、审批收件箱、上下文窗口 treemap
-- 每个组件为单个 .tsx 文件，样式内置，无需 Tailwind/CSS 配置
-- MCP 服务器与 llms.txt 支持编码助手检索和安装组件
-- 内置暗色模式、无障碍支持、容器查询与 prefers-reduced-motion
+- Agent 场景组件：Agent Tree、Tool Call Card、Trace Waterfall、Decision Inbox 等
+- 每个组件为单文件 .tsx，样式内置，无需 CSS 框架
+- MCP 服务器与 llms.txt 支持编码助手自动查找并添加组件
+- 支持暗色模式、无障碍与 prefers-reduced-motion
 
 ## 适用场景
 
-- 为 agent 应用构建运行状态、子 agent 编排与成本展示界面
-- 实现人在环中的动作审批与决策收件箱
-- 用 MCP 让 Claude Code/Cursor 自动为项目添加组件
-- 搭建 AI 聊天界面的输入框、流式回答与引用组件
+- 为 agent 应用展示子代理树、工具调用与耗时成本追踪
+- 构建人在回路的操作审批界面
+- 搭建 AI 聊天界面（流式回复、引用等）
+- 展示通过 MCP 连接的工具
 
 ## 场景标签
 
- · 领域:AI 应用前端/开发工具
+ · 领域:AI 应用开发/前端组件
 
 ## 证据(README 行号)
 
 > L23: **UI for AI agents.** affectUI is a library of React components for what agents do – runs, tool calls, traces, hand
-> L92: - **Agent-ready.** An MCP server and `llms.txt` let Claude Code, Cursor, Codex or v0 find and add items for you.
 > L101: affectUI is the presentation layer of an AI product. Your application supplies runtime data, connects tools and en
+> L107: - **MCP UI:** present tools connected through MCP. The protocol connection and the finished interface are separate
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `72491a3c19bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `966f28dcde0e` · [字段定义](../../DATASET.md)*

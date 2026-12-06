@@ -2,9 +2,9 @@
 
 ⭐ 58 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nntile/nntile) · 组织维护
 
-**面向开发者的大神经网络任务式并行训练框架**
+**面向开发者的大神经网络分布式训练框架**
 
-NNTile 是一个训练大型神经网络的框架，采用任务式并行范式，将计算动态分布到可用硬件资源并异步搬运数据。2.0 版本运行在 NNHaul 后端上，仅支持单 GPU CUDA，使用 chunk 寻址的 kernel。产品形态为可安装的 torch_nntile pip wheel（需自行 CMake 构建）及 libnntile/libtorch_nntile 库；无 CPU 与 macOS wheel，需 CUDA 12.x 且算力 7.0+。支持在 device="nntile" 上运行 PyTorch autograd 模型，并提供延迟图捕获接口。由 Skoltech 与 AIRI 人员开发。
+NNTile 是基于任务并行范式的神经网络训练框架，将计算动态分布到可用硬件资源并异步搬运数据。NNTile 2.0 运行于 NNHaul 后端，仅支持单 GPU CUDA，提供 chunk 寻址内核；通过 CMake 构建 libnntile、libtorch_nntile 及可安装的 torch_nntile pip wheel，支持经 torch_nntile.nn 以 device=nntile 运行 PyTorch autograd 模型，并提供 compile_graph()/run()/wait() 的延迟图捕获机制。由 Skoltech 与 AIRI 人员开发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NNTile 是一个训练大型神经网络的框架，采用任务式并行范式�
 
 ## 能力要点
 
-- 任务式并行范式，动态分布计算并异步搬运数据
-- 支持 device="nntile" 运行 PyTorch autograd 模型（PrivateUse1 dispatcher）
-- compile_graph()/run()/wait() 延迟图捕获，训练阶段录制后流水线重放
-- chunked tile 存储使大激活保持在有界 GPU arena 内
+- 任务并行范式跨硬件资源动态分布计算与异步数据搬运
+- torch_nntile pip wheel 经 PrivateUse1 dispatcher 接入 PyTorch autograd
+- compile_graph()/run()/wait() 延迟图捕获，以流水线方式重放 GPU 工作
+- 分块 tile 存储使大激活保持在有界 GPU arena 内
 
 ## 适用场景
 
-- 在单张 CUDA GPU 上训练或微调 transformer 语言模型
-- 将现有 PyTorch autograd 模型通过 torch_nntile 在 NNTile 后端运行
-- 对训练阶段做图录制与流水线化重放
+- 在单个 CUDA 设备上训练和微调 transformer 语言模型
+- 通过 device=nntile 运行已有 PyTorch autograd 模型
+- 对训练阶段做图捕获并以流水线 GPU 工作重放
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ NNTile 是一个训练大型神经网络的框架，采用任务式并行范式�
 ## 证据(README 行号)
 
 > L7: **NNTile** is a framework for training large neural networks. It relies on a
-> L33: NNTile 2.0 is CUDA-only and NNHaul-only (see
+> L53: 2. Running PyTorch autograd models through `torch_nntile.nn` on
+> L66: |torch_nntile (main: `device=nntile`, PyTorch autograd)|docs/torch_nntile.md|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `aade18b38597` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d269136a704c` · [字段定义](../../DATASET.md)*

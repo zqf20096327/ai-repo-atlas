@@ -2,9 +2,9 @@
 
 ⭐ 187 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ewhacc/tandem.cpp) · 个人维护
 
-**llama.cpp 补丁：在显存与内存不足时运行超大 MoE 模型**
+**llama.cpp 补丁集：让超出显存/内存的 MoE 模型本地推理**
 
-对 llama.cpp 的一组补丁，针对超出 GPU 显存甚至超出 RAM 的 MoE 模型：常用专家放入显存缓存，CPU 计算一部分未命中专家，其余从 RAM 或 SSD 读取。适用于 llama.cpp 支持的任意 MoE 模型，单用户场景，附带 Python 启动脚本 tandem-run.py 自动选择参数并启动 OpenAI 兼容 API 的 llama-server。仅支持 Linux，主要针对 NVIDIA CUDA 调优，AMD ROCm 可编译但调优较少。构建方式为脚本克隆 llama.cpp、检出固定基础提交并应用补丁编译。
+针对 llama.cpp 的补丁集，通过 VRAM 专家缓存 + CPU 计算部分未命中 + 从 RAM/SSD 读取剩余专家的方式，在模型权重超出 GPU 显存甚至 RAM 时运行 MoE 模型，单用户使用。提供 build.sh 构建脚本与 tandem-run.py 启动器（自动挑选参数并启动 llama-server，暴露 OpenAI 兼容 API）。支持 CUDA 与 ROCm 构建，仅 Linux；README 附带与 Strata、Maya 等引擎的实测对比表与按 RAM 选模型文件的 KL 指标。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- VRAM 缓存 + CPU 分担 + RAM/SSD 读取的 MoE 专家分层加载机制
-- CPU/上传比例按本机自动调优并按模型/GPU/内存/线程数持久化
-- 启动脚本自动选择参数、给出每个 flag 的理由并下载缺失模型文件
-- 支持 MTP/EAGLE3 投机解码，与 OpenAI 兼容 API
+- VRAM 专家缓存 + CPU/RAM/SSD 分层的 MoE 卸载机制
+- tandem-run.py 启动器自动生成参数并启动 OpenAI 兼容 API
+- 支持 CUDA 与 ROCm（HIP）构建，仅 Linux
+- 长提示 layer-major 逐层流式读取，减少 SSD 重复读取
 
 ## 适用场景
 
-- 在显存和内存都不够装下整个模型时本地运行 MoE 大模型
-- 单用户场景下用消费级 GPU + 有限内存获得可用解码速度
-- 为 llama.cpp 支持的任意 MoE GGUF 生成调优后的启动命令
+- 在显存和内存都不够装下整个 MoE 权重时本地跑模型
+- 消费级显卡上为大型 GGUF 模型选择合适的量化文件
+- 单用户本地推理并接入 OpenAI 兼容接口
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: tandem.cpp is a patch set for llama.cpp that runs MoE models much larger than your
-> L48: bash build.sh            # clones llama.cpp into ./tandem, checks out the base commit, applies tandem.patch, builds
-> L87: foreground. When it prints `URL: http://127.0.0.1:8080/` the OpenAI-compatible API is ready at `/v1`.
+> L87: tuning guide for it, prints each flag with a one-line reason and the exact command, then runs `llama-server` in the
+> L161: - Linux only. Tuned and tested on NVIDIA (CUDA). AMD (ROCm) works and gets the shared kernel work, but it has had 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fabc929657e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e00325bd1b8b` · [字段定义](../../DATASET.md)*

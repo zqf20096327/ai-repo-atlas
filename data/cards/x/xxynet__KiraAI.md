@@ -1,10 +1,10 @@
 # xxynet/KiraAI
 
-⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/xxynet/KiraAI) · [官网](https://docs.kira-ai.top/) · 个人维护 · 中文 README
+⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/xxynet/KiraAI) · [官网](https://docs.kira-ai.top/) · 组织维护 · 中文 README
 
-**连接 LLM 与多聊天平台的模块化 AI 数字生命框架**
+**连接 LLM 与多聊天平台的模块化 AI 角色数字生命框架**
 
-模块化、多平台的项目，将 AI 角色接入 QQ、Telegram、WeChat、Discord、Bilibili 等聊天平台，并对接对话、TTS/STT、图像/视频生成等 AI 服务。通过 WebUI 管理人格、模型、平台连接、插件与会话；支持记忆插件保存/检索历史互动，经插件、MCP 与 Skills 接入工具与外部服务，主 Agent 可将任务委派给不同人格的子 Agent 协作完成。README 声明项目处于活跃开发期，可能出现破坏性变更。
+以 Python 后端 + Vue 3 WebUI 形式提供的多平台 AI 角色项目：接入对话、语音识别/合成、图像与视频生成等 AI 服务，并连接 QQ、Telegram、微信、Discord、B 站等聊天平台。支持自定义人设、记忆插件保存与检索历史交互，AI 自主组合文字、图片、语音、表情包等消息形式；通过插件、MCP 与 Skills 接入工具，主 Agent 可将任务委派给不同人设的子 Agent 协作。项目处于活跃开发中，README 声明可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多平台聊天适配（QQ/Telegram/WeChat/Discord/Bilibili）
-- WebUI 可视化管理人格、模型、插件与运行日志
-- 记忆插件保存并检索过往交互
-- 插件、MCP、Skills 扩展工具，主 Agent 可委派子 Agent 协作
+- 人设定制 + 记忆插件保存/检索历史交互
+- WebUI 可视化管理者人设、模型、平台连接、插件与会话
+- 插件/MCP/Skills 工具接入与主 Agent→子 Agent 任务委派
+- 支持文字、图片、语音、表情包等多形式消息，由 AI 组合
 
 ## 适用场景
 
-- 在 QQ/Telegram 等平台部署带人格设定的 AI 聊天角色
-- 为角色配置语音识别/合成与图像视频生成能力
-- 用 MCP 和插件给聊天角色扩展工具技能
+- 在 QQ/Telegram 等平台搭建有记忆的 AI 角色聊天机器人
+- 通过 WebUI 集中管理多个平台的连接、模型配置与会话
+- 用子 Agent 协作处理复杂的多步骤对话任务
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L11: KiraAI is a modular, multi-platform project for bringing AI characters to life. It connects various AI services (LL
-> L20: - **Tools and skills**: Connect tools, external services, and skills through plugins, MCP, and Skills to expand wha
+> L18: - **Multi-platform connectivity**: Connect to QQ, Telegram, WeChat, Discord, Bilibili, and more.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `02ba44773255` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a14487c806cb` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 76 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Bria-AI/bria-skill) · 组织维护
 
-**让编程 Agent 调用 Bria 图像生成/编辑能力的技能包**
+**为编程 Agent 接入 Bria AI 图像生成与编辑能力的技能集**
 
-面向 Claude Code、Cursor、Cline、Codex 等 40 余种编码 Agent 的技能集合，通过 Bria.ai 的 API 提供可控图像生成与编辑：文生图、对象级编辑、蒙版修改、背景移除（RMBG 2.0）、重打光、风格/季节控制、扩图、超分与流水线串联等 18+ 能力，另含 VGL 结构化 JSON 生成、广告图层拆解、广告多尺寸重排和基于 Pillow 的常规图像处理技能。需注册获取 Bria API key（免费），支持插件市场、npx、MCP 或手动复制 skills 目录安装。
+一组面向 Claude Code、Cursor、Cline、Codex 等 37+ 编程 Agent 的技能插件：Agent 内通过自然语言调用 Bria API 完成文生图、对象级编辑、遮罩重绘、背景移除（RMBG 2.0）、重打光/换风格/换季节、扩图、放大、产品摄影与多步流水线。包含 6 个技能，其中 vgl 技能用结构化 JSON（Visual Generation Language）定义物体、光照、构图以获得可复现输出，ad-delayer/ad-resize 处理广告素材分层与多尺寸重排。运行需注册 Bria 平台获取 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 18+ 可控图像能力：对象级编辑、蒙版修改、独立控制光照/风格/季节
-- VGL 结构化 JSON 定义物体、光照、相机、构图与风格
-- 6 个技能：bria-ai、remove-background、vgl、ad-delayer、ad-resize、image-utils
-- 兼容 Claude Code、Cursor、Cline、Codex 等 37+ Agent，支持流水线链式操作
+- 6 个技能：图像生成编辑、背景移除、VGL 结构化生成、广告分层/多尺寸、Pillow 图像工具
+- 对象级/遮罩级/指令级编辑，光照、风格、季节可独立控制
+- VGL JSON 结构化提示实现确定性、可复现的生成结果
+- 支持 Claude Code 插件市场安装及 npx 跨 Agent 安装
 
 ## 适用场景
 
-- 让编码 Agent 直接生成网页 hero 图与幻灯片视觉素材
-- 电商场景：批量产品图去背景并合成到指定场景
-- 广告设计：将成图拆回可编辑图层并按各投放尺寸重排
+- 在编程 Agent 里为网站生成落地页主视觉图
+- 电商产品图去背景并合成到场景中
+- 批量生成产品图与透明 PNG 素材
+- 把成品广告拆回可编辑图层并重排多尺寸
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L1: # Bria AI Skills — Controllable Image Generation for Coding Agents
+> L3: Generate, edit, and precisely control images directly from your AI coding agent using Bria.ai's commercially-safe mo
 > L5: **Works with:** Claude Code, Cursor, Cline, Codex, and 37+ other agents
-> L40: Ask your agent to generate images, remove backgrounds, edit photos, and more. The skill handles the rest.
+> L46: |**bria-ai**|Controllable image generation & editing — 18+ capabilities including text-to-image, object-level editi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `67921531f646` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b7e858506529` · [字段定义](../../DATASET.md)*

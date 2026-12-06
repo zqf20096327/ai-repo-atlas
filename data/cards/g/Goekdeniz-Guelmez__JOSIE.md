@@ -2,9 +2,9 @@
 
 ⭐ 73 · 推送 2026-12-04 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
 
-**macOS 本地实时全双工语音助手，操作提醒日历地图短信**
+**macOS 本地全双工语音助手：听声识人并操作 Apple 应用**
 
-面向 Mac 用户的语音与聊天助手：本地级联管线串联 VAD（Silero）、语音识别（默认 Qwen3-ASR）、声纹识别（WeSpeaker/MLX）、语言模型（默认 Ollama 本地 qwen3.5:0.8b）与语音合成（默认 Qwen3-TTS），另有 9 个实验性语音到语音引擎。可写 Reminders/Calendar/Maps/Messages（发送需用户确认），支持语音克隆、唤醒词、MCP、Agent 模式，提供本地 OpenAI 兼容 API。限制：仅 Apple Silicon M1+ / macOS 14+，且按 L17 声明 2026 年 12 月 1 日前无安装包。
+JOSIE 是运行于 Apple Silicon Mac 的原生语音与聊天助手，采用 SwiftUI 与 MLX Swift 构建。提供级联管线（Silero VAD、Qwen3-ASR、WeSpeaker 声纹识别、本地语言模型、Qwen3-TTS）与九个实验性语音到语音原生引擎，支持打断、唤醒词与语音克隆。可操作提醒事项、日历、地图和信息（需用户确认发送），语言模型可经 Ollama 本地运行、Anthropic Messages API 或 OpenAI 兼容服务接入。需 macOS 14 及以上，M1 或更新芯片。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 级联管线+9 个实验性全双工语音到语音引擎可选
-- 14 个语音合成引擎与 10 个语音识别引擎均在 Mac 本地运行
-- 可操作 Reminders/Calendar/Maps/Messages，每项默认关闭需授权
-- 语音克隆、声纹区分说话人、可选 OpenAI 兼容本地 API
+- 级联管线加九个原生语音到语音引擎，八个支持全双工
+- 声纹识别区分说话人，三句短语学习用户声音
+- 语音克隆/语音设计与 14 个语音合成、10 个识别引擎可选
+- 本地 API 提供 /v1/realtime 与 OpenAI 兼容服务器
 
 ## 适用场景
 
-- 在 Mac 上用语音添加提醒、查日程、查地点、起草短信
-- 通过本地 Ollama 模型离线使用语音助手
-- 用 iPhone/Watch 连接 Mac 作为通话服务器
+- 语音创建提醒事项、日历事件和查找地点
+- 全离线环境下在 Mac 上进行语音对话
+- 通过 iPhone/Watch 远程连接 Mac 发起通话
+- 导出通话记录作为微调训练数据
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L6:  A voice and chat assistant that listens, knows who's speaking, talks back with a natural voice, and takes real acti
-> L71: Josie is a native Mac app built with SwiftUI and MLX Swift. Pick a call engine per call: the cascaded pipeline chai
-> L78: - **The brain:** a language model in Ollama on your Mac (`qwen3.5:0.8b` by default), with up to 5 tool rounds per t
+> L75: Josie is a native Mac app built with SwiftUI and MLX Swift. Pick a call engine per call: the cascaded pipeline chai
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67f31c4c3ee3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `38d01e15d0e9` · [字段定义](../../DATASET.md)*

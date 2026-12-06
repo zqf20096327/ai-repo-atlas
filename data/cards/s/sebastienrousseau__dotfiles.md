@@ -2,9 +2,9 @@
 
 ⭐ 85 · Shell · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sebastienrousseau/dotfiles) · [官网](https://doc.dotfiles.io/) · 个人维护
 
-**基于 chezmoi 的跨平台开发者工作站配置管理框架**
+**给开发者的 chezmoi 跨平台 dotfiles 管理与 AI CLI 工作流框架**
 
-以 chezmoi 为引擎的 dotfiles 发行版，提供 `dot` 命令行框架与五个卫星组件：壁纸驱动的主题生成（CIELAB K-Means）、AI CLI 管理面板（dot-ai-tui）、MCP 策略审计与只读 MCP server、WASM 沙箱内的证明校验、加密密钥管理（age/SOPS/Keychain）与 SSH 集群应用。安装器经 SHA-256 校验，发布带 SLSA 证明与 Cosign 签名。面向希望声明式管理 macOS/Linux/WSL/Windows 工作站配置的开发者。
+基于 chezmoi 的声明式 dotfiles 仓库与 `dot` CLI 框架，覆盖多 shell（zsh/bash/fish/nushell/PowerShell）、壁纸驱动的终端主题（CIELAB K-Means 取色、296 个生成主题）、age/SOPS 加密密钥、SSH 多机 fleet apply、自修复与亚秒级启动预算（CI 强制 Linux 150ms/macOS 200ms）。AI 部分：`dot ai` Bubble Tea 驾驶舱管理多个 agent CLI、只读 MCP 服务器（JSON-RPC 2.0 四工具）、MCP 白名单策略审计与 A2A agent card。安装走 SHA-256 校验脚本，另提供 Homebrew/AUR/Scoop/npm/源码途径。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 壁纸驱动主题：K-Means 聚类生成 296 个调色板，WCAG AAA 约束
-- dot-ai-tui 面板统一安装、运行、对话与计量多个 AI CLI 工具
-- 只读 MCP server（四个工具、五资源）供客户端审计工作站策略
-- Fleet 多节点管理与 drift 修复，亚秒级 shell 启动并在 CI 中设预算
+- 壁纸取色生成 296 个主题，WCAG AAA，随 OS 外观切换
+- dot ai 驾驶舱统一安装/运行/对话/计量多个 agent CLI
+- 只读 MCP 服务器与 mcp-policy 白名单审计
+- fleet SSH 多节点管理、漂移检测与 SLSA L3 供应链验证
 
 ## 适用场景
 
-- 在多台 macOS/Linux 机器间同步并声明式管理 shell 与工具链配置
-- 从一个界面集中管理 Claude、Codex、Copilot 等 AI CLI 工具
-- 为接入的 agent 限定 MCP server 白名单并做供应链审计
-- 用 age/SOPS/Keychain 策略加密管理工作站密钥
+- 用 chezmoi 统一管理 macOS/Linux/WSL/Windows 的开发机配置
+- 在一个界面里管理 Claude Code/Codex/Aider 等 AI CLI 工具
+- 通过 SSH 对多台工作站批量应用配置并检测漂移
 
 ## 场景标签
 
- · 领域:开发者工具/工作站配置管理
+ · 领域:开发者工具/开发环境配置
 
 ## 证据(README 行号)
 
-> L5:  Declarative dotfiles for macOS, Linux, WSL, and Windows-native
 > L91: |**`dot`** (`bin/dot` + `lib/dot`)|Bash dispatcher and shared library — lifecycle, diagnostics, themes, secrets, fl
+> L93: |**`dot-ai-tui`** (`defaults/dot_local/share/dot-ai-tui`)|Go Bubble Tea cockpit behind `dot ai`|Install, run, chat 
 > L175: |AI and MCP native|Agent profiles (`dot agent mode`), MCP policy and registry audit (`dot mcp`), agent card, check
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `389bd2813521` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `71088d4ba82b` · [字段定义](../../DATASET.md)*

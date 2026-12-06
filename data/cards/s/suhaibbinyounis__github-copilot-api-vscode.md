@@ -2,9 +2,9 @@
 
 ⭐ 137 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/suhaibbinyounis/github-copilot-api-vscode) · [官网](https://copilot-api.suhaib.in) · 个人维护
 
-**把 GitHub Copilot 等模型转为本地 OpenAI 兼容 API 的 VS Code 扩展**
+**开发者工具：将 GitHub Copilot 等模型封装为本地 OpenAI 兼容 API**
 
-一个 VS Code 扩展，在本机启动 API 服务器（默认 localhost:3030），自动发现 VS Code 中注册的模型（Copilot、Gemini Code Assist、Ollama 扩展及任何 vscode.lm API 扩展），暴露 OpenAI、Anthropic、Gemini 兼容端点及 MCP 工具调用端点，供 Cursor、LangChain、Aider 等 OpenAI 兼容工具调用。支持流式输出、多模型路由、可选 API key 认证、Cloudflare Tunnel 公网访问。依赖 VS Code 1.95+ 与已登录的 Copilot Chat 扩展，VS Code 关闭则网关停止。
+一个 VS Code 扩展，在本地启动 API 服务器（默认 localhost:3030），将 VS Code 中注册的 AI 模型（GitHub Copilot、Gemini Code Assist、Ollama 扩展及任何 vscode.lm 扩展）自动发现并暴露为 OpenAI 兼容端点。提供 /v1/chat/completions、/v1/messages（Anthropic 兼容）、/v1beta 生成端点（Gemini 兼容）、模型列表、工具与 MCP 端点，支持流式输出与多模型路由。依赖 VS Code 1.95+ 与已登录的 Copilot Chat 扩展，VS Code 需保持运行。请求在本机处理，提示词不离开本机；遥测匿名且可关闭。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自动发现 VS Code 内所有注册模型并暴露于 GET /v1/models
-- 同时提供 OpenAI、Anthropic、Gemini 兼容端点与 MCP 工具调用
-- 支持 Cloudflare Tunnel 一键公网暴露与可选 Bearer 认证
-- 提供 copilot-* 模型别名以规避 Cursor 模型名拦截
+- 自动发现 VS Code 中注册的所有 AI 模型并暴露于 GET /v1/models
+- 提供 OpenAI、Anthropic、Gemini 三种兼容端点，支持流式输出
+- 暴露 /v1/tools 与 MCP 端点，可列出并调用工具
+- 支持 API key 认证、Host/Origin 校验及 Cloudflare Tunnel 公网访问
 
 ## 适用场景
 
-- 让 Cursor 使用 Copilot、Gemini 或本地 Ollama 模型作后端
-- 本地运行 LangChain/AutoGPT/CrewAI agent 而不另付 API 费用
-- 把 WhatsApp/Telegram 等消息平台的 Clawdbot 机器人接上 Copilot 模型
-- 通过隧道在手机或远程设备上访问本机模型 API
+- 让 Cursor/LangChain/Aider 等 OpenAI 兼容工具使用 Copilot 订阅内的模型
+- 本地运行 LangChain/AutoGPT/CrewAI agent 而不额外购买 API key
+- 将 Copilot 模型接入 WhatsApp/Telegram/Discord/Slack 机器人
+- 通过隧道在手机等外部设备上访问本地 API
 
 ## 场景标签
 
@@ -39,8 +39,9 @@
 ## 证据(README 行号)
 
 > L1: GitHub Copilot API Gateway
+> L5:  Use GitHub Copilot, Gemini, Ollama & any VS Code AI — like any other API.
 > L6:  One extension. Zero API keys. Auto-discovers every model. Works with LangChain, Cursor, Aider, and 50+ tools.
-> L106: All models are exposed at `GET /v1/models` and routable via the `model` field in any request. No config changes ne
+> L97: This gateway **auto-discovers all AI models** registered in VS Code — not just Copilot.
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e48bbe3e5902` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `145c93243415` · [字段定义](../../DATASET.md)*

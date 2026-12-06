@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/HLT-ISTI/QuaPy) · 组织维护
 
-**Python 量化学习框架：估计样本中的类别占比**
+**Python 量化估计框架：估计测试集类 prevalence**
 
-面向 quantification（监督式占比估计/learning to quantify）任务的开源 Python 框架。围绕“数据样本”概念组织，提供基线与进阶量化方法（Classify-&-Count 变体、EM、HDy、QuaNet、集成等）、量化导向的模型选择、多种评估指标（AE/RAE/KLD 等）与评估协议，内置 32 个 UCI 数据集、多个情感数据集及 LeQua 竞赛任务，支持自助法与贝叶斯不确定性量化，并附可视化工具。经 pip 安装，供科研与实验使用。
+QuaPy 是面向量化学习（supervised prevalence estimation）的开源 Python 框架，围绕数据样本概念实现量化工作流的核心环节：基线与进阶量化方法、面向量化的模型选择、评估指标与评估协议，并提供常用数据集与结果可视化工具。通过 pip 安装，依赖 scikit-learn、numpy、scipy 等；QuaNet 方法需 pytorch。适合从事量化方法研究与实验的科研人员。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 实现多种量化方法（CC 变体、EM、HDy、QuaNet、量化集成等）
-- 内置 32 个 UCI 数据集与多个情感/图像/LeQua 数据集
-- 提供量化导向的模型选择与 APP/NPP 等采样评估协议
-- 支持自助法与贝叶斯置信区间的不确定性量化
+- 实现多种量化方法（Classify-&-Count 变体、EM、HDy、QuaNet、集成方法等）
+- 支持采样生成评估协议（APP、NPP 等）与常用量化评估指标
+- 内置多类数据集：UCI、Twitter 情感量化、LeQua 竞赛任务、图像/文本预生成嵌入
+- 基于 bootstrap 与贝叶斯方法的不确定性量化支持
 
 ## 适用场景
 
-- 在类别先验偏移场景下估计测试样本的类别占比
-- 复现与评测量化方法并比较评估指标
-- 开展量化学习研究实验与结果可视化
+- 在先验概率偏移场景下估计测试集的类 prevalence
+- 复现或对比量化方法并使用标准化评估协议
+- 使用 LeQua 竞赛数据集开展量化实验
+- 对量化结果做置信区间等不确定性分析
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 ## 证据(README 行号)
 
 > L5: QuaPy is an open source framework for quantification (a.k.a. supervised prevalence estimation, or learning to quanti
-> L8: QuaPy is based on the concept of "data sample", and provides implementations of the
 > L63: * Implementation of many popular quantification methods (Classify-&-Count and its variants, Expectation Maximizatio
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `87b6fb7a63d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b81a46ded2e2` · [字段定义](../../DATASET.md)*

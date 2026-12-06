@@ -2,15 +2,15 @@
 
 ⭐ 2,189 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alfredfrancis/ai-chatbot-framework) · 个人维护
 
-**自托管团队 AI agent：每人一个带私有沙盒电脑与技能的助手**
+**自托管团队 AI agent 平台：每人一个带私有沙盒与文件的助手**
 
-自托管的 AI agent 平台，面向团队中每个成员提供独立助手：每人拥有一个 Docker 沙盒工作区（文件、代码执行）、可编辑的记忆文件、Agent Skills 格式的技能、MCP 应用连接与定时任务。agent 循环含四个工具、并行工具调用、上下文压缩与 steering；支持子 agent 并行。模型可插拔（默认 Claude，可配 OpenAI/Ollama 等），用户可自带 key。部署基于 Docker Compose/Caddy/PostgreSQL/Redis，提供 Helm chart 与 Kubernetes 沙盒模式，含成员角色、邀请、月度预算与沙盒安全机制（gVisor、egress 防火墙）。
+自托管的多用户 agent 平台，前身是意图/实体 NLU 聊天机器人构建器，Version 2 重构为 agent。每个用户拥有独立 Docker 沙盒（持久 /workspace、资源限制、gVisor 隔离）、文件、技能、MCP 应用连接与定时任务。agent 循环含 read/write/edit/bash 四工具、子 agent 并行、context compaction、steering；记忆以 context.md/memory.md 文件维护。内置成员/角色管理、月度预算、邀请注册、水平扩展（Caddy+PostgreSQL+Redis）与 Kubernetes Helm 部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每用户独立 Docker 沙盒工作区，gVisor 隔离与出站防火墙
-- Agent Skills 开放格式，内置 11 个技能，支持自建
-- 文件化记忆（context.md/memory.md）与后台自动更新
-- Agent Client Protocol over WebSocket，编辑器与应用可接入
+- 每用户独立沙盒容器（gVisor、非 root、egress 防火墙）
+- 支持 Claude/OpenAI/Ollama/vLLM/LiteLLM 等 LangChain 聊天提供商，可自带 key
+- Agent Skills 格式技能（内置 11 个）与本地/远程 MCP 应用连接
+- Agent Client Protocol over WebSocket 开放协议，编辑器与应用可接入
 
 ## 适用场景
 
-- 团队自托管统一的 AI 助手，成员数据互相隔离
-- 让 agent 读写文件、运行代码并连接 Linear/Notion/Jira 等应用
-- 设置定时任务让 agent 在指定时间自动执行提示
+- 团队自托管 AI 助手，每人数据隔离在自己沙盒
+- 通过 MCP 连接 Notion/Jira/Linear 等应用让 agent 代为操作
+- 按 cron 提示词定时跑后台任务
+- 为成员设置月度用量预算与角色管理
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A self-hosted AI agent for everyone on your team.
 > L25: Most agent tools are built for developers. This one is built for people who just want work done: they type
-> L37: - **A small, fast agent loop.** Four tools (`read`, `write`, `edit`, `bash`), parallel tool calls,
+> L33:  OpenRouter, vLLM, LiteLLM or any other LangChain chat provider. Users can
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d3ee5903198e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c91f4442fce7` · [字段定义](../../DATASET.md)*

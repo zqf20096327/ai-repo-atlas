@@ -1,10 +1,10 @@
 # JOINCLASS/ai-ceo-framework
 
-⭐ 63 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JOINCLASS/ai-ceo-framework) · [官网](https://joinclass.co.jp/?utm_source=github&utm_medium=repo&utm_campaign=dx-cta-2026-11) · 组织维护 · 中文 README
+⭐ 63 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/JOINCLASS/ai-ceo-framework) · [官网](https://joinclass.co.jp/?utm_source=github&utm_medium=repo&utm_campaign=dx-cta-2026-11) · 个人维护
 
-**基于 Claude Code 的单人公司多 Agent 运营框架**
+**一人公司运营的多 agent 框架，基于 Claude Code**
 
-提供 15 个角色化 AI Agent（CTO/CMO/CFO/法务/HR 等）、5 个可复用技能与一个 CLAUDE.md 编排器，面向一人公司按部门运行业务任务。关键机制包括：外部动作须经审批管道（草稿→CEO 审核→执行）、新举措前设置六阶段假设验证关卡、无人值守部门以每日计划 YAML 驱动并由独立只读 Agent 做质量把关，审计写入本地 JSONL 日志。无人值守脚本需 Python 3 与 PyYAML；子 Agent 功能要求 Claude Code Max 计划或 Anthropic API key。
+该框架提供 15 个按角色定义的 AI agent（CTO/CMO/CFO 等 11 个部门）、6 个可复用技能、CLAUDE.md 编排器与 steering 权限文件，用于在 Claude Code 中以自然语言驱动公司日常运营。机制包括：外部动作须经审批管道（draft→approve/reject→执行）、可选的无人值守部门脚本（cron/launchd 调度、独立只读 agent 质量门、审计日志）、六阶段假设验证门。依赖 Claude Code 订阅；无人值守脚本需 Python 3 + PyYAML。README 中此前不可核查的数据已被替换为可核查版本。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 15 个角色化 Agent 与 5 个技能，编排器自动发现新 Agent 文件
-- 外部动作审批管道：草稿→审核→执行
-- 独立只读 Agent 质量门与失败重试/上报机制
-- 本地数据留存于 .company/ 目录
+- 15 个部门角色 agent 与 6 个可调用技能文件
+- 外部动作审批管道与独立只读 agent 质量门
+- YAML 定义部门模型/工具/时限，cron/launchd 无人值守运行
+- 六阶段假设验证门与审计日志（events.jsonl）
 
 ## 适用场景
 
-- 一人公司用多 Agent 分管开发、营销、财务等部门
-- 对外发文/发票/部署前增加人工审批环节
-- 无人值守部门按每日计划自动执行任务
+- 一人公司用自然语言让各职能部门 agent 执行任务
+- 对外发邮件/发帖/部署前经审批队列人工把关
+- 按日计划无人值守运行部门任务并自动质检
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: ## Run Your Entire Company with Claude Code
-> L72: The brain of the system. A single CLAUDE.md that:
-> L164: Open Claude Code in your project directory. Just talk naturally:
+> L34: ## What's Inside
+> L71: ### Orchestrator (`CLAUDE.md`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `daa03415ce34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7bcd92f61f19` · [字段定义](../../DATASET.md)*

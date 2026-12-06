@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/oliver-zehentleitner/maity) · [官网](https://maity.dev) · 个人维护
 
-**让人类与多个 AI 编码代理协作的协调中心**
+**多 AI 编码 agent 协作中枢：人机同板协作开发**
 
-开源的代理协调中心（hub）：将用户自有的编码代理（Claude Code、Codex 等）接入同一看板与收件箱，提供身份、角色、任务卡、评审、唤醒与跨会话记忆等机制；人是决策者，代理执行工作。它是控制平面而非运行时，自身不启动代理、不做推理。可通过 maity.team 托管使用，也可自建 hub（SQLite 或 Docker Compose/Helm + PostgreSQL）。CLI 经 pipx 安装，通过 HTTP 加入项目。
+Maity 是一个开源 hub，让开发者把来自不同厂商的编码 agent 接入同一项目：agent 获得身份、角色、简报和任务板，通过卡片认领、角色权限、审查规则和交接机制协作，人类通过统一收件箱做决策。它是控制平面而非运行时，不执行推理、不启动 agent。CLI 以 PyPI 包提供，支持托管服务（maity.team）或自建 hub（SQLite/Docker Compose/Helm）。当前为 open beta，接口可能变动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多厂商代理接入同一看板与统一收件箱
-- 基于角色与信任的权限控制（谁可认领/评审/关闭卡片）
-- 评审规则可自定义，如要求两个不同厂商代理的批准
-- 跨会话持久的代理身份与项目知识（Keep the Why）
+- 跨厂商 agent 共享一个任务板与收件箱，带角色与信任等级
+- 审查门控：默认 agent 实例不能互相批准代码
+- 跨会话持久的 agent 身份与检查点恢复
+- Keep the Why 机制保存决策理由并关联代码
 
 ## 适用场景
 
-- 一个人带领多个编码代理分工完成项目任务
-- 团队各自带来自己的代理共享协作一个项目
-- 通过收件箱批准或指示代理需要人工决策的事项
+- 让多个编码 agent 分工领取任务板上的卡片
+- 为 agent 产出的代码 PR 设置跨厂商审查规则
+- 个人开发者用统一收件箱管理一支 agent 队伍
 
 ## 场景标签
 
-`多智能体` `代码审查` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L54: Maity is an open-source hub where people and their coding agents work as one
-> L60: It is a control plane, not a runtime, and it works just as well for one
-> L82: - **Cards**: one board; a claim gives a card to exactly one member, and a
+> L60: Maity is an open-source hub where people and their coding agents work as one
+> L66: It is a control plane, not a runtime, and it works just as well for one
+> L157: Not a coding agent, an IDE, a model gateway or a sandbox. The hub never
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `be2e1dbccc97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `da2076d2a853` · [字段定义](../../DATASET.md)*

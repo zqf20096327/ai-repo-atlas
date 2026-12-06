@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JUNERDD/Atd) · [官网](https://atd.best) · 个人维护
 
-**macOS 开源 AI 桌面 Agent：模型、MCP、computer use 集于一个面板**
+**macOS 开源 AI 桌面 Agent：对话、电脑操作与 MCP 工具**
 
-面向 macOS 15+（Apple silicon 与 Intel）的开源桌面 AI Agent 应用。通过 ⌘⇧⇧Space 唤起面板，支持选中文本、截图/录屏标注、文件附件等上下文输入，接入云端或本地模型与 MCP 工具，执行 computer use（网页与 Mac 应用操作）、定时/触发自动化、子 Agent、技能与个人小应用构建。自带运行时无需 Node.js；DMG 安装包经 Apple 签名公证；MIT 许可，内嵌组件保留各自许可证。
+面向 macOS 15+（Apple silicon 与 Intel）的桌面 AI Agent 应用：通过 ⌘⇧Space 呼出面板，将云端或本地模型、MCP 工具、插件、computer use 与本地上下文整合到一个小型桌面面板中。支持选中文字、截图/录屏标注、Chrome 页面提问、任务流式跟踪、自动化调度（定时/文件夹触发/空闲运行）与个人小应用构建。以 DMG 安装包分发，经 Apple 签名公证，无需安装 Node.js。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 接入云端、本地（Ollama/LM Studio/llama.cpp/vLLM）与自定义 provider，可保存模型别名
-- Computer use：请求授权后在网页与 Mac 应用中执行指针/键盘操作
-- 自动化：定时提示、文件夹变更触发、空闲时运行，内存每日整理
-- 截图标注、选中文本就地改写、个人应用（My apps）构建
+- 支持接入云端/本地模型：ChatGPT 登录、API key、Ollama、LM Studio、llama.cpp、vLLM
+- Computer use：经用户授权操作网站与 Mac 应用，Chrome 扩展限定自身标签组
+- 截图标注、长图拼接、带步骤检测的录屏与本地解说
+- 插件系统（skills/subagents/MCP/hooks）与定时、文件夹触发的自动化
 
 ## 适用场景
 
-- 在任意应用中选中文本就地调用 AI 改写或解答
-- 让 Agent 代为操作网页和 Mac 应用完成任务
-- 定时或基于文件夹变化自动执行工作流
-- 把日常小工具描述成可反复打开的个人应用
+- 在桌面随时呼出面板向模型提问并附截图或文件
+- 让 Agent 在授权范围内操作网页和 Mac 应用完成任务
+- 配置定时或文件夹触发的自动化工作流
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **A quiet, open-source AI desktop agent for macOS** — _anything, anytime, anywhere, to do._
-> L50: - **Use your models.** Connect cloud, local, and custom providers—including ChatGPT plan sign-in, API keys, cloud s
+> L51: - **Use your models.** Connect cloud, local, and custom providers—including ChatGPT plan sign-in, API keys, cloud s
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1717564148f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b5602ab9905a` · [字段定义](../../DATASET.md)*

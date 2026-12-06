@@ -1,10 +1,10 @@
 # AtlasFO/Atlas-Community
 
-⭐ 93 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/AtlasFO/Atlas-Community) · [官网](https://www.dfir-systems.de) · 组织维护
+⭐ 93 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/AtlasFO/Atlas-Community) · [官网](https://www.dfir-systems.de) · 个人维护
 
-**自主 DFIR 取证调查 agent：对磁盘/内存/日志跑完整调查**
+**面向 DFIR 取证人员的自主调查 agent，输入证据输出报告**
 
-面向数字取证与应急响应（DFIR）从业者的自主调查 agent：输入磁盘镜像、内存转储或日志导出，自动完成磁盘分诊、内存取证、Windows 工件解析、IOC 富化、YARA 狩猎与时间线构建，产出结构化报告与可点击的审计链路，每条结论可回溯到产生它的工具调用。由五个模型角色分工（分析师、阶段主管、对抗性审阅者、报告撰写者、运行评审者）。支持任意 OpenAI 兼容后端及 Anthropic、Ollama、vLLM 等；需 Python 3.11+、Ubuntu 24.04/Debian 12，安装脚本自动配置取证工具链；许可证为 PolyForm 非商业/免费试用双许可。
+Atlas 是一个数字取证与事件响应（DFIR）agent：接受磁盘镜像、内存转储或日志导出，自主运行磁盘分诊、内存取证、Windows 工件解析、IOC 富化、YARA 狩猎与时间线构建等阶段，返回结构化报告与可点击的审计轨迹，每个发现链接到产生它的工具调用。五类模型角色分工，含对抗性审查角色；报告支持英文/德文，输出 Markdown/HTML/PDF。需 Python 3.11+，支持 Ubuntu 24.04/Debian 12，许可证为 PolyForm Noncommercial 或 Free Trial。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 端到端自主调查：分诊、分析、报告分阶段自动执行
-- 五模型角色分工，含对抗性审阅者挑战每条结论
-- 每条发现回溯到工具调用的审计链路
-- 支持任意 OpenAI 兼容后端与 Anthropic 原生 API
+- 自主运行端到端 DFIR 调查，阶段间无需逐步确认
+- 五类模型角色分工，含对结论的对抗性审查
+- 每个发现链接到产生它的工具调用，覆盖率台账记录未分析内容
+- 支持任意 OpenAI 兼容后端、Anthropic Messages API 与 Telekom LLM Hub
 
 ## 适用场景
 
-- 对磁盘镜像或内存转储跑自动取证调查并出报告
-- 取证团队通过 Web 仪表盘跟踪调查过程与发现
-- 用 YARA 规则对证据做威胁狩猎
+- 对磁盘镜像或内存转储运行自动化取证分诊
+- 事件响应中构建时间线并富化 IOC 指标
+- 用 YARA 规则狩猎恶意样本并生成响应计划
+- 在仪表盘中追溯每个发现背后的证据链
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  An autonomous DFIR agent. Point it at the evidence and get back an investigation that shows its work.
 > L20: Atlas is a Digital Forensics and Incident Response (DFIR) agent. Point it at disk images, memory dumps or log expor
+> L42: - **Investigates end to end.** Triage, collection, analysis and report run as phases, with no prompt for confirmati
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `ff6063f9a448` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9c889354c8bc` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 103 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wansui976/CoursePilot) · [官网](https://wansui976.github.io/CoursePilot/) · 个人维护 · 中文 README
 
-**面向网课学习者的本地优先 AI 学习工作台**
+**本地优先的 AI 网课学习工作台：字幕笔记脑图问答复习一体**
 
-基于 Tauri（React+Rust）的本地优先学习应用：导入 B 站、YouTube、本地文件或网盘中的课程视频后，自动走完语音识别、字幕纠错、章节划分、笔记、脑图、练习题与课件 OCR 的处理流水线；提供带时间戳与课件页码出处的课程问答、FSRS-4.5 间隔复习、费曼复述与拍题找讲解。语音识别支持 SenseVoice/Qwen3-ASR 本地模型，LLM 通过用户自己的 API Key（支持 OpenAI 兼容、Anthropic、Gemini、Ollama、Azure 五种协议）调用；全部资料存本地。提供 macOS/Windows/Android/iOS 安装包。
+基于 Tauri（Rust + React）的开源跨平台桌面/移动应用，将课程视频自动转成学习资料：本地或云端语音识别生成字幕，AI 生成章节、笔记、脑图、课件 OCR 与练习题，问答回答带时间戳与课件页码出处，内置 FSRS-4.5 间隔复习与错题本。支持 B 站/YouTube/网盘/本地文件导入、多设备 WebDAV 同步、费曼复述与拍题找讲解。MIT 许可，提供 macOS/Windows/Android/iOS 安装包，需用户自配大模型 API Key，本地转写与 OCR 路径可完全离线。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 导入一节课自动生成章节、笔记、脑图、练习题、知识点，可改可导出
-- 本地语音识别（SenseVoice/Qwen3-ASR，电脑端可用显卡加速）与 PaddleOCR 本地课件识别
-- 问答与要点均带时间戳/课件页码出处，FSRS-4.5 间隔复习与错题本
-- 通过自有 WebDAV 网盘在四端间同步，支持局域网直连播放
+- 本地 SenseVoice / Qwen3-ASR（llama.cpp 引擎，Metal/Vulkan 加速）离线语音识别
+- 问答与笔记带时间戳和课件页码出处，可跳回原片
+- FSRS-4.5 间隔复习、错题本、记忆曲线与 Anki 导出
+- 课件自动截页 OCR（PaddleOCR/系统 OCR），Obsidian/MCP 集成
 
 ## 适用场景
 
-- 批量导入 B 站课程/合集，自动生成笔记、脑图与练习题
-- 对整门课提问并跳转到视频出处核对讲解
-- 用间隔复习卡片和错题本巩固课程知识点
-- 本地离线转写课件与音频，学习数据不出本机
+- 把 B 站课程批量导入并自动生成笔记、脑图和练习题
+- 本地离线转写网课视频并做带出处问答
+- 用间隔复习卡和错题本巩固课程知识点
+- 在手机与电脑间同步学习进度和复习卡
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L7: 开源、本地优先的 AI 网课学习工作台：导入一节课，得到字幕、笔记、脑图、课件 OCR、练习题，
-> L39: - 🔒 **数据留你手里**：资料全部存在本地，用你自己的 API Key；只用本地转写和 OCR 的话可以完全离线。
-> L184: 2. **配一个大模型**：在 **设置 → 大模型** 填一个API Key（DeepSeek 等都行），解锁全部AI 功能。
+> L83: - **本地识别用上显卡**：电脑上的 Qwen3-ASR 换成 llama.cpp 引擎，Mac 走 Metal、Windows 走 Vulkan（N 卡、A 卡、核显都行），没有能用的显卡会自动改用 CPU。识别模型的存放位置
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `48d171c178e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bd2bf3c62107` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 78 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/rossoctl/context-guru) · [官网](https://rossoctl.github.io/context-guru/) · 个人维护
 
-**为 AI 编码 agent 优化上下文以降低 token 成本与延迟**
+**为 AI 编码代理做上下文与缓存优化以降低 token 成本**
 
-以代理（proxy）加插件形式工作的上下文工程工具：通过削减冗余工具输出、折叠被取代的运行、压缩历史轮次以及保持 prompt cache 热度来降低 agent 的 API 开销。以五级预设（off 至 ultrahigh）提供渐进的省费策略，其中确定性裁剪不调用模型，更高档位引入辅助模型做相关性筛选与摘要。提供状态栏实时显示节省金额、缓存时钟与上下文占用，以及 insights 命令输出节省归因。当前支持 Claude Code，Codex、Pi、OpenCode 为实验性支持。
+以代理层/插件形式接入 Claude Code 与 Codex 等 AI 编码客户端，通过两条路径降低代理流量成本：减少携带的上下文（裁剪工具输出、折叠过时运行、接近窗口上限时压缩摘要），以及降低仍需携带内容的费用（保持 prompt 缓存温热、拆分易变尾部使系统提示可缓存）。提供 off 到 ultrahigh 六档预设，其中 medium 及以上会调用廉价模型做相关性保留与后台摘要；ultrahigh 为实验性的工具延迟加载。包含状态栏实时节省展示、insights 分析命令与仪表盘，用 Go 编写（仓库语言标签 Go，badge 显示 Go 1.26），以 Apache-2.0 许可发布。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 两级优化路径：少携带上下文 + 让保留内容保持可缓存
-- off/conservative/medium/high/xhigh/ultrahigh 六档努力阶梯预设
-- 状态栏实时显示节省金额、cache 时钟、上下文填充与 keep-alive
-- /context-guru:insights 输出节省归因、缓存未命中原因与未用工具成本
+- off 至 ultrahigh 六档预设的努力阶梯，逐级叠加裁剪与压缩策略
+- 多种缓存保温策略（auto 心跳 ping、1 小时层级写入）
+- 状态栏实时展示节省金额、缓存时钟与上下文填充，insights 命令输出节省明细
+- 支持 Claude Code 与 Codex（实验性）、OpenCode 与 Pi（实验性）
 
 ## 适用场景
 
-- 为 Claude Code 会话降低长周期开发中的 API 账单
-- 排查携带大量从未使用的工具定义造成的缓存开销
-- 管理多个 subagent 会话的上下文与缓存策略
+- 降低 AI 编码代理会话的 API 账单成本
+- 分析代理会话中未使用工具与缓存失效带来的开销
+- 长会话中在接近上下文窗口上限时自动压缩历史
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 工具链
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **Provider-agnostic context engineering for LLM agents.**
-> L14: context-guru cuts the token cost of your agent's traffic in two ways: **carry less context**
-> L97: Claude Code applies the change at the next proxy start; Codex restarts its owned proxy after the
+> L23: Context Guru saves 15–35% of your API cost in four ways: smaller tool outputs (~1%), tool search for MCP and skills
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `409cba15835f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b53a0a480445` · [字段定义](../../DATASET.md)*

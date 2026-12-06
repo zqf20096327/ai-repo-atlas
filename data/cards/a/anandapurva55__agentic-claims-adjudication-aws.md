@@ -2,9 +2,9 @@
 
 ⭐ 160 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/anandapurva55/agentic-claims-adjudication-aws) · [官网](https://anandapurva55.github.io/agentic-claims-adjudication-aws/) · 个人维护
 
-**面向车险理赔审核员的多智能体理赔裁决系统**
+**面向车险理赔审核员的多 Agent 辅助理赔系统（AWS）**
 
-部署在 AWS 上的车险理赔裁决全栈系统：读取理赔表单、维修估价与损伤照片，对照保险条款给出 approve/deny/refer 建议，最终决定始终由人做出。机制上以 Strands Agents 编排多个 Bedrock 模型驱动的 agent，经 MCP 提供工具，用 Bedrock Knowledge Bases 做 RAG 条款检索，AgentCore Memory 记录纠正教训，Guardrails 过滤注入文本；由普通代码的规则引擎计算赔付金额，API 拒绝无人工记录的裁决。前端 React/TypeScript，后端 FastAPI，AWS CDK 定义全部资源。
+部署在 AWS 上的全栈车险理赔裁决系统：四个由 Strands Agents 编排的 Agent 运行在 Bedrock 的 Claude 与 Nova 模型上，通过 MCP 做保单与记录查询、RAG 检索保单条款、AgentCore Memory 记住审核员纠正，Bedrock Guardrails 隔离注入指令；规则引擎（非模型）产出赔付建议，每单必由人工做最终决定并留审计记录。前端 React，后端 FastAPI 于 ECS Fargate，用 CDK 部署；README 另提供无 AI 的 GitHub Pages 演示。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多 agent 编排（Strands）+ MCP 工具 + RAG 条款检索 + AgentCore 记忆
-- 模型判定、规则引擎决策，API 强制要求人工裁决记录
-- Bedrock Guardrails 提示注入过滤、PII 检测与拒答主题
-- GitHub Pages 提供无服务器交互演示（AI 关闭，回放规则基线）
+- Strands Agents 编排四 Agent：Intake、Coverage、Investigator、Adjudicator，各带限定工具
+- 确定性规则引擎产出决定与计算，模型仅写备忘录；每单必有人工决定
+- QLoRA 微调 Qwen2.5-3B 于 SageMaker，未见措辞集准确率 65%→88%
+- 含 Guardrails 注入隔离、MCP 工具接入与 RAG 条款检索（Bedrock Knowledge Bases/S3 Vectors）
 
 ## 适用场景
 
-- 车险理赔员对照保险条款审核理赔材料
-- 多 agent 编排架构在保险裁决场景的参考实现
-- 带人工审核环节的 AI 决策流程落地
+- 车险理赔审核中自动读理赔包并比对保单排除条款
+- 需要每单留人工决定与审计痕迹的保险理赔流程
+- 多 Agent 加 MCP/RAG/记忆的参考架构搭建
 
 ## 场景标签
 
-`多智能体` `RAG` · 领域:Agent 开发
+`RAG` `微调` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L25: This project helps an insurance adjuster decide a motor insurance claim. A claim arrives as a claim form, a repair 
-> L30: 4. **A team of AI agents reads the claim.** **Strands Agents** does the orchestration. It builds each agent on a mo
-> L33: 7. **A person decides.** The recommendation appears in the app as it is produced. The adjuster accepts it, override
+> L27: This project helps the adjuster do that. AI agents read the claim and check it against the policy, rules recommend 
+> L29: Four agents, orchestrated with **Strands Agents**, run on Claude and Amazon Nova models through **Amazon Bedrock**.
+> L113: 8. **Adjudicator.** The deterministic rules engine, written in **Python**, applies the rules in precedence order a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `956aaa65268d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8ef18ed61b24` · [字段定义](../../DATASET.md)*

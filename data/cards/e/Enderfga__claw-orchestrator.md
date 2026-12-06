@@ -2,9 +2,9 @@
 
 ⭐ 642 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护
 
-**为开发者统一运行多家编码 agent CLI 的编排运行时**
+**多编码代理引擎的统一运行时：跨引擎编排、验证与接管**
 
-一个把 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A agent 作为持久会话运行在同一运行时之下的工具：跨引擎委派、计划与执行分离、用量限额时回退到下一引擎、写仓库会话排队轮流执行。完成判定由运行时执行 agent 不可编写的验收检查（命令、HTTP 探针、截图、diff 策略），并记录每轮的模型、token 与成本，支持 maxBudgetUsd 预算上限。提供 CLI、仪表盘、MCP server、ACP agent、OpenAI 兼容端点与 TypeScript SDK。需 Node 22+ 且至少装好并登录一个引擎 CLI。
+以 npm 包形式提供的无头运行时，将 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode、任意 ACP/A2A 代理作为持久会话统一到一套 API 与 CLI 标志之后。支持跨引擎委派、一模型规划另一引擎执行、用量限额时自动切换引擎的会话接管、多引擎群聊 swarm、每轮模型/token/成本账本与 maxBudgetUsd 支出上限。运行结果须由运行时执行、代理无法编辑的验收检查（命令/HTTP 探针/diff 策略等）通过才计为 verified。需 Node 22+ 且至少安装并登录一个引擎 CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 跨引擎委派、计划/执行分离与用量限额时携带上下文回退
-- 由运行时执行、agent 无法改写的验收合同（verified/refuted/unverified 判定）
-- 跨引擎每轮账本（模型、token、成本、CLI 版本）与 maxBudgetUsd 预算上限
-- 多形态接入：CLI、MCP server、ACP agent、A2A、OpenAI 兼容端点、TypeScript SDK
+- 一套 API/CLI 统一 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 等引擎
+- 跨引擎 delegation、executor（一模型规划另一引擎执行）与 fallbackEngines 会话接管
+- 由运行时执行的验收检查，结果分 verified/refuted/unverified，代理不可编辑
+- 提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK
 
 ## 适用场景
 
-- 在多台编码 agent CLI 之间分发和委派同一任务
-- 用一个模型规划、另一个引擎执行编码工作
-- 给 agent 任务设置预算上限并审计每轮成本
-- 用量限额时自动把会话切到备用引擎继续进行
+- 让不同厂商的编码代理在同一任务中协作与互相委派
+- 一个引擎到达用量限额时把会话迁移到另一引擎继续
+- 无人值守长时间运行代理并强制通过独立验收检查
+- 用统一账本追踪多引擎各轮的模型、token 与成本
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L18: **Claw Orchestrator** runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode, any
-> L65: - 🔌 **Fits your tools**: a CLI, an MCP server, an ACP agent for editors, an A2A agent, an OpenAI-compatible endpoin
-> L75: Requires Node 22+ and at least one engine CLI installed and logged in (`claude`, `codex`, `agy`, `grok` or `opencod
+> L5:  A Unified Runtime for Coding Agent CLIs
+> L72: subagents and Codex's parallel attempts stay within one vendor. Claw Orchestrator is a headless runtime underneath:
+> L175: |**Multi-engine runtime**|One interface and one set of CLI flags over the engines above, any ACP agent, and custom
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7fa5e98a83f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5e27b115f4ee` · [字段定义](../../DATASET.md)*

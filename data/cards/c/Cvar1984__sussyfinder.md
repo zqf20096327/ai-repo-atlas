@@ -2,9 +2,9 @@
 
 ⭐ 78 · PHP · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Cvar1984/sussyfinder) · 个人维护
 
-**给站长扫描 PHP 目录找 webshell 后门的单文件工具**
+**给网站运维者扫查 PHP 后门 webshell 的单文件扫描器**
 
-以单个 PHP 文件形式部署的 Web 应用，递归扫描目录中的 PHP 及相关文件并逐个分析恶意代码：token 模式匹配、结构检测（变量调用、字符串拼接函数名、反引号执行等）、Shannon 熵、稳健 Z-score 异常检测、MD5 黑白名单，并通过 WordPress 等官方校验和 API 将与官方发布一致的文件标记为 VERIFIED。内置 4 KB 逻辑回归 ML 模型（浏览器端运行）为威胁评分加分。面向共享主机构建，含限流重试与分页扫描。注意：被拉黑的文件会被自动删除。
+单文件 PHP 扫描器：将 main.php 放到主机上用浏览器打开即可扫查目录中的 webshell。服务器逐页读取并分词 PHP 类文件，浏览器端以加权规则、小型神经网络 ML 模型与全站统计（字节熵、稳健 Z-score）计算威胁分并排序。黑名单 MD5 命中即删除文件，无登录鉴权，需用后即删。兼容 PHP 4.3 至 PHP 8，无外部依赖，通过校验和与 TLS 下载白名单、黑名单与模型文件。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 PHP 文件、无外部依赖，支持 PHP 4.3 至 8
-- token/结构/熵/稳健 Z-score/MD5 黑白名单多层检测
-- 通过官方 checksum API 校验 57 个 CMS/框架的发布文件
-- 支持 property 查询语法、时间邻近搜索与联动图表
+- 规则分 + int8 量化小型神经网络 ML 分的组合打分
+- 字节熵与稳健 Z-score 的全站异常检测（mtime/ctime 差、稀有属主）
+- 兼容 PHP 4.3 至 PHP 8，自动适应 disable_functions、无 cURL 等主机差异
+- 支持属性、正则与时间范围过滤的结果搜索语法
 
 ## 适用场景
 
-- 排查共享主机站点被植入的 PHP 后门
-- 扫描 WordPress 等站点目录定位可疑文件
-- 用 ctime-mtime 差值与邻近搜索追查入侵者放置的文件
+- 共享主机被植入 webshell 后定位可疑 PHP 文件
+- 入侵取证中按 ctime/mtime 异常与稀有属主排查被改动文件
+- 用黑名单与厂商校验和清理已知恶意文件
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: PHP web application that scans a directory for PHP and related files and analyses each one for malicious code.
-> L20: * **Tiny ML model**: a 4 KB logistic regression over hashed token features, run in the browser. Its score adds poin
+> L5: SussyFinder finds webshells and other malicious PHP on a web server. It is one PHP file: drop it on the host, open i
+> L93: `mlFeatures()` turns a file's tokens into short strings (token-type bigrams, called function and variable names, th
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2bbc3732c899` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a505f7c580cc` · [字段定义](../../DATASET.md)*

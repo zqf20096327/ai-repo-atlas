@@ -2,9 +2,9 @@
 
 ⭐ 638 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 个人维护
 
-**全栈快速开发框架：前端、后端、云基建一体化搭建**
+**全栈开发框架：一站式开发前端、后端、桌面应用与云基础设施**
 
-Stacks 是一个约定优于配置的全栈开发框架，覆盖 Web、桌面（托盘）、iOS/Android 应用、Serverless 与传统 API、云基建创建维护、CLI、框架无关组件库及 CI/CD 发布管理。运行时依赖 Pantry 工具链（安装并固定 Bun、Git、SQLite），核心日常操作收敛到单一 buddy CLI。后端引擎含 AI 集成与基础模型微调能力，另提供教 Claude Code、Codex、Cursor 各子系统工作方式的 agent skills。当前处于 1.0 前的活跃开发期，可能有破坏性变更。
+Stacks 是一个约定优于配置的全栈开发框架，包含前端引擎（组件、UI Kit、路由模板、桌面/移动端）、后端引擎（API、ORM、缓存、队列、通知、支付）与云引擎（serverless、CDN、域名、部署管理、基础设施即代码）。通过统一的 Buddy CLI 驱动开发、构建、测试、迁移与部署流程，支持将 Web 应用转为桌面/托盘/移动应用。要求通过 Pantry 工具链管理 Bun、Git、SQLite 等依赖，当前仅支持 macOS/Linux/WSL。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Stacks 是一个约定优于配置的全栈开发框架，覆盖 Web、桌面（
 
 ## 能力要点
 
-- Web、桌面、系统托盘、iOS/Android 应用同套代码产出
-- buddy 单一 CLI 覆盖 dev/build/test/migrate/scaffold 全流程
-- 云基建版本化管理（Hetzner、AWS、SSH 服务器、树莓派）
+- Buddy CLI 统一 dev/build/test/migrate/deploy 工作流
+- 同一套视图生成 Web、桌面、系统托盘与 iOS/Android 应用
+- 内置 AI 集成与基于应用数据微调基础模型的能力
 - LLM-Friendly Authoring：模型生成紧凑应用意图而非框架胶水代码
 
 ## 适用场景
 
-- 一站式开发并部署带数据库与 API 的全栈 Web 应用
-- 把 Web 应用打包为桌面或移动端应用
-- 以基础设施即代码方式维护云资源与零停机部署
+- 快速搭建含数据库、API 与部署的全栈 Web 应用
+- 将现有 Web 应用打包为桌面或移动应用
+- 用一套代码库管理云基础设施与 CI/CD 发布
 
 ## 场景标签
 
- · 领域:软件开发/全栈框架
+ · 领域:Web 开发框架
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `37ecfc3c050a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ccfbd61cbbab` · [字段定义](../../DATASET.md)*

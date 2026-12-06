@@ -2,9 +2,9 @@
 
 ⭐ 80 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
 
-**为 AI agent 提供可查询代码程序图的 MCP 工具**
+**为 AI agent 提供可查询代码程序图的静态分析工具**
 
-Graphite 从 JVM/Android 字节码、编译后的 JavaScript 产物及 Swift/Objective-C 项目构建程序图（节点为程序元素、边为调用与数据流关系），供 AI agent 通过 MCP 用 Cypher 查询，也可经 CLI 与 Web Explorer 访问。JVM 前端无需源码即可分析应用与第三方依赖；支持 openCypher M23 方言并通过官方 TCK 3,897 项场景。部署侧提供 Homebrew 安装、Rust 后端服务器（默认 8 GB 内存）与 Docker 镜像。反射与动态加载可能留下未解析的关系。
+Graphite 从 JVM 字节码、编译后的 JavaScript 产物和 Swift/Objective-C 项目构建可查询的程序图，节点为程序元素、边为调用与数据流关系，解决代码库超出单个提示窗口时 agent 无法检索聚焦上下文的问题。agent 可通过 MCP 用 Cypher 查询（兼容 openCypher M23），也可经 CLI、HTTP 服务与 Web Explorer 访问。JVM 前端无需源码即可分析应用与第三方依赖；macOS/Linux 提供 Homebrew 安装与 JS 前端按需安装。静态分析覆盖取决于所含制品，反射与动态加载的关系可能无法解析。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Graphite 从 JVM/Android 字节码、编译后的 JavaScript 产物及 Swift/Obj
 
 ## 能力要点
 
-- 从编译字节码构建程序图，无需源码即可分析应用与第三方依赖
-- 支持通过 MCP 以 Cypher 查询图，另提供 CLI 与 Web Explorer 访问
-- JVM/JS/Apple 三个前端，JS 前端内置 Bun 运行时无需另装 Node/npm
-- 原生 Rust 引擎通过 openCypher M23 TCK 全部 3,897 项场景
+- 从 JVM 字节码、编译后 JS 产物、Swift/ObjC 构建程序图，JVM 制品无需源码即可分析
+- 通过 MCP 以 Cypher 查询，Rust 引擎通过 openCypher M23 TCK 全部 3,897 个场景
+- 捕获数据流、调用图、类型层级、注解、资源查找等关系
+- 单进程服务 50 图、120M 节点，提供基准测试运行器与 CI 正确性门禁
 
 ## 适用场景
 
-- 让 AI agent 查询方法调用关系、常量数据流与类型层级
-- 分析没有源码的 APK/JAR 依赖的类关系
-- 在 LLM 上下文放不下整个代码库时提供结构化上下文
+- 让 AI agent 查询方法调用关系与常量数据流来调查问题
+- 分析 Android APK 与第三方依赖的字节码而无需其源码
+- 为 agent 构建聚焦的代码上下文以应对超出提示窗口的代码库
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/代码智能
 
 ## 证据(README 行号)
 
 > L7: **Structured codebase context for LLMs.** Graphite builds queryable program graphs from JVM bytecode, compiled JavaS
 > L32: schema, query the graph with Cypher through MCP, and receive structured results.
+> L187: The JVM frontend reads JVM and Android artifacts. Building these graphs
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `66ffa8f82fb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e643bd65302d` · [字段定义](../../DATASET.md)*

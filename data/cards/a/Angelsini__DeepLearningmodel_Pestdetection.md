@@ -4,7 +4,7 @@
 
 **基于 YOLOv5 与 IP102 数据集的害虫检测项目**
 
-使用计算机视觉与 YOLOv5 进行害虫检测的开源深度学习项目：支持从图像中检测害虫、在 IP102 数据集上进行模型训练与评估。技术栈为 Python、YOLOv5、PyTorch 与 OpenCV，仓库内容以一个包含训练与检测流程的 Jupyter Notebook（pestrecognition.ipynb）为主。README 未提供独立的安装命令或打包产物，需通过 Notebook 运行。
+一个使用计算机视觉与 YOLOv5 进行害虫检测的开源深度学习项目，支持从图像中检测害虫、加载 IP102 数据集，并进行模型训练与评估。仓库内容为一个训练与检测 Notebook（pestrecognition.ipynb），技术栈为 Python、PyTorch、OpenCV 与 YOLOv5，采用 MIT 许可证。README 未提供安装命令、部署方式或推理接口的说明。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 基于 YOLOv5 的害虫目标检测
-- 支持 IP102 害虫图像数据集
-- 提供训练与评估流程的 Notebook
+- 基于 YOLOv5 的图像害虫检测
+- 支持 IP102 数据集
+- 提供模型训练与评估流程（Notebook 形式）
+- MIT 许可证开源
 
 ## 适用场景
 
-- 在 IP102 数据集上训练害虫检测模型
-- 从图像中检测害虫用于农业监测
-- 学习 YOLOv5 目标检测的训练与评估流程
+- 在农业场景下从图像中检测害虫
+- 基于 IP102 数据集训练害虫检测模型
+- 学习目标检测模型的训练与评估流程
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`目标检测` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3: An open-source deep learning project for pest detection using computer vision and YOLOv5.
 > L6: - Pest detection from images
+> L8: - IP102 dataset support
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `391150c99537` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1666c8daf418` · [字段定义](../../DATASET.md)*

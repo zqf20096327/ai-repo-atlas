@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
 
-**统一控制台协调多个编程 agent 的多前端中继**
+**统一驾驶舱：在一个界面并行运行并监督多个 coding agent**
 
-以子进程方式驱动 Claude Code、OpenAI Codex、本地模型、pi CLI 与 AG-UI agent 的中继程序，提供 Web 控制台、Discord、Microsoft Teams 三种前端并行管理多个 agent 会话；支持会话中途切换 agent 后端、manager/worker 委派（父会话分解任务给子线程）、按订阅配额分摊负载；每个会话在独立 git worktree 运行并通过 AI Lounge 与资源声明避免冲突。需 Python 3.12+、uv 与至少一个已登录的 agent CLI。
+以中继进程驱动官方 agent CLI（Claude Code、OpenAI Codex、本地模型、pi、AG-UI）作为子进程，复用用户已有登录而不接触 API key。前端可选专用 Web 控制台（支持 Entra ID/Google/OIDC/passkeys 登录）、Discord 或 Microsoft Teams，可同时启用。提供 manager/worker 委派、按会话切换 backend 并移交会话记录、git worktree 隔离与会话资源声明、配额显示、调度器与 REST API。要求 Python 3.12+、uv 和至少一个已登录的 agent CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 以子进程驱动官方 agent CLI，切换后端时移交对话记录而非重启
-- manager agent 委派子 agent 并展示委派状态面板，成本感知调度
-- git worktree 隔离 + AI Lounge 声明 + 资源抢占防止并行冲突
-- 三种前端（Web 控制台/Discord/Teams）可由单进程同时服务
+- 通过驱动官方 CLI 接入 Claude Code、Codex、本地模型、pi 与 AG-UI，支持会话中途切换并移交对话
+- manager agent 委派子线程给更低价模型，配额与上下文占用可视化
+- 每个会话独立 git worktree、会话注册表、资源声明与 AI Lounge 协调机制
+- Web 控制台/Discord/Teams 多前端，同一进程可并行服务多个前端
 
 ## 适用场景
 
-- 在一个界面同时监督多个编程 agent 线程
-- 用强模型管理、便宜模型干活的分摊订阅成本
-- 团队通过 Teams/Discord 与 agent 协作，控制台用 Entra ID 登录
+- 在网页或聊天应用中同时监督多个并行运行的 coding agent
+- 让一个强模型拆解任务并委派给便宜或包月的模型执行
+- 把 agent 接入企业 Microsoft 365/Teams 环境
+- 多 agent 共享同一仓库时避免互相覆盖工作
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L9: **One cockpit for all your coding agents.** Run Claude Code, OpenAI Codex, local models, pi and
-> L96: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
+> L103: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
+> L176: No Discord, no Teams, no bot token: just the web console. You need Python 3.12+,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `80d5a5fb4ad8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `81e4e20b6cf5` · [字段定义](../../DATASET.md)*

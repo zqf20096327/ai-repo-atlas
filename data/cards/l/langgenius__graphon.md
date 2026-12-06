@@ -4,7 +4,7 @@
 
 **面向 agentic AI 工作流的 Python 图执行引擎**
 
-Graphon 是一个 Python 图执行引擎，用于编排 agentic AI 工作流。提供基于队列的 Engine 编排与事件驱动执行、图的解析/校验与流式构建、Frame 级运行时状态管理，内置常见工作流模式的节点实现，支持 DSL 导入与基于 Slim 的 LLM 节点，以及 HTTP、文件、工具、人工输入等集成协议。README 说明仓库仍在演进中，已含可运行的端到端示例；安装方式指向开发环境搭建文档，未给出直接命令。
+Graphon 是一个 Python 图执行引擎，用于运行 agentic AI 工作流。机制上采用基于队列的 Engine 编排与事件驱动执行，支持图的解析、校验和流式构建，运行时状态由 Frame 持有并共享工作流执行状态；内置常见工作流模式的节点实现，支持 DSL 导入（含 Slim 后端的 LLM 节点），提供 HTTP、文件、工具与人工输入的集成协议，引擎层可扩展。采用 Apache-2.0 许可，入门需先完成开发环境搭建后运行 Slim LLM 示例。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Graphon 是一个 Python 图执行引擎，用于编排 agentic AI 工作流。�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
 - 基于队列的 Engine 编排与事件驱动执行
-- 图解析、校验与流式图构建
-- DSL 导入支持与 Slim-backed LLM 节点
-- HTTP、文件、工具、人工输入集成协议
+- 图解析、校验与流式图构建 API
+- DSL 导入支持，含 Slim 后端的 LLM 节点
+- HTTP、文件、工具与人工输入集成协议
 
 ## 适用场景
 
-- 构建基于图的 agent 工作流编排
-- 在 Python 中定义并执行带状态的多节点流程
-- 通过 DSL 导入复用工作流定义
+- 编排多节点 agentic AI 工作流
+- 从 DSL 定义导入并执行工作流图
+- 在流程中接入工具调用与人工确认节点
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Graphon 是一个 Python 图执行引擎，用于编排 agentic AI 工作流。�
 ## 证据(README 行号)
 
 > L3: Graphon is a Python graph execution engine for agentic AI workflows.
-> L6: engine, built-in workflow nodes, model runtime abstractions, integration
+> L7: - Queue-based `Engine` orchestration with event-driven execution
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `f4aafef595ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `3e58b9d102e8` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # jacklandrin/OnlySwitch
 
-⭐ 6,098 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
+⭐ 6,098 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护
 
-**macOS 菜单栏一体化控制工具，含 AI Agent 与桌面宠物**
+**macOS 菜单栏多功能控制中心，含 AI Agent 与远程控制**
 
-将隐藏桌面图标、切换深色模式、保持唤醒、刘海管理等日常 macOS 控制集中到一个可自定义的菜单栏应用中，支持增删排序开关、快捷键、桌面小组件，并提供 iPhone/iPad 远程控制（OnlyRemote）。AI 相关功能包括：桌面宠物可在 Codex 或 Claude Code 工作时显示动画，可通过 Model Providers 所选模型按文字描述生成宠物皮肤。通过 Homebrew 或 DMG 安装。
+把隐藏桌面图标、深色模式、保持唤醒、刘海管理等日常 macOS 控制集中到一个可定制的菜单栏应用；支持增删和排序开关、绑定快捷键、以桌面小组件形式放置控件。功能还包括按计划自动执行开关与 Shortcut 的 Schedules、每应用音量与均衡器的 Sound Mixer、屏幕截图/录屏集合与标注、Xcode 缓存清理、App 卸载器、桌面宠物（可用所选模型生成皮肤，并在 Codex/Claude Code 工作时做出动画反馈），以及通过 OnlyRemote 从 iPhone/iPad 控制本机。通过 Homebrew 或 DMG 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 菜单栏一体化开关：深色模式、静音、保持唤醒、番茄钟等数十项内置开关
-- OnlyRemote 从 iPhone/iPad 远程控制 Mac
-- 桌面宠物支持 AI 生成皮肤，并可视化 Codex/Claude Code 工作状态
-- Sound Mixer 按应用调音量、10 段 EQ 与多输出路由
+- 可增删排序的菜单栏开关，支持快捷键、桌面小组件与计划任务
+- 桌面宠物支持 AI 生成皮肤，可随 Codex/Claude Code 任务状态动画
+- Sound Mixer 提供每应用 10 段均衡器与多输出路由；Brightness 支持 DDC/CI 外接显示器控制
+- OnlyRemote 可从 iPhone/iPad 远程控制 Mac
 
 ## 适用场景
 
-- 一键管理菜单栏里分散的 macOS 系统设置
-- 让 AI 编码任务在桌面宠物上有可视化状态反馈
-- 用文字描述生成个性化桌面宠物皮肤
-- 在 iOS 设备上远程控制 Mac 的开关与控件
+- 统一管理 macOS 菜单栏的日常开关与快捷键
+- 定时自动执行静音、清倒垃圾、调暗屏幕等任务
+- 在 iPhone/iPad 上远程控制 Mac
+- 用 AI 生成个性化桌面宠物皮肤并跟踪 AI 编程任务状态
 
 ## 场景标签
 
- · 领域:系统工具/桌面效率
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: OnlySwitch puts everyday macOS controls—such as hiding desktop icons, changing appearance, keeping the Mac awake, a
 > L60: - Customize the optional Desktop Pet with AI-generated skins, feeding and petting, agent activity, and your choice 
-> L72: Right-click the pet to feed or pet it. Hunger is cosmetic and can be turned off in settings. The pet also animates 
+> L114: Switches can be added to or removed from the list. Optional tabs (Authenticator, Sound Mixer, Brightness, Browser,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `47d8357cea0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `96e60525688f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # XRSPACE-Inc/perxona-connect-kit
 
-⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护 · 中文 README
+⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护
 
-**给 Web 应用加可对话 3D AI 头像的 SDK 与示例库**
+**给 Web 应用添加会说话 3D AI 头像的 SDK 工具包**
 
-提供 Perxona Connect SDK 的示例与工具：核心是 `<sv-presenter>` web component，接入 Perxona 聊天机器人或自选 LLM 后调用 present()，即可让 3D VRM 头像带口型同步、情绪与动作朗读回复；支持 Electron、Chrome 扩展等场景。使用 secret/publishable 双密钥鉴权，连接 Perxona Connect API 做头像解析与语音合成。附带 Express 示例、VRM 上传工具、Studio 配置界面；账号采用免费计划起步的订阅与积分计费。
+Perxona Connect Kit 为 AI agent 提供可视化形象：将 `<sv-presenter>` Web Component 嵌入网页、桌面应用或浏览器扩展，连接 Perxona 聊天机器人或自带 LLM，调用 `present()` 即可让头像以唇形同步、情绪和动作播报文本。采用 secret/publishable 双密钥架构，浏览器端直连 Connect API 合成语音；配套 Studio 配置工具、Express 示例、VRM 头像上传器与 Embed 演示。依赖 Perxona Console 账号（免费计划起），计量调用受订阅与积分限制。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- `<sv-presenter>` web component，一次集成支持浏览器、Electron、Chrome 扩展
-- 口型同步、情绪与动作的语音播报，支持自有 .vrm 头像上传
-- 双密钥架构：secret 留在服务器，publishable 用于浏览器端直接调用 Connect API
-- 可通过 LLM_API_KEY 跳过 Perxona 聊天机器人，接入自有 LLM
+- `<sv-presenter>` Web Component：一段元素+三次调用完成集成，支持 Electron/Chrome 扩展/kiosk
+- 唇形同步、情绪与动作播报，可接 Perxona chatbot 或通过 `LLM_API_KEY` 自带 LLM
+- VRM 上传器支持自有 `.vrm` 文件转为头像
+- secret/publishable 双密钥模型，secret 仅存服务器端
 
 ## 适用场景
 
-- 给客服或接待型 AI 助手加上会说活的 3D 头像
-- 做面试练习、销售演练、语言学习的对话陪练界面
-- 用自有 .vrm 文件打造 VTuber 式品牌角色
-- 在酒店、诊所、门店部署数字人向导
+- 面试/销售/语言练习等培训场景的对话头像
+- 酒店、诊所、门店的前台接待与礼宾形象
+- 品牌主持人与新手上路引导
+- 用自有 VRM 文件做 VTuber 风格角色
 
 ## 场景标签
 
-`聊天机器人` `语音合成` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `88c337057a7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c34173add5f7` · [字段定义](../../DATASET.md)*

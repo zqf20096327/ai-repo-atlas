@@ -2,44 +2,44 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/orcasecurity/orca-skills) · [官网](https://orca.security/) · 组织维护
 
-**为安全团队提供 Orca 云安全平台 MCP 技能与插件的官方市场仓库**
+**给 Claude Code/Codex 用的 Orca 云安全分析与修复技能包**
 
-Orca Security 官方维护的插件市场，收录两个插件：orca-skills 提供 20 个面向云安全分析与修复引导的技能，通过 Orca MCP server 读取云环境数据，覆盖告警分诊、影响分析、配置溯源、合规缺口、身份权限、数据暴露等场景；security-engineer 为自治修复代理，读取代码仓库并按每个修复开一个 PR。支持 Claude Code、Claude Desktop、Codex 与手动克隆安装，需配置 Orca MCP server 与 API 认证（OAuth2 或 token）。
+由 Orca Security 发布的技能与插件市场，含两个插件：orca-skills 提供 21 个面向云安全分析的技能（告警分诊、修复影响分析、配置溯源、合规差距、身份审查、CVE 影响面等），通过 Orca MCP server 读取环境数据；security-engineer 是自治 agent，直接调用 Orca API 对仓库中的发现项做修复并为每个修复开一个 PR。支持 Claude Code、Claude Desktop 与 Codex CLI 安装，OAuth2 或 token 两种认证方式；orca-code-scanner 例外，本地运行 Orca CLI，无需 MCP。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 20 个云安全分析技能（告警分诊/影响分析/配置溯源/晨报等）
-- security-engineer 自治代理按修复逐项开 PR
-- 支持 Claude Code / Claude Desktop / Codex 三种客户端安装
-- 提供 8 类推荐工作流（日常运维/事件响应/审计前检查等）
+- 21 个技能覆盖告警分诊、影响分析、配置溯源、合规、身份与供应链等云安全问题
+- security-engineer 自治 agent 自动修复源码发现项并按修复开 PR
+- 支持 Claude Code、Claude Desktop、Codex 三种客户端安装
+- 修复输出可选 Terraform/CloudFormation/ARM/Bicep/Pulumi/CLI 格式并写入文件
 
 ## 适用场景
 
-- 每日晨报式查看云安全告警并分诊
-- 修复告警前分析对生产环境的连带影响
-- 事件响应时溯源告警来源与影响范围
-- 写完代码后扫描刚改动的部分是否可上线
+- 每日对 Orca 告警做分诊并决定是否处理
+- 修复前评估一个告警会连带关闭什么、又会破坏什么
+- 从审计日志和 IaC 溯源告警的引入者与部署方式
+- 为审计准备合规差距清单与暴露面梳理
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L21: |`orca-skills`|20 skills for cloud security analysis and guided remediation through the Orca MCP server, plus `orca
-> L118: **Required:** These skills need the Orca Security MCP server to access your environment data.
+> L21: |`orca-skills`|21 skills for cloud security analysis and guided remediation through the Orca MCP server, plus `orca
+> L121: **Required:** These skills need the Orca Security MCP server to access your environment data.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5bc6c3ebd7fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `a8dd02ee1b31` · [字段定义](../../DATASET.md)*

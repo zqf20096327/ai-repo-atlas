@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
 
-**把数据集逐行批量跑过任意 OpenAI 兼容端点的推理工具**
+**数据集批量推理 Python 库：任意 OpenAI 兼容端点跑完每行**
 
-saturate 是一个 Python 批量推理工具：将数据集的每一行或 bucket 中的每个文件通过用户指定的 OpenAI 兼容端点（vLLM、SGLang、TEI、Inference Endpoint 等）处理，输出可恢复的 parquet 数据集而非逐条响应。核心机制是拥塞感知的自适应并发窗口（类似 TCP 自动探测端点可持续吞吐），并处理重试、崩溃安全写入与断点续跑；失败行记录为持久 error row，重跑同一命令自动跳过已完成的 id。用途包括 OCR、嵌入、分类、抽取、翻译、合成等批量处理。README 标注为实验性，0.x 版本 API 可能无弃用期变更。
+面向需要把数据集（或存储桶文件）逐行送入模型的开发者：给出 row→request 与 response→columns 两个函数，其余由库处理——拥塞感知的自适应并发窗口、重试、崩溃安全输出与断点续跑。输出为可追加的 resumable parquet，失败行记录为持久错误行，支持 hf:// 数据集仓库与桶两种输出目标，另提供 Engine 辅助在同进程拉起模型服务器，及可组合的 pump/through 层。README 声明处于实验阶段，0.x 版本 API 可能无弃用期直接变更。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ saturate 是一个 Python 批量推理工具：将数据集的每一行或 bucke
 
 ## 能力要点
 
-- 拥塞感知自适应并发窗口，无需手动设置并发数
-- 崩溃安全与断点续跑：kill 后重跑同一命令不重复不遗漏
-- 失败行持久记录为 error row，支持 retry_errors 与 healing
-- 输出 append-only parquet，可发布到 hf:// 数据集或 bucket
+- 拥塞感知并发窗口自调优，无需手动设置并发数
+- 崩溃安全输出与精确续跑：kill -9 后重跑同一命令不重复、不遗漏
+- 失败行持久化为错误行，支持 retry_errors 与 healing
+- 支持 vLLM/SGLang/llama.cpp/TEI 等任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 把整批页面扫描做 OCR 并输出为 parquet 数据集
-- 对千万级文本批量生成嵌入向量
-- 用自建 vLLM/SGLang 服务批量做分类、抽取或翻译
-- 在 HF Jobs 上单进程启动模型并灌完整个数据集
+- 用自有 GPU 服务器批量 OCR 整个扫描语料库
+- 对千万级文本批量生成嵌入或分类标签
+- 无 GPU 时通过托管 API 跑数据集推理
+- 数据管道中作为可恢复的推理步骤嵌入 datatrove 等框架
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ saturate 是一个 Python 批量推理工具：将数据集的每一行或 bucke
 
 ## 证据(README 行号)
 
-> L6: not a pile of responses. Any OpenAI-compatible endpoint in the middle.
-> L11: how many requests to keep in flight (congestion-aware, like TCP — it finds the endpoint's
-> L185: You never need `Engine`. Any server that speaks the OpenAI HTTP API — vLLM, SGLang,
+> L3: **Data → model → nicer data.** A Python library for crash-safe, self-tuning batch inference
+> L9: Point it at a server you run (vLLM, SGLang, llama.cpp, TEI), an Inference Endpoint, or a
+> L12: handles everything between: how many requests to keep in flight (congestion-aware, like TCP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7d1fcc435d07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c55748d2c946` · [字段定义](../../DATASET.md)*

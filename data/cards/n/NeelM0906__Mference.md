@@ -2,9 +2,9 @@
 
 ⭐ 130 · Swift · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
 
-**Mac 本地隐私 AI 应用：与文件对话、检索、邮件、日历、笔记**
+**Mac 本地私有 AI 应用：与文件/邮件/日历对话问答**
 
-面向 Apple Silicon Mac 的本地 AI 应用：在设备上运行多个模型（快速 4B、深度 27B、从 SSD 流式读取专家权重的 MoE 大模型），提供与文件对话、按内容检索文件、图像扫描、经内置 SearXNG 的联网搜索（带编号来源）、日历与待办同步、笔记与会议转写、邮件草稿等功能。数据保留在本地，离线模式可关闭联网与模型下载。提供签名公证的 dmg 下载、终端一键安装脚本及源码构建路径；自研 Swift+Metal 引擎，另内置 llama.cpp 后端与 OpenAI 兼容本地服务器。
+面向 Apple Silicon Mac 的本地 AI 应用，运行多个模型（默认 Qwen3.5-4B，另有 27B 稠密模型与 MoE 模型）支持文件问答、按内容找文件、图片扫描、可选 SearXNG 联网搜索、日历/待办同步、笔记转写与邮件草稿，数据留在本机。自带 Swift + Metal 推理引擎，GGUF 文件通过内嵌 llama.cpp 运行；提供 dmg 安装包、终端脚本与源码构建（需 Xcode 26），当前为 pre-release。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 全部模型在 Mac 本地运行，自研 Swift + Metal 推理引擎
-- MoE 大模型仅常驻共享权重、逐 token 从 SSD 读取专家权重
-- 文件内容检索：词匹配即时显示、语义匹配跟随，索引与小模型留在本地
-- 内置 SearXNG 元搜索引擎，联网回答附编号来源；离线模式一并关闭
+- 多模型本机运行，加载前显示内存占用，支持从 SSD 流式读取 MoE 专家
+- 按内容语义检索文件，索引与小型搜索模型留在本机
+- 内置 SearXNG 元搜索引擎，联网回答带编号来源
+- 自研 Swift + Metal 引擎，同一 API 双后端（.gturbo / llama.cpp）
 
 ## 适用场景
 
-- 在本地与租约、报价单、笔记等文件问答并给出出处文件
-- 按内容描述在 Mac 上检索文件、图片、音视频
-- 离线环境下完成会议转写、邮件草拟、行程规划
-- 作为开发者使用其 OpenAI 兼容本地服务器或引擎 API
+- 在 Mac 上离线与自己的文件、笔记、邮件对话问答
+- 按内容含义查找本地文件与照片
+- 本地转写会议录音并提取决定与行动项
+- 起草邮件回复，按发送键前不出本机
 
 ## 场景标签
 
-`AI 助手` `知识库管理` `文档问答` · 领域:对话与助手
+`AI 助手` `知识库管理` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6:  Run several models and pick the right one for the job. Chat with your files,
 > L24: - **Runs several models, all on your Mac.** Quick ones for everyday replies,
-> L159: The app runs on `MferenceEngine`, which serves every model through one API
+> L162: with two backends: Mference's own Swift and Metal runtime for `.gturbo`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f58dab38367e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9543b3499646` · [字段定义](../../DATASET.md)*

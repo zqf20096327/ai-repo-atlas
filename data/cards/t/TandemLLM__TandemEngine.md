@@ -2,9 +2,9 @@
 
 ⭐ 97 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
-**DGX Spark 本地推理引擎，草稿自验证并以 OpenAI 兼容 API 提供服务**
+**面向 DGX Spark 的本地推理引擎：草拟-自验证解码，OpenAI 兼容 API**
 
-面向单台 NVIDIA DGX Spark 的本地推理引擎，通过投机解码机制工作：小草稿模型猜测后续 token，大模型一次批量校验，输出与朴素 greedy 解码一致（除文档记录的 ulp 例外情形）。提供 OpenAI 兼容 API（/v1/completions），配套 profile 脚本下载权重、校验 sha256 并在 8000 端口启动服务。支持 Qwen3.8-27B、LFM2.5-24B-A2B、Nemotron 系列、Ornith-1.5、Flint 等模型的 NVFP4/EXL3 量化配置，附各版本基准报告；同一时刻仅服务一个模型，聊天层 TandemApp 处于 beta。
+TandemEngine 是 TandemLLM 面向单台 NVIDIA DGX Spark 的推理引擎，通过草稿模型猜测 token、大模型一次批量验证的投机解码机制生成文本，输出文本与普通贪心解码一致；对外暴露 OpenAI 兼容的 /v1/completions 接口。支持 Qwen3.8-27B、LFM2.5-24B-A2B、Nemotron 3.5 系列等多款模型的 NVFP4/EXL3 量化权重，按 profile 通过 use-profile.sh 下载权重（sha256 校验）并启动服务于 8000 端口。聊天应用 TandemApp 为独立部分且处于 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 投机解码：小草稿模型出 token，大模型一次校验，错误猜测由模型自补
-- OpenAI 兼容 API（/v1/completions），附可复现的基准报告生成命令
-- NVFP4 与六档 EXL3 量化 profile，权重公开于 Hugging Face，下载无需 token
-- profile 脚本自动下载、sha256 校验并启动服务
+- 草拟-批量验证的投机解码，输出与贪心解码一致（ulp 例外有文档说明）
+- OpenAI 兼容 /v1/completions 接口，单请求与并发基准随版本发布
+- 多模型 NVFP4/EXL3 量化 profile，含 KL 与速度表，权重 sha256 校验下载
+- 每个版本附基准报告页，可用一条命令为自己的 GPU 复现
 
 ## 适用场景
 
-- 在 DGX Spark 上本地运行 27B–122B 级量化模型并经 API 调用
-- 为自建 GPU 环境生成同口径的推理速度基准报告
-- 对比不同 EXL3 量化档位的速度与 KL 偏差以选择部署配置
+- 在 DGX Spark 上本地运行 27B–122B 级量化模型
+- 需要 OpenAI 兼容接口接入本地推理服务
+- 为编辑/补全等任务获得更快的贪心解码吞吐
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L22: TandemEngine is TandemLLM's inference engine for one NVIDIA DGX Spark; the app (chat, models, fleet) is TandemApp. 
 > L28: TandemLLM is a working name, and it says how the engine works. Small drafters guess the next tokens, and the big mo
+> L24: We measure the engine's speed on raw `/v1/completions`, one request and 8 at once, with the chat layer out of the w
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `345172aec6fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8a10bd8b8a79` · [字段定义](../../DATASET.md)*

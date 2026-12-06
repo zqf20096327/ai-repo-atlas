@@ -2,9 +2,9 @@
 
 ⭐ 80 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
-**为编码 agent 及其子 agent 在单张 RTX 卡上运行 Qwen 系列的推理引擎**
+**面向编码 agent 的单卡 RTX 推理引擎，OpenAI 兼容 API**
 
-Ignis 是一个单 GPU 推理引擎，专门服务 Qwen3.8（27B 与 125B Flash-Next MoE）与 Qwen-Image-2.1-Turbo，通过 OpenAI 兼容 HTTP API 交付流式与非流式补全，Playground、Monitor 与 Prometheus 指标内置于同一二进制。架构为 Rust 调度/服务层加 C++/CUDA 内核库，含八 lane 批量解码轮次、字节预算的分页 KV 缓存、DFlash2 投机解码、模型免重启切换与闲置卸载。以 Windows zip、Linux tar.gz 与 ghcr 容器镜像预编译分发，面向单个主 agent 加少量子 agent 并发访问同一张卡的负载。
+面向编码 agent 工作负载的单 GPU 推理引擎，专注 Qwen3.8 模型族（27B NVFP4、125B Flash-Next MoE）与 Qwen-Image-2.1-Turbo 图像模型。八条常驻解码 lane 以批量回合运行，paged KV cache 按字节预算，内置 DFlash2 投机解码与 YaRN 上下文扩展，服务可在模型间免重启切换、空闲五分钟自动卸载。二进制内置 OpenAI 兼容 v1 API、Playground、Monitor 与 Prometheus 指标。Rust 核心 + C++/CUDA kernel，仅支持 RTX 30 系起的 NVIDIA 卡（≥12 GB）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Ignis 是一个单 GPU 推理引擎，专门服务 Qwen3.8（27B 与 125B Flash-
 
 ## 能力要点
 
-- OpenAI 兼容 v1 API，Playground、Monitor 与 Prometheus 指标内置于同一二进制
-- 支持文本、图像生成/编辑（/v1/images/generations）与模型免重启热切换
-- DFlash2 投机解码与按字节预算的 hq-e8-2b KV 格式
-- 以预编译发布包与 ghcr 容器镜像分发，无需自行编译
+- OpenAI 兼容 HTTP API 与 Playground 打包在单一二进制中
+- 八 lane 批量解码回合，从 per-width CUDA graphs 重放
+- DFlash2 投机解码与 NVFP4/trellis 量化权重
+- 模型间免重启切换，空闲五分钟自动卸载释放显存
 
 ## 适用场景
 
-- 给编码 agent 及其子 agent 提供单卡本地 OpenAI 兼容推理后端
-- 在单张 RTX 卡上运行 Qwen3.8 与图像生成模型的服务
-- 通过 Playground 与 Prometheus 指标监控本地推理服务
+- 为编码 agent 与其 subagents 提供本地 LLM 推理后端
+- 在单张 RTX 卡上运行 27B/125B Qwen3.8 模型
+- 本地生成与编辑 2048² 图像（Qwen-Image-2.1-Turbo）
+- 通过 Prometheus 指标与 Monitor 监控推理服务
 
 ## 场景标签
 
-`推理引擎` `图像生成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L45: Ignis is a deliberately specialized engine: **one model family, NVIDIA RTX
-> L49: completions over the OpenAI v1 API, and is shaped around the workload a
-> L115: Take a build from **Releases** — a
-> L116: Windows `.zip`, a Linux `.tar.gz`, or the `linux/amd64` container image on
+> L7:  OpenAI-compatible HTTP API &nbsp;·&nbsp; Rust core &nbsp;·&nbsp; C++/CUDA kernel leaf &nbsp;·&nbsp; one RTX card
+> L50: completions over the OpenAI v1 API, and is shaped around the workload a
+> L116: Take a build from **Releases** — a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e38781e00cd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `de4421f36930` · [字段定义](../../DATASET.md)*

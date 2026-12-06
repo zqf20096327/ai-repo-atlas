@@ -2,9 +2,9 @@
 
 ⭐ 67 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · 个人维护 · 中文 README
 
-**Antigravity 多账号管理与本地模型代理桌面客户端（BYOK）**
+**Antigravity 用户的多账号调度与本地模型代理网关**
 
-跨平台桌面应用，为 Antigravity App/IDE/CLI/VS Code 插件四端提供本地网关代理：集中管理多个 Google 账号并按故障转移、重置优先、粘性会话、负载均衡等策略调度请求；通过 BYOK 预设接入第三方与本地模型服务；提供跨端会话汇总、AI 标题生成、用量统计、调用日志与 Ed25519 签名校验的自动更新。数据全部留在本机，无遥测。安装包未经 macOS 公证与 Windows 代码签名，需手动解除隔离或添加排除项。
+面向 Google Antigravity 用户（App/IDE/CLI/VS Code 四类客户端）的桌面端代理与账号调度工具：本地监听 127.0.0.1:8321 接管请求，撞限流或额度不足时按故障转移、重置优先、粘性会话、负载均衡四种策略在账号池内换号；支持单账号 HTTP/SOCKS5 出站代理、BYOK 接第三方与本地模型、子代理分流路由、跨端会话汇总与 Token 用量/花费统计。数据全部存本地，无遥测。提供 macOS/Windows/Linux 安装包，应用内更新校验 Ed25519 签名。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 账号池四种调度策略与按账号独立出站代理（HTTP/SOCKS5）
-- 内置 30+ 服务商预设，含 Ollama、LM Studio、vLLM 本地服务
-- 四端一键接管代理与直连恢复，运行概览展示路由与在途请求
-- 自动更新强制校验 Ed25519 签名与 SHA-256 摘要
+- 多账号池四种调度策略：故障转移、重置优先、粘性会话、负载均衡
+- BYOK 内置 30+ 服务商预设，含本地 Ollama/LM Studio/vLLM
+- 单账号独立 HTTP/SOCKS5 出站代理
+- 本地 Token 拆解统计、调用日志与网络体检
 
 ## 适用场景
 
-- 多个 Google 账号轮换，避免单号高频调用触发限流
-- 在 Antigravity 里接入自己持有的 DeepSeek、Claude 或本地 Ollama 模型
-- 统一查看四端历史会话与 Token 用量、费用估算
-- 按账号剩余配额自动分流编码代理请求
+- 多个 Google 账号轮流接力避免 Antigravity 额度中断
+- 用自有 Key 将 Claude/DeepSeek 或本地模型接入 Antigravity
+- 统计和审查各端会话的 Token 花费与选号决策
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: Antigravity Studio 是一款桌面端多账号管理与本地模型代理工具，适配 **Antigravity App、Antigravity IDE、Antigravity CLI 和 VS Code 插件**。平时用 Anti
-> L32: 开启账号池后，本地网关会在后台按所选策略分配请求：
-> L52: - 包括 OpenAI、Anthropic、Gemini、Google Vertex AI（支持 API Key 或服务账号 JSON）、DeepSeek、OpenRouter、硅基流动、阿里云百炼、火山引擎方舟、Kimi、智谱，
+> L5: 给 Antigravity 用的桌面端多账号调度与模型代理工具。纯本地运行，无遥测，没有中转服务器。
+> L27: - **多账号池，撞限流自己切**：把多个 Google 账号放进一个面板，统一看 Gemini 和 Claude 两个池子的 5 小时与周配额。开账号池后有四种策略可选：主号优先的故障转移、谁快重置先用谁的重置优先、保缓存命中的
+> L28: - **自带 Key 接第三方和本地模型（BYOK）**：内置 30 多个预设，OpenAI、Anthropic、Gemini、Vertex AI（支持直接拖入服务账号 JSON 走项目赠金）、DeepSeek、OpenRoute
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dadfd21e0a53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aa668972a905` · [字段定义](../../DATASET.md)*

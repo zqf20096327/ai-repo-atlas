@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
 
-**给动物行为研究者：视频标注、分割追踪与行为分析桌面工具**
+**面向科研者的视频标注与多动物追踪行为分析桌面工具**
 
-面向研究视频的动物标注与分析桌面应用，附带命令行工具。功能覆盖多边形/关键点/区域标注（LabelMe 兼容格式）、基于种子帧的实例分割与多动物追踪、DINOv3/TAPNext/CoWTracker 关键点传播、行为事件记录与时间预算导出，以及通过 annolid-run 训练/预测/评估的模型插件机制。安装采用一行式脚本，GUI 默认轻量配置，PyTorch、SAM3、YOLO 等大型运行时按需安装，并支持离线 wheelhouse 供实验室隔离机器使用。
+将图像/视频标注（多边形、框、关键点、区域）、实例分割、多动物追踪、关键点传播与行为分析整合为桌面应用及配套 CLI。从单帧标注出发生成追踪掩码与身份，提供 Timeline/Flags 事件记录与时间预算、区城指标导出；通过模型插件支持 train/predict/evaluate。安装采用一键脚本并按需加载 PyTorch、ONNX Runtime 等大型运行时，标注格式兼容 LabelMe JSON，需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 标注、分割、多动物追踪、行为分析一体化桌面应用
-- 模型插件经 annolid-run 统一执行训练/预测/评估
-- 可选运行时按需安装，支持离线 wheelhouse 导出
-- GUI 内置 Annolid Bot 提供多模态辅助与工具集成
+- 以单帧标注种子初始化实例分割追踪，支持掩码与身份复核
+- DINOv3 / TAPNext ONNX / CoWTracker 关键点传播工作流
+- 行为事件记录与时间预算、bout 计数、区域指标导出
+- annolid-run 插件化模型训练/预测/评估，支持离线 wheelhouse 打包
 
 ## 适用场景
 
-- 给小鼠交互视频标注一帧并追踪多个个体
-- 记录行为事件并导出时间预算与区域指标
-- 用预训练模型针对特定行为范式做少样本微调
+- 对实验动物视频标注并追踪多只动物的轨迹与身份
+- 在区城（zone）内统计行为时间预算与事件次数
+- 在离线/内网的实验室机器上批量安装与运行追踪模型
+- 从标注数据训练自定义分割追踪模型并预测新视频
 
 ## 场景标签
 
-`目标检测` `微调` `科研工具` · 领域:学习与行业
+`科研工具` `目标检测` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L9: > Annotate, segment, track, and analyze animals in research videos.
 > L11: Annolid brings image and video annotation, instance segmentation, multi-animal tracking, keypoint tracking, and beh
-> L26: |Track multiple animals|Use labeled seed frames with segmentation and tracking models, then review masks and identi
-> L29: |Run reproducible model jobs|Train, predict, and evaluate through model plugins with `annolid-run`.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c5cfe5f102bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7669de514d24` · [字段定义](../../DATASET.md)*

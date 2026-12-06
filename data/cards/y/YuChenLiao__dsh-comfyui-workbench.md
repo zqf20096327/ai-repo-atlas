@@ -2,9 +2,9 @@
 
 ⭐ 65 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/YuChenLiao/dsh-comfyui-workbench) · 个人维护 · 中文 README
 
-**给 DSH 的 ComfyUI 工作台：让模型调用本机工作流并管理资产**
+**给 DSH 宿主的 ComfyUI 工作台插件：工作流可被模型调用**
 
-装载在 DSH 宿主上的插件，由十一条组件入口构成：资产库（筛选、对比、蒙版、批量导出）、工作流管理、标签/姿势/衣装/角色四个素材库，以及一组注册给模型调用的工具（comfyui_run/comfyui_compose/danbooru_lookup 等）。不内置生图前端，手工出图仍走 ComfyUI 原生界面；ComfyUI 进程可被插件自动拉起并在空闲后按配置回收。素材数据随包分发（Danbooru 四类标签 99372 条），本地库为空时自动回退在线查询。
+以 DSH 插件形式装载，包含十二个独立可开关的组件：资产库、工作流管理、素材库（个人素材/外观图鉴/衣装/姿势/角色）、标签库、ComfyUI 终端五个面板，以及 comfyui_run、comfyui_rerun、comfyui_compose、danbooru_lookup 等十余个模型可调用工具。把本机 ComfyUI 工作流暴露给宿主模型，管理哪些工作流对模型可用；内置 99372 条 Danbooru 本地标签索引（含中文名），支持自动拉起 ComfyUI 进程与空闲回收。安装依赖 dsh 宿主与本机 ComfyUI 服务。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 把本机 ComfyUI 工作流注册为模型可调用工具（运行/批量/重跑/编辑）
-- 内嵌 Danbooru 标签库（四类 99372 条，含中文名，约 1ms 本地查询）与自动镜像切换
-- 姿势/衣装/角色素材库可经 comfyui_compose 组装为一次工作流调用
-- 组件可逐条开关，工作流可用性由 .meta.json 的 enabled 控制
+- 把本机 ComfyUI 工作流注册为模型可调用工具（run/batch/rerun/compose）
+- 99372 条 Danbooru 标签本地 2-gram 索引，单次查询约 1ms，可联网兜底
+- 五大顶层面板：资产库、工作流管理、素材库、标签库、ComfyUI 终端
+- 十二个组件可逐条开关，服务可自动拉起与空闲回收
 
 ## 适用场景
 
-- 在 DSH 对话中让模型代为提交和追踪 ComfyUI 出图任务
-- 把中文描述翻译成 Danbooru tag 再拼提示词
-- 按底模/方向筛选并管理本地生成产物
-- 用姿势线稿或衣装参考图喂给图生图/ControlNet 工作流
+- 在 DSH 对话中让模型直接调用本机 ComfyUI 工作流出图
+- 把名字自动转成 Danbooru tag 以补全提示词
+- 统一管理生图资产与素材库，无需另装生图前端
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: 给 DSH 的 ComfyUI 工作台：**把本机的 ComfyUI 工作流交给模型调用**，并管理"哪些工作流对模型可用"。
-> L28: |`comfyui-workbench:generate`|工具|`comfyui_workflow`、`comfyui_run`、`comfyui_run_batch`、`comfyui_rerun`、`comfyui_runs
-> L30: |`comfyui-workbench:sync-wait`|工具（能力开关）|决定三个出图工具是否暴露 `wait` 参数；关掉后一律异步、面板上「同步等结果」开关一并隐藏。本身不注册工具或路由，**只能通过 `disabled
+> L29: |`comfyui-workbench:generate`|工具|`comfyui_workflow`、`comfyui_run`、`comfyui_run_batch`、`comfyui_rerun`、`comfyui_runs
+> L62: |`baseUrl`|ComfyUI 地址，默认 `http://127.0.0.1:8188`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3a73caa147bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b2e1aa41d33b` · [字段定义](../../DATASET.md)*

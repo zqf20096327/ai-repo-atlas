@@ -2,15 +2,15 @@
 
 ⭐ 172 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/agent-framework) · [官网](https://aka.ms/agent-framework) · 组织维护
 
-**面向团队构建生产级 AI agent 与多 agent 工作流的多语言框架**
+**用 Python/.NET/Go 构建与编排生产级 AI 多智能体工作流的框架**
 
-Microsoft Agent Framework（MAF）是支持 Python、.NET 与 Go 的多语言开源框架，用于构建、编排与部署 AI agent 及多 agent 工作流。面向要把 agent 从原型推进到生产的团队，提供图式编排（顺序、并发、handoff、群协作）、检查点与断点恢复、OpenTelemetry 可观测性、YAML 声明式 agent、中间件管道与 DevUI 调试界面；通过 PyPI（agent-framework）与 NuGet（Microsoft.Agents.AI）分发，另有 AF Labs 实验包与从 Semantic Kernel、AutoGen 迁移的指南。
+微软推出的开源多语言智能体框架，覆盖从原型到生产的构建、编排与运行。提供图式工作流（顺序/并发/交接/群组协作）并支持检查点、流式输出、人在回路、时间回溯；内置中间件、OpenTelemetry 可观测性、YAML 声明式智能体、DevUI 开发调试界面与 Foundry 托管部署路径。支持多种 LLM 供应商接入，另含实验性 AF Labs 包（基准测试、强化学习）。Python 经 PyPI 安装，.NET 经 NuGet，Go SDK 在独立仓库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -27,17 +27,17 @@ Microsoft Agent Framework（MAF）是支持 Python、.NET 与 Go 的多语言开
 
 ## 能力要点
 
-- 支持 Python、.NET 与 Go，跨语言一致 API
-- 图式多 agent 工作流：顺序/并发/handoff/群协作，含检查点、human-in-the-loop 与 time-travel
-- 内置 OpenTelemetry 分布式追踪；YAML 声明式定义 agent
-- Foundry 托管部署（2 行代码）与 DevUI 开发调试界面
+- 图式多智能体工作流：顺序/并发/交接/群组协作，含检查点与人在回路
+- 内置 OpenTelemetry 分布式追踪与监控
+- YAML 声明式智能体定义与 DevUI 调试界面
+- Foundry 托管部署（新增 2 行代码即可托管）
 
 ## 适用场景
 
-- 构建需在生产环境运行、要求可恢复与可治理的 agent 应用
-- 编排多 agent 协作工作流（handoff、群聊等模式）
-- 从 Semantic Kernel 或 AutoGen 迁移现有 agent 项目
-- 将 agent 部署到 Foundry 托管基础设施或云端
+- 把单次调用的 agent 原型升级为带持久化与可观测性的生产系统
+- 构建需要多智能体交接与群组协作的复杂工作流
+- 在 Python 与 .NET 团队间保持一致的智能体开发架构
+- 需要人工审批介入的自动化流程编排
 
 ## 场景标签
 
@@ -46,8 +46,7 @@ Microsoft Agent Framework（MAF）是支持 Python、.NET 与 Go 的多语言开
 ## 证据(README 行号)
 
 > L11: Microsoft Agent Framework (MAF) is an open, multi-language framework for building **production-grade AI agents and 
-> L13: Microsoft Agent Framework is built for teams taking agents from prototype to production. It provides a consistent f
-> L46: - **Orchestration Patterns & Workflows**: Build multi-agent systems with graph-based workflows supporting sequentia
+> L42: - **Multiple Agent Provider Support**: Support for various LLM providers with more being added continuously
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `1eb7fedb4d96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6843d7ce3303` · [字段定义](../../DATASET.md)*

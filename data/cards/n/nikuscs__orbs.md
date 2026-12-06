@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nikuscs/orbs) · 个人维护
 
-**在个人 Mac 上运行持久 bot 守护进程，多设备对话**
+**本地守护进程托管个人 AI 机器人，web/iOS/macOS 端对话**
 
-Orbs 在用户自己的 Mac 上运行守护进程，每个 bot 是一个持久的 Pi agent，拥有独立会话、工具、技能和记忆，关闭应用后继续运行。设备通过配对码经本地网络或 Tailscale 连接，无账号、无中间云服务。功能包括 bot 互相通信（最多三层）、可配置权限模式、API key 加密存储与本地代理替换、定时任务、artifacts 页面与备份命令。提供 macOS 应用（Apple silicon）、iOS 应用（TestFlight/EAS）和 Web 界面；工具以用户身份在本机运行，README 提示非沙箱环境。
+Orbs 在用户自己的 Mac 上运行一个守护进程，每个机器人是一个持久的 Pi agent，拥有独立的会话、工具、技能与记忆，关闭应用后仍持续运行；设备通过本地网络或 Tailscale 与守护进程配对，无账号、无中间云服务。支持机器人互相对话（最深三层）、定时例程、文件附件、权限审批模式、加密存储的 API key 代理替换，以及文档/图表/HTML 工件页面。提供 macOS 应用、iOS 应用与 web 端。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Orbs 在用户自己的 Mac 上运行守护进程，每个 bot 是一个持久�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个 bot 为持久 Pi agent，会话跨重启保留并自动恢复进行中的工作
-- bot 可互相通信，最深三层，并可启动前台/后台子 agent
-- 四种权限模式（read-only/ask/auto/full）与本地代理替换真实 API key 的密钥机制
-- macOS 应用、iOS 应用与 Web 三种客户端，经 QR 配对连接守护进程
+- 持久化 bot：会话跨重启保留，任务自行恢复
+- 机器人间可互发消息并传递答案，支持子代理
+- 权限模式（read-only/ask/auto/full）与加密 API key 本地代理
+- 定时例程、工件构建与一键备份/恢复
 
 ## 适用场景
 
-- 在自己的 Mac 上运行常驻 AI bot，从手机或浏览器随时对话
-- 让多个 bot 互相传递消息协作完成任务
-- 定时让 bot 自动运行并查看结果
-- 为 bot 配置技能与 MCP 服务器执行本机操作
+- 在自己电脑上长期运行多个私人 AI 机器人
+- 通过 iPhone 或浏览器远程与家中 Mac 上的机器人对话
+- 让机器人定时自动执行任务并汇总结果
+- 给机器人配置 MCP 与技能，按权限模式控制工具调用
 
 ## 场景标签
 
-`聊天机器人` `多智能体` · 领域:Agent 开发
+`聊天机器人` `多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > Your own bots, on your own Mac. Chat with them from the web, your iPhone or the desktop app.
 > L5: Orbs runs a small daemon on your computer. Each bot is a persistent Pi agent with its own conversation, tools, skill
-> L14: - 🔌 **Any model Pi can reach.** Log in to OpenAI Codex, Claude, Grok and other providers from Settings, or reuse th
+> L13: - 💬 **Persistent bots.** Give a bot a name, an avatar, instructions and a model. Its conversation survives restarts
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f2fac358ec00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `533fcad78b19` · [字段定义](../../DATASET.md)*

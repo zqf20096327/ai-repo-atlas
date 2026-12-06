@@ -1,10 +1,10 @@
 # luumlabs/aula
 
-⭐ 85 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/luumlabs/aula) · [官网](https://github.com/luumlabs/aula/releases/latest) · 个人维护
+⭐ 85 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/luumlabs/aula) · [官网](https://github.com/luumlabs/aula/releases/latest) · 个人维护 · 中文 README
 
-**面向学生的开源 AI 学习应用：笔记生成课程、测验与模拟考**
+**面向学生的开源 AI 学习应用：把课程资料变成课程、练习与闪卡**
 
-Aula 是 Electron 桌面学习应用，读取讲义、幻灯片、板书照片、课堂录音及 Moodle/Canvas 等平台材料，生成课程、随答随判的练习、FSRS 间隔重复卡片和按真实结构出题的模拟考。AI 导师引用笔记页码作答并绘图讲解。支持已有 ChatGPT/Claude 订阅、API key 或本地 LLM（llama.cpp、Ollama、LM Studio）离线运行；数据存本地，无账号无追踪，密钥经系统钥匙串加密。AGPL-3.0 许可，README 自述处于 early access。
+桌面端学习应用：导入讲义、幻灯片、试卷或从 Moodle/Canvas 拉取资料，生成课程、即时判分的练习、带 FSRS 间隔重复的闪卡和模拟考试；AI 导师在自建笔记中检索并给出页码引用。支持 Claude/ChatGPT 订阅、多家 API key 或本地 LLM（llama.cpp/Ollama/LM Studio），数据存于本地文件、无账号无追踪。Electron 构建，提供 Windows/macOS/Linux/Android 安装包，也可从源码或 Docker 以服务器方式运行。README 标注处于 early access。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Aula 是 Electron 桌面学习应用，读取讲义、幻灯片、板书照片�
 
 ## 能力要点
 
-- 从笔记/幻灯片/试卷生成课程、练习、卡片与模拟考
-- AI 导师引用学生笔记页码作答并给出提示
-- 支持订阅、API key 与本地 LLM 三类接入，本地可离线
-- Windows/macOS/Linux 安装包，Android 经手机/服务器窗口访问
+- AI 导师基于用户笔记检索作答并引用页码
+- FSRS 间隔重复闪卡与错题回顾日程（1/3/7/16/35 天）
+- 本地 LLM 离线运行，自动按 RAM 推荐并下载模型
+- Windows/macOS/Linux 安装包及 Android 窗口客户端
 
 ## 适用场景
 
-- 把自己的讲义和往届试卷变成带练习的课程复习
-- 考前生成与真实试卷同结构的限时模拟考
-- 无网络或不想付 API 费时用本地模型学习
-- 从 Moodle/Canvas 拉取课程材料做学习助手
+- 把讲义和幻灯片转成课程、练习和闪卡复习
+- 按真实考试结构做限时模拟考并补练错题
+- 无网络环境用本地模型离线学习
+- 从 Moodle/Canvas 导入学校课程资料
 
 ## 场景标签
 
- · 领域:教育/学习工具
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7:  Turn your class notes into a course, with an AI tutor that studies it with you.
 > L29: ### AI tutor
-> L31: Ask about anything you're studying. Aula looks it up in your own notes, tells you the page and draws what it explai
+> L130: - **A model on your computer**: nothing to set up. Aula suggests one that fits your RAM and downloads `llama.cpp` 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aad0a5168edd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e081bf3130af` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/squidKid-deluxe/QTradeX-Algo-Trading-SDK) · [官网](https://qtradex.litepresence.com) · 个人维护
 
-**加密货币量化交易框架：设计、回测与优化交易机器人**
+**为加密交易者提供算法机器人设计、回测与参数优化 SDK**
 
-面向加密市场的 Python 算法交易框架：通过继承 BaseBot 编写策略，用 CLI 或实时编码方式回测，借助 QPSO、LSGA 等优化算法调参（AI 驱动优化），并将参数按 bot 存储于 tunes/ 目录。数据侧经 CCXT 接入 100+ 中心化/去中心化交易所，另支持 DexPaprika 链上 DEX 池回测（36 条链，无需 API key）。指标层封装 Tulip 指标，作者报告在 Ryzen 5600x 上每秒可跑 200+ 次三年日线回测。以 pip 包与源码两种方式安装。
+Python 算法交易框架，面向加密市场：通过继承 BaseBot 编写自定义策略，用 qx.dispatch 对历史行情回测，支持 QPSO、LSGA 等优化算法调参并按机器人存储调优结果。数据源经 CCXT 覆盖 100+ 中心化/去中心化交易所，亦可经 DexPaprika 回测 30+ 条链上的 DEX 池数据（无需 API key）。指标封装自 Tulip，内置磁盘缓存，README 称 Ryzen 5600x 上每日线三年数据每秒可跑 200+ 次回测。许可为 WTFPL。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 继承 BaseBot 编写自定义策略，支持 CLI 回测与实时编码测试
-- QPSO、LSGA 等优化引擎调参，优化结果按 bot 持久化
-- CCXT 接入 100+ CEX/DEX 拉取 K 线数据
-- DexPaprika 链上 DEX 池回测（36 条链，无需 API key）
+- 继承 BaseBot 编写自定义策略，模块化不锁定架构
+- CCXT 接入 100+ 交易所行情，DexPaprika 支持 30+ 链的 DEX 池数据
+- QPSO/LSGA 等参数优化引擎，调优结果存于 tunes/
+- ROI、Sortino、Win Rate 等多项绩效指标评估
 
 ## 适用场景
 
-- 编写并回测加密货币交易策略
-- 用优化引擎自动搜索策略参数
-- 在链上 DEX 池数据上验证策略
+- 在部署前用历史行情回测并调优加密交易策略
+- 跨 100+ 交易所拉取 K 线数据做量化研究
+- 在树莓派等低配设备上运行快速回测
+- 回测链上 DEX 池的历史行情
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `d8c86afdc1df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `4a20d25e18fc` · [字段定义](../../DATASET.md)*

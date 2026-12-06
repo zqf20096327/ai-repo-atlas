@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
 
-**给日语视频本地一键生成日文/中文/双语 SRT 字幕的 Windows 工具**
+**为 JAV 日语视频一键生成日/中/双语 SRT 字幕的本地工具**
 
-Windows 桌面工具，用户选择视频后自动执行日语语音识别、字词级时间轴对齐、翻译与 SRT 导出。翻译分本地与 API 两种模式：本地默认内置 Hy-MT3-7B Q4 模型配合 CUDA llama.cpp 运行时，自动下载部署、免费离线；API 模式走 OpenAI 兼容 Responses 接口。支持三种字幕输出（仅日文/仅译文/双语）、术语表、Netflix 规范排版、任务缓存续跑与在线一键升级。仅支持 Windows 10/11 且要求 NVIDIA 显卡 ≥8 GB 显存，不回退 CPU。
+Windows 桌面程序：选择视频后自动完成日语语音识别、时间轴与说话人分离、翻译（本地或 API）及 SRT 排版导出。语音识别用 MOSS-Transcribe-Diarize BF16，本地翻译默认启用 Hy-MT3-7B Q4，也可配置 OpenAI 兼容 /responses 接口的 API Key。发布包内置 FFmpeg，首次启动自动安装 Python 依赖并按需下载模型；支持在线一键升级、ZIP 覆盖升级与任务中断缓存续跑。要求 Windows 10/11 与支持 CUDA 的 NVIDIA 显卡。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Windows 桌面工具，用户选择视频后自动执行日语语音识别、字
 
 ## 能力要点
 
-- 本地翻译默认内置 Hy-MT3-7B Q4 + CUDA llama.cpp，自动下载部署
-- Qwen3-ASR 语音识别与 CTC 字词级时间轴对齐
-- API 翻译走 OpenAI 兼容 Responses 接口，支持术语表与并发调整
-- 识别/翻译缓存自动复用，支持在线一键升级与中断续传
+- 本地离线路径：语音识别与 Hy-MT3-7B 翻译默认零配置、免费运行
+- 支持 OpenAI 兼容 /responses 接口的 API 翻译与术语表
+- 已完成识别/翻译结果自动缓存，任务中断可续跑
+- 内置启动器与 FFmpeg 的 Windows 发布包，双击即用
 
 ## 适用场景
 
-- 批量给日语视频生成中文字幕，不想手动打轴
-- 离线环境下给日语视频生成日文或双语字幕
-- 需要按 Netflix 规范排版的双语字幕导出
-- 已有 OpenRouter 等 API Key，追求整片上下文与人名消歧的翻译
+- 给日语视频批量生成中文字幕或双语 SRT
+- 无网络/API Key 环境下离线完成识别与翻译
+- 需要说话人时间轴的长视频字幕制作
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ Windows 桌面工具，用户选择视频后自动执行日语语音识别、字
 ## 证据(README 行号)
 
 > L3: **为日语视频一键生成日文、中文或双语 SRT 字幕。** 在本机桌面窗口选好视频，自动完成日语识别、时间轴对齐、翻译（本地或 API）与字幕排版导出。
-> L49: |**本地翻译（默认 · 推荐新手）**|无（自动下载 CUDA 引擎与模型）|免费 · 离线运行|开箱即用、不想配 API|
+> L34: |本地 CUDA 推理运行库（`llama.cpp` + `cudart`）|启动后在后台自动下载到 `models\runtime\llama-cpp\`（语音识别与本地翻译共用）|~650 MB|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d250fd8a056e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `a2bd51b3e0d3` · [字段定义](../../DATASET.md)*

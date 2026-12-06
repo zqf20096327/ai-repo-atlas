@@ -2,44 +2,44 @@
 
 ⭐ 61 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护
 
-**服务器上常驻的 pi 持久化 Agent，经 Telegram 对话**
+**把 pi 编码 agent 常驻服务器，经 Telegram 对话与它交互**
 
-在用户自己的 Linux 服务器上运行 pi-durable 守护进程，长轮询 Telegram Bot API，让用户通过私聊向服务器上的 pi 编码 Agent 下发文本、图片、PDF、语音等任务并收回回答。对话、队列与投递检查点存于 SQLite，崩溃或重启后在有界重试策略内恢复，忙时消息排队。提供 curl 一键脚本与 npm 全局安装，内置搜索、MCP、技能、辅助 Agent、定时任务等可选插件；支持多模型登录与团队多人分别私聊。
+在 Linux 服务器上以 systemd 用户服务形式常驻的 pi-durable 守护进程，通过长轮询 Telegram Bot API 收发消息，用户在 Telegram 中与 pi agent 对话。对话、队列与投递检查点存入 SQLite，崩溃或重启后在有界重试策略内恢复。提供 Web 搜索、MCP、技能、提醒等可开关插件，允许的 Telegram 账户白名单控制访问。需 Node.js 22.19+，可用订阅或 API key 付费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 崩溃/重启后按有界重试恢复持久任务，会话存于 SQLite
-- Telegram 私聊入口，支持文件回传、按钮交互与 /stop /compact 等命令
-- 插件机制：Web 搜索、MCP、Skills、辅助 Agent、定时提醒（默认关闭）
-- 仅允许白名单 Telegram 账号访问，数据留在自有服务器
+- 崩溃/重启后对话、队列与检查点持久恢复（SQLite 存储）
+- 支持文本、图片、PDF、语音消息输入与文件回传
+- 插件机制：Web 搜索、MCP、Skills、Helpers、提醒、审批
+- 无需开放公网端口，agent 主动调用 Telegram Bot API
 
 ## 适用场景
 
-- 在外面用手机让服务器上的 Agent 排查宕机或磁盘问题
-- 发送错误截图或语音让 Agent 读取并处理
-- 长时间任务离开后回来在聊天中取回结果
+- 手机上随时让服务器上的 agent 查看日志、排查磁盘或站点问题
+- 发照片或语音让 agent 读取并处理
+- 关闭笔记本后回来仍能在聊天里拿到答案
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: **Your own AI agent that lives on your server and answers you in Telegram.**
-> L75: Your message goes to Telegram, the agent on your server picks it up, thinks, uses its tools and types the answer ba
-> L169: that long-polls the Telegram Bot API. One durable conversation per allowed private chat, stored in SQLite. Tools:
+> L169: A daemon on pi-durable (`@earendil-works/pi-durable`)
+> L170: that long-polls the Telegram Bot API. One durable conversation per allowed private chat, stored in SQLite. Tools:
+> L171: `bash`, `read`, `write`, `edit` and `telegram_send_file`. It shares pi's login and runs as a systemd user service 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `58189eee7676` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b314fb6fd5f8` · [字段定义](../../DATASET.md)*

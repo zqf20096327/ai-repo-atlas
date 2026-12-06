@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/CacinieP/TeXada-the-Math-Agent) · 个人维护 · 中文 README
 
-**本地公式识别与排版桌面工具：输出可校验的 LaTeX**
+**本地运行的数学公式 Agent：自然语言/图像/残缺 TeX 转 LaTeX**
 
-TeXada 是本地优先的数学公式 Agent 桌面应用，支持自然语言描述、截图 OCR、残缺 TeX 三种输入，生成可复制/插入的结构化 LaTeX 并提供预览。内置六个独立测试的确定性 TeX 工具（解析、编译、修复、语义 diff、渲染、导出），Planner 不自行修复公式。模型默认使用 MiniCPM-V-4.7-1B 单检查点承担文本与视觉两角色，后端可选内置 llama-server 或 Ollama。明确不计算、不求解、不化简；手写与扫描件未经独立验收测试。提供 macOS/Windows/Linux 安装包。
+本地优先的桌面工具，将自然语言描述、公式截图或残缺 TeX 转成可检查的 LaTeX 并预览。采用 Planner-Agent 架构，配六个独立测试的确定性 TeX 工具（解析、编译、修复、语义 diff、渲染、导出），并用 MiniCPM-V 4.7 1B 检查点同时承担文本生成与 OCR。明确不做计算、化简、求值与证明；手写体与扫描页未经独立验收，历史测试记录包含错误提交结果。提供 macOS/Windows/Linux 安装包，支持内置 llama-server 或本地 Ollama 后端。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ TeXada 是本地优先的数学公式 Agent 桌面应用，支持自然语言描
 
 ## 能力要点
 
-- 自然语言/截图 OCR/残缺 TeX 三类输入转为 LaTeX
-- 六个确定性 TeX 工具与两级语义守卫（Operator-Drift Guard、加权 Semantic Diff）
-- 内置与命名 MiniCPM-V 4.7 1B 档案走候选生成+工具审查路径
-- 矩阵预设支持符号维度，生成零模型 token
+- 自然语言、公式截图、残缺 TeX 三类输入转 LaTeX 并本地渲染预览
+- 单 MiniCPM-V-4.7-1B 检查点同时承担规划与 OCR 两个角色
+- 六种确定性 TeX 工具（parse/compile/repair/semantic_diff/render/export）独立可测
+- 矩阵预设支持 1–20 维参数化生成，零模型 token 本地运行
 
 ## 适用场景
 
-- 把公式截图转成可编译的 LaTeX 用于论文写作
-- 用自然语言描述矩阵并生成参数化 TeX
-- 修复残缺 TeX 表达式并渲染检查
-- 离线环境下本地完成公式转录与预览
+- 把论文截图里的公式转成可复制的 LaTeX
+- 用自然语言描述生成参数化矩阵等结构化公式
+- 修复缺括号等残缺 TeX 表达式并预览编译结果
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+`OCR` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15:  Recognize, transcribe and typeset math formulas locally.
-> L44: It has two model roles: planning/text generation and image understanding/OCR.
-> L209:  - **New to TeXada? Choose `Built-in llama-server`** (new-install default). Follow the built-in setup: download th
+> L41: It has two model roles: planning/text generation and image understanding/OCR.
+> L90: |Desktop insertion|Native cursor insertion on macOS/Windows and copying for manual paste on Linux. Target-text acce
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6094754e0054` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9684ff0c2aaf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/EvgenRublev/Minimax_Studio) · [官网](https://t.me/Evgeny_Rublev) · 个人维护
 
-**Windows 本地视频生成工作室：离线用 MiniMax H3 产出带音轨电影级视频**
+**Windows 本地视频生成工作室：MiniMax H3 带声视频离线生成**
 
-面向 Windows 10/11 x64 + NVIDIA GPU（8GB+ VRAM）用户的本地视频生成工作台，通过 start.bat/install.bat 一键部署 ComfyUI、Python 3.12、torch cu130、22 个自定义节点与 Electron 桌面窗口，全程离线运行、无云与遥测。核心机制：两遍式生成（low-res→latent upscale→high-res）、参考图/视频/音频（最多 9/3/3）、内置 Qwen3.5 9B LLM 助手辅助提示词与看参考、transcribe.cpp 语音输入、ComfyUI 双内核切换（0.44+/0.33.x 回退以适配 8–12GB 显卡）。限制：模型需在 UI 内手动下载，DLSS Upscale 依赖专有 NVIDIA 运行时需手工拷贝，需 25GB 磁盘空间。
+基于 ComfyUI 的本地 Web/Electron 工作室，围绕 MiniMax H3 模型生成带音频的电影感视频，完全离线运行。安装脚本自动部署 ComfyUI、Python、torch 与 26 个自定义节点；功能涵盖两遍式生成、参考图/视频/音频、视频续接、DLSS 放大、RIFE/FILM 补帧、面部修复与 ControlNet 运动控制，并内置 Qwen3.5 9B LLM 助手协助提示词。限定 Windows 10/11 x64 与 NVIDIA GPU（8GB+ VRAM、CUDA 12.x）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两遍式视频+音频生成，参考图/视频/音频输入与视频续写（3 机制锚定接缝）
-- 内置 Qwen3.5 9B（gguf）LLM 助手，standard/bonsai/custom 三后端，可换自定义 .gguf
-- DLSS 5 Upscale、Tile Upscale、RIFE/FILM 补帧、按点击选脸的 Face Refine
-- start.bat 一键启动，Electron 独立窗口，关窗即停全部子进程
+- 两遍式视频+音频生成（low-res → latent upscale → high-res）与 Draft 快速模式
+- 内置 LLM 助手（Qwen3.5 9B，可选 Bonsai 2 27B）协助提示词与参考图理解
+- DLSS 5 放大、RIFE/FILM 补帧、Tile Upscale、按人脸点击的面部修复
+- 视频续接：keyframe conditioning + 参考帧锚定接缝
 
 ## 适用场景
 
-- 在本地 NVIDIA 显卡上离线生成带音轨的电影感视频
-- 用图片/视频/音频参考控制视频生成并续写长片
-- 8–12GB 显存显卡通过内核回退与 VRAM 参数调优跑生成
+- 在本地 NVIDIA GPU 上离线生成带声音的视频
+- 用参考图/视频控制生成风格与运动轨迹
+- 将已有视频续接延长或提升到 720p–2160p 分辨率
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Локальный веб-интерфейс для генерации кинематографичных видео со звуком на базе модели **MiniMax H3**. Работает полн
 > L91: - **Генерация видео + аудио** — двухпроходная (low-res → latent upscale → high-res)
-> L94: - **LLM-ассистент** — по умолчанию **Qwen3.5 9B** (Q4_K_M, ~5.7 ГБ, со зрением); необязательный **Bonsai 2 27B** ск
+> L154: 5. Запускает студию в **собственном окне приложения (Electron)**: без адресной строки и табов, своя иконка и имя в
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `1b4e9b187316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `eae6f4d60a28` · [字段定义](../../DATASET.md)*

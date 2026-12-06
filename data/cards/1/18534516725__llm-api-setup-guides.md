@@ -2,9 +2,9 @@
 
 ⭐ 60 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
 
-**139 篇中文教程：教你在各类工具中配置 AI API 中转与接入**
+**面向国内用户的 AI API 接入中文教程集（149 篇，108 款工具）**
 
-面向中文用户的 AI API 接入教程合集仓库：覆盖 99 款工具，包括聊天客户端（Cherry Studio、Chatbox 等）、AI 编程工具（Claude Code、Codex CLI、Cursor、Cline 等）、本地模型运行时（Ollama、vLLM、llama.cpp 等）、自部署知识库、开发框架与 API 测试工具。每篇教程包含安装、配置、首次验证、安全提醒与常见报错排查，按 OpenAI Chat Completions、OpenAI Responses 和 Anthropic Messages 三类公开协议编写。教程示例配套一个中转站服务（NexoToken/纽智中转站），并标注其免费额度与付费体验活动。
+以中文教程合集形式组织：围绕 Base URL、API Key、模型 ID 三个要素，覆盖聊天客户端、AI 编程工具、本地模型、自部署知识库、开发框架、API 测试与排错等分类，统一按安装、配置、首次验证、报错排查的格式编写。教程按公开协议（OpenAI Chat Completions / Responses、Anthropic Messages）编写，要求读者自备 API Key，配套站提供示例 Key 与每日免费额度。内容持续更新，仓库本身为文档与目录，不含可安装软件。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 139 篇中文文档，覆盖 99 款工具的 API 接入配置
-- 每篇教程含安装、配置、首次验证、安全提醒与报错排查
-- 按问题直达的排错手册：401/404/429/5xx、SSE、Docker、RAG 排错
-- 提供在线中文文档站、GitHub 教程总目录与兼容性总表
+- 149 篇中文教程覆盖 108 款工具、协议、平台与开发框架
+- 统一教程结构：安装、配置、首次验证、安全提醒与报错排查
+- 通用排错手册覆盖 400/401/403/404/429/5xx、SSE、Docker、RAG
+- 附兼容性总表，按聊天、Agent、Embedding 与部署需求选工具
 
 ## 适用场景
 
-- 我在 Cherry Studio 或 Cursor 里不知道 API Key 和 Base URL 填哪，想找配置教程
-- 我想用中转 API 接入 Claude Code / Codex CLI 写代码
-- 配置报 401/404 等错误时按状态码逐项定位问题
-- 选型前了解订阅、官方 API 与兼容 API 的区别
+- 第一次给 Cherry Studio / Chatbox 填 API Key 不知道地址
+- 配置 Claude Code 或 Cursor 连接自定义 Base URL
+- 遇到 401/404 报错时按状态码定位原因
+- 比较本地推理运行时和知识库工具的接入方式
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L29: **本仓库把主流 AI 工具的接入方式全部整理成统一格式的详细教程**:
-> L89: > 当前共 **139 篇中文文档，覆盖 99 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **在线中文文档站**，或查看 **GitHub 教程总目录** 和 **兼容性总表**。
+> L12: # AI API 中转站与自定义 API 接入教程
+> L106: > 当前共 **149 篇中文文档，覆盖 108 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **在线中文文档站**，或查看 **GitHub 教程总目录** 和 **兼容性总表**。
+> L306: **由 纽智中转站 维护 · 持续更新中**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d29d7286dbdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `bcdcabaff0e6` · [字段定义](../../DATASET.md)*

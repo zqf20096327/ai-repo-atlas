@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
 
-**把家用 GPU 电脑变成可远程访问的私有 AI 服务器**
+**把家用 GPU 电脑变成笔记本可远程接入的私有推理服务器**
 
-Vant 是一个以 Tauri v2（Rust 后端）构建的单二进制工具，分服务器与客户端两种角色：服务器端在自有 GPU/NPU 工作站上编排 16 种 AI 工具（含 Docker Compose 蓝图与本地引擎），客户端在笔记本上以本地回环代理（127.0.0.1:11434）转发推理请求。连接基于 Noise-XX 加密握手与 Cloudflare Tunnel，配 SAS 配对验证、RBAC 与可撤销令牌。构建需 Node.js 18+ 与 Rust 工具链，服务器端要求 Windows/Linux 及独立 GPU。
+单二进制的双角色工具：家用 GPU 机器运行 Ollama/LM Studio/ComfyUI 等推理引擎作为主机，笔记本端在 127.0.0.1:11434 起本地回环代理，让 Claude Code、Cursor 等编码代理像使用本地 GPU 一样远程调用。连接经 Noise-XX 加密隧道与 SAS 配对，通过 Cloudflare Quick Tunnel 免端口转发。提供终端 CLI 与各开发工具的预置配置注入。支持 Linux/Windows/macOS。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Vant 是一个以 Tauri v2（Rust 后端）构建的单二进制工具，分服�
 
 ## 能力要点
 
-- 单二进制支持服务器/客户端双角色切换
-- 16 种 AI 工具的一键部署配置（Ollama、ComfyUI、Open WebUI 等）
-- Noise-XX 端到端加密 + SAS 防中间人配对
-- 为 Claude Code、Cursor、Continue.dev 提供本地回环代理
+- 笔记本本地回环代理（127.0.0.1:11434 与 /v1），编码代理零配置接入
+- Noise-XX 加密 + SAS 配对防中间人，Cloudflare 隧道免公网 IP
+- Claude Code、Cursor、Aider、Codex CLI 等工具的一键配置注入
+- 单二进制支持 Server/Client 双角色，含 mDNS 局域网发现
 
 ## 适用场景
 
-- 出门用轻薄本远程调用家里的游戏 GPU 跑本地模型
-- 让 IDE 里的 AI 编程工具透明地走自托管推理后端
-- 与信任的伙伴以加密配对共享闲置 GPU 算力
+- 出门用轻薄本远程调用家里 GPU 电脑跑 70B 模型
+- 让 Claude Code/Cursor 走本地模型而不发云端 API
+- 多人设备间安全互联做局域/跨网推理
 
 ## 场景标签
 
-`推理引擎` `图像生成` `AI 助手` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L34: |**Primary Function**|Drives bare-metal GPU/NPU acceleration, manages 16 AI containers, and orchestrates encrypted 
-> L75: ## 16 Supported AI Engines & Services
-> L77: Vant includes ready-to-run deployment profiles for 16 leading open-source AI tools:
+> L7:  P2P GPU compute mesh for local LLMs and terminal coding agents.
+> L29: 3. **Transparent local loopback:** Vant runs a local proxy on `127.0.0.1:11434` on your laptop. Coding agents (Clau
+> L48: |**Inference Engines**|Ollama, LM Studio, Jan, ComfyUI, Docker compose services|No Ollama installation required on 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `12d82276e7f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `955210174c09` · [字段定义](../../DATASET.md)*

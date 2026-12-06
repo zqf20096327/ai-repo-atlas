@@ -1,10 +1,10 @@
 # jnamaya/SAFi
 
-⭐ 72 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 组织维护 · 中文 README
+⭐ 72 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护 · 中文 README
 
-**AI agent 治理网关：执行策略、管控工具调用并留审计记录**
+**AI agent 治理网关：实时策略管控、工具调用审核与审计留痕**
 
-面向运行 AI agent 的组织提供运行时治理网关：中心化服务器持有账户、组、RBAC 与不可覆盖的策略，agent 以瘦客户端在终端运行并通过 Linux bubblewrap / macOS sandbox-exec 沙箱执行，每个动作先过策略与审批门（R0–R4）再执行，全部决策写入哈希链审计日志。内置软件工程、安全、系统管理三个 agent，支持 /evaluate 外部 agent 接入网关与敏感标识符（信用卡/IBAN/ABA/SSN）确定性拦截。提供 CLI 脚本安装与 Docker 自托管，另有付费硬件一体机形态。
+客户端-服务器架构的 agent 治理网关：中央服务器集中管理身份（SSO/LDAP/SCIM）、RBAC、版本化策略与 hash 链审计记录，终端上的 safi-cli 以瘦客户端方式在 OS 级沙箱（Linux bubblewrap/macOS sandbox-exec）中执行 agent 操作。每个工具调用与决策先经策略门控（R0–R4）再执行，全部留痕可审计。内置软件工程、安全、系统管理三个 agent，支持 RAG 知识库与 /evaluate 外部 agent 接入。提供 Docker 自托管服务器与 runsafi.com 的 SAFi Core 一体机。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 策略门 + 沙箱执行：agent 只能提议动作，通过策略审批后才执行
-- 哈希链、防篡改的统一审计日志与 Audit Hub / 监督复核队列
-- /evaluate 外部 agent 网关，无需重构既有编排即可接入治理
-- 敏感数据确定性检测（Luhn/mod-97 等校验）默认关闭、按组织启用
+- 策略门控的工具调用执行，决策写入 hash 链防篡改审计日志
+- OS 级沙箱与默认最小权限（工作区外写入被禁止）
+- 内置三个绑定版本化策略的生产 agent，支持自定义与外部 agent 网关 /evaluate
+- 确定性敏感数据检测（Luhn/ISO 13616 等校验和，默认关闭按需启用）
 
 ## 适用场景
 
-- 企业内部部署编码/运维/安全 agent 时统一执行组织策略
-- 为 agent 行为保留可审计的决策记录以配合合规流程
-- 隔离环境下用本地模型运行受治理的 agent
-- 将已有 agent 栈的输出路由到治理网关做策略审查与留痕
+- 企业内部对运行中的 AI agent 实施统一策略管控与审计
+- 金融/医疗等受监管行业构建满足 SEC/EU AI Act/HIPAA 要求的 agent 运行环境
+- 已有 agent 栈通过 /evaluate 网关接入策略审核与审计记录
+- 离线/本地化部署场景下运行受治理的本地模型 agent
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`Agent 框架` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: > Enforce written policies in real time, govern every tool call, and keep a tamper-evident audit trail of what your 
+> L1: # SAFi: The governance gateway for AI agents
 > L20: If you are an IT professional, think of SAFi as a **domain controller** for AI agents: a central server that holds 
-> L93: - **External Agent Gateway (`/evaluate`):** Already have an agent stack? Route its drafts through SAFi's `/evaluate
+> L108: - **Controlled Execution:** The AI can never run commands on your servers directly. It can only *propose* actions,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `47e8a58dc1c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e95cdb535817` · [字段定义](../../DATASET.md)*

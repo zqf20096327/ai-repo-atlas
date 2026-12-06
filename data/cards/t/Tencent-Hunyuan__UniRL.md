@@ -1,10 +1,10 @@
 # Tencent-Hunyuan/UniRL
 
-⭐ 1,065 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Tencent-Hunyuan/UniRL) · [官网](https://unirl-project.github.io/unirl/) · 组织维护
+⭐ 1,065 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Tencent-Hunyuan/UniRL) · [官网](https://unirl-project.github.io/unirl/) · 组织维护 · 中文 README
 
-**面向研究者的统一多模态模型强化学习后训练框架**
+**多模态模型统一强化学习后训练框架：生成-打分-更新-同步权重**
 
-UniRL 对图像/视频扩散模型、AR/VLM/LLM 及统一多模态模型执行同一套 RL 后训练循环：生成样本、打分、计算优势、更新策略并回同步权重到 rollout worker。系统分层组合，由 Hydra 配置驱动的多个训练入口（扩散 RL、AR RL、SFT、Agentic RL、异步 RL 等）协调可插拔的 rollout 引擎、算法、模型包与奖励服务，共享 Ray/FSDP/LoRA 同步等分布式运行时。安装依赖见 INSTALL.md，通过 python 模块命令或单节点脚本启动示例。
+面向开发者与研究人员的多模态模型 RL 后训练框架，覆盖扩散模型、AR 模型、统一模型与世界模型。核心机制为单一 RL 循环（生成样本、打分、计算优势、更新策略、同步权重回 rollout worker），基于 Ray DevicePool、FSDP、Transfer Queue 与 LoRA/全量权重同步的分布式运行时；训练入口由 Hydra 配置驱动，模型与算法两个维度独立组合，支持 SFT、异步、agentic 训练模式。安装依赖需参照 INSTALL.md，README 未给出完整依赖清单。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ UniRL 对图像/视频扩散模型、AR/VLM/LLM 及统一多模态模型执行�
 
 ## 能力要点
 
-- 一套 RL 后训练循环覆盖扩散、AR、统一多模态多类模型
-- 8 种训练入口：扩散 RL、AR RL、SFT、Agentic、异步 AR/扩散等
-- 自带 Flow-DPPO、DRPO、CPPO 等团队提出的算法及教程
-- 基于 Ray DevicePool、FSDP、TQ 与 LoRA/全量权重同步的分布式运行时
+- 模型与算法两维独立组合，覆盖扩散/AR/统一/世界模型多类模型
+- 自研算法 Flow-DPPO、DRPO、CPPO 附教程与可运行 recipe
+- 8 种训练路径：Diffusion RL、AR RL、SFT、Agentic RL、异步等
+- 分布式运行时：Ray DevicePool、FSDP、Transfer Queue、LoRA/全量同步
 
 ## 适用场景
 
-- 对 Stable Diffusion、WAN、HunyuanVideo 等扩散模型做 RL 后训练
-- 对 Qwen3、Qwen2.5-VL 等文本/视觉语言模型做 GRPO 类 RL 训练
-- 用奖励服务打分的多轮工具使用 Agentic RL 训练
-- 在分离的 train/rollout worker 上做异步 RL 训练
+- 对图像/视频扩散模型做 RL 后训练
+- 对 Qwen 等 LLM/VLM 运行 GRPO 类 token 级 RL
+- 训练多轮工具调用的 agentic RL 策略
+- 复现论文算法（Flow-DPPO/DRPO/CPPO）实验
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `微调` `多模态` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L1: UniRL — A Reinforcement Learning Framework for Unified Multimodal Models
+> L25: UniRL applies one RL post-training loop — generate samples, score them, compute
 > L31: UniRL is a layered, composable system. Each **training entrypoint** loads a
-> L33: coordinate generation, scoring, and updates across pluggable
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `c07e1c340bb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `438222209475` · [字段定义](../../DATASET.md)*

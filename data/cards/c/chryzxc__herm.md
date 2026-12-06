@@ -2,9 +2,9 @@
 
 ⭐ 62 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**Hermes Agent 的原生 macOS 伴侣应用：刘海状态、快捷回复与工作区**
+**给 Hermes Agent 的原生 macOS 伴侣客户端，状态驻留刘海**
 
-基于 SwiftUI/AppKit 的原生 macOS 前端，连接本机已安装的 Hermes Agent 运行时。通过屏幕边缘刘海显示会话活动、provider 配额与审批请求，支持刘海快捷消息、连续语音模式（可打断、字幕）、聊天/代码审查/Kanban 看板/机器人管理的完整工作区，以及共享 Chromium 浏览器、iOS 模拟器与 Android 模拟器标签页。为 Hermes 功能子集，非官方社区项目，功能随已装 Hermes 版本启用。需 macOS 14+ 与 Swift 6，git clone 后 swift run 运行。
+以 Swift 6/SwiftUI 编写的 macOS 14+ 原生应用，作为 Hermes Agent 的非官方社区前端：刘海边缘显示会话活动、provider 配额与待审批请求，支持刘海快捷回复、连续语音模式（含打断与字幕）、完整工作区（聊天、文件预览、Git diff 审查、Kanban 看板、Bot 管理）。Agent 执行与会话历史保留在本地已安装的 Hermes 运行时，Herm 仅提供原生界面。通过 git clone 与 swift run 运行，功能为 Hermes 能力子集。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 刘海常显会话状态、provider 配额与审批请求
-- 连续 Voice mode：语音回复、打断与字幕
-- Kanban 看板、机器人团队地图与 3D Office Preview
-- 共享 agentic Chromium 浏览器，带实时光标与元素标注
+- 刘海边缘的会话状态、配额预览与快捷回复
+- 连续 Voice mode：语音回复、打断、字幕
+- Kanban 看板、Bot 选择器与 agent 协作地图
+- 共享 agentic Chromium 浏览器与 iOS/Android 模拟器标签页
 
 ## 适用场景
 
-- 在屏幕边缘随时查看 AI agent 的进度、配额与待审批项
-- 不打开主界面即可快速回复指定会话
-- 用看板管理多个 agent 机器人的任务流转
-- 在原生界面中审查 agent 的文件改动与 Git diff
+- 在 macOS 上同时看管多个 agent 会话的进度与配额
+- 通过通知栏或 Touch ID 快速审批 agent 的危险操作请求
+- 用语音与 agent 实时对话并随时检查其文件改动
 
 ## 场景标签
 
-`代码审查` `聊天机器人` · 领域:编码与开发
+`聊天机器人` `语音 Agent` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L42: Herm is a **frontend for Hermes**. Agent execution and session history stay with Hermes. Herm connects to the runti
-> L14: Glance at the notch to see what your agents are doing and how much provider allowance remains. Send a quick message
+> L10: **A native macOS companion for Hermes Agent, always within reach.**
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e260036230a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b87bbd2f33e3` · [字段定义](../../DATASET.md)*

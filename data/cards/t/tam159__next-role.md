@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
 
-**面向求职者的多 Agent 系统：定制简历、公司调研与面试准备**
+**多 Agent 求职工具：按 JD 定制简历并生成面试准备方案**
 
-NextRole 是一个求职准备的 GenAI 应用：用户上传简历和目标职位描述（或 JD 链接），多 Agent 系统生成定制简历 PDF（rendercv 渲染）、基于实时网络检索的公司与岗位匹配分析、分轮次的 STAR 面试准备文档和面试当日速查卡。支持多轮对话迭代修改，内置文件工作区，并可通过应用内配置对话框在运行时切换主/子 Agent 模型。全栈（前端、后端、Postgres、Redis、对象存储、ClickHouse/Dagster/Cube/Superset 分析栈）通过 Docker 运行；LLM 调用需用户提供 API key，支持自托管与多用户配额限制。
+NextRole 是一个上传简历与职位描述（或 JD URL）后产出定制简历 PDF、公司调研文档、逐轮面试准备材料与当天战斗卡的 Web 应用，由多 Agent 系统驱动并带长期记忆，支持对话式迭代编辑。技术栈为 Python 后端 + Next.js/React 前端，基于 LangChain/LangGraph/DeepAgents 构建，暴露 MCP + A2A。整栈（含 Postgres、Redis、对象存储与 ClickHouse/Dagster/Cube/Superset 分析栈）通过 Docker Compose 运行；LLM 模型可在应用内配置切换，支持免费/本地选项。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ NextRole 是一个求职准备的 GenAI 应用：用户上传简历和目标职�
 
 ## 能力要点
 
-- 简历按 JD 与公司调研改写并渲染为可再编辑的 PDF
-- 多轮对话流式迭代修改产物，各文件由对应 Agent 负责
-- 应用内对话框在运行时切换主/子 Agent 模型，支持本地端点
-- 内置分析栈与第二个 Agent，用图表回答产品用量、成本等问题
+- 多 Agent 协作生成定制简历 PDF（rendercv 渲染，可再编辑）
+- 粘贴 JD URL 自动提取职位信息；实时联网做公司与岗位调研
+- Agent shell 工具默认关闭，启用时有人工审批门与可选 E2B/自托管沙箱
+- 内置 ClickHouse+dbt+Cube+Superset 分析栈与产品问答分析 Agent
 
 ## 适用场景
 
-- 投递前把简历按具体 JD 定制改写
-- 面试前生成逐轮次的 STAR 故事与速查卡
-- 内部晋升或跳槽前做公司背景调研
-- 自托管并用量化额度控制团队共享部署
+- 投递前把简历按具体 JD 和公司调研结果重写
+- 为外聘或内部晋升生成分轮次面试准备与速查卡
+- 在限定时间内（1 个月/2 周/3 小时）生成备考计划
+- 通过对话追加修改如'加第 4 轮'、'技能里加 React'
 
 ## 场景标签
 
-`多智能体` `AI 写作` · 领域:Agent 开发
+`多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **Upload your CV + a job description. Get a tailored resume PDF, a researched interview-prep doc, and a day-of batt
-> L35: Preparing for an interview takes hours of tedious resume tailoring and company research. **NextRole automates the h
-> L43: - 💬 **Iterate by chatting** — "add a 4th round", "add React to my skills" — streaming multi-turn edits, with the ri
+> L24: LangGraph
+> L74: The whole stack — frontend, backend, Postgres, Redis, S3-compatible object storage, and an analytics stack (ClickHo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `082d45fe200a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `012823a866d6` · [字段定义](../../DATASET.md)*

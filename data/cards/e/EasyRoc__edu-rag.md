@@ -1,10 +1,10 @@
 # EasyRoc/edu-rag
 
-⭐ 72 · Python · 推送 2026-12-05 · [GitHub](https://github.com/EasyRoc/edu-rag) · [官网](https://github.com/EasyRoc/edu-rag) · 组织维护 · 中文 README
+⭐ 72 · Python · 推送 2026-12-05 · [GitHub](https://github.com/EasyRoc/edu-rag) · [官网](https://github.com/EasyRoc/edu-rag) · 个人维护 · 中文 README
 
-**面向 K12 教育的本地 RAG 知识库问答系统**
+**面向 K12 教育场景的本地 RAG 知识库问答框架**
 
-面向 K12 教材、教辅和校本资料的本地 RAG 系统，提供答疑、习题解析等问答服务。技术栈为 FastAPI REST/SSE 接口、LangGraph 编排问答流程、Milvus Lite 稠密检索 + 本地 BM25 + RRF 混合召回、bge CrossEncoder 重排与检索门控，证据不足时拒答。支持 PDF/Markdown/TXT 上传与 SQL 导入，内置 RAGAS 答案评估与独立检索评估。默认配置对接本地 Ollama 的 OpenAI 兼容接口，Embedding/Reranker 默认 CPU 运行。README 声明适合本地开发、演示与中小规模单机知识库，生产环境需补齐认证、数据库迁移等。
+基于教材、教辅文档构建的本地 RAG 问答系统，使用 FastAPI 提供 REST/SSE 接口，LangGraph 编排问答流程，Milvus Lite + BM25 + RRF 做混合召回，CrossEncoder 重排配合检索门控控制生成质量，证据不足时拒答而非强制生成。功能覆盖文档入库（PDF/Markdown/TXT 与 SQL 导入）、多策略召回、复杂问题拆解与子答案合成、RAGAS 答案评估与独立检索评估，并附 CLI 管理脚本与 Web 控制台。README 说明其定位于本地开发、演示与中小规模单机场景，生产环境需自行补齐认证、数据库迁移等。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Milvus Lite + BM25 + RRF 混合召回，CrossEncoder 重排与检索门控，证据不足时固定拒答
-- 意图分类、多策略召回（direct/multi_query/decomposition）、复杂问题子答案并行生成与合成
-- 文档上传（PDF/MD/TXT）、SQL 流式导入、RAGAS 答案评估与检索评估/门控校准双评估线
-- 默认对接本地 Ollama OpenAI 兼容接口，Embedding/Reranker 本地 CPU 运行
+- 混合检索：Milvus 稠密 + BM25 稀疏 + RRF 融合，CrossEncoder 重排
+- 检索门控与低质量拒答：证据不足时不进入 LLM 生成
+- RAGAS 答案评估与独立检索评估（Recall/MRR/nDCG 等）双评估线
+- 复杂问题拆解为子问题并行生成后合成最终回答
 
 ## 适用场景
 
-- 学校或教师把教材教辅建成知识库做答疑和导学
-- 教育应用开发者基于 REST/SSE 接口集成问答能力
-- 本地部署并用 RAGAS 与检索指标回归验证问答质量
+- 基于校本教材资料搭建学科答疑助手
+- 为教育问答机器人校准检索门控阈值
+- 用 RAGAS 对教育问答系统做质量回归评估
 
 ## 场景标签
 
-`文档问答` `RAG` · 领域:知识与检索
+`RAG` `文档问答` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # Edu-RAG：K12 教育知识库问答系统
 > L3: Edu-RAG 是一个面向 K12 教材、教辅和校本资料的本地 RAG 系统。它使用 **FastAPI** 提供 REST/SSE 接口，使用 **LangGraph** 编排问答流程，使用 **Milvus Lite + BM2
-> L92: |低质量拒答|检索证据不足时不进入 LLM 生成，返回固定拒答提示|
+> L441: 当前项目适合本地开发、演示、中小规模单机知识库和工程验证。生产环境需要额外补齐：
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `73cea4de153f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `88c7c052047c` · [字段定义](../../DATASET.md)*

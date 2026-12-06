@@ -2,15 +2,15 @@
 
 ⭐ 63 · SCSS · 推送 2026-12-05 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
 
-**Qdrant 官网 qdrant.tech 的 Hugo 源码仓库，供贡献者维护站点内容**
+**qdrant.tech 官网与文档站的源码，基于 Hugo 构建**
 
-该仓库是 qdrant.tech 网站的源码，README 内容为站点本地运行与内容管理指南：使用 Hugo 构建，本地通过 run.sh 启动并访问 localhost:1313；文章与文档以 Markdown 文件加 YAML 元数据组织，支持草稿预览、文章归档（retired 元数据）、产品/版本标签、侧边栏delimiter与外链；另提供基于 ImageMagick 与 cwebp 的预览图生成脚本，以及 Learn 门户的搜索范围配置。目标用户是向该站点提交 PR 的贡献者。
+该仓库是 Qdrant 官网（qdrant.tech）的站点源码，使用 Hugo 静态站点生成器配合自研主题构建，需安装 Hugo、Node.js、npm 与 Dart Sass。内容管理通过向对应目录添加带元数据头的 Markdown 文件完成，覆盖文章、文档页、Learn 门户等；提供预览图生成脚本（依赖 ImageMagick/cwebp）、产品与版本标签机制、文档侧边栏管理及文章退役归档流程。合并到 master 分支后自动部署上线。面向参与官网与文档维护的贡献者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Hugo 静态站点，./run.sh 本地启动，hugo serve -D 预览草稿
-- Markdown + YAML 元数据的内容管理流程，合并到 master 自动部署
-- 文档页支持 products/version 标签属性，构建时校验未知产品键
-- ImageMagick/cwebp 脚本生成多尺寸文章预览图（jpg/webp）
+- Hugo + npm 工作流，./run.sh 本地运行，合并 master 后自动部署
+- 文档页支持产品/版本标签（products/version 属性）自动渲染适用性说明
+- 预览图自动生成脚本，输出 webp/jpg 多尺寸图集
+- 文章退役归档机制：保留 URL 与别名，同时输出 noindex 与 sitemap 排除
 
 ## 适用场景
 
-- 向 qdrant.tech 提交或修改文章、文档页面
-- 为新文章生成社交与卡片预览图
-- 在文档页面上标注适用的产品形态与版本
+- 为 Qdrant 官网撰写或修改文章与文档页面
+- 本地预览官网改动后提交 pull request
+- 批量生成文档页与文章的社交媒体预览图
 
 ## 场景标签
 
- · 领域:网站/文档基础设施
+ · 领域:网站/内容管理
 
 ## 证据(README 行号)
 
-> L10: - Hugo
-> L31: Open http://localhost:1313/ in your browser.
+> L1: # Index
+> L50: To add new content to the site, you need to add a markdown file to the corresponding directory. The file should hav
+> L280: The Learn portal (`/learn/`) groups four resources: Guides, Tutorials & Examples, Courses, and Technical Articles,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b8f118a6eb7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `697e28c863c3` · [字段定义](../../DATASET.md)*

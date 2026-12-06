@@ -2,9 +2,9 @@
 
 ⭐ 64 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/magic5644/Graph-It-Live) · [官网](https://magic5644.github.io/Graph-It-Live/) · 个人维护
 
-**把代码库可视化为依赖图的 VS Code 扩展、CLI 与 MCP 工具**
+**面向开发者：将代码库可视化为依赖图，供 VS Code/CLI/AI 助手调用**
 
-Graph-It-Live 分析代码库的导入、符号、调用、循环依赖、未用导出与变更影响，以文件依赖图、Symbol View、Live Call Graph 和架构视图呈现，支持 Louvain 聚类与依赖结构矩阵。可通过 graphit.architecture.json 声明架构规则并用 check-architecture 在 CI 中把关，review-pr 审查 Git diff 并有 GitHub Action 门禁。分发形态包括 VS Code 扩展、全局 npm CLI，以及向 GitHub Copilot、Claude Code 等 AI 客户端提供 25 个 MCP 工具与五个技能；分析在本地运行并返回代码证据。
+分析 TS/JS、Python、Rust 等项目的 imports、符号、调用、循环依赖、未使用导出与变更影响，提供 VS Code 扩展、独立 CLI（REPL、init、check-architecture、review-pr）与 MCP 服务器三种形态。通过 MCP 工具与 agent 插件接入 Claude Code、GitHub Copilot、Cursor 等客户端，输出默认使用紧凑 TOON 格式以减少 token。分析在本地运行并返回代码库证据；开发需 Node.js 22+，多语言支持范围不同（如 C#/Go/Java 无 Symbol View）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Graph-It-Live 分析代码库的导入、符号、调用、循环依赖、未用
 
 ## 能力要点
 
-- 文件依赖图、Symbol View、跨文件 Live Call Graph 与架构视图
-- 声明式架构规则检查与 CI review gate（GitHub Action 可门禁 PR）
-- MCP server 提供 25 个工具，默认输出紧凑 TOON 格式以省 token
-- 支持 TypeScript/JavaScript、Vue 3、Svelte、Python、Rust 等多语言
+- 文件依赖图、Symbol View、跨文件 Live Call Graph、架构视图与依赖结构矩阵
+- graphit.architecture.json 声明架构规则，check-architecture 可在 CI 中做门禁
+- MCP 服务器提供 26 个工具，配套 5 个技能的 agent 插件，支持多客户端接入
+- review-pr 分析 Git diff 的破坏性签名、循环依赖等，并提供可复用 GitHub Action
 
 ## 适用场景
 
-- 在 VS Code 中浏览并理解大型代码库的依赖结构
-- 用架构规则约束团队代码的分层与导入边界
-- 让 Claude Code、Copilot 等 AI 助手读取代码库图谱以辅助修改
-- PR 合入前自动检查破坏性签名变更与循环依赖
+- 在 VS Code 中查看谁引用了某文件及跨文件调用关系
+- 用声明式规则约束分层架构并在 CI 中拦截违规
+- 让 Claude Code/Copilot 等 AI 助手通过 MCP 查询代码库结构
+- PR 合并前审查变更对签名与依赖结构的影响
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ Graph-It-Live 分析代码库的导入、符号、调用、循环依赖、未用
 ## 证据(README 行号)
 
 > L14: Graph-It-Live analyzes imports, symbols, calls, cycles, unused exports, and change impact. Use it as a VS Code exte
-> L83: The portable Agent Plugin bundles the MCP server and five skills. Install it, or the MCP server alone, with the cli
-> L99: Full setup, the 25 MCP tools, the native Copilot tools, and ready-to-copy configurations: AI integrations.
+> L83: ## AI integrations
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a3f7634ff537` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b845a26e4cf3` · [字段定义](../../DATASET.md)*

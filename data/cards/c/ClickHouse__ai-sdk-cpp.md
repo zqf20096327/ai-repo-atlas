@@ -2,9 +2,9 @@
 
 ⭐ 189 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ClickHouse/ai-sdk-cpp) · 组织维护
 
-**给 C++ 开发者的统一 AI 模型接入工具库**
+**C++ 开发者构建 AI 应用/Agent 的统一 SDK 库**
 
-由 ClickHouse 工程师维护的 C++20 库，通过统一 API 抽象 OpenAI、Anthropic、Google Gemini 与 Amazon Bedrock 等模型提供方的差异。核心模块覆盖文本生成、流式响应、多轮对话、工具调用（含多步与异步工具）、结构化输出、重试配置与嵌入（OpenAI）。Bedrock 支持为可选编译项，需启用 AWS SDK for C++。依赖精简，内置修补版 nlohmann/json 以消除 localeconv() 线程安全问题。安装需 C++20 编译器与 CMake 3.16+，从源码构建。
+由 ClickHouse 工程师发布的 C++20 库，为构建 AI 应用与 Agent 提供统一 API，屏蔽 OpenAI、Anthropic、Google Gemini 等不同 provider 的实现差异。覆盖文本生成、流式输出、多轮对话、function calling、多步工具循环、异步工具、结构化输出与可配置重试；Bedrock 接入需启用 AWS SDK 并以 CMake 选项开启。安装需 C++20 编译器与 CMake 3.16+，模型名直接透传给 provider，无内置模型。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 统一 API 接入 OpenAI、Anthropic、Google Gemini、Amazon Bedrock
-- 工具调用支持多步循环与异步并行执行
-- 支持 OpenAI 兼容 API（自定义 base URL，如 OpenRouter）
-- Bedrock 为可选编译项，经 Converse API 提供流式与工具调用
+- 统一 API 接入 OpenAI、Anthropic、Google Gemini，支持 OpenAI 兼容端点（如 OpenRouter）
+- function calling 与多步工具循环、异步工具并行执行
+- Amazon Bedrock 集成（Converse API，可选启用 AWS SDK）
+- 流式输出、结构化输出与指数退避重试配置
 
 ## 适用场景
 
-- 在 C++ 应用中调用多家大模型服务
-- 构建带工具调用的 AI Agent 工作流
-- 通过 OpenRouter 等 OpenAI 兼容端点使用多模型
+- 用 C++ 构建调用多家大模型的聊天或 Agent 应用
+- 在 C++ 服务中接入 function calling 与多步工具工作流
+- 通过 OpenAI 兼容 base URL 使用 OpenRouter 等聚合服务
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发框架
+`Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: The AI SDK CPP is a modern C++ toolkit designed to help you build AI-powered applications with popular model provide
-> L245: - ✅ **Text Generation**: Generate text completions with OpenAI, Anthropic, Bedrock, and Google Gemini models
+> L9: - **Unified API**: Work with multiple AI providers through a single, consistent interface
+> L249: - ✅ **Text Generation**: Generate text completions with OpenAI, Anthropic, Bedrock, and Google Gemini models
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `02e9165a16a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2b3849e4d9e3` · [字段定义](../../DATASET.md)*

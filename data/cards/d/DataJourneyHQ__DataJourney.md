@@ -2,15 +2,15 @@
 
 ⭐ 91 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/DataJourneyHQ/DataJourney) · [官网](https://datajourneyhq.com/) · 组织维护
 
-**面向学习者的 AI 数据产品设计工具包，教你组装开源组件**
+**教开发者组装 AI 数据产品的开源学习工具包**
 
-DataJourney 是一个设计优先的开源工具包，用于学习如何组装 AI 驱动的数据产品：覆盖数据发现、画像、检索、模型分析、接口生成、评估与打包的完整流程。采用 LEGO 式分层设计（P0 基础 / P1 工具 / P2 维护 / P3 抽象），以 Pixi 管理环境、GitHub Actions 做自动化，提供 CLI 的 explain 命令在工作流运行前解释其用途、前提与预期输出。工作流元数据由一个可扩展的 JSON 目录驱动，便于贡献者改进体验。模型相关任务需配置 GITHUB_TOKEN 或模型提供商凭据。
+DataJourney 是一个 design-first 的开源工具包，用于学习如何将数据与 AI 组装成可用的数据产品。每个工作流都是 Pixi 任务，配有 DJ_explain CLI 提供的纯语言说明（摘要、前置条件、预期输出、常见错误）。工作流覆盖数据编目、profiling、RAG 检索（ChromaDB）、LLM 分析、FastHTML/Flask/Panel 界面、Dagster 编排与 LLM 评测。基础工作流无需凭证即可运行；模型调用类工作流需配置 GitHub Models 或 Hugging Face token。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ DataJourney 是一个设计优先的开源工具包，用于学习如何组装 A
 
 ## 能力要点
 
-- CLI explain 命令在运行前解释每个工作流的用途、前提与预期输出
-- 分层设计（P0-P3），用 Pixi 与 GitHub Actions 管理环境与质量检查
-- 单一可扩展 JSON 目录驱动工作流元数据，含校验命令
-- 包含 RAG、LLM 分析、prompt 增强、ChromaDB 嵌入生成等示例工作流
+- 每个工作流是一个 Pixi 任务，DJ_explain CLI 基于 JSON 目录提供纯语言说明
+- RAG 路径演示 prepare context → retrieve → reason → explainable 流程，每次运行在内存中构建向量库
+- 分层设计（Base/Tooling/Maintenance/Abstraction）覆盖数据、检索、界面、编排与评测
+- 基础工作流无需凭证，AI 工作流通过 GitHub Models / Hugging Face token 调用托管模型
 
 ## 适用场景
 
-- 系统学习数据 + AI + 打包如何组成可用的数据产品
-- 以 RAG 示例路径体验从上下文准备到模型推理的完整流程
-- 参考开源组件组合模式构建自己的数据产品
+- 学习数据、AI 与打包如何组合成一个可用系统
+- 按工作流目录运行 RAG、语义检索、LLM 分析等可复现示例
+- 通过改进工作流说明层完成首次开源贡献
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ DataJourney 是一个设计优先的开源工具包，用于学习如何组装 A
 
 > L20: DataJourney is a design-first open-source toolkit for learning how to assemble AI-powered data products.
 > L26: - a learning environment for understanding AI and data system design
-> L27: - a practical toolkit for composing open-source workflows into runnable examples
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `4c49074f9c4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ca6a6cbfc31d` · [字段定义](../../DATASET.md)*

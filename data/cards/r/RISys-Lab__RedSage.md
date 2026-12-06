@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · 推送 2026-12-01 · [GitHub](https://github.com/RISys-Lab/RedSage) · [官网](https://risys-lab.github.io/RedSage/) · 组织维护
 
-**8B 网络安全领域大模型：本地部署的安全专家助手**
+**网络安全领域 8B 开源助手模型，可本地私有化部署**
 
-ICLR 2026 论文的官方仓库，发布 8B 规模网络安全大模型系列（Base/Instruct/DPO 及消融变体），基于 Qwen3-8B，使用 11.8B token 的 CyberFineWeb 语料持续预训练和 26.6 万条多轮安全对话微调。提供 Transformers 本地推理示例与 vLLM OpenAI 兼容部署方式，附带数据集（CFW/Seed/Conv）、RedSage-Bench 评测套件及 lighteval 实现；训练配置（Axolotl）与部分数据生成代码尚未发布。声明仅供研究与教育用途。
+ICLR 2026 论文的官方仓库，发布 RedSage 系列 8B 模型（基于 Qwen3-8B，含 Base/Ins/DPO 三个阶段变体）、配套数据集与评测套件。模型在 11.8B token 的网络安全语料 CyberFineWeb 上做持续预训练，并用 266,000 条多轮对话做后训练；提供 Transformers 推理示例与 vLLM 部署指南，评测基于 lighteval 实现。训练部分（Axolotl 配置、硬件要求）尚未发布，部分清单项仍在进行中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ICLR 2026 论文的官方仓库，发布 8B 规模网络安全大模型系列（
 
 ## 能力要点
 
-- 基于 Qwen3-8B 的 4 个已发布模型变体（Base/Ins/DPO/CFW）
-- CyberFineWeb 11.8B token 网络安全语料与 26.6 万条智能体生成对话
-- RedSage-Bench：3 万道选择题 + 240 道开放题评测套件
-- 支持 vLLM 高吞吐 OpenAI 兼容部署
+- 发布 Base/Ins/DPO 三档 8B 模型权重及模型卡（Hugging Face）
+- 配套发布 CFW/Seed/Conv 三个数据集与数据生成代码
+- RedSage-Bench 评测套件：30K+ MCQ 与 240 道开放题，LLM-as-judge 评分
+- 提供 vLLM OpenAI 兼容 API 部署指南
 
 ## 适用场景
 
-- 本地部署网络安全问答助手，避免敏感数据出域
-- 在 CTI-Bench、CyberMetric 等安全基准上评测模型
-- 获取网络安全领域预训练语料与对话数据集做后续研究
+- 本地私有化部署安全助手，分析威胁与漏洞管理流程
+- 在安全基准上复现并评测 8B 模型表现
+- 基于发布的语料与对话数据继续训练领域模型
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ ICLR 2026 论文的官方仓库，发布 8B 规模网络安全大模型系列（
 ## 证据(README 行号)
 
 > L64: **RedSage** is an open-source, 8B-scale cybersecurity assistant engineered to tackle complex security workflows wit
-> L30: - [x] Publish `RedSage-Qwen3-8B-DPO` on Hugging Face (weights + model card)
+> L8: **Official repository for "RedSage: A Cybersecurity Generalist LLM" (ICLR 2026).**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `3a85d086d4fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7000e634c4cc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 75 · C# · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
 
-**.NET 平台的 AI/ML 框架库，覆盖训练与推理**
+**.NET 开发者的 C# AI/ML 库：训练与推理多类模型**
 
-以 C# 编写的 .NET AI/ML 库，自称包含 2,100+ 个模型类型（按编译程序集中带 [ModelDomain] 属性的公共类型统计），覆盖神经网络、经典 ML、视觉、音频、视频、强化学习、扩散模型、LoRA、RAG 等家族。张量引擎为托管 .NET 实现，可选安装 oneDNN、CLBlast 等原生加速包与多种 GPU 后端。通过 NuGet 包安装，要求 .NET 10.0/.NET 8.0+ 或 .NET Framework 4.7.1+。README 含按任务分类的快速入口与多个代码示例。
+以 NuGet 包分发的 C# 机器学习库，覆盖神经网络、分类/回归/聚类、计算机视觉、音频、视频、强化学习、扩散模型、RAG、LoRA 微调与时间序列等模型族，README 称模型计数来自编译程序集（2,100+ 个带 [ModelDomain] 属性的公共类型）。提供 AiModelBuilder 构建器 API 与示例工程；张量引擎为托管 .NET 实现，可通过可选 NuGet 包接入 oneDNN、CLBlast 等原生加速后端；要求 .NET 10.0/.NET 8.0+ 或 .NET Framework 4.7.1+。README 中含与 PyTorch、TorchSharp、TensorFlow.NET 的对比表述。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 按编译程序集统计 2,100+ 模型、10,500+ 公共类型
-- GPU 后端支持 CUDA、HIP、Metal、OpenCL、Vulkan、WebGPU
-- 可选原生加速包（oneDNN、CLBlast），无加速包时用托管内核运行
-- 覆盖分类、回归、聚类、CV、音频、视频、RL、时序等任务快速入口
+- 按模型域组织的多族模型：NN、经典 ML、视觉、音频、视频、RL、扩散、RAG、LoRA
+- dotnet add package 安装，原生加速（oneDNN/CLBlast 等）为可选 NuGet 包
+- 托管 .NET 张量引擎，另有 CUDA/HIP/Metal/OpenCL/Vulkan/WebGPU 后端条目
+- 提供按任务索引的 Quick Start 与示例代码
 
 ## 适用场景
 
-- 在 .NET 应用中做分类、回归、聚类等经典机器学习
-- 用 C# 跑目标检测、OCR、姿态估计等视觉任务
-- 接入 Whisper 语音识别与 TTS 音频处理
-- 构建 RAG 应用或微调 LoRA
+- 在 .NET 应用中做分类、回归、聚类预测
+- 在 C# 中运行目标检测、语音识别、图像生成等模型
+- 用 LoRA/QLoRA 微调语言模型
+- 在 .NET 环境训练强化学习智能体
 
 ## 场景标签
 
-`RAG` `微调` `目标检测` `语音合成` · 领域:内容生成
+`微调` `强化学习` `目标检测` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: ### The Most Comprehensive AI/ML Framework for .NET
-> L83: dotnet add package AiDotNet
-> L96: **Requirements:** .NET 10.0 / .NET 8.0+ (or .NET Framework 4.7.1+)
+> L27: |Models (all families)|**2,100+**|
+> L84: dotnet add package AiDotNet
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b4d8c7826146` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d8c67c17e2be` · [字段定义](../../DATASET.md)*

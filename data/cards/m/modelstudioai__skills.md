@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/modelstudioai/skills) · [官网](https://modelstudioai.github.io/skills/) · 组织维护 · 中文 README
 
-**给 AI Agent 用户接入阿里云百炼平台的官方技能合集**
+**阿里云百炼官方 Agent Skills 合集：经人工验证的技能库与索引**
 
-ModelStudio 团队维护的官方 Agent Skills 仓库，包含两类内容：一类是由团队开发的第一方技能，覆盖百炼文档检索、模型推荐、RL 训练部署、OPD 蒸馏、金融数据分析、视频制作等；另一类是从 GitHub、Anthropic、Vercel、Google Labs 等社区持续追踪并经实测筛选的第三方技能索引，按技能管理、代码开发、设计、文档、视频、测试六类组织。运行需阿里云 Model Studio API Key，技能通过 `bl` 命令调用百炼 API，费用计入用户账户。
+ModelStudio 团队维护的 Agent Skills 仓库，含两类内容：一方技能（模型推荐、微调、金融数据分析、视频生产、小说改游戏等）随仓库分发；三方技能从 GitHub、Anthropic、Vercel、Google Labs 等社区持续追踪，经团队在实际场景验证为可用后按六类场景收录成索引。技能通过 npx skills add 安装，多数依赖 bl CLI 调用 DashScope/百炼 API，费用计入用户阿里云账号。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ ModelStudio 团队维护的官方 Agent Skills 仓库，包含两类内容：一
 
 ## 能力要点
 
-- 第一方技能含模型推荐、RL 训练部署与 OPD 蒸馏等端到端工作流
-- 第三方技能经团队实测验证，仅收录标记可用的条目
-- 通过 npx skills add 一键交互式安装
-- 技能按六大场景分类组织，附示例提示词
+- 一方技能覆盖模型选型推荐、微调训练、金融数据、短视频生产等流程
+- 三方技能经验证后按六类场景（技能管理/开发/设计/文档/视频/测试）收录
+- npx skills add 交互式选择安装，可粘贴提示词让 Agent 自装
+- 内置 Bailian 文档 LLM wiki 供 Agent 路由查询模型规格与定价
 
 ## 适用场景
 
-- 为我的 Agent 找经过验证的百炼平台技能
-- 让 Agent 帮我选合适的 Qwen/百炼模型并生成示例代码
-- 通过 Agent 端到端完成短视频或小说改编游戏制作
-- 按场景浏览社区 Claude Code 技能并按需安装
+- 给 Claude Code / Agent 安装经过验证的技能扩展
+- 让 Agent 按场景推荐百炼模型并生成可运行示例代码
+- 用 Agent 一条龙完成短视频脚本、渲染与拼装
+- 查找特定场景（做 PPT、写周报、e2e 测试）可用的技能
 
 ## 场景标签
 
-`数据分析` `精选清单` `金融量化` · 领域:效率与自动化
+`精选清单` `金融量化` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `375a925e6ef0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `670f30a5786d` · [字段定义](../../DATASET.md)*

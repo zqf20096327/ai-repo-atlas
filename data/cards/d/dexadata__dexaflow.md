@@ -2,9 +2,9 @@
 
 ⭐ 63 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
 
-**Go 编写的 Airflow 兼容工作流编排器，支持单机与 Kubernetes 部署**
+**兼容 Airflow UI/API 的 Go 编写工作流编排器**
 
-用 Go 重写的容器原生工作流编排器，兼容 Apache Airflow 3.3 UI 与 REST API，提供 Lite（单机单二进制）与 Cluster（Kubernetes Helm）两种版本。核心机制：DAG 编译为不可变产物（dag.json + 容器镜像），GitOps 管理，每任务独立 pod 隔离，依赖 Go 控制平面而非 Python。对 ML/AI 负载提供原生 map-reduce 语法（Python 列表推导式 fan-out + reduce）。当前为 pre-1.0 实验状态，API 与 Helm values 可能在次版本间变化。
+用 Go 重写的容器原生工作流编排器，运行未修改的 Apache Airflow 3.3 UI 并提供兼容的 /api/v2 REST API，DAG 以 dag.json + 容器镜像的不可变产物形式经 CI 构建与 GitOps 管理。提供两种发行版：Lite 版单机运行（shell 脚本安装，无 Kubernetes，内嵌数据存储），Cluster 版经 Helm 部署到 Kubernetes（需外部 Postgres 与 Redis）。每个任务在独立 pod/进程中执行，每个 DAG 有独立 venv 与镜像；内置面向 ML/AI 的 map-reduce 模式（列表推导式 fan-out + reduce）。当前为 pre-1.0 实验阶段，API 与 chart values 在 v1.0 前可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 兼容未修改的 Apache Airflow 3.3 UI 与 /api/v2 REST API
-- Go 单二进制控制平面，pod-per-task 隔离执行
-- GitOps-first：DAG 编译为 dag.json + 容器镜像，回滚即换 tag
-- 原生 map-reduce 支持超参搜索、交叉验证、集成训练等并行 ML 模式
+- 运行未修改的 Apache Airflow 3.3 UI 与兼容的 /api/v2 API
+- pod-per-task 隔离：每任务临时 pod，每 DAG 独立镜像与 venv
+- 以 Python 列表推导式表达 ML/AI 的 map-reduce（超参搜索、K 折、集成训练、批量推理）
+- 提供 Lite（单主机）与 Cluster（Helm/Kubernetes）两种发行版
 
 ## 适用场景
 
-- 替代/迁移现有 Airflow 数据管道并保留原有 UI 使用习惯
-- 为超参搜索、k-fold 交叉验证等并行 ML 任务做编排
-- 在单机或 Kubernetes 上自托管数据工程流水线
-- 按 DAG 隔离 Python 依赖冲突（每 DAG 独立 venv/镜像）
+- 在保持 Airflow UI 使用习惯的同时以 Go 控制平面运行数据管道
+- 将超参搜索、K 折交叉验证等并行 ML 工作负载表达为两行 map-reduce
+- 以 GitOps 方式版本化 DAG，回滚仅需切换镜像 tag
+- 在单机或内网服务器上以 Lite 版运行轻中型生产负载
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  A fast, container-native workflow orchestrator — compatible with the Apache Airflow UI &amp; REST API.
+> L9:  Native map-reduce for ML/AI — fan-out + reduce as a Python list comprehension, no XCom plumbing, no broker, no spec
 > L132: Dexaflow is a **GitOps-first, container-native workflow orchestrator** written in Go. Each phrase carries weight:
+> L166: ## Native map-reduce for ML/AI
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `fe7b2b30adb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `72629325f932` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **基于偏矩的非线性非参数统计 R 包**
 
-以偏矩（方差的组成元素，可渐近逼近 f(x) 下面积）为基础的 R 统计包，面向不满足对称性、线性或分布假设的真实数据。功能覆盖数值积分与微分、聚类、非线性相关与因果分析、回归与分类、ANOVA、季节性与自回归建模、蒙特卡洛采样等。配套书籍（2013 年及第二版在线版）、分章视频、示例页与 Lean 4 形式化证明，通过 CRAN 或 GitHub 安装。
+NNS 以偏矩（渐近逼近 f(x) 面积的方差基本元素）为基础，为违反对称性、线性或分布假设的真实数据提供非线性分析工具集，功能覆盖数值积分/微分、聚类、非线性相关、因果分析、非线性回归与分类、ANOVA、季节性与自回归建模及蒙特卡洛采样等。它是 Viole 与 Nawrocki (2013) 同名专著的配套 R 包，第二版书籍在线提供；核心数学声明在 Lean 4 中经机器验证，CI 用 lake build --wfail 重建全部证明。安装走 CRAN 或 GitHub 源码。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 提供非线性回归、分类、聚类、因果分析等统计方法
-- 配套书籍与分章教学视频
-- 数学命题在 Lean 4 中形式化
-- CRAN 与 GitHub 双安装渠道
+- 基于偏矩的非线性回归、分类、聚类与因果分析等统计功能集
+- 核心数学在 Lean 4 + Mathlib 中形式化验证，未完成证明会使 CI 失败
+- 配套教材《Nonlinear Nonparametric Statistics》及分章视频与在线第二版
 
 ## 适用场景
 
-- 对不满足线性或分布假设的数据做非线性回归与分类
-- 计量经济学中的相关性与因果分析
-- 时间序列的季节性与自回归建模
+- 对不满足对称/线性/分布假设的数据做非线性回归与分类
+- 计量经济学中的相关性、因果与季节性分析
+- 对照教材章节学习偏矩方法并复现示例
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 ## 证据(README 行号)
 
 > L11:  - Nonlinear Regression & Classification
-> L4: NNS (Nonlinear Nonparametric Statistics) leverages partial moments – the fundamental elements of variance that asymp
+> L49: Please see https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md for basic partial moments 
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `bf672c044186` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e9a7ac671df7` · [字段定义](../../DATASET.md)*

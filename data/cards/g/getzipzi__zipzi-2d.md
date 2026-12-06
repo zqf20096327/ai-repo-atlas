@@ -1,10 +1,10 @@
 # getzipzi/zipzi-2d
 
-⭐ 112 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/getzipzi/zipzi-2d) · [官网](https://zipzi2d.com) · 个人维护 · 中文 README
+⭐ 112 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/getzipzi/zipzi-2d) · [官网](https://zipzi2d.com) · 组织维护 · 中文 README
 
-**与 AI Agent 协作的开源 2D 建模与动画工具**
+**面向 AI Agent 协作的 2D 建模与动画桌面工具**
 
-用 Rust 与 GPUI 构建的桌面 2D 建模和动画编辑器，定位为 Live2D Cubism Editor 的开源替代，支持网格、参数、变形器、BlendShape、动画物理与姿态创作，支持 PSD 导入与 Cubism 相关格式（Model3/MOC3 等）。核心机制是连接可视化编辑器与 Python SDK/Rust SDK：用户与 AI coding agent 操作同一文档，共享撤销历史，agent 可观察渲染图像并编辑模型；Python 脚本也可脱离编辑器用本地 Runtime 自动化运行。目前为 Alpha 阶段，无稳定版本，API 与文件格式可能变更，编辑器支持 macOS 和 Windows。
+开源 2D 建模与动画工具，将可视化桌面编辑器与 Python API 连接：用户与 AI 编码 agent 可检视和编辑同一模型、共享撤销历史。支持 Live2D Cubism 参数化建模与 Spine 骨骼动画，含 PSD 导入、Cubism 项目导入导出、Spine JSON/二进制骨架导入。编辑器以 Rust 与 GPUI 构建，支持 macOS 与 Windows；SDK 为 MIT 许可并要求 CPython 3.14。目前处于早期开发，无稳定版本，API 与文件格式可能变动。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 编辑器与 Python SDK 共享同一模型文档与撤销历史，支持 AI agent 协作编辑
-- Python/Rust 双 SDK 支持程序化建模、动画创作、预览与检查
-- 支持 PSD 导入及 Model3/MOC3 等 Cubism 相关格式（有损规则因格式而异）
-- MIT 许可的 SDK，可商用创建和使用模型
+- 桌面编辑器与 Python SDK 共享同一文档与撤销历史，AI agent 与用户可协同编辑
+- 支持 Live2D Cubism 参数化建模与 Spine 骨骼动画两种工作流
+- 提供 mesh 观察（导出高亮 wireframe 图像 + JSON 工作表）供图像型 agent 解读
+- Python Runtime 支持脱离编辑器独立运行脚本做自动化
 
 ## 适用场景
 
-- 让 AI coding agent 通过 Python SDK 为网格批量命名或执行批量编辑
-- 制作和精修 Live2D 风格的 2D 模型与动画
-- 脱离编辑器用 Python 脚本自动化处理模型项目
-- 从 PSD 导入素材并生成/手工精修网格几何
+- 让 AI 编码 agent 批量为 mesh 生成语义化命名并在编辑器中复核
+- 导入 PSD 或既有 Live2D/Spine 模型继续建模与动画制作
+- 用 Python 脚本在编辑器外做批量编辑自动化
 
 ## 场景标签
 
- · 领域:创意工具/2D 建模与动画
+ · 领域:创意设计/2D 动画工具
 
 ## 证据(README 行号)
 
 > L5: **An open-source 2D modeling and animation tool for creating alongside AI.**
 > L7: You shape the artwork. Your AI agent helps with the modeling work. Zipzi connects
-> L25: - **Agent-ready** — Create from scratch, collaborate with AI, or import an
+> L8: a visual desktop editor with a Python API, so you and your agent can inspect and
+> L11: Zipzi 2D supports parameter-based modeling for Live2D Cubism and skeletal
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `caf0371fb4f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ee14e56db57e` · [字段定义](../../DATASET.md)*

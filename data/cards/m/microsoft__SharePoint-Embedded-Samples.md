@@ -2,15 +2,15 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/SharePoint-Embedded-Samples) · 组织维护
 
-**微软官方 SharePoint Embedded 开发示例与工具合集**
+**面向开发者的 SharePoint Embedded 示例与工具集合**
 
-微软维护的 SharePoint Embedded（Microsoft 365 上的文档存储 API）官方示例仓库：包含 React、TypeScript、ASP.NET Core 样板应用，法律文档与项目管理等场景示例，CMIS 适配器与 webhook 监听器；AI 部分提供暴露 60+ 工具的 MCP 服务器（供 Claude、Cursor、GitHub Copilot 等编码工具使用）、Azure Document Intelligence OCR 示例与 Copilot/Prompts/Foundry 资产；另有 Power Platform 组件、Postman/Bruin 集合、迁移工具与 PowerShell 管理脚本。每个可运行示例带 validate-sample.ps1 本地构建与冒烟校验脚本。
+微软官方仓库，收录在 Microsoft 365 文档存储 API（SharePoint Embedded）上构建应用的示例、工具与资源。包含 React、TypeScript、ASP.NET Core 三套 boilerplate 应用及法律文档管理、项目管理、webhook 监听等完整示例；提供 validate-sample.ps1 校验脚本、dev container 运行说明、Postman/Bruno API 客户端集合、PowerShell 管理脚本；AI 部分含 MCP 服务器、OCR 处理、Copilot 扩展资产、Azure AI Foundry 资源；另有 Power Platform 起始套件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MCP 服务器向 AI 编码工具暴露 60+ SharePoint Embedded 工具
-- React/TypeScript/ASP.NET Core 多栈样板应用与场景示例
-- Azure Document Intelligence webhook 触发的 OCR 文档处理示例
-- validate-sample.ps1 统一的示例本地构建与冒烟校验
+- React/ASP.NET Core/TypeScript 三套参考 boilerplate 与多个集成模式示例
+- root 级 validate-sample.ps1 校验脚本，输出标准化 PASS/SKIP 结果
+- 提供 Postman/Bruno API 集合、PowerShell 管理脚本与 Blob Storage 迁移工具
+- AI 资产：官方 MCP 服务器、OCR 文档处理、Copilot 扩展、Azure AI Foundry
 
 ## 适用场景
 
-- 基于样板快速搭建 SharePoint Embedded 应用
-- 让 Claude/Cursor/GitHub Copilot 通过 MCP 操作 SharePoint Embedded
-- 用 Postman/Bruin 集合测试 Graph API 端点，或从 Blob Storage 迁移文件
+- 搭建基于 SharePoint Embedded 的文档存储应用
+- 从 Azure Blob Storage 迁移文件到 SharePoint Embedded
+- 用 API 客户端集合测试 Graph API 端点
+- 为 AI 编码代理配置 SharePoint Embedded MCP 服务器
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+ · 领域:云服务开发/文档存储
 
 ## 证据(README 行号)
 
 > L3: A collection of samples, tools, and resources for building applications with SharePoint Embedded — a document storag
-> L39: Samples and assets for integrating SharePoint Embedded with AI tools and services.
-> L43: |mcp-server|MCP server exposing 60+ SharePoint Embedded tools to AI coding tools (Claude, Cursor, GitHub Copilot)|
+> L43: |mcp-server-deprecated|**DEPRECATED - no longer maintained.** Use the official SharePoint Embedded MCP server, `@mi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `6b44b9c87d0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `150a5af2a91e` · [字段定义](../../DATASET.md)*

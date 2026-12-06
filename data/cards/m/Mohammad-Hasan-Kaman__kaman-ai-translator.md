@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
-**把 PDF/EPUB 书籍翻译为波斯语等语言的桌面应用**
+**面向书籍译者的 PDF/EPUB 整书 AI 翻译桌面应用**
 
-面向波斯语用户的桌面翻译工作室（PyQt6，Windows 安装包或源码运行），将 PDF/EPUB 整本书翻译为学术风格文本，支持英/波/阿任意方向配对。关键机制包括段落级分块与滚动上下文、逐书结构模板注入提示词、页眉页脚剔除、扫描页图像 OCR、自动质检循环、逐页保存与断点续译、Reviewed 人工核验标记；API 密钥经 Windows DPAPI 加密存储，支持暂停/恢复与 RTL HTML/Markdown 导出。翻译质量取决于用户自行配置的提供商与模型。
+Persian-first 的 PyQt6 桌面应用，将 PDF/EPUB 整书翻译为学术风格的波斯语（支持英/波/阿任意方向互译）。针对聊天窗口整书翻译失败的场景设计：段落级智能分块、滚动上下文尾、按书检测页眉页脚、结构模板注入提示词、每页即时保存与断点续翻、暂停/恢复、逐页人工审阅标记、扫描页 OCR、QC 对照复审循环。API key 经 Windows DPAPI 加密，仅本地存储；导出 TXT/Markdown/RTL HTML。仅提供 Windows 版本。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 整本书批处理翻译，支持暂停/恢复/取消与跨重启断点续译
-- 滚动上下文与逐书结构模板保证术语一致性
-- 扫描页通过图像 OCR 翻译
-- API 密钥用 Windows DPAPI 加密，无遥测
+- 整书批处理翻译：暂停/恢复/取消，逐页自动保存并跨重启续翻
+- 质量引擎：段落级分块 + 滚动上下文尾 + 按书结构模板 + 可选 QC 复审循环
+- 扫描页经图像 OCR 翻译；空白页自动跳过不计费
+- 支持 Gemini、Anthropic 及任意 OpenAI 兼容端点（含 Ollama/LM Studio 本地运行）
 
 ## 适用场景
 
-- 将整本英文书籍翻译为学术波斯语
-- 用本地 Ollama/LM Studio 离线翻译书籍
-- 翻译过程中逐页人工审核并标记通过
+- 把整本 PDF/EPUB 教材或书籍翻译成学术波斯语
+- 用本地模型离线翻译书籍内容
+- 翻译过程中逐页人工校对并标记审阅状态
 
 ## 场景标签
 
- · 领域:文档翻译/桌面工具
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: **A Persian-first desktop studio that turns PDF & EPUB books into fluent, academic translations between English, Pe
-> L68: - **Google Gemini** (official SDK), or **any OpenAI-compatible endpoint** — Ollama / LM Studio / llama.cpp locally,
+> L69: - **Google Gemini** (official SDK), **Anthropic Claude** (native Messages API), or **any OpenAI-compatible endpoint
+> L46: - **Scanned pages** are not skipped: they are translated through image-based OCR.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2d34097f7ccf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `20035558d2fb` · [字段定义](../../DATASET.md)*

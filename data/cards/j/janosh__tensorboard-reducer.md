@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/janosh/tensorboard-reducer) · [官网](https://pypi.org/project/tensorboard-reducer) · 个人维护
 
-**将多个 TensorBoard 运行聚合成统计曲线的工具，供 ML 实验者降噪对比**
+**对多个 TensorBoard 训练运行做统计归约的工具**
 
-Python 库与 CLI（tb-reducer）：读取多个 TensorBoard run 目录的事件文件，按 numpy 操作（mean/std/min/max/median 等）计算统计量，输出为新的 TensorBoard run 或 CSV/JSON/Excel 文件。面向训练模型集成、需要降低 loss/accuracy 曲线噪声并评估性能差异显著性的 PyTorch/TensorFlow 用户。默认要求各 run 的 tag 与 step 数一致，可用 lax-tags/lax-steps 放宽。要求 Python 3.8+，通过 pip 安装。
+读取多个 TensorBoard run 目录中的事件文件，计算 mean/std/min/max/median 等 numpy/pandas 统计操作，用于模型集成训练时降低 loss/accuracy 曲线噪声、评估性能提升的统计显著性。结果可写回新的 TensorBoard run 或导出 CSV/JSON/Excel。提供 CLI（tb-reducer）与 Python API 两种使用方式，支持 --lax-tags/--lax-steps 等处理不同步数或标签集的选项。可读取 PyTorch 与 TensorFlow 的事件文件，但 README 声明主要在 PyTorch 下测试。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 库与 CLI（tb-reducer）：读取多个 TensorBoard run 目录的事件
 
 ## 能力要点
 
-- 支持任意 numpy 规约操作（mean/std/min/max/median 等）
+- 对多个 TensorBoard run 计算 mean/std/min/max/median 等 pandas 归约操作
 - 输出为新的 TensorBoard run 或 CSV/JSON/Excel 文件
-- 提供 CLI 与 Python API 两种使用方式，附 Colab/Binder 示例笔记本
-- 可处理 tag 不一致、step 不等、重复 step 等情况（多种容错标志）
+- 同时提供 CLI（tb-reducer）与 Python API
+- 可读取 PyTorch 与 TensorFlow 事件文件
 
 ## 适用场景
 
-- 训练模型集成后对多条 loss/accuracy 曲线求均值以降噪
-- 对比不同模型或训练技术时建立统计上的性能参考
-- 把多个 run 的规约结果导出为 CSV/Excel 供后续分析
+- 训练模型集成时聚合多条 loss/accuracy 曲线并降低噪声
+- 对比不同模型或训练技巧时建立统计显著性
+- 把 TensorBoard 指标导出为 CSV/JSON/Excel 供后续分析
 
 ## 场景标签
 
- · 领域:机器学习工具/实验可视化
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: Compute statistics (`mean`, `std`, `min`, `max`, `median` or any other `numpy` operation) of multiple TensorBoard r
-> L41: tb-reducer runs/of-your-model* -o output-dir -r mean,std,min,max
+> L24: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `cc26c1974fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f91d2919a700` · [字段定义](../../DATASET.md)*

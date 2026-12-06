@@ -2,9 +2,9 @@
 
 ⭐ 145 · Go · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 个人维护 · 中文 README
 
-**让 AI 在本机真实终端/浏览器/项目中执行并自查工作的桌面代理环境**
+**让 AI 在本地电脑实际干活的 agent 工作环境（harness）**
 
-Aetox harness 是一个运行在本机的代理环境：读取项目文件后制定计划，操作真实终端、浏览器与 git，生成 .docx/.xlsx/.pptx 文档并在宣布完成前运行测试自查。上下文按节点与索引拆分，工具与技能仅保留名称，按需加载细节以降低 token 消耗。数据保存在本机，模型自备（可连接在线账号或本地模型）。通过 Microsoft Store、Windows 安装包、Scoop、portable zip 及 Linux 发行，附 CLI。
+Aetox harness 是运行在用户电脑上的 agent 环境：提供真实终端、真实浏览器与文件编辑，读取项目后规划分步执行，跑项目自身测试并如实报告未验证部分后才算完成。上下文架构将记忆按节点拆分、技能与 MCP 工具仅保留名称索引，按需加载完整内容以节省 token。面向需要自动化办公与编码的终端用户与开发者，支持自带模型或本地运行模型，提供 Windows 安装包、CLI 与 Linux 支持。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Aetox harness 是一个运行在本机的代理环境：读取项目文件后制
 
 ## 能力要点
 
-- 读取-计划-执行-自查的五步任务流程，支持中途停止与查看每步
-- 上下文架构：记忆拆节点建索引，工具按需加载，token 成本最多降 10×
-- 支持 SKILL.md 自定义技能、prompts/ 自定义命令、打包分发技能/agents/MCP 服务器
-- 按语言页面标准（TH/GB-T 9704-2012 等）生成并打印校验文档
+- 分步执行并自检：跑测试、读语言服务器报错、回放构建页面
+- 上下文按节点与索引管理，工具 token 成本最高降 10 倍
+- 内置 54 个技能、37 个 /commands、152 个 MCP 服务器索引
+- 输出真实文件：按泰/英/中文页面标准生成文档与可继续编辑的表格
 
 ## 适用场景
 
-- 让代理读取项目并完成修复 bug、跑测试、写迁移等开发任务
-- 把会议录音转成带时间戳的纪要与行动项文件
-- 生成符合 Thai/中文/English 页面标准的报价单、函件与报告
-- 驱动浏览器跨页面调研并输出对比表格
+- 让 agent 在真实项目里改代码、跑测试、修 bug
+- 会议录音转写并生成带时间戳与行动项的纪要文件
+- 自动生成符合 GB/T 9704-2012 或泰国标准的公文页面
+- 驱动浏览器做调研并产出对比表格文件
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `语音识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: Aetox harness is the environment that lets AI actually work on your computer — it reads the project, plans, then wor
-> L43: **The system makes the model write better code** — that is the only thing we sell for code, not the model's own
 > L61:  Windows 10+ · Linux (Ubuntu 22.04+, Debian 12+) · x64 · Free to use · Bring your own model, or run one locally for
+> L101: - *"2 hours of meeting audio, summarise it"* — transcribes → splits topics and decisions with the minute each was 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `bdea01d72165` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `347d02e90ab6` · [字段定义](../../DATASET.md)*

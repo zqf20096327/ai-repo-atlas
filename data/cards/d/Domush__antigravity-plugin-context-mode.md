@@ -2,9 +2,9 @@
 
 ⭐ 175 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Domush/antigravity-plugin-context-mode) · [官网](https://domush.github.io/antigravity-plugin-context-mode/) · 个人维护
 
-**Google Antigravity 的上下文压缩插件：拦截大文件与命令输出**
+**为 Google Antigravity 减少上下文占用、防上下文膨胀的本地插件**
 
-专为 Google Antigravity App 构建的本地优先插件，拦截终端命令、构建日志与大文件读取，避免其涌入对话历史，按实测表格显示对日志解析、文件读取等操作节省 90%+ token。机制包括 hook 拦截、语言感知分块（AST 级、支持 15+ 语言）、本地 SQLite FTS5（BM25+trigram）检索，暴露 7 个 MCP 工具（ctx_execute/ctx_search 等），含实时统计仪表盘。纯 Node.js 实现，零运行时依赖，数据全部留在本地。
+专为 Google Antigravity App 构建的本地优先插件，通过拦截大文件读取与终端命令输出、按语言感知分块和本地 SQLite FTS5 索引，将日志/源码压缩为摘要与分页片段，降低每轮 token 消耗。安装后提供 7 个 MCP 工具（执行、搜索、批量命令、统计、状态恢复、健康检查、清理），带侧边仪表盘与可调读取阈值。零运行时依赖，仅依赖 Node.js 原生 sqlite，数据全部留在本地。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 自动拦截无界文件读取与命令输出，防止上下文膨胀
-- AST 与语法感知分块，保持类与方法完整（15+ 语言）
-- 本地 SQLite FTS5 索引，BM25 + trigram RRF 搜索
-- 提供 7 个 MCP 工具与 Antigravity 内置统计仪表盘
+- 自动拦截无上限的文件转储与命令输出，防止上下文膨胀
+- 支持 15+ 编程语言的语法感知分块，保持方法/标题完整
+- 本地 SQLite FTS5 索引与 BM25+Trigram 搜索，零网络调用
+- 提供 7 个 MCP 工具与实时 token 节省仪表盘
 
 ## 适用场景
 
-- AI 编码代理读取大型日志或源文件时控制上下文消耗
-- 避免长会话中出现 agent 遗忘早期约束的问题
-- 在本地索引并检索项目文件而不上传数据
+- AI 编码 agent 频繁读取大日志导致上下文溢出时压缩 token 占用
+- 在 Antigravity 中执行测试套件/编译输出后仅检索关键片段
+- 需要本地私有索引、不上传数据的环境
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+ · 领域:开发者工具/AI 编码插件
 
 ## 证据(README 行号)
 
 > L11: **Antigravity Context Mode** is a free, local-first plugin built specifically for the **Google Antigravity App**. I
 > L94: Once installed, Context Mode provides 7 specialized tools under `context-mode_ctx` that return clean, readable Mark
-> L71: * 🔍 **Local SQLite FTS5 Search**: Indexes files and logs locally on your machine with BM25 keyword matching and tri
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `128e7e0963b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `479b53220fa4` · [字段定义](../../DATASET.md)*

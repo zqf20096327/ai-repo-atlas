@@ -2,9 +2,9 @@
 
 ⭐ 84 · PHP · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/escapeboy/agent-fleet-o) · [官网](https://fleetq.net) · 个人维护
 
-**自托管多 AI agent 编排平台：可视化 DAG 工作流与治理**
+**自托管的 AI Agent 编排平台：构建、运行、监控多 Agent 系统**
 
-基于 Laravel/Livewire 的开源（AGPLv3）AI agent 编排平台，供需要自托管运行与监控自主多 agent 系统的团队使用。提供可视化 DAG 工作流构建器（8 种节点类型）、多 agent Crew 协作、670+ MCP 工具、human-in-the-loop 审批、预算/信用账本与审计日志。模型接入采用 BYOK，支持 Anthropic/OpenAI/Google 及 Ollama、LM Studio、vLLM 等本地运行时，可经 Docker Compose 部署，另有托管版 FleetQ Cloud。本体为编排/运行平台而非直接产出内容的终端应用。
+FleetQ 是一个基于 Laravel/Livewire 的开源自托管 Agent 编排平台，提供可视化 DAG 工作流（8 种节点类型）、多 Agent crew（协调/质检/worker 角色）、人工审批、预算信用账本与完整审计追踪。平台暴露 670+ 个 MCP 工具供外部 LLM 程序化调用，支持 BYOK 接入 Anthropic/OpenAI/Google 及本地运行时（Ollama/LM Studio/vLLM/llama.cpp），含 OpenTelemetry 可观测性与租户隔离。AGPLv3 许可，可 Docker Compose 部署，另提供托管云版。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 可视化 DAG 工作流构建器，8 种节点类型，无需 Python 胶水代码
-- 670+ MCP 工具（60+ 域），stdio/HTTP SSE/OAuth2 通道
-- 多 agent Crew（coordinator/worker/reviewer 角色、加权 QA 评分）与 human-in-the-loop 审批
-- BYOK + 本地 LLM：Ollama、LM Studio、vLLM、llama.cpp 经 OpenAI 兼容端点接入
+- 可视化 DAG 工作流（8 种节点类型）与 20 阶段实验管线
+- 670+ MCP 工具覆盖 60+ 领域，外部 LLM 可程序化驱动平台
+- 分级风险治理：工具调用走 auto/ask/reject 策略并附审计追踪
+- BYOK + 本地 LLM 支持（Ollama/LM Studio/vLLM/llama.cpp），无厂商锁定
 
 ## 适用场景
 
-- 搭建并监控自主多 agent 系统的生产平台
-- 通过可视化 DAG 编排含人工审批节点的循环工作流
-- 将平台能力通过 MCP 暴露给 Claude Desktop、Cursor 等外部 agent 调用
+- 自托管搭建多 Agent 协作系统的任务控制台
+- 对 Agent 的 git push、集成写入等真实操作做审批与审计
+- 用定时项目长期运行有预算上限的 Agent 任务
+- 把平台能力通过 MCP 暴露给 Claude Desktop/Cursor 等外部工具
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: > **Self-hosted mission control for AI agents.** Build, run, and monitor autonomous multi-agent systems with a visua
-> L20: Most agent frameworks give you a Python notebook. FleetQ gives you a **production platform**.
-> L28: - ⚙️ **BYOK + Local LLMs** — Anthropic, OpenAI, Google, plus Ollama, LM Studio, vLLM, Codex, Claude Code. Zero vend
+> L22: - 🧩 **670+ MCP tools across 60+ domains** — every feature is exposed via Model Context Protocol, so any LLM (Claude
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `fa63f562c148` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0ec8b88a65cf` · [字段定义](../../DATASET.md)*

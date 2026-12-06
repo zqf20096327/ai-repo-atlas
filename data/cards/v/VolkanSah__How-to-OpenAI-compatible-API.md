@@ -2,9 +2,9 @@
 
 ⭐ 85 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/VolkanSah/How-to-OpenAI-compatible-API) · [官网](https://github.com/VolkanSah/How-to-OpenAI-compatible-API/) · 个人维护
 
-**面向任何 OpenAI 兼容 API 的无依赖 PHP 聊天挂件**
+**零依赖 PHP 聊天挂件，接入任意 OpenAI 兼容 API**
 
-GPTChat 是一个极简的聊天组件（PHP + 原生 JS，无 Composer/npm/构建步骤），可对接任何 OpenAI 兼容 API：OpenAI、OpenRouter、Ollama、LM Studio、llama.cpp、vLLM 等。后端校验输入、可选调用 /moderations 审核并注入服务端系统提示，通过 SSE 流式转发到浏览器；API key 保留在服务端。提供按 IP 限流、消息长度/条数上限、同源 CORS 等安全措施。要求 PHP 7.4+（curl、mbstring 扩展），通过 git clone 源码部署。注意事项：端点本身无用户认证，公开暴露会消耗 API 配额。
+用 PHP + 原生 JS 实现的最小聊天前端：后端读取 config.php 或环境变量中的 base URL、key、模型名，转发 /chat/completions 流式请求并以 SSE 推给浏览器，前端支持流式输出、停止按钮、会话历史、每 IP 限流、同源 CORS、textContent 防 XSS。无需 Composer/npm/构建步骤，仅要求 PHP 7.4+ 的 curl 与 mbstring 扩展。面向想在自有站点挂接任意 OpenAI 兼容服务的开发者；README 说明不支持 OpenAI 专属问题排查，且接口无用户认证，公开暴露会消耗自身配额。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GPTChat 是一个极简的聊天组件（PHP + 原生 JS，无 Composer/npm/构�
 
 ## 能力要点
 
-- 对接任意 OpenAI 兼容 API，仅需改 base URL、key 与模型名
-- SSE 流式响应与停止按钮，携带对话历史
-- API key 保留服务端，系统提示不可被客户端覆盖
-- 按 IP 限流、输入限制、可选 /moderations 审核
+- Provider-neutral：改 base URL/key/model 即切换 OpenAI、OpenRouter、Ollama、LM Studio、llama.cpp、vLLM 等
+- SSE 流式响应带停止按钮，会话历史随每次请求发送
+- API key 仅存于服务端，system prompt 不可被客户端覆盖
+- 零构建步骤：无 Composer、无 npm
 
 ## 适用场景
 
-- 在自己的网站上快速嵌入可自选模型的聊天挂件
-- 配合本地 Ollama / llama.cpp / vLLM 搭建自托管聊天界面
-- 需要服务端持有 key、可控系统提示的轻量部署
+- 在自己的 PHP 网站中嵌入一个聊天窗口
+- 本地运行 Ollama/LM Studio 等自托管模型并提供 Web 前端
+- 多个 OpenAI 兼容服务商之间自由切换而不改前端代码
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ GPTChat 是一个极简的聊天组件（PHP + 原生 JS，无 Composer/npm/构�
 ## 证据(README 行号)
 
 > L3: A minimal, dependency-free chat widget (PHP + vanilla JS) that works with **any OpenAI-compatible API**: OpenAI, Ope
-> L64: browser ──POST {messages}──▶ gptchat.php ──POST /chat/completions (stream)──▶ provider
+> L9: - Provider-neutral: just change the base URL, key and model
+> L85: > **Note:** This project has been rewritten from an OpenAI-specific example into a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `85fac72ca9fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7f68ec6f804d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # HiAi-gg/docsmint
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 个人维护
+⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 组织维护
 
-**自托管知识库：人类与 AI agent 经 MCP 共用同一批文档**
+**供人与 AI agent 共用的自托管知识库，含混合检索与 MCP 接入**
 
-DocsMint 是一个可自托管或使用托管云的文档知识库：支持富文本/Markdown 编辑、文件夹-分类-标签组织，检索结合关键词、语义、容错与图关系（GraphRAG），文档变更后台自动刷新索引。AI agent 可通过 MCP（托管 HTTP 或自托管 stdio/HTTP 桥）、REST、TypeScript SDK 与 CLI 搜索、读取、更新同一知识，凭据支持全局或分类级 read/edit/write 作用域。自托管需 Docker Compose，含 PostgreSQL、Redis、SeaweedFS；嵌入式模型可用 OpenRouter API key 或本地 Ollama。
+DocsMint 是一个知识库/文档工作区：支持富文本与 Markdown 编辑，按文件夹、分类、标签组织文档；检索结合关键词、语义、容错与图关系（GraphRAG、跨语言）。文档通过 MCP、REST、SDK 和 CLI 暴露给 agent，自托管 stdio 桥接提供 24 个工具；凭据支持全局键与分类级 read/edit/write 权限。可自托管（Apache-2.0，Docker 部署，含 PostgreSQL/Redis/SeaweedFS），或使用托管的 DocsMint Cloud（免费档含每月 200 次 MCP 调用限额）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ DocsMint 是一个可自托管或使用托管云的文档知识库：支持富�
 
 ## 能力要点
 
-- MCP 接入含 24 个工具、2 个 prompt、3 个 resource，支持批处理与工作区检查
-- 混合检索结合关键词、语义、跨语言与图关系，索引随编辑后台自动刷新
-- 分类级凭据提供显式 read/edit/write 权限控制
-- 提供 Docker 自托管与 DocsMint Cloud 两种运行方式
+- 混合检索：关键词、语义、容错与图关系，支持跨语言
+- 通过 MCP/REST/SDK/CLI 向 agent 暴露 24 个工具、2 个 prompts、3 个 resources
+- 分类级凭据提供明确的 read/edit/write 权限控制
+- 文档编辑后台自动刷新检索索引
 
 ## 适用场景
 
-- 用 Docker 在自己服务器上搭建个人/团队知识库
-- 让编码 agent 或 MCP 客户端搜索和维护同一份文档库
-- 跨语言、含错别字的文档检索场景
+- 把项目文档和笔记集中到一个可检索的工作区
+- 让编码/研究 agent 通过 MCP 搜索和更新同一份知识库
+- 自托管部署并配置本地 Ollama 模型做嵌入与检索
+- 按分类为不同集成分配最小权限的 API 凭据
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ DocsMint 是一个可自托管或使用托管云的文档知识库：支持富�
 ## 证据(README 行号)
 
 > L3: **Turn your documents into knowledge you and your AI agents can use.**
-> L5: Write and organize notes, guides, and project documentation in one workspace.
-> L64: **Self-hosted alternative:** run DocsMint with Docker, create an API
+> L76: - **Keep knowledge easy to edit.** Use a rich visual editor or Markdown;
+> L80: - **Keep agents close to the source.** Let your tools search, read, and update
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3b45c6a38efd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b6af6717c317` · [字段定义](../../DATASET.md)*

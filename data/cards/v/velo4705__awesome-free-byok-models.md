@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/velo4705/awesome-free-byok-models) · 个人维护
 
-**面向开发者的免信用卡免费 LLM API 清单**
+**免费 LLM API 提供商策展清单：按额度/延迟/上下文整理免费层**
 
-收录提供可自动补充免费额度的文本生成 LLM API 提供商，按额度、上下文长度、延迟列表格化信息，并为每个提供商标注工具调用、schema、错误处理等能力与验证日期。收录范围排除图像生成、试用后付费、需信用卡或严格身份验证的服务，并声明移除策略。数据来自提供商文档及仓库内 scripts/verify.py 的实测定期核验。
+收录提供可自动补充免费额度、注册无需信用卡的文本生成 LLM API 提供商的策展清单。每条条目记录免费配额（RPM/TPD/月度额度）、Base URL、上下文长度、首 token 延迟与工具调用/Schema/错误处理能力标记，并标注核验日期。数据来自提供商文档与 scripts/verify.py 的实时 API 核验。范围明确排除图像生成、试用后付费、逆向访问等情形，并设定免费层失效即移除的策略。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 39 个可补充免费额度的 API 提供商条目
-- 每条含配额、Base URL、模型上下文与延迟数据
-- 标注各提供商的工具调用/schema/错误处理能力与验证日期
-- 提供 scripts/verify.py 进行实额核验
+- 收录 41 个可自动补充免费额度的 API 提供商
+- 每条记录配额、Base URL、上下文、延迟并标注核验日期
+- scripts/verify.py 实时核验免费层可用性
+- 明确的收录范围与移除策略（免费层付费化即移除）
 
 ## 适用场景
 
-- 为编码工具或自建项目寻找免信用卡的免费 LLM API
-- 某个免费额度耗尽时从清单中切换备用提供商
-- 比较各提供商的配额、上下文与延迟后做选型
+- 为编码工具或自建项目挑选免费 LLM API 提供商
+- 某提供商限流后快速找到备选免费层
+- 按配额、上下文长度与延迟对比各提供商免费额度
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: Text‑generation LLM API models that are currently available as free and self‑replenishing from their API providers, 
 > L19: **Scope:** Text-generation LLM API models with a *currently available, self-replenishing free tier* -- without requ
-> L25: **Use responsibly.** This list is for developers -- not for scraping, reselling, or bulk harvesting. Respect each p
+> L45: Filtered for coding and general chat capability across 41 Replenishable providers.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9f523729830e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e75d91893c69` · [字段定义](../../DATASET.md)*

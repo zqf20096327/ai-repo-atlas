@@ -2,9 +2,9 @@
 
 ⭐ 180 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/TalyxTerminal/TalyxTerminal) · 个人维护 · 中文 README
 
-**本地运行的模块化金融终端：图表、量化研究与 AI Agent**
+**本地运行的模块化开源金融终端：图表、量化与 AI Agent**
 
-运行在用户本机的开源金融终端，由平台加模块构成：Chart 提供多种图表类型与 Python 编写的指标；Quant 支持因子计算、机器学习信号与基于 Nautilus 引擎的回测；Agent 模块可连接用户选择的模型，执行取数、画图、回测等操作并按权限确认；Market 模块统一管理美股、A股、港股与加密货币数据源，数据本地存储可离线读取。外部 AI 工具可通过 MCP 接入。目前支持 Windows x64。
+一个在用户本地计算机上运行的金融终端，由薄平台加模块构成：Chart 提供多类型图表与 Python 编写的指标；Quant 提供因子计算、机器学习信号与基于 Nautilus 引擎的回测；Agent 模块可连接用户自选模型，通过界面同款操作获取数据、画图、写指标或跑回测，支持权限确认与成本记录；Market 模块聚合加密货币、美股、A 股、港股行情并本地存储。模块间通过发布契约协作，官方与第三方模块使用同一套接口，外部 AI 工具可经 MCP 接入。当前支持 Windows x64，提供安装包与源码运行两种方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 模块化架构：官方与第三方模块通过同一契约协作
-- AI Agent 与用户共用界面操作，外部工具可经 MCP 接入
-- 指标用 Python 编写，可在图表上直接调用 scikit-learn、PyTorch 模型
-- 数据经交易所官方 API 与免费源获取，本地存储，不经项目服务器
+- 模块化架构：官方与第三方模块使用相同发布契约
+- Agent 模块可连接自选模型，经 MCP 与外部 AI 工具协作
+- Python 编写指标，可调用 scikit-learn、PyTorch 绘制到图表
+- Nautilus 引擎回测含费用、点差、冲击与融券成本建模
 
 ## 适用场景
 
-- 在同一工作区看盘、写指标并筛选标的
-- 做因子研究与 walk-forward 回测
-- 让 AI Agent 代为取数、建图或跑回测
-- 本地保存加密货币与股票历史数据离线研究
+- 本地管理加密货币与股票的图表看盘工作区
+- 在同一个平台完成因子研究、信号建模与策略回测
+- 让 AI Agent 代为取数、画图和运行回测
+- 添加自定义数据源供图表、量化与 Agent 共用
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L22: **A financial terminal that runs on your own computer, and is open all the way down.**
+> L30: TalyxTerminal is not one big application. It is a thin platform and a set of modules.
 > L34: - **People and AI use the same actions.** Whatever you can do in the interface, the AI can do too, and external AI 
 > L56: **Agent: an AI that understands your workspace.** Connect the model you choose; it works with the same tools you do
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `9224c2b03412` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e0300d05536c` · [字段定义](../../DATASET.md)*

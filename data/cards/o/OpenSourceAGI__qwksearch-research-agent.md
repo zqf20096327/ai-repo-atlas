@@ -2,9 +2,9 @@
 
 ⭐ 80 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/OpenSourceAGI/qwksearch-research-agent) · [官网](https://qwksearch.com) · 个人维护
 
-**面向研究者的网络搜索与文本抽取工具集：搜索、引用、摘要有出处**
+**面向研究者的网络搜索与文献摘要 AI 工具集**
 
-一个 Web 研究 Agent 平台，包含多个模块：STREAM 提供 100+ 站点跨 10 类别的搜索、文章/PDF/YouTube 预览与 APA 引用摘要、追问生成；REASON 是基于 Lexical 的富文本研究编辑器，支持嵌套文档树、AI 改写、团队协作与 Google Docs 导入导出；Tractor 负责正文抽取、YouTube 字幕、PDF 转 HTML 与引用元数据识别。以 monorepo 形式发布十余个 npm 包，提供 Tauri 桌面端、浏览器扩展与 VS Code 扩展，可部署到 Cloudflare Workers。
+一个以「互联网作为自组织思维导图」为主题的搜索研究工具集，含多个模块：STREAM 提供跨 100+ 站点、10 类别的网络搜索与文章预览总结；REASON 是基于 Lexical 的研究笔记编辑器，支持 AI 重写、嵌套文档树与团队协作；Tractor 负责正文抽取、YouTube 字幕、PDF 转 HTML 与引用元数据提取。以 npm 包、Cloudflare Workers 部署、Tauri 桌面应用、浏览器扩展和 VS Code 扩展多种形态分发，附带 MCP server 供 MCP 客户端调用其搜索与抽取能力。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- STREAM 搜索支持 100+ 站点、10 个类别与文件上传问答
-- Tractor 集成 Readability/Mercury 算法与 100+ 站点适配器做正文抽取
-- PDF 转 HTML 支持 Cloudflare Workers/serverless/浏览器环境，可选 granite-docling OCR
-- 提供 qwksearch-mcp-server，将搜索/抽取/渲染作为 MCP 工具暴露
+- STREAM：100+ 站点、10 类别搜索与文章/PDF/YouTube 摘要预览
+- Tractor：正文抽取、PDF 转 HTML、YouTube 字幕与 APA 引用提取
+- 提供 MCP server、Tauri 桌面端、浏览器扩展与 VS Code 扩展
+- REASON：基于 Lexical 的富文本研究编辑器，支持 AI 重写与团队协作
 
 ## 适用场景
 
-- 读长文前先抽取要点、生成 APA 引用与摘要
-- 监控某研究方向的文献并按主题模型组织知识库
-- 在编辑器侧边栏提出带引用的研究问题
-- 给 Claude Desktop 等客户端接入网络搜索工具
+- 检索并预览学术文章后再精读，自动生成引用格式
+- 把 PDF 或 YouTube 视频转为结构化笔记
+- 在 VS Code 侧边栏直接提问带引用的研究问题
+- 为自己的应用集成网络搜索与网页抽取 API
 
 ## 场景标签
 
-`RAG` `科研工具` · 领域:知识与检索
+`科研工具` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L52: - 🔍 **Web Search** - 100+ popular sites search across 10 categories: Web Search, Academic, Videos, Images, Files, N
-> L54: - 🤖 **Choice of Language Model** - Claude, GPT, Gemini, Grok, Llama, Chinese LLMs, etc
-> L79: 1. **Main Content Detection**: Extract the main content from a URL by combining Mozilla Readability and Postlight M
+> L47: ## 🤖🔎 STREAM: Search with Top Result Extraction & Answer Model
+> L51: - 🔍 **Web Search** - 100+ popular sites search across 10 categories: Web Search, Academic, Videos, Images, Files, N
+> L118: - Monthly Downloads **qwksearch-mcp-server** — An MCP server that exposes web search, page extraction and JavaScri
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `8997d12192f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `fb8d8498bb55` · [字段定义](../../DATASET.md)*

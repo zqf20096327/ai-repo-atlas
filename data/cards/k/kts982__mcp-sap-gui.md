@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kts982/mcp-sap-gui) · [官网](https://pypi.org/project/mcp-sap-gui/) · 个人维护
 
-**让 AI 助手经 MCP 操作 SAP GUI 的服务器**
+**让 AI 助手通过 MCP 操作 SAP GUI 的服务器**
 
-MCP 服务器，通过 SAP 自带的 GUI Scripting API 让 MCP 客户端中的 AI 助手读取屏幕、ALV 表格与树，填写字段与表单，运行事务并处理多语言弹窗；保存类操作需用户确认，另提供事务策略、只读模式与审计日志。要求 Windows + SAP GUI 8.00/8.10 且启用 Scripting，经 uv/uvx 从 PyPI 运行，与 Claude Code、GitHub Copilot、Codex 等 MCP 客户端配合使用。
+一个 MCP 服务器，通过 SAP 自带的 Scripting API 让 AI 助手读取 SAP GUI for Windows 的屏幕、ALV 表格与经典报表，填写字段、运行事务码并处理弹窗，保存操作前先弹出预览并等待用户确认。安全机制包括事务策略/只读模式、审计日志，并以上登录 SAP 用户的权限运行。需要 Windows、SAP GUI（8.00/8.10）及启用的 Scripting，经 PyPI 通过 uv 安装，支持 Claude Code、GitHub Copilot、Codex 等 MCP 客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MCP 服务器，通过 SAP 自带的 GUI Scripting API 让 MCP 客户端中的 A
 
 ## 能力要点
 
-- 读取屏幕、ALV 网格、表控件、报表清单与树，可完整读取长表
-- 填写字段、复选框、下拉、表单元格、F4 值帮助与 IMG 活动
-- 保存前显示屏幕与待写值的预览，保存需用户确认
-- 事务策略、只读模式、审计日志与按登录用户权限运行
+- 读取屏幕/ALV 表格/树控件，填写字段与表单，运行事务码
+- 保存前显示屏幕与写入值预览，需用户确认
+- 事务策略与只读模式限制可执行范围，审计日志记录每次调用
+- 识别多种语言的弹窗、警告与 SAP 消息
 
 ## 适用场景
 
-- 用自然语言在 SAP GUI 中查询和录入数据
-- 让 AI 助手代为运行 SAP 事务并处理弹窗
-- 在只读模式下安全地查阅 SAP 系统信息
+- 用自然语言让 AI 助手查询 SAP 事务和报表数据
+- 批量填写 SAP 表单字段并由人工确认保存
+- 为 SAP Basis/安全团队提供带审计日志的受控自动化
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5f8ee6c222fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `415bbb1534ae` · [字段定义](../../DATASET.md)*

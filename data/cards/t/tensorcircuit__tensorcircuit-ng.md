@@ -2,9 +2,9 @@
 
 ⭐ 96 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tensorcircuit/tensorcircuit-ng) · [官网](https://tensorcircuit-ng.readthedocs.io/en/latest/platform/index.html) · 组织维护 · 中文 README
 
-**面向量子研究者的张量网络量子计算模拟框架**
+**AI 原生量子软件框架：把量子研究问题变成可执行实验**
 
-基于张量网络引擎的开源量子软件框架，支持自动微分、JIT 编译、向量化并行、GPU 与多机分布式模拟，可在 Jax/TensorFlow/PyTorch 后端下组合量子电路、神经网络与张量网络。覆盖理想、噪声、稳定子、qudit、MPS 近似、模拟演化等多种电路类型，支持真实量子硬件接入与误差缓解。纯 Python，pip 安装，提供 200+ 示例脚本与 40+ 教程，并内置面向 AI 编码代理的规则与技能目录。
+基于张量网络引擎的量子软件框架，支持自动微分、JIT 编译、向量化并行、GPU 加速与分布式训练，可组合量子电路、神经网络与张量网络。构建于 Jax、TensorFlow、PyTorch 之上，覆盖理想、噪声、Clifford、qudit、近似、模拟等模拟场景，并提供真实量子硬件访问。内含 AGENTS.md 规则与 8 个 agentic skills（论文复现、性能优化、框架翻译等），面向使用 AI 编码代理做量子研究的科研人员。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 张量网络模拟引擎，支持 1000+ 量子比特 1D VQE 工作流
-- 基于 Jax/TensorFlow/PyTorch 的自动微分、JIT 与向量化并行
-- 多 GPU/多主机分布式模拟与 CPU/GPU/QPU 混合部署
-- 内置 AGENTS.md 规则与 .agents/skills 目录下的 8 个代理技能
+- 张量网络引擎，支持 1000+ qubit 一维 VQE 工作流
+- 基于 Jax/TensorFlow/PyTorch，支持 AD、JIT、多 GPU 多主机分布式模拟
+- 内置 8 个 agentic skills 与 AGENTS.md 代理开发规则
+- 支持多种电路类型（噪声/Clifford/qudit/MPS/模拟/对称/费米子）
 
 ## 适用场景
 
-- 大规模量子电路与变分量子算法的数值模拟
-- 含噪声模型与误差缓解的量子实验设计与验证
-- 在 AI 编码代理中撰写和优化量子研究代码
-- 量子算法实现的教学与论文方法复现
+- 变分量子算法（VQE/QAOA/QML）的大规模经典模拟
+- 配合 Claude Code/Cursor 等 AI 代理撰写与优化量子实验脚本
+- 通过真实量子设备与 CPU/GPU/QPU 混合部署执行实验
+- 将 Qiskit/PennyLane 代码端到端翻译为 TC-NG
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L31: TensorCircuit-NG is the next-generation open-source high-performance quantum software framework and an AI-native qu
-> L33: TensorCircuit-NG is built upon tensornetwork engines, supporting for automatic differentiation, just-in-time compil
 > L35: TensorCircuit-NG is built on top of modern machine learning frameworks: Jax, TensorFlow, and PyTorch. It is specifi
+> L49: ### Agentic Quantum Research (Recommended)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `40863aa84166` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ee8945de3964` · [字段定义](../../DATASET.md)*

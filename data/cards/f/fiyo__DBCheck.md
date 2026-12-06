@@ -2,9 +2,9 @@
 
 ⭐ 187 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fiyo/DBCheck) · [官网](https://raccoonx.cn) · 个人维护 · 中文 README
 
-**DBA 与运维团队的数据库巡检与运维平台**
+**面向 DBA/运维的开源数据库巡检与运维平台，含 AI 诊断**
 
-面向 DBA、数据库工程师、DevOps 与基础设施团队的跨平台数据库巡检与运维平台（前身为 DBCheck）。核心机制为配置驱动的巡检引擎：连接数据库采集元数据、配置、性能、资源与安全信息，按 839 条规则评估并生成 Word 巡检报告。支持 22 种数据库与数据系统，提供数据源管理、慢查询与锁诊断、索引健康、配置基线、定时巡检、MCP Server、工作流编排及信创合规评分。AI 部分包括基于本地 Ollama 或云 API 的辅助诊断、巡检对话与 RAG 知识库。提供 Docker 镜像、Linux 二进制与源码三种运行方式。
+RaccoonX（原名 DBCheck）是跨平台数据库巡检与运维平台，面向 DBA、数据库工程师、DevOps 与基础设施团队。支持 22 种数据库、839 条巡检规则，自动生成 Word 巡检报告；提供慢查询分析、锁诊断、索引健康、配置基线、实时监控、定时任务、MCP Server（12 个工具）、多语言 UI 等功能。AI 部分：本地 Ollama 或兼容云 API 的辅助分析、自然语言巡检对话、RAG 知识库、多专家协同诊断中心。以 Docker 镜像、Linux 二进制包或源码方式运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 22 种数据库类型与 839 条巡检规则，自动生成 Word 报告
-- AI 诊断支持本地 Ollama 或兼容云 API，含 RAG 运维知识库
-- MCP Server 暴露 12 个工具（9 只读 + 3 审批写）供 Claude、Cursor 等客户端调用
-- 多架构 Docker 镜像（amd64/arm64）支持麒麟 ARM64 服务器部署
+- 支持 22 种数据库、839 条巡检规则并生成 Word 报告
+- AI 诊断支持本地 Ollama 或兼容云 API，含自然语言巡检对话与 RAG 知识库
+- MCP Server 暴露 12 个工具供 Claude、Cursor 等 MCP 客户端调用
+- 多架构 Docker 镜像与二进制发布，覆盖 x86_64/aarch64（含麒麟/鲲鹏/飞腾）
 
 ## 适用场景
 
-- 对生产环境的多种数据库定期自动巡检并生成报告
-- 通过慢查询、锁与索引分析定位数据库性能问题
-- 上传运维文档构建 RAG 知识库辅助 AI 诊断
-- 信创环境下的国产数据库合规评分与替代清单管理
+- 对生产环境多种数据库实例做批量巡检并产出报告
+- 用慢查询、锁、索引与配置基线模块排查数据库问题
+- 通过 MCP 客户端以自然语言调用巡检工具
+- 信创环境下在麒麟/ARM64 服务器上部署数据库巡检
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L7: > **RaccoonX** is an open-source, cross-platform database inspection and operations platform designed for DBAs, data
 > L115: |🤖 AI Diagnostics|Local Ollama or compatible cloud APIs for AI-assisted analysis|
-> L130: |🛡️ Xinchuang Compliance|Compliance scoring by DB type with replacement checklist and mapping|
+> L117: |🧰 MCP Server|Exposes 12 tools (9 read-only + 3 approval-gated writes) to Claude, Cursor and other MCP clients|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b4ef3e61b431` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `99d70f8211ca` · [字段定义](../../DATASET.md)*

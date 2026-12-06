@@ -2,9 +2,9 @@
 
 ⭐ 608 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**Pandoc 3.13 的 Rust 文档格式转换器替代品**
+**面向写作者与开发者的 Pandoc 安全 Rust 替代品，可无损替换**
 
-用 Rust 编写的文档转换程序，以 Pandoc 3.13 替代品形式提供，可在兼容模式下响应 `pandoc` 命令并复用既有脚本与过滤器，基线测试报告 65,891/65,937 单元通过。支持 Markdown、HTML、Word、LaTeX 等格式互转，内置 Lua 5.4 过滤器、CSL 引文处理、无需 TeX 的 PDF 引擎，并提供 `weavon mcp`（Model Context Protocol）、`weavon extract` 文本/chunk 抽取、semantic diff、lint、server 模式等原生功能。提供安装脚本、Homebrew/Scoop/Cargo、Docker 镜像及 Python/Node 绑定。
+以单个 Rust 二进制提供 Pandoc 3.13 兼容的文档转换工具，自称通过 65,891/65,937 基线测试单元（99.93%）。以 `pandoc` 名称运行即进入兼容模式，沿用现有脚本与过滤器；功能覆盖 129 种格式转换、Lua 5.4 过滤器、citeproc、内置 PDF 引擎（免 TeX）、EPUB/DOCX/HTML 项目构建，另提供 RAG chunker（weavon extract）、语义 diff、lint、MCP/LSP 接口与 WebAssembly 模块。提供 VS Code/Neovim 插件及 Python/Node 绑定。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 以 `pandoc` 名称运行进入 Pandoc 3.13 兼容模式，兼容率 99.93%（自报告）
-- 内置 PDF 引擎 `--pdf-engine=embedded`，无需 TeX 安装
-- 支持 Lua 5.4 过滤器、JSON 过滤器与 `--citeproc` CSL 引文
-- `weavon mcp` 接入 Model Context Protocol，`weavon extract` 输出文本/chunk
+- 单二进制实现 Pandoc 3.13 兼容模式（--as-pandoc/setup --as-pandoc）
+- 内置 Rust PDF 引擎，无 TeX 写 PDF 1.7
+- weavon extract 提供 RAG 文本分块，weavon mcp/lsp 提供 MCP 与编辑器集成
+- 沙箱 WebAssembly 过滤器与 Python/Node.js 绑定
 
 ## 适用场景
 
-- 在既有 Pandoc/Quarto/Make 文档流水线中替换 Pandoc 命令
-- 从 Markdown 项目构建 PDF、EPUB、DOCX、HTML 图书
-- 为 RAG 流程抽取文档 chunk
-- 在 VS Code/Neovim 中做文档转换、lint 与格式化
+- 在现有 Pandoc/Quarto/R Markdown 流水线中原样替换转换命令
+- 从 Markdown 项目一键构建 PDF/EPUB/DOCX/HTML 书籍
+- 为 LLM RAG 流程提取文档文本分块
+- 在 CI 中统一安装并做文档 lint 与格式化
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L35: - Connect tools through the Model Context Protocol with `weavon mcp`.
-> L169: Start Weavon with the name `pandoc` and it runs in compat mode, which behaves
-> L285: Native mode starts when you run the program as `weavon`. It accepts the same
+> L22: Run it as `pandoc` to use your existing scripts and filters in Pandoc 3.13
+> L39: - Extract text or chunks with `weavon extract`. Use `weavon redact` to remove
+> L37: - Connect tools through the Model Context Protocol with `weavon mcp`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `851beadb0244` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b27d966b7f91` · [字段定义](../../DATASET.md)*

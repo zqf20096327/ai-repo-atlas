@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langhost/langhost) · [官网](https://github.com/langhost/langhost) · 个人维护
 
-**自托管开源 LangGraph Agent Server 运行时：MIT 许可、Postgres+Redis 持久化**
+**自托管开源 LangGraph Agent 服务器：复用官方 SDK 与 Studio**
 
-面向已在使用 LangGraph 的开发者，提供可自托管的生产级 Agent Server：保留官方 langgraph-api 与 Agent Server 接口，将持久化层替换为 MIT 许可的 langgraph-runtime-pg（Postgres + Redis），现有 langgraph.json 项目无需改动代码即可迁移，免去商业许可密钥。CLI 提供 langhost serve 命令，兼容 LangSmith Studio、langgraph-sdk、MCP/A2A 等协议，支持多副本横向扩展与 Alembic 迁移。独立项目，非 LangChain 官方。
+langhost 是一个独立维护的开源项目，用 MIT 许可的 Postgres + Redis 持久化运行时（langgraph-runtime-pg）替换官方 Agent Server 的持久化层，同时保留官方 Agent Server API 表面。已有 LangGraph 项目保留 langgraph.json 与图代码，安装 langhost 并指向自备的 Postgres 与 Redis 即可启动服务，无需许可证密钥。支持 MCP、A2A、Generative UI、webhooks 等协议接口，提供 assistants、threads、runs、store、crons、SSE 流式端点，支持多副本水平扩展与 Postgres 检查点。要求 Python 3.11+ 与 uv，Postgres/Redis 可用 Docker Compose 本地启动。项目声明与 LangChain 无关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MIT 开源的 Postgres + Redis 持久化运行时（langgraph-runtime-pg），替换专有 runtime
-- 现有 LangGraph 项目零代码改动，保留 langgraph.json 与官方 SDK/Studio
-- 支持 MCP、A2A、Generative UI、webhooks、SSE 流式与多副本横向扩展
-- 提供 langhost CLI（默认端口 31296）与 Alembic 数据库迁移管理
+- 保留官方 Agent Server API 与 langgraph.json 配置，零代码改动接入
+- MIT 许可的 clean-room Postgres + Redis 持久化运行时，自托管无需许可证密钥
+- 兼容 LangSmith Studio、langgraph-sdk、Agent Protocol、Agent Chat UI
+- 多副本 claim/reclaim 水平扩展与 langgraph-checkpoint-postgres 第一方检查点
 
 ## 适用场景
 
-- 把 LangGraph 应用从本地 langgraph dev 迁到自托管生产环境而不改代码
-- 规避商业部署许可密钥，自管 Postgres/Redis 运行 Agent Server
-- 在自托管环境中继续使用 LangSmith Studio 调试 agent
+- 在自有 Postgres 与 Redis 上自托管 LangGraph Agent 服务器
+- 生产环境部署时替代内存持久化的本地开发服务器
+- 为现有 LangGraph 项目加上持久化与多副本扩展能力
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L37: **langhost** is the open way to run a production-grade LangGraph Agent Server on **your** Postgres and Redis — no c
+> L39: It keeps the stock Agent Server API and replaces its persistence runtime. Existing LangGraph projects (with a norma
 > L71: - **`langgraph-runtime-pg`** — the **backbone**: clean-room Postgres + Redis runtime (`LANGGRAPH_RUNTIME_EDITION=pg
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `79f82f03e751` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `176da8ddf014` · [字段定义](../../DATASET.md)*

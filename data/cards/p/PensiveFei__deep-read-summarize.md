@@ -2,9 +2,9 @@
 
 ⭐ 71 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · 个人维护 · 中文 README
 
-**DSH 精读插件：把书籍论文视频网页转成结构化 Markdown 笔记**
+**DSH 第三方精读插件：把论文/书籍/视频/网页整理成结构化 Markdown 笔记**
 
-运行在 DeepSeek Harness（DSH）宿主中的第三方插件：获取论文、书籍、视频、博客、代码仓库或网页的全文，分块阅读后合并为带 YAML frontmatter 的结构化笔记，可导入 Obsidian/Notion 等工具。内置质量核验机制：独立核验代理检查分块与逐字引文，输出 sourceStatus、citationVerification 等状态字段；扫描 PDF 不内置 OCR，视频无字幕时可调用本地转写模型。安装需先部署 DSH Desktop 并通过其 CLI 添加插件，运行依赖宿主内配置的模型与权限。
+运行在 DeepSeek Harness（DSH）中的插件，获取来源全文后分块精读并合并为带 YAML frontmatter 的笔记，输入覆盖书籍、论文、视频、博客、代码仓库与网页六类。内置质量机制：独立核验代理、逐字引文与原文行数对照、来源完整性状态（complete/partial/unknown）与 qualityPassed 标志；支持 Token 预算分块、断点续跑与本地 Whisper 转写。安装依赖 DSH 宿主，运行需宿主中可用的模型及 pdftotext、yt-dlp 等外部工具；扫描版 PDF 不内置 OCR。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持书籍（PDF/EPUB/MOBI）、论文（arXiv/PDF/HTML）、视频、博客、仓库、网页六类输入
-- 分块阅读 + 独立核验代理逐字引文核验，输出 qualityPassed 与 citationVerification 状态
-- 无字幕视频可用本地转写模型（可配置 whisper 模型规格、设备与线程）
-- 支持断点续跑、精读块缓存、简洁模式等 17 项配置选项
+- 六类输入统一产出结构化 Markdown 笔记，输出可放入 Obsidian/Notion/Logseq
+- 独立核验代理与引文对照机制，输出 qualityPassed/sourceStatus/citationVerification 状态
+- Token 与结构感知分块，无法覆盖原文时明确报错不静默截断
+- 支持断点续跑、精读缓存与本地语音转写（whisperModel 默认 small）
 
 ## 适用场景
 
-- 把 arXiv 论文整理成带引文和出处的精读笔记
-- 为视频讲座生成带时间戳的内容拆解
-- 阅读 GitHub 仓库并获得带文件路径与行号的项目笔记
-- 将笔记批量沉淀到 Obsidian/Notion 知识库
+- 精读 arXiv 论文并生成可回查引用出处的阅读笔记
+- 把长视频讲座整理成基于字幕/转写的内容拆解
+- 快速读取 GitHub 仓库的入口与核心实现笔记
+- 将书籍 PDF/EPUB 按主题整理成读书笔记
 
 ## 场景标签
 
-`知识库管理` `语音识别` `文档解析` · 领域:知识与检索
+`知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12: 这是一个运行在 DeepSeek Harness（DSH） 中的第三方精读插件。它尝试获取来源全文，将长内容分块阅读，再合并成带 YAML frontmatter 的结构化笔记。你可以把结果放进 Obsidian、Notion,L
-> L41: 笔记通常包含概述、结构拆解、术语表、关键引用、批判性分析和应用思考。最终内容仍由模型生成，不同输入和配置可能产生不同结果。
+> L14: 这是一个运行在 DeepSeek Harness（DSH） 中的第三方精读插件。它尝试获取来源全文，将长内容分块阅读，再合并成带 YAML frontmatter 的结构化笔记。你可以把结果放进 Obsidian、Notion,L
+> L43: 笔记通常包含概述、结构拆解、术语表、关键引用、批判性分析和应用思考。最终内容仍由模型生成，不同输入和配置可能产生不同结果。
+> L91: 工作流会规范化分块范围，程序检查格式和篇幅，独立核验代理读取取得的文本并给出分块与引文证据。插件工具入口还会在宿主侧读取本次原文，对照文件实际行数和第 4 节提取出的逐字引文；读取失败、原文变化或引文不匹配时不会标为通过。结果可通
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `8cf5ac0b1761` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f45eb7189f63` · [字段定义](../../DATASET.md)*

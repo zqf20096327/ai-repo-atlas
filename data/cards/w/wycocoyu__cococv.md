@@ -2,9 +2,9 @@
 
 ⭐ 190 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wycocoyu/cococv) · [官网](https://cococv.cn) · 个人维护 · 中文 README
 
-**面向中文求职者的 AI 简历生成与 LaTeX 排版平台**
+**面向求职者的 AI 简历工作室：对话成稿并导出 LaTeX PDF**
 
-CocoCV 是面向中文求职场景的全栈 AI 简历平台，覆盖一句话对话生成、PDF/图片简历解析导入（glm-ocr + glm-4.6v）、可解释诊断与 ATS 检查、自然语言增量改写，到双栏可视化排版与 XeLaTeX 高清 PDF 导出的完整流程。除网页工作台外，还提供 CLI 与 Agent Skill，可安装到 Codex、Claude Code 等 AI 编程助手在本地生成简历并导出 HTML/PNG/PDF，本地 Skill 路径无需登录与本地 XeLaTeX，仅需 Python 3.10+。部署默认 SQLite，可选 PostgreSQL 认证栈。
+全栈 AI 简历平台：自然语言对话或 PDF/图片解析生成简历，输出逐字引用的可解释 ATS 诊断与增量改写，经服务端 XeLaTeX+CTeX 编译为出版级 PDF，并提供 27 套模板与本地隐私脱敏。面向工程师与求职者，支持 BYOK 免登录使用；另有 CLI 双入口与可安装到 Codex/Claude Code 等宿主的 Agent Skill，无 XeLaTeX 时可导出 HTML/PNG。需自备 DeepSeek 与智谱 API Key，多用户认证栈为可选组件。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ CocoCV 是面向中文求职场景的全栈 AI 简历平台，覆盖一句话对
 
 ## 能力要点
 
-- 三种起点：AI 对话生成、PDF/图片 OCR 解析导入、内置 LaTeX 模板起步
-- 可解释诊断逐字引用简历原文，并输出针对目标岗位 JD 的 ATS 检查清单
-- 服务端 XeLaTeX + CTeX 编译，嵌入中文字体 /ToUnicode CMap 与 Logo
-- 27 套模板；Agent Skill 支持 Codex、Claude Code、Cursor 等宿主
+- 对话成稿与 PDF/截图解析生成简历（glm-ocr + glm-4.6v）
+- 逐字引用的可解释 ATS 诊断与按 JD 定向改写
+- 服务端 XeLaTeX+CTeX 编译，注入 /ToUnicode CMap 支持中文可复制检索
+- CLI 与 Agent Skill 适配 Codex、Claude Code、Cursor 等宿主
 
 ## 适用场景
 
-- 一句话生成一页纸高清 LaTeX 中文简历并导出 PDF
-- 上传已有 PDF/图片简历，解析后对照 JD 改写与诊断
-- 在 Codex/Claude Code 里通过 Skill 本地离线生成简历
-- 针对目标岗位做 ATS 兼容检查并逐条应用改进建议
+- 从零对话生成一份可编辑的 LaTeX 简历
+- 对照岗位 JD 做可解释的 ATS 检查与定向改写
+- 把旧 PDF/Word 简历解析后重排版为新模板
+- 在编码 Agent 中用 resume-agent skill 本地生成简历
 
 ## 场景标签
 
-`OCR` `文档解析` `AI 写作` · 领域:内容生成
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L41: **CocoCV（cococv.cn，原 Resume-Agent）** 是一个面向中文求职场景的全栈 AI 简历平台，打通了从 **一句话对话生成 / PDF 与图片导入 → 可解释简历诊断与 ATS 检查 → 自然语言增量改写
-> L47: |🚀 **三种起点自由开局**|支持一句话自然语言引导生成、上传已有 PDF / 图片简历自动解析（`glm-ocr` + `glm-4.6v`），或直接套用内置 LaTeX 标准模板从零编辑|
-> L122: |**AI 模型层**|DeepSeek 官方（`deepseek-flash` / `deepseek-v4-pro`）· 智谱 GLM（`glm-ocr` / `glm-4.6v`）|DeepSeek 负责对话、诊断与结构化
+> L29: **CocoCV（原 Resume-Agent）** 是一个面向工程师与求职者打造的**全栈 AI 简历工作室**。它将「**自然语言对话成稿 / 多模态 PDF 与图片导入 → 逐字引用的可解释 ATS 诊断 → 增量式定向改写
+> L35: |💬 **进程内 Pi-Core 智能体协同**|单协程线性事件流驱动的进程内 Agent 运行时，支持一句话从零成稿、PDF/截图版面解析（`glm-ocr` + `glm-4.6v`）、对照岗位 JD 输出可解释诊断报告与 A
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `69cf431b64aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c6cb26ae9c75` · [字段定义](../../DATASET.md)*

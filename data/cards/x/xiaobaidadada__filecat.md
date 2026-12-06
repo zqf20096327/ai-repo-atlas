@@ -2,9 +2,9 @@
 
 ⭐ 112 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/xiaobaidadada/filecat) · [官网](https://docs.filecat.xiaobaidadada.fun/#/en/) · 个人维护 · 中文 README
 
-**自部署 Web 文件服务器与轻量级服务器管理工具，带 AI Agent**
+**自托管 Web 文件服务器与轻量服务器管理工具**
 
-FileCat 是需要自行部署的 Web 文件服务器与轻量级服务器管理工具，以文件管理为核心：浏览/上传/下载、多格式在线预览、Office 在线编辑、Markdown 与代码编辑器、深度搜索。同时提供 SMB/WebDAV/SFTP 文件服务、网盘与协议挂载、内网穿透、Web SSH 终端、Windows 远程桌面、CI/CD 工作流、系统看板、Git 管理与多用户权限。AI Agent 需自行配置 API，可接入 QQ/企业微信/飞书/钉钉机器人。提供 npm、一键脚本、二进制包、Docker、源码五种安装方式。
+FileCat 是一个自托管 Web 文件服务器与轻量服务器管理工具：支持文件浏览/上传/下载/压缩、多种格式在线预览与浏览器内 Office 编辑、SMB/WebDAV/SFTP/S3 等云存储挂载、SSH 终端、Windows 远程桌面（RDP）、内网穿透、系统监控与 Git 管理。其中 AI Agent 功能需另行配置大模型 API，用于辅助服务器管理与文件处理，并可对接 QQ、企业微信、飞书、钉钉机器人。提供 npm、一键脚本、二进制包、Docker 与源码五种安装方式，默认账号 admin/admin，默认仅可访问安装目录。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@ FileCat 是需要自行部署的 Web 文件服务器与轻量级服务器管理�
 
 ## 能力要点
 
-- 文件管理与多格式在线预览，Office 文档在线编辑
-- 网盘/SFTP/S3/WebDAV/SMB 挂载为本地目录，并可反向对外提供文件服务
-- 内网穿透、Web SSH 终端、Windows 远程桌面（RDP）、系统监控与进程管理
-- AI Agent 辅助运维与文件处理（需自行配置 API）
+- 基于 filebrowser 的 UI，文件管理与 Web 文件服务器（SMB/WebDAV/SFTP）
+- 内置 AI Agent（需配置 LLM API），支持 QQ/企业微信/飞书/钉钉机器人
+- SSH Web 终端与浏览器内 Windows 远程桌面（RDP）
+- 内网穿透、系统监控面板与 Git 客户端管理
 
 ## 适用场景
 
-- 通过浏览器随时随地管理服务器上的文件
-- 把内网服务暴露到公网或多机之间互通
-- 在浏览器里跑 Web 终端与远程桌面做运维
-- 接机器人让 AI 辅助处理文件与运维任务
+- 通过浏览器随时管理服务器文件与目录
+- 用 AI 机器人辅助服务器管理与文件处理
+- 将内网服务暴露到公网或多内网互联
+- 在浏览器中远程操作 Windows 桌面或 SSH 终端
 
 ## 场景标签
 
- · 领域:运维工具/文件管理
+ · 领域:服务器/文件管理工具
 
 ## 证据(README 行号)
 
-> L30: FileCat 是一个需要自己部署的 Web 文件服务器，同时也是一款**轻量级服务器管理工具**。部署后，你可以随时随地通过浏览器管理服务器上的文件，并享受丰富的运维功能。
-> L34: > **核心理念**：以文件管理为核心，融合 AI Agent、远程桌面、内网穿透、系统监控等能力，让服务器管理变得更简单。
-> L55: |AI Agent|集成大语言模型智能辅助运维与文件处理（需自行配置 API），支持接入 QQ / 企业微信 / 飞书 / 钉钉 机器人|
+> L5:  A self-hosted Web file server and lightweight server management tool
+> L30: FileCat is a self-hosted Web file server and a **lightweight server management tool**. Once deployed, you can manag
+> L34: > **Core philosophy**: Centered around file management, FileCat integrates AI Agent, remote desktop, intranet tunne
+> L55: |AI Agent|Integrates large language models to assist with server management and file processing (API configuration 
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `01e0e13073b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `853721f3ed19` · [字段定义](../../DATASET.md)*

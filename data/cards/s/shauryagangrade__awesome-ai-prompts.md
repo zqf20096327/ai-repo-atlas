@@ -2,9 +2,9 @@
 
 ⭐ 82 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shauryagangrade/awesome-ai-prompts) · [官网](https://awesome-ai-prompts.vercel.app) · 个人维护
 
-**面向开发者的可复制粘贴 AI 编码 agent 提示词清单**
+**给 AI 编程 agent 用户的可复制粘贴提示词清单**
 
-为使用 AI 编码 agent 的开发者整理的可复制粘贴提示词列表，内容为强调验证而非猜测的工作流：先读代码再修改、小步确认、以测试为护栏。每条提示词自包含，可粘贴到任意支持文本提示的 agent 中使用。提供单页与带硬约束的多段 spec 两种格式，按类别目录组织，配套 changelog、链接与一致性 CI 检查脚本，以及静态站点浏览目录。翻译须由人工编写并测试，不使用机器翻译。
+以 Markdown 文件组织的提示词合集，按类别分目录存放，每条提示词为一个自包含的复制粘贴块，附带 [spec] 徽章标记多约束提示词。使用方式是浏览目录后把提示词粘贴进任意 AI 编程 agent。维护机制包括贡献流程、本地校验脚本（链接检查、一致性检查、markdownlint）、CI 门禁和基于 Python 脚本的静态目录网站构建，翻译由人工完成而非机器翻译。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 工具无关：可粘贴到 Claude、ChatGPT、Copilot、Cursor、opencode 等
-- 验证优先：每条提示词要求提供证据与可验证结果
-- 两种格式：单页提示词与多段 spec 提示词（带硬约束与必需验证）
-- 提供静态站点目录与 llms.txt agent 索引
+- 提示词按类别组织为 Markdown 文件，含 [spec] 多约束格式
+- 工具无关设计：可粘贴到 Claude、ChatGPT、Copilot、Cursor、opencode 等读取提示词的 agent
+- CI 强制链接检查、markdownlint、gitleaks 等多项校验
+- 由脚本生成静态目录网站，含 llms.txt agent 入口
 
 ## 适用场景
 
-- 让 AI 编码 agent 解释仓库时要求给出 file:line 证据
-- 为大型高风险功能实现获取带验证步骤的 spec 提示词
-- 复用贡献新提示词、修复 issue 的 agent 工作流
+- 给 AI 编程 agent 找经过验证流程约束的提示词
+- 让 agent 在修改代码前先读代码并给出 file:line 证据
+- 为本仓库贡献新提示词时用现成的贡献流程提示词
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L16: A curated list of copy-paste AI prompts for **any developer who uses AI coding
-> L41: ## Why these are different {#quality-standards}
+> L287: ## Contents
+> L43: - **Tool-agnostic** - works with Claude, ChatGPT, Copilot, Cursor, opencode,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4df8cdab78b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f5f317f8141c` · [字段定义](../../DATASET.md)*

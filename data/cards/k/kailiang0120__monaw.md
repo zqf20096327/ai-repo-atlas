@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护
 
-**Windows 桌面 AI 代理：文件、浏览器与应用任务的统一聊天入口**
+**开源 Windows 桌面 AI 助手：文件、浏览器与桌面任务自动化**
 
-基于 Electron + React 前端与本地 Python/FastAPI 后端的 Windows 桌面代理应用：读取编辑项目文件、运行 shell 命令、通过 Chrome 扩展自动化浏览器、用 pywinauto 操作 Windows 应用，支持 MCP 工具接入、任务调度、Telegram 远程下发与四种权限档位。数据（会话/记忆/密钥）本地存储，密钥用 Windows 数据保护加密。仅提供 Windows 10/11 x64 安装包，安装器未签名，无 macOS/Linux 版本。
+基于 Electron+React+Python 后端的 Windows 桌面 Agent，用户通过聊天界面让模型读写项目文件、执行 shell 命令、经 Chrome 扩展自动化浏览器，并通过 Windows UI Automation 操控桌面应用；成功工作流可编译为 playbook 并在权限校验下重放。支持工作区隔离、全局/工作区两级记忆、MCP 工具接入、任务调度与 Telegram 远程提交。数据默认存于本地 %USERPROFILE%\.monaw，提供四种权限模式与沙箱设置。仅提供 Windows 10/11 x64 版本，安装包未签名。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 文件/浏览器/桌面自动化三合一，带 AGENTS.md 工作区与 Git 变更审查回滚
-- 三种模型连接方式：ChatGPT 账号登录、OpenAI API key、Google Gemini API key
+- 后台工作流与 playbook 重放：无焦点 Chrome 窗口与 UI Automation 控件，Phantom Live View 查看运行帧
+- 四种权限模式（Default/Full Access/Auto Review/Custom）与独立沙箱设置
 - MCP 工具接入（stdio 与 Streamable HTTP）、任务调度、Telegram 远程任务
-- Default/Full Access/Auto Review/Custom 四种权限档位与独立沙箱设置
+- 本地数据存储于 %USERPROFILE%\.monaw，密钥经 Windows 数据保护加密
 
 ## 适用场景
 
-- 让代理整理和修改本地项目文件并审查 Git 变更
-- 通过 Chrome 扩展自动化网页操作流程
-- 把 Windows 桌面应用的重复操作交给代理执行
-- 通过 Telegram 远程下发和接收任务结果
+- 让 AI 助手读写项目文件、执行 shell 命令并审查 Git 变更
+- 通过 Chrome 扩展与 Windows UI Automation 自动化日常浏览器和桌面操作
+- 把验证过的工作流保存为 playbook 定时或重复执行
+- 通过 Telegram 远程向桌面助手提交任务
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` `AI 助手` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Your AI assistant for files, browsers, and Windows apps.
-> L36: Monaw runs on your PC. Chat history, settings, memory, and artifacts are stored locally; model requests go to your 
-> L174: |Agent orchestration|A **custom Python runtime and turn loop** assemble prompts, call models, authorize actions, e
+> L27: Monaw can open an unfocused Chrome window for a task and use Windows UI Automation controls without moving the poin
+> L44: Monaw runs on your PC. Chat history, settings, memory, and artifacts are stored locally; model requests go to your 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `370c1ccb3f82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5cca572e4b46` · [字段定义](../../DATASET.md)*

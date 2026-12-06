@@ -2,15 +2,15 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lavinal712/AutoencoderKL) · 个人维护
 
-**研究者训练/微调/评测 AutoencoderKL VAE 的 Lightning 工具包**
+**面向研究者的 AutoencoderKL（VAE）训练与评测工具包**
 
-面向扩散模型研究者的 VAE 训练工具包：基于 PyTorch Lightning，支持 Stable Diffusion 与 FLUX 的 VAE 训练与微调，支持 VQ-VAE/VQGAN 四种量化方式（VQ/RVQ/FSQ/LFQ），用 rFID、PSNR、SSIM、LPIPS 评测重建质量，并通过 torchmetrics 在验证/测试时聚合指标。提供多 GPU 训练与多线程评测脚本，可通过 use_hf 加载 Hugging Face 权重，附训练配方（学习率、判别器、感知损失），并说明用 diffusers 官方脚本将 Lightning 模型转为 diffusers 格式。
+基于 PyTorch Lightning 的训练脚本集合，用于训练和微调 Stable Diffusion VAE 与 FLUX VAE，并支持 VQ-VAE、VQGAN 等量化模型（VQ/RVQ/FSQ/LFQ）。评测环节用 torchmetrics 计算 rFID、PSNR、SSIM、LPIPS 等重建指标，提供多 GPU 评测脚本、ImageNet 默认数据集及 HuggingFace 权重加载。训练通过 configs 目录中的配置文件驱动，README 附学习率、判别器启用时机等训练建议。面向需要自行修改与扩展代码的研究场景。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 支持 SD VAE 与 FLUX VAE 的训练与微调（指定 ckpt_path 与 trainable_ae_params）
-- 支持 VQ-VAE/VQGAN 的 VQ、RVQ、FSQ、LFQ 四种量化方式
-- 重建质量评测：rFID、PSNR、SSIM、LPIPS，torchmetrics 在线聚合
-- 提供 ImageNet 基线评测表与 VAE 训练经验指引
+- 支持 Stable Diffusion VAE 与 FLUX VAE 的训练与微调
+- 支持 VQ/RVQ/FSQ/LFQ 四种量化的 VQ-VAE 与 VQGAN 训练
+- rFID/PSNR/SSIM/LPIPS 重建质量评测，含多 GPU 评测脚本
+- 提供 ImageNet 上的基准评测结果表
 
 ## 适用场景
 
-- 训练自定义架构的 VAE 用于扩散模型研究
-- 在自有数据集上微调 SD/FLUX 的 VAE 并保持潜空间
-- 用 rFID/PSNR/SSIM/LPIPS 基准对比不同 VAE 权重
-- 将训练好的 Lightning VAE 转为 diffusers 格式使用
+- 为自己的数据集训练或微调 Stable Diffusion 的 VAE
+- 训练 VQ-VAE/VQGAN 等量化自编码器模型
+- 对多个 VAE 权重在 ImageNet 上做重建质量基准评测
+- 将训练好的 Lightning 模型转换为 diffusers 格式
 
 ## 场景标签
 
-`模型评测` `微调` `模型训练` · 领域:评测与运维
+`模型评测` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `336a8cc33e54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7778eabbc0ee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Idem-AI/idem) · [官网](https://idem.africa) · 组织维护
 
-**泛非 AI 平台：从想法生成品牌、商业计划与应用并部署**
+**泛非 AI 平台：从创意描述生成品牌、商业计划与应用并部署**
 
-IDEM 是一个面向泛非市场的开源 monorepo（npm workspaces，Node 24），包含 API（Express/TypeScript/MongoDB/Redis/MinIO）、控制台、落地页、商业压力测试模拟器、浏览器内应用生成器 AppGen、部署平台 iDeploy 前后端与 Mermaid 图表编辑器等应用，及设计系统等共享包。核心能力：从一段想法描述产出品牌标识、商业计划与财务模型、路演 PPT、法律文件、传播物料与图表，生成 Web 应用并部署到非洲服务器。本地运行依赖 Docker Compose 启动数据库等服务；许可为 Apache 2.0 附加 Commons Clause，禁止转售或付费托管。
+IDEM 是一个单体仓库（monorepo），包含多个应用：API 负责认证、项目、AI 生成、PDF、计费与支付（Express/MongoDB/Redis/MinIO）；Console、Landing、Simulator、AppGen、iDeploy 前后端分别承担登录态应用、双语公共站点、商业压力测试、浏览器内应用生成与部署平台。用户输入一段想法描述后，系统产出品牌识别、商业计划与财务模型、路演稿、法律文档、传播材料、Web 应用，并部署到非洲的服务器。本地开发基于 npm workspaces、Node 24 与 Docker Compose 启动的 mongodb/redis/minio/postgres 等服务。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ IDEM 是一个面向泛非市场的开源 monorepo（npm workspaces，Node 24）
 
 ## 能力要点
 
-- 从想法描述生成品牌、商业计划、路演 PPT、法律文件与图表
-- AppGen 在浏览器内生成 Web 应用
-- iDeploy 部署平台支持将结果部署到非洲服务器
-- monorepo 组织 8 个应用与多个共享包
+- 从想法描述生成品牌、商业计划、法律文档与路演稿
+- AppGen 在浏览器内运行应用生成
+- Simulator 对商业方案做压力测试与情景模拟
+- iDeploy 提供部署平台前后端
 
 ## 适用场景
 
-- 创业者从一句想法生成完整商业方案与品牌物料
-- 生成并部署面向非洲市场的 Web 应用
-- 在模拟中对商业方案做压力测试
+- 输入创业想法一键生成完整的商业资料包
+- 对商业模型做情景压力测试
+- 在非洲服务器上部署生成的 Web 应用
 
 ## 场景标签
 
-`AI 写作` `代码生成` · 领域:编码与开发
+`AI 助手` `AI 写作` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c73f336ba484` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `17580e282102` · [字段定义](../../DATASET.md)*

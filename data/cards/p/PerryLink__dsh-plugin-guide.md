@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
 
-**DSH 插件质量三层指南：解释检查什么并路由判定**
+**DSH 插件质量三层指南：教 agent 问对检查问题并路由到检查器**
 
-DSH 插件生态的指南层包：以 ENTRY/FLOW/BOOST 三层问题清单解释插件质量检查什么、为什么重要，但不做判定、打分或认证，检查实际由 dsh-standards 执行，规则文本在 dsh-plugin-spec。安装后向宿主注册一个按需加载的 agent 技能（SKILL.md + docs/），不注册工具或命令，权限仅声明 filesystem:read，不调用模型。支持 npm/git/tarball 三种安装通道，0.3.x 旧线已标记 deprecated。
+作为 DSH 宿主的 agent 技能运行：安装后注册按需加载的 SKILL.md 与 docs 指南，内容为 ENTRY/FLOW/BOOST 三层问题地图、证据规则（static≠runtime、not-run≠pass）与检查路由；自身不做判定、不打分、不排名，检查执行交由 dsh-standards，规则文本在 dsh-plugin-spec。无构建步骤、无配置键、仅声明 filesystem:read 权限，不调用模型。要求宿主 DSH >=0.2.2-0 与 Node >=24.9.0。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ DSH 插件生态的指南层包：以 ENTRY/FLOW/BOOST 三层问题清单解释�
 
 ## 能力要点
 
-- ENTRY/FLOW/BOOST 三层地图：识别安装启动、装配用升级卸载、Cordis 实践
-- 检查路由：判定归 dsh-standards，本包不产生 pass/fail
-- 按需加载的 agent 技能，不占常驻上下文，不调用模型
-- 注册为 Cordis effect，卸载即撤销；权限仅 filesystem:read
+- ENTRY/FLOW/BOOST 三层问题地图与证据规则
+- 按需加载的 agent 技能，注册即 effect、卸载即撤销
+- 检查路由到 dsh-standards，本包不做判定
+- 纯文本技能，不调用模型、不发网络请求
 
 ## 适用场景
 
-- 开发 DSH 插件前按三层清单自查该检查什么
-- 让 agent 解读插件质量三层问题并路由到检查工具
-- 为插件质量结论确定证据规则（static≠runtime、not-run≠pass）
+- 发布 DSH 插件前按三层清单自查
+- 让 agent 解释插件检查项与证据要求
+- 为团队规范插件 ENTRY/FLOW 检查流程
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`代码审查` `教程课程` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aa6efcdcd06b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0c76cb86733c` · [字段定义](../../DATASET.md)*

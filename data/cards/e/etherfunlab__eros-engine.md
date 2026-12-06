@@ -2,9 +2,9 @@
 
 ⭐ 78 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
 
-**Rust 编写的 AI 伴侣有状态核心引擎：记忆与关系建模**
+**给开发者的 AI 陪伴引擎：持久记忆与关系状态管理**
 
-面向构建 AI 伴侣产品的开发者，提供对话、记忆与关系状态的核心引擎：两层记忆、六维亲密度衰减模型、Persona 决策引擎、结构化用户画像、SSE 流式聊天与语音打断通道、群聊与世界模拟。以三个 crates.io 库加 Docker 发布的 HTTP 服务形式提供，需 Postgres 16+（pgvector）、OpenRouter API key 与认证源；官方 Web 客户端闭源，UI 需自备。许可证为 AGPL-3.0，提供商业授权联系方式。
+用 Rust 编写的 AI 陪伴引擎，以四个 crate 分离领域逻辑、模型访问、持久化与 HTTP 服务：两层记忆（用户事实+关系故事）、六维亲密度随交互变化并衰减、生成前的 Persona 决策引擎、结构化用户画像，以及含 SSE 流式、图像理解、语音打断（barge-in）、群聊、约会、模拟世界的完整对话路径。以库形式嵌入 Rust 服务，或以 Docker 运行 API 服务器；依赖 Postgres 16+ 与 pgvector，官方 Web 客户端闭源，需自带 UI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两层记忆与纪念日回访的关系故事存储
-- 六维亲密度随时间衰减并影响回复决策
-- SSE 流式聊天、语音打断通道与群聊（1 用户+3 persona）
-- OpenRouter 默认，可配置 OpenAI 兼容 providers 与 BYOK/BYOC
+- 两层记忆：用户事实账本与关系故事（arc/episodes/journal）
+- 六维亲密度模型：分级写入、时间衰减，可影响是否回复
+- SSE 流式聊天、语音 turn 通道与打断（barge-in）处理
+- 可嵌入库（crates.io）或 Docker 部署 API 服务器
 
 ## 适用场景
 
-- 为伴侣/角色聊天类产品提供持久记忆与关系状态后端
-- 构建日记、教练、导师类长期陪伴应用
-- 嵌入自有 Rust 服务复用亲密度与画像流水线
+- 为陪伴/角色聊天类产品提供有状态的对话与记忆后端
+- 构建需要关系状态随时间演变的日记、教练、导师类应用
+- 自托管 AI 陪伴服务并通过 BYOK 让用户自带模型密钥
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: **An open-source Rust engine for AI companions that feel real: persistent memory, an evolving relationship model, an
 > L31: This is not a generic agent framework. It is the stateful core for products where one persona gets to know the same
 > L42: Four crates keep domain logic, model access, persistence, and the HTTP service separate. Run `eros-engine-server` a
-> L96: You need Rust, Postgres 16+ with `pgvector`, an OpenRouter API key, and one auth source. Voyage powers the default 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `38813b7fae44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f8ef802e04cd` · [字段定义](../../DATASET.md)*

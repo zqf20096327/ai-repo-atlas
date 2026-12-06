@@ -2,9 +2,9 @@
 
 ⭐ 91 · Swift · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/magicnight/Mac-MLX) · [官网](https://macmlx.app/) · 个人维护
 
-**Apple Silicon 原生 macOS 本地 LLM 推理应用与 CLI**
+**给 Mac 用户的本地 LLM 运行工具：原生 SwiftUI 应用+CLI+常驻 API**
 
-基于 Apple MLX 的本地 LLM 推理应用，提供 SwiftUI 桌面端、CLI/TUI 与常驻的 OpenAI 兼容 API 服务器。引擎为 Swift 进程内实现，支持文本与 15 种 VLM 架构（模型至约 70B）、连续批处理、分层 KV 缓存、投机解码、LoRA 适配器与 MCP server。附带 MLX 语音转写/合成、结构化输出、rerank/embeddings 端点及硬件活动面板。要求 macOS 14+ 与 Apple Silicon，DMG 安装，无 Python 依赖。
+基于 Apple MLX 的本地 LLM 推理应用，提供 SwiftUI 桌面端、macmlx CLI 和常驻 OpenAI 兼容 API 三种使用方式。功能覆盖模型下载（断点续传、HuggingFace 镜像）、对话聊天、语音转写/合成、结构化输出、工具调用、连续批处理与 KV 缓存。要求 macOS 14.0+ 与 Apple Silicon 芯片，无需 Python；DMG 未公证，首次启动需手动清除 Gatekeeper 隔离。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- Swift 进程内 MLX 引擎，支持文本与 15 种 VLM 架构（至约 70B）
-- 常驻 OpenAI 兼容 API，另提供 Responses API、Ollama NDJSON 与 Anthropic Messages 兼容层
-- 连续批处理、分层 KV 缓存（RAM+SSD）与投机解码
-- MLX 语音转写/合成（/v1/audio 端点）与 MLX OCR 识别
+- OpenAI/Anthropic/Ollama 三种 API 形状的常驻本地服务器
+- 纯 Swift 进程内 MLX 引擎，支持文本+15 种 VLM 架构与 LoRA
+- 接入 Codex 与 Claude Code（Responses/Anthropic Messages 端点）
+- 语音转写与合成在进程内通过 mlx-audio-swift 完成
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行和对话大模型
-- 给 Cursor、Codex、Claude Code 等客户端接入本地 API 端点
-- 用 CLI 下载模型、跑单条提示并启动本地推理服务
-- 本地进行语音转写与 embeddings/rerank 任务
+- 在 Apple Silicon 上无需云端跑本地模型对话与 OCR
+- 把 Cursor/Cline/Zed 等客户端指向本地 /v1 端点
+- 让 Codex 或 Claude Code 调用本地模型完成工具调用
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `语音识别` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: macMLX runs local LLMs on Apple Silicon with a first-class native macOS
-> L9: newcomers, a proper CLI for developers, and an always-on OpenAI-compatible
-> L59: - **Engine & models** — in-process MLX Swift engine (text + 15 VLM architectures with dedicated OCR-model recogniti
+> L63: - **API** — always-on OpenAI-compatible server plus the OpenAI Responses API (`/v1/responses`, stateless — Codex ru
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a7664550f727` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f7552754c2fe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 219 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
 
-**本地运行的桌面编码 agent 客户端：全程可视、自带模型**
+**本地运行的编码 agent 桌面应用，全程展示工具调用与改动**
 
-在本地机器上运行编码 agent 的桌面应用：指定文件夹与任务后，agent 规划、读改文件、运行测试，并以 transcript 形式展示每次工具调用、diff、shell 输出与 token 成本。提供 Plan/Code 两种模式（只读计划可评论审批）、subagent 委派、MCP 服务器与插件扩展、Git 工作树与语言服务器诊断，另有 iPhone/Android 应用配对查看同一会话与 CLI 后端（agentd server/run）。Rust 后端单二进制，19 个内置模型提供商，支持本地 OpenAI 兼容服务器；服务器无内置 TLS，公网暴露需自建反向代理。
+OpenAgentd 是在自己机器上运行编码 agent 的桌面应用：给定文件夹与任务，agent 会规划、读写文件、运行测试，用户可查看每次工具调用的参数与耗时、每个 diff 和成本。提供 Plan/Code 两种模式、MCP 服务器接入、子 agent 分工、手机端远程查看与审批，后端为单一 Rust 二进制。模型通过 19 个内置 provider、已有订阅或任意 OpenAI 兼容本地服务器接入，会话与遥测保留在本机。CLI 模式支持管道输入、脚本与 CI 使用；服务器模式无内置 TLS，暴露到外网需自行加反向代理。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 工具调用、diff、成本全量流式展示，Reader 模式可折叠为仅答案
-- Plan 模式只读探索并生成可评论审批的计划
-- 19 个内置提供商，支持 Ollama 等本地 OpenAI 兼容服务器
-- 单 Rust 二进制约 46 MB，会话与设置保留在本地
+- 19 个内置模型 provider，支持 API key、订阅登录与 OpenAI 兼容本地服务器
+- Plan mode 只读探索并生成可评论、可批准的计划
+- 多 agent 协作：主 agent 把任务分派给子 agent 会话并汇总报告
+- CLI server 模式支持管道输入、JSON 输出、退出码与定时任务
 
 ## 适用场景
 
-- 让 agent 改代码并逐条审查 diff 后再提交
-- 通过手机远程批准计划或回答 agent 的提问
-- 在 CI 脚本中用 agentd run 跑代码审查并输出 JSON 结果
+- 让 agent 在本地仓库中改代码、跑测试，改动留在未提交状态供审查
+- 在手机上查看和审批家中电脑上运行的 agent 会话
+- 在 CI 或脚本中用 agentd run 做代码审查与摘要
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **OpenAgentd is a desktop app for running a coding agent on your own machine.** You give it a folder and a task. It
 > L26: - **Your models, your keys.** 19 built-in providers: Anthropic, OpenAI, Gemini, OpenRouter, Bedrock, DeepSeek and m
+> L29: - **Local-first, and small.** A single native Rust backend: a 46 MB binary that starts in about 50 ms. Sessions, se
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `06e02185573b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d606ff1ad395` · [字段定义](../../DATASET.md)*

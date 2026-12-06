@@ -1,10 +1,10 @@
 # airmang/python-hwpx-automation
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护 · 中文 README
 
-**让 AI agent 读写检查本地 HWPX 文档的 MCP 服务器**
+**让 AI agent 通过 MCP 读取、编辑、校验本地 HWPX 文档的服务器**
 
-在 python-hwpx 引擎之上的自动化包，提供格式转换、表单填充、邮件合并、预览与报告模板功能，并内置 MCP 服务器与 Claude Code/Codex 插件，供 AI agent 读取、编辑、检查和验证本地 HWPX 文档。无需 Hancom Office，支持 Windows/macOS/Linux。安全机制包括保存管线完整性校验、workspace 路径限制与 capability handshake，另为小型本地模型提供 minimal 工具档。
+基于 python-hwpx 引擎的应用包，提供 HWPX 文档转换、表单填充、邮件合并、预览与报告排版功能，并以 MCP 服务器和 Claude Code/Codex 插件形式供 agent 调用，附 hwpx CLI。无需安装 Hancom Office，可在 Windows/macOS/Linux 运行；保存路径经单一 SavePipeline 门禁做完整性/XML/OPC 检查，支持 workspace 路径白名单、自动 .bak 备份与 capability fail-closed。提供 minimal profile，为 27B 级小本地模型精简到 6 个工具。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- MCP 服务器暴露读取、检索替换、表单填充、文档生成等 HWPX 工具
-- copy first · smallest edit · re-read 的安全编辑流程与保存完整性门控
-- minimal profile 为小型本地模型精简为 6 个粗粒度工具
-- 支持 Markdown 生成 HWPX、HTML/PNG 预览与格式规则检查
+- MCP 服务器提供 HWPX 读取、检索替换、表单填充、文档生成、预览修复等工具
+- minimal profile 为小本地模型精简至 6 个工具，长文本分片 stage_text 提交
+- 保存前经 SavePipeline 门禁校验，自动备份 .bak，workspace 路径白名单限制
+- 支持 markdown→报告生成、邮件合并、表格数值计算与公文规范检查
 
 ## 适用场景
 
-- 在 Claude Desktop 或 VS Code 里让 AI 自动编辑韩文公文与报告
-- 按名字标签批量填充表单与邮件合并
-- 校验 HWPX 文档格式规则并导出 Markdown/PDF
+- 让 Claude Code 等 agent 直接编辑本地 HWPX 公文并保留格式
+- 批量进行表单填充与邮件合并生成报告
+- 将 Markdown 原稿转换为 HWPX 报告文档
+- 配置 Ollama/Open WebUI 的本地小模型调用精简工具集
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L19: MCP 서버와 Claude Code·Codex 플러그인도 여기 있습니다. 한컴오피스 없이 Windows·macOS·Linux에서 돌아갑니다.
-> L83: ## MCP 서버
 > L28: |🔌|`python-hwpx-automation`|변환·양식 채움·메일 머지·미리보기·보고서 서식, `hwpx` CLI, MCP 서버, Claude Code·Codex 플러그인 (이 저장소)|
+> L96: ## MCP 서버
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ea1ea63bcaed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `25a3be5d4ed4` · [字段定义](../../DATASET.md)*

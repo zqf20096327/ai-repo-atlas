@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/runapi-ai/mcp) · [官网](https://runapi.ai) · 组织维护
 
-**让 MCP 编码助手接入 RunAPI 媒体模型目录与任务创建的服务器**
+**把 160+ 生成式模型接入 MCP 编码工具的 RunAPI 服务器**
 
-RunAPI MCP Server 将 MCP 兼容编码工具连接到 RunAPI 平台，提供 8 个工具：浏览 160+ 模型目录（图像/视频/音频/utility 四类模态）、查询运行时价格、搜索提示示例、浏览器登录、创建媒体任务（要求调用方生成幂等键）、查询任务状态与账户余额。发现类工具免 API key，使用构建期内嵌目录；认证类操作需 RunAPI 登录或环境变量密钥。本体为纯客户端，不运行本地生成后端，另提供 https://mcp.runapi.ai/mcp 托管端点。
+RunAPI MCP Server 让 MCP 兼容的编码助手浏览 RunAPI 模型目录、查询运行时定价、搜索提示模板、创建媒体任务、轮询任务状态并检查账户余额；目录工具使用构建期内嵌目录，无需 API key 即可使用，任务创建与余额查询需登录或设置 RUNAPI_API_KEY。提供本地 stdio 与托管 MCP 两种接入方式，纯客户端，不在本地运行生成后端。支持 Claude Code 一键注册命令及 Cursor/VS Code/Windsurf/Roo Code 的配置生成回退命令。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ RunAPI MCP Server 将 MCP 兼容编码工具连接到 RunAPI 平台，提供 8 �
 
 ## 能力要点
 
-- 8 个 MCP 工具覆盖模型发现、价格查询、提示搜索、任务创建与余额检查
-- 160+ 可执行模型覆盖图像、视频、音频与 utility 四种模态
-- create_task 强制幂等键（1-512 字符），支持等待（SSE，最长 300 秒）与立即返回两种模式
-- 托管 MCP 端点无需 Node.js 安装，支持 OAuth 或 bearer 密钥
+- 8 个业务工具：模型目录、定价、提示搜索、任务创建/状态、余额
+- 托管 MCP 端点 https://mcp.runapi.ai/mcp，无需本地 Node.js
+- create_task 要求调用方生成幂等键，含等待与异步两种模式
+- 目录与提示搜索在登录前可用（匿名限额 20 次/天）
 
 ## 适用场景
 
-- 在编码助手内用自然语言查找可用的媒体生成模型及当前价格
-- 通过对话式助手生成产品图、视频或音乐任务并跟踪完成状态
-- 团队在仓库中共享同一份 .mcp.json MCP 服务器配置
-- 无头/CI 环境用环境变量密钥调用任务与余额工具
+- 在编码助手中用自然语言查找可用的图像/视频/音频模型与当前价格
+- 让助手代为提交并跟踪媒体生成任务
+- 搜索带示例图与可直接调用请求体的提示模板
+- 团队通过 .mcp.json 共享同一 MCP 服务器配置
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ RunAPI MCP Server 将 MCP 兼容编码工具连接到 RunAPI 平台，提供 8 �
 
 > L20: RunAPI MCP Server connects MCP-compatible coding tools to RunAPI.
 > L26: This package is a pure client.
-> L97: The catalog, pricing, and prompt search tools are designed for funnel-top discovery inside coding tools.
+> L43: For Local MCP over stdio, install RunAPI with Claude Code's MCP command:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bdeecd9015c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `60c249b420fd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 168 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
 
-**为 Claude Code 等多 AI 编码工具提供任务编排与文件锁的 MCP 服务器**
+**面向多 AI 编码工具共享仓库的 MCP 编排服务器**
 
-单个 Rust 二进制的 MCP 服务器，面向在同一仓库上使用多个 AI 编码工具的开发者：提供文件锁定、知识沉淀、任务规划、漂移检测与跨工具编排，状态存储在项目的 .forge/ 目录。通过 12 个 MCP 工具向任何接入的 AI 客户端暴露编排状态；Claude Code 走 MCP stdio，Codex CLI 与 Antigravity CLI 作为文件系统约定的任务运行器。提供 TUI 面板与 forge run 无头模式用于 CI。漂移检测需 openai brain；锁无超时且自主运行模式不检查重叠。当前为 alpha 阶段，接口可能变更。
+单个 Rust 二进制的 MCP 编排服务器，为在同一仓库上运行多个 AI 编码工具（Claude Code 为主、Codex CLI 与 Antigravity CLI 作为任务执行器）提供共享状态层：文件锁、任务板、知识库、事件日志存于 .forge/ 目录，12 个 MCP 工具向任何接入的 AI 客户端暴露编排状态。支持 forge plan 规格生成任务图、TUI 仪表盘与面向 CI 的无头运行；漂移检测需 openai brain，默认规则版不评分。处于 Alpha 阶段，接口可能变更。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 任务声明所触及文件的锁定机制，MCP claim 时检查冲突
-- 知识沉淀：决策/模式/经验自动分类并可跨会话搜索
-- forge plan --generate 从规格生成依赖感知的任务图
-- 12 工具 MCP 服务器 + TUI 面板 + CI 无头模式
+- 12 个 MCP 工具经 stdio 向任意接入的 AI 客户端暴露任务/锁/知识状态
+- 文件锁：任务声明所触文件，持有锁时其他任务认领被拒
+- 知识飞轮：决策与经验自动分类存入 .forge/knowledge/ 可跨会话检索
+- forge run 无头自主执行与 TUI 仪表盘；可作 Rust 库 forge_orchestrator 使用
 
 ## 适用场景
 
-- 多个 AI 编码工具（Claude Code、Codex CLI）共同修改同一仓库时避免相互覆盖
-- 在 CI 中以无头模式执行编排任务
-- 在多个工具和会话之间沉淀与检索项目决策与经验
+- 多个 AI 编码工具共用一个代码库时避免相互覆盖
+- 通过共享任务板与文件锁协调任务分工
+- 用 CI 无头模式自主执行任务流水线
+- 沉淀并跨会话检索项目决策与经验
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `0fbec11d9bf4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `91a717a982f7` · [字段定义](../../DATASET.md)*

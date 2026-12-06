@@ -2,9 +2,9 @@
 
 ⭐ 18,625 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/Megatron-LM) · [官网](https://docs.nvidia.com/megatron-core/developer-guide/latest/get-started/quickstart.html) · 组织维护
 
-**NVIDIA 的大规模 transformer 训练 GPU 优化库**
+**给研究/工程团队的大规模 transformer 训练库**
 
-NVIDIA 维护的大规模训练库，含两个组件：Megatron-LM 提供带预配置训练脚本的参考示例，面向研究团队、分布式训练学习与快速实验；Megatron Core 提供可组合的 GPU 优化构建块，含 TP/PP/DP/EP/CP 并行策略、FP16/BF16/FP8/FP4 混合精度与多种模型架构，面向构建自定义训练流程的框架开发者。另含 Megatron Bridge 提供 Hugging Face 与 Megatron 双向 checkpoint 转换。安装支持 PyPI 与源码编译，推荐 Python 3.12+ 与 PyTorch 2.6.0+。
+NVIDIA 维护的两个组件：Megatron-LM 是包含 Megatron Core 与预配置训练脚本的参考实现，面向研究团队、分布式训练学习与快速实验；Megatron Core 是可组合库，提供 transformer 构件、TP/PP/DP/EP/CP 五种并行策略、FP16/BF16/FP8/FP4 混合精度与多种模型架构，面向构建自定义训练管线的框架开发者。另提供 Megatron Bridge 做 Hugging Face 双向 checkpoint 转换，并发布基准测试与性能复现说明。要求 Python 3.12+ 与 PyTorch 2.6.0+，可经 PyPI 安装或源码构建（构建占内存大，可用 MAX_JOBS 限制并行编译）。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@ NVIDIA 维护的大规模训练库，含两个组件：Megatron-LM 提供带预�
 
 ## 能力要点
 
-- TP/PP/DP/EP/CP 五种并行策略与 FP16/BF16/FP8/FP4 混合精度支持
+- TP/PP/DP/EP/CP 五种并行策略与 FP16/BF16/FP8/FP4 混合精度
 - Megatron Bridge 提供 Hugging Face ↔ Megatron 双向 checkpoint 转换
-- 提供性能基准数据与复现说明（DGX-GB200/GB300 平台结果）
-- 支持从 PyPI 或源码安装
+- 发布含 DGX-GB300/GB200 配置的训练吞吐基准与复现说明
+- 支持 DeepSeek-V3/V4、Qwen3、Nemotron 等模型的训练
 
 ## 适用场景
 
-- 研究团队运行大规模分布式预训练实验
-- 学习分布式训练与并行策略
-- 框架开发者基于构建块搭建自定义训练流程
-- 将 Hugging Face 模型 checkpoint 转换为 Megatron 格式训练
+- 研究团队用预配置脚本做多 GPU 分布式预训练
+- 框架开发者基于 Core 构件搭建自定义训练管线
+- 在 Hugging Face 与 Megatron checkpoint 格式间转换
+- 复现论文级别的 MoE 训练吞吐基准
 
 ## 场景标签
 
@@ -44,7 +44,7 @@ NVIDIA 维护的大规模训练库，含两个组件：Megatron-LM 提供带预�
 
 ## 证据(README 行号)
 
-> L3:  GPU-optimized library for training transformer models at scale
+> L13: **Megatron-LM** is a reference example that includes Megatron Core plus pre-configured training scripts, ideal for 
 > L15: **Megatron Core** is a composable library with GPU-optimized building blocks for custom training frameworks. It pro
 
 ## 星数曲线
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `2e28958ad948` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0de3a12881f3` · [字段定义](../../DATASET.md)*

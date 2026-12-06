@@ -2,15 +2,15 @@
 
 ⭐ 65 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
 
-**给用编码代理开发团队的规格验证 CLI：证明代码符合规格**
+**规格驱动开发 CLI：证明代码符合规格并追踪失效证据**
 
-一个确定性 Go CLI，将功能从意图推进到认证发布：规格以 EARS 验收标准书写并带稳定 ID，设计须覆盖全部标准，每个叶子任务附可执行验证证明，完成任务记录绑定规格链与代码的证据。文档或代码变更后以 staleness 指纹暴露失效证明，`walden release check` 作为 CI 发布门。多数用法是通过编码代理（Claude Code 等）安装 AI 技能来起草与驱动 CLI，人工审批环节保留给用户；也可不经代理直接使用 CLI 命令。
+开源 Go CLI，将功能从意图推进到认证发布：规格以 EARS 验收标准书写并附稳定 ID，每个叶子任务携带可执行验证证明，完成任务记录绑定规格链与代码的持久证据；文档或代码变更后以陈旧性标记暴露失效证明，`walden release check` 作为 CI 发布门。四阶段（需求→设计→任务→执行）各有审批门，人工审批不可代行。主要经编码 agent 驱动：AI skill 负责澄清、起草、规划，CLI 强制确定性部分。纯 Go 标准库，零外部依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 四阶段门控流程：Requirements→Design→Tasks→Execute，各阶段有审批门
-- trace 表格逐条显示规格语句的证明覆盖与 verified/failed 状态
-- freshness 指纹：规格或代码变更后暴露不再成立的证明
-- AI skill 与 CLI 双产物安装，分别由 Skills CLI 与 GitHub releases 管理
+- EARS 验收标准与 100% 覆盖的可追溯性矩阵（walden trace）
+- 持久执行证据绑定规格与代码身份，变更后暴露陈旧证明
+- AI skill（Skills CLI 安装）与 CLI 分工：起草与强制相分离
+- 纯 Go 标准库，零外部依赖，安装脚本校验 SHA-256
 
 ## 适用场景
 
-- 规格驱动的功能开发中保持规格与代码的可追溯一致
-- CI 中作为发布门拦截证明失效的特性
-- 在既有仓库中评估并采纳已完成的规格证明
-- 让编码代理按规格流程起草需求与任务并驱动 CLI 执行
+- 让编码 agent 按规格驱动流程完成功能并留发布证据
+- CI 中用 release check 拦截证明失效的发布
+- 既有仓库接入：adopt 评估已有规格并重放已完成证明
+- 长期仓库用 consolidate 保持规格组合的一致性
 
 ## 场景标签
 
- · 领域:开发者工具/规格驱动开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: Walden proves that your code meets its spec, and shows what is no longer proven when either one changes. It is an op
 > L31: Most teams run Walden through a coding agent. The AI skill handles the non-deterministic half — asking clarifying q
-> L173: Prefer to drive the CLI directly? The Quickstart walks one real feature from `walden repo init` to a releasable ve
+> L8: Walden proves that your code meets its spec, and shows what is no longer proven when either one changes. It is an op
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9cffbe19451b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8e83261a80da` · [字段定义](../../DATASET.md)*

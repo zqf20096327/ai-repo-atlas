@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/griffinwork40/agent-afk) · [官网](https://agentafk.com) · 个人维护
 
-**可托管运行的编程 agent CLI：交接任务后自行完成并回报**
+**可无人值守运行并回传完成回执的编码 agent CLI**
 
-基于 Node 的本地 CLI，把编程 agent 以"循环即代码"的形式交付：用户提交任务后由 daemon 无头运行，agent 自行构建、验证并在终止时通过 Telegram 通知，输出包含工具调用、门控决策、子 agent 生命周期与成本的 append-only 追溯记录。提供 one-shot、REPL、daemon、Telegram 四种界面共享同一会话管理与记忆存储（热记忆 markdown + SQLite FTS5 事实档案）。模型可配置为 Anthropic、OpenAI 或 OpenAI 兼容的本地后端。Node 22/24/26 特定版本范围，pnpm 需手动批准 build 脚本。
+基于 Node 的开源命令行 agent 框架：启动任务后由 daemon 无头运行，自动构建功能并验证自身产出，可通过 Telegram 通知用户，运行记录以只读回执形式展示工具调用、决策与成本。提供 REPL、one-shot、daemon、Telegram 四种表面共享同一会话与记忆存储，内置跨会话记忆（Markdown 热记忆 + SQLite/FTS5 事实归档）、子 agent 编排与并行多 agent 工作流。状态存于 ~/.afk/，本地无遥测；支持 Claude Code/Codex 凭据与插件迁移。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四种界面（one-shot/REPL/daemon/Telegram）共享同一会话管理器与跨会话记忆
-- afk trace 输出可读的运行回执，afk whatif 预测行为变更影响
-- 模型槽位可重绑，local 槽指向 Ollama/LM Studio 等 OpenAI 兼容后端
-- 本地优先：无遥测，状态全部存于 ~/.afk/
+- daemon 无头运行 + Telegram 通知，任务完成后回执每步操作与决策
+- 跨会话记忆：热记忆（≤1,500 token 注入）与 FTS5 全文可检索事实归档
+- 内置编排器（/mint、/diagnose、/research 等）与并行多 agent 竞争工作流（afk farm）
+- 支持任意模型提供商及本地模型（Ollama/LM Studio/OpenAI 兼容端点）
 
 ## 适用场景
 
-- 长任务交给 daemon 无头运行，手机接收完成通知
-- 审计 agent 运行记录中的每次工具调用与门控决策
-- 将 Claude Code 或 Codex 的插件、技能、MCP 配置迁移到可编辑的 harness
+- 下班前把功能开发任务交给 daemon，完成后手机收到通知并审阅回执
+- 通过 Telegram 在手机上与 agent 会话执行任务
+- 用并行多 agent 在不同方案中跑测试打分并选出胜出实现
+- 在团队项目中沉淀偏好、约定与决策记忆供后续会话复用
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L51: - **Chat from your terminal** — `afk chat "..."` for one-shot, `afk` for a REPL with full tool access (Bash, file o
-> L82: The model isn't the product -- the loop is. Agent AFK hands you the loop as code: prompts, gates, routing, skills, 
-> L160: |`local`|*(empty — you configure)*|Point at Ollama, LM Studio, or any OpenAI-compatible shim via `AFK_MODEL_LOCAL`
+> L47: - **Chat from your terminal** — `afk chat "..."` for one-shot, `afk` for an interactive REPL with full tool access 
+> L51: - **Built-in orchestrators** — `/mint`, `/diagnose`, `/spec`, `/research`, `/ship`, `/review` dispatch subagent wav
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `786d10b4c157` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6f53771058fb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/gkunapuli/ensemble-methods-notebooks) · [官网](https://www.manning.com/books/ensemble-methods-for-machine-learning) · 个人维护
 
-**《Ensemble Methods》教材配套 Jupyter 笔记本与交互演示集**
+**机器学习集成方法教材的配套 Jupyter 笔记本与浏览器演示集**
 
-为 Manning 2023 年出版的《Ensemble Methods for Machine Learning》提供配套代码、数据、Jupyter 笔记本和浏览器交互演示，覆盖 9 章：bagging/随机森林、异构并行集成、AdaBoost 与梯度提升、LightGBM/XGBoost/CatBoost 实践、回归与类别特征处理，以及模型可解释性。各章含乳腺癌诊断、情感分析、手写数字识别、需求预测等案例。环境用 Python 3.12 与 requirements.txt 固定版本搭建，部分演示无需安装即可在浏览器试用。多数 Demo 标注 Coming soon。
+Manning 出版的《Ensemble Methods for Machine Learning》配套资源仓库，按书 9 个章节组织 Jupyter 笔记本，覆盖 Bagging/随机森林、AdaBoost、梯度提升、Newton Boosting、回归与分类特征等主题，并附乳腺癌诊断、情感分析、手写数字、需求预测等案例。多数章节提供可在浏览器中直接运行的交互演示，无需本地安装；本地运行需 Python 3.12 并按 requirements.txt 固定依赖版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 9 章集成方法主题的配套 Jupyter 笔记本
-- 浏览器交互 Demo 无需安装即可试用
-- 案例研究涵盖医疗诊断、情感分析、数字识别、需求预测
-- Python 3.12 + requirements.txt 固定依赖，MIT 许可
+- 9 章配套笔记本覆盖 Bagging、Boosting、梯度提升等集成方法
+- 多数章节附浏览器交互演示，无需安装即可运行
+- 含乳腺癌诊断、情感分析、手写数字识别等案例研究
+- 依赖版本固定于 requirements.txt，经 Python 3.12 测试
 
 ## 适用场景
 
-- 按书学习集成方法时运行配套代码
-- 在浏览器中交互体验模型拟合与集成概念
-- 参考 sklearn 集成方法的实践案例
+- 学习集成学习算法的原理与代码实现
+- 课前/自学时在浏览器中交互试玩算法演示
+- 复现书中乳腺癌诊断、需求预测等案例
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L7: Companion code, data, Jupyter notebooks and interactive demos for Ensemble Methods for Machine Learning (Manning Pub
-> L9: **Jump to:** Ch 1 · Ch 2 · Ch 3 · Ch 4 · Ch 5 · Ch 6 · Ch 7 · Ch 8 · Ch 9 · Setup · Changelog
 > L88: The notebooks are tested with Python 3.12 and the package versions pinned in requirements.txt. To set up an environ
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d33e9ddf3c43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2bbd5a8d9568` · [字段定义](../../DATASET.md)*

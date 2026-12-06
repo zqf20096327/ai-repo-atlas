@@ -2,9 +2,9 @@
 
 ⭐ 59 · JavaScript · GPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jargonsdev/jargons.dev) · [官网](https://jargons.dev) · 组织维护
 
-**面向开发者的术语词典与教育平台，内置 AI 助手**
+**面向开发者的开源扫盲与教育平台，含 AI 术语助手**
 
-jargons.dev 是开源的开发者素养与教育平台，通过社区创建的学习资源帮助用户理解软件开发、工程与技术概念，首期内容形态为术语词典。技术栈为 Astro + React + Tailwind + Vercel AI SDK + LangChain，内容存储基于 GitHub（需配置 GitHub App）。内置 ✨jAI 助手，通过种子脚本将词典内容写入向量存储，提供语义搜索与 AI 问答。本地运行需 Node.js 19+，通过 git clone 与 npm 脚本启动。
+开源的开发者扫盲与教育平台，通过社区创建的学习资源帮助人们理解软件开发、工程与技术；词典是其首个内容集合。技术栈为 Astro、React、Tailwind CSS、Vercel AI SDK 与 LangChain；运行依赖 Node.js 19+，并通过 GitHub App 配置内容仓库。平台内置 ✨jAI 助手，需先执行种子脚本将词典内容写入向量存储，以支持智能问答与语义搜索。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ jargons.dev 是开源的开发者素养与教育平台，通过社区创建的�
 
 ## 能力要点
 
-- 社区创建的学习资源平台，首期内容为术语词典
-- ✨jAI 助手基于向量存储提供语义搜索与问答
-- 技术栈：Astro + React + Vercel AI SDK + LangChain
-- dev/setup 脚本自动创建 GitHub App 并生成 .env 配置
+- 词典为核心的社区创作学习资源集合
+- ✨jAI 助手基于向量存储提供智能问答与语义搜索
+- 使用 Vercel AI SDK 与 LangChain 构建 AI 功能
+- 提供本地运行完整流程与测试脚本
 
 ## 适用场景
 
-- 查询和理解为软件工程术语的含义
-- 部署一个社区协作的术语词典站点
-- 基于词典内容构建 AI 问答助手
+- 查询和理解软件工程术语的含义
+- 部署社区驱动的开发者学习/词典网站
+- 在本地搭建并参与贡献平台内容
 
 ## 场景标签
 
-`文档问答` `教程课程` · 领域:知识与检索
+`RAG` `语义搜索` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: <tt>jargons.dev</tt> is an open source developer literacy and education platform. It helps people understand softwar
 > L73: <tt>jargons.dev</tt> includes **✨jAI** (jargons.dev AI) - an intelligent assistant that helps users explore and und
+> L79: ```sh
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e08031f51e85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8dd12c0ccff6` · [字段定义](../../DATASET.md)*

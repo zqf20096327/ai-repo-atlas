@@ -2,15 +2,15 @@
 
 ⭐ 167 · C++ · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
-**带内置 Agent/MCP 与本地模型支持的面向对象编程语言及 JIT 运行时**
+**为 AI/agent 开发者提供内置 MCP 与模型库的编程语言运行时**
 
-一种面向对象与函数式编程语言，配备 JIT 编译的 VM，支持 AMD64 与 ARM64。v2026.11.4 引入 Agent 工具集：函数通过 `@tool` 等注解声明即成为 MCP 工具，`obr --mcp` 启动服务器，`API.Agent` 提供多后端工具调用循环，含预算、取消与审批机制；另内置 Ollama 本地模型接入、ONNX GPU 推理、梯度提升与时间序列库。通过 .deb/.pkg/.tgz 安装包分发，提供在线 Playground 与 LSP/DAP 开发工具。
+Objeck 是一门面向对象与函数式编程语言，带 AMD64/ARM64 JIT 编译的 VM。README 定位为 agent 语言与运行时：函数可用 @tool 注解声明为工具并作为 MCP 服务器运行，内置 agent 循环（预算、取消、审批、AgentScope）、ML/NLP/CV 标准库与本地及托管模型接入。面向需要用单一语言构建 agent 工具与服务程序的开发者。安装方式为 deb/pkg/tgz 安装包，另有在线 Playground。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 函数经 @tool 注解声明即可作为 MCP 工具，含类型化客户端与 AgentScope 预算限制
-- OllamaBackend 支持本地模型运行 Agent 循环，无需 API key
-- 内置 ONNX GPU 推理、梯度提升、时间序列预测与计算机视觉库
+- @tool/@resource/@prompt 注解声明 MCP 工具，obr --mcp 直接提供服务
+- API.Agent 提供多后端 agent 循环，含预算、取消与审批
+- 内置 ML、NLP、CV、LLM 库与 Ollama 本地模型接入
 - REPL、VSCode/Sublime/Kate 的 LSP 插件与 DAP 调试器
 
 ## 适用场景
 
-- 把现有 Objeck 函数暴露为 MCP 工具供 Claude 等 agent 调用
-- 在本地 Ollama 模型上运行带预算与取消机制的 agent 程序
-- 开发 AI/ML 原型、计算机视觉与 Web 服务程序
+- 用函数注解把程序发布为 MCP 工具供 agent 客户端调用
+- 接入 Ollama 本地模型构建 agent 程序
+- AI/ML 原型开发与计算机视觉应用
 
 ## 场景标签
 
- · 领域:编程语言/开发工具
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: An agentic language and runtime
 > L43: - 🤖 **Agents built in**: `@tool`/`@resource`/`@prompt` declarations, `obr --mcp` servers, typed MCP clients, budget
-> L242:  * **A toolkit for AI agents** &mdash; `API.Agent` is a provider-neutral tool-use loop for Claude, OpenAI, Gemini 
+> L249:  * **A toolkit for AI agents** &mdash; `API.Agent` is a provider-neutral tool-use loop for Claude, OpenAI, Gemini 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b10b5b8a416d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0eb4fc82a001` · [字段定义](../../DATASET.md)*

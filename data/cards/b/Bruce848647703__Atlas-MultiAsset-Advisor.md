@@ -2,9 +2,9 @@
 
 ⭐ 188 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
 
-**DeepSeek 驱动的多资产个人投资顾问 agent：风险画像与配置方案**
+**面向个人投资者的多资产投研与配置 LLM Agent**
 
-面向个人投资者的多资产投资顾问 agent，覆盖股票/基金/债券/黄金/加密货币/期货。核心量化部分完全确定性（无需 LLM 也可运行），LLM 作为对话接口通过 27 个工具驱动：问卷加对话推断完成 C1–C5 适当性分级，按分层次约束做配置，融合宏观/地缘/因子情报，支持因子自进化、家族办公室全球布局、蒙特卡洛模拟与风险归因。含工具调用的参数校验、预算限制与提示注入防护。输出不构成持牌投资建议。
+Atlas 以 DeepSeek tool-calling 驱动一个多资产（股票/基金/债券/黄金/加密/期货）投研与配置顾问：先通过问卷与对话推断 C1–C5 适当性等级，再在分层客群约束（大众/富裕/高净值）下生成核心-卫星配置，提供回测、蒙特卡洛、滑行路径、风险归因、每日情报与图表，前端为 Streamlit 仪表盘并附带 FastAPI。量化核心为确定性实现，可在无 LLM 时独立运行；LLM 通过 27 个工具调用驱动核心，并设有参数校验、调用预算与提示注入防护。README 明确声明输出不构成投资建议。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 27 个 LLM 工具驱动的确定性量化核心（无 LLM 也可出计划）
-- 问卷 + 对话推断的 C1–C5 适当性双门槛约束
-- 可选接入 Kairos 量化套件与 factor-forge 因子管线
-- 工具流量双向不可信处理：JSON schema 校验、预算上限、提示注入清洗
+- 问卷+对话推断 C1–C5 适当性等级，双层约束校验
+- 27 个工具的 DeepSeek tool-calling 循环，量化核心可脱离 LLM 确定性运行
+- 蒙特卡洛财富路径、目标概率、滑行路径与风险归因
+- 工具参数 JSON schema 校验、24 次调用预算与提示注入清洗
 
 ## 适用场景
 
-- 按资金规模与风险等级生成多资产配置计划
+- 生成核心 ETF+卫星个股的多资产配置方案并回测
+- 用蒙特卡洛估算理财目标达成概率与所需投入
+- 聚合宏观/地缘/因子情报生成每日投研简报
 - 对持仓做 X-Ray 分析与再平衡交易建议
-- 将券商研报因子转为可执行代码并做 IC 验证
-- 蒙特卡洛模拟目标达成概率与压力测试
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: > A DeepSeek tool-calling agent for personal investing across **equities/funds,
+> L39:   (Q&A)      ◄────────► │  DeepSeek harness (tool-calling loop)    │
 > L43: Key principle: **the quant core is fully deterministic** (plans work with no LLM —
-> L45: interface**, driving the core through **27 tools**:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `84b3ee4211a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d03a1c604f40` · [字段定义](../../DATASET.md)*
