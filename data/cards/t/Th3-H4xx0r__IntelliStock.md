@@ -1,6 +1,6 @@
 # Th3-H4xx0r/IntelliStock
 
-⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Th3-H4xx0r/IntelliStock) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Th3-H4xx0r/IntelliStock) · 个人维护
 
 **自托管算法交易平台：个人在自己的机器上构建并运行交易策略**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Th3-H4xx0r/IntelliStock 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-02 11 → 2026-12-05 12（+1）
+2026-11-06 11 → 2026-12-06 12（+1）
 
 
 ---

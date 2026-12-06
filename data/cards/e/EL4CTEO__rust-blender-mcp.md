@@ -1,6 +1,6 @@
 # EL4CTEO/rust-blender-mcp
 
-⭐ 84 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
+⭐ 112 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) · 个人维护
 
 **给 LLM 客户端接入 Blender 的 Rust MCP 服务器**
 
@@ -39,6 +39,18 @@
 
 > L11: - **26 typed tools** for modelling, materials, UVs, baking, animation, rendering and export, so the model rarely ha
 > L30: claude mcp add --scope user blender -- rust-blender-mcp
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EL4CTEO/rust-blender-mcp 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 82 --> 114
+    line [84, 112]
+```
+
+2026-12-05 84 → 2026-12-06 112（+28）
 
 
 ---

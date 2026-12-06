@@ -1,6 +1,6 @@
 # wildminder/ComfyUI-DyPE
 
-⭐ 635 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/wildminder/ComfyUI-DyPE) · 个人维护
+⭐ 634 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/wildminder/ComfyUI-DyPE) · 个人维护
 
 **ComfyUI 节点包：DiT 模型免训练生成 4K+ 图像**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wildminder/ComfyUI-DyPE 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-05"]
+    title "wildminder/ComfyUI-DyPE 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-06"]
     y-axis "stars" 631 --> 636
-    line [633, 634, 632, 634, 635, 634, 635, 635]
+    line [634, 632, 634, 635, 634, 635, 634]
 ```
 
-2026-11-02 633 → 2026-12-05 635（+2）
+2026-11-06 634 → 2026-12-06 634（+0）
 
 
 ---

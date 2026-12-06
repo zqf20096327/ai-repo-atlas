@@ -1,6 +1,6 @@
 # duckpage/malleus
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/duckpage/malleus) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/duckpage/malleus) · 组织维护
 
 **面向 AMD Strix APU 的本地 LLM 推理引擎，针对长 prompt**
 
@@ -40,6 +40,18 @@ DuckPage 开源的 LLM 推理引擎，用 Rust 主机与手写 HIP 内核实现�
 > L7: **Malleus** is DuckPage's open-source LLM inference engine. Today it targets AMD RDNA 3.5 APUs — **gfx1150**
 > L34: |API|OpenAI Chat Completions + Anthropic Messages, streaming, tool calls, `logprobs`, image input, one port|
 > L64: - **Host**: a single Rust binary (`malleus`); `unsafe` confined to the HIP bindings; no Python at runtime.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "duckpage/malleus 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

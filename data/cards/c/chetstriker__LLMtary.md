@@ -1,6 +1,6 @@
 # chetstriker/LLMtary
 
-⭐ 51 · Dart · MIT · 推送 2026-04-11 · [GitHub](https://github.com/chetstriker/LLMtary) · [官网](https://www.llmtary.com) · 个人维护
+⭐ 52 · Dart · MIT · 推送 2026-04-11 · [GitHub](https://github.com/chetstriker/LLMtary) · [官网](https://www.llmtary.com) · 个人维护
 
 **面向安全专业者的 LLM 驱动自动化渗透测试桌面平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chetstriker/LLMtary 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 44 --> 52
-    line [47, 45, 47, 48, 49, 50, 51, 51]
+    title "chetstriker/LLMtary 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 44 --> 53
+    line [45, 47, 48, 49, 50, 51, 52]
 ```
 
-2026-11-02 47 → 2026-12-05 51（+4）
+2026-11-06 45 → 2026-12-06 52（+7）
 
 
 ---

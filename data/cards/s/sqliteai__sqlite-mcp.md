@@ -1,6 +1,6 @@
 # sqliteai/sqlite-mcp
 
-⭐ 25 · C · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/sqliteai/sqlite-mcp) · [官网](https://sqlite.ai) · 组织维护
+⭐ 26 · C · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/sqliteai/sqlite-mcp) · [官网](https://sqlite.ai) · 组织维护
 
 **SQLite 扩展：在 SQL 中连接 MCP 服务器并调用其工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sqliteai/sqlite-mcp 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-15", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 22 --> 26
-    line [24, 23, 24, 25, 25]
+    title "sqliteai/sqlite-mcp 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-15", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-02 24 → 2026-12-05 25（+1）
+2026-11-06 23 → 2026-12-06 26（+3）
 
 
 ---

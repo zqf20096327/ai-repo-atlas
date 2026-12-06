@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "e-candeloro/Driver-State-Detection 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "e-candeloro/Driver-State-Detection 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 157 --> 160
-    line [159, 158, 159, 159]
+    line [158, 159, 159]
 ```
 
-2026-11-02 159 → 2026-12-05 159（+0）
+2026-11-06 158 → 2026-12-06 159（+1）
 
 
 ---

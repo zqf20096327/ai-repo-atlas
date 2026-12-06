@@ -1,6 +1,6 @@
 # senjinthedragon/Smart-Memory
 
-⭐ 82 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/senjinthedragon/Smart-Memory) · [官网](https://smartmemory.hatchling.org/) · 个人维护
+⭐ 83 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/senjinthedragon/Smart-Memory) · [官网](https://smartmemory.hatchling.org/) · 个人维护
 
 **给 SillyTavern AI 角色扮演提供多层记忆与叙事上下文的扩展**
 
@@ -46,12 +46,12 @@ SillyTavern 扩展，在聊天后台自动运行，维护多层记忆体系：�
 ```mermaid
 xychart-beta
     title "senjinthedragon/Smart-Memory 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 67 --> 83
-    line [71, 68, 73, 74, 75, 76, 77, 79, 80, 79, 80, 82]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 67 --> 84
+    line [68, 73, 74, 75, 76, 77, 79, 80, 79, 80, 82, 83]
 ```
 
-2026-11-02 71 → 2026-12-05 82（+11）
+2026-11-06 68 → 2026-12-06 83（+15）
 
 
 ---

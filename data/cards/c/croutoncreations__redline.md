@@ -1,6 +1,6 @@
 # croutoncreations/redline
 
-⭐ 32 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutoncreations.com/blog/introducing-redline) · 个人维护
+⭐ 32 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 个人维护
 
 **macOS 菜单栏调度器：监控 Codex/Claude 配额并自动执行排队任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "croutoncreations/redline 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-05"]
+    title "croutoncreations/redline 星数(近 10 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 14 --> 33
-    line [15, 23, 24, 27, 28, 29, 30, 31, 32]
+    line [15, 23, 24, 27, 28, 29, 30, 31, 32, 32]
 ```
 
-2026-11-12 15 → 2026-12-05 32（+17）
+2026-11-12 15 → 2026-12-06 32（+17）
 
 
 ---

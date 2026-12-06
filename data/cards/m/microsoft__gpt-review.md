@@ -1,6 +1,6 @@
 # microsoft/gpt-review
 
-⭐ 305 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/microsoft/gpt-review) · 组织维护
+⭐ 306 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/microsoft/gpt-review) · 组织维护
 
 **用 OpenAI/Azure OpenAI 审查 PR、问答与生成提交信息的 CLI**
 
@@ -46,12 +46,12 @@ Microsoft 维护的 Python CLI 与 GitHub Action，调用 OpenAI 或 Azure OpenA
 ```mermaid
 xychart-beta
     title "microsoft/gpt-review 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 300 --> 306
-    line [301, 303, 304, 305, 305]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 300 --> 307
+    line [301, 303, 304, 305, 306]
 ```
 
-2026-11-01 301 → 2026-12-05 305（+4）
+2026-11-02 301 → 2026-12-06 306（+5）
 
 
 ---

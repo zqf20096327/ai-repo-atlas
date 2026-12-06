@@ -1,6 +1,6 @@
 # tolgabuyuktanir/Mehteran
 
-⭐ 6 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tolgabuyuktanir/Mehteran) · [官网](https://tolgabuyuktanir.github.io/Mehteran/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tolgabuyuktanir/Mehteran) · [官网](https://tolgabuyuktanir.github.io/Mehteran/) · 个人维护
 
 **在本地编排已有 AI 订阅工具执行文档处理工作流的应用**
 
@@ -46,12 +46,12 @@ Mehteran 把重复的 AI 作业固化为可复用的工作流：读取 PDF/Word/
 ```mermaid
 xychart-beta
     title "tolgabuyuktanir/Mehteran 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-06"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-11-29 4 → 2026-12-05 6（+2）
+2026-11-29 4 → 2026-12-06 6（+2）
 
 
 ---

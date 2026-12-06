@@ -46,13 +46,13 @@ NASO 监控泄露语料、Paste 站点、公开 GitHub、Telegram 频道与 onio
 
 ```mermaid
 xychart-beta
-    title "fabriziosalmi/naso 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-25", "2026-12-05"]
+    title "fabriziosalmi/naso 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-25", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-10-31 10 → 2026-12-05 12（+2）
+2026-11-01 10 → 2026-12-06 12（+2）
 
 
 ---

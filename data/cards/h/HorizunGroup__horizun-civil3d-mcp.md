@@ -1,6 +1,6 @@
 # HorizunGroup/horizun-civil3d-mcp
 
-⭐ 11 · C# · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/HorizunGroup/horizun-civil3d-mcp) · [官网](https://horizunhub.com) · 组织维护
+⭐ 11 · C# · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/HorizunGroup/horizun-civil3d-mcp) · [官网](https://horizunhub.com) · 组织维护
 
 **让 Claude 等 MCP 客户端安全操作 Autodesk Civil 3D 图形的桥接服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HorizunGroup/horizun-civil3d-mcp 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-06"]
     y-axis "stars" 5 --> 13
     line [6, 10, 12, 11, 11]
 ```
 
-2026-11-02 6 → 2026-12-05 11（+5）
+2026-11-06 6 → 2026-12-06 11（+5）
 
 
 ---

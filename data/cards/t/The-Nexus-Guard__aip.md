@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Nexus-Guard/aip 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    title "The-Nexus-Guard/aip 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-02 15 → 2026-12-05 14（-1）
+2026-11-06 14 → 2026-12-06 14（+0）
 
 
 ---

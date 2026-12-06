@@ -1,6 +1,6 @@
 # Mobile-Artificial-Intelligence/llama_sdk
 
-⭐ 122 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Mobile-Artificial-Intelligence/llama_sdk) · 组织维护
+⭐ 122 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Mobile-Artificial-Intelligence/llama_sdk) · 组织维护
 
 **llama.cpp 的 Dart 实现，供 Maid 移动端运行本地模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Mobile-Artificial-Intelligence/llama_sdk 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-29", "2026-12-06"]
     y-axis "stars" 121 --> 125
     line [122, 124, 123, 122, 122]
 ```
 
-2026-11-02 122 → 2026-12-05 122（+0）
+2026-11-06 122 → 2026-12-06 122（+0）
 
 
 ---

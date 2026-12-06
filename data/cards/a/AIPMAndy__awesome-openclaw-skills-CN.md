@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIPMAndy/awesome-openclaw-skills-CN 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "AIPMAndy/awesome-openclaw-skills-CN 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 127 --> 132
-    line [129, 128, 131, 131]
+    line [128, 131, 131]
 ```
 
-2026-11-02 129 → 2026-12-05 131（+2）
+2026-11-06 128 → 2026-12-06 131（+3）
 
 
 ---

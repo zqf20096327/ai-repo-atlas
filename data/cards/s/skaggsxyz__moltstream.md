@@ -44,13 +44,13 @@ TypeScript monorepo（Turborepo 管理）形式的 agent-native 流媒体运行�
 
 ```mermaid
 xychart-beta
-    title "skaggsxyz/moltstream 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-05"]
+    title "skaggsxyz/moltstream 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-06"]
     y-axis "stars" 62 --> 66
-    line [64, 63, 64, 65, 65]
+    line [63, 64, 65, 65]
 ```
 
-2026-11-02 64 → 2026-12-05 65（+1）
+2026-11-06 63 → 2026-12-06 65（+2）
 
 
 ---

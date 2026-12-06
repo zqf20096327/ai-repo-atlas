@@ -1,6 +1,6 @@
 # CCDawn/Vibelution
 
-⭐ 79 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CCDawn/Vibelution) · [官网](https://github.com/CCDawn/Vibelution#readme) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/CCDawn/Vibelution) · [官网](https://github.com/CCDawn/Vibelution#readme) · 个人维护 · 中文 README
 
 **本地优先的 AI Agent 工作台：多 Agent 协作与知识沉淀**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CCDawn/Vibelution 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 78 --> 82
-    line [81, 80, 79, 80, 79, 79]
+    title "CCDawn/Vibelution 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 78 --> 81
+    line [80, 79, 80, 79, 79]
 ```
 
-2026-11-02 81 → 2026-12-05 79（-2）
+2026-11-06 80 → 2026-12-06 79（-1）
 
 
 ---

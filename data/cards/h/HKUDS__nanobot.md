@@ -1,10 +1,10 @@
 # HKUDS/nanobot
 
-⭐ 50,551 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
+⭐ 50,564 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HKUDS/nanobot) · [官网](https://nanobot.wiki) · 组织维护 · 中文 README
 
-**自托管个人 AI agent：在浏览器/终端/聊天应用中对话干活**
+**自托管个人 AI agent 工作区：浏览器/终端/聊天应用中运行**
 
-用 Python 编写的轻量自托管个人 AI agent，用户可从浏览器 WebUI、终端 TUI 或 15+ 聊天应用（Telegram、Discord、Slack、飞书、微信、WhatsApp、Email 等）与其对话，完成文件读写、图片/PDF/Office 文件读取、工具调用、长期记忆（Dream）与定时任务、本地触发器和持续目标。模型可接入云端 API、OAuth 订阅或本地服务器（Ollama、vLLM、LM Studio），支持 MCP 服务器与插件，提供 Python SDK 嵌入，可部署在个人笔记本或 VPS。
+nanobot 提供一个轻量 Python 网关与 WebUI，用户可在浏览器、终端（TUI/单次 CLI）及 Telegram、Discord、Slack、微信、飞书等 15+ 聊天应用中与 AI 模型对话和执行任务。支持并行多会话（四窗格八并发）、流中排队、跨会话 @ 引用、记忆、定时任务与触发器、MCP 预设、图像生成。需 Python 3.11+ 及云模型服务、OAuth 订阅或本地模型服务器；支持 Docker Compose、systemd、LaunchAgent 自托管与 SSH 远程访问。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 单一 Python 网关同时驱动 WebUI、TUI 与 15+ 聊天应用
-- 读取图片、PDF 与 Office 文件，支持 MCP 服务器、插件与技能市场
-- 长期记忆（Dream）、定时任务、本地触发器与持续目标自动化
-- 支持云端 API、OAuth 订阅与本地模型服务器三种接入方式
+- 单 Python 网关（约 149 MiB）驱动 WebUI 与 TUI，四窗格八并发会话
+- 接入 15+ 聊天应用（Telegram/Discord/Slack/微信/飞书等）
+- 支持 MCP 预设、记忆与定时任务/触发器
+- 提供 Python SDK、Docker Compose/systemd/LaunchAgent 部署方式
 
 ## 适用场景
 
-- 在微信/Telegram/Slack 等聊天工具里与个人助理对话处理文件任务
-- 在自己笔记本或 VPS 上自托管一个带记忆与定时任务的 AI 助手
-- 用本地模型服务器（Ollama/vLLM/LM Studio）运行私人 agent
-- 通过 WebUI 多窗格管理多个话题并检查工具调用与文件 diff
+- 在已有聊天应用中接入自托管的个人 AI 助手
+- 在浏览器工作台中并行管理多个 AI 会话并跨会话引用上下文
+- 通过 SSH 在远程服务器上运行并从本地访问
 
 ## 场景标签
 
@@ -45,22 +44,22 @@
 
 ## 证据(README 行号)
 
-> L29: 🐈 **nanobot** is a lightweight, open-source, self-hosted personal AI agent written in Python. Chat with it from you
-> L35: - **Works where you already chat:** Connect seamlessly to 15+ chat apps including Telegram, Discord, Slack, Feishu,
-> L36: - **Real tools, memory & automations:** Reads images, PDFs, and Office files (`.docx`, `.xlsx`, `.pptx`), edits fil
+> L29: A fast, self-hosted workspace for getting real work done with AI models—from your browser, terminal, or the chat ap
+> L101: 1. Open **Settings → Models** and add a model preset (OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, Codex/Copil
+> L137: - **Interfaces:** WebUI Guide · CLI & TUI Reference · 15+ Chat Apps (Telegram, Discord, Slack, Feishu, WeChat, Wha
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HKUDS/nanobot 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 49205 --> 50673
-    line [49729, 49327, 49933, 49995, 50018, 50046, 50067, 50084, 50106, 50130, 50154, 50189, 50210, 50233, 50252, 50272, 50290, 50326, 50366, 50399, 50416, 50442, 50471, 50492, 50527, 50551]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 49204 --> 50687
+    line [49327, 49933, 49995, 50018, 50046, 50067, 50084, 50106, 50130, 50154, 50189, 50210, 50233, 50252, 50272, 50290, 50326, 50366, 50399, 50416, 50442, 50471, 50492, 50527, 50551, 50564]
 ```
 
-2026-11-02 49,729 → 2026-12-05 50,551（+822）
+2026-11-06 49,327 → 2026-12-06 50,564（+1,237）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `4a0a7c2b353f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8b8e9c72fa71` · [字段定义](../../DATASET.md)*

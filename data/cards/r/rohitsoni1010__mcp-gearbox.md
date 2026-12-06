@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rohitsoni1010/mcp-gearbox 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 61 --> 64
-    line [63, 62, 62]
+    title "rohitsoni1010/mcp-gearbox 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
 ```
 
-2026-11-02 63 → 2026-12-05 62（-1）
+2026-11-06 62 → 2026-12-06 62（+0）
 
 
 ---

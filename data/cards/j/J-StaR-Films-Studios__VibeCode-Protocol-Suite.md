@@ -44,13 +44,13 @@ Takomi 是一套用于组织 AI 辅助软件开发的协议、工作流与技能
 
 ```mermaid
 xychart-beta
-    title "J-StaR-Films-Studios/VibeCode-Protocol-Suite 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-05"]
+    title "J-StaR-Films-Studios/VibeCode-Protocol-Suite 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-06"]
     y-axis "stars" 23 --> 28
-    line [26, 24, 26, 27, 27]
+    line [24, 26, 27, 27]
 ```
 
-2026-11-02 26 → 2026-12-05 27（+1）
+2026-11-06 24 → 2026-12-06 27（+3）
 
 
 ---

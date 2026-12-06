@@ -1,6 +1,6 @@
 # sadrmanesh/llm-search-eval
 
-⭐ 3 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sadrmanesh/llm-search-eval) · [官网](https://sadrmanesh.github.io/llm-search-eval/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sadrmanesh/llm-search-eval) · [官网](https://sadrmanesh.github.io/llm-search-eval/) · 个人维护
 
 **电商搜索质量评估库：IR 指标+LLM 评审团+CI 门禁**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sadrmanesh/llm-search-eval 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-16", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-16 3 → 2026-12-05 3（+0）
+2026-11-16 3 → 2026-12-06 4（+1）
 
 
 ---

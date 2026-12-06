@@ -44,13 +44,13 @@ OpenReel 是一个开源 AI 短片生成应用：输入一句 logline，生成 8
 
 ```mermaid
 xychart-beta
-    title "smithysw7/openreel 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-05"]
+    title "smithysw7/openreel 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-08 3 → 2026-12-05 4（+1）
+2026-11-08 3 → 2026-12-06 4（+1）
 
 
 ---

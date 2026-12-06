@@ -1,6 +1,6 @@
 # Goekdeniz-Guelmez/JOSIE
 
-⭐ 70 · 推送 2026-12-04 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
+⭐ 73 · 推送 2026-12-04 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
 
 **macOS 本地实时全双工语音助手，操作提醒日历地图短信**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Goekdeniz-Guelmez/JOSIE 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 57 --> 71
-    line [58, 59, 61, 62, 63, 65, 66, 68, 69, 70]
+    title "Goekdeniz-Guelmez/JOSIE 星数(近 11 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 57 --> 74
+    line [58, 59, 61, 62, 63, 65, 66, 68, 69, 70, 73]
 ```
 
-2026-11-08 58 → 2026-12-05 70（+12）
+2026-11-08 58 → 2026-12-06 73（+15）
 
 
 ---

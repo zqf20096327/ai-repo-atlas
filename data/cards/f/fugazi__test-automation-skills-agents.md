@@ -1,6 +1,6 @@
 # fugazi/test-automation-skills-agents
 
-⭐ 273 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fugazi/test-automation-skills-agents) · 个人维护
+⭐ 275 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fugazi/test-automation-skills-agents) · 个人维护
 
 **面向 QA 自动化工程师的 AI agents/instructions/skills 知识库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fugazi/test-automation-skills-agents 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 251 --> 275
-    line [256, 253, 262, 263, 264, 265, 267, 269, 270, 271, 272, 273, 273]
+    title "fugazi/test-automation-skills-agents 星数(近 12 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 251 --> 277
+    line [253, 262, 263, 264, 265, 267, 269, 270, 271, 272, 273, 275]
 ```
 
-2026-11-02 256 → 2026-12-05 273（+17）
+2026-11-06 253 → 2026-12-06 275（+22）
 
 
 ---

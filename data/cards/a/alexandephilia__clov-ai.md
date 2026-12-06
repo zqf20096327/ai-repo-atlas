@@ -1,6 +1,6 @@
 # alexandephilia/clov-ai
 
-⭐ 34 · Rust · MIT · 推送 2026-09-17 · [GitHub](https://github.com/alexandephilia/clov-ai) · 个人维护
+⭐ 35 · Rust · MIT · 推送 2026-09-17 · [GitHub](https://github.com/alexandephilia/clov-ai) · 个人维护
 
 **MCP 响应与终端输出的上下文压缩代理，削减 LLM token 消耗**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexandephilia/clov-ai 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-06", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-02 33 → 2026-12-05 34（+1）
+2026-11-06 33 → 2026-12-06 35（+2）
 
 
 ---

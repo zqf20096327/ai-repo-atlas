@@ -1,6 +1,6 @@
 # VanGong1999/FDE
 
-⭐ 488 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/VanGong1999/FDE) · [官网](https://vangong1999.github.io/FDE/) · 个人维护 · 中文 README
+⭐ 491 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/VanGong1999/FDE) · [官网](https://vangong1999.github.io/FDE/) · 个人维护 · 中文 README
 
 **面向转岗者的中文 FDE 知识库：AI 项目交付与面试**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "VanGong1999/FDE 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 483 --> 489
-    line [484, 488]
+    title "VanGong1999/FDE 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 483 --> 492
+    line [484, 488, 491]
 ```
 
-2026-12-04 484 → 2026-12-05 488（+4）
+2026-12-04 484 → 2026-12-06 491（+7）
 
 
 ---

@@ -47,12 +47,12 @@ RelyBytes S.r.l. 维护的 Rust 库，编译为 WebAssembly，在 Node 与浏览
 ```mermaid
 xychart-beta
     title "relybytes/rely-office 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-30", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-05 3（+0）
+2026-11-30 3 → 2026-12-06 3（+0）
 
 
 ---

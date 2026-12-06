@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "byenzinoai/ComfyUI-Enzino-Video2Prompt 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "byenzinoai/ComfyUI-Enzino-Video2Prompt 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 11
-    line [3, 5, 6, 10]
+    line [3, 5, 6, 10, 10]
 ```
 
-2026-12-02 3 → 2026-12-05 10（+7）
+2026-12-02 3 → 2026-12-06 10（+7）
 
 
 ---

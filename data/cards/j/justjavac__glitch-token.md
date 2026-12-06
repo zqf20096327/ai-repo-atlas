@@ -1,6 +1,6 @@
 # justjavac/glitch-token
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/justjavac/glitch-token) · [官网](https://glitch-token.denohub.com) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/justjavac/glitch-token) · [官网](https://glitch-token.denohub.com) · 个人维护 · 中文 README
 
 **LLM 故障 token 资料库：103 条异常 token 考据与检索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "justjavac/glitch-token 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "justjavac/glitch-token 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 14 --> 22
-    line [16, 15, 17, 18, 19, 21, 21]
+    line [15, 17, 18, 19, 21, 21]
 ```
 
-2026-11-02 16 → 2026-12-05 21（+5）
+2026-11-06 15 → 2026-12-06 21（+6）
 
 
 ---

@@ -1,10 +1,10 @@
 # kydlikebtc/awesome-jev
 
-⭐ 605 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
+⭐ 463 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
 
-**基于 Jev 决策模型的产品发布榜与调用实例索引**
+**基于 Jev 决策模型的产品的每周发布榜与公共示例目录**
 
-围绕 TypeSafe AI 的 Jev 决策模型维护的发布板与目录：制作者每周提交基于 Jev 构建的产品，用户在 Discussions 中点赞投票，按周排名；目录（Jev Decision Atlas）按决策模式组织公开的 Jev 使用实例，逐条记录来源、调用点引用、原语声明与局限。说明文档覆盖 Jev 的三种返回原语（Choice/Score/Noul）、上下文长度与图像输入等 API 事实，并声明非官方、不含运行时或性能背书。
+本仓库不是 Jev 产品本身，而是一个发布榜（launch board）叠加目录（Jev Decision Atlas）：收录构建在 TypeSafe AI 的 Jev 决策模型之上的公开产品，制作者每周提交发布、社区在 Discussions 投票排名；目录按决策模式组织公共示例，每行记录来源引用、调用点文本核验与人工/模型阅读标记。README 明确声明运行时与性能未经独立测试，且与 TypeSafe AI 无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每周发布板：制作者提交、社区点赞投票、周日截止排名
-- 按决策模式组织的公开 Jev 调用实例目录（1,436 条记录）
-- 逐条记录调用点引用与人工/模型核读标记
-- 提供面向 agent 的 JSON 数据与 MCP server 工具（launch_board/top_launches）
+- 每周发布榜：周四前提交、周一至周日投票、下周一出排名
+- 目录按决策模式组织，记录调用点引用与阅读核验状态
+- 提供 JSON 数据、MCP 服务器的 launch_board/top_launches 工具
+- 投票与证据记录分开计数，排名不构成推荐
 
 ## 适用场景
 
-- 我基于 Jev 构建了产品，想按周发布并收集投票
-- 查找特定决策模式下的 Jev 公开调用示例
-- 查看某产品调用 Jev 的代码出处与核读状态
+- 发布我基于 Jev 构建的产品并参与每周投票
+- 按决策模式查找 Jev 的公共使用示例
+- 在查看排名前核验该发布是否有人读过其调用代码
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3:  awesome-jev — Jev Launches: 1,436 products built on Jev by 1,250 makers, with 1,562 call-site citation records. Cou
-> L169: - **Jev** is a decision model from TypeSafe AI. It does not write text — you hand it state plus typed questions an
+> L3:  awesome-jev — Jev Launches: 1,447 products built on Jev by 1,260 makers, with 1,575 call-site citation records. Cou
 > L170: - **This repo** is a launch board over a catalogue. The board above: products built on Jev, launched by their make
+> L174: > Not the product, not an SDK, not affiliated with TypeSafe AI, and not a recommendation. Inclusion is a source re
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kydlikebtc/awesome-jev 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 592 --> 606
-    line [596, 593, 599, 602, 603, 605, 605]
+    title "kydlikebtc/awesome-jev 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 449 --> 619
+    line [593, 599, 602, 603, 605, 463]
 ```
 
-2026-11-02 596 → 2026-12-05 605（+9）
+2026-11-06 593 → 2026-12-06 463（-130）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f2b93759051b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `92ba381895ce` · [字段定义](../../DATASET.md)*

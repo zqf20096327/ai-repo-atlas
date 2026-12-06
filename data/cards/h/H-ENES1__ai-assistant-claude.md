@@ -1,6 +1,6 @@
 # H-ENES1/ai-assistant-claude
 
-⭐ 3 · HTML · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/H-ENES1/ai-assistant-claude) · [官网](https://h-enes1.github.io/ai-assistant-claude/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **claude.ai 用量预测浏览器扩展：发送前预览消息将消耗的额度**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

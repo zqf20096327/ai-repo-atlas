@@ -41,6 +41,18 @@ MIT 团队发布的 NeurIPS 2026 论文官方代码库，将 3D 网格转换为�
 > L14: 1. **Π-StepCAD, a state-conditioned CAD policy.** A Qwen2.5-Coder-1.5B policy writes the program *one operation at 
 > L21: To train the policy, we introduce **ARCADE**, a dataset of 3.5M executable CAD programs with diverse operations and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ghadinehme/StepCAD 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-05 23 → 2026-12-06 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `76695bdb1aa9` · [字段定义](../../DATASET.md)*

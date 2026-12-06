@@ -1,6 +1,6 @@
 # guy915/open-co-scientist
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/guy915/open-co-scientist) · [官网](https://open-coscientist.com) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/guy915/open-co-scientist) · [官网](https://open-coscientist.com) · 个人维护
 
 **面向科研人员的多智能体假设生成研究工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guy915/open-co-scientist 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-16 14 → 2026-12-05 15（+1）
+2026-11-16 14 → 2026-12-06 16（+2）
 
 
 ---

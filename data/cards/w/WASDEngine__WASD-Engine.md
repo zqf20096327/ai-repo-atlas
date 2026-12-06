@@ -1,6 +1,6 @@
 # WASDEngine/WASD-Engine
 
-⭐ 30 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
+⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
 
 **给游戏开发者的 AI 代理开发工作台：整合 Godot/Blender 等工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "WASDEngine/WASD-Engine 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 3 --> 32
-    line [5, 9, 10, 13, 14, 15, 17, 21, 26, 30]
+    title "WASDEngine/WASD-Engine 星数(近 11 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 33
+    line [5, 9, 10, 13, 14, 15, 17, 21, 26, 30, 31]
 ```
 
-2026-11-21 5 → 2026-12-05 30（+25）
+2026-11-21 5 → 2026-12-06 31（+26）
 
 
 ---

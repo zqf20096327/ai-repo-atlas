@@ -1,6 +1,6 @@
 # kckDeepak/AI-DJ-Mixing-System
 
-⭐ 67 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/kckDeepak/AI-DJ-Mixing-System) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-02-03 · [GitHub](https://github.com/kckDeepak/AI-DJ-Mixing-System) · 个人维护
 
 **用自然语言 prompt 从本地 MP3 生成 DJ 混音的 AI 管线**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kckDeepak/AI-DJ-Mixing-System 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-05"]
+    title "kckDeepak/AI-DJ-Mixing-System 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-06"]
     y-axis "stars" 54 --> 68
-    line [57, 55, 59, 61, 62, 64, 65, 66, 67, 67]
+    line [55, 59, 61, 62, 64, 65, 66, 67, 66]
 ```
 
-2026-11-02 57 → 2026-12-05 67（+10）
+2026-11-06 55 → 2026-12-06 66（+11）
 
 
 ---

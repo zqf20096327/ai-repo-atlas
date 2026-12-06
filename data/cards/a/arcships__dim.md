@@ -1,6 +1,6 @@
 # arcships/dim
 
-⭐ 680 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
+⭐ 680 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
 **事件驱动时间线+全插件运行时的通用 agent 范式 CLI**
 
@@ -40,6 +40,18 @@
 > L5: **Dim is a paradigm for general-purpose agents that grow into the environments they inhabit.**
 > L11: An event-driven Timeline connects what an agent senses to what it does next. The runtime is built entirely from plu
 > L56: |Model providers|Aimux connects the harness to OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, Gemin
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arcships/dim 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 679 --> 681
+    line [680, 680]
+```
+
+2026-12-05 680 → 2026-12-06 680（+0）
 
 
 ---

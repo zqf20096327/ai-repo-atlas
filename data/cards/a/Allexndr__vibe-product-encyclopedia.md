@@ -1,6 +1,6 @@
 # Allexndr/vibe-product-encyclopedia
 
-⭐ 5 · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Allexndr/vibe-product-encyclopedia) · [官网](https://vibemap.murdasoft.kz) · 个人维护
+⭐ 6 · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Allexndr/vibe-product-encyclopedia) · [官网](https://vibemap.murdasoft.kz) · 个人维护
 
 **vibe-coding 知识库：89 章 playbook 供 AI agent 以 Skill/API 读取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Allexndr/vibe-product-encyclopedia 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-05"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-06"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-13 4 → 2026-12-05 5（+1）
+2026-11-13 4 → 2026-12-06 6（+2）
 
 
 ---

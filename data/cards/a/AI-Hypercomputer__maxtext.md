@@ -1,10 +1,10 @@
 # AI-Hypercomputer/maxtext
 
-⭐ 2,495 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
+⭐ 2,495 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
 
-**基于 JAX 的开源 LLM 训练库：面向 TPU/GPU 集群做预训练与后训练**
+**面向开发者/科研的 JAX LLM 训练库，支持预训练与后训练**
 
-纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 与 GPU 的训练场景。提供 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型库，支持最多数万芯片规模的预训练，以及 SFT、GRPO、GSPO 等后训练技术；RL 采样借助 vLLM，checkpoint 用 Orbax，优化用 Optax，数据加载用 Grain。通过 PyPI 安装或预构建容器镜像运行，推荐 Python 3.12，README 声明 main 分支未必达到生产可用状态。
+纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 与 GPU 进行训练。内置 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型库，支持预训练（可扩展至数万芯片）与后训练（SFT、GRPO、GSPO 等 RL 技术），并提供多模态 VLM 训练。通过 JAX 与 XLA 编译器实现从单机到大型集群的扩展；RL 采样依赖 vLLM。推荐从 PyPI 安装或使用预构建容器镜像。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 支持单主机到超大规模集群的预训练（宣称达数万芯片规模）
-- 后训练覆盖 SFT、GRPO、GSPO，多主机 RL 教程可用
-- 模型库含 Gemma/Llama/DeepSeek/Qwen/Kimi/GLM/Mistral/GPT-OSS 等多家模型
-- 提供 agent skills 库供 AI 编码助手遵循的可复用工作流
+- 支持 Gemma、Llama、DeepSeek、Qwen、Mistral 等多家族模型的预训练与后训练
+- SFT 与 GRPO/GSPO 强化学习后训练，多主机 TPU 支持
+- 基于 JAX/XLA，从单主机扩展到数万芯片规模的集群
+- 提供 lm-eval、evalchemy 等评测框架对接与 checkpoint 转换
 
 ## 适用场景
 
-- 从零开始预训练自己的大模型，在 TPU/GPU 上做实验
+- 在 TPU/GPU 上从零预训练自有大模型
 - 对开源或专有模型做 SFT 或强化学习后训练
-- 训练后用 vLLM 部署服务的参考实现
+- 作为参考实现 fork 后修改来实验模型架构
+- 训练后转换 checkpoint 并用 vLLM 部署服务
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` · 领域:训练与推理
+`模型训练` `微调` `强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L9: MaxText is a high performance, highly scalable, open-source LLM library and reference implementation written in pure
 > L11: MaxText provides a library of high performance models to choose from, including Gemma, Llama, DeepSeek, Qwen, and M
-> L90: MaxText leverages JAX AI libraries and presents a cohesive and comprehensive demonstration of training at scale by 
+> L102: If you are post-training a model, whether it is proprietary or open source, MaxText provides a scalable framework 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AI-Hypercomputer/maxtext 星数(近 23 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2445 --> 2499
-    line [2455, 2449, 2458, 2462, 2461, 2460, 2461, 2462, 2464, 2466, 2469, 2468, 2469, 2472, 2473, 2477, 2478, 2480, 2481, 2485, 2490, 2494, 2495]
+    line [2449, 2458, 2462, 2461, 2460, 2461, 2462, 2464, 2466, 2469, 2468, 2469, 2472, 2473, 2477, 2478, 2480, 2481, 2485, 2490, 2494, 2495, 2495]
 ```
 
-2026-11-02 2,455 → 2026-12-05 2,495（+40）
+2026-11-06 2,449 → 2026-12-06 2,495（+46）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b3a7598d5276` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0ee703317b6e` · [字段定义](../../DATASET.md)*

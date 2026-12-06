@@ -1,6 +1,6 @@
 # devararishivian/opencode-omniroute
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/devararishivian/opencode-omniroute) · [官网](https://www.npmjs.com/package/@devvara/oc-omniroute-plugin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **OpenCode V2 插件：连接 OmniRoute 网关并整理模型选择器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

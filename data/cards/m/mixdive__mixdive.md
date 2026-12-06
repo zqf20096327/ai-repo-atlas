@@ -1,6 +1,6 @@
 # mixdive/mixdive
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/mixdive/mixdive) · [官网](https://mixdive.com) · 组织维护
+⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mixdive/mixdive) · [官网](https://mixdive.com) · 组织维护
 
 **自托管产品分析服务：回答产品、客户与订单相关问题**
 
@@ -39,6 +39,18 @@
 
 > L74: |A VM or a laptop|`compose.yaml`: Mixdive, MongoDB with a persistent volume, Caddy for HTTPS, and a small clock ser
 > L92: - **Few moving parts.** A Go server with the console embedded, and MongoDB for everything, the queue included.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mixdive/mixdive 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

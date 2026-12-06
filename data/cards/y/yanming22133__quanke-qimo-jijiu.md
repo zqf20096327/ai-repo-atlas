@@ -1,6 +1,6 @@
 # yanming22133/quanke-qimo-jijiu
 
-⭐ 5 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yanming22133/quanke-qimo-jijiu) · 个人维护 · 中文 README
+⭐ 5 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yanming22133/quanke-qimo-jijiu) · 个人维护 · 中文 README
 
 **给学生用 AI Agent 从课件教材生成可打印复习资料**
 
@@ -46,12 +46,12 @@ ReviewCraft 是一套供 AI Agent 使用的工作流包（Skill），由 SKILL.m
 ```mermaid
 xychart-beta
     title "yanming22133/quanke-qimo-jijiu 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-05"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-12-06"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-21 4 → 2026-12-05 5（+1）
+2026-11-21 4 → 2026-12-06 5（+1）
 
 
 ---

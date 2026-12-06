@@ -1,6 +1,6 @@
 # pixec/burrow
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/pixec/burrow) · 组织维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/pixec/burrow) · 组织维护
 
 **在自有硬件上运行不可信代码的 MicroVM 沙箱**
 
@@ -38,6 +38,18 @@ Burrow 提供基于 MicroVM 的沙箱，用于在自己的硬件上隔离运行�
 
 > L3: MicroVM sandboxes for untrusted code, run on your own hardware.
 > L7: TypeScript SDK
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pixec/burrow 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-05 13 → 2026-12-06 14（+1）
 
 
 ---

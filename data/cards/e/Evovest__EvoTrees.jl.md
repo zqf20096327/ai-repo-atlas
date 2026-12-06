@@ -1,6 +1,6 @@
 # Evovest/EvoTrees.jl
 
-⭐ 201 · Julia · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Evovest/EvoTrees.jl) · [官网](https://evovest.github.io/EvoTrees.jl/dev/) · 组织维护
+⭐ 202 · Julia · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Evovest/EvoTrees.jl) · [官网](https://evovest.github.io/EvoTrees.jl/dev/) · 组织维护
 
 **Julia 实现的梯度提升树库，支持 CPU/GPU 训练**
 
@@ -45,12 +45,12 @@ EvoTrees.jl 是用 Julia 编写的梯度提升树机器学习库，采用基于�
 ```mermaid
 xychart-beta
     title "Evovest/EvoTrees.jl 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 200 --> 202
-    line [201, 201]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 200 --> 203
+    line [201, 202]
 ```
 
-2026-11-02 201 → 2026-12-05 201（+0）
+2026-11-06 201 → 2026-12-06 202（+1）
 
 
 ---

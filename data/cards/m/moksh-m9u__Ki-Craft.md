@@ -1,6 +1,6 @@
 # moksh-m9u/Ki-Craft
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/moksh-m9u/Ki-Craft) · [官网](https://kicraft.vercel.app/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/moksh-m9u/Ki-Craft) · [官网](https://kicraft.vercel.app/) · 个人维护
 
 **面向 KiCad 用户的 AI 辅助 PCB 设计工具包，从数据手册问答起步**
 
@@ -40,6 +40,18 @@
 
 > L7: It starts where every design starts: the datasheet. Today it answers questions about datasheets and application note
 > L38: - **Answers from text, tables and figures.** The model gets each relevant section's original text, its tables and i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "moksh-m9u/Ki-Craft 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hongbo-miao/hongbomiao.com
 
-⭐ 300 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hongbo-miao/hongbomiao.com) · [官网](https://www.hongbomiao.com) · 个人维护
+⭐ 300 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hongbo-miao/hongbomiao.com) · [官网](https://www.hongbomiao.com) · 个人维护
 
 **个人研发实验室仓库：全栈技术实践与知识分享**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hongbo-miao/hongbomiao.com 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-28", "2026-12-05"]
+    title "hongbo-miao/hongbomiao.com 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-28", "2026-12-06"]
     y-axis "stars" 297 --> 301
-    line [299, 298, 299, 300, 299, 300, 300]
+    line [298, 299, 300, 299, 300, 300]
 ```
 
-2026-11-02 299 → 2026-12-05 300（+1）
+2026-11-06 298 → 2026-12-06 300（+2）
 
 
 ---

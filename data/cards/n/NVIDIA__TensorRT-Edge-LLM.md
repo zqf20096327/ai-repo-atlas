@@ -1,10 +1,10 @@
 # NVIDIA/TensorRT-Edge-LLM
 
-⭐ 657 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NVIDIA/TensorRT-Edge-LLM) · 组织维护
+⭐ 659 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/TensorRT-Edge-LLM) · 组织维护
 
-**NVIDIA 边缘平台上的 C++ LLM/VLM 推理运行时**
+**NVIDIA 边缘平台的 C++ LLM/VLM 推理运行时**
 
-NVIDIA 发布的 C++ 推理运行时，面向 Jetson、DRIVE、DGX Spark 平台运行文本、视觉、语音及动作模型。前端将 Hugging Face 检查点导出为 ONNX 构建 C++ 引擎，另有实验性免 ONNX 的直接构建路径；两条路径共用同一部署运行时。提供 Python wheel 与 trtedge CLI（聊天、服务、引擎构建、ONNX 导出），支持量化、EAGLE/DFlash 投机解码、多轮 KV-cache 复用，并附带 OpenAI 兼容的实验性服务器与供编码 agent 使用的技能目录。需受支持的 CUDA/TensorRT 软件栈。
+NVIDIA 发布的 C++ 推理运行时，面向 Jetson、DRIVE、DGX Spark 平台运行文本、视觉、音频、语音与动作模型。提供两条引擎构建路径：将 Hugging Face 检查点导出为 ONNX 后构建 C++ 引擎，以及实验性的免 ONNX 直接构建；两种路径共用同一 C++ 部署运行时。安装采用 PyPI wheel，附 trtedge CLI（聊天、服务、引擎构建、ONNX 导出）与 OpenAI 兼容服务器，并内置 agent skills 目录供 Codex、Cursor、Claude Code 等宿主调用。C++ 源码构建支持 Windows x64 与 ARM。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ NVIDIA 发布的 C++ 推理运行时，面向 Jetson、DRIVE、DGX Spark 平台�
 
 ## 能力要点
 
-- 支持 ONNX 导出与实验性直接引擎构建两条前端路径
-- 提供 trtedge CLI：聊天、服务模型、构建引擎、导出 ONNX
-- 支持量化检查点、投机解码与多轮 KV-cache 复用
-- skills/ 目录供 Codex、Cursor、Claude Code 等 agent 主机发现使用
+- C++ 推理运行时，覆盖文本/视觉/音频/语音/动作模型
+- ONNX 导出与实验性免 ONNX 两条引擎构建路径
+- trtedge CLI 与 OpenAI 兼容服务器
+- 内置 agent skills（安装/服务/模型转换/插件开发等）
 
 ## 适用场景
 
-- 在 Jetson/DRIVE/DGX Spark 上部署和运行 LLM/VLM 推理
-- 车载助手、机器人、工业 IoT 等边缘设备上的本地推理
-- 通过 OpenAI 兼容服务器提供边缘推理服务
+- 在 Jetson 上部署车载语音助手与场景理解
+- 机器人上的自然语言交互与任务规划
+- 边缘设备上的离线聊天与低延迟推理
+- 让编码 agent 自动完成安装、服务与模型转换流程
 
 ## 场景标签
 
-`多模态` `模型量化` `推理引擎` · 领域:感知与多模态
+`多模态` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L24: TensorRT Edge-LLM is NVIDIA's C++ inference runtime for text, vision, audio, speech, and action models on NVIDIA Je
-> L91: - **Python API and OpenAI-Compatible Server** - vLLM-style API and OpenAI-compatible server
+> L27: TensorRT Edge-LLM is NVIDIA's C++ inference runtime for text, vision, audio, speech, and action models on NVIDIA Je
+> L99: - **Python API and OpenAI-Compatible Server** - vLLM-style API and OpenAI-compatible server
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/TensorRT-Edge-LLM 星数(近 18 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 595 --> 662
-    line [607, 600, 623, 627, 629, 631, 632, 631, 633, 635, 637, 641, 642, 644, 647, 650, 653, 657]
+    title "NVIDIA/TensorRT-Edge-LLM 星数(近 19 点)"
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 595 --> 664
+    line [607, 600, 623, 627, 629, 631, 632, 631, 633, 635, 637, 641, 642, 644, 647, 650, 653, 657, 659]
 ```
 
-2026-11-01 607 → 2026-12-05 657（+50）
+2026-11-02 607 → 2026-12-06 659（+52）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `9f7497ba65c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `834dbc7f5483` · [字段定义](../../DATASET.md)*

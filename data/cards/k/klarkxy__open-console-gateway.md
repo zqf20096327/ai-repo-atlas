@@ -1,6 +1,6 @@
 # klarkxy/open-console-gateway
 
-⭐ 100 · Rust · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/klarkxy/open-console-gateway) · [官网](https://klarkxy.github.io/open-console-gateway/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地自托管 AI 订阅与 API 网关：统一接入多家服务商**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

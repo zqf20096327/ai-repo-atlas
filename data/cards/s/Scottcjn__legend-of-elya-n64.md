@@ -1,6 +1,6 @@
 # Scottcjn/legend-of-elya-n64
 
-⭐ 137 · C · MIT · 推送 2026-08-30 · [GitHub](https://github.com/Scottcjn/legend-of-elya-n64) · [官网](https://hackaday.io/project/206401-transformers-on-retro-game-consoles) · 个人维护
+⭐ 138 · C · MIT · 推送 2026-08-30 · [GitHub](https://github.com/Scottcjn/legend-of-elya-n64) · [官网](https://hackaday.io/project/206401-transformers-on-retro-game-consoles) · 个人维护
 
 **在 N64 主机 CPU 上实时运行 transformer 的 AI NPC 游戏 ROM**
 
@@ -46,12 +46,12 @@ N64 自制游戏 ROM：塞尔达式地牢中玩家靠近 NPC Sophia Elya 按 A �
 ```mermaid
 xychart-beta
     title "Scottcjn/legend-of-elya-n64 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-28", "2026-12-06"]
     y-axis "stars" 136 --> 143
-    line [142, 140, 139, 138, 137, 137]
+    line [142, 140, 139, 138, 137, 138]
 ```
 
-2026-10-31 142 → 2026-12-05 137（-5）
+2026-11-01 142 → 2026-12-06 138（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # WncFht/texlate
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/WncFht/texlate) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/WncFht/texlate) · 个人维护 · 中文 README
 
 **科研人员：将 arXiv 论文译成段落级双语中文 PDF**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WncFht/texlate 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-02 11 → 2026-12-05 13（+2）
+2026-11-06 11 → 2026-12-06 13（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # itstxl/arcangel
 
-⭐ 36 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/itstxl/arcangel) · 个人维护
+⭐ 45 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/itstxl/arcangel) · 个人维护
 
 **Intel Arc GPU 上本地推理 Inkling 2 Mini 的引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itstxl/arcangel 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 14 --> 38
-    line [16, 19, 22, 29, 34, 36]
+    title "itstxl/arcangel 星数(近 7 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 14 --> 47
+    line [16, 19, 22, 29, 34, 36, 45]
 ```
 
-2026-11-29 16 → 2026-12-05 36（+20）
+2026-11-29 16 → 2026-12-06 45（+29）
 
 
 ---

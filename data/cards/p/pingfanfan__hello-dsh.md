@@ -1,6 +1,6 @@
 # pingfanfan/hello-dsh
 
-⭐ 111 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/pingfanfan/hello-dsh) · [官网](https://github.com/pingfanfan/hello-dsh/blob/main/docs/hello-dsh.md) · 个人维护 · 中文 README
+⭐ 112 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/pingfanfan/hello-dsh) · [官网](https://github.com/pingfanfan/hello-dsh/blob/main/docs/hello-dsh.md) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件开发零基础中文教程，含 22 个技能实例**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pingfanfan/hello-dsh 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 102 --> 112
-    line [106, 103, 107, 108, 109, 110, 111, 111]
+    title "pingfanfan/hello-dsh 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 102 --> 113
+    line [103, 107, 108, 109, 110, 111, 112]
 ```
 
-2026-11-02 106 → 2026-12-05 111（+5）
+2026-11-06 103 → 2026-12-06 112（+9）
 
 
 ---

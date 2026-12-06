@@ -1,6 +1,6 @@
 # ex18a/pwnagotchi64
 
-⭐ 127 · JavaScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/ex18a/pwnagotchi64) · 个人维护
+⭐ 128 · JavaScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/ex18a/pwnagotchi64) · 个人维护
 
 **在树莓派上用强化学习自动调优 WiFi 审计工具 bettercap 的便携设备镜像**
 
@@ -44,13 +44,13 @@ Pwnagotchi 的 64 位分支：底层 WiFi 攻击（去认证、关联、抓握�
 
 ```mermaid
 xychart-beta
-    title "ex18a/pwnagotchi64 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 120 --> 128
-    line [122, 121, 122, 123, 125, 127, 127]
+    title "ex18a/pwnagotchi64 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 120 --> 129
+    line [121, 122, 123, 125, 127, 128]
 ```
 
-2026-11-02 122 → 2026-12-05 127（+5）
+2026-11-06 121 → 2026-12-06 128（+7）
 
 
 ---

@@ -46,12 +46,12 @@ AgentManager 运行多个 Claude Code CLI 进程作为自治编码 agent，每�
 ```mermaid
 xychart-beta
     title "simonstaton/AgentManager 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-02 28 → 2026-12-05 28（+0）
+2026-11-06 28 → 2026-12-06 28（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # Nanako0129/sepia
 
-⭐ 4,031 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Nanako0129/sepia) · 个人维护 · 中文 README
+⭐ 4,037 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Nanako0129/sepia) · 个人维护 · 中文 README
 
-**给 Agent 兼容 agent 用的去 AI 味写作技能包**
+**给 Agent 加载的去 AI 味写作技能包，修复叙事架构与文体规则**
 
-一个可移植的 Agent Skill（SKILL.md 格式），为兼容该标准的 agent 提供去 AI 味写作与改写协议；由 Skills CLI 一条命令安装，官方称支持 77+ agents，另为 Claude Code、Codex、Grok Build、Antigravity、QwenPaw 提供原生插件包。小说走三遍式修改：先修叙事架构、再修语篇流、最后修表层文风；专业文体（发布说明、PR 回复、复盘、工单、技术文章等）各有对应场所的规则文件。四个操作：write、review、refactor、recreate，另有可选的 voice/persona 声音叠加接口与中文句长节奏校准。
+以标准 SKILL.md 形式分发的写作技能，任何兼容 Agent Skills 标准的 agent 均可加载，并提供 Skills CLI 一键安装与 Claude Code、Codex、Grok Build、Antigravity、QwenPaw 的原生插件包。核心机制是基于 StoryScope 研究的三段修订协议：先修叙事架构，再修语篇节奏，最后处理表层风格；虚构写作走叙事修复，发布说明、PR 回复、复盘、工单、技术文章各配对应文体规则。支持 write/review/refactor/recreate 四种操作与可选声音技能叠加，中文风格校准有独立证据层。不支持单独安装包装器，需装完整插件包。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- 单一 SKILL.md，Skills CLI 一条命令安装，支持 77+ agents
-- 小说三遍式协议：叙事架构→语篇流→表层文风
-- 按模型家族（Claude/GPT/Gemini/DeepSeek/Kimi）的指纹诊断规则
-- 可选 voice/persona 叠加接口与中文校准文件（references/languages/zh.md）
+- 基于叙事结构特征研究的三段式写作/修订协议（架构→语篇→表层）
+- write/review/refactor/recreate 四种操作与各平台原生入口命令
+- 可叠加的声音/人设技能接口，含 Hemingway 与台湾长篇报道等内置档案
+- 中文风格校准基于 HC3 语料与台湾新闻语料等多层证据
 
 ## 适用场景
 
-- 改写小说，去除叙事层面的 AI 痕迹后再调文风
-- 按发布说明、复盘、工单等文体的场所规则润色专业文档
-- 在 Claude Code 等宿主中用 /sepia-write 等命令直接产出或修订文本
-- 为中文文本按句长节奏与语料校准做去 AI 味处理
+- 让 agent 生成的虚构小说去掉可检测的 AI 叙事特征
+- 撰写符合发布说明、PR 回复、复盘等场合规范的专业文档
+- 为写作者建立可复用的人设档案并校验其结构
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7: > De-AI writing at the layer that actually gives AI away. Fiction gets its narrative architecture repaired before an
 > L9: A portable Agent Skill: any agent that speaks the standard can load it, and the Skills CLI, which supports 77+ agent
-> L17: sepia turns those measured gaps, together with the related studies digested in `research/`, into a three-pass writi
-> L115: python3 scripts/check_persona.py <file>
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Nanako0129/sepia 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 3397 --> 4088
-    line [3570, 3454, 3690, 3767, 3787, 3798, 3807, 3816, 3821, 3840, 3865, 3889, 3901, 3912, 3916, 3929, 3940, 3957, 3960, 3968, 3974, 3986, 3995, 4006, 4016, 4031]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3396 --> 4095
+    line [3454, 3690, 3767, 3787, 3798, 3807, 3816, 3821, 3840, 3865, 3889, 3901, 3912, 3916, 3929, 3940, 3957, 3960, 3968, 3974, 3986, 3995, 4006, 4016, 4031, 4037]
 ```
 
-2026-11-02 3,570 → 2026-12-05 4,031（+461）
+2026-11-06 3,454 → 2026-12-06 4,037（+583）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `67bed0c2c4ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e44fbb5c79ae` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # legatolabs/legato
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/legatolabs/legato) · [官网](https://legato.computer) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/legatolabs/legato) · [官网](https://legato.computer) · 组织维护
 
 **开源 computer-use 运行时：接任意 OpenAI 兼容模型操控桌面**
 
@@ -46,12 +46,12 @@ Legato 是一个 computer-use 运行时/框架，驱动有视觉能力的模型�
 ```mermaid
 xychart-beta
     title "legatolabs/legato 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    x-axis ["2026-12-02", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-05 3（+0）
+2026-12-02 3 → 2026-12-06 3（+0）
 
 
 ---

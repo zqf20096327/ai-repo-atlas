@@ -1,6 +1,6 @@
 # KusionStack/kusion
 
-⭐ 1,322 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/KusionStack/kusion) · [官网](https://kusionstack.io) · 组织维护 · 中文 README
+⭐ 1,321 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/KusionStack/kusion) · [官网](https://kusionstack.io) · 组织维护 · 中文 README
 
 **面向内部开发者平台的意图驱动应用交付编排器**
 
@@ -44,13 +44,13 @@ Kusion 是位于内部开发者平台（IDP）核心的意图驱动平台编排�
 
 ```mermaid
 xychart-beta
-    title "KusionStack/kusion 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 1321 --> 1326
-    line [1325, 1323, 1322, 1323, 1322, 1322]
+    title "KusionStack/kusion 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 1320 --> 1324
+    line [1323, 1322, 1323, 1322, 1321]
 ```
 
-2026-11-02 1,325 → 2026-12-05 1,322（-3）
+2026-11-06 1,323 → 2026-12-06 1,321（-2）
 
 
 ---

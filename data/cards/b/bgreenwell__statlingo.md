@@ -1,6 +1,6 @@
 # bgreenwell/statlingo
 
-⭐ 11 · R · 推送 2026-07-10 · [GitHub](https://github.com/bgreenwell/statlingo) · [官网](https://bgreenwell.github.io/statlingo/) · 个人维护
+⭐ 12 · R · 推送 2026-07-10 · [GitHub](https://github.com/bgreenwell/statlingo) · [官网](https://bgreenwell.github.io/statlingo/) · 个人维护
 
 **R/Python 库：用 LLM 解释统计模型输出**
 
@@ -44,12 +44,12 @@ monorepo 包含 R 与 Python 两个包，共享同一套 LLM 提示词：读取�
 ```mermaid
 xychart-beta
     title "bgreenwell/statlingo 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 11 → 2026-12-06 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mrrtmob/kiri-ocr
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-02-16 · [GitHub](https://github.com/mrrtmob/kiri-ocr) · [官网](https://blizzer.tech) · 个人维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-02-16 · [GitHub](https://github.com/mrrtmob/kiri-ocr) · [官网](https://blizzer.tech) · 个人维护
 
 **面向英语与高棉语文档的轻量 OCR Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrrtmob/kiri-ocr 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-02 41 → 2026-12-05 43（+2）
+2026-11-06 41 → 2026-12-06 44（+3）
 
 
 ---

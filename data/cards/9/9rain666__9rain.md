@@ -1,6 +1,6 @@
 # 9rain666/9rain
 
-⭐ 21 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/9rain666/9rain) · [官网](https://github.com/9rain666/9rain/releases) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/9rain666/9rain) · [官网](https://github.com/9rain666/9rain/releases) · 个人维护 · 中文 README
 
 **离线 .docx 论文清洗与自然化工具，输出 Word 修订稿**
 
@@ -40,6 +40,18 @@
 
 > L3: **去 AI 味 · 降 AIGC 痕迹 · 论文格式清洗 —— 一个离线运行的 `.docx` 工具**
 > L6: **lite** 是纯规则引擎，不联网、零措辞风险；**full** 内置本地小模型，实测把 AI 论文的知网 AIGC 检出压到 **0.0%**。两种都输出 Word 修订稿，改对了点接受，改错了点拒绝。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "9rain666/9rain 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 20 --> 25
+    line [21, 24]
+```
+
+2026-12-05 21 → 2026-12-06 24（+3）
 
 
 ---

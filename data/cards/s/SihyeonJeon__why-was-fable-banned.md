@@ -1,6 +1,6 @@
 # SihyeonJeon/why-was-fable-banned
 
-⭐ 48 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/SihyeonJeon/why-was-fable-banned) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/SihyeonJeon/why-was-fable-banned) · 个人维护 · 中文 README
 
 **约束 AI 编程代理的规范前置门禁钩子：规范不过则禁止编辑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SihyeonJeon/why-was-fable-banned 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-12-05"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-11-06", "2026-11-15", "2026-12-06"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49]
 ```
 
-2026-11-02 47 → 2026-12-05 48（+1）
+2026-11-06 47 → 2026-12-06 49（+2）
 
 
 ---

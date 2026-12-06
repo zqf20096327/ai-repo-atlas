@@ -42,6 +42,18 @@
 > L31: 2. **手机 GUI 智能体与虚拟屏并发操控 (`com.duko.app.phone`)**
 > L35:  - 支持拍照框选裁剪（`ImageCropHelper`）、AI 题目解析与变式生成、手写演算草稿纸（`SketchPadView`）、离线 KaTeX 数学公式渲染及 **FSRS 间隔重复记忆调度算法（`FsrsEngine
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xq5564/duko-agent 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cf8d71cc2ead` · [字段定义](../../DATASET.md)*

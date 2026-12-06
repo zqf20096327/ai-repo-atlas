@@ -41,6 +41,18 @@
 > L56: The approach is HyperQwen's, ported to Qwen4. This is an independent
 > L102: The base image is the tag `vllm/vllm-openai:qwen4`. The series is cut against vLLM
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "extra2byte/qwen4-fast 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-05 7 → 2026-12-06 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4fe8d1c56098` · [字段定义](../../DATASET.md)*

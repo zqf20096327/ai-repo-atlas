@@ -1,6 +1,6 @@
 # carlassmann/tilly
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/carlassmann/tilly) · [官网](https://tilly.social) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/carlassmann/tilly) · [官网](https://tilly.social) · 个人维护
 
 **离线优先的关系日志 PWA，带 AI 助手记录人际往来**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "carlassmann/tilly 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-11-19", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-15", "2026-11-19", "2026-11-29", "2026-12-06"]
     y-axis "stars" 64 --> 69
     line [65, 66, 67, 68, 68]
 ```
 
-2026-11-02 65 → 2026-12-05 68（+3）
+2026-11-06 65 → 2026-12-06 68（+3）
 
 
 ---

@@ -46,12 +46,12 @@ ICLR 2025 论文 A Deep Inverse-Mapping Model for a Flapping Robotic Wing 的官
 ```mermaid
 xychart-beta
     title "Hadar933/AdaptiveSpectrumLayer 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-02 24 → 2026-12-05 24（+0）
+2026-11-06 24 → 2026-12-06 24（+0）
 
 
 ---

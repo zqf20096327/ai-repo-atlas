@@ -1,6 +1,6 @@
 # openai/snap-o
 
-⭐ 122 · Swift · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/openai/snap-o) · [官网](https://openai.github.io/snap-o/) · 组织维护
+⭐ 124 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openai/snap-o) · [官网](https://openai.github.io/snap-o/) · 组织维护
 
 **macOS 上的 Android 应用检查与调试工具（截屏/抓包/改值）**
 
@@ -45,13 +45,13 @@ OpenAI 发布的 macOS 桌面应用，面向 Android 开发者：对运行中的
 
 ```mermaid
 xychart-beta
-    title "openai/snap-o 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 116 --> 123
-    line [119, 117, 120, 121, 122, 122]
+    title "openai/snap-o 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 116 --> 125
+    line [117, 120, 121, 122, 124]
 ```
 
-2026-11-02 119 → 2026-12-05 122（+3）
+2026-11-06 117 → 2026-12-06 124（+7）
 
 
 ---

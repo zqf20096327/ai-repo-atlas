@@ -1,6 +1,6 @@
 # lulin70/OPC-Agents
 
-⭐ 11 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/lulin70/OPC-Agents) · [官网](https://pypi.org/project/opc-agents/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lulin70/OPC-Agents) · [官网](https://pypi.org/project/opc-agents/) · 个人维护 · 中文 README
 
 **一人公司的 AI 执行团队：输入需求，产出成果物**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lulin70/OPC-Agents 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-12-05"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-13 10 → 2026-12-05 11（+1）
+2026-11-13 10 → 2026-12-06 11（+1）
 
 
 ---

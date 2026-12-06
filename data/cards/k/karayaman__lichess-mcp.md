@@ -1,6 +1,6 @@
 # karayaman/lichess-mcp
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/karayaman/lichess-mcp) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/karayaman/lichess-mcp) · 个人维护
 
 **让 Claude Desktop 用自然语言操作 Lichess 国际象棋平台的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "karayaman/lichess-mcp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 20, 20]
+    title "karayaman/lichess-mcp 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-02 20 → 2026-12-05 20（+0）
+2026-11-06 19 → 2026-12-06 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # wmde/WikidataMCP
 
-⭐ 36 · Python · BSD-3-Clause · 推送 2026-09-21 · [GitHub](https://github.com/wmde/WikidataMCP) · [官网](https://wd-mcp.wmcloud.org/) · 组织维护
+⭐ 37 · Python · BSD-3-Clause · 推送 2026-09-21 · [GitHub](https://github.com/wmde/WikidataMCP) · [官网](https://wd-mcp.wmcloud.org/) · 组织维护
 
 **Wikidata 的 MCP 服务器：让 LLM 搜索与查询维基数据**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wmde/WikidataMCP 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 34 --> 37
-    line [35, 36]
+    title "wmde/WikidataMCP 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 34 --> 38
+    line [35, 36, 37]
 ```
 
-2026-11-02 35 → 2026-12-05 36（+1）
+2026-11-06 35 → 2026-12-06 37（+2）
 
 
 ---

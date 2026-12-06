@@ -1,6 +1,6 @@
 # umbertogriffo/rag-chatbot
 
-⭐ 441 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/umbertogriffo/rag-chatbot) · 个人维护
+⭐ 442 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/umbertogriffo/rag-chatbot) · 个人维护
 
 **基于本地 LLM 的 RAG 聊天机器人：用 Markdown 文档库回答提问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "umbertogriffo/rag-chatbot 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03", "2026-12-06"]
     y-axis "stars" 440 --> 445
-    line [444, 443, 442, 441, 441]
+    line [444, 443, 442, 441, 442]
 ```
 
-2026-11-02 444 → 2026-12-05 441（-3）
+2026-11-06 444 → 2026-12-06 442（-2）
 
 
 ---

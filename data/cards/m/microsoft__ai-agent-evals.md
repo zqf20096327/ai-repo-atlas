@@ -1,6 +1,6 @@
 # microsoft/ai-agent-evals
 
-⭐ 107 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/microsoft/ai-agent-evals) · 组织维护
+⭐ 108 · Python · MIT · 推送 2026-05-20 · [GitHub](https://github.com/microsoft/ai-agent-evals) · 组织维护
 
 **在 CI/CD 中离线评测 Microsoft Foundry AI Agent 的 GitHub Action**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ai-agent-evals 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 103 --> 108
-    line [105, 104, 107, 107]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 103 --> 109
+    line [105, 104, 107, 108]
 ```
 
-2026-11-01 105 → 2026-12-05 107（+2）
+2026-11-02 105 → 2026-12-06 108（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # product-on-purpose/thinking-framework-skills
 
-⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 组织维护
+⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 组织维护
 
 **面向 AI agent 的结构化思维方法技能库（63 个框架，按证据分级）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "product-on-purpose/thinking-framework-skills 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05"]
+    title "product-on-purpose/thinking-framework-skills 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-06"]
     y-axis "stars" 20 --> 31
-    line [24, 21, 25, 26, 27, 28, 29, 30, 30]
+    line [21, 25, 26, 27, 28, 29, 30, 30]
 ```
 
-2026-11-02 24 → 2026-12-05 30（+6）
+2026-11-06 21 → 2026-12-06 30（+9）
 
 
 ---

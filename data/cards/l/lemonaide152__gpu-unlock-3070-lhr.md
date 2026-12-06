@@ -1,6 +1,6 @@
 # lemonaide152/gpu-unlock-3070-lhr
 
-⭐ 3 · PowerShell · GPL-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/lemonaide152/gpu-unlock-3070-lhr) · [官网](https://github.com/lemonaide152/gpu-unlock-3070-lhr#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 RTX 3070 LHR 用户提供 FP32 累加张量核心解锁工具与指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

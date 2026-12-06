@@ -41,13 +41,13 @@ langchain-ai 组织下的 Redis 集成仓库，根 README 仅作索引：包含�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-redis 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "langchain-ai/langchain-redis 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 66 --> 70
-    line [68, 69, 67, 67]
+    line [69, 67, 67]
 ```
 
-2026-11-02 68 → 2026-12-05 67（-1）
+2026-11-06 69 → 2026-12-06 67（-2）
 
 
 ---

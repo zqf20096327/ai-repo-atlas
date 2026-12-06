@@ -45,12 +45,12 @@ Rubyx-py 是一个 Ruby gem，通过 Rust（magnus + rb-sys 架构）实现 Ruby
 ```mermaid
 xychart-beta
     title "yinho999/rubyx 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-02 34 → 2026-12-05 34（+0）
+2026-11-06 34 → 2026-12-06 34（+0）
 
 
 ---

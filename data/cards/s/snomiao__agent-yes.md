@@ -1,6 +1,6 @@
 # snomiao/agent-yes
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
 
 **AI 编程 CLI 的无人值守运行包装器：自动应答、重试与多 Agent 管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "snomiao/agent-yes 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-05"]
+    title "snomiao/agent-yes 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-06"]
     y-axis "stars" 30 --> 34
-    line [32, 31, 32, 33, 33]
+    line [31, 32, 33, 33]
 ```
 
-2026-11-02 32 → 2026-12-05 33（+1）
+2026-11-06 31 → 2026-12-06 33（+2）
 
 
 ---

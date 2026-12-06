@@ -1,6 +1,6 @@
 # mcsoto/cosmos
 
-⭐ 176 · Prolog · 推送 2026-11-26 · [GitHub](https://github.com/mcsoto/cosmos) · [官网](https://cosmos-lang.github.io/) · 个人维护
+⭐ 177 · Prolog · 推送 2026-11-26 · [GitHub](https://github.com/mcsoto/cosmos) · [官网](https://cosmos-lang.github.io/) · 个人维护
 
 **面向通用编程的多范式逻辑编程语言及其自举编译器**
 
@@ -45,12 +45,12 @@ Cosmos 是一种逻辑编程语言，v1 提供函数-逻辑核心，支持表格
 ```mermaid
 xychart-beta
     title "mcsoto/cosmos 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 175 --> 178
-    line [177, 176, 176]
+    line [177, 176, 177]
 ```
 
-2026-11-02 177 → 2026-12-05 176（-1）
+2026-11-06 177 → 2026-12-06 177（+0）
 
 
 ---

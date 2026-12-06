@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "omarfaruk-k/kontaka 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-05"]
-    y-axis "stars" 9 --> 14
-    line [10, 13, 13]
+    title "omarfaruk-k/kontaka 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-10-31 10 → 2026-12-05 13（+3）
+2026-11-01 13 → 2026-12-06 13（+0）
 
 
 ---

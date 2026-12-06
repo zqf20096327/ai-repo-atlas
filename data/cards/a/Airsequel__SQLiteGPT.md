@@ -1,6 +1,6 @@
 # Airsequel/SQLiteGPT
 
-⭐ 30 · Rust · 推送 2026-05-27 · [GitHub](https://github.com/Airsequel/SQLiteGPT) · 组织维护
+⭐ 31 · Rust · 推送 2026-05-27 · [GitHub](https://github.com/Airsequel/SQLiteGPT) · 组织维护
 
 **SQLite 扩展：在 SQL 中直接调用 OpenAI ChatGPT 的 gpt() 函数**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Airsequel/SQLiteGPT 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-02 29 → 2026-12-05 30（+1）
+2026-11-06 29 → 2026-12-06 31（+2）
 
 
 ---

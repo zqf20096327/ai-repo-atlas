@@ -42,6 +42,18 @@ fan-made 的个人项目，把 Linux（Windows 下经 WSL2）机器变成动画�
 > L27: - **Watch the work live:** streams `claude -p --output-format stream-json`, shows each helper/subagent step as it
 > L99: - The agent is powered by Anthropic's Claude via the Claude Code CLI; you need your own Claude plan.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kumarjayaranga/Agent-Pepa 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `510c909470c4` · [字段定义](../../DATASET.md)*

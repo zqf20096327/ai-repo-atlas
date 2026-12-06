@@ -1,6 +1,6 @@
 # fjgbue/claude-delegator-deepseek-mcp
 
-⭐ 52 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/fjgbue/claude-delegator-deepseek-mcp) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/fjgbue/claude-delegator-deepseek-mcp) · 个人维护
 
 **Claude Code 的 MCP 委派服务器：把重 token 任务转给低价模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fjgbue/claude-delegator-deepseek-mcp 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 45 --> 53
-    line [48, 46, 49, 50, 51, 52, 52]
+    title "fjgbue/claude-delegator-deepseek-mcp 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 45 --> 54
+    line [46, 49, 50, 51, 52, 53]
 ```
 
-2026-11-02 48 → 2026-12-05 52（+4）
+2026-11-06 46 → 2026-12-06 53（+7）
 
 
 ---

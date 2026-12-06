@@ -1,6 +1,6 @@
 # THUROI0787/absent-author
 
-⭐ 148 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/THUROI0787/absent-author) · [官网](https://thuroi0787.github.io/absent-author/) · 组织维护 · 中文 README
+⭐ 138 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/THUROI0787/absent-author) · [官网](https://thuroi0787.github.io/absent-author/) · 组织维护 · 中文 README
 
 **给作者与审稿人用的 AI 代写论文识别证据库与 agent 技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "THUROI0787/absent-author 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 144 --> 152
-    line [146, 145, 147, 148, 149, 150, 149, 150, 151, 148, 148]
+    title "THUROI0787/absent-author 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 137 --> 152
+    line [145, 147, 148, 149, 150, 149, 150, 151, 148, 138]
 ```
 
-2026-11-02 146 → 2026-12-05 148（+2）
+2026-11-06 145 → 2026-12-06 138（-7）
 
 
 ---

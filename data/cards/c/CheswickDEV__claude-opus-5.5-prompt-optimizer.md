@@ -1,6 +1,6 @@
 # CheswickDEV/claude-opus-5.5-prompt-optimizer
 
-⭐ 3 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/CheswickDEV/claude-opus-5.5-prompt-optimizer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Claude Opus 5.5 用户的提示词优化 skill：生成带出处规则引用的最终 prompt**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # huggingface/s2-cli
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/s2-cli) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/s2-cli) · 组织维护
 
 **查询 Semantic Scholar 的只读命令行客户端，供人类与编码 agent 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/s2-cli 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-02 31 → 2026-12-05 31（+0）
+2026-11-06 31 → 2026-12-06 32（+1）
 
 
 ---

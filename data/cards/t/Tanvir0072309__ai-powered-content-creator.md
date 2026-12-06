@@ -45,13 +45,13 @@ PsychClips 是面向印地语/乌尔都语内容创作者的本地 Flask Web 应
 
 ```mermaid
 xychart-beta
-    title "Tanvir0072309/ai-powered-content-creator 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Tanvir0072309/ai-powered-content-creator 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 13, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-02 13 → 2026-12-05 13（+0）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yaowenhu-pm/ai-product-playbook
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yaowenhu-pm/ai-product-playbook) · [官网](https://yaowenhu-pm.github.io/ai-product-playbook/) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yaowenhu-pm/ai-product-playbook) · [官网](https://yaowenhu-pm.github.io/ai-product-playbook/) · 个人维护 · 中文 README
 
 **面向 AI 产品经理的在线实践手册：模型、Agent、产品三层方法**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yaowenhu-pm/ai-product-playbook 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-02 12 → 2026-12-05 13（+1）
+2026-11-06 12 → 2026-12-06 14（+2）
 
 
 ---

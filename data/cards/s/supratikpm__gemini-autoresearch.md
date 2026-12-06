@@ -1,6 +1,6 @@
 # supratikpm/gemini-autoresearch
 
-⭐ 48 · JavaScript · 推送 2026-03-27 · [GitHub](https://github.com/supratikpm/gemini-autoresearch) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · 推送 2026-03-27 · [GitHub](https://github.com/supratikpm/gemini-autoresearch) · 个人维护 · 中文 README
 
 **Gemini CLI 自主迭代改进技能：设定目标后整夜自动实验并保留增益**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "supratikpm/gemini-autoresearch 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 45 --> 49
-    line [46, 47, 48]
+    title "supratikpm/gemini-autoresearch 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 45 --> 51
+    line [46, 47, 48, 50]
 ```
 
-2026-11-02 46 → 2026-12-05 48（+2）
+2026-11-06 46 → 2026-12-06 50（+4）
 
 
 ---

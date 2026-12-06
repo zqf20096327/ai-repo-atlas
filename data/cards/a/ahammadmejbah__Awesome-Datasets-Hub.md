@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahammadmejbah/Awesome-Datasets-Hub 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "ahammadmejbah/Awesome-Datasets-Hub 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 148 --> 151
-    line [150, 149, 150, 150]
+    line [149, 150, 150]
 ```
 
-2026-11-02 150 → 2026-12-05 150（+0）
+2026-11-06 149 → 2026-12-06 150（+1）
 
 
 ---

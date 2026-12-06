@@ -1,6 +1,6 @@
 # modelplan/modelplan
 
-⭐ 41 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护
+⭐ 41 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护
 
 **为 AI 编码用户推荐模型、推理档位与套餐用量的工具集**
 
@@ -45,13 +45,13 @@ ModelPlan 从公开基准与官方页面构建经校验的发布数据，回答�
 
 ```mermaid
 xychart-beta
-    title "modelplan/modelplan 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "modelplan/modelplan 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 40 --> 43
-    line [41, 42, 41, 41]
+    line [42, 41, 41]
 ```
 
-2026-11-02 41 → 2026-12-05 41（+0）
+2026-11-06 42 → 2026-12-06 41（-1）
 
 
 ---

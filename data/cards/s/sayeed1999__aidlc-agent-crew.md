@@ -40,6 +40,18 @@
 > L3: Nine working agents, an orchestrator, and sixteen skills take an MVP from a one-line idea to a ship decision. This r
 > L26: Installs the agents and skills for **Claude Code, Cursor, VS Code Copilot, OpenCode**, and other compatible agents.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sayeed1999/aidlc-agent-crew 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1c0b6d891a76` · [字段定义](../../DATASET.md)*

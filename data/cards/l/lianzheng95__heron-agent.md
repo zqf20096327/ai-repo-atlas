@@ -1,6 +1,6 @@
 # lianzheng95/heron-agent
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lianzheng95/heron-agent) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lianzheng95/heron-agent) · 个人维护 · 中文 README
 
 **本地常驻个人 AI Agent 框架：盯信息源、出日报、记住你**
 
@@ -40,6 +40,18 @@
 
 > L25: **Heron** 是一个 **本地优先（Local-First）、7×24 常驻运行（Always-On）** 的个人 AI Agent 开源框架。
 > L100: 2. 在左侧栏 **系统 → 设置** 中填写你的模型 API Key（支持 DeepSeek 与 Anthropic；也可先开启「演示模式」零成本体验）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lianzheng95/heron-agent 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-05 5 → 2026-12-06 6（+1）
 
 
 ---

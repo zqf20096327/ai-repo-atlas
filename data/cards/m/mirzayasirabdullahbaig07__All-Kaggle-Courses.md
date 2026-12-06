@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mirzayasirabdullahbaig07/All-Kaggle-Courses 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-05"]
+    title "mirzayasirabdullahbaig07/All-Kaggle-Courses 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-12-06"]
     y-axis "stars" 44 --> 48
-    line [47, 45, 47, 46, 46]
+    line [45, 47, 46, 46]
 ```
 
-2026-11-02 47 → 2026-12-05 46（-1）
+2026-11-06 45 → 2026-12-06 46（+1）
 
 
 ---

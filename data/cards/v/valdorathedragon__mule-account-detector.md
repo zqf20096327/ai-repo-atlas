@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "valdorathedragon/mule-account-detector 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-05"]
+    x-axis ["2026-11-19", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-19 3 → 2026-12-05 3（+0）
+2026-11-19 3 → 2026-12-06 3（+0）
 
 
 ---

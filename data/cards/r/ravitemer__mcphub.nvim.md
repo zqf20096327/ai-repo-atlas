@@ -1,6 +1,6 @@
 # ravitemer/mcphub.nvim
 
-⭐ 1,795 · Lua · MIT · 推送 2026-01-18 · [GitHub](https://github.com/ravitemer/mcphub.nvim) · [官网](https://ravitemer.github.io/mcphub.nvim/) · 个人维护
+⭐ 1,794 · Lua · MIT · 推送 2026-01-18 · [GitHub](https://github.com/ravitemer/mcphub.nvim) · [官网](https://ravitemer.github.io/mcphub.nvim/) · 个人维护
 
 **Neovim 的 MCP 客户端：统一管理并接入 MCP 服务器到聊天插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ravitemer/mcphub.nvim 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05"]
+    title "ravitemer/mcphub.nvim 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-06"]
     y-axis "stars" 1787 --> 1796
-    line [1790, 1788, 1791, 1792, 1791, 1793, 1794, 1795, 1795]
+    line [1788, 1791, 1792, 1791, 1793, 1794, 1795, 1794]
 ```
 
-2026-11-02 1,790 → 2026-12-05 1,795（+5）
+2026-11-06 1,788 → 2026-12-06 1,794（+6）
 
 
 ---

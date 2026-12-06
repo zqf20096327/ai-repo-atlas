@@ -44,12 +44,12 @@ Nitric 官方示例仓库，收录 TypeScript/JavaScript、Python、Dart、Go �
 ```mermaid
 xychart-beta
     title "nitrictech/examples 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-02 30 → 2026-12-05 30（+0）
+2026-11-06 30 → 2026-12-06 30（+0）
 
 
 ---

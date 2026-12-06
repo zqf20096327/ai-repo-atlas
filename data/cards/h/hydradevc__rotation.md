@@ -1,6 +1,6 @@
 # hydradevc/rotation
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/hydradevc/rotation) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/hydradevc/rotation) · 个人维护
 
 **自托管 API key 轮换池网关：多 key 合成一个端点**
 
@@ -46,12 +46,12 @@ HYDRA 是一个 Node.js 编写的自托管密钥轮换代理：将多个 OpenAI 
 ```mermaid
 xychart-beta
     title "hydradevc/rotation 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-25 3 → 2026-12-05 3（+0）
+2026-11-25 3 → 2026-12-06 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # stanislavkozlovski/dclaude
 
-⭐ 16 · Python · 推送 2026-12-04 · [GitHub](https://github.com/stanislavkozlovski/dclaude) · 个人维护
+⭐ 16 · Python · 推送 2026-12-05 · [GitHub](https://github.com/stanislavkozlovski/dclaude) · 个人维护
 
 **在 Docker 容器内全权限运行 Claude Code / Codex 的封装器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "stanislavkozlovski/dclaude 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "stanislavkozlovski/dclaude 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 14 --> 17
-    line [16, 15, 16, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-02 16 → 2026-12-05 16（+0）
+2026-11-06 15 → 2026-12-06 16（+1）
 
 
 ---

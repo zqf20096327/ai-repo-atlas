@@ -1,10 +1,10 @@
 # ModelCloud/GPTQModel
 
-⭐ 1,297 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
+⭐ 1,297 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
 
-**面向 LLM 开发者的多后端量化压缩与推理工具包**
+**面向多硬件的 LLM 量化压缩与推理工具包**
 
-LLM 量化平台：提供 GPTQ、AWQ、EXL3、NVFP4 等多种量化方法，覆盖校准数据管理、断点续跑、按层保存检查点、打包为 GGUF 单文件运行时等流程，并通过 Marlin、EXL3 等 kernel 在 CUDA、ROCm、XPU、Metal 及多种 NPU/CPU 上执行量化推理。以 PyPI 包发布，含 gptqmodel 命令行工具（doctor 环境检查），文档站点与量化指南齐备。面向需要压缩和部署大模型的开发者。
+GPTQModel 是一个可扩展的 LLM 量化平台，提供压缩、校准、评估与量化模型运行能力，覆盖 Nvidia CUDA、AMD ROCm、Intel XPU、Tenstorrent、华为昇腾 NPU 及多平台 CPU。内置 GPTQ、AWQ、EXL3、NVFP4、SINQ 等多种量化方法，支持校准中断续跑、逐层保存、KV-cache 量化，并通过 package() API 将量化检查点打包为 llama.cpp 兼容的 GGUF 单文件容器。以 PyPI 包分发，提供 gptqmodel 命令行 doctor 环境检查。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ LLM 量化平台：提供 GPTQ、AWQ、EXL3、NVFP4 等多种量化方法，覆�
 
 ## 能力要点
 
-- 多量化方法：GPTQ/AWQ/EXL3/NVFP4/SINQ/TWLA 等
-- package() API 将量化检查点打包为 llama.cpp GGUF 单文件
-- 跨硬件后端：CUDA、ROCm、Metal、Tenstorrent、Apple silicon
-- 校准激活可溢写到磁盘（spill_path）降低显存/内存占用
+- 多种量化方法（GPTQ/AWQ/EXL3/NVFP4/SINQ/TWLA 等）与校准数据集管理（DataShoal）
+- 量化任务支持子集粒度断点续跑，产出位级一致的检查点
+- package() API 将量化检查点打包为 llama.cpp 字节一致的 .gguf 单文件容器
+- 支持 CUDA、ROCm、Metal、Tenstorrent、昇腾 NPU 与 CPU 多后端推理
 
 ## 适用场景
 
-- 把大模型量化到 2-8 bit 以降低显存占用
-- 将量化检查点打包成 GGUF 供 llama.cpp 运行
-- 在 AMD ROCm 或国产 NPU 环境下做量化推理
+- 将大模型量化到 2-8 bit 以降低显存占用后本地运行
+- 为 llama.cpp/vLLM/SGLang 等运行时准备量化检查点
+- 在 AMD ROCm 或国产 NPU 环境做量化推理
+- 校准中断后从检查点恢复量化任务
 
 ## 场景标签
 
@@ -38,20 +39,20 @@ LLM 量化平台：提供 GPTQ、AWQ、EXL3、NVFP4 等多种量化方法，覆�
 ## 证据(README 行号)
 
 > L3:  An extensible platform for LLM quantization. Compress, evaluate, and run models across supported GPUs, accelerators
-> L33: - **New `package()` API:** `gptqmodel.package(PackageConfig)` converts a quantized checkpoint into a single-file ru
+> L34: - **New `package()` API:** `gptqmodel.package(PackageConfig)` converts a quantized checkpoint into a single-file ru
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ModelCloud/GPTQModel 星数(近 16 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-06"]
     y-axis "stars" 1275 --> 1300
-    line [1284, 1277, 1288, 1289, 1290, 1289, 1290, 1291, 1292, 1293, 1295, 1294, 1295, 1296, 1298, 1297]
+    line [1277, 1288, 1289, 1290, 1289, 1290, 1291, 1292, 1293, 1295, 1294, 1295, 1296, 1298, 1297, 1297]
 ```
 
-2026-11-02 1,284 → 2026-12-05 1,297（+13）
+2026-11-06 1,277 → 2026-12-06 1,297（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e26f3c090f99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `14e64252b8f1` · [字段定义](../../DATASET.md)*

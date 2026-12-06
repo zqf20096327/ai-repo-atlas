@@ -1,6 +1,6 @@
 # YushawnChen/jd-collector
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/YushawnChen/jd-collector) · [官网](https://yushawnchen.github.io/jd-collector/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/YushawnChen/jd-collector) · [官网](https://yushawnchen.github.io/jd-collector/) · 个人维护 · 中文 README
 
 **求职者一键收集职位描述到本地文件，供 AI 分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YushawnChen/jd-collector 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    x-axis ["2026-12-02", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-05 3（+0）
+2026-12-02 3 → 2026-12-06 3（+0）
 
 
 ---

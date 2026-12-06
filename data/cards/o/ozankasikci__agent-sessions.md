@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ozankasikci/agent-sessions 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "ozankasikci/agent-sessions 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 80 --> 83
-    line [81, 82]
+    line [81, 82, 82]
 ```
 
-2026-11-02 81 → 2026-12-05 82（+1）
+2026-11-06 81 → 2026-12-06 82（+1）
 
 
 ---

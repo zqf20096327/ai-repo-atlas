@@ -1,6 +1,6 @@
 # LynchzDEV/ai-auto-trader-ahh
 
-⭐ 18 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LynchzDEV/ai-auto-trader-ahh) · [官网](https://demo-trade.lynchz.dev/) · 个人维护 · 中文 README
+⭐ 18 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/LynchzDEV/ai-auto-trader-ahh) · [官网](https://demo-trade.lynchz.dev/) · 个人维护 · 中文 README
 
 **多 AI 辩论共识驱动的币安合约自动交易平台**
 
@@ -46,12 +46,12 @@ Go 后端 + React 前端的加密货币合约自动交易系统：以固定周�
 ```mermaid
 xychart-beta
     title "LynchzDEV/ai-auto-trader-ahh 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-06"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-02 16 → 2026-12-05 18（+2）
+2026-11-06 16 → 2026-12-06 18（+2）
 
 
 ---

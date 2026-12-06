@@ -1,6 +1,6 @@
 # jmerelnyc/Photo-agents
 
-⭐ 627 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/jmerelnyc/Photo-agents) · 组织维护
+⭐ 626 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/jmerelnyc/Photo-agents) · 组织维护
 
 **视觉感知驱动的自主 LLM agent 运行时框架**
 
@@ -45,13 +45,13 @@ Photo Agents 是一个 Python 包形式的 agent 运行时，实现感知→推�
 
 ```mermaid
 xychart-beta
-    title "jmerelnyc/Photo-agents 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 624 --> 669
-    line [665, 666, 651, 650, 627, 627]
+    title "jmerelnyc/Photo-agents 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 622 --> 670
+    line [666, 651, 650, 627, 626]
 ```
 
-2026-11-02 665 → 2026-12-05 627（-38）
+2026-11-06 666 → 2026-12-06 626（-40）
 
 
 ---

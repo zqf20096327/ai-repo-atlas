@@ -1,6 +1,6 @@
 # lambdalisue/nvim-aibo
 
-⭐ 86 · Lua · MIT · 推送 2026-07-07 · [GitHub](https://github.com/lambdalisue/nvim-aibo) · 个人维护
+⭐ 86 · Lua · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lambdalisue/nvim-aibo) · 个人维护
 
 **Neovim 插件：在编辑器内集成并编排 AI CLI 助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lambdalisue/nvim-aibo 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "lambdalisue/nvim-aibo 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 85 --> 88
-    line [86, 87, 86, 86]
+    line [87, 86, 86]
 ```
 
-2026-11-02 86 → 2026-12-05 86（+0）
+2026-11-06 87 → 2026-12-06 86（-1）
 
 
 ---

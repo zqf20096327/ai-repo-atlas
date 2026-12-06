@@ -1,6 +1,6 @@
 # pathintegral-institute/mcpm.sh
 
-⭐ 1,028 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/pathintegral-institute/mcpm.sh) · [官网](https://mcpm.sh/) · 组织维护 · 中文 README
+⭐ 1,029 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/pathintegral-institute/mcpm.sh) · [官网](https://mcpm.sh/) · 组织维护 · 中文 README
 
 **面向各 MCP 客户端的 MCP 服务器包管理与注册表 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pathintegral-institute/mcpm.sh 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05"]
+    title "pathintegral-institute/mcpm.sh 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-06"]
     y-axis "stars" 1013 --> 1030
-    line [1019, 1014, 1021, 1023, 1025, 1026, 1027, 1028, 1029, 1028, 1028]
+    line [1014, 1021, 1023, 1025, 1026, 1027, 1028, 1029, 1028, 1029]
 ```
 
-2026-11-02 1,019 → 2026-12-05 1,028（+9）
+2026-11-06 1,014 → 2026-12-06 1,029（+15）
 
 
 ---

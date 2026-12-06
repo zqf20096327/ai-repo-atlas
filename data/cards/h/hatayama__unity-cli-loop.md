@@ -1,10 +1,10 @@
 # hatayama/unity-cli-loop
 
-⭐ 612 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hatayama/unity-cli-loop) · 个人维护
+⭐ 610 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hatayama/unity-cli-loop) · 个人维护
 
-**让 LLM 工具通过 CLI 编译、测试并操作 Unity 项目的集成工具**
+**让 LLM 工具通过 CLI/MCP 驱动 Unity 编辑器编译、测试与操作**
 
-Unity CLI Loop（uloop）是一个 Unity 集成工具，使 AI agent 能在已有 Unity 项目中自主完成编译、运行 Test Runner、读取日志、编辑场景、截图核对 UI、在 Play Mode 中操作新功能等任务。核心工具包括 compile、run-tests、get-logs、pause-point（不改动代码即可在源码行暂停并读取变量）、hot-reload（不重编译即替换方法体）、execute-dynamic-code、模拟鼠标键盘输入与输入回放等。V3 起无需 Node.js 配置或端口管理，提供 CLI 自动更新与按项目选版本。支持 Unity 2022.3+，仅限 Editor 内使用。
+Unity 集成工具（uloop 命令），供 Claude Code、Cursor、Codex、GitHub Copilot 等 LLM 工具以 CLI/MCP 方式驱动已有 Unity 项目：编译并读取错误、运行 Test Runner、检索日志与对话框、编辑场景、截图校验 UI、PlayMode 中模拟键鼠与录制/回放输入，并支持不重编译的热重载与在任意源码行暂停读取变量。V3 起无需 Node.js 环境与端口管理，支持按项目选择 CLI 版本。与官方 Unity CLI 分工不同：uloop 专注打开的 Editor 内的循环，支持 Unity 2022.3+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Unity CLI Loop（uloop）是一个 Unity 集成工具，使 AI agent 能在已�
 
 ## 能力要点
 
-- pause-point 支持不编辑代码在任意源码行暂停并读取当时变量
-- hot-reload 无需属性标记即可在 Edit/Play Mode 替换方法体、新增成员与类
-- PlayMode 自动化测试：模拟鼠标/键盘、拖拽、回放录制输入并核验游戏行为
-- screenshot 可标注可点击 UI 元素与 3D 碰撞体的点击坐标
+- AI 自主编译、测试、读日志并定位问题（pause-point 可不改动代码在源码行暂停读变量）
+- hot-reload 无需属性标记即可在 Play Mode 中应用方法体修改
+- PlayMode 自动化测试：模拟鼠标/键盘、回放录制输入、截图并标注可点击 UI 坐标
+- 提供与官方 Unity CLI 的逐任务对比表（多项实测数据）
 
 ## 适用场景
 
-- 让 Claude Code 等 LLM 工具在 Unity 项目中自主完成编译—测试—修错循环
-- AI 通过截图核对并调整 UI 布局
-- 录制并回放 Play Mode 输入做自动化游戏行为验证
+- 让 AI agent 在已有 Unity 项目中自主完成编辑-编译-测试循环
+- 通过对话指令搭建场景、操作对象并依据截图调整 UI
+- AI 驱动 PlayMode 测试：点击按钮、拖拽元素、回放输入验证游戏行为
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@ Unity CLI Loop（uloop）是一个 Unity 集成工具，使 AI agent 能在已�
 
 ```mermaid
 xychart-beta
-    title "hatayama/unity-cli-loop 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "hatayama/unity-cli-loop 星数(近 12 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 582 --> 614
-    line [588, 584, 597, 598, 600, 601, 602, 603, 605, 606, 609, 612, 612]
+    line [584, 597, 598, 600, 601, 602, 603, 605, 606, 609, 612, 610]
 ```
 
-2026-11-02 588 → 2026-12-05 612（+24）
+2026-11-06 584 → 2026-12-06 610（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `dd00486b5d4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `4ee08339138d` · [字段定义](../../DATASET.md)*

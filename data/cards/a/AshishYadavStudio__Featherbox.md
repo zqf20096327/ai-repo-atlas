@@ -1,6 +1,6 @@
 # AshishYadavStudio/Featherbox
 
-⭐ 5 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AshishYadavStudio/Featherbox) · [官网](https://ashishyadavstudio.github.io/Featherbox/) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AshishYadavStudio/Featherbox) · [官网](https://ashishyadavstudio.github.io/Featherbox/) · 个人维护 · 中文 README
 
 **低显存 PC 本地运行文本/图像/视频/语音 AI 的桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AshishYadavStudio/Featherbox 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-27 3 → 2026-12-05 5（+2）
+2026-11-27 3 → 2026-12-06 5（+2）
 
 
 ---

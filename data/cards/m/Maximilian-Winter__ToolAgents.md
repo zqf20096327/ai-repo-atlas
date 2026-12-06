@@ -45,12 +45,12 @@ Python 框架，面向开发者构建函数调用（function-calling）agent：�
 ```mermaid
 xychart-beta
     title "Maximilian-Winter/ToolAgents 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-02 39 → 2026-12-05 39（+0）
+2026-11-06 39 → 2026-12-06 39（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # supermemoryai/memorybench
 
-⭐ 339 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
+⭐ 339 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
 
 **可插拔评测框架：横向评测记忆/上下文系统与 RAG 表现**
 
@@ -45,13 +45,13 @@ supermemoryai 维护的评测基准框架，面向评估对话记忆与 RAG 系�
 
 ```mermaid
 xychart-beta
-    title "supermemoryai/memorybench 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "supermemoryai/memorybench 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 330 --> 340
-    line [334, 331, 334, 335, 336, 338, 337, 338, 339, 339]
+    line [331, 334, 335, 336, 338, 337, 338, 339, 339]
 ```
 
-2026-11-02 334 → 2026-12-05 339（+5）
+2026-11-06 331 → 2026-12-06 339（+8）
 
 
 ---

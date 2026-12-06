@@ -1,6 +1,6 @@
 # zc-alexfan/hold
 
-⭐ 498 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/zc-alexfan/hold) · [官网](https://zc-alexfan.github.io/hold) · 组织维护
+⭐ 499 · Python · MIT · 推送 2026-03-10 · [GitHub](https://github.com/zc-alexfan/hold) · [官网](https://zc-alexfan.github.io/hold) · 组织维护
 
 **CVPR'24 方法：单目视频免模板联合重建手与物体 3D**
 
@@ -45,12 +45,12 @@ HOLD 是 CVPR 2024 Highlight 论文的官方仓库，提供从单目视频联合
 ```mermaid
 xychart-beta
     title "zc-alexfan/hold 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 493 --> 499
-    line [494, 496, 497, 498, 498]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 493 --> 500
+    line [494, 496, 497, 498, 499]
 ```
 
-2026-11-02 494 → 2026-12-05 498（+4）
+2026-11-06 494 → 2026-12-06 499（+5）
 
 
 ---

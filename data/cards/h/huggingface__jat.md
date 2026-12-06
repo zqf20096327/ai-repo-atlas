@@ -1,6 +1,6 @@
 # huggingface/jat
 
-⭐ 187 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/jat) · 组织维护
+⭐ 186 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/jat) · 组织维护
 
 **多任务深度强化学习 Transformer 智能体（JAT）**
 
@@ -44,13 +44,13 @@ Hugging Face 团队发布的多用途 Transformer 智能体 JAT：在 Atari 57�
 
 ```mermaid
 xychart-beta
-    title "huggingface/jat 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "huggingface/jat 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 185 --> 188
-    line [187, 186, 187, 187]
+    line [186, 187, 186]
 ```
 
-2026-11-02 187 → 2026-12-05 187（+0）
+2026-11-06 186 → 2026-12-06 186（+0）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mdayan8/everything-about-loop-engineering 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
+    title "mdayan8/everything-about-loop-engineering 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
     y-axis "stars" 17 --> 22
-    line [19, 18, 20, 21, 21]
+    line [18, 20, 21, 21]
 ```
 
-2026-11-02 19 → 2026-12-05 21（+2）
+2026-11-06 18 → 2026-12-06 21（+3）
 
 
 ---

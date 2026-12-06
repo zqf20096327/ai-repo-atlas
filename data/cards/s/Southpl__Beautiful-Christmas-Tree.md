@@ -1,6 +1,6 @@
 # Southpl/Beautiful-Christmas-Tree
 
-⭐ 24 · TypeScript · 推送 2025-12-09 · [GitHub](https://github.com/Southpl/Beautiful-Christmas-Tree) · [官网](https://grand-luxury-interactive-christmas-tree-419500384002.us-west1.run.app) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI Studio 导出的交互式网页圣诞树，支持手势/鼠标交互与自定义图片**
 

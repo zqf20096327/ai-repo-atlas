@@ -1,6 +1,6 @@
 # Corning-AI/PCBai
 
-⭐ 32 · 推送 2026-01-05 · [GitHub](https://github.com/Corning-AI/PCBai) · 组织维护
+⭐ 33 · 推送 2026-01-05 · [GitHub](https://github.com/Corning-AI/PCBai) · 组织维护
 
 **对话式 PCB 设计 agent：用自然语言生成与优化电路板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Corning-AI/PCBai 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-06", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-02 31 → 2026-12-05 32（+1）
+2026-11-06 31 → 2026-12-06 33（+2）
 
 
 ---

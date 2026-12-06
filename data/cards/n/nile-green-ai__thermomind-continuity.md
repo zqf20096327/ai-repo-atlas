@@ -44,13 +44,13 @@ thermomind-continuity 是一个包裹现有 LLM 客户端的记忆层 SDK：以 
 
 ```mermaid
 xychart-beta
-    title "nile-green-ai/thermomind-continuity 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "nile-green-ai/thermomind-continuity 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-02 11 → 2026-12-05 12（+1）
+2026-11-06 11 → 2026-12-06 12（+1）
 
 
 ---

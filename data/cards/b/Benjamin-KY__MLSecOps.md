@@ -1,6 +1,6 @@
 # Benjamin-KY/MLSecOps
 
-⭐ 43 · 推送 2026-07-10 · [GitHub](https://github.com/Benjamin-KY/MLSecOps) · 个人维护
+⭐ 42 · 推送 2026-07-10 · [GitHub](https://github.com/Benjamin-KY/MLSecOps) · 个人维护
 
 **MLSecOps（AI/ML 安全运营）策展资源清单：框架、组织与工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Benjamin-KY/MLSecOps 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 41 --> 44
+    line [43, 42]
 ```
 
-2026-11-02 43 → 2026-12-05 43（+0）
+2026-11-06 43 → 2026-12-06 42（-1）
 
 
 ---

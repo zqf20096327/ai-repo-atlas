@@ -1,6 +1,6 @@
 # inference-gateway/adl-cli
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/inference-gateway/adl-cli) · [官网](https://github.com/inference-gateway) · 组织维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/inference-gateway/adl-cli) · [官网](https://github.com/inference-gateway) · 组织维护
 
 **从 YAML 定义生成 A2A 协议 Agent 服务端脚手架的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inference-gateway/adl-cli 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-27", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-27", "2026-12-06"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-02 15 → 2026-12-05 16（+1）
+2026-11-06 15 → 2026-12-06 16（+1）
 
 
 ---

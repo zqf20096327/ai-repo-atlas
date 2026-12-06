@@ -1,6 +1,6 @@
 # nameforjt-afk/session-knowledge
 
-⭐ 307 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/nameforjt-afk/session-knowledge) · 个人维护 · 中文 README
+⭐ 240 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/nameforjt-afk/session-knowledge) · 个人维护 · 中文 README
 
 **把 Claude Code 会话历史索引成可搜索的本地知识库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nameforjt-afk/session-knowledge 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
-    y-axis "stars" 304 --> 308
-    line [306, 305, 306, 307, 307]
+    title "nameforjt-afk/session-knowledge 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    y-axis "stars" 234 --> 313
+    line [305, 306, 307, 240]
 ```
 
-2026-11-02 306 → 2026-12-05 307（+1）
+2026-11-06 305 → 2026-12-06 240（-65）
 
 
 ---

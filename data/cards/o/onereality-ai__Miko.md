@@ -41,6 +41,18 @@
 > L15: **Miko** is a real-time, interactive AI companion designed to live on your Windows desktop. She pairs local Large L
 > L19: Miko features an animated borderless 3D Unity desktop avatar (`Miko_desktop`), persistent human-like conversation m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "onereality-ai/Miko 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 296 --> 298
+    line [297, 297]
+```
+
+2026-12-05 297 → 2026-12-06 297（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `59109c2f86ee` · [字段定义](../../DATASET.md)*

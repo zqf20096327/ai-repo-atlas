@@ -1,6 +1,6 @@
 # nekko-labs/nekko-agent
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nekko-labs/nekko-agent) · [官网](https://nekkoagent.com) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nekko-labs/nekko-agent) · [官网](https://nekkoagent.com) · 组织维护
 
 **本地运行的私有 AI 代理与内置模型服务器桌面应用**
 
@@ -41,6 +41,18 @@
 > L3: **nekkoagent.com** · The personal, local AI agent you can trust: private local AI and a built-in model server in one
 > L17: - **Fast local models.** Search, download and run models from Hugging Face with the built-in Local Model Server, or
 > L24: - **CLI and MCP.** Drive the same engine from Claude Code, Codex, Cursor or any MCP client. See CLI and MCP.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nekko-labs/nekko-agent 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-05 20 → 2026-12-06 20（+0）
 
 
 ---

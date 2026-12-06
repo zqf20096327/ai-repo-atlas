@@ -44,12 +44,12 @@ Devinterview.io 维护的神经网络面试问答知识库，覆盖神经元结�
 ```mermaid
 xychart-beta
     title "Devinterview-io/neural-networks-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-02 15 → 2026-12-05 15（+0）
+2026-11-06 15 → 2026-12-06 15（+0）
 
 
 ---

@@ -38,6 +38,18 @@ lucidrains 发布的 DexMimicAnything 论文代码实现仓库，论文出自 Wu
 > L3: Implementation of DexMimicAnything, Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations, ou
 > L9:     title   = {DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations},
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucidrains/dex-mimic-anything 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `0eda4a485326` · [字段定义](../../DATASET.md)*

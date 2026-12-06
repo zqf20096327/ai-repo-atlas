@@ -1,6 +1,6 @@
 # hamzaehsan97/Speech_Recognition_CNN
 
-⭐ 10 · Python · 推送 2026-12-03 · [GitHub](https://github.com/hamzaehsan97/Speech_Recognition_CNN) · 个人维护
+⭐ 10 · Python · 推送 2026-12-05 · [GitHub](https://github.com/hamzaehsan97/Speech_Recognition_CNN) · 个人维护
 
 **用 Keras CNN 构建语音识别模型的开发者项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hamzaehsan97/Speech_Recognition_CNN 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

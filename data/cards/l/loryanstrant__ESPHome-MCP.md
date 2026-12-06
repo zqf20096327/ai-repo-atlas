@@ -1,6 +1,6 @@
 # loryanstrant/ESPHome-MCP
 
-⭐ 39 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/loryanstrant/ESPHome-MCP) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/loryanstrant/ESPHome-MCP) · 个人维护
 
 **对接 ESPHome Device Builder 仪表盘的 MCP 服务器（17 个工具）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "loryanstrant/ESPHome-MCP 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 32 --> 40
-    line [36, 33, 36, 37, 38, 39, 39]
+    title "loryanstrant/ESPHome-MCP 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 32 --> 41
+    line [33, 36, 37, 38, 39, 40]
 ```
 
-2026-11-02 36 → 2026-12-05 39（+3）
+2026-11-06 33 → 2026-12-06 40（+7）
 
 
 ---

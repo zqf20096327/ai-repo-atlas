@@ -1,6 +1,6 @@
 # Yehua-1145/Arkstar-Host
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Yehua-1145/Arkstar-Host) · [官网](https://yehua-1145.github.io/Arkstar Host/) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Yehua-1145/Arkstar-Host) · [官网](https://yehua-1145.github.io/Arkstar Host/) · 个人维护 · 中文 README
 
 **免 root 在旧安卓手机上托管 QQ 聊天机器人框架的 APK 宿主**
 
@@ -40,6 +40,18 @@
 > L20: Arkstar Host 是中间那一层：**它不实现机器人逻辑，只当宿主**——
 > L27: │  · 容器：内置 PRoot Ubuntu，免 root / 免 Shizuku  │
 > L68: 4. 控制 → 模型：填 OpenAI 兼容的 Key，点「测当前模型」
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yehua-1145/Arkstar-Host 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-05 6 → 2026-12-06 6（+0）
 
 
 ---

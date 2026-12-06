@@ -1,6 +1,6 @@
 # billingsmoore/MLotsawa
 
-⭐ 14 · Jupyter Notebook · 推送 2026-07-18 · [GitHub](https://github.com/billingsmoore/MLotsawa) · 个人维护
+⭐ 15 · Jupyter Notebook · 推送 2026-07-18 · [GitHub](https://github.com/billingsmoore/MLotsawa) · 个人维护
 
 **文学藏文译英文的边缘设备神经翻译项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "billingsmoore/MLotsawa 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # thu-nics/MARSHAL
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/thu-nics/MARSHAL) · [官网](https://thu-nics.github.io/MARSHAL/) · 组织维护 · 中文 README
+⭐ 62 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/thu-nics/MARSHAL) · [官网](https://thu-nics.github.io/MARSHAL/) · 组织维护 · 中文 README
 
 **多智能体博弈自博弈强化学习框架：训练战略性 LLM**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thu-nics/MARSHAL 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 56 --> 62
-    line [58, 57, 59, 60, 61, 61]
+    title "thu-nics/MARSHAL 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 56 --> 63
+    line [57, 59, 60, 61, 62]
 ```
 
-2026-11-02 58 → 2026-12-05 61（+3）
+2026-11-06 57 → 2026-12-06 62（+5）
 
 
 ---

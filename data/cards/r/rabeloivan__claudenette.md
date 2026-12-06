@@ -42,6 +42,18 @@
 > L7: Claudenette is a test harness, not just an output diff. For C projects it compiles
 > L12: Made by a 42 student, for 42 students.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rabeloivan/claudenette 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-05 7 → 2026-12-06 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `c4fa461c8e24` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # CMU-SAFARI/Pythia
 
-⭐ 176 · C++ · MIT · 推送 2026-05-27 · [GitHub](https://github.com/CMU-SAFARI/Pythia) · [官网](https://arxiv.org/pdf/2109.12021.pdf) · 组织维护
+⭐ 177 · C++ · MIT · 推送 2026-05-27 · [GitHub](https://github.com/CMU-SAFARI/Pythia) · [官网](https://arxiv.org/pdf/2109.12021.pdf) · 组织维护
 
 **强化学习硬件预取框架：在 ChampSim 中生成预取决策**
 
@@ -46,12 +46,12 @@ CMU SAFARI 组发表于 MICRO 2021 的硬件数据预取器研究框架：将硬
 ```mermaid
 xychart-beta
     title "CMU-SAFARI/Pythia 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 173 --> 177
-    line [174, 175, 176, 176]
+    x-axis ["2026-11-06", "2026-11-11", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 173 --> 178
+    line [174, 175, 176, 177]
 ```
 
-2026-11-02 174 → 2026-12-05 176（+2）
+2026-11-06 174 → 2026-12-06 177（+3）
 
 
 ---

@@ -45,13 +45,13 @@ ComfyUI 自定义节点集合：对任意深度图做归一化、修复、着色
 
 ```mermaid
 xychart-beta
-    title "gokayfem/ComfyUI-Depth-Visualization 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 73 --> 76
-    line [75, 74, 74]
+    title "gokayfem/ComfyUI-Depth-Visualization 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-02 75 → 2026-12-05 74（-1）
+2026-11-06 74 → 2026-12-06 74（+0）
 
 
 ---

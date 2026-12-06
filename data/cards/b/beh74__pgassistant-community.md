@@ -1,6 +1,6 @@
 # beh74/pgassistant-community
 
-⭐ 57 · JavaScript · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/beh74/pgassistant-community) · [官网](https://beh74.github.io/pgassistant-blog/) · 个人维护
+⭐ 57 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/beh74/pgassistant-community) · [官网](https://beh74.github.io/pgassistant-blog/) · 个人维护
 
 **面向开发者与 DBA 的 PostgreSQL 持续优化与诊断平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beh74/pgassistant-community 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-02 57 → 2026-12-05 57（+0）
+2026-11-06 57 → 2026-12-06 57（+0）
 
 
 ---

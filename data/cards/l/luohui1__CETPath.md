@@ -1,6 +1,6 @@
 # luohui1/CETPath
 
-⭐ 161 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/luohui1/CETPath) · [官网](https://yingyu-preview.vercel.app) · 个人维护 · 中文 README
+⭐ 199 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/luohui1/CETPath) · [官网](https://yingyu-preview.vercel.app) · 个人维护 · 中文 README
 
 **给四六级/考研/雅思考生的 AI 真题研习与背词工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "luohui1/CETPath 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 42 --> 171
-    line [52, 74, 79, 85, 92, 108, 114, 125, 161]
+    title "luohui1/CETPath 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 38 --> 213
+    line [52, 74, 79, 85, 92, 108, 114, 125, 161, 199]
 ```
 
-2026-11-26 52 → 2026-12-05 161（+109）
+2026-11-26 52 → 2026-12-06 199（+147）
 
 
 ---

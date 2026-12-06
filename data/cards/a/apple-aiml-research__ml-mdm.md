@@ -44,13 +44,13 @@ Apple 研究团队随论文《Matryoshka Diffusion Models》发布的 Python 训
 
 ```mermaid
 xychart-beta
-    title "apple-aiml-research/ml-mdm 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
+    title "apple-aiml-research/ml-mdm 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-06"]
     y-axis "stars" 514 --> 518
-    line [516, 515, 516, 517, 517]
+    line [515, 516, 517, 517]
 ```
 
-2026-11-02 516 → 2026-12-05 517（+1）
+2026-11-06 515 → 2026-12-06 517（+2）
 
 
 ---

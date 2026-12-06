@@ -1,6 +1,6 @@
 # agent-network-protocol/anp
 
-⭐ 360 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/agent-network-protocol/anp) · [官网](https://agent-network-protocol.com/) · 组织维护 · 中文 README
+⭐ 361 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/agent-network-protocol/anp) · [官网](https://agent-network-protocol.com/) · 组织维护 · 中文 README
 
 **为智能体提供互联通信能力的多语言协议 SDK**
 
@@ -45,13 +45,13 @@ AgentConnect 是 Agent Network Protocol（ANP）的多语言 SDK 与参考实现
 
 ```mermaid
 xychart-beta
-    title "agent-network-protocol/anp 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 353 --> 361
-    line [355, 354, 359, 360, 359, 360, 360]
+    title "agent-network-protocol/anp 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 353 --> 362
+    line [354, 359, 360, 359, 360, 361]
 ```
 
-2026-11-02 355 → 2026-12-05 360（+5）
+2026-11-06 354 → 2026-12-06 361（+7）
 
 
 ---

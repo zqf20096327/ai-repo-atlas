@@ -45,13 +45,13 @@ FastAPI + React + PostgreSQL 构建的工单管理仪表盘，仓库描述称其
 
 ```mermaid
 xychart-beta
-    title "sanjay22-s/ai-ticket-system 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "sanjay22-s/ai-ticket-system 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 59 --> 62
-    line [61, 60]
+    line [61, 60, 60]
 ```
 
-2026-11-02 61 → 2026-12-05 60（-1）
+2026-11-06 61 → 2026-12-06 60（-1）
 
 
 ---

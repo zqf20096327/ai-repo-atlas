@@ -1,6 +1,6 @@
 # Calm-D/kaogong-shuati
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Calm-D/kaogong-shuati) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **考公/事业编备考者的本地刷题系统，含 5 个 AI 智能体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

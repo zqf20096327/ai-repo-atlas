@@ -1,6 +1,6 @@
 # doanbactam/awesome-stable-diffusion
 
-⭐ 84 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/doanbactam/awesome-stable-diffusion) · 个人维护
+⭐ 84 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/doanbactam/awesome-stable-diffusion) · 个人维护
 
 **面向图像生成用户的 Stable Diffusion 资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "doanbactam/awesome-stable-diffusion 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-12-05"]
+    title "doanbactam/awesome-stable-diffusion 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-12-06"]
     y-axis "stars" 81 --> 85
-    line [82, 83, 82, 83, 84, 84]
+    line [83, 82, 83, 84, 84]
 ```
 
-2026-11-02 82 → 2026-12-05 84（+2）
+2026-11-06 83 → 2026-12-06 84（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Codrihub/memora
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
 
 **给 AI agent 的自托管长期记忆库，经 MCP 读写 markdown 笔记**
 
@@ -45,13 +45,13 @@ Memora 是自托管的 agent 记忆库：笔记为 git 管理的纯 markdown 文
 
 ```mermaid
 xychart-beta
-    title "Codrihub/memora 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05"]
+    title "Codrihub/memora 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06"]
     y-axis "stars" 6 --> 18
-    line [9, 7, 9, 10, 11, 12, 13, 14, 16, 17, 17]
+    line [7, 9, 10, 11, 12, 13, 14, 16, 17, 17]
 ```
 
-2026-11-02 9 → 2026-12-05 17（+8）
+2026-11-06 7 → 2026-12-06 17（+10）
 
 
 ---

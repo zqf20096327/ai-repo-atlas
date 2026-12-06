@@ -1,6 +1,6 @@
 # gulivan/ai-wrapped
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/gulivan/ai-wrapped) · [官网](https://ai-wrapped.com) · 个人维护
+⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/gulivan/ai-wrapped) · [官网](https://ai-wrapped.com) · 个人维护
 
 **读取本地编码 agent 日志，在浏览器生成年度用量故事**
 
@@ -40,6 +40,18 @@
 > L9: No desktop app to install: `npx ai-wrapped@latest` reads the session logs on your machine, serves the stories from `
 > L30: Built on top of agent-sessions session format discovery — reads JSONL/JSON session logs that AI coding agents write
 > L149: 1. On launch, the CLI scans known session directories for each agent
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gulivan/ai-wrapped 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-05 14 → 2026-12-06 14（+0）
 
 
 ---

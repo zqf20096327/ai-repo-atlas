@@ -1,6 +1,6 @@
 # raznem/parsera
 
-⭐ 1,373 · Python · GPL-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/raznem/parsera) · [官网](https://docs.parsera.org) · 组织维护
+⭐ 1,372 · Python · GPL-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/raznem/parsera) · [官网](https://docs.parsera.org) · 组织维护
 
 **用 LLM 抓取并结构化提取网页数据的轻量 Python 库**
 
@@ -42,13 +42,13 @@ Parsera 是一个轻量级 Python 网页抓取库：通过 Playwright 加载页�
 
 ```mermaid
 xychart-beta
-    title "raznem/parsera 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 1368 --> 1374
-    line [1369, 1370, 1372, 1373, 1372, 1373, 1373]
+    title "raznem/parsera 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 1369 --> 1374
+    line [1370, 1372, 1373, 1372, 1373, 1372]
 ```
 
-2026-11-02 1,369 → 2026-12-05 1,373（+4）
+2026-11-06 1,370 → 2026-12-06 1,372（+2）
 
 
 ---

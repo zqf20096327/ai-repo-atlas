@@ -1,6 +1,6 @@
 # brockar/opencoded
 
-⭐ 16 · Shell · 推送 2026-07-27 · [GitHub](https://github.com/brockar/opencoded) · 个人维护
+⭐ 16 · Shell · 推送 2026-12-05 · [GitHub](https://github.com/brockar/opencoded) · 个人维护
 
 **OpenCode AI 的 Docker 容器化运行仓库，含 Web/TUI 两种模式**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "brockar/opencoded 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "brockar/opencoded 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 14 --> 17
-    line [16, 15, 16, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-02 16 → 2026-12-05 16（+0）
+2026-11-06 15 → 2026-12-06 16（+1）
 
 
 ---

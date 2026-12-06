@@ -1,6 +1,6 @@
 # fabriqaai/specs.md
 
-⭐ 226 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/fabriqaai/specs.md) · [官网](https://specs.md) · 组织维护
+⭐ 226 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fabriqaai/specs.md) · [官网](https://specs.md) · 组织维护
 
 **面向 AI 编码工具的规范驱动开发框架，提供四条可选流程**
 
@@ -45,13 +45,13 @@ specs.md 是一个 AI 原生开发框架，通过 npx 安装器为项目设置 a
 
 ```mermaid
 xychart-beta
-    title "fabriqaai/specs.md 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-12-05"]
+    title "fabriqaai/specs.md 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-12-06"]
     y-axis "stars" 219 --> 228
-    line [221, 220, 225, 226, 227, 226, 226]
+    line [220, 225, 226, 227, 226, 226]
 ```
 
-2026-11-02 221 → 2026-12-05 226（+5）
+2026-11-06 220 → 2026-12-06 226（+6）
 
 
 ---

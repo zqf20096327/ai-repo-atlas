@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mileslynn03/amazon-product-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "mileslynn03/amazon-product-toolkit 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 2 --> 5
-    line [4, 3, 4, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-02 4 → 2026-12-05 4（+0）
+2026-11-06 3 → 2026-12-06 4（+1）
 
 
 ---

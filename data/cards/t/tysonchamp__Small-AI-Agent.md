@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tysonchamp/Small-AI-Agent 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 26 --> 29
-    line [28, 27, 27]
+    title "tysonchamp/Small-AI-Agent 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-11-02 28 → 2026-12-05 27（-1）
+2026-11-06 27 → 2026-12-06 27（+0）
 
 
 ---

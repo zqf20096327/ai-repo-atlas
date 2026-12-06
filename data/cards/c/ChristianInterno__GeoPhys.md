@@ -1,6 +1,6 @@
 # ChristianInterno/GeoPhys
 
-⭐ 38 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ChristianInterno/GeoPhys) · [官网](https://christianinterno.github.io/GeoPhys/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/ChristianInterno/GeoPhys) · [官网](https://christianinterno.github.io/GeoPhys/) · 个人维护
 
 **免训练的视频物理合理性评分与检测库（NeurIPS 论文）**
 
@@ -46,12 +46,12 @@ GeoPhys 用冻结图像编码器（DINOv2/DINOv3/CORnet-S/VOneNet）把视频帧
 ```mermaid
 xychart-beta
     title "ChristianInterno/GeoPhys 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 33 --> 39
-    line [34, 36, 37, 38, 38]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 33 --> 40
+    line [34, 36, 37, 38, 39]
 ```
 
-2026-11-02 34 → 2026-12-05 38（+4）
+2026-11-06 34 → 2026-12-06 39（+5）
 
 
 ---

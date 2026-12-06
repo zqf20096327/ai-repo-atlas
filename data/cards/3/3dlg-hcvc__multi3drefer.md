@@ -43,13 +43,13 @@ ICCV 2023 论文 Multi3DRefer 的官方 PyTorch 实现（M3DRef-CLIP）：将自
 
 ```mermaid
 xychart-beta
-    title "3dlg-hcvc/multi3drefer 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "3dlg-hcvc/multi3drefer 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 97 --> 100
-    line [99, 98, 99, 99]
+    line [98, 99, 99]
 ```
 
-2026-11-02 99 → 2026-12-05 99（+0）
+2026-11-06 98 → 2026-12-06 99（+1）
 
 
 ---

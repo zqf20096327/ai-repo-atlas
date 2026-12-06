@@ -1,47 +1,47 @@
 # 周趋势 2026-W49
 
 > 数据窗口:最近 2 天快照(星数序列累积中,窗口将逐日放大至 90 天)。
-> A 层卡片 51433 张,其中 593 张带涨星数据。
+> A 层卡片 51649 张,其中 593 张带涨星数据。
 
 ## 涨星 Top 20
 
 | 仓库 | 星数 | 净涨 | 一句话 |
 |---|---|---|---|
-| [morluto/rea](https://github.com/morluto/rea) | 489,503 | +25,460 | 逆向工程 MCP 工具集：让 agent 检查二进制与应用行为 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 122,813 | +3,065 | 全本地 AI 语音工作室：克隆、配音、转写、有声书 |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 94,190 | +2,787 | dsh 插件：免 Key 使用多个免费模型车道 |
+| [morluto/rea](https://github.com/morluto/rea) | 490,422 | +25,460 | 让编码 agent 逆向分析应用与二进制并重建功能的工具集 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 123,473 | +3,065 | 全本地 AI 语音工作室：克隆、配音、转写、有声书 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 94,780 | +2,787 | dsh 的免费模型 provider 插件：免 Key 使用多条上游车道 |
 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | — | +2,054 | 基于 Claude Code 的本地求职申请框架：评估岗位、定制简历、写求职信 |
-| [storytold/artcraft](https://github.com/storytold/artcraft) | 43,031 | +1,822 | 面向艺术家/设计师/影视人的 AI 图像与视频创作 IDE |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 49,156 | +1,794 | Anthropic 官方维护的 Claude Code 插件市场仓库 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316,539 | +1,474 | 为 AI 编码 agent 提供 72 agents/328 skills 的工 |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 204,831 | +1,217 | 给 AI 编码代理注入最小化编码风格的技术栈提示词与技能包 |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 290,961 | +1,193 | DeepSeek 开源的 agent 运行时框架，一切皆插件 |
-| [yetone/magpie](https://github.com/yetone/magpie) | 45,723 | +1,002 | 把多个订阅计划池化，供任意 agent 共用的本地网关 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 95,829 | +994 | 开源 AI 视频编辑框架：写 HTML 渲染 MP4，供人与 agent 使用 |
-| [obra/superpowers](https://github.com/obra/superpowers) | 332,790 | +926 | 为编码 Agent 安装的技能化软件开发方法论框架 |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,187 | +712 | 为 AI Agent 提供多平台网页搜索与读取的 CLI 工具 |
-| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,579 | +650 | AI Agent 独立审计 CLI：模拟业务场景检验 agent 是否越权 |
-| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 81,629 | +634 | 面向开发者的 AI Engineering 从零构建课程（542 课） |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 119,502 | +610 | 给团队编排管理 AI agent 的开源控制台 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 103,359 | +571 | AI 编码代理的图表技能：把想法/代码库生成交互式图表 |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,089 | +566 | 把代码库构建为可查询知识图谱的 AI 编程助手技能 |
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 82,398 | +511 | 让 AI 从文档或主题生成原生可编辑 PPTX 的工作流 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,558 | +487 | 给内容创作者：按主题一键自动生成高清短视频 |
+| [storytold/artcraft](https://github.com/storytold/artcraft) | 43,099 | +1,822 | 面向艺术家/设计师/影视人的 AI 图像与视频创作 IDE |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 49,222 | +1,794 | Anthropic 官方维护的 Claude Code 插件市场仓库 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 317,077 | +1,474 | 为 AI 编码 agent 提供 72 agents/328 skills 的工 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 205,371 | +1,217 | 给 AI 编码代理注入最小化编码风格的技术栈提示词与技能包 |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291,259 | +1,193 | DeepSeek 开源的 agent 运行时框架，一切皆插件 |
+| [yetone/magpie](https://github.com/yetone/magpie) | 45,983 | +1,002 | 把多个已付费 AI 订阅池化到本地网关，供任意 agent 复用 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 96,209 | +994 | 开源 AI 视频编辑框架：写 HTML 渲染 MP4，供人与 agent 使用 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 333,271 | +926 | 为编码 Agent 安装的技能化软件开发方法论框架 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,386 | +712 | 为 AI Agent 提供多平台网页搜索与读取的 CLI 工具 |
+| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,568 | +650 | AI Agent 独立审计 CLI：模拟业务场景检验 agent 是否越权 |
+| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 81,743 | +634 | 从零实现 AI 工程的免费开源课程（542 课、20 阶段） |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 119,716 | +610 | 给团队编排管理 AI agent 的开源控制台 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 103,644 | +571 | AI 编码代理的图表技能：把想法/代码库生成交互式图表 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,412 | +566 | 把代码库构建为可查询知识图谱的 AI 编程助手技能 |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 82,576 | +511 | 让 AI 从文档或主题生成原生可编辑 PPTX 的工作流 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,710 | +487 | 给内容创作者：按主题一键自动生成高清短视频 |
 
 ## 场景标签分布(Top 12)
 
-- `编码 Agent` ×3799
-- `教程课程` ×3553
-- `AI 助手` ×2963
-- `多智能体` ×2955
-- `Agent 框架` ×2729
-- `模型评测` ×2627
-- `RAG` ×2400
-- `科研工具` ×2323
-- `聊天机器人` ×2243
-- `精选清单` ×2095
-- `Agent 记忆` ×2007
-- `图像生成` ×1908
+- `编码 Agent` ×3817
+- `教程课程` ×3565
+- `AI 助手` ×2980
+- `多智能体` ×2964
+- `Agent 框架` ×2732
+- `模型评测` ×2631
+- `RAG` ×2405
+- `科研工具` ×2331
+- `聊天机器人` ×2261
+- `精选清单` ×2097
+- `Agent 记忆` ×2014
+- `图像生成` ×1917
 
 ## 维护健康分布
 
@@ -50,4 +50,4 @@
 - `maintenance` ×35
 
 ---
-*由流水线自动生成于 2026-12-05。*
+*由流水线自动生成于 2026-12-06。*

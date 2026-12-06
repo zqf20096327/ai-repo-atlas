@@ -45,13 +45,13 @@ NIPS 是服务端 IPS：在 Linux 上经 NFQUEUE/iptables 拦截流量，由确�
 
 ```mermaid
 xychart-beta
-    title "zimingttkx/Network-Security-Based-On-ML 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 208 --> 219
-    line [218, 217, 209, 210, 209, 209]
+    title "zimingttkx/Network-Security-Based-On-ML 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 208 --> 218
+    line [217, 209, 210, 209, 209]
 ```
 
-2026-11-02 218 → 2026-12-05 209（-9）
+2026-11-06 217 → 2026-12-06 209（-8）
 
 
 ---

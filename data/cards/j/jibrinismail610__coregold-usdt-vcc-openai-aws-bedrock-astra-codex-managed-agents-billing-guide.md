@@ -39,6 +39,18 @@
 > L2: OpenAI 与 AWS 扩大合作，开发者可在 Amazon Bedrock 直接调用 Astra 与 Codex 并体验长周期托管智能体——拓展聊聊云端跑大模型与托管 Agent 时，怎么用 CoreGold 虚拟卡 稳过 AWS
 > L8: 过去开发者往往需要一边维护 AWS 云服务器账单，一边单独管理各大模型厂商的 API 账户；如今在云平台上直接编排长周期智能体成为主流，但也对云账户的支付稳定性提出了更高要求——**AWS 等国际云厂商对绑卡发行地、账单地址一致性以
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jibrinismail610/coregold-usdt-vcc-openai-aws-bedrock-astra-codex-managed-agents-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-05 8 → 2026-12-06 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d8ef2cdc6ec1` · [字段定义](../../DATASET.md)*

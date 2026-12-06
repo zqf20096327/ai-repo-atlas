@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "niuniu-869/no-longer-formatting-more 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-04 5 → 2026-12-05 5（+0）
+2026-12-04 5 → 2026-12-06 5（+0）
 
 
 ---

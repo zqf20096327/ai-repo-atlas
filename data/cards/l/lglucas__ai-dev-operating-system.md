@@ -1,6 +1,6 @@
 # lglucas/ai-dev-operating-system
 
-⭐ 16 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/lglucas/ai-dev-operating-system) · [官网](https://github.com/lglucas/ai-dev-operating-system) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/lglucas/ai-dev-operating-system) · [官网](https://github.com/lglucas/ai-dev-operating-system) · 个人维护 · 中文 README
 
 **面向 SaaS 独立开发者的 Claude Code 运行层与项目向导**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lglucas/ai-dev-operating-system 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-25", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-06", "2026-11-25", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-02 14 → 2026-12-05 16（+2）
+2026-11-06 14 → 2026-12-06 17（+3）
 
 
 ---

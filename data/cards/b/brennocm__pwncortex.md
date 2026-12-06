@@ -1,6 +1,6 @@
 # brennocm/pwncortex
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/brennocm/pwncortex) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/brennocm/pwncortex) · 个人维护
 
 **自托管渗透测试编排平台，AI 上下文辅助**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "brennocm/pwncortex 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-05"]
+    x-axis ["2026-11-25", "2026-12-06"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-25 16 → 2026-12-05 16（+0）
+2026-11-25 16 → 2026-12-06 16（+0）
 
 
 ---

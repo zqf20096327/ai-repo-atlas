@@ -1,6 +1,6 @@
 # 231self/maskura
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/231self/maskura) · [官网](https://maskura.dev) · 组织维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/231self/maskura) · [官网](https://maskura.dev) · 组织维护
 
 **为 AI 代理提供对象存储数据隐私网关：过滤、脱敏与加密**
 
@@ -46,12 +46,12 @@ Maskura 定位为 AI 代理与对象存储之间的策略边界：以有序 Wasm
 ```mermaid
 xychart-beta
     title "231self/maskura 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-22", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-22", "2026-12-06"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    line [11, 12, 11]
 ```
 
-2026-11-02 11 → 2026-12-05 12（+1）
+2026-11-06 11 → 2026-12-06 11（+0）
 
 
 ---

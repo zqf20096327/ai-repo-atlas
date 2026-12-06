@@ -44,12 +44,12 @@ TypeScript SDK，将 Anthropic 的 Computer Use 能力与 Playwright 结合：�
 ```mermaid
 xychart-beta
     title "kernel/cu-playwright-ts 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-13", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-02 12 → 2026-12-05 13（+1）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

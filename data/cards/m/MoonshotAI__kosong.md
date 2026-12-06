@@ -1,6 +1,6 @@
 # MoonshotAI/kosong
 
-⭐ 525 · 推送 2026-07-16 · [GitHub](https://github.com/MoonshotAI/kosong) · [官网](https://moonshotai.github.io/kosong/) · 组织维护 · 中文 README
+⭐ 524 · 推送 2026-07-16 · [GitHub](https://github.com/MoonshotAI/kosong) · [官网](https://moonshotai.github.io/kosong/) · 组织维护 · 中文 README
 
 **面向 AI agent 应用的 LLM 抽象层（已迁移至 kimi-cli monorepo）**
 
@@ -41,13 +41,13 @@ MoonshotAI 开发的 LLM 抽象层包，用于 agent 应用统一接入 LLM。RE
 
 ```mermaid
 xychart-beta
-    title "MoonshotAI/kosong 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "MoonshotAI/kosong 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 521 --> 526
-    line [524, 522, 525, 525]
+    line [522, 525, 524]
 ```
 
-2026-11-02 524 → 2026-12-05 525（+1）
+2026-11-06 522 → 2026-12-06 524（+2）
 
 
 ---

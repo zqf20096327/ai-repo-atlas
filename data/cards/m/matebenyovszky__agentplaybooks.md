@@ -1,6 +1,6 @@
 # matebenyovszky/agentplaybooks
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/matebenyovszky/agentplaybooks) · [官网](https://agentplaybooks.ai/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/matebenyovszky/agentplaybooks) · [官网](https://agentplaybooks.ai/) · 个人维护
 
 **AI agent 配置的可移植 playbook：一处存储，多平台同步**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "matebenyovszky/agentplaybooks 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-31 10 → 2026-12-05 11（+1）
+2026-11-01 10 → 2026-12-06 12（+2）
 
 
 ---

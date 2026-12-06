@@ -1,6 +1,6 @@
 # Eleven617/mall-ai-after-sales-platform
 
-⭐ 111 · Java · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/Eleven617/mall-ai-after-sales-platform) · 个人维护 · 中文 README
+⭐ 22 · Java · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/Eleven617/mall-ai-after-sales-platform) · 个人维护 · 中文 README
 
 **电商 AI 售后系统：对话驱动的订单调查、政策 RAG 与受控业务执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Eleven617/mall-ai-after-sales-platform 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 110 --> 112
-    line [111, 111]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 14 --> 119
+    line [111, 22]
 ```
 
-2026-11-02 111 → 2026-12-05 111（+0）
+2026-11-06 111 → 2026-12-06 22（-89）
 
 
 ---

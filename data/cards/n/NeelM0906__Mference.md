@@ -1,6 +1,6 @@
 # NeelM0906/Mference
 
-⭐ 130 · Swift · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
+⭐ 130 · Swift · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
 
 **Mac 本地隐私 AI 应用：与文件对话、检索、邮件、日历、笔记**
 
@@ -41,6 +41,18 @@
 > L6:  Run several models and pick the right one for the job. Chat with your files,
 > L24: - **Runs several models, all on your Mac.** Quick ones for everyday replies,
 > L159: The app runs on `MferenceEngine`, which serves every model through one API
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NeelM0906/Mference 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 129 --> 131
+    line [130, 130]
+```
+
+2026-12-05 130 → 2026-12-06 130（+0）
 
 
 ---

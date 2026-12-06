@@ -1,6 +1,6 @@
 # Ethical-Security-Organization/Ethical-Uncensored-AI
 
-⭐ 3 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ethical-Security-Organization/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
+⭐ 3 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ethical-Security-Organization/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
 
 **AI 平台、开源模型与本地 AI 工具的策展目录**
 
@@ -40,6 +40,18 @@
 > L19: **Ethical-Uncensored-AI** is a curated global directory for discovering AI platforms, open-weight models, local AI 
 > L165: This repository currently publishes a curated AI resource directory through its README.
 > L167: It is a collection of external resources, not an installable AI application.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ethical-Security-Organization/Ethical-Uncensored-AI 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

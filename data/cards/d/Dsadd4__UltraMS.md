@@ -41,6 +41,18 @@
 > L10: **Pretrained models for tandem mass spectra.** Turn MS/MS spectra into embeddings, compare spectra, or fine-tune th
 > L45: model = UltraMS.from_pretrained("unsupervised")
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dsadd4/UltraMS 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7fa80e4e3ff6` · [字段定义](../../DATASET.md)*

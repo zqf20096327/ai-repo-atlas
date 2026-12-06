@@ -1,6 +1,6 @@
 # glowbom/glowbom-oss
 
-⭐ 164 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/glowbom/glowbom-oss) · [官网](https://glowbom.com) · 组织维护
+⭐ 164 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/glowbom/glowbom-oss) · [官网](https://glowbom.com) · 组织维护
 
 **手机/Vision Pro 远程操控多编码 agent 的编排器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "glowbom/glowbom-oss 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-04", "2026-12-05"]
+    title "glowbom/glowbom-oss 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 161 --> 165
-    line [164, 162, 163, 164]
+    line [164, 162, 163, 164, 164]
 ```
 
-2026-11-02 164 → 2026-12-05 164（+0）
+2026-11-06 164 → 2026-12-06 164（+0）
 
 
 ---

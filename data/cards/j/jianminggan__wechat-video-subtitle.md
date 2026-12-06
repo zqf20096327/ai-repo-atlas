@@ -1,6 +1,6 @@
 # jianminggan/wechat-video-subtitle
 
-⭐ 13 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/jianminggan/wechat-video-subtitle) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/jianminggan/wechat-video-subtitle) · 个人维护 · 中文 README
 
 **下载微信视频号视频与直播回放并转写逐字稿的 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jianminggan/wechat-video-subtitle 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-12", "2026-11-14", "2026-12-05"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-14", "2026-12-06"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-31 11 → 2026-12-05 13（+2）
+2026-11-01 11 → 2026-12-06 14（+3）
 
 
 ---

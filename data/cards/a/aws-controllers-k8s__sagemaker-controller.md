@@ -1,6 +1,6 @@
 # aws-controllers-k8s/sagemaker-controller
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/aws-controllers-k8s/sagemaker-controller) · [官网](https://aws-controllers-k8s.github.io/community/docs/tutorials/sagemaker-example/) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/aws-controllers-k8s/sagemaker-controller) · [官网](https://aws-controllers-k8s.github.io/community/docs/tutorials/sagemaker-example/) · 组织维护
 
 **Kubernetes 控制器：用 CRD 管理 Amazon SageMaker 资源**
 
@@ -46,12 +46,12 @@ AWS Controllers for Kubernetes（ACK）项目中针对 Amazon SageMaker 的服�
 ```mermaid
 xychart-beta
     title "aws-controllers-k8s/sagemaker-controller 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 51 --> 54
+    line [53, 52]
 ```
 
-2026-11-02 53 → 2026-12-05 53（+0）
+2026-11-06 53 → 2026-12-06 52（-1）
 
 
 ---

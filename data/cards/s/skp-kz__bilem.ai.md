@@ -1,6 +1,6 @@
 # skp-kz/bilem.ai
 
-⭐ 10 · C# · MIT · 推送 2026-11-16 · [GitHub](https://github.com/skp-kz/bilem.ai) · [官网](https://bilem.ai) · 组织维护
+⭐ 10 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/skp-kz/bilem.ai) · [官网](https://bilem.ai) · 组织维护
 
 **把哈萨克斯坦 1C 会计账套接入 AI 助手的 Windows MCP 服务**
 
@@ -46,12 +46,12 @@ Windows 桌面程序，以 Windows 服务形式运行 MCP 服务器，将 1C:П�
 ```mermaid
 xychart-beta
     title "skp-kz/bilem.ai 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

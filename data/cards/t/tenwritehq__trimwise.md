@@ -41,6 +41,18 @@ Trimwise 从长文本中按 token/词/字符预算抽取与查询相关的片段
 > L13: Using a retrieval framework? See the LangChain
 > L78: Start with the default, `auto`. With a question, it matches relevant words (`lexical`).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tenwritehq/trimwise 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b1748c97557b` · [字段定义](../../DATASET.md)*

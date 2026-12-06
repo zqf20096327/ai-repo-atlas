@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "brainglobe/cellfinder 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 231 --> 234
-    line [232, 233, 233]
+    title "brainglobe/cellfinder 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 232 --> 234
+    line [233, 233]
 ```
 
-2026-11-02 232 → 2026-12-05 233（+1）
+2026-11-06 233 → 2026-12-06 233（+0）
 
 
 ---

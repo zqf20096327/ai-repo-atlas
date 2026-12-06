@@ -41,6 +41,18 @@
 > L7: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-plat
 > L16: Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills spec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/php-modernization-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 71 --> 73
+    line [72, 72]
+```
+
+2026-12-05 72 → 2026-12-06 72（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e0719363fcc0` · [字段定义](../../DATASET.md)*

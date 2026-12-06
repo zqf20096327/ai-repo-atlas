@@ -45,13 +45,13 @@ Mastercard 官方维护的 agent 工具包：提供一个基于 Model Context Pr
 
 ```mermaid
 xychart-beta
-    title "Mastercard/developers-agent-toolkit 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    title "Mastercard/developers-agent-toolkit 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 54 --> 61
-    line [57, 55, 59, 60, 60]
+    line [55, 59, 60, 60]
 ```
 
-2026-11-02 57 → 2026-12-05 60（+3）
+2026-11-06 55 → 2026-12-06 60（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # AnanyaP-WDW/AdTestPro
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/AnanyaP-WDW/AdTestPro) · [官网](https://ananyapathak.xyz/) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/AnanyaP-WDW/AdTestPro) · [官网](https://ananyapathak.xyz/) · 个人维护
 
 **用 AI 合成焦点小组在数分钟内预检广告创意**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnanyaP-WDW/AdTestPro 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 17 → 2026-12-06 17（+0）
 
 
 ---

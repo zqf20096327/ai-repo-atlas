@@ -1,6 +1,6 @@
 # beetlebugorg/ztcl
 
-⭐ 4 · Zig · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/beetlebugorg/ztcl) · [官网](https://beetlebug.org/ztcl/) · 个人维护
+⭐ 4 · Zig · BSD-2-Clause · 推送 2026-12-05 · [GitHub](https://github.com/beetlebugorg/ztcl) · [官网](https://beetlebug.org/ztcl/) · 个人维护
 
 **沙箱化 Tcl 解释器，面向 AI 时代的脚本语言运行时**
 
@@ -41,6 +41,18 @@
 > L1: # ztcl
 > L17: It's a fresh Tcl interpreter written in Zig, with a JIT for the hot paths. Nothing touches your files, network, or 
 > L28: - **Designed with AI in mind.** `ztcl::agent` runs an LLM agent loop in an isolated thread with tools that are Tcl 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beetlebugorg/ztcl 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
 
 
 ---

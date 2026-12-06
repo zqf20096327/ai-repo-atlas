@@ -1,6 +1,6 @@
 # xpert-ai/xpert
 
-⭐ 468 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/xpert-ai/xpert) · [官网](https://xpertai.cn/en/) · 组织维护 · 中文 README
+⭐ 468 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/xpert-ai/xpert) · [官网](https://xpertai.cn/en/) · 组织维护 · 中文 README
 
 **构建与治理 AI Agent 团队的开源平台及桌面端 Bosi**
 
@@ -44,13 +44,13 @@ Xpert 是基于 NestJS 的插件式平台，提供 Agent + Workflow 运行时（
 
 ```mermaid
 xychart-beta
-    title "xpert-ai/xpert 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-12-04", "2026-12-05"]
+    title "xpert-ai/xpert 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-12-04", "2026-12-06"]
     y-axis "stars" 465 --> 471
-    line [467, 466, 468, 469, 470, 469, 468, 468]
+    line [466, 468, 469, 470, 469, 468, 468]
 ```
 
-2026-11-02 467 → 2026-12-05 468（+1）
+2026-11-06 466 → 2026-12-06 468（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Gremble-io/Detto
 
-⭐ 518 · Swift · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/Gremble-io/Detto) · [官网](https://detto.app) · 个人维护
+⭐ 517 · Swift · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/Gremble-io/Detto) · [官网](https://detto.app) · 个人维护
 
 **macOS 本地会议转录/语音备忘/全局听写的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Gremble-io/Detto 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 517 --> 522
-    line [521, 519, 518, 518]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 516 --> 522
+    line [521, 519, 518, 517]
 ```
 
-2026-11-02 521 → 2026-12-05 518（-3）
+2026-11-06 521 → 2026-12-06 517（-4）
 
 
 ---

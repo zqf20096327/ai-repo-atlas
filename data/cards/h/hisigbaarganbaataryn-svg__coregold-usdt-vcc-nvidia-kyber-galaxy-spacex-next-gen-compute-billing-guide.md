@@ -38,6 +38,18 @@
 > L4: # ⚡ 英伟达发布新一代算力架构 Kyber Galaxy：超算基础设施持续跃迁，开发者怎么用 CoreGold 管好云算力账单？
 > L24: ### 🧭 CoreGold 极简注册与开卡充值流程（3 分钟上手）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hisigbaarganbaataryn-svg/coregold-usdt-vcc-nvidia-kyber-galaxy-spacex-next-gen-compute-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `e1ba1be313fe` · [字段定义](../../DATASET.md)*

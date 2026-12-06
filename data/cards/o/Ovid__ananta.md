@@ -1,6 +1,6 @@
 # Ovid/ananta
 
-⭐ 26 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ovid/ananta) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ovid/ananta) · 个人维护
 
 **让 AI 主动读代码库/文档集并给出带引用回答的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ovid/ananta 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-02 26 → 2026-12-05 26（+0）
+2026-11-06 26 → 2026-12-06 26（+0）
 
 
 ---

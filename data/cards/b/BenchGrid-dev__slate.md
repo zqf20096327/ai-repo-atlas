@@ -1,6 +1,6 @@
 # BenchGrid-dev/slate
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/BenchGrid-dev/slate) · [官网](https://slate.benchgrid.dev) · 组织维护 · 中文 README
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/BenchGrid-dev/slate) · [官网](https://slate.benchgrid.dev) · 组织维护 · 中文 README
 
 **面向人类与 AI agent 的 NixOS Linux 桌面系统**
 
@@ -45,12 +45,12 @@ SlateOS 是基于 NixOS 的开源桌面，Rust 编写，含对话式 shell（sla
 ```mermaid
 xychart-beta
     title "BenchGrid-dev/slate 星数(近 8 点)"
-    x-axis ["2026-10-18", "2026-10-25", "2026-10-27", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-10-18", "2026-10-25", "2026-10-27", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 3 --> 14
     line [5, 4, 5, 4, 5, 12, 13, 13]
 ```
 
-2026-10-18 5 → 2026-12-05 13（+8）
+2026-10-18 5 → 2026-12-06 13（+8）
 
 
 ---

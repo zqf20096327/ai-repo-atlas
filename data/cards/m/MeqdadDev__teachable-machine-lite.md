@@ -45,12 +45,12 @@ Python 库：将用户在 Google Teachable Machine 平台导出的 tflite 图像
 ```mermaid
 xychart-beta
     title "MeqdadDev/teachable-machine-lite 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-12-05 10（+0）
+2026-11-01 10 → 2026-12-06 10（+0）
 
 
 ---

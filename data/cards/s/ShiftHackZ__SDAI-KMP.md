@@ -1,10 +1,10 @@
 # ShiftHackZ/SDAI-KMP
 
-⭐ 1,306 · Kotlin · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/ShiftHackZ/SDAI-KMP) · [官网](https://sdai.moroz.cc) · 个人维护
+⭐ 1,306 · Kotlin · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ShiftHackZ/SDAI-KMP) · [官网](https://sdai.moroz.cc) · 组织维护
 
-**Android/iOS 开源 AI 图像生成客户端，多后端一键接入**
+**Android/iOS 端 Stable Diffusion 图像生成客户端，接入自托管与托管服务**
 
-Kotlin Multiplatform 编写的 Stable Diffusion 图像生成移动客户端，无广告、无遥测。支持连接自托管服务器（AUTOMATIC1111、SwarmUI、Easy Diffusion、OpenAI 兼容 API）、托管 API（Hugging Face、OpenAI、Stability AI、Fal.ai、ArliAI）、AI Horde 众包生成，以及在支持设备上的本地离线生成（ONNX、MediaPipe、stable-diffusion.cpp、Core ML、PrismML Bonsai）。提供 txt2img/img2img/局部重绘、LoRA/embeddings 选择器、本地画廊、设备基准测试等功能；Android 分 playstore/full/foss 三种构建。
+Kotlin Multiplatform 编写的开源 AI 图像生成客户端，支持 Android 与 iOS。可连接用户自托管的 AUTOMATIC1111、SwarmUI、Easy Diffusion、OpenAI 兼容图像服务器，以及 AI Horde、Hugging Face、OpenAI、Stability AI、Fal.ai 等托管 API，并在受支持设备上提供端侧离线生成（ONNX、MediaPipe、stable-diffusion.cpp SDXL、Core ML、PrismML Bonsai 等）。提供 txt2img/img2img/inpaint、本地图库、放大与端侧基准测试。Android 分 playstore/full/foss 三种构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Kotlin Multiplatform 编写的 Stable Diffusion 图像生成移动客户端，�
 
 ## 能力要点
 
-- 接入 15+ 后端：自托管 WebUI、托管 API、AI Horde 与本地推理
-- 支持本地离线生成（ONNX/MediaPipe/SDXL/Core ML/Bonsai）并可设备基准测试
-- Android/iOS 共享同一移动端体验
-- 本地画廊、元数据查看、Civitai 发布与 zip 导出
+- 单一应用接入 10+ 远程图像生成后端与多种端侧运行时
+- Android ONNX/MediaPipe/stable-diffusion.cpp 与 iOS Core ML 端侧离线生成
+- 端侧基准测试评估设备适配后推荐本地生成设置
+- txt2img/img2img/inpaint、放大、本地图库与 zip 导出
 
 ## 适用场景
 
-- 用自己的 AUTOMATIC1111/SwarmUI 服务器在手机上出图
-- 无网络时用手机本地模型离线生成图像
-- 用 AI Horde 众包资源匿名生成
-- 将生成图发布到 Civitai 画廊
+- 手机上连接自己的 AUTOMATIC1111 服务器出图
+- 没有网络或注重隐私时用端侧模型离线生成
+- 用 AI Horde 众包算力免费生成图像
 
 ## 场景标签
 
@@ -39,20 +38,20 @@ Kotlin Multiplatform 编写的 Stable Diffusion 图像生成移动客户端，�
 ## 证据(README 行号)
 
 > L18: SDAI is an independent, open-source AI image generation client for Android and iOS. It brings self-hosted AUTOMATIC
-> L61: |Provider / backend|What it connects to|iOS|Android `playstore`|Android `full`|Android `foss`|Notes|
+> L63: |Provider / backend|What it connects to|iOS|Android `playstore`|Android `full`|Android `foss`|Notes|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ShiftHackZ/SDAI-KMP 星数(近 17 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    title "ShiftHackZ/SDAI-KMP 星数(近 18 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 1284 --> 1308
-    line [1286, 1287, 1288, 1289, 1291, 1294, 1297, 1298, 1296, 1295, 1296, 1299, 1300, 1301, 1303, 1305, 1306]
+    line [1286, 1287, 1288, 1289, 1291, 1294, 1297, 1298, 1296, 1295, 1296, 1299, 1300, 1301, 1303, 1305, 1306, 1306]
 ```
 
-2026-11-08 1,286 → 2026-12-05 1,306（+20）
+2026-11-08 1,286 → 2026-12-06 1,306（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `98b3a44b117e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e72eb3810b66` · [字段定义](../../DATASET.md)*

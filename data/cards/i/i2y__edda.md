@@ -1,6 +1,6 @@
 # i2y/edda
 
-⭐ 11 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/i2y/edda) · [官网](https://i2y.github.io/edda/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/i2y/edda) · [官网](https://i2y.github.io/edda/) · 个人维护
 
 **Python 内嵌式持久化执行框架，让长流程在崩溃后自动恢复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "i2y/edda 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-12-04", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-31 10 → 2026-12-05 11（+1）
+2026-11-01 10 → 2026-12-06 11（+1）
 
 
 ---

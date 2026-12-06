@@ -1,6 +1,6 @@
 # JetBrains-Research/coqpilot
 
-⭐ 131 · TypeScript · LGPL-2.1 · 推送 2026-04-15 · [GitHub](https://github.com/JetBrains-Research/coqpilot) · [官网](https://coqpilot.net) · 组织维护
+⭐ 130 · TypeScript · LGPL-2.1 · 推送 2026-04-15 · [GitHub](https://github.com/JetBrains-Research/coqpilot) · [官网](https://coqpilot.net) · 组织维护
 
 **用 LLM 自动补全 Coq 证明的 VSCode 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JetBrains-Research/coqpilot 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
     y-axis "stars" 129 --> 132
-    line [130, 131, 131]
+    line [130, 131, 130]
 ```
 
-2026-11-02 130 → 2026-12-05 131（+1）
+2026-11-06 130 → 2026-12-06 130（+0）
 
 
 ---

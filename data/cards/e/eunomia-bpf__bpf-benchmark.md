@@ -1,6 +1,6 @@
 # eunomia-bpf/bpf-benchmark
 
-⭐ 28 · Lean · MIT · 推送 2026-12-04 · [GitHub](https://github.com/eunomia-bpf/bpf-benchmark) · 组织维护
+⭐ 28 · Lean · MIT · 推送 2026-12-05 · [GitHub](https://github.com/eunomia-bpf/bpf-benchmark) · 组织维护
 
 **LLM Agent 做 eBPF 优化的闭环评测基准与自动研究框架**
 
@@ -45,13 +45,13 @@ bpf-bench 将 eBPF 优化定义为 LLM agent 的闭环搜索问题：agent 选�
 
 ```mermaid
 xychart-beta
-    title "eunomia-bpf/bpf-benchmark 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-05"]
+    title "eunomia-bpf/bpf-benchmark 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-06"]
     y-axis "stars" 24 --> 29
-    line [26, 25, 26, 27, 28, 28]
+    line [25, 26, 27, 28, 28]
 ```
 
-2026-11-02 26 → 2026-12-05 28（+2）
+2026-11-06 25 → 2026-12-06 28（+3）
 
 
 ---

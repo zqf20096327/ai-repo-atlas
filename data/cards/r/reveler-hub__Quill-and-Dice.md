@@ -1,6 +1,6 @@
 # reveler-hub/Quill-and-Dice
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/reveler-hub/Quill-and-Dice) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/reveler-hub/Quill-and-Dice) · 个人维护
 
 **AI 当 GM 的终端单人 RPG：骰子和数值由程序负责**
 
@@ -41,6 +41,18 @@
 > L8: A single-player fantasy roleplaying game in your terminal, made for new players but also welcomes experienced player
 > L35: At a real table you trust the GM not to fudge the dice. Here the GM is an AI, and an AI can get numbers wrong or
 > L38: - **The game does every roll and every sum**, on your computer: attacks, damage, HP, spell slots, gold, XP and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "reveler-hub/Quill-and-Dice 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

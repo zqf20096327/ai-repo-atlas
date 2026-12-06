@@ -1,6 +1,6 @@
 # polyaxon/traceml
 
-⭐ 533 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/polyaxon/traceml) · 组织维护
+⭐ 533 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/polyaxon/traceml) · 组织维护
 
 **面向 Polyaxon 的 ML 实验跟踪与数据摘要引擎**
 
@@ -45,12 +45,12 @@ Polyaxon 生态的跟踪与可视化引擎：在 Python 脚本或深度学习框
 ```mermaid
 xychart-beta
     title "polyaxon/traceml 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-20", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-11", "2026-11-20", "2026-12-06"]
     y-axis "stars" 532 --> 535
     line [533, 534, 533, 533]
 ```
 
-2026-11-02 533 → 2026-12-05 533（+0）
+2026-11-06 533 → 2026-12-06 533（+0）
 
 
 ---

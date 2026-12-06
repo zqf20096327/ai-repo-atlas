@@ -42,6 +42,18 @@
 > L51: |**Background Remover (AI)**|Remove or replace backgrounds in **photos and videos** using **Robust Video Matting (R
 > L57: * **Utilities:** Auto Clicker (human-like timing & global hotkey), Pomodoro Timer, Safe Scientific Calculator, Goog
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmarA032/Amara-Suite 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `58c159148adc` · [字段定义](../../DATASET.md)*

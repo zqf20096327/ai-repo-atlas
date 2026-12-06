@@ -40,6 +40,18 @@ DeepSeek Harness 插件，将无界画布前端打包内嵌，通过仅回环地
 > L46:  - `wujie_canvas_apply_ops` — add/update/delete nodes, connect nodes, select, set viewport, run generation
 > L5: A left-sidebar canvas page for DSH. The plugin bundles the production 无界画布 front-end, starts a loopback-only server 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1314521gjy/dsh-wujie-canvas 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `ae1ea46341f0` · [字段定义](../../DATASET.md)*

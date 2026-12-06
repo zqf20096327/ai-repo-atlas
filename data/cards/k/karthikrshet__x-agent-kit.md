@@ -1,6 +1,6 @@
 # karthikrshet/x-agent-kit
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/karthikrshet/x-agent-kit) · [官网](https://github.com/karthikrshet/x-agent-kit#readme) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/karthikrshet/x-agent-kit) · [官网](https://github.com/karthikrshet/x-agent-kit#readme) · 个人维护
 
 **为开源开发者把仓库动态转化为 X 每日帖子的 agent 工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "karthikrshet/x-agent-kit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-05 3（+0）
+2026-11-30 3 → 2026-12-06 4（+1）
 
 
 ---

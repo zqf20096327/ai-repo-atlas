@@ -1,6 +1,6 @@
 # xiaohei-info/awesome-personal-agent
 
-⭐ 7 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
+⭐ 8 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/xiaohei-info/awesome-personal-agent) · [官网](https://xiaohei-info.github.io/awesome-personal-agent/) · 个人维护 · 中文 README
 
 **自托管的个人 Agent 工作台：跟踪事项、待决问题与权限**
 
@@ -45,13 +45,13 @@ APA（Awesome Personal Agent）是一个自托管的 Go 单二进制工作台，
 
 ```mermaid
 xychart-beta
-    title "xiaohei-info/awesome-personal-agent 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    title "xiaohei-info/awesome-personal-agent 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-12-03 5 → 2026-12-05 7（+2）
+2026-12-03 5 → 2026-12-06 8（+3）
 
 
 ---

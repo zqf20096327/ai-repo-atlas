@@ -1,10 +1,10 @@
 # ZumingHuang/awesome-ocr-resources
 
-⭐ 447 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 组织维护 · 中文 README
+⭐ 447 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ZumingHuang/awesome-ocr-resources) · 个人维护 · 中文 README
 
-**OCR 与 Document AI 资源策展清单（论文/数据集/模型/代码）**
+**OCR 与文档 AI 资源策展清单：论文/模型/数据集/代码**
 
-结构化的人工策展 OCR 与 Document AI 资源合集：收录 376 篇论文、1395 个模型、611 个数据集、244 个代码库、318 个 agent 技能与 OCR 平台信息。维护机制为每日自动发现候选并回溯七天，以 Draft PR 提交人工审核后发布；数据以 data/ 下 YAML 文件为源，Markdown 列表由其生成。元数据与编辑内容采用 CC0-1.0，维护代码为 MIT 许可。
+人工策展的 OCR 与 Document AI 资源聚合清单，收录 380 篇论文、1413 个模型条目、617 个数据集、244 个代码库、318 个 agent 技能与 OCR 平台信息。维护机制：data/ 下 YAML 为唯一数据源，每日自动发现候选并开 Draft PR 供人工审核，每周审计链接与元数据健康，Markdown 列表由数据自动生成。面向需要查找 OCR 研究资料与工程资源的开发者与科研人员。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 覆盖论文、模型、数据集、代码、技能与平台六类资源
-- 每日自动发现候选并经人工 PR 审核发布
-- YAML 数据为源，Markdown 列表自动生成
-- 链接与元数据健康每周审计
+- 收录论文/模型/数据集/代码/技能/平台六类资源并统计数量
+- YAML 数据源 + 每日自动发现候选 + 人工审核 PR 的维护流程
+- 每周链接与元数据健康审计
 
 ## 适用场景
 
-- 查找 OCR 与文档解析方向的论文和数据集
-- 调研可用的 OCR 模型与开源代码库
-- 为 OCR 文档工作流查找可安装的 agent 技能
+- 查找 OCR、文档解析、版面分析方向的研究论文
+- 为项目挑选文字检测/识别的训练数据集与评测基准
+- 寻找可安装的文档工作流 agent 技能
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `OCR` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: A structured and human-curated collection of OCR and Document AI resources. Automation discovers and validates candi
-> L13: |Papers|376|Research on OCR, document parsing, layout analysis, and document understanding|
+> L13: |Papers|380|Research on OCR, document parsing, layout analysis, and document understanding|
+> L17: |Skills|318|Installable agent skills for OCR and document workflows|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ZumingHuang/awesome-ocr-resources 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-05"]
+    title "ZumingHuang/awesome-ocr-resources 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-06"]
     y-axis "stars" 440 --> 448
-    line [442, 441, 442, 441, 443, 444, 445, 447, 447]
+    line [441, 442, 441, 443, 444, 445, 447, 447]
 ```
 
-2026-11-02 442 → 2026-12-05 447（+5）
+2026-11-06 441 → 2026-12-06 447（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f2a2ce761121` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `09490e5ff24f` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # jacobgil/pytorch-grad-cam
 
-⭐ 13,022 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jacobgil/pytorch-grad-cam) · [官网](https://jacobgil.github.io/pytorch-gradcam-book) · 个人维护
+⭐ 13,024 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jacobgil/pytorch-grad-cam) · [官网](https://jacobgil.github.io/pytorch-gradcam-book) · 个人维护
 
-**PyTorch 计算机视觉可解释性库：多类 CAM 方法与评测指标**
+**给视觉模型开发者的像素级归因解释库（20+ CAM 方法）**
 
-面向 PyTorch 模型的像素归因（CAM 类）可解释性工具包，收录 GradCAM、HiResCAM、ScoreCAM、EigenCAM 等 18 种方法，支持分类、目标检测、语义分割（含 3D 医学分割）、嵌入相似度与 CLIP 文本提示解释，兼容 CNN 与 Vision Transformer。提供 reshape_transform 与 model_target 机制适配非标准架构，含解释可信度评测指标与两种平滑手段（aug/eigen smoothing）及 SESS 多尺度滑窗包装器。pip 安装，支持批处理图像，可用 cpu/cuda/mps/hpu 设备。
+基于 PyTorch 的计算机视觉可解释性库，提供 GradCAM、ScoreCAM、EigenCAM、ShapleyCAM 等 20 余种像素归因方法，支持分类、目标检测、语义分割、嵌入相似度与 CLIP 场景，兼容 CNN 与 Vision Transformer；通过 reshape_transform 与 model_target 两个机制适配新架构与非分类任务，并附解释质量评估指标、平滑选项与批量实现。以 pip 包分发，另带示例脚本与 notebook 教程，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 18 种 CAM/像素归因方法（GradCAM、HiResCAM、ScoreCAM、ShapleyCAM、SESS 等）
-- 支持分类、目标检测、语义分割（含 3D 医学）、嵌入相似度与 CLIP 解释
-- 兼容 CNN 与 Vision Transformer，通过 reshape_transform 适配新架构
-- 提供解释可信度评测指标、平滑方法与批量推理实现
+- 20+ 种像素归因方法（GradCAM/ScoreCAM/EigenCAM/SESS 等）
+- 支持分类、目标检测、语义分割、嵌入相似度与 1D 信号
+- 通过 reshape_transform/model_target 适配 ViT 等新架构
+- 内置解释可信度评估指标与 aug/eigen 平滑选项
 
 ## 适用场景
 
-- 诊断生产或开发中 CV 模型的预测依据
-- 对目标检测/分割模型做可视化归因分析
-- 科研中作为新可解释性方法的评测基准
+- 诊断分类或检测模型预测依据的图像区域
+- 研究工作中对比与评估新解释算法
+- 为 HuggingFace 图像分类模型生成可视化解释
 
 ## 场景标签
 
-`科研工具` `图像视频处理` · 领域:学习与行业
+ · 领域:机器学习/可解释性工具
 
 ## 证据(README 行号)
 
 > L12: This is a package with state of the art methods for Explainable AI for computer vision.
-> L13: This can be used for diagnosing model predictions, either in production or while
-> L14: developing models.
+> L21: ⭐ Advanced use cases: Works with Classification, Object Detection, Semantic Segmentation, Embedding-similarity and 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jacobgil/pytorch-grad-cam 星数(近 19 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 12996 --> 13025
-    line [13003, 12998, 13011, 13010, 13011, 13013, 13012, 13014, 13013, 13014, 13015, 13016, 13018, 13020, 13021, 13022, 13023, 13022, 13022]
+    title "jacobgil/pytorch-grad-cam 星数(近 18 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 12996 --> 13026
+    line [12998, 13011, 13010, 13011, 13013, 13012, 13014, 13013, 13014, 13015, 13016, 13018, 13020, 13021, 13022, 13023, 13022, 13024]
 ```
 
-2026-11-02 13,003 → 2026-12-05 13,022（+19）
+2026-11-06 12,998 → 2026-12-06 13,024（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `4d98aa0e0d78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `89d66dc2403c` · [字段定义](../../DATASET.md)*

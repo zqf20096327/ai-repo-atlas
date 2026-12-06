@@ -1,6 +1,6 @@
 # BingyaoHuang/CompenNet-plusplus
 
-⭐ 28 · Python · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/BingyaoHuang/CompenNet-plusplus) · 个人维护
+⭐ 29 · Python · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/BingyaoHuang/CompenNet-plusplus) · 个人维护
 
 **投影仪光度补偿的端到端深度学习系统（ICCV'19）**
 
@@ -45,12 +45,12 @@ CompenNet++ 的 PyTorch 官方实现：一个端到端的全投影仪补偿系�
 ```mermaid
 xychart-beta
     title "BingyaoHuang/CompenNet-plusplus 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-02 28 → 2026-12-05 28（+0）
+2026-11-06 28 → 2026-12-06 29（+1）
 
 
 ---

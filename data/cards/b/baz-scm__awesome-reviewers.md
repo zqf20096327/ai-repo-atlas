@@ -1,6 +1,6 @@
 # baz-scm/awesome-reviewers
 
-⭐ 155 · HTML · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/baz-scm/awesome-reviewers) · [官网](https://awesomereviewers.com/) · 组织维护
+⭐ 155 · HTML · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/baz-scm/awesome-reviewers) · [官网](https://awesomereviewers.com/) · 组织维护
 
 **面向开发者的代码审查 Agent 提示词合集**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "baz-scm/awesome-reviewers 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "baz-scm/awesome-reviewers 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 153 --> 156
-    line [155, 154, 155, 155]
+    line [154, 155, 155]
 ```
 
-2026-11-02 155 → 2026-12-05 155（+0）
+2026-11-06 154 → 2026-12-06 155（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LSTM-Kirigaya/openclaw-onebot 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 142 --> 145
-    line [143, 144, 144]
+    title "LSTM-Kirigaya/openclaw-onebot 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 143 --> 145
+    line [144, 144]
 ```
 
-2026-11-02 143 → 2026-12-05 144（+1）
+2026-11-06 144 → 2026-12-06 144（+0）
 
 
 ---

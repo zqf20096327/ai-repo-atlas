@@ -1,6 +1,6 @@
 # seedpi867-cmd/seed
 
-⭐ 14 · Assembly · MIT · 推送 2026-05-17 · [GitHub](https://github.com/seedpi867-cmd/seed) · [官网](https://seed-brain.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在树莓派上 24/7 自主运行的自进化 AI Agent**
 
@@ -11,7 +11,7 @@ Seed 是一个运行在 Raspberry Pi Zero 2W 上的自主 AI Agent：bash 循环
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yyong008/react-router-antd-admin
 
-⭐ 92 · TypeScript · MIT · 推送 2026-07-15 · [GitHub](https://github.com/yyong008/react-router-antd-admin) · [官网](https://remix-antd-admin.vercel.app) · 个人维护 · 中文 README
+⭐ 93 · TypeScript · MIT · 推送 2026-07-15 · [GitHub](https://github.com/yyong008/react-router-antd-admin) · [官网](https://remix-antd-admin.vercel.app) · 个人维护 · 中文 README
 
 **基于 React Router/Antd/Drizzle 的全栈管理后台模板（WIP）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yyong008/react-router-antd-admin 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 91 --> 94
+    line [92, 93]
 ```
 
-2026-11-02 92 → 2026-12-05 92（+0）
+2026-11-06 92 → 2026-12-06 93（+1）
 
 
 ---

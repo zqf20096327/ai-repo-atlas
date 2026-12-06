@@ -1,6 +1,6 @@
 # ImmortalDemonGod/money-agent
 
-⭐ 39 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ImmortalDemonGod/money-agent) · [官网](https://onehonestdollar.com/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ImmortalDemonGod/money-agent) · [官网](https://onehonestdollar.com/) · 个人维护
 
 **自主赚钱 agent 的接地验证实验：独立校验器核验 agent 声明**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ImmortalDemonGod/money-agent 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-06"]
     y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39, 39]
+    line [36, 37, 38, 39, 38]
 ```
 
-2026-11-02 36 → 2026-12-05 39（+3）
+2026-11-06 36 → 2026-12-06 38（+2）
 
 
 ---

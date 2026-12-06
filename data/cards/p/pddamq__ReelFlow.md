@@ -1,6 +1,6 @@
 # pddamq/ReelFlow
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/pddamq/ReelFlow) · 个人维护 · 中文 README
+⭐ 64 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/pddamq/ReelFlow) · 个人维护 · 中文 README
 
 **给短视频创作者的本地化 AI 视频解析、切片与多平台发布工具**
 
@@ -41,6 +41,18 @@
 > L19: In plain English: **ReelFlow is a free, self-hosted AI short-video factory that runs directly on your PC or home NA
 > L23: **ReelFlow unifies the entire pipeline into one sleek local WebUI — plus a native MCP Server for AI Agents:**
 > L67: 1. **Viral Breakdown & Script Rewriting**: Paste a video link or upload an MP4 → extract timestamped subtitles (edi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pddamq/ReelFlow 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 35 --> 66
+    line [37, 64]
+```
+
+2026-12-05 37 → 2026-12-06 64（+27）
 
 
 ---

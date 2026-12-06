@@ -1,6 +1,6 @@
 # angelafeliciaa/xCreator
 
-⭐ 15 · TypeScript · 推送 2025-12-09 · [GitHub](https://github.com/angelafeliciaa/xCreator) · [官网](https://xai-kxyp.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **品牌创建与管理网红营销活动的 UGC 平台**
 

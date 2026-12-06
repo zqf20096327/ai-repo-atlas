@@ -1,6 +1,6 @@
 # webkubor/vite-plugin-agent-eyes
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/webkubor/vite-plugin-agent-eyes) · [官网](https://webkubor.github.io/vite-plugin-agent-eyes/) · 个人维护 · 中文 README
+⭐ 64 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/webkubor/vite-plugin-agent-eyes) · [官网](https://webkubor.github.io/vite-plugin-agent-eyes/) · 个人维护 · 中文 README
 
 **Vite 遥测插件：让 AI agent 读取网站运行时错误与日志**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "webkubor/vite-plugin-agent-eyes 星数(近 11 点)"
-    x-axis ["2026-10-21", "2026-10-22", "2026-11-02", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-10-22", "2026-11-02", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 19 --> 112
-    line [65, 64, 27, 105, 84, 26, 37, 41, 42, 57, 61]
+    line [64, 27, 105, 84, 26, 37, 41, 42, 57, 61, 64]
 ```
 
-2026-10-21 65 → 2026-12-05 61（-4）
+2026-10-22 64 → 2026-12-06 64（+0）
 
 
 ---

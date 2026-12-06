@@ -41,6 +41,18 @@ ICRA 2025 论文的代码发布：用双 Swin Transformer 分支分别提取 RGB
 > L29: these limitations, we propose **DA-Fusion**, a deformable attention-based RGB-D fusion Transformer
 > L41: DA-Fusion extracts features from the RGB and depth inputs through two parallel Swin Transformer
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "teamROBI/DA-Fusion 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `fb651d948f61` · [字段定义](../../DATASET.md)*

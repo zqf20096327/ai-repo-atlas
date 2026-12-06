@@ -1,6 +1,6 @@
 # ThreeLaneStudios/pane
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ThreeLaneStudios/pane) · [官网](https://paneapp.ai/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ThreeLaneStudios/pane) · [官网](https://paneapp.ai/) · 个人维护
 
 **本地优先的开源桌面工作区：运行自有的 AI agents**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ThreeLaneStudios/pane 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-26 5 → 2026-12-05 5（+0）
+2026-11-26 5 → 2026-12-06 5（+0）
 
 
 ---

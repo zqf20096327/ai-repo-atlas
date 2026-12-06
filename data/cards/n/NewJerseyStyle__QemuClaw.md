@@ -1,6 +1,6 @@
 # NewJerseyStyle/QemuClaw
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/NewJerseyStyle/QemuClaw) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NewJerseyStyle/QemuClaw) · 个人维护 · 中文 README
 
 **在 QEMU 虚拟机中一键隔离部署 OpenClaw 个人 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NewJerseyStyle/QemuClaw 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 11 → 2026-12-06 11（+0）
 
 
 ---

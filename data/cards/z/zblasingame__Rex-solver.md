@@ -45,12 +45,12 @@ ICML 2026 Oral 论文的官方实现：Rex 通过对显式（随机）Runge–Ku
 ```mermaid
 xychart-beta
     title "zblasingame/Rex-solver 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 14（+0）
 
 
 ---

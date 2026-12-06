@@ -1,6 +1,6 @@
 # hyper-open/yuanchu
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/hyper-open/yuanchu) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **小说转短剧的 AI 生成工作台：分镜、关键帧、成片一站式流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

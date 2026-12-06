@@ -1,6 +1,6 @@
 # langchain-ai/quickjs-rs
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/quickjs-rs) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/langchain-ai/quickjs-rs) · 组织维护
 
 **在 WebAssembly 沙箱中执行 JavaScript 的 Python 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/quickjs-rs 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-05"]
+    title "langchain-ai/quickjs-rs 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-06"]
     y-axis "stars" 12 --> 17
-    line [14, 13, 15, 16, 16]
+    line [13, 15, 16, 16]
 ```
 
-2026-11-02 14 → 2026-12-05 16（+2）
+2026-11-06 13 → 2026-12-06 16（+3）
 
 
 ---

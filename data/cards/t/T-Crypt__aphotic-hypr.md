@@ -1,6 +1,6 @@
 # T-Crypt/aphotic-hypr
 
-⭐ 107 · QML · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/T-Crypt/aphotic-hypr) · 个人维护
+⭐ 107 · QML · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/T-Crypt/aphotic-hypr) · 个人维护
 
 **基于 Quickshell 的模块化 Hyprland 桌面配置套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "T-Crypt/aphotic-hypr 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-05"]
+    title "T-Crypt/aphotic-hypr 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-06"]
     y-axis "stars" 104 --> 109
-    line [106, 105, 106, 107, 108, 107, 107]
+    line [105, 106, 107, 108, 107, 107]
 ```
 
-2026-11-02 106 → 2026-12-05 107（+1）
+2026-11-06 105 → 2026-12-06 107（+2）
 
 
 ---

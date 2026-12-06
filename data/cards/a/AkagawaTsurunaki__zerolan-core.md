@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AkagawaTsurunaki/zerolan-core 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "AkagawaTsurunaki/zerolan-core 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 119 --> 123
-    line [121, 120, 122, 122]
+    line [120, 122, 122]
 ```
 
-2026-11-02 121 → 2026-12-05 122（+1）
+2026-11-06 120 → 2026-12-06 122（+2）
 
 
 ---

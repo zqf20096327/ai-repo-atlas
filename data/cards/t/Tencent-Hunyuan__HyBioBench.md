@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HyBioBench
 
-⭐ 36 · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/HyBioBench) · 组织维护 · 中文 README
+⭐ 37 · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/HyBioBench) · 组织维护 · 中文 README
 
 **腾讯出品的生命科学 AI Agent 基准，19 个真实科研任务评测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/HyBioBench 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 27 --> 37
-    line [28, 32, 36]
+    title "Tencent-Hunyuan/HyBioBench 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 27 --> 38
+    line [28, 32, 36, 37]
 ```
 
-2026-12-03 28 → 2026-12-05 36（+8）
+2026-12-03 28 → 2026-12-06 37（+9）
 
 
 ---

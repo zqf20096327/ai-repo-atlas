@@ -45,13 +45,13 @@ SciML 组织维护的 Julia 储备计算（Reservoir Computing）工具库，提
 
 ```mermaid
 xychart-beta
-    title "SciML/ReservoirComputing.jl 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
+    title "SciML/ReservoirComputing.jl 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
     y-axis "stars" 232 --> 235
-    line [233, 234, 233, 234, 234]
+    line [234, 233, 234, 234]
 ```
 
-2026-11-02 233 → 2026-12-05 234（+1）
+2026-11-06 234 → 2026-12-06 234（+0）
 
 
 ---

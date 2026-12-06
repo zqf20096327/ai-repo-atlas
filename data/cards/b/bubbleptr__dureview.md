@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bubbleptr/dureview 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 30 --> 33
-    line [32, 31, 31]
+    title "bubbleptr/dureview 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
 ```
 
-2026-11-02 32 → 2026-12-05 31（-1）
+2026-11-06 31 → 2026-12-06 31（+0）
 
 
 ---

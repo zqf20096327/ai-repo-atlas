@@ -1,6 +1,6 @@
 # awslabs/kubeflow-manifests
 
-⭐ 186 · YAML · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/awslabs/kubeflow-manifests) · [官网](https://awslabs.github.io/kubeflow-manifests/) · 组织维护
+⭐ 185 · YAML · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/awslabs/kubeflow-manifests) · [官网](https://awslabs.github.io/kubeflow-manifests/) · 组织维护
 
 **Kubeflow 在 AWS 上的发行版：提供集成 AWS 服务的 manifests 部署方案**
 
@@ -45,12 +45,12 @@ AWS 维护的 Kubeflow 开源发行版仓库，核心内容是一套 Kubeflow ma
 ```mermaid
 xychart-beta
     title "awslabs/kubeflow-manifests 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 185 --> 187
-    line [186, 186]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 184 --> 187
+    line [186, 185]
 ```
 
-2026-11-02 186 → 2026-12-05 186（+0）
+2026-11-06 186 → 2026-12-06 185（-1）
 
 
 ---

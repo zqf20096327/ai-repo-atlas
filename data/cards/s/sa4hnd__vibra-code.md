@@ -1,6 +1,6 @@
 # sa4hnd/vibra-code
 
-⭐ 161 · TypeScript · AGPL-3.0 · 推送 2026-03-06 · [GitHub](https://github.com/sa4hnd/vibra-code) · [官网](https://mintlify.wiki/sa4hnd/vibra-code) · 个人维护
+⭐ 162 · TypeScript · AGPL-3.0 · 推送 2026-03-06 · [GitHub](https://github.com/sa4hnd/vibra-code) · [官网](https://mintlify.wiki/sa4hnd/vibra-code) · 个人维护
 
 **开源 AI 移动应用生成器：描述需求由 AI 生成 App 并手机预览**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sa4hnd/vibra-code 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 136 --> 163
-    line [151, 138, 154, 155, 158, 159, 158, 160, 161, 161]
+    title "sa4hnd/vibra-code 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 136 --> 164
+    line [138, 154, 155, 158, 159, 158, 160, 161, 162]
 ```
 
-2026-11-02 151 → 2026-12-05 161（+10）
+2026-11-06 138 → 2026-12-06 162（+24）
 
 
 ---

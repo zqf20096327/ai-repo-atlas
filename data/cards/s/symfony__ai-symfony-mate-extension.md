@@ -42,13 +42,13 @@ symfony 组织维护的 Symfony AI Mate 桥接扩展，为 AI Mate 提供 Symfon
 
 ```mermaid
 xychart-beta
-    title "symfony/ai-symfony-mate-extension 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "symfony/ai-symfony-mate-extension 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 11, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 10 → 2026-12-06 11（+1）
 
 
 ---

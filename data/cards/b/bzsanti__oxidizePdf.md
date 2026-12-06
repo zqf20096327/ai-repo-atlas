@@ -1,6 +1,6 @@
 # bzsanti/oxidizePdf
 
-⭐ 199 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bzsanti/oxidizePdf) · [官网](https://bzsanti.github.io/oxidizePdf/) · 个人维护
+⭐ 199 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bzsanti/oxidizePdf) · [官网](https://bzsanti.github.io/oxidizePdf/) · 个人维护
 
 **给 AI/RAG 流水线用的纯 Rust PDF 处理与结构化分块库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bzsanti/oxidizePdf 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-06"]
     y-axis "stars" 191 --> 200
     line [192, 194, 193, 194, 195, 198, 199, 199]
 ```
 
-2026-11-02 192 → 2026-12-05 199（+7）
+2026-11-06 192 → 2026-12-06 199（+7）
 
 
 ---

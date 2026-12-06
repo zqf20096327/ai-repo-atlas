@@ -42,6 +42,18 @@ libracoder/kiri 的社区扩展分叉：在保留上游单 Rust 二进制、流�
 > L9: - 🔌 **Broader provider matrix** — GLM, DeepSeek, Kimi and Qwen native support alongside OpenAI, Anthropic and local 
 > L17: The upstream core: a single Rust binary, sub-second startup, streaming TUI, and an agent loop designed to be read i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scarletdonorhovel/kiri-agent-extended 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 209 --> 211
+    line [210, 210]
+```
+
+2026-12-05 210 → 2026-12-06 210（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f8c92f5e77e6` · [字段定义](../../DATASET.md)*

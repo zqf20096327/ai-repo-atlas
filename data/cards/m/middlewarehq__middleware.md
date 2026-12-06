@@ -1,6 +1,6 @@
 # middlewarehq/middleware
 
-⭐ 1,635 · TypeScript · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/middlewarehq/middleware) · [官网](https://middlewarehq.com) · 组织维护
+⭐ 1,634 · TypeScript · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/middlewarehq/middleware) · [官网](https://middlewarehq.com) · 组织维护
 
 **面向工程管理者的开源 DORA 指标度量与分析平台**
 
@@ -45,12 +45,12 @@ Middleware 帮助工程负责人度量与分析团队效能：通过 PAT 令牌�
 ```mermaid
 xychart-beta
     title "middlewarehq/middleware 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-06"]
     y-axis "stars" 1630 --> 1636
-    line [1631, 1633, 1632, 1633, 1634, 1635, 1635]
+    line [1631, 1633, 1632, 1633, 1634, 1635, 1634]
 ```
 
-2026-11-02 1,631 → 2026-12-05 1,635（+4）
+2026-11-06 1,631 → 2026-12-06 1,634（+3）
 
 
 ---

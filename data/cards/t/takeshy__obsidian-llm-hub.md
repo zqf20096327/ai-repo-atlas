@@ -1,6 +1,6 @@
 # takeshy/obsidian-llm-hub
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
 
 **Obsidian 插件：在笔记库内提供 AI 聊天、工作流自动化与语义搜索**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "takeshy/obsidian-llm-hub 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 36 --> 46
-    line [38, 37, 40, 41, 43, 44, 45, 45]
+    title "takeshy/obsidian-llm-hub 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 36 --> 47
+    line [37, 40, 41, 43, 44, 45, 46]
 ```
 
-2026-11-02 38 → 2026-12-05 45（+7）
+2026-11-06 37 → 2026-12-06 46（+9）
 
 
 ---

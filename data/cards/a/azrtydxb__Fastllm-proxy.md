@@ -1,6 +1,6 @@
 # azrtydxb/Fastllm-proxy
 
-⭐ 109 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/azrtydxb/Fastllm-proxy) · [官网](https://fastllm.azrty.com/) · 个人维护
+⭐ 110 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/azrtydxb/Fastllm-proxy) · [官网](https://fastllm.azrty.com/) · 个人维护
 
 **面向自托管推理的低开销 LLM 网关/路由器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "azrtydxb/Fastllm-proxy 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 106 --> 110
-    line [107, 109, 109]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 106 --> 111
+    line [107, 109, 110]
 ```
 
-2026-11-02 107 → 2026-12-05 109（+2）
+2026-11-06 107 → 2026-12-06 110（+3）
 
 
 ---

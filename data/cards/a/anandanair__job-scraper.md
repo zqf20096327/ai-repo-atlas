@@ -1,6 +1,6 @@
 # anandanair/job-scraper
 
-⭐ 52 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/anandanair/job-scraper) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/anandanair/job-scraper) · 个人维护
 
 **自托管求职工具：抓取职位并生成定制 ATS 简历**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anandanair/job-scraper 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-12-03", "2026-12-06"]
+    y-axis "stars" 50 --> 53
+    line [52, 51]
 ```
 
-2026-12-03 52 → 2026-12-05 52（+0）
+2026-12-03 52 → 2026-12-06 51（-1）
 
 
 ---

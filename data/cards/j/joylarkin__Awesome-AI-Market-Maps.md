@@ -1,10 +1,10 @@
 # joylarkin/Awesome-AI-Market-Maps
 
-⭐ 356 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/joylarkin/Awesome-AI-Market-Maps) · 个人维护
+⭐ 356 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/joylarkin/Awesome-AI-Market-Maps) · 个人维护
 
-**面向 AI 从业者的 500+ AI 市场图谱策展清单**
+**500+ 份 AI 创业公司市场图谱的聚合清单，按季度组织**
 
-按季度组织的人工智能创业公司市场图谱（market map）聚合清单，收录 500 余份来自 VC、行业分析师与从业者的图谱、榜单与行业定位报告，覆盖 AI Agent、企业 AI、物理 AI、AI 安全、医疗 AI 等类别。数据收集流程包含 Claude、Exa Websets 与人工筛选；README 持续更新，CSV 双月更新，并提供 MCP server、Hugging Face 数据集、RSS 订阅与博客文章等访问方式，接受 Pull Request 提交新条目。
+由个人维护的 Awesome List，收录 2024-2026 年来自 VC、行业分析师与从业者的 500+ 份 AI 市场图谱，按季度分类以呈现行业话题演进。数据收集流程包含 Claude、Exa Websets 与人工筛选。配套资源包括可检索的 CSV 文件（双月更新）、MCP 服务器、Hugging Face 数据集、博客文章与实时 RSS 订阅，并接受 Pull Request 与邮件投稿补充条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 500+ 份来自 VC、分析师与从业者的 AI 市场图谱
-- 按季度组织以呈现行业话题演变
-- 提供 CSV 检索、MCP server、Hugging Face 数据集与 RSS 订阅
-- 接受 Pull Request 与邮件/社媒提交新图谱
+- 收录 500+ 份来自 VC 与分析师的 AI 市场图谱
+- 按季度组织条目并持续更新，CSV 双月更新
+- 提供 MCP 服务器、Hugging Face 数据集与 RSS 订阅
+- 支持 Pull Request 与邮件提交新图谱
 
 ## 适用场景
 
-- 跟踪 VC 与分析师发布的最新 AI 行业图谱
-- 按类别查找特定领域的 AI 创业公司分布
-- 作为研究 AI 投资趋势的参考资料来源
+- 查找特定 AI 赛道的投资机构市场图谱
+- 跟踪 AI 创业生态各季度热点话题
+- 获取结构化 CSV 数据做行业检索与分析
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: An Awesome List of Artificial Intelligence Startup Market Maps from 2026, 2025 and 2024.
+> L5: ***Now featuring over 500 AI Market Maps by top VCs, industry analysts, and AI practitioners.***
 > L12: The list is currently organized by quarter, to illustrate hot AI topics as they are discussed and how fast the indu
-> L15: The README.md file is regularly updated with new market maps, the CSV file is updated bimonthly.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "joylarkin/Awesome-AI-Market-Maps 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-20", "2026-12-05"]
+    title "joylarkin/Awesome-AI-Market-Maps 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-20", "2026-12-06"]
     y-axis "stars" 345 --> 357
-    line [349, 346, 350, 351, 353, 355, 356, 356]
+    line [346, 350, 351, 353, 355, 356, 356]
 ```
 
-2026-11-02 349 → 2026-12-05 356（+7）
+2026-11-06 346 → 2026-12-06 356（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `128c94fadf3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `efd0aea109bb` · [字段定义](../../DATASET.md)*

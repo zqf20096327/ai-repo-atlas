@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Otman404/local-rag-llamaindex 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-05"]
+    title "Otman404/local-rag-llamaindex 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-05", "2026-12-06"]
     y-axis "stars" 133 --> 136
-    line [135, 134]
+    line [135, 134, 134]
 ```
 
-2026-10-31 135 → 2026-12-05 134（-1）
+2026-11-01 135 → 2026-12-06 134（-1）
 
 
 ---

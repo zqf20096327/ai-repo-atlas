@@ -41,6 +41,18 @@
 > L4:  Someone reports a bug in a thread. Clea reads it, finds the cause, fixes it, tests it
 > L122: Clea thinks with the account you already have. Pick one in the first run:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joaquingit1/clea 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-05 9 → 2026-12-06 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `903140fdf7de` · [字段定义](../../DATASET.md)*

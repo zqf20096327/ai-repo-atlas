@@ -1,6 +1,6 @@
 # fluxninja/aperture
 
-⭐ 731 · Go · Apache-2.0 · 推送 2025-12-21 · [GitHub](https://github.com/fluxninja/aperture) · [官网](https://docs.fluxninja.com) · 组织维护
+⭐ 730 · Go · Apache-2.0 · 推送 2025-12-21 · [GitHub](https://github.com/fluxninja/aperture) · [官网](https://docs.fluxninja.com) · 组织维护
 
 **面向云应用的分布式负载管理平台：限流、缓存与请求优先级**
 
@@ -46,12 +46,12 @@ Aperture 提供分布式限流、并发控制、API 配额管理、工作负载�
 ```mermaid
 xychart-beta
     title "fluxninja/aperture 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 730 --> 733
-    line [732, 731, 731]
+    x-axis ["2026-11-06", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 729 --> 733
+    line [732, 731, 730]
 ```
 
-2026-11-02 732 → 2026-12-05 731（-1）
+2026-11-06 732 → 2026-12-06 730（-2）
 
 
 ---

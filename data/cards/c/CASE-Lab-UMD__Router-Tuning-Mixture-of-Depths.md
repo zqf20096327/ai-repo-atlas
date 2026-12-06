@@ -46,12 +46,12 @@ Router-Tuning（EMNLP 2025）的官方开源实现，来自马里兰大学 CASE 
 ```mermaid
 xychart-beta
     title "CASE-Lab-UMD/Router-Tuning-Mixture-of-Depths 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-02 34 → 2026-12-05 34（+0）
+2026-11-06 34 → 2026-12-06 34（+0）
 
 
 ---

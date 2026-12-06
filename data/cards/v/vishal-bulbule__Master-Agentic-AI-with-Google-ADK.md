@@ -44,13 +44,13 @@ Google Agent Development Kit（ADK）的代码示例仓库，含 100+ 个可直�
 
 ```mermaid
 xychart-beta
-    title "vishal-bulbule/Master-Agentic-AI-with-Google-ADK 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-23", "2026-12-05"]
+    title "vishal-bulbule/Master-Agentic-AI-with-Google-ADK 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-23", "2026-12-06"]
     y-axis "stars" 26 --> 33
-    line [28, 27, 29, 30, 31, 32, 32]
+    line [27, 29, 30, 31, 32, 32]
 ```
 
-2026-11-02 28 → 2026-12-05 32（+4）
+2026-11-06 27 → 2026-12-06 32（+5）
 
 
 ---

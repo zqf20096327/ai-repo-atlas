@@ -1,6 +1,6 @@
 # lufox-digital/security-audit-skill
 
-⭐ 58 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/security-audit-skill) · 组织维护
+⭐ 59 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/security-audit-skill) · 组织维护
 
 **给 AI agent 用的安全审计技能包：PHP/通用项目漏洞检查**
 
@@ -40,6 +40,18 @@
 
 > L7: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-plat
 > L15: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/security-audit-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
+```
+
+2026-12-05 58 → 2026-12-06 59（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DocRoms/Kronn
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
+⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
 
 **自托管 AI 编程 agent 控制面：统一运行多个 CLI agent 与本地模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DocRoms/Kronn 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-06"]
     y-axis "stars" 17 --> 22
     line [18, 19, 20, 21, 21]
 ```
 
-2026-11-02 18 → 2026-12-05 21（+3）
+2026-11-06 18 → 2026-12-06 21（+3）
 
 
 ---

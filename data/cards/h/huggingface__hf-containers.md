@@ -1,6 +1,6 @@
 # huggingface/hf-containers
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/hf-containers) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/hf-containers) · 组织维护
 
 **HF 容器镜像仓库 CLI 扩展：构建、推送、拉取、运行镜像**
 
@@ -39,6 +39,18 @@ Hugging Face 官方 `hf` CLI 的扩展，面向 cr.hf.co 镜像仓库提供 buil
 
 > L3: Fast build, push, pull and run of container images on the Hugging Face registry (`cr.hf.co`), as
 > L49: `hf containers` is a small Python CLI that drives `docker`. The work runs in a helper container next
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/hf-containers 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
+```
+
+2026-12-05 13 → 2026-12-06 15（+2）
 
 
 ---

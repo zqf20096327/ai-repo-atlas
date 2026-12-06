@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "carlosfab/sigmoidal_ai 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 175 --> 179
-    line [178, 176, 176]
+    title "carlosfab/sigmoidal_ai 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 175 --> 177
+    line [176, 176]
 ```
 
-2026-11-02 178 → 2026-12-05 176（-2）
+2026-11-06 176 → 2026-12-06 176（+0）
 
 
 ---

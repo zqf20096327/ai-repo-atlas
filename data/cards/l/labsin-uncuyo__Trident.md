@@ -1,6 +1,6 @@
 # labsin-uncuyo/Trident
 
-⭐ 14 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/labsin-uncuyo/Trident) · [官网](http://labsin.org/Trident/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/labsin-uncuyo/Trident) · [官网](http://labsin.org/Trident/) · 组织维护
 
 **评测自主 LLM 攻防 agent 的 Docker 网络靶场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "labsin-uncuyo/Trident 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 14（+0）
 
 
 ---

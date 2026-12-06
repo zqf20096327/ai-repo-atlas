@@ -41,6 +41,18 @@
 > L29: 7. **Specialized topics, as needed** — ai (LLM APIs, RAG, agents), graphql, grpc, celery, email, aws, docker, githu
 > L54: - ai-concepts — LLM APIs, prompt engineering, structured outputs, tool use, embeddings, RAG, evaluation, guardrails
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alexvervloet/learning-python-backends 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `afc9879f7f3a` · [字段定义](../../DATASET.md)*

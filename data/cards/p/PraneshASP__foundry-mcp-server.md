@@ -1,6 +1,6 @@
 # PraneshASP/foundry-mcp-server
 
-⭐ 254 · TypeScript · MIT · 推送 2026-01-17 · [GitHub](https://github.com/PraneshASP/foundry-mcp-server) · 个人维护
+⭐ 255 · TypeScript · MIT · 推送 2026-01-17 · [GitHub](https://github.com/PraneshASP/foundry-mcp-server) · 个人维护
 
 **为 Solidity 开发者连接 LLM 助手与 Foundry 工具链的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PraneshASP/foundry-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-14", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-14", "2026-12-06"]
     y-axis "stars" 253 --> 256
-    line [255, 254, 254]
+    line [255, 254, 255]
 ```
 
-2026-11-02 255 → 2026-12-05 254（-1）
+2026-11-06 255 → 2026-12-06 255（+0）
 
 
 ---

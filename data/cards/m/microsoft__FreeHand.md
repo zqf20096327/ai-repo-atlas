@@ -1,10 +1,10 @@
 # microsoft/FreeHand
 
-⭐ 1,701 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护 · 中文 README
+⭐ 2,458 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
 
-**极简 agent harness：约200词提示+单个bash工具跑前沿模型**
+**面向前沿模型的极简 coding agent 运行时：一条 bash 工具+自管上下文**
 
-Microsoft Research AgentOpt 系列中的终端 coding agent harness：给模型约200词的纯描述性运行时提示、一个 bash 工具和自管理上下文的权限，由模型自行决定策略、工具构造、命令超时与上下文保留；内置计量器显示上下文、token、成本与耗时。提供终端、浏览器（freehand web）与桌面应用三种界面，支持会话恢复、撤销与模型切换。README 明确标注 Alpha 阶段且无沙箱，命令以用户权限直接执行；弱模型下 README 自述表现不如传统 harness。
+微软研究院 AgentOpt 系列中的 agent harness：给模型约 200 词的描述性提示、一个 bash 工具和可自编辑的上下文，并提供上下文、成本与时间的计量表；自动压缩默认关闭。提供终端、浏览器（freehand web）与桌面应用三种界面。README 报告在五个基准上得分最高且成本最低，但声明仅适用于前沿模型，较弱模型下传统 harness 表现更好。无沙箱，命令以用户权限直接执行。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Microsoft Research AgentOpt 系列中的终端 coding agent harness：给模型�
 
 ## 能力要点
 
-- 约0.35K token 的模型侧界面与单个 bash 工具，模型自管上下文与命令超时
-- 计量器实时显示上下文大小、token（含缓存占比）、成本与耗时
-- 终端/浏览器/桌面三种界面，流式 Markdown、会话恢复与 per-turn 撤销
-- 支持 OpenAI、Anthropic、GitHub Copilot 及任意 OpenAI 兼容 API 与 LiteLLM 网关
+- 约 200 词描述性提示 + 单一 bash 工具，超时与上下文由模型自行决定
+- 计量表向模型展示上下文大小、token（含缓存）、成本与耗时
+- 支持终端、浏览器与桌面应用界面，含会话恢复、撤销与模型切换
+- 支持 OpenAI/Anthropic/Bedrock/Azure/Vertex 及任意 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在终端里让前沿模型直接完成修测试、改代码等任务
-- 以更低成本对比评测不同 harness 的基准表现
-- 需要无预设工具集、由模型自主决策的 agent 运行环境
-- 通过桌面应用或浏览器界面查看文件、Git 变更并继续会话
+- 搭配前沿模型在终端执行编码与自动化任务
+- 需要一个不预设规则、让模型自主决策的 agent harness
+- 在浏览器或桌面应用中延续终端里开始的会话
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: **An agent harness that leaves the decisions to the model.**
 > L17: Freehand gives a frontier model a runtime description of about 200 words, one `bash` tool, and control over its own
-> L173: |Any OpenAI-compatible Chat Completions API|`freehand --provider openai-chat --api-base <url> --api-key-env <VAR>`
+> L209: Freehand is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an agent sys
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/FreeHand 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 875 --> 1776
-    line [950, 1701]
+    title "microsoft/FreeHand 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 800 --> 2608
+    line [950, 1701, 2458]
 ```
 
-2026-12-04 950 → 2026-12-05 1,701（+751）
+2026-12-04 950 → 2026-12-06 2,458（+1,508）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `477be693c4bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `022eafa4ff1a` · [字段定义](../../DATASET.md)*

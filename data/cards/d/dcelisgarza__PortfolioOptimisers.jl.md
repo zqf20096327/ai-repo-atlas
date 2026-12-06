@@ -1,6 +1,6 @@
 # dcelisgarza/PortfolioOptimisers.jl
 
-⭐ 32 · Julia · EUPL-1.2 · 推送 2026-12-04 · [GitHub](https://github.com/dcelisgarza/PortfolioOptimisers.jl) · [官网](https://dcelisgarza.github.io/PortfolioOptimisers.jl/stable/) · 个人维护
+⭐ 32 · Julia · EUPL-1.2 · 推送 2026-12-05 · [GitHub](https://github.com/dcelisgarza/PortfolioOptimisers.jl) · [官网](https://dcelisgarza.github.io/PortfolioOptimisers.jl/stable/) · 个人维护
 
 **Julia 投资组合优化库：50+风险度量与多种组合构造算法**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dcelisgarza/PortfolioOptimisers.jl 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-12-05"]
+    title "dcelisgarza/PortfolioOptimisers.jl 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-12-06"]
     y-axis "stars" 24 --> 33
-    line [28, 25, 30, 31, 32, 32]
+    line [25, 30, 31, 32, 32]
 ```
 
-2026-11-02 28 → 2026-12-05 32（+4）
+2026-11-06 25 → 2026-12-06 32（+7）
 
 
 ---

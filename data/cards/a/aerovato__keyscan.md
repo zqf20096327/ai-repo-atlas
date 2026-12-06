@@ -1,6 +1,6 @@
 # aerovato/keyscan
 
-⭐ 71 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/aerovato/keyscan) · 个人维护
+⭐ 70 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/aerovato/keyscan) · 个人维护
 
 **扫描 GitHub Gist 泄露 API key 的 LLM 分类工具**
 
@@ -46,12 +46,12 @@ Python 实现的密钥暴露扫描器：通过 GitHub 网页搜索定位候选 g
 ```mermaid
 xychart-beta
     title "aerovato/keyscan 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 69 --> 72
+    line [71, 70]
 ```
 
-2026-11-02 71 → 2026-12-05 71（+0）
+2026-11-06 71 → 2026-12-06 70（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Parv3/SynapseGateway
 
-⭐ 4 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Parv3/SynapseGateway) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Parv3/SynapseGateway) · 个人维护
 
 **LLM 推理网关：语义缓存、PII 拦截与故障转移**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Parv3/SynapseGateway 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-05"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-10-31 4 → 2026-12-05 4（+0）
+2026-11-01 4 → 2026-12-06 5（+1）
 
 
 ---

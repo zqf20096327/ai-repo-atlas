@@ -1,6 +1,6 @@
 # 847850277/shrimp-memory
 
-⭐ 10 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/847850277/shrimp-memory) · 个人维护 · 中文 README
+⭐ 12 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/847850277/shrimp-memory) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 提供本地化时态记忆树的 MCP 服务器**
 
@@ -39,6 +39,18 @@ Local-first 的 Rust MCP 记忆服务：通过 Stop Hook 无感采集 Codex/Anti
 
 > L25: **Shrimp Memory** 是一个 **Local-first / Self-hosted** 的 Rust 工程时态记忆服务：
 > L174: 服务实现标准 Streamable HTTP MCP，支持 `initialize` / `ping` / `resources/list` / `resources/read`（`memory://protocol`）/ `t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "847850277/shrimp-memory 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-05 10 → 2026-12-06 12（+2）
 
 
 ---

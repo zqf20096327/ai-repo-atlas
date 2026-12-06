@@ -46,12 +46,12 @@ LAPIG 的 PyTorch 官方实现，论文发表于 IEEE TVCG 并入选 VR'25。工
 ```mermaid
 xychart-beta
     title "Yu-chen-Deng/LAPIG 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 11 → 2026-12-06 11（+0）
 
 
 ---

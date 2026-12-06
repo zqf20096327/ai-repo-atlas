@@ -1,6 +1,6 @@
 # JingbiaoMei/ATM-Bench
 
-⭐ 72 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/JingbiaoMei/ATM-Bench) · 组织维护 · 中文 README
+⭐ 73 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/JingbiaoMei/ATM-Bench) · 组织维护 · 中文 README
 
 **长期个性化记忆问答基准：约 4 年多模态数据的指代性问答评测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JingbiaoMei/ATM-Bench 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 70 --> 73
-    line [72, 71, 72, 71, 72, 72]
+    title "JingbiaoMei/ATM-Bench 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 70 --> 74
+    line [71, 72, 71, 72, 73]
 ```
 
-2026-11-02 72 → 2026-12-05 72（+0）
+2026-11-06 71 → 2026-12-06 73（+2）
 
 
 ---

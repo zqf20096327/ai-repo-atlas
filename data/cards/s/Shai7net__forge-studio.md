@@ -1,6 +1,6 @@
 # Shai7net/forge-studio
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Shai7net/forge-studio) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Shai7net/forge-studio) · 个人维护
 
 **为 8 GB 显卡 Windows PC 打造的一体化 AI 图像视频工作室**
 
@@ -41,6 +41,18 @@
 > L3: **An all-in-one AI image and video studio for Windows PCs with 8 GB graphics cards.**
 > L4: Built on Stable Diffusion WebUI Forge (A1111), with FLUX 3, FIBO 2.0, SDXL and SD 1.5, Wan 2.2, LTX 2.3 and MiniMax-
 > L29: |**Video generation**|**Video Studio** with three engines. **Wan 2.2 14B**: text/image/first-and-last-frame video, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shai7net/forge-studio 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-05 3 → 2026-12-06 4（+1）
 
 
 ---

@@ -45,12 +45,12 @@ PyRASP 是面向 Python Web 框架（Flask、FastAPI、Django）、Serverless �
 ```mermaid
 xychart-beta
     title "rbidou/pyrasp 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-02 39 → 2026-12-05 40（+1）
+2026-11-06 39 → 2026-12-06 40（+1）
 
 
 ---

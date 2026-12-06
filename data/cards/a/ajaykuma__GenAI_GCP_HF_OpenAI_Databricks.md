@@ -1,6 +1,6 @@
 # ajaykuma/GenAI_GCP_HF_OpenAI_Databricks
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/ajaykuma/GenAI_GCP_HF_OpenAI_Databricks) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/ajaykuma/GenAI_GCP_HF_OpenAI_Databricks) · 个人维护
 
 **个人 GenAI 学习笔记与代码示例仓库（GCP/Databricks/HF/OpenAI）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ajaykuma/GenAI_GCP_HF_OpenAI_Databricks 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-11-02 15 → 2026-12-05 18（+3）
+2026-11-06 15 → 2026-12-06 19（+4）
 
 
 ---

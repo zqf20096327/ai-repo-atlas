@@ -41,6 +41,18 @@
 > L17: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
 > L21: This skill guides extension developers through upgrading TYPO3 extensions (third-party or custom) to newer TYPO3 LT
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/typo3-extension-upgrade-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-05 13 → 2026-12-06 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3bd1ee0310ba` · [字段定义](../../DATASET.md)*

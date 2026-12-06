@@ -1,6 +1,6 @@
 # alteryx/evalml
 
-⭐ 852 · Python · BSD-3-Clause · 推送 2026-01-14 · [GitHub](https://github.com/alteryx/evalml) · [官网](https://evalml.alteryx.com) · 组织维护
+⭐ 851 · Python · BSD-3-Clause · 推送 2026-01-14 · [GitHub](https://github.com/alteryx/evalml) · [官网](https://evalml.alteryx.com) · 组织维护
 
 **Python AutoML 库：自动构建、优化与评估机器学习流水线**
 
@@ -44,13 +44,13 @@ EvalML 是 Alteryx 开源的 Python AutoML 库，面向需要自动化机器学�
 
 ```mermaid
 xychart-beta
-    title "alteryx/evalml 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05"]
+    title "alteryx/evalml 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-06"]
     y-axis "stars" 850 --> 854
-    line [852, 851, 852, 853, 852, 852]
+    line [851, 852, 853, 852, 851]
 ```
 
-2026-11-02 852 → 2026-12-05 852（+0）
+2026-11-06 851 → 2026-12-06 851（+0）
 
 
 ---

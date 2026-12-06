@@ -1,6 +1,6 @@
 # dev-gaspar/jobhunter
 
-⭐ 14 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/dev-gaspar/jobhunter) · [官网](https://dev-gaspar.github.io/jobhunter/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dev-gaspar/jobhunter) · [官网](https://dev-gaspar.github.io/jobhunter/) · 个人维护
 
 **自动化 LinkedIn 求职的 CLI 工具：找岗位、AI 生成简历并发送申请**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dev-gaspar/jobhunter 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 14（+0）
 
 
 ---

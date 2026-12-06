@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wahaha-potato/mcd-coupon-xray 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 28 --> 125
-    line [117, 36, 116, 116]
+    title "wahaha-potato/mcd-coupon-xray 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 28 --> 124
+    line [36, 116, 116]
 ```
 
-2026-11-02 117 → 2026-12-05 116（-1）
+2026-11-06 36 → 2026-12-06 116（+80）
 
 
 ---

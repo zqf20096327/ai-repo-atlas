@@ -1,6 +1,6 @@
 # anovruzov/NeuralGraph
 
-⭐ 85 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/anovruzov/NeuralGraph) · [官网](https://myceliclabs.com) · 个人维护
+⭐ 84 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/anovruzov/NeuralGraph) · [官网](https://myceliclabs.com) · 个人维护
 
 **本地优先的记忆引擎，为 AI 助手提供可溯源的长期记忆**
 
@@ -45,13 +45,13 @@ Rust 编写的双层仓库：可安装助手 neuralgraph-memory 从对话与文�
 
 ```mermaid
 xychart-beta
-    title "anovruzov/NeuralGraph 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 79 --> 158
-    line [152, 151, 100, 97, 96, 87, 86, 85, 85]
+    title "anovruzov/NeuralGraph 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 78 --> 157
+    line [151, 100, 97, 96, 87, 86, 85, 84]
 ```
 
-2026-11-02 152 → 2026-12-05 85（-67）
+2026-11-06 151 → 2026-12-06 84（-67）
 
 
 ---

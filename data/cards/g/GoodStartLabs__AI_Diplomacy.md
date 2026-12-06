@@ -1,6 +1,6 @@
 # GoodStartLabs/AI_Diplomacy
 
-⭐ 717 · Python · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/GoodStartLabs/AI_Diplomacy) · 组织维护
+⭐ 718 · Python · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/GoodStartLabs/AI_Diplomacy) · 组织维护
 
 **让前沿 LLM 以自主 agent 玩外交棋盘博弈的实验与评测框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GoodStartLabs/AI_Diplomacy 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 709 --> 718
-    line [710, 711, 712, 713, 714, 715, 716, 717, 716, 717]
+    title "GoodStartLabs/AI_Diplomacy 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 709 --> 719
+    line [710, 711, 712, 713, 714, 715, 716, 717, 716, 717, 718]
 ```
 
-2026-11-02 710 → 2026-12-05 717（+7）
+2026-11-06 710 → 2026-12-06 718（+8）
 
 
 ---

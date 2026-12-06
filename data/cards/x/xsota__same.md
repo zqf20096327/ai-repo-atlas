@@ -1,6 +1,6 @@
 # xsota/same
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/xsota/same) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xsota/same) · 个人维护
 
 **给开发者的本地多 provider AI agent 桌面工作区**
 
@@ -46,12 +46,12 @@ Rust 编写的本地优先 AI agent 桌面工作区：内置 ACP v1 stdio 客户
 ```mermaid
 xychart-beta
     title "xsota/same 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-05"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-27", "2026-12-06"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-27 4 → 2026-12-05 4（+0）
+2026-11-27 4 → 2026-12-06 5（+1）
 
 
 ---

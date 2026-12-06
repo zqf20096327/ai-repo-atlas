@@ -1,10 +1,10 @@
 # lmwilki/civ6-mcp
 
-⭐ 256 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/lmwilki/civ6-mcp) · [官网](https://civ6-mcp.lwilko.com) · 个人维护
+⭐ 257 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lmwilki/civ6-mcp) · [官网](https://civ6-mcp.lwilko.com) · 个人维护
 
-**让 LLM Agent 完整游玩文明6的 MCP 服务器**
+**让 LLM agent 通过 MCP 玩《文明 VI》的服务器**
 
-通过文明6的 FireTuner 调试接口建立持久 TCP 连接，向 MCP 客户端（Claude Code、Codex、Gemini CLI 等）暴露 76 个覆盖完整游戏循环的工具：单位操作、城市管理、科研、外交、贸易、宗教、世界大会等。服务器在游戏内两个 Lua VM 中生成并执行 Lua 代码读取状态与下达指令，规则由引擎强制执行，end_turn 时输出前后回合快照。需 Steam 版文明6（含 Gathering Storm DLC）与 Python 3.12+/uv；也定位为长程战略推理评测环境，附带回放 Web 应用。
+一个 MCP 服务器，通过《文明 VI》自带的 FireTuner 调试接口建立 TCP 连接，生成并执行 Lua 代码读写游戏状态，向 LLM 返回文本化的局面叙述。提供 76 个工具覆盖单位移动、城市管理、外交、贸易、宗教、科技、胜利条件等完整回合流程，并带 end_turn 前后快照报告。可用于驱动 agent 完整对局，也可作为多回合战略推理评测基准。需要已购游戏、Python 3.12+ 与 MCP 客户端，开启 Tuner 会禁用成就。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 76 个工具覆盖文明6完整玩法循环
-- 经 FireTuner TCP 协议在游戏 Lua VM 内执行读写，规则由引擎强制
-- end_turn 输出前后回合快照与事件报告
-- 可作为长程战略推理基准，附带回合回放 Web 应用
+- 76 个 MCP 工具覆盖单位/城市/外交/贸易/宗教等玩法循环
+- 通过游戏自带规则接口（FireTuner+Lua VM）操作，非作弊路径
+- end_turn 生成回合快照报告（受损、增长、生产、威胁）
+- 附 evals/civbench.py 基准测试 harness 与 AGENTS.md agent 指南
 
 ## 适用场景
 
-- 让 Claude/Codex/Gemini 等 Agent 代理我打文明6
-- 用数百回合的文明6对局评测 LLM 的多回合规划能力
-- 回放 Agent 每回合决策过程做分析
+- 让 Claude Code/Codex 等 MCP 客户端代理操控《文明 VI》对局
+- 以 300+ 回合完整对局评测 LLM 的多回合战略推理
+- 旁观 agent 打游戏并回放会话
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L3: An MCP server that lets LLM agents play full games of Civilization VI.
 > L5: Connect any MCP-compatible client — Claude Code, Codex, Gemini CLI, or your own — to a running Civ 6 game. The agent
-> L186: The server maintains a persistent TCP connection to Civ 6 via the FireTuner debug protocol. It generates Lua code,
+> L9: 76 tools covering the full gameplay loop:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lmwilki/civ6-mcp 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 225 --> 258
-    line [232, 227, 236, 239, 240, 241, 242, 244, 246, 249, 251, 252, 253, 256, 256]
+    title "lmwilki/civ6-mcp 星数(近 14 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 224 --> 260
+    line [227, 236, 239, 240, 241, 242, 244, 246, 249, 251, 252, 253, 256, 257]
 ```
 
-2026-11-02 232 → 2026-12-05 256（+24）
+2026-11-06 227 → 2026-12-06 257（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `c0a2b5d1fcbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ebe4334b3bf0` · [字段定义](../../DATASET.md)*

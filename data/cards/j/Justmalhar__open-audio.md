@@ -44,12 +44,12 @@ Next.js + Chakra UI 构建的网页应用：用户输入自己的 OpenAI API key
 ```mermaid
 xychart-beta
     title "Justmalhar/open-audio 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-02 96 → 2026-12-05 96（+0）
+2026-11-06 96 → 2026-12-06 96（+0）
 
 
 ---

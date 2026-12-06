@@ -1,6 +1,6 @@
 # saberfazliahmadi/clinguard-laya-rag
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/saberfazliahmadi/clinguard-laya-rag) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **医疗 RAG 的安全与事实核查层：拦截误检、提示指南冲突、证据不足时拒答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

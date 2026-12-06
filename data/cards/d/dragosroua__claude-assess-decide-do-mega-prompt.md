@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dragosroua/claude-assess-decide-do-mega-prompt 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 77 --> 81
-    line [78, 79, 80, 80]
+    title "dragosroua/claude-assess-decide-do-mega-prompt 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 78 --> 81
+    line [79, 80, 80]
 ```
 
-2026-11-02 78 → 2026-12-05 80（+2）
+2026-11-06 79 → 2026-12-06 80（+1）
 
 
 ---

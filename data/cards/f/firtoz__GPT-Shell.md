@@ -1,6 +1,6 @@
 # firtoz/GPT-Shell
 
-⭐ 150 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/firtoz/GPT-Shell) · [官网](https://erin.ac?ref=github) · 个人维护
+⭐ 149 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/firtoz/GPT-Shell) · [官网](https://erin.ac?ref=github) · 个人维护
 
 **基于 OpenAI 的 Discord 聊天机器人，支持对话与图像生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "firtoz/GPT-Shell 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 149 --> 151
-    line [150, 150]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 148 --> 151
+    line [150, 149]
 ```
 
-2026-11-02 150 → 2026-12-05 150（+0）
+2026-11-06 150 → 2026-12-06 149（-1）
 
 
 ---

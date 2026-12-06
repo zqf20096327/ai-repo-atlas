@@ -1,6 +1,6 @@
 # Scottcjn/claude-code-g4
 
-⭐ 73 · C · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Scottcjn/claude-code-g4) · [官网](https://rustchain.org) · 个人维护
+⭐ 74 · C · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Scottcjn/claude-code-g4) · [官网](https://rustchain.org) · 个人维护
 
 **在 PowerPC G4/G5 老 Mac 上运行 Claude Code 的移植项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/claude-code-g4 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-18", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06"]
     y-axis "stars" 72 --> 77
-    line [76, 74, 75, 74, 73, 73]
+    line [76, 74, 75, 74, 73, 74]
 ```
 
-2026-10-31 76 → 2026-12-05 73（-3）
+2026-11-01 76 → 2026-12-06 74（-2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "latenitefilms/CorridorKeyByLateNite 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-12-05"]
+    title "latenitefilms/CorridorKeyByLateNite 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-22", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12, 11]
+    line [10, 11, 12, 11, 11]
 ```
 
-2026-11-08 10 → 2026-12-05 11（+1）
+2026-11-08 10 → 2026-12-06 11（+1）
 
 
 ---

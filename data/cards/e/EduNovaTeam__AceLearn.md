@@ -41,6 +41,18 @@ AceLearn 是运行在本机的单用户课件速读桌面应用（Electron/TypeS
 > L28: There is no account and no cloud storage: courseware, sessions and learning memory stay in a local data directory, 
 > L140: - An OpenAI-compatible model endpoint; the model used for explanations should accept image input. A local server (
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EduNovaTeam/AceLearn 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `160d494ea198` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # noobieisgod/pdf-decompiler-mcp
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/noobieisgod/pdf-decompiler-mcp) · [官网](https://noobieisgod.github.io/pdf-decompiler-mcp/) · 个人维护
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/noobieisgod/pdf-decompiler-mcp) · [官网](https://noobieisgod.github.io/pdf-decompiler-mcp/) · 个人维护
 
 **本地安全优先的 PDF 解析 MCP 服务器：给 AI agent 提供可溯源证据**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noobieisgod/pdf-decompiler-mcp 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-05"]
+    title "noobieisgod/pdf-decompiler-mcp 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-11-01 17 → 2026-12-05 18（+1）
+2026-11-02 17 → 2026-12-06 18（+1）
 
 
 ---

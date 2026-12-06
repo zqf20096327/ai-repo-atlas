@@ -1,6 +1,6 @@
 # rohitg00/awesome-devops-mcp-servers
 
-⭐ 1,031 · MIT · 推送 2026-05-12 · [GitHub](https://github.com/rohitg00/awesome-devops-mcp-servers) · [官网](https://createmvps.app/mcp-rules) · 个人维护
+⭐ 1,029 · MIT · 推送 2026-05-12 · [GitHub](https://github.com/rohitg00/awesome-devops-mcp-servers) · [官网](https://createmvps.app/mcp-rules) · 个人维护
 
 **面向 DevOps 工具的 MCP 服务器策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rohitg00/awesome-devops-mcp-servers 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-05"]
+    title "rohitg00/awesome-devops-mcp-servers 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-29", "2026-12-02", "2026-12-06"]
     y-axis "stars" 1026 --> 1034
-    line [1028, 1027, 1030, 1032, 1033, 1031, 1032, 1031, 1031]
+    line [1027, 1030, 1032, 1033, 1031, 1032, 1031, 1029]
 ```
 
-2026-11-02 1,028 → 2026-12-05 1,031（+3）
+2026-11-06 1,027 → 2026-12-06 1,029（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Scottcjn/pse-vcipher-collapse
 
-⭐ 36 · C · AGPL-3.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/pse-vcipher-collapse) · [官网](https://elyanlabs.ai) · 个人维护
+⭐ 37 · C · AGPL-3.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/pse-vcipher-collapse) · [官网](https://elyanlabs.ai) · 个人维护
 
 **POWER8 硬件 AES 注意力预筛选原型：加速 llama.cpp CPU 推理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Scottcjn/pse-vcipher-collapse 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-05"]
+    title "Scottcjn/pse-vcipher-collapse 星数(近 6 点)"
+    x-axis ["2026-11-01", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06"]
     y-axis "stars" 35 --> 41
-    line [40, 39, 38, 37, 36]
+    line [40, 39, 38, 37, 36, 37]
 ```
 
-2026-10-31 40 → 2026-12-05 36（-4）
+2026-11-01 40 → 2026-12-06 37（-3）
 
 
 ---

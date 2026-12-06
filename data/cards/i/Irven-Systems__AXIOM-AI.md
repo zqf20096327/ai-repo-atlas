@@ -46,13 +46,13 @@ AXIOM 是一个本地优先的 CLI/浏览器工具，用于在训练前检查模
 
 ```mermaid
 xychart-beta
-    title "Irven-Systems/AXIOM-AI 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "Irven-Systems/AXIOM-AI 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 24 --> 27
-    line [26, 25]
+    line [26, 25, 25]
 ```
 
-2026-12-04 26 → 2026-12-05 25（-1）
+2026-12-04 26 → 2026-12-06 25（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mezentsevs/typing-trainer
 
-⭐ 31 · PHP · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mezentsevs/typing-trainer) · 个人维护
+⭐ 31 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mezentsevs/typing-trainer) · 个人维护
 
 **自托管的盲打练习 Web 应用，AI 生成测试文本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mezentsevs/typing-trainer 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "mezentsevs/typing-trainer 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 27 --> 32
-    line [31, 28, 31, 31]
+    line [28, 31, 31]
 ```
 
-2026-11-02 31 → 2026-12-05 31（+0）
+2026-11-06 28 → 2026-12-06 31（+3）
 
 
 ---

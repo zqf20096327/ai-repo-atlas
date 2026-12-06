@@ -1,6 +1,6 @@
 # lechmazur/step_game
 
-⭐ 93 · 推送 2025-12-09 · [GitHub](https://github.com/lechmazur/step_game) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多智能体赛跑基准：评测 LLM 博弈中的协作与欺骗**
 

@@ -45,12 +45,12 @@ Project RISE 的代码与数据集发布仓库：基于 I3D（Two-Stream Inflate
 ```mermaid
 xychart-beta
     title "CMU-CREATE-Lab/deep-smoke-machine 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-21", "2026-12-06"]
     y-axis "stars" 124 --> 127
     line [125, 126, 126]
 ```
 
-2026-11-02 125 → 2026-12-05 126（+1）
+2026-11-06 125 → 2026-12-06 126（+1）
 
 
 ---

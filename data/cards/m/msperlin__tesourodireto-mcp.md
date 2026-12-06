@@ -1,6 +1,6 @@
 # msperlin/tesourodireto-mcp
 
-⭐ 7 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/msperlin/tesourodireto-mcp) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/msperlin/tesourodireto-mcp) · 个人维护
 
 **为 LLM agent 提供巴西国债与 ANBIMA 收益率曲线数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "msperlin/tesourodireto-mcp 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 6, 7, 8]
 ```
 
-2026-11-13 3 → 2026-12-05 7（+4）
+2026-11-13 3 → 2026-12-06 8（+5）
 
 
 ---

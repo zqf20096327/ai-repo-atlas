@@ -1,6 +1,6 @@
 # ZJU-OmniAI/Scene-Designer
 
-⭐ 27 · Python · 推送 2026-10-19 · [GitHub](https://github.com/ZJU-OmniAI/Scene-Designer) · [官网](https://zju-omniai.github.io/Scene-Designer/) · 组织维护 · 中文 README
+⭐ 27 · Python · 推送 2026-12-05 · [GitHub](https://github.com/ZJU-OmniAI/Scene-Designer) · [官网](https://zju-omniai.github.io/Scene-Designer/) · 组织维护 · 中文 README
 
 **学习设计智能的 Agent 式 3D 场景生成框架与模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZJU-OmniAI/Scene-Designer 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-02 27 → 2026-12-05 27（+0）
+2026-11-06 27 → 2026-12-06 27（+0）
 
 
 ---

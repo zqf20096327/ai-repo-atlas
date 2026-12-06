@@ -1,6 +1,6 @@
 # prime-radiant-inc/books-for-bots
 
-⭐ 149 · Rust · MIT · 推送 2026-08-06 · [GitHub](https://github.com/prime-radiant-inc/books-for-bots) · 组织维护
+⭐ 150 · Rust · MIT · 推送 2026-08-06 · [GitHub](https://github.com/prime-radiant-inc/books-for-bots) · 组织维护
 
 **把 EPUB 转成带章节偏移的 Markdown，供 LLM agent 定位阅读**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI 工具，将 EPUB 电子书转换为单一 Markdown 文件：
 ```mermaid
 xychart-beta
     title "prime-radiant-inc/books-for-bots 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 145 --> 150
-    line [146, 147, 148, 149, 149]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 145 --> 151
+    line [146, 147, 148, 149, 150]
 ```
 
-2026-11-02 146 → 2026-12-05 149（+3）
+2026-11-06 146 → 2026-12-06 150（+4）
 
 
 ---

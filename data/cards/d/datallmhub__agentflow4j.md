@@ -1,6 +1,6 @@
 # datallmhub/agentflow4j
 
-⭐ 51 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/datallmhub/agentflow4j) · [官网](https://datallmhub.github.io/agentflow4j/) · 组织维护
+⭐ 145 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/datallmhub/agentflow4j) · [官网](https://datallmhub.github.io/agentflow4j/) · 组织维护
 
 **JVM 上的受治理多智能体框架与运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "datallmhub/agentflow4j 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 41 --> 154
+    line [50, 51, 145]
 ```
 
-2026-11-22 50 → 2026-12-05 51（+1）
+2026-11-22 50 → 2026-12-06 145（+95）
 
 
 ---

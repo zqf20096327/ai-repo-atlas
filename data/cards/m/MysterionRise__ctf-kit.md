@@ -1,6 +1,6 @@
 # MysterionRise/ctf-kit
 
-⭐ 12 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MysterionRise/ctf-kit) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MysterionRise/ctf-kit) · 个人维护
 
 **给 CTF 选手的 AI 辅助解题工具包：插件+CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MysterionRise/ctf-kit 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-02 11 → 2026-12-05 12（+1）
+2026-11-06 11 → 2026-12-06 13（+2）
 
 
 ---

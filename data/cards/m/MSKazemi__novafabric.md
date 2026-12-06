@@ -1,6 +1,6 @@
 # MSKazemi/novafabric
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/MSKazemi/novafabric) · [官网](https://novafabric.ai) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/MSKazemi/novafabric) · [官网](https://novafabric.ai) · 组织维护
 
 **给 AI agent 运行做录制回放与证据存证的 CLI 基础设施**
 
@@ -41,6 +41,18 @@ NovaFabric 是自托管的开源工具，把每次 agent 执行录制为一个�
 > L16: **NovaFabric is open-source, self-hosted replay and evidence infrastructure for AI agents
 > L181: NovaFabric is framework-neutral: it records what LangGraph, AutoGen, CrewAI, DSPy or the
 > L40: |**Zero-code capture**|`nova capture <command>` records OpenAI, Anthropic, MCP and HTTP-client calls; transparent p
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MSKazemi/novafabric 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
 
 
 ---

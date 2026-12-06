@@ -41,6 +41,18 @@ IIT Madras 海洋工程系 MAV 实验室发布的科研代码：以 KRISO 集装
 > L100: ```environment.py``` has the python environment description for the path following of KCS. Edit this file to modif
 > L123: This project is currently maintained by Marine Autonomous Vessels (MAV) Laboratory within the department of Ocean 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shaadalam9/rl_ship_controller 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-05 15 → 2026-12-06 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `16e6a8b8a605` · [字段定义](../../DATASET.md)*

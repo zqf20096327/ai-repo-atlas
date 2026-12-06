@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "steverhysjenks/HA-multilayered-LLM-Voice-Assistant-intent-local-cloud- 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "steverhysjenks/HA-multilayered-LLM-Voice-Assistant-intent-local-cloud- 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 18 --> 21
-    line [20, 19, 20, 20]
+    line [19, 20, 20]
 ```
 
-2026-11-02 20 → 2026-12-05 20（+0）
+2026-11-06 19 → 2026-12-06 20（+1）
 
 
 ---

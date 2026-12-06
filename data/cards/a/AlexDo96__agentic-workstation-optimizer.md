@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AlexDo96/agentic-workstation-optimizer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-10", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-10 5 → 2026-12-05 5（+0）
+2026-11-10 5 → 2026-12-06 5（+0）
 
 
 ---

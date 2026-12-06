@@ -40,6 +40,18 @@
 > L18: Naive RAG chunks text and hopes similarity search finds the right piece. Ragpack AF builds an **evidence graph firs
 > L81: Every answer carries the chunk and artifact ids it used, a confidence, and what it could **not** find. No silent ga
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Agent-Field/ragpack-af 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7de5eb457526` · [字段定义](../../DATASET.md)*

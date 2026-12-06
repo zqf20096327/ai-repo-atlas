@@ -1,6 +1,6 @@
 # RayTrace-Inc/RayTrace
 
-⭐ 149 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护
+⭐ 149 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护
 
 **为编码 agent 提供本地沙箱隔离与行为取证的面板工具**
 
@@ -46,13 +46,13 @@ RayTrace 将 Claude Code 或 Codex 运行在由 Docker 容器（gVisor）、Lima
 
 ```mermaid
 xychart-beta
-    title "RayTrace-Inc/RayTrace 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "RayTrace-Inc/RayTrace 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 144 --> 150
-    line [145, 149]
+    line [145, 149, 149]
 ```
 
-2026-12-04 145 → 2026-12-05 149（+4）
+2026-12-04 145 → 2026-12-06 149（+4）
 
 
 ---

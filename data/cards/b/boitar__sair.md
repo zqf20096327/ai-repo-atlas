@@ -1,6 +1,6 @@
 # boitar/sair
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/boitar/sair) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/boitar/sair) · 个人维护 · 中文 README
 
 **让国行 Apple 智能改用自定义大模型的请求重写插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "boitar/sair 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-10", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-10 5 → 2026-12-05 5（+0）
+2026-11-10 5 → 2026-12-06 5（+0）
 
 
 ---

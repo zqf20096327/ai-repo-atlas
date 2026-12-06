@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lightunicon/optibuild-showcase 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-12-06"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-11-26 8 → 2026-12-05 8（+0）
+2026-11-26 8 → 2026-12-06 8（+0）
 
 
 ---

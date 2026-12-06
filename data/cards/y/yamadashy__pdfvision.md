@@ -1,6 +1,6 @@
 # yamadashy/pdfvision
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/yamadashy/pdfvision) · [官网](https://pdfvision.dev) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yamadashy/pdfvision) · [官网](https://pdfvision.dev) · 个人维护
 
 **面向 AI agent 的 PDF 提取工具：CLI/MCP/TS 库，暴露提取失败**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yamadashy/pdfvision 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-16", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-12-06"]
     y-axis "stars" 23 --> 28
     line [24, 25, 26, 27, 27]
 ```
 
-2026-11-02 24 → 2026-12-05 27（+3）
+2026-11-06 24 → 2026-12-06 27（+3）
 
 
 ---

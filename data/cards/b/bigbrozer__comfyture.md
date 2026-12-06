@@ -1,6 +1,6 @@
 # bigbrozer/comfyture
 
-⭐ 16 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/bigbrozer/comfyture) · [官网](https://hub.docker.com/r/bigbrozer/comfyture) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bigbrozer/comfyture) · [官网](https://hub.docker.com/r/bigbrozer/comfyture) · 个人维护
 
 **自托管 ComfyUI 的 Docker 镜像与 compose 栈**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bigbrozer/comfyture 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 15 --> 19
     line [18, 17, 16, 16]
 ```
 
-2026-11-02 18 → 2026-12-05 16（-2）
+2026-11-06 18 → 2026-12-06 16（-2）
 
 
 ---

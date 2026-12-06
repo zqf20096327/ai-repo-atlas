@@ -1,10 +1,10 @@
 # BlockRunAI/Franklin
 
-⭐ 570 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
+⭐ 572 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
 
-**带 USDC 钱包的自主经济 Agent，按成果付费执行交易与研究**
+**自带 USDC 钱包的终端 AI 代理：按结果付费执行交易与研究**
 
-Franklin Agent 是 BlockRun 团队以 TypeScript 发布的 npm 包（Apache-2.0），定位为持有 USDC 钱包的自主经济 Agent：购买实时行情数据、生成需人工批准的交易计划、跨会话执行带预算的长期目标，并按任务从 93 个模型中选型。付款走 x402 微支付协议（Solana/Base/Arc 链上结算）或预充值 API key 两种途径；默认可用无需钱包和 key 的免费模型。交易由 trade plan 硬性门控，批准的预算 15 分钟过期。
+Franklin 是一个持 USDC 钱包的自主经济代理终端：用户给出目标与预算，代理自行调用付费 API 购买行情数据、生成交易计划、执行研究任务，交易须用户批准后才执行。付费走 x402 链上微支付（Solana/Base/Arc）或 BlockRun 预付 API key 两条路线，默认可用免费模型无需钱包。经 npm 分发，支持 Telegram/Slack 远程控制与浏览器多代理面板，交易日志与记忆绑定钱包。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Franklin Agent 是 BlockRun 团队以 TypeScript 发布的 npm 包（Apache-2.0�
 
 ## 能力要点
 
-- USDC 钱包或预充值两种付款途径，经 x402 协议按动作结算
-- 交易计划需人工批准，含场所/规模/止损条件等结构化字段
-- 自主目标带对抗性审核（adversarial reviewers）与支出上限
-- 钱包键控的交易日志与记忆跨会话可召回
+- x402 链上微支付或预付 API key 两种付费路线
+- 真实资金交易须通过用户批准的交易计划，预算按笔扣减、15 分钟过期
+- 自主目标带对抗性审查者验证与 --max-spend 上限
+- 支持 93 个模型按任务选择，含图像/视频/音乐生成工具
 
 ## 适用场景
 
-- 让 Agent 用真实预算执行交易信号与行情研究
-- 按成果付费调用多家模型与图像/视频/音乐生成
-- 通过 Telegram 或 Slack 远程驱动常驻 Agent
+- 设定预算让代理自动完成加密市场研究与交易信号分析
+- 通过 Telegram/Slack 在手机上远程指挥代理执行任务
+- 用浏览器面板同时管理多个代理并批准其交易计划
 
 ## 场景标签
 
-`金融量化` `AI 助手` `多智能体` · 领域:Agent 开发
+`金融量化` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L32: Franklin Agent is an **autonomous economic agent** — an AI that holds a USDC wallet and spends it to get real work 
-> L36: Built by the BlockRun team. Apache-2.0. TypeScript. Ships as one npm package.
-> L50: npm install -g @blockrun/franklin
+> L206: Real-money trades (Jupiter, 0x, Polymarket) are hard-gated behind a **trade plan**: the agent proposes a structure
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "BlockRunAI/Franklin 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 562 --> 571
-    line [563, 564, 565, 566, 567, 568, 569, 570, 569, 570]
+    title "BlockRunAI/Franklin 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 562 --> 573
+    line [563, 564, 565, 566, 567, 568, 569, 570, 569, 570, 572]
 ```
 
-2026-11-02 563 → 2026-12-05 570（+7）
+2026-11-06 563 → 2026-12-06 572（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `735763d559fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8e25d0ed8d45` · [字段定义](../../DATASET.md)*

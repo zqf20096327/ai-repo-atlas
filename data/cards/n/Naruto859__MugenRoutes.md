@@ -1,6 +1,6 @@
 # Naruto859/MugenRoutes
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Naruto859/MugenRoutes) · 个人维护
+⭐ 3 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Naruto859/MugenRoutes) · 个人维护
 
 **自托管 LLM API 网关：管理上游、密钥轮换与代理路由**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Naruto859/MugenRoutes 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-28", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-05 3（+0）
+2026-11-28 3 → 2026-12-06 3（+0）
 
 
 ---

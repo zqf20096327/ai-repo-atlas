@@ -1,6 +1,6 @@
 # alexeykrol/AI_report
 
-⭐ 17 · HTML · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/alexeykrol/AI_report) · 个人维护
+⭐ 19 · HTML · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/alexeykrol/AI_report) · 个人维护
 
 **面向普通读者与记者的 AI 趋势事实核查报告（季更）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexeykrol/AI_report 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 10 --> 18
-    line [11, 17]
+    title "alexeykrol/AI_report 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 20
+    line [11, 17, 19]
 ```
 
-2026-12-04 11 → 2026-12-05 17（+6）
+2026-12-04 11 → 2026-12-06 19（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZhiningLiu1998/awesome-machine-learning-resources
 
-⭐ 853 · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
+⭐ 853 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
 
 **机器学习各主题的 awesome 资源清单汇总（380+ 条）**
 
@@ -39,6 +39,18 @@
 
 > L27: **A curated list of curated lists of awesome resources across various machine learning and deep learning topics.**
 > L29: **With 380+ items (Dec 2021), this repository aims to:**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZhiningLiu1998/awesome-machine-learning-resources 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 852 --> 854
+    line [853, 853]
+```
+
+2026-12-05 853 → 2026-12-06 853（+0）
 
 
 ---

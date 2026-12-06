@@ -1,6 +1,6 @@
 # SingleZombie/AFLDM
 
-⭐ 107 · Python · NOASSERTION · 推送 2025-12-09 · [GitHub](https://github.com/SingleZombie/AFLDM) · [官网](https://zhouyifan.net/AF-LDM-Page/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **CVPR 2025 论文官方实现：改善 LDM 分数平移等变性的免混叠框架**
 
@@ -11,7 +11,7 @@ Alias-free Latent Diffusion Models 的官方 PyTorch 实现：针对 LDM 的 VAE
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

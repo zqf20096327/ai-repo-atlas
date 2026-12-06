@@ -45,13 +45,13 @@ CoreGold 的使用指南类文档：背景为 OpenAI 与 AWS 扩大合作，内�
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "blessingyakubu400-art/coregold-usdt-vcc-openai-aws-reinvent-partnership-cloud-compute-billing-guide 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 18 --> 29
-    line [19, 28]
+    line [19, 28, 28]
 ```
 
-2026-12-04 19 → 2026-12-05 28（+9）
+2026-12-04 19 → 2026-12-06 28（+9）
 
 
 ---

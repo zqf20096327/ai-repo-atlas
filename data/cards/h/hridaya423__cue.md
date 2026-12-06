@@ -1,6 +1,6 @@
 # hridaya423/cue
 
-⭐ 3 · Swift · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hridaya423/cue) · [官网](https://cue.hridya.tech) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 剪贴板工具：按焦点字段智能粘贴匹配的剪贴片段**
 
@@ -11,7 +11,7 @@ Cue 是一款 macOS 菜单栏剪贴板管理器：保留剪贴板历史（JSON �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

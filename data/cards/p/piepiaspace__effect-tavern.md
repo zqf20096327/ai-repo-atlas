@@ -1,6 +1,6 @@
 # piepiaspace/effect-tavern
 
-⭐ 4 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/piepiaspace/effect-tavern) · [官网](https://tavern.piepia.space) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/piepiaspace/effect-tavern) · [官网](https://tavern.piepia.space) · 个人维护 · 中文 README
 
 **面向 AI 角色扮演与交互叙事的桌面/Android 应用与全栈宿主**
 
@@ -46,12 +46,12 @@ Effect Tavern 是面向 AI 角色扮演与交互式小说的应用与全栈运�
 ```mermaid
 xychart-beta
     title "piepiaspace/effect-tavern 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-04 4 → 2026-12-05 4（+0）
+2026-12-04 4 → 2026-12-06 4（+0）
 
 
 ---

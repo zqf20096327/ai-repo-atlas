@@ -1,6 +1,6 @@
 # GuyMannDude/mnemo-cortex
 
-⭐ 162 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
+⭐ 162 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
 
 **为 AI agent 提供本地持久记忆与跨 agent 共享的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GuyMannDude/mnemo-cortex 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-21", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-21", "2026-11-30", "2026-12-06"]
     y-axis "stars" 158 --> 163
     line [159, 160, 161, 162, 162]
 ```
 
-2026-11-02 159 → 2026-12-05 162（+3）
+2026-11-06 159 → 2026-12-06 162（+3）
 
 
 ---

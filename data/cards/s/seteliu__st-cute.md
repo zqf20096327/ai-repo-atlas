@@ -1,6 +1,6 @@
 # seteliu/st-cute
 
-⭐ 121 · Java · MIT · 推送 2026-11-21 · [GitHub](https://github.com/seteliu/st-cute) · 个人维护 · 中文 README
+⭐ 116 · Java · MIT · 推送 2026-11-21 · [GitHub](https://github.com/seteliu/st-cute) · 个人维护 · 中文 README
 
 **桌面与网页端的 AI Coding Agent，支持移动端访问**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seteliu/st-cute 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-19", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 120 --> 124
-    line [122, 123, 121, 121]
+    x-axis ["2026-11-06", "2026-11-19", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 115 --> 124
+    line [122, 123, 121, 116]
 ```
 
-2026-11-02 122 → 2026-12-05 121（-1）
+2026-11-06 122 → 2026-12-06 116（-6）
 
 
 ---

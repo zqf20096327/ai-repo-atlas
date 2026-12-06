@@ -1,6 +1,6 @@
 # parkervg/blendsql
 
-⭐ 169 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/parkervg/blendsql) · [官网](https://parkervg.github.io/blendsql/) · 个人维护
+⭐ 170 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/parkervg/blendsql) · [官网](https://parkervg.github.io/blendsql/) · 个人维护
 
 **SQL 超集查询语言：在结构化与非结构化数据上混合 SQL 与本地 LLM**
 
@@ -46,12 +46,12 @@ BlendSQL 是 SQL 的超集，允许在查询中嵌入 LLM 函数（LLMQA/LLMMap/
 ```mermaid
 xychart-beta
     title "parkervg/blendsql 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 168 --> 170
-    line [169, 169]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 168 --> 171
+    line [169, 170]
 ```
 
-2026-11-02 169 → 2026-12-05 169（+0）
+2026-11-06 169 → 2026-12-06 170（+1）
 
 
 ---

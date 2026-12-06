@@ -1,6 +1,6 @@
 # MrKyaw/MrKyaw
 
-⭐ 5 · 推送 2026-11-30 · [GitHub](https://github.com/MrKyaw/MrKyaw) · [官网](https://mrkyaw.github.io/kyawkyawoo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 架构师 Kyaw Kyaw Oo 的个人简历主页**
 

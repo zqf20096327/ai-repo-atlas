@@ -46,12 +46,12 @@ Geoalert 官方的 QGIS 插件，作为 Mapflow AI 服务的客户端：用户�
 ```mermaid
 xychart-beta
     title "Geoalert/mapflow-qgis 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-02 35 → 2026-12-05 35（+0）
+2026-11-06 35 → 2026-12-06 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jamalkamaladdin/pixelpact
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/jamalkamaladdin/pixelpact) · [官网](https://pixelpact.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jamalkamaladdin/pixelpact) · [官网](https://pixelpact.dev) · 个人维护
 
 **给编码 agent 的 UI 实现测量工具：对照参考页输出数值偏差**
 
@@ -45,12 +45,12 @@ CLI 与 MCP 服务器组合：用 Playwright 打开参考页，提取每个可�
 ```mermaid
 xychart-beta
     title "jamalkamaladdin/pixelpact 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-20", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-20", "2026-12-06"]
     y-axis "stars" 10 --> 17
     line [16, 11, 11]
 ```
 
-2026-11-02 16 → 2026-12-05 11（-5）
+2026-11-06 16 → 2026-12-06 11（-5）
 
 
 ---

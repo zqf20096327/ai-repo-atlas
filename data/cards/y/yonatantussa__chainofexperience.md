@@ -1,6 +1,6 @@
 # yonatantussa/chainofexperience
 
-⭐ 10 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yonatantussa/chainofexperience) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yonatantussa/chainofexperience) · 个人维护
 
 **从人机交互轨迹学习预测 AI agent 何时需人工介入的研究框架**
 
@@ -40,6 +40,18 @@
 > L12: Train agents to recognize when they're about to make mistakes by learning from patterns in successful vs. failed in
 > L35: 2. **Learn patterns** - Train models to recognize pre-intervention states
 > L145: 1. **Experience Encoder** - Multimodal encoder combining:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yonatantussa/chainofexperience 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-05 10 → 2026-12-06 11（+1）
 
 
 ---

@@ -41,6 +41,18 @@ tashfeenahmed/freellmapi 的社区分支：把上游需自行部署的 LLM 网�
 > L9: The upstream project is a gateway you deploy yourself. FreeLLMAPI Hub turns it into a **product you can run in one c
 > L25: Works with OpenWebUI, Cursor, Continue, LobeChat, OpenClaw, any LangChain/LlamaIndex app, or plain `curl`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ForceCarpenterHearth/freellmapi-hub 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 212 --> 214
+    line [213, 213]
+```
+
+2026-12-05 213 → 2026-12-06 213（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `97aa9e766666` · [字段定义](../../DATASET.md)*

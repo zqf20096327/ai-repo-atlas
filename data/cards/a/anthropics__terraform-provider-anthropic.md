@@ -1,6 +1,6 @@
 # anthropics/terraform-provider-anthropic
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
+⭐ 52 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
 
 **Anthropic 官方 Terraform Provider：以代码管理 Claude 资源**
 
@@ -39,6 +39,18 @@ Anthropic 官方维护的 Terraform Provider，当前为公开 beta 版，用于
 
 > L10: The Anthropic Terraform provider manages your Anthropic organization and your Claude Managed Agents resources as co
 > L19: `terraform init` installs the provider from the Terraform Registry for any configuration that uses `source = "anthr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anthropics/terraform-provider-anthropic 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 32 --> 53
+    line [33, 52]
+```
+
+2026-12-05 33 → 2026-12-06 52（+19）
 
 
 ---

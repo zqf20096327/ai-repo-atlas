@@ -1,10 +1,10 @@
 # arcships/aimux
 
-⭐ 298 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/arcships/aimux) · 个人维护
+⭐ 298 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/arcships/aimux) · 个人维护 · 中文 README
 
-**给开发者一套 Rust 统一 API，接入 329 家 LLM 服务商**
+**给开发者提供 Rust 编写的统一 LLM 接入层，一套 API 接入 330 家服务商**
 
-Rust 实现的统一 LLM 服务接入层，把各家服务商的 HTTP API 折叠为单一 `dyn LanguageModel` 接口，覆盖文本、流式、工具调用、嵌入、图像、语音、转录、视频、重排序等多模态操作。明确不做 agent 循环、RAG 或编排。内置 JSONL 请求录制与离线回放、路由回退与 MoA 组合模型、实时转录会话；通过 C ABI 提供 Node、Python、Swift、Kotlin、Flutter、Go、Java、C 共 8 种语言绑定，另附浏览器端模型调用测试控制台。
+aimux 是用 Rust 实现的统一 LLM 服务商接入层，将各 AI 服务商的 HTTP API 收敛到单一 `dyn LanguageModel` 接口，覆盖 330 个 provider 名称（283 个 OpenAI 兼容预设 + 47 个 vendor 包），支持文本、流式、工具调用、嵌入、图像、语音、转写、视频、重排等多模态操作。它不构建 agent 循环、RAG 或编排（README 明确与 rig/langchain 的区别），只做服务接入统一。内置请求/响应 JSONL 录制与离线重放、会话分组、缓存命中检测、路由回退与 MoA 组合模型，通过一个 Rust 核心提供 Node/Python/Swift/Kotlin/Flutter/Go/Java/C 八种语言绑定及浏览器控制台。0.7 为破坏性版本，迁移需查阅升级指南。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 实现的统一 LLM 服务接入层，把各家服务商的 HTTP API 折叠
 
 ## 能力要点
 
-- 329 个 provider 名称：282 个 OpenAI 兼容预设 + 47 个 vendor 包
-- 支持实时 WebSocket 转录会话与 prompt-cache 命中追踪
-- JSONL 录制/离线回放，测试无需网络与 API key（2,800+ cassettes）
-- 单一 Rust 核心生成 8 种语言绑定
+- 330 个 provider 名称统一接入，含 283 个 OpenAI 兼容预设与 47 个 vendor 包
+- 8 种语言绑定共享同一 Rust 核心（Node/Python/Swift/Kotlin/Flutter/Go/Java/C）
+- 请求/响应 JSONL 录制与离线重放，测试无需网络与 API key（2,800+ cassettes）
+- RouterModel 回退路由与 MoaModel 并行聚合组合模型
 
 ## 适用场景
 
-- 在 Rust 或多语言项目中用同一接口调用多家 LLM 服务商
-- 本地切换/回退 Ollama、vLLM 等本地引擎与云端服务商
-- 录制请求响应用于回归测试与事后取证
-- 在 Flutter 移动端嵌入统一的 LLM 调用能力
+- 在 Rust 项目中用一套接口调用多家 LLM 服务商并按名称切换 provider
+- 对 LLM 请求/响应做录制回放用于回归测试与事故取证
+- 需要路由回退或多参考模型聚合时使用组合模型
+- 在 Node/Python/Flutter 等多语言项目中复用同一接入核心
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Rust 实现的统一 LLM 服务接入层，把各家服务商的 HTTP API 折叠
 
 > L24: aimux is a Rust implementation of a unified LLM provider access layer. It
 > L28: Unlike **rig** or **langchain**, aimux does **not** build agent loops, RAG, or
-> L36: - **329 provider names** — 282 registry-backed OpenAI-compatible presets
+> L61: - **8 language bindings** from one core: Node, Python, Swift, Kotlin, Flutter,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "arcships/aimux 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05"]
+    title "arcships/aimux 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-06"]
     y-axis "stars" 195 --> 307
-    line [205, 204, 243, 268, 295, 296, 297, 298, 298]
+    line [204, 243, 268, 295, 296, 297, 298, 298]
 ```
 
-2026-11-02 205 → 2026-12-05 298（+93）
+2026-11-06 204 → 2026-12-06 298（+94）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `a87ef1d5710d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `06edb86ba474` · [字段定义](../../DATASET.md)*

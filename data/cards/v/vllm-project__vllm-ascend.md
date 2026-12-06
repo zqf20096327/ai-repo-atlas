@@ -1,10 +1,10 @@
 # vllm-project/vllm-ascend
 
-⭐ 3,211 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
+⭐ 3,217 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/vllm-project/vllm-ascend) · [官网](https://docs.vllm.ai/projects/ascend) · 组织维护 · 中文 README
 
 **让 vLLM 在华为昇腾 NPU 上运行的社区硬件插件**
 
-由 vLLM 社区官方维护的硬件插件，遵循 vLLM Hardware pluggable RFC，提供可插拔硬件接口，将昇腾 NPU 与 vLLM 的集成解耦。通过该插件，Transformer 类、MoE、Embedding 及多模态大模型可在 Ascend NPU 上运行。README 给出硬件、OS、Python/CANN/PyTorch/TorchNPU/vLLM 版本前提，区分 main 与 releases 分支，并通过昇腾 CI 持续做质量监控，附周会与用户案例页。
+vLLM 社区官方维护的硬件插件，遵循 Hardware pluggable RFC，通过可插拔硬件接口将昇腾 NPU 与 vLLM 解耦集成。支持 Transformer、MoE、Embedding、多模态等开源模型在昇腾 NPU 上运行。前置条件包括 Atlas 系列/950 系列硬件、Linux、Python 3.12、CANN 9.2.1、PyTorch 与 TorchNPU 及与插件同版本的 vLLM。提供 main 与 releases 分支、版本策略、昇腾 CI 质量监控、社区周会与 DeepWiki 知识库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 遵循 vLLM Hardware pluggable RFC 的硬件可插拔接口
-- 支持 Transformer、MoE、Embedding、多模态 LLM 在昇腾 NPU 运行
-- main/releases 分支与 vLLM 版本对齐，昇腾 CI 持续监控质量
-- 提供 Support Matrix、QuickStart 文档与用户案例页
+- 实现 vLLM Hardware pluggable RFC 的可插拔硬件接口
+- 支持 Transformer、MoE、Embedding、多模态模型在昇腾 NPU 上运行
+- 由 vLLM 社区官方创建的仓库（vllm-project 组织）
+- 提供 Support Matrix、版本策略与 main/releases 分支维护机制
 
 ## 适用场景
 
-- 在 Atlas 800I A2/A3、950 系列昇腾硬件上部署大模型推理服务
-- 为微调/评测/强化学习场景接入昇腾算力（配合 LLaMA-Factory/verl/TRL/GPUStack）
-- 基于昇腾环境对 vllm-ascend 做二次开发
+- 在华为昇腾 NPU 上部署和提供 vLLM 推理服务
+- 在昇腾环境运行 MoE、多模态等开源大模型
+- 参与昇腾后端插件的开发与二次开发
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-ascend 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 2986 --> 3231
-    line [3039, 3006, 3060, 3071, 3073, 3077, 3080, 3082, 3083, 3086, 3095, 3109, 3119, 3127, 3129, 3132, 3137, 3151, 3155, 3160, 3163, 3167, 3177, 3188, 3199, 3211]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 2985 --> 3238
+    line [3006, 3060, 3071, 3073, 3077, 3080, 3082, 3083, 3086, 3095, 3109, 3119, 3127, 3129, 3132, 3137, 3151, 3155, 3160, 3163, 3167, 3177, 3188, 3199, 3211, 3217]
 ```
 
-2026-11-02 3,039 → 2026-12-05 3,211（+172）
+2026-11-06 3,006 → 2026-12-06 3,217（+211）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `d780c329576a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `10e02fdd3f80` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # mediacutlet/pocket-tank
 
-⭐ 315 · C · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mediacutlet/pocket-tank) · [官网](https://pocketank.com) · 个人维护
+⭐ 318 · C · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/mediacutlet/pocket-tank) · [官网](https://pocketank.com) · 个人维护
 
-**在 ESP32-S3 上离线运行 14M 模型驱动虚拟鱼缸**
+**在 ESP32-S3 上用 14M 参数 LLM 驱动虚拟鱼缸的嵌入式项目**
 
-一个完整嵌入式项目：14.3M 参数 transformer（从 26B 教师蒸馏成 7.56 MB 4-bit 文件）在 ESP32-S3 微控制器上离线推理，为虚拟鱼做出进食、躲避、探索等目标决策；反射层以 25-30 fps 渲染运动，推理在第二核运行、权重从 flash 内存映射。仓库含训练好的模型、蒸馏流水线、PC 模拟器与四种 Waveshare 板的固件，可从浏览器直接安装固件，v0.4.4 alpha。
+完整项目包含训练好的 14.3M 参数模型、蒸馏流水线、PC 模拟器与固件：鱼的状态被编码为一行文本，由从 26B 教师模型蒸馏而来的 4-bit 模型（7.56 MB）补全目标与紧急度，反射层将其转为运动。模型以 llama2.c 风格推理引擎在 ESP32-S3 第二核运行，权重从 flash 内存映射。消费者可经浏览器安装页一键刷入；开发者可用 SDL3 模拟器、QEMU 或 ESP-IDF 编译，也可用 Ollama 教师模型重跑蒸馏。当前版本 v0.4.4（alpha）。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 14.3M 参数模型蒸馏为 7.56 MB 4-bit 文件，从 flash 直接运行
--  llama2.c 风格 4-bit 推理引擎，SIMD 点积、权重内存映射
-- 支持四款 Waveshare ESP32-S3 板，浏览器即可安装固件
-- 含 PC 模拟器、蒸馏流水线与 51,613 条教师标注训练数据
+- 14.3M 参数 4-bit 模型（7.56 MB）从 flash 直接内存映射运行，无网络无云端
+- 三层架构：反射层每帧运动、LLM 顾问仅在状态变化时被询问、进度层持久化
+- 提供完整蒸馏流水线：trace 生成、tokenizer 训练、4-bit 导出、教师一致性评估
+- 浏览器安装页免工具链刷入，支持 OTA 更新与四款 Waveshare 板型
 
 ## 适用场景
 
-- 在 ESP32-S3 上离线运行小型 LLM 做决策
-- 学习模型蒸馏与嵌入式量化推理流程
-- 养育带成长、信任与里程碑系统的虚拟宠物
+- 在 AMOLED 掌上设备上养一缸由 LLM 决策的虚拟鱼
+- 在 QEMU 中体验嵌入式 LLM 推理的启动与决策过程
+- 用 Ollama 教师模型重新蒸馏并训练自己的小模型
+- 为其他 ESP32-S3/P4 屏幕板做社区移植
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L6: A 14-million-parameter transformer, distilled from a 26-billion-parameter
-> L9: explore, socialize, rest, or flee. No network. No cloud. The whole brain is a
-> L78: - **LLM advisor** (`llm/`). A llama2.c-style 4-bit inference engine, a
+> L5: A 14-million-parameter transformer, distilled from a 26-billion-parameter
+> L22: The fish aren't scripted. Each one periodically describes its situation to
+> L85: - **LLM advisor** (`llm/`). A llama2.c-style 4-bit inference engine, a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mediacutlet/pocket-tank 星数(近 21 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 247 --> 321
-    line [261, 253, 271, 272, 274, 275, 278, 282, 284, 285, 286, 288, 289, 290, 292, 293, 294, 300, 306, 312, 315]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 247 --> 324
+    line [253, 271, 272, 274, 275, 278, 282, 284, 285, 286, 288, 289, 290, 292, 293, 294, 300, 306, 312, 315, 318]
 ```
 
-2026-11-02 261 → 2026-12-05 315（+54）
+2026-11-06 253 → 2026-12-06 318（+65）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `090a8bc0fcd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b647d7303070` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L8: 从生物信息分析、分子建模到工业仿真与文献检索，科研团队与初创孵化器每天都需要调用大量海外专业 SaaS、云端算力以及行业模型接口。这类专业软件往往客单价较高、且清一色采用北美收单体系，如果缺乏一张靠谱的美区信用卡，采购流程极易卡在支
 > L13:  **CoreGold** 提供的均为 **美国发行的卡 BIN**，并覆盖 **AI 工具** 与 **海外电商、广告投放及云服务** 分类，轻松适配海外科研软件、云集群与开发者平台的支付标准。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lshwylyyd2006-coder/coregold-usdt-vcc-novo-nordisk-250m-autonomous-ai-lab-scientific-saas-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `615fffa64bdb` · [字段定义](../../DATASET.md)*

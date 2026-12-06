@@ -1,6 +1,6 @@
 # NativeMindBrowser/NativeMindExtension
 
-⭐ 1,135 · TypeScript · AGPL-3.0 · 推送 2026-03-23 · [GitHub](https://github.com/NativeMindBrowser/NativeMindExtension) · [官网](https://nativemind.app) · 组织维护
+⭐ 1,136 · TypeScript · AGPL-3.0 · 推送 2026-03-23 · [GitHub](https://github.com/NativeMindBrowser/NativeMindExtension) · [官网](https://nativemind.app) · 组织维护
 
 **在浏览器本地运行 LLM 的隐私优先 AI 助手扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NativeMindBrowser/NativeMindExtension 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-12-05"]
+    title "NativeMindBrowser/NativeMindExtension 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-12-06"]
     y-axis "stars" 1133 --> 1138
-    line [1136, 1134, 1136, 1137, 1135, 1135]
+    line [1134, 1136, 1137, 1135, 1136]
 ```
 
-2026-11-02 1,136 → 2026-12-05 1,135（-1）
+2026-11-06 1,134 → 2026-12-06 1,136（+2）
 
 
 ---

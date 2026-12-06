@@ -45,13 +45,13 @@ Tauri 桌面端与 npm 安装的 aah CLI 双形态工具，面向同时使用多
 
 ```mermaid
 xychart-beta
-    title "murongg/ai-accounts-hub 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "murongg/ai-accounts-hub 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 57 --> 60
-    line [59, 58]
+    line [59, 58, 58]
 ```
 
-2026-11-02 59 → 2026-12-05 58（-1）
+2026-11-06 59 → 2026-12-06 58（-1）
 
 
 ---

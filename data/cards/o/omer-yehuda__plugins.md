@@ -1,6 +1,6 @@
 # omer-yehuda/plugins
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/omer-yehuda/plugins) · [官网](https://omer-yehuda.github.io/plugins/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/omer-yehuda/plugins) · [官网](https://omer-yehuda.github.io/plugins/) · 个人维护
 
 **为 Claude Code 提供经过测试的插件市场（多 agent 编排/视频生成）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omer-yehuda/plugins 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-05 3（+0）
+2026-12-04 3 → 2026-12-06 3（+0）
 
 
 ---

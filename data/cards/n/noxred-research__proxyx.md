@@ -1,6 +1,6 @@
 # noxred-research/proxyx
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/noxred-research/proxyx) · [官网](https://proxyx.dev) · 组织维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/noxred-research/proxyx) · [官网](https://proxyx.dev) · 组织维护
 
 **面向授权安全研究的 AI/LLM 原生代理网关与流量捕获平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noxred-research/proxyx 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-05 3（+0）
+2026-12-03 3 → 2026-12-06 4（+1）
 
 
 ---

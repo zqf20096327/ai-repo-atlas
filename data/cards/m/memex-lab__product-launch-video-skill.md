@@ -1,6 +1,6 @@
 # memex-lab/product-launch-video-skill
 
-⭐ 29 · JavaScript · MIT · 推送 2026-06-01 · [GitHub](https://github.com/memex-lab/product-launch-video-skill) · [官网](https://www.memexlab.ai/) · 组织维护
+⭐ 30 · JavaScript · MIT · 推送 2026-06-01 · [GitHub](https://github.com/memex-lab/product-launch-video-skill) · [官网](https://www.memexlab.ai/) · 组织维护
 
 **让 AI 编码 agent 用 Remotion 制作产品发布视频的技能包**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "memex-lab/product-launch-video-skill 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-23", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 21 --> 30
-    line [27, 22, 26, 25, 26, 28, 29, 29]
+    title "memex-lab/product-launch-video-skill 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-23", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 21 --> 31
+    line [22, 26, 25, 26, 28, 29, 30]
 ```
 
-2026-11-02 27 → 2026-12-05 29（+2）
+2026-11-06 22 → 2026-12-06 30（+8）
 
 
 ---

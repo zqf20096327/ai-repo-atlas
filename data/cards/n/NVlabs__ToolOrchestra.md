@@ -1,6 +1,6 @@
 # NVlabs/ToolOrchestra
 
-⭐ 774 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/NVlabs/ToolOrchestra) · [官网](https://research.nvidia.com/labs/lpr/ToolOrchestra/) · 组织维护
+⭐ 773 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/NVlabs/ToolOrchestra) · [官网](https://research.nvidia.com/labs/lpr/ToolOrchestra/) · 组织维护
 
 **训练小模型编排工具与专家模型的端到端 RL 框架**
 
@@ -45,13 +45,13 @@ NVIDIA 与港大联合发布的方法与训练框架：训练 8B 参数的 Orche
 
 ```mermaid
 xychart-beta
-    title "NVlabs/ToolOrchestra 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-05"]
+    title "NVlabs/ToolOrchestra 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-06"]
     y-axis "stars" 761 --> 776
-    line [767, 762, 770, 771, 772, 773, 774, 775, 774, 774]
+    line [762, 770, 771, 772, 773, 774, 775, 774, 773]
 ```
 
-2026-11-02 767 → 2026-12-05 774（+7）
+2026-11-06 762 → 2026-12-06 773（+11）
 
 
 ---

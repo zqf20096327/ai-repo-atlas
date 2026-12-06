@@ -1,6 +1,6 @@
 # Takeoff0518/TinyChat
 
-⭐ 4 · Kotlin · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Takeoff0518/TinyChat) · 个人维护 · 中文 README
+⭐ 5 · Kotlin · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Takeoff0518/TinyChat) · 个人维护 · 中文 README
 
 **Android 端轻量 AI 聊天客户端，接 DeepSeek 及兼容接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Takeoff0518/TinyChat 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-25 3 → 2026-12-05 4（+1）
+2026-11-25 3 → 2026-12-06 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # FalkonML/falkon
 
-⭐ 203 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/FalkonML/falkon) · [官网](https://falkonml.github.io/falkon/) · 组织维护
+⭐ 204 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FalkonML/falkon) · [官网](https://falkonml.github.io/falkon/) · 组织维护
 
 **面向大规模数据的近似核岭回归 Python 求解器**
 
@@ -45,13 +45,13 @@ Falkon 算法的 Python 实现，用于大规模近似核岭回归：基于 Nyst
 
 ```mermaid
 xychart-beta
-    title "FalkonML/falkon 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 201 --> 204
-    line [203, 202, 203, 203]
+    title "FalkonML/falkon 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 201 --> 205
+    line [202, 203, 204]
 ```
 
-2026-11-02 203 → 2026-12-05 203（+0）
+2026-11-06 202 → 2026-12-06 204（+2）
 
 
 ---

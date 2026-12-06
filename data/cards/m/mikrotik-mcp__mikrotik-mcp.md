@@ -1,6 +1,6 @@
 # mikrotik-mcp/mikrotik-mcp
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
 **把 MikroTik 路由器变成 AI 可调用的 924 个 MCP 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikrotik-mcp/mikrotik-mcp 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-05"]
+    title "mikrotik-mcp/mikrotik-mcp 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-06"]
     y-axis "stars" 22 --> 35
-    line [25, 23, 26, 27, 28, 29, 30, 34, 34]
+    line [23, 26, 27, 28, 29, 30, 34, 34]
 ```
 
-2026-11-02 25 → 2026-12-05 34（+9）
+2026-11-06 23 → 2026-12-06 34（+11）
 
 
 ---

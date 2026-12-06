@@ -1,6 +1,6 @@
 # ningkaikok/dotty-tutor
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/ningkaikok/dotty-tutor) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ningkaikok/dotty-tutor) · 个人维护 · 中文 README
 
 **面向中文教材场景的 AI 数字化出题与互动练习平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ningkaikok/dotty-tutor 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-16", "2026-11-22", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-02", "2026-11-16", "2026-11-22", "2026-12-04", "2026-12-06"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-02 10 → 2026-12-05 13（+3）
+2026-11-02 10 → 2026-12-06 13（+3）
 
 
 ---

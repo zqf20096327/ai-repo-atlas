@@ -1,6 +1,6 @@
 # ankur-anand/isledb
 
-⭐ 61 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ankur-anand/isledb) · [官网](https://isledb.com) · 个人维护
+⭐ 64 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ankur-anand/isledb) · [官网](https://isledb.com) · 个人维护
 
 **给 Go/多语言开发者提供基于对象存储的嵌入式键值数据库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ankur-anand/isledb 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 59 --> 65
+    line [60, 61, 64]
 ```
 
-2026-11-02 60 → 2026-12-05 61（+1）
+2026-11-06 60 → 2026-12-06 64（+4）
 
 
 ---

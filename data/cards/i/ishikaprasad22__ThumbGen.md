@@ -45,12 +45,12 @@ ThumbGen 是一个 Web 应用：用户输入标题后借助 Imagen 图像生成�
 ```mermaid
 xychart-beta
     title "ishikaprasad22/ThumbGen 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-02 19 → 2026-12-05 19（+0）
+2026-11-06 19 → 2026-12-06 19（+0）
 
 
 ---

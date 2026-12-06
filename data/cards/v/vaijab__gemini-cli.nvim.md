@@ -45,12 +45,12 @@ Neovim 插件，通过实现 Model Context Protocol（MCP）桥接编辑器与 G
 ```mermaid
 xychart-beta
     title "vaijab/gemini-cli.nvim 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 12（+0）
 
 
 ---

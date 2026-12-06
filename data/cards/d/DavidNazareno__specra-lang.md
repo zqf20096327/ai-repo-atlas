@@ -1,6 +1,6 @@
 # DavidNazareno/specra-lang
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/DavidNazareno/specra-lang) · [官网](https://davidnazareno.github.io/specra-lang/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/DavidNazareno/specra-lang) · [官网](https://davidnazareno.github.io/specra-lang/) · 个人维护
 
 **面向 agent 工作流的契约驱动 AI 编码与验证语言**
 
@@ -46,12 +46,12 @@ Specra 是一种 intent-first 的规范语言（.scl.md），让人与 AI agent 
 ```mermaid
 xychart-beta
     title "DavidNazareno/specra-lang 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 11（+1）
 
 
 ---

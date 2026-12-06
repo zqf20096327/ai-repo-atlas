@@ -1,6 +1,6 @@
 # fixed-42/comfyui-sameface
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/fixed-42/comfyui-sameface) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/fixed-42/comfyui-sameface) · 个人维护
 
 **测量并修复图像编辑导致的脸部形变的 ComfyUI 节点**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fixed-42/comfyui-sameface 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-12-05"]
-    y-axis "stars" 2 --> 15
-    line [3, 7, 8, 13, 14, 14]
+    title "fixed-42/comfyui-sameface 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-12-06"]
+    y-axis "stars" 6 --> 16
+    line [7, 8, 13, 14, 15]
 ```
 
-2026-10-31 3 → 2026-12-05 14（+11）
+2026-11-01 7 → 2026-12-06 15（+8）
 
 
 ---

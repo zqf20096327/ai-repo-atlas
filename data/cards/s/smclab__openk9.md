@@ -1,6 +1,6 @@
 # smclab/openk9
 
-⭐ 51 · Java · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/smclab/openk9) · [官网](https://www.openk9.io) · 组织维护
+⭐ 51 · Java · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/smclab/openk9) · [官网](https://www.openk9.io) · 组织维护
 
 **企业级认知搜索引擎：用机器学习富化非结构化数据供检索**
 
@@ -46,12 +46,12 @@ OpenK9 是一个开源的认知搜索引擎，采用可扩展架构，通过机�
 ```mermaid
 xychart-beta
     title "smclab/openk9 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-02 51 → 2026-12-05 51（+0）
+2026-11-06 51 → 2026-12-06 51（+0）
 
 
 ---

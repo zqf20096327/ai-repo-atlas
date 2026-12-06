@@ -1,6 +1,6 @@
 # pohunekd/omarchy
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pohunekd/omarchy) · [官网](https://pohunek.dev) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pohunekd/omarchy) · [官网](https://pohunek.dev) · 个人维护
 
 **Omarchy 栏组件：集中查看并接入多机编码 agent 会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pohunekd/omarchy 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    x-axis ["2026-12-02", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-05 3（+0）
+2026-12-02 3 → 2026-12-06 3（+0）
 
 
 ---

@@ -45,13 +45,13 @@ ThingsBrain 是基于 Dante Cloud 微服务基座构建的物联网平台，面�
 
 ```mermaid
 xychart-beta
-    title "dante-compass/thingsbrain 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "dante-compass/thingsbrain 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 14 --> 19
-    line [18, 15, 18, 18]
+    line [15, 18, 18]
 ```
 
-2026-11-02 18 → 2026-12-05 18（+0）
+2026-11-06 15 → 2026-12-06 18（+3）
 
 
 ---

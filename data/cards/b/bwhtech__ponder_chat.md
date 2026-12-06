@@ -1,6 +1,6 @@
 # bwhtech/ponder_chat
 
-⭐ 3 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/bwhtech/ponder_chat) · 个人维护
+⭐ 3 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/bwhtech/ponder_chat) · 个人维护
 
 **给小团体的私有 AI 聊天应用，用一把 OpenRouter Key 运行**
 
@@ -41,6 +41,18 @@
 > L3:  A private chat app for a small group of people. It runs on the models of OpenRouter, and each person gets a daily c
 > L123: Each new chat starts on Auto: for each message, OpenRouter's Auto Router picks one of Ponder's models and a reason
 > L13: Ponder is invite-only. An admin invites people by email, and each person signs in with a code or a link. Every call
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bwhtech/ponder_chat 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

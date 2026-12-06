@@ -1,6 +1,6 @@
 # dg1kjd/comfyui-v100-sxm2-minimax-h3
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-08-14 · [GitHub](https://github.com/dg1kjd/comfyui-v100-sxm2-minimax-h3) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-08-14 · [GitHub](https://github.com/dg1kjd/comfyui-v100-sxm2-minimax-h3) · 个人维护
 
 **ComfyUI 多 GPU 节点：让 MiniMax H3 视频生成在多卡 V100 上并行加速**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dg1kjd/comfyui-v100-sxm2-minimax-h3 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
-    y-axis "stars" 10 --> 14
-    line [13, 11, 12, 13, 13]
+    title "dg1kjd/comfyui-v100-sxm2-minimax-h3 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-02 13 → 2026-12-05 13（+0）
+2026-11-06 11 → 2026-12-06 14（+3）
 
 
 ---

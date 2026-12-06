@@ -45,12 +45,12 @@ Politecnico di Bari 硕士课程开发的 PyTorch 项目，在统一实验协议
 ```mermaid
 xychart-beta
     title "cosimo-curri/low-light-enhancement-cross-dataset 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-03 6 → 2026-12-05 6（+0）
+2026-12-03 6 → 2026-12-06 6（+0）
 
 
 ---

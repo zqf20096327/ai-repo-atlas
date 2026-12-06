@@ -1,6 +1,6 @@
 # Joye-Co/qqbot
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Joye-Co/qqbot) · [官网](https://jiajia.fun) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Joye-Co/qqbot) · [官网](https://jiajia.fun) · 个人维护 · 中文 README
 
 **把 QQ 群讨论沉淀为可搜索知识库与 MCP 服务**
 
@@ -40,6 +40,18 @@
 > L5: **把 QQ 群里有价值的讨论，变成可搜索的社区知识库与 AI 可调用的 MCP 服务。**
 > L14: 技术社群每天都在 QQ 群里产生大量一手踩坑经验与工程讨论，但几天后就会被刷走。**qqbot（夹夹）** 用一条闭环把它们留下来：在群里 `@` 它回答问题，自动审核脱敏后沉淀为公开知识库网页与只读 `/mcp` 接口，让群友、
 > L20: - **公开检索与 MCP 接入**：提供全站检索、网页端登录提问与 `/mcp` 服务端，可在 Claude Code、Cursor、Codex 等工具中直接检索社区问答。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Joye-Co/qqbot 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 20 --> 24
+    line [21, 23]
+```
+
+2026-12-05 21 → 2026-12-06 23（+2）
 
 
 ---

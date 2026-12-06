@@ -45,13 +45,13 @@ Rust 实现的沙箱运行时：以 TOML manifest 定义胶囊（名称、模块
 
 ```mermaid
 xychart-beta
-    title "fundamental-research-labs/cpsl 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "fundamental-research-labs/cpsl 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 13, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-02 13 → 2026-12-05 13（+0）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

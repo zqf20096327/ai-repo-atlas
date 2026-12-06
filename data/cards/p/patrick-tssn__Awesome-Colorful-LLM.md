@@ -1,6 +1,6 @@
 # patrick-tssn/Awesome-Colorful-LLM
 
-⭐ 132 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/patrick-tssn/Awesome-Colorful-LLM) · 个人维护
+⭐ 132 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/patrick-tssn/Awesome-Colorful-LLM) · 个人维护
 
 **LLM 多模态研究资源清单：覆盖视觉、音频、Agent、机器人等域**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "patrick-tssn/Awesome-Colorful-LLM 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 130 --> 133
     line [131, 132, 132]
 ```
 
-2026-11-02 131 → 2026-12-05 132（+1）
+2026-11-06 131 → 2026-12-06 132（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/AIforITOps
 
-⭐ 158 · C# · MIT · 推送 2026-08-19 · [GitHub](https://github.com/microsoft/AIforITOps) · 组织维护
+⭐ 157 · C# · MIT · 推送 2026-08-19 · [GitHub](https://github.com/microsoft/AIforITOps) · 组织维护
 
 **面向 IT/Ops 团队的 Azure AI 应用管理实战工作坊材料**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/AIforITOps 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-02", "2026-11-30", "2026-12-06"]
     y-axis "stars" 156 --> 159
-    line [157, 158, 158]
+    line [157, 158, 157]
 ```
 
-2026-11-01 157 → 2026-12-05 158（+1）
+2026-11-02 157 → 2026-12-06 157（+0）
 
 
 ---

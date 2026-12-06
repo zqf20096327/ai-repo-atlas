@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 14 --> 25
-    line [15, 24]
+    line [15, 24, 24]
 ```
 
-2026-12-04 15 → 2026-12-05 24（+9）
+2026-12-04 15 → 2026-12-06 24（+9）
 
 
 ---

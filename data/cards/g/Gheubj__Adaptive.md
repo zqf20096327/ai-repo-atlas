@@ -1,6 +1,6 @@
 # Gheubj/Adaptive
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Gheubj/Adaptive) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Gheubj/Adaptive) · 个人维护
 
 **面向消费级硬件的本地 AI 推理基准与运行时管理工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Gheubj/Adaptive 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-03 20 → 2026-12-05 20（+0）
+2026-12-03 20 → 2026-12-06 20（+0）
 
 
 ---

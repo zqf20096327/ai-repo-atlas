@@ -1,6 +1,6 @@
 # COPA-DATA/zenon-onlinehelp-mcp
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/COPA-DATA/zenon-onlinehelp-mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **向 LLM 工具开放 zenon 文档的 MCP server**
 
@@ -11,7 +11,7 @@ COPA-DATA 发布的开源 MCP server，将 onlinehelp.copadata.com 与 docs.copa
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

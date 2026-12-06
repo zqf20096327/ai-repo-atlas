@@ -1,6 +1,6 @@
 # romanklis/openclaw-contained
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/romanklis/openclaw-contained) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/romanklis/openclaw-contained) · 个人维护
 
 **在 Docker/gVisor 沙箱中运行 AI agent 的可审计编排平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "romanklis/openclaw-contained 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "romanklis/openclaw-contained 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 31 --> 34
-    line [32, 33]
+    line [32, 33, 32]
 ```
 
-2026-11-02 32 → 2026-12-05 33（+1）
+2026-11-06 32 → 2026-12-06 32（+0）
 
 
 ---

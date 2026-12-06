@@ -1,6 +1,6 @@
 # Wranked1/DDNet-AI
 
-⭐ 57 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Wranked1/DDNet-AI) · [官网](https://wranked1.github.io/DDNet-AI/) · 个人维护
+⭐ 58 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Wranked1/DDNet-AI) · [官网](https://wranked1.github.io/DDNet-AI/) · 个人维护
 
 **自主游玩 DDNet 阻挡模式的游戏机器人，附控制窗口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wranked1/DDNet-AI 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 54 --> 58
-    line [55, 56, 57, 57]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 54 --> 59
+    line [55, 56, 57, 58]
 ```
 
-2026-11-02 55 → 2026-12-05 57（+2）
+2026-11-06 55 → 2026-12-06 58（+3）
 
 
 ---

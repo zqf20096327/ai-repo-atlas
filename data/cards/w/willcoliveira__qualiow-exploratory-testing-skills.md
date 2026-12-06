@@ -1,6 +1,6 @@
 # willcoliveira/qualiow-exploratory-testing-skills
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/willcoliveira/qualiow-exploratory-testing-skills) · [官网](https://www.npmjs.com/package/qualiow-exploratory-testing) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/willcoliveira/qualiow-exploratory-testing-skills) · [官网](https://www.npmjs.com/package/qualiow-exploratory-testing) · 个人维护
 
 **给 QA 工程师的 Claude Code 探索性测试技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "willcoliveira/qualiow-exploratory-testing-skills 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-06"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-11-02 15 → 2026-12-05 18（+3）
+2026-11-06 15 → 2026-12-06 18（+3）
 
 
 ---

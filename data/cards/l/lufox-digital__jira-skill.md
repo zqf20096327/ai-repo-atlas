@@ -1,6 +1,6 @@
 # lufox-digital/jira-skill
 
-⭐ 93 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/jira-skill) · 组织维护
+⭐ 93 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/lufox-digital/jira-skill) · 组织维护
 
 **给 AI agent 用的 Jira 集成技能插件：管理 issue、工时与迭代**
 
@@ -41,6 +41,18 @@
 > L7: A Claude Code plugin providing comprehensive Jira integration through two specialized skills.
 > L20: The skills contained in this plugin follow the Agent Skills open standard originally developed by Anthropic and rel
 > L32: - **Zero MCP overhead** - Scripts invoked via Bash, no tool descriptions loaded
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/jira-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 92 --> 94
+    line [93, 93]
+```
+
+2026-12-05 93 → 2026-12-06 93（+0）
 
 
 ---

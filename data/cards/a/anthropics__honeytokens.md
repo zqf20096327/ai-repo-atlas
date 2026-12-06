@@ -1,6 +1,6 @@
 # anthropics/honeytokens
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/anthropics/honeytokens) · 组织维护
+⭐ 44 · Rust · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/anthropics/honeytokens) · 组织维护
 
 **为 Claude 推理 hooks 提供蜜罐令牌拦截的参考服务器**
 
@@ -40,6 +40,18 @@
 > L5: honeytokens is a small server for Claude's
 > L8: inference request before the model sees it. If the transcript contains any
 > L9: string from a list you provide, honeytokens answers `deny` and the request is
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anthropics/honeytokens 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 19 --> 46
+    line [21, 44]
+```
+
+2026-12-05 21 → 2026-12-06 44（+23）
 
 
 ---

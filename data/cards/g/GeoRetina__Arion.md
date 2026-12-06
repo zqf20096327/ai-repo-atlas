@@ -1,6 +1,6 @@
 # GeoRetina/Arion
 
-⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/GeoRetina/Arion) · [官网](https://www.georetina.com) · 组织维护
+⭐ 87 · TypeScript · GPL-3.0 · 推送 2026-04-05 · [GitHub](https://github.com/GeoRetina/Arion) · [官网](https://www.georetina.com) · 组织维护
 
 **面向 GIS 用户的对话式地理空间 AI 分析桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeoRetina/Arion 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 85 --> 87
-    line [86, 86]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 85 --> 88
+    line [86, 87]
 ```
 
-2026-11-02 86 → 2026-12-05 86（+0）
+2026-11-06 86 → 2026-12-06 87（+1）
 
 
 ---

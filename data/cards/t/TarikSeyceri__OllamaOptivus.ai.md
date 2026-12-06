@@ -1,6 +1,6 @@
 # TarikSeyceri/OllamaOptivus.ai
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/TarikSeyceri/OllamaOptivus.ai) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/TarikSeyceri/OllamaOptivus.ai) · 个人维护
 
 **视频分析 AI 服务：OCR/物体检测/语音转录后经 Ollama 生成摘要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TarikSeyceri/OllamaOptivus.ai 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-18", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-18", "2026-12-06"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-02 20 → 2026-12-05 21（+1）
+2026-11-06 20 → 2026-12-06 21（+1）
 
 
 ---

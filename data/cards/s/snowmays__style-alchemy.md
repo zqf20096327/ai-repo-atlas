@@ -1,6 +1,6 @@
 # snowmays/style-alchemy
 
-⭐ 50 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/snowmays/style-alchemy) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/snowmays/style-alchemy) · 个人维护 · 中文 README
 
 **把文章样本炼成风格档案并生成专属写作 skill 的 Claude Code 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "snowmays/style-alchemy 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-05"]
+    title "snowmays/style-alchemy 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-06"]
     y-axis "stars" 45 --> 51
-    line [47, 46, 47, 49, 50, 50]
+    line [46, 47, 49, 50, 49]
 ```
 
-2026-11-02 47 → 2026-12-05 50（+3）
+2026-11-06 46 → 2026-12-06 49（+3）
 
 
 ---

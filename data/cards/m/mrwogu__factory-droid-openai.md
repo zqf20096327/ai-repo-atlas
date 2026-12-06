@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrwogu/factory-droid-openai 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 11 --> 17
-    line [16, 15, 12, 12]
+    title "mrwogu/factory-droid-openai 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 11 --> 16
+    line [15, 12, 12]
 ```
 
-2026-11-02 16 → 2026-12-05 12（-4）
+2026-11-06 15 → 2026-12-06 12（-3）
 
 
 ---

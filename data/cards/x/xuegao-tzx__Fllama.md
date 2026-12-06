@@ -1,6 +1,6 @@
 # xuegao-tzx/Fllama
 
-⭐ 36 · C++ · MIT · 推送 2026-11-21 · [GitHub](https://github.com/xuegao-tzx/Fllama) · [官网](https://pub.dev/packages/fcllama) · 个人维护 · 中文 README
+⭐ 36 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/xuegao-tzx/Fllama) · [官网](https://pub.dev/packages/fcllama) · 个人维护 · 中文 README
 
 **llama.cpp 的 Flutter/鸿蒙 绑定库：移动端本地跑 LLaMA 模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xuegao-tzx/Fllama 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "xuegao-tzx/Fllama 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 36, 36]
+    line [37, 36, 36]
 ```
 
-2026-11-02 36 → 2026-12-05 36（+0）
+2026-11-06 37 → 2026-12-06 36（-1）
 
 
 ---

@@ -44,12 +44,12 @@ Windows 桌面小工具（单文件 exe，从 GitHub Releases 下载 ZIP 运行�
 ```mermaid
 xychart-beta
     title "ChaserMeadowlark/local-ai-api-endpoint-manager-windows 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-02 20 → 2026-12-05 20（+0）
+2026-11-06 20 → 2026-12-06 20（+0）
 
 
 ---

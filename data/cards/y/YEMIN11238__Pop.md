@@ -1,6 +1,6 @@
 # YEMIN11238/Pop
 
-⭐ 22 · Swift · MIT · 推送 2026-10-17 · [GitHub](https://github.com/YEMIN11238/Pop) · [官网](https://yemin11238.github.io/Pop/) · 个人维护 · 中文 README
+⭐ 23 · Swift · MIT · 推送 2026-10-17 · [GitHub](https://github.com/YEMIN11238/Pop) · [官网](https://yemin11238.github.io/Pop/) · 个人维护 · 中文 README
 
 **macOS 划词翻译、截图 OCR 与本地词典的菜单栏工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YEMIN11238/Pop 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-02 22 → 2026-12-05 22（+0）
+2026-11-06 22 → 2026-12-06 23（+1）
 
 
 ---

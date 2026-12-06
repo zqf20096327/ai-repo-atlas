@@ -1,6 +1,6 @@
 # ottr-ai/ottr
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ottr-ai/ottr) · 组织维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ottr-ai/ottr) · 组织维护
 
 **为开发者的编码 agent 提供本地看板式任务分发与合并管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ottr-ai/ottr 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-16", "2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 7
     line [3, 6, 6]
 ```
 
-2026-11-16 3 → 2026-12-05 6（+3）
+2026-11-16 3 → 2026-12-06 6（+3）
 
 
 ---

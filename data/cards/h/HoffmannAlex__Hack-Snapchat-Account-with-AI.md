@@ -1,6 +1,6 @@
 # HoffmannAlex/Hack-Snapchat-Account-with-AI
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/HoffmannAlex/Hack-Snapchat-Account-with-AI) · [官网](https://www.passwordrevelator.net/en/passdecoder) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/HoffmannAlex/Hack-Snapchat-Account-with-AI) · [官网](https://www.passwordrevelator.net/en/passdecoder) · 个人维护
 
 **面向授权测试的 Snapchat 密码强度评估工具**
 
@@ -45,12 +45,12 @@ README 自述为网络安全训练用途的密码评估工具，围绕 Snapchat 
 ```mermaid
 xychart-beta
     title "HoffmannAlex/Hack-Snapchat-Account-with-AI 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-05"]
-    y-axis "stars" 9 --> 18
-    line [10, 11, 12, 13, 14, 15, 17, 17]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-06"]
+    y-axis "stars" 9 --> 19
+    line [10, 11, 12, 13, 14, 15, 17, 18]
 ```
 
-2026-11-02 10 → 2026-12-05 17（+7）
+2026-11-06 10 → 2026-12-06 18（+8）
 
 
 ---

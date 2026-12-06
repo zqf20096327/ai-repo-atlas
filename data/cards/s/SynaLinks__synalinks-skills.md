@@ -1,6 +1,6 @@
 # SynaLinks/synalinks-skills
 
-⭐ 911 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/SynaLinks/synalinks-skills) · [官网](https://synalinks.github.io/synalinks/) · 组织维护
+⭐ 910 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/SynaLinks/synalinks-skills) · [官网](https://synalinks.github.io/synalinks/) · 组织维护
 
 **教编码 Agent 正确使用 Synalinks 框架的 SKILL.md 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SynaLinks/synalinks-skills 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-12-06"]
     y-axis "stars" 907 --> 913
-    line [908, 909, 910, 911, 912, 911, 911]
+    line [908, 909, 910, 911, 912, 911, 910]
 ```
 
-2026-11-02 908 → 2026-12-05 911（+3）
+2026-11-06 908 → 2026-12-06 910（+2）
 
 
 ---

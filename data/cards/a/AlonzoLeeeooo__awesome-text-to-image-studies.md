@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlonzoLeeeooo/awesome-text-to-image-studies 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    title "AlonzoLeeeooo/awesome-text-to-image-studies 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 761 --> 765
-    line [764, 762, 763, 764, 764]
+    line [762, 763, 764, 764]
 ```
 
-2026-11-02 764 → 2026-12-05 764（+0）
+2026-11-06 762 → 2026-12-06 764（+2）
 
 
 ---

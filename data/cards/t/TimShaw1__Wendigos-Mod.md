@@ -44,12 +44,12 @@ Lethal Company 的游戏模组：游戏内怪物 Masked 会收集玩家语音片
 ```mermaid
 xychart-beta
     title "TimShaw1/Wendigos-Mod 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-02 32 → 2026-12-05 32（+0）
+2026-11-06 32 → 2026-12-06 32（+0）
 
 
 ---

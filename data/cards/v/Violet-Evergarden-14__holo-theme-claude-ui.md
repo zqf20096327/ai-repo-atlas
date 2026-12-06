@@ -41,6 +41,18 @@
 > L40: **Holo Claude** 是一个 Windows 桌面客户端。它不实现自己的 agent，而是通过
 > L41: `@anthropic-ai/claude-agent-sdk`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Violet-Evergarden-14/holo-theme-claude-ui 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `53ce3d08dcd9` · [字段定义](../../DATASET.md)*

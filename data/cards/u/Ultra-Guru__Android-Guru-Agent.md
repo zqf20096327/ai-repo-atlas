@@ -1,6 +1,6 @@
 # Ultra-Guru/Android-Guru-Agent
 
-⭐ 22 · Kotlin · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Ultra-Guru/Android-Guru-Agent) · [官网](https://ultra-guru.github.io/Android-Guru-Agent/) · 个人维护 · 中文 README
+⭐ 22 · Kotlin · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Ultra-Guru/Android-Guru-Agent) · [官网](https://ultra-guru.github.io/Android-Guru-Agent/) · 个人维护 · 中文 README
 
 **完全运行在 Android 手机上的 AI 编码智能体应用**
 
@@ -44,13 +44,13 @@ Kotlin/Compose 编写的 Android 端 AI 编码工作台：OpenAI 兼容流式 LL
 
 ```mermaid
 xychart-beta
-    title "Ultra-Guru/Android-Guru-Agent 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05"]
+    title "Ultra-Guru/Android-Guru-Agent 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-06"]
     y-axis "stars" 10 --> 23
-    line [15, 11, 18, 17, 18, 19, 20, 21, 22, 22]
+    line [11, 18, 17, 18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-02 15 → 2026-12-05 22（+7）
+2026-11-06 11 → 2026-12-06 22（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # maxischuh/BarlowDTI
 
-⭐ 12 · Python · GPL-3.0 · 推送 2025-12-09 · [GitHub](https://github.com/maxischuh/BarlowDTI) · [官网](https://huggingface.co/spaces/mschuh/BarlowDTI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Barlow Twins 的药物-靶点相互作用预测模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

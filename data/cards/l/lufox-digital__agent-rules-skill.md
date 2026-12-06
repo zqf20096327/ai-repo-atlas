@@ -40,6 +40,18 @@
 > L3: Lufox AI skill for generating and maintaining AGENTS.md files following the agents.md specification.
 > L13: 2. **Agent Skills** - How this skill is packaged and distributed. A portable format for procedural knowledge that w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/agent-rules-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 93 --> 95
+    line [94, 94]
+```
+
+2026-12-05 94 → 2026-12-06 94（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0c7e90e03f9a` · [字段定义](../../DATASET.md)*

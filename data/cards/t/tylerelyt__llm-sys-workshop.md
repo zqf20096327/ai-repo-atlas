@@ -1,6 +1,6 @@
 # tylerelyt/llm-sys-workshop
 
-⭐ 100 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/tylerelyt/llm-sys-workshop) · 个人维护 · 中文 README
+⭐ 101 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/tylerelyt/llm-sys-workshop) · 个人维护 · 中文 README
 
 **动手学习大模型系统的中文教程与实践仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tylerelyt/llm-sys-workshop 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 96 --> 101
-    line [97, 98, 99, 100, 100]
+    x-axis ["2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 96 --> 102
+    line [97, 98, 99, 100, 101]
 ```
 
-2026-11-11 97 → 2026-12-05 100（+3）
+2026-11-11 97 → 2026-12-06 101（+4）
 
 
 ---

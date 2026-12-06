@@ -1,6 +1,6 @@
 # YanZhiwei/spawn-join
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/YanZhiwei/spawn-join) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/YanZhiwei/spawn-join) · 个人维护 · 中文 README
 
 **LLM 应用与 Agent 产品的可组合 Python 基础设施 monorepo**
 
@@ -40,6 +40,18 @@ SpawnJoin 将 LLM 应用开发的公共能力组织为九个独立交付的 Pyth
 > L5: **面向 LLM 应用与 DeepAgents 产品的可组合 Python 基础设施。**
 > L7: SpawnJoin 将公共输入读取与校验、类型化模型配置、LangChain 模型构造、模型元数据同步和
 > L32: |spawn-join-llm-provider|框架无关的 endpoint/channel 契约、协议选项、元数据与错误|`EndpointConfig`、`ProtocolKind`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YanZhiwei/spawn-join 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-05 11 → 2026-12-06 11（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # luongnv89/asm
 
-⭐ 976 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
+⭐ 977 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
-**为 AI 编码 agent 安装与管理技能的 CLI**
+**面向 AI 编码 agent 的技能安装与管理 CLI**
 
-agent-skill-manager（asm）是一个面向 AI agent 与自动化场景的脚本化 CLI，用于在 Claude Code、Codex、Cursor 等 21 个工具间安装、搜索、审计和整理技能（skills）。每个命令支持 --json 与 --yes 实现非交互使用，可选 TUI 用于本地浏览。提供安装前去重、安全扫描（shell 执行/网络访问/凭据暴露）、常驻上下文 token 成本统计与 residency 审计、语义重叠检测、技能创作与发布管线，以及无需安装直接读取技能内容的 asm get。需 Node.js 22+ 与 git 2.20+。
+agent-skill-manager（asm）是一个可脚本化 CLI，用于跨 Claude Code、Codex、Cursor 等 21 个提供方安装、搜索、审计与组织 agent 技能，目录收录 7,298 个技能。每条命令支持 --json 与 --yes 供脚本与 CI 非交互使用；安装前校验 frontmatter 并扫描安全风险；统计各技能占用的常驻上下文 token，提供 residency 审计与降级路径（library/disable/get）；另有可选 TUI。MIT 许可，无账号与遥测，需 Node.js 22+ 与 git 2.20+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ agent-skill-manager（asm）是一个面向 AI agent 与自动化场景的脚本
 
 ## 能力要点
 
-- 跨 21 个 provider 的统一技能清单与 JSON 输出（--json/--yes/--machine）
-- 安装前安全扫描：检测 shell 执行、网络访问与凭据暴露
-- 常驻上下文成本统计与 residency 审计（asm stats --tokens / audit residency）
-- asm get 不安装直接输出技能内容，支持四级解析阶梯并报告来源
+- 跨 21 个提供方的统一技能清单、安装与去重审计
+- 安装前 frontmatter 校验与安全扫描（shell 执行/网络访问/凭据暴露）
+- 常驻上下文 token 统计与 residency 审计及降级阶梯
+- asm get 零常驻成本读取 SKILL.md，输出可管道
 
 ## 适用场景
 
-- 统一查看多个 AI 编码工具中已安装、重复或过期的技能
-- 让 agent 通过 JSON 输出自主决定安装、删除或审计哪些技能
-- 控制技能对上下文窗口的 token 占用并降级低价值技能
-- 在安装前扫描第三方技能的安全风险
+- 统一查看与管理分散在多个 AI 编码工具中的技能
+- 在 CI 或 agent 脚本中以 JSON 输出自动化安装与审计
+- 控制技能对 agent 上下文窗口的 token 占用
+- 安装前扫描技能的安全风险
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@ agent-skill-manager（asm）是一个面向 AI agent 与自动化场景的脚本
 
 ```mermaid
 xychart-beta
-    title "luongnv89/asm 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-05"]
+    title "luongnv89/asm 星数(近 14 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-06"]
     y-axis "stars" 958 --> 978
-    line [962, 959, 966, 971, 972, 974, 975, 974, 973, 974, 975, 976, 977, 976, 976]
+    line [959, 966, 971, 972, 974, 975, 974, 973, 974, 975, 976, 977, 976, 977]
 ```
 
-2026-11-02 962 → 2026-12-05 976（+14）
+2026-11-06 959 → 2026-12-06 977（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ad6775774880` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `2f8d844934d0` · [字段定义](../../DATASET.md)*

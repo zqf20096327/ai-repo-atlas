@@ -1,6 +1,6 @@
 # VIAME/VIAME
 
-⭐ 346 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
+⭐ 347 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/VIAME/VIAME) · [官网](http://www.viametoolkit.org/) · 组织维护
 
 **面向科研的计算机视觉工具包：目标检测、跟踪、标注与训练**
 
@@ -44,13 +44,13 @@ VIAME 是支持自助式 AI 的计算机视觉应用与工具包，功能包括�
 
 ```mermaid
 xychart-beta
-    title "VIAME/VIAME 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 341 --> 347
-    line [344, 342, 345, 346, 345, 346, 346]
+    title "VIAME/VIAME 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 341 --> 348
+    line [342, 345, 346, 345, 346, 347]
 ```
 
-2026-11-02 344 → 2026-12-05 346（+2）
+2026-11-06 342 → 2026-12-06 347（+5）
 
 
 ---

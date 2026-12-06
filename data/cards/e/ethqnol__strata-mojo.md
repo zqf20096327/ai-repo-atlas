@@ -1,6 +1,6 @@
 # ethqnol/strata-mojo
 
-⭐ 14 · Mojo · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ethqnol/strata-mojo) · [官网](https://strata-ml.dev/) · 个人维护
+⭐ 14 · Mojo · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ethqnol/strata-mojo) · [官网](https://strata-ml.dev/) · 个人维护
 
 **纯 Mojo 编写的机器学习与线性代数库，接口仿 scikit-learn**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ethqnol/strata-mojo 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    title "ethqnol/strata-mojo 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-02 12 → 2026-12-05 14（+2）
+2026-11-06 12 → 2026-12-06 14（+2）
 
 
 ---

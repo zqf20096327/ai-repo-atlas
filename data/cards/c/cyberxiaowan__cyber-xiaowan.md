@@ -1,6 +1,6 @@
 # cyberxiaowan/cyber-xiaowan
 
-⭐ 418 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · 个人维护 · 中文 README
+⭐ 419 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · 个人维护 · 中文 README
 
 **给 Personal Agent 装的思考决策技能包，帮助理顺写作与业务判断**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cyberxiaowan/cyber-xiaowan 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 387 --> 420
-    line [389, 406, 410, 414, 418]
+    title "cyberxiaowan/cyber-xiaowan 星数(近 6 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 386 --> 422
+    line [389, 406, 410, 414, 418, 419]
 ```
 
-2026-11-30 389 → 2026-12-05 418（+29）
+2026-11-30 389 → 2026-12-06 419（+30）
 
 
 ---

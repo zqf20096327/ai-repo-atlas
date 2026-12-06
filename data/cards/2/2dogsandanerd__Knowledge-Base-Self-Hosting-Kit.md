@@ -44,13 +44,13 @@ Docker Compose 部署的自托管 RAG 系统：通过 ChromaDB 与 Docling 摄�
 
 ```mermaid
 xychart-beta
-    title "2dogsandanerd/Knowledge-Base-Self-Hosting-Kit 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-05"]
+    title "2dogsandanerd/Knowledge-Base-Self-Hosting-Kit 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-05", "2026-12-06"]
     y-axis "stars" 354 --> 357
-    line [355, 356, 355, 356, 355]
+    line [355, 356, 355, 356, 355, 355]
 ```
 
-2026-11-02 355 → 2026-12-05 355（+0）
+2026-11-06 355 → 2026-12-06 355（+0）
 
 
 ---

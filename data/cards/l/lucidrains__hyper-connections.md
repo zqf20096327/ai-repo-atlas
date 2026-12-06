@@ -1,6 +1,6 @@
 # lucidrains/hyper-connections
 
-⭐ 189 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/lucidrains/hyper-connections) · 个人维护
+⭐ 188 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/lucidrains/hyper-connections) · 个人维护
 
 **把 Hyper-Connections 论文的多残差流实现为易用 PyTorch 库**
 
@@ -45,12 +45,12 @@ lucidrains 对字节跳动 Hyper-Connections 论文的 PyTorch 实现：提供 i
 ```mermaid
 xychart-beta
     title "lucidrains/hyper-connections 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 188 --> 190
-    line [189, 189]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 187 --> 190
+    line [189, 188]
 ```
 
-2026-11-02 189 → 2026-12-05 189（+0）
+2026-11-06 189 → 2026-12-06 188（-1）
 
 
 ---

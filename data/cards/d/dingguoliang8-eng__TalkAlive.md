@@ -1,6 +1,6 @@
 # dingguoliang8-eng/TalkAlive
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/dingguoliang8-eng/TalkAlive) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/dingguoliang8-eng/TalkAlive) · 个人维护 · 中文 README
 
 **面向开发者的实时 WebRTC 数字人运行时，实现口型同步与情绪编排**
 
@@ -41,6 +41,18 @@ Apache-2.0 许可的模块化实时交互数字人引擎，解耦低延迟 WebRT
 > L16: **TalkAlive** is an **Apache-2.0** modular real-time interactive digital human engine that cleanly decouples **low-
 > L56: - 🧩 **6 Explicit-Allowlist Pluggable Slots**: Swap ASR, LLM, TTS, LipSync, Knowledge, and Tools independently with 
 > L148: |**Embodied Frontend for Custom Agents**|`mock` (dev) → `MuseTalk 1.5` (prod)|Develop on a laptop without a GPU, d
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dingguoliang8-eng/TalkAlive 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

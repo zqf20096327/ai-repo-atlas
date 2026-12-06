@@ -1,6 +1,6 @@
 # 3xDevOps/cloudfield
 
-⭐ 15 · Go · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/3xDevOps/cloudfield) · [官网](https://cloudfield.ai) · 组织维护
+⭐ 15 · Go · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/3xDevOps/cloudfield) · [官网](https://cloudfield.ai) · 组织维护
 
 **给团队的自托管云端编码 agent 运行时与协作控制台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "3xDevOps/cloudfield 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05"]
+    title "3xDevOps/cloudfield 星数(近 6 点)"
+    x-axis ["2026-11-16", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15]
+    line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-16 11 → 2026-12-05 15（+4）
+2026-11-16 11 → 2026-12-06 15（+4）
 
 
 ---

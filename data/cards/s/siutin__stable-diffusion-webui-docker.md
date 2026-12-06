@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "siutin/stable-diffusion-webui-docker 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    title "siutin/stable-diffusion-webui-docker 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
     y-axis "stars" 120 --> 124
-    line [123, 122, 121]
+    line [123, 122, 121, 121]
 ```
 
-2026-11-02 123 → 2026-12-05 121（-2）
+2026-11-06 123 → 2026-12-06 121（-2）
 
 
 ---

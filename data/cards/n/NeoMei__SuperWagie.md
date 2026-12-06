@@ -1,6 +1,6 @@
 # NeoMei/SuperWagie
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NeoMei/SuperWagie) · [官网](https://www.superwagie.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向办公与编程的本地 AI 工作台，支持文档与 PPT 生成**
 
@@ -11,7 +11,7 @@ SuperWagie 是面向 macOS 和 Windows 的本地 AI 工作台，基于 OpenChamb
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

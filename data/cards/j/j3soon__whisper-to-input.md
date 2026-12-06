@@ -1,6 +1,6 @@
 # j3soon/whisper-to-input
 
-⭐ 144 · Kotlin · GPL-3.0 · 推送 2025-12-21 · [GitHub](https://github.com/j3soon/whisper-to-input) · 个人维护 · 中文 README
+⭐ 145 · Kotlin · GPL-3.0 · 推送 2025-12-21 · [GitHub](https://github.com/j3soon/whisper-to-input) · 个人维护 · 中文 README
 
 **调用 Whisper 语音转文字的 Android 输入法键盘**
 
@@ -43,13 +43,13 @@ Android 输入法应用（IME），通过麦克风录音并将语音识别结果
 
 ```mermaid
 xychart-beta
-    title "j3soon/whisper-to-input 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 140 --> 145
-    line [143, 141, 143, 144, 144]
+    title "j3soon/whisper-to-input 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 140 --> 146
+    line [141, 143, 144, 145]
 ```
 
-2026-11-02 143 → 2026-12-05 144（+1）
+2026-11-06 141 → 2026-12-06 145（+4）
 
 
 ---

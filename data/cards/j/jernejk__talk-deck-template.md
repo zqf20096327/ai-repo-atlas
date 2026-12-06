@@ -1,6 +1,6 @@
 # jernejk/talk-deck-template
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jernejk/talk-deck-template) · [官网](https://talk-deck-template.surge.sh) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jernejk/talk-deck-template) · [官网](https://talk-deck-template.surge.sh) · 个人维护
 
 **给演讲者的 AI-first HTML 幻灯片模板，由编码代理生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jernejk/talk-deck-template 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-05"]
+    x-axis ["2026-11-16", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-16 5 → 2026-12-05 5（+0）
+2026-11-16 5 → 2026-12-06 5（+0）
 
 
 ---

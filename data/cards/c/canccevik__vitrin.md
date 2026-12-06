@@ -1,6 +1,6 @@
 # canccevik/vitrin
 
-⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-06-13 · [GitHub](https://github.com/canccevik/vitrin) · 个人维护
+⭐ 49 · TypeScript · AGPL-3.0 · 推送 2026-06-13 · [GitHub](https://github.com/canccevik/vitrin) · 个人维护
 
 **社交内容平台微服务后端：含推荐与 ML 排序管线**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "canccevik/vitrin 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-05"]
+    title "canccevik/vitrin 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-06"]
     y-axis "stars" 47 --> 51
-    line [49, 48, 49, 50, 50]
+    line [48, 49, 50, 49]
 ```
 
-2026-11-02 49 → 2026-12-05 50（+1）
+2026-11-06 48 → 2026-12-06 49（+1）
 
 
 ---

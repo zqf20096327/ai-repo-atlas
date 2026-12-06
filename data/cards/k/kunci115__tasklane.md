@@ -1,6 +1,6 @@
 # kunci115/tasklane
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kunci115/tasklane) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kunci115/tasklane) · 个人维护
 
 **自托管的 GitHub issue→经审查 PR 的 AI agent 编排管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kunci115/tasklane 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-05 3（+0）
+2026-11-29 3 → 2026-12-06 3（+0）
 
 
 ---

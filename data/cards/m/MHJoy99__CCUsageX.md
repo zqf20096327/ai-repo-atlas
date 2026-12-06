@@ -1,6 +1,6 @@
 # MHJoy99/CCUsageX
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/MHJoy99/CCUsageX) · [官网](https://mhjoy99.github.io/CCUsageX/) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/MHJoy99/CCUsageX) · [官网](https://mhjoy99.github.io/CCUsageX/) · 个人维护
 
 **本地仪表盘：从 Claude Code 日志统计每次提示的 token 与费用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MHJoy99/CCUsageX 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 8, 9, 10, 10]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 8, 9, 10, 11]
 ```
 
-2026-11-08 6 → 2026-12-05 10（+4）
+2026-11-08 6 → 2026-12-06 11（+5）
 
 
 ---

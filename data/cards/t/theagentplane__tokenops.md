@@ -44,13 +44,13 @@ TokenOps 是 Python 包（PyPI 名 agent-tokenops），为整个 agent 工作流
 
 ```mermaid
 xychart-beta
-    title "theagentplane/tokenops 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
+    title "theagentplane/tokenops 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-06"]
     y-axis "stars" 82 --> 86
-    line [85, 83, 84, 85, 85]
+    line [83, 84, 85, 85]
 ```
 
-2026-11-02 85 → 2026-12-05 85（+0）
+2026-11-06 83 → 2026-12-06 85（+2）
 
 
 ---

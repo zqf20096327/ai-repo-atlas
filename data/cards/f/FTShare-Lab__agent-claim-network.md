@@ -1,6 +1,6 @@
 # FTShare-Lab/agent-claim-network
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/FTShare-Lab/agent-claim-network) · [官网](https://ftshare-lab.github.io/agent-claim-network/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向终端用户的通用 AI 助手，支持团队间可追溯知识共享**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

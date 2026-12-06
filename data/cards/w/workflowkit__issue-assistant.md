@@ -1,6 +1,6 @@
 # workflowkit/issue-assistant
 
-⭐ 14 · Go · MIT · 推送 2026-07-16 · [GitHub](https://github.com/workflowkit/issue-assistant) · 组织维护
+⭐ 13 · Go · MIT · 推送 2026-07-16 · [GitHub](https://github.com/workflowkit/issue-assistant) · 组织维护
 
 **为 GitHub issue 自动生成 AI 回复的 GitHub Action**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "workflowkit/issue-assistant 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 13（-1）
 
 
 ---

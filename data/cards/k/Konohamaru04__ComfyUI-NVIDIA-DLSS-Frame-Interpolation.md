@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Konohamaru04/ComfyUI-NVIDIA-DLSS-Frame-Interpolation 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-05"]
+    title "Konohamaru04/ComfyUI-NVIDIA-DLSS-Frame-Interpolation 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-06"]
     y-axis "stars" 137 --> 144
-    line [142, 138, 141, 142, 143, 143]
+    line [138, 141, 142, 143, 143]
 ```
 
-2026-11-02 142 → 2026-12-05 143（+1）
+2026-11-06 138 → 2026-12-06 143（+5）
 
 
 ---

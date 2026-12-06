@@ -41,6 +41,18 @@ Claudalyst 是一个 Claude Code 插件：用户输入的纠正语句被提取�
 > L54: 2. **Learn.** A background worker scrubs secrets and home paths, skips parts with nothing to learn, and asks a smal
 > L66: Claudalyst is built and tested on Linux and WSL. It needs Claude Code, logged in; Python 3.9 or newer on `PATH` (3.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "catanet/claudalyst 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4dee8a929124` · [字段定义](../../DATASET.md)*

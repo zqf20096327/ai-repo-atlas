@@ -1,6 +1,6 @@
 # cresohq/cresoedit
 
-⭐ 6 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cresohq/cresoedit) · 组织维护
+⭐ 8 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cresohq/cresoedit) · 组织维护
 
 **面向开发者的原生 macOS 代码编辑器，内置多家编码 agent 接入**
 
@@ -41,6 +41,18 @@
 > L34: - **Truly native.** Written in Rust on GPUI and rendered on the GPU. No Electron, no WebView, and not a VS Code for
 > L44: **Two ways to work with an agent.** Open the sidebar dock with `⌘L` to keep chat next to your code, or press `⌘I` t
 > L62: Install, update, or locate every CLI under **Settings → Agents**. CresoEdit checks for CLI updates on startup and e
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cresohq/cresoedit 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-05 6 → 2026-12-06 8（+2）
 
 
 ---

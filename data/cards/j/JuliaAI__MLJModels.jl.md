@@ -45,13 +45,13 @@ MLJModels.jl 是 MLJ 框架的模型注册表所在仓库，同时提供模型�
 
 ```mermaid
 xychart-beta
-    title "JuliaAI/MLJModels.jl 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "JuliaAI/MLJModels.jl 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 81 --> 84
-    line [82, 83]
+    line [82, 83, 83]
 ```
 
-2026-11-02 82 → 2026-12-05 83（+1）
+2026-11-06 82 → 2026-12-06 83（+1）
 
 
 ---

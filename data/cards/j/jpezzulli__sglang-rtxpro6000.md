@@ -1,10 +1,10 @@
 # jpezzulli/sglang-rtxpro6000
 
-⭐ 217 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jpezzulli/sglang-rtxpro6000) · [官网](https://msoexpert.com) · 个人维护
+⭐ 217 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jpezzulli/sglang-rtxpro6000) · [官网](https://msoexpert.com) · 个人维护
 
-**单卡 RTX PRO 6000 上运行 Qwen3.8 长上下文推理的 SGLang 派生运行时**
+**单卡 RTX PRO 6000 上运行 Qwen3.8 Flash-Next 的 SGLang 派生推理运行时**
 
-面向 NVIDIA RTX PRO 6000 Blackwell 96GB（SM120）单卡的 SGLang 派生 LLM 推理运行时，加载 Qwen3.8 Flash-Next NVFP4 检查点并使用其原生 NEXTN 预测头与 FR-Spec 投机解码，支持最高 524,288 token 上下文。通过 GPU/系统内存（HiCache，默认 32GB）/NVMe（NIXL FILE）三级缓存实现跨重启的会话状态恢复。提供预构建容器与源码构建两种安装方式，并附推理、工具调用、长上下文等验证测试。两 GPU 启动尚待现场确认。
+面向持有 NVIDIA RTX PRO 6000 Blackwell（SM120）单卡的用户，提供基于 SGLang 派生的本地 LLM 推理运行时：运行 Qwen3.8 Flash-Next NVFP4 检查点，配合原生 NEXTN 预测头与 FR-Spec 投机采样，支持最高 524,288 token 上下文、HiCache 系统内存缓存与 NIXL NVMe 持久化缓存（重启后恢复会话状态）。提供预构建容器与本地编译两种安装路径，附性能测量、资格测试与配置文档。LLM（Penny Royal）承担了大部分代码编写。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单卡支持最高 524,288 token 上下文与 HiCache/NIXL 跨重启缓存恢复
-- FR-Spec 投机解码：NEXTN 预测头起草、目标模型全词表验证
-- 提供预构建容器与源码构建两种安装路径，附 beta 配置生成器
-- 验证套件覆盖推理、工具调用、视觉、长上下文与性能测试
+- 单卡运行 Qwen3.8 Flash-Next NVFP4，最高 524,288 token 上下文
+- HiCache（32 GB 系统内存）与 NIXL FILE 磁盘缓存，重启后恢复会话 KV 与 Mamba 状态
+- FR-Spec 窄化草稿词表至 65,536 token，宽验证内核提升解码吞吐
+- 预构建容器与本地源码编译两种安装方式，附带 beta 配置器
 
 ## 适用场景
 
-- 在单张 RTX PRO 6000 上本地部署长对话与编码 agent 工作流
-- 需要跨服务器重启恢复会话缓存的多轮工具调用场景
-- 本地运行 coding agent 并复用长对话前缀
+- 家用服务器单卡上运行长对话与编码 agent
+- 工具调用密集的 agent 工作流本地部署
+- 跨重启恢复长会话缓存状态
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: Run long conversations, coding agents, and tool-heavy workflows on one NVIDIA RTX PRO 6000 Blackwell. Penny Royal pa
-> L51: |Prebuilt container|Download the launch files and run the tested image. Your configuration, weights, and caches liv
-> L52: |Native|Build the runtime and get the weights, then launch Flash-Next with FR-Spec.|
+> L48: ## Build and launch
+> L126: The SGLang-derived source is Apache-2.0. Model checkpoints and third-party
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jpezzulli/sglang-rtxpro6000 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 172 --> 221
-    line [189, 176, 195, 196, 199, 200, 201, 202, 204, 206, 212, 213, 214, 215, 217]
+    line [176, 195, 196, 199, 200, 201, 202, 204, 206, 212, 213, 214, 215, 217, 217]
 ```
 
-2026-11-02 189 → 2026-12-05 217（+28）
+2026-11-06 176 → 2026-12-06 217（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cbb4f5c5f8cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1627d0df10f0` · [字段定义](../../DATASET.md)*

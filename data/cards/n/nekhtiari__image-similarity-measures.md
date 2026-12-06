@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nekhtiari/image-similarity-measures 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
+    title "nekhtiari/image-similarity-measures 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 648 --> 651
-    line [649, 650, 649]
+    line [649, 650, 649, 649]
 ```
 
-2026-11-02 649 → 2026-12-05 649（+0）
+2026-11-06 649 → 2026-12-06 649（+0）
 
 
 ---

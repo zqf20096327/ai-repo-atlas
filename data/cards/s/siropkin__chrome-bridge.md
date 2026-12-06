@@ -1,6 +1,6 @@
 # siropkin/chrome-bridge
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/siropkin/chrome-bridge) · [官网](https://chromewebstore.google.com/detail/chrome-bridge/kmhjlnokjigmnimgjjmiahlinjbcebkg) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/siropkin/chrome-bridge) · [官网](https://chromewebstore.google.com/detail/chrome-bridge/kmhjlnokjigmnimgjjmiahlinjbcebkg) · 个人维护 · 中文 README
 
 **让 AI agent 驱动用户已登录真实 Chrome 的桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "siropkin/chrome-bridge 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 15（+1）
 
 
 ---

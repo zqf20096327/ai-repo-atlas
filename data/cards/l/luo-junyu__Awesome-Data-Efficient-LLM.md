@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "luo-junyu/Awesome-Data-Efficient-LLM 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-30", "2026-12-06"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-30 64 → 2026-12-05 64（+0）
+2026-11-30 64 → 2026-12-06 64（+0）
 
 
 ---

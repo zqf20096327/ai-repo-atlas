@@ -1,6 +1,6 @@
 # KimDaeHwan99/basalt-nvfp4-2x5060ti
 
-⭐ 3 · 推送 2026-11-02 · [GitHub](https://github.com/KimDaeHwan99/basalt-nvfp4-2x5060ti) · 个人维护
+⭐ 4 · 推送 2026-11-02 · [GitHub](https://github.com/KimDaeHwan99/basalt-nvfp4-2x5060ti) · 个人维护
 
 **在双 RTX 5060 Ti 上运行 Qwen3.8 NVFP4 的实测配置参考**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KimDaeHwan99/basalt-nvfp4-2x5060ti 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-05 3（+0）
+2026-11-30 3 → 2026-12-06 4（+1）
 
 
 ---

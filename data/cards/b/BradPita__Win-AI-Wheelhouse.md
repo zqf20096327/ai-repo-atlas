@@ -1,6 +1,6 @@
 # BradPita/Win-AI-Wheelhouse
 
-⭐ 86 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BradPita/Win-AI-Wheelhouse) · [官网](https://huggingface.co/BradPita/Win-AI-Wheelhouse) · 个人维护 · 中文 README
+⭐ 86 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/BradPita/Win-AI-Wheelhouse) · [官网](https://huggingface.co/BradPita/Win-AI-Wheelhouse) · 个人维护 · 中文 README
 
 **为 Windows AI 开发者聚合预编译 Python wheel 的目录仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BradPita/Win-AI-Wheelhouse 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-19", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-12-06"]
     y-axis "stars" 83 --> 87
     line [85, 84, 85, 86, 86]
 ```
 
-2026-11-02 85 → 2026-12-05 86（+1）
+2026-11-06 85 → 2026-12-06 86（+1）
 
 
 ---

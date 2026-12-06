@@ -46,12 +46,12 @@ Chronicle 是 Hermes Agent 的双槽位插件：作为 Memory Provider 持久捕
 ```mermaid
 xychart-beta
     title "indigokarasu/chronicle-agent-context-and-memory 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-11", "2026-12-06"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-02 11 → 2026-12-05 12（+1）
+2026-11-06 11 → 2026-12-06 12（+1）
 
 
 ---

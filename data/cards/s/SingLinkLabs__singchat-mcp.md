@@ -1,6 +1,6 @@
 # SingLinkLabs/singchat-mcp
 
-⭐ 11 · MIT · 推送 2026-07-16 · [GitHub](https://github.com/SingLinkLabs/singchat-mcp) · [官网](https://mcp.singchat.org) · 组织维护
+⭐ 12 · MIT · 推送 2026-07-16 · [GitHub](https://github.com/SingLinkLabs/singchat-mcp) · [官网](https://mcp.singchat.org) · 组织维护
 
 **给开发者的网站免费在线客服+AI 支持代理，经 MCP 接入管理**
 
@@ -46,12 +46,12 @@ SingChat MCP 是托管客服平台 SingChat 的 MCP 服务器入口（HTTPS 端�
 ```mermaid
 xychart-beta
     title "SingLinkLabs/singchat-mcp 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 11 → 2026-12-06 12（+1）
 
 
 ---

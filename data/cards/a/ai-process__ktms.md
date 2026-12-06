@@ -1,6 +1,6 @@
 # ai-process/ktms
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ai-process/ktms) · [官网](https://ai-process.dev) · 组织维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ai-process/ktms) · [官网](https://ai-process.dev) · 组织维护
 
 **自托管 LLM 网关：密钥托管、规则路由、降级与限流**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-process/ktms 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 17 --> 26
-    line [18, 19, 22, 23, 25, 25]
+    title "ai-process/ktms 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 18 --> 34
+    line [19, 22, 23, 25, 33]
 ```
 
-2026-10-31 18 → 2026-12-05 25（+7）
+2026-11-01 19 → 2026-12-06 33（+14）
 
 
 ---

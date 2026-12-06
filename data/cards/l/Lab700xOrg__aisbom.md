@@ -1,6 +1,6 @@
 # Lab700xOrg/aisbom
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 个人维护
+⭐ 85 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 个人维护
 
 **给 ML 模型文件做静态安全扫描并生成 AI-BOM 的 CLI**
 
@@ -46,12 +46,12 @@ AIsbom 是 Python CLI 安全扫描器：对 Pickle 字节码、Keras Lambda 层�
 ```mermaid
 xychart-beta
     title "Lab700xOrg/aisbom 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-16", "2026-12-05"]
-    y-axis "stars" 82 --> 85
-    line [83, 84, 84]
+    x-axis ["2026-11-06", "2026-11-16", "2026-12-06"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85]
 ```
 
-2026-11-02 83 → 2026-12-05 84（+1）
+2026-11-06 83 → 2026-12-06 85（+2）
 
 
 ---

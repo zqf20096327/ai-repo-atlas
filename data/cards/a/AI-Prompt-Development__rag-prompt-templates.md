@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/rag-prompt-templates 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-04 11 → 2026-12-05 11（+0）
+2026-12-04 11 → 2026-12-06 11（+0）
 
 
 ---

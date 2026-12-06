@@ -1,6 +1,6 @@
 # art2url/career-agent-skills
 
-⭐ 10 · MIT · 推送 2026-04-07 · [GitHub](https://github.com/art2url/career-agent-skills) · 个人维护
+⭐ 11 · MIT · 推送 2026-04-07 · [GitHub](https://github.com/art2url/career-agent-skills) · 个人维护
 
 **给求职者的 AI agent 技能集：简历/面试/薪资谈判**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "art2url/career-agent-skills 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-05"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-31 10 → 2026-12-05 10（+0）
+2026-11-01 10 → 2026-12-06 11（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RobotecAI/agentic-mobile-manipulator 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-20", "2026-11-26", "2026-12-05"]
+    title "RobotecAI/agentic-mobile-manipulator 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-06"]
     y-axis "stars" 49 --> 54
-    line [50, 51, 52, 53]
+    line [50, 51, 52, 53, 53]
 ```
 
-2026-11-02 50 → 2026-12-05 53（+3）
+2026-11-06 50 → 2026-12-06 53（+3）
 
 
 ---

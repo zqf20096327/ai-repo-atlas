@@ -1,6 +1,6 @@
 # AgriciDaniel/automated-business-analysis-workflow
 
-⭐ 231 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/automated-business-analysis-workflow) · [官网](https://www.skool.com/ai-marketing-hub) · 个人维护
+⭐ 232 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/automated-business-analysis-workflow) · [官网](https://www.skool.com/ai-marketing-hub) · 个人维护
 
 **输入网址自动生成商业分析报告的 n8n 工作流**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/automated-business-analysis-workflow 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 223 --> 232
-    line [225, 224, 225, 226, 228, 229, 230, 231, 231]
+    title "AgriciDaniel/automated-business-analysis-workflow 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 223 --> 233
+    line [224, 225, 226, 228, 229, 230, 231, 232]
 ```
 
-2026-11-02 225 → 2026-12-05 231（+6）
+2026-11-06 224 → 2026-12-06 232（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # William-Trader/naked-k-analysis
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/William-Trader/naked-k-analysis) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/William-Trader/naked-k-analysis) · 个人维护 · 中文 README
 
 **给个人交易者的裸K价格行为分析终端，规则引擎判读+LLM 解读+QQ 群推送**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "William-Trader/naked-k-analysis 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-26", "2026-12-05"]
+    title "William-Trader/naked-k-analysis 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-26", "2026-12-06"]
     y-axis "stars" 3 --> 13
-    line [7, 4, 8, 9, 10, 11, 12, 12]
+    line [4, 8, 9, 10, 11, 12, 12]
 ```
 
-2026-11-02 7 → 2026-12-05 12（+5）
+2026-11-06 4 → 2026-12-06 12（+8）
 
 
 ---

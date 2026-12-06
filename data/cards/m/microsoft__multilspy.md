@@ -1,6 +1,6 @@
 # microsoft/multilspy
 
-⭐ 615 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/multilspy) · [官网](https://www.microsoft.com/en-us/research/publication/guiding-language-models-of-code-with-global-context-using-monitors/) · 组织维护
+⭐ 616 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/multilspy) · [官网](https://www.microsoft.com/en-us/research/publication/guiding-language-models-of-code-with-global-context-using-monitors/) · 组织维护
 
 **Python LSP 客户端库：统一接口调用多种语言服务器做静态分析**
 
@@ -46,12 +46,12 @@ Python 库，封装与语言服务器（LSP）交互的各步骤：自动下载�
 ```mermaid
 xychart-beta
     title "microsoft/multilspy 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-06"]
     y-axis "stars" 612 --> 617
-    line [613, 615, 616, 615, 616, 615, 615]
+    line [613, 615, 616, 615, 616, 615, 616]
 ```
 
-2026-11-02 613 → 2026-12-05 615（+2）
+2026-11-06 613 → 2026-12-06 616（+3）
 
 
 ---

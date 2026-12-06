@@ -45,13 +45,13 @@ Apache-2.0 的 Android 应用（Kotlin/Jetpack Compose），让用户在手机�
 
 ```mermaid
 xychart-beta
-    title "atj393/automatist-android 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-14", "2026-11-26", "2026-12-05"]
+    title "atj393/automatist-android 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-14", "2026-11-26", "2026-12-05", "2026-12-06"]
     y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21]
+    line [18, 19, 20, 21, 21]
 ```
 
-2026-11-02 18 → 2026-12-05 21（+3）
+2026-11-06 18 → 2026-12-06 21（+3）
 
 
 ---

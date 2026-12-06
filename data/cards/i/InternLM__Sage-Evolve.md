@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "InternLM/Sage-Evolve 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "InternLM/Sage-Evolve 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 20
-    line [10, 19]
+    line [10, 19, 19]
 ```
 
-2026-12-04 10 → 2026-12-05 19（+9）
+2026-12-04 10 → 2026-12-06 19（+9）
 
 
 ---

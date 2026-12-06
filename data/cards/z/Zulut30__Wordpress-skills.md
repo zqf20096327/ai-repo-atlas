@@ -1,6 +1,6 @@
 # Zulut30/Wordpress-skills
 
-⭐ 22 · JavaScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/Zulut30/Wordpress-skills) · [官网](https://github.com/Zulut30/Wordpress-skills/blob/main/docs/demo.md) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/Zulut30/Wordpress-skills) · [官网](https://github.com/Zulut30/Wordpress-skills/blob/main/docs/demo.md) · 个人维护
 
 **面向 AI 编程 agent 的 WordPress 插件开发技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zulut30/Wordpress-skills 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 21 --> 28
-    line [27, 24, 22, 22]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 20 --> 28
+    line [27, 24, 22, 21]
 ```
 
-2026-11-02 27 → 2026-12-05 22（-5）
+2026-11-06 27 → 2026-12-06 21（-6）
 
 
 ---

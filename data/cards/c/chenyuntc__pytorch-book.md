@@ -1,6 +1,6 @@
 # chenyuntc/pytorch-book
 
-⭐ 12,847 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenyuntc/pytorch-book) · 个人维护 · 中文 README
+⭐ 12,848 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenyuntc/pytorch-book) · 个人维护 · 中文 README
 
 **PyTorch 中文入门教程与实战项目代码库**
 
@@ -39,6 +39,18 @@
 
 > L1: 这是书籍《深度学习框架PyTorch：入门与实践（第2版）》的对应代码，但是也可以作为一个独立的PyTorch入门指南和教程。
 > L11: 可以看出本教程可以分为三部分：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chenyuntc/pytorch-book 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 12846 --> 12849
+    line [12847, 12848]
+```
+
+2026-12-05 12,847 → 2026-12-06 12,848（+1）
 
 
 ---

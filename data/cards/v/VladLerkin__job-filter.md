@@ -1,6 +1,6 @@
 # VladLerkin/job-filter
 
-⭐ 4 · Python · 推送 2026-12-04 · [GitHub](https://github.com/VladLerkin/job-filter) · 个人维护
+⭐ 4 · Python · 推送 2026-12-05 · [GitHub](https://github.com/VladLerkin/job-filter) · 个人维护
 
 **给资深工程师的多平台职位抓取与 AI 匹配评分工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VladLerkin/job-filter 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-05 4（+0）
+2026-12-03 4 → 2026-12-06 4（+0）
 
 
 ---

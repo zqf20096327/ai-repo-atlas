@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kbhujbal/Multi-Agent-AI-Travel-Advisor 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-05"]
+    title "kbhujbal/Multi-Agent-AI-Travel-Advisor 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-06"]
     y-axis "stars" 57 --> 62
-    line [60, 58, 60, 61, 61]
+    line [58, 60, 61, 61]
 ```
 
-2026-11-02 60 → 2026-12-05 61（+1）
+2026-11-06 58 → 2026-12-06 61（+3）
 
 
 ---

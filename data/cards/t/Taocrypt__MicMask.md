@@ -1,6 +1,6 @@
 # Taocrypt/MicMask
 
-⭐ 125 · Kotlin · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Taocrypt/MicMask) · [官网](https://micmask.taocrypt.com) · 个人维护 · 中文 README
+⭐ 148 · Kotlin · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Taocrypt/MicMask) · [官网](https://micmask.taocrypt.com) · 个人维护 · 中文 README
 
 **安卓本地实时 AI 变声：免 Root 注入麦克风，直接用于 QQ/微信/游戏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Taocrypt/MicMask 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 0 --> 137
-    line [5, 22, 36, 56, 70, 85, 95, 109, 125]
+    title "Taocrypt/MicMask 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 0 --> 162
+    line [5, 22, 36, 56, 70, 85, 95, 109, 125, 148]
 ```
 
-2026-11-26 5 → 2026-12-05 125（+120）
+2026-11-26 5 → 2026-12-06 148（+143）
 
 
 ---

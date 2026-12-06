@@ -1,6 +1,6 @@
 # Vuln3rat0r/ToySVG
 
-⭐ 3 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Vuln3rat0r/ToySVG) · [官网](https://www.kaggle.com/benchmarks/tasks/riadmohamed42/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **评测 VLM 几何感知与 SVG 矢量重建的确定性基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

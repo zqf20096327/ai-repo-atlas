@@ -1,6 +1,6 @@
 # cafferychen777/ChatSpatial
 
-⭐ 50 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cafferychen777/ChatSpatial) · [官网](https://docs.cafferyang.com/) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cafferychen777/ChatSpatial) · [官网](https://docs.cafferyang.com/) · 组织维护
 
 **空间转录组分析 MCP server：自然语言调用 67 种方法**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cafferychen777/ChatSpatial 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-05"]
-    y-axis "stars" 44 --> 51
-    line [45, 46, 47, 48, 49, 50]
+    title "cafferychen777/ChatSpatial 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 44 --> 52
+    line [45, 46, 47, 48, 49, 50, 51]
 ```
 
-2026-11-02 45 → 2026-12-05 50（+5）
+2026-11-06 45 → 2026-12-06 51（+6）
 
 
 ---

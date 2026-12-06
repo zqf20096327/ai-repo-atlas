@@ -45,12 +45,12 @@ MLflow REST API 的 Julia 客户端库，面向使用 Julia 做机器学习的�
 ```mermaid
 xychart-beta
     title "JuliaAI/MLFlowClient.jl 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-02 59 → 2026-12-05 59（+0）
+2026-11-06 59 → 2026-12-06 59（+0）
 
 
 ---

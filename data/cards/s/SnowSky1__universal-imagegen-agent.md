@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SnowSky1/universal-imagegen-agent 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "SnowSky1/universal-imagegen-agent 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 231 --> 234
-    line [233, 232, 233, 233]
+    line [232, 233, 233]
 ```
 
-2026-11-02 233 → 2026-12-05 233（+0）
+2026-11-06 232 → 2026-12-06 233（+1）
 
 
 ---

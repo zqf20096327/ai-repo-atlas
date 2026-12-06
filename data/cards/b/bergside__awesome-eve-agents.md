@@ -1,6 +1,6 @@
 # bergside/awesome-eve-agents
 
-⭐ 35 · JavaScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/bergside/awesome-eve-agents) · [官网](https://www.eveagents.dev/) · 组织维护
+⭐ 36 · JavaScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/bergside/awesome-eve-agents) · [官网](https://www.eveagents.dev/) · 组织维护
 
 **面向 Eve 框架的开源 agent 策展清单（21 个，18 类职能）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bergside/awesome-eve-agents 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 32 --> 36
-    line [33, 35, 35]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 32 --> 37
+    line [33, 35, 36]
 ```
 
-2026-11-02 33 → 2026-12-05 35（+2）
+2026-11-06 33 → 2026-12-06 36（+3）
 
 
 ---

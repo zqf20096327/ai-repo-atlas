@@ -44,13 +44,13 @@ SillyTavern 的第三方扩展加桥接服务器：把 Discord 频道消息转�
 
 ```mermaid
 xychart-beta
-    title "senjinthedragon/SillyTavern-Discord-Connector 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-05"]
+    title "senjinthedragon/SillyTavern-Discord-Connector 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
     y-axis "stars" 17 --> 22
-    line [20, 18, 20, 21, 21]
+    line [18, 20, 21, 21]
 ```
 
-2026-11-02 20 → 2026-12-05 21（+1）
+2026-11-06 18 → 2026-12-06 21（+3）
 
 
 ---

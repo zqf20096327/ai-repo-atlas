@@ -1,6 +1,6 @@
 # hoornet/nives
 
-⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/hoornet/nives) · [官网](https://hoornet.github.io) · 个人维护
+⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hoornet/nives) · [官网](https://hoornet.github.io) · 个人维护
 
 **带持久记忆的 Home Assistant AI 语音/文字助手插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoornet/nives 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-02 23 → 2026-12-05 24（+1）
+2026-11-06 23 → 2026-12-06 24（+1）
 
 
 ---

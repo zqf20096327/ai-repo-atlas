@@ -1,6 +1,6 @@
 # wahidmukhtar76/stable-diffusion-guide
 
-⭐ 62 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wahidmukhtar76/stable-diffusion-guide) · 个人维护
+⭐ 118 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wahidmukhtar76/stable-diffusion-guide) · 个人维护
 
 **面向学习者的 Stable Diffusion 图像生成结构化教程与参考指南**
 
@@ -40,6 +40,18 @@
 
 > L7: This guide collects structured, continuously updated material on Stable Diffusion and its surrounding toolchain, dra
 > L24: Finally, a note on scope: this is a practical reference for people who want to understand what they are doing rathe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wahidmukhtar76/stable-diffusion-guide 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 57 --> 123
+    line [62, 118]
+```
+
+2026-12-05 62 → 2026-12-06 118（+56）
 
 
 ---

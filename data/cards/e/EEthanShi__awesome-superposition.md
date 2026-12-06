@@ -1,6 +1,6 @@
 # EEthanShi/awesome-superposition
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/EEthanShi/awesome-superposition) · [官网](https://eethanshi.github.io/awesome-superposition/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **神经网络特征叠加的论文阅读清单，附每日 arXiv 更新**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

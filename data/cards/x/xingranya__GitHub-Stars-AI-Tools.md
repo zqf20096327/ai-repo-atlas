@@ -1,6 +1,6 @@
 # xingranya/GitHub-Stars-AI-Tools
 
-⭐ 115 · TypeScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/xingranya/GitHub-Stars-AI-Tools) · [官网](https://gsat.xran.uk) · 个人维护 · 中文 README
+⭐ 116 · TypeScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/xingranya/GitHub-Stars-AI-Tools) · [官网](https://gsat.xran.uk) · 个人维护 · 中文 README
 
 **把 GitHub Stars 变成本地可搜索可追问的 AI 知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xingranya/GitHub-Stars-AI-Tools 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-28", "2026-12-06"]
     y-axis "stars" 109 --> 118
-    line [110, 111, 117, 115, 114, 115, 115]
+    line [110, 111, 117, 115, 114, 115, 116]
 ```
 
-2026-11-01 110 → 2026-12-05 115（+5）
+2026-11-02 110 → 2026-12-06 116（+6）
 
 
 ---

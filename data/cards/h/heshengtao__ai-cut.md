@@ -1,6 +1,6 @@
 # heshengtao/ai-cut
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heshengtao/ai-cut) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/heshengtao/ai-cut) · 个人维护 · 中文 README
 
 **桌面视频编辑工作站：让 AI agent 经 MCP 在时间线上剪辑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "heshengtao/ai-cut 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-05"]
+    title "heshengtao/ai-cut 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-06"]
     y-axis "stars" 3 --> 9
-    line [5, 4, 7, 8, 8]
+    line [4, 7, 8, 8]
 ```
 
-2026-11-02 5 → 2026-12-05 8（+3）
+2026-11-06 4 → 2026-12-06 8（+4）
 
 
 ---

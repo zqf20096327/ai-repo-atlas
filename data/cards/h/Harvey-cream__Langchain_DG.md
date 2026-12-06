@@ -1,6 +1,6 @@
 # Harvey-cream/Langchain_DG
 
-⭐ 30 · Python · 推送 2026-10-12 · [GitHub](https://github.com/Harvey-cream/Langchain_DG) · [官网](http://38.190.206.248/login) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向企业合同全生命周期的 AI Agent 平台**
 

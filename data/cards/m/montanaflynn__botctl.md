@@ -1,6 +1,6 @@
 # montanaflynn/botctl
 
-⭐ 103 · Go · 推送 2026-04-23 · [GitHub](https://github.com/montanaflynn/botctl) · [官网](https://botctl.dev) · 个人维护
+⭐ 104 · Go · 推送 2026-04-23 · [GitHub](https://github.com/montanaflynn/botctl) · [官网](https://botctl.dev) · 个人维护
 
 **自治 AI agent 机器人的进程管理器：CLI/TUI/Web 看板统一运行持久化 bot**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "montanaflynn/botctl 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 102 --> 104
-    line [103, 103]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 102 --> 105
+    line [103, 104]
 ```
 
-2026-11-02 103 → 2026-12-05 103（+0）
+2026-11-06 103 → 2026-12-06 104（+1）
 
 
 ---

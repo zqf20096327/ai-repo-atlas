@@ -1,10 +1,10 @@
 # scarletkc/agents
 
-⭐ 232 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/scarletkc/agents) · 个人维护
+⭐ 232 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/scarletkc/agents) · 个人维护 · 中文 README
 
-**面向 AI 编码 agent 的共享规范与可复用技能集**
+**面向 Claude Code/Codex CLI 等 AI 编码代理的可复用技能库**
 
-为 Claude Code、Codex CLI 及其他读取 AGENTS.md 或 SKILL.md 格式的 AI 编码 agent 提供共享规范与技能合集，收录 12 个技能：包括向 Antigravity/Codex/Devin/Grok 等 CLI 委派任务的运行时技能，以及营销文案、产品写作、范围控制、worktree PR 等写作与流程技能。每个技能以 SKILL.md 描述激活条件与指令；通过向 agent 发送提示、GitHub CLI 或 npx skills CLI 三种方式按需安装，另含 Python 打包脚本。Apache-2.0 许可。
+以 SKILL.md 格式组织的技能集合，供 Claude Code、Codex CLI 及其他读取该格式的编码代理使用。技能覆盖代理间任务委派（codex-cli/devin-cli/grok-cli/antigravity-cli，含会话续接与进度检查）、写作类技能（产品文案、UX 文案、营销文案）、工程流程类技能（scoped-change 变更控界、worktree-pr 分支工作流）。安装方式包括向编码代理发送提示词、GitHub CLI 的 gh skill install 与 npx skills add，另提供 Python 脚本打包技能为 ZIP。License 为 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 12 个技能，覆盖 CLI 委派、写作、流程控制等类别
-- 兼容所有读取 AGENTS.md / SKILL.md 格式的编码 agent
-- 支持 gh skill 与 npx skills 两种 CLI 按需选择安装
-- 提供 Python 脚本将技能打包为可上传 ZIP
+- 4 个代理委派类技能，支持会话续接与单次权限管理
+- 写作类技能（product-writing/ux-writing/marketing-copy/x-content）
+- 工程流程技能：scoped-change 变更范围控制与 worktree-pr PR 工作流
+- 提供 gh skill install / npx skills add 两种安装途径与 ZIP 打包脚本
 
 ## 适用场景
 
-- 为 Claude Code / Codex CLI 等编码 agent 增加委派、写作、流程类技能
-- 在多个编码 agent 间复用统一的工作规范
-- 将自有技能打包上传到接受技能的 Web 应用
+- 为我的 Claude Code 或 Codex CLI 挑选安装特定技能
+- 让主代理把子任务委派给 Codex/Devin/Grok CLI 并跟踪进度
+- 规范团队的产品文案与 UX 写作输出
+- 用 worktree 技能隔离分支并准备 PR
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`提示工程` `编码 Agent` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Shared standards and skills for AI coding agents: Claude Code, Codex CLI,
-> L15: Each summary is generated from the skill's own metadata. Open its `SKILL.md`
+> L3: Skills for AI coding agents: Claude Code, Codex CLI, and anything else that
+> L12: ## Skills
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "scarletkc/agents 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-05"]
+    title "scarletkc/agents 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-06"]
     y-axis "stars" 224 --> 233
-    line [227, 225, 227, 228, 229, 230, 232, 232]
+    line [225, 227, 228, 229, 230, 232, 232]
 ```
 
-2026-11-02 227 → 2026-12-05 232（+5）
+2026-11-06 225 → 2026-12-06 232（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `1bab18a78ad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7c0d57acaf31` · [字段定义](../../DATASET.md)*

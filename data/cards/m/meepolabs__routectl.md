@@ -1,6 +1,6 @@
 # meepolabs/routectl
 
-⭐ 21 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/meepolabs/routectl) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/meepolabs/routectl) · 组织维护
 
 **本地 LLM 路由器：统一 OpenAI/Anthropic 端点，跨供应商故障转移**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "meepolabs/routectl 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-11-15", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-12", "2026-11-15", "2026-11-30", "2026-12-06"]
     y-axis "stars" 17 --> 22
     line [18, 19, 20, 21, 21]
 ```
 
-2026-11-02 18 → 2026-12-05 21（+3）
+2026-11-06 18 → 2026-12-06 21（+3）
 
 
 ---

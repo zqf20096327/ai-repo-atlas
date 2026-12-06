@@ -1,6 +1,6 @@
 # Rendeverance/toolfunnel
 
-⭐ 40 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Rendeverance/toolfunnel) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Rendeverance/toolfunnel) · 个人维护
 
 **零依赖 MCP 网关：聚合自有与上游 MCP 工具并按策略放行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rendeverance/toolfunnel 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    x-axis ["2026-11-06", "2026-11-15", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41]
 ```
 
-2026-11-02 38 → 2026-12-05 40（+2）
+2026-11-06 38 → 2026-12-06 41（+3）
 
 
 ---

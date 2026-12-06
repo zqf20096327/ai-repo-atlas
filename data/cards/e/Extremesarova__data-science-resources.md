@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Extremesarova/data-science-resources 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Extremesarova/data-science-resources 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 167 --> 172
-    line [170, 168, 171, 171]
+    line [168, 171, 171]
 ```
 
-2026-11-02 170 → 2026-12-05 171（+1）
+2026-11-06 168 → 2026-12-06 171（+3）
 
 
 ---

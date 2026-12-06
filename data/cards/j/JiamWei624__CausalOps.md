@@ -1,6 +1,6 @@
 # JiamWei624/CausalOps
 
-⭐ 104 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/JiamWei624/CausalOps) · 个人维护 · 中文 README
+⭐ 104 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JiamWei624/CausalOps) · 个人维护 · 中文 README
 
 **面向研究者的因果分析与可复现统计本地工作台**
 
@@ -40,6 +40,18 @@
 > L34: |规划与执行|React 生成有限的确定性候选。显式采纳、正式人工批准、独立启动后，原生工具执行描述性统计或符合条件的双组 A/B 分析。|
 > L55: - **RAG**。本地方法卡通过字符 n-gram TF-IDF 和余弦相似度检索，保留来源和段落位置。方法知识用于解释研究条件。
 > L56: - **统计与证据**。Python 原生工具计算统计量，Run 保存方法、口径和结果。固定流程通过 ReportManifest 绑定原生运行。模型接入属于专业入口的可选能力，默认关闭，外发需要明确授权。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JiamWei624/CausalOps 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
+```
+
+2026-12-05 104 → 2026-12-06 104（+0）
 
 
 ---

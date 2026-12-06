@@ -1,6 +1,6 @@
 # microsoft/SharePoint-Embedded-Samples
 
-⭐ 108 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/SharePoint-Embedded-Samples) · 组织维护
+⭐ 109 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/SharePoint-Embedded-Samples) · 组织维护
 
 **微软官方 SharePoint Embedded 开发示例与工具合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/SharePoint-Embedded-Samples 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-05"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-11-02", "2026-12-06"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-11-01 108 → 2026-12-05 108（+0）
+2026-11-02 108 → 2026-12-06 109（+1）
 
 
 ---

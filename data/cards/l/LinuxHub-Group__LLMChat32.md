@@ -1,6 +1,6 @@
 # LinuxHub-Group/LLMChat32
 
-⭐ 3 · C · 推送 2026-10-20 · [GitHub](https://github.com/LinuxHub-Group/LLMChat32) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 98 可直连 Anthropic/OpenAI 的 LLM 聊天客户端**
 

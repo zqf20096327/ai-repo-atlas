@@ -42,6 +42,18 @@
 > L7: MnemoPay sits **above** the rail (Stripe, Paystack, Lightning, Stripe MPP, x402, Google AP2) and **below** the agent
 > L34: > **What MnemoPay is NOT:** not a bank, not a money transmitter, not a Stripe replacement, not an agent framework, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mnemopay/mnemopay-sdk 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6e9a0dedc285` · [字段定义](../../DATASET.md)*

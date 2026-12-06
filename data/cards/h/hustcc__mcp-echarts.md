@@ -1,6 +1,6 @@
 # hustcc/mcp-echarts
 
-⭐ 270 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/hustcc/mcp-echarts) · [官网](https://github.com/hustcc/mcp-echarts) · 个人维护
+⭐ 271 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/hustcc/mcp-echarts) · [官网](https://github.com/hustcc/mcp-echarts) · 个人维护
 
 **通过 MCP 让 AI 动态生成 ECharts 图表的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hustcc/mcp-echarts 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 267 --> 271
-    line [269, 270, 268, 269, 270, 269, 270, 270]
+    title "hustcc/mcp-echarts 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 267 --> 272
+    line [270, 268, 269, 270, 269, 270, 271]
 ```
 
-2026-11-02 269 → 2026-12-05 270（+1）
+2026-11-06 270 → 2026-12-06 271（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AbsoluteMode/session-recall
 
-⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AbsoluteMode/session-recall) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AbsoluteMode/session-recall) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex/Cursor 的共享语义记忆 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AbsoluteMode/session-recall 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-02 13 → 2026-12-05 13（+0）
+2026-11-06 13 → 2026-12-06 13（+0）
 
 
 ---

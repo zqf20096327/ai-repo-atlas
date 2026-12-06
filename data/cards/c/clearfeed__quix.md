@@ -1,6 +1,6 @@
 # clearfeed/quix
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/clearfeed/quix) · [官网](https://quixagent.app) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/clearfeed/quix) · [官网](https://quixagent.app) · 组织维护
 
 **在 Slack 中用自然语言操作 Jira/GitHub/HubSpot 的 AI 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clearfeed/quix 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

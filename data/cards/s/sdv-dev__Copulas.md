@@ -1,6 +1,6 @@
 # sdv-dev/Copulas
 
-⭐ 659 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sdv-dev/Copulas) · [官网](https://sdv.dev/Copulas/) · 组织维护
+⭐ 660 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sdv-dev/Copulas) · [官网](https://sdv.dev/Copulas/) · 组织维护
 
 **用 copula 函数建模多变量分布并采样合成表格数据**
 
@@ -44,13 +44,13 @@ Python 库，读取数值表格数据，用 copula 函数（含 Gaussian、Vine�
 
 ```mermaid
 xychart-beta
-    title "sdv-dev/Copulas 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 656 --> 660
-    line [658, 657, 659, 658, 659, 659]
+    title "sdv-dev/Copulas 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 656 --> 661
+    line [657, 659, 658, 659, 660]
 ```
 
-2026-11-02 658 → 2026-12-05 659（+1）
+2026-11-06 657 → 2026-12-06 660（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mcpspan/mcpspan
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mcpspan/mcpspan) · [官网](https://mcpspan.com) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mcpspan/mcpspan) · [官网](https://mcpspan.com) · 组织维护
 
 **面向 MCP 服务器的自托管开源调用分析平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mcpspan/mcpspan 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-05"]
+    title "mcpspan/mcpspan 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-06"]
     y-axis "stars" 19 --> 26
-    line [21, 20, 21, 22, 23, 24, 25, 25]
+    line [20, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-02 21 → 2026-12-05 25（+4）
+2026-11-06 20 → 2026-12-06 25（+5）
 
 
 ---

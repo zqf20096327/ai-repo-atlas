@@ -1,6 +1,6 @@
 # ungabungamd-pixel/benchwright
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ungabungamd-pixel/benchwright) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ungabungamd-pixel/benchwright) · 个人维护
 
 **一句话描述硬件项目，本地生成可核验的 CAD/接线/固件/清单设计包**
 
@@ -40,6 +40,18 @@
 > L7: Benchwright is an open-source hardware project designer. From a plain-English request it works out the requirements,
 > L10: Every model runs locally through one Lemonade server, and every calculated value comes
 > L13: Tested down to 4B parameter models, and fits on GPUs with as little as 8 GB of VRAM.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ungabungamd-pixel/benchwright 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

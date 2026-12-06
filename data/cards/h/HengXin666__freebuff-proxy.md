@@ -1,6 +1,6 @@
 # HengXin666/freebuff-proxy
 
-⭐ 102 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HengXin666/freebuff-proxy) · 个人维护 · 中文 README
+⭐ 101 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HengXin666/freebuff-proxy) · 个人维护 · 中文 README
 
 **把 Freebuff 免费额度反代为 OpenAI 兼容 API 的自托管网关**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HengXin666/freebuff-proxy 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-05"]
+    title "HengXin666/freebuff-proxy 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-06"]
     y-axis "stars" 92 --> 104
-    line [97, 93, 102, 101, 103, 102, 101, 100, 102, 102]
+    line [93, 102, 101, 103, 102, 101, 100, 102, 101]
 ```
 
-2026-11-02 97 → 2026-12-05 102（+5）
+2026-11-06 93 → 2026-12-06 101（+8）
 
 
 ---

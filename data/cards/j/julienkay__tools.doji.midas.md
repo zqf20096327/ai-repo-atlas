@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "julienkay/tools.doji.midas 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-05"]
+    title "julienkay/tools.doji.midas 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-12-05", "2026-12-06"]
     y-axis "stars" 64 --> 67
-    line [66, 65]
+    line [66, 65, 65]
 ```
 
-2026-10-31 66 → 2026-12-05 65（-1）
+2026-11-01 66 → 2026-12-06 65（-1）
 
 
 ---

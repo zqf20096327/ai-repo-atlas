@@ -1,6 +1,6 @@
 # summerjava/Awesome_Agent_Dev
 
-⭐ 274 · Python · 推送 2026-05-05 · [GitHub](https://github.com/summerjava/Awesome_Agent_Dev) · 个人维护 · 中文 README
+⭐ 275 · Python · 推送 2026-05-05 · [GitHub](https://github.com/summerjava/Awesome_Agent_Dev) · 个人维护 · 中文 README
 
 **AI Agent 开发学习路线与面试准备的中文资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "summerjava/Awesome_Agent_Dev 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 264 --> 275
-    line [269, 265, 272, 273, 274, 274]
+    title "summerjava/Awesome_Agent_Dev 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 264 --> 276
+    line [265, 272, 273, 274, 275]
 ```
 
-2026-11-02 269 → 2026-12-05 274（+5）
+2026-11-06 265 → 2026-12-06 275（+10）
 
 
 ---

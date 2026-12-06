@@ -1,6 +1,6 @@
 # Big-Dao/dsh-plugin-wsl-env
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护
 
 **让 DeepSeek Harness 桌面会话在 WSL 发行版内执行的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Big-Dao/dsh-plugin-wsl-env 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05"]
+    title "Big-Dao/dsh-plugin-wsl-env 星数(近 9 点)"
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-06"]
     y-axis "stars" 6 --> 16
-    line [7, 8, 10, 11, 12, 13, 14, 15]
+    line [7, 8, 10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-12 7 → 2026-12-05 15（+8）
+2026-11-12 7 → 2026-12-06 15（+8）
 
 
 ---

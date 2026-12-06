@@ -1,6 +1,6 @@
 # Nanako0129/Syrtis-Windows
 
-⭐ 47 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · 个人维护 · 中文 README
+⭐ 47 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · 个人维护 · 中文 README
 
 **给 AI 编码助手用户监控 token 用量、费用与订阅额度的托盘工具**
 
@@ -45,13 +45,13 @@ TokenBar 的 Windows 移植版，采用相同的 Rust 解析核心（tokscale-co
 
 ```mermaid
 xychart-beta
-    title "Nanako0129/Syrtis-Windows 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05"]
+    title "Nanako0129/Syrtis-Windows 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-06"]
     y-axis "stars" 39 --> 48
-    line [42, 40, 42, 43, 44, 46, 47, 47]
+    line [40, 42, 43, 44, 46, 47, 47]
 ```
 
-2026-11-02 42 → 2026-12-05 47（+5）
+2026-11-06 40 → 2026-12-06 47（+7）
 
 
 ---

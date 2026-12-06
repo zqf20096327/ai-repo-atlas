@@ -1,6 +1,6 @@
 # amp-labs/ai
 
-⭐ 12 · TypeScript · MIT · 推送 2026-05-30 · [GitHub](https://github.com/amp-labs/ai) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/amp-labs/ai) · 组织维护
 
 **Ampersand 官方 AI SDK 与 MCP 服务器：让 agent 操作客户 SaaS 集成**
 
@@ -46,12 +46,12 @@ Ampersand 官方仓库，含两部分：AI SDK 暴露供 AI agent 管理和调�
 ```mermaid
 xychart-beta
     title "amp-labs/ai 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 12（+0）
 
 
 ---

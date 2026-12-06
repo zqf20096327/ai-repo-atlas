@@ -1,6 +1,6 @@
 # vesperchinn/learn-anything-skill
 
-⭐ 27 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/vesperchinn/learn-anything-skill) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/vesperchinn/learn-anything-skill) · 个人维护 · 中文 README
 
 **把 AI agent 变成引导式学习教练的多语言技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vesperchinn/learn-anything-skill 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 13 --> 28
-    line [15, 14, 20, 22, 23, 24, 25, 26, 27, 27]
+    title "vesperchinn/learn-anything-skill 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 13 --> 29
+    line [14, 20, 22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-02 15 → 2026-12-05 27（+12）
+2026-11-06 14 → 2026-12-06 28（+14）
 
 
 ---

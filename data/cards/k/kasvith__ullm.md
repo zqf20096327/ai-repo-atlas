@@ -1,6 +1,6 @@
 # kasvith/ullm
 
-⭐ 5 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/kasvith/ullm) · [官网](https://ullm.kasvith.me) · 个人维护
+⭐ 5 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/kasvith/ullm) · [官网](https://ullm.kasvith.me) · 个人维护
 
 **在浏览器里运行 LLM 推理的 Rust/WASM 运行时**
 
@@ -39,6 +39,18 @@
 
 > L5: LLM inference in the browser: a Rust runtime compiled to WebAssembly that drives WebGPU directly.
 > L25: Needs Bun, Rust with the `wasm32-unknown-unknown` target, and Chrome (WebGPU).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kasvith/ullm 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # al-nafisah/fpga-project-analyzer
 
-⭐ 29 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/al-nafisah/fpga-project-analyzer) · [官网](https://al-nafisah.github.io/fpga-project-analyzer/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/al-nafisah/fpga-project-analyzer) · [官网](https://al-nafisah.github.io/fpga-project-analyzer/) · 个人维护
 
 **供 AI 编程代理解析与审查 Vivado/Zynq/PYNQ 工程的技能工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "al-nafisah/fpga-project-analyzer 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-11", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 21 --> 30
-    line [22, 25, 27, 28, 29, 29]
+    title "al-nafisah/fpga-project-analyzer 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 24 --> 31
+    line [25, 27, 28, 29, 30]
 ```
 
-2026-10-31 22 → 2026-12-05 29（+7）
+2026-11-01 25 → 2026-12-06 30（+5）
 
 
 ---

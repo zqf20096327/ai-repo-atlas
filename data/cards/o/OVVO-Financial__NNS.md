@@ -1,6 +1,6 @@
 # OVVO-Financial/NNS
 
-⭐ 116 · Lean · 推送 2026-11-21 · [GitHub](https://github.com/OVVO-Financial/NNS) · [官网](https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md) · 组织维护
+⭐ 116 · Lean · 推送 2026-12-05 · [GitHub](https://github.com/OVVO-Financial/NNS) · [官网](https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md) · 组织维护
 
 **基于偏矩的非线性非参数统计 R 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OVVO-Financial/NNS 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-11-23", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-15", "2026-11-23", "2026-12-06"]
     y-axis "stars" 113 --> 117
     line [114, 115, 116, 116]
 ```
 
-2026-11-02 114 → 2026-12-05 116（+2）
+2026-11-06 114 → 2026-12-06 116（+2）
 
 
 ---

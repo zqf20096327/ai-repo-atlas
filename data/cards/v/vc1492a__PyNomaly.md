@@ -44,13 +44,13 @@ Python 3 库，实现 Kriegel 等人提出的 LoOP（Local Outlier Probabilities
 
 ```mermaid
 xychart-beta
-    title "vc1492a/PyNomaly 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "vc1492a/PyNomaly 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 329 --> 332
-    line [331, 330, 331, 331]
+    line [330, 331, 331]
 ```
 
-2026-11-02 331 → 2026-12-05 331（+0）
+2026-11-06 330 → 2026-12-06 331（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DouglasLafortune7668/coregold-usdt-vcc-global-ai-standards-team-saas-procurement-guide 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "DouglasLafortune7668/coregold-usdt-vcc-global-ai-standards-team-saas-procurement-guide 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 118
-    line [11, 24, 41, 58, 87, 102, 109]
+    line [11, 24, 41, 58, 87, 102, 109, 109]
 ```
 
-2026-11-27 11 → 2026-12-05 109（+98）
+2026-11-27 11 → 2026-12-06 109（+98）
 
 
 ---

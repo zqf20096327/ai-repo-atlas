@@ -1,6 +1,6 @@
 # sunls24/nextai
 
-⭐ 22 · TypeScript · 推送 2025-12-09 · [GitHub](https://github.com/sunls24/nextai) · [官网](https://next.sunls.de) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 Next.js 的 AI 聊天程序，支持函数调用与联网搜索**
 

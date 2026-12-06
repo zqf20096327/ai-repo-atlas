@@ -45,12 +45,12 @@ PRAXO-CORE 的 Nim 语言实现（v0.8.0，MIT 许可），提供原生 agent lo
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-nim 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-05 3（+0）
+2026-11-29 3 → 2026-12-06 3（+0）
 
 
 ---

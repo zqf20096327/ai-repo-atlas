@@ -1,6 +1,6 @@
 # daac-tools/rucrf
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/daac-tools/rucrf) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/daac-tools/rucrf) · 组织维护
 
 **纯 Rust 实现的 CRF 训练与估计库**
 
@@ -45,12 +45,12 @@ rucrf 提供 Rust 语言编写的条件随机场（CRF）训练器与估计器�
 ```mermaid
 xychart-beta
     title "daac-tools/rucrf 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-12-06"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-29 13 → 2026-12-05 13（+0）
+2026-11-29 13 → 2026-12-06 13（+0）
 
 
 ---

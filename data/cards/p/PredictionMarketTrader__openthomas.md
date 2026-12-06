@@ -1,6 +1,6 @@
 # PredictionMarketTrader/openthomas
 
-⭐ 25 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/PredictionMarketTrader/openthomas) · [官网](https://openthomas.com) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/PredictionMarketTrader/openthomas) · [官网](https://openthomas.com) · 组织维护
 
 **自主交易气象预测市场的 AI agent（Kalshi/Polymarket）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PredictionMarketTrader/openthomas 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-02 25 → 2026-12-05 25（+0）
+2026-11-06 25 → 2026-12-06 26（+1）
 
 
 ---

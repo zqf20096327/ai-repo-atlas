@@ -1,6 +1,6 @@
 # juanqui/decidra
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/juanqui/decidra) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 vllm-sr/d3-turbo 单一模型的原生 CUDA 推理引擎**
 
@@ -11,7 +11,7 @@ Decidra 是为 vllm-sr/d3-turbo（26.1B Qwen3.5 混合决策模型）专用构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

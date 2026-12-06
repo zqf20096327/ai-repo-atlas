@@ -1,6 +1,6 @@
 # rwth-acis/Virtual-Agents-Framework
 
-⭐ 25 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rwth-acis/Virtual-Agents-Framework) · [官网](https://rwth-acis.github.io/Virtual-Agents-Framework/) · 组织维护
+⭐ 25 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rwth-acis/Virtual-Agents-Framework) · [官网](https://rwth-acis.github.io/Virtual-Agents-Framework/) · 组织维护
 
 **Unity 虚拟智能体（NPC）创建框架，提供架构、资源与示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rwth-acis/Virtual-Agents-Framework 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-02 25 → 2026-12-05 25（+0）
+2026-11-06 25 → 2026-12-06 25（+0）
 
 
 ---

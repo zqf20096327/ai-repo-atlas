@@ -46,12 +46,12 @@ Flowith 官方发布的 agent 接入分发仓库：为 Claude Code、Codex、Cur
 ```mermaid
 xychart-beta
     title "flowith-ai/canvas-cowork 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 38 --> 42
     line [39, 41, 41]
 ```
 
-2026-11-02 39 → 2026-12-05 41（+2）
+2026-11-06 39 → 2026-12-06 41（+2）
 
 
 ---

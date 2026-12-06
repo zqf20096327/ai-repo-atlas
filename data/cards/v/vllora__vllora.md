@@ -1,6 +1,6 @@
 # vllora/vllora
 
-⭐ 810 · Rust · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/vllora/vllora) · [官网](https://vllora.dev) · 组织维护
+⭐ 809 · Rust · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/vllora/vllora) · [官网](https://vllora.dev) · 组织维护
 
 **AI Agent 实时调试网关：OpenAI 兼容代理收集调用追踪**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vllora/vllora 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05"]
+    title "vllora/vllora 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-15", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-06"]
     y-axis "stars" 808 --> 812
-    line [810, 811, 810, 809, 810, 811, 810]
+    line [810, 811, 810, 809, 810, 811, 810, 809]
 ```
 
-2026-11-02 810 → 2026-12-05 810（+0）
+2026-11-06 810 → 2026-12-06 809（-1）
 
 
 ---

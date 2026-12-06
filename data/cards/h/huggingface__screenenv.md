@@ -1,6 +1,6 @@
 # huggingface/screenenv
 
-⭐ 462 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/screenenv) · 组织维护
+⭐ 461 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/screenenv) · 组织维护
 
 **给开发者的 Docker 隔离桌面沙箱库，供 GUI 自动化与 AI 操控**
 
@@ -46,12 +46,12 @@ Hugging Face 出品的 Python 库，通过 Docker 容器提供沙箱化的 Ubunt
 ```mermaid
 xychart-beta
     title "huggingface/screenenv 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-06"]
     y-axis "stars" 458 --> 463
-    line [459, 460, 461, 462, 462]
+    line [459, 460, 461, 462, 461]
 ```
 
-2026-11-02 459 → 2026-12-05 462（+3）
+2026-11-06 459 → 2026-12-06 461（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # erikarbaiza/aegis-privacy-shield
 
-⭐ 3 · HTML · MIT · 推送 2026-10-25 · [GitHub](https://github.com/erikarbaiza/aegis-privacy-shield) · [官网](https://erikarbaiza.github.io/aegis-privacy-shield/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器扩展：向 ChatGPT/Claude/Gemini 发送前替换个人数据与密钥**
 
@@ -11,7 +11,7 @@ Chrome/Edge 浏览器扩展，在消息发出前把敏感数据替换为占位�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,10 +1,10 @@
 # agents-io/PokeClaw
 
-⭐ 1,183 · Kotlin · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/agents-io/PokeClaw) · 个人维护
+⭐ 1,183 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/agents-io/PokeClaw) · 个人维护 · 中文 README
 
-**端侧 Gemma 4 驱动的 Android 手机 AI 自动化应用**
+**在安卓手机本机运行 LLM 控制手机的 AI 代理应用**
 
-开源 Android 应用，在手机上本地运行 Gemma 4（经 LiteRT-LM，原生 tool calling），由模型读取屏幕文本表示、自主选择工具（tap/swipe/input_text/send_message 等）完成跨应用操作；Local 模式无需账号或 API key，也支持可选云端模型处理更复杂任务。含 WhatsApp 联系人监控自动回复、通知摘要、剪贴板解释等任务，已在 Pixel 8 Pro 上做真机 QA（本地 quick-task 4/4，云端 GPT-4.1 18/20）。当前公开版本自述为 local-first 原型，纯 CPU 设备冷启动较慢（约 45 秒至 2 分多钟）。
+开源 Android 应用，将手机变为可由 AI 操作的设备：本机运行 Gemma 4（LiteRT-LM 原生工具调用），模型读取屏幕文本表示，自主从 tap/swipe/type/open_app 等工具集中选择并链式执行任务；Local 模式无需账号与 API key，另提供可选云模型处理复杂任务。文档给出 Pixel 8 Pro 实机基准（GPT-4.1 云模式 18/20 通过，本地 E2B 4/4 通过）并声明当前公开版本为 local-first 原型，面向更广设备兼容与通用技能扩展仍在推进。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 本地 Gemma 4 经 LiteRT-LM 运行，Local 模式无需账号或 API key
-- 9 个通用工具（tap/swipe/input_text/send_message/auto_reply 等）由模型自主选择与串联
-- 支持可选云端模型执行更强任务，同一 harness 下本地/云端可切换
-- 真机 QA 数据：Pixel 8 Pro 上本地 quick-task 4/4，云端 GPT-4.1 18/20
+- 本机运行 Gemma 4 E2B，Local 模式无需账号与 API key
+- 模型自主从 tap/swipe/send_message/auto_reply 等工具集中选择并链式执行
+- 支持 WhatsApp 监控与基于上下文的自动回复
+- 提供 Pixel 8 Pro 实机 CPU/GPU 基准数据
 
 ## 适用场景
 
-- 让 AI 在手机上代我发消息、装应用、查设置等跨应用操作
-- 监控指定联系人并用本地模型按上下文自动回复 WhatsApp
-- 在不联网、不配 API key 的前提下让 AI 读取屏幕并完成手机任务
+- 让 AI 在手机上代为执行跨应用任务（发消息、装应用、搜索）
+- 离线环境下在手机本地完成通知摘要、剪贴板解释等任务
+- 监控特定联系人并自动生成上下文相关回复
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L11: **PokeClaw**, also known as **PocketClaw**, is an open-source Android app for AI phone automation.
 > L13: It can run Gemma 4 on-device for local, private phone control, and it also supports optional cloud models when you 
-> L192: PokeClaw gives a small on-device LLM a set of tools (tap, swipe, type, open app, send message, enable auto-reply, 
-> L194: Local execution runs via LiteRT-LM with native tool calling. In Local mode, the model runs on-device.
+> L194: PokeClaw gives a small on-device LLM a set of tools (tap, swipe, type, open app, send message, enable auto-reply, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agents-io/PokeClaw 星数(近 23 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 1111 --> 1189
-    line [1136, 1117, 1148, 1152, 1153, 1154, 1155, 1157, 1158, 1162, 1163, 1164, 1165, 1167, 1168, 1171, 1176, 1179, 1181, 1180, 1181, 1182, 1183]
+    line [1117, 1148, 1152, 1153, 1154, 1155, 1157, 1158, 1162, 1163, 1164, 1165, 1167, 1168, 1171, 1176, 1179, 1181, 1180, 1181, 1182, 1183, 1183]
 ```
 
-2026-11-02 1,136 → 2026-12-05 1,183（+47）
+2026-11-06 1,117 → 2026-12-06 1,183（+66）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `592fc96701bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b5a4a75e57fb` · [字段定义](../../DATASET.md)*

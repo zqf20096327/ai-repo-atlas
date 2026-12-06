@@ -1,6 +1,6 @@
 # alizahidraja/isnad
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/alizahidraja/isnad) · [官网](http://isnadhq.com) · 个人维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/alizahidraja/isnad) · [官网](http://isnadhq.com) · 个人维护
 
 **为 LLM 管线中的声明传输链评级溯源的审计库**
 
@@ -46,12 +46,12 @@ ISNAD 记录一条声明在 AI 管线中经过的传输者链（scraper、模型
 ```mermaid
 xychart-beta
     title "alizahidraja/isnad 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-20", "2026-11-22", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 53, 54, 54]
+    x-axis ["2026-11-06", "2026-11-20", "2026-11-22", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 52 --> 56
+    line [53, 54, 53, 54, 55]
 ```
 
-2026-11-02 53 → 2026-12-05 54（+1）
+2026-11-06 53 → 2026-12-06 55（+2）
 
 
 ---

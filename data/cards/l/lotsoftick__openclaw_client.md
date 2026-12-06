@@ -45,13 +45,13 @@ React 19 + Vite 前端与 Express + TypeORM + SQLite 单服务器组成的 Web �
 
 ```mermaid
 xychart-beta
-    title "lotsoftick/openclaw_client 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "lotsoftick/openclaw_client 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 252 --> 255
-    line [253, 254, 253, 253]
+    line [254, 253, 253]
 ```
 
-2026-11-02 253 → 2026-12-05 253（+0）
+2026-11-06 254 → 2026-12-06 253（-1）
 
 
 ---

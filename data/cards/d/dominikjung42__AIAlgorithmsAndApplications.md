@@ -1,6 +1,6 @@
 # dominikjung42/AIAlgorithmsAndApplications
 
-⭐ 60 · Jupyter Notebook · 推送 2026-11-06 · [GitHub](https://github.com/dominikjung42/AIAlgorithmsAndApplications) · 组织维护
+⭐ 61 · Jupyter Notebook · 推送 2026-11-06 · [GitHub](https://github.com/dominikjung42/AIAlgorithmsAndApplications) · 组织维护
 
 **面向硕士生的 Python AI 算法课程教学材料（两学期）**
 
@@ -45,12 +45,12 @@ Darmstadt 理工大学自 2019 年开设的硕士课程教学仓库，为无或�
 ```mermaid
 xychart-beta
     title "dominikjung42/AIAlgorithmsAndApplications 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-02 60 → 2026-12-05 60（+0）
+2026-11-06 60 → 2026-12-06 61（+1）
 
 
 ---

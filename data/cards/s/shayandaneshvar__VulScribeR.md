@@ -1,6 +1,6 @@
 # shayandaneshvar/VulScribeR
 
-⭐ 30 · Java · 推送 2025-12-09 · [GitHub](https://github.com/shayandaneshvar/VulScribeR) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文官方仓库：用 RAG+LLM 生成漏洞样本做数据增强**
 

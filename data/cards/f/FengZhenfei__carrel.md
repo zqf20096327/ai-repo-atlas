@@ -1,10 +1,10 @@
 # FengZhenfei/carrel
 
-⭐ 794 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/FengZhenfei/carrel) · 个人维护 · 中文 README
+⭐ 770 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FengZhenfei/carrel) · 个人维护 · 中文 README
 
 **自托管的 AI agent 知识库：文档解析、检索与知识图谱**
 
-自托管的知识库服务，自动完成文档解析、索引与检索，并可选构建知识图谱；agent 通过其搜索 API 获取来源片段、图片与图谱事实后自行生成回答。提供 Standard（Qdrant/OpenSearch/Neo4j）与 Light（内嵌 LanceDB/DuckDB）两种部署版，内置 Web 控制台管理知识库、模型端点与任务，附带可安装到 Claude Code、Codex 等 agent 的搜索 skill。部署依赖 Docker Compose，模型服务需自行配置端点。
+Carrel 是面向 AI agent 的自托管知识库，自动化文档解析、索引与检索，可选构建知识图谱。agent 通过其 search API 获取原文片段、图片与图谱证据后自行生成回答。支持 PDF/Word/表格/代码等多种格式解析，混合检索（向量+关键词+图谱+视觉），保留来源、时间与冲突信息。Standard 版依赖 Qdrant/OpenSearch/Neo4j，Light 版用内嵌 LanceDB/DuckDB；Docker Compose 部署，附 Web 控制台与 Claude Code/Codex 可用的 search skill。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 混合检索：向量、关键词、图谱与视觉搜索及重排融合
-- 从文档提取实体、关系与事实，保留来源、时间与冲突标记
-- Standard/Light 两种存储版（Qdrant+OpenSearch+Neo4j 或内嵌 LanceDB+DuckDB）
-- 内置 carrel-search skill 与带 token 鉴权的搜索 API
+- 混合检索：向量、关键词、图谱与视觉搜索加 rank fusion
+- 知识图谱保留来源、时间信息与冲突指示，支持版本对比与修订
+- Standard（Qdrant/OpenSearch/Neo4j）与 Light（内嵌 LanceDB/DuckDB）两种部署版
+- 捆绑 carrel-search skill 接入 Claude Code 与 Codex
 
 ## 适用场景
 
-- 让 agent 检索产品文档、合同、会议记录等持续变化的文件
-- 为本地文档构建带来源溯源的知识图谱
-- 自托管环境下搭建 RAG 检索服务供多个 agent 调用
+- 让 agent 检索产品文档、研究报告、合同等不断更新的文件集合
+- 自托管场景下搭建带来源与时间信息的知识库
+- 为 agent 提供可追溯证据与知识图谱关系的检索服务
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L9: Carrel is a self-hosted knowledge base for AI agents. It automates document
-> L10: parsing, indexing, and retrieval, with optional knowledge graphs. Agents use
+> L17: search skill connects agents such as Claude
 > L39: - **Agent access:** search through an API, fetch surrounding text or original
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "FengZhenfei/carrel 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-27", "2026-12-04", "2026-12-05"]
+    title "FengZhenfei/carrel 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-27", "2026-12-04", "2026-12-06"]
     y-axis "stars" 429 --> 842
-    line [679, 463, 801, 803, 805, 804, 806, 807, 808, 799, 794, 794]
+    line [463, 801, 803, 805, 804, 806, 807, 808, 799, 794, 770]
 ```
 
-2026-11-02 679 → 2026-12-05 794（+115）
+2026-11-06 463 → 2026-12-06 770（+307）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `f36b7b6880fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9439975b58ae` · [字段定义](../../DATASET.md)*

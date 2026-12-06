@@ -1,6 +1,6 @@
 # juejin-cn/juejin-usage
 
-⭐ 162 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/juejin-cn/juejin-usage) · [官网](https://juejin.cn/aiusage/dashboard) · 组织维护 · 中文 README
+⭐ 162 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/juejin-cn/juejin-usage) · [官网](https://juejin.cn/aiusage/dashboard) · 组织维护 · 中文 README
 
 **追踪 AI 编码工具 Token 用量的桌面/CLI 工具，含云端排行榜**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "juejin-cn/juejin-usage 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05"]
+    title "juejin-cn/juejin-usage 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06"]
     y-axis "stars" 151 --> 163
-    line [156, 152, 158, 159, 160, 161, 160, 161, 162, 162]
+    line [152, 158, 159, 160, 161, 160, 161, 162, 162]
 ```
 
-2026-11-02 156 → 2026-12-05 162（+6）
+2026-11-06 152 → 2026-12-06 162（+10）
 
 
 ---

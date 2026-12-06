@@ -1,6 +1,6 @@
 # OpenRouterTeam/benchmark-harness
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/OpenRouterTeam/benchmark-harness) · [官网](https://openrouter.ai) · 组织维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/OpenRouterTeam/benchmark-harness) · [官网](https://openrouter.ai) · 组织维护
 
 **OpenRouter 的 LLM 基准评测运行框架，用于可复现测试**
 
@@ -45,13 +45,13 @@ OpenRouter 将其内部基准测试框架开源以保持透明：把各类基准
 
 ```mermaid
 xychart-beta
-    title "OpenRouterTeam/benchmark-harness 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-30", "2026-12-05"]
+    title "OpenRouterTeam/benchmark-harness 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-30", "2026-12-06"]
     y-axis "stars" 22 --> 29
-    line [24, 23, 24, 25, 26, 27, 28, 28]
+    line [23, 24, 25, 26, 27, 28, 28]
 ```
 
-2026-11-02 24 → 2026-12-05 28（+4）
+2026-11-06 23 → 2026-12-06 28（+5）
 
 
 ---

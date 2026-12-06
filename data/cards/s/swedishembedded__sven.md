@@ -1,6 +1,6 @@
 # swedishembedded/sven
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/swedishembedded/sven) · [官网](https://agentsven.com) · 组织维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/swedishembedded/sven) · [官网](https://agentsven.com) · 组织维护
 
 **Rust 编写的终端 AI agent：读码、执行命令、完成任务的 TUI 与 CI 运行器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "swedishembedded/sven 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-05"]
+    title "swedishembedded/sven 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-06"]
     y-axis "stars" 32 --> 36
-    line [34, 33, 35, 34, 34]
+    line [33, 35, 34, 34]
 ```
 
-2026-11-02 34 → 2026-12-05 34（+0）
+2026-11-06 33 → 2026-12-06 34（+1）
 
 
 ---

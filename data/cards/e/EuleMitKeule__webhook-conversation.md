@@ -45,12 +45,12 @@ Home Assistant 自定义集成，将外部 webhook 系统（如 n8n 工作流）
 ```mermaid
 xychart-beta
     title "EuleMitKeule/webhook-conversation 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-02 55 → 2026-12-05 56（+1）
+2026-11-06 55 → 2026-12-06 56（+1）
 
 
 ---

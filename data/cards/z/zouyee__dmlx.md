@@ -1,6 +1,6 @@
 # zouyee/dmlx
 
-⭐ 61 · Zig · MIT · 推送 2026-11-25 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
+⭐ 61 · Zig · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
 
 **Apple Silicon 上的本地 LLM 推理运行时，支持投机解码与超内存 MoE 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zouyee/dmlx 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-03", "2026-12-06"]
     y-axis "stars" 60 --> 63
     line [61, 62, 61, 61]
 ```
 
-2026-11-02 61 → 2026-12-05 61（+0）
+2026-11-06 61 → 2026-12-06 61（+0）
 
 
 ---

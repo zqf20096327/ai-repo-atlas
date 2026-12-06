@@ -46,12 +46,12 @@ Python 包，提供多个时间序列基础模型（LPTM、MOMENT、TimesFM、Ch
 ```mermaid
 xychart-beta
     title "AdityaLab/Samay 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-02 36 → 2026-12-05 36（+0）
+2026-11-06 36 → 2026-12-06 36（+0）
 
 
 ---

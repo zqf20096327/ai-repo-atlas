@@ -1,6 +1,6 @@
 # Sidiora-Labs/paxeer-monorepo
 
-⭐ 419 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Sidiora-Labs/paxeer-monorepo) · [官网](https://paxeer.network) · 组织维护
+⭐ 418 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Sidiora-Labs/paxeer-monorepo) · [官网](https://paxeer.network) · 组织维护
 
 **面向机器与用户的分布式支付与意图路由区块链网络**
 
@@ -45,12 +45,12 @@ Sidiora Labs 开发的 Paxeer X Network，核心为运行在 paxd 节点内的 L
 ```mermaid
 xychart-beta
     title "Sidiora-Labs/paxeer-monorepo 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 407 --> 556
-    line [544, 541, 540, 541, 439, 436, 435, 425, 421, 420, 419, 419]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 406 --> 556
+    line [544, 541, 540, 541, 439, 436, 435, 425, 421, 420, 419, 418]
 ```
 
-2026-11-02 544 → 2026-12-05 419（-125）
+2026-11-06 544 → 2026-12-06 418（-126）
 
 
 ---

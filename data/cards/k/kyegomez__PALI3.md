@@ -44,12 +44,12 @@ kyegomez 对论文 PaLI-3 (5B) 的 PyTorch 实现：SigLIP 对比预训练 ViT �
 ```mermaid
 xychart-beta
     title "kyegomez/PALI3 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 145 --> 147
     line [146, 146]
 ```
 
-2026-11-02 146 → 2026-12-05 146（+0）
+2026-11-06 146 → 2026-12-06 146（+0）
 
 
 ---

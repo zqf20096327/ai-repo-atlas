@@ -1,6 +1,6 @@
 # yamadashy/github-deepwiki-button
 
-⭐ 100 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yamadashy/github-deepwiki-button) · [官网](https://chromewebstore.google.com/detail/github-deepwiki-unofficia/agchcjkheangfiopepndmenabbaopnpp) · 个人维护
+⭐ 101 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yamadashy/github-deepwiki-button) · [官网](https://chromewebstore.google.com/detail/github-deepwiki-unofficia/agchcjkheangfiopepndmenabbaopnpp) · 个人维护
 
 **在 GitHub 仓库页添加一键跳转 DeepWiki 的浏览器扩展**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "yamadashy/github-deepwiki-button 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 98 --> 101
-    line [99, 100, 100]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 98 --> 102
+    line [99, 100, 101]
 ```
 
-2026-11-02 99 → 2026-12-05 100（+1）
+2026-11-06 99 → 2026-12-06 101（+2）
 
 
 ---

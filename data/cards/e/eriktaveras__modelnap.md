@@ -1,6 +1,6 @@
 # eriktaveras/modelnap
 
-⭐ 24 · Swift · MIT · 推送 2026-10-31 · [GitHub](https://github.com/eriktaveras/modelnap) · [官网](https://modelnap.com) · 个人维护
+⭐ 25 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/eriktaveras/modelnap) · [官网](https://modelnap.com) · 个人维护
 
 **macOS 菜单栏应用：一键开关 Ollama 并自动释放空闲模型内存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eriktaveras/modelnap 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-02 24 → 2026-12-05 24（+0）
+2026-11-06 24 → 2026-12-06 25（+1）
 
 
 ---

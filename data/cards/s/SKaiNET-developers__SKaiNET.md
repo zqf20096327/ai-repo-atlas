@@ -1,6 +1,6 @@
 # SKaiNET-developers/SKaiNET
 
-⭐ 59 · Kotlin · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
+⭐ 59 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
 
 **Kotlin Multiplatform AI 框架：张量引擎+NN DSL+编译导出**
 
@@ -46,13 +46,13 @@ SKaiNET 是一个基于 Kotlin Multiplatform 的 AI 框架核心引擎，提供�
 
 ```mermaid
 xychart-beta
-    title "SKaiNET-developers/SKaiNET 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-05"]
+    title "SKaiNET-developers/SKaiNET 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-12-06"]
     y-axis "stars" 56 --> 60
-    line [58, 57, 58, 59, 59]
+    line [57, 58, 59, 59]
 ```
 
-2026-11-02 58 → 2026-12-05 59（+1）
+2026-11-06 57 → 2026-12-06 59（+2）
 
 
 ---

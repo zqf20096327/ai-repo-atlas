@@ -1,6 +1,6 @@
 # 85599/KJStockScreener
 
-⭐ 12 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/85599/KJStockScreener) · [官网](https://kjstockscreener.streamlit.app/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/85599/KJStockScreener) · [官网](https://kjstockscreener.streamlit.app/) · 个人维护
 
 **面向 NSE 印度股市的 AI 选股器：突破扫描+AI 交易代理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "85599/KJStockScreener 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 9 --> 13
-    line [11, 10, 11, 12, 12]
+    title "85599/KJStockScreener 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-02 11 → 2026-12-05 12（+1）
+2026-11-06 10 → 2026-12-06 13（+3）
 
 
 ---

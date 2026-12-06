@@ -1,6 +1,6 @@
 # Krexind/quant-trading-toolkit
 
-⭐ 10 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Krexind/quant-trading-toolkit) · 个人维护
+⭐ 10 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Krexind/quant-trading-toolkit) · 个人维护
 
 **为量化交易者提供技术指标策略脚本与可插拔回测框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Krexind/quant-trading-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

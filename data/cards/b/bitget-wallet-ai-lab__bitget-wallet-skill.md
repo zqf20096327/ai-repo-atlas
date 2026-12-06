@@ -1,6 +1,6 @@
 # bitget-wallet-ai-lab/bitget-wallet-skill
 
-⭐ 264 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill) · [官网](https://web3.bitget.com) · 组织维护 · 中文 README
+⭐ 265 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill) · [官网](https://web3.bitget.com) · 组织维护 · 中文 README
 
 **给 AI agent 接入 Bitget Wallet 链上查询与兑换的技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bitget-wallet-ai-lab/bitget-wallet-skill 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 252 --> 265
-    line [259, 253, 258, 259, 261, 260, 262, 263, 264, 263, 264]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 252 --> 266
+    line [253, 258, 259, 261, 260, 262, 263, 264, 263, 264, 265]
 ```
 
-2026-11-02 259 → 2026-12-05 264（+5）
+2026-11-06 253 → 2026-12-06 265（+12）
 
 
 ---

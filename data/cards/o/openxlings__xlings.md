@@ -1,10 +1,10 @@
 # openxlings/xlings
 
-⭐ 619 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
+⭐ 619 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
 
-**多版本免 root 的通用软件包基础设施，含类 OS 隔离与 Agent 接口**
+**给开发者的通用包管理器：多版本并存、无 root、SubOS 隔离**
 
-面向开发者的跨平台（Linux/macOS/Windows）包管理与环境隔离基础设施：以统一 xpkg 格式从官方、第三方或自建索引安装任意版本软件，多版本并存共享负载，xlings use 切换；SubOS 提供命名环境，从 PATH 切换到无 root 沙箱（Linux 用 bwrap 隔离文件系统/进程/网络，macOS/Windows 仅隔离用户目录，非安全边界）；Luban 在其上提供整个 Linux 用户land、版本回滚与可启动镜像。内置面向 AI agent 的使用指南、XLINGS_AGENT_MODE=1 与 NDJSON 接口，并提供自检修复命令。
+xlings 是通用包基础设施：以统一 xpkg 格式从官方/第三方/自托管索引安装二进制、脚本与配置，支持任意版本并存与切换，多环境共享同一份文件。核心机制 SubOS 提供命名环境，从 PATH 切换到带私有网络的 rootless 沙箱；面向 AI agent 提供 --agent-skill-doc、NDJSON 接口与 XLINGS_AGENT_MODE；self doctor --fix 可自检修复。附 Luban 子项目：一条命令创建 rootless Linux 用户态，可导出镜像或以机器模式启动。限制：macOS/Windows 上 --sandbox 不是安全边界。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- xpkg 统一格式，多版本并存且 N 环境共享同一份负载
-- SubOS 命名环境：PATH 切换到无 root 沙箱（bwrap）
-- 面向 AI agent 的指南、agent 模式环境变量与 NDJSON 接口
-- Luban：无 root 的完整 Linux 用户land、世代回滚、可导出镜像
+- 任意版本并存安装，use 随时切换活跃版本
+- SubOS 命名环境：从 PATH 切换到带私有网络的 rootless 沙箱
+- Agent-ready：--agent-skill-doc、NDJSON 接口、有意义退出码
+- self doctor --fix 一次运行完成自检与修复
 
 ## 适用场景
 
-- 同一机器并行管理 gcc@16/gcc@11/node@24 等多套工具链
-- 团队用 workspace 声明统一的项目环境版本
-- 给 AI agent 或不受信代码提供隔离沙箱执行环境
-- 无 root 权限下运行完整 Linux 用户land（Luban）
+- 同一台机器并存并切换多个 gcc/node 工具链不冲突
+- 团队用 workspace 配置声明统一依赖版本
+- 把 AI agent 或不可信代码隔离运行在沙箱里
+- 无 root 环境创建并导出可启动的 Linux 系统镜像
 
 ## 场景标签
 
- · 领域:开发工具/软件基础设施
+ · 领域:开发工具/包管理基础设施
 
 ## 证据(README 行号)
 
-> L37: Using an AI agent? Tell it to run `xlings agent usage` — a complete guide
+> L3:  Universal package infrastructure with OS-like SubOS isolation.
 > L59: |**Agents**|`xlings subos exec`, exit codes that mean something, `XLINGS_AGENT_MODE=1`, and an NDJSON interface (`x
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openxlings/xlings 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 613 --> 620
-    line [614, 615, 616, 617, 618, 619, 619]
+    title "openxlings/xlings 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 614 --> 620
+    line [615, 616, 617, 618, 619, 619]
 ```
 
-2026-11-02 614 → 2026-12-05 619（+5）
+2026-11-06 615 → 2026-12-06 619（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `ee5d28189338` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `57b915fabd86` · [字段定义](../../DATASET.md)*

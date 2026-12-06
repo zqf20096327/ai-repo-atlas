@@ -46,12 +46,12 @@ MIR 2022 论文『Video Polyp Segmentation: A Deep Learning Perspective』的官
 ```mermaid
 xychart-beta
     title "GewelsJI/VPS 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 223 --> 225
     line [224, 224]
 ```
 
-2026-11-02 224 → 2026-12-05 224（+0）
+2026-11-06 224 → 2026-12-06 224（+0）
 
 
 ---

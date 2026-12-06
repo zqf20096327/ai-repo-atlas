@@ -1,6 +1,6 @@
 # garudust-org/garudust-agent
 
-⭐ 32 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/garudust-org/garudust-agent) · [官网](https://garudust-org.github.io/garudust-agent/) · 组织维护 · 中文 README
+⭐ 33 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/garudust-org/garudust-agent) · [官网](https://garudust-org.github.io/garudust-agent/) · 组织维护 · 中文 README
 
 **自托管 Rust AI agent 运行时：持久记忆、技能自改进、多平台消息**
 
@@ -44,13 +44,13 @@ Rust 编写的自托管 AI agent 运行时，约 10 MB 单二进制、无运行�
 
 ```mermaid
 xychart-beta
-    title "garudust-org/garudust-agent 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 29 --> 33
-    line [31, 30, 31, 32, 32]
+    title "garudust-org/garudust-agent 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-02 31 → 2026-12-05 32（+1）
+2026-11-06 30 → 2026-12-06 33（+3）
 
 
 ---

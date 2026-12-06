@@ -46,12 +46,12 @@ IRP 由一个 MCP 服务器与 CLI 组成，接入 Claude Code、Codex、Cursor 
 ```mermaid
 xychart-beta
     title "Noshadi-sec/irp 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-02 3 → 2026-12-05 3（+0）
+2026-11-06 3 → 2026-12-06 3（+0）
 
 
 ---

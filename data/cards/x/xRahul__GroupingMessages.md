@@ -1,6 +1,6 @@
 # xRahul/GroupingMessages
 
-⭐ 20 · Java · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/xRahul/GroupingMessages) · [官网](https://github.com/xRahul/GroupingMessages/releases/latest) · 个人维护
+⭐ 20 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xRahul/GroupingMessages) · [官网](https://github.com/xRahul/GroupingMessages/releases/latest) · 个人维护
 
 **自动将短信归入自定义类别的 Android 应用（端侧学习）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xRahul/GroupingMessages 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-02 20 → 2026-12-05 20（+0）
+2026-11-06 20 → 2026-12-06 20（+0）
 
 
 ---

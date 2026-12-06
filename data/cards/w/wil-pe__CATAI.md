@@ -1,6 +1,6 @@
 # wil-pe/CATAI
 
-⭐ 62 · Swift · 推送 2026-05-27 · [GitHub](https://github.com/wil-pe/CATAI) · [官网](https://github.com/wil-pe/CATAI/releases/latest) · 个人维护
+⭐ 61 · Swift · 推送 2026-05-27 · [GitHub](https://github.com/wil-pe/CATAI) · [官网](https://github.com/wil-pe/CATAI/releases/latest) · 个人维护
 
 **带本地 AI 聊天与多猫辩论的 macOS 桌面宠物应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wil-pe/CATAI 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 60 --> 63
+    line [62, 61]
 ```
 
-2026-11-02 62 → 2026-12-05 62（+0）
+2026-11-06 62 → 2026-12-06 61（-1）
 
 
 ---

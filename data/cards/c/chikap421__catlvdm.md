@@ -46,12 +46,12 @@ ICLR 2026 论文 CAT-LVDM 的参考代码：通过嵌入级（BCNI/SACN/Gaussian
 ```mermaid
 xychart-beta
     title "chikap421/catlvdm 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

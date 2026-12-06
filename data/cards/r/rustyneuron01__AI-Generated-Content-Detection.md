@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rustyneuron01/AI-Generated-Content-Detection 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "rustyneuron01/AI-Generated-Content-Detection 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 89 --> 92
-    line [91, 90, 91, 91]
+    line [90, 91, 91]
 ```
 
-2026-11-02 91 → 2026-12-05 91（+0）
+2026-11-06 90 → 2026-12-06 91（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # christiandoxa/prodex
 
-⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/christiandoxa/prodex) · [官网](https://github.com/christiandoxa/prodex/releases) · 个人维护
+⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/christiandoxa/prodex) · [官网](https://github.com/christiandoxa/prodex/releases) · 个人维护
 
 **为多账号 Codex CLI 用户提供配额轮换与多供应商接入的包装器**
 
@@ -46,12 +46,12 @@ Prodex 是 Codex CLI 的包装层与 OpenAI 兼容网关：管理多个持久化
 ```mermaid
 xychart-beta
     title "christiandoxa/prodex 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 60 --> 64
     line [61, 62, 63, 63]
 ```
 
-2026-11-02 61 → 2026-12-05 63（+2）
+2026-11-06 61 → 2026-12-06 63（+2）
 
 
 ---

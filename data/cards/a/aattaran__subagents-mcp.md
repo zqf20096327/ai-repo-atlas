@@ -1,6 +1,6 @@
 # aattaran/subagents-mcp
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aattaran/subagents-mcp) · [官网](https://glama.ai/mcp/servers/aattaran/subagents-mcp) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aattaran/subagents-mcp) · [官网](https://glama.ai/mcp/servers/aattaran/subagents-mcp) · 个人维护
 
 **把多个订阅 CLI 与本地 Ollama 模型经 MCP 接入 Claude Code/claude.ai**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aattaran/subagents-mcp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-04", "2026-12-06"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-04 5 → 2026-12-05 5（+0）
+2026-12-04 5 → 2026-12-06 6（+1）
 
 
 ---

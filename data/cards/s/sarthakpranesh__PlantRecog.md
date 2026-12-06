@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sarthakpranesh/PlantRecog 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 128 --> 131
-    line [129, 130, 130]
+    title "sarthakpranesh/PlantRecog 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 129 --> 131
+    line [130, 130]
 ```
 
-2026-11-02 129 → 2026-12-05 130（+1）
+2026-11-06 130 → 2026-12-06 130（+0）
 
 
 ---

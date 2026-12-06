@@ -1,6 +1,6 @@
 # mitkox/harness-opt
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/mitkox/harness-opt) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/mitkox/harness-opt) · 个人维护
 
 **本地编码 agent 配置的评测与优化 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mitkox/harness-opt 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 11（-1）
 
 
 ---

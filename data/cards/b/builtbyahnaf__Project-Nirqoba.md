@@ -1,6 +1,6 @@
 # builtbyahnaf/Project-Nirqoba
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/builtbyahnaf/Project-Nirqoba) · 个人维护
+⭐ 3 · C++ · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/builtbyahnaf/Project-Nirqoba) · 个人维护
 
 **静态类型通用编程语言，统一系统/数值/AI 开发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "builtbyahnaf/Project-Nirqoba 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-28", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-05 3（+0）
+2026-11-28 3 → 2026-12-06 3（+0）
 
 
 ---

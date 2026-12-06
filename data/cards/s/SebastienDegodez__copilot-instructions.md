@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SebastienDegodez/copilot-instructions 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 198 --> 200
     line [199, 199]
 ```
 
-2026-11-02 199 → 2026-12-05 199（+0）
+2026-11-06 199 → 2026-12-06 199（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chopratejas/headroom-zed 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-12-05"]
-    y-axis "stars" 66 --> 70
-    line [69, 68, 67, 67]
+    title "chopratejas/headroom-zed 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
+    y-axis "stars" 66 --> 69
+    line [68, 67, 67]
 ```
 
-2026-11-02 69 → 2026-12-05 67（-2）
+2026-11-06 68 → 2026-12-06 67（-1）
 
 
 ---

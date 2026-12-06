@@ -42,6 +42,18 @@
 > L59: ## 13 Exposed MCP Tools
 > L111: |**iPhone 系统能力 MCP**（当前项目）|`oxmumu3/dot-iphone-mcp`|零中心服务器让电脑 AI Agent 直连 iPhone 日历/提醒/健康/捷径与灵动岛审批|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oxmumu3/dot-iphone-mcp 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `faaac1407b71` · [字段定义](../../DATASET.md)*

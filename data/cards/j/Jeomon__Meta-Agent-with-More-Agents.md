@@ -40,6 +40,18 @@
 > L5: **Meta Agent with More Agents** is a project designed to dynamically delegate complex queries to specialized AI agen
 > L44: - **Dynamic Task Delegation:** Automatically assigns sub-tasks to specialized agents based on task type and complex
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jeomon/Meta-Agent-with-More-Agents 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-12-05 49 → 2026-12-06 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `716507b8a53e` · [字段定义](../../DATASET.md)*

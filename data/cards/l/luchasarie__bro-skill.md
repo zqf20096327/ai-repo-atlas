@@ -41,6 +41,18 @@
 > L17: It's one markdown file. The whole skill is `SKILL.md`.
 > L21: Works with any agent that reads the Agent Skills format — and ships thin slash-command wrappers where a skill alone
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luchasarie/bro-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 490 --> 492
+    line [491, 491]
+```
+
+2026-12-05 491 → 2026-12-06 491（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `89bab595e152` · [字段定义](../../DATASET.md)*

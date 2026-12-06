@@ -1,6 +1,6 @@
 # actionagentai/openclaw-dashboard
 
-⭐ 18 · TypeScript · MIT · 推送 2026-04-20 · [GitHub](https://github.com/actionagentai/openclaw-dashboard) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-04-20 · [GitHub](https://github.com/actionagentai/openclaw-dashboard) · 组织维护
 
 **OpenClaw AI 网关的 Web 可视化管理面板，全程支持语音输入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "actionagentai/openclaw-dashboard 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-02 18 → 2026-12-05 18（+0）
+2026-11-06 18 → 2026-12-06 17（-1）
 
 
 ---

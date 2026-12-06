@@ -1,6 +1,6 @@
 # 2233admin/obsidian-llm-wiki
 
-⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/2233admin/obsidian-llm-wiki) · [官网](https://github.com/2233admin/obsidian-llm-wiki/wiki) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/2233admin/obsidian-llm-wiki) · [官网](https://github.com/2233admin/obsidian-llm-wiki/wiki) · 个人维护 · 中文 README
 
 **把团队研究资料编译成可审查 Obsidian 知识库的 MCP 工具链**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "2233admin/obsidian-llm-wiki 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
+    title "2233admin/obsidian-llm-wiki 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
     y-axis "stars" 35 --> 40
-    line [37, 36, 38, 39, 39]
+    line [36, 38, 39, 39]
 ```
 
-2026-11-02 37 → 2026-12-05 39（+2）
+2026-11-06 36 → 2026-12-06 39（+3）
 
 
 ---

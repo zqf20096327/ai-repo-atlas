@@ -1,6 +1,6 @@
 # sigee-min/ashfox
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sigee-min/ashfox) · [官网](https://ashfox.io) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sigee-min/ashfox) · [官网](https://ashfox.io) · 个人维护
 
 **面向游戏开发者与编码 agent 的确定性资产即代码编译器**
 
@@ -45,12 +45,12 @@ Ashfox 提供一种 `.ashfox` 源文件格式与配套 CLI，覆盖模型、建�
 ```mermaid
 xychart-beta
     title "sigee-min/ashfox 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-30", "2026-12-06"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-30 35 → 2026-12-05 35（+0）
+2026-11-30 35 → 2026-12-06 35（+0）
 
 
 ---

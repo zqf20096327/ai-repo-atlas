@@ -1,6 +1,6 @@
 # ParamTatva-org/sanskrit
 
-⭐ 17 · Python · 推送 2025-12-09 · [GitHub](https://github.com/ParamTatva-org/sanskrit) · [官网](https://mantr.net) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向梵语原生输入的 62M 参数开源多模态基础模型及权重**
 

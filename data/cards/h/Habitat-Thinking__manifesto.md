@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Habitat-Thinking/manifesto 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-05"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 12]
+    title "Habitat-Thinking/manifesto 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-10-31 10 → 2026-12-05 12（+2）
+2026-11-01 12 → 2026-12-06 12（+0）
 
 
 ---

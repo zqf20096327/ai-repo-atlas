@@ -1,6 +1,6 @@
 # ddshif/TALA
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ddshif/TALA) · [官网](https://ddshif.github.io/TALA/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ddshif/TALA) · [官网](https://ddshif.github.io/TALA/) · 个人维护
 
 **科研用循环 Transformer 注意力架构：共享 token 潜变量压缩 KV 缓存**
 
@@ -40,6 +40,18 @@ TALA 是一种注意力机制与模型架构的实现及其配套训练/评测�
 > L1: # TALA: Token-Anchored Latent Attention
 > L17: - **~12× KV cache compression, 28.4% fewer training FLOPs, and better quality** than vanilla looped Transformers (~
 > L113: The repository contains model, training, and evaluation code, result-free
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ddshif/TALA 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-05 11 → 2026-12-06 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # madcodeorg/nota
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/madcodeorg/nota) · [官网](https://thenota.app) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/madcodeorg/nota) · [官网](https://thenota.app) · 组织维护
 
 **本地优先的笔记/白板/会议转写桌面工作区**
 
@@ -44,13 +44,13 @@ Nota 是基于 Electron 的本地优先桌面应用，整合文档、白板、�
 
 ```mermaid
 xychart-beta
-    title "madcodeorg/nota 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-05"]
+    title "madcodeorg/nota 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-06"]
     y-axis "stars" 9 --> 13
-    line [11, 10, 11, 12, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-02 11 → 2026-12-05 12（+1）
+2026-11-06 10 → 2026-12-06 12（+2）
 
 
 ---

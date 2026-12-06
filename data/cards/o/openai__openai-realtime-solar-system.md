@@ -44,13 +44,13 @@ OpenAI 官方演示项目，展示如何通过 Realtime API 与 WebRTC 集成，
 
 ```mermaid
 xychart-beta
-    title "openai/openai-realtime-solar-system 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-05"]
+    title "openai/openai-realtime-solar-system 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05", "2026-12-06"]
     y-axis "stars" 513 --> 520
-    line [514, 517, 518, 519]
+    line [514, 517, 518, 519, 519]
 ```
 
-2026-11-02 514 → 2026-12-05 519（+5）
+2026-11-06 514 → 2026-12-06 519（+5）
 
 
 ---

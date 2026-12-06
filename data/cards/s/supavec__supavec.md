@@ -1,6 +1,6 @@
 # supavec/supavec
 
-⭐ 1,240 · TypeScript · Apache-2.0 · 推送 2025-12-28 · [GitHub](https://github.com/supavec/supavec) · [官网](https://www.supavec.com) · 个人维护
+⭐ 1,239 · TypeScript · Apache-2.0 · 推送 2025-12-28 · [GitHub](https://github.com/supavec/supavec) · [官网](https://www.supavec.com) · 个人维护
 
 **开源 RAG 即服务平台：向量搜索与聊天 API，自称 Carbon.ai 替代**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "supavec/supavec 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
+    title "supavec/supavec 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
     y-axis "stars" 1236 --> 1242
-    line [1240, 1237, 1241, 1240, 1240]
+    line [1237, 1241, 1240, 1239]
 ```
 
-2026-11-02 1,240 → 2026-12-05 1,240（+0）
+2026-11-06 1,237 → 2026-12-06 1,239（+2）
 
 
 ---

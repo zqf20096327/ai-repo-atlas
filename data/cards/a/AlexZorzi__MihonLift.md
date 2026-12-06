@@ -41,6 +41,18 @@
 > L31: - **Models**: Real-CUGAN SE is built in. Real-CUGAN Pro, Real-ESRGAN animevideov3, SPAN NomosUni,
 > L85: 3. A model sharpens every page on the GPU or NPU. Nothing is uploaded.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlexZorzi/MihonLift 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5638004f6989` · [字段定义](../../DATASET.md)*

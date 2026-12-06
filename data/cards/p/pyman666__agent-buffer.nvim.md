@@ -41,6 +41,18 @@
 > L8: Neovim's native mechanisms. The plugin only adds a handful of Agent-oriented defaults, lifecycle
 > L25: **Popular Agent profiles are built in, out of the box** (no hand-writing): `pi`, `claude`, `opencode`, `codex`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pyman666/agent-buffer.nvim 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `864882c984f7` · [字段定义](../../DATASET.md)*

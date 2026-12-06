@@ -45,12 +45,12 @@ GD-VAEs（Geometric Dynamic Variational Autoencoders）是一套面向非线性�
 ```mermaid
 xychart-beta
     title "gd-vae/gd-vae 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
     y-axis "stars" 36 --> 39
     line [38, 37, 37]
 ```
 
-2026-11-02 38 → 2026-12-05 37（-1）
+2026-11-06 38 → 2026-12-06 37（-1）
 
 
 ---

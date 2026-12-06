@@ -1,6 +1,6 @@
 # amagimedia/avplumber
 
-⭐ 53 · C++ · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/amagimedia/avplumber) · 组织维护
+⭐ 53 · C++ · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/amagimedia/avplumber) · 组织维护
 
 **给流媒体开发者用的基于 libav 的实时处理图框架**
 
@@ -46,13 +46,13 @@ avplumber 是一个基于有向无环图的实时音视频处理框架，节点�
 
 ```mermaid
 xychart-beta
-    title "amagimedia/avplumber 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-05"]
+    title "amagimedia/avplumber 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
     y-axis "stars" 49 --> 54
-    line [52, 50, 52, 53, 53]
+    line [50, 52, 53, 53]
 ```
 
-2026-11-02 52 → 2026-12-05 53（+1）
+2026-11-06 50 → 2026-12-06 53（+3）
 
 
 ---

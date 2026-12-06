@@ -1,6 +1,6 @@
 # jla524/fromthetensor
 
-⭐ 1,078 · 推送 2026-04-05 · [GitHub](https://github.com/jla524/fromthetensor) · 个人维护
+⭐ 1,079 · 推送 2026-04-05 · [GitHub](https://github.com/jla524/fromthetensor) · 个人维护
 
 **10 周深度学习课程大纲：从张量到 Stable Diffusion 的论文实现路线**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jla524/fromthetensor 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-21", "2026-12-06"]
     y-axis "stars" 1077 --> 1082
-    line [1081, 1078, 1078]
+    line [1081, 1078, 1079]
 ```
 
-2026-11-02 1,081 → 2026-12-05 1,078（-3）
+2026-11-06 1,081 → 2026-12-06 1,079（-2）
 
 
 ---

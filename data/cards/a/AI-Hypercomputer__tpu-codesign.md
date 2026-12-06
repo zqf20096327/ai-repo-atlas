@@ -1,6 +1,6 @@
 # AI-Hypercomputer/tpu-codesign
 
-⭐ 106 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/AI-Hypercomputer/tpu-codesign) · [官网](https://ai-hypercomputer.github.io/tpu-codesign/) · 组织维护
+⭐ 112 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/AI-Hypercomputer/tpu-codesign) · [官网](https://ai-hypercomputer.github.io/tpu-codesign/) · 组织维护
 
 **面向 TPU 用户的模型架构设计与优化指南文档**
 
@@ -46,12 +46,12 @@ Google 维护的在线指南，提供面向 Google Cloud TPU（Ironwood/TPU v7x 
 ```mermaid
 xychart-beta
     title "AI-Hypercomputer/tpu-codesign 星数(近 13 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 0 --> 116
-    line [4, 18, 72, 88, 91, 93, 97, 101, 102, 104, 105, 106, 106]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 0 --> 122
+    line [4, 18, 72, 88, 91, 93, 97, 101, 102, 104, 105, 106, 112]
 ```
 
-2026-11-16 4 → 2026-12-05 106（+102）
+2026-11-16 4 → 2026-12-06 112（+108）
 
 
 ---

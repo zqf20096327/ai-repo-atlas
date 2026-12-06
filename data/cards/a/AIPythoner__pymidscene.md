@@ -46,12 +46,12 @@ Midscene.js 的 Python 实现：以自然语言描述代替 CSS 选择器/XPath 
 ```mermaid
 xychart-beta
     title "AIPythoner/pymidscene 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-02 19 → 2026-12-05 19（+0）
+2026-11-06 19 → 2026-12-06 19（+0）
 
 
 ---

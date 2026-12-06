@@ -1,6 +1,6 @@
 # beetlebugorg/ztk
 
-⭐ 3 · Zig · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/beetlebugorg/ztk) · [官网](https://beetlebug.org/ztk/) · 个人维护
+⭐ 3 · Zig · BSD-2-Clause · 推送 2026-12-05 · [GitHub](https://github.com/beetlebugorg/ztk) · [官网](https://beetlebug.org/ztk/) · 个人维护
 
 **供 AI agent 查看与操作的 Tk 兼容 GUI 工具包**
 
@@ -41,6 +41,18 @@
 > L3: **Modern Tk for every screen.** Write one script. Get a fast, smooth app for desktop, phone, and the web.
 > L45: - **Made for agents.** An agent can see the window, read each widget, and click in it, with no display.
 > L94: **This project is 100% AI-driven, on purpose.** AI agents write the code, the tests, and the docs. A person sets th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beetlebugorg/ztk 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

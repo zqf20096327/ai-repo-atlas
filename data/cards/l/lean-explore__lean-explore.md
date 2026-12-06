@@ -1,6 +1,6 @@
 # lean-explore/lean-explore
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lean-explore/lean-explore) · [官网](https://www.leanexplore.com/) · 个人维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/lean-explore/lean-explore) · [官网](https://www.leanexplore.com/) · 个人维护
 
 **Lean 4 声明的语义搜索引擎，含 MCP 服务与插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lean-explore/lean-explore 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-20", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-20", "2026-12-02", "2026-12-06"]
     y-axis "stars" 81 --> 85
     line [82, 83, 84, 84]
 ```
 
-2026-11-02 82 → 2026-12-05 84（+2）
+2026-11-06 82 → 2026-12-06 84（+2）
 
 
 ---

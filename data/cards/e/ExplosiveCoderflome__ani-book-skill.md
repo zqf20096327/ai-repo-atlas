@@ -1,6 +1,6 @@
 # ExplosiveCoderflome/ani-book-skill
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://www.agensi.io/skills/produce-long-form-novel-one-sentence-to-a-chinese-novel) · 个人维护 · 中文 README
+⭐ 126 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://www.agensi.io/skills/produce-long-form-novel-one-sentence-to-a-chinese-novel) · 个人维护 · 中文 README
 
 **面向中文长篇小说作者的 Codex 写作 Skill**
 
@@ -47,12 +47,12 @@ Ani Book Skill 是一个安装到 Codex 的创作流程 Skill：把开书选题�
 ```mermaid
 xychart-beta
     title "ExplosiveCoderflome/ani-book-skill 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-12-04", "2026-12-06"]
+    y-axis "stars" 124 --> 127
+    line [125, 126]
 ```
 
-2026-12-04 125 → 2026-12-05 125（+0）
+2026-12-04 125 → 2026-12-06 126（+1）
 
 
 ---

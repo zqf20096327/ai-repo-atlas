@@ -1,6 +1,6 @@
 # jdjwi/personal-agent
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jdjwi/personal-agent) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jdjwi/personal-agent) · 个人维护
 
 **自托管的聊天群组 AI 代理，先适配 KakaoTalk**
 
@@ -40,6 +40,18 @@
 
 > L8: 메신저 단톡방에 사람처럼 초대해서 쓰는 **셀프호스팅 개인·팀 AI 에이전트**입니다. 지금은 카카오톡을 지원하고, 다른 메신저는 채널 어댑터로 붙일 수 있게 설계했어요. 두뇌는 Claude입니다.
 > L27:  메신저(카카오톡…) ──▶ 채널 어댑터 ──▶ 게이트웨이(src/index.ts) ──▶ 에이전트 코어(src/brain.ts) ──▶ Claude API
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jdjwi/personal-agent 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 40 --> 66
+    line [42, 64]
+```
+
+2026-12-05 42 → 2026-12-06 64（+22）
 
 
 ---

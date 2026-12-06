@@ -1,10 +1,10 @@
 # Zijian-Ni/awesome-ai-agents-2026
 
-⭐ 254 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · 个人维护
+⭐ 254 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · 个人维护 · 中文 README
 
-**面向开发者的 AI Agent 模型/框架/工具 2026 策展清单**
+**面向开发者的 2026 年 AI Agent 模型/框架/工具策展清单**
 
-以 awesome-list 形式收录 2026 年的 AI 模型、Agent 框架、工具、协议与资源，按 26+ 个类别组织（基础模型、Agent 协议 MCP/A2A、框架、编码 Agent、计算机使用、安全、RAG、中文生态等），并附场景指南、技术栈配方、对比表与反选清单。条目带状态标签（New/Stale/Archived/Unverified/Hot/Experimental/中国生态等）帮助读者判断成熟度，MIT 许可、接受 PR。面向想了解或构建 Agent 的开发者。
+以 awesome list 形式组织的 AI Agent 资源目录，覆盖基础模型、多模态生成、Agent 协议（MCP/A2A）、框架、IDE、记忆、安全、RAG、编码 Agent 等 25+ 个类别，条目含计数与官方链接。提供状态标签体系（New/Archived/Stale/Unverified/Hot/China-first 等）帮助读者判断条目成熟度，并附场景指南、技术栈配方、对比表与反向推荐（Anti-Picks）栏目。含中文/日文版本，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按 26+ 类别组织 1000+ 条目，含数量统计与官方链接
-- 状态标签体系：New/Stale/Archived/Unverified/Hot 等
-- 附场景指南、Stack Recipes、对比表与 Anti-Picks
-- 含中文 AI 生态专类（25+ 条目）
+- 25+ 类别组织的 AI Agent 资源目录，含条目计数与官方链接
+- 状态标签体系标注条目成熟度（Stale/Unverified/Audited 等）
+- 提供场景指南、Stack Recipes、对比表与 Anti-Picks 栏目
+- 含中文生态专区与多语言版本
 
 ## 适用场景
 
-- 为 Agent 项目查找框架、协议或沙箱等组件
-- 按场景对照指南挑选合适的工具组合
-- 跟踪 2026 年模型发布与 Agent 生态动态
-- 评估某 Agent 项目是否仍在维护或已被归档
+- 为构建 Agent 应用挑选框架或工具
+- 按场景查找合适的模型与服务商
+- 跟踪 2026 年 AI Agent 领域新增项目与版本动态
 
 ## 场景标签
 
@@ -40,20 +39,19 @@
 
 > L14: **A curated list of AI models, agent frameworks, tools, protocols, and resources for 2026 — the year agents went ma
 > L52: |Category|Description|Count|
-> L57: |🏗️ Agent Frameworks|Libraries for building autonomous AI agents|60+|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Zijian-Ni/awesome-ai-agents-2026 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05"]
+    title "Zijian-Ni/awesome-ai-agents-2026 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-06"]
     y-axis "stars" 245 --> 255
-    line [248, 246, 249, 250, 249, 251, 253, 254, 254]
+    line [246, 249, 250, 249, 251, 253, 254, 254]
 ```
 
-2026-11-02 248 → 2026-12-05 254（+6）
+2026-11-06 246 → 2026-12-06 254（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `995d2ce9bfbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4b3d1ca7562b` · [字段定义](../../DATASET.md)*

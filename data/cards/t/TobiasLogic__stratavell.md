@@ -41,6 +41,18 @@
 > L17: It runs fully locally as a Go library, an HTTP API over TCP or a Unix socket, an MCP server and a single static exe
 > L163: The first three are **full inference-loop integration**. The host routes every model request through `assemble`, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TobiasLogic/stratavell 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
+```
+
+2026-12-05 89 → 2026-12-06 89（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f399ec98cce2` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LeoLin990405/oral-interview-transcription-skill 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "LeoLin990405/oral-interview-transcription-skill 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 15 --> 20
-    line [17, 16, 19, 19]
+    line [16, 19, 19]
 ```
 
-2026-11-02 17 → 2026-12-05 19（+2）
+2026-11-06 16 → 2026-12-06 19（+3）
 
 
 ---

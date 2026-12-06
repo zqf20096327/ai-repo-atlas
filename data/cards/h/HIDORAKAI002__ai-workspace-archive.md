@@ -1,6 +1,6 @@
 # HIDORAKAI002/ai-workspace-archive
 
-⭐ 40 · 推送 2026-12-04 · [GitHub](https://github.com/HIDORAKAI002/ai-workspace-archive) · 个人维护
+⭐ 40 · 推送 2026-12-05 · [GitHub](https://github.com/HIDORAKAI002/ai-workspace-archive) · 个人维护
 
 **本地离线 AI 工具归档仓库：聚合技能、MCP、规则与提示词**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HIDORAKAI002/ai-workspace-archive 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-05"]
+    title "HIDORAKAI002/ai-workspace-archive 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-06"]
     y-axis "stars" 36 --> 41
-    line [38, 37, 38, 39, 40, 40]
+    line [37, 38, 39, 40, 40]
 ```
 
-2026-11-02 38 → 2026-12-05 40（+2）
+2026-11-06 37 → 2026-12-06 40（+3）
 
 
 ---

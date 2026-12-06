@@ -1,6 +1,6 @@
 # ABDULMUNAFZ/Hyperlocal-Intelligence-for-Flash-Flood-Prediction-Risk--Response
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/ABDULMUNAFZ/Hyperlocal-Intelligence-for-Flash-Flood-Prediction-Risk--Response) · [官网](https://www.techmavericks.me/) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/ABDULMUNAFZ/Hyperlocal-Intelligence-for-Flash-Flood-Prediction-Risk--Response) · [官网](https://www.techmavericks.me/) · 组织维护
 
 **山区局地山洪预测与应急响应系统（30米尺度）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ABDULMUNAFZ/Hyperlocal-Intelligence-for-Flash-Flood-Prediction-Risk--Response 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-03", "2026-12-06"]
     y-axis "stars" 19 --> 25
-    line [20, 21, 22, 23, 24, 24]
+    line [20, 21, 22, 23, 24, 23]
 ```
 
-2026-11-02 20 → 2026-12-05 24（+4）
+2026-11-06 20 → 2026-12-06 23（+3）
 
 
 ---

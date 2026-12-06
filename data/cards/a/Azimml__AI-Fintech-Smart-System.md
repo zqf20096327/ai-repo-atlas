@@ -41,6 +41,18 @@
 > L25: 3. **Classification** — the bag-of-words vector is fed to a trained Keras
 > L90: Open and run `train_chatbot.ipynb` top to bottom. It reads `intents.json`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Azimml/AI-Fintech-Smart-System 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-05 11 → 2026-12-06 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2f986bb459bf` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ClarkQAQ/clara
 
-⭐ 3 · Go · 推送 2026-12-04 · [GitHub](https://github.com/ClarkQAQ/clara) · 个人维护 · 中文 README
+⭐ 3 · Go · 推送 2026-12-05 · [GitHub](https://github.com/ClarkQAQ/clara) · 个人维护 · 中文 README
 
 **终端编码助手与可复用 Go Agent 工具包**
 
@@ -39,6 +39,18 @@ Clara 是一组共享 Go 包的产品集合：Clara Cloud 提供自托管的对�
 
 > L5: Clara brings together a self-hosted workspace for conversation and personal Agents, a macOS desktop app, and a termi
 > L29: Explore a codebase, plan changes, and work on a local project while keeping the conversation in your terminal's nat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ClarkQAQ/clara 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

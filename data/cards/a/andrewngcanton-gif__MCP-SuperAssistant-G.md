@@ -1,6 +1,6 @@
 # andrewngcanton-gif/MCP-SuperAssistant-G
 
-⭐ 225 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
+⭐ 309 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
 **把 Gemini 网页版与 AI Studio 接入本地 MCP 工具的 Chrome 扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "andrewngcanton-gif/MCP-SuperAssistant-G 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 120 --> 234
-    line [129, 157, 210, 225]
+    title "andrewngcanton-gif/MCP-SuperAssistant-G 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 111 --> 327
+    line [129, 157, 210, 225, 309]
 ```
 
-2026-12-02 129 → 2026-12-05 225（+96）
+2026-12-02 129 → 2026-12-06 309（+180）
 
 
 ---

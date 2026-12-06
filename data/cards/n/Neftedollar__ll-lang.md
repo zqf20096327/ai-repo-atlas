@@ -1,6 +1,6 @@
 # Neftedollar/ll-lang
 
-⭐ 10 · F# · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/Neftedollar/ll-lang) · [官网](https://neftedollar.com/ll-lang/) · 个人维护
+⭐ 11 · F# · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/Neftedollar/ll-lang) · [官网](https://neftedollar.com/ll-lang/) · 个人维护
 
 **面向 LLM 代码生成的静态类型函数式语言，编译到五种目标语言**
 
@@ -46,12 +46,12 @@ ll-lang 是一种静态类型函数式编程语言，提供端到端编译器 `l
 ```mermaid
 xychart-beta
     title "Neftedollar/ll-lang 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-05"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-25 10 → 2026-12-05 10（+0）
+2026-11-25 10 → 2026-12-06 11（+1）
 
 
 ---

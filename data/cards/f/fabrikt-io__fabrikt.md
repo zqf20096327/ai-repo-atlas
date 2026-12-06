@@ -1,6 +1,6 @@
 # fabrikt-io/fabrikt
 
-⭐ 299 · Kotlin · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/fabrikt-io/fabrikt) · [官网](https://try.fabrikt.io) · 组织维护
+⭐ 299 · Kotlin · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fabrikt-io/fabrikt) · [官网](https://try.fabrikt.io) · 组织维护
 
 **从 OpenAPI 3 规范生成 Kotlin 代码的工具**
 
@@ -46,12 +46,12 @@ Fabrikt 读取 OpenAPI 3 规范或 JSON Schema 文档（draft-04 至 2020-12）�
 ```mermaid
 xychart-beta
     title "fabrikt-io/fabrikt 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-06"]
     y-axis "stars" 293 --> 300
     line [294, 295, 296, 298, 297, 299, 299]
 ```
 
-2026-11-02 294 → 2026-12-05 299（+5）
+2026-11-06 294 → 2026-12-06 299（+5）
 
 
 ---

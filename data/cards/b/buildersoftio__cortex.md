@@ -1,6 +1,6 @@
 # buildersoftio/cortex
 
-⭐ 102 · C# · MIT · 推送 2026-11-22 · [GitHub](https://github.com/buildersoftio/cortex) · [官网](https://buildersoft.io/cortex) · 组织维护
+⭐ 102 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/buildersoftio/cortex) · [官网](https://buildersoft.io/cortex) · 组织维护
 
 **.NET 实时数据流处理与状态管理框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "buildersoftio/cortex 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-02 102 → 2026-12-05 102（+0）
+2026-11-06 102 → 2026-12-06 102（+0）
 
 
 ---

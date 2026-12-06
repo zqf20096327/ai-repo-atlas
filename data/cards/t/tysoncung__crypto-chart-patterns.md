@@ -44,13 +44,13 @@ Python 编写的技术分析工具：从 Binance API 拉取实时行情数据，
 
 ```mermaid
 xychart-beta
-    title "tysoncung/crypto-chart-patterns 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-05"]
+    title "tysoncung/crypto-chart-patterns 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-06"]
     y-axis "stars" 23 --> 29
-    line [28, 24, 27, 28, 28]
+    line [24, 27, 28, 28]
 ```
 
-2026-11-02 28 → 2026-12-05 28（+0）
+2026-11-06 24 → 2026-12-06 28（+4）
 
 
 ---

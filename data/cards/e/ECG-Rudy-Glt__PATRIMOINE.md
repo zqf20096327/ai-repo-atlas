@@ -1,6 +1,6 @@
 # ECG-Rudy-Glt/PATRIMOINE
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ECG-Rudy-Glt/PATRIMOINE) · [官网](https://patrimoine-open.gault-rudy.com) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ECG-Rudy-Glt/PATRIMOINE) · [官网](https://patrimoine-open.gault-rudy.com) · 个人维护
 
 **家庭自托管财富追踪器，带 AI 邮件理财建议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ECG-Rudy-Glt/PATRIMOINE 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-20", "2026-11-28", "2026-12-06"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-20 3 → 2026-12-05 4（+1）
+2026-11-20 3 → 2026-12-06 4（+1）
 
 
 ---

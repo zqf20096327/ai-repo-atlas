@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PytorchConnectomics/pytorch_connectomics 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 201 --> 203
     line [202, 202]
 ```
 
-2026-11-02 202 → 2026-12-05 202（+0）
+2026-11-06 202 → 2026-12-06 202（+0）
 
 
 ---

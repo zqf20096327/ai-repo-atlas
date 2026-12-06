@@ -1,6 +1,6 @@
 # carnoba/FINRIX-Quant-Trading-Terminal
 
-⭐ 5 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/carnoba/FINRIX-Quant-Trading-Terminal) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/carnoba/FINRIX-Quant-Trading-Terminal) · 个人维护
 
 **面向 XAUUSD 黄金的量化交易研究终端与 TFT 预测引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "carnoba/FINRIX-Quant-Trading-Terminal 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-05"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-11", "2026-12-06"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-11 5 → 2026-12-05 5（+0）
+2026-11-11 5 → 2026-12-06 6（+1）
 
 
 ---

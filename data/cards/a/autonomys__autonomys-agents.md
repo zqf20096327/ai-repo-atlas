@@ -46,12 +46,12 @@ TypeScript/yarn 构建的实验性 AI agent 框架，支持自主社交媒体互
 ```mermaid
 xychart-beta
     title "autonomys/autonomys-agents 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-02 30 → 2026-12-05 30（+0）
+2026-11-06 30 → 2026-12-06 30（+0）
 
 
 ---

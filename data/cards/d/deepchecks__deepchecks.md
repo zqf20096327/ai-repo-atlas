@@ -1,6 +1,6 @@
 # deepchecks/deepchecks
 
-⭐ 4,070 · Python · NOASSERTION · 推送 2025-12-28 · [GitHub](https://github.com/deepchecks/deepchecks) · [官网](https://docs.deepchecks.com/stable) · 组织维护
+⭐ 4,069 · Python · NOASSERTION · 推送 2025-12-28 · [GitHub](https://github.com/deepchecks/deepchecks) · [官网](https://docs.deepchecks.com/stable) · 组织维护
 
 **ML 模型与数据持续验证测试库：测试、CI 与生产监控**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deepchecks/deepchecks 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05"]
+    title "deepchecks/deepchecks 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-06"]
     y-axis "stars" 4065 --> 4071
-    line [4069, 4067, 4068, 4069, 4068, 4067, 4066, 4067, 4070, 4070]
+    line [4067, 4068, 4069, 4068, 4067, 4066, 4067, 4070, 4069]
 ```
 
-2026-11-02 4,069 → 2026-12-05 4,070（+1）
+2026-11-06 4,067 → 2026-12-06 4,069（+2）
 
 
 ---

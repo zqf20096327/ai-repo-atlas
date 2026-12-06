@@ -1,6 +1,6 @@
 # struklabs/harness-studio
 
-⭐ 14 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/struklabs/harness-studio) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/struklabs/harness-studio) · 组织维护
 
 **本机运行开源 AI 模型的桌面应用与本地网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "struklabs/harness-studio 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-02 12 → 2026-12-05 14（+2）
+2026-11-06 12 → 2026-12-06 15（+3）
 
 
 ---

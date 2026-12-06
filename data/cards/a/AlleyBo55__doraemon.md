@@ -1,6 +1,6 @@
 # AlleyBo55/doraemon
 
-⭐ 54 · TypeScript · 推送 2026-11-02 · [GitHub](https://github.com/AlleyBo55/doraemon) · 个人维护
+⭐ 55 · TypeScript · 推送 2026-11-02 · [GitHub](https://github.com/AlleyBo55/doraemon) · 个人维护
 
 **桌面宠物形态的 AI 陪伴应用，与开发者工作流联动**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlleyBo55/doraemon 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 45 --> 55
-    line [53, 46, 54, 54]
+    title "AlleyBo55/doraemon 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 45 --> 56
+    line [46, 54, 55]
 ```
 
-2026-11-02 53 → 2026-12-05 54（+1）
+2026-11-06 46 → 2026-12-06 55（+9）
 
 
 ---

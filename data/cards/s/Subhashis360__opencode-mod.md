@@ -47,12 +47,12 @@ OpenCode Desktop 2.2+ 的非官方社区插件，在 Settings → Mod 页提供�
 ```mermaid
 xychart-beta
     title "Subhashis360/opencode-mod 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-05 3（+0）
+2026-12-04 3 → 2026-12-06 3（+0）
 
 
 ---

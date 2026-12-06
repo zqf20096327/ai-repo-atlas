@@ -1,6 +1,6 @@
 # arconia-io/arconia
 
-⭐ 202 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arconia-io/arconia) · [官网](https://docs.arconia.io) · 组织维护
+⭐ 202 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/arconia-io/arconia) · [官网](https://docs.arconia.io) · 组织维护
 
 **Spring Boot 附加框架：云原生模式与开发体验增强**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arconia-io/arconia 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-22", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-04", "2026-12-06"]
     y-axis "stars" 197 --> 203
     line [198, 199, 201, 202, 202]
 ```
 
-2026-11-02 198 → 2026-12-05 202（+4）
+2026-11-06 198 → 2026-12-06 202（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # oxmumu3/dot-memory
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/oxmumu3/dot-memory) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-memory) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/oxmumu3/dot-memory) · [官网](https://www.npmjs.com/package/@oxmumu3/dot-memory) · 个人维护 · 中文 README
 
 **为多本机 AI Agent 提供跨端共享本地记忆总线的插件**
 
@@ -40,6 +40,18 @@
 > L11: **跨 DeepSeek Harness、Antigravity、Claude Code、Codex、Hermes Agent、WorkBuddy 与 Cursor 的本地共享记忆总线：4KB 原话实证活体记忆、零向量实体 Wik
 > L18: 1. **不是改各家规则 MD 催模型自觉，而是硬接入 `Stop Hook + MCP`**：
 > L20:  - **主动读（按需查）**：通过标准 `stdio MCP` 暴露 7 个工具，让任意客户端随时检索其他工具刚完成的工作与实体档案。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oxmumu3/dot-memory 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-05 6 → 2026-12-06 6（+0）
 
 
 ---

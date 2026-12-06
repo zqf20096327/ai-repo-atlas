@@ -1,6 +1,6 @@
 # SlashSci/slashsci-library
 
-⭐ 4 · 推送 2026-12-03 · [GitHub](https://github.com/SlashSci/slashsci-library) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-12-05 · [GitHub](https://github.com/SlashSci/slashsci-library) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
 
 **给科研人员的本地文献管理工具：块级解析、译读批注、Agent 可检索**
 
@@ -41,6 +41,18 @@
 > L10:  为 AI 时代重构的文献管理
 > L61:  本地优先，为 Agent 而生 ：全库以开放格式存于本机，一键导出迁移；内置 MCP 服务，Claude Code 等 Agent 可直接检索
 > L76: - **密钥自己保管**：翻译与 AI 服务的密钥只保存在你的电脑里，用哪一家由你决定；接 Ollama 可以完全离线。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SlashSci/slashsci-library 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
 
 
 ---

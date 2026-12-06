@@ -1,10 +1,10 @@
 # ARCANGEL0/Mitsu
 
-⭐ 547 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ARCANGEL0/Mitsu) · 个人维护
+⭐ 547 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ARCANGEL0/Mitsu) · 个人维护
 
-**授权渗透测试的 agentic 框架客户端，从侦察到后渗透**
+**面向授权渗透测试的 agentic 框架客户端，AI 驱动侦察到后渗透**
 
-Mitsu 是面向授权渗透测试工作流的 agentic 框架客户端：给定范围内目标与评估目标后，可执行侦察、主机与服务枚举、漏洞研究与验证并延续到后渗透。其 MCP 服务器将所选模型接入 165+ 个 Red Team Armory 工具（17 类）、外部 MCP 服务器与自定义命令封装；每个会话维护包含目标、服务、漏洞、证据的持久 Intel，可生成攻击面地图与评估报告。提供 Recon/Guided/AutoPwn 三种模式及审批机制，需 Python 3.10+，通过 pip 或 GitHub 源码安装。
+Mitsu 是一个面向授权渗透测试工作流的 agentic 框架客户端：给定范围内目标与目标后，模型在工具循环中执行侦察、主机与服务枚举、漏洞研究与验证、后渗透等步骤。其 MCP 服务器将所选模型接入 165+ 红队工具（17 类）及外部 MCP 服务器与自定义命令封装；每个会话维护持久 Intel（目标、漏洞、证据等），可生成攻击面地图与评估报告。提供 Recon/Guided/AutoPwn 三种模式控制交互与审批规则；需 Python 3.10+，通过 uv 管理环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mitsu 是面向授权渗透测试工作流的 agentic 框架客户端：给定�
 
 ## 能力要点
 
-- MCP 服务器接入 165+ 个红队工具（17 类）及外部 MCP 服务器
-- 会话级持久 Intel 记录目标、服务、漏洞、发现与证据
-- Recon/Guided/AutoPwn 三种模式，安装与 sudo 操作需人工审批
-- 支持从会话 Intel 生成攻击面地图与评估报告
+- MCP 服务器接入 165+ 红队工具（17 类）与外部 MCP 服务器
+- 会话级持久 Intel，可生成攻击面地图与评估报告
+- Recon/Guided/AutoPwn 三种模式，含审批与 sudo 对话框
+- 支持 20+ 模型提供商及自定义 OpenAI/Anthropic 兼容端点
 
 ## 适用场景
 
-- 在授权范围内自动化执行从侦察到后渗透的渗透测试
-- 引导式模式下由操作者决定每一步测试方向
-- 整理会话证据生成评估报告与攻击面地图
+- 对授权范围内目标执行自动化侦察与攻击面梳理
+- 在 Guided 模式下由测试员主导、AI 分步执行取证
+- 整理会话 Intel 生成渗透测试评估报告
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Mitsu 是面向授权渗透测试工作流的 agentic 框架客户端：给定�
 
 > L20: Mitsu is an agentic framework client for authorized penetration-testing workflows. Given an in-scope target and obj
 > L26: - **Model providers:** OpenAI, Anthropic, OpenRouter, Ollama local and cloud, DeepSeek, Groq, Mistral AI, Together 
+> L81: Mitsu runs the selected model in a tool loop: it receives the session history and Intel, requests a tool when usefu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ARCANGEL0/Mitsu 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05"]
+    title "ARCANGEL0/Mitsu 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-06"]
     y-axis "stars" 534 --> 548
-    line [537, 535, 537, 538, 539, 540, 541, 542, 543, 545, 547, 547]
+    line [535, 537, 538, 539, 540, 541, 542, 543, 545, 547, 547]
 ```
 
-2026-11-02 537 → 2026-12-05 547（+10）
+2026-11-06 535 → 2026-12-06 547（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5c1e714bc081` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `647181444da5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # PascalCorpsman/fpc_atomic
 
-⭐ 63 · Pascal · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/PascalCorpsman/fpc_atomic) · 个人维护
+⭐ 63 · Pascal · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/PascalCorpsman/fpc_atomic) · 个人维护
 
 **Atomic Bomberman 的开源多人重制游戏，含自定义 AI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PascalCorpsman/fpc_atomic 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-05"]
+    title "PascalCorpsman/fpc_atomic 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
     y-axis "stars" 59 --> 64
-    line [62, 60, 62, 63, 63]
+    line [60, 62, 63, 63]
 ```
 
-2026-11-02 62 → 2026-12-05 63（+1）
+2026-11-06 60 → 2026-12-06 63（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # davidalmeida90/glassbench
 
-⭐ 50 · HTML · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/davidalmeida90/glassbench) · [官网](https://davidariasfinance.com/glassbench/) · 个人维护
+⭐ 51 · HTML · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/davidalmeida90/glassbench) · [官网](https://davidariasfinance.com/glassbench/) · 个人维护
 
 **连接并基准评测金融 agent 系统的开源平台，附模拟交易**
 
@@ -45,13 +45,13 @@ Glassbench 将金融 agent 系统（官方 TradingAgents、AI Hedge Fund、Vibe-
 
 ```mermaid
 xychart-beta
-    title "davidalmeida90/glassbench 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 15 --> 53
-    line [23, 18, 30, 33, 35, 38, 41, 42, 44, 45, 46, 47, 48, 50, 50]
+    title "davidalmeida90/glassbench 星数(近 14 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 15 --> 54
+    line [18, 30, 33, 35, 38, 41, 42, 44, 45, 46, 47, 48, 50, 51]
 ```
 
-2026-11-02 23 → 2026-12-05 50（+27）
+2026-11-06 18 → 2026-12-06 51（+33）
 
 
 ---

@@ -41,6 +41,18 @@
 > L3: A modular, self-correcting autonomous AI agent for Termux. Orion runs entirely on-device, uses free cloud LLM APIs f
 > L189: - **Multi-provider fallback** — Google Gemini, OpenRouter, Groq and NVIDIA; keys rotate on rate limits, and transi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opsonusdh/Termux-AI 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-05 26 → 2026-12-06 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `40ea641d823a` · [字段定义](../../DATASET.md)*

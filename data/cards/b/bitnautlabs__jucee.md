@@ -45,13 +45,13 @@ Jucee 是一款免费开源的 macOS 应用，把大型开源模型（GLM-5.3 Fl
 
 ```mermaid
 xychart-beta
-    title "bitnautlabs/jucee 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "bitnautlabs/jucee 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-12-04 5 → 2026-12-05 7（+2）
+2026-12-04 5 → 2026-12-06 7（+2）
 
 
 ---

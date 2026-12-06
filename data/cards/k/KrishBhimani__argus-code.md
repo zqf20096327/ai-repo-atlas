@@ -41,6 +41,18 @@ Argus 持续读取 Claude Code 与 OpenAI Codex 写入磁盘的会话转录文�
 > L22: they spawned — and then tell you almost nothing about it. Argus tails those files into
 > L24: `http://localhost:4242` that answers the questions the transcripts never do: *what am I
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KrishBhimani/argus-code 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `73de778cd2c4` · [字段定义](../../DATASET.md)*

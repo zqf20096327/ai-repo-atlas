@@ -1,6 +1,6 @@
 # thott-bot/wow-forever-ai-mcp
 
-⭐ 4 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/thott-bot/wow-forever-ai-mcp) · [官网](https://thott.bot) · 组织维护
+⭐ 4 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/thott-bot/wow-forever-ai-mcp) · [官网](https://thott.bot) · 组织维护
 
 **把魔兽世界永恒版游戏数据接入 AI 聊天的远程 MCP 服务器**
 
@@ -46,12 +46,12 @@ thott.bot 提供一个远程 MCP 服务器（https://mcp.thott.bot/mcp），向�
 ```mermaid
 xychart-beta
     title "thott-bot/wow-forever-ai-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-06"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-05 4（+1）
+2026-11-26 3 → 2026-12-06 4（+1）
 
 
 ---

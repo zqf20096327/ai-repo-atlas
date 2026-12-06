@@ -1,10 +1,10 @@
 # 0xPlaygrounds/rig
 
-⭐ 9,388 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
+⭐ 9,392 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
 
-**Rust 开发者的 LLM 应用构建库与终端编码 agent**
+**Rust 库与终端编码 agent：模块化构建 LLM 应用**
 
-Rig 提供 Rust 库与 CLI 两个部分：库侧将 20+ 模型提供方与十余种向量存储统一到单一接口，支持带工具、流式输出与类型化 hook 的 agent，覆盖 completion、embedding、transcription、音频与图像模型，并遵循 OpenTelemetry GenAI 规范，rig-core 与 rig-agent 可构建为浏览器 WASM。CLI 侧的 rig 是基于该库的终端编码 agent，其工具、命令、会话、登录与终端视图均以插件形式实现，可关闭、替换或扩展，支持通过 Bevy 插件机制扩展。
+提供两层能力：一是 Rust 库 rig-core，以统一接口接入 20 多家模型提供商，支持把普通 Rust 函数作为 agent 工具，提供补全、嵌入、转录、音频与图像模型接口，聚合十多种向量存储，支持流式输出与 OpenTelemetry GenAI 规范，rig-core 与 rig-agent 可编译为浏览器 WASM；二是在该库之上构建的终端编码 agent，其工具、命令、会话、登录与终端视图均为 Bevy 插件，可拆卸替换，通过 /reload 在会话不中断的情况下重建。经 cargo install 安装，运行于 Linux 与 macOS。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Rig 提供 Rust 库与 CLI 两个部分：库侧将 20+ 模型提供方与十余
 
 ## 能力要点
 
-- 20+ 模型提供方与十余种向量存储统一接口
-- agent 支持工具调用、流式输出与类型化 hook
-- 编码 agent 的工具/命令/会话/终端视图均为插件，可替换扩展
-- rig-core 与 rig-agent 支持浏览器 WASM 构建
+- 统一接口接入 20 多家模型提供商，切换提供商只需改模型行
+- 终端编码 agent 以 Bevy 插件组织，各组件可拆卸、替换或增补
+- 提供 JSON 行协议（rig --json）供脚本或其他 agent 驱动
+- rig-core 与 rig-agent 支持编译为浏览器 WASM
 
 ## 适用场景
 
-- 用 Rust 构建 ILM 应用
-- 终端内运行可插件化扩展的编码 agent
-- 为应用接入多种模型与向量库
+- 用 Rust 编写带工具调用与流式输出的 LLM agent
+- 在终端运行可插件化定制的编码 agent
+- 脚本或其他 agent 通过 stdin/stdout JSON 协议驱动编码 agent
+- 以插件方式复用已有编码 agent 的登录与工具链
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `模型网关` `RAG` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: Rig is a Rust library for building applications on large language models.
-> L54: Rig puts over 20 model providers and a dozen vector stores behind one
-> L31: Its tools, commands, sessions, sign-in and terminal view are each a plugin,
+> L3:  Rig is a harness: a Rust library for writing AI agents, and a coding agent built on top of it.
+> L54: One interface over more than 20 model providers. Give an agent a plain Rust
+> L76: - Completion, embedding, transcription, audio and image models.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "0xPlaygrounds/rig 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 8921 --> 9430
-    line [9035, 8963, 9094, 9109, 9114, 9129, 9141, 9147, 9154, 9161, 9166, 9180, 9190, 9203, 9214, 9219, 9240, 9265, 9280, 9289, 9306, 9312, 9333, 9352, 9374, 9388]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 8921 --> 9434
+    line [8963, 9094, 9109, 9114, 9129, 9141, 9147, 9154, 9161, 9166, 9180, 9190, 9203, 9214, 9219, 9240, 9265, 9280, 9289, 9306, 9312, 9333, 9352, 9374, 9388, 9392]
 ```
 
-2026-11-02 9,035 → 2026-12-05 9,388（+353）
+2026-11-06 8,963 → 2026-12-06 9,392（+429）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `7908670de20c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d1cd1874bf9e` · [字段定义](../../DATASET.md)*

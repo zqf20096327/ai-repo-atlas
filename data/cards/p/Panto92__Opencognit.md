@@ -1,6 +1,6 @@
 # Panto92/Opencognit
 
-⭐ 56 · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
+⭐ 104 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
 
 **多编码 Agent 的桌面统一管理窗口：编排、执行与检查**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Panto92/Opencognit 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 46 --> 57
-    line [47, 49, 50, 51, 55, 56]
+    title "Panto92/Opencognit 星数(近 7 点)"
+    x-axis ["2026-10-18", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-30", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 42 --> 109
+    line [47, 49, 50, 51, 55, 56, 104]
 ```
 
-2026-10-18 47 → 2026-12-05 56（+9）
+2026-10-18 47 → 2026-12-06 104（+57）
 
 
 ---

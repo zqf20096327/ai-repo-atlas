@@ -1,6 +1,6 @@
 # colinhacks/frizz
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/colinhacks/frizz) · [官网](https://www.npmjs.com/package/frizz) · 个人维护
 
 **本地运行的 Claude Code / Codex 编排控制台与任务队列**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "colinhacks/frizz 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05"]
+    title "colinhacks/frizz 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-06"]
     y-axis "stars" 27 --> 37
-    line [29, 28, 29, 30, 31, 32, 33, 34, 36, 36]
+    line [28, 29, 30, 31, 32, 33, 34, 36, 36]
 ```
 
-2026-11-02 29 → 2026-12-05 36（+7）
+2026-11-06 28 → 2026-12-06 36（+8）
 
 
 ---

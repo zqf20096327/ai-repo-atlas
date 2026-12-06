@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "meowshed/meow.review.nvim 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "meowshed/meow.review.nvim 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 11 --> 16
-    line [12, 15]
+    line [12, 15, 15]
 ```
 
-2026-11-02 12 → 2026-12-05 15（+3）
+2026-11-06 12 → 2026-12-06 15（+3）
 
 
 ---

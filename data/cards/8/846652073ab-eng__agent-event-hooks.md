@@ -1,6 +1,6 @@
 # 846652073ab-eng/agent-event-hooks
 
-⭐ 66 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/846652073ab-eng/agent-event-hooks) · [官网](https://846652073ab-eng.github.io/agent-event-hooks/) · 组织维护 · 中文 README
+⭐ 83 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/846652073ab-eng/agent-event-hooks) · [官网](https://846652073ab-eng.github.io/agent-event-hooks/) · 组织维护 · 中文 README
 
 **给 AI agent 运行时挂的事件钩子中间件层**
 
@@ -46,13 +46,13 @@ Node.js 编写的 agent 运行时事件中间件：提供七个生命周期事�
 
 ```mermaid
 xychart-beta
-    title "846652073ab-eng/agent-event-hooks 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 0 --> 72
-    line [6, 66]
+    title "846652073ab-eng/agent-event-hooks 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 0 --> 90
+    line [6, 66, 83]
 ```
 
-2026-12-04 6 → 2026-12-05 66（+60）
+2026-12-04 6 → 2026-12-06 83（+77）
 
 
 ---

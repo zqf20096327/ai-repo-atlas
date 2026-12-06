@@ -1,6 +1,6 @@
 # zjunlp/LightThinker
 
-⭐ 167 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/zjunlp/LightThinker) · 组织维护 · 中文 README
+⭐ 168 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/zjunlp/LightThinker) · 组织维护 · 中文 README
 
 **面向研究者的 LLM 推理压缩与记忆管理方法代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/LightThinker 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 165 --> 168
-    line [166, 167, 167]
+    x-axis ["2026-11-06", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 165 --> 169
+    line [166, 167, 168]
 ```
 
-2026-11-02 166 → 2026-12-05 167（+1）
+2026-11-06 166 → 2026-12-06 168（+2）
 
 
 ---

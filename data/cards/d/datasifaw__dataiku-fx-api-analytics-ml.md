@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "datasifaw/dataiku-fx-api-analytics-ml 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "datasifaw/dataiku-fx-api-analytics-ml 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 6 --> 24
-    line [23, 7, 23, 23]
+    line [7, 23, 23]
 ```
 
-2026-11-02 23 → 2026-12-05 23（+0）
+2026-11-06 7 → 2026-12-06 23（+16）
 
 
 ---

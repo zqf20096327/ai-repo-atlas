@@ -1,6 +1,6 @@
 # feenkcom/gt4llm
 
-⭐ 17 · Smalltalk · MIT · 推送 2026-12-04 · [GitHub](https://github.com/feenkcom/gt4llm) · 组织维护
+⭐ 18 · Smalltalk · MIT · 推送 2026-12-05 · [GitHub](https://github.com/feenkcom/gt4llm) · 组织维护
 
 **Pharo/Glamorous Toolkit 环境下调用 LLM 的客户端库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "feenkcom/gt4llm 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-12-05"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-06", "2026-11-11", "2026-12-06"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-02 16 → 2026-12-05 17（+1）
+2026-11-06 16 → 2026-12-06 18（+2）
 
 
 ---

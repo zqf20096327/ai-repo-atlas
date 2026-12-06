@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "driftkit-ai/driftkit-framework 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "driftkit-ai/driftkit-framework 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 48 --> 52
-    line [50, 49, 51, 51]
+    line [49, 51, 51]
 ```
 
-2026-11-02 50 → 2026-12-05 51（+1）
+2026-11-06 49 → 2026-12-06 51（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # aleibovici/ollama-gpu-calculator
 
-⭐ 74 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/aleibovici/ollama-gpu-calculator) · [官网](https://aleibovici.github.io/ollama-gpu-calculator/) · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/aleibovici/ollama-gpu-calculator) · [官网](https://aleibovici.github.io/ollama-gpu-calculator/) · 个人维护
 
 **浏览器端估算 GPU 能否运行 Ollama 模型的 Web 计算器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aleibovici/ollama-gpu-calculator 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-16", "2026-12-05"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    x-axis ["2026-11-01", "2026-11-16", "2026-12-06"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75]
 ```
 
-2026-10-31 73 → 2026-12-05 74（+1）
+2026-11-01 73 → 2026-12-06 75（+2）
 
 
 ---

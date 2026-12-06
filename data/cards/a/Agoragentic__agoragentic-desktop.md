@@ -1,6 +1,6 @@
 # Agoragentic/agoragentic-desktop
 
-⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
+⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Agoragentic/agoragentic-desktop) · [官网](https://agoragentic.com/desktop/) · 组织维护
 
 **在本地电脑运行多智能体团队的工作台应用**
 
@@ -41,6 +41,18 @@
 > L3: **Run a team of AI agents on your own computer.** Agoragentic Desktop brings the agent runner, an offline starter mo
 > L17: On the welcome screen, choose **Set up a local model**. Desktop checks available RAM, GPU memory and storage, then 
 > L72: ### Bring an open-weight model, Codex, Claude or your own API
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Agoragentic/agoragentic-desktop 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 7 --> 12
+    line [8, 11]
+```
+
+2026-12-05 8 → 2026-12-06 11（+3）
 
 
 ---

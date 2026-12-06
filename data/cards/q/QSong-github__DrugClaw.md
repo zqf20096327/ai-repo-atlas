@@ -1,6 +1,6 @@
 # QSong-github/DrugClaw
 
-⭐ 120 · Python · 推送 2026-08-25 · [GitHub](https://github.com/QSong-github/DrugClaw) · [官网](https://qsong-github.github.io/DrugClaw/) · 组织维护 · 中文 README
+⭐ 121 · Python · 推送 2026-08-25 · [GitHub](https://github.com/QSong-github/DrugClaw) · [官网](https://qsong-github.github.io/DrugClaw/) · 组织维护 · 中文 README
 
 **面向药物知识问答的 Agentic RAG 命令行工具：证据溯源回答**
 
@@ -46,13 +46,13 @@ DrugClaw 是一个以药物问题为对象的 CLI 与 agent 运行时，覆盖�
 
 ```mermaid
 xychart-beta
-    title "QSong-github/DrugClaw 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 116 --> 121
-    line [118, 117, 118, 119, 120, 120]
+    title "QSong-github/DrugClaw 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 116 --> 122
+    line [117, 118, 119, 120, 121]
 ```
 
-2026-11-02 118 → 2026-12-05 120（+2）
+2026-11-06 117 → 2026-12-06 121（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # magic5644/Graph-It-Live
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/magic5644/Graph-It-Live) · [官网](https://magic5644.github.io/Graph-It-Live/) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/magic5644/Graph-It-Live) · [官网](https://magic5644.github.io/Graph-It-Live/) · 个人维护
 
 **把代码库可视化为依赖图的 VS Code 扩展、CLI 与 MCP 工具**
 
@@ -47,12 +47,12 @@ Graph-It-Live 分析代码库的导入、符号、调用、循环依赖、未用
 ```mermaid
 xychart-beta
     title "magic5644/Graph-It-Live 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-02", "2026-12-06"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-02 63 → 2026-12-05 64（+1）
+2026-11-06 63 → 2026-12-06 64（+1）
 
 
 ---

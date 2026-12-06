@@ -1,6 +1,6 @@
 # rinbayconra1977/mit-institute-free-ai-api
 
-⭐ 185 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rinbayconra1977/mit-institute-free-ai-api) · 个人维护
+⭐ 877 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rinbayconra1977/mit-institute-free-ai-api) · 个人维护
 
 **声称由 MIT 提供的免费 OpenAI 兼容 API 网关，聚合多款模型**
 
@@ -38,6 +38,18 @@ README 声称由麻省理工学院 AI 研究所提供免费的 OpenAI 兼容 API
 
 > L67: - **Open protocol.** Standard OpenAI-compatible endpoints — works with the tools you already use.
 > L115: |`POST`|`/v1/chat/completions`|OpenAI Chat Completions — for OpenCode and agents. Streaming supported|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rinbayconra1977/mit-institute-free-ai-api 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 116 --> 946
+    line [185, 877]
+```
+
+2026-12-05 185 → 2026-12-06 877（+692）
 
 
 ---

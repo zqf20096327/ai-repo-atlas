@@ -41,6 +41,18 @@ ClaimDiff 将 AI 编程智能体生成的改动总结与真实 git diff 逐块�
 > L21: **ClaimDiff 在本地把 AI 的总结与真实的 `git diff` 逐块交叉核对，生成一份「点击功能点 → 直达对应代码改动」的可交互审查导读，并对所有言行不一之处自动亮灯预警：**
 > L66: - **源码零上传**：所有代码、Git Diff、`.claimdiff/` 总结与工作区路径 **100% 在本机进程内解析核对**，绝不上传任何云端服务器。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhiyuanvision-lang/ClaimDiff 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `06cf23379b4d` · [字段定义](../../DATASET.md)*

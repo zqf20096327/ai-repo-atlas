@@ -1,6 +1,6 @@
 # minghinmatthewlam/openbench
 
-⭐ 140 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/minghinmatthewlam/openbench) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/minghinmatthewlam/openbench) · 个人维护
 
 **对比 coding-agent harness 性能的评测基准框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "minghinmatthewlam/openbench 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 136 --> 141
-    line [137, 138, 137, 138, 139, 140, 140]
+    title "minghinmatthewlam/openbench 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 136 --> 142
+    line [138, 137, 138, 139, 140, 141]
 ```
 
-2026-11-02 137 → 2026-12-05 140（+3）
+2026-11-06 138 → 2026-12-06 141（+3）
 
 
 ---

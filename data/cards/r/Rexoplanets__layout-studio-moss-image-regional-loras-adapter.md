@@ -40,6 +40,18 @@
 > L14: When combined with The Layout Studio for MOSS-Image ComfyUI node and the attached workflow, this lightweight ComfyU
 > L34: 2. **Pass #1 — Global Scene Pass (`KSampler`):** Generates the full-scene base latent using the global JSON prompt,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rexoplanets/layout-studio-moss-image-regional-loras-adapter 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d11673b7fc7f` · [字段定义](../../DATASET.md)*

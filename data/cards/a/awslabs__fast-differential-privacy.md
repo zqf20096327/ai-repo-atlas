@@ -45,12 +45,12 @@ fastDP 是 awslabs 维护的 Python 库，通过创建 PrivacyEngine 接入标�
 ```mermaid
 xychart-beta
     title "awslabs/fast-differential-privacy 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 143 --> 145
     line [144, 144]
 ```
 
-2026-11-02 144 → 2026-12-05 144（+0）
+2026-11-06 144 → 2026-12-06 144（+0）
 
 
 ---

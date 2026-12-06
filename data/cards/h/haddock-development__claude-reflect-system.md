@@ -1,6 +1,6 @@
 # haddock-development/claude-reflect-system
 
-⭐ 387 · Python · 推送 2026-01-17 · [GitHub](https://github.com/haddock-development/claude-reflect-system) · [官网](https://huggingface.co/mindchain) · 个人维护
+⭐ 388 · Python · 推送 2026-01-17 · [GitHub](https://github.com/haddock-development/claude-reflect-system) · [官网](https://huggingface.co/mindchain) · 个人维护
 
 **让 Claude Code 从用户纠正中持久学习、不再重犯的技能系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "haddock-development/claude-reflect-system 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 382 --> 388
-    line [384, 383, 384, 385, 386, 387, 387]
+    title "haddock-development/claude-reflect-system 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 382 --> 389
+    line [383, 384, 385, 386, 387, 388]
 ```
 
-2026-11-02 384 → 2026-12-05 387（+3）
+2026-11-06 383 → 2026-12-06 388（+5）
 
 
 ---

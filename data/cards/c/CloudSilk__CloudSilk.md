@@ -1,6 +1,6 @@
 # CloudSilk/CloudSilk
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/CloudSilk/CloudSilk) · [官网](http://101.132.37.232:50015/) · 组织维护 · 中文 README
+⭐ 25 · Go · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/CloudSilk/CloudSilk) · [官网](http://101.132.37.232:50015/) · 组织维护 · 中文 README
 
 **开源工厂制造运营管理（MOM）系统，连接 ERP 与产线执行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CloudSilk/CloudSilk 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-02 24 → 2026-12-05 24（+0）
+2026-11-06 24 → 2026-12-06 25（+1）
 
 
 ---

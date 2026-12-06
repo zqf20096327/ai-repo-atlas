@@ -1,6 +1,6 @@
 # microsoft/superbenchmark
 
-⭐ 402 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/superbenchmark) · [官网](https://aka.ms/superbench) · 组织维护
+⭐ 402 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/superbenchmark) · [官网](https://aka.ms/superbench) · 组织维护
 
 **面向 AI 基础设施的验证与性能剖析工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/superbenchmark 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-12-04", "2026-12-06"]
     y-axis "stars" 398 --> 403
     line [401, 399, 401, 402, 401, 402, 402]
 ```
 
-2026-11-01 401 → 2026-12-05 402（+1）
+2026-11-02 401 → 2026-12-06 402（+1）
 
 
 ---

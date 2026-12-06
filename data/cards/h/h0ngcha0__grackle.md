@@ -1,6 +1,6 @@
 # h0ngcha0/grackle
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/h0ngcha0/grackle) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/h0ngcha0/grackle) · 个人维护
 
 **把个人 Grok Bot 接入 Slack 当独立队友运行的桥接器**
 
@@ -40,6 +40,18 @@ grackle 是一个 Node.js/Docker 网关：为每个已有 Grok Bot 创建独立 
 > L5:  Bring your personal Grok Bots into Slack as teammates.
 > L12: grackle works with the Grok Bot you already have on a personal plan, through the bot's webhook
 > L34: grackle listens to Slack for each bot. When someone mentions a bot or DMs it, grackle passes the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "h0ngcha0/grackle 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

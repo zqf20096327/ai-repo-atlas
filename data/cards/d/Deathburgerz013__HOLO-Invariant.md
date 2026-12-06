@@ -1,6 +1,6 @@
 # Deathburgerz013/HOLO-Invariant
 
-⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Deathburgerz013/HOLO-Invariant) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Deathburgerz013/HOLO-Invariant) · 个人维护
 
 **AI 会话/交接场景下的状态连续性验证框架**
 
@@ -45,13 +45,13 @@ Python 框架，面向需要在会话、模型、工具与执行环境之间保�
 
 ```mermaid
 xychart-beta
-    title "Deathburgerz013/HOLO-Invariant 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 13 --> 21
-    line [15, 14, 16, 17, 18, 20, 20]
+    title "Deathburgerz013/HOLO-Invariant 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 13 --> 22
+    line [14, 16, 17, 18, 20, 21]
 ```
 
-2026-11-02 15 → 2026-12-05 20（+5）
+2026-11-06 14 → 2026-12-06 21（+7）
 
 
 ---

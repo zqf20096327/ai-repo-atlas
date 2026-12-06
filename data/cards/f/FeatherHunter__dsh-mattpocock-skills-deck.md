@@ -1,10 +1,10 @@
 # FeatherHunter/dsh-mattpocock-skills-deck
 
-⭐ 453 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
+⭐ 456 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
 
-**DSH 的 mattpocock/skills 任务面板插件：可视化管理 issue 工作流**
+**DSH 插件：把 mattpocock/skills 任务流化作可视化任务板管理 issue**
 
-面向 DSH CLI 的插件，安装即内置 mattpocock/skills v1.3.2 的 27 个技能，把技能工作流呈现为游戏式任务面板。功能包括任务板（探索/实施地图与普通 issue 分列、一键注入 prompt、多工作区多会话并发）、胶囊状态栏、新增需求引导流程、技能面板（可查看原文）、GitHub/本地 Markdown/GitLab 三种后端切换与环境自检、简化版本管理与标签调色板。GitHub 后端需本机 gh 登录账号具备 push/triage 权限；本地 Markdown 为预览版，GitLab 尚无人力开发。
+面向 DSH CLI 的插件，安装即内置 mattpocock/skills v1.3.2 的 27 个技能，无需手动安装。在 DSH 侧边栏提供任务面板：以探索地图/实施地图卡片展示拆分后的任务，支持多工作区多会话并发处理 GitHub/GitLab issue 与本地 Markdown（预览版）。提供胶囊状态栏、需求新增引导、技能详情页、多后端切换与环境自检、Git 版本管理页面、标签调色板，六步初始化流程引导配置。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 安装即内置 mattpocock/skills v1.3.2 的 27 个技能，无需手动安装
-- 任务板支持技能任务拆分与多工作区多会话并发执行
-- 支持 GitHub、本地 Markdown、GitLab 三种后端与环境逐项自检
-- 提供技能原文查看面板与一键 prompt 注入
+- 安装即自带 27 个 mattpocock/skills 技能并提供原文查看
+- GitHub、GitLab、本地 Markdown 三种后端可切换
+- 任务拆分后多工作区多会话并发执行
+- 环境逐项自检与标签颜色调色板配置
 
 ## 适用场景
 
-- 在 DSH 侧边栏可视化管理 GitHub issue 与任务拆分
-- 新手学习 mattpococck/skills 套件的原始技能说明
-- 多会话并发处理大量拆分后的开发任务
+- 在 DSH 里用任务板方式并发处理仓库 issue
+- 新手通过技能原文页学习 mattpocock/skills 用法
+- 用 AI 会话把新需求走完探索/实施流程落地
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 工作流
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L6: 让 mattpocock/skills 在 DSH 里化作游戏系统的任务面板。
 > L21: npm install -g @deepseek-ai/dsh
-> L61: 根据办公环境不同提供多样后端：GitHub、本地 Markdown、GitLab。
+> L30: DSH侧边栏-总览任务面板全貌。通过插件内置SKILLS的任务拆分，可以做到session并发处理。效率加倍省心。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FeatherHunter/dsh-mattpocock-skills-deck 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 202 --> 475
-    line [274, 224, 320, 338, 343, 350, 359, 363, 369, 373, 380, 383, 391, 398, 401, 403, 412, 421, 420, 423, 426, 428, 434, 442, 447, 453]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 201 --> 479
+    line [224, 320, 338, 343, 350, 359, 363, 369, 373, 380, 383, 391, 398, 401, 403, 412, 421, 420, 423, 426, 428, 434, 442, 447, 453, 456]
 ```
 
-2026-11-02 274 → 2026-12-05 453（+179）
+2026-11-06 224 → 2026-12-06 456（+232）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7fc42e95ef33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `2c58619ee0f2` · [字段定义](../../DATASET.md)*

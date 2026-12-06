@@ -1,6 +1,6 @@
 # KwanWaiPang/Awesome-Transformer-based-SLAM
 
-⭐ 318 · 推送 2026-12-02 · [GitHub](https://github.com/KwanWaiPang/Awesome-Transformer-based-SLAM) · [官网](https://kwanwaipang.github.io/Transformer_SLAM/) · 个人维护 · 中文 README
+⭐ 319 · 推送 2026-12-02 · [GitHub](https://github.com/KwanWaiPang/Awesome-Transformer-based-SLAM) · [官网](https://kwanwaipang.github.io/Transformer_SLAM/) · 个人维护 · 中文 README
 
 **面向 SLAM 研究者的 Transformer 方法论文清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "KwanWaiPang/Awesome-Transformer-based-SLAM 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-20", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 315 --> 319
-    line [316, 317, 318, 318]
+    x-axis ["2026-11-06", "2026-11-20", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 315 --> 320
+    line [316, 317, 318, 319]
 ```
 
-2026-11-02 316 → 2026-12-05 318（+2）
+2026-11-06 316 → 2026-12-06 319（+3）
 
 
 ---

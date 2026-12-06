@@ -1,6 +1,6 @@
 # Verenu/Verenu
 
-⭐ 20 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Verenu/Verenu) · [官网](https://verenu.com) · 组织维护
+⭐ 20 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Verenu/Verenu) · [官网](https://verenu.com) · 组织维护
 
 **跨平台开源 AI 听写桌面应用：按住热键说话即得整理文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Verenu/Verenu 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-03", "2026-12-06"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-02 18 → 2026-12-05 20（+2）
+2026-11-06 18 → 2026-12-06 20（+2）
 
 
 ---

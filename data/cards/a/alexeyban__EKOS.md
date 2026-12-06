@@ -1,6 +1,6 @@
 # alexeyban/EKOS
 
-⭐ 29 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/alexeyban/EKOS) · [官网](https://ekos.dev) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alexeyban/EKOS) · [官网](https://ekos.dev) · 个人维护
 
 **把企业代码/SQL/文档编译为知识账本供 AI agent 查询的平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexeyban/EKOS 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-05"]
+    title "alexeyban/EKOS 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-06"]
     y-axis "stars" 22 --> 30
-    line [26, 23, 26, 28, 29, 29]
+    line [23, 26, 28, 29, 29]
 ```
 
-2026-11-02 26 → 2026-12-05 29（+3）
+2026-11-06 23 → 2026-12-06 29（+6）
 
 
 ---

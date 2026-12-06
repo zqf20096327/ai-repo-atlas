@@ -1,6 +1,6 @@
 # everafterlabs/jes
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/everafterlabs/jes) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/everafterlabs/jes) · 组织维护
 
 **AI agent 安全防护库：拦截注入/越狱/泄密的工具调用与响应检查**
 
@@ -44,13 +44,13 @@ Apache-2.0 的 Python 库，为 AI agent 各环节（用户输入、检索内容
 
 ```mermaid
 xychart-beta
-    title "everafterlabs/jes 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
-    y-axis "stars" 14 --> 19
-    line [17, 15, 17, 18, 18]
+    title "everafterlabs/jes 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    y-axis "stars" 14 --> 20
+    line [15, 17, 18, 19]
 ```
 
-2026-11-02 17 → 2026-12-05 18（+1）
+2026-11-06 15 → 2026-12-06 19（+4）
 
 
 ---

@@ -45,13 +45,13 @@ Apache-2.0 的 AML 工程参考平台：将客户、账户与交易记录转换�
 
 ```mermaid
 xychart-beta
-    title "mominalix/AI-Based-Anti-Money-Laundering-AML-System 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
+    title "mominalix/AI-Based-Anti-Money-Laundering-AML-System 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-06"]
     y-axis "stars" 17 --> 21
-    line [19, 18, 19, 20, 20]
+    line [18, 19, 20, 20]
 ```
 
-2026-11-02 19 → 2026-12-05 20（+1）
+2026-11-06 18 → 2026-12-06 20（+2）
 
 
 ---

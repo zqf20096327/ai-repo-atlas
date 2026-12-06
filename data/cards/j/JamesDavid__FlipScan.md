@@ -1,6 +1,6 @@
 # JamesDavid/FlipScan
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-08-01 · [GitHub](https://github.com/JamesDavid/FlipScan) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-08-01 · [GitHub](https://github.com/JamesDavid/FlipScan) · 个人维护
 
 **把翻书视频/照片/PDF 转成校对过的电子书与有声书的本地工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JamesDavid/FlipScan 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 15 --> 23
-    line [18, 16, 19, 20, 21, 22, 22]
+    title "JamesDavid/FlipScan 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 15 --> 24
+    line [16, 19, 20, 21, 22, 23]
 ```
 
-2026-11-02 18 → 2026-12-05 22（+4）
+2026-11-06 16 → 2026-12-06 23（+7）
 
 
 ---

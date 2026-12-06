@@ -1,6 +1,6 @@
 # mycodespace-ai/devcapsule
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/mycodespace-ai/devcapsule) · [官网](https://devcapsule.mycodespace.ai) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mycodespace-ai/devcapsule) · [官网](https://devcapsule.mycodespace.ai) · 个人维护
 
 **将编码 agent、IDE 与调试工具置于同一 Docker 容器的开发环境工具**
 
@@ -47,12 +47,12 @@ DevCapsule 用 Docker 容器承载编码 agent 与完整 IDE（PyCharm、Intelli
 ```mermaid
 xychart-beta
     title "mycodespace-ai/devcapsule 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-05 3（+0）
+2026-12-03 3 → 2026-12-06 3（+0）
 
 
 ---

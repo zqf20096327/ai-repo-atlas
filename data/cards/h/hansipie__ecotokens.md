@@ -1,6 +1,6 @@
 # hansipie/ecotokens
 
-⭐ 23 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hansipie/ecotokens) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hansipie/ecotokens) · 个人维护
 
 **AI 编码代理的 token 压缩工具：拦截并精简工具输出，TUI 展示节省额**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hansipie/ecotokens 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 19 --> 24
-    line [21, 20, 21, 22, 23, 23]
+    title "hansipie/ecotokens 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-02 21 → 2026-12-05 23（+2）
+2026-11-06 20 → 2026-12-06 24（+4）
 
 
 ---

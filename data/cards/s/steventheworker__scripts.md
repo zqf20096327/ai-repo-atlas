@@ -1,6 +1,6 @@
 # steventheworker/scripts
 
-⭐ 15 · AppleScript · 推送 2026-12-04 · [GitHub](https://github.com/steventheworker/scripts) · 个人维护
+⭐ 15 · AppleScript · 推送 2026-12-05 · [GitHub](https://github.com/steventheworker/scripts) · 个人维护
 
 **个人 macOS/zsh 配套的零散脚本集合**
 
@@ -39,6 +39,18 @@
 
 > L3: anything that didn't fit into an alias for my shell config, or belong in a specific project's scripts/version contro
 > L8: - `ai/` scripts for llama.cpp, pi, shell-gpt (/model alias to set default model for specific tasks)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "steventheworker/scripts 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-05 15 → 2026-12-06 15（+0）
 
 
 ---

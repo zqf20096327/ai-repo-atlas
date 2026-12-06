@@ -1,6 +1,6 @@
 # hermes-labs-ai/hermes-jailbench
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://hermes-labs.ai) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://hermes-labs.ai) · 组织维护
 
 **面向 LLM 端点的越狱回归基准：重放已知攻击并评分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hermes-labs-ai/hermes-jailbench 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-26", "2026-11-30", "2026-12-06"]
     y-axis "stars" 11 --> 16
     line [12, 13, 15, 15]
 ```
 
-2026-11-02 12 → 2026-12-05 15（+3）
+2026-11-06 12 → 2026-12-06 15（+3）
 
 
 ---

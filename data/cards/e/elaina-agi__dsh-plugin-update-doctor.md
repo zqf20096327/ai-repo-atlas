@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elaina-agi/dsh-plugin-update-doctor 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "elaina-agi/dsh-plugin-update-doctor 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-12-04 16 → 2026-12-05 17（+1）
+2026-12-04 16 → 2026-12-06 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tomasz-tomczyk/crit-web
 
-⭐ 38 · Elixir · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tomasz-tomczyk/crit-web) · [官网](https://crit.md) · 个人维护
+⭐ 38 · Elixir · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tomasz-tomczyk/crit-web) · [官网](https://crit.md) · 个人维护
 
 **Crit CLI 的托管分享服务：将 AI agent 审查结果发布为公开网页**
 
@@ -44,13 +44,13 @@ crit-web 是本地优先 CLI 工具 Crit 的配套 Web 服务：用户在 crit C
 
 ```mermaid
 xychart-beta
-    title "tomasz-tomczyk/crit-web 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-05"]
+    title "tomasz-tomczyk/crit-web 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-06"]
     y-axis "stars" 32 --> 39
-    line [35, 33, 35, 37, 38, 38]
+    line [33, 35, 37, 38, 38]
 ```
 
-2026-11-02 35 → 2026-12-05 38（+3）
+2026-11-06 33 → 2026-12-06 38（+5）
 
 
 ---

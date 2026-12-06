@@ -40,6 +40,18 @@
 > L11: > A curated list of tools, models, datasets, papers, and resources related to generative artificial intelligence.
 > L13: Generative AI refers to algorithms (like GANs, VAEs, and LLMs) that can generate new content—text, images, music, c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awelist/awesome-generative-ai 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2ee73a6d0e83` · [字段定义](../../DATASET.md)*

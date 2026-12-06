@@ -1,6 +1,6 @@
 # BBAIGC/BBTV-AI-Canvas
 
-⭐ 22 · 推送 2026-12-04 · [GitHub](https://github.com/BBAIGC/BBTV-AI-Canvas) · [官网](https://bbtv.ainivox.cn/) · 组织维护 · 中文 README
+⭐ 23 · 推送 2026-12-04 · [GitHub](https://github.com/BBAIGC/BBTV-AI-Canvas) · [官网](https://bbtv.ainivox.cn/) · 组织维护 · 中文 README
 
 **面向 Windows 创作者的本地 AI 无限画布：图片视频生成与放大**
 
@@ -45,13 +45,13 @@ Windows 本地运行的 AI 无限画布软件，把参考图、剧本、分镜�
 
 ```mermaid
 xychart-beta
-    title "BBAIGC/BBTV-AI-Canvas 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 3 --> 23
-    line [4, 8, 11, 16, 17, 19, 20, 22]
+    title "BBAIGC/BBTV-AI-Canvas 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 24
+    line [4, 8, 11, 16, 17, 19, 20, 22, 23]
 ```
 
-2026-11-26 4 → 2026-12-05 22（+18）
+2026-11-26 4 → 2026-12-06 23（+19）
 
 
 ---

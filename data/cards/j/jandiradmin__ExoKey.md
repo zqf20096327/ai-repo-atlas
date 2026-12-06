@@ -1,6 +1,6 @@
 # jandiradmin/ExoKey
 
-⭐ 4 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jandiradmin/ExoKey) · [官网](https://exokey.top) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jandiradmin/ExoKey) · [官网](https://exokey.top) · 个人维护
 
 **macOS 键盘布局自动纠正与本地 AI 补全的菜单栏工具**
 
@@ -39,6 +39,18 @@ ExoKey 是 macOS 菜单栏应用，修正英文/俄文/乌克兰文布局下打�
 
 > L5: ExoKey fixes text typed in the wrong keyboard layout on macOS (English, Russian, Ukrainian) and suggests the next wo
 > L26:  - Runs a local Qwen3-4B model through llama.cpp. You download it from Settings: 2.5 GB fast or 4.3 GB accurate.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jandiradmin/ExoKey 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-05 4 → 2026-12-06 5（+1）
 
 
 ---

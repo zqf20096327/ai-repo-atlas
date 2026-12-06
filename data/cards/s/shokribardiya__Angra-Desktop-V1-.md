@@ -1,6 +1,6 @@
 # shokribardiya/Angra-Desktop-V1-
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/shokribardiya/Angra-Desktop-V1-) · [官网](https://shokribardiya.github.io/Angra_AI/) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/shokribardiya/Angra-Desktop-V1-) · [官网](https://shokribardiya.github.io/Angra_AI/) · 个人维护
 
 **本地优先的桌面 AI agent 工作台，受控编排模型完成编码/安全/研究任务**
 
@@ -40,6 +40,18 @@ ANGRA 是 Oblivion 开发的 Windows 桌面 AI 工作台，将语言模型接入
 > L4: ANGRA is a desktop AI workbench by **Oblivion**. It connects language
 > L9: the project workspace**. ANGRA's harness mediates tool access,
 > L14: - Chat with models served by LM Studio.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shokribardiya/Angra-Desktop-V1- 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-05 6 → 2026-12-06 6（+0）
 
 
 ---

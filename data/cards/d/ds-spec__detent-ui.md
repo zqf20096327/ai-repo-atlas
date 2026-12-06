@@ -1,6 +1,6 @@
 # ds-spec/detent-ui
 
-⭐ 126 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 个人维护
+⭐ 130 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 个人维护
 
 **面向 AI 产品的 React 动效组件库：提示框、模型选择器、diff 审查等**
 
@@ -40,6 +40,18 @@ Detent UI 是一个面向 AI 产品的 React 组件库，提供 21 个 MIT 免�
 
 > L24: **Detent UI** is a React component library for products built on AI: prompt boxes, model pickers, diff review, voic
 > L27: - Built for **React 19**, **Tailwind CSS v4** and **Next.js** (App Router), animated with Motion
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ds-spec/detent-ui 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 125 --> 131
+    line [126, 130]
+```
+
+2026-12-05 126 → 2026-12-06 130（+4）
 
 
 ---

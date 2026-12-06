@@ -1,6 +1,6 @@
 # ammarkassabli/ai-site-cloner
 
-⭐ 43 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ammarkassabli/ai-site-cloner) · 个人维护
+⭐ 121 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ammarkassabli/ai-site-cloner) · 个人维护
 
 **把在线网站测量式克隆为可维护 Next.js 应用的平台**
 
@@ -40,6 +40,18 @@
 > L7: AI Site Cloner turns any live website into a pixel-accurate, fully working Next.js application by measuring rather t
 > L47: - A spec-completeness gate that blocks incomplete work before it reaches a builder, plus parallel builder agents th
 > L69: **Bring your own agent.** The extraction and QA tooling is plain Playwright, so any supported agent can drive it. T
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ammarkassabli/ai-site-cloner 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 36 --> 128
+    line [43, 121]
+```
+
+2026-12-05 43 → 2026-12-06 121（+78）
 
 
 ---

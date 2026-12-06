@@ -1,6 +1,6 @@
 # kkirchheim/pytorch-ood
 
-⭐ 354 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/kkirchheim/pytorch-ood) · [官网](https://pytorch-ood.readthedocs.io/) · 个人维护
+⭐ 354 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kkirchheim/pytorch-ood) · [官网](https://pytorch-ood.readthedocs.io/) · 个人维护
 
 **为深度学习研究者提供 PyTorch 实现的分布外检测方法库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kkirchheim/pytorch-ood 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "kkirchheim/pytorch-ood 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 349 --> 355
-    line [353, 350, 354, 354]
+    line [350, 354, 354]
 ```
 
-2026-11-02 353 → 2026-12-05 354（+1）
+2026-11-06 350 → 2026-12-06 354（+4）
 
 
 ---

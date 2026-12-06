@@ -1,10 +1,10 @@
 # sniklaus/softmax-splatting
 
-⭐ 514 · Python · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
+⭐ 514 · Python · 推送 2026-12-05 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
 
-**给视觉研究者提供可微前向形变算子的 PyTorch 参考实现**
+**视频帧插值所需的可微前向形变 PyTorch 算子实现**
 
-softmax splatting 算子的参考实现，出自 CVPR 2020 论文《Softmax Splatting for Video Frame Interpolation》，基于 PyTorch 并依赖 CUDA/CuPy。用途是对两帧图像或视频执行帧插值：run.py 支持以图像对或视频为输入生成输出；benchmark_middlebury.py 用 Middlebury 光流基准验证实现是否符合预期；另提供脚本复现论文第三图，对比 summation/average/linear/softmax splatting。许可证限定仅限学术用途，商用需联系作者。
+CVPR 2020 论文《Softmax Splatting for Video Frame Interpolation》的参考实现，提供可微前向形变算子 softmax splatting：通过平移不变的重要性度量处理多个源像素映射到同一目标像素的情形。支持对图像帧对或视频运行插值命令，附 Middlebury 光流基准验证脚本、数值更稳定版本 softsplat_stable.py，示例脚本依赖 OpenCV 读取图像与光流。许可仅限学术用途，商用需另行联系作者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ softmax splatting 算子的参考实现，出自 CVPR 2020 论文《Softmax Spla
 
 ## 能力要点
 
-- softmax splatting 算子的参考实现，支持可微前向形变
-- run.py 支持图像对与视频两种输入的帧插值
-- 提供 Middlebury 光流基准脚本验证实现正确性
-- 可复现论文中多种 splatting 方式的对比
+- softmax splatting 算子的 PyTorch/CUDA 参考实现
+- 支持对图像帧对与视频文件直接运行插值命令
+- 提供数值更稳定的 softsplat_stable.py 变体
+- 附 Middlebury 与 Xiph 基准复现脚本
 
 ## 适用场景
 
-- 给视频帧插值模型提供可微的 forward warping 模块
-- 用 Middlebury/Xiph 基准复现论文指标
-- 比较不同 splatting 策略对插值结果的影响
+- 对两帧图像之间做视频帧插值
+- 在自己的光流模型中引入可微前向形变算子
+- 复现论文中的 splatting 方法对比与基准指标
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ softmax splatting 算子的参考实现，出自 CVPR 2020 论文《Softmax Spla
 ```mermaid
 xychart-beta
     title "sniklaus/softmax-splatting 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-06"]
     y-axis "stars" 511 --> 515
     line [514, 513, 512, 513, 514, 514]
 ```
 
-2026-11-16 514 → 2026-12-05 514（+0）
+2026-11-16 514 → 2026-12-06 514（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `9d76704ebc94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `e8dd2f47109f` · [字段定义](../../DATASET.md)*

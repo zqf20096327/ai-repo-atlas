@@ -40,6 +40,18 @@
 > L3: A skill plugin for Claude Code and OpenCode that teaches the agent how to inspect and operate Nokia's two SR network
 > L34: - **On-demand YANG models** - `ensure-yang.sh [--no-index] <nos> <version>...` checks a dedicated local cache (`~/.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "antoinekh/nokia-sr-skills 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d74823c94393` · [字段定义](../../DATASET.md)*

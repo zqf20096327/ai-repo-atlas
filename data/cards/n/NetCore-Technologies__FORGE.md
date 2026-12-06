@@ -1,6 +1,6 @@
 # NetCore-Technologies/FORGE
 
-⭐ 3 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/NetCore-Technologies/FORGE) · [官网](https://netcore-technologies.github.io/FORGE/) · 组织维护
+⭐ 3 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/NetCore-Technologies/FORGE) · [官网](https://netcore-technologies.github.io/FORGE/) · 组织维护
 
 **面向小型团队的本地代码验证与 agent 工具策略 CLI 工作台**
 
@@ -47,12 +47,12 @@ FORGE 是一个本地优先的开发者工作台 CLI，面向小型团队与开�
 ```mermaid
 xychart-beta
     title "NetCore-Technologies/FORGE 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-05 3（+0）
+2026-11-29 3 → 2026-12-06 3（+0）
 
 
 ---

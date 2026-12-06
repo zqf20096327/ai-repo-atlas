@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chandewardnyanesh/kronos-nse-terminal 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    title "chandewardnyanesh/kronos-nse-terminal 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13, 13]
 ```
 
-2026-10-31 10 → 2026-12-05 13（+3）
+2026-11-01 11 → 2026-12-06 13（+2）
 
 
 ---

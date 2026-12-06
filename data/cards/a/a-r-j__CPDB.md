@@ -1,6 +1,6 @@
 # a-r-j/CPDB
 
-⭐ 36 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/a-r-j/CPDB) · 个人维护
+⭐ 36 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/a-r-j/CPDB) · 个人维护
 
 **Cython 实现的 PDB 蛋白质结构解析库，输出字典/DataFrame**
 
@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "a-r-j/CPDB 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "a-r-j/CPDB 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 33 --> 37
-    line [35, 34, 36, 36]
+    line [34, 36, 36]
 ```
 
-2026-11-02 35 → 2026-12-05 36（+1）
+2026-11-06 34 → 2026-12-06 36（+2）
 
 
 ---

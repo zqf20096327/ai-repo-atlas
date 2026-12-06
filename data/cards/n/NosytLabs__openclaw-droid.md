@@ -1,6 +1,6 @@
 # NosytLabs/openclaw-droid
 
-⭐ 36 · Shell · MIT · 推送 2026-08-29 · [GitHub](https://github.com/NosytLabs/openclaw-droid) · [官网](https://github.com/NosytLabs/openclaw-droid) · 组织维护
+⭐ 36 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NosytLabs/openclaw-droid) · [官网](https://github.com/NosytLabs/openclaw-droid) · 组织维护
 
 **在 Android Termux 上一键安装 OpenClaw AI 网关的脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NosytLabs/openclaw-droid 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-20", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-20", "2026-12-06"]
     y-axis "stars" 35 --> 51
     line [50, 37, 36, 36]
 ```
 
-2026-10-31 50 → 2026-12-05 36（-14）
+2026-11-01 50 → 2026-12-06 36（-14）
 
 
 ---

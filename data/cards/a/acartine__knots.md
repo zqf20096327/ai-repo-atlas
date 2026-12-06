@@ -1,6 +1,6 @@
 # acartine/knots
 
-⭐ 17 · Rust · MIT · 推送 2026-08-28 · [GitHub](https://github.com/acartine/knots) · [官网](https://thecartine.substack.com/p/oh-knots) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-08-28 · [GitHub](https://github.com/acartine/knots) · [官网](https://thecartine.substack.com/p/oh-knots) · 个人维护
 
 **本地优先、git 同步的人机 agent 工作流协调系统**
 
@@ -45,12 +45,12 @@ Beads 的轻量后继项目：以 append-only 事件加 SQLite 缓存记录工�
 ```mermaid
 xychart-beta
     title "acartine/knots 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 17 → 2026-12-06 18（+1）
 
 
 ---

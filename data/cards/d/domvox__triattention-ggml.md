@@ -1,6 +1,6 @@
 # domvox/triattention-ggml
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/domvox/triattention-ggml) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-04-18 · [GitHub](https://github.com/domvox/triattention-ggml) · 个人维护
 
 **面向 llama.cpp 的 KV cache 频率剪枝实现（HIP/ROCm GPU 内核）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "domvox/triattention-ggml 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-02 16 → 2026-12-05 16（+0）
+2026-11-06 16 → 2026-12-06 17（+1）
 
 
 ---

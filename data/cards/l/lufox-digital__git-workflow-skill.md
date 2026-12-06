@@ -1,6 +1,6 @@
 # lufox-digital/git-workflow-skill
 
-⭐ 66 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/git-workflow-skill) · 组织维护
+⭐ 66 · Shell · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/lufox-digital/git-workflow-skill) · 组织维护
 
 **为 AI Agent 提供工作流最佳实践的开源技能包**
 
@@ -41,6 +41,18 @@
 > L7: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-plat
 > L15: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
 > L19: - **Branching Strategies**: Git Flow (feature/release/hotfix branches), GitHub Flow (simple feature branches), trun
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/git-workflow-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 65 --> 67
+    line [66, 66]
+```
+
+2026-12-05 66 → 2026-12-06 66（+0）
 
 
 ---

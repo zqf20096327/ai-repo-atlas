@@ -1,6 +1,6 @@
 # sgl-project/sgl-amd-mono
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
 
 **SGLang 在 AMD Instinct GPU 上的 monokernel 解码内核插件库**
 
@@ -44,13 +44,13 @@ SGLang 框架的 AMD GPU monokernel 插件库：将解码器层的注意力、Mo
 
 ```mermaid
 xychart-beta
-    title "sgl-project/sgl-amd-mono 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-12-02", "2026-12-03", "2026-12-05"]
+    title "sgl-project/sgl-amd-mono 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 10 --> 28
-    line [11, 12, 17, 19, 20, 21, 25, 26, 27]
+    line [11, 12, 17, 19, 20, 21, 25, 26, 27, 27]
 ```
 
-2026-10-31 11 → 2026-12-05 27（+16）
+2026-11-01 11 → 2026-12-06 27（+16）
 
 
 ---

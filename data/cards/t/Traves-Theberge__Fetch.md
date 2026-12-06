@@ -1,6 +1,6 @@
 # Traves-Theberge/Fetch
 
-⭐ 12 · TypeScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/Traves-Theberge/Fetch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **WhatsApp 控制的自托管多智能体编码编排器**
 
@@ -11,7 +11,7 @@ Fetch 将 WhatsApp 消息作为入口，把编码任务分派到沙箱 Docker �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

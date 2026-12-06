@@ -1,6 +1,6 @@
 # jentic/jentic-public-apis
 
-⭐ 275 · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/jentic/jentic-public-apis) · [官网](https://jentic.com/apis) · 组织维护
+⭐ 275 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/jentic/jentic-public-apis) · [官网](https://jentic.com/apis) · 组织维护
 
 **面向 AI agent 的公开 API 知识目录：数千个 OpenAPI 规格与 AI 就绪评分**
 
@@ -44,13 +44,13 @@ Jentic 维护的公开 API 目录仓库：收录数千个 API 的机器可读 Op
 
 ```mermaid
 xychart-beta
-    title "jentic/jentic-public-apis 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-05"]
+    title "jentic/jentic-public-apis 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-06"]
     y-axis "stars" 263 --> 276
-    line [267, 264, 267, 269, 270, 271, 272, 274, 275, 275]
+    line [264, 267, 269, 270, 271, 272, 274, 275, 275]
 ```
 
-2026-11-02 267 → 2026-12-05 275（+8）
+2026-11-06 264 → 2026-12-06 275（+11）
 
 
 ---

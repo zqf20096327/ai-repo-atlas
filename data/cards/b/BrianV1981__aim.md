@@ -43,12 +43,12 @@ A.I.M.（Actual Intelligent Memory）原为长期运行的 Gemini CLI / ChatGPT 
 ```mermaid
 xychart-beta
     title "BrianV1981/aim 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-23", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-23", "2026-12-06"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-02 13 → 2026-12-05 14（+1）
+2026-11-06 13 → 2026-12-06 14（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 12 --> 127
-    line [21, 36, 50, 67, 83, 111, 112, 118]
+    line [21, 36, 50, 67, 83, 111, 112, 118, 118]
 ```
 
-2026-11-26 21 → 2026-12-05 118（+97）
+2026-11-26 21 → 2026-12-06 118（+97）
 
 
 ---

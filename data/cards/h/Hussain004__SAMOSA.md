@@ -1,6 +1,6 @@
 # Hussain004/SAMOSA
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Hussain004/SAMOSA) · [官网](https://samosa-math.vercel.app) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Hussain004/SAMOSA) · [官网](https://samosa-math.vercel.app) · 个人维护
 
 **数学推导逐步校验器：逐步检查矩阵/随机/代数推导**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hussain004/SAMOSA 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-12-05"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    title "Hussain004/SAMOSA 星数(近 3 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-12-06"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-10-31 3 → 2026-12-05 6（+3）
+2026-11-01 5 → 2026-12-06 7（+2）
 
 
 ---

@@ -41,6 +41,18 @@
 > L5: zkVM, so the aim is one tool for any model rather than one prover per model. Two models are proved end to end so
 > L51: Here the model is just a program, and an unchanged zkVM, SP1, proves it.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darshankabariya/zkvm-inference 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b0387225e650` · [字段定义](../../DATASET.md)*

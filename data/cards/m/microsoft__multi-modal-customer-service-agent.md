@@ -1,6 +1,6 @@
 # microsoft/multi-modal-customer-service-agent
 
-⭐ 79 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/multi-modal-customer-service-agent) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/multi-modal-customer-service-agent) · 组织维护
 
 **Azure 上的实时多模态多域客服 Agent 解决方案加速器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/multi-modal-customer-service-agent 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-05"]
+    x-axis ["2026-11-02", "2026-12-06"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-01 79 → 2026-12-05 79（+0）
+2026-11-02 79 → 2026-12-06 79（+0）
 
 
 ---

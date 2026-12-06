@@ -1,6 +1,6 @@
 # fantasyxxj/aibutler
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
 
 **带持久图记忆与持久身份的桌面 AI agent 运行时**
 
@@ -41,6 +41,18 @@
 > L11: > aibutler is a desktop runtime for long-running AI agents. Every persona has its own persistent memory, identity a
 > L29: - **Purpose-built graph memory engine**: embedded, single-file, entirely on your machine. The unit of memory is a p
 > L33: - **Model-agnostic**: a native agent engine that connects to official APIs, OpenAI-compatible endpoints or your own
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fantasyxxj/aibutler 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Valtora/Nojoin
 
-⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
+⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
 
 **自托管的会议记录与转录服务，无机器人入会**
 
@@ -45,12 +45,12 @@ Nojoin 是自托管应用：通过浏览器录制 Meet/Teams/Zoom 通话并在�
 ```mermaid
 xychart-beta
     title "Valtora/Nojoin 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-06"]
     y-axis "stars" 84 --> 91
-    line [86, 85, 86, 87, 89, 90]
+    line [85, 86, 87, 89, 90, 90]
 ```
 
-2026-11-02 86 → 2026-12-05 90（+4）
+2026-11-06 85 → 2026-12-06 90（+5）
 
 
 ---

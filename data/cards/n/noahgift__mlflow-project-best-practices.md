@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/mlflow-project-best-practices 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-05"]
+    x-axis ["2026-11-25", "2026-12-06"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-25 54 → 2026-12-05 54（+0）
+2026-11-25 54 → 2026-12-06 54（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sakeven/Selected
 
-⭐ 117 · Swift · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/sakeven/Selected) · [官网](https://plus.anynotes.app/) · 个人维护 · 中文 README
+⭐ 118 · Swift · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/sakeven/Selected) · [官网](https://plus.anynotes.app/) · 个人维护 · 中文 README
 
 **macOS 菜单栏工具：对选中文本执行搜索/翻译/AI 动作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sakeven/Selected 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 114 --> 118
-    line [116, 115, 116, 117, 117]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 114 --> 119
+    line [116, 115, 116, 117, 118]
 ```
 
-2026-11-02 116 → 2026-12-05 117（+1）
+2026-11-06 116 → 2026-12-06 118（+2）
 
 
 ---

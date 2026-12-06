@@ -1,6 +1,6 @@
 # jeremy341/MIRA-AI
 
-⭐ 12 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jeremy341/MIRA-AI) · [官网](mira-vision.vercel.app) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/jeremy341/MIRA-AI) · [官网](mira-vision.vercel.app) · 个人维护
 
 **基于 YOLO11n 的废弃物检测管线：识别玻璃/金属/纸/塑料/垃圾**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jeremy341/MIRA-AI 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

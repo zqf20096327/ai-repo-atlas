@@ -1,6 +1,6 @@
 # kokonut-labs/kokonutui
 
-⭐ 2,457 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
+⭐ 2,460 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
 
 **面向 React 开发者的 100+ AI 聊天与 agent 界面组件库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kokonut-labs/kokonutui 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 2416 --> 2460
-    line [2419, 2427, 2434, 2442, 2447, 2450, 2453, 2454, 2457]
+    title "kokonut-labs/kokonutui 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 2415 --> 2464
+    line [2419, 2427, 2434, 2442, 2447, 2450, 2453, 2454, 2457, 2460]
 ```
 
-2026-11-26 2,419 → 2026-12-05 2,457（+38）
+2026-11-26 2,419 → 2026-12-06 2,460（+41）
 
 
 ---

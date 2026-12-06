@@ -1,6 +1,6 @@
 # lufox-digital/github-project-skill
 
-⭐ 13 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/github-project-skill) · 组织维护
+⭐ 13 · Shell · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/lufox-digital/github-project-skill) · 组织维护
 
 **给 AI agent 用的 GitHub 仓库配置与平台功能技能包**
 
@@ -41,6 +41,18 @@
 > L19: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-pla
 > L27: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
 > L4: description: "GitHub repository setup and platform-specific features. This skill should be used when creating new Gi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/github-project-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-05 13 → 2026-12-06 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # samestrin/llm-interface
 
-⭐ 123 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samestrin/llm-interface) · [官网](https://www.npmjs.com/package/llm-interface) · 个人维护
+⭐ 121 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samestrin/llm-interface) · [官网](https://www.npmjs.com/package/llm-interface) · 个人维护
 
 **Node.js 统一 LLM 接口库：一个 API 调用 36 家模型服务商**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "samestrin/llm-interface 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 122 --> 125
-    line [123, 124, 123, 123]
+    title "samestrin/llm-interface 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 120 --> 125
+    line [124, 123, 121]
 ```
 
-2026-11-02 123 → 2026-12-05 123（+0）
+2026-11-06 124 → 2026-12-06 121（-3）
 
 
 ---

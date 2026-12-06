@@ -1,6 +1,6 @@
 # yunhai89/yunzai-agent-plugin
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yunhai89/yunzai-agent-plugin) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yunhai89/yunzai-agent-plugin) · 个人维护 · 中文 README
 
 **Yunzai 机器人的 AI Agent 插件：对话、工具调用、记忆与工具进化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yunhai89/yunzai-agent-plugin 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-26 10 → 2026-12-05 11（+1）
+2026-11-26 10 → 2026-12-06 11（+1）
 
 
 ---

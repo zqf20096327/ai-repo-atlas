@@ -1,10 +1,10 @@
 # pingdotgg/t3code
 
-⭐ 89,402 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
+⭐ 90,212 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
 
-**在桌面与手机统一操控本机编码 agent 的控制面**
+**在桌面与手机上统一控制本机编程 agent 的控制面**
 
-T3 Code 在用户自己的机器上运行已有的编码 agent（Claude Code、Codex、Cursor、OpenCode 等），将它们汇总到一个界面：线程可在桌面发起、手机批准下一步；每个线程可用独立 git worktree，提供 diff 审查与一键 commit/push/开 PR；可通过局域网、Tailscale 或 T3 Connect 远程访问。不转售 token，要求本机已有已登录的 agent。提供桌面端（macOS/Windows/Linux）、Web、CLI 及 iOS/Android 应用，源码 MIT 许可，商标与品牌不受 MIT 覆盖，fork 需更换品牌。
+T3 Code 是开源的编程 agent 控制面：在本机运行已登录的 agent（Claude Code、Codex、OpenCode 等 ACP agent），用单一界面统一管理线程，可在桌面发起、手机上批准下一步操作。机制包括线程中途切换模型、跨 agent 任务交接、每个线程独立 git worktree、一键 diff 审查与提交/推送/开 PR，支持局域网、Tailscale 或 T3 Connect 远程连接。MIT 许可，但商标与品牌不受许可授予。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ T3 Code 在用户自己的机器上运行已有的编码 agent（Claude Code、C
 
 ## 能力要点
 
-- 一个界面控制本机多个编码 agent，线程中途可切换模型
-- 桌面/手机/Web 共享同一服务器的线程状态，支持远程连接
-- 线程级 git worktree、diff 审查与一键提交/推送/开 PR
-- 源码 MIT 许可，允许 fork 但需替换商标与品牌
+- 不转售 token，直接驱动用户已登录的 agent 订阅
+- 支持 Claude Code、Codex、OpenCode 等及任意 ACP agent
+- 桌面/网页/iOS/Android 客户端共享同一服务器上的线程
+- 线程级 git worktree 与一键 diff 审查、提交、开 PR
 
 ## 适用场景
 
-- 在手机上远程批准家里/公司电脑上 agent 的下一步操作
-- 在同一个界面中管理多个编码 agent 并中途交接任务
-- 用 worktree 隔离不同 agent 线程并快速走完 git 流程
+- 在手机上远程批准电脑上 agent 的执行步骤
+- 在同一界面统一管理多个编程 agent 的任务线程
+- 让 Claude 与 Codex 在同一任务中协作交接
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ T3 Code 在用户自己的机器上运行已有的编码 agent（Claude Code、C
 
 > L7:  The open-source control plane for coding agents.
 > L20: T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then
-> L22: It works with Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any ACP a
+> L22: It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any ACP agent. If
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pingdotgg/t3code 星数(近 21 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 55095 --> 92520
-    line [58213, 59455, 60398, 61357, 62745, 64009, 65133, 66299, 67669, 69305, 71373, 74720, 79334, 80856, 82098, 82875, 83811, 85204, 86834, 88214, 89402]
+    title "pingdotgg/t3code 星数(近 22 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 55014 --> 93411
+    line [58213, 59455, 60398, 61357, 62745, 64009, 65133, 66299, 67669, 69305, 71373, 74720, 79334, 80856, 82098, 82875, 83811, 85204, 86834, 88214, 89402, 90212]
 ```
 
-2026-11-12 58,213 → 2026-12-05 89,402（+31,189）
+2026-11-12 58,213 → 2026-12-06 90,212（+31,999）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `60944e8295b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b9b04ecacc1a` · [字段定义](../../DATASET.md)*

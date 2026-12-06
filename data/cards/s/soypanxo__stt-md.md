@@ -41,6 +41,18 @@ macOS 菜单栏应用（Windows 11 64 位支持会议功能），将会议录音
 > L29: - **macOS en Apple Silicon** (Whisper usa Metal). Algunas funciones piden una versión mínima: audio del sistema, ma
 > L43: - **Rust 1.85+** para compilar (el crate usa edition 2024).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soypanxo/stt-md 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-05 12 → 2026-12-06 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a3e268c21796` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # adybag14-cyber/Abliteration
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
 
 **LLM abliteration（拒绝方向消除）方法手册与配套脚本合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adybag14-cyber/Abliteration 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 10 --> 25
-    line [11, 12, 14, 15, 18, 20, 21, 22, 23, 24]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 11 --> 26
+    line [12, 14, 15, 18, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-10-31 11 → 2026-12-05 24（+13）
+2026-11-01 12 → 2026-12-06 25（+13）
 
 
 ---

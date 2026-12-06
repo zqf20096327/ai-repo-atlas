@@ -45,12 +45,12 @@ Python 命令行工具，在终端输入提示词后调用 OpenAI Images API（d
 ```mermaid
 xychart-beta
     title "MrHacker-X/ArtifyX 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-02 23 → 2026-12-05 23（+0）
+2026-11-06 23 → 2026-12-06 23（+0）
 
 
 ---

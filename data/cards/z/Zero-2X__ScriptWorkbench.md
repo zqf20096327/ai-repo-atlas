@@ -41,6 +41,18 @@
 > L187: 1. 访问正式版工作台：**https://bianju.webaiproxy.top/**
 > L205:  本仓库仅用于「有剧 · AI 短剧编剧助手」产品功能展示与最新截图归档，不包含网站源码。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zero-2X/ScriptWorkbench 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4679976a82c1` · [字段定义](../../DATASET.md)*

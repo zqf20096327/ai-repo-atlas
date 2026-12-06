@@ -1,6 +1,6 @@
 # gulingguinxling-del/Motion-Form-Feedback
 
-⭐ 55 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/gulingguinxling-del/Motion-Form-Feedback) · 组织维护
+⭐ 55 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/gulingguinxling-del/Motion-Form-Feedback) · 组织维护
 
 **用摄像头实时统计动作次数并纠正姿态的健身训练应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gulingguinxling-del/Motion-Form-Feedback 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-02 55 → 2026-12-05 55（+0）
+2026-11-06 55 → 2026-12-06 55（+0）
 
 
 ---

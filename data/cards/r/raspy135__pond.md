@@ -1,6 +1,6 @@
 # raspy135/pond
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/raspy135/pond) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/raspy135/pond) · 个人维护
 
 **自托管主动式个人 AI 助手，本地模型运行**
 
@@ -41,6 +41,18 @@
 > L5:  A proactive personal AI assistant that lives on your own hardware.
 > L8:  What Pond does: handles email and messages you first, watches prices, runs errands in your browser, builds dashboar
 > L107: - Prompts are kept byte-stable between turns *and across chats* (static system prompt + tools first, per-chat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raspy135/pond 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
 
 
 ---

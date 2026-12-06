@@ -1,6 +1,6 @@
 # rachtibat/zennit-crp
 
-⭐ 141 · Jupyter Notebook · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/rachtibat/zennit-crp) · [官网](https://www.nature.com/articles/s42256-023-00711-8) · 组织维护
+⭐ 142 · Jupyter Notebook · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/rachtibat/zennit-crp) · [官网](https://www.nature.com/articles/s42256-023-00711-8) · 组织维护
 
 **PyTorch 神经网络可解释性库：概念相关性传播与相关性最大化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rachtibat/zennit-crp 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 140 --> 142
-    line [141, 141]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 140 --> 143
+    line [141, 142]
 ```
 
-2026-11-02 141 → 2026-12-05 141（+0）
+2026-11-06 141 → 2026-12-06 142（+1）
 
 
 ---

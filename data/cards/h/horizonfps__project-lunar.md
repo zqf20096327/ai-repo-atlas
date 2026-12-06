@@ -1,6 +1,6 @@
 # horizonfps/project-lunar
 
-⭐ 49 · Python · 推送 2026-09-07 · [GitHub](https://github.com/horizonfps/project-lunar) · 个人维护
+⭐ 50 · Python · 推送 2026-09-07 · [GitHub](https://github.com/horizonfps/project-lunar) · 个人维护
 
 **LLM 驱动的本地优先叙事 RPG 引擎：作者建世界，AI 讲故事**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "horizonfps/project-lunar 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 41 --> 50
-    line [42, 45, 47, 48, 49, 49]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 41 --> 51
+    line [42, 45, 47, 48, 49, 50]
 ```
 
-2026-11-02 42 → 2026-12-05 49（+7）
+2026-11-06 42 → 2026-12-06 50（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # sarasinha1207/SIH26239
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sarasinha1207/SIH26239) · [官网](https://aarohan-ai-platform.vercel.app/) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sarasinha1207/SIH26239) · [官网](https://aarohan-ai-platform.vercel.app/) · 个人维护
 
 **为部落事务部打造的奖学金 AI 预审与核验平台**
 
@@ -40,6 +40,18 @@
 > L2: Aarohan is an AI-enabled scholarship management platform built for the Ministry of Tribal Affairs. It prevents avoid
 > L24: - **Rules Over Black-Box Models**: Deterministic rules engines decide eligibility and scheme compliance; AI/LLM com
 > L81: - **AI-Assisted Document Intelligence & Scan Quality Pre-Checks**:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sarasinha1207/SIH26239 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 41 --> 51
+    line [42, 50]
+```
+
+2026-12-05 42 → 2026-12-06 50（+8）
 
 
 ---

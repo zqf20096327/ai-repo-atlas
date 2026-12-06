@@ -47,12 +47,12 @@ MioChat 的前端部分，与 mio-chat-backend 配合组成完整的 Agent 交�
 ```mermaid
 xychart-beta
     title "Pretend-to/mio-chat-frontend 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

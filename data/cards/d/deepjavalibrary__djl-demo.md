@@ -1,6 +1,6 @@
 # deepjavalibrary/djl-demo
 
-⭐ 352 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-11 · [GitHub](https://github.com/deepjavalibrary/djl-demo) · [官网](https://demo.djl.ai) · 组织维护
+⭐ 351 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-11 · [GitHub](https://github.com/deepjavalibrary/djl-demo) · [官网](https://demo.djl.ai) · 组织维护
 
 **Deep Java Library (DJL) 官方示例集，覆盖推理/训练/Android/AWS/大数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deepjavalibrary/djl-demo 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 351 --> 354
-    line [353, 352, 353, 352, 352]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 350 --> 354
+    line [353, 352, 353, 352, 351]
 ```
 
-2026-11-02 353 → 2026-12-05 352（-1）
+2026-11-06 353 → 2026-12-06 351（-2）
 
 
 ---

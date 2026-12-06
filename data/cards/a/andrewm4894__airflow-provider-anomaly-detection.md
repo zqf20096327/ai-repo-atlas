@@ -45,12 +45,12 @@ Apache Airflow 的异常检测 provider 包：用户用 SQL 查询定义指标�
 ```mermaid
 xychart-beta
     title "andrewm4894/airflow-provider-anomaly-detection 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-02 22 → 2026-12-05 22（+0）
+2026-11-06 22 → 2026-12-06 22（+0）
 
 
 ---

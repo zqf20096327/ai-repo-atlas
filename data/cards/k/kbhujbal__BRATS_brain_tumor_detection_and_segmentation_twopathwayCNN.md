@@ -1,6 +1,6 @@
 # kbhujbal/BRATS_brain_tumor_detection_and_segmentation_twopathwayCNN
 
-⭐ 23 · Python · MIT · 推送 2026-04-12 · [GitHub](https://github.com/kbhujbal/BRATS_brain_tumor_detection_and_segmentation_twopathwayCNN) · [官网](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=1701&id=8) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-04-12 · [GitHub](https://github.com/kbhujbal/BRATS_brain_tumor_detection_and_segmentation_twopathwayCNN) · [官网](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=1701&id=8) · 个人维护
 
 **PyTorch 复现双通路 CNN 脑肿瘤 MRI 分割（BraTS 2020）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kbhujbal/BRATS_brain_tumor_detection_and_segmentation_twopathwayCNN 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-02 23 → 2026-12-05 23（+0）
+2026-11-06 23 → 2026-12-06 24（+1）
 
 
 ---

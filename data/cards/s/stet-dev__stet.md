@@ -41,6 +41,18 @@
 > L25: - **MCP server.** `stet mcp` exposes all of this as tools to Claude Code, Cursor and any MCP client.
 > L122: |`stet report [--base main] [--auto] [--out report.md] [--strict] [--annotate] [--summary-json f.json]`|The pull r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stet-dev/stet 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b9356803243e` · [字段定义](../../DATASET.md)*

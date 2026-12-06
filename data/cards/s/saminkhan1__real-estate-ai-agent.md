@@ -1,6 +1,6 @@
 # saminkhan1/real-estate-ai-agent
 
-⭐ 34 · Python · GPL-3.0 · 推送 2026-05-21 · [GitHub](https://github.com/saminkhan1/real-estate-ai-agent) · 个人维护
+⭐ 35 · Python · GPL-3.0 · 推送 2026-05-21 · [GitHub](https://github.com/saminkhan1/real-estate-ai-agent) · 个人维护
 
 **面向房产中介的全栈 AI 助手：线索接入、房源查询、预约排期**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saminkhan1/real-estate-ai-agent 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-02 33 → 2026-12-05 34（+1）
+2026-11-06 33 → 2026-12-06 35（+2）
 
 
 ---

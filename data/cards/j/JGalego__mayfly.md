@@ -40,6 +40,18 @@ Mayfly 是一个 Podman Desktop 扩展：用户用自然语言描述需求，模
 > L19: Describe what you need. Mayfly builds a small web app and runs it in Podman on your computer. The model writes the 
 > L33: 2. Open **Mayfly → Settings → Models**. The default is OpenAI's `gpt-6.2-sol`. Add a key or choose another provider
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JGalego/mayfly 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `c79008418aac` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "staskh/awesome-math-and-trading 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-18", "2026-12-05"]
+    title "staskh/awesome-math-and-trading 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-18", "2026-12-05", "2026-12-06"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-02 21 → 2026-12-05 23（+2）
+2026-11-06 21 → 2026-12-06 23（+2）
 
 
 ---

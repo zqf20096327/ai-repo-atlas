@@ -1,6 +1,6 @@
 # PradeepaRW/project-nova
 
-⭐ 34 · Shell · 推送 2026-10-12 · [GitHub](https://github.com/PradeepaRW/project-nova) · 个人维护
+⭐ 33 · Shell · 推送 2026-10-12 · [GitHub](https://github.com/PradeepaRW/project-nova) · 个人维护
 
 **连接 25+ 专业 agent 的多智能体架构，基于 n8n 与 MCP**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PradeepaRW/project-nova 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 32 --> 35
+    line [34, 33]
 ```
 
-2026-11-02 34 → 2026-12-05 34（+0）
+2026-11-06 34 → 2026-12-06 33（-1）
 
 
 ---

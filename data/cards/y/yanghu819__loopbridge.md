@@ -1,6 +1,6 @@
 # yanghu819/loopbridge
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yanghu819/loopbridge) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/yanghu819/loopbridge) · 个人维护
 
 **循环语言模型的预填充/解码循环数解耦适配器，含训练评测代码**
 
@@ -40,6 +40,18 @@ LoopBridge 是一篇论文配套的完整开源实现：提出可折叠 KV 适�
 > L12: Looped language models run the same loop count for prompt prefill and token decode—even though prefill takes **<3%*
 > L14: > **Fully Open-Source in this Repo (MIT):** Every piece of LoopBridge is publicly released—full training & evaluati
 > L76: 1. **Foldable Prompt KV Bridge (`r=0`).** The frozen backbone runs *m* prefill loops; lightweight cross-loop KV pro
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yanghu819/loopbridge 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

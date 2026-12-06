@@ -44,13 +44,13 @@ Cortex（AI on Blockchain）区块链的官方 Go 语言全节点实现。通过
 
 ```mermaid
 xychart-beta
-    title "CortexFoundation/CortexTheseus 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "CortexFoundation/CortexTheseus 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 153 --> 156
-    line [155, 154, 155, 155]
+    line [154, 155, 155]
 ```
 
-2026-11-02 155 → 2026-12-05 155（+0）
+2026-11-06 154 → 2026-12-06 155（+1）
 
 
 ---

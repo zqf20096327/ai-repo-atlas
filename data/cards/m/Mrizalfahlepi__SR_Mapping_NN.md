@@ -1,6 +1,6 @@
 # Mrizalfahlepi/SR_Mapping_NN
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/Mrizalfahlepi/SR_Mapping_NN) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-03-25 · [GitHub](https://github.com/Mrizalfahlepi/SR_Mapping_NN) · 个人维护
 
 **用 XGBoost 分类器过滤 XAUUSD 交易入场信号的 ML 项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mrizalfahlepi/SR_Mapping_NN 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
+    title "Mrizalfahlepi/SR_Mapping_NN 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 13, 12, 12]
+    line [12, 13, 12, 13]
 ```
 
-2026-11-02 13 → 2026-12-05 12（-1）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

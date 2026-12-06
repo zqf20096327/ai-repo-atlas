@@ -1,6 +1,6 @@
 # Julien-Livet/aicpp
 
-⭐ 22 · C++ · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/Julien-Livet/aicpp) · [官网](https://julien-livet.github.io/aicpp/) · 个人维护
+⭐ 23 · C++ · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/Julien-Livet/aicpp) · [官网](https://julien-livet.github.io/aicpp/) · 个人维护
 
 **LLM 引导的确定性符号程序合成引擎，求解 ARC 任务**
 
@@ -45,13 +45,13 @@ C++23 编写的神经符号程序合成引擎：LLM 不直接生成答案，而�
 
 ```mermaid
 xychart-beta
-    title "Julien-Livet/aicpp 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 18 --> 23
-    line [21, 19, 21, 22, 22]
+    title "Julien-Livet/aicpp 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 18 --> 24
+    line [19, 21, 22, 23]
 ```
 
-2026-11-02 21 → 2026-12-05 22（+1）
+2026-11-06 19 → 2026-12-06 23（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # blueberrycongee/wuu
 
-⭐ 66 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/blueberrycongee/wuu) · 个人维护 · 中文 README
+⭐ 65 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/blueberrycongee/wuu) · 个人维护 · 中文 README
 
 **本地运行的 BYOK AI 编码代理桌面应用，含 CLI 与多代理编排**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "blueberrycongee/wuu 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-05"]
+    title "blueberrycongee/wuu 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-05", "2026-12-06"]
     y-axis "stars" 60 --> 67
-    line [61, 63, 64, 65, 66]
+    line [61, 63, 64, 65, 66, 65]
 ```
 
-2026-11-02 61 → 2026-12-05 66（+5）
+2026-11-06 61 → 2026-12-06 65（+4）
 
 
 ---

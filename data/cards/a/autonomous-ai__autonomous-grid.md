@@ -1,6 +1,6 @@
 # autonomous-ai/autonomous-grid
 
-⭐ 282 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/autonomous-ai/autonomous-grid) · [官网](https://www.autonomous.ai/grid) · 组织维护
+⭐ 283 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/autonomous-ai/autonomous-grid) · [官网](https://www.autonomous.ai/grid) · 组织维护
 
 **把家里多台电脑组成本地模型内网，统一 OpenAI 端点**
 
@@ -46,13 +46,13 @@ Grid 是一个本地分布式推理编排 CLI：将用户已有的多台电脑�
 
 ```mermaid
 xychart-beta
-    title "autonomous-ai/autonomous-grid 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 268 --> 283
-    line [273, 269, 276, 277, 278, 279, 280, 281, 282, 282]
+    title "autonomous-ai/autonomous-grid 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 268 --> 284
+    line [269, 276, 277, 278, 279, 280, 281, 282, 283]
 ```
 
-2026-11-02 273 → 2026-12-05 282（+9）
+2026-11-06 269 → 2026-12-06 283（+14）
 
 
 ---

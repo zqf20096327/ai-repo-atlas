@@ -1,6 +1,6 @@
 # SDETBMan/qa-automation-portfolio
 
-⭐ 40 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/SDETBMan/qa-automation-portfolio) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SDETBMan/qa-automation-portfolio) · 个人维护
 
 **SDET 个人作品集 monorepo：26+ 个测试自动化与 AI 评测框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SDETBMan/qa-automation-portfolio 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-13", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-13", "2026-12-04", "2026-12-06"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 40]
 ```
 
-2026-11-02 38 → 2026-12-05 40（+2）
+2026-11-06 38 → 2026-12-06 40（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # evolution-foundation/evo-crm-community
 
-⭐ 316 · HTML · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/evolution-foundation/evo-crm-community) · [官网](https://evolutionfoundation.com.br) · 组织维护
+⭐ 317 · HTML · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/evolution-foundation/evo-crm-community) · [官网](https://evolutionfoundation.com.br) · 组织维护
 
 **自托管单租户 AI 客服 CRM 平台（Evo CRM 开源版）**
 
@@ -45,13 +45,13 @@ Evo CRM 的开源社区版（v1.0.0-rc2），以 monorepo + Git submodules 聚�
 
 ```mermaid
 xychart-beta
-    title "evolution-foundation/evo-crm-community 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 301 --> 317
-    line [304, 302, 308, 310, 311, 312, 313, 314, 316, 316]
+    title "evolution-foundation/evo-crm-community 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 301 --> 318
+    line [302, 308, 310, 311, 312, 313, 314, 316, 317]
 ```
 
-2026-11-02 304 → 2026-12-05 316（+12）
+2026-11-06 302 → 2026-12-06 317（+15）
 
 
 ---

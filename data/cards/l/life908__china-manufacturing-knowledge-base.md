@@ -1,6 +1,6 @@
 # life908/china-manufacturing-knowledge-base
 
-⭐ 39 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/life908/china-manufacturing-knowledge-base) · [官网](https://zhizaofde.com/wiki/) · 个人维护 · 中文 README
+⭐ 46 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/life908/china-manufacturing-knowledge-base) · [官网](https://zhizaofde.com/wiki/) · 个人维护 · 中文 README
 
 **覆盖制造业31大类51行业库的带出处中文行业知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "life908/china-manufacturing-knowledge-base 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 21 --> 40
-    line [22, 30, 31, 34, 39]
+    title "life908/china-manufacturing-knowledge-base 星数(近 6 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 20 --> 48
+    line [22, 30, 31, 34, 39, 46]
 ```
 
-2026-11-30 22 → 2026-12-05 39（+17）
+2026-11-30 22 → 2026-12-06 46（+24）
 
 
 ---

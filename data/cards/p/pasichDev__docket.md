@@ -1,6 +1,6 @@
 # pasichDev/docket
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/pasichDev/docket) · [官网](https://pasichdev.github.io/docket/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/pasichDev/docket) · [官网](https://pasichdev.github.io/docket/) · 个人维护 · 中文 README
 
 **给 AI 编码 agent 共享任务清单的本地优先协调工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pasichDev/docket 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 11（+1）
 
 
 ---

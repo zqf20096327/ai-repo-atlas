@@ -44,12 +44,12 @@ MissAlpha™ AI Labs 维护的免费 AI 学习资源仓库：提供 AI Mastercla
 ```mermaid
 xychart-beta
     title "MissAlpha-AI-Labs532/MissAlpha-AI-Labs-Free-MasterClasses-PromptBooks-28th-June-2026 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-12", "2026-12-06"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-02 15 → 2026-12-05 16（+1）
+2026-11-06 15 → 2026-12-06 16（+1）
 
 
 ---

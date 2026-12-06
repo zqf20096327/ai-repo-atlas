@@ -44,13 +44,13 @@ Python 编写的本地优先自主 AI agent：通过 LiteLLM 接入 20+ LLM 提�
 
 ```mermaid
 xychart-beta
-    title "eobarretooo/ClawLite 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    title "eobarretooo/ClawLite 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-05", "2026-12-06"]
     y-axis "stars" 50 --> 53
-    line [51, 52, 51]
+    line [51, 52, 51, 51]
 ```
 
-2026-11-02 51 → 2026-12-05 51（+0）
+2026-11-06 51 → 2026-12-06 51（+0）
 
 
 ---

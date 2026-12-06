@@ -1,6 +1,6 @@
 # kirinonakar/TxtAIEditor
 
-⭐ 17 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kirinonakar/TxtAIEditor) · 个人维护
+⭐ 17 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kirinonakar/TxtAIEditor) · 个人维护
 
 **带 AI 助手与 Agent 的 Windows 桌面文本编辑器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kirinonakar/TxtAIEditor 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-02 16 → 2026-12-05 17（+1）
+2026-11-06 16 → 2026-12-06 17（+1）
 
 
 ---

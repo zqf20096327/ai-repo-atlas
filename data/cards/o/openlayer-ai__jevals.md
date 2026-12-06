@@ -1,6 +1,6 @@
 # openlayer-ai/jevals
 
-⭐ 125 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/openlayer-ai/jevals) · [官网](https://github.com/openlayer-ai/jevals) · 组织维护
+⭐ 126 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/openlayer-ai/jevals) · [官网](https://github.com/openlayer-ai/jevals) · 组织维护
 
 **面向 agent 轨迹的评测与护栏库，单请求低成本运行**
 
@@ -44,13 +44,13 @@ Python 评测库（pip 安装），提供 agent 评测（工具选择、结果�
 
 ```mermaid
 xychart-beta
-    title "openlayer-ai/jevals 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 105 --> 126
-    line [110, 106, 113, 119, 120, 121, 122, 124, 125, 125]
+    title "openlayer-ai/jevals 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 104 --> 128
+    line [106, 113, 119, 120, 121, 122, 124, 125, 126]
 ```
 
-2026-11-02 110 → 2026-12-05 125（+15）
+2026-11-06 106 → 2026-12-06 126（+20）
 
 
 ---

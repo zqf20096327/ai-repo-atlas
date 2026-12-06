@@ -45,12 +45,12 @@ Unified Intent Mediator (UIM) 协议定义 AI agent 通过结构化 intent 与 W
 ```mermaid
 xychart-beta
     title "synaptiai/uim-protocol 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-02 39 → 2026-12-05 39（+0）
+2026-11-06 39 → 2026-12-06 39（+0）
 
 
 ---

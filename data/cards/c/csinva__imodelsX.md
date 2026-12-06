@@ -1,6 +1,6 @@
 # csinva/imodelsX
 
-⭐ 177 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/csinva/imodelsX) · [官网](https://csinva.io/imodelsX/) · 个人维护
 
 **面向文本数据的可解释建模与转向库（sklearn 兼容）**
 
@@ -46,12 +46,12 @@ imodelsx 是一个 Python 库，提供用 LLM 对文本数据/模型进行解释
 ```mermaid
 xychart-beta
     title "csinva/imodelsX 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 176 --> 178
     line [177, 177]
 ```
 
-2026-11-02 177 → 2026-12-05 177（+0）
+2026-11-06 177 → 2026-12-06 177（+0）
 
 
 ---

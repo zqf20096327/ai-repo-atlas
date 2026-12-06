@@ -1,6 +1,6 @@
 # divar-ir/ai-doc-gen
 
-⭐ 772 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/divar-ir/ai-doc-gen) · 组织维护
+⭐ 771 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/divar-ir/ai-doc-gen) · 组织维护
 
 **多 agent 代码库分析与文档生成系统，产出 README 与 AI 助手配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "divar-ir/ai-doc-gen 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-06"]
     y-axis "stars" 767 --> 773
-    line [768, 770, 771, 772, 772]
+    line [768, 770, 771, 772, 771]
 ```
 
-2026-11-02 768 → 2026-12-05 772（+4）
+2026-11-06 768 → 2026-12-06 771（+3）
 
 
 ---

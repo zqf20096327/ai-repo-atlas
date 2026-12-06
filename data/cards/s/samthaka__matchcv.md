@@ -41,6 +41,18 @@ npm workspaces 单仓项目，含 React 前端与 Express API。提供邮箱注�
 > L118: saved `resumeId` and raw `jobDescriptionText`. Groq performs the first pass:
 > L44: Resume parsing also requires a Google AI Studio Gemini API key in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samthaka/matchcv 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-05 15 → 2026-12-06 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0e95c724cf94` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Halo 官方的 AI 基础插件：内置十余家模型 Provider 的接入与统�
 ```mermaid
 xychart-beta
     title "halo-dev/plugin-ai-foundation 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-05"]
+    x-axis ["2026-11-27", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-05 10（+0）
+2026-11-27 10 → 2026-12-06 10（+0）
 
 
 ---

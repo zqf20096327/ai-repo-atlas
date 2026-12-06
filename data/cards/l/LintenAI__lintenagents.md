@@ -1,6 +1,6 @@
 # LintenAI/lintenagents
 
-⭐ 255 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/LintenAI/lintenagents) · [官网](https://linten.app/lintenagent) · 组织维护
+⭐ 257 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/LintenAI/lintenagents) · [官网](https://linten.app/lintenagent) · 组织维护
 
 **统一 Python SDK，跨 DeepAgents/Pydantic AI/Claude Agent SDK 等切换 agent 框架与模型**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "LintenAI/lintenagents 星数(近 11 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 239 --> 256
-    line [242, 240, 241, 242, 241, 242, 244, 245, 250, 253, 255]
+    title "LintenAI/lintenagents 星数(近 12 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 239 --> 258
+    line [242, 240, 241, 242, 241, 242, 244, 245, 250, 253, 255, 257]
 ```
 
-2026-11-12 242 → 2026-12-05 255（+13）
+2026-11-12 242 → 2026-12-06 257（+15）
 
 
 ---

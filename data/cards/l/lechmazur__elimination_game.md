@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lechmazur/elimination_game 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "lechmazur/elimination_game 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 296 --> 299
-    line [298, 297]
+    line [298, 297, 297]
 ```
 
-2026-11-02 298 → 2026-12-05 297（-1）
+2026-11-06 298 → 2026-12-06 297（-1）
 
 
 ---

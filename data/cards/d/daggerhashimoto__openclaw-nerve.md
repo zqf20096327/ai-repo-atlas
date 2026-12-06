@@ -1,10 +1,10 @@
 # daggerhashimoto/openclaw-nerve
 
-⭐ 872 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
+⭐ 872 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
-**OpenClaw 的自托管实时 Web 控制台：语音、看板与会话管理**
+**OpenClaw 的实时 Web 驾驶舱：语音、看板与多 Agent 控制**
 
-以浏览器界面运行于 OpenClaw 网关之前的控制层：将多个 agent 的会话树、子 agent、看板任务、cron 定时、工作区文件编辑、记忆与配置管理集中到一处；支持语音输入（本地 Whisper 转写、多 TTS 提供方）、聊天内图表/地图/数学公式渲染，以及 token 用量、成本与上下文压力的观测。默认绑定 127.0.0.1，暴露网络需开启密码认证；需 Node.js 22+ 与 OpenClaw 网关，支持 macOS 与 Linux。
+Nerve 是部署在 OpenClaw 网关之前的浏览器端控制面，提供多 Agent 管理（每 Agent 独立工作区、记忆与技能）、推到谈话/唤醒词语音输入、本地 Whisper 转写、多种 TTS、看板任务委派、cron 会话化运行、文件浏览与在线编辑、token 用量与成本观测。默认绑定 127.0.0.1，需 Node.js 22+ 与 OpenClaw 网关，支持本地/混合/云/Tailscale 四种部署模式，以 install.sh 一键脚本或 git clone 手动安装。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 多 agent 控制平面：工作区、子 agent、记忆、身份与技能逐一切换管理
-- 语音输入（push-to-talk、唤醒词、本地 Whisper 转写）与四种 TTS 提供方
-- 看板任务流、cron 会话化运行、提案收件箱与审批流
-- token 用量、成本、上下文压力与计划限额的可视化
+- 多 Agent 舰队控制：统一控制面切换工作区、会话树与子 Agent
+- 语音内置：推到谈话、唤醒词、本地 Whisper 转写、四种 TTS
+- 看板工作流与提案收件箱，Agent 建议任务待人工审批
+- 用量可观测：按 provider 统计花费、计划限额与上下文压力
 
 ## 适用场景
 
-- 在浏览器里统一操作和监视我运行的多个 OpenClaw agent
-- 用语音和 agent 对话，并把任务派到看板上审批
-- 通过手机远程查看 agent 的任务进度和开销
+- 从手机或浏览器集中操控多个 OpenClaw Agent
+- 用看板给 Agent 派活并审批其提交的结果
+- 通过语音与 Agent 对话并追踪 token 成本
 
 ## 场景标签
 
-`多智能体` `语音 Agent` · 领域:Agent 开发
+`多智能体` `LLM 可观测性` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: The moment you care about visibility, control and coordination over your agents, the thread gets too small. You wan
-> L39: Run multiple agents from one place. Each agent can have its own workspace, subagents, memory, identity, soul, and s
-> L163: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
+> L164: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
+> L174: OpenClaw remains the engine. Nerve gives it a cockpit.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "daggerhashimoto/openclaw-nerve 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 870 --> 877
-    line [876, 873, 874, 873, 872, 871, 872, 871, 872]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 870 --> 875
+    line [873, 874, 873, 872, 871, 872, 871, 872, 872]
 ```
 
-2026-11-02 876 → 2026-12-05 872（-4）
+2026-11-06 873 → 2026-12-06 872（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `49c0f8ed5be3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ba6b526c6df9` · [字段定义](../../DATASET.md)*

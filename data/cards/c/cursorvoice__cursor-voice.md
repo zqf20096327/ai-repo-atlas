@@ -45,13 +45,13 @@ Swift 编写的 macOS 菜单栏语音助手：按热键唤醒后通过 gpt-realt
 
 ```mermaid
 xychart-beta
-    title "cursorvoice/cursor-voice 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "cursorvoice/cursor-voice 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 24 --> 28
-    line [27, 25, 27, 27]
+    line [25, 27, 27]
 ```
 
-2026-11-02 27 → 2026-12-05 27（+0）
+2026-11-06 25 → 2026-12-06 27（+2）
 
 
 ---

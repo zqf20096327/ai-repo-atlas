@@ -1,6 +1,6 @@
 # MackDing/CodexClaw
 
-⭐ 34 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/MackDing/CodexClaw) · [官网](https://opc.ren) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/MackDing/CodexClaw) · [官网](https://opc.ren) · 个人维护 · 中文 README
 
 **通过 Telegram 远程操控 Codex 的 bot，带 MCP 路由与多代理编排**
 
@@ -46,12 +46,12 @@ Node.js 实现的 Telegram bot，把 Telegram 消息接入 OpenAI Codex（SDK �
 ```mermaid
 xychart-beta
     title "MackDing/CodexClaw 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 33 --> 36
-    line [35, 34, 34]
+    line [35, 34, 35]
 ```
 
-2026-11-02 35 → 2026-12-05 34（-1）
+2026-11-06 35 → 2026-12-06 35（+0）
 
 
 ---

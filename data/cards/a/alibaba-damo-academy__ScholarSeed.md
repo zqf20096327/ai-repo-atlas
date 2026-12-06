@@ -1,6 +1,6 @@
 # alibaba-damo-academy/ScholarSeed
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/alibaba-damo-academy/ScholarSeed) · [官网](https://scholarseed.damo.alibaba.com/) · 组织维护 · 中文 README
+⭐ 57 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/alibaba-damo-academy/ScholarSeed) · [官网](https://scholarseed.damo.alibaba.com/) · 组织维护 · 中文 README
 
 **面向研究者的本地优先 AI 科研工作台：检索、阅读、写作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alibaba-damo-academy/ScholarSeed 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 37 --> 56
-    line [38, 39, 43, 44, 46, 48, 50, 51, 52, 55, 55]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 37 --> 58
+    line [38, 39, 43, 44, 46, 48, 50, 51, 52, 55, 57]
 ```
 
-2026-11-08 38 → 2026-12-05 55（+17）
+2026-11-08 38 → 2026-12-06 57（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # marimo-team/marimo-pair
 
-⭐ 438 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/marimo-team/marimo-pair) · 组织维护
+⭐ 439 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/marimo-team/marimo-pair) · 组织维护
 
 **教编码 agent 与用户共编 marimo notebook 的技能**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "marimo-team/marimo-pair 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 428 --> 439
-    line [432, 429, 432, 434, 435, 436, 437, 438, 438]
+    title "marimo-team/marimo-pair 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 428 --> 440
+    line [429, 432, 434, 435, 436, 437, 438, 439]
 ```
 
-2026-11-02 432 → 2026-12-05 438（+6）
+2026-11-06 429 → 2026-12-06 439（+10）
 
 
 ---

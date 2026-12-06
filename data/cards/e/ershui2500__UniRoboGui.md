@@ -1,6 +1,6 @@
 # ershui2500/UniRoboGui
 
-⭐ 10 · C++ · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ershui2500/UniRoboGui) · 个人维护 · 中文 README
+⭐ 11 · C++ · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ershui2500/UniRoboGui) · 个人维护 · 中文 README
 
 **面向 Unitree G1/R1/GO2/A2 的 Web 调试与二次开发工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ershui2500/UniRoboGui 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-05 10（+0）
+2026-12-03 10 → 2026-12-06 11（+1）
 
 
 ---

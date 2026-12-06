@@ -1,6 +1,6 @@
 # ttadev24/VNeGov
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ttadev24/VNeGov) · [官网](https://ttadev24.github.io/VNeGov/) · 组织维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ttadev24/VNeGov) · [官网](https://ttadev24.github.io/VNeGov/) · 组织维护
 
 **面向胡志明市市民的政务手续开源问答与办件准备助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ttadev24/VNeGov 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-03 5 → 2026-12-05 6（+1）
+2026-12-03 5 → 2026-12-06 6（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # VectorDB-NTU/RaBitQ-Library
 
-⭐ 298 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/VectorDB-NTU/RaBitQ-Library) · [官网](https://vectordb-ntu.github.io/RaBitQ-Library/) · 组织维护 · 中文 README
+⭐ 298 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/VectorDB-NTU/RaBitQ-Library) · [官网](https://vectordb-ntu.github.io/RaBitQ-Library/) · 组织维护 · 中文 README
 
 **给需要向量检索的开发者提供带理论误差界的量化与 ANN 索引库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VectorDB-NTU/RaBitQ-Library 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-05"]
+    title "VectorDB-NTU/RaBitQ-Library 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-06"]
     y-axis "stars" 290 --> 299
-    line [292, 291, 295, 296, 297, 296, 297, 298, 297, 298, 298]
+    line [291, 295, 296, 297, 296, 297, 298, 297, 298, 298]
 ```
 
-2026-11-02 292 → 2026-12-05 298（+6）
+2026-11-06 291 → 2026-12-06 298（+7）
 
 
 ---

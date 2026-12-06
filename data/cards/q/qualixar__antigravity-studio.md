@@ -42,6 +42,18 @@
 > L6:  One MCP server drives Google Flow, Flow Music, Genie, Stitch and NotebookLM, renders locally with FFmpeg and HyperF
 > L33: hashes every artifact, and checks the result mechanically. This is AI Reliability Engineering applied to film:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qualixar/antigravity-studio 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `72c54f5827e1` · [字段定义](../../DATASET.md)*

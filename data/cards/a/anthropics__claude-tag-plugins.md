@@ -1,6 +1,6 @@
 # anthropics/claude-tag-plugins
 
-⭐ 81 · Shell · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/anthropics/claude-tag-plugins) · 组织维护
+⭐ 82 · Shell · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/anthropics/claude-tag-plugins) · 组织维护
 
 **将 Claude agent 接入常见 SaaS 服务的官方插件集合**
 
@@ -45,12 +45,12 @@ Anthropic 维护的 @claude 插件集合，每个服务一个独立插件，覆�
 ```mermaid
 xychart-beta
     title "anthropics/claude-tag-plugins 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 66 --> 82
-    line [74, 67, 77, 78, 77, 79, 80, 81]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 66 --> 83
+    line [67, 77, 78, 77, 79, 80, 81, 82]
 ```
 
-2026-11-02 74 → 2026-12-05 81（+7）
+2026-11-06 67 → 2026-12-06 82（+15）
 
 
 ---

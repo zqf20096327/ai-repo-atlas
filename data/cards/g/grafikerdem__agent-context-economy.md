@@ -44,13 +44,13 @@ ACE 是一套以 PowerShell 脚本为主的渐进式源码导航工具集，供 
 
 ```mermaid
 xychart-beta
-    title "grafikerdem/agent-context-economy 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "grafikerdem/agent-context-economy 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 15 --> 18
-    line [17, 16, 17, 17]
+    line [16, 17, 17]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 16 → 2026-12-06 17（+1）
 
 
 ---

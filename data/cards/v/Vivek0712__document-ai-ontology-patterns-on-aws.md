@@ -41,6 +41,18 @@
 > L91: |1|**Layout-aware extraction**|Extract regions with roles and bounding boxes, never a flat text stream|Ingestion|Me
 > L121: The same stage code also runs **locally**, in process, with labeled stand-ins for the AWS services. The table in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vivek0712/document-ai-ontology-patterns-on-aws 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `9b13e1289009` · [字段定义](../../DATASET.md)*

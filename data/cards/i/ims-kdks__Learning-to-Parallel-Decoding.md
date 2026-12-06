@@ -45,12 +45,12 @@ ICLR 2026 论文 Learning to Parallel: Accelerating Diffusion Large Language Mod
 ```mermaid
 xychart-beta
     title "ims-kdks/Learning-to-Parallel-Decoding 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-02 37 → 2026-12-05 37（+0）
+2026-11-06 37 → 2026-12-06 37（+0）
 
 
 ---

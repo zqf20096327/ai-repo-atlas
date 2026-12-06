@@ -1,6 +1,6 @@
 # wdm0006/elote
 
-⭐ 35 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
 
 **统一 Python 接口下比较多种评分排序算法的库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wdm0006/elote 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 32 --> 37
+    line [33, 34, 35, 36]
 ```
 
-2026-11-02 33 → 2026-12-05 35（+2）
+2026-11-06 33 → 2026-12-06 36（+3）
 
 
 ---

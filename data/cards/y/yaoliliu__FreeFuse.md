@@ -1,6 +1,6 @@
 # yaoliliu/FreeFuse
 
-⭐ 251 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
+⭐ 253 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
 
 **多主体 LoRA 免训练融合推理库：多角色一图生成**
 
@@ -44,13 +44,13 @@ TMLR 论文 FreeFuse 的官方实现，通过推理阶段的自适应 Token 级�
 
 ```mermaid
 xychart-beta
-    title "yaoliliu/FreeFuse 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 245 --> 253
-    line [249, 246, 249, 250, 251, 252, 251, 251]
+    title "yaoliliu/FreeFuse 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 245 --> 254
+    line [246, 249, 250, 251, 252, 251, 253]
 ```
 
-2026-11-02 249 → 2026-12-05 251（+2）
+2026-11-06 246 → 2026-12-06 253（+7）
 
 
 ---

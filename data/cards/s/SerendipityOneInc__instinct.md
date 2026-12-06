@@ -45,13 +45,13 @@ ZooWork 团队（Serendipity One Inc.）发布的开放决策模型家族，包�
 
 ```mermaid
 xychart-beta
-    title "SerendipityOneInc/instinct 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-05"]
+    title "SerendipityOneInc/instinct 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
     y-axis "stars" 15 --> 19
-    line [17, 16, 17, 18, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-11-02 17 → 2026-12-05 18（+1）
+2026-11-06 16 → 2026-12-06 18（+2）
 
 
 ---

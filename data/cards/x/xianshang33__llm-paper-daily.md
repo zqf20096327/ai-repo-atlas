@@ -1,10 +1,10 @@
 # xianshang33/llm-paper-daily
 
-⭐ 1,345 · Python · 推送 2026-12-04 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
+⭐ 1,345 · Python · 推送 2026-12-05 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
 
-**面向订阅者的 LLM/Agent 论文每日更新清单**
+**面向 LLM/Agent 研究者的每日 arXiv 论文精选订阅仓库**
 
-以 GitHub 仓库形式维护的每日论文清单：收集 LLM、Agent 相关研究，附 arXiv 链接、GitHub 仓库与中文摘要，按月份归档展示。订阅方式为把提示词发送给本地 OpenClaw、Codex 或 Claude Code 等 Agent，由其按仓库内 SUBSCRIBE.md 与 paper-subscribe skill 读取公开的 feed-papers.json 创建本地配置、预览 digest 并安装定时任务；用户机器上不运行抓取或总结流程。内容以表格形式列出日期、论文名、机构与总结。
+每日更新的 LLM 与 Agent 相关论文聚合仓库：每条条目附 arXiv 链接、相关 GitHub 仓库与中文总结，按月份日期组织成表格。订阅方式无需本地运行抓取脚本，用户可将一段提示词发给本地 Agent（OpenClaw、Codex 或 Claude Code），由 Agent 读取仓库的 paper-subscribe skill 与公开 feed-papers.json 完成本地配置、digest 预览与定时推送设置；该流程不在用户机器上运行论文抓取或总结生产流程。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@
 
 ## 能力要点
 
-- 每日更新 LLM、Agent 相关论文，附 arXiv 地址与 GitHub 仓库链接
-- 论文按月份以表格归档，附中文总结
-- 通过 Agent 执行 paper-subscribe skill 完成本地订阅配置
-- 订阅仅读取公开 feed-papers.json，不运行抓取/总结流程
+- 每日更新 LLM、Agent 论文，附 arXiv 地址、GitHub 仓库与中文总结
+- 通过 paper-subscribe skill 配合本地 Agent 完成订阅配置
+- 订阅只读取公开 feed-papers.json，本地不运行抓取/总结流程
 
 ## 适用场景
 
-- 每天获取 LLM 与 Agent 方向的最新论文列表
-- 让本地 Agent 自动配置定时推送摘要
-- 查找论文对应的 arXiv 原文与开源实现
+- 每天跟踪 LLM 与 Agent 方向的最新 arXiv 论文
+- 用本地 Agent 配置定时论文摘要推送
+- 查找论文对应的开源实现仓库
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "xianshang33/llm-paper-daily 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-05"]
+    title "xianshang33/llm-paper-daily 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-06"]
     y-axis "stars" 1336 --> 1347
-    line [1340, 1337, 1340, 1341, 1342, 1343, 1345, 1346, 1345, 1345]
+    line [1337, 1340, 1341, 1342, 1343, 1345, 1346, 1345, 1345]
 ```
 
-2026-11-02 1,340 → 2026-12-05 1,345（+5）
+2026-11-06 1,337 → 2026-12-06 1,345（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1c1b4651ef65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `29ee8f8c24e1` · [字段定义](../../DATASET.md)*

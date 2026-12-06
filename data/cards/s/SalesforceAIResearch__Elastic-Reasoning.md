@@ -45,12 +45,12 @@ Salesforce AI Research 发布的可伸缩链式推理研究框架：将推理显
 ```mermaid
 xychart-beta
     title "SalesforceAIResearch/Elastic-Reasoning 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-02 51 → 2026-12-05 51（+0）
+2026-11-06 51 → 2026-12-06 51（+0）
 
 
 ---

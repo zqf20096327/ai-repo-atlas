@@ -1,6 +1,6 @@
 # alimohammadiamirhossein/selective-image-analogy
 
-⭐ 4 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/alimohammadiamirhossein/selective-image-analogy) · [官网](https://selective-image-analogy.github.io/) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/alimohammadiamirhossein/selective-image-analogy) · [官网](https://selective-image-analogy.github.io/) · 组织维护
 
 **研究代码：从前后示例对中选择性迁移指定编辑到新图像**
 
@@ -46,12 +46,12 @@ SIGGRAPH Asia 2026 论文的官方实现，基于 FLUX.2-Klein 与 Qwen-Image-2.
 ```mermaid
 xychart-beta
     title "alimohammadiamirhossein/selective-image-analogy 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-29 3 → 2026-12-05 4（+1）
+2026-11-29 3 → 2026-12-06 5（+2）
 
 
 ---

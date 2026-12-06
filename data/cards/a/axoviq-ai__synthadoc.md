@@ -1,10 +1,10 @@
 # axoviq-ai/synthadoc
 
-⭐ 1,960 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
+⭐ 1,960 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/axoviq-ai/synthadoc) · [官网](https://axoviq.com/resources/synthadoc) · 组织维护
 
-**把原始文档编译为结构化本地 wiki 的 LLM 知识引擎**
+**把原始文档编译成可审计本地 wiki 的 LLM 知识引擎**
 
-读取 PDF、表格、PPT、网页、音视频等源文档，调用 LLM 在摄取阶段将其合成为持久化的 Markdown wiki：自动构建交叉引用、检测矛盾、标记孤立页，每条声明附行级出处引用。提供 CLI、Obsidian 插件、Web UI、REST API 与 12 工具 MCP server 五种接口，内置审计日志、成本阈值、九种对话式维护工作流与三层缓存。AGPL-3.0 许可，数据本地存储，仅 localhost 绑定。
+读取 PDF、表格、网页、音视频等源文档，在摄取时用 LLM 合成为持久化结构化 wiki：自动构建 wikilinks、检测矛盾、标记孤儿页，每条声明带 ^[file:L-L] 行级引用。配套九个对话式维护工作流、5 状态生命周期机、审计日志与成本硬门槛、REST API、MCP server 与 Docker 镜像。输出为本地 Markdown，可在 Obsidian 中浏览编辑，支持个人到企业级部署，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 摄取时编译为 wiki，每条声明带 ^[file:L-L] 行级引用
-- 九种对话式维护工作流：矛盾/孤立页/断链引用解析，diff 预览可回滚
-- 不可变 audit.db 审计日志与软警告/硬门限成本控制
-- 多后端：Gemini/Anthropic/DeepSeek/Ollama 等，无需云账户
+- 摄取时编译知识，每条声明带行级引用与忠实性核查
+- 九个对话式维护工作流：矛盾/孤儿/断链修复，diff 预览可回滚
+- 不可变 audit.db 审计追踪与软警告/硬门槛成本控制
+- 多 LLM 后端：Gemini/Groq/Anthropic/OpenAI/DeepSeek/MiniMax/Qwen/本地 Ollama
 
 ## 适用场景
 
-- 为个人或团队把散落的文档沉淀成可检索、带出处的知识库
-- 企业内部搭建合规敏感、数据不外传的知识平台
-- 长期维护 wiki：自动检测矛盾、过期页并修复引用
+- 把散落的文档攒成可持续维护的团队知识库
+- 合规敏感场景下本地自管的审计型知识库
+- 用低成本小模型（Haiku/DeepSeek/MiniMax）做个人研究 wiki
+- 在 Obsidian 中浏览与编辑自动生成的 wiki
 
 ## 场景标签
 
-`知识库管理` `RAG` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L33: Synthadoc reads your raw source documents — PDFs, spreadsheets, PPTs, web pages, images, videos, Word files, TXTs, 
+> L43: |**A wiki that maintains itself**|Nine conversational maintenance workflows: contradiction, orphan, broken-citation
 > L109: |Provider choice|LLM backends including free-tier Gemini and Groq, paid Anthropic/OpenAI/DeepSeek/MiniMax/Qwen (Da
 
 ## 星数曲线
@@ -45,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "axoviq-ai/synthadoc 星数(近 20 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 1521 --> 2079
-    line [1725, 1567, 1957, 1997, 2018, 2031, 2030, 2031, 2032, 2033, 2002, 1999, 2001, 2003, 2002, 2001, 1960, 1958, 1959, 1960]
+    line [1567, 1957, 1997, 2018, 2031, 2030, 2031, 2032, 2033, 2002, 1999, 2001, 2003, 2002, 2001, 1960, 1958, 1959, 1960, 1960]
 ```
 
-2026-11-02 1,725 → 2026-12-05 1,960（+235）
+2026-11-06 1,567 → 2026-12-06 1,960（+393）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a7df224d37fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d361c4ba239f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # singula-ai/alego
 
-⭐ 110 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/singula-ai/alego) · 组织维护 · 中文 README
+⭐ 110 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/singula-ai/alego) · 组织维护 · 中文 README
 
 **插件式架构的 AI agent 应用构建框架（agent harness）**
 
@@ -44,13 +44,13 @@ Singula AI 开源的 agent harness，为构建 AI agent 应用提供基础底座
 
 ```mermaid
 xychart-beta
-    title "singula-ai/alego 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "singula-ai/alego 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 108 --> 111
-    line [110, 109, 110, 110]
+    line [109, 110, 110]
 ```
 
-2026-11-02 110 → 2026-12-05 110（+0）
+2026-11-06 109 → 2026-12-06 110（+1）
 
 
 ---

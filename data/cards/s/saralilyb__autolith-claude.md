@@ -45,12 +45,12 @@ Autolith 的两个 provider 模块：meridian 将 Anthropic Messages 请求发�
 ```mermaid
 xychart-beta
     title "saralilyb/autolith-claude 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    x-axis ["2026-12-02", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-02 5 → 2026-12-05 5（+0）
+2026-12-02 5 → 2026-12-06 5（+0）
 
 
 ---

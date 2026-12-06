@@ -1,6 +1,6 @@
 # hirokawaguchi/open-genai
 
-⭐ 142 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hirokawaguchi/open-genai) · 个人维护
+⭐ 142 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hirokawaguchi/open-genai) · 个人维护
 
 **让日本数字厅源内(GENAI)完全本地化运行的非官方项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hirokawaguchi/open-genai 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-05"]
+    title "hirokawaguchi/open-genai 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-12-06"]
     y-axis "stars" 137 --> 143
-    line [139, 138, 139, 140, 141, 142, 142]
+    line [138, 139, 140, 141, 142, 142]
 ```
 
-2026-11-02 139 → 2026-12-05 142（+3）
+2026-11-06 138 → 2026-12-06 142（+4）
 
 
 ---

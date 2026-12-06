@@ -1,6 +1,6 @@
 # ngocsangyem/MeowKit
 
-⭐ 17 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ngocsangyem/MeowKit) · [官网](https://docs.meowkit.dev/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ngocsangyem/MeowKit) · [官网](https://docs.meowkit.dev/) · 个人维护
 
 **为 Claude Code 安装结构化工作流的 AI agent 工具包**
 
@@ -46,12 +46,12 @@ MeowKit 通过 npm CLI 或 Claude Code 插件市场安装一个 .claude/ 目录�
 ```mermaid
 xychart-beta
     title "ngocsangyem/MeowKit 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 16, 17, 17]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 16, 17, 18]
 ```
 
-2026-11-02 15 → 2026-12-05 17（+2）
+2026-11-06 15 → 2026-12-06 18（+3）
 
 
 ---

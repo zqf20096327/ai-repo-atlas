@@ -1,6 +1,6 @@
 # AI-QL/chat-ui
 
-⭐ 98 · HTML · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/AI-QL/chat-ui) · [官网](https://chat.aiql.com) · 组织维护
+⭐ 99 · HTML · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/AI-QL/chat-ui) · [官网](https://chat.aiql.com) · 组织维护
 
 **单 HTML 文件的多模态聊天机器人前端界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-QL/chat-ui 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-15", "2026-11-23", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-15", "2026-11-23", "2026-12-06"]
     y-axis "stars" 96 --> 100
-    line [97, 98, 99, 98, 98]
+    line [97, 98, 99, 98, 99]
 ```
 
-2026-11-02 97 → 2026-12-05 98（+1）
+2026-11-06 97 → 2026-12-06 99（+2）
 
 
 ---

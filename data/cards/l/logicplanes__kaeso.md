@@ -1,6 +1,6 @@
 # logicplanes/kaeso
 
-⭐ 66 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护 · 中文 README
+⭐ 66 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护 · 中文 README
 
 **自托管 AI 网关：统一 API 接入多家模型供应商**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "logicplanes/kaeso 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05"]
+    title "logicplanes/kaeso 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 16 --> 70
-    line [20, 62, 65, 66]
+    line [20, 62, 65, 66, 66]
 ```
 
-2026-11-25 20 → 2026-12-05 66（+46）
+2026-11-25 20 → 2026-12-06 66（+46）
 
 
 ---

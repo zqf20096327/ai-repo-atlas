@@ -1,6 +1,6 @@
 # almide/almide
 
-⭐ 36 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/almide/almide) · [官网](https://almide.github.io/docs/) · 组织维护
+⭐ 36 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/almide/almide) · [官网](https://almide.github.io/docs/) · 组织维护
 
 **面向 LLM 代码生成的静态类型语言，错误诊断直接给出修复**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "almide/almide 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-06"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 36, 36]
 ```
 
-2026-11-02 35 → 2026-12-05 36（+1）
+2026-11-06 35 → 2026-12-06 36（+1）
 
 
 ---

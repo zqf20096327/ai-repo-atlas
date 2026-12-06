@@ -45,13 +45,13 @@ OpenVide 是 monorepo，包含 React Native 移动应用、浏览器/眼镜 webv
 
 ```mermaid
 xychart-beta
-    title "open-vide/openvide 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "open-vide/openvide 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 32 --> 35
-    line [34, 33]
+    line [34, 33, 33]
 ```
 
-2026-11-02 34 → 2026-12-05 33（-1）
+2026-11-06 34 → 2026-12-06 33（-1）
 
 
 ---

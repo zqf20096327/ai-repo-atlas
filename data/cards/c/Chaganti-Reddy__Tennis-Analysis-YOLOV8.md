@@ -1,6 +1,6 @@
 # Chaganti-Reddy/Tennis-Analysis-YOLOV8
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-04-07 · [GitHub](https://github.com/Chaganti-Reddy/Tennis-Analysis-YOLOV8) · 个人维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-04-07 · [GitHub](https://github.com/Chaganti-Reddy/Tennis-Analysis-YOLOV8) · 个人维护
 
 **用 YOLO 与 CNN 分析网球视频：检测球员与球并测速计数**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Chaganti-Reddy/Tennis-Analysis-YOLOV8 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-02 21 → 2026-12-05 21（+0）
+2026-11-06 21 → 2026-12-06 22（+1）
 
 
 ---

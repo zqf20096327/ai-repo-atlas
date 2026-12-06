@@ -1,6 +1,6 @@
 # MixLabPro/comfyui-mixlab-nodes
 
-⭐ 1,871 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MixLabPro/comfyui-mixlab-nodes) · [官网](https://mixlabnodes.com) · 个人维护 · 中文 README
+⭐ 1,872 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MixLabPro/comfyui-mixlab-nodes) · [官网](https://mixlabnodes.com) · 个人维护 · 中文 README
 
 **ComfyUI 扩展节点集：把工作流转为 Web App 并接入 LLM/语音/3D**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MixLabPro/comfyui-mixlab-nodes 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05"]
+    title "MixLabPro/comfyui-mixlab-nodes 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06"]
     y-axis "stars" 1866 --> 1876
-    line [1872, 1867, 1875, 1874, 1873, 1872, 1871, 1869, 1868, 1870, 1871, 1871]
+    line [1867, 1875, 1874, 1873, 1872, 1871, 1869, 1868, 1870, 1871, 1872]
 ```
 
-2026-11-02 1,872 → 2026-12-05 1,871（-1）
+2026-11-06 1,867 → 2026-12-06 1,872（+5）
 
 
 ---

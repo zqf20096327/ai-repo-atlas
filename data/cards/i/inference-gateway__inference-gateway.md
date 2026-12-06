@@ -1,10 +1,10 @@
 # inference-gateway/inference-gateway
 
-⭐ 212 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
+⭐ 211 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
 
-**统一多个 LLM 提供商的 OpenAI 兼容 API 网关**
+**开发者用统一 OpenAI 兼容网关接入多家 LLM 提供商**
 
-用 Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、llama.cpp、DeepSeek 等多家 LLM 提供商统一在单个 OpenAI 兼容端点之后；按模型名或查询参数推断并路由到对应提供商，支持流式输出、工具调用、MCP 与 A2A 协议、OPA/Rego 守护策略、OIDC 认证与 OpenTelemetry 监控。面向需要通过一个入口接入多家模型的开发者与运维方，可经 Docker Compose 部署，并提供 Kubernetes Operator 与 HPA 水平扩展方式。
+以 Go 编写的代理服务器，将 OpenAI、Anthropic、Groq、Cohere、Ollama、llama.cpp、DeepSeek 等 18 家 LLM 提供商统一到一个 OpenAI 兼容端点之后。支持函数调用、流式输出、视觉/多模态、MCP 工具集成与 A2A 中继，提供 OPA/Rego 守护策略、OIDC 认证、OpenTelemetry 指标、Kubernetes Operator 部署与环境变量配置。内置本地引擎（whisper-tiny、qwen3-tts、musetalk）可通过开关启用，附带 Agent CLI 工具，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 OpenAI 兼容端点覆盖 18 家提供商（含 Ollama、llama.cpp 等本地方案）
-- MCP 服务器聚合与 A2A agent 中继端点
-- OPA/Rego 策略、密钥与 PII 检测的请求/响应守护
-- Prometheus 指标与 OTLP 推送，Kubernetes Operator 部署
+- 一个 OpenAI 兼容端点统一 18 家 LLM 提供商，按 model 前缀或 ?provider= 路由
+- MCP 集成：自动发现 MCP 服务器工具并暴露给 LLM，网关自身可作 MCP 服务器
+- A2A 服务器端点与注册表、OPA/Rego 守护策略、PII/密钥检测
+- Kubernetes Operator 部署、HPA 水平扩展、Prometheus 指标与 OTLP 推送
 
 ## 适用场景
 
-- 用统一 API 接入多家云端与本地 LLM 提供商
-- 为团队部署带认证与守护策略的模型网关
-- 通过 MCP 端点为客户端聚合多个 MCP 服务器的工具
-- 以 Kubernetes Operator 方式横向扩展模型访问层
+- 用一个端点和一套 API key 管理多个 LLM 提供商
+- 在 K8s 上自托管部署并水平扩展推理接入层
+- 为 agent 应用统一暴露 MCP 工具与 A2A 中继
+- 本地 Ollama/llama.cpp 与云端提供商混合使用
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L27: The Inference Gateway is a proxy server designed to facilitate access to various
-> L5:  An open-source, cloud-native, high-performance gateway unifying multiple LLM providers behind one OpenAI-compatible
 > L39: |🔀 **Unified API**|One OpenAI-compatible endpoint for OpenAI, Anthropic, Groq, Cohere, Ollama, Ollama Cloud, llama.
+> L48: |☸️ **Kubernetes Ready**|Deploy with the Inference Gateway Operator and scale horizontally with HPA|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "inference-gateway/inference-gateway 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 207 --> 218
-    line [217, 216, 214, 212, 213, 212, 208, 210, 211, 212, 212]
+    title "inference-gateway/inference-gateway 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 207 --> 217
+    line [216, 214, 212, 213, 212, 208, 210, 211, 212, 211]
 ```
 
-2026-11-02 217 → 2026-12-05 212（-5）
+2026-11-06 216 → 2026-12-06 211（-5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `aa47419ba4a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0cc13126be31` · [字段定义](../../DATASET.md)*

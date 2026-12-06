@@ -1,6 +1,6 @@
 # jingangdidi/chatsong
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/jingangdidi/chatsong) · 个人维护 · 中文 README
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jingangdidi/chatsong) · 个人维护 · 中文 README
 
 **单文件 LLM 对话服务端：浏览器多模型聊天与工具调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jingangdidi/chatsong 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-12", "2026-12-06"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-02 12 → 2026-12-05 13（+1）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

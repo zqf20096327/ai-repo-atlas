@@ -1,6 +1,6 @@
 # pytholic/Machine-Learning-Curriculum
 
-⭐ 71 · 推送 2026-01-13 · [GitHub](https://github.com/pytholic/Machine-Learning-Curriculum) · 个人维护
+⭐ 72 · 推送 2026-01-13 · [GitHub](https://github.com/pytholic/Machine-Learning-Curriculum) · 个人维护
 
 **机器学习 A 到 Z 学习路线清单：课程、书籍与资源策展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pytholic/Machine-Learning-Curriculum 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-23", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-23", "2026-12-06"]
     y-axis "stars" 70 --> 73
-    line [72, 71, 71]
+    line [72, 71, 72]
 ```
 
-2026-11-02 72 → 2026-12-05 71（-1）
+2026-11-06 72 → 2026-12-06 72（+0）
 
 
 ---

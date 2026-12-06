@@ -1,6 +1,6 @@
 # danielchu97/Value-Investing-Agent
 
-⭐ 26 · TypeScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/danielchu97/Value-Investing-Agent) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-01-29 · [GitHub](https://github.com/danielchu97/Value-Investing-Agent) · 个人维护 · 中文 README
 
 **面向价值投资者的 MCP 服务器：格雷厄姆/巴菲特式股票分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danielchu97/Value-Investing-Agent 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-02 24 → 2026-12-05 26（+2）
+2026-11-06 24 → 2026-12-06 27（+3）
 
 
 ---

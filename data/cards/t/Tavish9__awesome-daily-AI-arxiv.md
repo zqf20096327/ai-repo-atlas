@@ -1,6 +1,6 @@
 # Tavish9/awesome-daily-AI-arxiv
 
-⭐ 127 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Tavish9/awesome-daily-AI-arxiv) · 个人维护
+⭐ 127 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Tavish9/awesome-daily-AI-arxiv) · 个人维护
 
 **每日 AI arXiv 论文摘要清单：追踪多领域研究进展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tavish9/awesome-daily-AI-arxiv 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03", "2026-12-05"]
+    title "Tavish9/awesome-daily-AI-arxiv 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03", "2026-12-06"]
     y-axis "stars" 121 --> 128
-    line [124, 122, 125, 126, 127, 127]
+    line [122, 125, 126, 127, 127]
 ```
 
-2026-11-02 124 → 2026-12-05 127（+3）
+2026-11-06 122 → 2026-12-06 127（+5）
 
 
 ---

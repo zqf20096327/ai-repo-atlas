@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "extropic-ai/sparse-transformers 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "extropic-ai/sparse-transformers 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 32 --> 37
-    line [34, 33, 36, 36]
+    line [33, 36, 36]
 ```
 
-2026-11-02 34 → 2026-12-05 36（+2）
+2026-11-06 33 → 2026-12-06 36（+3）
 
 
 ---

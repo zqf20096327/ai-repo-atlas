@@ -45,13 +45,13 @@ xrouter-llm 是一个 prompt 感知的 LLM 路由决策服务：输入提示词�
 
 ```mermaid
 xychart-beta
-    title "xorbitsai/xrouter-llm 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "xorbitsai/xrouter-llm 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 39 --> 43
-    line [42, 40, 42, 42]
+    line [40, 42, 42]
 ```
 
-2026-11-02 42 → 2026-12-05 42（+0）
+2026-11-06 40 → 2026-12-06 42（+2）
 
 
 ---

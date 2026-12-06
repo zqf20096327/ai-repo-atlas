@@ -1,6 +1,6 @@
 # NandhaKishorM/sthiti
 
-⭐ 130 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
+⭐ 150 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
 
 **不改权重、在使���中持续学习的模型训练方法**
 
@@ -45,13 +45,13 @@ Sthiti 是一个以代码与实验记录形式发布的训练方法项目：在�
 
 ```mermaid
 xychart-beta
-    title "NandhaKishorM/sthiti 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 39 --> 138
-    line [47, 112, 130]
+    title "NandhaKishorM/sthiti 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 37 --> 160
+    line [47, 112, 130, 150]
 ```
 
-2026-12-03 47 → 2026-12-05 130（+83）
+2026-12-03 47 → 2026-12-06 150（+103）
 
 
 ---

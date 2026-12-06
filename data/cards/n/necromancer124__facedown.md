@@ -1,6 +1,6 @@
 # necromancer124/facedown
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/necromancer124/facedown) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/necromancer124/facedown) · 个人维护
 
 **AI 代理可用不可读的密钥保管库：按名使用但看不到值**
 
@@ -46,12 +46,12 @@ facedown 将项目密钥存入加密的 `.env.facedown` 文件（AES-256-GCM，�
 ```mermaid
 xychart-beta
     title "necromancer124/facedown 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-28", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-05 3（+0）
+2026-11-28 3 → 2026-12-06 3（+0）
 
 
 ---

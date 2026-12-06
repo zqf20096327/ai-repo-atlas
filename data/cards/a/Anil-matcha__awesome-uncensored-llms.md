@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-uncensored-llms
 
-⭐ 20 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-llms) · 个人维护
+⭐ 21 · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-llms) · 个人维护
 
 **低拒绝/去审查 LLM 的溯源编目清单：区分权重与托管服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/awesome-uncensored-llms 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 7 --> 21
-    line [12, 8, 14, 15, 16, 18, 19, 20, 20]
+    title "Anil-matcha/awesome-uncensored-llms 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 7 --> 22
+    line [8, 14, 15, 16, 18, 19, 20, 21]
 ```
 
-2026-11-02 12 → 2026-12-05 20（+8）
+2026-11-06 8 → 2026-12-06 21（+13）
 
 
 ---

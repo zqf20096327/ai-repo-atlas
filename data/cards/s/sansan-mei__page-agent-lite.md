@@ -1,6 +1,6 @@
 # sansan-mei/page-agent-lite
 
-⭐ 8 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sansan-mei/page-agent-lite) · [官网](https://sansan-mei.github.io/page-agent-lite/) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sansan-mei/page-agent-lite) · [官网](https://sansan-mei.github.io/page-agent-lite/) · 个人维护 · 中文 README
 
 **让浏览器网页任务自动执行的轻量 Chrome/Edge 扩展**
 
@@ -45,12 +45,12 @@ AI 驱动的浏览器插件：在侧栏输入目标，助手按授权进入网�
 ```mermaid
 xychart-beta
     title "sansan-mei/page-agent-lite 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-06"]
     y-axis "stars" 2 --> 9
     line [3, 8, 8]
 ```
 
-2026-11-27 3 → 2026-12-05 8（+5）
+2026-11-27 3 → 2026-12-06 8（+5）
 
 
 ---

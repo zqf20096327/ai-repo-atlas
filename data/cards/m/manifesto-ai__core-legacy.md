@@ -46,12 +46,12 @@ Manifesto 是一个语义操作层 TypeScript 框架：应用以声明式方式�
 ```mermaid
 xychart-beta
     title "manifesto-ai/core-legacy 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-02 18 → 2026-12-05 18（+0）
+2026-11-06 18 → 2026-12-06 18（+0）
 
 
 ---

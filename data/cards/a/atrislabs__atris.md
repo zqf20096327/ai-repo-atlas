@@ -1,6 +1,6 @@
 # atrislabs/atris
 
-⭐ 72 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
+⭐ 72 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
 
 **给 AI agent 团队提供共享记忆与工作区的 CLI 工具**
 
@@ -46,12 +46,12 @@ atris 是一个面向 AI agent 工作的命令行工具：把任意代码仓库�
 ```mermaid
 xychart-beta
     title "atrislabs/atris 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-11-02 71 → 2026-12-05 72（+1）
+2026-11-06 71 → 2026-12-06 72（+1）
 
 
 ---

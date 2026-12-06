@@ -1,6 +1,6 @@
 # TimefoldAI/timefold-quickstarts
 
-⭐ 612 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/TimefoldAI/timefold-quickstarts) · [官网](https://solver.timefold.ai) · 组织维护
+⭐ 612 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/TimefoldAI/timefold-quickstarts) · [官网](https://solver.timefold.ai) · 组织维护
 
 **Java/Kotlin 约束求解器 Timefold 的用例快速上手示例集**
 
@@ -45,12 +45,12 @@ Timefold Solver（面向 Java 与 Kotlin 的 AI 约束求解器）的官方快�
 ```mermaid
 xychart-beta
     title "TimefoldAI/timefold-quickstarts 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 598 --> 613
-    line [602, 599, 604, 607, 608, 607, 606, 607, 609, 610, 611, 612]
+    line [599, 604, 607, 608, 607, 606, 607, 609, 610, 611, 612, 612]
 ```
 
-2026-11-02 602 → 2026-12-05 612（+10）
+2026-11-06 599 → 2026-12-06 612（+13）
 
 
 ---

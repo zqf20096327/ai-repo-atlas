@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArkanDash/Advanced-RVC-Inference 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 89 --> 92
-    line [91, 90, 90]
+    title "ArkanDash/Advanced-RVC-Inference 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
 ```
 
-2026-11-02 91 → 2026-12-05 90（-1）
+2026-11-06 90 → 2026-12-06 90（+0）
 
 
 ---

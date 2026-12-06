@@ -41,6 +41,18 @@
 > L9: - **Machine Learning Detection:** Classifies email content as phishing-like or legitimate-like using a trained machi
 > L38: 3. The trained machine learning model predicts the email category.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vaishnaviapshetty/PhishGuard 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-05 8 → 2026-12-06 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2f6bb64ea9dd` · [字段定义](../../DATASET.md)*

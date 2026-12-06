@@ -1,6 +1,6 @@
 # JustVugg/cubicle
 
-⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/JustVugg/cubicle) · [官网](https://justvugg.github.io/cubicle/) · 个人维护
+⭐ 9 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/JustVugg/cubicle) · [官网](https://justvugg.github.io/cubicle/) · 个人维护
 
 **给开发者的像素风本地多 Agent 园区，让 AI 员工分工干活**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JustVugg/cubicle 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 5 --> 9
-    line [6, 8]
+    title "JustVugg/cubicle 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-12-04 6 → 2026-12-05 8（+2）
+2026-12-04 6 → 2026-12-06 9（+3）
 
 
 ---

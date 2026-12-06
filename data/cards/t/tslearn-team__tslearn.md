@@ -1,6 +1,6 @@
 # tslearn-team/tslearn
 
-⭐ 3,198 · Python · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/tslearn-team/tslearn) · [官网](https://tslearn.readthedocs.io) · 组织维护
+⭐ 3,199 · Python · BSD-2-Clause · 推送 2026-12-04 · [GitHub](https://github.com/tslearn-team/tslearn) · [官网](https://tslearn.readthedocs.io) · 组织维护
 
 **Python 时间序列机器学习工具库，覆盖分类/聚类/回归**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tslearn-team/tslearn 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 3189 --> 3199
-    line [3190, 3191, 3192, 3194, 3193, 3194, 3195, 3197, 3198]
+    title "tslearn-team/tslearn 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3189 --> 3200
+    line [3190, 3191, 3192, 3194, 3193, 3194, 3195, 3197, 3198, 3199]
 ```
 
-2026-11-02 3,190 → 2026-12-05 3,198（+8）
+2026-11-06 3,190 → 2026-12-06 3,199（+9）
 
 
 ---

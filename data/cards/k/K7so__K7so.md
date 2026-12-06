@@ -1,6 +1,6 @@
 # K7so/K7so
 
-⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/K7so/K7so) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/K7so/K7so) · 个人维护 · 中文 README
 
 **给安全测试者的 Agent 自动化渗透测试平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "K7so/K7so 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 9, 10]
+    title "K7so/K7so 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 9, 10, 11]
 ```
 
-2026-11-26 6 → 2026-12-05 10（+4）
+2026-11-26 6 → 2026-12-06 11（+5）
 
 
 ---

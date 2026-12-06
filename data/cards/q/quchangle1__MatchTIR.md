@@ -1,6 +1,6 @@
 # quchangle1/MatchTIR
 
-⭐ 19 · Python · 推送 2026-07-27 · [GitHub](https://github.com/quchangle1/MatchTIR) · [官网](https://arxiv.org/abs/2601.10712) · 组织维护 · 中文 README
+⭐ 18 · Python · 推送 2026-07-27 · [GitHub](https://github.com/quchangle1/MatchTIR) · [官网](https://arxiv.org/abs/2601.10712) · 组织维护 · 中文 README
 
 **工具集成推理的细粒度监督训练框架（ACL 2026 论文实现）**
 
@@ -45,12 +45,12 @@ ACL 2026 论文 MatchTIR 的官方实现：通过二部匹配做轮次级奖励�
 ```mermaid
 xychart-beta
     title "quchangle1/MatchTIR 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 19]
+    x-axis ["2026-11-06", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 17 --> 21
+    line [20, 19, 18]
 ```
 
-2026-11-02 20 → 2026-12-05 19（-1）
+2026-11-06 20 → 2026-12-06 18（-2）
 
 
 ---

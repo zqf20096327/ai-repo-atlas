@@ -1,10 +1,10 @@
 # rohitg00/ai-engineering-from-scratch
 
-⭐ 81,629 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch) · [官网](https://aiengineeringfromscratch.com) · 个人维护
+⭐ 81,743 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch) · [官网](https://aiengineeringfromscratch.com) · 个人维护
 
-**面向开发者的 AI Engineering 从零构建课程（542 课）**
+**从零实现 AI 工程的免费开源课程（542 课、20 阶段）**
 
-开源课程仓库，覆盖模型内部实现、检索管道与 agent 运行时的从零实现，共 542 课、20 个阶段，使用 Python/TypeScript/Rust/Julia/Go。学习方式有三种：网站阅读、通过 npx skills 将编码 agent 变为导师（提供 start-learning、learn、course-guide 等 skills，支持 Codex 与 Claude Code 等宿主）、本地 clone 运行代码。含三个带本地评分器的分阶段项目（检索评估、agent trace 调试器、工具调用防火墙）。MIT 许可，提供 24 种语言翻译。
+开源 AI 工程课程，包含 542 课、20 个阶段，覆盖模型内部机制、检索管线与 agent 运行时的从零实现，支持 Python、TypeScript、Rust、Julia、Go 五种语言。每课按四步组织：提出问题、从零构建、对照生产工具、交付产物。提供三个带本地评分脚手的架项目、10 题定位测验生成学习计划，并可通过 npx skills 安装为编码代理的 AI 导师（支持 Codex、Claude Code 等宿主）。网站学习无需安装，本地运行需 python3，AI 导师需 Node.js 与 npx。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 542 课、20 阶段，从零实现模型内部、检索管道与 agent 循环
-- npx skills add 一条命令将编码 agent 配置为课程导师
-- 三个带分阶段 starter 与本地评分器的实战项目
-- 提供 MCP（17 课）与 Agent Skills（5 课）专题路线
+- 542 课、20 阶段，五语言（Python/TypeScript/Rust/Julia/Go）
+- 三个带分阶段起始代码与本地评分器的项目
+- npx skills 一条命令把编码代理配置为课程导师
+- 支持 Codex、Claude Code 等多种宿主的 SKILL.md 格式
 
 ## 适用场景
 
-- 想理解 agent 循环、RAG 评估等机制而不只调用框架
-- 让 Claude Code 或 Codex 充当交互式课程导师
-- 通过带评分器的项目练习检索评估与 trace 调试
+- 系统学习从零实现 LLM、检索与 agent 的底层机制
+- 用编码代理作为导师按个性化路径学习
+- 做检索评估、agent trace 调试、工具调用防火墙三个实战项目
 
 ## 场景标签
 
@@ -45,21 +45,21 @@
 ## 证据(README 行号)
 
 > L1: AI Engineering from Scratch
-> L13: > 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go.
-> L172: If Node.js, `npx`, and a skill-capable coding agent are already installed, your coding agent can become your tutor
+> L7: Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code a
+> L11: Free, open source, MIT. Learn on the website, with a coding agent, or by running local code.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rohitg00/ai-engineering-from-scratch 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 72278 --> 82479
-    line [76225, 73128, 77773, 78284, 78489, 78580, 78682, 78866, 79038, 79158, 79293, 79508, 79602, 79687, 79755, 79847, 79952, 80125, 80595, 80870, 81010, 81160, 81292, 81416, 81510, 81629]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 72267 --> 82604
+    line [73128, 77773, 78284, 78489, 78580, 78682, 78866, 79038, 79158, 79293, 79508, 79602, 79687, 79755, 79847, 79952, 80125, 80595, 80870, 81010, 81160, 81292, 81416, 81510, 81629, 81743]
 ```
 
-2026-11-02 76,225 → 2026-12-05 81,629（+5,404）
+2026-11-06 73,128 → 2026-12-06 81,743（+8,615）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `9eeb4a34d77f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b1785466bd8d` · [字段定义](../../DATASET.md)*

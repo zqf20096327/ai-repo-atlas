@@ -1,6 +1,6 @@
 # SharePoint/sharepoint-hackathon
 
-⭐ 153 · MIT · 推送 2026-03-12 · [GitHub](https://github.com/SharePoint/sharepoint-hackathon) · 组织维护
+⭐ 154 · MIT · 推送 2026-03-12 · [GitHub](https://github.com/SharePoint/sharepoint-hackathon) · 组织维护
 
 **2026 春季 SharePoint 黑客松活动页面，面向所有人开放参赛**
 
@@ -45,13 +45,13 @@ Microsoft SharePoint 团组发布的黑客松落地页：活动于 2026 年 3 �
 
 ```mermaid
 xychart-beta
-    title "SharePoint/sharepoint-hackathon 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 150 --> 154
-    line [152, 151, 153, 153]
+    title "SharePoint/sharepoint-hackathon 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 150 --> 155
+    line [151, 153, 154]
 ```
 
-2026-11-02 152 → 2026-12-05 153（+1）
+2026-11-06 151 → 2026-12-06 154（+3）
 
 
 ---

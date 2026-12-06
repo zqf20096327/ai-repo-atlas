@@ -1,6 +1,6 @@
 # NoahOksuz/DentalXrayAI
 
-⭐ 49 · HTML · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/NoahOksuz/DentalXrayAI) · [官网](https://xray.cyphersec.eu/) · 个人维护
+⭐ 50 · HTML · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/NoahOksuz/DentalXrayAI) · [官网](https://xray.cyphersec.eu/) · 个人维护
 
 **牙科全景 X 光目标检测的 WebUI 与模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NoahOksuz/DentalXrayAI 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-06"]
     y-axis "stars" 48 --> 51
-    line [50, 49, 49]
+    line [50, 49, 50]
 ```
 
-2026-11-28 50 → 2026-12-05 49（-1）
+2026-11-28 50 → 2026-12-06 50（+0）
 
 
 ---

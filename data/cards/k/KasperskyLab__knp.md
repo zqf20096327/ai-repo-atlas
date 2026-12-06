@@ -1,6 +1,6 @@
 # KasperskyLab/knp
 
-⭐ 57 · C++ · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/KasperskyLab/knp) · 组织维护
+⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/KasperskyLab/knp) · 组织维护
 
 **给开发者在多种硬件上构建、训练和执行脉冲神经网络**
 
@@ -46,13 +46,13 @@ Kaspersky Neuromorphic Platform 是一个用于开发、训练和执行脉冲神
 
 ```mermaid
 xychart-beta
-    title "KasperskyLab/knp 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 53 --> 58
-    line [56, 55, 54, 56, 57, 57]
+    title "KasperskyLab/knp 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 53 --> 59
+    line [55, 54, 56, 57, 58]
 ```
 
-2026-11-02 56 → 2026-12-05 57（+1）
+2026-11-06 55 → 2026-12-06 58（+3）
 
 
 ---

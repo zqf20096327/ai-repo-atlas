@@ -1,6 +1,6 @@
 # winedarksea/AutoTS
 
-⭐ 1,435 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/winedarksea/AutoTS) · 个人维护
+⭐ 1,435 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/winedarksea/AutoTS) · 个人维护
 
 **面向 Python 的自动化时间序列预测库，AutoML 搜索最优模型**
 
@@ -46,12 +46,12 @@ Python 时间序列预测包，提供数十个 sklearn 风格（.fit()/.predict(
 ```mermaid
 xychart-beta
     title "winedarksea/AutoTS 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-06"]
     y-axis "stars" 1431 --> 1436
     line [1434, 1433, 1432, 1433, 1434, 1435, 1435]
 ```
 
-2026-11-02 1,434 → 2026-12-05 1,435（+1）
+2026-11-06 1,434 → 2026-12-06 1,435（+1）
 
 
 ---

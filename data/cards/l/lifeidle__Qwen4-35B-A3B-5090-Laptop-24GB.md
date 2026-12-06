@@ -1,6 +1,6 @@
 # lifeidle/Qwen4-35B-A3B-5090-Laptop-24GB
 
-⭐ 6 · Python · 推送 2026-12-04 · [GitHub](https://github.com/lifeidle/Qwen4-35B-A3B-5090-Laptop-24GB) · 个人维护 · 中文 README
+⭐ 8 · Python · 推送 2026-12-04 · [GitHub](https://github.com/lifeidle/Qwen4-35B-A3B-5090-Laptop-24GB) · 个人维护 · 中文 README
 
 **RTX 5090 笔记本 24GB 上本地部署 Qwen4-35B 的实测与启动脚本**
 
@@ -40,6 +40,18 @@
 > L66: **中文**：24GB 笔记本 5090 上跑 Qwen4 的关键不是把 30GB 全塞进显存，而是把 20B 的 engram/PLE 查表留在内存。选 UD-IQ4_XS 是因为它是官方推荐的 24GB 量化档：权重约 20.
 > L78: - 一键启动脚本 · 测试脚本 · 原始数据
 > L95: 双击 `scripts/start-qwen4-24g.bat`，打开 `http://127.0.0.1:8082`，或运行 `python benchmarks/run_bench.py` 重新测试。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/Qwen4-35B-A3B-5090-Laptop-24GB 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-05 6 → 2026-12-06 8（+2）
 
 
 ---

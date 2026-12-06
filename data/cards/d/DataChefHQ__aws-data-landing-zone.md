@@ -1,6 +1,6 @@
 # DataChefHQ/aws-data-landing-zone
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/DataChefHQ/aws-data-landing-zone) · [官网](https://datalandingzone.com) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/DataChefHQ/aws-data-landing-zone) · [官网](https://datalandingzone.com) · 组织维护
 
 **面向 AI/数据项目的 AWS 多账户 Landing Zone CDK 构造库**
 
@@ -45,12 +45,12 @@ Data Landing Zone (DLZ) 是一个 AWS CDK construct，提供 TypeScript 与 Pyth
 ```mermaid
 xychart-beta
     title "DataChefHQ/aws-data-landing-zone 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-11-02 25 → 2026-12-05 25（+0）
+2026-11-06 25 → 2026-12-06 24（-1）
 
 
 ---

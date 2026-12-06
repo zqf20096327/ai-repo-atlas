@@ -47,12 +47,12 @@ LangSmith 官方 CLI，以 Agent 优先设计，提供对 projects、traces、ru
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-cli 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
     y-axis "stars" 79 --> 82
     line [80, 81, 81]
 ```
 
-2026-11-02 80 → 2026-12-05 81（+1）
+2026-11-06 80 → 2026-12-06 81（+1）
 
 
 ---

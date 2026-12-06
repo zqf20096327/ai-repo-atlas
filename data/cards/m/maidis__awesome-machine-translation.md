@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "maidis/awesome-machine-translation 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "maidis/awesome-machine-translation 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 201 --> 204
-    line [203, 202, 203, 203]
+    line [202, 203, 203]
 ```
 
-2026-11-02 203 → 2026-12-05 203（+0）
+2026-11-06 202 → 2026-12-06 203（+1）
 
 
 ---

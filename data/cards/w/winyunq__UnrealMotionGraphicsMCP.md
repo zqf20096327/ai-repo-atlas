@@ -1,6 +1,6 @@
 # winyunq/UnrealMotionGraphicsMCP
 
-⭐ 226 · C++ · MIT · 推送 2026-08-02 · [GitHub](https://github.com/winyunq/UnrealMotionGraphicsMCP) · [官网](https://winyunq.github.io/UnrealMotionGraphicsMCP/) · 个人维护 · 中文 README
+⭐ 227 · C++ · MIT · 推送 2026-08-02 · [GitHub](https://github.com/winyunq/UnrealMotionGraphicsMCP) · [官网](https://winyunq.github.io/UnrealMotionGraphicsMCP/) · 个人维护 · 中文 README
 
 **面向 UE5 UMG 界面的 MCP 插件：AI agent 读写界面结构与蓝图**
 
@@ -44,13 +44,13 @@ Unreal Engine 5.8 Win64 的编辑器插件，通过 MCP 工具与 Python 服务�
 
 ```mermaid
 xychart-beta
-    title "winyunq/UnrealMotionGraphicsMCP 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 216 --> 227
-    line [219, 217, 222, 223, 224, 225, 226, 226]
+    title "winyunq/UnrealMotionGraphicsMCP 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 216 --> 228
+    line [217, 222, 223, 224, 225, 226, 227]
 ```
 
-2026-11-02 219 → 2026-12-05 226（+7）
+2026-11-06 217 → 2026-12-06 227（+10）
 
 
 ---

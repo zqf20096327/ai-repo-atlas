@@ -1,6 +1,6 @@
 # rclement/sqlite-ml
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/rclement/sqlite-ml) · 个人维护
+⭐ 57 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/rclement/sqlite-ml) · 个人维护
 
 **SQLite 机器学习扩展：用 SQL 函数在库内训练模型并预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rclement/sqlite-ml 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-02 56 → 2026-12-05 56（+0）
+2026-11-06 56 → 2026-12-06 57（+1）
 
 
 ---

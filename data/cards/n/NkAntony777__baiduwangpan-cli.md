@@ -42,6 +42,18 @@ Node.js 编写的百度网盘 CLI（npm 包 baiduwangpan-cli），提供全盘�
 > L20: - **🔌 MCP 接入** — `bdp serve --mcp` 可作为 MCP 服务器运行（stdio 或 HTTP），工具描述与参数 schema 由客户端自动发现；23 个工具含移动/重命名/删除，Agent 可自主整理
 > L26: - **🔧 双模式** — 既是 CLI 工具，也可作为 Node.js 库 `require()` 使用
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NkAntony777/baiduwangpan-cli 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f029b9ad2b67` · [字段定义](../../DATASET.md)*

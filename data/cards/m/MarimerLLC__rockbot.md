@@ -1,6 +1,6 @@
 # MarimerLLC/rockbot
 
-⭐ 40 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MarimerLLC/rockbot) · 个人维护
+⭐ 40 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MarimerLLC/rockbot) · 个人维护
 
 **事件驱动的多 agent AI 框架：agent 经消息总线通信与隔离执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarimerLLC/rockbot 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-27", "2026-11-29", "2026-12-05"]
+    title "MarimerLLC/rockbot 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-27", "2026-11-29", "2026-12-06"]
     y-axis "stars" 33 --> 41
-    line [36, 34, 37, 38, 39, 40, 40]
+    line [34, 37, 38, 39, 40, 40]
 ```
 
-2026-11-02 36 → 2026-12-05 40（+4）
+2026-11-06 34 → 2026-12-06 40（+6）
 
 
 ---

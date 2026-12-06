@@ -1,6 +1,6 @@
 # Exonfang/gdllm-godot-agentic-harness
 
-⭐ 40 · GDScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Exonfang/gdllm-godot-agentic-harness) · 个人维护
+⭐ 39 · GDScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Exonfang/gdllm-godot-agentic-harness) · 个人维护
 
 **Godot 编辑器内的 LLM agentic harness：连接任意模型驱动编辑器内 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Exonfang/gdllm-godot-agentic-harness 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
+    title "Exonfang/gdllm-godot-agentic-harness 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
     y-axis "stars" 37 --> 41
-    line [39, 38, 39, 40, 40]
+    line [38, 39, 40, 39]
 ```
 
-2026-11-02 39 → 2026-12-05 40（+1）
+2026-11-06 38 → 2026-12-06 39（+1）
 
 
 ---

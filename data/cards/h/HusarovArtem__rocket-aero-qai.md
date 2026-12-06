@@ -41,6 +41,18 @@
 > L22: The project benchmarks three competing optimization strategies against
 > L81: |**PyTorch / scikit-learn**|AI surrogate model (Phase E)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HusarovArtem/rocket-aero-qai 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ac594356c4e3` · [字段定义](../../DATASET.md)*

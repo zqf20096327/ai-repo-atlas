@@ -1,6 +1,6 @@
 # Code-MonkeyZhang/persona-agent
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Code-MonkeyZhang/persona-agent) · [官网](https://code-monkeyzhang.github.io/persona-agent/) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Code-MonkeyZhang/persona-agent) · [官网](https://code-monkeyzhang.github.io/persona-agent/) · 个人维护 · 中文 README
 
 **开源个人 AI 陪伴助手：自定义性格、声音与立绘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Code-MonkeyZhang/persona-agent 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06"]
     y-axis "stars" 13 --> 22
     line [14, 15, 16, 17, 18, 17, 18, 20, 21, 21]
 ```
 
-2026-11-02 14 → 2026-12-05 21（+7）
+2026-11-06 14 → 2026-12-06 21（+7）
 
 
 ---

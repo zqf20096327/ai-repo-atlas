@@ -1,6 +1,6 @@
 # concilium-mcp/web-server
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/concilium-mcp/web-server) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/concilium-mcp/web-server) · 组织维护
 
 **自托管 AI 代理知识库：笔记、看板与代理记忆经 MCP 读写**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "concilium-mcp/web-server 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-05"]
+    title "concilium-mcp/web-server 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-06"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-26 30 → 2026-12-05 31（+1）
+2026-11-26 30 → 2026-12-06 31（+1）
 
 
 ---

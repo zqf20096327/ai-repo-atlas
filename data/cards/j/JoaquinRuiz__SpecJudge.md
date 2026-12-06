@@ -1,6 +1,6 @@
 # JoaquinRuiz/SpecJudge
 
-⭐ 59 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JoaquinRuiz/SpecJudge) · [官网](https://joaquinruiz.github.io/SpecJudge/) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JoaquinRuiz/SpecJudge) · [官网](https://joaquinruiz.github.io/SpecJudge/) · 个人维护
 
 **面向开发者的 CLI：依据 SDD 规格推荐性价比合适的 AI 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JoaquinRuiz/SpecJudge 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-13", "2026-11-16", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-13", "2026-11-16", "2026-12-04", "2026-12-06"]
     y-axis "stars" 58 --> 62
-    line [59, 61, 60, 59, 59]
+    line [59, 61, 60, 59, 60]
 ```
 
-2026-11-02 59 → 2026-12-05 59（+0）
+2026-11-06 59 → 2026-12-06 60（+1）
 
 
 ---

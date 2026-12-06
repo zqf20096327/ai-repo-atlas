@@ -1,6 +1,6 @@
 # WHU-Sigma/HyperSIGMA
 
-⭐ 398 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
+⭐ 399 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
 
 **高光谱遥感智能理解基础模型（首个十亿级参数）**
 
@@ -44,13 +44,13 @@ WHU-Sigma 团队发布的高光谱图像（HSI）理解基础模型，发表于 
 
 ```mermaid
 xychart-beta
-    title "WHU-Sigma/HyperSIGMA 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 393 --> 399
-    line [395, 394, 395, 396, 397, 398, 398]
+    title "WHU-Sigma/HyperSIGMA 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 393 --> 400
+    line [394, 395, 396, 397, 398, 399]
 ```
 
-2026-11-02 395 → 2026-12-05 398（+3）
+2026-11-06 394 → 2026-12-06 399（+5）
 
 
 ---

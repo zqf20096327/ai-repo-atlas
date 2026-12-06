@@ -1,6 +1,6 @@
 # kurianbenoy/Indic-Subtitler
 
-⭐ 96 · Jupyter Notebook · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kurianbenoy/Indic-Subtitler) · [官网](https://indicsubtitler.in/) · 个人维护
+⭐ 97 · Jupyter Notebook · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kurianbenoy/Indic-Subtitler) · [官网](https://indicsubtitler.in/) · 个人维护
 
 **印度语言视频/音频转写与字幕翻译的开源平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kurianbenoy/Indic-Subtitler 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 94 --> 97
-    line [95, 96, 96]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 94 --> 98
+    line [95, 96, 97]
 ```
 
-2026-11-02 95 → 2026-12-05 96（+1）
+2026-11-06 95 → 2026-12-06 97（+2）
 
 
 ---

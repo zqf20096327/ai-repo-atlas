@@ -40,6 +40,18 @@
 > L3: Copiloto de suporte B2B multi-agente com RAG (`pgvector`), fluxo Human-in-the-Loop (N1 → N2/N3), API FastAPI com Web
 > L8: - Chave de API válida da NVIDIA NIM (`NVIDIA_API_KEY`)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MilaMatos/agentic-rag-customer-support 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0aa7c416b826` · [字段定义](../../DATASET.md)*

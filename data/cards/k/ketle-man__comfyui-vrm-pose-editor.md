@@ -1,6 +1,6 @@
 # ketle-man/comfyui-vrm-pose-editor
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ketle-man/comfyui-vrm-pose-editor) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ketle-man/comfyui-vrm-pose-editor) · 个人维护
 
 **ComfyUI 3D 姿态编辑节点：VRM/GLB/GLTF 摆姿并输出到工作流**
 
@@ -45,13 +45,13 @@ ComfyUI 自定义节点，基于 three.js 与 three-vrm 在浏览器中加载 VR
 
 ```mermaid
 xychart-beta
-    title "ketle-man/comfyui-vrm-pose-editor 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 17 --> 22
-    line [19, 18, 19, 20, 21]
+    title "ketle-man/comfyui-vrm-pose-editor 星数(近 6 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 17 --> 23
+    line [19, 18, 19, 20, 21, 22]
 ```
 
-2026-11-02 19 → 2026-12-05 21（+2）
+2026-11-02 19 → 2026-12-06 22（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # wb04307201/spring-ai-loom-agent
 
-⭐ 313 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/wb04307201/spring-ai-loom-agent) · 个人维护 · 中文 README
+⭐ 313 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wb04307201/spring-ai-loom-agent) · 个人维护 · 中文 README
 
-**为 Spring Boot 应用提供开箱即用对话/记忆/工具调用能力的 AI Agent 框架**
+**给 Spring Boot 应用加开箱即用 AI Agent 能力的 starter 库**
 
-以 Maven starter 形式发布的 Spring Boot AI Agent 框架：引入一个依赖即可为应用增加流式多轮对话、RAG 知识库（Tika 解析+内置 JVector 向量库，可替换为任意 Spring AI 向量库）、MCP 工具集成、子任务与定时任务、技能市场（数据库存储的提示词模板，带审批流）、RBAC 两级权限、管理控制台、文件管理与绘图画布。所有组件以接口+默认实现提供，可用 @ConditionalOnMissingBean 替换。另提供 5 个独立 MCP 服务器模块，可经 jbang 部署到 Claude Desktop、Cursor 等 MCP 兼容 agent。需配合 Spring AI 模型依赖（如 OpenAI 兼容 API）使用。
+以 Maven starter 形式分发的 Spring Boot AI Agent 库：引入单一依赖即获得流式多轮对话、RAG 知识库（Tika 解析 + 内置 H2/JVector 向量存储）、MCP 工具集成、技能市场（DB 管理的提示词模板与审批流）、子任务与定时任务、RBAC 权限、管理控制台与画布白板等功能。所有组件经 @ConditionalOnMissingBean 注册，可替换默认实现；另有 5 个无 Spring 依赖的独立 MCP server 模块，可经 jbang 部署到 Claude Desktop、Cursor 等 MCP 兼容 agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Maven starter 单依赖接入，Spring Boot 自动配置，所有 bean 可替换
-- RAG 知识库：多库管理、Tika 解析、内置 H2+JVector 向量存储，可换 Qdrant 等
-- 技能市场与知识市场：数据库存储、审批流、角色分发
-- 5 个独立 MCP 服务器模块（http/file/git/maven/compile），可部署到任意 MCP 兼容 agent
+- 单一 Maven 依赖集成 7 大功能：对话/知识/文件/MCP/技能/画板/RBAC
+- 内置 H2 向量存储，可替换为任意 Spring AI 向量存储
+- 5 个独立 MCP server 模块可部署到任意 MCP 兼容 agent
+- 技能市场与知识市场带完整审批流与角色分发机制
 
 ## 适用场景
 
-- 给自己的 Spring Boot 应用快速加上带记忆和工具调用的对话能力
-- 搭建带 RBAC 权限与技能市场的企业内部 AI 助手
-- 把文件/Git/Maven/部署能力以 MCP 服务器形式接入 Claude Desktop 等客户端
+- 给现有 Spring Boot 应用快速加上 AI 对话与 RAG 知识库
+- 在企业内部按角色控制 AI 可调用的工具与知识范围
+- 把文件/Git/Maven 等能力以 MCP server 形式接入其他 agent
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: > Spring Boot AI Agent — an out-of-the-box solution that makes your app **converse**, **remember**, **think**, and *
-> L78: ```xml
-> L86: ### 2. Add a Spring AI Model Dependency
+> L19: > **7 Pillars**: 💬 Chat · 📚 Knowledge · 📁 Files · 🔧 MCP · 🧠 Skill · 🎨 Canvas · 🛡 RBAC
+> L35: - **⚙️ Batteries-included Engineering** — Spring Boot auto-config, every bean replaceable via `@ConditionalOnMissin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wb04307201/spring-ai-loom-agent 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-30", "2026-12-06"]
     y-axis "stars" 310 --> 314
     line [311, 312, 311, 313, 313]
 ```
 
-2026-11-08 311 → 2026-12-05 313（+2）
+2026-11-08 311 → 2026-12-06 313（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `fef8d3008f86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `05793422ef03` · [字段定义](../../DATASET.md)*

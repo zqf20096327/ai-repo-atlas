@@ -1,10 +1,10 @@
 # AgentBull/open-ankole
 
-⭐ 232 · Elixir · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/AgentBull/open-ankole) · [官网](https://ankole.agentbull.com/) · 组织维护 · 中文 README
+⭐ 233 · Elixir · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AgentBull/open-ankole) · [官网](https://ankole.agentbull.com/) · 组织维护 · 中文 README
 
-**自托管企业级 Agent Harness：在自有基础设施上运行跨 Slack/飞书等渠道的 AI Agent**
+**自托管企业 Agent Harness：在 Slack/Teams/飞书等渠道运行持久化 AI Agent**
 
-以 Elixir/OTP 控制平面加 Bun/TypeScript Worker 组成的自托管 Agent 运行平台：Company Brain 维护带来源、时间、置信度的企业知识，运行时用 Virtual Actor 支持会话唤醒、检查点、恢复与小时/天级长任务，AIGateway 统一路由 LLM/embedding/rerank 请求，并配 Vite+React 管理控制台。支持 Slack、Teams、Lark/飞书、钉钉、企业微信、Telegram 等渠道适配器与 Per-Agent token 配额、审计记录。README 提示公共 API 兼容契约仍在定义，发布可能包含 breaking changes。
+基于 Elixir/OTP 的自托管 Agent 运行平台：由 Harness 维护跨模型调用的公司状态，提供 Company Brain（从对话、文件、Agent 写入中学习并保留来源与历史的共享知识层）、Virtual Actor 会话运行时（唤醒、checkpoint、休眠、恢复）、以及通过 AIGateway 路由 LLM/embedding/rerank 请求。Agent 经 Slack、Teams、飞书、钉钉、企业微信、Telegram、Discord 等适配器接入，控制面、Worker 与数据均可自托管。面向需要在公司内部部署并管理 Agent 的团队。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Company Brain 保存每条知识的来源、持有者、置信度并保留矛盾供审查
-- Virtual Actor + OTP 监督树支持会话检查点、失败恢复与长时运行
-- 覆盖 Slack/Teams/Lark/钉钉/企业微信/Telegram 等渠道适配器与 SSO 目录同步
-- AIGateway 统一路由 LLM、embedding、rerank、web search 请求
+- Company Brain：每条声明保留来源、时间、持有者、置信度与受众
+- Virtual Actor 会话可唤醒、checkpoint、休眠、故障恢复并接受实时干预
+- Elixir/OTP 控制面 + Bun/TypeScript Agent Computer Worker + Rust kernel
+- Slack/Teams/飞书/钉钉/企业微信等 10 个渠道适配器
 
 ## 适用场景
 
-- 企业自托管部署跨聊天渠道的内部 Agent 助手
-- 需要带来源审计的知识型决策支持（行业研究、数据分析、预测）
-- 按 Agent 控制模型开销并管理员工身份与权限生命周期
+- 在企业内部自托管接入公司聊天渠道的 AI Agent
+- 让 Agent 执行行业研究、产品选型、数据分析等长期决策工作
+- 按组织权限控制知识可见性并审计 Agent 行为
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`数据分析` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: OpenAnkole is the open source Agent Harness in this repository.
-> L85: The Elixir/OTP control plane owns durable decisions for Principal/AuthZ, SignalsGateway, Schedule, Actor Runtime, J
-> L97: OpenAnkole runs in production as a complete enterprise Agent Harness. Companies can host the control plane, Agent C
+> L8: **OpenAnkole is a self-hosted, open-source alternative to Claude Tag.** Mention your Agent in Slack, Teams, or Feish
+> L46: OpenAnkole runs each active session as an addressable Virtual Actor. The actor can wake, receive messages, checkpoi
+> L69: The Elixir/OTP control plane owns durable decisions for Principal/AuthZ, SignalsGateway, Schedule, Actor Runtime, J
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AgentBull/open-ankole 星数(近 9 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 213 --> 233
-    line [214, 219, 222, 223, 224, 229, 230, 231, 232]
+    title "AgentBull/open-ankole 星数(近 10 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 213 --> 234
+    line [214, 219, 222, 223, 224, 229, 230, 231, 232, 233]
 ```
 
-2026-11-19 214 → 2026-12-05 232（+18）
+2026-11-19 214 → 2026-12-06 233（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `5d4eb932a847` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d83415fffdd7` · [字段定义](../../DATASET.md)*

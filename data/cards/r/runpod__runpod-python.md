@@ -1,6 +1,6 @@
 # runpod/runpod-python
 
-⭐ 319 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/runpod/runpod-python) · [官网](https://pypi.org/project/runpod/) · 组织维护
+⭐ 319 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/runpod/runpod-python) · [官网](https://pypi.org/project/runpod/) · 组织维护
 
 **让开发者用 Python 装饰器在 Runpod 云端运行 GPU 函数**
 
@@ -46,12 +46,12 @@ Runpod 官方 Python 库与 CLI（rp），提供两条使用路径：一是通�
 ```mermaid
 xychart-beta
     title "runpod/runpod-python 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-12-06"]
     y-axis "stars" 316 --> 321
     line [317, 318, 319, 320, 319, 319]
 ```
 
-2026-11-02 317 → 2026-12-05 319（+2）
+2026-11-06 317 → 2026-12-06 319（+2）
 
 
 ---

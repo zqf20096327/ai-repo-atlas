@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BuildingTechAlternatives/OpenThorn 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
+    title "BuildingTechAlternatives/OpenThorn 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
     y-axis "stars" 25 --> 32
-    line [28, 26, 30, 31, 31]
+    line [26, 30, 31, 31]
 ```
 
-2026-11-02 28 → 2026-12-05 31（+3）
+2026-11-06 26 → 2026-12-06 31（+5）
 
 
 ---

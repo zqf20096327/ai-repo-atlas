@@ -1,6 +1,6 @@
 # baiibayu/srouter
 
-⭐ 64 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/baiibayu/srouter) · [官网](https://github.com/baiibayu/srouter) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/baiibayu/srouter) · [官网](https://github.com/baiibayu/srouter) · 个人维护
 
 **自托管 AI 网关：60+ 提供商、1200+ 模型统一一个 OpenAI 兼容端点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "baiibayu/srouter 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 20 --> 68
-    line [62, 24, 63, 64, 63, 64, 64]
+    title "baiibayu/srouter 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 20 --> 70
+    line [24, 63, 64, 63, 64, 66]
 ```
 
-2026-11-02 62 → 2026-12-05 64（+2）
+2026-11-06 24 → 2026-12-06 66（+42）
 
 
 ---

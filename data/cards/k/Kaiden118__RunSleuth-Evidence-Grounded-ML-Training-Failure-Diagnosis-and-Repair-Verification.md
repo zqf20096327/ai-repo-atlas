@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-15", "2026-12-04", "2026-12-06"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-02 27 → 2026-12-05 29（+2）
+2026-11-06 27 → 2026-12-06 29（+2）
 
 
 ---

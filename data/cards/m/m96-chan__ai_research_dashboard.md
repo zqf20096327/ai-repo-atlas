@@ -1,6 +1,6 @@
 # m96-chan/ai_research_dashboard
 
-⭐ 14 · Astro · MIT · 推送 2026-12-04 · [GitHub](https://github.com/m96-chan/ai_research_dashboard) · [官网](https://ai.m96-chan.dev) · 个人维护
+⭐ 14 · Astro · MIT · 推送 2026-12-05 · [GitHub](https://github.com/m96-chan/ai_research_dashboard) · [官网](https://ai.m96-chan.dev) · 个人维护
 
 **每小时自动更新的 AI/ML 论文、模型、仓库与新闻聚合面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m96-chan/ai_research_dashboard 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-02 13 → 2026-12-05 14（+1）
+2026-11-06 13 → 2026-12-06 14（+1）
 
 
 ---

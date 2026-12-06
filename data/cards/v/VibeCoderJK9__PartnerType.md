@@ -1,6 +1,6 @@
 # VibeCoderJK9/PartnerType
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/VibeCoderJK9/PartnerType) · [官网](https://partnertype.com) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/VibeCoderJK9/PartnerType) · [官网](https://partnertype.com) · 个人维护
 
 **自托管的开源 PRM：渠道伙伴管理配本地 AI 助手**
 
@@ -40,6 +40,18 @@
 > L21: PartnerType is partner relationship management (PRM) software for companies that sell through
 > L48: - Local AI assistant (Ollama) that drafts leads and stage changes. It proposes; a person confirms
 > L110: **Local first.** The assistant runs on Ollama inside your installation, with a small open model
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VibeCoderJK9/PartnerType 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

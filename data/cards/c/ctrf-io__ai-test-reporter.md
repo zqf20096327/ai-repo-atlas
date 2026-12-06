@@ -1,6 +1,6 @@
 # ctrf-io/ai-test-reporter
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ctrf-io/ai-test-reporter) · [官网](https://ctrf.io) · 组织维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ctrf-io/ai-test-reporter) · [官网](https://ctrf.io) · 组织维护
 
 **为测试报告生成 AI 失败摘要的开发者 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ctrf-io/ai-test-reporter 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-02 61 → 2026-12-05 61（+0）
+2026-11-06 61 → 2026-12-06 61（+0）
 
 
 ---

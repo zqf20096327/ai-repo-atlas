@@ -45,13 +45,13 @@ MDIO 是处理大型多维能源数据集的 Python 库，服务于资源评估�
 
 ```mermaid
 xychart-beta
-    title "TGSAI/mdio-python 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    title "TGSAI/mdio-python 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
 ```
 
-2026-11-02 42 → 2026-12-05 43（+1）
+2026-11-06 43 → 2026-12-06 43（+0）
 
 
 ---

@@ -45,12 +45,12 @@ AIErudit《Full-Stack Developer With AI》课程的 Capstone 起点项目：一�
 ```mermaid
 xychart-beta
     title "AIErudit/aierudit-mern-capstone 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 12 --> 16
     line [15, 13, 13]
 ```
 
-2026-11-02 15 → 2026-12-05 13（-2）
+2026-11-06 15 → 2026-12-06 13（-2）
 
 
 ---

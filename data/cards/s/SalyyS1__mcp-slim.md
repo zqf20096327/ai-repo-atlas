@@ -1,6 +1,6 @@
 # SalyyS1/mcp-slim
 
-⭐ 3 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/SalyyS1/mcp-slim) · [官网](https://salyys1.github.io/mcp-slim/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/SalyyS1/mcp-slim) · [官网](https://salyys1.github.io/mcp-slim/) · 个人维护
 
 **面向 MCP 客户端的 stdio 代理：压缩工具 schema token 并遮蔽泄漏密钥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SalyyS1/mcp-slim 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-15 3 → 2026-12-05 3（+0）
+2026-11-15 3 → 2026-12-06 4（+1）
 
 
 ---

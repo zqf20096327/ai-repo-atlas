@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mfmezger/conversational-agent-langchain 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-05"]
+    title "mfmezger/conversational-agent-langchain 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
     y-axis "stars" 255 --> 258
-    line [257, 256, 257, 256, 256]
+    line [256, 257, 256, 256]
 ```
 
-2026-11-02 257 → 2026-12-05 256（-1）
+2026-11-06 256 → 2026-12-06 256（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kobaayyy/Awesome-AIGC-Research-Groups
 
-⭐ 107 · 推送 2026-09-08 · [GitHub](https://github.com/Kobaayyy/Awesome-AIGC-Research-Groups) · 个人维护 · 中文 README
+⭐ 108 · 推送 2026-09-08 · [GitHub](https://github.com/Kobaayyy/Awesome-AIGC-Research-Groups) · 个人维护 · 中文 README
 
 **AIGC 研究团队名录：按国家机构收录学者团队**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Kobaayyy/Awesome-AIGC-Research-Groups 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 106 --> 108
-    line [107, 107]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 106 --> 109
+    line [107, 108]
 ```
 
-2026-11-02 107 → 2026-12-05 107（+0）
+2026-11-06 107 → 2026-12-06 108（+1）
 
 
 ---

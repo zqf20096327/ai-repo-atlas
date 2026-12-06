@@ -1,6 +1,6 @@
 # OnlyTerp/kvtc
 
-⭐ 27 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/OnlyTerp/kvtc) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/OnlyTerp/kvtc) · 个人维护
 
 **NVIDIA KVTC 首个开源实现：PCA+自适应量化+熵编码压缩 LLM KV 缓存**
 
@@ -46,12 +46,12 @@ KV 缓存张量压缩库，复现 NVIDIA 论文（arXiv 2511.01815, ICLR 2026）
 ```mermaid
 xychart-beta
     title "OnlyTerp/kvtc 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 23 --> 28
-    line [24, 26, 27, 27]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 23 --> 29
+    line [24, 26, 27, 28]
 ```
 
-2026-11-02 24 → 2026-12-05 27（+3）
+2026-11-06 24 → 2026-12-06 28（+4）
 
 
 ---

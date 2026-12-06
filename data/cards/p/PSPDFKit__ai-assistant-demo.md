@@ -43,12 +43,12 @@ PSPDFKit/Nutrient 官方演示工程：在 Nutrient Web SDK 文档查看器中�
 ```mermaid
 xychart-beta
     title "PSPDFKit/ai-assistant-demo 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-11-02 68 → 2026-12-05 69（+1）
+2026-11-06 68 → 2026-12-06 69（+1）
 
 
 ---

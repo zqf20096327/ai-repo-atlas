@@ -46,12 +46,12 @@ Deforum 扩展（面向 Stable Diffusion WebUI Forge）的实验性分支：适�
 ```mermaid
 xychart-beta
     title "Tok/sd-forge-deforum 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-11-02 67 → 2026-12-05 67（+0）
+2026-11-06 67 → 2026-12-06 67（+0）
 
 
 ---

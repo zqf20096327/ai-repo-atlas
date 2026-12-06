@@ -1,6 +1,6 @@
 # nalinbhardwaj/botscent
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nalinbhardwaj/botscent) · [官网](https://botscent.nibnalin.me) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nalinbhardwaj/botscent) · [官网](https://botscent.nibnalin.me) · 个人维护
 
 **网站检测 AI agent 访问并识别其身份的前端/服务端库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nalinbhardwaj/botscent 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-05"]
+    title "nalinbhardwaj/botscent 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-05", "2026-12-06"]
     y-axis "stars" 30 --> 78
-    line [74, 38, 36, 34, 35, 36]
+    line [74, 38, 36, 34, 35, 36, 36]
 ```
 
-2026-11-02 74 → 2026-12-05 36（-38）
+2026-11-06 74 → 2026-12-06 36（-38）
 
 
 ---

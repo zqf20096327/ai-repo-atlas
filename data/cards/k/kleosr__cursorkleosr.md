@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kleosr/cursorkleosr 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 323 --> 326
-    line [324, 325, 325]
+    title "kleosr/cursorkleosr 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 324 --> 326
+    line [325, 325]
 ```
 
-2026-11-02 324 → 2026-12-05 325（+1）
+2026-11-06 325 → 2026-12-06 325（+0）
 
 
 ---

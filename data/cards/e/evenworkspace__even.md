@@ -42,6 +42,18 @@
 > L5: Even is a desktop app where you and your AI agents work side by side. Agents get the same tools you use, not a chat 
 > L17: - **Local AI models.** Models built on llama.cpp for fully offline agent work, with recommendations based on your m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "evenworkspace/even 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5535153ad95a` · [字段定义](../../DATASET.md)*

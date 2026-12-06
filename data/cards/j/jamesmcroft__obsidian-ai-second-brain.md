@@ -1,6 +1,6 @@
 # jamesmcroft/obsidian-ai-second-brain
 
-⭐ 60 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/jamesmcroft/obsidian-ai-second-brain) · [官网](https://www.jamescroft.co.uk/why-your-second-brain-needs-an-ai-companion/) · 个人维护
+⭐ 61 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/jamesmcroft/obsidian-ai-second-brain) · [官网](https://www.jamescroft.co.uk/why-your-second-brain-needs-an-ai-companion/) · 个人维护
 
 **用 Obsidian 与 CODE/PARA 搭建 AI 增强第二大脑的启动模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jamesmcroft/obsidian-ai-second-brain 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 51 --> 61
-    line [56, 52, 57, 58, 59, 60, 60]
+    title "jamesmcroft/obsidian-ai-second-brain 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 51 --> 62
+    line [52, 57, 58, 59, 60, 61]
 ```
 
-2026-11-02 56 → 2026-12-05 60（+4）
+2026-11-06 52 → 2026-12-06 61（+9）
 
 
 ---

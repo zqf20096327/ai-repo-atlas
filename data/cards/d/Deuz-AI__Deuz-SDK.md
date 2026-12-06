@@ -1,6 +1,6 @@
 # Deuz-AI/Deuz-SDK
 
-⭐ 439 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deuz-AI/Deuz-SDK) · [官网](https://deuz-sdk.tech) · 个人维护
+⭐ 74 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Deuz-AI/Deuz-SDK) · [官网](https://deuz-sdk.tech) · 个人维护
 
 **给开发者的 TypeScript AI SDK：构建带预算与收据的 agent**
 
@@ -47,12 +47,12 @@ TypeScript 库，在自己的进程中调用多提供商模型并运行 agent �
 ```mermaid
 xychart-beta
     title "Deuz-AI/Deuz-SDK 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 431 --> 527
-    line [512, 519, 508, 505, 504, 466, 439]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 30 --> 563
+    line [519, 508, 505, 504, 466, 439, 74]
 ```
 
-2026-11-02 512 → 2026-12-05 439（-73）
+2026-11-06 519 → 2026-12-06 74（-445）
 
 
 ---

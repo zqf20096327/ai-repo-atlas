@@ -1,6 +1,6 @@
 # mbeijen/andrej-karpathy-skills-cursor-vscode
 
-⭐ 274 · TypeScript · 推送 2026-02-11 · [GitHub](https://github.com/mbeijen/andrej-karpathy-skills-cursor-vscode) · [官网](https://tildeweb.nl/~michiel/65-lines-of-markdown-a-claude-code-sensation.html) · 个人维护
+⭐ 273 · TypeScript · 推送 2026-02-11 · [GitHub](https://github.com/mbeijen/andrej-karpathy-skills-cursor-vscode) · [官网](https://tildeweb.nl/~michiel/65-lines-of-markdown-a-claude-code-sensation.html) · 个人维护
 
 **将 Karpathy 编码准则转为 Cursor/VS Code 规则文件的扩展**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mbeijen/andrej-karpathy-skills-cursor-vscode 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 273 --> 276
-    line [274, 275, 274, 275, 274, 274]
+    title "mbeijen/andrej-karpathy-skills-cursor-vscode 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 272 --> 276
+    line [275, 274, 275, 274, 273]
 ```
 
-2026-11-02 274 → 2026-12-05 274（+0）
+2026-11-06 275 → 2026-12-06 273（-2）
 
 
 ---

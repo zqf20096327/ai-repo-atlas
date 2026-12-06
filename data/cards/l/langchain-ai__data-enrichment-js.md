@@ -1,6 +1,6 @@
 # langchain-ai/data-enrichment-js
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/langchain-ai/data-enrichment-js) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/langchain-ai/data-enrichment-js) · 组织维护
 
 **LangGraph 数据富集 agent 模板：开放式网络调研生成结构化 JSON**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/data-enrichment-js 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-13", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-02 28 → 2026-12-05 29（+1）
+2026-11-06 28 → 2026-12-06 29（+1）
 
 
 ---

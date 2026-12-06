@@ -1,6 +1,6 @@
 # InftyAI/llmaz
 
-⭐ 313 · Go · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/InftyAI/llmaz) · [官网](https://llmaz.inftyai.com) · 组织维护
+⭐ 312 · Go · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/InftyAI/llmaz) · [官网](https://llmaz.inftyai.com) · 组织维护
 
 **Kubernetes 上的大模型推理平台，简化 LLM 服务部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InftyAI/llmaz 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 312 --> 316
-    line [315, 314, 313, 314, 313, 313]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 311 --> 316
+    line [315, 314, 313, 314, 313, 312]
 ```
 
-2026-11-02 315 → 2026-12-05 313（-2）
+2026-11-06 315 → 2026-12-06 312（-3）
 
 
 ---

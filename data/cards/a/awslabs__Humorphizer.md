@@ -1,6 +1,6 @@
 # awslabs/Humorphizer
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/awslabs/Humorphizer) · 组织维护
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/awslabs/Humorphizer) · 组织维护
 
 **帮设计师把工具型 AI 原型改造成队友型体验的 Kiro/Claude Code/Codex 技能**
 
@@ -40,6 +40,18 @@
 > L3: > A portable Kiro / Claude Code / Codex skill that helps designers turn AI experiences that act like tools into ones
 > L5: Humorphizer captures a walkthrough of a coded AI prototype (browser events, cursor hesitations, voice narration) whi
 > L12: ## Install
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awslabs/Humorphizer 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-05 3 → 2026-12-06 5（+2）
 
 
 ---

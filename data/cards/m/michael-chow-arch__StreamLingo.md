@@ -45,13 +45,13 @@ Chrome 扩展加本地 Python 服务的组合：从浏览器标签页直接采�
 
 ```mermaid
 xychart-beta
-    title "michael-chow-arch/StreamLingo 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "michael-chow-arch/StreamLingo 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 32 --> 36
-    line [34, 33, 35, 35]
+    line [33, 35, 35]
 ```
 
-2026-11-02 34 → 2026-12-05 35（+1）
+2026-11-06 33 → 2026-12-06 35（+2）
 
 
 ---

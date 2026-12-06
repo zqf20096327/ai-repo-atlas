@@ -1,6 +1,6 @@
 # igrbible/Ruach_Studio
 
-⭐ 112 · C++ · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护
+⭐ 122 · C++ · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护
 
 **本地开源 AI 音乐生成工作站：写词作曲演唱一条龙**
 
@@ -41,6 +41,18 @@
 > L3: **Ruach Studio — a free, open-source, local AI music generator (an open alternative to SUNO), powered by YuE2-RS-FTW
 > L17: **Songs from words, on your own machine.** A full studio around **YuE2**, the open song model: write the style and 
 > L22: > - **Eight rooms on one page**: the Musician makes the song, the Writer writes it, the Refiner finishes it, the Ar
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "igrbible/Ruach_Studio 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 111 --> 123
+    line [112, 122]
+```
+
+2026-12-05 112 → 2026-12-06 122（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # applypack/applypack
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/applypack/applypack) · [官网](https://applypack.dev) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/applypack/applypack) · [官网](https://applypack.dev) · 个人维护
 
 **自托管的求职全流程 AI 控制台：找岗位、验真伪、改简历、写信、跟踪**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "applypack/applypack 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-05"]
+    title "applypack/applypack 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-06"]
     y-axis "stars" 28 --> 37
-    line [30, 29, 32, 33, 34, 35, 36, 36]
+    line [29, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-02 30 → 2026-12-05 36（+6）
+2026-11-06 29 → 2026-12-06 36（+7）
 
 
 ---

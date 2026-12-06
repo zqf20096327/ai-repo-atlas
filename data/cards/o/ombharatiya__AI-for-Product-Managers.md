@@ -1,6 +1,6 @@
 # ombharatiya/AI-for-Product-Managers
 
-⭐ 24 · NOASSERTION · 推送 2026-07-17 · [GitHub](https://github.com/ombharatiya/AI-for-Product-Managers) · 个人维护
+⭐ 27 · NOASSERTION · 推送 2026-07-17 · [GitHub](https://github.com/ombharatiya/AI-for-Product-Managers) · 个人维护
 
 **AI 产品经理学习与面试准备知识库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ombharatiya/AI-for-Product-Managers 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 14 --> 25
-    line [19, 15, 20, 21, 22, 24, 24]
+    title "ombharatiya/AI-for-Product-Managers 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-23", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 14 --> 28
+    line [15, 20, 21, 22, 24, 27]
 ```
 
-2026-11-02 19 → 2026-12-05 24（+5）
+2026-11-06 15 → 2026-12-06 27（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kiteretsu77/CodecOPSD
 
-⭐ 55 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
+⭐ 64 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Kiteretsu77/CodecOPSD) · [官网](https://kiteretsu77.github.io/CodecOPSD_website/) · 个人维护
 
 **视频/图像生成的条件 token 剪枝与自蒸馏加速方法及代码**
 
@@ -41,6 +41,18 @@ CodecOPSD 针对 MiniMax-H3 Ref2VA 与 MiniMax-H3-Image 等序列式生成器，
 > L13: We propose **CodecOPSD** to prune the redundant condition tokens with a video codec, and we train a small LoRA on t
 > L118: **Video:** MiniMax-H3 $\color{#4493F8}{\textsf{Ref2VA}}$ (reference-to-video generation) with
 > L171: ## ComfyUI ComfyUI logo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kiteretsu77/CodecOPSD 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 54 --> 65
+    line [55, 64]
+```
+
+2026-12-05 55 → 2026-12-06 64（+9）
 
 
 ---

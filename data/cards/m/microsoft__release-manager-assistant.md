@@ -1,6 +1,6 @@
 # microsoft/release-manager-assistant
 
-⭐ 29 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/release-manager-assistant) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/release-manager-assistant) · 组织维护
 
 **微软出品的 AI 发布管理助手：多智能体协同辅助软件发布决策**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/release-manager-assistant 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-06"]
     y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    line [28, 29, 28]
 ```
 
-2026-11-01 28 → 2026-12-05 29（+1）
+2026-11-02 28 → 2026-12-06 28（+0）
 
 
 ---

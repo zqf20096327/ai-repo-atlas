@@ -1,6 +1,6 @@
 # haithamassoli44/halal-ai-models
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/haithamassoli44/halal-ai-models) · [官网](https://haithamassoli44.github.io/halal-ai-models/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/haithamassoli44/halal-ai-models) · [官网](https://haithamassoli44.github.io/halal-ai-models/) · 个人维护
 
 **面向穆斯林友好媒体需求的开放 AI 模型选型清单（292 个）**
 
@@ -40,6 +40,18 @@
 > L3:  A comparison of open AI models for Muslim-friendly media: removing music , telling women from men ,
 > L44: How many models each category lists, and how many run **well** on each kind of device
 > L88: data/models/  one YAML file per model: the single source of truth for every table
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haithamassoli44/halal-ai-models 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-05 3 → 2026-12-06 4（+1）
 
 
 ---

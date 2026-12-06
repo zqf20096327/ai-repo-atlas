@@ -1,6 +1,6 @@
 # metric-space-ai/greppy
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/metric-space-ai/greppy) · 组织维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/metric-space-ai/greppy) · 组织维护
 
 **给编码 agent 的本地代码导航与编辑工具（含 grep 透传）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metric-space-ai/greppy 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 12（+0）
 
 
 ---

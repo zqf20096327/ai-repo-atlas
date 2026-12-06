@@ -1,6 +1,6 @@
 # ArgusLabs-ai/ARGUS
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ArgusLabs-ai/ARGUS) · [官网](https://www.arguslabs.in/) · 组织维护
 
 **LangGraph 管道静默失败检测工具：定位问题真正发生的节点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArgusLabs-ai/ARGUS 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
+    title "ArgusLabs-ai/ARGUS 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
     y-axis "stars" 34 --> 38
-    line [36, 35, 36, 37, 37]
+    line [35, 36, 37, 37]
 ```
 
-2026-11-02 36 → 2026-12-05 37（+1）
+2026-11-06 35 → 2026-12-06 37（+2）
 
 
 ---

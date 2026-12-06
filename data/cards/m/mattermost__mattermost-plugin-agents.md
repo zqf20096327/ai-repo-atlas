@@ -1,6 +1,6 @@
 # mattermost/mattermost-plugin-agents
 
-⭐ 258 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/mattermost/mattermost-plugin-agents) · [官网](https://mattermost.com/copilot) · 组织维护
+⭐ 257 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/mattermost/mattermost-plugin-agents) · [官网](https://mattermost.com/copilot) · 组织维护
 
 **给 Mattermost 加 AI agents 与 MCP 服务的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mattermost/mattermost-plugin-agents 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-05"]
+    title "mattermost/mattermost-plugin-agents 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-06"]
     y-axis "stars" 254 --> 259
-    line [256, 255, 257, 258, 258]
+    line [255, 257, 258, 257]
 ```
 
-2026-11-02 256 → 2026-12-05 258（+2）
+2026-11-06 255 → 2026-12-06 257（+2）
 
 
 ---

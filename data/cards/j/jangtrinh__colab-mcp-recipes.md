@@ -41,6 +41,18 @@
 > L74: ## 📚 Full Recipe Catalog (106)
 > L76: > Click a category to expand. Each recipe includes a copy-paste prompt template.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jangtrinh/colab-mcp-recipes 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-05 11 → 2026-12-06 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `7da3cd1eceed` · [字段定义](../../DATASET.md)*

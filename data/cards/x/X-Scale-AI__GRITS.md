@@ -1,6 +1,6 @@
 # X-Scale-AI/GRITS
 
-⭐ 14 · NOASSERTION · 推送 2026-03-24 · [GitHub](https://github.com/X-Scale-AI/GRITS) · 组织维护
+⭐ 15 · NOASSERTION · 推送 2026-03-24 · [GitHub](https://github.com/X-Scale-AI/GRITS) · 组织维护
 
 **AI agent 安全治理框架：21 项控制、评分与合规映射**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "X-Scale-AI/GRITS 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-02 13 → 2026-12-05 14（+1）
+2026-11-06 13 → 2026-12-06 15（+2）
 
 
 ---

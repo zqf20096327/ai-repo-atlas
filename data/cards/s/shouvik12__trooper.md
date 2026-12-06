@@ -44,13 +44,13 @@ Go 编写的本地 LLM 网关与工作台：代理请求并在 Claude/Gemini/Ope
 
 ```mermaid
 xychart-beta
-    title "shouvik12/trooper 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    title "shouvik12/trooper 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-02 33 → 2026-12-05 34（+1）
+2026-11-06 34 → 2026-12-06 34（+0）
 
 
 ---

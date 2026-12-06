@@ -1,6 +1,6 @@
 # emil14/llms-for-the-rest-of-us
 
-⭐ 3 · Astro · 推送 2026-12-04 · [GitHub](https://github.com/emil14/llms-for-the-rest-of-us) · [官网](https://emil14.github.io/llms-for-the-rest-of-us/) · 个人维护
+⭐ 5 · Astro · 推送 2026-12-04 · [GitHub](https://github.com/emil14/llms-for-the-rest-of-us) · [官网](https://emil14.github.io/llms-for-the-rest-of-us/) · 个人维护
 
 **面向无 ML 背景开发者的 LLM 原理交互式教程**
 
@@ -38,6 +38,18 @@
 > L3: ## For builders with no ML background
 > L5: Read the interactive lessons
 > L7: I kept asking Claude to explain ML to me until LLMs stopped feeling like magic, then turned it into lessons for peop
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emil14/llms-for-the-rest-of-us 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-05 3 → 2026-12-06 5（+2）
 
 
 ---

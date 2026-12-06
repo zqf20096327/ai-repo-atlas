@@ -41,6 +41,18 @@
 > L68: - Connecting optionally to a local LM Studio OpenAI-compatible endpoint for model-assisted analysis and tool use.
 > L211: LM Studio is optional. Core data ingestion, storage and non-LLM analysis functions are designed to remain availabl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shokribardiya/Oblivions-Orbital-5.3-V3 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a5f16b22d7f4` · [字段定义](../../DATASET.md)*

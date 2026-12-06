@@ -1,6 +1,6 @@
 # clarkhjc/qllama
 
-⭐ 6 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/clarkhjc/qllama) · 个人维护 · 中文 README
+⭐ 7 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/clarkhjc/qllama) · 个人维护 · 中文 README
 
 **macOS 本地 LLM 聊天客户端，离线对话与模型下载**
 
@@ -41,6 +41,18 @@
 > L1: # qllama · Qt + llama.cpp Local LLM Chat Client
 > L3: A local LLM chat client built with **Qt 6 Widgets** (macOS / Apple Silicon) that talks directly
 > L4: to the **llama.cpp 0.9.0** C API. Metal accelerated, streaming and fully offline.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "clarkhjc/qllama 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-05 6 → 2026-12-06 7（+1）
 
 
 ---

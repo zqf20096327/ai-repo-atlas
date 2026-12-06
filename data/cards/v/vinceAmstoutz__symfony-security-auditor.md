@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vinceAmstoutz/symfony-security-auditor 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-05"]
+    title "vinceAmstoutz/symfony-security-auditor 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-06"]
     y-axis "stars" 98 --> 103
-    line [100, 99, 101, 102, 102]
+    line [99, 101, 102, 102]
 ```
 
-2026-11-02 100 → 2026-12-05 102（+2）
+2026-11-06 99 → 2026-12-06 102（+3）
 
 
 ---

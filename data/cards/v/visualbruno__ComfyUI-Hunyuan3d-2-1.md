@@ -1,6 +1,6 @@
 # visualbruno/ComfyUI-Hunyuan3d-2-1
 
-⭐ 404 · Python · NOASSERTION · 推送 2026-09-08 · [GitHub](https://github.com/visualbruno/ComfyUI-Hunyuan3d-2-1) · 个人维护
+⭐ 405 · Python · NOASSERTION · 推送 2026-09-08 · [GitHub](https://github.com/visualbruno/ComfyUI-Hunyuan3d-2-1) · 个人维护
 
 **ComfyUI 中运行腾讯 Hunyuan3D-2.1 的图生 3D 自定义节点封装**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "visualbruno/ComfyUI-Hunyuan3d-2-1 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 388 --> 405
-    line [393, 389, 395, 397, 398, 400, 401, 402, 403, 404, 404]
+    title "visualbruno/ComfyUI-Hunyuan3d-2-1 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 388 --> 406
+    line [389, 395, 397, 398, 400, 401, 402, 403, 404, 405]
 ```
 
-2026-11-02 393 → 2026-12-05 404（+11）
+2026-11-06 389 → 2026-12-06 405（+16）
 
 
 ---

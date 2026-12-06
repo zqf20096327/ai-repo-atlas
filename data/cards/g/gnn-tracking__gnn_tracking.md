@@ -45,12 +45,12 @@ GNN Tracking 项目的主 Python 包：以图神经网络实现带电粒子径�
 ```mermaid
 xychart-beta
     title "gnn-tracking/gnn_tracking 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-02 53 → 2026-12-05 53（+0）
+2026-11-06 53 → 2026-12-06 53（+0）
 
 
 ---

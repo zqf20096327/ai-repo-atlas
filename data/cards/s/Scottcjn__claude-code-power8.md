@@ -1,6 +1,6 @@
 # Scottcjn/claude-code-power8
 
-⭐ 85 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Scottcjn/claude-code-power8) · [官网](https://rustchain.org) · 个人维护
+⭐ 86 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Scottcjn/claude-code-power8) · [官网](https://rustchain.org) · 个人维护
 
 **在 IBM POWER8/ppc64le 上安装运行 Claude Code CLI 的移植与安装指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/claude-code-power8 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-06"]
     y-axis "stars" 84 --> 90
-    line [89, 87, 86, 85, 85]
+    line [89, 87, 86, 85, 86]
 ```
 
-2026-10-31 89 → 2026-12-05 85（-4）
+2026-11-01 89 → 2026-12-06 86（-3）
 
 
 ---

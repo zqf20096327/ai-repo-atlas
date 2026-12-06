@@ -1,6 +1,6 @@
 # aspectrr/deer
 
-⭐ 405 · Go · MIT · 推送 2026-04-21 · [GitHub](https://github.com/aspectrr/deer) · [官网](https://trydeer.sh/product) · 个人维护
+⭐ 404 · Go · MIT · 推送 2026-04-21 · [GitHub](https://github.com/aspectrr/deer) · [官网](https://trydeer.sh/product) · 个人维护
 
 **调试与运维 Elasticsearch 的 AI agent，沙箱验证后生成 Ansible 变更**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aspectrr/deer 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-05"]
-    y-axis "stars" 404 --> 407
-    line [405, 406, 405, 405]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-12-06"]
+    y-axis "stars" 403 --> 407
+    line [405, 406, 405, 404]
 ```
 
-2026-11-02 405 → 2026-12-05 405（+0）
+2026-11-06 405 → 2026-12-06 404（-1）
 
 
 ---

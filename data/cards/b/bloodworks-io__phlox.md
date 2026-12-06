@@ -1,6 +1,6 @@
 # bloodworks-io/phlox
 
-⭐ 115 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bloodworks-io/phlox) · [官网](https://phlox.bloodworks.io) · 组织维护
+⭐ 116 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bloodworks-io/phlox) · [官网](https://phlox.bloodworks.io) · 组织维护
 
 **本地优先的 AI 医疗记录工具：为临床医生自动生成与核验诊疗笔记**
 
@@ -46,13 +46,13 @@ Phlox 是开源的 AI 医疗记录（scribe）软件，内置患者管理系统�
 
 ```mermaid
 xychart-beta
-    title "bloodworks-io/phlox 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-19", "2026-11-20", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 108 --> 116
-    line [110, 109, 110, 111, 112, 113, 114, 115, 115]
+    title "bloodworks-io/phlox 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-19", "2026-11-20", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 108 --> 117
+    line [109, 110, 111, 112, 113, 114, 115, 116]
 ```
 
-2026-11-02 110 → 2026-12-05 115（+5）
+2026-11-06 109 → 2026-12-06 116（+7）
 
 
 ---

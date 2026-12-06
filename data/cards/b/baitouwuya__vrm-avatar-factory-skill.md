@@ -40,6 +40,18 @@
 > L44: `vrm-avatar-factory` 是一套专为 AI 编程助手（Antigravity、Claude Code、Codex、Cursor 等）设计的**渐进式披露（Progressive-Disclosure）生产技能**：
 > L46: 整条流水线打通了 **VRoid 素体塑形 → Tripo 模块化生成 → Blender 精准贴合与权重蒙皮 → V5 SpringBone 物理 → MToon 1.0 三渲二与裙底贴图清洗 → 独立重导入硬门禁 QA → W
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baitouwuya/vrm-avatar-factory-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7e3213bced95` · [字段定义](../../DATASET.md)*

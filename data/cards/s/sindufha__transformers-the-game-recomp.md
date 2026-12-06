@@ -1,6 +1,6 @@
 # sindufha/transformers-the-game-recomp
 
-⭐ 4 · C · 推送 2026-11-04 · [GitHub](https://github.com/sindufha/transformers-the-game-recomp) · [官网](https://github.com/sindufha/transformers-the-game-recomp/releases) · 个人维护
+⭐ 5 · C · 推送 2026-11-04 · [GitHub](https://github.com/sindufha/transformers-the-game-recomp) · [官网](https://github.com/sindufha/transformers-the-game-recomp/releases) · 个人维护
 
 **《变形金刚》PC 版静态重编译移植到 Android 的实验性 APK**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sindufha/transformers-the-game-recomp 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-12", "2026-11-29", "2026-12-05"]
+    title "sindufha/transformers-the-game-recomp 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-12", "2026-11-29", "2026-12-06"]
     y-axis "stars" 2 --> 12
-    line [6, 8, 10, 11, 3, 4, 4]
+    line [8, 10, 11, 3, 4, 5]
 ```
 
-2026-10-28 6 → 2026-12-05 4（-2）
+2026-10-29 8 → 2026-12-06 5（-3）
 
 
 ---

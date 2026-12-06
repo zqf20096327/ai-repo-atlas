@@ -41,6 +41,18 @@
 > L13: 很多人搭完 Obsidian 知识库两周就吃灰，同时每天和 Claude Code / Codex / Cursor 聊出大量有价值的架构决策和踩坑经验，却全沉在了终端历史里。`Obsidian Base Builder v2.0
 > L53: `obb` 把「原始对话」和「正式知识」严格解耦，通过 **捕获 → 蒸馏 → 复核晋升 → 召回** 让 AI 真正记住你的经验，而不是把 Vault 变成聊天垃圾场：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LameGz/Obsidian-Base-Builder 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-05 13 → 2026-12-06 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a92beaff09f5` · [字段定义](../../DATASET.md)*

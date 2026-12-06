@@ -1,10 +1,10 @@
 # citizenhicks/mobius
 
-⭐ 620 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/citizenhicks/mobius) · [官网](https://mobius.thinkingsand.dev) · 个人维护
+⭐ 619 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/citizenhicks/mobius) · [官网](https://mobius.thinkingsand.dev) · 个人维护
 
-**Rust 编写的编码 agent 运行时：框架+网关+终端/桌面客户端**
+**给 coding agent 开发者的前端中立 Rust 运行时框架**
 
-面向编码 agent 的开源运行时，包含四部分：Rust agent 框架（session 与模型/工具循环，可插拔模型、沙箱、存储、能力）、自托管 gateway（托管 Bot、聊天、定时任务）、终端客户端与原生 macOS 应用。多设备通过配对码连接同一 gateway，会话在客户端关闭后仍持续。命令在 Seatbelt/Bubblewrap 沙箱中执行，由 Bot 审批策略控制确认；MCP 与 app connector 尚不支持。Apache-2.0 许可。
+由四个包组成：Rust agent 框架 crate（session 与模型/工具循环，可插拔模型、沙箱、存储与能力）、自托管 gateway 服务、终端客户端与原生 macOS 应用。gateway 承载文件、命令、凭据与会话，客户端渲染同一事件流，可多设备配对续聊。Bot 定义可复用 agent 配置，命令在 Seatbelt/Bubblewrap 沙箱执行并有审批策略；MCP 与 app connector 尚未支持。Apache-2.0 许可，标注为 Prod preview。
 
 ## 筛选速览
 
@@ -13,46 +13,45 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Rust 框架支持通过 ModelRouter/Middleware/SandboxBackend 组合自定义 agent
-- 自托管 gateway 支持多客户端配对、Bot 配置与定时 Routine
-- 命令在 macOS Seatbelt / Linux Bubblewrap 沙箱中执行并 fail closed
-- 内置多家 provider 并兼容 OpenAI Responses API 端点
+- 前端中立的 Rust 框架：实现 Model/Middleware/CheckpointStore/SandboxBackend 接口组合 agent
+- 自托管 gateway 支持多设备配对、Bot、定时 Routine 与子代理
+- 沙箱执行（macOS Seatbelt / Linux Bubblewrap）加 Bot 审批策略
+- 内置多 provider 接入及任何 OpenAI Responses API 端点
 
 ## 适用场景
 
-- 在终端或 macOS 上运行编码 agent 并跨设备续接会话
-- 用 Rust 嵌入 agent 框架构建自己的前端
-- 自托管 gateway 为多个客户端托管 agent 与定时任务
+- 用 Rust 构建自己的 coding agent 或前端
+- 在终端与 Mac 间同机或远程续接同一 agent 会话
+- 为多个客户端托管 agent 并安排定时任务
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `模型网关` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  An open-source runtime for coding agents.
-> L23: |`mobius`|`crates/mobius/`|The agent framework: one session and its model and tool loop, with pluggable models, san
-> L24: |`mobius-gateway`|`crates/mobius-gateway/`|The headless server that runs the agents: pairing, Bots, chats, and sche
+> L5:  An open-source runtime for coding agents.
+> L22: |`mobius`|`crates/mobius/`|The agent framework: one session and its model and tool loop, with pluggable models, san
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "citizenhicks/mobius 星数(近 22 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "citizenhicks/mobius 星数(近 23 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 458 --> 657
-    line [474, 508, 523, 534, 546, 563, 594, 614, 624, 580, 607, 641, 640, 638, 632, 631, 629, 628, 626, 624, 622, 620]
+    line [474, 508, 523, 534, 546, 563, 594, 614, 624, 580, 607, 641, 640, 638, 632, 631, 629, 628, 626, 624, 622, 620, 619]
 ```
 
-2026-11-10 474 → 2026-12-05 620（+146）
+2026-11-10 474 → 2026-12-06 619（+145）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3a5e0f920509` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5ebd8603e0dd` · [字段定义](../../DATASET.md)*

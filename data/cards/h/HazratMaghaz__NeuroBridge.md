@@ -1,6 +1,6 @@
 # HazratMaghaz/NeuroBridge
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/HazratMaghaz/NeuroBridge) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/HazratMaghaz/NeuroBridge) · 个人维护
 
 **面向科研者的胶质瘤组织病理×基因表达多模态复现 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HazratMaghaz/NeuroBridge 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-05"]
+    x-axis ["2026-11-22", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-22 3 → 2026-12-05 3（+0）
+2026-11-22 3 → 2026-12-06 3（+0）
 
 
 ---

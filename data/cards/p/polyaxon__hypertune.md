@@ -1,6 +1,6 @@
 # polyaxon/hypertune
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/polyaxon/hypertune) · [官网](https://docs.polyaxon.com/) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/polyaxon/hypertune) · [官网](https://docs.polyaxon.com/) · 组织维护
 
 **面向机器学习工作流的超参数优化库**
 
@@ -43,12 +43,12 @@ Polyaxon 旗下的 hypertune 是一个执行超参数优化的 Python 库，服�
 ```mermaid
 xychart-beta
     title "polyaxon/hypertune 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-02 63 → 2026-12-05 63（+0）
+2026-11-06 63 → 2026-12-06 63（+0）
 
 
 ---

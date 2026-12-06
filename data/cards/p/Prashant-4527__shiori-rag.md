@@ -1,6 +1,6 @@
 # Prashant-4527/shiori-rag
 
-⭐ 3 · Python · 推送 2026-11-22 · [GitHub](https://github.com/Prashant-4527/shiori-rag) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **针对 METI 贸易白皮书的日英双语 RAG 问答原型，带页级引用**
 

@@ -1,6 +1,6 @@
 # margrop/wrong-notebook
 
-⭐ 728 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/margrop/wrong-notebook) · [官网](https://wrong-notebook.margrop.net) · 个人维护 · 中文 README
+⭐ 731 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/margrop/wrong-notebook) · [官网](https://www.ponynote.com) · 个人维护 · 中文 README
 
 **面向家长与学生的 AI 错题本：拍照识题、讲解、复习与组卷**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "margrop/wrong-notebook 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 713 --> 729
-    line [714, 721, 728]
+    title "margrop/wrong-notebook 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 713 --> 732
+    line [714, 721, 728, 731]
 ```
 
-2026-12-03 714 → 2026-12-05 728（+14）
+2026-12-03 714 → 2026-12-06 731（+17）
 
 
 ---

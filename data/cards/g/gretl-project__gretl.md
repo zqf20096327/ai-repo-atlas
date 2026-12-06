@@ -1,6 +1,6 @@
 # gretl-project/gretl
 
-⭐ 22 · C · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/gretl-project/gretl) · [官网](https://gretl.sourceforge.net/) · 组织维护
+⭐ 22 · C · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/gretl-project/gretl) · [官网](https://gretl.sourceforge.net/) · 组织维护
 
 **计量经济学统计软件包：回归、时间序列与面板数据分析**
 
@@ -43,13 +43,13 @@ Gretl（GNU regression, econometrics and time-series library）包含三部分�
 
 ```mermaid
 xychart-beta
-    title "gretl-project/gretl 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-05"]
+    title "gretl-project/gretl 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-06"]
     y-axis "stars" 19 --> 23
-    line [21, 20, 21, 22, 22]
+    line [20, 21, 22, 22]
 ```
 
-2026-11-02 21 → 2026-12-05 22（+1）
+2026-11-06 20 → 2026-12-06 22（+2）
 
 
 ---

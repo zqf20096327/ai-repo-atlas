@@ -43,12 +43,12 @@ Alex Rogozhnikov 的个人博客（'Brilliantly Wrong'），主题覆盖科学�
 ```mermaid
 xychart-beta
     title "arogozhnikov/arogozhnikov.github.io 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 132 --> 134
     line [133, 133]
 ```
 
-2026-11-02 133 → 2026-12-05 133（+0）
+2026-11-06 133 → 2026-12-06 133（+0）
 
 
 ---

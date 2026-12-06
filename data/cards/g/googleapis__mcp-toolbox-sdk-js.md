@@ -42,13 +42,13 @@ Google 维护的 JavaScript/TypeScript SDK 集合，用于连接运行中的 MCP
 
 ```mermaid
 xychart-beta
-    title "googleapis/mcp-toolbox-sdk-js 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
+    title "googleapis/mcp-toolbox-sdk-js 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
     y-axis "stars" 76 --> 80
-    line [78, 77, 79, 78, 78]
+    line [77, 79, 78, 78]
 ```
 
-2026-11-02 78 → 2026-12-05 78（+0）
+2026-11-06 77 → 2026-12-06 78（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder) · 个人维护
 
 **给 ComfyUI 用户的 MiniMax H3 角色设定图生成节点包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 6 --> 13
-    line [9, 7, 10, 11, 12, 12]
+    title "The5toryofthe5ecret5tar5ystem/5tar5ystem-MMH3-Character-Sheet-Builder 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 6 --> 14
+    line [7, 10, 11, 12, 13]
 ```
 
-2026-11-02 9 → 2026-12-05 12（+3）
+2026-11-06 7 → 2026-12-06 13（+6）
 
 
 ---

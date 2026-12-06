@@ -1,10 +1,10 @@
 # shuxiachai/academic-commercialization-agent
 
-⭐ 811 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shuxiachai/academic-commercialization-agent) · [官网](https://academic-agent.cc) · 个人维护 · 中文 README
+⭐ 785 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shuxiachai/academic-commercialization-agent) · [官网](https://academic-agent.cc) · 个人维护 · 中文 README
 
-**把研究论文转成带引用的商业化/技术转移评估报告**
+**面向技术转移决策者的论文商业化评估多智能体工具**
 
-基于 CrewAI 与 FastAPI 的多智能体流水线：提交研究主题或论文 PDF 后，先由确定性代码检索、验证并冻结来源，再由六个 LLM 阶段基于该证据登记表推理，输出 TRL、MRL、专利、市场与证据信心的评分卡，加权总分由代码而非模型计算，报告附引用。支持断点续跑、付费请求回执（24 小时内恢复）、Markdown/PDF 导出与双运行对比。作者声明其结果仅用于研究筛选，不构成尽调。
+多智能体 LLM 流水线：输入研究主题或论文 PDF，先由确定性代码检索、校验并冻结来源注册表，再由六个 LLM 阶段在该证据上推理，加权总分由代码计算。评分卡覆盖 TRL、MRL、专利强度、市场可及性与证据置信度，输出带引用的风险与结论段落。支持检查点恢复中断运行、付费请求收据（24 小时内可恢复）、Markdown/PDF 导出与运行对比。基于 Python、CrewAI、FastAPI 与免构建前端，需自备 LLM 与搜索 API key；README 明确声明报告仅支持研究分诊，不构成法律或投资尽职调查。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 确定性检索与来源冻结在前，六阶段 LLM 推理在后，加权评分由代码计算
-- 中断运行可从校验点恢复为新关联运行，付费请求带持久回执
-- 仓库内公开基准协议与实测结果（10 主题 × 3 次重复及留出集检验）
-- 评分卡覆盖 TRL、MRL、专利强度、市场可及性与证据信心
+- 确定性检索→冻结证据→六阶段 LLM 推理的流水线，加权评分由代码计算
+- 中断运行从已校验检查点恢复为关联新运行，付费请求带 24 小时可恢复收据
+- 公开基准与留出集测试：10 主题×3 次重复、多模型抽检与拓扑消融实验
+- 支持 OpenTelemetry/OpenInference 追踪导出到 Phoenix
 
 ## 适用场景
 
-- 技术转移办公室决定是否许可某项研究成果
-- 对研究主题做带引用的初步商业化筛选
-- 对比不同运行/模型的评估结果差异
+- 技术转移办公室评估某项研究是否值得许可转化
+- 对研究主题生成带引用的 TRL/专利/市场评分卡
+- 对比两次运行结果辅助分诊决策
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: **Paper in, cited commercialization triage out.** A multi-agent LLM pipeline
-> L67: - Deterministic code retrieves and validates sources first; six LLM stages
-> L119: |Delivery|FastAPI, vanilla HTML/CSS/ES modules, Docker and Railway; one application replica|
+> L70: - Deterministic code retrieves and validates sources first; six LLM stages
+> L49: Built with Python, CrewAI, FastAPI and a build-free JavaScript client.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "shuxiachai/academic-commercialization-agent 星数(近 17 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 769 --> 823
-    line [805, 773, 809, 811, 812, 811, 813, 814, 817, 819, 810, 811, 812, 813, 815, 810, 811]
+    line [773, 809, 811, 812, 811, 813, 814, 817, 819, 810, 811, 812, 813, 815, 810, 811, 785]
 ```
 
-2026-11-02 805 → 2026-12-05 811（+6）
+2026-11-06 773 → 2026-12-06 785（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c338f1b9e330` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0b8b73e18062` · [字段定义](../../DATASET.md)*

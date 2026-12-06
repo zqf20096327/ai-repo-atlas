@@ -45,13 +45,13 @@ ICLR 2026 论文官方实现。提出 Patch-as-Decodable-Token（PaDT）范式�
 
 ```mermaid
 xychart-beta
-    title "Gorilla-Lab-SCUT/PaDT 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Gorilla-Lab-SCUT/PaDT 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 165 --> 168
-    line [167, 166, 167, 167]
+    line [166, 167, 167]
 ```
 
-2026-11-02 167 → 2026-12-05 167（+0）
+2026-11-06 166 → 2026-12-06 167（+1）
 
 
 ---

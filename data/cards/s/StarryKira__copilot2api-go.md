@@ -1,6 +1,6 @@
 # StarryKira/copilot2api-go
 
-⭐ 142 · Go · 推送 2026-07-05 · [GitHub](https://github.com/StarryKira/copilot2api-go) · 个人维护 · 中文 README
+⭐ 143 · Go · 推送 2026-07-05 · [GitHub](https://github.com/StarryKira/copilot2api-go) · 个人维护 · 中文 README
 
 **将 GitHub Copilot 转为 OpenAI/Anthropic 兼容 API 的 Go 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StarryKira/copilot2api-go 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 141 --> 143
-    line [142, 142]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 141 --> 144
+    line [142, 143]
 ```
 
-2026-11-02 142 → 2026-12-05 142（+0）
+2026-11-06 142 → 2026-12-06 143（+1）
 
 
 ---

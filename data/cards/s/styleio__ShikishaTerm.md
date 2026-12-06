@@ -1,6 +1,6 @@
 # styleio/ShikishaTerm
 
-⭐ 16 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/styleio/ShikishaTerm) · [官网](https://shikisha-term.com) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/styleio/ShikishaTerm) · [官网](https://shikisha-term.com) · 个人维护
 
 **Windows 便携终端：多 AI CLI 并排运行并互相转交任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "styleio/ShikishaTerm 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    title "styleio/ShikishaTerm 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 13 --> 17
-    line [15, 14, 15, 16, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-11-02 15 → 2026-12-05 16（+1）
+2026-11-06 14 → 2026-12-06 16（+2）
 
 
 ---

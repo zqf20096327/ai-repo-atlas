@@ -1,6 +1,6 @@
 # KwanWaiPang/Awesome-Learning-based-VO-VIO
 
-⭐ 222 · 推送 2026-11-01 · [GitHub](https://github.com/KwanWaiPang/Awesome-Learning-based-VO-VIO) · [官网](https://kwanwaipang.github.io/Learning-based-VO-VIO/) · 个人维护 · 中文 README
+⭐ 223 · 推送 2026-11-01 · [GitHub](https://github.com/KwanWaiPang/Awesome-Learning-based-VO-VIO) · [官网](https://kwanwaipang.github.io/Learning-based-VO-VIO/) · 个人维护 · 中文 README
 
 **面向 SLAM 研究者的学习型里程计论文清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KwanWaiPang/Awesome-Learning-based-VO-VIO 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 217 --> 223
-    line [219, 218, 219, 221, 222, 222]
+    title "KwanWaiPang/Awesome-Learning-based-VO-VIO 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 217 --> 224
+    line [218, 219, 221, 222, 223]
 ```
 
-2026-11-02 219 → 2026-12-05 222（+3）
+2026-11-06 218 → 2026-12-06 223（+5）
 
 
 ---

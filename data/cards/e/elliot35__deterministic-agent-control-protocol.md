@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elliot35/deterministic-agent-control-protocol 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    title "elliot35/deterministic-agent-control-protocol 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 81 --> 84
-    line [83, 82, 83, 82, 82]
+    line [82, 83, 82, 82]
 ```
 
-2026-11-02 83 → 2026-12-05 82（-1）
+2026-11-06 82 → 2026-12-06 82（+0）
 
 
 ---

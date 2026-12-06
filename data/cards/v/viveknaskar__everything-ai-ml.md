@@ -1,10 +1,10 @@
 # viveknaskar/everything-ai-ml
 
-⭐ 521 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](https://viveknaskar.github.io/everything-ai-ml/) · 个人维护
+⭐ 521 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
-**AI/ML 学习资源策展清单：课程、教程、论文与工具导航**
+**为 AI/ML 学习者整理的 GenAI、LLM、Agent 等学习资源清单**
 
-面向 AI/ML 学习者的资源聚合仓库，按核心概念、数学基础、路线图、生成式 AI、提示工程、RAG、微调、框架（LangChain/LangGraph/CrewAI）等章节组织外部链接，覆盖入门 Python 到 MLOps 与论文阅读的分阶段学习路径。README 本身不含代码与安装步骤，另提供 GitHub Pages 交互式 cheatsheet 站点。内容以英文课程、官方文档与视频讲解为主。
+一份按主题组织的 AI/ML 学习资源汇总，覆盖基础概念（监督/强化学习、深度学习）、数学基础、学习路线图（Python→数学→ML→实战→MLOps→论文）、生成式 AI、提示工程、RAG、微调与框架（LangChain/LangGraph/CrewAI）。条目为外部课程、文档、视频与可视化工具的链接集合，附 GitHub Pages 交互式 cheatsheet 站点，本身不含可运行代码或安装步骤。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 七步学习路线图：Python→数学→ML 基础→实战→专精→MLOps→论文
-- 含交互式可视化资源（CNN Explainer、Transformer Explainer、MLU-Explain）
-- 按 RAG、微调、提示工程、Agent 框架等主题分类收录课程与指南
+- 七步学习路线图：从 Python 基础到论文阅读
+- 覆盖提示工程、RAG、微调、MLOps 等专题资源
+- 收录交互式可视化工具（CNN/Transformer Explainer、MLU-Explain）
+- 提供 GitHub Pages 交互式 cheatsheet 浏览站点
 
 ## 适用场景
 
-- 查找某个 AI/ML 主题的入门课程或官方教程
-- 按路线图系统规划从零基础到 MLOps 的学习路径
-- 收集提示工程、RAG、微调方向的学习材料
+- 按路线图系统入门机器学习与深度学习
+- 查找提示工程、RAG、微调方向的学习资料
+- 作为教学或自学的资源索引使用
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -43,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "viveknaskar/everything-ai-ml 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-05"]
+    title "viveknaskar/everything-ai-ml 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-06"]
     y-axis "stars" 485 --> 524
-    line [492, 488, 497, 498, 499, 500, 501, 500, 510, 521, 521]
+    line [488, 497, 498, 499, 500, 501, 500, 510, 521, 521]
 ```
 
-2026-11-02 492 → 2026-12-05 521（+29）
+2026-11-06 488 → 2026-12-06 521（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4b76344ae32f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6c206fd6d1f5` · [字段定义](../../DATASET.md)*

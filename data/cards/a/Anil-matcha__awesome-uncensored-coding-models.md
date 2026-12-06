@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-uncensored-coding-models
 
-⭐ 14 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-coding-models) · [官网](https://muapi.ai/abliterated-llm-api) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/awesome-uncensored-coding-models) · [官网](https://muapi.ai/abliterated-llm-api) · 个人维护
 
 **给开发者的低拒答编码模型目录与评测脚手架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/awesome-uncensored-coding-models 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 5 --> 15
-    line [7, 6, 11, 12, 13, 14, 14]
+    title "Anil-matcha/awesome-uncensored-coding-models 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 5 --> 16
+    line [6, 11, 12, 13, 14, 15]
 ```
 
-2026-11-02 7 → 2026-12-05 14（+7）
+2026-11-06 6 → 2026-12-06 15（+9）
 
 
 ---

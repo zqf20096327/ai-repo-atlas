@@ -1,6 +1,6 @@
 # pantafive/stenografista
 
-⭐ 10 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pantafive/stenografista) · [官网](https://stenografista.com) · 个人维护
+⭐ 12 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pantafive/stenografista) · [官网](https://stenografista.com) · 个人维护
 
 **macOS 通话录制应用：本地转录、说话人分离与摘要**
 
@@ -40,6 +40,18 @@
 > L3: A macOS app that records your calls and turns them into searchable transcripts and summaries on your Mac. It notices
 > L27: - Several local speech engines: Whisper (small, large-v3-turbo, large-v3), Parakeet for 25 European languages and G
 > L66: - A local MCP server lets Claude Code, Codex, Cursor and other agents list, search and read recordings, re-transcri
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pantafive/stenografista 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-05 10 → 2026-12-06 12（+2）
 
 
 ---

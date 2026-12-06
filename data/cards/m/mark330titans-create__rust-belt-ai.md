@@ -1,6 +1,6 @@
 # mark330titans-create/rust-belt-ai
 
-⭐ 4 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mark330titans-create/rust-belt-ai) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mark330titans-create/rust-belt-ai) · 个人维护
 
 **教你在 DDR3 老工作站+二手数据中心卡上搭建本地推理机的 field guide**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mark330titans-create/rust-belt-ai 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-05 4（+1）
+2026-12-03 3 → 2026-12-06 4（+1）
 
 
 ---

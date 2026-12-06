@@ -44,13 +44,13 @@ Requesty 官方为 Vercel AI SDK v5 提供的 provider 集成包，通过 Reques
 
 ```mermaid
 xychart-beta
-    title "requestyai/ai-sdk-requesty 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    title "requestyai/ai-sdk-requesty 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-02 12 → 2026-12-05 11（-1）
+2026-11-06 11 → 2026-12-06 11（+0）
 
 
 ---

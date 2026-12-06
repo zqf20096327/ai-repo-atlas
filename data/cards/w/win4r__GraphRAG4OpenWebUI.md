@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "win4r/GraphRAG4OpenWebUI 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-05"]
+    title "win4r/GraphRAG4OpenWebUI 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-06"]
     y-axis "stars" 603 --> 606
-    line [604, 605]
+    line [604, 605, 605]
 ```
 
-2026-11-08 604 → 2026-12-05 605（+1）
+2026-11-08 604 → 2026-12-06 605（+1）
 
 
 ---

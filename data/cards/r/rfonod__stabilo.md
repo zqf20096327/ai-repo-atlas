@@ -1,6 +1,6 @@
 # rfonod/stabilo
 
-⭐ 43 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/rfonod/stabilo) · [官网](https://rfonod.github.io/stabilo/) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rfonod/stabilo) · [官网](https://rfonod.github.io/stabilo/) · 个人维护
 
 **视频帧与目标轨迹对齐到参考帧的稳定化 Python 库与 CLI**
 
@@ -45,13 +45,13 @@ stabilo 提供两种核心管线：将视频帧对齐到选定参考帧，以及
 
 ```mermaid
 xychart-beta
-    title "rfonod/stabilo 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-05"]
+    title "rfonod/stabilo 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-06"]
     y-axis "stars" 37 --> 44
-    line [39, 38, 41, 42, 43, 43]
+    line [38, 41, 42, 43, 43]
 ```
 
-2026-11-02 39 → 2026-12-05 43（+4）
+2026-11-06 38 → 2026-12-06 43（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # MushroomFleet/UNO-MCP
 
-⭐ 14 · TypeScript · ISC · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/UNO-MCP) · 个人维护
+⭐ 15 · TypeScript · ISC · 推送 2026-04-07 · [GitHub](https://github.com/MushroomFleet/UNO-MCP) · 个人维护
 
 **面向写作者的 MCP 服务器：叙事分析与散文扩写增强**
 
@@ -46,12 +46,12 @@ UNO 是一个 Model Context Protocol 服务器，以三个 MCP 工具提供服�
 ```mermaid
 xychart-beta
     title "MushroomFleet/UNO-MCP 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 15（+1）
 
 
 ---

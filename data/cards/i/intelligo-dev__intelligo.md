@@ -1,10 +1,10 @@
 # intelligo-dev/intelligo
 
-⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/intelligo-dev/intelligo) · [官网](https://intelligo.dev) · 组织维护
+⭐ 433 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/intelligo-dev/intelligo) · [官网](https://intelligo.dev) · 组织维护
 
-**为垂直 AI SaaS 提供认证/工作区/计费/额度/审计的应用框架**
+**垂直 AI SaaS 应用框架：提供 auth/租户/计费/积分/执行边界等外围设施**
 
-面向构建垂直 AI SaaS 的应用框架：把模型之外的部分——认证与多租户工作区、计划与功能门控、额度预留与按用量结算、Stripe 计费、审计事件、Postgres 任务队列——做成可升级的 npm 包，以 Next.js 应用形式部署。Agent 部分由开发者自带框架（如 Vercel AI SDK、Mastra），Intelligo 只在执行两侧做准入（额度持有、计划校验）与结算（CAS 防重复计费）。页面以 shadcn registry block 形式安装为源码，变体隔离在配置与多语言消息文件中。
+面向构建垂直领域 AI SaaS 的 TypeScript 应用框架，基于 Next.js 与 PostgreSQL。定位为 Agent 之外的那一半：多租户工作区、认证与 OAuth、计划与功能门控、积分余额与预留、按 token 计价与结算、Stripe 订阅、审计事件、Postgres 任务队列（无 Redis）、管理控制台。不提供 Agent 抽象，模型调用由开发者使用自己的框架完成，框架只在执行边界两侧做准入、结算与记录。页面以 shadcn registry 区块形式安装为源码，npm 包可独立升级，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 执行边界机制：begin→你的框架→complete/settle，最坏成本预持有、CAS 结算防重复计费
-- 模型 id 作为带单价的 registry key，未注册价格在准入时拒绝并触发架构测试
-- 认证、计费、审计、任务队列等 11 个 npm 包，单一 PostgreSQL（pgvector），无 Redis
-- 页面以 shadcn registry block 安装为源码，配置文件保留自定义变体
+- executions 执行边界：准入（成本预留）→ 运行（开发者框架）→ 结算（CAS 防重复计费）
+- 模型 id 作为带单价的 registry key，未注册价格的 id 在准入时被拒绝
+- 页面以 shadcn registry 区块安装为源码，配置与文案隔离以支持再安装
+- 单一 PostgreSQL 含 pgvector，无 Redis、无独立向量库
 
 ## 适用场景
 
-- 从零搭建面向特定行业的 AI SaaS，复用租户与计费层
-- 自带 agent 框架，只需补齐额度控制与按 token 计费
-- 需要审计记录每次 AI 运行的成本与拒绝原因
+- 自建垂直 AI SaaS 时复用租户、计费、积分与审计等公共设施
+- 为自有 Agent 框架的运行接入成本计量、额度控制与按请求记录
+- 搭建需要按计划做功能门控与配额限制的 AI 产品
 
 ## 场景标签
 
- · 领域:AI 应用开发框架/SaaS 基础设施
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "intelligo-dev/intelligo 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-11", "2026-12-05"]
-    y-axis "stars" 430 --> 434
-    line [431, 432, 433, 433]
+    title "intelligo-dev/intelligo 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-11", "2026-12-06"]
+    y-axis "stars" 431 --> 434
+    line [432, 433, 433]
 ```
 
-2026-11-02 431 → 2026-12-05 433（+2）
+2026-11-06 432 → 2026-12-06 433（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `869e06c83b1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `687cc4349ccf` · [字段定义](../../DATASET.md)*

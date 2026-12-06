@@ -1,6 +1,6 @@
 # moveroot7-code/ai-video-editor-api
 
-⭐ 41 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/moveroot7-code/ai-video-editor-api) · 组织维护
+⭐ 120 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/moveroot7-code/ai-video-editor-api) · 组织维护
 
 **面向开发者的云端视频剪辑 API：自动裁剪、字幕生成与批处理**
 
@@ -40,6 +40,18 @@
 > L7: AI Video Editor API exposes a code-first interface for automated video trimming, subtitle generation, and scalable s
 > L20: - **Server-side processing at scale** — jobs are queued, parallelized, and resumable. Each request returns a job ID
 > L30: Initialize the client with your API key and a target region. All requests are authenticated via the `Authorization:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "moveroot7-code/ai-video-editor-api 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 34 --> 127
+    line [41, 120]
+```
+
+2026-12-05 41 → 2026-12-06 120（+79）
 
 
 ---

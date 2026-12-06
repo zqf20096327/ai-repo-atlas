@@ -1,6 +1,6 @@
 # Costasgk/ScoreCast
 
-⭐ 19 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/Costasgk/ScoreCast) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/Costasgk/ScoreCast) · 个人维护
 
 **自托管的足球/篮球赛事比分与结果预测工具，附对庄家盘口的公开评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Costasgk/ScoreCast 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-02 19 → 2026-12-05 19（+0）
+2026-11-06 19 → 2026-12-06 20（+1）
 
 
 ---

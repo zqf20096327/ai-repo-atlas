@@ -1,6 +1,6 @@
 # CGCL-codes/naturalcc
 
-⭐ 320 · C · MIT · 推送 2026-11-24 · [GitHub](https://github.com/CGCL-codes/naturalcc) · [官网](http://xcodemind.github.io) · 组织维护 · 中文 README
+⭐ 319 · C · MIT · 推送 2026-11-24 · [GitHub](https://github.com/CGCL-codes/naturalcc) · [官网](http://xcodemind.github.io) · 组织维护 · 中文 README
 
 **本地运行的上下文感知代码编辑 Agent，含 Web UI/CLI/VS Code 入口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CGCL-codes/naturalcc 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 319 --> 322
-    line [321, 320, 321, 320, 320]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 318 --> 322
+    line [321, 320, 321, 320, 319]
 ```
 
-2026-11-02 321 → 2026-12-05 320（-1）
+2026-11-06 321 → 2026-12-06 319（-2）
 
 
 ---

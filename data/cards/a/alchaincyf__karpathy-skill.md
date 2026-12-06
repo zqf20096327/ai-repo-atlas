@@ -1,10 +1,10 @@
 # alchaincyf/karpathy-skill
 
-⭐ 334 · MIT · 推送 2026-11-15 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · 个人维护 · 中文 README
+⭐ 334 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · [官网](https://www.huasheng.ai/skills/karpathy-skill/) · 个人维护 · 中文 README
 
-**Andrej Karpathy 认知框架的 Agent Skill：让 AI 用其思维模型回答问题**
+**为 AI agent 提供以 Karpathy 认知视角分析问题的技能包**
 
-基于 Agent Skills 协议的 SKILL.md 技能包，由女娲.skill 自动生成：调研 Karpathy 的 20+ 篇博文、16 段访谈、100+ 条 X 帖子等来源，提炼 6 个心智模型、8 条决策启发式与表达风格 DNA。安装到 Claude Code、Codex、Cursor、Gemini CLI 等 50+ 兼容 runtime 后，用户可用其视角提问并获得分析。非官方项目，未获本人授权，示例均为 AI 生成；附 6 个调研来源文件（1457 行）。
+基于 Andrej Karpathy 的 20+ 篇博文、16 段访谈与 100+ 条帖子提炼的 Agent Skills 格式技能包：包含 6 个心智模型、8 条决策启发式与表达风格 DNA，安装后使兼容的 agent runtime 能以该认知框架回答用户提问。README 声明其为非官方项目且示例均为 AI 生成；采用 Agent Skills 协议，支持 50+ runtime（Claude Code、Codex、Cursor 等），可通过 npx 安装器、git clone 或直接粘贴 SKILL.md 三种方式使用。内容资料来自 `references/research/` 下 6 个调研文件。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 提炼 6 个心智模型与 8 条决策启发式，附来源标注
-- 基于开放 Agent Skills 协议，兼容 50+ agent runtime
-- 提供 npx 一行命令安装与手动安装两种方式
-- 附 references/research/ 目录下 6 个调研文件（1457 行）
+- 提炼 6 个心智模型、8 条决策启发式与表达 DNA
+- 兼容 Agent Skills 协议，支持 50+ agent runtime
+- 提供 npx 一行安装、git clone 手动安装、粘贴 SKILL.md 三种使用方式
+- 附带 6 个调研文件（1457 行）与 AI 生成示例对话
 
 ## 适用场景
 
-- 让 coding agent 用 Karpathy 的认知框架评估技术决策
-- 以特定视角讨论 vibe coding、学习方法等话题
-- 作为参考资料粘贴进任意对话使用
+- 在 Claude Code/Cursor 等 agent 中以 Karpathy 视角评估 AI 产品可靠性
+- 讨论 vibe coding、AI Agent 趋势等话题时获得该认知框架的分析
+- 作为参考资料直接粘贴 SKILL.md 内容到对话中使用
 
 ## 场景标签
 
- · 领域:AI agent 技能/知识内容
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L57: 本 skill 基于开放的 Agent Skills 协议，可在任何 skills-compatible 的 AI agent runtime 中运行（Claude Code、Codex、Cursor、OpenClaw、Herme
-> L178: ├── SKILL.md                              # 可直接安装使用
+> L11: **Andrej Karpathy的认知操作系统。不是语录合集，是可运行的思维框架。**
+> L59: 本 skill 基于开放的 Agent Skills 协议，可在任何 skills-compatible 的 AI agent runtime 中运行（Claude Code、Codex、Cursor、OpenClaw、Herme
+> L15: 基于 20+ 篇博文（Software 2.0、Recipe for Training Neural Networks 等）、
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "alchaincyf/karpathy-skill 星数(近 14 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05"]
+    title "alchaincyf/karpathy-skill 星数(近 15 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 323 --> 337
-    line [324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 334]
+    line [324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 334, 334]
 ```
 
-2026-11-08 324 → 2026-12-05 334（+10）
+2026-11-08 324 → 2026-12-06 334（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `dbe2a1dfc509` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bfd608be0bbc` · [字段定义](../../DATASET.md)*

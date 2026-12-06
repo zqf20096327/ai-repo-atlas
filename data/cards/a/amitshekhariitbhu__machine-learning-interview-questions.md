@@ -1,10 +1,10 @@
 # amitshekhariitbhu/machine-learning-interview-questions
 
-⭐ 469 · Markdown · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 470 · Markdown · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**为机器学习面试准备的问答清单，覆盖 ML/DL/LLM 主题**
+**机器学习面试问答速查表，面向求职工程师**
 
-以 Markdown 文档组织的机器学习面试问答集，覆盖 AI 工程（LLM、RAG、MCP、Agent、微调、量化）、机器学习基础、算法、数据预处理与特征工程、优化、深度学习等主题。多数问题附带指向站外文章链接作为答案。由 Outcome School 创始人 Amit Shekhar 维护，声明会持续更新内容。仓库本身不含可运行代码，仅作为面试准备的学习资料与题录索引。
+由 Outcome School 创始人 Amit Shekhar 维护的机器学习面试题集，按 AI 工程（LLM、RAG、MCP、Agent、微调、量化）、机器学习基础、算法、数据预处理与特征工程、优化、深度学习等主题组织问题，并为多数题目链接到外部的文字解答。声明会持续更新新增问答，适用于 AI 工程师、MLOps 工程师、数据科学家等岗位的面试准备。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 AI 工程、ML 基础、算法、特征工程、优化、深度学习等主题的问答列表
-- 多数问题附带站外文章链接作为参考答案
-- 声明持续更新问题与答案
+- 按 AI 工程、机器学习基础、算法、优化、深度学习等主题分类组织面试问题
+- 每题配套外部解答文章链接
+- 覆盖 LLM、RAG、MCP、Agent、微调、量化等 AI 工程主题
+- 声明持续更新问答内容
 
 ## 适用场景
 
-- 准备 AI 工程师或机器学习工程师岗位面试
-- 系统性复习机器学习与深度学习概念
-- 按主题查找相关讲解文章
+- 准备机器学习/AI 工程师岗位的面试
+- 按主题复习机器学习基础概念
+- 查漏补缺深度学习与算法知识点
 
 ## 场景标签
 
@@ -38,19 +39,20 @@
 
 > L3: # Machine Learning Interview Questions and Answers
 > L53: ### Fundamentals of Machine Learning
+> L218: ### Deep Learning
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "amitshekhariitbhu/machine-learning-interview-questions 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 444 --> 471
-    line [452, 446, 454, 455, 456, 458, 459, 460, 462, 464, 466, 467, 468, 469, 469]
+    title "amitshekhariitbhu/machine-learning-interview-questions 星数(近 14 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 444 --> 472
+    line [446, 454, 455, 456, 458, 459, 460, 462, 464, 466, 467, 468, 469, 470]
 ```
 
-2026-11-02 452 → 2026-12-05 469（+17）
+2026-11-06 446 → 2026-12-06 470（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f671b1980612` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `575c4f69ec50` · [字段定义](../../DATASET.md)*

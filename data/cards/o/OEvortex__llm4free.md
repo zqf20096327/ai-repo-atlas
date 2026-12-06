@@ -1,10 +1,10 @@
 # OEvortex/llm4free
 
-⭐ 387 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
+⭐ 387 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
 
-**Python 库：将 40+ 免费第三方 AI 网站后端统一为 OpenAI 兼容接口**
+**将 40+ 逆向第三方 AI 网站后端统一为 OpenAI 兼容接口的 Python 工具包**
 
-LLM4Free 收集经逆向工程得到的第三方 AI 网站后端，统一适配为 OpenAI SDK 形式的接口，覆盖 31 个聊天、13 个文生图、14 个 TTS、2 个 STT 提供商，以及 8 个搜索引擎。统一 Client 提供自动提供商选择、模型解析、实例缓存与故障转移，并内置 FastAPI 服务器暴露 OpenAI/Anthropic 兼容端点，附 CLI 工具。多数免费提供商无需 API key；README 声明第三方端点可能随时变化、限流或封禁，可用性为尽力而为，用户需自行遵守各提供商服务条款。
+Python 包，收集经逆向工程得到的第三方 AI 网站后端，并将其适配到基于 OpenAI SDK 的统一接口：31 个聊天、13 个文生图、14 个 TTS、2 个 STT 提供方及 8 个搜索引擎。统一 Client 提供自动提供方选择、模型解析、实例缓存与故障转移，并附带 FastAPI 服务器（暴露 OpenAI 与 Anthropic 兼容端点）、CLI 和模型注册表。免费提供方无需 API key；README 声明第三方端点可能随时变更或限流，可用性为尽力而为，用户需自行遵守各提供方服务条款。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ LLM4Free 收集经逆向工程得到的第三方 AI 网站后端，统一适配�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 40+ 免费后端统一为 chat.completions/images.generate/audio 接口
-- 自动提供商选择、模型解析、缓存与 failover
+- 统一 OpenAI 兼容接口覆盖聊天、图像、语音与搜索
+- 统一 Client 提供自动提供方选择、模型解析、缓存与 failover
 - FastAPI 服务器暴露 OpenAI /v1 与 Anthropic /v1/messages 端点
-- CLI 提供搜索、天气、翻译、地图等命令
+- 免费提供方默认无需 API key，需鉴权的提供方默认排除
 
 ## 适用场景
 
-- 无需 API key 直接调用多家免费 LLM 聊天后端
-- 将逆向后端作为本地 OpenAI 兼容 API 服务给现有客户端使用
-- 统一入口做多提供商文本生成、生图与语音合成
-- 用 CLI 快速做网页搜索与查询工具
+- 用一个 Python 包调用多家免费 AI 聊天与生图后端
+- 本地起一个 OpenAI 兼容服务器供其他工具接入
+- 通过 CLI 做网页搜索、翻译、天气查询
+- 程序化枚举可用提供方、模型与语音列表
 
 ## 场景标签
 
@@ -40,20 +40,19 @@ LLM4Free 收集经逆向工程得到的第三方 AI 网站后端，统一适配�
 
 > L28: LLM4Free is a Python package that collects **reverse-engineered backends for third-party AI websites** and exposes 
 > L36: - **Serving:** a FastAPI server exposing OpenAI- and Anthropic-compatible endpoints
-> L63: |API server|OpenAI `/v1` routes plus Anthropic `/v1/messages` compatibility|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OEvortex/llm4free 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06"]
     y-axis "stars" 374 --> 388
-    line [377, 375, 380, 381, 382, 383, 382, 383, 384, 385, 386, 387]
+    line [375, 380, 381, 382, 383, 382, 383, 384, 385, 386, 387, 387]
 ```
 
-2026-11-02 377 → 2026-12-05 387（+10）
+2026-11-06 375 → 2026-12-06 387（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5bea7e4febe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dc51158f3400` · [字段定义](../../DATASET.md)*

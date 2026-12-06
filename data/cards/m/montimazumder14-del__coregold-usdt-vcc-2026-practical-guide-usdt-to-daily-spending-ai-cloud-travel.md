@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    title "montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 17 --> 43
-    line [19, 34, 41]
+    line [19, 34, 41, 41]
 ```
 
-2026-12-03 19 → 2026-12-05 41（+22）
+2026-12-03 19 → 2026-12-06 41（+22）
 
 
 ---

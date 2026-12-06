@@ -44,13 +44,13 @@ Model Context Protocol (MCP) 服务器，为 Claude 等 AI 助手提供短期/�
 
 ```mermaid
 xychart-beta
-    title "prefrontal-systems/cortexgraph 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
+    title "prefrontal-systems/cortexgraph 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-06"]
     y-axis "stars" 36 --> 41
-    line [38, 37, 39, 40, 40]
+    line [37, 39, 40, 40]
 ```
 
-2026-11-02 38 → 2026-12-05 40（+2）
+2026-11-06 37 → 2026-12-06 40（+3）
 
 
 ---

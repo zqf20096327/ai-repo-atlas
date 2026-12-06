@@ -1,6 +1,6 @@
 # OrderG-X/dsh-pages
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/OrderG-X/dsh-pages) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OrderG-X/dsh-pages) · 个人维护 · 中文 README
 
 **DSH 插件：让模型把回答生成可交互网页嵌在对话里**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件：模型调用 `show_page` 工具把回答做
 ```mermaid
 xychart-beta
     title "OrderG-X/dsh-pages 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-22", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-08", "2026-11-22", "2026-12-03", "2026-12-06"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-08 4 → 2026-12-05 6（+2）
+2026-11-08 4 → 2026-12-06 6（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # primaprashant/awesome-voice-typing
 
-⭐ 222 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
+⭐ 222 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
 
-**开源语音转文字/语音输入工具的策展清单**
+**开源语音输入/语音转文字工具策展清单**
 
-收录跨 Linux、macOS、Windows、Android、iOS 桌面与移动端的开源语音听写与语音输入工具，按 Local（本地推理）、Hybrid（本地+云）、Cloud 分类组织，含 40 余个工具的目录表（平台、模式、识别引擎、摘要），并附 30 天趋势榜、HN 讨论汇总与相关识别引擎（Whisper、whisper.cpp、Parakeet、Vosk 等）清单。范围限定开源听写类工具，不含闭源产品、会议机器人与独立语音 API。
+按桌面、移动与 CLI 场景收录约 50 个开源语音听写工具，逐条标注支持平台、运行模式（Local/Hybrid/Cloud）与底层 ASR 引擎（Whisper.cpp、Parakeet、SenseVoice 等），另含 30 天增长趋势表、Hacker News 讨论索引与相关语音识别引擎列表。收录范围限定开源听写类应用与键盘，闭源产品、会议机器人与独立语音 API 明确排除在外。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 按 Local/Hybrid/Cloud 模式标注每个工具
-- 目录表含平台、识别引擎与功能摘要
-- 附 30 天 star 增长趋势榜与 Hacker News 讨论汇总
-- 收录 9 个底层语音识别引擎/模型清单
+- 约 50 个工具按平台/模式（Local/Hybrid/Cloud）/引擎结构化编目
+- 30 天星标增长趋势表与 Hacker News 讨论索引
+- 收录中文离线识别工具 CapsWriter-Offline
+- 附 Whisper/Parakeet/Vosk 等相关 ASR 引擎项目列表
 
 ## 适用场景
 
-- 为某平台挑选开源语音输入/听写工具
-- 需要完全离线本地语音识别时查找候选
-- 了解各听写工具支持的 ASR 引擎差异
+- 为自己的操作系统找开源离线语音输入方案
+- 对比各听写工具支持的本地 ASR 引擎与云后端
+- 关注隐私、需要本地转录的用户挑选工具
 
 ## 场景标签
 
-`精选清单` `语音识别` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: A curated list of open-source speech-to-text tools for voice typing and dictation across desktop, mobile, and CLI.
+> L49: `Mode`: `Local` means on-device speech recognition. `Hybrid` means the tool supports both local and cloud or BYO-cl
 > L119: This list focuses on open-source apps, keyboards, and CLI tools for voice typing and dictation across desktop, mob
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "primaprashant/awesome-voice-typing 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05"]
+    title "primaprashant/awesome-voice-typing 星数(近 12 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06"]
     y-axis "stars" 206 --> 223
-    line [210, 207, 214, 215, 216, 217, 218, 219, 218, 220, 221, 222, 222]
+    line [207, 214, 215, 216, 217, 218, 219, 218, 220, 221, 222, 222]
 ```
 
-2026-11-02 210 → 2026-12-05 222（+12）
+2026-11-06 207 → 2026-12-06 222（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5aa71ab6128a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `98546703a0f5` · [字段定义](../../DATASET.md)*

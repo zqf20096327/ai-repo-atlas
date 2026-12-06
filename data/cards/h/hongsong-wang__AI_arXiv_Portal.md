@@ -1,6 +1,6 @@
 # hongsong-wang/AI_arXiv_Portal
 
-⭐ 70 · 推送 2026-07-19 · [GitHub](https://github.com/hongsong-wang/AI_arXiv_Portal) · [官网](https://hongsong-wang.github.io/AI_arXiv_Portal/) · 个人维护 · 中文 README
+⭐ 71 · 推送 2026-07-19 · [GitHub](https://github.com/hongsong-wang/AI_arXiv_Portal) · [官网](https://hongsong-wang.github.io/AI_arXiv_Portal/) · 个人维护 · 中文 README
 
 **面向研究者的 arXiv AI 论文主题门户（网页汇总）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hongsong-wang/AI_arXiv_Portal 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 63 --> 71
-    line [66, 64, 66, 68, 69, 70, 70]
+    title "hongsong-wang/AI_arXiv_Portal 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 63 --> 72
+    line [64, 66, 68, 69, 70, 71]
 ```
 
-2026-11-02 66 → 2026-12-05 70（+4）
+2026-11-06 64 → 2026-12-06 71（+7）
 
 
 ---

@@ -44,13 +44,13 @@ DeepMind 维护的 Python 库，为 Aloha 桌面机器人定义 MuJoCo 仿真环
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/aloha_sim 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-22", "2026-12-05"]
+    title "google-deepmind/aloha_sim 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-10-22", "2026-12-05", "2026-12-06"]
     y-axis "stars" 318 --> 322
-    line [320, 319, 321]
+    line [320, 319, 321, 321]
 ```
 
-2026-10-18 320 → 2026-12-05 321（+1）
+2026-10-18 320 → 2026-12-06 321（+1）
 
 
 ---

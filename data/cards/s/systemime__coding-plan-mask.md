@@ -45,13 +45,13 @@ Go 编写的轻量本地代理，面向已订阅大模型厂商 Coding Plan（�
 
 ```mermaid
 xychart-beta
-    title "systemime/coding-plan-mask 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-13", "2026-12-05"]
-    y-axis "stars" 89 --> 93
-    line [92, 91, 90, 90]
+    title "systemime/coding-plan-mask 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
+    y-axis "stars" 89 --> 92
+    line [91, 90, 90]
 ```
 
-2026-11-02 92 → 2026-12-05 90（-2）
+2026-11-06 91 → 2026-12-06 90（-1）
 
 
 ---

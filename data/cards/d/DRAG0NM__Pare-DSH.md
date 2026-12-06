@@ -1,6 +1,6 @@
 # DRAG0NM/Pare-DSH
 
-⭐ 3 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/DRAG0NM/Pare-DSH) · [官网](https://www.npmjs.com/package/@drag0nm/pare-dsh) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 DSH 用户的 AI 磁盘调查清理插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）插件：将 Pare 磁盘调查核心接入 DSH 会话�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

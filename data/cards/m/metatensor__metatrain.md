@@ -1,6 +1,6 @@
 # metatensor/metatrain
 
-⭐ 85 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/metatensor/metatrain) · [官网](http://docs.metatensor.org/metatrain/) · 组织维护
+⭐ 85 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/metatensor/metatrain) · [官网](http://docs.metatensor.org/metatrain/) · 组织维护
 
 **原子体系机器学习势模型的统一训练与评估 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "metatensor/metatrain 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-05"]
+    title "metatensor/metatrain 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-06"]
     y-axis "stars" 81 --> 86
-    line [84, 82, 84, 85, 85]
+    line [82, 84, 85, 85]
 ```
 
-2026-11-02 84 → 2026-12-05 85（+1）
+2026-11-06 82 → 2026-12-06 85（+3）
 
 
 ---

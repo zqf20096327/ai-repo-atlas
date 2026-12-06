@@ -41,6 +41,18 @@ kaiLLM 是一个面向 NVIDIA GPU 的实验性推理引擎，运行 GGUF 与 kai
 > L8: NVIDIA GPUs. It uses vLLM for batching, parts of llama.cpp and ggml for GGUF
 > L9: inference, and exposes an OpenAI-compatible API.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "the-kaitchup/kaiLLM 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-05 23 → 2026-12-06 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6b554366e02a` · [字段定义](../../DATASET.md)*

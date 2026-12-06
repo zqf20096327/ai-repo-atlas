@@ -1,6 +1,6 @@
 # V-Songbird/hush
 
-⭐ 54 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/V-Songbird/hush) · [官网](https://github.com/V-Songbird/foundry) · 个人维护
+⭐ 54 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/V-Songbird/hush) · [官网](https://github.com/V-Songbird/foundry) · 个人维护
 
 **让 Claude Code 回答更简短、格式一致的插件**
 
@@ -46,12 +46,12 @@ Hush 是 Claude Code 的附加插件，通过 plugin marketplace 安装，控制
 ```mermaid
 xychart-beta
     title "V-Songbird/hush 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-02 54 → 2026-12-05 54（+0）
+2026-11-06 54 → 2026-12-06 54（+0）
 
 
 ---

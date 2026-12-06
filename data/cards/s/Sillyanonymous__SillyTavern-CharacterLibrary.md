@@ -1,6 +1,6 @@
 # Sillyanonymous/SillyTavern-CharacterLibrary
 
-⭐ 180 · JavaScript · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/Sillyanonymous/SillyTavern-CharacterLibrary) · [官网](https://discord.gg/YpWrpqT4DF) · 个人维护
+⭐ 181 · JavaScript · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/Sillyanonymous/SillyTavern-CharacterLibrary) · [官网](https://discord.gg/YpWrpqT4DF) · 个人维护
 
 **SillyTavern 角色卡库管理扩展：发现、整理与批量管理角色卡**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sillyanonymous/SillyTavern-CharacterLibrary 星数(近 16 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 161 --> 181
-    line [162, 163, 164, 166, 167, 168, 169, 168, 169, 171, 172, 174, 175, 176, 179, 180]
+    title "Sillyanonymous/SillyTavern-CharacterLibrary 星数(近 17 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 161 --> 182
+    line [162, 163, 164, 166, 167, 168, 169, 168, 169, 171, 172, 174, 175, 176, 179, 180, 181]
 ```
 
-2026-11-08 162 → 2026-12-05 180（+18）
+2026-11-08 162 → 2026-12-06 181（+19）
 
 
 ---

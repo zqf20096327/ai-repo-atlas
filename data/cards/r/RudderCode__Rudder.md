@@ -1,6 +1,6 @@
 # RudderCode/Rudder
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/RudderCode/Rudder) · [官网](https://www.npmjs.com/package/@ruddercode/rudder-plugin) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/RudderCode/Rudder) · [官网](https://www.npmjs.com/package/@ruddercode/rudder-plugin) · 组织维护
 
 **给 Claude Code/Codex 的规格完备性插件：由历史生成 spec 并用测试验证**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RudderCode/Rudder 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-02 24 → 2026-12-05 24（+0）
+2026-11-06 24 → 2026-12-06 24（+0）
 
 
 ---

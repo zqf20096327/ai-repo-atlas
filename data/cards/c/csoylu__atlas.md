@@ -1,6 +1,6 @@
 # csoylu/atlas
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/csoylu/atlas) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/csoylu/atlas) · 个人维护
 
 **本地运行的 AI agent 团队看板编排引擎**
 
@@ -40,6 +40,18 @@
 > L3: An opinionated AI agent harness. A small team of agents works off a kanban board, on your own subscriptions and
 > L16: - **Agents.** Named agents, each with a role, a model, a tool set, a working directory and its own memory. Chat wit
 > L49: - **Local models.** Atlas starts and supervises Ollama (and offers to install it with Homebrew), and pulls models
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "csoylu/atlas 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
 
 
 ---

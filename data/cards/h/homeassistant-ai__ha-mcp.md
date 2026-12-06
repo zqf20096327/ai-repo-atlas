@@ -1,10 +1,10 @@
 # homeassistant-ai/ha-mcp
 
-⭐ 8,272 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
+⭐ 8,287 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
 
-**让 Claude、ChatGPT 等 AI 助手配置和自动化 Home Assistant 的 MCP 服务器**
+**通过 MCP 让 AI 助手配置和自动化 Home Assistant**
 
-提供 87 个工具的 MCP 服务器，将 Home Assistant 暴露给 AI 客户端，用户通过自然语言创建自动化、修改仪表盘、调试自动化故障等。推荐安装方式为内置 Marketplace 的 HA-MCP 集成（进程内运行，适配 OS/Supervised/Container/Core 全部安装类型），另提供 app(add-on)、Docker、PyPI/uvx 等部署方式；支持 webhook、Nabu Casa、OIDC 等远程接入，并附 Setup Wizard 生成 15+ 客户端的配置。限制：每实例仅支持一台服务器，并发写入不受官方支持，本地 stdio 方式已弃用。
+HA-MCP 是一个 MCP 服务器，提供 87 个工具，使 Claude、ChatGPT 等 AI 客户端能够通过自然语言配置和自动化 Home Assistant（创建自动化、编辑仪表盘、调试执行轨迹、更新脚本等）。推荐安装方式为 Home Assistant 内置 Marketplace 中的 in-process 集成，支持 OS/Supervised/Container/Core 全部安装类型；另提供 app(add-on)、Docker、PyPI/uvx 等独立服务器方式，并配有面向 15+ 客户端的 Setup Wizard、Webhook 远程访问与 OIDC 认证。本地 stdio 方式已标记为弃用。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 87 个 MCP 工具覆盖 Home Assistant 配置与自动化操作
-- 通过 Marketplace 集成进程内运行，适配全部 Home Assistant 安装类型
-- Setup Wizard 为 15+ AI 客户端生成连接配置
-- 提供公开演示服务器，可先试后接
+- 提供 87 个 MCP 工具管理 Home Assistant
+- 通过 Marketplace 集成在 Home Assistant 内以 in-process 方式运行
+- Setup Wizard 支持 15+ AI 客户端的连接配置
+- 支持 Nabu Casa/Webhook Proxy/OpenAI Tunnel 等远程访问方式
 
 ## 适用场景
 
-- 用对话方式创建和管理智能家居自动化
-- 让 AI 帮忙调试失效的传感器自动化
-- 为 Claude Desktop / ChatGPT 等客户端接入 Home Assistant
+- 用自然语言让 AI 创建和修改家庭自动化
+- 让 AI 分析自动化执行轨迹并排查故障
+- 向 ChatGPT 等 client 暴露本地 Home Assistant 的远程访问入口
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:智能家居/AI 工具接入
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "homeassistant-ai/ha-mcp 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 4891 --> 8579
-    line [5392, 5198, 5505, 6551, 7225, 7675, 7749, 7814, 7868, 7907, 7951, 7984, 8000, 8021, 8035, 8070, 8088, 8124, 8136, 8153, 8161, 8185, 8202, 8227, 8253, 8272]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 4890 --> 8595
+    line [5198, 5505, 6551, 7225, 7675, 7749, 7814, 7868, 7907, 7951, 7984, 8000, 8021, 8035, 8070, 8088, 8124, 8136, 8153, 8161, 8185, 8202, 8227, 8253, 8272, 8287]
 ```
 
-2026-11-02 5,392 → 2026-12-05 8,272（+2,880）
+2026-11-06 5,198 → 2026-12-06 8,287（+3,089）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0eccff2f2c7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cc7fee1d37fa` · [字段定义](../../DATASET.md)*

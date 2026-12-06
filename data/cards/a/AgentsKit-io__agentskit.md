@@ -1,6 +1,6 @@
 # AgentsKit-io/agentskit
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AgentsKit-io/agentskit) · [官网](https://www.agentskit.io/) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AgentsKit-io/agentskit) · [官网](https://www.agentskit.io/) · 个人维护
 
 **给 JavaScript 开发者的模块化 AI agent 构建工具包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgentsKit-io/agentskit 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-12-05"]
+    title "AgentsKit-io/agentskit 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-12-06"]
     y-axis "stars" 36 --> 43
-    line [38, 37, 39, 40, 41, 42, 42]
+    line [37, 39, 40, 41, 42, 42]
 ```
 
-2026-11-02 38 → 2026-12-05 42（+4）
+2026-11-06 37 → 2026-12-06 42（+5）
 
 
 ---

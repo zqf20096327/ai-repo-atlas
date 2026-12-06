@@ -1,6 +1,6 @@
 # OthmanAdi/openui-forge
 
-⭐ 28 · PowerShell · MIT · 推送 2026-08-03 · [GitHub](https://github.com/OthmanAdi/openui-forge) · [官网](https://spruce-prism-8yya.here.now/) · 个人维护
+⭐ 29 · PowerShell · MIT · 推送 2026-08-03 · [GitHub](https://github.com/OthmanAdi/openui-forge) · [官网](https://spruce-prism-8yya.here.now/) · 个人维护
 
 **跨 IDE 的 OpenUI 集成技能：向既有项目添加生成式 UI 栈**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OthmanAdi/openui-forge 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 23 --> 29
-    line [24, 25, 26, 27, 28]
+    title "OthmanAdi/openui-forge 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 23 --> 30
+    line [24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-02 24 → 2026-12-05 28（+4）
+2026-11-06 24 → 2026-12-06 29（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # R4255/converse
 
-⭐ 5 · Python · 推送 2026-10-23 · [GitHub](https://github.com/R4255/converse) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 LLM agent 驱动杂货应用 UI 的 AI 命令层**
 

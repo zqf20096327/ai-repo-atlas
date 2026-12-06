@@ -1,6 +1,6 @@
 # 0ldh/claude-code-agents-orchestra
 
-⭐ 86 · MIT · 推送 2026-10-08 · [GitHub](https://github.com/0ldh/claude-code-agents-orchestra) · 个人维护
+⭐ 87 · MIT · 推送 2026-10-08 · [GitHub](https://github.com/0ldh/claude-code-agents-orchestra) · 个人维护
 
 **面向 Claude Code 的 47 个专业化 AI agent 提示词集合与编排示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0ldh/claude-code-agents-orchestra 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-12-05"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    x-axis ["2026-11-06", "2026-11-12", "2026-12-06"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87]
 ```
 
-2026-11-02 85 → 2026-12-05 86（+1）
+2026-11-06 85 → 2026-12-06 87（+2）
 
 
 ---

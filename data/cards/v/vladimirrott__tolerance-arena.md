@@ -40,6 +40,18 @@ ToleranceArena 用于寻找运动机构破坏间隙（clearance）要求的位�
 > L41: ToleranceArena finds the pose where a moving mechanism breaks its clearance. An AI adversary, a language model behi
 > L9:  The model proposes poses. The kernel measures every one of them and alone writes the verdict, so anyone can replay 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vladimirrott/tolerance-arena 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-05 14 → 2026-12-06 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7b2e4011350a` · [字段定义](../../DATASET.md)*

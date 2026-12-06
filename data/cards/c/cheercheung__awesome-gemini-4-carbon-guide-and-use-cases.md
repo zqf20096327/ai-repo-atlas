@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cheercheung/awesome-gemini-4-carbon-guide-and-use-cases 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-22", "2026-12-05"]
+    title "cheercheung/awesome-gemini-4-carbon-guide-and-use-cases 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-22", "2026-12-06"]
     y-axis "stars" 3 --> 11
-    line [6, 4, 7, 8, 9, 10, 10]
+    line [4, 7, 8, 9, 10, 10]
 ```
 
-2026-11-02 6 → 2026-12-05 10（+4）
+2026-11-06 4 → 2026-12-06 10（+6）
 
 
 ---

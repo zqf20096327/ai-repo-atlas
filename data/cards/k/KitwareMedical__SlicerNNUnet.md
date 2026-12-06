@@ -1,6 +1,6 @@
 # KitwareMedical/SlicerNNUnet
 
-⭐ 80 · Python · BSD-3-Clause · 推送 2026-10-25 · [GitHub](https://github.com/KitwareMedical/SlicerNNUnet) · 组织维护
+⭐ 81 · Python · BSD-3-Clause · 推送 2026-10-25 · [GitHub](https://github.com/KitwareMedical/SlicerNNUnet) · 组织维护
 
 **3D Slicer 扩展：仅凭训练文件夹即可运行 nnUNet 模型做医学图像分割**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KitwareMedical/SlicerNNUnet 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 75 --> 81
-    line [77, 76, 78, 79, 80, 80]
+    title "KitwareMedical/SlicerNNUnet 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 75 --> 82
+    line [76, 78, 79, 80, 81]
 ```
 
-2026-11-02 77 → 2026-12-05 80（+3）
+2026-11-06 76 → 2026-12-06 81（+5）
 
 
 ---

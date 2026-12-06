@@ -41,6 +41,18 @@
 > L5: A command deck for your AI agents. Chat with each agent, chain them into flows and run them on a schedule, all from 
 > L23: - **Flows.** Connect agents with arrows so each hands its work to the next: PM drafts the ticket, the developer bui
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "umarinayat/sortie-deck 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a8c992531e43` · [字段定义](../../DATASET.md)*

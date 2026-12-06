@@ -1,6 +1,6 @@
 # mehrad-dm/mastermind
 
-⭐ 23 · Shell · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mehrad-dm/mastermind) · [官网](https://mastermind.mehrad.me) · 个人维护
+⭐ 23 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mehrad-dm/mastermind) · [官网](https://mastermind.mehrad.me) · 个人维护
 
 **给 Claude Code/Cursor/Codex 注入工程判断与自检纪律的 Markdown 规则包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mehrad-dm/mastermind 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-02 23 → 2026-12-05 23（+0）
+2026-11-06 23 → 2026-12-06 23（+0）
 
 
 ---

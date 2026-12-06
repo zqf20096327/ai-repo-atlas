@@ -1,6 +1,6 @@
 # Dosperado74/Ollarc-Intel
 
-⭐ 4 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Dosperado74/Ollarc-Intel) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Dosperado74/Ollarc-Intel) · 个人维护
 
 **在 Intel Arc/Xe iGPU 上经 SYCL 加速运行 Ollama 的 Docker 镜像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dosperado74/Ollarc-Intel 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    x-axis ["2026-12-02", "2026-12-06"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-02 4 → 2026-12-05 4（+0）
+2026-12-02 4 → 2026-12-06 4（+0）
 
 
 ---

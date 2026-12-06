@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 32 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 38 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **让手机与另一台电脑远程使用 DeepSeek Harness 的双角色插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）插件，一个插件两种角色：宿主端将 DSH �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）插件，一个插件两种角色：宿主端将 DSH �
 
 ```mermaid
 xychart-beta
-    title "KyoMio/dsh-zen-remote 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 19 --> 33
-    line [24, 20, 28, 29, 30, 31, 32, 32]
+    title "KyoMio/dsh-zen-remote 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 19 --> 39
+    line [20, 28, 29, 30, 31, 32, 38]
 ```
 
-2026-11-02 24 → 2026-12-05 32（+8）
+2026-11-06 20 → 2026-12-06 38（+18）
 
 
 ---

@@ -41,6 +41,18 @@
 > L29: 仓库包含用户网站、管理后台、Java 后端，以及 Android / Windows 客户端工程。项目原名 **OpenImage / PicPilot**，内部目录、环境变量与部分界面沿用原名称。模型能力通过外部 API 接入，
 > L130: 基础平台启动不需要模型 API Key。真实生图、视频、支付和第三方登录默认关闭；使用前在 `.env` 或对应后台配置中接入自己的服务。模型调用费用由供应商收取。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "suakitsu/suacanvas 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cd70a07e27b7` · [字段定义](../../DATASET.md)*

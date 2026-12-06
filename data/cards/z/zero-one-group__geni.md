@@ -1,6 +1,6 @@
 # zero-one-group/geni
 
-⭐ 298 · Clojure · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/zero-one-group/geni) · 组织维护
+⭐ 299 · Clojure · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/zero-one-group/geni) · 组织维护
 
 **Clojure 数据帧库：在 Apache Spark 上做数据处理与 ML**
 
@@ -45,13 +45,13 @@ Geni 是运行于 Apache Spark 之上的 Clojure 数据帧库，用 Clojure 的 
 
 ```mermaid
 xychart-beta
-    title "zero-one-group/geni 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-18", "2026-11-26", "2026-12-05"]
+    title "zero-one-group/geni 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-06"]
     y-axis "stars" 296 --> 300
-    line [297, 298, 299, 298]
+    line [297, 298, 299, 298, 299]
 ```
 
-2026-11-02 297 → 2026-12-05 298（+1）
+2026-11-06 297 → 2026-12-06 299（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # willmartAQE/SyndicateAI
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/willmartAQE/SyndicateAI) · [官网](https://willmartaqe.github.io/SyndicateAI/) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/willmartAQE/SyndicateAI) · [官网](https://willmartaqe.github.io/SyndicateAI/) · 个人维护
 
 **给开发者的本地优先 AI 编码助手，支持分布式闲置算力交换**
 
@@ -39,6 +39,18 @@
 
 > L7: **Syndicate AI** is a cross-platform desktop application (**macOS**, **Windows**, **Linux**) built with **Tauri v2**
 > L69: 1. **Streaming Vibe Coding Chat + Deep Loop + Distributed Assembly-Line Swarm**: Write coding prompts and stream co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "willmartAQE/SyndicateAI 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

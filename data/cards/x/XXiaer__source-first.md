@@ -1,6 +1,6 @@
 # XXiaer/source-first
 
-⭐ 119 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/XXiaer/source-first) · 个人维护 · 中文 README
+⭐ 123 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/XXiaer/source-first) · 个人维护 · 中文 README
 
 **面向 Agent 的文献检索与选题查重技能：动手前先找依据**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "XXiaer/source-first 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 12 --> 128
-    line [21, 54, 90, 103, 116, 119]
+    title "XXiaer/source-first 星数(近 7 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 11 --> 133
+    line [21, 54, 90, 103, 116, 119, 123]
 ```
 
-2026-11-29 21 → 2026-12-05 119（+98）
+2026-11-29 21 → 2026-12-06 123（+102）
 
 
 ---

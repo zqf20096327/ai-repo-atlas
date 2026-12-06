@@ -45,13 +45,13 @@ Google DeepMind 发布的 ICML 2025 Spotlight 论文 ActionPiece 的官方代码
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/action_piece 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-05"]
+    title "google-deepmind/action_piece 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-06"]
     y-axis "stars" 69 --> 72
-    line [70, 71, 70, 71, 71]
+    line [71, 70, 71, 71]
 ```
 
-2026-11-02 70 → 2026-12-05 71（+1）
+2026-11-06 71 → 2026-12-06 71（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ai-lingnan/econai-agent-platform
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/ai-lingnan/econai-agent-platform) · [官网](https://ai-lingnan.github.io/econai-agent-platform/) · 组织维护 · 中文 README
+⭐ 43 · Python · AGPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/ai-lingnan/econai-agent-platform) · [官网](https://ai-lingnan.github.io/econai-agent-platform/) · 组织维护 · 中文 README
 
 **多租户课程作业平台：AI 双 Agent 并行评审自动批改作业**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-lingnan/econai-agent-platform 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 38 --> 43
-    line [39, 41, 42, 42]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 38 --> 44
+    line [39, 41, 42, 43]
 ```
 
-2026-11-02 39 → 2026-12-05 42（+3）
+2026-11-06 39 → 2026-12-06 43（+4）
 
 
 ---

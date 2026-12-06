@@ -40,6 +40,18 @@
 > L11: `skills` keeps your whole library of agent skills on disk and loads only the ones a task needs, when it needs them.
 > L35: - **A real manager.** `new` scaffolds a valid skill, `install` takes skills from a git repo or a folder, `validate`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CLOUDWERX-DEV/skills-cli 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `eb376831b8f5` · [字段定义](../../DATASET.md)*

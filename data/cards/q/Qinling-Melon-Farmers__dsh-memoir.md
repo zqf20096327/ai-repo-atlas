@@ -1,6 +1,6 @@
 # Qinling-Melon-Farmers/dsh-memoir
 
-⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Qinling-Melon-Farmers/dsh-memoir) · [官网](https://www.npmjs.com/package/dsh-memoir) · 组织维护 · 中文 README
+⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Qinling-Melon-Farmers/dsh-memoir) · [官网](https://www.npmjs.com/package/dsh-memoir) · 组织维护 · 中文 README
 
 **给 DSH Agent 提供跨会话本地项目记忆的插件**
 
@@ -44,13 +44,13 @@ DeepSeek Harness（DSH）的本地优先项目记忆插件：保存已确认的�
 
 ```mermaid
 xychart-beta
-    title "Qinling-Melon-Farmers/dsh-memoir 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-05"]
+    title "Qinling-Melon-Farmers/dsh-memoir 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-06"]
     y-axis "stars" 35 --> 43
-    line [38, 36, 39, 40, 41, 42, 42]
+    line [36, 39, 40, 41, 42, 42]
 ```
 
-2026-11-02 38 → 2026-12-05 42（+4）
+2026-11-06 36 → 2026-12-06 42（+6）
 
 
 ---

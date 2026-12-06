@@ -44,12 +44,12 @@ KGP Talkie 维护的 AI 与机器学习课程推广目录，列出 MCP 服务器
 ```mermaid
 xychart-beta
     title "laxmimerit/MCP-Mastery-with-Claude-and-Langchain 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-11-02 35 → 2026-12-05 34（-1）
+2026-11-06 35 → 2026-12-06 34（-1）
 
 
 ---

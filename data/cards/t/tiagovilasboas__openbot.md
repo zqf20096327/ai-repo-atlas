@@ -41,6 +41,18 @@
 > L9:  Architecture: the app talks only to your server, which holds the keys and calls the model and GitHub
 > L92: |Delegation|The main bot hands work to your other bots and brings back one summary. See How delegation works.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tiagovilasboas/openbot 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7f742af64429` · [字段定义](../../DATASET.md)*

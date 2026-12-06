@@ -46,12 +46,12 @@ Rust 编写的终端编码 agent，通过 OpenAI 兼容 API 或专属 Ollama 通
 ```mermaid
 xychart-beta
     title "arpanpathak/openbatrangs 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-05"]
+    x-axis ["2026-11-23", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-05 10（+0）
+2026-11-23 10 → 2026-12-06 10（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Windows x64 桌面应用，用于把 3D 模型整理为建筑库可用的对象�
 
 ```mermaid
 xychart-beta
-    title "marcusmuller/magicobject 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-05"]
+    title "marcusmuller/magicobject 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-29 3 → 2026-12-05 5（+2）
+2026-11-29 3 → 2026-12-06 5（+2）
 
 
 ---

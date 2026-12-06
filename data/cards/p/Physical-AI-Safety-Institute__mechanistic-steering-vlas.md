@@ -1,6 +1,6 @@
 # Physical-AI-Safety-Institute/mechanistic-steering-vlas
 
-⭐ 21 · Python · 推送 2026-01-30 · [GitHub](https://github.com/Physical-AI-Safety-Institute/mechanistic-steering-vlas) · [官网](https://vla-mech-interp.github.io) · 组织维护
+⭐ 22 · Python · 推送 2026-01-30 · [GitHub](https://github.com/Physical-AI-Safety-Institute/mechanistic-steering-vlas) · [官网](https://vla-mech-interp.github.io) · 组织维护
 
 **VLA 机器人策略的机制可解释性与激活层转向研究工具**
 
@@ -46,12 +46,12 @@ CoRL 2025 论文配套代码库：将 VLA 模型 FFN 值向量投影到词汇空
 ```mermaid
 xychart-beta
     title "Physical-AI-Safety-Institute/mechanistic-steering-vlas 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 18 --> 22
-    line [19, 21, 21]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 18 --> 23
+    line [19, 21, 22]
 ```
 
-2026-11-02 19 → 2026-12-05 21（+2）
+2026-11-06 19 → 2026-12-06 22（+3）
 
 
 ---

@@ -45,13 +45,13 @@ GitShaman 由两部分组成：gitshaman.com 是静态优先的 Next.js 源码�
 
 ```mermaid
 xychart-beta
-    title "pkill37/gitshaman.com 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    title "pkill37/gitshaman.com 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-05", "2026-12-06"]
     y-axis "stars" 76 --> 80
-    line [77, 78, 79]
+    line [77, 78, 79, 79]
 ```
 
-2026-11-02 77 → 2026-12-05 79（+2）
+2026-11-06 77 → 2026-12-06 79（+2）
 
 
 ---

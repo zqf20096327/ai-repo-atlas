@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "haimengzhao/quantum-oracle-sketching 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 115 --> 117
     line [116, 116]
 ```
 
-2026-11-02 116 → 2026-12-05 116（+0）
+2026-11-06 116 → 2026-12-06 116（+0）
 
 
 ---

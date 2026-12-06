@@ -45,13 +45,13 @@ DeepMind 维护的 Python 包，提供基于 gRPC 双向流 RPC 的智能体-环
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/dm_env_rpc 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "google-deepmind/dm_env_rpc 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 113 --> 116
-    line [114, 115]
+    line [114, 115, 115]
 ```
 
-2026-11-02 114 → 2026-12-05 115（+1）
+2026-11-06 114 → 2026-12-06 115（+1）
 
 
 ---

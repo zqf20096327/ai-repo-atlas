@@ -44,13 +44,13 @@ Python 库，把 PDF/图像读入 Spark DataFrame，结合 OCR 引擎（Tesserac
 
 ```mermaid
 xychart-beta
-    title "StabRise/ScaleDP 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "StabRise/ScaleDP 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-11-02 19 → 2026-12-05 20（+1）
+2026-11-06 19 → 2026-12-06 20（+1）
 
 
 ---

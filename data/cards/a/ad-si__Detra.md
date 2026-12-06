@@ -1,6 +1,6 @@
 # ad-si/Detra
 
-⭐ 4 · Rust · ISC · 推送 2026-12-03 · [GitHub](https://github.com/ad-si/Detra) · 个人维护
+⭐ 5 · Rust · ISC · 推送 2026-12-03 · [GitHub](https://github.com/ad-si/Detra) · 个人维护
 
 **面向开发者的全确定性 Qwen LLM 推理引擎：同一输入逐位复现输出**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ad-si/Detra 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-29 3 → 2026-12-05 4（+1）
+2026-11-29 3 → 2026-12-06 5（+2）
 
 
 ---

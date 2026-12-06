@@ -1,6 +1,6 @@
 # opencues/opencues
 
-⭐ 75 · TypeScript · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/opencues/opencues) · [官网](https://www.opencues.com) · 个人维护
+⭐ 76 · TypeScript · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/opencues/opencues) · [官网](https://www.opencues.com) · 个人维护
 
 **把任意文本框变成双向 LLM 通道的内联 AI 标准与 CLI**
 
@@ -45,13 +45,13 @@ OpenCues 以 CLI 与集成方式，把 Claude Code、OpenCode、Gemini CLI、Chr
 
 ```mermaid
 xychart-beta
-    title "opencues/opencues 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 68 --> 76
-    line [70, 69, 71, 72, 73, 74, 75, 75]
+    title "opencues/opencues 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 68 --> 77
+    line [69, 71, 72, 73, 74, 75, 76]
 ```
 
-2026-11-02 70 → 2026-12-05 75（+5）
+2026-11-06 69 → 2026-12-06 76（+7）
 
 
 ---

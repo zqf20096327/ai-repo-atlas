@@ -1,6 +1,6 @@
 # alxshelepenok/grove
 
-⭐ 34 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/alxshelepenok/grove) · 个人维护
+⭐ 34 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/alxshelepenok/grove) · 个人维护
 
 **面向 AI 编码代理的机器强制工作流协议，任务需可验证证据才能关闭**
 
@@ -45,13 +45,13 @@ Grove 是一套约束 AI 编码代理的工作流协议：将项目状态组织�
 
 ```mermaid
 xychart-beta
-    title "alxshelepenok/grove 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-05"]
+    title "alxshelepenok/grove 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02", "2026-12-06"]
     y-axis "stars" 28 --> 35
-    line [30, 29, 30, 31, 32, 34, 34]
+    line [29, 30, 31, 32, 34, 34]
 ```
 
-2026-11-02 30 → 2026-12-05 34（+4）
+2026-11-06 29 → 2026-12-06 34（+5）
 
 
 ---

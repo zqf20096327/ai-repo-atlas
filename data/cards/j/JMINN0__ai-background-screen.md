@@ -1,6 +1,6 @@
 # JMINN0/ai-background-screen
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/JMINN0/ai-background-screen) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/JMINN0/ai-background-screen) · 个人维护 · 中文 README
 
 **让 AI agent 在 Android 虚拟屏上后台操作 App 的 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JMINN0/ai-background-screen 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-05 3（+0）
+2026-11-29 3 → 2026-12-06 3（+0）
 
 
 ---

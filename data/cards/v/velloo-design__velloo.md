@@ -44,13 +44,13 @@ Velloo 是一个本地运行的开源设计画布，定位在应用旁边：setu
 
 ```mermaid
 xychart-beta
-    title "velloo-design/velloo 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "velloo-design/velloo 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-02 10 → 2026-12-05 11（+1）
+2026-11-06 10 → 2026-12-06 11（+1）
 
 
 ---

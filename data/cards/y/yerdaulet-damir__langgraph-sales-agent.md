@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yerdaulet-damir/langgraph-sales-agent 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
+    title "yerdaulet-damir/langgraph-sales-agent 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
     y-axis "stars" 47 --> 52
-    line [50, 48, 50, 51, 51]
+    line [48, 50, 51, 51]
 ```
 
-2026-11-02 50 → 2026-12-05 51（+1）
+2026-11-06 48 → 2026-12-06 51（+3）
 
 
 ---

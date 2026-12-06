@@ -1,6 +1,6 @@
 # jianzhnie/awesome-instruction-datasets
 
-⭐ 755 · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/jianzhnie/awesome-instruction-datasets) · [官网](https://jianzhnie.github.io/llmtech) · 个人维护 · 中文 README
+⭐ 756 · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/jianzhnie/awesome-instruction-datasets) · [官网](https://jianzhnie.github.io/llmtech) · 个人维护 · 中文 README
 
 **指令微调数据集策展清单：为训练对话 LLM 汇总 SFT/RLHF/DPO 数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jianzhnie/awesome-instruction-datasets 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 749 --> 756
-    line [750, 752, 753, 754, 755, 755]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 749 --> 757
+    line [750, 752, 753, 754, 755, 756]
 ```
 
-2026-11-02 750 → 2026-12-05 755（+5）
+2026-11-06 750 → 2026-12-06 756（+6）
 
 
 ---

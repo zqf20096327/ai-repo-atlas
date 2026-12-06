@@ -1,6 +1,6 @@
 # tubecreate/tubecli
 
-⭐ 177 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tubecreate/tubecli) · [官网](https://tubecli.app) · 组织维护 · 中文 README
+⭐ 177 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tubecreate/tubecli) · [官网](https://tubecli.app) · 组织维护 · 中文 README
 
 **自托管多 Agent 团队：自动做视频、操作浏览器、部署网站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tubecreate/tubecli 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-06"]
     y-axis "stars" 173 --> 178
     line [174, 175, 176, 177, 177]
 ```
 
-2026-11-02 174 → 2026-12-05 177（+3）
+2026-11-06 174 → 2026-12-06 177（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HunyuanWorld-Mirror
 
-⭐ 1,240 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror) · [官网](https://3d-models.hunyuan.tencent.com/world/) · 组织维护 · 中文 README
+⭐ 1,242 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror) · [官网](https://3d-models.hunyuan.tencent.com/world/) · 组织维护 · 中文 README
 
 **前馈式 3D 重建模型：一次前向生成点云/深度/位姿/高斯**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/HunyuanWorld-Mirror 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 1215 --> 1242
-    line [1221, 1217, 1225, 1228, 1229, 1231, 1232, 1233, 1234, 1237, 1236, 1237, 1238, 1240, 1240]
+    title "Tencent-Hunyuan/HunyuanWorld-Mirror 星数(近 14 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 1215 --> 1244
+    line [1217, 1225, 1228, 1229, 1231, 1232, 1233, 1234, 1237, 1236, 1237, 1238, 1240, 1242]
 ```
 
-2026-11-02 1,221 → 2026-12-05 1,240（+19）
+2026-11-06 1,217 → 2026-12-06 1,242（+25）
 
 
 ---

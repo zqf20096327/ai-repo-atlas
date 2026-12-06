@@ -1,6 +1,6 @@
 # zaxx-q/AIPromptBridge
 
-⭐ 20 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/zaxx-q/AIPromptBridge) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/zaxx-q/AIPromptBridge) · 个人维护
 
 **系统级 AI 助手托盘应用：全局热键编辑文本、截屏识别、音频转写、TTS**
 
@@ -46,12 +46,12 @@ Windows/Linux 系统托盘应用，通过全局热键在任意应用中调用 AI
 ```mermaid
 xychart-beta
     title "zaxx-q/AIPromptBridge 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-22", "2026-12-05"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-06", "2026-11-22", "2026-12-06"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 22]
 ```
 
-2026-11-02 19 → 2026-12-05 20（+1）
+2026-11-06 19 → 2026-12-06 22（+3）
 
 
 ---

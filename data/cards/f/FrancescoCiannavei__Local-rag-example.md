@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrancescoCiannavei/Local-rag-example 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-05"]
+    title "FrancescoCiannavei/Local-rag-example 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-06"]
     y-axis "stars" 17 --> 23
-    line [19, 22, 19, 18, 18]
+    line [22, 19, 18, 18]
 ```
 
-2026-11-02 19 → 2026-12-05 18（-1）
+2026-11-06 22 → 2026-12-06 18（-4）
 
 
 ---

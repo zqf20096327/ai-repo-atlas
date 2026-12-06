@@ -1,6 +1,6 @@
 # aunysillyme/model-orchestrator
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
 
 **AI 编码代理的模型路由器：按规则把日常任务分给廉价模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aunysillyme/model-orchestrator 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-23", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-06", "2026-11-23", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-02 19 → 2026-12-05 21（+2）
+2026-11-06 19 → 2026-12-06 22（+3）
 
 
 ---

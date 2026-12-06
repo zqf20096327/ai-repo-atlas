@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Taxueovo/Shaft-Machining-Planner 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Taxueovo/Shaft-Machining-Planner 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 35 --> 39
-    line [38, 36, 38, 38]
+    line [36, 38, 38]
 ```
 
-2026-11-02 38 → 2026-12-05 38（+0）
+2026-11-06 36 → 2026-12-06 38（+2）
 
 
 ---

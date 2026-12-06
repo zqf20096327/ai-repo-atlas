@@ -1,6 +1,6 @@
 # szybnev/chrome-browser-mcp
 
-⭐ 7 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/szybnev/chrome-browser-mcp) · 个人维护 · 中文 README
+⭐ 7 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/szybnev/chrome-browser-mcp) · 个人维护 · 中文 README
 
 **给 AI 客户端控制真实 Chrome 标签页的扩展与 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "szybnev/chrome-browser-mcp 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-06"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-11-26 4 → 2026-12-05 7（+3）
+2026-11-26 4 → 2026-12-06 7（+3）
 
 
 ---

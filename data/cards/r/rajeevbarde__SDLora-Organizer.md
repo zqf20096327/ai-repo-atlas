@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rajeevbarde/SDLora-Organizer 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "rajeevbarde/SDLora-Organizer 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 46 --> 49
-    line [48, 47, 48, 48]
+    line [47, 48, 48]
 ```
 
-2026-11-02 48 → 2026-12-05 48（+0）
+2026-11-06 47 → 2026-12-06 48（+1）
 
 
 ---

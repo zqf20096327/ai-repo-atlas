@@ -1,6 +1,6 @@
 # estelwalks/aitracker
 
-⭐ 139 · TypeScript · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/estelwalks/aitracker) · 个人维护 · 中文 README
+⭐ 138 · TypeScript · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/estelwalks/aitracker) · 个人维护 · 中文 README
 
 **本地优先的 AI 工作台：统计各 AI 编码工具 Token 用量与花费，沉淀 Skills 与长期记忆**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "estelwalks/aitracker 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-05"]
+    title "estelwalks/aitracker 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
     y-axis "stars" 135 --> 140
-    line [137, 136, 138, 139, 139]
+    line [136, 138, 139, 138]
 ```
 
-2026-11-02 137 → 2026-12-05 139（+2）
+2026-11-06 136 → 2026-12-06 138（+2）
 
 
 ---

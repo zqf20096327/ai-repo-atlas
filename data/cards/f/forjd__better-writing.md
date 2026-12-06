@@ -1,6 +1,6 @@
 # forjd/better-writing
 
-⭐ 65 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/forjd/better-writing) · [官网](https://skills.sh/forjd/better-writing) · 个人维护
+⭐ 65 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/forjd/better-writing) · [官网](https://skills.sh/forjd/better-writing) · 个人维护
 
 **让 AI agent 写出清晰、具体、有人味文字的 agent 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "forjd/better-writing 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05"]
+    title "forjd/better-writing 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-06"]
     y-axis "stars" 43 --> 67
-    line [52, 45, 55, 56, 57, 58, 59, 61, 63, 64, 65, 65]
+    line [45, 55, 56, 57, 58, 59, 61, 63, 64, 65, 65]
 ```
 
-2026-11-02 52 → 2026-12-05 65（+13）
+2026-11-06 45 → 2026-12-06 65（+20）
 
 
 ---

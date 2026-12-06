@@ -1,6 +1,6 @@
 # VirtusLab/sandcat
 
-⭐ 205 · Shell · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/VirtusLab/sandcat) · 组织维护
+⭐ 206 · Shell · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/VirtusLab/sandcat) · 组织维护
 
 **安全运行 AI 编码 agent 的 Docker 沙箱容器方案**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VirtusLab/sandcat 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 199 --> 206
-    line [200, 202, 204, 205, 205]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 199 --> 207
+    line [200, 202, 204, 205, 206]
 ```
 
-2026-11-02 200 → 2026-12-05 205（+5）
+2026-11-06 200 → 2026-12-06 206（+6）
 
 
 ---

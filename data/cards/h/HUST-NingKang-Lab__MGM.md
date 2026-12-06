@@ -1,6 +1,6 @@
 # HUST-NingKang-Lab/MGM
 
-⭐ 65 · Jupyter Notebook · MIT · 推送 2026-01-26 · [GitHub](https://github.com/HUST-NingKang-Lab/MGM) · 组织维护 · 中文 README
+⭐ 66 · Jupyter Notebook · MIT · 推送 2026-01-26 · [GitHub](https://github.com/HUST-NingKang-Lab/MGM) · 组织维护 · 中文 README
 
 **面向微生物组数据分析的大规模预训练语言模型**
 
@@ -44,13 +44,13 @@ MGM 是用于可解释微生物组数据分析的大规模预训练语言模型�
 
 ```mermaid
 xychart-beta
-    title "HUST-NingKang-Lab/MGM 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 62 --> 66
-    line [64, 63, 64, 65, 65]
+    title "HUST-NingKang-Lab/MGM 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 62 --> 67
+    line [63, 64, 65, 66]
 ```
 
-2026-11-02 64 → 2026-12-05 65（+1）
+2026-11-06 63 → 2026-12-06 66（+3）
 
 
 ---

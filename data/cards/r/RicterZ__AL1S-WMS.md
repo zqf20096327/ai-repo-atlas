@@ -1,6 +1,6 @@
 # RicterZ/AL1S-WMS
 
-⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/RicterZ/AL1S-WMS) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/RicterZ/AL1S-WMS) · 个人维护 · 中文 README
 
 **家庭自托管库存管理系统，带 MCP 接口供 AI agent 协助**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RicterZ/AL1S-WMS 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-12-05"]
+    title "RicterZ/AL1S-WMS 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-12-06"]
     y-axis "stars" 32 --> 40
-    line [34, 33, 36, 37, 39, 39]
+    line [33, 36, 37, 39, 39]
 ```
 
-2026-11-02 34 → 2026-12-05 39（+5）
+2026-11-06 33 → 2026-12-06 39（+6）
 
 
 ---

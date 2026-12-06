@@ -1,6 +1,6 @@
 # Fobia-ai/kwesi
 
-⭐ 15 · TypeScript · 推送 2026-10-07 · [GitHub](https://github.com/Fobia-ai/kwesi) · 个人维护
+⭐ 16 · TypeScript · 推送 2026-10-07 · [GitHub](https://github.com/Fobia-ai/kwesi) · 个人维护
 
 **本地运行开源 AI 模型生成与训练音乐的桌面应用**
 
@@ -45,13 +45,13 @@ Kwesi 是一个 local-first 桌面应用，将 MusicGen、MuseCoco、ACE-Step 1.
 
 ```mermaid
 xychart-beta
-    title "Fobia-ai/kwesi 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 9 --> 16
-    line [11, 10, 11, 13, 14, 15, 15]
+    title "Fobia-ai/kwesi 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 13, 14, 15, 16]
 ```
 
-2026-11-02 11 → 2026-12-05 15（+4）
+2026-11-06 10 → 2026-12-06 16（+6）
 
 
 ---

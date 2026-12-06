@@ -1,6 +1,6 @@
 # TechGuardCoders/nuemac
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/TechGuardCoders/nuemac) · [官网](https://techguardcoders.github.io/nuemac/) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/TechGuardCoders/nuemac) · [官网](https://techguardcoders.github.io/nuemac/) · 组织维护
 
 **面向 16GB Apple Silicon Mac 的本地 LLM 推理引擎**
 
@@ -45,13 +45,13 @@ Nuemac 是运行在内存紧张的 Apple Silicon Mac 上的本地 LLM 引擎，�
 
 ```mermaid
 xychart-beta
-    title "TechGuardCoders/nuemac 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "TechGuardCoders/nuemac 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-05 4（+1）
+2026-12-04 3 → 2026-12-06 4（+1）
 
 
 ---

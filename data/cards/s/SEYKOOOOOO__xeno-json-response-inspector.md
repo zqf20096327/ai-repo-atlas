@@ -1,6 +1,6 @@
 # SEYKOOOOOO/xeno-json-response-inspector
 
-⭐ 70 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/SEYKOOOOOO/xeno-json-response-inspector) · 个人维护
+⭐ 70 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/SEYKOOOOOO/xeno-json-response-inspector) · 个人维护
 
 **Chrome 扩展：捕获并检视浏览器 HTTP/JSON 流量用于调试与安全测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SEYKOOOOOO/xeno-json-response-inspector 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-02 70 → 2026-12-05 70（+0）
+2026-11-06 70 → 2026-12-06 70（+0）
 
 
 ---

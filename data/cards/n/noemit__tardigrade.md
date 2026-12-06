@@ -1,6 +1,6 @@
 # noemit/tardigrade
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/noemit/tardigrade) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/noemit/tardigrade) · 个人维护
 
 **AI 代理驱动真实浏览器，对 Web 应用做 UX/功能审计**
 
@@ -40,6 +40,18 @@ Tardigrade 是一个合成用户测试/产品审计桌面应用：接收一个 U
 > L5:  A synthetic user-testing / product auditor that drives a real browser, explores your web app like a user, and score
 > L26: Tardigrade uses a fast multimodal LLM to drive a real browser, explore web apps, and score them against built-in an
 > L45: 2. It launches a real browser via Playwright and explores the app like a synthetic user.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noemit/tardigrade 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-05 10 → 2026-12-06 12（+2）
 
 
 ---

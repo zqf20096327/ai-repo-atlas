@@ -1,6 +1,6 @@
 # arturict/tagvico-ai
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/arturict/tagvico-ai) · [官网](https://tagvico.arturf.ch/) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arturict/tagvico-ai) · [官网](https://tagvico.arturf.ch/) · 个人维护
 
 **Paperless-ngx 的自托管行动中心与审批门控 AI 伴侣**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arturict/tagvico-ai 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-02 35 → 2026-12-05 35（+0）
+2026-11-06 35 → 2026-12-06 35（+0）
 
 
 ---

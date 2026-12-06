@@ -1,10 +1,10 @@
 # pierridotite/mobile-agent-testers
 
-⭐ 3,512 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · 个人维护 · 中文 README
+⭐ 3,661 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · 个人维护
 
-**让 20 个 Claude Code agent 在免费 CI 上并行测试手机 App**
+**在 GitHub Actions 上并行运行 20 个 Claude Code agent 测试移动应用**
 
-以 GitHub Actions 模板仓库形式提供的移动应用 AI 测试方案：每个测试者是一个绑定独立 iOS Simulator 或 Android 模拟器的 Claude Code agent，按角色设定（设备、语言、字号、RTL）以新用户方式探索 App，输出带编号截图的 bug 报告。六种用途包括端到端走查功能、复现 bug、改进建议、双版本对比、手机上测网站。Android 路径可将 agent 轨迹编译为 Maestro 流并回放。运行成本为模型调用费用，支持 Anthropic 兼容的多种模型。
+以 GitHub Actions 模板仓库形式分发：每个测试者是一个 Claude Code agent，绑定一个 iOS Simulator 或 Android emulator，扮演特定 persona（机型、语言、字号、RTL 等）探索被测应用，产出带编号截图的 bug 报告，并提供屏幕路径地图 dashboard 与 Explore-Compile-Replay 回放机制（把发现的 bug 路径编译为 Maestro 流程，无模型复放）。模型用量按 phone 计费，支持 Anthropic 兼容模型；目前回放仅限 Android，ECR 为早期草稿格式。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每个 agent 配独立模拟器，20 台设备并行跑在 GitHub 免费 runner 上
-- 角色化探索：语言、字号、RTL 等无障碍场景自动覆盖
-- agent 发现 bug 的路径可编译为 Maestro 流并离线回放复检
-- 屏幕地图仪表盘展示每台设备的路径与点击热图
+- 20 台并行设备（10 Android 模拟器 + 10 iOS 模拟器）跑在 GitHub 免费公共仓库 runner 上
+- 6 种用途：新用户探索、单功能端到端、复现 bug 报告、改进报告、双版本对比、手机浏览器测网站
+- Explore-Compile-Replay：把 agent 路径编译为 Maestro 流程做无模型回放
+- 屏幕地图 dashboard 可本地运行，数据不出本机
 
 ## 适用场景
 
-- 无脚本地为移动 App 做探索性 UI 测试并产出截图 bug 报告
-- 验证不同语言、字号、设备形态下的翻译与布局问题
-- 用 agent 轨迹回放把新发现的 bug 固化为回归检查
+- 发布前让多设备 AI persona 探索式找崩溃流程、翻译和布局问题
+- 用不同机型、语言、大字号组合测试无障碍适配
+- 复现用户提交的 bug 报告并留下可回放的测试路径
+- 对比两个分支或构建版本的表现差异
 
 ## 场景标签
 
@@ -38,20 +39,21 @@
 ## 证据(README 行号)
 
 > L23: No test scripts to write. Each tester is a Claude Code agent with its own iOS
-> L59: Each persona explores your app like a new user and reports what gets in the way, with numbered screenshots. A run c
+> L30: GitHub's runners are free for public repos. You only pay for the model, with your
+> L72: Any Anthropic-compatible model works, from Claude Haiku to OpenRouter, DeepSeek, Kimi, GLM, MiniMax or Qwen; findin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "pierridotite/mobile-agent-testers 星数(近 14 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 0 --> 3858
-    line [45, 48, 52, 377, 1472, 2290, 2501, 2604, 2700, 2808, 2952, 3118, 3405, 3512]
+    title "pierridotite/mobile-agent-testers 星数(近 15 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 0 --> 4022
+    line [45, 48, 52, 377, 1472, 2290, 2501, 2604, 2700, 2808, 2952, 3118, 3405, 3512, 3661]
 ```
 
-2026-11-20 45 → 2026-12-05 3,512（+3,467）
+2026-11-20 45 → 2026-12-06 3,661（+3,616）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a282e1ee2f52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9324294b2824` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # fzxbl/terminal-mcp
 
-⭐ 14 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/fzxbl/terminal-mcp) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fzxbl/terminal-mcp) · 个人维护 · 中文 README
 
 **给 LLM agent 提供真实 PTY 终端的 MCP 服务器，支持人类接管**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fzxbl/terminal-mcp 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-02 13 → 2026-12-05 14（+1）
+2026-11-06 13 → 2026-12-06 14（+1）
 
 
 ---

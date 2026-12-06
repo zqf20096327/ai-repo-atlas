@@ -1,6 +1,6 @@
 # Deep-Spark/DeepSparkHub
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/Deep-Spark/DeepSparkHub) · [官网](https://gitee.com/deep-spark/deepsparkhub) · 组织维护 · 中文 README
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Deep-Spark/DeepSparkHub) · [官网](https://gitee.com/deep-spark/deepsparkhub) · 组织维护 · 中文 README
 
 **面向天数智芯 IXUCA SDK 的 AI 模型库：LLM/CV 等上百个算法适配**
 
@@ -44,12 +44,12 @@ DeepSparkHub 收录上百个应用算法和模型的模型库，覆盖大语言�
 ```mermaid
 xychart-beta
     title "Deep-Spark/DeepSparkHub 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-02 76 → 2026-12-05 76（+0）
+2026-11-06 76 → 2026-12-06 76（+0）
 
 
 ---

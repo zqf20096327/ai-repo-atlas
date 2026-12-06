@@ -1,6 +1,6 @@
 # benthamite/codex
 
-⭐ 16 · Emacs Lisp · 推送 2026-11-10 · [GitHub](https://github.com/benthamite/codex) · [官网](https://stafforini.com/notes/codex/) · 个人维护
+⭐ 16 · Emacs Lisp · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/benthamite/codex) · [官网](https://stafforini.com/notes/codex/) · 个人维护
 
 **在 Emacs 内运行 OpenAI Codex CLI 的集成包**
 
@@ -11,7 +11,7 @@ Emacs Lisp 包，封装 OpenAI Codex CLI 的编辑器内界面：通过 eat 终�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@ Emacs Lisp 包，封装 OpenAI Codex CLI 的编辑器内界面：通过 eat 终�
 
 ```mermaid
 xychart-beta
-    title "benthamite/codex 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-12-05"]
+    title "benthamite/codex 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-12-06"]
     y-axis "stars" 10 --> 17
-    line [13, 11, 13, 14, 15, 16, 16]
+    line [11, 13, 14, 15, 16, 16]
 ```
 
-2026-11-02 13 → 2026-12-05 16（+3）
+2026-11-06 11 → 2026-12-06 16（+5）
 
 
 ---

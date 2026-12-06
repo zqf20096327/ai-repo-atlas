@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M2.1
 
-⭐ 544 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.1) · [官网](https://www.minimax.io) · 组织维护
+⭐ 543 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.1) · [官网](https://www.minimax.io) · 组织维护
 
 **面向开发与 Agent 场景的开源大模型权重发布**
 
@@ -44,13 +44,13 @@ MiniMax 发布的 MiniMax-M2.1 开源模型：权重托管在 Hugging Face，可
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MiniMax-M2.1 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 541 --> 546
-    line [545, 543, 544, 542, 543, 544, 544]
+    title "MiniMax-AI/MiniMax-M2.1 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 541 --> 545
+    line [543, 544, 542, 543, 544, 543]
 ```
 
-2026-11-02 545 → 2026-12-05 544（-1）
+2026-11-06 543 → 2026-12-06 543（+0）
 
 
 ---

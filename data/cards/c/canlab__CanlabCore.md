@@ -1,6 +1,6 @@
 # canlab/CanlabCore
 
-⭐ 173 · MATLAB · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/canlab/CanlabCore) · [官网](https://canlab.github.io/CanlabCore/) · 组织维护
+⭐ 173 · MATLAB · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/canlab/CanlabCore) · [官网](https://canlab.github.io/CanlabCore/) · 组织维护
 
 **MATLAB 神经影像（fMRI/PET）分析核心工具箱**
 
@@ -44,13 +44,13 @@ Canlab 认知与情感神经科学实验室（Tor Wager 组）维护的 MATLAB �
 
 ```mermaid
 xychart-beta
-    title "canlab/CanlabCore 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "canlab/CanlabCore 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 170 --> 174
-    line [172, 171, 173, 173]
+    line [171, 173, 173]
 ```
 
-2026-11-02 172 → 2026-12-05 173（+1）
+2026-11-06 171 → 2026-12-06 173（+2）
 
 
 ---

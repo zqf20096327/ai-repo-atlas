@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zubricks/make-it-payload 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "zubricks/make-it-payload 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 5 --> 9
-    line [6, 8]
+    line [6, 8, 8]
 ```
 
-2026-12-04 6 → 2026-12-05 8（+2）
+2026-12-04 6 → 2026-12-06 8（+2）
 
 
 ---

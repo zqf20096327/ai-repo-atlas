@@ -1,6 +1,6 @@
 # tensorflow/tfx
 
-⭐ 2,189 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/tensorflow/tfx) · [官网](https://tensorflow.github.io/tfx/) · 组织维护
+⭐ 2,188 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/tensorflow/tfx) · [官网](https://tensorflow.github.io/tfx/) · 组织维护
 
 **给 ML 工程师：基于 TensorFlow 的生产级端到端 ML 流水线平台**
 
@@ -45,12 +45,12 @@ Google 出品的基于 TensorFlow 的生产级机器学习平台 TFX：提供配
 ```mermaid
 xychart-beta
     title "tensorflow/tfx 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-20", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 2188 --> 2193
-    line [2192, 2189, 2190, 2191, 2190, 2189, 2189]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-20", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 2187 --> 2193
+    line [2192, 2189, 2190, 2191, 2190, 2189, 2188]
 ```
 
-2026-11-02 2,192 → 2026-12-05 2,189（-3）
+2026-11-06 2,192 → 2026-12-06 2,188（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Yelp/yelp-mcp
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Yelp/yelp-mcp) · [官网](https://business.yelp.com/data/products/fusion-ai/) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Yelp/yelp-mcp) · [官网](https://business.yelp.com/data/products/fusion-ai/) · 组织维护
 
 **将 Yelp 商户数据与对话能力接入 MCP 客户端的工具服务器**
 
@@ -45,12 +45,12 @@ Yelp 官方维护的 Model Context Protocol 服务器，暴露 yelp_agent 单一
 ```mermaid
 xychart-beta
     title "Yelp/yelp-mcp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-18", "2026-12-05"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-18", "2026-12-06"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 30]
 ```
 
-2026-11-02 27 → 2026-12-05 29（+2）
+2026-11-06 27 → 2026-12-06 30（+3）
 
 
 ---

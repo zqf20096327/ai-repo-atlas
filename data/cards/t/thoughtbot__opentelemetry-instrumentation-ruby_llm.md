@@ -45,12 +45,12 @@ thoughtbot 维护的 OpenTelemetry instrumentation 库，为 RubyLLM 框架的 c
 ```mermaid
 xychart-beta
     title "thoughtbot/opentelemetry-instrumentation-ruby_llm 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-02 55 → 2026-12-05 55（+0）
+2026-11-06 55 → 2026-12-06 55（+0）
 
 
 ---

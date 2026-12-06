@@ -47,12 +47,12 @@ Synthetico 是一个 Python 库，为原型、测试、ML 实验和演示生成�
 ```mermaid
 xychart-beta
     title "marcovisibelli/synthetico 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2026-12-05 13（+0）
+2026-12-03 13 → 2026-12-06 13（+0）
 
 
 ---

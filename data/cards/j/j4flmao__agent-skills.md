@@ -1,6 +1,6 @@
 # j4flmao/agent-skills
 
-⭐ 47 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/j4flmao/agent-skills) · 个人维护
+⭐ 48 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/j4flmao/agent-skills) · 个人维护
 
 **587 个软件开发的 agent 技能清单，供编程 agent 安装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "j4flmao/agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-28 46 → 2026-12-05 47（+1）
+2026-11-28 46 → 2026-12-06 48（+2）
 
 
 ---

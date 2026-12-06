@@ -1,6 +1,6 @@
 # Hermit-Ai-Labs/hermit-training
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Hermit-Ai-Labs/hermit-training) · [官网](https://hermit.my) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Hermit-Ai-Labs/hermit-training) · [官网](https://hermit.my) · 组织维护
 
 **Hermit 钱包端上模型的训练数据、生成器与评测配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hermit-Ai-Labs/hermit-training 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-05"]
+    x-axis ["2026-11-18", "2026-12-06"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-18 4 → 2026-12-05 4（+0）
+2026-11-18 4 → 2026-12-06 4（+0）
 
 
 ---

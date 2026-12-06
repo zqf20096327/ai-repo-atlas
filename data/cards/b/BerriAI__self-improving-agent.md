@@ -44,13 +44,13 @@ npm 安装的 TypeScript 库，向任意 AI 编码 agent 追加两个工具：wr
 
 ```mermaid
 xychart-beta
-    title "BerriAI/self-improving-agent 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05"]
+    title "BerriAI/self-improving-agent 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-06"]
     y-axis "stars" 36 --> 43
-    line [40, 37, 41, 42, 42]
+    line [37, 41, 42, 42]
 ```
 
-2026-11-02 40 → 2026-12-05 42（+2）
+2026-11-06 37 → 2026-12-06 42（+5）
 
 
 ---

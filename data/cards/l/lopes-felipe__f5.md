@@ -1,6 +1,6 @@
 # lopes-felipe/f5
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lopes-felipe/f5) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lopes-felipe/f5) · 个人维护
 
 **桌面/Web 工作台：让编码 agent 多模型并排运行与协作**
 
@@ -46,12 +46,12 @@ F5 提供桌面与 Web 工作区，用于运行 Codex、Claude Code、Cursor、O
 ```mermaid
 xychart-beta
     title "lopes-felipe/f5 星数(近 4 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06"]
     y-axis "stars" 10 --> 16
     line [11, 14, 15, 15]
 ```
 
-2026-11-29 11 → 2026-12-05 15（+4）
+2026-11-29 11 → 2026-12-06 15（+4）
 
 
 ---

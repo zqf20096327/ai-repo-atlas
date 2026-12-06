@@ -44,13 +44,13 @@ langchain-ai 维护的 monorepo，含两个 Python 包：langchain-ibm 将 IBM w
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-ibm 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "langchain-ai/langchain-ibm 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 36, 36]
+    line [37, 36, 36]
 ```
 
-2026-11-02 36 → 2026-12-05 36（+0）
+2026-11-06 37 → 2026-12-06 36（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dvgodoy/FineTuningLLMs
 
-⭐ 881 · Jupyter Notebook · MIT · 推送 2026-02-28 · [GitHub](https://github.com/dvgodoy/FineTuningLLMs) · 个人维护
+⭐ 882 · Jupyter Notebook · MIT · 推送 2026-02-28 · [GitHub](https://github.com/dvgodoy/FineTuningLLMs) · 个人维护
 
 **微调 LLM 的实战书籍配套仓库：PyTorch 与 Hugging Face 教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dvgodoy/FineTuningLLMs 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 874 --> 882
-    line [876, 875, 878, 879, 878, 879, 880, 881, 880, 881, 881]
+    title "dvgodoy/FineTuningLLMs 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 874 --> 883
+    line [875, 878, 879, 878, 879, 880, 881, 880, 881, 882]
 ```
 
-2026-11-02 876 → 2026-12-05 881（+5）
+2026-11-06 875 → 2026-12-06 882（+7）
 
 
 ---

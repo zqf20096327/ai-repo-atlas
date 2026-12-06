@@ -1,10 +1,10 @@
 # ollama/ollama-python
 
-⭐ 10,764 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ollama/ollama-python) · [官网](https://ollama.com) · 组织维护
+⭐ 10,768 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ollama/ollama-python) · [官网](https://ollama.com) · 组织维护
 
-**面向 Python 3.8+ 项目接入 Ollama 的官方客户端库**
+**Python 开发者接入 Ollama 运行本地/云端模型的官方库**
 
-该库为 Python 3.8+ 项目提供与 Ollama 集成的接口，API 围绕 Ollama REST API 设计，覆盖 chat、generate、embed（含批量）、pull/push、create、list、show、delete、ps 等操作，支持同步、异步（AsyncClient）与流式响应，自定义 Client 可传入 host 与额外 header（底层使用 httpx）。使用前提是本机安装并运行 Ollama 且已拉取模型。此外支持通过本地 Ollama 或 ollama.com 云 API（API key 鉴权）运行云模型，并提供 ollama.systemone 决策问答接口，云端访问需付费计划。
+Ollama 官方 Python 库，将 Python 3.10+ 项目接入 Ollama 运行时。API 围绕 Ollama REST API 设计，覆盖 chat/generate/embed（含批量）/list/show/create/copy/delete/pull/push/ps 等接口；支持流式响应、同步 Client 与 AsyncClient 异步请求、自定义 host 与请求头。依赖已安装并运行的 Ollama；可通过本地 Ollama 或 ollama.com API（需 API key）调用云模型。另含 systemone 接口，本地需 v0.35+ 模型，云端为付费计划。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 chat/generate/embed/pull/push/create 等完整 Ollama REST API 封装
-- 支持流式响应与异步 AsyncClient
-- 支持本地 Ollama 与 ollama.com 云 API 两种方式运行云模型
-- systemone 决策问答接口支持 choice/noul/score 题型及图像输入
+- 围绕 Ollama REST API 设计的 chat/generate/embed/list/pull/push 等全套接口
+- 流式响应与 AsyncClient 异步请求，支持自定义 host/headers（基于 httpx）
+- 通过本地 Ollama 或 ollama.com Cloud API（API key）调用云模型
+- systemone 决策问答接口：choice/noul/score 题型，本地 nimble/clef 或云端 clef:cloud
 
 ## 适用场景
 
-- 在 Python 应用中调用本地 Ollama 模型生成对话与文本
-- 为文档批量生成向量嵌入
-- 通过云 API 在本地工作流中运行更大参数的模型
+- 在 Python 应用中调用本地 Ollama 模型做对话/生成/嵌入
+- 通过 AsyncClient 与流式响应构建异步 LLM 服务
+- 用 embed 接口批量生成文本向量
+- 通过 ollama.com 云 API 在本地工作流中调用大模型
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L3: The Ollama Python library provides the easiest way to integrate Python 3.8+ projects with Ollama.
+> L3: The Ollama Python library provides the easiest way to integrate Python 3.10+ projects with Ollama.
 > L127: The Ollama Python library's API is designed around the Ollama REST API
 
 ## 星数曲线
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ollama/ollama-python 星数(近 24 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 10614 --> 10777
-    line [10660, 10627, 10685, 10690, 10693, 10697, 10700, 10703, 10712, 10715, 10720, 10724, 10727, 10730, 10735, 10734, 10740, 10743, 10746, 10748, 10749, 10754, 10758, 10764]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 10613 --> 10782
+    line [10627, 10685, 10690, 10693, 10697, 10700, 10703, 10712, 10715, 10720, 10724, 10727, 10730, 10735, 10734, 10740, 10743, 10746, 10748, 10749, 10754, 10758, 10764, 10768]
 ```
 
-2026-11-02 10,660 → 2026-12-05 10,764（+104）
+2026-11-06 10,627 → 2026-12-06 10,768（+141）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `bf4bfbf8f040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6890c45f173e` · [字段定义](../../DATASET.md)*

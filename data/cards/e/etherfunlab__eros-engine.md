@@ -1,6 +1,6 @@
 # etherfunlab/eros-engine
 
-⭐ 78 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
+⭐ 78 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
 
 **Rust 编写的 AI 伴侣有状态核心引擎：记忆与关系建模**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "etherfunlab/eros-engine 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-03", "2026-12-05"]
+    title "etherfunlab/eros-engine 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-03", "2026-12-06"]
     y-axis "stars" 65 --> 80
-    line [74, 66, 77, 78, 79, 78, 78]
+    line [66, 77, 78, 79, 78, 78]
 ```
 
-2026-11-02 74 → 2026-12-05 78（+4）
+2026-11-06 66 → 2026-12-06 78（+12）
 
 
 ---

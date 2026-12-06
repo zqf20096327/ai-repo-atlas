@@ -1,6 +1,6 @@
 # Scottcjn/mlx-power8
 
-⭐ 59 · C++ · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/mlx-power8) · [官网](https://rustchain.org) · 组织维护
+⭐ 60 · C++ · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Scottcjn/mlx-power8) · [官网](https://rustchain.org) · 组织维护
 
 **将 Apple MLX 移植到 POWER8/x86 Linux 的 SIMD 后端适配层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/mlx-power8 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-06"]
     y-axis "stars" 58 --> 64
-    line [63, 61, 60, 59, 59]
+    line [63, 61, 60, 59, 60]
 ```
 
-2026-10-31 63 → 2026-12-05 59（-4）
+2026-11-01 63 → 2026-12-06 60（-3）
 
 
 ---

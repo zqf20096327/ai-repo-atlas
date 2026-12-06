@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BlandaLin/pinhao 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    title "BlandaLin/pinhao 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-03 6 → 2026-12-05 7（+1）
+2026-12-03 6 → 2026-12-06 7（+1）
 
 
 ---

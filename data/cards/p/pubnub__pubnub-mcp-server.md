@@ -45,12 +45,12 @@ PubNub 官方维护的 Model Context Protocol 服务器，把 20+ 语言的 SDK 
 ```mermaid
 xychart-beta
     title "pubnub/pubnub-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-02 33 → 2026-12-05 33（+0）
+2026-11-06 33 → 2026-12-06 33（+0）
 
 
 ---

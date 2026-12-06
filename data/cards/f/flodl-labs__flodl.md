@@ -1,6 +1,6 @@
 # flodl-labs/flodl
 
-⭐ 63 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/flodl-labs/flodl) · [官网](https://flodl.dev) · 组织维护
+⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/flodl-labs/flodl) · [官网](https://flodl.dev) · 组织维护
 
 **面向 Rust 开发者的 libtorch 深度学习训练框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flodl-labs/flodl 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-02 63 → 2026-12-05 63（+0）
+2026-11-06 63 → 2026-12-06 63（+0）
 
 
 ---

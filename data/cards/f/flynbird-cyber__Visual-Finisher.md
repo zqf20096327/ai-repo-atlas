@@ -41,6 +41,18 @@
 > L11: 1. **Install.** If you are updating, save any temporary results you want to keep before closing ComfyUI. Move only 
 > L15: 5. **Post-process.** Select a thumbnail and click **✦ Run Post-Processing**. When it finishes, use **Before** and *
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flynbird-cyber/Visual-Finisher 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-05 6 → 2026-12-06 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a04a4cc9b7fa` · [字段定义](../../DATASET.md)*

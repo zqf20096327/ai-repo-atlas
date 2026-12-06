@@ -1,6 +1,6 @@
 # csabatatrai-ulx/hermes-rocketchat-team-gateway
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/csabatatrai-ulx/hermes-rocketchat-team-gateway) · [官网](https://csabatatrai-ulx.github.io/hermes-rocketchat-team-gateway/) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/csabatatrai-ulx/hermes-rocketchat-team-gateway) · [官网](https://csabatatrai-ulx.github.io/hermes-rocketchat-team-gateway/) · 组织维护
 
 **让 Hermes Agent 在 Rocket.Chat 团队房间中安全协作的适配器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "csabatatrai-ulx/hermes-rocketchat-team-gateway 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-11", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-11 3 → 2026-12-05 3（+0）
+2026-11-11 3 → 2026-12-06 4（+1）
 
 
 ---

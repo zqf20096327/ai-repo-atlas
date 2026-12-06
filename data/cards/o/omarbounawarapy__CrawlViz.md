@@ -40,6 +40,18 @@
 > L18: A structural crawl (breadth-first from a seed page) has no notion of *meaning*. Starting from "Black Hole" on Wikip
 > L130: |Relevance / expansion|LLM via OpenRouter, OpenAI, Anthropic, Gemini, NVIDIA, or Groq (`aiohttp`-based client)|Sel
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "omarbounawarapy/CrawlViz 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-05 11 → 2026-12-06 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1036074f1481` · [字段定义](../../DATASET.md)*

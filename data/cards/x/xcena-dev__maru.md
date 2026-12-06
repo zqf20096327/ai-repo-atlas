@@ -1,6 +1,6 @@
 # xcena-dev/maru
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
 
 **面向 LLM 推理的 CXL/RDMA 共享内存 KV 缓存存储引擎**
 
@@ -45,13 +45,13 @@ Maru 是构建在 CXL 或 RDMA 共享内存池上的 KV cache 存储引擎，供
 
 ```mermaid
 xychart-beta
-    title "xcena-dev/maru 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 64 --> 69
-    line [67, 65, 67, 68, 68]
+    title "xcena-dev/maru 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 64 --> 70
+    line [65, 67, 68, 69]
 ```
 
-2026-11-02 67 → 2026-12-05 68（+1）
+2026-11-06 65 → 2026-12-06 69（+4）
 
 
 ---

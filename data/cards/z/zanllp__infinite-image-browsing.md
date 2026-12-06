@@ -1,10 +1,10 @@
 # zanllp/infinite-image-browsing
 
-⭐ 1,382 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zanllp/infinite-image-browsing) · 个人维护 · 中文 README
+⭐ 1,383 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zanllp/infinite-image-browsing) · 个人维护 · 中文 README
 
-**给 AI 生图用户管理图片/视频库并按语义整理检索**
+**AI 绘图产物图片/视频管理器：浏览、检索与语义整理**
 
-一个图片/视频管理应用，以独立程序、SD-webui 扩展或 Python 库形式运行，可读取 SD-webui、ComfyUI、Fooocus、NovelAI、StableSwarmUI、Invoke.AI 等工具生成的元数据。核心功能包括缩略图浏览、文件树操作、标签检索与收藏、生成趋势统计、TikTok 式浏览、重复/近似图检测、变体分组，以及基于 AI embedding 的 Smart Organize 自动整理（需配置 OPENAI_BASE_URL/API_KEY）。提供 Windows/macOS 桌面安装包与 macOS 未签名构建说明。
+面向 AI 生成图像工作流的图片与视频管理应用：以缩略图网格、文件树、TikTok 式竖滑等方式浏览，读取 Stable Diffusion web UI、ComfyUI、Fooocus、NovelAI 等工具写入的生成元数据并转为可检索标签，支持去重图发现、基于 prompt 的变体分组与统计视图。AI 功能集中在 Smart Organize：用嵌入做语义聚类并自动生成文件夹名。三种使用形态：SD-webui 扩展、Python 独立运行、桌面安装包。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 读取多种 AI 生图工具的元数据（SD-webui/ComfyUI/Fooocus/NovelAI 等）
-- Smart Organize：AI embedding 语义聚类并自动生成文件夹名，可预览后执行
-- 按内容检测重复与近似图片，增量后台计算哈希
-- 提供独立运行、SD-webui 扩展、桌面应用三种使用方式
+- 读取 SD-webui/ComfyUI/Fooocus/NovelAI/StableSwarmUI 等工具的生成元数据
+- Smart Organize：基于嵌入的语义聚类与 AI 生成的文件夹命名
+- 按内容查找重复与近似重复图片，增量后台任务
+- 三种形态：SD-webui 扩展、Python 独立运行、Windows/macOS 桌面包
 
 ## 适用场景
 
-- 整理 Stable Diffusion / ComfyUI 等工具生成的大量图片
-- 按提示词、模型、Lora 等标签精确检索图片库
-- 查找并清理重复或近似重复的生成图片
-- 远程服务器上的图片/视频预览与文件管理
+- 管理 SD-webui、ComfyUI 等产出的海量图片并按标签检索
+- 整理生成图文件夹：按语义聚类自动归档并预览再执行
+- 查找重复/近似重复图和同一 prompt 的参数变体
+- 在远程服务器上浏览与传输图片/视频文件
 
 ## 场景标签
 
-`图像视频处理` `语义搜索` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "zanllp/infinite-image-browsing 星数(近 14 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 1362 --> 1383
-    line [1368, 1363, 1369, 1372, 1373, 1374, 1377, 1376, 1377, 1378, 1379, 1380, 1382, 1382]
+    title "zanllp/infinite-image-browsing 星数(近 13 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 1361 --> 1385
+    line [1363, 1369, 1372, 1373, 1374, 1377, 1376, 1377, 1378, 1379, 1380, 1382, 1383]
 ```
 
-2026-11-02 1,368 → 2026-12-05 1,382（+14）
+2026-11-06 1,363 → 2026-12-06 1,383（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `075e910fe944` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `800722a2810f` · [字段定义](../../DATASET.md)*

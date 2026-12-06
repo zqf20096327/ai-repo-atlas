@@ -1,59 +1,58 @@
 # theBGuy/GitDesktop
 
-⭐ 257 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/theBGuy/GitDesktop) · [官网](https://gitdesktop.app) · 个人维护
+⭐ 258 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/theBGuy/GitDesktop) · [官网](https://gitdesktop.app) · 个人维护
 
-**面向开发者的 AI 原生键盘优先 Git 桌面客户端**
+**面向开发者的键盘优先 Git 桌面客户端，集成 PR/CI/AI 工作流**
 
-基于 Tauri 2 与 React 19 的跨平台 Git 桌面客户端，覆盖 GitHub、GitLab、Bitbucket 三大托管的 PR/MR、CI 与仓库管理，并通过 gh CLI 访问 GitHub。AI 功能贯穿提交信息生成、代码评审、CI 调试与编码代理编排（Claude Code、Codex、Copilot、opencode），支持本地模型与多提供商，且提供一键隐藏全部 AI 界面的开关。支持交互式 rebase、本地 PR、worktree 管理等深度 git 工具。
+基于 Tauri 2 与 React 19 构建的开源 Git 桌面客户端，覆盖暂存、diff、分支、历史等 git 操作，并将 GitHub、GitLab、Bitbucket 的 PR/MR、CI、issue 流程纳入应用内，另提供离线本地 PR 与 GitHub Actions 管理面板。所有 GitHub 访问经由 `gh` CLI 完成且不存储 token，核心 git 操作依赖系统 `git`。AI 功能贯穿提交信息、评审与 CI 调试，可通过单一开关整体隐藏。支持 Windows/macOS/Linux 安装包、Homebrew 与源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 三大托管平台 PR 生命周期管理与离线本地 PR
-- AI 提交信息、迭代式 AI 评审与 CI 调试
-- 编码代理在隔离 worktree/容器中运行并可审查每次编辑
-- 双向 MCP：接入自有服务器或以只读方式暴露仓库给 Claude Desktop/Cursor
+- 应用内完成 PR 评审、评论、批准与合并，支持离线本地 PR
+- 统一收件箱聚合 GitHub/GitLab/Bitbucket 的 PR、评审请求与 issue
+- 支持将任务交给 Claude Code、Codex、Copilot、opencode 在隔离 worktree/容器中执行
+- 双向 MCP：接入自有服务器，或将仓库只读暴露给 Claude Desktop/Cursor/Claude Code
 
 ## 适用场景
 
-- 在应用内完成跨平台 PR 评审、合并与 CI 跟踪
-- 用 AI 生成提交信息与 PR 描述
-- 将任务交给编码代理并在隔离环境中审查其产出
-- 键盘驱动的日常 Git 操作工作流
+- 在一个桌面应用中管理三个代码托管平台的 PR 与 CI
+- 在隔离 worktree 中运行编码 agent 并审阅其每次改动
+- 需要离线创建本地 PR 对比两个分支的场景
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  An AI-native, keyboard-first Git desktop client
 > L20: AI runs through commits, reviews, and CI debugging, with the provider you
-> L59: - **Coding agents with guardrails**: hand tasks to
+> L21: choose (local models included). It's also optional: one switch hides every AI
+> L22: surface, leaving a keyboard-first Git client.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "theBGuy/GitDesktop 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 237 --> 258
-    line [242, 238, 247, 248, 249, 251, 252, 253, 254, 256, 257]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 236 --> 260
+    line [238, 247, 248, 249, 251, 252, 253, 254, 256, 257, 258]
 ```
 
-2026-11-02 242 → 2026-12-05 257（+15）
+2026-11-06 238 → 2026-12-06 258（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a915025198bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `48fb14eea518` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # uiautodev/issuekiller
 
-⭐ 3 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/uiautodev/issuekiller) · 组织维护 · 中文 README
+⭐ 3 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/uiautodev/issuekiller) · 组织维护 · 中文 README
 
 **看板式守护进程：从 GitHub issue 驱动编码 agent 自动开 PR 并合并**
 
@@ -40,6 +40,18 @@
 > L7: Watch GitHub issues and let a coding agent (opencode, Claude Code, Codex,
 > L9: squash-merge them, driven entirely from issue comments.
 > L64: - **Multi-repo, no cross-blocking.** Each repository has its own agent, model,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uiautodev/issuekiller 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

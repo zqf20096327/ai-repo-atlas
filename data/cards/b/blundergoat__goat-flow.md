@@ -1,6 +1,6 @@
 # blundergoat/goat-flow
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/blundergoat/goat-flow) · [官网](https://goat-flow.com) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/blundergoat/goat-flow) · [官网](https://goat-flow.com) · 个人维护
 
 **给 AI 编程 agent 的 harness 工程系统与本地仪表盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "blundergoat/goat-flow 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "blundergoat/goat-flow 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 31 --> 34
-    line [32, 33, 32, 32]
+    line [33, 32, 32]
 ```
 
-2026-11-02 32 → 2026-12-05 32（+0）
+2026-11-06 33 → 2026-12-06 32（-1）
 
 
 ---

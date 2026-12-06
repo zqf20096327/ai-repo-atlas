@@ -1,6 +1,6 @@
 # lufox-digital/t3x-cowriter
 
-⭐ 10 · PHP · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/t3x-cowriter)
+⭐ 10 · PHP · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/lufox-digital/t3x-cowriter)
 
 **为 TYPO3 编辑者提供 CKEditor 内 AI 写作辅助的扩展**
 
@@ -40,6 +40,18 @@
 > L25: AI-powered content assistant for TYPO3 CKEditor - write better content with help from AI.
 > L43: - **Multi-Provider Support**: Works with all LLM providers supported by nr-llm (OpenAI, Claude, Gemini, etc.)
 > L54: - TYPO3 v13.4 LTS or v14.3 LTS
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/t3x-cowriter 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
 
 
 ---

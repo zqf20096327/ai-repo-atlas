@@ -1,6 +1,6 @@
 # getyak/leafhour
 
-⭐ 21 · JavaScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/getyak/leafhour) · [官网](https://leafhour.com) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/getyak/leafhour) · [官网](https://leafhour.com) · 个人维护 · 中文 README
 
 **开源个人阅读 agent：在书页上提问并溯源回原文**
 
@@ -40,6 +40,18 @@
 
 > L3:  An open-source reading agent for the books you want to finish.
 > L55: - **MCP gives an agent book tools.** Read the table of contents and chapters, search the original text, and retriev
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getyak/leafhour 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 17 --> 68
+    line [21, 64]
+```
+
+2026-12-05 21 → 2026-12-06 64（+43）
 
 
 ---

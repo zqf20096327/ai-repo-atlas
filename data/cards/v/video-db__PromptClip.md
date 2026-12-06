@@ -43,6 +43,18 @@
 > L44: * 🔍 Prompt that video in natural language with queries like `Show funny moments in the video`
 > L71: - **Install dependencies:** Run `pip install -r requirements.txt` in your terminal.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "video-db/PromptClip 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 181 --> 183
+    line [182, 182]
+```
+
+2026-12-05 182 → 2026-12-06 182（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a573419d2a07` · [字段定义](../../DATASET.md)*

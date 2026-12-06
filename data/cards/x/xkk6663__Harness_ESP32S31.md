@@ -1,6 +1,6 @@
 # xkk6663/Harness_ESP32S31
 
-⭐ 12 · C · 推送 2026-11-12 · [GitHub](https://github.com/xkk6663/Harness_ESP32S31) · [官网](https://xkk6663.github.io/Harness_ESP32S31/) · 个人维护 · 中文 README
+⭐ 13 · C · 推送 2026-11-12 · [GitHub](https://github.com/xkk6663/Harness_ESP32S31) · [官网](https://xkk6663.github.io/Harness_ESP32S31/) · 个人维护 · 中文 README
 
 **ESP32-S31 开发板的多功能智能音箱固件（蓝牙音箱/副屏/对讲/OTA）**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "xkk6663/Harness_ESP32S31 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-26 10 → 2026-12-05 12（+2）
+2026-11-26 10 → 2026-12-06 13（+3）
 
 
 ---

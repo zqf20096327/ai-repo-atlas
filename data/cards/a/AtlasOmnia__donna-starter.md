@@ -1,6 +1,6 @@
 # AtlasOmnia/donna-starter
 
-⭐ 139 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/AtlasOmnia/donna-starter) · [官网](https://hermesagenttools.com/) · 组织维护
+⭐ 140 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/AtlasOmnia/donna-starter) · [官网](https://hermesagenttools.com/) · 组织维护
 
 **面向用户的开箱即用 Hermes Agent 预设档案（人设+72技能）**
 
@@ -44,13 +44,13 @@ Donna 是 Hermes Agent 的预配置 profile：包含一套固定人设（SOUL.md
 
 ```mermaid
 xychart-beta
-    title "AtlasOmnia/donna-starter 星数(近 13 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 134 --> 142
-    line [135, 136, 137, 138, 139, 138, 140, 141, 140, 139, 140, 139, 139]
+    title "AtlasOmnia/donna-starter 星数(近 12 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 135 --> 142
+    line [136, 137, 138, 139, 138, 140, 141, 140, 139, 140, 139, 140]
 ```
 
-2026-10-31 135 → 2026-12-05 139（+4）
+2026-11-01 136 → 2026-12-06 140（+4）
 
 
 ---

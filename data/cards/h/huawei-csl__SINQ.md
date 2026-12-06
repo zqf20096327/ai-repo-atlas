@@ -1,6 +1,6 @@
 # huawei-csl/SINQ
 
-⭐ 639 · Python · Apache-2.0 · 推送 2026-05-08 · [GitHub](https://github.com/huawei-csl/SINQ) · [官网](https://www.arxiv.org/abs/2509.22944) · 组织维护 · 中文 README
+⭐ 638 · Python · Apache-2.0 · 推送 2026-05-08 · [GitHub](https://github.com/huawei-csl/SINQ) · [官网](https://www.arxiv.org/abs/2509.22944) · 组织维护 · 中文 README
 
 **面向 LLM 的免校准低比特量化方法库，压缩模型并保持精度**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "huawei-csl/SINQ 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-05"]
+    title "huawei-csl/SINQ 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-06"]
     y-axis "stars" 634 --> 640
-    line [636, 635, 637, 638, 639, 639]
+    line [635, 637, 638, 639, 638]
 ```
 
-2026-11-02 636 → 2026-12-05 639（+3）
+2026-11-06 635 → 2026-12-06 638（+3）
 
 
 ---

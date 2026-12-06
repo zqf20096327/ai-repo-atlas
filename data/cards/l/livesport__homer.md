@@ -1,6 +1,6 @@
 # livesport/homer
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/livesport/homer) · [官网](https://livesport.github.io/homer/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **编码 Agent 的后台运行编排平台：队列、锁、花费上限与人工介入**
 
@@ -11,7 +11,7 @@ Homer（Hub for Orchestrating Managed Execution Runs）是一个用于运行无�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

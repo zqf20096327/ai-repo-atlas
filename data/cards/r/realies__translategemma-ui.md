@@ -1,6 +1,6 @@
 # realies/translategemma-ui
 
-⭐ 56 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/realies/translategemma-ui) · [官网](https://hub.docker.com/r/realies/translategemma-ui) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/realies/translategemma-ui) · [官网](https://hub.docker.com/r/realies/translategemma-ui) · 个人维护
 
 **自托管 Web 界面：通过 Ollama 本地运行 TranslateGemma 翻译模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "realies/translategemma-ui 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-15", "2026-11-23", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-15", "2026-11-23", "2026-12-06"]
     y-axis "stars" 52 --> 57
     line [53, 54, 55, 56, 56]
 ```
 
-2026-11-02 53 → 2026-12-05 56（+3）
+2026-11-06 53 → 2026-12-06 56（+3）
 
 
 ---

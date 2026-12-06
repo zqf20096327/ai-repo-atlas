@@ -1,6 +1,6 @@
 # opalacoderdev/OpalaTex
 
-⭐ 24 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/opalacoderdev/OpalaTex) · [官网](https://opalacoder.com) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/opalacoderdev/OpalaTex) · [官网](https://opalacoder.com) · 组织维护
 
 **带 AI 助手的本地 LaTeX 编辑器，支持本地编译与可选模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opalacoderdev/OpalaTex 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-11-02 25 → 2026-12-05 24（-1）
+2026-11-06 25 → 2026-12-06 24（-1）
 
 
 ---

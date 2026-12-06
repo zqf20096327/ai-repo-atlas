@@ -1,6 +1,6 @@
 # valentineRutto/OrbMotionKMPLibrary
 
-⭐ 11 · Kotlin · MIT · 推送 2026-11-19 · [GitHub](https://github.com/valentineRutto/OrbMotionKMPLibrary) · [官网](https://klibs.io/project/valentineRutto/OrbMotionKMPLibrary) · 个人维护
+⭐ 12 · Kotlin · MIT · 推送 2026-11-19 · [GitHub](https://github.com/valentineRutto/OrbMotionKMPLibrary) · [官网](https://klibs.io/project/valentineRutto/OrbMotionKMPLibrary) · 个人维护
 
 **面向 Android/iOS 开发者的 AI 活动指示动画 Compose 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "valentineRutto/OrbMotionKMPLibrary 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-21 10 → 2026-12-05 11（+1）
+2026-11-21 10 → 2026-12-06 12（+2）
 
 
 ---

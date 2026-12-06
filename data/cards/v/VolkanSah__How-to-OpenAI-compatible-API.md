@@ -1,6 +1,6 @@
 # VolkanSah/How-to-OpenAI-compatible-API
 
-⭐ 85 · PHP · MIT · 推送 2026-11-17 · [GitHub](https://github.com/VolkanSah/How-to-OpenAI-compatible-API) · [官网](https://github.com/VolkanSah/How-to-OpenAI-compatible-API/) · 个人维护
+⭐ 85 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/VolkanSah/How-to-OpenAI-compatible-API) · [官网](https://github.com/VolkanSah/How-to-OpenAI-compatible-API/) · 个人维护
 
 **面向任何 OpenAI 兼容 API 的无依赖 PHP 聊天挂件**
 
@@ -45,12 +45,12 @@ GPTChat 是一个极简的聊天组件（PHP + 原生 JS，无 Composer/npm/构�
 ```mermaid
 xychart-beta
     title "VolkanSah/How-to-OpenAI-compatible-API 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-05"]
+    x-axis ["2026-11-18", "2026-12-06"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-18 85 → 2026-12-05 85（+0）
+2026-11-18 85 → 2026-12-06 85（+0）
 
 
 ---

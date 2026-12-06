@@ -1,6 +1,6 @@
 # vultisig/vultisig-sdk
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vultisig/vultisig-sdk) · [官网](https://vultisig.com) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vultisig/vultisig-sdk) · [官网](https://vultisig.com) · 组织维护
 
 **面向 AI 代理与开发者的自托管 MPC 多链钱包 SDK/CLI**
 
@@ -46,12 +46,12 @@ TypeScript SDK 与 CLI，提供自托管 MPC 钱包能力：密钥分片、无�
 ```mermaid
 xychart-beta
     title "vultisig/vultisig-sdk 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-02 15 → 2026-12-05 15（+0）
+2026-11-06 15 → 2026-12-06 15（+0）
 
 
 ---

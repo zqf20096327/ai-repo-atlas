@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jekyllstein/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03", "2026-12-05"]
+    title "jekyllstein/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03", "2026-12-06"]
     y-axis "stars" 68 --> 75
-    line [71, 69, 72, 73, 74, 74]
+    line [69, 72, 73, 74, 74]
 ```
 
-2026-11-02 71 → 2026-12-05 74（+3）
+2026-11-06 69 → 2026-12-06 74（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # G36maid/moodle-mcp
 
-⭐ 30 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/G36maid/moodle-mcp) · [官网](https://moodle.ntnu.cc) · 个人维护 · 中文 README
+⭐ 31 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/G36maid/moodle-mcp) · [官网](https://moodle.ntnu.cc) · 个人维护 · 中文 README
 
 **让 AI agent 操作 Moodle 的 MCP 服务器，覆盖课程作业论坛成绩**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "G36maid/moodle-mcp 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-05"]
-    y-axis "stars" 22 --> 31
-    line [27, 23, 29, 30, 30]
+    title "G36maid/moodle-mcp 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-06"]
+    y-axis "stars" 22 --> 32
+    line [23, 29, 30, 31]
 ```
 
-2026-11-02 27 → 2026-12-05 30（+3）
+2026-11-06 23 → 2026-12-06 31（+8）
 
 
 ---

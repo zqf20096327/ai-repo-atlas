@@ -1,6 +1,6 @@
 # duanqy1995/juxta
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/duanqy1995/juxta) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/duanqy1995/juxta) · 个人维护 · 中文 README
 
 **BYOK 双语网页/字幕/PDF 翻译阅读 Chrome 扩展**
 
@@ -39,6 +39,18 @@ Chrome Manifest V3 浏览器扩展，提供三类翻译阅读能力：网页双�
 
 > L5: **Open-source BYOK bilingual translator & reader Chrome extension for Web Pages, YouTube & Netflix Subtitles, and PD
 > L15: Works out of the box with free machine translation, and unlocks full LLM capabilities with **OpenRouter, DeepSeek, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "duanqy1995/juxta 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
 
 
 ---

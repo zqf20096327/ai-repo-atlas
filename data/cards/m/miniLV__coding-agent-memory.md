@@ -1,6 +1,6 @@
 # miniLV/coding-agent-memory
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/miniLV/coding-agent-memory) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/miniLV/coding-agent-memory) · 个人维护 · 中文 README
 
 **把 Codex/Claude Code 本机会话编译成可审计 Markdown 记忆库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "miniLV/coding-agent-memory 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

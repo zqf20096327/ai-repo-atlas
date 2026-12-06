@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aravinda89/Retrieval-Augmented-Generation-RAG 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-18", "2026-11-27", "2026-12-05"]
+    title "Aravinda89/Retrieval-Augmented-Generation-RAG 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-18", "2026-11-27", "2026-12-05", "2026-12-06"]
     y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16]
+    line [13, 14, 15, 16, 16]
 ```
 
-2026-11-02 13 → 2026-12-05 16（+3）
+2026-11-06 13 → 2026-12-06 16（+3）
 
 
 ---

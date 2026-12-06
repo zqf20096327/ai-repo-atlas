@@ -1,6 +1,6 @@
 # umacloud/umadev
 
-⭐ 266 · Rust · MIT · 推送 2026-09-29 · [GitHub](https://github.com/umacloud/umadev) · [官网](https://umadev.goder.ai) · 组织维护 · 中文 README
+⭐ 267 · Rust · MIT · 推送 2026-09-29 · [GitHub](https://github.com/umacloud/umadev) · [官网](https://umadev.goder.ai) · 组织维护 · 中文 README
 
 **编排既有 AI 编码 CLI 的角色化团队式编码代理**
 
@@ -46,12 +46,12 @@ Rust 单二进制编码代理，自身不含模型端点，驱动 Claude Code、
 ```mermaid
 xychart-beta
     title "umacloud/umadev 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06"]
     y-axis "stars" 264 --> 268
-    line [265, 266, 267, 266, 265, 266, 266]
+    line [265, 266, 267, 266, 265, 266, 267]
 ```
 
-2026-11-02 265 → 2026-12-05 266（+1）
+2026-11-06 265 → 2026-12-06 267（+2）
 
 
 ---

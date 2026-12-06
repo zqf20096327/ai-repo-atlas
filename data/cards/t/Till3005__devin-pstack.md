@@ -1,6 +1,6 @@
 # Till3005/devin-pstack
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Till3005/devin-pstack) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Till3005/devin-pstack) · 个人维护
 
 **为 Devin 移植的 62 个工程 agent 技能与 2 个子代理配置**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Till3005/devin-pstack 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 36 --> 41
-    line [37, 40]
+    title "Till3005/devin-pstack 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 36 --> 43
+    line [37, 40, 42]
 ```
 
-2026-12-04 37 → 2026-12-05 40（+3）
+2026-12-04 37 → 2026-12-06 42（+5）
 
 
 ---

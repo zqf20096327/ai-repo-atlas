@@ -47,12 +47,12 @@ John Snow Labs 的入口库，提供统一 Python API 访问其 NLP 生态：一
 ```mermaid
 xychart-beta
     title "JohnSnowLabs/johnsnowlabs 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-02 78 → 2026-12-05 78（+0）
+2026-11-06 78 → 2026-12-06 78（+0）
 
 
 ---

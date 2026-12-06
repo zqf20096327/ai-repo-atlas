@@ -1,6 +1,6 @@
 # Wenaixi/dsh-superpower
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
 
 **DSH 插件：为 agent 运行时注入 15 个工程纪律技能，双语切换可开关**
 
@@ -44,13 +44,13 @@ obra/superpowers 的 DeepSeek Harness 移植插件，将 15 个工程方法论�
 
 ```mermaid
 xychart-beta
-    title "Wenaixi/dsh-superpower 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-05"]
+    title "Wenaixi/dsh-superpower 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-06"]
     y-axis "stars" 24 --> 34
-    line [26, 25, 29, 30, 29, 30, 31, 33, 33]
+    line [25, 29, 30, 29, 30, 31, 33, 33]
 ```
 
-2026-11-02 26 → 2026-12-05 33（+7）
+2026-11-06 25 → 2026-12-06 33（+8）
 
 
 ---

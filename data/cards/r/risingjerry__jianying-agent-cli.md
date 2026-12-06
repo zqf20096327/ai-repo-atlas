@@ -1,6 +1,6 @@
 # risingjerry/jianying-agent-cli
 
-⭐ 5 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/risingjerry/jianying-agent-cli) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/risingjerry/jianying-agent-cli) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex 等 agent 无 GUI 驱动剪映剪辑视频的 CLI**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "risingjerry/jianying-agent-cli 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "risingjerry/jianying-agent-cli 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-03 3 → 2026-12-05 5（+2）
+2026-12-03 3 → 2026-12-06 6（+3）
 
 
 ---

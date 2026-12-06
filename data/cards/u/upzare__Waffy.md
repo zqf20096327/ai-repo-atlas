@@ -1,6 +1,6 @@
 # upzare/Waffy
 
-⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/upzare/Waffy) · [官网](https://waffy.io) · 个人维护
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/upzare/Waffy) · [官网](https://waffy.io) · 个人维护
 
 **面向浏览器用户的 AI 助手扩展：摘要、写作、研究与自动化**
 
@@ -46,13 +46,13 @@ Waffy 是一款 Apache 2.0 许可的开源 Chrome/Chromium 浏览器扩展，提
 
 ```mermaid
 xychart-beta
-    title "upzare/Waffy 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 42 --> 60
-    line [43, 44, 45, 46, 52, 58, 59]
+    title "upzare/Waffy 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 41 --> 66
+    line [43, 44, 45, 46, 52, 58, 59, 64]
 ```
 
-2026-11-02 43 → 2026-12-05 59（+16）
+2026-11-06 43 → 2026-12-06 64（+21）
 
 
 ---

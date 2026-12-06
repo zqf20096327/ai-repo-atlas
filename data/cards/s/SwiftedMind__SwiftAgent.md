@@ -1,6 +1,6 @@
 # SwiftedMind/SwiftAgent
 
-⭐ 233 · Swift · MIT · 推送 2026-01-23 · [GitHub](https://github.com/SwiftedMind/SwiftAgent) · 个人维护
+⭐ 234 · Swift · MIT · 推送 2026-01-23 · [GitHub](https://github.com/SwiftedMind/SwiftAgent) · 个人维护
 
 **Swift 原生 SDK：帮开发者构建自主 AI Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SwiftedMind/SwiftAgent 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-05"]
-    y-axis "stars" 228 --> 234
-    line [230, 229, 231, 232, 233, 233]
+    title "SwiftedMind/SwiftAgent 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-06"]
+    y-axis "stars" 228 --> 235
+    line [229, 231, 232, 233, 234]
 ```
 
-2026-11-02 230 → 2026-12-05 233（+3）
+2026-11-06 229 → 2026-12-06 234（+5）
 
 
 ---

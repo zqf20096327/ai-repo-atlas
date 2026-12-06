@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 45,723 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 45,983 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**把多个订阅计划池化，供任意 agent 共用的本地网关**
+**把多个已付费 AI 订阅池化到本地网关，供任意 agent 复用**
 
-magpie 是一个本地网关应用：将用户已付费的各类订阅（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）、按量计费 key 和本地模型池化到 127.0.0.1:3425 的网关后，让任意 agent 通过改写其配置文件中的一个 key 来使用任意模型；配额耗尽时按路由组（smart/order/rotate/usage/pace 五种模式）在账号与模型间自动切换。网关支持 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议互译，含流式、工具调用与推理。另有隐私脱敏功能（默认关闭）：在本机把 prompt 中的密钥、邮箱等替换为占位符并在回复中还原。提供 GUI、TUI、CLI、Docker 与 Termux 形态。
+本地运行的聚合网关（127.0.0.1:3425），将用户已付费的订阅与 API key（Claude、ChatGPT、Copilot、GLM、Kimi 等）池化为统一 provider，供任意支持 base URL 的 agent 使用；网关在 OpenAI/Anthropic/Gemini 协议间转换，含流式、工具调用与推理。提供路由组（smart/order/rotate/usage/pace）、多账号故障转移、订阅发现、可选的本地隐私掩码，以及菜单栏/TUI/Web/CLI 形态。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ magpie 是一个本地网关应用：将用户已付费的各类订阅（Claude�
 
 ## 能力要点
 
-- 本地网关在 OpenAI/Anthropic/Gemini 协议间互译，含流式与工具调用
-- 五种路由组模式在账号与模型间自动故障转移
-- 订阅账号读取（claude/Codex 文件、Keychain）可一键关闭
-- 本机隐私脱敏：占位符替换与回复还原，内存持有不落盘
+- 本地网关翻译 OpenAI/Anthropic/Gemini 协议，含流式与工具调用
+- 路由组五种调度模式与多账号自动接管
+- 订阅账号发现：读取 Claude Code/Codex 本地登录凭证
+- 默认关闭的可选本地隐私掩码，密钥出机前替换、回复中还原
 
 ## 适用场景
 
-- 多个 agent 共享多份订阅，某份配额用完自动切换
-- 在 Claude Code 里用 ChatGPT 订阅的模型跑任务
-- 发送前在本机脱敏 prompt 中的密钥与个人信息
+- 多个订阅配额互为备份，一个用尽自动切换下一个
+- 让 Claude Code 使用 ChatGPT 或 GLM 编码计划的模型
+- 在本地对提示词中的密钥和敏感信息做掩码
 
 ## 场景标签
 
@@ -45,20 +45,20 @@ magpie 是一个本地网关应用：将用户已付费的各类订阅（Claude�
 
 > L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L113: > **Presets include** Anthropic · OpenAI · Google Gemini · Google Vertex AI · Amazon Bedrock (runtime and Mantle) 
+> L80:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:3425, which routes them thr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yetone/magpie 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 18183 --> 48226
-    line [27524, 20686, 32220, 33845, 34669, 35387, 36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739, 45268, 45723]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 18157 --> 48512
+    line [20686, 32220, 33845, 34669, 35387, 36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739, 45268, 45723, 45983]
 ```
 
-2026-11-02 27,524 → 2026-12-05 45,723（+18,199）
+2026-11-06 20,686 → 2026-12-06 45,983（+25,297）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e3e43dbe1f4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `01cd564a4169` · [字段定义](../../DATASET.md)*

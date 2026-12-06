@@ -1,6 +1,6 @@
 # Lorealm/Lorealm
 
-⭐ 14 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lorealm/Lorealm) · [官网](https://docs.lorealm.app/) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Lorealm/Lorealm) · [官网](https://docs.lorealm.app/) · 组织维护
 
 **可自托管的 LLM 聊天/角色扮演前端，逻辑随内容携带**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lorealm/Lorealm 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 11 --> 15
-    line [12, 14, 14]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 11 --> 16
+    line [12, 14, 15]
 ```
 
-2026-11-28 12 → 2026-12-05 14（+2）
+2026-11-28 12 → 2026-12-06 15（+3）
 
 
 ---

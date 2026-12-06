@@ -1,6 +1,6 @@
 # icelab-research/icelab
 
-⭐ 23 · JavaScript · 推送 2026-12-03 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
+⭐ 23 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
 
 **RaidZero 媒体可观测性产品的多语言客户端 SDK 集合**
 
@@ -41,13 +41,13 @@ Ice Lab 维护的 RaidZero 媒体可观测性产品的官方 SDK 仓库，提供
 
 ```mermaid
 xychart-beta
-    title "icelab-research/icelab 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-05"]
+    title "icelab-research/icelab 星数(近 6 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06"]
     y-axis "stars" 17 --> 24
-    line [18, 19, 21, 22, 23]
+    line [18, 19, 21, 22, 23, 23]
 ```
 
-2026-11-16 18 → 2026-12-05 23（+5）
+2026-11-16 18 → 2026-12-06 23（+5）
 
 
 ---

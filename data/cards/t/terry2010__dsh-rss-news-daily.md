@@ -1,6 +1,6 @@
 # terry2010/dsh-rss-news-daily
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/terry2010/dsh-rss-news-daily) · [官网](https://github.com/terry2010/dsh-rss-news-daily) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/terry2010/dsh-rss-news-daily) · [官网](https://github.com/terry2010/dsh-rss-news-daily) · 个人维护 · 中文 README
 
 **dsh 新闻插件：RSS 聚合订阅 + AI 每日精选与翻译**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "terry2010/dsh-rss-news-daily 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-05 3（+0）
+2026-12-04 3 → 2026-12-06 3（+0）
 
 
 ---

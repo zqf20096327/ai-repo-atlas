@@ -1,6 +1,6 @@
 # JackyST0/awesome-agent-skills
 
-⭐ 673 · JavaScript · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护
+⭐ 674 · JavaScript · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护
 
 **面向 AI 编程工具用户的 Agent Skills 精选目录**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "JackyST0/awesome-agent-skills 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 656 --> 674
-    line [666, 657, 667, 669, 668, 669, 670, 671, 673, 672, 673, 673]
+    title "JackyST0/awesome-agent-skills 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 656 --> 675
+    line [657, 667, 669, 668, 669, 670, 671, 673, 672, 673, 674]
 ```
 
-2026-11-02 666 → 2026-12-05 673（+7）
+2026-11-06 657 → 2026-12-06 674（+17）
 
 
 ---

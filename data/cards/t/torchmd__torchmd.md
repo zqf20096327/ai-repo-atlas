@@ -1,6 +1,6 @@
 # torchmd/torchmd
 
-⭐ 724 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/torchmd/torchmd) · 组织维护
+⭐ 725 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/torchmd/torchmd) · 组织维护
 
 **基于 PyTorch 的端到端分子动力学引擎，供力场与神经网络势研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "torchmd/torchmd 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-18", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 720 --> 725
-    line [721, 722, 723, 724, 724]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-18", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 720 --> 726
+    line [721, 722, 723, 724, 725]
 ```
 
-2026-11-02 721 → 2026-12-05 724（+3）
+2026-11-06 721 → 2026-12-06 725（+4）
 
 
 ---

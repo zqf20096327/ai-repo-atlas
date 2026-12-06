@@ -42,12 +42,12 @@ Vents 是由 Polyaxon 维护的开源 Python 库，提供连接目录（connecti
 ```mermaid
 xychart-beta
     title "polyaxon/vents 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-02 31 → 2026-12-05 31（+0）
+2026-11-06 31 → 2026-12-06 31（+0）
 
 
 ---

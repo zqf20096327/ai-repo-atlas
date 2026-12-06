@@ -1,6 +1,6 @@
 # shd101wyy/Yo
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/shd101wyy/Yo) · [官网](https://shd101wyy.github.io/Yo/) · 个人维护 · 中文 README
+⭐ 44 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/shd101wyy/Yo) · [官网](https://shd101wyy.github.io/Yo/) · 个人维护 · 中文 README
 
 **为 LLM 编写、人类可读而设计的编译型系统编程语言**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shd101wyy/Yo 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-05"]
+    title "shd101wyy/Yo 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-06"]
     y-axis "stars" 38 --> 45
-    line [41, 39, 41, 42, 44, 44]
+    line [39, 41, 42, 44, 44]
 ```
 
-2026-11-02 41 → 2026-12-05 44（+3）
+2026-11-06 39 → 2026-12-06 44（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # h5i-dev/NoCompiler
 
-⭐ 124 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/h5i-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
+⭐ 132 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/h5i-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
 **面向机器码的形式验证汇编框架，供系统/嵌入式开发者使用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "h5i-dev/NoCompiler 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 112 --> 125
-    line [113, 124]
+    title "h5i-dev/NoCompiler 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 112 --> 133
+    line [113, 124, 132]
 ```
 
-2026-12-04 113 → 2026-12-05 124（+11）
+2026-12-04 113 → 2026-12-06 132（+19）
 
 
 ---

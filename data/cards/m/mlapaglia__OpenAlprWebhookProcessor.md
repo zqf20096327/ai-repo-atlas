@@ -1,6 +1,6 @@
 # mlapaglia/OpenAlprWebhookProcessor
 
-⭐ 25 · C# · 推送 2026-11-29 · [GitHub](https://github.com/mlapaglia/OpenAlprWebhookProcessor) · [官网](https://ipcamtalk.com/threads/openalpr-webhook-processor-for-ip-cameras.53364/) · 个人维护
+⭐ 25 · C# · 推送 2026-12-05 · [GitHub](https://github.com/mlapaglia/OpenAlprWebhookProcessor) · [官网](https://ipcamtalk.com/threads/openalpr-webhook-processor-for-ip-cameras.53364/) · 个人维护
 
 **处理 OpenALPR webhooks 的车牌检测管理与摄像头叠加系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mlapaglia/OpenAlprWebhookProcessor 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-02 25 → 2026-12-05 25（+0）
+2026-11-06 25 → 2026-12-06 25（+0）
 
 
 ---

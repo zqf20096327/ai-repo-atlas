@@ -1,6 +1,6 @@
 # xiongsircool/aurora-rss-reader
 
-⭐ 134 · Dart · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/xiongsircool/aurora-rss-reader) · [官网](https://rss.526339.xyz) · 个人维护 · 中文 README
+⭐ 135 · Dart · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/xiongsircool/aurora-rss-reader) · [官网](https://rss.526339.xyz) · 个人维护 · 中文 README
 
 **AI 增强的跨平台 RSS 阅读器，支持摘要与多语言翻译**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiongsircool/aurora-rss-reader 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-05"]
+    title "xiongsircool/aurora-rss-reader 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-06"]
     y-axis "stars" 131 --> 136
-    line [134, 132, 134, 135, 134, 134]
+    line [132, 134, 135, 134, 135]
 ```
 
-2026-11-02 134 → 2026-12-05 134（+0）
+2026-11-06 132 → 2026-12-06 135（+3）
 
 
 ---

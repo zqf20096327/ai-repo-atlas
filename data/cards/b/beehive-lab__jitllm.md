@@ -1,6 +1,6 @@
 # beehive-lab/jitllm
 
-⭐ 306 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
+⭐ 305 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
 
 **JVM 上的 GPU LLM 推理与服务引擎，纯 Java 实现**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "beehive-lab/jitllm 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-05"]
+    title "beehive-lab/jitllm 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06"]
     y-axis "stars" 289 --> 307
-    line [292, 290, 295, 296, 297, 304, 305, 306, 306]
+    line [290, 295, 296, 297, 304, 305, 306, 305]
 ```
 
-2026-11-02 292 → 2026-12-05 306（+14）
+2026-11-06 290 → 2026-12-06 305（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlirezaShamsoshoara/RL-from-zero
 
-⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AlirezaShamsoshoara/RL-from-zero) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AlirezaShamsoshoara/RL-from-zero) · 个人维护
 
 **从零实现 13 种强化学习算法的 PyTorch 学习项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlirezaShamsoshoara/RL-from-zero 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-21 10 → 2026-12-05 13（+3）
+2026-11-21 10 → 2026-12-06 13（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # seeARMS/keystone
 
-⭐ 565 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
+⭐ 1,066 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
 
-**UniFi Protect 的免费虚拟 AI Key：本地模型提供搜索与识别**
+**自托管虚拟 AI Key，为 UniFi Protect 提供本地 AI 功能**
 
-作为软件形态的虚拟 AI Key（可选 AI Port）被 UniFi Protect 直接采用，替代 Ubiquiti 付费硬件。基于本地开放模型提供自然语言/照片搜索（Find Anything）、事件描述生成、人脸与车牌识别、第三方 ONVIF 摄像头的智能检测、语音转写，并映射到 Protect 原生标签与 Home Assistant/MQTT webhook。支持 Home Assistant OS、Docker Compose、Proxmox LXC 与 Debian/Ubuntu 安装；事件描述需外部视觉模型（Ollama 或 API）。声明为非官方社区项目，不含厂商固件或模型权重。
+以软件形式模拟 Ubiquiti 的 AI Key/AI Port 硬件，接入 UniFi Protect 后提供自然语言与图片搜索、事件描述、人脸与车牌识别、第三方 ONVIF 摄像头智能检测、语音转录等能力，全部在本地运行，无需云订阅。提供 Home Assistant OS 应用、Docker Compose、Proxmox LXC 与 Debian/Ubuntu 安装脚本多种部署方式；搜索默认可在 CPU 上运行，事件描述需另行配置 Ollama 或 API 视觉端点。声明为非官方社区项目，未经 Ubiquiti 认可。
 
 ## 筛选速览
 
@@ -20,28 +20,40 @@
 
 ## 能力要点
 
-- 在 Protect 原生搜索栏做自然语言与照片搜索，CPU 本地运行
-- 生成事件描述、人脸/车牌识别、9 种智能音频警报检测
-- 第三方 ONVIF 摄像头通过虚拟 AI Port 获得原生智能检测
-- 部署覆盖 Home Assistant OS、Docker Compose、Proxmox LXC、Debian/Ubuntu
+- 在 Protect 原生搜索栏中支持自然语言与参考照片检索，可在 CPU 上本地运行
+- 将摄像头事件生成具体文字描述，并映射到 Protect 内置标签与自动化
+- 虚拟 AI Port 可为最多 10 路 ONVIF 第三方摄像头提供人/车/动物/包裹等智能检测
+- 支持人脸识别、车牌识别与 9 种音频事件的本地转录
 
 ## 适用场景
 
-- 不给 Ubiquiti AI Key 付费，在自有设备上启用 Protect AI 功能
-- 让 Reolink/Amcrest 等 ONVIF 摄像头接入 Protect 智能检测
-- 把摄像头事件描述推送到 Home Assistant 做自动化
-- 在本地网络内搜索人脸、车牌、车辆等录像事件
+- 在自有硬件上获得 UniFi Protect 的语义搜索与事件描述功能
+- 让 Reolink/Amcrest 等第三方摄像头接入 Protect 的智能检测
+- 通过 webhook/MQTT 将事件描述发送到 Home Assistant
+- 本地识别人脸与车牌并归类到 Protect 的 Faces/Known Vehicles
 
 ## 场景标签
 
-`语音识别` `目标检测` · 领域:感知与多模态
+`语义搜索` `人脸识别` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L3: **A free, virtual AI Key and AI Port for UniFi Protect.**
 > L12: UniFi Protect's best AI features — plain-English search, detailed event descriptions, face and license plate recogn
 > L26: - **Plain-English & photo search (Find Anything)** — *on by default*
-> L29: - **Event descriptions** — *needs a vision model (Ollama or API)*
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seeARMS/keystone 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 515 --> 1116
+    line [565, 1066]
+```
+
+2026-12-05 565 → 2026-12-06 1,066（+501）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1578f3d3bab1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ae95e2bdd548` · [字段定义](../../DATASET.md)*

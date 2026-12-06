@@ -1,10 +1,10 @@
 # Dominic789654/awesome-deepseek-harness
 
-⭐ 453 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · 组织维护 · 中文 README
+⭐ 453 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · 组织维护 · 中文 README
 
-**DeepSeek Harness 插件/技能/MCP 生态策展清单**
+**DeepSeek Harness（DSH）插件与生态资源策展清单**
 
-面向 DeepSeek Harness（DSH）agent 运行时的社区生态目录，收录插件、技能、MCP server、profile/patch 层、编排器与 UI 等条目，分官方精选、官方仓库、Rules、Profiles 等类别组织，标注 star 数与团队推荐日期。README 提供以 npx 启动 DSH Web UI 及用 `dsh plugin add` 安装社区插件的快速上手命令，并说明插件仓库需带 #dsh GitHub topic 方可被发现收录，中英双语维护，接受社区 PR。
+面向 DeepSeek Harness 官方 agent 运行时的生态资源清单，按官方推荐、插件目录、Profiles 与补丁层等板块收录社区插件、技能、MCP 服务器、编排器与 UI。条目含星标数与推荐日期，收录标准要求仓库携带 #dsh GitHub topic 并可经 `dsh plugin add` 安装。清单由脚本自动更新近期新增条目，提供中英双语，接受 PR 投稿。安装命令（npx/dsh plugin）针对的是 DSH 本体及所列插件，清单自身无安装产物。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按插件/技能/MCP/编排器/UI/profile 层等类别组织的生态条目清单
-- 官方团队负责人 X 系列推荐的 Official Picks 条目与原文链接
-- 收录多个插件目录/市场站（dshfind、dsh-market、awesome-dsh-plugin）
-- 每 7 天自动生成新增条目区（脚本自动维护）
+- 按官方推荐/插件目录/Profiles 补丁层等板块组织生态条目
+- 收录条目要求携带 #dsh GitHub topic 以便索引
+- 每周新增条目由脚本自动生成，含星标与推荐日期
+- 官方团队负责人推荐系列条目并附原文链接
 
 ## 适用场景
 
-- 为 DSH 查找记忆、搜索、审批等社区插件
-- 插件作者了解 #dsh topic 规范并提交收录
-- 通过 profile/patch 层配置任务专用的 agent 运行形态
+- 为 DeepSeek Harness 查找记忆、搜索、规则注入等插件
+- 了解 DSH 插件生态的目录站与市场规模
+- 为 DSH 搭建任务专用的 profile/补丁层配置
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L12: > A curated list of **plugins, skills, MCP servers, patch/profile layers, orchestrators, aggregators & UIs** for **
 > L18: This list collects the best of that ecosystem. Contributions welcome — see Contributing.
-> L20: > **Tip for authors:** DeepSeek asks plugin repositories to carry the **`#dsh`** GitHub topic so they can be discov
+> L55: ## Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Dominic789654/awesome-deepseek-harness 星数(近 19 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 395 --> 458
-    line [412, 400, 423, 428, 431, 430, 432, 434, 435, 434, 435, 436, 441, 442, 444, 447, 449, 452, 453]
+    line [400, 423, 428, 431, 430, 432, 434, 435, 434, 435, 436, 441, 442, 444, 447, 449, 452, 453, 453]
 ```
 
-2026-11-02 412 → 2026-12-05 453（+41）
+2026-11-06 400 → 2026-12-06 453（+53）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ed0f45a51588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6ace68eabcd5` · [字段定义](../../DATASET.md)*

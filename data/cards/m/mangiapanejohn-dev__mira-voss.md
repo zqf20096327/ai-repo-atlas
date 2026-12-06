@@ -1,6 +1,6 @@
 # mangiapanejohn-dev/mira-voss
 
-⭐ 5 · HTML · 推送 2026-10-30 · [GitHub](https://github.com/mangiapanejohn-dev/mira-voss) · [官网](https://mangiapanejohn-dev.github.io/mira-voss/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **终端 AI 编码 agent（npm CLI），附带角色小说世界观**
 

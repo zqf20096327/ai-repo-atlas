@@ -1,6 +1,6 @@
 # sunsky007007-tech/sky-memo
 
-⭐ 149 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sunsky007007-tech/sky-memo) · 个人维护 · 中文 README
+⭐ 179 · C · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sunsky007007-tech/sky-memo) · 个人维护 · 中文 README
 
 **ESP32-S3 墨水屏口袋语音便签：录音转写并自动归档为日程/待办/笔记**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sunsky007007-tech/sky-memo 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 100 --> 153
-    line [104, 149]
+    title "sunsky007007-tech/sky-memo 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 97 --> 186
+    line [104, 149, 179]
 ```
 
-2026-12-04 104 → 2026-12-05 149（+45）
+2026-12-04 104 → 2026-12-06 179（+75）
 
 
 ---

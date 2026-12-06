@@ -1,6 +1,6 @@
 # ashlesh-t/cognirepo
 
-⭐ 16 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ashlesh-t/cognirepo) · [官网](https://ashlesh-t.github.io/cognirepo-site/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ashlesh-t/cognirepo) · [官网](https://ashlesh-t.github.io/cognirepo-site/) · 个人维护
 
 **AI 编码代理的本地记忆与仓库索引基础设施（MCP 工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashlesh-t/cognirepo 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-28", "2026-12-06"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-02 15 → 2026-12-05 16（+1）
+2026-11-06 15 → 2026-12-06 16（+1）
 
 
 ---

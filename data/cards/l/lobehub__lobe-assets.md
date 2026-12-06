@@ -46,12 +46,12 @@ LobeHub 维护的前端静态资源 monorepo，包含 10 个 npm 包：AI 模型
 ```mermaid
 xychart-beta
     title "lobehub/lobe-assets 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-02 27 → 2026-12-05 27（+0）
+2026-11-06 27 → 2026-12-06 27（+0）
 
 
 ---

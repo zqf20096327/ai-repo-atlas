@@ -1,6 +1,6 @@
 # mrviduus/textstack
 
-⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/mrviduus/textstack) · [官网](https://textstack.app/) · 个人维护
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mrviduus/textstack) · [官网](https://textstack.app/) · 个人维护
 
 **可接入自有 AI 助手的技术书阅读器（EPUB/PDF/FB2）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrviduus/textstack 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-18", "2026-12-05"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    title "mrviduus/textstack 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-18", "2026-12-06"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-02 30 → 2026-12-05 32（+2）
+2026-11-06 31 → 2026-12-06 33（+2）
 
 
 ---

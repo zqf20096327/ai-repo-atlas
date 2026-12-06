@@ -1,6 +1,6 @@
 # mistqkw/cl0udly-mobile
 
-⭐ 48 · Kotlin · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
+⭐ 84 · Kotlin · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
 
 **在 Android 手机上本地运行 OpenCode 服务端的 AI 编程代理客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mistqkw/cl0udly-mobile 星数(近 13 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 28 --> 49
-    line [29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 44, 47, 48]
+    title "mistqkw/cl0udly-mobile 星数(近 14 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 24 --> 89
+    line [29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 44, 47, 48, 84]
 ```
 
-2026-11-15 29 → 2026-12-05 48（+19）
+2026-11-15 29 → 2026-12-06 84（+55）
 
 
 ---

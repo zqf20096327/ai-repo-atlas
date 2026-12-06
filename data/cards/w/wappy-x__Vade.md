@@ -1,6 +1,6 @@
 # wappy-x/Vade
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/wappy-x/Vade) · [官网](https://vade.lol) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 NVIDIA DGX Spark 提供确定性本地 LLM 推理的 Rust 引擎**
 
@@ -11,7 +11,7 @@ Vade 是面向 NVIDIA DGX Spark（GB10）的推理引擎，用 Rust 从 GPU kern
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

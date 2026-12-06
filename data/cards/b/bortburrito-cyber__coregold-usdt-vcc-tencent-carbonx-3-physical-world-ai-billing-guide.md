@@ -44,13 +44,13 @@ README 为一篇使用教程，内容围绕 CoreGold 虚拟卡服务：以 USDT 
 
 ```mermaid
 xychart-beta
-    title "bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "bortburrito-cyber/coregold-usdt-vcc-tencent-carbonx-3-physical-world-ai-billing-guide 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 3 --> 15
-    line [4, 14]
+    line [4, 14, 14]
 ```
 
-2026-12-04 4 → 2026-12-05 14（+10）
+2026-12-04 4 → 2026-12-06 14（+10）
 
 
 ---

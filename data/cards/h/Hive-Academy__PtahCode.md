@@ -1,6 +1,6 @@
 # Hive-Academy/PtahCode
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护
 
 **Electron 桌面端 AI 编排中枢：统一调度 Claude、Codex 等编码 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hive-Academy/PtahCode 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-12-05"]
+    title "Hive-Academy/PtahCode 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-05", "2026-12-06"]
     y-axis "stars" 33 --> 37
-    line [34, 35, 36]
+    line [34, 35, 36, 36]
 ```
 
-2026-11-08 34 → 2026-12-05 36（+2）
+2026-11-08 34 → 2026-12-06 36（+2）
 
 
 ---

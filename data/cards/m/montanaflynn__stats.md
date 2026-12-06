@@ -1,6 +1,6 @@
 # montanaflynn/stats
 
-⭐ 3,035 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/montanaflynn/stats) · [官网](https://pkg.go.dev/github.com/montanaflynn/stats) · 个人维护
+⭐ 3,038 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/montanaflynn/stats) · [官网](https://pkg.go.dev/github.com/montanaflynn/stats) · 个人维护
 
 **给 Go 开发者的零依赖统计函数库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "montanaflynn/stats 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 3028 --> 3036
-    line [3031, 3030, 3029, 3030, 3031, 3030, 3031, 3032, 3035]
+    title "montanaflynn/stats 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3028 --> 3039
+    line [3031, 3030, 3029, 3030, 3031, 3030, 3031, 3032, 3035, 3038]
 ```
 
-2026-11-02 3,031 → 2026-12-05 3,035（+4）
+2026-11-06 3,031 → 2026-12-06 3,038（+7）
 
 
 ---

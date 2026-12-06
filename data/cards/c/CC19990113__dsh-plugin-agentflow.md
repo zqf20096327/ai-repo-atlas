@@ -1,6 +1,6 @@
 # CC19990113/dsh-plugin-agentflow
 
-⭐ 7 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/CC19990113/dsh-plugin-agentflow) · [官网](https://www.npmjs.com/package/dsh-plugin-agentflow) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DSH 插件：画布编排 agent 工作流生成对话命令**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，以可视化画布方式编排 agent 工作
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

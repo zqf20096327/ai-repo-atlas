@@ -1,10 +1,10 @@
 # chunkhound/chunkhound
 
-⭐ 1,469 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chunkhound/chunkhound) · [官网](https://chunkhound.ai) · 个人维护
+⭐ 1,469 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chunkhound/chunkhound) · [官网](https://chunkhound.ai) · 组织维护
 
-**给开发者的本地代码/Git 历史索引引擎，向 AI agent 输出带引用的研究结果**
+**本地优先的代码研究引擎，为 AI 代理提供带引证的代码检索**
 
-本地优先的代码研究引擎：通过 Tree-sitter 建立持久结构索引，结合正则精确检索与语义检索，覆盖当前代码、git 历史（commit/tag/branch/range）、网页与 PDF 等来源，返回带源引用的综合结果。通过 CLI 或 MCP（stdio/HTTP）将同一引擎暴露给上层 AI agent。正则检索无需任何 API key；语义检索需 embedding 提供方；深度研究需 LLM 与支持 rerank 的 embedding 提供方。数据库本地存储，MIT 许可，无平台许可或席位费。
+连接代码、git 历史、渲染网页与 PDF 文档的本地检索引擎，通过 CLI 或 MCP（stdio/HTTP）将带引证的研究结果交付给 AI 代理。核心机制：Tree-sitter 多语言结构索引 + 精确与语义检索结合，git diff 研究有硬性上限。数据库存储在本地，MIT 许可，无托管平台或按席位收费；regex 搜索无需任何 API key，语义/深度研究需嵌入与 LLM 提供商。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Tree-sitter 多语言结构索引：Python/JS/TS/Java/Go/Rust/C/C++ 等
-- git 历史检索：按 last-N commits、commit hash、tag、branch、range
-- 通过 MCP（stdio/HTTP）或 CLI 向 agent 输出带引用的研究结果
-- 正则检索无需 API key，可选本地 embedding/LLM 实现零代码外发
+- Tree-sitter 支持多语言结构索引（Python/JS/TS/Java/Go/Rust/C/C++ 等）
+- 通过 MCP over stdio/HTTP 将本地研究引擎暴露给 AI 代理
+- git 历史检索：按提交数/哈希/标签/分支/范围查询
+- 可选本地嵌入/重排/LLM 提供商实现零代码外传
 
 ## 适用场景
 
-- 在大型仓库/monorepo 中让 agent 基于同一代码索引回答架构问题
-- 理解大型 PR 或 release 的行为变更并起草 changelog
-- 安全敏感环境中做本地化（零代码外发）的语义代码搜索
-- 结合外部网页文档与本地代码溯源排查 bug
+- 在编辑大仓库前让代理理解认证等架构问题
+- 总结大型 PR 或版本的变更行为供评审
+- 排查 bug 时引入外部文档约束
+- 安全敏感环境的本地化代码问答
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "chunkhound/chunkhound 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 1454 --> 1470
-    line [1456, 1455, 1460, 1461, 1462, 1463, 1464, 1463, 1465, 1466, 1465, 1467, 1469]
+    line [1455, 1460, 1461, 1462, 1463, 1464, 1463, 1465, 1466, 1465, 1467, 1469, 1469]
 ```
 
-2026-11-02 1,456 → 2026-12-05 1,469（+13）
+2026-11-06 1,455 → 2026-12-06 1,469（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `06bbf0c9846d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7bd0148207eb` · [字段定义](../../DATASET.md)*

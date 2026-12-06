@@ -1,10 +1,10 @@
 # BitterSecurity/Decepticon
 
-⭐ 7,184 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
+⭐ 7,474 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
-**自主红队攻击链 Agent：侦察到提权横移全流程执行**
+**给红队的自主渗透测试 Agent：执行完整攻击链**
 
-以 Docker 栈交付的自主渗透测试 Agent：按杀伤链阶段组织 16 个专职 Agent，读取 OPPLAN 并在 Kali Linux 沙箱（独立 sandbox-net 网络）内执行命令，通过 tmux 持久会话驱动 msfconsole、sliver-client 等交互式工具。管理面常驻 LiteLLM、PostgreSQL、Neo4j、LangGraph，BloodHound CE、Sliver C2 等专用负载按需由编排器拉起。提供终端 CLI、pip 客户端 SDK（需指向运行时服务）与 MCP server 接入 Claude Code/Codex。需操作者批准目标与 RoE；托管版 Web 控制台属云产品。
+开源 CLI/TUI 形态的自主红队 Agent：读取经操作者授权的目标与 RoE，按杀伤链阶段组织 16 个专项 Agent（侦察、利用、提权、横向移动、C2 等），在 Kali Linux 沙箱的 tmux 持久会话中执行交互式命令。运行依赖 Docker Compose 启动的本地服务栈（LiteLLM、PostgreSQL、Neo4j、LangGraph），专项负载（BloodHound CE、Sliver C2、REA/Ghidra）按需启动。提供 pip SDK、MCP server 接入 Claude Code/Codex，附带 XBOW 基准结果。项目正在向 Rust 移植并准备桌面版。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 16 个按杀伤链阶段划分的专职 Agent，每个目标独立上下文窗口
-- tmux 持久交互式会话与自动提示检测，支持 msfconsole/sliver 等 C2 工具
-- 双网络隔离架构：管理面与 Kali 沙箱面分离
-- 分层模型配置（eco/max/test）与凭证感知的 provider 回退链
+- 16 个按杀伤链阶段组织的专项 Agent，每个目标独立上下文窗口
+- Kali 沙箱双网络隔离，tmux 持久会话支持交互式工具
+- 按凭证优先级构建的分层 provider 回退链，含 Ollama 本地模型
+- 可作为 pip 客户端 SDK 或 MCP server 被其他 agent 调用
 
 ## 适用场景
 
-- 对已授权目标执行侦察、利用、提权到横移的完整攻击链
-- 作为 SDK 构建自定义编排器或研究集成
-- 通过 MCP server 在 Claude Code/Codex 中调用红队能力
-- 用 XBOW 基准评测 AI 渗透 Agent 的表现
+- 在授权范围内执行自动化红队攻击链演练
+- 为编码 agent 接入渗透测试 MCP 工具
+- 以 Python SDK 构建自定义安全编排器
+- 对蓝队防御能力做持续性验证
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L152: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
-> L162: **Interactive shells, actually.** Real offensive tools are interactive (`msfconsole`, `sliver-client`, `evil-winrm
-> L178: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
+> L147: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
+> L189: **Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia N
+> L121: `decepticon` is a **client SDK**: it ships the agent factories, middleware, tools, and skills, and routes LLM call
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BitterSecurity/Decepticon 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 6350 --> 7259
-    line [6506, 6425, 6567, 6578, 6582, 6586, 6598, 6601, 6610, 6625, 6633, 6643, 6651, 6659, 6663, 6664, 6676, 6726, 6833, 6893, 6933, 6972, 7010, 7036, 7135, 7184]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 6321 --> 7578
+    line [6425, 6567, 6578, 6582, 6586, 6598, 6601, 6610, 6625, 6633, 6643, 6651, 6659, 6663, 6664, 6676, 6726, 6833, 6893, 6933, 6972, 7010, 7036, 7135, 7184, 7474]
 ```
 
-2026-11-02 6,506 → 2026-12-05 7,184（+678）
+2026-11-06 6,425 → 2026-12-06 7,474（+1,049）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `4f395ef9dc6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fbe56b1aa826` · [字段定义](../../DATASET.md)*

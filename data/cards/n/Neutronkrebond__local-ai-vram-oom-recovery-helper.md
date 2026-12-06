@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Neutronkrebond/local-ai-vram-oom-recovery-helper 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-02 20 → 2026-12-05 20（+0）
+2026-11-06 20 → 2026-12-06 20（+0）
 
 
 ---

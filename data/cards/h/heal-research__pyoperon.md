@@ -1,6 +1,6 @@
 # heal-research/pyoperon
 
-⭐ 84 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/heal-research/pyoperon) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/heal-research/pyoperon) · 组织维护
 
 **符号回归 C++ 框架 Operon 的 Python 绑定与 sklearn 接口**
 
@@ -44,13 +44,13 @@ Operon 是 Heal-Research（奥地利上奥地利应用科学大学）开发的 C
 
 ```mermaid
 xychart-beta
-    title "heal-research/pyoperon 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 82 --> 85
-    line [84, 83, 84, 84]
+    title "heal-research/pyoperon 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85]
 ```
 
-2026-11-02 84 → 2026-12-05 84（+0）
+2026-11-06 83 → 2026-12-06 85（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NexaEthos/nexa-bridge
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NexaEthos/nexa-bridge) · [官网](https://agora.nexaethos.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 NAT 后本地模型经 OpenAI 兼容代理接入 Nexa Agora**
 
@@ -11,7 +11,7 @@ Rust 工作区，在本地的模型服务器（vLLM/Ollama/LM Studio/llama.cpp�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

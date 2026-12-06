@@ -1,6 +1,6 @@
 # Nati-1995/Brain-Tumor-MRI-Classification
 
-⭐ 51 · Jupyter Notebook · 推送 2026-08-16 · [GitHub](https://github.com/Nati-1995/Brain-Tumor-MRI-Classification) · [官网](https://nati-1995.github.io/Brain-Tumor-MRI-Classification/) · 个人维护
+⭐ 52 · Jupyter Notebook · 推送 2026-08-16 · [GitHub](https://github.com/Nati-1995/Brain-Tumor-MRI-Classification) · [官网](https://nati-1995.github.io/Brain-Tumor-MRI-Classification/) · 个人维护
 
 **脑肿瘤 MRI 分类项目：检测与四分类，含 Grad-CAM 可解释性**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nati-1995/Brain-Tumor-MRI-Classification 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 43 --> 52
-    line [46, 44, 47, 46, 47, 48, 50, 51, 51]
+    title "Nati-1995/Brain-Tumor-MRI-Classification 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 43 --> 53
+    line [44, 47, 46, 47, 48, 50, 51, 52]
 ```
 
-2026-11-02 46 → 2026-12-05 51（+5）
+2026-11-06 44 → 2026-12-06 52（+8）
 
 
 ---

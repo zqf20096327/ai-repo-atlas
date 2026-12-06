@@ -45,12 +45,12 @@ Node.js CLI 工具 to-wordpress：检测 Jekyll/Hugo/Astro/WXR/Medium/DOCX 等 2
 ```mermaid
 xychart-beta
     title "f/to-wordpress 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-02 16 → 2026-12-05 16（+0）
+2026-11-06 16 → 2026-12-06 16（+0）
 
 
 ---

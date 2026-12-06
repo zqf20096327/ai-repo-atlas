@@ -1,6 +1,6 @@
 # krewbot-organization/LocalMuse
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
 
 **自托管的个人 AI 助手：数据留在你自己的机器上**
 
@@ -40,6 +40,18 @@ Krewbot 的开源代码（localmuse），包含服务器、Mac 与 iPhone 应用
 > L5: **`localmuse` is the open-source code for Krewbot**, a personal assistant you run yourself.
 > L10: in Docker. Only what a reply needs goes to the model you choose: a Claude subscription, or an Anthropic,
 > L68: - **The agent runs in an engine** (Claude Agent SDK or OpenCode) with Krewbot's tools over MCP. On a Mac
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "krewbot-organization/LocalMuse 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-05 5 → 2026-12-06 7（+2）
 
 
 ---

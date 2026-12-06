@@ -1,6 +1,6 @@
 # prince776/LLM-Tor
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/prince776/LLM-Tor) · [官网](https://llmtor.com) · 个人维护
+⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/prince776/LLM-Tor) · [官网](https://llmtor.com) · 个人维护
 
 **匿名使用公网 LLM API 的隐私代理层：盲签名+Tor 切断身份关联**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prince776/LLM-Tor 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-02 18 → 2026-12-05 18（+0）
+2026-11-06 18 → 2026-12-06 19（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/typescript-skills 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-05"]
+    title "microsoft/typescript-skills 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-05", "2026-12-06"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-28 12 → 2026-12-05 13（+1）
+2026-11-28 12 → 2026-12-06 13（+1）
 
 
 ---

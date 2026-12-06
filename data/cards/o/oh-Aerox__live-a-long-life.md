@@ -1,6 +1,6 @@
 # oh-Aerox/live-a-long-life
 
-⭐ 8 · Dart · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/oh-Aerox/live-a-long-life) · 个人维护 · 中文 README
+⭐ 8 · Dart · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/oh-Aerox/live-a-long-life) · 个人维护 · 中文 README
 
 **本地优先健康记录应用：聊天式记录饮食睡眠，病历单据结构化留存**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "oh-Aerox/live-a-long-life 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-12", "2026-12-03", "2026-12-06"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-11-12 7 → 2026-12-05 8（+1）
+2026-11-12 7 → 2026-12-06 8（+1）
 
 
 ---

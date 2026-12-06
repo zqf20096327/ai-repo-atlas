@@ -45,12 +45,12 @@ Self-SNE（Self-Supervised Noise Embeddings）以 PyTorch Lightning 库形式提
 ```mermaid
 xychart-beta
     title "jgraving/selfsne 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 159 --> 161
     line [160, 160]
 ```
 
-2026-11-02 160 → 2026-12-05 160（+0）
+2026-11-06 160 → 2026-12-06 160（+0）
 
 
 ---

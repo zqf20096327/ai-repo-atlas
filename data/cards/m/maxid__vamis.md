@@ -1,6 +1,6 @@
 # maxid/vamis
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/maxid/vamis) · [官网](https://maxid.github.io/vamis/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Vue 3 低代码运行时，用 YAML/JSON 配置生成页面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

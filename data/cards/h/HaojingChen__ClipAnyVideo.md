@@ -1,6 +1,6 @@
 # HaojingChen/ClipAnyVideo
 
-⭐ 7 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HaojingChen/ClipAnyVideo) · [官网](https://haojingchen.github.io/ClipAnyVideo/) · 个人维护 · 中文 README
+⭐ 8 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HaojingChen/ClipAnyVideo) · [官网](https://haojingchen.github.io/ClipAnyVideo/) · 个人维护 · 中文 README
 
 **让编码 agent 按流程替换视频中角色的操作规程**
 
@@ -39,6 +39,18 @@ ClipAnyVideo 是一套由编码 agent 执行的视频重铸（recast）流程：
 
 > L25: ClipAnyVideo is a procedure a coding agent follows from start to finish: cut the video into shots, draw character s
 > L86: 🔌 **Bring your provider.** Wan 3.0 through Alibaba Cloud DashScope or any OpenAI-compatible `/v1/videos` relay. Job
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HaojingChen/ClipAnyVideo 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-05 7 → 2026-12-06 8（+1）
 
 
 ---

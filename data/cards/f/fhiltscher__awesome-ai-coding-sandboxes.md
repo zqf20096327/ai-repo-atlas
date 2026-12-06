@@ -1,6 +1,6 @@
 # fhiltscher/awesome-ai-coding-sandboxes
 
-⭐ 34 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
+⭐ 35 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) · [官网](https://fhiltscher.github.io/awesome-ai-coding-sandboxes/) · 个人维护
 
 **面向 AI 编程 agent 的沙箱/隔离方案安全态势清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fhiltscher/awesome-ai-coding-sandboxes 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 26 --> 35
-    line [28, 27, 28, 29, 31, 32, 33, 34, 34]
+    title "fhiltscher/awesome-ai-coding-sandboxes 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 26 --> 36
+    line [27, 28, 29, 31, 32, 33, 34, 35]
 ```
 
-2026-11-02 28 → 2026-12-05 34（+6）
+2026-11-06 27 → 2026-12-06 35（+8）
 
 
 ---

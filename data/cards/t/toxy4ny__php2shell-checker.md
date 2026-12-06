@@ -1,6 +1,6 @@
 # toxy4ny/php2shell-checker
 
-⭐ 4 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/toxy4ny/php2shell-checker) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/toxy4ny/php2shell-checker) · 个人维护
 
 **给 Debian 12/13 服务器做 PHP/Brotli 包漏洞只读审计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "toxy4ny/php2shell-checker 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-12 3 → 2026-12-05 4（+1）
+2026-11-12 3 → 2026-12-06 5（+2）
 
 
 ---

@@ -45,13 +45,13 @@ Python 3.10+ 程序：实时监控 Polymarket 700+ 活跃市场（按交易量�
 
 ```mermaid
 xychart-beta
-    title "chaoleiyv/polymarket-whale-watcher 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "chaoleiyv/polymarket-whale-watcher 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 214 --> 220
-    line [216, 215, 219, 219]
+    line [215, 219, 219]
 ```
 
-2026-11-02 216 → 2026-12-05 219（+3）
+2026-11-06 215 → 2026-12-06 219（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Browser-bookmark-hub/Bookmark-Canvas
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Browser-bookmark-hub/Bookmark-Canvas) · 组织维护 · 中文 README
+⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Browser-bookmark-hub/Bookmark-Canvas) · 组织维护 · 中文 README
 
 **基于 JSON Canvas 的 Chrome/Edge 书签可视化画布管理器**
 
@@ -45,13 +45,13 @@ Manifest V3 浏览器扩展，将浏览器书签呈现为画布工作区：永�
 
 ```mermaid
 xychart-beta
-    title "Browser-bookmark-hub/Bookmark-Canvas 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-05"]
+    title "Browser-bookmark-hub/Bookmark-Canvas 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 10]
 ```
 
-2026-11-11 10 → 2026-12-05 11（+1）
+2026-11-11 10 → 2026-12-06 10（+0）
 
 
 ---

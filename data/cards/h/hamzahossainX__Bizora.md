@@ -41,6 +41,18 @@ Django/DRF 后端，提供规范化的业务数据管理、确定性身份解析
 > L10: operations groups. Provider transport requires owner adapters. BI, Graph, Configuration,
 > L82: The PostgreSQL verifier requires Docker. It uses a newly created local PostgreSQL 16/pgvector
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hamzahossainX/Bizora 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `017d8281db23` · [字段定义](../../DATASET.md)*

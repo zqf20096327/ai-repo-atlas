@@ -45,12 +45,12 @@ Sharp Research YouTube 频道配套的教学仓库，以 Jupyter 笔记本形式
 ```mermaid
 xychart-beta
     title "n84d/SharpEducation 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-02 55 → 2026-12-05 55（+0）
+2026-11-06 55 → 2026-12-06 55（+0）
 
 
 ---

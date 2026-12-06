@@ -1,6 +1,6 @@
 # Darna-Digital/reviewer
 
-⭐ 37 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Darna-Digital/reviewer) · [官网](https://reviewer.sh) · 组织维护
+⭐ 38 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Darna-Digital/reviewer) · [官网](https://reviewer.sh) · 组织维护
 
 **macOS 原生应用：查看 diff 并评审 AI 生成的代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Darna-Digital/reviewer 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
-    y-axis "stars" 30 --> 38
-    line [36, 31, 36, 37, 37]
+    title "Darna-Digital/reviewer 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
+    y-axis "stars" 30 --> 39
+    line [31, 36, 37, 38]
 ```
 
-2026-11-02 36 → 2026-12-05 37（+1）
+2026-11-06 31 → 2026-12-06 38（+7）
 
 
 ---

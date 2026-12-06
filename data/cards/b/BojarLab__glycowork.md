@@ -1,6 +1,6 @@
 # BojarLab/glycowork
 
-⭐ 106 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BojarLab/glycowork) · [官网](https://Bojarlab.github.io/glycowork) · 组织维护
+⭐ 106 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/BojarLab/glycowork) · [官网](https://Bojarlab.github.io/glycowork) · 组织维护
 
 **糖链数据科学 Python 包：解析、分析糖链及其生物学角色**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "BojarLab/glycowork 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-05"]
+    title "BojarLab/glycowork 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-06"]
     y-axis "stars" 102 --> 107
-    line [104, 103, 104, 105, 106, 106]
+    line [103, 104, 105, 106, 106]
 ```
 
-2026-11-02 104 → 2026-12-05 106（+2）
+2026-11-06 103 → 2026-12-06 106（+3）
 
 
 ---

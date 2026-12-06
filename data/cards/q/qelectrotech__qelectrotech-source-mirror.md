@@ -1,6 +1,6 @@
 # qelectrotech/qelectrotech-source-mirror
 
-⭐ 661 · C++ · GPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/qelectrotech/qelectrotech-source-mirror) · [官网](https://qelectrotech.org) · 组织维护
+⭐ 661 · C++ · GPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/qelectrotech/qelectrotech-source-mirror) · [官网](https://qelectrotech.org) · 组织维护
 
 **开源电气原理图 CAD 编辑器，绘制电气文档**
 
@@ -45,13 +45,13 @@ QElectroTech 是一款自由开源的桌面 CAD/CAE 应用，主打电气原理�
 
 ```mermaid
 xychart-beta
-    title "qelectrotech/qelectrotech-source-mirror 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "qelectrotech/qelectrotech-source-mirror 星数(近 7 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 648 --> 662
-    line [649, 651, 653, 657, 658, 661]
+    line [649, 651, 653, 657, 658, 661, 661]
 ```
 
-2026-11-29 649 → 2026-12-05 661（+12）
+2026-11-29 649 → 2026-12-06 661（+12）
 
 
 ---

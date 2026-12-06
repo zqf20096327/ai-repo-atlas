@@ -45,13 +45,13 @@ Julia 包，用于训练与采样受限玻尔兹曼机（RBM）这类概率生�
 
 ```mermaid
 xychart-beta
-    title "cossio/RestrictedBoltzmannMachines.jl 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "cossio/RestrictedBoltzmannMachines.jl 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 23 --> 26
-    line [24, 25]
+    line [24, 25, 25]
 ```
 
-2026-11-02 24 → 2026-12-05 25（+1）
+2026-11-06 24 → 2026-12-06 25（+1）
 
 
 ---

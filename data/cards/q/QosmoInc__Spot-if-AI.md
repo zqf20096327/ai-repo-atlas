@@ -44,12 +44,12 @@ Chrome 扩展，在 Spotify Web Player 页面显示歌曲由 Suno/Udio 等 AI �
 ```mermaid
 xychart-beta
     title "QosmoInc/Spot-if-AI 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-02 29 → 2026-12-05 29（+0）
+2026-11-06 29 → 2026-12-06 29（+0）
 
 
 ---

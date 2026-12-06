@@ -1,6 +1,6 @@
 # pipeshub-ai/mcp-server
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/pipeshub-ai/mcp-server) · [官网](https://docs.pipeshub.com/mcp/overview) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/pipeshub-ai/mcp-server) · [官网](https://docs.pipeshub.com/mcp/overview) · 组织维护
 
 **PipesHub 的远程 MCP 服务器：让 MCP 客户端接入企业搜索与 RAG**
 
@@ -45,12 +45,12 @@ PipesHub 官方的本地/远程 MCP 服务器组件包，通过 Streamable HTTP 
 ```mermaid
 xychart-beta
     title "pipeshub-ai/mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 17 → 2026-12-06 17（+0）
 
 
 ---

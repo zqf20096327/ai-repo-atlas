@@ -41,6 +41,18 @@
 > L25: |Claude 구독|내 PC의 Claude Code CLI 실행|작업 폴더에서 파일 읽기·수정·셸 실행|
 > L109: apps/server    Node + TypeScript. CLI 실행·API 호출 어댑터, 세션 저장, WebSocket 서버
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SID9-HoneyBee/honeybee-waggle 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `def369d19e9e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # donatienmigue/TeamBrain
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/donatienmigue/TeamBrain) · [官网](https://donatienmigue.github.io/TeamBrain/) · 个人维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/donatienmigue/TeamBrain) · [官网](https://donatienmigue.github.io/TeamBrain/) · 个人维护
 
 **面向团队 AI 编程 agent 的 Git 原生共享记忆系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "donatienmigue/TeamBrain 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-11-29", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-11-06", "2026-11-12", "2026-11-29", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-11-02 13 → 2026-12-05 16（+3）
+2026-11-06 13 → 2026-12-06 17（+4）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OPCchuhai/awesome-opc-chuhai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-05"]
+    title "OPCchuhai/awesome-opc-chuhai 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-06"]
     y-axis "stars" 3 --> 21
-    line [4, 20]
+    line [4, 20, 20]
 ```
 
-2026-11-26 4 → 2026-12-05 20（+16）
+2026-11-26 4 → 2026-12-06 20（+16）
 
 
 ---

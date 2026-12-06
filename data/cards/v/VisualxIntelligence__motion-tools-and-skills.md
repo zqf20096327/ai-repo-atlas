@@ -1,6 +1,6 @@
 # VisualxIntelligence/motion-tools-and-skills
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 个人维护
 
 **为 AI agent 做动态设计提供的技能、提示词与工具集合**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VisualxIntelligence/motion-tools-and-skills 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 3 --> 30
-    line [6, 5, 9, 10, 11, 12, 14, 15, 17, 22, 24, 25, 27, 28, 28]
+    title "VisualxIntelligence/motion-tools-and-skills 星数(近 14 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 3 --> 31
+    line [5, 9, 10, 11, 12, 14, 15, 17, 22, 24, 25, 27, 28, 29]
 ```
 
-2026-11-02 6 → 2026-12-05 28（+22）
+2026-11-06 5 → 2026-12-06 29（+24）
 
 
 ---

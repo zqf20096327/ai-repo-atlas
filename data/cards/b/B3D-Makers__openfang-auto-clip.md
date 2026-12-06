@@ -1,6 +1,6 @@
 # B3D-Makers/openfang-auto-clip
 
-⭐ 43 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/B3D-Makers/openfang-auto-clip) · 个人维护
+⭐ 120 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/B3D-Makers/openfang-auto-clip) · 个人维护
 
 **面向内容创作者的本地视频自动切片与竖版剪辑工具**
 
@@ -40,6 +40,18 @@
 
 > L42: **2. Listen.** Speech gets transcribed time-anchored text, so the understands not just what was said but exactly wh
 > L146: A: Yes — the entire runs on your own hardware with no subscription tier, no per-render metering, and no account ga
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "B3D-Makers/openfang-auto-clip 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 36 --> 127
+    line [43, 120]
+```
+
+2026-12-05 43 → 2026-12-06 120（+77）
 
 
 ---

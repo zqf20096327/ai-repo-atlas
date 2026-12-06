@@ -46,12 +46,12 @@ SAP 官方 CodeJam 工作坊材料，围绕 SAP Integration Suite 的 AI 功能�
 ```mermaid
 xychart-beta
     title "SAP-samples/ai-enabled-integrations-codejam 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-19", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-19", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-02 10 → 2026-12-05 11（+1）
+2026-11-06 10 → 2026-12-06 11（+1）
 
 
 ---

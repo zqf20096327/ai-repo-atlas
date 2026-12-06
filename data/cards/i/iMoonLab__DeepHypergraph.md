@@ -1,6 +1,6 @@
 # iMoonLab/DeepHypergraph
 
-⭐ 895 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/iMoonLab/DeepHypergraph) · [官网](https://deephypergraph.com/) · 组织维护 · 中文 README
+⭐ 896 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/iMoonLab/DeepHypergraph) · [官网](https://deephypergraph.com/) · 组织维护 · 中文 README
 
 **基于 PyTorch 的图与超图神经网络计算库**
 
@@ -46,12 +46,12 @@ DHG（DeepHypergraph）是基于 PyTorch 的深度学习库，面向图神经网
 ```mermaid
 xychart-beta
     title "iMoonLab/DeepHypergraph 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 892 --> 896
-    line [893, 894, 895, 895]
+    x-axis ["2026-11-06", "2026-11-15", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 892 --> 897
+    line [893, 894, 895, 896]
 ```
 
-2026-11-02 893 → 2026-12-05 895（+2）
+2026-11-06 893 → 2026-12-06 896（+3）
 
 
 ---

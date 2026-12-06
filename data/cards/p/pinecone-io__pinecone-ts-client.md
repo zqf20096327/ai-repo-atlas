@@ -44,13 +44,13 @@ Pinecone 官方维护的 TypeScript SDK，面向在服务端构建全文检索�
 
 ```mermaid
 xychart-beta
-    title "pinecone-io/pinecone-ts-client 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 277 --> 281
-    line [280, 279, 278, 278]
+    title "pinecone-io/pinecone-ts-client 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 277 --> 280
+    line [279, 278, 278]
 ```
 
-2026-11-02 280 → 2026-12-05 278（-2）
+2026-11-06 279 → 2026-12-06 278（-1）
 
 
 ---

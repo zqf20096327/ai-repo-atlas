@@ -45,13 +45,13 @@ Yantra 提供 CLI、MCP 服务器、playground 与 Python SDK：用户或编码 
 
 ```mermaid
 xychart-beta
-    title "niyankhadka/yantra 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
+    title "niyankhadka/yantra 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
     y-axis "stars" 6 --> 11
-    line [9, 7, 9, 10, 10]
+    line [7, 9, 10, 10]
 ```
 
-2026-11-02 9 → 2026-12-05 10（+1）
+2026-11-06 7 → 2026-12-06 10（+3）
 
 
 ---

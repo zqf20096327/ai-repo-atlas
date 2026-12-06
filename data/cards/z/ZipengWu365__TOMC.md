@@ -1,10 +1,10 @@
 # ZipengWu365/TOMC
 
-⭐ 265 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
+⭐ 265 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**为 MCP 编码助手提供上下文压缩与任务记忆的服务器**
+**为 Codex、Claude Code 等 MCP 客户端提供上下文压缩与任务记忆**
 
-以 MCP server 形式提供的任务型记忆压缩（TOMC）工具：从用户提供的项目历史与笔记中提取变化的键值事实，按预算压缩后交给助手的当前请求，使变更后的事实（如框架迁移的最终选择）能连同出处一起返回。提供 Claude Code 插件、Codex 安装包、通用 MCP 客户端源码安装与 Python API；笔记本地存于 SQLite，含 tomc doctor/try/erase 等命令。作者注明短历史收益有限、词面匹配可能漏改写表述、部分客户端未经真机验证、论文未公开。
+以 MCP server 形式运行的任务记忆与上下文压缩工具：对用户交给它的历史记录按预算压缩，保留变更事实的最新值并附来源行，未确定的值标记 STATE?；笔记以 sqlite 存于本地 ~/.tomc。默认预算保留 80%（10K 内）至 60%（1M），不低于 1,024 token。限制包括：不缩减客户端自身的对话、短历史收益约 10–20%、基于词面匹配而非语义。提供 Claude Code 插件、Codex 安装器、源码部署与 Python API 四种接入方式，README 自述为 research preview。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- prepare_context 将历史压缩为含最新值与出处的消息
-- 本地 SQLite 存储笔记，提供 forget_memory 与 erase-all 清除
-- 提供离线回归题集与 make reproduce 复现路径
-- 默认预算随历史规模从 80% 滑动至 60%，下限 1,024 tokens
+- 变更事实仅返回最新值并附来源行，未确定值标记 STATE?
+- 默认预算随历史长度滑动（80%→60%），含离线自测 144 题
+- 支持 Claude Code 插件、Codex 安装器、任意 MCP 客户端与 Python API
+- 本地 sqlite 存储，提供 forget_memory 与 erase-all 数据清除命令
 
 ## 适用场景
 
-- 多轮框架迁移后让助手拿到最新决策而非旧版本
-- 在 Codex 与 Claude Code 之间延续保存的任务笔记
-- 长项目历史下降低发送给模型的输入 token
+- 让 AI 助手在新会话中保留项目决策的最新版本
+- 压缩长项目聊天历史以减少模型请求输入
+- 在 Codex 与 Claude Code 之间共享已保存的任务笔记
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L5: ZipengWu365/TOMC MCP server
 > L23: 1. **It does not shrink the chat your assistant is already having.** Claude Code and Codex manage their own chat. T
-> L54: ### Any MCP client (Cursor, Claude Desktop, WorkBuddy, TRAE …)
+> L30: ## Install
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ZipengWu365/TOMC 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
     y-axis "stars" 198 --> 271
-    line [264, 204, 264, 265]
+    line [204, 264, 265, 265]
 ```
 
-2026-11-02 264 → 2026-12-05 265（+1）
+2026-11-06 204 → 2026-12-06 265（+61）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7b2dcefd3e5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `27a9dbc0ec49` · [字段定义](../../DATASET.md)*

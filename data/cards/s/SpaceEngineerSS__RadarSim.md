@@ -1,6 +1,6 @@
 # SpaceEngineerSS/RadarSim
 
-⭐ 29 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SpaceEngineerSS/RadarSim) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SpaceEngineerSS/RadarSim) · 个人维护
 
 **面向教学与科研的开源雷达仿真器，含电子对抗与跟踪**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SpaceEngineerSS/RadarSim 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 26 --> 30
-    line [28, 27, 28, 29, 29]
+    title "SpaceEngineerSS/RadarSim 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 30]
 ```
 
-2026-11-02 28 → 2026-12-05 29（+1）
+2026-11-06 27 → 2026-12-06 30（+3）
 
 
 ---

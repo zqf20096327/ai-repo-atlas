@@ -1,6 +1,6 @@
 # catalyst-team/catalyst
 
-⭐ 3,389 · Python · Apache-2.0 · 推送 2026-07-08 · [GitHub](https://github.com/catalyst-team/catalyst) · [官网](https://catalyst-team.com) · 组织维护
+⭐ 3,390 · Python · Apache-2.0 · 推送 2026-07-08 · [GitHub](https://github.com/catalyst-team/catalyst) · [官网](https://catalyst-team.com) · 组织维护
 
 **面向研发者的 PyTorch 深度学习训练框架：少代码搭建训练流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "catalyst-team/catalyst 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-20", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 3387 --> 3390
-    line [3388, 3389, 3388, 3389, 3389]
+    x-axis ["2026-11-06", "2026-11-11", "2026-11-20", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 3387 --> 3391
+    line [3388, 3389, 3388, 3389, 3390]
 ```
 
-2026-11-02 3,388 → 2026-12-05 3,389（+1）
+2026-11-06 3,388 → 2026-12-06 3,390（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # plantnet/PlantNet-300K
 
-⭐ 271 · Python · BSD-2-Clause · 推送 2026-10-30 · [GitHub](https://github.com/plantnet/PlantNet-300K) · [官网](https://doi.org/10.5281/zenodo.5645731) · 组织维护
+⭐ 272 · Python · BSD-2-Clause · 推送 2026-10-30 · [GitHub](https://github.com/plantnet/PlantNet-300K) · [官网](https://doi.org/10.5281/zenodo.5645731) · 组织维护
 
 **植物图像长尾分类数据集及训练代码：面向植物识别研究者**
 
@@ -46,12 +46,12 @@ Pl@ntNet-300K-v2 数据集仓库，含 306,087 张图像、1,000 个植物物种
 ```mermaid
 xychart-beta
     title "plantnet/PlantNet-300K 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 268 --> 272
-    line [269, 270, 271, 271]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 268 --> 273
+    line [269, 270, 271, 272]
 ```
 
-2026-11-02 269 → 2026-12-05 271（+2）
+2026-11-06 269 → 2026-12-06 272（+3）
 
 
 ---

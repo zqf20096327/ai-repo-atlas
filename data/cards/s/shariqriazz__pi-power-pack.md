@@ -1,6 +1,6 @@
 # shariqriazz/pi-power-pack
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shariqriazz/pi-power-pack) · [官网](https://pi.dev/packages/pi-power-pack) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shariqriazz/pi-power-pack) · [官网](https://pi.dev/packages/pi-power-pack) · 个人维护
 
 **Pi 编码代理的扩展合集：子代理、后台终端与上下文压缩等**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shariqriazz/pi-power-pack 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-02 14 → 2026-12-05 16（+2）
+2026-11-02 14 → 2026-12-06 17（+3）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsyuimorii/obsidian-gemma4-litert-wiki 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-12-05"]
+    title "itsyuimorii/obsidian-gemma4-litert-wiki 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-05", "2026-12-06"]
     y-axis "stars" 16 --> 22
-    line [17, 19, 20, 21]
+    line [17, 19, 20, 21, 21]
 ```
 
-2026-11-02 17 → 2026-12-05 21（+4）
+2026-11-06 17 → 2026-12-06 21（+4）
 
 
 ---

@@ -44,13 +44,13 @@ T-GATE 算法在 ComfyUI 中的节点化实现：通过缓存 cross-attention �
 
 ```mermaid
 xychart-beta
-    title "JettHu/ComfyUI_TGate 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "JettHu/ComfyUI_TGate 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 99 --> 103
-    line [101, 102, 100, 100]
+    line [102, 100, 100]
 ```
 
-2026-11-02 101 → 2026-12-05 100（-1）
+2026-11-06 102 → 2026-12-06 100（-2）
 
 
 ---

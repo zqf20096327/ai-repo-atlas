@@ -1,6 +1,6 @@
 # Ladbaby/PyOmniTS
 
-⭐ 112 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ladbaby/PyOmniTS) · [官网](https://ladbaby.github.io/PyOmniTS-docs/) · 组织维护
+⭐ 112 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ladbaby/PyOmniTS) · [官网](https://ladbaby.github.io/PyOmniTS-docs/) · 组织维护
 
 **时间序列分析训练框架：任意模型×数据集×损失组合训练**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ladbaby/PyOmniTS 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-05"]
+    title "Ladbaby/PyOmniTS 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-06"]
     y-axis "stars" 104 --> 113
-    line [108, 105, 109, 110, 112, 112]
+    line [105, 109, 110, 112, 112]
 ```
 
-2026-11-02 108 → 2026-12-05 112（+4）
+2026-11-06 105 → 2026-12-06 112（+7）
 
 
 ---

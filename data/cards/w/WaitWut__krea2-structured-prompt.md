@@ -1,6 +1,6 @@
 # WaitWut/krea2-structured-prompt
 
-⭐ 14 · JavaScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/WaitWut/krea2-structured-prompt) · [官网](https://registry.comfy.org/nodes/krea2-structured-prompt) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-07-29 · [GitHub](https://github.com/WaitWut/krea2-structured-prompt) · [官网](https://registry.comfy.org/nodes/krea2-structured-prompt) · 个人维护
 
 **面向 Krea-2 的 ComfyUI 结构化提示词构建节点**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "WaitWut/krea2-structured-prompt 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 10 --> 15
-    line [13, 11, 14, 14]
+    title "WaitWut/krea2-structured-prompt 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 10 --> 16
+    line [11, 14, 15]
 ```
 
-2026-11-02 13 → 2026-12-05 14（+1）
+2026-11-06 11 → 2026-12-06 15（+4）
 
 
 ---

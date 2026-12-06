@@ -1,6 +1,6 @@
 # ssaaffaakk/Lilly
 
-⭐ 95 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/ssaaffaakk/Lilly) · [官网](https://github.com/ssaaffaakk/Lilly) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/ssaaffaakk/Lilly) · [官网](https://github.com/ssaaffaakk/Lilly) · 个人维护
 
 **离线波斯尼亚语–英语双向翻译助手：打字/语音/拍照输入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssaaffaakk/Lilly 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-22", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-22", "2026-12-06"]
     y-axis "stars" 88 --> 164
-    line [158, 105, 102, 94, 95, 95]
+    line [158, 105, 102, 94, 95, 94]
 ```
 
-2026-11-02 158 → 2026-12-05 95（-63）
+2026-11-06 158 → 2026-12-06 94（-64）
 
 
 ---

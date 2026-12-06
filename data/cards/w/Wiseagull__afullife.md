@@ -45,13 +45,13 @@ AFULLIFE 是一个桥接 QQ 与 DSH（DeepSeek Harness）的自托管项目：�
 
 ```mermaid
 xychart-beta
-    title "Wiseagull/afullife 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Wiseagull/afullife 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 2 --> 5
-    line [4, 3, 4, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-02 4 → 2026-12-05 4（+0）
+2026-11-06 3 → 2026-12-06 4（+1）
 
 
 ---

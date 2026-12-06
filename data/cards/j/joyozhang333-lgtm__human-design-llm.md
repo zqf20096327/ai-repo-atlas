@@ -1,6 +1,6 @@
 # joyozhang333-lgtm/human-design-llm
 
-⭐ 17 · Python · MIT · 推送 2026-08-29 · [GitHub](https://github.com/joyozhang333-lgtm/human-design-llm) · [官网](https://humandesign.guichu.chat) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-08-29 · [GitHub](https://github.com/joyozhang333-lgtm/human-design-llm) · [官网](https://humandesign.guichu.chat) · 组织维护 · 中文 README
 
 **开源人类图 AI：排盘、BodyGraph、全盘解读与 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joyozhang333-lgtm/human-design-llm 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-02 15 → 2026-12-05 17（+2）
+2026-11-06 15 → 2026-12-06 18（+3）
 
 
 ---

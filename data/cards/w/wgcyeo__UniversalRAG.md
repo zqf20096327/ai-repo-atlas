@@ -1,6 +1,6 @@
 # wgcyeo/UniversalRAG
 
-⭐ 179 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/wgcyeo/UniversalRAG) · [官网](https://universalrag.github.io) · 组织维护
+⭐ 178 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/wgcyeo/UniversalRAG) · [官网](https://universalrag.github.io) · 组织维护
 
 **跨模态多粒度检索的 any-to-any RAG 研究框架**
 
@@ -45,12 +45,12 @@ ACL 2026 论文配套的开源 RAG 框架：通过模态感知路由机制，为
 ```mermaid
 xychart-beta
     title "wgcyeo/UniversalRAG 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
     y-axis "stars" 176 --> 180
-    line [177, 178, 179, 179]
+    line [177, 178, 179, 178]
 ```
 
-2026-11-02 177 → 2026-12-05 179（+2）
+2026-11-06 177 → 2026-12-06 178（+1）
 
 
 ---

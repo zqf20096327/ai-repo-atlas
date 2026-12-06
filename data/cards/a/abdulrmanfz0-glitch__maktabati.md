@@ -1,6 +1,6 @@
 # abdulrmanfz0-glitch/maktabati
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/abdulrmanfz0-glitch/maktabati) · [官网](https://maktabati-61y.pages.dev) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/abdulrmanfz0-glitch/maktabati) · [官网](https://maktabati-61y.pages.dev) · 个人维护 · 中文 README
 
 **面向阿拉伯语读者的 local-first 阅读应用，用自带 AI key 与藏书对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abdulrmanfz0-glitch/maktabati 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-20", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-20 3 → 2026-12-05 3（+0）
+2026-11-20 3 → 2026-12-06 4（+1）
 
 
 ---

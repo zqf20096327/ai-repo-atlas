@@ -1,6 +1,6 @@
 # op7418/Claude-to-IM
 
-⭐ 474 · TypeScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/op7418/Claude-to-IM) · 个人维护 · 中文 README
+⭐ 473 · TypeScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/op7418/Claude-to-IM) · 个人维护 · 中文 README
 
 **把 Claude Code SDK 接入 Telegram/Discord/飞书的桥接库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "op7418/Claude-to-IM 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-05"]
+    title "op7418/Claude-to-IM 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-06"]
     y-axis "stars" 470 --> 475
-    line [472, 471, 472, 474, 473, 474, 474]
+    line [471, 472, 474, 473, 474, 473]
 ```
 
-2026-11-02 472 → 2026-12-05 474（+2）
+2026-11-06 471 → 2026-12-06 473（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nihui/ncnn-android-styletransfer 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "nihui/ncnn-android-styletransfer 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 108 --> 111
-    line [110, 109, 110, 110]
+    line [109, 110, 110]
 ```
 
-2026-11-02 110 → 2026-12-05 110（+0）
+2026-11-06 109 → 2026-12-06 110（+1）
 
 
 ---

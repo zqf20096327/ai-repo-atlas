@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-Embodied-Apexio-1.0
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [官网](https://tairos.tencent.com/openSourceModels/hy-embodied-apexio-1.0) · 组织维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [官网](https://tairos.tencent.com/openSourceModels/hy-embodied-apexio-1.0) · 组织维护 · 中文 README
 
 **机器人持续运行的分层具身智能架构与模型权重**
 
@@ -40,6 +40,18 @@
 
 > L14: For an embodied agent (an intelligent robot) to run continuously and autonomously in open environments, driven by e
 > L35: - **PerAction (always-on, ≥ 15 Hz, `PerActionCore`):** one MoT backbone with a goal-blind **Perception Expert**, a 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-05 14 → 2026-12-06 16（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/optimum-quanto
 
-⭐ 1,057 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/huggingface/optimum-quanto) · 组织维护
+⭐ 1,056 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/huggingface/optimum-quanto) · 组织维护
 
 **为 PyTorch/Hugging Face 模型提供量化后端的 Python 库**
 
@@ -44,13 +44,13 @@ Optimum 的 PyTorch 量化后端：支持 int2/int4/int8/float8 权重与 int8/f
 
 ```mermaid
 xychart-beta
-    title "huggingface/optimum-quanto 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-05"]
+    title "huggingface/optimum-quanto 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-28", "2026-12-03", "2026-12-06"]
     y-axis "stars" 1052 --> 1058
-    line [1056, 1053, 1056, 1055, 1056, 1055, 1056, 1057, 1057]
+    line [1053, 1056, 1055, 1056, 1055, 1056, 1057, 1056]
 ```
 
-2026-11-02 1,056 → 2026-12-05 1,057（+1）
+2026-11-06 1,053 → 2026-12-06 1,056（+3）
 
 
 ---

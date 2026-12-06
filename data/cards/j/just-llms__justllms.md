@@ -1,6 +1,6 @@
 # just-llms/justllms
 
-⭐ 42 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/just-llms/justllms) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/just-llms/justllms) · 组织维护
 
 **多供应商 LLM 统一接口的 Python 编排库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "just-llms/justllms 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-02 42 → 2026-12-05 42（+0）
+2026-11-06 42 → 2026-12-06 42（+0）
 
 
 ---

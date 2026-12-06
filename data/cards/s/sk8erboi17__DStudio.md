@@ -45,13 +45,13 @@ macOS（Apple Silicon）本地优先的开源桌面应用，集成 DeepSeek V4�
 
 ```mermaid
 xychart-beta
-    title "sk8erboi17/DStudio 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 30 --> 37
-    line [31, 32, 36, 36]
+    title "sk8erboi17/DStudio 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 31 --> 37
+    line [32, 36, 36]
 ```
 
-2026-11-02 31 → 2026-12-05 36（+5）
+2026-11-06 32 → 2026-12-06 36（+4）
 
 
 ---

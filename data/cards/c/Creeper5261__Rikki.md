@@ -1,6 +1,6 @@
 # Creeper5261/Rikki
 
-⭐ 21 · Java · MIT · 推送 2026-07-27 · [GitHub](https://github.com/Creeper5261/Rikki) · 个人维护
+⭐ 20 · Java · MIT · 推送 2026-07-27 · [GitHub](https://github.com/Creeper5261/Rikki) · 个人维护
 
 **JetBrains IDE 的 AI 编程助手插件：对话代理与行内补全**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Creeper5261/Rikki 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 19 --> 23
+    line [22, 21, 20]
 ```
 
-2026-11-02 22 → 2026-12-05 21（-1）
+2026-11-06 22 → 2026-12-06 20（-2）
 
 
 ---

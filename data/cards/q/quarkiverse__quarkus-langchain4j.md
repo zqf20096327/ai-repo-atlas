@@ -1,6 +1,6 @@
 # quarkiverse/quarkus-langchain4j
 
-⭐ 324 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/quarkiverse/quarkus-langchain4j) · [官网](https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html)
+⭐ 324 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/quarkiverse/quarkus-langchain4j) · [官网](https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html)
 
 **面向 Quarkus 开发者的 LangChain4j 集成扩展，接入 LLM**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "quarkiverse/quarkus-langchain4j 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-05"]
+    title "quarkiverse/quarkus-langchain4j 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-06"]
     y-axis "stars" 323 --> 327
-    line [325, 326, 325, 324, 324]
+    line [326, 325, 324, 324]
 ```
 
-2026-11-02 325 → 2026-12-05 324（-1）
+2026-11-06 326 → 2026-12-06 324（-2）
 
 
 ---

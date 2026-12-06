@@ -1,10 +1,10 @@
 # thesnarkitecht/rembrandt
 
-⭐ 221 · C++ · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/thesnarkitecht/rembrandt) · 个人维护
+⭐ 221 · C++ · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/thesnarkitecht/rembrandt) · 个人维护
 
-**免费跨平台照片编辑器：本地 AI 修图，免账号免订阅**
+**免费本地照片编辑器：RAW 处理与设备端 AI 修图**
 
-面向 macOS、Windows 和 Linux 的照片编辑与图库管理应用，覆盖 RAW 显影、蒙版、HDR、合并、批量处理、图库与导入导出。AI 功能包括自然语言/语音编辑指令（设备端 36 MB 语言模型 Needle 3）、AI 蒙版、生成式移除与扩展、超分辨率、AI 降噪与 CLIP 智能搜索，均可完全关闭且不上传照片。支持自托管为浏览器可访问的服务器；编辑以 XMP 边车保存，原图不被修改。README 注明编辑引擎仍在变化，同一编辑跨版本可能呈现差异。
+面向 macOS、Windows 和 Linux 的免费照片编辑器，无需账号、订阅或联网追踪。功能覆盖 RAW 显影（支持 1000+ 相机）、AI 蒙版与深度图、文字/语音驱动的修图指令（基于 36 MB 本地语言模型 Needle 3）、Super Resolution、AI 降噪、生成式移除与扩展、CLIP 本地智能搜索、照片库管理及 Lightroom/Google Photos 迁移。支持自托管为浏览器可访问的服务；图形需求仅为 WebGL 2，AI 可整体关闭。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 自然语言与语音下达编辑指令，Needle 3 模型在设备端运行，AI 可完全关闭
-- AI 蒙版、生成式移除/扩展、超分辨率、AI 降噪均在设备端运行，不上传
-- RAW 支持 1,000+ 相机机型，GPU 显影，编辑存为 XMP 边车
-- 支持自托管服务，通过浏览器从任意设备编辑本机照片库
+- 文字与语音输入修图指令，由设备端 36 MB 语言模型解析
+- RAW 显影、HDR 合成、全景与焦点堆栈合并均在 GPU 上运行
+- 生成式移除/扩展、Super Resolution、AI 降噪不上传照片
+- 支持自托管为无依赖单二进制服务器，浏览器编辑
 
 ## 适用场景
 
-- 在本地用 RAW 工作流编辑和整理照片，无需账号订阅
-- 用自然语言或语音让编辑器自动调整影调与色彩
-- 在家庭服务器上自托管，用浏览器从多设备访问照片库
-- 从 Lightroom/Google Photos 等迁移照片与编辑记录
+- 在本地管理并批量编辑 RAW 照片库
+- 用自然语言或语音驱动照片调色与修图
+- 从 Lightroom/Google Photos 迁移照片和编辑记录
+- 在自有服务器上自托管照片编辑服务
 
 ## 场景标签
 
-`图像视频处理` `图像生成` · 领域:内容生成
+`图像视频处理` `图像生成` `语义搜索` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5:  A free photo editor for macOS, Windows and Linux.
-> L80:  device; exact requests like “shadows +25” never need it, and with AI off the words still work.
-> L112:  turn AI off altogether: its tools disappear and no model is downloaded or run.
+> L79:  Needle 3, a 36 MB language model that runs on your
+> L149: - **On-device AI**: Refocus, background replacement. Nothing is uploaded.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "thesnarkitecht/rembrandt 星数(近 16 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 180 --> 224
-    line [196, 183, 206, 207, 208, 209, 210, 211, 212, 214, 216, 217, 218, 219, 220, 221]
+    line [183, 206, 207, 208, 209, 210, 211, 212, 214, 216, 217, 218, 219, 220, 221, 221]
 ```
 
-2026-11-02 196 → 2026-12-05 221（+25）
+2026-11-06 183 → 2026-12-06 221（+38）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `273a6ae7abd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `3ba9dbfbf69a` · [字段定义](../../DATASET.md)*

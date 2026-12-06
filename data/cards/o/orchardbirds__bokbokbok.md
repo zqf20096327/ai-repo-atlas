@@ -44,12 +44,12 @@ Python 包 bokbokbok，面向使用 XGBoost 和 LightGBM 的机器学习开发�
 ```mermaid
 xychart-beta
     title "orchardbirds/bokbokbok 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-02 39 → 2026-12-05 39（+0）
+2026-11-06 39 → 2026-12-06 39（+0）
 
 
 ---

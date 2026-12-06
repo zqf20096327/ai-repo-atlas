@@ -1,6 +1,6 @@
 # gungwang/claude-into-openclaw
 
-⭐ 11 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/gungwang/claude-into-openclaw) · [官网](https://gungwang.com) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/gungwang/claude-into-openclaw) · [官网](https://gungwang.com) · 个人维护 · 中文 README
 
 **将 Claude Code 与 Hermes Agent 设计整合进 OpenClaw 的规范项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gungwang/claude-into-openclaw 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 11, 11]
+    title "gungwang/claude-into-openclaw 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 9 --> 13
+    line [12, 11, 10]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 12 → 2026-12-06 10（-2）
 
 
 ---

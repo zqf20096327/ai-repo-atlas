@@ -1,6 +1,6 @@
 # scub-france/docling-Studio
 
-⭐ 284 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护 · 中文 README
+⭐ 284 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/scub-france/docling-Studio) · [官网](https://pier-jean-docling-studio.hf.space/) · 组织维护 · 中文 README
 
 **PDF 解析与 MCP 问答服务：让 AI agent 按需引用文档段落**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "scub-france/docling-Studio 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-05"]
+    title "scub-france/docling-Studio 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-06"]
     y-axis "stars" 266 --> 285
-    line [268, 267, 271, 272, 273, 277, 278, 280, 281, 283, 284, 284]
+    line [267, 271, 272, 273, 277, 278, 280, 281, 283, 284, 284]
 ```
 
-2026-11-02 268 → 2026-12-05 284（+16）
+2026-11-06 267 → 2026-12-06 284（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # davud-d/Kvist
 
-⭐ 6 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/davud-d/Kvist) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/davud-d/Kvist) · 个人维护
 
 **在终端与编辑器中运行的沙箱化编码代理**
 
@@ -47,12 +47,12 @@ Kvist 是运行于终端并集成 VS Code、JetBrains、Zed 等编辑器的编�
 ```mermaid
 xychart-beta
     title "davud-d/Kvist 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-12-06"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-10-31 6 → 2026-12-05 6（+0）
+2026-11-01 6 → 2026-12-06 6（+0）
 
 
 ---

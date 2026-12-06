@@ -1,6 +1,6 @@
 # jbkunst/visual-data-lab
 
-⭐ 56 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/jbkunst/visual-data-lab) · [官网](https://jkunst.com/visual-data-lab/) · 个人维护
+⭐ 56 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/jbkunst/visual-data-lab) · [官网](https://jkunst.com/visual-data-lab/) · 个人维护
 
 **数据、统计与机器学习交互式教学实验画廊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jbkunst/visual-data-lab 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-02 56 → 2026-12-05 56（+0）
+2026-11-06 56 → 2026-12-06 56（+0）
 
 
 ---

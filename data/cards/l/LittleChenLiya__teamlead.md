@@ -41,6 +41,18 @@
 > L7: 装不装宿主都能用：独立命令行、Claude Code / Cursor 的 MCP 工具、DeepSeek Harness 插件，三种入口共用同一套引擎。
 > L34: 2. 用你机器上已经装好、已经登录的 agent 命令跑子任务（默认 `claude`，也可以 `--backend codex` 或 `--backend opencode`）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LittleChenLiya/teamlead 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
+```
+
+2026-12-05 68 → 2026-12-06 68（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `12950c76b2ef` · [字段定义](../../DATASET.md)*

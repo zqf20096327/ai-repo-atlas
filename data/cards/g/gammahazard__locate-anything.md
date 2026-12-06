@@ -1,6 +1,6 @@
 # gammahazard/locate-anything
 
-⭐ 175 · TypeScript · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/gammahazard/locate-anything) · 个人维护
+⭐ 176 · TypeScript · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/gammahazard/locate-anything) · 个人维护
 
 **NVIDIA LocateAnything-3B 的网页 UI：自然语言查图并返回检测框**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gammahazard/locate-anything 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 166 --> 176
-    line [169, 167, 170, 171, 173, 174, 175, 175]
+    title "gammahazard/locate-anything 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 166 --> 177
+    line [167, 170, 171, 173, 174, 175, 176]
 ```
 
-2026-11-02 169 → 2026-12-05 175（+6）
+2026-11-06 167 → 2026-12-06 176（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # open-assistant-org/open-assistant
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/open-assistant-org/open-assistant) · [官网](https://open-assistant.org) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/open-assistant-org/open-assistant) · [官网](https://open-assistant.org) · 组织维护
 
 **自托管个人 AI 助手：把邮件/日历/文件/笔记统一进对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "open-assistant-org/open-assistant 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-05"]
+    title "open-assistant-org/open-assistant 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-06"]
     y-axis "stars" 16 --> 22
-    line [18, 17, 19, 20, 21, 21]
+    line [17, 19, 20, 21, 21]
 ```
 
-2026-11-02 18 → 2026-12-05 21（+3）
+2026-11-06 17 → 2026-12-06 21（+4）
 
 
 ---

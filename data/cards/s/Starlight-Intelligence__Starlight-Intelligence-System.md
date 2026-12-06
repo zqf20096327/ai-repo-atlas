@@ -1,6 +1,6 @@
 # Starlight-Intelligence/Starlight-Intelligence-System
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Starlight-Intelligence/Starlight-Intelligence-System) · [官网](https://starlightintelligence.org/protocol) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Starlight-Intelligence/Starlight-Intelligence-System) · [官网](https://starlightintelligence.org/protocol) · 个人维护
 
 **为多 AI 编码工具提供共享持久记忆与治理的 MCP 基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Starlight-Intelligence/Starlight-Intelligence-System 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-30", "2026-12-06"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-10 10 → 2026-12-05 12（+2）
+2026-11-10 10 → 2026-12-06 12（+2）
 
 
 ---

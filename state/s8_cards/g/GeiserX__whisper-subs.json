@@ -1,1 +1,77 @@
-{"fn": "GeiserX/whisper-subs", "sha": "b25556fb128d", "source": "readme", "identity": {"one_liner": "Jellyfin 字幕插件：本地 Whisper 模型为无字幕影片生成字幕", "review": "运行在 Jellyfin 内部的插件，扫描媒体库中无字幕的条目，用本地 AI 模型转录音轨生成 .srt 字幕文件，保存在媒体文件旁并即时刷新。默认通过旁置的 akou 服务器运行模型（支持 30 种语言），也可切换为本机 whisper-cli 引擎；英文音轨可译为 24 种欧洲语言（实验性）。支持按需生成请求、夜间批量扫描断点续传、多 worker 分发。Linux 从设置页下载引擎与模型，macOS/Windows 需自行安装 whisper-cli；兼容 Jellyfin 10.11 与 12.1。", "highlights": ["为无字幕条目在音频原语言生成字幕并即时刷新", "支持 CUDA/Vulkan/ROCm GPU 加速", "可配置远程 worker 池或托管端点分发转录任务", "中断任务从上次时间戳恢复，夜间扫描跳过已检查条目"], "use_cases": ["家庭媒体服务器自动为缺字幕的影片生成字幕", "为外语影片补充英文字幕", "对少量外语对白生成强制字幕"]}, "filters": {"ai_role": "ai-native", "license_risk": "viral", "deploy": "self-host", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["Jellyfin 插件", "字幕生成", "本地语音识别", "家庭媒体服务器"], "domain": "媒体服务器/字幕自动化", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L10: **WhisperSubs** is a Jellyfin plugin that writes subtitles for the titles in your library that have none, by transcribin", "L21: - The engine and a model download from the settings page on Linux (macOS and Windows servers install `whisper-cli` thems", "L46: A few minutes later the player offers a subtitle track named **WhisperSubs**, and `<title>.<lang>.WhisperSubs.srt` sits "], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-05", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "GeiserX/whisper-subs",
+ "sha": "b25556fb128d",
+ "source": "readme",
+ "identity": {
+  "one_liner": "Jellyfin 字幕插件：本地 Whisper 模型为无字幕影片生成字幕",
+  "review": "运行在 Jellyfin 内部的插件，扫描媒体库中无字幕的条目，用本地 AI 模型转录音轨生成 .srt 字幕文件，保存在媒体文件旁并即时刷新。默认通过旁置的 akou 服务器运行模型（支持 30 种语言），也可切换为本机 whisper-cli 引擎；英文音轨可译为 24 种欧洲语言（实验性）。支持按需生成请求、夜间批量扫描断点续传、多 worker 分发。Linux 从设置页下载引擎与模型，macOS/Windows 需自行安装 whisper-cli；兼容 Jellyfin 10.11 与 12.1。",
+  "highlights": [
+   "为无字幕条目在音频原语言生成字幕并即时刷新",
+   "支持 CUDA/Vulkan/ROCm GPU 加速",
+   "可配置远程 worker 池或托管端点分发转录任务",
+   "中断任务从上次时间戳恢复，夜间扫描跳过已检查条目"
+  ],
+  "use_cases": [
+   "家庭媒体服务器自动为缺字幕的影片生成字幕",
+   "为外语影片补充英文字幕",
+   "对少量外语对白生成强制字幕"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "viral",
+  "deploy": "self-host",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "Jellyfin 插件",
+   "字幕生成",
+   "本地语音识别",
+   "家庭媒体服务器"
+  ],
+  "domain": "感知与多模态",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "asr"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L10: **WhisperSubs** is a Jellyfin plugin that writes subtitles for the titles in your library that have none, by transcribin",
+   "L21: - The engine and a model download from the settings page on Linux (macOS and Windows servers install `whisper-cli` thems",
+   "L46: A few minutes later the player offers a subtitle track named **WhisperSubs**, and `<title>.<lang>.WhisperSubs.srt` sits "
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-05",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

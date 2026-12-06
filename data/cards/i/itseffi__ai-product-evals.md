@@ -1,6 +1,6 @@
 # itseffi/ai-product-evals
 
-⭐ 63 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/itseffi/ai-product-evals) · 个人维护
+⭐ 62 · JavaScript · 推送 2026-05-24 · [GitHub](https://github.com/itseffi/ai-product-evals) · 个人维护
 
 **面向 AI 产品的端到端 LLM 评测框架，Provider 无关、Agent 友好**
 
@@ -40,6 +40,18 @@
 
 > L7: - provider-agnostic eval suites in `evals/`
 > L8: - a CLI runner in `run-eval.mjs`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itseffi/ai-product-evals 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 61 --> 64
+    line [63, 62]
+```
+
+2026-12-05 63 → 2026-12-06 62（-1）
 
 
 ---

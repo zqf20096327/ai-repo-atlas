@@ -43,12 +43,12 @@ IAHispano 维护的 Applio 插件集合仓库，同时充当插件开发起点�
 ```mermaid
 xychart-beta
     title "IAHispano/Applio-Plugins 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-02 52 → 2026-12-05 52（+0）
+2026-11-06 52 → 2026-12-06 52（+0）
 
 
 ---

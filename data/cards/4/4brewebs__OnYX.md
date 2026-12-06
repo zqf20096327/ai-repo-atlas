@@ -1,6 +1,6 @@
 # 4brewebs/OnYX
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/4brewebs/OnYX) · [官网](https://4brewebs.github.io/OnYX/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/4brewebs/OnYX) · [官网](https://4brewebs.github.io/OnYX/) · 个人维护
 
 **给编码 agent 使用者的确定性 Rust 微内核与单二进制 harness**
 
@@ -40,6 +40,18 @@
 > L11: |`open-onyx`|crates.io|manual|Harness CLI/TUI/Web PWA (`cargo install open-onyx`)|
 > L70: - `AgentGraph`, `AgentSnapshotStore` (tick-indexed snapshots & rewind), `AgentBus`, `AgentHost`
 > L84: - OS Sandbox & Process Supervision (`sandbox.rs`): `SandboxMode` (`Off`, `WorkspaceWrite`, `StrictContainer`) with 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "4brewebs/OnYX 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

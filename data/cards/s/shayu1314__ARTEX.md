@@ -42,6 +42,18 @@ Go 后端 + Next.js 前端的渗透测试系统：一键任务由 planner 拆解
 > L62: - 一键任务：目标拆解 → 多 Agent 规划 → 并行执行 → 复盘，全程自动化
 > L328: ARTEX 是一套 **LLM 多 agent 驱动的自主渗透系统**：Go 单体后端（内嵌 Next.js 前端）+ PostgreSQL，agent 能力由 `norma` SDK 提供（`agentcore` / `too
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shayu1314/ARTEX 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `8f3ad5891fd3` · [字段定义](../../DATASET.md)*

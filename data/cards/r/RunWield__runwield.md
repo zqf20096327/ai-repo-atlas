@@ -1,6 +1,6 @@
 # RunWield/runwield
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
 
 **AI 编码工作流控制层：先审计划再动代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RunWield/runwield 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-05"]
+    title "RunWield/runwield 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-06"]
     y-axis "stars" 50 --> 62
-    line [54, 51, 56, 57, 59, 60, 61, 61]
+    line [51, 56, 57, 59, 60, 61, 61]
 ```
 
-2026-11-02 54 → 2026-12-05 61（+7）
+2026-11-06 51 → 2026-12-06 61（+10）
 
 
 ---

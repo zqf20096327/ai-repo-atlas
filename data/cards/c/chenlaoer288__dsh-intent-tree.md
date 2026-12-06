@@ -41,6 +41,18 @@
 > L25: **`dsh-intent-tree`** 不让你重新爬几百屏聊天记录，也不强迫你回退时间点重聊——它作为**独立旁路插件**，把整场会话提炼成一棵**高密度结构化概括树**：看清每轮「我下发的任务 / 做了什么 / 完成度 / 
 > L51:  * 纯 Node.js ESM + 原生 React，零第三方 npm 依赖；只读会话日志，所有缓存与报错日志原子存放在 `$DSH_HOME/data/dsh-intent-tree/`，HTTP 路由复用 DSH 原生连接鉴
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chenlaoer288/dsh-intent-tree 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e052feb9464f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # conus-vision/voice-copilot
 
-⭐ 12 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/conus-vision/voice-copilot) · [官网](https://voice-copilot.conus.vision/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/conus-vision/voice-copilot) · [官网](https://voice-copilot.conus.vision/) · 个人维护
 
 **给 CLI 编程 agent 配的第二位监督者：拦截危险命令并以语音汇报**
 
@@ -45,13 +45,13 @@ Voice Copilot 监听 Claude Code、Codex 等 CLI 编程 agent 的事件流，用
 
 ```mermaid
 xychart-beta
-    title "conus-vision/voice-copilot 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    title "conus-vision/voice-copilot 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 11]
 ```
 
-2026-12-03 10 → 2026-12-05 12（+2）
+2026-12-03 10 → 2026-12-06 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # orion-gz/EasyPaper
 
-⭐ 42 · JavaScript · 推送 2026-12-04 · [GitHub](https://github.com/orion-gz/EasyPaper) · 个人维护
+⭐ 42 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/orion-gz/EasyPaper) · 个人维护
 
 **给研究者的 PDF 工作区：AI 翻译、阅读、批注与对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "orion-gz/EasyPaper 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-25", "2026-12-05"]
+    title "orion-gz/EasyPaper 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-25", "2026-12-06"]
     y-axis "stars" 38 --> 44
-    line [40, 39, 41, 42, 43, 42, 42]
+    line [39, 41, 42, 43, 42, 42]
 ```
 
-2026-11-02 40 → 2026-12-05 42（+2）
+2026-11-06 39 → 2026-12-06 42（+3）
 
 
 ---

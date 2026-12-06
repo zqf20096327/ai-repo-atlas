@@ -41,6 +41,18 @@
 > L14: 使用 **Harbor + WeightLang 原生 Rust/wgtime** 执行这一流程。Harbor 负责 agent
 > L72: - Harbor reward 是训练后测试准确率的平均值，两个任务权重相等。同时报告各任务
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WeightLang/benchmark 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a3c92ef2aab1` · [字段定义](../../DATASET.md)*

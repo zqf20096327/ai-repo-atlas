@@ -45,12 +45,12 @@ Paperclip（AI agent 平台）的插件，通过 OAuth usage API 与 CLI 回退�
 ```mermaid
 xychart-beta
     title "lacymorrow/paperclip-plugin-agent-usage 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-06"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-02 12 → 2026-12-05 14（+2）
+2026-11-06 12 → 2026-12-06 14（+2）
 
 
 ---

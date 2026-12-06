@@ -1,6 +1,6 @@
 # nicremo/dsh-cli
 
-⭐ 53 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/nicremo/dsh-cli) · [官网](https://deepseekharnesscli.nicremo.de) · 个人维护
+⭐ 54 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/nicremo/dsh-cli) · [官网](https://deepseekharnesscli.nicremo.de) · 个人维护
 
 **让编码 Agent 并行调度 DeepSeek Harness 会话的 CLI**
 
@@ -45,12 +45,12 @@ dsh-cli 是一个非官方社区 CLI 工具，作为 Claude Code、Codex、OpenC
 ```mermaid
 xychart-beta
     title "nicremo/dsh-cli 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 16 --> 56
-    line [33, 19, 44, 45, 46, 48, 49, 50, 51, 53]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 16 --> 57
+    line [19, 44, 45, 46, 48, 49, 50, 51, 53, 54]
 ```
 
-2026-11-02 33 → 2026-12-05 53（+20）
+2026-11-06 19 → 2026-12-06 54（+35）
 
 
 ---

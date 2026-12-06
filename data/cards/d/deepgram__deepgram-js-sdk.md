@@ -1,6 +1,6 @@
 # deepgram/deepgram-js-sdk
 
-⭐ 290 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/deepgram/deepgram-js-sdk) · [官网](https://developers.deepgram.com) · 组织维护
+⭐ 291 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/deepgram/deepgram-js-sdk) · [官网](https://developers.deepgram.com) · 组织维护
 
 **Deepgram 官方 JS/TS SDK：在应用中接入语音识别、TTS 与语音 Agent API**
 
@@ -49,13 +49,13 @@ Deepgram 官方 JavaScript/TypeScript SDK，封装其语音识别（STT）、文
 
 ```mermaid
 xychart-beta
-    title "deepgram/deepgram-js-sdk 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 276 --> 291
-    line [281, 277, 285, 286, 285, 286, 289, 290, 290]
+    title "deepgram/deepgram-js-sdk 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 276 --> 292
+    line [277, 285, 286, 285, 286, 289, 290, 291]
 ```
 
-2026-11-02 281 → 2026-12-05 290（+9）
+2026-11-06 277 → 2026-12-06 291（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # muqsitnawaz/mq
 
-⭐ 68 · Go · MIT · 推送 2026-07-31 · [GitHub](https://github.com/muqsitnawaz/mq) · 个人维护
+⭐ 67 · Go · MIT · 推送 2026-07-31 · [GitHub](https://github.com/muqsitnawaz/mq) · 个人维护
 
 **供 AI agent 用的结构化文档查询 CLI，按需提取内容省 token**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "muqsitnawaz/mq 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-22", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
     y-axis "stars" 65 --> 69
-    line [66, 67, 68, 68]
+    line [66, 67, 68, 67]
 ```
 
-2026-11-02 66 → 2026-12-05 68（+2）
+2026-11-06 66 → 2026-12-06 67（+1）
 
 
 ---

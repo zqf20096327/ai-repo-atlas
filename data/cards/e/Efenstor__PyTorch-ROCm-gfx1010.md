@@ -1,6 +1,6 @@
 # Efenstor/PyTorch-ROCm-gfx1010
 
-⭐ 25 · 推送 2026-05-10 · [GitHub](https://github.com/Efenstor/PyTorch-ROCm-gfx1010) · 个人维护
+⭐ 26 · 推送 2026-05-10 · [GitHub](https://github.com/Efenstor/PyTorch-ROCm-gfx1010) · 个人维护
 
 **在 Debian 12 上为 AMD gfx1010 显卡编译 PyTorch 2.8 的指令与补丁集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Efenstor/PyTorch-ROCm-gfx1010 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-06", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-02 24 → 2026-12-05 25（+1）
+2026-11-06 24 → 2026-12-06 26（+2）
 
 
 ---

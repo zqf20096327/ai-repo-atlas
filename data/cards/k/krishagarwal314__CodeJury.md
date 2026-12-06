@@ -1,6 +1,6 @@
 # krishagarwal314/CodeJury
 
-⭐ 150 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/krishagarwal314/CodeJury) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/krishagarwal314/CodeJury) · 个人维护
 
 **终端多智能体软件交付管线：需求拆解、实现、测试与评审门禁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "krishagarwal314/CodeJury 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 148 --> 151
-    line [149, 150, 150]
+    x-axis ["2026-11-06", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 148 --> 152
+    line [149, 150, 151]
 ```
 
-2026-11-02 149 → 2026-12-05 150（+1）
+2026-11-06 149 → 2026-12-06 151（+2）
 
 
 ---

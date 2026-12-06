@@ -1,6 +1,6 @@
 # DataScienceUIBK/RETECO
 
-⭐ 10 · Python · 推送 2026-10-28 · [GitHub](https://github.com/DataScienceUIBK/RETECO) · [官网](https://datascienceuibk.github.io/RETECO/) · 组织维护
+⭐ 10 · Python · 推送 2026-12-05 · [GitHub](https://github.com/DataScienceUIBK/RETECO) · [官网](https://datascienceuibk.github.io/RETECO/) · 组织维护
 
 **SemEval-2027 推理型检索评测任务的数据与基线套件**
 
@@ -40,6 +40,18 @@ RETECO 是被 SemEval-2027 接纳的共享任务（Task 1），面向需要推�
 > L5: ### A SemEval-2027 Shared Task on Reasoning-Oriented Retrieval
 > L10: SemEval-2027 Task 1
 > L36: |**30 Aug 2026**|🚀|**Training and development data released.** All 24 domains, 2.16M documents, 70/30 train/dev spl
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DataScienceUIBK/RETECO 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
 
 
 ---

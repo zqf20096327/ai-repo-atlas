@@ -1,6 +1,6 @@
 # lufox-digital/retro-skill
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
 
 **给 AI 编码代理做会话复盘的 Claude Code 技能**
 
@@ -39,6 +39,18 @@
 
 > L3: **LLM-driven session retrospection for AI coding agents: runs in Claude Code and Codex, and reads opencode sessions 
 > L19: In the terms used elsewhere: `/retro` is a blameless postmortem and lessons-learned loop for agentic coding session
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/retro-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-05 33 → 2026-12-06 33（+0）
 
 
 ---

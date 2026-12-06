@@ -1,6 +1,6 @@
 # jeremylongshore/cad-ai-agent
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jeremylongshore/cad-ai-agent) · 个人维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jeremylongshore/cad-ai-agent) · 个人维护
 
 **面向 AEC 专业人员的 DXF/PDF 图纸自然语言编辑与审查平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeremylongshore/cad-ai-agent 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05"]
+    title "jeremylongshore/cad-ai-agent 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-06"]
     y-axis "stars" 45 --> 62
-    line [52, 46, 56, 55, 56, 57, 59, 60, 61, 61]
+    line [46, 56, 55, 56, 57, 59, 60, 61, 61]
 ```
 
-2026-11-02 52 → 2026-12-05 61（+9）
+2026-11-06 46 → 2026-12-06 61（+15）
 
 
 ---

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "drizzle-mizzle/Character-Engine-Discord 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-11-02 126 → 2026-12-05 126（+0）
+2026-11-06 126 → 2026-12-06 126（+0）
 
 
 ---

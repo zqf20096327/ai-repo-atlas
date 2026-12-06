@@ -1,6 +1,6 @@
 # federicolaterra/canfit
 
-⭐ 11 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/federicolaterra/canfit) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/federicolaterra/canfit) · 个人维护
 
 **本地 LLM 用户的 top 命令：判断模型和应用能否在当前内存中运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "federicolaterra/canfit 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 3 --> 12
-    line [4, 6, 8, 9, 10, 11]
+    title "federicolaterra/canfit 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 13
+    line [4, 6, 8, 9, 10, 11, 12]
 ```
 
-2026-11-13 4 → 2026-12-05 11（+7）
+2026-11-13 4 → 2026-12-06 12（+8）
 
 
 ---

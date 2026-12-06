@@ -1,6 +1,6 @@
 # toxy4ny/Napsha-skill
 
-⭐ 6 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/toxy4ny/Napsha-skill) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/toxy4ny/Napsha-skill) · 个人维护
 
 **供 Claude 用户安装的 AI 主体性开放探究技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "toxy4ny/Napsha-skill 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-12", "2026-11-19", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-12 4 → 2026-12-05 6（+2）
+2026-11-12 4 → 2026-12-06 7（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # hayowei/aisandboxgame
 
-⭐ 82 · JavaScript · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/hayowei/aisandboxgame) · [官网](https://aisandboxgame.com) · 个人维护 · 中文 README
+⭐ 83 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hayowei/aisandboxgame) · [官网](https://aisandboxgame.com) · 个人维护 · 中文 README
 
 **本地优先的浏览器端 LLM 文字 RPG 框架，自带世界卡创作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hayowei/aisandboxgame 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 80 --> 83
-    line [82, 81, 82, 82]
+    title "hayowei/aisandboxgame 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-11-02 82 → 2026-12-05 82（+0）
+2026-11-06 81 → 2026-12-06 83（+2）
 
 
 ---

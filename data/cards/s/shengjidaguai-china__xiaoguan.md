@@ -1,6 +1,6 @@
 # shengjidaguai-china/xiaoguan
 
-⭐ 48 · Python · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/shengjidaguai-china/xiaoguan) · 个人维护 · 中文 README
+⭐ 49 · Python · NOASSERTION · 推送 2026-09-01 · [GitHub](https://github.com/shengjidaguai-china/xiaoguan) · 个人维护 · 中文 README
 
 **面向 B 端销售的 Codex Skill：客户心理判断与成交策略助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shengjidaguai-china/xiaoguan 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 41 --> 49
-    line [44, 42, 46, 47, 48, 48]
+    title "shengjidaguai-china/xiaoguan 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 41 --> 50
+    line [42, 46, 47, 48, 49]
 ```
 
-2026-11-02 44 → 2026-12-05 48（+4）
+2026-11-06 42 → 2026-12-06 49（+7）
 
 
 ---

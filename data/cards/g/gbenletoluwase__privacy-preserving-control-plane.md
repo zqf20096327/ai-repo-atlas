@@ -1,6 +1,6 @@
 # gbenletoluwase/privacy-preserving-control-plane
 
-⭐ 40 · Java · MIT · 推送 2026-11-14 · [GitHub](https://github.com/gbenletoluwase/privacy-preserving-control-plane) · 个人维护
+⭐ 40 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/gbenletoluwase/privacy-preserving-control-plane) · 个人维护
 
 **Java 隐私保护控制平面：预测扩缩容、PII 脱敏、模型晋升门禁与漂移检测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gbenletoluwase/privacy-preserving-control-plane 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-05"]
+    title "gbenletoluwase/privacy-preserving-control-plane 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-06"]
     y-axis "stars" 3 --> 455
-    line [87, 418, 43, 42, 41, 40, 40]
+    line [418, 43, 42, 41, 40, 40]
 ```
 
-2026-11-02 87 → 2026-12-05 40（-47）
+2026-11-06 418 → 2026-12-06 40（-378）
 
 
 ---

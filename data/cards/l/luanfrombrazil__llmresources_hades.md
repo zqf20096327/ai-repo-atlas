@@ -1,6 +1,6 @@
 # luanfrombrazil/llmresources_hades
 
-⭐ 8 · Python · 推送 2026-10-23 · [GitHub](https://github.com/luanfrombrazil/llmresources_hades) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 LLM 生成 HADES 电路仿真文件的文档参考库**
 

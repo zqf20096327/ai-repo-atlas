@@ -45,13 +45,13 @@ ComfyUI 的模型下载自定义节点，提供 HF Downloader 与 CivitAI Downlo
 
 ```mermaid
 xychart-beta
-    title "ciri/comfyui-model-downloader 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-05"]
+    title "ciri/comfyui-model-downloader 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-06"]
     y-axis "stars" 129 --> 133
-    line [131, 130, 131, 132, 132]
+    line [130, 131, 132, 132]
 ```
 
-2026-11-02 131 → 2026-12-05 132（+1）
+2026-11-06 130 → 2026-12-06 132（+2）
 
 
 ---

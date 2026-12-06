@@ -1,6 +1,6 @@
 # wyf-yfw/miniseek
 
-⭐ 3 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/wyf-yfw/miniseek) · [官网](https://huggingface.co/collections/wyf-yfw/miniseek-6adc765159d38ab3236c49af) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/wyf-yfw/miniseek) · [官网](https://huggingface.co/collections/wyf-yfw/miniseek-6adc765159d38ab3236c49af) · 个人维护 · 中文 README
 
 **单卡 RTX 3090 从零训练的 DeepSeek-V4.1-Flash 缩小版语言模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wyf-yfw/miniseek 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-10", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-10 3 → 2026-12-05 3（+0）
+2026-11-10 3 → 2026-12-06 4（+1）
 
 
 ---

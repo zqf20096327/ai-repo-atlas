@@ -42,6 +42,18 @@
 > L66: - **OpenRouter (Fastest, Pennies per Book):** Calling hosted models via `OPENROUTER_API_KEY` is usually **much fast
 > L69: ## Quickstart 1: Zero-Cost Local (`llama-server` + Typst + EPUB)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jenh/epub-ocr-and-translate 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
+```
+
+2026-12-05 45 → 2026-12-06 45（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b9767147006b` · [字段定义](../../DATASET.md)*

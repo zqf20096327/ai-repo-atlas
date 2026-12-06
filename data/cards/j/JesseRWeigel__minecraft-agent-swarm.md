@@ -1,6 +1,6 @@
 # JesseRWeigel/minecraft-agent-swarm
 
-⭐ 39 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
 
 **本地 LLM 驱动的 5 机器人 Minecraft 协同生存系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JesseRWeigel/minecraft-agent-swarm 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 33 --> 40
-    line [35, 34, 36, 37, 38, 39, 39]
+    title "JesseRWeigel/minecraft-agent-swarm 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 33 --> 41
+    line [34, 36, 37, 38, 39, 40]
 ```
 
-2026-11-02 35 → 2026-12-05 39（+4）
+2026-11-06 34 → 2026-12-06 40（+6）
 
 
 ---

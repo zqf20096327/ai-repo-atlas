@@ -46,12 +46,12 @@ mcp-me 是一个本地运行的 Model Context Protocol (MCP) 服务器，为 Cla
 ```mermaid
 xychart-beta
     title "paladini/mcp-me 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-02 21 → 2026-12-05 21（+0）
+2026-11-06 21 → 2026-12-06 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # YusufEmreYazici/Centik
 
-⭐ 12 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/YusufEmreYazici/Centik) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/YusufEmreYazici/Centik) · 个人维护
 
 **macOS 刘海区工具岛：系统监控、音乐、剪贴板与 AI 对话**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YusufEmreYazici/Centik 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-05"]
-    y-axis "stars" 6 --> 13
-    line [7, 9, 10, 11, 12, 12]
+    title "YusufEmreYazici/Centik 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-06"]
+    y-axis "stars" 8 --> 14
+    line [9, 10, 11, 12, 13]
 ```
 
-2026-10-31 7 → 2026-12-05 12（+5）
+2026-11-01 9 → 2026-12-06 13（+4）
 
 
 ---

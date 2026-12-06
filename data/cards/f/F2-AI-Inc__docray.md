@@ -1,6 +1,6 @@
 # F2-AI-Inc/docray
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/F2-AI-Inc/docray) · [官网](https://f2-ai-inc.github.io/docray/try/) · 组织维护
+⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/F2-AI-Inc/docray) · [官网](https://f2-ai-inc.github.io/docray/try/) · 组织维护
 
 **PDF/PPTX/DOCX 无损解析为带坐标 JSON 的文档抽取工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "F2-AI-Inc/docray 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-02 23 → 2026-12-05 23（+0）
+2026-11-06 23 → 2026-12-06 23（+0）
 
 
 ---

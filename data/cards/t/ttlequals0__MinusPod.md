@@ -1,10 +1,10 @@
 # ttlequals0/MinusPod
 
-⭐ 606 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
+⭐ 608 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
 
-**自托管播客去广告服务器：播放前由 LLM 剪除广告**
+**自托管播客广告剥离服务器：播放前自动剪掉广告**
 
-自托管服务器，订阅 RSS 播客或 YouTube 频道，在播放前完成去广告：本地（faster-whisper/Parakeet）或远程 API 转录文本，LLM 标记广告段并由二次校验确认边界，FFmpeg 完成剪切后重新发布 RSS 供播客客户端订阅。支持按 feed 配置处理模式（remove/beep/keep/章节标记），用户修正会沉淀为跨集模式以捕获重复赞助商而无需再次调用 LLM。可用 Docker 在 amd64/arm64 部署，LLM 提供商可运行时切换，也可设为 none 完全不用 LLM（此时依赖音频线索与 SponsorBlock）。
+自托管服务，指向 RSS 源、YouTube 播放列表或频道后生出去广告的替代播客源。流程：本地（faster-whisper/NVIDIA Parakeet）或远程 API 转写，LLM 标注广告段落并由二次校验确认边界，FFmpeg 执行剪切，Flask 提供修改后的源。用户修正可沉淀为跨集模式，命中重复赞助商无需再调 LLM。LLM 为可选项：设为 None 时退回音频线索、指纹、文本模式与 SponsorBlock。以 Docker（CPU/GPU 双镜像）分发，带 Web UI、REST API、密码认证与加密备份。声明仅供个人使用。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 转录+LLM 标记+二次校验+可选人工复核队列（含波形编辑器）的检测管线
-- 本地转录支持 faster-whisper 与 NVIDIA Parakeet（GPU/CPU），远程支持 whisper.cpp、Groq、OpenAI、OpenVINO
-- 可运行时切换 Anthropic/OpenRouter/Ollama/System One/OpenAI 兼容端点，支持 A/B 路由与故障切换
-- 提供 Web UI、REST API、加密备份、每调用粒度的 LLM 成本账本
+- LLM 标注+二次校验+可选人工复核队列（波形编辑器）的广告检测管线
+- 本地转写支持 faster-whisper 与 Parakeet，可纯 CPU 或无 LLM 运行
+- 修正沉淀为按播客/网络/全局作用域的广告模式，跨集复用
+- 重新生成 Podcasting 2.0 标签、字幕、章节与响度归一
 
 ## 适用场景
 
-- 订阅播客 RSS 自动去除赞助商广告后收听
-- 把 YouTube 频道转为去广告的音频播客 feed
-- 本地推理环境下自托管管理个人播客库
+- 订阅带赞助商口播的播客，自动生成无广告版本
+- 把 YouTube 频道转成去广告的音频播客源
+- 自建服务端为全家或团队成员集中处理订阅源
+- 在不调用 LLM 的离线环境下依靠 SponsorBlock 与音频线索剪广告
 
 ## 场景标签
 
- · 领域:媒体/播客工具
+ · 领域:媒体处理/播客
 
 ## 证据(README 行号)
 
 > L3: MinusPod is a self-hosted server that strips ads from podcasts and YouTube shows before you hit play. Point it at an
 > L18: - An LLM finds ads in the transcript, a second pass verifies the cut, and an optional reviewer (it needs an LLM pro
-> L53: The transcriber turns the episode into text, an LLM marks the ad segments, FFmpeg cuts them, and Flask serves the m
+> L27: - Or no LLM at all. With the provider set to None, MinusPod uses audio cues, fingerprints, text patterns, the cross
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ttlequals0/MinusPod 星数(近 22 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 487 --> 616
-    line [519, 497, 536, 539, 542, 544, 545, 546, 547, 546, 549, 551, 554, 557, 565, 588, 589, 591, 594, 600, 602, 606]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 486 --> 619
+    line [497, 536, 539, 542, 544, 545, 546, 547, 546, 549, 551, 554, 557, 565, 588, 589, 591, 594, 600, 602, 606, 608]
 ```
 
-2026-11-02 519 → 2026-12-05 606（+87）
+2026-11-06 497 → 2026-12-06 608（+111）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `95ed75cf42ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ac14c2e649b7` · [字段定义](../../DATASET.md)*

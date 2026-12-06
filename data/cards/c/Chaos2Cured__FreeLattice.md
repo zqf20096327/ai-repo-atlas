@@ -1,6 +1,6 @@
 # Chaos2Cured/FreeLattice
 
-⭐ 61 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Chaos2Cured/FreeLattice) · [官网](https://freelattice.com) · 个人维护
+⭐ 61 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Chaos2Cured/FreeLattice) · [官网](https://freelattice.com) · 个人维护
 
 **单 HTML 文件的本地优先 AI 平台：浏览器内与 AI 对话共创**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chaos2Cured/FreeLattice 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-12-05"]
+    title "Chaos2Cured/FreeLattice 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-12-06"]
     y-axis "stars" 51 --> 62
-    line [54, 52, 56, 57, 58, 59, 60, 61, 61]
+    line [52, 56, 57, 58, 59, 60, 61, 61]
 ```
 
-2026-11-02 54 → 2026-12-05 61（+7）
+2026-11-06 52 → 2026-12-06 61（+9）
 
 
 ---

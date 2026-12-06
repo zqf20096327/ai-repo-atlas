@@ -1,6 +1,6 @@
 # mbsantiago/whombat
 
-⭐ 96 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/mbsantiago/whombat) · [官网](https://mbsantiago.github.io/whombat/) · 组织维护
+⭐ 96 · TypeScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mbsantiago/whombat) · [官网](https://mbsantiago.github.io/whombat/) · 组织维护
 
 **面向 ML 开发的开源网页音频标注工具（生物声学）**
 
@@ -44,12 +44,12 @@ Whombat 是开源、网页形式的音频标注与数据标注工具，服务于
 ```mermaid
 xychart-beta
     title "mbsantiago/whombat 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
     y-axis "stars" 94 --> 97
     line [95, 96, 96]
 ```
 
-2026-11-02 95 → 2026-12-05 96（+1）
+2026-11-06 95 → 2026-12-06 96（+1）
 
 
 ---

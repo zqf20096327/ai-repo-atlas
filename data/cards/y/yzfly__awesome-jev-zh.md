@@ -1,6 +1,6 @@
 # yzfly/awesome-jev-zh
 
-⭐ 98 · HTML · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/yzfly/awesome-jev-zh) · [官网](https://code.jiangshu.ai/awesome-jev-zh/) · 个人维护 · 中文 README
+⭐ 98 · HTML · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/yzfly/awesome-jev-zh) · [官网](https://code.jiangshu.ai/awesome-jev-zh/) · 个人维护 · 中文 README
 
 **Jev/System One 模型中文精选列表与上手指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yzfly/awesome-jev-zh 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-04", "2026-12-05"]
+    title "yzfly/awesome-jev-zh 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-04", "2026-12-06"]
     y-axis "stars" 84 --> 99
-    line [89, 85, 92, 93, 94, 95, 96, 97, 98, 98]
+    line [85, 92, 93, 94, 95, 96, 97, 98, 98]
 ```
 
-2026-11-02 89 → 2026-12-05 98（+9）
+2026-11-06 85 → 2026-12-06 98（+13）
 
 
 ---

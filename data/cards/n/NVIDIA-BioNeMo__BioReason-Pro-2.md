@@ -1,6 +1,6 @@
 # NVIDIA-BioNeMo/BioReason-Pro-2
 
-⭐ 36 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2) · [官网](https://www.goodfire.com/research/building-stronger-biological-reasoning-models) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2) · [官网](https://www.goodfire.com/research/building-stronger-biological-reasoning-models) · 组织维护
 
 **给科研人员做蛋白质功能预测的多模态推理 LLM**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA-BioNeMo/BioReason-Pro-2 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 6 --> 38
-    line [8, 14, 20, 22, 25, 30, 34, 35, 36]
+    title "NVIDIA-BioNeMo/BioReason-Pro-2 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 6 --> 39
+    line [8, 14, 20, 22, 25, 30, 34, 35, 36, 37]
 ```
 
-2026-11-26 8 → 2026-12-05 36（+28）
+2026-11-26 8 → 2026-12-06 37（+29）
 
 
 ---

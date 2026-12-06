@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CharlieGalvin/lexsi-labs-reflexive-agent 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "CharlieGalvin/lexsi-labs-reflexive-agent 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-04 3 → 2026-12-05 5（+2）
+2026-12-04 3 → 2026-12-06 5（+2）
 
 
 ---

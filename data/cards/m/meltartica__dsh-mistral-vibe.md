@@ -40,6 +40,18 @@
 > L3: Mistral on the La Plateforme API as a DeepSeek Harness provider route: the Vibe model
 > L49: Requires DeepSeek Harness with the `dsh` CLI.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "meltartica/dsh-mistral-vibe 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `03bf29e4d999` · [字段定义](../../DATASET.md)*

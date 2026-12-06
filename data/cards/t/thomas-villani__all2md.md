@@ -1,6 +1,6 @@
 # thomas-villani/all2md
 
-⭐ 34 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/thomas-villani/all2md) · [官网](https://all2md.readthedocs.io/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/thomas-villani/all2md) · [官网](https://all2md.readthedocs.io/) · 个人维护
 
 **开发者工具：40+ 格式与 Markdown 双向转换、检索与分块，供 LLM/RAG 流水线用**
 
@@ -46,13 +46,13 @@ Python 库 + CLI + MCP 服务器三形态的文档转换工具：将 PDF、Offic
 
 ```mermaid
 xychart-beta
-    title "thomas-villani/all2md 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-05"]
+    title "thomas-villani/all2md 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
     y-axis "stars" 32 --> 36
-    line [34, 33, 35, 34, 34]
+    line [33, 35, 34, 34]
 ```
 
-2026-11-02 34 → 2026-12-05 34（+0）
+2026-11-06 33 → 2026-12-06 34（+1）
 
 
 ---

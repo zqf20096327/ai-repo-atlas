@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "huzaifa525/claude-code-optimizer 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    title "huzaifa525/claude-code-optimizer 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-02 10 → 2026-12-05 12（+2）
+2026-11-06 10 → 2026-12-06 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # notwitcheer/llm-bench-rig
 
-⭐ 49 · Python · 推送 2026-12-04 · [GitHub](https://github.com/notwitcheer/llm-bench-rig) · 个人维护
+⭐ 49 · Python · 推送 2026-12-05 · [GitHub](https://github.com/notwitcheer/llm-bench-rig) · 个人维护
 
 **NVIDIA GPU 上的 LLM 双引擎基准测试流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "notwitcheer/llm-bench-rig 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-12-05"]
+    title "notwitcheer/llm-bench-rig 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-12-06"]
     y-axis "stars" 40 --> 50
-    line [45, 41, 47, 48, 49, 49]
+    line [41, 47, 48, 49, 49]
 ```
 
-2026-11-02 45 → 2026-12-05 49（+4）
+2026-11-06 41 → 2026-12-06 49（+8）
 
 
 ---

@@ -46,12 +46,12 @@ Electron 桌面应用（Tron 主题），读取本地 ~/.copilot/ 下的会话�
 ```mermaid
 xychart-beta
     title "BinaryMeadow/gridwatch 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-02 35 → 2026-12-05 35（+0）
+2026-11-06 35 → 2026-12-06 35（+0）
 
 
 ---

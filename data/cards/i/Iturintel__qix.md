@@ -1,6 +1,6 @@
 # Iturintel/qix
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Iturintel/qix) · [官网](https://iturintel.github.io/qix/) · 组织维护
+⭐ 105 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Iturintel/qix) · [官网](https://iturintel.github.io/qix/) · 组织维护
 
 **按 GPU 逐层自调优的 LLM 推理服务引擎**
 
@@ -45,13 +45,13 @@ qix 是一个本地 LLM 推理服务引擎：`qix-serve` 启动时读取 GPU（N
 
 ```mermaid
 xychart-beta
-    title "Iturintel/qix 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 94 --> 102
-    line [95, 101]
+    title "Iturintel/qix 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 94 --> 106
+    line [95, 101, 105]
 ```
 
-2026-12-03 95 → 2026-12-05 101（+6）
+2026-12-03 95 → 2026-12-06 105（+10）
 
 
 ---

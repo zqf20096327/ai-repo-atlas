@@ -1,6 +1,6 @@
 # Awaisali36/Lead-Generation-System-using-Google-Map
 
-⭐ 20 · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Awaisali36/Lead-Generation-System-using-Google-Map) · 个人维护
+⭐ 19 · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Awaisali36/Lead-Generation-System-using-Google-Map) · 个人维护
 
 **对话式 AI agent：从 Google Maps 抓取并富集商业销售线索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Awaisali36/Lead-Generation-System-using-Google-Map 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    line [17, 18, 19, 20, 19]
 ```
 
-2026-11-02 17 → 2026-12-05 20（+3）
+2026-11-06 17 → 2026-12-06 19（+2）
 
 
 ---

@@ -44,13 +44,13 @@ OpenAI Swarm 的教育性框架封装，将底层调用替换为 Ollama，实现
 
 ```mermaid
 xychart-beta
-    title "davidaparicio/swarm-ollama 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "davidaparicio/swarm-ollama 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 23 --> 26
-    line [24, 25, 24, 24]
+    line [25, 24, 24]
 ```
 
-2026-11-02 24 → 2026-12-05 24（+0）
+2026-11-06 25 → 2026-12-06 24（-1）
 
 
 ---

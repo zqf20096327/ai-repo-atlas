@@ -1,6 +1,6 @@
 # tongriyaotxt/screen-use
 
-⭐ 15 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/tongriyaotxt/screen-use) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/tongriyaotxt/screen-use) · 个人维护 · 中文 README
 
 **让 AI Agent 通过视觉操作整个 Windows 桌面的 MCP 工具层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tongriyaotxt/screen-use 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-10-31 13 → 2026-12-05 15（+2）
+2026-11-01 13 → 2026-12-06 16（+3）
 
 
 ---

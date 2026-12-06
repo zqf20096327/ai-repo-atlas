@@ -1,6 +1,6 @@
 # rasbt/ai-detector-from-scratch
 
-⭐ 55 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/rasbt/ai-detector-from-scratch) · [官网](https://magazine.sebastianraschka.com/p/ai-detector-from-scratch) · 个人维护
+⭐ 56 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/rasbt/ai-detector-from-scratch) · [官网](https://magazine.sebastianraschka.com/p/ai-detector-from-scratch) · 个人维护
 
 **从零构建 AI 文本检测器的端到端训练与推理项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rasbt/ai-detector-from-scratch 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 50 --> 56
-    line [52, 51, 52, 53, 54, 55, 55]
+    title "rasbt/ai-detector-from-scratch 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 50 --> 57
+    line [51, 52, 53, 54, 55, 56]
 ```
 
-2026-11-02 52 → 2026-12-05 55（+3）
+2026-11-06 51 → 2026-12-06 56（+5）
 
 
 ---

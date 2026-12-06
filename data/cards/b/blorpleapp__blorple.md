@@ -1,6 +1,6 @@
 # blorpleapp/blorple
 
-⭐ 42 · Dart · MIT · 推送 2026-12-03 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
+⭐ 43 · Dart · MIT · 推送 2026-12-03 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
 
 **Android 本地离线 AI 聊天应用，端侧运行 GGUF 模型并保护隐私**
 
@@ -47,13 +47,13 @@ Flutter 编写的 Android 本地优先聊天应用：通过 llama.cpp/llamadart 
 
 ```mermaid
 xychart-beta
-    title "blorpleapp/blorple 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 35 --> 43
-    line [36, 40, 42]
+    title "blorpleapp/blorple 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 35 --> 44
+    line [36, 40, 42, 43]
 ```
 
-2026-12-03 36 → 2026-12-05 42（+6）
+2026-12-03 36 → 2026-12-06 43（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # xiaoyuxie-vico/PyDimension
 
-⭐ 51 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/xiaoyuxie-vico/PyDimension) · [官网](https://xiaoyuxie.top/PyDimension-Book/intro.html) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/xiaoyuxie-vico/PyDimension) · [官网](https://xiaoyuxie.top/PyDimension-Book/intro.html) · 个人维护
 
 **从数据中发现隐藏对称性与无量纲定律的 Python 科学 ML 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaoyuxie-vico/PyDimension 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 50 --> 53
+    line [51, 52]
 ```
 
-2026-11-02 51 → 2026-12-05 51（+0）
+2026-11-06 51 → 2026-12-06 52（+1）
 
 
 ---

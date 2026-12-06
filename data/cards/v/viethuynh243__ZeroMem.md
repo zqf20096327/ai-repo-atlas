@@ -1,6 +1,6 @@
 # viethuynh243/ZeroMem
 
-⭐ 14 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/viethuynh243/ZeroMem) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/viethuynh243/ZeroMem) · 个人维护
 
 **为 Claude Code 提供零 token 长期记忆的确定性检索技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "viethuynh243/ZeroMem 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 15（+1）
 
 
 ---

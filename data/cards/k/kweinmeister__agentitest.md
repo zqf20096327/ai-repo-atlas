@@ -1,6 +1,6 @@
 # kweinmeister/agentitest
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/kweinmeister/agentitest) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kweinmeister/agentitest) · 个人维护
 
 **用自然语言编写浏览器测试的 LLM 测试框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kweinmeister/agentitest 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-11-02 48 → 2026-12-05 50（+2）
+2026-11-06 48 → 2026-12-06 50（+2）
 
 
 ---

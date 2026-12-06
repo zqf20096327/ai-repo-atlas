@@ -1,6 +1,6 @@
 # flyersworder/agentic-data-contracts
 
-⭐ 14 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/flyersworder/agentic-data-contracts) · [官网](https://pypi.org/project/agentic-data-contracts/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/flyersworder/agentic-data-contracts) · [官网](https://pypi.org/project/agentic-data-contracts/) · 个人维护
 
 **面向 AI agent 的 YAML 数据契约库：先教业务域规则再写 SQL**
 
@@ -45,13 +45,13 @@ Python 库，用 YAML 契约向 agent 预先声明业务域、指标定义与治
 
 ```mermaid
 xychart-beta
-    title "flyersworder/agentic-data-contracts 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 9 --> 15
-    line [11, 10, 11, 12, 13, 14, 14]
+    title "flyersworder/agentic-data-contracts 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-02 11 → 2026-12-05 14（+3）
+2026-11-06 10 → 2026-12-06 15（+5）
 
 
 ---

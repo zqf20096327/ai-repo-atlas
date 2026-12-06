@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adinomyerson/FullyDefined-AI-for-SOLIDWORKS 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-11-27", "2026-12-05"]
+    title "adinomyerson/FullyDefined-AI-for-SOLIDWORKS 星数(近 5 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-11-18 3 → 2026-12-05 6（+3）
+2026-11-18 3 → 2026-12-06 6（+3）
 
 
 ---

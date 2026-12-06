@@ -1,6 +1,6 @@
 # faraz-369/rag-agent-failure-catalog
 
-⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/faraz-369/rag-agent-failure-catalog) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/faraz-369/rag-agent-failure-catalog) · 个人维护
 
 **RAG/AI agent 静默失效模式目录：附复现、检测与缓解代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "faraz-369/rag-agent-failure-catalog 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-12-06"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-31 9 → 2026-12-05 10（+1）
+2026-11-01 9 → 2026-12-06 10（+1）
 
 
 ---

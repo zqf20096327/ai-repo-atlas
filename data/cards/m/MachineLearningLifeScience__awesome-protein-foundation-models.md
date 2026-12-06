@@ -41,6 +41,18 @@
 > L9: The field has evolved from family-specific statistical models to large self-supervised foundation models trained on 
 > L21: From shortlisted models, I manually verify new additions to make sure the list remains high quality.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MachineLearningLifeScience/awesome-protein-foundation-models 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-05 11 → 2026-12-06 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1db43816ebfd` · [字段定义](../../DATASET.md)*

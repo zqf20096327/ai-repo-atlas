@@ -1,6 +1,6 @@
 # dliedke/ClaudeCodeExtension
 
-⭐ 84 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
+⭐ 84 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
 
 **在 Visual Studio 内运行 Claude Code 等 AI 编码代理的扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dliedke/ClaudeCodeExtension 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-28", "2026-12-05", "2026-12-06"]
     y-axis "stars" 76 --> 86
-    line [79, 77, 81, 82, 83, 84, 85, 84]
+    line [77, 81, 82, 83, 84, 85, 84, 84]
 ```
 
-2026-11-02 79 → 2026-12-05 84（+5）
+2026-11-06 77 → 2026-12-06 84（+7）
 
 
 ---

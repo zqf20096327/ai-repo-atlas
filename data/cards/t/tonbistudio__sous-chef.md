@@ -1,6 +1,6 @@
 # tonbistudio/sous-chef
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tonbistudio/sous-chef) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tonbistudio/sous-chef) · 个人维护
 
 **面向长屏录像的本地视频编辑器，AI 代理代做粗剪**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tonbistudio/sous-chef 星数(近 6 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 7, 10]
+    title "tonbistudio/sous-chef 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 0 --> 38
+    line [3, 4, 5, 6, 7, 10, 35]
 ```
 
-2026-11-27 3 → 2026-12-05 10（+7）
+2026-11-27 3 → 2026-12-06 35（+32）
 
 
 ---

@@ -41,6 +41,18 @@
 > L30: **LLM Insights** — live KV-cache occupancy and throughput from the model
 > L55:  slots and prefix-cache hits from the server's `/slots` (or vLLM's `/metrics`);
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JustJoshinYaBud/GPU-Observe 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a4fd46b2dea8` · [字段定义](../../DATASET.md)*

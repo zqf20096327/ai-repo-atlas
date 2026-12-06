@@ -1,10 +1,10 @@
 # ahtx/kindi
 
-⭐ 230 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
+⭐ 232 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
 
-**在低价 GPU 与 CPU 上加速本地 LLM 推理的引擎**
+**在低成本 GPU 与 CPU 上运行本地 LLM 的推理引擎**
 
-Kindi 是面向低价硬件的自定义语言模型推理引擎，支持 NVIDIA Kepler 到 RTX 50 系显卡、部分 AMD Radeon 与 x86-64 CPU。提供 OpenAI 兼容服务器（含 prompt cache、tool calls、thinking mode、speculative decoding）、MTP 头草拟、多卡放置与并行请求，内置安装脚本自动检测显卡并下载模型，本地端口 8093 起，可接入 Open WebUI、LM Studio 等客户端。AGPL-3.0 许可，另有商业许可。
+Kindi 是面向低成本 GPU 的自定义语言模型推理引擎，支持从 1 GB 显存的 Quadro K420 到 RTX 50 系列、CMP 170HX、AMD Radeon 及 x86-64 CPU。内置 OpenAI 兼容服务器，提供提示缓存、工具调用、思考模式、投机解码与 MTP 头草拟；通过 kindi use 下载并选择模型，kindi verify 校验输出。提供 Linux/Windows 一键安装脚本，服务器默认监听 127.0.0.1:8093。许可为 AGPL-3.0，另有商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kindi 是面向低价硬件的自定义语言模型推理引擎，支持 NVIDIA 
 
 ## 能力要点
 
-- OpenAI 兼容 API 服务器，支持 prompt cache、tool calls 与 thinking mode
-- 支持从 1 GB 显存的 Quadro K420 到 RTX 50 系及 AMD Radeon 与无 AVX 的 CPU
-- MTP 头两 token 草拟与 DSpine/DSpark drafter
-- 安装脚本自动检测显卡、校验 sha256 并启动本地服务
+- OpenAI 兼容服务器：提示缓存、工具调用、思考模式、投机解码
+- 支持 NVIDIA Kepler 至 RTX 50、CMP 170HX、AMD Radeon 780M/840M/8060S 与 x86-64 CPU
+- MTP 头草拟默认开启，greedy 输出可与 llama.cpp token 级一致
+- 安装器自动检测显卡并给出推荐配置，下载模型并校验 sha256
 
 ## 适用场景
 
-- 在老款或低价 GPU 上运行 30B 级别 MoE 模型
-- 本地部署 OpenAI 兼容 API 供现有客户端调用
-- 在没有 AVX 的旧 CPU 上运行小模型
+- 用旧款或低显存显卡在本地运行大参数 MoE 模型
+- 通过 OpenAI 兼容 API 接入 Open WebUI、LM Studio、Jan 等客户端
+- 在无独显的 x86-64 CPU 机器上运行 Bonsai 与 A3B 模型
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Kindi 是面向低价硬件的自定义语言模型推理引擎，支持 NVIDIA 
 
 > L9: Kindi is a custom inference engine for language models on low-cost GPUs. It runs Prism ML's ternary
 > L13: supports AMD Radeon 780M, 840M and 8060S graphics, and x86-64 CPUs. The OpenAI-compatible server has a prompt
-> L188: 3. Connect a chat client. Kindi uses the OpenAI API at `http://localhost:8093/v1`. In Open WebUI, LM Studio, Jan o
+> L191: 3. Connect a chat client. Kindi uses the OpenAI API at `http://localhost:8093/v1`. In Open WebUI, LM Studio, Jan o
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ahtx/kindi 星数(近 25 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 21 --> 249
-    line [111, 40, 146, 152, 154, 157, 158, 159, 173, 184, 190, 191, 196, 197, 199, 203, 208, 210, 212, 211, 213, 216, 218, 228, 230]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 21 --> 251
+    line [40, 146, 152, 154, 157, 158, 159, 173, 184, 190, 191, 196, 197, 199, 203, 208, 210, 212, 211, 213, 216, 218, 228, 230, 232]
 ```
 
-2026-11-02 111 → 2026-12-05 230（+119）
+2026-11-06 40 → 2026-12-06 232（+192）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `04590ae0d400` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b20f9023b6a6` · [字段定义](../../DATASET.md)*

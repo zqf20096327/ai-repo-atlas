@@ -46,12 +46,12 @@ Python 包（MIT，前身 persona-lab），在 bf16 下对 dense、hybrid-attent
 ```mermaid
 xychart-beta
     title "ashwinsreedhar28/dissident 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-05 3（+0）
+2026-12-04 3 → 2026-12-06 3（+0）
 
 
 ---

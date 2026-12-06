@@ -40,6 +40,18 @@ README 以 Snowflake 与微软扩大战略合作为引子，介绍 CoreGold 虚�
 > L2: Snowflake 与微软宣布扩大多年期战略合作，加速企业级智能体 AI 规模化落地——拓展聊聊出海电商、营销团队与软件开发者在搭建全栈 AI 业务流时，怎么用 CoreGold 虚拟卡 串起软件订阅、云服务与海外推广支付。
 > L8: 在智能体工作流普及的今天，无论是跨境独立站团队还是出海应用开发者，日常都需要同时维护三条核心花销线：**AI 生产力订阅**（大模型、自动化工作流）、**底层云与数据服务**（云服务器、域名、数据库）以及 **海外市场推广与日常消费
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kipifiw115-cloud/coregold-usdt-vcc-snowflake-microsoft-agentic-ai-enterprise-payment-stack-guide 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 low · 依据 README sha `b1b27ea071da` · [字段定义](../../DATASET.md)*

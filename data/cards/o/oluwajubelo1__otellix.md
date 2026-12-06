@@ -1,6 +1,6 @@
 # oluwajubelo1/otellix
 
-⭐ 56 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/oluwajubelo1/otellix) · [官网](https://github.com/oluwajubelo1/otellix/blob/main/docs/laravel-go.md) · 个人维护
+⭐ 57 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/oluwajubelo1/otellix) · [官网](https://github.com/oluwajubelo1/otellix/blob/main/docs/laravel-go.md) · 个人维护
 
 **Go 后端的 LLM 成本追踪与每用户预算控制库**
 
@@ -40,6 +40,18 @@
 > L17: **Otellix is different.** It brings real-time cost enforcement to the application layer.
 > L21: - **🧩 One-Line SDK Middleware**: Already using the official OpenAI or Anthropic Go SDK? Add `option.WithMiddleware(
 > L27: - **📊 Standard-Compliant (OTel)**: 100% OTel compliant. Works with Jaeger, Honeycomb, Prometheus, and Grafana.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oluwajubelo1/otellix 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
+```
+
+2026-12-05 56 → 2026-12-06 57（+1）
 
 
 ---

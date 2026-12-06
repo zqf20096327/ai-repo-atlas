@@ -1,6 +1,6 @@
 # aashari/mcp-server-atlassian-bitbucket
 
-⭐ 164 · TypeScript · 推送 2026-03-06 · [GitHub](https://github.com/aashari/mcp-server-atlassian-bitbucket) · 个人维护
+⭐ 163 · TypeScript · 推送 2026-03-06 · [GitHub](https://github.com/aashari/mcp-server-atlassian-bitbucket) · 个人维护
 
 **连接 AI 助手与 Bitbucket 仓库/PR 的 MCP 服务器**
 
@@ -44,13 +44,13 @@ Node.js/TypeScript 实现的 MCP server，使 Claude Desktop、Cursor、Cline �
 
 ```mermaid
 xychart-beta
-    title "aashari/mcp-server-atlassian-bitbucket 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-05"]
+    title "aashari/mcp-server-atlassian-bitbucket 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-06"]
     y-axis "stars" 162 --> 165
-    line [164, 163, 164, 163, 164, 164]
+    line [163, 164, 163, 164, 163]
 ```
 
-2026-11-02 164 → 2026-12-05 164（+0）
+2026-11-06 163 → 2026-12-06 163（+0）
 
 
 ---

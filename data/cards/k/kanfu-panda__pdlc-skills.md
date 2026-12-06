@@ -1,6 +1,6 @@
 # kanfu-panda/pdlc-skills
 
-⭐ 19 · Shell · MIT · 推送 2026-11-14 · [GitHub](https://github.com/kanfu-panda/pdlc-skills) · [官网](https://kanfu-panda.github.io/pdlc/) · 个人维护 · 中文 README
+⭐ 19 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kanfu-panda/pdlc-skills) · [官网](https://kanfu-panda.github.io/pdlc/) · 个人维护 · 中文 README
 
 **给 AI 编程代理的 PDLC 流程技能插件：以退出码驱动各阶段验收**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kanfu-panda/pdlc-skills 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-02 18 → 2026-12-05 19（+1）
+2026-11-06 18 → 2026-12-06 19（+1）
 
 
 ---

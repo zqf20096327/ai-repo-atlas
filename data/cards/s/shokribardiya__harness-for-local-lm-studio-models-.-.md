@@ -41,6 +41,18 @@
 > L10: Harness is a single-file installer and control CLI that generates an LM Studio Tools Provider plugin. It gives a mo
 > L23: At runtime, the model decides whether to request a tool. Harness does not delegate authorization to the model. Ever
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shokribardiya/harness-for-local-lm-studio-models-.- 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6b927e048f56` · [字段定义](../../DATASET.md)*

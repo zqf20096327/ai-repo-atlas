@@ -1,6 +1,6 @@
 # goruck/home-generative-agent
 
-⭐ 389 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/goruck/home-generative-agent) · [官网](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) · 个人维护
+⭐ 389 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/goruck/home-generative-agent) · [官网](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) · 个人维护
 
 **让 Home Assistant 用户用自然语言控制全屋并生成自动化的 AI agent 集成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "goruck/home-generative-agent 星数(近 14 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 361 --> 391
-    line [371, 363, 376, 377, 378, 380, 382, 383, 384, 385, 386, 387, 388, 389]
+    line [363, 376, 377, 378, 380, 382, 383, 384, 385, 386, 387, 388, 389, 389]
 ```
 
-2026-11-02 371 → 2026-12-05 389（+18）
+2026-11-06 363 → 2026-12-06 389（+26）
 
 
 ---

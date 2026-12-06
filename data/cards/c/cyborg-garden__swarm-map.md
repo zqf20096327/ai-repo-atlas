@@ -1,6 +1,6 @@
 # cyborg-garden/swarm-map
 
-⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/cyborg-garden/swarm-map) · [官网](https://nimbleco.ai) · 组织维护
+⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/cyborg-garden/swarm-map) · [官网](https://nimbleco.ai) · 组织维护
 
 **多租户异构 agent 运行时（Hermes/Letta）的统一管理编排平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cyborg-garden/swarm-map 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-06"]
     y-axis "stars" 25 --> 30
     line [26, 28, 29, 29]
 ```
 
-2026-11-02 26 → 2026-12-05 29（+3）
+2026-11-06 26 → 2026-12-06 29（+3）
 
 
 ---

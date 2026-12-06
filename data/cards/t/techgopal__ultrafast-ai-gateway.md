@@ -1,6 +1,6 @@
 # techgopal/ultrafast-ai-gateway
 
-⭐ 21 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/techgopal/ultrafast-ai-gateway) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/techgopal/ultrafast-ai-gateway) · 个人维护
 
 **自托管 LLM API 网关：单 Rust 二进制提供路由、限额与控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techgopal/ultrafast-ai-gateway 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-02 21 → 2026-12-05 21（+0）
+2026-11-06 21 → 2026-12-06 21（+0）
 
 
 ---

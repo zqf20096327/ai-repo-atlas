@@ -1,6 +1,6 @@
 # wundercorp/loki
 
-⭐ 28 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/wundercorp/loki) · [官网](https://loki.computer) · 组织维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wundercorp/loki) · [官网](https://loki.computer) · 组织维护 · 中文 README
 
 **自我改进的个人 AI agent：学习循环+多平台消息接入**
 
@@ -45,13 +45,13 @@ WunderCorp 开发的命令行 AI agent，核心机制是学习闭环：从任务
 
 ```mermaid
 xychart-beta
-    title "wundercorp/loki 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "wundercorp/loki 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 25 --> 29
-    line [28, 26, 28, 28]
+    line [26, 28, 28]
 ```
 
-2026-11-02 28 → 2026-12-05 28（+0）
+2026-11-06 26 → 2026-12-06 28（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # TestSprite/testsprite-cli
 
-⭐ 5,250 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TestSprite/testsprite-cli) · [官网](https://www.testsprite.com) · 组织维护
+⭐ 5,253 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/TestSprite/testsprite-cli) · [官网](https://www.testsprite.com) · 组织维护
 
-**编码 agent 的自动化测试 CLI：验证 AI 写的代码是否可用**
+**给编码 agent 与开发者提供终端 AI 自动化测试的官方 CLI**
 
-TestSprite 云端测试平台的官方命令行工具：对运行中的前端或后端做真实浏览器/API 测试，测试由云端 agent 生成与执行，结果以面向编码 agent 的结构化 JSON 返回（失败步骤、原因、修复建议、截图与视频证据）。通过 plan→apply→run→result get 的循环将验证结果沉淀为持久测试套件，支持 GitHub Actions PR 门禁、JUnit 报告与本地环境隧道。需 Node.js 20.19+，依赖云端服务运行。
+TestSprite 云测试平台的官方 CLI：在终端中对运行中的前端/后端产品执行测试，通过 project/env 管理目标、plan/apply 由平台 agent 生成并保存测试计划、run 执行并以 JSON 输出 runId/resultId 结果，result get 返回失败步骤、原因与修复建议及截图/视频证据。setup 命令向检测到的编码 agent 安装技能文件，ci init github 生成 PR 门禁。依赖 Node 20.19+，测试在云端运行，本地环境经隧道接入。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ TestSprite 云端测试平台的官方命令行工具：对运行中的前端或
 
 ## 能力要点
 
-- 针对编码 agent 的结果输出：每次运行返回失败步骤、原因与修复建议及截图/视频证据
-- plan→apply→run→result get→fix 循环，通过的测试累积为持久测试套件
-- testsprite setup 自动为检测到的编码 agent 安装技能文件
-- ci init github 生成 PR 门禁，支持 JUnit 报告与机器可读摘要
+- plan → apply → run → result get → fix 的测试闭环，结果以稳定 JSON 契约输出
+- 针对检测到的编码 agent 自动安装技能文件，使其自行驱动测试循环
+- testsprite ci init github 生成 PR 门禁，支持 JUnit 报告与 --summary-file
+- 支持 localhost 环境经隧道由云端 runner 测试
 
 ## 适用场景
 
-- 让编码 agent 在提交代码前自动验证行为是否被测试覆盖
-- 在 GitHub Actions 中对每个 PR 的预览部署运行测试套件
-- 通过隧道对本地运行的前端应用执行云端测试
+- 让编码 agent 在改完代码后自动验证行为是否被测试覆盖
+- CI 中对每个 PR 的预览部署运行测试套件作为门禁
+- 从终端对 staging 或本地环境的 Web 应用执行 E2E 测试
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L33: TestSprite is the AI testing platform 100,000+ teams use to test their software, frontend and backend — in the clou
 > L35: It puts that platform in your coding agent's hands: the agent verifies every behavior it ships, and what broke come
-> L122: - 🔌 **One command to onboard your agent.** `testsprite setup` drops ready-made skill files into your repo — for th
+> L103: |Check credentials or install coding-agent skills|`auth status`, `setup`, `skills status`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TestSprite/testsprite-cli 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 4926 --> 5279
-    line [5142, 4955, 5159, 5168, 5172, 5173, 5176, 5178, 5179, 5183, 5186, 5187, 5188, 5201, 5209, 5217, 5222, 5228, 5229, 5233, 5235, 5238, 5239, 5240, 5245, 5250]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 4926 --> 5282
+    line [4955, 5159, 5168, 5172, 5173, 5176, 5178, 5179, 5183, 5186, 5187, 5188, 5201, 5209, 5217, 5222, 5228, 5229, 5233, 5235, 5238, 5239, 5240, 5245, 5250, 5253]
 ```
 
-2026-11-02 5,142 → 2026-12-05 5,250（+108）
+2026-11-06 4,955 → 2026-12-06 5,253（+298）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `399160f96ac8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `28dc1b262f65` · [字段定义](../../DATASET.md)*

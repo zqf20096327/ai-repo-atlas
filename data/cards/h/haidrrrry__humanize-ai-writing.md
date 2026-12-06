@@ -1,6 +1,6 @@
 # haidrrrry/humanize-ai-writing
 
-⭐ 30 · JavaScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/haidrrrry/humanize-ai-writing) · [官网](https://instagram.com/haidercodes) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/haidrrrry/humanize-ai-writing) · [官网](https://instagram.com/haidercodes) · 个人维护
 
 **让 ChatGPT/Claude 等聊天模型写出类人文风的系统提示词与技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "haidrrrry/humanize-ai-writing 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-23", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 20 --> 31
-    line [23, 21, 27, 26, 28, 27, 29, 30, 30]
+    title "haidrrrry/humanize-ai-writing 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-23", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 20 --> 32
+    line [21, 27, 26, 28, 27, 29, 30, 31]
 ```
 
-2026-11-02 23 → 2026-12-05 30（+7）
+2026-11-06 21 → 2026-12-06 31（+10）
 
 
 ---

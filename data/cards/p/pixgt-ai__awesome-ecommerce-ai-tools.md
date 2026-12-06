@@ -1,6 +1,6 @@
 # pixgt-ai/awesome-ecommerce-ai-tools
 
-⭐ 23 · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/pixgt-ai/awesome-ecommerce-ai-tools) · 组织维护 · 中文 README
+⭐ 24 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/pixgt-ai/awesome-ecommerce-ai-tools) · 组织维护 · 中文 README
 
 **面向电商与跨境卖家的 AI 视觉工具策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "pixgt-ai/awesome-ecommerce-ai-tools 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 15 --> 24
-    line [16, 17, 18, 19, 20, 22, 23, 23]
+    x-axis ["2026-11-06", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-28", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 15 --> 25
+    line [16, 17, 18, 19, 20, 22, 23, 24]
 ```
 
-2026-11-02 16 → 2026-12-05 23（+7）
+2026-11-06 16 → 2026-12-06 24（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # RazvanR1/Vatra
 
-⭐ 40 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/RazvanR1/Vatra) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RazvanR1/Vatra) · 个人维护 · 中文 README
 
 **Home Assistant 本地化智能大脑：学习惯、辨异常、可选本地 AI 代理**
 
@@ -44,13 +44,13 @@ Home Assistant 的 add-on（需 HA OS/Supervised），从人的操作中学习�
 
 ```mermaid
 xychart-beta
-    title "RazvanR1/Vatra 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-05"]
+    title "RazvanR1/Vatra 星数(近 7 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 33 --> 41
-    line [34, 35, 36, 37, 39, 40]
+    line [34, 35, 36, 37, 39, 40, 39]
 ```
 
-2026-11-16 34 → 2026-12-05 40（+6）
+2026-11-16 34 → 2026-12-06 39（+5）
 
 
 ---

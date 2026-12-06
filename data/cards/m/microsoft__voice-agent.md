@@ -1,6 +1,6 @@
 # microsoft/voice-agent
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/voice-agent) · [官网](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent?pivots=portal) · 组织维护
+⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/microsoft/voice-agent) · [官网](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent?pivots=portal) · 组织维护
 
 **开发者在 Foundry Agent Service 上构建语音 agent 的社区中心**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/voice-agent 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-06"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-16 10 → 2026-12-05 13（+3）
+2026-11-16 10 → 2026-12-06 13（+3）
 
 
 ---

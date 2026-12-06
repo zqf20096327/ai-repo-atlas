@@ -1,6 +1,6 @@
 # wilsen0/moku
 
-⭐ 29 · HTML · 推送 2026-10-23 · [GitHub](https://github.com/wilsen0/moku) · [官网](https://mokuapp.dev/) · 组织维护 · 中文 README
+⭐ 30 · HTML · 推送 2026-10-23 · [GitHub](https://github.com/wilsen0/moku) · [官网](https://mokuapp.dev/) · 组织维护 · 中文 README
 
 **移动/桌面跨平台 SSH 工作台：扫描并一键恢复远端 AI 编程会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wilsen0/moku 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-02 29 → 2026-12-05 29（+0）
+2026-11-06 29 → 2026-12-06 30（+1）
 
 
 ---

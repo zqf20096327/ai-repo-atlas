@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tirthsidhpura/resume_matcher 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "tirthsidhpura/resume_matcher 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 41 --> 51
-    line [42, 50, 42, 42]
+    line [50, 42, 42]
 ```
 
-2026-11-02 42 → 2026-12-05 42（+0）
+2026-11-06 50 → 2026-12-06 42（-8）
 
 
 ---

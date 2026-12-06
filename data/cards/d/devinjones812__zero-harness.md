@@ -1,6 +1,6 @@
 # devinjones812/zero-harness
 
-⭐ 11 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/devinjones812/zero-harness) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/devinjones812/zero-harness) · 个人维护
 
 **极简终端编码 Agent：用任意 OpenAI/Anthropic 兼容模型改代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "devinjones812/zero-harness 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-03 10 → 2026-12-05 11（+1）
+2026-12-03 10 → 2026-12-06 11（+1）
 
 
 ---

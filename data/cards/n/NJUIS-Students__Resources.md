@@ -1,6 +1,6 @@
 # NJUIS-Students/Resources
 
-⭐ 137 · HTML · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/NJUIS-Students/Resources) · [官网](https://njuis-students.github.io/) · 组织维护 · 中文 README
+⭐ 138 · HTML · GPL-3.0 · 推送 2026-09-02 · [GitHub](https://github.com/NJUIS-Students/Resources) · [官网](https://njuis-students.github.io/) · 组织维护 · 中文 README
 
 **南京大学智能学院课程资料库：课件、试卷与笔记**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NJUIS-Students/Resources 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 129 --> 138
-    line [135, 130, 135, 136, 137, 137]
+    title "NJUIS-Students/Resources 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 129 --> 139
+    line [130, 135, 136, 137, 138]
 ```
 
-2026-11-02 135 → 2026-12-05 137（+2）
+2026-11-06 130 → 2026-12-06 138（+8）
 
 
 ---

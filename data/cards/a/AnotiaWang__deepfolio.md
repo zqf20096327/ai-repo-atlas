@@ -1,6 +1,6 @@
 # AnotiaWang/deepfolio
 
-⭐ 2,232 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
+⭐ 2,233 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/AnotiaWang/deepfolio) · [官网](https://deep-research.ataw.top) · 个人维护
 
 **自托管深度研究 agent：把问题变成带引用的报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnotiaWang/deepfolio 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 2231 --> 2233
-    line [2232, 2232]
+    x-axis ["2026-12-04", "2026-12-06"]
+    y-axis "stars" 2231 --> 2234
+    line [2232, 2233]
 ```
 
-2026-12-04 2,232 → 2026-12-05 2,232（+0）
+2026-12-04 2,232 → 2026-12-06 2,233（+1）
 
 
 ---

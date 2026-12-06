@@ -1,6 +1,6 @@
 # ITSpecialist111/ai_automation_suggester
 
-⭐ 814 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ITSpecialist111/ai_automation_suggester) · 个人维护
+⭐ 815 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ITSpecialist111/ai_automation_suggester) · 个人维护
 
 **Home Assistant 集成：用 AI 分析家居实体并生成自动化 YAML 建议**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ITSpecialist111/ai_automation_suggester 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 801 --> 815
-    line [805, 802, 806, 807, 810, 811, 812, 811, 812, 811, 813, 814, 814]
+    title "ITSpecialist111/ai_automation_suggester 星数(近 12 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 801 --> 816
+    line [802, 806, 807, 810, 811, 812, 811, 812, 811, 813, 814, 815]
 ```
 
-2026-11-02 805 → 2026-12-05 814（+9）
+2026-11-06 802 → 2026-12-06 815（+13）
 
 
 ---

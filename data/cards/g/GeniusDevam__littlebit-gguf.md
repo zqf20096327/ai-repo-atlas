@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeniusDevam/littlebit-gguf 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-12-06"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-05 4（+0）
+2026-11-26 4 → 2026-12-06 4（+0）
 
 
 ---

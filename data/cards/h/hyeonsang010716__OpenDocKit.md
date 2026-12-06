@@ -1,6 +1,6 @@
 # hyeonsang010716/OpenDocKit
 
-⭐ 71 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
 
 **为开发者把各类文档转成 LLM-ready Markdown 的解析库**
 
@@ -46,13 +46,13 @@ Python 库与 CLI，将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTM
 
 ```mermaid
 xychart-beta
-    title "hyeonsang010716/OpenDocKit 星数(近 14 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 7 --> 76
-    line [12, 16, 17, 37, 42, 43, 47, 49, 54, 55, 59, 65, 69, 71]
+    title "hyeonsang010716/OpenDocKit 星数(近 15 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 6 --> 78
+    line [12, 16, 17, 37, 42, 43, 47, 49, 54, 55, 59, 65, 69, 71, 72]
 ```
 
-2026-11-15 12 → 2026-12-05 71（+59）
+2026-11-15 12 → 2026-12-06 72（+60）
 
 
 ---

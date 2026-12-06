@@ -1,6 +1,6 @@
 # maxkxd/extremely-autonomous-agents
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/maxkxd/extremely-autonomous-agents) · [官网](https://extremely.agency) · 个人维护
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/maxkxd/extremely-autonomous-agents) · [官网](https://extremely.agency) · 个人维护
 
 **开源 AI 代理机构桌面应用：多 agent 跑在已有 AI 账号上**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "maxkxd/extremely-autonomous-agents 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "maxkxd/extremely-autonomous-agents 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-04 4 → 2026-12-05 6（+2）
+2026-12-04 4 → 2026-12-06 6（+2）
 
 
 ---

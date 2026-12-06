@@ -1,10 +1,10 @@
 # Abilityai/trinity
 
-⭐ 828 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Abilityai/trinity) · [官网](https://www.ability.ai/trinity) · 组织维护
+⭐ 829 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Abilityai/trinity) · [官网](https://www.ability.ai/trinity) · 组织维护
 
-**自托管 AI Agent 平台：为企业运行、治理持久化 agent 舰队**
+**自托管 AI Agent 运行平台：给 AI Native 公司部署、治理生产级 agent**
 
-Trinity 是一个开源自托管的 agent 编排平台：agent 以容器运行，可挂在部门与角色结构下，通过调度、循环、agent 间调用进行编排；不可逆操作经人工审批门（Inbox 审批卡），所有工具调用写入只追加审计日志，agent 状态以 git 仓库形式由用户持有。运行时支持 Claude Code、OpenAI Codex、Gemini CLI 三种，聊天内可切换。Apache 2.0 开源全部平台功能，Enterprise 通过可选私有子模块提供 SSO、RBAC、合规导出等治理功能。部署依赖 Docker 与 Docker Compose v2。
+Trinity 是一个开源（Apache 2.0）自托管的 AI Agent 平台：将 Claude Code、OpenAI Codex、Gemini CLI 三种运行时上的持久化 agent 组织为部门、角色与汇报线，提供审批门（gated skills 与 Inbox）、git 形式的 agent 状态、append-only 审计日志、执行台账、成本限制与 kill switch；通过内置的 Cornelius 认知架构把运行产出沉淀为文件形式的知识。平台本身不含模型，需在部署后连接模型运行时；Enterprise 模块以可选子模块提供组织管理、SSO、RBAC、合规套件等。提供 Docker 一键安装脚本、git clone 部署、云市场镜像与 trinity-cli（pip）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Trinity 是一个开源自托管的 agent 编排平台：agent 以容器运行�
 
 ## 能力要点
 
-- agent 状态为用户持有的 git 仓库，工具调用写入 append-only 审计日志
-- gated skill 审批门：请求在 agent 看到前冻结，审批人经 Inbox 处理
-- 三种运行时（Claude Code/Codex/Gemini CLI），per-chat 模型选择器
-- Cornelius 认知架构将运行经验沉淀为仓库内文件
+- 支持 Claude Code、OpenAI Codex、Gemini CLI 三种运行时，按聊天切换
+- gated skills 审批门、Inbox 审批卡片、append-only 审计日志与 SHA-256 哈希链选项
+- agent 状态以自有 git 仓库形式存在，支持 GitHub 同步与回滚
+- channels 覆盖 Slack、Telegram、WhatsApp、语音电话、MCP、REST、CLI
 
 ## 适用场景
 
-- 自托管运行有角色与汇报线的多 agent 团队
-- 需要人工审批门与审计日志的 agent 治理场景
-- 让编码 agent 打包并部署业务 agent 到平台
+- 在公司自有基础设施上部署和运行多个生产级 AI agent
+- 对不可逆操作设置人工审批门并留存审计记录
+- 把 agent 的运行经验沉淀为团队可复用的知识文件
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `LLM 可观测性` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: **Trinity is the operating system for the AI-native company - that you own.**
-> L120: Three runtimes - Claude Code, OpenAI Codex, Gemini CLI - and a model picker per chat. Each agent is its own contai
-> L163: |**Open source - Apache 2.0, free**|**Enterprise adds**|
+> L24: Persistent agents that keep their memory, share what they learn, and ship their own improvements - governed by rece
+> L26: *Your coding agent writes the agent. Trinity runs it in production - with state, permissions and receipts.* It runs
+> L122: Three runtimes - Claude Code, OpenAI Codex, Gemini CLI - and a model picker per chat. Each agent is its own contai
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Abilityai/trinity 星数(近 25 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 683 --> 841
-    line [726, 696, 750, 757, 761, 764, 767, 770, 775, 778, 782, 787, 791, 792, 794, 796, 801, 807, 813, 816, 817, 822, 825, 827, 828]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 683 --> 842
+    line [696, 750, 757, 761, 764, 767, 770, 775, 778, 782, 787, 791, 792, 794, 796, 801, 807, 813, 816, 817, 822, 825, 827, 828, 829]
 ```
 
-2026-11-02 726 → 2026-12-05 828（+102）
+2026-11-06 696 → 2026-12-06 829（+133）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `36cc61ad1dbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `07f9591c022a` · [字段定义](../../DATASET.md)*

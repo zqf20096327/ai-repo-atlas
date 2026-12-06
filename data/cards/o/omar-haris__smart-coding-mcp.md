@@ -1,6 +1,6 @@
 # omar-haris/smart-coding-mcp
 
-⭐ 200 · JavaScript · MIT · 推送 2026-01-06 · [GitHub](https://github.com/omar-haris/smart-coding-mcp) · 个人维护
+⭐ 199 · JavaScript · MIT · 推送 2026-01-06 · [GitHub](https://github.com/omar-haris/smart-coding-mcp) · 个人维护
 
 **给 AI 编程助手的本地语义代码搜索 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omar-haris/smart-coding-mcp 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 199 --> 201
-    line [200, 200]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 198 --> 201
+    line [200, 199]
 ```
 
-2026-11-02 200 → 2026-12-05 200（+0）
+2026-11-06 200 → 2026-12-06 199（-1）
 
 
 ---

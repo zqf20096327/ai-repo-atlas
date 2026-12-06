@@ -46,12 +46,12 @@ Santander AI Lab 开源、José M. Álvarez 著作的机器学习研究代码，
 ```mermaid
 xychart-beta
     title "SantanderAI/causal-perception-implementation 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-02 42 → 2026-12-05 42（+0）
+2026-11-06 42 → 2026-12-06 42（+0）
 
 
 ---

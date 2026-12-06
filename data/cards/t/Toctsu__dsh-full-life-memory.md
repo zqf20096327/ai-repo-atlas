@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Toctsu/dsh-full-life-memory 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-05"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "Toctsu/dsh-full-life-memory 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-10-31 3 → 2026-12-05 4（+1）
+2026-11-01 4 → 2026-12-06 4（+0）
 
 
 ---

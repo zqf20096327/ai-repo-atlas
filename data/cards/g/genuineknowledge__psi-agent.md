@@ -42,6 +42,18 @@
 > L16: - **进程隔离**。模型转发、agent 循环和界面是三个进程，彼此用 OpenAI Chat Completions 协议经 Unix socket、TCP 或 Windows 命名管道通信。重启、替换或调试其中一个，不影响另
 > L86: 基础包里有内核、REPL 和 CLI 两个对话入口，以及 Gateway。要连 MCP 服务就装 `psi-agent[mcp]`，要用 Telegram 就装 `psi-agent[telegram]`，要跑桌面应用就装 `ps
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "genuineknowledge/psi-agent 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `11c82c03399d` · [字段定义](../../DATASET.md)*

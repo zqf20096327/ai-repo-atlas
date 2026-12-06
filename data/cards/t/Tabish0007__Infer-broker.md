@@ -1,6 +1,6 @@
 # Tabish0007/Infer-broker
 
-⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Tabish0007/Infer-broker) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Tabish0007/Infer-broker) · 个人维护
 
 **K8s 上多团队自助 GPU 推理平台，带配额队列与按团队计费**
 
@@ -41,6 +41,18 @@
 > L21: |**Tenancy**|`cli/platform new-team` -> namespace, ResourceQuota, LimitRange, NetworkPolicy, LocalQueue|Onboarding 
 > L23: |**Serving**|OpenAI-compatible endpoint, scale-to-zero on idle|Idle capacity costs nothing|
 > L24: |**Chargeback**|Per-pod allocation -> GPU-hours -> EUR invoice|The part nobody has|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tabish0007/Infer-broker 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-05 5 → 2026-12-06 6（+1）
 
 
 ---

@@ -45,12 +45,12 @@ ACL 2026 findings 论文的官方实现：提出 GRIL（Grounded Reasoning via I
 ```mermaid
 xychart-beta
     title "ZJU-REAL/GRIL 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-02 25 → 2026-12-05 25（+0）
+2026-11-06 25 → 2026-12-06 25（+0）
 
 
 ---

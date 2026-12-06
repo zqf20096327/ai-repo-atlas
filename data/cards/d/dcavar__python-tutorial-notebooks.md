@@ -43,13 +43,13 @@ Damir Cavar 自 2016 年起在印第安纳大学计算语言学、NLP、ML、AI 
 
 ```mermaid
 xychart-beta
-    title "dcavar/python-tutorial-notebooks 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "dcavar/python-tutorial-notebooks 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 164 --> 167
-    line [166, 165]
+    line [166, 165, 165]
 ```
 
-2026-11-02 166 → 2026-12-05 165（-1）
+2026-11-06 166 → 2026-12-06 165（-1）
 
 
 ---

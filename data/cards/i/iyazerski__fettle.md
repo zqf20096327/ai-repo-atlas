@@ -42,6 +42,18 @@
 > L20: - **Private, open source, your choice of AI.** Works with your ChatGPT plan, OpenAI, OpenRouter, or local models vi
 > L57: - **API:** any OpenAI-compatible API (OpenAI, OpenRouter, Ollama, LM Studio, and others) that lists models at `/v1/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iyazerski/fettle 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `712a667830bc` · [字段定义](../../DATASET.md)*

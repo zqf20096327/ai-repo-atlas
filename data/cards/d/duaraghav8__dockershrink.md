@@ -1,6 +1,6 @@
 # duaraghav8/dockershrink
 
-⭐ 415 · Go · MPL-2.0 · 推送 2026-02-26 · [GitHub](https://github.com/duaraghav8/dockershrink) · 个人维护
+⭐ 416 · Go · MPL-2.0 · 推送 2026-02-26 · [GitHub](https://github.com/duaraghav8/dockershrink) · 个人维护
 
 **AI 辅助缩减 Docker 镜像体积的命令行工具（当前仅 Node.js）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "duaraghav8/dockershrink 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 414 --> 420
-    line [419, 418, 416, 417, 416, 415, 415]
+    title "duaraghav8/dockershrink 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 414 --> 419
+    line [418, 416, 417, 416, 415, 416]
 ```
 
-2026-11-02 419 → 2026-12-05 415（-4）
+2026-11-06 418 → 2026-12-06 416（-2）
 
 
 ---

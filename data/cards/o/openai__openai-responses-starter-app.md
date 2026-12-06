@@ -1,6 +1,6 @@
 # openai/openai-responses-starter-app
 
-⭐ 889 · TypeScript · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/openai/openai-responses-starter-app) · 组织维护
+⭐ 888 · TypeScript · NOASSERTION · 推送 2025-12-15 · [GitHub](https://github.com/openai/openai-responses-starter-app) · 组织维护
 
 **基于 OpenAI Responses API 的 NextJS 对话助手起始模板**
 
@@ -45,12 +45,12 @@ OpenAI 官方维护的 NextJS 起始应用，演示 Responses API 的用法：�
 ```mermaid
 xychart-beta
     title "openai/openai-responses-starter-app 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 878 --> 890
-    line [880, 881, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889]
+    line [881, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 888]
 ```
 
-2026-11-02 880 → 2026-12-05 889（+9）
+2026-11-06 881 → 2026-12-06 888（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # volt-l18/llm-redteam-pipeline
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/volt-l18/llm-redteam-pipeline) · 个人维护
+⭐ 33 · Python · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/volt-l18/llm-redteam-pipeline) · 个人维护
 
 **自动化多轮 LLM 红队评测管线：攻防对话评估模型安全边界**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "volt-l18/llm-redteam-pipeline 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 26 --> 33
-    line [30, 27, 32, 31, 32, 31, 32, 32]
+    title "volt-l18/llm-redteam-pipeline 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 26 --> 34
+    line [27, 32, 31, 32, 31, 32, 33]
 ```
 
-2026-11-02 30 → 2026-12-05 32（+2）
+2026-11-06 27 → 2026-12-06 33（+6）
 
 
 ---

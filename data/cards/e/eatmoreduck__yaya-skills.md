@@ -1,6 +1,6 @@
 # eatmoreduck/yaya-skills
 
-⭐ 11 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/eatmoreduck/yaya-skills) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/eatmoreduck/yaya-skills) · 个人维护 · 中文 README
 
 **写作者的 X Space 转中文干货笔记 Agent 技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eatmoreduck/yaya-skills 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-05"]
+    title "eatmoreduck/yaya-skills 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-06"]
     y-axis "stars" 7 --> 12
-    line [9, 8, 9, 10, 11, 11]
+    line [8, 9, 10, 11, 11]
 ```
 
-2026-11-02 9 → 2026-12-05 11（+2）
+2026-11-06 8 → 2026-12-06 11（+3）
 
 
 ---

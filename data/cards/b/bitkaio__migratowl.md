@@ -1,6 +1,6 @@
 # bitkaio/migratowl
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/bitkaio/migratowl) · [官网](https://migratowl.bitkaio.com) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/bitkaio/migratowl) · [官网](https://migratowl.bitkaio.com) · 组织维护
 
 **AI 依赖升级分析器：沙箱实测并解释依赖升级是否会破坏项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bitkaio/migratowl 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-02 20 → 2026-12-05 20（+0）
+2026-11-06 20 → 2026-12-06 19（-1）
 
 
 ---

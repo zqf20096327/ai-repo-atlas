@@ -1,6 +1,6 @@
 # anakin87/llm-rl-environments-lil-course
 
-⭐ 247 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/anakin87/llm-rl-environments-lil-course) · 个人维护
+⭐ 248 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/anakin87/llm-rl-environments-lil-course) · 个人维护
 
 **面向 LLM 的强化学习环境小课程：构建井字棋环境训练小模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anakin87/llm-rl-environments-lil-course 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 235 --> 248
-    line [242, 236, 243, 244, 245, 246, 247, 247]
+    title "anakin87/llm-rl-environments-lil-course 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-20", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 235 --> 249
+    line [236, 243, 244, 245, 246, 247, 248]
 ```
 
-2026-11-02 242 → 2026-12-05 247（+5）
+2026-11-06 236 → 2026-12-06 248（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # Molkaat/road-to-kaust
 
-⭐ 12 · HTML · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
+⭐ 16 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Molkaat/road-to-kaust) · [官网](https://molkaat.github.io/road-to-kaust/) · 个人维护
 
 **面向 ML/CS 申请者的 KAUST 全额资助项目申请指南**
 
@@ -41,6 +41,18 @@
 > L3:  Every route into KAUST, with official apply links and verified deadlines.
 > L105: 1. **Official sources only.** Every entry links to a `kaust.edu.sa` page or a named official program site. No aggr
 > L144: This repository is **not affiliated with, endorsed by, or produced by KAUST**. It is maintained by Molka Trabelsi,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Molkaat/road-to-kaust 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 11 --> 17
+    line [12, 16]
+```
+
+2026-12-05 12 → 2026-12-06 16（+4）
 
 
 ---

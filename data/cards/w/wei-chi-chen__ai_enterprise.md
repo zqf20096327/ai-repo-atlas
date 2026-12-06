@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wei-chi-chen/ai_enterprise 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-05"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    title "wei-chi-chen/ai_enterprise 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-10-31 4 → 2026-12-05 5（+1）
+2026-11-01 5 → 2026-12-06 5（+0）
 
 
 ---

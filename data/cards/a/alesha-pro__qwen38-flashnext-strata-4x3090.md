@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alesha-pro/qwen38-flashnext-strata-4x3090 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-12-05"]
+    title "alesha-pro/qwen38-flashnext-strata-4x3090 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-14", "2026-12-05", "2026-12-06"]
     y-axis "stars" 8 --> 12
-    line [9, 10, 11]
+    line [9, 10, 11, 11]
 ```
 
-2026-11-08 9 → 2026-12-05 11（+2）
+2026-11-08 9 → 2026-12-06 11（+2）
 
 
 ---

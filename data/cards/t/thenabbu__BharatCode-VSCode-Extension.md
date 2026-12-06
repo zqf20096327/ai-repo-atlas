@@ -46,13 +46,13 @@ bharatcode.ai（LLM 推理服务商）的 VS Code 客户端扩展，由 Kilo Cod
 
 ```mermaid
 xychart-beta
-    title "thenabbu/BharatCode-VSCode-Extension 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-05"]
+    title "thenabbu/BharatCode-VSCode-Extension 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-06"]
     y-axis "stars" 1 --> 85
-    line [38, 8, 50, 77, 78, 78]
+    line [8, 50, 77, 78, 78]
 ```
 
-2026-11-02 38 → 2026-12-05 78（+40）
+2026-11-06 8 → 2026-12-06 78（+70）
 
 
 ---

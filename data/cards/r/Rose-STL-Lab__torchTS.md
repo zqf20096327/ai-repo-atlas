@@ -44,12 +44,12 @@ TorchTS 是基于 PyTorch 与 PyTorch Lightning 构建的时间序列建模库�
 ```mermaid
 xychart-beta
     title "Rose-STL-Lab/torchTS 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-11-02 85 → 2026-12-05 85（+0）
+2026-11-06 85 → 2026-12-06 85（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mhajder/ghostfolio-mcp
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/mhajder/ghostfolio-mcp) · [官网](https://pypi.org/project/ghostfolio-mcp/) · 个人维护
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mhajder/ghostfolio-mcp) · [官网](https://pypi.org/project/ghostfolio-mcp/) · 个人维护
 
 **让 AI agent 查询与管理 Ghostfolio 投资组合的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mhajder/ghostfolio-mcp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-18", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-18", "2026-12-04", "2026-12-06"]
     y-axis "stars" 20 --> 23
     line [22, 21, 22, 22]
 ```
 
-2026-11-02 22 → 2026-12-05 22（+0）
+2026-11-06 22 → 2026-12-06 22（+0）
 
 
 ---

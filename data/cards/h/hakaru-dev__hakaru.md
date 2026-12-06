@@ -1,6 +1,6 @@
 # hakaru-dev/hakaru
 
-⭐ 318 · Haskell · BSD-3-Clause · 推送 2026-03-31 · [GitHub](https://github.com/hakaru-dev/hakaru) · 组织维护
+⭐ 319 · Haskell · BSD-3-Clause · 推送 2026-03-31 · [GitHub](https://github.com/hakaru-dev/hakaru) · 组织维护
 
 **简单类型概率编程语言，用于指定概率模型与推断算法**
 
@@ -44,12 +44,12 @@ Hakaru 是一门简单类型的概率编程语言，面向概率模型与推断�
 ```mermaid
 xychart-beta
     title "hakaru-dev/hakaru 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-19", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-19", "2026-12-06"]
     y-axis "stars" 316 --> 320
-    line [319, 317, 318, 318]
+    line [319, 317, 318, 319]
 ```
 
-2026-11-02 319 → 2026-12-05 318（-1）
+2026-11-06 319 → 2026-12-06 319（+0）
 
 
 ---

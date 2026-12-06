@@ -1,6 +1,6 @@
 # asus4/tf-lite-unity-sample
 
-⭐ 960 · C# · 推送 2026-05-28 · [GitHub](https://github.com/asus4/tf-lite-unity-sample) · 个人维护
+⭐ 959 · C# · 推送 2026-05-28 · [GitHub](https://github.com/asus4/tf-lite-unity-sample) · 个人维护
 
 **TensorFlow Lite 与 MediaPipe 在 Unity 中的示例与插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asus4/tf-lite-unity-sample 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 959 --> 963
-    line [962, 961, 962, 961, 960]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 958 --> 963
+    line [961, 962, 961, 960, 959]
 ```
 
-2026-11-02 962 → 2026-12-05 960（-2）
+2026-11-06 961 → 2026-12-06 959（-2）
 
 
 ---

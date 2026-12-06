@@ -1,6 +1,6 @@
 # mr-karan/hodor
 
-⭐ 118 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
+⭐ 118 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
 
 **AI 代码审查 Agent：自动审查 GitHub/GitLab PR 与本地 diff**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mr-karan/hodor 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29", "2026-12-05"]
+    title "mr-karan/hodor 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29", "2026-12-06"]
     y-axis "stars" 111 --> 119
-    line [114, 112, 115, 116, 117, 118, 118]
+    line [112, 115, 116, 117, 118, 118]
 ```
 
-2026-11-02 114 → 2026-12-05 118（+4）
+2026-11-06 112 → 2026-12-06 118（+6）
 
 
 ---

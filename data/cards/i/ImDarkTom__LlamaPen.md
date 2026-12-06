@@ -1,6 +1,6 @@
 # ImDarkTom/LlamaPen
 
-⭐ 451 · Vue · AGPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/ImDarkTom/LlamaPen) · [官网](https://llamapen.app) · 个人维护
+⭐ 450 · Vue · AGPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/ImDarkTom/LlamaPen) · [官网](https://llamapen.app) · 个人维护
 
 **本地 LLM 提供方的免安装 Web 聊天界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ImDarkTom/LlamaPen 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 450 --> 452
-    line [451, 451]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 449 --> 452
+    line [451, 450]
 ```
 
-2026-11-02 451 → 2026-12-05 451（+0）
+2026-11-06 451 → 2026-12-06 450（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L15: smolbento follows both. Both run each agent in its own microVM, and neither needs Docker Engine on
 > L36: - **Network:** each sandbox gets a policy (`balanced`, `deny-all` or `allow-all`, plus your rules),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pelotech/smolbento 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4b0762ec40da` · [字段定义](../../DATASET.md)*

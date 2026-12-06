@@ -40,6 +40,18 @@
 > L3: Artificial Analysis scores open-weights models on its Intelligence Index, but plots it against price and speed, not 
 > L25: - **Two Intelligence Index versions.** Artificial Analysis replaced its index in late October 2026 (different compo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mr-september/artificial-analysis-weights 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6b1c98c4c22d` · [字段定义](../../DATASET.md)*

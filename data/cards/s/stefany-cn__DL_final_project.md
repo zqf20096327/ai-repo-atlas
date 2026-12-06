@@ -45,12 +45,12 @@ UFRGS 深度学习课程期末项目，在 Flowers102 与 BloodMNIST 两个数�
 ```mermaid
 xychart-beta
     title "stefany-cn/DL_final_project 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    x-axis ["2026-12-02", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-05 3（+0）
+2026-12-02 3 → 2026-12-06 3（+0）
 
 
 ---

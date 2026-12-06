@@ -1,6 +1,6 @@
 # hystax/optscale-kompressor
 
-⭐ 86 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
+⭐ 87 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
 
 **为编码 agent 压缩 API 账单的本地确定性提示压缩代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hystax/optscale-kompressor 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 71 --> 87
-    line [72, 74, 75, 76, 77, 79, 85, 86]
+    title "hystax/optscale-kompressor 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 71 --> 88
+    line [72, 74, 75, 76, 77, 79, 85, 86, 87]
 ```
 
-2026-11-26 72 → 2026-12-05 86（+14）
+2026-11-26 72 → 2026-12-06 87（+15）
 
 
 ---

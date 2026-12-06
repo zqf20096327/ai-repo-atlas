@@ -1,6 +1,6 @@
 # Syscallh00k/PS-Vita-Ai-knowledge-Skills
 
-⭐ 4 · 推送 2026-11-04 · [GitHub](https://github.com/Syscallh00k/PS-Vita-Ai-knowledge-Skills) · 个人维护
+⭐ 5 · 推送 2026-11-04 · [GitHub](https://github.com/Syscallh00k/PS-Vita-Ai-knowledge-Skills) · 个人维护
 
 **面向 AI 的 PS Vita 开发知识文档与任务技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Syscallh00k/PS-Vita-Ai-knowledge-Skills 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-25 3 → 2026-12-05 4（+1）
+2026-11-25 3 → 2026-12-06 5（+2）
 
 
 ---

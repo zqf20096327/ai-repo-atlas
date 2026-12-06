@@ -1,6 +1,6 @@
 # OpenComDev/Flux-Tool
 
-⭐ 11 · JavaScript · 推送 2025-12-09 · [GitHub](https://github.com/OpenComDev/Flux-Tool) · [官网](https://fluxtool.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向创作者与团队的多模态 AI 内容生成一体化平台**
 

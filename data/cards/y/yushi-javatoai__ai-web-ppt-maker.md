@@ -41,6 +41,18 @@
 > L14: - **长文一键拆解**：后端调用 OpenAI 兼容协议大模型，将长文案重构为 6~12 页结构化 PPT（封面 / 章节 / 要点 / 数据指标 / 双栏对比 / 金句 / 结尾等 7 种版式）。
 > L29: |AI|OpenAI 兼容协议 `POST /chat/completions`（stream: true），原生 fetch 解析 SSE|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yushi-javatoai/ai-web-ppt-maker 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-05 12 → 2026-12-06 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `dc7fbceda6a9` · [字段定义](../../DATASET.md)*

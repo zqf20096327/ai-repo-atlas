@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PacktPublishing/Building-Natural-Language-and-LLM-Pipelines 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-28", "2026-12-05"]
+    title "PacktPublishing/Building-Natural-Language-and-LLM-Pipelines 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-28", "2026-12-06"]
     y-axis "stars" 68 --> 73
-    line [70, 69, 70, 71, 72, 72]
+    line [69, 70, 71, 72, 72]
 ```
 
-2026-11-02 70 → 2026-12-05 72（+2）
+2026-11-06 69 → 2026-12-06 72（+3）
 
 
 ---

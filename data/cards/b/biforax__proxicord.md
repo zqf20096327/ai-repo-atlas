@@ -1,6 +1,6 @@
 # biforax/proxicord
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/biforax/proxicord) · [官网](https://biforax.com) · 组织维护
+⭐ 16 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/biforax/proxicord) · [官网](https://biforax.com) · 组织维护
 
 **面向开发者的 CPU 端向量检索引擎：无 GPU 做高召回语义搜索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "biforax/proxicord 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-03", "2026-12-06"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-03 15 → 2026-12-05 15（+0）
+2026-12-03 15 → 2026-12-06 16（+1）
 
 
 ---

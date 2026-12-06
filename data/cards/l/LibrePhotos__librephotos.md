@@ -1,10 +1,10 @@
 # LibrePhotos/librephotos
 
-⭐ 8,192 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
+⭐ 8,193 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/LibrePhotos/librephotos) · [官网](https://docs.librephotos.com/) · 组织维护
 
-**自托管照片管理服务：人脸识别与语义搜索整理照片**
+**自托管照片管理服务，提供人脸识别与语义搜索**
 
-自托管的开源照片管理服务，monorepo 包含 Django 6 后端、React 19 前端、Expo 移动端与文档站点。核心功能为时间线浏览、多用户与共享相册、RAW/HEIC 等格式支持；机器学习侧使用 InsightFace 做人脸检测、hdbscan 与多层感知机做人脸聚类、OpenCLIP 与 CLIP 做标注与语义搜索，全部模型经 ONNX Runtime 运行，不依赖 PyTorch。提供 Windows 安装包、Apple silicon 应用、Docker/Compose/Kubernetes 部署，机器学习功能建议 8 GB 以上内存。
+自托管的开源照片管理服务：支持 RAW/HEIC/JPEG XL 等格式、视频与实况照片、时间线与地图、多用户与共享相册、OpenID Connect 单点登录。机器学习部分使用 ONNX Runtime 运行全部模型：InsightFace 人脸检测、hdbscan 聚类、OpenCLIP ViT-B/32 支持标注/语义搜索/相似照片、PP-OCR 文字识别、LFM2.5-VL 图片描述。提供 Windows 安装包、Mac Apple Silicon 应用、Docker 单容器/Compose、Kubernetes 等多种部署方式，最低 4 GB 内存。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 人脸检测与聚类：命名一次后自动建议其余照片
-- 基于 CLIP/OpenCLIP 的语义搜索（如"dog on a beach"）与相似照片检索
-- 支持 RAW、HEIC、JPEG XL 及视频、live photos
-- 单一镜像、Docker Compose（可选 NVIDIA GPU）、Kubernetes 等多种部署方式
+- InsightFace 人脸检测与 hdbscan/scikit-learn 聚类
+- OpenCLIP ViT-B/32 一个模型支撑标注、语义搜索与相似照片
+- 全部模型经 ONNX Runtime 运行，不依赖 PyTorch，Docker 中可经 WebGPU 插件用 GPU
+- monorepo 含后端、React 前端、Expo 移动端、Tauri 桌面查看器
 
 ## 适用场景
 
-- 自托管个人照片库并自动完成人脸归类
-- 用自然语言语义搜索检索照片内容
-- 家庭/团队多用户共享相册与公开链接
+- 在家用服务器或 NAS 上自托管个人照片库
+- 按人脸自动整理并命名家庭照片
+- 用自然语言在照片库中做语义搜索（如“dog on a beach”）
+- 多用户共享相册并通过公开链接分享
 
 ## 场景标签
 
-`人脸识别` `语义搜索` · 领域:知识与检索
+`语义搜索` `人脸识别` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: A self-hosted, open-source photo management service with automatic face recognition, object detection, and semantic
-> L55:  - Scans your existing folders and accepts uploads from the web and mobile apps
+> L92: - **Face detection:** InsightFace
+> L98: - **ML runtime:** ONNX Runtime for every model, no PyTorch; in Docker also on an Intel, AMD or NVIDIA GPU through i
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LibrePhotos/librephotos 星数(近 21 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 8104 --> 8200
-    line [8123, 8112, 8138, 8147, 8153, 8155, 8159, 8164, 8167, 8174, 8178, 8179, 8182, 8183, 8186, 8188, 8187, 8188, 8190, 8191, 8192]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 8104 --> 8201
+    line [8112, 8138, 8147, 8153, 8155, 8159, 8164, 8167, 8174, 8178, 8179, 8182, 8183, 8186, 8188, 8187, 8188, 8190, 8191, 8192, 8193]
 ```
 
-2026-11-02 8,123 → 2026-12-05 8,192（+69）
+2026-11-06 8,112 → 2026-12-06 8,193（+81）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f3f278a8d642` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9f34b149aa08` · [字段定义](../../DATASET.md)*

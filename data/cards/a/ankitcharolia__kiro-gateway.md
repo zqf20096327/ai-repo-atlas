@@ -1,6 +1,6 @@
 # ankitcharolia/kiro-gateway
 
-⭐ 92 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ankitcharolia/kiro-gateway) · [官网](https://github.com/ankitcharolia/kiro-gateway#quick-start) · 个人维护
+⭐ 93 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ankitcharolia/kiro-gateway) · [官网](https://github.com/ankitcharolia/kiro-gateway#quick-start) · 个人维护
 
 **把 Kiro 订阅转成 OpenAI/Anthropic/ACP 接口的本地 AI 网关**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ankitcharolia/kiro-gateway 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 81 --> 93
-    line [84, 82, 84, 85, 86, 88, 89, 91, 92, 92]
+    title "ankitcharolia/kiro-gateway 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 81 --> 94
+    line [82, 84, 85, 86, 88, 89, 91, 92, 93]
 ```
 
-2026-11-02 84 → 2026-12-05 92（+8）
+2026-11-06 82 → 2026-12-06 93（+11）
 
 
 ---

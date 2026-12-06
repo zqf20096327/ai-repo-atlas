@@ -1,6 +1,6 @@
 # pwnera/artbucket
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/pwnera/artbucket) · [官网](https://artbucket.io) · 组织维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/pwnera/artbucket) · [官网](https://artbucket.io) · 组织维护
 
 **自托管开源品牌资产管理系统，供团队与 AI agent 统一读取**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pwnera/artbucket 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-05"]
+    title "pwnera/artbucket 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-06"]
     y-axis "stars" 27 --> 37
-    line [31, 28, 32, 33, 34, 35, 36, 36]
+    line [28, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-02 31 → 2026-12-05 36（+5）
+2026-11-06 28 → 2026-12-06 36（+8）
 
 
 ---

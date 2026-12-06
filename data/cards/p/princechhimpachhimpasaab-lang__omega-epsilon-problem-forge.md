@@ -1,6 +1,6 @@
 # princechhimpachhimpasaab-lang/omega-epsilon-problem-forge
 
-⭐ 56 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/princechhimpachhimpasaab-lang/omega-epsilon-problem-forge) · 个人维护
+⭐ 56 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/princechhimpachhimpasaab-lang/omega-epsilon-problem-forge) · 个人维护
 
 **西班牙数学奥赛风格题目合成训练的桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "princechhimpachhimpasaab-lang/omega-epsilon-problem-forge 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "princechhimpachhimpasaab-lang/omega-epsilon-problem-forge 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 54 --> 57
-    line [56, 55, 56, 56]
+    line [55, 56, 56]
 ```
 
-2026-11-02 56 → 2026-12-05 56（+0）
+2026-11-06 55 → 2026-12-06 56（+1）
 
 
 ---

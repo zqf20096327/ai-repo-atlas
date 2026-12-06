@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Deconstruct2021/hermes-bumblebee-bridge 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 18]
+    title "Deconstruct2021/hermes-bumblebee-bridge 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-02 19 → 2026-12-05 18（-1）
+2026-11-06 18 → 2026-12-06 18（+0）
 
 
 ---

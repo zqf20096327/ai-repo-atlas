@@ -1,6 +1,6 @@
 # hangzhou-hz/ApplyBuddy
 
-⭐ 28 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/hangzhou-hz/ApplyBuddy) · 个人维护 · 中文 README
+⭐ 29 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/hangzhou-hz/ApplyBuddy) · 个人维护 · 中文 README
 
 **给求职者：在 Codex 中按规则执行找岗、筛选与投递的工作区**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hangzhou-hz/ApplyBuddy 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 24 --> 29
-    line [26, 25, 26, 27, 28, 28]
+    title "hangzhou-hz/ApplyBuddy 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-02 26 → 2026-12-05 28（+2）
+2026-11-06 25 → 2026-12-06 29（+4）
 
 
 ---

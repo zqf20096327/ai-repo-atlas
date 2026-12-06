@@ -41,6 +41,18 @@
 > L3: A local-first Model Context Protocol server for Higgsfield AI.
 > L5: Soul character training, webhooks, cost estimates and preset catalogs sit behind the same typed tool surface, which 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hikhakk/genmedia-mcp 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 110 --> 112
+    line [111, 111]
+```
+
+2026-12-05 111 → 2026-12-06 111（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f975e4ed6ed9` · [字段定义](../../DATASET.md)*

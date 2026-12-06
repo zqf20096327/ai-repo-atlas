@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xAerux/aerus-ezai 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-05"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    title "xAerux/aerus-ezai 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
 ```
 
-2026-10-31 8 → 2026-12-05 9（+1）
+2026-11-01 9 → 2026-12-06 9（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yanliudesign/product-teardown-skill
 
-⭐ 147 · Python · 推送 2026-07-23 · [GitHub](https://github.com/yanliudesign/product-teardown-skill) · 个人维护 · 中文 README
+⭐ 148 · Python · 推送 2026-07-23 · [GitHub](https://github.com/yanliudesign/product-teardown-skill) · 个人维护 · 中文 README
 
 **面向产品经理的产品拆解提示词技能：生成双语 HTML 拆解报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanliudesign/product-teardown-skill 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 131 --> 148
-    line [140, 132, 142, 144, 145, 146, 147, 147]
+    title "yanliudesign/product-teardown-skill 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 131 --> 149
+    line [132, 142, 144, 145, 146, 147, 148]
 ```
 
-2026-11-02 140 → 2026-12-05 147（+7）
+2026-11-06 132 → 2026-12-06 148（+16）
 
 
 ---

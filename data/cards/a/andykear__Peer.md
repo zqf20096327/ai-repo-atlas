@@ -1,6 +1,6 @@
 # andykear/Peer
 
-⭐ 30 · Python · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/andykear/Peer) · [官网](https://www.clockworkct.co.uk) · 个人维护
+⭐ 31 · Python · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/andykear/Peer) · [官网](https://www.clockworkct.co.uk) · 个人维护
 
 **让 Claude 像独立思考同事的提示词技能，抑制附和与空话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "andykear/Peer 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 16 --> 31
-    line [17, 21, 26, 27, 28, 29, 30]
+    title "andykear/Peer 星数(近 8 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-02", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 16 --> 32
+    line [17, 21, 26, 27, 28, 29, 30, 31]
 ```
 
-2026-11-14 17 → 2026-12-05 30（+13）
+2026-11-14 17 → 2026-12-06 31（+14）
 
 
 ---

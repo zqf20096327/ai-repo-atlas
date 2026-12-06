@@ -1,6 +1,6 @@
 # lllllllama/GrillRadar
 
-⭐ 10 · Python · 推送 2026-11-20 · [GitHub](https://github.com/lllllllama/GrillRadar) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向程序员与PhD申请者的AI多智能体面试拷问报告生成器**
 

@@ -1,16 +1,16 @@
 # google/elephant-goldfish-model
 
-⭐ 24,956 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
+⭐ 25,259 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
 
-**为 AI 编码代理提供设计起草与无上下文评审工作流的插件**
+**为 AI 编码助手提供设计起草与无上下文评审工作流的插件**
 
-EGM 是面向 AI 编码助手的开源插件，内置'大象/金鱼'分工：Elephant 代理持有项目上下文并起草规格说明，Goldfish 评审代理在不读取先前对话的情况下独立检查草稿与引用的源码，用于暴露未言明的假设与盲点，由用户做架构取舍并批准规格。提供 brainstorm、draft、review、bootstrap、drift report 等独立技能命令。要求代理能创建全新 subagent 上下文，否则评审停止；评审不替代测试与人工判断。
+EGM 是一个开源 AI 助手插件，围绕软件规格设计组织工作流："Elephant" 角色持有项目上下文并起草规格文档，"Goldfish" 评审者在不含先前对话的新子代理上下文中检查草稿与引用的源码，以暴露未言明的假设与盲点，架构权衡与最终批准由用户完成。内置 Brainstorm/Draft/Resolve/Review/Drift report 等技能，可单独使用或按完整流程执行。评审要求代理能创建全新子代理上下文，否则停止；安装方式覆盖 Antigravity、Claude Code 与 Codex 的插件市场命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@ EGM 是面向 AI 编码助手的开源插件，内置'大象/金鱼'分工：Ele
 
 ## 能力要点
 
-- Elephant 起草 / Goldfish 无先前对话独立评审的双角色机制
-- 七项可独立使用的技能：Brainstorm/Draft/Resolve/Bootstrap/Lite/Review/Review loop/Drift report
-- 支持对既有设计文档、README 或 PR 计划与现行代码做漂移比对
-- 支持 Antigravity CLI、Claude Code、Codex CLI 等多种代理安装
+- Elephant 起草 + Goldfish 无上下文评审的双角色机制
+- Review 分五阶段运行，每阶段输出报告文件并等待用户决定
+- Drift report 将入库文档与当前源码逐份比对生成差异报告
+- 提供 Bootstrap、Lite 等 8 个可独立调用的技能
 
 ## 适用场景
 
-- 为新功能设计规格并获得独立视角的多阶段评审
-- 检查已入库设计文档与当前代码的偏差
-- 为现有代码库生成或更新文档
+- 在编码代理中对现有设计文档、README 或 PR 计划做代码对照评审
+- 从想法出发经头脑风暴、起草、评审产出软件规格
+- 批量检查文档与代码库之间的漂移
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: Develop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants.
-> L20: Choose your coding agent. Install the complete plugin so its skills can read the reviewer prompts and document stan
-> L112: Goldfish reviews require fresh subagent contexts. If your agent cannot create them, EGM stops the review. A review
+> L12: **Elephant** holds your project context and drafts the specification. **Goldfish** reviewers examine the draft and 
+> L119: Goldfish reviews require fresh subagent contexts. If your agent cannot create them, EGM stops the review. A review
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "google/elephant-goldfish-model 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 0 --> 27405
-    line [8789, 466, 14774, 17111, 17609, 18120, 18571, 19071, 19664, 20360, 20782, 21122, 21420, 21665, 21901, 22129, 22437, 23022, 23209, 23380, 23645, 23983, 24251, 24508, 24696, 24956]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 0 --> 27738
+    line [466, 14774, 17111, 17609, 18120, 18571, 19071, 19664, 20360, 20782, 21122, 21420, 21665, 21901, 22129, 22437, 23022, 23209, 23380, 23645, 23983, 24251, 24508, 24696, 24956, 25259]
 ```
 
-2026-11-02 8,789 → 2026-12-05 24,956（+16,167）
+2026-11-06 466 → 2026-12-06 25,259（+24,793）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `bd57f91db434` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `44619492f9f7` · [字段定义](../../DATASET.md)*

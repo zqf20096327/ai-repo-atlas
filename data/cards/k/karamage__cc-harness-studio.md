@@ -1,6 +1,6 @@
 # karamage/cc-harness-studio
 
-⭐ 18 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/karamage/cc-harness-studio) · [官网](https://karamage.github.io/cc-harness-studio/) · 个人维护 · 中文 README
+⭐ 19 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/karamage/cc-harness-studio) · [官网](https://karamage.github.io/cc-harness-studio/) · 个人维护 · 中文 README
 
 **为 Claude Code 用户提供可视化设计、仿真与验证 AI harness 的桌面工作室**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "karamage/cc-harness-studio 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 2 --> 19
-    line [3, 11, 17, 18, 18]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 2 --> 20
+    line [3, 11, 17, 18, 19]
 ```
 
-2026-11-29 3 → 2026-12-05 18（+15）
+2026-11-29 3 → 2026-12-06 19（+16）
 
 
 ---

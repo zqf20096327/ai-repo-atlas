@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elisaterumi-ai/agent-skills-in-practice 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 130 --> 135
-    line [131, 132, 133, 134, 134]
+    title "elisaterumi-ai/agent-skills-in-practice 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 131 --> 135
+    line [132, 133, 134, 134]
 ```
 
-2026-11-02 131 → 2026-12-05 134（+3）
+2026-11-06 132 → 2026-12-06 134（+2）
 
 
 ---

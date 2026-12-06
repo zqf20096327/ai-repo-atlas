@@ -45,12 +45,12 @@ Windows/Linux 下的 Vulkan 1.1 ICD 层驱动，位于 Vulkan Loader 与真实 G
 ```mermaid
 xychart-beta
     title "ThreeDeeJay/VKS3D 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-29", "2026-12-06"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-02 12 → 2026-12-05 11（-1）
+2026-11-06 12 → 2026-12-06 11（-1）
 
 
 ---

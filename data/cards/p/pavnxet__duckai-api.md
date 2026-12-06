@@ -1,6 +1,6 @@
 # pavnxet/duckai-api
 
-⭐ 7 · Python · 推送 2026-11-11 · [GitHub](https://github.com/pavnxet/duckai-api) · [官网](https://pavnxet.github.io/duckai-api/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 Duck.ai 转 OpenAI 兼容 API 代理与 Web 聊天界面**
 

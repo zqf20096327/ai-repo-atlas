@@ -1,6 +1,6 @@
 # YuanyuanMa03/awesome-crop-models
 
-⭐ 7 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/YuanyuanMa03/awesome-crop-models) · [官网](https://yuanyuanma03.github.io/awesome-crop-models/) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/YuanyuanMa03/awesome-crop-models) · [官网](https://yuanyuanma03.github.io/awesome-crop-models/) · 个人维护 · 中文 README
 
 **面向农业科研的开源作物与农业过程模型策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuanyuanMa03/awesome-crop-models 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-16", "2026-12-06"]
     y-axis "stars" 3 --> 8
     line [4, 6, 7, 7]
 ```
 
-2026-10-31 4 → 2026-12-05 7（+3）
+2026-11-01 4 → 2026-12-06 7（+3）
 
 
 ---

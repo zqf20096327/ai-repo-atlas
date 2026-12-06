@@ -1,6 +1,6 @@
 # BansheeTech/Connsect
 
-⭐ 4 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BansheeTech/Connsect) · [官网](https://github.com/BansheeTech/Connsect) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/BansheeTech/Connsect) · [官网](https://github.com/BansheeTech/Connsect) · 组织维护
 
 **让 AI agent 与人类在同一任务队列协作的协调枢纽**
 
@@ -40,6 +40,18 @@
 > L1: Connsect: agents and people, one queue of work. Claude Code, DeepSeek, Codex, an always-on agent and you, all connec
 > L6: Agents connect over **MCP** (Streamable HTTP), so any MCP client works without a plugin. Humans use
 > L17: whole thread. Connsect makes the hub enforce the protocol instead of hoping every agent follows it:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BansheeTech/Connsect 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
 
 
 ---

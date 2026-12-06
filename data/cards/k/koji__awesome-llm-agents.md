@@ -1,6 +1,6 @@
 # koji/awesome-llm-agents
 
-⭐ 39 · Python · 推送 2026-12-04 · [GitHub](https://github.com/koji/awesome-llm-agents) · [官网](https://koji.github.io/awesome-llm-agents/) · 个人维护
+⭐ 40 · Python · 推送 2026-12-05 · [GitHub](https://github.com/koji/awesome-llm-agents) · [官网](https://koji.github.io/awesome-llm-agents/) · 个人维护
 
 **LLM agent 相关资源的策展清单，含框架、应用与提示工程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "koji/awesome-llm-agents 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 36 --> 40
-    line [38, 37, 38, 39, 39]
+    title "koji/awesome-llm-agents 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-11-02 38 → 2026-12-05 39（+1）
+2026-11-06 37 → 2026-12-06 40（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # sandraschi/advanced-memory-mcp
 
-⭐ 22 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sandraschi/advanced-memory-mcp) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sandraschi/advanced-memory-mcp) · 个人维护 · 中文 README
 
 **给 MCP 助手提供持久记忆的知识管理服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandraschi/advanced-memory-mcp 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-05", "2026-12-06"]
     y-axis "stars" 18 --> 23
-    line [19, 20, 19, 20, 21, 22]
+    line [20, 19, 20, 21, 22, 22]
 ```
 
-2026-11-02 19 → 2026-12-05 22（+3）
+2026-11-06 20 → 2026-12-06 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0PeterAdel/free-device-to-mcp
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/0PeterAdel/free-device-to-mcp) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/0PeterAdel/free-device-to-mcp) · 个人维护
 
 **自托管 MCP 桥，把 ChatGPT 接到本机执行命令与读文件**
 
@@ -40,6 +40,18 @@
 > L5:  An open-source, self-hosted Model Context Protocol (MCP) bridge that connects ChatGPT to your own computer — run te
 > L34: Use your existing assistant as the reasoning layer and your own computer as the execution layer. No separate model 
 > L143: |Platform / provider|Status|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0PeterAdel/free-device-to-mcp 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

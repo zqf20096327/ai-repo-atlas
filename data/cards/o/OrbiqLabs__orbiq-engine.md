@@ -1,6 +1,6 @@
 # OrbiqLabs/orbiq-engine
 
-⭐ 9 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/OrbiqLabs/orbiq-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
+⭐ 13 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/OrbiqLabs/orbiq-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
 
 **为 Fish Audio Drama-3 提供 6 GB 显卡实时 TTS 与语音克隆的 C++/CUDA 运行时**
 
@@ -41,6 +41,18 @@
 > L9: A C++20/CUDA runtime for `.omoe` quantized Sparse-MoE models. It runs Fish Audio Drama-3, a 35.9B-parameter, 256-exp
 > L21: - **Four ways in.** Python SDK, `orbiq-cli`, an OpenAI-compatible HTTP server, and a C11 shared library.
 > L87: `response_format` can be `wav` (44.1 kHz, 16-bit mono), `pcm` (chunked 16-bit PCM) or `pcm_f32` (chunked 32-bit flo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OrbiqLabs/orbiq-engine 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 8 --> 14
+    line [9, 13]
+```
+
+2026-12-05 9 → 2026-12-06 13（+4）
 
 
 ---

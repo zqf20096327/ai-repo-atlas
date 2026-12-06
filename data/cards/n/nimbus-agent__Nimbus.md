@@ -1,6 +1,6 @@
 # nimbus-agent/Nimbus
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/nimbus-agent/Nimbus) · [官网](https://nimbus-agent.dev) · 组织维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/nimbus-agent/Nimbus) · [官网](https://nimbus-agent.dev) · 组织维护
 
 **面向 DevOps 值班的本地优先 AI Agent，聚合跨工具事件上下文**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nimbus-agent/Nimbus 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    x-axis ["2026-12-02", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-05 10（+0）
+2026-12-02 10 → 2026-12-06 10（+0）
 
 
 ---

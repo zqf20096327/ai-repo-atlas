@@ -40,6 +40,18 @@
 > L11: - **Zero Refusal Policy:** Objective, neutral technical responses without preachy warnings or moral disclaimers.
 > L13: - **Fast Local Execution:** Powered by the Ollama neural runtime (fully offline & private).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tawfique02/WormGPT-Security-ai 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `2290ce88b539` · [字段定义](../../DATASET.md)*

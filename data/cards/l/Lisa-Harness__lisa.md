@@ -1,6 +1,6 @@
 # Lisa-Harness/lisa
 
-⭐ 13 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Lisa-Harness/lisa) · [官网](https://migus.org/lisa) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Lisa-Harness/lisa) · [官网](https://migus.org/lisa) · 组织维护
 
 **模块化 AI agent 运行时与 MCP 宿主框架**
 
@@ -46,12 +46,12 @@ Lisa 是一个可组合、可扩展的模块化 AI agent 运行时与宿主：�
 ```mermaid
 xychart-beta
     title "Lisa-Harness/lisa 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-06"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-25 11 → 2026-12-05 13（+2）
+2026-11-25 11 → 2026-12-06 13（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LuciferForge/polymarket-btc-autotrader 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-20", "2026-12-05"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    title "LuciferForge/polymarket-btc-autotrader 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-20", "2026-12-06"]
+    y-axis "stars" 19 --> 22
+    line [20, 21, 21]
 ```
 
-2026-11-02 19 → 2026-12-05 21（+2）
+2026-11-06 20 → 2026-12-06 21（+1）
 
 
 ---

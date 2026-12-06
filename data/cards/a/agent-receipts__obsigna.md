@@ -1,6 +1,6 @@
 # agent-receipts/obsigna
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/agent-receipts/obsigna) · [官网](https://agentreceipts.ai) · 组织维护
+⭐ 23 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/agent-receipts/obsigna) · [官网](https://agentreceipts.ai) · 组织维护
 
 **AI agent 操作的密码学签名审计协议与工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agent-receipts/obsigna 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
     y-axis "stars" 19 --> 24
     line [20, 22, 23, 23]
 ```
 
-2026-11-02 20 → 2026-12-05 23（+3）
+2026-11-06 20 → 2026-12-06 23（+3）
 
 
 ---

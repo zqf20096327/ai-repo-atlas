@@ -1,6 +1,6 @@
 # fboulnois/llama-cpp-docker
 
-⭐ 69 · Shell · MIT · 推送 2026-04-03 · [GitHub](https://github.com/fboulnois/llama-cpp-docker) · 个人维护
+⭐ 70 · Shell · MIT · 推送 2026-04-03 · [GitHub](https://github.com/fboulnois/llama-cpp-docker) · 个人维护
 
 **在 GPU 加速 Docker 容器中运行 llama.cpp 聊天服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fboulnois/llama-cpp-docker 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 67 --> 70
-    line [68, 69]
+    title "fboulnois/llama-cpp-docker 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70]
 ```
 
-2026-11-02 68 → 2026-12-05 69（+1）
+2026-11-06 68 → 2026-12-06 70（+2）
 
 
 ---

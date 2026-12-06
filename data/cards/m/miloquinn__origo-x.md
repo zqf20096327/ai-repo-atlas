@@ -1,6 +1,6 @@
 # miloquinn/origo-x
 
-⭐ 280 · Dart · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
+⭐ 281 · Dart · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
 
 **跨平台电子书阅读器，提供本地排版阅读与 AI 阅读辅助**
 
@@ -40,6 +40,18 @@
 > L3:  跨平台现代电子书阅读与 AI 知识空间
 > L51: - **元知 AI 知识空间**：内置阅读辅助、正文长按查词与翻译、AI 书源诊断修复等智能能力。
 > L56: 为保障产品长期稳定的多端适配与持续迭代，自 `v2.4.6` 起，完整商业版转为闭源维护；本仓库当前同步保留**可独立编译的本地阅读核心源码**。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "miloquinn/origo-x 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 279 --> 282
+    line [280, 281]
+```
+
+2026-12-05 280 → 2026-12-06 281（+1）
 
 
 ---

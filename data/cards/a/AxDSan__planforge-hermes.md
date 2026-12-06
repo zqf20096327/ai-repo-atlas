@@ -1,6 +1,6 @@
 # AxDSan/planforge-hermes
 
-⭐ 11 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/AxDSan/planforge-hermes) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/AxDSan/planforge-hermes) · 个人维护
 
 **Hermes Agent 的规格驱动开发规划插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AxDSan/planforge-hermes 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 11 → 2026-12-06 12（+1）
 
 
 ---

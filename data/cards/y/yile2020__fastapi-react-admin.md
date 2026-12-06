@@ -1,6 +1,6 @@
 # yile2020/fastapi-react-admin
 
-⭐ 263 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
+⭐ 263 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
 
 **给开发者的 AI 友好后台管理基座：权限/审批/助手一体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yile2020/fastapi-react-admin 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 234 --> 266
     line [236, 237, 257, 262, 263, 264, 263, 263]
 ```
 
-2026-11-20 236 → 2026-12-05 263（+27）
+2026-11-20 236 → 2026-12-06 263（+27）
 
 
 ---

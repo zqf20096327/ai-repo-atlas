@@ -41,6 +41,18 @@
 > L63: > **本仓库的记录由 AI agent（DeepSeek Harness 上的 coding agent）与机主协作产出：**
 > L69: > 一台 Sony ZV-E10（ILCE-ZV-E10，SoC CXD90045）因 `/etc/ld.so.preload` 指向一个崩溃的注入库而进入开机重启循环。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jizhi2005/zv-e10-softbrick-postmortem 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cac65d0af162` · [字段定义](../../DATASET.md)*

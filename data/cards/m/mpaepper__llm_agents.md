@@ -40,6 +40,18 @@
 > L3: Small library to build agents which are controlled by large language models (LLMs) which is heavily inspired by lang
 > L18: * The agent runs in a loop of Thought, Action, Observation, Thought, ...
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mpaepper/llm_agents 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 1060 --> 1062
+    line [1061, 1061]
+```
+
+2026-12-05 1,061 → 2026-12-06 1,061（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ce32c2655d4a` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@ aws-samples 仓库，收录用于 Amazon SageMaker AI Projects 的自定义项�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sagemaker-custom-project-templates 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-05"]
+    title "aws-samples/sagemaker-custom-project-templates 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-06"]
     y-axis "stars" 238 --> 242
-    line [240, 239, 240, 241, 240, 240]
+    line [239, 240, 241, 240, 240]
 ```
 
-2026-11-02 240 → 2026-12-05 240（+0）
+2026-11-06 239 → 2026-12-06 240（+1）
 
 
 ---

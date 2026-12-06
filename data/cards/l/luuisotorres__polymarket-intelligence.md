@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "luuisotorres/polymarket-intelligence 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    title "luuisotorres/polymarket-intelligence 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 37 --> 41
-    line [39, 38, 39, 40, 40]
+    line [38, 39, 40, 40]
 ```
 
-2026-11-02 39 → 2026-12-05 40（+1）
+2026-11-06 38 → 2026-12-06 40（+2）
 
 
 ---

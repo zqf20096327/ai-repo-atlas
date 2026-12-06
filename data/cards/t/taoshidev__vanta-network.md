@@ -1,6 +1,6 @@
 # taoshidev/vanta-network
 
-⭐ 80 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/taoshidev/vanta-network) · [官网](https://taoshi.io) · 组织维护
+⭐ 80 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/taoshidev/vanta-network) · [官网](https://taoshi.io) · 组织维护
 
 **基于 Bittensor 的交易信号去中心化网络，供量化/深度学习交易者提交信号**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taoshidev/vanta-network 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-14", "2026-11-26", "2026-12-04", "2026-12-05"]
+    title "taoshidev/vanta-network 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-14", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 75 --> 81
-    line [77, 76, 77, 78, 80]
+    line [77, 76, 77, 78, 80, 80]
 ```
 
-2026-11-02 77 → 2026-12-05 80（+3）
+2026-11-06 77 → 2026-12-06 80（+3）
 
 
 ---

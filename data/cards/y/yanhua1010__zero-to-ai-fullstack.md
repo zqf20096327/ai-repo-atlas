@@ -1,6 +1,6 @@
 # yanhua1010/zero-to-ai-fullstack
 
-⭐ 158 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/yanhua1010/zero-to-ai-fullstack) · 个人维护 · 中文 README
+⭐ 157 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/yanhua1010/zero-to-ai-fullstack) · 个人维护 · 中文 README
 
 **Java 工程师公开学习 AI 全栈的自托管 RAG 知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yanhua1010/zero-to-ai-fullstack 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 156 --> 159
-    line [157, 158, 158]
+    line [157, 158, 157]
 ```
 
-2026-11-02 157 → 2026-12-05 158（+1）
+2026-11-06 157 → 2026-12-06 157（+0）
 
 
 ---

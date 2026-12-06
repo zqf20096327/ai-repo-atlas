@@ -1,6 +1,6 @@
 # d3vhex/Sentora
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/d3vhex/Sentora) · 个人维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/d3vhex/Sentora) · 个人维护
 
 **自托管一体化 SIEM/EDR/SOAR 平台，内置本地 LLM 告警分诊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "d3vhex/Sentora 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 12（+0）
 
 
 ---

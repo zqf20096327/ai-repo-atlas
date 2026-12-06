@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wheattoast11/openrouter-deep-research-mcp 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    title "wheattoast11/openrouter-deep-research-mcp 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 53 --> 57
-    line [55, 54, 55, 56, 56]
+    line [54, 55, 56, 56]
 ```
 
-2026-11-02 55 → 2026-12-05 56（+1）
+2026-11-06 54 → 2026-12-06 56（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # huanyingtianhe/agents-chat
 
-⭐ 27 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/huanyingtianhe/agents-chat) · [官网](https://wljytt.japaneast.cloudapp.azure.com/) · 个人维护
+⭐ 28 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/huanyingtianhe/agents-chat) · [官网](https://wljytt.japaneast.cloudapp.azure.com/) · 个人维护
 
 **多 AI agent 聊天与编排界面，直连 ACP 协议 CLI agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huanyingtianhe/agents-chat 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-23", "2026-12-05"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-06", "2026-11-23", "2026-12-06"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-02 26 → 2026-12-05 27（+1）
+2026-11-06 26 → 2026-12-06 28（+2）
 
 
 ---

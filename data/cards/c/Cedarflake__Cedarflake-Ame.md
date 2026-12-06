@@ -1,6 +1,6 @@
 # Cedarflake/Cedarflake-Ame
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Cedarflake/Cedarflake-Ame) · 个人维护 · 中文 README
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Cedarflake/Cedarflake-Ame) · 个人维护 · 中文 README
 
 **本地优先的 Windows 照片库：浏览、智能搜索、自动分类与重复清理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cedarflake/Cedarflake-Ame 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-03 12 → 2026-12-05 12（+0）
+2026-12-03 12 → 2026-12-06 12（+0）
 
 
 ---

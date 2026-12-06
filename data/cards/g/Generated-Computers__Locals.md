@@ -1,10 +1,10 @@
 # Generated-Computers/Locals
 
-⭐ 829 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Generated-Computers/Locals) · [官网](https://generatedcomputers.com) · 组织维护
+⭐ 845 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Generated-Computers/Locals) · [官网](https://generatedcomputers.com) · 组织维护
 
-**Mac 上为多 agent 并行设计的本地推理服务器**
+**面向 AI agent 的 Mac 本地模型推理服务器**
 
-面向 agent 工作负载的本地推理服务器，与普通聊天场景不同：按多请求批次设计 GPU kernel、在 GPU 上以语法约束生成工具调用、跨回合把长对话与系统提示落盘续用，并内置重复调用检测、内存守卫与挂起回收等针对 agent 的保护。兼容 OpenAI、Anthropic、Ollama 协议，可对接 OpenCode、Cline、Aider、OpenHands、Claude Code 等编码 agent。仅支持 macOS Apple silicon，通过安装脚本或 uv 从 PyPI 安装，首次运行自动下载约 3 GB 模型，数据不出本机。README 给出与 mlx-lm、llama.cpp、Ollama 的自测对比数据。
+在 Mac（Apple silicon）本地运行 AI 模型的推理服务器，面向 agent 场景而非普通聊天：支持工具调用的语法约束解码、多请求并行计算的 GPU 内核、会话与长 system prompt 的磁盘缓存跨回合复用、循环工具调用与内存溢出的防护。兼容 OpenCode、Cline、Aider、OpenHands、Claude Code 等 coding agent，以及任何 OpenAI、Anthropic 或 Ollama 协议的应用。通过安装脚本或 uv/PyPI 安装，首次运行自动下载适配 Mac 的模型。基于一篇关于图约束推理的论文实现。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 agent 并发批次计算，README 称 8 并发时相对 mlx-lm 最高约 3 倍吞吐
-- GPU 语法约束的工具调用生成，保证每次调用可解析并符合 schema
-- 对话与长系统提示跨重启落盘，续回合只读取增量
-- locals run 将任务拆分给多个并行 agent 副本，以测试结果裁决
+- 为多 agent 并行设计的批量 GPU 内核与请求调度
+- GPU 上应用语法约束的工具调用生成，保证 JSON/schema 解析
+- 会话与长 prompt 跨重启的磁盘缓存
+- 提供 locals code/launch/run/bench 等面向 agent 工具的命令
 
 ## 适用场景
 
-- 在 Mac 上为多个并行编码 agent 提供本地模型服务
-- 通过 OpenAI/Anthropic/Ollama 兼容接口接入现有 agent 工具
-- 运行长上下文工具调用任务且要求本地离线执行
+- 在 Mac 本地同时运行多个 coding agent
+- 为 OpenCode、Cline、Aider 等工具接入本地模型后端
+- 需要工具调用输出严格符合 schema 的 agent 工作流
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L7:  A local server made for agents rather than plain chat: tool calls, long
 > L98: Locals runs AI models on your own Mac for agents, not for chatting with a raw
-> L107: It works with the coding agents you may already use, such as OpenCode, Cline,
+> L111: Locals is built on the paper
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Generated-Computers/Locals 星数(近 19 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 260 --> 880
-    line [445, 311, 644, 646, 647, 648, 650, 651, 540, 538, 687, 810, 824, 826, 829, 827, 828, 829, 829]
+    title "Generated-Computers/Locals 星数(近 18 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 258 --> 898
+    line [311, 644, 646, 647, 648, 650, 651, 540, 538, 687, 810, 824, 826, 829, 827, 828, 829, 845]
 ```
 
-2026-11-02 445 → 2026-12-05 829（+384）
+2026-11-06 311 → 2026-12-06 845（+534）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `e6d1e6549fbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8c8dd8d94403` · [字段定义](../../DATASET.md)*

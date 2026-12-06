@@ -1,6 +1,6 @@
 # SourceAstra/mica
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/SourceAstra/mica) · 组织维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SourceAstra/mica) · 组织维护 · 中文 README
 
 **自托管个人 AI 智库：订阅降噪、伴读溯源与知识产出**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -41,6 +41,18 @@
 > L14: > Mica 是一台装在你自己电脑上的个人 AI 智库：0 Docker、单机 SQLite、日均模型成本 **< ¥0.05**。
 > L66: - **一键入库，精确到行**：点一下「收入智库」，后台自动抓取全文并精确锚定核心论点的**起止行号**。从此全库有据问答，AI 输出的每一句判断都挂着可点击的原件行号，拒绝幻觉编造。
 > L73: - **给 Cursor / Claude 装上外挂大脑**：内置只读 **MCP Server（6 个标准原语）**，你在 IDE 里查得越多、触发知识缺口（`mcp_miss`）越多，Mica 后台越知道该为你盯防什么方向。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SourceAstra/mica 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-05 5 → 2026-12-06 8（+3）
 
 
 ---

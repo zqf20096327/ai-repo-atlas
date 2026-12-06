@@ -1,6 +1,6 @@
 # DuongBaoNgocAI/youtube-machine
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/DuongBaoNgocAI/youtube-machine) · 组织维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/DuongBaoNgocAI/youtube-machine) · 组织维护
 
 **面向 YouTube 创作者的 27 项 AI 助手技能：从选niche到发布全流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DuongBaoNgocAI/youtube-machine 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 2 --> 14
-    line [3, 4, 9, 11, 13, 13]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 2 --> 15
+    line [3, 4, 9, 11, 13, 14]
 ```
 
-2026-11-23 3 → 2026-12-05 13（+10）
+2026-11-23 3 → 2026-12-06 14（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # a-Fig/Accordion
 
-⭐ 249 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/a-Fig/Accordion) · [官网](https://get-accordion.dev) · 个人维护
+⭐ 249 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/a-Fig/Accordion) · [官网](https://get-accordion.dev) · 个人维护
 
 **pi 编码 agent 的上下文窗口可视化与折叠管理扩展**
 
@@ -45,13 +45,13 @@ Accordion 是 pi 编码 agent 的扩展，提供浏览器 UI 与 Tauri+SvelteKit
 
 ```mermaid
 xychart-beta
-    title "a-Fig/Accordion 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05"]
+    title "a-Fig/Accordion 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 245 --> 250
-    line [246, 247, 246, 247, 248, 249]
+    line [246, 247, 246, 247, 248, 249, 249]
 ```
 
-2026-11-02 246 → 2026-12-05 249（+3）
+2026-11-06 246 → 2026-12-06 249（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kenza-AI/sagify
 
-⭐ 442 · Python · MIT · 推送 2026-02-11 · [GitHub](https://github.com/Kenza-AI/sagify) · [官网](https://kenza-ai.github.io/sagify/) · 组织维护
+⭐ 441 · Python · MIT · 推送 2026-02-11 · [GitHub](https://github.com/Kenza-AI/sagify) · [官网](https://kenza-ai.github.io/sagify/) · 组织维护
 
 **AWS SageMaker 上的 ML/LLM 工作流管理与统一 LLM 网关工具**
 
@@ -45,13 +45,13 @@ Sagify 提供简化接口管理 AWS SageMaker 上的机器学习工作流，核�
 
 ```mermaid
 xychart-beta
-    title "Kenza-AI/sagify 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 441 --> 445
-    line [443, 442, 444, 443, 442, 442]
+    title "Kenza-AI/sagify 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 440 --> 445
+    line [442, 444, 443, 442, 441]
 ```
 
-2026-11-02 443 → 2026-12-05 442（-1）
+2026-11-06 442 → 2026-12-06 441（-1）
 
 
 ---

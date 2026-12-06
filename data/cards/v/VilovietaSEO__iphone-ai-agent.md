@@ -1,6 +1,6 @@
 # VilovietaSEO/iphone-ai-agent
 
-⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/VilovietaSEO/iphone-ai-agent) · [官网](https://iphoneagent.ai/?utm_source=github&utm_medium=referral&utm_campaign=iphoneagent_readme&utm_content=github_about) · 个人维护
+⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/VilovietaSEO/iphone-ai-agent) · [官网](https://iphoneagent.ai/?utm_source=github&utm_medium=referral&utm_campaign=iphoneagent_readme&utm_content=github_about) · 个人维护
 
 **自托管的 iPhone 个人 AI 助手，经 iMessage 短信交互**
 
@@ -39,6 +39,18 @@
 
 > L17: iPhone AI Agent is a self-hosted AI agent and personal AI assistant for iPhone: an AI that texts you over iMessage.
 > L63: Use a spare Mac as the host. It needs macOS 14 or newer, Node.js 24 or newer, and Messages signed in with a separat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VilovietaSEO/iphone-ai-agent 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-05 8 → 2026-12-06 9（+1）
 
 
 ---

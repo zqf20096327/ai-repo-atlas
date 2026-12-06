@@ -1,6 +1,6 @@
 # stanford-mast/a1
 
-⭐ 61 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/stanford-mast/a1) · [官网](https://a1project.org) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/stanford-mast/a1) · [官网](https://a1project.org) · 组织维护
 
 **将 Agent 编译为可执行代码的 agent 编译框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stanford-mast/a1 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 59 --> 62
-    line [61, 60, 61, 61]
+    title "stanford-mast/a1 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 59 --> 63
+    line [60, 61, 62]
 ```
 
-2026-11-02 61 → 2026-12-05 61（+0）
+2026-11-06 60 → 2026-12-06 62（+2）
 
 
 ---

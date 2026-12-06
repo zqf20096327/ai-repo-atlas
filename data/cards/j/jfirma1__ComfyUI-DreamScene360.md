@@ -46,12 +46,12 @@ ComfyUI 自定义节点，封装 DreamScene360（ECCV 2024）的全景转 3D 路
 ```mermaid
 xychart-beta
     title "jfirma1/ComfyUI-DreamScene360 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 17 → 2026-12-06 17（+0）
 
 
 ---

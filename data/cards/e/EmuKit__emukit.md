@@ -1,6 +1,6 @@
 # EmuKit/emukit
 
-⭐ 682 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/EmuKit/emukit) · [官网](https://emukit.github.io/emukit/) · 组织维护
+⭐ 682 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/EmuKit/emukit) · [官网](https://emukit.github.io/emukit/) · 组织维护
 
 **不确定性决策 Python 工具箱：贝叶斯优化/多保真建模**
 
@@ -46,13 +46,13 @@ Emukit 是一个可扩展的 Python 工具包，用于在不确定性下辅助�
 
 ```mermaid
 xychart-beta
-    title "EmuKit/emukit 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-23", "2026-12-05"]
+    title "EmuKit/emukit 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-23", "2026-12-06"]
     y-axis "stars" 677 --> 683
-    line [679, 678, 680, 681, 682, 681, 682, 682]
+    line [678, 680, 681, 682, 681, 682, 682]
 ```
 
-2026-11-02 679 → 2026-12-05 682（+3）
+2026-11-06 678 → 2026-12-06 682（+4）
 
 
 ---

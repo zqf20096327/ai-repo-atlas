@@ -44,12 +44,12 @@ Devinterview.io 维护的线性回归主题面试问答集合：README 内列出
 ```mermaid
 xychart-beta
     title "Devinterview-io/linear-regression-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-02 52 → 2026-12-05 53（+1）
+2026-11-06 52 → 2026-12-06 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # for-real-labs/brickbuilder-ai
 
-⭐ 41 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
 
 **LEGO 搭建设计 agent：用 LLM 生成积木模型与搭建说明**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "for-real-labs/brickbuilder-ai 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 28 --> 42
-    line [31, 29, 32, 33, 34, 36, 40, 41]
+    line [29, 32, 33, 34, 36, 40, 41, 41]
 ```
 
-2026-11-02 31 → 2026-12-05 41（+10）
+2026-11-06 29 → 2026-12-06 41（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # IBM/differential-privacy-library
 
-⭐ 922 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/IBM/differential-privacy-library) · [官网](https://diffprivlib.readthedocs.io) · 组织维护
+⭐ 923 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/IBM/differential-privacy-library) · [官网](https://diffprivlib.readthedocs.io) · 组织维护
 
 **IBM 出品的差分隐私通用 Python 库，用于实验与原型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IBM/differential-privacy-library 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 918 --> 923
-    line [920, 919, 920, 921, 920, 921, 922, 922]
+    title "IBM/differential-privacy-library 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 918 --> 924
+    line [919, 920, 921, 920, 921, 922, 923]
 ```
 
-2026-11-02 920 → 2026-12-05 922（+2）
+2026-11-06 919 → 2026-12-06 923（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # vizier-lab/vizier
 
-⭐ 29 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/vizier-lab/vizier) · [官网](https://www.vizier.rs/) · 组织维护
+⭐ 29 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/vizier-lab/vizier) · [官网](https://www.vizier.rs/) · 组织维护
 
 **自托管的 Rust 多 AI agent 框架：单二进制运行多身份 agent**
 
@@ -44,13 +44,13 @@ Rust 实现的单二进制 AI agent 框架，并发运行多个 agent，每个 a
 
 ```mermaid
 xychart-beta
-    title "vizier-lab/vizier 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05"]
+    title "vizier-lab/vizier 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-06"]
     y-axis "stars" 11 --> 32
-    line [16, 12, 18, 19, 30, 31, 29, 29]
+    line [12, 18, 19, 30, 31, 29, 29]
 ```
 
-2026-11-02 16 → 2026-12-05 29（+13）
+2026-11-06 12 → 2026-12-06 29（+17）
 
 
 ---

@@ -44,13 +44,13 @@ Markdown 编写的医学 AI 研究资源清单：收录 250+ 篇论文、数据�
 
 ```mermaid
 xychart-beta
-    title "justin-marian/awesome-medical-rag 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "justin-marian/awesome-medical-rag 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 10 --> 14
-    line [12, 11, 13, 13]
+    line [11, 13, 13]
 ```
 
-2026-11-02 12 → 2026-12-05 13（+1）
+2026-11-06 11 → 2026-12-06 13（+2）
 
 
 ---

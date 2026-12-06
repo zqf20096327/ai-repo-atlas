@@ -45,12 +45,12 @@ ModalFormer 是低光照图像增强（LLIE）的多模态 Transformer 框架官
 ```mermaid
 xychart-beta
     title "albrateanu/ModalFormer 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-15", "2026-12-06"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-02 29 → 2026-12-05 30（+1）
+2026-11-06 29 → 2026-12-06 30（+1）
 
 
 ---

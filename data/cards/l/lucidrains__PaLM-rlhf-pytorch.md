@@ -1,6 +1,6 @@
 # lucidrains/PaLM-rlhf-pytorch
 
-⭐ 7,859 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/lucidrains/PaLM-rlhf-pytorch) · 个人维护
+⭐ 7,860 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/lucidrains/PaLM-rlhf-pytorch) · 个人维护
 
 **PyTorch 实现的 PaLM+RLHF 训练库，供研究者复现**
 
@@ -44,12 +44,12 @@ lucidrains 维护的 PyTorch 库，在 PaLM 架构上实现 RLHF 流程：依次
 ```mermaid
 xychart-beta
     title "lucidrains/PaLM-rlhf-pytorch 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-27", "2026-12-06"]
     y-axis "stars" 7857 --> 7865
-    line [7863, 7864, 7863, 7864, 7861, 7858, 7859, 7859]
+    line [7863, 7864, 7863, 7864, 7861, 7858, 7859, 7860]
 ```
 
-2026-11-02 7,863 → 2026-12-05 7,859（-4）
+2026-11-06 7,863 → 2026-12-06 7,860（-3）
 
 
 ---

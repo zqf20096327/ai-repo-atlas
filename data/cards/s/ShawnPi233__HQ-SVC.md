@@ -1,6 +1,6 @@
 # ShawnPi233/HQ-SVC
 
-⭐ 129 · Python · 推送 2026-06-17 · [GitHub](https://github.com/ShawnPi233/HQ-SVC) · 组织维护 · 中文 README
+⭐ 130 · Python · 推送 2026-06-17 · [GitHub](https://github.com/ShawnPi233/HQ-SVC) · 组织维护 · 中文 README
 
 **零样本歌声转换与语音超分框架（AAAI 2026 论文）**
 
@@ -45,13 +45,13 @@ HQ-SVC 是面向低资源场景的零样本歌声转换（SVC）框架，配套 
 
 ```mermaid
 xychart-beta
-    title "ShawnPi233/HQ-SVC 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-05"]
-    y-axis "stars" 124 --> 130
-    line [127, 125, 128, 129, 129]
+    title "ShawnPi233/HQ-SVC 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
+    y-axis "stars" 124 --> 131
+    line [125, 128, 129, 130]
 ```
 
-2026-11-02 127 → 2026-12-05 129（+2）
+2026-11-06 125 → 2026-12-06 130（+5）
 
 
 ---

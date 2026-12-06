@@ -1,6 +1,6 @@
 # stormwther18/HYSET
 
-⭐ 25 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/stormwther18/HYSET) · [官网](https://stormwther18-hyset-demo.hf.space) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/stormwther18/HYSET) · [官网](https://stormwther18-hyset-demo.hf.space) · 个人维护 · 中文 README
 
 **面向 LLM Agent 的工具集合级检索方法：按查询预测超边选出联合可用的工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stormwther18/HYSET 星数(近 9 点)"
-    x-axis ["2026-10-31", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 15 --> 30
-    line [29, 28, 24, 16, 17, 18, 23, 25, 25]
+    line [29, 28, 24, 16, 17, 18, 23, 25, 27]
 ```
 
-2026-10-31 29 → 2026-12-05 25（-4）
+2026-11-01 29 → 2026-12-06 27（-2）
 
 
 ---

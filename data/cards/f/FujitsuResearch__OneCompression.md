@@ -1,6 +1,6 @@
 # FujitsuResearch/OneCompression
 
-⭐ 447 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/FujitsuResearch/OneCompression) · [官网](https://fujitsuresearch.github.io/OneCompression/) · 组织维护
+⭐ 448 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/FujitsuResearch/OneCompression) · [官网](https://fujitsuresearch.github.io/OneCompression/) · 组织维护
 
 **面向开发者的 LLM 后训练量化压缩工具包**
 
@@ -47,12 +47,12 @@ Fujitsu 发布的 Python 包，将 LLM 压缩流程封装为单条命令：自�
 ```mermaid
 xychart-beta
     title "FujitsuResearch/OneCompression 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 442 --> 448
-    line [445, 443, 445, 446, 445, 446, 447]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 442 --> 449
+    line [443, 445, 446, 445, 446, 447, 448]
 ```
 
-2026-11-02 445 → 2026-12-05 447（+2）
+2026-11-06 443 → 2026-12-06 448（+5）
 
 
 ---

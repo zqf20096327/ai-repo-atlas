@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "miguelcotrinaia/gcp-ai-agent-starter-kit 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-05"]
+    title "miguelcotrinaia/gcp-ai-agent-starter-kit 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-06"]
     y-axis "stars" 22 --> 26
-    line [24, 23, 24, 25, 25]
+    line [23, 24, 25, 25]
 ```
 
-2026-11-02 24 → 2026-12-05 25（+1）
+2026-11-06 23 → 2026-12-06 25（+2）
 
 
 ---

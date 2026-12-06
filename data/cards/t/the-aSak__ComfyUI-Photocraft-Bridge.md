@@ -41,6 +41,18 @@
 > L12: There is no PhotoCraft plugin. PhotoCraft's plugins are sandboxed WebAssembly filters without network or file acces
 > L18: 1. Install the nodes, either through **ComfyUI-Manager** (search for "PhotoCraft Bridge") or by opening a CLI in `C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "the-aSak/ComfyUI-Photocraft-Bridge 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-05 23 → 2026-12-06 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ec62ba26fb47` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # rohitxsh/hermes-hive-ops
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rohitxsh/hermes-hive-ops) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rohitxsh/hermes-hive-ops) · 个人维护
 
 **把 Hermes Agent 部署成常驻多智能体团队的运维套件**
 
@@ -39,6 +39,18 @@
 
 > L3: **Rohit's opinionated setup for Hermes Agent.** It turns a vanilla
 > L4: Hermes install into an always-on team of agents on a small Linux VM: several profiles behind one gateway (Discord),
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rohitxsh/hermes-hive-ops 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

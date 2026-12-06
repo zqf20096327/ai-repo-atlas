@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuluyangguang1/hermes-portable 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "yuluyangguang1/hermes-portable 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 61 --> 64
-    line [63, 62, 63, 63]
+    line [62, 63, 63]
 ```
 
-2026-11-02 63 → 2026-12-05 63（+0）
+2026-11-06 62 → 2026-12-06 63（+1）
 
 
 ---

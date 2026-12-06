@@ -1,6 +1,6 @@
 # day50-dev/llcat
 
-⭐ 52 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/day50-dev/llcat) · 组织维护
+⭐ 52 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/day50-dev/llcat) · 组织维护
 
 **面向 LLM 端点的无状态 CLI 调用器，用于测试/脚本化推理请求**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "day50-dev/llcat 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-02 52 → 2026-12-05 52（+0）
+2026-11-06 52 → 2026-12-06 52（+0）
 
 
 ---

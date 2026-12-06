@@ -1,6 +1,6 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,095 · Python · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
+⭐ 5,100 · Python · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
 
 **开源 AI 项目精选清单：帮构建者快速找到模型、库与工具**
 
@@ -38,6 +38,18 @@
 > L19: Awesome Open Source AI is a curated list of open-source projects for people building with AI.
 > L21: The goal is to help readers find useful models, libraries, tools, infrastructure, datasets, and learning resources 
 > L27: ## 1. Core Frameworks & Libraries
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tonyzedginidze/awesome-opensource-ai 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5094 --> 5101
+    line [5095, 5100]
+```
+
+2026-12-05 5,095 → 2026-12-06 5,100（+5）
 
 
 ---

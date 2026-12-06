@@ -1,6 +1,6 @@
 # bywwcnll/StreamPanel
 
-⭐ 186 · JavaScript · MIT · 推送 2026-06-16 · [GitHub](https://github.com/bywwcnll/StreamPanel) · 个人维护 · 中文 README
+⭐ 185 · JavaScript · MIT · 推送 2026-06-16 · [GitHub](https://github.com/bywwcnll/StreamPanel) · 个人维护 · 中文 README
 
 **Chrome DevTools 扩展：实时监控与检查 SSE/Fetch 流式请求**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bywwcnll/StreamPanel 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "bywwcnll/StreamPanel 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 184 --> 187
-    line [186, 185, 186, 186]
+    line [185, 186, 185]
 ```
 
-2026-11-02 186 → 2026-12-05 186（+0）
+2026-11-06 185 → 2026-12-06 185（+0）
 
 
 ---

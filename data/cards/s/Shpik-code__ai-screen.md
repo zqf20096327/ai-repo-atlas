@@ -1,6 +1,6 @@
 # Shpik-code/ai-screen
 
-⭐ 7 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Shpik-code/ai-screen) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Shpik-code/ai-screen) · 个人维护 · 中文 README
 
 **让 AI agent 在你已打开的桌面窗口里读取文本、点击与输入的 Windows/Linux 工具**
 
@@ -45,12 +45,12 @@ ai-screen 让 AI agent 操作用户当前打开的任意窗口（Chrome、Excel�
 ```mermaid
 xychart-beta
     title "Shpik-code/ai-screen 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 4 --> 8
     line [5, 7, 7]
 ```
 
-2026-12-03 5 → 2026-12-05 7（+2）
+2026-12-03 5 → 2026-12-06 7（+2）
 
 
 ---

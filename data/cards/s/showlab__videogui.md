@@ -46,12 +46,12 @@ NeurIPS 2024 D&B 接收的多模态基准：从专业软件（PR/AE/DaVinci、St
 ```mermaid
 xychart-beta
     title "showlab/videogui 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-02 55 → 2026-12-05 55（+0）
+2026-11-06 55 → 2026-12-06 55（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # John-Varghese-EH/Vant
 
-⭐ 66 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
+⭐ 67 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
 
 **把家用 GPU 电脑变成可远程访问的私有 AI 服务器**
 
@@ -45,13 +45,13 @@ Vant 是一个以 Tauri v2（Rust 后端）构建的单二进制工具，分服�
 
 ```mermaid
 xychart-beta
-    title "John-Varghese-EH/Vant 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 24 --> 69
-    line [27, 50, 55, 58, 60, 62, 66]
+    title "John-Varghese-EH/Vant 星数(近 8 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 23 --> 71
+    line [27, 50, 55, 58, 60, 62, 66, 67]
 ```
 
-2026-11-28 27 → 2026-12-05 66（+39）
+2026-11-28 27 → 2026-12-06 67（+40）
 
 
 ---

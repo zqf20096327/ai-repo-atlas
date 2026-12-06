@@ -1,6 +1,6 @@
 # intigraph/quipu
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/intigraph/quipu) · [官网](https://intigraph.github.io/quipu/) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/intigraph/quipu) · [官网](https://intigraph.github.io/quipu/) · 组织维护
 
 **面向 AI agent 的受治理双时态知识图谱存储**
 
@@ -45,13 +45,13 @@ Rust 实现的本地知识存储：以 Turtle 写入事实，按词汇表和 sha
 
 ```mermaid
 xychart-beta
-    title "intigraph/quipu 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-02", "2026-12-05"]
+    title "intigraph/quipu 星数(近 8 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-22", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 11 --> 22
-    line [12, 14, 16, 17, 19, 20, 21]
+    line [12, 14, 16, 17, 19, 20, 21, 21]
 ```
 
-2026-11-10 12 → 2026-12-05 21（+9）
+2026-11-10 12 → 2026-12-06 21（+9）
 
 
 ---

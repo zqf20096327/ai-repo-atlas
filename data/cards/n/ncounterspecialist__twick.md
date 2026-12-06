@@ -1,6 +1,6 @@
 # ncounterspecialist/twick
 
-⭐ 551 · TypeScript · NOASSERTION · 推送 2026-06-04 · [GitHub](https://github.com/ncounterspecialist/twick) · [官网](https://ncounterspecialist.github.io/twick/) · 组织维护
+⭐ 552 · TypeScript · NOASSERTION · 推送 2026-06-04 · [GitHub](https://github.com/ncounterspecialist/twick) · [官网](https://ncounterspecialist.github.io/twick/) · 组织维护
 
 **面向开发者的 React 视频编辑器 SDK，含 AI 字幕与 MP4 导出**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ncounterspecialist/twick 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 542 --> 552
-    line [546, 543, 546, 547, 548, 550, 551, 550, 549, 550, 551, 551]
+    title "ncounterspecialist/twick 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 542 --> 553
+    line [543, 546, 547, 548, 550, 551, 550, 549, 550, 551, 552]
 ```
 
-2026-11-02 546 → 2026-12-05 551（+5）
+2026-11-06 543 → 2026-12-06 552（+9）
 
 
 ---

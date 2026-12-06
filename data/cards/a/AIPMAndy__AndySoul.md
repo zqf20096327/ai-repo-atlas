@@ -1,6 +1,6 @@
 # AIPMAndy/AndySoul
 
-⭐ 115 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/AndySoul) · [官网](https://github.com/AIPMAndy/AndySoul) · 个人维护 · 中文 README
+⭐ 116 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AIPMAndy/AndySoul) · [官网](https://github.com/AIPMAndy/AndySoul) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 的 CLAUDE.md/AGENTS.md 规则模板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIPMAndy/AndySoul 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 105 --> 116
-    line [110, 106, 111, 112, 113, 115, 115]
+    title "AIPMAndy/AndySoul 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 105 --> 117
+    line [106, 111, 112, 113, 115, 116]
 ```
 
-2026-11-02 110 → 2026-12-05 115（+5）
+2026-11-06 106 → 2026-12-06 116（+10）
 
 
 ---

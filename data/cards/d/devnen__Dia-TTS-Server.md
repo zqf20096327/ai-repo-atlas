@@ -1,6 +1,6 @@
 # devnen/Dia-TTS-Server
 
-⭐ 356 · Python · MIT · 推送 2026-03-28 · [GitHub](https://github.com/devnen/Dia-TTS-Server) · 个人维护
+⭐ 358 · Python · MIT · 推送 2026-03-28 · [GitHub](https://github.com/devnen/Dia-TTS-Server) · 个人维护
 
 **自托管 Dia TTS 模型的 FastAPI 服务器，含 Web UI 与 OpenAI 兼容 API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "devnen/Dia-TTS-Server 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 354 --> 358
-    line [356, 355, 356, 357, 356, 356]
+    title "devnen/Dia-TTS-Server 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 354 --> 359
+    line [355, 356, 357, 356, 358]
 ```
 
-2026-11-02 356 → 2026-12-05 356（+0）
+2026-11-06 355 → 2026-12-06 358（+3）
 
 
 ---

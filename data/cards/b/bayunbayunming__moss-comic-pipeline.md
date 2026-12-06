@@ -41,6 +41,18 @@
 > L31: 把「我想画个漫画」变成一页页能用的黑白成页：**大纲 → 分镜 → 提示词 → 出图 → 修图 → 嵌字 → 归档**。
 > L80: |**ComfyUI**|0.46.x 或更新（按 0.46.4 验证）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bayunbayunming/moss-comic-pipeline 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-05 5 → 2026-12-06 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5a6dca1e6b63` · [字段定义](../../DATASET.md)*

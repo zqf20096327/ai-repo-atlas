@@ -1,6 +1,6 @@
 # liyupi/zhuanglema
 
-⭐ 118 · JavaScript · 推送 2026-06-11 · [GitHub](https://github.com/liyupi/zhuanglema) · [官网](https://ai.codefather.cn/vibe) · 个人维护 · 中文 README
+⭐ 119 · JavaScript · 推送 2026-06-11 · [GitHub](https://github.com/liyupi/zhuanglema) · [官网](https://ai.codefather.cn/vibe) · 个人维护 · 中文 README
 
 **AI 驱动的软件安装助手：一句话生成并执行安装脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/zhuanglema 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 114 --> 119
-    line [115, 116, 117, 118, 118]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 114 --> 120
+    line [115, 116, 117, 118, 119]
 ```
 
-2026-11-02 115 → 2026-12-05 118（+3）
+2026-11-06 115 → 2026-12-06 119（+4）
 
 
 ---

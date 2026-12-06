@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "akash-kumar5/CryptoMarket_Regime_Classifier 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-05"]
+    title "akash-kumar5/CryptoMarket_Regime_Classifier 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
     y-axis "stars" 49 --> 53
-    line [51, 50, 51, 52, 52]
+    line [50, 51, 52, 52]
 ```
 
-2026-11-02 51 → 2026-12-05 52（+1）
+2026-11-06 50 → 2026-12-06 52（+2）
 
 
 ---

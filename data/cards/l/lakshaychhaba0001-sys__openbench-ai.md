@@ -1,6 +1,6 @@
 # lakshaychhaba0001-sys/openbench-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lakshaychhaba0001-sys/openbench-ai) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lakshaychhaba0001-sys/openbench-ai) · 个人维护
 
 **面向开发者的 Python LLM 基准评测工具，带统计显著性检验**
 
@@ -40,6 +40,18 @@
 
 > L5: Statistically sound LLM benchmarking in Python: any model, paired comparison and ranking with confidence intervals a
 > L48: - **Any model.** `--provider openai_compatible` runs any server with a `/v1/chat/completions` endpoint: vLLM, LM St
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lakshaychhaba0001-sys/openbench-ai 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

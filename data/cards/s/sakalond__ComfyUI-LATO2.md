@@ -1,6 +1,6 @@
 # sakalond/ComfyUI-LATO2
 
-⭐ 56 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/sakalond/ComfyUI-LATO2) · [官网](https://github.com/sakalond/ComfyUI-LATO2#readme) · 个人维护
+⭐ 60 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/sakalond/ComfyUI-LATO2) · [官网](https://github.com/sakalond/ComfyUI-LATO2#readme) · 个人维护
 
 **ComfyUI 节点：把稠密生成网格重拓扑为低多边形网格**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sakalond/ComfyUI-LATO2 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 44 --> 57
-    line [45, 46, 45, 46, 47, 49, 50, 51, 52, 53, 56]
+    title "sakalond/ComfyUI-LATO2 星数(近 12 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 44 --> 61
+    line [45, 46, 45, 46, 47, 49, 50, 51, 52, 53, 56, 60]
 ```
 
-2026-11-08 45 → 2026-12-05 56（+11）
+2026-11-08 45 → 2026-12-06 60（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # ros-claw/rosclaw
 
-⭐ 243 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ros-claw/rosclaw) · [官网](https://rosclaw.io) · 组织维护 · 中文 README
+⭐ 244 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ros-claw/rosclaw) · [官网](https://rosclaw.io) · 组织维护 · 中文 README
 
 **具身智能体运行时：把 Agent 意图转为受治理的物理动作与经验**
 
@@ -44,13 +44,13 @@ ROSClaw 是面向具身 Agent 的 Physical AI 运行时，位于上层 Agent（C
 
 ```mermaid
 xychart-beta
-    title "ros-claw/rosclaw 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 229 --> 244
-    line [232, 230, 240, 239, 240, 241, 243, 243]
+    title "ros-claw/rosclaw 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 229 --> 245
+    line [230, 240, 239, 240, 241, 243, 244]
 ```
 
-2026-11-02 232 → 2026-12-05 243（+11）
+2026-11-06 230 → 2026-12-06 244（+14）
 
 
 ---

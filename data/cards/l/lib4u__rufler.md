@@ -1,6 +1,6 @@
 # lib4u/rufler
 
-⭐ 25 · Python · 推送 2026-04-21 · [GitHub](https://github.com/lib4u/rufler) · 个人维护
+⭐ 26 · Python · 推送 2026-04-21 · [GitHub](https://github.com/lib4u/rufler) · 个人维护
 
 **把 ruflo 多命令引导封装为单个 YAML 的 Claude 群集编排工具**
 
@@ -44,13 +44,13 @@ rufler 是围绕 TypeScript 编排 CLI ruflo（claude-flow 家族）的 Python �
 
 ```mermaid
 xychart-beta
-    title "lib4u/rufler 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 23 --> 26
-    line [25, 24, 25, 25]
+    title "lib4u/rufler 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-02 25 → 2026-12-05 25（+0）
+2026-11-06 24 → 2026-12-06 26（+2）
 
 
 ---

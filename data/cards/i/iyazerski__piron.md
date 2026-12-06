@@ -1,6 +1,6 @@
 # iyazerski/piron
 
-⭐ 4 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/iyazerski/piron) · [官网](https://iyazerski.github.io/piron/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/iyazerski/piron) · [官网](https://iyazerski.github.io/piron/) · 个人维护
 
 **为 macOS/Linux/Windows 提供原生桌面编码代理运行环境**
 
@@ -40,6 +40,18 @@
 > L14: Native Rust alternative to Electron coding-agent apps, built on Rune and powered by pi.
 > L16: - **Ready right after install.** Guided first launch installs pi, connects your model provider (Anthropic, OpenAI, 
 > L19: - **Local sessions, no lock-in.** Reads pi's own JSONL session files directly (including sessions started in termin
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iyazerski/piron 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
 
 
 ---

@@ -43,12 +43,12 @@ Phenoverse 是一个以 PyPI 包发布的 Python 工具，用于对单细胞转�
 ```mermaid
 xychart-beta
     title "KellisLab/Phenoverse 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

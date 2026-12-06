@@ -1,6 +1,6 @@
 # alexplaka/Zocrates
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/alexplaka/Zocrates) · [官网](https://alexplaka.github.io/Zocrates/) · 个人维护 · 中文 README
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/alexplaka/Zocrates) · [官网](https://alexplaka.github.io/Zocrates/) · 个人维护 · 中文 README
 
 **Zotero 本地多 Agent 科研助手：基于个人文献库做可溯源问答**
 
@@ -40,6 +40,18 @@
 > L3: > **An Agentic Research Assistant for Zotero**
 > L26: * **🤖 Autonomous Multi-Agent Dynamic Orchestration**: Powered by Google ADK dynamic workflows (`@node`), featuring 
 > L86: * **Standards-Compliant MCP Bridge**: Implements Anthropic's open Model Context Protocol (MCP) over `stdio` (`pytho
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alexplaka/Zocrates 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-05 4 → 2026-12-06 5（+1）
 
 
 ---

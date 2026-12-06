@@ -1,6 +1,6 @@
 # edilsonvilarinho/usage-monitor
 
-⭐ 22 · Kotlin · MIT · 推送 2026-12-04 · [GitHub](https://github.com/edilsonvilarinho/usage-monitor) · 个人维护
+⭐ 22 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/edilsonvilarinho/usage-monitor) · 个人维护
 
 **桌面 HUD 汇总各 AI 编程工具的配额、用量与成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "edilsonvilarinho/usage-monitor 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-05"]
+    title "edilsonvilarinho/usage-monitor 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-06"]
     y-axis "stars" 15 --> 23
-    line [17, 16, 19, 20, 22, 22]
+    line [16, 19, 20, 22, 22]
 ```
 
-2026-11-02 17 → 2026-12-05 22（+5）
+2026-11-06 16 → 2026-12-06 22（+6）
 
 
 ---

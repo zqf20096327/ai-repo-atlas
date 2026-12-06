@@ -1,10 +1,10 @@
 # guillaumemeyer/watermarks-remover
 
-⭐ 29,695 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · [官网](https://github.com/guillaumemeyer/watermarks-remover) · 个人维护
+⭐ 29,744 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · [官网](https://github.com/guillaumemeyer/watermarks-remover) · 个人维护
 
-**给内容所有者去除多厂商 AI 水印/溯源标记的 agent skill 与本地服务**
+**为自有内容清除多厂商 AI 溯源水印的 agent 技能与本地服务**
 
-由 agent skill（纯 Markdown 薄客户端，经 HTTP 调用）与 Python stdlib 服务两部分组成，用于清除用户自有内容中的 AI 溯源标记。分三层：A 层确定性脚本清理不可见 Unicode/bidi/标签字符；B 层借助模型改写处理统计型文本水印（可选）；文件层读取 C2PA/EXIF/XMP/文档属性，覆盖 PNG、JPEG、PDF、DOCX、MP4 等多种格式。支持安装到 Claude Code、Codex、Cursor、Grok 等宿主，并提供 Claude Code PostToolUse hook 与 pre-commit 门禁实现确定性清理。需 Python 3.10+；hook 无法改写聊天消息本身。
+由 agent skill 与纯 stdlib Python HTTP 服务两部分组成：skill 是薄客户端，通过 HTTP 调用服务，agent 宿主无需 Python。清理分三层——确定性脚本处理不可见 Unicode/bidi/tag 字符，agent 改写处理统计型文本水印，文件层剥离 C2PA/EXIF/XMP/文档属性，覆盖 PNG 到 MP4 等多种格式。支持 Claude Code 插件市场安装、PostToolUse hook 对 agent 写入文件做确定性检查/清理，并提供 pre-commit 门禁与 CI SARIF 导出。限制：hook 无法过滤聊天消息中的文本。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 三层清理：不可见 Unicode（确定性脚本）、统计型文本水印（模型改写）、文件元数据（C2PA/EXIF/XMP）
-- skill 为无代码 HTTP 薄客户端，宿主无需 Python；服务仅需 Python 3.10+ stdlib 无依赖
-- 支持 Claude Code/Codex/Cursor/Cowork/Grok 多宿主安装，含 Claude Code plugin marketplace 一键安装
-- PostToolUse hook 提供确定性 check/clean 两种模式，并支持 pre-commit 门禁与 SARIF 导出
+- 三层清理：确定性脚本、agent 改写、文件元数据剥离（C2PA/EXIF/XMP）
+- 多宿主安装目标：Claude Code、Codex、Cursor、Cowork、Grok
+- PostToolUse hook 对 agent 写入文件执行确定性 check/clean 两种模式
+- 服务仅依赖 Python 3.10+ stdlib，无第三方依赖
 
 ## 适用场景
 
-- 清理自己用 AI 生成文档中的 C2PA 与 EXIF 元数据
-- 在 Claude Code 中通过 hook 自动检测/清理 agent 写出文件中的溯源标记
-- git 提交前用 pre-commit 门禁拦截带水印文件
-- 为 claude.ai/Cowork 云会话打包上传自包含的纯文本清理 skill
+- 清理自己生成的 AI 文本中的不可见水印字符
+- 剥离自有图片/文档中的 C2PA 与 EXIF 元数据
+- 让 Claude Code 在写文件时自动检查并按需清理溯源标记
+- 在 git 提交前通过 pre-commit 门禁拦截带水印的文件
 
 ## 场景标签
 
- · 领域:内容安全/隐私工具
+ · 领域:AI 生态工具/内容溯源与隐私
 
 ## 证据(README 行号)
 
 > L14: Agent skill + stdlib Python service to strip **multi-vendor AI provenance marks** from text and files — for privacy
-> L37: (Python 3.10+ stdlib, no dependencies):
-> L22: Vendors / ecosystems (class-level): **Claude**, **Gemini / SynthID-Text**, **OpenAI** provenance surfaces, **open-L
+> L16: |Layer|Target|How|
+> L22: Vendors / ecosystems (class-level): **Claude**, **Gemini / SynthID-Text**, **Mistral / Keyrings + TextOrca**, **Ope
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "guillaumemeyer/watermarks-remover 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 24309 --> 30184
-    line [25887, 24798, 26710, 26998, 27134, 27260, 27354, 27419, 27488, 27614, 27687, 27764, 27840, 27894, 28030, 28139, 28258, 28670, 28861, 28977, 29068, 29180, 29306, 29456, 29566, 29695]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 24304 --> 30238
+    line [24798, 26710, 26998, 27134, 27260, 27354, 27419, 27488, 27614, 27687, 27764, 27840, 27894, 28030, 28139, 28258, 28670, 28861, 28977, 29068, 29180, 29306, 29456, 29566, 29695, 29744]
 ```
 
-2026-11-02 25,887 → 2026-12-05 29,695（+3,808）
+2026-11-06 24,798 → 2026-12-06 29,744（+4,946）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 mid · 依据 README sha `3b57560c781d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `91deb01332af` · [字段定义](../../DATASET.md)*

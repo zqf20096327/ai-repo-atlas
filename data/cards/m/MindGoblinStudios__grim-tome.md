@@ -45,13 +45,13 @@ AI 提示词法书：收录 50 余个 /skills（.md 提示、代码与设计模�
 
 ```mermaid
 xychart-beta
-    title "MindGoblinStudios/grim-tome 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "MindGoblinStudios/grim-tome 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 33 --> 36
-    line [35, 34, 35, 35]
+    line [34, 35, 35]
 ```
 
-2026-11-02 35 → 2026-12-05 35（+0）
+2026-11-06 34 → 2026-12-06 35（+1）
 
 
 ---

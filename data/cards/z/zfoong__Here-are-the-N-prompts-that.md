@@ -1,6 +1,6 @@
 # zfoong/Here-are-the-N-prompts-that
 
-⭐ 37 · MIT · 推送 2026-08-05 · [GitHub](https://github.com/zfoong/Here-are-the-N-prompts-that) · 个人维护
+⭐ 38 · MIT · 推送 2026-08-05 · [GitHub](https://github.com/zfoong/Here-are-the-N-prompts-that) · 个人维护
 
 **社媒“N个提示词”帖子的提示词收集清单（202包/1666条）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zfoong/Here-are-the-N-prompts-that 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-13", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    x-axis ["2026-11-06", "2026-11-11", "2026-11-13", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 37, 38]
 ```
 
-2026-11-02 34 → 2026-12-05 37（+3）
+2026-11-06 34 → 2026-12-06 38（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # fan3cn/bayeschat
 
-⭐ 4 · JavaScript · 推送 2026-11-22 · [GitHub](https://github.com/fan3cn/bayeschat) · [官网](https://bayeschat.xyz) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **iOS/iPadOS 隐私 AI 聊天客户端：BYOK、MCP、记忆与预设**
 

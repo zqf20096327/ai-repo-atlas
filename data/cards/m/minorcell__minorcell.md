@@ -1,6 +1,6 @@
 # minorcell/minorcell
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/minorcell/minorcell) · [官网](https://minorcell.top/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/minorcell/minorcell) · [官网](https://minorcell.top/) · 个人维护
 
 **minorcell 的个人网站与博客：记录构建与学习**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "minorcell/minorcell 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 12（+0）
 
 
 ---

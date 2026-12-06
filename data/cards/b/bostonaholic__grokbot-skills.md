@@ -1,6 +1,6 @@
 # bostonaholic/grokbot-skills
 
-⭐ 5 · Shell · 推送 2026-12-04 · [GitHub](https://github.com/bostonaholic/grokbot-skills) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Grok Bot 与 Cursor agent 的可复用技能手册集**
 

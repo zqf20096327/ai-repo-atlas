@@ -1,6 +1,6 @@
 # Elemento24/Journey-With-Artificial-Intelligence
 
-⭐ 100 · 推送 2025-12-09 · [GitHub](https://github.com/Elemento24/Journey-With-Artificial-Intelligence) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 学习者的资源汇总清单：课程、书籍、工具与面试资料**
 

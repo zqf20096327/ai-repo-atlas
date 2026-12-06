@@ -1,6 +1,6 @@
 # Clixad/cli
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Clixad/cli) · [官网](https://clixad.io) · 组织维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Clixad/cli) · [官网](https://clixad.io) · 组织维护
 
 **终端里的免费编码 agent：经 Clixad 计费网关调用模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Clixad/cli 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-11-29", "2026-12-06"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-11-29 7 → 2026-12-05 7（+0）
+2026-11-29 7 → 2026-12-06 8（+1）
 
 
 ---

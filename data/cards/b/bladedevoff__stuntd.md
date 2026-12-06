@@ -1,6 +1,6 @@
 # bladedevoff/stuntd
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/bladedevoff/stuntd) · [官网](https://github.com/bladedevoff/stuntd) · 个人维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/bladedevoff/stuntd) · [官网](https://github.com/bladedevoff/stuntd) · 个人维护
 
 **本地代理：学习应用的类型化 LLM 决策并在本地作答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bladedevoff/stuntd 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-05"]
+    title "bladedevoff/stuntd 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-05", "2026-12-06"]
     y-axis "stars" 72 --> 79
-    line [73, 75, 76, 77, 78]
+    line [73, 75, 76, 77, 78, 77]
 ```
 
-2026-11-02 73 → 2026-12-05 78（+5）
+2026-11-06 73 → 2026-12-06 77（+4）
 
 
 ---

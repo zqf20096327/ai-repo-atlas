@@ -1,6 +1,6 @@
 # Johell1NS/browser-search
 
-⭐ 555 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
+⭐ 556 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护 · 中文 README
 
 **给 AI agent 的网页搜索+浏览+反爬绕过技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Johell1NS/browser-search 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 536 --> 556
-    line [540, 537, 543, 546, 547, 548, 549, 551, 552, 553, 554, 555, 555]
+    title "Johell1NS/browser-search 星数(近 12 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 536 --> 557
+    line [537, 543, 546, 547, 548, 549, 551, 552, 553, 554, 555, 556]
 ```
 
-2026-11-02 540 → 2026-12-05 555（+15）
+2026-11-06 537 → 2026-12-06 556（+19）
 
 
 ---

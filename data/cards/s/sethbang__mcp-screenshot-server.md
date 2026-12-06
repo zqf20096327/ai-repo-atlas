@@ -1,6 +1,6 @@
 # sethbang/mcp-screenshot-server
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sethbang/mcp-screenshot-server) · 个人维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sethbang/mcp-screenshot-server) · 个人维护
 
 **为 AI 助手提供网页与系统截图能力的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sethbang/mcp-screenshot-server 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-06"]
     y-axis "stars" 34 --> 39
     line [35, 37, 38, 38]
 ```
 
-2026-11-02 35 → 2026-12-05 38（+3）
+2026-11-06 35 → 2026-12-06 38（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # HamzaShaikhAI/android-ai-optimizer
 
-⭐ 3 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HamzaShaikhAI/android-ai-optimizer) · [官网](https://hamzashaikhai.com/android-ai-optimizer/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HamzaShaikhAI/android-ai-optimizer) · [官网](https://hamzashaikhai.com/android-ai-optimizer/) · 个人维护
 
 **让 AI agent 经 ADB 安全审计、精简并加速未 root 安卓手机的 MCP 工具包**
 
@@ -41,6 +41,18 @@
 > L27: **Android AI Optimizer** is an open-source **Model Context Protocol (MCP)** toolkit for **Google Antigravity** (IDE
 > L122: Open the repository folder in Google Antigravity. .agents/mcp_config.json automatically registers mcp_server/serve
 > L124: 1. **Stage 1 — Read-Only Audit:** `python scripts/audit_device.py` collects SDK level, OEM profile, RAM pressure, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HamzaShaikhAI/android-ai-optimizer 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-05 3 → 2026-12-06 4（+1）
 
 
 ---

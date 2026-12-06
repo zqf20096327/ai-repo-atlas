@@ -1,6 +1,6 @@
 # kismetai-io/Kismet
 
-⭐ 13 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kismetai-io/Kismet) · [官网](https://kismetai.io) · 组织维护
+⭐ 13 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kismetai-io/Kismet) · [官网](https://kismetai.io) · 组织维护
 
 **在 Unreal 编辑器内读写并编译蓝图等资产的 AI agent 与 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kismetai-io/Kismet 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-06"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-05 13（+1）
+2026-11-26 12 → 2026-12-06 13（+1）
 
 
 ---

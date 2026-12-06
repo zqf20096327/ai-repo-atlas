@@ -1,6 +1,6 @@
 # Liu-Bot24/pure-translate
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Liu-Bot24/pure-translate) · [官网](https://blog.liu-qi.cn/tools/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Liu-Bot24/pure-translate) · [官网](https://blog.liu-qi.cn/tools/) · 个人维护 · 中文 README
 
 **浏览器网页双语翻译扩展：免配置免费翻译当前页面**
 
@@ -44,13 +44,13 @@ Chrome 与 Edge 的网页翻译扩展（Manifest V3），提供整页翻译、�
 
 ```mermaid
 xychart-beta
-    title "Liu-Bot24/pure-translate 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 5 --> 17
-    line [6, 9, 10, 11, 12, 15, 16]
+    title "Liu-Bot24/pure-translate 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 19
+    line [6, 9, 10, 11, 12, 15, 16, 18]
 ```
 
-2026-11-23 6 → 2026-12-05 16（+10）
+2026-11-23 6 → 2026-12-06 18（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # bacharSalleh/archik
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/bacharSalleh/archik) · [官网](https://www.npmjs.com/package/archik) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bacharSalleh/archik) · [官网](https://www.npmjs.com/package/archik) · 个人维护
 
 **YAML 架构图即代码工具：CI 校验、浏览器渲染、供 AI 编辑器读取**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bacharSalleh/archik 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

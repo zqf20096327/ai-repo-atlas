@@ -1,6 +1,6 @@
 # yhm080315-sudo/dsh-android
 
-⭐ 26 · Java · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yhm080315-sudo/dsh-android) · 个人维护 · 中文 README
+⭐ 27 · Java · MIT · 推送 2026-11-25 · [GitHub](https://github.com/yhm080315-sudo/dsh-android) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 打包成免 root 的独立 Android 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yhm080315-sudo/dsh-android 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-05"]
+    title "yhm080315-sudo/dsh-android 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-06"]
     y-axis "stars" 17 --> 28
-    line [24, 18, 23, 24, 27, 26, 26]
+    line [18, 23, 24, 27, 26, 27]
 ```
 
-2026-11-02 24 → 2026-12-05 26（+2）
+2026-11-06 18 → 2026-12-06 27（+9）
 
 
 ---

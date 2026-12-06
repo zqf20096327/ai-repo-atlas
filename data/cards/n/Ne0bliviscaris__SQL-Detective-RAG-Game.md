@@ -1,6 +1,6 @@
 # Ne0bliviscaris/SQL-Detective-RAG-Game
 
-⭐ 11 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Ne0bliviscaris/SQL-Detective-RAG-Game) · 个人维护
+⭐ 11 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Ne0bliviscaris/SQL-Detective-RAG-Game) · 个人维护
 
 **面向游戏玩家的本地 RAG 侦探解谜应用：用自然语言查询数据库破案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ne0bliviscaris/SQL-Detective-RAG-Game 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-08", "2026-12-06"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-08 11 → 2026-12-05 11（+0）
+2026-11-08 11 → 2026-12-06 11（+0）
 
 
 ---

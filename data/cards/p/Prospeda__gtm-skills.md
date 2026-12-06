@@ -1,6 +1,6 @@
 # Prospeda/gtm-skills
 
-⭐ 27 · TypeScript · MIT · 推送 2026-02-03 · [GitHub](https://github.com/Prospeda/gtm-skills) · [官网](https://gtm-skills.com) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2026-02-03 · [GitHub](https://github.com/Prospeda/gtm-skills) · [官网](https://gtm-skills.com) · 组织维护
 
 **面向 B2B 销售与 GTM 团队的 2,500+ AI 提示词开源库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Prospeda/gtm-skills 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 23 --> 28
-    line [26, 24, 27, 27]
+    title "Prospeda/gtm-skills 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 23 --> 29
+    line [24, 27, 28]
 ```
 
-2026-11-02 26 → 2026-12-05 27（+1）
+2026-11-06 24 → 2026-12-06 28（+4）
 
 
 ---

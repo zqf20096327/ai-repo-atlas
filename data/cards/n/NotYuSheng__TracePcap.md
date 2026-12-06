@@ -1,6 +1,6 @@
 # NotYuSheng/TracePcap
 
-⭐ 58 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/NotYuSheng/TracePcap) · [官网](https://notyusheng.github.io/TracePcap/) · 个人维护
+⭐ 58 · Java · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/NotYuSheng/TracePcap) · [官网](https://notyusheng.github.io/TracePcap/) · 个人维护
 
 **自托管 PCAP 网络取证分析器，附本地 LLM 事件叙述**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NotYuSheng/TracePcap 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-05"]
+    title "NotYuSheng/TracePcap 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-06"]
     y-axis "stars" 53 --> 59
-    line [55, 54, 55, 56, 57, 58, 58]
+    line [54, 55, 56, 57, 58, 58]
 ```
 
-2026-11-02 55 → 2026-12-05 58（+3）
+2026-11-06 54 → 2026-12-06 58（+4）
 
 
 ---

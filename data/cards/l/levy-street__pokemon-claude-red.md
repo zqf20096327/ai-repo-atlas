@@ -1,6 +1,6 @@
 # levy-street/pokemon-claude-red
 
-⭐ 78 · JavaScript · 推送 2026-09-30 · [GitHub](https://github.com/levy-street/pokemon-claude-red) · [官网](https://claudered.dev) · 组织维护
+⭐ 79 · JavaScript · 推送 2026-09-30 · [GitHub](https://github.com/levy-street/pokemon-claude-red) · [官网](https://claudered.dev) · 组织维护
 
 **浏览器里运行的 Pokémon Red 复刻，全部由代码生成像素与音乐**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "levy-street/pokemon-claude-red 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 69 --> 79
-    line [70, 74, 75, 76, 77, 78, 78]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 69 --> 80
+    line [70, 74, 75, 76, 77, 78, 79]
 ```
 
-2026-11-02 70 → 2026-12-05 78（+8）
+2026-11-06 70 → 2026-12-06 79（+9）
 
 
 ---

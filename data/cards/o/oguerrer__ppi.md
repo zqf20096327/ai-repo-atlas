@@ -1,6 +1,6 @@
 # oguerrer/ppi
 
-⭐ 14 · Jupyter Notebook · MIT · 推送 2026-03-30 · [GitHub](https://github.com/oguerrer/ppi) · 组织维护
+⭐ 15 · Jupyter Notebook · MIT · 推送 2026-03-30 · [GitHub](https://github.com/oguerrer/ppi) · 组织维护
 
 **政策优先级推断（PPI）研究的主体计算模型源码**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "oguerrer/ppi 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 15（+1）
 
 
 ---

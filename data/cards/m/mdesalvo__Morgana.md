@@ -41,6 +41,18 @@ Morgana 是一个对话式 AI 框架，采用多智能体（multi-agent）架构
 > L4:  Akka.NET
 > L15:  Welcome dear wonderer. I am Morgana, a magical witch assistant equipped with an enchanted grimoire powered by AI, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mdesalvo/Morgana 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-05 11 → 2026-12-06 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e62ce8ef287c` · [字段定义](../../DATASET.md)*

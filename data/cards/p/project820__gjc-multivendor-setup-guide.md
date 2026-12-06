@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "project820/gjc-multivendor-setup-guide 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-02 40 → 2026-12-05 40（+0）
+2026-11-06 40 → 2026-12-06 40（+0）
 
 
 ---

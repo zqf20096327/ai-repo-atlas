@@ -45,13 +45,13 @@ ACM CSUR 综述论文的配套存档：提供 56 项技术的分类 CSV、120 �
 
 ```mermaid
 xychart-beta
-    title "divya0795/distributed-llm-serving-companion 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "divya0795/distributed-llm-serving-companion 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 72 --> 75
-    line [73, 74]
+    line [73, 74, 74]
 ```
 
-2026-12-04 73 → 2026-12-05 74（+1）
+2026-12-04 73 → 2026-12-06 74（+1）
 
 
 ---

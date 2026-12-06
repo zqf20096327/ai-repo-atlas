@@ -41,6 +41,18 @@
 > L17: |② 测量层|确定性检测器|`src/rules/*.js` + `src/engine/`：80 条里 61 条做成规则（19 条确定性 + 42 条启发式），19 条诚实留在人工清单（12 条共通 + 7 条语言特有）；零依赖
 > L18: |③ 反馈层|编辑后回灌|`src/commands/hook.js` + `hooks/`：hook 把发现以 `additionalContext` 塞回 agent，永远非阻塞|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PenglinChina/footgun-guard 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
+```
+
+2026-12-05 77 → 2026-12-06 77（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `dfd9645278bb` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # PatrikFehrenbach/h1-brain
 
-⭐ 363 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PatrikFehrenbach/h1-brain) · 个人维护
+⭐ 362 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/PatrikFehrenbach/h1-brain) · 个人维护
 
 **把 AI 助手接入 HackerOne 的 MCP 服务器，辅助漏洞赏金狩猎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PatrikFehrenbach/h1-brain 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-05"]
+    title "PatrikFehrenbach/h1-brain 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-06"]
     y-axis "stars" 354 --> 364
-    line [356, 355, 357, 358, 360, 361, 362, 363, 363]
+    line [355, 357, 358, 360, 361, 362, 363, 362]
 ```
 
-2026-11-02 356 → 2026-12-05 363（+7）
+2026-11-06 355 → 2026-12-06 362（+7）
 
 
 ---

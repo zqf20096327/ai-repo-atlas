@@ -1,6 +1,6 @@
 # nace-ai/drex-browser-harness-pub
 
-⭐ 9 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/nace-ai/drex-browser-harness-pub) · [官网](https://console.nace.ai/docs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 AI 在真实浏览器中代你点击输入完成任务**
 
@@ -11,7 +11,7 @@ nace.ai 开发的浏览器自动化 agent：用户用自然语言描述网页任
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

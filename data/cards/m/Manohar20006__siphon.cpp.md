@@ -1,6 +1,6 @@
 # Manohar20006/siphon.cpp
 
-⭐ 10 · C++ · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Manohar20006/siphon.cpp) · [官网](https://manohar20006.github.io/siphon.cpp/) · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Manohar20006/siphon.cpp) · [官网](https://manohar20006.github.io/siphon.cpp/) · 个人维护
 
 **在 6 GB 显存笔记本上本地运行 Qwen3.6 35B MoE 的推理引擎**
 
@@ -40,6 +40,18 @@ llama.cpp 的 CUDA 定制分支，目标是让 MoE 大模型在低显存硬件�
 > L18: `siphon.cpp` is a CUDA-focused `llama.cpp` fork built for one practical goal:
 > L23: machine becomes unusable, `siphon.cpp` streams MoE experts from SSD on demand with
 > L34: - Runs through the normal `llama-server` web UI.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Manohar20006/siphon.cpp 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-05 10 → 2026-12-06 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # polyaxon/charts
 
-⭐ 35 · Go Template · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/polyaxon/charts) · [官网](https://charts.polyaxon.com) · 组织维护
+⭐ 35 · Go Template · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/polyaxon/charts) · [官网](https://charts.polyaxon.com) · 组织维护
 
 **在 Kubernetes 上部署 Polyaxon 及训练算子的 Helm charts 集合**
 
@@ -44,12 +44,12 @@ Polyaxon 官方维护的 Helm charts 仓库，提供三类 chart：自托管 Pol
 ```mermaid
 xychart-beta
     title "polyaxon/charts 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-21", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-21", "2026-12-06"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-02 34 → 2026-12-05 35（+1）
+2026-11-06 34 → 2026-12-06 35（+1）
 
 
 ---

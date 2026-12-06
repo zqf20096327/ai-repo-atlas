@@ -44,13 +44,13 @@ LangChain Crash Course 配套代码仓库，跟随 YouTube 教学视频使用：
 
 ```mermaid
 xychart-beta
-    title "Tahirpathan-AiLab/LangChain_Chat_models 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Tahirpathan-AiLab/LangChain_Chat_models 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 19 --> 22
-    line [21, 20, 21, 21]
+    line [20, 21, 21]
 ```
 
-2026-11-02 21 → 2026-12-05 21（+0）
+2026-11-06 20 → 2026-12-06 21（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "addxai/enterprise-harness-engineering 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "addxai/enterprise-harness-engineering 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 44 --> 48
-    line [46, 45, 47, 47]
+    line [45, 47, 47]
 ```
 
-2026-11-02 46 → 2026-12-05 47（+1）
+2026-11-06 45 → 2026-12-06 47（+2）
 
 
 ---

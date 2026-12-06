@@ -40,6 +40,18 @@
 > L11: These are my notes on the course, meaning these are my interpretations of the course material and lectures - which 
 > L22: # Notes
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anri-Lombard/Coursera-Machine-Learning-Specialization-2022 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-05 55 → 2026-12-06 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a4b436edad55` · [字段定义](../../DATASET.md)*

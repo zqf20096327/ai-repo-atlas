@@ -1,6 +1,6 @@
 # cma0232/genai-architecture-guide
 
-⭐ 32 · JavaScript · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/cma0232/genai-architecture-guide) · [官网](https://www.fdehandbook.com/learn/genai-architecture/overview) · 个人维护
+⭐ 33 · JavaScript · NOASSERTION · 推送 2026-09-18 · [GitHub](https://github.com/cma0232/genai-architecture-guide) · [官网](https://www.fdehandbook.com/learn/genai-architecture/overview) · 个人维护
 
 **面向 FDE/Applied AI 面试的生产级 GenAI 架构学习指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cma0232/genai-architecture-guide 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 25 --> 33
-    line [26, 27, 28, 29, 28, 29, 30, 31, 32]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 26 --> 34
+    line [27, 28, 29, 28, 29, 30, 31, 32, 33]
 ```
 
-2026-11-02 26 → 2026-12-05 32（+6）
+2026-11-06 27 → 2026-12-06 33（+6）
 
 
 ---

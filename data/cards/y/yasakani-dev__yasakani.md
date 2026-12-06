@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 166 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 180 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
 **单卡 Windows/Linux 本地 LLM 推理引擎，带浏览器聊天界面与 OpenAI 兼容 API**
 
@@ -39,6 +39,18 @@
 
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
 > L57: * **Multi-GPU (`TP=2`), V100 & Linux**: Select one GPU with `--device N` (#20), or split **Qwen3.8-27B** / **Inklin
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yasakani-dev/yasakani 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 165 --> 181
+    line [166, 180]
+```
+
+2026-12-05 166 → 2026-12-06 180（+14）
 
 
 ---

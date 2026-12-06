@@ -1,6 +1,6 @@
 # seehiong/hdb-price-predictor
 
-⭐ 276 · HTML · 推送 2026-09-12 · [GitHub](https://github.com/seehiong/hdb-price-predictor) · [官网](https://seehiong.github.io/hdb-price-predictor/) · 个人维护
+⭐ 277 · HTML · 推送 2026-09-12 · [GitHub](https://github.com/seehiong/hdb-price-predictor) · [官网](https://seehiong.github.io/hdb-price-predictor/) · 个人维护
 
 **浏览器内新加坡房产估价引擎：双 XGBoost 模型毫秒级本地推理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seehiong/hdb-price-predictor 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 269 --> 277
-    line [272, 271, 270, 271, 272, 271, 272, 274, 275, 276, 275, 276, 276]
+    title "seehiong/hdb-price-predictor 星数(近 12 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 269 --> 278
+    line [271, 270, 271, 272, 271, 272, 274, 275, 276, 275, 276, 277]
 ```
 
-2026-11-02 272 → 2026-12-05 276（+4）
+2026-11-06 271 → 2026-12-06 277（+6）
 
 
 ---

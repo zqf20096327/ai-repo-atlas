@@ -1,6 +1,6 @@
 # linyuchao123/digital-human-companion
 
-⭐ 25 · Python · 推送 2026-09-30 · [GitHub](https://github.com/linyuchao123/digital-human-companion) · [官网](https://xiaolinyx.cloud) · 个人维护 · 中文 README
+⭐ 26 · Python · 推送 2026-09-30 · [GitHub](https://github.com/linyuchao123/digital-human-companion) · [官网](https://xiaolinyx.cloud) · 个人维护 · 中文 README
 
 **面向需要日常情绪陪伴的用户的多模态数字人 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linyuchao123/digital-human-companion 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 9 --> 26
-    line [10, 23, 25, 25]
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 9 --> 27
+    line [10, 23, 25, 26]
 ```
 
-2026-10-31 10 → 2026-12-05 25（+15）
+2026-11-01 10 → 2026-12-06 26（+16）
 
 
 ---

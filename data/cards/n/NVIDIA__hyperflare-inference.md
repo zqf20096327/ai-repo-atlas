@@ -1,10 +1,10 @@
 # NVIDIA/hyperflare-inference
 
-⭐ 947 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/NVIDIA/hyperflare-inference) · 组织维护
+⭐ 953 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/hyperflare-inference) · 组织维护
 
-**面向 NVIDIA SM120/121 GPU 的本地推理服务器**
+**面向 NVIDIA SM120/121 工作站的本地推理服务器**
 
-Hyperflare 是面向 NVIDIA SM120/SM121 GPU（如 DGX Spark 等工作站与紧凑系统）的本地推理服务器，面向长对话、编码 agent 与反复工具调用场景。构建阶段使用 PyTorch、Transformers 与 FlashInfer/b12x 加载模型、调优内核、编译前向并捕获 CUDA 图，再由 Rust 运行时 Helios 在无 Python 环境下提供服务；对话状态（含循环状态与 KV 缓存）被显式统一管理。官方模型配方位于独立仓库 local-inference-lab/hyperflare-recipes。项目自述为研究原型，代码采用 Apache 2.0 许可。
+面向 NVIDIA SM120/SM121 GPU（含 DGX Spark 等紧凑系统）的本地推理服务器，场景为长对话、coding agent 与反复工具调用。构建期用 PyTorch、Transformers 与 FlashInfer/b12x 加载模型、调优内核并捕获 CUDA 图，生成 Rust 运行时 Helios 无 Python 服务的运行核心；会话状态（含 recurrent state 与 KV cache）被整体规划以支持复用、分支与恢复。定位为研究原型，收集早期反馈，非生产级推理引擎的替代。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hyperflare 是面向 NVIDIA SM120/SM121 GPU（如 DGX Spark 等工作站与紧�
 
 ## 能力要点
 
-- 构建期用 PyTorch 生态编译并捕获 CUDA 图，服务期由 Rust 运行时（Helios）无 Python 提供服务
-- 显式管理对话状态（循环状态与 KV 缓存），支持复用、分支与恢复
-- 模型实现复用 PyTorch 生态，专注 SM120/SM121 硬件与选定模型
-- 提供 CLI runner 与配置指南，支持 Windows 原生开发与预构建模型核服务
+- 构建期用 PyTorch 生态编译并捕获 CUDA 图，服务期由 Rust 运行时无 Python 交付
+- 显式规划会话状态（含 recurrent state 与 KV cache），支持复用、分支与恢复
+- 模型 recipe 与运行时分层，官方 recipe 位于独立仓库 hyperflare-recipes
+- 限定 NVIDIA SM120/SM121 硬件与所选模型的聚焦服务契约
 
 ## 适用场景
 
-- 在 DGX Spark 等 SM120/121 设备上本地部署大模型推理服务
-- 为编码 agent 与反复工具调用提供长对话推理后端
-- 在本地系统中延长内存与带宽可支撑的会话规模
+- 在 DGX Spark 等本地工作站上为 coding agent 提供推理服务
+- 长对话与反复工具调用场景下的本地模型部署
+- 在硬件与模型覆盖匹配时作为本地推理的专用选项
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ Hyperflare 是面向 NVIDIA SM120/SM121 GPU（如 DGX Spark 等工作站与紧�
 
 > L5: Hyperflare is a local inference server for NVIDIA SM120/SM121 GPUs, built for
 > L18:  Helios, the Rust runtime, serves that core without Python. Compilation and
-> L37: vLLM covers a much broader range of models,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/hyperflare-inference 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 786 --> 961
-    line [801, 800, 803, 807, 812, 815, 821, 823, 827, 829, 843, 853, 888, 900, 907, 927, 931, 940, 947]
+    title "NVIDIA/hyperflare-inference 星数(近 20 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 785 --> 968
+    line [801, 800, 803, 807, 812, 815, 821, 823, 827, 829, 843, 853, 888, 900, 907, 927, 931, 940, 947, 953]
 ```
 
-2026-11-11 801 → 2026-12-05 947（+146）
+2026-11-11 801 → 2026-12-06 953（+152）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `65820cf69216` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `19391dc4e3dc` · [字段定义](../../DATASET.md)*

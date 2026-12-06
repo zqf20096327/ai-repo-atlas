@@ -1,6 +1,6 @@
 # zann06/AksesAI
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zann06/AksesAI) · [官网](https://aksesai-id.vercel.app) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zann06/AksesAI) · [官网](https://www.akses-ai.my.id) · 个人维护
 
 **印尼社区维护的免费/低价 AI 资源目录（免费 API、token 价格等）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zann06/AksesAI 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-27", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-27", "2026-12-04", "2026-12-06"]
     y-axis "stars" 3 --> 19
     line [4, 5, 13, 16, 17, 18, 18]
 ```
 
-2026-11-08 4 → 2026-12-05 18（+14）
+2026-11-08 4 → 2026-12-06 18（+14）
 
 
 ---

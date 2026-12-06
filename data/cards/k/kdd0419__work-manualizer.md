@@ -42,6 +42,18 @@
 > L36: OpenAI 호환 형식(`/chat/completions`, `/models`)을 쓰는 사내 게이트웨이·사내 설치 모델(vLLM, Ollama 등)이면 됩니다.
 > L62: |`analyzer/`|AI 해석: 단계 의미, 변수 인식, 판단 기준 질문, 매뉴얼 생성|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kdd0419/work-manualizer 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `16f94fa211a6` · [字段定义](../../DATASET.md)*

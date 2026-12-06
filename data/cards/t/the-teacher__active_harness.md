@@ -1,6 +1,6 @@
 # the-teacher/active_harness
 
-⭐ 112 · Ruby · MIT · 推送 2026-11-24 · [GitHub](https://github.com/the-teacher/active_harness) · 个人维护
+⭐ 113 · Ruby · MIT · 推送 2026-11-24 · [GitHub](https://github.com/the-teacher/active_harness) · 个人维护
 
 **给 Ruby/Rails 开发者的 LLM 流水线构建框架**
 
@@ -45,13 +45,13 @@ ActiveHarness 是一个 Ruby gem，为构建生产级 LLM 流水线提供脚手�
 
 ```mermaid
 xychart-beta
-    title "the-teacher/active_harness 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 108 --> 113
-    line [111, 109, 110, 111, 112, 112]
+    title "the-teacher/active_harness 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 108 --> 114
+    line [109, 110, 111, 112, 113]
 ```
 
-2026-11-02 111 → 2026-12-05 112（+1）
+2026-11-06 109 → 2026-12-06 113（+4）
 
 
 ---

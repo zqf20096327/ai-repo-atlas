@@ -1,10 +1,10 @@
 # majiayu000/awesome-grok-bot
 
-⭐ 214 · JavaScript · CC0-1.0 · 推送 2026-12-04 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
+⭐ 215 · JavaScript · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
 
-**Grok Bot 公开分享页的可检索目录：8476 条索引与实测案例**
+**Grok Bot 公开分享页的可检索目录（8,509 条）**
 
-社区维护的非官方双语目录，索引 x.ai/bot 的公开 live share 页面，用户在 x.ai 上打开分享并 Add 到自己的 Grok Bot。条目按职业类别分为 8 类（如 Coding、Personal admin），共 8476 条，附精选 shelf、第三方实操案例与注意事项。share 复制名称、技能、例程与工作流记忆，不含个人数据、API key 与自定义 MCP 脚本。目录标注 verified 为维护者标志，可达不等于安全。
+社区维护的非官方双语目录，索引 x.ai/bot 上的公开 live share 页面。条目按 Coding、Inbox、Research、Finance、Content、Personal admin 等 8 个职业类别分组，共 8,509 条，另按 featured/solid 等 shelf 做编辑导航；目录通过 catalog.json 提供，配套可筛选的静态站点，每日增量收录并记录各分享页 HTTP 200 的可访问性核查日志。使用方式是在 x.ai 打开分享并 Add，非下载仓库；声明未获 xAI 背书，verified 与 reachable 为分开维护的标志。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8476 条公开 share 索引，按 8 个职业类别分组，每日更新
-- 双语目录，附精选 shelf 与目录 JSON 与可检索站点
-- 第三方真实运行案例（多 bot 编排、computer-use 任务）
-- share 为配方式模板，不复制个人数据、凭据与自定义脚本
+- 索引 8,509 条公开 live share，按 8 个职业类别分组
+- catalog.json 结构化数据 + 可按类别与 shelf 筛选的站点
+- 记录分享页 HTTP 200 可访问性核查与 404 跳过日志
+- 收录第三方实战案例（field cases）与双语指南
 
 ## 适用场景
 
-- 按职业场景寻找可一键添加的 Grok Bot 模板
-- 参考他人多 bot 编排案例搭建自己的 bot 队伍
-- 了解 Grok Bot share 机制与使用注意事项
+- 想给 Grok Bot 添加现成分享模板时先在这里检索
+- 按职业场景（如个人事务、内容发布）浏览可用的 bot 配方
+- 查阅他人的多 bot 编排案例后再搭建自己的 roster
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L15: Catalog snapshot · 2026-12-04 · **0 verified / 8476 listed**
+> L15: Catalog snapshot · 2026-12-05 · **0 verified / 8509 listed**
 > L19: Grok Bot is an always-on AI teammate on a shared cloud computer. This bilingual catalog indexes public **live share
-> L86: |**Total**|**8476**|
+> L21: > Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "majiayu000/awesome-grok-bot 星数(近 24 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 64 --> 227
-    line [120, 77, 152, 157, 162, 165, 168, 170, 172, 176, 180, 187, 190, 195, 199, 201, 205, 208, 209, 208, 209, 211, 214, 214]
+    title "majiayu000/awesome-grok-bot 星数(近 23 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 64 --> 228
+    line [77, 152, 157, 162, 165, 168, 170, 172, 176, 180, 187, 190, 195, 199, 201, 205, 208, 209, 208, 209, 211, 214, 215]
 ```
 
-2026-11-02 120 → 2026-12-05 214（+94）
+2026-11-06 77 → 2026-12-06 215（+138）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `63f5843d986f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cf9d039eca14` · [字段定义](../../DATASET.md)*

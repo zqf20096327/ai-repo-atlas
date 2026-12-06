@@ -1,6 +1,6 @@
 # dajin10/antigravity-zh-hud-pack
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-zh-hud-pack) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-zh-hud-pack) · 个人维护 · 中文 README
 
 **Antigravity 桌面客户端的中文汉化与 Token/配额监控拓展包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dajin10/antigravity-zh-hud-pack 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "dajin10/antigravity-zh-hud-pack 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-28 4 → 2026-12-05 6（+2）
+2026-11-28 4 → 2026-12-06 7（+3）
 
 
 ---

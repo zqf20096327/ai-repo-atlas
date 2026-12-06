@@ -1,6 +1,6 @@
 # yuuichieguchi/MomongaCode
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yuuichieguchi/MomongaCode) · [官网](https://momongacode.com/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yuuichieguchi/MomongaCode) · [官网](https://momongacode.com/) · 个人维护
 
 **面向终端的 AI 编码 agent：以可验证边界管理上下文与安全**
 
@@ -39,6 +39,18 @@ MomongaCode 是运行于终端的开源 AI 编码 agent，核心围绕可验证�
 
 > L3: MomongaCode is an open-source coding agent for the terminal built around **verifiable boundaries**: a built-in **Z3 
 > L43: - **Built-in Z3 & TLA+ verification.** Prove permission rules, skill contracts, and taint reachability with Z3 (`/p
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuuichieguchi/MomongaCode 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

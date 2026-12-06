@@ -1,6 +1,6 @@
 # aunysillyme/agent-personalizer
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/aunysillyme/agent-personalizer) · [官网](https://agent-personalizer.aunysillyme.dev) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aunysillyme/agent-personalizer) · [官网](https://agent-personalizer.aunysillyme.dev) · 个人维护
 
 **从单一源为多个 AI 客户端生成并同步自定义指令**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aunysillyme/agent-personalizer 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06"]
     y-axis "stars" 9 --> 22
     line [10, 11, 13, 14, 16, 18, 19, 20, 21, 21]
 ```
 
-2026-10-31 10 → 2026-12-05 21（+11）
+2026-11-01 10 → 2026-12-06 21（+11）
 
 
 ---

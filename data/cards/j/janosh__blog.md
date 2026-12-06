@@ -1,6 +1,6 @@
 # janosh/blog
 
-⭐ 125 · Typst · MIT · 推送 2026-12-03 · [GitHub](https://github.com/janosh/blog) · [官网](https://janosh.dev) · 个人维护
+⭐ 125 · Typst · MIT · 推送 2026-12-05 · [GitHub](https://github.com/janosh/blog) · [官网](https://janosh.dev) · 个人维护
 
 **作者分享 ML、数据可视化与 Web 开发学习的个人博客**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "janosh/blog 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-14", "2026-11-29", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-14", "2026-11-29", "2026-11-30", "2026-12-06"]
     y-axis "stars" 122 --> 126
     line [124, 123, 124, 125, 125]
 ```
 
-2026-11-02 124 → 2026-12-05 125（+1）
+2026-11-06 124 → 2026-12-06 125（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Stable-yogi/sd-forge-moss
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Stable-yogi/sd-forge-moss) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Forge Neo 中运行 MOSS-Image 文生图的扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

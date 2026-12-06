@@ -1,6 +1,6 @@
 # Maximilian-Winter/llama-cpp-agent
 
-⭐ 669 · Python · NOASSERTION · 推送 2026-03-09 · [GitHub](https://github.com/Maximilian-Winter/llama-cpp-agent) · 个人维护
+⭐ 670 · Python · NOASSERTION · 推送 2026-03-09 · [GitHub](https://github.com/Maximilian-Winter/llama-cpp-agent) · 个人维护
 
 **给开发者的 LLM Agent 框架：聊天、函数调用与结构化输出**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Maximilian-Winter/llama-cpp-agent 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 658 --> 670
-    line [661, 659, 663, 664, 665, 664, 663, 666, 667, 669, 669]
+    title "Maximilian-Winter/llama-cpp-agent 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 658 --> 671
+    line [659, 663, 664, 665, 664, 663, 666, 667, 669, 670]
 ```
 
-2026-11-02 661 → 2026-12-05 669（+8）
+2026-11-06 659 → 2026-12-06 670（+11）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "usecompai/compound-operations-model 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
+    title "usecompai/compound-operations-model 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
     y-axis "stars" 26 --> 33
-    line [28, 27, 31, 32, 32]
+    line [27, 31, 32, 32]
 ```
 
-2026-11-02 28 → 2026-12-05 32（+4）
+2026-11-06 27 → 2026-12-06 32（+5）
 
 
 ---

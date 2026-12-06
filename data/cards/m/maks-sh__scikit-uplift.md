@@ -1,6 +1,6 @@
 # maks-sh/scikit-uplift
 
-⭐ 821 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护 · 中文 README
+⭐ 821 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护 · 中文 README
 
 **面向数据科学家的 sklearn 风格 uplift 建模 Python 库**
 
@@ -39,6 +39,18 @@ scikit-uplift（sklift）是一个 uplift 建模（增量响应/因果效应建�
 
 > L45: **scikit-uplift (sklift)** is an uplift modeling python package that provides fast sklearn-style models implementat
 > L47: Uplift modeling estimates a causal effect of treatment and uses it to effectively target customers that are most li
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maks-sh/scikit-uplift 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 820 --> 822
+    line [821, 821]
+```
+
+2026-12-05 821 → 2026-12-06 821（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hejunlong27/AIAuditOx
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Hejunlong27/AIAuditOx) · [官网](https://aiauditox.l.cd/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Hejunlong27/AIAuditOx) · [官网](https://aiauditox.l.cd/) · 个人维护 · 中文 README
 
 **面向审计项目组的本地 AI 审计工作台与技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hejunlong27/AIAuditOx 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-06"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-29 5 → 2026-12-05 6（+1）
+2026-11-29 5 → 2026-12-06 6（+1）
 
 
 ---

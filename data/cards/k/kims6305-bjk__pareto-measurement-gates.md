@@ -1,6 +1,6 @@
 # kims6305-bjk/pareto-measurement-gates
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/kims6305-bjk/pareto-measurement-gates) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/kims6305-bjk/pareto-measurement-gates) · 个人维护
 
 **判断是否采纳 AI 自改进候选的帕累托门控与测量纪律技能**
 
@@ -40,6 +40,18 @@
 > L3: > **EN:** A gate that decides whether to adopt a self-improvement candidate by its Pareto front (quality vs. cost), 
 > L45: 이 `SKILL.md`를 로드한 에이전트는 먼저 활성 하네스의 `trigger / failure_domain / action / cost / evidence`를
 > L66: ```
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kims6305-bjk/pareto-measurement-gates 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
+```
+
+2026-12-05 15 → 2026-12-06 16（+1）
 
 
 ---

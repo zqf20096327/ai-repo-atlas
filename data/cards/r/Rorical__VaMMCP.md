@@ -1,6 +1,6 @@
 # Rorical/VaMMCP
 
-⭐ 29 · C# · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Rorical/VaMMCP) · 个人维护 · 中文 README
+⭐ 30 · C# · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Rorical/VaMMCP) · 个人维护 · 中文 README
 
 **让 MCP 客户端用自然语言控制 Virt-A-Mate 的 BepInEx 插件（63 工具）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rorical/VaMMCP 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 24 --> 30
-    line [27, 25, 27, 28, 29, 29]
+    title "Rorical/VaMMCP 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 24 --> 31
+    line [25, 27, 28, 29, 30]
 ```
 
-2026-11-02 27 → 2026-12-05 29（+2）
+2026-11-06 25 → 2026-12-06 30（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # lufox-digital/skill-repo-skill
 
-⭐ 25 · Shell · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
+⭐ 25 · Shell · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
 
 **给 agent 的技能仓库结构规范：统一布局、分发与校验**
 
@@ -40,6 +40,18 @@
 > L7: Lufox maintains many agent skills; without a shared layout, packaging and CI drift across repositories. This skill d
 > L19: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-pla
 > L28: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/skill-repo-skill 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-05 25 → 2026-12-06 25（+0）
 
 
 ---

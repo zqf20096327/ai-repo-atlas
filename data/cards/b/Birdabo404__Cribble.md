@@ -1,6 +1,6 @@
 # Birdabo404/Cribble
 
-⭐ 17 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/Birdabo404/Cribble) · [官网](https://cribble.dev/leaderboard) · 组织维护
+⭐ 17 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Birdabo404/Cribble) · [官网](https://cribble.dev/leaderboard) · 组织维护
 
 **统计 AI 工具使用时长的浏览器扩展与全球排行榜**
 
@@ -45,12 +45,12 @@ Chrome 扩展，测量用户在 ChatGPT、Claude、Cursor 等数十个 AI 工具
 ```mermaid
 xychart-beta
     title "Birdabo404/Cribble 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-02 16 → 2026-12-05 17（+1）
+2026-11-06 16 → 2026-12-06 17（+1）
 
 
 ---

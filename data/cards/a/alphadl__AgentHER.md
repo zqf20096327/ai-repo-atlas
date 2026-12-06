@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alphadl/AgentHER 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 94 --> 97
-    line [96, 95, 95]
+    title "alphadl/AgentHER 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
 ```
 
-2026-11-02 96 → 2026-12-05 95（-1）
+2026-11-06 95 → 2026-12-06 95（+0）
 
 
 ---

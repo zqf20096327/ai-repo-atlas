@@ -1,6 +1,6 @@
 # CrowKing63/ToastBar
 
-⭐ 52 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CrowKing63/ToastBar) · [官网](https://crowking63.github.io/ToastBar/) · 个人维护
+⭐ 52 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/CrowKing63/ToastBar) · [官网](https://crowking63.github.io/ToastBar/) · 个人维护
 
 **Windows 划词弹出 AI 操作栏：翻译/总结/改写/自定义提示词**
 
@@ -40,6 +40,18 @@ ToastBar 是一个 Windows 托盘应用：全局监听鼠标与键盘，划选�
 > L5: ToastBar is a lightweight Windows tray app that pops up an AI-powered action bar whenever you select text, letting y
 > L21: The triggers can be toggled one by one in Settings. Actions are filtered at runtime: LLM actions stay hidden until 
 > L43: - **Bring your own model** - works with OpenAI, OpenRouter (including free models), Ollama, LM Studio, or any OpenA
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CrowKing63/ToastBar 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2026-12-05 52 → 2026-12-06 52（+0）
 
 
 ---

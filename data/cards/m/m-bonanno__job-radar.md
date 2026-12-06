@@ -1,6 +1,6 @@
 # m-bonanno/job-radar
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/m-bonanno/job-radar) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/m-bonanno/job-radar) · 个人维护
 
 **意大利求职者的本地 AI 职位筛选推送工具**
 
@@ -40,6 +40,18 @@
 > L7: compares them with your CV using an AI that runs **on your own computer**. It tells you how well each posting fits
 > L12: Free and open source (MIT). No telemetry: the CV never leaves the computer (unless a profile chooses an AI on the
 > L30: - **People looking for a job in Italy**, especially in a local market (offices, shops, services), who want fewer
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "m-bonanno/job-radar 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

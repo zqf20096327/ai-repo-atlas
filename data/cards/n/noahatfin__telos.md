@@ -1,6 +1,6 @@
 # noahatfin/telos
 
-⭐ 30 · Rust · MIT · 推送 2026-03-02 · [GitHub](https://github.com/noahatfin/telos) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2026-03-02 · [GitHub](https://github.com/noahatfin/telos) · 个人维护
 
 **面向 AI 编码 agent 的意图与约束追踪层，构建于 Git 旁**
 
@@ -46,12 +46,12 @@ Rust 编写的命令行工具，在 Git 仓库旁建立 .telos/ 内容寻址存�
 ```mermaid
 xychart-beta
     title "noahatfin/telos 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-04", "2026-12-06"]
     y-axis "stars" 29 --> 33
-    line [32, 30, 31, 30, 30]
+    line [32, 30, 31, 30, 31]
 ```
 
-2026-11-02 32 → 2026-12-05 30（-2）
+2026-11-06 32 → 2026-12-06 31（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # undreamt-oss/GabbyAI
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/undreamt-oss/GabbyAI) · [官网](https://docs.undreamt.in/gabby/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/undreamt-oss/GabbyAI) · [官网](https://docs.undreamt.in/gabby/) · 组织维护
 
 **给开发者的 agent 运行时与治理框架：在策略边界内执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "undreamt-oss/GabbyAI 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-05 10（+0）
+2026-12-03 10 → 2026-12-06 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NimaChu/my-wiki
 
-⭐ 131 · JavaScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/NimaChu/my-wiki) · [官网](https://www.npmjs.com/package/my-wiki-skill) · 个人维护 · 中文 README
+⭐ 131 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NimaChu/my-wiki) · [官网](https://www.npmjs.com/package/my-wiki-skill) · 个人维护 · 中文 README
 
 **本地优先的 AI 知识管理应用：Agent 整理资料为可追溯知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NimaChu/my-wiki 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05"]
+    title "NimaChu/my-wiki 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-06"]
     y-axis "stars" 123 --> 132
-    line [126, 124, 127, 128, 129, 130, 131, 131]
+    line [124, 127, 128, 129, 130, 131, 131]
 ```
 
-2026-11-02 126 → 2026-12-05 131（+5）
+2026-11-06 124 → 2026-12-06 131（+7）
 
 
 ---

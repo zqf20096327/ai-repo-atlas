@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jtrackingai/analytics-tracking-automation 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-05"]
+    title "jtrackingai/analytics-tracking-automation 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-06"]
     y-axis "stars" 143 --> 147
-    line [145, 144, 145, 146, 146]
+    line [144, 145, 146, 146]
 ```
 
-2026-11-02 145 → 2026-12-05 146（+1）
+2026-11-06 144 → 2026-12-06 146（+2）
 
 
 ---

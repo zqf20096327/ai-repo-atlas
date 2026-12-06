@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TechNickAI/openclaw-config 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "TechNickAI/openclaw-config 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 74 --> 77
-    line [76, 75]
+    line [76, 75, 75]
 ```
 
-2026-11-02 76 → 2026-12-05 75（-1）
+2026-11-06 76 → 2026-12-06 75（-1）
 
 
 ---

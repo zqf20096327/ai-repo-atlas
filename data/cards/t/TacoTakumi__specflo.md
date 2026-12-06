@@ -46,13 +46,13 @@ Python CLI 加一组 skills 与 hooks，为 AI 编码 agent 提供纪律化的 b
 
 ```mermaid
 xychart-beta
-    title "TacoTakumi/specflo 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "TacoTakumi/specflo 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 13 --> 17
-    line [15, 14, 16, 16]
+    line [14, 16, 16]
 ```
 
-2026-11-02 15 → 2026-12-05 16（+1）
+2026-11-06 14 → 2026-12-06 16（+2）
 
 
 ---

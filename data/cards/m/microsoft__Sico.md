@@ -1,6 +1,6 @@
 # microsoft/Sico
 
-⭐ 287 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/Sico) · 组织维护
+⭐ 291 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/Sico) · 组织维护
 
 **企业 Digital Worker 平台：构建、管理与持续演进 AI 劳动单元**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Sico 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 281 --> 288
-    line [284, 282, 284, 287]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 281 --> 292
+    line [282, 284, 287, 291]
 ```
 
-2026-11-02 284 → 2026-12-05 287（+3）
+2026-11-06 282 → 2026-12-06 291（+9）
 
 
 ---

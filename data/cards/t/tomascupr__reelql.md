@@ -1,6 +1,6 @@
 # tomascupr/reelql
 
-⭐ 36 · HTML · MIT · 推送 2026-10-09 · [GitHub](https://github.com/tomascupr/reelql) · 个人维护
+⭐ 37 · HTML · MIT · 推送 2026-10-09 · [GitHub](https://github.com/tomascupr/reelql) · 个人维护
 
 **视频链接转结构化 JSON 的分析 API，配 Claude 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tomascupr/reelql 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-05"]
-    y-axis "stars" 31 --> 37
-    line [34, 32, 34, 36, 36]
+    title "tomascupr/reelql 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    y-axis "stars" 31 --> 38
+    line [32, 34, 36, 37]
 ```
 
-2026-11-02 34 → 2026-12-05 36（+2）
+2026-11-06 32 → 2026-12-06 37（+5）
 
 
 ---

@@ -44,13 +44,13 @@ MIT 许可的开源 Web 重写工具：接收用户提交的文本，在保留�
 
 ```mermaid
 xychart-beta
-    title "kpedrok/rewrite-pal 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 67 --> 70
-    line [69, 68, 68]
+    title "kpedrok/rewrite-pal 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
 ```
 
-2026-11-02 69 → 2026-12-05 68（-1）
+2026-11-06 68 → 2026-12-06 68（+0）
 
 
 ---

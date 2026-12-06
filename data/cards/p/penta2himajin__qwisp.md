@@ -1,6 +1,6 @@
 # penta2himajin/qwisp
 
-⭐ 17 · Swift · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/penta2himajin/qwisp) · 个人维护
+⭐ 18 · Swift · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/penta2himajin/qwisp) · 个人维护
 
 **Apple Silicon 上 Qwen3.6-35B MoE 模型的本地推理服务器与 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "penta2himajin/qwisp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 15 --> 18
-    line [17, 16, 17, 17]
+    title "penta2himajin/qwisp 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 16 → 2026-12-06 18（+2）
 
 
 ---

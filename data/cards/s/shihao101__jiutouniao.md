@@ -1,6 +1,6 @@
 # shihao101/jiutouniao
 
-⭐ 14 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/shihao101/jiutouniao) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shihao101/jiutouniao) · 个人维护 · 中文 README
 
 **面向授权渗透测试的多阶段 AI 智能体平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shihao101/jiutouniao 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-05"]
+    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-06"]
     y-axis "stars" 10 --> 15
     line [11, 12, 14, 14]
 ```
 
-2026-11-16 11 → 2026-12-05 14（+3）
+2026-11-16 11 → 2026-12-06 14（+3）
 
 
 ---

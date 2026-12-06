@@ -1,6 +1,6 @@
 # youniszhang/huaci-assistant
 
-⭐ 10 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/youniszhang/huaci-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给终端用户的系统级划词助手：选中文字即获 AI 解释并录入 Obsidian**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

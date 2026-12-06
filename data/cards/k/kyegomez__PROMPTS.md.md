@@ -1,6 +1,6 @@
 # kyegomez/PROMPTS.md
 
-⭐ 34 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/kyegomez/PROMPTS.md) · [官网](https://swarms.ai) · 个人维护
+⭐ 35 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/kyegomez/PROMPTS.md) · [官网](https://swarms.ai) · 个人维护
 
 **面向开发者的 AI 上下文文件机制讲解指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/PROMPTS.md 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-02 33 → 2026-12-05 34（+1）
+2026-11-06 33 → 2026-12-06 35（+2）
 
 
 ---

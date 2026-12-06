@@ -1,6 +1,6 @@
 # hanxiao/searchbox
 
-⭐ 56 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/hanxiao/searchbox) · [官网](https://hanxiao.io/searchbox) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/hanxiao/searchbox) · [官网](https://hanxiao.io/searchbox) · 个人维护
 
 **隔离网环境下的封闭语料问答测试台：本地 Qwen agent 在 token 预算内探索 .zip 资料库并作答**
 
@@ -46,12 +46,12 @@ Searchbox 是一个自托管的封闭语料问答实验装置：用户提交问�
 ```mermaid
 xychart-beta
     title "hanxiao/searchbox 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 53 --> 57
-    line [54, 56, 56]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 53 --> 58
+    line [54, 56, 57]
 ```
 
-2026-11-02 54 → 2026-12-05 56（+2）
+2026-11-06 54 → 2026-12-06 57（+3）
 
 
 ---

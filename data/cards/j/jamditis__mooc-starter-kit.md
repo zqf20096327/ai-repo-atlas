@@ -45,12 +45,12 @@ Knight Center MOOC《记者高级提示工程》的起始仓库：供学员 Fork
 ```mermaid
 xychart-beta
     title "jamditis/mooc-starter-kit 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-06 11 → 2026-12-06 11（+0）
 
 
 ---

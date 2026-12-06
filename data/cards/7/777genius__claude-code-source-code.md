@@ -1,6 +1,6 @@
 # 777genius/claude-code-source-code
 
-⭐ 941 · 推送 2026-10-08 · [GitHub](https://github.com/777genius/claude-code-source-code) · 个人维护
+⭐ 940 · 推送 2026-10-08 · [GitHub](https://github.com/777genius/claude-code-source-code) · 个人维护
 
 **Claude Code 源码镜像的指针仓库：代码已迁移**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "777genius/claude-code-source-code 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-25", "2026-11-26", "2026-12-06"]
     y-axis "stars" 936 --> 943
-    line [937, 939, 940, 942, 941, 941]
+    line [937, 939, 940, 942, 941, 940]
 ```
 
-2026-11-02 937 → 2026-12-05 941（+4）
+2026-11-06 937 → 2026-12-06 940（+3）
 
 
 ---

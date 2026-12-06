@@ -1,6 +1,6 @@
 # reasoning-survey/Awesome-Reasoning-Foundation-Models
 
-⭐ 665 · MIT · 推送 2026-09-03 · [GitHub](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models) · 组织维护
+⭐ 666 · MIT · 推送 2026-09-03 · [GitHub](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models) · 组织维护
 
 **推理基础模型论文与基准的策展清单（配综述论文）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "reasoning-survey/Awesome-Reasoning-Foundation-Models 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 658 --> 666
-    line [661, 659, 662, 663, 664, 665, 665]
+    title "reasoning-survey/Awesome-Reasoning-Foundation-Models 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 658 --> 667
+    line [659, 662, 663, 664, 665, 666]
 ```
 
-2026-11-02 661 → 2026-12-05 665（+4）
+2026-11-06 659 → 2026-12-06 666（+7）
 
 
 ---

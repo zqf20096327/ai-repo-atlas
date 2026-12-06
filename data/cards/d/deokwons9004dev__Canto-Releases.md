@@ -1,6 +1,6 @@
 # deokwons9004dev/Canto-Releases
 
-⭐ 29 · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/deokwons9004dev/Canto-Releases) · [官网](https://lonelyduck.io/canto) · 个人维护 · 中文 README
+⭐ 29 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/deokwons9004dev/Canto-Releases) · [官网](https://lonelyduck.io/canto) · 个人维护 · 中文 README
 
 **在 Mac 本地运行 AI 的私人笔记本：带引用问答、研究与会议记录**
 
@@ -46,12 +46,12 @@ macOS 笔记本应用，AI 模型在 Mac 本地运行：在任意笔记旁提问
 ```mermaid
 xychart-beta
     title "deokwons9004dev/Canto-Releases 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-02 29 → 2026-12-05 29（+0）
+2026-11-06 29 → 2026-12-06 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # weaviate/typescript-client
 
-⭐ 102 · TypeScript · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/weaviate/typescript-client) · [官网](https://docs.weaviate.io/weaviate/client-libraries/typescript) · 组织维护
+⭐ 103 · TypeScript · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/weaviate/typescript-client) · [官网](https://docs.weaviate.io/weaviate/client-libraries/typescript) · 组织维护
 
 **Weaviate 向量数据库的官方 TypeScript 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/typescript-client 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 100 --> 103
-    line [101, 102, 102]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 100 --> 104
+    line [101, 102, 103]
 ```
 
-2026-11-02 101 → 2026-12-05 102（+1）
+2026-11-06 101 → 2026-12-06 103（+2）
 
 
 ---

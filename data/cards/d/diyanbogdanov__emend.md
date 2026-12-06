@@ -1,6 +1,6 @@
 # diyanbogdanov/emend
 
-⭐ 53 · TypeScript · MIT · 推送 2026-10-08 · [GitHub](https://github.com/diyanbogdanov/emend) · [官网](https://www.npmjs.com/package/emend-cli) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-10-08 · [GitHub](https://github.com/diyanbogdanov/emend) · [官网](https://www.npmjs.com/package/emend-cli) · 个人维护
 
 **AI 辅助的依赖升级迁移 CLI：定位破坏点、修复并验证编译测试**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "diyanbogdanov/emend 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "diyanbogdanov/emend 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 50 --> 57
-    line [52, 51, 52, 54, 55, 56, 55, 54, 53, 53]
+    line [51, 52, 54, 55, 56, 55, 54, 53, 52]
 ```
 
-2026-11-02 52 → 2026-12-05 53（+1）
+2026-11-06 51 → 2026-12-06 52（+1）
 
 
 ---

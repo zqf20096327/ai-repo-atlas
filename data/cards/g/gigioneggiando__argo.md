@@ -1,6 +1,6 @@
 # gigioneggiando/argo
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/gigioneggiando/argo) · [官网](https://gigioneggiando.com/argo/) · 个人维护
+⭐ 70 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gigioneggiando/argo) · [官网](https://gigioneggiando.com/argo/) · 个人维护
 
 **面向安全审计者的 LLM 驱动静态漏洞检测 CLI，指向仓库即出报告**
 
@@ -47,12 +47,12 @@ Argo 是一个 LLM 原生 SAST 命令行工具：将 LLM 作为分析员读取�
 ```mermaid
 xychart-beta
     title "gigioneggiando/argo 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-06"]
     y-axis "stars" 63 --> 71
-    line [65, 64, 66, 67, 68, 69, 70]
+    line [64, 66, 67, 68, 69, 70, 70]
 ```
 
-2026-11-02 65 → 2026-12-05 70（+5）
+2026-11-06 64 → 2026-12-06 70（+6）
 
 
 ---

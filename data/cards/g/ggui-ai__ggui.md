@@ -1,6 +1,6 @@
 # ggui-ai/ggui
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/ggui-ai/ggui) · [官网](https://ggui.ai) · 组织维护
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ggui-ai/ggui) · [官网](https://ggui.ai) · 组织维护
 
 **为 AI agent 按需生成交互式 UI 的开放协议与参考运行时**
 
@@ -45,12 +45,12 @@ GGUI 定义了一个生成式 UI 的开放协议：agent 通过 MCP 工具（ggu
 ```mermaid
 xychart-beta
     title "ggui-ai/ggui 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-02 43 → 2026-12-05 44（+1）
+2026-11-06 43 → 2026-12-06 44（+1）
 
 
 ---

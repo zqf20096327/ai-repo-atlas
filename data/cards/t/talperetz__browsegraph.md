@@ -1,6 +1,6 @@
 # talperetz/browsegraph
 
-⭐ 93 · TypeScript · MIT · 推送 2026-02-13 · [GitHub](https://github.com/talperetz/browsegraph) · [官网](https://www.browsegraph.com/) · 个人维护
+⭐ 94 · TypeScript · MIT · 推送 2026-02-13 · [GitHub](https://github.com/talperetz/browsegraph) · [官网](https://www.browsegraph.com/) · 个人维护
 
 **浏览器内 GraphRAG 扩展：把浏览内容组织成可视化知识图谱**
 
@@ -46,12 +46,12 @@ Chrome 扩展，将用户浏览的网页自动构建为知识图谱并支持检�
 ```mermaid
 xychart-beta
     title "talperetz/browsegraph 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-02 93 → 2026-12-05 93（+0）
+2026-11-06 93 → 2026-12-06 94（+1）
 
 
 ---

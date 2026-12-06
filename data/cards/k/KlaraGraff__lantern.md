@@ -1,6 +1,6 @@
 # KlaraGraff/lantern
 
-⭐ 12 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KlaraGraff/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KlaraGraff/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 个人维护 · 中文 README
 
 **给语言学习者的 AI 阅读器：解释带上下文、引用回原文**
 
@@ -46,13 +46,13 @@ macOS/Windows 桌面电子书阅读器，本地优先，使用用户自备的 AI
 
 ```mermaid
 xychart-beta
-    title "KlaraGraff/lantern 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 9 --> 13
-    line [10, 12]
+    title "KlaraGraff/lantern 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-12-04 10 → 2026-12-05 12（+2）
+2026-12-04 10 → 2026-12-06 13（+3）
 
 
 ---

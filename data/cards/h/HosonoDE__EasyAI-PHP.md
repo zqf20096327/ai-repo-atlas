@@ -1,6 +1,6 @@
 # HosonoDE/EasyAI-PHP
 
-⭐ 10 · PHP · MIT · 推送 2026-09-12 · [GitHub](https://github.com/HosonoDE/EasyAI-PHP) · 组织维护
+⭐ 10 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HosonoDE/EasyAI-PHP) · 组织维护
 
 **为 PHP 开发者简化接入多模型与向量库的 AI 工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HosonoDE/EasyAI-PHP 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-22", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-11", "2026-11-22", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

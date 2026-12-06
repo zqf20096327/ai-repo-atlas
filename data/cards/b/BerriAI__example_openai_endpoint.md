@@ -39,13 +39,13 @@ BerriAI 维护的示例项目，实现一个 OpenAI 风格的 /chat/completions 
 
 ```mermaid
 xychart-beta
-    title "BerriAI/example_openai_endpoint 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "BerriAI/example_openai_endpoint 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 12 --> 15
-    line [14, 13, 14, 14]
+    line [13, 14, 14]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 13 → 2026-12-06 14（+1）
 
 
 ---

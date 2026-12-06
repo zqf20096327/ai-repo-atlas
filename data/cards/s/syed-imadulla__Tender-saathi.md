@@ -41,6 +41,18 @@
 > L22:  Tender Saathi extracts technical requirements from tender documents, matches them across 35,208 BIS standards usin
 > L51: 3. **Catalogue Search**: It queries 23,510 active BIS catalogue records using fast lexical search (SQLite FTS5 BM25
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syed-imadulla/Tender-saathi 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-05 11 → 2026-12-06 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2c7098239112` · [字段定义](../../DATASET.md)*

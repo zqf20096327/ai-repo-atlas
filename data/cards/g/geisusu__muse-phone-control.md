@@ -1,6 +1,6 @@
 # geisusu/muse-phone-control
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-04 · [GitHub](https://github.com/geisusu/muse-phone-control) · 个人维护 · 中文 README
+⭐ 5 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/geisusu/muse-phone-control) · 个人维护 · 中文 README
 
 **让 Muse agent 经隧道操控用户自有手机/电脑的 Skill+安装器**
 
@@ -40,6 +40,18 @@ muse-phone-control 提供一个 Skill（仓库根目录即 SKILL.md）与一键�
 > L5: muse-phone-control 是一个让 Muse 操控用户自有设备的 Skill + 安装器，解决的是
 > L10: 验证）。仓库根目录即 SKILL.md，配一键安装器（体检→配置→部署→自检）。装好后你一句话
 > L86: 第 6 步 交给 Agent：把本仓库装成 Skill（根目录即 `SKILL.md`），之后对 Agent 说「检查手机连接」「打开某 App」「截图看看」即可，它会按 SKILL.md 的流程调用 `scripts/` 下的脚
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "geisusu/muse-phone-control 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-05 3 → 2026-12-06 5（+2）
 
 
 ---

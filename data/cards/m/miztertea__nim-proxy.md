@@ -1,6 +1,6 @@
 # miztertea/nim-proxy
 
-⭐ 43 · Rust · MIT · 推送 2026-11-05 · [GitHub](https://github.com/miztertea/nim-proxy) · [官网](https://github.com/miztertea/nim-proxy) · 个人维护
+⭐ 42 · Rust · MIT · 推送 2026-11-05 · [GitHub](https://github.com/miztertea/nim-proxy) · [官网](https://github.com/miztertea/nim-proxy) · 个人维护
 
 **面向 NVIDIA NIM API 的 OpenAI 兼容限流代理，含监控面板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "miztertea/nim-proxy 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-05"]
+    title "miztertea/nim-proxy 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-06"]
     y-axis "stars" 39 --> 44
-    line [41, 40, 42, 41, 42, 41, 42, 43, 43]
+    line [40, 42, 41, 42, 41, 42, 43, 42]
 ```
 
-2026-11-02 41 → 2026-12-05 43（+2）
+2026-11-06 40 → 2026-12-06 42（+2）
 
 
 ---

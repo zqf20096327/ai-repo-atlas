@@ -1,6 +1,6 @@
 # aadilchallawala-cloud/diff-chat
 
-⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aadilchallawala-cloud/diff-chat) · [官网](https://pypi.org/project/diff-chat/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aadilchallawala-cloud/diff-chat) · [官网](https://pypi.org/project/diff-chat/) · 个人维护
 
 **多模型同群聊客户端：一条提问同时得到多家模型回答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aadilchallawala-cloud/diff-chat 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-03", "2026-12-06"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-03 4 → 2026-12-05 4（+0）
+2026-12-03 4 → 2026-12-06 6（+2）
 
 
 ---

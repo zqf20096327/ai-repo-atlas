@@ -41,6 +41,18 @@ Terser 以本地 hooks、MCP 服务器与共享代码索引的形式接入 Antig
 > L10: Native Rust hooks and a shared MCP index for Antigravity, Claude Code, Codex, opencode, and Cursor.
 > L107: |**Persistent code index**|A six-tool Counter MCP surface routes to AST lookup, source ranges, references, lexical
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HyperExtendedReality/terser 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9f51619c6ecd` · [字段定义](../../DATASET.md)*

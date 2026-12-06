@@ -1,6 +1,6 @@
 # Correr-Zhou/HiFi-Inpaint
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-06-07 · [GitHub](https://github.com/Correr-Zhou/HiFi-Inpaint) · 组织维护 · 中文 README
+⭐ 114 · Python · Apache-2.0 · 推送 2026-06-07 · [GitHub](https://github.com/Correr-Zhou/HiFi-Inpaint) · 组织维护 · 中文 README
 
 **基于参考图的高保真人-商品图修复生成框架（CVPR 2026）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Correr-Zhou/HiFi-Inpaint 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-12-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02", "2026-12-06"]
     y-axis "stars" 111 --> 116
-    line [112, 114, 115, 113, 113]
+    line [112, 114, 115, 113, 114]
 ```
 
-2026-11-02 112 → 2026-12-05 113（+1）
+2026-11-06 112 → 2026-12-06 114（+2）
 
 
 ---

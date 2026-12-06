@@ -1,6 +1,6 @@
 # DeepGym/deepgym
 
-⭐ 82 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
+⭐ 83 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
 **可验证奖励的 RL 环境库：沙箱运行答案并隔离校验**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DeepGym/deepgym 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 16 --> 88
-    line [38, 26, 25, 22, 76, 82]
+    title "DeepGym/deepgym 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 16 --> 89
+    line [38, 26, 25, 22, 76, 82, 83]
 ```
 
-2026-11-02 38 → 2026-12-05 82（+44）
+2026-11-06 38 → 2026-12-06 83（+45）
 
 
 ---

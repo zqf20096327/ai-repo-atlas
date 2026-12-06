@@ -1,6 +1,6 @@
 # TimeCyber/MCP-X-web
 
-⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/TimeCyber/MCP-X-web) · [官网](https://www.mcp-x.com) · 组织维护 · 中文 README
+⭐ 103 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/TimeCyber/MCP-X-web) · [官网](https://www.mcp-x.com) · 组织维护 · 中文 README
 
 **企业级 AIGC 工作台前端：对话/生图/生视频/应用构建/MCP市场**
 
@@ -44,13 +44,13 @@ MCP-X 的 Web 前端（React 18 + TypeScript + Vite），对接 mcp-x.com 后端
 
 ```mermaid
 xychart-beta
-    title "TimeCyber/MCP-X-web 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 96 --> 103
-    line [99, 97, 100, 101, 102, 102]
+    title "TimeCyber/MCP-X-web 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 96 --> 104
+    line [97, 100, 101, 102, 103]
 ```
 
-2026-11-02 99 → 2026-12-05 102（+3）
+2026-11-06 97 → 2026-12-06 103（+6）
 
 
 ---

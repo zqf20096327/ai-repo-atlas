@@ -45,12 +45,12 @@ NeurIPS 2025 (Spotlight) Datasets & Benchmarks 论文的配套基准：TIME 含 
 ```mermaid
 xychart-beta
     title "sylvain-wei/TIME 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-02 33 → 2026-12-05 34（+1）
+2026-11-06 33 → 2026-12-06 34（+1）
 
 
 ---

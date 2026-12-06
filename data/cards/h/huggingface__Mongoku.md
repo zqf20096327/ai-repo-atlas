@@ -1,6 +1,6 @@
 # huggingface/Mongoku
 
-⭐ 1,427 · Svelte · MIT · 推送 2026-12-04 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
+⭐ 1,426 · Svelte · MIT · 推送 2026-12-05 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
 
 **团队自托管的 MongoDB 网页图形客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/Mongoku 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 1426 --> 1430
-    line [1428, 1427, 1428, 1429, 1428, 1427, 1427]
+    title "huggingface/Mongoku 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 1425 --> 1430
+    line [1427, 1428, 1429, 1428, 1427, 1426]
 ```
 
-2026-11-02 1,428 → 2026-12-05 1,427（-1）
+2026-11-06 1,427 → 2026-12-06 1,426（-1）
 
 
 ---

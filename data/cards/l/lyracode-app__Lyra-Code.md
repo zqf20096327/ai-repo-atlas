@@ -1,6 +1,6 @@
 # lyracode-app/Lyra-Code
 
-⭐ 63 · Kotlin · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 个人维护 · 中文 README
+⭐ 64 · Kotlin · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 个人维护 · 中文 README
 
 **在 Android 上运行 AI Agent 的全栈开发环境（PRoot/Termux）**
 
@@ -45,13 +45,13 @@ Lyra Code 将 Android 设备变为 AI 辅助的全栈开发环境：Agent 可在
 
 ```mermaid
 xychart-beta
-    title "lyracode-app/Lyra-Code 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 48 --> 64
-    line [52, 49, 56, 55, 56, 57, 59, 60, 61, 62, 63, 63]
+    title "lyracode-app/Lyra-Code 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 48 --> 65
+    line [49, 56, 55, 56, 57, 59, 60, 61, 62, 63, 64]
 ```
 
-2026-11-02 52 → 2026-12-05 63（+11）
+2026-11-06 49 → 2026-12-06 64（+15）
 
 
 ---

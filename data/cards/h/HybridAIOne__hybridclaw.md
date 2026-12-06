@@ -1,6 +1,6 @@
 # HybridAIOne/hybridclaw
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
+⭐ 166 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
 **自托管企业 AI 助手运行时：沙箱执行+审批+密钥隔离**
 
@@ -46,12 +46,12 @@ HybridClaw 是一个自托管 AI 助手运行时，通过网关服务向 Web 聊
 ```mermaid
 xychart-beta
     title "HybridAIOne/hybridclaw 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-29", "2026-12-03", "2026-12-06"]
     y-axis "stars" 158 --> 167
     line [159, 160, 161, 162, 163, 164, 165, 166, 166]
 ```
 
-2026-11-02 159 → 2026-12-05 166（+7）
+2026-11-06 159 → 2026-12-06 166（+7）
 
 
 ---

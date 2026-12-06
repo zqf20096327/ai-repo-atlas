@@ -1,6 +1,6 @@
 # bubu626/TinySpark
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bubu626/TinySpark) · [官网](https://github.com/bubu626/TinySpark) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/bubu626/TinySpark) · [官网](https://github.com/bubu626/TinySpark) · 个人维护 · 中文 README
 
 **给初学者逐行注释 DeepSeek-V3 并从零训练 100M 小模型的教学项目**
 
@@ -41,6 +41,18 @@
 > L14: * 本项目从 0 开始，对官方开源的DeepSeek-V3代码进行预训练、微调等，得到约100M参数规模的小模型，支持增加/缩小参数规模。
 > L16: * 本项目发布时在一块4090和两块Tesla T4上都经过调试，支持单卡和多卡分布式训练、支持linux和window系统、支持wandb日志记录等。
 > L96: ##### 本章节讲解DeepSeek-V3的MLA、MoE、MTP模块实现细节，需要读者已经了解transformer结构。如果你不了解transformer结构，按1.5 源码阅读指引的顺序阅读，每一行都有详细的注释，看到ML
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bubu626/TinySpark 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-05 12 → 2026-12-06 13（+1）
 
 
 ---

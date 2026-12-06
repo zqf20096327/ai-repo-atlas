@@ -1,6 +1,6 @@
 # susu-the-heroine/dsh-consciousness
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/susu-the-heroine/dsh-consciousness) · [官网](https://www.npmjs.com/package/shihai-mcp) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/susu-the-heroine/dsh-consciousness) · [官网](https://www.npmjs.com/package/shihai-mcp) · 个人维护 · 中文 README
 
 **给 DSH 的本地离线长期记忆与语义检索插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "susu-the-heroine/dsh-consciousness 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-05"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-30", "2026-12-06"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-30 5 → 2026-12-05 5（+0）
+2026-11-30 5 → 2026-12-06 6（+1）
 
 
 ---

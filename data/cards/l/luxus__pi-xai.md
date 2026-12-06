@@ -46,12 +46,12 @@ TypeScript 编写的 Pi（≥0.80）扩展：通过 Grok Build 订阅的 cli-cha
 ```mermaid
 xychart-beta
     title "luxus/pi-xai 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-02 14 → 2026-12-05 14（+0）
+2026-11-06 14 → 2026-12-06 14（+0）
 
 
 ---

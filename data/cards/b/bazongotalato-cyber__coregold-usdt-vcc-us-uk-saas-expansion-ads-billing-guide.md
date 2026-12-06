@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 0 --> 62
-    line [4, 34, 48, 57]
+    line [4, 34, 48, 57, 57]
 ```
 
-2026-12-02 4 → 2026-12-05 57（+53）
+2026-12-02 4 → 2026-12-06 57（+53）
 
 
 ---

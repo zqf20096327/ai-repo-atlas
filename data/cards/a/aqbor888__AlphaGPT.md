@@ -1,6 +1,6 @@
 # aqbor888/AlphaGPT
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/aqbor888/AlphaGPT) · [官网](https://aqbor888.github.io) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/aqbor888/AlphaGPT) · [官网](https://aqbor888.github.io) · 个人维护
 
 **面向交易者的金融因子挖掘桌面应用：用符号回归挖掘 A 股与加密市场因子**
 
@@ -44,12 +44,12 @@ AlphaGPT 是一款下载即用的桌面应用，使用符号回归与深度学�
 ```mermaid
 xychart-beta
     title "aqbor888/AlphaGPT 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-02 11 → 2026-12-05 14（+3）
+2026-11-06 11 → 2026-12-06 15（+4）
 
 
 ---

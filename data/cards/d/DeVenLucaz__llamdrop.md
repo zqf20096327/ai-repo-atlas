@@ -1,6 +1,6 @@
 # DeVenLucaz/llamdrop
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/DeVenLucaz/llamdrop) · [官网](https://devenlucaz.github.io/DevLuz/llamdrop/) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/DeVenLucaz/llamdrop) · [官网](https://devenlucaz.github.io/DevLuz/llamdrop/) · 个人维护
 
 **让低端 Android/Linux 设备一键运行本地 LLM 的工具**
 
@@ -49,13 +49,13 @@
 
 ```mermaid
 xychart-beta
-    title "DeVenLucaz/llamdrop 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-05"]
-    y-axis "stars" 11 --> 15
-    line [13, 12, 13, 14, 14]
+    title "DeVenLucaz/llamdrop 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-06"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-02 13 → 2026-12-05 14（+1）
+2026-11-06 12 → 2026-12-06 15（+3）
 
 
 ---

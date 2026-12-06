@@ -1,6 +1,6 @@
 # b6k-dev/quarkus-skill
 
-⭐ 15 · Shell · MIT · 推送 2026-03-24 · [GitHub](https://github.com/b6k-dev/quarkus-skill) · [官网](https://github.com/b6k-dev/quarkus-skill#readme) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-03-24 · [GitHub](https://github.com/b6k-dev/quarkus-skill) · [官网](https://github.com/b6k-dev/quarkus-skill#readme) · 个人维护
 
 **面向 AI 编程助手的 Quarkus 平台参考文档与可安装技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "b6k-dev/quarkus-skill 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-12-05"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-06", "2026-11-12", "2026-12-06"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-02 14 → 2026-12-05 15（+1）
+2026-11-06 14 → 2026-12-06 16（+2）
 
 
 ---

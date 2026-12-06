@@ -1,6 +1,6 @@
 # mcdays94/pocock-agents
 
-⭐ 47 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/mcdays94/pocock-agents) · 个人维护
+⭐ 48 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/mcdays94/pocock-agents) · 个人维护
 
 **在 OpenCode 中运行 Matt Pocock 技能流的两个 agent 定义**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mcdays94/pocock-agents 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 41 --> 48
-    line [45, 42, 45, 46, 47, 47]
+    title "mcdays94/pocock-agents 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 41 --> 49
+    line [42, 45, 46, 47, 48]
 ```
 
-2026-11-02 45 → 2026-12-05 47（+2）
+2026-11-06 42 → 2026-12-06 48（+6）
 
 
 ---

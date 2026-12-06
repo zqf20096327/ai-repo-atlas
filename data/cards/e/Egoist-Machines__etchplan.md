@@ -1,6 +1,6 @@
 # Egoist-Machines/etchplan
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/Egoist-Machines/etchplan) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-06-30 · [GitHub](https://github.com/Egoist-Machines/etchplan) · 组织维护
 
 **把 agent 重复工作流编译成可免费回放例程的工具，带 agent 兜底**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Egoist-Machines/etchplan 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-26", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    x-axis ["2026-11-06", "2026-11-26", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-11-02 29 → 2026-12-05 31（+2）
+2026-11-06 29 → 2026-12-06 32（+3）
 
 
 ---

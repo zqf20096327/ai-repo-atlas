@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "makermods-robotics/makermods-llm-harness 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-03 15 → 2026-12-05 15（+0）
+2026-12-03 15 → 2026-12-06 15（+0）
 
 
 ---

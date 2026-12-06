@@ -1,6 +1,6 @@
 # GeostatsGuy/MachineLearningDemos_Book
 
-⭐ 45 · Jupyter Notebook · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/GeostatsGuy/MachineLearningDemos_Book) · [官网](https://geostatsguy.github.io/MachineLearningDemos_Book) · 组织维护
+⭐ 46 · Jupyter Notebook · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/GeostatsGuy/MachineLearningDemos_Book) · [官网](https://geostatsguy.github.io/MachineLearningDemos_Book) · 组织维护
 
 **免费在线电子书：Python 应用机器学习实战指南（含代码）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "GeostatsGuy/MachineLearningDemos_Book 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-11-02 44 → 2026-12-05 45（+1）
+2026-11-06 44 → 2026-12-06 46（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "naumov-alex/LinkedIn-AI-Job-Applier-Ultimate 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-12-05"]
+    title "naumov-alex/LinkedIn-AI-Job-Applier-Ultimate 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-21", "2026-12-05", "2026-12-06"]
     y-axis "stars" 184 --> 189
-    line [185, 186, 187, 188]
+    line [185, 186, 187, 188, 188]
 ```
 
-2026-11-13 185 → 2026-12-05 188（+3）
+2026-11-13 185 → 2026-12-06 188（+3）
 
 
 ---

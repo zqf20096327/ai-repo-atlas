@@ -1,10 +1,10 @@
 # invergent-ai/surogate
 
-⭐ 897 · C++ · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/invergent-ai/surogate) · [官网](https://surogate.ai) · 组织维护
+⭐ 898 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/invergent-ai/surogate) · [官网](https://surogate.ai) · 组织维护
 
-**面向开发者的 C++/CUDA LLM 训练与推理一体化引擎**
+**面向 LLM 开发者的 C++/CUDA 训练与推理一体工具包**
 
-Surogate Engine 是用原生 C++/CUDA 编写的 LLM 训练与推理工具包，支持 GGUF、NVFP4、BF16、FP4/FP8 等格式与精度。训练能力覆盖预训练、SFT 全量微调、LoRA/QLoRA、GRPO、DPO、知识蒸馏、MoE 训练与多 GPU/多节点；推理侧支持并发服务与 HTTP API。面向需要在 NVIDIA GPU（RTX 5090、H100、DGX Spark 等）上训练和服务模型的开发者和团队。README 大量篇幅为与 vLLM、llama.cpp、Unsloth 的基准对比数据。许可为 Apache 2.0。
+以 C++/CUDA 实现的 LLM 训练与 serving 工具包，将预训练、SFT 全量微调、LoRA/QLoRA、GRPO 强化学习、DPO 偏好训练、知识蒸馏与 HTTP API 服务整合在同一套工作流中。支持 BF16、FP8、NVFP4 等精度配方、多 GPU 与多节点训练（ZeRO 分片、Ray）、MoE 专家并行，可通过系统 RAM 加载超过单卡容量的模型。面向需要在 NVIDIA GPU 上训练并部署模型的开发者。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Surogate Engine 是用原生 C++/CUDA 编写的 LLM 训练与推理工具包，�
 
 ## 能力要点
 
-- 训练与服务合一：预训练、LoRA/QLoRA、GRPO、DPO、蒸馏与并发 HTTP 服务
-- 原生 C++/CUDA 实现，支持 BF16/FP8/NVFP4/GGUF 多精度
-- 多 GPU/多节点训练（ZeRO 分片、Ray）、跨 PCIe 的流水线并行可用系统内存运行超过显存的模型
-- README 提供与 vLLM、llama.cpp、Unsloth 的基准测试数据（含劣势行）
+- 训练与 serving 整合于一个工具包，serving 提供熟悉 HTTP API
+- LoRA/QLoRA、GRPO、DPO、知识蒸馏等训练能力，原生 BF16/FP8/NVFP4 精度
+- 多 GPU 与多节点训练：ZeRO 分片、Ray、流水线并行、MoE 专家并行
+- 可使用系统 RAM 处理超过单卡容量的模型
 
 ## 适用场景
 
-- 在 NVIDIA GPU 工作站或集群上微调和服务 Qwen、Gemma 等开源模型
-- 用低精度（FP4/FP8/NVFP4）在有限显存上训练和部署较大模型
-- 需要单工具链覆盖从预训练到 HTTP 推理服务的完整流程
+- 从零预训练或微调专属模型并直接部署为 HTTP 服务
+- 在消费级 GPU（如 RTX 5090）上做 LoRA 微调实验
+- 多卡/多节点集群上的大规模并发推理服务
+- MoE 模型的训练与部署
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` `推理引擎` · 领域:训练与推理
+`微调` `模型训练` `强化学习` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9:  Native C++/CUDA LLM training and serving: GGUF, NVFP4, BF16, FP8.
 > L31: Surogate puts **training and serving in one toolkit**, with dedicated native engines built to push NVIDIA hardware.
-> L146: From raw text to specialized models, with Python configuration and native C++/CUDA execution.
+> L156: |**Multi-GPU & multi-node**|Native threaded data parallelism, ZeRO sharding, communication overlap, and Ray for mu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "invergent-ai/surogate 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 852 --> 901
-    line [873, 856, 885, 886, 887, 888, 892, 895, 896, 895, 896, 897, 897]
+    title "invergent-ai/surogate 星数(近 12 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 852 --> 902
+    line [856, 885, 886, 887, 888, 892, 895, 896, 895, 896, 897, 898]
 ```
 
-2026-11-02 873 → 2026-12-05 897（+24）
+2026-11-06 856 → 2026-12-06 898（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `08bc38bdafbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7cc3330ad277` · [字段定义](../../DATASET.md)*

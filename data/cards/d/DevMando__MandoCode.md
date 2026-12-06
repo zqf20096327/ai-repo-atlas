@@ -1,6 +1,6 @@
 # DevMando/MandoCode
 
-⭐ 18 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DevMando/MandoCode) · 个人维护
+⭐ 18 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DevMando/MandoCode) · 个人维护
 
 **基于 Ollama 的 .NET 终端 AI 编码助手，多 agent 协作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevMando/MandoCode 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "DevMando/MandoCode 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 15 --> 19
-    line [17, 16, 18, 18]
+    line [16, 18, 18]
 ```
 
-2026-11-02 17 → 2026-12-05 18（+1）
+2026-11-06 16 → 2026-12-06 18（+2）
 
 
 ---

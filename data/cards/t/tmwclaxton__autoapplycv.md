@@ -1,6 +1,6 @@
 # tmwclaxton/autoapplycv
 
-⭐ 54 · JavaScript · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/tmwclaxton/autoapplycv) · [官网](https://www.autocvapply.com) · 组织维护
+⭐ 54 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/tmwclaxton/autoapplycv) · [官网](https://www.autocvapply.com) · 组织维护
 
 **求职者的浏览器扩展：自动填写求职表单并起草答案与求职信**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tmwclaxton/autoapplycv 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
     y-axis "stars" 53 --> 61
     line [60, 56, 54, 54]
 ```
 
-2026-11-02 60 → 2026-12-05 54（-6）
+2026-11-06 60 → 2026-12-06 54（-6）
 
 
 ---

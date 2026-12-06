@@ -44,13 +44,13 @@ CoreGold 虚拟卡使用指南：用户通过 USDT（TRON/TRC20）充值，发�
 
 ```mermaid
 xychart-beta
-    title "tutkuma123-sys/coregold-usdt-vcc-enterprise-agentic-ai-cloud-expansion-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "tutkuma123-sys/coregold-usdt-vcc-enterprise-agentic-ai-cloud-expansion-billing-guide 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 12 --> 23
-    line [13, 22]
+    line [13, 22, 22]
 ```
 
-2026-12-04 13 → 2026-12-05 22（+9）
+2026-12-04 13 → 2026-12-06 22（+9）
 
 
 ---

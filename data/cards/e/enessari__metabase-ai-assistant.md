@@ -1,6 +1,6 @@
 # enessari/metabase-ai-assistant
 
-⭐ 48 · JavaScript · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/enessari/metabase-ai-assistant) · 个人维护 · 中文 README
+⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/enessari/metabase-ai-assistant) · 个人维护 · 中文 README
 
 **连接 LLM 与 Metabase BI 的 MCP 服务器，提供百余个工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "enessari/metabase-ai-assistant 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-30", "2026-12-05"]
-    y-axis "stars" 46 --> 49
-    line [48, 47, 48, 48]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-06"]
+    y-axis "stars" 46 --> 50
+    line [48, 47, 48, 49]
 ```
 
-2026-11-02 48 → 2026-12-05 48（+0）
+2026-11-06 48 → 2026-12-06 49（+1）
 
 
 ---

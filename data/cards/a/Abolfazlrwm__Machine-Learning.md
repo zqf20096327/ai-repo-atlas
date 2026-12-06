@@ -1,6 +1,6 @@
 # Abolfazlrwm/Machine-Learning
 
-⭐ 15 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Abolfazlrwm/Machine-Learning) · [官网](https://abolfazlrwm-ml-portfolio.vercel.app) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Abolfazlrwm/Machine-Learning) · [官网](https://abolfazlrwm.github.io/Machine-Learning/) · 个人维护
 
 **机器学习作品集：从零实现的 GPT、波斯语 RAG、推荐系统等端到端项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abolfazlrwm/Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-05"]
-    y-axis "stars" 13 --> 16
-    line [14, 15]
+    title "Abolfazlrwm/Machine-Learning 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-08 14 → 2026-12-05 15（+1）
+2026-11-08 14 → 2026-12-06 16（+2）
 
 
 ---

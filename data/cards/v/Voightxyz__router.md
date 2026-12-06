@@ -1,6 +1,6 @@
 # Voightxyz/router
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Voightxyz/router) · [官网](https://voight.xyz/router) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 网关路由器：让各类 coding agent 接入任意 OpenAI 兼容模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

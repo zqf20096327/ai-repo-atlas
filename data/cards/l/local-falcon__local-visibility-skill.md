@@ -1,6 +1,6 @@
 # local-falcon/local-visibility-skill
 
-⭐ 10 · MIT · 推送 2026-02-02 · [GitHub](https://github.com/local-falcon/local-visibility-skill) · [官网](https://www.localfalcon.com) · 组织维护
+⭐ 11 · MIT · 推送 2026-02-02 · [GitHub](https://github.com/local-falcon/local-visibility-skill) · [官网](https://www.localfalcon.com) · 组织维护
 
 **为 AI agent 提供本地 SEO 与 AI 可见性专家知识包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "local-falcon/local-visibility-skill 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-02", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-02 10 → 2026-12-06 11（+1）
 
 
 ---

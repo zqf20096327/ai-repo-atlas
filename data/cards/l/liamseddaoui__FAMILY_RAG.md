@@ -1,6 +1,6 @@
 # liamseddaoui/FAMILY_RAG
 
-⭐ 11 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/liamseddaoui/FAMILY_RAG) · [官网](liamseddaoui.com) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/liamseddaoui/FAMILY_RAG) · [官网](liamseddaoui.com) · 个人维护
 
 **本地家庭文档 RAG 问答系统：自然语言检索私有文件**
 
@@ -46,12 +46,12 @@ FamilyRAG 是一个完全本地运行的 RAG 系统，面向希望对家庭文�
 ```mermaid
 xychart-beta
     title "liamseddaoui/FAMILY_RAG 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-02", "2026-12-06"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-02 11 → 2026-12-05 11（+0）
+2026-11-02 11 → 2026-12-06 10（-1）
 
 
 ---

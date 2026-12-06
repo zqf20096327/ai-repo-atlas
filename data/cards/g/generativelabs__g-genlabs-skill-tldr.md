@@ -1,6 +1,6 @@
 # generativelabs/g-genlabs-skill-tldr
 
-⭐ 6 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/generativelabs/g-genlabs-skill-tldr) · [官网](https://www.generativelabs.com/?utm_source=github&utm_medium=referral&utm_campaign=skill_tldr) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Claude Code 技能：将长回复压缩为不丢事实的分组短要点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

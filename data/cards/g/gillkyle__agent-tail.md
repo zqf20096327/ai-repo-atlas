@@ -1,6 +1,6 @@
 # gillkyle/agent-tail
 
-⭐ 93 · TypeScript · MIT · 推送 2026-03-11 · [GitHub](https://github.com/gillkyle/agent-tail) · [官网](https://agent-tail.vercel.app/) · 个人维护
+⭐ 94 · TypeScript · MIT · 推送 2026-03-11 · [GitHub](https://github.com/gillkyle/agent-tail) · [官网](https://agent-tail.vercel.app/) · 个人维护
 
 **把开发服务器与浏览器日志聚合到文件，供 AI 编程代理读取**
 
@@ -45,12 +45,12 @@ CLI 工具与框架插件组合：用 agent-tail run 包装任意开发命令，
 ```mermaid
 xychart-beta
     title "gillkyle/agent-tail 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-02 93 → 2026-12-05 93（+0）
+2026-11-06 93 → 2026-12-06 94（+1）
 
 
 ---

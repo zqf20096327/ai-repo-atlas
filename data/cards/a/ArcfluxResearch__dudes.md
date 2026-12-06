@@ -44,13 +44,13 @@ Rust 编写的守护进程与 CLI，用于驱动 Claude Code、Codex、Pi 等编
 
 ```mermaid
 xychart-beta
-    title "ArcfluxResearch/dudes 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 10 --> 15
-    line [14, 11, 12, 12]
+    title "ArcfluxResearch/dudes 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 10 --> 13
+    line [11, 12, 12]
 ```
 
-2026-11-02 14 → 2026-12-05 12（-2）
+2026-11-06 11 → 2026-12-06 12（+1）
 
 
 ---

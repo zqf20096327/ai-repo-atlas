@@ -1,6 +1,6 @@
 # AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects
 
-⭐ 296 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects) · [官网](https://adilshamim8.github.io/100-AI-Machine-Learning-Deep-Learnin-Projects/) · 个人维护
+⭐ 297 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects) · [官网](https://adilshamim8.github.io/100-AI-Machine-Learning-Deep-Learnin-Projects/) · 个人维护
 
 **AI/ML/深度学习项目合集：为学习者提供100个项目参考**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 288 --> 297
-    line [292, 289, 292, 293, 295, 296, 295, 296, 296]
+    title "AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 288 --> 298
+    line [289, 292, 293, 295, 296, 295, 296, 297]
 ```
 
-2026-11-02 292 → 2026-12-05 296（+4）
+2026-11-06 289 → 2026-12-06 297（+8）
 
 
 ---

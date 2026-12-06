@@ -1,6 +1,6 @@
 # aleximmer/Laplace
 
-⭐ 555 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/aleximmer/Laplace) · [官网](https://aleximmer.github.io/Laplace)
+⭐ 556 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/aleximmer/Laplace) · [官网](https://aleximmer.github.io/Laplace)
 
 **为深度学习研究者提供神经网络拉普拉斯近似库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aleximmer/Laplace 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 549 --> 556
-    line [551, 550, 552, 553, 555, 555]
+    title "aleximmer/Laplace 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 549 --> 557
+    line [550, 552, 553, 555, 556]
 ```
 
-2026-11-02 551 → 2026-12-05 555（+4）
+2026-11-06 550 → 2026-12-06 556（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-accountant
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wonseokjung/connect-ai-accountant) · [官网](https://wonseokjung.github.io/connect-ai-accountant/) · 个人维护
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wonseokjung/connect-ai-accountant) · [官网](https://wonseokjung.github.io/connect-ai-accountant/) · 个人维护
 
 **面向韩国个体创业者的 AI 记账/税务代理（CFO 报告）**
 
@@ -40,6 +40,18 @@
 
 > L8: **세무회계 AI 에이전트: an ELDO-first AI CFO & bookkeeping agent for Korean solo founders (개인사업자 + 1인 법인). Collects receipts
 > L37: |**ELDO All-in-One Automation (`eldo`)**|Runs **everything end-to-end inside ELDO Browser** with zero API keys or e
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wonseokjung/connect-ai-accountant 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-05 5 → 2026-12-06 8（+3）
 
 
 ---

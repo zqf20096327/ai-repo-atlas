@@ -1,6 +1,6 @@
 # DaveSimoes/CrustAI
 
-⭐ 12 · JavaScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/DaveSimoes/CrustAI) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DaveSimoes/CrustAI) · 个人维护
 
 **本地私有 AI 助手：接入 Telegram/Discord/WhatsApp/Slack 四平台聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DaveSimoes/CrustAI 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 12（+0）
 
 
 ---

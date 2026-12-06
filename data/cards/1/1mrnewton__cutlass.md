@@ -1,6 +1,6 @@
 # 1mrnewton/cutlass
 
-⭐ 88 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
+⭐ 89 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
 
 **开源时间线视频编辑器：可用自然语言助手驱动剪辑**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "1mrnewton/cutlass 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 85 --> 89
-    line [86, 87, 88]
+    title "1mrnewton/cutlass 星数(近 4 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 85 --> 90
+    line [86, 87, 88, 89]
 ```
 
-2026-11-30 86 → 2026-12-05 88（+2）
+2026-11-30 86 → 2026-12-06 89（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Krocean/PPHTML-BD
 
-⭐ 105 · PowerShell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
+⭐ 118 · PowerShell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
 
 **让 Claude Code/Codex/Gemini CLI 生成内嵌网页动画的 PPT 技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Krocean/PPHTML-BD 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 87 --> 106
-    line [88, 98, 104, 105]
+    title "Krocean/PPHTML-BD 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 85 --> 121
+    line [88, 98, 104, 105, 118]
 ```
 
-2026-12-02 88 → 2026-12-05 105（+17）
+2026-12-02 88 → 2026-12-06 118（+30）
 
 
 ---

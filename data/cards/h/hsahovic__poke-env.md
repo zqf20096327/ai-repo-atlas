@@ -1,6 +1,6 @@
 # hsahovic/poke-env
 
-⭐ 545 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/hsahovic/poke-env) · [官网](https://poke-env.readthedocs.io/) · 个人维护
+⭐ 546 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/hsahovic/poke-env) · [官网](https://poke-env.readthedocs.io/) · 个人维护
 
 **Python 库：在 Pokémon Showdown 上构建对战 bot 与 RL 实验**
 
@@ -45,13 +45,13 @@ poke-env 是一个连接 Pokémon Showdown 对战服务器的 Python 接口库�
 
 ```mermaid
 xychart-beta
-    title "hsahovic/poke-env 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 531 --> 546
-    line [538, 532, 541, 542, 541, 542, 544, 545, 545]
+    title "hsahovic/poke-env 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 531 --> 547
+    line [532, 541, 542, 541, 542, 544, 545, 546]
 ```
 
-2026-11-02 538 → 2026-12-05 545（+7）
+2026-11-06 532 → 2026-12-06 546（+14）
 
 
 ---

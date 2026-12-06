@@ -45,12 +45,12 @@ PyTorch 实现的脑微出血（CMB）检测工具 MicrobleedNet，采用两阶�
 ```mermaid
 xychart-beta
     title "v-sundaresan/microbleed-detection 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 12（+0）
 
 
 ---

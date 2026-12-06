@@ -1,6 +1,6 @@
 # atlas-research-io/atlas-research-notebooks
 
-⭐ 76 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/atlas-research-io/atlas-research-notebooks) · [官网](https://atlas-research.io) · 组织维护
+⭐ 77 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/atlas-research-io/atlas-research-notebooks) · [官网](https://atlas-research.io) · 组织维护
 
 **Atlas Research 文章背后的开源研究笔记本集合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "atlas-research-io/atlas-research-notebooks 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 72 --> 77
-    line [75, 73, 75, 76]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 72 --> 78
+    line [73, 75, 76, 77]
 ```
 
-2026-11-02 75 → 2026-12-05 76（+1）
+2026-11-06 73 → 2026-12-06 77（+4）
 
 
 ---

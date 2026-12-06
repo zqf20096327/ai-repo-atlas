@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "invincible04/awesome-loop-engineering 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-12-05"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    title "invincible04/awesome-loop-engineering 星数(近 2 点)"
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-02 66 → 2026-12-05 67（+1）
+2026-11-06 67 → 2026-12-06 67（+0）
 
 
 ---

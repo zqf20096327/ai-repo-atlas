@@ -1,6 +1,6 @@
 # ysraell/random-forest-mc
 
-⭐ 52 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ysraell/random-forest-mc) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ysraell/random-forest-mc) · 个人维护
 
 **给数据科学工作者用的动态选树蒙特卡洛随机森林多分类库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ysraell/random-forest-mc 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 51 --> 55
+    line [52, 54]
 ```
 
-2026-11-02 52 → 2026-12-05 52（+0）
+2026-11-06 52 → 2026-12-06 54（+2）
 
 
 ---

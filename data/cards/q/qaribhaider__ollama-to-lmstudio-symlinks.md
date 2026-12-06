@@ -1,6 +1,6 @@
 # qaribhaider/ollama-to-lmstudio-symlinks
 
-⭐ 196 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/qaribhaider/ollama-to-lmstudio-symlinks) · 个人维护
+⭐ 197 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/qaribhaider/ollama-to-lmstudio-symlinks) · 个人维护
 
 **让 Ollama 与 LM Studio 通过符号链接共享模型、省磁盘的工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qaribhaider/ollama-to-lmstudio-symlinks 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 174 --> 198
-    line [180, 176, 187, 188, 189, 190, 191, 192, 194, 195, 196, 196]
+    title "qaribhaider/ollama-to-lmstudio-symlinks 星数(近 11 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06"]
+    y-axis "stars" 174 --> 199
+    line [176, 187, 188, 189, 190, 191, 192, 194, 195, 196, 197]
 ```
 
-2026-11-02 180 → 2026-12-05 196（+16）
+2026-11-06 176 → 2026-12-06 197（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThalesMMS/AutoComp
 
-⭐ 33 · Swift · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ThalesMMS/AutoComp) · 组织维护
+⭐ 34 · Swift · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ThalesMMS/AutoComp) · 组织维护
 
 **macOS 菜单栏 AI 自动补全应用：监听文本框并给出补全建议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThalesMMS/AutoComp 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-11-06", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-02 32 → 2026-12-05 33（+1）
+2026-11-06 32 → 2026-12-06 34（+2）
 
 
 ---

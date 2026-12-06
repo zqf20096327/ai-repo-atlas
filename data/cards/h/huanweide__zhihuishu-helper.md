@@ -1,6 +1,6 @@
 # huanweide/zhihuishu-helper
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/huanweide/zhihuishu-helper) · [官网](https://github.com/huanweide/rui-course-assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **智慧树网课油猴脚本：自动播放续播与弹题作答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

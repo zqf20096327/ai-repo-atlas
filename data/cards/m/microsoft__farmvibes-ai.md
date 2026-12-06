@@ -1,6 +1,6 @@
 # microsoft/farmvibes-ai
 
-⭐ 916 · Jupyter Notebook · MIT · 推送 2026-11-03 · [GitHub](https://github.com/microsoft/farmvibes-ai) · [官网](https://microsoft.github.io/farmvibes-ai/) · 组织维护
+⭐ 917 · Jupyter Notebook · MIT · 推送 2026-11-03 · [GitHub](https://github.com/microsoft/farmvibes-ai) · [官网](https://microsoft.github.io/farmvibes-ai/) · 组织维护
 
 **面向农业与可持续性的多模态地理空间 ML 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/farmvibes-ai 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 904 --> 917
-    line [905, 909, 910, 912, 913, 915, 916, 916]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 904 --> 918
+    line [905, 909, 910, 912, 913, 915, 916, 917]
 ```
 
-2026-11-02 905 → 2026-12-05 916（+11）
+2026-11-06 905 → 2026-12-06 917（+12）
 
 
 ---

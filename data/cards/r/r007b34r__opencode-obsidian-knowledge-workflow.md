@@ -1,6 +1,6 @@
 # r007b34r/opencode-obsidian-knowledge-workflow
 
-⭐ 13 · Shell · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/r007b34r/opencode-obsidian-knowledge-workflow) · 个人维护 · 中文 README
+⭐ 14 · Shell · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/r007b34r/opencode-obsidian-knowledge-workflow) · 个人维护 · 中文 README
 
 **面向 OpenCode agent 的 7 个 Obsidian 知识工作流技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "r007b34r/opencode-obsidian-knowledge-workflow 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-02 13 → 2026-12-05 13（+0）
+2026-11-06 13 → 2026-12-06 14（+1）
 
 
 ---

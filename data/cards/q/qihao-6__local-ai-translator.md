@@ -47,12 +47,12 @@ Chrome 桌面扩展，通过浏览器原生 WebGPU 与 MediaPipe LLM Inference �
 ```mermaid
 xychart-beta
     title "qihao-6/local-ai-translator 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-05 3（+0）
+2026-12-04 3 → 2026-12-06 3（+0）
 
 
 ---

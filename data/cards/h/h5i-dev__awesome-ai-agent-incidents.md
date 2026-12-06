@@ -1,6 +1,6 @@
 # h5i-dev/awesome-ai-agent-incidents
 
-⭐ 60 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/h5i-dev/awesome-ai-agent-incidents) · [官网](https://h5i.dev/) · 个人维护
+⭐ 61 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/h5i-dev/awesome-ai-agent-incidents) · [官网](https://h5i.dev/) · 个人维护
 
 **自主 AI Agent 安全事件与攻击手法的策展资料集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "h5i-dev/awesome-ai-agent-incidents 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-02 59 → 2026-12-05 60（+1）
+2026-11-06 59 → 2026-12-06 61（+2）
 
 
 ---

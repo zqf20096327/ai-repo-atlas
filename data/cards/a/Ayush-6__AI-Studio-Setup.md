@@ -1,6 +1,6 @@
 # Ayush-6/AI-Studio-Setup
 
-⭐ 57 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/Ayush-6/AI-Studio-Setup) · 组织维护
+⭐ 57 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/Ayush-6/AI-Studio-Setup) · 组织维护
 
 **Trainer Studio 环境的跨平台安装与更新维护工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ayush-6/AI-Studio-Setup 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-02 57 → 2026-12-05 57（+0）
+2026-11-06 57 → 2026-12-06 57（+0）
 
 
 ---

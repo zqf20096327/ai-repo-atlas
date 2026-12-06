@@ -1,6 +1,6 @@
 # huggingface/llm-vscode
 
-⭐ 1,315 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/llm-vscode) · 组织维护
+⭐ 1,314 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/llm-vscode) · 组织维护
 
 **Hugging Face 的 VSCode LLM 代码补全扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/llm-vscode 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-05"]
+    title "huggingface/llm-vscode 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-06"]
     y-axis "stars" 1313 --> 1317
-    line [1316, 1314, 1316, 1315, 1315]
+    line [1314, 1316, 1315, 1314]
 ```
 
-2026-11-02 1,316 → 2026-12-05 1,315（-1）
+2026-11-06 1,314 → 2026-12-06 1,314（+0）
 
 
 ---

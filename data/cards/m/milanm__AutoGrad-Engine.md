@@ -1,6 +1,6 @@
 # milanm/AutoGrad-Engine
 
-⭐ 404 · C# · MIT · 推送 2026-10-24 · [GitHub](https://github.com/milanm/AutoGrad-Engine) · 个人维护
+⭐ 403 · C# · MIT · 推送 2026-10-24 · [GitHub](https://github.com/milanm/AutoGrad-Engine) · 个人维护
 
 **约600行纯 C# 实现的 GPT 训练与推理教学项目**
 
@@ -46,12 +46,12 @@ Karpathy microgpt.py 的 C# 移植：在 4 个文件约 600 行代码内实现�
 ```mermaid
 xychart-beta
     title "milanm/AutoGrad-Engine 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-14", "2026-11-23", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-14", "2026-11-23", "2026-12-03", "2026-12-06"]
     y-axis "stars" 401 --> 405
-    line [402, 403, 404, 403, 404, 404]
+    line [402, 403, 404, 403, 404, 403]
 ```
 
-2026-11-02 402 → 2026-12-05 404（+2）
+2026-11-06 402 → 2026-12-06 403（+1）
 
 
 ---

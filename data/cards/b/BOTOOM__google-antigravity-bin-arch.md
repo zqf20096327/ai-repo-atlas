@@ -1,6 +1,6 @@
 # BOTOOM/google-antigravity-bin-arch
 
-⭐ 71 · Shell · 推送 2026-12-04 · [GitHub](https://github.com/BOTOOM/google-antigravity-bin-arch) · [官网](https://antigravity-arch.edwardiaz.dev/) · 个人维护
+⭐ 71 · Shell · 推送 2026-12-05 · [GitHub](https://github.com/BOTOOM/google-antigravity-bin-arch) · [官网](https://antigravity-arch.edwardiaz.dev/) · 个人维护
 
 **为 Arch Linux 用户一键安装 Google Antigravity IDE 的脚本**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "BOTOOM/google-antigravity-bin-arch 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-18", "2026-11-19", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-18", "2026-11-19", "2026-12-06"]
     y-axis "stars" 68 --> 72
     line [69, 70, 71, 71]
 ```
 
-2026-11-02 69 → 2026-12-05 71（+2）
+2026-11-06 69 → 2026-12-06 71（+2）
 
 
 ---

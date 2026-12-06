@@ -1,6 +1,6 @@
 # PyModel/antigravity-mcp
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 个人维护
 
 **把编码代理客户端经 Antigravity CLI 接入 Gemini 模型的 MCP 桥接服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PyModel/antigravity-mcp 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 13 --> 41
-    line [15, 16, 17, 33, 38, 39]
+    title "PyModel/antigravity-mcp 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 13 --> 44
+    line [15, 16, 17, 33, 38, 39, 42]
 ```
 
-2026-11-23 15 → 2026-12-05 39（+24）
+2026-11-23 15 → 2026-12-06 42（+27）
 
 
 ---

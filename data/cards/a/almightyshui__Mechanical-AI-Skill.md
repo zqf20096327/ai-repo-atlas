@@ -1,6 +1,6 @@
 # almightyshui/Mechanical-AI-Skill
 
-⭐ 36 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/almightyshui/Mechanical-AI-Skill) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/almightyshui/Mechanical-AI-Skill) · 个人维护
 
 **让 AI agent 审阅机械装配体的工程审查技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "almightyshui/Mechanical-AI-Skill 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 29 --> 37
-    line [30, 31, 32, 33, 34, 35, 36, 36]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 29 --> 38
+    line [30, 31, 32, 33, 34, 35, 36, 37]
 ```
 
-2026-11-02 30 → 2026-12-05 36（+6）
+2026-11-06 30 → 2026-12-06 37（+7）
 
 
 ---

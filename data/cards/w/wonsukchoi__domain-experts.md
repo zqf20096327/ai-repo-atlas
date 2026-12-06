@@ -1,6 +1,6 @@
 # wonsukchoi/domain-experts
 
-⭐ 31 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wonsukchoi/domain-experts) · [官网](https://domainexperts.dev/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wonsukchoi/domain-experts) · [官网](https://domainexperts.dev/) · 个人维护
 
 **956 个职业专家角色定义库，供 AI agent 按需加载**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wonsukchoi/domain-experts 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05"]
+    title "wonsukchoi/domain-experts 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06"]
     y-axis "stars" 22 --> 32
-    line [24, 23, 25, 27, 28, 27, 28, 29, 30, 31, 31]
+    line [23, 25, 27, 28, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-02 24 → 2026-12-05 31（+7）
+2026-11-06 23 → 2026-12-06 31（+8）
 
 
 ---

@@ -41,6 +41,18 @@
 > L22: > **Is:** a Python library (3 core deps) · single-process · typed, versioned artifacts with provenance · determinis
 > L211: |Traditional agent (LangGraph / CrewAI / LangChain)|reactifact|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bzdvdn/reactifact 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-05 55 → 2026-12-06 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b3e46f5e65d6` · [字段定义](../../DATASET.md)*

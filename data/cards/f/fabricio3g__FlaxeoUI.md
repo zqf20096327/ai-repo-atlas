@@ -1,6 +1,6 @@
 # fabricio3g/FlaxeoUI
 
-⭐ 55 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/fabricio3g/FlaxeoUI) · 个人维护
+⭐ 56 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/fabricio3g/FlaxeoUI) · 个人维护
 
 **给本地用户的 stable-diffusion.cpp 桌面图像生成工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fabricio3g/FlaxeoUI 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-12", "2026-11-19", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 50 --> 56
-    line [51, 52, 53, 54, 55, 55]
+    title "fabricio3g/FlaxeoUI 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-12", "2026-11-19", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 51 --> 57
+    line [52, 53, 54, 55, 56]
 ```
 
-2026-11-02 51 → 2026-12-05 55（+4）
+2026-11-06 52 → 2026-12-06 56（+4）
 
 
 ---

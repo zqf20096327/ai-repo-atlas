@@ -1,6 +1,6 @@
 # sublang-ai/slc
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/sublang-ai/slc) · 组织维护 · 中文 README
+⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sublang-ai/slc) · 组织维护 · 中文 README
 
 **把自然语言工作流编译为可检查、可验证的多智能体状态机程序**
 
@@ -46,12 +46,12 @@ slc 是一个 Node.js 命令行编译器：用户以英文或中文段落描述�
 ```mermaid
 xychart-beta
     title "sublang-ai/slc 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-02 41 → 2026-12-05 41（+0）
+2026-11-06 41 → 2026-12-06 41（+0）
 
 
 ---

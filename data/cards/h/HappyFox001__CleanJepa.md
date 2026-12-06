@@ -1,6 +1,6 @@
 # HappyFox001/CleanJepa
 
-⭐ 280 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护
+⭐ 393 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HappyFox001/CleanJepa) · 个人维护
 
 **面向 ML 研究者的纯 PyTorch JEPA 与潜在世界模型库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HappyFox001/CleanJepa 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 49 --> 301
-    line [70, 162, 280]
+    title "HappyFox001/CleanJepa 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 38 --> 425
+    line [70, 162, 280, 393]
 ```
 
-2026-12-03 70 → 2026-12-05 280（+210）
+2026-12-03 70 → 2026-12-06 393（+323）
 
 
 ---

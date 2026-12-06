@@ -1,6 +1,6 @@
 # Hamyrappy/drift-inspector
 
-⭐ 12 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hamyrappy/drift-inspector) · [官网](https://hamyrappy.github.io/drift-inspector/) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Hamyrappy/drift-inspector) · [官网](https://hamyrappy.github.io/drift-inspector/) · 个人维护
 
 **用 LLM 抽取贡献声明来度量科研领域漂移的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hamyrappy/drift-inspector 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-28", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-12", "2026-11-28", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-12 10 → 2026-12-05 12（+2）
+2026-11-12 10 → 2026-12-06 13（+3）
 
 
 ---

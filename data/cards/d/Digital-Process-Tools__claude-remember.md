@@ -1,10 +1,10 @@
 # Digital-Process-Tools/claude-remember
 
-⭐ 220 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Digital-Process-Tools/claude-remember) · 组织维护
+⭐ 221 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Digital-Process-Tools/claude-remember) · 组织维护
 
-**给 Claude Code 等编码 agent 提供跨会话持久记忆的插件**
+**为编码 agent 提供跨会话持久记忆的插件**
 
-通过 SessionStart/SessionEnd 等 hook 接入编码 agent 生命周期：自动保存会话，用 Haiku 将其压缩为分层摘要（单行→每日→每周），下次会话启动时把 identity.md、remember.md、now.md 等文件自动注入上下文，无需手动粘贴笔记。面向使用 Claude Code、Codex 或 Antigravity CLI 的开发者。限制：需 Python 3.9+、Bash、jq，Windows 需 POSIX shell 且大部分测试跳过；Antigravity 宿主缺少进程退出信号，无会话末尾冲刷。
+通过 hook 接入编码 agent 生命周期：会话结束自动保存，经 Haiku 压缩为分层日/周摘要，会话启动时经 SessionStart hook 将 identity/handoff/今日/近 7 天等记忆文件注入上下文。提供 /remember 交接命令与 /remember:doctor 诊断。要求 Python 3.9+、Claude CLI（Haiku 权限）、Bash 3.2+、jq；Windows 需 POSIX shell。面向使用 Claude Code/Codex/Antigravity CLI 的开发者。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- hook 自动保存并经 Haiku 压缩为分层摘要，会话启动自动注入
-- 支持 Claude Code、Codex、Antigravity CLI 三个宿主
-- /remember 写交接便签、/remember:doctor 输出诊断信息
-- 支持外部存储模式与自有 git 远端备份
+- 分层压缩记忆：原文→单行摘要→日摘要→周段落，以最少 token 携带上下文
+- SessionStart hook 自动注入记忆文件，无需手动提示或复制粘贴
+- /remember 生成会话交接笔记，/remember:doctor 输出 hook 触发诊断
+- REMEMBER_SUMMARIZER 可选 claude/codex/auto 三种摘要通道
 
 ## 适用场景
 
-- 让 Claude Code 记住昨天的进度和团队约定
-- 多会话开发中避免每次重新解释上下文
-- 把 agent 的记忆备份到自己拥有的 git 远端
+- 让编码 agent 在新会话中记住昨天的工作与踩过的坑
+- 团队约定与个人偏好跨会话保留在 agent 上下文中
+- 压缩上下文或结束会话前用 /remember 写交接笔记
+- 记忆未出现时用 doctor 排查 hook 与存储路径
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L18: Claude Remember fixes that. It hooks into your coding agent's lifecycle — saving sessions automatically, compressin
-> L63: ```
-> L92: - Claude CLI (`claude`) with Haiku access
+> L33: On session start, the `SessionStart` hook automatically injects into your coding agent's context:
+> L64: /plugin marketplace add Digital-Process-Tools/claude-marketplace
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Digital-Process-Tools/claude-remember 星数(近 13 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 201 --> 221
-    line [206, 202, 209, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 201 --> 222
+    line [202, 209, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221]
 ```
 
-2026-11-02 206 → 2026-12-05 220（+14）
+2026-11-06 202 → 2026-12-06 221（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7a787f7f6875` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `48f3f557286b` · [字段定义](../../DATASET.md)*

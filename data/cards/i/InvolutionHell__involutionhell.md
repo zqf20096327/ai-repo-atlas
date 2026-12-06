@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "InvolutionHell/involutionhell 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "InvolutionHell/involutionhell 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 165 --> 169
-    line [168, 166, 168, 168]
+    line [166, 168, 168]
 ```
 
-2026-11-02 168 → 2026-12-05 168（+0）
+2026-11-06 166 → 2026-12-06 168（+2）
 
 
 ---

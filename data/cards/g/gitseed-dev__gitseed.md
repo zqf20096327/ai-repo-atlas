@@ -1,6 +1,6 @@
 # gitseed-dev/gitseed
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/gitseed-dev/gitseed) · [官网](https://gitseed.dev) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gitseed-dev/gitseed) · [官网](https://gitseed.dev) · 组织维护
 
 **自托管 AI 编码 Agent 控制平面：沙箱运行且不持有 Git 凭据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gitseed-dev/gitseed 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 17 --> 34
-    line [18, 27, 28, 29, 31, 32, 33, 33]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 17 --> 35
+    line [18, 27, 28, 29, 31, 32, 33, 34]
 ```
 
-2026-11-26 18 → 2026-12-05 33（+15）
+2026-11-26 18 → 2026-12-06 34（+16）
 
 
 ---

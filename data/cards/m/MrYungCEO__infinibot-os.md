@@ -1,6 +1,6 @@
 # MrYungCEO/infinibot-os
 
-⭐ 5 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/MrYungCEO/infinibot-os) · [官网](https://infinibotos.com) · 组织维护
+⭐ 6 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/MrYungCEO/infinibot-os) · [官网](https://infinibotos.com) · 组织维护
 
 **运行 AI agent 团队执行跨应用任务的桌面/云系统**
 
@@ -40,6 +40,18 @@ InfiniBot 定位为本地或云端运行的 AI agent 团队系统：主 agent �
 > L10: **InfiniBot is an AI operating system: your own Jarvis — a team of AI agents that runs on your computer or in Infin
 > L30: InfiniBot runs a team of agents that work in the background and report back to one chat. A main agent hands parts o
 > L43: |**Use your subscription**|Run your agents on the Claude, ChatGPT, Google (Gemini) or Grok plan you already have, t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrYungCEO/infinibot-os 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-05 5 → 2026-12-06 6（+1）
 
 
 ---

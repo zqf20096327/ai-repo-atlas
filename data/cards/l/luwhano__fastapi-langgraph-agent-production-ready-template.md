@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luwhano/fastapi-langgraph-agent-production-ready-template 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-02 34 → 2026-12-05 34（+0）
+2026-11-06 34 → 2026-12-06 34（+0）
 
 
 ---

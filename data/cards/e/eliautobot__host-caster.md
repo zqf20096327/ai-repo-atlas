@@ -1,6 +1,6 @@
 # eliautobot/host-caster
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/eliautobot/host-caster) · [官网](https://host-caster.com) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/eliautobot/host-caster) · [官网](https://host-caster.com) · 个人维护
 
 **自托管个人电台：AI 主持人在歌曲间播报音乐、天气与日程**
 
@@ -40,6 +40,18 @@
 > L12: Host-Caster turns your music into a personal radio station. Between songs, AI hosts you create break in like real
 > L54: **Brains and voices, your choice**
 > L106: **A real player**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eliautobot/host-caster 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
 
 
 ---

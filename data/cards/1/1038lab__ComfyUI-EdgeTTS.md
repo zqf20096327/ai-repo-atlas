@@ -1,6 +1,6 @@
 # 1038lab/ComfyUI-EdgeTTS
 
-⭐ 83 · Python · GPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/1038lab/ComfyUI-EdgeTTS) · 个人维护
+⭐ 84 · Python · GPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/1038lab/ComfyUI-EdgeTTS) · 个人维护
 
 **ComfyUI 的 TTS/STT 节点：文本转语音与语音转文字**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "1038lab/ComfyUI-EdgeTTS 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-10", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 80 --> 84
-    line [81, 82, 83, 83]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 80 --> 85
+    line [81, 82, 83, 84]
 ```
 
-2026-11-02 81 → 2026-12-05 83（+2）
+2026-11-06 81 → 2026-12-06 84（+3）
 
 
 ---

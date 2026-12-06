@@ -1,6 +1,6 @@
 # BNLNPPS/awesome-terminals-ai
 
-⭐ 46 · CC0-1.0 · 推送 2026-04-01 · [GitHub](https://github.com/BNLNPPS/awesome-terminals-ai) · 个人维护
+⭐ 47 · CC0-1.0 · 推送 2026-04-01 · [GitHub](https://github.com/BNLNPPS/awesome-terminals-ai) · 个人维护
 
 **终端 AI 工具策展清单：收录命令行 AI 助手与工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BNLNPPS/awesome-terminals-ai 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-13", "2026-12-05"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46]
+    title "BNLNPPS/awesome-terminals-ai 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-13", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-02 44 → 2026-12-05 46（+2）
+2026-11-06 44 → 2026-12-06 47（+3）
 
 
 ---

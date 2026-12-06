@@ -1,6 +1,6 @@
 # GHSaiMo/antigravity-mobile
 
-⭐ 96 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
+⭐ 107 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
 
 **Google Antigravity AI Agent 的开源 iOS/Android 移动伴侣**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GHSaiMo/antigravity-mobile 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 28 --> 102
-    line [34, 40, 47, 53, 55, 59, 73, 85, 96]
+    title "GHSaiMo/antigravity-mobile 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 27 --> 114
+    line [34, 40, 47, 53, 55, 59, 73, 85, 96, 107]
 ```
 
-2026-11-26 34 → 2026-12-05 96（+62）
+2026-11-26 34 → 2026-12-06 107（+73）
 
 
 ---

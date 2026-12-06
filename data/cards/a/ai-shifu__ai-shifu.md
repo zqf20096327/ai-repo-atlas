@@ -1,10 +1,10 @@
 # ai-shifu/ai-shifu
 
-⭐ 332 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ai-shifu/ai-shifu) · [官网](https://ai-shifu.com) · 组织维护 · 中文 README
+⭐ 333 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ai-shifu/ai-shifu) · [官网](https://ai-shifu.com) · 组织维护 · 中文 README
 
-**给创作者/教师提供可自托管的一对一 AI 教学 agent**
+**面向教育者的可自托管一对一 AI 授课与答疑代理平台**
 
-AI-Shifu 是面向创作者、教师与企业培训团队的可扩展一对一教学 agent 平台：输入一次专业知识与教学意图，即可生成完整个性化学习路径，按学员背景实时调整讲解、追问、测评与反馈闭环。支持多渠道嵌入网站与课程平台。部署方式以 Docker Compose 自托管为主，提供快速启动、固定版本与开发模式三种 Compose 方案，镜像发布于 Docker Hub 与 GHCR；首个验证用户自动成为管理员，演示用通用验证码默认 1024。LLM 模型通过环境变量编号配置，第 1 个为必填项。
+为创作者、讲师与企业培训团队提供可扩展的一对一教学代理：用户提交一次专业知识与教学意图，系统将其扩展为完整课程，按学习者背景、目标与水平生成个性化讲解路径，支持互动追问、测验与反馈闭环，并可嵌入网站、课程平台与培训门户。部署以 Docker Compose 为主，需配置至少一个 LLM 模型 ID；首次验证用户自动成为管理员，演示用默认验证码 1024，支持 i18n 与火山引擎 TTS。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ AI-Shifu 是面向创作者、教师与企业培训团队的可扩展一对一�
 
 ## 能力要点
 
-- 个性化讲解引擎：按学员背景、目标与水平生成学习路径
-- 交互式问答与追问：会话中拆解问题、澄清并建议下一步
-- 课程快速组装：以高层框架与意图展开为课程、活动与测评
-- 多渠道集成：可嵌入网站、课程平台与企业培训门户
+- 个性化讲解引擎：按学习者背景生成学习路径与语气
+- 互动问答与追问：拆解问题并建议下一步动作
+- 从课程框架与意图快速组装课程、活动与测验
+- 可嵌入网站与课程平台，支持 Docker 自托管
 
 ## 适用场景
 
-- 把一份课程框架交给 AI-Shifu，让学员获得个性化讲解与实时互动
-- 企业录入一次培训内容，员工按角色获得专属学习路径
-- 教育者提供大纲生成辅导内容并附带问答助手
+- 课程创作者提交一份课程框架，让学员获得个性化讲解与实时互动
+- 企业录入培训内容，为不同岗位员工生成差异化学习路径
+- 教育者从大纲生成辅导内容并配备答疑助手
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6: AI-Shifu is designed for creators, instructors, and training/education teams, offering a scalable one-on-one teachin
-> L30: AI-Shifu.com is an education platform powered by AI-Shifu. You can try it and learn the AI-guided courses developed
-> L123: For the `volcengine` provider, set `VOLCENGINE_TTS_API_KEY` to the API key
+> L12: - **Personalized explanation engine** — Generates learning paths and tone based on learner background, goals, and l
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ai-shifu/ai-shifu 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02", "2026-12-05"]
+    title "ai-shifu/ai-shifu 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02", "2026-12-06"]
     y-axis "stars" 326 --> 334
-    line [330, 327, 332, 333, 332, 332]
+    line [327, 332, 333, 332, 333]
 ```
 
-2026-11-02 330 → 2026-12-05 332（+2）
+2026-11-06 327 → 2026-12-06 333（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `394e0e43bcef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ebd7337f01bd` · [字段定义](../../DATASET.md)*

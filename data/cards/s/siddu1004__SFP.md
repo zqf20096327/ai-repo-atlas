@@ -1,6 +1,6 @@
 # siddu1004/SFP
 
-⭐ 54 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/siddu1004/SFP) · [官网](https://www.npmjs.com/package/sfp-hive) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/siddu1004/SFP) · [官网](https://www.npmjs.com/package/sfp-hive) · 个人维护
 
 **为 AI 编码工具按需选取技能的本地路由器，节省上下文**
 
@@ -45,13 +45,13 @@ SFP 是面向 AI 编码工具的技能选择器：内置 1,065 个 SKILL.md 技�
 
 ```mermaid
 xychart-beta
-    title "siddu1004/SFP 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 0 --> 59
-    line [3, 5, 6, 37, 51, 54]
+    title "siddu1004/SFP 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 0 --> 61
+    line [3, 5, 6, 37, 51, 54, 56]
 ```
 
-2026-11-08 3 → 2026-12-05 54（+51）
+2026-11-08 3 → 2026-12-06 56（+53）
 
 
 ---

@@ -1,6 +1,6 @@
 # hyndruide/francoise
 
-⭐ 3 · Python · 推送 2026-12-01 · [GitHub](https://github.com/hyndruide/francoise) · 个人维护
+⭐ 3 · Python · 推送 2026-12-05 · [GitHub](https://github.com/hyndruide/francoise) · 个人维护
 
 **Home Assistant 语音/聊天助手的 Add-on：多引擎 AI 管家**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hyndruide/francoise 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-05"]
+    x-axis ["2026-11-25", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-12-05 3（+0）
+2026-11-25 3 → 2026-12-06 3（+0）
 
 
 ---

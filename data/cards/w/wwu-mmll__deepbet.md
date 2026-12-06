@@ -40,6 +40,18 @@ deepbet 是基于神经网络（卷积网络）的脑提取（颅骨剥离）工
 > L3: deepbet is a neural network based tool, which achieves state-of-the-art results for brain extraction of T1w MR image
 > L7: You can run deepbet directly in your browser at **wwu-mmll.github.io/deepbet** — processing runs locally via WebGPU/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wwu-mmll/deepbet 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2026-12-05 55 → 2026-12-06 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `48fb9b9dc658` · [字段定义](../../DATASET.md)*

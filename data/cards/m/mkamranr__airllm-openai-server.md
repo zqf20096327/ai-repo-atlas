@@ -1,6 +1,6 @@
 # mkamranr/airllm-openai-server
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/mkamranr/airllm-openai-server) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/mkamranr/airllm-openai-server) · 个人维护
 
 **为 AirLLM 提供 OpenAI 兼容 API 层，让大模型跑在小显存设备上**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mkamranr/airllm-openai-server 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-16", "2026-12-05"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 14, 14]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-16", "2026-12-06"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 14, 15]
 ```
 
-2026-11-08 11 → 2026-12-05 14（+3）
+2026-11-08 11 → 2026-12-06 15（+4）
 
 
 ---

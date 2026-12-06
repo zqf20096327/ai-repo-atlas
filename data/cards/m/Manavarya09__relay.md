@@ -46,12 +46,12 @@ Rust 编写的 CLI 工具，读取 Claude Code 的 .jsonl 会话转录文件，�
 ```mermaid
 xychart-beta
     title "Manavarya09/relay 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-02 41 → 2026-12-05 41（+0）
+2026-11-06 41 → 2026-12-06 41（+0）
 
 
 ---

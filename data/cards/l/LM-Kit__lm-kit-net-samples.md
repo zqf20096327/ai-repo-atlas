@@ -1,6 +1,6 @@
 # LM-Kit/lm-kit-net-samples
 
-⭐ 56 · C# · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/LM-Kit/lm-kit-net-samples) · [官网](https://lm-kit.com/) · 组织维护
+⭐ 56 · C# · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/LM-Kit/lm-kit-net-samples) · [官网](https://lm-kit.com/) · 组织维护
 
 **LM-Kit.NET 私有 AI 运行时的 C# 可运行示例集**
 
@@ -46,12 +46,12 @@ LM-Kit 组织维护的 .NET 示例仓库，配套其商业库 LM-Kit.NET（进�
 ```mermaid
 xychart-beta
     title "LM-Kit/lm-kit-net-samples 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-16", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-16", "2026-12-06"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-02 55 → 2026-12-05 56（+1）
+2026-11-06 55 → 2026-12-06 56（+1）
 
 
 ---

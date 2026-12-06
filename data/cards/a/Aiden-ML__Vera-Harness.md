@@ -1,6 +1,6 @@
 # Aiden-ML/Vera-Harness
 
-⭐ 43 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Aiden-ML/Vera-Harness) · [官网](https://vera.z-space.online) · 组织维护 · 中文 README
+⭐ 55 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Aiden-ML/Vera-Harness) · [官网](https://vera.z-space.online) · 组织维护 · 中文 README
 
 **模块化 Agent Harness：组合模型、工具、记忆与子智能体执行编码任务**
 
@@ -45,13 +45,13 @@ VERA 是一个模块化的 Agent Harness，终端、渠道与定时任务复用�
 
 ```mermaid
 xychart-beta
-    title "Aiden-ML/Vera-Harness 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 39 --> 44
-    line [40, 43]
+    title "Aiden-ML/Vera-Harness 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 39 --> 56
+    line [40, 43, 55]
 ```
 
-2026-12-04 40 → 2026-12-05 43（+3）
+2026-12-04 40 → 2026-12-06 55（+15）
 
 
 ---

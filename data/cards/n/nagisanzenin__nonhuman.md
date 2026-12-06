@@ -1,6 +1,6 @@
 # nagisanzenin/nonhuman
 
-⭐ 145 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 组织维护
+⭐ 146 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 组织维护
 
 **为编码 Agent 提供的 700-token 节省 token 模式技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nagisanzenin/nonhuman 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 108 --> 148
-    line [111, 138, 142, 145]
+    title "nagisanzenin/nonhuman 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 108 --> 149
+    line [111, 138, 142, 145, 146]
 ```
 
-2026-12-02 111 → 2026-12-05 145（+34）
+2026-12-02 111 → 2026-12-06 146（+35）
 
 
 ---

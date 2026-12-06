@@ -1,6 +1,6 @@
 # m4bwav/sfxwright
 
-⭐ 6 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
 
 **游戏/影视音效生产技能：AI agent 规划、合成、检测并记录来源**
 
@@ -40,6 +40,18 @@ sfxwright 是面向 AI 编码 agent 的技能包加一个 Python 标准库脚本
 > L7: AI sound effects tend to fail in the same ways: a 3 second request returns 1.6 seconds and silence, one footstep get
 > L12: - **Sounds with no model.** `sfx.py synth` renders footsteps, struck objects, UI clicks, wind, fire, explosions, gu
 > L13: - **Your ComfyUI, if you have one.** `sfx.py gen` reads what a server offers and runs Stable Audio 3 or Stable Audi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "m4bwav/sfxwright 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-05 6 → 2026-12-06 6（+0）
 
 
 ---

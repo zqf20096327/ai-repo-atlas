@@ -1,6 +1,6 @@
 # brendanhasz/probflow
 
-⭐ 176 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/brendanhasz/probflow) · [官网](http://probflow.readthedocs.io) · 个人维护
+⭐ 176 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/brendanhasz/probflow) · [官网](http://probflow.readthedocs.io) · 个人维护
 
 **构建贝叶斯概率模型的 Python 库，支持 TF/PyTorch/JAX 后端**
 
@@ -45,12 +45,12 @@ Python 概率建模库：提供参数与概率分布等底层构件和贝叶斯�
 ```mermaid
 xychart-beta
     title "brendanhasz/probflow 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
     y-axis "stars" 174 --> 177
     line [175, 176, 176]
 ```
 
-2026-11-02 175 → 2026-12-05 176（+1）
+2026-11-06 175 → 2026-12-06 176（+1）
 
 
 ---

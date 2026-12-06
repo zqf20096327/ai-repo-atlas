@@ -1,6 +1,6 @@
 # ultralytics/iSky
 
-⭐ 85 · Swift · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/iSky) · [官网](https://apps.apple.com/us/app/isky/id1445737240) · 组织维护 · 中文 README
+⭐ 86 · Swift · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/iSky) · [官网](https://apps.apple.com/us/app/isky/id1445737240) · 组织维护 · 中文 README
 
 **iOS 实时风格迁移相机应用：五种名画风格处理实时视频**
 
@@ -44,12 +44,12 @@ Ultralytics 开发的 iPhone/iPad 应用，使用 Core ML 风格迁移模型对�
 ```mermaid
 xychart-beta
     title "ultralytics/iSky 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 76 --> 86
-    line [77, 79, 81, 82, 85, 85]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 76 --> 87
+    line [77, 79, 81, 82, 85, 86]
 ```
 
-2026-11-02 77 → 2026-12-05 85（+8）
+2026-11-06 77 → 2026-12-06 86（+9）
 
 
 ---

@@ -41,6 +41,18 @@ Krafla 是一个零依赖的 C11 推理运行时，运行 Llama 系列解码器 
 > L10: **A**rchitectures; formerly isa-lm) is a dependency-free C11 inference runtime
 > L33: - **OpenAI-compatible server:** `ml_server` serves a model to the `openai`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JonPark0/krafla 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a33006273f23` · [字段定义](../../DATASET.md)*

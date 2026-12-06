@@ -1,6 +1,6 @@
 # openlegion-ai/openlegion
 
-⭐ 131 · Python · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/openlegion-ai/openlegion) · [官网](https://openlegion.ai) · 组织维护
+⭐ 132 · Python · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/openlegion-ai/openlegion) · [官网](https://openlegion.ai) · 组织维护
 
 **面向团队的自托管安全多智能体运行时**
 
@@ -45,13 +45,13 @@ OpenLegion 是自托管的自主 AI 智能体运行时：每个智能体运行�
 
 ```mermaid
 xychart-beta
-    title "openlegion-ai/openlegion 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 124 --> 132
-    line [127, 125, 130, 131, 130, 131, 131]
+    title "openlegion-ai/openlegion 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 124 --> 133
+    line [125, 130, 131, 130, 131, 132]
 ```
 
-2026-11-02 127 → 2026-12-05 131（+4）
+2026-11-06 125 → 2026-12-06 132（+7）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kohulan/DECIMER-Image-Segmentation 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Kohulan/DECIMER-Image-Segmentation 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 155 --> 158
-    line [157, 156, 157, 157]
+    line [156, 157, 157]
 ```
 
-2026-11-02 157 → 2026-12-05 157（+0）
+2026-11-06 156 → 2026-12-06 157（+1）
 
 
 ---

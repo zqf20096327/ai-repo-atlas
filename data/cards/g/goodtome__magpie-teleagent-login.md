@@ -40,6 +40,18 @@
 > L10: 一个 magpie（OpenCode v1 provider）插件。装上之后，`teleagent/*` 这组模型直接出现在模型列表里，
 > L3: **把 TeleAgent（天翼 AI 星辰超级智能体）的 5 个模型接进 magpie / OpenCode。**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "goodtome/magpie-teleagent-login 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `cc88edfc4bbe` · [字段定义](../../DATASET.md)*

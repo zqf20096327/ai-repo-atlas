@@ -1,6 +1,6 @@
 # Nikhil-creat/actiongraph
 
-⭐ 4 · HTML · MIT · 推送 2026-10-20 · [GitHub](https://github.com/Nikhil-creat/actiongraph) · [官网](https://nikhil-creat.github.io/actiongraph/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把会议转写稿变成决议、行动项、负责人、期限与风险的 Agent 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

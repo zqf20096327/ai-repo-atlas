@@ -1,6 +1,6 @@
 # CilantroPU/CilantroTab
 
-⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
 
 **本地多环境指纹浏览器，供用户与 AI agent 管理隔离环境**
 
@@ -40,6 +40,18 @@
 > L5: A local multi-environment fingerprint browser client with **native support for modern encrypted proxy protocols such
 > L7: **Not just for humans — for AI agents too.** CilantroTab exposes a complete local API and CDP debugging access: an a
 > L12: - **AI agent access** — the local API covers every profile operation: create, read, update, delete, start / stop, b
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CilantroPU/CilantroTab 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-05 5 → 2026-12-06 6（+1）
 
 
 ---

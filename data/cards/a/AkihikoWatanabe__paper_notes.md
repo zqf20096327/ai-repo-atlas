@@ -1,6 +1,6 @@
 # AkihikoWatanabe/paper_notes
 
-⭐ 190 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AkihikoWatanabe/paper_notes) · [官网](https://AkihikoWatanabe.github.io/paper_notes) · 个人维护
+⭐ 190 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AkihikoWatanabe/paper_notes) · [官网](https://AkihikoWatanabe.github.io/paper_notes) · 个人维护
 
 **AI 研究论文的人工策展笔记集（GitHub Issue 形式）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AkihikoWatanabe/paper_notes 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-06"]
     y-axis "stars" 171 --> 191
-    line [176, 172, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190]
+    line [172, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 190]
 ```
 
-2026-11-02 176 → 2026-12-05 190（+14）
+2026-11-06 172 → 2026-12-06 190（+18）
 
 
 ---

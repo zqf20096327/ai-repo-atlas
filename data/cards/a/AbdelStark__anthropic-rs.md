@@ -44,13 +44,13 @@ Typed async Rust 客户端库，封装 Anthropic Messages API：结构化请求�
 
 ```mermaid
 xychart-beta
-    title "AbdelStark/anthropic-rs 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-05"]
+    title "AbdelStark/anthropic-rs 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
     y-axis "stars" 80 --> 84
-    line [82, 81, 82, 83, 83]
+    line [81, 82, 83, 83]
 ```
 
-2026-11-02 82 → 2026-12-05 83（+1）
+2026-11-06 81 → 2026-12-06 83（+2）
 
 
 ---

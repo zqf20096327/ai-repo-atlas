@@ -41,6 +41,18 @@ T-MAC 是微软发布的矩阵乘法内核库，通过查找表直接支持 int1
 > L116: ## Installation
 > L166: > **Note**: We have noticed many users attempting to evaluate T-MAC on old-gen x86 platforms. However, x86 CPUs va
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/T-MAC 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 1011 --> 1013
+    line [1012, 1012]
+```
+
+2026-12-05 1,012 → 2026-12-06 1,012（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5dcd82bf5746` · [字段定义](../../DATASET.md)*

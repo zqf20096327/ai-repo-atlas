@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SagarBiswas-MultiHAT/promptVault 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "SagarBiswas-MultiHAT/promptVault 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 30 --> 36
-    line [35, 31, 35, 35]
+    line [31, 35, 35]
 ```
 
-2026-11-02 35 → 2026-12-05 35（+0）
+2026-11-06 31 → 2026-12-06 35（+4）
 
 
 ---

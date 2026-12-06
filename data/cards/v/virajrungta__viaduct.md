@@ -1,6 +1,6 @@
 # virajrungta/viaduct
 
-⭐ 21 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/virajrungta/viaduct) · [官网](https://viaduct-pcb.github.io/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/virajrungta/viaduct) · [官网](https://viaduct-pcb.github.io/) · 个人维护
 
 **给硬件开发者的 Claude Code 插件：从一句话生成可下单的 KiCad PCB 工程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "virajrungta/viaduct 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 6 --> 22
-    line [7, 16, 19, 21]
+    title "virajrungta/viaduct 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 6 --> 26
+    line [7, 16, 19, 21, 25]
 ```
 
-2026-11-08 7 → 2026-12-05 21（+14）
+2026-11-08 7 → 2026-12-06 25（+18）
 
 
 ---

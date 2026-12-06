@@ -1,6 +1,6 @@
 # cyrus-cai/notchi
 
-⭐ 39 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护 · 中文 README
+⭐ 40 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护 · 中文 README
 
 **在 MacBook 刘海处记笔记、设提醒、问 AI 的 macOS 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cyrus-cai/notchi 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-05"]
-    y-axis "stars" 32 --> 40
-    line [35, 33, 35, 36, 37, 38, 39, 39]
+    title "cyrus-cai/notchi 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-06"]
+    y-axis "stars" 32 --> 41
+    line [33, 35, 36, 37, 38, 39, 40]
 ```
 
-2026-11-02 35 → 2026-12-05 39（+4）
+2026-11-06 33 → 2026-12-06 40（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # xyproto/algernon
 
-⭐ 3,029 · JavaScript · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
+⭐ 3,030 · JavaScript · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
 
 **给开发者的自包含单文件 Go Web 服务器，内置 Lua/多数据库/Ollama 支持**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xyproto/algernon 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06"]
     y-axis "stars" 3026 --> 3033
-    line [3032, 3031, 3032, 3031, 3030, 3028, 3027, 3028, 3029]
+    line [3031, 3032, 3031, 3030, 3028, 3027, 3028, 3029, 3030]
 ```
 
-2026-11-02 3,032 → 2026-12-05 3,029（-3）
+2026-11-06 3,031 → 2026-12-06 3,030（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # datastax/jvector
 
-⭐ 1,759 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/datastax/jvector) · [官网](https://datastax.github.io/jvector/) · 组织维护
+⭐ 1,759 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/datastax/jvector) · [官网](https://datastax.github.io/jvector/) · 组织维护
 
 **Java 嵌入式 ANN 向量搜索库，构建可磁盘检索的图索引**
 
@@ -45,12 +45,12 @@ JVector 是一个 Java 近似最近邻（ANN）向量搜索库，索引结构结
 ```mermaid
 xychart-beta
     title "datastax/jvector 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-29", "2026-12-06"]
     y-axis "stars" 1756 --> 1761
     line [1757, 1758, 1759, 1760, 1759, 1760, 1759, 1759]
 ```
 
-2026-11-02 1,757 → 2026-12-05 1,759（+2）
+2026-11-06 1,757 → 2026-12-06 1,759（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ErikBjare/are-copilots-local-yet
 
-⭐ 597 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ErikBjare/are-copilots-local-yet) · 个人维护
+⭐ 595 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ErikBjare/are-copilots-local-yet) · 个人维护
 
 **本地 LLM 代码 Copilot 工具与模型追踪清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ErikBjare/are-copilots-local-yet 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 596 --> 598
-    line [597, 597]
+    x-axis ["2026-12-03", "2026-12-06"]
+    y-axis "stars" 594 --> 598
+    line [597, 595]
 ```
 
-2026-12-03 597 → 2026-12-05 597（+0）
+2026-12-03 597 → 2026-12-06 595（-2）
 
 
 ---

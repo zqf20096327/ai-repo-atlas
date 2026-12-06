@@ -38,6 +38,18 @@ aliahmed.si 网站的源码，基于 Astro、React 与 Fumadocs 构建，改编�
 > L1: # Ali Ahmed — personal website
 > L3: Built with Astro, React and Fumadocs. Adapted from mmahad.com (Apache-2.0); see NOTICE and COPYRIGHT.md.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuantumBreakz/Ali-Ahmed 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e6a8bf29c04c` · [字段定义](../../DATASET.md)*

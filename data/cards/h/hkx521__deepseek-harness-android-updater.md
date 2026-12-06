@@ -1,6 +1,6 @@
 # hkx521/deepseek-harness-android-updater
 
-⭐ 26 · Java · MIT · 推送 2026-09-22 · [GitHub](https://github.com/hkx521/deepseek-harness-android-updater) · 个人维护 · 中文 README
+⭐ 25 · Java · MIT · 推送 2026-09-22 · [GitHub](https://github.com/hkx521/deepseek-harness-android-updater) · 个人维护 · 中文 README
 
 **把 DSH 内核打包成 APK，让 AI 通过 root/Shizuku 操作安卓手机**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hkx521/deepseek-harness-android-updater 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-25", "2026-12-05"]
+    title "hkx521/deepseek-harness-android-updater 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-25", "2026-12-06"]
     y-axis "stars" 10 --> 27
-    line [14, 11, 20, 22, 23, 25, 26, 26]
+    line [11, 20, 22, 23, 25, 26, 25]
 ```
 
-2026-11-02 14 → 2026-12-05 26（+12）
+2026-11-06 11 → 2026-12-06 25（+14）
 
 
 ---

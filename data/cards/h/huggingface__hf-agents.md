@@ -1,6 +1,6 @@
 # huggingface/hf-agents
 
-⭐ 447 · Shell · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/huggingface/hf-agents) · 组织维护
+⭐ 448 · Shell · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/huggingface/hf-agents) · 组织维护
 
 **HF CLI 扩展：检测硬件推荐模型并启动本地编码 agent**
 
@@ -45,12 +45,12 @@ huggingface 官方的 `hf` CLI 扩展：调用 llmfit 检测用户硬件并推�
 ```mermaid
 xychart-beta
     title "huggingface/hf-agents 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 441 --> 448
-    line [442, 443, 444, 445, 446, 447, 447]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 441 --> 449
+    line [442, 443, 444, 445, 446, 447, 448]
 ```
 
-2026-11-02 442 → 2026-12-05 447（+5）
+2026-11-06 442 → 2026-12-06 448（+6）
 
 
 ---

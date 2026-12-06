@@ -41,6 +41,18 @@ Lemonnetes（简称 l8s）是一个实验性原型项目，目标是让团队通
 > L12: Today Lemonnetes runs Lemonade's server on Kubernetes, on one host or several. People and their AI agents connect w
 > L14: Lemonnetes also hosts agents. Each person gets a workspace in their browser, hosted by Coder in a locked-down pod, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lemonade-sdk/lemonnetes 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-05 4 → 2026-12-06 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7444cf2af5b9` · [字段定义](../../DATASET.md)*

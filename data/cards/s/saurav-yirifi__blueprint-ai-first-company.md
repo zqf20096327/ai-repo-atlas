@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "saurav-yirifi/blueprint-ai-first-company 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-05"]
+    title "saurav-yirifi/blueprint-ai-first-company 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
     y-axis "stars" 21 --> 25
-    line [23, 22, 23, 24, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-11-02 23 → 2026-12-05 24（+1）
+2026-11-06 22 → 2026-12-06 24（+2）
 
 
 ---

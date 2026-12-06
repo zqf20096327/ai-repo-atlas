@@ -1,6 +1,6 @@
 # koukekoukej-glitch/feynman-tutor
 
-⭐ 38 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/koukekoukej-glitch/feynman-tutor) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/koukekoukej-glitch/feynman-tutor) · 个人维护 · 中文 README
 
 **基于费曼学习法的 AI 教学 Skill：让用户讲解、暴露盲点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "koukekoukej-glitch/feynman-tutor 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 31 --> 39
-    line [35, 32, 36, 37, 38, 38]
+    title "koukekoukej-glitch/feynman-tutor 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 31 --> 40
+    line [32, 36, 37, 38, 39]
 ```
 
-2026-11-02 35 → 2026-12-05 38（+3）
+2026-11-06 32 → 2026-12-06 39（+7）
 
 
 ---

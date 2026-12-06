@@ -1,6 +1,6 @@
 # Arkaya-Labs/Larch
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Arkaya-Labs/Larch) · [官网](www.larch-engine.com/) · 组织维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Arkaya-Labs/Larch) · [官网](www.larch-engine.com/) · 组织维护
 
 **本地 GPU 上的多并发 LLM 推理引擎，带桌面应用与 OpenAI 兼容 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Arkaya-Labs/Larch 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-06"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-11-29 3 → 2026-12-05 3（+0）
+2026-11-29 3 → 2026-12-06 6（+3）
 
 
 ---

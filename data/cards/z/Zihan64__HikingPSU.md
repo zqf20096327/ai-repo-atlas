@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zihan64/HikingPSU 星数(近 3 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-12-05"]
-    y-axis "stars" 2 --> 5
-    line [4, 3, 3]
+    title "Zihan64/HikingPSU 星数(近 2 点)"
+    x-axis ["2026-11-01", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
 ```
 
-2026-10-31 4 → 2026-12-05 3（-1）
+2026-11-01 3 → 2026-12-06 3（+0）
 
 
 ---

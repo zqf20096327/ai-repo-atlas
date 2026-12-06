@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-from-your-Phone
 
-⭐ 4 · JavaScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/the-aSak/ComfyUI-from-your-Phone) · 个人维护
+⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/the-aSak/ComfyUI-from-your-Phone) · 个人维护
 
 **通过 Tailscale 在手机上远程运行 ComfyUI 工作流**
 
@@ -39,6 +39,18 @@
 
 > L31: It is a ComfyUI custom node with the phone app built in. Nothing else to install on the PC.
 > L92: - ComfyUI on a PC (tested with ComfyUI portable on Windows).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "the-aSak/ComfyUI-from-your-Phone 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-05 4 → 2026-12-06 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nemke82/colab-serve
 
-⭐ 3 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nemke82/colab-serve) · [官网](https://nemke82.github.io/colab-serve/) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nemke82/colab-serve) · [官网](https://nemke82.github.io/colab-serve/) · 个人维护
 
 **一条命令租用 Colab GPU 并在本地提供 OpenAI/Anthropic 兼容 LLM 端点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nemke82/colab-serve 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-05 3（+0）
+2026-12-04 3 → 2026-12-06 3（+0）
 
 
 ---

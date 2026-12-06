@@ -1,10 +1,10 @@
 # ashhart/TensorFold
 
-⭐ 2,606 · Zig · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,620 · Zig · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
-**用 Zig 二进制在 Metal/CUDA 上伺服语言模型的推理引擎**
+**Zig 单二进制 LLM 推理服务引擎，支持 Metal 与 CUDA**
 
-TensorFold 以单一 Zig 二进制在 Apple Silicon 与 NVIDIA GPU 上运行并伺服语言模型：读取检查点、对请求分词、直接执行 Metal 或 CUDA 内核，无需 Python 或 MLX 环境。提供 OpenAI 风格的 chat/completions、completions、Responses 与 Anthropic Messages API 端点，内置 tensorfold chat 终端聊天命令。macOS 走 Homebrew 安装，Linux 需 glibc 2.28+ 与 NVIDIA 驱动 R580+，Windows 需 Zig 与 CUDA 13.0 从源码构建。模型权重有各自许可。
+用 Zig 编写的语言模型推理与服务引擎：读取 checkpoint、对请求分词，并直接运行 Metal 或 CUDA kernel，在 Apple Silicon 与 NVIDIA GPU 上提供模型服务，不依赖 Python 或 MLX。提供 OpenAI 风格 chat/completions、completions、Responses 与 Anthropic Messages API，附带 tensorfold chat 终端聊天命令与 Mac 应用。Windows 需 Zig 0.17.0 与 CUDA 13.0 从源码构建。以 Apache-2.0 许可发布，模型权重有各自许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TensorFold 以单一 Zig 二进制在 Apple Silicon 与 NVIDIA GPU 上运行并�
 
 ## 能力要点
 
-- 单 Zig 二进制伺服，无 Python/MLX 依赖
-- API 同时提供 chat/completions、completions、Responses 与 Anthropic Messages 端点
-- tensorfold chat 一条命令启动伺服、流式回复并在结束后停止服务
-- 实验性 Living Weights：向运行中的模型权重注入新事实
+- Zig 单二进制服务，无需 Python 或 MLX 安装
+- 直接运行 Metal/CUDA kernel，覆盖 Apple Silicon 与 NVIDIA GPU
+- API 同时提供 chat/completions、Responses 与 Anthropic Messages 格式
+- 实验性 Living Weights：向运行中的模型权重写入新事实
 
 ## 适用场景
 
-- 在 Apple Silicon 或 NVIDIA GPU 上本地伺服语言模型
-- 为 Claude Code 等客户端提供可指向的本地推理服务
-- 脚本中通过一条命令与本地模型对话获取回复
+- 在 Mac 上用 brew 一条命令拉起本地模型服务并测试推理
+- 为本地代码代理（如 Claude Code）提供可缓存的本地推理端点
+- 在 NVIDIA GPU 服务器上以 bearer 凭证方式提供模型 API
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ TensorFold 以单一 Zig 二进制在 Apple Silicon 与 NVIDIA GPU 上运行并�
 ```mermaid
 xychart-beta
     title "ashhart/TensorFold 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 1350 --> 2720
-    line [1585, 1464, 1698, 1727, 1790, 1913, 2072, 2127, 2253, 2283, 2314, 2326, 2344, 2356, 2368, 2376, 2388, 2431, 2480, 2507, 2522, 2533, 2553, 2578, 2595, 2606]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 1349 --> 2735
+    line [1464, 1698, 1727, 1790, 1913, 2072, 2127, 2253, 2283, 2314, 2326, 2344, 2356, 2368, 2376, 2388, 2431, 2480, 2507, 2522, 2533, 2553, 2578, 2595, 2606, 2620]
 ```
 
-2026-11-02 1,585 → 2026-12-05 2,606（+1,021）
+2026-11-06 1,464 → 2026-12-06 2,620（+1,156）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5cda3c178153` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `51e018ede30a` · [字段定义](../../DATASET.md)*

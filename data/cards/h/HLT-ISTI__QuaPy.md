@@ -1,6 +1,6 @@
 # HLT-ISTI/QuaPy
 
-⭐ 73 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/HLT-ISTI/QuaPy) · 组织维护
+⭐ 73 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/HLT-ISTI/QuaPy) · 组织维护
 
 **Python 量化学习框架：估计样本中的类别占比**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HLT-ISTI/QuaPy 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-02 73 → 2026-12-05 73（+0）
+2026-11-06 73 → 2026-12-06 73（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tkalevra/SuperPowersWUI 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
-    y-axis "stars" 62 --> 66
-    line [63, 65, 64, 64]
+    title "tkalevra/SuperPowersWUI 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    y-axis "stars" 63 --> 66
+    line [65, 64, 64]
 ```
 
-2026-11-02 63 → 2026-12-05 64（+1）
+2026-11-06 65 → 2026-12-06 64（-1）
 
 
 ---

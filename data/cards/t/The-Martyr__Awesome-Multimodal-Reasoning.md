@@ -1,6 +1,6 @@
 # The-Martyr/Awesome-Multimodal-Reasoning
 
-⭐ 110 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/The-Martyr/Awesome-Multimodal-Reasoning) · 个人维护
+⭐ 111 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/The-Martyr/Awesome-Multimodal-Reasoning) · 个人维护
 
 **面向科研者的多模态 LLM 推理与生成论文清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Martyr/Awesome-Multimodal-Reasoning 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 105 --> 111
-    line [107, 106, 107, 108, 109, 110, 110]
+    title "The-Martyr/Awesome-Multimodal-Reasoning 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-06"]
+    y-axis "stars" 105 --> 112
+    line [106, 107, 108, 109, 110, 111]
 ```
 
-2026-11-02 107 → 2026-12-05 110（+3）
+2026-11-06 106 → 2026-12-06 111（+5）
 
 
 ---

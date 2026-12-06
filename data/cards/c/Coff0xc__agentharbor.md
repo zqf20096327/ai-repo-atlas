@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Coff0xc/agentharbor 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-05"]
+    title "Coff0xc/agentharbor 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-02 3 → 2026-12-05 4（+1）
+2026-12-02 3 → 2026-12-06 4（+1）
 
 
 ---

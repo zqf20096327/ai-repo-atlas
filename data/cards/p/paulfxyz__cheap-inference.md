@@ -1,6 +1,6 @@
 # paulfxyz/cheap-inference
 
-⭐ 21 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulfxyz/cheap-inference) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/paulfxyz/cheap-inference) · 个人维护
 
 **40 个零依赖 Python 工具与 18 章指南：削减 LLM token 成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "paulfxyz/cheap-inference 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 2 --> 22
-    line [3, 14, 18, 21]
+    title "paulfxyz/cheap-inference 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 1 --> 25
+    line [3, 14, 18, 21, 23]
 ```
 
-2026-12-02 3 → 2026-12-05 21（+18）
+2026-12-02 3 → 2026-12-06 23（+20）
 
 
 ---

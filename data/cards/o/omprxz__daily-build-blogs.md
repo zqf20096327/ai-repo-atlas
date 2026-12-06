@@ -46,13 +46,13 @@ Node.js/React 自托管的内容发布平台：自动抓取 RSS 源、SHA-256 �
 
 ```mermaid
 xychart-beta
-    title "omprxz/daily-build-blogs 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    title "omprxz/daily-build-blogs 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-05", "2026-12-06"]
     y-axis "stars" 4 --> 12
-    line [5, 11, 10]
+    line [5, 11, 10, 10]
 ```
 
-2026-11-02 5 → 2026-12-05 10（+5）
+2026-11-02 5 → 2026-12-06 10（+5）
 
 
 ---

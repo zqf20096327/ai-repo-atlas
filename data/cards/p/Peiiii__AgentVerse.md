@@ -1,6 +1,6 @@
 # Peiiii/AgentVerse
 
-⭐ 319 · TypeScript · MIT · 推送 2026-01-27 · [GitHub](https://github.com/Peiiii/AgentVerse) · [官网](https://agent.dimstack.com) · 个人维护 · 中文 README
+⭐ 320 · TypeScript · MIT · 推送 2026-01-27 · [GitHub](https://github.com/Peiiii/AgentVerse) · [官网](https://agent.dimstack.com) · 个人维护 · 中文 README
 
 **多 AI 专家协作对话的开源平台：多角色自主讨论解决问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Peiiii/AgentVerse 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 316 --> 320
-    line [318, 317, 318, 319, 319]
+    x-axis ["2026-11-06", "2026-11-18", "2026-11-21", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 316 --> 321
+    line [318, 317, 318, 319, 320]
 ```
 
-2026-11-02 318 → 2026-12-05 319（+1）
+2026-11-06 318 → 2026-12-06 320（+2）
 
 
 ---

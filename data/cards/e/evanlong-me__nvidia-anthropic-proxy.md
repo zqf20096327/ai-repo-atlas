@@ -1,6 +1,6 @@
 # evanlong-me/nvidia-anthropic-proxy
 
-⭐ 39 · JavaScript · MIT · 推送 2026-08-08 · [GitHub](https://github.com/evanlong-me/nvidia-anthropic-proxy) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/evanlong-me/nvidia-anthropic-proxy) · 个人维护 · 中文 README
 
 **让 Claude Code 使用 NVIDIA NIM 模型的 Cloudflare Worker 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "evanlong-me/nvidia-anthropic-proxy 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-11-02 40 → 2026-12-05 39（-1）
+2026-11-06 40 → 2026-12-06 39（-1）
 
 
 ---

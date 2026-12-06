@@ -1,6 +1,6 @@
 # reshaprio/reshapr.io
 
-⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/reshaprio/reshapr.io) · [官网](https://reshapr.io/) · 组织维护
+⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/reshaprio/reshapr.io) · [官网](https://reshapr.io/) · 组织维护
 
 **reShapr 产品文档网站的构建与贡献指南（Docusaurus）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "reshaprio/reshapr.io 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-11", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-02 10 → 2026-12-05 11（+1）
+2026-11-06 10 → 2026-12-06 11（+1）
 
 
 ---

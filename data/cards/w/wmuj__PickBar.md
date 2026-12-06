@@ -41,6 +41,18 @@
 > L30: **轻划 · PickBar** 基于 **Tauri v2（Rust 原生底层 + 系统自带 WebView）** 从零构建，只专注一件事——**把全局划词、截图识图、云端神经朗读与独立查词做到极致轻、极致快、开箱即用**：
 > L33: - **既支持免 API Key 的豆包官方页内直扫**，也支持一键切换 **火山方舟 / DeepSeek / OpenAI / 本地 Ollama**；
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wmuj/PickBar 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-05 8 → 2026-12-06 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7ef73ed65791` · [字段定义](../../DATASET.md)*

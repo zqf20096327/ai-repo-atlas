@@ -1,6 +1,6 @@
 # okimesem1983/blender-ai-mcp-addon
 
-⭐ 208 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/okimesem1983/blender-ai-mcp-addon) · 个人维护 · 中文 README
+⭐ 878 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/okimesem1983/blender-ai-mcp-addon) · 个人维护 · 中文 README
 
 **给 Blender 用户的 AI 助手插件：对话式场景操作与内置 MCP 服务器**
 
@@ -41,6 +41,18 @@
 > L5: **An AI assistant for Blender that can inspect your scene, build objects, edit materials, find assets and carry out 
 > L31: |**Built-in MCP server**|Connect OpenCode and other clients supporting authenticated Streamable HTTP MCP.|
 > L49: Supported connections include **OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen, Ollama and custo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okimesem1983/blender-ai-mcp-addon 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 141 --> 945
+    line [208, 878]
+```
+
+2026-12-05 208 → 2026-12-06 878（+670）
 
 
 ---

@@ -1,6 +1,6 @@
 # apache/skywalking-mcp
 
-⭐ 43 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/apache/skywalking-mcp) · [官网](https://skywalking.apache.org/) · 组织维护
+⭐ 43 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/apache/skywalking-mcp) · [官网](https://skywalking.apache.org/) · 组织维护
 
 **让 AI agent 查询 SkyWalking APM 数据的 MCP 服务器**
 
@@ -44,13 +44,13 @@ Apache SkyWalking 官方的 Model Context Protocol (MCP) 服务器，用 Go 编�
 
 ```mermaid
 xychart-beta
-    title "apache/skywalking-mcp 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-05"]
+    title "apache/skywalking-mcp 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-06"]
     y-axis "stars" 38 --> 44
-    line [40, 39, 41, 42, 43, 43]
+    line [39, 41, 42, 43, 43]
 ```
 
-2026-11-02 40 → 2026-12-05 43（+3）
+2026-11-06 39 → 2026-12-06 43（+4）
 
 
 ---

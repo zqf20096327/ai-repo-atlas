@@ -1,6 +1,6 @@
 # neoneye/arc-notes
 
-⭐ 89 · MIT · 推送 2025-12-09 · [GitHub](https://github.com/neoneye/arc-notes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **关于 ARC（抽象与推理语料库）的个人笔记文集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

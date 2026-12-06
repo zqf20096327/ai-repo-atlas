@@ -1,6 +1,6 @@
 # spring-ai-community/spring-ai-agentcore
 
-⭐ 74 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/spring-ai-community/spring-ai-agentcore) · 组织维护
+⭐ 74 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/spring-ai-community/spring-ai-agentcore) · 组织维护
 
 **将 Amazon Bedrock AgentCore 接入 Spring AI 的 Java SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spring-ai-community/spring-ai-agentcore 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-06"]
     y-axis "stars" 69 --> 75
     line [70, 72, 73, 74, 74]
 ```
 
-2026-11-02 70 → 2026-12-05 74（+4）
+2026-11-06 70 → 2026-12-06 74（+4）
 
 
 ---

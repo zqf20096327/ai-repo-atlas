@@ -1,6 +1,6 @@
 # 09omerdgn-droid/api-model-playground-cookbook
 
-⭐ 116 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/09omerdgn-droid/api-model-playground-cookbook) · 个人维护
+⭐ 116 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/09omerdgn-droid/api-model-playground-cookbook) · 个人维护
 
 **多模型 API 编排模式合集：跨主流模型集成的配方文档**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "09omerdgn-droid/api-model-playground-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-05"]
+    title "09omerdgn-droid/api-model-playground-cookbook 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-06"]
     y-axis "stars" 114 --> 117
-    line [115, 116, 115, 116, 116]
+    line [116, 115, 116, 116]
 ```
 
-2026-11-02 115 → 2026-12-05 116（+1）
+2026-11-06 116 → 2026-12-06 116（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vllm-project/perf-eval
 
-⭐ 20 · Python · 推送 2026-11-24 · [GitHub](https://github.com/vllm-project/perf-eval) · 组织维护
+⭐ 20 · Python · 推送 2026-12-05 · [GitHub](https://github.com/vllm-project/perf-eval) · 组织维护
 
 **vLLM 的性能基准与准确率评测工作负载仓库**
 
@@ -46,12 +46,12 @@ vLLM 项目维护的评测仓库：以 workloads/ 下的 YAML 配方定义 (模�
 ```mermaid
 xychart-beta
     title "vllm-project/perf-eval 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-04", "2026-12-06"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-11-02 17 → 2026-12-05 20（+3）
+2026-11-06 17 → 2026-12-06 20（+3）
 
 
 ---

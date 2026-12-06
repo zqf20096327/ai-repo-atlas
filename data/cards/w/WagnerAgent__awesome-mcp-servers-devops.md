@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "WagnerAgent/awesome-mcp-servers-devops 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-05"]
+    title "WagnerAgent/awesome-mcp-servers-devops 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-12-06"]
     y-axis "stars" 96 --> 101
-    line [99, 97, 99, 100, 100]
+    line [97, 99, 100, 100]
 ```
 
-2026-11-02 99 → 2026-12-05 100（+1）
+2026-11-06 97 → 2026-12-06 100（+3）
 
 
 ---

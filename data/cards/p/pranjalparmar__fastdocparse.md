@@ -1,6 +1,6 @@
 # pranjalparmar/fastdocparse
 
-⭐ 12 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/pranjalparmar/fastdocparse) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/pranjalparmar/fastdocparse) · 个人维护
 
 **从半结构化文档提取结构化数据的 Python 库，逐字段溯源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pranjalparmar/fastdocparse 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-02 12 → 2026-12-05 12（+0）
+2026-11-06 12 → 2026-12-06 13（+1）
 
 
 ---

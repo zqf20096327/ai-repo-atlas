@@ -1,6 +1,6 @@
 # VanshGupta18/Forsyt
 
-⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VanshGupta18/Forsyt) · [官网](https://forsyt.vercel.app) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/VanshGupta18/Forsyt) · [官网](https://forsyt.vercel.app) · 个人维护
 
 **面向印度市场的每日地缘政治风险指数与仪表盘平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VanshGupta18/Forsyt 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-02 10 → 2026-12-05 11（+1）
+2026-11-06 10 → 2026-12-06 11（+1）
 
 
 ---

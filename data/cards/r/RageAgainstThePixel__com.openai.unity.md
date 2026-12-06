@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RageAgainstThePixel/com.openai.unity 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-28", "2026-12-05"]
+    title "RageAgainstThePixel/com.openai.unity 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-28", "2026-12-05", "2026-12-06"]
     y-axis "stars" 595 --> 599
-    line [598, 597, 596]
+    line [598, 597, 596, 596]
 ```
 
-2026-11-02 598 → 2026-12-05 596（-2）
+2026-11-06 598 → 2026-12-06 596（-2）
 
 
 ---

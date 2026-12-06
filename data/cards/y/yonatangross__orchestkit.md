@@ -1,10 +1,10 @@
 # yonatangross/orchestkit
 
-⭐ 315 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
+⭐ 317 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
 
-**为 Claude Code 等编码代理提供技能、子代理与钩子的插件包**
+**为 Claude Code 等编码 agent 提供 114 技能、36 agent、162 hook 的插件包**
 
-MIT 许可的开源插件市场：面向 Claude Code、Cursor、Codex 等 8 个编码代理宿主，提供 81 个核心技能（FastAPI、React 19、测试、安全、数据库设计等）、33 个可选参考技能（RAG、LangGraph、MCP）、36 个专家子代理与 162 个生命周期钩子（预提交检查、git 保护、质量门）。钩子写入本地 JSONL 事件与遥测日志，默认无远程同步；推荐但自带不了的 Context7 MCP 服务器需用户自行配置。按宿主支持矩阵给出各安装通道。
+OrchestKit 是面向编码 agent 的开源（MIT）插件集合，为 Claude Code、Cursor、Codex 等 8 个宿主提供 skills（工作流、FastAPI、React 19、测试、安全、数据库设计）与专家 agent（后端架构、安全审计等），并在 Claude Code 中通过 162 个 hook 实现提交前检查、git 保护与质量门控。核心定位是给 agent 注入持久化的工程模式知识，避免每次会话重复解释技术栈。要求宿主为较新版本；Context7 MCP 服务器是 31 个 agent 的前置条件，但需用户自行配置。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ MIT 许可的开源插件市场：面向 Claude Code、Cursor、Codex 等 8 个�
 
 ## 能力要点
 
-- 114 技能、36 子代理、162 钩子，按宿主支持矩阵区分功能覆盖
-- 钩子跨 32 个生命周期事件，覆盖密钥写入阻断、git 安全、文件大小限制
-- 数据写入本地文件，无编译进产品的远程端点，遥测默认关闭
-- 提供 Claude Code 插件市场、Cursor 插件、npx skills.sh 三类安装通道
+- 114 个按需加载的 skills 与 36 个专家 agent
+- 162 个 hook 覆盖 32 个生命周期事件（密钥写入拦截、git 安全、质量门控）
+- 支持 8 个宿主（Claude Code/Cursor/Codex/Devin 等）并提供各宿主支持矩阵
+- /ork:setup 向导扫描仓库并写入 MCP 配置
 
 ## 适用场景
 
-- 让 Claude Code 跨会话记住项目的技术栈与编码模式
-- 为编码代理加装预提交质量门与 git 保护钩子
-- 按宿主（Cursor/Codex/Devin 等）选择性安装技能包
+- 让 Claude Code 持久记住我的技术栈与编码规范
+- 在提交前自动跑测试并拦截违规提交
+- 为编码 agent 配置 RAG、LangGraph、MCP 等参考技能
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: OrchestKit is free and open source (MIT, no account): skills and agents for Claude Code, Cursor, Codex and five mor
-> L41: |Claude Code|81 + 33 ork-extras|36|162|plugin (CLI)|Claude Code 2.1.332 or newer|
 > L107: |** 114 Skills**|81 in core `ork` (workflows, FastAPI, React 19, testing, security, database design) and 33 opt-in
 
 ## 星数曲线
@@ -46,13 +45,13 @@ MIT 许可的开源插件市场：面向 Claude Code、Cursor、Codex 等 8 个�
 ```mermaid
 xychart-beta
     title "yonatangross/orchestkit 星数(近 14 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 297 --> 316
-    line [300, 298, 300, 301, 302, 303, 304, 305, 306, 309, 311, 312, 313, 315]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 297 --> 318
+    line [298, 300, 301, 302, 303, 304, 305, 306, 309, 311, 312, 313, 315, 317]
 ```
 
-2026-11-02 300 → 2026-12-05 315（+15）
+2026-11-06 298 → 2026-12-06 317（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `85f0241554f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ab0980e03b40` · [字段定义](../../DATASET.md)*

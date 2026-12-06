@@ -1,6 +1,6 @@
 # iterative/studio-support
 
-⭐ 17 · 推送 2026-03-17 · [GitHub](https://github.com/iterative/studio-support) · [官网](https://studio.iterative.ai) · 组织维护
+⭐ 16 · 推送 2026-03-17 · [GitHub](https://github.com/iterative/studio-support) · [官网](https://studio.iterative.ai) · 组织维护
 
 **DVC Studio 的问题反馈与讨论收集仓库**
 
@@ -43,12 +43,12 @@ iterative 组织下的支持类仓库：不含源代码，专门用于收集用�
 ```mermaid
 xychart-beta
     title "iterative/studio-support 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 17 → 2026-12-06 16（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L67: You need uv. The server is started by your MCP client; there is
 > L10: ## Tools
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "burakdirin/mysqldb-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4a1173763d73` · [字段定义](../../DATASET.md)*

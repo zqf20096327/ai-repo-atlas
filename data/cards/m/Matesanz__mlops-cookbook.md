@@ -45,12 +45,12 @@ Codespace Academy 数据科学训练营模块的配套教学文档仓库，讲�
 ```mermaid
 xychart-beta
     title "Matesanz/mlops-cookbook 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-04 13 → 2026-12-05 13（+0）
+2026-12-04 13 → 2026-12-06 13（+0）
 
 
 ---

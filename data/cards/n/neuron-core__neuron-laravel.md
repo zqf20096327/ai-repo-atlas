@@ -1,6 +1,6 @@
 # neuron-core/neuron-laravel
 
-⭐ 124 · PHP · MIT · 推送 2026-11-17 · [GitHub](https://github.com/neuron-core/neuron-laravel) · [官网](https://docs.neuron-ai.dev/) · 组织维护
+⭐ 125 · PHP · MIT · 推送 2026-11-17 · [GitHub](https://github.com/neuron-core/neuron-laravel) · [官网](https://docs.neuron-ai.dev/) · 组织维护
 
 **Neuron AI 的 Laravel SDK，现计划归档**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "neuron-core/neuron-laravel 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-05"]
-    y-axis "stars" 121 --> 125
-    line [123, 122, 123, 124, 124]
+    title "neuron-core/neuron-laravel 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-06"]
+    y-axis "stars" 121 --> 126
+    line [122, 123, 124, 125]
 ```
 
-2026-11-02 123 → 2026-12-05 124（+1）
+2026-11-06 122 → 2026-12-06 125（+3）
 
 
 ---

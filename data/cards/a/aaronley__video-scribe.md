@@ -1,6 +1,6 @@
 # aaronley/video-scribe
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/aaronley/video-scribe) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/aaronley/video-scribe) · 个人维护 · 中文 README
 
 **把屏幕录像和文档照片提取为结构化文档的 Python 工具**
 
@@ -45,12 +45,12 @@ Video-Scribe 从任意时长的屏幕录像（MP4/MKV/MOV/WebM）、有序照片
 ```mermaid
 xychart-beta
     title "aaronley/video-scribe 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    x-axis ["2026-12-04", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-05 3（+0）
+2026-12-04 3 → 2026-12-06 3（+0）
 
 
 ---

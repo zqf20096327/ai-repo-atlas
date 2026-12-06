@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 0 --> 125
-    line [6, 19, 30, 47, 64, 94, 106, 115]
+    line [6, 19, 30, 47, 64, 94, 106, 115, 115]
 ```
 
-2026-11-26 6 → 2026-12-05 115（+109）
+2026-11-26 6 → 2026-12-06 115（+109）
 
 
 ---

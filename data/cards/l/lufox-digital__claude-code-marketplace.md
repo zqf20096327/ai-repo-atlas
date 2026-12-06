@@ -1,6 +1,6 @@
 # lufox-digital/claude-code-marketplace
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/lufox-digital/claude-code-marketplace) · [官网](https://lufox-digital.github.io/claude-code-marketplace/) · 组织维护
+⭐ 98 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lufox-digital/claude-code-marketplace) · [官网](https://lufox-digital.github.io/claude-code-marketplace/) · 组织维护
 
 **面向 AI 编码 agent 的技能目录市场（41 条条目）**
 
@@ -39,6 +39,18 @@
 
 > L5: 41 curated catalog entries for TYPO3, PHP, Go, Docker, Jira, model checking, security, and documentation. Each entry
 > L16: **Agentic Skills** are portable packages of procedural knowledge that work across any AI coding agent supporting th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lufox-digital/claude-code-marketplace 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 97 --> 99
+    line [98, 98]
+```
+
+2026-12-05 98 → 2026-12-06 98（+0）
 
 
 ---

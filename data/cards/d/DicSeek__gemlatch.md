@@ -1,6 +1,6 @@
 # DicSeek/gemlatch
 
-⭐ 49 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
+⭐ 59 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
 **把 Gemini 网页端变成本地编码代理或零令牌子代理的 Rust 网关**
 
@@ -45,13 +45,13 @@ GemLatch 是一个单二进制 Rust 网关，通过 Google 官方 Developer Mode
 
 ```mermaid
 xychart-beta
-    title "DicSeek/gemlatch 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 10 --> 52
-    line [13, 26, 42, 49]
+    title "DicSeek/gemlatch 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 63
+    line [13, 26, 42, 49, 59]
 ```
 
-2026-12-02 13 → 2026-12-05 49（+36）
+2026-12-02 13 → 2026-12-06 59（+46）
 
 
 ---

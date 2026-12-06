@@ -1,6 +1,6 @@
 # manticore-projects/aurscan
 
-⭐ 165 · Go · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/manticore-projects/aurscan) · [官网](https://manticore-projects.com/aurscan/README.html) · 组织维护
+⭐ 165 · Go · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/manticore-projects/aurscan) · [官网](https://manticore-projects.com/aurscan/README.html) · 组织维护
 
 **安装前用 LLM 扫描 AUR 包构建脚本的恶意代码检测器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manticore-projects/aurscan 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06"]
     y-axis "stars" 158 --> 167
-    line [160, 159, 161, 162, 163, 164, 165, 166, 165]
+    line [159, 161, 162, 163, 164, 165, 166, 165, 165]
 ```
 
-2026-11-02 160 → 2026-12-05 165（+5）
+2026-11-06 159 → 2026-12-06 165（+6）
 
 
 ---

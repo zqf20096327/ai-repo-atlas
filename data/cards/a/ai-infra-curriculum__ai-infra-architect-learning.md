@@ -45,12 +45,12 @@ AI Career Curriculum 生态的 Level 3 学习仓库，面向具备 5-8 年经验
 ```mermaid
 xychart-beta
     title "ai-infra-curriculum/ai-infra-architect-learning 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-02 14 → 2026-12-05 15（+1）
+2026-11-06 14 → 2026-12-06 15（+1）
 
 
 ---

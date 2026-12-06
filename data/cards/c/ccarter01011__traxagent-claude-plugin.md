@@ -1,6 +1,6 @@
 # ccarter01011/traxagent-claude-plugin
 
-⭐ 250 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 组织维护
+⭐ 249 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 组织维护
 
 **让 AI 助手回答团队 AI 开销与省钱建议的只读 MCP 服务器**
 
@@ -45,12 +45,12 @@ TraxAgent 聚合 Anthropic、OpenAI、Gemini API 及 Claude Code、Codex、Curso
 ```mermaid
 xychart-beta
     title "ccarter01011/traxagent-claude-plugin 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
     y-axis "stars" 57 --> 269
-    line [74, 137, 136, 173, 171, 170, 252, 250, 250]
+    line [74, 137, 136, 173, 171, 170, 252, 250, 249]
 ```
 
-2026-11-21 74 → 2026-12-05 250（+176）
+2026-11-21 74 → 2026-12-06 249（+175）
 
 
 ---

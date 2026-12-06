@@ -44,13 +44,13 @@ VictoriaMetrics 官方维护的 Model Context Protocol（MCP）服务器实现�
 
 ```mermaid
 xychart-beta
-    title "VictoriaMetrics/mcp-victoriatraces 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    title "VictoriaMetrics/mcp-victoriatraces 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-25", "2026-12-06"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 20]
 ```
 
-2026-11-02 18 → 2026-12-05 20（+2）
+2026-11-06 19 → 2026-12-06 20（+1）
 
 
 ---

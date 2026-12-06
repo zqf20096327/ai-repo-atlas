@@ -1,6 +1,6 @@
 # Vinay-Umrethe/heretic
 
-⭐ 639 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
+⭐ 678 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Vinay-Umrethe/heretic) · [官网](https://heretic-project.org) · 个人维护
 
 **面向本地模型用户的免训练 LLM 行为修改工具**
 
@@ -40,6 +40,18 @@
 > L7: ### Training-free language model modification
 > L30: language models. It does not perform expensive training; rather, it uses
 > L136: `modifier.py`) with a TPE-based hyperparameter optimizer
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vinay-Umrethe/heretic 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 636 --> 681
+    line [639, 678]
+```
+
+2026-12-05 639 → 2026-12-06 678（+39）
 
 
 ---

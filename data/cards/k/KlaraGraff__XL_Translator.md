@@ -1,6 +1,6 @@
 # KlaraGraff/XL_Translator
 
-⭐ 40 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/KlaraGraff/XL_Translator) · [官网](https://github.com/KlaraGraff/XL_Translator/releases/latest) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KlaraGraff/XL_Translator) · [官网](https://github.com/KlaraGraff/XL_Translator/releases/latest) · 个人维护 · 中文 README
 
 **面向桌面用户的 LLM 文档翻译应用：批量翻译 Excel/Word/PDF/CAD 图纸，双语对照输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KlaraGraff/XL_Translator 星数(近 14 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-05"]
-    y-axis "stars" 10 --> 42
-    line [12, 15, 21, 28, 29, 30, 31, 32, 33, 35, 36, 37, 39, 40]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 13 --> 43
+    line [15, 21, 28, 29, 30, 31, 32, 33, 35, 36, 37, 39, 40, 41]
 ```
 
-2026-10-31 12 → 2026-12-05 40（+28）
+2026-11-01 15 → 2026-12-06 41（+26）
 
 
 ---

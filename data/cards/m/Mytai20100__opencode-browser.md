@@ -1,6 +1,6 @@
 # Mytai20100/opencode-browser
 
-⭐ 15 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/Mytai20100/opencode-browser) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/Mytai20100/opencode-browser) · 个人维护
 
 **Chrome 自动化 MCP 服务器：让 AI agent 远程操控浏览器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mytai20100/opencode-browser 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-14", "2026-12-05"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-06", "2026-11-14", "2026-12-06"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-02 14 → 2026-12-05 15（+1）
+2026-11-06 14 → 2026-12-06 16（+2）
 
 
 ---

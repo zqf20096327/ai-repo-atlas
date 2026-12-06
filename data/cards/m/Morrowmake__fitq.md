@@ -1,6 +1,6 @@
 # Morrowmake/fitq
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
 
 **面向大模型权重的开放量化格式规范及参考解码器**
 
@@ -44,13 +44,13 @@ FITQ 是面向稠密与 MoE 大语言模型的开放权重格式规范（CC BY 4
 
 ```mermaid
 xychart-beta
-    title "Morrowmake/fitq 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
-    y-axis "stars" 19 --> 36
-    line [20, 35]
+    title "Morrowmake/fitq 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 19 --> 39
+    line [20, 35, 38]
 ```
 
-2026-12-04 20 → 2026-12-05 35（+15）
+2026-12-04 20 → 2026-12-06 38（+18）
 
 
 ---

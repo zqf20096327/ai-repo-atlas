@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "izll/agent-session-manager-desktop 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "izll/agent-session-manager-desktop 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 26 --> 31
-    line [29, 27, 30, 30]
+    line [27, 30, 30]
 ```
 
-2026-11-02 29 → 2026-12-05 30（+1）
+2026-11-06 27 → 2026-12-06 30（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # liu-ziting/ThinkFlowAI
 
-⭐ 173 · Vue · 推送 2026-02-06 · [GitHub](https://github.com/liu-ziting/ThinkFlowAI) · [官网](https://thinkflow-ai.lz-t.top) · 个人维护 · 中文 README
+⭐ 172 · Vue · 推送 2026-02-06 · [GitHub](https://github.com/liu-ziting/ThinkFlowAI) · [官网](https://thinkflow-ai.lz-t.top) · 个人维护 · 中文 README
 
 **输入一个想法，AI 扩展为可交互浏览的知识图谱的 Web 工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liu-ziting/ThinkFlowAI 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 171 --> 174
-    line [172, 173, 173]
+    line [172, 173, 172]
 ```
 
-2026-11-02 172 → 2026-12-05 173（+1）
+2026-11-06 172 → 2026-12-06 172（+0）
 
 
 ---

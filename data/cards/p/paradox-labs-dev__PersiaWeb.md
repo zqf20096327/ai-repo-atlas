@@ -1,6 +1,6 @@
 # paradox-labs-dev/PersiaWeb
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/paradox-labs-dev/PersiaWeb) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/paradox-labs-dev/PersiaWeb) · 个人维护
 
 **面向波斯语用户的 Chrome/Edge 浏览器扩展：RTL 修正+波斯语工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "paradox-labs-dev/PersiaWeb 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-28", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-05 3（+0）
+2026-11-28 3 → 2026-12-06 3（+0）
 
 
 ---

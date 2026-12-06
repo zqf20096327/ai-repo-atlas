@@ -46,12 +46,12 @@ Nuxeo Platform 的 AI 核心插件，提供 3 个包：nuxeo-ai-core（核心接
 ```mermaid
 xychart-beta
     title "nuxeo/nuxeo-ai 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

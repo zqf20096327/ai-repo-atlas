@@ -1,6 +1,6 @@
 # AnniiGCP/Aniket-Portfolio
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/AnniiGCP/Aniket-Portfolio) · [官网](https://aniketyadav.tech) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AnniiGCP/Aniket-Portfolio) · [官网](https://aniketyadav.tech) · 个人维护
 
 **开发者的个人作品集网站模板：展示项目、经历与技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AnniiGCP/Aniket-Portfolio 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-12-05"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-12-06"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-14 3 → 2026-12-05 4（+1）
+2026-11-14 3 → 2026-12-06 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ratnesh-181998/LLMOps-and-AIOps-Work
 
-⭐ 29 · MIT · 推送 2026-05-16 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
+⭐ 30 · MIT · 推送 2026-05-16 · [GitHub](https://github.com/Ratnesh-181998/LLMOps-and-AIOps-Work) · [官网](https://github.com/DataExpert-io/ai-engineer-handbook) · 个人维护
 
 **个人 AI 工程师作品集：10 个 GenAI/LLMOps 项目索引**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Ratnesh-181998/LLMOps-and-AIOps-Work 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05"]
-    y-axis "stars" 23 --> 30
-    line [26, 24, 27, 28, 29]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 23 --> 31
+    line [24, 27, 28, 29, 30]
 ```
 
-2026-11-02 26 → 2026-12-05 29（+3）
+2026-11-06 24 → 2026-12-06 30（+6）
 
 
 ---

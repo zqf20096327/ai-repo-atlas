@@ -1,6 +1,6 @@
 # namanbnsl/eduvids
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/namanbnsl/eduvids) · [官网](https://eduvids.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/namanbnsl/eduvids) · [官网](https://eduvids.app) · 个人维护
 
 **输入主题即可生成 Manim 旁白动画教学视频**
 
@@ -44,13 +44,13 @@ Web 应用：用户输入主题后，系统用 LLM 规划课程、撰写旁白�
 
 ```mermaid
 xychart-beta
-    title "namanbnsl/eduvids 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-05"]
+    title "namanbnsl/eduvids 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 12]
 ```
 
-2026-11-02 10 → 2026-12-05 13（+3）
+2026-11-02 10 → 2026-12-06 12（+2）
 
 
 ---

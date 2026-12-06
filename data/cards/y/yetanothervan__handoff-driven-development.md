@@ -41,6 +41,18 @@
 > L22: - specs-audit.py — audit script: broken links, orphaned specs, missing status lines
 > L30: Clone it — or simply give your agent the link with this prompt, verbatim:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yetanothervan/handoff-driven-development 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-05 10 → 2026-12-06 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f9edc910e075` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # comet-ml/kangas
 
-⭐ 1,077 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/comet-ml/kangas) · [官网](https://github.com/comet-ml/kangas/wiki) · 组织维护
+⭐ 1,076 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/comet-ml/kangas) · [官网](https://github.com/comet-ml/kangas/wiki) · 组织维护
 
 **给 ML 从业者大规模探索多媒体数据集的可视化工具**
 
@@ -46,12 +46,12 @@ Kangas 是一个 Python 库加可视化界面，用于记录、查询、分组�
 ```mermaid
 xychart-beta
     title "comet-ml/kangas 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
-    y-axis "stars" 1076 --> 1078
-    line [1077, 1077]
+    x-axis ["2026-12-03", "2026-12-06"]
+    y-axis "stars" 1075 --> 1078
+    line [1077, 1076]
 ```
 
-2026-12-03 1,077 → 2026-12-05 1,077（+0）
+2026-12-03 1,077 → 2026-12-06 1,076（-1）
 
 
 ---

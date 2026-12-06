@@ -1,6 +1,6 @@
 # mirichard/pm-tools-templates
 
-⭐ 29 · HTML · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/mirichard/pm-tools-templates) · [官网](https://mirichard.github.io/pm-tools-templates) · 个人维护
+⭐ 29 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/mirichard/pm-tools-templates) · [官网](https://mirichard.github.io/pm-tools-templates) · 个人维护
 
 **项目经理可用的开源模板与指南库（139 个模板，六大领域）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mirichard/pm-tools-templates 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-05"]
+    title "mirichard/pm-tools-templates 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-06"]
     y-axis "stars" 22 --> 30
-    line [24, 23, 26, 27, 28, 29, 29]
+    line [23, 26, 27, 28, 29, 29]
 ```
 
-2026-11-02 24 → 2026-12-05 29（+5）
+2026-11-06 23 → 2026-12-06 29（+6）
 
 
 ---

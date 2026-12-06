@@ -1,6 +1,6 @@
 # datawranglerai/self-host-n8n-on-gcr
 
-⭐ 621 · HCL · MIT · 推送 2026-05-13 · [GitHub](https://github.com/datawranglerai/self-host-n8n-on-gcr) · 个人维护
+⭐ 622 · HCL · MIT · 推送 2026-05-13 · [GitHub](https://github.com/datawranglerai/self-host-n8n-on-gcr) · 个人维护
 
 **在 Google Cloud Run 上自部署 n8n 的分步部署指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "datawranglerai/self-host-n8n-on-gcr 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-12-05"]
-    y-axis "stars" 618 --> 622
-    line [620, 619, 620, 619, 620, 621, 621]
+    title "datawranglerai/self-host-n8n-on-gcr 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-12-06"]
+    y-axis "stars" 618 --> 623
+    line [619, 620, 619, 620, 621, 622]
 ```
 
-2026-11-02 620 → 2026-12-05 621（+1）
+2026-11-06 619 → 2026-12-06 622（+3）
 
 
 ---

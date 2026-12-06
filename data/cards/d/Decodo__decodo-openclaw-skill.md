@@ -1,6 +1,6 @@
 # Decodo/decodo-openclaw-skill
 
-⭐ 152 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Decodo/decodo-openclaw-skill) · [官网](https://decodo.com) · 组织维护
+⭐ 153 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Decodo/decodo-openclaw-skill) · [官网](https://decodo.com) · 组织维护
 
 **为 OpenClaw AI agent 提供网页抓取工具的技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Decodo/decodo-openclaw-skill 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 151 --> 153
-    line [152, 152]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 151 --> 154
+    line [152, 153]
 ```
 
-2026-11-02 152 → 2026-12-05 152（+0）
+2026-11-06 152 → 2026-12-06 153（+1）
 
 
 ---

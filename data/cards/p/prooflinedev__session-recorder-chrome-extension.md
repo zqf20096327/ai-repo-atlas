@@ -1,6 +1,6 @@
 # prooflinedev/session-recorder-chrome-extension
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/prooflinedev/session-recorder-chrome-extension) · [官网](https://proofline.sh/session-recorder-chrome-extension/) · 组织维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/prooflinedev/session-recorder-chrome-extension) · [官网](https://proofline.sh/session-recorder-chrome-extension/) · 组织维护
 
 **开源 Chrome 扩展：录制浏览器 bug 会话并生成 GitHub issue**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "prooflinedev/session-recorder-chrome-extension 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-05"]
-    y-axis "stars" 9 --> 23
-    line [10, 11, 16, 17, 18, 19, 20, 21, 22, 22]
+    title "prooflinedev/session-recorder-chrome-extension 星数(近 9 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-06"]
+    y-axis "stars" 10 --> 24
+    line [11, 16, 17, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-10-31 10 → 2026-12-05 22（+12）
+2026-11-01 11 → 2026-12-06 23（+12）
 
 
 ---

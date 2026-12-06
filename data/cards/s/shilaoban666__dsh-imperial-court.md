@@ -40,6 +40,18 @@
 > L23: 一个 AI 工具自己写、自己审，等于没审。**三省六部**是一个 DeepSeek Harness（DSH） 原生插件：把你本机装着的 **Claude Code、Codex、WorkBuddy 和 DSH 本体**按唐朝官制排成
 > L103: **1. 安装**（需要 DSH，以及 Node 20+ 与 git）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shilaoban666/dsh-imperial-court 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-05 3 → 2026-12-06 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0c639b652c30` · [字段定义](../../DATASET.md)*

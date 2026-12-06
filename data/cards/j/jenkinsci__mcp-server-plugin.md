@@ -1,6 +1,6 @@
 # jenkinsci/mcp-server-plugin
 
-⭐ 120 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jenkinsci/mcp-server-plugin) · [官网](https://plugins.jenkins.io/mcp-server/) · 组织维护
+⭐ 119 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jenkinsci/mcp-server-plugin) · [官网](https://plugins.jenkins.io/mcp-server/) · 组织维护
 
 **让 Jenkins 作为 MCP 服务器向 AI 客户端暴露 CI 工具的插件**
 
@@ -45,13 +45,13 @@ Jenkins 的 MCP Server 插件，实现 Model Context Protocol 服务端，将 Je
 
 ```mermaid
 xychart-beta
-    title "jenkinsci/mcp-server-plugin 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-04", "2026-12-05"]
+    title "jenkinsci/mcp-server-plugin 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-04", "2026-12-06"]
     y-axis "stars" 117 --> 122
-    line [119, 118, 119, 118, 119, 120, 121, 120, 120]
+    line [118, 119, 118, 119, 120, 121, 120, 119]
 ```
 
-2026-11-02 119 → 2026-12-05 120（+1）
+2026-11-06 118 → 2026-12-06 119（+1）
 
 
 ---

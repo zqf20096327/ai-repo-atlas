@@ -1,6 +1,6 @@
 # blyth-ai/playable-kit
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/blyth-ai/playable-kit) · [官网](https://blyth.ai/arcade) · 组织维护
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/blyth-ai/playable-kit) · [官网](https://blyth.ai/arcade) · 组织维护
 
 **让 AI agent 开发可玩手游与试玩广告的工具包**
 
@@ -46,12 +46,12 @@ Blyth Arcade 所依赖的工具包：包含 Play Kernel（HTML5 游戏内核，�
 ```mermaid
 xychart-beta
     title "blyth-ai/playable-kit 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-05"]
+    x-axis ["2026-11-26", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-26 5 → 2026-12-05 5（+0）
+2026-11-26 5 → 2026-12-06 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlinfra-io/mlinfra
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/mlinfra-io/mlinfra) · [官网](https://mlinfra.io/) · 组织维护
+⭐ 112 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/mlinfra-io/mlinfra) · [官网](https://mlinfra.io/) · 组织维护
 
 **一条命令在多云与本地部署 MLOps 基础设施的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlinfra-io/mlinfra 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-12", "2026-11-19", "2026-12-05"]
-    y-axis "stars" 112 --> 116
-    line [115, 114, 113, 113]
+    x-axis ["2026-11-06", "2026-11-12", "2026-11-19", "2026-12-06"]
+    y-axis "stars" 111 --> 116
+    line [115, 114, 113, 112]
 ```
 
-2026-11-02 115 → 2026-12-05 113（-2）
+2026-11-06 115 → 2026-12-06 112（-3）
 
 
 ---

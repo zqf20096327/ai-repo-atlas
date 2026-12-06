@@ -1,6 +1,6 @@
 # zhao62/Adaptively-Parametric-ReLU
 
-⭐ 16 · Python · 推送 2026-11-28 · [GitHub](https://github.com/zhao62/Adaptively-Parametric-ReLU) · [官网](https://zhao62.github.io/Adaptively-Parametric-ReLU/) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-05 · [GitHub](https://github.com/zhao62/Adaptively-Parametric-ReLU) · [官网](https://zhao62.github.io/Adaptively-Parametric-ReLU/) · 个人维护 · 中文 README
 
 ** ResNet-APReLU 故障诊断论文的官方代码与免费全文**
 
@@ -46,12 +46,12 @@ IEEE TIE 2021 论文的官方实现仓库：APReLU 是一种动态激活函数�
 ```mermaid
 xychart-beta
     title "zhao62/Adaptively-Parametric-ReLU 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-05"]
+    x-axis ["2026-11-29", "2026-12-06"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-05 16（+0）
+2026-11-29 16 → 2026-12-06 16（+0）
 
 
 ---

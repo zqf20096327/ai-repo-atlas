@@ -1,6 +1,6 @@
 # DevinoSolutions/anotifier-for-claude-codex-cursor
 
-⭐ 36 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor) · [官网](https://anotifier.io) · 组织维护
+⭐ 37 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor) · [官网](https://anotifier.io) · 组织维护
 
 **为 AI 编程 agent 提供桌面/手机通知的工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevinoSolutions/anotifier-for-claude-codex-cursor 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-05"]
-    y-axis "stars" 32 --> 37
-    line [35, 33, 35, 36, 36]
+    title "DevinoSolutions/anotifier-for-claude-codex-cursor 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
+    y-axis "stars" 32 --> 38
+    line [33, 35, 36, 37]
 ```
 
-2026-11-02 35 → 2026-12-05 36（+1）
+2026-11-06 33 → 2026-12-06 37（+4）
 
 
 ---

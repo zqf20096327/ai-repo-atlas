@@ -1,10 +1,10 @@
 # paradedb/paradedb
 
-⭐ 9,591 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/paradedb/paradedb) · [官网](https://paradedb.com) · 组织维护
+⭐ 9,591 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/paradedb/paradedb) · [官网](https://paradedb.com) · 组织维护
 
-**给 Postgres 提供全文/向量检索与分析的扩展**
+**为应用提供全文搜索、向量检索与聚合的 Postgres 扩展**
 
-ParadeDB 是一个 Postgres 扩展（pg_search），通过自定义索引在单一数据库内提供全文检索、向量检索、混合检索、BM25 评分、过滤、分面、聚合与 JOIN，保留标准 SQL 与 ACID 事务。内部依赖 pgrx、Tantivy、Apache DataFusion。本地以 Docker 脚本安装运行，亦提供云托管与自托管部署；另提供 ORM 集成与 AI Agent 相关入口（Agent Skills、MCP、Cursor 插件）。AGPL v3 许可，另有企业支持与商业授权渠道。
+ParadeDB 以 Postgres 扩展形式提供，通过自定义索引在单一数据库内实现全文搜索、向量搜索与混合搜索，支持 BM25 评分、高亮、分词器、过滤、分面、聚合（含列式存储）及 JOIN，保持标准 SQL 与 ACID 事务。底层集成 Tantivy（搜索）与 Apache DataFusion（OLAP 处理）。本地可通过 Docker 脚本运行，另有云托管与自托管部署选项，并提供 ORM 集成与 AI Agent 相关集成（Agent Skills、MCP、Cursor 插件）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ParadeDB 是一个 Postgres 扩展（pg_search），通过自定义索引在单�
 
 ## 能力要点
 
-- pg_search 扩展：BM25 全文检索、Top K、高亮、分词器
-- 向量检索与混合检索，应用数据与搜索引擎同库
-- 列式存储与 OLAP 聚合（Apache DataFusion）
-- 与 Django/SQLAlchemy/Rails 等 ORM 集成，提供 MCP 与 Cursor 插件
+- pg_search 扩展在 Postgres 内提供全文与向量搜索
+- BM25 评分、高亮、分词器与分面过滤
+- 混合搜索与列式存储聚合
+- 提供 MCP 集成与 Cursor 插件等 AI Agent 接入方式
 
 ## 适用场景
 
-- 在 Postgres 内实现应用数据的全文与向量检索
-- 用 SQL 做 BM25 评分、过滤与分面搜索
-- 同一数据库承担 OLTP 与 OLAP 分析负载
+- 在 Postgres 中为应用数据添加全文搜索
+- 对同一库内的向量与应用数据做混合检索
+- 用 SQL 做带 BM25 评分与聚合的分析查询
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ ParadeDB 是一个 Postgres 扩展（pg_search），通过自定义索引在单�
 
 ## 证据(README 行号)
 
-> L8:  One Postgres for your application data, full-text search, vector retrieval, and aggregations.
 > L33: ParadeDB upgrades Postgres with a custom index for fast full-text and vector search, BM25 scoring, filters, facets,
 > L74: ### AI Agents
 
@@ -46,13 +45,13 @@ ParadeDB 是一个 Postgres 扩展（pg_search），通过自定义索引在单�
 ```mermaid
 xychart-beta
     title "paradedb/paradedb 星数(近 24 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9425 --> 9606
-    line [9468, 9440, 9497, 9503, 9505, 9508, 9511, 9514, 9530, 9537, 9540, 9543, 9550, 9554, 9555, 9559, 9568, 9572, 9573, 9571, 9573, 9579, 9584, 9591]
+    line [9440, 9497, 9503, 9505, 9508, 9511, 9514, 9530, 9537, 9540, 9543, 9550, 9554, 9555, 9559, 9568, 9572, 9573, 9571, 9573, 9579, 9584, 9591, 9591]
 ```
 
-2026-11-02 9,468 → 2026-12-05 9,591（+123）
+2026-11-06 9,440 → 2026-12-06 9,591（+151）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `b6a27c27671e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `407eb390fc02` · [字段定义](../../DATASET.md)*

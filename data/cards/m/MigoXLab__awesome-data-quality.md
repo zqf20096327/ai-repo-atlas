@@ -1,6 +1,6 @@
 # MigoXLab/awesome-data-quality
 
-⭐ 31 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/MigoXLab/awesome-data-quality) · 组织维护
+⭐ 32 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/MigoXLab/awesome-data-quality) · 组织维护
 
 **数据质量资源策展清单：覆盖传统/LLM/多模态等数据类型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MigoXLab/awesome-data-quality 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-30", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
     y-axis "stars" 30 --> 33
-    line [32, 31, 31]
+    line [32, 31, 32]
 ```
 
-2026-11-02 32 → 2026-12-05 31（-1）
+2026-11-06 32 → 2026-12-06 32（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheBeastCoding/glaucoma-dataset-metadata 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "TheBeastCoding/glaucoma-dataset-metadata 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 81 --> 84
-    line [83, 82]
+    line [83, 82, 82]
 ```
 
-2026-11-02 83 → 2026-12-05 82（-1）
+2026-11-06 83 → 2026-12-06 82（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MovieHolic-Plex/OpenRPGMaker
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/MovieHolic-Plex/OpenRPGMaker) · [官网](https://openrpgmaker.com) · 组织维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/MovieHolic-Plex/OpenRPGMaker) · [官网](https://openrpgmaker.com) · 组织维护
 
 **给创作者的 AI 辅助像素 JRPG 制作引擎**
 
@@ -45,13 +45,13 @@ OPRN Studio 是内置 AI 助手的瓦片式 JRPG 制作工具：用 16px 像素�
 
 ```mermaid
 xychart-beta
-    title "MovieHolic-Plex/OpenRPGMaker 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-05"]
+    title "MovieHolic-Plex/OpenRPGMaker 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-29 10 → 2026-12-05 12（+2）
+2026-11-29 10 → 2026-12-06 12（+2）
 
 
 ---

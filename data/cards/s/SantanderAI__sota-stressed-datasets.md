@@ -1,6 +1,6 @@
 # SantanderAI/sota-stressed-datasets
 
-⭐ 42 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/SantanderAI/sota-stressed-datasets) · [官网](https://github.com/SantanderAI) · 组织维护
+⭐ 43 · HTML · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/SantanderAI/sota-stressed-datasets) · [官网](https://github.com/SantanderAI) · 组织维护
 
 **发布受控扰动版基准数据集，用于评测 ML/LLM 鲁棒性**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SantanderAI/sota-stressed-datasets 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-11-02 42 → 2026-12-05 42（+0）
+2026-11-06 42 → 2026-12-06 43（+1）
 
 
 ---

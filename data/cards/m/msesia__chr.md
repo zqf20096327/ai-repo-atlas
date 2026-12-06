@@ -41,6 +41,18 @@
 > L13: Conformal histogram regression (CHR) computes prediction intervals for non-parametric
 > L55: Our method is implemented in the package contained within the "chr/" directory.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "msesia/chr 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-05 24 → 2026-12-06 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3d4bbe32fe73` · [字段定义](../../DATASET.md)*

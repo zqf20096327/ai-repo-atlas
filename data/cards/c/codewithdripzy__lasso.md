@@ -45,13 +45,13 @@ Lasso 是一个 Node.js CLI 工具：在运行中的 Web 应用上选中某个�
 
 ```mermaid
 xychart-beta
-    title "codewithdripzy/lasso 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "codewithdripzy/lasso 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 6 --> 16
-    line [14, 7, 15, 15]
+    line [7, 15, 15]
 ```
 
-2026-11-02 14 → 2026-12-05 15（+1）
+2026-11-06 7 → 2026-12-06 15（+8）
 
 
 ---

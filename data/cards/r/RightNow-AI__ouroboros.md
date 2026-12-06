@@ -44,13 +44,13 @@ PyTorch 研究项目：在递归 transformer 块上挂载 CompactController 超�
 
 ```mermaid
 xychart-beta
-    title "RightNow-AI/ouroboros 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "RightNow-AI/ouroboros 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 35 --> 38
-    line [37, 36, 37, 37]
+    line [36, 37, 37]
 ```
 
-2026-11-02 37 → 2026-12-05 37（+0）
+2026-11-06 36 → 2026-12-06 37（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openrmm-project/openrmm
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/openrmm-project/openrmm) · [官网](https://openrmm.io) · 个人维护
+⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/openrmm-project/openrmm) · [官网](https://openrmm.io) · 个人维护
 
 **自托管开源 RMM：内置需人工审批的 AI 运维助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "openrmm-project/openrmm 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05"]
+    title "openrmm-project/openrmm 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06"]
     y-axis "stars" 10 --> 18
-    line [11, 12, 13, 14, 15, 17]
+    line [11, 12, 13, 14, 15, 17, 17]
 ```
 
-2026-11-25 11 → 2026-12-05 17（+6）
+2026-11-25 11 → 2026-12-06 17（+6）
 
 
 ---

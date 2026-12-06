@@ -45,13 +45,13 @@ Denis Rothman 所著《RAG-Driven Generative AI, Second Edition》(Packt) 的配
 
 ```mermaid
 xychart-beta
-    title "Denis2054/RAG-Driven-Generative-AI-2nd-Edition 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "Denis2054/RAG-Driven-Generative-AI-2nd-Edition 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 19 --> 23
-    line [22, 20, 22, 22]
+    line [20, 22, 22]
 ```
 
-2026-11-02 22 → 2026-12-05 22（+0）
+2026-11-06 20 → 2026-12-06 22（+2）
 
 
 ---

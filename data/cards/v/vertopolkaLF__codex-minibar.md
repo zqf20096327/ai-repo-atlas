@@ -1,6 +1,6 @@
 # vertopolkaLF/codex-minibar
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护 · 中文 README
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护 · 中文 README
 
 **给 AI 订阅用户在 Windows/Linux 托盘监控各家用量限额**
 
@@ -46,13 +46,13 @@ Rust 编写的 Windows/Linux 系统托盘应用，从本地已认证的各家服
 
 ```mermaid
 xychart-beta
-    title "vertopolkaLF/codex-minibar 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05"]
+    title "vertopolkaLF/codex-minibar 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-06"]
     y-axis "stars" 39 --> 57
-    line [43, 40, 47, 49, 50, 51, 54, 55, 56, 55, 55]
+    line [40, 47, 49, 50, 51, 54, 55, 56, 55, 55]
 ```
 
-2026-11-02 43 → 2026-12-05 55（+12）
+2026-11-06 40 → 2026-12-06 55（+15）
 
 
 ---

@@ -45,13 +45,13 @@ Python 评测库（pip 包 agent-attest），面向开发 AI agent 的开发者�
 
 ```mermaid
 xychart-beta
-    title "peace-orefejo/attest 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "peace-orefejo/attest 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 16 --> 21
-    line [19, 17, 20, 20]
+    line [17, 20, 20]
 ```
 
-2026-11-02 19 → 2026-12-05 20（+1）
+2026-11-06 17 → 2026-12-06 20（+3）
 
 
 ---

@@ -47,12 +47,12 @@ Python 测试库，用于评测 LLM 应用、RAG 系统与 agent：定义任务�
 ```mermaid
 xychart-beta
     title "multivon-ai/multivon-eval 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-02 26 → 2026-12-05 26（+0）
+2026-11-06 26 → 2026-12-06 26（+0）
 
 
 ---

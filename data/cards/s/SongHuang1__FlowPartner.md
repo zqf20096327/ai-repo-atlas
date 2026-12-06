@@ -46,12 +46,12 @@ FlowPartner 是为无计算机背景用户设计的开源 AI Agent 桌面应用�
 ```mermaid
 xychart-beta
     title "SongHuang1/FlowPartner 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-05 10（+0）
+2026-11-06 10 → 2026-12-06 10（+0）
 
 
 ---

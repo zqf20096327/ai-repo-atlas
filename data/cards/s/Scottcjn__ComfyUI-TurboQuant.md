@@ -1,6 +1,6 @@
 # Scottcjn/ComfyUI-TurboQuant
 
-⭐ 40 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Scottcjn/ComfyUI-TurboQuant) · [官网](https://elyanlabs.ai) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Scottcjn/ComfyUI-TurboQuant) · [官网](https://elyanlabs.ai) · 个人维护
 
 **ComfyUI 节点：TQ3 三比特量化压缩注意力 KV cache**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Scottcjn/ComfyUI-TurboQuant 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-05"]
+    title "Scottcjn/ComfyUI-TurboQuant 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06"]
     y-axis "stars" 39 --> 45
-    line [44, 43, 42, 41, 40]
+    line [44, 43, 42, 41, 40, 41]
 ```
 
-2026-11-08 44 → 2026-12-05 40（-4）
+2026-11-08 44 → 2026-12-06 41（-3）
 
 
 ---

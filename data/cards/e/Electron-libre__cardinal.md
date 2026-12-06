@@ -45,12 +45,12 @@ Cardinal 将一套 Claude Code 技能（issue 工作流、规范编写、发布�
 ```mermaid
 xychart-beta
     title "Electron-libre/cardinal 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-05"]
+    x-axis ["2026-11-27", "2026-12-06"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-27 5 → 2026-12-05 5（+0）
+2026-11-27 5 → 2026-12-06 5（+0）
 
 
 ---

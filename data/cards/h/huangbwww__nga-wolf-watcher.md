@@ -1,6 +1,6 @@
 # huangbwww/nga-wolf-watcher
 
-⭐ 63 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/huangbwww/nga-wolf-watcher) · [官网](https://github.com/huangbwww/nga-wolf-watcher/releases/latest) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/huangbwww/nga-wolf-watcher) · [官网](https://github.com/huangbwww/nga-wolf-watcher/releases/latest) · 个人维护 · 中文 README
 
 **NGA 回复监听推送工具，附股票看板与可选本地 AI Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huangbwww/nga-wolf-watcher 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-02 63 → 2026-12-05 63（+0）
+2026-11-06 63 → 2026-12-06 64（+1）
 
 
 ---

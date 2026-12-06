@@ -1,10 +1,10 @@
 # zhikunqingtao/zhikuncode
 
-⭐ 552 · Java · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zhikunqingtao/zhikuncode) · [官网](https://zhikunqingtao.github.io/zhikuncode/) · 个人维护 · 中文 README
+⭐ 552 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zhikunqingtao/zhikuncode) · [官网](https://zhikunqingtao.github.io/zhikuncode/) · 个人维护 · 中文 README
 
-**自托管浏览器 AI 编程工作台，多 Agent 协作完成长程任务**
+**自托管多 Agent AI 编程工作台：浏览器全流程操控代码任务**
 
-ZhikunCode 是一个自托管的开源 AI 编程工作台，由 Java 后端、React 浏览器前端和可选 Python 能力服务组成。模型读取项目、修改文件、执行命令，结果进入下一轮判断；支持五种子 Agent 分工、工具授权网关、运行时验证框架与证据留存。部署在用户自己的服务器上，任意设备的浏览器（含手机）即可操作同一实例，任务覆盖代码开发审查、数据分析与 Word/Excel/PPT 制作。Docker 一键部署或本地三服务运行，需自行配置支持工具调用的模型 API Key。
+ZhikunCode 是一个自托管的开源 AI 编程工作台，将多 Agent 分工、上下文管理、工具执行与运行验证接入浏览器界面。Java 后端、React 前端与可选 Python 能力服务构成三服务架构，支持 CLI 与 Web 双入口；五种子 Agent 角色并行执行，工具经 Tool Gateway 统一授权审批，验证框架对 browser/http_api 断言并留存证据包。模型 API 由用户自备 Key（千问、DeepSeek、Moonshot 等），数据存本地，Docker 一键部署，手机浏览器可远程接续同一会话。MIT 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ ZhikunCode 是一个自托管的开源 AI 编程工作台，由 Java 后端、Re
 
 ## 能力要点
 
-- 浏览器全流程操控，电脑运行、手机接续同一会话
-- 五种子 Agent 角色、独立上下文与并行执行
-- Tool Gateway 统一授权：风险分析、Grant 匹配与结构化审计
-- 运行时验证框架（browser/http_api 验证器）与证据包查看
+- 五种子 Agent 角色、独立上下文与并行执行，含后台任务与取消
+- Tool Gateway 统一授权：风险分析、Grant 匹配、单次授权与结构化审计
+- 运行时验证框架（browser/http_api 验证器、JSONPath 断言、SQLite 证据链）
+- 手机远程访问：电脑执行、手机浏览器接续同一会话并处理审批
 
 ## 适用场景
 
-- 团队在自己服务器上搭建 AI 编程助手，数据不出本地
-- 用手机远程跟进电脑上运行的开发任务与审批
-- 让多 Agent 从一条需求完成代码、测试与验证交付
-- 制作 Word/Excel/PPT 等办公材料并留存验证证据
+- 团队自托管 AI 编程助手，浏览器直接操作服务器上的项目
+- 用手机远程跟进电脑上运行的代码任务并审批操作
+- 长程任务拆分给多个子 Agent 并行开发并留存运行证据
+- 直连千问/DeepSeek 等国产模型 API 做代码开发与办公材料生成
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `数据分析` `AI 写作` · 领域:Agent 开发
+`编码 Agent` `多智能体` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@ ZhikunCode 是一个自托管的开源 AI 编程工作台，由 Java 后端、Re
 
 ```mermaid
 xychart-beta
-    title "zhikunqingtao/zhikuncode 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-02", "2026-12-05"]
+    title "zhikunqingtao/zhikuncode 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-02", "2026-12-06"]
     y-axis "stars" 526 --> 554
-    line [534, 528, 542, 543, 542, 543, 547, 548, 549, 552, 552]
+    line [528, 542, 543, 542, 543, 547, 548, 549, 552, 552]
 ```
 
-2026-11-02 534 → 2026-12-05 552（+18）
+2026-11-06 528 → 2026-12-06 552（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `93f0765097da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b84e4acead58` · [字段定义](../../DATASET.md)*

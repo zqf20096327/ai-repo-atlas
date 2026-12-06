@@ -43,12 +43,12 @@ Snapdo 的 Web 前端（React + Vite + Tailwind CSS 4），面向 kirana 店、�
 ```mermaid
 xychart-beta
     title "swayam-mishra/snapdo-web 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-02 17 → 2026-12-05 17（+0）
+2026-11-06 17 → 2026-12-06 17（+0）
 
 
 ---

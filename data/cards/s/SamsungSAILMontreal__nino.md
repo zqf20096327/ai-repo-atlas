@@ -45,13 +45,13 @@ ICLR 2025 论文《Accelerating Training with Neuron Interaction and Nowcasting 
 
 ```mermaid
 xychart-beta
-    title "SamsungSAILMontreal/nino 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "SamsungSAILMontreal/nino 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 30 --> 33
-    line [32, 31, 32, 32]
+    line [31, 32, 32]
 ```
 
-2026-11-02 32 → 2026-12-05 32（+0）
+2026-11-06 31 → 2026-12-06 32（+1）
 
 
 ---

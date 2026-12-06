@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "codewithmahad/the-ubit-hub-resources 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-12-02", "2026-12-05"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 21, 22, 22]
+    title "codewithmahad/the-ubit-hub-resources 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-12-02", "2026-12-06"]
+    y-axis "stars" 18 --> 23
+    line [19, 21, 22, 22]
 ```
 
-2026-10-31 18 → 2026-12-05 22（+4）
+2026-11-01 19 → 2026-12-06 22（+3）
 
 
 ---

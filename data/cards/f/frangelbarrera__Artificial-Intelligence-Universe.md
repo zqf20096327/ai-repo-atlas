@@ -1,6 +1,6 @@
 # frangelbarrera/Artificial-Intelligence-Universe
 
-⭐ 43 · MIT · 推送 2026-11-08 · [GitHub](https://github.com/frangelbarrera/Artificial-Intelligence-Universe) · 个人维护
+⭐ 43 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/frangelbarrera/Artificial-Intelligence-Universe) · 个人维护
 
 **面向开发者与研究者的 AI 工具/模型/资源策展目录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "frangelbarrera/Artificial-Intelligence-Universe 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-26", "2026-11-30", "2026-12-05"]
+    title "frangelbarrera/Artificial-Intelligence-Universe 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-26", "2026-11-30", "2026-12-06"]
     y-axis "stars" 35 --> 44
-    line [37, 36, 38, 39, 40, 41, 42, 43, 43]
+    line [36, 38, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-11-02 37 → 2026-12-05 43（+6）
+2026-11-06 36 → 2026-12-06 43（+7）
 
 
 ---

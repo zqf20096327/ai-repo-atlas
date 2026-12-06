@@ -1,6 +1,6 @@
 # Anil-matcha/uncensored-ai-image-generator-comfyui
 
-⭐ 3 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/uncensored-ai-image-generator-comfyui) · [官网](https://muapi.ai/ai-spicy-image-generator) · 组织维护
+⭐ 4 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Anil-matcha/uncensored-ai-image-generator-comfyui) · [官网](https://muapi.ai/ai-spicy-image-generator) · 组织维护
 
 **无 GPU 本地跑无审查图像模型的 ComfyUI 接入指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/uncensored-ai-image-generator-comfyui 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-05"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-14", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-14 3 → 2026-12-05 3（+0）
+2026-11-14 3 → 2026-12-06 4（+1）
 
 
 ---

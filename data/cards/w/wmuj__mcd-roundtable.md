@@ -1,6 +1,6 @@
 # wmuj/mcd-roundtable
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wmuj/mcd-roundtable) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/wmuj/mcd-roundtable) · 个人维护 · 中文 README
 
 **麦当劳用户：让三个 AI 军师用真实优惠券算出最优点餐组合**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wmuj/mcd-roundtable 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    title "wmuj/mcd-roundtable 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-11-02 5 → 2026-12-05 6（+1）
+2026-11-06 5 → 2026-12-06 6（+1）
 
 
 ---

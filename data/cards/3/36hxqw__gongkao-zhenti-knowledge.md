@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "36hxqw/gongkao-zhenti-knowledge 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-02", "2026-12-05"]
+    title "36hxqw/gongkao-zhenti-knowledge 星数(近 4 点)"
+    x-axis ["2026-11-15", "2026-12-02", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-15 3 → 2026-12-05 5（+2）
+2026-11-15 3 → 2026-12-06 5（+2）
 
 
 ---

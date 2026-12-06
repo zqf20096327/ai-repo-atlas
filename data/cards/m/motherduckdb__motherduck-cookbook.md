@@ -1,6 +1,6 @@
 # motherduckdb/motherduck-cookbook
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/motherduckdb/motherduck-cookbook) · [官网](http://motherduck.com/docs/cookbook) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/motherduckdb/motherduck-cookbook) · [官网](http://motherduck.com/docs/cookbook) · 组织维护
 
 **给 MotherDuck 用户提供可直接运行的示例项目集**
 
@@ -46,12 +46,12 @@ MotherDuck 官方示例集（cookbook），包含两类条目：仓库根目录�
 ```mermaid
 xychart-beta
     title "motherduckdb/motherduck-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-06"]
     y-axis "stars" 71 --> 76
-    line [72, 73, 74, 75, 75]
+    line [72, 73, 74, 75, 74]
 ```
 
-2026-11-02 72 → 2026-12-05 75（+3）
+2026-11-06 72 → 2026-12-06 74（+2）
 
 
 ---

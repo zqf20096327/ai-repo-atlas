@@ -1,6 +1,6 @@
 # hazcod/claudleak
 
-⭐ 61 · Go · 推送 2026-05-19 · [GitHub](https://github.com/hazcod/claudleak) · [官网](https://ironpeak.be/blog/leaking-secrets-from-the-claud/) · 个人维护
+⭐ 62 · Go · 推送 2026-05-19 · [GitHub](https://github.com/hazcod/claudleak) · [官网](https://ironpeak.be/blog/leaking-secrets-from-the-claud/) · 个人维护
 
 **扫描公开 GitHub 仓库中 AI 编码工具配置文件泄露凭证的 CLI 工具**
 
@@ -45,12 +45,12 @@ Go 编写的命令行安全扫描工具：通过 GitHub Code Search 发现包含
 ```mermaid
 xychart-beta
     title "hazcod/claudleak 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-05"]
-    y-axis "stars" 57 --> 62
-    line [58, 59, 60, 61, 61]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-06"]
+    y-axis "stars" 57 --> 63
+    line [58, 59, 60, 61, 62]
 ```
 
-2026-11-02 58 → 2026-12-05 61（+3）
+2026-11-06 58 → 2026-12-06 62（+4）
 
 
 ---

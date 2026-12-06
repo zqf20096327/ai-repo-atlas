@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/Sol-Next
 
-⭐ 130 · Kotlin · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next) · [官网](https://solnext.app) · 个人维护 · 中文 README
+⭐ 129 · Kotlin · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next) · [官网](https://solnext.app) · 个人维护 · 中文 README
 
 **把安卓手机变成后台自主操作应用的 AI 智能体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chongyangzhang92-hub/Sol-Next 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "chongyangzhang92-hub/Sol-Next 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 3 --> 141
-    line [14, 20, 33, 43, 53, 64, 86, 102, 115, 127, 130]
+    line [14, 20, 33, 43, 53, 64, 86, 102, 115, 127, 130, 129]
 ```
 
-2026-11-23 14 → 2026-12-05 130（+116）
+2026-11-23 14 → 2026-12-06 129（+115）
 
 
 ---

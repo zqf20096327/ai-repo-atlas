@@ -1,10 +1,10 @@
 # cramt/m365-copilot-proxy
 
-⭐ 214 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
+⭐ 214 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
 
-**把已有 M365 Copilot 许可转为 OpenAI 兼容后端的代理**
+**把 M365 Copilot 许可封装为 OpenAI 兼容后端，供编码 agent 使用**
 
-将 Microsoft 365 Copilot 的 SignalR WebSocket 协议封装为 OpenAI 兼容 HTTP 接口（/v1/chat/completions、/v1/models），供 pi、OpenClaw 等 OpenAI 兼容编码 agent 调用；另提供 OpenClaw 插件与配置 CLI。由于 M365 Copilot 不原生支持 tool_calls，代理通过 Markdown 围栏模板、shell 路由与首次使用时经 PowerPlatform API 创建的 Copilot Studio agent 来模拟工具调用。要求工作/学校 Entra ID 账户与 TOTP 或交互式登录，个人账户不受支持。
+该项目将 Microsoft 365 Copilot 的 SignalR WebSocket 协议封装为 OpenAI 兼容接口（/v1/chat/completions、/v1/models），使已有企业 Copilot 许可的工作/学校账号可作为 pi、OpenClaw 等编码 agent 的 LLM 后端。工具调用通过 Markdown fence 格式模拟（M365 原生不支持 tool_calls），并借助 shell 块路由与 Copilot Studio agent 提升可靠性。限制：仅支持 Entra ID 工作账号，个人账号不可用；需要 TOTP 种子或交互式登录；600 条消息限制按会话计。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 /v1/chat/completions 与 /v1/models 的 OpenAI 兼容 HTTP 代理
-- 通过围栏格式、shell 路由与 Copilot Studio agent 模拟 tool_calls
-- 支持 reasoning_content 链式思考的流式/非流式透传
-- 会话复用以受每会话 600 条消息配额限制
+- 独立 HTTP 代理与 OpenClaw 插件两种部署形态
+- Markdown fence 格式模拟 tool_calls，含 shell 块路由机制
+- 首次使用自动通过 PowerPlatform API 创建 Copilot Studio agent
+- 会话复用与 reasoning_content（思维链）透传
 
 ## 适用场景
 
-- 用现有 M365 Copilot 许可作为编码 agent 的模型后端
-- 给 OpenClaw 配置企业 Copilot 作为 provider
-- 为 OpenAI 兼容客户端提供工具调用能力
+- 用企业已有的 M365 Copilot 许可驱动编码 agent，不额外付费
+- 为 OpenClaw 配置一个 OpenAI 兼容的 provider
+- 让不原生支持 tool_calls 的模型在 agent 流程中执行工具
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "cramt/m365-copilot-proxy 星数(近 23 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 148 --> 220
-    line [165, 154, 168, 170, 173, 174, 175, 176, 180, 181, 183, 184, 185, 187, 191, 195, 200, 201, 203, 207, 211, 213, 214]
+    line [154, 168, 170, 173, 174, 175, 176, 180, 181, 183, 184, 185, 187, 191, 195, 200, 201, 203, 207, 211, 213, 214, 214]
 ```
 
-2026-11-02 165 → 2026-12-05 214（+49）
+2026-11-06 154 → 2026-12-06 214（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `6d8d25da09c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `76f853064d69` · [字段定义](../../DATASET.md)*

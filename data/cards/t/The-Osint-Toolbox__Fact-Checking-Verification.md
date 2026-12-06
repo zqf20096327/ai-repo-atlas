@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Osint-Toolbox/Fact-Checking-Verification 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "The-Osint-Toolbox/Fact-Checking-Verification 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 67 --> 70
-    line [69, 68, 69, 69]
+    line [68, 69, 69]
 ```
 
-2026-11-02 69 → 2026-12-05 69（+0）
+2026-11-06 68 → 2026-12-06 69（+1）
 
 
 ---

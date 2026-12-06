@@ -1,6 +1,6 @@
 # qingmeng1/bilijump-ai
 
-⭐ 424 · JavaScript · 推送 2026-12-04 · [GitHub](https://github.com/qingmeng1/bilijump-ai) · [官网](https://oooo.uno) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 跳过 B 站视频植入广告的浏览器扩展（已下架）**
 

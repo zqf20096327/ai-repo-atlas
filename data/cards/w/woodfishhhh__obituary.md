@@ -1,6 +1,6 @@
 # woodfishhhh/obituary
 
-⭐ 132 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](https://filetomb.woodfish.site) · 个人维护 · 中文 README
+⭐ 134 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](https://filetomb.woodfish.site) · 个人维护 · 中文 README
 
 **给 AI 编码代理产生的临时文件设寿命并防误删的本地工具**
 
@@ -45,13 +45,13 @@ FileTomb（原 Obituary）为临时文件设置到期时间：到期后移入同
 
 ```mermaid
 xychart-beta
-    title "woodfishhhh/obituary 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 108 --> 135
-    line [110, 111, 116, 121, 124, 128, 131, 133, 132]
+    title "woodfishhhh/obituary 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 108 --> 136
+    line [110, 111, 116, 121, 124, 128, 131, 133, 132, 134]
 ```
 
-2026-11-26 110 → 2026-12-05 132（+22）
+2026-11-26 110 → 2026-12-06 134（+24）
 
 
 ---

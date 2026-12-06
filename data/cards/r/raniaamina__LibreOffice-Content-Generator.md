@@ -40,6 +40,18 @@
 > L5: - Generate Content
 > L16: - APSO (Alternative Python Script Organizer), get here Apso Gitlab
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raniaamina/LibreOffice-Content-Generator 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 68 --> 70
+    line [69, 69]
+```
+
+2026-12-05 69 → 2026-12-06 69（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `402a4d8a9967` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # TacoTakumi/vram-lend
 
-⭐ 6 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/TacoTakumi/vram-lend) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/TacoTakumi/vram-lend) · 个人维护
 
 **让推理引擎临时出借 GPU 显存的命令行与协议工具**
 
@@ -46,12 +46,12 @@ VRAM Lend 提供 HTTP API（/vram/lend、/vram/return、/vram/state）与同名 
 ```mermaid
 xychart-beta
     title "TacoTakumi/vram-lend 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-12-04", "2026-12-05"]
+    x-axis ["2026-11-01", "2026-11-10", "2026-12-04", "2026-12-06"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-10-31 4 → 2026-12-05 6（+2）
+2026-11-01 4 → 2026-12-06 6（+2）
 
 
 ---

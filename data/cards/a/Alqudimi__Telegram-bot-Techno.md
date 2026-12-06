@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alqudimi/Telegram-bot-Techno 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-05"]
+    title "Alqudimi/Telegram-bot-Techno 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-04 18 → 2026-12-05 19（+1）
+2026-12-04 18 → 2026-12-06 19（+1）
 
 
 ---

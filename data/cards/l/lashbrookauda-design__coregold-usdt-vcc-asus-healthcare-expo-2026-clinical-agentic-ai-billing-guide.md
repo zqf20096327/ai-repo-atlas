@@ -40,6 +40,18 @@
 > L9: With **CoreGold**, technical teams and independent researchers can fund centrally via **USDT (TRON / TRC20)** and is
 > L20: **CoreGold provides US-issued card BINs** organized around **AI Tools** and **Overseas E-Commerce, Ad Platforms & C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-05 12 → 2026-12-06 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `82761e732b30` · [字段定义](../../DATASET.md)*

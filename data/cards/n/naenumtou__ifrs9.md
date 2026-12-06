@@ -1,6 +1,6 @@
 # naenumtou/ifrs9
 
-⭐ 135 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/naenumtou/ifrs9) · 个人维护
+⭐ 135 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/naenumtou/ifrs9) · 个人维护
 
 **IFRS 9 减值模型实现：PD/LGD/EAD 与 ECL 计算及分阶**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "naenumtou/ifrs9 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-30", "2026-11-06", "2026-12-03", "2026-12-05"]
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-30", "2026-11-06", "2026-12-03", "2026-12-06"]
     y-axis "stars" 131 --> 136
     line [132, 133, 134, 133, 135, 135]
 ```
 
-2026-10-18 132 → 2026-12-05 135（+3）
+2026-10-18 132 → 2026-12-06 135（+3）
 
 
 ---

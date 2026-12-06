@@ -46,12 +46,12 @@ Resume Matcher 是一个自托管 Web 应用：上传主简历（PDF/DOCX）、�
 ```mermaid
 xychart-beta
     title "mohcodes01/Resume-Analyzer 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
+    x-axis ["2026-11-06", "2026-12-06"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-02 13 → 2026-12-05 13（+0）
+2026-11-06 13 → 2026-12-06 13（+0）
 
 
 ---

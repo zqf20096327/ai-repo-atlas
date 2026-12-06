@@ -1,6 +1,6 @@
 # fraim-dev/fraim
 
-⭐ 159 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/fraim-dev/fraim) · [官网](https://www.fraim.dev) · 组织维护
+⭐ 158 · Python · MIT · 推送 2026-02-09 · [GitHub](https://github.com/fraim-dev/fraim) · [官网](https://www.fraim.dev) · 组织维护
 
 **面向安全团队的 AI 安全工作流框架：代码与 IaC 漏洞检测、PR 风险标记**
 
@@ -45,12 +45,12 @@ Fraim 是供安全工程师构建和运行 AI 驱动安全工作流的 Python �
 ```mermaid
 xychart-beta
     title "fraim-dev/fraim 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 158 --> 160
-    line [159, 159]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 157 --> 160
+    line [159, 158]
 ```
 
-2026-11-02 159 → 2026-12-05 159（+0）
+2026-11-06 159 → 2026-12-06 158（-1）
 
 
 ---

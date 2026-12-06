@@ -1,6 +1,6 @@
 # microsoft/MInference
 
-⭐ 1,231 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/MInference) · [官网](https://aka.ms/MInference) · 组织维护
+⭐ 1,230 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/MInference) · [官网](https://aka.ms/MInference) · 组织维护
 
 **长上下文 LLM 预填充加速库：动态稀疏注意力降低推理延迟**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/MInference 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-28", "2026-12-05"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-28", "2026-12-06"]
     y-axis "stars" 1228 --> 1233
-    line [1231, 1229, 1232, 1231, 1230, 1231, 1231]
+    line [1231, 1229, 1232, 1231, 1230, 1231, 1230]
 ```
 
-2026-11-01 1,231 → 2026-12-05 1,231（+0）
+2026-11-02 1,231 → 2026-12-06 1,230（-1）
 
 
 ---

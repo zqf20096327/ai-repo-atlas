@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-engineering-interview-questions
 
-⭐ 3,793 · Markdown · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 3,868 · Markdown · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI 工程师面试问答清单：覆盖 LLM/RAG/MCP/微调等考点**
+**AI 工程师面试题库：LLM/RAG/Agent 等问答清单**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试题库，按主题分节组织问题并链接到视频答案；面向 AI Engineer、LLM Engineer、MLOps Engineer 等岗位的面试准备。内容覆盖 LLM 基础（Transformer、注意力、KV Cache、采样策略）、Prompt Engineering、RAG、MCP、微调与量化等主题，以场景化问题形式呈现（如 KV cache 内存估算、幻觉修复），并声明持续更新。仓库本身不包含可运行的代码。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，覆盖 LLM 基础（Transformer、注意力、采样、KV cache）、RAG、MCP、Agent、微调、量化、提示工程等主题。多数条目给出答案链接，指向其视频或文章；README 声明会持续更新新增题目。适用对象为准备 AI Engineer、LLM Engineer、MLOps 等岗位面试的求职者。仓库本身不含可运行代码，无安装步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按主题分节的面试问答清单，答案以链接形式提供
-- 覆盖 LLM 基础、Prompt Engineering、RAG、MCP、微调、量化等主题
-- 包含场景化问题（KV cache 内存估算、幻觉与重复输出处理等）
+- 覆盖 LLM 基础、RAG、MCP、Agent、微调、量化等主题的问答清单
+- 多数题目附答案链接指向视频或文章
+- 面向 11 类 AI 相关工程岗位的面试准备
 - README 声明持续更新新题
 
 ## 适用场景
 
 - 准备 AI Engineer / LLM Engineer 岗位面试
-- 按主题自查 LLM 基础与工程化知识的掌握程度
-- 团队面试出题时参考题库覆盖面
+- 按主题自查 AI 工程知识盲区
+- 结合其视频与文章系统学习 LLM、RAG、Agent 概念
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: # AI Engineering Interview Questions and Answers
-> L44: ### Must Know
-> L55: ### LLM Fundamentals
+> L5: > AI Engineering Interview Questions and Answers - Your Cheat Sheet For AI Engineering Interviews
+> L46: - LLM
+> L53: Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: AI Engineering Explained: LLM, RAG, MCP, Agent, F
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "amitshekhariitbhu/ai-engineering-interview-questions 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 3516 --> 3818
-    line [3598, 3541, 3620, 3632, 3637, 3641, 3649, 3654, 3657, 3667, 3671, 3677, 3678, 3680, 3713, 3729, 3739, 3748, 3752, 3754, 3757, 3769, 3774, 3782, 3785, 3793]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 3509 --> 3900
+    line [3541, 3620, 3632, 3637, 3641, 3649, 3654, 3657, 3667, 3671, 3677, 3678, 3680, 3713, 3729, 3739, 3748, 3752, 3754, 3757, 3769, 3774, 3782, 3785, 3793, 3868]
 ```
 
-2026-11-02 3,598 → 2026-12-05 3,793（+195）
+2026-11-06 3,541 → 2026-12-06 3,868（+327）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `268a34abf71a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fde0d78f575b` · [字段定义](../../DATASET.md)*

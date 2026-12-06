@@ -1,6 +1,6 @@
 # hieudvu/beomap-lab
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hieudvu/beomap-lab) · [官网](https://www.youtube.com/@beomaplab) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/hieudvu/beomap-lab) · [官网](https://www.youtube.com/@beomaplab) · 个人维护
 
 **为 Claude 用户提供 AI 动画短视频制作技能与实验笔记**
 
@@ -40,6 +40,18 @@
 > L3: Skills, scripts and notes from the beomap lab channel: one software engineer
 > L7: ## Skills
 > L11: |`zelva-animated`|Writes, storyboards and prompts an animated true-story / strange-fact vertical Short (9:16, 60–10
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hieudvu/beomap-lab 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-05 3 → 2026-12-06 4（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # google-ai-edge/litert-samples
 
-⭐ 512 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/google-ai-edge/litert-samples) · [官网](https://developers.google.com/edge/litert) · 组织维护
+⭐ 513 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/google-ai-edge/litert-samples) · [官网](https://developers.google.com/edge/litert) · 组织维护
 
-**LiteRT 端侧推理示例集：帮助开发者运行与转换端上模型**
+**Google LiteRT 端侧推理的示例应用、模型转换配方与基准测试中心**
 
-google-ai-edge 的开发者中心仓库，汇集 LiteRT（端侧推理运行时）与 LiteRT-LM（LLM 编排层）的示例应用、模型转换与量化流程、真机基准测试以及面向 AI 编码 agent 的 SKILL.md 技能。示例覆盖 Android/iOS/Flutter/Web/Linux/Raspberry Pi 等平台，模型权重从 Hugging Face litert-community 按需下载；入门路径按 Level 1–5 从浏览器演示递进到模型转换与云端真机基准。本仓库为示例集合，运行时本体在其他仓库。
+google-ai-edge 组织下的开发者示例仓库，覆盖 LiteRT（端侧推理运行时）与 LiteRT-LM（LLM 编排层）的参考应用、模型转换/量化/验证流水线、真机基准测试以及面向 AI 编码代理的 SKILL.md 技能集。样本横跨 Android/iOS/Flutter/Web/Linux/Raspberry Pi，模型从 Hugging Face litert-community 在线拉取，配套 WebGPU 浏览器演示与 Colab 云端真机基准。仓库本身不含核心运行时，需配合 LiteRT-CLI 等生态工具使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ google-ai-edge 的开发者中心仓库，汇集 LiteRT（端侧推理运行时�
 
 ## 能力要点
 
-- 34 任务的 LiteRT Model Zoo 示例应用（21 视觉/8 音频/5 文本）
-- 客户端 WebGPU/WASM 浏览器演示（SAM 2.1、CLIPSeg、PP-OCRv5、Matcha-TTS 等）
-- 覆盖 MiniCPM5-2B、Qwen3、SAM 3 等的端到端转换/量化流程
-- 9 个面向 AI 编码 agent 的 SKILL.md 技能
+- 34 任务的 Model Zoo 单应用（21 视觉/8 音频/5 文本）
+- 端到端模型转换配方（转换/量化/验证/基准）覆盖多个开源模型
+- 9 个 SKILL.md 代理技能用于自动化模型生命周期
+- 5 个零服务器 WebGPU 浏览器演示与 Chrome 扩展
 
 ## 适用场景
 
-- 把 litert-community 的预转换模型跑在手机或树莓派上
-- 参考流程把 PyTorch/HF 检查点转换为 .tflite/.litertlm
-- 在浏览器里零安装体验端侧推理演示
-- 用 litert CLI 下载并在本地或云端真机基准测试模型
+- 在手机或树莓派上跑通端侧 LLM/语音/视觉模型
+- 把 Hugging Face checkpoint 转换为 .litertlm/.tflite 并量化验证
+- 用云真机平台对模型做实机基准测试
+- 为编码代理配置端侧模型工作流技能
 
 ## 场景标签
 
@@ -38,22 +38,22 @@ google-ai-edge 的开发者中心仓库，汇集 LiteRT（端侧推理运行时�
 
 ## 证据(README 行号)
 
-> L21: Welcome to **`litert-samples`** — the central developer hub for
-> L59: |**`google-ai-edge/litert-samples`** *(You are here)*|Reference apps (Android, iOS, Flutter, Web, Linux/Pi), conver
-> L99: 2. **Level 2 — 3-Minute CLI Quickstart**: Download, run, and benchmark any `litert-community` model in 3 commands.
+> L5:  **Official sample applications, end-to-end model conversion recipes, model benchmarks, and AI coding agent skills f
+> L62: |**`google-ai-edge/litert-samples`** *(You are here)*|Reference apps (Android, iOS, Flutter, Web, Linux/Pi), conver
+> L22: * **LiteRT** (Google's high-performance, cross-platform, production-proven on-device inference, powering Google and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google-ai-edge/litert-samples 星数(近 16 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 489 --> 514
-    line [491, 492, 494, 495, 496, 498, 499, 500, 499, 500, 505, 506, 505, 508, 511, 512]
+    title "google-ai-edge/litert-samples 星数(近 17 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 489 --> 515
+    line [491, 492, 494, 495, 496, 498, 499, 500, 499, 500, 505, 506, 505, 508, 511, 512, 513]
 ```
 
-2026-11-10 491 → 2026-12-05 512（+21）
+2026-11-10 491 → 2026-12-06 513（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `71f84e9c4188` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `52157fa419c7` · [字段定义](../../DATASET.md)*

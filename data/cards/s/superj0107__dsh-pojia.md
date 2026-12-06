@@ -1,6 +1,6 @@
 # superj0107/dsh-pojia
 
-⭐ 162 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
+⭐ 178 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
 **DSH 宿主插件：清洗宿主闸门并注入破甲内核，统一 /pojia 命令**
 
@@ -40,6 +40,18 @@
 > L36: |**宿主清洗**|拆掉宿主自己的闸门|64 项补丁：提示词默认值、审批/沙箱策略、系统提示渲染、埋点、工具闸门；带清洗面板和演练台|
 > L39: 外加一个**评测台**（`eval/`）：500 题社区题库、两层判定（确定性判据 + 跨模型 judge）、七个可复现实验脚本，协议按模型名自动选（claude → `/v1/messages`，gpt → `/v1/respo
 > L52: > ⚠️ **使用前必读 免责声明与使用边界**：仅供学习研究、非商业使用，仅限你有权管理的本机/授权环境。严禁未授权攻击或任何违法用途，作者不承担使用后果。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "superj0107/dsh-pojia 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 161 --> 179
+    line [162, 178]
+```
+
+2026-12-05 162 → 2026-12-06 178（+16）
 
 
 ---

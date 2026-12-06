@@ -1,6 +1,6 @@
 # ringger/transcribe-critic
 
-⭐ 26 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/ringger/transcribe-critic) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/ringger/transcribe-critic) · 个人维护
 
 **多来源转写合并管线：用 LLM 裁决多个 ASR 结果生成更准转写**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ringger/transcribe-critic 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-05"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-06", "2026-12-06"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-02 26 → 2026-12-05 26（+0）
+2026-11-06 26 → 2026-12-06 27（+1）
 
 
 ---

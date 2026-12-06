@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ffhibnese/Model-Inversion-Attack-ToolBox 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05"]
+    title "ffhibnese/Model-Inversion-Attack-ToolBox 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
     y-axis "stars" 196 --> 199
-    line [198, 197, 198, 198]
+    line [197, 198, 198]
 ```
 
-2026-11-02 198 → 2026-12-05 198（+0）
+2026-11-06 197 → 2026-12-06 198（+1）
 
 
 ---

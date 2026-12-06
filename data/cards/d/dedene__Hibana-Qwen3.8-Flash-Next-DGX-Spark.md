@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05"]
+    title "dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-06"]
     y-axis "stars" 2 --> 9
-    line [3, 5, 6, 8]
+    line [3, 5, 6, 8, 8]
 ```
 
-2026-11-23 3 → 2026-12-05 8（+5）
+2026-11-23 3 → 2026-12-06 8（+5）
 
 
 ---

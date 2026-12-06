@@ -1,10 +1,10 @@
 # decolua/9router
 
-⭐ 33,143 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/decolua/9router) · [官网](https://9router.com) · 个人维护 · 中文 README
+⭐ 33,174 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/decolua/9router) · [官网](https://9router.com) · 组织维护 · 中文 README
 
-**本地 AI 路由器：为 CLI 编码工具接入 40+ 免费与付费模型源**
+**面向 AI 编码工具的本地 LLM 路由网关与省 Token 工具**
 
-9Router 以 npm 包或源码/Docker 方式运行于 localhost:20128，提供 OpenAI 兼容端点，将 Claude Code、Codex、Cursor、Cline 等 CLI 编码工具接入 OAuth、免费与 API Key 三类共 40+ 模型提供商。核心机制包括 RTK 工具输出压缩（自动检测 git diff/grep 等输出并无损压缩）、订阅→低价→免费的三层自动回退、多账号轮询、格式互译（OpenAI↔Claude↔Gemini↔Cursor 等）与配额实时跟踪。支持自托管 STT/TTS/Embedding 端点，可部署到 VPS、Docker、Cloudflare Workers。
+本地运行的 AI 路由网关：将 Claude Code、Codex、Cursor、Cline 等 CLI 编码工具接入 40+ 提供商与 100+ 模型，暴露 OpenAI 兼容端点（localhost:20128/v1）。机制包括订阅→低价→免费的自动三级回退、每提供商多账号轮询、实时配额跟踪、OAuth 令牌自动刷新、OpenAI↔Claude↔Gemini 格式转换。RTK 在请求到达 LLM 前压缩 tool_result 内容，另有注入提示词以缩减输出token 的模式。通过 npm 全局安装，也支持源码/Docker 运行。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- RTK Token Saver：自动检测并压缩工具输出，声称每请求节省 20-40% 输入 token
-- 订阅→低价→免费三层自动回退与多账号轮询
-- OpenAI↔Claude↔Gemini↔Cursor↔Kiro↔Vertex 格式互译
-- 自托管 STT/TTS/Embedding 端点支持（whisper.cpp、llama-server、vLLM 等）
+- 三级自动回退路由：Subscription → Cheap → Free
+- RTK 在请求前压缩 git diff/ls/tree 等 tool_result 输出
+- 格式转换覆盖 OpenAI ↔ Claude ↔ Gemini ↔ Cursor ↔ Kiro ↔ Vertex
+- 自托管 STT/TTS/Embedding 提供商可按连接配置 baseUrl
 
 ## 适用场景
 
-- 让 Claude Code/Cline 等工具在订阅配额耗尽时自动切换到免费模型
-- 为多个 AI CLI 工具统一配置本地网关端点
-- 压缩 git diff 等工具输出以减少发送给 LLM 的 token
-- 在本地/自托管环境接入语音与嵌入服务
+- 让 Claude Code 等编码工具接入免费或低价模型通道
+- 多个订阅账号间轮询分摊请求避免触顶
+- 压缩工具输出降低编码会话的 token 消耗
 
 ## 场景标签
 
@@ -46,7 +45,7 @@
 ## 证据(README 行号)
 
 > L7:  **Connect All AI Code Tools (Claude Code, Cursor, Antigravity, Copilot, Codex, Gemini, OpenCode, Cline, OpenClaw...
-> L33: - ✅ **RTK Token Saver** - Auto-compress tool_result content, save 20-40% tokens per request
+> L35: - ✅ **Auto fallback** - Subscription → Cheap → Free, zero downtime
 > L96: - OpenAI-compatible API: `http://localhost:20128/v1`
 
 ## 星数曲线
@@ -54,13 +53,13 @@
 ```mermaid
 xychart-beta
     title "decolua/9router 星数(近 26 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 31158 --> 33323
-    line [31799, 31338, 32124, 32221, 32280, 32316, 32375, 32433, 32481, 32519, 32567, 32610, 32643, 32673, 32711, 32744, 32796, 32840, 32883, 32924, 32951, 32990, 33039, 33080, 33111, 33143]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 31155 --> 33357
+    line [31338, 32124, 32221, 32280, 32316, 32375, 32433, 32481, 32519, 32567, 32610, 32643, 32673, 32711, 32744, 32796, 32840, 32883, 32924, 32951, 32990, 33039, 33080, 33111, 33143, 33174]
 ```
 
-2026-11-02 31,799 → 2026-12-05 33,143（+1,344）
+2026-11-06 31,338 → 2026-12-06 33,174（+1,836）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `441007d358aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `af7ba202fa07` · [字段定义](../../DATASET.md)*

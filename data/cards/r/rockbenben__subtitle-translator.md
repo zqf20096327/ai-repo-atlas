@@ -1,10 +1,10 @@
 # rockbenben/subtitle-translator
 
-⭐ 1,222 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rockbenben/subtitle-translator) · [官网](https://tools.newzone.top/en/subtitle-translator) · 个人维护 · 中文 README
+⭐ 1,223 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rockbenben/subtitle-translator) · [官网](https://tools.newzone.top/en/subtitle-translator) · 个人维护 · 中文 README
 
-**浏览器端批量字幕翻译工具：整季一次译完且不动时轴**
+**字幕批量翻译工具：整季一次译完且时轴不变**
 
-面向需要批量翻译字幕的用户，读取 .srt/.ass/.vtt/.lrc 文件，在本地剥离时间轴与 cue 编号后仅将台词文本发送至翻译引擎，翻译后重组还原时轴。支持 8 个传统机器翻译 API 与 27 个 LLM 提供商/网关、120+ 目标语言、一次输出多语言文件、双语字幕导出。默认运行在浏览器中（数据与 API key 不出本地），另提供 yarn cli 以命令行无头运行同一引擎，支持断点续译与本地缓存。
+基于浏览器的批量字幕翻译工具，支持 .srt/.ass/.vtt/.lrc 格式，可在本地抽取时间轴与 cue 编号、仅发送对白文本到翻译引擎，避免时轴被改写。支持一次批量上传整季文件、多目标语言一次导出、双语输出与格式互转，可接入 8 种传统翻译 API 与 27 个 LLM 提供商及网关。提供 CLI 以同一引擎无头运行，翻译结果缓存在本地 IndexedDB，字幕内容与 API key 不经过服务器。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 本地剥离时轴后仅发送台词，翻译结果重组时间轴
-- 批量上传整季字幕，逐文件独立翻译并导出汇总结果
-- 支持 8 个传统 MT API 与 27 个 LLM 提供商/网关，120+ 语言
-- LLM 模式支持上下文台词、自定义 prompt、温度与思考模式
+- 本地剥离时轴与 cue 编号，仅对白文本送翻译引擎
+- 整季批量上传，多目标语言一次翻译并分别导出
+- 支持 8 种传统 MT API 与 27 个 LLM 提供商/网关
+- CLI 与 Web 共用同一引擎、解析器与缓存，可断点续跑
 
 ## 适用场景
 
-- 一次翻译整季动漫/剧集的字幕文件
-- 制作原文+译文的双语字幕
-- 将 LRC 歌词或 Markdown、JSON 文案批量翻译成多语言
+- 把整季剧集字幕一次性翻译成中文并保留时轴
+- 为动画/技术演讲字幕生成双语 ASS 输出
+- 通过 CLI 脚本化批量翻译并断点续跑
+- 从字幕中提取纯文本供 AI 摘要或内容再利用
 
 ## 场景标签
 
- · 领域:翻译/字幕工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L12: **Subtitle Translator** is a free, browser-based batch subtitle translation tool for `.srt`, `.ass`, `.vtt`, and `.
-> L55: **DeepSeek**, **OpenAI**, **Claude**, **Gemini**, **Qwen**, **Moonshot (Kimi)**, **Doubao**, **Xiaomi MiMo**, **Zhi
-> L59: **OpenRouter**, **OpenCode Zen**, **Groq**, **SiliconFlow**, **Atlas Cloud**, **GitHub Models**, **Nvidia NIM**, **
+> L26: - **Structural Separation**: Timecodes, cue numbers, ASS headers, and VTT cue IDs are extracted locally — only dial
+> L36: Supports **8 traditional MT APIs** and **27 LLM providers and gateways**:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rockbenben/subtitle-translator 星数(近 20 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
-    y-axis "stars" 1172 --> 1226
-    line [1186, 1176, 1193, 1197, 1198, 1200, 1201, 1202, 1203, 1204, 1205, 1206, 1209, 1212, 1214, 1215, 1217, 1219, 1221, 1222]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    y-axis "stars" 1172 --> 1227
+    line [1176, 1193, 1197, 1198, 1200, 1201, 1202, 1203, 1204, 1205, 1206, 1209, 1212, 1214, 1215, 1217, 1219, 1221, 1222, 1223]
 ```
 
-2026-11-02 1,186 → 2026-12-05 1,222（+36）
+2026-11-06 1,176 → 2026-12-06 1,223（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `a635066a59af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b89539ca66a7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # kukucaiCndy/Corum-Harness
 
-⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kukucaiCndy/Corum-Harness) · 个人维护 · 中文 README
+⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/kukucaiCndy/Corum-Harness) · 个人维护 · 中文 README
 
 **基于 DeepSeek Harness 的桌面 Agent 产品发行版**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kukucaiCndy/Corum-Harness 星数(近 11 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05"]
-    y-axis "stars" 87 --> 112
-    line [98, 89, 101, 102, 103, 104, 106, 107, 109, 110, 110]
+    title "kukucaiCndy/Corum-Harness 星数(近 10 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-06"]
+    y-axis "stars" 87 --> 113
+    line [89, 101, 102, 103, 104, 106, 107, 109, 110, 111]
 ```
 
-2026-11-02 98 → 2026-12-05 110（+12）
+2026-11-06 89 → 2026-12-06 111（+22）
 
 
 ---

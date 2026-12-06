@@ -1,6 +1,6 @@
 # Chanzi-keji/aisast
 
-⭐ 3 · 推送 2026-11-15 · [GitHub](https://github.com/Chanzi-keji/aisast) · [官网](https://www.chanzikeji.com) · 组织维护 · 中文 README
+⭐ 3 · 推送 2026-12-05 · [GitHub](https://github.com/Chanzi-keji/aisast) · [官网](https://www.chanzikeji.com) · 组织维护 · 中文 README
 
 **面向开发者的 AI 多智能体代码安全审计桌面工具**
 
@@ -46,12 +46,12 @@ Electron 桌面工具，输入源码目录或 Git 仓库后执行五阶段审计
 ```mermaid
 xychart-beta
     title "Chanzi-keji/aisast 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-05"]
+    x-axis ["2026-12-03", "2026-12-06"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-05 3（+0）
+2026-12-03 3 → 2026-12-06 3（+0）
 
 
 ---

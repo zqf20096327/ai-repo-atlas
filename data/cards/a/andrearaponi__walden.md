@@ -1,6 +1,6 @@
 # andrearaponi/walden
 
-⭐ 63 · Go · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
+⭐ 65 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/andrearaponi/walden) · [官网](https://andrearaponi.github.io/walden/) · 个人维护
 
 **给用编码代理开发团队的规格验证 CLI：证明代码符合规格**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "andrearaponi/walden 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-27", "2026-12-05"]
-    y-axis "stars" 41 --> 65
-    line [54, 43, 58, 59, 60, 61, 62, 63, 63]
+    title "andrearaponi/walden 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-27", "2026-12-06"]
+    y-axis "stars" 41 --> 67
+    line [43, 58, 59, 60, 61, 62, 63, 65]
 ```
 
-2026-11-02 54 → 2026-12-05 63（+9）
+2026-11-06 43 → 2026-12-06 65（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # literallydotdev/aeo
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/literallydotdev/aeo) · [官网](https://www.literally.dev) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/literallydotdev/aeo) · [官网](https://www.literally.dev) · 组织维护
 
 **本地运行的 AI 可见性（AEO）审计 CLI：检查 AI 助手是否提及并引用你的品牌**
 
@@ -45,13 +45,13 @@ literally-aeo 是一个本地运行的命令行审计工具，向 ChatGPT、Clau
 
 ```mermaid
 xychart-beta
-    title "literallydotdev/aeo 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05"]
+    title "literallydotdev/aeo 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
     y-axis "stars" 5 --> 24
-    line [6, 7, 14, 15, 18, 22, 23]
+    line [6, 7, 14, 15, 18, 22, 23, 23]
 ```
 
-2026-11-08 6 → 2026-12-05 23（+17）
+2026-11-08 6 → 2026-12-06 23（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # weavon/weavon
 
-⭐ 194 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.github.io/weavon/) · 组织维护
+⭐ 608 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
 **Pandoc 3.13 的 Rust 文档格式转换器替代品**
 
@@ -41,6 +41,18 @@
 > L35: - Connect tools through the Model Context Protocol with `weavon mcp`.
 > L169: Start Weavon with the name `pandoc` and it runs in compat mode, which behaves
 > L285: Native mode starts when you run the program as `weavon`. It accepts the same
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weavon/weavon 星数(近 2 点)"
+    x-axis ["2026-12-05", "2026-12-06"]
+    y-axis "stars" 153 --> 649
+    line [194, 608]
+```
+
+2026-12-05 194 → 2026-12-06 608（+414）
 
 
 ---
