@@ -1,6 +1,6 @@
 # 9rain666/9rain
 
-⭐ 24 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/9rain666/9rain) · [官网](https://github.com/9rain666/9rain/releases) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/9rain666/9rain) · [官网](https://github.com/9rain666/9rain/releases) · 个人维护 · 中文 README
 
 **离线 .docx 论文清洗与自然化工具，输出 Word 修订稿**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "9rain666/9rain 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 20 --> 25
-    line [21, 24]
+    title "9rain666/9rain 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 20 --> 34
+    line [21, 24, 33]
 ```
 
-2026-12-05 21 → 2026-12-06 24（+3）
+2026-12-05 21 → 2026-12-07 33（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # mahdidavoodi7/expo-thinking-orbs
 
-⭐ 43 · TypeScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/mahdidavoodi7/expo-thinking-orbs) · [官网](https://motionary.dev/blog/react-native-ai-loading-animation) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/mahdidavoodi7/expo-thinking-orbs) · [官网](https://motionary.dev/blog/react-native-ai-loading-animation) · 个人维护
 
 **React Native/Expo 的 AI 思考指示器与语音 Agent 球形动画组件库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mahdidavoodi7/expo-thinking-orbs 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-11-07", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-06 42 → 2026-12-06 43（+1）
+2026-11-07 42 → 2026-12-07 44（+2）
 
 
 ---

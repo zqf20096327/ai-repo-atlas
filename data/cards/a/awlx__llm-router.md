@@ -1,6 +1,6 @@
 # awlx/llm-router
 
-⭐ 8 · Go · MIT · 推送 2026-10-25 · [GitHub](https://github.com/awlx/llm-router) · 个人维护
+⭐ 8 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/awlx/llm-router) · 个人维护
 
 **面向多模型服务器的 OpenAI 兼容路由代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awlx/llm-router 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-11-01 8 → 2026-12-06 8（+0）
+2026-11-02 8 → 2026-12-07 8（+0）
 
 
 ---

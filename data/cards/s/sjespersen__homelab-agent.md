@@ -1,6 +1,6 @@
 # sjespersen/homelab-agent
 
-⭐ 30 · Shell · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sjespersen/homelab-agent) · 个人维护
+⭐ 31 · Shell · MIT · 推送 2026-10-31 · [GitHub](https://github.com/sjespersen/homelab-agent) · 个人维护
 
 **把廉价主机变成常驻 AI agent 服务器的家庭实验室一体仓**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sjespersen/homelab-agent 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 25 --> 31
-    line [26, 28, 29, 30, 30]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 25 --> 32
+    line [26, 28, 29, 30, 31]
 ```
 
-2026-11-06 26 → 2026-12-06 30（+4）
+2026-11-07 26 → 2026-12-07 31（+5）
 
 
 ---

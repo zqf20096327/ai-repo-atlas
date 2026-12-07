@@ -1,6 +1,6 @@
 # Davidpazn/agentic-finance-distributional-shield
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Davidpazn/agentic-finance-distributional-shield) · [官网](https://www.wiley.com/en-gb/agentic-finance-mathematics-architecture-and-governance-for-ai-agents-in-finance-p-9781394380879) · 组织维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Davidpazn/agentic-finance-distributional-shield) · [官网](https://www.wiley.com/en-gb/agentic-finance-mathematics-architecture-and-governance-for-ai-agents-in-finance-p-9781394380879) · 组织维护
 
 **《Agentic Finance》配套代码：AI 交易代理的分布式风险屏蔽层**
 
@@ -40,6 +40,18 @@ Wiley 图书《Agentic Finance》的官方配套仓库：140 个可运行示例�
 > L29: |**The risk shield**|`agentic_spine`, a library you install with pip: typed contracts, policy limits, Monte Carlo V
 > L32: |**Skills and hooks**|The same rule inside an agent harness: five Agent Skills and four Claude Code hooks|
 > L21: Everything runs offline and gives the same decisions every time: synthetic market data, mocked language models, fix
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Davidpazn/agentic-finance-distributional-shield 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
+```
+
+2026-12-06 10 → 2026-12-07 13（+3）
 
 
 ---

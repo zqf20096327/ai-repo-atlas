@@ -1,6 +1,6 @@
 # arc-labs-ai/brain-db
 
-⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/arc-labs-ai/brain-db) · [官网](https://docs.arc-labs.ai) · 组织维护
+⭐ 65 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/arc-labs-ai/brain-db) · [官网](https://docs.arc-labs.ai) · 组织维护
 
 **为 AI agent 提供带溯源与时间有效性的记忆数据库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arc-labs-ai/brain-db 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-16", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 40 --> 66
-    line [42, 45, 46, 50, 51, 54, 64]
+    title "arc-labs-ai/brain-db 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-16", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 40 --> 67
+    line [42, 45, 46, 50, 51, 54, 64, 65]
 ```
 
-2026-11-06 42 → 2026-12-06 64（+22）
+2026-11-07 42 → 2026-12-07 65（+23）
 
 
 ---

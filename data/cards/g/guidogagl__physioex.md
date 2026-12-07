@@ -1,6 +1,6 @@
 # guidogagl/physioex
 
-⭐ 33 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/guidogagl/physioex) · [官网](https://guidogagl.github.io/physioex/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/guidogagl/physioex) · [官网](https://guidogagl.github.io/physioex/) · 组织维护
 
 **生理信号深度学习分类器的训练与可解释性 PyTorch 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guidogagl/physioex 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-11-06 30 → 2026-12-06 33（+3）
+2026-11-07 30 → 2026-12-07 33（+3）
 
 
 ---

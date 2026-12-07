@@ -1,6 +1,6 @@
 # foxminchan/BookWorm
 
-⭐ 507 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
+⭐ 508 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
 
 **基于 Aspire 微服务构建多智能体应用的参考架构**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "foxminchan/BookWorm 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-06"]
+    title "foxminchan/BookWorm 星数(近 7 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-06", "2026-12-07"]
     y-axis "stars" 505 --> 509
-    line [507, 508, 507, 508, 506, 507]
+    line [507, 508, 507, 508, 506, 507, 508]
 ```
 
-2026-11-06 507 → 2026-12-06 507（+0）
+2026-11-07 507 → 2026-12-07 508（+1）
 
 
 ---

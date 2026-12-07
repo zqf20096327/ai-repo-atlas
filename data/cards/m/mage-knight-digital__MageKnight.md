@@ -1,6 +1,6 @@
 # mage-knight-digital/MageKnight
 
-⭐ 10 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mage-knight-digital/MageKnight) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mage-knight-digital/MageKnight) · 组织维护
 
 **Mage Knight 桌游的开源数字实现与 RL 训练环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mage-knight-digital/MageKnight 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-04", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-04 10 → 2026-12-06 10（+0）
+2026-12-04 10 → 2026-12-07 11（+1）
 
 
 ---

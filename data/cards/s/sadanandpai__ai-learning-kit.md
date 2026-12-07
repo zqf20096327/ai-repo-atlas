@@ -1,6 +1,6 @@
 # sadanandpai/ai-learning-kit
 
-⭐ 206 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/sadanandpai/ai-learning-kit) · 个人维护
+⭐ 209 · MIT · 推送 2026-08-02 · [GitHub](https://github.com/sadanandpai/ai-learning-kit) · 个人维护
 
 **AI/ML 学习资源策展清单：路线图、课程、仓库与练习平台分类汇编**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sadanandpai/ai-learning-kit 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 203 --> 207
-    line [205, 204, 205, 206, 206]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 203 --> 210
+    line [205, 204, 205, 206, 209]
 ```
 
-2026-11-06 205 → 2026-12-06 206（+1）
+2026-11-07 205 → 2026-12-07 209（+4）
 
 
 ---

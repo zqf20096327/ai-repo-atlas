@@ -1,6 +1,6 @@
 # butttons/dora
 
-⭐ 109 · TypeScript · MIT · 推送 2026-03-10 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
+⭐ 110 · TypeScript · MIT · 推送 2026-03-10 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
 
 **把 SCIP 索引转为 SQLite 供 AI agent 查询代码库的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "butttons/dora 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 108 --> 110
-    line [109, 109]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 108 --> 111
+    line [109, 110]
 ```
 
-2026-11-06 109 → 2026-12-06 109（+0）
+2026-11-07 109 → 2026-12-07 110（+1）
 
 
 ---

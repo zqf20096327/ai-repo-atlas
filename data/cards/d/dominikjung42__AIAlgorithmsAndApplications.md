@@ -44,13 +44,13 @@ Darmstadt 理工大学自 2019 年开设的硕士课程教学仓库，为无或�
 
 ```mermaid
 xychart-beta
-    title "dominikjung42/AIAlgorithmsAndApplications 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "dominikjung42/AIAlgorithmsAndApplications 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 59 --> 62
-    line [60, 61]
+    line [60, 61, 61]
 ```
 
-2026-11-06 60 → 2026-12-06 61（+1）
+2026-11-07 60 → 2026-12-07 61（+1）
 
 
 ---

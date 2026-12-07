@@ -40,6 +40,18 @@
 > L3: A native **DeepSeek Harness** plugin for OpenFOAM: 60 tools and 16 on-demand
 > L35: Requirements: **DSH `>=0.2.2-rc.1`** (declared as `engines.dsh`, so an older host
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yakovlev-i-a/dsh-openfoam-workbench 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aa185e72c308` · [字段定义](../../DATASET.md)*

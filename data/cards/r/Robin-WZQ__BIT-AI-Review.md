@@ -1,6 +1,6 @@
 # Robin-WZQ/BIT-AI-Review
 
-⭐ 261 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/Robin-WZQ/BIT-AI-Review) · 个人维护 · 中文 README
+⭐ 262 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/Robin-WZQ/BIT-AI-Review) · 个人维护 · 中文 README
 
 **北理工人工智能专业本科课程资料与经验分享合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Robin-WZQ/BIT-AI-Review 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 256 --> 262
-    line [257, 258, 259, 260, 261, 261]
+    x-axis ["2026-11-07", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 256 --> 263
+    line [257, 258, 259, 260, 261, 262]
 ```
 
-2026-11-06 257 → 2026-12-06 261（+4）
+2026-11-07 257 → 2026-12-07 262（+5）
 
 
 ---

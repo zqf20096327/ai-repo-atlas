@@ -1,6 +1,6 @@
 # Camil-H/cli-agent-lint
 
-⭐ 59 · Go · MIT · 推送 2026-05-08 · [GitHub](https://github.com/Camil-H/cli-agent-lint) · 个人维护
+⭐ 59 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Camil-H/cli-agent-lint) · 个人维护
 
 **审计 CLI 工具对 AI agent 就绪度的静态/主动检查与评分工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Camil-H/cli-agent-lint 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-06 58 → 2026-12-06 59（+1）
+2026-11-07 58 → 2026-12-07 59（+1）
 
 
 ---

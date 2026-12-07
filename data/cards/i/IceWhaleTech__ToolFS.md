@@ -1,6 +1,6 @@
 # IceWhaleTech/ToolFS
 
-⭐ 34 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/IceWhaleTech/ToolFS) · 组织维护 · 中文 README
+⭐ 35 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/IceWhaleTech/ToolFS) · 组织维护 · 中文 README
 
 **面向 LLM Agent 的 FUSE 虚拟文件系统框架，统一文件/记忆/RAG/技能接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IceWhaleTech/ToolFS 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 28 --> 35
-    line [29, 33, 34, 34]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 28 --> 36
+    line [29, 33, 34, 35]
 ```
 
-2026-11-06 29 → 2026-12-06 34（+5）
+2026-11-07 29 → 2026-12-07 35（+6）
 
 
 ---

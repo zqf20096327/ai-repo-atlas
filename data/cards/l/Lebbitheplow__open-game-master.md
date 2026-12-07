@@ -1,6 +1,6 @@
 # Lebbitheplow/open-game-master
 
-⭐ 105 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Lebbitheplow/open-game-master) · [官网](https://opengamemaster.com) · 个人维护
+⭐ 105 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Lebbitheplow/open-game-master) · [官网](https://opengamemaster.com) · 个人维护
 
 **在本地或云端模型上运行 AI 游戏主持的 5e 桌游服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lebbitheplow/open-game-master 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 83 --> 107
     line [85, 86, 88, 89, 91, 95, 101, 103, 104, 105, 105]
 ```
 
-2026-11-16 85 → 2026-12-06 105（+20）
+2026-11-16 85 → 2026-12-07 105（+20）
 
 
 ---

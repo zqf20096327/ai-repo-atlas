@@ -1,6 +1,6 @@
 # jcartu/WARMIND
 
-⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jcartu/WARMIND) · [官网](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jcartu/WARMIND) · [官网](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) · 个人维护
 
 **为本地推理工程师生成降低拒答的模型检查点与 SM120 运行核心**
 
@@ -40,6 +40,18 @@ WARMIND 提供一组经弃权与能力评测的本地模型检查点、独立残
 > L7: **WARMIND** is an engineering suite of refusal-reduced local model checkpoints, standalone residual-stream steering 
 > L9: ## 1. Per-Request `DUO` Mode Switching (`Flare >= v0.4.4`, `#505`)
 > L13: `Flare >= v0.4.4` (`NVIDIA/hyperflare-inference#505`, commit `85de9eae`) binds signed `core_parameters` scalars per
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jcartu/WARMIND 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
 
 
 ---

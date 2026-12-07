@@ -1,10 +1,10 @@
 # cssmagic/Awesome-AI
 
-⭐ 308 · 推送 2026-12-04 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
+⭐ 309 · 推送 2026-12-06 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
 
-**面向开发者的 AI 模型、编程工具与学习资料策展清单**
+**面向 AI 学习使用者的 LLM/编程/创作工具资料清单**
 
-一份中英双语的 AI 资源策展清单，按大语言模型、AI 编程、AI 绘画/音频/视频、AI 网站工具等类别组织条目。每个条目收录官网、API 文档、定价页与 Playground 链接，覆盖 OpenAI、Anthropic、Google、DeepSeek、智谱、月之暗面及多家中国模型厂商，以及 Codex、Claude Code、Copilot、Cursor 等编程工具。作者声明会定期更新，可用 Ctrl+F 检索。
+一份人工整理的 AI 资源指南，覆盖大语言模型、AI 编程工具、AI 图像/音频/视频生成与 AI 网站工具等类别，按章节组织条目并给出官网、API 文档、定价页等链接。读者为希望了解和选用这些模型与工具的开发者与普通用户。README 定期更新，页内可用搜索查找条目。内容以链接编目为主，不含安装或运行说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 中英双语，按 LLM/AI 编程/AI 多媒体四类组织
-- 每条目附官网、API 文档与定价页链接
-- 覆盖国内外多家模型厂商与编程工具
-- 作者声明定期更新并支持页面内检索
+- 覆盖 LLM、AI 编程、AI 绘画/音频/视频等多个类别的资料清单
+- 为每个模型/工具提供官网、API 文档与定价链接
+- 含 ChatGPT、Claude Code、GitHub Copilot、Cursor 等工具的套餐与价格信息
+- 中英双语版本
 
 ## 适用场景
 
-- 选型时查找某模型或编程工具的官方文档与定价入口
-- 了解各家模型 API 的接入文档位置
-- 浏览 AI 编程工具的功能与收费模式概览
+- 查找各大 LLM 的官网与 API 文档入口
+- 对比主流 AI 编程工具的接入方式与订阅价格
+- 了解国产大模型家族（DeepSeek、GLM、Kimi 等）的资源分布
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L5: A curated guide to using and building with AI, covering large language models (LLMs), AI coding, image generation, a
-> L7: > ### Contents
-> L17: ## Large Language Models
+> L15: > 💡 Bookmark this guide for reference. We update it regularly.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cssmagic/Awesome-AI 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 302 --> 309
-    line [303, 306, 307, 308, 308]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 302 --> 310
+    line [303, 306, 307, 308, 309]
 ```
 
-2026-11-06 303 → 2026-12-06 308（+5）
+2026-11-07 303 → 2026-12-07 309（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `4e66ed2eee59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ed932882674a` · [字段定义](../../DATASET.md)*

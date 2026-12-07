@@ -1,6 +1,6 @@
 # AIcivilization/dsh-vps
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AIcivilization/dsh-vps) · [官网](https://aicivilization.github.io/dsh-vps/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AIcivilization/dsh-vps) · [官网](https://aicivilization.github.io/dsh-vps/) · 个人维护 · 中文 README
 
 **给开发者一键部署 DeepSeek Harness 到 VPS 的部署工具**
 
@@ -45,13 +45,13 @@ dsh-vps 是 DeepSeek Harness（DSH）的 VPS 部署工具，解决 DSH 特权接
 
 ```mermaid
 xychart-beta
-    title "AIcivilization/dsh-vps 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 8 --> 16
-    line [9, 12, 13, 15]
+    title "AIcivilization/dsh-vps 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 8 --> 17
+    line [9, 12, 13, 15, 16]
 ```
 
-2026-11-06 9 → 2026-12-06 15（+6）
+2026-11-07 9 → 2026-12-07 16（+7）
 
 
 ---

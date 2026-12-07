@@ -1,6 +1,6 @@
 # nuwa-protocol/nuwa
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/nuwa-protocol/nuwa) · [官网](https://nuwa.dev) · 组织维护
+⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/nuwa-protocol/nuwa) · [官网](https://nuwa.dev) · 组织维护
 
 **Nuwa 协议 monorepo：DID 认证与加密货币支付的 AI agent 平台**
 
@@ -44,12 +44,12 @@ Nuwa 是一个 monorepo，包含 AI 平台的协议规范与产品组件：用�
 ```mermaid
 xychart-beta
     title "nuwa-protocol/nuwa 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 46 --> 49
-    line [48, 47, 47]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 45 --> 49
+    line [48, 47, 46]
 ```
 
-2026-11-06 48 → 2026-12-06 47（-1）
+2026-11-07 48 → 2026-12-07 46（-2）
 
 
 ---

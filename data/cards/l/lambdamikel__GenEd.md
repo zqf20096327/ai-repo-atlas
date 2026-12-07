@@ -1,6 +1,6 @@
 # lambdamikel/GenEd
 
-⭐ 22 · Common Lisp · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/lambdamikel/GenEd) · [官网](https://www.michael-wessel.info/thesis.html#gened) · 个人维护
+⭐ 22 · Common Lisp · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/lambdamikel/GenEd) · [官网](https://www.michael-wessel.info/thesis.html#gened) · 个人维护
 
 **用描述逻辑对图形记法做形式推理的可视化图形编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lambdamikel/GenEd 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-06 22 → 2026-12-06 22（+0）
+2026-11-07 22 → 2026-12-07 22（+0）
 
 
 ---

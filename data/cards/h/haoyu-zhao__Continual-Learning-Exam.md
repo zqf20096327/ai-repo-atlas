@@ -44,13 +44,13 @@ Continual Learning Exam（CLE）是评测 agent 能否习得、保留并复用�
 
 ```mermaid
 xychart-beta
-    title "haoyu-zhao/Continual-Learning-Exam 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-10", "2026-11-13", "2026-11-18", "2026-12-06"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    title "haoyu-zhao/Continual-Learning-Exam 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-10", "2026-11-13", "2026-11-18", "2026-12-07"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15, 15]
 ```
 
-2026-11-01 11 → 2026-12-06 15（+4）
+2026-11-02 12 → 2026-12-07 15（+3）
 
 
 ---

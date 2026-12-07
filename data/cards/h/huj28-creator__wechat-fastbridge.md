@@ -1,6 +1,6 @@
 # huj28-creator/wechat-fastbridge
 
-⭐ 11 · JavaScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/huj28-creator/wechat-fastbridge) · [官网](https://github.com/huj28-creator/wechat-fastbridge) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/huj28-creator/wechat-fastbridge) · [官网](https://github.com/huj28-creator/wechat-fastbridge) · 个人维护 · 中文 README
 
 **让 Codex 快速读写 macOS 微信消息的本地 MCP 桥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huj28-creator/wechat-fastbridge 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-12-06"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-08", "2026-11-18", "2026-12-07"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-08 10 → 2026-12-06 11（+1）
+2026-11-08 10 → 2026-12-07 12（+2）
 
 
 ---

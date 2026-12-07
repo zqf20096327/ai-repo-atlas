@@ -1,6 +1,6 @@
 # dinhgia2106/VIMEK
 
-⭐ 16 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://dinhgia2106.github.io/VIMEK/) · 个人维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/dinhgia2106/VIMEK) · [官网](https://dinhgia2106.github.io/VIMEK/) · 个人维护
 
 **Windows/macOS 越南语输入法，带离线 AI 声调建议**
 
@@ -41,6 +41,18 @@
 > L5: A Vietnamese input method for Windows and macOS, developed by GrazT.
 > L15: - Five ways of typing: AI (type without marks, AI suggests them), Telex + AI, VNI + AI, Telex and VNI, with tones p
 > L26: - AI suggestions for text typed without accents or spaces (`xinchao` → `xin chào`), running
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dinhgia2106/VIMEK 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 15 --> 19
+    line [16, 18]
+```
+
+2026-12-06 16 → 2026-12-07 18（+2）
 
 
 ---

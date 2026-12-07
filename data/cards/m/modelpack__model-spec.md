@@ -1,6 +1,6 @@
 # modelpack/model-spec
 
-⭐ 242 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelpack/model-spec) · [官网](https://modelpack.org) · 组织维护
+⭐ 243 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelpack/model-spec) · [官网](https://modelpack.org) · 组织维护
 
 **CNCF 主持的 LLM 打包分发开放规范标准**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "modelpack/model-spec 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 236 --> 243
-    line [237, 240, 241, 242, 242]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 236 --> 244
+    line [237, 240, 241, 242, 243]
 ```
 
-2026-11-06 237 → 2026-12-06 242（+5）
+2026-11-07 237 → 2026-12-07 243（+6）
 
 
 ---

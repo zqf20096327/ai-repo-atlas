@@ -1,6 +1,6 @@
 # predict-idlab/pyRDF2Vec
 
-⭐ 269 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/predict-idlab/pyRDF2Vec) · [官网](https://pyrdf2vec.readthedocs.io/en/latest/) · 组织维护
+⭐ 270 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/predict-idlab/pyRDF2Vec) · [官网](https://pyrdf2vec.readthedocs.io/en/latest/) · 组织维护
 
 **知识图谱实体嵌入生成库（RDF2Vec 的 Python 实现与扩展）**
 
@@ -46,12 +46,12 @@ RDF2Vec 论文算法的 Python 实现与扩展：在知识图谱上按可配置�
 ```mermaid
 xychart-beta
     title "predict-idlab/pyRDF2Vec 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 268 --> 270
-    line [269, 269]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 268 --> 271
+    line [269, 270]
 ```
 
-2026-11-06 269 → 2026-12-06 269（+0）
+2026-11-07 269 → 2026-12-07 270（+1）
 
 
 ---

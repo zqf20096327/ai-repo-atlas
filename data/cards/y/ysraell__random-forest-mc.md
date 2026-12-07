@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ysraell/random-forest-mc 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "ysraell/random-forest-mc 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 51 --> 55
-    line [52, 54]
+    line [52, 54, 54]
 ```
 
-2026-11-06 52 → 2026-12-06 54（+2）
+2026-11-07 52 → 2026-12-07 54（+2）
 
 
 ---

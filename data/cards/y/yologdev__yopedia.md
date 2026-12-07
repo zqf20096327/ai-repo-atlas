@@ -1,6 +1,6 @@
 # yologdev/yopedia
 
-⭐ 77 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/yologdev/yopedia) · [官网](https://yologdev.github.io/yopedia/) · 组织维护
+⭐ 77 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/yologdev/yopedia) · [官网](https://yologdev.github.io/yopedia/) · 组织维护
 
 **人类与 agent 共读共写的开源 wiki，由多个 AI agent 自主构建维护**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yologdev/yopedia 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-04", "2026-12-07"]
     y-axis "stars" 67 --> 78
     line [68, 75, 76, 77, 77]
 ```
 
-2026-11-06 68 → 2026-12-06 77（+9）
+2026-11-07 68 → 2026-12-07 77（+9）
 
 
 ---

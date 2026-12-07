@@ -44,13 +44,13 @@ CLI 工具与框架插件组合：用 agent-tail run 包装任意开发命令，
 
 ```mermaid
 xychart-beta
-    title "gillkyle/agent-tail 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "gillkyle/agent-tail 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 92 --> 95
-    line [93, 94]
+    line [93, 94, 94]
 ```
 
-2026-11-06 93 → 2026-12-06 94（+1）
+2026-11-07 93 → 2026-12-07 94（+1）
 
 
 ---

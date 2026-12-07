@@ -1,6 +1,6 @@
 # matthewyjiang/rho
 
-⭐ 17 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
 
 **Rust 编写的轻量终端编码代理框架，多提供商编排**
 
@@ -45,12 +45,12 @@ Rho 是一个以 Rust 实现的终端优先 agent harness，面向开发者。�
 ```mermaid
 xychart-beta
     title "matthewyjiang/rho 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-06 15 → 2026-12-06 17（+2）
+2026-11-07 15 → 2026-12-07 17（+2）
 
 
 ---

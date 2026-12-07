@@ -1,6 +1,6 @@
 # Omakase-Robotics-Org/omakase-bench
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Omakase-Robotics-Org/omakase-bench) · 组织维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Omakase-Robotics-Org/omakase-bench) · 组织维护 · 中文 README
 
 **机器人大模型仿真基准测试框架：跑任务出评分报告**
 
@@ -47,12 +47,12 @@ omakase-bench 是一个机器人任务基准与执行框架：指定模型后在
 ```mermaid
 xychart-beta
     title "Omakase-Robotics-Org/omakase-bench 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-26", "2026-12-07"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-26 5 → 2026-12-06 5（+0）
+2026-11-26 5 → 2026-12-07 5（+0）
 
 
 ---

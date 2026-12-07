@@ -1,6 +1,6 @@
 # LJMStark/Colab-Tools
 
-⭐ 51 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/) · 个人维护 · 中文 README
+⭐ 53 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/) · 个人维护 · 中文 README
 
 **Windows/macOS 桌面工具，一键在 Google Colab 部署视频模型与 LLM 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LJMStark/Colab-Tools 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 0 --> 55
-    line [3, 7, 22, 31, 34, 38, 47, 49, 51, 51]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 0 --> 58
+    line [3, 7, 22, 31, 34, 38, 47, 49, 51, 53]
 ```
 
-2026-11-26 3 → 2026-12-06 51（+48）
+2026-11-26 3 → 2026-12-07 53（+50）
 
 
 ---

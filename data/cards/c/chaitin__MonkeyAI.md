@@ -1,6 +1,6 @@
 # chaitin/MonkeyAI
 
-⭐ 5,444 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/chaitin/MonkeyAI) · [官网](https://work.baizhi.cloud/) · 组织维护 · 中文 README
+⭐ 5,445 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/chaitin/MonkeyAI) · [官网](https://work.baizhi.cloud/) · 组织维护 · 中文 README
 
 **面向团队的开源 AI 工作台，支持办公、编程与设计任务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chaitin/MonkeyAI 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 5415 --> 5446
-    line [5417, 5433, 5442, 5444]
+    title "chaitin/MonkeyAI 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 5415 --> 5447
+    line [5417, 5433, 5442, 5444, 5445]
 ```
 
-2026-12-03 5,417 → 2026-12-06 5,444（+27）
+2026-12-03 5,417 → 2026-12-07 5,445（+28）
 
 
 ---

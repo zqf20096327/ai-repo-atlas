@@ -1,6 +1,6 @@
 # WaseemGhanem98/AgentCheck
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/WaseemGhanem98/AgentCheck) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/WaseemGhanem98/AgentCheck) · 个人维护
 
 **面向开发者的 AI agent 行为测试与 CI 门禁框架**
 
@@ -46,12 +46,12 @@ Python 测试框架：针对 AI agent 的执行行为而非最终回答质量做
 ```mermaid
 xychart-beta
     title "WaseemGhanem98/AgentCheck 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-07"]
     y-axis "stars" 32 --> 75
-    line [72, 41, 39, 36, 35, 35]
+    line [72, 41, 39, 36, 35, 36]
 ```
 
-2026-11-06 72 → 2026-12-06 35（-37）
+2026-11-07 72 → 2026-12-07 36（-36）
 
 
 ---

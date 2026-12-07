@@ -1,6 +1,6 @@
 # skyportal/skyportal
 
-⭐ 136 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/skyportal/skyportal) · [官网](https://skyportal.io) · 组织维护
+⭐ 136 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/skyportal/skyportal) · [官网](https://skyportal.io) · 组织维护
 
 **面向天文研究团队的时域天文数据协作平台**
 
@@ -44,13 +44,13 @@ SkyPortal 是一个天文数据平台，为时域天文学研究提供协作功�
 
 ```mermaid
 xychart-beta
-    title "skyportal/skyportal 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-12-06"]
+    title "skyportal/skyportal 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-11", "2026-12-06", "2026-12-07"]
     y-axis "stars" 133 --> 137
-    line [134, 135, 136]
+    line [134, 135, 136, 136]
 ```
 
-2026-11-06 134 → 2026-12-06 136（+2）
+2026-11-07 134 → 2026-12-07 136（+2）
 
 
 ---

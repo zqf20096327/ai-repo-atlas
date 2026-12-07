@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-Basalt-NVFP4
 
-⭐ 34 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · 个人维护
 
 **面向 Blackwell GPU 用户的 Qwen4-35B NVFP4 本地部署配方**
 
@@ -39,6 +39,18 @@
 
 > L3: # Qwen4-35B-A3B NVFP4 on Basalt (NVIDIA Blackwell `sm_120` & `sm_121`)
 > L20: > **Requirement:** Basalt is built specifically for **NVIDIA Blackwell (`sm_120` / `sm_121`) + CUDA Toolkit 13.0+**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aktor-lab/Qwen4-Basalt-NVFP4 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 33 --> 46
+    line [34, 45]
+```
+
+2026-12-06 34 → 2026-12-07 45（+11）
 
 
 ---

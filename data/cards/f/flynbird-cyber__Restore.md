@@ -1,6 +1,6 @@
 # flynbird-cyber/Restore
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/flynbird-cyber/Restore) · [官网](https://github.com/flynbird-cyber/Restore/issues/1) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/flynbird-cyber/Restore) · [官网](https://github.com/flynbird-cyber/Restore/issues/1) · 个人维护
 
 **AUTOMATIC1111 WebUI 扩展：一键恢复丢失的 txt2img 图片画廊**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "flynbird-cyber/Restore 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-06 3（+0）
+2026-11-30 3 → 2026-12-07 3（+0）
 
 
 ---

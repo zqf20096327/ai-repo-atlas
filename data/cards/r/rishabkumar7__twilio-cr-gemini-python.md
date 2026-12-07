@@ -1,6 +1,6 @@
 # rishabkumar7/twilio-cr-gemini-python
 
-⭐ 33 · Python · 推送 2026-11-13 · [GitHub](https://github.com/rishabkumar7/twilio-cr-gemini-python) · 个人维护
+⭐ 34 · Python · 推送 2026-11-13 · [GitHub](https://github.com/rishabkumar7/twilio-cr-gemini-python) · 个人维护
 
 **用 Twilio 电话与 Gemini API 实现双向语音对话的 AI 助手**
 
@@ -45,12 +45,12 @@ Python/FastAPI 应用：拨打 Twilio 号号后，经 ConversationRelay 建立 W
 ```mermaid
 xychart-beta
     title "rishabkumar7/twilio-cr-gemini-python 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-06 32 → 2026-12-06 33（+1）
+2026-11-07 32 → 2026-12-07 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexellis/rigmark
 
-⭐ 27 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/alexellis/rigmark) · [官网](https://github.com/alexellis/rigmark) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/alexellis/rigmark) · [官网](https://github.com/alexellis/rigmark) · 个人维护
 
 **面向编码 agent 用法的本地 AI 推理服务基准测试工具**
 
@@ -45,12 +45,12 @@ RigMark 是对 OpenAI 兼容本地推理服务做可复现基准测量的工具�
 ```mermaid
 xychart-beta
     title "alexellis/rigmark 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-07", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-06 26 → 2026-12-06 27（+1）
+2026-11-07 26 → 2026-12-07 28（+2）
 
 
 ---

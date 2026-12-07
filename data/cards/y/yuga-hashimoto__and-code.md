@@ -1,10 +1,10 @@
 # yuga-hashimoto/and-code
 
-⭐ 441 · Kotlin · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yuga-hashimoto/and-code) · [官网](https://yuga-hashimoto.github.io/and-code/) · 个人维护
+⭐ 444 · Kotlin · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yuga-hashimoto/and-code) · [官网](https://yuga-hashimoto.github.io/and-code/) · 个人维护
 
-**在 Android 手机本地运行 AI 编程 agent 的原生 GUI 应用**
+**Android 原生 GUI，在手机上本地运行 AI 编程 agent**
 
-AndCode 是一个原生 Android 应用，通过 PRoot 在设备上构建 Alpine Linux（Antigravity 另装 Debian rootfs）环境，自动安装 OpenCode、Claude Code、Google Antigravity、OpenAI Codex 等 CLI agent，提供触摸式聊天界面、文件浏览、diff 审阅、内嵌终端、cron 定时任务、语音输入与 SSE 流式输出；也可通过 LAN/Tailscale/QR 连接 PC 上的 OpenCode 服务器并在对话中切换运行时。应用本身不提供模型服务，认证与推理由对应官方 CLI 处理。分发途径为 F-Droid 与 GitHub Releases APK，可从源码构建。
+AndCode 是一个 Android 原生 GUI 应用，用于在手机上运行 AI 编程 agent，支持 OpenCode、Claude Code、Google Antigravity、OpenAI Codex 四种。on-device 模式通过 PRoot 在本机安装 Alpine Linux 环境并自动下载 agent 二进制（SHA-256 校验），Antigravity 额外使用 Debian rootfs 兼容 glibc；也可远程连接 PC/Mac/Linux 上的 OpenCode 服务器，支持会话中途在本地与远程运行时间切换。提供 diff 审阅、工具审批、定时任务、语音输入、TTS、嵌入式终端等功能。安装途径为 F-Droid、Releases APK 或源码构建。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ AndCode 是一个原生 Android 应用，通过 PRoot 在设备上构建 Alpine 
 
 ## 能力要点
 
-- PRoot 在 Android 设备本地运行 OpenCode/Claude Code/Antigravity/Codex，无需 PC
-- 远程连接 PC 端 OpenCode，支持 LAN/Tailscale/QR 发现与对话中途运行时切换
-- 工具审批机制、会话管理、cron 定时任务与唤醒词语音输入
-- agent 可通过内置 MCP 服务器修改应用设置
+- PRoot 本机运行时：自动安装 Alpine Linux、Git 等依赖与 agent 二进制并校验 SHA-256
+- 四种 agent 支持，含 OpenCode 远程连接与 QR/mDNS 发现
+- 会话中途本地/远程运行时切换（handoff）
+- 定时 cron 提示、语音输入与唤醒词、agent 控制的 Guest Browser
 
 ## 适用场景
 
-- 在没有电脑时用手机继续与编程 agent 协作改代码
-- 在手机上浏览 git 仓库、审阅 agent 产生的 diff 并审批危险操作
-- 通过定时任务让 agent 按计划自动运行 prompt
+- 在无 PC 时于手机上与编程 agent 对话修改仓库代码
+- 远程连接 PC 上的 OpenCode 继续或开始会话
+- 定时自动执行提示并查看运行历史
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `语音合成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: AndCode is a native Android GUI app that brings AI coding agents to your phone. Chat with OpenCode, Claude Code, Go
-> L45: On-device agents run inside a Linux environment via PRoot. OpenCode, Claude Code, and Codex use Alpine Linux; Googl
+> L19: > AndCode is an independent, local-first graphical interface that installs or launches supported third-party comman
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yuga-hashimoto/and-code 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 151 --> 467
-    line [177, 220, 228, 229, 230, 234, 237, 241, 242, 247, 259, 277, 286, 305, 320, 331, 357, 367, 380, 389, 403, 412, 422, 427, 433, 441]
+    title "yuga-hashimoto/and-code 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 151 --> 470
+    line [177, 220, 228, 229, 230, 234, 237, 241, 242, 247, 259, 277, 286, 305, 320, 331, 357, 367, 380, 389, 403, 412, 422, 427, 433, 441, 444]
 ```
 
-2026-11-06 177 → 2026-12-06 441（+264）
+2026-11-07 177 → 2026-12-07 444（+267）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `712ce142914e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `260dac70dbb7` · [字段定义](../../DATASET.md)*

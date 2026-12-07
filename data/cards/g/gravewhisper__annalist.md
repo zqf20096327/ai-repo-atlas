@@ -1,6 +1,6 @@
 # gravewhisper/annalist
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gravewhisper/annalist) · [官网](https://gravewhisper.github.io/annalist/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gravewhisper/annalist) · [官网](https://gravewhisper.github.io/annalist/) · 个人维护 · 中文 README
 
 **把 epub 小说读成防剧透 wiki，逐章解锁内容**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gravewhisper/annalist 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-06 3（+0）
+2026-11-30 3 → 2026-12-07 3（+0）
 
 
 ---

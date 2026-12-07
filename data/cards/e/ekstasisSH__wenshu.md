@@ -1,6 +1,6 @@
 # ekstasisSH/wenshu
 
-⭐ 22 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/ekstasisSH/wenshu) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/ekstasisSH/wenshu) · 个人维护 · 中文 README
 
 **面向人文社科研究的本地知识库/RAG/引文/理论谱系 AI 工作流**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ekstasisSH/wenshu 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-06"]
+    title "ekstasisSH/wenshu 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 18 --> 24
-    line [19, 22, 23, 22]
+    line [19, 22, 23, 22, 23]
 ```
 
-2026-11-06 19 → 2026-12-06 22（+3）
+2026-11-07 19 → 2026-12-07 23（+4）
 
 
 ---

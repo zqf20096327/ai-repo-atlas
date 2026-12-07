@@ -1,6 +1,6 @@
 # honestTai/auto-video-workflow
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/honestTai/auto-video-workflow) · [官网](https://hrouter.net/) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/honestTai/auto-video-workflow) · [官网](https://hrouter.net/) · 个人维护 · 中文 README
 
 **给抖音创作者：AI 全自动口播视频生成与发布流水线**
 
@@ -40,6 +40,18 @@
 > L1: auto-video-workflow — 数据驱动的 AI 全自动口播视频生成与抖音发布流水线
 > L22: **给 AI Agent 一句话主题，它自己做完一条 1080p / 60fps 的口播讲解视频并发到抖音。**
 > L33: |**抖音 MCP**（`mcp/` `douyin-video-mcp`）|**10 个 MCP 工具 + 同构 CLI**|本机单账号凭证复用、**近期作品播放与 2s/5s 跳出率复盘**、**单作同级对比与流量来源诊断**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "honestTai/auto-video-workflow 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

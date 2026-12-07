@@ -1,6 +1,6 @@
 # axisvela/praxo-core-lua
 
-⭐ 3 · Lua · MIT · 推送 2026-11-30 · [GitHub](https://github.com/axisvela/praxo-core-lua) · [官网](https://axisvela.github.io/praxo-core/languages/lua/) · 组织维护 · 中文 README
+⭐ 3 · Lua · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-lua) · [官网](https://axisvela.github.io/praxo-core/languages/lua/) · 组织维护 · 中文 README
 
 **可嵌入的 Lua AI agent 框架：提供循环、工具、策略与检查点**
 
@@ -47,12 +47,12 @@ PRAXO-CORE 的 Lua 原生实现，以 LuaRocks 包发布。提供 agent 循环�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-lua 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-29", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-06 3（+0）
+2026-11-29 3 → 2026-12-07 3（+0）
 
 
 ---

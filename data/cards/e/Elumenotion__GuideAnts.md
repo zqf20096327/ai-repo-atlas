@@ -1,6 +1,6 @@
 # Elumenotion/GuideAnts
 
-⭐ 70 · C# · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Elumenotion/GuideAnts) · [官网](https://www.guideants.ai) · 个人维护
+⭐ 69 · C# · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Elumenotion/GuideAnts) · [官网](https://www.guideants.ai) · 个人维护
 
 **面向团队的 AI 工作区：把 AI 项目、对话与成果沉淀为可发布资产**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Elumenotion/GuideAnts 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-04", "2026-12-07"]
     y-axis "stars" 64 --> 71
-    line [65, 67, 68, 69, 70, 70]
+    line [65, 67, 68, 69, 70, 69]
 ```
 
-2026-11-06 65 → 2026-12-06 70（+5）
+2026-11-07 65 → 2026-12-07 69（+4）
 
 
 ---

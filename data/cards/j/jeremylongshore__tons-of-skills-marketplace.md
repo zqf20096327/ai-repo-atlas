@@ -1,16 +1,16 @@
 # jeremylongshore/tons-of-skills-marketplace
 
-⭐ 2,974 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
+⭐ 2,976 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
-**模型无关的 agent 技能市场平台，含 ccpi 包管理器**
+**模型无关的 agent 技能市场，含 ccpi 包管理器**
 
-由 Intent Solutions 维护的 agent-skills 市场平台：包含 428 个编目插件、2,716 个技能、19 个分类，通过 ccpi CLI（npm 发布）或在 Claude Code 内以 marketplace 命令安装。仓库区分四类工件（canonical skill、生成 adapter、一方包、上游镜像），外部插件默认以镜像托管并锁定上游提交与许可。canonical 层不绑定特定 harness，Claude Code 为当前已验证的原生 harness。开发要求 Node.js >=22.12.0 与 pnpm >=9.15.9，认证计划尚未启动。
+由 Intent Solutions 运营的 agent 技能平台：以 harness-free 的规范技能层为源，通过经验证的适配器投影到 Claude Code 等运行环境；收录 428 个目录插件、2,716 个技能、19 个分类。提供 ccpi CLI（pnpm/npm 分发）与 Claude Code 内一条命令安装整个市场。外部插件默认镜像托管，源仓库保持权威，内容锁定文件固定上游作者、许可与 commit。仓库脚手架为 MIT 许可，各插件保留自身许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 428 个编目插件、2,716 个技能，覆盖 19 个分类，计数附复现命令
-- 四类工件区分：canonical skill / 生成 adapter / 一方包 / 上游镜像
-- ccpi CLI 支持 npm 全局安装与技能包安装
-- 外部插件镜像托管，内容 lockfile 记录上游作者、许可与提交
+- harness-free 规范技能层，Claude Code 为当前经原生验证的运行环境
+- ccpi CLI 与 Claude Code 内 /plugin marketplace add 一条命令安装
+- 428 插件 / 2,716 技能 / 19 分类，每个数字附可复现命令
+- 镜像默认托管：上游源锁定、贡献回传上游而非改镜像
 
 ## 适用场景
 
-- 在 Claude Code 中安装 DevOps 自动化等技能包
-- 按分类或任务浏览并下载 agent 技能插件
-- 向市场提交技能插件并通过 intake/review 标准
+- 为 Claude Code agent 批量安装 DevOps、安全等类别的技能包
+- 按类别或按任务浏览与检索 agent 技能目录
+- 将自己的技能插件提交到市场并获得来源归档
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 生态/agent 技能市场
 
 ## 证据(README 行号)
 
 > L7: **A model-agnostic agent-skills platform.** The canonical layer is harness-free by construction; Claude Code is curr
-> L22: ## Install
-> L33: pnpm add -g @intentsolutionsio/ccpi
+> L54: |428|catalog plugins (catalog-entry cohort)|`node scripts/generate-readme-toc.mjs` over `marketplace.extended.json`
+> L100: The 19 categories below link into the live marketplace. Plugin counts are the catalog-entry cohort — regenerated f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jeremylongshore/tons-of-skills-marketplace 星数(近 23 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2858 --> 2984
-    line [2868, 2909, 2911, 2915, 2916, 2918, 2922, 2924, 2925, 2926, 2932, 2935, 2941, 2945, 2948, 2952, 2953, 2957, 2959, 2964, 2965, 2971, 2974]
+    title "jeremylongshore/tons-of-skills-marketplace 星数(近 24 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2858 --> 2986
+    line [2868, 2909, 2911, 2915, 2916, 2918, 2922, 2924, 2925, 2926, 2932, 2935, 2941, 2945, 2948, 2952, 2953, 2957, 2959, 2964, 2965, 2971, 2974, 2976]
 ```
 
-2026-11-06 2,868 → 2026-12-06 2,974（+106）
+2026-11-07 2,868 → 2026-12-07 2,976（+108）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `43f54961d4c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1efd4aab13c2` · [字段定义](../../DATASET.md)*

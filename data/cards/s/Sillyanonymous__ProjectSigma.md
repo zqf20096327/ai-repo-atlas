@@ -1,6 +1,6 @@
 # Sillyanonymous/ProjectSigma
 
-⭐ 18 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Sillyanonymous/ProjectSigma) · [官网](https://discord.gg/YpWrpqT4DF) · 个人维护
+⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Sillyanonymous/ProjectSigma) · [官网](https://discord.gg/YpWrpqT4DF) · 个人维护
 
 **自托管的 AI 角色卡库：百万级卡片管理、搜索、聊天与站点浏览**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sillyanonymous/ProjectSigma 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2 --> 19
-    line [3, 4, 16, 17, 18]
+    title "Sillyanonymous/ProjectSigma 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 20
+    line [3, 4, 16, 17, 18, 19]
 ```
 
-2026-11-25 3 → 2026-12-06 18（+15）
+2026-11-25 3 → 2026-12-07 19（+16）
 
 
 ---

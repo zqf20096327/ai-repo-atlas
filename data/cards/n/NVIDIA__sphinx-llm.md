@@ -1,6 +1,6 @@
 # NVIDIA/sphinx-llm
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA/sphinx-llm) · [官网](https://sphinx-llm.readthedocs.io) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA/sphinx-llm) · [官网](https://sphinx-llm.readthedocs.io) · 组织维护
 
 **为 Sphinx 文档生成 LLM 可消费输出与构建期内容的扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/sphinx-llm 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 44 --> 52
-    line [45, 49, 50, 51]
+    title "NVIDIA/sphinx-llm 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-30", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 44 --> 53
+    line [45, 49, 50, 51, 52]
 ```
 
-2026-11-06 45 → 2026-12-06 51（+6）
+2026-11-07 45 → 2026-12-07 52（+7）
 
 
 ---

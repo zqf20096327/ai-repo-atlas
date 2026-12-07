@@ -45,12 +45,12 @@ Earth Rover 系列第 4 级项目：在树莓派上本机运行 TensorFlow Lite 
 ```mermaid
 xychart-beta
     title "jiteshsaini/robotics-level-4 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-11-06 100 → 2026-12-06 100（+0）
+2026-11-07 100 → 2026-12-07 100（+0）
 
 
 ---

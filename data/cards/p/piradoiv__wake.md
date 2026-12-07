@@ -1,6 +1,6 @@
 # piradoiv/wake
 
-⭐ 6 · Xojo · MIT · 推送 2026-11-18 · [GitHub](https://github.com/piradoiv/wake) · [官网](https://github.com/piradoiv/wake/releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **读取 Claude Code 本地会话记录的 macOS 用量分析应用**
 
@@ -11,7 +11,7 @@ Wake 是一款开源免费的 macOS 原生应用，读取 Claude Code 在本机�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

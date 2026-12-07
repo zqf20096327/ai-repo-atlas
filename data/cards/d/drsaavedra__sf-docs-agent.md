@@ -1,6 +1,6 @@
 # drsaavedra/sf-docs-agent
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/drsaavedra/sf-docs-agent) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/drsaavedra/sf-docs-agent) · 个人维护
 
 **从官方 Salesforce 文档检索并核对引用的 Claude Code 子代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "drsaavedra/sf-docs-agent 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-12-07"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-08 4 → 2026-12-06 4（+0）
+2026-11-08 4 → 2026-12-07 4（+0）
 
 
 ---

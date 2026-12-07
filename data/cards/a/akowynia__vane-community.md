@@ -1,6 +1,6 @@
 # akowynia/vane-community
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/akowynia/vane-community) · [官网](https://lowcyai.pl/vane-community-architektura-i-wdrozenie-prywatnego-silnika-odpowiedzi-ai/) · 个人维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/akowynia/vane-community) · [官网](https://lowcyai.pl/vane-community-architektura-i-wdrozenie-prywatnego-silnika-odpowiedzi-ai/) · 个人维护
 
 **自托管隐私优先的 AI 搜索问答引擎，支持本地与云端模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "akowynia/vane-community 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-12-05", "2026-12-07"]
     y-axis "stars" 4 --> 25
-    line [5, 16, 21, 22, 23, 24, 21, 21]
+    line [5, 16, 21, 22, 23, 24, 21, 22]
 ```
 
-2026-11-06 5 → 2026-12-06 21（+16）
+2026-11-07 5 → 2026-12-07 22（+17）
 
 
 ---

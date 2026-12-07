@@ -1,6 +1,6 @@
 # holasoymalva/guia-de-programacion-con-ai
 
-⭐ 11 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/holasoymalva/guia-de-programacion-con-ai) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/holasoymalva/guia-de-programacion-con-ai) · 个人维护
 
 **西班牙语 AI 编程开发指南：模块化教程与可运行项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "holasoymalva/guia-de-programacion-con-ai 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

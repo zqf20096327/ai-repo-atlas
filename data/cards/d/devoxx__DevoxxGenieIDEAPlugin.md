@@ -1,6 +1,6 @@
 # devoxx/DevoxxGenieIDEAPlugin
 
-⭐ 697 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/devoxx/DevoxxGenieIDEAPlugin) · [官网](https://genie.devoxx.com) · 组织维护
+⭐ 698 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/devoxx/DevoxxGenieIDEAPlugin) · [官网](https://genie.devoxx.com) · 组织维护
 
 **IntelliJ IDEA 的 LLM 代码助手插件，支持本地与云端模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "devoxx/DevoxxGenieIDEAPlugin 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 685 --> 698
-    line [686, 689, 690, 691, 693, 696, 697, 697]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 685 --> 699
+    line [686, 689, 690, 691, 693, 696, 697, 698]
 ```
 
-2026-11-06 686 → 2026-12-06 697（+11）
+2026-11-07 686 → 2026-12-07 698（+12）
 
 
 ---

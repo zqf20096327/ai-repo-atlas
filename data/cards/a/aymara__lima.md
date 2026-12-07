@@ -1,6 +1,6 @@
 # aymara/lima
 
-⭐ 120 · C++ · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/aymara/lima) · [官网](http://aymara.github.io/lima/) · 组织维护
+⭐ 120 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/aymara/lima) · [官网](http://aymara.github.io/lima/) · 组织维护
 
 **面向开发者的多语言 NLP 分析 C++ 工具包**
 
@@ -46,12 +46,12 @@ CEA LIST 开发的多语言自然语言处理分析器，MIT 许可开源。核�
 ```mermaid
 xychart-beta
     title "aymara/lima 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-26", "2026-12-07"]
     y-axis "stars" 118 --> 121
     line [119, 120, 120]
 ```
 
-2026-11-06 119 → 2026-12-06 120（+1）
+2026-11-07 119 → 2026-12-07 120（+1）
 
 
 ---

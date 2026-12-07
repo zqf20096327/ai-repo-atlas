@@ -1,6 +1,6 @@
 # zAbuQasem/daily-security-feed
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/zAbuQasem/daily-security-feed) · [官网](https://zabuqasem.github.io/daily-security-feed/) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zAbuQasem/daily-security-feed) · [官网](https://zabuqasem.github.io/daily-security-feed/) · 个人维护
 
 **AI 分类安全资讯 RSS 聚合管道，日更发布并推送 Discord/Slack**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zAbuQasem/daily-security-feed 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

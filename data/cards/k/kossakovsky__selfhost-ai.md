@@ -1,6 +1,6 @@
 # kossakovsky/selfhost-ai
 
-⭐ 970 · Shell · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kossakovsky/selfhost-ai) · [官网](https://github.com/kossakovsky/selfhost-ai#readme) · 个人维护
+⭐ 971 · Shell · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kossakovsky/selfhost-ai) · [官网](https://github.com/kossakovsky/selfhost-ai#readme) · 个人维护
 
 **一条命令在自有服务器部署 30+ 开源自托管 AI 工具栈**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kossakovsky/selfhost-ai 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 951 --> 971
-    line [952, 958, 960, 962, 963, 964, 965, 966, 967, 968, 970]
+    title "kossakovsky/selfhost-ai 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 951 --> 972
+    line [952, 958, 960, 962, 963, 964, 965, 966, 967, 968, 970, 971]
 ```
 
-2026-11-06 952 → 2026-12-06 970（+18）
+2026-11-07 952 → 2026-12-07 971（+19）
 
 
 ---

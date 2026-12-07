@@ -1,6 +1,6 @@
 # yaoleifly/geministocks
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yaoleifly/geministocks) · [官网](https://mastersgo.cc) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yaoleifly/geministocks) · [官网](https://mastersgo.cc) · 个人维护 · 中文 README
 
 **自带模型（BYOM）的 AI 投研工具：把财经新闻生成结构化分析报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaoleifly/geministocks 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 21 --> 26
-    line [22, 24, 25, 25]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 21 --> 27
+    line [22, 24, 25, 26]
 ```
 
-2026-11-06 22 → 2026-12-06 25（+3）
+2026-11-07 22 → 2026-12-07 26（+4）
 
 
 ---

@@ -1,10 +1,10 @@
 # NodeDB-Lab/nodedb
 
-⭐ 258 · Rust · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/NodeDB-Lab/nodedb) · [官网](https://nodedb.dev) · 组织维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/NodeDB-Lab/nodedb) · [官网](https://nodedb.dev) · 组织维护
 
-**面向 AI agent 的多模型内存与存储引擎，边到云、兼容 PostgreSQL**
+**给 AI agent 提供多模型记忆与存储的数据库引擎**
 
-NodeDB 是定位为 AI agent 记忆与存储引擎的多模数据库：向量、图、文档、列存、时序、空间、KV、全文、NDArray 九类能力共享一个存储核心与查询计划器，通过 pgwire 兼容 PostgreSQL 客户端，另支持 HTTP/WebSocket/RESP/ILP/MessagePack 六种协议。部署形态含嵌入式 NodeDB-Lite（含 WASM，实验性）与分布式服务器 NodeDB Origin（Multi-Raft、CRDT 同步）。面向构建 agent 与本地优先应用的开发者。当前为 public beta（v0.6.2），存储格式在小版本间可能不兼容；采用 source-available 混合许可。
+面向 AI agent 的记忆与存储引擎，将向量、图、文档、列式、时序、空间、KV、全文八类引擎合并到同一存储核心与查询规划器，进程内无网络跳转。以服务器形态（Origin，含分布式 Multi-Raft）与嵌入式库形态（NodeDB-Lite，支持手机/浏览器 WASM）运行，两者通过 CRDT 离线同步。兼容 PostgreSQL wire 协议，可用 psql 或任意 PostgreSQL 客户端连接，另提供 HTTP/REST、RESP、ILP 等六种协议。当前为 public beta（v0.7.0），协议与磁盘格式在 minor 版本间仍会变动。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ NodeDB 是定位为 AI agent 记忆与存储引擎的多模数据库：向量、
 
 ## 能力要点
 
-- 九类引擎（向量/图/文档/列存/时序/空间/KV/全文/NDArray）单一进程、跨引擎融合查询
-- 嵌入式 NodeDB-Lite（多平台+WASM）与 Origin 服务器经 CRDT 同步，同一 API
-- PostgreSQL 线协议，可用 psql 及任意 PG 客户端连接
-- RBAC、行级安全、双时态查询、CDC 变更流等数据库功能
+- 八类引擎共享一个存储核心与身份空间，单查询跨语义/图/全文
+- 嵌入式与服务器两种形态，CRDT 离线同步多端收敛
+- PostgreSQL wire 协议兼容，psql 直接连接
+- RBAC、行级安全、审计日志、多租户加密等安全机制
 
 ## 适用场景
 
-- 为 AI agent 提供可查询、带访问控制的持久记忆层
-- 本地优先应用离线运行并多设备 CRDT 同步
-- 用单一引擎替代向量库+图库+文档库的多系统组合
-- 做 RAG / GraphRAG / agent memory 的后端存储
+- 为本地或边缘设备上的 agent 提供嵌入式记忆存储
+- 用一套引擎替代向量库+图库+文档库的组合部署
+- 离线优先应用：本地写入、联网后 CRDT 同步到服务器
+- 按 AI Patterns 文档搭建 RAG、GraphRAG、agent memory 等场景
 
 ## 场景标签
 
-`Agent 记忆` `向量数据库` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Durable, queryable, access-guarded memory for AI agents that runs where the agent runs —
+> L3:  The memory and storage engine for AI agents — from the edge to the cloud.
 > L37: AI agents need memory: what they were told, how facts relate, what happened when, and what matters right now. The u
-> L122: |**Origin (server)**|Full distributed database. Multi-Raft, io_uring, pgwire. Horizontal scaling.|
+> L45: - **PostgreSQL wire protocol.** Connect with `psql` or any PostgreSQL client library. Standard SQL with engine-spec
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NodeDB-Lab/nodedb 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 232 --> 260
-    line [234, 246, 247, 248, 249, 252, 254, 257, 258, 258]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 232 --> 261
+    line [234, 246, 247, 248, 249, 252, 254, 257, 258, 259]
 ```
 
-2026-11-06 234 → 2026-12-06 258（+24）
+2026-11-07 234 → 2026-12-07 259（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `779de2f7241f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `181373038675` · [字段定义](../../DATASET.md)*

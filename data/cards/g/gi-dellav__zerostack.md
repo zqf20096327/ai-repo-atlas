@@ -1,10 +1,10 @@
 # gi-dellav/zerostack
 
-⭐ 1,766 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/gi-dellav/zerostack) · [官网](https://gi-dellav.github.io/zerostack/) · 个人维护
+⭐ 1,765 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/gi-dellav/zerostack) · [官网](https://gi-dellav.github.io/zerostack/) · 个人维护
 
-**面向开发者的 Rust 轻量终端编码 Agent，注重内存与性能**
+**面向开发者的 Rust 轻量编码 agent，终端内多模型代码助手**
 
-以 Rust 编写的终端编码 Agent，提供多模型提供方接入（OpenRouter 为默认）、标准编码工具集、五级权限系统、会话保存/恢复与自动压缩、MCP 服务器接入、子代理并行探索、持久化 Markdown 记忆及十余种可切换的系统提示模式。安装提供脚本、Cargo、Homebrew、Nix 等方式，可选 bubblewrap/zerobox 沙箱隔离 bash 命令。README 未包含 Windows 实测说明，沙箱为可选组件。
+以 Rust 编写的终端编码 agent，提供多供应商接入（OpenRouter/OpenAI/Anthropic/Gemini/Ollama）、标准编码工具集、五档权限模式、会话保存与自动压缩、基于 crossterm 的终端 UI，以及 code/plan/review/debug 等 16 种内置提示模式。支持 MCP 服务器、子代理并行探索代码库、Markdown 持久记忆与 prompt chaining。可通过脚本、cargo、Homebrew、Nix 安装，可选 bubblewrap/zerobox 沙箱运行 bash 命令；Windows 未测试。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多提供方支持：OpenRouter、OpenAI、Anthropic、Gemini、Ollama 及自定义提供方
-- 五级权限模式、按工具 glob 规则与会话允许列表、Doom-loop 检测
-- 15 种内置提示模式（code/plan/review/debug 等）与提示链式推进
-- 可选沙箱模式：bubblewrap/zerobox 后端，凭证目录掩蔽与网络隔离选项
+- 五档权限模式（restrictive 至 yolo）配 per-tool glob 规则与会话允许清单
+- 16 种内置系统提示模式，运行时通过 /prompt 切换
+- 多供应商支持含 OpenRouter、Ollama 本地运行时及自定义 provider
+- 可选 bubblewrap/zerobox 沙箱，含凭证目录遮蔽与网络命名空间隔离
 
 ## 适用场景
 
-- 在终端用命令行 Agent 完成代码编写、审查与重构任务
-- 以低内存占用环境运行编码 Agent
-- 通过权限规则与沙箱控制 Agent 可执行的命令范围
+- 在终端中让 AI 直接读写文件、运行命令完成编码任务
+- 用 plan/review/debug 等模式分别处理规划、代码评审与调试
+- 在低配硬件上运行占用内存较小的编码 agent
+- 通过 MCP 服务器或子代理扩展工具能力
 
 ## 场景标签
 
@@ -39,19 +40,20 @@
 
 > L4: Minimal coding agent written in Rust, inspired by pi and opencode.
 > L12: - **Multi-provider**: OpenRouter, OpenAI, Anthropic, Gemini, Ollama, plus custom providers
+> L22: - **ACP support** (gated): Agent Communication Protocol server — lets editors (Zed, etc.) connect to zerostack as a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gi-dellav/zerostack 星数(近 19 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 1713 --> 1770
-    line [1717, 1748, 1753, 1754, 1755, 1756, 1759, 1760, 1762, 1761, 1760, 1761, 1762, 1763, 1761, 1764, 1765, 1766, 1766]
+    line [1717, 1748, 1753, 1754, 1755, 1756, 1759, 1760, 1762, 1761, 1760, 1761, 1762, 1763, 1761, 1764, 1765, 1766, 1765]
 ```
 
-2026-11-06 1,717 → 2026-12-06 1,766（+49）
+2026-11-07 1,717 → 2026-12-07 1,765（+48）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `98aa27db1c2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d9e4c48caa4f` · [字段定义](../../DATASET.md)*

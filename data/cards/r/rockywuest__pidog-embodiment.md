@@ -1,6 +1,6 @@
 # rockywuest/pidog-embodiment
 
-⭐ 25 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/rockywuest/pidog-embodiment) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/rockywuest/pidog-embodiment) · 个人维护
 
 **给树莓派机器狗接上本地 LLM 大脑的开源具身框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rockywuest/pidog-embodiment 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 21 --> 26
-    line [22, 24, 25, 25]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 21 --> 27
+    line [22, 24, 25, 26]
 ```
 
-2026-11-06 22 → 2026-12-06 25（+3）
+2026-11-07 22 → 2026-12-07 26（+4）
 
 
 ---

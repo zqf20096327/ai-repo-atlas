@@ -1,6 +1,6 @@
 # microsoft/ACV
 
-⭐ 45 · Jupyter Notebook · MIT · 推送 2026-04-20 · [GitHub](https://github.com/microsoft/ACV) · 组织维护
+⭐ 46 · Jupyter Notebook · MIT · 推送 2026-04-20 · [GitHub](https://github.com/microsoft/ACV) · 组织维护
 
 **微软自主计算愿景研究集合：LLM agent 驱动系统自管理**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ACV 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-11-07", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-11-06 44 → 2026-12-06 45（+1）
+2026-11-07 44 → 2026-12-07 46（+2）
 
 
 ---

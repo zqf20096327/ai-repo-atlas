@@ -1,6 +1,6 @@
 # zilliztech/mfs
 
-⭐ 160 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/zilliztech/mfs) · [官网](https://zilliztech.github.io/mfs/) · 组织维护
+⭐ 161 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/zilliztech/mfs) · [官网](https://zilliztech.github.io/mfs/) · 组织维护
 
 **面向 AI agent 的多源上下文统一索引与检索工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zilliztech/mfs 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 156 --> 161
-    line [157, 158, 159, 160, 160]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 156 --> 162
+    line [157, 158, 159, 160, 161]
 ```
 
-2026-11-06 157 → 2026-12-06 160（+3）
+2026-11-07 157 → 2026-12-07 161（+4）
 
 
 ---

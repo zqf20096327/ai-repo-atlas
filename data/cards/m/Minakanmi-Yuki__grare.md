@@ -1,6 +1,6 @@
 # Minakanmi-Yuki/grare
 
-⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Minakanmi-Yuki/grare) · [官网](https://arxiv.org/abs/2608.00946) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Minakanmi-Yuki/grare) · [官网](https://arxiv.org/abs/2608.00946) · 组织维护
 
 **给冻结 6-DoF 抓取检测器的候选抓取做即插即用重排序**
 
@@ -47,12 +47,12 @@ GraRe 是 AAAI 2027 论文的开源实现：在不修改检测器参数与候选
 ```mermaid
 xychart-beta
     title "Minakanmi-Yuki/grare 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-04", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-04 10 → 2026-12-06 10（+0）
+2026-12-04 10 → 2026-12-07 11（+1）
 
 
 ---

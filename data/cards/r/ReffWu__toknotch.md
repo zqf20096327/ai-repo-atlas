@@ -1,6 +1,6 @@
 # ReffWu/toknotch
 
-⭐ 29 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ReffWu/toknotch) · [官网](https://github.com/ReffWu/toknotch) · 个人维护
+⭐ 28 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ReffWu/toknotch) · [官网](https://github.com/ReffWu/toknotch) · 个人维护
 
 **Mac 刘海区显示 AI 订阅回本倍数与 token 用量的工具**
 
@@ -45,12 +45,12 @@ SwiftUI 编写的 macOS 菜单栏/屏幕边缘应用：读取本机编码工具�
 ```mermaid
 xychart-beta
     title "ReffWu/toknotch 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-13", "2026-12-07"]
     y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    line [28, 29, 28]
 ```
 
-2026-11-06 28 → 2026-12-06 29（+1）
+2026-11-07 28 → 2026-12-07 28（+0）
 
 
 ---

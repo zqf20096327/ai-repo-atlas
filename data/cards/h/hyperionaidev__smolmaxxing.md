@@ -1,10 +1,10 @@
 # hyperionaidev/smolmaxxing
 
-⭐ 1,221 · Objective-C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 组织维护
+⭐ 1,222 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 组织维护
 
-**在电视盒/旧手机等小设备上运行大模型的方法与实测集**
+**在电视盒/旧手机等极小硬件上运行大模型的 llama.cpp 补丁集**
 
-一个让 260K 到 80B 参数模型在 1 GB 级内存设备上运行的工程项目：基于对 llama.cpp 的补丁和独立的 Metal/NEON 引擎，通过 1-bit 查找表内核、裁剪词表、MoE 专家从闪存按需分页、稠密模型流式读取等手段扩展可运行模型规模；README 记录了 9 台设备（电视盒、越狱 iPad、Android 手机、Kindle、M1 Mac）的实测速度，提供各设备的设置文档、模型文件下载与重建脚本，并接受社区提交结果。
+基于 llama.cpp 的补丁项目，目标是在电视盒、旧平板、手机、路由器等低配设备上运行尽可能大的语言模型（260K 到 80B 参数）。核心机制包括：为 Cortex-A55/A7 等芯片定制的 1-bit/2-bit/ternary 内核、裁剪低频词表输出行以减少 RAM 占用、MoE 专家按需从闪存分页读取、稠密模型超内存流式加载。仓库内含 9 台设备的实测数据、补丁、跨编译工具、基准结果与 SmolChat TV 应用；Apple Silicon Metal 引擎已移至独立的 smol-metal 仓库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对 llama.cpp 的补丁：1-bit LUT 内核、无 dotdotprod 内核版本、专家分页与闪存流式读取
-- M1 设备使用独立 Objective-C++/Metal + ARM64 NEON/SDOT 引擎（inkling-metal/）并提供 OpenAI 兼容 ink-server
-- 9 台设备的实测数据（results.jsonl 与原始日志），171 个实验的完整记录
-- 提供 SmolChat TV 应用，开机即启动离线聊天服务
+- 1-bit LUT 内核与针对无 dot-product 指令芯片的内核版本
+- MoE 专家闪存分页：1 GB RAM 运行 8B/16B MoE，手机运行 35B/80B MoE
+- 词表裁剪（headless）降低 RAM 占用
+- 提供 zig 跨编译静态 aarch64/armv7 二进制的封装
 
 ## 适用场景
 
-- 在闲置电视盒/旧平板上离线运行本地聊天模型
-- 在无 dotdotprod 扩展或 32 位 ARM 的旧设备上部署推理
-- 为超过内存的 MoE 模型配置闪存分页方案并复现基准
+- 在闲置电视盒或旧平板上离线跑一个本地聊天模型
+- 在只有几百 MB 可用 RAM 的设备上测试最小可行 LLM 推理
+- 为 32 位 ARM 设备交叉编译 LLM 推理二进制
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3:  smolmaxxing: run the biggest model you can on the smallest hardware you own. 260K to 80B parameters.
-> L86: Most of the devices run on a patch over llama.cpp, while the 8 GB Apple M1 (`inkling-metal/`) uses a standalone het
+> L12: TV boxes, old phones and tablets, single-board computers and routers all have a CPU, some RAM and flash storage tha
+> L99: Every device in this repo runs on a patch over llama.cpp. The main ideas:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hyperionaidev/smolmaxxing 星数(近 21 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 568 --> 1280
-    line [627, 688, 740, 875, 963, 996, 1026, 1059, 1087, 1107, 1123, 1131, 1144, 1154, 1160, 1168, 1176, 1189, 1205, 1217, 1221]
+    title "hyperionaidev/smolmaxxing 星数(近 22 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 568 --> 1281
+    line [627, 688, 740, 875, 963, 996, 1026, 1059, 1087, 1107, 1123, 1131, 1144, 1154, 1160, 1168, 1176, 1189, 1205, 1217, 1221, 1222]
 ```
 
-2026-11-13 627 → 2026-12-06 1,221（+594）
+2026-11-13 627 → 2026-12-07 1,222（+595）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5c76cfd102fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `85793a567605` · [字段定义](../../DATASET.md)*

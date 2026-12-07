@@ -1,6 +1,6 @@
 # cxlinux-ai/cx-core
 
-⭐ 86 · Rust · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
+⭐ 86 · Makefile · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
 
 **AI 原生 Linux 终端：自然语言执行 Ubuntu/Debian 系统管理**
 
@@ -46,12 +46,12 @@ CX Linux 定位为 AI 原生操作系统层，核心组件为 cx-terminal 终端
 ```mermaid
 xychart-beta
     title "cxlinux-ai/cx-core 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-07"]
     y-axis "stars" 81 --> 87
     line [82, 83, 84, 85, 86, 86]
 ```
 
-2026-11-26 82 → 2026-12-06 86（+4）
+2026-11-26 82 → 2026-12-07 86（+4）
 
 
 ---

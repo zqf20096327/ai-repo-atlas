@@ -1,6 +1,6 @@
 # mwwlean/resourxe
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/mwwlean/resourxe) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mwwlean/resourxe) · 个人维护
 
 **开发者工具策展清单：1573 条资源覆盖编程、设计与构建**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mwwlean/resourxe 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-10", "2026-12-07"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-06 16（+0）
+2026-11-10 16 → 2026-12-07 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # FAJRIAG/ferox
 
-⭐ 9 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FAJRIAG/ferox) · 个人维护
+⭐ 9 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/FAJRIAG/ferox) · 个人维护
 
 **面向开发者的 Rust 原生通用 agentic CLI，接入任意 OpenAI 兼容 LLM 提供方**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FAJRIAG/ferox 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 6 --> 10
     line [7, 9, 9]
 ```
 
-2026-12-02 7 → 2026-12-06 9（+2）
+2026-12-02 7 → 2026-12-07 9（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # heng30/wayshot
 
-⭐ 66 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/heng30/wayshot) · 个人维护 · 中文 README
+⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/heng30/wayshot) · 个人维护 · 中文 README
 
 **带大量 AI 辅助功能的视频编辑、录屏、推流与屏幕共享桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "heng30/wayshot 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-25", "2026-12-07"]
     y-axis "stars" 65 --> 68
     line [66, 67, 66, 66]
 ```
 
-2026-11-06 66 → 2026-12-06 66（+0）
+2026-11-07 66 → 2026-12-07 66（+0）
 
 
 ---

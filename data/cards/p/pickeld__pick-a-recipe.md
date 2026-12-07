@@ -1,6 +1,6 @@
 # pickeld/pick-a-recipe
 
-⭐ 60 · Python · 推送 2026-12-04 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
+⭐ 60 · Python · 推送 2026-12-06 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
 
 **从 TikTok/YouTube/Instagram 视频提取食谱并导入自托管菜谱管理器**
 
@@ -46,12 +46,12 @@ Python/Flask 自托管应用：用 yt-dlp 下载社交平台视频，经 faster-
 ```mermaid
 xychart-beta
     title "pickeld/pick-a-recipe 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07"]
     y-axis "stars" 50 --> 61
     line [51, 55, 56, 57, 58, 59, 60, 60]
 ```
 
-2026-11-06 51 → 2026-12-06 60（+9）
+2026-11-07 51 → 2026-12-07 60（+9）
 
 
 ---

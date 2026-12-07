@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jeomon/Meta-Agent-with-More-Agents 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-12-05 49 → 2026-12-06 49（+0）
+2026-12-05 49 → 2026-12-07 49（+0）
 
 
 ---

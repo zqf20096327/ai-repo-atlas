@@ -1,6 +1,6 @@
 # RKHJ-XNWU/Kewe
 
-⭐ 4 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/RKHJ-XNWU/Kewe) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/RKHJ-XNWU/Kewe) · 个人维护 · 中文 README
 
 **Android Termux 本地大模型工作台：语音通话/同传/ADB 自动化**
 
@@ -41,6 +41,18 @@
 > L7: Kewe 是一个以 Android Termux 为主要运行环境的本地大模型工作台。后端使用 Dart，前端使用原生 HTML、CSS 与 JavaScript；会话、配置和文件默认保存在本机，无需单独部署数据库或前端构建工具。
 > L9: 当前可用模型通道为 **DeepSeek（ds）** 与 **豆包 / 火山方舟（db）**。历史中转站通道（st / relay）已在前后端停用，本文不再提供其使用方法。
 > L146: 同传的 S2T/S2S 通道、字幕、断线重连、`denoise` 与三种回声模式均保留并持续维护；中英通话不受影响。多语言通话的恢复条件仍是上游开放对应能力。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RKHJ-XNWU/Kewe 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
 
 
 ---

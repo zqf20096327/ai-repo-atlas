@@ -1,6 +1,6 @@
 # liyupi/code-nav
 
-⭐ 2,735 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/liyupi/code-nav) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
+⭐ 2,736 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/liyupi/code-nav) · [官网](https://www.codefather.cn) · 个人维护 · 中文 README
 
 **程序员编程学习社区，本仓库为其1.0开源导航站源码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/code-nav 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2728 --> 2736
-    line [2729, 2730, 2731, 2733, 2735, 2735]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 2728 --> 2737
+    line [2729, 2730, 2731, 2733, 2735, 2736]
 ```
 
-2026-11-30 2,729 → 2026-12-06 2,735（+6）
+2026-11-30 2,729 → 2026-12-07 2,736（+7）
 
 
 ---

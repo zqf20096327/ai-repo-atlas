@@ -1,6 +1,6 @@
 # Krocean/XLHTML-BD
 
-⭐ 5 · VBA · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Krocean/XLHTML-BD) · 个人维护
+⭐ 12 · PowerShell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Krocean/XLHTML-BD) · 个人维护
 
 **AI 技能：把 HTML 嵌入 Excel 工作表并与单元格双向绑定**
 
@@ -40,6 +40,18 @@
 > L16: HTML 페이지를 엑셀 통합 문서(`.xlsm`) 안에 넣습니다. 뷰어를 따로 띄우는 것이 아니라 **시트 위 그 자리에서** 페이지가 돌아가고, 셀과 양방향으로 연결됩니다.
 > L17: AI(Claude Code·Codex·Gemini CLI)에게 "이 엑셀 표로 눌러 보는 대시보드 만들어 줘"라고 말하면 `.xlsm` 이 나옵니다. AI 없이 HTML 을 `html2xl.cmd` 에 끌어
 > L33: 만들 때는 **Windows 와 Excel(데스크톱 앱)** 이 필요합니다. 아래 방법 중 하나만 하면 됩니다.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Krocean/XLHTML-BD 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 13
+    line [5, 12]
+```
+
+2026-12-06 5 → 2026-12-07 12（+7）
 
 
 ---

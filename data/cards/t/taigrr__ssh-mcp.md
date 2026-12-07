@@ -1,6 +1,6 @@
 # taigrr/ssh-mcp
 
-⭐ 14 · Go · 0BSD · 推送 2026-11-29 · [GitHub](https://github.com/taigrr/ssh-mcp) · [官网](https://pkg.go.dev/github.com/taigrr/ssh-mcp) · 个人维护
+⭐ 14 · Go · 0BSD · 推送 2026-12-06 · [GitHub](https://github.com/taigrr/ssh-mcp) · [官网](https://pkg.go.dev/github.com/taigrr/ssh-mcp) · 个人维护
 
 **给 AI 编程 agent 提供持久 SSH 会话的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taigrr/ssh-mcp 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-07"]
     y-axis "stars" 10 --> 15
     line [11, 13, 14, 14]
 ```
 
-2026-11-06 11 → 2026-12-06 14（+3）
+2026-11-07 11 → 2026-12-07 14（+3）
 
 
 ---

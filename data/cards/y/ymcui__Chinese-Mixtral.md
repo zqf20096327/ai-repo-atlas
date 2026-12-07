@@ -1,6 +1,6 @@
 # ymcui/Chinese-Mixtral
 
-⭐ 611 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/ymcui/Chinese-Mixtral) · [官网](https://arxiv.org/abs/2403.01851) · 个人维护 · 中文 README
+⭐ 610 · Python · Apache-2.0 · 推送 2026-04-19 · [GitHub](https://github.com/ymcui/Chinese-Mixtral) · [官网](https://arxiv.org/abs/2403.01851) · 个人维护 · 中文 README
 
 **中文增量训练的 Mixtral MoE 开源大模型及训练脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ymcui/Chinese-Mixtral 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-25", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 610 --> 614
-    line [613, 612, 611, 611]
+    x-axis ["2026-11-07", "2026-11-25", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 609 --> 614
+    line [613, 612, 611, 610]
 ```
 
-2026-11-06 613 → 2026-12-06 611（-2）
+2026-11-07 613 → 2026-12-07 610（-3）
 
 
 ---

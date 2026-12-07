@@ -1,6 +1,6 @@
 # TOMOSIA-VIETNAM/open-erd
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/TOMOSIA-VIETNAM/open-erd) · [官网](https://tomosia-vietnam.github.io/open-erd/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI agent 从源码生成项目 ERD 的 Claude Code 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

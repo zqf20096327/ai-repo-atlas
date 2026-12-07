@@ -41,6 +41,18 @@ grafta 以 MCP 工具集形式接入用户已有的 AI 应用（Claude Desktop/C
 > L17: **Talk to your Figma files through the AI you already use.** Ask Claude, ChatGPT, Cursor or OpenCode what's in a de
 > L38: |**OpenCode**|`opencode mcp add grafta --global -- npx -y grafta mcp`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "grafta-design/grafta 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `62cf9725ab46` · [字段定义](../../DATASET.md)*

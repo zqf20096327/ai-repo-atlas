@@ -46,12 +46,12 @@ AgentCN 是一个 agent 安装工具与注册表：通过 npx agentcn add <agent
 ```mermaid
 xychart-beta
     title "anayatkhan1/kit 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-06 17 → 2026-12-06 17（+0）
+2026-11-07 17 → 2026-12-07 17（+0）
 
 
 ---

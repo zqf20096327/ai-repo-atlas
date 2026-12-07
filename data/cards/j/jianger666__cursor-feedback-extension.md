@@ -1,6 +1,6 @@
 # jianger666/cursor-feedback-extension
 
-⭐ 32 · JavaScript · MIT · 推送 2026-07-15 · [GitHub](https://github.com/jianger666/cursor-feedback-extension) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-07-15 · [GitHub](https://github.com/jianger666/cursor-feedback-extension) · 个人维护 · 中文 README
 
 **Cursor 交互反馈 MCP 工具：单对话内多次人机交互并接飞书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jianger666/cursor-feedback-extension 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-27", "2026-12-07"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    line [31, 32, 31]
 ```
 
-2026-11-06 31 → 2026-12-06 32（+1）
+2026-11-07 31 → 2026-12-07 31（+0）
 
 
 ---

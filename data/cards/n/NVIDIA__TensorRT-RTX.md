@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-RTX
 
-⭐ 117 · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/NVIDIA/TensorRT-RTX) · [官网](https://developer.nvidia.com/tensorrt-rtx) · 组织维护
+⭐ 118 · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/NVIDIA/TensorRT-RTX) · [官网](https://developer.nvidia.com/tensorrt-rtx) · 组织维护
 
 **面向 NVIDIA RTX GPU 的高性能 AI 推理 SDK（含开源组件）**
 
@@ -44,13 +44,13 @@ NVIDIA 官方的 TensorRT-RTX SDK 开源组件仓库：在 TensorRT 推理库基
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/TensorRT-RTX 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
-    y-axis "stars" 113 --> 118
-    line [115, 114, 116, 117, 117]
+    title "NVIDIA/TensorRT-RTX 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-07"]
+    y-axis "stars" 113 --> 119
+    line [114, 116, 117, 118]
 ```
 
-2026-11-02 115 → 2026-12-06 117（+2）
+2026-11-06 114 → 2026-12-07 118（+4）
 
 
 ---

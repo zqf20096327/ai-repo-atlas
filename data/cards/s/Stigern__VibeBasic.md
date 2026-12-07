@@ -1,6 +1,6 @@
 # Stigern/VibeBasic
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Stigern/VibeBasic) · [官网](https://stigern.net/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Stigern/VibeBasic) · [官网](https://stigern.net/) · 个人维护
 
 **面向复古开发者的跨平台 Visual Basic 6 克隆 IDE，内置 AI 助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Stigern/VibeBasic 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 8 --> 21
-    line [9, 12, 15, 17, 18, 19, 20, 20]
+    title "Stigern/VibeBasic 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 11 --> 21
+    line [12, 15, 17, 18, 19, 20, 20]
 ```
 
-2026-11-01 9 → 2026-12-06 20（+11）
+2026-11-02 12 → 2026-12-07 20（+8）
 
 
 ---

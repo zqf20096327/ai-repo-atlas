@@ -1,6 +1,6 @@
 # ErisPulse/ErisPulse
 
-⭐ 66 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ErisPulse/ErisPulse) · [官网](https://www.erisdev.com) · 组织维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ErisPulse/ErisPulse) · [官网](https://www.erisdev.com) · 组织维护 · 中文 README
 
 **多平台机器人框架：一次编写，接入 QQ/Telegram 等 15+ 平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ErisPulse/ErisPulse 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-23", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-23", "2026-12-04", "2026-12-07"]
     y-axis "stars" 57 --> 67
     line [58, 59, 58, 60, 64, 65, 66, 66]
 ```
 
-2026-11-06 58 → 2026-12-06 66（+8）
+2026-11-07 58 → 2026-12-07 66（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # shanevcantwell/langgraph-agentic-scaffold
 
-⭐ 11 · Python · 推送 2026-12-02 · [GitHub](https://github.com/shanevcantwell/langgraph-agentic-scaffold) · 个人维护
+⭐ 11 · Python · 推送 2026-12-06 · [GitHub](https://github.com/shanevcantwell/langgraph-agentic-scaffold) · 个人维护
 
 **个人研究型 LangGraph 多模型 agent 编排脚手架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shanevcantwell/langgraph-agentic-scaffold 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-19", "2026-12-07"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-06 12 → 2026-12-06 11（-1）
+2026-11-07 12 → 2026-12-07 11（-1）
 
 
 ---

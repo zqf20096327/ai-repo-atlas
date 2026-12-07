@@ -46,12 +46,12 @@ Python 命令行聊天工具：通过本地运行的 Ollama 或 Llama-Cpp 服务
 ```mermaid
 xychart-beta
     title "jeromeboivin/ollama-chat 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-06 23 → 2026-12-06 23（+0）
+2026-11-07 23 → 2026-12-07 23（+0）
 
 
 ---

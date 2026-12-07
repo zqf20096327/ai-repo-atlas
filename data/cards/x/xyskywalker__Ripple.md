@@ -1,6 +1,6 @@
 # xyskywalker/Ripple
 
-⭐ 247 · Python · AGPL-3.0 · 推送 2026-04-27 · [GitHub](https://github.com/xyskywalker/Ripple) · 个人维护 · 中文 README
+⭐ 246 · Python · AGPL-3.0 · 推送 2026-04-27 · [GitHub](https://github.com/xyskywalker/Ripple) · 个人维护 · 中文 README
 
 **基于 CAS 理论的人类社会行为预测引擎，产出传播/PMF 预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xyskywalker/Ripple 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-12-04", "2026-12-07"]
     y-axis "stars" 240 --> 248
-    line [241, 245, 246, 247, 247]
+    line [241, 245, 246, 247, 246]
 ```
 
-2026-11-06 241 → 2026-12-06 247（+6）
+2026-11-07 241 → 2026-12-07 246（+5）
 
 
 ---

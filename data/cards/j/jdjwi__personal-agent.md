@@ -1,6 +1,6 @@
 # jdjwi/personal-agent
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jdjwi/personal-agent) · 个人维护
+⭐ 67 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jdjwi/personal-agent) · 个人维护
 
 **自托管个人/团队 AI agent，以成员身份进 KakaoTalk 群聊**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jdjwi/personal-agent 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 40 --> 66
-    line [42, 64]
+    title "jdjwi/personal-agent 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 40 --> 69
+    line [42, 64, 67]
 ```
 
-2026-12-05 42 → 2026-12-06 64（+22）
+2026-12-05 42 → 2026-12-07 67（+25）
 
 
 ---

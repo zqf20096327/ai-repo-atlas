@@ -1,6 +1,6 @@
 # ArakunAI/arakun
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ArakunAI/arakun) · [官网](https://arakun.ai) · 组织维护
+⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ArakunAI/arakun) · [官网](https://arakun.ai) · 组织维护
 
 **给开发者的原生桌面应用：集中管理多个编码 agent 会话**
 
@@ -40,6 +40,18 @@
 > L5: **One native window for your coding agents.**
 > L31: - **Many agents, one place.** Claude Code, Droid, OpenCode, Codex, Devin, Cursor, Antigravity and Workers AI
 > L117: Arakun does not bundle the agents. Install the ones you want to use:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArakunAI/arakun 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-06 5 → 2026-12-07 5（+0）
 
 
 ---

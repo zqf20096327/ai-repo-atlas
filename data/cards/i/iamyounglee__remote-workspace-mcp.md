@@ -47,12 +47,12 @@ Go 编写的 MCP 服务（remote-workspace-mcpd），通过 Streamable HTTP 向�
 ```mermaid
 xychart-beta
     title "iamyounglee/remote-workspace-mcp 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-05", "2026-12-07"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-11-06 13 → 2026-12-06 12（-1）
+2026-11-07 13 → 2026-12-07 12（-1）
 
 
 ---

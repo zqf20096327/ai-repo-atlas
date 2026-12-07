@@ -1,6 +1,6 @@
 # LNC0831/SynthPilot
 
-⭐ 57 · 推送 2026-08-17 · [GitHub](https://github.com/LNC0831/SynthPilot) · [官网](https://synthpilot.dev) · 个人维护 · 中文 README
+⭐ 58 · 推送 2026-08-17 · [GitHub](https://github.com/LNC0831/SynthPilot) · [官网](https://synthpilot.dev) · 个人维护 · 中文 README
 
 **让 AI 客户端接入 Vivado/TD/Quartus 的 FPGA 开发 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LNC0831/SynthPilot 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 55 --> 59
+    line [56, 57, 58]
 ```
 
-2026-11-06 56 → 2026-12-06 57（+1）
+2026-11-07 56 → 2026-12-07 58（+2）
 
 
 ---

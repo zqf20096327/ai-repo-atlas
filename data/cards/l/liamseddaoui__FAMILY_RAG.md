@@ -45,13 +45,13 @@ FamilyRAG 是一个完全本地运行的 RAG 系统，面向希望对家庭文�
 
 ```mermaid
 xychart-beta
-    title "liamseddaoui/FAMILY_RAG 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-06"]
+    title "liamseddaoui/FAMILY_RAG 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-02 11 → 2026-12-06 10（-1）
+2026-11-02 11 → 2026-12-07 10（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zyw-286/HoneyGPT
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/zyw-286/HoneyGPT) · [官网](https://doi.org/10.1016/j.comnet.2026.112223) · 个人维护
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/zyw-286/HoneyGPT) · [官网](https://doi.org/10.1016/j.comnet.2026.112223) · 个人维护
 
 **给安全研究人员提供 LLM 驱动的 SSH/Telnet 蜜罐**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zyw-286/HoneyGPT 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-06"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-21", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-21 10 → 2026-12-06 10（+0）
+2026-11-21 10 → 2026-12-07 11（+1）
 
 
 ---

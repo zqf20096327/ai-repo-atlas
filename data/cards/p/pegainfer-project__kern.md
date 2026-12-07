@@ -1,6 +1,6 @@
 # pegainfer-project/kern
 
-⭐ 255 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pegainfer-project/kern) · [官网](https://kern-baa.pages.dev/) · 组织维护
+⭐ 256 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pegainfer-project/kern) · [官网](https://kern-baa.pages.dev/) · 组织维护
 
 **面向 agent 的 GPU LLM 推理运行时，模型以清单+内核交付**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pegainfer-project/kern 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 221 --> 258
-    line [224, 235, 245, 246, 247, 250, 251, 254, 255]
+    title "pegainfer-project/kern 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 221 --> 259
+    line [224, 235, 245, 246, 247, 250, 251, 254, 255, 256]
 ```
 
-2026-11-23 224 → 2026-12-06 255（+31）
+2026-11-23 224 → 2026-12-07 256（+32）
 
 
 ---

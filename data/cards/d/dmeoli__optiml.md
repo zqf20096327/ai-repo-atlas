@@ -43,12 +43,12 @@ OptiML 提供 sklearn 兼容接口的 Support Vector Machines 与 Deep Neural Ne
 ```mermaid
 xychart-beta
     title "dmeoli/optiml 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

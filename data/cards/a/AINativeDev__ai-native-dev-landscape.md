@@ -44,12 +44,12 @@ AI Native Dev 维护的社区策展清单（Landscape）的数据仓库，收录
 ```mermaid
 xychart-beta
     title "AINativeDev/ai-native-dev-landscape 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-06 69 → 2026-12-06 69（+0）
+2026-11-07 69 → 2026-12-07 69（+0）
 
 
 ---

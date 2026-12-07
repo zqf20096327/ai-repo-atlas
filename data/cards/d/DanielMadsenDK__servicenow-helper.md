@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DanielMadsenDK/servicenow-helper 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-06 17 → 2026-12-06 17（+0）
+2026-11-07 17 → 2026-12-07 17（+0）
 
 
 ---

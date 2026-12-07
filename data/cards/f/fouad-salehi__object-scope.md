@@ -1,6 +1,6 @@
 # fouad-salehi/object-scope
 
-⭐ 15 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fouad-salehi/object-scope) · 个人维护
+⭐ 16 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/fouad-salehi/object-scope) · 个人维护
 
 **浏览器端实时与图像物体检测工具（COCO-SSD + TensorFlow.js）**
 
@@ -46,12 +46,12 @@ Object Scope 是一个纯浏览器端运行的物体检测平台，使用 Tensor
 ```mermaid
 xychart-beta
     title "fouad-salehi/object-scope 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-30", "2026-12-07"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-30 15 → 2026-12-06 15（+0）
+2026-11-30 15 → 2026-12-07 16（+1）
 
 
 ---

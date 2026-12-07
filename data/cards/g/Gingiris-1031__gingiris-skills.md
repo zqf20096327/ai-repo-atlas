@@ -1,6 +1,6 @@
 # Gingiris-1031/gingiris-skills
 
-⭐ 93 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · [官网](https://tools.gingiris.com/skills/) · 个人维护 · 中文 README
 
 **为 AI agent 提供 66 个增长与内容运营技能包的开源库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Gingiris-1031/gingiris-skills 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-03", "2026-12-07"]
     y-axis "stars" 86 --> 94
     line [87, 89, 90, 91, 92, 93, 93]
 ```
 
-2026-11-06 87 → 2026-12-06 93（+6）
+2026-11-07 87 → 2026-12-07 93（+6）
 
 
 ---

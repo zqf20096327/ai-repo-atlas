@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript
 
-⭐ 121 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript) · [官网](https://faceplugin.com/) · 组织维护
+⭐ 121 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **浏览器端人脸识别与活体检测 JavaScript SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Javascript 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 117 --> 122
     line [118, 121, 121]
 ```
 
-2026-11-06 118 → 2026-12-06 121（+3）
+2026-11-07 118 → 2026-12-07 121（+3）
 
 
 ---

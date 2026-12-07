@@ -1,6 +1,6 @@
 # eric11yothelast-Hwanshen/PhantomCheck
 
-⭐ 44 · Kotlin · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/eric11yothelast-Hwanshen/PhantomCheck) · [官网](https://github.com/eric11yothelast-Hwanshen/PhantomCheck/releases/latest) · 个人维护 · 中文 README
+⭐ 44 · Kotlin · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/eric11yothelast-Hwanshen/PhantomCheck) · [官网](https://github.com/eric11yothelast-Hwanshen/PhantomCheck/releases/latest) · 个人维护 · 中文 README
 
 **Android 防诈骗消息管理应用：AI 风险分析与备忘/待办**
 
@@ -46,12 +46,12 @@ Kotlin + Jetpack Compose 构建的 Android 应用，通过 NotificationListenerS
 ```mermaid
 xychart-beta
     title "eric11yothelast-Hwanshen/PhantomCheck 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 27 --> 45
     line [28, 35, 39, 41, 43, 44, 44]
 ```
 
-2026-11-26 28 → 2026-12-06 44（+16）
+2026-11-26 28 → 2026-12-07 44（+16）
 
 
 ---

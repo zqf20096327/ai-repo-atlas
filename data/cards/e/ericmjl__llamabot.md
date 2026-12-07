@@ -1,6 +1,6 @@
 # ericmjl/llamabot
 
-⭐ 183 · Python · 推送 2026-12-04 · [GitHub](https://github.com/ericmjl/llamabot) · [官网](https://ericmjl.github.io/llamabot/) · 个人维护
+⭐ 183 · Python · 推送 2026-12-06 · [GitHub](https://github.com/ericmjl/llamabot) · [官网](https://ericmjl.github.io/llamabot/) · 个人维护
 
 **面向 Python 开发者的 LLM 类接口库**
 
@@ -47,12 +47,12 @@ LlamaBot 为 Python 开发者提供类封装的 LLM 接口，用于在 Jupyter n
 ```mermaid
 xychart-beta
     title "ericmjl/llamabot 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-11-06 183 → 2026-12-06 183（+0）
+2026-11-07 183 → 2026-12-07 183（+0）
 
 
 ---

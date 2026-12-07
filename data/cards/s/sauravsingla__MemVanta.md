@@ -1,6 +1,6 @@
 # sauravsingla/MemVanta
 
-⭐ 41 · C++ · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/sauravsingla/MemVanta) · [官网](https://sauravsingla.github.io/MemVanta/) · 个人维护
+⭐ 42 · C++ · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/sauravsingla/MemVanta) · [官网](https://sauravsingla.github.io/MemVanta/) · 个人维护
 
 **低内存 C++20 CPU 推理运行时：跑量化 GGUF Llama 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sauravsingla/MemVanta 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 38 --> 42
-    line [39, 41, 41]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 38 --> 43
+    line [39, 41, 42]
 ```
 
-2026-11-06 39 → 2026-12-06 41（+2）
+2026-11-07 39 → 2026-12-07 42（+3）
 
 
 ---

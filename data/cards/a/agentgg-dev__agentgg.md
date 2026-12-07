@@ -1,10 +1,10 @@
 # agentgg-dev/agentgg
 
-⭐ 478 · TypeScript · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/agentgg-dev/agentgg) · [官网](https://agentgg.dev/) · 组织维护
+⭐ 478 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/agentgg-dev/agentgg) · [官网](https://agentgg.dev/) · 组织维护
 
-**给安全工程师的 agentic SAST 扫描器：AI agent 读代码做白盒审计**
+**面向开发者的 agentic SAST 代码安全扫描器**
 
-基于 AI agent 的静态应用安全测试（SAST）命令行工具：扫描前先做快速 recon 摸清项目结构，随后由 agent 跟随 import、检查调用图，确认后才报告漏洞发现，可扫描整个仓库或 PR diff。扫描输出 markdown 报告，支持中断续扫与本地 web UI 查看结果。需 Node.js 20+ 与至少一个模型提供商账号（Anthropic/OpenAI/Bedrock/Vertex/OpenRouter/Ollama），live-validate 功能另需 Docker。每个 agent 是一个 markdown 文件，首次扫描自动下载 agent 目录，也可从历史事件报告生成自定义 agent。自述处于 beta 阶段，另有托管服务 app.agentgg.dev。
+命令行形式的 agentic SAST 扫描器：agent 读取代码、追踪 import、检查调用图并在报告前确认发现，而非传统模式匹配。可扫描整个仓库或 git diff（PR 审查），扫描前先做 recon 摸底，中断后可断点续扫，输出 markdown 报告与本地 Web 查看器。通过 npm 安装，需 Node.js 20+，须接入一个模型提供商；live validation 需要 Docker。README 声明处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- agent 跟随 import 与调用图确认漏洞后再报告，非模式匹配
-- 支持全仓库扫描与 git diff 的 PR 式扫描
-- 中断的扫描可在重跑时恢复，未变更文件自动跳过
-- agent 以单个 markdown 文件定义，可从事件报告生成自定义 agent
+- 100+ AI 安全 agent，agent 定义为单个 markdown 文件，可自行编写
+- 支持整仓扫描与 git diff 的 PR 式增量扫描，中断可续扫
+- 支持多种模型提供商（含本地 Ollama 与 Codex workspace 登录）
+- agentgg create 可将事故报告转化为可复用 agent
 
 ## 适用场景
 
-- 对整个代码仓库做白盒安全审计
-- 在 CI/PR 流程中只扫描变更引入的漏洞
-- 把团队的历史安全事件沉淀为可复用的扫描 agent
+- 对整个代码仓库运行安全扫描
+- 在 CI 中审查 PR 的代码变更
+- 把历史漏洞事故报告沉淀为可复用的检测 agent
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`代码审查` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: `agentgg` is an agentic SAST scanner. Its agents read your code and reason about it — they follow imports, check the
-> L25: Requires Node.js 20+. You also need an account with one model provider — Anthropic, OpenAI, AWS Bedrock, Google Ver
+> L25: Requires Node.js 20+. You also need an account with one model provider — Anthropic, OpenAI API, Codex with a ChatGP
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "agentgg-dev/agentgg 星数(近 12 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
+    title "agentgg-dev/agentgg 星数(近 13 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 438 --> 481
-    line [441, 460, 461, 464, 467, 468, 469, 473, 474, 475, 476, 478]
+    line [441, 460, 461, 464, 467, 468, 469, 473, 474, 475, 476, 478, 478]
 ```
 
-2026-11-06 441 → 2026-12-06 478（+37）
+2026-11-07 441 → 2026-12-07 478（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `30078caab261` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e6b887004cd3` · [字段定义](../../DATASET.md)*

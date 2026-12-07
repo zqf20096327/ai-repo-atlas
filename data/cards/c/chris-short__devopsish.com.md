@@ -1,6 +1,6 @@
 # chris-short/devopsish.com
 
-⭐ 43 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/chris-short/devopsish.com) · [官网](https://devopsish.com) · 个人维护
+⭐ 43 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chris-short/devopsish.com) · [官网](https://devopsish.com) · 个人维护
 
 **Chris Short 维护的 Cloud Native/DevOps/AI 技术新闻通讯**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "chris-short/devopsish.com 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-06 43 → 2026-12-06 43（+0）
+2026-11-07 43 → 2026-12-07 43（+0）
 
 
 ---

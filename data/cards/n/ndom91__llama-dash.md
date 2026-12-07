@@ -1,6 +1,6 @@
 # ndom91/llama-dash
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
 
 **本地 LLM 推理盒的运维网关：统一代理、观测与策略控制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ndom91/llama-dash 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-07"]
     y-axis "stars" 25 --> 32
     line [26, 29, 30, 31, 31]
 ```
 
-2026-11-06 26 → 2026-12-06 31（+5）
+2026-11-07 26 → 2026-12-07 31（+5）
 
 
 ---

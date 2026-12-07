@@ -1,6 +1,6 @@
 # alexhraber/flowhawk
 
-⭐ 82 · Go · MIT · 推送 2026-07-14 · [GitHub](https://github.com/alexhraber/flowhawk) · 个人维护
+⭐ 83 · Go · MIT · 推送 2026-07-14 · [GitHub](https://github.com/alexhraber/flowhawk) · 个人维护
 
 **eBPF 网络安全监控平台：实时检测端口扫描、DDoS 等威胁**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexhraber/flowhawk 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 79 --> 83
-    line [80, 82, 82]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 79 --> 84
+    line [80, 82, 83]
 ```
 
-2026-11-06 80 → 2026-12-06 82（+2）
+2026-11-07 80 → 2026-12-07 83（+3）
 
 
 ---

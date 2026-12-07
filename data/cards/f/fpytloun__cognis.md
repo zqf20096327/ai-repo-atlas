@@ -1,6 +1,6 @@
 # fpytloun/cognis
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/fpytloun/cognis) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/fpytloun/cognis) · 个人维护
 
 **自托管 Agent OS：构建、对话、委派与安全执行 AI 代理工作**
 
@@ -45,12 +45,12 @@ Cognis 是自托管的云原生 Agent 操作系统，采用 controller/executors
 ```mermaid
 xychart-beta
     title "fpytloun/cognis 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-21", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-21", "2026-12-05", "2026-12-07"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-11-06 17 → 2026-12-06 20（+3）
+2026-11-07 17 → 2026-12-07 20（+3）
 
 
 ---

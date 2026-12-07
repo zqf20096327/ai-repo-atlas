@@ -40,6 +40,18 @@ VietTrans 是一个面向低资源语言黑傣语（Tai Dam，泰越文字）到
 > L5: VietTrans is a machine translation project aiming to translate Black Tai (Tai Dam) into Vietnamese using Deep Learni
 > L7: The project focuses on addressing the challenges of low-resource languages through multilingual neural machine trans
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mphong-4210/VietTrans-model 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-06 7 → 2026-12-07 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `36cb38652f04` · [字段定义](../../DATASET.md)*

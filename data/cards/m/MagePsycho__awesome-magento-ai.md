@@ -1,6 +1,6 @@
 # MagePsycho/awesome-magento-ai
 
-⭐ 18 · CC0-1.0 · 推送 2026-11-10 · [GitHub](https://github.com/MagePsycho/awesome-magento-ai) · [官网](https://github.com/MagePsycho/awesome-magento-ai) · 个人维护
+⭐ 19 · CC0-1.0 · 推送 2026-11-10 · [GitHub](https://github.com/MagePsycho/awesome-magento-ai) · [官网](https://github.com/MagePsycho/awesome-magento-ai) · 个人维护
 
 **Magento 生态 AI 工具策展清单：技能、MCP、模块、CLI 等**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MagePsycho/awesome-magento-ai 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-12-06"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-12-07"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-06 14 → 2026-12-06 18（+4）
+2026-11-07 14 → 2026-12-07 19（+5）
 
 
 ---

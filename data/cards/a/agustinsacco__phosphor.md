@@ -1,6 +1,6 @@
 # agustinsacco/phosphor
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/agustinsacco/phosphor) · [官网](https://phosphor.saccolabs.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 pi 编码代理的开源多代理桌面 IDE**
 
@@ -11,7 +11,7 @@ Phosphor 是构建在 pi coding agent 之上的 Electron 桌面 IDE（macOS/Linu
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

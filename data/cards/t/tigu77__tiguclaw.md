@@ -1,6 +1,6 @@
 # tigu77/tiguclaw
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tigu77/tiguclaw) · 个人维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tigu77/tiguclaw) · 个人维护
 
 **自托管常驻个人 AI 助手：一个入口按目标自动组建 agent 组织**
 
@@ -46,12 +46,12 @@ TypeScript 实现的自托管多 LLM agent 运行时：用户只面对一个主�
 ```mermaid
 xychart-beta
     title "tigu77/tiguclaw 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-19", "2026-11-20", "2026-12-05", "2026-12-07"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-01 11 → 2026-12-06 14（+3）
+2026-11-02 11 → 2026-12-07 14（+3）
 
 
 ---

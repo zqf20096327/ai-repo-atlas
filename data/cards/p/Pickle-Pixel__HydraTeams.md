@@ -45,12 +45,12 @@ TypeScript 编写的本地翻译代理：拦截 Claude Code Agent Teams 发出�
 ```mermaid
 xychart-beta
     title "Pickle-Pixel/HydraTeams 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-11-06 67 → 2026-12-06 67（+0）
+2026-11-07 67 → 2026-12-07 67（+0）
 
 
 ---

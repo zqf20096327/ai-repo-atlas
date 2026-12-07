@@ -1,10 +1,10 @@
 # open-multi-agent/open-multi-agent
 
-⭐ 7,094 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/open-multi-agent/open-multi-agent) · [官网](https://open-multi-agent.com/go/repo) · 组织维护 · 中文 README
+⭐ 7,095 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/open-multi-agent/open-multi-agent) · [官网](https://open-multi-agent.com/go/repo) · 组织维护 · 中文 README
 
-**自托管 TypeScript 多智能体运行时，带审批门与可验证运行记录**
+**自托管 TypeScript 多智能体运行时：审批门禁与可审计运行记录**
 
-面向需要在自有环境中运行 Agent 的组织：以 npm 库形式提供 @open-multi-agent/core，支持 runAgent 单智能体、runTasks 流水线、runTeam 目标分解三种模式，内置人工审批门（可跨进程重启续跑）、运行日志 verifyRun 离线校验、治理角色检查与 egress 策略。无遥测、无托管控制面，追踪数据本地存储并可用离线 Run Viewer 回放。需 Node.js 22+；示例可无 API key 用脚本化模型响应驱动。
+OMA 是一个自托管的 TypeScript 智能体运行时库，用于协调多个智能体、插入人工审批门禁、离线检查运行记录。提供三种执行模式：runAgent() 单智能体、runTasks() 显式流水线、runTeam() 由目标自动规划任务图。通过持久化存储实现重启后从已审批内容继续；运行日志记录模型输入、工具调用与结果，verifyRun() 离线校验一致性。无遥测、无托管控制面，支持本地模型与外部 egress 策略。需要 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- durable approvals：重启后可从已审内容续跑
-- verifyRun 离线校验运行日志一致性（不证明日志未被篡改）
-- 内置多 Provider 适配器，本地服务经 baseURL 接入
-- 离线 Run Viewer 回放任务 DAG 与 span 瀑布
+- 持久化人工审批门禁，重启后可从已审批内容恢复
+- 运行日志记录模型输入/工具调用/结果，verifyRun() 离线校验
+- egress 策略（offline/allowlist），连接前强制检查
+- runTeam() 一次模型调用分解目标为任务图，确定性调度器执行
 
 ## 适用场景
 
-- 企业内部自托管运行多智能体工作流并保留审计记录
-- 在执行计划或调用工具前插入人工审批环节
-- 在本地模型/受限网络环境下运行 Agent 并控制外呼策略
+- 企业内部自托管智能体工作流并保留审计记录
+- 高风险工具调用前加入人工审批环节
+- 本地/离线环境运行多智能体协作任务
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L4:  OMA (Open Multi-Agent) is a self-hosted TypeScript agent runtime for coordinating agents, adding human approval gat
-> L69: - **Your keys, your models.** Built-in adapters for Anthropic, OpenAI, Azure OpenAI, Bedrock, Gemini, Grok, NVIDIA,
-> L101: `runTeam()` decomposes a goal into a task graph across agents. One model call turns the goal into task specs with 
+> L52: `runAgent()` runs a single agent, `runTasks()` executes an explicit pipeline, and `runTeam()` plans from a goal. Th
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "open-multi-agent/open-multi-agent 星数(近 20 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06"]
+    title "open-multi-agent/open-multi-agent 星数(近 21 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 7014 --> 7103
-    line [7021, 7051, 7056, 7058, 7059, 7061, 7065, 7068, 7069, 7067, 7071, 7072, 7080, 7084, 7085, 7086, 7088, 7096, 7095, 7094]
+    line [7021, 7051, 7056, 7058, 7059, 7061, 7065, 7068, 7069, 7067, 7071, 7072, 7080, 7084, 7085, 7086, 7088, 7096, 7095, 7094, 7095]
 ```
 
-2026-11-06 7,021 → 2026-12-06 7,094（+73）
+2026-11-07 7,021 → 2026-12-07 7,095（+74）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d123e044357b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `e1987b48d50f` · [字段定义](../../DATASET.md)*

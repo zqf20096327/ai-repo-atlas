@@ -1,6 +1,6 @@
 # huggingface/optimum-onnx
 
-⭐ 166 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/huggingface/optimum-onnx) · [官网](https://huggingface.co/docs/optimum-onnx/en/quickstart) · 组织维护
+⭐ 167 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/huggingface/optimum-onnx) · [官网](https://huggingface.co/docs/optimum-onnx/en/quickstart) · 组织维护
 
 **将 Hugging Face 模型导出为 ONNX 并用 ONNX Runtime 推理的扩展库**
 
@@ -44,12 +44,12 @@ Hugging Face Optimum 的 ONNX 扩展：支持将 Transformers、Diffusers、Timm
 ```mermaid
 xychart-beta
     title "huggingface/optimum-onnx 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 161 --> 167
-    line [162, 163, 165, 166, 166]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 161 --> 168
+    line [162, 163, 165, 166, 167]
 ```
 
-2026-11-06 162 → 2026-12-06 166（+4）
+2026-11-07 162 → 2026-12-07 167（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # relybytes/rely-office
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/relybytes/rely-office) · [官网](https://relybytes.com) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/relybytes/rely-office) · [官网](https://relybytes.com) · 组织维护
 
 **嵌入 AI 产品的 Office 编辑器库：读写 docx/xlsx/pptx/ODF**
 
@@ -47,12 +47,12 @@ RelyBytes S.r.l. 维护的 Rust 库，编译为 WebAssembly，在 Node 与浏览
 ```mermaid
 xychart-beta
     title "relybytes/rely-office 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-06 3（+0）
+2026-11-30 3 → 2026-12-07 3（+0）
 
 
 ---

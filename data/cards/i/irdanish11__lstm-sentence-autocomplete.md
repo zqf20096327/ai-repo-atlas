@@ -40,6 +40,18 @@
 > L3: A word-level LSTM language model that suggests how to finish a sentence while someone is typing. Given the first few
 > L5: The project covers the whole path: cleaning a raw text corpus, training a small language model, searching for multip
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "irdanish11/lstm-sentence-autocomplete 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-06 27 → 2026-12-07 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `24886859f849` · [字段定义](../../DATASET.md)*

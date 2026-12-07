@@ -44,13 +44,13 @@ WordPress 插件，将站点以远程 MCP 服务器形式通过 HTTPS 暴露，�
 
 ```mermaid
 xychart-beta
-    title "easymcpai/Easy-MCP-AI-Wordpress-MCP-Server 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-06"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    title "easymcpai/Easy-MCP-AI-Wordpress-MCP-Server 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-07"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-01 10 → 2026-12-06 14（+4）
+2026-11-02 11 → 2026-12-07 14（+3）
 
 
 ---

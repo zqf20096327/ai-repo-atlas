@@ -1,6 +1,6 @@
 # KevinChu1110/driftnet
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
 
 **把聊天里分享的链接自动归类、摘要、可搜索的本地收藏目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KevinChu1110/driftnet 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 23 --> 28
     line [24, 26, 27, 27]
 ```
 
-2026-11-01 24 → 2026-12-06 27（+3）
+2026-11-02 24 → 2026-12-07 27（+3）
 
 
 ---

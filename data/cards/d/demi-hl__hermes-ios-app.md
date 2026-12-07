@@ -1,6 +1,6 @@
 # demi-hl/hermes-ios-app
 
-⭐ 26 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/demi-hl/hermes-ios-app) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/demi-hl/hermes-ios-app) · 个人维护
 
 **本地 Hermes agent 的桌面+移动驾驶舱客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "demi-hl/hermes-ios-app 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-06 26 → 2026-12-06 26（+0）
+2026-11-07 26 → 2026-12-07 27（+1）
 
 
 ---

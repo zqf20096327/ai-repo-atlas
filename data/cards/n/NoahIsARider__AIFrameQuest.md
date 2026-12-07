@@ -1,6 +1,6 @@
 # NoahIsARider/AIFrameQuest
 
-⭐ 24 · Vue · 推送 2026-08-10 · [GitHub](https://github.com/NoahIsARider/AIFrameQuest) · 组织维护 · 中文 README
+⭐ 23 · Vue · 推送 2026-08-10 · [GitHub](https://github.com/NoahIsARider/AIFrameQuest) · 组织维护 · 中文 README
 
 **带多模态图像检索与 AI 审核的社区讨论平台**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NoahIsARider/AIFrameQuest 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-06 24 → 2026-12-06 24（+0）
+2026-11-07 24 → 2026-12-07 23（-1）
 
 
 ---

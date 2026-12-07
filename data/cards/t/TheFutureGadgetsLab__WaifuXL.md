@@ -1,6 +1,6 @@
 # TheFutureGadgetsLab/WaifuXL
 
-⭐ 183 · TypeScript · Apache-2.0 · 推送 2026-02-03 · [GitHub](https://github.com/TheFutureGadgetsLab/WaifuXL) · [官网](https://waifuxl.com/) · 组织维护
+⭐ 184 · TypeScript · Apache-2.0 · 推送 2026-02-03 · [GitHub](https://github.com/TheFutureGadgetsLab/WaifuXL) · [官网](https://waifuxl.com/) · 组织维护
 
 **浏览器内本地运行的动漫图像超分辨率放大网站**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "TheFutureGadgetsLab/WaifuXL 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-15", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-15", "2026-11-25", "2026-12-07"]
     y-axis "stars" 182 --> 186
-    line [184, 185, 184, 183, 183]
+    line [184, 185, 184, 183, 184]
 ```
 
-2026-11-06 184 → 2026-12-06 183（-1）
+2026-11-07 184 → 2026-12-07 184（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zi-yue-1129/ai-discord-bot-PigPig
 
-⭐ 52 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zi-yue-1129/ai-discord-bot-PigPig) · [官网](https://zi-yue-1129.github.io/ai-discord-bot-PigPig/) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zi-yue-1129/ai-discord-bot-PigPig) · [官网](https://zi-yue-1129.github.io/ai-discord-bot-PigPig/) · 个人维护 · 中文 README
 
 **多模态 LLM Discord 机器人：自然语言交互与多媒体功能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zi-yue-1129/ai-discord-bot-PigPig 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 49 --> 53
     line [50, 51, 52, 52]
 ```
 
-2026-11-06 50 → 2026-12-06 52（+2）
+2026-11-07 50 → 2026-12-07 52（+2）
 
 
 ---

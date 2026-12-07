@@ -1,6 +1,6 @@
 # luumenlabs/luau-skills
 
-⭐ 14 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/luumenlabs/luau-skills) · 个人维护
+⭐ 13 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/luumenlabs/luau-skills) · 个人维护
 
 **面向 Luau 与 Roblox 开发的 AI agent 技能合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "luumenlabs/luau-skills 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-04", "2026-12-07"]
     y-axis "stars" 11 --> 15
-    line [13, 12, 13, 14, 14]
+    line [13, 12, 13, 14, 13]
 ```
 
-2026-11-06 13 → 2026-12-06 14（+1）
+2026-11-07 13 → 2026-12-07 13（+0）
 
 
 ---

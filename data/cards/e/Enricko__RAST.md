@@ -1,6 +1,6 @@
 # Enricko/RAST
 
-⭐ 69 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
+⭐ 69 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
 
 **把 Linux 服务器变成自托管网页桌面的单二进制管理套件**
 
@@ -41,6 +41,18 @@
 > L7: Files, mail, live metrics, Docker Compose stacks, browser terminals, NAS-style permissions, an AI assistant that wor
 > L34: - **An AI assistant that works in your apps** — **RAST AI** chats with the models you connect, uses your files, a b
 > L60: |**RAST AI**|An AI assistant for every account: 26 model providers (API keys or plan sign-ins, several accounts eac
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Enricko/RAST 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 68 --> 70
+    line [69, 69]
+```
+
+2026-12-06 69 → 2026-12-07 69（+0）
 
 
 ---

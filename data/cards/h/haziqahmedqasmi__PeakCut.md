@@ -1,10 +1,10 @@
 # haziqahmedqasmi/PeakCut
 
-⭐ 2,207 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/haziqahmedqasmi/PeakCut) · [官网](https://peakcut.live) · 个人维护
+⭐ 2,244 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/haziqahmedqasmi/PeakCut) · [官网](https://peakcut.live) · 个人维护
 
-**给创作者把长视频/直播切成带字幕竖屏短片的自托管工具**
+**给内容创作者：把长视频/直播自动剪成带字幕竖版短视频**
 
-自托管的视频切片服务：输入 YouTube/Twitch/Kick 链接或本地文件，先在本机做语音转写（sherpa-onnx，Parakeet 英文/阿拉伯语模型），再调用用户自备 key 的对话模型挑选片段，用 ffmpeg 渲染 9:16 短片并逐词加字幕，可排队或自动发布到 YouTube/Instagram/TikTok。支持直播录制边播边切、按创作者划分工作区、多账号与管理员面板。需 Python 3.10+ 与 ffmpeg；无 AI key 则不产出切片。官方另有托管版 peakcut.live。
+自托管的开源视频剪辑工具：输入 YouTube/Twitch/Kick 链接或本地文件，转录音频后由 AI 选取值得剪的时刻，渲染为 9:16 字幕片段，支持直播边录边剪、按创作者管理工作区、连接 YouTube/Instagram/TikTok 排队或自动发布。支持约 20 家 AI 服务与本地模型，需自备 AI key；语音转写在本地用 sherpa-onnx 运行。需 Python 3.10+ 与 ffmpeg，另有 peakcut.live 托管版。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本机语音转写，音频不离开本机（Parakeet/FastConformer 模型）
-- 支持 Gemini/OpenAI/Grok/Groq/OpenRouter/Claude/Ollama 等多种 AI 后端及任意 OpenAI 兼容地址
-- 直播录制滚动缓冲，依据响度、聊天活跃度与转写实时切片
-- docker compose 单服务器部署（PostgreSQL+Caddy HTTPS）
+- 直播滚动缓冲录制，结合响度、聊天活跃度与转写实时剪辑
+- 支持 Gemini/OpenAI/Claude/Ollama 等 20 余种 AI 接入，兼容 OpenAI 格式
+- 可选缓冲式质量复审：批量 10-15 分钟画面+转写联合判定，每小时限片数
+- 语音转写在本地运行，音频不出本机；支持阿拉伯语语音模型
 
 ## 适用场景
 
-- 把播客/长视频批量切成 Shorts/Reels/TikTok 竖屏短片
-- 直播进行中自动截取高光片段
-- 为多位创作者分别管理频道、切片设置与发布规则
+- 把播客或长视频批量剪成 Shorts/Reels/TikTok 片段
+- 直播进行中自动截取高光时刻
+- 为多位创作者分别管理工作区与发布排期
+- 用本地 Ollama 模型自托管剪辑流程
 
 ## 场景标签
 
@@ -39,8 +40,20 @@
 
 > L44: - **Clips from any video.** Transcribes the audio, asks an AI which moments would hold a stranger's attention, and
 > L53: - **Your own AI.** Gemini, OpenAI, Grok, Groq, OpenRouter, Claude, a local model through Ollama, or anything that
-> L183: Video work is done with `ffmpeg` and `yt-dlp`. Speech is transcribed with `sherpa-onnx` and NVIDIA's Parakeet
+> L96: pip install -r requirements.txt
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haziqahmedqasmi/PeakCut 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2204 --> 2247
+    line [2207, 2244]
+```
+
+2026-12-06 2,207 → 2026-12-07 2,244（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eca5f035a829` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `256e497aeb6c` · [字段定义](../../DATASET.md)*

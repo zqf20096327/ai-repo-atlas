@@ -1,6 +1,6 @@
 # CorvinLabs/CorvinOS
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/CorvinLabs/CorvinOS) · [官网](https://corvin-labs.com) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/CorvinLabs/CorvinOS) · [官网](https://corvin-labs.com) · 组织维护
 
 **自托管的 agentic 操作系统：运行并治理团队的 AI 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CorvinLabs/CorvinOS 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-07"]
     y-axis "stars" 18 --> 27
     line [19, 24, 25, 26, 26]
 ```
 
-2026-11-06 19 → 2026-12-06 26（+7）
+2026-11-07 19 → 2026-12-07 26（+7）
 
 
 ---

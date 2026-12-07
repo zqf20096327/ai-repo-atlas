@@ -1,6 +1,6 @@
 # Thecimal/quantified-self-mcp
 
-⭐ 22 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Thecimal/quantified-self-mcp) · [官网](https://glama.ai/mcp/servers/Thecimal/quantified-self-mcp) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Thecimal/quantified-self-mcp) · [官网](https://glama.ai/mcp/servers/Thecimal/quantified-self-mcp) · 个人维护
 
 **本地健康数据的 MCP 服务器，供 AI 助手分析个人健康导出**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Thecimal/quantified-self-mcp 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    title "Thecimal/quantified-self-mcp 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 9 --> 23
-    line [10, 15, 19, 21, 22]
+    line [10, 15, 19, 21, 22, 21]
 ```
 
-2026-12-02 10 → 2026-12-06 22（+12）
+2026-12-02 10 → 2026-12-07 21（+11）
 
 
 ---

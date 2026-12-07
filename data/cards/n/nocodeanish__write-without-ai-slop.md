@@ -41,6 +41,18 @@
 > L22: 1. Install it. It is an agent skill, a folder with a SKILL.md file that agents read.
 > L113: - **Check:** ask it to check a draft. You get a list of problems, each with the quoted line and a short fix. Nothi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nocodeanish/write-without-ai-slop 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fda948174081` · [字段定义](../../DATASET.md)*

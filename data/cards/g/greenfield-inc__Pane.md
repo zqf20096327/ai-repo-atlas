@@ -1,10 +1,10 @@
 # greenfield-inc/Pane
 
-⭐ 710 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
+⭐ 710 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
 
-**终端优先的开源 AI 编码 agent 并行管理器**
+**面向开发者的多 CLI 编码 agent 并行管理终端工具**
 
-一个 agent 无关的 AI 编码 agent 管理工具：任何能在终端运行的 CLI agent（Claude Code、Codex、Cursor Agent、Aider 等）零集成即可放入 Pane，提供会话管理、git worktree 自动创建/清理/rebase、跨仓库编排的 Pane Chat、自托管 Remote Pane（桌面/手机/浏览器控制）、审批队列、secrets 管理、定时任务 Loops、机器资源监控等。提供桌面安装包与 npm/pnpm/pipx 安装方式，AGPL-3.0 许可。
+终端优先的开源 AI agent 管理器：任何能在终端运行的编码 agent（如 Claude Code、Codex、Cursor Agent、Aider）无需插件或 SDK 即可在其中运行，支持多 agent 并行、git worktree 自动创建与清理、审批队列、密钥托管、cron 定时任务与状态提示。提供 macOS/Windows/Linux 桌面应用与自托管 Remote Pane，可从桌面或手机浏览器管理远程机器上的 agent，支持 npm/pnpm/pipx 等多种安装方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- agent 无关：终端可运行即可接入，无需插件/SDK
-- git worktree 全流程自动化（创建、清理、rebase）
-- Remote Pane：自托管远程机，桌面/浏览器/手机控制
-- 审批队列、secrets 卡片、cron 式 Loops 定时任务
+- agent 无关：终端可运行的 CLI agent 零集成接入
+- 自动管理 git worktree，实现多 agent 并行隔离
+- 审批队列、密钥管理与 to-do/loop 定时任务机制
+- Remote Pane 自托管，支持手机/桌面远程控制 agent
 
 ## 适用场景
 
-- 在同一界面并行运行和管理多个 AI 编码 agent
-- 用 git worktree 隔离跑多 agent 而不手敲命令
-- 从手机远程查看和批准服务器上 agent 的操作
-- 给团队或个人项目设置定时的夜间 agent 任务
+- 在同一界面并行管理多个编码 agent 与分支
+- 从手机远程查看和审批 agent 的执行请求
+- 按 cron 计划运行夜间自动巡检任务
+- 跨多台机器通过 Tailscale 交接开发任务
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
+> L3:  Run any coding agent, on any OS, from desktop or phone.
 > L71: Pane manages AI coding agents without replacing them. If it runs in a terminal, it runs in Pane — instantly, with z
 > L92: |**Remote Pane**|Run panes, worktrees, terminals, files, git state, and approval prompts on a self-hosted remote ma
-> L94: |**Agent-Operable CLI**|Pane ships with `runpane agent-context`, `runpane repos add`, and `runpane panes create`, s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "greenfield-inc/Pane 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 567 --> 723
     line [580, 607, 614, 616, 620, 626, 628, 630, 657, 661, 662, 667, 669, 668, 671, 677, 681, 684, 686, 689, 696, 702, 706, 707, 710, 710]
 ```
 
-2026-11-06 580 → 2026-12-06 710（+130）
+2026-11-07 580 → 2026-12-07 710（+130）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `583ba0e81074` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `be7a02802be8` · [字段定义](../../DATASET.md)*

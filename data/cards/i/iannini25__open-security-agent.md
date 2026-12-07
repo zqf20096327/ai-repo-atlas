@@ -1,6 +1,6 @@
 # iannini25/open-security-agent
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/iannini25/open-security-agent) · [官网](https://opensecurityagent.bernardoiannini.com) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/iannini25/open-security-agent) · [官网](https://opensec.bernardoiannini.com/) · 个人维护
 
 **给编码 AI agent 用的开源安全审查插件与 CLI 工具包**
 
@@ -40,6 +40,18 @@
 
 > L5: **An AI-powered cybersecurity toolkit for pentest-oriented review, defense, and remediation.** Give your coding agen
 > L147: |Knowledge|98 technical notes in English across web, APIs, identity, data, cloud, containers, cryptography, AI/LLM
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iannini25/open-security-agent 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
 
 
 ---

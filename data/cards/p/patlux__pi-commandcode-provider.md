@@ -1,10 +1,10 @@
 # patlux/pi-commandcode-provider
 
-⭐ 216 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/patlux/pi-commandcode-provider) · [官网](https://pi.dev/packages/pi-commandcode-provider) · 个人维护
+⭐ 217 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/patlux/pi-commandcode-provider) · [官网](https://pi.dev/packages/pi-commandcode-provider) · 个人维护
 
-**pi 的 Command Code API 自定义 provider 扩展，接入 18 个模型**
+**为 pi/OMP 接入 Command Code Provider API 的自定义模型提供方扩展**
 
-面向 pi 编码代理与 Oh My Pi 的社区维护非官方 provider 扩展，通过 Command Code Provider API 提供 Claude、DeepSeek、Kimi、GLM、Qwen 等 18 个模型。按 npm 包安装后经 /login 以浏览器登录或 API key 认证；按模型的 supported_endpoints 自动路由到 Anthropic Messages、OpenAI Responses 或 Chat Completions 三种线协议，支持持久化端点覆盖、模型目录缓存与离线加载、配额查询与诊断报告。要求具备 Provider API 权限的付费计划，Go 计划不含 API 访问。
+pi 编码代理的社区维护自定义 provider，将 Command Code Provider API 的 18 个模型接入 pi 与 Oh My Pi 主机：通过 /login 浏览器登录或粘贴 API key 认证，支持环境变量与多种 auth 文件格式读取凭据。按模型目录的 supported_endpoints 自动映射 Anthropic Messages、OpenAI Responses 或 Chat Completions 三种线路，支持 /commandcode-endpoint 持久化路由覆盖、模型目录缓存与离线启动、配额查询、状态与诊断命令。需要带 Provider API 权益的付费账户，Go 计划不可用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 supported_endpoints 自动映射三种线协议（Messages/Responses/Chat Completions）
-- 模型目录缓存与后台刷新，离线时使用上次成功目录
-- /commandcode-endpoint 持久化端点覆盖与 /commandcode-diagnostics 诊断报告
-- 支持 pi 与 Oh My Pi 双宿主，凭据从多个 auth 文件按序读取
+- 接入 Command Code Provider API 的 18 个模型到 pi/OMP 主机
+- 按 supported_endpoints 自动选择 Messages/Responses/Chat Completions 线路，支持持久化路由覆盖
+- 模型目录缓存与后台刷新，离线时沿用缓存启动
+- /commandcode-quota、/commandcode-status、/commandcode-diagnostics 配额与诊断命令
 
 ## 适用场景
 
-- 在 pi 或 OMP 中通过一个订阅接入 Command Code 的多个模型
-- 为不同模型指定或恢复端点线协议
-- 排查 API 权限、模型访问与传输状态问题
+- 在 pi/Oh My Pi 中通过订阅方式使用 Command Code 的多模型
+- 为不同模型固定或重置推理线路（chat-completions/responses/auto）
+- 排查 Provider API 的 403 权益拒绝、401 认证失败与请求诊断
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L6: A custom provider for pi that connects to the Command Code Provider API.
-> L8: > **Disclaimer:** This is an unofficial, community-maintained integration. It is not affiliated with, endorsed by, o
-> L12: This extension requires Provider API access. GOAT, Pro, Max, Team and Provider accounts with API entitlement use th
+> L99: Open `/model` and select one of the models provided by Command Code. Model availability changes over time and is re
+> L105: The Provider API serves models on different wires, and `/provider/v1/models` advertises the routes each model answ
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "patlux/pi-commandcode-provider 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07"]
     y-axis "stars" 208 --> 219
-    line [209, 216, 218, 217, 216, 214, 215, 216, 216]
+    line [209, 216, 218, 217, 216, 214, 215, 216, 217]
 ```
 
-2026-11-06 209 → 2026-12-06 216（+7）
+2026-11-07 209 → 2026-12-07 217（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0ae4fcd549af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4a318663bf7c` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # xukp20/agy-lens
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/xukp20/agy-lens) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xukp20/agy-lens) · 个人维护 · 中文 README
 
 **Antigravity Desktop/CLI 的本地只读遥测侧边栏：缓存与成本观测**
 
@@ -46,12 +46,12 @@ AGY Lens 是面向 Antigravity Desktop 与 CLI 的本地只读遥测侧边栏，
 ```mermaid
 xychart-beta
     title "xukp20/agy-lens 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 8 --> 20
-    line [9, 10, 13, 14, 15, 17, 19, 19]
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 8 --> 21
+    line [9, 10, 13, 14, 15, 17, 19, 20]
 ```
 
-2026-11-25 9 → 2026-12-06 19（+10）
+2026-11-25 9 → 2026-12-07 20（+11）
 
 
 ---

@@ -45,13 +45,13 @@ Python 实现的密钥暴露扫描器：通过 GitHub 网页搜索定位候选 g
 
 ```mermaid
 xychart-beta
-    title "aerovato/keyscan 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "aerovato/keyscan 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 69 --> 72
-    line [71, 70]
+    line [71, 70, 70]
 ```
 
-2026-11-06 71 → 2026-12-06 70（-1）
+2026-11-07 71 → 2026-12-07 70（-1）
 
 
 ---

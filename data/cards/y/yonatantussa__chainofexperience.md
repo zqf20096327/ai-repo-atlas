@@ -1,6 +1,6 @@
 # yonatantussa/chainofexperience
 
-⭐ 11 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yonatantussa/chainofexperience) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/yonatantussa/chainofexperience) · 个人维护
 
 **从人机交互轨迹学习预测 AI agent 何时需人工介入的研究框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yonatantussa/chainofexperience 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "yonatantussa/chainofexperience 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-05 10 → 2026-12-06 11（+1）
+2026-12-05 10 → 2026-12-07 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # anthropics/tailscale-hint-extension
 
-⭐ 24 · HTML · 推送 2025-12-29 · [GitHub](https://github.com/anthropics/tailscale-hint-extension) · 组织维护
+⭐ 25 · HTML · 推送 2025-12-29 · [GitHub](https://github.com/anthropics/tailscale-hint-extension) · 组织维护
 
 **Tailscale .local 域名解析失败时显示排障提示的 Chrome 扩展**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "anthropics/tailscale-hint-extension 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-06 22 → 2026-12-06 24（+2）
+2026-11-07 22 → 2026-12-07 25（+3）
 
 
 ---

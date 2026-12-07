@@ -1,6 +1,6 @@
 # ultralytics/skills
 
-⭐ 47 · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://www.ultralytics.com) · 组织维护
+⭐ 47 · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://www.ultralytics.com) · 组织维护
 
 **教 AI 编码代理使用 Ultralytics YOLO 全流程的技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ultralytics/skills 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-06"]
+    title "ultralytics/skills 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-07"]
     y-axis "stars" 31 --> 48
-    line [32, 38, 40, 41, 42, 46, 47]
+    line [32, 38, 40, 41, 42, 46, 47, 47]
 ```
 
-2026-11-06 32 → 2026-12-06 47（+15）
+2026-11-07 32 → 2026-12-07 47（+15）
 
 
 ---

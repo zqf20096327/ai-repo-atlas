@@ -1,6 +1,6 @@
 # wenboxia/VoyageGuard
 
-⭐ 15 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/wenboxia/VoyageGuard) · [官网](https://voyageguard-two.vercel.app) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/wenboxia/VoyageGuard) · [官网](https://voyageguard-two.vercel.app) · 个人维护 · 中文 README
 
 **出行气象决策 Agent：大风天判断航班/船班风险**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wenboxia/VoyageGuard 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-06 15 → 2026-12-06 15（+0）
+2026-11-07 15 → 2026-12-07 16（+1）
 
 
 ---

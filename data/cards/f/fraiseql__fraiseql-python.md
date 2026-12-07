@@ -1,6 +1,6 @@
 # fraiseql/fraiseql-python
 
-⭐ 23 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fraiseql/fraiseql-python) · [官网](https://fraiseql.dev) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fraiseql/fraiseql-python) · [官网](https://fraiseql.dev) · 个人维护
 
 **基于 FastAPI 的 Python GraphQL 框架，以 PostgreSQL 为中心**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fraiseql/fraiseql-python 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-06 23 → 2026-12-06 23（+0）
+2026-11-07 23 → 2026-12-07 23（+0）
 
 
 ---

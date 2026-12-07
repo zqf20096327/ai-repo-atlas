@@ -1,6 +1,6 @@
 # i-am-bee/beeai-framework-py-starter
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/i-am-bee/beeai-framework-py-starter) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/i-am-bee/beeai-framework-py-starter) · 组织维护
 
 **BeeAI 框架 Python 项目起步模板：快速搭好 agent 开发环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "i-am-bee/beeai-framework-py-starter 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-06 32 → 2026-12-06 32（+0）
+2026-11-07 32 → 2026-12-07 32（+0）
 
 
 ---

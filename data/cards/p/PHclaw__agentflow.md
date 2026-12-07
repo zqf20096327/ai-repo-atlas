@@ -1,6 +1,6 @@
 # PHclaw/agentflow
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/PHclaw/agentflow) · [官网](http://159.75.21.251:3000) · 个人维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PHclaw/agentflow) · [官网](http://159.75.21.251:3000) · 个人维护 · 中文 README
 
 **自托管零代码 AI Agent 平台：拖拽工作流+RAG+技能广场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PHclaw/agentflow 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-18", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 22 --> 30
     line [23, 24, 25, 27, 29, 29]
 ```
 
-2026-11-12 23 → 2026-12-06 29（+6）
+2026-11-12 23 → 2026-12-07 29（+6）
 
 
 ---

@@ -41,6 +41,18 @@
 > L26: |`dsh-tool-compact`|`compact_context`|agent 自主压缩：选段 → 折叠 → 叠区原文存档（raw + 骨架誊本 + 层目录）→ 压缩前写记忆 → 压缩后唤醒并验证投递|
 > L141: |`context_usage` 报「窗口未知，三段水位不可用」|`llm.resolveModelInfo` 没给出 `contextWindow`（模型未声明，或 provider 没暴露）|在 `tool-usage` 的
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Buggist/dsh-context-toolkit 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7aa161bc7c2b` · [字段定义](../../DATASET.md)*

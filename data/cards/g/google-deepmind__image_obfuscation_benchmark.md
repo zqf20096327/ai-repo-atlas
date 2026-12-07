@@ -46,12 +46,12 @@ DeepMind 发布的图像混淆基准配套代码与数据集：对 ILSVRC2012 �
 ```mermaid
 xychart-beta
     title "google-deepmind/image_obfuscation_benchmark 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-06 27 → 2026-12-06 27（+0）
+2026-11-07 27 → 2026-12-07 27（+0）
 
 
 ---

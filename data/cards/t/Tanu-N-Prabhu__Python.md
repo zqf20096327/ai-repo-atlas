@@ -1,10 +1,10 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,341 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ 2,341 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**从零学习 Python、数据科学与机器学习的教程仓库**
+**面向初学者的 Python/数据科学/机器学习教程仓库**
 
-以 Jupyter Notebook 为主体的教学资源库，按章节组织 Python 基础语法、内置函数、NumPy/Pandas 等库、API 调用、练习题、测验与面试准备内容；另含机器学习（回归、分类、聚类、神经网络、部署监控）与数据科学（数据探索、网页抓取、特征工程）两个板块，并附 10 余个端到端项目示例。面向初学者、数据爱好者与进阶开发者，推荐使用 VS Code、Jupyter Notebook 或 Google Colab 运行。
+以 Jupyter Notebook 组织的学习资料库，覆盖 Python 基础语法、内置函数、NumPy/Pandas 等库、API 调用、练习题、测验与面试题，以及数据科学与机器学习分章内容（回归、聚类、神经网络、MLOps）和十余个端到端项目（房价预测、情感分析、欺诈检测等）。面向零基础学习者到进阶开发者，运行环境为 Python、VS Code、Jupyter Notebook 或 Google Colab，无本产品的安装包或构建流程。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 章 Python 教程：基础语法、内置函数、库、API、练习与面试题
-- 机器学习板块覆盖回归/分类/聚类/神经网络到部署与监控
-- 10 余个端到端项目：房价预测、欺诈检测、情感分析、MNIST 等
-- 提供 Gitpod 一键在线运行入口与 Google Colab 使用指南
+- 9 章 Python 教程含练习题、测验与面试题库
+- 机器学习分章覆盖回归、分类、聚类、神经网络与 MLOps
+- 提供房价预测、欺诈检测、MNIST 手写数字识别等端到端项目
+- 推荐使用 Jupyter Notebook 与 Google Colab 云端运行
 
 ## 适用场景
 
-- 我想系统性地从零开始学 Python 基础语法
-- 我在准备 Python 或机器学习相关的面试
-- 我想跟着示例项目练习数据分析和建模流程
+- 从零开始系统学习 Python 编程基础
+- 按 Level 0-5 路径入门数据科学与 EDA
+- 通过端到端项目练习机器学习建模与部署
+- 准备 Python 或机器学习面试
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3:  The Best Place to Learn Python, Data Science and Machine Learning!
+> L32: Welcome to a treasure trove of Python programming expertise, Data Science mastery, and essential survival skills fo
 > L130: #### 4. Machine Learning Materials
-> L138: #### 5. Data Science Materials
+> L162: * **Novices** - Explore the fundamentals of Python programming.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Tanu-N-Prabhu/Python 星数(近 20 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
+    title "Tanu-N-Prabhu/Python 星数(近 21 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2307 --> 2344
-    line [2310, 2323, 2324, 2325, 2324, 2325, 2326, 2327, 2326, 2327, 2328, 2331, 2330, 2331, 2333, 2335, 2337, 2338, 2340, 2341]
+    line [2310, 2323, 2324, 2325, 2324, 2325, 2326, 2327, 2326, 2327, 2328, 2331, 2330, 2331, 2333, 2335, 2337, 2338, 2340, 2341, 2341]
 ```
 
-2026-11-06 2,310 → 2026-12-06 2,341（+31）
+2026-11-07 2,310 → 2026-12-07 2,341（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f76412d7193b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `86549f09cac4` · [字段定义](../../DATASET.md)*

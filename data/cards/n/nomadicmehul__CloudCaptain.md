@@ -1,6 +1,6 @@
 # nomadicmehul/CloudCaptain
 
-⭐ 309 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护
+⭐ 311 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护
 
 **从零构建云/DevOps/AIOps 工具的实操课程，含 AI 导师**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nomadicmehul/CloudCaptain 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 254 --> 314
-    line [259, 287, 309]
+    title "nomadicmehul/CloudCaptain 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 254 --> 316
+    line [259, 287, 309, 311]
 ```
 
-2026-12-02 259 → 2026-12-06 309（+50）
+2026-12-02 259 → 2026-12-07 311（+52）
 
 
 ---

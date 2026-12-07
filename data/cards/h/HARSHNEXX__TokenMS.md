@@ -1,6 +1,6 @@
 # HARSHNEXX/TokenMS
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/HARSHNEXX/TokenMS) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/HARSHNEXX/TokenMS) · 个人维护
 
 **给 AI 编码代理提供本地代码检索与压缩上下文的 MCP 服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HARSHNEXX/TokenMS 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2 --> 12
-    line [3, 4, 10, 11]
+    title "HARSHNEXX/TokenMS 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 10, 11, 12]
 ```
 
-2026-11-26 3 → 2026-12-06 11（+8）
+2026-11-26 3 → 2026-12-07 12（+9）
 
 
 ---

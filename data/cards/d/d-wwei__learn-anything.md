@@ -41,6 +41,18 @@
 > L7: Works with any AI agent: Claude Code, Codex, Gemini, OpenClaw, or any LLM that accepts system prompts.
 > L13: 1. **Build a knowledge base** — actively collects multiple high-quality sources, filters by authority/recency/origi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "d-wwei/learn-anything 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `775fd40fdef0` · [字段定义](../../DATASET.md)*

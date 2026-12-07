@@ -1,6 +1,6 @@
 # bradeGithub/DSH-Plugins-Marketplace
 
-⭐ 212 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bradeGithub/DSH-Plugins-Marketplace) · 组织维护 · 中文 README
+⭐ 212 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bradeGithub/DSH-Plugins-Marketplace) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的插件市场插件：GUI 内浏览/安装/更新 GitHub dsh-plugin 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bradeGithub/DSH-Plugins-Marketplace 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-07"]
     y-axis "stars" 189 --> 214
     line [191, 202, 203, 204, 205, 206, 207, 209, 211, 212, 212]
 ```
 
-2026-11-06 191 → 2026-12-06 212（+21）
+2026-11-07 191 → 2026-12-07 212（+21）
 
 
 ---

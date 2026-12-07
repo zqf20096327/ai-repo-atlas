@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geevarghesekthomas84-sys/android-ai-engineering-system 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-25", "2026-12-07"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-06 3 → 2026-12-06 4（+1）
+2026-11-07 3 → 2026-12-07 4（+1）
 
 
 ---

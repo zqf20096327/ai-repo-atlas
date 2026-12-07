@@ -1,6 +1,6 @@
 # hancao97/hanai-investment-dsh
 
-⭐ 128 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/hancao97/hanai-investment-dsh) · 个人维护 · 中文 README
+⭐ 129 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/hancao97/hanai-investment-dsh) · 个人维护 · 中文 README
 
 **以 DeepSeek Harness 为内核的本地 A 股投研工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hancao97/hanai-investment-dsh 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 117 --> 129
-    line [118, 122, 126, 125, 126, 127, 128, 128]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 117 --> 130
+    line [118, 122, 126, 125, 126, 127, 128, 129]
 ```
 
-2026-11-06 118 → 2026-12-06 128（+10）
+2026-11-07 118 → 2026-12-07 129（+11）
 
 
 ---

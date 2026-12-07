@@ -1,6 +1,6 @@
 # Ephemeral-AI-Lab/mayfly
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ephemeral-AI-Lab/mayfly) · [官网](https://may-fly.dev) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Ephemeral-AI-Lab/mayfly) · [官网](https://may-fly.dev) · 组织维护
 
 **给 DeepSeek Harness（dsh）编码代理的终端 UI 前端**
 
@@ -46,12 +46,12 @@ Mayfly 是 DeepSeek Harness（dsh）的交互式终端 UI，以基于 dsh-base �
 ```mermaid
 xychart-beta
     title "Ephemeral-AI-Lab/mayfly 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-06 22 → 2026-12-06 24（+2）
+2026-11-07 22 → 2026-12-07 25（+3）
 
 
 ---

@@ -46,12 +46,12 @@ Obsidian 社区插件，用于把 Markdown 笔记通过 Strapi API 导出为 CMS
 ```mermaid
 xychart-beta
     title "CinquinAndy/notes-to-strapi-export-article-ai 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-06 20 → 2026-12-06 20（+0）
+2026-11-07 20 → 2026-12-07 20（+0）
 
 
 ---

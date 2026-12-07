@@ -1,6 +1,6 @@
 # bopen/elevation
 
-⭐ 355 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/bopen/elevation) · [官网](http://elevation.bopen.eu) · 组织维护
+⭐ 355 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/bopen/elevation) · [官网](http://elevation.bopen.eu) · 组织维护
 
 **给 GIS/遥感用户下载、缓存并裁剪全球地形 DEM 数据**
 
@@ -46,12 +46,12 @@ elevation 是一个 Python 库与命令行工具（eio），提供对多套全�
 ```mermaid
 xychart-beta
     title "bopen/elevation 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-07"]
     y-axis "stars" 343 --> 357
     line [344, 356, 355, 355]
 ```
 
-2026-11-06 344 → 2026-12-06 355（+11）
+2026-11-07 344 → 2026-12-07 355（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # mrveiss/AutoBot-AI
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mrveiss/AutoBot-AI) · [官网](https://mrveiss.github.io/AutoBot-AI/) · 个人维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/mrveiss/AutoBot-AI) · [官网](https://mrveiss.github.io/AutoBot-AI/) · 个人维护
 
 **自托管的私有 AI 平台：数据留在自己机器上的对话与知识库**
 
@@ -47,12 +47,12 @@ AutoBot 是可部署在自有基础设施上的 AI 平台，分三层：Platform
 ```mermaid
 xychart-beta
     title "mrveiss/AutoBot-AI 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-30", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-30", "2026-12-05", "2026-12-07"]
     y-axis "stars" 16 --> 48
     line [18, 39, 41, 42, 44, 45, 46, 46]
 ```
 
-2026-11-06 18 → 2026-12-06 46（+28）
+2026-11-07 18 → 2026-12-07 46（+28）
 
 
 ---

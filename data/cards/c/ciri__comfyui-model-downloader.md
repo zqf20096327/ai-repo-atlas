@@ -1,6 +1,6 @@
 # ciri/comfyui-model-downloader
 
-⭐ 132 · Python · AGPL-3.0 · 推送 2026-07-14 · [GitHub](https://github.com/ciri/comfyui-model-downloader) · 个人维护
+⭐ 133 · Python · AGPL-3.0 · 推送 2026-07-14 · [GitHub](https://github.com/ciri/comfyui-model-downloader) · 个人维护
 
 **ComfyUI 自定义节点：在画布内从 Hugging Face/CivitAI 下载模型**
 
@@ -46,12 +46,12 @@ ComfyUI 的模型下载自定义节点，提供 HF Downloader 与 CivitAI Downlo
 ```mermaid
 xychart-beta
     title "ciri/comfyui-model-downloader 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-06"]
-    y-axis "stars" 129 --> 133
-    line [130, 131, 132, 132]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-07"]
+    y-axis "stars" 129 --> 134
+    line [130, 131, 132, 133]
 ```
 
-2026-11-06 130 → 2026-12-06 132（+2）
+2026-11-07 130 → 2026-12-07 133（+3）
 
 
 ---

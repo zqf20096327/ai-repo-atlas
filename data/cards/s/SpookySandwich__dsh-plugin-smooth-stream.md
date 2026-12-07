@@ -1,6 +1,6 @@
 # SpookySandwich/dsh-plugin-smooth-stream
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) · 个人维护 · 中文 README
 
 **DeepSeek Harness 聊天客户端的流式渲染插件：段落分批淡入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SpookySandwich/dsh-plugin-smooth-stream 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-13", "2026-12-05", "2026-12-07"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 12, 12]
+    line [12, 11, 12, 11]
 ```
 
-2026-11-06 12 → 2026-12-06 12（+0）
+2026-11-07 12 → 2026-12-07 11（-1）
 
 
 ---

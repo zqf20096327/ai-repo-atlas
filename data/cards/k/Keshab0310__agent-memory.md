@@ -42,6 +42,18 @@ agent-memory 将 LLM 工具输出压缩为结构化观察（observation），通
 > L17: agent-memory sits between your agents and their context window:
 > L43: ### As a Claude Code Plugin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Keshab0310/agent-memory 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fdc1381a6dbb` · [字段定义](../../DATASET.md)*

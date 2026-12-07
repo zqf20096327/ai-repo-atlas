@@ -1,6 +1,6 @@
 # JawherKl/AegisOps
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/JawherKl/AegisOps) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JawherKl/AegisOps) · 个人维护
 
 **面向研究者的 LLM+DevOps 自动化可复现实验平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JawherKl/AegisOps 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06"]
+    title "JawherKl/AegisOps 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2 --> 35
-    line [4, 11, 15, 30, 33]
+    line [4, 11, 15, 30, 33, 33]
 ```
 
-2026-11-25 4 → 2026-12-06 33（+29）
+2026-11-25 4 → 2026-12-07 33（+29）
 
 
 ---

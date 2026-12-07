@@ -1,6 +1,6 @@
 # realZachi/shotluma
 
-⭐ 160 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/realZachi/shotluma) · [官网](https://shotluma.com) · 个人维护
+⭐ 161 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/realZachi/shotluma) · [官网](https://shotluma.com) · 个人维护
 
 **浏览器内本地优先的 iOS 截图画布编辑器，AI agent 生成可编辑设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "realZachi/shotluma 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 150 --> 161
-    line [151, 157, 156, 157, 158, 159, 160, 160]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 150 --> 162
+    line [151, 157, 156, 157, 158, 159, 160, 161]
 ```
 
-2026-11-06 151 → 2026-12-06 160（+9）
+2026-11-07 151 → 2026-12-07 161（+10）
 
 
 ---

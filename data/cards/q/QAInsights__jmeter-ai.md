@@ -1,6 +1,6 @@
 # QAInsights/jmeter-ai
 
-⭐ 67 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 个人维护
+⭐ 67 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 个人维护
 
 **Apache JMeter 的 AI 插件：对话与 Agent 生成/编辑压测计划**
 
@@ -47,12 +47,12 @@ Feather Wand 是一个 Apache JMeter 插件（要求 JMeter 5.6.3+ 与 Java 17+�
 ```mermaid
 xychart-beta
     title "QAInsights/jmeter-ai 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
     y-axis "stars" 64 --> 68
     line [65, 66, 67, 67]
 ```
 
-2026-11-06 65 → 2026-12-06 67（+2）
+2026-11-07 65 → 2026-12-07 67（+2）
 
 
 ---

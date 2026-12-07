@@ -1,6 +1,6 @@
 # SilverCrocus/OpenMacro
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/SilverCrocus/OpenMacro) · 个人维护
 
 **安卓本地优先营养教练：自适应热量目标与 AI 拍照记录**
 
@@ -11,7 +11,7 @@ Android 营养记录应用，用 Rust（Dioxus）编写：基于体重与饮食�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Android 营养记录应用，用 Rust（Dioxus）编写：基于体重与饮食�
 ```mermaid
 xychart-beta
     title "SilverCrocus/OpenMacro 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9, 9]
+    x-axis ["2026-10-28", "2026-11-18", "2026-11-21", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 8, 9, 10]
 ```
 
-2026-10-27 6 → 2026-11-29 9（+3）
+2026-10-28 6 → 2026-12-07 10（+4）
 
 
 ---

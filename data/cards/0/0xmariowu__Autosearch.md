@@ -1,6 +1,6 @@
 # 0xmariowu/Autosearch
 
-⭐ 57 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/0xmariowu/Autosearch) · [官网](https://www.autosearch.dev) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xmariowu/Autosearch) · [官网](https://www.autosearch.dev/) · 个人维护 · 中文 README
 
 **给 AI agent 的 MCP 原生深度搜索工具：接入 40 个信息渠道**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xmariowu/Autosearch 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-07"]
     y-axis "stars" 50 --> 58
     line [51, 54, 55, 56, 57, 57]
 ```
 
-2026-11-06 51 → 2026-12-06 57（+6）
+2026-11-07 51 → 2026-12-07 57（+6）
 
 
 ---

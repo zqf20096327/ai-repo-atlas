@@ -1,6 +1,6 @@
 # xiaofeng-928/chinese-longnovel-skill
 
-⭐ 76 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/xiaofeng-928/chinese-longnovel-skill) · 个人维护 · 中文 README
+⭐ 77 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/xiaofeng-928/chinese-longnovel-skill) · 个人维护 · 中文 README
 
 **给网文作者的可安装 Skill：让 Codex/Claude Code 长篇连载不写崩**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiaofeng-928/chinese-longnovel-skill 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 73 --> 77
-    line [75, 74, 75, 76, 76]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 73 --> 78
+    line [75, 74, 75, 76, 77]
 ```
 
-2026-11-06 75 → 2026-12-06 76（+1）
+2026-11-07 75 → 2026-12-07 77（+2）
 
 
 ---

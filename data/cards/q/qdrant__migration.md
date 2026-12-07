@@ -45,13 +45,13 @@ Qdrant 提供的命令行迁移工具，将 Chroma、Pinecone、Milvus、Weaviat
 
 ```mermaid
 xychart-beta
-    title "qdrant/migration 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    title "qdrant/migration 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
     y-axis "stars" 84 --> 88
-    line [85, 86, 87]
+    line [85, 86, 87, 87]
 ```
 
-2026-11-06 85 → 2026-12-06 87（+2）
+2026-11-07 85 → 2026-12-07 87（+2）
 
 
 ---

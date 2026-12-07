@@ -45,12 +45,12 @@ Pi 编码代理的扩展包：从 URL 与 API key 添加第三方、自托管或
 ```mermaid
 xychart-beta
     title "xinghe-labs/pi-model-config 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-06 3（+0）
+2026-11-30 3 → 2026-12-07 3（+0）
 
 
 ---

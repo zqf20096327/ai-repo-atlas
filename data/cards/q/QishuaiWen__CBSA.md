@@ -46,12 +46,12 @@ NeurIPS 2025 Spotlight 论文 CBSA（Contract-and-Broadcast Self-Attention）的
 ```mermaid
 xychart-beta
     title "QishuaiWen/CBSA 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-03 37 → 2026-12-06 37（+0）
+2026-12-03 37 → 2026-12-07 37（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # agent-of-empires/agent-of-empires
 
-⭐ 5,284 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/agent-of-empires/agent-of-empires) · [官网](http://www.agent-of-empires.com/) · 组织维护
+⭐ 5,281 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agent-of-empires/agent-of-empires) · [官网](http://www.agent-of-empires.com/) · 组织维护
 
-**多 AI 编码 agent 编排器：TUI/Web 管理多个 agent 会话**
+**多 AI coding agent 编排器：TUI/Web 管理会话**
 
-本地运行的 AI 编码 agent 编排器：在同一台机器上以持久会话方式运行并协调多个 agent CLI，每个会话可绑定独立分支并可选放入容器沙箱；通过 TUI 或浏览器 Web 面板（支持手机访问）查看终端与 diff。依赖 tmux 与 POSIX 进程处理（Windows 仅经 WSL2），无需账号或托管服务，Docker 为可选项。提供 Homebrew、安装脚本、Nix 与源码构建方式，另含 CLI 与 HTTP API 文档。
+AoE 是一个 AI coding agent 编排工具，在本机持久会话中运行和协调多个 agent CLI，可各自独立分支并置于容器沙箱；通过终端 TUI 或浏览器 Web UI 操作，支持移动端访问。本地运行、不依赖托管服务或账号。安装需 tmux（Linux/macOS，Windows 仅限 WSL2），Docker 为可选沙箱组件；提供安装脚本、Homebrew、Nix、源码构建及 nightly 渠道，附 CLI 与 HTTP API 参考。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 每个 agent 运行在持久 tmux 会话中，可绑定独立分支与容器沙箱
-- TUI 与 Web 面板双入口，手机浏览器可访问终端视图
-- 关闭后会话继续在后台运行
-- 支持 Claude Code、Codex CLI、Gemini CLI、Copilot CLI 等多种 agent CLI
+- 以持久 tmux 会话运行多个 agent CLI，关闭后后台继续运行
+- TUI 与 Web 双界面，浏览器/手机端可访问终端与 diff
+- 支持 worktree 独立分支与 Docker 容器沙箱
+- 提供 CLI 与 HTTP API，本地运行无托管服务
 
 ## 适用场景
 
-- 在手机上通过 Web 面板查看并操控本机的编码 agent
-- 同时编排多个 agent 在不同分支上并行开发
-- 外出时让 agent 持续构建，回来后审查 diff
+- 在手机浏览器上查看和操控本机运行的 coding agent
+- 多个 agent 各自分支并行推进任务
+- 离开电脑后让 agent 会话在后台持续工作
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L16: **An AI coding agent orchestrator with the building blocks for your own
 > L22: The factory is yours. It runs locally, drives the agent CLIs you already use,
+> L41: Then run `aoe` for the terminal UI, or `aoe serve` for the web UI. Nix, source
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "agent-of-empires/agent-of-empires 星数(近 24 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
+    title "agent-of-empires/agent-of-empires 星数(近 25 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 3190 --> 5478
-    line [3380, 3848, 4064, 4144, 4233, 4304, 4372, 4515, 4612, 4648, 4670, 4609, 4591, 4700, 4761, 4880, 4945, 5019, 5089, 5161, 5220, 5284, 5288, 5284]
+    line [3380, 3848, 4064, 4144, 4233, 4304, 4372, 4515, 4612, 4648, 4670, 4609, 4591, 4700, 4761, 4880, 4945, 5019, 5089, 5161, 5220, 5284, 5288, 5284, 5281]
 ```
 
-2026-11-06 3,380 → 2026-12-06 5,284（+1,904）
+2026-11-07 3,380 → 2026-12-07 5,281（+1,901）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `bb680d913bb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cb64fe1237a3` · [字段定义](../../DATASET.md)*

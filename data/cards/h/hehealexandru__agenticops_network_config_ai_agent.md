@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hehealexandru/agenticops_network_config_ai_agent 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-06"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-07"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-21 3 → 2026-12-06 4（+1）
+2026-11-21 3 → 2026-12-07 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # adsorgcn/iLang-Adsense-Auditor
 
-⭐ 34 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/adsorgcn/iLang-Adsense-Auditor) · 组织维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adsorgcn/iLang-Adsense-Auditor) · 组织维护 · 中文 README
 
 **AdSense 过审前置审核技能包：对照 Google 政策逐条查网站**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adsorgcn/iLang-Adsense-Auditor 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-07"]
     y-axis "stars" 30 --> 35
     line [31, 33, 34, 34]
 ```
 
-2026-11-06 31 → 2026-12-06 34（+3）
+2026-11-07 31 → 2026-12-07 34（+3）
 
 
 ---

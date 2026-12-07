@@ -1,6 +1,6 @@
 # tingly-dev/tingly-box
 
-⭐ 385 · Go · MPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
+⭐ 385 · Go · MPL-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tingly-dev/tingly-box) · [官网](https://tingly-dev.github.io/tingly-box/) · 组织维护 · 中文 README
 
 **为个人与团队统一接入任意 Agent 与任意模型的 AI 网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tingly-dev/tingly-box 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-06"]
+    title "tingly-dev/tingly-box 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-25", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 354 --> 387
-    line [356, 379, 381, 382, 383, 384, 385]
+    line [356, 379, 381, 382, 383, 384, 385, 385]
 ```
 
-2026-11-06 356 → 2026-12-06 385（+29）
+2026-11-07 356 → 2026-12-07 385（+29）
 
 
 ---

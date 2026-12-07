@@ -1,6 +1,6 @@
 # hongsong-wang/CV_Paper_Portal
 
-⭐ 428 · 推送 2026-10-27 · [GitHub](https://github.com/hongsong-wang/CV_Paper_Portal) · [官网](https://hongsong-wang.github.io/CV_Paper_Portal/) · 个人维护 · 中文 README
+⭐ 429 · 推送 2026-10-27 · [GitHub](https://github.com/hongsong-wang/CV_Paper_Portal) · [官网](https://hongsong-wang.github.io/CV_Paper_Portal/) · 个人维护 · 中文 README
 
 **CV/AI/ML/NLP/机器人顶会论文网页目录：按关键词快速定位论文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hongsong-wang/CV_Paper_Portal 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 398 --> 430
-    line [400, 416, 419, 420, 419, 421, 422, 423, 427, 428]
+    title "hongsong-wang/CV_Paper_Portal 星数(近 11 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 398 --> 431
+    line [400, 416, 419, 420, 419, 421, 422, 423, 427, 428, 429]
 ```
 
-2026-11-06 400 → 2026-12-06 428（+28）
+2026-11-07 400 → 2026-12-07 429（+29）
 
 
 ---

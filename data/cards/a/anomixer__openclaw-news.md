@@ -1,6 +1,6 @@
 # anomixer/openclaw-news
 
-⭐ 41 · JavaScript · 推送 2026-12-05 · [GitHub](https://github.com/anomixer/openclaw-news) · [官网](https://anomixer.github.io/openclaw-news/) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/anomixer/openclaw-news) · [官网](https://anomixer.github.io/openclaw-news/) · 个人维护 · 中文 README
 
 **OpenClaw 生态每日新闻日志，附 Ollama 快速安装指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anomixer/openclaw-news 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-06 41 → 2026-12-06 41（+0）
+2026-11-07 41 → 2026-12-07 41（+0）
 
 
 ---

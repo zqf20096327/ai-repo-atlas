@@ -1,6 +1,6 @@
 # urbanmorph/geodata
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 组织维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 组织维护
 
 **印度开放地理数据目录：182 个图层可浏览、筛选、下载，附 MCP 服务器**
 
@@ -47,12 +47,12 @@ bharatlas 将印度开放地理图层（行政边界、市镇选区、水体、�
 ```mermaid
 xychart-beta
     title "urbanmorph/geodata 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-23", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-23", "2026-12-07"]
     y-axis "stars" 39 --> 45
     line [40, 41, 42, 43, 44, 44]
 ```
 
-2026-11-06 40 → 2026-12-06 44（+4）
+2026-11-07 40 → 2026-12-07 44（+4）
 
 
 ---

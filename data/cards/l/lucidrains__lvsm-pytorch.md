@@ -44,12 +44,12 @@ Adobe Research 论文 LVSM（Minimal 3D Inductive Bias 的大视角合成模型�
 ```mermaid
 xychart-beta
     title "lucidrains/lvsm-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-06 105（+0）
+2026-11-30 105 → 2026-12-07 105（+0）
 
 
 ---

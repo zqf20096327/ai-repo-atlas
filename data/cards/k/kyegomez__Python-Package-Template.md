@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kyegomez/Python-Package-Template 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "kyegomez/Python-Package-Template 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 201 --> 204
-    line [202, 203]
+    line [202, 203, 203]
 ```
 
-2026-11-06 202 → 2026-12-06 203（+1）
+2026-11-07 202 → 2026-12-07 203（+1）
 
 
 ---

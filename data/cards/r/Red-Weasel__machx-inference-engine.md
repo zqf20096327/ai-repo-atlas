@@ -1,6 +1,6 @@
 # Red-Weasel/machx-inference-engine
 
-⭐ 15 · C++ · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Red-Weasel/machx-inference-engine) · 个人维护
+⭐ 16 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Red-Weasel/machx-inference-engine) · 个人维护
 
 **面向 Intel Arc GPU 的本地 LLM 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Red-Weasel/machx-inference-engine 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-08 11 → 2026-12-06 15（+4）
+2026-11-08 11 → 2026-12-07 16（+5）
 
 
 ---

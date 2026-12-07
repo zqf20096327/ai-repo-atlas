@@ -1,6 +1,6 @@
 # Fanzy27/AnywhereAI
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Fanzy27/AnywhereAI) · 组织维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Fanzy27/AnywhereAI) · 组织维护 · 中文 README
 
 **自托管的个人 AI 工作区：统一调度多台设备上的编码 agent**
 
@@ -41,6 +41,18 @@ AnywhereAI 是一个开源、自托管（Apache 2.0）的个人 agent 平台，�
 > L16:  AnywhereAI is an open-source, self-hosted personal agent platform for your work, life, and AI agents.
 > L99: - **6 tested work agents out of the box.** Adapted and tested with **Claude Code, OpenAI Codex, Cursor, Antigravity
 > L150: |**Desktop Client (macOS / Windows / Linux)**|Install on every computer where you work or run agents (all connect 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fanzy27/AnywhereAI 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 6 --> 23
+    line [7, 22]
+```
+
+2026-12-06 7 → 2026-12-07 22（+15）
 
 
 ---

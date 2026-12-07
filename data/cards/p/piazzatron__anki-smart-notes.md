@@ -1,6 +1,6 @@
 # piazzatron/anki-smart-notes
 
-⭐ 40 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/piazzatron/anki-smart-notes) · [官网](https://smart-notes.xyz) · 个人维护
+⭐ 40 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/piazzatron/anki-smart-notes) · [官网](https://smart-notes.xyz) · 个人维护
 
 **Anki 插件：用 AI 为卡片字段生成文本/语音/图片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "piazzatron/anki-smart-notes 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-12-07"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-08 40 → 2026-12-06 40（+0）
+2026-11-08 40 → 2026-12-07 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jebi-sh/jebi
 
-⭐ 26 · JavaScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/jebi-sh/jebi) · [官网](https://jebi.sh) · 组织维护
+⭐ 27 · JavaScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/jebi-sh/jebi) · [官网](https://jebi.sh) · 组织维护
 
 **带本地 AI 的 macOS 终端：错误解释、命令建议与 /ask 问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jebi-sh/jebi 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-07", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-06 25 → 2026-12-06 26（+1）
+2026-11-07 25 → 2026-12-07 27（+2）
 
 
 ---

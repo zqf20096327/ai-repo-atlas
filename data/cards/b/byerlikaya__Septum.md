@@ -1,6 +1,6 @@
 # byerlikaya/Septum
 
-⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/byerlikaya/Septum) · [官网](https://byerlikaya.github.io/Septum) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/byerlikaya/Septum) · [官网](https://byerlikaya.github.io/Septum) · 个人维护
 
 **本地脱敏中间件：让云 LLM 处理文档不泄露个人数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "byerlikaya/Septum 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-06 10（+0）
+2026-12-04 10 → 2026-12-07 10（+0）
 
 
 ---

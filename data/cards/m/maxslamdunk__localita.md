@@ -1,6 +1,6 @@
 # maxslamdunk/localita
 
-⭐ 4 · Swift · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/maxslamdunk/localita) · 个人维护
+⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/maxslamdunk/localita) · 个人维护
 
 **在 iPhone 上离线运行 Gemma 4 26B-A4B 的聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maxslamdunk/localita 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-12-07"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-08 4 → 2026-12-06 4（+0）
+2026-11-08 4 → 2026-12-07 4（+0）
 
 
 ---

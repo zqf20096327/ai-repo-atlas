@@ -1,6 +1,6 @@
 # marcus-beauregard/agent-runner
 
-⭐ 11 · Go · GPL-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/marcus-beauregard/agent-runner) · 个人维护
+⭐ 10 · Go · GPL-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/marcus-beauregard/agent-runner) · 个人维护
 
 **面向开发者的最小自主 agent 运行时（Go CLI）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marcus-beauregard/agent-runner 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-06"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-22", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-22 11 → 2026-12-06 11（+0）
+2026-11-22 11 → 2026-12-07 10（-1）
 
 
 ---

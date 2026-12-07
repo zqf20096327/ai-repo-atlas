@@ -1,6 +1,6 @@
 # ab3lT/decision-trees-big-data-ml
 
-⭐ 14 · Jupyter Notebook · 推送 2026-10-31 · [GitHub](https://github.com/ab3lT/decision-trees-big-data-ml) · 个人维护
+⭐ 15 · Jupyter Notebook · 推送 2026-10-31 · [GitHub](https://github.com/ab3lT/decision-trees-big-data-ml) · 个人维护
 
 **决策树课程教学笔记本：讲概念数学并配可运行的 scikit-learn 代码**
 
@@ -45,12 +45,12 @@ Big Data and Machine Learning 课程的决策树教学仓库，提供两个已�
 ```mermaid
 xychart-beta
     title "ab3lT/decision-trees-big-data-ml 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 3 --> 15
-    line [4, 5, 6, 7, 8, 11, 14, 14]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 3 --> 16
+    line [4, 5, 6, 7, 8, 11, 14, 15]
 ```
 
-2026-11-23 4 → 2026-12-06 14（+10）
+2026-11-23 4 → 2026-12-07 15（+11）
 
 
 ---

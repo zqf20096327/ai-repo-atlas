@@ -1,6 +1,6 @@
 # qdrant/quaterion
 
-⭐ 665 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/qdrant/quaterion) · [官网](https://quaterion.qdrant.tech/) · 组织维护
+⭐ 664 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/qdrant/quaterion) · [官网](https://quaterion.qdrant.tech/) · 组织维护
 
 **面向语义搜索等任务的相似度学习模型微调框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/quaterion 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 664 --> 667
-    line [665, 666, 665, 665]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 663 --> 667
+    line [665, 666, 665, 664]
 ```
 
-2026-11-06 665 → 2026-12-06 665（+0）
+2026-11-07 665 → 2026-12-07 664（-1）
 
 
 ---

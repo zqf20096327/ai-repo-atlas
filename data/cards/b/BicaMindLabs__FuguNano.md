@@ -46,12 +46,12 @@ TypeScript 实现的多 agent 编码控制面，重新实现 Sakana Fugu 的思�
 ```mermaid
 xychart-beta
     title "BicaMindLabs/FuguNano 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-06 28 → 2026-12-06 28（+0）
+2026-11-07 28 → 2026-12-07 28（+0）
 
 
 ---

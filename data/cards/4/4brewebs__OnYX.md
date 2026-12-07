@@ -1,6 +1,6 @@
 # 4brewebs/OnYX
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/4brewebs/OnYX) · [官网](https://4brewebs.github.io/OnYX/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/4brewebs/OnYX) · [官网](https://4brewebs.github.io/OnYX/) · 个人维护
 
 **给编码 agent 使用者的确定性 Rust 微内核与单二进制 harness**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "4brewebs/OnYX 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-06 3（+0）
+2026-12-05 3 → 2026-12-07 3（+0）
 
 
 ---

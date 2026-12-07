@@ -1,6 +1,6 @@
 # invertibleMatrix/filament
 
-⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/invertibleMatrix/filament) · [官网](https://filamentdev.com) · 个人维护
+⭐ 53 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/invertibleMatrix/filament) · [官网](https://filamentdev.com) · 个人维护
 
 **开发者的 agent 编排桌面应用：多模型多编码 agent 共享一份记忆**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "invertibleMatrix/filament 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 14 --> 52
-    line [17, 22, 30, 32, 34, 35, 45, 49]
+    title "invertibleMatrix/filament 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 14 --> 56
+    line [17, 22, 30, 32, 34, 35, 45, 49, 53]
 ```
 
-2026-11-23 17 → 2026-12-06 49（+32）
+2026-11-23 17 → 2026-12-07 53（+36）
 
 
 ---

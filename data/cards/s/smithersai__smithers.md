@@ -1,10 +1,10 @@
 # smithersai/smithers
 
-⭐ 460 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
+⭐ 468 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
-**面向开发者的 agentic 工作流框架：把 issue 变成可审查的变更**
+**给编码 agent 编排持久化工作流的 TypeScript 引擎**
 
-以 TypeScript 配置文件定义 agentic 工作流的框架，将 issue 转为经测试的代码变更供开发者审查，并可在启用时更新项目 wiki。提供 smithers-ci 通过系统调用级缓存加速既有 GitHub Actions 与本地测试循环，并提供浏览器端仓库浏览应用（查看 diff、运行记录、一键 fork、通过 BYOA MCP 接入外部 agent）。库与 CLI 经 npm 分发，需要 Node.js 22.19 及以上，发布候选在 Linux 上经 Node 26.4.0 认证，MIT 许可。
+基于 Effect 4 的持久化 TypeScript 工作流引擎，用于编排编码 agent：先以纯 schema 声明生成可打印的步骤图再执行；步骤以读取内容（SHA-256 文件摘要、幂等键、实现版本声明）识别，输入不变时跨运行复用已完成步骤，修改流程或上游重跑可保留缓存。附带 smithers-ci 读取既有 GitHub Actions YAML 做增量回放缓存，并在隔离沙箱中校验缓存与基线一致性。需要 Node.js 22.19+，经认证的平台为 Linux。
 
 ## 筛选速览
 
@@ -16,44 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 用 TypeScript 配置文件定义工作流并持久可靠地执行
-- smithers-ci 以 syscall 验证缓存加速 GitHub Actions 与本地测试循环
-- 支持 human-in-the-loop：变更生成后由用户审查
-- 浏览器端应用支持接入 Claude Code/Codex/Cursor 等 agent（BYOA MCP）
+- 步骤按输入字节哈希识别，改流程可复用已完成步骤
+- 执行前在内存构建可打印的步骤计划图
+- smithers-ci 读取现有 GitHub Actions YAML 并在隔离副本回放校验缓存一致性
+- 提供 smthrs CLI、@smthrs/* Effect SDK 与 Smithers Cloud
 
 ## 适用场景
 
-- 把 GitHub issue 自动转为带测试的代码变更
-- 为 agent 的 CI 与本地测试循环加速缓存
-- 在浏览器中审查 diff 与 agent 运行记录
-- 让 agent 维护项目 wiki 文档
+- 把 issue 交给编码 agent 流程产出可审查的代码变更
+- 为 agent 流程构建带步骤级缓存的快速 CI
+- 在崩溃恢复或流程调整后避免从头重跑 agent 步骤
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: Smithers maintains your codebase. It turns issues into tested changes for you to review and, when enabled, keeps th
-> L25: Explore files, inspect Uphill continuous metrics, review diffs and runs, fork in one click, or attach your own agen
-> L36: The libraries install from npm; start with the
+> L21: Smithers maintains your codebase. It turns issues into tested changes for you to review. Flows beside your code def
+> L23: Smithers runs coding-agent backpressure as a typed **flow** on Effect 4 built around two choices:
+> L127: Smithers (`smithersai/smithers`, smithers.sh) is the general-purpose core of the `smithersai/*` ecosystem: durable
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "smithersai/smithers 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 438 --> 462
-    line [440, 446, 448, 449, 450, 451, 450, 451, 452, 454, 460]
+    title "smithersai/smithers 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 438 --> 470
+    line [440, 446, 448, 449, 450, 451, 450, 451, 452, 454, 460, 468]
 ```
 
-2026-11-06 440 → 2026-12-06 460（+20）
+2026-11-07 440 → 2026-12-07 468（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d5fa569023a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fca7c8b08430` · [字段定义](../../DATASET.md)*

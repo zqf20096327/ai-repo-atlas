@@ -41,6 +41,18 @@ OpenAPI-to-MCP 桥接适配器：读取 IDTA Part 2 的 AAS OpenAPI 规范，按
 > L8: An AAS MCP adapter that exposes configured Asset Administration Shell APIs as Model Context Protocol tools, enabling
 > L100: The same `aas-mcp-server` binary works with all MCP-compatible clients — the server
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SAP/aas-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c1308bf917a7` · [字段定义](../../DATASET.md)*

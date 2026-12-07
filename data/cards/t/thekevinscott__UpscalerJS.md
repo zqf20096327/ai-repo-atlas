@@ -1,6 +1,6 @@
 # thekevinscott/UpscalerJS
 
-⭐ 908 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/thekevinscott/UpscalerJS) · [官网](https://upscalerjs.com) · 个人维护
+⭐ 909 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/thekevinscott/UpscalerJS) · [官网](https://upscalerjs.com) · 个人维护
 
 **JavaScript 图像超分辨率与增强库，浏览器/Node 均可用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thekevinscott/UpscalerJS 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 903 --> 909
-    line [904, 905, 906, 907, 905, 906, 908]
+    title "thekevinscott/UpscalerJS 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 903 --> 910
+    line [904, 905, 906, 907, 905, 906, 908, 909]
 ```
 
-2026-11-06 904 → 2026-12-06 908（+4）
+2026-11-07 904 → 2026-12-07 909（+5）
 
 
 ---

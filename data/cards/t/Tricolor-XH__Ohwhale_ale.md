@@ -42,6 +42,18 @@ Android 原生（Kotlin/Jetpack Compose）的 LLM 聊天客户端，BYOK 模式�
 > L9: 服务商不止 DeepSeek。硅基流动、火山方舟、OpenRouter、本地 Ollama 都内置了，也能自己加。每个服务商单独存端点和 Key，来回切不会互相覆盖。地址填好点一下，就能把它支持的模型列表拉下来。
 > L15: JDK 17 加 Android SDK 35，`./gradlew assembleRelease`，产物在 `app/build/outputs/apk/release`。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tricolor-XH/Ohwhale_ale 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `16994567dcf9` · [字段定义](../../DATASET.md)*

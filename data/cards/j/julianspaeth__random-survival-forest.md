@@ -1,6 +1,6 @@
 # julianspaeth/random-survival-forest
 
-⭐ 66 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/julianspaeth/random-survival-forest) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/julianspaeth/random-survival-forest) · 个人维护
 
 **Python 随机生存森林实现：生存预测与风险分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "julianspaeth/random-survival-forest 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
     y-axis "stars" 64 --> 67
     line [66, 65, 66, 66]
 ```
 
-2026-11-06 66 → 2026-12-06 66（+0）
+2026-11-07 66 → 2026-12-07 66（+0）
 
 
 ---

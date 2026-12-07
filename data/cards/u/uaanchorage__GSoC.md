@@ -1,6 +1,6 @@
 # uaanchorage/GSoC
 
-⭐ 120 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/uaanchorage/GSoC) · [官网](https://www.uaa.alaska.edu/research) · 组织维护
+⭐ 121 · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/uaanchorage/GSoC) · [官网](https://www.uaa.alaska.edu/research) · 组织维护
 
 **阿拉斯加高校 GSoC 研究课题清单，含海岸线提取等 AI 项目**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "uaanchorage/GSoC 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-22", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 109 --> 121
-    line [110, 112, 115, 116, 117, 118, 119, 120]
+    title "uaanchorage/GSoC 星数(近 9 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-22", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 109 --> 122
+    line [110, 112, 115, 116, 117, 118, 119, 120, 121]
 ```
 
-2026-11-06 110 → 2026-12-06 120（+10）
+2026-11-07 110 → 2026-12-07 121（+11）
 
 
 ---

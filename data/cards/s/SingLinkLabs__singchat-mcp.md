@@ -45,13 +45,13 @@ SingChat MCP 是托管客服平台 SingChat 的 MCP 服务器入口（HTTPS 端�
 
 ```mermaid
 xychart-beta
-    title "SingLinkLabs/singchat-mcp 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "SingLinkLabs/singchat-mcp 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-06 11 → 2026-12-06 12（+1）
+2026-11-07 11 → 2026-12-07 12（+1）
 
 
 ---

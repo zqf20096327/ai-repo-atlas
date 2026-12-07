@@ -1,10 +1,10 @@
 # Mintplex-Labs/anything-llm
 
-⭐ 68,939 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Mintplex-Labs/anything-llm) · [官网](https://anythingllm.com) · 组织维护 · 中文 README
+⭐ 68,965 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Mintplex-Labs/anything-llm) · [官网](https://anythingllm.com) · 组织维护
 
-**本地优先的一体化 AI 应用：文档问答、AI Agent 与多用户管理**
+**本地优先的一体化 AI 应用：文档问答与 AI Agent 运行**
 
-Monorepo 形式的自托管 AI 应用，由 frontend、server、collector、embed、browser-extension 等模块组成。用户可接入本地或云端 LLM，摄入 PDF/TXT/DOCX 等文档进行带来源引用的对话，并使用内置 Agent、无代码 Agent 构建、定时任务与 MCP 兼容能力。支持多用户与权限控制（Docker 版）、多种向量数据库（默认 LanceDB）、多模态与语音转写/合成。提供桌面安装包（Mac/Windows/Linux）、Android 移动端及 Docker、AWS、GCP 等多种部署方式。匿名遥测可通过环境变量关闭。
+Mintplex Labs 开发的一体化 AI 应用，用户可接入本地或云端 LLM、导入自有文档并在数分钟内开始对话，获得带引用来源的回答。内置本地 LLM 引擎（基于 Lemonade 与 llama.cpp，支持 CPU/GPU）、Agent 编排、MCP 兼容、多模态支持、多用户权限（Docker 版）、可嵌入网站聊天组件与开发者 API。提供桌面安装包（Mac/Windows/Linux）、Android 客户端、Docker 与多家云平台部署方式。包含匿名遥测，可通过环境变量或在应用内关闭。
 
 ## 筛选速览
 
@@ -26,40 +26,39 @@ Monorepo 形式的自托管 AI 应用，由 frontend、server、collector、embe
 
 ## 能力要点
 
-- 内置本地 LLM 引擎，经 Lemonade 与 llama.cpp 在 CPU/GPU 上运行本地模型
-- 支持大量 LLM、嵌入、转写、TTS 提供方与 9 种向量数据库
-- 无代码 AI Agent 构建、定时任务与 MCP 兼容
-- Docker 版提供多用户权限与可嵌入网站聊天组件
+- 内置本地 LLM 引擎，CPU/GPU（CUDA、Vulkan）运行本地模型
+- 支持多种文档格式（PDF、TXT、DOCX 等）与来源引用的对话
+- 无代码 Agent 构建器、MCP 兼容与定时任务
+- 多用户实例与权限管理，支持 11 种向量数据库
 
 ## 适用场景
 
-- 在本地用自有文档搭建私有知识问答实例
-- 为团队部署多用户 LLM 服务并控制权限
-- 用 AI Agent 自动化浏览网页等重复工作流
-- 在网站上嵌入客服/问答聊天窗口
+- 把个人或团队文档接入本地 AI 问答并保留引用来源
+- 多用户私有部署的团队知识库对话
+- 用 Agent 自动化浏览网页等工作流
+- 在网站上嵌入可对话的聊天组件
 
 ## 场景标签
 
-`文档问答` `RAG` `聊天机器人` · 领域:对话与助手
+`文档问答` `RAG` `聊天机器人` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L40: AnythingLLM is the all-in-one AI application that lets you build a private, fully-featured ChatGPT—without compromi
-> L46: - Built-in local LLM engine - Run local models on your CPU or GPU (NVIDIA via CUDA, AMD and Intel via Vulkan) with 
-> L55: - 👤 Multi-user instance support and permissioning _Docker version only_
+> L38: AnythingLLM is the all-in-one AI application that lets you build a private, fully-featured ChatGPT—without compromi
+> L44: - Built-in local LLM engine - Run local models on your CPU or GPU (NVIDIA via CUDA, AMD and Intel via Vulkan) with 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Mintplex-Labs/anything-llm 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 67372 --> 69081
-    line [67514, 68066, 68152, 68185, 68223, 68247, 68282, 68307, 68344, 68380, 68403, 68440, 68470, 68484, 68517, 68565, 68641, 68672, 68705, 68727, 68758, 68807, 68856, 68883, 68917, 68939]
+    title "Mintplex-Labs/anything-llm 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 67369 --> 69110
+    line [67514, 68066, 68152, 68185, 68223, 68247, 68282, 68307, 68344, 68380, 68403, 68440, 68470, 68484, 68517, 68565, 68641, 68672, 68705, 68727, 68758, 68807, 68856, 68883, 68917, 68939, 68965]
 ```
 
-2026-11-06 67,514 → 2026-12-06 68,939（+1,425）
+2026-11-07 67,514 → 2026-12-07 68,965（+1,451）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `550d8f9ac62c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `75c2aa3b4841` · [字段定义](../../DATASET.md)*

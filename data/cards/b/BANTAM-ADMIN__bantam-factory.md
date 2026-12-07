@@ -1,6 +1,6 @@
 # BANTAM-ADMIN/bantam-factory
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/BANTAM-ADMIN/bantam-factory) · [官网](https://bantam-admin.github.io/bantam-factory/) · 个人维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/BANTAM-ADMIN/bantam-factory) · [官网](https://bantam-admin.github.io/bantam-factory/) · 个人维护
 
 **本地模型编程代理框架：让编码 agent 的动作可验证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BANTAM-ADMIN/bantam-factory 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-05", "2026-12-07"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-06 16 → 2026-12-06 17（+1）
+2026-11-07 16 → 2026-12-07 17（+1）
 
 
 ---

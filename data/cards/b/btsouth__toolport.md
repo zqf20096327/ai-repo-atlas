@@ -1,10 +1,10 @@
 # btsouth/toolport
 
-⭐ 248 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/btsouth/toolport) · [官网](https://toolport.app) · 个人维护
+⭐ 249 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/btsouth/toolport) · [官网](https://toolport.app) · 个人维护
 
-**为多种编码 agent 提供统一配置检查与 MCP 网关的工具**
+**为编码 agent 统一检查配置、密钥、skills 与 token 用量的 CLI/网关**
 
-面向在机器上使用 Claude Code、Codex、Cursor、OpenCode 等 40+ 编码 agent 的开发者：各 agent 各自维护 MCP server、skills、rules 文件与凭证，Toolport 通过 npx CLI 一次性扫描明文密钥、M 配置漂移、失效 skill 链接与启动 token 占用，并支持 --fix 修复、toolport.toml 仓库级配置、usage 离线分析本地会话转录。桌面应用提供本地 MCP 网关、OS 钥匙串存密、工具定义固定与注入检测；Teams 版支持团队共享配置。MIT 许可。
+面向同时使用多个编码 agent 的开发者：一条 npx 命令扫描各 agent 的 MCP 服务器配置差异、明文密钥、失效 skills/规则链接及首轮 token 占用，密钥可迁入系统钥匙串。桌面应用（Windows/macOS/Linux）额外提供本地 MCP 网关——一次添加服务器供所有 agent 共用，支持工具定义固定、变更告警、Ask/Strict 调用审批与访问集控制。可提交 toolport.toml 使仓库配置可复现，支持 CI 中 scan --check。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单条 npx 命令扫描本机全部 agent 的密钥、漂移、skills 健康与 turn-0 token 预算
-- toolport.toml 仓库清单：克隆后 toolport up 即可还原全部 agent 配置
-- 本地 MCP 网关：一处配置，所有 agent 经同一入口访问，含访问集控制
-- 安全机制：密钥移入 OS 钥匙串、工具定义固定、注入检测与 Ask/Strict 审批级别
+- 单命令检查 40+ agent 的密钥泄露、MCP 漂移、skills 健康与 turn-0 token 预算
+- 本地 MCP 网关：一次配置多 agent 共用，含工具固定与注入检测
+- 离线读取本地 agent 转录，分析 token 消耗与缓存中断
+- toolport.toml 清单实现仓库级 agent 配置复现与导出/导入
 
 ## 适用场景
 
-- 检查本机多个编码 agent 的 MCP 配置是否漂移或泄漏密钥
-- 为仓库提交统一的 agent 配置清单供团队复用
-- 分析各 agent 会话的 token 构成与缓存健康
-- 用本地网关集中管理 MCP server 并控制各 agent 的访问范围
+- 检查多个编码 agent 配置中的明文 API 密钥并迁入钥匙串
+- 统一管理各 agent 的 MCP 服务器与 skills 加载
+- 分析各 agent 的 token 消耗与上下文占用
+- 团队仓库内共享一致的 agent 配置
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L12: Claude Code, Codex, Cursor, OpenCode and 40+ other agents each keep their own MCP
-> L38: |`npx @toolport/cli`|Check every agent: secrets on disk, MCP drift, skills and rules health, turn-0 token budget|
-> L94: - **A local gateway for MCP.** Add a server once and every agent reaches it through
+> L10: **One setup for every coding agent.**
+> L122: - **A local gateway for MCP.** Add a server once and every agent reaches it through
+> L50: |`npx @toolport/cli`|Check every agent: secrets on disk, MCP drift, skills and rules health, turn-0 token budget|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "btsouth/toolport 星数(近 12 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 233 --> 249
-    line [234, 238, 239, 240, 241, 242, 243, 245, 246, 247, 248, 248]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 233 --> 250
+    line [234, 238, 239, 240, 241, 242, 243, 245, 246, 247, 248, 249]
 ```
 
-2026-11-06 234 → 2026-12-06 248（+14）
+2026-11-07 234 → 2026-12-07 249（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b45a26bef3e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6059adf08ef6` · [字段定义](../../DATASET.md)*

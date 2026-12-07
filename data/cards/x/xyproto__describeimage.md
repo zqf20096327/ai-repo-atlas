@@ -1,6 +1,6 @@
 # xyproto/describeimage
 
-⭐ 22 · Go · BSD-3-Clause · 推送 2026-06-05 · [GitHub](https://github.com/xyproto/describeimage) · 个人维护
+⭐ 23 · Go · BSD-3-Clause · 推送 2026-06-05 · [GitHub](https://github.com/xyproto/describeimage) · 个人维护
 
 **用本地 Ollama 视觉模型描述图片内容的命令行工具**
 
@@ -44,12 +44,12 @@ Go 编写的命令行工具，调用本地或 OLLAMA_HOST 指定服务器上的 
 ```mermaid
 xychart-beta
     title "xyproto/describeimage 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-06 22 → 2026-12-06 22（+0）
+2026-11-07 22 → 2026-12-07 23（+1）
 
 
 ---

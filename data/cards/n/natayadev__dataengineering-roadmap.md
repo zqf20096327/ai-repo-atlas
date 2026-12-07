@@ -1,6 +1,6 @@
 # natayadev/dataengineering-roadmap
 
-⭐ 921 · MIT · 推送 2026-02-28 · [GitHub](https://github.com/natayadev/dataengineering-roadmap) · [官网](https://natayadev.github.io/dataengineering-roadmap/) · 个人维护
+⭐ 922 · MIT · 推送 2026-02-28 · [GitHub](https://github.com/natayadev/dataengineering-roadmap) · [官网](https://natayadev.github.io/dataengineering-roadmap/) · 个人维护
 
 **西班牙语数据工程学习路线图：免费资源与挑战清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "natayadev/dataengineering-roadmap 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-02", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 902 --> 922
-    line [914, 903, 917, 919, 920, 921, 921]
+    title "natayadev/dataengineering-roadmap 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-02", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 902 --> 923
+    line [903, 917, 919, 920, 921, 922]
 ```
 
-2026-11-02 914 → 2026-12-06 921（+7）
+2026-11-06 903 → 2026-12-07 922（+19）
 
 
 ---

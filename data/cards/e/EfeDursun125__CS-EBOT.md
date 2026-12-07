@@ -1,6 +1,6 @@
 # EfeDursun125/CS-EBOT
 
-⭐ 74 · C++ · MPL-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/EfeDursun125/CS-EBOT) · [官网](https://ebots-for-cs.blogspot.com/) · 个人维护
+⭐ 73 · C++ · MPL-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/EfeDursun125/CS-EBOT) · [官网](https://ebots-for-cs.blogspot.com/) · 个人维护
 
 **CS 1.6 僵尸模式专用 AI 机器人插件**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "EfeDursun125/CS-EBOT 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-07"]
     y-axis "stars" 72 --> 76
-    line [73, 74, 75, 74, 74]
+    line [73, 74, 75, 74, 73]
 ```
 
-2026-11-06 73 → 2026-12-06 74（+1）
+2026-11-07 73 → 2026-12-07 73（+0）
 
 
 ---

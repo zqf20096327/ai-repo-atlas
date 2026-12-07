@@ -1,10 +1,10 @@
 # openclaw/clawsweeper
 
-⭐ 2,006 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
+⭐ 2,006 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
 
-**扫描 OpenClaw 仓库 issue/PR 并提出关闭建议的审查机器人**
+**OpenClaw 仓库的周度巡检机器人：扫描 issue/PR 并提出关闭建议**
 
-面向 OpenClaw 系列仓库的自动化审查机器人：按计划（每周/高频调度）扫描开放的 issue 与 PR，生成含决策、证据、建议评论与 GitHub 快照哈希的审查报告，并对高置信度关闭建议执行带多重安全门（标签、维护者身份、快照漂移、仓库画像规则）的 apply 操作。每次审查通过带标记的单一公开评论原地同步，支持 @clawsweeper review/explain/stop 等命令触发，状态存储于 Cloudflare Durable Object 与 R2，并提供只读仪表盘。维护者条目默认保留开启，仅限明确的关闭条件清单。
+面向 OpenClaw 系列仓库的保守型 review bot：定时或事件驱动地扫描开放 issue 与 PR，生成含决策、证据、维护者评论草案与快照哈希的记录文件；仅在满足确定性安全门（如已在 main 实现、无法复现、重复、外部 PR 长期闲置等白名单情形）时提出关闭，apply 前重新校验实时 GitHub 状态。提供 @clawsweeper review/explain/stop 等评论命令、Cloudflare Durable Object/R2 状态存储、只读仪表盘，以及可选的 advisory 标签与 triage 页面。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 定时与事件驱动（OIDC Worker 接入）两种审查通道，报告含决策与证据
-- 确定性安全门控制关闭操作，维护者条目默认保留
-- 标签投影（复现状态、good first issue 等）仅作维护者过滤建议
-- Cloudflare Durable Object/R2 状态存储与只读仪表盘
+- 每周定时与事件驱动的 issue/PR 审查，结果写入 records/ 记录文件
+- 确定性安全门限定可关闭情形，维护者条目默认保持开放
+- 每条目只同步一条可编辑的公开评论，附带隐藏裁决标记
+- Cloudflare 控制面提供只读队列/发布/健康遥测与 triage 仪表盘
 
 ## 适用场景
 
-- 自动整理长期堆积的 issue/PR 待关闭项
-- 为维护者筛选可修复的小 bug 与缺失信息的 issue
-- 审查外部 PR 是否提供真实行为证明并按策略处理
+- 为大型开源仓库自动化清理积压的旧 issue 与无效 PR
+- 按好Issue/需复现等 advisory 标签筛选可接手的工作
+- 用评论命令按需触发或停止对单个条目的自动审查
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: ClawSweeper is the conservative review bot for OpenClaw repositories. It keeps
+> L7: unchanged, high-confidence close proposals through deterministic safety gates.
 > L25: Scheduled runs scan open issues and pull requests, while target repositories can
-> L28: `records/<repo-slug>/items/<number>.md` with the decision, evidence, proposed
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openclaw/clawsweeper 星数(近 17 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
+    title "openclaw/clawsweeper 星数(近 18 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2003 --> 2009
-    line [2004, 2007, 2005, 2006, 2004, 2005, 2006, 2007, 2008, 2007, 2008, 2007, 2006, 2007, 2006, 2005, 2006]
+    line [2004, 2007, 2005, 2006, 2004, 2005, 2006, 2007, 2008, 2007, 2008, 2007, 2006, 2007, 2006, 2005, 2006, 2006]
 ```
 
-2026-11-06 2,004 → 2026-12-06 2,006（+2）
+2026-11-07 2,004 → 2026-12-07 2,006（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `606744d832e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ad5f20c35d18` · [字段定义](../../DATASET.md)*

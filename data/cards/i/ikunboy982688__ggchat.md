@@ -1,6 +1,6 @@
 # ikunboy982688/ggchat
 
-⭐ 28 · Kotlin · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ikunboy982688/ggchat) · [官网](https://github.com/ikunboy982688/ggchat/releases/latest) · 个人维护 · 中文 README
+⭐ 31 · Kotlin · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ikunboy982688/ggchat) · [官网](https://github.com/ikunboy982688/ggchat/releases/latest) · 个人维护 · 中文 README
 
 **非官方开源 DeepSeek 安卓聊天客户端，用户自备 API Key**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ikunboy982688/ggchat 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 29
-    line [11, 19, 22, 26, 28]
+    title "ikunboy982688/ggchat 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 33
+    line [11, 19, 22, 26, 28, 31]
 ```
 
-2026-12-02 11 → 2026-12-06 28（+17）
+2026-12-02 11 → 2026-12-07 31（+20）
 
 
 ---

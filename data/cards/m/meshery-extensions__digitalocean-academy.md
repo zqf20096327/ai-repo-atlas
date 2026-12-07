@@ -1,6 +1,6 @@
 # meshery-extensions/digitalocean-academy
 
-⭐ 34 · Makefile · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/meshery-extensions/digitalocean-academy) · 组织维护
+⭐ 34 · Makefile · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/meshery-extensions/digitalocean-academy) · 组织维护
 
 **DigitalOcean 上用 Meshery 管理 AI 服务的教学内容库与认证学院**
 
@@ -45,12 +45,12 @@ Meshery Academy for DigitalOcean 的内容仓库：以 Markdown 编写学习路�
 ```mermaid
 xychart-beta
     title "meshery-extensions/digitalocean-academy 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-06 34 → 2026-12-06 34（+0）
+2026-11-07 34 → 2026-12-07 34（+0）
 
 
 ---

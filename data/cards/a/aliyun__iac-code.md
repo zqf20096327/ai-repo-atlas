@@ -1,6 +1,6 @@
 # aliyun/iac-code
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/aliyun/iac-code) · [官网](https://aliyun.github.io/iac-code/) · 组织维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aliyun/iac-code) · [官网](https://aliyun.github.io/iac-code/) · 组织维护 · 中文 README
 
 **阿里云基础设施即代码 AI 助手：自然语言生成与部署 ROS/Terraform**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aliyun/iac-code 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-06 28 → 2026-12-06 29（+1）
+2026-11-07 28 → 2026-12-07 29（+1）
 
 
 ---

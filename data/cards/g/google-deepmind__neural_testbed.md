@@ -45,12 +45,12 @@ DeepMind 发布的 Python 库，用于系统性评估生成后验预测分布的
 ```mermaid
 xychart-beta
     title "google-deepmind/neural_testbed 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 191 --> 193
     line [192, 192]
 ```
 
-2026-11-06 192 → 2026-12-06 192（+0）
+2026-11-07 192 → 2026-12-07 192（+0）
 
 
 ---

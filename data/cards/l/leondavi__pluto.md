@@ -1,6 +1,6 @@
 # leondavi/pluto
 
-⭐ 18 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/leondavi/pluto) · [官网](https://leondavi.github.io/pluto/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/leondavi/pluto) · [官网](https://leondavi.github.io/pluto/) · 个人维护
 
 **多 AI agent 协调与消息服务器：锁、注册表、死锁检测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "leondavi/pluto 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    title "leondavi/pluto 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
     y-axis "stars" 16 --> 19
-    line [18, 17, 18]
+    line [18, 17, 18, 18]
 ```
 
-2026-11-06 18 → 2026-12-06 18（+0）
+2026-11-07 18 → 2026-12-07 18（+0）
 
 
 ---

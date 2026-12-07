@@ -1,6 +1,6 @@
 # GeniusDevam/littlebit-gguf
 
-⭐ 4 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GeniusDevam/littlebit-gguf) · [官网](https://huggingface.co/DaddyDevam/littlebit-qwen3-0.6b) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/GeniusDevam/littlebit-gguf) · [官网](https://huggingface.co/DaddyDevam/littlebit-qwen3-0.6b) · 个人维护
 
 **在 llama.cpp 中以 Q1_0 格式运行 sub-1-bit LittleBit 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeniusDevam/littlebit-gguf 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-26", "2026-12-07"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-26 4 → 2026-12-06 4（+0）
+2026-11-26 4 → 2026-12-07 5（+1）
 
 
 ---

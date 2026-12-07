@@ -1,6 +1,6 @@
 # genlab-1c/prism
 
-⭐ 62 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
 
 **评测 LLM 生成 1C:Enterprise (BSL) 代码质量的开源基准**
 
@@ -47,12 +47,12 @@ PRISM 是一个可执行的 1C:Enterprise (BSL) 代码生成基准，采用 SMOP
 ```mermaid
 xychart-beta
     title "genlab-1c/prism 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07"]
     y-axis "stars" 50 --> 63
     line [51, 57, 58, 59, 60, 61, 62, 62]
 ```
 
-2026-11-06 51 → 2026-12-06 62（+11）
+2026-11-07 51 → 2026-12-07 62（+11）
 
 
 ---

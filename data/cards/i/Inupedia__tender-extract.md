@@ -1,6 +1,6 @@
 # Inupedia/tender-extract
 
-⭐ 21 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Inupedia/tender-extract) · 组织维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Inupedia/tender-extract) · 组织维护 · 中文 README
 
 **中文招投标文档结构化抽取工具：规则/NER 优先，LLM 可选复核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Inupedia/tender-extract 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-06 19 → 2026-12-06 21（+2）
+2026-11-07 19 → 2026-12-07 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ModelEngine-Group/unified-cache-management
 
-⭐ 363 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ModelEngine-Group/unified-cache-management) · [官网](https://ucm.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 365 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ModelEngine-Group/unified-cache-management) · [官网](https://ucm.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **LLM 推理的统一 KV Cache 管理层：跨引擎持久化复用缓存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ModelEngine-Group/unified-cache-management 星数(近 13 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 348 --> 364
-    line [349, 354, 355, 354, 355, 356, 357, 358, 359, 361, 362, 363, 363]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 348 --> 366
+    line [349, 354, 355, 354, 355, 356, 357, 358, 359, 361, 362, 363, 365]
 ```
 
-2026-11-06 349 → 2026-12-06 363（+14）
+2026-11-07 349 → 2026-12-07 365（+16）
 
 
 ---

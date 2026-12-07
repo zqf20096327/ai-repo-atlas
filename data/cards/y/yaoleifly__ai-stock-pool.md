@@ -1,6 +1,6 @@
 # yaoleifly/ai-stock-pool
 
-⭐ 113 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://stocks.mastersgo.cc) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://stocks.mastersgo.cc) · 个人维护 · 中文 README
 
 **AI 产业链美股/A股股票池研究工作台：图谱、发现与政策压力**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yaoleifly/ai-stock-pool 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 112, 113, 113]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 111 --> 115
+    line [112, 113, 112, 113, 114]
 ```
 
-2026-11-06 112 → 2026-12-06 113（+1）
+2026-11-07 112 → 2026-12-07 114（+2）
 
 
 ---

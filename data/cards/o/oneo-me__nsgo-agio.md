@@ -1,6 +1,6 @@
 # oneo-me/nsgo-agio
 
-⭐ 14 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/oneo-me/nsgo-agio) · [官网](https://oneo-me.github.io/nsgo-agio/) · 组织维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oneo-me/nsgo-agio) · [官网](https://oneo-me.github.io/nsgo-agio/) · 组织维护 · 中文 README
 
 **NSGo 应用的 agent 核心：在手机与桌面运行并展示编码 agent**
 
@@ -45,12 +45,12 @@ Go 编写的库与应用两部分：库内含各编码 agent CLI 的驱动、可
 ```mermaid
 xychart-beta
     title "oneo-me/nsgo-agio 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-20", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 5 --> 15
     line [6, 10, 11, 12, 13, 14, 14]
 ```
 
-2026-11-13 6 → 2026-12-06 14（+8）
+2026-11-13 6 → 2026-12-07 14（+8）
 
 
 ---

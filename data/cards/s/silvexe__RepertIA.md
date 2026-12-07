@@ -1,6 +1,6 @@
 # silvexe/RepertIA
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/silvexe/RepertIA) · [官网](https://github.com/silvexe/RepertIA/releases/latest) · 个人维护
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/silvexe/RepertIA) · [官网](https://github.com/silvexe/RepertIA/releases/latest) · 个人维护
 
 **取证分析工具：磁盘镜像/手机提取/无人机日志，AI 助手可选**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "silvexe/RepertIA 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 6 --> 26
-    line [7, 15, 16, 20, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 6 --> 27
+    line [7, 15, 16, 20, 22, 23, 24, 25, 26]
 ```
 
-2026-11-01 7 → 2026-12-06 25（+18）
+2026-11-02 7 → 2026-12-07 26（+19）
 
 
 ---

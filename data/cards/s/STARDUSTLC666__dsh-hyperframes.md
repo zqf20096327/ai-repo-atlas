@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-hyperframes
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/STARDUSTLC666/dsh-hyperframes) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/STARDUSTLC666/dsh-hyperframes) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DSH 用户用 HTML/GSAP 对话式创作并导出 MP4 视频的工作台**
 
@@ -44,13 +44,13 @@ DeepSeek Harness 的插件，在 DSH 中通过 HTML/GSAP 创作并导出高清 M
 
 ```mermaid
 xychart-beta
-    title "STARDUSTLC666/dsh-hyperframes 星数(近 8 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06"]
+    title "STARDUSTLC666/dsh-hyperframes 星数(近 9 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 35 --> 45
-    line [36, 37, 38, 39, 40, 42, 43, 44]
+    line [36, 37, 38, 39, 40, 42, 43, 44, 44]
 ```
 
-2026-11-18 36 → 2026-12-06 44（+8）
+2026-11-18 36 → 2026-12-07 44（+8）
 
 
 ---

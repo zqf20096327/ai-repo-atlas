@@ -1,6 +1,6 @@
 # orchardbirds/bokbokbok
 
-⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/orchardbirds/bokbokbok) · [官网](https://orchardbirds.github.io/bokbokbok/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/orchardbirds/bokbokbok) · [官网](https://orchardbirds.github.io/bokbokbok/) · 个人维护
 
 **为 XGBoost/LightGBM 提供自定义损失函数与评估指标的 Python 库**
 
@@ -45,12 +45,12 @@ bokbokbok 是一个 Python 包，为 XGBoost 和 LightGBM 提供自定义损失�
 ```mermaid
 xychart-beta
     title "orchardbirds/bokbokbok 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-06 39 → 2026-12-06 39（+0）
+2026-11-07 39 → 2026-12-07 39（+0）
 
 
 ---

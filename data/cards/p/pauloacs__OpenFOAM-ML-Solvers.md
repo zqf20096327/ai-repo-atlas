@@ -1,6 +1,6 @@
 # pauloacs/OpenFOAM-ML-Solvers
 
-⭐ 28 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pauloacs/OpenFOAM-ML-Solvers) · 个人维护
+⭐ 28 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pauloacs/OpenFOAM-ML-Solvers) · 个人维护
 
 **用深度学习代理模型加速 OpenFOAM CFD 模拟的求解器集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pauloacs/OpenFOAM-ML-Solvers 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-07"]
     y-axis "stars" 25 --> 29
     line [26, 28, 28]
 ```
 
-2026-11-15 26 → 2026-12-06 28（+2）
+2026-11-15 26 → 2026-12-07 28（+2）
 
 
 ---

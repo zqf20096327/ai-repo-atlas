@@ -1,6 +1,6 @@
 # kangarooking/Ta
 
-⭐ 71 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/kangarooking/Ta) · 个人维护 · 中文 README
+⭐ 72 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/kangarooking/Ta) · 个人维护 · 中文 README
 
 **给日常截图用户的 AI 原生截图工具：取字、翻译、长截图、钉图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kangarooking/Ta 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 66 --> 72
-    line [67, 68, 69, 71, 71]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 66 --> 73
+    line [67, 68, 69, 71, 72]
 ```
 
-2026-11-06 67 → 2026-12-06 71（+4）
+2026-11-07 67 → 2026-12-07 72（+5）
 
 
 ---

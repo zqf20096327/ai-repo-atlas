@@ -1,6 +1,6 @@
 # qianhaoq/dota2.ai
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
 
 **为 Dota 2 玩家提供基于录像证据的赛后复盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qianhaoq/dota2.ai 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    title "qianhaoq/dota2.ai 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 12 --> 33
-    line [13, 27, 30, 31, 32]
+    line [13, 27, 30, 31, 32, 32]
 ```
 
-2026-12-02 13 → 2026-12-06 32（+19）
+2026-12-02 13 → 2026-12-07 32（+19）
 
 
 ---

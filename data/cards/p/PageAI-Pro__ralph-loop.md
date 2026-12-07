@@ -1,10 +1,10 @@
 # PageAI-Pro/ralph-loop
 
-⭐ 354 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/PageAI-Pro/ralph-loop) · [官网](https://ralphloop.sh) · 组织维护
+⭐ 354 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PageAI-Pro/ralph-loop) · [官网](https://ralphloop.sh) · 组织维护
 
-**开发者的长时 AI agent 编码循环：按任务清单迭代至完成**
+**长时运行 AI agent 循环工具：按任务清单迭代完成开发任务**
 
-一个可配置的长时 agent 循环脚本：读取 PRD 生成的任务清单，每轮选一个任务、实现、冒烟测试、运行测试/lint/类型检查并提交，直到任务完成或达到最大轮数；通过 promise 标签与退出码报告 COMPLETE/BLOCKED/DECIDE 状态。默认在 Docker Sandboxes 中运行 Claude Code，支持切换其他 agentic CLI；附带 prd-creator 等 14 个技能与 STEERING.md 中途干预机制。依赖 Node 生态与 Docker，默认面向 React/TypeScript 技术栈。
+以可改脚本形式提供的 Ralph Wiggum Loop 实现：先用 prd-creator 技能从需求生成 PRD 与任务清单，再在 Docker Sandboxes 沙箱中循环调用 agentic AI CLI，每轮选取一个任务、实现、测试并提交，直到任务全部通过或达到最大迭代数。提供失败迭代计数、清理钩子、DECISIONS.md 决策记录、STEERING.md 运行中干预、promise 标签状态通信与退出码机制。默认搭配 Claude Code，支持更换其他 agentic CLI；默认假定 TypeScript/Playwright/Vitest/ESLint/Prettier 工具链。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每轮任务自动实现-测试-提交流程，最多可设 50 轮
-- 默认在 Docker Sandboxes 中运行 Claude Code，隔离执行
-- prd-creator 技能将需求转成 PRD 与任务清单
-- STEERING.md 文件支持循环运行中插入优先工作
+- 每轮选取任务、实现、冒烟测试、运行测试并提交的自动循环
+- 在 Docker Sandboxes 沙箱中运行 agent，可无人值守
+- PRD 与任务清单生成（prd-creator 技能）及任务依赖排序
+- 运行中通过 STEERING.md 介入、promise 标签与退出码报告状态
 
 ## 适用场景
 
-- 把需求文档转成任务清单后无人值守地逐步实现
-- 让 agent 连续多轮处理带测试的大型功能拆解
-- 在沙箱里跑 agent 避免改动本机环境
-- 需要 BLOCKED/DECIDE 状态与退出码接入自动化流水线
+- 让 agent 按任务清单连续数天自主完成开发工作
+- 从非结构化需求生成 PRD 并拆解为可执行任务
+- 在沙箱中无人值守运行 agent 并跟踪每轮进度与日志
 
 ## 场景标签
 
@@ -40,19 +39,20 @@
 
 > L7: Ralph is a long-running AI agent loop. Ralph automates software development tasks by iteratively working through a t
 > L9: This is an implementation that actually works, containing a hackable script so you can configure it to your env and 
+> L87: Ralph runs your agent in a Docker sandbox, so it can work unattended without touching the rest of your machine.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "PageAI-Pro/ralph-loop 星数(近 14 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06"]
+    title "PageAI-Pro/ralph-loop 星数(近 15 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 326 --> 356
-    line [328, 338, 339, 342, 343, 345, 346, 347, 348, 349, 351, 352, 353, 354]
+    line [328, 338, 339, 342, 343, 345, 346, 347, 348, 349, 351, 352, 353, 354, 354]
 ```
 
-2026-11-06 328 → 2026-12-06 354（+26）
+2026-11-07 328 → 2026-12-07 354（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `dec48a573ed0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `71637e106441` · [字段定义](../../DATASET.md)*

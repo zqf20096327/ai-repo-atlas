@@ -1,6 +1,6 @@
 # aakashg/awesome-ai-pm
 
-⭐ 35 · MIT · 推送 2026-03-03 · [GitHub](https://github.com/aakashg/awesome-ai-pm) · [官网](https://www.news.aakashg.com) · 个人维护
+⭐ 36 · MIT · 推送 2026-03-03 · [GitHub](https://github.com/aakashg/awesome-ai-pm) · [官网](https://www.news.aakashg.com) · 个人维护
 
 **AI 产品经理策展知识清单：框架、工具、技能与资源**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "aakashg/awesome-ai-pm 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 28 --> 36
-    line [29, 30, 31, 32, 33, 34, 35]
+    title "aakashg/awesome-ai-pm 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 28 --> 37
+    line [29, 30, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-06 29 → 2026-12-06 35（+6）
+2026-11-07 29 → 2026-12-07 36（+7）
 
 
 ---

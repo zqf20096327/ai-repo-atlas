@@ -1,6 +1,6 @@
 # kayas881/comfyui-kaggle
 
-⭐ 15 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-12-03 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
 
 **在 Kaggle 免费 GPU 上运行 ComfyUI 工作流的 notebook 模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kayas881/comfyui-kaggle 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 10 --> 16
-    line [11, 13, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 10 --> 17
+    line [11, 13, 14, 15, 16]
 ```
 
-2026-11-01 11 → 2026-12-06 15（+4）
+2026-11-02 11 → 2026-12-07 16（+5）
 
 
 ---

@@ -40,6 +40,18 @@
 > L9: Iskolar AI is a small retrieval-augmented generation (RAG) app. It searches a hand-checked list of Philippine schola
 > L27: - **Model:** Gemini (free tier) by default, or any model through Vercel AI Gateway. Set `AI_MODEL` to a comma-separ
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CharlieJamesGwapo/ph-scholarship-ai 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-06 5 → 2026-12-07 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8f3bf92f097e` · [字段定义](../../DATASET.md)*

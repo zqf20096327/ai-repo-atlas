@@ -1,10 +1,10 @@
 # Fzkuji/OpenProgram
 
-⭐ 411 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
+⭐ 413 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
-**以 Python 程序形式构建 agent 的开源 harness 框架**
+**开源 agent harness：用 Python 程序编写与运行 LLM agent**
 
-OpenProgram 是一个开源 agent harness：agent 以 Python 程序形式编写，模型调用通过 self(...) 完成，分支、重试与校验以普通代码表达；agent 可在运行中向自身类写入新方法作为后续可调用的工具。每次模型与函数调用记录为图节点，可检查、分支和回放。提供桌面 App、Web UI、终端 UI 与 CLI 四种形态，支持定时任务、后台计算机操作，以及经 Telegram/Discord/Slack/WeChat 对话。采用 AGPL-3.0 许可。
+OpenProgram 是一个开源 agent harness，agent 以 Python 程序形式编写：分支、重试与校验是普通代码，模型调用通过 self(...) 完成；agent 可向自身类写入新方法作为下一轮可调用的工具。每次模型/函数调用是可检查、分支与重放的图节点。提供桌面 App、Web UI、终端 UI 与 CLI 四种界面，支持计划任务常驻运行、后台操作计算机，并通过 Telegram/Discord/Slack/微信接收消息。声明支持 300+ 模型提供商与本地模型。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenProgram 是一个开源 agent harness：agent 以 Python 程序形式编写�
 
 ## 能力要点
 
-- agent 以 Python 程序编写，self(...) 为模型调用
-- agent 可向自身类写入新方法并在下一轮作为工具调用
-- 每次模型/函数调用为可检查、分支与回放的图节点
-- 支持 300+ providers 与本地模型，单 provider 多 key 自动切换
+- agent 即 Python 程序：分支、重试与校验为普通代码，self(...) 为模型调用
+- agent 可向自身类写入新方法，下一轮成为可调用工具
+- 每次模型/函数调用是可检查、分支、重放的图节点
+- 桌面 App、Web UI、终端 UI、CLI 四种界面与常驻调度任务
 
 ## 适用场景
 
-- 用 Python 代码定义带分支与校验的 agent 工作流
-- 在桌面/网页/CLI 工作区中并排管理聊天、文件与终端
-- 通过 Telegram、Slack 等渠道持续运行定时与长期任务
+- 用 Python 编写带校验与重试的工作流和 agent
+- 在桌面工作区中并排管理聊天、文件、终端与内置浏览器
+- 运行常驻计划任务并通过即时通讯软件交互
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ OpenProgram 是一个开源 agent harness：agent 以 Python 程序形式编写�
 
 > L3:  Agents program anything. Workflows, apps with AI inside, and the agents themselves. An open-source agent harness wh
 > L47:  Agents are Python programs Branches, retries and checks are ordinary code; <code>self(...)</code> is a model call.
-> L54:  Any model 300+ providers and local models; several keys per provider, switched automatically at a limit.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Fzkuji/OpenProgram 星数(近 18 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
+    title "Fzkuji/OpenProgram 星数(近 19 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 260 --> 429
-    line [274, 291, 314, 328, 342, 352, 354, 362, 366, 374, 384, 394, 403, 405, 411, 415, 410, 411]
+    line [274, 291, 314, 328, 342, 352, 354, 362, 366, 374, 384, 394, 403, 405, 411, 415, 410, 411, 413]
 ```
 
-2026-11-15 274 → 2026-12-06 411（+137）
+2026-11-15 274 → 2026-12-07 413（+139）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `31833fab82e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d0f0107fbeac` · [字段定义](../../DATASET.md)*

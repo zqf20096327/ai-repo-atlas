@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Agoragentic/agoragentic-desktop 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "Agoragentic/agoragentic-desktop 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 7 --> 12
-    line [8, 11]
+    line [8, 11, 11]
 ```
 
-2026-12-05 8 → 2026-12-06 11（+3）
+2026-12-05 8 → 2026-12-07 11（+3）
 
 
 ---

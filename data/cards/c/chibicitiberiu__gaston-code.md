@@ -1,6 +1,6 @@
 # chibicitiberiu/gaston-code
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/chibicitiberiu/gaston-code) · [官网](https://github.com/chibicitiberiu/gaston-code/blob/master/docs/GUIDE.md) · 个人维护
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/chibicitiberiu/gaston-code) · [官网](https://github.com/chibicitiberiu/gaston-code/blob/master/docs/GUIDE.md) · 个人维护
 
 **Windows 98 原生 GUI 客户端：在老机器上运行 Claude Code**
 
@@ -40,6 +40,18 @@
 > L3: A native Windows 98 GUI client for Claude Code.
 > L7: through the Agent SDK and talks to a single executable on the Windows 98
 > L281: The agent also has Claude Code's own tools (Read, Write, Edit, Bash, web
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chibicitiberiu/gaston-code 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-06 3 → 2026-12-07 5（+2）
 
 
 ---

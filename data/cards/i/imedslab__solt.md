@@ -1,6 +1,6 @@
 # imedslab/solt
 
-⭐ 269 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/imedslab/solt) · [官网](https://imedslab.github.io/solt/) · 组织维护
+⭐ 269 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/imedslab/solt) · [官网](https://imedslab.github.io/solt/) · 组织维护
 
 **深度学习数据增强库：流式变换图像/掩码/关键点/边界框**
 
@@ -45,12 +45,12 @@ SOLT 是一个面向深度学习的流式数据增强库，统一的变换流可
 ```mermaid
 xychart-beta
     title "imedslab/solt 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 268 --> 270
     line [269, 269]
 ```
 
-2026-11-06 269 → 2026-12-06 269（+0）
+2026-11-07 269 → 2026-12-07 269（+0）
 
 
 ---

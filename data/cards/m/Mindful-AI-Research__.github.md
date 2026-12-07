@@ -1,6 +1,6 @@
 # Mindful-AI-Research/.github
 
-⭐ 14 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Mindful-AI-Research/.github) · [官网](https://mindful-ai-research.github.io/.github/) · 组织维护
+⭐ 14 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Mindful-AI-Research/.github) · [官网](https://mindful-ai-research.github.io/.github/) · 组织维护
 
 **Mindful AI 组织简介：面向企业的 AI 助手/Agent 与治理知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mindful-AI-Research/.github 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-06 14 → 2026-12-06 14（+0）
+2026-11-07 14 → 2026-12-07 14（+0）
 
 
 ---

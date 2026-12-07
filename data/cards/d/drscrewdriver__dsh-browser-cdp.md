@@ -1,6 +1,6 @@
 # drscrewdriver/dsh-browser-cdp
 
-⭐ 63 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
 
 **让 DSH agent 通过 CDP 接入真实浏览器并实时可见可接管**
 
@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的浏览器插件：内置 ego 兼容 Chromium 运行�
 
 ```mermaid
 xychart-beta
-    title "drscrewdriver/dsh-browser-cdp 星数(近 17 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 11 --> 67
-    line [15, 29, 32, 33, 43, 45, 39, 40, 41, 46, 47, 49, 50, 51, 57, 60, 63]
+    title "drscrewdriver/dsh-browser-cdp 星数(近 18 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 68
+    line [15, 29, 32, 33, 43, 45, 39, 40, 41, 46, 47, 49, 50, 51, 57, 60, 63, 64]
 ```
 
-2026-11-06 15 → 2026-12-06 63（+48）
+2026-11-07 15 → 2026-12-07 64（+49）
 
 
 ---

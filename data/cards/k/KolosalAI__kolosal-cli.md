@@ -1,6 +1,6 @@
 # KolosalAI/kolosal-cli
 
-⭐ 463 · TypeScript · Apache-2.0 · 推送 2025-12-24 · [GitHub](https://github.com/KolosalAI/kolosal-cli) · [官网](https://kolosal.ai) · 组织维护
+⭐ 462 · TypeScript · Apache-2.0 · 推送 2025-12-24 · [GitHub](https://github.com/KolosalAI/kolosal-cli) · [官网](https://kolosal.ai) · 组织维护
 
 **面向开发者的命令行 AI 编码工作流工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KolosalAI/kolosal-cli 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 462 --> 466
-    line [465, 463, 465, 464, 465, 463, 463]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 461 --> 466
+    line [465, 463, 465, 464, 465, 463, 462]
 ```
 
-2026-11-06 465 → 2026-12-06 463（-2）
+2026-11-07 465 → 2026-12-07 462（-3）
 
 
 ---

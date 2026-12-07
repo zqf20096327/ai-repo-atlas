@@ -1,6 +1,6 @@
 # BojarLab/CandyCrunch
 
-⭐ 38 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/BojarLab/CandyCrunch) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BojarLab/CandyCrunch) · 组织维护
 
 **从 LC-MS/MS 数据预测聚糖结构的深度学习工具包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "BojarLab/CandyCrunch 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-26", "2026-12-07"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-06 37 → 2026-12-06 38（+1）
+2026-11-07 37 → 2026-12-07 38（+1）
 
 
 ---

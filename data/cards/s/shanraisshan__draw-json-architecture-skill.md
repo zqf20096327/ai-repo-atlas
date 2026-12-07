@@ -1,6 +1,6 @@
 # shanraisshan/draw-json-architecture-skill
 
-⭐ 13 · HTML · 推送 2026-06-01 · [GitHub](https://github.com/shanraisshan/draw-json-architecture-skill) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
+⭐ 14 · HTML · 推送 2026-06-01 · [GitHub](https://github.com/shanraisshan/draw-json-architecture-skill) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
 
 **为编码 agent 提供的架构图技能：按流程生成交互式 HTML 查看器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/draw-json-architecture-skill 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-06 10 → 2026-12-06 13（+3）
+2026-11-07 10 → 2026-12-07 14（+4）
 
 
 ---

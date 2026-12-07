@@ -1,6 +1,6 @@
 # erdogant/LLMlight
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/erdogant/LLMlight) · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-04 · [GitHub](https://github.com/erdogant/LLMlight) · 个人维护
 
 **本地运行 LLM 的轻量 Python 编排框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "erdogant/LLMlight 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-06 14 → 2026-12-06 17（+3）
+2026-11-07 14 → 2026-12-07 18（+4）
 
 
 ---

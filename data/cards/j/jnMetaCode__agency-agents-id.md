@@ -1,6 +1,6 @@
 # jnMetaCode/agency-agents-id
 
-⭐ 33 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-id) · [官网](https://www.npmjs.com/package/agency-agents-id) · 个人维护
+⭐ 34 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-id) · [官网](https://www.npmjs.com/package/agency-agents-id) · 个人维护
 
 **187 个印尼语 AI agent 人格库，配 3 个印尼市场原创 agent**
 
@@ -45,13 +45,13 @@ agency-agents 上游 184 个 agent 的印尼语社区翻译版，另含 3 个针
 
 ```mermaid
 xychart-beta
-    title "jnMetaCode/agency-agents-id 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-12-06"]
-    y-axis "stars" 28 --> 34
-    line [29, 31, 32, 33]
+    title "jnMetaCode/agency-agents-id 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 28 --> 35
+    line [29, 31, 32, 33, 34]
 ```
 
-2026-11-06 29 → 2026-12-06 33（+4）
+2026-11-07 29 → 2026-12-07 34（+5）
 
 
 ---

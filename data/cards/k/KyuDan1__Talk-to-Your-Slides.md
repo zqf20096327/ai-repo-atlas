@@ -45,12 +45,12 @@ ACL 2026 Findings 论文配套系统：LLM 驱动的 agent 通过 COM/python-ppt
 ```mermaid
 xychart-beta
     title "KyuDan1/Talk-to-Your-Slides 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-21", "2026-12-07"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-06 34 → 2026-12-06 35（+1）
+2026-11-07 34 → 2026-12-07 35（+1）
 
 
 ---

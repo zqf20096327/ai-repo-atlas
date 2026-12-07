@@ -1,6 +1,6 @@
 # Agent-One-Lab/AgentFly
 
-⭐ 125 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Agent-One-Lab/AgentFly) · 组织维护 · 中文 README
+⭐ 125 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Agent-One-Lab/AgentFly) · 组织维护 · 中文 README
 
 **面向开发者的 LLM agent 强化学习训练框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Agent-One-Lab/AgentFly 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 121 --> 126
     line [122, 123, 124, 125, 125]
 ```
 
-2026-11-06 122 → 2026-12-06 125（+3）
+2026-11-07 122 → 2026-12-07 125（+3）
 
 
 ---

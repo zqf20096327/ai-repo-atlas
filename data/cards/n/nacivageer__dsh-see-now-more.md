@@ -1,6 +1,6 @@
 # nacivageer/dsh-see-now-more
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/nacivageer/dsh-see-now-more) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nacivageer/dsh-see-now-more) · 个人维护 · 中文 README
 
 **让 DSH 像视频通话一样边看你的屏幕边聊天的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nacivageer/dsh-see-now-more 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-27", "2026-12-07"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-12-06 4（+0）
+2026-11-27 4 → 2026-12-07 4（+0）
 
 
 ---

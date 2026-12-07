@@ -1,6 +1,6 @@
 # personamanagmentlayer/pcl
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/personamanagmentlayer/pcl) · [官网](https://pclang.org) · 组织维护
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/personamanagmentlayer/pcl) · [官网](https://pclang.org) · 组织维护
 
 **面向企业治理的 AI 人设与多智能体编排编程语言**
 
@@ -45,12 +45,12 @@ PCL 是一种治理优先的编程语言（TypeScript 实现），用于定义 A
 ```mermaid
 xychart-beta
     title "personamanagmentlayer/pcl 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 42 --> 48
-    line [43, 44, 45, 46, 47, 47]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 42 --> 49
+    line [43, 44, 45, 46, 47, 48]
 ```
 
-2026-11-06 43 → 2026-12-06 47（+4）
+2026-11-07 43 → 2026-12-07 48（+5）
 
 
 ---

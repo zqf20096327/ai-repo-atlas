@@ -1,10 +1,10 @@
 # sktime/skpro
 
-⭐ 341 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
+⭐ 341 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
 
-**Python 概率预测库：表格概率回归、生存预测与概率分布**
+**Python 表格概率回归与生存预测的统一框架**
 
-skpro 是面向监督概率预测的 Python 库，提供 scikit-learn 风格接口，覆盖表格概率回归（区间/分位数/分布预测）、时间到事件与生存预测、概率预测评估指标（pinball loss、CRPS、经验覆盖率、生存损失）。支持将 scikit-learn 回归器通过 bootstrap、conformal 等约简方法转为概率回归器，可构建管道与复合模型并按概率指标调参；另提供以 pandas.DataFrame 为值域的符号概率分布。由 sktime 社区维护，BSD 3-clause 许可。
+skpro 是一个用于监督式概率预测的 Python 库，由 sktime 社区维护，采用 BSD 3-clause 开源协议。它提供与 scikit-learn/scikit-base 兼容的接口，覆盖表格概率回归（区间、分位数、分布预测）、时间到事件/生存预测、概率预测评估指标（pinball loss、CRPS 等），以及将 sklearn 回归器转换为概率回归器的 reduction 方法（bootstrap、conformal）。支持流水线构建与基于概率指标的超参调优，提供以 pandas.DataFrame 为值域的符号化概率分布对象。通过 pip 安装。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ skpro 是面向监督概率预测的 Python 库，提供 scikit-learn 风格接�
 
 ## 能力要点
 
-- 表格概率回归（区间/分位数/分布预测）与生存预测接口
-- 概率预测评估指标：pinball loss、CRPS、经验覆盖率、生存损失
-- bootstrap、conformal 等约简将 scikit-learn 回归器转为概率回归器
-- 兼容 scikit-learn 与 sktime，可构建管道并按概率指标调参
+- 表格概率回归：区间、分位数与分布预测
+- 实例级生存分布的时间到事件预测
+- 概率预测评估指标（pinball loss、CRPS、生存损失等）
+- bootstrap/conformal reduction 将 sklearn 回归器转为概率回归器
 
 ## 适用场景
 
-- 为表格回归任务输出预测区间或分布而非点预测
-- 做个体级生存分布与时间到事件预测
+- 为表格数据生成带不确定性量化的回归预测
+- 做生存分析与时序到事件建模
 - 用 CRPS 等指标评估概率预测质量
+- 把现有 sklearn 回归器扩展为概率输出
 
 ## 场景标签
 
- · 领域:机器学习/统计预测
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3: `skpro` is a library for supervised probabilistic prediction in python.
 > L6: * tabular **supervised regressors for probabilistic prediction** - interval, quantile and distribution predictions
-> L8: * **metrics to evaluate probabilistic predictions**, e.g., pinball loss, empirical coverage, CRPS, survival losses
+> L54: Our objective is to enhance the interoperability and usability of the AI model ecosystem:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sktime/skpro 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 336 --> 343
     line [337, 338, 339, 340, 341, 342, 341, 341]
 ```
 
-2026-11-06 337 → 2026-12-06 341（+4）
+2026-11-07 337 → 2026-12-07 341（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `964924058c41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `21616acc3205` · [字段定义](../../DATASET.md)*

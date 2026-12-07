@@ -1,6 +1,6 @@
 # renefichtmueller/PaperCortex
 
-⭐ 37 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/renefichtmueller/PaperCortex) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/renefichtmueller/PaperCortex) · 个人维护
 
 **给 Paperless-ngx 文档库加本地 AI：语义搜索、收据提取与 DATEV 导出**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "renefichtmueller/PaperCortex 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 30 --> 38
-    line [31, 32, 33, 34, 35, 36, 37, 37]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 30 --> 39
+    line [31, 32, 33, 34, 35, 36, 37, 38]
 ```
 
-2026-11-06 31 → 2026-12-06 37（+6）
+2026-11-07 31 → 2026-12-07 38（+7）
 
 
 ---

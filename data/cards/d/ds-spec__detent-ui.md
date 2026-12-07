@@ -1,6 +1,6 @@
 # ds-spec/detent-ui
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 组织维护
+⭐ 139 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ds-spec/detent-ui) · [官网](https://detentui.com) · 组织维护
 
 **为 AI 产品提供 React 组件、区块与模板的 shadcn 组件库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ds-spec/detent-ui 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 125 --> 131
-    line [126, 130]
+    title "ds-spec/detent-ui 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 125 --> 140
+    line [126, 130, 139]
 ```
 
-2026-12-05 126 → 2026-12-06 130（+4）
+2026-12-05 126 → 2026-12-07 139（+13）
 
 
 ---

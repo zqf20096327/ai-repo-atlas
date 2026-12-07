@@ -1,6 +1,6 @@
 # Master-Norna/yan
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Master-Norna/yan) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Master-Norna/yan) · 个人维护 · 中文 README
 
 **本地运行的中文聊天与轻量 Agent 界面，模型自接**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Master-Norna/yan 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-11-16", "2026-12-05", "2026-12-07"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-08 17 → 2026-12-06 19（+2）
+2026-11-08 17 → 2026-12-07 19（+2）
 
 
 ---

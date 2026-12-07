@@ -40,6 +40,18 @@
 > L3: You record a talking-head video, you flub a line, you say "okay, from the top", and now you have 142 seconds of foot
 > L27: The video demo is a request-and-answer agent: you give it a file and a request, and it returns a video. The stage d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elizabethfuentes12/demo-ai-video-editing-assistant 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-06 7 → 2026-12-07 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `51352e7c7eb9` · [字段定义](../../DATASET.md)*

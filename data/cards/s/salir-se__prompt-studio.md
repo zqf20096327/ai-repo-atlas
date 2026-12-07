@@ -1,6 +1,6 @@
 # salir-se/prompt-studio
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/salir-se/prompt-studio) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/salir-se/prompt-studio) · 个人维护
 
 **面向 AI agent 的可视化提示词构建与验证工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salir-se/prompt-studio 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-06 4（+0）
+2026-12-03 4 → 2026-12-07 4（+0）
 
 
 ---

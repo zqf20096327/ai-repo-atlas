@@ -1,6 +1,6 @@
 # Parassharmaa/agent-sandbox
 
-⭐ 35 · Rust · MIT · 推送 2026-02-10 · [GitHub](https://github.com/Parassharmaa/agent-sandbox) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-02-10 · [GitHub](https://github.com/Parassharmaa/agent-sandbox) · 个人维护
 
 **给 AI agent 开发者的 WASM 沙箱执行环境库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Parassharmaa/agent-sandbox 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-06 34 → 2026-12-06 35（+1）
+2026-11-07 34 → 2026-12-07 36（+2）
 
 
 ---

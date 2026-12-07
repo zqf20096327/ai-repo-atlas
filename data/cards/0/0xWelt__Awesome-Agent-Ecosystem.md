@@ -1,6 +1,6 @@
 # 0xWelt/Awesome-Agent-Ecosystem
 
-⭐ 125 · 推送 2026-12-05 · [GitHub](https://github.com/0xWelt/Awesome-Agent-Ecosystem) · [官网](https://0xwelt.github.io/Awesome-Agent-Ecosystem/) · 个人维护
+⭐ 125 · 推送 2026-12-06 · [GitHub](https://github.com/0xWelt/Awesome-Agent-Ecosystem) · [官网](https://0xwelt.github.io/Awesome-Agent-Ecosystem/) · 个人维护
 
 **AI agent 生态策展清单：终端产品、agent 服务、模型与开放标准**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xWelt/Awesome-Agent-Ecosystem 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-26", "2026-12-04", "2026-12-06"]
+    title "0xWelt/Awesome-Agent-Ecosystem 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 121 --> 126
-    line [122, 124, 123, 124, 125]
+    line [122, 124, 123, 124, 125, 125]
 ```
 
-2026-11-08 122 → 2026-12-06 125（+3）
+2026-11-08 122 → 2026-12-07 125（+3）
 
 
 ---

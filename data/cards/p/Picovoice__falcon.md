@@ -1,6 +1,6 @@
 # Picovoice/falcon
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Picovoice/falcon) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Picovoice/falcon) · 组织维护
 
 **端侧说话人分离引擎：本地识别音频中不同说话人及其时段**
 
@@ -45,12 +45,12 @@ Picovoice 出品的设备端说话人分离（diarization）引擎，将音频�
 ```mermaid
 xychart-beta
     title "Picovoice/falcon 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
     y-axis "stars" 78 --> 82
     line [79, 80, 81, 81]
 ```
 
-2026-11-06 79 → 2026-12-06 81（+2）
+2026-11-07 79 → 2026-12-07 81（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # youcare7/zhihu-hot-digest
 
-⭐ 4 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/youcare7/zhihu-hot-digest) · [官网](https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com/) · 组织维护 · 中文 README
+⭐ 4 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/youcare7/zhihu-hot-digest) · [官网](https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com/) · 组织维护 · 中文 README
 
 **知乎热榜 AI 三态裁决简报：10 分钟看懂当日争议**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "youcare7/zhihu-hot-digest 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
+    title "youcare7/zhihu-hot-digest 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-02 3 → 2026-12-06 4（+1）
+2026-12-02 3 → 2026-12-07 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # martinholovsky/SOTA-skills
 
-⭐ 31 · Python · CC-BY-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/martinholovsky/SOTA-skills) · [官网](https://probably.group) · 个人维护
+⭐ 32 · Python · CC-BY-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/martinholovsky/SOTA-skills) · [官网](https://probably.group) · 个人维护
 
 **给 AI 编程助手的工程规范技能库：43 个技能按任务路由加载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "martinholovsky/SOTA-skills 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 22 --> 32
-    line [23, 27, 28, 29, 30, 31, 31]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 22 --> 33
+    line [23, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-06 23 → 2026-12-06 31（+8）
+2026-11-07 23 → 2026-12-07 32（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # V-Songbird/hush
 
-⭐ 54 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/V-Songbird/hush) · [官网](https://github.com/V-Songbird/foundry) · 个人维护
+⭐ 54 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/V-Songbird/hush) · [官网](https://github.com/V-Songbird/foundry) · 个人维护
 
 **Claude Code 插件：把长回复折叠为一份可扫读的简短答案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "V-Songbird/hush 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-06 54 → 2026-12-06 54（+0）
+2026-11-07 54 → 2026-12-07 54（+0）
 
 
 ---

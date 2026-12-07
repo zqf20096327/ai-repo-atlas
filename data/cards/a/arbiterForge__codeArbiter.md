@@ -1,6 +1,6 @@
 # arbiterForge/codeArbiter
 
-⭐ 155 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/arbiterForge/codeArbiter) · [官网](https://codearbiter.dev/) · 组织维护
+⭐ 155 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/arbiterForge/codeArbiter) · [官网](https://codearbiter.dev/) · 组织维护
 
 **给 AI 编码代理加治理硬门的仓库级插件层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arbiterForge/codeArbiter 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-21", "2026-12-07"]
     y-axis "stars" 147 --> 156
     line [148, 152, 153, 154, 155, 155]
 ```
 
-2026-11-06 148 → 2026-12-06 155（+7）
+2026-11-07 148 → 2026-12-07 155（+7）
 
 
 ---

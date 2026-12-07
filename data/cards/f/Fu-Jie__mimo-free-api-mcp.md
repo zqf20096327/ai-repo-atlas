@@ -1,6 +1,6 @@
 # Fu-Jie/mimo-free-api-mcp
 
-⭐ 30 · TypeScript · GPL-3.0 · 推送 2026-04-26 · [GitHub](https://github.com/Fu-Jie/mimo-free-api-mcp) · [官网](https://github.com/Fu-Jie/mimo-free-api-mcp) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-04-26 · [GitHub](https://github.com/Fu-Jie/mimo-free-api-mcp) · [官网](https://github.com/Fu-Jie/mimo-free-api-mcp) · 个人维护 · 中文 README
 
 **逆向小米 MiMo 官网构建的 OpenAI 兼容网关与 MCP 插件服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Fu-Jie/mimo-free-api-mcp 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-06 29 → 2026-12-06 30（+1）
+2026-11-07 29 → 2026-12-07 31（+2）
 
 
 ---

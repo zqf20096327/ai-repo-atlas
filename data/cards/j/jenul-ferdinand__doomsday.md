@@ -1,6 +1,6 @@
 # jenul-ferdinand/doomsday
 
-⭐ 3 · Shell · 推送 2026-10-27 · [GitHub](https://github.com/jenul-ferdinand/doomsday) · 个人维护
+⭐ 4 · Shell · 推送 2026-10-27 · [GitHub](https://github.com/jenul-ferdinand/doomsday) · 个人维护
 
 **核爆求生指南与离线资料/本地 AI/网状网络工具栈**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jenul-ferdinand/doomsday 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-22", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-22 3 → 2026-12-06 3（+0）
+2026-11-22 3 → 2026-12-07 4（+1）
 
 
 ---

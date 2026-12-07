@@ -1,6 +1,6 @@
 # mims-harvard/MT-InfoSeek
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/mims-harvard/MT-InfoSeek) · [官网](http://zitniklab.hms.harvard.edu/MT-InfoSeek/) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mims-harvard/MT-InfoSeek) · [官网](http://zitniklab.hms.harvard.edu/MT-InfoSeek/) · 组织维护
 
 **评测 LLM 多轮信息索取能力的基准：数据集+评测代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mims-harvard/MT-InfoSeek 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-01 10 → 2026-12-06 11（+1）
+2026-11-02 10 → 2026-12-07 11（+1）
 
 
 ---

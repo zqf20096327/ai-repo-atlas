@@ -1,6 +1,6 @@
 # legostin/piomio
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/legostin/piomio) · [官网](https://piomio.io) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/legostin/piomio) · [官网](https://piomio.io) · 个人维护 · 中文 README
 
 **自托管的多智能体团队，代你处理邮件与日常事务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "legostin/piomio 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-06 3（+0）
+2026-12-04 3 → 2026-12-07 3（+0）
 
 
 ---

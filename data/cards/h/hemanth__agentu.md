@@ -1,6 +1,6 @@
 # hemanth/agentu
 
-⭐ 20 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/hemanth/agentu) · [官网](https://hemanth.github.io/agentu-codelab/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hemanth/agentu) · [官网](https://hemanth.github.io/agentu-codelab/) · 个人维护
 
 **面向开发者的 Python AI agent 运行时：工具沙箱、自纠错与权限分级**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hemanth/agentu 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
     y-axis "stars" 19 --> 22
     line [20, 21, 20, 20]
 ```
 
-2026-11-06 20 → 2026-12-06 20（+0）
+2026-11-07 20 → 2026-12-07 20（+0）
 
 
 ---

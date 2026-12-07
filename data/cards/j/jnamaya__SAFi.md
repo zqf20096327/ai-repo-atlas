@@ -1,6 +1,6 @@
 # jnamaya/SAFi
 
-⭐ 72 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护 · 中文 README
+⭐ 73 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护 · 中文 README
 
 **AI agent 治理网关：实时策略管控、工具调用审核与审计留痕**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jnamaya/SAFi 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 61 --> 73
-    line [62, 63, 62, 65, 67, 69, 70, 71, 72, 72]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 61 --> 74
+    line [62, 63, 62, 65, 67, 69, 70, 71, 72, 73]
 ```
 
-2026-11-06 62 → 2026-12-06 72（+10）
+2026-11-07 62 → 2026-12-07 73（+11）
 
 
 ---

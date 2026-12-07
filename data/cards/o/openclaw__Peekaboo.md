@@ -1,16 +1,16 @@
 # openclaw/Peekaboo
 
-⭐ 5,576 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/openclaw/Peekaboo) · [官网](http://www.peekaboo.boo) · 个人维护
+⭐ 5,578 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/openclaw/Peekaboo) · [官网](http://www.peekaboo.boo) · 个人维护
 
-**给 AI agent 提供屏幕截图与 UI 自动化能力的 macOS CLI**
+**给 AI agent 提供屏幕截图与 macOS UI 自动化工具的 CLI/MCP 服务器**
 
-macOS 命令行与菜单栏应用，提供屏幕捕获、辅助功能检查与原生 UI 自动化。核心循环是观察屏幕（结构化 UI 元素 ID）、选择元素、执行点击/输入等操作，支持窗口级精确定位与后台输入。内置 agent 可将观察与操作工具组合为自然语言多步骤任务（需配置模型 provider）；同一工具集可通过 MCP server 暴露给 Codex、Claude Code、Cursor 等客户端。发布版要求 macOS 15+，CLI 经 Homebrew 或 npm 分发，另有签名 DMG 应用。
+macOS 上的 CLI 与菜单栏应用，提供屏幕截图、辅助功能（accessibility）检查与原生 UI 自动化能力，核心流程为观察屏幕、从结构化 UI 映射中选择元素、执行点击/输入等操作。内置 agent 可将观察与操作工具组合为自然语言多步任务（需配置模型 provider），并可通过内置 MCP 服务器把同一套工具暴露给 Codex、Claude Code、Cursor 等 MCP 客户端。要求 macOS 15+，屏幕截图需屏幕录制权限，UI 控制需辅助功能权限。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ macOS 命令行与菜单栏应用，提供屏幕捕获、辅助功能检查与�
 
 ## 能力要点
 
-- 结构化 UI 映射：对运行中的应用输出带不透明元素 ID 的界面快照
-- 内置自然语言 agent，将观察与操作工具组合为多步骤任务
-- 以 MCP server 形式向 Codex、Claude Code、Cursor 等客户端暴露同一工具集
-- 语义输入支持后台投递，目标应用无需置于前台
+- CLI 与菜单栏应用双形态，提供截图、UI 检查与自动化命令
+- 通过 MCP 服务器将工具集暴露给 Codex、Claude Code、Cursor 等客户端
+- 内置 agent 以自然语言执行多步自动化，需配置模型 provider
+- 支持 hosted、compatible、local 三类模型后端的 provider 配置
 
 ## 适用场景
 
-- 让 AI agent 读取并操作 macOS 应用的界面元素
-- 编写脚本自动完成窗口管理、点击、输入等桌面操作
-- 通过 MCP 客户端连接本工具执行浏览器外的系统级自动化
+- 让 Claude Code/Cursor 等 MCP 客户端获得截图与 UI 操作能力
+- 用自然语言指挥 agent 完成『打开 Safari 并搜索』类多步操作
+- 脚本化获取运行中应用的窗口列表与结构化 UI 元素 ID
 
 ## 场景标签
 
@@ -38,21 +38,20 @@ macOS 命令行与菜单栏应用，提供屏幕捕获、辅助功能检查与�
 ## 证据(README 行号)
 
 > L5: Peekaboo is a macOS CLI and menu-bar app for screen capture, accessibility inspection, and native UI automation. Use
-> L85: Agent runs need a configured model provider. See agent setup for providers and sessions, or MCP setup to expose Pee
-> L101: Peekaboo stores provider credentials and settings under `~/.peekaboo`. Use `peekaboo config` to inspect or change 
+> L27: See MCP setup to connect it to Codex, Claude Code, Cursor, or another MCP client.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openclaw/Peekaboo 星数(近 23 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 5361 --> 5595
-    line [5380, 5459, 5466, 5474, 5478, 5483, 5487, 5489, 5496, 5497, 5503, 5508, 5511, 5521, 5536, 5541, 5555, 5556, 5559, 5561, 5569, 5575, 5576]
+    title "openclaw/Peekaboo 星数(近 24 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 5361 --> 5597
+    line [5380, 5459, 5466, 5474, 5478, 5483, 5487, 5489, 5496, 5497, 5503, 5508, 5511, 5521, 5536, 5541, 5555, 5556, 5559, 5561, 5569, 5575, 5576, 5578]
 ```
 
-2026-11-06 5,380 → 2026-12-06 5,576（+196）
+2026-11-07 5,380 → 2026-12-07 5,578（+198）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `a7169bb3d023` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a70502500ec2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # bliporg/blip
 
-⭐ 290 · Go · Apache-2.0 · 推送 2026-03-09 · [GitHub](https://github.com/bliporg/blip) · [官网](https://blip.game) · 组织维护
+⭐ 291 · Go · Apache-2.0 · 推送 2026-03-09 · [GitHub](https://github.com/bliporg/blip) · [官网](https://blip.game) · 组织维护
 
 **面向生成式 AI 的 Roblox 类跨平台游戏引擎与分发平台**
 
@@ -45,12 +45,12 @@ Blip 是一个类似 Roblox 的游戏创作与分发平台，定位服务生成�
 ```mermaid
 xychart-beta
     title "bliporg/blip 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 285 --> 291
-    line [286, 287, 289, 290, 290]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 285 --> 292
+    line [286, 287, 289, 290, 291]
 ```
 
-2026-11-06 286 → 2026-12-06 290（+4）
+2026-11-07 286 → 2026-12-07 291（+5）
 
 
 ---

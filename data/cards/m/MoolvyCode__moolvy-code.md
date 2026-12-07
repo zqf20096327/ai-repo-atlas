@@ -1,6 +1,6 @@
 # MoolvyCode/moolvy-code
 
-⭐ 3 · CSS · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MoolvyCode/moolvy-code) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MoolvyCode/moolvy-code) · 个人维护
 
 **本地 LLM 的终端风格桌面聊天客户端**
 
@@ -39,6 +39,18 @@
 
 > L3: A terminal-style desktop chat for **local LLMs**. Works with Ollama, LM Studio, llama.cpp and any OpenAI-compatible 
 > L12: - **Any backend.** Ollama, LM Studio, llama.cpp, vLLM, LocalAI… anything with `/v1/chat/completions`. Model list an
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MoolvyCode/moolvy-code 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-06 3 → 2026-12-07 4（+1）
 
 
 ---

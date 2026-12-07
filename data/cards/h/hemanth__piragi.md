@@ -1,6 +1,6 @@
 # hemanth/piragi
 
-⭐ 132 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/hemanth/piragi) · [官网](https://hemanth.github.io/piragi/) · 个人维护
+⭐ 132 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hemanth/piragi) · [官网](https://hemanth.github.io/piragi/) · 个人维护
 
 **本地优先的 Python RAG 接口库：读取多源文档并生成带引用的回答**
 
@@ -47,12 +47,12 @@ Python 库形式的 RAG 接口，内置向量存储、嵌入与引用生成，�
 ```mermaid
 xychart-beta
     title "hemanth/piragi 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-23", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-23", "2026-11-25", "2026-12-07"]
     y-axis "stars" 131 --> 134
     line [132, 133, 132, 132]
 ```
 
-2026-11-06 132 → 2026-12-06 132（+0）
+2026-11-07 132 → 2026-12-07 132（+0）
 
 
 ---

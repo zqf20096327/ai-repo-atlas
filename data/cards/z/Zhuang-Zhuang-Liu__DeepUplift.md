@@ -1,6 +1,6 @@
 # Zhuang-Zhuang-Liu/DeepUplift
 
-⭐ 27 · Jupyter Notebook · 推送 2026-04-14 · [GitHub](https://github.com/Zhuang-Zhuang-Liu/DeepUplift) · 组织维护 · 中文 README
+⭐ 28 · Jupyter Notebook · 推送 2026-04-14 · [GitHub](https://github.com/Zhuang-Zhuang-Liu/DeepUplift) · 组织维护 · 中文 README
 
 **PyTorch 深度学习异质处理效应/uplift 建模库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zhuang-Zhuang-Liu/DeepUplift 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-06 27 → 2026-12-06 27（+0）
+2026-11-07 27 → 2026-12-07 28（+1）
 
 
 ---

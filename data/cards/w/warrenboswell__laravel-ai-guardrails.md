@@ -41,6 +41,18 @@
 > L10: **Deterministic PHP verification & security guardrails for Laravel AI & LLM workflows.**
 > L14: `warrenboswell/laravel-ai-guardrails` is a **zero-bloat, provider-agnostic PHP safety layer** that sits around your
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "warrenboswell/laravel-ai-guardrails 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-06 12 → 2026-12-07 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aaed3ae327a2` · [字段定义](../../DATASET.md)*

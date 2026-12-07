@@ -1,6 +1,6 @@
 # renefichtmueller/adaptive-llm-gateway
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/renefichtmueller/adaptive-llm-gateway) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/renefichtmueller/adaptive-llm-gateway) · 个人维护
 
 **把包月 AI 订阅 CLI 转成统一 OpenAI/Anthropic 兼容 API 的自托管网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "renefichtmueller/adaptive-llm-gateway 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 14 --> 20
     line [16, 15, 16, 17, 18, 19, 19]
 ```
 
-2026-11-06 16 → 2026-12-06 19（+3）
+2026-11-07 16 → 2026-12-07 19（+3）
 
 
 ---

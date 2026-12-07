@@ -45,12 +45,12 @@ AgentForce 是一个构建生产级 AI Agent 的 Python 框架：通过函数调
 ```mermaid
 xychart-beta
     title "aniketmaurya/Agents 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-06 27 → 2026-12-06 27（+0）
+2026-11-07 27 → 2026-12-07 27（+0）
 
 
 ---

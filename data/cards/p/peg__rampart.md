@@ -1,6 +1,6 @@
 # peg/rampart
 
-⭐ 93 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
+⭐ 94 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
 
 **本地模型编码 agent 的安全护栏：先审后放操作**
 
@@ -46,12 +46,12 @@ Rampart 面向在本地模型上运行的编码 agent：agent 读取文件、执
 ```mermaid
 xychart-beta
     title "peg/rampart 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 90 --> 94
-    line [91, 92, 93, 93]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 90 --> 95
+    line [91, 92, 93, 94]
 ```
 
-2026-11-06 91 → 2026-12-06 93（+2）
+2026-11-07 91 → 2026-12-07 94（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # axeldelafosse/stemgen
 
-⭐ 307 · Python · 推送 2026-08-22 · [GitHub](https://github.com/axeldelafosse/stemgen) · [官网](https://stemgen.dev) · 个人维护
+⭐ 308 · Python · 推送 2026-08-22 · [GitHub](https://github.com/axeldelafosse/stemgen) · [官网](https://stemgen.dev) · 个人维护
 
 **将任意音轨分离为四轨并生成 Stem 文件的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "axeldelafosse/stemgen 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 301 --> 308
-    line [302, 305, 306, 307, 307]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 301 --> 309
+    line [302, 305, 306, 307, 308]
 ```
 
-2026-11-06 302 → 2026-12-06 307（+5）
+2026-11-07 302 → 2026-12-07 308（+6）
 
 
 ---

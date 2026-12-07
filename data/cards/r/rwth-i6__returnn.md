@@ -1,6 +1,6 @@
 # rwth-i6/returnn
 
-⭐ 377 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/rwth-i6/returnn) · [官网](http://returnn.readthedocs.io/) · 组织维护
+⭐ 377 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/rwth-i6/returnn) · [官网](http://returnn.readthedocs.io/) · 组织维护
 
 **RWTH 大学的循环神经网络训练框架，面向 ASR/MT 研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rwth-i6/returnn 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 376 --> 378
     line [377, 377]
 ```
 
-2026-11-06 377 → 2026-12-06 377（+0）
+2026-11-07 377 → 2026-12-07 377（+0）
 
 
 ---

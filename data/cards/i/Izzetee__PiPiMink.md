@@ -1,6 +1,6 @@
 # Izzetee/PiPiMink
 
-⭐ 30 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Izzetee/PiPiMink) · 个人维护
+⭐ 30 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Izzetee/PiPiMink) · 个人维护
 
 **按用户自建基准路由 prompt 到最适 LLM 的 Go 代理服务**
 
@@ -46,12 +46,12 @@ Go 编写的 LLM 路由代理服务：每个聊天请求先经可配置的 meta-
 ```mermaid
 xychart-beta
     title "Izzetee/PiPiMink 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-07"]
     y-axis "stars" 28 --> 33
     line [32, 31, 29, 30, 30]
 ```
 
-2026-11-06 32 → 2026-12-06 30（-2）
+2026-11-07 32 → 2026-12-07 30（-2）
 
 
 ---

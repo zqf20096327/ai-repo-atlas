@@ -36,6 +36,18 @@
 
 > L1: # data_model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NguyenMinhDuc163/data_model 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-06 17 → 2026-12-07 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 low · 依据 README sha `20e33a823e39` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AgriciDaniel/dataforseo-agent
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AgriciDaniel/dataforseo-agent) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AgriciDaniel/dataforseo-agent) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
 **终端里的 SEO 问答 agent：自然语言查 DataForSEO 数据并出图表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/dataforseo-agent 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 16 --> 34
-    line [17, 22, 24, 26, 28, 29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 16 --> 35
+    line [17, 22, 24, 26, 28, 29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-18 17 → 2026-12-06 33（+16）
+2026-11-18 17 → 2026-12-07 34（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # rinbayconra1977/mit-institute-free-ai-api
 
-⭐ 877 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/rinbayconra1977/mit-institute-free-ai-api) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **声称由 MIT 提供的免费 OpenAI 兼容 API 网关，聚合多款模型**
 
@@ -11,7 +11,7 @@ README 声称由麻省理工学院 AI 研究所提供免费的 OpenAI 兼容 API
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

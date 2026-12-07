@@ -1,6 +1,6 @@
 # CS-Faith/reasonix-portakit
 
-⭐ 35 · PowerShell · MIT · 推送 2026-07-16 · [GitHub](https://github.com/CS-Faith/reasonix-portakit) · [官网](https://github.com/CS-Faith/reasonix-portakit) · 个人维护 · 中文 README
+⭐ 34 · PowerShell · MIT · 推送 2026-07-16 · [GitHub](https://github.com/CS-Faith/reasonix-portakit) · [官网](https://github.com/CS-Faith/reasonix-portakit) · 个人维护 · 中文 README
 
 **让 Reasonix AI 助手装进 U 盘跨电脑即插即用的便携工具箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CS-Faith/reasonix-portakit 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 34 --> 37
-    line [36, 35, 35]
+    x-axis ["2026-11-07", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 33 --> 37
+    line [36, 35, 34]
 ```
 
-2026-11-06 36 → 2026-12-06 35（-1）
+2026-11-07 36 → 2026-12-07 34（-2）
 
 
 ---

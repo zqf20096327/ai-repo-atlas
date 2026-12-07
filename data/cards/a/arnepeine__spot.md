@@ -1,6 +1,6 @@
 # arnepeine/spot
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arnepeine/spot) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/arnepeine/spot) · 个人维护
 
 **为开发/行业团队提供从自由文本生成有效结构化数据的微型语言模型**
 
@@ -41,6 +41,18 @@ SPOT 提出一类单一用途、输出带类型的微型语言模型（135M 参�
 > L17:  One tiny language model per output type. Free text in, valid typed data out, on any CPU.
 > L28: > **We propose a new class of language models: SPOTs, tiny micro experts that each do exactly one job.**
 > L61: |🧠|**Model** (learned)|A 135M expert, fine-tuned on the domain base, reads the text in any language and fills a few
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arnepeine/spot 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 32 --> 36
+    line [33, 35]
+```
+
+2026-12-06 33 → 2026-12-07 35（+2）
 
 
 ---

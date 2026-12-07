@@ -1,6 +1,6 @@
 # romantech/syntax-analyzer
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/romantech/syntax-analyzer) · [官网](https://syntax-analyzer.romantech.net) · 个人维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/romantech/syntax-analyzer) · [官网](https://syntax-analyzer.romantech.net) · 个人维护
 
 **面向英语学习者的英语句子句法分析与编辑 Web 应用**
 
@@ -45,12 +45,12 @@ React+TypeScript 编写的 Web 应用：输入英语句子后由自行微调的 
 ```mermaid
 xychart-beta
     title "romantech/syntax-analyzer 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-03", "2026-12-07"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 16, 17, 17]
 ```
 
-2026-11-06 15 → 2026-12-06 17（+2）
+2026-11-07 15 → 2026-12-07 17（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # aosama/astronomical
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
 **Apple Silicon 本地模型运行器：设定 RAM 上限、SSD 流式运行稀疏大模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aosama/astronomical 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 20 --> 30
-    line [21, 22, 23, 24, 27, 28, 29, 29]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 20 --> 32
+    line [21, 22, 23, 24, 27, 28, 29, 31]
 ```
 
-2026-11-06 21 → 2026-12-06 29（+8）
+2026-11-07 21 → 2026-12-07 31（+10）
 
 
 ---

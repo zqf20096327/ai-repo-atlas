@@ -41,6 +41,18 @@
 > L12: > Most open-source "deep research" demos chain opaque LLM loops that burn tokens, invent citations, and break silen
 > L71: - **3-Layer Citation Integrity** (SDYJ_Agents/utils/evidence.py): Relevance- and character-budgeted evidence select
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hwfengcs/VeriGraph 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-12-06 50 → 2026-12-07 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `deaf2f41b690` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ZipengWu365/TOMC
 
-⭐ 265 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
+⭐ 265 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**为 Codex、Claude Code 等 MCP 客户端提供上下文压缩与任务记忆**
+**为 MCP 客户端提供 CPU 端上下文压缩与任务记忆**
 
-以 MCP server 形式运行的任务记忆与上下文压缩工具：对用户交给它的历史记录按预算压缩，保留变更事实的最新值并附来源行，未确定的值标记 STATE?；笔记以 sqlite 存于本地 ~/.tomc。默认预算保留 80%（10K 内）至 60%（1M），不低于 1,024 token。限制包括：不缩减客户端自身的对话、短历史收益约 10–20%、基于词面匹配而非语义。提供 Claude Code 插件、Codex 安装器、源码部署与 Python API 四种接入方式，README 自述为 research preview。
+以 MCP server 形式提供的上下文压缩与任务记忆工具：对用户提交的历史对话按预算保留最新事实值（如框架从 Flask 多次迁移后仅返回最新值及出处行），并支持保存/召回个人笔记与离线自检。官方给出 Claude Code 插件与 Codex 安装包安装路径，其他 MCP 客户端经源码安装后用 setup 命令写入配置；作者声明未缩小助手当前聊天、短历史收益有限、匹配基于词面而非语义，且部分客户端未经验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 变更事实仅返回最新值并附来源行，未确定值标记 STATE?
-- 默认预算随历史长度滑动（80%→60%），含离线自测 144 题
-- 支持 Claude Code 插件、Codex 安装器、任意 MCP 客户端与 Python API
-- 本地 sqlite 存储，提供 forget_memory 与 erase-all 数据清除命令
+- prepare_context 压缩历史并保留变更事实的最新值与出处行
+- 以 MCP server 接入 Claude Code、Codex、Cursor、TRAE、WorkBuddy 等客户端
+- 离线自检（144 题、无模型调用）与 make reproduce 可复现路径
+- 笔记本地存储于 ~/.tomc/memory.sqlite3，支持按条或全部擦除
 
 ## 适用场景
 
-- 让 AI 助手在新会话中保留项目决策的最新版本
-- 压缩长项目聊天历史以减少模型请求输入
-- 在 Codex 与 Claude Code 之间共享已保存的任务笔记
+- 长项目对话换新会话时让助手直接拿到最新决策而非旧版本
+- 为长历史上下文按预算压缩以减少请求输入
+- 在 Codex 与 Claude Code 之间迁移并保留已保存笔记
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ZipengWu365/TOMC 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
     y-axis "stars" 198 --> 271
     line [204, 264, 265, 265]
 ```
 
-2026-11-06 204 → 2026-12-06 265（+61）
+2026-11-07 204 → 2026-12-07 265（+61）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `27a9dbc0ec49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e91b0892f600` · [字段定义](../../DATASET.md)*

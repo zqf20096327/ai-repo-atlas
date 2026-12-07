@@ -1,6 +1,6 @@
 # HugoRCD/nuxt-ui-chat
 
-⭐ 112 · Vue · 推送 2026-12-03 · [GitHub](https://github.com/HugoRCD/nuxt-ui-chat) · [官网](https://nuxt-ui-chat.hrcd.fr) · 个人维护
+⭐ 112 · Vue · 推送 2026-12-06 · [GitHub](https://github.com/HugoRCD/nuxt-ui-chat) · [官网](https://nuxt-ui-chat.hrcd.fr) · 个人维护
 
 **基于 Nuxt 与 Vercel AI SDK 的流式多模型 AI 聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HugoRCD/nuxt-ui-chat 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 111 --> 113
     line [112, 112]
 ```
 
-2026-11-06 112 → 2026-12-06 112（+0）
+2026-11-07 112 → 2026-12-07 112（+0）
 
 
 ---

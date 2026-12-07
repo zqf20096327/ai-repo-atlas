@@ -1,6 +1,6 @@
 # authzed/openagentprimitives
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/authzed/openagentprimitives) · [官网](openap.org) · 组织维护
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/authzed/openagentprimitives) · [官网](openap.org) · 组织维护
 
 **企业 AI agent 安全运行框架：动作级授权与提示注入防护**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "authzed/openagentprimitives 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-07"]
     y-axis "stars" 9 --> 17
     line [10, 14, 15, 16, 16]
 ```
 
-2026-11-06 10 → 2026-12-06 16（+6）
+2026-11-07 10 → 2026-12-07 16（+6）
 
 
 ---

@@ -46,12 +46,12 @@ Mahmmoud A. Mahdi 所著《From NLP to LLM: The Evolution of Language Intelligen
 ```mermaid
 xychart-beta
     title "qursaan/from-nlp-2-llm 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 9 --> 13
     line [10, 12, 12]
 ```
 
-2026-11-06 10 → 2026-12-06 12（+2）
+2026-11-07 10 → 2026-12-07 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Brhiza/sydf
 
-⭐ 20 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/Brhiza/sydf) · [官网](https://sydf.cc) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向普通用户的东方术数与西方占卜 Web 应用，带 AI 解读**
 

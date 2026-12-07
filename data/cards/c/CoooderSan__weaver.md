@@ -1,6 +1,6 @@
 # CoooderSan/weaver
 
-⭐ 7 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/CoooderSan/weaver) · 个人维护 · 中文 README
+⭐ 7 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/CoooderSan/weaver) · 个人维护 · 中文 README
 
 **自托管 agent 控制平面：管理版本、部署、运行与审计**
 
@@ -46,12 +46,12 @@ Weaver 是一个自托管的 agent 控制平面（Java + PostgreSQL + Node），
 ```mermaid
 xychart-beta
     title "CoooderSan/weaver 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-04 7 → 2026-12-06 7（+0）
+2026-12-04 7 → 2026-12-07 7（+0）
 
 
 ---

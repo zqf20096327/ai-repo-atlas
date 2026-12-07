@@ -1,6 +1,6 @@
 # lifeidle/Qwen4-35B-A3B-5090-Laptop-24GB
 
-⭐ 8 · Python · 推送 2026-12-04 · [GitHub](https://github.com/lifeidle/Qwen4-35B-A3B-5090-Laptop-24GB) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RTX 5090 笔记本 24GB 上本地部署 Qwen4-35B 的实测与启动脚本**
 

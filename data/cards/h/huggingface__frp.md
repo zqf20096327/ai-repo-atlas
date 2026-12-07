@@ -46,12 +46,12 @@ Fast Reverse Proxy（FRP）的 fork，运行在 Gradio Share Server 上以生成
 ```mermaid
 xychart-beta
     title "huggingface/frp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-12-04 183 → 2026-12-06 183（+0）
+2026-12-04 183 → 2026-12-07 183（+0）
 
 
 ---

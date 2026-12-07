@@ -1,6 +1,6 @@
 # CHSZLab/AgenticAlgorithmEngineering
 
-⭐ 184 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
+⭐ 186 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
 
 **把 AI Agent 变成算法工程优化者的 Claude Code/Codex 技能**
 
@@ -46,12 +46,12 @@ Agentic Algorithm Engineering（AAE）是一套方法论与其对应的 agent �
 ```mermaid
 xychart-beta
     title "CHSZLab/AgenticAlgorithmEngineering 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 23 --> 198
-    line [37, 67, 143, 161, 170, 176, 178, 179, 183, 184, 184]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 23 --> 200
+    line [37, 67, 143, 161, 170, 176, 178, 179, 183, 184, 186]
 ```
 
-2026-11-22 37 → 2026-12-06 184（+147）
+2026-11-22 37 → 2026-12-07 186（+149）
 
 
 ---

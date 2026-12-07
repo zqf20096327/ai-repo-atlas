@@ -1,6 +1,6 @@
 # tinovyatkin/amazon-bedrock-copilot-chat
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/tinovyatkin/amazon-bedrock-copilot-chat) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tinovyatkin/amazon-bedrock-copilot-chat) · 个人维护
 
 **把 Amazon Bedrock 模型接入 GitHub Copilot Chat 的 VSCode 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tinovyatkin/amazon-bedrock-copilot-chat 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-06 33 → 2026-12-06 33（+0）
+2026-11-07 33 → 2026-12-07 33（+0）
 
 
 ---

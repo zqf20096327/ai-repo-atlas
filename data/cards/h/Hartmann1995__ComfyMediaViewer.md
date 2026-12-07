@@ -1,6 +1,6 @@
 # Hartmann1995/ComfyMediaViewer
 
-⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Hartmann1995/ComfyMediaViewer) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Hartmann1995/ComfyMediaViewer) · 个人维护 · 中文 README
 
 **给 ComfyUI 出图目录做检索管理的桌面图库工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hartmann1995/ComfyMediaViewer 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
+    title "Hartmann1995/ComfyMediaViewer 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    line [4, 5, 6, 6]
 ```
 
-2026-12-03 4 → 2026-12-06 6（+2）
+2026-12-03 4 → 2026-12-07 6（+2）
 
 
 ---

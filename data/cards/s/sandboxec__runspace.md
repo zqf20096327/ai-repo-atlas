@@ -1,6 +1,6 @@
 # sandboxec/runspace
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Go · MIT · 推送 2026-10-22 · [GitHub](https://github.com/sandboxec/runspace) · [官网](https://runspace.sandbox.ec) · 组织维护
 
 **为人和 AI agent 提供基于 GitHub Codespaces 的一次性云端沙箱**
 
@@ -11,7 +11,7 @@ runspace 在一次性 GitHub Codespaces 中执行命令，使依赖安装、构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ runspace 在一次性 GitHub Codespaces 中执行命令，使依赖安装、构�
 ```mermaid
 xychart-beta
     title "sandboxec/runspace 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
-    y-axis "stars" 4 --> 10
-    line [8, 5, 9, 9]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 4 --> 11
+    line [8, 5, 9, 10]
 ```
 
-2026-10-31 8 → 2026-12-03 9（+1）
+2026-11-01 8 → 2026-12-07 10（+2）
 
 
 ---

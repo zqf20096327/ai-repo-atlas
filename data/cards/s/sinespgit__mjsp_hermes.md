@@ -40,6 +40,18 @@
 > L5: Desenvolvido no âmbito do programa **Startup.gov**, fruto de uma parceria estratégica entre o Ministério da Justiça 
 > L52: Core do sistema Hermes. Camada de backend com API REST, responsável por disponibilizaar as informações ao frontend,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sinespgit/mjsp_hermes 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aa829863ea97` · [字段定义](../../DATASET.md)*

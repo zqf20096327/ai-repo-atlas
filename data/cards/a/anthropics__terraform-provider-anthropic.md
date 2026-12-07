@@ -1,6 +1,6 @@
 # anthropics/terraform-provider-anthropic
 
-⭐ 52 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
+⭐ 57 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
 
 **Anthropic 官方 Terraform Provider：以代码管理 Claude 资源**
 
@@ -44,13 +44,13 @@ Anthropic 官方维护的 Terraform Provider，当前为公开 beta 版，用于
 
 ```mermaid
 xychart-beta
-    title "anthropics/terraform-provider-anthropic 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 32 --> 53
-    line [33, 52]
+    title "anthropics/terraform-provider-anthropic 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 31 --> 59
+    line [33, 52, 57]
 ```
 
-2026-12-05 33 → 2026-12-06 52（+19）
+2026-12-05 33 → 2026-12-07 57（+24）
 
 
 ---

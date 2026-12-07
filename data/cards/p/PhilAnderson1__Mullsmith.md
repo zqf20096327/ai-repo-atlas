@@ -1,6 +1,6 @@
 # PhilAnderson1/Mullsmith
 
-⭐ 4 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/PhilAnderson1/Mullsmith) · 个人维护
+⭐ 6 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/PhilAnderson1/Mullsmith) · 个人维护
 
 **自托管多用户 AI 助手：单 Go 可执行文件接入本地/云端模型**
 
@@ -39,6 +39,18 @@
 
 > L5: **A self-hosted web interface for AI models and tools.**
 > L31: and a running model server or supported hosted provider.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PhilAnderson1/Mullsmith 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-06 4 → 2026-12-07 6（+2）
 
 
 ---

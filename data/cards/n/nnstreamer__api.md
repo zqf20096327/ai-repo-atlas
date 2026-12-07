@@ -41,12 +41,12 @@ nnstreamer/api 提供 Machine Learning API 的源码仓库，包含 C++ 的 SNAP
 ```mermaid
 xychart-beta
     title "nnstreamer/api 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-06 29 → 2026-12-06 29（+0）
+2026-11-07 29 → 2026-12-07 29（+0）
 
 
 ---

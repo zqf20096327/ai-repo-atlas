@@ -1,6 +1,6 @@
 # AtomiJD/jdBasic
 
-⭐ 20 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/AtomiJD/jdBasic) · [官网](https://www.jdbasic.org) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AtomiJD/jdBasic) · [官网](https://www.jdbasic.org) · 个人维护
 
 **BASIC 解释器/编译器：内置数组、图形、本地 LLM 与 MCP 服务**
 
@@ -47,12 +47,12 @@ BASIC 语言的现代实现：字节码 VM 与 APL 风格数组向量化（IOTA/
 ```mermaid
 xychart-beta
     title "AtomiJD/jdBasic 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-03", "2026-12-07"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-06 19 → 2026-12-06 20（+1）
+2026-11-07 19 → 2026-12-07 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # geek-fun/sqlkit
 
-⭐ 314 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
+⭐ 314 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/geek-fun/sqlkit) · [官网](https://www.geekfun.club/products/sqlkit/) · 组织维护 · 中文 README
 
 **面向开发者的 AI SQL 客户端，支持 70+ 数据库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "geek-fun/sqlkit 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 307 --> 315
     line [308, 309, 310, 311, 312, 314, 314]
 ```
 
-2026-11-26 308 → 2026-12-06 314（+6）
+2026-11-26 308 → 2026-12-07 314（+6）
 
 
 ---

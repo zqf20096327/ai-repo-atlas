@@ -46,12 +46,12 @@ TokEval 是计算分词器内在质量指标的工具包，提供 tokenizer-anal
 ```mermaid
 xychart-beta
     title "cimeister/tokenizer-intrinsic-evals 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-06 58 → 2026-12-06 58（+0）
+2026-11-07 58 → 2026-12-07 58（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kuhung/minimax-h3-colab-workflow
 
-⭐ 7 · Jupyter Notebook · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kuhung/minimax-h3-colab-workflow) · [官网](https://kuhung.me) · 个人维护 · 中文 README
+⭐ 8 · Jupyter Notebook · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kuhung/minimax-h3-colab-workflow) · [官网](https://kuhung.me) · 个人维护 · 中文 README
 
 **在 Colab 单卡本地运行 MiniMax H3 视频/图像生成的 notebook 工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kuhung/minimax-h3-colab-workflow 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7, 7]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 7, 8]
 ```
 
-2026-11-27 3 → 2026-12-06 7（+4）
+2026-11-27 3 → 2026-12-07 8（+5）
 
 
 ---

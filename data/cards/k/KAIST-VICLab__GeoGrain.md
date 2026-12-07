@@ -1,6 +1,6 @@
 # KAIST-VICLab/GeoGrain
 
-⭐ 13 · 推送 2026-12-03 · [GitHub](https://github.com/KAIST-VICLab/GeoGrain) · [官网](https://kaist-viclab.github.io/GeoGrain_site) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向遥感小目标的粒度感知布局生成图像的论文代码仓库**
 

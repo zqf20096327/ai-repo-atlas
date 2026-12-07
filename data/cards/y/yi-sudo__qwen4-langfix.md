@@ -1,6 +1,6 @@
 # yi-sudo/qwen4-langfix
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/yi-sudo/qwen4-langfix) · 个人维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yi-sudo/qwen4-langfix) · 个人维护 · 中文 README
 
 **免训练修正 Qwen4-35B-A3B 非英文回答中的乱入字符**
 
@@ -39,6 +39,18 @@
 
 > L117: Requirements: SGLang with Qwen4 support (tested on commit `b69214f35e`, PR #55182) and the RadixArk/Qwen4-35B-A3B-
 > L154: - **Only for SGLang.** The correction depends on the hidden state, so it cannot be baked into GGUF weights as is. 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yi-sudo/qwen4-langfix 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-06 3 → 2026-12-07 7（+4）
 
 
 ---

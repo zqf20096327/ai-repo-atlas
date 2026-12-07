@@ -1,6 +1,6 @@
 # mobiledevloperlab/nimotecode
 
-⭐ 21 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护 · 中文 README
+⭐ 21 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护 · 中文 README
 
 **Android/iOS 移动 IDE：编辑器、SSH、Git 与 AI 编码代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mobiledevloperlab/nimotecode 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 14 --> 22
     line [15, 16, 17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-06 15 → 2026-12-06 21（+6）
+2026-11-07 15 → 2026-12-07 21（+6）
 
 
 ---

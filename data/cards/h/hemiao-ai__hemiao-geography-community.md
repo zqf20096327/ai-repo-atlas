@@ -42,6 +42,18 @@
 > L27: |AI 地理向导|接入自有模型后，可以免登录问地理概念、追问现象原因或请向导出题。课件中的「问 AI」会带上当前小节。|
 > L73: |`GEOGRAPHY_AI_BASE_URL`|兼容 OpenAI Chat Completions 接口的服务基地址，例如 `https://api.openai.com/v1`。应用会拼接 `/chat/completion
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hemiao-ai/hemiao-geography-community 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `b0c879542fce` · [字段定义](../../DATASET.md)*

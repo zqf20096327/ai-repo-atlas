@@ -1,6 +1,6 @@
 # hamish-mackie/sloop
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/hamish-mackie/sloop) · 个人维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/hamish-mackie/sloop) · 个人维护
 
 **Rust 编写的后台编码 agent 调度器：自动运行、审查并合并工单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hamish-mackie/sloop 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-16", "2026-12-06"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-07", "2026-11-16", "2026-12-07"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-06 22 → 2026-12-06 23（+1）
+2026-11-07 22 → 2026-12-07 24（+2）
 
 
 ---

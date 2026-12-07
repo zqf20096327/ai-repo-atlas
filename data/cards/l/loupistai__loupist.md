@@ -1,6 +1,6 @@
 # loupistai/loupist
 
-⭐ 83 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护 · 中文 README
+⭐ 85 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护 · 中文 README
 
 **面向投资者的开源 AI 研究桌面应用，本机保存研究记忆**
 
@@ -45,13 +45,13 @@ Loupist 是一个投资研究桌面应用（macOS Apple Silicon 与 Windows x64�
 
 ```mermaid
 xychart-beta
-    title "loupistai/loupist 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 0 --> 90
-    line [4, 6, 8, 9, 67, 78, 82, 83]
+    title "loupistai/loupist 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 0 --> 93
+    line [4, 6, 8, 9, 67, 78, 82, 83, 85]
 ```
 
-2026-11-25 4 → 2026-12-06 83（+79）
+2026-11-25 4 → 2026-12-07 85（+81）
 
 
 ---

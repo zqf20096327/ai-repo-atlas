@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Azure-Synapse-Retail-Recommender-Solution-Accelerator 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-06"]
+    x-axis ["2026-11-06", "2026-12-07"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-02 44 → 2026-12-06 44（+0）
+2026-11-06 44 → 2026-12-07 44（+0）
 
 
 ---

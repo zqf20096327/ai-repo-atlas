@@ -45,12 +45,12 @@ CCX（Community Code Extended）项目的 Go 实现：终端内的 AI 编程助�
 ```mermaid
 xychart-beta
     title "anton-abyzov/ccx-go 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

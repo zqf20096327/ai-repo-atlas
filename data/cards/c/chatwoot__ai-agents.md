@@ -1,6 +1,6 @@
 # chatwoot/ai-agents
 
-⭐ 165 · Ruby · MIT · 推送 2026-11-20 · [GitHub](https://github.com/chatwoot/ai-agents) · [官网](https://ai-agents.chatwoot.dev/) · 组织维护
+⭐ 165 · Ruby · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chatwoot/ai-agents) · [官网](https://ai-agents.chatwoot.dev/) · 组织维护
 
 **面向 Ruby 开发者的多 agent 工作流构建 SDK**
 
@@ -45,12 +45,12 @@ Provider 无关的 Ruby AI Agents SDK，用于构建多 agent 工作流：提供
 ```mermaid
 xychart-beta
     title "chatwoot/ai-agents 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
     y-axis "stars" 162 --> 166
     line [163, 164, 165, 165]
 ```
 
-2026-11-06 163 → 2026-12-06 165（+2）
+2026-11-07 163 → 2026-12-07 165（+2）
 
 
 ---

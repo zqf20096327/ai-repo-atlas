@@ -1,6 +1,6 @@
 # edwin-hao-ai/Awareness-Local
 
-⭐ 199 · JavaScript · MIT · 推送 2026-05-04 · [GitHub](https://github.com/edwin-hao-ai/Awareness-Local) · 个人维护 · 中文 README
+⭐ 201 · JavaScript · MIT · 推送 2026-05-04 · [GitHub](https://github.com/edwin-hao-ai/Awareness-Local) · 个人维护 · 中文 README
 
 **给 AI 编码代理的本地持久记忆 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edwin-hao-ai/Awareness-Local 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
-    y-axis "stars" 197 --> 200
-    line [199, 198, 199, 199]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
+    y-axis "stars" 197 --> 202
+    line [199, 198, 199, 201]
 ```
 
-2026-11-06 199 → 2026-12-06 199（+0）
+2026-11-07 199 → 2026-12-07 201（+2）
 
 
 ---

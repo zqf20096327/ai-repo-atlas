@@ -1,6 +1,6 @@
 # Aspirin0000/zhouli-translator
 
-⭐ 327 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Aspirin0000/zhouli-translator) · [官网](https://hehuzhouli.com/) · 个人维护 · 中文 README
+⭐ 327 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Aspirin0000/zhouli-translator) · [官网](https://hehuzhouli.com/) · 个人维护 · 中文 README
 
 **中文梗文案生成器：普通话↔周礼体双向翻译 Web 应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aspirin0000/zhouli-translator 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-25", "2026-12-06"]
+    title "Aspirin0000/zhouli-translator 星数(近 7 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-25", "2026-12-06", "2026-12-07"]
     y-axis "stars" 319 --> 328
-    line [320, 322, 324, 325, 326, 327]
+    line [320, 322, 324, 325, 326, 327, 327]
 ```
 
-2026-11-06 320 → 2026-12-06 327（+7）
+2026-11-07 320 → 2026-12-07 327（+7）
 
 
 ---

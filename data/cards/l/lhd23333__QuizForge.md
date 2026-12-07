@@ -1,6 +1,6 @@
 # lhd23333/QuizForge
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-10-05 · [GitHub](https://github.com/lhd23333/QuizForge) · 个人维护 · 中文 README
+⭐ 11 · Python · GPL-3.0 · 推送 2026-10-05 · [GitHub](https://github.com/lhd23333/QuizForge) · 个人维护 · 中文 README
 
 **给教师和学生的本地数学/物理题库管理与组卷工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lhd23333/QuizForge 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-06"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-08", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-08 10 → 2026-12-06 10（+0）
+2026-11-08 10 → 2026-12-07 11（+1）
 
 
 ---

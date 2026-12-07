@@ -1,6 +1,6 @@
 # IuCC123/CLIProxyAPI-Rust
 
-⭐ 39 · Rust · Unlicense · 推送 2026-10-13 · [GitHub](https://github.com/IuCC123/CLIProxyAPI-Rust) · 个人维护
+⭐ 40 · Rust · Unlicense · 推送 2026-10-13 · [GitHub](https://github.com/IuCC123/CLIProxyAPI-Rust) · 个人维护
 
 **把多家 AI 订阅账号聚合为一个兼容 API 的 Rust 单二进制网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IuCC123/CLIProxyAPI-Rust 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 36 --> 40
-    line [38, 37, 38, 37, 38, 39, 39]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 36 --> 41
+    line [38, 37, 38, 37, 38, 39, 40]
 ```
 
-2026-11-06 38 → 2026-12-06 39（+1）
+2026-11-07 38 → 2026-12-07 40（+2）
 
 
 ---

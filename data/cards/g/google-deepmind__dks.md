@@ -45,12 +45,12 @@ DeepMind 维护的 Python 包，实现 DKS 与 TAT 论文中的激活函数变�
 ```mermaid
 xychart-beta
     title "google-deepmind/dks 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-06 82 → 2026-12-06 82（+0）
+2026-11-07 82 → 2026-12-07 82（+0）
 
 
 ---

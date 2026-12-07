@@ -1,6 +1,6 @@
 # ricber/digital-agriculture-datasets
 
-⭐ 127 · GPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/ricber/digital-agriculture-datasets) · 个人维护
+⭐ 128 · GPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/ricber/digital-agriculture-datasets) · 个人维护
 
 **农业与野外机器人 AI 数据集策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ricber/digital-agriculture-datasets 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 117 --> 128
-    line [118, 123, 124, 125, 126, 127, 127]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 117 --> 129
+    line [118, 123, 124, 125, 126, 127, 128]
 ```
 
-2026-11-06 118 → 2026-12-06 127（+9）
+2026-11-07 118 → 2026-12-07 128（+10）
 
 
 ---

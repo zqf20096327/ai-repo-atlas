@@ -41,6 +41,18 @@ Home Assistant 自定义集成，通过设备追踪器或房间存在传感器�
 > L41: 6. **Enhances with AI** (optional) for natural, conversational announcements
 > L73: - Home Assistant 2024.1+
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mike-nott/smart-announcements 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `857f34fe79ff` · [字段定义](../../DATASET.md)*

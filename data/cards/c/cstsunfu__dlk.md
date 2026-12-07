@@ -1,6 +1,6 @@
 # cstsunfu/dlk
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/cstsunfu/dlk) · 个人维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cstsunfu/dlk) · 个人维护 · 中文 README
 
 **基于 PyTorch/Lightning 的任务导向深度学习一站式开发框架**
 
@@ -45,12 +45,12 @@ DLK 以 lightning 的 Trainer 为训练核心、intc 为 config 管理系统，�
 ```mermaid
 xychart-beta
     title "cstsunfu/dlk 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-06 24 → 2026-12-06 24（+0）
+2026-11-07 24 → 2026-12-07 24（+0）
 
 
 ---

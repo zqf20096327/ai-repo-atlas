@@ -1,6 +1,6 @@
 # georgeguimaraes/arcana
 
-⭐ 343 · Elixir · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/georgeguimaraes/arcana) · [官网](https://hexdocs.pm/arcana) · 个人维护
+⭐ 344 · Elixir · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/georgeguimaraes/arcana) · [官网](https://hexdocs.pm/arcana) · 个人维护
 
 **可嵌入 Elixir/Phoenix 应用的 RAG 库，含 agentic 流水线与仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgeguimaraes/arcana 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-05", "2026-12-07"]
     y-axis "stars" 340 --> 347
-    line [341, 344, 345, 346, 345, 343, 343]
+    line [341, 344, 345, 346, 345, 343, 344]
 ```
 
-2026-11-06 341 → 2026-12-06 343（+2）
+2026-11-07 341 → 2026-12-07 344（+3）
 
 
 ---

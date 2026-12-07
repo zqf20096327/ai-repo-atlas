@@ -1,6 +1,6 @@
 # NandhaKishorM/sthiti
 
-⭐ 150 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
+⭐ 160 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NandhaKishorM/sthiti) · [官网](https://sthiti.embedding.in) · 个人维护
 
 **持续学习知识注入库：逐条给语言模型添加事实且不遗忘**
 
@@ -44,13 +44,13 @@ Python 包，向已发布的 transformers 语言模型逐条注入新事实：�
 
 ```mermaid
 xychart-beta
-    title "NandhaKishorM/sthiti 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 37 --> 160
-    line [47, 112, 130, 150]
+    title "NandhaKishorM/sthiti 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 36 --> 171
+    line [47, 112, 130, 150, 160]
 ```
 
-2026-12-03 47 → 2026-12-06 150（+103）
+2026-12-03 47 → 2026-12-07 160（+113）
 
 
 ---

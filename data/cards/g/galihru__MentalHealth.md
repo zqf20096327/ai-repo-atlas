@@ -1,6 +1,6 @@
 # galihru/MentalHealth
 
-⭐ 24 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/galihru/MentalHealth) · [官网](https://galihru.github.io/MentalHealth/) · 个人维护
+⭐ 25 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/galihru/MentalHealth) · [官网](https://galihru.github.io/MentalHealth/) · 个人维护
 
 **基于面部表情的情绪检测应用与 npm 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "galihru/MentalHealth 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-12-06"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-12-07"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-06 22 → 2026-12-06 24（+2）
+2026-11-07 22 → 2026-12-07 25（+3）
 
 
 ---

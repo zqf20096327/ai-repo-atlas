@@ -1,6 +1,6 @@
 # ack00gar/FunGen
 
-⭐ 28 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/ack00gar/FunGen) · [官网](https://fungen.app) · 个人维护
+⭐ 29 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/ack00gar/FunGen) · [官网](https://fungen.app) · 个人维护
 
 **本地运行的 funscript 编辑器与 AI 生成器，支持设备直连播放**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ack00gar/FunGen 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 22 --> 29
-    line [23, 26, 27, 26, 28, 28]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 22 --> 30
+    line [23, 26, 27, 26, 28, 29]
 ```
 
-2026-11-06 23 → 2026-12-06 28（+5）
+2026-11-07 23 → 2026-12-07 29（+6）
 
 
 ---

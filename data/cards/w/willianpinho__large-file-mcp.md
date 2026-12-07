@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器，向 Claude Code、Claude Desktop、Cursor�
 ```mermaid
 xychart-beta
     title "willianpinho/large-file-mcp 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-06 18 → 2026-12-06 18（+0）
+2026-11-07 18 → 2026-12-07 18（+0）
 
 
 ---

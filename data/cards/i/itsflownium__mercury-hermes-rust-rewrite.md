@@ -1,6 +1,6 @@
 # itsflownium/mercury-hermes-rust-rewrite
 
-⭐ 36 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
 
 **跨平台桌面 AI 助手的原生 Rust 重写版，含持久记忆**
 
@@ -41,6 +41,18 @@
 > L3: A native rewrite of the Hermes Agent desktop app in Rust. The UI is Iced and the agent engine (turns, streaming, too
 > L78: - **Chat:**
 > L99: - **Voice:** dictation and voice conversation, recognized on this computer. macOS uses its own recognizer. Windows 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itsflownium/mercury-hermes-rust-rewrite 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-06 36 → 2026-12-07 36（+0）
 
 
 ---

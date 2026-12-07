@@ -1,6 +1,6 @@
 # GoDiao/dreamcoder
 
-⭐ 515 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/GoDiao/dreamcoder) · [官网](https://godiao.github.io/dreamcoder/) · 个人维护 · 中文 README
+⭐ 516 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/GoDiao/dreamcoder) · [官网](https://godiao.github.io/dreamcoder/) · 个人维护 · 中文 README
 
 **本地运行的多服务商 AI 编程工作台，管理 Claude Code 会话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GoDiao/dreamcoder 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 500 --> 516
-    line [501, 504, 505, 506, 507, 512, 513, 514, 515, 515]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 500 --> 517
+    line [501, 504, 505, 506, 507, 512, 513, 514, 515, 516]
 ```
 
-2026-11-06 501 → 2026-12-06 515（+14）
+2026-11-07 501 → 2026-12-07 516（+15）
 
 
 ---

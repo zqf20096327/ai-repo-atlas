@@ -45,12 +45,12 @@ IdeaMiner 用 LLM agent 生成并评估新颖科研问题，分两步运行：�
 ```mermaid
 xychart-beta
     title "InternScience/IdeaMiner 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-06 13 → 2026-12-06 13（+0）
+2026-11-07 13 → 2026-12-07 13（+0）
 
 
 ---

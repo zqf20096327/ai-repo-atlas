@@ -1,6 +1,6 @@
 # styles01/hermes-watch
 
-⭐ 25 · C++ · AGPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/styles01/hermes-watch) · [官网](https://github.com/NousResearch/hermes-agent) · 个人维护
+⭐ 26 · C++ · AGPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/styles01/hermes-watch) · [官网](https://github.com/NousResearch/hermes-agent) · 个人维护
 
 **给 AI agent 用户的语音遥控器：M5Stack 圆屏手表固件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "styles01/hermes-watch 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-25", "2026-12-06"]
-    y-axis "stars" 16 --> 26
-    line [17, 20, 21, 23, 24, 25, 25]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-25", "2026-12-07"]
+    y-axis "stars" 16 --> 27
+    line [17, 20, 21, 23, 24, 25, 26]
 ```
 
-2026-11-06 17 → 2026-12-06 25（+8）
+2026-11-07 17 → 2026-12-07 26（+9）
 
 
 ---

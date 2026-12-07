@@ -1,6 +1,6 @@
 # theneoai/awesome-skills
 
-⭐ 209 · JavaScript · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/theneoai/awesome-skills) · [官网](https://theneoai.github.io/awesome-skills) · 组织维护 · 中文 README
+⭐ 211 · JavaScript · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/theneoai/awesome-skills) · [官网](https://theneoai.github.io/awesome-skills) · 组织维护 · 中文 README
 
 **按专业领域组织的 956 个 AI 角色技能库（persona/tool/workflow）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "theneoai/awesome-skills 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 187 --> 211
-    line [189, 201, 202, 203, 204, 205, 206, 208, 209, 209]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 187 --> 213
+    line [189, 201, 202, 203, 204, 205, 206, 208, 209, 211]
 ```
 
-2026-11-06 189 → 2026-12-06 209（+20）
+2026-11-07 189 → 2026-12-07 211（+22）
 
 
 ---

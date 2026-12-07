@@ -45,12 +45,12 @@ TensorFlow eXtended（TFX）生态的共享基础库：为 TFX 组件及独立 T
 ```mermaid
 xychart-beta
     title "tensorflow/tfx-bsl 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-06 65 → 2026-12-06 65（+0）
+2026-11-07 65 → 2026-12-07 65（+0）
 
 
 ---

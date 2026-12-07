@@ -1,6 +1,6 @@
 # tuandm/verdict-cli
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/tuandm/verdict-cli) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/tuandm/verdict-cli) · 个人维护
 
 **为 AI 编码 agent 提供省 token 的浏览器验证 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tuandm/verdict-cli 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-07", "2026-11-13", "2026-12-07"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-06 20 → 2026-12-06 21（+1）
+2026-11-07 20 → 2026-12-07 22（+2）
 
 
 ---

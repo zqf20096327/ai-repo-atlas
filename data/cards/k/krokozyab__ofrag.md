@@ -47,12 +47,12 @@ MCP 服务器，为 Claude、OpenAI、Gemini 等 MCP 兼容 agent 提供对 Orac
 ```mermaid
 xychart-beta
     title "krokozyab/ofrag 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 14 --> 19
     line [15, 18, 18]
 ```
 
-2026-11-06 15 → 2026-12-06 18（+3）
+2026-11-07 15 → 2026-12-07 18（+3）
 
 
 ---

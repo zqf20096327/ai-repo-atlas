@@ -1,6 +1,6 @@
 # Clod/harnessed-llmwiki
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · 个人维护
 
 **本地优先的个人 LLM wiki：把文档整理成可阅读、可对话、带引证的知识库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Clod/harnessed-llmwiki 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-06"]
+    title "Clod/harnessed-llmwiki 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 23 --> 27
-    line [24, 25, 26]
+    line [24, 25, 26, 26]
 ```
 
-2026-11-29 24 → 2026-12-06 26（+2）
+2026-11-29 24 → 2026-12-07 26（+2）
 
 
 ---

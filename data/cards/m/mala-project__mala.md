@@ -1,6 +1,6 @@
 # mala-project/mala
 
-⭐ 104 · Python · BSD-3-Clause · 推送 2026-01-05 · [GitHub](https://github.com/mala-project/mala) · [官网](https://mala-project.github.io/mala/) · 组织维护
+⭐ 106 · Python · BSD-3-Clause · 推送 2026-01-05 · [GitHub](https://github.com/mala-project/mala) · [官网](https://mala-project.github.io/mala/) · 组织维护
 
 **用机器学习生成 DFT 代理模型的材料模拟框架**
 
@@ -44,12 +44,12 @@ MALA 是一个开源 Python 包，基于第一性原理数据训练机器学习�
 ```mermaid
 xychart-beta
     title "mala-project/mala 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    x-axis ["2026-11-07", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 102 --> 107
+    line [103, 104, 106]
 ```
 
-2026-11-06 103 → 2026-12-06 104（+1）
+2026-11-07 103 → 2026-12-07 106（+3）
 
 
 ---

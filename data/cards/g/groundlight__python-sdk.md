@@ -44,12 +44,12 @@ Groundlight 公司的官方 Python SDK，用于接入其计算机视觉服务：
 ```mermaid
 xychart-beta
     title "groundlight/python-sdk 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-06 57 → 2026-12-06 57（+0）
+2026-11-07 57 → 2026-12-07 57（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TuGraph-family/chat2graph
 
-⭐ 432 · Python · Apache-2.0 · 推送 2026-03-04 · [GitHub](https://github.com/TuGraph-family/chat2graph) · [官网](https://chat2graph.vercel.app) · 组织维护 · 中文 README
+⭐ 433 · Python · Apache-2.0 · 推送 2026-03-04 · [GitHub](https://github.com/TuGraph-family/chat2graph) · [官网](https://chat2graph.vercel.app) · 组织维护 · 中文 README
 
 **图原生的 Agentic 系统：以图谱+AI 构建智能体应用**
 
@@ -45,12 +45,12 @@ Chat2Graph 自称 Graph Native Agentic System，以 agent 为蓝图探索“图 
 ```mermaid
 xychart-beta
     title "TuGraph-family/chat2graph 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 429 --> 433
-    line [430, 431, 430, 431, 432, 432]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 429 --> 434
+    line [430, 431, 430, 431, 432, 433]
 ```
 
-2026-11-06 430 → 2026-12-06 432（+2）
+2026-11-07 430 → 2026-12-07 433（+3）
 
 
 ---

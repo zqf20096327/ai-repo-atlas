@@ -1,6 +1,6 @@
 # negoziator/ai-commit
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/negoziator/ai-commit) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/negoziator/ai-commit) · 个人维护
 
 **给开发者的 CLI 工具：用 LLM 生成 git 提交信息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "negoziator/ai-commit 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ashtonckj/Purrrfessorrr-Slothhh
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ashtonckj/Purrrfessorrr-Slothhh) · [官网](https://dev.to/ashtonckj/we-built-a-pixel-art-office-where-five-cats-do-your-data-analysis-while-a-sloth-naps-2mld) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **像素风本地数据分析应用：上传数据集自动完成探查、清洗与可视化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

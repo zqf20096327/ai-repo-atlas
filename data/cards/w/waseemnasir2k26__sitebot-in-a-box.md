@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "waseemnasir2k26/sitebot-in-a-box 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 9 --> 14
-    line [10, 12, 13, 13]
+    title "waseemnasir2k26/sitebot-in-a-box 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-01 10 → 2026-12-06 13（+3）
+2026-11-02 12 → 2026-12-07 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # fmind/mlops-python-package
 
-⭐ 1,424 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fmind/mlops-python-package) · [官网](https://fmind.github.io/mlops-python-package/) · 个人维护
+⭐ 1,424 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fmind/mlops-python-package) · [官网](https://fmind.github.io/mlops-python-package/) · 个人维护
 
 **面向 MLOps 工程师的 Python 包模板与课程配套参考实现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fmind/mlops-python-package 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 1418 --> 1425
     line [1419, 1421, 1420, 1421, 1422, 1423, 1424, 1424]
 ```
 
-2026-11-06 1,419 → 2026-12-06 1,424（+5）
+2026-11-07 1,419 → 2026-12-07 1,424（+5）
 
 
 ---

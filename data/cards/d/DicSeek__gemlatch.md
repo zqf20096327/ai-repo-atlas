@@ -1,6 +1,6 @@
 # DicSeek/gemlatch
 
-⭐ 59 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
+⭐ 74 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
 **把 Gemini 网页端变成本地编码代理与宿主代理的省额子代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DicSeek/gemlatch 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 9 --> 63
-    line [13, 26, 42, 49, 59]
+    title "DicSeek/gemlatch 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 7 --> 80
+    line [13, 26, 42, 49, 59, 74]
 ```
 
-2026-12-02 13 → 2026-12-06 59（+46）
+2026-12-02 13 → 2026-12-07 74（+61）
 
 
 ---

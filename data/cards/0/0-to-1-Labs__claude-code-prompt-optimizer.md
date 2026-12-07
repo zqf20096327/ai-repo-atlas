@@ -1,6 +1,6 @@
 # 0-to-1-Labs/claude-code-prompt-optimizer
 
-⭐ 51 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/0-to-1-Labs/claude-code-prompt-optimizer) · 组织维护
+⭐ 53 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/0-to-1-Labs/claude-code-prompt-optimizer) · 组织维护
 
 **Claude Code 钩子：把简短提示词扩写为结构化指令**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "0-to-1-Labs/claude-code-prompt-optimizer 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 47 --> 52
-    line [48, 50, 51, 51]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 47 --> 54
+    line [48, 50, 51, 53]
 ```
 
-2026-11-06 48 → 2026-12-06 51（+3）
+2026-11-07 48 → 2026-12-07 53（+5）
 
 
 ---

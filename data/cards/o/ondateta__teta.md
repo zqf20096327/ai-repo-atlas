@@ -1,6 +1,6 @@
 # ondateta/teta
 
-⭐ 42 · Dart · AGPL-3.0 · 推送 2025-12-10 · [GitHub](https://github.com/ondateta/teta) · [官网](https://teta.so) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **开源 AI 应用构建器：用描述生成移动应用（macOS）**
 
@@ -11,7 +11,7 @@ Teta 是开源的 AI 驱动应用构建器，用户通过描述来构建移动�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

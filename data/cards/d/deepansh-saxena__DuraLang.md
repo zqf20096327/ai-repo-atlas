@@ -1,6 +1,6 @@
 # deepansh-saxena/DuraLang
 
-⭐ 30 · Python · MIT · 推送 2026-04-01 · [GitHub](https://github.com/deepansh-saxena/DuraLang) · [官网](https://pypi.org/project/duralang/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-04-01 · [GitHub](https://github.com/deepansh-saxena/DuraLang) · [官网](https://pypi.org/project/duralang/) · 个人维护
 
 **给 LangChain agent 加持久化执行层的装饰器库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepansh-saxena/DuraLang 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 28 --> 31
+    line [30, 29]
 ```
 
-2026-11-06 30 → 2026-12-06 30（+0）
+2026-11-07 30 → 2026-12-07 29（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # liulingfei-1/deepseek-harness-ios
 
-⭐ 18 · Swift · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/liulingfei-1/deepseek-harness-ios) · 个人维护 · 中文 README
+⭐ 19 · Swift · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/liulingfei-1/deepseek-harness-ios) · 个人维护 · 中文 README
 
 **iPhone 原生 DeepSeek Harness Agent 客户端：BYOK 推理+本机工具执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liulingfei-1/deepseek-harness-ios 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 10 --> 19
-    line [11, 14, 16, 17, 18, 18]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 10 --> 20
+    line [11, 14, 16, 17, 18, 19]
 ```
 
-2026-11-06 11 → 2026-12-06 18（+7）
+2026-11-07 11 → 2026-12-07 19（+8）
 
 
 ---

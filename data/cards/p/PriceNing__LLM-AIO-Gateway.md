@@ -1,6 +1,6 @@
 # PriceNing/LLM-AIO-Gateway
 
-⭐ 45 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/PriceNing/LLM-AIO-Gateway) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PriceNing/LLM-AIO-Gateway) · 个人维护 · 中文 README
 
 **统一 LLM API 网关：多协议代理多提供商并注入视觉能力**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "PriceNing/LLM-AIO-Gateway 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-06 45 → 2026-12-06 45（+0）
+2026-11-07 45 → 2026-12-07 45（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # donk569/blender-ai-character-skill
 
-⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/donk569/blender-ai-character-skill) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/donk569/blender-ai-character-skill) · 个人维护 · 中文 README
 
 **给 AI 助手用的 Blender 角色流水线：图→模型→骨架→动画**
 
@@ -40,6 +40,18 @@
 > L3: > 给 AI 助手用的 Blender 角色流水线：**角色图 → 模型 → 骨架 → 动画**，每个阶段强制停下来让人确认。
 > L14: - **随便什么图生 3D**：自带通道、任意命令行工具（Tripo / Meshy / 混元 / 自建）、任意 Python 钩子、或者你已有的模型文件。
 > L64: **每个阶段必须停下来让用户看，确认后才能进下一阶段。** 一次性跑完三段再给结果，等于让人在错误的模型上雕刻。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "donk569/blender-ai-character-skill 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-06 11 → 2026-12-07 14（+3）
 
 
 ---

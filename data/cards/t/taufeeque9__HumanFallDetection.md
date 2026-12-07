@@ -1,6 +1,6 @@
 # taufeeque9/HumanFallDetection
 
-⭐ 357 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/taufeeque9/HumanFallDetection) · 组织维护
+⭐ 358 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/taufeeque9/HumanFallDetection) · 组织维护
 
 **多摄像头多人跌倒检测器：姿态估计+LSTM 实时判定跌倒**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taufeeque9/HumanFallDetection 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-07"]
     y-axis "stars" 353 --> 359
-    line [354, 356, 357, 358, 357, 356, 357, 357]
+    line [354, 356, 357, 358, 357, 356, 357, 358]
 ```
 
-2026-11-06 354 → 2026-12-06 357（+3）
+2026-11-07 354 → 2026-12-07 358（+4）
 
 
 ---

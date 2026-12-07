@@ -1,6 +1,6 @@
 # IsoNet-cryoET/IsoNet2
 
-⭐ 40 · Python · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/IsoNet-cryoET/IsoNet2) · [官网](https://doi.org/10.64898/2025.12.09.693325) · 组织维护
+⭐ 40 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/IsoNet-cryoET/IsoNet2) · [官网](https://doi.org/10.64898/2025.12.09.693325) · 组织维护
 
 **冷冻电子断层成像的深度学习校正工具，供结构生物学研究者使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IsoNet-cryoET/IsoNet2 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-06 40 → 2026-12-06 40（+0）
+2026-11-07 40 → 2026-12-07 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hanbinhsh/SD-LoRA-Manager
 
-⭐ 39 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hanbinhsh/SD-LoRA-Manager) · 个人维护 · 中文 README
+⭐ 39 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hanbinhsh/SD-LoRA-Manager) · 个人维护 · 中文 README
 
 **给本地 SD 用户整理 LoRA 模型与找回生成图的 Windows 桌面工具**
 
@@ -47,12 +47,12 @@ Windows 桌面应用（Qt 构建），用于整理本地 Stable Diffusion 模型
 ```mermaid
 xychart-beta
     title "hanbinhsh/SD-LoRA-Manager 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-07"]
     y-axis "stars" 32 --> 40
     line [33, 34, 35, 37, 38, 39, 39]
 ```
 
-2026-11-06 33 → 2026-12-06 39（+6）
+2026-11-07 33 → 2026-12-07 39（+6）
 
 
 ---

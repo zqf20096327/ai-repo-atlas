@@ -1,6 +1,6 @@
 # sorena-ai/LeagueAiCoach
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/sorena-ai/LeagueAiCoach) · [官网](https://Sensii.gg) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/sorena-ai/LeagueAiCoach) · [官网](https://Sensii.gg) · 组织维护
 
 **给 LOL 玩家的语音 AI 教练服务：截图+语音提问，返回语音建议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sorena-ai/LeagueAiCoach 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 10（-1）
 
 
 ---

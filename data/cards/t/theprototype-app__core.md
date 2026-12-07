@@ -1,6 +1,6 @@
 # theprototype-app/core
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/theprototype-app/core) · [官网](https://theprototype.app) · 组织维护
+⭐ 39 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/theprototype-app/core) · [官网](https://theprototype.app) · 组织维护
 
 **浏览器内多人协作 3D 原型编辑器，P2P 无后端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "theprototype-app/core 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-20", "2026-12-07"]
     y-axis "stars" 33 --> 40
     line [34, 36, 37, 38, 39, 39]
 ```
 
-2026-11-06 34 → 2026-12-06 39（+5）
+2026-11-07 34 → 2026-12-07 39（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # greedygains/omniget-mcp-server
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/greedygains/omniget-mcp-server) · 组织维护
+⭐ 12 · Rust · GPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/greedygains/omniget-mcp-server) · 组织维护
 
 **给 AI Agent 提供社交/网页/PDF 内容提取的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "greedygains/omniget-mcp-server 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-10", "2026-11-19", "2026-12-06"]
-    y-axis "stars" 5 --> 12
-    line [6, 10, 11, 11]
+    x-axis ["2026-11-06", "2026-11-10", "2026-11-19", "2026-12-07"]
+    y-axis "stars" 5 --> 13
+    line [6, 10, 11, 12]
 ```
 
-2026-10-31 6 → 2026-12-06 11（+5）
+2026-11-06 6 → 2026-12-07 12（+6）
 
 
 ---

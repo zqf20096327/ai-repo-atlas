@@ -1,6 +1,6 @@
 # pyrate-llama/hermes-ui
 
-⭐ 205 · HTML · MIT · 推送 2026-06-30 · [GitHub](https://github.com/pyrate-llama/hermes-ui) · 个人维护 · 中文 README
+⭐ 206 · HTML · MIT · 推送 2026-06-30 · [GitHub](https://github.com/pyrate-llama/hermes-ui) · 个人维护 · 中文 README
 
 **Hermes Agent 的 Web 控制台：聊天、监控与技能管理的单文件界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pyrate-llama/hermes-ui 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 203 --> 206
-    line [204, 205, 204, 205, 205]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 203 --> 207
+    line [204, 205, 204, 205, 206]
 ```
 
-2026-11-06 204 → 2026-12-06 205（+1）
+2026-11-07 204 → 2026-12-07 206（+2）
 
 
 ---

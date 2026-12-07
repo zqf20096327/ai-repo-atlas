@@ -1,6 +1,6 @@
 # hometrix/SplashMonitor
 
-⭐ 33 · Swift · MIT · 推送 2026-11-17 · [GitHub](https://github.com/hometrix/SplashMonitor) · 个人维护
+⭐ 34 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hometrix/SplashMonitor) · 个人维护
 
 **面向 Apple Silicon 上 Splash 本地推理引擎的原生 macOS 监控与管理桌面应用**
 
@@ -45,12 +45,12 @@ SwiftUI 编写的 macOS 菜单栏/桌面应用，为 Inco AI 的 Splash 本地�
 ```mermaid
 xychart-beta
     title "hometrix/SplashMonitor 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 24 --> 34
-    line [25, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 24 --> 35
+    line [25, 30, 31, 32, 33, 34]
 ```
 
-2026-11-06 25 → 2026-12-06 33（+8）
+2026-11-07 25 → 2026-12-07 34（+9）
 
 
 ---

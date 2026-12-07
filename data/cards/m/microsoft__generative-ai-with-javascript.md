@@ -1,6 +1,6 @@
 # microsoft/generative-ai-with-javascript
 
-⭐ 1,297 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/generative-ai-with-javascript) · [官网](https://microsoft.github.io/generative-ai-with-javascript/) · 组织维护
+⭐ 1,297 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/generative-ai-with-javascript) · [官网](https://microsoft.github.io/generative-ai-with-javascript/) · 组织维护
 
 **微软出品的 JavaScript 生成式 AI 入门课程（8 课）**
 
@@ -45,12 +45,12 @@ Microsoft 维护的面向 JavaScript 开发者的生成式 AI 教学课程，以
 ```mermaid
 xychart-beta
     title "microsoft/generative-ai-with-javascript 星数(近 13 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07"]
     y-axis "stars" 1285 --> 1298
     line [1286, 1293, 1294, 1295, 1293, 1292, 1291, 1292, 1293, 1295, 1296, 1297, 1297]
 ```
 
-2026-11-06 1,286 → 2026-12-06 1,297（+11）
+2026-11-07 1,286 → 2026-12-07 1,297（+11）
 
 
 ---

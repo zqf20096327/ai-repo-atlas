@@ -1,6 +1,6 @@
 # inspektor-gadget/ig-mcp-server
 
-⭐ 28 · Go · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/inspektor-gadget/ig-mcp-server) · [官网](https://inspektor-gadget.io) · 组织维护
+⭐ 29 · Go · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/inspektor-gadget/ig-mcp-server) · [官网](https://inspektor-gadget.io) · 组织维护
 
 **把 Inspektor Gadget eBPF 内核遥测接入 LLM 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inspektor-gadget/ig-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-06 28 → 2026-12-06 28（+0）
+2026-11-07 28 → 2026-12-07 29（+1）
 
 
 ---

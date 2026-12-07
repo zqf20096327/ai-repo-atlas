@@ -1,6 +1,6 @@
 # devopam/MCPg
 
-⭐ 15 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/devopam/MCPg) · [官网](https://devopam.github.io/MCPg/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/devopam/MCPg) · [官网](https://devopam.github.io/MCPg/) · 个人维护
 
 **面向 AI agent 的 PostgreSQL MCP 服务器，279 个工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devopam/MCPg 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-07", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-06 14 → 2026-12-06 15（+1）
+2026-11-07 14 → 2026-12-07 16（+2）
 
 
 ---

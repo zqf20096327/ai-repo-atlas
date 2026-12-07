@@ -1,6 +1,6 @@
 # cosmos-droid117/Run-AI-Locally
 
-⭐ 7 · MIT · 推送 2026-10-24 · [GitHub](https://github.com/cosmos-droid117/Run-AI-Locally) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线运行大模型的入门指南与硬件选型工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

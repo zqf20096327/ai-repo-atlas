@@ -1,6 +1,6 @@
 # Comet-zzz/CheckPause
 
-⭐ 130 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Comet-zzz/CheckPause) · [官网](https://checkpause.com) · 个人维护 · 中文 README
+⭐ 177 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Comet-zzz/CheckPause) · [官网](https://checkpause.com) · 个人维护 · 中文 README
 
 **面向棋手的桌面国际象棋工具，LLM 解读引擎数据辅助复盘**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Comet-zzz/CheckPause 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-06"]
-    y-axis "stars" 119 --> 131
-    line [120, 130]
+    title "Comet-zzz/CheckPause 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 115 --> 182
+    line [120, 130, 177]
 ```
 
-2026-11-27 120 → 2026-12-06 130（+10）
+2026-11-27 120 → 2026-12-07 177（+57）
 
 
 ---

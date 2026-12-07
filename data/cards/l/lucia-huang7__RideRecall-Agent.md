@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucia-huang7/RideRecall-Agent 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 14 --> 42
-    line [16, 19, 40, 40]
+    title "lucia-huang7/RideRecall-Agent 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 17 --> 42
+    line [19, 40, 40]
 ```
 
-2026-11-01 16 → 2026-12-06 40（+24）
+2026-11-02 19 → 2026-12-07 40（+21）
 
 
 ---

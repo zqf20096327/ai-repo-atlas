@@ -1,6 +1,6 @@
 # atrislabs/atris
 
-⭐ 72 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
+⭐ 72 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
 
 **把仓库变成 agent 工作区的 CLI：给 agent 团队提供共享记忆与验证流程**
 
@@ -47,12 +47,12 @@ atris 是一个 npm 安装的 CLI 工具，将任意仓库转化为 agent 可操
 ```mermaid
 xychart-beta
     title "atrislabs/atris 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-03", "2026-12-07"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-11-06 71 → 2026-12-06 72（+1）
+2026-11-07 71 → 2026-12-07 72（+1）
 
 
 ---

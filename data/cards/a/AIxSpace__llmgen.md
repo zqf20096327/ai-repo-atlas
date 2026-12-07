@@ -1,6 +1,6 @@
 # AIxSpace/llmgen
 
-⭐ 4 · Zig · 推送 2026-10-21 · [GitHub](https://github.com/AIxSpace/llmgen) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Zig+CUDA 从零实现的本地 LLM 推理引擎，不依赖 PyTorch**
 

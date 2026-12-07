@@ -1,6 +1,6 @@
 # muhammadalicusit56-glitch/otto-cognitive-nudge
 
-⭐ 142 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/muhammadalicusit56-glitch/otto-cognitive-nudge) · 个人维护
+⭐ 142 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/muhammadalicusit56-glitch/otto-cognitive-nudge) · 个人维护
 
 **从消息中识别承诺并跟踪兑现的认知承诺引擎，供个人与团队使用**
 
@@ -46,12 +46,12 @@ EchoPact 监听用户经授权的通讯消息（邮件、聊天、任务板）�
 ```mermaid
 xychart-beta
     title "muhammadalicusit56-glitch/otto-cognitive-nudge 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-14", "2026-12-07"]
     y-axis "stars" 134 --> 143
     line [135, 140, 141, 142, 142]
 ```
 
-2026-11-06 135 → 2026-12-06 142（+7）
+2026-11-07 135 → 2026-12-07 142（+7）
 
 
 ---

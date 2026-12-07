@@ -1,6 +1,6 @@
 # traccia-ai/traccia-py
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
+⭐ 148 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
 
 **给 AI Agent 团队提供追踪、评测与运行时治理的 OpenTelemetry SDK**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "traccia-ai/traccia-py 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 126 --> 147
-    line [127, 133, 134, 136, 146]
+    title "traccia-ai/traccia-py 星数(近 6 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 125 --> 150
+    line [127, 133, 134, 136, 146, 148]
 ```
 
-2026-11-06 127 → 2026-12-06 146（+19）
+2026-11-07 127 → 2026-12-07 148（+21）
 
 
 ---

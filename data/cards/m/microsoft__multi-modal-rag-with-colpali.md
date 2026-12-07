@@ -1,6 +1,6 @@
 # microsoft/multi-modal-rag-with-colpali
 
-⭐ 27 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/multi-modal-rag-with-colpali) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/multi-modal-rag-with-colpali) · 组织维护
 
 **面向企业的视觉文档 RAG 部署加速器（AKS + ColPali）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/multi-modal-rag-with-colpali 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-06"]
+    title "microsoft/multi-modal-rag-with-colpali 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-07"]
     y-axis "stars" 23 --> 28
-    line [27, 24, 27, 27]
+    line [24, 27, 27]
 ```
 
-2026-11-02 27 → 2026-12-06 27（+0）
+2026-11-06 24 → 2026-12-07 27（+3）
 
 
 ---

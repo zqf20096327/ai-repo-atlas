@@ -1,6 +1,6 @@
 # elgorro/aiquila
 
-⭐ 41 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
+⭐ 41 · PHP · MIT · 推送 2026-12-06 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
 
 **让 AI 助手安全读写自托管 Nextcloud 数据的 MCP 服务器与应用**
 
@@ -46,12 +46,12 @@ AIquila 由三个可独立使用的组件组成：MCP 服务器提供 402 个工
 ```mermaid
 xychart-beta
     title "elgorro/aiquila 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-13", "2026-11-15", "2026-12-07"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-11-06 39 → 2026-12-06 41（+2）
+2026-11-07 39 → 2026-12-07 41（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Azure-Samples/serverless-chat-langchainjs
 
-⭐ 869 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
+⭐ 870 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
 
 **Azure 官方的 Serverless RAG 聊天应用示例模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/serverless-chat-langchainjs 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-12-07"]
     y-axis "stars" 863 --> 871
-    line [864, 867, 868, 870, 869, 869]
+    line [864, 867, 868, 870, 869, 870]
 ```
 
-2026-11-06 864 → 2026-12-06 869（+5）
+2026-11-07 864 → 2026-12-07 870（+6）
 
 
 ---

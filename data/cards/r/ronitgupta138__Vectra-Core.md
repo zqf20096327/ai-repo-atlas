@@ -1,6 +1,6 @@
 # ronitgupta138/Vectra-Core
 
-⭐ 65 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ronitgupta138/Vectra-Core) · 个人维护
+⭐ 65 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ronitgupta138/Vectra-Core) · 个人维护
 
 **Java 21 实现的内存向量搜索引擎与 HNSW ANN 图索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ronitgupta138/Vectra-Core 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-11-06 64 → 2026-12-06 65（+1）
+2026-11-07 64 → 2026-12-07 65（+1）
 
 
 ---

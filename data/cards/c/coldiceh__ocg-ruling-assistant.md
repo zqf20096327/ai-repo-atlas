@@ -1,6 +1,6 @@
 # coldiceh/ocg-ruling-assistant
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/coldiceh/ocg-ruling-assistant) · [官网](https://tcg-ruling-assistant.vercel.app/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/coldiceh/ocg-ruling-assistant) · [官网](https://tcg-ruling-assistant.vercel.app/) · 个人维护 · 中文 README
 
 **面向 OCG 玩家的游戏王裁定问答助手（检索+RAG）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "coldiceh/ocg-ruling-assistant 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-07"]
     y-axis "stars" 12 --> 18
     line [13, 16, 17, 16, 16]
 ```
 
-2026-11-06 13 → 2026-12-06 16（+3）
+2026-11-07 13 → 2026-12-07 16（+3）
 
 
 ---

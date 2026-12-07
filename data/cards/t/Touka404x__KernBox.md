@@ -1,6 +1,6 @@
 # Touka404x/KernBox
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Touka404x/KernBox) · 个人维护 · 中文 README
+⭐ 6 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Touka404x/KernBox) · 个人维护 · 中文 README
 
 **给已 Root 安卓机提供内核级 Work Profile 零漏流隔离沙盒**
 
@@ -39,6 +39,18 @@
 
 > L29: **KernBox 在 Android 原生 Work Profile（如 User 10）边界实施内核级强隔离**，让一台手机同时拥有 **User 0 日常主空间** 与 **User 10 独立洁净工作空间**，且具备三项硬
 > L32: - **原生 AI-Agent 交付（零手工复制 Prompt）**：仓库内置 `AGENTS.md`、`CLAUDE.md` 与便携技能 `skills/kernbox-operator/SKILL.md`。克隆仓库连上 ADB
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Touka404x/KernBox 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-06 5 → 2026-12-07 6（+1）
 
 
 ---

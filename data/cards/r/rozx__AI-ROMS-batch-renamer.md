@@ -1,6 +1,6 @@
 # rozx/AI-ROMS-batch-renamer
 
-⭐ 12 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/rozx/AI-ROMS-batch-renamer) · [官网](https://github.com/rozx/AI-ROMS-batch-renamer) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-09-02 · [GitHub](https://github.com/rozx/AI-ROMS-batch-renamer) · [官网](https://github.com/rozx/AI-ROMS-batch-renamer) · 个人维护 · 中文 README
 
 **ROM 批量重命名工具：本地数据库与 AI 辅助整理游戏文件名**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rozx/AI-ROMS-batch-renamer 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-06 12 → 2026-12-06 12（+0）
+2026-11-07 12 → 2026-12-07 13（+1）
 
 
 ---

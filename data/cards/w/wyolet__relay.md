@@ -1,6 +1,6 @@
 # wyolet/relay
 
-⭐ 31 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/wyolet/relay) · [官网](https://docs.wyolet.com) · 组织维护
+⭐ 31 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/wyolet/relay) · [官网](https://docs.wyolet.com) · 组织维护
 
 **自托管 LLM 网关：统一端点路由多家提供商并管理密钥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wyolet/relay 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 28 --> 32
     line [29, 31, 31]
 ```
 
-2026-11-06 29 → 2026-12-06 31（+2）
+2026-11-07 29 → 2026-12-07 31（+2）
 
 
 ---

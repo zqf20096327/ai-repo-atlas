@@ -1,6 +1,6 @@
 # Anionex/qwen4-hybrid-mlx
 
-⭐ 6 · Metal · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Anionex/qwen4-hybrid-mlx) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上合并并运行 Qwen4-35B-A3B 的推理调优项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

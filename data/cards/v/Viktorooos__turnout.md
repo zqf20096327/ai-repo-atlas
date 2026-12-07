@@ -1,6 +1,6 @@
 # Viktorooos/turnout
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Viktorooos/turnout) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Viktorooos/turnout) · 个人维护
 
 **为 Claude Code 用户将提示路由到合适的位置、模型与投入并统计节省**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Viktorooos/turnout 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
+    x-axis ["2026-12-02", "2026-12-07"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-02 4 → 2026-12-06 4（+0）
+2026-12-02 4 → 2026-12-07 4（+0）
 
 
 ---

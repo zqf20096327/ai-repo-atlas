@@ -1,6 +1,6 @@
 # EricRollei/Krea2_ComfyUI_Advanced
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/EricRollei/Krea2_ComfyUI_Advanced) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRollei/Krea2_ComfyUI_Advanced) · 个人维护
 
 **在 ComfyUI 中运行 Krea 2 图像模型的 diffusers 自定义节点包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EricRollei/Krea2_ComfyUI_Advanced 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 18 --> 29
     line [19, 22, 23, 24, 25, 26, 27, 28, 28]
 ```
 
-2026-11-06 19 → 2026-12-06 28（+9）
+2026-11-07 19 → 2026-12-07 28（+9）
 
 
 ---

@@ -45,12 +45,12 @@ Itaú Quant Challenge 2025 的参赛项目（自称排名 40/953）：纯多头�
 ```mermaid
 xychart-beta
     title "paccafelipe/itau-quant-challenge-2025 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-06 23 → 2026-12-06 23（+0）
+2026-11-07 23 → 2026-12-07 23（+0）
 
 
 ---

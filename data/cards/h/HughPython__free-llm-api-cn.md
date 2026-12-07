@@ -1,6 +1,6 @@
 # HughPython/free-llm-api-cn
 
-⭐ 13 · 推送 2026-10-06 · [GitHub](https://github.com/HughPython/free-llm-api-cn) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-10-06 · [GitHub](https://github.com/HughPython/free-llm-api-cn) · 个人维护 · 中文 README
 
 **可直连的免费大模型 API 站点清单与接入指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HughPython/free-llm-api-cn 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-24", "2026-11-27", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 2 --> 14
-    line [3, 4, 5, 11, 12, 13]
+    title "HughPython/free-llm-api-cn 星数(近 7 点)"
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-24", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 15
+    line [3, 4, 5, 11, 12, 13, 14]
 ```
 
-2026-10-18 3 → 2026-12-06 13（+10）
+2026-10-18 3 → 2026-12-07 14（+11）
 
 
 ---

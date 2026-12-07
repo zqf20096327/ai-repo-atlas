@@ -1,6 +1,6 @@
 # Azure-Samples/AI-Gateway
 
-⭐ 1,017 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Azure-Samples/AI-Gateway) · [官网](https://aka.ms/ai-gateway/labs) · 组织维护
+⭐ 1,017 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Azure-Samples/AI-Gateway) · [官网](https://aka.ms/ai-gateway/labs) · 组织维护
 
 **基于 Azure API Management 的企业级 AI 网关实验室合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/AI-Gateway 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 1001 --> 1018
     line [1002, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1017]
 ```
 
-2026-11-06 1,002 → 2026-12-06 1,017（+15）
+2026-11-07 1,002 → 2026-12-07 1,017（+15）
 
 
 ---

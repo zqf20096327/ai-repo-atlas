@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ritaxavier765-prog/gemini-4-live-real-time-ai-voice-overseas-customer-service-guide 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 16 --> 27
     line [17, 26, 26]
 ```
 
-2026-12-04 17 → 2026-12-06 26（+9）
+2026-12-04 17 → 2026-12-07 26（+9）
 
 
 ---

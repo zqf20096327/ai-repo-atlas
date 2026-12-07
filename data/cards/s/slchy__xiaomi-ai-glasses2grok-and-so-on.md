@@ -1,6 +1,6 @@
 # slchy/xiaomi-ai-glasses2grok-and-so-on
 
-⭐ 17 · Kotlin · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/slchy/xiaomi-ai-glasses2grok-and-so-on) · [官网](https://moe.st/blog/essays/xiaomi-ai-glasses/) · 个人维护 · 中文 README
+⭐ 18 · Kotlin · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/slchy/xiaomi-ai-glasses2grok-and-so-on) · [官网](https://moe.st/blog/essays/xiaomi-ai-glasses/) · 个人维护 · 中文 README
 
 **小米 AI 眼镜的第三方蓝牙协议解析与 Android SDK，接入任意大模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "slchy/xiaomi-ai-glasses2grok-and-so-on 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 5 --> 18
-    line [6, 7, 8, 10, 11, 12, 14, 15, 16, 17]
+    title "slchy/xiaomi-ai-glasses2grok-and-so-on 星数(近 11 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 5 --> 19
+    line [6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18]
 ```
 
-2026-11-14 6 → 2026-12-06 17（+11）
+2026-11-14 6 → 2026-12-07 18（+12）
 
 
 ---

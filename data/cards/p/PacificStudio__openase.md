@@ -1,6 +1,6 @@
 # PacificStudio/openase
 
-⭐ 267 · Go · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/PacificStudio/openase) · [官网](https://pacificstudio.ai) · 组织维护 · 中文 README
+⭐ 268 · Go · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/PacificStudio/openase) · [官网](https://pacificstudio.ai) · 组织维护 · 中文 README
 
 **工单驱动的自动化软件工程平台，AI agent 自动领取并执行工单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PacificStudio/openase 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-20", "2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-20", "2026-11-28", "2026-12-07"]
     y-axis "stars" 266 --> 270
-    line [269, 268, 267, 267]
+    line [269, 268, 267, 268]
 ```
 
-2026-11-06 269 → 2026-12-06 267（-2）
+2026-11-07 269 → 2026-12-07 268（-1）
 
 
 ---

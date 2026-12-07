@@ -1,6 +1,6 @@
 # pirus99/magic-lists-ai-curator
 
-⭐ 16 · JavaScript · 推送 2026-11-21 · [GitHub](https://github.com/pirus99/magic-lists-ai-curator) · 个人维护
+⭐ 16 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/pirus99/magic-lists-ai-curator) · 个人维护
 
 **为 Navidrome/Jellyfin 自建音乐库生成 AI 智能歌单的 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pirus99/magic-lists-ai-curator 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-18", "2026-12-04", "2026-12-07"]
     y-axis "stars" 9 --> 17
     line [10, 13, 14, 15, 16, 16]
 ```
 
-2026-11-06 10 → 2026-12-06 16（+6）
+2026-11-07 10 → 2026-12-07 16（+6）
 
 
 ---

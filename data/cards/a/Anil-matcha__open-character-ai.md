@@ -1,6 +1,6 @@
 # Anil-matcha/open-character-ai
 
-⭐ 67 · JavaScript · 推送 2026-09-29 · [GitHub](https://github.com/Anil-matcha/open-character-ai) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=open-character-ai) · 个人维护
+⭐ 68 · JavaScript · 推送 2026-09-29 · [GitHub](https://github.com/Anil-matcha/open-character-ai) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=open-character-ai) · 个人维护
 
 **自托管的 AI 角色对话门户，可预设或自建角色并按对话调参**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/open-character-ai 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 59 --> 68
-    line [60, 63, 64, 65, 66, 67, 67]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-23", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 59 --> 69
+    line [60, 63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-06 60 → 2026-12-06 67（+7）
+2026-11-07 60 → 2026-12-07 68（+8）
 
 
 ---

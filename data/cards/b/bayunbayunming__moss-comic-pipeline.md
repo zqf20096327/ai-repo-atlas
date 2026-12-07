@@ -1,6 +1,6 @@
 # bayunbayunming/moss-comic-pipeline
 
-⭐ 5 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bayunbayunming/moss-comic-pipeline) · 个人维护 · 中文 README
+⭐ 6 · HTML · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bayunbayunming/moss-comic-pipeline) · 个人维护 · 中文 README
 
 **面向漫画创作者的七环节出图流程工具链与经验文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bayunbayunming/moss-comic-pipeline 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-05 5 → 2026-12-06 5（+0）
+2026-12-05 5 → 2026-12-07 6（+1）
 
 
 ---

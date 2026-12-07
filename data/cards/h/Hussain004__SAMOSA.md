@@ -1,6 +1,6 @@
 # Hussain004/SAMOSA
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Hussain004/SAMOSA) · [官网](https://samosa-math.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数学推导逐步校验器：逐步检查矩阵/随机/代数推导**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

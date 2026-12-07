@@ -45,12 +45,12 @@ Algonauts Project 2025 挑战赛的官方仓库，提供多模态电影刺激与
 ```mermaid
 xychart-beta
     title "courtois-neuromod/algonauts_2025.competitors 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-12-03 71 → 2026-12-06 71（+0）
+2026-12-03 71 → 2026-12-07 71（+0）
 
 
 ---

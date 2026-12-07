@@ -1,6 +1,6 @@
 # JhCircle/Kardia-R1
 
-⭐ 60 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/JhCircle/Kardia-R1) · [官网](https://arxiv.org/pdf/2512.01282) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JhCircle/Kardia-R1) · [官网](https://arxiv.org/pdf/2512.01282) · 组织维护
 
 **面向情感支持的共情推理对话模型与数据集框架（WWW 2026）**
 
@@ -45,12 +45,12 @@ Kardia-R1 是推理中心的共情对话框架，统一用户理解、情感推�
 ```mermaid
 xychart-beta
     title "JhCircle/Kardia-R1 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 59 --> 63
-    line [62, 60, 60]
+    line [62, 60, 61]
 ```
 
-2026-11-06 62 → 2026-12-06 60（-2）
+2026-11-07 62 → 2026-12-07 61（-1）
 
 
 ---

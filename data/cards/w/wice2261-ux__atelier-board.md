@@ -1,6 +1,6 @@
 # wice2261-ux/atelier-board
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/wice2261-ux/atelier-board) · [官网](https://wice2261-ux.github.io/atelier-board/) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wice2261-ux/atelier-board) · [官网](https://wice2261-ux.github.io/atelier-board/) · 个人维护 · 中文 README
 
 **面向 AI 图像创作者的可视化构图与批改画布，生成结构化提示词**
 
@@ -40,6 +40,18 @@ Atelier Board 是一个运行在浏览器中的实时交互画布，把构图、
 
 > L5: **A real-time interactive composition & critique board for AI image prompting.**
 > L14: Atelier Board turns framing, lighting, multi-image references, and iterative image edits from vague text back-and-f
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wice2261-ux/atelier-board 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-06 8 → 2026-12-07 9（+1）
 
 
 ---

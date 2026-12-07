@@ -1,6 +1,6 @@
 # PerryLink/dsh-memento
 
-⭐ 147 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-memento) · [官网](https://www.npmjs.com/package/dsh-memento) · 个人维护 · 中文 README
+⭐ 147 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-memento) · [官网](https://www.npmjs.com/package/dsh-memento) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供审批门控、可审计的跨会话记忆插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 的社区插件（与官方无关），提供类型安全的 ct
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-memento 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-25", "2026-12-07"]
     y-axis "stars" 140 --> 148
     line [141, 143, 144, 145, 146, 147, 147]
 ```
 
-2026-11-06 141 → 2026-12-06 147（+6）
+2026-11-07 141 → 2026-12-07 147（+6）
 
 
 ---

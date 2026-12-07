@@ -1,6 +1,6 @@
 # nicia-ai/typegraph
 
-⭐ 102 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
+⭐ 102 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
 
 **嵌入 SQLite/PostgreSQL 的 TypeScript 知识图谱库，供 Agent 记忆与 RAG 建模**
 
@@ -44,13 +44,13 @@ TypeScript 嵌入式属性图谱库：在现有 SQLite 或 PostgreSQL 数据库�
 
 ```mermaid
 xychart-beta
-    title "nicia-ai/typegraph 星数(近 9 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
+    title "nicia-ai/typegraph 星数(近 10 点)"
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 89 --> 103
-    line [90, 91, 93, 94, 95, 97, 98, 101, 102]
+    line [90, 91, 93, 94, 95, 97, 98, 101, 102, 102]
 ```
 
-2026-11-14 90 → 2026-12-06 102（+12）
+2026-11-14 90 → 2026-12-07 102（+12）
 
 
 ---

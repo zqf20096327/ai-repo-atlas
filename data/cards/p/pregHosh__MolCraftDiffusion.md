@@ -1,6 +1,6 @@
 # pregHosh/MolCraftDiffusion
 
-⭐ 18 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pregHosh/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pregHosh/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 个人维护
 
 **面向计算化学的 3D 分子生成统一框架：训练/生成/评测一体化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pregHosh/MolCraftDiffusion 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-06 18 → 2026-12-06 18（+0）
+2026-11-07 18 → 2026-12-07 18（+0）
 
 
 ---

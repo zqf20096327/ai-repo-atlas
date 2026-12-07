@@ -1,6 +1,6 @@
 # cnjack/jcode
 
-⭐ 41 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cnjack/jcode) · [官网](https://www.j-code.net) · 个人维护
+⭐ 41 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cnjack/jcode) · [官网](https://www.j-code.net) · 个人维护
 
 **开发者用终端 AI 编码代理，可经 SSH/Docker 远程改代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cnjack/jcode 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 40 --> 43
     line [41, 42, 41, 41]
 ```
 
-2026-11-06 41 → 2026-12-06 41（+0）
+2026-11-07 41 → 2026-12-07 41（+0）
 
 
 ---

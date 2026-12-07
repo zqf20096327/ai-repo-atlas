@@ -44,13 +44,13 @@ Hugging Face 官方 `hf` CLI 的扩展，面向 cr.hf.co 镜像仓库提供 buil
 
 ```mermaid
 xychart-beta
-    title "huggingface/hf-containers 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "huggingface/hf-containers 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 12 --> 16
-    line [13, 15]
+    line [13, 15, 15]
 ```
 
-2026-12-05 13 → 2026-12-06 15（+2）
+2026-12-05 13 → 2026-12-07 15（+2）
 
 
 ---

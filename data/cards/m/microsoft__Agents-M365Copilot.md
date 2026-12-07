@@ -1,6 +1,6 @@
 # microsoft/Agents-M365Copilot
 
-⭐ 120 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/Agents-M365Copilot) · 组织维护
+⭐ 121 · C# · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/Agents-M365Copilot) · 组织维护
 
 **微软官方的 Microsoft 365 Copilot API 客户端库，供开发者构建 AI 应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/Agents-M365Copilot 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 108 --> 121
-    line [113, 109, 115, 116, 117, 118, 119, 120, 120]
+    title "microsoft/Agents-M365Copilot 星数(近 8 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 108 --> 122
+    line [109, 115, 116, 117, 118, 119, 120, 121]
 ```
 
-2026-11-02 113 → 2026-12-06 120（+7）
+2026-11-06 109 → 2026-12-07 121（+12）
 
 
 ---

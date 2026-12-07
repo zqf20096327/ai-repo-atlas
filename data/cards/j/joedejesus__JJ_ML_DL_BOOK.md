@@ -1,6 +1,6 @@
 # joedejesus/JJ_ML_DL_BOOK
 
-⭐ 25 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/joedejesus/JJ_ML_DL_BOOK) · [官网](https://github.com/joedejesus/JJ_ML_DL_BOOK) · 个人维护
+⭐ 26 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/joedejesus/JJ_ML_DL_BOOK) · [官网](https://github.com/joedejesus/JJ_ML_DL_BOOK) · 个人维护
 
 **西班牙语数据科学与机器学习实践教程书（143 个 Jupyter 笔记本）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "joedejesus/JJ_ML_DL_BOOK 星数(近 7 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-06"]
-    y-axis "stars" 2 --> 27
-    line [4, 6, 7, 19, 23, 24, 25]
+    title "joedejesus/JJ_ML_DL_BOOK 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-23", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 28
+    line [4, 6, 7, 19, 23, 24, 25, 26]
 ```
 
-2026-11-11 4 → 2026-12-06 25（+21）
+2026-11-11 4 → 2026-12-07 26（+22）
 
 
 ---

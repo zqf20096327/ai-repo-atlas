@@ -1,6 +1,6 @@
 # Corsinvest/cv4vs-agents
 
-⭐ 18 · C# · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Corsinvest/cv4vs-agents) · [官网](https://marketplace.visualstudio.com/items?itemName=Corsinvest.cv4vs-agents) · 组织维护 · 中文 README
+⭐ 18 · C# · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Corsinvest/cv4vs-agents) · [官网](https://marketplace.visualstudio.com/items?itemName=Corsinvest.cv4vs-agents) · 组织维护 · 中文 README
 
 **把 Claude Code CLI 嵌入 Visual Studio 的 IDE 扩展**
 
@@ -46,12 +46,12 @@ Visual Studio 2022/2026 扩展，将 Claude Code CLI 接入 IDE：提供 WebView
 ```mermaid
 xychart-beta
     title "Corsinvest/cv4vs-agents 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 15 --> 19
     line [16, 18, 18]
 ```
 
-2026-11-06 16 → 2026-12-06 18（+2）
+2026-11-07 16 → 2026-12-07 18（+2）
 
 
 ---

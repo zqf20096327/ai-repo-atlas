@@ -1,6 +1,6 @@
 # kjarni-ai/kjarni
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 个人维护
+⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 个人维护
 
 **让开发者在本机进程内运行 transformer 推理的多语言引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kjarni-ai/kjarni 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06"]
+    title "kjarni-ai/kjarni 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 38 --> 45
-    line [39, 41, 43, 44]
+    line [39, 41, 43, 44, 44]
 ```
 
-2026-11-27 39 → 2026-12-06 44（+5）
+2026-11-27 39 → 2026-12-07 44（+5）
 
 
 ---

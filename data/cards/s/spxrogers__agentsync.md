@@ -1,6 +1,6 @@
 # spxrogers/agentsync
 
-⭐ 43 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/spxrogers/agentsync) · [官网](https://agentsync.cc) · 个人维护
+⭐ 44 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/spxrogers/agentsync) · [官网](https://agentsync.cc) · 个人维护
 
 **统一同步多个 AI 编码代理的 MCP/记忆/技能配置**
 
@@ -47,12 +47,12 @@ Go 编写的 CLI 工具，用户在 ~/.agentsync/ 中以单一可提交源定义
 ```mermaid
 xychart-beta
     title "spxrogers/agentsync 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-25", "2026-12-06"]
-    y-axis "stars" 36 --> 44
-    line [37, 40, 41, 42, 43, 43]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-25", "2026-12-07"]
+    y-axis "stars" 36 --> 45
+    line [37, 40, 41, 42, 43, 44]
 ```
 
-2026-11-06 37 → 2026-12-06 43（+6）
+2026-11-07 37 → 2026-12-07 44（+7）
 
 
 ---

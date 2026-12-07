@@ -1,6 +1,6 @@
 # DeskTranslate/DeskTranslate
 
-⭐ 199 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/DeskTranslate/DeskTranslate) · [官网](https://github.com/DeskTranslate/DeskTranslate#readme) · 组织维护
+⭐ 200 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/DeskTranslate/DeskTranslate) · [官网](https://github.com/DeskTranslate/DeskTranslate#readme) · 组织维护
 
 **Windows 屏幕取词翻译工具：划区 OCR 并本地/云端翻译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DeskTranslate/DeskTranslate 星数(近 12 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 183 --> 200
-    line [184, 189, 190, 191, 192, 194, 195, 196, 197, 198, 199, 199]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 183 --> 201
+    line [184, 189, 190, 191, 192, 194, 195, 196, 197, 198, 199, 200]
 ```
 
-2026-11-06 184 → 2026-12-06 199（+15）
+2026-11-07 184 → 2026-12-07 200（+16）
 
 
 ---

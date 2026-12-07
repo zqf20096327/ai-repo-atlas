@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jtgsystems/Custom-Modes-Roo-Code 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    title "jtgsystems/Custom-Modes-Roo-Code 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 181 --> 185
-    line [184, 183, 182]
+    line [184, 183, 182, 182]
 ```
 
-2026-11-06 184 → 2026-12-06 182（-2）
+2026-11-07 184 → 2026-12-07 182（-2）
 
 
 ---

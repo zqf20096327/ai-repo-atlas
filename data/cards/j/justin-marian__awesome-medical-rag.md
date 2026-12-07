@@ -1,6 +1,6 @@
 # justin-marian/awesome-medical-rag
 
-⭐ 13 · NOASSERTION · 推送 2026-06-25 · [GitHub](https://github.com/justin-marian/awesome-medical-rag) · 个人维护
+⭐ 13 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/justin-marian/awesome-medical-rag) · 个人维护
 
 **医学 QA/RAG 论文与数据集策展清单（250+ 条）**
 
@@ -45,12 +45,12 @@ Markdown 编写的医学 AI 研究资源清单：收录 250+ 篇论文、数据�
 ```mermaid
 xychart-beta
     title "justin-marian/awesome-medical-rag 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 10 --> 14
     line [11, 13, 13]
 ```
 
-2026-11-06 11 → 2026-12-06 13（+2）
+2026-11-07 11 → 2026-12-07 13（+2）
 
 
 ---

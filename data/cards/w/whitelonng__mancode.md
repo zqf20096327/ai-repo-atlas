@@ -1,6 +1,6 @@
 # whitelonng/mancode
 
-⭐ 361 · TypeScript · AGPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/whitelonng/mancode) · [官网](https://whitelonng.github.io/mancode/) · 个人维护 · 中文 README
+⭐ 362 · TypeScript · AGPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/whitelonng/mancode) · [官网](https://whitelonng.github.io/mancode/) · 个人维护 · 中文 README
 
 **给 AI 编码代理加工作流约束的调度工具与本地 Continuity CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "whitelonng/mancode 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
-    y-axis "stars" 358 --> 362
-    line [359, 360, 361, 361]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
+    y-axis "stars" 358 --> 363
+    line [359, 360, 361, 362]
 ```
 
-2026-11-06 359 → 2026-12-06 361（+2）
+2026-11-07 359 → 2026-12-07 362（+3）
 
 
 ---

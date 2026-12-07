@@ -1,10 +1,10 @@
 # lobu-ai/lobu
 
-⭐ 240 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
+⭐ 241 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
 
-**给 AI Agent 提供共享工具、记忆与自动化的自托管数据层**
+**给 agent 提供共享工具、记忆与自动化的自托管基础设施**
 
-Lobu 以 MCP 服务器的形式为已有 Agent（Claude Code、ChatGPT、Codex、Cursor 等）提供共享上下文：工具连接一次后，事件进入 append-only 日志，索引为可检索的组织记忆与类型化实体（Company/Project/Customer 等），任何被授权的 MCP 客户端按权限读写同一状态。支持创建拥有独立身份、工具与历史记录的持久化专家 Agent，以及定时/事件触发的自动化。本地运行默认内嵌 Postgres 并打开 :8787 Web UI；可自托管或使用 Lobu Cloud。
+Lobu 以 MCP 服务器的形式运行：工具、组织记忆与 Automations 存放在 Lobu 侧，ChatGPT、Claude、Codex 等任意 MCP 客户端通过连接读取同一份权限感知的上下文与事件历史。核心机制包括连接器写入的 append-only 事件日志、按实体（公司/项目/客户）索引的 context graph、持久化 specialist agent 与版本化 Automations。可用 CLI 本地运行（内嵌 Postgres）或使用 Lobu Cloud，提供 Mac 应用与 Chrome 扩展，附 TypeScript SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Lobu 以 MCP 服务器的形式为已有 Agent（Claude Code、ChatGPT、Codex�
 
 ## 能力要点
 
-- 任何 MCP 客户端接入共享上下文，无需 Lobu 运行时
-- append-only 事件日志 + 类型化实体图谱，按调用者权限检索
-- 持久化专家 Agent：独立身份、工具、会话历史与访问策略
-- CLI 与 TypeScript SDK 可脱离 Agent 直接操作记忆与实体
+- 任意 MCP 客户端（Claude Code/ChatGPT/Cursor 等）共享同一上下文与工具
+- 连接器事件日志 + 实体链接的 context graph，按调用者权限检索
+- 持久化 specialist agent 与跨 agent 任务委派
+- 本地运行内嵌 Postgres，支持外部 Postgres + pgvector 与 Docker 部署
 
 ## 适用场景
 
-- 让 ChatGPT/Claude 共享同一份公司知识库与项目记忆
-- 把客户调研、工单分诊等职责交给持久化专家 Agent
-- 自动化读取数据源并在无人在场时通知 Slack 或开工单
+- 让多个 agent 复用同一份已连接的公司上下文，不必每次会话重建
+- 把客户调研、支持分诊等长期职责交给持久化 specialist
+- 用自动化在无人在线时读取数据源并触发 Slack 通知或开单
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Lobu 以 MCP 服务器的形式为已有 Agent（Claude Code、ChatGPT、Codex�
 
 ## 证据(README 行号)
 
+> L3: **Lobu is open source. Your tools, memory and Automations live in Lobu, so ChatGPT, Claude, Slack
+> L36: Point any MCP client at Lobu. No Lobu agent runtime or `lobu.config.ts` is required.
 > L94: Instead of every agent rebuilding the same state through per-session tool calls, Lobu runs a shared data layer:
-> L98: - **Use from any agent.** Authorized MCP clients read and contribute to the same organizational state according to 
-> L48: The same MCP endpoint works with **Claude Code, Codex, OpenCode, Antigravity, ChatGPT, Claude Desktop, Cursor**, an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lobu-ai/lobu 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
-    y-axis "stars" 239 --> 241
-    line [240, 240]
+    x-axis ["2026-12-02", "2026-12-07"]
+    y-axis "stars" 239 --> 242
+    line [240, 241]
 ```
 
-2026-12-02 240 → 2026-12-06 240（+0）
+2026-12-02 240 → 2026-12-07 241（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `8a5a661fdb95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6ff3e22e1931` · [字段定义](../../DATASET.md)*

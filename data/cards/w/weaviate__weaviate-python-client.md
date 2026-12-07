@@ -44,13 +44,13 @@ Weaviate 的 Python 原生客户端，用于与 Weaviate 实例交互，发布�
 
 ```mermaid
 xychart-beta
-    title "weaviate/weaviate-python-client 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    title "weaviate/weaviate-python-client 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-06", "2026-12-07"]
     y-axis "stars" 227 --> 232
-    line [228, 229, 230, 231]
+    line [228, 229, 230, 231, 231]
 ```
 
-2026-11-06 228 → 2026-12-06 231（+3）
+2026-11-07 228 → 2026-12-07 231（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # O-imperador/sleep-disorder-analysis
 
-⭐ 11 · Jupyter Notebook · 推送 2025-12-10 · [GitHub](https://github.com/O-imperador/sleep-disorder-analysis) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据科学学习者：清洗、探索并预测睡眠障碍的完整项目**
 

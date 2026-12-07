@@ -1,6 +1,6 @@
 # antonellof/ggufc
 
-⭐ 3 · C · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/antonellof/ggufc) · [官网](https://antonellof.github.io/ggufc/) · 个人维护
+⭐ 4 · C · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/antonellof/ggufc) · [官网](https://antonellof.github.io/ggufc/) · 个人维护
 
 **把 GGUF 模型编译为无运行时 C99 代码的提前编译器**
 
@@ -40,6 +40,18 @@ GGUFC 读取一个 GGUF 模型文件与目标 CPU 描述文件，在构建机上
 > L5: **A compiler for language models. It turns one GGUF model file into plain C99 code that runs that one model on one C
 > L47: GGUFC makes those decisions once, ahead of time, on your build machine. You give it a model (`model.gguf`) and a de
 > L55: What comes out is about 40 KB of code plus the weights. Any C compiler builds it into a library, a command-line pro
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "antonellof/ggufc 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-06 3 → 2026-12-07 4（+1）
 
 
 ---

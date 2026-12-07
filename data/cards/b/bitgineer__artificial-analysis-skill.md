@@ -1,6 +1,6 @@
 # bitgineer/artificial-analysis-skill
 
-⭐ 3 · JavaScript · 推送 2026-10-21 · [GitHub](https://github.com/bitgineer/artificial-analysis-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Agent 技能与 CLI：按固定可审计尺度对比 LLM 基准、价格与速度**
 

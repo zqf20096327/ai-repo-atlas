@@ -1,6 +1,6 @@
 # mahmoudsajjadi/awesome-ai-coding-tools
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · 个人维护
 
 **AI 编码工具策展清单：三阶分类收录 IDE、CLI agent、本地 LLM 与基准**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahmoudsajjadi/awesome-ai-coding-tools 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-06"]
+    title "mahmoudsajjadi/awesome-ai-coding-tools 星数(近 10 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-07"]
     y-axis "stars" 13 --> 21
-    line [14, 15, 16, 17, 18, 19, 20, 19, 20]
+    line [14, 15, 16, 17, 18, 19, 20, 19, 20, 20]
 ```
 
-2026-11-06 14 → 2026-12-06 20（+6）
+2026-11-07 14 → 2026-12-07 20（+6）
 
 
 ---

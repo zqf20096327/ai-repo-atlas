@@ -1,6 +1,6 @@
 # oakreader/oakreader
 
-⭐ 47 · Swift · MIT · 推送 2026-10-16 · [GitHub](https://github.com/oakreader/oakreader) · [官网](https://oakreader.com) · 个人维护 · 中文 README
+⭐ 46 · Swift · MIT · 推送 2026-10-16 · [GitHub](https://github.com/oakreader/oakreader) · [官网](https://oakreader.com) · 个人维护 · 中文 README
 
 **macOS 原生 AI 阅读器：PDF/网页阅读、问答与个人知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oakreader/oakreader 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
     y-axis "stars" 44 --> 48
-    line [45, 46, 47, 47]
+    line [45, 46, 47, 46]
 ```
 
-2026-11-06 45 → 2026-12-06 47（+2）
+2026-11-07 45 → 2026-12-07 46（+1）
 
 
 ---

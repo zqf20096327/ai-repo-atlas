@@ -1,6 +1,6 @@
 # AI-Atlaas/AI-Atlaas
 
-⭐ 58 · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/AI-Atlaas/AI-Atlaas) · [官网](https://ai-atlas.mosn.me/) · 个人维护
+⭐ 58 · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/AI-Atlaas/AI-Atlaas) · [官网](https://ai-atlas.mosn.me/) · 个人维护
 
 **面向普通用户的网络 AI 工具目录清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-Atlaas/AI-Atlaas 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-06 58 → 2026-12-06 58（+0）
+2026-11-07 58 → 2026-12-07 58（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AmritaBot/AmritaGO
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/AmritaBot/AmritaGO) · 个人维护 · 中文 README
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/AmritaBot/AmritaGO) · 个人维护 · 中文 README
 
 **本地运行的 Agent 工作台：对话、工具调用、MCP 与插件扩展**
 
@@ -44,13 +44,13 @@ AmritaGO 是本地运行的 Agent 工作台，前端由 React 构建，后端基
 
 ```mermaid
 xychart-beta
-    title "AmritaBot/AmritaGO 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-06"]
+    title "AmritaBot/AmritaGO 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-11-11 3 → 2026-12-06 5（+2）
+2026-11-11 3 → 2026-12-07 5（+2）
 
 
 ---

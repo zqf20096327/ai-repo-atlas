@@ -1,6 +1,6 @@
 # graalvm/graal-script-agent
 
-⭐ 17 · Java · UPL-1.0 · 推送 2026-09-06 · [GitHub](https://github.com/graalvm/graal-script-agent) · [官网](https://graalvm.github.io/graal-script-agent/) · 组织维护
+⭐ 16 · Java · UPL-1.0 · 推送 2026-09-06 · [GitHub](https://github.com/graalvm/graal-script-agent) · [官网](https://graalvm.github.io/graal-script-agent/) · 组织维护
 
 **Java 库：通过提示词让 LLM 生成可复用的 JS/Python 应用扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "graalvm/graal-script-agent 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-06 17 → 2026-12-06 17（+0）
+2026-11-07 17 → 2026-12-07 16（-1）
 
 
 ---

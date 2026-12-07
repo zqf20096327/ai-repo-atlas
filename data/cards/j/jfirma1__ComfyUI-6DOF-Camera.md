@@ -41,6 +41,18 @@
 > L3: A custom node for ComfyUI that transforms a 2D panoramic image into an interactive 3D environment. Move a virtual ca
 > L12: - **Full Output Suite** — Produces a rendered view, a clean background without the character, an OpenPose skeleton 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jfirma1/ComfyUI-6DOF-Camera 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `83883134cf02` · [字段定义](../../DATASET.md)*

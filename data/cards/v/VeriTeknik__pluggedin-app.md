@@ -1,6 +1,6 @@
 # VeriTeknik/pluggedin-app
 
-⭐ 103 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VeriTeknik/pluggedin-app) · [官网](https://plugged.in) · 组织维护
+⭐ 103 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/VeriTeknik/pluggedin-app) · [官网](https://plugged.in) · 组织维护
 
 **自托管 MCP 服务器管理与 AI 内容平台，统一发现、配置与聚合多源 AI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VeriTeknik/pluggedin-app 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-30", "2026-12-07"]
     y-axis "stars" 101 --> 104
     line [103, 102, 103, 103]
 ```
 
-2026-11-06 103 → 2026-12-06 103（+0）
+2026-11-07 103 → 2026-12-07 103（+0）
 
 
 ---

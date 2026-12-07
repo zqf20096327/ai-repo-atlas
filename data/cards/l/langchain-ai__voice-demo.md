@@ -1,6 +1,6 @@
 # langchain-ai/voice-demo
 
-⭐ 36 · Python · 推送 2026-09-29 · [GitHub](https://github.com/langchain-ai/voice-demo) · 组织维护
+⭐ 37 · Python · 推送 2026-09-29 · [GitHub](https://github.com/langchain-ai/voice-demo) · 组织维护
 
 **多框架语音 agent 后端示例集，统一接入 LangSmith 追踪**
 
@@ -46,12 +46,12 @@ langchain-ai 维护的演示仓库：用 12 个后端实现语音 agent，覆盖
 ```mermaid
 xychart-beta
     title "langchain-ai/voice-demo 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 34, 35, 36, 36]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 34, 35, 36, 37]
 ```
 
-2026-11-06 34 → 2026-12-06 36（+2）
+2026-11-07 34 → 2026-12-07 37（+3）
 
 
 ---

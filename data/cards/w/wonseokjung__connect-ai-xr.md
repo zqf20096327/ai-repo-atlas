@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-xr
 
-⭐ 11 · HTML · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wonseokjung/connect-ai-xr) · [官网](https://www.aicitybuilders.com/yahak/xr/) · 个人维护
+⭐ 12 · HTML · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wonseokjung/connect-ai-xr) · [官网](https://www.aicitybuilders.com/yahak/xr/) · 个人维护
 
 **给编码 agent 安装技能，一句话生成可跑在 Meta Quest 上的 WebXR 应用**
 
@@ -47,12 +47,12 @@ CONNECT AI LAB 出品的一个 agent 技能包，通过 npx 安装到 Claude Cod
 ```mermaid
 xychart-beta
     title "wonseokjung/connect-ai-xr 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 5 --> 12
-    line [6, 7, 8, 10, 11, 11]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 5 --> 13
+    line [6, 7, 8, 10, 11, 12]
 ```
 
-2026-11-26 6 → 2026-12-06 11（+5）
+2026-11-26 6 → 2026-12-07 12（+6）
 
 
 ---

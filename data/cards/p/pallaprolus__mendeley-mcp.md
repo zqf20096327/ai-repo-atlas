@@ -1,6 +1,6 @@
 # pallaprolus/mendeley-mcp
 
-⭐ 54 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/pallaprolus/mendeley-mcp) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/pallaprolus/mendeley-mcp) · 个人维护
 
 **把 Mendeley 文献库接入 LLM 客户端的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pallaprolus/mendeley-mcp 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 45 --> 55
-    line [46, 47, 49, 50, 51, 53, 54, 54]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 45 --> 56
+    line [46, 47, 49, 50, 51, 53, 54, 55]
 ```
 
-2026-11-06 46 → 2026-12-06 54（+8）
+2026-11-07 46 → 2026-12-07 55（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # mdlmarkham/TailOpsMCP
 
-⭐ 19 · Python · 推送 2025-12-28 · [GitHub](https://github.com/mdlmarkham/TailOpsMCP) · 个人维护
+⭐ 20 · Python · 推送 2025-12-28 · [GitHub](https://github.com/mdlmarkham/TailOpsMCP) · 个人维护
 
 **经 Tailscale 安全连接的 MCP 控制平面网关，用 AI 助手管理分布式基础设施**
 
@@ -45,12 +45,12 @@ TailOpsMCP 是一个 MCP（Model Context Protocol）服务器，作为单一控�
 ```mermaid
 xychart-beta
     title "mdlmarkham/TailOpsMCP 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-06 18 → 2026-12-06 19（+1）
+2026-11-07 18 → 2026-12-07 20（+2）
 
 
 ---

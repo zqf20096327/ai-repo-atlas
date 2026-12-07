@@ -1,6 +1,6 @@
 # Azure-Samples/aisearch-openai-rag-audio
 
-⭐ 567 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Azure-Samples/aisearch-openai-rag-audio) · [官网](https://azure.microsoft.com/products/search) · 组织维护
+⭐ 567 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Azure-Samples/aisearch-openai-rag-audio) · [官网](https://azure.microsoft.com/products/search) · 组织维护
 
 **语音 RAG 应用示例：GPT-4o Realtime 语音问答结合 Azure AI Search**
 
@@ -46,12 +46,12 @@ Azure-Samples 维护的 VoiceRAG 模式示例应用：浏览器采集语音输�
 ```mermaid
 xychart-beta
     title "Azure-Samples/aisearch-openai-rag-audio 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-12-02", "2026-12-07"]
     y-axis "stars" 563 --> 569
     line [564, 565, 566, 567, 568, 567, 567]
 ```
 
-2026-11-06 564 → 2026-12-06 567（+3）
+2026-11-07 564 → 2026-12-07 567（+3）
 
 
 ---

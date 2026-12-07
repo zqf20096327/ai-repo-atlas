@@ -1,6 +1,6 @@
 # angelolamonaca/PyTorch-Precision-Converter
 
-⭐ 15 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/angelolamonaca/PyTorch-Precision-Converter) · [官网](https://pypi.org/project/pytorch-precision-converter/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/angelolamonaca/PyTorch-Precision-Converter) · [官网](https://pypi.org/project/pytorch-precision-converter/) · 个人维护
 
 **一条命令转换 PyTorch/Hugging Face 模型文件精度的 CLI 工具**
 
@@ -46,12 +46,12 @@ Python 命令行工具（PyPI 包 pytorch-precision-converter），将 PyTorch c
 ```mermaid
 xychart-beta
     title "angelolamonaca/PyTorch-Precision-Converter 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-11", "2026-11-13", "2026-11-15", "2026-12-06"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-13", "2026-11-15", "2026-12-07"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-01 12 → 2026-12-06 15（+3）
+2026-11-02 12 → 2026-12-07 16（+4）
 
 
 ---

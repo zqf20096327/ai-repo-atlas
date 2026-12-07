@@ -1,6 +1,6 @@
 # promptfoo/promptfoo-action
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/promptfoo/promptfoo-action) · 组织维护
+⭐ 84 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/promptfoo/promptfoo-action) · 组织维护
 
 **在 CI 中对提示、Agent、RAG 做评测的 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "promptfoo/promptfoo-action 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-07"]
     y-axis "stars" 76 --> 85
     line [77, 81, 84, 84]
 ```
 
-2026-11-06 77 → 2026-12-06 84（+7）
+2026-11-07 77 → 2026-12-07 84（+7）
 
 
 ---

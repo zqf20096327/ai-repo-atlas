@@ -44,12 +44,12 @@ IBM 维护的 watsonx Developer Hub，收录使用 watsonx API 构建与部署�
 ```mermaid
 xychart-beta
     title "IBM/watsonx-developer-hub 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-06 51 → 2026-12-06 51（+0）
+2026-11-07 51 → 2026-12-07 51（+0）
 
 
 ---

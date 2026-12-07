@@ -47,12 +47,12 @@ Python 编写的命令行工具，接入 OpenAI、Ollama、Groq、Claude、Gemin
 ```mermaid
 xychart-beta
     title "nazdridoy/ngpt 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-13", "2026-12-07"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-06 48 → 2026-12-06 49（+1）
+2026-11-07 48 → 2026-12-07 49（+1）
 
 
 ---

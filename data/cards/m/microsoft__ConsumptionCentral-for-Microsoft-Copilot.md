@@ -1,6 +1,6 @@
 # microsoft/ConsumptionCentral-for-Microsoft-Copilot
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot) · 组织维护
 
 **Microsoft Copilot 额度消耗与成本分析的 Power BI 模板/应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/ConsumptionCentral-for-Microsoft-Copilot 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-05", "2026-12-06"]
+    title "microsoft/ConsumptionCentral-for-Microsoft-Copilot 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-21", "2026-11-27", "2026-12-05", "2026-12-07"]
     y-axis "stars" 28 --> 38
-    line [31, 29, 33, 34, 35, 36, 37, 37]
+    line [29, 33, 34, 35, 36, 37, 37]
 ```
 
-2026-11-02 31 → 2026-12-06 37（+6）
+2026-11-06 29 → 2026-12-07 37（+8）
 
 
 ---

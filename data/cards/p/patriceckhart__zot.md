@@ -1,10 +1,10 @@
 # patriceckhart/zot
 
-⭐ 374 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/patriceckhart/zot) · [官网](https://zot.sh) · 个人维护
+⭐ 374 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/patriceckhart/zot) · [官网](https://zot.sh) · 个人维护
 
-**Go 编写的轻量编码 agent 运行框架，面向开发者**
+**给开发者的轻量 Go 编码 agent 运行框架（单二进制 CLI）**
 
-用 Go 编写、编译为单个静态二进制的编码 agent harness。内置 30+ 模型提供方接入、读写/编辑/bash/glob 等内置工具、三种运行模式（交互式 TUI/print/json）、Telegram bot、JSON-RPC 子进程扩展机制，以及通过 AGENTS.md/SKILL.md 的持久指令与技能机制。提供 zot continuous 命令的崩溃可恢复持久化运行（本地 journal、SQLite 或外接 PostgreSQL）。安装途径包括一键脚本、go install、源码构建与预编译二进制。
+用 Go 编写的编码 agent 框架，以单个静态二进制分发，无额外运行时依赖。内置读取、写入、编辑、bash、glob 等工具，提供交互 TUI、print、json 三种运行模式；支持 30+ 模型服务商接入、AGENTS.md 持久指令与 SKILL.md 可复用指令、任意语言子进程 JSON-RPC 扩展、Telegram bot，以及可中断恢复的持续运行（本地 journal/SQLite 或可选 PostgreSQL 后端，实验性）。通过脚本、go install、源码或预编译二进制安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单个静态二进制，内置 30+ provider 支持
-- 三种运行模式与内置读/写/编辑/bash/glob 工具
-- 崩溃可恢复的 durable 运行，支持 journal/SQLite/PostgreSQL 后端
-- 内置 Telegram bot 与 JSON-RPC 子进程扩展机制
+- 单个静态二进制，跨 Linux/macOS/Windows（amd64/arm64）分发
+- 内置 30+ 提供商接入，含订阅 OAuth 登录与令牌自动刷新
+- AGENTS.md 持久指令与 SKILL.md 可复用技能机制
+- zot continuous 提供崩溃可恢复的持久化运行（实验性）
 
 ## 适用场景
 
-- 在终端通过 TUI 与多种模型提供方进行编码协作
-- 用 Telegram bot 远程驱动编码 agent
-- 需要中断后可恢复的长时 agent 任务
+- 在终端里以 TUI 方式运行编码 agent 修改代码
+- 通过脚本以 headless/json 模式调用 agent
+- 用 Telegram bot 远程驱动长时间运行的 agent 任务
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "patriceckhart/zot 星数(近 12 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 349 --> 376
     line [351, 362, 367, 368, 370, 371, 372, 371, 372, 373, 374, 374]
 ```
 
-2026-11-06 351 → 2026-12-06 374（+23）
+2026-11-07 351 → 2026-12-07 374（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7c2437cd78c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ad8dc2ec47f1` · [字段定义](../../DATASET.md)*

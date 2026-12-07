@@ -1,6 +1,6 @@
 # ykotseruba/attention_and_driving
 
-⭐ 142 · 推送 2025-12-10 · [GitHub](https://github.com/ykotseruba/attention_and_driving) · [官网](https://ieeexplore.ieee.org/document/9827989) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **驾驶员注意力领域同行评审论文策展清单**
 

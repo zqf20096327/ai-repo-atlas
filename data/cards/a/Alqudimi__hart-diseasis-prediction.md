@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alqudimi/hart-diseasis-prediction 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-04 18 → 2026-12-06 18（+0）
+2026-12-04 18 → 2026-12-07 18（+0）
 
 
 ---

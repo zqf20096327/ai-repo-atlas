@@ -1,6 +1,6 @@
 # haschka/qe
 
-⭐ 11 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/haschka/qe) · 个人维护
+⭐ 24 · C · MIT · 推送 2026-12-02 · [GitHub](https://github.com/haschka/qe) · 个人维护
 
 **针对单一 CPU 机器手工调优的 Qwen3.8-Flash-Next 推理引擎**
 
@@ -40,6 +40,18 @@ qe 是仅运行于 CPU 的 LLM 推理引擎，针对 Qwen3.8-Flash-Next 模型�
 > L5: **A CPU-only inference engine for `Qwen3.8-Flash-Next`, hand-tuned to one machine:
 > L136: - A C17 compiler and GNU make. No other dependency: no cmake, no curl, no
 > L168: Routes: `/health`, `/v1/models`, `/v1/chat/completions`, `/v1/completions`, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haschka/qe 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 25
+    line [11, 24]
+```
+
+2026-12-06 11 → 2026-12-07 24（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hermes-brasil/hermes-brasil
 
-⭐ 162 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Hermes-brasil/hermes-brasil) · [官网](https://chat.whatsapp.com/DIDJlL9yQdlBY0fa4pABbe) · 组织维护
+⭐ 163 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Hermes-brasil/hermes-brasil) · [官网](https://chat.whatsapp.com/DIDJlL9yQdlBY0fa4pABbe) · 组织维护
 
 **面向巴西社区的 Hermes Agent 葡语 skills、指南与集成资源库**
 
@@ -46,12 +46,12 @@ Nous Research 开源项目 Hermes Agent 的巴西社区仓库，以葡萄牙语�
 ```mermaid
 xychart-beta
     title "Hermes-brasil/hermes-brasil 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-07"]
     y-axis "stars" 155 --> 164
-    line [156, 158, 159, 160, 161, 163, 162, 162]
+    line [156, 158, 159, 160, 161, 163, 162, 163]
 ```
 
-2026-11-06 156 → 2026-12-06 162（+6）
+2026-11-07 156 → 2026-12-07 163（+7）
 
 
 ---

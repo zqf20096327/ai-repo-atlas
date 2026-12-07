@@ -43,12 +43,12 @@ Hugging Face 维护的仓库，汇集多个使用 Transformers 库构建的研�
 ```mermaid
 xychart-beta
     title "huggingface/transformers-research-projects 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 132 --> 135
     line [133, 134, 134]
 ```
 
-2026-11-06 133 → 2026-12-06 134（+1）
+2026-11-07 133 → 2026-12-07 134（+1）
 
 
 ---

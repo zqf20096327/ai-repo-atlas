@@ -1,6 +1,6 @@
 # Beledarian/wgpu-llm
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/Beledarian/wgpu-llm) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/Beledarian/wgpu-llm) · 个人维护
 
 **Rust+WGSL 编写的跨平台本地 LLM 推理引擎，无需 CUDA**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Beledarian/wgpu-llm 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-06 13 → 2026-12-06 13（+0）
+2026-11-07 13 → 2026-12-07 14（+1）
 
 
 ---

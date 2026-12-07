@@ -43,12 +43,12 @@ LobeChat 的 Function Calling 插件，接收指定 URL，抓取该网页的主�
 ```mermaid
 xychart-beta
     title "lobehub/chat-plugin-web-crawler 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-06 66 → 2026-12-06 67（+1）
+2026-11-07 66 → 2026-12-07 67（+1）
 
 
 ---

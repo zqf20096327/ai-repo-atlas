@@ -1,6 +1,6 @@
 # exasol-labs/speq-skill
 
-⭐ 56 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/exasol-labs/speq-skill) · 组织维护
+⭐ 55 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/exasol-labs/speq-skill) · 组织维护
 
 **给 Claude Code/Codex 的规格驱动开发插件，含 speq CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "exasol-labs/speq-skill 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-10", "2026-11-25", "2026-11-26", "2026-12-07"]
     y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    line [54, 55, 56, 55]
 ```
 
-2026-11-10 54 → 2026-12-06 56（+2）
+2026-11-10 54 → 2026-12-07 55（+1）
 
 
 ---

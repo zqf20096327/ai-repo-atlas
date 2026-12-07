@@ -1,6 +1,6 @@
 # shermanko/FullGram
 
-⭐ 4 · Swift · 推送 2026-12-05 · [GitHub](https://github.com/shermanko/FullGram) · [官网](https://fullgram.vercel.app) · 个人维护
+⭐ 4 · Swift · 推送 2026-12-06 · [GitHub](https://github.com/shermanko/FullGram) · [官网](https://fullgram.vercel.app) · 个人维护
 
 **iOS 第三方 Telegram 客户端：隐身模式、隐私与插件扩展**
 
@@ -40,6 +40,18 @@
 > L15: FullGram is a modified Telegram client for iOS focused on privacy, customization and extensibility.
 > L23: - Python, Lua and Rust plugin support
 > L42: FullGram is based on Telegram for iOS.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shermanko/FullGram 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
 
 
 ---

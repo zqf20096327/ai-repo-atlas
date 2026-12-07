@@ -1,6 +1,6 @@
 # tanaikech/gdocumentor
 
-⭐ 3 · Go · 推送 2026-12-04 · [GitHub](https://github.com/tanaikech/gdocumentor) · [官网](https://medium.com/google-cloud/stop-passive-ai-rewrites-agentic-coaching-in-google-docs-with-gdocumentor-adcd606ec52f) · 个人维护
+⭐ 3 · Go · 推送 2026-12-06 · [GitHub](https://github.com/tanaikech/gdocumentor) · [官网](https://medium.com/google-cloud/stop-passive-ai-rewrites-agentic-coaching-in-google-docs-with-gdocumentor-adcd606ec52f) · 个人维护
 
 **苏格拉底式写作与代码评审教练，同时零 Token 编辑 Google Docs 的 Go CLI/MCP 服务器**
 
@@ -45,12 +45,12 @@ Go 编写的 CLI、MCP 服务器与 Antigravity Agent Skill 三合一工具，�
 ```mermaid
 xychart-beta
     title "tanaikech/gdocumentor 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-06"]
+    x-axis ["2026-11-12", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-12 3 → 2026-12-06 3（+0）
+2026-11-12 3 → 2026-12-07 3（+0）
 
 
 ---

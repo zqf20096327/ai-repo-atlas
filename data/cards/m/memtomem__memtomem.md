@@ -1,6 +1,6 @@
 # memtomem/memtomem
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com) · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com) · 个人维护 · 中文 README
 
 **Markdown 优先的 AI agent 长期记忆基础设施（MCP 混合检索）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "memtomem/memtomem 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-07"]
     y-axis "stars" 17 --> 27
     line [18, 22, 24, 26, 26]
 ```
 
-2026-11-06 18 → 2026-12-06 26（+8）
+2026-11-07 18 → 2026-12-07 26（+8）
 
 
 ---

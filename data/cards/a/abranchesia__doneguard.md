@@ -44,13 +44,13 @@ doneguard 是一个 stop hook 工具：当 Claude Code、Codex、Cursor 等编�
 
 ```mermaid
 xychart-beta
-    title "abranchesia/doneguard 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-14", "2026-12-06"]
-    y-axis "stars" 3 --> 10
-    line [4, 6, 8, 9, 9]
+    title "abranchesia/doneguard 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-14", "2026-12-07"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9, 9]
 ```
 
-2026-11-01 4 → 2026-12-06 9（+5）
+2026-11-02 6 → 2026-12-07 9（+3）
 
 
 ---

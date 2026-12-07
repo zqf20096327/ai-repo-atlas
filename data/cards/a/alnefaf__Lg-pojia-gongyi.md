@@ -1,6 +1,6 @@
 # alnefaf/Lg-pojia-gongyi
 
-⭐ 5 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alnefaf/Lg-pojia-gongyi) · [官网](https://github.com/alnefaf/Lg-pojia) · 个人维护 · 中文 README
+⭐ 7 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alnefaf/Lg-pojia-gongyi) · [官网](https://github.com/alnefaf/Lg-pojia) · 个人维护 · 中文 README
 
 **给 AI 客户端用户一键替换内置系统提示词的 Windows 工具**
 
@@ -40,6 +40,18 @@ Windows 单文件 GUI 工具，面向 DSH / Codex CLI / WorkBuddy 三个 AI 编�
 > L10: **三个 AI 客户端的内置提示词一键替换：DeepSeek Harness / Codex CLI / WorkBuddy。**
 > L117: 你平时用的 AI 客户端（DSH、Codex、WorkBuddy），每次对话时都会在背后塞一段**你自己改不到的「系统提示词」**——用来告诉 AI 它是什么身份、该守什么规矩。
 > L119: 这个工具做的事很简单：**把那段提示词，换成你自己的一份**，让你在本地自由调试提示词、观察模型行为差异。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alnefaf/Lg-pojia-gongyi 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-06 5 → 2026-12-07 7（+2）
 
 
 ---

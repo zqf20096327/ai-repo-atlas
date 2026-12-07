@@ -1,6 +1,6 @@
 # griffinwork40/agent-afk
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/griffinwork40/agent-afk) · [官网](https://agentafk.com) · 个人维护
+⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/griffinwork40/agent-afk) · [官网](https://agentafk.com) · 个人维护
 
 **可无人值守运行并回传完成回执的编码 agent CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "griffinwork40/agent-afk 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-06"]
+    title "griffinwork40/agent-afk 星数(近 7 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 60 --> 69
-    line [61, 63, 64, 66, 67, 68]
+    line [61, 63, 64, 66, 67, 68, 68]
 ```
 
-2026-11-06 61 → 2026-12-06 68（+7）
+2026-11-07 61 → 2026-12-07 68（+7）
 
 
 ---

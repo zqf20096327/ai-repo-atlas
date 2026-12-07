@@ -40,6 +40,18 @@
 > L36: **Evaluate your own model or agent** — any OpenRouter model, Claude via the Anthropic API, or your own code
 > L52: bench/      the benchmark: frozen sim, eval scripts, paper runs, data, analysis, paper source
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nehamjain10/soccer-arena 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `28e975a45c6f` · [字段定义](../../DATASET.md)*

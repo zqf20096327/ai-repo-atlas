@@ -46,12 +46,12 @@ Kascade 是一种 training-free 的稀疏注意力方法，针对长上下文 LL
 ```mermaid
 xychart-beta
     title "microsoft/kascade 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-06 10（+0）
+2026-12-03 10 → 2026-12-07 10（+0）
 
 
 ---

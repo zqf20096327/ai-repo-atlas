@@ -1,6 +1,6 @@
 # fahadshamshad/awesome-transformers-in-medical-imaging
 
-⭐ 1,299 · 推送 2026-11-26 · [GitHub](https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging) · 组织维护
+⭐ 1,298 · 推送 2026-11-26 · [GitHub](https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging) · 组织维护
 
 **医学影像 Transformer 论文策展清单：按任务分类供检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fahadshamshad/awesome-transformers-in-medical-imaging 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-12-07"]
     y-axis "stars" 1296 --> 1300
-    line [1297, 1298, 1299, 1299]
+    line [1297, 1298, 1299, 1298]
 ```
 
-2026-11-06 1,297 → 2026-12-06 1,299（+2）
+2026-11-07 1,297 → 2026-12-07 1,298（+1）
 
 
 ---

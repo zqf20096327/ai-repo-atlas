@@ -1,6 +1,6 @@
 # damianvtran/local-operator
 
-⭐ 235 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/damianvtran/local-operator) · [官网](https://local-operator.com) · 个人维护
+⭐ 235 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/damianvtran/local-operator) · [官网](https://local-operator.com) · 个人维护
 
 **本地 AI agent 运行时：托管多个协作 agent 并复用现有订阅**
 
@@ -47,12 +47,12 @@ Local Operator 是托管、监督和连接 agent 的运行时，以桌面应用�
 ```mermaid
 xychart-beta
     title "damianvtran/local-operator 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 217 --> 236
     line [218, 229, 231, 232, 234, 235, 235]
 ```
 
-2026-11-06 218 → 2026-12-06 235（+17）
+2026-11-07 218 → 2026-12-07 235（+17）
 
 
 ---

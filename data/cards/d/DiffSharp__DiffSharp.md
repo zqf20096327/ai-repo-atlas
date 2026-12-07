@@ -40,6 +40,18 @@ DiffSharp 是一个支持可微分编程的张量库，面向机器学习、概�
 > L8: DiffSharp is a tensor library with support for differentiable programming. It is designed for use in machine learnin
 > L15: * PyTorch familiar naming and idioms, efficient LibTorch CUDA/C++ tensors with GPU support
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DiffSharp/DiffSharp 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 616 --> 618
+    line [617, 617]
+```
+
+2026-12-06 617 → 2026-12-07 617（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dd376304d50c` · [字段定义](../../DATASET.md)*

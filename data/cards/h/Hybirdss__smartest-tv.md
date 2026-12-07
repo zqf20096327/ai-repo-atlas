@@ -1,6 +1,6 @@
 # Hybirdss/smartest-tv
 
-⭐ 62 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Hybirdss/smartest-tv) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Hybirdss/smartest-tv) · 个人维护 · 中文 README
 
 **用自然语言/命令行控制智能电视的 CLI 与 MCP 服务器**
 
@@ -47,12 +47,12 @@ Python 编写的电视控制 CLI（stv）：按名称在 Netflix、Apple TV+、D
 ```mermaid
 xychart-beta
     title "Hybirdss/smartest-tv 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 54 --> 63
-    line [55, 58, 59, 58, 59, 60, 62, 62]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 54 --> 64
+    line [55, 58, 59, 58, 59, 60, 62, 63]
 ```
 
-2026-11-06 55 → 2026-12-06 62（+7）
+2026-11-07 55 → 2026-12-07 63（+8）
 
 
 ---

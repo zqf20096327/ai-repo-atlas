@@ -1,6 +1,6 @@
 # Sanexxxx777/curated-claude-code
 
-⭐ 16 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Sanexxxx777/curated-claude-code) · [官网](https://shulgin.is-a.dev) · 个人维护
+⭐ 15 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Sanexxxx777/curated-claude-code) · [官网](https://shulgin.is-a.dev) · 个人维护
 
 **Claude Code 的精选技能与安全护栏自进化工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sanexxxx777/curated-claude-code 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-11-06 16 → 2026-12-06 16（+0）
+2026-11-07 16 → 2026-12-07 15（-1）
 
 
 ---

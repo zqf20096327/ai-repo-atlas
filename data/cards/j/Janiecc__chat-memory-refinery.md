@@ -1,6 +1,6 @@
 # Janiecc/chat-memory-refinery
 
-⭐ 21 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Janiecc/chat-memory-refinery) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Janiecc/chat-memory-refinery) · 个人维护 · 中文 README
 
 **把 ChatGPT 聊天导出提炼为可审计长期记忆候选的离线工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Janiecc/chat-memory-refinery 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 17 --> 22
-    line [18, 20, 21]
+    title "Janiecc/chat-memory-refinery 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 17 --> 23
+    line [18, 20, 21, 22]
 ```
 
-2026-12-04 18 → 2026-12-06 21（+3）
+2026-12-04 18 → 2026-12-07 22（+4）
 
 
 ---

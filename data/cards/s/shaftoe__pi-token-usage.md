@@ -1,6 +1,6 @@
 # shaftoe/pi-token-usage
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/shaftoe/pi-token-usage) · [官网](https://www.npmjs.com/package/@alexanderfortin/pi-token-usage/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shaftoe/pi-token-usage) · [官网](https://www.npmjs.com/package/@alexanderfortin/pi-token-usage/) · 个人维护
 
 **Pi coding agent 扩展：分析会话文件的 token 用量与成本**
 
@@ -46,12 +46,12 @@ Pi coding agent 的扩展，提供两个命令：/token-report 扫描 ~/.pi/agen
 ```mermaid
 xychart-beta
     title "shaftoe/pi-token-usage 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

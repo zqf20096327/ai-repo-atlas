@@ -1,6 +1,6 @@
 # shaharia-lab/goai
 
-⭐ 10 · Go · MIT · 推送 2026-11-14 · [GitHub](https://github.com/shaharia-lab/goai) · 组织维护
+⭐ 10 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shaharia-lab/goai) · 组织维护
 
 **Go 开发者的 LLM 接入 SDK：统一接口对接多家模型与向量存储**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shaharia-lab/goai 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

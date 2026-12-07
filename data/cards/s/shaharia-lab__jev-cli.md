@@ -1,6 +1,6 @@
 # shaharia-lab/jev-cli
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/shaharia-lab/jev-cli) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/shaharia-lab/jev-cli) · 组织维护
 
 **TypeSafe AI Jev 模型的命令行客户端：对文本提问返回校准概率**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI 工具，调用 TypeSafe AI 的 Jev 分类模型，向任意�
 ```mermaid
 xychart-beta
     title "shaharia-lab/jev-cli 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-22", "2026-12-03", "2026-12-07"]
     y-axis "stars" 37 --> 49
     line [38, 45, 46, 47, 48, 48]
 ```
 
-2026-11-06 38 → 2026-12-06 48（+10）
+2026-11-07 38 → 2026-12-07 48（+10）
 
 
 ---

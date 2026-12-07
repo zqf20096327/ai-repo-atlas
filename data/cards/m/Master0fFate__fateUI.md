@@ -1,6 +1,6 @@
 # Master0fFate/fateUI
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Master0fFate/fateUI) · [官网](https://github.com/Master0fFate/fateUI/releases/) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Master0fFate/fateUI) · [官网](https://github.com/Master0fFate/fateUI/releases/) · 个人维护
 
 **本地优先的 Pi 编码 agent 桌面工作台**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Master0fFate/fateUI 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-01 13 → 2026-12-06 13（+0）
+2026-11-02 13 → 2026-12-07 13（+0）
 
 
 ---

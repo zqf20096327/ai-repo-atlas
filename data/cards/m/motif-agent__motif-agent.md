@@ -1,6 +1,6 @@
 # motif-agent/motif-agent
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/motif-agent/motif-agent) · [官网](https://github.com/motif-agent/motif-doc) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/motif-agent/motif-agent) · [官网](https://github.com/motif-agent/motif-doc) · 组织维护
 
 **Python agent 运行时：调用前授权、发送前验证模型与工具调用**
 
@@ -45,12 +45,12 @@ Motif 是一个 Python agent 运行时（Python 3.12+，Apache 2.0），在托�
 ```mermaid
 xychart-beta
     title "motif-agent/motif-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 8 --> 15
     line [9, 14, 14]
 ```
 
-2026-12-02 9 → 2026-12-06 14（+5）
+2026-12-02 9 → 2026-12-07 14（+5）
 
 
 ---

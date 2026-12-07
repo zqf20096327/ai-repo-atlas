@@ -46,12 +46,12 @@ OpenCode 插件，监听 session.idle、file.edited、command.executed、todo.up
 ```mermaid
 xychart-beta
     title "24601/opencode-zellij-namer 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
     y-axis "stars" 64 --> 68
     line [65, 66, 67, 67]
 ```
 
-2026-11-06 65 → 2026-12-06 67（+2）
+2026-11-07 65 → 2026-12-07 67（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Zhenxiangai/link-video-downloader-zhenxiangai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Zhenxiangai/link-video-downloader-zhenxiangai) · 个人维护 · 中文 README
 
 **给 Codex/Hermes 代理用的 Mac 视频下载归档与逐字稿 Skill**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L20: 这是一个可供 Codex 或 Hermes 使用的本地内容归档 Skill。安装并完成首次设置后，你只需要把链接发给已安装该 Skill 的代理：
 > L63: 下载完成后，项目会在本机提取音频并生成：
 > L276: 安装器复用 Hermes 自带 Python，并安装或复用固定透明派生核心、FFmpeg、whisper.cpp、固定模型和视频号后端。它管理视频号后端、转写 worker 和内容 worker 三个用户级后台服务。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zhenxiangai/link-video-downloader-zhenxiangai 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-26 10 → 2026-12-07 10（+0）
 
 
 ---

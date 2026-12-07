@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AleksandrFurmenkovOfficial/ai-code-review 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "AleksandrFurmenkovOfficial/ai-code-review 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 35 --> 38
-    line [36, 37]
+    line [36, 37, 37]
 ```
 
-2026-11-06 36 → 2026-12-06 37（+1）
+2026-11-07 36 → 2026-12-07 37（+1）
 
 
 ---

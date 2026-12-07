@@ -1,6 +1,6 @@
 # Merziller/heyang-pan-workbench
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Merziller/heyang-pan-workbench) · [官网](https://github.com/Merziller/heyang-pan-workbench/releases/tag/v1.0.0) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Merziller/heyang-pan-workbench) · [官网](https://github.com/Merziller/heyang-pan-workbench/releases/tag/v1.0.0) · 个人维护 · 中文 README
 
 **网盘资源聚合换链工作台：为多网盘用户提供搜源、加工与AI Agent调度**
 
@@ -40,6 +40,18 @@
 
 > L3: > **一套零第三方运行时依赖的纯原生 Node.js 多网盘资源聚合、洗白加工、8+1 号池自动换链与真 AI Agent 领航工作台。**
 > L91: 6. **真 AI Agent 领航驾驶舱（38 工具含 `auto_monetize_pipeline`）+ 50GB 双模跨盘 + 12 层递归检索**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Merziller/heyang-pan-workbench 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-06 5 → 2026-12-07 10（+5）
 
 
 ---

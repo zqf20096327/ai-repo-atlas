@@ -1,6 +1,6 @@
 # WZZNNE/AI-Resonance
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/WZZNNE/AI-Resonance) · [官网](https://wzznne.github.io/AI-Resonance/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/WZZNNE/AI-Resonance) · [官网](https://wzznne.github.io/AI-Resonance/) · 个人维护 · 中文 README
 
 **每日 AI 资讯雷达：五大榜单聚合，评分可审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WZZNNE/AI-Resonance 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

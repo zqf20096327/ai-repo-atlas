@@ -1,6 +1,6 @@
 # LittleChenLiya/teamlead
 
-⭐ 68 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
 **给开发者的多 agent 任务编排器：一句目标拆并行任务线并汇总**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LittleChenLiya/teamlead 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-12-05 68 → 2026-12-06 68（+0）
+2026-12-05 68 → 2026-12-07 68（+0）
 
 
 ---

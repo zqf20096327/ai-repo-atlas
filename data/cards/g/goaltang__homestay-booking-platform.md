@@ -1,6 +1,6 @@
 # goaltang/homestay-booking-platform
 
-⭐ 14 · Java · 推送 2026-11-16 · [GitHub](https://github.com/goaltang/homestay-booking-platform) · 个人维护 · 中文 README
+⭐ 15 · Java · 推送 2026-11-16 · [GitHub](https://github.com/goaltang/homestay-booking-platform) · 个人维护 · 中文 README
 
 **面向房客、房东与管理员的全栈民宿预订系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "goaltang/homestay-booking-platform 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-12-06"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 14, 14]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-12-07"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 14, 15]
 ```
 
-2026-11-06 11 → 2026-12-06 14（+3）
+2026-11-07 11 → 2026-12-07 15（+4）
 
 
 ---

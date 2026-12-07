@@ -1,6 +1,6 @@
 # amitray007/headroom
 
-⭐ 88 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/amitray007/headroom) · [官网](https://headroom.theblank.club) · 个人维护
+⭐ 90 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/amitray007/headroom) · [官网](https://headroom.theblank.club) · 个人维护
 
 **自托管仪表盘：集中跟踪各 AI 订阅账号的额度、重置与花费**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amitray007/headroom 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 76 --> 89
-    line [77, 83, 84, 85, 86, 87, 88, 88]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 76 --> 91
+    line [77, 83, 84, 85, 86, 87, 88, 90]
 ```
 
-2026-11-06 77 → 2026-12-06 88（+11）
+2026-11-07 77 → 2026-12-07 90（+13）
 
 
 ---

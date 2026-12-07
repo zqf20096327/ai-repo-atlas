@@ -1,6 +1,6 @@
 # winlin926/dsh-carry
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
 
 **DSH 手机远程控制插件：扫码续聊、审批工具、预览文件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的远程控制插件，将电脑上运行中的 DSH �
 ```mermaid
 xychart-beta
     title "winlin926/dsh-carry 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-07"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-11-29 3 → 2026-12-06 5（+2）
+2026-11-29 3 → 2026-12-07 5（+2）
 
 
 ---

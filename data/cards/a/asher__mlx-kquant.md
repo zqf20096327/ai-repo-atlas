@@ -1,6 +1,6 @@
 # asher/mlx-kquant
 
-⭐ 11 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/asher/mlx-kquant) · 个人维护
+⭐ 12 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/asher/mlx-kquant) · 个人维护
 
 **为 MLX 增加 K-quant 量化与微调工具链，面向 Apple Silicon**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asher/mlx-kquant 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-06 10 → 2026-12-06 11（+1）
+2026-11-07 10 → 2026-12-07 12（+2）
 
 
 ---

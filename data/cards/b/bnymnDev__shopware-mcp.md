@@ -1,6 +1,6 @@
 # bnymnDev/shopware-mcp
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/bnymnDev/shopware-mcp) · [官网](https://www.npmjs.com/package/shopware-mcp) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bnymnDev/shopware-mcp) · [官网](https://www.npmjs.com/package/shopware-mcp) · 个人维护
 
 **面向 Shopware 6 商店的 MCP server：AI 助手运维电商后台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bnymnDev/shopware-mcp 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-07"]
     y-axis "stars" 17 --> 38
     line [37, 21, 20, 18, 18]
 ```
 
-2026-11-06 37 → 2026-12-06 18（-19）
+2026-11-07 37 → 2026-12-07 18（-19）
 
 
 ---

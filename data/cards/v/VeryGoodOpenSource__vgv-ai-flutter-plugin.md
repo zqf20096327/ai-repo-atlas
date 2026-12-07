@@ -1,6 +1,6 @@
 # VeryGoodOpenSource/vgv-ai-flutter-plugin
 
-⭐ 185 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VeryGoodOpenSource/vgv-ai-flutter-plugin) · 组织维护
+⭐ 186 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VeryGoodOpenSource/vgv-ai-flutter-plugin) · 组织维护
 
 **为 Flutter/Dart 开发提供最佳实践技能的 Claude Code 插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VeryGoodOpenSource/vgv-ai-flutter-plugin 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-27", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 172 --> 186
-    line [175, 173, 176, 177, 180, 181, 185, 185]
+    title "VeryGoodOpenSource/vgv-ai-flutter-plugin 星数(近 7 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-27", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 172 --> 187
+    line [173, 176, 177, 180, 181, 185, 186]
 ```
 
-2026-11-02 175 → 2026-12-06 185（+10）
+2026-11-06 173 → 2026-12-07 186（+13）
 
 
 ---

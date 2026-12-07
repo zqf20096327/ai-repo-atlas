@@ -46,12 +46,12 @@ TypeScript 编写的 MCP (Model Context Protocol) 服务器，通过 23 个 tool
 ```mermaid
 xychart-beta
     title "Miguelgbastos/Kommo-MCP 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-06 15 → 2026-12-06 16（+1）
+2026-11-07 15 → 2026-12-07 16（+1）
 
 
 ---

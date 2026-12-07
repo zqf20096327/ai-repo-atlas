@@ -1,6 +1,6 @@
 # obaid1dev/dea
 
-⭐ 7 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/obaid1dev/dea) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/obaid1dev/dea) · 个人维护
 
 **给 agent 用的网站设计系统提取技能：产出 tokens 与设计文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "obaid1dev/dea 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-12-06"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7, 7]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-12-07"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 6, 7, 8]
 ```
 
-2026-11-08 3 → 2026-12-06 7（+4）
+2026-11-08 3 → 2026-12-07 8（+5）
 
 
 ---

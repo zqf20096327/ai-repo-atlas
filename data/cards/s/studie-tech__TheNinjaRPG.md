@@ -1,6 +1,6 @@
 # studie-tech/TheNinjaRPG
 
-⭐ 107 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
+⭐ 107 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
 
 **网页忍者游戏 TheNinja-RPG Core 4 的官方源码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "studie-tech/TheNinjaRPG 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-07"]
     y-axis "stars" 103 --> 108
     line [104, 106, 107, 107]
 ```
 
-2026-11-06 104 → 2026-12-06 107（+3）
+2026-11-07 104 → 2026-12-07 107（+3）
 
 
 ---

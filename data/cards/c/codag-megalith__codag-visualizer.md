@@ -1,6 +1,6 @@
 # codag-megalith/codag-visualizer
 
-⭐ 677 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/codag-megalith/codag-visualizer) · [官网](https://codag.ai/) · 个人维护
+⭐ 678 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/codag-megalith/codag-visualizer) · [官网](https://codag.ai/) · 个人维护
 
 **在 VSCode 中可视化代码库中 AI/LLM 工作流的扩展**
 
@@ -45,12 +45,12 @@ Codag 是一个 VSCode 扩展加本地后端的工具：用 tree-sitter 解析 P
 ```mermaid
 xychart-beta
     title "codag-megalith/codag-visualizer 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 670 --> 678
-    line [671, 673, 674, 676, 677, 676, 675, 677, 677]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 670 --> 679
+    line [671, 673, 674, 676, 677, 676, 675, 677, 678]
 ```
 
-2026-11-06 671 → 2026-12-06 677（+6）
+2026-11-07 671 → 2026-12-07 678（+7）
 
 
 ---

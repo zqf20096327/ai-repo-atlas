@@ -1,6 +1,6 @@
 # dsh-comfyui-t/dsh-comfyui
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dsh-comfyui-t/dsh-comfyui) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **DSH 用户的 ComfyUI 绘图面板插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

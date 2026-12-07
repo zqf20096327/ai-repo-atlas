@@ -46,12 +46,12 @@ Python 编写的命令行 OCR 工具，调用 DeepSeek 视觉模型将 PDF 与�
 ```mermaid
 xychart-beta
     title "r-uben/deepseek-ocr-cli 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-06 14 → 2026-12-06 14（+0）
+2026-11-07 14 → 2026-12-07 14（+0）
 
 
 ---

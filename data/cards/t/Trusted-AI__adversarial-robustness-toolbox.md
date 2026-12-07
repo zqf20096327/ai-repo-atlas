@@ -1,6 +1,6 @@
 # Trusted-AI/adversarial-robustness-toolbox
 
-⭐ 6,339 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Trusted-AI/adversarial-robustness-toolbox) · [官网](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 6,341 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Trusted-AI/adversarial-robustness-toolbox) · [官网](https://adversarial-robustness-toolbox.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **机器学习安全 Python 库：攻防评测模型的对抗威胁工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Trusted-AI/adversarial-robustness-toolbox 星数(近 18 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 6280 --> 6344
-    line [6285, 6304, 6308, 6311, 6312, 6311, 6312, 6316, 6321, 6322, 6323, 6326, 6328, 6330, 6331, 6335, 6336, 6339]
+    title "Trusted-AI/adversarial-robustness-toolbox 星数(近 19 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 6280 --> 6346
+    line [6285, 6304, 6308, 6311, 6312, 6311, 6312, 6316, 6321, 6322, 6323, 6326, 6328, 6330, 6331, 6335, 6336, 6339, 6341]
 ```
 
-2026-11-06 6,285 → 2026-12-06 6,339（+54）
+2026-11-07 6,285 → 2026-12-07 6,341（+56）
 
 
 ---

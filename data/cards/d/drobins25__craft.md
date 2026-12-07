@@ -1,6 +1,6 @@
 # drobins25/craft
 
-⭐ 74 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
+⭐ 74 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
 **Claude Code 插件：以产品视角提问并规划、构建、测试功能**
 
@@ -46,12 +46,12 @@ Craft 是一个以 Claude Code 插件形式分发的开发工作流工具，围�
 ```mermaid
 xychart-beta
     title "drobins25/craft 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-07"]
     y-axis "stars" 68 --> 75
     line [69, 73, 74, 74]
 ```
 
-2026-11-06 69 → 2026-12-06 74（+5）
+2026-11-07 69 → 2026-12-07 74（+5）
 
 
 ---

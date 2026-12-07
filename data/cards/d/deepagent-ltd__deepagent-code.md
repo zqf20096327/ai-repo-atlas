@@ -1,6 +1,6 @@
 # deepagent-ltd/deepagent-code
 
-⭐ 429 · TypeScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/deepagent-ltd/deepagent-code) · [官网](https://ai.deepagent.ltd/) · 组织维护 · 中文 README
+⭐ 430 · TypeScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/deepagent-ltd/deepagent-code) · [官网](https://ai.deepagent.ltd/) · 组织维护 · 中文 README
 
 **面向开发者的 AI 编码工作区：持久记忆+长任务执行**
 
@@ -45,12 +45,12 @@ DeepAgent Code 结合桌面编码工作区与终端 agent，共享同一执行�
 ```mermaid
 xychart-beta
     title "deepagent-ltd/deepagent-code 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
     y-axis "stars" 427 --> 434
-    line [433, 428, 429, 429]
+    line [433, 428, 429, 430]
 ```
 
-2026-11-06 433 → 2026-12-06 429（-4）
+2026-11-07 433 → 2026-12-07 430（-3）
 
 
 ---

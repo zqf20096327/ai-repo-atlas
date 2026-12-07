@@ -1,6 +1,6 @@
 # kychee-com/run402-core
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kychee-com/run402-core) · [官网](https://run402.com) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kychee-com/run402-core) · [官网](https://run402.com) · 组织维护
 
 **AI agent 的自托管后端运行时核心：数据库/存储/函数/路由**
 
@@ -46,12 +46,12 @@ Run402 托管云的开源自托管切片：为 AI agent 提供 Postgres 数据�
 ```mermaid
 xychart-beta
     title "kychee-com/run402-core 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-06 20 → 2026-12-06 21（+1）
+2026-11-07 20 → 2026-12-07 21（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Lehtinen 等 2018 年 Noise2Noise 论文的非官方 PyTorch 复现：用带噪�
 ```mermaid
 xychart-beta
     title "joeylitalien/noise2noise-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 343 --> 345
     line [344, 344]
 ```
 
-2026-11-06 344 → 2026-12-06 344（+0）
+2026-11-07 344 → 2026-12-07 344（+0）
 
 
 ---

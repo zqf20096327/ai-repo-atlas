@@ -1,6 +1,6 @@
 # PhilanthroPy-Project/PhilanthroPy
 
-⭐ 13 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/PhilanthroPy-Project/PhilanthroPy) · [官网](https://PhilanthroPy-Project.github.io/PhilanthroPy/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/PhilanthroPy-Project/PhilanthroPy) · [官网](https://PhilanthroPy-Project.github.io/PhilanthroPy/) · 个人维护
 
 **面向非营利筹款的 sklearn 兼容捐赠者预测分析库**
 
@@ -45,12 +45,12 @@ Python 库，直接嵌入 sklearn.pipeline.Pipeline，覆盖非营利与学术�
 ```mermaid
 xychart-beta
     title "PhilanthroPy-Project/PhilanthroPy 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-11", "2026-12-07"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-06 12 → 2026-12-06 13（+1）
+2026-11-07 12 → 2026-12-07 13（+1）
 
 
 ---

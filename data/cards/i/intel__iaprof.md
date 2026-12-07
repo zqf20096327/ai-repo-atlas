@@ -1,6 +1,6 @@
 # intel/iaprof
 
-⭐ 262 · C++ · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/intel/iaprof) · 组织维护
+⭐ 263 · C++ · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/intel/iaprof) · 组织维护
 
 **面向 Intel Xe GPU 的性能剖析器，生成 AI 火焰图**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "intel/iaprof 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 260 --> 263
-    line [262, 261, 262, 262]
+    title "intel/iaprof 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 260 --> 264
+    line [261, 262, 263]
 ```
 
-2026-11-02 262 → 2026-12-06 262（+0）
+2026-11-06 261 → 2026-12-07 263（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # joone/loz
 
-⭐ 261 · TypeScript · 推送 2026-02-17 · [GitHub](https://github.com/joone/loz) · 个人维护
+⭐ 262 · TypeScript · 推送 2026-02-17 · [GitHub](https://github.com/joone/loz) · 个人维护
 
 **让 LLM 执行系统命令并支持 Unix 管道的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joone/loz 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 260 --> 262
-    line [261, 261]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 260 --> 263
+    line [261, 262]
 ```
 
-2026-11-06 261 → 2026-12-06 261（+0）
+2026-11-07 261 → 2026-12-07 262（+1）
 
 
 ---

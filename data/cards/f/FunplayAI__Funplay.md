@@ -1,6 +1,6 @@
 # FunplayAI/Funplay
 
-⭐ 12 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/FunplayAI/Funplay) · [官网](https://funplay.top/) · 组织维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/FunplayAI/Funplay) · [官网](https://funplay.top/) · 组织维护 · 中文 README
 
 **游戏开发者的 AI Agent 工作台：跨引擎生成与维护项目**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FunplayAI/Funplay 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-15", "2026-12-06"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-15", "2026-12-07"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-01 10 → 2026-12-06 12（+2）
+2026-11-02 10 → 2026-12-07 13（+3）
 
 
 ---

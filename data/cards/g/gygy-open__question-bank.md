@@ -1,6 +1,6 @@
 # gygy-open/question-bank
 
-⭐ 100 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/gygy-open/question-bank) · [官网](https://gygy-open.github.io/question-bank/) · 组织维护 · 中文 README
+⭐ 101 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/gygy-open/question-bank) · [官网](https://gygy-open.github.io/question-bank/) · 组织维护 · 中文 README
 
 **面向教师与教研团队的 AI 题库与组稿系统**
 
@@ -47,12 +47,12 @@ QuestionBank 是覆盖题库建设全流程的系统：AI 智能导入（Word/Ma
 ```mermaid
 xychart-beta
     title "gygy-open/question-bank 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 72 --> 102
-    line [74, 90, 94, 95, 96, 95, 96, 97, 98, 100, 100]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 72 --> 103
+    line [74, 90, 94, 95, 96, 95, 96, 97, 98, 100, 101]
 ```
 
-2026-11-06 74 → 2026-12-06 100（+26）
+2026-11-07 74 → 2026-12-07 101（+27）
 
 
 ---

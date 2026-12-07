@@ -1,6 +1,6 @@
 # ninjahawk/Subtext
 
-⭐ 250 · HTML · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/ninjahawk/Subtext) · 个人维护
+⭐ 251 · HTML · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/ninjahawk/Subtext) · 个人维护
 
 **实时可视化语言模型内部工作区的机制可解释性仪器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ninjahawk/Subtext 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-06"]
-    y-axis "stars" 245 --> 251
-    line [246, 248, 250, 250]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
+    y-axis "stars" 245 --> 252
+    line [246, 248, 250, 251]
 ```
 
-2026-11-06 246 → 2026-12-06 250（+4）
+2026-11-07 246 → 2026-12-07 251（+5）
 
 
 ---

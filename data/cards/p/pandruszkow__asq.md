@@ -1,6 +1,6 @@
 # pandruszkow/asq
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-08-10 · [GitHub](https://github.com/pandruszkow/asq) · 个人维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-08-10 · [GitHub](https://github.com/pandruszkow/asq) · 个人维护
 
 **面向开发者的 Chat Completions API 命令行问答助手**
 
@@ -45,12 +45,12 @@ Asq 是一个围绕 OpenAI Chat Completions 兼容 API 的命令行封装工具�
 ```mermaid
 xychart-beta
     title "pandruszkow/asq 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-06 17 → 2026-12-06 17（+0）
+2026-11-07 17 → 2026-12-07 18（+1）
 
 
 ---

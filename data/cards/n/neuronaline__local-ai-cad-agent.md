@@ -1,6 +1,6 @@
 # neuronaline/local-ai-cad-agent
 
-⭐ 19 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/neuronaline/local-ai-cad-agent) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/neuronaline/local-ai-cad-agent) · 个人维护
 
 **本地/云端对话式生成参数化 3D CAD 模型的 Web 应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "neuronaline/local-ai-cad-agent 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 18, 19]
+    title "neuronaline/local-ai-cad-agent 星数(近 7 点)"
+    x-axis ["2026-11-07", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 18, 19, 20]
 ```
 
-2026-11-06 16 → 2026-12-06 19（+3）
+2026-11-07 16 → 2026-12-07 20（+4）
 
 
 ---

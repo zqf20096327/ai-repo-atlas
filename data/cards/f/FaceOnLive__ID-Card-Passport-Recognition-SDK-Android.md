@@ -46,12 +46,12 @@ FaceOnLive 面向 Android 的证件识别 SDK，在设备本地完成护照、�
 ```mermaid
 xychart-beta
     title "FaceOnLive/ID-Card-Passport-Recognition-SDK-Android 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 165 --> 168
     line [166, 167, 167]
 ```
 
-2026-11-06 166 → 2026-12-06 167（+1）
+2026-11-07 166 → 2026-12-07 167（+1）
 
 
 ---

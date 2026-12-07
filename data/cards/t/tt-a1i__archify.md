@@ -1,16 +1,16 @@
 # tt-a1i/archify
 
-⭐ 103,644 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ 104,469 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
 
-**AI 编码代理的图表技能：把想法/代码库生成交互式图表**
+**AI Agent 技能：将想法/代码库转为交互式图表与单页解答**
 
-一个面向 Claude Code、Codex、Cursor 等 AI 编码代理的 Agent Skill：用户向代理描述想法或让其读取仓库，Archify 生成可交互探索的独立 HTML 输出。功能包括 10 种图表类型、4 种风格的单页解答（Explainer）、架构诊断（依赖环、耦合模块、复杂度热点，支持 JS/TS、Python、Java、Go、Rust、C/C++）、1080p 故事视频导出与 PR/MR 讲解。输出为自包含 HTML，查看无需安装 Archify。Apache 2.0 许可。
+以 Agent Skill 形式安装到 Claude Code、Codex、Cursor 等 AI 编码代理中的开源工具：用户用自然语言描述想法或让代理读取仓库，生成可交互探索的自包含 HTML 图表。提供 10 种图表类型、结论先行的单页解答（4 种样式）、架构诊断（依赖环、耦合热点、层级违规，支持 JS/TS、Python、Java、Go、Rust、C/C++）、1080p 故事视频导出与 PR/MR 评审图。输出为独立 HTML 文件，查看端无需安装 Archify。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,40 +26,40 @@
 
 ## 能力要点
 
-- 10 种图表类型与 4 种风格的单页解答输出为独立 HTML
-- 架构诊断：依赖循环、耦合模块、复杂度热点，支持 JS/TS、Python、Java、Go、Rust、C/C++
-- 故事模式可导出 1080p 60fps 视频（WebM/MP4）
-- PR/MR 讲解：在图上标记变更并附到 GitHub PR 或 GitLab MR
+- 10 种图表类型与结论先行的单页解答页
+- 架构诊断：依赖循环、耦合模块、复杂度热点，附源码定位与修复任务
+- 故事模式可录制 1080p/60fps 视频，PR/MR 变更直接标注在图上
+- 输出为自包含 HTML，无需安装即可交互查看
 
 ## 适用场景
 
-- 让 AI 代理读取仓库生成带来源的架构图
-- 分析模块耦合、依赖环与复杂度热点并生成修复任务
-- 把 Pull Request 变更讲解附到代码评审中
-- 把旅行计划、学习地图等想法做成可分享的交互页面
+- 让编码代理读取仓库生成带出处的架构图
+- 排查 P99 延迟等问题时生成结构化解释页
+- 在 PR/MR 评审中以图解方式展示变更
+- 把旅行计划、学习路径等想法做成可分享的交互页面
 
 ## 场景标签
 
- · 领域:开发者工具/AI 代理技能
+`代码审查` `AI 写作` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans 
+> L9:  Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive H
+> L138: **Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly
 > L28:  Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot
-> L144: **Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tt-a1i/archify 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 87140 --> 105144
-    line [88640, 94683, 95353, 95610, 95890, 96197, 96419, 96726, 97158, 97463, 97722, 98025, 98299, 98560, 98767, 99124, 99898, 100540, 100945, 101200, 101424, 101864, 102339, 102851, 103359, 103644]
+    title "tt-a1i/archify 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 87058 --> 106051
+    line [88640, 94683, 95353, 95610, 95890, 96197, 96419, 96726, 97158, 97463, 97722, 98025, 98299, 98560, 98767, 99124, 99898, 100540, 100945, 101200, 101424, 101864, 102339, 102851, 103359, 103644, 104469]
 ```
 
-2026-11-06 88,640 → 2026-12-06 103,644（+15,004）
+2026-11-07 88,640 → 2026-12-07 104,469（+15,829）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `19237eeaea82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e82258ec9de2` · [字段定义](../../DATASET.md)*

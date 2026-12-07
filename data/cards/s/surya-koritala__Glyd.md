@@ -1,6 +1,6 @@
 # surya-koritala/Glyd
 
-⭐ 187 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
+⭐ 187 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
 
 **面向开发者的高效开源 LLM 推理引擎，支持无损 GPU 压缩**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "surya-koritala/Glyd 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-03", "2026-12-07"]
     y-axis "stars" 173 --> 331
     line [318, 211, 200, 190, 187, 186, 187, 187]
 ```
 
-2026-11-06 318 → 2026-12-06 187（-131）
+2026-11-07 318 → 2026-12-07 187（-131）
 
 
 ---

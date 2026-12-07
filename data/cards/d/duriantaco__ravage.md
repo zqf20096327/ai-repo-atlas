@@ -1,6 +1,6 @@
 # duriantaco/ravage
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
 
 **对授权目标的 Web 安全测试 CLI：确定性侦察+可选模型驱动攻击**
 
@@ -46,12 +46,12 @@ Ravage 是面向自有权或明确授权应用的命令行安全评估工具，�
 ```mermaid
 xychart-beta
     title "duriantaco/ravage 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 55 --> 61
-    line [56, 58, 59, 60, 60]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 55 --> 62
+    line [56, 58, 59, 60, 61]
 ```
 
-2026-11-06 56 → 2026-12-06 60（+4）
+2026-11-07 56 → 2026-12-07 61（+5）
 
 
 ---

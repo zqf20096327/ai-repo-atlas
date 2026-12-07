@@ -1,6 +1,6 @@
 # Ultra-Guru/Android-Guru-Agent
 
-⭐ 22 · Kotlin · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Ultra-Guru/Android-Guru-Agent) · [官网](https://ultra-guru.github.io/Android-Guru-Agent/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **完全运行在 Android 手机上的 AI 编码智能体应用**
 
@@ -11,7 +11,7 @@ Kotlin/Compose 编写的 Android 端 AI 编码工作台：OpenAI 兼容流式 LL
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

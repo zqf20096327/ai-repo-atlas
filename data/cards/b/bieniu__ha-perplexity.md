@@ -46,12 +46,12 @@ Home Assistant 自定义集成，通过 Perplexity Agent API 将 Perplexity 接�
 ```mermaid
 xychart-beta
     title "bieniu/ha-perplexity 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
     y-axis "stars" 32 --> 35
     line [33, 34, 33, 33]
 ```
 
-2026-11-06 33 → 2026-12-06 33（+0）
+2026-11-07 33 → 2026-12-07 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Dicklesworthstone/model_guided_research
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Dicklesworthstone/model_guided_research) · 个人维护
+⭐ 120 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Dicklesworthstone/model_guided_research) · 个人维护
 
 **面向深度学习研究者的 13 个数学框架系统实验库（JAX+PyTorch 双实现）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/model_guided_research 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-22", "2026-12-07"]
     y-axis "stars" 116 --> 121
     line [117, 118, 119, 120, 120]
 ```
 
-2026-11-06 117 → 2026-12-06 120（+3）
+2026-11-07 117 → 2026-12-07 120（+3）
 
 
 ---

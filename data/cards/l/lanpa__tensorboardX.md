@@ -1,6 +1,6 @@
 # lanpa/tensorboardX
 
-⭐ 8,003 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lanpa/tensorboardX) · [官网](https://tensorboardx.readthedocs.io/en/latest/tensorboard.html) · 个人维护
+⭐ 8,004 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lanpa/tensorboardX) · [官网](https://tensorboardx.readthedocs.io/en/latest/tensorboard.html) · 个人维护
 
 **给 PyTorch 等框架训练写 TensorBoard 事件的记录库**
 
@@ -46,12 +46,12 @@ tensorboardX 是一个以简单函数调用写入 TensorBoard 事件文件的 Py
 ```mermaid
 xychart-beta
     title "lanpa/tensorboardX 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 7999 --> 8004
-    line [8002, 8001, 8002, 8001, 8000, 8001, 8000, 8001, 8003, 8003]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 7999 --> 8005
+    line [8002, 8001, 8002, 8001, 8000, 8001, 8000, 8001, 8003, 8004]
 ```
 
-2026-11-06 8,002 → 2026-12-06 8,003（+1）
+2026-11-07 8,002 → 2026-12-07 8,004（+2）
 
 
 ---

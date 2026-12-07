@@ -1,6 +1,6 @@
 # mohamedsadiq/LightUp
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-02-06 · [GitHub](https://github.com/mohamedsadiq/LightUp) · [官网](https://www.boimaginations.com/lightup) · 个人维护
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-02-06 · [GitHub](https://github.com/mohamedsadiq/LightUp) · [官网](https://www.boimaginations.com/lightup) · 个人维护
 
 **网页划词即得 AI 解释/翻译/总结的 Chrome 扩展**
 
@@ -45,12 +45,12 @@ Chrome 浏览器扩展：选中文本后在页面内以浮动、侧栏或居中�
 ```mermaid
 xychart-beta
     title "mohamedsadiq/LightUp 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-11-06 38 → 2026-12-06 38（+0）
+2026-11-07 38 → 2026-12-07 37（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # BenjiTrapp/TrashPandaPaws
 
-⭐ 23 · Python · GPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/BenjiTrapp/TrashPandaPaws) · [官网](https://benjitrapp.github.io/trashpandapaws-network-implant/) · 个人维护
+⭐ 24 · Python · GPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/BenjiTrapp/TrashPandaPaws) · [官网](https://benjitrapp.github.io/trashpandapaws-network-implant/) · 个人维护
 
 **红队硬件植入体：RPi4/CM4 内联网线窃听与 C2 回联设备**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "BenjiTrapp/TrashPandaPaws 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-12-02", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 14 --> 24
-    line [15, 20, 21, 22, 23]
+    title "BenjiTrapp/TrashPandaPaws 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 14 --> 25
+    line [15, 20, 21, 22, 23, 24]
 ```
 
-2026-11-14 15 → 2026-12-06 23（+8）
+2026-11-14 15 → 2026-12-07 24（+9）
 
 
 ---

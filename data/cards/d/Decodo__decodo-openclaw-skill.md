@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Decodo/decodo-openclaw-skill 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "Decodo/decodo-openclaw-skill 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 151 --> 154
-    line [152, 153]
+    line [152, 153, 153]
 ```
 
-2026-11-06 152 → 2026-12-06 153（+1）
+2026-11-07 152 → 2026-12-07 153（+1）
 
 
 ---

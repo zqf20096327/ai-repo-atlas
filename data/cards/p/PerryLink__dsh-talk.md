@@ -1,6 +1,6 @@
 # PerryLink/dsh-talk
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-talk) · [官网](https://www.npmjs.com/package/dsh-talk) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-talk) · [官网](https://www.npmjs.com/package/dsh-talk) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的语音会话插件：说话输入、语音答复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-talk 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-07"]
     y-axis "stars" 15 --> 24
     line [16, 19, 21, 22, 23, 22, 22]
 ```
 
-2026-11-06 16 → 2026-12-06 22（+6）
+2026-11-07 16 → 2026-12-07 22（+6）
 
 
 ---

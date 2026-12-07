@@ -1,6 +1,6 @@
 # J0nasW/science-datalake
 
-⭐ 28 · Jupyter Notebook · NOASSERTION · 推送 2026-04-11 · [GitHub](https://github.com/J0nasW/science-datalake) · [官网](https://j0nasw.github.io/science-datalake/) · 个人维护
+⭐ 29 · Jupyter Notebook · NOASSERTION · 推送 2026-04-11 · [GitHub](https://github.com/J0nasW/science-datalake) · [官网](https://j0nasw.github.io/science-datalake/) · 个人维护
 
 **2.93亿篇科学文献的统一数据湖，DuckDB 单接口可查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "J0nasW/science-datalake 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 25 --> 29
-    line [26, 28, 28]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 25 --> 30
+    line [26, 28, 29]
 ```
 
-2026-11-06 26 → 2026-12-06 28（+2）
+2026-11-07 26 → 2026-12-07 29（+3）
 
 
 ---

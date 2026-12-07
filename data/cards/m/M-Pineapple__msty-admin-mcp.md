@@ -1,6 +1,6 @@
 # M-Pineapple/msty-admin-mcp
 
-⭐ 15 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/M-Pineapple/msty-admin-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/msty-admin-mcp) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/M-Pineapple/msty-admin-mcp) · [官网](https://glama.ai/mcp/servers/M-Pineapple/msty-admin-mcp) · 个人维护
 
 **管理 Msty Studio Desktop 的 MCP 服务器，含 56 个管理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "M-Pineapple/msty-admin-mcp 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-11", "2026-12-07"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-06 14 → 2026-12-06 15（+1）
+2026-11-07 14 → 2026-12-07 15（+1）
 
 
 ---

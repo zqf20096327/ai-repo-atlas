@@ -1,6 +1,6 @@
 # huihuijiangqiang/moshu
 
-⭐ 68 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/huihuijiangqiang/moshu) · [官网](https://ms.moshu-novel.com/) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/huihuijiangqiang/moshu) · [官网](https://ms.moshu-novel.com/) · 个人维护 · 中文 README
 
 **面向中文长篇网文作者的 AI 小说写作工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huihuijiangqiang/moshu 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 62 --> 69
-    line [63, 64, 65, 64, 65, 66, 67, 68, 68]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 62 --> 70
+    line [63, 64, 65, 64, 65, 66, 67, 68, 69]
 ```
 
-2026-11-06 63 → 2026-12-06 68（+5）
+2026-11-07 63 → 2026-12-07 69（+6）
 
 
 ---

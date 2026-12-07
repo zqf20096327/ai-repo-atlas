@@ -1,6 +1,6 @@
 # Merit-Systems/echo
 
-⭐ 547 · TypeScript · NOASSERTION · 推送 2026-06-26 · [GitHub](https://github.com/Merit-Systems/echo) · [官网](https://echo.merit.systems) · 组织维护
+⭐ 546 · TypeScript · NOASSERTION · 推送 2026-06-26 · [GitHub](https://github.com/Merit-Systems/echo) · [官网](https://echo.merit.systems) · 组织维护
 
 **让终端用户为 AI 用量付费的 SDK 基础设施，开发者抽取加成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Merit-Systems/echo 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 546 --> 549
-    line [547, 548, 547, 547]
+    x-axis ["2026-11-07", "2026-11-10", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 545 --> 549
+    line [547, 548, 547, 546]
 ```
 
-2026-11-06 547 → 2026-12-06 547（+0）
+2026-11-07 547 → 2026-12-07 546（-1）
 
 
 ---

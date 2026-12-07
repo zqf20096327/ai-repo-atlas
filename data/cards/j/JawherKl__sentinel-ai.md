@@ -40,6 +40,18 @@
 > L16: **Sentinel AI** is a cutting-edge development tool that integrates AI-powered security scanning directly into your 
 > L41: - **AI Integration**: OpenRouter API with multi-model support
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JawherKl/sentinel-ai 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-06 14 → 2026-12-07 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bbfb2f8316f0` · [字段定义](../../DATASET.md)*

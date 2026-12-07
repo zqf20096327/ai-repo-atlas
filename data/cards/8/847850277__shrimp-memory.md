@@ -1,6 +1,6 @@
 # 847850277/shrimp-memory
 
-⭐ 12 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/847850277/shrimp-memory) · 个人维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/847850277/shrimp-memory) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 提供本地化时态记忆树的 MCP 服务器**
 
@@ -44,13 +44,13 @@ Local-first 的 Rust MCP 记忆服务：通过 Stop Hook 无感采集 Codex/Anti
 
 ```mermaid
 xychart-beta
-    title "847850277/shrimp-memory 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 9 --> 13
-    line [10, 12]
+    title "847850277/shrimp-memory 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 16
+    line [10, 12, 15]
 ```
 
-2026-12-05 10 → 2026-12-06 12（+2）
+2026-12-05 10 → 2026-12-07 15（+5）
 
 
 ---

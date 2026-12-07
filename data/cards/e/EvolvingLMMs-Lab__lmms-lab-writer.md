@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/lmms-lab-writer
 
-⭐ 285 · TypeScript · MIT · 推送 2026-06-01 · [GitHub](https://github.com/EvolvingLMMs-Lab/lmms-lab-writer) · [官网](https://writer.lmms-lab.com/) · 组织维护 · 中文 README
+⭐ 286 · TypeScript · MIT · 推送 2026-06-01 · [GitHub](https://github.com/EvolvingLMMs-Lab/lmms-lab-writer) · [官网](https://writer.lmms-lab.com/) · 组织维护 · 中文 README
 
 **面向科研人员的本地优先 AI LaTeX 编辑器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EvolvingLMMs-Lab/lmms-lab-writer 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 282 --> 286
-    line [283, 285, 285]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 282 --> 287
+    line [283, 285, 286]
 ```
 
-2026-11-06 283 → 2026-12-06 285（+2）
+2026-11-07 283 → 2026-12-07 286（+3）
 
 
 ---

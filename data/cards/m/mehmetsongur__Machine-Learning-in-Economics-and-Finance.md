@@ -44,13 +44,13 @@ Dicle 大学 'Machine Learning in Economics and Finance' 课程的每周资料�
 
 ```mermaid
 xychart-beta
-    title "mehmetsongur/Machine-Learning-in-Economics-and-Finance 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 14 --> 34
-    line [15, 28, 31, 32, 33, 33]
+    title "mehmetsongur/Machine-Learning-in-Economics-and-Finance 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 27 --> 34
+    line [28, 31, 32, 33, 33]
 ```
 
-2026-11-01 15 → 2026-12-06 33（+18）
+2026-11-02 28 → 2026-12-07 33（+5）
 
 
 ---

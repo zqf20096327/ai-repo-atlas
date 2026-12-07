@@ -1,6 +1,6 @@
 # erikhoward/azure-fhir-mcp-server
 
-⭐ 19 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/erikhoward/azure-fhir-mcp-server) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/erikhoward/azure-fhir-mcp-server) · 个人维护
 
 **面向 AI 客户端的 Azure 医疗 FHIR 数据 MCP 服务器**
 
@@ -40,6 +40,18 @@
 > L3: A Model Context Protocol (MCP) server implementation for Azure Health Data Services FHIR (Fast Healthcare Interopera
 > L101: * `search_fhir` - Search for FHIR resources based on a dictionary of search parameters
 > L72: - With `HTTP_TRANSPORT=true` and `USE_FAST_MCP_OAUTH_PROXY=true`, the server starts the HTTP endpoint and FastMCP e
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erikhoward/azure-fhir-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-06 19 → 2026-12-07 19（+0）
 
 
 ---

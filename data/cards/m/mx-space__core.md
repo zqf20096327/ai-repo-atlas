@@ -1,6 +1,6 @@
 # mx-space/core
 
-⭐ 570 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/mx-space/core) · 个人维护
+⭐ 570 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/mx-space/core) · 个人维护
 
 **面向个人博客与创作者网站的 AI 增强 headless CMS 服务端**
 
@@ -46,12 +46,12 @@ Mix Space 是个人 CMS 全栈的 monorepo，包含 NestJS + Fastify + PostgreSQ
 ```mermaid
 xychart-beta
     title "mx-space/core 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-04", "2026-12-07"]
     y-axis "stars" 564 --> 571
     line [565, 567, 566, 567, 568, 569, 570, 570]
 ```
 
-2026-11-06 565 → 2026-12-06 570（+5）
+2026-11-07 565 → 2026-12-07 570（+5）
 
 
 ---

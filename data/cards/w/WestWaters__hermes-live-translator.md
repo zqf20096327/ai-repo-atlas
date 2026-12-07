@@ -1,6 +1,6 @@
 # WestWaters/hermes-live-translator
 
-⭐ 21 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/WestWaters/hermes-live-translator) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/WestWaters/hermes-live-translator) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 个人维护
 
 **本地运行的实时通话翻译器：双方各听母语、保留原声**
 
@@ -47,12 +47,12 @@ Hermes Agent 插件与桌面应用，在本地执行识别、翻译、语音合�
 ```mermaid
 xychart-beta
     title "WestWaters/hermes-live-translator 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 11 --> 22
-    line [12, 15, 19, 20, 21, 21]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 11 --> 23
+    line [12, 15, 19, 20, 21, 22]
 ```
 
-2026-11-22 12 → 2026-12-06 21（+9）
+2026-11-22 12 → 2026-12-07 22（+10）
 
 
 ---

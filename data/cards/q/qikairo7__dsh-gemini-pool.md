@@ -1,6 +1,6 @@
 # qikairo7/dsh-gemini-pool
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/qikairo7/dsh-gemini-pool) · [官网](https://github.com/qikairo7/dsh-gemini-pool/releases) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/qikairo7/dsh-gemini-pool) · [官网](https://github.com/qikairo7/dsh-gemini-pool/releases) · 个人维护 · 中文 README
 
 **把 Google AI Pro 订阅接入 DSH 编程环境的多账号 Gemini 插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，通过 Google Antigravity / Cloud Code Assi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的插件，通过 Google Antigravity / Cloud Code Assi
 ```mermaid
 xychart-beta
     title "qikairo7/dsh-gemini-pool 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07"]
     y-axis "stars" 5 --> 15
     line [6, 7, 6, 8, 10, 11, 12, 13, 14, 14]
 ```
 
-2026-10-28 6 → 2026-12-06 14（+8）
+2026-10-29 6 → 2026-12-07 14（+8）
 
 
 ---

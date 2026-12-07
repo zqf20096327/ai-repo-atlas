@@ -1,6 +1,6 @@
 # trvon/yams
 
-⭐ 372 · C++ · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/trvon/yams) · [官网](https://yamsmemory.ai/) · 个人维护
+⭐ 372 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/trvon/yams) · [官网](https://yamsmemory.ai/) · 个人维护
 
 **面向 LLM 与本地应用的持久化内容寻址记忆存储**
 
@@ -45,12 +45,12 @@ YAMS 是运行在本机的持久化可检索记忆系统：以 SHA-256 内容寻
 ```mermaid
 xychart-beta
     title "trvon/yams 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 371 --> 374
     line [373, 372, 372]
 ```
 
-2026-11-06 373 → 2026-12-06 372（-1）
+2026-11-07 373 → 2026-12-07 372（-1）
 
 
 ---

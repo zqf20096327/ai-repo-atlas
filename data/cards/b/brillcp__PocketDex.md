@@ -1,6 +1,6 @@
 # brillcp/PocketDex
 
-⭐ 136 · Swift · MIT · 推送 2026-10-22 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
+⭐ 135 · Swift · MIT · 推送 2026-10-22 · [GitHub](https://github.com/brillcp/PocketDex) · 个人维护
 
 **SwiftUI 宝可梦图鉴与回合制对战示例应用，供 iOS 工程师学习**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brillcp/PocketDex 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-20", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 135 --> 139
-    line [138, 137, 136, 136]
+    x-axis ["2026-11-07", "2026-11-20", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 134 --> 139
+    line [138, 137, 136, 135]
 ```
 
-2026-11-06 138 → 2026-12-06 136（-2）
+2026-11-07 138 → 2026-12-07 135（-3）
 
 
 ---

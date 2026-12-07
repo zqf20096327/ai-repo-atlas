@@ -1,6 +1,6 @@
 # Eifptaur/Eif-MAPT-PersonaMorph
 
-⭐ 98 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/Eifptaur/Eif-MAPT-PersonaMorph) · [官网](https://github.com/Eifptaur/Eif-MAPT-PersonaMorph/releases/latest) · 个人维护 · 中文 README
+⭐ 99 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/Eifptaur/Eif-MAPT-PersonaMorph) · [官网](https://github.com/Eifptaur/Eif-MAPT-PersonaMorph/releases/latest) · 个人维护 · 中文 README
 
 **本地运行的微信群聊 AI 人设机器人，按角色口吻自动回群消息**
 
@@ -45,12 +45,12 @@ Windows 桌面应用（PySide6 控制台，27 个面板）：读取本机微信�
 ```mermaid
 xychart-beta
     title "Eifptaur/Eif-MAPT-PersonaMorph 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 97 --> 100
-    line [98, 99, 98, 98]
+    line [98, 99, 98, 99]
 ```
 
-2026-11-06 98 → 2026-12-06 98（+0）
+2026-11-07 98 → 2026-12-07 99（+1）
 
 
 ---

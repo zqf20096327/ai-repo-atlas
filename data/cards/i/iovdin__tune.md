@@ -1,6 +1,6 @@
 # iovdin/tune
 
-⭐ 29 · JavaScript · 推送 2026-11-28 · [GitHub](https://github.com/iovdin/tune) · 个人维护
+⭐ 29 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/iovdin/tune) · 个人维护
 
 **在文本文件中与 LLM 对话的工具与 JS SDK**
 
@@ -45,12 +45,12 @@ Tune 以 VSCode 扩展及 Neovim/Sublime 插件形式提供，让用户在纯文
 ```mermaid
 xychart-beta
     title "iovdin/tune 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-06 29 → 2026-12-06 29（+0）
+2026-11-07 29 → 2026-12-07 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Misfits-Rebels-Outcasts/MLXUI
 
-⭐ 25 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Misfits-Rebels-Outcasts/MLXUI) · [官网](https://connectcode.net/mlxui_local_llm_ai_browser.html) · 组织维护
+⭐ 25 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Misfits-Rebels-Outcasts/MLXUI) · [官网](https://connectcode.net/mlxui_local_llm_ai_browser.html) · 组织维护
 
 **Apple Silicon 上的 MLX 本地模型浏览与运行界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Misfits-Rebels-Outcasts/MLXUI 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-04", "2026-12-07"]
     y-axis "stars" 22 --> 40
     line [39, 27, 23, 24, 25, 25]
 ```
 
-2026-11-06 39 → 2026-12-06 25（-14）
+2026-11-07 39 → 2026-12-07 25（-14）
 
 
 ---

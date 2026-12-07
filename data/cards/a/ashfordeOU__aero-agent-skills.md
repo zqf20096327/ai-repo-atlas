@@ -1,6 +1,6 @@
 # ashfordeOU/aero-agent-skills
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/ashfordeOU/aero-agent-skills) · [官网](https://ashforde.org/aeroagentskills/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/ashfordeOU/aero-agent-skills) · [官网](https://ashforde.org/aeroagentskills/) · 组织维护
 
 **为 AI agent 提供航空航天工程认证流程技能库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ashfordeOU/aero-agent-skills 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 3 --> 14
-    line [4, 10, 11, 12, 13, 13]
+    x-axis ["2026-10-18", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 3 --> 15
+    line [4, 10, 11, 12, 13, 14]
 ```
 
-2026-10-18 4 → 2026-12-06 13（+9）
+2026-10-18 4 → 2026-12-07 14（+10）
 
 
 ---

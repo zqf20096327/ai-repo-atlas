@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rain13Sad/bcf-mnemovault 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 7, 7]
+    title "Rain13Sad/bcf-mnemovault 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 4 --> 8
+    line [5, 7, 7]
 ```
 
-2026-11-01 4 → 2026-12-06 7（+3）
+2026-11-02 5 → 2026-12-07 7（+2）
 
 
 ---

@@ -45,12 +45,12 @@ TypeScript 编写的 AssemblyAI API 客户端 SDK，主要面向 Node.js，同�
 ```mermaid
 xychart-beta
     title "AssemblyAI/assemblyai-node-sdk 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-06 77 → 2026-12-06 77（+0）
+2026-11-07 77 → 2026-12-07 77（+0）
 
 
 ---

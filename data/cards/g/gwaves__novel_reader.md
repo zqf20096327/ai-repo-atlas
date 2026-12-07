@@ -1,6 +1,6 @@
 # gwaves/novel_reader
 
-⭐ 13 · JavaScript · MIT · 推送 2026-07-18 · [GitHub](https://github.com/gwaves/novel_reader) · 组织维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-07-18 · [GitHub](https://github.com/gwaves/novel_reader) · 组织维护 · 中文 README
 
 **AI 原生长篇小说阅读器：知识图谱+RAG+多角色有声书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gwaves/novel_reader 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    x-axis ["2026-11-07", "2026-11-10", "2026-12-07"]
+    y-axis "stars" 10 --> 15
+    line [11, 13, 14]
 ```
 
-2026-11-06 11 → 2026-12-06 13（+2）
+2026-11-07 11 → 2026-12-07 14（+3）
 
 
 ---

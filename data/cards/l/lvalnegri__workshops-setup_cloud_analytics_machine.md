@@ -41,6 +41,18 @@
 > L13: ## Motivations
 > L16:  - your own *Shiny Server* to host your awesome data visualizations or dashboards, the results of statistical model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lvalnegri/workshops-setup_cloud_analytics_machine 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-06 17 → 2026-12-07 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6159ec710b7d` · [字段定义](../../DATASET.md)*

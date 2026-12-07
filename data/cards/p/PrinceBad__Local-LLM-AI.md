@@ -1,6 +1,6 @@
 # PrinceBad/Local-LLM-AI
 
-⭐ 19 · Kotlin · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PrinceBad/Local-LLM-AI) · [官网](https://github.com/PrinceBad/Local-LLM-AI/releases) · 个人维护
+⭐ 20 · Kotlin · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PrinceBad/Local-LLM-AI) · [官网](https://github.com/PrinceBad/Local-LLM-AI/releases) · 个人维护
 
 **在 Android 设备上离线运行大语言模型的多模态聊天客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PrinceBad/Local-LLM-AI 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 11 --> 20
-    line [12, 15, 16, 17, 18, 19]
+    title "PrinceBad/Local-LLM-AI 星数(近 7 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 21
+    line [12, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-06 12 → 2026-12-06 19（+7）
+2026-11-07 12 → 2026-12-07 20（+8）
 
 
 ---

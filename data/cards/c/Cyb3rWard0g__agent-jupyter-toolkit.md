@@ -1,6 +1,6 @@
 # Cyb3rWard0g/agent-jupyter-toolkit
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Cyb3rWard0g/agent-jupyter-toolkit) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Cyb3rWard0g/agent-jupyter-toolkit) · 个人维护
 
 **让 AI agent 通过 Jupyter 内核执行代码的 Python 工具包与 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cyb3rWard0g/agent-jupyter-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-25", "2026-12-07"]
     y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    line [25, 26, 25]
 ```
 
-2026-11-06 25 → 2026-12-06 26（+1）
+2026-11-07 25 → 2026-12-07 25（+0）
 
 
 ---

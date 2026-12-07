@@ -1,6 +1,6 @@
 # jithin-jz/ClashCode
 
-⭐ 15 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/jithin-jz/ClashCode) · [官网](https://clash.jithin.site) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/jithin-jz/ClashCode) · [官网](https://clash.jithin.site) · 个人维护
 
 **游戏化编程学习平台：闯关练代码，AI 导师辅助**
 
@@ -45,12 +45,12 @@ ClashCode 是一个以关卡闯关方式学习与练习编程的 Web 平台：�
 ```mermaid
 xychart-beta
     title "jithin-jz/ClashCode 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 14 --> 17
-    line [16, 15, 15]
+    line [16, 15, 16]
 ```
 
-2026-11-06 16 → 2026-12-06 15（-1）
+2026-11-07 16 → 2026-12-07 16（+0）
 
 
 ---

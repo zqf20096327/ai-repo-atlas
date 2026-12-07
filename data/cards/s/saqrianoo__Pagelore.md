@@ -1,6 +1,6 @@
 # saqrianoo/Pagelore
 
-⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/saqrianoo/Pagelore) · [官网](https://saqrianoo.github.io/Pagelore/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/saqrianoo/Pagelore) · [官网](https://saqrianoo.github.io/Pagelore/) · 个人维护
 
 **给 AI 应用接入文件/网页/S3 检索并返回带引用片段的 RAG 后端**
 
@@ -40,6 +40,18 @@
 > L28: Pagelore is a RAG backend built on FastAPI. Give it documents of almost any
 > L34: Pagelore is **the semantic layer only: it never uses an LLM to answer
 > L38: configuration.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saqrianoo/Pagelore 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-06 5 → 2026-12-07 7（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kakushiarerukea/Deinei
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kakushiarerukea/Deinei) · [官网](https://x.com/DeineiDev) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kakushiarerukea/Deinei) · [官网](https://x.com/DeineiDev) · 个人维护
 
 **全本地 AI 陪伴应用：长期记忆 RAG + 3D/Live2D 形象 + 实时语音**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kakushiarerukea/Deinei 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 17 --> 22
-    line [18, 20, 21, 21]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 17 --> 23
+    line [18, 20, 21, 22]
 ```
 
-2026-11-01 18 → 2026-12-06 21（+3）
+2026-11-02 18 → 2026-12-07 22（+4）
 
 
 ---

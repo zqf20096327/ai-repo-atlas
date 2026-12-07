@@ -1,10 +1,10 @@
 # KomorGiaoGiao/FirstCoder
 
-⭐ 247 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KomorGiaoGiao/FirstCoder) · [官网](https://komorgiaogiao.github.io/FirstCoder/) · 个人维护 · 中文 README
+⭐ 247 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KomorGiaoGiao/FirstCoder) · [官网](https://komorgiaogiao.github.io/FirstCoder/) · 个人维护 · 中文 README
 
-**本地 Python 编码 Agent：可日常使用且代码可通读**
+**可读源码的本地 Python 编码 Agent，供学习与日常使用**
 
-FirstCoder 是一个本地运行的 Python 编码 Agent，提供 Textual TUI、工具调用、权限确认、会话持久化与上下文压缩（compaction），约 2.5 万行 Python 代码、模块边界清晰，定位于既可日常使用又可端到端阅读学习的实现。Provider 适配以 OpenAI Chat Completions 兼容路径为主，另有 Anthropic Messages API 原生适配器，支持多模型配置、视觉输入暂存与 diff 审查式文件修改。通过 pipx 安装，附 pytest 测试与 Harbor 评测集成。
+一个真实可运行的本地编码 Agent：带 Textual TUI、工具调用、权限确认、会话持久化与上下文压缩。除日常使用外，强调内部机制可读——约 25k 行 Python、模块边界清晰，配有架构文档与阅读指南、pytest 测试和一个 Harbor 评测集成。支持 /goal 工作流（planner 生成 DAG、逐节点评估），配置走 TOML 文件，API key 存于环境变量。面向想学习、修改、扩展编码 Agent 的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FirstCoder 是一个本地运行的 Python 编码 Agent，提供 Textual TUI、�
 
 ## 能力要点
 
-- Textual TUI 展示 agent 循环、工具调用、权限提示与流式输出
-- 文件修改前生成带红绿标记的统一 diff 审查，可拒绝并反馈
-- OpenAI 兼容路径与 Anthropic Messages API 适配器，支持多模型配置切换
-- 会话持久化、恢复流程与上下文压缩
+- Textual TUI 内可见 agent loop、工具调用、权限提示与会话状态
+- Write/Edit 前展示 unified diff 审查，拒绝可附反馈让模型修改
+- /goal 规划器生成带依赖与验收标准的 DAG，逐节点独立评估
+- 会话持久化、resume/fork（仅 v3 schema）与上下文压缩
 
 ## 适用场景
 
-- 本地运行一个编码 Agent 处理日常编程任务
-- 研读编码 Agent 的内部机制（agent 循环、工具调用、权限、压缩）
-- 在小规模 Python 代码库上做扩展改造或作品集项目
+- 学习编码 Agent 的内部实现（工具调用、权限、压缩）
+- 在本地日常使用一个可审查源码的编码助手
+- 在此基础上改造为个人作品集或简历项目
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ FirstCoder 是一个本地运行的 Python 编码 Agent，提供 Textual TUI、�
 
 ## 证据(README 行号)
 
+> L5:  A local Python coding agent built to make agent internals visible.
 > L16: FirstCoder is a real, runnable local coding agent with a Textual TUI, tool calling, permissions, sessions, and cont
-> L90: - Local Python coding agent
+> L134: Provider support is centered on the OpenAI Chat Completions-compatible path and a native Anthropic Messages API ad
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "KomorGiaoGiao/FirstCoder 星数(近 12 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 228 --> 248
     line [229, 239, 240, 242, 243, 244, 245, 246, 245, 246, 247, 247]
 ```
 
-2026-11-06 229 → 2026-12-06 247（+18）
+2026-11-07 229 → 2026-12-07 247（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `d9bc21c59f2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `22bf3dd4bd8f` · [字段定义](../../DATASET.md)*

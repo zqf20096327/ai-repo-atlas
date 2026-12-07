@@ -47,12 +47,12 @@ ModCrafting 为 Claude Code、Codex、Cursor 等 26 个具名 AI 编码 Agent �
 ```mermaid
 xychart-beta
     title "newstarbar/ModCrafting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-06 22（+0）
+2026-11-30 22 → 2026-12-07 22（+0）
 
 
 ---

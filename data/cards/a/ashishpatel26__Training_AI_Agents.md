@@ -1,6 +1,6 @@
 # ashishpatel26/Training_AI_Agents
 
-⭐ 3 · Jupyter Notebook · 推送 2026-10-21 · [GitHub](https://github.com/ashishpatel26/Training_AI_Agents) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 LangChain/LangGraph 与本地模型学习 LLM Agent 的实操教程**
 

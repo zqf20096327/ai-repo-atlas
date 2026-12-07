@@ -1,6 +1,6 @@
 # wangkai930418/awesome-diffusion-categorized
 
-⭐ 2,221 · 推送 2026-03-16 · [GitHub](https://github.com/wangkai930418/awesome-diffusion-categorized) · 个人维护
+⭐ 2,222 · 推送 2026-03-16 · [GitHub](https://github.com/wangkai930418/awesome-diffusion-categorized) · 个人维护
 
 **按子领域分类的扩散模型论文清单，供研究者检索**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "wangkai930418/awesome-diffusion-categorized 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-12-07"]
     y-axis "stars" 2219 --> 2224
-    line [2223, 2222, 2221, 2220, 2221, 2221]
+    line [2223, 2222, 2221, 2220, 2221, 2222]
 ```
 
-2026-11-06 2,223 → 2026-12-06 2,221（-2）
+2026-11-07 2,223 → 2026-12-07 2,222（-1）
 
 
 ---

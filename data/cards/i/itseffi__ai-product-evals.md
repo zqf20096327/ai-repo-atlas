@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itseffi/ai-product-evals 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "itseffi/ai-product-evals 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 61 --> 64
-    line [63, 62]
+    line [63, 62, 62]
 ```
 
-2026-12-05 63 → 2026-12-06 62（-1）
+2026-12-05 63 → 2026-12-07 62（-1）
 
 
 ---

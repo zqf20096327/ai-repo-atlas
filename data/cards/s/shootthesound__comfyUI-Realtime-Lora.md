@@ -1,6 +1,6 @@
 # shootthesound/comfyUI-Realtime-Lora
 
-⭐ 585 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/shootthesound/comfyUI-Realtime-Lora) · 个人维护
+⭐ 587 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/shootthesound/comfyUI-Realtime-Lora) · 个人维护
 
 **ComfyUI 内直接训练与分块编辑 LoRA 的节点工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shootthesound/comfyUI-Realtime-Lora 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 573 --> 586
-    line [574, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585]
+    title "shootthesound/comfyUI-Realtime-Lora 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 573 --> 588
+    line [574, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 587]
 ```
 
-2026-11-06 574 → 2026-12-06 585（+11）
+2026-11-07 574 → 2026-12-07 587（+13）
 
 
 ---

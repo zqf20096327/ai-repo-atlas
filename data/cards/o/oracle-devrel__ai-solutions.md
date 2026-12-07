@@ -46,12 +46,12 @@ Oracle DevRel 团队维护的 AI 解决方案集合，收录可部署应用、�
 ```mermaid
 xychart-beta
     title "oracle-devrel/ai-solutions 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-06 25 → 2026-12-06 25（+0）
+2026-11-07 25 → 2026-12-07 25（+0）
 
 
 ---

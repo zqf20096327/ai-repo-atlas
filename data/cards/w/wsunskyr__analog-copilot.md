@@ -1,6 +1,6 @@
 # wsunskyr/analog-copilot
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wsunskyr/analog-copilot) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/wsunskyr/analog-copilot) · 个人维护 · 中文 README
 
 **给模拟 IC 设计者的 Cadence Virtuoso MCP 工具底座**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wsunskyr/analog-copilot 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 7]
 ```
 
-2026-12-03 3 → 2026-12-06 5（+2）
+2026-12-03 3 → 2026-12-07 7（+4）
 
 
 ---

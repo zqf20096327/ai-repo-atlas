@@ -1,6 +1,6 @@
 # EmaFanClub/EverMemoryArchive
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/EmaFanClub/EverMemoryArchive) · 组织维护 · 中文 README
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/EmaFanClub/EverMemoryArchive) · 组织维护 · 中文 README
 
 **陪伴型 AI：可成长的虚拟角色长期记忆与生活**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EmaFanClub/EverMemoryArchive 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-22", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-22", "2026-12-07"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-06 29 → 2026-12-06 30（+1）
+2026-11-07 29 → 2026-12-07 30（+1）
 
 
 ---

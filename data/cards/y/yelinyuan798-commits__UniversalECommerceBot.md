@@ -1,6 +1,6 @@
 # yelinyuan798-commits/UniversalECommerceBot
 
-⭐ 60 · Python · 推送 2026-11-04 · [GitHub](https://github.com/yelinyuan798-commits/UniversalECommerceBot) · 个人维护 · 中文 README
+⭐ 60 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/yelinyuan798-commits/UniversalECommerceBot) · 个人维护 · 中文 README
 
 **给电商店铺用的自动回复客服工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yelinyuan798-commits/UniversalECommerceBot 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-07"]
     y-axis "stars" 48 --> 61
     line [49, 53, 54, 55, 56, 58, 59, 60, 60]
 ```
 
-2026-11-06 49 → 2026-12-06 60（+11）
+2026-11-07 49 → 2026-12-07 60（+11）
 
 
 ---

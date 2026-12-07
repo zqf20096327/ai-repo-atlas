@@ -1,6 +1,6 @@
 # mez-0/vulnify
 
-⭐ 38 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/mez-0/vulnify) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mez-0/vulnify) · 个人维护
 
 **聚合五大 CVE 数据源并经 MCP 供 AI agent 查询的漏洞库**
 
@@ -45,12 +45,12 @@ CVE 摄取与富化流水线：从 CVEProject、NVD、CISA KEV、EPSS、OSV 及 
 ```mermaid
 xychart-beta
     title "mez-0/vulnify 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-06 38 → 2026-12-06 38（+0）
+2026-11-07 38 → 2026-12-07 38（+0）
 
 
 ---

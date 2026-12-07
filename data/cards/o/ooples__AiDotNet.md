@@ -1,6 +1,6 @@
 # ooples/AiDotNet
 
-⭐ 75 · C# · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
+⭐ 75 · C# · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
 
 **.NET 开发者的 C# AI/ML 库：训练与推理多类模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ooples/AiDotNet 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-07"]
     y-axis "stars" 60 --> 76
     line [61, 68, 71, 75, 75]
 ```
 
-2026-11-06 61 → 2026-12-06 75（+14）
+2026-11-07 61 → 2026-12-07 75（+14）
 
 
 ---

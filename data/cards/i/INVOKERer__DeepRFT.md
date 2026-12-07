@@ -45,12 +45,12 @@ AAAI 2023 Oral 论文《Intriguing Findings of Frequency Selection for Image Deb
 ```mermaid
 xychart-beta
     title "INVOKERer/DeepRFT 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 273 --> 275
     line [274, 274]
 ```
 
-2026-11-06 274 → 2026-12-06 274（+0）
+2026-11-07 274 → 2026-12-07 274（+0）
 
 
 ---

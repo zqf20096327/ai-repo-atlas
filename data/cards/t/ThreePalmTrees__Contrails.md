@@ -1,6 +1,6 @@
 # ThreePalmTrees/Contrails
 
-⭐ 19 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ThreePalmTrees/Contrails) · [官网](https://getcontrails.com) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ThreePalmTrees/Contrails) · [官网](https://getcontrails.com) · 个人维护
 
 **桌面应用：自动将 AI 编码代理会话存为可检索的 Markdown**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThreePalmTrees/Contrails 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-06 19 → 2026-12-06 19（+0）
+2026-11-07 19 → 2026-12-07 19（+0）
 
 
 ---

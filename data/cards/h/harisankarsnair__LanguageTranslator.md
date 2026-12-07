@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "harisankarsnair/LanguageTranslator 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

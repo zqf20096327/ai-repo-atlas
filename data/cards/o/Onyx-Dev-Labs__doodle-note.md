@@ -1,6 +1,6 @@
 # Onyx-Dev-Labs/doodle-note
 
-⭐ 187 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Onyx-Dev-Labs/doodle-note) · [官网](https://www.doodlenote.ai) · 组织维护
+⭐ 188 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Onyx-Dev-Labs/doodle-note) · [官网](https://www.doodlenote.ai) · 组织维护
 
 **本地优先的会议录制与 AI 笔记应用，录音不出设备**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Onyx-Dev-Labs/doodle-note 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-12-06"]
-    y-axis "stars" 181 --> 188
-    line [182, 183, 184, 186, 187, 187]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-12-07"]
+    y-axis "stars" 181 --> 189
+    line [182, 183, 184, 186, 187, 188]
 ```
 
-2026-11-06 182 → 2026-12-06 187（+5）
+2026-11-07 182 → 2026-12-07 188（+6）
 
 
 ---

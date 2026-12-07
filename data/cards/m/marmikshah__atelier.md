@@ -1,6 +1,6 @@
 # marmikshah/atelier
 
-⭐ 52 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
+⭐ 53 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
 **给 AI Agent 用的无头像素画与动画编辑工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "marmikshah/atelier 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52]
+    title "marmikshah/atelier 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 49 --> 54
+    line [50, 51, 52, 53]
 ```
 
-2026-12-04 50 → 2026-12-06 52（+2）
+2026-12-04 50 → 2026-12-07 53（+3）
 
 
 ---

@@ -45,12 +45,12 @@ Canonical Voting（CVPR 2022）的官方 PyTorch 实现。方法将 Hough 投票
 ```mermaid
 xychart-beta
     title "qq456cvb/CanonicalVoting 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-06 49 → 2026-12-06 49（+0）
+2026-11-07 49 → 2026-12-07 49（+0）
 
 
 ---

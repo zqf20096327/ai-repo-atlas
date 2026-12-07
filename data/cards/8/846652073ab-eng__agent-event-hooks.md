@@ -1,6 +1,6 @@
 # 846652073ab-eng/agent-event-hooks
 
-⭐ 83 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/846652073ab-eng/agent-event-hooks) · [官网](https://846652073ab-eng.github.io/agent-event-hooks/) · 组织维护 · 中文 README
+⭐ 88 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/846652073ab-eng/agent-event-hooks) · [官网](https://846652073ab-eng.github.io/agent-event-hooks/) · 组织维护 · 中文 README
 
 **给 AI agent 运行时加装钩子层与护栏的中间件库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "846652073ab-eng/agent-event-hooks 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 0 --> 90
-    line [6, 66, 83]
+    title "846652073ab-eng/agent-event-hooks 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 0 --> 96
+    line [6, 66, 83, 88]
 ```
 
-2026-12-04 6 → 2026-12-06 83（+77）
+2026-12-04 6 → 2026-12-07 88（+82）
 
 
 ---

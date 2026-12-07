@@ -41,6 +41,18 @@
 > L3: A hands-on course in 12 notebooks, from Python basics to building and validating QSAR models and running virtual scr
 > L17: Each notebook runs end to end on free Google Colab, so there is nothing to install. The datasets are small public o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hentablihamza/practical-cheminformatics-course 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8f149e49b49f` · [字段定义](../../DATASET.md)*

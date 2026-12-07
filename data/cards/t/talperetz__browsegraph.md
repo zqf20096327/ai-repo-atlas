@@ -45,13 +45,13 @@ Chrome 扩展，将用户浏览的网页自动构建为知识图谱并支持检�
 
 ```mermaid
 xychart-beta
-    title "talperetz/browsegraph 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "talperetz/browsegraph 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 92 --> 95
-    line [93, 94]
+    line [93, 94, 94]
 ```
 
-2026-11-06 93 → 2026-12-06 94（+1）
+2026-11-07 93 → 2026-12-07 94（+1）
 
 
 ---

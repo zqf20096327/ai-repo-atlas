@@ -46,12 +46,12 @@ RAFT（Retrieval-Augmented Fine-Tuning）提供一个 CLI 工作流，从推文�
 ```mermaid
 xychart-beta
     title "lumpenspace/raft 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 176 --> 179
     line [177, 178, 178]
 ```
 
-2026-11-06 177 → 2026-12-06 178（+1）
+2026-11-07 177 → 2026-12-07 178（+1）
 
 
 ---

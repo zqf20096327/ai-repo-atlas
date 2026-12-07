@@ -1,6 +1,6 @@
 # aicayzer/companies-house-mcp
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aicayzer/companies-house-mcp) · [官网](https://companies-house.uk) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aicayzer/companies-house-mcp) · [官网](https://companies-house.uk) · 个人维护
 
 **英国 Companies House 公共登记册的 CLI 与 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aicayzer/companies-house-mcp 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-07"]
     y-axis "stars" 10 --> 48
-    line [13, 45, 39, 35, 35]
+    line [13, 45, 39, 35, 36]
 ```
 
-2026-11-06 13 → 2026-12-06 35（+22）
+2026-11-07 13 → 2026-12-07 36（+23）
 
 
 ---

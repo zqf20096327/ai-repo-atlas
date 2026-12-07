@@ -1,6 +1,6 @@
 # ahaodev/shadmin
 
-⭐ 179 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ahaodev/shadmin) · [官网](https://shadmin.ahaodev.com) · 个人维护 · 中文 README
+⭐ 179 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ahaodev/shadmin) · [官网](https://shadmin.ahaodev.com) · 个人维护 · 中文 README
 
 **给开发者提供 Go+React 全栈 RBAC 权限管理后台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ahaodev/shadmin 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-27", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-27", "2026-12-05", "2026-12-07"]
     y-axis "stars" 173 --> 180
     line [174, 175, 176, 177, 178, 179, 179]
 ```
 
-2026-11-06 174 → 2026-12-06 179（+5）
+2026-11-07 174 → 2026-12-07 179（+5）
 
 
 ---

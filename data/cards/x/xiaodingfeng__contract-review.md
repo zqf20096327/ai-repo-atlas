@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaodingfeng/contract-review 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
+    title "xiaodingfeng/contract-review 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 169 --> 172
-    line [170, 171]
+    line [170, 171, 171]
 ```
 
-2026-12-02 170 → 2026-12-06 171（+1）
+2026-12-02 170 → 2026-12-07 171（+1）
 
 
 ---

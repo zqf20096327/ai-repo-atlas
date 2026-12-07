@@ -1,6 +1,6 @@
 # apache/cloudberry-pxf
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/apache/cloudberry-pxf) · [官网](https://cloudberry.apache.org) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apache/cloudberry-pxf) · [官网](https://cloudberry.apache.org) · 组织维护
 
 **让 Greenplum/Cloudberry 查询外部数据的扩展框架**
 
@@ -45,12 +45,12 @@ Apache Cloudberry 的平台扩展框架（源自 greenplum/pxf 定制），使�
 ```mermaid
 xychart-beta
     title "apache/cloudberry-pxf 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-06 13 → 2026-12-06 14（+1）
+2026-11-07 13 → 2026-12-07 14（+1）
 
 
 ---

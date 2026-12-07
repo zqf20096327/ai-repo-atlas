@@ -1,6 +1,6 @@
 # shura-v/valdis-ai
 
-⭐ 12 · Swift · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/shura-v/valdis-ai) · [官网](https://valdis.app) · 个人维护
+⭐ 14 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/shura-v/valdis-ai) · [官网](https://valdis.app) · 个人维护
 
 **macOS/iOS 本地优先 AI 陪伴应用：3D 头像与端侧语音对话**
 
@@ -39,6 +39,18 @@
 
 > L7:  Native local-first AI companion for macOS , iOS , and iPadOS .
 > L24: - **Flexible LLM backends:** Apple Foundation Models (offline on-device) plus any local or cloud HTTP LLM via stand
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shura-v/valdis-ai 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-06 12 → 2026-12-07 14（+2）
 
 
 ---

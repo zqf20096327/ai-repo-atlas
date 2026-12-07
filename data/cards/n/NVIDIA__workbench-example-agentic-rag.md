@@ -1,6 +1,6 @@
 # NVIDIA/workbench-example-agentic-rag
 
-⭐ 177 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/NVIDIA/workbench-example-agentic-rag) · 组织维护
+⭐ 178 · Jupyter Notebook · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/NVIDIA/workbench-example-agentic-rag) · 组织维护
 
 **带准确性与幻觉控制的 Agentic RAG 示例 Web 应用**
 
@@ -45,13 +45,13 @@ NVIDIA AI Workbench 的示例项目：在 RAG 上叠加 agent 层，先判断上
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/workbench-example-agentic-rag 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 173 --> 178
-    line [176, 174, 177, 177]
+    title "NVIDIA/workbench-example-agentic-rag 星数(近 3 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 173 --> 179
+    line [174, 177, 178]
 ```
 
-2026-11-02 176 → 2026-12-06 177（+1）
+2026-11-06 174 → 2026-12-07 178（+4）
 
 
 ---

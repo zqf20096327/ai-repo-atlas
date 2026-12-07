@@ -1,6 +1,6 @@
 # gtt116/enikk
 
-⭐ 78 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
+⭐ 78 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gtt116/enikk) · [官网](https://enikk.gaott.top/) · 个人维护 · 中文 README
 
 **开源 Computer Use Agent：用任意模型自主操控桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gtt116/enikk 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-12-07"]
     y-axis "stars" 71 --> 79
     line [72, 77, 78, 78]
 ```
 
-2026-11-06 72 → 2026-12-06 78（+6）
+2026-11-07 72 → 2026-12-07 78（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # spider-rs/spider-clients
 
-⭐ 26 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/spider-rs/spider-clients) · [官网](https://spider.cloud/github/clients) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/spider-rs/spider-clients) · [官网](https://spider.cloud/github/clients) · 组织维护
 
 **Spider Cloud 网页爬虫服务的多语言客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spider-rs/spider-clients 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-06 26 → 2026-12-06 26（+0）
+2026-11-07 26 → 2026-12-07 26（+0）
 
 
 ---

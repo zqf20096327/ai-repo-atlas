@@ -1,6 +1,6 @@
 # lomolabs/lomina
 
-⭐ 5 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lomolabs/lomina) · [官网](https://perf.lomo.dev/) · 组织维护
+⭐ 6 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lomolabs/lomina) · [官网](https://perf.lomo.dev/) · 组织维护
 
 **面向双路工作站/服务器的 Strata 推理引擎调优分支，服务 MoE LLM**
 
@@ -46,12 +46,12 @@ Lomina 是 lomo.dev 对 Lamina（Strata 推理引擎的分支）的再分支，�
 ```mermaid
 xychart-beta
     title "lomolabs/lomina 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-05 5 → 2026-12-06 5（+0）
+2026-12-05 5 → 2026-12-07 6（+1）
 
 
 ---

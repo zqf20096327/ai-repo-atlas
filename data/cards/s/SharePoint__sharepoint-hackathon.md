@@ -45,13 +45,13 @@ Microsoft SharePoint 团组发布的黑客松落地页：活动于 2026 年 3 �
 
 ```mermaid
 xychart-beta
-    title "SharePoint/sharepoint-hackathon 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    title "SharePoint/sharepoint-hackathon 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
     y-axis "stars" 150 --> 155
-    line [151, 153, 154]
+    line [151, 153, 154, 154]
 ```
 
-2026-11-06 151 → 2026-12-06 154（+3）
+2026-11-07 151 → 2026-12-07 154（+3）
 
 
 ---

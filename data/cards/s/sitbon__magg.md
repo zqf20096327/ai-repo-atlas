@@ -1,6 +1,6 @@
 # sitbon/magg
 
-⭐ 143 · Python · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/sitbon/magg) · [官网](https://pypi.org/project/magg/) · 个人维护
+⭐ 142 · Python · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/sitbon/magg) · [官网](https://pypi.org/project/magg/) · 个人维护
 
 **管理并代理多个 MCP server 的聚合器，让 LLM 自助扩展工具**
 
@@ -46,12 +46,12 @@ Magg 是一个 meta-MCP server：作为中心枢纽管理、聚合并代理其�
 ```mermaid
 xychart-beta
     title "sitbon/magg 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 142 --> 145
-    line [144, 143, 143]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 141 --> 145
+    line [144, 143, 142]
 ```
 
-2026-11-06 144 → 2026-12-06 143（-1）
+2026-11-07 144 → 2026-12-07 142（-2）
 
 
 ---

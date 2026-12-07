@@ -1,6 +1,6 @@
 # langchain-ai/langgraph-bigtool
 
-⭐ 563 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langgraph-bigtool) · 组织维护
+⭐ 564 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langgraph-bigtool) · 组织维护
 
 **Python 库：为 LangGraph agent 提供海量工具的检索接入**
 
@@ -44,12 +44,12 @@ langchain-ai 团队维护的 Python 库，基于 LangGraph 长期记忆存储，
 ```mermaid
 xychart-beta
     title "langchain-ai/langgraph-bigtool 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 557 --> 564
-    line [558, 559, 561, 562, 561, 562, 563, 562, 563, 563]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 557 --> 565
+    line [558, 559, 561, 562, 561, 562, 563, 562, 563, 564]
 ```
 
-2026-11-06 558 → 2026-12-06 563（+5）
+2026-11-07 558 → 2026-12-07 564（+6）
 
 
 ---

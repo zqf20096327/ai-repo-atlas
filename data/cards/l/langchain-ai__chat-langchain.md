@@ -1,6 +1,6 @@
 # langchain-ai/chat-langchain
 
-⭐ 6,479 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/langchain-ai/chat-langchain) · [官网](https://chat.langchain.com) · 组织维护
+⭐ 6,480 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/chat-langchain) · [官网](https://chat.langchain.com) · 组织维护
 
 **回答 LangChain 文档问题的文档助手 Agent 参考实现**
 
@@ -45,13 +45,13 @@ langchain-ai 官方的文档问答助手 Agent，回答关于 LangChain、LangGr
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/chat-langchain 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-05", "2026-12-06"]
+    title "langchain-ai/chat-langchain 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 6470 --> 6481
-    line [6471, 6475, 6476, 6477, 6479, 6478, 6479, 6478, 6479, 6480, 6479]
+    line [6471, 6475, 6476, 6477, 6479, 6478, 6479, 6478, 6479, 6480, 6479, 6480]
 ```
 
-2026-11-06 6,471 → 2026-12-06 6,479（+8）
+2026-11-07 6,471 → 2026-12-07 6,480（+9）
 
 
 ---

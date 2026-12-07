@@ -1,10 +1,10 @@
 # modelscope/FunASR
 
-⭐ 21,224 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/modelscope/FunASR) · [官网](www.funasr.com) · 组织维护 · 中文 README
+⭐ 21,228 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/modelscope/FunASR) · [官网](www.funasr.com) · 组织维护 · 中文 README
 
-**语音识别工具包：为开发者提供训练、推理、流式 ASR 与部署**
+**语音识别工具包：训练/推理/流式 ASR、VAD、标点与说话人分离**
 
-FunASR 是一个语音识别工具包，覆盖离线/流式 ASR、VAD、标点、说话人分离、情感与音频事件识别等任务，通过 AutoModel 选择任务与 checkpoint，任务与运行时可分开选择。支持 PyPI 安装、源码安装、HTTP 服务（OpenAI 兼容接口）、Docker 流式服务以及 llama.cpp/GGUF 无 Python 的 CPU/边缘部署，并提供 MCP Server 与 vLLM 批量加速路径。模型许可证与工具包 MIT 许可证相互独立。
+FunASR 是工业级语音识别工具包，覆盖离线、流式与边缘部署。提供任务-模型-运行时可分离的组合方式：ASR 转写、VAD、标点、说话人分离、情感与音频事件识别，包含 SenseVoiceSmall、Paraformer、Fun-ASR-Nano 等模型清单。支持 Python AutoModel、CLI、OpenAI 兼容 HTTP 服务、MCP Server，以及 llama.cpp/GGUF 单二进制 CPU/边缘运行与 Docker 流式服务。Python ≥ 3.8，PyPI 安装；GPU 需自装匹配 CUDA 的 PyTorch wheel。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ FunASR 是一个语音识别工具包，覆盖离线/流式 ASR、VAD、标点�
 
 ## 能力要点
 
-- AutoModel 一条流水线组合 VAD+ASR+标点+说话人嵌入聚类
-- OpenAI 兼容 API 服务与 MCP Server（供 Claude/Cursor 等调用）
-- llama.cpp/GGUF 单二进制 CPU/边缘部署，含 Vulkan 与 CUDA Windows 包
-- Model Zoo 含 Paraformer、SenseVoiceSmall、Fun-ASR-Nano 等多语言 checkpoint
+- 统一 AutoModel 接口组合 VAD、ASR、标点、说话人嵌入聚类管线
+- OpenAI 兼容 API 服务与 MCP Server（面向 Claude/Cursor/LangChain/Dify/AutoGen）
+- llama.cpp/GGUF 单二进制 CPU/边缘部署，内置 FSMN-VAD，无需 Python 运行时
+- 支持 vLLM 批量推理加速与 Docker 流式服务
 
 ## 适用场景
 
-- 为中文/多语种音频文件批量生成带时间戳的转录文本
-- 部署流式实时语音识别 WebSocket 服务
-- 在无 GPU 的边缘设备上以单二进制运行语音识别
-- 为语音 agent 提供 OpenAI 兼容或 MCP 接入
+- 为中文/多语种音频做离线文件转写与标点恢复
+- 搭建实时流式语音识别 WebSocket 服务
+- 部署 OpenAI 兼容接口给语音 agent 或应用调用
+- 在无 GPU 的边缘设备上以 GGUF 二进制运行 ASR
 
 ## 场景标签
 
@@ -47,20 +47,20 @@ FunASR 是一个语音识别工具包，覆盖离线/流式 ASR、VAD、标点�
 
 > L5:  Industrial speech recognition toolkit for offline, streaming, and edge deployment.
 > L114: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
-> L242: Run **SenseVoice / Paraformer / Fun-ASR-Nano** as a **single self-contained binary** on CPU and edge devices — thi
+> L121: |LLM-based file transcription|Fun-ASR-Nano|`AutoModel`; split-engine `AutoModelVLLM` for the documented GPU path|B
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "modelscope/FunASR 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 20762 --> 21266
-    line [20804, 20964, 20993, 20999, 21008, 21018, 21025, 21033, 21050, 21061, 21065, 21074, 21084, 21093, 21100, 21108, 21128, 21139, 21152, 21158, 21165, 21181, 21199, 21210, 21221, 21224]
+    title "modelscope/FunASR 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 20762 --> 21270
+    line [20804, 20964, 20993, 20999, 21008, 21018, 21025, 21033, 21050, 21061, 21065, 21074, 21084, 21093, 21100, 21108, 21128, 21139, 21152, 21158, 21165, 21181, 21199, 21210, 21221, 21224, 21228]
 ```
 
-2026-11-06 20,804 → 2026-12-06 21,224（+420）
+2026-11-07 20,804 → 2026-12-07 21,228（+424）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `9f773ec3b9bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ee449130632e` · [字段定义](../../DATASET.md)*

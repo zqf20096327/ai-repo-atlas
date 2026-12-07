@@ -1,6 +1,6 @@
 # Bellman281/esp32-tinyLLM
 
-⭐ 49 · Rust · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/Bellman281/esp32-tinyLLM) · 个人维护
+⭐ 50 · Rust · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/Bellman281/esp32-tinyLLM) · 个人维护
 
 **在 ESP32-S3 上运行 28.9M 参数小语言模型的 Rust 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bellman281/esp32-tinyLLM 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 46 --> 50
-    line [47, 48, 49, 49]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 46 --> 51
+    line [47, 48, 49, 50]
 ```
 
-2026-11-06 47 → 2026-12-06 49（+2）
+2026-11-07 47 → 2026-12-07 50（+3）
 
 
 ---

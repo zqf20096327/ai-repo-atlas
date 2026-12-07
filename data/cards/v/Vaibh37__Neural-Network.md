@@ -1,6 +1,6 @@
 # Vaibh37/Neural-Network
 
-⭐ 25 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Vaibh37/Neural-Network) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Vaibh37/Neural-Network) · 个人维护
 
 **从零构建神经网络的学习笔记与代码库（NumPy 实现可训练 XOR 网络）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vaibh37/Neural-Network 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-15", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 24, 25]
+    title "Vaibh37/Neural-Network 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-15", "2026-11-26", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 23 --> 29
+    line [24, 25, 24, 25, 28]
 ```
 
-2026-11-06 24 → 2026-12-06 25（+1）
+2026-11-07 24 → 2026-12-07 28（+4）
 
 
 ---

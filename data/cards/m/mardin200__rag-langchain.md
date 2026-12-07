@@ -1,6 +1,6 @@
 # mardin200/rag-langchain
 
-⭐ 3 · HTML · 推送 2026-10-25 · [GitHub](https://github.com/mardin200/rag-langchain) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于文档的 RAG 问答机器人，用 LangChain/FastAPI/Chroma 构建**
 

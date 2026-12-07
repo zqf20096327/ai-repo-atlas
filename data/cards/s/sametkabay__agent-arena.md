@@ -1,6 +1,6 @@
 # sametkabay/agent-arena
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sametkabay/agent-arena) · [官网](https://sametkabay.github.io/agent-arena/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/sametkabay/agent-arena) · [官网](https://sametkabay.github.io/agent-arena/) · 个人维护
 
 **浏览器端多智能体 3D 沙盒：在地图上放置 LLM 角色并对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sametkabay/agent-arena 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 13 --> 20
-    line [14, 17, 18, 19, 19]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 13 --> 21
+    line [14, 17, 18, 19, 20]
 ```
 
-2026-11-06 14 → 2026-12-06 19（+5）
+2026-11-07 14 → 2026-12-07 20（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # hamza-gouda1/espial
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/hamza-gouda1/espial) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/hamza-gouda1/espial) · 个人维护
 
 **Linux 桌面上统一监控多个 AI 订阅账户配额的工具**
 
@@ -40,6 +40,18 @@
 > L12: Live quota monitor for every AI subscription account at once — **Codex**, **Antigravity**, **Claude**, and **Z.ai (
 > L70: - **Agent-native MCP server (`espial mcp`):** Zero-dependency read-only stdio JSON-RPC 2.0 server with strict input
 > L77: Espial includes a built-in stdio MCP server (`espial mcp`) so Claude Code, Codex, Cursor, Antigravity, and other MC
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hamza-gouda1/espial 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # future-agi/agent-learning-kit
 
-⭐ 129 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
+⭐ 129 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
 
 **面向 AI agent 开发者的本地优先测试、仿真、红队与优化 SDK/CLI**
 
@@ -46,12 +46,12 @@ Agent Learning Kit 是 Future AGI 开源的本地优先 SDK 与 CLI（Python 包
 ```mermaid
 xychart-beta
     title "future-agi/agent-learning-kit 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-07"]
     y-axis "stars" 127 --> 130
     line [128, 129, 128, 129, 129]
 ```
 
-2026-11-06 128 → 2026-12-06 129（+1）
+2026-11-07 128 → 2026-12-07 129（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # xorbitsai/inference
 
-⭐ 9,704 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xorbitsai/inference) · [官网](https://inference.readthedocs.io) · 组织维护 · 中文 README
+⭐ 9,707 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/xorbitsai/inference) · [官网](https://inference.readthedocs.io) · 组织维护 · 中文 README
 
-**开源分布式推理平台：一键部署并服务多模态模型**
+**分布式模型推理平台：本地到集群部署多模态模型并提供 OpenAI 兼容 API**
 
-Xinference (Xorbits Inference) 是一个开源分布式推理平台，内置 400+ 模型，覆盖语言、视觉、嵌入、重排、图像、音频、视频及实验性的决策、3D 与世界生成模型，支持注册自定义模型。部署从单机到分布式集群，可选择 vLLM、SGLang、TRT-LLM、Transformers、llama.cpp、MLX 等引擎，硬件覆盖 CPU、GPU、Apple Silicon 与 MLU。通过 Web UI、CLI、Python SDK 管理部署，并以 OpenAI 兼容 API 对外提供服务，另有含高可用与权限治理的 Enterprise 商业版。
+Xinference 是开源分布式推理平台，内置 400+ 模型覆盖语言、视觉、嵌入、重排、图像、音频、视频及实验性的决策、3D 与世界生成模型，支持注册自定义模型（含 Flexible 类型的传统 ML 模型）。可选用 vLLM、SGLang、TRT-LLM、Transformers、llama.cpp、MLX 等引擎，在 CPU、GPU、Apple Silicon 及 MLU 上运行，支持单机到多 worker 分布式部署与 prefill/decode 分离。通过 Web UI、CLI、Python SDK 管理模型，以 OpenAI/Anthropic 兼容端点对外服务。另提供含高可用、权限治理、可观测性的 Xinference Enterprise 商业版。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Xinference (Xorbits Inference) 是一个开源分布式推理平台，内置 400
 
 ## 能力要点
 
-- 400+ 内置模型，支持语言/视觉/嵌入/重排/图像/音频/视频等类型
+- 400+ 内置模型目录，支持注册自定义与 Flexible 传统 ML 模型
 - 多引擎可选：vLLM、SGLang、TRT-LLM、Transformers、llama.cpp、MLX
-- 分布式部署支持跨 worker 运行大模型与 prefill/decode 分离
-- OpenAI 与 Anthropic 兼容端点，附 Web UI、CLI、Python SDK
+- OpenAI/Anthropic 兼容端点，含流式与工具调用
+- Web UI 内置模型性能基准测试（吞吐、TTFT、TPOT）
 
 ## 适用场景
 
-- 在本地笔记本或 GPU 服务器上自托管 LLM 并通过 OpenAI 兼容 API 调用
-- 在集群中部署和管理多副本、多引擎的模型服务
-- 在 Web UI 中对已部署的聊天模型做吞吐与延迟基准测试
-- 为 LangChain、LlamaIndex、Dify 等应用接入模型后端
+- 在笔记本或分布式集群上部署并服务多种模态模型
+- 为应用提供 OpenAI 兼容 API 接入点
+- 用 Web UI 管理模型部署并做并发性能对比
+- 在异构硬件（CPU/GPU/Apple Silicon/MLU）上运行推理
 
 ## 场景标签
 
@@ -47,13 +47,13 @@ Xinference (Xorbits Inference) 是一个开源分布式推理平台，内置 400
 ```mermaid
 xychart-beta
     title "xorbitsai/inference 星数(近 24 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 9618 --> 9711
-    line [9625, 9646, 9651, 9653, 9655, 9658, 9661, 9663, 9666, 9667, 9666, 9667, 9668, 9667, 9670, 9674, 9676, 9680, 9684, 9686, 9694, 9698, 9704, 9704]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 9617 --> 9715
+    line [9625, 9646, 9651, 9653, 9655, 9658, 9661, 9663, 9666, 9667, 9666, 9667, 9668, 9667, 9670, 9674, 9676, 9680, 9684, 9686, 9694, 9698, 9704, 9707]
 ```
 
-2026-11-06 9,625 → 2026-12-06 9,704（+79）
+2026-11-07 9,625 → 2026-12-07 9,707（+82）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ac665491ce21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6e6668344242` · [字段定义](../../DATASET.md)*

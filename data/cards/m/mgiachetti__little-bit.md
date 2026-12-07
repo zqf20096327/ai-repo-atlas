@@ -1,6 +1,6 @@
 # mgiachetti/little-bit
 
-⭐ 10 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/mgiachetti/little-bit) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/mgiachetti/little-bit) · 个人维护
 
 **LLM 亚1比特压缩方法的 PyTorch 复现研究库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mgiachetti/little-bit 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 4 --> 11
-    line [5, 7, 8, 10, 10]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 4 --> 12
+    line [5, 7, 8, 10, 11]
 ```
 
-2026-11-23 5 → 2026-12-06 10（+5）
+2026-11-23 5 → 2026-12-07 11（+6）
 
 
 ---

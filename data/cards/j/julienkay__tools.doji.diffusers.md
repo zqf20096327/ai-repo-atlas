@@ -1,6 +1,6 @@
 # julienkay/tools.doji.diffusers
 
-⭐ 66 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.diffusers) · 个人维护
+⭐ 67 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.diffusers) · 个人维护
 
 **Unity 开发者在端侧运行 Stable Diffusion 等扩散模型生成图像**
 
@@ -46,12 +46,12 @@ Hugging Face diffusers 的 Unity 移植包，基于 Unity Inference Engine 在�
 ```mermaid
 xychart-beta
     title "julienkay/tools.doji.diffusers 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-11-26", "2026-12-07"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-11-26 66 → 2026-12-06 66（+0）
+2026-11-26 66 → 2026-12-07 67（+1）
 
 
 ---

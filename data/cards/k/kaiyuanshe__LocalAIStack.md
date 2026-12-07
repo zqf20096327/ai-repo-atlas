@@ -1,6 +1,6 @@
 # kaiyuanshe/LocalAIStack
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/kaiyuanshe/LocalAIStack) · 组织维护 · 中文 README
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kaiyuanshe/LocalAIStack) · 组织维护 · 中文 README
 
 **面向开发者的本地 AI 工作站软件栈：统一安装管理推理运行时与模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kaiyuanshe/LocalAIStack 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

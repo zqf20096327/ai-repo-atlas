@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    title "microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-07"]
     y-axis "stars" 21 --> 26
-    line [23, 22, 23, 25, 25]
+    line [22, 23, 25, 25]
 ```
 
-2026-11-02 23 → 2026-12-06 25（+2）
+2026-11-06 22 → 2026-12-07 25（+3）
 
 
 ---

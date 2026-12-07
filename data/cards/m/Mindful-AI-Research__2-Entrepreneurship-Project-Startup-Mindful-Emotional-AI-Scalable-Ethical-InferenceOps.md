@@ -44,13 +44,13 @@ PUC-SP 人文 AI 与数据科学本科创新实验室的创业项目仓库，内
 
 ```mermaid
 xychart-beta
-    title "Mindful-AI-Research/2-Entrepreneurship-Project-Startup-Mindful-Emotional-AI-Scalable-Ethical-InferenceOps 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    title "Mindful-AI-Research/2-Entrepreneurship-Project-Startup-Mindful-Emotional-AI-Scalable-Ethical-InferenceOps 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-06", "2026-12-07"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-11-06 10 → 2026-12-06 13（+3）
+2026-11-07 10 → 2026-12-07 13（+3）
 
 
 ---

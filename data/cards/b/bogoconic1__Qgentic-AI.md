@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bogoconic1/Qgentic-AI 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "bogoconic1/Qgentic-AI 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 63 --> 66
-    line [64, 65]
+    line [64, 65, 65]
 ```
 
-2026-11-06 64 → 2026-12-06 65（+1）
+2026-11-07 64 → 2026-12-07 65（+1）
 
 
 ---

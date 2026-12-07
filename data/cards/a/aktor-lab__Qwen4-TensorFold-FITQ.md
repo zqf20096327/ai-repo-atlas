@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-TensorFold-FITQ
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/aktor-lab/Qwen4-TensorFold-FITQ) · 组织维护
 
 **Qwen4-35B FITQ 量化权重与 TensorFold 服务化实测配方**
 
@@ -41,6 +41,18 @@
 > L5: **Verified FITQ (trellis) quantizations of `Qwen/Qwen4-35B-A3B` for NVIDIA Blackwell, served by TensorFold with an o
 > L131: # 1. Engine (pinned): Zig 0.17.0 + CUDA 13.x. Run the build line for your card.
 > L133: git clone -b qwen4-fitq https://github.com/aktor-lab/TensorFold && cd TensorFold && git checkout 76055ac6e318e0d63
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aktor-lab/Qwen4-TensorFold-FITQ 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

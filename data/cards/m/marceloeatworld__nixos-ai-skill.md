@@ -1,6 +1,6 @@
 # marceloeatworld/nixos-ai-skill
 
-⭐ 37 · Shell · 推送 2026-12-05 · [GitHub](https://github.com/marceloeatworld/nixos-ai-skill) · 个人维护
+⭐ 37 · Shell · 推送 2026-12-06 · [GitHub](https://github.com/marceloeatworld/nixos-ai-skill) · 个人维护
 
 **NixOS/Nix 文档的 AI 编程助手技能包，日更自动生成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "marceloeatworld/nixos-ai-skill 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-06"]
+    title "marceloeatworld/nixos-ai-skill 星数(近 6 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-06", "2026-12-07"]
     y-axis "stars" 31 --> 38
-    line [32, 33, 34, 36, 37]
+    line [32, 33, 34, 36, 37, 37]
 ```
 
-2026-11-06 32 → 2026-12-06 37（+5）
+2026-11-07 32 → 2026-12-07 37（+5）
 
 
 ---

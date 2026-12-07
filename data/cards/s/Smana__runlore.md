@@ -1,6 +1,6 @@
 # Smana/runlore
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Smana/runlore) · 个人维护
+⭐ 21 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Smana/runlore) · 个人维护
 
 **开源 SRE agent：调查事故根因并把经验沉淀为自有知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Smana/runlore 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-06"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 20, 20]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
+    y-axis "stars" 18 --> 22
+    line [20, 19, 20, 21]
 ```
 
-2026-11-06 20 → 2026-12-06 20（+0）
+2026-11-07 20 → 2026-12-07 21（+1）
 
 
 ---

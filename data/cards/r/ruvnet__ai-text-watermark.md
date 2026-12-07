@@ -1,6 +1,6 @@
 # ruvnet/ai-text-watermark
 
-⭐ 35 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/ai-text-watermark) · [官网](https://ruv.io) · 个人维护
+⭐ 36 · Rust · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/ai-text-watermark) · [官网](https://ruv.io) · 个人维护
 
 **给 LLM 生成文本嵌入与检测密钥可验证水印的 Rust/WASM 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ruvnet/ai-text-watermark 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-14", "2026-11-27", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 30 --> 36
-    line [31, 33, 34, 35, 35]
+    x-axis ["2026-11-07", "2026-11-14", "2026-11-27", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 30 --> 37
+    line [31, 33, 34, 35, 36]
 ```
 
-2026-11-06 31 → 2026-12-06 35（+4）
+2026-11-07 31 → 2026-12-07 36（+5）
 
 
 ---

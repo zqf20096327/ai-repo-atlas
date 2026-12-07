@@ -1,6 +1,6 @@
 # Saganaki22/Pixal3D-ComfyUI
 
-⭐ 234 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Saganaki22/Pixal3D-ComfyUI) · [官网](https://ldyang694.github.io/projects/pixal3d/) · 个人维护 · 中文 README
+⭐ 235 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Saganaki22/Pixal3D-ComfyUI) · [官网](https://ldyang694.github.io/projects/pixal3d/) · 个人维护 · 中文 README
 
 **ComfyUI 图生 3D 节点：本地运行 TencentARC Pixal3D 并导出带纹理 GLB**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，封装 TencentARC/Pixal3D 模型在本地执行�
 ```mermaid
 xychart-beta
     title "Saganaki22/Pixal3D-ComfyUI 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 219 --> 235
-    line [220, 226, 228, 229, 230, 231, 233, 234, 234]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 219 --> 236
+    line [220, 226, 228, 229, 230, 231, 233, 234, 235]
 ```
 
-2026-11-06 220 → 2026-12-06 234（+14）
+2026-11-07 220 → 2026-12-07 235（+15）
 
 
 ---

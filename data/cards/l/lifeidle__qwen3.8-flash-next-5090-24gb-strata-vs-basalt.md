@@ -1,6 +1,6 @@
 # lifeidle/qwen3.8-flash-next-5090-24gb-strata-vs-basalt
 
-⭐ 40 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lifeidle/qwen3.8-flash-next-5090-24gb-strata-vs-basalt) · [官网](https://lifeidle.github.io/qwen3.8-flash-next-5090-24gb-strata-vs-basalt/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RTX 5090 24GB 上运行 Qwen3.8-Flash-Next 177B 的实测基准记录**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

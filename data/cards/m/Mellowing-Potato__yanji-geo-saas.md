@@ -1,6 +1,6 @@
 # Mellowing-Potato/yanji-geo-saas
 
-⭐ 3 · PHP · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Mellowing-Potato/yanji-geo-saas) · [官网](https://github.com/Mellowing-Potato/Potato-GEO-SaaS/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · PHP · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Mellowing-Potato/yanji-geo-saas) · [官网](https://github.com/Mellowing-Potato/Potato-GEO-SaaS/releases/latest) · 个人维护 · 中文 README
 
 **面向 GEO 代运营团队的自部署 AI 搜索优化项目工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mellowing-Potato/yanji-geo-saas 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-06 3（+0）
+2026-12-04 3 → 2026-12-07 3（+0）
 
 
 ---

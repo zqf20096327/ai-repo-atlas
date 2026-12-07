@@ -1,6 +1,6 @@
 # Cordux/ComfyUI-Wan2.2-workflow
 
-⭐ 73 · Unlicense · 推送 2026-01-26 · [GitHub](https://github.com/Cordux/ComfyUI-Wan2.2-workflow) · 个人维护
+⭐ 75 · Unlicense · 推送 2026-01-26 · [GitHub](https://github.com/Cordux/ComfyUI-Wan2.2-workflow) · 个人维护
 
 **低显存用户的 Wan 2.2 14B 文生视频/图生视频 ComfyUI 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cordux/ComfyUI-Wan2.2-workflow 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 65 --> 74
-    line [66, 70, 71, 72, 73, 73]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 65 --> 76
+    line [66, 70, 71, 72, 73, 75]
 ```
 
-2026-11-06 66 → 2026-12-06 73（+7）
+2026-11-07 66 → 2026-12-07 75（+9）
 
 
 ---

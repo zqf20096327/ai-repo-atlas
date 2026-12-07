@@ -1,6 +1,6 @@
 # HichTala/draw2-plugin
 
-⭐ 11 · C++ · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/HichTala/draw2-plugin) · 个人维护
+⭐ 11 · C++ · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/HichTala/draw2-plugin) · 个人维护
 
 **OBS 插件：直播中实时检测并展示游戏王卡牌**
 
@@ -46,12 +46,12 @@ DRAW 2 系统的插件部分，将游戏王卡牌检测器集成进 OBS Studio �
 ```mermaid
 xychart-beta
     title "HichTala/draw2-plugin 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

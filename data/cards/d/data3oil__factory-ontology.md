@@ -1,6 +1,6 @@
 # data3oil/factory-ontology
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
 
 **把工厂台账 CSV 变成带证据溯源的自然语言问答系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "data3oil/factory-ontology 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 16 --> 25
-    line [17, 19, 20, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 16 --> 26
+    line [17, 19, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-06 17 → 2026-12-06 24（+7）
+2026-11-07 17 → 2026-12-07 25（+8）
 
 
 ---

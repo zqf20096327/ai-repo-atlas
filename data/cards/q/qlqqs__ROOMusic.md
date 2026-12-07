@@ -1,6 +1,6 @@
 # qlqqs/ROOMusic
 
-⭐ 28 · Go · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/qlqqs/ROOMusic) · [官网](https://roomusic.org) · 个人维护 · 中文 README
+⭐ 33 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/qlqqs/ROOMusic) · [官网](https://roomusic.org) · 个人维护 · 中文 README
 
 **自托管音乐串流服务器：AI 管家整理曲库资料**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qlqqs/ROOMusic 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 12 --> 29
-    line [13, 23, 26, 28]
+    title "qlqqs/ROOMusic 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 35
+    line [13, 23, 26, 28, 33]
 ```
 
-2026-12-03 13 → 2026-12-06 28（+15）
+2026-12-03 13 → 2026-12-07 33（+20）
 
 
 ---

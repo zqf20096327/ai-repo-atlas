@@ -1,6 +1,6 @@
 # HaojingChen/ClipAnyVideo
 
-⭐ 8 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/HaojingChen/ClipAnyVideo) · [官网](https://haojingchen.github.io/ClipAnyVideo/) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HaojingChen/ClipAnyVideo) · [官网](https://haojingchen.github.io/ClipAnyVideo/) · 个人维护 · 中文 README
 
 **让编码 agent 按流程替换视频中角色的操作规程**
 
@@ -44,13 +44,13 @@ ClipAnyVideo 是一套由编码 agent 执行的视频重铸（recast）流程：
 
 ```mermaid
 xychart-beta
-    title "HaojingChen/ClipAnyVideo 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "HaojingChen/ClipAnyVideo 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-12-05 7 → 2026-12-06 8（+1）
+2026-12-05 7 → 2026-12-07 8（+1）
 
 
 ---

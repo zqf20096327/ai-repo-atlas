@@ -1,6 +1,6 @@
 # fruggr/zendesk-mcp-server
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/fruggr/zendesk-mcp-server) · [官网](https://www.fruggr.io) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/fruggr/zendesk-mcp-server) · [官网](https://www.fruggr.io) · 组织维护
 
 **把 Zendesk 接入 AI 助手的 MCP 服务器：工单与帮助中心全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fruggr/zendesk-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-06 14 → 2026-12-06 16（+2）
+2026-11-07 14 → 2026-12-07 16（+2）
 
 
 ---

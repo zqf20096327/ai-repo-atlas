@@ -1,6 +1,6 @@
 # ZenoWangzy/zenoforge
 
-⭐ 4 · Shell · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ZenoWangzy/zenoforge) · 个人维护 · 中文 README
+⭐ 5 · Shell · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ZenoWangzy/zenoforge) · 个人维护 · 中文 README
 
 **自托管编码代理流水线：把 GitHub issue 自动推进到合并**
 
@@ -39,6 +39,18 @@ Zenoforge 以 npm 包形式安装，将用户已有的编码代理 CLI（codex�
 
 > L11: Zenoforge is a self-hosted software factory. The coding-agent CLIs you already have (`codex`, `claude`, `zcode`) ta
 > L62: Two loops share GitHub labels and per-issue state. The issue loop (`engine/run-tick.sh`, every 5 minutes) decides s
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZenoWangzy/zenoforge 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-06 4 → 2026-12-07 5（+1）
 
 
 ---

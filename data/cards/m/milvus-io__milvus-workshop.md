@@ -1,6 +1,6 @@
 # milvus-io/milvus-workshop
 
-⭐ 38 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-28 · [GitHub](https://github.com/milvus-io/milvus-workshop) · 组织维护
+⭐ 39 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-28 · [GitHub](https://github.com/milvus-io/milvus-workshop) · 组织维护
 
 **Milvus 向量数据库入门到应用的全流程实战工作坊教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-workshop 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-06 38 → 2026-12-06 38（+0）
+2026-11-07 38 → 2026-12-07 39（+1）
 
 
 ---

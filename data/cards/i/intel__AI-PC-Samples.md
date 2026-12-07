@@ -1,6 +1,6 @@
 # intel/AI-PC-Samples
 
-⭐ 80 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/intel/AI-PC-Samples) · 组织维护
+⭐ 80 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/intel/AI-PC-Samples) · 组织维护
 
 **Intel AI PC 上生成式 AI 工作负载的示例笔记本集合**
 
@@ -43,13 +43,13 @@ Intel 维护的示例仓库，收录一组 Jupyter 笔记本，用于在配备 I
 
 ```mermaid
 xychart-beta
-    title "intel/AI-PC-Samples 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
+    title "intel/AI-PC-Samples 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-07"]
     y-axis "stars" 73 --> 81
-    line [77, 74, 79, 80, 80]
+    line [74, 79, 80, 80]
 ```
 
-2026-11-02 77 → 2026-12-06 80（+3）
+2026-11-06 74 → 2026-12-07 80（+6）
 
 
 ---

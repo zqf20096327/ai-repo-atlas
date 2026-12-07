@@ -1,6 +1,6 @@
 # ThilinaRajapakse/simpletransformers
 
-⭐ 4,258 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/ThilinaRajapakse/simpletransformers) · [官网](https://simpletransformers.ai/) · 个人维护
+⭐ 4,259 · Python · Apache-2.0 · 推送 2026-05-31 · [GitHub](https://github.com/ThilinaRajapakse/simpletransformers) · [官网](https://simpletransformers.ai/) · 个人维护
 
 **简化 Transformer 模型训练评估的 Python 库，3 行代码完成训练**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThilinaRajapakse/simpletransformers 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-07"]
     y-axis "stars" 4253 --> 4261
-    line [4254, 4258, 4259, 4260, 4259, 4258, 4258]
+    line [4254, 4258, 4259, 4260, 4259, 4258, 4259]
 ```
 
-2026-11-06 4,254 → 2026-12-06 4,258（+4）
+2026-11-07 4,254 → 2026-12-07 4,259（+5）
 
 
 ---

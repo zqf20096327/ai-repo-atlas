@@ -40,6 +40,18 @@
 > L9:  Official code for using / reproducing iPrompt from the paper "Explaining Patterns in Data with Language Models via 
 > L27:  Abstract : Large language models (LLMs) have displayed an impressive ability to harness natural language to perfor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "csinva/iprompt 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-06 48 → 2026-12-07 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6addf4ab5435` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # cosai-oasis/secure-ai-tooling
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/cosai-oasis/secure-ai-tooling) · 组织维护
+⭐ 108 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/cosai-oasis/secure-ai-tooling) · 组织维护
 
 **AI 系统安全风险地图：风险、控制措施与角色的结构化框架**
 
@@ -46,12 +46,12 @@ CoSAI（OASIS 开放项目）维护的 AI 安全框架仓库，核心为 CoSAI R
 ```mermaid
 xychart-beta
     title "cosai-oasis/secure-ai-tooling 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-07"]
     y-axis "stars" 100 --> 109
     line [101, 103, 105, 107, 108, 108]
 ```
 
-2026-11-06 101 → 2026-12-06 108（+7）
+2026-11-07 101 → 2026-12-07 108（+7）
 
 
 ---

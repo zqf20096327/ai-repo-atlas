@@ -1,6 +1,6 @@
 # ollie-shop/discovery
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ollie-shop/discovery) · [官网](https://ollie.shop/discovery-ai) · 组织维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ollie-shop/discovery) · [官网](https://ollie.shop/discovery-ai) · 组织维护
 
 **电商体验发现工具：读分析数据、模拟购物，产出可证伪假设**
 
@@ -45,13 +45,13 @@ Rust CLI + TUI 形式的体验发现 harness：指向 checkout、storefront 或�
 
 ```mermaid
 xychart-beta
-    title "ollie-shop/discovery 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 17 --> 20
-    line [18, 19]
+    title "ollie-shop/discovery 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-12-05 18 → 2026-12-06 19（+1）
+2026-12-05 18 → 2026-12-07 20（+2）
 
 
 ---

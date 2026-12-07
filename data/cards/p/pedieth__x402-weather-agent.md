@@ -1,6 +1,6 @@
 # pedieth/x402-weather-agent
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/pedieth/x402-weather-agent) · [官网](https://x402-weather-agent.onrender.com) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pedieth/x402-weather-agent) · [官网](https://x402-weather-agent.onrender.com) · 个人维护
 
 **在 Celo 上用 x402 按次购买数据并出售天气简报的 agent**
 
@@ -40,6 +40,18 @@
 > L3: An agent that pays per request for weather data over x402 on Celo - and sells its briefing the same way.
 > L15: 2. **Sells** the finished briefing per request over x402 ($0.01 USDC or USDT).
 > L35: `src/mcp.ts` is a small MCP server (stdio) for Claude Desktop, Cursor or any MCP client. It has two tools:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pedieth/x402-weather-agent 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-06 6 → 2026-12-07 6（+0）
 
 
 ---

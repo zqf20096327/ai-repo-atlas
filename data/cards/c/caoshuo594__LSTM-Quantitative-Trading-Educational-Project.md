@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caoshuo594/LSTM-Quantitative-Trading-Educational-Project 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 13 --> 17
     line [14, 16, 16]
 ```
 
-2026-11-06 14 → 2026-12-06 16（+2）
+2026-11-07 14 → 2026-12-07 16（+2）
 
 
 ---

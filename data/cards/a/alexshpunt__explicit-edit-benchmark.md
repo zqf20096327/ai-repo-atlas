@@ -1,6 +1,6 @@
 # alexshpunt/explicit-edit-benchmark
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/alexshpunt/explicit-edit-benchmark) · [官网](https://huggingface.co/spaces/alexshpunt/benchmark-explorer) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alexshpunt/explicit-edit-benchmark) · [官网](https://huggingface.co/spaces/alexshpunt/benchmark-explorer) · 个人维护
 
 **评测编码 agent 文件编辑能力的基准：226 个字节级校验任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexshpunt/explicit-edit-benchmark 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-27", "2026-12-07"]
     y-axis "stars" 37 --> 41
     line [40, 39, 38, 39, 39]
 ```
 
-2026-11-06 40 → 2026-12-06 39（-1）
+2026-11-07 40 → 2026-12-07 39（-1）
 
 
 ---

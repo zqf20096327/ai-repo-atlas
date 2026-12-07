@@ -1,10 +1,10 @@
 # redis/mcp-redis
 
-⭐ 647 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
+⭐ 646 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
 
-**Redis 官方 MCP 服务器：让 AI agent 用自然语言管理检索 Redis 数据**
+**给 AI agent 提供自然语言管理 Redis 数据的官方 MCP 服务器**
 
-Redis 官方维护的 MCP 服务器，为 agentic 应用提供操作 Redis 的自然语言接口。工具覆盖 string/hash/list/set/sorted set/pub-sub/streams/JSON 等数据类型，另含向量索引与检索、Redis 文档搜索、服务器信息查询。默认 stdio 传输，可选 streamable-http 以远程服务运行（带 token 鉴权、DNS rebinding 防护）。支持工具白名单（MCP_REDIS_ALLOWED_TOOLS）与 Redis ACL 限权。以 PyPI 包、GitHub 源码和 Docker 镜像分发，MIT 许可。
+Redis 官方推出的 MCP 服务器，作为自然语言接口供 MCP 客户端中的 AI agent 管理与检索 Redis 数据。工具覆盖 string、hash、list、set、sorted set、pub/sub、streams、JSON 等数据类型，另含向量索引与检索、Redis 文档搜索、服务器信息查询工具。支持 stdio 与 streamable-http 两种传输（后者需 MCP_HTTP_AUTH_TOKEN 鉴权）、EntraID 认证、Redis ACL 权限限制及工具暴露白名单。以 PyPI 包、GitHub 仓库、Docker 镜像三种方式分发。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Redis 官方维护的 MCP 服务器，为 agentic 应用提供操作 Redis 的�
 
 ## 能力要点
 
-- 覆盖 8 类 Redis 数据结构的 MCP 工具，含向量索引与检索
-- 支持 stdio 与 streamable-http 两种传输，远程模式带 token 鉴权
-- 工具白名单机制控制暴露面，配合 Redis ACL 限权
-- PyPI/GitHub/Docker 三种分发方式，MIT 许可
+- 覆盖 8 类 Redis 数据结构操作工具及向量搜索
+- 支持 stdio 与 streamable-http 传输，远程模式带 token 鉴权
+- Redis ACL 限制与 MCP_REDIS_ALLOWED_TOOLS 工具白名单机制
+- 提供 PyPI 包、GitHub 源码与官方 Docker 镜像
 
 ## 适用场景
 
-- 让 Claude Desktop 等 MCP 客户端用自然语言读写 Redis 数据
-- 为 AI agent 提供会话存储、缓存、向量搜索等 Redis 操作能力
-- 以远程 HTTP 服务方式给多个客户端共用 Redis MCP 工具
-- 通过工具白名单和 ACL 用户限制 agent 的操作范围
+- 让 AI agent 通过自然语言存取会话、缓存、流数据
+- 在 MCP 客户端中为 agent 提供向量索引与语义检索能力
+- 远程部署 MCP 服务器供多客户端通过 HTTP 调用
+- 按最小权限原则限制 agent 可用的 Redis 工具集合
 
 ## 场景标签
 
- · 领域:数据库/AI 基础设施
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@ Redis 官方维护的 MCP 服务器，为 agentic 应用提供操作 Redis 的�
 
 ```mermaid
 xychart-beta
-    title "redis/mcp-redis 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
+    title "redis/mcp-redis 星数(近 9 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 639 --> 650
-    line [640, 641, 642, 644, 645, 647, 649, 647]
+    line [640, 641, 642, 644, 645, 647, 649, 647, 646]
 ```
 
-2026-11-06 640 → 2026-12-06 647（+7）
+2026-11-07 640 → 2026-12-07 646（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `d8d16a4e65f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f8b72be84e87` · [字段定义](../../DATASET.md)*

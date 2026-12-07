@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Machine-Learning-Warning-Systems
 
-⭐ 19 · MIT · 推送 2025-12-20 · [GitHub](https://github.com/AmirhosseinHonardoust/Machine-Learning-Warning-Systems) · 个人维护
+⭐ 20 · MIT · 推送 2025-12-20 · [GitHub](https://github.com/AmirhosseinHonardoust/Machine-Learning-Warning-Systems) · 个人维护
 
 **面向 ML 从业者的警告式系统设计长文与框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Machine-Learning-Warning-Systems 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-27", "2026-12-07"]
     y-axis "stars" 18 --> 21
-    line [20, 19, 19]
+    line [20, 19, 20]
 ```
 
-2026-11-06 20 → 2026-12-06 19（-1）
+2026-11-07 20 → 2026-12-07 20（+0）
 
 
 ---

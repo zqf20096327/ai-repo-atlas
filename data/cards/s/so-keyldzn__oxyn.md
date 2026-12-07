@@ -1,6 +1,6 @@
 # so-keyldzn/oxyn
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/so-keyldzn/oxyn) · [官网](https://oxyn.keyldzn.dev/) · 个人维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/so-keyldzn/oxyn) · [官网](https://oxyn.keyldzn.dev/) · 个人维护
 
 **面向数据专业人士的本地数据库工作区，AI 辅助理解库表与查询**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "so-keyldzn/oxyn 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 9 --> 15
-    line [10, 13, 14, 14]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 9 --> 16
+    line [10, 13, 14, 15]
 ```
 
-2026-11-01 10 → 2026-12-06 14（+4）
+2026-11-02 10 → 2026-12-07 15（+5）
 
 
 ---

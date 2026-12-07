@@ -1,6 +1,6 @@
 # ClarkQAQ/clara
 
-⭐ 3 · Go · 推送 2026-12-05 · [GitHub](https://github.com/ClarkQAQ/clara) · 个人维护 · 中文 README
+⭐ 3 · Go · 推送 2026-12-06 · [GitHub](https://github.com/ClarkQAQ/clara) · 个人维护 · 中文 README
 
 **终端编码助手与可复用 Go Agent 工具包**
 
@@ -45,12 +45,12 @@ Clara 是一组共享 Go 包的产品集合：Clara Cloud 提供自托管的对�
 ```mermaid
 xychart-beta
     title "ClarkQAQ/clara 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-06 3（+0）
+2026-12-05 3 → 2026-12-07 3（+0）
 
 
 ---

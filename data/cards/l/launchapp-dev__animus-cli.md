@@ -1,6 +1,6 @@
 # launchapp-dev/animus-cli
 
-⭐ 39 · Rust · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/launchapp-dev/animus-cli) · [官网](https://animus-docs.vercel.app/) · 组织维护
+⭐ 39 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/launchapp-dev/animus-cli) · [官网](https://animus-docs.vercel.app/) · 组织维护
 
 **Rust 编写的多 AI 编码代理编排器，用 YAML 工作流并行运行开发代理团队**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "launchapp-dev/animus-cli 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-06 39 → 2026-12-06 39（+0）
+2026-11-07 39 → 2026-12-07 39（+0）
 
 
 ---

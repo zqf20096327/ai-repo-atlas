@@ -1,6 +1,6 @@
 # dreamference/ragon
 
-⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
+⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
 
 **在自有 DGX Spark 上完全本地运行的编码 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dreamference/ragon 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-27", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-20", "2026-11-27", "2026-12-03", "2026-12-07"]
     y-axis "stars" 0 --> 44
     line [3, 4, 41, 41]
 ```
 
-2026-11-20 3 → 2026-12-06 41（+38）
+2026-11-20 3 → 2026-12-07 41（+38）
 
 
 ---

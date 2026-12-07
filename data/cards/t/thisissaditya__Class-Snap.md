@@ -42,6 +42,18 @@ Flutter 构建的 Android/iOS/Web 应用：拍照或导入课件照片，经 ML 
 > L73:  - Retrieves top passages locally with BM25 scoring (`RagEngine`), displays verifiable passage citations, rejects u
 > L86: |**Local RAG Engine**|Pure-Dart BM25 + overlapping chunker (`RagEngine`)|Strictly subject-scoped passage retrieval 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thisissaditya/Class-Snap 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-06 5 → 2026-12-07 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cb5484ae7144` · [字段定义](../../DATASET.md)*

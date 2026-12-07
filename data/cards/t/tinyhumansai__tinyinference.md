@@ -1,6 +1,6 @@
 # tinyhumansai/tinyinference
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/tinyhumansai/tinyinference) · 组织维护
+⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/tinyhumansai/tinyinference) · 组织维护
 
 **面向 AI agent 运行时的 Rust 模型与嵌入 API 接入层**
 
@@ -46,12 +46,12 @@ TinyInference 是被 TinyHumans AI agent 运行时共享的 Rust 库，只负责
 ```mermaid
 xychart-beta
     title "tinyhumansai/tinyinference 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-06"]
+    x-axis ["2026-11-23", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-06 10（+0）
+2026-11-23 10 → 2026-12-07 10（+0）
 
 
 ---

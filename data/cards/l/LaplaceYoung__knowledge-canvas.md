@@ -1,6 +1,6 @@
 # LaplaceYoung/knowledge-canvas
 
-⭐ 3 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/LaplaceYoung/knowledge-canvas) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/LaplaceYoung/knowledge-canvas) · 个人维护 · 中文 README
 
 **本地优先的无限画布 AI 学习工作台，保留问答来源脉络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LaplaceYoung/knowledge-canvas 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-22", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-22 3 → 2026-12-06 3（+0）
+2026-11-22 3 → 2026-12-07 4（+1）
 
 
 ---

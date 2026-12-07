@@ -1,6 +1,6 @@
 # hubzoid/hubzoid
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/hubzoid/hubzoid) · [官网](https://hubzoid.com) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/hubzoid/hubzoid) · [官网](https://hubzoid.com) · 组织维护
 
 **开源内部 AI agent 平台：知识规则工具一次定义，多端复用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hubzoid/hubzoid 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-26", "2026-12-05", "2026-12-07"]
     y-axis "stars" 14 --> 23
     line [15, 17, 18, 19, 20, 22, 22]
 ```
 
-2026-11-06 15 → 2026-12-06 22（+7）
+2026-11-07 15 → 2026-12-07 22（+7）
 
 
 ---

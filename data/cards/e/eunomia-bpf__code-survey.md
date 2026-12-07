@@ -1,6 +1,6 @@
 # eunomia-bpf/code-survey
 
-⭐ 37 · Python · 推送 2026-11-15 · [GitHub](https://github.com/eunomia-bpf/code-survey) · 组织维护
+⭐ 38 · Python · 推送 2026-11-15 · [GitHub](https://github.com/eunomia-bpf/code-survey) · 组织维护
 
 **用 LLM 问卷调查大规模代码库（如 Linux 内核）演化洞察**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eunomia-bpf/code-survey 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-06"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-14", "2026-12-07"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-14 37 → 2026-12-06 37（+0）
+2026-11-14 37 → 2026-12-07 38（+1）
 
 
 ---

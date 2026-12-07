@@ -1,6 +1,6 @@
 # electric-sql/electric-ai-chat
 
-⭐ 75 · TypeScript · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/electric-sql/electric-ai-chat) · [官网](https://electric-sql.com/blog/2025/04/09/building-ai-apps-on-sync) · 组织维护
+⭐ 74 · TypeScript · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/electric-sql/electric-ai-chat) · [官网](https://electric-sql.com/blog/2025/04/09/building-ai-apps-on-sync) · 组织维护
 
 **基于 Electric 同步引擎的多用户多 Agent 协作 AI 聊天演示应用**
 
@@ -46,12 +46,12 @@ ElectricSQL 团队发布的演示应用：展示如何在 Postgres 同步引擎 
 ```mermaid
 xychart-beta
     title "electric-sql/electric-ai-chat 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 73 --> 76
+    line [75, 74]
 ```
 
-2026-11-06 75 → 2026-12-06 75（+0）
+2026-11-07 75 → 2026-12-07 74（-1）
 
 
 ---

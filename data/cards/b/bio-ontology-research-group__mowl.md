@@ -1,6 +1,6 @@
 # bio-ontology-research-group/mowl
 
-⭐ 99 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/bio-ontology-research-group/mowl) · 组织维护
+⭐ 100 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/bio-ontology-research-group/mowl) · 组织维护
 
 **基于本体背景知识的机器学习 Python 库，面向生物医学研究**
 
@@ -45,12 +45,12 @@ mOWL 是 Python 机器学习库，将本体（ontologies）作为背景知识用
 ```mermaid
 xychart-beta
     title "bio-ontology-research-group/mowl 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-14", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 96 --> 100
-    line [97, 98, 99, 99]
+    x-axis ["2026-11-07", "2026-11-14", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 96 --> 101
+    line [97, 98, 99, 100]
 ```
 
-2026-11-06 97 → 2026-12-06 99（+2）
+2026-11-07 97 → 2026-12-07 100（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # namhv94/ezRouter
 
-⭐ 13 · Rust · MIT · 推送 2026-10-23 · [GitHub](https://github.com/namhv94/ezRouter) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-10-23 · [GitHub](https://github.com/namhv94/ezRouter) · 组织维护
 
 **Rust 编写的 LLM 代理与路由网关，多账号配额池化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "namhv94/ezRouter 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-15", "2026-11-20", "2026-12-06"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-07", "2026-11-15", "2026-11-20", "2026-12-07"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-06 11 → 2026-12-06 13（+2）
+2026-11-07 11 → 2026-12-07 14（+3）
 
 
 ---

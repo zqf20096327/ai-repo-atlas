@@ -45,12 +45,12 @@ deepagents-docker 是一个 Python 库，为 LangChain 的 Deep Agents 提供 Do
 ```mermaid
 xychart-beta
     title "andybbruno/deepagents-docker 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-03", "2026-12-07"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 33, 33]
 ```
 
-2026-11-06 32 → 2026-12-06 33（+1）
+2026-11-07 32 → 2026-12-07 33（+1）
 
 
 ---

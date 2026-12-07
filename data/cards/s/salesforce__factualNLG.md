@@ -46,12 +46,12 @@ arXiv 论文《LLMs as Factual Reasoners》的官方代码仓库，发布 SummEd
 ```mermaid
 xychart-beta
     title "salesforce/factualNLG 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-06 60 → 2026-12-06 60（+0）
+2026-11-07 60 → 2026-12-07 60（+0）
 
 
 ---

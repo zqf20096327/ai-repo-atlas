@@ -1,6 +1,6 @@
 # willcoliveira/qualiow-playwright-skills
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/willcoliveira/qualiow-playwright-skills) · [官网](https://www.npmjs.com/package/wico-playwright-agent-skills) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/willcoliveira/qualiow-playwright-skills) · [官网](https://www.npmjs.com/package/wico-playwright-agent-skills) · 个人维护
 
 **为 AI 编码助手生成 Playwright E2E 测试技能的脚手架 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "willcoliveira/qualiow-playwright-skills 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-06 18 → 2026-12-06 20（+2）
+2026-11-07 18 → 2026-12-07 20（+2）
 
 
 ---

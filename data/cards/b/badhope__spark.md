@@ -1,6 +1,6 @@
 # badhope/spark
 
-⭐ 39 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
+⭐ 39 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
 
 **面向开发者的跨端自托管编码 Agent，浏览器即执行面**
 
@@ -11,7 +11,7 @@ Spark 将浏览器、桌面、CLI/TUI、IDE/ACP、手机与 HTTP API 收拢到�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Spark 将浏览器、桌面、CLI/TUI、IDE/ACP、手机与 HTTP API 收拢到�
 ```mermaid
 xychart-beta
     title "badhope/spark 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-07"]
     y-axis "stars" 20 --> 40
     line [21, 25, 29, 31, 30, 38, 39, 39]
 ```
 
-2026-11-06 21 → 2026-12-06 39（+18）
+2026-11-07 21 → 2026-12-07 39（+18）
 
 
 ---

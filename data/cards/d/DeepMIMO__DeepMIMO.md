@@ -1,6 +1,6 @@
 # DeepMIMO/DeepMIMO
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/DeepMIMO/DeepMIMO) · [官网](https://deepmimo.net/) · 组织维护
+⭐ 140 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/DeepMIMO/DeepMIMO) · [官网](https://deepmimo.net/) · 组织维护
 
 **无线信道射线追踪数据集与工具链，衔接 5G/6G 仿真与 AI 基准测试**
 
@@ -46,12 +46,12 @@ DeepMIMO 提供 Python 工具链与场景数据库：将 Wireless InSite、Sionn
 ```mermaid
 xychart-beta
     title "DeepMIMO/DeepMIMO 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-07"]
     y-axis "stars" 133 --> 141
     line [134, 136, 137, 138, 139, 140, 140]
 ```
 
-2026-11-06 134 → 2026-12-06 140（+6）
+2026-11-07 134 → 2026-12-07 140（+6）
 
 
 ---

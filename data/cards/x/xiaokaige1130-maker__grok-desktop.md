@@ -46,12 +46,12 @@ Electron 桌面应用，将已安装并登录的官方 Grok CLI 的 agent 能力
 ```mermaid
 xychart-beta
     title "xiaokaige1130-maker/grok-desktop 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-06 23 → 2026-12-06 23（+0）
+2026-11-07 23 → 2026-12-07 23（+0）
 
 
 ---

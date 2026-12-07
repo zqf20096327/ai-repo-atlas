@@ -1,6 +1,6 @@
 # microsoft/ParrotServe
 
-⭐ 231 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/ParrotServe) · 组织维护 · 中文 README
+⭐ 232 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/ParrotServe) · 组织维护 · 中文 README
 
 **面向 LLM 应用的多租户分布式 serving 系统（OSDI'24 原型）**
 
@@ -45,12 +45,12 @@ Parrot 是微软开源的 LLM 应用 serving 系统研究原型，通过 Semanti
 ```mermaid
 xychart-beta
     title "microsoft/ParrotServe 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-19", "2026-11-27", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 227 --> 232
-    line [228, 229, 230, 231, 231]
+    x-axis ["2026-11-06", "2026-11-19", "2026-11-27", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 227 --> 233
+    line [228, 229, 230, 231, 232]
 ```
 
-2026-11-02 228 → 2026-12-06 231（+3）
+2026-11-06 228 → 2026-12-07 232（+4）
 
 
 ---

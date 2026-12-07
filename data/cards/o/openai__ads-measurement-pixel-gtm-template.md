@@ -45,12 +45,12 @@ Google Tag Manager 网页标签模板，供广告主安装和配置 OpenAI Ads M
 ```mermaid
 xychart-beta
     title "openai/ads-measurement-pixel-gtm-template 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-07"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-06 10 → 2026-12-06 13（+3）
+2026-11-07 10 → 2026-12-07 13（+3）
 
 
 ---

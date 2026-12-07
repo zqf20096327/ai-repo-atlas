@@ -1,6 +1,6 @@
 # genicam/harvesters
 
-⭐ 618 · Python · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/genicam/harvesters) · 组织维护
+⭐ 619 · Python · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/genicam/harvesters) · 组织维护
 
 **通过 GenTL Producer 采集图像的 Python 库（机器视觉）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "genicam/harvesters 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 613 --> 619
-    line [614, 616, 618, 618]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 613 --> 620
+    line [614, 616, 618, 619]
 ```
 
-2026-11-06 614 → 2026-12-06 618（+4）
+2026-11-07 614 → 2026-12-07 619（+5）
 
 
 ---

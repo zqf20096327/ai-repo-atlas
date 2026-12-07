@@ -1,6 +1,6 @@
 # tenhkspark/langguard
 
-⭐ 16 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tenhkspark/langguard) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tenhkspark/langguard) · 个人维护
 
 **让日语用户保持 LLM 输出为日文表记的检查与钩子工具**
 
@@ -40,6 +40,18 @@
 > L7: 1. **入口**: リクエストの先頭 system に「出力言語は日本語。他の言語の語や字形が混ざった箇所は日本語に直す」という1行を足す（OpenAI 互換のゲートウェイ用フック）。どのクライアントから来ても効き、往復は増えない
 > L82: ## OpenAI 互換のゲートウェイ（LiteLLM）の入口フックとして使う
 > L134: 1. **CI**（全員に効く。いちばん確実）: `python3 langguard.py snippet ci` をコピーして `.github/workflows/langguard.yml` に置く。リポジトリ全体を検査
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tenhkspark/langguard 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 15 --> 21
+    line [16, 20]
+```
+
+2026-12-06 16 → 2026-12-07 20（+4）
 
 
 ---

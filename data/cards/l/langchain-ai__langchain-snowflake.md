@@ -1,6 +1,6 @@
 # langchain-ai/langchain-snowflake
 
-⭐ 45 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-snowflake) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/langchain-snowflake) · 组织维护
 
 **Snowflake Cortex AI 的 LangChain/LangGraph 集成包**
 
@@ -45,12 +45,12 @@ langchain-ai 维护的官方集成包，提供 langchain-snowflake 一个 Python
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-snowflake 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 44 --> 47
     line [46, 45, 45]
 ```
 
-2026-11-06 46 → 2026-12-06 45（-1）
+2026-11-07 46 → 2026-12-07 45（-1）
 
 
 ---

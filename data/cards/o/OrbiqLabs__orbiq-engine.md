@@ -1,6 +1,6 @@
 # OrbiqLabs/orbiq-engine
 
-⭐ 13 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/OrbiqLabs/orbiq-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
+⭐ 16 · C++ · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/OrbiqLabs/orbiq-engine) · [官网](https://huggingface.co/OrbiqProject/drama-3-OMOE) · 组织维护
 
 **为 Fish Audio Drama-3 提供 6 GB 显卡实时 TTS 与语音克隆的 C++/CUDA 运行时**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OrbiqLabs/orbiq-engine 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 8 --> 14
-    line [9, 13]
+    title "OrbiqLabs/orbiq-engine 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 8 --> 17
+    line [9, 13, 16]
 ```
 
-2026-12-05 9 → 2026-12-06 13（+4）
+2026-12-05 9 → 2026-12-07 16（+7）
 
 
 ---

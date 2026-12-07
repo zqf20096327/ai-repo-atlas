@@ -1,6 +1,6 @@
 # hufengjuexue/kairos
 
-⭐ 3 · Kotlin · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/hufengjuexue/kairos) · [官网](https://github.com/hufengjuexue/kairos/releases) · 个人维护 · 中文 README
+⭐ 3 · Kotlin · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/hufengjuexue/kairos) · [官网](https://github.com/hufengjuexue/kairos/releases) · 个人维护 · 中文 README
 
 **安卓原生 AI 角色扮演客户端：时序记忆与提示缓存管理**
 
@@ -40,6 +40,18 @@
 
 > L7: ### Android-Native Immersive AI Roleplay Client
 > L39: * Direct connection to modern frontier providers (Anthropic, Google, OpenAI, DeepSeek, Grok, and OpenAI-compatible 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hufengjuexue/kairos 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

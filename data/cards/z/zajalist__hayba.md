@@ -1,6 +1,6 @@
 # zajalist/hayba
 
-⭐ 13 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zajalist/hayba) · [官网](https://hayba.vercel.app) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zajalist/hayba) · [官网](https://hayba.vercel.app) · 个人维护
 
 **把 MCP agent 接入 Unreal 编辑器的世界构建工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zajalist/hayba 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-06 13 → 2026-12-06 13（+0）
+2026-11-07 13 → 2026-12-07 13（+0）
 
 
 ---

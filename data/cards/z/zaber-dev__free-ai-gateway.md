@@ -1,6 +1,6 @@
 # zaber-dev/free-ai-gateway
 
-⭐ 16 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/zaber-dev/free-ai-gateway) · [官网](https://www.npmjs.com/org/free-ai-gateway) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/zaber-dev/free-ai-gateway) · [官网](https://www.npmjs.com/org/free-ai-gateway) · 个人维护
 
 **聚合 19+ 免费层 AI 供应商的能力路由网关与 MCP 服务器**
 
@@ -46,12 +46,12 @@ TypeScript monorepo，核心为协议无关的能力路由器（CapabilityRouter
 ```mermaid
 xychart-beta
     title "zaber-dev/free-ai-gateway 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-07"]
     y-axis "stars" 15 --> 20
-    line [18, 19, 18, 17, 16, 16]
+    line [18, 19, 18, 17, 16, 17]
 ```
 
-2026-11-06 18 → 2026-12-06 16（-2）
+2026-11-07 18 → 2026-12-07 17（-1）
 
 
 ---

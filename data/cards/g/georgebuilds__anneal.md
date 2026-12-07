@@ -1,6 +1,6 @@
 # georgebuilds/anneal
 
-⭐ 36 · Go · AGPL-3.0 · 推送 2026-06-26 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
+⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/georgebuilds/anneal) · [官网](https://georgebuilds.github.io/anneal/) · 个人维护
 
 **Go 编写的张量编译器：tinygrad 核心的从零移植**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "georgebuilds/anneal 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-07"]
     y-axis "stars" 32 --> 37
     line [33, 34, 35, 36, 36]
 ```
 
-2026-11-06 33 → 2026-12-06 36（+3）
+2026-11-07 33 → 2026-12-07 36（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill
 
-⭐ 1,926 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill) · [官网](https://youmind.com/nano-banana-pro-prompts) · 组织维护
+⭐ 1,927 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill) · [官网](https://youmind.com/nano-banana-pro-prompts) · 组织维护
 
 **为 AI 助手提供 1 万+ Nano Banana Pro 图像提示词检索技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill 星数(近 19 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 1886 --> 1929
-    line [1889, 1899, 1906, 1908, 1909, 1913, 1912, 1914, 1915, 1916, 1918, 1919, 1921, 1922, 1924, 1925, 1926, 1925, 1926]
+    title "YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill 星数(近 20 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 1886 --> 1930
+    line [1889, 1899, 1906, 1908, 1909, 1913, 1912, 1914, 1915, 1916, 1918, 1919, 1921, 1922, 1924, 1925, 1926, 1925, 1926, 1927]
 ```
 
-2026-11-06 1,889 → 2026-12-06 1,926（+37）
+2026-11-07 1,889 → 2026-12-07 1,927（+38）
 
 
 ---

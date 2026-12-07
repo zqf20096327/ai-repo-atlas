@@ -1,10 +1,10 @@
 # xpert-ai/xpert
 
-⭐ 468 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/xpert-ai/xpert) · [官网](https://xpertai.cn/en/) · 组织维护 · 中文 README
+⭐ 467 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/xpert-ai/xpert) · [官网](https://xpertai.cn/en/) · 组织维护 · 中文 README
 
-**构建与治理 AI Agent 团队的开源平台及桌面端 Bosi**
+**构建与治理 AI Agent 团队的开源平台及桌面应用**
 
-Xpert 是基于 NestJS 的插件式平台，提供 Agent + Workflow 运行时（Agent 定义编译为 LangGraph 状态图）、插件生命周期管理、权限/审批/审计，以及 RAG/GraphRAG 知识检索与 Agentic BI 等能力；配套桌面应用 Bosi 作为 AI 团队入口，可执行云端电脑或本地 Shell 命令（默认逐命令审批）。面向需要构建、发布和治理 AI 团队与应用的开发者与企业。自托管需 2 CPU、4 GiB RAM 与 Docker Compose，Community Edition 采用 AGPL-3.0，另有商业许可。
+Xpert 是用于构建、运行和治理 AI Agent 团队的开源平台，提供运行时、权限、审批与审计；配套桌面应用 Xpert Bosi 汇集数字专家、插件与应用，可在云端计算机或本地 Shell 上执行指令（默认逐命令审批）。平台采用插件优先的 NestJS 架构，Agent 定义编译为 LangGraph 状态图，支持多 Agent 协作、工作流分支与检查点恢复。自托管需 2 CPU 核、4 GiB 内存与 Docker。社区版采用 AGPL-3.0，另有商业许可。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Xpert 是基于 NestJS 的插件式平台，提供 Agent + Workflow 运行时（
 
 ## 能力要点
 
-- 插件优先架构：覆盖模型、工具/MCP、中间件、Skills、工作流等扩展点
-- Agent 定义编译为 LangGraph 状态图，支持检查点中断/恢复与多 Agent 协作
-- 治理执行：类型化工具、语义对象、策略与审批、审计与用量跟踪
-- 桌面端 Bosi 支持 macOS/Windows/Linux，可操作云端电脑或执行本地 Shell 命令
+- Agent 定义编译为 LangGraph 状态图，支持分支、并行、迭代与子流
+- 插件系统覆盖模型、工具/MCP、中间件、RAG、存储与视图等扩展点
+- RAG 与 GraphRAG 证据检索并引用来源
+- ChatKit/SDK 支持在 React、Vue、Angular、SAP UI5、Web Components 中嵌入
 
 ## 适用场景
 
-- 企业内自托管并治理多 Agent 工作流与业务应用
-- 通过 Bosi 桌面端组织数字专家团队并审批本地命令执行
-- 将 ChatKit 嵌入自有前端或用 SDK 调用 Xpert API
+- 搭建多 Agent 团队并通过工作流执行业务流程
+- 在桌面端组合对话、文件与应用视图完成授权的本地操作
+- 企业内通过语义模型与受治理工具查询和操作数据
+- 将流式聊天与工具组件嵌入自有前端产品
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L45: Build and publish the AI teams used in Bosi, Xpert Web, or your own product. Xpert provides the runtime, permission
-> L100: - **AI Agents & workflows:** Agent definitions compile into LangGraph state graphs. The model–tool loop combines c
+> L9:  Xpert is the open-source platform for building and governing AI teams.
+> L97: Xpert is a **plugin-first, modular NestJS platform**. A shared **Agent + Workflow runtime** powers AI teams, while 
+> L101: - **AI Agents & workflows:** Agent definitions compile into LangGraph state graphs. The model–tool loop combines c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xpert-ai/xpert 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-12-04", "2026-12-07"]
     y-axis "stars" 465 --> 471
-    line [466, 468, 469, 470, 469, 468, 468]
+    line [466, 468, 469, 470, 469, 468, 467]
 ```
 
-2026-11-06 466 → 2026-12-06 468（+2）
+2026-11-07 466 → 2026-12-07 467（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `ce6c3b65ae80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `08f4ccf7130d` · [字段定义](../../DATASET.md)*

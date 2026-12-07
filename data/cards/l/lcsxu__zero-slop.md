@@ -1,6 +1,6 @@
 # lcsxu/zero-slop
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-06-14 · [GitHub](https://github.com/lcsxu/zero-slop) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-06-14 · [GitHub](https://github.com/lcsxu/zero-slop) · 个人维护
 
 **给 AI 编码代理的五个前端设计质量技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lcsxu/zero-slop 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-06 13 → 2026-12-06 15（+2）
+2026-11-07 13 → 2026-12-07 16（+3）
 
 
 ---

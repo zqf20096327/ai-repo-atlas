@@ -1,6 +1,6 @@
 # studyloopkit/study-loop-kit
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/studyloopkit/study-loop-kit) · [官网](http://studyloopkit.org/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/studyloopkit/study-loop-kit) · [官网](http://studyloopkit.org/) · 个人维护
 
 **家长用复习工具包：外部 AI 助手按教材照片生成课程与影片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "studyloopkit/study-loop-kit 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-05 3 → 2026-12-06 3（+0）
+2026-12-05 3 → 2026-12-07 5（+2）
 
 
 ---

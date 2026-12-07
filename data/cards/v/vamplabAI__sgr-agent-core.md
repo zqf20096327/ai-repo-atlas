@@ -1,6 +1,6 @@
 # vamplabAI/sgr-agent-core
 
-⭐ 1,130 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/vamplabAI/sgr-agent-core) · [官网](https://vamplabai.github.io/sgr-agent-core/) · 组织维护
+⭐ 1,131 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/vamplabAI/sgr-agent-core) · [官网](https://vamplabai.github.io/sgr-agent-core/) · 组织维护
 
 **构建 Schema-Guided Reasoning 研究 agent 的开源框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vamplabAI/sgr-agent-core 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 1125 --> 1131
-    line [1126, 1127, 1128, 1127, 1128, 1129, 1130, 1130]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 1125 --> 1132
+    line [1126, 1127, 1128, 1127, 1128, 1129, 1130, 1131]
 ```
 
-2026-11-06 1,126 → 2026-12-06 1,130（+4）
+2026-11-07 1,126 → 2026-12-07 1,131（+5）
 
 
 ---

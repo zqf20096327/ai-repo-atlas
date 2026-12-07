@@ -1,10 +1,10 @@
 # lifan-builds/poe2brain
 
-⭐ 229 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
+⭐ 237 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
-**给 AI 客户端与玩家提供 PoE2 0.5.5 版本数据与计算的工具**
+**给 PoE2 玩家与其 AI 助手提供游戏数据的查询引擎与 MCP 工具集**
 
-面向 Path of Exile 2 (0.5.5) 的 Python 3.12+ 引擎与工作台：以 headless LuaJIT 运行 PathOfBuilding-PoE2 做配装计算与去膨胀审计，内置离线 SQLite+FTS5 数据库（769 条官方关键词弹窗、54 条防幻觉规则、23 个升华等），并提供 57 个 MCP 工具与 1:1 JSON CLI 命令，覆盖构筑检索、Trade2 升级对比、制作概率（MDP+Monte Carlo）与 loot filter 编译校验。通过 GGG OAuth 2.1 PKCE 而非 POESESSID 访问账号数据，Windows 零 C 编译器安装。
+面向 Path of Exile 2 的 Python 3.12+ 引擎，以 JSON-first CLI（poe2 命令）与 MCP 服务器两种形式暴露工具，供 AI 客户端（Claude Code、Cursor 等）与玩家调用。机制上依赖无头 LuaJIT 运行 PathOfBuilding-PoE2 计算 DPS、离线 SQLite+FTS5 数据库存储游戏机制与物品数据、接入官方 trade2 与第三方价格源、含制造概率求解与 .filter 掉落过滤编译校验。使用本地 PoB2 同步与 GGG OAuth，README 声明不使用 POESESSID。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 57 个 MCP 工具 + JSON CLI 双形态输出，面向 Claude Code/Cursor/Codex 等 AI 客户端
-- Headless LuaJIT PoB2 计算与 dewatering 审计，输出升级瓶颈诊断
-- 离线 SQLite+FTS5 数据库含 54 条防幻觉规则与中英双语别名
-- 22 题 75 检查项的离线基准 PoE2Bench-0.5.5，可 1 秒确定性重评
+- 61 个 MCP 工具与 1:1 JSON CLI 命令双入口
+- 无头 LuaJIT PathOfBuilding-PoE2 守护进程计算 DPS/EHP 与升级瓶颈
+- 离线 SQLite + FTS5 数据库含 769 条 GGG 关键词弹窗与 57 条防幻觉规则
+- 自校验 .filter 编译器、NeverSink 重样式与双语语音提示
 
 ## 适用场景
 
-- 让我用的 AI 助手在 PoE2 里不再引用 PoE1 机制
-- 快速检索被低估的高 DPS 高机动构筑
-- 对比仓库里未完成的武器哪个真实 DPS 提升更多
-- 计算制作概率与成本，编译校验 loot filter
+- 让 Claude Code/Cursor 等 AI 客户端查询 PoE2 机制并避免 PoE1 规则混淆
+- 按真实 DPS×移速×稀有度排序查找 sleeper 构建
+- 模拟制造概率与成本并扫描制造利润
+- 生成并校验不掉线的 PoE2 掉落过滤器
 
 ## 场景标签
 
- · 领域:游戏/工具
+ · 领域:游戏/游戏数据工具
 
 ## 证据(README 行号)
 
 > L11:  Give Claude Code, Cursor, Antigravity, Codex, or Cherry Studio
-> L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **57 MCP tools** (`poe2brain-mc
+> L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **61 MCP tools** (`poe2brain-mc
+> L99:     A["AI Agents & Players<br/>Claude Code · Cursor · Antigravity · Codex · Devin · Terminal"]
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lifan-builds/poe2brain 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 30 --> 247
-    line [48, 91, 121, 151, 173, 192, 213, 229]
+    title "lifan-builds/poe2brain 星数(近 9 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 30 --> 255
+    line [48, 91, 121, 151, 173, 192, 213, 229, 237]
 ```
 
-2026-11-28 48 → 2026-12-06 229（+181）
+2026-11-28 48 → 2026-12-07 237（+189）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5beb8bb6359a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ffc4593cc48c` · [字段定义](../../DATASET.md)*

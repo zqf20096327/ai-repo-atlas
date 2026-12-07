@@ -1,6 +1,6 @@
 # FlippFuzz/ai-sub
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FlippFuzz/ai-sub) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/FlippFuzz/ai-sub) · 个人维护
 
 **用 Gemini 生成视频双语字幕（原文+英译）的命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FlippFuzz/ai-sub 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-06 15 → 2026-12-06 15（+0）
+2026-11-07 15 → 2026-12-07 15（+0）
 
 
 ---

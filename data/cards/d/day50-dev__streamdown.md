@@ -1,6 +1,6 @@
 # day50-dev/streamdown
 
-⭐ 365 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/day50-dev/streamdown) · [官网](https://day50.dev) · 组织维护
+⭐ 366 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/day50-dev/streamdown) · [官网](https://day50.dev) · 组织维护
 
 **终端实时流式 Markdown 渲染库与 CLI，面向 LLM 输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "day50-dev/streamdown 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-07"]
     y-axis "stars" 362 --> 367
-    line [363, 365, 366, 365, 365]
+    line [363, 365, 366, 365, 366]
 ```
 
-2026-11-06 363 → 2026-12-06 365（+2）
+2026-11-07 363 → 2026-12-07 366（+3）
 
 
 ---

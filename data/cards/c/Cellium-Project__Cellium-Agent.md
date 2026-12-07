@@ -1,6 +1,6 @@
 # Cellium-Project/Cellium-Agent
 
-⭐ 217 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Cellium-Project/Cellium-Agent) · [官网](https://agent.cellium.top) · 组织维护 · 中文 README
+⭐ 218 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Cellium-Project/Cellium-Agent) · [官网](https://agent.cellium.top) · 组织维护 · 中文 README
 
 **决策环驱动的自进化通用 AI Agent 框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Cellium-Project/Cellium-Agent 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 216 --> 223
-    line [221, 218, 219, 220, 221, 222, 221, 220, 218, 217, 217]
+    line [221, 218, 219, 220, 221, 222, 221, 220, 218, 217, 218]
 ```
 
-2026-11-06 221 → 2026-12-06 217（-4）
+2026-11-07 221 → 2026-12-07 218（-3）
 
 
 ---

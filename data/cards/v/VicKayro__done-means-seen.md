@@ -1,6 +1,6 @@
 # VicKayro/done-means-seen
 
-⭐ 7 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/VicKayro/done-means-seen) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/VicKayro/done-means-seen) · 个人维护
 
 **给 Claude Code 加完成校验：测试不过就打回去继续干**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VicKayro/done-means-seen 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-11-26", "2026-12-07"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-11-26 7 → 2026-12-06 7（+0）
+2026-11-26 7 → 2026-12-07 8（+1）
 
 
 ---

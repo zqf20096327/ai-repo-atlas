@@ -1,6 +1,6 @@
 # genfeedai/genfeed.ai
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/genfeedai/genfeed.ai) · [官网](https://genfeed.ai/self-hosted) · 组织维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/genfeedai/genfeed.ai) · [官网](https://genfeed.ai/self-hosted) · 组织维护
 
 **自托管内容代理：生成视频/图像/帖文并审核发布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "genfeedai/genfeed.ai 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-07"]
     y-axis "stars" 9 --> 13
     line [10, 12, 12]
 ```
 
-2026-11-29 10 → 2026-12-06 12（+2）
+2026-11-29 10 → 2026-12-07 12（+2）
 
 
 ---

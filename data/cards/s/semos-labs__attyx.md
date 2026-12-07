@@ -1,6 +1,6 @@
 # semos-labs/attyx
 
-⭐ 245 · Zig · MIT · 推送 2026-12-05 · [GitHub](https://github.com/semos-labs/attyx) · [官网](https://attyx.sh) · 个人维护
+⭐ 246 · Zig · MIT · 推送 2026-12-05 · [GitHub](https://github.com/semos-labs/attyx) · [官网](https://attyx.sh) · 个人维护
 
 **面向 agent 工作流的 GPU 加速终端，可追踪与驱动 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "semos-labs/attyx 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 242 --> 246
-    line [244, 243, 244, 243, 245, 245]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 242 --> 247
+    line [244, 243, 244, 243, 245, 246]
 ```
 
-2026-11-06 244 → 2026-12-06 245（+1）
+2026-11-07 244 → 2026-12-07 246（+2）
 
 
 ---

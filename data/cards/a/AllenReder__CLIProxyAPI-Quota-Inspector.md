@@ -1,6 +1,6 @@
 # AllenReder/CLIProxyAPI-Quota-Inspector
 
-⭐ 33 · Go · MIT · 推送 2026-04-17 · [GitHub](https://github.com/AllenReder/CLIProxyAPI-Quota-Inspector) · 个人维护 · 中文 README
+⭐ 32 · Go · MIT · 推送 2026-04-17 · [GitHub](https://github.com/AllenReder/CLIProxyAPI-Quota-Inspector) · 个人维护 · 中文 README
 
 **CLIProxyAPI 用户查看各提供商配额用量的终端工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AllenReder/CLIProxyAPI-Quota-Inspector 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 31 --> 34
+    line [33, 32]
 ```
 
-2026-11-06 33 → 2026-12-06 33（+0）
+2026-11-07 33 → 2026-12-07 32（-1）
 
 
 ---

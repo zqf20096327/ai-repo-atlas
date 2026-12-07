@@ -1,6 +1,6 @@
 # pizza-bot-app/pizza-bot
 
-⭐ 580 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
+⭐ 580 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
 
 **给开发者的本地优先 AI 长任务收件箱，异步运行与审批**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pizza-bot-app/pizza-bot 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-06"]
+    title "pizza-bot-app/pizza-bot 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 577 --> 582
-    line [578, 579, 580, 581, 580]
+    line [578, 579, 580, 581, 580, 580]
 ```
 
-2026-11-26 578 → 2026-12-06 580（+2）
+2026-11-26 578 → 2026-12-07 580（+2）
 
 
 ---

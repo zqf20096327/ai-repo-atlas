@@ -1,6 +1,6 @@
 # zhuzhuyule/MoePeekPlus
 
-⭐ 4 · Swift · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/zhuzhuyule/MoePeekPlus) · 个人维护 · 中文 README
+⭐ 4 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/zhuzhuyule/MoePeekPlus) · 个人维护 · 中文 README
 
 **给 macOS 用户的划词 AI 解释与截图 OCR 菜单栏工作台**
 
@@ -41,6 +41,18 @@
 > L16: **MoePeekPlus** is a lightweight, native Swift 6 macOS menu-bar workbench built for instant text selection, screens
 > L22: - **4-Slot Concurrent Workbench (`Translate` / `Explain` / `Ask` / `Pure OCR`)**: Switch tabs freely without cancel
 > L35:  - 3-tier routing (`Fast` / `Advanced` / `Dedicated Translation` + independent `Vision` tier) across OpenAI-compati
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhuzhuyule/MoePeekPlus 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
 
 
 ---

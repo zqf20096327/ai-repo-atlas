@@ -1,6 +1,6 @@
 # enudler/nudlers
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/enudler/nudlers) · [官网](https://nudlers.com) · 个人维护
+⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/enudler/nudlers) · [官网](https://nudlers.com) · 个人维护
 
 **自托管的以色列银行个人财务聚合看板，含 AI 分类与问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "enudler/nudlers 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 28 --> 32
     line [29, 31, 31]
 ```
 
-2026-11-06 29 → 2026-12-06 31（+2）
+2026-11-07 29 → 2026-12-07 31（+2）
 
 
 ---

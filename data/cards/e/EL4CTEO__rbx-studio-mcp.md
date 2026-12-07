@@ -1,6 +1,6 @@
 # EL4CTEO/rbx-studio-mcp
 
-⭐ 25 · Luau · MIT · 推送 2026-11-27 · [GitHub](https://github.com/EL4CTEO/rbx-studio-mcp) · [官网](https://www.npmjs.com/package/@el4cteo/rbx-studio-mcp) · 个人维护
+⭐ 26 · Luau · MIT · 推送 2026-11-27 · [GitHub](https://github.com/EL4CTEO/rbx-studio-mcp) · [官网](https://www.npmjs.com/package/@el4cteo/rbx-studio-mcp) · 个人维护
 
 **让 AI agent 操作 Roblox Studio 的 MCP 服务器（35 个工具）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "EL4CTEO/rbx-studio-mcp 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 26
-    line [11, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25]
+    title "EL4CTEO/rbx-studio-mcp 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 27
+    line [11, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 26]
 ```
 
-2026-11-06 11 → 2026-12-06 25（+14）
+2026-11-07 11 → 2026-12-07 26（+15）
 
 
 ---

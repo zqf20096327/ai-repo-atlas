@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LucaAngioloni/ProteinSecondaryStructure-CNN 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    title "LucaAngioloni/ProteinSecondaryStructure-CNN 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 111 --> 114
-    line [113, 112, 113]
+    line [113, 112, 113, 113]
 ```
 
-2026-11-06 113 → 2026-12-06 113（+0）
+2026-11-07 113 → 2026-12-07 113（+0）
 
 
 ---

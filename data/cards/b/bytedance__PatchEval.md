@@ -1,6 +1,6 @@
 # bytedance/PatchEval
 
-⭐ 239 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/bytedance/PatchEval) · [官网](https://patcheval.github.io/) · 组织维护 · 中文 README
+⭐ 240 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/bytedance/PatchEval) · [官网](https://patcheval.github.io/) · 组织维护 · 中文 README
 
 **评测 LLM/Agent 修复真实漏洞能力的基准（230 个 CVE）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bytedance/PatchEval 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-06"]
+    title "bytedance/PatchEval 星数(近 9 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-07"]
     y-axis "stars" 233 --> 241
-    line [235, 234, 235, 236, 237, 238, 239, 240, 239, 239]
+    line [234, 235, 236, 237, 238, 239, 240, 239, 240]
 ```
 
-2026-11-02 235 → 2026-12-06 239（+4）
+2026-11-06 234 → 2026-12-07 240（+6）
 
 
 ---

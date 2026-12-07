@@ -1,6 +1,6 @@
 # samuelrince/awesome-green-ai
 
-⭐ 116 · CC0-1.0 · 推送 2026-05-05 · [GitHub](https://github.com/samuelrince/awesome-green-ai) · 个人维护
+⭐ 117 · CC0-1.0 · 推送 2026-05-05 · [GitHub](https://github.com/samuelrince/awesome-green-ai) · 个人维护
 
 **Green AI 资源清单：收录测算与降低 AI 环境影响的工具与论文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samuelrince/awesome-green-ai 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 114 --> 117
-    line [115, 116, 116]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 114 --> 118
+    line [115, 116, 117]
 ```
 
-2026-11-06 115 → 2026-12-06 116（+1）
+2026-11-07 115 → 2026-12-07 117（+2）
 
 
 ---

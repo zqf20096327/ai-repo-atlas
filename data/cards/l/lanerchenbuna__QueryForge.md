@@ -1,6 +1,6 @@
 # lanerchenbuna/QueryForge
 
-⭐ 14 · Python · 推送 2026-12-03 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
 
 **面向业务用户的受治理 NL2SQL 分析平台：自然语言生成可审计 SQL**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lanerchenbuna/QueryForge 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-03", "2026-12-07"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-06 13 → 2026-12-06 14（+1）
+2026-11-07 13 → 2026-12-07 14（+1）
 
 
 ---

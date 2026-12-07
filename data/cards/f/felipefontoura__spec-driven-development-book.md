@@ -1,6 +1,6 @@
 # felipefontoura/spec-driven-development-book
 
-⭐ 51 · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/felipefontoura/spec-driven-development-book) · [官网](https://felipefontoura.com/get/sdd-book/?utm_source=github&utm_medium=referral&utm_campaign=sdd-book&utm_content=about) · 个人维护
+⭐ 52 · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/felipefontoura/spec-driven-development-book) · [官网](https://felipefontoura.com/get/sdd-book/?utm_source=github&utm_medium=referral&utm_campaign=sdd-book&utm_content=about) · 个人维护
 
 **规范驱动开发（SDD）实践书籍：教人用 AI 代理交付软件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "felipefontoura/spec-driven-development-book 星数(近 14 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 25 --> 53
-    line [27, 35, 38, 39, 41, 43, 44, 45, 46, 47, 48, 49, 51, 51]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 25 --> 54
+    line [27, 35, 38, 39, 41, 43, 44, 45, 46, 47, 48, 49, 51, 52]
 ```
 
-2026-11-06 27 → 2026-12-06 51（+24）
+2026-11-07 27 → 2026-12-07 52（+25）
 
 
 ---

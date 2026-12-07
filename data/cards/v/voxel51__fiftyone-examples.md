@@ -45,13 +45,13 @@ Voxel51 维护的 FiftyOne 官方示例仓库：以 Jupyter Notebook 形式提�
 
 ```mermaid
 xychart-beta
-    title "voxel51/fiftyone-examples 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "voxel51/fiftyone-examples 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 232 --> 235
-    line [233, 234]
+    line [233, 234, 234]
 ```
 
-2026-11-06 233 → 2026-12-06 234（+1）
+2026-11-07 233 → 2026-12-07 234（+1）
 
 
 ---

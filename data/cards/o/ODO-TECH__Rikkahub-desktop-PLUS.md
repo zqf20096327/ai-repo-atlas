@@ -1,6 +1,6 @@
 # ODO-TECH/Rikkahub-desktop-PLUS
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/ODO-TECH/Rikkahub-desktop-PLUS) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Windows/Linux/NAS 自托管的 LLM 桌面客户端，本地数据优先**
 
@@ -11,7 +11,7 @@ RikkaHub Desktop 的社区增强分支：在多供应商接入、助手/提示�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

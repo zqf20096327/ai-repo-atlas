@@ -1,6 +1,6 @@
 # biodatlab/thonburian-whisper
 
-⭐ 213 · Jupyter Notebook · MIT · 推送 2026-04-02 · [GitHub](https://github.com/biodatlab/thonburian-whisper) · [官网](https://huggingface.co/spaces/biodatlab/whisper-thai-demo) · 组织维护
+⭐ 214 · Jupyter Notebook · MIT · 推送 2026-04-02 · [GitHub](https://github.com/biodatlab/thonburian-whisper) · [官网](https://huggingface.co/spaces/biodatlab/whisper-thai-demo) · 组织维护
 
 **面向泰语的 Whisper 微调/蒸馏 ASR 模型集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "biodatlab/thonburian-whisper 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 207 --> 214
-    line [208, 209, 210, 211, 212, 213, 213]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 207 --> 215
+    line [208, 209, 210, 211, 212, 213, 214]
 ```
 
-2026-11-06 208 → 2026-12-06 213（+5）
+2026-11-07 208 → 2026-12-07 214（+6）
 
 
 ---

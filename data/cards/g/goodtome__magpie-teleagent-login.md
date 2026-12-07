@@ -1,6 +1,6 @@
 # goodtome/magpie-teleagent-login
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/goodtome/magpie-teleagent-login) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/goodtome/magpie-teleagent-login) · 个人维护 · 中文 README
 
 **把天翼 TeleAgent 5 个模型接入 magpie/OpenCode 的登录插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "goodtome/magpie-teleagent-login 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-05 3 → 2026-12-06 3（+0）
+2026-12-05 3 → 2026-12-07 4（+1）
 
 
 ---

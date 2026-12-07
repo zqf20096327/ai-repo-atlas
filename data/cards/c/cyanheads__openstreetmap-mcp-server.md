@@ -41,6 +41,18 @@
 > L15: OpenStreetMap data through Nominatim and the Overpass API. Geocode places and addresses, resolve coordinates to the
 > L78: Built on `@cyanheads/mcp-ts-core`: stdio and Streamable HTTP transports, pluggable auth (`none` / `jwt` / `oauth`),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cyanheads/openstreetmap-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2000147cff51` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # agentclash/agentclash
 
-⭐ 40 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/agentclash/agentclash) · [官网](https://www.agentclash.dev) · 组织维护
+⭐ 40 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/agentclash/agentclash) · [官网](https://www.agentclash.dev) · 组织维护
 
 **面向工程团队的 AI agent 评测平台：任务评测、对比与回归门禁**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentclash/agentclash 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-12-04 39 → 2026-12-06 40（+1）
+2026-12-04 39 → 2026-12-07 40（+1）
 
 
 ---

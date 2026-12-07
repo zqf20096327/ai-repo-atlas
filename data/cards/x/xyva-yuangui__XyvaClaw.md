@@ -1,6 +1,6 @@
 # xyva-yuangui/XyvaClaw
 
-⭐ 21 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/xyva-yuangui/XyvaClaw) · [官网](https://www.xyvaclaw.com) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xyva-yuangui/XyvaClaw) · [官网](https://www.xyvaclaw.com) · 个人维护 · 中文 README
 
 **自部署 AI 助手平台：五阶段认知管道与 42+ 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xyva-yuangui/XyvaClaw 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

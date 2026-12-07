@@ -1,6 +1,6 @@
 # dotcomjack/grux
 
-⭐ 34 · Swift · MIT · 推送 2026-12-04 · [GitHub](https://github.com/dotcomjack/grux) · [官网](https://gruxai.com) · 个人维护
+⭐ 34 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dotcomjack/grux) · [官网](https://gruxai.com) · 个人维护
 
 **macOS 本地优先的开源 AI agent：统一管理邮件/日历/会议/文件与可撤销 shell**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dotcomjack/grux 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-29", "2026-12-06"]
+    title "dotcomjack/grux 星数(近 6 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-29", "2026-12-06", "2026-12-07"]
     y-axis "stars" 29 --> 35
-    line [30, 31, 32, 33, 34]
+    line [30, 31, 32, 33, 34, 34]
 ```
 
-2026-11-06 30 → 2026-12-06 34（+4）
+2026-11-07 30 → 2026-12-07 34（+4）
 
 
 ---

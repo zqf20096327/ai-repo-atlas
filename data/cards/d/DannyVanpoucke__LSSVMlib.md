@@ -1,6 +1,6 @@
 # DannyVanpoucke/LSSVMlib
 
-⭐ 41 · Jupyter Notebook · MIT · 推送 2026-07-21 · [GitHub](https://github.com/DannyVanpoucke/LSSVMlib) · [官网](https://dannyvanpoucke.be/building-scikit-learn-regressor-lssvm-en/) · 个人维护
+⭐ 41 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/DannyVanpoucke/LSSVMlib) · [官网](https://dannyvanpoucke.be/building-scikit-learn-regressor-lssvm-en/) · 个人维护
 
 **LS-SVM 机器学习建模的 Python 库，兼容 scikit-learn API**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DannyVanpoucke/LSSVMlib 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-06 41 → 2026-12-06 41（+0）
+2026-11-07 41 → 2026-12-07 41（+0）
 
 
 ---

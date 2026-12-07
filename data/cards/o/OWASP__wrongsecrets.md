@@ -2,9 +2,9 @@
 
 ⭐ 1,483 · HTML · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/OWASP/wrongsecrets) · [官网](https://owasp.org/www-project-wrongsecrets/) · 组织维护
 
-**面向安全从业者的密钥泄露攻防练习应用（70+ 挑战）**
+**OWASP 出品的 secrets 管理错误用法演示游戏：解题式安全训练**
 
-OWASP 旗下的密钥管理教学游戏：仓库内含故意不安全存放的代码与配置文件，用户通过工具与技术解出隐藏的密钥挑战，覆盖 Docker、Kubernetes/Minikube、AWS/GCP/Azure 云环境及 Vault、Keepass 等场景。提供 Heroku 在线演示、单容器 Docker 本地运行、Minikube 脚本与自建 K8s 等多种部署路径，支持可自定义挑战集的 CTF 模式与 workshop 用途。部分挑战涉及 MCP 服务器（端口 8090）与 Google Service Account 配置。
+OWASP 生产级项目，以挑战赛形式提供包含真实与伪造 secrets 的漏洞应用：用户在源码、配置文件、Docker 容器与云部署（AWS/GCP/Azure）中寻找暴露的凭据，学习识别常见 secrets 管理错误。支持 Docker 一键运行、K8s/Minikube 部署、Vault 集成场景，以及在 Heroku/Render/Railway/Fly/Vercel 托管部署；提供可定制挑战集的 CTF 模式。内置 MCP server 用于特定挑战（Challenge 60）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OWASP 旗下的密钥管理教学游戏：仓库内含故意不安全存放的�
 
 ## 能力要点
 
-- 70+ 密钥泄露挑战，覆盖代码、配置、容器、云部署多层
-- Docker 单容器即可本地运行（no-vault 镜像，端口 8080/8090）
-- 提供 Heroku/Render/Railway/Fly/Vercel 多平台部署方案
-- 支持 CTF 与 workshop 的可定制挑战集
+- 73+ 个 secrets 泄露挑战，覆盖代码、配置、容器与云环境
+- Docker 一行命令本地运行，并提供 Heroku 在线演示环境
+- K8s/Minikube 与 HashiCorp Vault 部署练习场景
+- CTF 模式支持可定制挑战集，用于培训/工坊
 
 ## 适用场景
 
-- 自学密钥管理的常见错误与检测手法
-- 团队安全培训或组织 CTF 活动
-- 在 K8s 与云环境中练习密钥存储实践
+- 开展 secrets 管理安全培训或 CTF 比赛
+- 自查团队的 secrets 存储策略是否有常见错误
+- 本地动手练习 Kubernetes 与 Vault 的 secrets 配置
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ OWASP 旗下的密钥管理教学游戏：仓库内含故意不安全存放的�
 ## 证据(README 行号)
 
 > L15: Welcome to the OWASP WrongSecrets game! The game is packed with real life examples of how to _not_ store secrets in
+> L97: |Practice with cloud secrets|Cloud Challenges|All challenges (0-72)|
 > L128: - Port **8090**: MCP server (required for Challenge 60)
 
 ## 星数曲线
@@ -45,13 +46,13 @@ OWASP 旗下的密钥管理教学游戏：仓库内含故意不安全存放的�
 ```mermaid
 xychart-beta
     title "OWASP/wrongsecrets 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-05", "2026-12-07"]
     y-axis "stars" 1472 --> 1484
     line [1473, 1474, 1476, 1478, 1479, 1480, 1481, 1480, 1482, 1483, 1483]
 ```
 
-2026-11-06 1,473 → 2026-12-06 1,483（+10）
+2026-11-07 1,473 → 2026-12-07 1,483（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `228b360d4912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ed468b215b33` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Pick-Your-AI/pick-your-ai-research
 
-⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Pick-Your-AI/pick-your-ai-research) · [官网](https://github.com/orgs/Pick-Your-AI/projects/1) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Pick-Your-AI/pick-your-ai-research) · [官网](https://github.com/orgs/Pick-Your-AI/projects/1) · 组织维护
 
 **AI 系统选型规划工具的研究与数据契约仓库（类 PCPartPicker）**
 
@@ -45,12 +45,12 @@ Pick Your AI 组织的研究工作区：为仿 PCPartPicker 的 AI 系统搭建�
 ```mermaid
 xychart-beta
     title "Pick-Your-AI/pick-your-ai-research 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-06 14 → 2026-12-06 14（+0）
+2026-11-07 14 → 2026-12-07 14（+0）
 
 
 ---

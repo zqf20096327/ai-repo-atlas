@@ -1,6 +1,6 @@
 # openai/openai-chatkit-advanced-samples
 
-⭐ 673 · NOASSERTION · 推送 2026-08-01 · [GitHub](https://github.com/openai/openai-chatkit-advanced-samples) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
+⭐ 674 · NOASSERTION · 推送 2026-08-01 · [GitHub](https://github.com/openai/openai-chatkit-advanced-samples) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
 
 **OpenAI ChatKit SDK 的场景化示例应用集合（4 个可运行 demo）**
 
@@ -45,12 +45,12 @@ OpenAI 官方维护的 ChatKit 示例仓库，含 Cat Lounge 虚拟宠物、Cust
 ```mermaid
 xychart-beta
     title "openai/openai-chatkit-advanced-samples 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 663 --> 674
-    line [664, 667, 669, 670, 671, 672, 671, 672, 673, 673]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 663 --> 675
+    line [664, 667, 669, 670, 671, 672, 671, 672, 673, 674]
 ```
 
-2026-11-06 664 → 2026-12-06 673（+9）
+2026-11-07 664 → 2026-12-07 674（+10）
 
 
 ---

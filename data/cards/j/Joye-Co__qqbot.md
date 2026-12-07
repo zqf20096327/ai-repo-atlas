@@ -1,6 +1,6 @@
 # Joye-Co/qqbot
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Joye-Co/qqbot) · [官网](https://jiajia.fun) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Joye-Co/qqbot) · [官网](https://jiajia.fun) · 个人维护 · 中文 README
 
 **把 QQ 群讨论沉淀为可搜索知识库与 MCP 服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Joye-Co/qqbot 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "Joye-Co/qqbot 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 20 --> 24
-    line [21, 23]
+    line [21, 23, 23]
 ```
 
-2026-12-05 21 → 2026-12-06 23（+2）
+2026-12-05 21 → 2026-12-07 23（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # RLabs-Inc/memory-ts
 
-⭐ 33 · TypeScript · 推送 2026-03-03 · [GitHub](https://github.com/RLabs-Inc/memory-ts) · 组织维护
+⭐ 34 · TypeScript · 推送 2026-03-03 · [GitHub](https://github.com/RLabs-Inc/memory-ts) · 组织维护
 
 **为 Claude Code/Gemini CLI 保存跨会话记忆的记忆层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RLabs-Inc/memory-ts 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-06"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-12-07"]
+    y-axis "stars" 31 --> 35
+    line [33, 32, 33, 34]
 ```
 
-2026-11-06 33 → 2026-12-06 33（+0）
+2026-11-07 33 → 2026-12-07 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Michal1993r/ai-helper.wezterm
 
-⭐ 39 · Lua · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Michal1993r/ai-helper.wezterm) · 个人维护
+⭐ 40 · Lua · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Michal1993r/ai-helper.wezterm) · 个人维护
 
 **WezTerm 插件：在终端里向 AI 询问 CLI 命令帮助**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Michal1993r/ai-helper.wezterm 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-06 39 → 2026-12-06 39（+0）
+2026-11-07 39 → 2026-12-07 40（+1）
 
 
 ---

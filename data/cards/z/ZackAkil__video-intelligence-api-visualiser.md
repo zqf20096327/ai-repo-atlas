@@ -1,6 +1,6 @@
 # ZackAkil/video-intelligence-api-visualiser
 
-⭐ 138 · JavaScript · 推送 2026-06-29 · [GitHub](https://github.com/ZackAkil/video-intelligence-api-visualiser) · [官网](https://zackakil.github.io/video-intelligence-api-visualiser/) · 个人维护
+⭐ 139 · JavaScript · 推送 2026-06-29 · [GitHub](https://github.com/ZackAkil/video-intelligence-api-visualiser) · [官网](https://zackakil.github.io/video-intelligence-api-visualiser/) · 个人维护
 
 **可视化 Google Cloud Video Intelligence API 标注结果的本地应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZackAkil/video-intelligence-api-visualiser 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 137 --> 139
-    line [138, 138]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 137 --> 140
+    line [138, 139]
 ```
 
-2026-11-06 138 → 2026-12-06 138（+0）
+2026-11-07 138 → 2026-12-07 139（+1）
 
 
 ---

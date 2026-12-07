@@ -1,6 +1,6 @@
 # locez/merry
 
-⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
+⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
 
 **轻量级终端编码 Agent：单 Rust 二进制驱动 CLI/TUI 与多语言 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "locez/merry 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-12-03 36 → 2026-12-06 37（+1）
+2026-12-03 36 → 2026-12-07 37（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # mohitsoni48/TurboLLM
 
-⭐ 298 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
+⭐ 300 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/mohitsoni48/TurboLLM) · [官网](https://turbollm.dev) · 个人维护
 
-**本地 LLM 运行工作台：自动适配 GPU 的推理与编码 agent**
+**本地 LLM 推理工作区：在自有 GPU 上运行模型并接入编码 Agent**
 
-一个本地 AI 工作台：通过 npm 安装或直接 npx 运行，启动本地守护进程并自动为用户 GPU 选择推理引擎，内置流式聊天、作用于本地代码库的编码 agent、自定义 agent（系统提示词 + 工具白名单、SKILL.md 与 MCP）、定时任务。在同一端口提供 Anthropic 与 OpenAI 兼容 API，可将 Claude Code 等编码工具指向本地模型。支持 llama.cpp 等多种引擎与社区 fork，离线运行，无账号无云端 key；需 Node.js 22.13+，GPU 建议但非必需。
+通过 npx/npm 分发的本地工具：启动守护进程后自动检测 GPU 并选择匹配的推理引擎，支持 llama.cpp 系引擎与社区 fork，按硬件自动调优启动参数并显示实测 tokens/sec。在同一端口提供 Anthropic 与 OpenAI 兼容 API，可把 Claude Code 等 CLI 指向本地模型。功能含流式聊天、仓库内编码 Agent、自定义 Agent/SKILL.md/MCP、定时任务。需 Node.js 22.13+；GPU 建议非必需；仅做推理，不支持训练/微调。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 自动检测 GPU 并选择匹配的推理引擎，支持 llama.cpp 兼容引擎与社区 fork
-- 同一端口提供 Anthropic 与 OpenAI 兼容 API
-- 内置作用于本地代码库的编码 agent 与自定义 agent/技能/MCP 支持
-- 离线优先：无账号、无后端，遥测可在设置中关闭
+- 同一端口提供 Anthropic 与 OpenAI 兼容 API，可运行 Claude Code/opencode 等 CLI
+- 自动检测 GPU、按硬件调优启动参数并展示实测 tokens/sec
+- 支持 llama.cpp、ik_llama.cpp、KoboldCpp、MLX、vLLM、SGLang 等引擎及社区 fork
+- 自定义 Agent、SKILL.md 技能、MCP 服务器与定时例程
 
 ## 适用场景
 
-- 在自己的 GPU 上跑本地模型做聊天与代码工作
-- 把 Claude Code 等编码工具指向本地模型使用
-- 复用已为 LM Studio 下载的 GGUF 模型文件
-- 用定时例程在本地模型上运行每日摘要或夜间测试任务
+- 在自有 GPU 上运行本地模型驱动编码 Agent
+- 把已有的 Claude Code 等 CLI 工具切换到本地模型
+- 复用已下载的 GGUF 模型文件而无需重新下载
+- 通过局域网向手机/笔记本提供本地模型服务
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` `聊天机器人` · 领域:编码与开发
+`推理引擎` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L24: That starts a local daemon, opens the app in your browser, and picks the right inference engine
 > L42: TurboLLM speaks the **Anthropic and OpenAI APIs** on the same port, so the tools you already use
-> L71: **More than llama.cpp:** llama.cpp, ik_llama.cpp, TurboQuant, KoboldCpp, llamafile, MLX, vLLM,
+> L56: on your hardware, runs **any** `llama.cpp`-compatible engine (including community forks), and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mohitsoni48/TurboLLM 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 284 --> 299
-    line [285, 290, 292, 294, 296, 297, 296, 298, 298]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 284 --> 301
+    line [285, 290, 292, 294, 296, 297, 296, 298, 300]
 ```
 
-2026-11-06 285 → 2026-12-06 298（+13）
+2026-11-07 285 → 2026-12-07 300（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6d222f2d5c65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `df94d94cc363` · [字段定义](../../DATASET.md)*

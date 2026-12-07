@@ -1,6 +1,6 @@
 # GenseeAI/gensee-crate
 
-⭐ 124 · Rust · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/GenseeAI/gensee-crate) · [官网](https://crate-docs.gensee.ai/) · 组织维护
+⭐ 125 · Rust · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/GenseeAI/gensee-crate) · [官网](https://crate-docs.gensee.ai/) · 组织维护
 
 **自主 AI agent 的安全与控制层：策略约束、审查与恢复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GenseeAI/gensee-crate 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 123 --> 127
-    line [125, 126, 125, 124, 124]
+    line [125, 126, 125, 124, 125]
 ```
 
-2026-11-06 125 → 2026-12-06 124（-1）
+2026-11-07 125 → 2026-12-07 125（+0）
 
 
 ---

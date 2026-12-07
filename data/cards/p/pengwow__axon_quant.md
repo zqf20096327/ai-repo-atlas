@@ -1,6 +1,6 @@
 # pengwow/axon_quant
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/pengwow/axon_quant) · [官网](https://pengwow.github.io/axon_quant/) · 个人维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pengwow/axon_quant) · [官网](https://pengwow.github.io/axon_quant/) · 个人维护 · 中文 README
 
 **面向量化开发者的 AI 原生事件驱动交易引擎**
 
@@ -41,6 +41,18 @@
 > L9: > An event-driven trading engine for quantitative trading and reinforcement learning. Designed from the ground up wi
 > L17: - **AI First**: RL environment and backtesting engine share the same data structures, zero difference between train
 > L51: - **LLM Agents**: ReAct + Tool Calling, built-in `PlaceOrder` / `QueryPortfolio` trading tools with SafetyMode risk
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pengwow/axon_quant 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
 
 
 ---

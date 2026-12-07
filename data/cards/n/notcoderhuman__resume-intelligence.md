@@ -1,6 +1,6 @@
 # notcoderhuman/resume-intelligence
 
-⭐ 15 · JavaScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/notcoderhuman/resume-intelligence)
+⭐ 17 · JavaScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/notcoderhuman/resume-intelligence)
 
 **给求职者的证据可溯简历-岗位匹配与技能差距分析工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "notcoderhuman/resume-intelligence 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-23", "2026-12-06"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 12, 13, 15, 15]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-23", "2026-12-07"]
+    y-axis "stars" 10 --> 18
+    line [11, 12, 13, 12, 13, 15, 17]
 ```
 
-2026-11-06 11 → 2026-12-06 15（+4）
+2026-11-07 11 → 2026-12-07 17（+6）
 
 
 ---

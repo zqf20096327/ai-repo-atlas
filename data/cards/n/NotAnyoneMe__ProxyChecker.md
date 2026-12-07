@@ -1,6 +1,6 @@
 # NotAnyoneMe/ProxyChecker
 
-⭐ 53 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/NotAnyoneMe/ProxyChecker) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/NotAnyoneMe/ProxyChecker) · 个人维护
 
 **带 GUI 的多协议代理检测工具：批量验证 HTTP/SOCKS 代理可用性**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NotAnyoneMe/ProxyChecker 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 47 --> 54
-    line [48, 51, 52, 53, 53]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 47 --> 55
+    line [48, 51, 52, 53, 54]
 ```
 
-2026-11-06 48 → 2026-12-06 53（+5）
+2026-11-07 48 → 2026-12-07 54（+6）
 
 
 ---

@@ -44,13 +44,13 @@ AWS 维护的 Kubeflow 开源发行版仓库，核心内容是一套 Kubeflow ma
 
 ```mermaid
 xychart-beta
-    title "awslabs/kubeflow-manifests 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "awslabs/kubeflow-manifests 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 184 --> 187
-    line [186, 185]
+    line [186, 185, 185]
 ```
 
-2026-11-06 186 → 2026-12-06 185（-1）
+2026-11-07 186 → 2026-12-07 185（-1）
 
 
 ---

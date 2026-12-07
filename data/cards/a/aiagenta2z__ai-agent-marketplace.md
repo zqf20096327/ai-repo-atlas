@@ -45,12 +45,12 @@ DeepNLP 运营的 AI Agent 市场与索引服务：从 GitHub/HuggingFace/Produc
 ```mermaid
 xychart-beta
     title "aiagenta2z/ai-agent-marketplace 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-06 58 → 2026-12-06 58（+0）
+2026-11-07 58 → 2026-12-07 58（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SkyG-Org/LoopRail
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/SkyG-Org/LoopRail) · [官网](https://looprails.skyg.ca/) · 组织维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/SkyG-Org/LoopRail) · [官网](https://looprails.skyg.ca/) · 组织维护
 
 **面向 agent 的受控工作流运行器：强制检查门与断点续跑**
 
@@ -40,6 +40,18 @@ Looprail 把 agent 的长任务流程写入一个 TOML 文件，由程序而非�
 > L9: Looprails are what skills should have always been. A **controlled workflow process** that confines agents to what th
 > L52: |Let an agent run looprails|`looprail install`, then the MCP tools|
 > L83: |MCP server|The MCP server's tools, states and resources, with a page per tool|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SkyG-Org/LoopRail 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

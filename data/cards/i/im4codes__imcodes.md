@@ -1,6 +1,6 @@
 # im4codes/imcodes
 
-⭐ 965 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护
+⭐ 966 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护
 
 **给 coding agent 的 IM：共享记忆、受监督执行与跨 agent 审计**
 
@@ -46,12 +46,12 @@ IM.codes 将终端编码 agent 接入消息层：把受支持的机器注册为�
 ```mermaid
 xychart-beta
     title "im4codes/imcodes 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 960 --> 966
-    line [965, 961, 962, 963, 964, 965, 965]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 960 --> 967
+    line [965, 961, 962, 963, 964, 965, 966]
 ```
 
-2026-11-06 965 → 2026-12-06 965（+0）
+2026-11-07 965 → 2026-12-07 966（+1）
 
 
 ---

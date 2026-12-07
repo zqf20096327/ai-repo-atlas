@@ -1,6 +1,6 @@
 # Huo0077/mathcanvas
 
-⭐ 26 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Huo0077/mathcanvas) · [官网](https://huo0077.github.io/mathcanvas/) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/Huo0077/mathcanvas) · [官网](https://huo0077.github.io/mathcanvas/) · 个人维护 · 中文 README
 
 **面向师生与研究者的多领域 AI 数学/数电/财务作图工作台**
 
@@ -41,6 +41,18 @@
 > L35: > **MathCanvas** 将 **自然语言 4 大领域 AI 同屏共创**、**动态几何约束联动**、**二维解析 / 函数分析**、**大学高等数学可视化实验**、**数字电路原理图与零叠线布线**、**机构级财务分析作
 > L111: - **Agent 与多模型服务设置**：内置 **13 家主流模型预设**（DeepSeek、OpenAI、Claude、Gemini、通义千问、智谱 GLM、Kimi、硅基流动、豆包、OpenRouter、Ollama、LM
 > L99: - **统一跨领域路由（零劫持）**：无论当前停留在哪个工作区，直接用自然语言提问即可自动路由至 **中学几何/CAD**、**大学高等数学**、**数字电路** 或 **财务分析**，同时保持当前工作区的多轮追问粘性。（*说明：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Huo0077/mathcanvas 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 25 --> 29
+    line [26, 28]
+```
+
+2026-12-06 26 → 2026-12-07 28（+2）
 
 
 ---

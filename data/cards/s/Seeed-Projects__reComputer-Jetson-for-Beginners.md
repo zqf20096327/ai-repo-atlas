@@ -1,6 +1,6 @@
 # Seeed-Projects/reComputer-Jetson-for-Beginners
 
-⭐ 196 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Seeed-Projects/reComputer-Jetson-for-Beginners) · 组织维护
+⭐ 195 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Seeed-Projects/reComputer-Jetson-for-Beginners) · 组织维护
 
 **面向初学者的 Jetson Orin 边缘 AI 教学课程（10 个模块）**
 
@@ -45,12 +45,12 @@ Seeed 维护的 reComputer Jetson Orin 入门教程仓库：以 10 个模块覆�
 ```mermaid
 xychart-beta
     title "Seeed-Projects/reComputer-Jetson-for-Beginners 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-07"]
     y-axis "stars" 185 --> 197
-    line [186, 190, 191, 192, 193, 194, 195, 196, 196]
+    line [186, 190, 191, 192, 193, 194, 195, 196, 195]
 ```
 
-2026-11-06 186 → 2026-12-06 196（+10）
+2026-11-07 186 → 2026-12-07 195（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # sepiol026-wq/Kestrel
 
-⭐ 66 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sepiol026-wq/Kestrel) · 个人维护
+⭐ 67 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sepiol026-wq/Kestrel) · 个人维护
 
 **面向授权安全测试者的自主黑客 AI agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sepiol026-wq/Kestrel 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 25 --> 69
-    line [28, 56, 61, 65, 66]
+    title "sepiol026-wq/Kestrel 星数(近 6 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 25 --> 70
+    line [28, 56, 61, 65, 66, 67]
 ```
 
-2026-11-30 28 → 2026-12-06 66（+38）
+2026-11-30 28 → 2026-12-07 67（+39）
 
 
 ---

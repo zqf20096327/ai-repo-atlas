@@ -1,6 +1,6 @@
 # AreevAI/areev
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/AreevAI/areev) · [官网](https://areev.ai/store) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/AreevAI/areev) · [官网](https://areev.ai/store) · 组织维护
 
 **构建微垂直 AI 产品的开源引擎：记忆、工作流、人工审批与受治理改进**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AreevAI/areev 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-27", "2026-12-07"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-06 27 → 2026-12-06 28（+1）
+2026-11-07 27 → 2026-12-07 28（+1）
 
 
 ---

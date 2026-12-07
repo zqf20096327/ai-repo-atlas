@@ -1,6 +1,6 @@
 # djcopley/ShellOracle
 
-⭐ 353 · Python · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/djcopley/ShellOracle) · 个人维护
+⭐ 352 · Python · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/djcopley/ShellOracle) · 个人维护
 
 **终端 AI 工具：从自然语言描述生成 shell 命令**
 
@@ -45,12 +45,12 @@ ShellOracle 是面向命令行用户的 shell 命令生成工具，以 BASH/ZSH/
 ```mermaid
 xychart-beta
     title "djcopley/ShellOracle 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-15", "2026-11-20", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 352 --> 356
-    line [354, 355, 354, 353, 353]
+    x-axis ["2026-11-07", "2026-11-15", "2026-11-20", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 351 --> 356
+    line [354, 355, 354, 353, 352]
 ```
 
-2026-11-06 354 → 2026-12-06 353（-1）
+2026-11-07 354 → 2026-12-07 352（-2）
 
 
 ---

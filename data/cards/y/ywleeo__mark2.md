@@ -1,6 +1,6 @@
 # ywleeo/mark2
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ywleeo/mark2) · [官网](https://ywleeo.github.io/mark2/) · 个人维护 · 中文 README
+⭐ 72 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ywleeo/mark2) · [官网](https://ywleeo.github.io/mark2/) · 个人维护 · 中文 README
 
 **轻量离线 Markdown 写作桌面应用，内置 AI 续写与润色**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ywleeo/mark2 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-07"]
     y-axis "stars" 66 --> 73
-    line [67, 69, 70, 71, 72, 71, 71]
+    line [67, 69, 70, 71, 72, 71, 72]
 ```
 
-2026-11-06 67 → 2026-12-06 71（+4）
+2026-11-07 67 → 2026-12-07 72（+5）
 
 
 ---

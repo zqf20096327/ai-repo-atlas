@@ -1,6 +1,6 @@
 # mojtaba-arvin/data-to-decision-copilot
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/mojtaba-arvin/data-to-decision-copilot) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mojtaba-arvin/data-to-decision-copilot) · 个人维护
 
 **只读数据分析 copilot：自然语言问题转为可审计查询与决策依据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mojtaba-arvin/data-to-decision-copilot 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-06 3（+0）
+2026-12-03 3 → 2026-12-07 3（+0）
 
 
 ---

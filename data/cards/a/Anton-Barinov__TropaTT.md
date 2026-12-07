@@ -1,6 +1,6 @@
 # Anton-Barinov/TropaTT
 
-⭐ 27 · PHP · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Anton-Barinov/TropaTT) · [官网](https://tropatt.com) · 个人维护 · 中文 README
+⭐ 27 · PHP · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Anton-Barinov/TropaTT) · [官网](https://tropatt.com) · 个人维护 · 中文 README
 
 **自托管的开源 CRM 与工作管理一体化平台（PHP/MySQL，含 AI 工作流）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anton-Barinov/TropaTT 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-12-06", "2026-12-07"]
     y-axis "stars" 18 --> 28
-    line [22, 19, 23, 25, 26, 27]
+    line [19, 23, 25, 26, 27, 27]
 ```
 
-2026-11-02 22 → 2026-12-06 27（+5）
+2026-11-06 19 → 2026-12-07 27（+8）
 
 
 ---

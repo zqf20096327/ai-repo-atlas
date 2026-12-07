@@ -1,6 +1,6 @@
 # Rolaand-Jayz/AMD-VE
 
-⭐ 12 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Rolaand-Jayz/AMD-VE) · 个人维护
+⭐ 12 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Rolaand-Jayz/AMD-VE) · 个人维护
 
 **面向 AMD GPU 的 Linux AI 视频修复与超分应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rolaand-Jayz/AMD-VE 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-21", "2026-11-22", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-21", "2026-11-22", "2026-12-07"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-06 10 → 2026-12-06 12（+2）
+2026-11-07 10 → 2026-12-07 12（+2）
 
 
 ---

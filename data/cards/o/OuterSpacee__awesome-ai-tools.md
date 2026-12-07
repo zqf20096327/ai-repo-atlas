@@ -40,6 +40,18 @@
 > L1: Awesome AI Tools: 290+ curated tools in 22 categories
 > L3: **A curated list of AI tools for chat, coding, image, video, audio, search, agents and infrastructure.**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OuterSpacee/awesome-ai-tools 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-06 12 → 2026-12-07 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d3207240e413` · [字段定义](../../DATASET.md)*

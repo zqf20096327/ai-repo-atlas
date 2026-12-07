@@ -1,6 +1,6 @@
 # pg-cuvs/pg_cuvs
 
-⭐ 11 · C · PostgreSQL · 推送 2026-12-04 · [GitHub](https://github.com/pg-cuvs/pg_cuvs) · 个人维护
+⭐ 11 · C · PostgreSQL · 推送 2026-12-06 · [GitHub](https://github.com/pg-cuvs/pg_cuvs) · 个人维护
 
 **PostgreSQL 的 GPU 向量检索扩展：由 NVIDIA cuVS 加速候选生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pg-cuvs/pg_cuvs 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-07"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-25 10 → 2026-12-06 11（+1）
+2026-11-25 10 → 2026-12-07 11（+1）
 
 
 ---

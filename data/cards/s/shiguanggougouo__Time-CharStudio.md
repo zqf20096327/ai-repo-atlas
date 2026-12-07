@@ -1,6 +1,6 @@
 # shiguanggougouo/Time-CharStudio
 
-⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/shiguanggougouo/Time-CharStudio) · [官网](https://registry.comfy.org/nodes/time-charstudio) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/shiguanggougouo/Time-CharStudio) · [官网](https://registry.comfy.org/nodes/time-charstudio) · 个人维护 · 中文 README
 
 **面向 ComfyUI 用户的角色参考素材工作台自定义节点**
 
@@ -40,6 +40,18 @@
 > L5: 一个本地优先的 ComfyUI 素材工作台节点：六条素材通道（人物、服装、姿势、发型、场景、其它），支持裁剪编辑、每条通道独立随机、预设收藏、多视角素材浏览，并输出六路图像供后续工作流使用。
 > L7: 节点类型：`TimeCharStudio`
 > L31: 打开 ComfyUI Manager → **Custom Nodes Manager**，搜索 **Time CharStudio**，点击安装，并在版本下拉框中选择**最新的正式版本号**（当前为 `1.1.0`），**不要选
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shiguanggougouo/Time-CharStudio 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-06 6 → 2026-12-07 8（+2）
 
 
 ---

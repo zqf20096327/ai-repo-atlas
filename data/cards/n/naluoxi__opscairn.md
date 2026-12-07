@@ -1,6 +1,6 @@
 # naluoxi/opscairn
 
-⭐ 3 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/naluoxi/opscairn) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/naluoxi/opscairn) · 个人维护 · 中文 README
 
 **自托管运维控制台：服务器、数据库管理与 AI 协助排障**
 
@@ -40,6 +40,18 @@ OpsCairn 是一个自托管（self-hosted）的运维控制台，将服务器管
 > L14: OpsCairn brings server management, database operations, and AI-assisted troubleshooting together in a single self-h
 > L18: The built-in AI assistant works alongside you, using the same host and database tools to investigate issues and car
 > L42: The Panel runs as a single container, serves the console and API, and stores its data in PostgreSQL. Agents connect
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "naluoxi/opscairn 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-06 3 → 2026-12-07 5（+2）
 
 
 ---

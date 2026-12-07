@@ -1,6 +1,6 @@
 # sam-david/clawtalk-ios
 
-⭐ 40 · Swift · 推送 2026-05-15 · [GitHub](https://github.com/sam-david/clawtalk-ios) · [官网](https://clawtalkapp.com/) · 个人维护
+⭐ 39 · Swift · 推送 2026-05-15 · [GitHub](https://github.com/sam-david/clawtalk-ios) · [官网](https://clawtalkapp.com/) · 个人维护
 
 **通过语音/文字与自托管 OpenClaw agent 对话的 iOS 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sam-david/clawtalk-ios 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-19", "2026-12-07"]
     y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    line [39, 40, 39]
 ```
 
-2026-11-06 39 → 2026-12-06 40（+1）
+2026-11-07 39 → 2026-12-07 39（+0）
 
 
 ---

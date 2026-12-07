@@ -1,6 +1,6 @@
 # ashishsinha1602/schemagate
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
+⭐ 129 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ashishsinha1602/schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
 
 **给 Text-to-SQL 的按权限裁剪 schema 的库**
 
@@ -47,12 +47,12 @@ schemagate 是一个 Python 库，在 Text-to-SQL 流程的 schema 选择环节�
 ```mermaid
 xychart-beta
     title "ashishsinha1602/schemagate 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 125 --> 156
     line [154, 140, 135, 136, 137, 128, 127, 128, 129, 129]
 ```
 
-2026-11-06 154 → 2026-12-06 129（-25）
+2026-11-07 154 → 2026-12-07 129（-25）
 
 
 ---

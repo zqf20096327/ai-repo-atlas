@@ -1,6 +1,6 @@
 # PerryLink/dsh-github
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-github) · [官网](https://github.com/PerryLink/dsh-github-bot) · 个人维护
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-github) · [官网](https://github.com/PerryLink/dsh-github-bot) · 个人维护
 
 **DeepSeek Harness 的 GitHub 插件：PR/issue/CI 工具与审批门控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-github 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-07"]
     y-axis "stars" 25 --> 36
     line [26, 28, 29, 30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-06 26 → 2026-12-06 35（+9）
+2026-11-07 26 → 2026-12-07 35（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # ActiveMemory/ctx
 
-⭐ 79 · HTML · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ActiveMemory/ctx) · [官网](https://ctx.ist) · 组织维护
+⭐ 79 · HTML · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/ActiveMemory/ctx) · [官网](https://ctx.ist) · 组织维护
 
 **让 AI 编程助手跨会话持久化项目上下文的文件式系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ActiveMemory/ctx 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-15", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-15", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 78 --> 81
     line [79, 80, 79, 80, 79, 79]
 ```
 
-2026-11-06 79 → 2026-12-06 79（+0）
+2026-11-07 79 → 2026-12-07 79（+0）
 
 
 ---

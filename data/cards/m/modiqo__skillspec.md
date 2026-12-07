@@ -1,6 +1,6 @@
 # modiqo/skillspec
 
-⭐ 641 · Rust · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/modiqo/skillspec) · [官网](https://skillspec.sh) · 组织维护
+⭐ 638 · Rust · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/modiqo/skillspec) · [官网](https://skillspec.sh) · 组织维护
 
 **Agent 技能的结构化契约与风险审计 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "modiqo/skillspec 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 636 --> 704
-    line [699, 674, 668, 645, 642, 641, 641]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 632 --> 705
+    line [699, 674, 668, 645, 642, 641, 638]
 ```
 
-2026-11-06 699 → 2026-12-06 641（-58）
+2026-11-07 699 → 2026-12-07 638（-61）
 
 
 ---

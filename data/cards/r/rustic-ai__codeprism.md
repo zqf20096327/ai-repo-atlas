@@ -45,12 +45,12 @@ Rust 实现的 Model Context Protocol（MCP）服务器，向 Claude Desktop、C
 ```mermaid
 xychart-beta
     title "rustic-ai/codeprism 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-06 32 → 2026-12-06 32（+0）
+2026-11-07 32 → 2026-12-07 32（+0）
 
 
 ---

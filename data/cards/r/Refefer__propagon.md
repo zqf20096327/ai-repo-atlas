@@ -1,6 +1,6 @@
 # Refefer/propagon
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Refefer/propagon) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Refefer/propagon) · 个人维护
 
 **从比较数据计算排名的 Rust 库与 CLI 工具**
 
@@ -46,12 +46,12 @@ propagon 以 Rust 库和命令行工具形式提供，将胜负对比、评委�
 ```mermaid
 xychart-beta
     title "Refefer/propagon 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iAmCorey/awesome-ai-directory
 
-⭐ 260 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/iAmCorey/awesome-ai-directory) · [官网](https://bestdirectories.org) · 个人维护 · 中文 README
+⭐ 261 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/iAmCorey/awesome-ai-directory) · [官网](https://bestdirectories.org) · 个人维护 · 中文 README
 
 **AI 工具导航站与学习资源聚合清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iAmCorey/awesome-ai-directory 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 250 --> 261
-    line [251, 255, 256, 257, 258, 259, 260, 260]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-26", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 250 --> 262
+    line [251, 255, 256, 257, 258, 259, 260, 261]
 ```
 
-2026-11-06 251 → 2026-12-06 260（+9）
+2026-11-07 251 → 2026-12-07 261（+10）
 
 
 ---

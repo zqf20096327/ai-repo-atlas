@@ -48,12 +48,12 @@ Flask + React + SurrealDB 构建的临床综合平台，目标是连接医疗人
 ```mermaid
 xychart-beta
     title "ArsMedicaTech/arsmedicatech 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-06 22 → 2026-12-06 22（+0）
+2026-11-07 22 → 2026-12-07 22（+0）
 
 
 ---

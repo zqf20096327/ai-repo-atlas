@@ -1,6 +1,6 @@
 # openmemind/memind
 
-⭐ 906 · Java · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/openmemind/memind) · [官网](https://docs.openmemind.com) · 组织维护 · 中文 README
+⭐ 907 · Java · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/openmemind/memind) · [官网](https://docs.openmemind.com) · 组织维护 · 中文 README
 
 **Java 原生的 AI agent 记忆与上下文引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openmemind/memind 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 900 --> 907
-    line [901, 906, 905, 906, 905, 906, 906]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 900 --> 908
+    line [901, 906, 905, 906, 905, 906, 907]
 ```
 
-2026-11-06 901 → 2026-12-06 906（+5）
+2026-11-07 901 → 2026-12-07 907（+6）
 
 
 ---

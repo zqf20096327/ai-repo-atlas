@@ -1,6 +1,6 @@
 # datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT
 
-⭐ 55 · Jupyter Notebook · MIT · 推送 2026-10-19 · [GitHub](https://github.com/datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT) · [官网](https://datadrivenconstruction.io/) · 组织维护
+⭐ 56 · Jupyter Notebook · MIT · 推送 2026-10-19 · [GitHub](https://github.com/datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT) · [官网](https://datadrivenconstruction.io/) · 组织维护
 
 **n8n 工作流：将 Revit/IFC/DWG 文件转 Excel 并用 LLM 生成 Python 分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 47 --> 56
-    line [48, 53, 54, 55, 55]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-03", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 47 --> 57
+    line [48, 53, 54, 55, 56]
 ```
 
-2026-11-06 48 → 2026-12-06 55（+7）
+2026-11-07 48 → 2026-12-07 56（+8）
 
 
 ---

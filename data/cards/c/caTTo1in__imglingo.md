@@ -41,6 +41,18 @@ ImgLingo 是浏览器扩展（Chrome/Edge/Firefox，Manifest V3），对网页�
 > L76: |Provider Preset|Direct VLM (Posters)|Dual-Stage OCR + LLM (Diagrams)|Notes|
 > L83: |**Ollama (Local)** (`qwen2.5vl:7b`, `qwen2.5:7b`, etc.)|✅|✅|100% private offline inference|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caTTo1in/imglingo 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d46d2d614507` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # emrah-aydin/TranslateOS
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/emrah-aydin/TranslateOS) · 个人维护
+⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/emrah-aydin/TranslateOS) · 个人维护
 
 **给 PS5 玩家在 LG 电视上实时叠加土耳其语游戏字幕**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emrah-aydin/TranslateOS 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-15 3 → 2026-12-06 3（+0）
+2026-11-15 3 → 2026-12-07 4（+1）
 
 
 ---

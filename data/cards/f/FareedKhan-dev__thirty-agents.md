@@ -1,6 +1,6 @@
 # FareedKhan-dev/thirty-agents
 
-⭐ 7 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FareedKhan-dev/thirty-agents) · [官网](https://medium.com/@fareedkhandev/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407) · 个人维护
+⭐ 8 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/FareedKhan-dev/thirty-agents) · [官网](https://medium.com/@fareedkhandev/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407) · 个人维护
 
 **30 种 agent 架构课程：每种都对比最简设计的实测结果**
 
@@ -39,6 +39,18 @@
 
 > L44: |**The course**|one notebook of 640 cells with every output, built from `notebook/sections/`|
 > L33: cost. It goes with my Medium post *Building 30 AI Agents and Testing Each Against a Simple Design*, which walks
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FareedKhan-dev/thirty-agents 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-06 7 → 2026-12-07 8（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ghostsecurity/reaper
 
-⭐ 886 · Go · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/ghostsecurity/reaper) · [官网](https://oss.ghostsecurity.ai/tools/reaper) · 组织维护
+⭐ 887 · Go · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/ghostsecurity/reaper) · [官网](https://oss.ghostsecurity.ai/tools/reaper) · 组织维护
 
 **面向应用安全测试的 MITM HTTPS 代理，记录流量并支持 AI agent 使用**
 
@@ -42,12 +42,12 @@ Ghost Security Reaper 是一个用于应用安全测试的中间人（MITM）HTT
 ```mermaid
 xychart-beta
     title "ghostsecurity/reaper 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 880 --> 887
-    line [881, 883, 884, 885, 884, 885, 886, 886]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-29", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 880 --> 888
+    line [881, 883, 884, 885, 884, 885, 886, 887]
 ```
 
-2026-11-06 881 → 2026-12-06 886（+5）
+2026-11-07 881 → 2026-12-07 887（+6）
 
 
 ---

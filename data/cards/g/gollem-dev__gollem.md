@@ -1,6 +1,6 @@
 # gollem-dev/gollem
 
-⭐ 201 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gollem-dev/gollem) · 组织维护
+⭐ 203 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/gollem-dev/gollem) · 组织维护
 
 **Go 开发者的 LLM Agent 应用框架，内置工具与 MCP**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gollem-dev/gollem 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-12-02", "2026-12-07"]
     y-axis "stars" 199 --> 204
-    line [200, 203, 202, 201, 201]
+    line [200, 203, 202, 201, 203]
 ```
 
-2026-11-06 200 → 2026-12-06 201（+1）
+2026-11-07 200 → 2026-12-07 203（+3）
 
 
 ---

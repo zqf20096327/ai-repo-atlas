@@ -1,10 +1,10 @@
 # tinystruct/tinystruct
 
-⭐ 367 · Java · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护 · 中文 README
+⭐ 367 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护 · 中文 README
 
-**Java Web/CLI 开发框架，供开发者构建可接入 AI 的模块化应用**
+**面向 AI 集成的模块化 Java 应用框架（Web 与 CLI）**
 
-轻量级模块化 Java 应用框架，统一支持 Web 与 CLI 两种运行形态：无需 main 方法，通过 bin/dispatcher 命令启动；内置轻量 HTTP 服务器（集成 Netty/Tomcat 生命周期）；基于 @Action 注解路由；按 plugin 架构组织应用；README 声明面向 AI 集成场景，脚手架提供 basic/web/mcp/workflow/agent 五类项目模板。要求 JDK 17+ 与 Maven，以 Maven Central 依赖或脚本/源码方式获取，Apache 2.0 许可。
+tinystruct 是一个用于 Java Web 与 CLI 开发的框架，描述中说明其面向 AI 集成与插件化架构。开发者通过 Maven 依赖引入，或用官方脚本创建基础、web、mcp、workflow、agent 等类型的项目骨架；可继承 AbstractApplication 编写应用，通过 bin/dispatcher 以 CLI 方式运行，也可启动内置 HTTP 服务。要求 JDK 17+ 与 Maven。架构特点包括无需 main() 方法、注解路由（@Action）、内置服务器生命周期管理与配置精简。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CLI 与 Web 统一设计，同一代码库以 dispatcher 命令或 HTTP 服务运行
-- 内置轻量 HTTP 服务器，无需外置容器
-- @Action 注解路由与插件化架构
-- 脚手架支持 basic/web/mcp/workflow/agent 五种项目模板
+- 一键脚本创建 tinystruct 项目（可选 basic/web/mcp/workflow/agent 模板）
+- CLI 与 Web 统一设计，通过 bin/dispatcher 运行应用
+- 内置 HTTP 服务器生命周期（集成 Netty/Tomcat）
+- @Action 注解路由，无需 main() 方法启动
 
 ## 适用场景
 
-- 用 Java 快速搭建 CLI 工具与脚本自动化程序
-- 搭建内置 HTTP 服务的 Web 应用
-- 基于 agent/workflow 模板构建 AI 集成应用
+- 用 Java 快速搭建支持 AI 集成的 Web 或 CLI 应用
+- 基于 mcp/agent 模板创建 agent 相关项目
+- 开发插件化架构的 Java 应用
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L29: You can follow this archetype to create a tinystruct-based project quickly: https://github.com/tinystruct/tinystruc
 > L31: Or create a project with a single command (Linux/macOS, requires JDK 17+ and Maven; choose basic, web, mcp, workflo
 > L119:  Unlike Spring Boot which is primarily web-centric, **tinystruct** treats CLI and Web as equal citizens. This make
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "tinystruct/tinystruct 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 362 --> 368
     line [363, 364, 365, 366, 365, 366, 367, 367]
 ```
 
-2026-11-06 363 → 2026-12-06 367（+4）
+2026-11-07 363 → 2026-12-07 367（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `dc8988153a99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f01fa5ed0f42` · [字段定义](../../DATASET.md)*

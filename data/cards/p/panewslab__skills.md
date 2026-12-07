@@ -1,6 +1,6 @@
 # panewslab/skills
 
-⭐ 45 · JavaScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/panewslab/skills) · 组织维护
+⭐ 44 · JavaScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/panewslab/skills) · 组织维护
 
 **面向 AI 助手的加密新闻与创作技能包（PANews 官方）**
 
@@ -46,12 +46,12 @@ PANews 官方发布的 agent 技能/插件包，提供三个技能：加密与�
 ```mermaid
 xychart-beta
     title "panewslab/skills 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 43 --> 46
+    line [45, 44]
 ```
 
-2026-11-06 45 → 2026-12-06 45（+0）
+2026-11-07 45 → 2026-12-07 44（-1）
 
 
 ---

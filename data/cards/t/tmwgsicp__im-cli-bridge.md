@@ -46,12 +46,12 @@ Node.js 桥接器：连接微信、Telegram、Discord、飞书、Slack、企业�
 ```mermaid
 xychart-beta
     title "tmwgsicp/im-cli-bridge 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-06 23 → 2026-12-06 23（+0）
+2026-11-07 23 → 2026-12-07 23（+0）
 
 
 ---

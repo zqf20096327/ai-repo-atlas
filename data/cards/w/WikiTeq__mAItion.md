@@ -1,6 +1,6 @@
 # WikiTeq/mAItion
 
-⭐ 21 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/WikiTeq/mAItion) · [官网](https://maition.com) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/WikiTeq/mAItion) · [官网](https://maition.com) · 组织维护
 
 **面向企业的知识聚合 RAG 对话平台，多源连接器统一问答**
 
@@ -46,12 +46,12 @@ mAItion 是由 WikiTeq 维护的一体化 AI 知识工具：通过 Connectors �
 ```mermaid
 xychart-beta
     title "WikiTeq/mAItion 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-05", "2026-12-07"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-06 20 → 2026-12-06 21（+1）
+2026-11-07 20 → 2026-12-07 21（+1）
 
 
 ---

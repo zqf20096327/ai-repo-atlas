@@ -1,6 +1,6 @@
 # kibotu/karpathy-microgpt
 
-⭐ 65 · Python · 推送 2026-02-12 · [GitHub](https://github.com/kibotu/karpathy-microgpt) · 个人维护
+⭐ 66 · Python · 推送 2026-02-12 · [GitHub](https://github.com/kibotu/karpathy-microgpt) · 个人维护
 
 **243 行无依赖 Python 从零实现并训练 GPT 的教学项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kibotu/karpathy-microgpt 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 57 --> 66
-    line [58, 63, 64, 65, 65]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 57 --> 67
+    line [58, 63, 64, 65, 66]
 ```
 
-2026-11-06 58 → 2026-12-06 65（+7）
+2026-11-07 58 → 2026-12-07 66（+8）
 
 
 ---

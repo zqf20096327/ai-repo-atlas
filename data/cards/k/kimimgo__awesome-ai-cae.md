@@ -1,6 +1,6 @@
 # kimimgo/awesome-ai-cae
 
-⭐ 70 · Python · CC0-1.0 · 推送 2026-10-12 · [GitHub](https://github.com/kimimgo/awesome-ai-cae) · 个人维护 · 中文 README
+⭐ 71 · Python · CC0-1.0 · 推送 2026-10-12 · [GitHub](https://github.com/kimimgo/awesome-ai-cae) · 个人维护 · 中文 README
 
 **110+ 个 AI agent 可调用的 CAE 工具策展清单，按可调用性评分排名**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kimimgo/awesome-ai-cae 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 61 --> 71
-    line [62, 66, 68, 69, 70, 70]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 61 --> 72
+    line [62, 66, 68, 69, 70, 71]
 ```
 
-2026-11-06 62 → 2026-12-06 70（+8）
+2026-11-07 62 → 2026-12-07 71（+9）
 
 
 ---

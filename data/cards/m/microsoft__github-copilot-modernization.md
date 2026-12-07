@@ -46,13 +46,13 @@ GitHub Copilot CLI 的插件，以多 agent 编排（orchestrator→coordinator�
 
 ```mermaid
 xychart-beta
-    title "microsoft/github-copilot-modernization 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-06"]
+    title "microsoft/github-copilot-modernization 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-12-07"]
     y-axis "stars" 52 --> 57
-    line [55, 53, 55, 56, 56]
+    line [53, 55, 56, 56]
 ```
 
-2026-11-02 55 → 2026-12-06 56（+1）
+2026-11-06 53 → 2026-12-07 56（+3）
 
 
 ---

@@ -42,6 +42,18 @@
 > L12: You say what you want, and a company is designed for it: departments, roles, and skills from GitHub that are checke
 > L19: **They can be mixed, role by role.** Say a company coordinates in Claude Code, its researchers look for bugs with G
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Try-Pro/try-professional 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `080105197555` · [字段定义](../../DATASET.md)*

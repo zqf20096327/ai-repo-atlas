@@ -1,6 +1,6 @@
 # karlmoriaty/AxureRP-return-rp
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://github.com/karlmoriaty/AxurePR-return-rp#quickstart) · 个人维护 · 中文 README
+⭐ 56 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/) · 个人维护 · 中文 README
 
 **给设计师/产品经理的 AI 原型生成器：产出可编辑的 Axure .rp 文件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "karlmoriaty/AxureRP-return-rp 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 31 --> 56
-    line [33, 48, 54]
+    title "karlmoriaty/AxureRP-return-rp 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 31 --> 58
+    line [33, 48, 54, 56]
 ```
 
-2026-12-04 33 → 2026-12-06 54（+21）
+2026-12-04 33 → 2026-12-07 56（+23）
 
 
 ---

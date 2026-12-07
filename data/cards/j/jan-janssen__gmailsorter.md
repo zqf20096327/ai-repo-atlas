@@ -1,6 +1,6 @@
 # jan-janssen/gmailsorter
 
-⭐ 20 · Python · BSD-3-Clause · 推送 2026-11-25 · [GitHub](https://github.com/jan-janssen/gmailsorter) · [官网](http://gmailsorter.readthedocs.io) · 个人维护
+⭐ 21 · Python · BSD-3-Clause · 推送 2026-11-25 · [GitHub](https://github.com/jan-janssen/gmailsorter) · [官网](http://gmailsorter.readthedocs.io) · 个人维护
 
 **基于相似度学习自动分类 Gmail 邮件的服务端工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jan-janssen/gmailsorter 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-06 20 → 2026-12-06 20（+0）
+2026-11-07 20 → 2026-12-07 21（+1）
 
 
 ---

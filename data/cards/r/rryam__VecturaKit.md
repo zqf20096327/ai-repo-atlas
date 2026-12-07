@@ -1,10 +1,10 @@
 # rryam/VecturaKit
 
-⭐ 329 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rryam/VecturaKit) · 个人维护
+⭐ 329 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rryam/VecturaKit) · 个人维护
 
-**Swift 设备端向量数据库，支持本地存储检索与混合搜索**
+**为端上 RAG 应用提供的 Swift 本地向量数据库**
 
-面向 Swift 开发者的本地向量数据库框架，提供文档的向量存储、批量索引、混合搜索（向量相似度 + BM25）与持久化存储。嵌入提供方可插拔：Apple NaturalLanguage（零外部依赖）、MLX GPU 加速（VecturaMLXKit）、swift-embeddings 模型（VecturaEmbeddingsKit）、以及 OpenAI 兼容 /v1/embeddings 端点（含 Ollama、LM Studio、vLLM 等本地服务器）。支持自定义存储后端与搜索引擎协议，提供 vectura-cli 与 vectura-oai-cli 命令行工具。平台要求 iOS 18/macOS 15 及以上，通过 Swift Package Manager 集成。
+Swift 编写的向量数据库框架，提供本地向量存储、索引与混合检索（向量相似度结合 BM25 文本搜索），面向 iOS/macOS 等苹果平台的端上应用。嵌入提供者采用可插拔协议设计：支持 Apple NaturalLanguage 框架（零外部依赖）、OpenAI 兼容 /v1/embeddings 端点、swift-embeddings 模型（独立包 VecturaEmbeddingsKit）与 MLX GPU 加速（独立包 VecturaMLXKit）。附带两个 CLI 工具；支持批量索引、持久化、自定义存储后端与搜索算法、以及面向 10 万级以上文档的内存管理策略。要求 Swift 6.0+ 与 macOS 15.0+/iOS 18.0+ 等较新系统版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可插拔嵌入提供方（NaturalLanguage/MLX/swift-embeddings/OpenAI 兼容）
-- 向量相似度 + BM25 混合搜索，可自定义搜索引擎协议
-- 自定义存储后端协议（SQLite/Core Data/云存储）
-- 三种内存管理策略（自动/全内存/索引）适配千级至百万级文档
+- 可插拔嵌入提供者：NLContextualEmbedder / OpenAICompatibleEmbedder / SwiftEmbedder / MLXEmbedder
+- 混合检索：向量相似度结合 BM25 文本搜索，搜索算法可通过协议自定义
+- 支持自定义存储后端（SQLite、Core Data、云存储）与自定义存储位置
+- 内存管理策略（自动/全内存/索引）覆盖数千到数百万文档规模
 
 ## 适用场景
 
-- 在 iOS/macOS 应用中构建设备端 RAG 与语义搜索
-- 无需外部服务、仅用 Apple 原生框架实现隐私优先的语义检索
-- 通过 OpenAI 兼容端点接入 Ollama/vLLM 等本地嵌入服务器
+- 在 iOS/macOS 应用中本地存储并检索文档向量
+- 为端上 RAG 流程提供嵌入与混合检索层
+- 通过 CLI 在本地测试 NaturalLanguage 或 OpenAI 兼容嵌入的检索效果
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3: VecturaKit is a Swift-based vector database designed for on-device apps through local vector storage and retrieval.
-> L7: The framework offers `VecturaKit` as the core vector database with pluggable embedding providers. Use `OpenAICompati
-> L289: VecturaKit supports OpenAI-compatible embedding APIs through `OpenAICompatibleEmbedder`. This is useful for local 
+> L5: Inspired by Dripfarm's SVDB, **VecturaKit** provides local vector storage, indexing, and hybrid search with pluggabl
+> L26: - **Hybrid Search:** Combines vector similarity with BM25 text search for relevant search results (`VecturaKit`).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rryam/VecturaKit 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-07"]
     y-axis "stars" 324 --> 330
     line [325, 327, 328, 329, 328, 329, 329]
 ```
 
-2026-11-06 325 → 2026-12-06 329（+4）
+2026-11-07 325 → 2026-12-07 329（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b4a7dbaf1c7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7de13240590d` · [字段定义](../../DATASET.md)*

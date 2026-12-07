@@ -1,6 +1,6 @@
 # ahmed-ramsey-shahin/deep-learning-accelerator
 
-⭐ 18 · SystemVerilog · 推送 2025-12-10 · [GitHub](https://github.com/ahmed-ramsey-shahin/deep-learning-accelerator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SystemVerilog 神经网络推理加速器：脉动阵列矩阵乘单元**
 

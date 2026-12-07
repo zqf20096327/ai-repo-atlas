@@ -1,6 +1,6 @@
 # avikds/Kaggle-Notebooks-Avik
 
-⭐ 13 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/avikds/Kaggle-Notebooks-Avik) · [官网](https://www.kaggle.com/avikdas567/code) · 个人维护
+⭐ 13 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/avikds/Kaggle-Notebooks-Avik) · [官网](https://www.kaggle.com/avikdas567/code) · 个人维护
 
 **面向科研与竞赛者的 Kaggle 笔记本合集（数据科学与 ML/DL 项目）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "avikds/Kaggle-Notebooks-Avik 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-06"]
+    x-axis ["2026-10-31", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-07"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-10-30 10 → 2026-12-06 13（+3）
+2026-10-31 10 → 2026-12-07 13（+3）
 
 
 ---

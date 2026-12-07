@@ -1,6 +1,6 @@
 # AidaDSP/aidadsp-lv2
 
-⭐ 38 · C++ · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/AidaDSP/aidadsp-lv2) · 个人维护
+⭐ 38 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/AidaDSP/aidadsp-lv2) · 个人维护
 
 **LV2 音频插件包：用神经网络建模吉他放大器与踏板**
 
@@ -45,12 +45,12 @@ Aida DSP 维护的 LV2 格式音频插件包（1.0 版），面向 MOD Audio 产
 ```mermaid
 xychart-beta
     title "AidaDSP/aidadsp-lv2 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-06"]
+    x-axis ["2026-11-11", "2026-12-07"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-11 38 → 2026-12-06 38（+0）
+2026-11-11 38 → 2026-12-07 38（+0）
 
 
 ---

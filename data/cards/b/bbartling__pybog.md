@@ -1,6 +1,6 @@
 # bbartling/pybog
 
-⭐ 17 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
 
 **面向楼宇控制工程师：用 Python 生成 Niagara kitControl 线图 .bog 文件**
 
@@ -39,6 +39,18 @@ PyBog 是一个 Python 库，将 Niagara kitControl 线图构建为带类型校�
 
 > L3: PyBog is a Python library for building Niagara `kitControl` wire sheets as a typed component graph and writing them 
 > L42: |Typed `kitControl` graph, slot validation, converters|Done|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bbartling/pybog 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
+```
+
+2026-12-06 17 → 2026-12-07 18（+1）
 
 
 ---

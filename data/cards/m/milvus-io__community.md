@@ -1,6 +1,6 @@
 # milvus-io/community
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/milvus-io/community) · [官网](https://milvus-io.github.io/community/) · 组织维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/milvus-io/community) · [官网](https://milvus-io.github.io/community/) · 组织维护
 
 **Milvus 向量数据库的社区贡献与治理文档仓库**
 
@@ -45,12 +45,12 @@ Milvus 官方社区仓库，存放社区相关文档：说明贡献方式（改�
 ```mermaid
 xychart-beta
     title "milvus-io/community 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-30", "2026-12-07"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-06 37 → 2026-12-06 38（+1）
+2026-11-07 37 → 2026-12-07 38（+1）
 
 
 ---

@@ -45,13 +45,13 @@ SplashShell 是一个 REPL 共享型 MCP 服务器：AI 通过它启动真实可
 
 ```mermaid
 xychart-beta
-    title "yotsuda/SplashShell 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    title "yotsuda/SplashShell 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-12-04 27 → 2026-12-06 28（+1）
+2026-12-04 27 → 2026-12-07 28（+1）
 
 
 ---

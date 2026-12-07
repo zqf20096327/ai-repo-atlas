@@ -1,6 +1,6 @@
 # longxiang-ai/TransNormal-2
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/longxiang-ai/TransNormal-2) · [官网](https://longxiang-ai.github.io/TransNormal-2/) · 组织维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/longxiang-ai/TransNormal-2) · [官网](https://longxiang-ai.github.io/TransNormal-2/) · 组织维护 · 中文 README
 
 **单步单目法向估计模型：一图一次预测输出表面法向**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "longxiang-ai/TransNormal-2 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-06 14 → 2026-12-06 16（+2）
+2026-11-07 14 → 2026-12-07 17（+3）
 
 
 ---

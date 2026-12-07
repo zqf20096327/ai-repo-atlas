@@ -1,6 +1,6 @@
 # manuelgscom/rumor-village
 
-⭐ 39 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/rumor-village) · [官网](https://manuelgs.com/en/rumor-village/) · 个人维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/rumor-village) · [官网](https://manuelgs.com/en/rumor-village/) · 个人维护 · 中文 README
 
 **用本地微调 LLM 驱动 100 个村民的谣言传播模拟游戏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "manuelgscom/rumor-village 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 15 --> 41
-    line [17, 33, 34, 35, 37, 38, 39]
+    title "manuelgscom/rumor-village 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 15 --> 42
+    line [17, 33, 34, 35, 37, 38, 39, 40]
 ```
 
-2026-11-25 17 → 2026-12-06 39（+22）
+2026-11-25 17 → 2026-12-07 40（+23）
 
 
 ---

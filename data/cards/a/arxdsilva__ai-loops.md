@@ -1,6 +1,6 @@
 # arxdsilva/ai-loops
 
-⭐ 3 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/arxdsilva/ai-loops) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arxdsilva/ai-loops) · 个人维护
 
 **面向开发者的多智能体编码工作流插件：工单进 PR 出**
 
@@ -40,6 +40,18 @@ loops 是安装在 Claude Code、GitHub Copilot、Codex、Cursor、Gemini CLI �
 > L7: **loops** is an open-source, multi-agent workflow plugin for **Claude Code, GitHub Copilot, Codex, Cursor, Gemini CL
 > L38: That's it. Nothing else to install: the plugin downloads one checksummed `loops` binary on first use. You need `gh`
 > L62: 4. **Verify.** A separate QA agent per engineer re-runs every claim and sends failures back with a reproduction. Th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arxdsilva/ai-loops 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ghostlock-AI/capsule
 
-⭐ 28 · Rust · MIT · 推送 2026-01-05 · [GitHub](https://github.com/Ghostlock-AI/capsule) · [官网](https://ghostlock.ai) · 组织维护
+⭐ 29 · Rust · MIT · 推送 2026-01-05 · [GitHub](https://github.com/Ghostlock-AI/capsule) · [官网](https://ghostlock.ai) · 组织维护
 
 **给自主 agent 的 Linux 内核级行为追踪与沙箱工具**
 
@@ -46,12 +46,12 @@ Rust 编写的 Linux（当前仅 aarch64）内核级追踪与沙箱项目，面�
 ```mermaid
 xychart-beta
     title "Ghostlock-AI/capsule 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-06 28 → 2026-12-06 28（+0）
+2026-11-07 28 → 2026-12-07 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # oguzhankayan/turkish-native
 
-⭐ 95 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/oguzhankayan/turkish-native) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oguzhankayan/turkish-native) · 个人维护
 
 **写作原生土耳其语、消除翻译腔的 agent 技能包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "oguzhankayan/turkish-native 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 88 --> 96
     line [89, 91, 92, 93, 92, 93, 95, 95]
 ```
 
-2026-11-06 89 → 2026-12-06 95（+6）
+2026-11-07 89 → 2026-12-07 95（+6）
 
 
 ---

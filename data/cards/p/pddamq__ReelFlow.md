@@ -1,6 +1,6 @@
 # pddamq/ReelFlow
 
-⭐ 64 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/pddamq/ReelFlow) · 个人维护 · 中文 README
+⭐ 105 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/pddamq/ReelFlow) · 个人维护 · 中文 README
 
 **给短视频创作者的本地化 AI 视频解析、切片与多平台发布工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pddamq/ReelFlow 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 35 --> 66
-    line [37, 64]
+    title "pddamq/ReelFlow 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 31 --> 111
+    line [37, 64, 105]
 ```
 
-2026-12-05 37 → 2026-12-06 64（+27）
+2026-12-05 37 → 2026-12-07 105（+68）
 
 
 ---

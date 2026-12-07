@@ -1,6 +1,6 @@
 # arsentev-ai/arsguard
 
-⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arsentev-ai/arsguard) · [官网](https://huggingface.co/arsentev-ai/arsguard) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arsentev-ai/arsguard) · [官网](https://arsentev.ai/research/arsguard) · 个人维护
 
 **在 AI agent 读取前检测英/西/俄文本中提示注入的本地神经网络**
 
@@ -41,6 +41,18 @@
 > L9: **ArsGuard is an open-source neural network by Evgenii Arsentev that detects prompt injections — hidden instructions
 > L17: |What it is|Text classifier (`SAFE` / `INJECTION`) fine-tuned from mDeBERTa-v3-base, about 280M parameters|
 > L64: Pass all outside content through ArsGuard before it reaches the model. This covers tool results, fetched web pages,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arsentev-ai/arsguard 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-06 5 → 2026-12-07 6（+1）
 
 
 ---

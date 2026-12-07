@@ -42,6 +42,18 @@
 > L33: Like mixed martial arts took the best moves of every style and made them work together, this kit does not invent a 
 > L53: With a coding agent (Claude Code, Codex, Antigravity, Cursor, Gemini CLI): `npx github:wonseokjung/connect-ai-blend
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wonseokjung/connect-ai-blender 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c0885d269a20` · [字段定义](../../DATASET.md)*

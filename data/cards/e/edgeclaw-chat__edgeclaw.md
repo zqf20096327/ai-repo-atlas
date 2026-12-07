@@ -1,6 +1,6 @@
 # edgeclaw-chat/edgeclaw
 
-⭐ 3 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/edgeclaw-chat/edgeclaw) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/edgeclaw-chat/edgeclaw) · 个人维护
 
 **给终端用户的单文件 AI Agent：并发任务、管道与全屏 TUI**
 
@@ -41,6 +41,18 @@
 > L15: EdgeClaw is an open-source terminal AI agent for working with local files, shell commands
 > L56: - An API key, an **OpenAI-compatible Chat Completions endpoint**, and a model that supports
 > L19: It ships as a single binary with a full-screen TUI and an embedded workspace. Release
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "edgeclaw-chat/edgeclaw 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-06 3 → 2026-12-07 4（+1）
 
 
 ---

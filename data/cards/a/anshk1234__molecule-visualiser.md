@@ -1,6 +1,6 @@
 # anshk1234/molecule-visualiser
 
-⭐ 23 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/anshk1234/molecule-visualiser) · [官网](https://atoms-molecule-visualiser.streamlit.app/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/anshk1234/molecule-visualiser) · [官网](https://atoms-molecule-visualiser.streamlit.app/) · 个人维护
 
 **从 SMILES 生成分子 2D/3D 图标与可视化图标的工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "anshk1234/molecule-visualiser 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23, 23]
+    line [23, 24, 23, 24]
 ```
 
-2026-11-06 23 → 2026-12-06 23（+0）
+2026-11-07 23 → 2026-12-07 24（+1）
 
 
 ---

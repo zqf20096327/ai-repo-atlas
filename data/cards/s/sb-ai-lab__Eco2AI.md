@@ -1,6 +1,6 @@
 # sb-ai-lab/Eco2AI
 
-⭐ 282 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/sb-ai-lab/Eco2AI) · 组织维护
+⭐ 283 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/sb-ai-lab/Eco2AI) · 组织维护
 
 **跟踪 Python 代码运行的能耗与 CO2 排放的库**
 
@@ -45,12 +45,12 @@ Python 库，监控代码运行期间 CPU/GPU 设备的能耗，结合区域排�
 ```mermaid
 xychart-beta
     title "sb-ai-lab/Eco2AI 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-29", "2026-12-07"]
     y-axis "stars" 281 --> 284
-    line [283, 282, 282]
+    line [283, 282, 283]
 ```
 
-2026-11-06 283 → 2026-12-06 282（-1）
+2026-11-07 283 → 2026-12-07 283（+0）
 
 
 ---

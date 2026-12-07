@@ -1,6 +1,6 @@
 # MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe
 
-⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe) · 个人维护
 
 **在 DGX Spark 上本地运行 Qwen4-35B-A3B 的实测调优配方**
 
@@ -40,6 +40,18 @@
 > L1: # Qwen4-35B-A3B in Q8 on a DGX Spark (GB10) — a measured recipe
 > L3: Everything below was measured on one machine, with one build, using the flags in
 > L61: |llama.cpp|`1.1.1-dev`, commit `1579b02`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MichaelS1011/Qwen4-35B-A3B-DGX-Spark-Recipe 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-06 6 → 2026-12-07 7（+1）
 
 
 ---

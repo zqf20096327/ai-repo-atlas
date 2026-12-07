@@ -1,6 +1,6 @@
 # PathlayerLabs/pathlayer
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/PathlayerLabs/pathlayer) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PathlayerLabs/pathlayer) · 组织维护
 
 **AI Agent 运行时守护层：检测循环、重试与成本失控并干预**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PathlayerLabs/pathlayer 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-01 3 → 2026-12-06 3（+0）
+2026-11-02 3 → 2026-12-07 3（+0）
 
 
 ---

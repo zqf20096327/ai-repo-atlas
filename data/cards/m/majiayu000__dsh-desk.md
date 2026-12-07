@@ -1,6 +1,6 @@
 # majiayu000/dsh-desk
 
-⭐ 18 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/majiayu000/dsh-desk) · [官网](https://www.dshdesk.com) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/majiayu000/dsh-desk) · [官网](https://www.dshdesk.com) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的桌面发行版：安装即用、内置固定 runtime**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "majiayu000/dsh-desk 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-06 16 → 2026-12-06 18（+2）
+2026-11-07 16 → 2026-12-07 18（+2）
 
 
 ---

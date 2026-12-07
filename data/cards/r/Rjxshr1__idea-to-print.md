@@ -1,6 +1,6 @@
 # Rjxshr1/idea-to-print
 
-⭐ 18 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Rjxshr1/idea-to-print) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Rjxshr1/idea-to-print) · 个人维护 · 中文 README
 
 **Agent 技能集：从文字或图片生成可打印的 3D 雕塑并完成切片交付**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rjxshr1/idea-to-print 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-12-06"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-07", "2026-11-19", "2026-12-07"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-06 17 → 2026-12-06 18（+1）
+2026-11-07 17 → 2026-12-07 19（+2）
 
 
 ---

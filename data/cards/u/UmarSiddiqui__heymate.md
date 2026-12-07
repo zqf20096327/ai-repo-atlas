@@ -1,6 +1,6 @@
 # UmarSiddiqui/heymate
 
-⭐ 10 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/UmarSiddiqui/heymate) · [官网](https://sayheymate.com) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/UmarSiddiqui/heymate) · [官网](https://sayheymate.com) · 个人维护
 
 **给 Mac 用户的语音桌面 AI 助手**
 
@@ -40,6 +40,18 @@
 > L3:  HeyMate, an open-source AI assistant for Mac
 > L5: Ask about what’s on your screen. HeyMate can talk you through the next click, draw an answer over your desktop, or h
 > L62: Use **ChatGPT (Codex), Claude**, or **Custom API** with either format:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UmarSiddiqui/heymate 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
 
 
 ---

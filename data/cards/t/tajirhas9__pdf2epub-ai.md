@@ -1,6 +1,6 @@
 # tajirhas9/pdf2epub-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 84 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/tajirhas9/pdf2epub-ai) · 个人维护
 
 **把数字版/扫描版 PDF 转成可重排 EPUB3 的转换器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L4:  Fast vision tools do the heavy lifting; an optional vision LLM checks every page against the original.
 > L23: tablet or e-reader. Fast deterministic vision tools do most of the work; an optional vision LLM (any
 > L43: - **Optional AI page review** — any OpenAI-compatible vision model (llama.cpp, LM Studio, Ollama,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tajirhas9/pdf2epub-ai 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-07"]
+    y-axis "stars" 0 --> 92
+    line [3, 84]
+```
+
+2026-11-26 3 → 2026-12-07 84（+81）
 
 
 ---

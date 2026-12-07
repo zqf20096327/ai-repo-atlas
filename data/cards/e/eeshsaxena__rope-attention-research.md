@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "eeshsaxena/rope-attention-research 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-06 16 → 2026-12-06 16（+0）
+2026-11-07 16 → 2026-12-07 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers
 
-⭐ 170 · Lean · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/google-deepmind/formal-papers) · 组织维护
+⭐ 828 · Lean · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/google-deepmind/formal-papers) · 组织维护
 
 **面向数学与计算机科学研究者的 Lean 4 论文形式化集合与共享库**
 
@@ -40,6 +40,18 @@
 > L1: # Formal Papers & PaperLib
 > L3: **Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lea
 > L11: The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI syste
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "google-deepmind/formal-papers 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 105 --> 893
+    line [170, 828]
+```
+
+2026-12-06 170 → 2026-12-07 828（+658）
 
 
 ---

@@ -1,6 +1,6 @@
 # yaoyouzhong/boss-resume-filter
 
-⭐ 25 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yaoyouzhong/boss-resume-filter) · [官网](https://yaoyouzhong.github.io/boss-resume-filter/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yaoyouzhong/boss-resume-filter) · [官网](https://yaoyouzhong.github.io/boss-resume-filter/) · 个人维护 · 中文 README
 
 **面向招聘团队的本地桌面简历筛选与候选人跟进工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaoyouzhong/boss-resume-filter 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-03", "2026-12-07"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-06 24 → 2026-12-06 25（+1）
+2026-11-07 24 → 2026-12-07 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yoch/sparse-som
 
-⭐ 20 · C++ · GPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/yoch/sparse-som) · [官网](https://sparse-som.readthedocs.io/) · 个人维护
+⭐ 20 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/yoch/sparse-som) · [官网](https://sparse-som.readthedocs.io/) · 个人维护
 
 **面向稀疏高维数据的自组织映射（SOM）C++/Python 实现**
 
@@ -45,12 +45,12 @@ Kohonen 自组织映射（SOM）的效率导向实现：针对稀疏高维数据
 ```mermaid
 xychart-beta
     title "yoch/sparse-som 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-06 20 → 2026-12-06 20（+0）
+2026-11-07 20 → 2026-12-07 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucidrains/PENNe-pytorch
 
-⭐ 11 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lucidrains/PENNe-pytorch) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lucidrains/PENNe-pytorch) · 个人维护
 
 **PENNe 等变神经网络的 PyTorch 实现（wip）**
 
@@ -42,13 +42,13 @@ PENNe（Enabling Quantum-Mechanical Accuracy at Biomolecular Scale）论文方�
 
 ```mermaid
 xychart-beta
-    title "lucidrains/PENNe-pytorch 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 7 --> 12
-    line [8, 11]
+    title "lucidrains/PENNe-pytorch 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 7 --> 16
+    line [8, 11, 15]
 ```
 
-2026-12-05 8 → 2026-12-06 11（+3）
+2026-12-05 8 → 2026-12-07 15（+7）
 
 
 ---

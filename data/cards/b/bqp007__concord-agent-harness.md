@@ -1,6 +1,6 @@
 # bqp007/concord-agent-harness
 
-⭐ 5 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bqp007/concord-agent-harness) · [官网](https://bqp007.github.io/concord-agent-harness/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bqp007/concord-agent-harness) · [官网](https://bqp007.github.io/concord-agent-harness/) · 个人维护
 
 **给 AI 编码代理加治理层的命令工作流：计划审批、测试先行、独立评审**
 
@@ -46,12 +46,12 @@ Concord 是面向 AI 编码代理的治理层，将决策、编写、评判三�
 ```mermaid
 xychart-beta
     title "bqp007/concord-agent-harness 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-02 4 → 2026-12-06 5（+1）
+2026-12-02 4 → 2026-12-07 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SidK2003/Quick-Meaning-Finder
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/SidK2003/Quick-Meaning-Finder) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/SidK2003/Quick-Meaning-Finder) · 个人维护
 
 **Windows 托盘应用：划词后本地 LLM 弹窗解释词句**
 
@@ -39,6 +39,18 @@
 
 > L3: Quick Meaning Finder is a Windows tray app that explains selected text in plain English in a popup. It uses a local 
 > L11: Requires 64-bit Windows 10 or 11 and Python 3.10 or newer with Tkinter. Setup needs internet access to download dep
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SidK2003/Quick-Meaning-Finder 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

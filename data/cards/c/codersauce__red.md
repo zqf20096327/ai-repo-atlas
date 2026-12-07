@@ -1,10 +1,10 @@
 # codersauce/red
 
-⭐ 292 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 组织维护
+⭐ 300 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
 
-**终端里的 Vim 风格模态编辑器，编码 agent 在编辑器内工作**
+**Rust 编写的 Vim 风格终端编辑器，内置编码 Agent 工作区**
 
-用 Rust 编写的单二进制终端文本编辑器，提供 Vim 式模态编辑（六种模式、motion、operator）、Tree-sitter 语法高亮、LSP 支持、Git 工作区、Lua 插件系统和主题。Agent 集成机制：Agent 面板默认接 Codex CLI，可切换 Claude Code；agent 通过编辑器的修订检查工具读取打开的缓冲区、未保存内容和诊断，并经编辑器事务路径写盘；内联辅助（Space i）用临时只读上下文审查、解释或重构选区。安装零配置，支持 Homebrew/Nix/Scoop/脚本安装与自动更新。
+单个自包含 Rust 二进制的 Vim 风格终端编辑器，无需配置即可使用。核心能力包括 Vim 模式与动作（可选 Helix 编辑模型）、Tree-sitter 语法高亮、内置 LSP 默认配置、模糊文件搜索、Git 工作区（staging/commit/rebase 等）、Lua 5.5 插件运行时、崩溃恢复与可分离会话。Agent 部分：Agent 面板接入 Codex 或 Claude Code，Agent 通过编辑器事务读写文件（可看到未保存缓冲区与诊断），并提供针对选中代码的 inline 审查/解释/重构；commit 消息可由 Codex 生成。Agent 面板为可选功能，默认后端为 Codex CLI。提供 Homebrew/Nix/Scoop/脚本/DEB/RPM 等多渠道安装与自动更新机制。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- Agent 通过编辑器事务读写文件，编辑保存经过 Red 的保存路径
-- Agent 面板支持 Codex 或 Claude Code，会话可续接
-- 内联辅助生成未保存、可撤销的编辑事务
-- Vim 兼容模式 + Tree-sitter + LSP + Git 一体化打包
+- Agent 面板接入 Codex 或 Claude Code，Agent 通过编辑器事务读写文件并保存到磁盘
+- Vim 模式/动作兼容，可选内置 Helix 编辑模型（默认关闭）
+- Tree-sitter 高亮、内置 LSP 默认配置与 first-party Husk 语言服务器
+- 内嵌 Lua 5.5 运行时与文件树/搜索/Git/agent 等捆绑插件
 
 ## 适用场景
 
-- 在终端保持 Vim 操作习惯的同时使用编码 agent
-- 让 agent 查看未保存缓冲区与诊断后再修改代码
-- SSH 断线后恢复会话继续编辑
+- 在终端中使用 Vim 快捷键编辑并同时与编码 Agent 协作
+- 让 Agent 基于打开的缓冲区、诊断与未保存更改修改代码
+- 用内置 Git 工作区完成 staging、commit、rebase 等操作
+- 需要跨 SSH 断开后恢复编辑会话的场景
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: > The Vim-style terminal editor where your coding agent works through your editor.
+> L13: modern code intelligence in one self-contained Rust binary. Red works without
 > L14: configuration. The optional Agent pane can use Codex or Claude Code.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "codersauce/red 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 233 --> 297
-    line [238, 286, 288, 289, 290, 289, 290, 291, 290, 291, 292]
+    title "codersauce/red 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 232 --> 306
+    line [238, 286, 288, 289, 290, 289, 290, 291, 290, 291, 292, 300]
 ```
 
-2026-11-06 238 → 2026-12-06 292（+54）
+2026-11-07 238 → 2026-12-07 300（+62）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0e95f1907d11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2606e086b12d` · [字段定义](../../DATASET.md)*

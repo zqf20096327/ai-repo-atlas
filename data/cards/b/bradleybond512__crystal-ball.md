@@ -1,6 +1,6 @@
 # bradleybond512/crystal-ball
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/bradleybond512/crystal-ball) · [官网](https://crystal-ball-observatory.bradleybond512.chatgpt.site/) · 个人维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/bradleybond512/crystal-ball) · [官网](https://crystal-ball-observatory.bradleybond512.chatgpt.site/) · 个人维护
 
 **面向 Mac 的本地优先全球情报监控桌面平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bradleybond512/crystal-ball 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-06 11 → 2026-12-06 12（+1）
+2026-11-07 11 → 2026-12-07 12（+1）
 
 
 ---

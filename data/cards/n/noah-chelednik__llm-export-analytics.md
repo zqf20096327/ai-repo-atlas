@@ -40,6 +40,18 @@
 > L18: The tools turn raw export data into model-adoption timelines, topic breakdowns, prompt-technique tracking, and cost
 > L125: Run the basic scripts with `--include-content` first, then see the Deep Analysis Guide for the full pipeline: mode
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noah-chelednik/llm-export-analytics 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `14489ea068db` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AkshitIreddy/AI-Desktop-Pet
 
-⭐ 31 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/AkshitIreddy/AI-Desktop-Pet) · [官网](https://www.linkedin.com/company/alystria-ai/) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/AkshitIreddy/AI-Desktop-Pet) · [官网](https://www.linkedin.com/company/alystria-ai/) · 个人维护
 
 **带 AI 对话能力的桌面宠物：行走桌面、看屏幕、记事、语音聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AkshitIreddy/AI-Desktop-Pet 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    line [29, 30, 31, 30]
 ```
 
-2026-11-06 29 → 2026-12-06 31（+2）
+2026-11-07 29 → 2026-12-07 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # CHB-learner/PaperPilot
 
-⭐ 169 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/CHB-learner/PaperPilot) · [官网](https://chb-learner.github.io/PaperPilot/) · 个人维护 · 中文 README
+⭐ 168 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/CHB-learner/PaperPilot) · [官网](https://chb-learner.github.io/PaperPilot/) · 个人维护 · 中文 README
 
 **AI 文献综述 CLI Agent：一次请求产出可溯源的中英双语综述报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CHB-learner/PaperPilot 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-07"]
     y-axis "stars" 166 --> 173
-    line [172, 167, 168, 169, 170, 169, 169]
+    line [172, 167, 168, 169, 170, 169, 168]
 ```
 
-2026-11-06 172 → 2026-12-06 169（-3）
+2026-11-07 172 → 2026-12-07 168（-4）
 
 
 ---

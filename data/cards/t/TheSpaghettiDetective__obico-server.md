@@ -1,6 +1,6 @@
 # TheSpaghettiDetective/obico-server
 
-⭐ 1,943 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/TheSpaghettiDetective/obico-server) · [官网](https://www.obico.io/docs/server-guides/) · 组织维护
+⭐ 1,944 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/TheSpaghettiDetective/obico-server) · [官网](https://www.obico.io/docs/server-guides/) · 组织维护
 
 **3D 打印机 AI 失败检测与远程监控的自托管服务器**
 
@@ -44,13 +44,13 @@ Obico Server 通过打印机摄像头快照运行深度学习模型检测打印�
 
 ```mermaid
 xychart-beta
-    title "TheSpaghettiDetective/obico-server 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 1932 --> 1944
-    line [1933, 1934, 1935, 1936, 1937, 1938, 1939, 1941, 1943]
+    title "TheSpaghettiDetective/obico-server 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 1932 --> 1945
+    line [1933, 1934, 1935, 1936, 1937, 1938, 1939, 1941, 1943, 1944]
 ```
 
-2026-11-23 1,933 → 2026-12-06 1,943（+10）
+2026-11-23 1,933 → 2026-12-07 1,944（+11）
 
 
 ---

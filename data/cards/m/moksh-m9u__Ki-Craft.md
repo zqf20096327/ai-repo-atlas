@@ -1,6 +1,6 @@
 # moksh-m9u/Ki-Craft
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/moksh-m9u/Ki-Craft) · [官网](https://kicraft.vercel.app/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/moksh-m9u/Ki-Craft) · [官网](https://kicraft.vercel.app/) · 个人维护
 
 **面向 KiCad 用户的 AI 辅助 PCB 设计工具包，从数据手册问答起步**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "moksh-m9u/Ki-Craft 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-05 10 → 2026-12-06 10（+0）
+2026-12-05 10 → 2026-12-07 10（+0）
 
 
 ---

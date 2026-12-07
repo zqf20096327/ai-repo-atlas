@@ -43,6 +43,18 @@
 > L18: 3. **Claude Code on Opus 5.5** implements the plan and runs the tests.
 > L21: over at any moment. The orchestrator can be Claude Code, Codex CLI, Antigravity, or a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "treeleaves30760/agy-codex-claude-develop-skills 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f261a1e9c863` · [字段定义](../../DATASET.md)*

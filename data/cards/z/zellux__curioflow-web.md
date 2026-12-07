@@ -1,6 +1,6 @@
 # zellux/curioflow-web
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/zellux/curioflow-web) · [官网](https://curioflow.net) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zellux/curioflow-web) · [官网](https://curioflow.net) · 个人维护
 
 **自托管阅读库：RSS/简报/网页/PDF/播客聚合与 AI 摘要**
 
@@ -41,6 +41,18 @@
 > L3: Curioflow is a self-hosted, multi-platform reading, source-flow, and knowledge-library application. Gather RSS & Ato
 > L45: > **Repository scope:** This repository contains the open-source web/backend server, the Chrome extension, and the 
 > L95: Curioflow uses user-provided LLM credentials. Resource and monthly managed-work limits are configurable through env
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zellux/curioflow-web 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
 
 
 ---

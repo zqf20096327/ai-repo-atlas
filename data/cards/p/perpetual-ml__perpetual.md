@@ -1,6 +1,6 @@
 # perpetual-ml/perpetual
 
-⭐ 720 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/perpetual-ml/perpetual) · [官网](https://perpetual-ml.github.io/perpetual) · 组织维护
+⭐ 721 · Rust · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/perpetual-ml/perpetual) · [官网](https://perpetual-ml.github.io/perpetual) · 组织维护
 
 **免调参的梯度提升库：用 budget 参数单次训练得出模型**
 
@@ -46,12 +46,12 @@ PerpetualBooster 是一个无需超参数优化的梯度提升机（GBM），通
 ```mermaid
 xychart-beta
     title "perpetual-ml/perpetual 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 713 --> 721
-    line [714, 717, 718, 719, 720, 720]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 713 --> 722
+    line [714, 717, 718, 719, 720, 721]
 ```
 
-2026-11-06 714 → 2026-12-06 720（+6）
+2026-11-07 714 → 2026-12-07 721（+7）
 
 
 ---

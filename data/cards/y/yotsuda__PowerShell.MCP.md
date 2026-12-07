@@ -1,6 +1,6 @@
 # yotsuda/PowerShell.MCP
 
-⭐ 121 · C# · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yotsuda/PowerShell.MCP) · [官网](https://www.powershellgallery.com/packages/PowerShell.MCP) · 个人维护
+⭐ 122 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yotsuda/PowerShell.MCP) · [官网](https://www.powershellgallery.com/packages/PowerShell.MCP) · 个人维护
 
 **让 Claude Code 等 MCP 客户端通过共享 PowerShell 控制台操作系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yotsuda/PowerShell.MCP 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 106 --> 122
-    line [107, 110, 111, 112, 113, 115, 116, 117, 119, 120, 121]
+    title "yotsuda/PowerShell.MCP 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 106 --> 123
+    line [107, 110, 111, 112, 113, 115, 116, 117, 119, 120, 121, 122]
 ```
 
-2026-11-06 107 → 2026-12-06 121（+14）
+2026-11-07 107 → 2026-12-07 122（+15）
 
 
 ---

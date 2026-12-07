@@ -1,6 +1,6 @@
 # toxy4ny/nikki-ai-cli-assistent
 
-⭐ 38 · Shell · MIT · 推送 2025-12-13 · [GitHub](https://github.com/toxy4ny/nikki-ai-cli-assistent) · 个人维护
+⭐ 39 · Shell · MIT · 推送 2025-12-13 · [GitHub](https://github.com/toxy4ny/nikki-ai-cli-assistent) · 个人维护
 
 **红队/DevOps 用本地离线 AI 终端助手（fish shell）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "toxy4ny/nikki-ai-cli-assistent 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 31 --> 39
-    line [32, 33, 34, 35, 36, 37, 38]
+    title "toxy4ny/nikki-ai-cli-assistent 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 31 --> 40
+    line [32, 33, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-06 32 → 2026-12-06 38（+6）
+2026-11-07 32 → 2026-12-07 39（+7）
 
 
 ---

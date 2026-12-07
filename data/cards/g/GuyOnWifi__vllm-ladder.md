@@ -1,6 +1,6 @@
 # GuyOnWifi/vllm-ladder
 
-⭐ 125 · Python · 推送 2026-11-23 · [GitHub](https://github.com/GuyOnWifi/vllm-ladder) · [官网](https://easonhuang.dev/blog/llm_inference_engine) · 个人维护
+⭐ 130 · Python · 推送 2026-11-23 · [GitHub](https://github.com/GuyOnWifi/vllm-ladder) · [官网](https://easonhuang.dev/blog/llm_inference_engine) · 个人维护
 
 **逐步构建的教学型 LLM 推理引擎（Qwen3-0.6B）**
 
@@ -39,6 +39,18 @@
 
 > L3: An LLM inference engine for Qwen3-0.6B, built from scratch one optimization at a time.
 > L7: Each rung is a git tag, so you can browse the code at any step or diff it against the previous one:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GuyOnWifi/vllm-ladder 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 124 --> 131
+    line [125, 130]
+```
+
+2026-12-06 125 → 2026-12-07 130（+5）
 
 
 ---

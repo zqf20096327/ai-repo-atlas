@@ -1,6 +1,6 @@
 # AI-secure/AgentPoison
 
-⭐ 260 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/AI-secure/AgentPoison) · [官网](https://billchan226.github.io/AgentPoison) · 组织维护
+⭐ 262 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/AI-secure/AgentPoison) · [官网](https://billchan226.github.io/AgentPoison) · 组织维护
 
 **LLM Agent 记忆/知识库后门投毒攻击的官方研究实现**
 
@@ -45,12 +45,12 @@ NeurIPS 2024 论文 AgentPoison 的官方 PyTorch 实现：通过对 RAG 检索�
 ```mermaid
 xychart-beta
     title "AI-secure/AgentPoison 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 249 --> 261
-    line [250, 255, 256, 257, 258, 257, 258, 259, 260, 260]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 249 --> 263
+    line [250, 255, 256, 257, 258, 257, 258, 259, 260, 262]
 ```
 
-2026-11-06 250 → 2026-12-06 260（+10）
+2026-11-07 250 → 2026-12-07 262（+12）
 
 
 ---

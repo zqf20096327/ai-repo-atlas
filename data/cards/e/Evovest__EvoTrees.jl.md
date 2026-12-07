@@ -44,13 +44,13 @@ EvoTrees.jl 是用 Julia 编写的梯度提升树机器学习库，采用基于�
 
 ```mermaid
 xychart-beta
-    title "Evovest/EvoTrees.jl 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "Evovest/EvoTrees.jl 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 200 --> 203
-    line [201, 202]
+    line [201, 202, 202]
 ```
 
-2026-11-06 201 → 2026-12-06 202（+1）
+2026-11-07 201 → 2026-12-07 202（+1）
 
 
 ---

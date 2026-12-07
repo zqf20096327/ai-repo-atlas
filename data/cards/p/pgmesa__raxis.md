@@ -1,6 +1,6 @@
 # pgmesa/raxis
 
-⭐ 34 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pgmesa/raxis) · 个人维护
+⭐ 37 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pgmesa/raxis) · 个人维护
 
 **PyTorch 核心的 C++20 可读重实现：张量+autograd 可训练模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pgmesa/raxis 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 19 --> 35
-    line [20, 31, 34]
+    title "pgmesa/raxis 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 19 --> 38
+    line [20, 31, 34, 37]
 ```
 
-2026-12-04 20 → 2026-12-06 34（+14）
+2026-12-04 20 → 2026-12-07 37（+17）
 
 
 ---

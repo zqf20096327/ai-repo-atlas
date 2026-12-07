@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "valentineRutto/OrbMotionKMPLibrary 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-06"]
+    title "valentineRutto/OrbMotionKMPLibrary 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-12-06", "2026-12-07"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-21 10 → 2026-12-06 12（+2）
+2026-11-21 10 → 2026-12-07 12（+2）
 
 
 ---

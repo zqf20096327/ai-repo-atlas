@@ -46,12 +46,12 @@ Rust 编写的跨平台 CLI 与守护进程，持续监视 Obsidian vault 或任
 ```mermaid
 xychart-beta
     title "totocaster/arrowhead 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-06 44 → 2026-12-06 44（+0）
+2026-11-07 44 → 2026-12-07 44（+0）
 
 
 ---

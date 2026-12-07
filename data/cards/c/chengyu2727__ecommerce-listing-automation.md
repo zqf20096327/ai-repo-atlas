@@ -1,6 +1,6 @@
 # chengyu2727/ecommerce-listing-automation
 
-⭐ 10 · Python · 推送 2026-10-26 · [GitHub](https://github.com/chengyu2727/ecommerce-listing-automation) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-10-26 · [GitHub](https://github.com/chengyu2727/ecommerce-listing-automation) · 个人维护 · 中文 README
 
 **给电商代销团队做多平台商品批量上架的自动化流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chengyu2727/ecommerce-listing-automation 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 7, 8, 9, 10, 10]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 3 --> 12
+    line [4, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-11-02 4 → 2026-12-06 10（+6）
+2026-11-02 4 → 2026-12-07 11（+7）
 
 
 ---

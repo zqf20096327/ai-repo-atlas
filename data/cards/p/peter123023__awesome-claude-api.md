@@ -1,6 +1,6 @@
 # peter123023/awesome-claude-api
 
-⭐ 542 · MIT · 推送 2026-11-08 · [GitHub](https://github.com/peter123023/awesome-claude-api) · [官网](https://panovast.com/claude-api-relay) · 个人维护 · 中文 README
+⭐ 543 · MIT · 推送 2026-11-08 · [GitHub](https://github.com/peter123023/awesome-claude-api) · [官网](https://panovast.com/claude-api-relay) · 个人维护 · 中文 README
 
 **为开发者汇总 Claude/OpenAI 中转 API 渠道资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peter123023/awesome-claude-api 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 490 --> 546
-    line [494, 525, 533, 535, 537, 539, 541, 542, 542]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 490 --> 547
+    line [494, 525, 533, 535, 537, 539, 541, 542, 543]
 ```
 
-2026-11-06 494 → 2026-12-06 542（+48）
+2026-11-07 494 → 2026-12-07 543（+49）
 
 
 ---

@@ -1,6 +1,6 @@
 # yasakani-dev/yasakani
 
-⭐ 180 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 183 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
 **单卡 Windows/Linux PC 上本地运行 Qwen/Gemma 系列模型的推理引擎**
 
@@ -45,13 +45,13 @@ YASAKANI 是本地 LLM 推理引擎，支持在单张 NVIDIA RTX GPU 的 Windows
 
 ```mermaid
 xychart-beta
-    title "yasakani-dev/yasakani 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 165 --> 181
-    line [166, 180]
+    title "yasakani-dev/yasakani 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 165 --> 184
+    line [166, 180, 183]
 ```
 
-2026-12-05 166 → 2026-12-06 180（+14）
+2026-12-05 166 → 2026-12-07 183（+17）
 
 
 ---

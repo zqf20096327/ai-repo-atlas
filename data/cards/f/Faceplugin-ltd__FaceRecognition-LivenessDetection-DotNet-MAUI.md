@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI
 
-⭐ 53 · C# · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI) · [官网](https://faceplugin.com/) · 组织维护
+⭐ 53 · C# · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **给 .NET MAUI 开发者的设备端人脸识别与活体检测 SDK**
 
@@ -46,12 +46,12 @@ FacePlugin 的 .NET MAUI（C#）SDK 与演示应用：在设备本地运行人�
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-25", "2026-12-07"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-25 53 → 2026-12-06 53（+0）
+2026-11-25 53 → 2026-12-07 53（+0）
 
 
 ---

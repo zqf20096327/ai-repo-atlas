@@ -1,6 +1,6 @@
 # boquila/montgomery
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 组织维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 组织维护
 
 **Rust 计算机视觉推理与训练栈，CPU/GPU 运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "boquila/montgomery 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-25", "2026-12-05", "2026-12-07"]
     y-axis "stars" 11 --> 18
     line [12, 13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-06 12 → 2026-12-06 17（+5）
+2026-11-07 12 → 2026-12-07 17（+5）
 
 
 ---

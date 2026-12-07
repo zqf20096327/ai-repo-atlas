@@ -41,6 +41,18 @@
 > L4: **不用降级、不用拆机、不用网线、全流程非交互**，专为"把仓库链接丢给 AI Agent 让它自己干完"而整理。
 > L10: ## 怎么用（给 AI Agent 一句话）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "m1racle1217/miwifi-ssh-unlock 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f983df41ad7a` · [字段定义](../../DATASET.md)*

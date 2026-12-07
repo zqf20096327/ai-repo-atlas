@@ -1,6 +1,6 @@
 # smixs/pi-durable-telegram
 
-⭐ 61 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护
 
 **把 pi 编码 agent 常驻服务器，经 Telegram 对话与它交互**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smixs/pi-durable-telegram 星数(近 14 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 24 --> 64
-    line [27, 47, 48, 49, 50, 51, 53, 56, 57, 58, 59, 60, 61, 61]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 24 --> 65
+    line [27, 47, 48, 49, 50, 51, 53, 56, 57, 58, 59, 60, 61, 62]
 ```
 
-2026-11-06 27 → 2026-12-06 61（+34）
+2026-11-07 27 → 2026-12-07 62（+35）
 
 
 ---

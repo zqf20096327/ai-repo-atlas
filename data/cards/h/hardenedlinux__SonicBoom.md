@@ -1,6 +1,6 @@
 # hardenedlinux/SonicBoom
 
-⭐ 41 · C++ · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
+⭐ 42 · C++ · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
 
 **无 Python 的本地 LLM 张量运行时与 OpenAI 兼容推理服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hardenedlinux/SonicBoom 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 30 --> 42
-    line [31, 34, 33, 34, 35, 37, 36, 37, 40, 41]
+    title "hardenedlinux/SonicBoom 星数(近 11 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 30 --> 43
+    line [31, 34, 33, 34, 35, 37, 36, 37, 40, 41, 42]
 ```
 
-2026-11-06 31 → 2026-12-06 41（+10）
+2026-11-07 31 → 2026-12-07 42（+11）
 
 
 ---

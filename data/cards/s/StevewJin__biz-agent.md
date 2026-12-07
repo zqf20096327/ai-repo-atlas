@@ -47,12 +47,12 @@ Spring Boot + React 19 构建的自托管智能体平台，核心为单一 Agent
 ```mermaid
 xychart-beta
     title "StevewJin/biz-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-26", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-06 3（+0）
+2026-11-26 3 → 2026-12-07 3（+0）
 
 
 ---

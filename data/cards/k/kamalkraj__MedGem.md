@@ -1,6 +1,6 @@
 # kamalkraj/MedGem
 
-⭐ 12 · Kotlin · MIT · 推送 2026-02-24 · [GitHub](https://github.com/kamalkraj/MedGem) · [官网](https://www.kaggle.com/competitions/med-gemma-impact-challenge/writeups/MedGem) · 个人维护
+⭐ 13 · Kotlin · MIT · 推送 2026-02-24 · [GitHub](https://github.com/kamalkraj/MedGem) · [官网](https://www.kaggle.com/competitions/med-gemma-impact-challenge/writeups/MedGem) · 个人维护
 
 **在 Android 设备上离线运行医学多模态大模型的应用**
 
@@ -45,12 +45,12 @@ Kotlin Jetpack Compose 构建的 Android 应用，在本地离线运行 MedGemma
 ```mermaid
 xychart-beta
     title "kamalkraj/MedGem 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-12-06"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-07"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-06 10 → 2026-12-06 12（+2）
+2026-11-07 10 → 2026-12-07 13（+3）
 
 
 ---

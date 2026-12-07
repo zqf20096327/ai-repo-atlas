@@ -1,6 +1,6 @@
 # conallob/jira-beads-sync
 
-⭐ 18 · Go · BSD-3-Clause · 推送 2026-11-21 · [GitHub](https://github.com/conallob/jira-beads-sync) · 个人维护
+⭐ 18 · Go · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/conallob/jira-beads-sync) · 个人维护
 
 **把 Jira 任务同步到 git-backed 的 beads 任务跟踪器并双向同步**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "conallob/jira-beads-sync 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-06 18 → 2026-12-06 18（+0）
+2026-11-07 18 → 2026-12-07 18（+0）
 
 
 ---

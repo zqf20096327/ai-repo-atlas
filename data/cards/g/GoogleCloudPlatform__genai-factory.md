@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/genai-factory
 
-⭐ 192 · HCL · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/GoogleCloudPlatform/genai-factory) · 组织维护
+⭐ 192 · HCL · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/GoogleCloudPlatform/genai-factory) · 组织维护
 
 **在 GCP 上部署生成式 AI 基础设施的 Terraform 蓝图集**
 
@@ -47,12 +47,12 @@ Google Cloud Platform 提供的一组端到端基础设施蓝图，用 Terraform
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/genai-factory 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-07"]
     y-axis "stars" 174 --> 193
     line [175, 183, 184, 185, 186, 190, 191, 192, 192]
 ```
 
-2026-11-06 175 → 2026-12-06 192（+17）
+2026-11-07 175 → 2026-12-07 192（+17）
 
 
 ---

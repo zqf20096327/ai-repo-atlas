@@ -1,6 +1,6 @@
 # Null-Square/Agent-Behavior-Lab
 
-⭐ 14 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/Null-Square/Agent-Behavior-Lab) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/Null-Square/Agent-Behavior-Lab) · 个人维护
 
 **自托管的工具调用 LLM agent 行为对照实验平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Null-Square/Agent-Behavior-Lab 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 12 --> 16
+    line [15, 14, 13]
 ```
 
-2026-11-06 15 → 2026-12-06 14（-1）
+2026-11-07 15 → 2026-12-07 13（-2）
 
 
 ---

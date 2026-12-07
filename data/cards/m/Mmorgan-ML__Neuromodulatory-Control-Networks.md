@@ -1,6 +1,6 @@
 # Mmorgan-ML/Neuromodulatory-Control-Networks
 
-⭐ 29 · Python · NOASSERTION · 推送 2025-12-11 · [GitHub](https://github.com/Mmorgan-ML/Neuromodulatory-Control-Networks) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2025-12-11 · [GitHub](https://github.com/Mmorgan-ML/Neuromodulatory-Control-Networks) · 个人维护
 
 **受神经调质系统启发的 LLM 架构改动研究项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mmorgan-ML/Neuromodulatory-Control-Networks 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-29", "2026-12-07"]
     y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    line [28, 29, 28]
 ```
 
-2026-11-06 28 → 2026-12-06 29（+1）
+2026-11-07 28 → 2026-12-07 28（+0）
 
 
 ---

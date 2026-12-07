@@ -1,6 +1,6 @@
 # vinjivani777/awesome-free-ai
 
-⭐ 12 · 推送 2026-12-04 · [GitHub](https://github.com/vinjivani777/awesome-free-ai) · [官网](https://www.freeairepo.com) · 个人维护 · 中文 README
+⭐ 12 · 推送 2026-12-05 · [GitHub](https://github.com/vinjivani777/awesome-free-ai) · [官网](https://www.freeairepo.com) · 个人维护 · 中文 README
 
 **免费开源自托管 AI 工具策展清单：标注安装难度/商用许可/硬件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vinjivani777/awesome-free-ai 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-14", "2026-11-19", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-19", "2026-11-25", "2026-12-07"]
     y-axis "stars" 8 --> 13
     line [9, 10, 11, 12, 12]
 ```
 
-2026-11-02 9 → 2026-12-06 12（+3）
+2026-11-02 9 → 2026-12-07 12（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ai-forever/OrbitLM
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-forever/OrbitLM) · [官网](https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ai-forever/OrbitLM) · [官网](https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking) · 组织维护
 
 **1.8B 循环语言模型的完整训练与推理流水线**
 
@@ -45,12 +45,12 @@ OrbitLM-1.8B 是基于 Ouro-1.4B 架构与 Qwen3 分词器的循环语言模型�
 ```mermaid
 xychart-beta
     title "ai-forever/OrbitLM 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 33 --> 46
-    line [34, 36, 39, 41, 42, 45, 45]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 33 --> 47
+    line [34, 36, 39, 41, 42, 45, 46]
 ```
 
-2026-11-26 34 → 2026-12-06 45（+11）
+2026-11-26 34 → 2026-12-07 46（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # lvcas-dotcom/raposa
 
-⭐ 3 · Go · 推送 2026-11-11 · [GitHub](https://github.com/lvcas-dotcom/raposa) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地代码审查 CLI：对 PR diff 给出可验证证据的评审报告**
 

@@ -40,6 +40,18 @@
 > L5: 本地运行的人物复刻对话 Agent。导入一个人的真实聊天记录后，Agent 从记录中学习这个人的说话风格、用词习惯、表情偏好和回复节奏，然后以这个人的身份延续对话——包括回不回、隔多久回、回几条、发文字还是语音，都由 Agent 依
 > L33: - 使用 OpenAI Agents SDK 组织 Agent，可切换 OpenAI-compatible 模型服务
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AFan4724/clone-chat 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `06476c792f1d` · [字段定义](../../DATASET.md)*

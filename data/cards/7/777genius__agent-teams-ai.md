@@ -1,10 +1,10 @@
 # 777genius/agent-teams-ai
 
-⭐ 2,615 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护 · 中文 README
+⭐ 2,616 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
 
-**多 AI 编码 agent 团队编排的桌面看板工作台**
+**把 AI agent 编成团队协作的开源桌面编排工作台**
 
-免费开源的跨平台桌面应用（macOS/Windows/Linux，Electron），让用户以层级化团队组织 AI 编码 agent：为每个成员设定角色、模型与运行时，agent 自主创建任务、相互通信与评审，工作经看板、任务表和实时 agent 图展示。支持 300+ 模型、200+ 提供商，可接入已安装的 Claude Code/Codex/OpenCode 运行时，配 token 用量与预算分析、本地优先存储和定时调度。
+面向 macOS/Windows/Linux 的免费开源桌面应用（Electron 打包，提供 dmg/exe/AppImage/deb/rpm/pacman 安装包），用于把多个 AI agent 组建为团队：可创建最多 30 个成员的团队、分配角色与沟通规则、跨团队委派与交接，配合看板、实时任务图、执行日志、内置终端、token 用量与预算分析等功能。模型侧通过接入 Claude Code、Codex、OpenCode 等运行时及多家 provider 实现，宣称覆盖 300+ 模型、200+ provider，并提供无鉴权的免费模型入口；支持 Ollama 等 OpenAI 兼容本地端点。数据本地管理，无自建云后端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 层级化 agent 团队：lead 分解任务、指派成员、互相评审
-- 自动检测已安装的 Claude Code/Codex/OpenCode 运行时，支持 300+ 模型/200+ 提供商
-- Token 用量分析与月度预算（全局/团队/项目级，含告警阈值）
-- 本地优先：团队与任务数据由桌面应用本地管理
+- 最多 30 个 agent 的团队组建、角色分配与跨团队协调
+- 自动检测已装的 Claude Code/Codex/OpenCode 运行时，支持 Ollama/LM Studio/llama.cpp 等 OpenAI 兼容端点
+- token 用量、成本估算与按团队/项目的预算告警
+- 看板、实时任务图、任务级日志与定时（cron）自动化
 
 ## 适用场景
 
-- 把一个功能开发拆给多个 AI agent 协作完成并通过看板跟进
-- 在同一界面混用订阅账号、API key 和本地模型驱动不同 agent
-- 按团队/项目设置 token 预算并追踪用量趋势
-- 用定时计划（cron）自动运行 agent 团队任务
+- 用自然语言给团队下达目标，让多个编码 agent 分工完成开发任务
+- 同时接入订阅账号、API key 与本地模型来编排 agent 团队
+- 跟踪多团队/多项目的 token 消耗并设置预算上限
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L14:  Give each teammate a role, each team a lead, and organize teams into a hierarchy. Agents create tasks, delegate, t
-> L15:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200
-> L120: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
+> L17:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200
+> L122: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
+> L140: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Co
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "777genius/agent-teams-ai 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2279 --> 2645
-    line [2309, 2447, 2457, 2462, 2472, 2477, 2489, 2494, 2498, 2504, 2509, 2513, 2518, 2523, 2529, 2537, 2557, 2567, 2574, 2581, 2583, 2592, 2598, 2608, 2614, 2615]
+    title "777genius/agent-teams-ai 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2279 --> 2646
+    line [2309, 2447, 2457, 2462, 2472, 2477, 2489, 2494, 2498, 2504, 2509, 2513, 2518, 2523, 2529, 2537, 2557, 2567, 2574, 2581, 2583, 2592, 2598, 2608, 2614, 2615, 2616]
 ```
 
-2026-11-06 2,309 → 2026-12-06 2,615（+306）
+2026-11-07 2,309 → 2026-12-07 2,616（+307）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `8a43e69e1bea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `2a24c0ee04e6` · [字段定义](../../DATASET.md)*

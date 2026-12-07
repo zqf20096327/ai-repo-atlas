@@ -1,6 +1,6 @@
 # refraction-ray/free-energy-to-llms
 
-⭐ 6 · TeX · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/refraction-ray/free-energy-to-llms) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **从变分自由能讲到 LLM 的生成模型中文教材**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

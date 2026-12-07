@@ -1,6 +1,6 @@
 # Harshk133/awesome-git-tools
 
-⭐ 13 · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Harshk133/awesome-git-tools) · 个人维护
+⭐ 14 · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Harshk133/awesome-git-tools) · 个人维护
 
 **面向开发者的 Git 与 GitHub 工具策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Harshk133/awesome-git-tools 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 9 --> 14
-    line [10, 12, 13, 13]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 9 --> 15
+    line [10, 12, 13, 14]
 ```
 
-2026-11-02 10 → 2026-12-06 13（+3）
+2026-11-02 10 → 2026-12-07 14（+4）
 
 
 ---

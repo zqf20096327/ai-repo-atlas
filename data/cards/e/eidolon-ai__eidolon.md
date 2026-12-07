@@ -1,6 +1,6 @@
 # eidolon-ai/eidolon
 
-⭐ 492 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/eidolon-ai/eidolon) · [官网](https://www.eidolonai.com/) · 组织维护
+⭐ 491 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/eidolon-ai/eidolon) · [官网](https://www.eidolonai.com/) · 组织维护
 
 **构建与部署 Agent 服务的开源 SDK**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "eidolon-ai/eidolon 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 491 --> 495
-    line [493, 494, 493, 494, 493, 492]
+    title "eidolon-ai/eidolon 星数(近 7 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 490 --> 495
+    line [493, 494, 493, 494, 493, 492, 491]
 ```
 
-2026-11-06 493 → 2026-12-06 492（-1）
+2026-11-07 493 → 2026-12-07 491（-2）
 
 
 ---

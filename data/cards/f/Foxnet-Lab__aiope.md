@@ -42,6 +42,18 @@
 > L29: For power users and developers, AIOPE goes much deeper: a fully autonomous agent with 73 tools, a complete Linux te
 > L60: |**Model-agnostic**|Any OpenAI-compatible API; per-task model routing; BYOK|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Foxnet-Lab/aiope 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5221e2fccf10` · [字段定义](../../DATASET.md)*

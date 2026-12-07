@@ -1,6 +1,6 @@
 # martian56/aviary
 
-⭐ 17 · Rust · MIT · 推送 2026-11-22 · [GitHub](https://github.com/martian56/aviary) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/martian56/aviary) · 个人维护
 
 **为 Raven 语言提供统一多家 LLM 服务的 chat-completion 客户端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "martian56/aviary 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-18", "2026-11-25", "2026-12-07"]
     y-axis "stars" 9 --> 18
     line [10, 17, 17]
 ```
 
-2026-11-18 10 → 2026-12-06 17（+7）
+2026-11-18 10 → 2026-12-07 17（+7）
 
 
 ---

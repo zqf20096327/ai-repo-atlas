@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,857 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,858 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
 
-**开源 AI 浏览器代理扩展：在侧面板执行页面问答与多步自动化**
+**给浏览器用户的侧栏 AI 代理：读页面、填表单、自动执行多步任务**
 
-面向 Chrome、Firefox、Edge 的浏览器扩展，将 AI 代理置于标签页旁的侧面板中，读取当前页面并执行点击、输入、导航等多步任务。提供 Ask/Act/Dev 三种权限模式，按消息自动选择或以斜杠命令切换。模型侧支持多种途径：无需配置的托管默认模型、任何 OpenAI 兼容本地服务器（llama.cpp、Ollama、vLLM、SGLang、LM Studio 等），以及 154 张内置云 API 供应商卡片；提供保存工作流、定时任务、页面轮询监视、演示式工作流教学、上下文自动压缩与本地记忆等机制。从商店安装或从源码加载。
+WebBrain 是运行在 Chrome/Firefox/Edge 侧栏的浏览器扩展，内置 AI 代理：通过无障碍树读取页面文本、链接、表单、表格与 PDF，并可点击、输入、滚动、上传下载完成多步任务（最多 195 步的工具循环）。三种模式控制代理权限：Ask 只读回答，Act 操作页面，Dev 增加源码/控制台/网络诊断与可回退编辑。模型由用户选择：默认托管模型 WebBrain Compass 1.0 免配置，也支持本地 OpenAI 兼容服务器（llama.cpp、Ollama、vLLM 等）或各家云端 API，Chromium 上内置 154 张 provider 卡片。从 Chrome/Firefox/Edge 商店安装，或从源码加载。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 通过无障碍树读取页面文本、链接、表单、表格与 PDF，避免脆弱选择器
-- Ask/Act/Dev 三模式权限控制，Act 前可生成结构化计划待审批
-- 支持 OpenAI 兼容本地服务器与 154 张内置云 API 供应商卡片（Chromium 上）
-- 成功运行可编译为可复用、可导出的保存工作流；/watch 轮询页面条件触发
+- Ask/Act/Dev 三模式权限控制，支持 /ask、/act、/dev 前缀指定
+- 本地 llama.cpp/Ollama/vLLM 等 OpenAI 兼容服务器接入，自动检测上下文窗口并自动压缩
+- Vision 模式以截图坐标操作页面，只回传变化区域
+- 保存工作流、定时任务 /schedule 与页面轮询 /watch
 
 ## 适用场景
 
-- 让 AI 总结当前页面或提取页面中的链接信息
-- 交给代理自动完成表单填写与网站导航任务
-- 把常用多步操作录制成可复用工作流定期执行
-- 轮询监视某个页面，条件满足时自动执行动作
+- 让代理总结当前页面、提取定价相关链接
+- 让代理自动填表单、点按钮完成网页操作
+- 轮询监控某个页面，条件满足时自动执行动作
+- 把一次成功的操作保存为可复用工作流
 
 ## 场景标签
 
@@ -38,23 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
 > L26: type, and navigate its way through. It runs on the model you choose — a local
-> L67: |**Act**|Clicks, types, navigates, uploads, downloads, fills forms.|
+> L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "webbrain-one/webbrain 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 1499 --> 1889
-    line [1531, 1679, 1687, 1690, 1697, 1703, 1706, 1714, 1718, 1719, 1726, 1729, 1731, 1741, 1750, 1753, 1757, 1758, 1764, 1765, 1781, 1815, 1833, 1847, 1853, 1857]
+    title "webbrain-one/webbrain 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 1499 --> 1890
+    line [1531, 1679, 1687, 1690, 1697, 1703, 1706, 1714, 1718, 1719, 1726, 1729, 1731, 1741, 1750, 1753, 1757, 1758, 1764, 1765, 1781, 1815, 1833, 1847, 1853, 1857, 1858]
 ```
 
-2026-11-06 1,531 → 2026-12-06 1,857（+326）
+2026-11-07 1,531 → 2026-12-07 1,858（+327）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `315a5eb46898` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6a85f352cd46` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # i-dot-ai/themefinder
 
-⭐ 101 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/i-dot-ai/themefinder) · [官网](https://i-dot-ai.github.io/themefinder/) · 组织维护
+⭐ 101 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/i-dot-ai/themefinder) · [官网](https://i-dot-ai.github.io/themefinder/) · 组织维护
 
 **分析一对多问答数据（问卷/公共咨询）的主题建模 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "i-dot-ai/themefinder 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
     y-axis "stars" 94 --> 102
     line [95, 100, 101, 101]
 ```
 
-2026-11-06 95 → 2026-12-06 101（+6）
+2026-11-07 95 → 2026-12-07 101（+6）
 
 
 ---

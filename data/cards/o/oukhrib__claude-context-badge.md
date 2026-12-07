@@ -1,6 +1,6 @@
 # oukhrib/claude-context-badge
 
-⭐ 4 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/oukhrib/claude-context-badge) · [官网](https://oukhrib.com?utm_source=claude-context-badge) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/oukhrib/claude-context-badge) · [官网](https://oukhrib.com?utm_source=claude-context-badge) · 个人维护
 
 **为 Claude Code 会话在侧边栏显示上下文与空闲时长**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oukhrib/claude-context-badge 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-06 4（+1）
+2026-12-03 3 → 2026-12-07 4（+1）
 
 
 ---

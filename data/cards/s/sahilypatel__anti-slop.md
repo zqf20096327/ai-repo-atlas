@@ -1,6 +1,6 @@
 # sahilypatel/anti-slop
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sahilypatel/anti-slop) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sahilypatel/anti-slop) · 个人维护
 
 **给编码 agent 用的设计手册，避免生成同质化落地页**
 
@@ -40,6 +40,18 @@
 > L7: `ANTI-SLOP.md` is a design operating manual for Claude, Cursor, Codex, or any coding agent. It doesn't hand the mode
 > L113: **`ANTI-SLOP.md`** (the core, ~450 lines; the agent reads all of it):
 > L119: |**The process**|Eight mandatory steps from brief to critique.|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sahilypatel/anti-slop 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-06 6 → 2026-12-07 8（+2）
 
 
 ---

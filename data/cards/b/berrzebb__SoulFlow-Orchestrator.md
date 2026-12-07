@@ -46,12 +46,12 @@ TypeScript 实现的自托管 AI agent 编排运行时，接收 Slack/Telegram/D
 ```mermaid
 xychart-beta
     title "berrzebb/SoulFlow-Orchestrator 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-06 22 → 2026-12-06 22（+0）
+2026-11-07 22 → 2026-12-07 22（+0）
 
 
 ---

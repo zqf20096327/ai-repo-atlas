@@ -1,6 +1,6 @@
 # Nikhil-creat/OrbitSentry
 
-⭐ 4 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Nikhil-creat/OrbitSentry) · [官网](https://orbit-sentry-wheat.vercel.app/) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Nikhil-creat/OrbitSentry) · [官网](https://orbit-sentry-wheat.vercel.app/) · 个人维护
 
 **航天器遥测异常检测系统：检测、归因、RAG召回与人工审批分诊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/OrbitSentry 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-03", "2026-12-07"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-03 4 → 2026-12-06 4（+0）
+2026-12-03 4 → 2026-12-07 5（+1）
 
 
 ---

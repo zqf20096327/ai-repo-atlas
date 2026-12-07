@@ -1,6 +1,6 @@
 # arrow1031-dev/dsh-qq-bot
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/arrow1031-dev/dsh-qq-bot) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arrow1031-dev/dsh-qq-bot) · 个人维护 · 中文 README
 
 **把 QQ 消息接入 DSH Agent 的插件，每会话独立**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arrow1031-dev/dsh-qq-bot 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-06"]
+    title "arrow1031-dev/dsh-qq-bot 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2 --> 14
-    line [3, 10, 11, 12, 13]
+    line [3, 10, 11, 12, 13, 13]
 ```
 
-2026-10-29 3 → 2026-12-06 13（+10）
+2026-10-29 3 → 2026-12-07 13（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThomasBirkmaier/ReqSeq
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/ThomasBirkmaier/ReqSeq) · [官网](https://thomasbirkmaier.github.io/ReqSeq-web/) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ThomasBirkmaier/ReqSeq) · [官网](https://thomasbirkmaier.github.io/ReqSeq-web/) · 个人维护
 
 **给开发团队与 AI 编码代理的 spec 驱动需求工程工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ThomasBirkmaier/ReqSeq 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-06 3（+0）
+2026-12-03 3 → 2026-12-07 3（+0）
 
 
 ---

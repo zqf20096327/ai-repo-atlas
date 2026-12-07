@@ -1,6 +1,6 @@
 # KalyanM45/Spam-Email-Detection
 
-⭐ 39 · Jupyter Notebook · 推送 2025-12-25 · [GitHub](https://github.com/KalyanM45/Spam-Email-Detection) · 个人维护
+⭐ 40 · Jupyter Notebook · 推送 2025-12-25 · [GitHub](https://github.com/KalyanM45/Spam-Email-Detection) · 个人维护
 
 **垃圾邮件分类系统：多模型训练与 Streamlit 交互界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KalyanM45/Spam-Email-Detection 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-11-06 37 → 2026-12-06 39（+2）
+2026-11-07 37 → 2026-12-07 40（+3）
 
 
 ---

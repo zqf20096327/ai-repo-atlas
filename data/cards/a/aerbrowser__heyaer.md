@@ -1,6 +1,6 @@
 # aerbrowser/heyaer
 
-⭐ 11 · Shell · 推送 2026-11-25 · [GitHub](https://github.com/aerbrowser/heyaer) · [官网](https://heyaer.com) · 个人维护
+⭐ 11 · Shell · 推送 2026-12-06 · [GitHub](https://github.com/aerbrowser/heyaer) · [官网](https://heyaer.com) · 个人维护
 
 **面向工作区场景的 macOS Chromium 浏览器，内置 AI 助手与 Bot**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aerbrowser/heyaer 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 12
     line [3, 5, 9, 10, 11, 11]
 ```
 
-2026-11-16 3 → 2026-12-06 11（+8）
+2026-11-16 3 → 2026-12-07 11（+8）
 
 
 ---

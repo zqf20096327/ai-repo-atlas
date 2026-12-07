@@ -1,6 +1,6 @@
 # nambok/mentedb
 
-⭐ 128 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/nambok/mentedb) · [官网](https://mentedb.com) · 个人维护
+⭐ 128 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/nambok/mentedb) · [官网](https://mentedb.com) · 个人维护
 
 **为 AI agent 记忆打造的 Rust 认知型数据库引擎**
 
@@ -47,12 +47,12 @@ MenteDB 是一个从零构建的 Rust 存储引擎，用于管理 AI agent 的�
 ```mermaid
 xychart-beta
     title "nambok/mentedb 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-12-04", "2026-12-07"]
     y-axis "stars" 120 --> 129
     line [121, 124, 126, 125, 126, 128, 128]
 ```
 
-2026-11-06 121 → 2026-12-06 128（+7）
+2026-11-07 121 → 2026-12-07 128（+7）
 
 
 ---

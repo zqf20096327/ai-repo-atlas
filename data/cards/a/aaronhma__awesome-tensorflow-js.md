@@ -1,6 +1,6 @@
 # aaronhma/awesome-tensorflow-js
 
-⭐ 189 · CC0-1.0 · 推送 2026-10-31 · [GitHub](https://github.com/aaronhma/awesome-tensorflow-js) · [官网](https://www.tensorflow.org/js/) · 个人维护
+⭐ 189 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/aaronhma/awesome-tensorflow-js) · [官网](https://www.tensorflow.org/js/) · 个人维护
 
 **为 JavaScript 开发者收录 TensorFlow.js 学习与项目资源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aaronhma/awesome-tensorflow-js 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 188 --> 190
     line [189, 189]
 ```
 
-2026-11-06 189 → 2026-12-06 189（+0）
+2026-11-07 189 → 2026-12-07 189（+0）
 
 
 ---

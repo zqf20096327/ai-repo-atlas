@@ -1,6 +1,6 @@
 # chaenmasahiro0425/claude-inbox-go
 
-⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chaenmasahiro0425/claude-inbox-go) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chaenmasahiro0425/claude-inbox-go) · 个人维护
 
 **Claude 每日整理 Gmail/Slack 未读并生成回信草稿的技能**
 
@@ -40,6 +40,18 @@
 > L7:  Claude Code skill
 > L20: Inbox GO は、Claude Code のデスクトップアプリで動く無料のスキルです。毎朝と夕方に Claude が Gmail と Slack を読み、**前に確認した件を除いた新着と、自分が動くべきものだけ** をチャット
 > L106: 1. **集める**: Gmail（複数アカウント）・スター付き・Slack のメンションとDMを読みます（読み取りのみ）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chaenmasahiro0425/claude-inbox-go 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-06 4 → 2026-12-07 5（+1）
 
 
 ---

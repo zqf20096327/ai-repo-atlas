@@ -1,6 +1,6 @@
 # regolo-ai/brick-SR1
 
-⭐ 133 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/regolo-ai/brick-SR1) · [官网](https://regolo.ai) · 组织维护
+⭐ 133 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/regolo-ai/brick-SR1) · [官网](https://regolo.ai) · 组织维护
 
 **面向开发者的 LLM 路由网关：按查询能力向量选模型**
 
@@ -46,12 +46,12 @@ Brick 是一个本地运行的 AI 模型路由器：对用户查询提取六维�
 ```mermaid
 xychart-beta
     title "regolo-ai/brick-SR1 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-13", "2026-12-07"]
     y-axis "stars" 128 --> 134
     line [129, 131, 132, 133, 133]
 ```
 
-2026-11-06 129 → 2026-12-06 133（+4）
+2026-11-07 129 → 2026-12-07 133（+4）
 
 
 ---

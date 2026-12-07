@@ -1,6 +1,6 @@
 # ildargiv/basalt-3060-12gb
 
-⭐ 4 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ildargiv/basalt-3060-12gb) · [官网](https://ildargiv.github.io/basalt-3060-12gb/) · 个人维护
+⭐ 9 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ildargiv/basalt-3060-12gb) · [官网](https://ildargiv.github.io/basalt-3060-12gb/) · 个人维护
 
 **在单张 RTX 3060 12GB 上本地运行 35B MoE 模型的 Basalt 分支**
 
@@ -40,6 +40,18 @@ Basalt 推理引擎的 MIT 许可分叉，针对单张 RTX 3060 12GB（sm_86）�
 > L3: **Short answer:** this is a turnkey, MIT-licensed fork of the Basalt
 > L13: - **Engine:** Basalt 0.6.2, self-built with MSVC 19.44 and CUDA 13.0.48 for `sm_86`.
 > L119: - You want a **35B MoE** model locally on Windows, not just 7B–14B.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ildargiv/basalt-3060-12gb 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
+```
+
+2026-12-06 4 → 2026-12-07 9（+5）
 
 
 ---

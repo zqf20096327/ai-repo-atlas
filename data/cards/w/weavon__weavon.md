@@ -1,10 +1,10 @@
 # weavon/weavon
 
-⭐ 608 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 774 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**面向写作者与开发者的 Pandoc 安全 Rust 替代品，可无损替换**
+**给需要文档转换的开发者的 Pandoc 单二进制替代品**
 
-以单个 Rust 二进制提供 Pandoc 3.13 兼容的文档转换工具，自称通过 65,891/65,937 基线测试单元（99.93%）。以 `pandoc` 名称运行即进入兼容模式，沿用现有脚本与过滤器；功能覆盖 129 种格式转换、Lua 5.4 过滤器、citeproc、内置 PDF 引擎（免 TeX）、EPUB/DOCX/HTML 项目构建，另提供 RAG chunker（weavon extract）、语义 diff、lint、MCP/LSP 接口与 WebAssembly 模块。提供 VS Code/Neovim 插件及 Python/Node 绑定。
+以 Rust 编写的独立文档转换工具，读取 52 种输入格式、写出 77 种输出格式，通过 `--as-pandoc` 链接或兼容模式以 Pandoc 3.14 的命令行参数运行，官方给出与 Pandoc 基线测试 99.93% 一致的对齐数据。内置 PDF 1.7 生成引擎，无需安装 TeX，支持 Knuth-Plass 断行、CSS Paged Media、PDF/A-2u 与 PDF/UA-1 合规检查，CJK/阿拉伯语等需另装字体包。提供 Lua 5.4 过滤器、citeproc 引用处理、`weavon build` 站点构建、损失内容报告、服务器模式及 Python/Node/C ABI 绑定。TikZ 等复杂 LaTeX 仍需外部引擎。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 单二进制实现 Pandoc 3.13 兼容模式（--as-pandoc/setup --as-pandoc）
-- 内置 Rust PDF 引擎，无 TeX 写 PDF 1.7
-- weavon extract 提供 RAG 文本分块，weavon mcp/lsp 提供 MCP 与编辑器集成
-- 沙箱 WebAssembly 过滤器与 Python/Node.js 绑定
+- 单 8.68 MB 静态二进制，覆盖 52 输入/77 输出格式
+- 内置 PDF 引擎，无 TeX 依赖，支持 PDF/A-2u 与 PDF/UA-1
+- Pandoc 3.14 兼容模式：66,073/66,119 基线测试通过，Lua 5.4 API 100% 对齐
+- 提供 Rust 库、Python/Node/C ABI、GitHub Actions 与 ghcr 容器镜像
 
 ## 适用场景
 
-- 在现有 Pandoc/Quarto/R Markdown 流水线中原样替换转换命令
-- 从 Markdown 项目一键构建 PDF/EPUB/DOCX/HTML 书籍
-- 为 LLM RAG 流程提取文档文本分块
-- 在 CI 中统一安装并做文档 lint 与格式化
+- 把 Markdown 批量转成 HTML、Word、PDF，无需安装 TeX
+- 用 `--as-pandoc` 链接替换现有脚本中的 pandoc 命令
+- CI 中用 GitHub Actions 步骤或容器镜像做文档构建
+- 转换前用 `--loss-report`/`weavon audit` 检查会丢失的内容
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:开发者工具/文档处理
 
 ## 证据(README 行号)
 
-> L22: Run it as `pandoc` to use your existing scripts and filters in Pandoc 3.13
-> L39: - Extract text or chunks with `weavon extract`. Use `weavon redact` to remove
-> L37: - Connect tools through the Model Context Protocol with `weavon mcp`.
+> L20: Weavon converts Markdown, HTML, Word, LaTeX, and many other document formats.
+> L257: In native mode, a `.pdf` output file uses the embedded engine. The engine
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "weavon/weavon 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 153 --> 649
-    line [194, 608]
+    title "weavon/weavon 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 136 --> 832
+    line [194, 608, 774]
 ```
 
-2026-12-05 194 → 2026-12-06 608（+414）
+2026-12-05 194 → 2026-12-07 774（+580）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b27d966b7f91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `cdf79593a642` · [字段定义](../../DATASET.md)*

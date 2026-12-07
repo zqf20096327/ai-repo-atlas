@@ -1,6 +1,6 @@
 # SamuelFrost/super_projects
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/SamuelFrost/super_projects) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/SamuelFrost/super_projects) · 个人维护
 
 **面向开发团队与 AI agent 的容器化父目录开发环境模板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamuelFrost/super_projects 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-12", "2026-12-06"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    title "SamuelFrost/super_projects 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-12-07"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24, 24]
 ```
 
-2026-11-01 21 → 2026-12-06 24（+3）
+2026-11-02 22 → 2026-12-07 24（+2）
 
 
 ---

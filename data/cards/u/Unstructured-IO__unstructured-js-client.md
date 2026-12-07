@@ -45,12 +45,12 @@ Unstructured Platform API 的 JavaScript/TypeScript HTTP 客户端，覆盖 Part
 ```mermaid
 xychart-beta
     title "Unstructured-IO/unstructured-js-client 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-06 63 → 2026-12-06 63（+0）
+2026-11-07 63 → 2026-12-07 63（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # warmsum/deepseek-harness-python-tutorial
 
-⭐ 155 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/warmsum/deepseek-harness-python-tutorial) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/warmsum/deepseek-harness-python-tutorial) · 个人维护 · 中文 README
 
 **用 Python 从零实现 DeepSeek Harness 核心机制的 17 章中文教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "warmsum/deepseek-harness-python-tutorial 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-30", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 138 --> 156
-    line [139, 150, 151, 152, 153, 152, 153, 155, 155]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-30", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 138 --> 157
+    line [139, 150, 151, 152, 153, 152, 153, 155, 156]
 ```
 
-2026-11-06 139 → 2026-12-06 155（+16）
+2026-11-07 139 → 2026-12-07 156（+17）
 
 
 ---

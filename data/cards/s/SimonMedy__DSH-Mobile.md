@@ -1,6 +1,6 @@
 # SimonMedy/DSH-Mobile
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SimonMedy/DSH-Mobile) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SimonMedy/DSH-Mobile) · 个人维护
 
 **DeepSeek Harness Web UI 的非官方移动端 WebView 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SimonMedy/DSH-Mobile 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 16 --> 24
-    line [17, 19, 20, 21, 22, 23, 23]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 16 --> 25
+    line [17, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-11-06 17 → 2026-12-06 23（+6）
+2026-11-07 17 → 2026-12-07 24（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # aimacode/aima-python
 
-⭐ 8,900 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-python) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 8,901 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-python) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Python 实现集合：配套《人工智能：一种现代方法》学习**
 
@@ -46,12 +46,12 @@ Russell 与 Norvig 教材《Artificial Intelligence: A Modern Approach》第 4 �
 ```mermaid
 xychart-beta
     title "aimacode/aima-python 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 8892 --> 8901
-    line [8893, 8896, 8897, 8898, 8900, 8900]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 8892 --> 8902
+    line [8893, 8896, 8897, 8898, 8900, 8901]
 ```
 
-2026-11-30 8,893 → 2026-12-06 8,900（+7）
+2026-11-30 8,893 → 2026-12-07 8,901（+8）
 
 
 ---

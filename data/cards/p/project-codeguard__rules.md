@@ -1,6 +1,6 @@
 # project-codeguard/rules
 
-⭐ 428 · Python · NOASSERTION · 推送 2026-01-29 · [GitHub](https://github.com/project-codeguard/rules) · [官网](https://project-codeguard.org) · 组织维护
+⭐ 429 · Python · NOASSERTION · 推送 2026-01-29 · [GitHub](https://github.com/project-codeguard/rules) · [官网](https://project-codeguard.org) · 组织维护
 
 **面向 AI 编码工作流的安全规则框架，已移交 CoSAI 维护**
 
@@ -42,12 +42,12 @@ Project CodeGuard 是模型无关的安全框架与规则集，将默认安全�
 ```mermaid
 xychart-beta
     title "project-codeguard/rules 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-07"]
     y-axis "stars" 424 --> 431
-    line [425, 428, 430, 429, 428, 428]
+    line [425, 428, 430, 429, 428, 429]
 ```
 
-2026-11-06 425 → 2026-12-06 428（+3）
+2026-11-07 425 → 2026-12-07 429（+4）
 
 
 ---

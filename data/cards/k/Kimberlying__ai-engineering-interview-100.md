@@ -1,6 +1,6 @@
 # Kimberlying/ai-engineering-interview-100
 
-⭐ 117 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Kimberlying/ai-engineering-interview-100) · 个人维护 · 中文 README
+⭐ 118 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Kimberlying/ai-engineering-interview-100) · 个人维护 · 中文 README
 
 **AI 工程面试题手册：100 道生产实战题与 7 个端到端架构设计**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kimberlying/ai-engineering-interview-100 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 108 --> 118
-    line [109, 111, 112, 113, 114, 115, 116, 117]
+    title "Kimberlying/ai-engineering-interview-100 星数(近 9 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 108 --> 119
+    line [109, 111, 112, 113, 114, 115, 116, 117, 118]
 ```
 
-2026-11-16 109 → 2026-12-06 117（+8）
+2026-11-16 109 → 2026-12-07 118（+9）
 
 
 ---

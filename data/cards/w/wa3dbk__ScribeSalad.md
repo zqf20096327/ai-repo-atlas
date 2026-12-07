@@ -1,6 +1,6 @@
 # wa3dbk/ScribeSalad
 
-⭐ 90 · GPL-3.0 · 推送 2026-02-22 · [GitHub](https://github.com/wa3dbk/ScribeSalad) · 个人维护
+⭐ 91 · GPL-3.0 · 推送 2026-02-22 · [GitHub](https://github.com/wa3dbk/ScribeSalad) · 个人维护
 
 **94 万+条 YouTube 视频转录文本开放数据集，多语言多主题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wa3dbk/ScribeSalad 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-07"]
     y-axis "stars" 89 --> 92
-    line [90, 91, 90, 90]
+    line [90, 91, 90, 91]
 ```
 
-2026-11-06 90 → 2026-12-06 90（+0）
+2026-11-07 90 → 2026-12-07 91（+1）
 
 
 ---

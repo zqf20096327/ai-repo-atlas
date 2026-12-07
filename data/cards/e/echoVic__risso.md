@@ -1,6 +1,6 @@
 # echoVic/risso
 
-⭐ 521 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护 · 中文 README
+⭐ 521 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/echoVic/risso) · [官网](https://orcaagent.dev/) · 组织维护 · 中文 README
 
 **DeepSeek 原生的终端编码 agent，读码改码跑命令直至完成任务**
 
@@ -40,6 +40,18 @@
 > L10: Orca Agent is a DeepSeek-native coding agent for your terminal.
 > L12: Give Orca Agent a task and it reads code, edits files, runs commands, verifies the
 > L14: for interactive work or `orca exec` for scripts and CI. Orca is built in Rust,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "echoVic/risso 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 520 --> 522
+    line [521, 521]
+```
+
+2026-12-06 521 → 2026-12-07 521（+0）
 
 
 ---

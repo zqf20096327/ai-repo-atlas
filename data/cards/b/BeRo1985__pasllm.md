@@ -1,6 +1,6 @@
 # BeRo1985/pasllm
 
-⭐ 110 · Pascal · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/BeRo1985/pasllm) · 个人维护
+⭐ 110 · Pascal · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/BeRo1985/pasllm) · 个人维护
 
 **面向本地运行 LLM 的纯 Object Pascal 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BeRo1985/pasllm 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-07"]
     y-axis "stars" 105 --> 111
     line [106, 109, 110, 110]
 ```
 
-2026-11-06 106 → 2026-12-06 110（+4）
+2026-11-07 106 → 2026-12-07 110（+4）
 
 
 ---

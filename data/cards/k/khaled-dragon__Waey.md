@@ -1,6 +1,6 @@
 # khaled-dragon/Waey
 
-⭐ 17 · Rust · 推送 2026-10-17 · [GitHub](https://github.com/khaled-dragon/Waey) · [官网](https://waey-ai.vercel.app/) · 个人维护
+⭐ 18 · Rust · 推送 2026-12-06 · [GitHub](https://github.com/khaled-dragon/Waey) · [官网](https://waey-ai.vercel.app/) · 个人维护
 
 **屏幕感知 AI 桌面助手：随时向 LLM 提问当前屏幕内容**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khaled-dragon/Waey 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 9 --> 18
-    line [10, 16, 17, 17]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 9 --> 19
+    line [10, 16, 17, 18]
 ```
 
-2026-11-02 10 → 2026-12-06 17（+7）
+2026-11-02 10 → 2026-12-07 18（+8）
 
 
 ---

@@ -1,10 +1,10 @@
 # primaprashant/awesome-voice-typing
 
-⭐ 222 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
+⭐ 222 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
 
-**开源语音输入/语音转文字工具策展清单**
+**开源语音输入/语音转文字工具的策展清单**
 
-按桌面、移动与 CLI 场景收录约 50 个开源语音听写工具，逐条标注支持平台、运行模式（Local/Hybrid/Cloud）与底层 ASR 引擎（Whisper.cpp、Parakeet、SenseVoice 等），另含 30 天增长趋势表、Hacker News 讨论索引与相关语音识别引擎列表。收录范围限定开源听写类应用与键盘，闭源产品、会议机器人与独立语音 API 明确排除在外。
+面向桌面、移动与 CLI 场景的开源语音转文字工具聚合清单，按目录表格组织 50 个工具，标注平台、本地/云端模式、底层识别引擎与功能摘要；附 30 天热度榜、Hacker News 讨论汇总、推荐速查与相关识别引擎列表，并在 Scope 中明确排除闭源产品、会议机器人和独立语音 API。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 约 50 个工具按平台/模式（Local/Hybrid/Cloud）/引擎结构化编目
-- 30 天星标增长趋势表与 Hacker News 讨论索引
-- 收录中文离线识别工具 CapsWriter-Offline
-- 附 Whisper/Parakeet/Vosk 等相关 ASR 引擎项目列表
+- 50 个开源工具按平台/本地云模式/引擎分类编目
+- 30 天 Star 增长趋势榜与 HN 讨论汇总
+- 附 Whisper/whisper.cpp/Parakeet/Vosk 等识别引擎清单
+- MIT 许可并接受 PR
 
 ## 适用场景
 
-- 为自己的操作系统找开源离线语音输入方案
-- 对比各听写工具支持的本地 ASR 引擎与云后端
-- 关注隐私、需要本地转录的用户挑选工具
+- 为自己平台挑一个可离线使用的语音输入工具
+- 比较各工具支持的本地识别引擎（Whisper/Parakeet/SenseVoice 等）
+- 调研语音听写生态的开源项目
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `语音识别` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "primaprashant/awesome-voice-typing 星数(近 12 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07"]
     y-axis "stars" 206 --> 223
     line [207, 214, 215, 216, 217, 218, 219, 218, 220, 221, 222, 222]
 ```
 
-2026-11-06 207 → 2026-12-06 222（+15）
+2026-11-07 207 → 2026-12-07 222（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `98546703a0f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3c49bbd844c6` · [字段定义](../../DATASET.md)*

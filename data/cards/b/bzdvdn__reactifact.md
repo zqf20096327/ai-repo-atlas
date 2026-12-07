@@ -1,6 +1,6 @@
 # bzdvdn/reactifact
 
-⭐ 55 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
 
 **给 Python 开发者的类型化响应式 agent 运行时：以 artifact 为状态、可审计可重放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bzdvdn/reactifact 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-12-05 55 → 2026-12-06 55（+0）
+2026-12-05 55 → 2026-12-07 54（-1）
 
 
 ---

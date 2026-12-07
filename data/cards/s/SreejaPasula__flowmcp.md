@@ -1,6 +1,6 @@
 # SreejaPasula/flowmcp
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SreejaPasula/flowmcp) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/SreejaPasula/flowmcp) · 个人维护
 
 **5 行代码搭建 RAG+MCP+LLM 管线的 Python/Java 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SreejaPasula/flowmcp 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-25 3 → 2026-12-06 4（+1）
+2026-11-25 3 → 2026-12-07 4（+1）
 
 
 ---

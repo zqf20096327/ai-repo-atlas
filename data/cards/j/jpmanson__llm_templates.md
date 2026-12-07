@@ -44,12 +44,12 @@ Python 库 llm-templates，把带角色（user/assistant/system）的消息列�
 ```mermaid
 xychart-beta
     title "jpmanson/llm_templates 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-06 33 → 2026-12-06 33（+0）
+2026-11-07 33 → 2026-12-07 33（+0）
 
 
 ---

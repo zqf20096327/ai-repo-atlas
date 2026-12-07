@@ -1,6 +1,6 @@
 # svetlovtech/capsa
 
-⭐ 46 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
+⭐ 45 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
 **给 AI agent 的自托管记忆与知识库，经 MCP 供检索**
 
@@ -45,13 +45,13 @@ capsa 是自托管在 HelixDB 之上的 agent 记忆与知识库服务：以 OKF
 
 ```mermaid
 xychart-beta
-    title "svetlovtech/capsa 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    title "svetlovtech/capsa 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 43 --> 47
-    line [44, 45, 46]
+    line [44, 45, 46, 45]
 ```
 
-2026-12-04 44 → 2026-12-06 46（+2）
+2026-12-04 44 → 2026-12-07 45（+1）
 
 
 ---

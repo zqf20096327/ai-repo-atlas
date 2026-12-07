@@ -41,6 +41,18 @@
 > L3: **Run text, speech, and video models natively on your Mac. Pure C and Metal. No Python, PyTorch, or MLX in the infer
 > L5: Each model gets its own hand-written runtime: a fixed graph, memory-mapped weights, and Metal compute kernels shaped
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baryhuang/llm-in-mac 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-06 29 → 2026-12-07 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9a53eeb9dff0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Richard5087/taste-atlas
 
-⭐ 6 · HTML · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Richard5087/taste-atlas) · [官网](https://richard5087.github.io/taste-atlas/) · 个人维护 · 中文 README
+⭐ 47 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Richard5087/taste-atlas) · [官网](https://richard5087.github.io/taste-atlas/) · 个人维护 · 中文 README
 
 **跨 7 板块 21 领域 81 母题的人类审美与品味策展图谱**
 
@@ -41,6 +41,18 @@
 > L5: > 一份横跨 **7 大板块、21 个领域、81 个精选母题** 的人类之美起点图谱。
 > L24: - 仓库当前的初始条目全部诚实标注为 `curation_stage: "seed"`——它们是作者与 AI 协作梳理出的**冷启动坐标**，用来解决「甚至不知道人类在哪些遥远角落里留下过什么巅峰」的问题。
 > L52: 完整索引见 `atlas/index.json`，21 个领域各自独立成文件存放在 `atlas/` 目录下。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Richard5087/taste-atlas 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 51
+    line [6, 47]
+```
+
+2026-12-06 6 → 2026-12-07 47（+41）
 
 
 ---

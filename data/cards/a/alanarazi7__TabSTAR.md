@@ -1,6 +1,6 @@
 # alanarazi7/TabSTAR
 
-⭐ 93 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/alanarazi7/TabSTAR) · 组织维护
+⭐ 94 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/alanarazi7/TabSTAR) · 组织维护
 
 **表格+文本字段数据的基础模型，提供分类/回归预测**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "alanarazi7/TabSTAR 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-06 93 → 2026-12-06 93（+0）
+2026-11-07 93 → 2026-12-07 94（+1）
 
 
 ---

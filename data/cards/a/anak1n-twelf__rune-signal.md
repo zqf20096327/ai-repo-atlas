@@ -41,6 +41,18 @@ Signal 是 OpenCode Rune 宿主应用的插件，在 Home 会话列表上方与�
 > L21: - **Two slots.** `home.main` and `new-session.composer.after`; the rest of the shell is untouched.
 > L24: - **Official APIs only.** Sessions, Models, Server (local only), `Images.CreateSurface` and the plugin Store (contr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anak1n-twelf/rune-signal 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-06 8 → 2026-12-07 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4dddb283e54f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # feritzcan2/termloop
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/feritzcan2/termloop) · [官网](https://termloop.ai) · 个人维护
+⭐ 45 · Rust · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/feritzcan2/termloop) · [官网](https://termloop.ai) · 个人维护
 
 **让编码 Agent 并行协作的 AI 终端工作区**
 
@@ -47,12 +47,12 @@ TermLoop 是一个跨平台桌面工作区，在同一界面中并行运行 Clau
 ```mermaid
 xychart-beta
     title "feritzcan2/termloop 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 40 --> 45
-    line [41, 42, 43, 44, 44]
+    x-axis ["2026-11-07", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 40 --> 46
+    line [41, 42, 43, 44, 45]
 ```
 
-2026-11-06 41 → 2026-12-06 44（+3）
+2026-11-07 41 → 2026-12-07 45（+4）
 
 
 ---

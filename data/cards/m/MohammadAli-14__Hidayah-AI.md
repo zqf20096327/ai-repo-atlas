@@ -1,6 +1,6 @@
 # MohammadAli-14/Hidayah-AI
 
-⭐ 12 · Python · 推送 2026-12-05 · [GitHub](https://github.com/MohammadAli-14/Hidayah-AI) · [官网](https://hidayah-ai.streamlit.app/) · 个人维护
+⭐ 12 · Python · 推送 2026-12-06 · [GitHub](https://github.com/MohammadAli-14/Hidayah-AI) · [官网](https://hidayah-ai.streamlit.app/) · 个人维护
 
 **面向伊斯兰研究者的多语言经学问答与研究助手**
 
@@ -40,6 +40,18 @@
 > L13: - **Scholar AI + PDF RAG:** Intent-routed Q&A grounded in Quranic verses, uploaded Tafsir/Fiqh PDFs (FAISS), and Ta
 > L30: |`agents/scholar.py`|Response generation grounded in retrieved verses, PDF chunks, and search results|
 > L3: Multilingual Islamic research assistant built with Streamlit, Google Gemini, FAISS vector search over uploaded PDFs,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MohammadAli-14/Hidayah-AI 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-06 12 → 2026-12-07 12（+0）
 
 
 ---

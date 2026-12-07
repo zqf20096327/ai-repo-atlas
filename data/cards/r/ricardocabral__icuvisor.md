@@ -1,6 +1,6 @@
 # ricardocabral/icuvisor
 
-⭐ 43 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ricardocabral/icuvisor) · [官网](https://icuvisor.app/) · 个人维护
+⭐ 43 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ricardocabral/icuvisor) · [官网](https://icuvisor.app/) · 个人维护
 
 **为 intervals.icu 训练数据提供本地 MCP 服务器的 Go 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ricardocabral/icuvisor 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-03", "2026-12-07"]
     y-axis "stars" 40 --> 44
     line [42, 41, 42, 43, 43]
 ```
 
-2026-11-06 42 → 2026-12-06 43（+1）
+2026-11-07 42 → 2026-12-07 43（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # termdock/termdock-issues
 
-⭐ 160 · Shell · 推送 2026-11-28 · [GitHub](https://github.com/termdock/termdock-issues) · [官网](https://termdock.com) · 组织维护 · 中文 README
+⭐ 161 · Shell · 推送 2026-11-28 · [GitHub](https://github.com/termdock/termdock-issues) · [官网](https://termdock.com) · 组织维护 · 中文 README
 
 **给开发者的 AI 终端桌面应用：并排运行多个编程 Agent 并审查其改动**
 
@@ -47,12 +47,12 @@ Termdock 是一款 macOS/Windows 桌面应用，将终端模拟器、AI agent �
 ```mermaid
 xychart-beta
     title "termdock/termdock-issues 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 159 --> 161
-    line [160, 160]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 159 --> 162
+    line [160, 161]
 ```
 
-2026-11-06 160 → 2026-12-06 160（+0）
+2026-11-07 160 → 2026-12-07 161（+1）
 
 
 ---

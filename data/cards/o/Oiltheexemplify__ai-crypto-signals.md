@@ -1,6 +1,6 @@
 # Oiltheexemplify/ai-crypto-signals
 
-⭐ 180 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Oiltheexemplify/ai-crypto-signals) · 个人维护
+⭐ 177 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Oiltheexemplify/ai-crypto-signals) · 个人维护
 
 **Windows 加密货币交易信号应用与 Telegram 机器人**
 
@@ -40,6 +40,18 @@
 
 > L3: A Windows app and Telegram bot that sends trading signals for crypto. It reads price, volume and order book data, ru
 > L92: The model runs locally. There is no server that decides for you and no hidden change between sessions.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Oiltheexemplify/ai-crypto-signals 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 176 --> 181
+    line [180, 177]
+```
+
+2026-12-06 180 → 2026-12-07 177（-3）
 
 
 ---

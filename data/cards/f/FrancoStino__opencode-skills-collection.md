@@ -1,6 +1,6 @@
 # FrancoStino/opencode-skills-collection
 
-⭐ 94 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FrancoStino/opencode-skills-collection) · [官网](https://www.npmjs.com/package/opencode-skills-collection) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/FrancoStino/opencode-skills-collection) · [官网](https://www.npmjs.com/package/opencode-skills-collection) · 个人维护
 
 **OpenCode 插件：自动下载并同步 2400+ AI 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FrancoStino/opencode-skills-collection 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-23", "2026-12-05", "2026-12-07"]
     y-axis "stars" 86 --> 95
     line [87, 90, 92, 93, 94, 94]
 ```
 
-2026-11-06 87 → 2026-12-06 94（+7）
+2026-11-07 87 → 2026-12-07 94（+7）
 
 
 ---

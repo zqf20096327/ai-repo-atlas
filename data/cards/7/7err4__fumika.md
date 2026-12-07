@@ -1,6 +1,6 @@
 # 7err4/fumika
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/7err4/fumika) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地漫画/图像生成与 LoRA 训练工作室（NVIDIA PC）**
 
@@ -11,7 +11,7 @@ Fumika 是一个在自有 PC 上运行（Windows/Linux，NVIDIA GPU）的本地�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # LisonEvf/Kagent
 
-⭐ 3 · Python · 推送 2026-12-04 · [GitHub](https://github.com/LisonEvf/Kagent) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-06 · [GitHub](https://github.com/LisonEvf/Kagent) · 个人维护 · 中文 README
 
 **给 A 股短线交易者的可证伪决策工作台**
 
@@ -41,6 +41,18 @@
 > L93:         │  规则引擎（确定性）                       │
 > L98: - LLM **不决定**结构类型、不做阈值比较、不参与风控拦截
 > L114: **默认零配置即可运行**——不配 LLM 时走纯规则模板，所有判断、预案、风控、验证功能完整可用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LisonEvf/Kagent 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

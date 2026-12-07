@@ -1,6 +1,6 @@
 # changkun/wallfacer
 
-⭐ 115 · Go · MIT · 推送 2026-10-31 · [GitHub](https://github.com/changkun/wallfacer) · 个人维护
+⭐ 115 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/changkun/wallfacer) · 个人维护
 
 **本地运行的自主工程平台：协调 AI agent 完成聊天、规格、任务到代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "changkun/wallfacer 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 112 --> 116
     line [113, 115, 115]
 ```
 
-2026-11-06 113 → 2026-12-06 115（+2）
+2026-11-07 113 → 2026-12-07 115（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # GizClaw/flowcraft
 
-⭐ 410 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GizClaw/flowcraft) · [官网](https://gizclaw.github.io/flowcraft/) · 组织维护 · 中文 README
+⭐ 411 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GizClaw/flowcraft) · [官网](https://gizclaw.github.io/flowcraft/) · 组织维护 · 中文 README
 
 **Go 开发者构建 AI agent 的 SDK 平台：模型调用、工具、沙箱与声明式图**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "GizClaw/flowcraft 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-06"]
+    title "GizClaw/flowcraft 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-07"]
     y-axis "stars" 409 --> 415
-    line [413, 414, 410, 411, 410, 410]
+    line [414, 410, 411, 410, 411]
 ```
 
-2026-11-02 413 → 2026-12-06 410（-3）
+2026-11-06 414 → 2026-12-07 411（-3）
 
 
 ---

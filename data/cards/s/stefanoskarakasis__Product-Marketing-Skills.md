@@ -1,6 +1,6 @@
 # stefanoskarakasis/Product-Marketing-Skills
 
-⭐ 23 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/stefanoskarakasis/Product-Marketing-Skills) · [官网](https://stefanoskarakasis.substack.com/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/stefanoskarakasis/Product-Marketing-Skills) · [官网](https://stefanoskarakasis.substack.com/) · 个人维护
 
 **面向产品营销人员的 50 个 AI agent 技能合集（Claude Code）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "stefanoskarakasis/Product-Marketing-Skills 星数(近 11 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 10 --> 24
-    line [11, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+    title "stefanoskarakasis/Product-Marketing-Skills 星数(近 12 点)"
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 25
+    line [11, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-11-10 11 → 2026-12-06 23（+12）
+2026-11-10 11 → 2026-12-07 24（+13）
 
 
 ---

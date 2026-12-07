@@ -1,10 +1,10 @@
 # HKUDS/LightRAG
 
-⭐ 41,039 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HKUDS/LightRAG) · [官网](https://arxiv.org/abs/2410.05779) · 组织维护 · 中文 README
+⭐ 41,053 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HKUDS/LightRAG) · [官网](https://arxiv.org/abs/2410.05779) · 组织维护
 
-**给开发者用的图结构 RAG 框架：文档入库→知识图谱检索问答**
+**面向开发者的图结构 RAG 框架与服务端**
 
-来自 HKUDS 的检索增强生成框架：将文档解析、分块后抽取实体构建知识图谱，提供 naive/local/global/hybrid 等查询模式与重排序，输出带引用来源的回答；内置 API 服务器与 WebUI 支持文档插入、查询和图谱可视化。存储支持本地文件、PostgreSQL、Neo4j、MongoDB、OpenSearch 等；经 MinerU/Docling 集成多模态解析（RAG-Anything 已合并），并集成 RAGAS 评测与 Langfuse 追踪。部署方式包括 PyPI/uv、源码构建（WebUI 需 bun）与 Docker Compose，README 含共享网络部署的安全警告。
+香港大学数据智能实验室开源的检索增强生成框架：将文档解析、文本分块、基于 LLM 的实体关系抽取构建知识图谱，并提供 local/global/hybrid 等多种查询模式与 reranker。随附 lightrag-server（REST API + 预构建 WebUI），支持 PostgreSQL/Neo4j/MongoDB/OpenSearch/Milvus 等统一存储后端，集成 RAGAS 评测与 Langfuse 追踪，经 RAG-Anything/Merge 支持经 MinerU/Docling 的多模态文档解析。安装支持 PyPI、源码（uv + bun 构建 WebUI）与 Docker Compose。
 
 ## 筛选速览
 
@@ -27,40 +27,39 @@
 
 ## 能力要点
 
-- 基于知识图谱的索引与检索流程，支持 5 种文本分块策略（L14）
-- 角色化 LLM 配置：EXTRACT/QUERY/KEYWORDS/VLM 四角色独立设置
-- 存储后端可选本地文件、PostgreSQL、Neo4j、MongoDB、OpenSearch 等
-- lightrag-server 提供 WebUI 与 Ollama 兼容 API，支持引用溯源
+- 基于 LLM 抽取构建知识图谱的 RAG 索引与多种查询模式
+- lightrag-server 提供 REST API 与预构建 WebUI（端口 9621）
+- PostgreSQL/Neo4j/MongoDB/OpenSearch/Milvus 统一存储后端
+- 集成 RAGAS 评测与 Langfuse 追踪，支持经 MinerU/Docling 的多模态解析
 
 ## 适用场景
 
-- 把一批 PDF/Word 文档构建成可问答的知识库
-- 需要引用出处与文档可追溯性的企业知识问答
-- 用 Docker 在本地/内网自托管 RAG 服务
-- 用 RAGAS 评测并追踪 RAG 检索质量
+- 为企业文档库构建带引用溯源的知识图谱问答服务
+- 本地或离线部署 RAG 服务端并用 WebUI 管理与可视化知识
+- 需要替换不同 LLM、嵌入与存储后端的 RAG 管道搭建
 
 ## 场景标签
 
-`RAG` `知识图谱` `文档解析` `模型评测` · 领域:评测与运维
+`RAG` `知识图谱` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: # 🚀 LightRAG: Simple and Fast Retrieval-Augmented Generation
+> L13: - [2026.05]🎯[New Feature]: **Merge RagAnything into LightRAG**🎉. Multimodal content parsing and extraction via **Mi
+> L18: - [2025.11]🎯[New Feature]: Integrated **RAGAS for Evaluation** and **Langfuse for Tracing**. Updated the API to ret
 > L121: Open `http://localhost:9621/webui` for the WebUI. The interactive REST API docs are at `http://localhost:9621/docs
-> L43: ## Installation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HKUDS/LightRAG 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 40238 --> 41111
-    line [40310, 40608, 40641, 40661, 40673, 40687, 40693, 40708, 40722, 40746, 40761, 40777, 40792, 40805, 40815, 40836, 40867, 40891, 40909, 40923, 40941, 40967, 40993, 41012, 41029, 41039]
+    title "HKUDS/LightRAG 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 40236 --> 41127
+    line [40310, 40608, 40641, 40661, 40673, 40687, 40693, 40708, 40722, 40746, 40761, 40777, 40792, 40805, 40815, 40836, 40867, 40891, 40909, 40923, 40941, 40967, 40993, 41012, 41029, 41039, 41053]
 ```
 
-2026-11-06 40,310 → 2026-12-06 41,039（+729）
+2026-11-07 40,310 → 2026-12-07 41,053（+743）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `7cb255d72f13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e1d61b3bbce9` · [字段定义](../../DATASET.md)*

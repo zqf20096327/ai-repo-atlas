@@ -1,6 +1,6 @@
 # crestai-labs/feld
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/crestai-labs/feld) · 组织维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/crestai-labs/feld) · 组织维护 · 中文 README
 
 **为编码 agent 循环提供的控制平面：会话可见、可协调**
 
@@ -45,12 +45,12 @@ Feld 是一个与 harness 无关的 Agent Loop 控制平面，面向同时运行
 ```mermaid
 xychart-beta
     title "crestai-labs/feld 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-01 10 → 2026-12-06 10（+0）
+2026-11-02 10 → 2026-12-07 10（+0）
 
 
 ---

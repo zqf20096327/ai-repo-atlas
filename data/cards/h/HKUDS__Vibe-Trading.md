@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 39,707 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 39,751 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
-**个人量化交易 Agent：回测、研报与多市场交易工具**
+**个人量化交易 Agent：回测、研究与实盘工具的统一入口**
 
-Vibe-Trading 是面向个人交易者的 Python 交易 Agent 平台，通过 pip 安装后提供 CLI、REST API、Web 界面与 MCP 接口。功能覆盖回测（多市场股票与加密数据源）、Shadow Account 模拟账户、Research Lab 的 walk-forward 与成本研究、Options Lab 期权策略比较，以及通过约 20 个券商连接器接入实盘/模拟交易。Agent 内核支持可回放会话、上下文压缩与沙箱隔离执行生成的代码。
+以 Python 包发布的个人交易 Agent 平台，整合市场数据网关、回测引擎、Shadow Account、Research Lab（成本与 walk-forward 研究）、Options Lab 与 Alpha Zoo 因子基准，通过 CLI、REST API、MCP 与 Web 界面交付；Agent 内核以可回放的 thread.jsonl 记录会话，Swarm 任务在 macOS Seatbelt 或 Linux bwrap/Landlock 沙箱中运行，接入约 20 个券商连接器与多个行情数据源。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ Vibe-Trading 是面向个人交易者的 Python 交易 Agent 平台，通过 pip
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,16 @@ Vibe-Trading 是面向个人交易者的 Python 交易 Agent 平台，通过 pip
 
 ## 能力要点
 
-- 一套工具覆盖回测、研究、期权分析与券商连接（第 20 个连接器为 OpenAlgo 只读接入）
-- 可回放的 thread.jsonl 会话内核，支持 fork、压缩与重启恢复
-- 生成代码在 OS 沙箱（Seatbelt/bwrap/Landlock）下运行
-- 多市场数据源：Yahoo、Sina、CCXT、SEC EDGAR 等
+- pip 一条命令安装，提供 CLI、REST API、MCP 与 Web 多种使用方式
+- 会话以可回放的 thread.jsonl 保存，支持 fork、压缩与重启恢复
+- Swarm 与回测在 OS 沙箱（Seatbelt/bwrap/Landlock）下运行
+- 覆盖回测、期权、因子基准与 20 个券商连接器
 
 ## 适用场景
 
-- 对股票与加密策略做历史回测与 walk-forward 验证
-- 通过自然语言对话完成研究与交易分析
-- 用 Shadow Account 做模拟交易后再接入券商实盘
+- 对策略做历史回测与 walk-forward 验证
+- 用 Agent 对话方式研究行情与公司基本面数据
+- 通过模拟盘（paper-trade）验证策略后再接入券商
 
 ## 场景标签
 
@@ -46,20 +46,20 @@ Vibe-Trading 是面向个人交易者的 Python 交易 Agent 平台，通过 pip
 
 > L5:  Vibe-Trading: Your Personal Trading Agent
 > L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
-> L47:  pip install vibe-trading-ai
+> L63: - **2026-12-02** 🚀 **v0.1.20 released** (Release notes, `pip install -U vibe-trading-ai`): a rebuilt agent kernel —
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HKUDS/Vibe-Trading 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 36193 --> 40026
-    line [36512, 37890, 38000, 38056, 38110, 38164, 38227, 38314, 38387, 38442, 38489, 38542, 38612, 38648, 38699, 38740, 38924, 38992, 39077, 39182, 39310, 39397, 39486, 39564, 39620, 39707]
+    title "HKUDS/Vibe-Trading 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 36189 --> 40074
+    line [36512, 37890, 38000, 38056, 38110, 38164, 38227, 38314, 38387, 38442, 38489, 38542, 38612, 38648, 38699, 38740, 38924, 38992, 39077, 39182, 39310, 39397, 39486, 39564, 39620, 39707, 39751]
 ```
 
-2026-11-06 36,512 → 2026-12-06 39,707（+3,195）
+2026-11-07 36,512 → 2026-12-07 39,751（+3,239）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f74b480f3f16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `8f54d9f91564` · [字段定义](../../DATASET.md)*

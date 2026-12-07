@@ -1,6 +1,6 @@
 # alegauss/modelado
 
-⭐ 3 · C# · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/alegauss/modelado) · [官网](https://alegauss.com/modelado/) · 个人维护
+⭐ 4 · C# · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/alegauss/modelado) · [官网](https://alegauss.com/modelado/) · 个人维护
 
 **Windows 用户在本地把照片转成 3D 模型的 AI 应用**
 
@@ -46,12 +46,12 @@ Windows 桌面应用，把物体照片转成 3D 模型并编辑已有模型：3D
 ```mermaid
 xychart-beta
     title "alegauss/modelado 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-22", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-22 3 → 2026-12-06 3（+0）
+2026-11-22 3 → 2026-12-07 4（+1）
 
 
 ---

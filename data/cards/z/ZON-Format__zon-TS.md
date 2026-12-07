@@ -46,12 +46,12 @@ Zero Overhead Notation（ZON）是一种紧凑的数据序列化格式，以表�
 ```mermaid
 xychart-beta
     title "ZON-Format/zon-TS 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-06 51 → 2026-12-06 51（+0）
+2026-11-07 51 → 2026-12-07 51（+0）
 
 
 ---

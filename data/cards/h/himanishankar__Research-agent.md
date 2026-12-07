@@ -1,6 +1,6 @@
 # himanishankar/Research-agent
 
-⭐ 3 · Python · 推送 2026-12-04 · [GitHub](https://github.com/himanishankar/Research-agent) · 个人维护
+⭐ 4 · Python · 推送 2026-12-04 · [GitHub](https://github.com/himanishankar/Research-agent) · 个人维护
 
 **基于 Flask+Streamlit+Gemini 的深度研究问答助手**
 
@@ -40,6 +40,18 @@
 > L3: > AI-powered research assistant built with **Flask**, **Streamlit**, and **Google Gemini**.
 > L9: |🔬 **Deep Research**|Get comprehensive, structured research reports on any topic|
 > L87: - **AI**: Google Generative AI (Gemini)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "himanishankar/Research-agent 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-06 3 → 2026-12-07 4（+1）
 
 
 ---

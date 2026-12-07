@@ -1,6 +1,6 @@
 # paulfxyz/megamesh
 
-⭐ 16 · Shell · MIT · 推送 2026-11-24 · [GitHub](https://github.com/paulfxyz/megamesh) · [官网](https://megamesh.sh) · 个人维护
+⭐ 20 · Shell · MIT · 推送 2026-11-24 · [GitHub](https://github.com/paulfxyz/megamesh) · [官网](https://megamesh.sh) · 个人维护
 
 **把 1GB VPS 一键部署为自托管 WireGuard VPN 的脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "paulfxyz/megamesh 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-16", "2026-11-18", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 2 --> 17
-    line [3, 4, 6, 16, 16]
+    x-axis ["2026-11-07", "2026-11-16", "2026-11-18", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 2 --> 21
+    line [3, 4, 6, 16, 20]
 ```
 
-2026-11-06 3 → 2026-12-06 16（+13）
+2026-11-07 3 → 2026-12-07 20（+17）
 
 
 ---

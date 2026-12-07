@@ -1,10 +1,10 @@
 # RyanAlberts/best-of-Agent-Harnesses
 
-⭐ 1,678 · Python · CC-BY-SA-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/RyanAlberts/best-of-Agent-Harnesses) · [官网](https://ryanalberts.github.io/best-of-Agent-Harnesses/) · 个人维护
+⭐ 1,686 · Python · CC-BY-SA-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/RyanAlberts/best-of-Agent-Harnesses) · [官网](https://ryanalberts.github.io/best-of-Agent-Harnesses/) · 个人维护
 
-**187 个 AI agent harness 的每周更新排名清单与配套技能/模板**
+**AI agent harness 排名清单：按周更新 187 个项目并提供选型工具**
 
-一份策展型 awesome-list：按 harness 关注点（环境、编排、生命周期、护栏）与 stars/活跃度对 187 个 agent harness 排名，每周日重新打分，并提供可搜索站点（按能力、自治度、恢复力过滤）。附 AGENTS.md 模板、Python 最小 harness 示例、分步 playbook，以及 10 个可安装技能用于检测用户自己的 agent 配置（可达文件、声明核验、token 开销）。仓库内置 MCP server（recommend/pick_harness）供 agent 查询选型。
+按周重新评分的 agent harness（运行时环境）编目清单，收录 187 个项目并按 harness 相关关注点（环境、编排、生命周期、护栏）与 stars/活跃度排序。除清单本身外，提供可检索站点、按能力/自治度/恢复力过滤、选型指南与对 decision 页面、复制即用的模板（AGENTS.md、约 180 行 Python 最小 harness）、分步 playbook，以及 10 个可安装技能用于检查自己的 agent 设置。另提供 MCP server（recommend、pick_harness 等）与 llms.txt/JSON，供 agent 查询选型。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 187 个 agent harness 排名清单，每周重新打分
-- MCP server 提供 recommend/pick_harness 选型查询，另附 llms.txt 与 JSON
-- 10 个可安装技能：检测 agent 可达范围、核验声明、分析 token 开销
-- AGENTS.md 通用模板与约 180 行 Python 最小 harness 示例
+- 187 个 harness 项目每周重新评分排名
+- MCP server 与 llms.txt/JSON 供 agent 调用 recommend/pick_harness
+- 10 个可安装技能：检查指令文件加载、护栏、可达文件、token 花费、tests pass 声明等
+- 模板与 playbook：AGENTS.md 通用文件与约 180 行 Python 最小 harness
 
 ## 适用场景
 
-- 为自己的模型和任务挑选合适的 agent harness
-- 检测自己仓库里 coding agent 实际加载了哪些指令文件
-- 审计 agent 会话的 token/费用去向与失效规则
-- 为团队整理统一的 AGENTS.md 项目说明文件
+- 为我的模型和任务挑选匹配的 agent harness
+- 检查我的 coding agent 是否真的通过测试、读了哪些指令文件
+- 分析 agent 会话日志找出 token 花费高的习惯
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3:  🏆&nbsp; Curated list of AI agent harnesses, orchestration frameworks, and harness techniques for reliable agentic s
-> L11:  🧩 Skills : 10 installable skills that check your own agent setup, including what it can reach, what it claims, and
 > L13:  🤖 Agents can query this list — an MCP server (<code>recommend</code>, <code>pick_harness</code>, …), llms.txt &amp
+> L23: Better models make harnesses more important: more capabilities mean more failure modes, and production needs retry 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "RyanAlberts/best-of-Agent-Harnesses 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 1318 --> 1710
-    line [1350, 1475, 1495, 1504, 1512, 1516, 1518, 1523, 1533, 1544, 1555, 1564, 1569, 1579, 1586, 1598, 1620, 1624, 1627, 1630, 1633, 1641, 1657, 1667, 1674, 1678]
+    title "RyanAlberts/best-of-Agent-Harnesses 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 1317 --> 1719
+    line [1350, 1475, 1495, 1504, 1512, 1516, 1518, 1523, 1533, 1544, 1555, 1564, 1569, 1579, 1586, 1598, 1620, 1624, 1627, 1630, 1633, 1641, 1657, 1667, 1674, 1678, 1686]
 ```
 
-2026-11-06 1,350 → 2026-12-06 1,678（+328）
+2026-11-07 1,350 → 2026-12-07 1,686（+336）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `33f2c4692fa5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `279b5f599f1a` · [字段定义](../../DATASET.md)*

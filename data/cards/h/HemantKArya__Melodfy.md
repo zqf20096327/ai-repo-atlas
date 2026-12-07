@@ -1,6 +1,6 @@
 # HemantKArya/Melodfy
 
-⭐ 134 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/HemantKArya/Melodfy) · [官网](https://melodfy.bloomeex.org) · 个人维护
+⭐ 135 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/HemantKArya/Melodfy) · [官网](https://melodfy.bloomeex.org) · 个人维护
 
 **给音乐制作者的本地钢琴录音转 MIDI 桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HemantKArya/Melodfy 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
-    y-axis "stars" 133 --> 135
-    line [134, 134]
+    x-axis ["2026-12-02", "2026-12-07"]
+    y-axis "stars" 133 --> 136
+    line [134, 135]
 ```
 
-2026-12-02 134 → 2026-12-06 134（+0）
+2026-12-02 134 → 2026-12-07 135（+1）
 
 
 ---

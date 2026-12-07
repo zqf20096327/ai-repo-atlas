@@ -1,6 +1,6 @@
 # skypitcher/risk_aware_marl
 
-⭐ 27 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/skypitcher/risk_aware_marl) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/skypitcher/risk_aware_marl) · 个人维护
 
 **超密集 LEO 卫星网络的风险感知多智能体强化学习路由框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skypitcher/risk_aware_marl 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-06 27 → 2026-12-06 27（+0）
+2026-11-07 27 → 2026-12-07 28（+1）
 
 
 ---

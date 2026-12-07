@@ -1,6 +1,6 @@
 # goosehouse-llc/redde
 
-⭐ 125 · Swift · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/goosehouse-llc/redde) · [官网](https://redde.goosehouse.org) · 组织维护
+⭐ 125 · Swift · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/goosehouse-llc/redde) · [官网](https://redde.goosehouse.org) · 组织维护
 
 **iPhone/iPad/CarPlay 上的 Hermes AI 代理客户端，兼容 OpenAI 格式模型服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "goosehouse-llc/redde 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-06"]
+    title "goosehouse-llc/redde 星数(近 12 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 84 --> 128
-    line [87, 114, 116, 117, 118, 119, 122, 124, 125, 124, 125]
+    line [87, 114, 116, 117, 118, 119, 122, 124, 125, 124, 125, 125]
 ```
 
-2026-11-06 87 → 2026-12-06 125（+38）
+2026-11-07 87 → 2026-12-07 125（+38）
 
 
 ---

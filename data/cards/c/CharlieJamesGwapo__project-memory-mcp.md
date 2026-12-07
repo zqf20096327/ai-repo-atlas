@@ -42,6 +42,18 @@
 > L46: hosted service. Your AI client supplies the model and any code tools or agents.
 > L54: 2. Connect the executable as a local stdio MCP server. Use absolute paths and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CharlieJamesGwapo/project-memory-mcp 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `1dfaa5c06f2f` · [字段定义](../../DATASET.md)*

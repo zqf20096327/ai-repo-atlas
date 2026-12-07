@@ -1,6 +1,6 @@
 # SyntheticAutonomicMind/SAM
 
-⭐ 133 · Swift · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/SyntheticAutonomicMind/SAM) · 个人维护
+⭐ 133 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/SyntheticAutonomicMind/SAM) · 个人维护
 
 **给非开发者的本地优先 macOS AI 助手：文档问答/研究/图像/语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SyntheticAutonomicMind/SAM 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-19", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-19", "2026-11-26", "2026-12-07"]
     y-axis "stars" 131 --> 135
     line [132, 133, 134, 133, 133]
 ```
 
-2026-11-06 132 → 2026-12-06 133（+1）
+2026-11-07 132 → 2026-12-07 133（+1）
 
 
 ---

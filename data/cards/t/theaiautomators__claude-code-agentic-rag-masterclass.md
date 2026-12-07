@@ -1,6 +1,6 @@
 # theaiautomators/claude-code-agentic-rag-masterclass
 
-⭐ 199 · 推送 2026-01-29 · [GitHub](https://github.com/theaiautomators/claude-code-agentic-rag-masterclass) · [官网](https://www.theaiautomators.com/) · 组织维护
+⭐ 200 · 推送 2026-01-29 · [GitHub](https://github.com/theaiautomators/claude-code-agentic-rag-masterclass) · [官网](https://www.theaiautomators.com/) · 组织维护
 
 **与 Claude Code 协作从零构建 RAG 应用的 8 模块视频课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theaiautomators/claude-code-agentic-rag-masterclass 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 193 --> 200
-    line [194, 197, 198, 199, 199]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 193 --> 201
+    line [194, 197, 198, 199, 200]
 ```
 
-2026-11-06 194 → 2026-12-06 199（+5）
+2026-11-07 194 → 2026-12-07 200（+6）
 
 
 ---

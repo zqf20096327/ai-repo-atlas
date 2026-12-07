@@ -1,6 +1,6 @@
 # ShivamKR12/EW-SmartScan
 
-⭐ 3 · Python · 推送 2026-10-21 · [GitHub](https://github.com/ShivamKR12/EW-SmartScan) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **电子战/信号情报原型：模拟射频信号并做威胁分级与调度**
 

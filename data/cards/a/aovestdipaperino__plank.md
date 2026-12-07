@@ -1,6 +1,6 @@
 # aovestdipaperino/plank
 
-⭐ 38 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aovestdipaperino/plank) · [官网](https://plank-agent.dev) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aovestdipaperino/plank) · [官网](https://plank-agent.dev) · 个人维护
 
 **macOS 本地运行 DeepSeek 等模型的终端编程 agent**
 
@@ -46,12 +46,12 @@ Rust 编写的交互式编程 agent，提供 Ratatui 全屏 TUI、终端 REPL �
 ```mermaid
 xychart-beta
     title "aovestdipaperino/plank 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-20", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-20", "2026-12-03", "2026-12-07"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 38]
 ```
 
-2026-11-06 36 → 2026-12-06 38（+2）
+2026-11-07 36 → 2026-12-07 38（+2）
 
 
 ---

@@ -42,13 +42,13 @@ Microsoft 维护的动手实验（lab）仓库，教授如何基于 Microsoft Fo
 
 ```mermaid
 xychart-beta
-    title "microsoft/TWL300-AI-Apps-and-agents 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
+    title "microsoft/TWL300-AI-Apps-and-agents 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-07"]
     y-axis "stars" 45 --> 49
-    line [47, 46, 47, 48, 48]
+    line [46, 47, 48, 48]
 ```
 
-2026-11-02 47 → 2026-12-06 48（+1）
+2026-11-06 46 → 2026-12-07 48（+2）
 
 
 ---

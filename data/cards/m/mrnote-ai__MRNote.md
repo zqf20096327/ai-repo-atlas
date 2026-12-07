@@ -1,6 +1,6 @@
 # mrnote-ai/MRNote
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) · 组织维护
+⭐ 150 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) · 组织维护
 
 **面向个人与团队的 AI 一体化工作区：写作、画布与 Office 文件编辑合一**
 
@@ -41,6 +41,18 @@ MRNote 是建立在开源编辑器之上的工作区，整合笔记本、无限�
 > L41: MRNote is an all-in-one AI workspace, built on open-source editors, for the building blocks of real work: notes and
 > L59: - Select or circle what you mean and say what you want: the AI edits paragraphs, cells, formulas, shapes and slides
 > L73: Claude, ChatGPT, Cursor, Codex, VS Code and any other MCP client can create, open, edit, read back, picture and exp
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrnote-ai/MRNote 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 0 --> 164
+    line [3, 150]
+```
+
+2026-12-06 3 → 2026-12-07 150（+147）
 
 
 ---

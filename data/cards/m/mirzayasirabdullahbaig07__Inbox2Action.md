@@ -45,12 +45,12 @@ All Things Agentic Hackathon Taskmaster Track 的参赛作品，部署在 Stream
 ```mermaid
 xychart-beta
     title "mirzayasirabdullahbaig07/Inbox2Action 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-12-07"]
     y-axis "stars" 22 --> 27
     line [23, 26, 25, 25]
 ```
 
-2026-11-06 23 → 2026-12-06 25（+2）
+2026-11-07 23 → 2026-12-07 25（+2）
 
 
 ---

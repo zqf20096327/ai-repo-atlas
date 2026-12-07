@@ -1,6 +1,6 @@
 # woniu9524/open-web-bridge
 
-⭐ 116 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/woniu9524/open-web-bridge) · [官网](https://www.npmjs.com/package/open-web-bridge) · 个人维护 · 中文 README
+⭐ 117 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/woniu9524/open-web-bridge) · [官网](https://www.npmjs.com/package/open-web-bridge) · 个人维护 · 中文 README
 
 **让任意 AI agent 驱动你真实 Chrome 的 CLI 桥接工具**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "woniu9524/open-web-bridge 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 113 --> 117
-    line [114, 115, 116]
+    title "woniu9524/open-web-bridge 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-12-02", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 113 --> 118
+    line [114, 115, 116, 117]
 ```
 
-2026-11-06 114 → 2026-12-06 116（+2）
+2026-11-07 114 → 2026-12-07 117（+3）
 
 
 ---

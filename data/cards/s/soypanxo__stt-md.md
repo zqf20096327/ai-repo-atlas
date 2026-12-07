@@ -1,6 +1,6 @@
 # soypanxo/stt-md
 
-⭐ 12 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/soypanxo/stt-md) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/soypanxo/stt-md) · 个人维护
 
 **给会议与口述用户的本地转写加摘要笔记应用**
 
@@ -46,12 +46,12 @@ macOS 菜单栏应用（Windows 11 64 位支持会议功能），将会议录音
 ```mermaid
 xychart-beta
     title "soypanxo/stt-md 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-05 12 → 2026-12-06 12（+0）
+2026-12-05 12 → 2026-12-07 13（+1）
 
 
 ---

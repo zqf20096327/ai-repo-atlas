@@ -1,6 +1,6 @@
 # slrbl/Intrusion-and-anomaly-detection-with-machine-learning
 
-⭐ 175 · Ruby · MIT · 推送 2026-10-29 · [GitHub](https://github.com/slrbl/Intrusion-and-anomaly-detection-with-machine-learning) · 个人维护
+⭐ 176 · Ruby · MIT · 推送 2026-10-29 · [GitHub](https://github.com/slrbl/Intrusion-and-anomaly-detection-with-machine-learning) · 个人维护
 
 **给 SOC 团队做应用日志攻击检测与 LLM 分析的工具**
 
@@ -47,12 +47,12 @@ Webhawk 是一个面向安全运营的日志攻击检测工具：将原始日志
 ```mermaid
 xychart-beta
     title "slrbl/Intrusion-and-anomaly-detection-with-machine-learning 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 173 --> 176
-    line [174, 175, 175]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 173 --> 177
+    line [174, 175, 176]
 ```
 
-2026-11-06 174 → 2026-12-06 175（+1）
+2026-11-07 174 → 2026-12-07 176（+2）
 
 
 ---

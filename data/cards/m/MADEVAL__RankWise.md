@@ -1,6 +1,6 @@
 # MADEVAL/RankWise
 
-⭐ 49 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MADEVAL/RankWise) · [官网](https://www.skills.sh/madeval/rankwise) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MADEVAL/RankWise) · [官网](https://www.skills.sh/madeval/rankwise) · 个人维护
 
 **面向内容创作者的 LLM 提示词系统：生成与审计 SEO 内容**
 
@@ -46,12 +46,12 @@ RankWise 是一份可加载到任意 LLM 的 SKILL.md 提示词系统，将模�
 ```mermaid
 xychart-beta
     title "MADEVAL/RankWise 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-22", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-22", "2026-12-07"]
     y-axis "stars" 29 --> 50
-    line [30, 37, 40, 42, 47, 48, 49, 49]
+    line [30, 37, 40, 42, 47, 48, 49, 48]
 ```
 
-2026-11-06 30 → 2026-12-06 49（+19）
+2026-11-07 30 → 2026-12-07 48（+18）
 
 
 ---

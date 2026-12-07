@@ -1,6 +1,6 @@
 # c-dyang/night-watch
 
-⭐ 3 · HTML · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/c-dyang/night-watch) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **无人值守个人 agent 服务器的技术架构白皮书（中英双语）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

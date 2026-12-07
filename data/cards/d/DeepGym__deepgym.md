@@ -1,6 +1,6 @@
 # DeepGym/deepgym
 
-⭐ 83 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
+⭐ 83 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
 **构建可验证奖励的 RL 环境库并记录 agent 轨迹**
 
@@ -46,13 +46,13 @@ Python 库，面向构建 gym 与轨迹数据集的团队和在其上训练模�
 
 ```mermaid
 xychart-beta
-    title "DeepGym/deepgym 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-06"]
+    title "DeepGym/deepgym 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 16 --> 89
-    line [38, 26, 25, 22, 76, 82, 83]
+    line [38, 26, 25, 22, 76, 82, 83, 83]
 ```
 
-2026-11-06 38 → 2026-12-06 83（+45）
+2026-11-07 38 → 2026-12-07 83（+45）
 
 
 ---

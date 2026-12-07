@@ -1,6 +1,6 @@
 # L-X-T/ng-agentic
 
-⭐ 13 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/L-X-T/ng-agentic) · [官网](https://agentic-software.io/agentic) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/L-X-T/ng-agentic) · [官网](https://agentic-software.io/agentic) · 个人维护
 
 **为 Angular 开发者提供 AI 编码就绪的工作区脚手架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "L-X-T/ng-agentic 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-26", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-26", "2026-12-04", "2026-12-07"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-01 11 → 2026-12-06 13（+2）
+2026-11-02 11 → 2026-12-07 13（+2）
 
 
 ---

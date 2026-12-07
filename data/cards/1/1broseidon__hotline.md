@@ -1,6 +1,6 @@
 # 1broseidon/hotline
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/1broseidon/hotline) · [官网](https://hotline.dev) · 个人维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/1broseidon/hotline) · [官网](https://hotline.dev) · 个人维护
 
 **自托管的多 AI agent 协作房间，桌面端+手机端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "1broseidon/hotline 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 25
-    line [11, 15, 16, 17, 18, 20, 23, 24]
+    title "1broseidon/hotline 星数(近 9 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 26
+    line [11, 15, 16, 17, 18, 20, 23, 24, 25]
 ```
 
-2026-11-06 11 → 2026-12-06 24（+13）
+2026-11-07 11 → 2026-12-07 25（+14）
 
 
 ---

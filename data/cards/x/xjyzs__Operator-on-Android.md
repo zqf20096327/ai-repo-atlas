@@ -1,6 +1,6 @@
 # xjyzs/Operator-on-Android
 
-⭐ 35 · Kotlin · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xjyzs/Operator-on-Android) · [官网](https://self.xjyzs.tech/Operator-on-Android/) · 个人维护 · 中文 README
+⭐ 35 · Kotlin · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xjyzs/Operator-on-Android) · [官网](https://self.xjyzs.tech/Operator-on-Android/) · 个人维护 · 中文 README
 
 **安卓端侧 AI Agent：用视觉语言模型直接操作手机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xjyzs/Operator-on-Android 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-13", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-13", "2026-11-29", "2026-12-07"]
     y-axis "stars" 32 --> 37
     line [33, 35, 36, 35, 35]
 ```
 
-2026-11-06 33 → 2026-12-06 35（+2）
+2026-11-07 33 → 2026-12-07 35（+2）
 
 
 ---

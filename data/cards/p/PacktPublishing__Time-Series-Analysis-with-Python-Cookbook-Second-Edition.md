@@ -1,6 +1,6 @@
 # PacktPublishing/Time-Series-Analysis-with-Python-Cookbook-Second-Edition
 
-⭐ 86 · Jupyter Notebook · MIT · 推送 2026-02-12 · [GitHub](https://github.com/PacktPublishing/Time-Series-Analysis-with-Python-Cookbook-Second-Edition) · 组织维护
+⭐ 87 · Jupyter Notebook · MIT · 推送 2026-02-12 · [GitHub](https://github.com/PacktPublishing/Time-Series-Analysis-with-Python-Cookbook-Second-Edition) · 组织维护
 
 **Python 时间序列分析 cookbook 配套代码库（16 章）**
 
@@ -46,12 +46,12 @@ Packt 出版的《Time Series Analysis with Python Cookbook, Second Edition》�
 ```mermaid
 xychart-beta
     title "PacktPublishing/Time-Series-Analysis-with-Python-Cookbook-Second-Edition 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 85 --> 87
-    line [86, 86]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 85 --> 88
+    line [86, 87]
 ```
 
-2026-11-06 86 → 2026-12-06 86（+0）
+2026-11-07 86 → 2026-12-07 87（+1）
 
 
 ---

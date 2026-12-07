@@ -1,6 +1,6 @@
 # openfabric-systems/simllm
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/openfabric-systems/simllm) · [官网](https://openfabric-simllm-codex.yifenwan.chatgpt.site) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/openfabric-systems/simllm) · [官网](https://openfabric-simllm-codex.yifenwan.chatgpt.site) · 组织维护
 
 **面向 LLM 部署的包级网络仿真器：购硬件前预测 TTFT/TPOT**
 
@@ -47,12 +47,12 @@ SimLLM 在购置或预留硬件前预测大规模 LLM 部署的推理性能指�
 ```mermaid
 xychart-beta
     title "openfabric-systems/simllm 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 50 --> 54
+    line [51, 52, 53]
 ```
 
-2026-11-06 51 → 2026-12-06 52（+1）
+2026-11-07 51 → 2026-12-07 53（+2）
 
 
 ---

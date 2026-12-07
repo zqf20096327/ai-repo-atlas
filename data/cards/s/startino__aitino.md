@@ -1,6 +1,6 @@
 # startino/aitino
 
-⭐ 91 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/startino/aitino) · [官网](https://aiti.no/) · 组织维护
+⭐ 91 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/startino/aitino) · [官网](https://aiti.no/) · 组织维护
 
 **构建 AI Agent 团队以自动化高层任务的开源平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "startino/aitino 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-19", "2026-12-07"]
     y-axis "stars" 90 --> 93
     line [92, 91, 91]
 ```
 
-2026-11-06 92 → 2026-12-06 91（-1）
+2026-11-07 92 → 2026-12-07 91（-1）
 
 
 ---

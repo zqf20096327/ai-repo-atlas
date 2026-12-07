@@ -45,13 +45,13 @@ Fabric Minecraft 模组加本地服务：放置方块即在自己 PC 上开启 H
 
 ```mermaid
 xychart-beta
-    title "omoresearch/omo-space 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 12 --> 22
-    line [13, 15, 21, 21]
+    title "omoresearch/omo-space 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 14 --> 22
+    line [15, 21, 21]
 ```
 
-2026-11-01 13 → 2026-12-06 21（+8）
+2026-11-02 15 → 2026-12-07 21（+6）
 
 
 ---

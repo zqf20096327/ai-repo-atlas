@@ -46,12 +46,12 @@ Relataly.com 技术文章配套的 Jupyter notebook 集合，覆盖应用机器�
 ```mermaid
 xychart-beta
     title "flo7up/relataly-public-python-tutorials 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 163 --> 165
     line [164, 164]
 ```
 
-2026-11-06 164 → 2026-12-06 164（+0）
+2026-11-07 164 → 2026-12-07 164（+0）
 
 
 ---

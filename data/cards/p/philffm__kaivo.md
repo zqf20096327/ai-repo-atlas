@@ -1,6 +1,6 @@
 # philffm/kaivo
 
-⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/philffm/kaivo) · [官网](http://kaivo.byphil.eu/) · 个人维护
+⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/philffm/kaivo) · [官网](http://kaivo.byphil.eu/) · 个人维护
 
 **浏览器阅读助手：本地或自选模型总结网页/PDF/YouTube**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "philffm/kaivo 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-07"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-25 25 → 2026-12-06 26（+1）
+2026-11-25 25 → 2026-12-07 26（+1）
 
 
 ---

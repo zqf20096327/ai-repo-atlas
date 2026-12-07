@@ -1,6 +1,6 @@
 # zellige-ai/basinkv
 
-⭐ 204 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
+⭐ 210 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
 
 **为 llama.cpp/SGLang/vLLM 提供有界显存的稀疏 KV 缓存卸载**
 
@@ -45,13 +45,13 @@ BasinKV 是 Zellige 的开源实现，扩展 OasisKV 前瞻预取架构：将长
 
 ```mermaid
 xychart-beta
-    title "zellige-ai/basinkv 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 165 --> 207
-    line [168, 194, 204]
+    title "zellige-ai/basinkv 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 164 --> 214
+    line [168, 194, 204, 210]
 ```
 
-2026-12-04 168 → 2026-12-06 204（+36）
+2026-12-04 168 → 2026-12-07 210（+42）
 
 
 ---

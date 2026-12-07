@@ -1,6 +1,6 @@
 # react-minecraft/plugin
 
-⭐ 3 · Java · MIT · 推送 2026-12-05 · [GitHub](https://github.com/react-minecraft/plugin) · [官网](https://www.react-ac.space) · 组织维护
+⭐ 3 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/react-minecraft/plugin) · [官网](https://www.react-ac.space) · 组织维护
 
 **Minecraft 服务器反作弊插件：用 AI 转向分析检测瞄准作弊**
 
@@ -40,6 +40,18 @@
 > L3:  Защита основанная на AI аналитике поворотов
 > L78: Модели и подключение к React живут не в плагине, а в RCP (Runtime Communication Protocol).
 > L113: - Суть плагина в том, что он лишь отправляет запросы на внешний настроенный сайт, вы можете использовать наш
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "react-minecraft/plugin 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Confluent 官方快速上手仓库，包含四个动手实验：MCP 工具调用
 ```mermaid
 xychart-beta
     title "confluentinc/quickstart-streaming-agents 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-06 91 → 2026-12-06 91（+0）
+2026-11-07 91 → 2026-12-07 91（+0）
 
 
 ---

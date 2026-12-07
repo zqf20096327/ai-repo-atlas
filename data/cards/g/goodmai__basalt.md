@@ -1,6 +1,6 @@
 # goodmai/basalt
 
-⭐ 11 · Swift · MIT · 推送 2026-12-05 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 组织维护
+⭐ 11 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 组织维护
 
 **把 Mac 变成本地 LLM 服务器的 Swift 推理服务**
 
@@ -40,6 +40,18 @@
 > L5: > Serve, train, quantize, compose and dissect open LLMs, neural TTS, ASR, OCR and vision models (plus image/video/TT
 > L42: **Five things in one repo:** a local inference server your tools already know how to talk to, LoRA distillation and
 > L105: - **Claude Code on your own GPU in one line.** `ANTHROPIC_BASE_URL=http://localhost:8080 ANTHROPIC_AUTH_TOKEN=loca
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "goodmai/basalt 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-06 11 → 2026-12-07 11（+0）
 
 
 ---

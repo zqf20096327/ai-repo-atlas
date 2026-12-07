@@ -1,6 +1,6 @@
 # KeyanHu-git/IDGBR
 
-⭐ 43 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-02 · [GitHub](https://github.com/KeyanHu-git/IDGBR) · 组织维护 · 中文 README
+⭐ 44 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-02 · [GitHub](https://github.com/KeyanHu-git/IDGBR) · 组织维护 · 中文 README
 
 **遥感语义分割边界精化方法 IDGBR 的官方实现（TPAMI 2026）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KeyanHu-git/IDGBR 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-06 43 → 2026-12-06 43（+0）
+2026-11-07 43 → 2026-12-07 44（+1）
 
 
 ---

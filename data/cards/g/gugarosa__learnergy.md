@@ -1,6 +1,6 @@
 # gugarosa/learnergy
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/gugarosa/learnergy) · [官网](https://learnergy.readthedocs.io) · 个人维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gugarosa/learnergy) · [官网](https://learnergy.readthedocs.io) · 个人维护
 
 **基于 PyTorch 的 RBM/DBN 能量基模型 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gugarosa/learnergy 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-06 74 → 2026-12-06 74（+0）
+2026-11-07 74 → 2026-12-07 74（+0）
 
 
 ---

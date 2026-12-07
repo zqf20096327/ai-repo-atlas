@@ -1,6 +1,6 @@
 # FootprintAI/Containarium
 
-⭐ 321 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/FootprintAI/Containarium) · [官网](https://containarium.dev) · 组织维护
+⭐ 321 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/FootprintAI/Containarium) · [官网](https://containarium.dev) · 组织维护
 
 **为 AI agent 提供持久隔离沙箱的自托管运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FootprintAI/Containarium 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07"]
     y-axis "stars" 309 --> 322
     line [310, 317, 318, 319, 320, 321, 321]
 ```
 
-2026-11-06 310 → 2026-12-06 321（+11）
+2026-11-07 310 → 2026-12-07 321（+11）
 
 
 ---

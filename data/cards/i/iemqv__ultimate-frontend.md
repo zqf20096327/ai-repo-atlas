@@ -1,6 +1,6 @@
 # iemqv/ultimate-frontend
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/iemqv/ultimate-frontend) · [官网](https://www.npmjs.com/package/ultimate-frontend) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/iemqv/ultimate-frontend) · [官网](https://www.npmjs.com/package/ultimate-frontend) · 个人维护
 
 **给编码 agent 装的前端技能：设计、修 UI、验证可用性**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iemqv/ultimate-frontend 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 3 --> 8
-    line [4, 7, 7]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 3 --> 9
+    line [4, 7, 8]
 ```
 
-2026-11-28 4 → 2026-12-06 7（+3）
+2026-11-28 4 → 2026-12-07 8（+4）
 
 
 ---

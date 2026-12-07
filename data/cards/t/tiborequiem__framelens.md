@@ -1,6 +1,6 @@
 # tiborequiem/framelens
 
-⭐ 6 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/tiborequiem/framelens) · 个人维护
+⭐ 36 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/tiborequiem/framelens) · 个人维护
 
 **逐句检测新闻媒体偏见的可解释机器学习工作台**
 
@@ -40,6 +40,18 @@
 > L10: FrameLens is an **explainable machine learning workbench** that analyzes news articles sentence by sentence to surf
 > L16: FrameLens treats bias detection as a **binary sentence-level classification** task (`0 = Non-biased`, `1 = Biased`)
 > L158: - **Spinde, T., Plank, M., Krieger, J.-D., Ruas, T., Gipp, B., & Aizawa, A.** (2021). *Neural Media Bias Detection
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tiborequiem/framelens 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 39
+    line [6, 36]
+```
+
+2026-12-06 6 → 2026-12-07 36（+30）
 
 
 ---

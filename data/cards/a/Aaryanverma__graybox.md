@@ -1,6 +1,6 @@
 # Aaryanverma/graybox
 
-⭐ 274 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Aaryanverma/graybox) · [官网](https://pypi.org/project/graybox/) · 个人维护
+⭐ 275 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Aaryanverma/graybox) · [官网](https://pypi.org/project/graybox/) · 个人维护
 
 **本地优先的个人长期记忆工具：笔记自动整理成互链 wiki 并带引用问答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aaryanverma/graybox 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 267 --> 275
-    line [268, 271, 270, 271, 272, 270, 272, 273, 274]
+    title "Aaryanverma/graybox 星数(近 10 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 267 --> 276
+    line [268, 271, 270, 271, 272, 270, 272, 273, 274, 275]
 ```
 
-2026-11-06 268 → 2026-12-06 274（+6）
+2026-11-07 268 → 2026-12-07 275（+7）
 
 
 ---

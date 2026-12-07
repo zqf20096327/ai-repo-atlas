@@ -1,6 +1,6 @@
 # ranjiGT/ML-latex-amendments
 
-⭐ 67 · TeX · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ranjiGT/ML-latex-amendments) · 个人维护
+⭐ 67 · TeX · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ranjiGT/ML-latex-amendments) · 个人维护
 
 **机器学习硕士课程作业的 LaTeX 习题集（12 组，含解答）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ranjiGT/ML-latex-amendments 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-13", "2026-12-07"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-06 66 → 2026-12-06 67（+1）
+2026-11-07 66 → 2026-12-07 67（+1）
 
 
 ---

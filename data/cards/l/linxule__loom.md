@@ -1,6 +1,6 @@
 # linxule/loom
 
-⭐ 11 · Shell · CC-BY-4.0 · 推送 2026-11-22 · [GitHub](https://github.com/linxule/loom) · [官网](https://threadcounts.org) · 个人维护 · 中文 README
+⭐ 12 · Shell · CC-BY-4.0 · 推送 2026-11-22 · [GitHub](https://github.com/linxule/loom) · [官网](https://threadcounts.org) · 个人维护 · 中文 README
 
 **人机协作质性研究系列文章的双语开源合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linxule/loom 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 12（+1）
 
 
 ---

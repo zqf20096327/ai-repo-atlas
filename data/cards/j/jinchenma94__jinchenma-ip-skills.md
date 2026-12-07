@@ -41,6 +41,18 @@
 > L151: - AI Agent 需要支持 Skills 和文件读写。
 > L152: - 要直接生成图片，当前客户端需要具备图像生成能力。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jinchenma94/jinchenma-ip-skills 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
+```
+
+2026-12-06 75 → 2026-12-07 75（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9b5f41e86af1` · [字段定义](../../DATASET.md)*

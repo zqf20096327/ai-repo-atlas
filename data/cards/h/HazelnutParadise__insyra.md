@@ -1,6 +1,6 @@
 # HazelnutParadise/insyra
 
-⭐ 58 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/HazelnutParadise/insyra) · [官网](https://insyra.hazelnut-paradise.com) · 个人维护 · 中文 README
+⭐ 58 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/HazelnutParadise/insyra) · [官网](https://insyra.hazelnut-paradise.com) · 个人维护 · 中文 README
 
 **Go 语言数据分析库：DataFrame、统计、ML 与 GPU 加速**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HazelnutParadise/insyra 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
     y-axis "stars" 57 --> 60
     line [59, 58, 58]
 ```
 
-2026-11-01 59 → 2026-12-06 58（-1）
+2026-11-02 59 → 2026-12-07 58（-1）
 
 
 ---

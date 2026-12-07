@@ -1,6 +1,6 @@
 # legalmindcode/claude-theater
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/legalmindcode/claude-theater) · [官网](https://pypi.org/project/claude-theater/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/legalmindcode/claude-theater) · [官网](https://pypi.org/project/claude-theater/) · 个人维护
 
 **实时可视化 Claude Code 子代理运行状态的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "legalmindcode/claude-theater 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-08 10 → 2026-12-06 10（+0）
+2026-11-08 10 → 2026-12-07 10（+0）
 
 
 ---

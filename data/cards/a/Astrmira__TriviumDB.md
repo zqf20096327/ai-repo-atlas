@@ -1,6 +1,6 @@
 # Astrmira/TriviumDB
 
-⭐ 194 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Astrmira/TriviumDB) · [官网](https://triviumdb.com) · 个人维护 · 中文 README
+⭐ 195 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Astrmira/TriviumDB) · [官网](https://triviumdb.com) · 个人维护 · 中文 README
 
 **面向 Agent/RAG 的嵌入式向量×图×文档三模数据库引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Astrmira/TriviumDB 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-07"]
     y-axis "stars" 193 --> 198
-    line [194, 196, 197, 194, 194]
+    line [194, 196, 197, 194, 195]
 ```
 
-2026-11-23 194 → 2026-12-06 194（+0）
+2026-11-23 194 → 2026-12-07 195（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shishir435/ollama-client
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
 
 **浏览器侧边栏扩展：直接在浏览器中对话本地 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shishir435/ollama-client 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-07"]
     y-axis "stars" 67 --> 77
     line [68, 70, 72, 73, 74, 75, 76, 75, 75]
 ```
 
-2026-11-06 68 → 2026-12-06 75（+7）
+2026-11-07 68 → 2026-12-07 75（+7）
 
 
 ---

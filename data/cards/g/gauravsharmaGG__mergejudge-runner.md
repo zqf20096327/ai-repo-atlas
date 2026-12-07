@@ -1,6 +1,6 @@
 # gauravsharmaGG/mergejudge-runner
 
-⭐ 54 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/gauravsharmaGG/mergejudge-runner) · [官网](https://mergejudge.si) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/gauravsharmaGG/mergejudge-runner) · [官网](https://mergejudge.si) · 个人维护
 
 **自托管 AI PR 代码审查 GitHub Action，按风险车道做合并门禁**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gauravsharmaGG/mergejudge-runner 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-06"]
+    title "gauravsharmaGG/mergejudge-runner 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-06", "2026-12-07"]
     y-axis "stars" 28 --> 57
-    line [46, 35, 31, 30, 55, 54]
+    line [46, 35, 31, 30, 55, 54, 53]
 ```
 
-2026-11-08 46 → 2026-12-06 54（+8）
+2026-11-08 46 → 2026-12-07 53（+7）
 
 
 ---

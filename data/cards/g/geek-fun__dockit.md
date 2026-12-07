@@ -1,6 +1,6 @@
 # geek-fun/dockit
 
-⭐ 1,152 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/geek-fun/dockit) · [官网](https://www.geekfun.club/products/dockit/) · 组织维护 · 中文 README
+⭐ 1,152 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/geek-fun/dockit) · [官网](https://www.geekfun.club/products/dockit/) · 组织维护 · 中文 README
 
 **NoSQL 桌面 GUI 客户端：管理 ES/DynamoDB/Mongo 并自然语言查询**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "geek-fun/dockit 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 1142 --> 1153
     line [1143, 1144, 1145, 1146, 1145, 1146, 1147, 1149, 1151, 1152, 1152]
 ```
 
-2026-11-06 1,143 → 2026-12-06 1,152（+9）
+2026-11-07 1,143 → 2026-12-07 1,152（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # hu-zhixuan/TrainFit
 
-⭐ 5 · 推送 2026-11-28 · [GitHub](https://github.com/hu-zhixuan/TrainFit) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向健身饮食记录者的主动式 AI 健康管理 Android 应用**
 

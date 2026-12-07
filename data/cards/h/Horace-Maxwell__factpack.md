@@ -1,6 +1,6 @@
 # Horace-Maxwell/factpack
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/Horace-Maxwell/factpack) · [官网](https://horace-maxwell.github.io/factpack/) · 个人维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Horace-Maxwell/factpack) · [官网](https://horace-maxwell.github.io/factpack/) · 个人维护 · 中文 README
 
 **自托管每日新闻简报代理：夜间读源，早晨送达带核验的简报**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Horace-Maxwell/factpack 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 15 --> 59
-    line [18, 37, 56]
+    title "Horace-Maxwell/factpack 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 13 --> 76
+    line [18, 37, 56, 71]
 ```
 
-2026-12-04 18 → 2026-12-06 56（+38）
+2026-12-04 18 → 2026-12-07 71（+53）
 
 
 ---

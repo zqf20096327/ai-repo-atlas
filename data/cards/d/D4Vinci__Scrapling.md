@@ -1,10 +1,10 @@
 # D4Vinci/Scrapling
 
-⭐ 108,165 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护 · 中文 README
+⭐ 108,285 · Python · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护 · 中文 README
 
-**为开发者和 AI agent 提供一体化网页抓取与爬取框架**
+**给开发者的一体化 Python 网页抓取框架，含 MCP 接入**
 
-Python 网页抓取框架，将 HTTP 请求、隐身浏览器、解析提取与并发爬取整合在一个库中。支持静态页抓取、JavaScript 渲染、Cloudflare Turnstile 处理、持久会话、代理轮换、自动重试、暂停恢复与 JSON/JSONL/CSV/XML 导出。Spider API 提供 Scrapy 式爬虫定义、AutoThrottle、robots.txt 遵守等机制。可通过 Python、CLI、MCP server 或 Agent Skill 使用，其中 AI 接入（MCP/Agent Skill）属于可选使用方式，框架本体不依赖 AI。
+Python 网页抓取框架，将快速 HTTP 请求、隐身浏览器、解析提取与并发爬取整合在一个库中。提供 Scrapy 风格的 Spider API、会话管理、代理轮换、自动重试与暂停/恢复、JSON/JSONL/CSV/XML 导出。可通过 Python、终端 CLI 或 AI agent 的 MCP 服务器与 Agent Skill 使用；支持 CSS/XPath 选择、相似元素追踪与干净的 Markdown 输出。经 PyPI 与 Docker 分发。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@ Python 网页抓取框架，将 HTTP 请求、隐身浏览器、解析提取与�
 
 ## 能力要点
 
-- 提供 MCP server 与 Agent Skill，供 AI agent 调用抓取功能
-- Scrapy 式 Spider API，含并发爬取、AutoThrottle 与暂停恢复
-- StealthyFetcher 支持浏览器指纹伪装与 Cloudflare Turnstile 处理
-- 内置 JSON/JSONL/CSV/XML 导出与多种爬虫模板
+- Scrapy 风格 Spider API 与并发爬取、AutoThrottle、暂停/恢复
+- Fetcher/StealthyFetcher 支持 TLS 指纹伪装、JS 渲染与 Cloudflare Turnstile 处理
+- MCP 服务器与 Agent Skill 供 AI agent 调用抓取
+- 自适应元素追踪与相似元素匹配、Markdown 输出
 
 ## 适用场景
 
-- 抓取静态页面或将整个网站导出为干净的 Markdown
-- 构建带代理轮换与自动限速的大规模并发爬虫
-- 让 AI agent 通过 MCP server 浏览网页并提取数据
+- 从静态页或 JS 渲染页面提取结构化数据
+- 对整个网站做并发爬取并导出 JSON/CSV
+- 让 AI agent 通过 MCP 浏览网页并抽取数据
+- 采集 Shopify 公开商品列表
 
 ## 场景标签
 
@@ -46,20 +47,20 @@ Python 网页抓取框架，将 HTTP 请求、隐身浏览器、解析提取与�
 
 > L56: Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, an
 > L60: Use it from Python, the terminal, or your AI agent through its MCP server and Agent Skill. From extracting a few fi
-> L67: - **Scrape with AI or from your terminal**: An MCP server for AI agents to browse and extract data, an Agent Skill,
+> L203: ### AI Features
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "D4Vinci/Scrapling 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 87568 --> 110037
-    line [89440, 99738, 101059, 101589, 102072, 102469, 102854, 103274, 103631, 103931, 104184, 104397, 104632, 104805, 104997, 105292, 105771, 105985, 106359, 106784, 107048, 107301, 107590, 107814, 108005, 108165]
+    title "D4Vinci/Scrapling 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 87556 --> 110169
+    line [89440, 99738, 101059, 101589, 102072, 102469, 102854, 103274, 103631, 103931, 104184, 104397, 104632, 104805, 104997, 105292, 105771, 105985, 106359, 106784, 107048, 107301, 107590, 107814, 108005, 108165, 108285]
 ```
 
-2026-11-06 89,440 → 2026-12-06 108,165（+18,725）
+2026-11-07 89,440 → 2026-12-07 108,285（+18,845）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6d7b5828afbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `16f4a737e877` · [字段定义](../../DATASET.md)*

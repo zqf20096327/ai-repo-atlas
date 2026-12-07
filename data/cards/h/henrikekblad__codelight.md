@@ -1,6 +1,6 @@
 # henrikekblad/codelight
 
-⭐ 76 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/henrikekblad/codelight) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/henrikekblad/codelight) · 个人维护
 
 **多编码 agent 远程监控面板：跨设备看状态、批权限、答提问**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "henrikekblad/codelight 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 70 --> 77
     line [71, 72, 73, 74, 75, 76, 76]
 ```
 
-2026-11-06 71 → 2026-12-06 76（+5）
+2026-11-07 71 → 2026-12-07 76（+5）
 
 
 ---

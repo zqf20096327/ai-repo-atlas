@@ -1,6 +1,6 @@
 # jiawei686/wechat-dev-mcp
 
-⭐ 20 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/jiawei686/wechat-dev-mcp) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-09-24 · [GitHub](https://github.com/jiawei686/wechat-dev-mcp) · 个人维护 · 中文 README
 
 **让 AI 客户端自动调试微信小程序/小游戏的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiawei686/wechat-dev-mcp 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-06 18 → 2026-12-06 20（+2）
+2026-11-07 18 → 2026-12-07 21（+3）
 
 
 ---

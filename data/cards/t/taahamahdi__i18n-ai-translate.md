@@ -1,6 +1,6 @@
 # taahamahdi/i18n-ai-translate
 
-⭐ 104 · TypeScript · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/taahamahdi/i18n-ai-translate) · 个人维护
+⭐ 104 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/taahamahdi/i18n-ai-translate) · 个人维护
 
 **给开发者：用 AI 自动翻译 i18n 多语言文件的 CLI/库/GitHub Action**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taahamahdi/i18n-ai-translate 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-21", "2026-11-23", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-21", "2026-11-23", "2026-12-07"]
     y-axis "stars" 101 --> 105
     line [102, 103, 104, 104]
 ```
 
-2026-11-06 102 → 2026-12-06 104（+2）
+2026-11-07 102 → 2026-12-07 104（+2）
 
 
 ---

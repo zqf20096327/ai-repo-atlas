@@ -46,12 +46,12 @@ Grafana 应用插件，对接通过 HTTP 接收数值字段的 AI/ML 模型，�
 ```mermaid
 xychart-beta
     title "ertis-research/grafana-panel-what-if 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

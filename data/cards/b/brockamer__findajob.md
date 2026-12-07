@@ -1,6 +1,6 @@
 # brockamer/findajob
 
-⭐ 20 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/brockamer/findajob) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/brockamer/findajob) · 个人维护
 
 **自托管求职管道：LLM 筛选职位并生成定制简历与求职信**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brockamer/findajob 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-06 20 → 2026-12-06 20（+0）
+2026-11-07 20 → 2026-12-07 20（+0）
 
 
 ---

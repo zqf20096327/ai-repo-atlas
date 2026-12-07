@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleScience
 
-⭐ 455 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/PaddlePaddle/PaddleScience) · [官网](http://paddlescience-docs.rtfd.io/) · 组织维护 · 中文 README
+⭐ 454 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/PaddlePaddle/PaddleScience) · [官网](http://paddlescience-docs.rtfd.io/) · 组织维护 · 中文 README
 
 **基于 PaddlePaddle 的 AI 科学计算套件，求解物理/化学/气象问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaddleScience 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03", "2026-12-07"]
     y-axis "stars" 452 --> 457
-    line [453, 454, 455, 456, 455, 455]
+    line [453, 454, 455, 456, 455, 454]
 ```
 
-2026-11-06 453 → 2026-12-06 455（+2）
+2026-11-07 453 → 2026-12-07 454（+1）
 
 
 ---

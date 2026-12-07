@@ -1,6 +1,6 @@
 # zhiyuanvision-lang/ClaimDiff
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/zhiyuanvision-lang/ClaimDiff) · [官网](https://zhiyuanv.com/claimdiff.html) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zhiyuanvision-lang/ClaimDiff) · [官网](https://zhiyuanv.com/claimdiff.html) · 个人维护 · 中文 README
 
 **面向 AI 编程智能体的本地 Git Diff 核对工具**
 
@@ -46,12 +46,12 @@ ClaimDiff 将 AI 编程智能体生成的改动总结与真实 git diff 逐块�
 ```mermaid
 xychart-beta
     title "zhiyuanvision-lang/ClaimDiff 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-05 5 → 2026-12-06 5（+0）
+2026-12-05 5 → 2026-12-07 5（+0）
 
 
 ---

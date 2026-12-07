@@ -1,6 +1,6 @@
 # testomatio/explorbot
 
-⭐ 113 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/testomatio/explorbot) · [官网](https://testomat.ai/explorbot/) · 组织维护
+⭐ 113 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/testomatio/explorbot) · [官网](https://testomat.ai/explorbot/) · 组织维护
 
 **AI 代理自动对 Web 应用做探索式测试并生成测试用例**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "testomatio/explorbot 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-06"]
+    title "testomatio/explorbot 星数(近 11 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-06", "2026-12-07"]
     y-axis "stars" 96 --> 114
-    line [97, 103, 105, 106, 107, 108, 109, 111, 112, 113]
+    line [97, 103, 105, 106, 107, 108, 109, 111, 112, 113, 113]
 ```
 
-2026-11-06 97 → 2026-12-06 113（+16）
+2026-11-07 97 → 2026-12-07 113（+16）
 
 
 ---

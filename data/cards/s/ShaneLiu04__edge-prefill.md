@@ -1,6 +1,6 @@
 # ShaneLiu04/edge-prefill
 
-⭐ 5 · C++ · 推送 2026-11-03 · [GitHub](https://github.com/ShaneLiu04/edge-prefill) · [官网](https://gitee.com/liu-xingyan04/edge-prefill) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **端侧长上下文 LLM 的稀疏 Prefill 加速引擎**
 

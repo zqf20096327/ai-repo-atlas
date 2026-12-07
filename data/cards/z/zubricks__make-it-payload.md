@@ -1,6 +1,6 @@
 # zubricks/make-it-payload
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zubricks/make-it-payload) · 组织维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zubricks/make-it-payload) · 组织维护
 
 **帮助 AI agent 按 Payload 3/4 原生模式开发的技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zubricks/make-it-payload 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-12-04 6 → 2026-12-06 8（+2）
+2026-12-04 6 → 2026-12-07 9（+3）
 
 
 ---

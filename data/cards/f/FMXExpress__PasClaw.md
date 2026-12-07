@@ -1,6 +1,6 @@
 # FMXExpress/PasClaw
 
-⭐ 70 · Pascal · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护 · 中文 README
+⭐ 70 · Pascal · MIT · 推送 2026-12-06 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护 · 中文 README
 
 **Pascal 编写的轻量个人 AI agent 框架，含 CLI、网关与 MCP**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FMXExpress/PasClaw 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-07"]
     y-axis "stars" 63 --> 71
     line [64, 67, 68, 69, 70, 70]
 ```
 
-2026-11-06 64 → 2026-12-06 70（+6）
+2026-11-07 64 → 2026-12-07 70（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # CorsenAI/hermes-connector
 
-⭐ 32 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CorsenAI/hermes-connector) · [官网](https://corsenai.github.io/hermes-connector/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CorsenAI/hermes-connector) · [官网](https://corsenai.github.io/hermes-connector/) · 组织维护
 
 **把本地 Hermes Agent 会话接入用户选定 Chrome 标签页的浏览器扩展**
 
@@ -46,12 +46,12 @@ Corsen AI 开发的开源 Chrome 扩展（Manifest V3），为本地安装的 He
 ```mermaid
 xychart-beta
     title "CorsenAI/hermes-connector 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 30, 31, 32, 32]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-03", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 31, 32, 33]
 ```
 
-2026-11-06 28 → 2026-12-06 32（+4）
+2026-11-07 28 → 2026-12-07 33（+5）
 
 
 ---

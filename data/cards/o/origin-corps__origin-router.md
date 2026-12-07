@@ -41,6 +41,18 @@ OriginRouter 是运行在本机的 OpenAI/Anthropic 兼容网关，将 Claude Co
 > L7:  Route across **192+ providers** and **24 routing strategies** from a single local port, fold months-long conversati
 > L23: Point Claude Code, Cursor, Codex, Cline, Gemini CLI, OpenCode, Copilot, Antigravity — anything that speaks OpenAI o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "origin-corps/origin-router 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `02d9b05b84f7` · [字段定义](../../DATASET.md)*

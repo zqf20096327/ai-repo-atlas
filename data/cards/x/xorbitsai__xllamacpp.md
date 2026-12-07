@@ -1,6 +1,6 @@
 # xorbitsai/xllamacpp
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/xorbitsai/xllamacpp) · [官网](https://pypi.org/project/xllamacpp/) · 组织维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xorbitsai/xllamacpp) · [官网](https://pypi.org/project/xllamacpp/) · 组织维护 · 中文 README
 
 **llama.cpp 的 Python 绑定：本地 GGUF 推理与内嵌 OpenAI 兼容服务**
 
@@ -41,6 +41,18 @@
 > L15: models locally and exposes llama.cpp's native server and parameter APIs directly
 > L26: - **Production server engine:** llama.cpp's native C++ server provides continuous batching, parallel decoding, prom
 > L54: llama.cpp backend used by Xinference.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xorbitsai/xllamacpp 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # komluk/scaffolding
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/komluk/scaffolding) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/komluk/scaffolding) · 个人维护
 
 **Claude Code 的纯 markdown 多 agent 编排插件：13 agent+技能+守卫钩子**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "komluk/scaffolding 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-06 15 → 2026-12-06 16（+1）
+2026-11-07 15 → 2026-12-07 16（+1）
 
 
 ---

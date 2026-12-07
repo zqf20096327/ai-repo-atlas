@@ -42,6 +42,18 @@
 > L45: ### 2. On-Device MediaPipe ML Inspection (`L1.5 · Browser WASM`)
 > L82: |**L1 · Pixel & Format Engine**|Browser / Node (`@skulint/core`)|**Gradient-aware border flood-fill** traces connec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shixuanaa11/SKU-Lint 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `fb96175892a0` · [字段定义](../../DATASET.md)*

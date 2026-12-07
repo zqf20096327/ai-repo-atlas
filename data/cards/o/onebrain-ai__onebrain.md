@@ -46,12 +46,12 @@ OneBrain 是开源的 AI OS 层（MIT/Apache-2.0），扩展 Claude Code、Gemin
 ```mermaid
 xychart-beta
     title "onebrain-ai/onebrain 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-06 30 → 2026-12-06 31（+1）
+2026-11-07 30 → 2026-12-07 31（+1）
 
 
 ---

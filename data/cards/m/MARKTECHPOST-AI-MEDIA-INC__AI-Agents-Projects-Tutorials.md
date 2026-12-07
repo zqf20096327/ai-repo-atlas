@@ -1,6 +1,6 @@
 # MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
 
-⭐ 2,954 · Jupyter Notebook · 推送 2026-11-06 · [GitHub](https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials) · [官网](https://marktechpost.com/) · 组织维护
+⭐ 2,955 · Jupyter Notebook · 推送 2026-11-06 · [GitHub](https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials) · [官网](https://marktechpost.com/) · 组织维护
 
 **Agentic AI 与 AI Agent 教程及代码实现的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 2931 --> 2956
-    line [2933, 2947, 2948, 2949, 2950, 2951, 2952, 2954, 2954]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 2931 --> 2957
+    line [2933, 2947, 2948, 2949, 2950, 2951, 2952, 2954, 2955]
 ```
 
-2026-11-06 2,933 → 2026-12-06 2,954（+21）
+2026-11-07 2,933 → 2026-12-07 2,955（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # dfx-org/dfx
 
-⭐ 12 · F# · BSD-2-Clause · 推送 2026-11-24 · [GitHub](https://github.com/dfx-org/dfx) · [官网](https://docs.dfx.ac/) · 组织维护
+⭐ 14 · F# · BSD-2-Clause · 推送 2026-12-06 · [GitHub](https://github.com/dfx-org/dfx) · [官网](https://docs.dfx.ac/) · 组织维护
 
 **F# 可微编程张量库，面向机器学习与优化**
 
@@ -44,13 +44,13 @@ dfx 是 DiffSharp 的延续项目，一个支持可微编程的 F# 张量库，�
 
 ```mermaid
 xychart-beta
-    title "dfx-org/dfx 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 6 --> 13
-    line [8, 7, 8, 11, 12]
+    title "dfx-org/dfx 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 6 --> 15
+    line [8, 7, 8, 11, 12, 14]
 ```
 
-2026-10-26 8 → 2026-12-06 12（+4）
+2026-10-27 8 → 2026-12-07 14（+6）
 
 
 ---

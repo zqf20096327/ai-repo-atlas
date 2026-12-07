@@ -1,6 +1,6 @@
 # huanweide/novel-smith
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/huanweide/novel-smith) · [官网](https://huanweide.github.io/novel-smith/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/huanweide/novel-smith) · [官网](https://huanweide.github.io/novel-smith/) · 个人维护 · 中文 README
 
 **网文作者的本地 AI 长篇写作工坊**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huanweide/novel-smith 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-12-07"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-01 10 → 2026-12-06 13（+3）
+2026-11-02 10 → 2026-12-07 13（+3）
 
 
 ---

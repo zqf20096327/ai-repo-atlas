@@ -1,6 +1,6 @@
 # langchain-ai/react-agent-js
 
-⭐ 122 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/langchain-ai/react-agent-js) · 组织维护
+⭐ 122 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/react-agent-js) · 组织维护
 
 **面向开发者的 LangChain AI Agent 应用起始模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/react-agent-js 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07"]
     y-axis "stars" 117 --> 123
     line [118, 119, 120, 121, 120, 121, 122, 122]
 ```
 
-2026-11-06 118 → 2026-12-06 122（+4）
+2026-11-07 118 → 2026-12-07 122（+4）
 
 
 ---

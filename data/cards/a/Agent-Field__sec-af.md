@@ -1,6 +1,6 @@
 # Agent-Field/sec-af
 
-⭐ 200 · Go · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Agent-Field/sec-af) · [官网](https://agentfield.ai/) · 组织维护
+⭐ 201 · Go · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Agent-Field/sec-af) · [官网](https://agentfield.ai/) · 组织维护
 
 **给开发者用的 AI 代码安全审计器，输出可利用性判定与证据链**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Agent-Field/sec-af 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 199 --> 201
-    line [200, 200]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 199 --> 202
+    line [200, 201]
 ```
 
-2026-11-06 200 → 2026-12-06 200（+0）
+2026-11-07 200 → 2026-12-07 201（+1）
 
 
 ---

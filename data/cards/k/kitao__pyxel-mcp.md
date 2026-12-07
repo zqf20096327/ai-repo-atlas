@@ -1,6 +1,6 @@
 # kitao/pyxel-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/kitao/pyxel-mcp) · [官网](https://github.com/kitao/pyxel) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kitao/pyxel-mcp) · [官网](https://github.com/kitao/pyxel) · 个人维护
 
 **让 AI agent 无头运行并观察 Pyxel 复古游戏的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kitao/pyxel-mcp 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-04", "2026-12-07"]
     y-axis "stars" 29 --> 34
     line [30, 32, 33, 33]
 ```
 
-2026-11-06 30 → 2026-12-06 33（+3）
+2026-11-07 30 → 2026-12-07 33（+3）
 
 
 ---

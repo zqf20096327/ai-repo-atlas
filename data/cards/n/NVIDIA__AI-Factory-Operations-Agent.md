@@ -1,6 +1,6 @@
 # NVIDIA/AI-Factory-Operations-Agent
 
-⭐ 52 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA/AI-Factory-Operations-Agent) · [官网](https://nvidia.github.io/AI-Factory-Operations-Agent/) · 组织维护
+⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA/AI-Factory-Operations-Agent) · [官网](https://nvidia.github.io/AI-Factory-Operations-Agent/) · 组织维护
 
 **面向 AI 工厂运维的集群问题调查 agent 部署蓝图**
 
@@ -45,13 +45,13 @@ NVIDIA 官方 blueprint，基于 NemoClaw 构建可扩展的运维 agent 框架�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/AI-Factory-Operations-Agent 星数(近 14 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 26 --> 54
-    line [29, 28, 37, 38, 41, 43, 45, 46, 47, 48, 49, 51, 52, 52]
+    title "NVIDIA/AI-Factory-Operations-Agent 星数(近 13 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 26 --> 55
+    line [28, 37, 38, 41, 43, 45, 46, 47, 48, 49, 51, 52, 53]
 ```
 
-2026-11-02 29 → 2026-12-06 52（+23）
+2026-11-06 28 → 2026-12-07 53（+25）
 
 
 ---

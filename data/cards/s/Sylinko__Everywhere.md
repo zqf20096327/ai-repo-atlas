@@ -1,10 +1,10 @@
 # Sylinko/Everywhere
 
-⭐ 6,386 · C# · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Sylinko/Everywhere) · [官网](https://everywhere.sylinko.com) · 组织维护 · 中文 README
+⭐ 6,388 · C# · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Sylinko/Everywhere) · [官网](https://everywhere.sylinko.com) · 组织维护 · 中文 README
 
-**屏幕感知桌面 AI 助手：就地调用 LLM 处理当前上下文**
+**桌面屏幕感知 AI 助手，跨应用帮你完成任务**
 
-基于 .NET/Avalonia 的桌面 AI 助手，通过底层辅助功能 API 与 UI 自动化提取当前屏幕与活动应用的结构化上下文，用户按快捷键即可在原地对可见内容提问、摘要、翻译、改写或核实信息。支持多家 LLM 云服务、Ollama 本地部署与自定义 API 端点，Agent 系统提供浏览器、本地文件系统、终端脚本、MCP 工具与子 Agent 调度。提供 Windows/macOS 安装包，Linux 由社区维护。
+一款可常驻系统托盘、通过全局快捷键在任意应用中唤起的桌面 AI agent。它读取活动窗口、选中文本或本地文件作为上下文，内置网页/本地文件搜索、终端命令执行、UI 点击输入、OfficeCLI 文档读写等工具，支持子代理拆分长任务与命令执行前审批。模型可接入 Everywhere Cloud 或多家云端/本地端点。基于 .NET/Avalonia 构建，Windows/macOS/Linux 提供安装包，含 12 种界面语言。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 屏幕感知：无需截图/复制/切换应用，快捷键就地获取 AI 帮助
-- 多模型接入：OpenAI/Anthropic/Gemini/DeepSeek/Moonshot/MiniMax/Ollama 及自定义端点
-- Agent 工具：浏览器、子 Agent、本地文件、终端脚本、MCP、Everything 搜索
-- 跨平台：Windows/macOS 官方支持，Linux 社区维护
+- 屏幕与 UI 感知：结构化 UI 树加定向截图读取当前窗口与选中文本
+- 多模型开箱即用：支持主流云厂商、OpenAI 兼容端点与本地 Ollama
+- Agent Harness 持久化工具记录，支持对话中途切换模型供应商
+- Minecraft 式 Mod 生态，可热插拔搜索引擎、主题与自动化工具
 
 ## 适用场景
 
-- 对着屏幕上的报错信息直接问原因和解决办法
-- 浏览长文章时快捷键生成要点摘要
-- 选中文本即时翻译或改写邮件措辞
-- 对可疑信息做快速检索核实
+- 浏览网页时圈选术语，就地解释、翻译或改写
+- 把网页内容整理成幻灯片和 Word 备忘录
+- 排查开发环境问题，执行命令前先审批
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L30: **Everywhere** is an interactive AI assistant with context-aware capabilities, featuring a sleek, modern UI and pow
-> L116: - **👁️ Broad Context Awareness**: In addition to supporting traditional screen multi-modality, we have deeply inte
-> L62:  🤖 Rich Model Ecosystem
+> L6:  Everywhere is a desktop AI agent you can summon anywhere. Start a conversation right from your active window, selec
+> L52: Use **Everywhere Cloud** out of the box, or connect **OpenAI**, **Anthropic (Claude)**, **Google (Gemini)**, **Mist
+> L109: 1. **Install Everywhere**: Grab an installer from the Download Page or GitHub Releases.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Sylinko/Everywhere 星数(近 22 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
+    title "Sylinko/Everywhere 星数(近 23 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 6325 --> 6393
-    line [6330, 6351, 6354, 6355, 6354, 6356, 6355, 6358, 6362, 6361, 6365, 6363, 6364, 6368, 6371, 6374, 6377, 6379, 6383, 6388, 6387, 6386]
+    line [6330, 6351, 6354, 6355, 6354, 6356, 6355, 6358, 6362, 6361, 6365, 6363, 6364, 6368, 6371, 6374, 6377, 6379, 6383, 6388, 6387, 6386, 6388]
 ```
 
-2026-11-06 6,330 → 2026-12-06 6,386（+56）
+2026-11-07 6,330 → 2026-12-07 6,388（+58）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b459d730e278` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `83b851a984f5` · [字段定义](../../DATASET.md)*

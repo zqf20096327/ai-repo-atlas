@@ -1,6 +1,6 @@
 # cruzlxyz/livetalk
 
-⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cruzlxyz/livetalk) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cruzlxyz/livetalk) · 个人维护
 
 **为 Hermes agent 提供实时全双工语音对话的插件**
 
@@ -45,12 +45,12 @@ Hermes 桌面应用的 composer 迷你条插件，在单个弹窗中提供全双
 ```mermaid
 xychart-beta
     title "cruzlxyz/livetalk 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-03 10 → 2026-12-06 11（+1）
+2026-12-03 10 → 2026-12-07 11（+1）
 
 
 ---

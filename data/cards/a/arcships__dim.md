@@ -1,6 +1,6 @@
 # arcships/dim
 
-⭐ 680 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
+⭐ 680 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
 **事件驱动时间线+全插件运行时的通用 agent 范式 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arcships/dim 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 679 --> 681
     line [680, 680]
 ```
 
-2026-12-05 680 → 2026-12-06 680（+0）
+2026-12-05 680 → 2026-12-07 680（+0）
 
 
 ---

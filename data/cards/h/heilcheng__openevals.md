@@ -1,6 +1,6 @@
 # heilcheng/openevals
 
-⭐ 138 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/heilcheng/openevals) · [官网](http://haileycheng.com/openevals/) · 个人维护
+⭐ 139 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/heilcheng/openevals) · [官网](http://haileycheng.com/openevals/) · 个人维护
 
 **给开发者在任意 OpenAI 兼容服务上评测开源权重 LLM 的 Rust 基准套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "heilcheng/openevals 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-26", "2026-12-07"]
     y-axis "stars" 137 --> 140
-    line [139, 138, 138]
+    line [139, 138, 139]
 ```
 
-2026-11-06 139 → 2026-12-06 138（-1）
+2026-11-07 139 → 2026-12-07 139（+0）
 
 
 ---

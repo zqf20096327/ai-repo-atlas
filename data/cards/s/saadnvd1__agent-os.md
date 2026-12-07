@@ -1,6 +1,6 @@
 # saadnvd1/agent-os
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/saadnvd1/agent-os) · [官网](https://runagentos.com) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/saadnvd1/agent-os) · [官网](https://runagentos.com) · 个人维护
 
 **自托管的 AI 编码 agent 管理界面：手机端统筹多 agent 会话**
 
@@ -46,12 +46,12 @@ Mobile-first 的 Web UI，用于运行与管理 Claude Code、Codex、OpenCode �
 ```mermaid
 xychart-beta
     title "saadnvd1/agent-os 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-07"]
     y-axis "stars" 9 --> 19
     line [10, 15, 16, 17, 18, 18]
 ```
 
-2026-11-06 10 → 2026-12-06 18（+8）
+2026-11-07 10 → 2026-12-07 18（+8）
 
 
 ---

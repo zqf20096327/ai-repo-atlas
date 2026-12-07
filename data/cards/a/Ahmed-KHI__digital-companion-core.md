@@ -45,12 +45,12 @@ TypeScript/npm 库，为 AI persona 提供有状态的性格（Big Five + MBTI�
 ```mermaid
 xychart-beta
     title "Ahmed-KHI/digital-companion-core 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-06 14 → 2026-12-06 14（+0）
+2026-11-07 14 → 2026-12-07 14（+0）
 
 
 ---

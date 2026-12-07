@@ -1,6 +1,6 @@
 # LunaRime/novelforge
 
-⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/LunaRime/novelforge) · [官网](https://lunarime.github.io/novelforge/) · 组织维护 · 中文 README
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/LunaRime/novelforge) · [官网](https://lunarime.github.io/novelforge/) · 组织维护 · 中文 README
 
 **为网文作者打造的 AI 小说写作桌面 IDE**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LunaRime/novelforge 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 13 --> 18
     line [14, 16, 17, 17]
 ```
 
-2026-11-06 14 → 2026-12-06 17（+3）
+2026-11-07 14 → 2026-12-07 17（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # tam159/next-role
 
-⭐ 70 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
 
 **多 Agent 求职工具：按 JD 定制简历并生成面试准备方案**
 
@@ -47,12 +47,12 @@ NextRole 是一个上传简历与职位描述（或 JD URL）后产出定制简�
 ```mermaid
 xychart-beta
     title "tam159/next-role 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-25", "2026-11-30", "2026-12-07"]
     y-axis "stars" 61 --> 71
     line [62, 67, 68, 69, 70, 70]
 ```
 
-2026-11-06 62 → 2026-12-06 70（+8）
+2026-11-07 62 → 2026-12-07 70（+8）
 
 
 ---

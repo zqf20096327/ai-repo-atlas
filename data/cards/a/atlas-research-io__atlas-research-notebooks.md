@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "atlas-research-io/atlas-research-notebooks 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-05", "2026-12-06"]
+    title "atlas-research-io/atlas-research-notebooks 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 72 --> 78
-    line [73, 75, 76, 77]
+    line [73, 75, 76, 77, 77]
 ```
 
-2026-11-06 73 → 2026-12-06 77（+4）
+2026-11-07 73 → 2026-12-07 77（+4）
 
 
 ---

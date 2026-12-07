@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sadrmanesh/llm-search-eval 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-06"]
+    title "sadrmanesh/llm-search-eval 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-16 3 → 2026-12-06 4（+1）
+2026-11-16 3 → 2026-12-07 4（+1）
 
 
 ---

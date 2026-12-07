@@ -1,6 +1,6 @@
 # agentic-in/elephant-agent
 
-⭐ 585 · Python · 推送 2026-08-27 · [GitHub](https://github.com/agentic-in/elephant-agent) · [官网](https://elephant.agentic-in.ai) · 组织维护 · 中文 README
+⭐ 586 · Python · 推送 2026-08-27 · [GitHub](https://github.com/agentic-in/elephant-agent) · [官网](https://elephant.agentic-in.ai) · 组织维护 · 中文 README
 
 **以个人模型为核心的自进化个人 AI Agent 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentic-in/elephant-agent 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-12", "2026-12-06"]
+    title "agentic-in/elephant-agent 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-12", "2026-12-06", "2026-12-07"]
     y-axis "stars" 583 --> 587
-    line [584, 585, 586, 585]
+    line [584, 585, 586, 585, 586]
 ```
 
-2026-11-06 584 → 2026-12-06 585（+1）
+2026-11-07 584 → 2026-12-07 586（+2）
 
 
 ---

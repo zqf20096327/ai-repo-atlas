@@ -45,12 +45,12 @@ CoDA 是 Salesforce AI Research 开源的扩散（diffusion）语言模型仓库
 ```mermaid
 xychart-beta
     title "SalesforceAIResearch/CoDA 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-06 68 → 2026-12-06 68（+0）
+2026-11-07 68 → 2026-12-07 68（+0）
 
 
 ---

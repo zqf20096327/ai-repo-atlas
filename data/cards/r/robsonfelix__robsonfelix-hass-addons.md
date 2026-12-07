@@ -1,6 +1,6 @@
 # robsonfelix/robsonfelix-hass-addons
 
-⭐ 140 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/robsonfelix/robsonfelix-hass-addons) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/robsonfelix/robsonfelix-hass-addons) · 个人维护
 
 **Home Assistant 自定义 add-on 仓库：含 Claude Code 等三个 add-on**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robsonfelix/robsonfelix-hass-addons 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 130 --> 141
-    line [131, 134, 135, 136, 137, 138, 140, 140]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 130 --> 142
+    line [131, 134, 135, 136, 137, 138, 140, 141]
 ```
 
-2026-11-06 131 → 2026-12-06 140（+9）
+2026-11-07 131 → 2026-12-07 141（+10）
 
 
 ---

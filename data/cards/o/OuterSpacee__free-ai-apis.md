@@ -1,6 +1,6 @@
 # OuterSpacee/free-ai-apis
 
-⭐ 550 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/OuterSpacee/free-ai-apis) · 个人维护
+⭐ 553 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/OuterSpacee/free-ai-apis) · 个人维护
 
 **面向开发者的免费 AI API 策展清单（100+ 条，15 类）**
 
@@ -38,6 +38,18 @@
 
 > L1: Free AI APIs: 100+ free APIs in 15 categories
 > L3: **A collective list of free AI APIs for developers. No credit card required.**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OuterSpacee/free-ai-apis 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 549 --> 554
+    line [550, 553]
+```
+
+2026-12-06 550 → 2026-12-07 553（+3）
 
 
 ---

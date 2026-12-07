@@ -45,12 +45,12 @@ OCAS Agent Suite 的组成部分，运行于 Hermes Agent runtime 之上：扫�
 ```mermaid
 xychart-beta
     title "indigokarasu/finch 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-06 30 → 2026-12-06 31（+1）
+2026-11-07 30 → 2026-12-07 31（+1）
 
 
 ---

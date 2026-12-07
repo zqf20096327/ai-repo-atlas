@@ -45,12 +45,12 @@ AgentSite 以九个专职 agent（PM、Designer、Developer、Reviewer 及 Marku
 ```mermaid
 xychart-beta
     title "lin-yang-2713/AIAgent 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-06 9 → 2026-12-06 10（+1）
+2026-11-07 9 → 2026-12-07 10（+1）
 
 
 ---

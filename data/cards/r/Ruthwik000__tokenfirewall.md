@@ -46,12 +46,12 @@ TokenFirewall 是 Node.js/TypeScript 中间件，通过 patch 全局 fetch 拦�
 ```mermaid
 xychart-beta
     title "Ruthwik000/tokenfirewall 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-06 26 → 2026-12-06 26（+0）
+2026-11-07 26 → 2026-12-07 26（+0）
 
 
 ---

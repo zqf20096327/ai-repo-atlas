@@ -1,10 +1,10 @@
 # QuackbackIO/quackback
 
-⭐ 385 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
+⭐ 388 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
 
-**开源自托管客服与用户反馈平台，含 AI 回答与草稿**
+**开源客服与反馈平台，含工单、帮助中心与AI回复**
 
-整合客服工箱（实时聊天/邮件/工单）、帮助中心、状态页、反馈看板、路线图与更新日志的一体化平台。Quackback AI 基于帮助中心回答客户问题并在需要时转人工，Copilot 为团队起草回复；内置 MCP 服务器供外部 AI 工具接入。提供 Cloud 托管（14 天试用）与 Docker Compose 自托管两种方式，AGPL-3.0 许可，自托管含全部功能且无许可密钥。
+开源客户支持与反馈平台：共享收件箱（实时聊天、邮件、工单）、帮助中心、状态页、反馈看板、路线图与更新日志共用同一客户数据。Quackback AI 从帮助中心回答客户、无法处理时转人工，并为团队起草回复；内置 MCP 服务器供外部 AI 工具操作反馈与工单。AGPL-3.0 许可，可使用云托管或经 Docker Compose 自托管，仅需 PostgreSQL，最低 1 CPU 核与 1 GB 内存。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AI 从帮助中心回答客户并转人工，Copilot 起草回复
-- 内置 MCP 服务器（/api/mcp），支持 Claude、Cursor 等客户端接入
-- 25 个集成，含 Linear/Jira/Slack/HubSpot/Zapier
-- 自托管仅需 PostgreSQL，最低 1 CPU 核与 1 GB 内存
+- 共享收件箱：实时聊天、邮件与工单，含分配、宏、SLA 与工作流
+- AI 从帮助中心回答客户并转人工，Copilot 为团队起草回复
+- 内置 MCP 服务器，外部 AI 客户端可搜索、分诊反馈与工单
+- 自托管含全部功能（SSO、审计日志），无需许可密钥
 
 ## 适用场景
 
-- 自托管一套客服工单与实时聊天系统
-- 收集用户功能建议投票并同步发布路线图与更新日志
-- 让内部 AI agent 通过 MCP 检索和处理工单与反馈
+- 集中管理客户聊天、邮件与工单并让 AI 先行回复
+- 收集功能请求投票并在发布时自动通知投票客户
+- 自托管部署客服系统且数据留在自有数据库
+- 通过 MCP 让 Claude/Cursor 等 AI 工具操作工单与反馈
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L7:  Open-source customer support and feedback.
 > L35: - **AI built in.** Quackback AI answers customers and drafts replies for your team, and an MCP server lets your own
-> L46: - **Quackback AI.** Answers customers from your help center and hands over to a person when it should. Copilot draf
+> L62: - **MCP server**, so AI tools can work in Quackback.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "QuackbackIO/quackback 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 373 --> 386
-    line [374, 375, 376, 377, 379, 380, 385]
+    title "QuackbackIO/quackback 星数(近 8 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 373 --> 389
+    line [374, 375, 376, 377, 379, 380, 385, 388]
 ```
 
-2026-11-29 374 → 2026-12-06 385（+11）
+2026-11-29 374 → 2026-12-07 388（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `26d17b4e0abf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5c181df29c97` · [字段定义](../../DATASET.md)*

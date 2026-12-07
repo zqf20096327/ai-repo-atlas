@@ -1,6 +1,6 @@
 # jiaminres/drop-the-ffn
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jiaminres/drop-the-ffn) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/jiaminres/drop-the-ffn) · 个人维护 · 中文 README
 
 **用列注意力替换 FFN 的 107M TinyStories 语言模型及训练工具**
 
@@ -41,6 +41,18 @@
 > L5: This 107M-parameter language model replaces the static feed-forward network (FFN) in all eight Transformer blocks wi
 > L15: Use Python 3.12. Clone this repository, then download **column-attention-256-step-62500.pt** into the directory con
 > L42: Use the weights and Python environment from the quick start. The published scores used a BF16-capable NVIDIA GPU an
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jiaminres/drop-the-ffn 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-06 11 → 2026-12-07 14（+3）
 
 
 ---

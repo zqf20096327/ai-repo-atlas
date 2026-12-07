@@ -1,6 +1,6 @@
 # mcpc-tech/ai-elements-remix-template
 
-⭐ 66 · TypeScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/mcpc-tech/ai-elements-remix-template) · [官网](https://ai-elements-remix-template.pages.dev/) · 组织维护
+⭐ 67 · TypeScript · MIT · 推送 2026-03-24 · [GitHub](https://github.com/mcpc-tech/ai-elements-remix-template) · [官网](https://ai-elements-remix-template.pages.dev/) · 组织维护
 
 **基于 Vercel AI SDK 的 ACP 客户端界面模板，连接本地/远程 agent**
 
@@ -44,12 +44,12 @@ Web 前端模板，使用 Vercel AI SDK 与 AI Elements 构建 Agent Client Prot
 ```mermaid
 xychart-beta
     title "mcpc-tech/ai-elements-remix-template 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-11-06 66 → 2026-12-06 66（+0）
+2026-11-07 66 → 2026-12-07 67（+1）
 
 
 ---

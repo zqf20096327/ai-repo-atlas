@@ -1,6 +1,6 @@
 # EnzoGitHub27/datapizza-streamlit-interface
 
-⭐ 42 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/EnzoGitHub27/datapizza-streamlit-interface) · [官网](https://deepaiug.vercel.app) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/EnzoGitHub27/datapizza-streamlit-interface) · [官网](https://deepaiug.vercel.app) · 组织维护
 
 **面向终端用户的 Streamlit LLM 聊天界面，支持本地 Ollama 与云模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EnzoGitHub27/datapizza-streamlit-interface 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-12-07"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-08 42 → 2026-12-06 42（+0）
+2026-11-08 42 → 2026-12-07 42（+0）
 
 
 ---

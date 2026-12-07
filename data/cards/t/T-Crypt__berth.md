@@ -1,10 +1,10 @@
 # T-Crypt/berth
 
-⭐ 305 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/T-Crypt/berth) · [官网](https://t-crypt.github.io/berth/) · 个人维护
+⭐ 306 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/T-Crypt/berth) · [官网](https://t-crypt.github.io/berth/) · 个人维护
 
-**单机 GPU 租约管理器：让多个 GPU 程序排队轮流用显存**
+**给本地 AI 用户管理 GPU 显卡租约与冲突的资源管理器**
 
-用 Go 编写的本地 GPU 资源管理器（守护进程 berthd），通过租约机制协调聊天模型、图像管线、语音引擎、游戏等进程对 GPU 显存的使用：按优先级排队、等持有者完成当前任务后卸载、等驱动确认显存释放再授予下一个，避免多进程同时加载导致 OOM。提供 OpenAI 兼容网关按需启动引擎、RAM 驻留与 cuda-checkpoint 快速切换、按卡预订时段、模型下载校验、遥测与 web UI。当前为 alpha（v0.6.1），Linux 为主、Windows 实验性支持。
+用 Go 编写的单二进制 GPU 资源管理器：让聊天模型、图像管线、游戏等程序按租约轮流使用显卡，避免同时加载导致 OOM 崩溃。通过 berthd 守护进程按优先级排队请求、卸载持有者、等驱动显示显存释放后再授权；提供 OpenAI 兼容网关按需启动引擎、RAM 驻留（cuda-checkpoint）、显卡排期、模型下载校验、Steam 游戏抢占等功能。支持 Linux（Windows 实验性），声明为 alpha（v0.6.1）。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 租约+四级优先级（hold/foreground/interactive/batch）的 GPU 排队与交接机制
-- OpenAI 兼容网关：一个端口按需启动/卸载引擎并流式返回
-- RAM 驻留与 cuda-checkpoint 加速引擎切换，支持 Docker/Podman 容器引擎
-- 自动发现 llama.cpp/Ollama/vLLM/ComfyUI 等引擎，报告无租约占用显存的进程
+- 按优先级排队的 GPU 租约机制（hold/foreground/interactive/batch）
+- 一个 OpenAI 兼容网关端口，按需启动/卸载引擎并代理 ComfyUI 工作流
+- 通过 cuda-checkpoint 将任意引擎驻留 RAM，减少重载
+- 读取并识别 llama.cpp、Ollama、vLLM、SGLang、LM Studio 等默认端口上的引擎
 
 ## 适用场景
 
-- 单机上让 LLM 引擎、ComfyUI、游戏共用一张卡而互不挤爆显存
-- 给 AI agent 提供统一网关按需启动对应模型引擎
-- 为训练/微调任务整卡独占并阻止自动抢占
-- 查看显存占用、队列等待原因与每张卡的遥测数据
+- 一台显卡上轮流跑聊天模型与 ComfyUI 而互不崩溃
+- 玩游戏时自动卸载 AI 引擎、退出后恢复
+- 给 agent 提供统一 API 端点按需调度本地模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Berth makes the programs on your PC take turns with the GPU's memory, so they stop crashing each
-> L126: - **`berth gateway`**: one OpenAI-compatible port. Name a model and Berth starts its engine,
-> L160: - **Finds your engines.** Berth reads llama.cpp, llama-swap, Ollama, vLLM, SGLang, ComfyUI,
+> L47: Use both. llama-swap swaps the models it starts from its own config, on demand. Berth governs
+> L132: - **`berth gateway`**: one OpenAI-compatible port. Name a model and Berth starts its engine,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "T-Crypt/berth 星数(近 17 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 138 --> 320
-    line [153, 290, 291, 292, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 305]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 138 --> 321
+    line [153, 290, 291, 292, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306]
 ```
 
-2026-11-06 153 → 2026-12-06 305（+152）
+2026-11-07 153 → 2026-12-07 306（+153）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `58d2807252a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9ac09e2182d3` · [字段定义](../../DATASET.md)*

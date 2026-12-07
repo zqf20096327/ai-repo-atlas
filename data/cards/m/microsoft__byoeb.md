@@ -1,6 +1,6 @@
 # microsoft/byoeb
 
-⭐ 43 · Python · CC-BY-4.0 · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/byoeb) · 组织维护
+⭐ 44 · Python · CC-BY-4.0 · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/byoeb) · 组织维护
 
 **构建专家审核 WhatsApp 聊天机器人的平台**
 
@@ -44,13 +44,13 @@ BYOeB（Build Your Own Expert Bot）是微软开源的平台，供开发者构�
 
 ```mermaid
 xychart-beta
-    title "microsoft/byoeb 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-06"]
-    y-axis "stars" 40 --> 44
-    line [42, 41, 42, 43, 43]
+    title "microsoft/byoeb 星数(近 4 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-12-07"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-02 42 → 2026-12-06 43（+1）
+2026-11-06 41 → 2026-12-07 44（+3）
 
 
 ---

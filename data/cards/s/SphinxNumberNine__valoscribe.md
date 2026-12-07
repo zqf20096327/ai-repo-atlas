@@ -1,6 +1,6 @@
 # SphinxNumberNine/valoscribe
 
-⭐ 19 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/SphinxNumberNine/valoscribe) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/SphinxNumberNine/valoscribe) · 个人维护
 
 **用计算机视觉与 OCR 从 Valorant 比赛视频提取结构化事件与选手状态**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SphinxNumberNine/valoscribe 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-06 15 → 2026-12-06 19（+4）
+2026-11-07 15 → 2026-12-07 20（+5）
 
 
 ---

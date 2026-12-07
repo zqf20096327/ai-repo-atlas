@@ -1,10 +1,10 @@
 # dineshsoudagar/local-llms-on-android
 
-⭐ 529 · Kotlin · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
+⭐ 532 · Kotlin · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
 
-**在 Android 手机上离线运行本地 LLM 的聊天与服务应用**
+**把 Android 手机变成本地 LLM 服务器与离线私人聊天应用**
 
-将 Android 手机作为本地 LLM 运行环境的应用：支持端侧离线聊天、图片/PDF 问答（含 OCR）、离线语音听写与音频转写、局域网服务器（Web UI 与 OpenAI 兼容 API）。后端支持 ONNX 与 LiteRT，内置 Qwen2.5、Qwen3、DeepSeek R1 Distill、Gemma 4 模型列表，可导入自定义 .litertlm 文件。模型不打包在 APK 内，安装后按需下载。Google Play 版含 €2.99 一次性 Pro 工具（网页搜索、图像工具、离线翻译等）；上下文长度受手机内存限制，应用按内存设上限并在崩溃后下调。
+面向 Android 用户的本地推理应用：离线聊天、PDF/图片/音频问答（OCR 与 Whisper 转录）、离线听写，并可作为局域网服务器向同网设备提供 OpenAI 兼容 API 与浏览器 Web UI。内置 Gemma 4、Qwen、DeepSeek R1 Distill 等 LiteRT/ONNX 模型，支持从设备存储导入 .litertlm 自定义模型（beta）。GitHub 提供免费 APK；Google Play 版额外提供 GGUF/Hugging Face 导入与 €2.99 买断的 Pro 工具（翻译、图像工具等）。模型不打包进 APK，需安装后在设备上下载。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- ONNX 与 LiteRT 双后端，内置 6 个不同规格的移动端模型
-- LAN 服务器提供 Web UI 与 OpenAI 兼容 API（/v1 端点）
-- 离线 Whisper 听写/转写、PDF OCR、BM25 文档检索
-- 支持导入自定义 .litertlm 模型与 Hugging Face 导入（Google Play 版 GGUF）
+- 局域网服务器提供 OpenAI 兼容 API 与浏览器 Web UI
+- 离线聊天、OCR 文档问答、Whisper 离线听写与音频转录
+- 内置 LiteRT/ONNX 模型并支持导入 .litertlm 自定义模型
+- 上下文长度按设备内存自动封顶，推荐 8K 基线
 
 ## 适用场景
 
-- 在无网络环境下用手机离线聊天和翻译
-- 把手机作为家庭局域网的本地 LLM 推理端点
-- 在手机上对照片和 PDF 做提问与摘要
-- 从浏览器或脚本通过 OpenAI 兼容 API 调用手机上的模型
+- 在无网环境下私人聊天并阅读 PDF/图片/音频
+- 把手机作为家庭局域网的共享推理端点
+- 在低端或高端手机上选择适配型号的模型运行
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `语音识别` `OCR` · 领域:对话与助手
+`聊天机器人` `文档问答` `OCR` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Turn your Android phone into a **local LLM server for your home network**, or chat privately on-device with text, im
-> L84: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
-> L113: - 🌐 **LAN server:** Serve the phone's selected model to devices on the same private network.
+> L76: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
+> L105: - 🌐 **LAN server:** Serve the phone's selected model to devices on the same private network.
+> L108: - 🔌 **OpenAI-compatible API:** Connect compatible clients through model and chat-completion endpoints.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dineshsoudagar/local-llms-on-android 星数(近 23 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 457 --> 535
-    line [463, 485, 486, 488, 489, 492, 493, 496, 498, 500, 502, 507, 511, 514, 515, 517, 518, 519, 520, 522, 523, 526, 529]
+    title "dineshsoudagar/local-llms-on-android 星数(近 24 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 457 --> 538
+    line [463, 485, 486, 488, 489, 492, 493, 496, 498, 500, 502, 507, 511, 514, 515, 517, 518, 519, 520, 522, 523, 526, 529, 532]
 ```
 
-2026-11-06 463 → 2026-12-06 529（+66）
+2026-11-07 463 → 2026-12-07 532（+69）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6a7ef06924cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9a4e43eab9e5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Monadical-SAS/selfhostyourtech
 
-⭐ 13 · Shell · 推送 2025-12-12 · [GitHub](https://github.com/Monadical-SAS/selfhostyourtech) · [官网](https://selfhostyour.tech) · 组织维护
+⭐ 14 · Shell · 推送 2025-12-12 · [GitHub](https://github.com/Monadical-SAS/selfhostyourtech) · [官网](https://selfhostyour.tech) · 组织维护
 
 **面向 1-100 人企业的 Docker 自托管全家桶部署套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Monadical-SAS/selfhostyourtech 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-07", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-06 12 → 2026-12-06 13（+1）
+2026-11-07 12 → 2026-12-07 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # iLearn-Lab/NovelClaw
 
-⭐ 377 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/iLearn-Lab/NovelClaw) · [官网](https://hitsz-ds.github.io/CoLong-Idea-Studio/) · 组织维护 · 中文 README
+⭐ 378 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/iLearn-Lab/NovelClaw) · [官网](https://hitsz-ds.github.io/CoLong-Idea-Studio/) · 组织维护 · 中文 README
 
 **面向长篇小说写作的 FastAPI 工作区：会话、章节与记忆管理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iLearn-Lab/NovelClaw 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06"]
+    title "iLearn-Lab/NovelClaw 星数(近 10 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 372 --> 379
-    line [378, 373, 375, 374, 375, 374, 375, 376, 377]
+    line [378, 373, 375, 374, 375, 374, 375, 376, 377, 378]
 ```
 
-2026-11-06 378 → 2026-12-06 377（-1）
+2026-11-07 378 → 2026-12-07 378（+0）
 
 
 ---

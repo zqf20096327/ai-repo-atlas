@@ -1,6 +1,6 @@
 # bamboosir1109/dsh-lanya
 
-⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/bamboosir1109/dsh-lanya) · [官网](https://bamboosir1109.github.io/dsh-lanya/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bamboosir1109/dsh-lanya) · [官网](https://bamboosir1109.github.io/dsh-lanya/) · 个人维护 · 中文 README
 
 **QQ 角色集成包：接入聊天、B站互动、语音与记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bamboosir1109/dsh-lanya 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-12", "2026-11-19", "2026-12-07"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-12 3 → 2026-12-06 4（+1）
+2026-11-12 3 → 2026-12-07 4（+1）
 
 
 ---

@@ -44,12 +44,12 @@ TheWebConf'24 论文 Linear-Time Graph Neural Networks for Scalable Recommendati
 ```mermaid
 xychart-beta
     title "QwQ2000/TheWebConf24-LTGNN-PyTorch 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

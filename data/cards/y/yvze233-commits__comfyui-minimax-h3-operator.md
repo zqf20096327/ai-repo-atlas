@@ -41,6 +41,18 @@
 > L5: 面向各类 AI Agent（Antigravity / Claude Code / Codex 等）的 **ComfyUI + MiniMax H3 全自动短剧制片 Skill**。从纯加法工作流构建、10 道确定性代码预检门、浏览
 > L31: 5. **Zero External Dependencies & Built-In Selftest (`scripts/selftest.mjs`)**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yvze233-commits/comfyui-minimax-h3-operator 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `5f89e8db68e3` · [字段定义](../../DATASET.md)*

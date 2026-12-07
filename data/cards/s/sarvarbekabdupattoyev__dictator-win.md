@@ -1,6 +1,6 @@
 # sarvarbekabdupattoyev/dictator-win
 
-⭐ 758 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sarvarbekabdupattoyev/dictator-win) · [官网](https://diktator.uz) · 个人维护
+⭐ 755 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/sarvarbekabdupattoyev/dictator-win) · [官网](https://diktator.uz) · 个人维护
 
 **Windows 上的 AI 代理：语音听写、代管 Telegram、控制电脑**
 
@@ -46,13 +46,13 @@ Telegram macOS 版 Dictator 的 Windows 移植。内置 Hermes Agent 在本机�
 
 ```mermaid
 xychart-beta
-    title "sarvarbekabdupattoyev/dictator-win 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "sarvarbekabdupattoyev/dictator-win 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 750 --> 759
-    line [751, 758]
+    line [751, 758, 755]
 ```
 
-2026-12-05 751 → 2026-12-06 758（+7）
+2026-12-05 751 → 2026-12-07 755（+4）
 
 
 ---

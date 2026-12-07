@@ -1,6 +1,6 @@
 # Shelpuk-AI-Technology-Consulting/kitty-bridge
 
-⭐ 16 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kitty-bridge) · [官网](https://www.shelpuk.com) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kitty-bridge) · [官网](https://www.shelpuk.com) · 组织维护
 
 **本地 LLM 代理桥：让 Claude Code/Codex 等编码 agent 接入任意模型商**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Shelpuk-AI-Technology-Consulting/kitty-bridge 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-06 16 → 2026-12-06 16（+0）
+2026-11-07 16 → 2026-12-07 16（+0）
 
 
 ---

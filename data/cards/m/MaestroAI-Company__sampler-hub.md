@@ -1,6 +1,6 @@
 # MaestroAI-Company/sampler-hub
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/MaestroAI-Company/sampler-hub) · [官网](https://maestroai.company/sampler/) · 组织维护
 
 **自托管同步枢纽：多设备同步 Opera 数据并共享本地 AI 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L3: Sampler-Hub is a small self-hosted server that keeps your Opera devices in sync. Install it on a computer you own, p
 > L7: - **Shared AI**: Ollama, LM Studio and llama.cpp running on the hub's computer can be used from every paired device,
 > L8: - **Local models**: the hub can download and run llama.cpp models itself. It picks the GPU backend for you, and you 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MaestroAI-Company/sampler-hub 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-07"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-11-27 3 → 2026-12-07 11（+8）
 
 
 ---

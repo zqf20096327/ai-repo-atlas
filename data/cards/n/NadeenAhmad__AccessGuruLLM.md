@@ -1,6 +1,6 @@
 # NadeenAhmad/AccessGuruLLM
 
-⭐ 18 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/NadeenAhmad/AccessGuruLLM) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/NadeenAhmad/AccessGuruLLM) · 组织维护
 
 **面向无障碍研究者的 HTML 违规检测/修正系统与基准数据集**
 
@@ -47,12 +47,12 @@ ASSETS '25 论文的配套仓库：结合 Axe-Playwright 无障碍测试引擎�
 ```mermaid
 xychart-beta
     title "NadeenAhmad/AccessGuruLLM 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-26 17 → 2026-12-06 18（+1）
+2026-11-26 17 → 2026-12-07 19（+2）
 
 
 ---

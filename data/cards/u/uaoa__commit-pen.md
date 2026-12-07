@@ -45,12 +45,12 @@ Commit Pen 是一个 VS Code 扩展，读取仓库 diff 后发送给 Claude，�
 ```mermaid
 xychart-beta
     title "uaoa/commit-pen 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-01 19 → 2026-12-06 19（+0）
+2026-11-02 19 → 2026-12-07 19（+0）
 
 
 ---

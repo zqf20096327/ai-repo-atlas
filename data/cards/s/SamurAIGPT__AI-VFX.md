@@ -1,6 +1,6 @@
 # SamurAIGPT/AI-VFX
 
-⭐ 33 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/SamurAIGPT/AI-VFX) · [官网](https://video-generator-three-kappa.vercel.app/) · 组织维护
+⭐ 34 · JavaScript · MIT · 推送 2026-02-05 · [GitHub](https://github.com/SamurAIGPT/AI-VFX) · [官网](https://video-generator-three-kappa.vercel.app/) · 组织维护
 
 **面向创作者的 AI 视频特效生成 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SamurAIGPT/AI-VFX 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
-    y-axis "stars" 29 --> 34
-    line [30, 32, 33, 33]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
+    y-axis "stars" 29 --> 35
+    line [30, 32, 33, 34]
 ```
 
-2026-11-06 30 → 2026-12-06 33（+3）
+2026-11-07 30 → 2026-12-07 34（+4）
 
 
 ---

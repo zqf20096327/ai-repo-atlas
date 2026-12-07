@@ -1,6 +1,6 @@
 # blackwell-systems/gcf
 
-⭐ 64 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/blackwell-systems/gcf) · [官网](http://www.gcformat.com/) · 组织维护 · 中文 README
+⭐ 64 · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/blackwell-systems/gcf) · [官网](http://www.gcformat.com/) · 组织维护 · 中文 README
 
 **面向 LLM agent 的结构化数据序列化格式与多语言编解码 SDK**
 
@@ -46,12 +46,12 @@ GCF 是一种用于结构化数据的文本序列化格式，定位为在 agent 
 ```mermaid
 xychart-beta
     title "blackwell-systems/gcf 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-07"]
     y-axis "stars" 59 --> 65
     line [60, 61, 62, 63, 64, 64]
 ```
 
-2026-11-06 60 → 2026-12-06 64（+4）
+2026-11-07 60 → 2026-12-07 64（+4）
 
 
 ---

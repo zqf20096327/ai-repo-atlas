@@ -1,6 +1,6 @@
 # werker-ai/werker
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/werker-ai/werker) · [官网](https://werker.cloud) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/werker-ai/werker) · [官网](https://werker.cloud) · 组织维护
 
 **描述任务即可生成 agent 团队并在沙箱中运行的开源编排平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "werker-ai/werker 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-06 3（+0）
+2026-12-04 3 → 2026-12-07 4（+1）
 
 
 ---

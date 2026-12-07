@@ -1,6 +1,6 @@
 # workstonedai-collab/georisk-agent
 
-⭐ 3 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/workstonedai-collab/georisk-agent) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **地缘政治风险研究智能体：检索公开资料并产出带来源的报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

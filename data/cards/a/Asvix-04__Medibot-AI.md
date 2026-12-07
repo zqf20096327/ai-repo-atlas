@@ -1,6 +1,6 @@
 # Asvix-04/Medibot-AI
 
-⭐ 11 · JavaScript · Unlicense · 推送 2025-12-10 · [GitHub](https://github.com/Asvix-04/Medibot-AI) · [官网](https://www.medibot-ai.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向用户的 AI 医疗聊天机器人：问答、健康追踪与医院查找**
 
@@ -11,7 +11,7 @@ ASVIX 出品的 AI 医疗聊天机器人，通过对话界面帮助用户验证�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

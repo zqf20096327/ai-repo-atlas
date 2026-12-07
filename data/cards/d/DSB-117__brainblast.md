@@ -1,6 +1,6 @@
 # DSB-117/brainblast
 
-⭐ 75 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/DSB-117/brainblast) · [官网](https://www.npmjs.com/package/brainblast) · 个人维护
+⭐ 74 · TypeScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/DSB-117/brainblast) · [官网](https://www.npmjs.com/package/brainblast) · 个人维护
 
 **为 AI 编码 agent 做外部 API/SDK 前置研究与 CI 静态审计的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DSB-117/brainblast 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 74 --> 92
-    line [91, 81, 76, 75, 75]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 73 --> 92
+    line [91, 81, 76, 75, 74]
 ```
 
-2026-11-06 91 → 2026-12-06 75（-16）
+2026-11-07 91 → 2026-12-07 74（-17）
 
 
 ---

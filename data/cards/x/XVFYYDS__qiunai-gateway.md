@@ -42,6 +42,18 @@
 > L15: - **固定 Base URL**：客户端只需配置一次 `http://127.0.0.1:3425/v1`（开启局域网共享后可使用局域网地址）与网关签发的 `Gateway Key`。
 > L17: - **多协议聚合与容灾**：支持 `OpenAI` / `Anthropic` / `Gemini` 及自定义兼容上游，支持自动拉取模型列表、单供应商一键启停、模型别名热切换与备用路由故障转移。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XVFYYDS/qiunai-gateway 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `49f3bd694017` · [字段定义](../../DATASET.md)*

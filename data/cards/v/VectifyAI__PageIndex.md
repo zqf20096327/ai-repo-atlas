@@ -1,10 +1,10 @@
 # VectifyAI/PageIndex
 
-⭐ 40,882 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
+⭐ 40,888 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/VectifyAI/PageIndex) · [官网](https://pageindex.ai) · 组织维护
 
-**开发者的无向量树索引 RAG 引擎：LLM 推理检索长文档**
+**给开发者的无向量、基于推理的文档 RAG 检索引擎**
 
-以 Python SDK 形式提供的文档检索引擎：不建向量库、不做分块，而是从 PDF 版面提取层级树索引，由 LLM 以推理方式在树上检索并回答。提供本地与云两种模式，本地处理文本型 PDF，云托管扫描件与图像文档并支持框级引用。模型调用遵循 LiteLLM 命名，可指定不同提供商；亦可将检索工具接入已有的 agent 框架，或通过 MCP server 使用。
+PageIndex 用层级树索引替代向量索引做长文档检索：索引阶段从 PDF 版面提取树结构并由基础模型补充摘要，检索阶段由 LLM agent 沿树推理定位页面后生成带页码引用的答案。以 Python SDK 提供，支持本地模式（文本 PDF、自带 LLM API key）与 PageIndex Cloud（扫描件/多模态、云端托管索引与存储、框级引用）。模型命名遵循 LiteLLM，可混用不同提供商。维护方 Vectify 同时提供 Page Search/Extract/Classify/Split 等 Cloud API 及 VPC/本地部署选项。
 
 ## 筛选速览
 
@@ -27,38 +27,39 @@
 
 ## 能力要点
 
-- 树结构索引来自 PDF 版面提取，无需向量库与分块
-- chat() 支持流式输出、页级与框级引用、多文档与多轮对话
-- 可输出 OpenAI/Anthropic 协议格式的响应，并提供 agent 工具接入方式
-- 本地/云双模式：云托管支持扫描件、多模态与 MCP server
+- 树索引 + LLM 推理检索，无向量数据库与切块
+- 答案附页级引用（Cloud 支持页面证据框定位）
+- 本地/云双模式 SDK，模型命名遵循 LiteLLM，可多提供商混用
+- 可通过 agent 工具接入既有 agent，无需自设 chat 模型
 
 ## 适用场景
 
-- 对财报、法律文书等长文档做可溯源的问答检索
-- 在已有 agent 中挂载文档检索工具
-- 从 PDF 按字段提取 JSON 结构化数据
+- 对财报、法律、监管文件等长专业文档做带引用的问答
+- 用页搜索 API 只把相关页面送入 LLM 以降低 token 成本
+- 让现有 agent 通过工具检索已索引的文档库
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L43: <blockquote>PageIndex is a vectorless , reasoning-based RAG engine that mirrors how humans read , delivering tracea
-> L74: **Have a Claude subscription?** PageIndex can use your subscription to call Claude models through Claude Code: usag
+> L33: Inspired by AlphaGo, **PageIndex** replaces the vector index with a **hierarchical tree index** and lets an LLM **r
+> L36: 2. **Retrieve**: agentically **search that tree** with LLM reasoning
+> L212: `chat()` runs PageIndex's agent on your LLM: it finds the right pages, then writes the answer.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "VectifyAI/PageIndex 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 39484 --> 41009
-    line [39611, 40229, 40349, 40371, 40400, 40408, 40429, 40446, 40452, 40457, 40476, 40489, 40495, 40684, 40744, 40764, 40787, 40796, 40819, 40833, 40843, 40851, 40868, 40879, 40882, 40882]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 39484 --> 41015
+    line [39611, 40229, 40349, 40371, 40400, 40408, 40429, 40446, 40452, 40457, 40476, 40489, 40495, 40684, 40744, 40764, 40787, 40796, 40819, 40833, 40843, 40851, 40868, 40879, 40882, 40888]
 ```
 
-2026-11-06 39,611 → 2026-12-06 40,882（+1,271）
+2026-11-07 39,611 → 2026-12-07 40,888（+1,277）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `59bf5dd9acd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `3c3c601d430d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # NycolazSec/tcpcat
 
-⭐ 12 · Go · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/NycolazSec/tcpcat) · [官网](https://tcpcat.io) · 个人维护
+⭐ 13 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/NycolazSec/tcpcat) · [官网](https://tcpcat.io) · 个人维护
 
 **给系统管理员的外部端口暴露扫描器，离线 AI 解释每个开放端口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NycolazSec/tcpcat 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-27 11 → 2026-12-06 12（+1）
+2026-11-27 11 → 2026-12-07 13（+2）
 
 
 ---

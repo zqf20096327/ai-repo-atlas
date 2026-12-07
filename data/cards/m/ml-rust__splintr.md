@@ -1,6 +1,6 @@
 # ml-rust/splintr
 
-⭐ 63 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ml-rust/splintr) · [官网](https://crates.io/crates/splintr) · 组织维护
+⭐ 64 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ml-rust/splintr) · [官网](https://crates.io/crates/splintr) · 组织维护
 
 **为 LLM 应用提供 Rust 高速分词器，含 Python 绑定**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ml-rust/splintr 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 60 --> 64
-    line [61, 63, 63]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 60 --> 65
+    line [61, 63, 64]
 ```
 
-2026-11-06 61 → 2026-12-06 63（+2）
+2026-11-07 61 → 2026-12-07 64（+3）
 
 
 ---

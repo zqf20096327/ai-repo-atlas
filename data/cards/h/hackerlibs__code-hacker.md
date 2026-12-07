@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hackerlibs/code-hacker 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "hackerlibs/code-hacker 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 53 --> 56
-    line [55, 54]
+    line [55, 54, 54]
 ```
 
-2026-11-06 55 → 2026-12-06 54（-1）
+2026-11-07 55 → 2026-12-07 54（-1）
 
 
 ---

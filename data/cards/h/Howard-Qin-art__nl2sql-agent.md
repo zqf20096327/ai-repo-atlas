@@ -1,6 +1,6 @@
 # Howard-Qin-art/nl2sql-agent
 
-⭐ 5 · Python · 推送 2026-10-28 · [GitHub](https://github.com/Howard-Qin-art/nl2sql-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **中文自然语言转 SQL 的只读查询 Agent，附评测体系**
 

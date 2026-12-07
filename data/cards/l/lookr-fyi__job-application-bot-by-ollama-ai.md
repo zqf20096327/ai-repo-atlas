@@ -1,6 +1,6 @@
 # lookr-fyi/job-application-bot-by-ollama-ai
 
-⭐ 479 · 推送 2026-03-03 · [GitHub](https://github.com/lookr-fyi/job-application-bot-by-ollama-ai) · [官网](https://jobhuntr.fyi) · 组织维护
+⭐ 480 · 推送 2026-03-03 · [GitHub](https://github.com/lookr-fyi/job-application-bot-by-ollama-ai) · [官网](https://jobhuntr.fyi) · 组织维护
 
 **面向求职者的自动投递 AI agent 桌面应用**
 
@@ -46,12 +46,12 @@ JobHuntr 是一款求职自动化 AI agent 桌面应用（macOS/Windows 下载�
 ```mermaid
 xychart-beta
     title "lookr-fyi/job-application-bot-by-ollama-ai 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 471 --> 480
-    line [472, 474, 475, 476, 477, 478, 479, 479]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 471 --> 481
+    line [472, 474, 475, 476, 477, 478, 479, 480]
 ```
 
-2026-11-06 472 → 2026-12-06 479（+7）
+2026-11-07 472 → 2026-12-07 480（+8）
 
 
 ---

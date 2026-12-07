@@ -1,6 +1,6 @@
 # jellydn/tiny-coding-agent
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jellydn/tiny-coding-agent) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jellydn/tiny-coding-agent) · 个人维护 · 中文 README
 
 **TypeScript 编写的轻量可扩展终端编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jellydn/tiny-coding-agent 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-06 15 → 2026-12-06 15（+0）
+2026-11-07 15 → 2026-12-07 15（+0）
 
 
 ---

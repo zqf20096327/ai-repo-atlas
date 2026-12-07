@@ -1,6 +1,6 @@
 # ebarti/JobCtrl
 
-⭐ 84 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ebarti/JobCtrl) · [官网](https://jobctrl.dev) · 个人维护
+⭐ 84 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ebarti/JobCtrl) · [官网](https://jobctrl.dev) · 个人维护
 
 **本地求职自动化应用：审批门控的职位发现与简历定制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ebarti/JobCtrl 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-12-03", "2026-12-07"]
     y-axis "stars" 79 --> 87
     line [80, 83, 84, 86, 85, 84, 84]
 ```
 
-2026-11-06 80 → 2026-12-06 84（+4）
+2026-11-07 80 → 2026-12-07 84（+4）
 
 
 ---

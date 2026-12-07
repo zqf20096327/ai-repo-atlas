@@ -1,6 +1,6 @@
 # microsoft/agentpex
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-04-29 · [GitHub](https://github.com/microsoft/agentpex) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-04-29 · [GitHub](https://github.com/microsoft/agentpex) · 组织维护
 
 **开发者用的 agent 轨迹导入与评测工具，对轨迹做规范抽取与评分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agentpex 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-06"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-06", "2026-12-07"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-02 11 → 2026-12-06 11（+0）
+2026-11-06 11 → 2026-12-07 12（+1）
 
 
 ---

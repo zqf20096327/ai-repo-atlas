@@ -46,12 +46,12 @@ Neural Assets 论文的官方代码实现：用 JAX 编写，包含从输入数�
 ```mermaid
 xychart-beta
     title "google-deepmind/neural_assets 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

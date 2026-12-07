@@ -1,6 +1,6 @@
 # loadkpi/simplified-technical-russian-skill
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-08-11 · [GitHub](https://github.com/loadkpi/simplified-technical-russian-skill) · 个人维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-08-11 · [GitHub](https://github.com/loadkpi/simplified-technical-russian-skill) · 个人维护
 
 **让 AI 编程代理按 ГОСТ Р 58049—2017 写简化俄语技术文本的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "loadkpi/simplified-technical-russian-skill 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 11 --> 30
-    line [12, 19, 20, 21, 24, 25, 26, 27, 28, 29, 29]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 11 --> 31
+    line [12, 19, 20, 21, 24, 25, 26, 27, 28, 29, 30]
 ```
 
-2026-11-06 12 → 2026-12-06 29（+17）
+2026-11-07 12 → 2026-12-07 30（+18）
 
 
 ---

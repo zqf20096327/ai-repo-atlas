@@ -1,6 +1,6 @@
 # PerryLink/dsh-data-quality
 
-⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
+⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的确定性数据质量插件：梳理/清洗/核查 CSV**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-data-quality 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-07"]
     y-axis "stars" 52 --> 57
     line [54, 53, 54, 55, 56, 56]
 ```
 
-2026-11-06 54 → 2026-12-06 56（+2）
+2026-11-07 54 → 2026-12-07 56（+2）
 
 
 ---

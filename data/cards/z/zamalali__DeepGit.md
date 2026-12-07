@@ -1,6 +1,6 @@
 # zamalali/DeepGit
 
-⭐ 930 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/zamalali/DeepGit) · [官网](https://deepgit.vercel.app) · 个人维护
+⭐ 932 · Python · MIT · 推送 2026-08-30 · [GitHub](https://github.com/zamalali/DeepGit) · [官网](https://deepgit.vercel.app) · 个人维护
 
 **帮开发者用自然语言找最匹配 GitHub 仓库的 agentic 研究引擎**
 
@@ -46,12 +46,12 @@ DeepGit 是面向 GitHub 的 agentic 搜索引擎：将自然语言请求解析�
 ```mermaid
 xychart-beta
     title "zamalali/DeepGit 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-28", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 922 --> 931
-    line [923, 928, 929, 928, 929, 930, 930]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-28", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 922 --> 933
+    line [923, 928, 929, 928, 929, 930, 932]
 ```
 
-2026-11-06 923 → 2026-12-06 930（+7）
+2026-11-07 923 → 2026-12-07 932（+9）
 
 
 ---

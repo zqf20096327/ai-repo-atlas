@@ -1,6 +1,6 @@
 # yurika0211/lucky-agent
 
-⭐ 17 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
+⭐ 17 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
 
 **Go 实现的 Agent 框架：长任务规划、长期记忆与多渠道运行时**
 
@@ -48,12 +48,12 @@ LuckyAgent 是一套 Go 编写的 Agent 基础设施：CLI、HTTP API 和消息�
 ```mermaid
 xychart-beta
     title "yurika0211/lucky-agent 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 14 --> 18
     line [15, 17, 17]
 ```
 
-2026-11-06 15 → 2026-12-06 17（+2）
+2026-11-07 15 → 2026-12-07 17（+2）
 
 
 ---

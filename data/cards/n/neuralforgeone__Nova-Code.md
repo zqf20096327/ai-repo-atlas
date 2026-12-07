@@ -41,6 +41,18 @@ Tauri + Rust + SolidJS 构建的桌面应用，用于并行运行 AI 编码代�
 > L24: |Anthropic (Claude)|API key, through the Claude Agent SDK|
 > L63: |`sidecar/`|The agent sidecar (Node): the event protocol, NovaCode's own tool loop, the provider adapters and the C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neuralforgeone/Nova-Code 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `3afa1accd91f` · [字段定义](../../DATASET.md)*

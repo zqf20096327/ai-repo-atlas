@@ -1,6 +1,6 @@
 # Primex-tech-Future/artificial-intelligence
 
-⭐ 29 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Primex-tech-Future/artificial-intelligence) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Primex-tech-Future/artificial-intelligence) · 组织维护
 
 **面向 Stellar/Soroban 生态的 LLM 分析服务与 TypeScript SDK**
 
@@ -46,12 +46,12 @@ Monorepo 包含两部分：Python 侧是 stellar-ai，基于 FastAPI 的服务�
 ```mermaid
 xychart-beta
     title "Primex-tech-Future/artificial-intelligence 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-03", "2026-12-07"]
     y-axis "stars" 11 --> 30
     line [12, 29, 29]
 ```
 
-2026-11-01 12 → 2026-12-06 29（+17）
+2026-11-02 12 → 2026-12-07 29（+17）
 
 
 ---

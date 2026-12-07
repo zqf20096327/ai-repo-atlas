@@ -1,6 +1,6 @@
 # zaneGittins/skybreaker
 
-⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/zaneGittins/skybreaker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在自有服务器沙箱中运行编程 agent 的凭证隔离代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

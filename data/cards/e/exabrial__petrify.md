@@ -1,6 +1,6 @@
 # exabrial/petrify
 
-⭐ 22 · Java · EUPL-1.2 · 推送 2026-11-18 · [GitHub](https://github.com/exabrial/petrify) · 个人维护
+⭐ 22 · Java · EUPL-1.2 · 推送 2026-12-06 · [GitHub](https://github.com/exabrial/petrify) · 个人维护
 
 **将 ONNX/LightGBM/scikit-learn 模型编译为 JVM 字节码的编译器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "exabrial/petrify 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-16", "2026-11-20", "2026-11-23", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-16", "2026-11-20", "2026-11-23", "2026-12-07"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 22, 22]
 ```
 
-2026-11-06 18 → 2026-12-06 22（+4）
+2026-11-07 18 → 2026-12-07 22（+4）
 
 
 ---

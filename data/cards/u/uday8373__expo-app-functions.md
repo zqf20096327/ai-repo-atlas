@@ -41,6 +41,18 @@
 > L7: - **Write TypeScript, not Kotlin.** Declare functions with a small schema; the config plugin generates the Kotlin se
 > L21: AppFunctions is Android's on-device version of MCP. An app exposes functions with typed parameters and descriptions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uday8373/expo-app-functions 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `49be6b7efcc5` · [字段定义](../../DATASET.md)*

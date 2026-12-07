@@ -45,12 +45,12 @@ TrustStrike Labs 维护的故意脆弱的 MCP 服务器集合，按 OWASP MCP To
 ```mermaid
 xychart-beta
     title "truststrikelabs/BrokenMCP 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-06 14 → 2026-12-06 14（+0）
+2026-11-07 14 → 2026-12-07 14（+0）
 
 
 ---

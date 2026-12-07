@@ -1,6 +1,6 @@
 # browser-use/sdk
 
-⭐ 30 · Python · 推送 2026-12-05 · [GitHub](https://github.com/browser-use/sdk) · [官网](https://docs.cloud.browser-use.com) · 组织维护
+⭐ 31 · Python · 推送 2026-12-06 · [GitHub](https://github.com/browser-use/sdk) · [官网](https://docs.cloud.browser-use.com) · 组织维护
 
 **Browser Use Cloud 官方多语言 SDK：接入云端浏览器代理与托管浏览器**
 
@@ -44,12 +44,12 @@ Browser Use Cloud 的官方 SDK 集合，提供 Python（PyPI）与 TypeScript�
 ```mermaid
 xychart-beta
     title "browser-use/sdk 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 26 --> 31
-    line [27, 29, 30, 30]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 26 --> 32
+    line [27, 29, 30, 31]
 ```
 
-2026-11-06 27 → 2026-12-06 30（+3）
+2026-11-07 27 → 2026-12-07 31（+4）
 
 
 ---

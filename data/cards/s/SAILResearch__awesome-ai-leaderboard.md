@@ -1,6 +1,6 @@
 # SAILResearch/awesome-ai-leaderboard
 
-⭐ 384 · 推送 2026-12-04 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护 · 中文 README
+⭐ 385 · 推送 2026-12-04 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护 · 中文 README
 
 **AI 排行榜/基准评测资源的策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SAILResearch/awesome-ai-leaderboard 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 381 --> 385
-    line [384, 383, 382, 383, 384, 384]
+    x-axis ["2026-11-07", "2026-11-19", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 381 --> 386
+    line [384, 383, 382, 383, 384, 385]
 ```
 
-2026-11-06 384 → 2026-12-06 384（+0）
+2026-11-07 384 → 2026-12-07 385（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bazylhorsey/mcp-server-obsidian
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/bazylhorsey/mcp-server-obsidian) · [官网](https://www.npmjs.com/package/mcp-server-obsidian) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bazylhorsey/mcp-server-obsidian) · [官网](https://www.npmjs.com/package/mcp-server-obsidian) · 个人维护
 
 **让 MCP 客户端读写与检索 Obsidian 笔记库的服务器**
 
@@ -40,6 +40,18 @@
 > L6: A Model Context Protocol (MCP) server for Obsidian vaults: notes, search, knowledge graph analysis, canvas, Dataview
 > L118: Requires Node.js 22.13 or newer. There is nothing to install by hand: an MCP client starts the server with `npx`, 
 > L130: claude mcp add obsidian -e OBSIDIAN_VAULT_PATH=/path/to/your/vault -- npx -y mcp-server-obsidian
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bazylhorsey/mcp-server-obsidian 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-06 23 → 2026-12-07 23（+0）
 
 
 ---

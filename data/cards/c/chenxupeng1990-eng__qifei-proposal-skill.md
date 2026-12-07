@@ -1,6 +1,6 @@
 # chenxupeng1990-eng/qifei-proposal-skill
 
-⭐ 118 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/chenxupeng1990-eng/qifei-proposal-skill) · 个人维护 · 中文 README
+⭐ 120 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/chenxupeng1990-eng/qifei-proposal-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 用的提案生产与演播 Skill 套件**
 
@@ -41,6 +41,18 @@
 > L8:  一套给 AI Agent 用的提案生产与演播系统：策略、母稿、视觉、评审、交付与离线 HTML 讲解台，每一步都有人拍板、有脚本把关。
 > L86: **Proposal Skill V2 管的是整条链路**：理解资料、建立观点、写成母稿、锁定视觉语言、逐页生产、吸收评论、核对交付，以及在定稿之后把方案编译成可直接上台投屏的**离线 HTML 讲解台**。Agent 负责推进，
 > L279: |`api_full`|任意支持文件、命令、图像 API 与视觉理解的 Agent，同样支持完整生产|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chenxupeng1990-eng/qifei-proposal-skill 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 117 --> 121
+    line [118, 120]
+```
+
+2026-12-06 118 → 2026-12-07 120（+2）
 
 
 ---

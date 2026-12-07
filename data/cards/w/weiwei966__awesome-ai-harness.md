@@ -1,6 +1,6 @@
 # weiwei966/awesome-ai-harness
 
-⭐ 137 · CC0-1.0 · 推送 2026-08-19 · [GitHub](https://github.com/weiwei966/awesome-ai-harness) · 个人维护 · 中文 README
+⭐ 138 · CC0-1.0 · 推送 2026-08-19 · [GitHub](https://github.com/weiwei966/awesome-ai-harness) · 个人维护 · 中文 README
 
 **AI agent harness 工程知识清单：上下文/工具/循环/记忆等主题策展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weiwei966/awesome-ai-harness 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 136 --> 138
-    line [137, 137]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 136 --> 139
+    line [137, 138]
 ```
 
-2026-11-06 137 → 2026-12-06 137（+0）
+2026-11-07 137 → 2026-12-07 138（+1）
 
 
 ---

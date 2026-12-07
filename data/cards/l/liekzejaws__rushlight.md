@@ -1,6 +1,6 @@
 # liekzejaws/rushlight
 
-⭐ 84 · Java · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/liekzejaws/rushlight) · 个人维护
+⭐ 85 · Java · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/liekzejaws/rushlight) · 个人维护
 
 **离线生存手机应用：本地 LLM+地图+P2P 共享，断网可用**
 
@@ -46,12 +46,12 @@ OsmAnd 的 Android fork，面向记者、活动人士与人道工作者等高威
 ```mermaid
 xychart-beta
     title "liekzejaws/rushlight 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 76 --> 85
-    line [77, 79, 80, 81, 82, 83, 84, 84]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 76 --> 86
+    line [77, 79, 80, 81, 82, 83, 84, 85]
 ```
 
-2026-11-06 77 → 2026-12-06 84（+7）
+2026-11-07 77 → 2026-12-07 85（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # twhite-gh/sweb
 
-⭐ 103 · Go · 推送 2025-12-10 · [GitHub](https://github.com/twhite-gh/sweb) · [官网](https://vps.loc.cc) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Go 单文件 Web 服务器：静态文件/上传/WebDAV/多协议代理**
 

@@ -1,6 +1,6 @@
 # bhurghundii/vibecheck.dev
 
-⭐ 15 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/bhurghundii/vibecheck.dev) · [官网](https://bhurghundii.com/vibecheck.dev/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bhurghundii/vibecheck.dev) · [官网](https://bhurghundii.com/vibecheck.dev/) · 个人维护
 
 **自托管 PR 合并门禁：用 AI 出题检验作者是否理解自己的代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bhurghundii/vibecheck.dev 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
     y-axis "stars" 10 --> 16
     line [11, 14, 15, 15]
 ```
 
-2026-11-06 11 → 2026-12-06 15（+4）
+2026-11-07 11 → 2026-12-07 15（+4）
 
 
 ---

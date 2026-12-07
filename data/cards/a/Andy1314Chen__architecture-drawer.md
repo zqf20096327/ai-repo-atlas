@@ -1,6 +1,6 @@
 # Andy1314Chen/architecture-drawer
 
-⭐ 48 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Andy1314Chen/architecture-drawer) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Andy1314Chen/architecture-drawer) · 个人维护 · 中文 README
 
 **给 AI 编程 agent 的技能：文本架构描述生成可编辑 PPT 图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Andy1314Chen/architecture-drawer 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-11-07", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49]
 ```
 
-2026-11-06 47 → 2026-12-06 48（+1）
+2026-11-07 47 → 2026-12-07 49（+2）
 
 
 ---

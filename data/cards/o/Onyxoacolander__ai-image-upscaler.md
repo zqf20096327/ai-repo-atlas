@@ -1,6 +1,6 @@
 # Onyxoacolander/ai-image-upscaler
 
-⭐ 178 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Onyxoacolander/ai-image-upscaler) · 个人维护
+⭐ 176 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Onyxoacolander/ai-image-upscaler) · 个人维护
 
 **Windows 本地 AI 图片放大工具：无需云端最高 4x 超分**
 
@@ -39,6 +39,18 @@
 
 > L3: Upscale photos and artwork on your own PC. This app runs a local model, so nothing is uploaded and there is no limit
 > L15: Everything runs locally. The model is downloaded once and then works offline. Your images never leave the machine, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Onyxoacolander/ai-image-upscaler 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 175 --> 179
+    line [178, 176]
+```
+
+2026-12-06 178 → 2026-12-07 176（-2）
 
 
 ---

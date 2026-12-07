@@ -1,6 +1,6 @@
 # 0xTaoZ/brain-recall
 
-⭐ 12 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xTaoZ/brain-recall) · 个人维护 · 中文 README
 
 **给编码 agent 提供跨会话共享记忆的本地检索框架**
 
@@ -41,6 +41,18 @@
 > L7: **One memory framework for every coding agent, every model and every teammate.**
 > L10: every new session starts blank. `brain-recall` turns everything your agents
 > L37: In Cursor, Claude Desktop or any MCP client: `uvx brain-recall mcp` (details).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xTaoZ/brain-recall 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 39
+    line [12, 37]
+```
+
+2026-12-06 12 → 2026-12-07 37（+25）
 
 
 ---

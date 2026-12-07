@@ -1,6 +1,6 @@
 # hay-chat/hay-core
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/hay-chat/hay-core) · [官网](https://hay.chat/) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/hay-chat/hay-core) · [官网](https://hay.chat/) · 组织维护
 
 **自托管电商 AI 客服系统：可执行查单、退款等操作**
 
@@ -39,6 +39,18 @@
 
 > L3: Hay.chat is self-hosted AI customer support software. Its AI agents resolve customer requests instead of just answer
 > L19: Hay.chat lets businesses deploy AI agents that handle customer support 24/7 across multiple channels. Agents are gr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hay-chat/hay-core 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PerryLink/jevcore
 
-⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护 · 中文 README
+⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护 · 中文 README
 
 **为 DSH/MCP agent 提供类型化判定问答的插件**
 
@@ -46,12 +46,12 @@ jevcore 是面向 DeepSeek Harness 与 MCP 宿主的判定层：不生成散文�
 ```mermaid
 xychart-beta
     title "PerryLink/jevcore 星数(近 12 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-07"]
     y-axis "stars" 101 --> 113
     line [102, 103, 105, 107, 108, 109, 110, 111, 112, 111, 110, 110]
 ```
 
-2026-11-06 102 → 2026-12-06 110（+8）
+2026-11-07 102 → 2026-12-07 110（+8）
 
 
 ---

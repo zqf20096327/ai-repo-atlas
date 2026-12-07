@@ -1,6 +1,6 @@
 # lhlizdabezt/NhapMonAI
 
-⭐ 27 · Jupyter Notebook · 推送 2026-08-28 · [GitHub](https://github.com/lhlizdabezt/NhapMonAI) · [官网](https://github.com/lhlizdabezt/NhapMonAI/releases/latest) · 个人维护
+⭐ 28 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/lhlizdabezt/NhapMonAI) · [官网](https://github.com/lhlizdabezt/NhapMonAI/releases/latest) · 个人维护
 
 **越南车牌识别学术原型：YOLO 检测 + OCR 桌面推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lhlizdabezt/NhapMonAI 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 19 --> 28
-    line [20, 23, 22, 23, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 19 --> 29
+    line [20, 23, 22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-06 20 → 2026-12-06 27（+7）
+2026-11-07 20 → 2026-12-07 28（+8）
 
 
 ---

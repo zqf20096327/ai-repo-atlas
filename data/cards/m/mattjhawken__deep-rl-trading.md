@@ -40,6 +40,18 @@
 > L3: This repository contains a trading agent that leverages deep-Q learning (RL) and an encoder-based transformer, built
 > L28: To run the agent and start training, use the following command:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mattjhawken/deep-rl-trading 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-06 14 → 2026-12-07 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7c9f9d46e143` · [字段定义](../../DATASET.md)*

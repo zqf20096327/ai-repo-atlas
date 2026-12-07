@@ -1,6 +1,6 @@
 # genmilab/LSTA
 
-⭐ 3 · Python · 推送 2026-10-31 · [GitHub](https://github.com/genmilab/LSTA) · [官网](https://adinathdukre.github.io/LSTA/) · 组织维护
+⭐ 3 · Python · 推送 2026-12-06 · [GitHub](https://github.com/genmilab/LSTA) · [官网](https://adinathdukre.github.io/LSTA/) · 组织维护
 
 **医学时序测试时自适应方法 LSTA 的官方研究代码**
 
@@ -45,12 +45,12 @@ LSTA（Learned Subspace Test-Time Adaptation）的官方实现：从历史受试
 ```mermaid
 xychart-beta
     title "genmilab/LSTA 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-01 3 → 2026-12-06 3（+0）
+2026-11-02 3 → 2026-12-07 3（+0）
 
 
 ---

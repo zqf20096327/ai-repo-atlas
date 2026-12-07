@@ -1,6 +1,6 @@
 # roatienza/Deep-Learning-Experiments
 
-⭐ 1,210 · Jupyter Notebook · MIT · 推送 2026-11-02 · [GitHub](https://github.com/roatienza/Deep-Learning-Experiments) · 个人维护
+⭐ 1,209 · Jupyter Notebook · MIT · 推送 2026-11-02 · [GitHub](https://github.com/roatienza/Deep-Learning-Experiments) · 个人维护
 
 **深度学习课程讲义与实验代码合集（讲义+笔记本+视频）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "roatienza/Deep-Learning-Experiments 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-07"]
     y-axis "stars" 1206 --> 1211
-    line [1207, 1208, 1209, 1208, 1209, 1210, 1210]
+    line [1207, 1208, 1209, 1208, 1209, 1210, 1209]
 ```
 
-2026-11-06 1,207 → 2026-12-06 1,210（+3）
+2026-11-07 1,207 → 2026-12-07 1,209（+2）
 
 
 ---

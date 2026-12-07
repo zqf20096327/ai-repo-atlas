@@ -1,6 +1,6 @@
 # 10xChengTu/input0
 
-⭐ 304 · Rust · NOASSERTION · 推送 2026-05-28 · [GitHub](https://github.com/10xChengTu/input0) · [官网](https://input0.com) · 个人维护 · 中文 README
+⭐ 305 · Rust · NOASSERTION · 推送 2026-05-28 · [GitHub](https://github.com/10xChengTu/input0) · [官网](https://input0.com) · 个人维护 · 中文 README
 
 **macOS 语音输入工具：按住热键说话，本地转写加 LLM 润色后自动粘贴**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "10xChengTu/input0 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-13", "2026-11-29", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-13", "2026-11-29", "2026-11-30", "2026-12-07"]
     y-axis "stars" 302 --> 306
-    line [303, 304, 305, 303, 304, 304]
+    line [303, 304, 305, 303, 304, 305]
 ```
 
-2026-11-06 303 → 2026-12-06 304（+1）
+2026-11-07 303 → 2026-12-07 305（+2）
 
 
 ---

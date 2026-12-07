@@ -1,6 +1,6 @@
 # cubinet-code/paperless-ngx-mcp
 
-⭐ 16 · TypeScript · ISC · 推送 2026-09-30 · [GitHub](https://github.com/cubinet-code/paperless-ngx-mcp) · [官网](https://www.npmjs.com/package/paperless-ngx-mcp) · 组织维护
+⭐ 16 · TypeScript · ISC · 推送 2026-12-06 · [GitHub](https://github.com/cubinet-code/paperless-ngx-mcp) · [官网](https://www.npmjs.com/package/paperless-ngx-mcp) · 组织维护
 
 **让 AI 助手管理 Paperless-NGX 文档库的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cubinet-code/paperless-ngx-mcp 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-27", "2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-27", "2026-11-28", "2026-12-07"]
     y-axis "stars" 10 --> 17
     line [11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-06 11 → 2026-12-06 16（+5）
+2026-11-07 11 → 2026-12-07 16（+5）
 
 
 ---

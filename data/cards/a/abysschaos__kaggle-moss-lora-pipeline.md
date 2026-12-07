@@ -1,6 +1,6 @@
 # abysschaos/kaggle-moss-lora-pipeline
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/abysschaos/kaggle-moss-lora-pipeline) · [官网](https://github.com/abysschaos/kaggle-moss-lora-pipeline/releases/latest) · 个人维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/abysschaos/kaggle-moss-lora-pipeline) · [官网](https://github.com/abysschaos/kaggle-moss-lora-pipeline/releases/latest) · 个人维护 · 中文 README
 
 **消费级显卡与 Kaggle 双轨训练 MOSS-Image LoRA 的管线**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "abysschaos/kaggle-moss-lora-pipeline 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-06"]
+    title "abysschaos/kaggle-moss-lora-pipeline 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07"]
     y-axis "stars" 4 --> 10
-    line [5, 6, 8, 9]
+    line [5, 6, 8, 9, 9]
 ```
 
-2026-11-23 5 → 2026-12-06 9（+4）
+2026-11-23 5 → 2026-12-07 9（+4）
 
 
 ---

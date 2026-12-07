@@ -1,6 +1,6 @@
 # lattiezhao-a11y/kit-study-assistant
 
-⭐ 3 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lattiezhao-a11y/kit-study-assistant) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lattiezhao-a11y/kit-study-assistant) · 个人维护 · 中文 README
 
 **KIT 学生自托管 Telegram 学习助手：汇总邮件、ILIAS 截止与提醒**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lattiezhao-a11y/kit-study-assistant 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-06 3（+0）
+2026-12-03 3 → 2026-12-07 4（+1）
 
 
 ---

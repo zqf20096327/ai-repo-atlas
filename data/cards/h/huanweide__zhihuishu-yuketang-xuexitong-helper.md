@@ -41,6 +41,18 @@ Tampermonkey 用户脚本形式的网课辅助工具，覆盖智慧树/知到、
 > L42: 按域名自动识别：打开谁家的课，就只跑谁家的逻辑。
 > L80: |题库|保留开源 TikuAdapter 协议，可接自建服务，不依赖付费通道|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huanweide/zhihuishu-yuketang-xuexitong-helper 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-06 21 → 2026-12-07 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f4ebb9b319c4` · [字段定义](../../DATASET.md)*

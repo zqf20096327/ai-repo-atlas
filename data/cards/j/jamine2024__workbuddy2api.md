@@ -1,6 +1,6 @@
 # jamine2024/workbuddy2api
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/jamine2024/workbuddy2api) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 WorkBuddy 账号变为本地 OpenAI 兼容接口的 Windows 程序**
 
@@ -11,7 +11,7 @@ Windows 便携化封装：Go 网关提供 OpenAI 兼容的 /v1/models 与 /v1/ch
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Saifi-DEV-Ux/arcwright
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Saifi-DEV-Ux/arcwright) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Saifi-DEV-Ux/arcwright) · 个人维护
 
 **以 Claude 为架构师、调度本地/云模型 agent 团队写代码的编排工具**
 
@@ -46,12 +46,12 @@ Arcwright 是 Claude Code 的插件，把 Claude 设为项目架构师：由 Cla
 ```mermaid
 xychart-beta
     title "Saifi-DEV-Ux/arcwright 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
+    x-axis ["2026-12-02", "2026-12-07"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-02 6 → 2026-12-06 6（+0）
+2026-12-02 6 → 2026-12-07 6（+0）
 
 
 ---

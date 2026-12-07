@@ -1,6 +1,6 @@
 # BarrierPupa58/Upscayl
 
-⭐ 212 · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/BarrierPupa58/Upscayl) · 个人维护
+⭐ 208 · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/BarrierPupa58/Upscayl) · 个人维护
 
 **离线 AI 图片放大桌面应用：本地 GPU 4×/16× 无水印放大**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BarrierPupa58/Upscayl 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 211 --> 215
-    line [214, 213, 212]
+    title "BarrierPupa58/Upscayl 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 207 --> 215
+    line [214, 213, 212, 208]
 ```
 
-2026-12-04 214 → 2026-12-06 212（-2）
+2026-12-04 214 → 2026-12-07 208（-6）
 
 
 ---

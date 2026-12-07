@@ -1,6 +1,6 @@
 # BrunoMiguens/translating-products-skill
 
-⭐ 11 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/BrunoMiguens/translating-products-skill) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/BrunoMiguens/translating-products-skill) · 个人维护
 
 **为 agent 提供产品内容本地化翻译与质检的技能套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BrunoMiguens/translating-products-skill 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-04 10 → 2026-12-06 11（+1）
+2026-12-04 10 → 2026-12-07 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # pgEdge/pgedge-rag-server
 
-⭐ 57 · Go · PostgreSQL · 推送 2026-12-04 · [GitHub](https://github.com/pgEdge/pgedge-rag-server) · [官网](https://docs.pgedge.com/pgedge-rag-server/) · 组织维护
+⭐ 58 · Go · PostgreSQL · 推送 2026-12-04 · [GitHub](https://github.com/pgEdge/pgedge-rag-server) · [官网](https://docs.pgedge.com/pgedge-rag-server/) · 组织维护
 
 **基于 PostgreSQL/pgvector 提供 RAG 问答的 API 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pgEdge/pgedge-rag-server 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-12-07"]
     y-axis "stars" 56 --> 59
-    line [57, 58, 57, 57]
+    line [57, 58, 57, 58]
 ```
 
-2026-11-06 57 → 2026-12-06 57（+0）
+2026-11-07 57 → 2026-12-07 58（+1）
 
 
 ---

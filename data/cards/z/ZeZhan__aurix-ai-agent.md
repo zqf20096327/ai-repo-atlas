@@ -1,6 +1,6 @@
 # ZeZhan/aurix-ai-agent
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/ZeZhan/aurix-ai-agent) · [官网](https://zezhan.github.io/aurix-ai-agent/) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ZeZhan/aurix-ai-agent) · [官网](https://zezhan.github.io/aurix-ai-agent/) · 个人维护 · 中文 README
 
 **VS Code 中用 Copilot+MCP 生成、编译、烧写 AURIX 固件的助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZeZhan/aurix-ai-agent 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-27", "2026-12-07"]
     y-axis "stars" 10 --> 16
     line [11, 13, 14, 15, 15]
 ```
 
-2026-11-06 11 → 2026-12-06 15（+4）
+2026-11-07 11 → 2026-12-07 15（+4）
 
 
 ---

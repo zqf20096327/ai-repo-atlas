@@ -1,6 +1,6 @@
 # trrrrrryg/muse-computeruse
 
-⭐ 48 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/trrrrrryg/muse-computeruse) · 个人维护 · 中文 README
+⭐ 50 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/trrrrrryg/muse-computeruse) · 个人维护 · 中文 README
 
 **让 Muse 智能体经 MCP 稳定远程操控 Windows 电脑的桥接套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trrrrrryg/muse-computeruse 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 7 --> 52
-    line [10, 47, 49, 48, 48]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 6 --> 54
+    line [10, 47, 49, 48, 50]
 ```
 
-2026-12-02 10 → 2026-12-06 48（+38）
+2026-12-02 10 → 2026-12-07 50（+40）
 
 
 ---

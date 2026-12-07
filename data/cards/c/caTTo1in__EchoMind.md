@@ -1,6 +1,6 @@
 # caTTo1in/EchoMind
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/caTTo1in/EchoMind) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/caTTo1in/EchoMind) · 个人维护 · 中文 README
 
 **课堂学习与面试备考的实时听写总结与透明悬浮桌面助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "caTTo1in/EchoMind 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 7 --> 25
-    line [8, 13, 24]
+    title "caTTo1in/EchoMind 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 6 --> 31
+    line [8, 13, 24, 29]
 ```
 
-2026-12-04 8 → 2026-12-06 24（+16）
+2026-12-04 8 → 2026-12-07 29（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # Aratako/MioTTS-Inference
 
-⭐ 208 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Aratako/MioTTS-Inference) · [官网](https://huggingface.co/collections/Aratako/miotts) · 个人维护 · 中文 README
+⭐ 209 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Aratako/MioTTS-Inference) · [官网](https://huggingface.co/collections/Aratako/miotts) · 个人维护 · 中文 README
 
 **轻量 LLM 语音合成模型 MioTTS 的推理与语音合成 API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aratako/MioTTS-Inference 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
-    y-axis "stars" 204 --> 209
-    line [205, 207, 208, 208]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
+    y-axis "stars" 204 --> 210
+    line [205, 207, 208, 209]
 ```
 
-2026-11-06 205 → 2026-12-06 208（+3）
+2026-11-07 205 → 2026-12-07 209（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # B3D-Makers/openfang-auto-clip
 
-⭐ 120 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/B3D-Makers/openfang-auto-clip) · 个人维护
+⭐ 120 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/B3D-Makers/openfang-auto-clip) · 个人维护
 
 **面向内容创作者的本地视频自动切片与竖版剪辑工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "B3D-Makers/openfang-auto-clip 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "B3D-Makers/openfang-auto-clip 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 36 --> 127
-    line [43, 120]
+    line [43, 120, 120]
 ```
 
-2026-12-05 43 → 2026-12-06 120（+77）
+2026-12-05 43 → 2026-12-07 120（+77）
 
 
 ---

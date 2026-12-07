@@ -1,6 +1,6 @@
 # harukikuri/spotnote
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/harukikuri/spotnote) · [官网](https://spotnote-weld.vercel.app) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/harukikuri/spotnote) · [官网](https://spotnote-weld.vercel.app) · 个人维护
 
 **让前端 UI 反馈直达编码 agent 的 Vite 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "harukikuri/spotnote 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-15", "2026-12-07"]
     y-axis "stars" 20 --> 30
     line [21, 27, 28, 29, 28, 28]
 ```
 
-2026-11-06 21 → 2026-12-06 28（+7）
+2026-11-07 21 → 2026-12-07 28（+7）
 
 
 ---

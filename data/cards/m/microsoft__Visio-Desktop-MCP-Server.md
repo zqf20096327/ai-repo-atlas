@@ -1,6 +1,6 @@
 # microsoft/Visio-Desktop-MCP-Server
 
-⭐ 11 · SCSS · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/Visio-Desktop-MCP-Server) · 组织维护
+⭐ 12 · SCSS · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/microsoft/Visio-Desktop-MCP-Server) · 组织维护
 
 **让 AI agent 创建和编辑 Visio 图表的 MCP 服务器（预览）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Visio-Desktop-MCP-Server 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-05 11 → 2026-12-06 11（+0）
+2026-12-05 11 → 2026-12-07 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qdrant/qdrant-spark
 
-⭐ 50 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/qdrant/qdrant-spark) · [官网](https://qdrant.tech/documentation/frameworks/spark/) · 组织维护
+⭐ 50 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/qdrant/qdrant-spark) · [官网](https://qdrant.tech/documentation/frameworks/spark/) · 组织维护
 
 **将 Spark DataFrame 批量写入 Qdrant 向量库的连接器**
 
@@ -43,12 +43,12 @@ Qdrant 官方维护的 Apache Spark 连接器，以 Spark 数据源（JAR 包）
 ```mermaid
 xychart-beta
     title "qdrant/qdrant-spark 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-06 50 → 2026-12-06 50（+0）
+2026-11-07 50 → 2026-12-07 50（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0xTaoZ/onebrain-rooms
 
-⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/0xTaoZ/onebrain-rooms) · [官网](https://tzheng.dev/projects/onebrain/) · 个人维护 · 中文 README
+⭐ 87 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/0xTaoZ/onebrain-rooms) · [官网](https://tzheng.dev/projects/onebrain/) · 个人维护 · 中文 README
 
 **让多个编程 Agent 在 Mac 群聊共享一份记忆的桌面应用**
 
@@ -45,13 +45,13 @@ macOS Apple Silicon 桌面应用（Tauri/Rust/React 构建），把本机已有�
 
 ```mermaid
 xychart-beta
-    title "0xTaoZ/onebrain-rooms 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 36 --> 65
-    line [38, 40, 41, 49, 52, 63]
+    title "0xTaoZ/onebrain-rooms 星数(近 7 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 34 --> 91
+    line [38, 40, 41, 49, 52, 63, 87]
 ```
 
-2026-11-30 38 → 2026-12-06 63（+25）
+2026-11-30 38 → 2026-12-07 87（+49）
 
 
 ---

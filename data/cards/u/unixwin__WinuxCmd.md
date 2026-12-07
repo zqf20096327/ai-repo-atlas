@@ -1,6 +1,6 @@
 # unixwin/WinuxCmd
 
-⭐ 277 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
+⭐ 277 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
 
 **给 Windows 用户提供 176 个原生 Linux 命令的单文件工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unixwin/WinuxCmd 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-07"]
     y-axis "stars" 268 --> 278
     line [275, 269, 273, 272, 273, 274, 275, 277, 277]
 ```
 
-2026-11-06 275 → 2026-12-06 277（+2）
+2026-11-07 275 → 2026-12-07 277（+2）
 
 
 ---

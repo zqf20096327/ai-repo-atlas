@@ -42,6 +42,18 @@
 > L48: - a .NET API for applications that want to control the workflow directly.
 > L66: |Agent and application integration|Use MCP over stdio or HTTP, Microsoft Agent Framework tools, or the direct .NET 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ilia-sokolov/OfficeAgent.NET 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-06 31 → 2026-12-07 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8010f6328216` · [字段定义](../../DATASET.md)*

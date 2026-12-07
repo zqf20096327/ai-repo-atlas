@@ -1,6 +1,6 @@
 # ZMGID/kivio
 
-⭐ 602 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZMGID/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
+⭐ 606 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/ZMGID/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
 
 **本地多 CLI 编排工作台：统一调度编码代理并内置 Rust Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZMGID/kivio 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 588 --> 603
-    line [589, 593, 602]
+    title "ZMGID/kivio 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 588 --> 607
+    line [589, 593, 602, 606]
 ```
 
-2026-12-04 589 → 2026-12-06 602（+13）
+2026-12-04 589 → 2026-12-07 606（+17）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "KwanWaiPang/Awesome-Transformer-based-SLAM 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-20", "2026-12-04", "2026-12-06"]
+    title "KwanWaiPang/Awesome-Transformer-based-SLAM 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-20", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 315 --> 320
-    line [316, 317, 318, 319]
+    line [316, 317, 318, 319, 319]
 ```
 
-2026-11-06 316 → 2026-12-06 319（+3）
+2026-11-07 316 → 2026-12-07 319（+3）
 
 
 ---

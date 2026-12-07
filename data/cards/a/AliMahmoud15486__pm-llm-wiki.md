@@ -1,6 +1,6 @@
 # AliMahmoud15486/pm-llm-wiki
 
-⭐ 24 · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/AliMahmoud15486/pm-llm-wiki) · [官网](https://theglocalpm.com/blog-pm-llm-wiki.html) · 个人维护
+⭐ 25 · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/AliMahmoud15486/pm-llm-wiki) · [官网](https://theglocalpm.com/blog-pm-llm-wiki.html) · 个人维护
 
 **面向产品经理的 LLM 维护知识库模板：模式、schema 与仪式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AliMahmoud15486/pm-llm-wiki 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-06 24 → 2026-12-06 24（+0）
+2026-11-07 24 → 2026-12-07 25（+1）
 
 
 ---

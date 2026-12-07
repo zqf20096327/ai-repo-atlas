@@ -1,10 +1,10 @@
 # amitshekhariitbhu/llm-internals
 
-⭐ 1,788 · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,788 · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**为学习者提供 LLM 内部原理的分步教程合集**
+**面向开发者的 LLM 原理博客与视频系列：从分词到注意力到推理优化**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 LLM 原理教学系列，以博客与视频形式逐步讲解 tokenization、BPE、Stop Token、Attention 数学（Q/K/V、√dₖ 缩放、因果掩码）、反向传播、交叉熵损失、logprobs、约束解码、Transformer 架构、FFN、SwiGLU、归一化与 KV Cache 等主题，每节附要点清单与入口链接。仓库声明系列会持续扩充。仓库本身不含可安装运行的产品代码，仅为学习资源索引。
+由 Outcome School 创始人 Amit Shekhar 编写的 LLM 内部机制学习资料集合，以博客和视频形式逐步讲解：LLM 概览、分词与 BPE、Stop Token、注意力的 Q/K/V 数学推导与 √dₖ 缩放、因果掩码、反向传播与交叉熵损失、logprobs、受限解码、Transformer 架构拆解、FFN 与 SwiGLU、归一化对比、KV Cache 等。README 提供各篇目录大纲及外部链接，系列持续更新中，本身不含可运行的软件。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从 tokenization 到注意力机制再到推理优化的分步讲解
-- 多个主题附逐步数值示例（如注意力矩阵运算、交叉熵损失计算）
-- 以博客和视频两种形式组织内容并持续更新
+- 逐步数值示例讲解注意力、反向传播、交叉熵损失等数学原理
+- 覆盖 tokenization/BPE、Stop Token、logprobs、受限解码等推理机制
+- Transformer 架构逐组件拆解（FFN、SwiGLU、归一化、KV Cache）
+- 以博客+视频形式组织，系列持续扩充
 
 ## 适用场景
 
-- 系统学习 LLM 从文本到 token、嵌入到注意力的内部机制
-- 理解 BPE、Stop Token、KV Cache 等工程概念的原理
-- 通过数值示例掌握注意力与反向传播的数学推导
+- 想从零理解 LLM 内部工作原理
+- 学习注意力机制的数学推导
+- 了解 KV Cache、受限解码等推理优化概念
 
 ## 场景标签
 
@@ -36,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: # LLM Internals
 > L5: **Learn LLM internals step by step - from tokenization to attention to inference optimization.**
+> L28: In this blog, we will learn about how an LLM works. We will also see how text is turned into tokens and embeddings,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "amitshekhariitbhu/llm-internals 星数(近 15 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06"]
+    title "amitshekhariitbhu/llm-internals 星数(近 16 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 1766 --> 1790
-    line [1768, 1770, 1771, 1772, 1773, 1774, 1773, 1774, 1775, 1778, 1779, 1781, 1784, 1787, 1788]
+    line [1768, 1770, 1771, 1772, 1773, 1774, 1773, 1774, 1775, 1778, 1779, 1781, 1784, 1787, 1788, 1788]
 ```
 
-2026-11-06 1,768 → 2026-12-06 1,788（+20）
+2026-11-07 1,768 → 2026-12-07 1,788（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `05814aa4d26b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d5a1c4831c9b` · [字段定义](../../DATASET.md)*

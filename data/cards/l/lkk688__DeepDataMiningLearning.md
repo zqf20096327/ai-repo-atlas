@@ -1,6 +1,6 @@
 # lkk688/DeepDataMiningLearning
 
-⭐ 39 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/lkk688/DeepDataMiningLearning) · [官网](https://deepdatamininglearning.readthedocs.io) · 组织维护
+⭐ 39 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/lkk688/DeepDataMiningLearning) · [官网](https://deepdatamininglearning.readthedocs.io) · 组织维护
 
 **面向 SJSU 课程的数据挖掘/机器学习/深度学习教学代码集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lkk688/DeepDataMiningLearning 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 36 --> 40
     line [37, 38, 39, 39]
 ```
 
-2026-11-06 37 → 2026-12-06 39（+2）
+2026-11-07 37 → 2026-12-07 39（+2）
 
 
 ---

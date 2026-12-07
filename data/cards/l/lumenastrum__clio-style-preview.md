@@ -1,6 +1,6 @@
 # lumenastrum/clio-style-preview
 
-⭐ 205 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/lumenastrum/clio-style-preview) · [官网](https://lumenastrum.github.io/clio-style-preview/) · 个人维护
+⭐ 206 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/lumenastrum/clio-style-preview) · [官网](https://lumenastrum.github.io/clio-style-preview/) · 个人维护
 
 **414 个艺术风格提示词的 ComfyUI 节点与画廊预览**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lumenastrum/clio-style-preview 星数(近 14 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06"]
+    title "lumenastrum/clio-style-preview 星数(近 15 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 182 --> 208
-    line [184, 193, 194, 195, 196, 197, 198, 199, 201, 202, 203, 205, 206, 205]
+    line [184, 193, 194, 195, 196, 197, 198, 199, 201, 202, 203, 205, 206, 205, 206]
 ```
 
-2026-11-06 184 → 2026-12-06 205（+21）
+2026-11-07 184 → 2026-12-07 206（+22）
 
 
 ---

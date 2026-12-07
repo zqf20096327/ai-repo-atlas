@@ -1,6 +1,6 @@
 # proyecto26/autoresearch-ai-plugin
 
-⭐ 12 · Shell · MIT · 推送 2026-07-18 · [GitHub](https://github.com/proyecto26/autoresearch-ai-plugin) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-07-18 · [GitHub](https://github.com/proyecto26/autoresearch-ai-plugin) · 个人维护
 
 **给 Claude Code 的自主实验循环插件：改代码→测基准→只留改进**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "proyecto26/autoresearch-ai-plugin 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 12]
+    line [13, 12, 13]
 ```
 
-2026-11-06 13 → 2026-12-06 12（-1）
+2026-11-07 13 → 2026-12-07 13（+0）
 
 
 ---

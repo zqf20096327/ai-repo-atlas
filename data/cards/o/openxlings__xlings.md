@@ -1,6 +1,6 @@
 # openxlings/xlings
 
-⭐ 619 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
+⭐ 622 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
 
 **给开发者的通用包管理器：多版本并存、无 root、SubOS 隔离**
 
@@ -46,12 +46,12 @@ xlings 是通用包基础设施：以统一 xpkg 格式从官方/第三方/自�
 ```mermaid
 xychart-beta
     title "openxlings/xlings 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 614 --> 620
-    line [615, 616, 617, 618, 619, 619]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 614 --> 623
+    line [615, 616, 617, 618, 619, 622]
 ```
 
-2026-11-06 615 → 2026-12-06 619（+4）
+2026-11-07 615 → 2026-12-07 622（+7）
 
 
 ---

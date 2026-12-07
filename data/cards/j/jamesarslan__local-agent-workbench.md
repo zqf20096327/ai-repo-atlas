@@ -1,6 +1,6 @@
 # jamesarslan/local-agent-workbench
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jamesarslan/local-agent-workbench) · [官网](https://jamesarslan.github.io/local-agent-workbench/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jamesarslan/local-agent-workbench) · [官网](https://jamesarslan.github.io/local-agent-workbench/) · 个人维护
 
 **按项目文件夹启动编程 agent 的桌面应用，自选模型运行位置**
 
@@ -45,12 +45,12 @@ Electron+Python 桌面应用（v0.6.1，MIT），让用户为每个项目文件�
 ```mermaid
 xychart-beta
     title "jamesarslan/local-agent-workbench 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
+    x-axis ["2026-12-02", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-02 3 → 2026-12-06 3（+0）
+2026-12-02 3 → 2026-12-07 3（+0）
 
 
 ---

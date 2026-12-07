@@ -1,6 +1,6 @@
 # Nondual-Observer/dna-weight-editing
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Nondual-Observer/dna-weight-editing) · [官网](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Nondual-Observer/dna-weight-editing) · [官网](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC) · 个人维护
 
 **对 Qwen3.5-0.8B 两种免训练权重编辑的几何审计与基准研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nondual-Observer/dna-weight-editing 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-19", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-19 3 → 2026-12-06 3（+0）
+2026-11-19 3 → 2026-12-07 4（+1）
 
 
 ---

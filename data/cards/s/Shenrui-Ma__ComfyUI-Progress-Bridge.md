@@ -1,6 +1,6 @@
 # Shenrui-Ma/ComfyUI-Progress-Bridge
 
-⭐ 107 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Shenrui-Ma/ComfyUI-Progress-Bridge) · 个人维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Shenrui-Ma/ComfyUI-Progress-Bridge) · 个人维护 · 中文 README
 
 **ComfyUI 执行进度监控桥：多端点面板+UDP 镜像+完成提醒**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shenrui-Ma/ComfyUI-Progress-Bridge 星数(近 11 点)"
-    x-axis ["2026-10-18", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 1 --> 116
-    line [10, 21, 26, 34, 42, 55, 66, 77, 89, 96, 107]
+    title "Shenrui-Ma/ComfyUI-Progress-Bridge 星数(近 12 点)"
+    x-axis ["2026-10-18", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 1 --> 118
+    line [10, 21, 26, 34, 42, 55, 66, 77, 89, 96, 107, 109]
 ```
 
-2026-10-18 10 → 2026-12-06 107（+97）
+2026-10-18 10 → 2026-12-07 109（+99）
 
 
 ---

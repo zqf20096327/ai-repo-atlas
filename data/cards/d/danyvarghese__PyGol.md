@@ -45,12 +45,12 @@ Python 实现的归纳逻辑编程系统：基于 Meta Inverse Entailment（MIE�
 ```mermaid
 xychart-beta
     title "danyvarghese/PyGol 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

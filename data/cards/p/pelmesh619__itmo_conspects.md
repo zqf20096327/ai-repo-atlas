@@ -1,6 +1,6 @@
 # pelmesh619/itmo_conspects
 
-⭐ 218 · Markdown · Unlicense · 推送 2026-12-04 · [GitHub](https://github.com/pelmesh619/itmo_conspects) · [官网](https://pelmesh619.github.io/itmo_conspects/) · 个人维护
+⭐ 219 · Markdown · Unlicense · 推送 2026-12-04 · [GitHub](https://github.com/pelmesh619/itmo_conspects) · [官网](https://pelmesh619.github.io/itmo_conspects/) · 个人维护
 
 **ITMO 大学软件工程学生的多科目课程笔记合集**
 
@@ -45,12 +45,12 @@ ITMO 大学「软件开发」方向（2027 届）学生整理的课程笔记仓�
 ```mermaid
 xychart-beta
     title "pelmesh619/itmo_conspects 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 210 --> 219
-    line [212, 211, 212, 213, 214, 215, 216, 217, 218, 218]
+    x-axis ["2026-11-07", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 210 --> 220
+    line [212, 211, 212, 213, 214, 215, 216, 217, 218, 219]
 ```
 
-2026-11-06 212 → 2026-12-06 218（+6）
+2026-11-07 212 → 2026-12-07 219（+7）
 
 
 ---

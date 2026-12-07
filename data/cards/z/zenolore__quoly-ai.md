@@ -42,6 +42,18 @@
 > L43: Base URL:  http://127.0.0.1:17860/v1
 > L78: - **MCP 与 Skills 管理** — 25 种 AI 编程工具的配置一键写入，不用手工改 JSON
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zenolore/quoly-ai 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `a21cc0a95129` · [字段定义](../../DATASET.md)*

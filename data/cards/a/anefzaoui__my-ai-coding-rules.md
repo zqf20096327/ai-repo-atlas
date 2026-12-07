@@ -1,6 +1,6 @@
 # anefzaoui/my-ai-coding-rules
 
-⭐ 13 · 推送 2026-08-25 · [GitHub](https://github.com/anefzaoui/my-ai-coding-rules) · 个人维护
+⭐ 14 · 推送 2026-08-25 · [GitHub](https://github.com/anefzaoui/my-ai-coding-rules) · 个人维护
 
 **个人积累的 AI 编码助手提示词与规则合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anefzaoui/my-ai-coding-rules 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-14", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-14 10 → 2026-12-06 13（+3）
+2026-11-14 10 → 2026-12-07 14（+4）
 
 
 ---

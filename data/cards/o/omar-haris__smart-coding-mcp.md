@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "omar-haris/smart-coding-mcp 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "omar-haris/smart-coding-mcp 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 198 --> 201
-    line [200, 199]
+    line [200, 199, 199]
 ```
 
-2026-11-06 200 → 2026-12-06 199（-1）
+2026-11-07 200 → 2026-12-07 199（-1）
 
 
 ---

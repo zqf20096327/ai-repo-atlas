@@ -1,6 +1,6 @@
 # AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow
 
-⭐ 87 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow) · [官网](https://agricidaniel.com/blog/n8n-seo-content-system) · 个人维护
+⭐ 88 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow) · [官网](https://agricidaniel.com/blog/n8n-seo-content-system) · 个人维护
 
 **面向营销人员的 n8n 竞品分析与 SEO 博客自动写作 AI Agent 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 80 --> 88
-    line [81, 83, 84, 85, 86, 87, 87]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 80 --> 89
+    line [81, 83, 84, 85, 86, 87, 88]
 ```
 
-2026-11-06 81 → 2026-12-06 87（+6）
+2026-11-07 81 → 2026-12-07 88（+7）
 
 
 ---

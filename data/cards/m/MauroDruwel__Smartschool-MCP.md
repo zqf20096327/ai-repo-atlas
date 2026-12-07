@@ -1,6 +1,6 @@
 # MauroDruwel/Smartschool-MCP
 
-⭐ 10 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MauroDruwel/Smartschool-MCP) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MauroDruwel/Smartschool-MCP) · 个人维护
 
 **让 Claude 等 AI 客户端读取 Smartschool 校务数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MauroDruwel/Smartschool-MCP 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-04", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-04 10 → 2026-12-06 10（+0）
+2026-12-04 10 → 2026-12-07 11（+1）
 
 
 ---

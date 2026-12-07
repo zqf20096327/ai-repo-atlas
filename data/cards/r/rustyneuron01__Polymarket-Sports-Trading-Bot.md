@@ -1,6 +1,6 @@
 # rustyneuron01/Polymarket-Sports-Trading-Bot
 
-⭐ 140 · Python · 推送 2026-03-31 · [GitHub](https://github.com/rustyneuron01/Polymarket-Sports-Trading-Bot) · 个人维护
+⭐ 141 · Python · 推送 2026-03-31 · [GitHub](https://github.com/rustyneuron01/Polymarket-Sports-Trading-Bot) · 个人维护
 
 **用机器学习预测比赛结果并在 Polymarket 体育市场交易的机器人**
 
@@ -46,12 +46,12 @@ Python 实现的 Polymarket 体育交易机器人：通过 ESPN 获取比赛数�
 ```mermaid
 xychart-beta
     title "rustyneuron01/Polymarket-Sports-Trading-Bot 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 133 --> 141
-    line [134, 137, 138, 139, 140, 140]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-19", "2026-11-26", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 133 --> 142
+    line [134, 137, 138, 139, 140, 141]
 ```
 
-2026-11-06 134 → 2026-12-06 140（+6）
+2026-11-07 134 → 2026-12-07 141（+7）
 
 
 ---

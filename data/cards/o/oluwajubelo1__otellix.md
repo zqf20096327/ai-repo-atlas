@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "oluwajubelo1/otellix 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "oluwajubelo1/otellix 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 55 --> 58
-    line [56, 57]
+    line [56, 57, 57]
 ```
 
-2026-12-05 56 → 2026-12-06 57（+1）
+2026-12-05 56 → 2026-12-07 57（+1）
 
 
 ---

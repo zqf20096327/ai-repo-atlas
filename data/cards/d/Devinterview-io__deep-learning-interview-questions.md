@@ -1,6 +1,6 @@
 # Devinterview-io/deep-learning-interview-questions
 
-⭐ 83 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/deep-learning-interview-questions) · 组织维护
+⭐ 84 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/deep-learning-interview-questions) · 组织维护
 
 **面向求职者的深度学习面试题与答案合集（80 题）**
 
@@ -44,12 +44,12 @@ Devinterview.io 维护的深度学习面试准备资料仓库，收录 80 道面
 ```mermaid
 xychart-beta
     title "Devinterview-io/deep-learning-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 81 --> 85
+    line [82, 83, 84]
 ```
 
-2026-11-06 82 → 2026-12-06 83（+1）
+2026-11-07 82 → 2026-12-07 84（+2）
 
 
 ---

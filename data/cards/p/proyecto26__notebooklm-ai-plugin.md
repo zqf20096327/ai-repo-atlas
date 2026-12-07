@@ -1,6 +1,6 @@
 # proyecto26/notebooklm-ai-plugin
 
-⭐ 69 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/proyecto26/notebooklm-ai-plugin) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/proyecto26/notebooklm-ai-plugin) · 个人维护
 
 **让 Claude Code 等 AI agent 操作 NotebookLM 的技能插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "proyecto26/notebooklm-ai-plugin 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-20", "2026-12-06"]
+    title "proyecto26/notebooklm-ai-plugin 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-20", "2026-12-06", "2026-12-07"]
     y-axis "stars" 64 --> 70
-    line [65, 66, 68, 69]
+    line [65, 66, 68, 69, 68]
 ```
 
-2026-11-06 65 → 2026-12-06 69（+4）
+2026-11-07 65 → 2026-12-07 68（+3）
 
 
 ---

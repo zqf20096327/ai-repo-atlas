@@ -1,6 +1,6 @@
 # Vasallo94/obsidian-mcp-server
 
-⭐ 12 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Vasallo94/obsidian-mcp-server) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Vasallo94/obsidian-mcp-server) · 个人维护
 
 **让 AI agent 读写管理 Obsidian 笔记库的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vasallo94/obsidian-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-06 12 → 2026-12-06 12（+0）
+2026-11-07 12 → 2026-12-07 12（+0）
 
 
 ---

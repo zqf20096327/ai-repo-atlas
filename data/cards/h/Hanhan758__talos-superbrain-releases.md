@@ -41,6 +41,18 @@ TALOS 超级大脑是面向个人知识管理的资料库框架，包含 Obsidia
 > L13: 1. 准备一台 Mac，并安装 Obsidian 桌面版。本包的安装脚本需要 **Python 3.9 或更新版本**；在“终端”输入 `python3 --version` 查看。如果没有可用的 Python，可从 Python
 > L136: 本地资料统计、索引和检索不要求先连接模型。Codex／Claude 工作流需要你自行安装、登录并按宿主提示授权；模型 API 与百炼语音需要分别配置。语音开启后会将音频发送到所选服务地域，具体费用与权限以服务配置为准；截图中麦克
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hanhan758/talos-superbrain-releases 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9aa4123829f7` · [字段定义](../../DATASET.md)*

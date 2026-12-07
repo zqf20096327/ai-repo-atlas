@@ -1,6 +1,6 @@
 # QianGroupPage/PARSEC.py
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/QianGroupPage/PARSEC.py) · [官网](https://onlinelibrary.wiley.com/doi/10.1002/jcc.70482) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/QianGroupPage/PARSEC.py) · [官网](https://onlinelibrary.wiley.com/doi/10.1002/jcc.70482) · 组织维护
 
 **Python 实现的孤立体系实空间 Kohn-Sham DFT 求解器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QianGroupPage/PARSEC.py 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-12", "2026-12-06"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-07", "2026-11-12", "2026-12-07"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-06 18 → 2026-12-06 19（+1）
+2026-11-07 18 → 2026-12-07 20（+2）
 
 
 ---

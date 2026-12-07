@@ -1,6 +1,6 @@
 # abdallahmagdy15/mudriknow
 
-⭐ 44 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/abdallahmagdy15/mudriknow) · [官网](https://abdallahmagdy15.github.io/mudriknow/) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/abdallahmagdy15/mudriknow) · [官网](https://abdallahmagdy15.github.io/mudriknow/) · 个人维护
 
 **读屏桌面 AI 代理：快捷键捕获窗口上下文，回答/操作/分步引导**
 
@@ -46,12 +46,12 @@ Electron 构建的开源 Windows 桌面 AI agent：按 Alt+Space 读取活动窗
 ```mermaid
 xychart-beta
     title "abdallahmagdy15/mudriknow 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-06"]
-    y-axis "stars" 40 --> 45
-    line [41, 43, 44, 44]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-07"]
+    y-axis "stars" 40 --> 46
+    line [41, 43, 44, 45]
 ```
 
-2026-11-06 41 → 2026-12-06 44（+3）
+2026-11-07 41 → 2026-12-07 45（+4）
 
 
 ---

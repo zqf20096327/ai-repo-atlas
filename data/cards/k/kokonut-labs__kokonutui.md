@@ -1,10 +1,10 @@
 # kokonut-labs/kokonutui
 
-⭐ 2,460 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
+⭐ 2,462 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
 
-**面向 React 开发者的 100+ AI 聊天与 agent 界面组件库**
+**为开发者提供 100+ 开源 AI 聊天与 agent React 组件**
 
-一个 shadcn/ui registry 形式的开源 React 组件库，收录 100+ 面向 AI 聊天与 agent 界面的组件（工具调用、审批、模型选择、语音等），另有按钮、卡片、输入、导航等类别；组件以 Tailwind CSS、Motion 与 shadcn/ui 构建。通过 shadcn CLI 将组件源码写入用户的 components 目录并安装依赖，代码归属使用者；亦支持通过 shadcn MCP 服务器或本仓库自带 MCP 服务器由 AI agent 搜索并安装组件。每个组件在文档站提供在线演示、源码与所装依赖说明。另有付费 Pro 版本提供更多组件、区块与 Next.js 模板。
+以 shadcn/ui registry 形式分发的 React 组件库：把组件源码写入用户项目的 components/kokonutui/ 目录并安装依赖，代码归用户所有。组件基于 Tailwind CSS、Motion 与 shadcn/ui 构建，覆盖 AI（工具调用、工具审批、模型选择器、内联引用、语音）、按钮、卡片、输入、导航等类别，每个组件附在线演示与文档。支持通过 shadcn MCP 服务器或自有 MCP 服务器供 Claude Code、Cursor 等编辑器内 agent 搜索安装。另含付费的 Pro 版组件与 Next.js 模板。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 100+ 组件以 Tailwind CSS、Motion 与 shadcn/ui 构建
-- shadcn CLI 将组件源码写入用户代码库，使用者拥有代码
-- 提供自有 MCP 服务器，供 Claude Code、Cursor 等搜索安装组件
-- 文档站每个组件含在线演示、源码与依赖清单
+- 100+ 组件以 shadcn/ui registry 分发，源码写入用户代码库
+- AI 类组件：工具调用、工具审批、Diff Review、模型选择器、内联引用、语音
+- 提供自有 MCP 服务器，供 agent 搜索并安装组件
+- 每个组件附在线演示、源码与依赖说明
 
 ## 适用场景
 
-- 为 AI 聊天或 agent 应用快速添加工具调用、审批等界面组件
-- 让 AI 编码助手通过 MCP 搜索并安装 UI 组件
-- 基于组件搭建 Next.js 全栈模板（Pro 版）
+- 为 AI 聊天或 agent 应用搭建前端界面
+- 在 Claude Code/Cursor 中让 agent 直接检索并安装组件
+- 快速获得工具审批、模型选择等 AI 交互模式的前端实现
 
 ## 场景标签
 
- · 领域:前端开发/UI 组件库
+ · 领域:前端开发/AI 应用 UI
 
 ## 证据(README 行号)
 
 > L7:  Open-source React components for AI chat and agents, and the inputs, cards and buttons around them.
-> L8:  100+ components built with Tailwind CSS, Motion and shadcn/ui. Your agent or the shadcn CLI installs them, and they
-> L17: Kokonut UI is a shadcn/ui registry. Add the namespace to your `components.json`:
+> L67: Claude Code, Cursor, VS Code and Codex can search and install Kokonut UI components through the shadcn MCP server, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kokonut-labs/kokonutui 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2415 --> 2464
-    line [2419, 2427, 2434, 2442, 2447, 2450, 2453, 2454, 2457, 2460]
+    title "kokonut-labs/kokonutui 星数(近 11 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2415 --> 2466
+    line [2419, 2427, 2434, 2442, 2447, 2450, 2453, 2454, 2457, 2460, 2462]
 ```
 
-2026-11-26 2,419 → 2026-12-06 2,460（+41）
+2026-11-26 2,419 → 2026-12-07 2,462（+43）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `449f48ecd406` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `caeb8482347b` · [字段定义](../../DATASET.md)*

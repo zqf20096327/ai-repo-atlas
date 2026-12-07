@@ -1,6 +1,6 @@
 # deseven/mod-pbc
 
-⭐ 67 · C++ · Unlicense · 推送 2026-11-20 · [GitHub](https://github.com/deseven/mod-pbc) · 个人维护
+⭐ 68 · C++ · Unlicense · 推送 2026-11-20 · [GitHub](https://github.com/deseven/mod-pbc) · 个人维护
 
 **AzerothCore 机器人 LLM 人格模块：赋予玩家机器人角色记忆与关系**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deseven/mod-pbc 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 62 --> 68
-    line [63, 64, 65, 67, 67]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 62 --> 69
+    line [63, 64, 65, 67, 68]
 ```
 
-2026-11-06 63 → 2026-12-06 67（+4）
+2026-11-07 63 → 2026-12-07 68（+5）
 
 
 ---

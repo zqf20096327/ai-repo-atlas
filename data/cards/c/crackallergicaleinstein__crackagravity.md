@@ -41,6 +41,18 @@
 > L177: |`POST /v1/chat/completions`|OpenAI: stream, non-stream, `tools`, `tool_choice`, `reasoning_effort`, `thinking_bud
 > L178: |`POST /v1/messages`|Claude: stream, non-stream, `tools.input_schema`, `thinking.budget_tokens`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "crackallergicaleinstein/crackagravity 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `aaf4164389c0` · [字段定义](../../DATASET.md)*

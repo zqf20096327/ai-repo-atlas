@@ -1,6 +1,6 @@
 # Edward-Ren/sun-yuchen-interview
 
-⭐ 20 · HTML · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Edward-Ren/sun-yuchen-interview) · 个人维护 · 中文 README
+⭐ 19 · HTML · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Edward-Ren/sun-yuchen-interview) · 个人维护 · 中文 README
 
 **孙宇晨×邵艾伦 262 分钟访谈精华整理文章**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Edward-Ren/sun-yuchen-interview 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-06"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-23", "2026-12-07"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-23 20 → 2026-12-06 20（+0）
+2026-11-23 20 → 2026-12-07 19（-1）
 
 
 ---

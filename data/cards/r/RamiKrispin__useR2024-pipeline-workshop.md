@@ -1,6 +1,6 @@
 # RamiKrispin/useR2024-pipeline-workshop
 
-⭐ 57 · HTML · 推送 2026-12-05 · [GitHub](https://github.com/RamiKrispin/useR2024-pipeline-workshop) · [官网](https://ramikrispin.github.io/useR2024-pipeline-workshop/) · 个人维护
+⭐ 57 · HTML · 推送 2026-12-06 · [GitHub](https://github.com/RamiKrispin/useR2024-pipeline-workshop) · [官网](https://ramikrispin.github.io/useR2024-pipeline-workshop/) · 个人维护
 
 **useR!2024 工作坊材料：用 R 与免费工具部署监控 ML 流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RamiKrispin/useR2024-pipeline-workshop 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-06 57 → 2026-12-06 57（+0）
+2026-11-07 57 → 2026-12-07 57（+0）
 
 
 ---

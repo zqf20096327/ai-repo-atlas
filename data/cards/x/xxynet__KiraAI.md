@@ -1,6 +1,6 @@
 # xxynet/KiraAI
 
-⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/xxynet/KiraAI) · [官网](https://docs.kira-ai.top/) · 组织维护 · 中文 README
+⭐ 85 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/xxynet/KiraAI) · [官网](https://docs.kira-ai.top/) · 组织维护 · 中文 README
 
 **连接 LLM 与多聊天平台的模块化 AI 角色数字生命框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xxynet/KiraAI 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-12-04", "2026-12-07"]
     y-axis "stars" 76 --> 86
-    line [77, 81, 83, 84, 85, 84, 84]
+    line [77, 81, 83, 84, 85, 84, 85]
 ```
 
-2026-11-06 77 → 2026-12-06 84（+7）
+2026-11-07 77 → 2026-12-07 85（+8）
 
 
 ---

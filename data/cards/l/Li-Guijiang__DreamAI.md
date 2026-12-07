@@ -1,6 +1,6 @@
 # Li-Guijiang/DreamAI
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Li-Guijiang/DreamAI) · [官网](https://github.com/Li-Guijiang) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Li-Guijiang/DreamAI) · [官网](https://github.com/Li-Guijiang) · 个人维护 · 中文 README
 
 **通用 AI 助手 agent：提供 CLI/Web/桌面三种形态，支持多步规划与工具调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Li-Guijiang/DreamAI 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-06 3 → 2026-12-06 3（+0）
+2026-11-07 3 → 2026-12-07 3（+0）
 
 
 ---

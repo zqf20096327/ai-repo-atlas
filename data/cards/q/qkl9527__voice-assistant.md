@@ -46,12 +46,12 @@ Electron+Vue3 前端与 Python/Flask 后端构成的桌面应用，内置 FunASR
 ```mermaid
 xychart-beta
     title "qkl9527/voice-assistant 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-06 26 → 2026-12-06 26（+0）
+2026-11-07 26 → 2026-12-07 26（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Crazyfourrrrrrrrrrr/XingGou
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Crazyfourrrrrrrrrrr/XingGou) · 个人维护 · 中文 README
+⭐ 20 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Crazyfourrrrrrrrrrr/XingGou) · 个人维护 · 中文 README
 
 **千星奇域（原神）本机场景编辑器，文字生成布局并导出 GIA/GLB**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Crazyfourrrrrrrrrrr/XingGou 星数(近 8 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 12 --> 20
-    line [13, 14, 15, 16, 17, 18, 19, 19]
+    title "Crazyfourrrrrrrrrrr/XingGou 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 13 --> 21
+    line [14, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-01 13 → 2026-12-06 19（+6）
+2026-11-02 14 → 2026-12-07 20（+6）
 
 
 ---

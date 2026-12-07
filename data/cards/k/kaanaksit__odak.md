@@ -1,16 +1,16 @@
 # kaanaksit/odak
 
-⭐ 218 · Python · MPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/kaanaksit/odak) · [官网](https://kaanaksit.com/odak) · 组织维护
+⭐ 218 · Python · MPL-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kaanaksit/odak) · [官网](https://kaanaksit.com/odak) · 个人维护
 
-**光学、图形学与视觉感知的可微分科学计算库，服务光学设计与实验研究**
+**面向光学、图形学与视觉感知研究的科学计算库**
 
-面向光学科学、计算机图形学与视觉感知的 Python 科学计算库，也是 Computational Light Laboratory 的研究工具包。提供光线追踪、计算全息（computer-generated holography）、色彩转换、Jones 微积分、无透镜成像等模块，基于 PyTorch 实现可微分计算，并含 odak.learn 深度学习方法（示例覆盖 RGB↔YCrCb 转换、神经网络方法等）。面向科研用户，附文档、Computational Light 课程与单元测试，要求在虚拟环境中用 pip 安装，依赖 torch。
+Odak 是用于光学科学、计算机图形学与视觉感知领域的 Python 科学计算工具库，也是 Computational Light Laboratory 的研究工具集。提供光线追踪、计算全息、颜色转换、基于 PyTorch 的可微分学习方法（odak.learn）等模块，示例覆盖 raytracing、computer-generated holography 与色彩空间转换。支持 pip 或源码安装，附文档、课程材料与单元测试，并给出引用条目与使用该库的样例研究项目列表。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖光线追踪、计算全息、色彩转换、无透镜成像等光学计算模块
-- 基于 PyTorch 的可微分实现（odak.learn）
-- 提供文档、Computational Light 课程与单元测试
-- 附大量使用 Odak 的研究项目（全息显示、近眼显示等）清单
+- 提供光线追踪、计算全息、颜色转换等光学与图形学计算模块
+- 基于 PyTorch 的可微分学习方法（odak.learn）
+- 支持 pip 安装与 GitHub 源码安装
+- 附课程文档与单元测试示例
 
 ## 适用场景
 
-- 光学系统的设计与仿真（光线追踪、全息计算）
-- 视觉感知与显示研究中的可微分建模实验
-- 科研论文中复用光学计算组件并按 Zenodo 引用
+- 做计算全息与新型显示相关的科研实验
+- 在光学/图形学研究中构建可微分计算管线
+- 学习光学、计算与感知的入门课程练习
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "kaanaksit/odak 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-18", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-18", "2026-12-07"]
     y-axis "stars" 216 --> 219
     line [217, 218, 218]
 ```
 
-2026-11-06 217 → 2026-12-06 218（+1）
+2026-11-07 217 → 2026-12-07 218（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `371132a8e9eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fac117ec6a39` · [字段定义](../../DATASET.md)*

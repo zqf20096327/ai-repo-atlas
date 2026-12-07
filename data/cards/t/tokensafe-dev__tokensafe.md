@@ -1,6 +1,6 @@
 # tokensafe-dev/tokensafe
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/tokensafe-dev/tokensafe) · [官网](https://tokensafe.dev) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/tokensafe-dev/tokensafe) · [官网](https://tokensafe.dev) · 组织维护
 
 **为 AI 编码代理做上下文裁剪与密钥防护的本地工具集**
 
@@ -47,12 +47,12 @@ TokenSafe 以 MCP 服务器和 CLI 形式接入本地 AI 编码代理，提供�
 ```mermaid
 xychart-beta
     title "tokensafe-dev/tokensafe 星数(近 10 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-07"]
     y-axis "stars" 20 --> 50
     line [22, 39, 41, 43, 44, 46, 47, 48, 47, 47]
 ```
 
-2026-11-12 22 → 2026-12-06 47（+25）
+2026-11-12 22 → 2026-12-07 47（+25）
 
 
 ---

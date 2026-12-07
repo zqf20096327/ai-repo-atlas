@@ -1,6 +1,6 @@
 # HoneyMeta/SmartMOM
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/HoneyMeta/SmartMOM) · [官网](https://www.honeymeta.com) · 组织维护 · 中文 README
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/HoneyMeta/SmartMOM) · [官网](https://www.honeymeta.com) · 组织维护 · 中文 README
 
 **离散制造工厂的开源 MES/MOM，内置 ERP 与 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HoneyMeta/SmartMOM 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-05 10 → 2026-12-06 10（+0）
+2026-12-05 10 → 2026-12-07 11（+1）
 
 
 ---

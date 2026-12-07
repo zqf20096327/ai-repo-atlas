@@ -1,6 +1,6 @@
 # YoAkaruTurtle/QUINTESSENCE
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/YoAkaruTurtle/QUINTESSENCE) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给个人 AI 提供跨会话持久认知状态的研究系统**
 
@@ -11,7 +11,7 @@ QUINTESSENCE 是一个持久认知系统（PCS）研究项目：将可替换的 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

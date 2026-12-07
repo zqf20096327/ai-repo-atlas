@@ -1,6 +1,6 @@
 # symisc/pixlab
 
-⭐ 127 · Python · BSD-2-Clause · 推送 2026-11-22 · [GitHub](https://github.com/symisc/pixlab) · [官网](https://pixlab.io) · 组织维护
+⭐ 127 · Python · BSD-2-Clause · 推送 2026-12-06 · [GitHub](https://github.com/symisc/pixlab) · [官网](https://pixlab.io) · 组织维护
 
 **PixLab/FACEIO API 的教程与代码示例聚合页**
 
@@ -45,12 +45,12 @@ PixLab 官方维护的资源与示例索引页，汇总公司博客公告、产�
 ```mermaid
 xychart-beta
     title "symisc/pixlab 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 126 --> 128
     line [127, 127]
 ```
 
-2026-11-06 127 → 2026-12-06 127（+0）
+2026-11-07 127 → 2026-12-07 127（+0）
 
 
 ---

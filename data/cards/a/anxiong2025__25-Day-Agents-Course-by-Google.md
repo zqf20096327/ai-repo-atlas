@@ -45,12 +45,12 @@ Google Cloud 'Advent of Agents 2025' 课程的配套学习仓库：25 天每日�
 ```mermaid
 xychart-beta
     title "anxiong2025/25-Day-Agents-Course-by-Google 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 240 --> 242
     line [241, 241]
 ```
 
-2026-11-06 241 → 2026-12-06 241（+0）
+2026-11-07 241 → 2026-12-07 241（+0）
 
 
 ---

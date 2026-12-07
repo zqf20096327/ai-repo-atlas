@@ -1,6 +1,6 @@
 # eduardo-de-bastiani/slideshow-skill
 
-⭐ 19 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
+⭐ 38 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
 
 **让 agent 生成可离线播放的单文件 HTML 幻灯片的技能**
 
@@ -39,6 +39,18 @@
 
 > L2:  An agent skill for building and editing standalone HTML slide decks. Read the skill
 > L8: Install for Claude Code, Codex, Antigravity CLI, or another supported agent.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eduardo-de-bastiani/slideshow-skill 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 18 --> 39
+    line [19, 38]
+```
+
+2026-12-06 19 → 2026-12-07 38（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # oborchers/mcp-server-docy
 
-⭐ 18 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/oborchers/mcp-server-docy) · [官网](https://www.drborchers.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 LLM 通过 MCP 检索技术文档站点的文档访问服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

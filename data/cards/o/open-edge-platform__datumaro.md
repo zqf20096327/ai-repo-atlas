@@ -1,6 +1,6 @@
 # open-edge-platform/datumaro
 
-⭐ 704 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/open-edge-platform/datumaro) · [官网](https://open-edge-platform.github.io/datumaro) · 组织维护
+⭐ 704 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/open-edge-platform/datumaro) · [官网](https://open-edge-platform.github.io/datumaro) · 组织维护
 
 **构建、转换、分析计算机视觉数据集的 Python 库与 CLI**
 
@@ -45,12 +45,12 @@ Dataset Management Framework (Datumaro) 是一个 Python 库加 CLI 工具，用
 ```mermaid
 xychart-beta
     title "open-edge-platform/datumaro 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 694 --> 705
     line [695, 698, 700, 701, 700, 701, 702, 704, 704]
 ```
 
-2026-11-06 695 → 2026-12-06 704（+9）
+2026-11-07 695 → 2026-12-07 704（+9）
 
 
 ---

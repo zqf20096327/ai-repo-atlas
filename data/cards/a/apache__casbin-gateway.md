@@ -1,10 +1,10 @@
 # apache/casbin-gateway
 
-⭐ 654 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/apache/casbin-gateway) · [官网](https://gateway.casbin.org) · 组织维护 · 中文 README
+⭐ 654 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/apache/casbin-gateway) · [官网](https://gateway.casbin.org) · 组织维护 · 中文 README
 
-**本机 AI 编码 agent 的统一网关：监控用量、鉴真 API、管权限**
+**本地代理网关：统一监控与管理 AI 编码代理的模型接入**
 
-以 Go 编写的本机网关与桌面控制台，把 Claude Code、Codex、Cursor、Gemini CLI 等约 30 个编码 agent 的请求汇聚到统一端点，背后对接 44 家模型厂商预设或任意 OpenAI/Anthropic 兼容 base URL。核心机制：Authenticity 对上游直接探测并给出 A–F 分级；从 agent 自身 transcripts 读取 prompts、工具调用与花费；按 agent 配置约 40 个开关并编译为 Casbin 策略在每个转发请求上强制执行。单脚本安装，数据存本地 SQLite，无数据库/Go/Node 依赖。
+面向个人机器的 AI 编码代理管理网关：将本机的 Claude Code、Codex、Cursor、Gemini CLI 等编码代理指向统一的 44 家模型厂商端点，提供 A–F 等级的 API 真实性探测、按代理的权限策略（编译为 Casbin 规则并逐请求执行）、用量与提示词记录（从代理自身转录读取，含未经过网关的流量），以及代理自身的安装/升级/回滚与 MCP、技能、提示词的跨代理复制。单命令安装，无数据库依赖，数据存于本地 SQLite。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 44 家厂商预设统一端点，故障时跨厂商、跨 API 故障转移与模型路由
-- Authenticity 探测上游并按 A–F 分级 API 真伪
-- 按 agent 的工具/模型/厂商权限开关，编译为 Casbin 策略强制执行
-- 从 agent 自身 transcripts 读取花费与记录，含未经过网关的流量
+- 44 家模型厂商预设端点与故障切换、模型路由规则
+- A–F 分级的 API 真实性探测，可单端点探测无需安装
+- 按代理约 40 项工具/模型/厂商开关，Casbin 策略逐请求执行
+- 从代理自身转录读取用量与提示记录，含未走代理的流量；Windows 可见代理进程上传行为
 
 ## 适用场景
 
-- 核查某个中转 API key 背后是否真的卖给我所付的模型
-- 统一管理本机多个编码 agent 的模型厂商、账号与版本升级回滚
-- 为每个 agent 设定它能调用哪些工具、模型和厂商
-- 统计各 agent 的 token 用量、缓存命中率与花费明细
+- 核验转售商提供的 API key 背后是否为宣传的模型
+- 多家编码代理统一管理 API key、订阅配额与权限
+- 某厂商配额用尽或宕机时自动切换到下一供应商
+- 审计本机各编码代理发送的提示词与工具调用
 
 ## 场景标签
 
-`模型网关` `编码 Agent` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L2:  See what every AI coding agent on your machine is doing, and whether the API behind it is the one you paid for.
-> L98: - **One place for all of them.** Point Claude Code, Codex, Cursor, Gemini CLI and the rest at any of 44 model vendo
+> L96: - **Is that API key what it was sold as?** A reseller can serve a cheaper model, fake a cache hit, or quietly drop 
 > L201: - **Say what each agent may do** — around forty switches per agent, in groups, over its tools, models and provider
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "apache/casbin-gateway 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07"]
     y-axis "stars" 642 --> 655
     line [643, 648, 649, 650, 649, 650, 652, 653, 654, 654]
 ```
 
-2026-11-06 643 → 2026-12-06 654（+11）
+2026-11-07 643 → 2026-12-07 654（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `d07b4335e51f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d600ceef06af` · [字段定义](../../DATASET.md)*

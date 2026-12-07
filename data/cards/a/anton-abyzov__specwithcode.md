@@ -1,6 +1,6 @@
 # anton-abyzov/specwithcode
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/anton-abyzov/specwithcode) · [官网](https://specwithcode.com) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/anton-abyzov/specwithcode) · [官网](https://specwithcode.com) · 个人维护
 
 **一个桌面应用统一管理多个编码 Agent 并跨供应商续接任务线程**
 
@@ -47,12 +47,12 @@ Electron 桌面应用与可选本地服务器，把 Claude Code、Codex、Copilo
 ```mermaid
 xychart-beta
     title "anton-abyzov/specwithcode 星数(近 10 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2 --> 31
-    line [4, 5, 6, 18, 19, 24, 26, 27, 29, 29]
+    x-axis ["2026-11-08", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 2 --> 32
+    line [4, 5, 6, 18, 19, 24, 26, 27, 29, 30]
 ```
 
-2026-11-08 4 → 2026-12-06 29（+25）
+2026-11-08 4 → 2026-12-07 30（+26）
 
 
 ---

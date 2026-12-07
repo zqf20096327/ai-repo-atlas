@@ -1,6 +1,6 @@
 # Valiera00/SPITE
 
-⭐ 37 · TypeScript · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/Valiera00/SPITE) · [官网](https://spite.run/) · 个人维护
+⭐ 38 · TypeScript · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/Valiera00/SPITE) · [官网](https://spite.run/) · 个人维护
 
 **面向影视前期的 AI 生成工作台：节点画布与线性 Flow 双模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Valiera00/SPITE 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 31 --> 38
-    line [32, 35, 36, 37, 37]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 31 --> 39
+    line [32, 35, 36, 37, 38]
 ```
 
-2026-11-06 32 → 2026-12-06 37（+5）
+2026-11-07 32 → 2026-12-07 38（+6）
 
 
 ---

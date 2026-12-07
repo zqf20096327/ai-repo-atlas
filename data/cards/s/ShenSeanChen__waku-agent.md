@@ -1,16 +1,16 @@
 # ShenSeanChen/waku-agent
 
-⭐ 2,395 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ShenSeanChen/waku-agent) · [官网](waku.one) · 个人维护 · 中文 README
+⭐ 2,407 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ShenSeanChen/waku-agent) · [官网](waku.one) · 个人维护 · 中文 README
 
-**本地优先、可读源码的个人 AI 助手框架**
+**本地优先、代码可读的个人 AI 助手 harness**
 
-以约 95 行 Python 循环为核心的本地优先个人助理代码库，展示 Harness、Loop、Memory、Eval/LLM-Ops、Always-on 五个组成部分。记忆为单个 SQLite 文件，分语义/情景/程序性三类并带写入门槛与整合；内置确定性测试与 LLM-as-judge 双路评测及发布门；事件先落盘的事件收件箱、定时器、审批与发件箱构成常驻层，通过 waku serve 响应 Telegram、Slack、GitHub 与定时器。面向想阅读和修改 agent 代码的开发者，另提供邀请制托管实例。
+以可读 Python 代码实现的个人 AI agent harness，围绕五个支柱组织：Harness（终端/仪表盘/语音/Telegram/Discord/WhatsApp 网关与工具）、约 95 行的主循环、记忆（语义+情景+程序化，含是否记忆的 gate 与保留整合）、内置 Eval（确定性测试与 LLM-as-judge 并行，含 release gate）、Always-on 层（事件收件箱、定时器、审批、outbox，`waku serve` 常驻）。记忆为一个 SQLite 文件，提供本地 dashboard 查看消息流转，另提供托管版 agent.waku.one（Elastic License，邀请制预览）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- ~95 行 Python 的主循环与可本地阅读的代码结构
-- 语义+情景+程序性三类记忆，含是否记忆门槛与整合流程，存储为单个 SQLite 文件
-- 内置确定性测试与 LLM-as-judge 双评测及发布门
-- Always-on 层：事件收件箱、定时器、审批暂停、outbox，事件先落盘
+- 约 95 行纯 Python 主循环，代码可逐步阅读
+- 语义/情景/程序化三层记忆，gate 决定是否记忆、consolidation 决定保留什么
+- 内置确定性测试与 LLM-as-judge 双轨 eval 及 release gate
+- always-on 事件先落盘（inbox/timers/outbox），崩溃不丢失
 
 ## 适用场景
 
-- 在本地终端或浏览器面板与自己的个人助理对话
-- 让助理跨会话记住偏好并据此安排日程
-- 为团队搭建共享记忆的常驻助理（Slack 频道应答、提醒与日报）
-- 作为学习 agent 循环、记忆与评测机制的参考代码库
+- 在笔记本电脑上运行属于自己的个人助理并长期积累记忆
+- 通过阅读源码学习 agent loop、记忆与 eval 的实现方式
+- 让助理常驻响应 Telegram/Slack/GitHub 消息与定时器
+- 团队共享一个记忆空间供各 agent 读写
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `模型评测` · 领域:Agent 开发
+`AI 助手` `Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Your own AI assistant. On your laptop. In code you can read in an afternoon.**
 > L8: serious agent: **Harness · Loop · Memory · Eval/LLM-Ops · Always-on**. No frameworks hiding the good parts.
 > L79: **Use the model you already pay for.** Anthropic (default), OpenAI, Gemini, DeepSeek, MiniMax,
+> L112: |**Harness**|gateways (terminal, dashboard, voice, Telegram, Discord, WhatsApp) and tools around one loop|architec
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ShenSeanChen/waku-agent 星数(近 25 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 2061 --> 2425
-    line [2091, 2151, 2158, 2160, 2165, 2167, 2174, 2181, 2185, 2193, 2205, 2207, 2206, 2222, 2260, 2274, 2286, 2290, 2295, 2300, 2336, 2363, 2376, 2385, 2395]
+    title "ShenSeanChen/waku-agent 星数(近 26 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2060 --> 2438
+    line [2091, 2151, 2158, 2160, 2165, 2167, 2174, 2181, 2185, 2193, 2205, 2207, 2206, 2222, 2260, 2274, 2286, 2290, 2295, 2300, 2336, 2363, 2376, 2385, 2395, 2407]
 ```
 
-2026-11-06 2,091 → 2026-12-06 2,395（+304）
+2026-11-07 2,091 → 2026-12-07 2,407（+316）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `e3e690c2345f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ba6859b27214` · [字段定义](../../DATASET.md)*

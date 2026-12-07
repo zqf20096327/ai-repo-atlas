@@ -1,6 +1,6 @@
 # SebastienDegodez/copilot-instructions
 
-⭐ 199 · TypeScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/SebastienDegodez/copilot-instructions) · [官网](https://sebastiendegodez.github.io/copilot-instructions/) · 个人维护
+⭐ 198 · TypeScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/SebastienDegodez/copilot-instructions) · [官网](https://sebastiendegodez.github.io/copilot-instructions/) · 个人维护
 
 **为 GitHub Copilot 等 AI 编码工具提供的编码规范与提示词指令库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SebastienDegodez/copilot-instructions 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 198 --> 200
-    line [199, 199]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 197 --> 200
+    line [199, 198]
 ```
 
-2026-11-06 199 → 2026-12-06 199（+0）
+2026-11-07 199 → 2026-12-07 198（-1）
 
 
 ---

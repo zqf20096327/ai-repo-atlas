@@ -1,6 +1,6 @@
 # jansencruz23/faceless-youtube-factory
 
-⭐ 11 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/jansencruz23/faceless-youtube-factory) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/jansencruz23/faceless-youtube-factory) · 个人维护
 
 **从提示词生成无脸短视频并自动发布到 YouTube 的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jansencruz23/faceless-youtube-factory 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-07", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-06 10 → 2026-12-06 11（+1）
+2026-11-07 10 → 2026-12-07 12（+2）
 
 
 ---

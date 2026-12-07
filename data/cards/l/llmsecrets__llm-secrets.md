@@ -1,6 +1,6 @@
 # llmsecrets/llm-secrets
 
-⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/llmsecrets/llm-secrets) · [官网](https://llmsecrets.com) · 组织维护
+⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/llmsecrets/llm-secrets) · [官网](https://llmsecrets.com) · 组织维护
 
 **用硬件密钥保护 .env 密钥不被 AI 编程助手读取的加密金库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "llmsecrets/llm-secrets 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-12", "2026-11-19", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-12", "2026-11-19", "2026-11-21", "2026-12-07"]
     y-axis "stars" 28 --> 33
     line [29, 30, 31, 32, 32]
 ```
 
-2026-11-06 29 → 2026-12-06 32（+3）
+2026-11-07 29 → 2026-12-07 32（+3）
 
 
 ---

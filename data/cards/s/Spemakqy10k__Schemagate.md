@@ -1,6 +1,6 @@
 # Spemakqy10k/Schemagate
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Spemakqy10k/Schemagate) · [官网](https://ashishsinha1602.github.io/schemagate/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Text-to-SQL 的模式筛选与访问控制库，只让 LLM 看到有权限的表**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

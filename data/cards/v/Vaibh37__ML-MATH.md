@@ -1,6 +1,6 @@
 # Vaibh37/ML-MATH
 
-⭐ 13 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Vaibh37/ML-MATH) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Vaibh37/ML-MATH) · 个人维护
 
 **机器学习数学学习笔记仓库：线代/微积分与 NumPy 实现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vaibh37/ML-MATH 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
-    y-axis "stars" 10 --> 14
-    line [12, 11, 12, 13]
+    title "Vaibh37/ML-MATH 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 17
+    line [12, 11, 12, 13, 16]
 ```
 
-2026-11-06 12 → 2026-12-06 13（+1）
+2026-11-07 12 → 2026-12-07 16（+4）
 
 
 ---

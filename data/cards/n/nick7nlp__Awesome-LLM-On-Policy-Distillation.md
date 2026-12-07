@@ -1,6 +1,6 @@
 # nick7nlp/Awesome-LLM-On-Policy-Distillation
 
-⭐ 600 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation) · [官网](https://nick7nlp.github.io/OPDHub/) · 个人维护
+⭐ 601 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation) · [官网](https://nick7nlp.github.io/OPDHub/) · 个人维护
 
 **LLM 在线策略蒸馏（OPD）论文与资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nick7nlp/Awesome-LLM-On-Policy-Distillation 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-29", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 586 --> 601
-    line [587, 592, 593, 594, 595, 597, 598, 599, 600, 600]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-29", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 586 --> 602
+    line [587, 592, 593, 594, 595, 597, 598, 599, 600, 601]
 ```
 
-2026-11-06 587 → 2026-12-06 600（+13）
+2026-11-07 587 → 2026-12-07 601（+14）
 
 
 ---

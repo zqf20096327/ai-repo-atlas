@@ -1,6 +1,6 @@
 # thustorage/PipeANN
 
-⭐ 164 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/thustorage/PipeANN) · [官网](https://thustorage.github.io/PipeANN/) · 组织维护 · 中文 README
+⭐ 165 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/thustorage/PipeANN) · [官网](https://thustorage.github.io/PipeANN/) · 组织维护 · 中文 README
 
 **SSD 上的十亿级可更新图索引向量存储，兼容 Milvus API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thustorage/PipeANN 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-19", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 157 --> 165
-    line [158, 159, 161, 160, 161, 162, 164, 164]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-19", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 157 --> 166
+    line [158, 159, 161, 160, 161, 162, 164, 165]
 ```
 
-2026-11-06 158 → 2026-12-06 164（+6）
+2026-11-07 158 → 2026-12-07 165（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # dadwritestech/parmanu
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dadwritestech/parmanu) · [官网](https://parmanu.dev) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dadwritestech/parmanu) · [官网](https://parmanu.dev) · 个人维护
 
 **面向小型本地开放权重模型的终端编码 Agent**
 
@@ -41,6 +41,18 @@ parmanu 是一个命令行编码 Agent，目标是让 9B 级小型本地模型�
 > L14: A coding agent for small local models. parmanu makes a 9B model plan, run your checks, and ask for help instead of 
 > L15: It talks to any OpenAI-compatible server (llama.cpp, LlamaForge, vLLM) and works in your project directory.
 > L40: npm i -g parmanu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dadwritestech/parmanu 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-06 5 → 2026-12-07 9（+4）
 
 
 ---

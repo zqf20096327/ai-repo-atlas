@@ -1,6 +1,6 @@
 # stacklok/toolhive-registry-server
 
-⭐ 31 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/stacklok/toolhive-registry-server) · [官网](https://docs.stacklok.com/toolhive/guides-registry/) · 组织维护
+⭐ 31 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/stacklok/toolhive-registry-server) · [官网](https://docs.stacklok.com/toolhive/guides-registry/) · 组织维护
 
 **组织级 MCP 服务器/技能/插件的注册表与治理服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "stacklok/toolhive-registry-server 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-07"]
     y-axis "stars" 28 --> 33
     line [29, 30, 31, 32, 31, 31]
 ```
 
-2026-11-06 29 → 2026-12-06 31（+2）
+2026-11-07 29 → 2026-12-07 31（+2）
 
 
 ---

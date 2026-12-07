@@ -1,10 +1,10 @@
 # NVIDIA-NeMo/labs-molt
 
-⭐ 1,419 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
+⭐ 1,419 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · [官网](https://nvidia-nemo.github.io/labs-molt/) · 组织维护
 
-**面向研究者的 Hugging Face 原生 agentic RL 训练框架**
+**面向研究者的 HuggingFace 原生 agentic RL 训练框架**
 
-Molt 是一个用于 agentic 强化学习研究的训练框架：以 Ray 调度进程、vLLM 生成 rollout、NeMo AutoModel + FSDP2 训练单一 actor，奖励由用户以 Python 编写的 Env 或 ChatAgent 定义，支持多轮工具调用、VLM 环境与 LLM-as-judge。模型保持 Hugging Face 布局的普通 PyTorch 模块，检查点目录同时供 vLLM 与训练器使用，无需权重转换。RL 代码约 9.2K 行，通过 TP/EP/CP 并行扩展至 1T 级 MoE。要求 CUDA 13，推荐容器方式运行；PyPI 上的 molt-rl 包不是受支持的安装路径。
+基于 Ray、vLLM 与 NeMo AutoModel + FSDP2 构建的强化学习研究框架，覆盖 SFT 与 RL 两条训练路径。以 Ray 编排 agent worker、vLLM 引擎与 trainer 三类进程，支持全异步 rollout、多轮工具调用、VLM 环境与 Python 自定义奖励。模型保持 PyTorch/HuggingFace 布局，checkpoint 同时供 vLLM 与 trainer 读取。提供 TP/EP/CP 并行与 Adam CPU offload，RL 路径约 9.2K 行代码。需 CUDA 13 环境，PyPI 包声明为非受支持的安装路径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Molt 是一个用于 agentic 强化学习研究的训练框架：以 Ray 调度�
 
 ## 能力要点
 
-- Gymnasium 对齐的 Env.step()/ChatAgent.run() 奖励接口，覆盖 grader、多轮工具、VLM 环境
-- Ray + vLLM 全异步运行时，rollout、训练与权重同步重叠执行
-- 单一检查点目录同时服务 vLLM 与训练器，无权重转换
-- TP/EP/CP 并行与 Adam CPU offload，同一入口点覆盖 4B 至 753B 模型
+- Gymnasium 对齐的 Env.step()/ChatAgent.run() agent API
+- 完全异步运行时：rollout、训练与权重同步重叠
+- TP/EP/CP 并行支持 1T 级 MoE，GLM-5.2 (753B) 配方见 README
+- 单 checkpoint 目录同时服务 vLLM 推理与训练
 
 ## 适用场景
 
-- 对 LLM/VLM agent 做多轮工具调用的强化学习训练
-- 在单节点调通后扩展到大规模 MoE 模型的 RL 实验
-- 以自定义 Python 奖励函数（含 LLM judge）训练策略
+- 为 LLM/agent 研究做多轮工具调用的 RL 训练
+- 在单机 4B 到多节点 753B 间用同一入口点扩展实验
+- 用自定义 Python 奖励函数训练 agent 策略
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Molt 是一个用于 agentic 强化学习研究的训练框架：以 Ray 调度�
 
 > L3: **A Hugging Face-native, minimal, and scalable framework for agentic RL research.**
 > L40: multi-turn tool loop, a VLM environment, or an LLM judge. Three components do the rest. **Ray**
-> L41: places the processes and runs the async queues, **vLLM** generates the rollouts, and **NeMo
+> L76: |🤖 **Agentic-first**|One Gymnasium-aligned API, `Env.step()` or `ChatAgent.run()`, covers graders, multi-turn tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA-NeMo/labs-molt 星数(近 25 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 1185 --> 1440
     line [1206, 1219, 1265, 1272, 1284, 1286, 1290, 1292, 1333, 1360, 1361, 1379, 1390, 1397, 1401, 1404, 1406, 1407, 1409, 1411, 1412, 1414, 1416, 1419, 1419]
 ```
 
-2026-11-06 1,206 → 2026-12-06 1,419（+213）
+2026-11-07 1,206 → 2026-12-07 1,419（+213）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `633af7f9964e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `8790e05dd2da` · [字段定义](../../DATASET.md)*

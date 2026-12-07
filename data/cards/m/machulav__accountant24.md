@@ -1,6 +1,6 @@
 # machulav/accountant24
 
-⭐ 71 · TypeScript · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/machulav/accountant24) · [官网](https://accountant24.ai) · 个人维护
+⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/machulav/accountant24) · [官网](https://accountant24.ai) · 个人维护
 
 **本地优先的个人记账 AI agent：自然语言记账、对账、查账**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "machulav/accountant24 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 62 --> 72
-    line [63, 64, 65, 66, 67, 68, 70, 71, 71]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 62 --> 74
+    line [63, 64, 65, 66, 67, 68, 70, 71, 73]
 ```
 
-2026-11-06 63 → 2026-12-06 71（+8）
+2026-11-07 63 → 2026-12-07 73（+10）
 
 
 ---

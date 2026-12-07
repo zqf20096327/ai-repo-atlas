@@ -1,10 +1,10 @@
 # snchimata/tokenfold
 
-⭐ 636 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/snchimata/tokenfold) · 个人维护
+⭐ 636 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/snchimata/tokenfold) · 个人维护
 
-**为 LLM 应用提供本地无损上下文压缩的 SDK/CLI/代理**
+**给开发者用的本地无第三方调用的 LLM 上下文压缩 SDK/代理**
 
-在本地对文本、JSON、grouped context 及 provider 请求进行可逆的列式折叠，以适应 token budget，配合 checkable receipts、budget guards 和 optional recoverable pruning（省略行存储在 local $tf_ref 句柄后）。Python 是主要的入门路径，同时提供 TypeScript SDK、Rust core、CLI、stdio MCP server 和 loopback proxy 用于兼容 OpenAI 的客户端。Opt-in Select 组件（149.6M-parameter scorer，CPU/FP32 或 CUDA/BF16）根据查询相关性对 context groups 进行排序；需要明确的同意和 provisioning，在失败的 fits 上进行 checked access reject。基准测试结果是 saved fixtures，而非普遍的保证。
+Tokenfold 提供可逆的无损压缩，将 JSON schema、日志与 provider 请求折叠到 token 预算内，全部在本机完成、零第三方调用；核心用 Rust 实现，Python/TypeScript SDK、CLI、MCP 服务器与 OpenAI 兼容本地代理为可选入口。默认路径离线且不加载模型；可选的 Select 组件提供查询感知的相关性排序（149.6M 参数评分器），需单独获取模型文件并按次授权，作者标注其为实验性。另有可恢复剪枝选项，省略行存于本地引用句柄。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- fit() 工作流，包含 receipts，BudgetUnmetError/BudgetIndeterminateError 防护，以及可选的可恢复剪枝
-- 五种接口：Python SDK、TypeScript/Node、Rust core、CLI (cargo) 以及用于兼容 OpenAI 客户端的本地代理
-- 通过 Claude Code 或手动注册的 stdio MCP server，带有用于 Git/diffs/build/test 输出的预配置过滤器
-- 对 OpenAI, o200k_base accounting 和 option for exact lossless JSON recovery 进行精确的 encoding counts
+- 无损结构压缩：两个 fixture 上 45.6-63.9% 压缩且精确恢复 JSON 值
+- fit() 统一处理文本、JSON、分组上下文与 provider 请求，附可核验回执
+- stdio MCP 服务器提供压缩/检查/检索/统计四工具，预置 Git、构建与测试日志过滤器
+- 本地回环代理转发 OpenAI 兼容请求并在转发前应用无损变换
 
 ## 适用场景
 
-- 通过有损压缩 schema、日志和 API 响应，将其适配到 LLM 上下文窗口中
-- 通过 tokenfold mcp serve 向编码代理提供压缩功能
-- 在 OpenAI 兼容客户端前运行本地代理，以压缩 provider 负载
-- 在不更改应用程序代码的情况下，减少大型 JSON 有效负载的 token 成本
+- 编码代理读取大体积 shell 输出时压缩内容以适配上下文窗口
+- 给现有 OpenAI 兼容客户端挂本地代理降低 prompt token 用量
+- 在本地按 token 预算装填工具 schema 与 API 日志等上下文分组
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+ · 领域:LLM 基础设施/开发者工具
 
 ## 证据(README 行号)
 
-> L9:  Python-first SDK. TypeScript alongside it. Rust at the core.
-> L137: |Proxy|`cargo install tokenfold-proxy`|Existing OpenAI-compatible clients|
 > L7:  Tokenfold Select brings query-aware relevance ranking to your LLM context. Fit complete context groups to a token b
+> L161: Coding agents can exhaust context limits on large shell outputs. Tokenfold runs as a
+> L187: Start the local proxy once, then point an existing client at it. The proxy
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "snchimata/tokenfold 星数(近 23 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 47 --> 689
     line [100, 101, 132, 159, 191, 229, 260, 290, 319, 349, 378, 395, 414, 440, 472, 492, 514, 479, 495, 573, 631, 636, 636]
 ```
 
-2026-11-06 100 → 2026-12-06 636（+536）
+2026-11-07 100 → 2026-12-07 636（+536）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `69881df49fa7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `58ec01d13069` · [字段定义](../../DATASET.md)*

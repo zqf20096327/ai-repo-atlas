@@ -41,6 +41,18 @@
 > L7: Ember is a complete, reproducible record of squeezing Qwen3.6-35B-A3B onto an RX 590 GME (8 GB, 256 GB/s) using a se
 > L11: If you own an RX 470 / 480 / 570 / 580 / 590, this is for you. Those cards were dropped from ROCm in v5.x and are i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hp6590728-beep/polaris-8gb-moe 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `de438c2a6671` · [字段定义](../../DATASET.md)*

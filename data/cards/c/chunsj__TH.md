@@ -42,6 +42,18 @@
 > L20:  Common Lisp Deep Learning Library which supports automatic backpropagation. I'd like to learn how
 > L63:  5. Cats and Dogs CNN: 5
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chunsj/TH 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
+```
+
+2026-12-06 60 → 2026-12-07 60（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e277434cda37` · [字段定义](../../DATASET.md)*

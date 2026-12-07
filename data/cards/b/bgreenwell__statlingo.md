@@ -43,13 +43,13 @@ monorepo 包含 R 与 Python 两个包，共享同一套 LLM 提示词：读取�
 
 ```mermaid
 xychart-beta
-    title "bgreenwell/statlingo 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "bgreenwell/statlingo 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-06 11 → 2026-12-06 12（+1）
+2026-11-07 11 → 2026-12-07 12（+1）
 
 
 ---

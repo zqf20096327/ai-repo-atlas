@@ -1,6 +1,6 @@
 # hyhmrright/StockAI
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/hyhmrright/StockAI) · [官网](https://github.com/hyhmrright/StockAI/releases/latest) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hyhmrright/StockAI) · [官网](https://github.com/hyhmrright/StockAI/releases/latest) · 个人维护 · 中文 README
 
 **本地运行的 AI 股票研究桌面应用，覆盖美股与 A 股**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hyhmrright/StockAI 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-07"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 14, 14]
 ```
 
-2026-11-06 13 → 2026-12-06 14（+1）
+2026-11-07 13 → 2026-12-07 14（+1）
 
 
 ---

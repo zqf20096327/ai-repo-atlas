@@ -1,6 +1,6 @@
 # getyourguide/abt-core
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/getyourguide/abt-core) · [官网](http://code.getyourguide.com/abt-core/) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/getyourguide/abt-core) · [官网](http://code.getyourguide.com/abt-core/) · 组织维护
 
 **把 Markdown/YAML 定义的 AI agent 编译、测试并交付到生产的框架**
 
@@ -46,12 +46,12 @@ GetYourGuide 开发的 Agent Build Tool（abt），以 Markdown+YAML 文件定�
 ```mermaid
 xychart-beta
     title "getyourguide/abt-core 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-06 3（+0）
+2026-12-05 3 → 2026-12-07 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # manykarim/rf-mcp
 
-⭐ 119 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/manykarim/rf-mcp) · 个人维护
+⭐ 119 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/manykarim/rf-mcp) · 个人维护
 
 **让编码 Agent 通过 MCP 发现、编写、调试 Robot Framework 测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "manykarim/rf-mcp 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-07"]
     y-axis "stars" 116 --> 120
     line [117, 118, 119, 119]
 ```
 
-2026-11-06 117 → 2026-12-06 119（+2）
+2026-11-07 117 → 2026-12-07 119（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sx4im/skillcheck
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sx4im/skillcheck) · [官网](https://skillcheck.page) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sx4im/skillcheck) · [官网](https://skillcheck.page) · 个人维护
 
 **AI agent 技能与提示词的盲测 A/B 评测工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sx4im/skillcheck 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 27 --> 32
-    line [28, 31, 30, 31, 31]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 27 --> 33
+    line [28, 31, 30, 31, 32]
 ```
 
-2026-11-06 28 → 2026-12-06 31（+3）
+2026-11-07 28 → 2026-12-07 32（+4）
 
 
 ---

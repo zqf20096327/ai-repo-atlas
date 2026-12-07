@@ -1,6 +1,6 @@
 # CompPhysics/ComputationalPhysics2
 
-⭐ 232 · CC0-1.0 · 推送 2026-05-07 · [GitHub](https://github.com/CompPhysics/ComputationalPhysics2) · [官网](http://compphysics.github.io/ComputationalPhysics2/doc/web/course) · 组织维护
+⭐ 233 · CC0-1.0 · 推送 2026-05-07 · [GitHub](https://github.com/CompPhysics/ComputationalPhysics2) · [官网](http://compphysics.github.io/ComputationalPhysics2/doc/web/course) · 组织维护
 
 **奥斯陆大学计算物理 II 课程资料库：多体量子力学讲义与项目**
 
@@ -44,12 +44,12 @@ University of Oslo 的 FYS4411/FYS9411 计算物理研究生课程仓库，收�
 ```mermaid
 xychart-beta
     title "CompPhysics/ComputationalPhysics2 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 227 --> 233
-    line [228, 230, 231, 232, 232]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 227 --> 234
+    line [228, 230, 231, 232, 233]
 ```
 
-2026-11-06 228 → 2026-12-06 232（+4）
+2026-11-07 228 → 2026-12-07 233（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # FjgarciaMac/AIrecall
 
-⭐ 26 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FjgarciaMac/AIrecall) · 个人维护
+⭐ 25 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/FjgarciaMac/AIrecall) · 个人维护
 
 **给 AI agent 的长期记忆层：情节+语义记忆与混合检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FjgarciaMac/AIrecall 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 25 --> 32
-    line [31, 29, 28, 27, 26, 26]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 24 --> 32
+    line [31, 29, 28, 27, 26, 25]
 ```
 
-2026-11-06 31 → 2026-12-06 26（-5）
+2026-11-07 31 → 2026-12-07 25（-6）
 
 
 ---

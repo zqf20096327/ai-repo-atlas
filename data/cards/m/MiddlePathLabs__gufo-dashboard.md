@@ -1,6 +1,6 @@
 # MiddlePathLabs/gufo-dashboard
 
-⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MiddlePathLabs/gufo-dashboard) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MiddlePathLabs/gufo-dashboard) · 个人维护
 
 **本地统计面板与代理，为 Gufo 推理服务器记录用量与延迟**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MiddlePathLabs/gufo-dashboard 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 5 --> 13
     line [6, 8, 10, 11, 12, 12]
 ```
 
-2026-11-06 6 → 2026-12-06 12（+6）
+2026-11-07 6 → 2026-12-07 12（+6）
 
 
 ---

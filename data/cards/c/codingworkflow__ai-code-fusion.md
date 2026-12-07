@@ -1,6 +1,6 @@
 # codingworkflow/ai-code-fusion
 
-⭐ 88 · TypeScript · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/codingworkflow/ai-code-fusion) · [官网](https://www.codingworkflow.com/) · 个人维护
+⭐ 89 · TypeScript · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/codingworkflow/ai-code-fusion) · [官网](https://www.codingworkflow.com/) · 个人维护
 
 **桌面应用：把代码仓库内容合并为单个文件供 AI 工具使用**
 
@@ -45,12 +45,12 @@ Electron 桌面应用，面向需要将代码仓库喂给 AI 工具的用户：�
 ```mermaid
 xychart-beta
     title "codingworkflow/ai-code-fusion 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 87 --> 90
+    line [88, 89]
 ```
 
-2026-11-06 88 → 2026-12-06 88（+0）
+2026-11-07 88 → 2026-12-07 89（+1）
 
 
 ---

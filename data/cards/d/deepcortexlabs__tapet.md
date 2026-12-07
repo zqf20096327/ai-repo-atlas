@@ -41,6 +41,18 @@ tapet 是一个供 AI agent 驱动的桌面窗口：agent 通过 MCP 工具创�
 > L37: The agent controls the tapet window over MCP. Its shell pipes command output straight into a panel, so the data nev
 > L74: Then add the MCP server to your agent. In Claude Code:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deepcortexlabs/tapet 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `4ace311dd394` · [字段定义](../../DATASET.md)*

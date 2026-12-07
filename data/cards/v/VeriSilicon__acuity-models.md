@@ -46,12 +46,12 @@ VeriSilicon 维护的 Acuity 模型库，收录分类、检测、人脸识别、
 ```mermaid
 xychart-beta
     title "VeriSilicon/acuity-models 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-11-06 163 → 2026-12-06 163（+0）
+2026-11-07 163 → 2026-12-07 163（+0）
 
 
 ---

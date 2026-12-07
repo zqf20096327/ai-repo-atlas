@@ -1,6 +1,6 @@
 # in30mn1a/LumiMuse
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/in30mn1a/LumiMuse) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/in30mn1a/LumiMuse) · 个人维护 · 中文 README
 
 **本地自部署的 AI 角色扮演/陪伴应用，带长期记忆与生图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "in30mn1a/LumiMuse 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-12-07"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-06 28 → 2026-12-06 29（+1）
+2026-11-07 28 → 2026-12-07 29（+1）
 
 
 ---

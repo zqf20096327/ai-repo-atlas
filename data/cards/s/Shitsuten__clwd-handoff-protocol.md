@@ -1,6 +1,6 @@
 # Shitsuten/clwd-handoff-protocol
 
-⭐ 21 · JavaScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Shitsuten/clwd-handoff-protocol) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Shitsuten/clwd-handoff-protocol) · 个人维护 · 中文 README
 
 **聊天会话向隔离工作区异步派发任务并可选择回流的协议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shitsuten/clwd-handoff-protocol 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-18", "2026-11-20", "2026-12-06"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-07", "2026-11-18", "2026-11-20", "2026-12-07"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-06 19 → 2026-12-06 21（+2）
+2026-11-07 19 → 2026-12-07 22（+3）
 
 
 ---

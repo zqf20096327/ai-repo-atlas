@@ -1,6 +1,6 @@
 # iBz-04/gloamy
 
-⭐ 72 · Rust · MIT · 推送 2026-11-08 · [GitHub](https://github.com/iBz-04/gloamy) · [官网](https://gloamy.co) · 个人维护
+⭐ 73 · Rust · MIT · 推送 2026-11-08 · [GitHub](https://github.com/iBz-04/gloamy) · [官网](https://gloamy.co) · 个人维护
 
 **本地优先的安全个人 AI 代理，代用户执行任务**
 
@@ -46,12 +46,12 @@ Rust 编写的个人 agent 运行时：以 trait 化的子系统契约（Provide
 ```mermaid
 xychart-beta
     title "iBz-04/gloamy 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-11-22", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72, 72]
+    x-axis ["2026-11-07", "2026-11-19", "2026-11-22", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 68 --> 74
+    line [69, 70, 71, 72, 73]
 ```
 
-2026-11-06 69 → 2026-12-06 72（+3）
+2026-11-07 69 → 2026-12-07 73（+4）
 
 
 ---

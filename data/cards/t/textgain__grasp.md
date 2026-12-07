@@ -1,6 +1,6 @@
 # textgain/grasp
 
-⭐ 79 · Python · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/textgain/grasp) · 组织维护
+⭐ 79 · Python · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/textgain/grasp) · 组织维护
 
 **纯 Python 轻量 AI 工具箱：数据挖掘/NLP/ML/网络分析 300+ 算法**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "textgain/grasp 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-06 79 → 2026-12-06 79（+0）
+2026-11-07 79 → 2026-12-07 79（+0）
 
 
 ---

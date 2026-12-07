@@ -1,6 +1,6 @@
 # VilovietaSEO/iphone-ai-agent
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/VilovietaSEO/iphone-ai-agent) · [官网](https://iphoneagent.ai/?utm_source=github&utm_medium=referral&utm_campaign=iphoneagent_readme&utm_content=github_about) · 个人维护
+⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/VilovietaSEO/iphone-ai-agent) · [官网](https://iphoneagent.ai/?utm_source=github&utm_medium=referral&utm_campaign=iphoneagent_readme&utm_content=github_about) · 个人维护
 
 **自托管的 iPhone 个人 AI 助手，经 iMessage 短信交互**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VilovietaSEO/iphone-ai-agent 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "VilovietaSEO/iphone-ai-agent 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-12-05 8 → 2026-12-06 9（+1）
+2026-12-05 8 → 2026-12-07 9（+1）
 
 
 ---

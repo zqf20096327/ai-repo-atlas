@@ -1,6 +1,6 @@
 # chrisreddington/flight-school
 
-⭐ 31 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/chrisreddington/flight-school) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/chrisreddington/flight-school) · 个人维护
 
 **基于 Copilot SDK 的开发者编码练习学习平台示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chrisreddington/flight-school 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-06 30 → 2026-12-06 31（+1）
+2026-11-07 30 → 2026-12-07 31（+1）
 
 
 ---

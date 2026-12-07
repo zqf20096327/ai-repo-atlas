@@ -45,12 +45,12 @@ CFA Institute Research & Policy Center 的 Automation Ahead 内容系列配套�
 ```mermaid
 xychart-beta
     title "CFA-Institute-RPC/The-Automation-Ahead 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 71 --> 75
     line [72, 74, 74]
 ```
 
-2026-11-06 72 → 2026-12-06 74（+2）
+2026-11-07 72 → 2026-12-07 74（+2）
 
 
 ---

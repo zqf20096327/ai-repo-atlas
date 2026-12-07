@@ -1,6 +1,6 @@
 # besoeasy/airlock
 
-⭐ 110 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/besoeasy/airlock) · 个人维护
+⭐ 111 · Shell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/besoeasy/airlock) · 个人维护
 
 **为开发者提供一次性容器沙箱运行 AI agent 与不可信代码**
 
@@ -47,12 +47,12 @@ Airlock 用一条命令把项目放入预配置的 rootless Podman 容器：工�
 ```mermaid
 xychart-beta
     title "besoeasy/airlock 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 107 --> 111
-    line [108, 109, 110, 110]
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 107 --> 112
+    line [108, 109, 110, 111]
 ```
 
-2026-11-06 108 → 2026-12-06 110（+2）
+2026-11-07 108 → 2026-12-07 111（+3）
 
 
 ---

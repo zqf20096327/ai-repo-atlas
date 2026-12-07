@@ -41,6 +41,18 @@
 > L32: **Windows** product: native x64 runtime, a local HTTP API with interactive Swagger docs, and a Gradio demo covering
 > L69: |1|Windows 10/11 **x64**, Python 3.10+|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Faceplugin-ltd/FaceRecognition-Windows 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-06 10 → 2026-12-07 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f74ca9cf160c` · [字段定义](../../DATASET.md)*

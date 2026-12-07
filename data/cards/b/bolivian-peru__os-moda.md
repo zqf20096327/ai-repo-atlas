@@ -1,6 +1,6 @@
 # bolivian-peru/os-moda
 
-⭐ 123 · Rust · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/bolivian-peru/os-moda) · [官网](https://os.moda) · 个人维护
+⭐ 123 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/bolivian-peru/os-moda) · [官网](https://os.moda) · 个人维护
 
 **面向 AI agent 的 NixOS 操作系统：对话运维服务器，改动可原子回滚**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bolivian-peru/os-moda 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-07"]
     y-axis "stars" 119 --> 124
     line [120, 121, 122, 123, 122, 123, 123]
 ```
 
-2026-11-06 120 → 2026-12-06 123（+3）
+2026-11-07 120 → 2026-12-07 123（+3）
 
 
 ---

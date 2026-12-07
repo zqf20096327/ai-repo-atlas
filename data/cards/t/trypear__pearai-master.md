@@ -1,6 +1,6 @@
 # trypear/pearai-master
 
-⭐ 773 · Shell · 推送 2026-06-19 · [GitHub](https://github.com/trypear/pearai-master) · [官网](https://trypear.ai) · 组织维护
+⭐ 772 · Shell · 推送 2026-06-19 · [GitHub](https://github.com/trypear/pearai-master) · [官网](https://trypear.ai) · 组织维护
 
 **聚合多个仓库的 AI 代码编辑器主仓库：VSCode 分支+AI 聊天**
 
@@ -45,12 +45,12 @@ PearAI 主仓库，汇总构成整个项目的各子仓库：pearai-app（VSCode
 ```mermaid
 xychart-beta
     title "trypear/pearai-master 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 772 --> 776
-    line [773, 775, 774, 773, 774, 773, 773]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 771 --> 776
+    line [773, 775, 774, 773, 774, 773, 772]
 ```
 
-2026-11-06 773 → 2026-12-06 773（+0）
+2026-11-07 773 → 2026-12-07 772（-1）
 
 
 ---

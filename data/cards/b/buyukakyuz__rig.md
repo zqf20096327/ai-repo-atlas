@@ -1,6 +1,6 @@
 # buyukakyuz/rig
 
-⭐ 38 · Rust · 推送 2026-01-25 · [GitHub](https://github.com/buyukakyuz/rig) · 个人维护
+⭐ 39 · Rust · 推送 2026-01-25 · [GitHub](https://github.com/buyukakyuz/rig) · 个人维护
 
 **跨机器分布式 LLM 推理框架：WiFi/LAN 组集群跑大模型**
 
@@ -45,12 +45,12 @@ Rig 是用 Rust 编写的分布式推理框架，通过流水线并行将大语�
 ```mermaid
 xychart-beta
     title "buyukakyuz/rig 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-11-06 37 → 2026-12-06 38（+1）
+2026-11-07 37 → 2026-12-07 39（+2）
 
 
 ---

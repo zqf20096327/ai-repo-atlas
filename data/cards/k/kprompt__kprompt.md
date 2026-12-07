@@ -1,6 +1,6 @@
 # kprompt/kprompt
 
-⭐ 51 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kprompt/kprompt) · [官网](https://kprompt.ai) · 组织维护
+⭐ 51 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kprompt/kprompt) · [官网](https://kprompt.ai) · 组织维护
 
 **给 AI agent 与 Kubernetes 集群之间加安全闸门的 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@ kprompt 以 MCP 服务器与 CLI 两种形态运行：agent 通过 MCP 获得只
 ```mermaid
 xychart-beta
     title "kprompt/kprompt 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-07"]
     y-axis "stars" 42 --> 52
     line [43, 44, 46, 50, 51, 51]
 ```
 
-2026-11-06 43 → 2026-12-06 51（+8）
+2026-11-07 43 → 2026-12-07 51（+8）
 
 
 ---

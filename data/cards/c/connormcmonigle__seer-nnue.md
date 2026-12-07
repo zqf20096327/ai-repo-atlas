@@ -1,6 +1,6 @@
 # connormcmonigle/seer-nnue
 
-⭐ 146 · C++ · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/connormcmonigle/seer-nnue) · 个人维护
+⭐ 146 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/connormcmonigle/seer-nnue) · 个人维护
 
 **用神经网络做局面评估的国际象棋 UCI 引擎**
 
@@ -45,12 +45,12 @@ Seer 是一个 UCI 协议的国际象棋引擎，用神经网络估算 WDL 概�
 ```mermaid
 xychart-beta
     title "connormcmonigle/seer-nnue 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-07"]
     y-axis "stars" 142 --> 148
     line [143, 145, 146, 147, 146, 146]
 ```
 
-2026-11-06 143 → 2026-12-06 146（+3）
+2026-11-07 143 → 2026-12-07 146（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mbzuai-oryx/LoopedWSP
 
-⭐ 150 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mbzuai-oryx/LoopedWSP) · [官网](https://mbzuai-oryx.github.io/LoopedWSP/) · 组织维护
+⭐ 151 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mbzuai-oryx/LoopedWSP) · [官网](https://mbzuai-oryx.github.io/LoopedWSP/) · 组织维护
 
 **LLM 手写权重的循环 Transformer 权重与提示词仓库**
 
@@ -45,13 +45,13 @@ MBZUAI 团队发布的仓库，收录由 Claude 在无训练条件下手写权�
 
 ```mermaid
 xychart-beta
-    title "mbzuai-oryx/LoopedWSP 星数(近 11 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 162
-    line [22, 115, 124, 126, 130, 136, 139, 144, 148, 149, 150]
+    title "mbzuai-oryx/LoopedWSP 星数(近 12 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 163
+    line [22, 115, 124, 126, 130, 136, 139, 144, 148, 149, 150, 151]
 ```
 
-2026-11-25 22 → 2026-12-06 150（+128）
+2026-11-25 22 → 2026-12-07 151（+129）
 
 
 ---

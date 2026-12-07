@@ -1,6 +1,6 @@
 # google-deepmind/dm_env
 
-⭐ 411 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/dm_env) · 组织维护
+⭐ 412 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/dm_env) · 组织维护
 
 **给 RL 环境实现者的 Python 环境接口规范**
 
@@ -45,12 +45,12 @@ DeepMind 发布的 Python 强化学习环境接口包：定义 Environment 抽�
 ```mermaid
 xychart-beta
     title "google-deepmind/dm_env 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
-    y-axis "stars" 410 --> 412
-    line [411, 411]
+    x-axis ["2026-11-26", "2026-12-07"]
+    y-axis "stars" 410 --> 413
+    line [411, 412]
 ```
 
-2026-11-26 411 → 2026-12-06 411（+0）
+2026-11-26 411 → 2026-12-07 412（+1）
 
 
 ---

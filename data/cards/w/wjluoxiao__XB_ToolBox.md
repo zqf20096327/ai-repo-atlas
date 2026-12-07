@@ -1,16 +1,16 @@
 # wjluoxiao/XB_ToolBox
 
-⭐ 492 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wjluoxiao/XB_ToolBox) · [官网](https://space.bilibili.com/302329373) · 个人维护 · 中文 README
+⭐ 494 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/wjluoxiao/XB_ToolBox) · [官网](https://space.bilibili.com/302329373) · 个人维护 · 中文 README
 
-**ComfyUI 节点套件：为新手简化 AI 图像/视频工作流并优化 AMD GPU 显存**
+**面向 ComfyUI 新手的 141 节点套件，含显存优化与 AMD GPU 支持**
 
-一个包含 141 个节点的 ComfyUI 自定义节点套件，目标用户是刚接触 ComfyUI 的 AI 新手。功能覆盖：统一参数枢纽（图像/视频参数集中管理）、显存优化（分级清理、Block Swap、GGUF 加载器、SageAttention）、长视频分段接力（InfiniteTalk/Wan Animate/SCAIL 中继节点）、Wan 视频节点家族（内置 VAE 分块）、CosyVoice3 语音克隆、本地 LLM 提示词套件（支持本地模型与在线 API 后端）。明确面向原生 AMD GPU 生态做实验性内核优化。Wan 模型本体节点来自 ComfyUI-WanVideoWrapper，本套件不自带模型文件。
+一套 ComfyUI 自定义节点（141 个），覆盖统一参数管理、可视化分块教学、显存优化（Block Swap、GGUF 加载器、分层清理）、长视频分段接力、Wan 视频节点家族、本地 LLM 提示词套件等。目标用户是 ComfyUI 初学者，简化本地部署与工作流搭建；特色包括面向原生 AMD GPU 生态的实验性内核优化与消费者级显卡运行 14B~22B 视频模型的显存调度。Wan 模型节点需依赖 ComfyUI-WanVideoWrapper。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 141 个节点覆盖参数管理、显存优化、长视频接力、语音、本地 LLM 等 14 个区域
-- 通过时空分块与显存卸载让消费级 GPU 运行 14B~22B 3D-DiT 视频模型
-- 本地 LLM 节点同时支持本地模型与在线 API 后端，API key 存于 ComfyUI user 目录
-- 针对原生 AMD GPU 生态的实验性内核优化（ROCm 别名、DirectML 分割路径）
+- 141 个节点，含参数总线、中继节点与镜像控制面板等数据流设计
+- 显存优化：Block Swap、GGUF 加载器、官方节点包装器分层清理
+- Spatiotemporal Chunk 可视化辅助理解 VAE/时间分块概念
+- 本地 LLM 与在线 API 双后端，API key 存于 ComfyUI user 目录
 
 ## 适用场景
 
-- 在消费级 AMD/其他 GPU 上降低视频生成工作流的显存占用
-- 作为 ComfyUI 新手集中管理图像/视频生成参数并学习 VAE/分块概念
-- 搭建数字人、长视频接力、语音克隆类 ComfyUI 工作流
-- 用本地 LLM 节点增强或反向解析提示词
+- 在消费级显卡上分段运行长视频生成工作流避免 OOM
+- 统一管理图像/视频生成的常用参数
+- 为 Wan 系列视频模型搭建带 VAE tiling 的工作流
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` `工作流自动化` · 领域:效率与自动化
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: The primary goal of **XB_ToolBox** is to help AI beginners new to ComfyUI quickly master workflows, making local dep
-> L76: Re-implementations of the Wan video nodes with **VAE tiling** built in (spatial + temporal chunking to flatten the 
+> L12: - **Extreme VRAM Optimization:** Through "Spatiotemporal Chunk Hijacking", "Dynamic VRAM Offloading for UNet/Checkp
+> L17: ## 🗺️ What's inside — 141 nodes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "wjluoxiao/XB_ToolBox 星数(近 25 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 398 --> 500
-    line [406, 447, 450, 451, 454, 455, 460, 461, 465, 467, 469, 470, 471, 473, 475, 479, 481, 482, 483, 485, 486, 487, 488, 491, 492]
+    title "wjluoxiao/XB_ToolBox 星数(近 26 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 398 --> 502
+    line [406, 447, 450, 451, 454, 455, 460, 461, 465, 467, 469, 470, 471, 473, 475, 479, 481, 482, 483, 485, 486, 487, 488, 491, 492, 494]
 ```
 
-2026-11-06 406 → 2026-12-06 492（+86）
+2026-11-07 406 → 2026-12-07 494（+88）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `216d718d03de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `0713e392053f` · [字段定义](../../DATASET.md)*

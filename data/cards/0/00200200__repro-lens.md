@@ -1,6 +1,6 @@
 # 00200200/repro-lens
 
-⭐ 45 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/00200200/repro-lens) · [官网](https://00200200.github.io/repro-lens/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/00200200/repro-lens) · [官网](https://00200200.github.io/repro-lens/) · 个人维护
 
 **为 ML 开发者与编码 agent 检查实验可复现性的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "00200200/repro-lens 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-27", "2026-12-07"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-06 44 → 2026-12-06 45（+1）
+2026-11-07 44 → 2026-12-07 45（+1）
 
 
 ---

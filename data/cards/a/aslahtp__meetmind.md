@@ -47,12 +47,12 @@ Electron 桌面应用（Windows/macOS/Linux），录系统声音与麦克风，�
 ```mermaid
 xychart-beta
     title "aslahtp/meetmind 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-28", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-06 10（+0）
+2026-11-28 10 → 2026-12-07 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Raymondhou0917/ai-level-check
 
-⭐ 52 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Raymondhou0917/ai-level-check) · [官网](https://ai.lifehacker.tw/reports/ai-level-check-demo/) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Raymondhou0917/ai-level-check) · [官网](https://ai.lifehacker.tw/reports/ai-level-check-demo/) · 个人维护 · 中文 README
 
 **讀本機 AI agent 紀錄、產出 LV0–LV5 使用能力報告的 skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Raymondhou0917/ai-level-check 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-27", "2026-11-28", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-27", "2026-11-28", "2026-12-07"]
     y-axis "stars" 47 --> 53
     line [48, 51, 50, 51, 52, 52]
 ```
 
-2026-11-06 48 → 2026-12-06 52（+4）
+2026-11-07 48 → 2026-12-07 52（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # iinukami/whalelife
 
-⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/iinukami/whalelife) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/iinukami/whalelife) · 个人维护 · 中文 README
 
 **本地 AI 伙伴框架：跨渠道统一人格、记忆与插件能力**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iinukami/whalelife 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 37 --> 45
-    line [38, 39, 40, 42, 41, 42, 43, 44]
+    title "iinukami/whalelife 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 37 --> 46
+    line [38, 39, 40, 42, 41, 42, 43, 44, 45]
 ```
 
-2026-11-26 38 → 2026-12-06 44（+6）
+2026-11-26 38 → 2026-12-07 45（+7）
 
 
 ---

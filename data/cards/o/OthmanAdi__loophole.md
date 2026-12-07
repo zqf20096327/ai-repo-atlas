@@ -1,6 +1,6 @@
 # OthmanAdi/loophole
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/OthmanAdi/loophole) · [官网](https://othmanadi.github.io/loophole/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OthmanAdi/loophole) · [官网](https://othmanadi.github.io/loophole/) · 个人维护
 
 **让 LLM/MCP 客户端控制 Ableton Live 的 MCP 服务器扩展套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OthmanAdi/loophole 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-06 22 → 2026-12-06 22（+0）
+2026-11-07 22 → 2026-12-07 22（+0）
 
 
 ---

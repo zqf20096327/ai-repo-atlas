@@ -45,12 +45,12 @@ ScaleKV 是针对 VAR 下一尺度预测范式的 KV Cache 压缩框架：将 tr
 ```mermaid
 xychart-beta
     title "StargazerX0/ScaleKV 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-06 53 → 2026-12-06 53（+0）
+2026-11-07 53 → 2026-12-07 53（+0）
 
 
 ---

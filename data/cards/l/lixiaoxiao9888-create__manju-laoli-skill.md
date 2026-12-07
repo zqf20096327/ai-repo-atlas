@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/manju-laoli-skill
 
-⭐ 3,654 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 个人维护 · 中文 README
+⭐ 3,674 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 个人维护 · 中文 README
 
 **给 AIGC 创作者的短剧/漫剧全流程 AI Agent 技能包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lixiaoxiao9888-create/manju-laoli-skill 星数(近 9 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 3194 --> 3695
-    line [3235, 3328, 3368, 3399, 3502, 3551, 3606, 3635, 3654]
+    title "lixiaoxiao9888-create/manju-laoli-skill 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 3192 --> 3717
+    line [3235, 3328, 3368, 3399, 3502, 3551, 3606, 3635, 3654, 3674]
 ```
 
-2026-11-27 3,235 → 2026-12-06 3,654（+419）
+2026-11-27 3,235 → 2026-12-07 3,674（+439）
 
 
 ---

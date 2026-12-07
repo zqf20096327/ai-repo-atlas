@@ -1,6 +1,6 @@
 # AI-in-Cardiovascular-Medicine/QuadML
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/AI-in-Cardiovascular-Medicine/QuadML) · [官网](https://ai-cvm.org/quadml/) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/AI-in-Cardiovascular-Medicine/QuadML) · [官网](https://ai-cvm.org/quadml/) · 组织维护
 
 **面向研究者的表格数据点选式机器学习全流程框架**
 
@@ -46,12 +46,12 @@ QuadML 将表格数据分析的完整链条（清洗、编码、缺失填补、�
 ```mermaid
 xychart-beta
     title "AI-in-Cardiovascular-Medicine/QuadML 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-06 3（+0）
+2026-12-04 3 → 2026-12-07 4（+1）
 
 
 ---

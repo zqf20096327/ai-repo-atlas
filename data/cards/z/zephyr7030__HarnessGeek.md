@@ -1,6 +1,6 @@
 # zephyr7030/HarnessGeek
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/zephyr7030/HarnessGeek) · 个人维护 · 中文 README
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/zephyr7030/HarnessGeek) · 个人维护 · 中文 README
 
 **给刷机用户的 root AI 智能体：手机上执行脚本/操作应用/改 APK**
 
@@ -40,6 +40,18 @@
 > L3: **A root AI agent that lives on your Android phone.** It edits your scripts, drives your apps and patches APKs — run
 > L11: Phone AI apps can chat. HarnessGeek can *act*: it is a Magisk / KernelSU / APatch module whose root daemon runs the
 > L44: - Rooted Android 13–17 (API 33–37), arm64-v8a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zephyr7030/HarnessGeek 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pumu21600-boop/Pawch-Agent
 
-⭐ 6 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pumu21600-boop/Pawch-Agent) · 个人维护 · 中文 README
+⭐ 6 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pumu21600-boop/Pawch-Agent) · 个人维护 · 中文 README
 
 **Windows 本机桌面 AI Agent：自定义模型接入、数据本地留存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pumu21600-boop/Pawch-Agent 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-25", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-11-25", "2026-12-03", "2026-12-07"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-08 4 → 2026-12-06 6（+2）
+2026-11-08 4 → 2026-12-07 6（+2）
 
 
 ---

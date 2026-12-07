@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kims6305-bjk/pareto-measurement-gates 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "kims6305-bjk/pareto-measurement-gates 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-12-05 15 → 2026-12-06 16（+1）
+2026-12-05 15 → 2026-12-07 16（+1）
 
 
 ---

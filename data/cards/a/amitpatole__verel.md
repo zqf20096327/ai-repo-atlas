@@ -1,6 +1,6 @@
 # amitpatole/verel
 
-⭐ 12 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/amitpatole/verel) · [官网](https://huggingface.co/spaces/amitpatole/verel) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/amitpatole/verel) · [官网](https://huggingface.co/spaces/amitpatole/verel) · 个人维护
 
 **以评分裁决为门槛的 agent 框架：动作须经验证才算完成**
 
@@ -47,12 +47,12 @@ Verel 是一个 Python 编写的 agent 框架，核心机制是 verdict bus：�
 ```mermaid
 xychart-beta
     title "amitpatole/verel 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-21", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-08 10 → 2026-12-06 12（+2）
+2026-11-08 10 → 2026-12-07 13（+3）
 
 
 ---

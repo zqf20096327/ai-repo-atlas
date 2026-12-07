@@ -1,6 +1,6 @@
 # loophalt/hukix
 
-⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://frinjo.me/loophalt) · 组织维护
+⭐ 8 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://frinjo.me/loophalt) · 组织维护
 
 **终端编码 Agent：一个提示词生成 SEO 就绪的网站或应用**
 
@@ -40,6 +40,18 @@
 
 > L5: Nexvora is a terminal coding agent (Claude Code-style) built around one
 > L62: nexvora "build a landing page for a bakery"   # one-shot: plan → scaffold → build → scan
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loophalt/hukix 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 9
+    line [4, 8]
+```
+
+2026-12-06 4 → 2026-12-07 8（+4）
 
 
 ---

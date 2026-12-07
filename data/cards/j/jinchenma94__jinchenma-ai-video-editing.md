@@ -1,6 +1,6 @@
 # jinchenma94/jinchenma-ai-video-editing
 
-⭐ 82 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/jinchenma94/jinchenma-ai-video-editing) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/jinchenma94/jinchenma-ai-video-editing) · 个人维护
 
 **给 AI Agent 用的中文口播视频剪辑 Skill，产出字幕版或动效成片**
 
@@ -40,6 +40,18 @@
 > L3: 这是一个给 AI Agent 用的本地中文口播剪辑 Skill。把原片交给 Agent，说「帮我剪个视频」，它会先把口播转成逐字稿。你划掉重录的句子，它按审定稿剪原声、调停顿、加字幕。选 **纯字幕** 就可以在确认粗剪后导出；选 
 > L5: **先看设备。** 完整剪辑流程已在 Apple 芯片 Mac 上验证。基础剪辑用 uv、MLX Whisper 和 FFmpeg；暗黑科技风另外用 Node.js 22+ 和 HyperFrames。逐字稿和动效脚本推荐用飞书审，
 > L34: |安装和调用 Skill|支持本地文件与终端的 Agent|安装整个仓库。Agent 从根目录的 SKILL.md 开始执行。|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jinchenma94/jinchenma-ai-video-editing 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 81 --> 90
+    line [82, 89]
+```
+
+2026-12-06 82 → 2026-12-07 89（+7）
 
 
 ---

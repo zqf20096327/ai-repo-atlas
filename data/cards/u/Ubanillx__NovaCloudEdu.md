@@ -1,6 +1,6 @@
 # Ubanillx/NovaCloudEdu
 
-⭐ 53 · Dart · NOASSERTION · 推送 2026-04-27 · [GitHub](https://github.com/Ubanillx/NovaCloudEdu) · [官网](https://novacloudedu.ubanillx.com/) · 个人维护 · 中文 README
+⭐ 144 · Dart · NOASSERTION · 推送 2026-04-27 · [GitHub](https://github.com/Ubanillx/NovaCloudEdu) · [官网](https://novacloudedu.ubanillx.com/) · 个人维护 · 中文 README
 
 **面向教育的 AI+ SaaS 平台：课程/知识库/AI 助手多端一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ubanillx/NovaCloudEdu 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-12-06"]
-    y-axis "stars" 46 --> 54
-    line [47, 48, 49, 50, 51, 52, 53, 53]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-18", "2026-12-07"]
+    y-axis "stars" 38 --> 153
+    line [47, 48, 49, 50, 51, 52, 53, 144]
 ```
 
-2026-11-06 47 → 2026-12-06 53（+6）
+2026-11-07 47 → 2026-12-07 144（+97）
 
 
 ---

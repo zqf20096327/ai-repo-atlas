@@ -1,6 +1,6 @@
 # Liao-Ke/everyday
 
-⭐ 70 · Markdown · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Liao-Ke/everyday) · [官网](https://liao-ke.github.io/everyday/) · 个人维护 · 中文 README
+⭐ 70 · Markdown · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Liao-Ke/everyday) · [官网](https://liao-ke.github.io/everyday/) · 个人维护 · 中文 README
 
 **基于金山每日一句用多个 LLM 并行生成故事的 Python 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Liao-Ke/everyday 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-06 70 → 2026-12-06 70（+0）
+2026-11-07 70 → 2026-12-07 70（+0）
 
 
 ---

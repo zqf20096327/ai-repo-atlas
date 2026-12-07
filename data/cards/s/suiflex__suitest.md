@@ -1,6 +1,6 @@
 # suiflex/suitest
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/suiflex/suitest) · [官网](https://suitest.suiflex.dev/) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/suiflex/suitest) · [官网](https://suitest.suiflex.dev/) · 组织维护
 
 **自托管测试平台：用例管理+MCP 自动执行+可选 AI 分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "suiflex/suitest 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-04", "2026-12-07"]
     y-axis "stars" 37 --> 47
     line [38, 41, 42, 43, 44, 46, 46]
 ```
 
-2026-11-06 38 → 2026-12-06 46（+8）
+2026-11-07 38 → 2026-12-07 46（+8）
 
 
 ---

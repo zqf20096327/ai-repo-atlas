@@ -45,12 +45,12 @@ Python 编写的 Telegram 机器人，登录家长的 nz.ua 账户抓取学生�
 ```mermaid
 xychart-beta
     title "tarilka0gg/nz-dz-helper 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

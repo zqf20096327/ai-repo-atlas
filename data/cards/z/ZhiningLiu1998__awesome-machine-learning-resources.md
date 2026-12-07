@@ -1,6 +1,6 @@
 # ZhiningLiu1998/awesome-machine-learning-resources
 
-⭐ 853 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
+⭐ 854 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
 
 **机器学习各主题的 awesome 资源清单汇总（380+ 条）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhiningLiu1998/awesome-machine-learning-resources 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 852 --> 854
-    line [853, 853]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 852 --> 855
+    line [853, 854]
 ```
 
-2026-12-05 853 → 2026-12-06 853（+0）
+2026-12-05 853 → 2026-12-07 854（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bts-io/codehawk
 
-⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bts-io/codehawk) · [官网](https://codehawk.app) · 组织维护
+⭐ 61 · TypeScript · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/bts-io/codehawk) · [官网](https://codehawk.app) · 组织维护
 
 **在自家 GitHub Actions 中运行的 AI PR 审查与安全扫描工具**
 
@@ -40,6 +40,18 @@
 > L3:  Pull request reviews, security scans, verified fixes and browser checks for GitHub, run in your own Actions with yo
 > L14: Code Hawk runs as reusable workflows in your repository's GitHub Actions. Each job does one thing, and the GitHub A
 > L74: 2. Choose a provider and model there, or edit `.github/codehawk.json` in the **Set up Code Hawk** pull request. Eac
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bts-io/codehawk 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 26 --> 64
+    line [29, 61]
+```
+
+2026-12-06 29 → 2026-12-07 61（+32）
 
 
 ---

@@ -46,12 +46,12 @@ QuaPy 是面向量化学习（supervised prevalence estimation）的开源 Pytho
 ```mermaid
 xychart-beta
     title "HLT-ISTI/QuaPy 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-06 73 → 2026-12-06 73（+0）
+2026-11-07 73 → 2026-12-07 73（+0）
 
 
 ---

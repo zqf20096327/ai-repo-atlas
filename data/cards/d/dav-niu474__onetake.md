@@ -1,6 +1,6 @@
 # dav-niu474/onetake
 
-⭐ 12 · TypeScript · 推送 2026-08-30 · [GitHub](https://github.com/dav-niu474/onetake) · [官网](https://github.com/dav-niu474/agent-video-canvas#readme) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · 推送 2026-08-30 · [GitHub](https://github.com/dav-niu474/onetake) · [官网](https://github.com/dav-niu474/agent-video-canvas#readme) · 个人维护 · 中文 README
 
 **节点式 AI 视频创作画布：从提示词到成片的全链路可视化生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dav-niu474/onetake 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-06 11 → 2026-12-06 12（+1）
+2026-11-07 11 → 2026-12-07 13（+2）
 
 
 ---

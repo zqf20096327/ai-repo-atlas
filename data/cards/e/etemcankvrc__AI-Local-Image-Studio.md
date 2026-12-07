@@ -1,6 +1,6 @@
 # etemcankvrc/AI-Local-Image-Studio
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/etemcankvrc/AI-Local-Image-Studio) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/etemcankvrc/AI-Local-Image-Studio) · 个人维护
 
 **本地图像生成与 LoRA 训练一体化的 Windows 桌面应用**
 
@@ -39,6 +39,18 @@
 
 > L7: **100% local AI image generator with built-in LoRA training.** Generate images with Stable Diffusion 1.5, SDXL, Z-Im
 > L17: - **Runs on modest hardware:** Built-in memory guard with GPU, low-VRAM, and CPU profiles. When VRAM runs out, it o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "etemcankvrc/AI-Local-Image-Studio 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

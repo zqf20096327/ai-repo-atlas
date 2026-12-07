@@ -1,6 +1,6 @@
 # Alpha9584/mimir-visual-decoder
 
-⭐ 6 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Alpha9584/mimir-visual-decoder) · 个人维护
+⭐ 8 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Alpha9584/mimir-visual-decoder) · 个人维护
 
 **消费级 GPU 上从 7T fMRI 重建所见图像的脑解码模型**
 
@@ -39,6 +39,18 @@
 
 > L5: Everything here was built from scratch on the Natural Scenes Dataset (NSD). I started with a blank notebook, hand-de
 > L18: |**This model, 1 run** *(mean of 10, +/-0.10 / +/-0.07)*|**98.49%**|**98.71%**|**~27-30M**|**1x RTX 5070 12 GB, ~3.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alpha9584/mimir-visual-decoder 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-06 6 → 2026-12-07 8（+2）
 
 
 ---

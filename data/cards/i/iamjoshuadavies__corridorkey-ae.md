@@ -1,6 +1,6 @@
 # iamjoshuadavies/corridorkey-ae
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/iamjoshuadavies/corridorkey-ae) · [官网](https://github.com/iamjoshuadavies/corridorkey-ae/releases/latest) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/iamjoshuadavies/corridorkey-ae) · [官网](https://github.com/iamjoshuadavies/corridorkey-ae/releases/latest) · 个人维护
 
 **Adobe After Effects 本地 ML 绿幕抠像插件**
 
@@ -45,12 +45,12 @@ After Effects 原生抠像效果插件，面向影视合成工作者：内置色
 ```mermaid
 xychart-beta
     title "iamjoshuadavies/corridorkey-ae 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-06 21 → 2026-12-06 23（+2）
+2026-11-07 21 → 2026-12-07 24（+3）
 
 
 ---

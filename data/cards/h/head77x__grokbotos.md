@@ -1,6 +1,6 @@
 # head77x/grokbotos
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/head77x/grokbotos) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/head77x/grokbotos) · 个人维护
 
 **内嵌 Grok Bot 并由其控制硬件的 Fedora bootc Linux 操作系统**
 
@@ -40,6 +40,18 @@
 > L9: **An operating system for SI, with Grok Bot built in and in control of the hardware**
 > L19: **English.** Grok Bot OS is an open-source project started by **head77x**, inspired by SpaceXSI's Grok Bot product.
 > L25: - **로컬 OS API / Local OS API.** `grokbotd`가 OS 상태를 단일 JSON Schema로 노출한다. unix 소켓, `127.0.0.1:7311` HTTP, `grokbot-o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "head77x/grokbotos 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 13 --> 18
+    line [14, 17]
+```
+
+2026-12-06 14 → 2026-12-07 17（+3）
 
 
 ---

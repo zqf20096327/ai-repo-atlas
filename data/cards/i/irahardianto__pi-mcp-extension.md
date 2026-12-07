@@ -1,6 +1,6 @@
 # irahardianto/pi-mcp-extension
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/irahardianto/pi-mcp-extension) · [官网](https://pi.dev/packages/pi-mcp-extension) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/irahardianto/pi-mcp-extension) · [官网](https://pi.dev/packages/pi-mcp-extension) · 个人维护
 
 **为 Pi 编码代理接入任意 MCP 服务器的客户端扩展**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 Model Context Protocol 客户端扩展，供 Pi coding agen
 ```mermaid
 xychart-beta
     title "irahardianto/pi-mcp-extension 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-30", "2026-12-07"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-06 10 → 2026-12-06 12（+2）
+2026-11-07 10 → 2026-12-07 12（+2）
 
 
 ---

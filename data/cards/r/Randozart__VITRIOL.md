@@ -1,6 +1,6 @@
 # Randozart/VITRIOL
 
-⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Randozart/VITRIOL) · 个人维护
+⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Randozart/VITRIOL) · 个人维护
 
 **在老旧硬件上实验性运行 GGUF 模型的 llama.cpp 分支**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Randozart/VITRIOL 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
     y-axis "stars" 36 --> 40
     line [37, 39, 39]
 ```
 
-2026-11-02 37 → 2026-12-06 39（+2）
+2026-11-02 37 → 2026-12-07 39（+2）
 
 
 ---

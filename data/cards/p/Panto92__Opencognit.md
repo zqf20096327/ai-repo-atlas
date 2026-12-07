@@ -1,6 +1,6 @@
 # Panto92/Opencognit
 
-⭐ 104 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
+⭐ 108 · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
 
 **在桌面窗口统一编排多个编码 CLI agent**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，将 Claude Code、Codex、Gemini CLI、Kimi、Hermes 等
 
 ```mermaid
 xychart-beta
-    title "Panto92/Opencognit 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-30", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 42 --> 109
-    line [47, 49, 50, 51, 55, 56, 104]
+    title "Panto92/Opencognit 星数(近 8 点)"
+    x-axis ["2026-10-18", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 41 --> 114
+    line [47, 49, 50, 51, 55, 56, 104, 108]
 ```
 
-2026-10-18 47 → 2026-12-06 104（+57）
+2026-10-18 47 → 2026-12-07 108（+61）
 
 
 ---

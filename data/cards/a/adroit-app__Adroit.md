@@ -1,6 +1,6 @@
 # adroit-app/Adroit
 
-⭐ 15 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/adroit-app/Adroit) · [官网](https://adroit-app.github.io/) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adroit-app/Adroit) · [官网](https://adroit-app.github.io/) · 组织维护
 
 **Vim 用户的编码 agent 工作区：并排管理多个 Claude Code/Codex 会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adroit-app/Adroit 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-06"]
+    x-axis ["2026-11-18", "2026-12-07"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-18 15 → 2026-12-06 15（+0）
+2026-11-18 15 → 2026-12-07 15（+0）
 
 
 ---

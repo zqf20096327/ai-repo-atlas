@@ -1,6 +1,6 @@
 # joeynyc/hermes-hudui
 
-⭐ 1,867 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/joeynyc/hermes-hudui) · 个人维护 · 中文 README
+⭐ 1,871 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/joeynyc/hermes-hudui) · 个人维护 · 中文 README
 
 **为 Hermes 记忆型 AI Agent 提供浏览器端监控仪表盘**
 
@@ -46,12 +46,12 @@ Hermes Agent 的 Web UI 监控面板：读取 ~/.hermes/ 数据目录与 hermes 
 ```mermaid
 xychart-beta
     title "joeynyc/hermes-hudui 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 1862 --> 1868
-    line [1863, 1864, 1866, 1867, 1866, 1867, 1867]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 1862 --> 1872
+    line [1863, 1864, 1866, 1867, 1866, 1867, 1871]
 ```
 
-2026-11-23 1,863 → 2026-12-06 1,867（+4）
+2026-11-23 1,863 → 2026-12-07 1,871（+8）
 
 
 ---

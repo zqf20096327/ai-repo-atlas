@@ -1,6 +1,6 @@
 # ArturPen/angry-birds-transformers-farmer
 
-⭐ 28 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/ArturPen/angry-birds-transformers-farmer) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/ArturPen/angry-birds-transformers-farmer) · 个人维护
 
 **Angry Birds Transformers 时间跳跃刷资源自动化工具（需模拟器 Root）**
 
@@ -44,12 +44,12 @@ Python tkinter 桌面 GUI 工具，通过 ADB 连接已 Root 的 BlueStacks 5 �
 ```mermaid
 xychart-beta
     title "ArturPen/angry-birds-transformers-farmer 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 22 --> 29
-    line [23, 26, 27, 28, 28]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 22 --> 30
+    line [23, 26, 27, 28, 29]
 ```
 
-2026-11-06 23 → 2026-12-06 28（+5）
+2026-11-07 23 → 2026-12-07 29（+6）
 
 
 ---

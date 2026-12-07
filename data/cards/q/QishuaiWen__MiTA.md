@@ -46,12 +46,12 @@ NeurIPS 2026 论文 Mixture-of-Top-k Attention 的官方 PyTorch 实现。MiTA �
 ```mermaid
 xychart-beta
     title "QishuaiWen/MiTA 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 78 --> 81
     line [79, 80, 80]
 ```
 
-2026-12-03 79 → 2026-12-06 80（+1）
+2026-12-03 79 → 2026-12-07 80（+1）
 
 
 ---

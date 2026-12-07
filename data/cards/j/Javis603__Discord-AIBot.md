@@ -1,6 +1,6 @@
 # Javis603/Discord-AIBot
 
-⭐ 205 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Javis603/Discord-AIBot) · [官网](https://discord.gg/HmdNVVvw5P) · 个人维护 · 中文 README
+⭐ 206 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Javis603/Discord-AIBot) · [官网](https://discord.gg/HmdNVVvw5P) · 个人维护 · 中文 README
 
 **Discord 多模型 AI 助手机器人：对话、画图、搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Javis603/Discord-AIBot 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-03", "2026-12-07"]
     y-axis "stars" 204 --> 208
-    line [207, 206, 205, 206, 205, 205]
+    line [207, 206, 205, 206, 205, 206]
 ```
 
-2026-11-06 207 → 2026-12-06 205（-2）
+2026-11-07 207 → 2026-12-07 206（-1）
 
 
 ---

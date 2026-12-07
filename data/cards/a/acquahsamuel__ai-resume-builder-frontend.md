@@ -1,6 +1,6 @@
 # acquahsamuel/ai-resume-builder-frontend
 
-⭐ 12 · TypeScript · 推送 2025-12-10 · [GitHub](https://github.com/acquahsamuel/ai-resume-builder-frontend) · [官网](https://cleansheet-resume.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向求职者的隐私优先开源简历构建器（Angular 前端）**
 

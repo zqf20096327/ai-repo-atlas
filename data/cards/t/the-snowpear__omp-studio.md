@@ -1,6 +1,6 @@
 # the-snowpear/omp-studio
 
-⭐ 290 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
+⭐ 291 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
 
 **oh-my-pi 编码代理的跨平台桌面 GUI 工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "the-snowpear/omp-studio 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 215 --> 296
-    line [221, 229, 238, 247, 251, 255, 258, 261, 269, 277, 285, 290]
+    title "the-snowpear/omp-studio 星数(近 13 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 214 --> 298
+    line [221, 229, 238, 247, 251, 255, 258, 261, 269, 277, 285, 290, 291]
 ```
 
-2026-11-23 221 → 2026-12-06 290（+69）
+2026-11-23 221 → 2026-12-07 291（+70）
 
 
 ---

@@ -41,6 +41,18 @@
 > L18: Its main use today is rapid prototyping of structured neural network architectures.
 > L22: > TensorType is in early stages of development; expect breaking changes. Named axes are not yet fully integrated, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bgavran/TensorType 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-06 51 → 2026-12-07 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9f8dfb95e6a4` · [字段定义](../../DATASET.md)*

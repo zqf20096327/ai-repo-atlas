@@ -1,6 +1,6 @@
 # sanjiblamichhane/apply
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/sanjiblamichhane/apply) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sanjiblamichhane/apply) · 个人维护
 
 **本地运行的求职 agent：生成简历、求职信并填表**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanjiblamichhane/apply 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-06"]
+    x-axis ["2026-11-11", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-11 3 → 2026-12-06 3（+0）
+2026-11-11 3 → 2026-12-07 3（+0）
 
 
 ---

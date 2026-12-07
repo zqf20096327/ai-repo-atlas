@@ -1,6 +1,6 @@
 # rosasynthesiz/flstudio-mcp
 
-⭐ 181 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rosasynthesiz/flstudio-mcp) · [官网](https://rosasynthesiz.com/products/fl-studio-mcp) · 个人维护
+⭐ 182 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rosasynthesiz/flstudio-mcp) · [官网](https://rosasynthesiz.com/products/fl-studio-mcp) · 个人维护
 
 **用 Claude 等 AI 助手以自然语言控制 FL Studio 的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rosasynthesiz/flstudio-mcp 星数(近 14 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 143 --> 184
-    line [146, 148, 150, 151, 153, 155, 156, 162, 164, 168, 170, 173, 177, 181]
+    title "rosasynthesiz/flstudio-mcp 星数(近 15 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 143 --> 185
+    line [146, 148, 150, 151, 153, 155, 156, 162, 164, 168, 170, 173, 177, 181, 182]
 ```
 
-2026-11-19 146 → 2026-12-06 181（+35）
+2026-11-19 146 → 2026-12-07 182（+36）
 
 
 ---

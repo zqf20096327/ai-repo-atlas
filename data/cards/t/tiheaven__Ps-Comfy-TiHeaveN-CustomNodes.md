@@ -1,6 +1,6 @@
 # tiheaven/Ps-Comfy-TiHeaveN-CustomNodes
 
-⭐ 48 · Python · MIT · 推送 2026-01-19 · [GitHub](https://github.com/tiheaven/Ps-Comfy-TiHeaveN-CustomNodes) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tiheaven/Ps-Comfy-TiHeaveN-CustomNodes) · 个人维护 · 中文 README
 
 **让 Photoshop 联动 ComfyUI 做局部重绘的节点包与插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tiheaven/Ps-Comfy-TiHeaveN-CustomNodes 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-06 48 → 2026-12-06 48（+0）
+2026-11-07 48 → 2026-12-07 48（+0）
 
 
 ---

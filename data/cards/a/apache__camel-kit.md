@@ -1,6 +1,6 @@
 # apache/camel-kit
 
-⭐ 4 · Java · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/apache/camel-kit) · [官网](https://camel.apache.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的 Camel 集成 AI 辅助开发与文档检索工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

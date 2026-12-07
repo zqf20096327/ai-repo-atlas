@@ -1,10 +1,10 @@
 # n2cholas/awesome-jax
 
-⭐ 2,184 · CC0-1.0 · 推送 2026-01-20 · [GitHub](https://github.com/n2cholas/awesome-jax) · 个人维护
+⭐ 2,184 · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/n2cholas/awesome-jax) · 个人维护
 
-**JAX 生态资源策展清单：收录库、模型实现与项目**
+**JAX 生态的库、模型与项目资源策展清单**
 
-由个人维护的 JAX 生态 curated list，收录上百个基于 JAX/Flax 的库与项目条目：神经网络库（Flax、Haiku、Equinox 等）、概率编程、强化学习、可微物理仿真、科学计算等类别，并单列论文官方实现与模型项目（NeRF、DeepSeek-R1-Flax 蒸馏版等）。另设 New Libraries 区收录尚未经大规模使用验证的库，README 中有对应提示。面向使用 JAX 做机器学习研究的开发者。
+面向使用 JAX 进行机器学习研究的人员，收录 JAX 生态中的库、项目与资源，按神经网络库、概率编程、强化学习、科学计算、模型实现等类别组织条目，每个条目附一句功能说明并链接原文仓库；声明接受社区贡献。清单本体不含安装命令与代码，仅为索引性质，条目数量以神经网络与科学/物理仿真类为主。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按类别组织上百个 JAX 库条目（神经网络/概率编程/RL/可微仿真等）
-- 单列论文官方实现与 Flax 模型项目
-- New Libraries 区收录未大规模验证的库并有说明
+- 按 Libraries 与 Models and Projects 等类别组织的 JAX 资源索引
+- 收录神经网络库（Flax、Haiku、Equinox 等）与 RL、概率编程、科学仿真条目
+- 每个条目附功能说明与来源链接
+- 声明欢迎社区贡献
 
 ## 适用场景
 
-- 为 JAX 项目选型查找可用的库
-- 按领域（RL、概率编程、科学计算）发现 JAX 工具
-- 查找论文对应的 JAX/Flax 官方实现
+- 为 JAX 项目寻找特定领域的现成库
+- 查找某篇论文的 JAX 官方实现
+- 了解 JAX 生态在各研究方向上的覆盖范围
 
 ## 场景标签
 
@@ -36,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: JAX brings automatic differentiation and the XLA compiler together through a NumPy-like API for high performance mac
 > L5: This is a curated list of awesome JAX libraries, projects, and other resources. Contributions are welcome!
+> L9: ## Libraries
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "n2cholas/awesome-jax 星数(近 13 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 2167 --> 2185
     line [2168, 2173, 2175, 2176, 2177, 2176, 2178, 2181, 2182, 2181, 2182, 2184, 2184]
 ```
 
-2026-11-06 2,168 → 2026-12-06 2,184（+16）
+2026-11-07 2,168 → 2026-12-07 2,184（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `7b8c92ae79a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `16e82b696964` · [字段定义](../../DATASET.md)*

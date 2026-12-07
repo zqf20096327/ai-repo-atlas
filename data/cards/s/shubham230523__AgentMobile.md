@@ -46,12 +46,12 @@ Rust 核心 + Kotlin/Compose UI 的原生 Android 应用，以常驻前台服务
 ```mermaid
 xychart-beta
     title "shubham230523/AgentMobile 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-06 15 → 2026-12-06 15（+0）
+2026-11-07 15 → 2026-12-07 15（+0）
 
 
 ---

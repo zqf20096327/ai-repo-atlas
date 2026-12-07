@@ -41,6 +41,18 @@ Python 库 search-ai-core，提供带高级过滤器的网页搜索：支持按�
 > L24: $ pip install search-ai-core
 > L68: To achieve this functionality, SearchAI uses Playwright to load and extract content
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jpjacobpadilla/SearchAI 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
+```
+
+2026-12-06 59 → 2026-12-07 59（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `249f6d8e5215` · [字段定义](../../DATASET.md)*

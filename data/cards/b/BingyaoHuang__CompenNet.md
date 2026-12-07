@@ -45,12 +45,12 @@ CVPR'19 口头报告论文 End-to-end Projector Photometric Compensation 的 PyT
 ```mermaid
 xychart-beta
     title "BingyaoHuang/CompenNet 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-06 40 → 2026-12-06 40（+0）
+2026-11-07 40 → 2026-12-07 40（+0）
 
 
 ---

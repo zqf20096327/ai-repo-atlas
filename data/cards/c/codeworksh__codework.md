@@ -1,6 +1,6 @@
 # codeworksh/codework
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/codeworksh/codework) · [官网](https://www.codework.sh) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/codeworksh/codework) · [官网](https://www.codework.sh) · 组织维护
 
 **开源编码 agent CLI：任意模型驱动的代码任务执行工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "codeworksh/codework 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-12-06"]
+    title "codeworksh/codework 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-12-06", "2026-12-07"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27]
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-06 24 → 2026-12-06 27（+3）
+2026-11-07 24 → 2026-12-07 27（+3）
 
 
 ---

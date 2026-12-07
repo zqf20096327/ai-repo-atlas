@@ -1,6 +1,6 @@
 # jasonjmcghee/claude-debugs-for-you
 
-⭐ 518 · TypeScript · MIT · 推送 2025-12-20 · [GitHub](https://github.com/jasonjmcghee/claude-debugs-for-you) · [官网](https://marketplace.visualstudio.com/items?itemName=JasonMcGhee.claude-debugs-for-you) · 个人维护
+⭐ 517 · TypeScript · MIT · 推送 2025-12-20 · [GitHub](https://github.com/jasonjmcghee/claude-debugs-for-you) · [官网](https://marketplace.visualstudio.com/items?itemName=JasonMcGhee.claude-debugs-for-you) · 个人维护
 
 **让 Claude 等 LLM 通过 MCP 在 VS Code 中交互式调试代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jasonjmcghee/claude-debugs-for-you 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-07"]
     y-axis "stars" 513 --> 519
-    line [514, 515, 516, 517, 518, 517, 518, 518]
+    line [514, 515, 516, 517, 518, 517, 518, 517]
 ```
 
-2026-11-06 514 → 2026-12-06 518（+4）
+2026-11-07 514 → 2026-12-07 517（+3）
 
 
 ---

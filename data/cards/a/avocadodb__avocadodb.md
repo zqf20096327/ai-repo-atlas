@@ -1,6 +1,6 @@
 # avocadodb/avocadodb
 
-⭐ 14 · Rust · MIT · 推送 2025-12-10 · [GitHub](https://github.com/avocadodb/avocadodb) · [官网](https://avocadodb.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI agent 的确定性上下文数据库，同一查询输出同一上下文**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

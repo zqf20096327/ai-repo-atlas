@@ -1,6 +1,6 @@
 # xlnfinance/xln
 
-⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 个人维护
+⭐ 102 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 个人维护
 
 **面向金融机构的链下账户证明与净结算 L2 协议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xlnfinance/xln 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-06 102 → 2026-12-06 102（+0）
+2026-11-07 102 → 2026-12-07 102（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-05 12 → 2026-12-06 12（+0）
+2026-12-05 12 → 2026-12-07 12（+0）
 
 
 ---

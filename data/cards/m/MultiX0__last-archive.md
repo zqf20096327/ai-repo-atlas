@@ -1,6 +1,6 @@
 # MultiX0/last-archive
 
-⭐ 33 · Go · MIT · 推送 2026-01-31 · [GitHub](https://github.com/MultiX0/last-archive) · 个人维护
+⭐ 34 · Go · MIT · 推送 2026-01-31 · [GitHub](https://github.com/MultiX0/last-archive) · 个人维护
 
 **本地优先的网页存档与语义搜索 RAG 引擎，完全离线运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MultiX0/last-archive 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-11-07", "2026-11-13", "2026-12-07"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-06 32 → 2026-12-06 33（+1）
+2026-11-07 32 → 2026-12-07 34（+2）
 
 
 ---

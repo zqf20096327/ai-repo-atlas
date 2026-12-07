@@ -1,6 +1,6 @@
 # flxnsee/gamedev-toolkit
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/flxnsee/gamedev-toolkit) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/flxnsee/gamedev-toolkit) · 个人维护
 
 **给游戏开发 AI 编码代理的引擎技能与项目检查工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "flxnsee/gamedev-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-06 3（+0）
+2026-11-30 3 → 2026-12-07 4（+1）
 
 
 ---

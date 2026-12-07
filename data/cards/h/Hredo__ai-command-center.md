@@ -1,6 +1,6 @@
 # Hredo/ai-command-center
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Hredo/ai-command-center) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Hredo/ai-command-center) · 个人维护
 
 **本地桌面控制台：集中管理你的 AI 模型、CLI 代理与项目**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hredo/ai-command-center 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-22", "2026-10-25", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-10-18", "2026-10-22", "2026-10-25", "2026-12-04", "2026-12-07"]
     y-axis "stars" 3 --> 11
     line [4, 5, 6, 10, 10]
 ```
 
-2026-10-18 4 → 2026-12-06 10（+6）
+2026-10-18 4 → 2026-12-07 10（+6）
 
 
 ---

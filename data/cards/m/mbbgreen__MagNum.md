@@ -1,6 +1,6 @@
 # mbbgreen/MagNum
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mbbgreen/MagNum) · [官网](https://magnum.nethersgames.com/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mbbgreen/MagNum) · [官网](https://magnum.nethersgames.com/) · 个人维护
 
 **本地运行的自主编程 Agent 工作区，经浏览器自动化直连模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mbbgreen/MagNum 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-04 5 → 2026-12-06 5（+0）
+2026-12-04 5 → 2026-12-07 5（+0）
 
 
 ---

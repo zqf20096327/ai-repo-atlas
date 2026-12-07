@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamtouchskyer/logex 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "iamtouchskyer/logex 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-06 27 → 2026-12-06 28（+1）
+2026-11-07 27 → 2026-12-07 28（+1）
 
 
 ---

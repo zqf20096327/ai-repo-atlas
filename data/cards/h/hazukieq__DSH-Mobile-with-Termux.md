@@ -1,6 +1,6 @@
 # hazukieq/DSH-Mobile-with-Termux
 
-⭐ 3 · Kotlin · MIT · 推送 2026-11-19 · [GitHub](https://github.com/hazukieq/DSH-Mobile-with-Termux) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 Android 上运行 DeepSeek Harness 引擎并打包 Termux 环境的 Agent 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

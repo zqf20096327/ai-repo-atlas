@@ -1,6 +1,6 @@
 # axisvela/praxo-core-cpp
 
-⭐ 4 · C++ · MIT · 推送 2026-12-05 · [GitHub](https://github.com/axisvela/praxo-core-cpp) · [官网](https://axisvela.github.io/praxo-core/languages/cpp/) · 组织维护
+⭐ 4 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/axisvela/praxo-core-cpp) · [官网](https://axisvela.github.io/praxo-core/languages/cpp/) · 组织维护
 
 **给 C++ 开发者的可嵌入 AI Agent 框架（策略/工具/事件/检查点）**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 契约的 C++20 实现，MIT 许可，Go 为参考实现、spec/ 为�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-cpp 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-06"]
+    x-axis ["2026-11-29", "2026-12-07"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-29 4 → 2026-12-06 4（+0）
+2026-11-29 4 → 2026-12-07 4（+0）
 
 
 ---

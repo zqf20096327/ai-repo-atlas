@@ -1,6 +1,6 @@
 # microsoft/agora-workbench
 
-⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/agora-workbench) · [官网](https://microsoft.github.io/agora-workbench) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/agora-workbench) · [官网](https://microsoft.github.io/agora-workbench) · 组织维护
 
 **给开发者的 MCP 服务器构建工具：把 Python 工具封装为沙箱执行服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agora-workbench 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-06"]
+    x-axis ["2026-11-06", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-02 10 → 2026-12-06 10（+0）
+2026-11-06 10 → 2026-12-07 10（+0）
 
 
 ---

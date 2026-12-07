@@ -1,6 +1,6 @@
 # the-aSak/ComfyUI-from-your-Phone
 
-⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/the-aSak/ComfyUI-from-your-Phone) · 个人维护
+⭐ 6 · JavaScript · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/the-aSak/ComfyUI-from-your-Phone) · 个人维护
 
 **通过 Tailscale 在手机上远程运行 ComfyUI 工作流**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "the-aSak/ComfyUI-from-your-Phone 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "the-aSak/ComfyUI-from-your-Phone 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-05 4 → 2026-12-06 5（+1）
+2026-12-05 4 → 2026-12-07 6（+2）
 
 
 ---

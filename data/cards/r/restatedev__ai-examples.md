@@ -1,6 +1,6 @@
 # restatedev/ai-examples
 
-⭐ 102 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/restatedev/ai-examples) · [官网](https://ai.restate.dev) · 组织维护
+⭐ 103 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/restatedev/ai-examples) · [官网](https://ai.restate.dev) · 组织维护
 
 **基于 Restate 的 AI agent 与工作流可运行示例集**
 
@@ -46,12 +46,12 @@ Restate 官方维护的示例集合，展示如何用 Restate 的持久执行、
 ```mermaid
 xychart-beta
     title "restatedev/ai-examples 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 92 --> 103
-    line [93, 97, 98, 99, 100, 101, 102, 102]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-25", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 92 --> 104
+    line [93, 97, 98, 99, 100, 101, 102, 103]
 ```
 
-2026-11-06 93 → 2026-12-06 102（+9）
+2026-11-07 93 → 2026-12-07 103（+10）
 
 
 ---

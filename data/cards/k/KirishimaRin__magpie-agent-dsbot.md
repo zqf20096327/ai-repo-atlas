@@ -1,6 +1,6 @@
 # KirishimaRin/magpie-agent-dsbot
 
-⭐ 3 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/KirishimaRin/magpie-agent-dsbot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 DS-Bot 使用 Magpie 模型目录与路由组的同步插件**
 
@@ -11,7 +11,7 @@ KirishimaRin 开发的第三方 Magpie 插件，将用户在 Magpie 中配置的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

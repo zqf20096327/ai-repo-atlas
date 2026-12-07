@@ -1,6 +1,6 @@
 # samirlindskog538-web/muse-wechat-ilink-skill
 
-⭐ 9 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samirlindskog538-web/muse-wechat-ilink-skill) · 个人维护 · 中文 README
+⭐ 10 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samirlindskog538-web/muse-wechat-ilink-skill) · 个人维护 · 中文 README
 
 **让 Muse agent 自主部署微信 iLink 接入的 skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "samirlindskog538-web/muse-wechat-ilink-skill 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 7, 9]
+    title "samirlindskog538-web/muse-wechat-ilink-skill 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 7, 9, 10]
 ```
 
-2026-11-30 3 → 2026-12-06 9（+6）
+2026-11-30 3 → 2026-12-07 10（+7）
 
 
 ---

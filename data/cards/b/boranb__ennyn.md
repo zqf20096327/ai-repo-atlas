@@ -1,6 +1,6 @@
 # boranb/ennyn
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/boranb/ennyn) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/boranb/ennyn) · 个人维护
 
 **给 Claude Code 编码代理提供工作流程例行程序的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "boranb/ennyn 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-07"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-25 3 → 2026-12-06 4（+1）
+2026-11-25 3 → 2026-12-07 4（+1）
 
 
 ---

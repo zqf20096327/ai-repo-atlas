@@ -40,6 +40,18 @@
 > L9: Zero-patch, session-scoped on-demand exposure of installed DeepSeek Harness tools—with a built-in **Plugin Detail Pa
 > L12: > **Works out of the box on official DeepSeek Harness (`>=0.2.2-rc.5 <0.2.3-0`)** — no core source modifications or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ymolic/dsh-lazy-tools 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `584b4cf334ad` · [字段定义](../../DATASET.md)*

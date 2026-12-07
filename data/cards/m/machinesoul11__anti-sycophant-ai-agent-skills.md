@@ -1,6 +1,6 @@
 # machinesoul11/anti-sycophant-ai-agent-skills
 
-⭐ 34 · MIT · 推送 2026-07-20 · [GitHub](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills) · 个人维护
+⭐ 35 · MIT · 推送 2026-07-20 · [GitHub](https://github.com/machinesoul11/anti-sycophant-ai-agent-skills) · 个人维护
 
 **三个让 AI 助手不再默认附和的产品创意检验技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "machinesoul11/anti-sycophant-ai-agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-06 33 → 2026-12-06 34（+1）
+2026-11-07 33 → 2026-12-07 35（+2）
 
 
 ---

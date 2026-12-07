@@ -1,6 +1,6 @@
 # vitorsilverio/pdfsift
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vitorsilverio/pdfsift) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vitorsilverio/pdfsift) · 个人维护
 
 **给 LLM agent 用的 PDF 转结构化 Markdown 命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vitorsilverio/pdfsift 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-06 3（+0）
+2026-12-04 3 → 2026-12-07 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lorenzosaraiva/mcpforge
 
-⭐ 18 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/lorenzosaraiva/mcpforge) · 个人维护
+⭐ 18 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/lorenzosaraiva/mcpforge) · 个人维护
 
 **从 OpenAPI 规格或文档页生成并验证 MCP 服务器的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lorenzosaraiva/mcpforge 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-06 18 → 2026-12-06 18（+0）
+2026-11-07 18 → 2026-12-07 18（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L92: - **多模型连接**：OpenAI 兼容、Gemini、Anthropic 等服务商适配，另有 DeepSeek、千问等连接预设。可读取模型列表、保存连接并做真实短请求测试。
 > L193: MioBot 使用 **Electron + React + Vite** 构建桌面与网页界面，以 **Node.js 服务**管理状态、凭据、工具边界、提醒调度和云端代理，采用固定版本的 **AstrBot 4.29.3** 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YEMIN11238/MioBot 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6b1b8d766ea4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Meliwat/spectr
 
-⭐ 31 · HTML · MIT · 推送 2026-05-21 · [GitHub](https://github.com/Meliwat/spectr) · [官网](https://www.spectr.to) · 个人维护
+⭐ 32 · HTML · MIT · 推送 2026-05-21 · [GitHub](https://github.com/Meliwat/spectr) · [官网](https://www.spectr.to) · 个人维护
 
 **把 iOS 应用录屏转成可直接交给 Claude Code 的 spec.md**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Meliwat/spectr 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 28 --> 32
-    line [29, 31, 31]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 28 --> 33
+    line [29, 31, 32]
 ```
 
-2026-11-06 29 → 2026-12-06 31（+2）
+2026-11-07 29 → 2026-12-07 32（+3）
 
 
 ---

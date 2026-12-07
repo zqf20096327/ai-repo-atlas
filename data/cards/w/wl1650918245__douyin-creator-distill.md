@@ -1,6 +1,6 @@
 # wl1650918245/douyin-creator-distill
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/wl1650918245/douyin-creator-distill) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/wl1650918245/douyin-creator-distill) · 个人维护 · 中文 README
 
 **本地优先的抖音创作者分析智能体：抓取、转写、爆款拆解与选题**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wl1650918245/douyin-creator-distill 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-06"]
-    y-axis "stars" 18 --> 24
-    line [19, 21, 22, 23, 23]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-07"]
+    y-axis "stars" 18 --> 25
+    line [19, 21, 22, 23, 24]
 ```
 
-2026-11-06 19 → 2026-12-06 23（+4）
+2026-11-07 19 → 2026-12-07 24（+5）
 
 
 ---

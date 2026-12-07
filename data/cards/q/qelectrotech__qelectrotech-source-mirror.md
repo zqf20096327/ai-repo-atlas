@@ -1,10 +1,10 @@
 # qelectrotech/qelectrotech-source-mirror
 
-⭐ 661 · C++ · GPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/qelectrotech/qelectrotech-source-mirror) · [官网](https://qelectrotech.org) · 组织维护
+⭐ 664 · C++ · GPL-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/qelectrotech/qelectrotech-source-mirror) · [官网](https://qelectrotech.org)
 
-**开源电气原理图 CAD 编辑器，绘制电气文档**
+**开源电气原理图 CAD 编辑器，供绘制电气文档**
 
-QElectroTech 是一款自由开源的桌面 CAD/CAE 应用，主打电气原理图绘制，也可用于气动、液压、流程工业、电子等图表。基于 Qt 6 / C++ 开发，支持 Windows、GNU/Linux、macOS、BSD。内置 8200+ 元件符号库与自制元件编辑器、拖放绘图与导线自动连接、交叉引用、标题栏编辑器、CSV 物料清单导出、PDF 打印与 SVG/PNG 导出，以及基于 SQLite 的命名表/汇总工具和 2D/3D 机柜布局与 DXF 钻孔图导出。明确不含仿真与计算功能，界面翻译为 25 种语言。
+QElectroTech 是一款自由开源的桌面 CAD/CAE 应用，聚焦原理图绘制，主要面向电气文档创建，也可用于气动、液压、流程工业、电子等图表；不含仿真或计算功能且无实现计划。提供 8200+ 符号库与自定义元件编辑器、自动交叉引用、CSV 物料清单导出、PDF 打印与 SVG/PNG 导出、基于 SQLite 的命名表工具、2D/3D 控制柜布局与 DXF 钻孔图导出。基于 Qt 6 与 C++ 开发，GPL 许可，界面支持 25 种语言，跨 Windows/Linux/macOS 运行。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ QElectroTech 是一款自由开源的桌面 CAD/CAE 应用，主打电气原理�
 
 ## 能力要点
 
-- 内置 8200+ 电工/逻辑/气动/液压符号库，并支持自定义元件编辑
-- 拖放绘图、导线自动连接与自动更新的交叉引用
-- 命名表/汇总基于 SQLite，支持可配置 SQL 查询与跨 folio 分表
-- 2D/3D 机柜布局，可导出 DXF R12 钻孔图
+- 8200+ 内置符号库与嵌入式元件编辑器
+- 元素自动连接、自动交叉引用更新
+- 导出 CSV 物料清单、PDF/SVG/PNG 输出
+- 2D/3D 控制柜布局与 DXF 钻孔模式导出
 
 ## 适用场景
 
-- 绘制电气文档与控制柜原理图
-- 导出物料清单 CSV 交给表格软件处理
-- 做机柜安装布局并输出钻孔 DXF 给加工
-- 从 EPLAN、sPlan 等文件导入元件数据
+- 绘制电气原理图与工程文档
+- 生成零件清单与接线编号表
+- 制作控制柜安装布局与钻孔图
+- 绘制气动、液压等工艺图表
 
 ## 场景标签
 
- · 领域:工业/电气工程 CAD
+ · 领域:电气工程/CAD 工具
 
 ## 证据(README 行号)
 
 > L5: QElectroTech, or QET in short, is a libre and open source desktop application to create diagrams and schematics.
-> L51: * Targeted platforms: Windows, GNU/Linux, Mac OS X, BSDs
+> L7: Generally speaking, QET is a **CAD/CAE editor focusing on schematics drawing features**.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "qelectrotech/qelectrotech-source-mirror 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 648 --> 662
-    line [649, 651, 653, 657, 658, 661, 661]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 648 --> 665
+    line [649, 651, 653, 657, 658, 661, 664]
 ```
 
-2026-11-29 649 → 2026-12-06 661（+12）
+2026-11-29 649 → 2026-12-07 664（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `767d0431ca59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `17b80bfbf726` · [字段定义](../../DATASET.md)*

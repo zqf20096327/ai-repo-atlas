@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HunyuanWorld-Voyager
 
-⭐ 1,615 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager) · [官网](https://3d-models.hunyuan.tencent.com/world/) · 组织维护 · 中文 README
+⭐ 1,616 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager) · [官网](https://3d-models.hunyuan.tencent.com/world/) · 组织维护 · 中文 README
 
 **从单图按相机路径生成 3D 一致 RGBD 视频并支持 3D 重建**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HunyuanWorld-Voyager 星数(近 14 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 1603 --> 1616
-    line [1606, 1604, 1605, 1606, 1607, 1608, 1609, 1610, 1611, 1613, 1612, 1613, 1615, 1615]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 1603 --> 1617
+    line [1606, 1604, 1605, 1606, 1607, 1608, 1609, 1610, 1611, 1613, 1612, 1613, 1615, 1616]
 ```
 
-2026-11-06 1,606 → 2026-12-06 1,615（+9）
+2026-11-07 1,606 → 2026-12-07 1,616（+10）
 
 
 ---

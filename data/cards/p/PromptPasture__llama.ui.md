@@ -1,6 +1,6 @@
 # PromptPasture/llama.ui
 
-⭐ 226 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/PromptPasture/llama.ui) · [官网](https://llama-ui.js.org/) · 组织维护
+⭐ 227 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/PromptPasture/llama.ui) · [官网](https://llama-ui.js.org/) · 组织维护
 
 **浏览器内运行的本地 LLM 聊天 WebUI，对接多种推理后端**
 
@@ -45,12 +45,12 @@ llama.cpp WebUI 的 fork，提供 React + TypeScript 实现的聊天界面：支
 ```mermaid
 xychart-beta
     title "PromptPasture/llama.ui 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 219 --> 227
-    line [220, 222, 223, 224, 225, 226, 226]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 219 --> 228
+    line [220, 222, 223, 224, 225, 226, 227]
 ```
 
-2026-11-06 220 → 2026-12-06 226（+6）
+2026-11-07 220 → 2026-12-07 227（+7）
 
 
 ---

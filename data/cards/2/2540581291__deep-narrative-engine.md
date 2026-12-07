@@ -1,6 +1,6 @@
 # 2540581291/deep-narrative-engine
 
-⭐ 15 · JavaScript · 推送 2026-10-05 · [GitHub](https://github.com/2540581291/deep-narrative-engine) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · 推送 2026-10-05 · [GitHub](https://github.com/2540581291/deep-narrative-engine) · 个人维护 · 中文 README
 
 **AI 驱动的成人虚构内容创作桌面工具，以角色卡为核心**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "2540581291/deep-narrative-engine 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 15, 15]
+    x-axis ["2026-11-07", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 15, 16]
 ```
 
-2026-11-06 10 → 2026-12-06 15（+5）
+2026-11-07 10 → 2026-12-07 16（+6）
 
 
 ---

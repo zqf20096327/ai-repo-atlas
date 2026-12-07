@@ -1,6 +1,6 @@
 # facebookresearch/neuroai
 
-⭐ 352 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/facebookresearch/neuroai) · [官网](https://facebookresearch.github.io/neuroai/) · 组织维护
+⭐ 355 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/facebookresearch/neuroai) · [官网](https://facebookresearch.github.io/neuroai/) · 组织维护
 
 **神经科学研究者的多模态 Neuro AI Python 套件**
 
@@ -47,12 +47,12 @@ Meta 神经 AI 研究团队的模块化 Python 套件，由五个可独立安装
 ```mermaid
 xychart-beta
     title "facebookresearch/neuroai 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 330 --> 354
-    line [332, 340, 342, 343, 345, 346, 347, 348, 351, 352, 352]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 330 --> 357
+    line [332, 340, 342, 343, 345, 346, 347, 348, 351, 352, 355]
 ```
 
-2026-11-06 332 → 2026-12-06 352（+20）
+2026-11-07 332 → 2026-12-07 355（+23）
 
 
 ---

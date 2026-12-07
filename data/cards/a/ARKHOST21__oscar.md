@@ -1,6 +1,6 @@
 # ARKHOST21/oscar
 
-⭐ 3 · Rust · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ARKHOST21/oscar) · [官网](https://oscar-agent.com) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ARKHOST21/oscar) · [官网](https://oscar-agent.com) · 个人维护
 
 **单二进制本地个人 AI 代理：终端与多聊天网关，工具执行带审批门控**
 
@@ -46,12 +46,12 @@ Rust 编写的本地个人 AI 代理，以签名静态二进制分发，提供�
 ```mermaid
 xychart-beta
     title "ARKHOST21/oscar 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-06 3（+0）
+2026-12-04 3 → 2026-12-07 3（+0）
 
 
 ---

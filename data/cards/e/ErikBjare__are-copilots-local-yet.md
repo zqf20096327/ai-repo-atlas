@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ErikBjare/are-copilots-local-yet 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    title "ErikBjare/are-copilots-local-yet 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07"]
     y-axis "stars" 594 --> 598
-    line [597, 595]
+    line [597, 595, 595]
 ```
 
-2026-12-03 597 → 2026-12-06 595（-2）
+2026-12-03 597 → 2026-12-07 595（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # josephgoksu/TaskWing
 
-⭐ 90 · Go · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
+⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
 
 **给开发者的编码 agent 编排工具：多 agent 并行产出已测 PR**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "josephgoksu/TaskWing 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-07"]
     y-axis "stars" 87 --> 91
     line [89, 88, 89, 90, 90]
 ```
 
-2026-11-06 89 → 2026-12-06 90（+1）
+2026-11-07 89 → 2026-12-07 90（+1）
 
 
 ---

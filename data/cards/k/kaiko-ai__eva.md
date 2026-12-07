@@ -1,6 +1,6 @@
 # kaiko-ai/eva
 
-⭐ 176 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/kaiko-ai/eva) · [官网](https://kaiko-ai.github.io/eva/) · 组织维护
+⭐ 176 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kaiko-ai/eva) · [官网](https://kaiko-ai.github.io/eva/) · 组织维护
 
 **肿瘤学基础模型评测框架：病理/影像基准评测**
 
@@ -46,12 +46,12 @@ kaiko.ai 开发的肿瘤学基础模型评测框架，支持 patch/切片/扫描
 ```mermaid
 xychart-beta
     title "kaiko-ai/eva 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-21", "2026-12-07"]
     y-axis "stars" 171 --> 177
     line [172, 175, 176, 176]
 ```
 
-2026-11-06 172 → 2026-12-06 176（+4）
+2026-11-07 172 → 2026-12-07 176（+4）
 
 
 ---

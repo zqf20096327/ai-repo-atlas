@@ -44,13 +44,13 @@ AI 驱动的 QA 测试框架：用户以 markdown story card（标题+描述+验
 
 ```mermaid
 xychart-beta
-    title "prime-radiant-inc/gauntlet 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
+    title "prime-radiant-inc/gauntlet 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-10", "2026-12-06", "2026-12-07"]
     y-axis "stars" 59 --> 63
-    line [60, 61, 62]
+    line [60, 61, 62, 62]
 ```
 
-2026-11-06 60 → 2026-12-06 62（+2）
+2026-11-07 60 → 2026-12-07 62（+2）
 
 
 ---

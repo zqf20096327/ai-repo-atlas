@@ -1,6 +1,6 @@
 # QwenLM/Qwen4
 
-⭐ 572 · 推送 2026-12-04 · [GitHub](https://github.com/QwenLM/Qwen4) · [官网](https://qwen.ai) · 组织维护 · 中文 README
+⭐ 591 · 推送 2026-12-04 · [GitHub](https://github.com/QwenLM/Qwen4) · [官网](https://qwen.ai) · 组织维护 · 中文 README
 
 **阿里通义团队 Qwen4 开源基座模型权重仓库**
 
@@ -45,13 +45,13 @@ Qwen4 系列开源模型的官方仓库，发布 Qwen4-35B-A3B 与架构预览�
 
 ```mermaid
 xychart-beta
-    title "QwenLM/Qwen4 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 535 --> 575
-    line [538, 572]
+    title "QwenLM/Qwen4 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 533 --> 596
+    line [538, 572, 591]
 ```
 
-2026-12-05 538 → 2026-12-06 572（+34）
+2026-12-05 538 → 2026-12-07 591（+53）
 
 
 ---

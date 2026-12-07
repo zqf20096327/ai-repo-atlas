@@ -1,6 +1,6 @@
 # rdegges/redline
 
-⭐ 16 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/rdegges/redline) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rdegges/redline) · 个人维护
 
 **本地 LLM 驱动的网站品牌信息一致性审计 CLI**
 
@@ -45,12 +45,12 @@ Go 编写的单二进制命令行工具：爬取站点页面，用本地 Ollama 
 ```mermaid
 xychart-beta
     title "rdegges/redline 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-18", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-18", "2026-12-07"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-06 15 → 2026-12-06 16（+1）
+2026-11-07 15 → 2026-12-07 16（+1）
 
 
 ---

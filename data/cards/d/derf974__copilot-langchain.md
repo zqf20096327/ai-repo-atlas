@@ -1,6 +1,6 @@
 # derf974/copilot-langchain
 
-⭐ 10 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/derf974/copilot-langchain) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/derf974/copilot-langchain) · 个人维护
 
 **LangChain 接入 GitHub Copilot 模型的集成库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "derf974/copilot-langchain 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

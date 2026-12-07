@@ -1,6 +1,6 @@
 # vancece/word-teacher
 
-⭐ 49 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/vancece/word-teacher) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/vancece/word-teacher) · 个人维护 · 中文 README
 
 **面向英语学习者的 AI 口语训练 Web 应用（对话+跟读+游戏）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vancece/word-teacher 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-15", "2026-12-06"]
-    y-axis "stars" 45 --> 50
-    line [46, 48, 49, 49]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-15", "2026-12-07"]
+    y-axis "stars" 45 --> 51
+    line [46, 48, 49, 50]
 ```
 
-2026-11-06 46 → 2026-12-06 49（+3）
+2026-11-07 46 → 2026-12-07 50（+4）
 
 
 ---

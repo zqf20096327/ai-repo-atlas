@@ -1,6 +1,6 @@
 # elyra-ai/elyra
 
-⭐ 2,004 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/elyra-ai/elyra) · [官网](https://elyra.readthedocs.io/en/stable/) · 组织维护
+⭐ 2,004 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/elyra-ai/elyra) · [官网](https://elyra.readthedocs.io/en/stable/) · 组织维护
 
 **面向数据科学家的 JupyterLab AI 扩展套件**
 
@@ -46,12 +46,12 @@ Elyra 是一组 JupyterLab 扩展，提供可视化流水线编辑器、以批�
 ```mermaid
 xychart-beta
     title "elyra-ai/elyra 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-07"]
     y-axis "stars" 1999 --> 2007
     line [2000, 2004, 2005, 2004, 2005, 2006, 2004, 2004]
 ```
 
-2026-11-06 2,000 → 2026-12-06 2,004（+4）
+2026-11-07 2,000 → 2026-12-07 2,004（+4）
 
 
 ---

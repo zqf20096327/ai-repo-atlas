@@ -1,6 +1,6 @@
 # santoshshinde2012/ai-ml-ground-truth
 
-⭐ 42 · JavaScript · CC-BY-4.0 · 推送 2026-12-05 · [GitHub](https://github.com/santoshshinde2012/ai-ml-ground-truth) · [官网](https://santoshshinde2012.github.io/ai-ml-ground-truth/) · 个人维护
+⭐ 42 · JavaScript · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/santoshshinde2012/ai-ml-ground-truth) · [官网](https://santoshshinde2012.github.io/ai-ml-ground-truth/) · 个人维护
 
 **面向开发者的 AI/ML 学习路线书：450 小时从数据到生产**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "santoshshinde2012/ai-ml-ground-truth 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-12-07"]
     y-axis "stars" 38 --> 43
     line [39, 41, 42, 42]
 ```
 
-2026-11-01 39 → 2026-12-06 42（+3）
+2026-11-02 39 → 2026-12-07 42（+3）
 
 
 ---

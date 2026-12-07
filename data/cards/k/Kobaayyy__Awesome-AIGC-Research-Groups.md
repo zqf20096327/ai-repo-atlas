@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kobaayyy/Awesome-AIGC-Research-Groups 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "Kobaayyy/Awesome-AIGC-Research-Groups 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 106 --> 109
-    line [107, 108]
+    line [107, 108, 108]
 ```
 
-2026-11-06 107 → 2026-12-06 108（+1）
+2026-11-07 107 → 2026-12-07 108（+1）
 
 
 ---

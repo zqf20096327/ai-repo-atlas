@@ -1,6 +1,6 @@
 # druide67/asiai
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/druide67/asiai) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/druide67/asiai) · 个人维护
 
 **Apple Silicon 多推理引擎 LLM 基准测试与监控 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "druide67/asiai 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-06 12 → 2026-12-06 12（+0）
+2026-11-07 12 → 2026-12-07 12（+0）
 
 
 ---

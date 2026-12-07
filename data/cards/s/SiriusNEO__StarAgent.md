@@ -1,6 +1,6 @@
 # SiriusNEO/StarAgent
 
-⭐ 63 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/SiriusNEO/StarAgent) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/SiriusNEO/StarAgent) · 个人维护 · 中文 README
 
 **本地优先的编码 Agent 会话启动器与多节点管理面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SiriusNEO/StarAgent 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 64]
 ```
 
-2026-11-06 62 → 2026-12-06 63（+1）
+2026-11-07 62 → 2026-12-07 64（+2）
 
 
 ---

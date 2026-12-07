@@ -1,6 +1,6 @@
 # airesearch-official/AI-Weekly-News
 
-⭐ 21 · 推送 2026-11-28 · [GitHub](https://github.com/airesearch-official/AI-Weekly-News) · 组织维护
+⭐ 21 · 推送 2026-12-06 · [GitHub](https://github.com/airesearch-official/AI-Weekly-News) · 组织维护
 
 **每周 AI 新闻与开源工具的视频存档清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "airesearch-official/AI-Weekly-News 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-06 20 → 2026-12-06 21（+1）
+2026-11-07 20 → 2026-12-07 21（+1）
 
 
 ---

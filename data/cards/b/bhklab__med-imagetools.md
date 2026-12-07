@@ -44,12 +44,12 @@ Python 包 med-imagetools，面向医学影像深度学习预处理：爬取数�
 ```mermaid
 xychart-beta
     title "bhklab/med-imagetools 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-06 61 → 2026-12-06 61（+0）
+2026-11-07 61 → 2026-12-07 61（+0）
 
 
 ---

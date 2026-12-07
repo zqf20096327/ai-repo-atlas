@@ -42,12 +42,12 @@ React 组件库，组件基于 React Aria Components 构建，样式使用 Tailw
 ```mermaid
 xychart-beta
     title "zwgnr/BaseLayer 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 203 --> 205
     line [204, 204]
 ```
 
-2026-11-06 204 → 2026-12-06 204（+0）
+2026-11-07 204 → 2026-12-07 204（+0）
 
 
 ---

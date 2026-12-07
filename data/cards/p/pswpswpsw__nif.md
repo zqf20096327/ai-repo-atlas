@@ -1,6 +1,6 @@
 # pswpswpsw/nif
 
-⭐ 76 · Jupyter Notebook · LGPL-2.1 · 推送 2026-11-16 · [GitHub](https://github.com/pswpswpsw/nif) · [官网](https://pswpswpsw.github.io/nif) · 组织维护
+⭐ 77 · Jupyter Notebook · LGPL-2.1 · 推送 2026-11-16 · [GitHub](https://github.com/pswpswpsw/nif) · [官网](https://pswpswpsw.github.io/nif) · 组织维护
 
 **科研用的时空 PDE 场网格无关降维 PyTorch 库**
 
@@ -46,12 +46,12 @@ Neural Implicit Flow 是针对参数化时空场的网格无关降维库，用�
 ```mermaid
 xychart-beta
     title "pswpswpsw/nif 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
 ```
 
-2026-11-06 76 → 2026-12-06 76（+0）
+2026-11-07 76 → 2026-12-07 77（+1）
 
 
 ---

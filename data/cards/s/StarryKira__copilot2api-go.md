@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "StarryKira/copilot2api-go 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "StarryKira/copilot2api-go 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 141 --> 144
-    line [142, 143]
+    line [142, 143, 143]
 ```
 
-2026-11-06 142 → 2026-12-06 143（+1）
+2026-11-07 142 → 2026-12-07 143（+1）
 
 
 ---

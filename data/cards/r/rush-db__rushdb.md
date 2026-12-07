@@ -1,10 +1,10 @@
 # rush-db/rushdb
 
-⭐ 388 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/rush-db/rushdb) · [官网](https://rushdb.com) · 组织维护
+⭐ 389 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rush-db/rushdb) · [官网](https://rushdb.com) · 组织维护 · 中文 README
 
-**面向 AI agent 的数据库：图、向量与分析同库，提供实时 schema**
+**面向 AI 应用与 agent 的单二进制数据库：图/向量/分析一体**
 
-单二进制 Rust 数据库引擎，将 JSON、CSV、SQL INSERT、Cypher 或 Mongo 风格写入的数据存为带类型的图记录，同一批记录支持关系查询、向量与 BM25 混合搜索及聚合。每次写入更新标签、字段、类型的目录（live schema），agent 查询前先读取真实字段而非猜测。通过 HTTP、PostgreSQL wire、Bolt、gRPC 或 MCP 接入，提供 Python/TypeScript SDK、MCP server 与 agent skills。Apache-2.0，可自托管；另有 RushDB Cloud 提供托管嵌入、自然语言搜索等附加功能。
+Rust 编写的开源数据库引擎（Apache-2.0），将嵌套 JSON、CSV、SQL、Cypher 等输入存储为带类型的图记录，同一份数据支持关系查询、向量（精确/HNSW）、BM25 全文与混合搜索及聚合。每次写入维护一份标签、字段、类型与值的实时 schema 目录，供 agent 查询前读取。提供 HTTP、PostgreSQL wire、Bolt、gRPC 与 MCP 协议接入，附 Python/TypeScript SDK、MCP server 与 LangChain/LlamaIndex 集成；RushDB Cloud 为托管版本，附加托管嵌入、自然语言搜索等云专属功能。Windows 无原生支持，需 WSL 2 或 Docker。
 
 ## 筛选速览
 
@@ -20,41 +20,40 @@
 
 ## 能力要点
 
-- 图、向量与全文搜索、聚合作用于同一批记录，无需第二存储
-- 每次写入维护 live schema 目录，agent 查询前读取真实字段
-- 兼容 PostgreSQL wire 协议、openCypher、Gremlin、ISO GQL 等查询语言
-- 提供 MCP server、LangChain/LlamaIndex 集成与 agent memory providers
+- 实时 schema 目录：agent 查询前读取存在的标签/字段/值，不需猜测字段名
+- 同一记录支持图关系查询、向量/HNSW 与 BM25 混合搜索及聚合
+- 单 Rust 二进制，支持 HTTP/PostgreSQL wire/gRPC/Bolt/MCP 多协议
+- 部署覆盖 Docker/Compose/Kubernetes Helm/Linux 云脚本/Fly.io 等平台
 
 ## 适用场景
 
-- 为 agent 提供带来源的记忆存储（按用户/会话作用域）
-- 搭建引用数据记录的公司知识库与 RAG
-- agent 读取 schema 后编写 SQL/Cypher 做数据分析
-- 推送嵌套 JSON 且 schema 随写入演进的应用数据层
+- 为 agent 提供带来源的记忆存储（按用户/agent/会话划分记录）
+- 企业知识库与 RAG：文档、CRM 数据入库后向量与 BM25 联合检索
+- 让 agent 读取 schema 目录后生成 SQL/Cypher/聚合做数据分析
+- 需要 schema 随写入自动演化的应用（JSON 写入、类型推断、免迁移）
 
 ## 场景标签
 
-`Agent 记忆` `RAG` `数据分析` `向量数据库` · 领域:Agent 开发
+`向量数据库` `语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  The database for AI
+> L7: **Graph, vector and analytics on the same records. Every write keeps a live schema of labels, fields and values, so 
 > L23: fields, types and values that exist, so an agent queries real fields. Connect
 > L144: - **Agent memory.** Memories are records scoped by user, agent or session and
-> L157: - **Agentic data analytics.** The agent reads which labels and fields exist and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rush-db/rushdb 星数(近 18 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 319 --> 394
-    line [325, 327, 328, 341, 353, 367, 373, 374, 375, 376, 380, 383, 382, 383, 386, 387, 388, 388]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 319 --> 395
+    line [325, 327, 328, 341, 353, 367, 373, 374, 375, 376, 380, 383, 382, 383, 386, 387, 388, 389]
 ```
 
-2026-11-06 325 → 2026-12-06 388（+63）
+2026-11-07 325 → 2026-12-07 389（+64）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e758c53ec55c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7ee400fa69a3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Fr3nky88/handy-hank
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Fr3nky88/handy-hank) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Fr3nky88/handy-hank) · 个人维护
 
 **让前端编码代理规划、本地 LLM 在沙箱中执行任务的工具**
 
@@ -40,6 +40,18 @@ Handy Hank 是一个 Python CLI：编码代理（Claude Code、Codex CLI 等）�
 > L26: Handy Hank lets a frontier coding agent — Claude Code, Codex CLI, Gemini CLI, Cursor, OpenCode and others — act as 
 > L32: The foreman writes a spec in YAML — the goal and the checks that prove it is done. `hank run` executes it as an age
 > L61: - Linux with bubblewrap (`bwrap`), or macOS (its `sandbox-exec` runs the sandbox; checked in CI only). On Windows, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fr3nky88/handy-hank 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-06 3 → 2026-12-07 4（+1）
 
 
 ---

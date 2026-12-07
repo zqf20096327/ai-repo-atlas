@@ -1,6 +1,6 @@
 # besoeasy/originless
 
-⭐ 89 · Go · MIT · 推送 2026-10-29 · [GitHub](https://github.com/besoeasy/originless) · [官网](https://originless.space/) · 个人维护
+⭐ 90 · Go · MIT · 推送 2026-10-29 · [GitHub](https://github.com/besoeasy/originless) · [官网](https://originless.space/) · 个人维护
 
 **自托管内容寻址文件托管服务：CID 即永久地址**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "besoeasy/originless 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 89]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 87 --> 91
+    line [88, 89, 90]
 ```
 
-2026-11-01 88 → 2026-12-06 89（+1）
+2026-11-02 88 → 2026-12-07 90（+2）
 
 
 ---

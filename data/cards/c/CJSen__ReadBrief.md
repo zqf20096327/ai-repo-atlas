@@ -1,6 +1,6 @@
 # CJSen/ReadBrief
 
-⭐ 12 · TypeScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/CJSen/ReadBrief) · [官网](https://readbrief.936668.xyz) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CJSen/ReadBrief) · [官网](https://readbrief.936668.xyz) · 个人维护 · 中文 README
 
 **划词按键即出 AI 总结的 macOS/Windows 桌面阅读助手**
 
@@ -40,6 +40,18 @@ Tauri 2（Rust 后端 + React 前端）构建的桌面应用：全局热键读�
 > L12: 在任何应用中选中一段文字，按下全局快捷键，ReadBrief 会读取选中内容并调用 AI **流式生成要点总结**，以系统级浮窗展示在光标附近——即使正全屏使用其他应用，浮窗也会直接悬浮显示，不会切回桌面、不打断当前工作。
 > L19: - **多 AI 服务**：支持 OpenAI / Claude / Gemini 三协议，可配置多个服务、测速、设默认
 > L115: - 桌面框架：**Tauri 2**（Rust 后端 + WebView 前端）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CJSen/ReadBrief 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-06 12 → 2026-12-07 12（+0）
 
 
 ---

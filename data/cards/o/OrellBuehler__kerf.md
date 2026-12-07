@@ -1,6 +1,6 @@
 # OrellBuehler/kerf
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/OrellBuehler/kerf) · [官网](https://orellbuehler.github.io/kerf/) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/OrellBuehler/kerf) · [官网](https://orellbuehler.github.io/kerf/) · 个人维护
 
 **内嵌 MCP 服务器的跨平台非破坏性视频编辑器，供 LLM 驱动剪辑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OrellBuehler/kerf 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-12-07"]
     y-axis "stars" 9 --> 16
-    line [10, 12, 13, 14, 15, 15]
+    line [10, 12, 13, 14, 15, 14]
 ```
 
-2026-11-01 10 → 2026-12-06 15（+5）
+2026-11-02 10 → 2026-12-07 14（+4）
 
 
 ---

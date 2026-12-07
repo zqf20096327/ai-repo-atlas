@@ -1,6 +1,6 @@
 # filliptm/ComfyUI-FL-UnlimitedSVG
 
-⭐ 16 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/filliptm/ComfyUI-FL-UnlimitedSVG) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/filliptm/ComfyUI-FL-UnlimitedSVG) · 个人维护
 
 **ComfyUI 图像转可编辑 SVG 矢量化节点包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "filliptm/ComfyUI-FL-UnlimitedSVG 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    title "filliptm/ComfyUI-FL-UnlimitedSVG 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 11 --> 17
-    line [12, 14, 16]
+    line [12, 14, 16, 15]
 ```
 
-2026-12-04 12 → 2026-12-06 16（+4）
+2026-12-04 12 → 2026-12-07 15（+3）
 
 
 ---

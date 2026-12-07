@@ -1,6 +1,6 @@
 # isaacus-dev/mleb
 
-⭐ 41 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/isaacus-dev/mleb) · [官网](https://isaacus.com/mleb) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/isaacus-dev/mleb) · [官网](https://isaacus.com/mleb) · 组织维护
 
 **法律文本嵌入模型基准 MLEB 的评测代码与结果集**
 
@@ -46,12 +46,12 @@ Isaacus 发布的 MLEB（Massive Legal Embedding Benchmark）评测代码仓库�
 ```mermaid
 xychart-beta
     title "isaacus-dev/mleb 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-07"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-11-06 39 → 2026-12-06 41（+2）
+2026-11-07 39 → 2026-12-07 41（+2）
 
 
 ---

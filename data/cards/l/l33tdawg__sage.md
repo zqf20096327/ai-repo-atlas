@@ -1,10 +1,10 @@
 # l33tdawg/sage
 
-⭐ 268 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/l33tdawg/sage) · [官网](https://orcid.org/0009-0001-7248-2411) · 个人维护
+⭐ 268 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/l33tdawg/sage) · [官网](https://orcid.org/0009-0001-7248-2411) · 个人维护
 
-**给 AI agent 提供可审计签名记忆层的基础设施**
+**为 AI agent 提供可审计、权限受控的记忆与消息层**
 
-SAGE 是面向 AI agent 的受治理记忆与消息层：每条记忆由 agent 签名、经可审查的准入流程提交、按域权限与密级控制访问，并保留审计历史。通过 MCP、Python SDK（sync/async 客户端）或签名 REST API 接入；个人节点跑单个 CometBFT 验证者，多验证者部署需 BFT 法定人数。存储用 BadgerDB（共识状态）与 SQLite/PostgreSQL+pgvector（记忆与向量）。附 CEREBRUM 本地仪表盘，含任务、收件箱、联邦与加密 vault。注意准入校验不保证记忆内容为真。
+SAGE 是面向 AI agent 的治理化记忆与消息层：每条记忆由 agent 签名写入，经验证生命周期准入后进入召回，按域权限与分类控制访问，并保留审计轨迹。本地节点默认运行单个 CometBFT 验证者，多验证者网络需 BFT 仲裁；存储用 BadgerDB 保存共识状态，SQLite 或 PostgreSQL+pgvector 投影记忆与向量。通过 MCP、Python SDK 或签名 REST API 接入，CEREBRUM 本地面板提供链健康、召回调优、联邦与任务管理。可选联邦、连接器与远程模型提供方会将数据发送到所配置目的地。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ SAGE 是面向 AI agent 的受治理记忆与消息层：每条记忆由 agent �
 
 ## 能力要点
 
-- 每条记忆 agent 签名署名，经验证者共识准入后进入召回
-- MCP / Python SDK / 签名 REST 三种集成路径
-- CEREBRUM 仪表盘：3D 记忆脑图、链健康、准入与权限管理
-- 跨链联邦与 Read/Copy 边界策略、vault 静态加密
+- agent 签名写入 + 验证准入生命周期 + 审计轨迹的记忆治理
+- CometBFT 单验证者/多验证者 BFT 仲裁的共识提交
+- MCP、Python SDK、签名 REST API 三种接入方式
+- CEREBRUM 本地面板：3D 记忆脑图、链健康、任务收件箱与联邦管理
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等客户端在会话间保留经验记忆
-- 多 agent 协作时按域权限和密级控制记忆读写
-- 需要审计 agent 写入内容来源的合规场景
+- 让 Claude Code/Cursor 等 agent 跨会话保留并召回工作上下文
+- 团队需要对 agent 写入的记忆做审核与权限管控
+- 多 agent 之间的任务分配与收件箱协作
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ SAGE 是面向 AI agent 的受治理记忆与消息层：每条记忆由 agent �
 ```mermaid
 xychart-beta
     title "l33tdawg/sage 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-07"]
     y-axis "stars" 256 --> 269
     line [257, 265, 266, 267, 268, 268]
 ```
 
-2026-11-06 257 → 2026-12-06 268（+11）
+2026-11-07 257 → 2026-12-07 268（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `3c0676862c0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bbe5c6bc1262` · [字段定义](../../DATASET.md)*

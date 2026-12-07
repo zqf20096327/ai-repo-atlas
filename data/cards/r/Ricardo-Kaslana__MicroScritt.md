@@ -42,6 +42,18 @@
 > L171: A mobile-first, local-first AI roleplay and creative-writing workspace. Built as a client-only Flutter app with no
 > L21: - **对话与模型**:OpenAI 兼容与 Anthropic 双协议,provider 分组管理端点和模型;流式输出、七档推理等级、逐模型上下文与输出限制、连接测试和用量统计。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ricardo-Kaslana/MicroScritt 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e721e2f28c8e` · [字段定义](../../DATASET.md)*

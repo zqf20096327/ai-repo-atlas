@@ -1,6 +1,6 @@
 # lean-dojo/LeanDojo
 
-⭐ 857 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/lean-dojo/LeanDojo) · [官网](https://leandojo.org/leandojo.html) · 组织维护
+⭐ 858 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/lean-dojo/LeanDojo) · [官网](https://leandojo.org/leandojo.html) · 组织维护
 
 **从 Lean 代码库抽取证明数据并以编程方式交互的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lean-dojo/LeanDojo 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 848 --> 858
-    line [849, 852, 853, 855, 856, 857, 857]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 848 --> 859
+    line [849, 852, 853, 855, 856, 857, 858]
 ```
 
-2026-11-06 849 → 2026-12-06 857（+8）
+2026-11-07 849 → 2026-12-07 858（+9）
 
 
 ---

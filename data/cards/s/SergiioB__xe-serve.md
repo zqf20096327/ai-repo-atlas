@@ -1,6 +1,6 @@
 # SergiioB/xe-serve
 
-⭐ 18 · C++ · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
+⭐ 25 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
 
 **Intel Arc Xe2 GPU 上的原生 C++20 LLM 推理引擎与 OpenAI 兼容服务器**
 
@@ -40,6 +40,18 @@
 > L3: **Native Level-Zero C++20 LLM inference engine for Intel Arc Xe2 GPUs.**
 > L4: Single binary · zero Python runtime · zero PyTorch · zero Docker · OpenAI-compatible HTTP/SSE server · 3.6–9 s warm 
 > L10: **Requirements:** Linux with Intel GPU compute runtime (`intel-level-zero-gpu` / `libze-dev`), `cmake >= 3.20`, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SergiioB/xe-serve 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 17 --> 26
+    line [18, 25]
+```
+
+2026-12-06 18 → 2026-12-07 25（+7）
 
 
 ---

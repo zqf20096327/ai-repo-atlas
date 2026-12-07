@@ -1,6 +1,6 @@
 # karmasakshi/jet
 
-⭐ 100 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/karmasakshi/jet) · [官网](https://jet-tau.vercel.app) · 组织维护
+⭐ 100 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/karmasakshi/jet) · [官网](https://jet-tau.vercel.app) · 组织维护
 
 **面向开发者的 Angular PWA 起步套件，内置 AI/MCP 样板**
 
@@ -39,6 +39,18 @@
 
 > L3: Angular starter kit for building high-quality PWAs.
 > L78: - 🤖 **AI-ready**: Includes AGENTS.md and boilerplate for llms.txt and Model Context Protocol (MCP). Supports WebMCP
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "karmasakshi/jet 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 99 --> 101
+    line [100, 100]
+```
+
+2026-12-06 100 → 2026-12-07 100（+0）
 
 
 ---

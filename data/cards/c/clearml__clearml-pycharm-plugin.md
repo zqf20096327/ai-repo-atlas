@@ -45,12 +45,12 @@ ClearML 出品的 PyCharm 插件：把本地仓库信息同步到远程执行/�
 ```mermaid
 xychart-beta
     title "clearml/clearml-pycharm-plugin 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-06 36 → 2026-12-06 36（+0）
+2026-11-07 36 → 2026-12-07 36（+0）
 
 
 ---

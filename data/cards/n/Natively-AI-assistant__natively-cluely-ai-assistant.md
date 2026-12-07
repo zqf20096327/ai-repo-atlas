@@ -1,10 +1,10 @@
 # Natively-AI-assistant/natively-cluely-ai-assistant
 
-⭐ 3,460 · JavaScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
+⭐ 3,464 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
-**本地运行的 AI 会议助手与面试 Copilot 桌面应用**
+**开源 AI 会议助手与面试 copilot，本地转录与笔记**
 
-面向会议与面试场景的桌面应用：从本机录制系统声音与麦克风，实时转写并生成会议纪要、行动项与跟进邮件草稿；面试模式通过屏幕悬浮层给出回答，支持隐身模式避开屏幕共享。内置 9 种场景 persona，本地 RAG 用 SQLite 向量检索历史会议。语音识别采用端上 ONNX 模型（Moonshine/Whisper/Parakeet）；可配 Ollama 完全离线，或 BYOK 接入自有 API，也可订阅 Natively 托管服务。提供 macOS（Homebrew）与 Windows 安装包，个人非商业使用免费。
+桌面应用，实时转录会议与面试音频并在悬浮层给出回答，同时作为无 bot 的 AI 会议笔记工具：录制本机音频、生成总结、行动项与跟进邮件草稿，支持 Zoom/Google Meet/Teams。语音识别在本地运行（ONNX 模型、Apple Speech），LLM 可走内置套餐、自带 API key 或本地 Ollama；本地 RAG 用 SQLite 向量检索历史会议。macOS 12+ 或 Windows 10/11，30 分钟免费试用，付费套餐自 $8/月起，源码可见。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 端上语音识别（Moonshine/Whisper/Parakeet ONNX 模型，CoreML/Metal/DirectML 加速）
-- 支持 Ollama 本地模型实现完全离线运行，数据存于本机
-- 本地 RAG 记忆（SQLite 向量检索）与 9 种内置场景 persona
+- 本地 Whisper/Moonshine/Parakeet STT，支持 CoreML/Metal/DirectML 加速
+- 本地 RAG 记忆与可选 embeddings/rerankers（Gemini/OpenAI/Voyage/Jina/本地）
+- 9 种内置模式 persona 与 29 种笔记模板（部分为 Pro）
 - 隐身模式：对屏幕共享、Dock、任务栏隐藏
 
 ## 适用场景
 
-- Zoom/Meet/Teams 会议中无 bot 记录并生成纪要与行动项
-- 技术面试中实时获取编码与系统设计题回答
-- 完全离线环境下转写并整理讲座笔记
-- 跨历史会议提问（如某人上周关于某话题的发言）
+- 面试中实时获取回答与系统设计图示
+- 会议结束后自动生成笔记、行动项与跟进邮件
+- 跨历史会议提问并导出 Markdown/PDF 等格式
+- 完全离线运行以满足数据不出本机的需求
 
 ## 场景标签
 
-`AI 助手` `语音识别` `编码 Agent` · 领域:编码与开发
+`AI 助手` `RAG` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: # Natively — AI Interview Copilot & Meeting Assistant
 > L90: Natively is a full AI meeting note taker too, in the same app. It records the call from your own computer (your mic
 > L120: - **Local Whisper STT (On-Device):** 100% on-device speech-to-text using optimized ONNX models (Moonshine-tiny, Mo
+> L135: - **Local RAG Memory:** We embed your meetings locally using SQLite vector search so you can ask, "What did John s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Natively-AI-assistant/natively-cluely-ai-assistant 星数(近 26 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 3036 --> 3498
-    line [3074, 3213, 3236, 3261, 3278, 3287, 3291, 3305, 3316, 3325, 3336, 3346, 3353, 3360, 3366, 3369, 3388, 3397, 3403, 3405, 3410, 3419, 3427, 3437, 3455, 3460]
+    title "Natively-AI-assistant/natively-cluely-ai-assistant 星数(近 27 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 3035 --> 3503
+    line [3074, 3213, 3236, 3261, 3278, 3287, 3291, 3305, 3316, 3325, 3336, 3346, 3353, 3360, 3366, 3369, 3388, 3397, 3403, 3405, 3410, 3419, 3427, 3437, 3455, 3460, 3464]
 ```
 
-2026-11-06 3,074 → 2026-12-06 3,460（+386）
+2026-11-07 3,074 → 2026-12-07 3,464（+390）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `1b0d4ef2de2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `99065f24d814` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ Suisha 是一个 Discord 机器人，通过 Automatic1111 WebUI 的 API 作为�
 ```mermaid
 xychart-beta
     title "saltacc/SuishaBot 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

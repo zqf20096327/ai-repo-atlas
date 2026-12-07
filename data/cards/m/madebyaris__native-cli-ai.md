@@ -1,6 +1,6 @@
 # madebyaris/native-cli-ai
 
-⭐ 212 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 组织维护 · 中文 README
+⭐ 212 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 组织维护 · 中文 README
 
 **Rust 单二进制终端编码 Agent CLI：本地优先管理会话与子 Agent**
 
@@ -47,12 +47,12 @@ nca 是一个 Rust 编写的终端优先编码 Agent CLI，以单个二进制分
 ```mermaid
 xychart-beta
     title "madebyaris/native-cli-ai 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-12-04", "2026-12-07"]
     y-axis "stars" 198 --> 213
     line [199, 205, 207, 208, 209, 210, 211, 212, 212]
 ```
 
-2026-11-06 199 → 2026-12-06 212（+13）
+2026-11-07 199 → 2026-12-07 212（+13）
 
 
 ---

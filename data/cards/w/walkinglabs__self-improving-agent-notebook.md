@@ -1,6 +1,6 @@
 # walkinglabs/self-improving-agent-notebook
 
-⭐ 67 · Jupyter Notebook · 推送 2026-10-01 · [GitHub](https://github.com/walkinglabs/self-improving-agent-notebook) · [官网](https://walkinglabs.github.io/self-improving-agent-notebook/) · 组织维护 · 中文 README
+⭐ 68 · Jupyter Notebook · 推送 2026-10-01 · [GitHub](https://github.com/walkinglabs/self-improving-agent-notebook) · [官网](https://walkinglabs.github.io/self-improving-agent-notebook/) · 组织维护 · 中文 README
 
 **斯坦福 CS329A 配套的 17 讲自改进 Agent 可运行笔记本课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "walkinglabs/self-improving-agent-notebook 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 47 --> 68
-    line [48, 55, 56, 60, 62, 64, 65, 66, 67, 67]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 46 --> 70
+    line [48, 55, 56, 60, 62, 64, 65, 66, 67, 68]
 ```
 
-2026-11-06 48 → 2026-12-06 67（+19）
+2026-11-07 48 → 2026-12-07 68（+20）
 
 
 ---

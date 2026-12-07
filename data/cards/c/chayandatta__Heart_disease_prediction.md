@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chayandatta/Heart_disease_prediction 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 135 --> 137
     line [136, 136]
 ```
 
-2026-11-06 136 → 2026-12-06 136（+0）
+2026-11-07 136 → 2026-12-07 136（+0）
 
 
 ---

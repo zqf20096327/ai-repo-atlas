@@ -1,6 +1,6 @@
 # MADEVAL/AngleCraft
 
-⭐ 62 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MADEVAL/AngleCraft) · [官网](https://www.skills.sh/madeval/anglecraft) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MADEVAL/AngleCraft) · [官网](https://www.skills.sh/madeval/anglecraft) · 个人维护
 
 **给内容创作者的 AI skill：用 10 种角度产出钩子**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MADEVAL/AngleCraft 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-12-07"]
     y-axis "stars" 29 --> 65
-    line [32, 46, 50, 53, 61, 62, 62]
+    line [32, 46, 50, 53, 61, 62, 61]
 ```
 
-2026-11-06 32 → 2026-12-06 62（+30）
+2026-11-07 32 → 2026-12-07 61（+29）
 
 
 ---

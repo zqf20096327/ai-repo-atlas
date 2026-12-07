@@ -1,6 +1,6 @@
 # d3xvn/ergo
 
-⭐ 18 · Dart · MIT · 推送 2026-03-14 · [GitHub](https://github.com/d3xvn/ergo) · 个人维护
+⭐ 19 · Dart · MIT · 推送 2026-03-14 · [GitHub](https://github.com/d3xvn/ergo) · 个人维护
 
 **面向 Lean 4 形式化证明的 AI 辅助 IDE（Flutter 构建）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "d3xvn/ergo 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-06 18 → 2026-12-06 18（+0）
+2026-11-07 18 → 2026-12-07 19（+1）
 
 
 ---

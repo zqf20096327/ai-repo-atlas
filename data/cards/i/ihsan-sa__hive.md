@@ -1,6 +1,6 @@
 # ihsan-sa/hive
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ihsan-sa/hive) · [官网](https://hivelab.ca) · 组织维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ihsan-sa/hive) · [官网](https://hivelab.ca) · 组织维护
 
 **在你的机器上自托管的多 agent 协作系统，持续推进你的项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ihsan-sa/hive 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-06"]
+    title "ihsan-sa/hive 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-06", "2026-12-07"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-11-21 6 → 2026-12-06 7（+1）
+2026-11-21 6 → 2026-12-07 7（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SultanAlfaifi/mustakshif
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/SultanAlfaifi/mustakshif) · [官网](https://github.com/SultanAlfaifi/mustakshif/releases/latest) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/SultanAlfaifi/mustakshif) · [官网](https://github.com/SultanAlfaifi/mustakshif/releases/latest) · 个人维护
 
 **为 Windows PC 扫描硬件并推荐可运行的本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SultanAlfaifi/mustakshif 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 11（+0）
 
 
 ---

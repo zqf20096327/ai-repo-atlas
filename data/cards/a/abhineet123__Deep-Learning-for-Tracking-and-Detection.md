@@ -1,6 +1,6 @@
 # abhineet123/Deep-Learning-for-Tracking-and-Detection
 
-⭐ 2,517 · HTML · 推送 2026-03-09 · [GitHub](https://github.com/abhineet123/Deep-Learning-for-Tracking-and-Detection) · 个人维护
+⭐ 2,516 · HTML · 推送 2026-03-09 · [GitHub](https://github.com/abhineet123/Deep-Learning-for-Tracking-and-Detection) · 个人维护
 
 **深度学习目标检测与跟踪的论文/代码资源合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "abhineet123/Deep-Learning-for-Tracking-and-Detection 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-07"]
     y-axis "stars" 2514 --> 2519
-    line [2515, 2517, 2518, 2516, 2517, 2517]
+    line [2515, 2517, 2518, 2516, 2517, 2516]
 ```
 
-2026-11-06 2,515 → 2026-12-06 2,517（+2）
+2026-11-07 2,515 → 2026-12-07 2,516（+1）
 
 
 ---

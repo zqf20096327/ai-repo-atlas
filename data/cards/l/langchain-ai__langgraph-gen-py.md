@@ -1,6 +1,6 @@
 # langchain-ai/langgraph-gen-py
 
-⭐ 118 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/langchain-ai/langgraph-gen-py) · 组织维护
+⭐ 119 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/langchain-ai/langgraph-gen-py) · 组织维护
 
 **从 YAML 规格生成 LangGraph 存根代码的 CLI 工具**
 
@@ -43,12 +43,12 @@ LangChain 官方组织下的命令行工具：读取 YAML 规格文件（如定�
 ```mermaid
 xychart-beta
     title "langchain-ai/langgraph-gen-py 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-19", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 114 --> 119
-    line [115, 116, 117, 118, 118]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-19", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 114 --> 120
+    line [115, 116, 117, 118, 119]
 ```
 
-2026-11-06 115 → 2026-12-06 118（+3）
+2026-11-07 115 → 2026-12-07 119（+4）
 
 
 ---

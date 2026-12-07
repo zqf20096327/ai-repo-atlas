@@ -40,6 +40,18 @@
 > L20: **a black page for claude to write code on.**
 > L24: - **your claude, your setup** — runs on your claude plan through claude code, on an anthropic account, or on an api
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BasaltIsBetter/dot 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `243ab2cf6bf3` · [字段定义](../../DATASET.md)*

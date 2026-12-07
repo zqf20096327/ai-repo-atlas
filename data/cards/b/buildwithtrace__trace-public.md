@@ -1,6 +1,6 @@
 # buildwithtrace/trace-public
 
-⭐ 60 · C++ · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/buildwithtrace/trace-public) · [官网](https://docs.buildwithtrace.com) · 组织维护
+⭐ 61 · C++ · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/buildwithtrace/trace-public) · [官网](https://docs.buildwithtrace.com) · 组织维护
 
 **面向硬件工程师的 AI 增强 KiCad 分支 PCB 设计套件**
 
@@ -45,12 +45,12 @@ Trace 是基于 KiCad 的独立分支 EDA 软件，保留原理图编辑、PCB �
 ```mermaid
 xychart-beta
     title "buildwithtrace/trace-public 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 56 --> 61
-    line [57, 58, 59, 60, 60]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 56 --> 62
+    line [57, 58, 59, 60, 61]
 ```
 
-2026-11-06 57 → 2026-12-06 60（+3）
+2026-11-07 57 → 2026-12-07 61（+4）
 
 
 ---

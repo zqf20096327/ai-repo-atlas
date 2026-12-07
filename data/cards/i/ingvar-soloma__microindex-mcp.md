@@ -1,6 +1,6 @@
 # ingvar-soloma/microindex-mcp
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ingvar-soloma/microindex-mcp) · [官网](https://ingvarsoloma.dev/writing/ast-indexing-microindex) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/ingvar-soloma/microindex-mcp) · [官网](https://ingvarsoloma.dev/writing/ast-indexing-microindex) · 个人维护
 
 **给 AI 编码助手的本地 AST+向量代码索引 MCP 服务器，降低 token 消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ingvar-soloma/microindex-mcp 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-05", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-05 3 → 2026-12-06 3（+0）
+2026-12-05 3 → 2026-12-07 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pyk-boo/ai-interview-helper
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pyk-boo/ai-interview-helper) · [官网](https://pyk-boo.github.io/ai-interview-helper/) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pyk-boo/ai-interview-helper) · [官网](https://pyk-boo.github.io/ai-interview-helper/) · 个人维护
 
 **开源 AI 面试助手：语音与截图实时生成答题**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，站在求职者一侧的面试副驾驶：通过 Whisper
 
 ```mermaid
 xychart-beta
-    title "pyk-boo/ai-interview-helper 星数(近 13 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    title "pyk-boo/ai-interview-helper 星数(近 14 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 4 --> 30
-    line [6, 15, 17, 18, 19, 20, 21, 22, 25, 27, 26, 27, 28]
+    line [6, 15, 17, 18, 19, 20, 21, 22, 25, 27, 26, 27, 28, 27]
 ```
 
-2026-11-06 6 → 2026-12-06 28（+22）
+2026-11-07 6 → 2026-12-07 27（+21）
 
 
 ---

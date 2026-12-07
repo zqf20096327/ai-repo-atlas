@@ -1,6 +1,6 @@
 # skyf0xx/gambit
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/skyf0xx/gambit) · [官网](https://gambit-notes.vercel.app/) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/skyf0xx/gambit) · [官网](https://gambit-notes.vercel.app/) · 个人维护
 
 **帮助用户做决策与规划的战略思考型 AI 笔记本应用**
 
@@ -44,12 +44,12 @@ Gambit 是一个本地优先的 PWA 应用，定位为“会思考的笔记本�
 ```mermaid
 xychart-beta
     title "skyf0xx/gambit 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-05", "2026-12-07"]
     y-axis "stars" 27 --> 33
     line [28, 29, 30, 31, 32, 32]
 ```
 
-2026-11-06 28 → 2026-12-06 32（+4）
+2026-11-07 28 → 2026-12-07 32（+4）
 
 
 ---

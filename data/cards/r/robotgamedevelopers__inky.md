@@ -1,6 +1,6 @@
 # robotgamedevelopers/inky
 
-⭐ 21 · Rust · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
+⭐ 21 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
 
 **在 Apple 芯片上本地运行 Inkling 2 Mini 的推理引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "robotgamedevelopers/inky 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06"]
+    title "robotgamedevelopers/inky 星数(近 8 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 7 --> 22
-    line [8, 10, 13, 14, 19, 20, 21]
+    line [8, 10, 13, 14, 19, 20, 21, 21]
 ```
 
-2026-11-26 8 → 2026-12-06 21（+13）
+2026-11-26 8 → 2026-12-07 21（+13）
 
 
 ---

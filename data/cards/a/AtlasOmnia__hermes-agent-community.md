@@ -1,6 +1,6 @@
 # AtlasOmnia/hermes-agent-community
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AtlasOmnia/hermes-agent-community) · [官网](https://hermesagenttools.com/) · 组织维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/AtlasOmnia/hermes-agent-community) · [官网](https://hermesagenttools.com/) · 组织维护
 
 **Hermes Agent 社区指南与资源的镜像知识库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AtlasOmnia/hermes-agent-community 星数(近 11 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 27 --> 41
-    line [28, 29, 32, 33, 34, 35, 36, 37, 40, 39, 40]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 28 --> 41
+    line [29, 32, 33, 34, 35, 36, 37, 40, 39, 40, 40]
 ```
 
-2026-11-01 28 → 2026-12-06 40（+12）
+2026-11-02 29 → 2026-12-07 40（+11）
 
 
 ---

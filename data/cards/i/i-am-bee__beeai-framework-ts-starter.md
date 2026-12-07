@@ -1,6 +1,6 @@
 # i-am-bee/beeai-framework-ts-starter
 
-⭐ 120 · TypeScript · 推送 2026-03-24 · [GitHub](https://github.com/i-am-bee/beeai-framework-ts-starter) · 组织维护
+⭐ 120 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/i-am-bee/beeai-framework-ts-starter) · 组织维护
 
 **BeeAI Framework 的 TypeScript 项目启动模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "i-am-bee/beeai-framework-ts-starter 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 119 --> 121
     line [120, 120]
 ```
 
-2026-11-06 120 → 2026-12-06 120（+0）
+2026-11-07 120 → 2026-12-07 120（+0）
 
 
 ---

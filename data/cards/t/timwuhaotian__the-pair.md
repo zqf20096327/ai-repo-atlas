@@ -1,6 +1,6 @@
 # timwuhaotian/the-pair
 
-⭐ 390 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/timwuhaotian/the-pair) · [官网](https://apps.timwuhaotian.dev/apps/the-pair) · 个人维护 · 中文 README
+⭐ 391 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/timwuhaotian/the-pair) · [官网](https://apps.timwuhaotian.dev/apps/the-pair) · 个人维护 · 中文 README
 
 **双 AI 代理交叉校验的桌面结对编程应用**
 
@@ -46,13 +46,13 @@ Tauri 2 桌面应用：只读的 Mentor 负责规划与审查，Executor 写代�
 
 ```mermaid
 xychart-beta
-    title "timwuhaotian/the-pair 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-06"]
+    title "timwuhaotian/the-pair 星数(近 8 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-06", "2026-12-07"]
     y-axis "stars" 382 --> 392
-    line [383, 386, 388, 389, 390, 391, 390]
+    line [383, 386, 388, 389, 390, 391, 390, 391]
 ```
 
-2026-11-06 383 → 2026-12-06 390（+7）
+2026-11-07 383 → 2026-12-07 391（+8）
 
 
 ---

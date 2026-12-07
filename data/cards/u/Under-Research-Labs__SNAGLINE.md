@@ -1,6 +1,6 @@
 # Under-Research-Labs/SNAGLINE
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Under-Research-Labs/SNAGLINE) · [官网](https://cyrax321.github.io/SNAGLINE/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Under-Research-Labs/SNAGLINE) · [官网](https://cyrax321.github.io/SNAGLINE/) · 组织维护
 
 **AI agent 运行流的实时故障检测库：识别循环与错误级联**
 
@@ -40,6 +40,18 @@
 > L3:  SNAGLINE: Lightweight, dependency-free real-time failure detection for AI agents.
 > L27: SNAGLINE asks a narrower question: can a zero-dependency, O(1) per-step monitor catch the most common failure modes
 > L77: 1. An **adapter** (raw loop, LangChain callback, LangGraph stream wrapper, or HTTP sidecar) observes something happ
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Under-Research-Labs/SNAGLINE 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-06 14 → 2026-12-07 14（+0）
 
 
 ---

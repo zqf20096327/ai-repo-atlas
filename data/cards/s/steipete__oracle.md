@@ -1,10 +1,10 @@
 # steipete/oracle
 
-⭐ 4,084 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
+⭐ 4,083 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
 
-**把选定文件打包发给 AI 模型做二次评审的 CLI 与 MCP 服务器**
+**开发者 CLI/MCP：把上下文打包发给多模型获取第二意见**
 
-面向开发者和编码 agent 的命令行工具：用 --file 组合文件、目录、glob 与排除规则，把提示词与项目文件打包后经 API（OpenAI/Azure/Anthropic/Gemini/xAI/OpenRouter）或已登录浏览器（ChatGPT/Gemini）发送给模型，结果以会话形式存储在 ~/.oracle/sessions，支持后台完成、重放、追问与 --models 多模型面板。--render/--dry-run 可在无凭证、不联网模型的情况下预览精确 prompt 与 token 估算；另提供 oracle-mcp stdio 服务器供 Claude Code、Cursor 等 MCP 客户端集成。需 Node.js 24+。
+Oracle 是一个 CLI 与 MCP 服务器：将提示词与用户选定的文件打包，通过 API 或登录的浏览器会话发送给 AI 模型，并把结果存为可回放、可跟进的会话。面向需要第二模型审查的开发者与编码 agent。机制上支持 --render 本地预览 bundle、--file globs 组合上下文、API/browser/render 三种引擎、--models 多模型面板并记录用量与费用，提供 oracle-mcp stdio 服务器供 Claude Code/Codex/Cursor 等客户端集成。需 Node.js 24+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- API 与浏览器双引擎：无 key 时可用已登录的 ChatGPT/Gemini 浏览器会话
-- --render/--dry-run 预览精确 prompt、文件清单与 token 估算，无需凭证
-- 会话存储于 ~/.oracle/sessions，支持后台运行、重放与追问
-- --models 多模型面板记录用量、成本与部分失败；附 MCP stdio 服务器
+- --file 支持 globs 与排除项，本地 --render/--dry-run 预览 bundle 与 token 估算
+- API 模式支持 OpenAI/Azure/Anthropic/Gemini/xAI/OpenRouter 及兼容端点；browser 模式用 Chrome 自动化访问登录会话
+- 会话存储于 ~/.oracle/sessions，支持后台完成、重放与 --followup
+- 提供 oracle-mcp stdio 服务器与多模型面板（per-model 用量/费用记录）
 
 ## 适用场景
 
-- 让第二个模型基于真实项目文件做代码审查或风险审计
-- 为 Claude Code、Cursor 等编码 agent 提供可调用的 MCP 评审工具
-- 在同一运行中对比多个模型对同一上下文的回答与成本
+- 让第二个模型基于实际项目文件审查我的代码/发布风险
+- 在编码 agent 里通过 MCP 调用 oracle 做二次审查
+- 同一 prompt 跑多个模型并对比输出与费用
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "steipete/oracle 星数(近 20 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 4062 --> 4086
-    line [4064, 4065, 4066, 4067, 4068, 4069, 4070, 4073, 4074, 4075, 4074, 4072, 4076, 4077, 4076, 4077, 4080, 4081, 4084, 4084]
+    line [4064, 4065, 4066, 4067, 4068, 4069, 4070, 4073, 4074, 4075, 4074, 4072, 4076, 4077, 4076, 4077, 4080, 4081, 4084, 4083]
 ```
 
-2026-11-06 4,064 → 2026-12-06 4,084（+20）
+2026-11-07 4,064 → 2026-12-07 4,083（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `e86409a5d3dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6b71d62b2654` · [字段定义](../../DATASET.md)*

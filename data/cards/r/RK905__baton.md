@@ -1,6 +1,6 @@
 # RK905/baton
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/RK905/baton) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/RK905/baton) · 个人维护
 
 **为 AI agent 与团队提供可签名可验证的上下文交接**
 
@@ -39,6 +39,18 @@ Baton 将 Claude Code、Cursor、Copilot 等各种 agent 会话转换为带有�
 
 > L95: Baton is an MCP server plus a CLI and SDKs, so it's vendor-neutral by design.
 > L111: MCP tools: `handoff_create` · `handoff_redact` · `handoff_send` · `handoff_receive` · `handoff_verify` ·
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RK905/baton 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
+```
+
+2026-12-06 34 → 2026-12-07 35（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # BareNative/WebFront
 
-⭐ 50 · C++ · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 个人维护
+⭐ 50 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 个人维护
 
 **为 C++23 应用提供响应式 UI 的 header-only 框架，支持 agent 驱动开发**
 
@@ -46,12 +46,12 @@ Header-only 的 C++23 UI 框架：应用逻辑保留在 C++，界面用 TypeScri
 ```mermaid
 xychart-beta
     title "BareNative/WebFront 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-12-02 49 → 2026-12-06 50（+1）
+2026-12-02 49 → 2026-12-07 50（+1）
 
 
 ---

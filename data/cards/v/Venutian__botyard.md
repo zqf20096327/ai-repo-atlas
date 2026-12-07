@@ -1,6 +1,6 @@
 # Venutian/botyard
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Venutian/botyard) · [官网](https://github.com/Venutian/botyard/blob/main/docs/getting-started.md) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Venutian/botyard) · [官网](https://github.com/Venutian/botyard/blob/main/docs/getting-started.md) · 个人维护
 
 **在本地电脑编排 AI 编码 agent 干活，3D 地图可视化管控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Venutian/botyard 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-06 3（+0）
+2026-12-03 3 → 2026-12-07 3（+0）
 
 
 ---

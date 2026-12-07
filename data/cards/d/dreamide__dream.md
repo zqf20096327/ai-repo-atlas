@@ -1,6 +1,6 @@
 # dreamide/dream
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamdream.ai) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamdream.ai) · 个人维护
 
 **桌面 IDE：统一管理多个 AI 编码代理 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dreamide/dream 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-06"]
+    title "dreamide/dream 星数(近 7 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-07"]
     y-axis "stars" 45 --> 52
-    line [46, 47, 48, 49, 50, 51]
+    line [46, 47, 48, 49, 50, 51, 51]
 ```
 
-2026-11-06 46 → 2026-12-06 51（+5）
+2026-11-07 46 → 2026-12-07 51（+5）
 
 
 ---

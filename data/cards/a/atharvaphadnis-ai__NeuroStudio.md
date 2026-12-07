@@ -46,13 +46,13 @@ Go 编写的单二进制本地 AI 训练工作台：提供数据集上传与清�
 
 ```mermaid
 xychart-beta
-    title "atharvaphadnis-ai/NeuroStudio 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-12-06"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "atharvaphadnis-ai/NeuroStudio 星数(近 2 点)"
+    x-axis ["2026-11-02", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-01 3 → 2026-12-06 4（+1）
+2026-11-02 4 → 2026-12-07 4（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L15: **AminiFormer** is the policy network and training machinery behind my AI for *Clash Royale*. It learns the game fr
 > L21: - **A policy that reads the whole board.** Every unit, building, projectile, card and recent event is a typed token
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aminiwow/aminiformer 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-06 6 → 2026-12-07 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a1945d01a206` · [字段定义](../../DATASET.md)*

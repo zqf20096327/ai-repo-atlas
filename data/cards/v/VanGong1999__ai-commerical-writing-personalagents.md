@@ -1,6 +1,6 @@
 # VanGong1999/ai-commerical-writing-personalagents
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/VanGong1999/ai-commerical-writing-personalagents) · [官网](https://vangong1999.github.io/ai-commerical-writing-personalagents/docs-public/site/) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/VanGong1999/ai-commerical-writing-personalagents) · [官网](https://vangong1999.github.io/ai-commerical-writing-personalagents/docs-public/site/) · 个人维护 · 中文 README
 
 **面向商业写作的多智能体工作台：从选题到投稿的可追踪流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VanGong1999/ai-commerical-writing-personalagents 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-06 4（+1）
+2026-12-03 3 → 2026-12-07 4（+1）
 
 
 ---

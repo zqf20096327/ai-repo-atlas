@@ -1,6 +1,6 @@
 # stabgan/openrouter-mcp-multimodal
 
-⭐ 105 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/stabgan/openrouter-mcp-multimodal) · [官网](https://www.npmjs.com/package/@stabgan/openrouter-mcp-multimodal) · 个人维护
+⭐ 105 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/stabgan/openrouter-mcp-multimodal) · [官网](https://www.npmjs.com/package/@stabgan/openrouter-mcp-multimodal) · 个人维护
 
 **接入 OpenRouter 多模态 LLM API 的 MCP 服务器，21 个工具**
 
@@ -45,12 +45,12 @@ Node.js/TypeScript 实现的 Model Context Protocol 服务器，通过 stdio 将
 ```mermaid
 xychart-beta
     title "stabgan/openrouter-mcp-multimodal 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-26", "2026-12-07"]
     y-axis "stars" 100 --> 106
     line [101, 102, 103, 104, 105, 105]
 ```
 
-2026-11-06 101 → 2026-12-06 105（+4）
+2026-11-07 101 → 2026-12-07 105（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ellmos-ai/skills
 
-⭐ 10 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ellmos-ai/skills) · [官网](https://github.com/ellmos-ai/skills#readme) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Claude Code 类 agent 的可移植 SKILL.md 技能库**
 
@@ -11,7 +11,7 @@ ellmos 生态的可复用技能目录，收录 142 个公开技能（跟踪 380 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

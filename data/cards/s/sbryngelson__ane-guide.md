@@ -1,6 +1,6 @@
 # sbryngelson/ane-guide
 
-⭐ 20 · Shell · 推送 2026-10-15 · [GitHub](https://github.com/sbryngelson/ane-guide) · [官网](https://ane-guide.readthedocs.io) · 个人维护
+⭐ 21 · Shell · 推送 2026-10-15 · [GitHub](https://github.com/sbryngelson/ane-guide) · [官网](https://ane-guide.readthedocs.io) · 个人维护
 
 **Apple 神经引擎（ANE）架构与编程的逆向工程参考手册**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sbryngelson/ane-guide 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-12-06"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-20", "2026-12-07"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 21]
 ```
 
-2026-11-06 17 → 2026-12-06 20（+3）
+2026-11-07 17 → 2026-12-07 21（+4）
 
 
 ---

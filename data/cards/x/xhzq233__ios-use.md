@@ -1,6 +1,6 @@
 # xhzq233/ios-use
 
-⭐ 24 · Swift · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/xhzq233/ios-use) · 个人维护
+⭐ 24 · Swift · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/xhzq233/ios-use) · 个人维护
 
 **终端控制 iPhone/Mac 应用的 iOS UI 自动化 CLI，可由 AI 驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xhzq233/ios-use 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-12-07"]
     y-axis "stars" 19 --> 25
     line [20, 23, 24, 24]
 ```
 
-2026-11-06 20 → 2026-12-06 24（+4）
+2026-11-07 20 → 2026-12-07 24（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # MadPonyInteractive/Cubric-Studio
 
-⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/MadPonyInteractive/Cubric-Studio) · [官网](https://cubric.studio) · 组织维护
+⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/MadPonyInteractive/Cubric-Studio) · [官网](https://cubric.studio) · 组织维护
 
 **本地 PC 上生成图像/视频/音频的桌面应用，仓库为最终免费版**
 
@@ -47,12 +47,12 @@ Cubric Studio 是在自家电脑上生成图像、视频与声音的桌面工作
 ```mermaid
 xychart-beta
     title "MadPonyInteractive/Cubric-Studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-06 16（+0）
+2026-11-30 16 → 2026-12-07 16（+0）
 
 
 ---

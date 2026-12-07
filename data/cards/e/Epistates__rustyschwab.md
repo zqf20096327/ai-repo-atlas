@@ -1,6 +1,6 @@
 # Epistates/rustyschwab
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Epistates/rustyschwab) · [官网](https://docs.rs/rustyschwab) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Epistates/rustyschwab) · [官网](https://docs.rs/rustyschwab) · 个人维护
 
 **面向自动化策略与 LLM agent 的非官方嘉信理财交易 SDK 与 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Epistates/rustyschwab 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-06 10（+0）
+2026-12-03 10 → 2026-12-07 10（+0）
 
 
 ---

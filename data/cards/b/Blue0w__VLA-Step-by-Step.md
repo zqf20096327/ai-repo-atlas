@@ -1,6 +1,6 @@
 # Blue0w/VLA-Step-by-Step
 
-⭐ 15 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Blue0w/VLA-Step-by-Step) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Blue0w/VLA-Step-by-Step) · 个人维护 · 中文 README
 
 **面向非 AI 专业人士的从零搭建 VLA 模型动手教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blue0w/VLA-Step-by-Step 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 10 --> 16
-    line [11, 14, 15]
+    title "Blue0w/VLA-Step-by-Step 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 17
+    line [11, 14, 15, 16]
 ```
 
-2026-12-04 11 → 2026-12-06 15（+4）
+2026-12-04 11 → 2026-12-07 16（+5）
 
 
 ---

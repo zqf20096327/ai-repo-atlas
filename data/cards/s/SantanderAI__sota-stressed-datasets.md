@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SantanderAI/sota-stressed-datasets 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "SantanderAI/sota-stressed-datasets 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 41 --> 44
-    line [42, 43]
+    line [42, 43, 43]
 ```
 
-2026-11-06 42 → 2026-12-06 43（+1）
+2026-11-07 42 → 2026-12-07 43（+1）
 
 
 ---

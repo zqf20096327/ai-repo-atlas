@@ -1,6 +1,6 @@
 # PxA-Labs/interpretable-regulatory-genomics
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-05 · [GitHub](https://github.com/PxA-Labs/interpretable-regulatory-genomics) · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PxA-Labs/interpretable-regulatory-genomics) · 组织维护
 
 **用可解释 ML 从 ENCODE 数据识别非编码 DNA 调控开关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PxA-Labs/interpretable-regulatory-genomics 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-06 12 → 2026-12-06 12（+0）
+2026-11-07 12 → 2026-12-07 12（+0）
 
 
 ---

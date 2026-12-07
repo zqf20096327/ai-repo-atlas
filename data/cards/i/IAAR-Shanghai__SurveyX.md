@@ -1,6 +1,6 @@
 # IAAR-Shanghai/SurveyX
 
-⭐ 998 · TeX · 推送 2026-01-12 · [GitHub](https://github.com/IAAR-Shanghai/SurveyX) · [官网](http://www.surveyx.cn) · 组织维护 · 中文 README
+⭐ 999 · TeX · 推送 2026-01-12 · [GitHub](https://github.com/IAAR-Shanghai/SurveyX) · [官网](http://www.surveyx.cn) · 组织维护 · 中文 README
 
 **给科研人员：输入标题与关键词，基于本地文献生成学术综述**
 
@@ -45,12 +45,12 @@ SurveyX 是利用 LLM 生成特定领域学术综述论文的系统。开源离�
 ```mermaid
 xychart-beta
     title "IAAR-Shanghai/SurveyX 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 994 --> 1000
-    line [995, 997, 998, 999, 998, 998]
+    line [995, 997, 998, 999, 998, 999]
 ```
 
-2026-11-06 995 → 2026-12-06 998（+3）
+2026-11-07 995 → 2026-12-07 999（+4）
 
 
 ---

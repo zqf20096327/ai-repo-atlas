@@ -1,6 +1,6 @@
 # emersonsorrel/hentai-pipeline
 
-⭐ 10 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/emersonsorrel/hentai-pipeline) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/emersonsorrel/hentai-pipeline) · 个人维护
 
 **NSFW 动漫图像自动生成管线：图源抓取+视觉LLM打标+ComfyUI 出图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emersonsorrel/hentai-pipeline 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-10-18", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-10-18 9 → 2026-12-06 10（+1）
+2026-10-18 9 → 2026-12-07 11（+2）
 
 
 ---

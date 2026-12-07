@@ -1,6 +1,6 @@
 # open-software-network/os-clovy
 
-⭐ 360 · Rust · MIT · 推送 2026-10-26 · [GitHub](https://github.com/open-software-network/os-clovy) · [官网](https://opensoftware.co/clovy) · 组织维护
+⭐ 359 · Rust · MIT · 推送 2026-10-26 · [GitHub](https://github.com/open-software-network/os-clovy) · [官网](https://opensoftware.co/clovy) · 组织维护
 
 **Mac 本地优先的私密 AI 工作台：聊天/听写/会议笔记/本地 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "open-software-network/os-clovy 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-12-07"]
     y-axis "stars" 355 --> 361
-    line [356, 357, 358, 359, 360, 360]
+    line [356, 357, 358, 359, 360, 359]
 ```
 
-2026-11-06 356 → 2026-12-06 360（+4）
+2026-11-07 356 → 2026-12-07 359（+3）
 
 
 ---

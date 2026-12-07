@@ -41,6 +41,18 @@
 > L20: - **交给 AI 也行。** 自带一个 Agent Skill，Claude Code、Codex 这类代理能替你写分镜、关键帧和视频提示词，算好预算，再带你出片。下面有直接复制的提示词。
 > L118: skill/colab-h3-video/                 Agent Skill（SKILL.md，提示词模板，交接说明，13 条测试用例）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rwang23/colab-h3-video 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `266b644db943` · [字段定义](../../DATASET.md)*

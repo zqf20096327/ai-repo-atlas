@@ -1,6 +1,6 @@
 # DirectorySurf/awesome-ai-agents-directories
 
-⭐ 164 · MIT · 推送 2026-09-09 · [GitHub](https://github.com/DirectorySurf/awesome-ai-agents-directories) · 个人维护
+⭐ 165 · MIT · 推送 2026-09-09 · [GitHub](https://github.com/DirectorySurf/awesome-ai-agents-directories) · 个人维护
 
 **AI agent 目录站与仓库的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DirectorySurf/awesome-ai-agents-directories 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-29", "2026-12-06"]
-    y-axis "stars" 162 --> 165
-    line [163, 164, 164]
+    x-axis ["2026-11-07", "2026-11-29", "2026-12-07"]
+    y-axis "stars" 162 --> 166
+    line [163, 164, 165]
 ```
 
-2026-11-06 163 → 2026-12-06 164（+1）
+2026-11-07 163 → 2026-12-07 165（+2）
 
 
 ---

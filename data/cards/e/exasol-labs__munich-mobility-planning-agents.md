@@ -1,6 +1,6 @@
 # exasol-labs/munich-mobility-planning-agents
 
-⭐ 3 · Python · 推送 2026-11-05 · [GitHub](https://github.com/exasol-labs/munich-mobility-planning-agents) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **教程：用 AI agent 分析慕尼黑交通开放数据并搭建规划仪表盘**
 

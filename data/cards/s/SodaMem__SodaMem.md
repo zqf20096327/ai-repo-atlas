@@ -1,6 +1,6 @@
 # SodaMem/SodaMem
 
-⭐ 203 · Python · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/SodaMem/SodaMem) · [官网](https://sodamem.com) · 组织维护 · 中文 README
+⭐ 204 · Python · Apache-2.0 · 推送 2026-08-19 · [GitHub](https://github.com/SodaMem/SodaMem) · [官网](https://sodamem.com) · 组织维护 · 中文 README
 
 **面向 AI agent 的自演化记忆层：可溯源、免 LLM 检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SodaMem/SodaMem 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-07"]
     y-axis "stars" 201 --> 205
-    line [202, 203, 204, 203, 203]
+    line [202, 203, 204, 203, 204]
 ```
 
-2026-11-06 202 → 2026-12-06 203（+1）
+2026-11-07 202 → 2026-12-07 204（+2）
 
 
 ---

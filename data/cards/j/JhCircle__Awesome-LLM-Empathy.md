@@ -1,6 +1,6 @@
 # JhCircle/Awesome-LLM-Empathy
 
-⭐ 83 · MIT · 推送 2026-10-08 · [GitHub](https://github.com/JhCircle/Awesome-LLM-Empathy) · [官网](https://arxiv.org/abs/2512.01282) · 个人维护
+⭐ 83 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JhCircle/Awesome-LLM-Empathy) · [官网](https://arxiv.org/abs/2512.01282) · 个人维护
 
 **LLM 共情研究论文清单：理论、对话系统、情感、评测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JhCircle/Awesome-LLM-Empathy 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 82 --> 85
     line [84, 83, 83]
 ```
 
-2026-11-06 84 → 2026-12-06 83（-1）
+2026-11-07 84 → 2026-12-07 83（-1）
 
 
 ---

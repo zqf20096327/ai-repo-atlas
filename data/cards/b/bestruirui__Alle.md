@@ -1,6 +1,6 @@
 # bestruirui/Alle
 
-⭐ 462 · TypeScript · 推送 2026-06-05 · [GitHub](https://github.com/bestruirui/Alle) · 个人维护 · 中文 README
+⭐ 461 · TypeScript · 推送 2026-06-05 · [GitHub](https://github.com/bestruirui/Alle) · 个人维护 · 中文 README
 
 **个人邮件聚合客户端：转发集中收信并 AI 提取验证码与链接**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bestruirui/Alle 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-03", "2026-12-07"]
     y-axis "stars" 456 --> 463
-    line [457, 460, 461, 462, 462]
+    line [457, 460, 461, 462, 461]
 ```
 
-2026-11-06 457 → 2026-12-06 462（+5）
+2026-11-07 457 → 2026-12-07 461（+4）
 
 
 ---

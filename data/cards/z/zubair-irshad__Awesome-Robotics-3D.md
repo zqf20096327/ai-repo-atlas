@@ -1,6 +1,6 @@
 # zubair-irshad/Awesome-Robotics-3D
 
-⭐ 825 · 推送 2025-12-17 · [GitHub](https://github.com/zubair-irshad/Awesome-Robotics-3D) · 个人维护
+⭐ 826 · 推送 2025-12-17 · [GitHub](https://github.com/zubair-irshad/Awesome-Robotics-3D) · 个人维护
 
 **机器人领域 3D 视觉论文策展清单（大模型时代）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zubair-irshad/Awesome-Robotics-3D 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-06"]
-    y-axis "stars" 823 --> 826
-    line [824, 825, 824, 825, 824, 825, 825]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-07"]
+    y-axis "stars" 823 --> 827
+    line [824, 825, 824, 825, 824, 825, 826]
 ```
 
-2026-11-06 824 → 2026-12-06 825（+1）
+2026-11-07 824 → 2026-12-07 826（+2）
 
 
 ---

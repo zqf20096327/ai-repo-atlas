@@ -1,6 +1,6 @@
 # Kainotomic/agent-chief-of-staff
 
-⭐ 8 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Kainotomic/agent-chief-of-staff) · 个人维护
+⭐ 9 · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Kainotomic/agent-chief-of-staff) · 个人维护
 
 **协调多 AI agent 舰队的架构设计与参考脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kainotomic/agent-chief-of-staff 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 8, 8]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 8, 9]
 ```
 
-2026-11-13 5 → 2026-12-06 8（+3）
+2026-11-13 5 → 2026-12-07 9（+4）
 
 
 ---

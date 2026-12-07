@@ -1,6 +1,6 @@
 # olemeyer/rocketplaneIO
 
-⭐ 108 · Go · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/olemeyer/rocketplaneIO) · 个人维护
+⭐ 107 · Go · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/olemeyer/rocketplaneIO) · 个人维护
 
 **自托管的 Kubernetes 全栈可观测平台，为 AI agent 提供带防护的 MCP 操作接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "olemeyer/rocketplaneIO 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-22", "2026-12-06"]
-    y-axis "stars" 107 --> 121
-    line [120, 114, 113, 109, 108, 108]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-22", "2026-12-07"]
+    y-axis "stars" 106 --> 121
+    line [120, 114, 113, 109, 108, 107]
 ```
 
-2026-11-06 120 → 2026-12-06 108（-12）
+2026-11-07 120 → 2026-12-07 107（-13）
 
 
 ---

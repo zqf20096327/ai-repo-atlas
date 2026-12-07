@@ -1,6 +1,6 @@
 # opencog/asmoses
 
-⭐ 47 · C++ · NOASSERTION · 推送 2025-12-10 · [GitHub](https://github.com/opencog/asmoses) · [官网](https://wiki.opencog.org/w/Meta-Optimizing_Semantic_Evolutionary_Search) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **进化式程序学习工具：从数据中学出可复现数据模式的程序**
 
@@ -11,7 +11,7 @@ MOSES 是基于遗传规划（进化程序学习）的机器学习工具：从�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

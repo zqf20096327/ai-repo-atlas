@@ -1,6 +1,6 @@
 # liyupi/literature-assistant
 
-⭐ 157 · Java · 推送 2025-12-10 · [GitHub](https://github.com/liyupi/literature-assistant) · [官网](https://www.bilibili.com/video/BV1MnpVzdETW) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Spring Boot 3 + Vue 的 AI 文献阅读助手后端服务**
 

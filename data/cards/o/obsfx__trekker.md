@@ -1,6 +1,6 @@
 # obsfx/trekker
 
-⭐ 88 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/obsfx/trekker) · [官网](https://omercan.io/trekker) · 个人维护
+⭐ 90 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/obsfx/trekker) · [官网](https://omercan.io/trekker) · 个人维护
 
 **为 AI 编码 agent 提供本地任务与 issue 跟踪的 CLI 工具**
 
@@ -46,12 +46,12 @@ Trekker 是一个面向 AI 编码 agent 的小型 CLI issue 跟踪器：任务�
 ```mermaid
 xychart-beta
     title "obsfx/trekker 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 82 --> 89
-    line [83, 88, 88]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 82 --> 91
+    line [83, 88, 90]
 ```
 
-2026-11-06 83 → 2026-12-06 88（+5）
+2026-11-07 83 → 2026-12-07 90（+7）
 
 
 ---

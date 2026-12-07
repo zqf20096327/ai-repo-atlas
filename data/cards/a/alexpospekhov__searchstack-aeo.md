@@ -1,6 +1,6 @@
 # alexpospekhov/searchstack-aeo
 
-⭐ 115 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/alexpospekhov/searchstack-aeo) · [官网](https://github.com/alexpospekhov/searchstack-aeo#readme) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alexpospekhov/searchstack-aeo) · [官网](https://github.com/alexpospekhov/searchstack-aeo#readme) · 个人维护
 
 **面向 AI 原生创始人的 AEO/GEO/SEO 可见性监控 CLI**
 
@@ -46,12 +46,12 @@ Python 编写的命令行工具，用于监控网站在 Google、Google AI Overv
 ```mermaid
 xychart-beta
     title "alexpospekhov/searchstack-aeo 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 109 --> 116
     line [110, 115, 115]
 ```
 
-2026-11-06 110 → 2026-12-06 115（+5）
+2026-11-07 110 → 2026-12-07 115（+5）
 
 
 ---

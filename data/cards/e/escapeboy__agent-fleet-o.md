@@ -1,6 +1,6 @@
 # escapeboy/agent-fleet-o
 
-⭐ 84 · PHP · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/escapeboy/agent-fleet-o) · [官网](https://fleetq.net) · 个人维护
+⭐ 84 · PHP · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/escapeboy/agent-fleet-o) · [官网](https://fleetq.net) · 个人维护
 
 **自托管的 AI Agent 编排平台：构建、运行、监控多 Agent 系统**
 
@@ -46,12 +46,12 @@ FleetQ 是一个基于 Laravel/Livewire 的开源自托管 Agent 编排平台，
 ```mermaid
 xychart-beta
     title "escapeboy/agent-fleet-o 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-25", "2026-12-07"]
     y-axis "stars" 75 --> 85
     line [76, 78, 79, 80, 81, 83, 84, 84]
 ```
 
-2026-11-06 76 → 2026-12-06 84（+8）
+2026-11-07 76 → 2026-12-07 84（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # mythril-tech-com/Claude_Code_Helper
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mythril-tech-com/Claude_Code_Helper) · [官网](https://marketplace.visualstudio.com/items?itemName=mythriltech.claude-code-add-to-chat) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mythril-tech-com/Claude_Code_Helper) · [官网](https://marketplace.visualstudio.com/items?itemName=mythriltech.claude-code-add-to-chat) · 个人维护
 
 **VS Code 扩展：右键把文件/行引用加入 Claude Code 聊天**
 
@@ -45,12 +45,12 @@ VS Code 扩展，为 Claude Code 提供类似 Cursor 的 'Add to chat' 操作：
 ```mermaid
 xychart-beta
     title "mythril-tech-com/Claude_Code_Helper 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-02", "2026-12-07"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-01 3 → 2026-12-06 3（+0）
+2026-11-02 3 → 2026-12-07 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # gicait/pLitter
 
-⭐ 47 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/gicait/pLitter) · 组织维护
+⭐ 48 · Jupyter Notebook · 推送 2026-04-07 · [GitHub](https://github.com/gicait/pLitter) · 组织维护
 
 **面向街面与河流塑料垃圾检测的数据集与预训练模型项目**
 
@@ -45,12 +45,12 @@ GIC-AIT 发起的塑料垃圾识别与监测项目：提供街面级（pLitterSt
 ```mermaid
 xychart-beta
     title "gicait/pLitter 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 46, 47, 47]
+    x-axis ["2026-11-07", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 43 --> 49
+    line [44, 45, 46, 47, 48]
 ```
 
-2026-11-06 44 → 2026-12-06 47（+3）
+2026-11-07 44 → 2026-12-07 48（+4）
 
 
 ---

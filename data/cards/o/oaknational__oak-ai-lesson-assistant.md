@@ -44,12 +44,12 @@ Oak National Academy 面向教师课程规划的 AI 助手项目仓库，以 Tur
 ```mermaid
 xychart-beta
     title "oaknational/oak-ai-lesson-assistant 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-06 35 → 2026-12-06 35（+0）
+2026-11-07 35 → 2026-12-07 35（+0）
 
 
 ---

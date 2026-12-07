@@ -1,6 +1,6 @@
 # samartined/zeffin
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/samartined/zeffin) · [官网](https://github.com/samartined/zeffin/blob/main/docs/guide/README.md) · 个人维护
+⭐ 6 · Python · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/samartined/zeffin) · [官网](https://github.com/samartined/zeffin/blob/main/docs/guide/README.md) · 个人维护
 
 **让 AI agent 通过安卓手机远程操控 Flipper Zero**
 
@@ -46,12 +46,12 @@ Zeffin 在自托管 Linux 服务器上运行 agent，并把 Flipper Zero 作为�
 ```mermaid
 xychart-beta
     title "samartined/zeffin 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-20", "2026-12-06"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-11", "2026-11-20", "2026-12-07"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-11 4 → 2026-12-06 5（+1）
+2026-11-11 4 → 2026-12-07 6（+2）
 
 
 ---

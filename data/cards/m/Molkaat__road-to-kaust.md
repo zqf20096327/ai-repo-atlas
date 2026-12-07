@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Molkaat/road-to-kaust 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
+    title "Molkaat/road-to-kaust 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07"]
     y-axis "stars" 11 --> 17
-    line [12, 16]
+    line [12, 16, 16]
 ```
 
-2026-12-05 12 → 2026-12-06 16（+4）
+2026-12-05 12 → 2026-12-07 16（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Daroumm/ComfyUI-FlowLinks
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Daroumm/ComfyUI-FlowLinks) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Daroumm/ComfyUI-FlowLinks) · 个人维护 · 中文 README
 
 **为 ComfyUI 添加水管流水连线与节点荧光的前端扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Daroumm/ComfyUI-FlowLinks 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-12-07"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-26 5 → 2026-12-06 5（+0）
+2026-11-26 5 → 2026-12-07 6（+1）
 
 
 ---

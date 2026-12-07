@@ -1,6 +1,6 @@
 # ValueByte-AI/Awesome-LLM-in-Social-Science
 
-⭐ 653 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) · 组织维护 · 中文 README
+⭐ 654 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) · 组织维护 · 中文 README
 
 **为社科研究者整理 LLM 相关社科论文的清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ValueByte-AI/Awesome-LLM-in-Social-Science 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 650 --> 654
-    line [652, 653, 652, 651, 652, 653, 653]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 650 --> 655
+    line [652, 653, 652, 651, 652, 653, 654]
 ```
 
-2026-11-06 652 → 2026-12-06 653（+1）
+2026-11-07 652 → 2026-12-07 654（+2）
 
 
 ---

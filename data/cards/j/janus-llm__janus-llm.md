@@ -46,12 +46,12 @@ MITRE 维护的 Python 包与 CLI 工具（janus），用 LLM 辅助遗留系统
 ```mermaid
 xychart-beta
     title "janus-llm/janus-llm 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-06 42 → 2026-12-06 42（+0）
+2026-11-07 42 → 2026-12-07 42（+0）
 
 
 ---

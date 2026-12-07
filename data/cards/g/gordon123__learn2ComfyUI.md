@@ -1,6 +1,6 @@
 # gordon123/learn2ComfyUI
 
-⭐ 12 · Jupyter Notebook · 推送 2026-09-18 · [GitHub](https://github.com/gordon123/learn2ComfyUI) · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/gordon123/learn2ComfyUI) · 个人维护
 
 **面向新手的 ComfyUI 学习资源与自定义节点策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gordon123/learn2ComfyUI 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-06 12 → 2026-12-06 12（+0）
+2026-11-07 12 → 2026-12-07 12（+0）
 
 
 ---

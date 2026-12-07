@@ -1,6 +1,6 @@
 # MontrealAI/AGIJobsv0
 
-⭐ 69 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/MontrealAI/AGIJobsv0) · [官网](https://montrealai.github.io/AGIJobsv0/) · 组织维护
+⭐ 69 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MontrealAI/AGIJobsv0) · [官网](https://montrealai.github.io/AGIJobsv0/) · 组织维护
 
 **为 agent 任务的发布、审查与结算提供链上合约与工具集**
 
@@ -45,12 +45,12 @@ AGI Jobs v0 将任务合约、agent 网关、验证器、操作者控制台、�
 ```mermaid
 xychart-beta
     title "MontrealAI/AGIJobsv0 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-11-06 68 → 2026-12-06 69（+1）
+2026-11-07 68 → 2026-12-07 69（+1）
 
 
 ---

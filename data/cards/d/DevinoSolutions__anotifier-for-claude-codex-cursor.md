@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevinoSolutions/anotifier-for-claude-codex-cursor 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-15", "2026-12-06"]
+    title "DevinoSolutions/anotifier-for-claude-codex-cursor 星数(近 5 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-15", "2026-12-06", "2026-12-07"]
     y-axis "stars" 32 --> 38
-    line [33, 35, 36, 37]
+    line [33, 35, 36, 37, 37]
 ```
 
-2026-11-06 33 → 2026-12-06 37（+4）
+2026-11-07 33 → 2026-12-07 37（+4）
 
 
 ---

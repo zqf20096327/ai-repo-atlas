@@ -1,6 +1,6 @@
 # usalu/semio
 
-⭐ 21 · HTML · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/usalu/semio) · [官网](https://play.semio-tech.com/) · 组织维护
+⭐ 21 · HTML · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/usalu/semio) · [官网](https://play.semio-tech.com/) · 组织维护
 
 **面向建筑领域的开源设计信息系统与工具生态（Kit-of-Parts 建模）**
 
@@ -48,12 +48,12 @@ semio 是面向建筑与工程设计的 Design-Information-Modeling 生态系统
 ```mermaid
 xychart-beta
     title "usalu/semio 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-06 21 → 2026-12-06 21（+0）
+2026-11-07 21 → 2026-12-07 21（+0）
 
 
 ---

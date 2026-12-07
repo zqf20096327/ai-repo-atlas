@@ -45,12 +45,12 @@ AML（Arianna Method Language）是一门以两个 C 文件为核心的机器学
 ```mermaid
 xychart-beta
     title "ariannamethod/ariannamethod.ai 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-06 20 → 2026-12-06 20（+0）
+2026-11-07 20 → 2026-12-07 20（+0）
 
 
 ---

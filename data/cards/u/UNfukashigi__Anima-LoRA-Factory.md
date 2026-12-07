@@ -1,6 +1,6 @@
 # UNfukashigi/Anima-LoRA-Factory
 
-⭐ 90 · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/UNfukashigi/Anima-LoRA-Factory) · 个人维护
+⭐ 92 · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/UNfukashigi/Anima-LoRA-Factory) · 个人维护
 
 **无需编程知识的 Anima 扩散模型 LoRA 训练 GUI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UNfukashigi/Anima-LoRA-Factory 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-20", "2026-12-06"]
-    y-axis "stars" 83 --> 91
-    line [84, 86, 87, 88, 89, 90, 90]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-20", "2026-12-07"]
+    y-axis "stars" 83 --> 93
+    line [84, 86, 87, 88, 89, 90, 92]
 ```
 
-2026-11-06 84 → 2026-12-06 90（+6）
+2026-11-07 84 → 2026-12-07 92（+8）
 
 
 ---

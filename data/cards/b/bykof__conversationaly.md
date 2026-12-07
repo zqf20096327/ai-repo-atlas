@@ -1,6 +1,6 @@
 # bykof/conversationaly
 
-⭐ 12 · Rust · MIT · 推送 2026-08-26 · [GitHub](https://github.com/bykof/conversationaly) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-08-26 · [GitHub](https://github.com/bykof/conversationaly) · 个人维护
 
 **本地运行的 AI 会议助手：录音、实时转录与摘要不出机器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bykof/conversationaly 星数(近 4 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-19", "2026-11-21", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-19 10 → 2026-12-06 12（+2）
+2026-11-19 10 → 2026-12-07 13（+3）
 
 
 ---

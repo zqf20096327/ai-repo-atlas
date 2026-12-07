@@ -1,6 +1,6 @@
 # juemu536476849/paper-deck-pipeline
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/juemu536476849/paper-deck-pipeline) · 个人维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/juemu536476849/paper-deck-pipeline) · 个人维护 · 中文 README
 
 **给课程论文作者的一句话直出文献+论文+PPT 的流水线 skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "juemu536476849/paper-deck-pipeline 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-04", "2026-12-07"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-04 6 → 2026-12-06 6（+0）
+2026-12-04 6 → 2026-12-07 7（+1）
 
 
 ---

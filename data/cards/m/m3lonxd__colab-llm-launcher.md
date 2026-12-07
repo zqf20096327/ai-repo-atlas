@@ -41,6 +41,18 @@
 > L35:  - Reads the VM's CUDA `compute_cap` (`sm_80`, `sm_89`, `sm_120`) and builds `mw00/project-maya` targeting that exa
 > L39: 4. **Detached Local SSH Tunnel (`tunnel.sh`):** Establishes `127.0.0.1:18100 -> 127.0.0.1:8090` over `colab ssh --p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "m3lonxd/colab-llm-launcher 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e1ef8ee0637a` · [字段定义](../../DATASET.md)*

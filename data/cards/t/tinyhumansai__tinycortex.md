@@ -1,6 +1,6 @@
 # tinyhumansai/tinycortex
 
-⭐ 272 · Rust · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/tinyhumansai/tinycortex) · [官网](https://tinyhumans.gitbook.io/neocortex/) · 组织维护
+⭐ 273 · Rust · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/tinyhumansai/tinycortex) · [官网](https://tinyhumans.gitbook.io/neocortex/) · 组织维护
 
 **给 agent 开发者的本地优先 AI 记忆引擎 Rust 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tinyhumansai/tinycortex 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 263 --> 273
-    line [264, 269, 270, 272, 272]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 263 --> 274
+    line [264, 269, 270, 272, 273]
 ```
 
-2026-11-06 264 → 2026-12-06 272（+8）
+2026-11-07 264 → 2026-12-07 273（+9）
 
 
 ---

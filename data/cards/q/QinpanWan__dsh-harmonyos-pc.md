@@ -1,6 +1,6 @@
 # QinpanWan/dsh-harmonyos-pc
 
-⭐ 46 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/QinpanWan/dsh-harmonyos-pc) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/QinpanWan/dsh-harmonyos-pc) · 个人维护 · 中文 README
 
 **让 DeepSeek Harness 在鸿蒙桌面/平板设备运行的适配方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QinpanWan/dsh-harmonyos-pc 星数(近 9 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 31 --> 47
-    line [32, 39, 40, 41, 43, 44, 45, 46, 46]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 31 --> 49
+    line [32, 39, 40, 41, 43, 44, 45, 46, 48]
 ```
 
-2026-11-06 32 → 2026-12-06 46（+14）
+2026-11-07 32 → 2026-12-07 48（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # openhackathons-org/End-to-End-AI-for-Science
 
-⭐ 286 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/openhackathons-org/End-to-End-AI-for-Science) · 组织维护
+⭐ 287 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/openhackathons-org/End-to-End-AI-for-Science) · 组织维护
 
 **面向科研人员的端到端 AI for Science 训练营教材（NVIDIA PhysicsNeMo）**
 
@@ -45,12 +45,12 @@ OpenHackathons 发布的 Bootcamp 教材仓库：以 NVIDIA PhysicsNeMo 框架�
 ```mermaid
 xychart-beta
     title "openhackathons-org/End-to-End-AI-for-Science 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 267 --> 287
-    line [268, 282, 283, 284, 285, 286, 286]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 267 --> 288
+    line [268, 282, 283, 284, 285, 286, 287]
 ```
 
-2026-11-06 268 → 2026-12-06 286（+18）
+2026-11-07 268 → 2026-12-07 287（+19）
 
 
 ---

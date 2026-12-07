@@ -1,6 +1,6 @@
 # aaron888hacker/-yolov8-
 
-⭐ 95 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aaron888hacker/-yolov8-) · [官网](https://aaron888hacker.github.io/-yolov8-/) · 个人维护 · 中文 README
+⭐ 96 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aaron888hacker/-yolov8-) · [官网](https://aaron888hacker.github.io/-yolov8-/) · 个人维护 · 中文 README
 
 **基于 YOLOv8-Pose 的坐姿检测 GUI，识别低头驼背等坐姿**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aaron888hacker/-yolov8- 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 84 --> 97
-    line [85, 89, 91, 94, 96, 95, 95]
+    line [85, 89, 91, 94, 96, 95, 96]
 ```
 
-2026-11-29 85 → 2026-12-06 95（+10）
+2026-11-29 85 → 2026-12-07 96（+11）
 
 
 ---

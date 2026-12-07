@@ -1,6 +1,6 @@
 # dgesteves/ondocs
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dgesteves/ondocs) · [官网](https://ondocs.vercel.app) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dgesteves/ondocs) · [官网](https://ondocs.vercel.app) · 个人维护
 
 **给自有文档站加带引用的 Ask AI 与 MCP 服务，自托管**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dgesteves/ondocs 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-25", "2026-12-07"]
     y-axis "stars" 10 --> 15
     line [14, 11, 13, 13]
 ```
 
-2026-11-06 14 → 2026-12-06 13（-1）
+2026-11-07 14 → 2026-12-07 13（-1）
 
 
 ---

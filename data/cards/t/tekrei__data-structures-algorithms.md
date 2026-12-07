@@ -40,6 +40,18 @@
 > L3: Implementations and small demonstrations of data structures and algorithms in
 > L13: > These examples are intended for learning and experimentation; they are not
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tekrei/data-structures-algorithms 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-06 13 → 2026-12-07 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2cc4dd99558a` · [字段定义](../../DATASET.md)*

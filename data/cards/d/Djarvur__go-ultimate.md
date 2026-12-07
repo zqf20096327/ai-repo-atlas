@@ -1,6 +1,6 @@
 # Djarvur/go-ultimate
 
-⭐ 33 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Djarvur/go-ultimate) · [官网](https://github.com/Djarvur/cc-mplace) · 个人维护
+⭐ 33 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Djarvur/go-ultimate) · [官网](https://github.com/Djarvur/cc-mplace) · 个人维护
 
 **面向多家 agent 宿主的 Go 编程技能包：路由 Go 任务到架构与规范**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Djarvur/go-ultimate 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-27", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-27", "2026-12-03", "2026-12-07"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-06 31 → 2026-12-06 33（+2）
+2026-11-07 31 → 2026-12-07 33（+2）
 
 
 ---

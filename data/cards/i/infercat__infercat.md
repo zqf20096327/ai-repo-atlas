@@ -1,6 +1,6 @@
 # infercat/infercat
 
-⭐ 11 · Go · MIT · 推送 2026-09-28 · [GitHub](https://github.com/infercat/infercat) · 组织维护 · 中文 README
+⭐ 12 · Go · MIT · 推送 2026-09-28 · [GitHub](https://github.com/infercat/infercat) · 组织维护 · 中文 README
 
 **把本机推理服务器通过邀请码分享给朋友浏览器对话的网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "infercat/infercat 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-06 11 → 2026-12-06 11（+0）
+2026-11-07 11 → 2026-12-07 12（+1）
 
 
 ---

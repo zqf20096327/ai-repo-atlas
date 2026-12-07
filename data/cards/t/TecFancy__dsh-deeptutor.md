@@ -1,6 +1,6 @@
 # TecFancy/dsh-deeptutor
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/TecFancy/dsh-deeptutor) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/TecFancy/dsh-deeptutor) · 个人维护
 
 **把 DeepTutor 辅导能力接入 agent 的插件：讲解、自测、RAG**
 
@@ -46,12 +46,12 @@ DeepSeek Harness (dsh) 与 Claude Code 的学习辅助扩展，通过四个 agen
 ```mermaid
 xychart-beta
     title "TecFancy/dsh-deeptutor 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-06"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 13, 14, 14]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-07"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 13, 14, 15]
 ```
 
-2026-11-08 10 → 2026-12-06 14（+4）
+2026-11-08 10 → 2026-12-07 15（+5）
 
 
 ---

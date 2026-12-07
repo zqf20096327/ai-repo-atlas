@@ -1,6 +1,6 @@
 # metal-rl/MetalRL
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/metal-rl/MetalRL) · 组织维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/metal-rl/MetalRL) · 组织维护 · 中文 README
 
 **在 Apple Silicon 上做全参数 RLVR 后训练的框架**
 
@@ -39,6 +39,18 @@
 
 > L12: **MetalRL** is an open-source **RLVR (Reinforcement Learning with Verifiable Rewards)** training framework designed
 > L50: Requires macOS on Apple Silicon, Python 3.11–3.13, and uv.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "metal-rl/MetalRL 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 12 --> 21
+    line [13, 20]
+```
+
+2026-12-06 13 → 2026-12-07 20（+7）
 
 
 ---

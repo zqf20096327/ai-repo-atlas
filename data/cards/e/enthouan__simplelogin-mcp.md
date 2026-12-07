@@ -1,6 +1,6 @@
 # enthouan/simplelogin-mcp
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/enthouan/simplelogin-mcp) · [官网](https://simplelogin-mcp.com) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/enthouan/simplelogin-mcp) · [官网](https://simplelogin-mcp.com) · 个人维护
 
 **面向 SimpleLogin 用户的自托管 MCP 服务器：用 AI 客户端管理邮件别名**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "enthouan/simplelogin-mcp 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-11-15", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-13", "2026-11-15", "2026-12-03", "2026-12-07"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 17, 17]
 ```
 
-2026-11-06 16 → 2026-12-06 17（+1）
+2026-11-07 16 → 2026-12-07 17（+1）
 
 
 ---

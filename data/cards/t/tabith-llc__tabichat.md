@@ -1,6 +1,6 @@
 # tabith-llc/tabichat
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/tabith-llc/tabichat) · [官网](https://tabichat.dev/) · 组织维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/tabith-llc/tabichat) · [官网](https://tabichat.dev/) · 组织维护
 
 **自托管 MQTT 聊天室：让人与 LLM agent 会话同处一室协作**
 
@@ -40,6 +40,18 @@
 > L7: > **pi is the ONLY supported agent harness.** The agent side is a pi
 > L11: A shared MQTT chat room where a human and LLM agents talk to each other.
 > L36: - A lead agent can be configured, allowing it to coordinate group effort and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tabith-llc/tabichat 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

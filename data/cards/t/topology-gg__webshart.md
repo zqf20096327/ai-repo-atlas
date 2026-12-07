@@ -1,6 +1,6 @@
 # topology-gg/webshart
 
-⭐ 11 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/topology-gg/webshart) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-11-03 · [GitHub](https://github.com/topology-gg/webshart) · 组织维护
 
 **面向 webdataset tar 分片的快速读取器与数据加载器**
 
@@ -47,12 +47,12 @@ Rust 核心加 Python 绑定的 webdataset tar 分片读取库：通过为每个
 ```mermaid
 xychart-beta
     title "topology-gg/webshart 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-11-16", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 10 --> 17
-    line [16, 13, 12, 11, 11]
+    x-axis ["2026-11-07", "2026-11-13", "2026-11-16", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 9 --> 17
+    line [16, 13, 12, 11, 10]
 ```
 
-2026-11-06 16 → 2026-12-06 11（-5）
+2026-11-07 16 → 2026-12-07 10（-6）
 
 
 ---

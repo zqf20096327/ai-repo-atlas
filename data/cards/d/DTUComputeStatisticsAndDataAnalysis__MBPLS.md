@@ -46,12 +46,12 @@ Python 包，用于单变量或多变量结果的多块偏最小二乘（PLS/MB-
 ```mermaid
 xychart-beta
     title "DTUComputeStatisticsAndDataAnalysis/MBPLS 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-07"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-04 33 → 2026-12-06 33（+0）
+2026-12-04 33 → 2026-12-07 33（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: 供 AI Agent 使用的个人知识库底座：内容类型目录、原件保护、来源追溯，以及 11 个记录、查询、采集、分析和信息维护 Skill。支持飞书录音同步；会议、交流与授课使用统一入库入口。
 > L9: 基础脚本需要 Python 3.10+。先把本项目作为 Agent 工作目录，读取 AGENTS.md，让 Agent 按需调用 Skill 路由。不需要复制到全局 Skills 目录。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jinchenma94/jinchenma-knowledge-base 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
+```
+
+2026-12-06 59 → 2026-12-07 59（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `fde7c1f305d5` · [字段定义](../../DATASET.md)*

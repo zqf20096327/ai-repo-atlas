@@ -1,6 +1,6 @@
 # esanmohammad/Anvil
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/esanmohammad/Anvil) · [官网](https://drive.google.com/file/d/1IHTQiLEQ4tulpdbUzI2iD5dmy82jBK-m/view?usp=sharing) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/esanmohammad/Anvil) · [官网](https://drive.google.com/file/d/1IHTQiLEQ4tulpdbUzI2iD5dmy82jBK-m/view?usp=sharing) · 个人维护
 
 **自托管的开源 AI 编码 agent：按阶段混用多家模型交付功能流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "esanmohammad/Anvil 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-26", "2026-12-07"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-06 20 → 2026-12-06 21（+1）
+2026-11-07 20 → 2026-12-07 21（+1）
 
 
 ---

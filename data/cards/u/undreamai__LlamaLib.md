@@ -1,6 +1,6 @@
 # undreamai/LlamaLib
 
-⭐ 73 · C++ · Apache-2.0 · 推送 2026-03-08 · [GitHub](https://github.com/undreamai/LlamaLib) · [官网](https://undream.ai) · 组织维护
+⭐ 72 · C++ · Apache-2.0 · 推送 2026-03-08 · [GitHub](https://github.com/undreamai/LlamaLib) · [官网](https://undream.ai) · 组织维护
 
 **跨平台高级 C++/C# LLM 运行库：PC、移动与 VR 头显上本地运行大模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "undreamai/LlamaLib 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    title "undreamai/LlamaLib 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
     y-axis "stars" 70 --> 75
-    line [71, 74, 73]
+    line [71, 74, 73, 72]
 ```
 
-2026-11-06 71 → 2026-12-06 73（+2）
+2026-11-07 71 → 2026-12-07 72（+1）
 
 
 ---

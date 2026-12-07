@@ -1,6 +1,6 @@
 # KlaraGraff/lantern
 
-⭐ 13 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KlaraGraff/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给语言学习者的 AI 阅读器：解释带上下文、引用回原文**
 
@@ -11,7 +11,7 @@ macOS/Windows 桌面电子书阅读器，本地优先，使用用户自备的 AI
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

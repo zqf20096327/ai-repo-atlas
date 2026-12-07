@@ -1,6 +1,6 @@
 # Balaji-Kartheek/DeepFake_Detection
 
-⭐ 72 · Jupyter Notebook · 推送 2025-12-10 · [GitHub](https://github.com/Balaji-Kartheek/DeepFake_Detection) · [官网](https://github.com/Balaji-Kartheek/DeepFake_Detection/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测视频真伪的深度学习项目：CNN+GRU 分类 Real/Fake**
 

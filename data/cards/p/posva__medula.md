@@ -1,6 +1,6 @@
 # posva/medula
 
-⭐ 130 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/posva/medula) · 个人维护
+⭐ 131 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/posva/medula) · 个人维护
 
 **让编码 agent 通过 MCP 检查和修改运行中 Web 应用状态的 devtools**
 
@@ -46,12 +46,12 @@ Medula 是一套 headless 开发者工具，通过 devframe hub 与 MCP 协议�
 ```mermaid
 xychart-beta
     title "posva/medula 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-29", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 124 --> 131
-    line [125, 126, 127, 128, 129, 130, 130]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-29", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 124 --> 132
+    line [125, 126, 127, 128, 129, 130, 131]
 ```
 
-2026-11-06 125 → 2026-12-06 130（+5）
+2026-11-07 125 → 2026-12-07 131（+6）
 
 
 ---

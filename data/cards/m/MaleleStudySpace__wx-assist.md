@@ -1,6 +1,6 @@
 # MaleleStudySpace/wx-assist
 
-⭐ 147 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/MaleleStudySpace/wx-assist) · [官网](https://wx-assist-landing.onrender.com/) · 个人维护 · 中文 README
+⭐ 146 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/MaleleStudySpace/wx-assist) · [官网](https://wx-assist-landing.onrender.com/) · 个人维护 · 中文 README
 
 **本地运行的微信 AI 助手：群摘要、关键词提醒、收藏/朋友圈管理**
 
@@ -46,12 +46,12 @@ Windows 桌面应用「摘星」，围绕微信消息处理：关键词命中即
 ```mermaid
 xychart-beta
     title "MaleleStudySpace/wx-assist 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07"]
     y-axis "stars" 125 --> 149
-    line [127, 140, 141, 142, 143, 144, 145, 146, 147, 147]
+    line [127, 140, 141, 142, 143, 144, 145, 146, 147, 146]
 ```
 
-2026-11-06 127 → 2026-12-06 147（+20）
+2026-11-07 127 → 2026-12-07 146（+19）
 
 
 ---

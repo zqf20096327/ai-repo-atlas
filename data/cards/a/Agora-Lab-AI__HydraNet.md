@@ -1,6 +1,6 @@
 # Agora-Lab-AI/HydraNet
 
-⭐ 14 · Shell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Agora-Lab-AI/HydraNet) · [官网](https://agoralab.xyz) · 组织维护
+⭐ 15 · Shell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Agora-Lab-AI/HydraNet) · [官网](https://agoralab.xyz) · 组织维护
 
 **融合 MQA、MoE 与持续学习的 Transformer 架构库，面向开发者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Agora-Lab-AI/HydraNet 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-06 14 → 2026-12-06 14（+0）
+2026-11-07 14 → 2026-12-07 15（+1）
 
 
 ---

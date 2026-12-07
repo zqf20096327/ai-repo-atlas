@@ -1,6 +1,6 @@
 # opendr-eu/opendr
 
-⭐ 729 · Python · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/opendr-eu/opendr) · 组织维护
+⭐ 730 · Python · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/opendr-eu/opendr) · 组织维护
 
 **面向机器人的深度学习工具包：感知/认知/决策工具与 ROS 接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opendr-eu/opendr 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
-    y-axis "stars" 727 --> 730
-    line [728, 729, 729]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
+    y-axis "stars" 727 --> 731
+    line [728, 729, 730]
 ```
 
-2026-11-06 728 → 2026-12-06 729（+1）
+2026-11-07 728 → 2026-12-07 730（+2）
 
 
 ---

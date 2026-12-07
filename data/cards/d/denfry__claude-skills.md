@@ -1,6 +1,6 @@
 # denfry/claude-skills
 
-⭐ 10 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/denfry/claude-skills) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/denfry/claude-skills) · 个人维护
 
 **为 Claude Code 与 claude.ai 提供的 token 效率技能集**
 
@@ -39,6 +39,18 @@
 > L7: A collection of skills for Claude Code, claude.ai,
 > L25: - **The skill body** (SKILL.md) — seven sections
 > L55: ## Installing
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "denfry/claude-skills 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-06 10 → 2026-12-07 11（+1）
 
 
 ---

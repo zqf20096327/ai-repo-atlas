@@ -1,6 +1,6 @@
 # watt-mind/factory
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/watt-mind/factory) · [官网](https://watt-mind.github.io/factory/) · 组织维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/watt-mind/factory) · [官网](https://watt-mind.github.io/factory/) · 组织维护
 
 **驱动编码 Agent 的自主开发循环运行时（自改进工厂）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "watt-mind/factory 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07"]
     y-axis "stars" 18 --> 26
     line [19, 20, 21, 23, 24, 25, 25]
 ```
 
-2026-11-06 19 → 2026-12-06 25（+6）
+2026-11-07 19 → 2026-12-07 25（+6）
 
 
 ---

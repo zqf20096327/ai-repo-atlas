@@ -1,6 +1,6 @@
 # daniel3303/McpManager
 
-⭐ 19 · C# · MIT · 推送 2026-08-13 · [GitHub](https://github.com/daniel3303/McpManager) · 个人维护
+⭐ 20 · C# · MIT · 推送 2026-08-13 · [GitHub](https://github.com/daniel3303/McpManager) · 个人维护
 
 **自托管的 MCP 代理与聚合平台，多服务器统一单一端点**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "daniel3303/McpManager 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-07", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-06 18 → 2026-12-06 19（+1）
+2026-11-07 18 → 2026-12-07 20（+2）
 
 
 ---

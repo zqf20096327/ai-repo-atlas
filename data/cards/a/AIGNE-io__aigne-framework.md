@@ -1,6 +1,6 @@
 # AIGNE-io/aigne-framework
 
-⭐ 368 · TypeScript · NOASSERTION · 推送 2026-01-25 · [GitHub](https://github.com/AIGNE-io/aigne-framework) · [官网](https://aigne.io/framework) · 组织维护
+⭐ 369 · TypeScript · NOASSERTION · 推送 2026-01-25 · [GitHub](https://github.com/AIGNE-io/aigne-framework) · [官网](https://aigne.io/framework) · 组织维护
 
 **TypeScript 函数式 AI Agent 开发框架，用于构建 LLM 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AIGNE-io/aigne-framework 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-07"]
     y-axis "stars" 367 --> 371
-    line [369, 370, 369, 368, 368]
+    line [369, 370, 369, 368, 369]
 ```
 
-2026-11-06 369 → 2026-12-06 368（-1）
+2026-11-07 369 → 2026-12-07 369（+0）
 
 
 ---

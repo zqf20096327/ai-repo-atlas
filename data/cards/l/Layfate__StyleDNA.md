@@ -1,6 +1,6 @@
 # Layfate/StyleDNA
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Layfate/StyleDNA) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Layfate/StyleDNA) · 个人维护
 
 **把参考图分析为可复用 AI 风格技能的本地桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Layfate/StyleDNA 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-16", "2026-11-25", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-16 3 → 2026-12-06 5（+2）
+2026-11-16 3 → 2026-12-07 6（+3）
 
 
 ---

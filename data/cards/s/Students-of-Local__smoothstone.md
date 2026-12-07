@@ -1,6 +1,6 @@
 # Students-of-Local/smoothstone
 
-⭐ 83 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Students-of-Local/smoothstone) · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Students-of-Local/smoothstone) · 个人维护
 
 **让本地小模型生成可打印 3D 零件的技能与 CLI**
 
@@ -46,12 +46,12 @@ smoothstone 由技能（skill）与命令行工具 stone 组成：小模型不�
 ```mermaid
 xychart-beta
     title "Students-of-Local/smoothstone 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 81 --> 85
+    line [82, 83, 84]
 ```
 
-2026-11-26 82 → 2026-12-06 83（+1）
+2026-11-26 82 → 2026-12-07 84（+2）
 
 
 ---

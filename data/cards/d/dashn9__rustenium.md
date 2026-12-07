@@ -1,6 +1,6 @@
 # dashn9/rustenium
 
-⭐ 28 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/dashn9/rustenium) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dashn9/rustenium) · 个人维护
 
 **Rust 多协议浏览器自动化库：同时支持 WebDriver BiDi 与 CDP**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dashn9/rustenium 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
     y-axis "stars" 24 --> 29
     line [25, 27, 28, 28]
 ```
 
-2026-11-06 25 → 2026-12-06 28（+3）
+2026-11-07 25 → 2026-12-07 28（+3）
 
 
 ---

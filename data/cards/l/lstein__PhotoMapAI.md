@@ -1,6 +1,6 @@
 # lstein/PhotoMapAI
 
-⭐ 93 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lstein/PhotoMapAI) · [官网](https://lstein.github.io/PhotoMapAI/) · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lstein/PhotoMapAI) · [官网](https://lstein.github.io/PhotoMapAI/) · 个人维护 · 中文 README
 
 **本地照片收藏的 AI 语义地图浏览器与相似度搜索工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lstein/PhotoMapAI 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-11", "2026-11-13", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-11", "2026-11-13", "2026-12-04", "2026-12-07"]
     y-axis "stars" 88 --> 94
     line [89, 90, 91, 92, 93, 93]
 ```
 
-2026-11-06 89 → 2026-12-06 93（+4）
+2026-11-07 89 → 2026-12-07 93（+4）
 
 
 ---

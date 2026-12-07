@@ -1,6 +1,6 @@
 # friedrichor/Awesome-Multimodal-Papers
 
-⭐ 349 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/friedrichor/Awesome-Multimodal-Papers) · [官网](https://friedrichor.github.io/Awesome-Multimodal-Papers/) · 个人维护
+⭐ 350 · MIT · 推送 2026-11-18 · [GitHub](https://github.com/friedrichor/Awesome-Multimodal-Papers) · [官网](https://friedrichor.github.io/Awesome-Multimodal-Papers/) · 个人维护
 
 **多模态研究论文策展清单：供研究者追踪文献**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "friedrichor/Awesome-Multimodal-Papers 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 345 --> 350
-    line [346, 348, 349, 349]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 345 --> 351
+    line [346, 348, 349, 350]
 ```
 
-2026-11-06 346 → 2026-12-06 349（+3）
+2026-11-07 346 → 2026-12-07 350（+4）
 
 
 ---

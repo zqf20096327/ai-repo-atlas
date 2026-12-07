@@ -1,6 +1,6 @@
 # leopu00/job-hunter-team
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/leopu00/job-hunter-team) · [官网](https://jobhunterteam.ai) · 个人维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/leopu00/job-hunter-team) · [官网](https://jobhunterteam.ai) · 个人维护
 
 **自托管的 AI agent 求职团队：从职位发现到定制 CV 全流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leopu00/job-hunter-team 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-02", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-02", "2026-12-05", "2026-12-07"]
     y-axis "stars" 51 --> 56
     line [52, 53, 54, 55, 55]
 ```
 
-2026-11-06 52 → 2026-12-06 55（+3）
+2026-11-07 52 → 2026-12-07 55（+3）
 
 
 ---

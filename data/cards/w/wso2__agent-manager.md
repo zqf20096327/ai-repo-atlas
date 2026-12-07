@@ -1,6 +1,6 @@
 # wso2/agent-manager
 
-⭐ 122 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/wso2/agent-manager) · [官网](https://wso2.github.io/agent-manager/) · 组织维护
+⭐ 122 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/wso2/agent-manager) · [官网](https://wso2.github.io/agent-manager/) · 组织维护
 
 **企业级 AI Agent 部署治理控制平面**
 
@@ -46,12 +46,12 @@ WSO2 Agent Manager 是面向企业的开源控制平面，用于部署、管理�
 ```mermaid
 xychart-beta
     title "wso2/agent-manager 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-28", "2026-12-05", "2026-12-07"]
     y-axis "stars" 110 --> 123
     line [111, 116, 117, 119, 120, 121, 122, 122]
 ```
 
-2026-11-06 111 → 2026-12-06 122（+11）
+2026-11-07 111 → 2026-12-07 122（+11）
 
 
 ---

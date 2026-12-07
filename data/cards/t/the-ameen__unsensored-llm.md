@@ -1,6 +1,6 @@
 # the-ameen/unsensored-llm
 
-⭐ 17 · HTML · GPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/the-ameen/unsensored-llm) · 个人维护
+⭐ 18 · HTML · GPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/the-ameen/unsensored-llm) · 个人维护
 
 **便携式本地 LLM 聊天环境：免安装、离线运行于硬盘或 U 盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "the-ameen/unsensored-llm 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 9 --> 18
-    line [10, 14, 15, 16, 17, 17]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 9 --> 19
+    line [10, 14, 15, 16, 17, 18]
 ```
 
-2026-11-06 10 → 2026-12-06 17（+7）
+2026-11-07 10 → 2026-12-07 18（+8）
 
 
 ---

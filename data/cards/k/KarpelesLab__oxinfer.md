@@ -1,6 +1,6 @@
 # KarpelesLab/oxinfer
 
-⭐ 7 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/KarpelesLab/oxinfer) · [官网](https://karpeleslab.github.io/oxinfer/) · 组织维护
+⭐ 7 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KarpelesLab/oxinfer) · [官网](https://karpeleslab.github.io/oxinfer/) · 组织维护
 
 **纯 Rust 本地推理引擎：在任意设备上运行语言/视觉/图像/语音/嵌入模型**
 
@@ -47,12 +47,12 @@ oxinfer 用纯 Rust 实现本地推理，无需 BLAS 或机器学习框架，直
 ```mermaid
 xychart-beta
     title "KarpelesLab/oxinfer 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 2 --> 8
     line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-11-26 3 → 2026-12-06 7（+4）
+2026-11-26 3 → 2026-12-07 7（+4）
 
 
 ---

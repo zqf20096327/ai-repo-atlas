@@ -44,12 +44,12 @@ Hugging Face 官方维护的 Inference Endpoints 产品文档仓库：用 doc-bu
 ```mermaid
 xychart-beta
     title "huggingface/hf-endpoints-documentation 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-06 27 → 2026-12-06 27（+0）
+2026-11-07 27 → 2026-12-07 27（+0）
 
 
 ---

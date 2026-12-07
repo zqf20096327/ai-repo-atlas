@@ -1,6 +1,6 @@
 # PushkarDesai-06/LearnPath
 
-⭐ 13 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/PushkarDesai-06/LearnPath) · [官网](https://learnpathxyz.vercel.app) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/PushkarDesai-06/LearnPath) · [官网](https://learnpathxyz.vercel.app) · 个人维护
 
 **为学习者生成并动态调整个性化课程路径的 AI 学习平台**
 
@@ -40,6 +40,18 @@
 > L3: **An adaptive learning platform that builds a curriculum around what you already know — and rebuilds it as you learn
 > L20: |Authoring questions, lessons, explanations, tutoring|**LLM**|`lib/ai/agents/*`|
 > L22: |Mastery, ordering, gating, what comes next|**Deterministic code**|`lib/domain/*`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PushkarDesai-06/LearnPath 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-06 13 → 2026-12-07 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bitrouter/bitrouter
 
-⭐ 243 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
+⭐ 243 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
 
 **本地部署的 LLM 网关：为 agent 工作负载提供可审计的模型路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bitrouter/bitrouter 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-07"]
     y-axis "stars" 234 --> 244
     line [235, 239, 240, 242, 243, 243]
 ```
 
-2026-11-06 235 → 2026-12-06 243（+8）
+2026-11-07 235 → 2026-12-07 243（+8）
 
 
 ---

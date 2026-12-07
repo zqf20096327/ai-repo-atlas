@@ -1,6 +1,6 @@
 # templetongroup/radiant
 
-⭐ 120 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/templetongroup/radiant) · [官网](https://templetongroup.dev/showcase/radiant/) · 组织维护
+⭐ 121 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/templetongroup/radiant) · [官网](https://templetongroup.dev/showcase/radiant/) · 组织维护
 
 **Mac 本地编程 Agent 桌面应用：云/本地模型统一对话与终端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "templetongroup/radiant 星数(近 10 点)"
-    x-axis ["2026-11-06", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 115 --> 121
-    line [116, 117, 118, 117, 118, 119, 118, 119, 120, 120]
+    x-axis ["2026-11-07", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 115 --> 122
+    line [116, 117, 118, 117, 118, 119, 118, 119, 120, 121]
 ```
 
-2026-11-06 116 → 2026-12-06 120（+4）
+2026-11-07 116 → 2026-12-07 121（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kreuzhofen/hk-npu-studio
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Kreuzhofen/hk-npu-studio) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Kreuzhofen/hk-npu-studio) · 个人维护
 
 **Snapdragon PC 上本地 NPU 图像生成桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kreuzhofen/hk-npu-studio 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-13", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-13", "2026-11-26", "2026-12-07"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    line [17, 18, 19, 20, 19]
 ```
 
-2026-11-06 17 → 2026-12-06 20（+3）
+2026-11-07 17 → 2026-12-07 19（+2）
 
 
 ---

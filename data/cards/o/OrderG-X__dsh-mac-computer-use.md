@@ -1,6 +1,6 @@
 # OrderG-X/dsh-mac-computer-use
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/OrderG-X/dsh-mac-computer-use) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/OrderG-X/dsh-mac-computer-use) · 个人维护 · 中文 README
 
 **DSH 插件：让模型看屏幕截图操作 Mac 桌面**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的 macOS computer use 插件，通过 11 个 desktop_*
 ```mermaid
 xychart-beta
     title "OrderG-X/dsh-mac-computer-use 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-07"]
     y-axis "stars" 3 --> 13
     line [4, 9, 11, 12, 12]
 ```
 
-2026-11-06 4 → 2026-12-06 12（+8）
+2026-11-07 4 → 2026-12-07 12（+8）
 
 
 ---

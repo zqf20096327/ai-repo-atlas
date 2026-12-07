@@ -1,6 +1,6 @@
 # kumarjayaranga/Agent-Pepa
 
-⭐ 10 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/kumarjayaranga/Agent-Pepa) · 个人维护
+⭐ 11 · HTML · 推送 2026-12-04 · [GitHub](https://github.com/kumarjayaranga/Agent-Pepa) · 个人维护
 
 **个人 AI 助手运行舱：在自家 PC 上以复古控制台运行 Claude Code**
 
@@ -47,12 +47,12 @@ fan-made 的个人项目，把 Linux（Windows 下经 WSL2）机器变成动画�
 ```mermaid
 xychart-beta
     title "kumarjayaranga/Agent-Pepa 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-06"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-05", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-05 10 → 2026-12-06 10（+0）
+2026-12-05 10 → 2026-12-07 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # josephsenior/Grinta-Coding-Agent
 
-⭐ 34 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/josephsenior/Grinta-Coding-Agent) · [官网](https://josephsenior.github.io/Grinta-Coding-Agent/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/josephsenior/Grinta-Coding-Agent) · [官网](https://josephsenior.github.io/Grinta-Coding-Agent/) · 个人维护
 
 **本地优先的自主编码代理，端到端完成长周期软件任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "josephsenior/Grinta-Coding-Agent 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-15", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-15", "2026-12-03", "2026-12-07"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-06 32 → 2026-12-06 34（+2）
+2026-11-07 32 → 2026-12-07 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # hosseinmoein/DataFrame
 
-⭐ 2,996 · C++ · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/hosseinmoein/DataFrame) · [官网](https://hosseinmoein.github.io/DataFrame/) · 个人维护
+⭐ 2,997 · C++ · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/hosseinmoein/DataFrame) · [官网](https://hosseinmoein.github.io/DataFrame/) · 个人维护
 
 **C++ 数据分析库：供量化/数据科学场景做统计与表格计算**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hosseinmoein/DataFrame 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 2991 --> 3000
-    line [2992, 2999, 2998, 2996, 2997, 2998, 2996, 2996]
+    line [2992, 2999, 2998, 2996, 2997, 2998, 2996, 2997]
 ```
 
-2026-11-06 2,992 → 2026-12-06 2,996（+4）
+2026-11-07 2,992 → 2026-12-07 2,997（+5）
 
 
 ---

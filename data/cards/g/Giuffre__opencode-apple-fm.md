@@ -1,6 +1,6 @@
 # Giuffre/opencode-apple-fm
 
-⭐ 14 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Giuffre/opencode-apple-fm) · 个人维护
+⭐ 23 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Giuffre/opencode-apple-fm) · 个人维护
 
 **让 OpenCode 使用 macOS 内置 AFM 本地模型的适配插件**
 
@@ -38,6 +38,18 @@
 
 > L6: A distributable setup for using the **Foundation Model built into macOS 27** inside OpenCode as an OpenAI-compatible
 > L36: The tool schemas sent by OpenCode are not compatible with AFM: they contain the JSON Schema keyword `pattern` (in t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Giuffre/opencode-apple-fm 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 13 --> 24
+    line [14, 23]
+```
+
+2026-12-06 14 → 2026-12-07 23（+9）
 
 
 ---

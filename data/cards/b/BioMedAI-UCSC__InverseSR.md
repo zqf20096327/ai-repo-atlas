@@ -45,12 +45,12 @@ MICCAI 2023 Early Accept 论文 InverseSR 的 PyTorch 官方实现：利用预�
 ```mermaid
 xychart-beta
     title "BioMedAI-UCSC/InverseSR 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-05", "2026-12-07"]
     y-axis "stars" 76 --> 79
     line [77, 78, 78]
 ```
 
-2026-11-06 77 → 2026-12-06 78（+1）
+2026-11-07 77 → 2026-12-07 78（+1）
 
 
 ---

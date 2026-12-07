@@ -1,6 +1,6 @@
 # JoseEstevez520/curio
 
-⭐ 10 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/JoseEstevez520/curio) · [官网](https://curio-landing-phi.vercel.app) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/JoseEstevez520/curio) · [官网](https://curio-landing-phi.vercel.app) · 个人维护
 
 **本地阅读伴侣：点击文中词汇即就地上下文解释**
 
@@ -39,6 +39,18 @@
 
 > L9: **Curio** is a reading companion. Read a reply from an LLM (or paste any article), click a word — or select a phrase
 > L50: |**Pluggable brain**|Local **Ollama** or any **OpenAI-compatible** API with your own key (Groq, OpenRouter, LocalAI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JoseEstevez520/curio 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-06 10 → 2026-12-07 11（+1）
 
 
 ---

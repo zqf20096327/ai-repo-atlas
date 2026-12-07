@@ -41,6 +41,18 @@
 > L6: Inhouse downloads your mail to a local database, asks a small local model a
 > L13: Your mail is read from Gmail and stays on your computer. No mail text is sent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ziv/inhouse 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-06 4 → 2026-12-07 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `94c27d48631f` · [字段定义](../../DATASET.md)*

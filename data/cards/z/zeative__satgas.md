@@ -1,6 +1,6 @@
 # zeative/satgas
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/zeative/satgas) · [官网](https://satgas.kejaa.id) · 组织维护 · 中文 README
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/zeative/satgas) · [官网](https://satgas.kejaa.id) · 组织维护 · 中文 README
 
 **自托管画布，让 Claude Code/Codex 代理组队协作完成任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeative/satgas 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-21", "2026-12-06"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-12", "2026-11-21", "2026-12-07"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-12 3 → 2026-12-06 4（+1）
+2026-11-12 3 → 2026-12-07 5（+2）
 
 
 ---

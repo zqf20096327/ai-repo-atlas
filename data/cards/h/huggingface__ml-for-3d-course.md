@@ -43,12 +43,12 @@ Hugging Face 维护的 Machine Learning for 3D Course 课程文件仓库，作�
 ```mermaid
 xychart-beta
     title "huggingface/ml-for-3d-course 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-30", "2026-12-07"]
     y-axis "stars" 185 --> 188
     line [186, 187, 187]
 ```
 
-2026-11-06 186 → 2026-12-06 187（+1）
+2026-11-07 186 → 2026-12-07 187（+1）
 
 
 ---

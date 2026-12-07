@@ -1,6 +1,6 @@
 # lenamonj/jeffy-loop
 
-⭐ 13 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lenamonj/jeffy-loop) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/lenamonj/jeffy-loop) · 个人维护
 
 **基于 Claude Code 的仓库找 bug、修复并验证的自动循环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lenamonj/jeffy-loop 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-12-07"]
     y-axis "stars" 9 --> 14
     line [10, 11, 13, 13]
 ```
 
-2026-11-01 10 → 2026-12-06 13（+3）
+2026-11-02 10 → 2026-12-07 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # xsg22/talktuck
 
-⭐ 6 · Swift · 推送 2026-12-01 · [GitHub](https://github.com/xsg22/talktuck) · [官网](https://xueshengguo.com/apps/talktuck/) · 个人维护 · 中文 README
+⭐ 6 · Swift · 推送 2026-12-06 · [GitHub](https://github.com/xsg22/talktuck) · [官网](https://talktuck.tech/) · 个人维护 · 中文 README
 
 **macOS 本地录音与转录工具，支持 Agent/MCP 查询定稿**
 
@@ -45,12 +45,12 @@ TalkTuck 的 macOS 原生客户端源码：支持麦克风、系统声音或双�
 ```mermaid
 xychart-beta
     title "xsg22/talktuck 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-12-07"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-08 4 → 2026-12-06 6（+2）
+2026-11-08 4 → 2026-12-07 6（+2）
 
 
 ---

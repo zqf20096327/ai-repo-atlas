@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pyramiding/llm-interview-warehouse 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-06"]
+    title "Pyramiding/llm-interview-warehouse 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-02 3 → 2026-12-06 5（+2）
+2026-12-02 3 → 2026-12-07 5（+2）
 
 
 ---

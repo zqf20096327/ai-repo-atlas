@@ -1,6 +1,6 @@
 # liyupi/niulai-video-generator
 
-⭐ 37 · TypeScript · MIT · 推送 2026-08-19 · [GitHub](https://github.com/liyupi/niulai-video-generator) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · MIT · 推送 2026-08-19 · [GitHub](https://github.com/liyupi/niulai-video-generator) · 个人维护 · 中文 README
 
 **输入小故事生成《牛来》风格 3D 抽象动画的命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/niulai-video-generator 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-20", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-20", "2026-12-07"]
     y-axis "stars" 36 --> 39
-    line [38, 37, 37]
+    line [38, 37, 38]
 ```
 
-2026-11-06 38 → 2026-12-06 37（-1）
+2026-11-07 38 → 2026-12-07 38（+0）
 
 
 ---

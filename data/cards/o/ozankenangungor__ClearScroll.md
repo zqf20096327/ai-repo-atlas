@@ -1,6 +1,6 @@
 # ozankenangungor/ClearScroll
 
-⭐ 140 · TypeScript · ISC · 推送 2026-12-05 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
+⭐ 141 · TypeScript · ISC · 推送 2026-12-05 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
 
 **浏览器扩展：在本地按语义过滤网页文本，隐私优先**
 
@@ -40,6 +40,18 @@ Chrome 扩展（Manifest V3），让用户配置不希望看到的主题（如 c
 > L11: ClearScroll helps you see less of topics you choose while browsing. A compact sentence encoder runs locally in the 
 > L34: ClearScroll uses TypeScript for the extension and Rust/Burn compiled to WebAssembly for inference. Its all-MiniLM-L
 > L43: The offscreen document shares a loaded model across tabs and isolates inference from webpage CSPs. The host uses em
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ozankenangungor/ClearScroll 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 139 --> 142
+    line [140, 141]
+```
+
+2026-12-06 140 → 2026-12-07 141（+1）
 
 
 ---

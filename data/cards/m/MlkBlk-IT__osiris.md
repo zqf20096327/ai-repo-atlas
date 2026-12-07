@@ -1,6 +1,6 @@
 # MlkBlk-IT/osiris
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MlkBlk-IT/osiris) · [官网](https://pypi.org/project/mcp-osiris/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MlkBlk-IT/osiris) · [官网](https://pypi.org/project/mcp-osiris/) · 个人维护
 
 **面向 AI agent 的缓存感知上下文引擎与状态管理 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MlkBlk-IT/osiris 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-06"]
+    x-axis ["2026-11-30", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-06 3（+0）
+2026-11-30 3 → 2026-12-07 3（+0）
 
 
 ---

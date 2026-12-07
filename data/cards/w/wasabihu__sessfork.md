@@ -1,6 +1,6 @@
 # wasabihu/sessfork
 
-⭐ 39 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
 **将 Chrome 登录会话分叉给无头 AI 浏览器的工具**
 
@@ -44,13 +44,13 @@ sessfork 将本机 Chrome/Edge/Brave/Arc 的 Cookies 与 LocalStorage 认证状�
 
 ```mermaid
 xychart-beta
-    title "wasabihu/sessfork 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06"]
+    title "wasabihu/sessfork 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 2 --> 42
-    line [5, 8, 27, 29, 34, 35, 36, 37, 38, 39]
+    line [5, 8, 27, 29, 34, 35, 36, 37, 38, 39, 39]
 ```
 
-2026-11-22 5 → 2026-12-06 39（+34）
+2026-11-22 5 → 2026-12-07 39（+34）
 
 
 ---

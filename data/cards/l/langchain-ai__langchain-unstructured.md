@@ -1,6 +1,6 @@
 # langchain-ai/langchain-unstructured
 
-⭐ 24 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langchain-ai/langchain-unstructured) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/langchain-ai/langchain-unstructured) · 组织维护
 
 **LangChain 与 Unstructured 的集成包，用于文档解析加载**
 
@@ -42,12 +42,12 @@ langchain-ai 组织下的集成仓库，包含 1 个包 langchain-unstructured�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-unstructured 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-06 24 → 2026-12-06 24（+0）
+2026-11-07 24 → 2026-12-07 24（+0）
 
 
 ---

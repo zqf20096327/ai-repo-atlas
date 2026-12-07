@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PradeepaRW/project-nova 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    title "PradeepaRW/project-nova 星数(近 3 点)"
+    x-axis ["2026-11-07", "2026-12-06", "2026-12-07"]
     y-axis "stars" 32 --> 35
-    line [34, 33]
+    line [34, 33, 33]
 ```
 
-2026-11-06 34 → 2026-12-06 33（-1）
+2026-11-07 34 → 2026-12-07 33（-1）
 
 
 ---

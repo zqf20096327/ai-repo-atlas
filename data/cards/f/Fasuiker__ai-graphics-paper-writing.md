@@ -1,6 +1,6 @@
 # Fasuiker/ai-graphics-paper-writing
 
-⭐ 13 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Fasuiker/ai-graphics-paper-writing) · 个人维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Fasuiker/ai-graphics-paper-writing) · 个人维护 · 中文 README
 
 **面向 AI/图形学论文写作的可填写模板与论证链 Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fasuiker/ai-graphics-paper-writing 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-13", "2026-12-06"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-07", "2026-11-13", "2026-12-07"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-06 12 → 2026-12-06 13（+1）
+2026-11-07 12 → 2026-12-07 14（+2）
 
 
 ---

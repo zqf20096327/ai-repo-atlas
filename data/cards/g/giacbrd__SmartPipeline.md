@@ -45,12 +45,12 @@ Python 数据流水线框架：将每个任务封装为 pipeline stage，按生�
 ```mermaid
 xychart-beta
     title "giacbrd/SmartPipeline 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-06"]
+    x-axis ["2026-11-13", "2026-12-07"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-13 28 → 2026-12-06 28（+0）
+2026-11-13 28 → 2026-12-07 28（+0）
 
 
 ---

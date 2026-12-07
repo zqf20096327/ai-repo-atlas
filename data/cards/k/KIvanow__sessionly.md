@@ -1,6 +1,6 @@
 # KIvanow/sessionly
 
-⭐ 188 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/KIvanow/sessionly) · [官网](https://sessionly.dev) · 组织维护
+⭐ 277 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/KIvanow/sessionly) · [官网](https://sessionly.dev) · 组织维护
 
 **本地记账 Claude Code/Codex/Cursor 等 Agent 会话的工具与开销**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KIvanow/sessionly 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 86 --> 198
-    line [95, 189, 188]
+    title "KIvanow/sessionly 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 77 --> 295
+    line [95, 189, 188, 277]
 ```
 
-2026-11-25 95 → 2026-12-06 188（+93）
+2026-11-25 95 → 2026-12-07 277（+182）
 
 
 ---

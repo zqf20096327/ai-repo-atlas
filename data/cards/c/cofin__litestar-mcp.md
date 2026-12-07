@@ -1,6 +1,6 @@
 # cofin/litestar-mcp
 
-⭐ 14 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/cofin/litestar-mcp) · [官网](https://cofin.github.io/litestar-mcp/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cofin/litestar-mcp) · [官网](https://cofin.github.io/litestar-mcp/) · 个人维护
 
 **把 Litestar 路由暴露为 MCP 工具/资源/提示词的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cofin/litestar-mcp 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-03", "2026-12-07"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-06 13 → 2026-12-06 14（+1）
+2026-11-07 13 → 2026-12-07 14（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L15: |**laptop**|x86_64|4–64 GB|Control center: framebuffer, NexusTerminal, Cockpit/Ollama/Stella/Max Jr. hooks|
 > L83: |5.4|**Next**|Boot from installed disk (OVMF); VirtIO-vsock → Ollama HTTP|—|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wlfogle/nexus-os 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-06 11 → 2026-12-07 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `659f8df4681b` · [字段定义](../../DATASET.md)*

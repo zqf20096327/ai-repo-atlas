@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EgeSoysal/awesome-ml-roadmap 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-07"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-03 7 → 2026-12-06 7（+0）
+2026-12-03 7 → 2026-12-07 7（+0）
 
 
 ---

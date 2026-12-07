@@ -1,6 +1,6 @@
 # BrianArfi/ai-second-brain
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/BrianArfi/ai-second-brain) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/BrianArfi/ai-second-brain) · 个人维护
 
 **个人 AI 工作操作系统：为知识工作者起草会议纪要与周报并学习修正**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BrianArfi/ai-second-brain 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-12-06"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 32]
+    x-axis ["2026-11-07", "2026-11-10", "2026-12-07"]
+    y-axis "stars" 30 --> 34
+    line [33, 32, 31]
 ```
 
-2026-11-06 33 → 2026-12-06 32（-1）
+2026-11-07 33 → 2026-12-07 31（-2）
 
 
 ---

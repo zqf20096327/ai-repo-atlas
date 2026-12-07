@@ -1,6 +1,6 @@
 # ronitgupta138/BurnRate
 
-⭐ 32 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ronitgupta138/BurnRate) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ronitgupta138/BurnRate) · 个人维护
 
 **面向 AI 编码代理的终端 HUD 反向代理：硬性预算与缓存泄漏告警**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ronitgupta138/BurnRate 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 31 --> 34
     line [33, 32, 32]
 ```
 
-2026-11-06 33 → 2026-12-06 32（-1）
+2026-11-07 33 → 2026-12-07 32（-1）
 
 
 ---

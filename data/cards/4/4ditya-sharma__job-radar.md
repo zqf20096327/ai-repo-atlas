@@ -1,6 +1,6 @@
 # 4ditya-sharma/job-radar
 
-⭐ 11 · Python · 推送 2026-12-05 · [GitHub](https://github.com/4ditya-sharma/job-radar) · [官网](https://4ditya-sharma.github.io/job-radar/) · 个人维护
+⭐ 12 · Python · 推送 2026-12-06 · [GitHub](https://github.com/4ditya-sharma/job-radar) · [官网](https://4ditya-sharma.github.io/job-radar/) · 个人维护
 
 **面向印度/远程应届生的每日技术职位聚合清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "4ditya-sharma/job-radar 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-06"]
-    y-axis "stars" 8 --> 12
-    line [9, 11, 11]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-07"]
+    y-axis "stars" 8 --> 13
+    line [9, 11, 12]
 ```
 
-2026-11-29 9 → 2026-12-06 11（+2）
+2026-11-29 9 → 2026-12-07 12（+3）
 
 
 ---

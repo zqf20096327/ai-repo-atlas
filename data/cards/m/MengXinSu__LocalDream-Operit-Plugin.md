@@ -1,6 +1,6 @@
 # MengXinSu/LocalDream-Operit-Plugin
 
-⭐ 31 · JavaScript · GPL-3.0 · 推送 2026-08-13 · [GitHub](https://github.com/MengXinSu/LocalDream-Operit-Plugin) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · GPL-3.0 · 推送 2026-08-13 · [GitHub](https://github.com/MengXinSu/LocalDream-Operit-Plugin) · 个人维护 · 中文 README
 
 **手机本地 AI 生图插件：在 Operit 平台离线运行 Stable Diffusion**
 
@@ -43,12 +43,12 @@ Operit 平台的生图插件，在安卓手机本地运行 Stable Diffusion（SD
 ```mermaid
 xychart-beta
     title "MengXinSu/LocalDream-Operit-Plugin 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 22 --> 32
-    line [23, 25, 27, 26, 27, 30, 31, 31]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 22 --> 33
+    line [23, 25, 27, 26, 27, 30, 31, 32]
 ```
 
-2026-11-06 23 → 2026-12-06 31（+8）
+2026-11-07 23 → 2026-12-07 32（+9）
 
 
 ---

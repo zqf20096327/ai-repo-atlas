@@ -1,6 +1,6 @@
 # zhihengli-casia/AI-Paper-Trends
 
-⭐ 226 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/zhihengli-casia/AI-Paper-Trends) · [官网](https://github.com/zhihengli-casia/AI-Paper-Trends/blob/main/docs/topic-atlas/README.md) · 个人维护 · 中文 README
+⭐ 227 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/zhihengli-casia/AI-Paper-Trends) · [官网](https://github.com/zhihengli-casia/AI-Paper-Trends/blob/main/docs/topic-atlas/README.md) · 个人维护 · 中文 README
 
 **AI 论文索引与细粒度主题图谱：按年份/会议/主题浏览论文**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhihengli-casia/AI-Paper-Trends 星数(近 11 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-06"]
-    y-axis "stars" 209 --> 227
-    line [210, 217, 218, 219, 220, 221, 223, 224, 225, 226, 226]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-12-07"]
+    y-axis "stars" 209 --> 228
+    line [210, 217, 218, 219, 220, 221, 223, 224, 225, 226, 227]
 ```
 
-2026-11-06 210 → 2026-12-06 226（+16）
+2026-11-07 210 → 2026-12-07 227（+17）
 
 
 ---

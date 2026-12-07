@@ -1,6 +1,6 @@
 # swapperfinance/swapper-toolkit
 
-⭐ 850 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/swapperfinance/swapper-toolkit) · [官网](https://swapper.finance) · 组织维护
+⭐ 852 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/swapperfinance/swapper-toolkit) · [官网](https://swapper.finance) · 组织维护
 
 **供 AI agent 调用的 DeFi 支付技能包：充值、兑换与钱包管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "swapperfinance/swapper-toolkit 星数(近 8 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-07"]
     y-axis "stars" 849 --> 856
-    line [850, 854, 855, 854, 853, 852, 850, 850]
+    line [850, 854, 855, 854, 853, 852, 850, 852]
 ```
 
-2026-11-06 850 → 2026-12-06 850（+0）
+2026-11-07 850 → 2026-12-07 852（+2）
 
 
 ---

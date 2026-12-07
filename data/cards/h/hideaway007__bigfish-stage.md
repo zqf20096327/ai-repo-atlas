@@ -1,6 +1,6 @@
 # hideaway007/bigfish-stage
 
-⭐ 5 · JavaScript · 推送 2026-11-13 · [GitHub](https://github.com/hideaway007/bigfish-stage) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · 推送 2026-11-13 · [GitHub](https://github.com/hideaway007/bigfish-stage) · 个人维护 · 中文 README
 
 **把 AI 编程 Agent 界面换成波普漫画角色舞台的 DSH 插件与桌面端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hideaway007/bigfish-stage 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-02 3 → 2026-12-06 5（+2）
+2026-12-02 3 → 2026-12-07 6（+3）
 
 
 ---

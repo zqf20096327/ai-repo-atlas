@@ -45,12 +45,12 @@ AnonymousThinker 的 AI 与 LLM 教程指南，以 18 篇文章组成分步学�
 ```mermaid
 xychart-beta
     title "SENODROOM/AI-and-LLM-Guide 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

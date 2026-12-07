@@ -1,6 +1,6 @@
 # different-ai/openwork
 
-⭐ 24,683 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/different-ai/openwork) · [官网](https://openworklabs.com) · 组织维护
+⭐ 24,699 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/different-ai/openwork) · [官网](https://openworklabs.com) · 组织维护
 
 **给团队用 AI 代理处理本地文件的桌面应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "different-ai/openwork 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 24650 --> 24686
-    line [24653, 24661, 24668, 24683]
+    title "different-ai/openwork 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"]
+    y-axis "stars" 24649 --> 24703
+    line [24653, 24661, 24668, 24683, 24699]
 ```
 
-2026-12-03 24,653 → 2026-12-06 24,683（+30）
+2026-12-03 24,653 → 2026-12-07 24,699（+46）
 
 
 ---

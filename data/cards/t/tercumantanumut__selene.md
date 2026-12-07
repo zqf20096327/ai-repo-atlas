@@ -1,6 +1,6 @@
 # tercumantanumut/selene
 
-⭐ 175 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tercumantanumut/selene) · [官网](https://selene.engineer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行 AI agent 的桌面应用，可接入聊天渠道**
 
@@ -11,7 +11,7 @@ Selene 是一个运行在本机的 agent 桌面应用（Electron 打包），提
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

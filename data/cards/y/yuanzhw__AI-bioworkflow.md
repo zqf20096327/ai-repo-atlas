@@ -1,6 +1,6 @@
 # yuanzhw/AI-bioworkflow
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/yuanzhw/AI-bioworkflow) · [官网](https://yuanzhw.com) · 个人维护 · 中文 README
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yuanzhw/AI-bioworkflow) · [官网](https://yuanzhw.com) · 个人维护 · 中文 README
 
 **面向生信分析的 LLM 规划约束型工作流编译器，生成可审计 WDL 1.0**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuanzhw/AI-bioworkflow 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-25", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-25", "2026-12-07"]
     y-axis "stars" 94 --> 97
     line [96, 95, 95]
 ```
 
-2026-11-06 96 → 2026-12-06 95（-1）
+2026-11-07 96 → 2026-12-07 95（-1）
 
 
 ---

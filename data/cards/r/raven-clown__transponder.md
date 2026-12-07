@@ -1,6 +1,6 @@
 # raven-clown/transponder
 
-⭐ 7 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/raven-clown/transponder) · 个人维护
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/raven-clown/transponder) · 个人维护
 
 **团队的 LLM 网关：统一 API 接入多家模型并管用量预算**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "raven-clown/transponder 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-22", "2026-12-04", "2026-12-07"]
     y-axis "stars" 2 --> 8
     line [3, 4, 6, 7, 7]
 ```
 
-2026-11-08 3 → 2026-12-06 7（+4）
+2026-11-08 3 → 2026-12-07 7（+4）
 
 
 ---

@@ -46,12 +46,12 @@ Python 库，为任意 PyTorch 架构（不限于 Hugging Face 模型）提供�
 ```mermaid
 xychart-beta
     title "MagedSaeed/generate-sequences 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-06 19 → 2026-12-06 19（+0）
+2026-11-07 19 → 2026-12-07 19（+0）
 
 
 ---

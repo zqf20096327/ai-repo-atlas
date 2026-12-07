@@ -1,6 +1,6 @@
 # opentrends-io/opentrends
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/opentrends-io/opentrends) · [官网](https://opentrends.io) · 组织维护 · 中文 README
+⭐ 70 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/opentrends-io/opentrends) · [官网](https://opentrends.io) · 组织维护 · 中文 README
 
 **给用户与 AI 提供一手 AI/科技资讯的聚合雷达**
 
@@ -40,6 +40,18 @@
 > L5: OpenTrends is an open-source AI trend-reading app for following first-party
 > L20: - Fast AI summaries that condense noisy source updates into a readable brief
 > L30:  MCP server (`packages/mcp`)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opentrends-io/opentrends 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
+```
+
+2026-12-06 69 → 2026-12-07 70（+1）
 
 
 ---

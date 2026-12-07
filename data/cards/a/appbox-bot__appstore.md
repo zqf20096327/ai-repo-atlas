@@ -1,6 +1,6 @@
 # appbox-bot/appstore
 
-⭐ 12 · Python · 推送 2026-12-02 · [GitHub](https://github.com/appbox-bot/appstore) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-12-06 · [GitHub](https://github.com/appbox-bot/appstore) · 个人维护 · 中文 README
 
 **第三方应用推荐清单：视频/图片/游戏类 app 目录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "appbox-bot/appstore 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03", "2026-12-07"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-02 10 → 2026-12-06 12（+2）
+2026-11-02 10 → 2026-12-07 12（+2）
 
 
 ---

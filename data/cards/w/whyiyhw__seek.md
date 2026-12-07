@@ -1,6 +1,6 @@
 # whyiyhw/seek
 
-⭐ 24 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
+⭐ 24 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
 
 **本地终端编码 agent 平台：计划、子 agent 并行与定时任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whyiyhw/seek 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 21 --> 25
     line [22, 24, 24]
 ```
 
-2026-11-06 22 → 2026-12-06 24（+2）
+2026-11-07 22 → 2026-12-07 24（+2）
 
 
 ---

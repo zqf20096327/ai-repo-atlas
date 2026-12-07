@@ -1,6 +1,6 @@
 # Yoosseph/ownit
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Yoosseph/ownit) · [官网](https://yoosseph.github.io/ownit/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **git push 后由 LLM 提问的代码理解复盘工具**
 
@@ -11,7 +11,7 @@ Ownit 通过 pre-push 钩子在每次 git push 后发起 1-3 个关于变更的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # linkerlin/agentscope.go
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/linkerlin/agentscope.go) · [官网](https://zhichai.net/) · 个人维护 · 中文 README
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/linkerlin/agentscope.go) · [官网](https://zhichai.net/) · 个人维护 · 中文 README
 
 **Go 语言的 LLM Agent 开发框架，覆盖工具/记忆/编排/网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linkerlin/agentscope.go 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

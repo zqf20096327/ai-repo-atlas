@@ -1,6 +1,6 @@
 # alisonmitchell/Biomedical-Knowledge-Graph
 
-⭐ 17 · Jupyter Notebook · 推送 2026-05-29 · [GitHub](https://github.com/alisonmitchell/Biomedical-Knowledge-Graph) · 个人维护
+⭐ 18 · Jupyter Notebook · 推送 2026-05-29 · [GitHub](https://github.com/alisonmitchell/Biomedical-Knowledge-Graph) · 个人维护
 
 **从新冠药物重用文献抽取实体关系构建生物医学知识图谱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alisonmitchell/Biomedical-Knowledge-Graph 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-06 17 → 2026-12-06 17（+0）
+2026-11-07 17 → 2026-12-07 18（+1）
 
 
 ---

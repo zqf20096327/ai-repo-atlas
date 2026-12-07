@@ -1,6 +1,6 @@
 # kartikkabadi/opencode-go-proxy
 
-⭐ 95 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/kartikkabadi/opencode-go-proxy) · [官网](https://opencode.ai/docs/go) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/kartikkabadi/opencode-go-proxy) · [官网](https://opencode.ai/docs/go) · 个人维护
 
 **让 Codex 应用调用 OpenCode Go 订阅模型的本地协议桥接代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kartikkabadi/opencode-go-proxy 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-27", "2026-12-06"]
-    y-axis "stars" 91 --> 96
-    line [92, 93, 94, 95, 95]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-27", "2026-12-07"]
+    y-axis "stars" 91 --> 97
+    line [92, 93, 94, 95, 96]
 ```
 
-2026-11-06 92 → 2026-12-06 95（+3）
+2026-11-07 92 → 2026-12-07 96（+4）
 
 
 ---

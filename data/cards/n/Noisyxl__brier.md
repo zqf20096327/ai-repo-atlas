@@ -1,6 +1,6 @@
 # Noisyxl/brier
 
-⭐ 110 · HTML · MIT · 推送 2026-09-20 · [GitHub](https://github.com/Noisyxl/brier) · [官网](brier.watch) · 个人维护
+⭐ 109 · HTML · MIT · 推送 2026-09-20 · [GitHub](https://github.com/Noisyxl/brier) · [官网](brier.watch) · 个人维护
 
 **面向 LLM 的预测记账本：事前密封概率、事后按评分规则判分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Noisyxl/brier 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-20", "2026-11-25", "2026-12-06"]
-    y-axis "stars" 109 --> 117
-    line [116, 111, 110, 110]
+    x-axis ["2026-11-07", "2026-11-20", "2026-11-25", "2026-12-07"]
+    y-axis "stars" 108 --> 117
+    line [116, 111, 110, 109]
 ```
 
-2026-11-06 116 → 2026-12-06 110（-6）
+2026-11-07 116 → 2026-12-07 109（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # juraj-jumic/dspark-local-bench
 
-⭐ 3 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/juraj-jumic/dspark-local-bench) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/juraj-jumic/dspark-local-bench) · 个人维护
 
 **为单用户在消费级 GPU 上测 DSpark 投机解码收益的可复现基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "juraj-jumic/dspark-local-bench 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-01 3 → 2026-12-06 3（+0）
+2026-11-02 3 → 2026-12-07 3（+0）
 
 
 ---

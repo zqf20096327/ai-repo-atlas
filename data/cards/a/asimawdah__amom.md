@@ -40,6 +40,18 @@ Amom 由单个 SQLite 数据库、Python 库、CLI 与 MCP server 组成，为�
 > L20: Amom is a single SQLite database, a Python library, a CLI, and an MCP server. It
 > L159: Claude Code, OpenAI Codex CLI, Gemini CLI, OpenCode, Cursor, Windsurf, Cline,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "asimawdah/amom 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-06 7 → 2026-12-07 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8b7fd7f6a6d4` · [字段定义](../../DATASET.md)*

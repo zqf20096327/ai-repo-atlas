@@ -1,6 +1,6 @@
 # Tripstack-Corp/spyc
 
-⭐ 22 · Rust · BSD-3-Clause · 推送 2026-12-05 · [GitHub](https://github.com/Tripstack-Corp/spyc) · 组织维护
+⭐ 22 · Rust · BSD-3-Clause · 推送 2026-12-06 · [GitHub](https://github.com/Tripstack-Corp/spyc) · 组织维护
 
 **面向编码 agent 的终端文件指挥器：通过本地 MCP 共享工作集**
 
@@ -46,12 +46,12 @@ Rust 编写的双窗格终端程序：上方是 vim 风格、git 感知的键盘
 ```mermaid
 xychart-beta
     title "Tripstack-Corp/spyc 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-26", "2026-12-03", "2026-12-07"]
     y-axis "stars" 16 --> 23
     line [17, 18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-06 17 → 2026-12-06 22（+5）
+2026-11-07 17 → 2026-12-07 22（+5）
 
 
 ---

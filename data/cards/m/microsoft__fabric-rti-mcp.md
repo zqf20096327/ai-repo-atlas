@@ -45,13 +45,13 @@ Microsoft 维护的 MCP 服务器，作为 AI agent 与 Microsoft Fabric Real-Ti
 
 ```mermaid
 xychart-beta
-    title "microsoft/fabric-rti-mcp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-16", "2026-12-04", "2026-12-06"]
+    title "microsoft/fabric-rti-mcp 星数(近 5 点)"
+    x-axis ["2026-11-06", "2026-11-16", "2026-12-04", "2026-12-06", "2026-12-07"]
     y-axis "stars" 132 --> 137
-    line [133, 134, 135, 136]
+    line [133, 134, 135, 136, 136]
 ```
 
-2026-11-02 133 → 2026-12-06 136（+3）
+2026-11-06 133 → 2026-12-07 136（+3）
 
 
 ---

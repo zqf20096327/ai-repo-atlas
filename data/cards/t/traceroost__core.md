@@ -1,6 +1,6 @@
 # traceroost/core
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/traceroost/core) · [官网](https://marketplace.visualstudio.com/items?itemName=agentlens.agentlens-dashboard) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/traceroost/core) · [官网](https://marketplace.visualstudio.com/items?itemName=agentlens.agentlens-dashboard) · 组织维护
 
 **本地化 agentic AI 编码工具监控：追踪、成本与效率分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "traceroost/core 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-16", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-16", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 15, 16, 18]
 ```
 
-2026-11-06 13 → 2026-12-06 16（+3）
+2026-11-07 13 → 2026-12-07 18（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # joel-n6/NW-Agentic-Software-Factory
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/joel-n6/NW-Agentic-Software-Factory) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/joel-n6/NW-Agentic-Software-Factory) · 个人维护
 
 **面向研发流程的可验证 AI 软件工厂，多 agent 承接任务并交付审计证据**
 
@@ -39,6 +39,18 @@
 
 > L15: The factory uses Temporal for run history, Lima for isolated workers, and reviewed Git sources for roles, skills, a
 > L35: - Gateway evaluation prioritizes portable model/tool access, skills, and managed harness settings.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joel-n6/NW-Agentic-Software-Factory 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-06 3 → 2026-12-07 3（+0）
 
 
 ---

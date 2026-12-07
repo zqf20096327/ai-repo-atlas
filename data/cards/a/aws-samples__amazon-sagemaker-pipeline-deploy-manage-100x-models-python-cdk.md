@@ -45,12 +45,12 @@ aws-samples 提供的示例代码仓库：用 Amazon SageMaker Pipelines 与 AWS
 ```mermaid
 xychart-beta
     title "aws-samples/amazon-sagemaker-pipeline-deploy-manage-100x-models-python-cdk 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-06 10 → 2026-12-06 10（+0）
+2026-11-07 10 → 2026-12-07 10（+0）
 
 
 ---

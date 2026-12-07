@@ -1,6 +1,6 @@
 # NVIDIA/ccluster
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/ccluster) · 组织维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/NVIDIA/ccluster) · 组织维护
 
 **AI 团队管理多云 GPU 集群与模型生命周期的 Kubernetes 平台**
 
@@ -46,12 +46,12 @@ NVIDIA 开源的 Kubernetes 原生平台，为 AI 团队提供单一控制平面
 ```mermaid
 xychart-beta
     title "NVIDIA/ccluster 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-13 10 → 2026-12-06 13（+3）
+2026-11-13 10 → 2026-12-07 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xayan/Rules.txt
 
-⭐ 112 · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/Xayan/Rules.txt) · [官网](https://xayan.nu/posts/ex-machina/?utm_source=github&utm_medium=social&utm_campaign=rules&utm_content=repo) · 个人维护
+⭐ 113 · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/Xayan/Rules.txt) · [官网](https://xayan.nu/posts/ex-machina/?utm_source=github&utm_medium=social&utm_campaign=rules&utm_content=repo) · 个人维护
 
 **一套用于改变 LLM 回答风格的提示规则文本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Xayan/Rules.txt 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-06"]
-    y-axis "stars" 107 --> 113
-    line [108, 110, 111, 112, 112]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-07"]
+    y-axis "stars" 107 --> 114
+    line [108, 110, 111, 112, 113]
 ```
 
-2026-11-06 108 → 2026-12-06 112（+4）
+2026-11-07 108 → 2026-12-07 113（+5）
 
 
 ---

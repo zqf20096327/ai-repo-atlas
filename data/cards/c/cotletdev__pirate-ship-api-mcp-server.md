@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cotletdev/pirate-ship-api-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-08", "2026-12-07"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-08 6 → 2026-12-06 6（+0）
+2026-11-08 6 → 2026-12-07 6（+0）
 
 
 ---

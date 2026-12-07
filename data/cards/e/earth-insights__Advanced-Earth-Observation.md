@@ -1,6 +1,6 @@
 # earth-insights/Advanced-Earth-Observation
 
-⭐ 35 · 推送 2026-08-04 · [GitHub](https://github.com/earth-insights/Advanced-Earth-Observation) · 组织维护 · 中文 README
+⭐ 35 · Python · 推送 2026-12-06 · [GitHub](https://github.com/earth-insights/Advanced-Earth-Observation) · [官网](https://earth-insights.github.io/Advanced-Earth-Observation) · 组织维护 · 中文 README
 
 **基础模型时代地球观测研究的论文清单**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "earth-insights/Advanced-Earth-Observation 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-06 34 → 2026-12-06 35（+1）
+2026-11-07 34 → 2026-12-07 35（+1）
 
 
 ---

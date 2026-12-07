@@ -1,6 +1,6 @@
 # Sperax/sperax-crypto-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Sperax/sperax-crypto-mcp) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Sperax/sperax-crypto-mcp) · 组织维护
 
 **Sperax DeFi 生态的 MCP 服务器：让 AI agent 查询链上协议数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sperax/sperax-crypto-mcp 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-06 16 → 2026-12-06 16（+0）
+2026-11-07 16 → 2026-12-07 16（+0）
 
 
 ---

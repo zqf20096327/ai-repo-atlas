@@ -1,6 +1,6 @@
 # datarobot/syftr
 
-⭐ 347 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/datarobot/syftr) · 组织维护
+⭐ 348 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/datarobot/syftr) · 组织维护
 
 **agent 工作流优化器：按预算搜索 Pareto 最优流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "datarobot/syftr 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-23", "2026-12-06"]
-    y-axis "stars" 344 --> 348
-    line [345, 346, 347, 347]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-23", "2026-12-07"]
+    y-axis "stars" 344 --> 349
+    line [345, 346, 347, 348]
 ```
 
-2026-11-06 345 → 2026-12-06 347（+2）
+2026-11-07 345 → 2026-12-07 348（+3）
 
 
 ---

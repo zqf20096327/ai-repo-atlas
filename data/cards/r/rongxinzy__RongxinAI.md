@@ -1,6 +1,6 @@
 # rongxinzy/RongxinAI
 
-⭐ 165 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/rongxinzy/RongxinAI) · [官网](https://www.rongxzyai.com) · 组织维护 · 中文 README
+⭐ 165 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/rongxinzy/RongxinAI) · [官网](https://www.rongxzyai.com) · 组织维护 · 中文 README
 
 **桌面 AI 智能体：内置免费模型+本地 GGUF，可从微信/飞书/钉钉派任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rongxinzy/RongxinAI 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07"]
     y-axis "stars" 160 --> 166
     line [161, 162, 163, 164, 165, 165]
 ```
 
-2026-11-06 161 → 2026-12-06 165（+4）
+2026-11-07 161 → 2026-12-07 165（+4）
 
 
 ---

@@ -46,12 +46,12 @@ ST 官方发布的 STM32N6 入门软件包：在 MB1939 STM32N6570-DK 开发板�
 ```mermaid
 xychart-beta
     title "STMicroelectronics/STM32N6-GettingStarted-Audio 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-16", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-16", "2026-12-07"]
     y-axis "stars" 15 --> 18
     line [17, 16, 16]
 ```
 
-2026-11-06 17 → 2026-12-06 16（-1）
+2026-11-07 17 → 2026-12-07 16（-1）
 
 
 ---

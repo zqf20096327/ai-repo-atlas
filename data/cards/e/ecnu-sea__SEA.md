@@ -43,12 +43,12 @@ ECNU 团队开发的自动化论文评审框架，含 Standardization、Evaluati
 ```mermaid
 xychart-beta
     title "ecnu-sea/SEA 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-12-07"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-06 91 → 2026-12-06 91（+0）
+2026-11-07 91 → 2026-12-07 91（+0）
 
 
 ---

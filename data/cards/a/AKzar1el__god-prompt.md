@@ -1,6 +1,6 @@
 # AKzar1el/god-prompt
 
-⭐ 13 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AKzar1el/god-prompt) · [官网](https://tomiseregi.si/projects/god-prompt) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AKzar1el/god-prompt) · [官网](https://tomiseregi.si/projects/god-prompt) · 个人维护
 
 **给 AI 编码助手的统一工程流程提示词与 Agent Skill**
 
@@ -45,12 +45,12 @@ GodPrompt 是一个 1,145 行的行为工作流提示词，以 Agent Skill 和�
 ```mermaid
 xychart-beta
     title "AKzar1el/god-prompt 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-25", "2026-12-04", "2026-12-07"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-02 10 → 2026-12-06 13（+3）
+2026-11-02 10 → 2026-12-07 13（+3）
 
 
 ---

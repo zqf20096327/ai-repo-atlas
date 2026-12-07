@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Snoozemage/openclaw-direct-tools-for-chatgpt 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-21", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 6 --> 13
-    line [7, 9, 10, 11, 12, 12]
+    title "Snoozemage/openclaw-direct-tools-for-chatgpt 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-21", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 11, 12, 12]
 ```
 
-2026-11-01 7 → 2026-12-06 12（+5）
+2026-11-02 9 → 2026-12-07 12（+3）
 
 
 ---

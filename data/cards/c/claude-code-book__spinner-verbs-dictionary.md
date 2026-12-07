@@ -1,6 +1,6 @@
 # claude-code-book/spinner-verbs-dictionary
 
-⭐ 78 · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/claude-code-book/spinner-verbs-dictionary) · [官网](https://github.com/paolobozzola/spinner-verbs-dictionary#download) · 个人维护
+⭐ 79 · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/claude-code-book/spinner-verbs-dictionary) · [官网](https://github.com/paolobozzola/spinner-verbs-dictionary#download) · 个人维护
 
 **Claude 思考时旋转动词的幽默词典（191 条，免费 PDF）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "claude-code-book/spinner-verbs-dictionary 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 74 --> 79
-    line [75, 76, 78, 78]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 74 --> 80
+    line [75, 76, 78, 79]
 ```
 
-2026-11-06 75 → 2026-12-06 78（+3）
+2026-11-07 75 → 2026-12-07 79（+4）
 
 
 ---

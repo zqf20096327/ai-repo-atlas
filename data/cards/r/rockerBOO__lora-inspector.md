@@ -1,6 +1,6 @@
 # rockerBOO/lora-inspector
 
-⭐ 102 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/rockerBOO/lora-inspector) · 个人维护
+⭐ 102 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rockerBOO/lora-inspector) · 个人维护
 
 **Stable Diffusion LoRA 文件元数据与权重检查工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rockerBOO/lora-inspector 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-19", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-19", "2026-12-07"]
     y-axis "stars" 100 --> 103
     line [101, 102, 102]
 ```
 
-2026-11-06 101 → 2026-12-06 102（+1）
+2026-11-07 101 → 2026-12-07 102（+1）
 
 
 ---

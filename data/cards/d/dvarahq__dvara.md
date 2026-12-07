@@ -1,6 +1,6 @@
 # dvarahq/dvara
 
-⭐ 10 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dvarahq/dvara) · [官网](https://dvarahq.com) · 组织维护
+⭐ 10 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dvarahq/dvara) · [官网](https://dvarahq.com) · 组织维护
 
 **给开发者的 LLM 调用治理网关：策略、PII、审计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dvarahq/dvara 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-12-06"]
+    x-axis ["2026-10-28", "2026-11-15", "2026-12-07"]
     y-axis "stars" 5 --> 11
     line [6, 10, 10]
 ```
 
-2026-10-27 6 → 2026-12-06 10（+4）
+2026-10-28 6 → 2026-12-07 10（+4）
 
 
 ---

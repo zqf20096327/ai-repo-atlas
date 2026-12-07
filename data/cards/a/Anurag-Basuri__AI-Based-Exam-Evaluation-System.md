@@ -1,6 +1,6 @@
 # Anurag-Basuri/AI-Based-Exam-Evaluation-System
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Anurag-Basuri/AI-Based-Exam-Evaluation-System) · [官网](https://ai-based-exam-evaluation-system.vercel.app) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Anurag-Basuri/AI-Based-Exam-Evaluation-System) · [官网](https://ai-based-exam-evaluation-system.vercel.app) · 个人维护
 
 **面向师生的 AI 考试平台：从课件生成试卷并自动批改主观题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anurag-Basuri/AI-Based-Exam-Evaluation-System 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-12-03", "2026-12-04", "2026-12-06"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-07", "2026-12-03", "2026-12-04", "2026-12-07"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-06 14 → 2026-12-06 16（+2）
+2026-11-07 14 → 2026-12-07 17（+3）
 
 
 ---

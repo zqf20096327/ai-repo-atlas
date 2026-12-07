@@ -1,6 +1,6 @@
 # microsoft/Agent365-python
 
-⭐ 43 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/Agent365-python) · 组织维护
+⭐ 43 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/Agent365-python) · 组织维护
 
 **为企业在 M365/Teams/Copilot 等平台构建 agent 的 Python SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Agent365-python 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-06", "2026-11-08", "2026-12-07"]
     y-axis "stars" 40 --> 44
     line [41, 43, 43]
 ```
 
-2026-11-02 41 → 2026-12-06 43（+2）
+2026-11-06 41 → 2026-12-07 43（+2）
 
 
 ---

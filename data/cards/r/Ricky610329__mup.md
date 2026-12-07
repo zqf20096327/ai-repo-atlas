@@ -41,6 +41,18 @@ MUP（Model UI Protocol）定义一种嵌入 LLM 聊天界面的交互式 UI 组
 > L62: - **Real-time actions.** What the user does is queued for the LLM by default. A MUP can list the few actions that n
 > L127: `mup-agent` is a host that needs no MCP client: it talks to the Anthropic or OpenAI API directly, and you chat wit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ricky610329/mup 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-06 11 → 2026-12-07 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `47de63195983` · [字段定义](../../DATASET.md)*

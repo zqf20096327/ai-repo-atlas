@@ -1,6 +1,6 @@
 # RS-labhub/Radhika
 
-⭐ 111 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/RS-labhub/Radhika) · [官网](https://radhika.rohansrma.me) · 个人维护
+⭐ 110 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/RS-labhub/Radhika) · [官网](https://radhika.rohansrma.me) · 个人维护
 
 **多模型多模式的个人 AI 聊天助手（网页应用）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RS-labhub/Radhika 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-10", "2026-11-16", "2026-12-06"]
-    y-axis "stars" 110 --> 113
-    line [111, 112, 111, 111]
+    x-axis ["2026-11-07", "2026-11-10", "2026-11-16", "2026-12-07"]
+    y-axis "stars" 109 --> 113
+    line [111, 112, 111, 110]
 ```
 
-2026-11-06 111 → 2026-12-06 111（+0）
+2026-11-07 111 → 2026-12-07 110（-1）
 
 
 ---

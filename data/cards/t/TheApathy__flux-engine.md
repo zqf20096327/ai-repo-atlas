@@ -1,6 +1,6 @@
 # TheApathy/flux-engine
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
+⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
 
 **面向 Blackwell GPU 的 Rust 本地 LLM 推理服务器**
 
@@ -41,6 +41,18 @@
 > L5:  Self-contained Rust + custom Blackwell CUDA/PTX LLM inference server.
 > L22: - **Drop-In Serving & Operations:** OpenAI (`/v1/chat/completions`, `/v1/responses`), Anthropic (`/v1/messages`), a
 > L21: - **Native Rust + Blackwell CUDA/PTX:** Single native inference binary (`flux-server` has zero Python runtime depen
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheApathy/flux-engine 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-06 4 → 2026-12-07 6（+2）
 
 
 ---

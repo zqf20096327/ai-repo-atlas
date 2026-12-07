@@ -1,6 +1,6 @@
 # firice/relay-translate
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
 
 **个人自用的免费翻译聚合接口，兼容 OpenAI/DeepLX/DeepL 协议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "firice/relay-translate 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07"]
     y-axis "stars" 15 --> 27
-    line [16, 26, 26]
+    line [16, 26, 25]
 ```
 
-2026-12-03 16 → 2026-12-06 26（+10）
+2026-12-03 16 → 2026-12-07 25（+9）
 
 
 ---

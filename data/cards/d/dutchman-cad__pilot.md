@@ -1,6 +1,6 @@
 # dutchman-cad/pilot
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/dutchman-cad/pilot) · 组织维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dutchman-cad/pilot) · 组织维护
 
 **让本地小模型在 SolidCraft 中生成 CAD 零件的工具**
 
@@ -46,12 +46,12 @@ Pilot 作为本地模型与 SolidCraft 之间的代理运行：对可识别的�
 ```mermaid
 xychart-beta
     title "dutchman-cad/pilot 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-06"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-02", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-07"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-01 4 → 2026-12-06 7（+3）
+2026-11-02 4 → 2026-12-07 8（+4）
 
 
 ---

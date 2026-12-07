@@ -1,6 +1,6 @@
 # Agions/kineo
 
-⭐ 139 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Agions/kineo) · [官网](https://agions.github.io/kineo/) · 个人维护 · 中文 README
+⭐ 140 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Agions/kineo) · [官网](https://agions.github.io/kineo/) · 个人维护 · 中文 README
 
 **面向漫剧创作者的多智能体端到端漫剧视频生成桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Agions/kineo 星数(近 7 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-06"]
-    y-axis "stars" 130 --> 140
-    line [131, 134, 135, 137, 138, 139, 139]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-26", "2026-11-28", "2026-12-07"]
+    y-axis "stars" 130 --> 141
+    line [131, 134, 135, 137, 138, 139, 140]
 ```
 
-2026-11-06 131 → 2026-12-06 139（+8）
+2026-11-07 131 → 2026-12-07 140（+9）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vibheksoni/UniClaudeProxy 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    title "vibheksoni/UniClaudeProxy 星数(近 4 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-06", "2026-12-07"]
     y-axis "stars" 61 --> 65
-    line [62, 63, 64]
+    line [62, 63, 64, 64]
 ```
 
-2026-11-06 62 → 2026-12-06 64（+2）
+2026-11-07 62 → 2026-12-07 64（+2）
 
 
 ---

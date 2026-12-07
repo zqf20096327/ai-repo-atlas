@@ -47,12 +47,12 @@ TaleMondo Studio 是运行在 Mac 上的 AI 视频制作工作区，覆盖创意
 ```mermaid
 xychart-beta
     title "Klimentios/talemondo-studio 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-26", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-06 3（+0）
+2026-11-26 3 → 2026-12-07 3（+0）
 
 
 ---

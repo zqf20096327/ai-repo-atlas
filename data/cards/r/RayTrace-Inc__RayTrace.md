@@ -1,6 +1,6 @@
 # RayTrace-Inc/RayTrace
 
-⭐ 149 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
+⭐ 148 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/RayTrace-Inc/RayTrace) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
 
 **为编码 agent 提供本地沙箱隔离与全程行为审计记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RayTrace-Inc/RayTrace 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07"]
     y-axis "stars" 144 --> 150
-    line [145, 149, 149]
+    line [145, 149, 148]
 ```
 
-2026-12-04 145 → 2026-12-06 149（+4）
+2026-12-04 145 → 2026-12-07 148（+3）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PAIR-Systems-Inc/goodmem-memory-benchmarks 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-12-06"]
+    x-axis ["2026-11-02", "2026-12-07"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-01 3 → 2026-12-06 3（+0）
+2026-11-02 3 → 2026-12-07 3（+0）
 
 
 ---

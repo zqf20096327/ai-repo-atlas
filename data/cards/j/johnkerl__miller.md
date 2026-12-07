@@ -1,6 +1,6 @@
 # johnkerl/miller
 
-⭐ 10,073 · Go · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/johnkerl/miller) · [官网](https://miller.readthedocs.io) · 个人维护
+⭐ 10,073 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/johnkerl/miller) · [官网](https://miller.readthedocs.io) · 个人维护
 
 **面向 CSV/TSV/JSON 等键值数据的命令行处理工具集**
 
@@ -41,6 +41,18 @@ Miller（mlr）是处理命名索引数据（CSV、TSV、JSON、JSON Lines、位
 > L3: **Miller is like awk, sed, cut, join, and sort for data formats such as CSV, TSV, JSON, JSON Lines, and positionally
 > L141: * Miller is written in portable, modern Go, with **zero runtime dependencies**.
 > L150: * Miller and AI: the Miller agent skill, MCP server, and llms.txt
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "johnkerl/miller 星数(近 2 点)"
+    x-axis ["2026-12-06", "2026-12-07"]
+    y-axis "stars" 10072 --> 10074
+    line [10073, 10073]
+```
+
+2026-12-06 10,073 → 2026-12-07 10,073（+0）
 
 
 ---

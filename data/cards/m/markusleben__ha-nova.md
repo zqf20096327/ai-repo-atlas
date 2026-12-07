@@ -1,6 +1,6 @@
 # markusleben/ha-nova
 
-⭐ 20 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/markusleben/ha-nova) · [官网](https://hanova.app) · 个人维护
+⭐ 20 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/markusleben/ha-nova) · [官网](https://hanova.app) · 个人维护
 
 **让 Claude/ChatGPT 等 AI 应用安全操控 Home Assistant 的本地桥接层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "markusleben/ha-nova 星数(近 3 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-08", "2026-12-07"]
     y-axis "stars" 19 --> 23
     line [22, 20, 20]
 ```
 
-2026-11-06 22 → 2026-12-06 20（-2）
+2026-11-07 22 → 2026-12-07 20（-2）
 
 
 ---

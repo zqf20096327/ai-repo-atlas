@@ -1,6 +1,6 @@
 # buettnerlab/convexgating
 
-⭐ 16 · Python · GPL-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/buettnerlab/convexgating) · 组织维护
+⭐ 17 · Python · GPL-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/buettnerlab/convexgating) · 组织维护
 
 **从流式/质流/Ab-seq 数据推断最优门控策略的 Python 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "buettnerlab/convexgating 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-07", "2026-12-07"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-06 16 → 2026-12-06 16（+0）
+2026-11-07 16 → 2026-12-07 17（+1）
 
 
 ---

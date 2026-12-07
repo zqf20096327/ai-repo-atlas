@@ -1,6 +1,6 @@
 # saforem2/ezpz
 
-⭐ 43 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/saforem2/ezpz) · [官网](http://ezpz.cool/) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/saforem2/ezpz) · [官网](http://ezpz.cool/) · 个人维护
 
 **面向 PyTorch 开发者的可移植分布式训练启动库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saforem2/ezpz 星数(近 4 点)"
-    x-axis ["2026-11-06", "2026-11-14", "2026-11-26", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-14", "2026-11-26", "2026-12-07"]
     y-axis "stars" 42 --> 45
     line [43, 44, 43, 43]
 ```
 
-2026-11-06 43 → 2026-12-06 43（+0）
+2026-11-07 43 → 2026-12-07 43（+0）
 
 
 ---

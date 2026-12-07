@@ -1,6 +1,6 @@
 # xuiltul/animaworks
 
-⭐ 268 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xuiltul/animaworks) · 组织维护 · 中文 README
+⭐ 269 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/xuiltul/animaworks) · 组织维护 · 中文 README
 
 **让 AI agent 组成 24/7 自主协作组织的框架**
 
@@ -46,12 +46,12 @@ AnimaWorks 是一个开源框架，将持久化 AI agent（Digital Animas）组�
 ```mermaid
 xychart-beta
     title "xuiltul/animaworks 星数(近 6 点)"
-    x-axis ["2026-11-06", "2026-11-14", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-06"]
+    x-axis ["2026-11-07", "2026-11-14", "2026-11-20", "2026-11-30", "2026-12-03", "2026-12-07"]
     y-axis "stars" 266 --> 270
-    line [268, 269, 268, 267, 268, 268]
+    line [268, 269, 268, 267, 268, 269]
 ```
 
-2026-11-06 268 → 2026-12-06 268（+0）
+2026-11-07 268 → 2026-12-07 269（+1）
 
 
 ---

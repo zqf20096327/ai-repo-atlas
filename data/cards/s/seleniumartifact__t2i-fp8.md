@@ -1,6 +1,6 @@
 # seleniumartifact/t2i-fp8
 
-⭐ 18 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/seleniumartifact/t2i-fp8) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/seleniumartifact/t2i-fp8) · 个人维护
 
 **Windows x64 便携版文生图本地运行环境，免配置直接启动**
 
@@ -46,12 +46,12 @@ T2I 是一个面向 Windows 10/11 x64 的预配置便携发行包，捆绑 CUDA 
 ```mermaid
 xychart-beta
     title "seleniumartifact/t2i-fp8 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"]
-    y-axis "stars" 0 --> 311
-    line [285, 280, 123, 18, 18]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07"]
+    y-axis "stars" 0 --> 313
+    line [285, 280, 123, 18, 3]
 ```
 
-2026-12-02 285 → 2026-12-06 18（-267）
+2026-12-02 285 → 2026-12-07 3（-282）
 
 
 ---

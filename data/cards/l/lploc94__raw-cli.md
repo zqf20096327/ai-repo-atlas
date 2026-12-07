@@ -1,6 +1,6 @@
 # lploc94/raw-cli
 
-⭐ 110 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lploc94/raw-cli) · [官网](https://raw.tlelabs.com) · 个人维护
+⭐ 111 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lploc94/raw-cli) · [官网](https://raw.tlelabs.com) · 个人维护
 
 **可 fork 的 agent 运行框架：工具循环/会话/审批均以文件定制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lploc94/raw-cli 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03", "2026-12-06"]
-    y-axis "stars" 106 --> 111
-    line [107, 108, 109, 110, 110]
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-13", "2026-12-03", "2026-12-07"]
+    y-axis "stars" 106 --> 112
+    line [107, 108, 109, 110, 111]
 ```
 
-2026-11-06 107 → 2026-12-06 110（+3）
+2026-11-07 107 → 2026-12-07 111（+4）
 
 
 ---

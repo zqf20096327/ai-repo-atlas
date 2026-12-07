@@ -1,6 +1,6 @@
 # The-Martyr/Awesome-Modality-Priors-in-MLLMs
 
-⭐ 31 · 推送 2025-12-10 · [GitHub](https://github.com/The-Martyr/Awesome-Modality-Priors-in-MLLMs) · [官网](https://github.com/The-Martyr/Awesome-Modality-Priors-in-MLLMs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **MLLM 模态先验研究论文清单：收录缓解、评测与相关工作**
 
