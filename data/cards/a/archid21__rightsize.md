@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/archid21/rightsize) · [官网](https://aivalue.blog/rightsize) · 个人维护
 
-**Claude Code 插件：为每个提示自动选模型与投入级以控制成本**
+**为 Claude Code 做模型路由与用量成本控制的插件**
 
-以 Claude Code 插件形式安装的成本控制工具：通过 hook 用低投入的 Sonnet 为每个提示评级，再决定保持原模型、调整 effort、临时切到 Opus 做审查，或将常规任务交给更便宜模型的 helper subagent；每回合记录失败/纠正/👍👎 以暂停失准的路由，并监控缓存保热与上下文填充，提示或执行 compact。要求 Claude Code 2.1.287+ 与 Claude 订阅或 API key；评级调用自身的成本会计入报告。
+以 Claude Code 插件形式安装，按提示词类型把请求发送到更便宜的模型或更低 effort：例行任务交给 Haiku/Sonnet 子代理，代码审查类任务切换到 Opus 一轮后再切回；turn 中出现失败循环或测试不通过时才提升 effort。它记录每次选择与成本，按 👍/👎 反馈暂停频繁失误的路由，管理缓存保温与上下文压缩时机，并提供 /rightsize report 等命令查看节省与开销。需要 Claude Code 2.1.287+ 与订阅或 API key，compact 文本还需 python3。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按提示自动路由到更便宜模型，仅在卡住时中途提升 effort
-- 每次选择留日志并按工作类型/模型评分学习，失准路由自动暂停
-- 缓存保热与上下文填充监控，Compact Now / Save Handoff 可控执行
-- /rightsize report 报告实测节省、花费与自身的评级调用成本
+- 按任务类型自动路由到 Haiku/Sonnet/Opus 并调节 effort
+- 基于失败与反馈的路由评分，频繁失误的路由被暂停
+- 缓存保温与上下文压缩提示，支持 Save Handoff 交接文本
+- through /rightsize report/optimize 提供成本报告与设置建议
 
 ## 适用场景
 
-- 用 Opus 起会话时把常规任务降级到便宜模型以延长用量额度
-- 已在用 Sonnet 时为代码审查临时切到 Opus 一回合
-- 管理长会话的缓存保热与上下文压缩时机
-- 查看一段时间的实测节省并获取设置建议
+- 在 Claude Code 中减少 Opus 用量消耗、延长订阅额度
+- 让代码审查自动使用更强模型、例行编辑用更便宜模型
+- 跟踪 AI 编程会话的每项成本并按数据调整设置
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b9e6944f4666` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `994b4757a9c4` · [字段定义](../../DATASET.md)*

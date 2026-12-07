@@ -2,9 +2,9 @@
 
 ⭐ 179 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ahaodev/shadmin) · [官网](https://shadmin.ahaodev.com) · 个人维护 · 中文 README
 
-**给开发者提供 Go+React 全栈 RBAC 权限管理后台**
+**Go + React 的企业级全栈 RBAC 权限管理系统**
 
-基于 Gin、Ent ORM、Casbin 与 React（Shadcn UI、TanStack Router、Tailwind CSS）构建的全栈 RBAC 权限管理系统，提供 API 与菜单的细粒度角色权限控制、后端驱动的动态菜单、全局搜索、数据看板、明暗主题等。支持 SQLite（默认）、PostgreSQL、MySQL 多数据库，缓存可选 Redis 或 go-cache。源码方式克隆运行，首启自动初始化 SQLite 并写入种子数据，提供 Swagger 文档与面向 AI agent 的 CLI 文档。
+基于 Gin、Ent ORM、Casbin 构建后端，前端使用 React、TypeScript、Shadcn UI、TanStack Router 与 Tailwind CSS 的权限管理系统。提供 API 与菜单的细粒度角色权限控制、后端驱动的动态菜单、全局搜索、数据看板、明暗主题等能力，缓存支持 Redis 或 go-cache，默认 SQLite 并支持 PostgreSQL、MySQL。首启自动创建 .env、初始化 SQLite 并填充种子数据，默认账号 admin/admin123，另提供 Swagger 文档与面向 AI agent 的 CLI。
 
 ## 筛选速览
 
@@ -21,24 +21,25 @@
 ## 能力要点
 
 - 基于 Casbin 的 API 与菜单细粒度 RBAC 权限控制
+- 多数据库开箱支持：SQLite（默认）、PostgreSQL、MySQL
 - 后端驱动的动态菜单树与权限感知渲染
-- 开箱支持 SQLite/PostgreSQL/MySQL 多数据库
 - 提供面向 AI agent 的 CLI
 
 ## 适用场景
 
-- 快速搭建带角色权限管理的管理后台
-- 为内部系统接入 API 与菜单级权限控制
-- 作为 Go + React 全栈项目开发参考
+- 搭建需要角色权限管理的后台管理系统
+- 作为 Go + React 全栈项目的工程脚手架
+- 让 AI agent 通过 CLI 操作管理系统
 
 ## 场景标签
 
- · 领域:企业应用/权限管理
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L58: - CLI for AI agents
 > L3: **An Enterprise-Grade Full-Stack RBAC Permission Management System Built with Go + React**
+> L18: - 🏗️ **Clean Architecture** — Domain‑driven layered design (Controller → Usecase → Repository)
+> L58: - CLI for AI agents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `73c5322851e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `e5d2b7b56b27` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # Arienax/gxworks-agent
 
-⭐ 60 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Arienax/gxworks-agent) · 个人维护 · 中文 README
+⭐ 60 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Arienax/gxworks-agent) · 个人维护
 
-**三菱 PLC 工程的 MCP 工具与 AI 工作台**
+**三菱 PLC 工程工具：MCP 接入自选模型，生成与校验 Ladder/ST 工程**
 
-面向三菱 PLC 工程流程的 MCP 服务器与可选 Web 工作台：读取项目上下文、按 CPU 检索指令事实与手册证据、执行确定性静态检查，并驱动 GX Works2 原生操作。支持 Ladder、ST、FBD 的生成与离线 .gxw 编辑，SFC 的受控编辑，版本化保存、编译、冷重开与诊断。用户通过任意 MCP 客户端接入自己的模型进行规划、生成与验证；Windows 10/11 x64 提供 MCP 与 Web 发行包，AGPL-3.0 许可。
+面向三菱 PLC 工程的工具集，含两个交付物：MCP 服务器（stdio，供 Codex/Claude Desktop/DeepSeek Harness 等 MCP 客户端接入）与打包的 Web 工作台。核心机制是对 GX Works2/3 工程文件做离线解析与对象级编辑（Ladder/ST/FBD/SFC）、基于 version_id 的版本化保存与诊断、确定性语义检查；安装了 GX Works2/3 时可执行本地编译、程序检查、保存与冷重开。描述提到结构化事实图谱与 CPU 感知 RAG（实体/FTS5-BM25/Dense/LSA、RRF）。仅提供 Windows x64 包，内含自带 Python 运行时。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- MCP 服务器可独立运行，接入 Codex、Claude Desktop、DeepSeek Harness 等客户端
-- 离线检查、编辑与保存 .gxw 文件，无需安装或启动 GX Works2
-- 按 CPU 型号限定指令支持的模型目录与能力检查
-- 持久原生会话在单个 GX Works2 进程内执行多步编辑、编译与地址查询
+- 提供 MCP stdio 服务器与 Web 工作台两种入口，本地模式运行可写工作区
+- 对 .gxw/.gx3 工程离线解析、编辑与检查，无需安装厂商软件
+- 安装 GX Works2/3 后可执行本地编译、程序检查、保存与冷重开并逐项报告结果
+- FX3→FX5、Q/L→iQ-R 的 ST 迁移诊断（依据手册给出建议）
 
 ## 适用场景
 
-- 用自然语言描述需求并生成 Ladder/ST/FBD 工程候选
-- 离线检查和修改现有 .gxw 项目并保存新版本
-- 通过 GX Simulator2 与监控进行仿真测试后再交付到 PLC
-- 为 FX/Q/L 系列 CPU 维护带版本记录的工程产物
+- 在 MCP 客户端中让模型读写与生成三菱 PLC 工程
+- 离线编辑现有 .gxw/.gx3 工程并保留未知记录
+- 对旧 CPU 项目的 ST 代码做迁移检查后迁移到 FX5/iQ-R
+- 本地 GX Works 环境中自动化编译、检查与版本保存
 
 ## 场景标签
 
-`编码 Agent` `代码生成` `代码审查` · 领域:编码与开发
+`RAG` `代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  MCP engineering tools and an AI workbench for Mitsubishi PLC workflows.
-> L27: Connect any MCP client—such as Codex, Claude Desktop, or the DeepSeek Harness plugin—to use the engineering tools w
+> L7: GXWorks Agent is an engineering toolkit for Mitsubishi PLCs. Connect your own model over MCP, or use the bundled Web
+> L61: 1. **Import a project:** Drop a `.gxw` file into the Web chat or choose **Import GXW**. In MCP `local` mode, call `
+> L104: GX Works3 uses a dedicated MCP file workflow. Standard Web project creation continues to use GX Works2. Offline in
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `1eaa8c99735a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `d66deef0e8a5` · [字段定义](../../DATASET.md)*

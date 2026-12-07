@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/igorls/comfyui-h3-editor) · [官网](https://igorls.github.io/comfyui-h3-editor/) · 个人维护
 
-**ComfyUI 内的 MiniMax H3 时间线视频编辑器，可让 agent 生成视频**
+**ComfyUI 内的 MiniMax H3 时间线视频剪辑编辑器**
 
-作为 ComfyUI 自定义节点运行的时间线视频编辑器：用户用文字描述镜头，编辑器构建 ComfyUI 工作流并由本地 GPU 渲染视频片段，支持角色一致性（@Name 引用）、片段扩展拼接、音频混音、转场与导出。内置多个 H3 系模型与 LoRA 选择，也可接入任意 OpenAI 兼容端点、Anthropic、Gemini 或 Ollama 让语言模型撰写镜头文本；全部功能以 HTTP 调用暴露并附带 agent skill。依赖较新的 ComfyUI（0.43+）并需下载约 54 GB 模型文件。
+运行在 ComfyUI 内的自定义节点包，为 MiniMax H3 视频生成提供时间线编辑器：用户写分镜文本，由本机 GPU 渲染视频片段，支持角色一致性（@Name 引用带图片与语音的成员）、片段延长/桥接/合并、剪辑分割变速转场、音乐与旁白混音导出。内置多个 H3 系模型选择，可挂 LoRA 与加速节点，也支持语言模型代写分镜（OpenAI 兼容端点/Anthropic/Gemini/Ollama）。通过 Comfy Registry 或 git clone 安装，首套模型约 54 GB。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 ComfyUI 内以文字写镜头并直接渲染带声音的视频片段
-- cast 图像保持人物一致，@Name 引用并可为角色配音
-- 全部编辑操作为 HTTP 调用，附带 agent skill 供 agent 使用
-- 支持任意 H3 checkpoint、LoRA 与其他加速节点包接入
+- 写分镜即生成：编辑器自动构建并排队 ComfyUI 图，边采样边预览
+- 角色一致性：成员最多 8 张参考图，@Name 或拖入文本引用
+- 无可见切点的片段延长/桥接，从真实帧与声音延续
+- 全部功能以 HTTP 调用暴露，附 agent skill 供 agent 生成视频
 
 ## 适用场景
 
-- 在自己 GPU 上用文字生成并剪辑短片
-- 保持同一角色跨镜头一致的多镜头视频制作
-- 让 agent 按工作流自动生成视频
+- 在 ComfyUI 里写分镜并用自己的 GPU 渲染短片
+- 保持角色与场景一致地生成多镜头成片
+- 让 agent 通过 HTTP 接口自动产出视频
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: A timeline video editor for MiniMax H3, inside ComfyUI. Write your shots,
 > L53: - **Let an agent make the video.** Everything the editor does is an HTTP call,
-> L42: - **Let a language model write.** Describe the video and it writes the shots as
+> L69: You need a recent ComfyUI with its built-in MiniMax H3 support: 0.43 or newer.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `198e1de592bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e4b8c8e03458` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Benboerba620/ai-workspace-hub) · [官网](https://mp.weixin.qq.com/s?__biz=MzcwNTA3NjkzNQ==&mid=2247484256&idx=1&sn=8b7af107a56947b1d14b944445f19d38) · 个人维护 · 中文 README
 
-**把 AI 编程助手变成带长期记忆的投资研究工作台（文件协议）**
+**把 AI 编程助手变成长期记忆研究工作台**
 
-一套基于 Markdown 文件协议的工作区：让 Codex / Claude Code / Cursor 等能读写文件的 AI agent 进入目录后按 AGENTS.md 路由执行研究工作流。六大能力：wiki 摄入、公司/行业研究、股票筛选、daily-watch 日报、假设建档追踪、播客转 wiki。知识按 source→exploration→pattern→rule 逐级提炼，配 Research Preflight 按需加载。Core Mode 无需 API key，Enhanced Mode 可选接入 Nasdaq/Tushare/FMP 等数据源。声明不做自动交易、不构成投资建议。
+一套基于 Markdown 文件协议的研究工作台，通过安装协议让 Codex/Claude Code/Cursor/Cline 等文件读写型 agent 获得持久化知识库与研究流程。提供 wiki 摄入、公司/行业研究、快速筛选、假设建档追踪、播客转写摘要、daily-watch 日报六项能力；知识按 source→exploration→pattern→rule 分级提炼并需用户确认晋级。Core Mode 不需 API key 即可运行，Enhanced Mode 按需接入行情与标签模型；数据以免费/付费数据源降级配置。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Markdown 文件协议驱动，任何能读写文件的 AI agent 均可接入
-- Core Mode 零 API key 可运行（wiki 摄入、研究草稿、筛选、假设建档）
-- 知识分级提炼（source/exploration/pattern/rule）与假设复盘闭环
-- 支持 Obsidian 集成（9 个动态视图，默认不装）
+- 以文件协议承载 agent 工作流，任何可读写文件的 agent 皆可接入
+- 知识分级提炼（source→pattern→rule）并保留用户确认与失效条件
+- Core Mode 零 API key、零联网可运行，含 Research Preflight 轻量扫描
+- 可选 Obsidian 集成，提供 9 个动态阅读视图（需 Bases 1.9+）
 
 ## 适用场景
 
-- 投资研究员建立带长期记忆的公司/行业研究流程
-- 个人投资者用 AI agent 做股票筛选、盯盘日报与假设跟踪
-- 用 Obsidian 管理 AI 摄入整理的资料库
+- 管理长期股票/行业研究并持续验证假设
+- 把文章、播客自动整理进个人 wiki 知识库
+- 生成每日盯盘日报并追踪证据
+- 在 Obsidian 中可视化管理待读研究材料
 
 ## 场景标签
 
-`Agent 记忆` `金融量化` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L22: AI Workspace Hub 解决这个问题。六大能力开箱即用——**核心工作流不需要 API key**。
 > L137: > 系统不在某个模型里，而在这套文件协议里。谁读懂这套协议，谁就接上你的工作流。
-> L127: wiki 变大后也不会每次全量加载。每次研究先运行 Research Preflight：按 `rule -> pattern -> exploration` 加载相关可复用知识，同时扫描 `entities / concept
 > L143: |**Core**|不需要|wiki 摄入（无脚本自动标签）、研究草稿、快速筛选、假设建档、断点续传|临时未配置 API 时|
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `e3bca8ef7f6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `8630e635f698` · [字段定义](../../DATASET.md)*

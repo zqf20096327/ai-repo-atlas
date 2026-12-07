@@ -2,9 +2,9 @@
 
 ⭐ 184 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
 
-**AI CLI 与本地 MCP 桥：把 25 种 AI 客户端接入 2000+ 模型和 API**
+**把 25 种 AI 客户端接入 2900+ 模型与数据 API 的 CLI/MCP 桥**
 
-SandBase CLI 是一个 Node.js 命令行工具与本地 MCP 桥，通过一次浏览器 OAuth 授权把 Cursor、Claude Code、Codex 等 25 类 AI 客户端连接到 SandBase 的 2000+ 模型与数据 API（搜索、社交媒体、抓取、电商、金融、图像/视频/音频生成）。提供 discover/inspect/run 的工作流，调用前可查看输入 schema 与价格；数据 API 每组织每天 100 次免费额度。无后台守护进程，密钥以 0600 权限存本地。模型调用按量计费。
+SandBase CLI 是一个本地 MCP 桥与命令行工具：运行 connect 完成浏览器 OAuth 授权后，将 Claude Code、Cursor、Codex 等客户端配置到统一的 SandBase API，可调用 LLM、图像、视频、音频模型及搜索、社交、爬取、电商、金融类数据 API。提供 discover/inspect/run 等工具与 doctor、catalog、unregister 命令；数据 API 每组织每日 100 次免费调用，之后按次计费。需要 Node.js 20+；无后台进程。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ SandBase CLI 是一个 Node.js 命令行工具与本地 MCP 桥，通过一次�
 
 ## 能力要点
 
-- 本地 MCP 桥按需启动，无守护进程与后台进程
-- 25 类客户端自动配置（Cursor/Claude Code/Codex/Gemini CLI 等）与 doctor/catalog 只读检查
-- discover→inspect→run 流程在计费调用前展示 schema 与实时价格
-- 每个 GitHub release 附 SHA-256 校验，可固定版本安装
+- 一条命令为 25 个客户端自动配置本地 MCP 桥，支持回滚（unregister）
+- 统一账户调用 2900+ 模型/API，无需分别管理各家密钥
+- discover/inspect 先行确认模式与价格后再计费执行，运行记录可查
+- GitHub 发布附带 SHA-256 校验，支持 npm/Homebrew 安装
 
 ## 适用场景
 
-- 让 AI 编码代理统一调用模型与数据 API，无需分别管理各平台账号
-- 通过自然语言搜索社交数据、生成图片/视频/音频内容
-- 在调用前审查价格与参数，控制 API 支出
+- 在多个 AI 编码工具间共享同一套模型与数据 API 接入
+- 让 agent 通过 sandbase_* 工具搜索数据并调用图像/视频模型
+- 无本地客户端时直接在终端用 API key 调用模型与数据 API
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14:  SandBase CLI connects AI clients to 2,000+ AI models and APIs
-> L267: │   Your Agent    │  MCP    │  Local Bridge │  HTTPS  │    SandBase API     │
+> L14:  SandBase CLI connects AI clients to 2,900+ AI models and APIs
+> L24: Connect your AI assistant to SandBase models and data APIs through the Model Context Protocol. Search, work with so
+> L52: inspect, and run available SandBase models and APIs through the local MCP bridge.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c88dedc6bf81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `45be8ac00a29` · [字段定义](../../DATASET.md)*

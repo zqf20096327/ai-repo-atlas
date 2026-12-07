@@ -2,9 +2,9 @@
 
 ⭐ 143 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pacocartones/free-llm-api-hub) · [官网](https://freellmapihub.com/) · 组织维护
 
-**给开发者的免费额度 LLM API 核验数据集：95 家、逐条溯源**
+**面向开发者的免费额度 LLM API 数据集：逐条溯源与定期核验**
 
-一个持续核验的数据集，收录提供免费额度、试用金或零成本配额的 95 家 LLM 及相邻模型 API（图像、语音、嵌入、重排、OCR），每条注明核验日期并溯源至服务商官方文档，未确认项被标记。数据以 data/providers.json 机器可读格式提供，配套交互式浏览器、按需求分类的合集页面与 API 端点查询；Top 10 排名由脚本从数据自动计算。声明为社区维护、与所列服务商无关联，并专列'并不免费'一节澄清常见误认。
+持续核验的免费层/试用额度 LLM 及相邻模型 API 数据集，覆盖 95 家提供商：文本、语音、嵌入、图像、rerank 与 OCR。每条记录标注核验日期并溯源到提供商官方文档，无法确认的条目单独标记；数据存放于 data/providers.json，机器可读，并提供交互式浏览器、按需求分类集合、打分榜单及「Not free」澄清页。README 明确声明为社区独立维护，与所列提供商无隶属关系，并提示免费条款随时变更需自行核实。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 95 家服务商条目均注明核验日期并溯源至官方文档
-- data/providers.json 机器可读数据与 JSON API 端点
-- 按无信用卡/无手机验证/可商用/OpenAI 兼容等维度分类合集
-- 'Notably NOT free' 一节逐条澄清 OpenAI、Anthropic 等的免费误认
+- 95 家提供商，每条记录标注核验日期并溯源官方文档
+- 机器可读的 data/providers.json，提供 JSON API 端点
+- 按需求组织的分类集合：无信用卡、无手机验证、可商用等
+- 「Not free」章节澄清 OpenAI/Anthropic 等无免费 API 层的常见误解
 
 ## 适用场景
 
-- 做副业项目前找一家不用绑卡就能调用的 LLM API
-- 需要 OpenAI 兼容端点的免费供应商时快速筛选
-- 查证某家 API 是否真有免费额度及其限制条款
+- 为副业项目筛选真正免费、可长期使用的 LLM API
+- 需要无需信用卡或手机验证即可注册的 API
+- 查找支持商用、OpenAI 兼容端点或 EU 托管的免费 API
+- 构建 RAG 时寻找免费嵌入与 rerank API
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2669790dc9f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c1153e216dea` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
 
-**研究者用开放数据 cfDNA 多癌早期检测方法基准**
+**cfDNA 多癌早检开源方法基准：公开血浆队列上可复现评分**
 
-开源计算框架与基准，基于公共血浆队列（FinaleDB、TCGA、GEO）做多癌早期检测（MCED）方法研究：组合肿瘤知情突变 panel（CADD/AlphaMissense 加权）与肿瘤无关片段组学通道（DELFI、核小体定位、末端基序等约 70 维特征），含跨研究协调、两种混杂对照、留一研究外推验证、正则化后期融合与贝叶斯模型平均，并提供 FastAPI /predict 接口与快速上手 notebook。仅限研究用途，非临床验证，不作为医疗器械；作者在寻求湿实验合作方提供带标签队列做外部队列验证。MIT 许可，结果数字可追溯至提交的 JSON 工件。
+面向 cfDNA 多癌早期检测（MCED）研究的开源计算框架与基准：将肿瘤知情突变 panel 与肿瘤不可知片段组学通道融合为约 70 维特征，配合贝叶斯 Kalman 纵向追踪与两阶段 CET 流程，输出癌症检测分数与组织起源预测。所有实验基于公开数据（FinaleDB、TCGA、GEO），每个数字对应已提交的 JSON 工件，可端到端审计；带 FastAPI /predict 接口与 Jupyter 快速上手 notebook。项目声明仅供方法研究、未经临床验证、非医疗器械，并公开征集湿实验室队列合作。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 跨研究基准：5 种子×5 折 OOF 与逐研究 z-score 协调及两种混杂对照
-- 在从未训练的公共出版物上做外部验证（pub 7 AUC 0.9444，pub 1 AUC 0.708）
-- 5 通道 DELFI 片段组学特征提取与突变通道后期融合
-- 提供 FastAPI /predict、Jupyter 快速上手 notebook 与可复现脚本
+- 5 通道 DELFI 片段组学特征提取 + TCGA 突变 panel（CADD/AlphaMissense 加权）融合
+- 跨研究基准含真混杂对照与留一研究外推两种验证协议
+- FastAPI Swagger UI 提供 POST /predict 推理接口
+- 公开征集带肿瘤负荷轴的临床血浆队列做外部验证
 
 ## 适用场景
 
-- 在公共 cfDNA 队列上复现或对比 MCED 检测方法
-- 评估模型跨研究/跨检测平台迁移性能
-- 为癌症早筛研究做片段组学特征提取与融合实验
+- 在公开 cfDNA 队列上复现或扩展 MCED 检测基准
+- 评估新片段组学/甲基化特征在跨研究设定下的迁移性
+- 为 cfDNA 方法学论文生成带混杂对照的基准数字
+- 作为湿实验室合作的现成分析管线基线
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:生物医学/癌症检测方法研究
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `ec180ab8b7b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d676fc8424ee` · [字段定义](../../DATASET.md)*

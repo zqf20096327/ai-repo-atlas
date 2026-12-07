@@ -2,15 +2,15 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/shen-shanshan/vllm-dev-skills) · [官网](https://shen-shanshan.github.io/vllm-dev-skills/) · 个人维护 · 中文 README
 
-**面向 vLLM 开发全流程的 Claude Code 技能集（17 个）**
+**为 vLLM 开发者提供覆盖开发全生命周期的 Claude Code 技能集**
 
-由个人维护的 Claude Code agent 技能合集，覆盖 vLLM 开发生命周期：ROCm 环境初始化、贡献机会发现、特性/模型代码解读（生成中文技术文档）、特性设计与 RFC 生成、ROCm 代码实现、PR 描述/测试生成、benchmark 对比分析、trace 对比、PR 总结与 ROCm 专项 review、issue 分析与技术博客写作。每个技能以斜杠命令调用，需软链接到 Claude Code 官方技能目录使用；部分技能面向 AMD/ROCm 后端场景。
+一组面向 Claude Code 的 agent 技能，覆盖 vLLM 开发生命周期各环节：ROCm 开发环境准备（容器内一键初始化、可跳过已完成步骤）、贡献机会发现、中文教程生成、功能设计与 RFC 起草、ROCm 代码贡献与 PR 描述生成、测试与基准脚本生成、PR 分析与审查报告，以及知乎/公众号格式的中文技术博客写作。技能组合成完整开发闭环，用自然语言描述任务即可由 agent 匹配技能。部分技能编码作者个人环境与风格，README 建议用户 fork 定制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 17 个覆盖环境搭建、代码阅读、贡献、性能分析、review 的 vLLM 开发技能
-- vllm-rocm-env-prepare 在 nightly ROCm 容器内构建免编译 editable vLLM 环境
-- vllm-rocm-pr-review 输出含 Mermaid 图、风险表与可复制英文评论的中文报告
-- 技能通过软链接到 ~/.claude/skills 安装，兼容 Claude Code
+- 19 个技能覆盖发现/学习/设计/开发/测试/提交/分享的开发闭环
+- vllm-rocm-env-prepare 在 nightly 容器内一键搭建开发环境并跳过已完成步骤
+- 生成中文技术教程与博客，含知乎与公众号适配版本
+- infx-config-alignment 在基准运行前比对本地与 CI 配置差异并等待确认
 
 ## 适用场景
 
-- vLLM 社区贡献者寻找可贡献的任务并生成 RFC/PR 描述
-- 在 ROCm 容器中快速初始化 vLLM 开发环境
-- 生成 vLLM 特性与模型的中文技术教程
-- 对比 benchmark 与 kernel trace 分析性能差异
+- 为 vLLM 社区寻找可贡献的任务与待解决问题
+- 为 vLLM 功能或模型生成中文学习教程
+- 在 AMD ROCm 环境实现仅限 ROCm 路径的代码变更并维护 PR 描述
+- 将性能优化工作整理成中文技术博客发布
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: A curated collection of Claude Code agent skills that accelerate the entire vLLM development lifecycle — from unders
-> L9: |Name|Category|Description|Rec|
+> L7: A curated collection of Claude Code agent skills that accelerate the entire vLLM development lifecycle — from unders
+> L39: These skills are not meant to be called one by one. Together they cover one development loop, from finding a proble
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `c0cfd07e0420` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `d3af01641a18` · [字段定义](../../DATASET.md)*

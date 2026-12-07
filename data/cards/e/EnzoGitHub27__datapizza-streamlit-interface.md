@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/EnzoGitHub27/datapizza-streamlit-interface) · [官网](https://deepaiug.vercel.app) · 组织维护
 
-**面向终端用户的 Streamlit LLM 聊天界面，支持本地 Ollama 与云模型**
+**面向非技术用户的本地/云端 LLM 聊天界面，含 RAG 与隐私保护**
 
-意大利社区 DeepAiUG 维护的 Streamlit 聊天应用：多提供商接入（本地 Ollama、Remote host、OpenAI 云，Anthropic/Google 需附加包，兼容 OpenAI 的自定义端点），提供 RAG 知识库（本地文档、Obsidian/LogSeq/Notion vault、MediaWiki/DokuWiki、对话沉淀的 Chat KB）、苏格拉底式提问按钮、仅本地运行的 Vision 与文件上传。隐私机制：云请求默认阻断 KB/附件/图片，可选混合模式下经本地 rizzo-pii 将个人数据替换为占位符后再发送。Windows/Mac/Linux 提供一键安装脚本，无需技术背景。
+DeepAiUG 社区的 Streamlit 界面，基于 Datapizza AI 库构建，用于与本地（Ollama）、远程主机和云端 LLM 对话。提供多轮对话、流式输出、Markdown/JSON/PDF 导出、对本地文档与 Obsidian/LogSeq/Notion vault 的 RAG 知识库、多 wiki 支持、苏格拉底式提问按钮。隐私机制包括可选的混合环境：文本发送到云模型前经 rizzo-pii 本地替换个人数据（默认关闭），图像 vision 仅限本地模型。提供 Windows/Mac/Linux 一键安装脚本，面向无技术背景用户。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 多提供商接入：Ollama 本地、Remote host、OpenAI 云及兼容 OpenAI 的自定义端点
-- RAG 知识库覆盖本地文档、Obsidian/LogSeq vault、MediaWiki/DokuWiki 与 Chat KB
-- 可选混合环境：rizzo-pii 在发送云端前将个人数据替换为占位符，返回后本地还原
-- Vision 仅本地运行，图像不发送云端或公网 Remote host
+- 多 provider：Ollama 本地、Remote host、OpenAI 云端，Anthropic/Google 需额外安装包
+- RAG 知识库支持本地文档、多 wiki 与 Obsidian/LogSeq/Notion vault，v1.17 起支持多索引共存
+- 可选混合环境：rizzo-pii 在云端请求前本地替换个人数据，默认关闭
+- Vision 仅限本地模型（LLaVA、Moondream），图像不上传云端
 
 ## 适用场景
 
-- 在本地 Ollama 上运行隐私优先的文档问答与聊天
-- 把 Obsidian/LogSeq 笔记 vault 作为 RAG 知识库进行检索问答
-- 需要向云端模型提问但要求先匿名化个人数据的场景
+- 不写代码地在本地运行一个带知识库的聊天界面
+- 对 Obsidian vault 和本地文档做问答检索
+- 向云端模型提问时本地替换个人敏感信息
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `AI 助手` · 领域:对话与助手
+`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `8860db6c1097` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a001b4527941` · [字段定义](../../DATASET.md)*

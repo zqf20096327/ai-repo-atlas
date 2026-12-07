@@ -2,9 +2,9 @@
 
 ⭐ 3,230 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MaxMiksa/Autonomous-Company) · 个人维护 · 中文 README
 
-**在自己电脑上 24/7 自主运转的 14 角色 AI 公司框架**
+**在本地 PC 上持续运行的多 Agent AI 公司框架**
 
-基于 Agentic Workflows 的多智能体框架：由持续循环脚本读取共享工作摘要、按需组建团队、执行任务并写回共识文件，跨周期持久化产品文件、日志与用量数据。默认通过 Claude Code 与 Codex CLI 驱动，可选 Cursor 与 OpenAI 兼容适配器（需显式配置）。提供本地 Product Center 仪表盘，支持最多四个项目并行、批量创建与模板队列；通过 launchd/systemd 守护进程或 PowerShell 脚本运行于 macOS 与 Windows/WSL，MIT 许可，含中文文档。
+基于 Agentic Workflows 的多 Agent 编排框架：以 14 个专家角色定义（CEO/CTO/DHH 风格角色提示）组成虚拟团队，循环读取 PROMPT.md 与 consensus.md，在人类设定的目标、权限与预算内自主执行研究与编码。默认经 Claude Code 与 Codex CLI 驱动，支持 macOS 与 Windows/WSL，依赖 launchd/systemd 守护进程持续运行，并附本地仪表盘（Product Center）管理并行项目、队列与用量预算。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 14 个基于真实专家心智模型的角色定义与 30+ 可复用技能
-- 循环式自主工作：consensus.md 驱动下一周期决策
-- 本地 Product Center：产品目录、只读导入、并行与模板队列
-- launchd/systemd 守护进程与 PowerShell 双平台命令
+- 14 个专家角色定义与 30+ 可复用技能（deep research、scraping、SEO 等）
+- consensus.md 文件式人机协作（HITL）与每轮循环的持久化记忆
+- 本地 Product Center 仪表盘：默认并行 4 项目、模板批量创建、用量与预算控制
+- 跨 macOS/Windows WSL 的守护进程与命令行工具链（make start/pause/resume 等）
 
 ## 适用场景
 
-- 让多角色 agent 团队在给定目标与预算内自主完成产品开发
-- 本地仪表盘集中管理多个并行 AI 工作项目
-- 按预算与权限治理持续的自主工作流
+- 让 Agent 团队 24/7 持续推进个人产品或原型项目
+- 按预算与权限限制运行自主工作流并查看每轮产出
+- 在本地仪表盘中并行管理多个 AI 驱动的项目循环
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Powered by **Agentic Workflows**, this project provides 14 **AI agent role definitions**, each drawing on an expert'
-> L10: Powered by Claude Code (default) and Codex CLI on macOS + Windows/WSL, with a local dashboard on both hosts.
-> L45:   └── scripts/core/auto-loop.sh (continuous loop)
+> L12: Powered by **Agentic Workflows**, this project provides 14 **AI agent role definitions**, each drawing on an expert
+> L186: Autonomous-Company is not a simple LLM API wrapper, but a highly decoupled **Multi-Agent System (MAS)**. Its techn
+> L200: * **Role-based Teaming**: The team skill recommends selecting 2-5 relevant roles from 14 definitions for the curre
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `f7e15c543b8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `a29cc6864559` · [字段定义](../../DATASET.md)*

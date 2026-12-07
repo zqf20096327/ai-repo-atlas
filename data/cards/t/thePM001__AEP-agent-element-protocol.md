@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/thePM001/AEP-agent-element-protocol) · [官网](https://aep.newlisbon.agency) · 个人维护
 
-**给 AI agent 提供确定性零信任输出管控的治理协议库**
+**为 AI agent 提供确定性零信任输出管控与治理协议**
 
-AEP v2.9 是一套参考协议库，由 Base Node 本地内核等 20 个组件组成：agent 的每个动作（工具调用、API 请求、工作流、资金操作）先封装为加密签名的 capsule，经 Unified Validation Envelope 的 15 道墙与 Admit Gate 单遍裁决，默认拒绝，仅放行合规输出；附审计账本、gVisor 沙箱、策略语言 GAP、模型网关等组件。面向构建 agent 系统的开发者。提供 Docker Compose 与 Rust 源码构建两种运行方式。
+AEP 是一套面向 agentic 系统的治理协议库：在 agent 与其可触达的接口（REST API、工作流、事件系统、IaC、智能合约等）之间放置本地内核（Base Node），agent 的每个动作以加密签名的 capsule 提交，经 Unified Validation Envelope 的 15 项检查与 Admit Gate 单次判定，默认拒绝（deny），仅合规输出被执行，并写入 hash 链审计账本。包含 20 个协议组件（Scanners、Economics、AgentMesh、Model Gateway、TLA+ 形式化模型等），各组件在 README 中标注了 Active-Hardening 到 Prototype/Unwired 的成熟度刻度。提供 Docker 部署与 Rust 源码构建，兼容 Claude Code/Cursor/Codex 编码 agent。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ AEP v2.9 是一套参考协议库，由 Base Node 本地内核等 20 个组件�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Base Node 内核在动作执行前裁决 agent 输出，违反策略即拒绝
-- 动作经加密签名 capsule 传输，15 道验证墙单遍判定，缺省拒绝
-- Rust CAW 将 agent 命令运行于 gVisor 沙箱
-- 含 SQLite 运行时账本与 Merkle 证明审计层（Evidence Ledger）
+- Base Node 本地内核对所有 agent 输出做先校验后执行准入
+- capsule 加密封装 + 15 面墙单次判定 + 默认 deny
+- gVisor 沙箱运行 agent 主机命令，SQLite hash 链审计账本
+- 20 个协议组件附成熟度刻度（Active-Hardening 至 Prototype/Unwired）
 
 ## 适用场景
 
-- 为 agent 系统加一层输出管控，拦截违规工具调用与 API 操作
-- 需要可审计的 agent 动作记录与防重放机制
-- 在沙箱中运行 agent 的主机命令
-- 为 coding agent（Claude Code/Cursor/Codex）配置治理
+- 为执行 API 调用或资金操作的 agent 系统加策略准入层
+- 对编码 agent 的仓库变更做受控草稿环境（EDE）
+- 需要对 agent 动作留可验证审计链的合规场景
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI agent 治理/安全基础设施
 
 ## 证据(README 行号)
 
-> L48: AEP 2.9 is a reference protocol library: a set of working components a builder attaches to a system. The Base Node 
-> L138: **What it is:** The Base Node is the governance kernel of AEP. It runs on your own machine as one daemon and no ac
+> L20: AEP (Agent Element Protocol) is an advanced deterministic mechanism for total control of AI output. An agent does n
+> L97: |17|Model Gateway|Active - Hardening|88 %|The governed route for model calls to several providers, with checks on t
+> L119: ### Coding agents (Claude Code, Cursor, Codex)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `81a96a94588f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `21b282579483` · [字段定义](../../DATASET.md)*

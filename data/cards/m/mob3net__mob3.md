@@ -4,7 +4,7 @@
 
 **面向 Vim 用户与 AI agent 的终端网页浏览器**
 
-以 Go 编写的终端网页浏览器，内置 HTML 渲染引擎、JavaScript 运行时、ANSI 渲染与内联图片支持，提供 Vim 式按键、鼠标操作与浏览器式导航；定位为内容浏览器，面向文本型页面，不渲染 YouTube 等重 JavaScript 应用。通过 `mob3 -mcp` 以 headless 模式运行 Model Context Protocol 服务器，提供 navigate/snapshot/links/form 等约 30 个工具供脚本与 AI agent 无 GUI 操控网页。提供 Linux/macOS 静态二进制、Docker 镜像与源码构建；配置文件为可选，不启用时不落盘。
+MOB3 是用 Go 编写的终端网页浏览器，内置 HTML 渲染引擎、JavaScript 运行时、ANSI 渲染与内联图片支持，提供 Vim 风格按键、鼠标操作和浏览器式导航。通过 `-mcp` 可启动无头模式，以 Model Context Protocol over stdin/stdout 的形式暴露 navigate、snapshot、form、evaluate 等 30 余个工具，供脚本与 AI agent 无 GUI 控制浏览器。项目定位为内容浏览器，对重 JavaScript 的现代 Web 应用支持有限；提供 GitHub Releases 静态二进制、Docker 镜像与源码构建三种获取方式。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 内置 HTML 渲染引擎、JavaScript 运行时与 ANSI/内联图片支持
-- `-mcp` 启动 headless MCP 服务器，提供约 30 个页面操控工具
-- 单静态二进制，发布覆盖 Linux/macOS 多架构
-- 可选加密 profile 文件保存历史/cookie，不启用则不写入磁盘
+- 内置 HTML 渲染引擎与 JavaScript 运行时的终端浏览器
+- `mob3 -mcp` 以 stdio MCP server 暴露 30 余个浏览器操作工具
+- 静态二进制发布，覆盖 Linux 与 macOS 多架构
+- Vim 风格交互、reader 模式、PNG 截图与 profile 管理
 
 ## 适用场景
 
-- 在终端内以 Vim 按键浏览文本型网页
-- 让 Claude Code/Cursor 等 MCP 客户端 headless 操控网页（导航、填表、读文本）
-- 脚本中用 -png 截取网页为终端栅格 PNG
-- 低资源环境下替代图形浏览器阅读内容
+- 在终端中以 Vim 按键习惯浏览文本为主的网页
+- 让 AI agent/脚本通过 MCP 无头读取页面文本、操作链接与表单
+- 用 `-png` 命令行批量抓取网页截图
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `494cd5233666` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c2a949545097` · [字段定义](../../DATASET.md)*

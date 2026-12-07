@@ -2,9 +2,9 @@
 
 ⭐ 44 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/qlan-ro/mainframe) · [官网](https://github.com/qlan-ro/mainframe) · 个人维护
 
-**统一界面编排 AI 编码 agent 的开发环境（桌面+守护进程+移动端）**
+**统一管理多个 AI 编码 agent 的桌面开发环境**
 
-由无头守护进程与客户端两部分构成：守护进程生成并监管 Claude Code、Codex 等 agent CLI，管理项目与会话历史，暴露 HTTP/WebSocket API；客户端包括桌面应用（内建守护进程）、未发布的移动伴侣应用，可通过 Cloudflare Tunnel 配对远程守护进程。桌面端提供文件编辑、沙盒预览、看板任务管理、@引用上下文等功能，并有基于 manifest.json + activate() 的插件系统。作者声明项目为个人周末项目、进行中、Windows/Linux 未测试。
+将 Claude Code、Codex 等 AI 编码 CLI 收拢到一个界面：由一个 headless daemon 负责启动并监督各 agent CLI、管理项目与会话历史，并通过 HTTP/WebSocket API 暴露给客户端；桌面应用内置 daemon，也可在服务器上独立安装，支持远程配对与隧道访问。附带的辅助功能包括应用内文件编辑、沙箱预览、看板任务管理与移动端伴侣应用。项目由个人业余维护，处于开发中，Windows/Linux 版本未经测试。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 守护进程生成并监管 Claude/Codex 等 agent CLI，暴露 HTTP/WS API
-- 多项目会话管理、应用内文件编辑与沙盒预览
-- 通过命名隧道配对远程守护进程与移动伴侣应用
-- 能力声明的插件系统，Claude 适配器本身即插件
+- daemon + 客户端架构，全部功能经 HTTP/WebSocket API 暴露
+- 统一接口切换 Claude、Codex 等 agent CLI 而不改工作流
+- 多项目会话管理与跨项目历史
+- 独立 daemon 可装在服务器，桌面/移动端远程配对
 
 ## 适用场景
 
-- 在一个界面里同时管理多个 AI 编码 agent 的会话
-- 在服务器上无头运行 agent 并从桌面或手机远程操控
-- 基于守护进程 API 构建自己的 UI 或自动化集成
+- 在单一界面同时跟进多个项目的编码 agent 会话
+- 在服务器上运行 agent，通过隧道从桌面或手机远程驱动
+- 基于 daemon API 构建自己的 agent 管理界面或自动化
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L24: Mainframe brings all your AI coding agents into one interface. Instead of juggling terminal windows, switching betw
 > L40: - **The daemon** — a headless service that does the real work: spawns and supervises the agent CLIs, owns projects 
-> L44: claude · codex CLIs  ◄── spawns ──  DAEMON  ◄── HTTP/WS ──  desktop app · mobile app · your tools
+> L61: - **Unified provider interface** — One app for Claude, Codex, and potentially other AI coding agents — switch provi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `0739dded0024` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `81fc64046333` · [字段定义](../../DATASET.md)*

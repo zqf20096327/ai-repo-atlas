@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · CC0-1.0 · 推送 2026-12-06 · [GitHub](https://github.com/velo4705/awesome-free-byok-models) · 个人维护
 
-**免费 LLM API 提供商策展清单：按额度/延迟/上下文整理免费层**
+**给开发者整理无需信用卡的免费 BYOK LLM API 供应商清单**
 
-收录提供可自动补充免费额度、注册无需信用卡的文本生成 LLM API 提供商的策展清单。每条条目记录免费配额（RPM/TPD/月度额度）、Base URL、上下文长度、首 token 延迟与工具调用/Schema/错误处理能力标记，并标注核验日期。数据来自提供商文档与 scripts/verify.py 的实时 API 核验。范围明确排除图像生成、试用后付费、逆向访问等情形，并设定免费层失效即移除的策略。
+Awesome 格式的策展清单，收录提供可持续补充免费额度、注册无需信用卡的文本生成 LLM API 供应商，覆盖 43 家 Replenishable 提供商。每个条目给出免费额度、上下文长度、延迟、工具调用能力、OpenAI 兼容 Base URL 与验证日期；数据来自供应商文档和 scripts/verify.py 的实测验证。范围明确排除图像生成、试用后付费、逆向工程接口等，并设有移除政策。面向开发者，用于接入编码工具或自建项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 41 个可自动补充免费额度的 API 提供商
-- 每条记录配额、Base URL、上下文、延迟并标注核验日期
-- scripts/verify.py 实时核验免费层可用性
-- 明确的收录范围与移除策略（免费层付费化即移除）
+- 收录 43 家免费额度可自动补充的 API 提供商
+- 每家标注额度、上下文、延迟、工具调用支持与验证日期
+- 通过 scripts/verify.py 做实时 API 验证与延迟测量
+- 明确的收录范围与移除政策（付费墙/停服/强制验证即移除）
 
 ## 适用场景
 
-- 为编码工具或自建项目挑选免费 LLM API 提供商
-- 某提供商限流后快速找到备选免费层
-- 按配额、上下文长度与延迟对比各提供商免费额度
+- 为编码工具寻找无需绑卡的免费 LLM API
+- 免费额度用尽时从清单中切换备用供应商
+- 接入自建项目前核对各供应商配额与延迟
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: Text‑generation LLM API models that are currently available as free and self‑replenishing from their API providers, 
 > L19: **Scope:** Text-generation LLM API models with a *currently available, self-replenishing free tier* -- without requ
-> L45: Filtered for coding and general chat capability across 41 Replenishable providers.
+> L23: **Data sources:** Quota, context size, and latency figures are drawn from provider documentation and live API verif
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e75d91893c69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d9112e1c27f7` · [字段定义](../../DATASET.md)*

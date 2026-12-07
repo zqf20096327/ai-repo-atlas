@@ -2,9 +2,9 @@
 
 ⭐ 138 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/revolist/revo-ui) · [官网](https://ui.rv-grid.com) · 组织维护
 
-**面向数据密集型应用的多框架 UI 组件库**
+**面向数据分析仪表盘与业务应用的多框架 UI 组件库**
 
-以 @revolist/ui 包发布的前端组件库，提供日期/时间选择器、下拉与多选、图表、时间线、日历、PDF 查看器、AI 助手聊天等控件，覆盖 React、Vue、Angular、Svelte、Preact 及原生 TypeScript 六种使用方式，各框架适配器共享同一套组件实现。零运行时依赖、支持 tree-shaking 的 ESM，组件体积约 15.4 KiB gzip。通过 JSON 预设、主题令牌与 CSS parts 定制外观，提供 SSR 指南与 CDN 免构建用法。AI 部分仅为其中一个组件（聊天消息、提示与任务状态）。
+名为 Revo UI（@revolist/ui）的 MIT 许可组件库，提供日期时间选择器、下拉、图表、可编辑时间线、AI 聊天、PDF 查看器和表单控件，通过适配器支持 React、Vue、Angular、Svelte、Preact 及原生 TypeScript。零运行时依赖，ESM 可 tree-shake，组件加样式 gzip 后约 15.4 KiB。支持 JSON 预设与 CSS parts 定制主题，提供 SSR/水合指南与 CDN 无构建使用方式。AI 聊天仅为其中一组 UI 组件（消息、提示、任务状态）。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 React/Vue/Angular/Svelte/Preact/原生 TS 六种框架接入
-- 零运行时依赖，组件+样式约 15.4 KiB gzip，支持按入口 tree-shaking
-- JSON 预设与主题令牌定制，提供 SSR/水合指南与 CDN 免构建用法
-- 提供日期工具入口 @revolist/ui/dates（UTC 运算、ISO 校验、时区格式化）
+- 适配 React/Vue/Angular/Svelte/Preact/原生 TypeScript，共享同一套组件实现
+- 零运行时依赖、可 tree-shake ESM，组件+样式约 15.4 KiB gzip
+- JSON 预设与 CSS parts 定制主题，含 SSR 与 CDN 使用指南
+- 组件覆盖日期/时间选择、图表、时间线、AI 聊天、PDF 查看等
 
 ## 适用场景
 
-- 为分析仪表盘搭建日期选择、图表、下拉筛选等控件
-- 在多框架技术栈中复用同一套组件实现
-- 在应用中嵌入 AI 聊天界面与 PDF 查看器
-- 在 SSR 应用中按指南引入组件与初始 CSS
+- 为数据分析仪表盘搭建日期选择、图表和筛选类界面
+- 在多种前端框架项目中复用同一套 UI 组件
+- 在业务应用中嵌入 AI 聊天消息界面组件
 
 ## 场景标签
 
- · 领域:前端开发/UI 组件库
+ · 领域:前端开发/UI 组件
 
 ## 证据(README 行号)
 
 > L16: Revo UI (`@revolist/ui`) provides date and time pickers, dropdowns, charts, editable
-> L105: - AI assistant — Chat messages, prompts, suggestions, and task states.
+> L114: - AI assistant — Chat messages, prompts, suggestions, and task states.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `400bdb6703c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e9e3c55c44b3` · [字段定义](../../DATASET.md)*

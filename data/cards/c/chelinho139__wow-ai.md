@@ -2,15 +2,15 @@
 
 ⭐ 197 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chelinho139/wow-ai) · 个人维护
 
-**在魔兽世界游戏内与本地编码 Agent 对话的插件+桥接器**
+**在魔兽世界中与 Claude Code 等编码代理对话的插件+桥接工具**
 
-由 WoW 插件与 Node.js 桥接器组成的工具：在游戏内聊天窗口与 Claude Code、Codex、Grok Build、Antigravity、Hermes 等本地编码 Agent CLI 通信。插件因沙箱无网络，通过屏幕角落彩色方块被桥接器每秒截图四次解码传出，回复经 200 个预置槽位插件从磁盘载入传回。支持多聊天并行会话、进度显示、世界地图画路线、宏生成与 Allow & retry 授权。面向想边玩 WoW 边管理编码任务的开发者。
+由 WoW 插件与外部桥接程序组成的工具：玩家在游戏内聊天窗口向本机已安装的编码代理 CLI（Claude Code、Codex、Grok Build、Antigravity、Hermes）发送任务，代理在后台无头运行，回复回显到游戏聊天。机制上利用插件沙箱留下的两条通道：插件在屏幕角落绘制 4 像素色块供桥接截屏解码（出），桥接写入 200 个预生成槽位插件由游戏按定时器加载（入）。要求窗口化/无边框模式，代理需已安装并登录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过屏幕捕获方块与槽位插件文件实现游戏内外双向通信，仅用官方插件 API
-- 驱动 Claude Code/Codex/Grok/Antigravity/Hermes 五个本地 Agent CLI，可按聊天切换
-- Agent 可读取角色信息、在世界地图绘制编号路线并向导行走
-- 支持 Windows、Linux(Wine/X11) 与 macOS 原生客户端三种运行环境
+- 屏幕色块编码+截屏解码与槽位插件池的双向通信机制
+- 每个聊天独立代理会话，多代理并行并各自绑定工作目录
+- 代理可读取角色/等级/天赋/任务日志，并在世界地图绘制路线与采集点
+- Windows、Linux(Wine/X11)、macOS 原生客户端三平台运行说明
 
 ## 适用场景
 
-- 在魔兽世界中向编码 Agent 发任务，打怪时等回复被游戏内提醒
-- 多个聊天并行管理不同项目文件夹的 Agent 会话
-- 让 Agent 读取角色等级/专业/任务日志并生成游戏宏或地图路线
+- 打副本/做任务时后台跑编码代理任务，完成后游戏内收到提醒
+- 在游戏里让代理生成宏并一键放到动作条
+- 让代理根据采集技能在地图上标注草药/矿石刷新点
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: Chat with your local coding agents from inside **World of Warcraft: Forever**: Claude Code, OpenAI Codex, xAI's Grok
 > L22: WoW addons are sandboxed: no network, no file reads at runtime. Two doors remain. **Out:** the addon draws your mes
-> L29: The bridge drives whichever of these you have installed; each chat can use a different one.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `04defa060eb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `0a3e6e28f27e` · [字段定义](../../DATASET.md)*

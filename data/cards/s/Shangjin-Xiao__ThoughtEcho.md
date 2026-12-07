@@ -2,9 +2,9 @@
 
 ⭐ 51 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Shangjin-Xiao/ThoughtEcho) · [官网](https://note.shangjinyun.cn) · 个人维护 · 中文 README
 
-**给记录灵感和摘录的用户：AI 整理的本地优先跨平台笔记应用**
+**本地优先的跨平台灵感笔记应用，AI 整理摘录**
 
-Flutter 开发的跨平台灵感笔记与摘录应用，支持 Windows/Android/iOS，数据本地存储于 SQLite。核心 AI 功能包括带跨会话长期记忆的 Thoughter agent（工具调用）、AI 问答、周期性洞察与年度报告、AI 分享卡片生成；AI 架构基于 OpenAI 兼容协议，可配置 OpenAI、DeepSeek、Ollama、Gemini、Claude 等预设。非 AI 功能覆盖富文本编辑、多媒体附件、LocalSend 局域网同步与 WebDAV 备份、生物识别隐私保护、多语言界面。AI 服务为可选项，需自行填入 API Key。
+基于 Flutter 开发的跨平台（Windows/Android/iOS）灵感笔记与摘录应用，数据本地存储于 SQLite，API 密钥经 flutter_secure_storage 加密。AI 部分：多 Provider 架构（OpenAI 兼容协议，预置 DeepSeek、Ollama、OpenAI、Gemini、Claude 等），带跨会话长期记忆的 Thoughter agent、AI 问答、周/月洞察报告与分享卡片生成。AI 配置为可选项；支持 LocalSend 局域网同步与 WebDAV 备份，多语言界面含简繁中文。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Flutter 开发的跨平台灵感笔记与摘录应用，支持 Windows/Android/i
 
 ## 能力要点
 
-- Thoughter AI agent 具备跨会话长期记忆数据库与工具调用
-- OpenAI 兼容多提供商架构，预设 Ollama/OpenAI/DeepSeek/Gemini/Claude/OpenRouter/SiliconFlow
-- LocalSend 局域网直传同步 + WebDAV 云备份
-- 本地 SQLite 存储，API Key 经 flutter_secure_storage 加密，支持生物识别隐藏笔记
+- Thoughter AI agent 具备跨会话长期记忆与工具调用
+- OpenAI 兼容多 Provider 架构，预置 7 个服务商
+- 本地优先：SQLite 存储、生物识别隐藏笔记、无追踪
+- LocalSend 局域网直传与 WebDAV 云备份双通道同步
 
 ## 适用场景
 
-- 随手记录灵感并让 AI 自动整理生成周期性回顾报告
-- 网页阅读摘录并一键生成可分享的引用卡片
-- 在多设备间通过局域网或 WebDAV 同步笔记数据
+- 随手记录灵感并摘录阅读内容，交给 AI 整理归档
+- 生成周/月回顾报告与写作趋势分析
+- 多设备间局域网同步笔记并备份到 WebDAV
+- 将笔记一键生成可分享的 AI 卡片
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Flutter 开发的跨平台灵感笔记与摘录应用，支持 Windows/Android/i
 
 ## 证据(README 行号)
 
-> L49: > **ThoughtEcho（心迹）** 是一款优雅、本地优先、AI 赋能的跨平台灵感笔记与知识摘录应用。
-> L55: - 💡 **Thoughter AI Agent & Long-Term Memory**: Multi-provider AI architecture (OpenAI, DeepSeek, Ollama, Gemini, Cl
-> L125:  OpenAI-compatible protocol architecture (Presets: Ollama, OpenAI, DeepSeek, Gemini, Claude, OpenRouter, SiliconFl
+> L48: > **ThoughtEcho（心迹）** 是一款优雅、本地优先、AI 赋能的跨平台灵感笔记与知识摘录应用。
+> L54: - 💡 **Thoughter AI Agent & Long-Term Memory**: Multi-provider AI architecture (OpenAI, DeepSeek, Ollama, Gemini, Cl
+> L136:  Windows, Android, iOS (Web is not supported)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `aef954cacadc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cd217d2fab7e` · [字段定义](../../DATASET.md)*

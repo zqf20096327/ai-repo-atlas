@@ -2,9 +2,9 @@
 
 ⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
 
-**给开发者的编码 agent 编排工具：多 agent 并行产出已测 PR**
+**给编码 agent 的编排器：并行沙箱+隐藏测试出 PR**
 
-单二进制 Go CLI 的编码 agent 编排层：lead agent 把任务拆成互不共享文件的子任务，每个子任务由一个 agent 在独立沙箱中并行构建；一个独立会话预先写出隐藏测试（lead 与 worker 不可见），在干净沙箱中对合并结果运行，最终输出一个 draft PR。引擎自身不含模型代码、不持 API key，通过 Box 和 Agent 两个适配器接入用户已有的 agent CLI 与沙箱。当前沙箱支持 boat 与本地模式，agent 实测路径为 Claude Code，其余标为未在真实运行中验证。
+Go 编写的 CLI 编排工具：将一个编码任务拆分为互不重叠的文件路径，分配给多个并行隔离沙箱（boat 或 docker）中的 agent，开工前由独立会话编写隐藏验收测试，完工后在全新沙箱中运行测试并允许一次有界重试，最终合并为一个带测试结果与成本收据的 draft PR。可选按层级做模型路由（--route）。依赖 bash、git、gh 与 docker/boat，需已登录 claude。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- lead 拆分任务、每子任务一个独立沙箱 agent 并行构建，合并为一个 draft PR
-- 隐藏考试机制：测试先行写入并对 agent 不可见，在干净沙箱验证合并结果
-- 通过 Box/Agent 适配器接入用户已有的 agent CLI 与沙箱，引擎自身不调用模型
-- 提供 JSON 行协议（taskwing engine --json）供脚本、CI 与编辑器驱动
+- 任务拆分为互不重叠路径后多 agent 并行构建
+- 隐藏验收测试机制：worker 不可见，干净沙箱中验证
+- API key 留在宿主机代理，GitHub 登录不进沙箱
+- 多 agent（claude/codex/opencode/gemini）+ 可选模型路由
 
 ## 适用场景
 
-- 把一个大任务交给多个并行 agent 而不让它们互相冲突
-- 在合并前用预先写好的隐藏测试验证 agent 产出
-- 用现有 Claude Code 订阅在不新增 API key 的情况下编排 agent
+- 跨多文件/多包的功能开发与重构并行推进
+- 并行 bug 排查（taskwing hunt）
+- 合并前用独立隐藏测试验证代码改动
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L35: |**Orchestrates your agents**|Your coding agent plans the task. TaskWing starts one agent session per piece, then c
-> L48: - **Your agent, your subscription.** The engine has no model code and no API key of its own. The lead is your own c
-> L49: - **Plugs into what you have.** Bring your sandbox provider and your agent CLIs. TaskWing connects them through two
+> L5:  One coding task in. Parallel sandboxed agents. Verified by a hidden exam. One draft PR out.
+> L36: 2. **Parallel build:** one isolated sandbox (`boat` or `docker`) and one agent (`claude`, `codex`, `opencode`, `gem
+> L49: ## Install
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ea39e49875d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c93f9c2c7be9` · [字段定义](../../DATASET.md)*

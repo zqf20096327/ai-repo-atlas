@@ -1,10 +1,10 @@
 # MindGoblinStudios/grim-tome
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 个人维护
+⭐ 48 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 组织维护
 
-**面向任意 AI agent 的提示词/技能合集（50+ /skills，20 位顾问）**
+**给 AI agent 用户的提示词技能书：50+ /skills 提升日常与编码效率**
 
-AI 提示词法书：收录 50 余个 /skills（.md 提示、代码与设计模式），并设 20 位 'Grim Council' 顾问角色，覆盖 vibecoding 开发流程、日常生活与商业工具、实验性提示工程三大方向。兼容任何 agent 或 harness，主要面向 Grok Bots、Cursor、Codex/ChatGPT、Claude Code 等编码 agent，安装方式为复制仓库 URL 给 agent 或通过各平台插件命令安装；提供 /grim:terface:install 等引导、帮助与更新技能。
+一套以 prompt 与 .md /skills 文件形式分发的 AI 提示词合辑，含 50 余个技能与 20 个顾问角色（Grim Council），分三大板块：vibecoding 开发流程、日常生活与商业的 AI 工作流、进阶实验性提示工程。通过 Claude Code 插件市场、Grok Bot 模板、ChatGPT/Codex 插件等方式安装，或直接将仓库 URL 粘贴给任意 agent 引导安装；兼容任意 agent harness。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ AI 提示词法书：收录 50 余个 /skills（.md 提示、代码与设计模�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 50+ /skills 与 20 位 Council 顾问角色
-- 兼容任何 agent/harness，主打 Grok Bots、Cursor、Codex、Claude Code
-- Grimterface 提供引导安装、路由推荐与版本更新检查技能
-- 含 Lock-in（上下文恢复）、Polish、Layout Previews、Tiramisu 任务分解等技能
+- 50+ /skills 与 20 个顾问角色组成提示词库
+- 支持 Claude Code 插件市场一键安装（/plugin install）
+- 兼容任意 agent harness（Grok Bots/Cursor/Codex 等）
+- 提供 /grim:terface:install/help/update 自安装与更新技能
 
 ## 适用场景
 
-- 在 Cursor/Claude Code 等编码 agent 中加载提示词技能库
-- 用 lock-in 技能在离开后快速恢复上下文
-- 用任务分解技能按依赖把计划拆成并行工作流
+- 在 Claude Code 或 Cursor 中装一套现成的编码提示词技能
+- 把 AI 用作生活管理助手（邮件、待办、餐食计划）
+- 学习与实验进阶提示工程模式
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ AI 提示词法书：收录 50 余个 /skills（.md 提示、代码与设计模�
 
 > L34: An AI Prompt Spellbook. Prompts, /skills & design patterns for getting the most out of any AI agent: everyday life,
 > L44: A collection of prompts, .md files, /skills, artifacts, code & design patterns for working & thinking with AI agent
-> L47: Over 50 /skills
+> L69: This spellbook was designed to work as a prompt.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `880014219182` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b06e9f5a0437` · [字段定义](../../DATASET.md)*

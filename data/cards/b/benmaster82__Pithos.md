@@ -2,45 +2,45 @@
 
 ⭐ 60 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
 
-**个人开发者的本地 LLM 推理引擎，一个可执行文件集成聊天/服务/Agent**
+**无依赖 C 本地推理引擎：跑 LFM2 系模型并带终端对话与 Agent**
 
-用 C11 从零实现、构建时无外部库依赖的 GGUF 模型推理引擎，主要面向 Liquid AI 的 LFM2/LFM2.5/LFM3 架构，实验性支持 Qwen3.6、Qwen4、Inkling 2 Mini 与 d1-2B。单可执行文件内提供终端聊天、OpenAI 兼容 HTTP 服务、网页 Agent（Pandora）、终端 Agent 以及基于 LFM3-Audio-2B 的语音输入输出。CPU 内核使用 AVX2/AVX/NEON，GPU 后端可选 OpenCL、Direct3D 12 或 Vulkan，支持模型大于空闲内存时从磁盘流式读取专家权重，并可运行于 Xbox One 开发者模式。Windows/Linux/macOS 提供预编译二进制或源码构建。
+用 C11 从零编写的本地推理引擎，无外部库依赖，仅调用操作系统 API。运行 Liquid AI LFM2/LFM2.5/LFM3 系 GGUF 模型，也以实验方式支持 Qwen3.6/Inkling 2 Mini 等。单一可执行文件内含终端聊天、OpenAI 兼容 HTTP 服务器、网页 Agent（Pandora，带搜索/文件/MCP 工具）、终端 Agent（执行 shell 命令修代码）及基于 LFM3-Audio-2B 的语音转写与合成。提供 Windows/Linux/macOS 预编译二进制，也可 build.cmd/build.sh/make 从源码编译，可选 OpenCL/D3D12/Vulkan GPU 加速。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单可执行文件集成终端聊天、OpenAI 兼容服务器、网页 Agent、终端 Agent 与语音
-- C11 无依赖构建，仅调用操作系统 API（Win32/POSIX）
-- 三种可选 GPU 后端（OpenCL/D3D12/Vulkan），--gpu 自动选择
-- 模型可超出空闲内存运行：异步预读加专家预测，从磁盘流式加载
+- 单一可执行文件：终端聊天、OpenAI 兼容服务器、网页 Agent、终端 Agent、语音
+- 零依赖 C11 实现，CPU 内核 AVX2/AVX/NEON，可选 OpenCL/Direct3D 12/Vulkan GPU 加速
+- 专家流式读取支持在 16 GB 内存上跑 13.5 GB 模型
+- LFM3-Audio-2B 支持 18 种语言的转写、翻译与流式语音输出
 
 ## 适用场景
 
-- 在普通笔记本上本地运行 LFM2.5 系列 GGUF 模型
-- 局域网内提供 OpenAI 兼容 API（含 Xbox One 主机部署）
-- 让终端 Agent 在项目文件夹里执行命令、改代码并跑测试
-- 通过 /talk 页面进行语音对话或音频转写翻译
+- 在没有云服务的本地笔记本上运行 LFM2 系模型对话
+- 给家庭网络提供一个 OpenAI 兼容的本地 API 服务器
+- 让终端 Agent 在项目文件夹里跑命令、修代码、跑测试
+- 本地语音转写、翻译与语音对话
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `语音识别` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L38: Pithos is an inference engine written from scratch in C11 with **no dependencies**: no external
 > L69: - OpenAI-compatible HTTP server with prompt reuse across turns, also after a restart.
-> L16:  OpenAI-compatible API: chat and audio
+> L103: **Prebuilt binaries** for Windows x64, Linux x64 and Linux ARM64 (experimental) are on the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `bf01af650666` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `3aa862da1699` · [字段定义](../../DATASET.md)*

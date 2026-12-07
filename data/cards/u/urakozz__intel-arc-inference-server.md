@@ -2,9 +2,9 @@
 
 ⭐ 44 · C++ · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
-**面向 Intel Arc Pro B70 显卡的本地 LLM 推理服务器**
+**面向 Intel Arc Pro B70 显卡的从零编写的 LLM 推理服务器**
 
-从零编写的针对一至两张 Intel Arc Pro B70 显卡的 LLM 推理服务器，自带手写 GPU 内核，不依赖 PyTorch 或 vLLM 作为底层。提供 OpenAI 兼容 API，面向长编码 agent 会话场景；支持 MTP/DFlash 投机解码、前缀缓存、tp/replica/pp 多卡并行与 int8 KV cache。仅支持 Linux，需 xe 驱动、Level Zero、GCC 16 与 Rust，从源码 CMake 构建。AGPL-3.0 许可，另提供商业许可。
+以手写 Level Zero / OpenCL 内核为各运行模型调优的 LLM 推理服务器，底层不使用 PyTorch 与 vLLM。提供 OpenAI 兼容 API，面向长编码 agent 会话；默认开启投机解码与前缀缓存，支持单卡/双卡 tp、pp、replica 并行，每卡最多 4 个并发请求共享 KV cache。运行需 Linux 主机及 xe 内核驱动；提供 Docker 镜像、tarball 或源码编译三种获取方式，许可证为 AGPL-3.0 并附商业许可。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 API 的本地推理服务器，无 PyTorch/vLLM 底层依赖
-- 支持 MTP 与 DFlash 投机解码、前缀缓存、int8 KV cache
-- 支持 tp/replica/pp 三种多卡并行模式，可按并发数自动分配上下文
-- 支持 Qwen3.8-27B、Ornith 1.5、Qwen3.8-Flash-Next 等模型
+- 手写 Level Zero / OpenCL 内核，底层无 PyTorch / vLLM
+- 默认开启投机解码（MTP head / DFlash 2 drafter）与前缀缓存
+- OpenAI 兼容 API，支持单卡/双卡 tp、pp、replica 并行与多请求共享 KV cache
+- 提供 Docker 镜像、tarball 与源码编译三种安装方式
 
 ## 适用场景
 
-- 在 Intel Arc Pro B70 上本地部署大模型服务
+- 在 Intel Arc Pro B70 上本地运行 Qwen 系列模型提供推理服务
 - 为 opencode 等编码 agent 提供长上下文推理后端
-- 在单卡或双卡间灵活配置并发与并行策略
+- 在单张 32GB 卡上运行 262,144 token 长上下文模型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A fast LLM server for one or two Intel Arc Pro B70 cards, written from scratch.** Hand-crafted GPU kernels,
-> L4: optimised for each model it runs - no PyTorch, no vLLM underneath - and an OpenAI-compatible API built for long codi
-> L86: You need Linux with the `xe` driver, Intel's compute runtime with `ocloc` and the Level Zero loader, GCC 16 (`g++-1
+> L3: **A fast LLM server for one or two Intel Arc Pro B70 cards, written from scratch.** Hand-written Level Zero / OpenCL
+> L4: kernels tuned for each model it runs - no PyTorch, no vLLM underneath - and an OpenAI-compatible API built for long
+> L111: ```sh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `03e136ac4d98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `de0fb49ad209` · [字段定义](../../DATASET.md)*

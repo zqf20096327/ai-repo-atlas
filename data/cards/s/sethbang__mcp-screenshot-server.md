@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/sethbang/mcp-screenshot-server) · 个人维护
 
-**为 AI 助手提供网页与系统截图能力的 MCP 服务器**
+**给 AI 助手提供网页与系统截图能力的 MCP 服务器**
 
-基于 Model Context Protocol 的截图服务器，向 Claude Desktop、Claude Code、Cursor 等 MCP 客户端暴露两个工具：take_screenshot 用 Puppeteer 无头 Chromium 抓取网页（支持视口、全页、CSS 选择器定位），take_system_screenshot 调用 macOS/Linux/Windows 原生工具截取全屏、窗口或区域。内置 SSRF 防护、路径穿越校验、命令注入防护与并发限制。系统截图功能依赖各平台原生工具（如 Linux 需 maim/scrot 之一），网页截图无需额外安装；提供 npx --doctor 自检命令。
+一个 MCP 服务器，向 Claude Desktop、Claude Code、Cursor 等 MCP 客户端暴露两个工具：take_screenshot 通过无头 Puppeteer 浏览器抓取公开网页，take_system_screenshot 调用各平台原生工具（macOS screencapture、Linux maim/scrot 等、Windows PowerShell+.NET）截取全屏、窗口或区域。网页截图默认以内联图像返回给模型，支持 SSRF 防护、路径限制、并发与超时限制等安全机制；输出路径限定在允许目录内且不覆盖已有文件。通过 npm 安装，需 Node.js 22.13+ 或 24+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Puppeteer 网页截图与三平台原生系统截图两种 MCP 工具
-- SSRF/DNS rebinding/命令注入/路径穿越多层安全防护
-- npx --doctor 探测缺失系统工具并输出对应发行版安装命令
-- 三层测试体系（Unit/Integration/E2E），Linux E2E 经 Docker 运行
+- 两个 MCP 工具：Puppeteer 网页截图与原生系统截图（全屏/窗口/区域）
+- 网页捕获以内联图像返回模型，含降采样与超高裁剪处理
+- 安全机制：SSRF/DNS 重绑定防护、路径遍历限制、命令注入防护、DoS 限流
+- --doctor 命令探测环境并输出针对发行版的缺失工具安装命令
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP 客户端按对话指令截取网页或屏幕
-- 开发调试时让 AI 助手查看本地服务页面（需开启 ALLOW_LOCAL）
-- 为 Agent 工作流补充可视化取证能力
+- 让 Claude Desktop/Cursor 直接截取网页并分析内容
+- 对话中让 AI 助手截取桌面、应用窗口或屏幕区域
+- 为 AI 工作流提供截图保存与回传能力
 
 ## 场景标签
 
- · 领域:AI 工具/桌面自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: An MCP (Model Context Protocol) server that provides AI assistants with screenshot capabilities — both web page capt
-> L111: The server exposes two MCP tools:
+> L15: - **MCP Native** — Integrates directly with Claude Desktop, Cursor, and any MCP-compatible client
+> L112: The server exposes two MCP tools:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `dfd496a7254c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2ba5f25a226f` · [字段定义](../../DATASET.md)*

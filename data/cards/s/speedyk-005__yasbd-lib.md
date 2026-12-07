@@ -2,15 +2,15 @@
 
 ⭐ 37 · Python · MPL-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
 
-**面向生产 NLP 管线的多语言规则式句子边界检测库**
+**面向 NLP 管线的多语言规则句子边界检测库**
 
-纯 Python 的规则式句子边界检测器（SBD），采用两遍流水线：先找出所有候选边界，再用 9 类以上句中模式（缩写表、称号/首字母保护、引号/括号跨度、列表标记等）剔除误报。内置 39 种语言规则（v1.x 已冻结，新语言经 external_lang_packs 外部包加载），提供 detect()/segment() 惰性流式 API、StreamCleaner 文本清理器、pysbd 即插即用适配器与 CLI。源于 chunklet-py 项目，面向 NLP/RAG 管线开发者。
+从零实现的指针式规则 SBD 库，采用两遍管线：先过宽收集候选边界，再用 9+ 类句中模式（缩写、称谓、小数、引号嵌套、目录点线等）剔除误判，支持 39 种语言与运行时语言切换，v1.x 冻结内置语言集、新语言通过外部语言包分发。提供 pysbd 兼容适配器，可无重构替换；detect() 输出边界偏移、segment() 输出句子串，支持流式处理大文档；另附 StreamCleaner 文本清洗与 CLI。源自 chunklet-py 项目。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 两遍流水线：候选边界发现 + 9 类句中模式剔除误报
-- 内置 39 种语言规则，v1.x 冻结后经 external_lang_packs 扩展
-- detect()/segment() 支持流式惰性处理大文档，无需全部载入内存
-- StreamCleaner 清理 mojibake/OCR 伪影/HTML 标记后再切分
-- 提供 pysbd 即插即用适配器
+- 两遍管线：候选边界过宽收集 + 9+ 句中模式剔除误判
+- 支持 39 种语言，运行时切换，语言规则全局缓存
+- 提供 pysbd drop-in 适配器，无需重构即可替换
+- 流式惰性处理大文档，附 StreamCleaner 清洗与 CLI
 
 ## 适用场景
 
-- 为分词、NER、情感分析等 NLP 管线做句子切分预处理
-- RAG 文档分块前获得干净的句子边界
-- 处理 OCR/爬取得到的含噪文本并切句
-- 替换现有 pysbd 调用而不大改代码
+- 新闻文章切句，保留 Dr.、小数、引用不被切碎
+- 为 RAG 向量库入库与检索做文档分块的句子切分
+- 作为 NER、情感分析等管线的快速预处理
+- OCR/抓取噪声文本先清洗再切分
 
 ## 场景标签
 
- · 领域:NLP/文本处理
+ · 领域:自然语言处理/文本处理
 
 ## 证据(README 行号)
 
 > L27: **Y**et **A**nother **S**entence **B**oundary **D**etector is a pair of smart scissors for text. Pointer-based, fro
-> L70: - **📚 Document Chunking & RAG**: Clean sentence boundaries for vector database ingestion and retrieval-augmented ge
+> L69: - **🤖 NLP Pipelines & Text Analytics**: A fast preprocessor for tokenizers, NER, and sentiment analysis across 39 l
+> L143: Tested against 7 competitors (pysbd, sentencex, sentsplit, nupunkt, blingfire, sentence-splitter, spaCy-sentencize
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5b0f17dafb69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `58786977b0bc` · [字段定义](../../DATASET.md)*

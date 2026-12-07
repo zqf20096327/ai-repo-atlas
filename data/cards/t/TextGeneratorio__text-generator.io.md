@@ -2,15 +2,15 @@
 
 ⭐ 38 · Python · 推送 2026-11-25 · [GitHub](https://github.com/TextGeneratorio/text-generator.io) · [官网](https://text-generator.io) · 组织维护
 
-**可自托管的多模型 AI API 服务：文本生成、TTS 与语音转写**
+**自托管或 API 方式的文本/语音/视觉 LLM 服务**
 
-text-generator.io 的服务端系统：在磁盘、RAM 与 GPU 间平衡调度多个模型，通过换入 AI 网络对外提供 API；支持文本与语音生成、基于 NVIDIA Parakeet 的语音转写，以及用 OCR、网页抓取、图像描述做提示数据增强。API 与 OpenAI 兼容（尚不支持 ChatGPT API），提供按概率早停、限制句数等生成控制。可通过云 API 使用或自行托管（Docker/Kubernetes），模型权重从 HuggingFace 下载；无 Docker 路径需安装 ffmpeg、tesseract-ocr 等系统依赖，使用 PostgreSQL 做用户认证与文档存储。
+Text Generator 是一个文本与语音生成及理解服务系统：在本机磁盘、内存与 GPU 间平衡多个 7B 模型，通过 API 提供文本生成、语音转文字（基于 Gemma 多模态模型）与语音生成；对包含链接或图片的提示自动做摘要、图像描述与 OCR 数据增强，并用 perplexity 或 MoE 方式在多个模型间选择。支持与 OpenAI 兼容的 API、自托管（Docker/Kubernetes）、PostgreSQL 用户与文档存储，也可购买托管 API 使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ text-generator.io 的服务端系统：在磁盘、RAM 与 GPU 间平衡调度�
 
 ## 能力要点
 
-- 多模型在磁盘/RAM/GPU 间的平衡调度与按需换入
-- OpenAI 兼容 API，附文本转写、语音生成路由
-- 链接/图像提示增强：抓取摘要、图像描述与 OCR
-- 提供 Docker 镜像下载脚本与 Kubernetes 部署配置
+- 多模型平衡：model=best 按各模型 perplexity 打分选择模型
+- 提示数据增强：链接摘要、图像 captioning 与 OCR
+- OpenAI 兼容 API，附语音转文字与语音生成端点
+- 支持 Docker 镜像下载、Kubernetes 部署与完全自托管
 
 ## 适用场景
 
-- 自托管一套文本生成加语音转写/合成的 API 服务
-- 用 OpenAI 兼容接口接入现有客户端做文本生成
-- 对含链接与图像的提示自动做数据富化
+- 自托管一套文本生成与语音转写 API
+- 让提示中的网页与图片自动转为文本再生成
+- 在本地 GPU 上切换加载多个 Hugging Face 模型
 
 ## 场景标签
 
-`推理引擎` `语音合成` `语音识别` · 领域:内容生成
+`语音合成` `语音识别` `OCR` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: Text Generator is a system for;
+> L6: * Balancing multiple models on the disk, RAM and GPU
 > L7: * Serving AI APIs via swapping in AI Networks.
-> L36: Text Generator is API compatible with OpenAI (but not the ChatGPT API yet)
+> L12: Text generator can be used via API or self hosted.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0208e9c19b34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cd68f7676790` · [字段定义](../../DATASET.md)*

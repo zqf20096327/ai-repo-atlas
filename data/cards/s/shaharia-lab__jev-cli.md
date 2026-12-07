@@ -2,15 +2,15 @@
 
 ⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/shaharia-lab/jev-cli) · 组织维护
 
-**TypeSafe AI Jev 模型的命令行客户端：对文本提问返回校准概率**
+**对任意文本提问并返回校准概率的终端/CI/Agent 工具**
 
-Rust 编写的 CLI 工具，调用 TypeSafe AI 的 Jev 分类模型，向任意文本提出 yes/no、多选、量表三类问题，返回 0-1 校准概率而非生成文本。答案以稳定退出码供 shell/CI 分支使用，以 JSON 供脚本消费，并通过 `jev mcp serve` 以 MCP 工具形式供 AI agent 调用（含单次花费上限与默认拒绝文件访问）。支持 YAML 多问题请求、批处理（JSONL/CSV 流式、断点续跑）、离线免费校验与 dry-run 计价。评估需 TypeSafe API key，项目为非官方社区构建。
+面向 TypeSafe AI 的 Jev 模型的非官方命令行客户端：发送文本与自定义问题，返回校准概率而非文本，答案以稳定退出码供 shell 与 CI 分支、以 JSON 供脚本、以 MCP 工具供 AI Agent。支持 yes/no、多选（最多 255 项）与量表三种题型，含批量运行（并发、退避、--resume）、离线校验与 dry-run 计价。仅计费输入 token，需 TypeSafe API key，Jev 只读字面意思，不能计数或算术。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@ Rust 编写的 CLI 工具，调用 TypeSafe AI 的 Jev 分类模型，向任意�
 
 ## 能力要点
 
-- 三类题型（noul/choice/score）返回校准概率与置信度
-- 稳定退出码契约与 abstain band（0.5 附近不确定性转人工）
-- `jev mcp serve` 提供 MCP 工具，含单次花费上限与默认拒绝文件访问
-- `jev batch run` 流式批处理、限速退避与 --resume 断点续跑
+- 三种题型（noul/choice/score）返回校准概率，退出码为稳定契约
+- MCP server 模式（jev mcp serve），带单次调用花费上限与默认拒绝的文件访问
+- 批量运行支持并发、退避与 --resume，流式 JSONL/CSV
+- 离线命令（validate/spec/schema/dry-run）无需 API key
 
 ## 适用场景
 
-- 在 CI 或 shell 脚本中按文本判断结果分支（如工单分流、变更门禁）
-- 为 AI agent 提供 MCP 工具做内容审核与意图识别
-- 批量给数据集打标签并支持中断恢复
+- 给工单分流：判断所属团队、紧急度与客户情绪
+- CI 中判断提交是否面向用户变更以决定是否需要 changelog
+- 批量给数据集打标签，中断后可续跑
+- 把内容审核或意图判断接入 shell 脚本分支逻辑
 
 ## 场景标签
 
- · 领域:开发者工具/文本分类
+ · 领域:开发者工具/LLM推理客户端
 
 ## 证据(README 行号)
 
-> L5: `jev` is a command-line tool for TypeSafe AI's **Jev** model, the model that never writes text.
-> L215: - **MCP server.** `jev mcp serve` exposes the same functionality as MCP tools, with a per-call
+> L1: jev - ask typed questions about any text and get calibrated probabilities back, from your terminal, your CI job or y
+> L6: Send it some content and a question you defined, get a calibrated probability, and branch on it
+> L7: in a shell script, a CI job or an AI agent. It is a **semantic `if` statement** for your terminal.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `481d09590f4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6c046af6843b` · [字段定义](../../DATASET.md)*

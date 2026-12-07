@@ -2,9 +2,9 @@
 
 ⭐ 125 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
 
-**给桌面用户的按键说话语音输入工具，本机识别后写入光标处**
+**免安装账号的桌面语音听写工具：按快捷键说话，本机识别后写入光标处**
 
-一款开源桌面应用：按快捷键开始说话，再次按下即把整理后的文字插入光标处，macOS 与 Windows 11 x64 均提供安装包。语音识别可在本机运行（SenseVoice / sherpa-onnx），也可路由到云端（如豆包）；转写文本可通过本地 Ollama 或云端模型做整理与翻译，翻译支持选中文本快捷触发。免费、无账号、无听写配额，支持 Skill 与 MCP 条目的导入管理，采用 GPL-3.0 许可。
+TypeLeast 是 macOS 与 Windows 11 的桌面应用：按下听写快捷键说话、再按一次，转写文本经大模型 API Key 整理后粘贴到光标处。识别走本机 SenseVoice（MLX）或云端，文本清理与翻译可选本地 Ollama 或云模型，另支持快捷键翻译与 Skill/MCP 条目管理（Harness EQ）。无需账号与订阅，不设听写配额；使用云端服务时相关内容会发送至对应服务商。GPL-3.0 协议，提供安装包下载。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按一下快捷键说话、再按即插入文字的系统级听写流程
-- 本机语音识别可搭配本地 Ollama，无需按次付费 API
-- 选中文本快捷翻译，输出语言可配置
-- Harness EQ 面板导入并管理 Skill 与 MCP 条目
+- 快捷键听写：本地 SenseVoice 识别，结果直接粘贴到光标处
+- 文本清理与翻译可选本地 Ollama 或云端模型
+- Quick Translate 划词翻译与语音翻译快捷键
+- Harness EQ 导入并管理 Skill 与 MCP 条目
 
 ## 适用场景
 
-- 不想打字时按键说话，把语音内容直接写进任意输入框
-- 选中一段外文文本用快捷键快速翻译
-- 全程本地识别与本地模型，避免语音内容上传云端
+- 在任意输入框按快捷键语音输入并自动整理成通顺文字
+- 划词调用快捷翻译并指定输出语言
+- 用本机识别与本地 Ollama 避免按次 API 计费
 
 ## 场景标签
 
-`语音识别` `推理引擎` · 领域:感知与多模态
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7:  A free, open-source alternative to Typeless, with system-wide translation and Skill management.
+> L9:  Press your dictation shortcut, speak, then press again. A clean draft appears at the cursor.
+> L15:  TypeLeast architecture. Swift records audio and routes it to local MLX or cloud Doubao recognition. Node.js can cl
 > L17: **Free to use.** TypeLeast requires no account or subscription and sets no dictation quota. Use on-device speech re
-> L43: Choose a local or cloud text model in **Settings → Model** for translation. If you use a cloud provider for speech 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c0e560f9d9fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b33b693ac799` · [字段定义](../../DATASET.md)*

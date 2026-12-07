@@ -33,7 +33,7 @@ ISH 是以 Rust 内核实现的 AI agent 运行时，供开发者构建使用工
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 运行时
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

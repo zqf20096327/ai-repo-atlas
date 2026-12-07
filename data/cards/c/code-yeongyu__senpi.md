@@ -2,9 +2,9 @@
 
 ⭐ 534 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/code-yeongyu/senpi) · 个人维护
 
-**pi-mono 的分叉：TypeScript 编码 agent 运行时，内置扩展集**
+**pi-mono 的扩展优先分支：为开发者提供内置扩展的编程 agent CLI**
 
-senpi 是 badlogic/pi-mono 的观点性分叉，将上游编码 agent 品牌化为 senpi CLI，并在上游之上叠加一组内置扩展：动态系统提示的意图门、todo 续跑循环、按模型（GPT-5.x/Claude/Kimi）的 prompt 预设、上下文压缩、权限系统（allow/deny 规则、JSONL 存储）等。设计上作为 Sisyphus Labs 的 AI 助手 Dori 的编码 agent 运行时，也可独立使用。monorepo 含统一多 provider LLM API、agent 运行时、TUI 库等包；额外能力（LSP、AST-grep）经 senpi install 安装扩展。README 自述实验性、勿用于生产流水线。
+基于 badlogic/pi-mono 的 TypeScript monorepo 分支，将上游 coding agent 更名为 senpi 并加入一组内置扩展：意图门系统提示、todo 续行循环、按模型预设提示、上下文压缩、权限系统、bash 超时控制、web 搜索/抓取等。定位为 OMO 的轻量版，以单个 CLI 二进制运行而非 opencode 插件；设计决策为其 AI 助手 Dori 调优，也可独立使用。扩展生态通过 `senpi install` 安装 pi-* 独立包（LSP、AST-grep 等）。README 明示实验性质，不建议用于生产流水线。
 
 ## 筛选速览
 
@@ -13,31 +13,31 @@ senpi 是 badlogic/pi-mono 的观点性分叉，将上游编码 agent 品牌化�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- pi-mono 分叉，以单一 CLI 二进制运行编码 agent，含内置扩展集
-- 统一多 provider LLM API（OpenAI/Anthropic/Google 等）与工具调用 agent 运行时
-- 权限系统：allow/deny 规则、JSONL 存储、TUI 交互提示
-- senpi install 命令按需安装 LSP/AST-grep/评论检查等扩展
+- 复用 OMO 的意图门、动态提示、按模型预设、todo 续行等机制并保持轻量
+- 内置权限系统、compaction、bash-timeout、websearch/webfetch 等扩展
+- 通过 senpi install 安装 code-yeongyu/pi-* 扩展（LSP、AST-grep、评论检查等）
+- 核心源码改动最小化并记录于 changes.md，保持上游合并可审查
 
 ## 适用场景
 
-- 作为独立 CLI 编码 agent 进行日常代码工作
-- 为上层 AI 助手（如 Dori）提供编码 agent 运行时
-- 从 OMO 迁移用户按映射表配置扩展组合
+- 从 OMO 迁移并寻找轻量单二进制编程 agent 运行时
+- 作为 Dori AI 助手的代码任务执行运行时
+- 在终端中运行带权限控制与上下文压缩的编程 agent
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: > ⚠️ **Experimental.** senpi is an opinionated, in-flight fork of badlogic/pi-mono. It powers Dori under the hood an
+> L10: senpi is a senpai-name pun and a more **sane** pi with extra batteries included — a TypeScript monorepo that rebran
 > L29: |**@earendil-works/pi-coding-agent**|Interactive coding agent CLI|
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `7fc3c911dfe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ee46c7120104` · [字段定义](../../DATASET.md)*

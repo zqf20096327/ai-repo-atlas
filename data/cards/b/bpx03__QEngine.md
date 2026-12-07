@@ -2,9 +2,9 @@
 
 ⭐ 125 · Cuda · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
 
-**面向 RTX 30/40/50 系显卡的本地 LLM 推理引擎与兼容 API 服务器**
+**面向 RTX 3090 级 GPU 的本地 LLM 推理引擎与 OpenAI/Anthropic 兼容服务器**
 
-以 C++/CUDA 编写、Python 服务器承载的开源（MIT）推理引擎：单一服务器加载多个模型权重，同时提供 OpenAI 与 Anthropic 兼容 API，支持工具调用、结构化输出、调度与缓存。针对 RTX 3090 级多卡环境做量化与调优，README 给出各模型的吞吐、prefill 速度与 KL 质量指标，并附按卡数（1-4+）配置的运行配方。安装途径为 Docker 镜像或从源码编译，需 Linux、CUDA 13.1 及配套 NVIDIA 驱动。
+C++/CUDA 编写的本地推理引擎，引擎编译为共享库，由 Python 服务器加载并提供 OpenAI 与 Anthropic 兼容 API、工具调用、结构化输出、调度与缓存。一张服务器可服务七个模型（Qwen 系、DeepSeek-V4.1-Flash、GLM-5.3-Flash、gpt-oss-120B 等），权重与量化文件来自 Hugging Face 仓库，各模型页给出所需卡数与主机内存。基准数据在作者单机（3×RTX 3090）上测得；运行需 Linux、NVIDIA 驱动与 CUDA 13.1，服务器本身无 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个服务器通过 OpenAI 兼容与 Anthropic 兼容 API 服务多个模型
-- 提供工具调用、结构化输出、调度与缓存等服务端能力
-- 给出各模型在 3×RTX 3090 上的吞吐与 prefill 实测数据
-- 支持 Docker 镜像与源码编译两种运行方式，附按卡数配置配方
+- 一个服务器通过 OpenAI/Anthropic 兼容 API 服务七个模型
+- C++/CUDA 引擎编译为共享库，Python 服务器处理 API、工具调用与缓存
+- 提供 Docker 镜像（含 vision 变体）与源码构建两条安装路径
+- 监控仪表盘、/api/stats 与 Prometheus /metrics
 
 ## 适用场景
 
-- 在多张 RTX 3090 上本地运行大模型推理服务
-- 给 Claude Code 等 agent 客户端提供本地兼容 API 后端
-- 按手中显卡数量选择模型与并行模式部署
+- 在多张 RTX 3090 上本地运行大模型并通过 API 提供服务
+- 为 Claude Code 等 agent 客户端提供本地兼容端点
+- 按卡数（1-4+）选择不同模型与并行模式部署
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L9: QEngine is an open-source (MIT) inference engine for six models on NVIDIA RTX 3000, 4000 and 5000 series cards, with
+> L10: nothing extra to install or set for any of them (tuned on the RTX 3090). One server serves any of them through an
 > L12: C++/CUDA engines are built as shared libraries; the Python server loads them and handles the API, tool calls,
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `7932f80cfebc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f5ec1d487d01` · [字段定义](../../DATASET.md)*

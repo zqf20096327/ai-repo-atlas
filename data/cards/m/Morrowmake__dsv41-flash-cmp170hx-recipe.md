@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Morrowmake/dsv41-flash-cmp170hx-recipe) · 个人维护
 
-**在 4×CMP 170HX 上以 vLLM 部署 DeepSeek-V4.1-Flash 的一键容器方案**
+**在 4 张 CMP 170HX 上运行 DeepSeek 模型的部署方案**
 
-面向拥有四张 NVIDIA CMP 170HX（Ampere sm_80，各 64 GiB）的用户的部署配方：通过带 Ampere 内核补丁的 vLLM fork，以张量并行 4 + P2P 方式服务 DeepSeek-V4.1-Flash（262K 上下文，EXL3 2.9bpw 路由专家 + FP8/BF16 其余权重），提供 OpenAI 兼容 API、工具调用、推理输出与 DSpark 投机解码。仅以容器镜像运行，./start.sh 或 Docker Compose 一条命令完成拉取、模型下载与启动。限制：需 PCIe Gen2 x16 链路、约 240 GiB 主机内存、NVIDIA 驱动 580+、约 680 GiB 磁盘。
+一个容器化部署方案（recipe）：在四张 NVIDIA CMP 170HX（sm_80）显卡上通过打过补丁的 vLLM 运行 DeepSeek-V4.1-Flash，对外暴露 OpenAI 兼容 API，支持工具调用、推理输出与图像输入。 routed experts 采用 EXL3 2.9 bpw 量化，其余权重保持 FP8/BF16，附带 DSpark 投机解码。以 start.sh 或 Docker Compose 一条命令拉起，自动下载指定 Hugging Face revision 的 checkpoint；仅以容器镜像形式运行。要求 4×64 GiB 显存、约 240 GiB 主机内存、680 GiB 磁盘与 Linux + NVIDIA 驱动 580+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单用户最高 319 tok/s、8 并发合计最高 765 tok/s、262K 上下文
-- vLLM fork 补充 Ampere sm_80 内核使模型可在 CMP 170HX 上运行
-- ./start.sh 一条命令完成镜像拉取、模型下载、启动与健康检查，可幂等重跑与断点续传
-- DSpark 投机解码（单用户最多前探 7 token）与 OpenAI 兼容 API（含工具调用/图像/推理字段）
+- 262K 上下文，OpenAI 兼容 API（工具调用/推理字段/图像）
+- tensor-parallel 4 + P2P，EXL3 2.9 bpw routed experts + FP8/BF16 混合权重
+- DSpark 投机解码（单用户最多草拟 7 tokens）
+- start.sh / docker compose 一条命令部署，断点续传与内核缓存复用
 
 ## 适用场景
 
-- 我用 4 张 CMP 170HX 搭一台本地 DeepSeek-V4.1-Flash 推理服务
-- 为团队提供 262K 长上下文、8 并发的 OpenAI 兼容 API 端点
-- 在 Ampere 挖矿卡上复用现有硬件跑 MoE 大模型
+- 在消费级 Ampere 矿卡 CMP 170HX 上本地部署 DeepSeek-V4.1-Flash 推理服务
+- 通过 OpenAI 兼容客户端接入本地大模型 API
+- 用 Docker Compose 管理本地推理容器的启动与重启
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L20: This repository installs and runs **DeepSeek-V4.1-Flash-1017** on **four NVIDIA
-> L24: vLLM fork adds the
+> L23: 170HX is Ampere (sm_80). Upstream vLLM with our patch queue and the sm_80
+> L26: patches on making it fast and making it repeatable. It runs only as a container
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e193803617e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e70e8ecf22b5` · [字段定义](../../DATASET.md)*

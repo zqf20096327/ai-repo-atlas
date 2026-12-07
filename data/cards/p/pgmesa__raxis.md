@@ -2,9 +2,9 @@
 
 ⭐ 37 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/pgmesa/raxis) · 个人维护
 
-**PyTorch 核心的 C++20 可读重实现：张量+autograd 可训练模型**
+**面向学习者的 PyTorch 核心可读 C++20 重实现**
 
-从零重实现 PyTorch 的 ATen 张量库与 autograd 引擎，用 C++20 编写并提供 pybind11 Python 绑定，保留 TensorIterator、运行时 CPU dispatch、BLAS/MKL 等机制，不使用 cuDNN。支持 views、广播、类型提升、reductions、matmul 与 nn/optim 包，可训练 MLP、CNN、ViT 与 GPT-2，支持 CPU 与 NVIDIA GPU（CUDA 12/13 独立后端包）。状态为 alpha，主要面向想阅读理解 PyTorch 内部实现的读者，亦可从 C++ 直接链接使用。
+用 C++20 从零重写 PyTorch 核心（ATen 张量库与 autograd 引擎），提供 pybind11 Python 绑定，保留 TensorIterator、运行时 CPU 分发、BLAS/MKL 等机制。支持张量视图与广播、类型提升、逐元素运算、归约、matmul、autograd，以及足以训练 MLP/CNN/ViT/GPT-2 的 nn/optim 包，后端覆盖 CPU 与 NVIDIA GPU（不用 cuDNN）。源起于作者理解 PyTorch 内部实现的学习项目，配套博客文章系列。状态为 alpha；提供 CPU/CUDA pip 包，也可从源码构建；检查点格式与 PyTorch 兼容。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- C++20 重实现 ATen 张量库与 autograd，附 pybind11 绑定与 CMake 包
-- CPU/CUDA 双后端，CUDA 作为独立 wheel（raxis-cuda12/13）按需安装
-- 支持训练 MLP、CNN（Conv1d/2d、BatchNorm）、ViT 与 GPT-2
-- checkpoint 使用 PyTorch 格式，raxis.save/load 与 PyTorch 互通
+- C++20 重实现 ATen 张量库与 autograd 引擎，附 pybind11 Python 绑定
+- CPU 内核按 ISA（AVX2/AVX512/NEON）编译、运行时分发；CUDA 后端以独立插件包形式安装
+- 提供自研 FlashAttention-2 风格注意力内核；raxis.save/load 使用 PyTorch 检查点格式
+- 可作为无 Python 的 C++20 CMake 库使用
 
 ## 适用场景
 
-- 阅读源码学习 PyTorch 内部张量与 autograd 机制
-- 在 CPU 或 NVIDIA GPU 上训练小型深度学习模型
-- 在 C++ 项目中以 CMake 包形式使用张量与 autograd
-- 在无 cuDNN 环境的 GPU 上运行卷积训练
+- 想逐行读懂 PyTorch 内部（张量、autograd、内核分发）的开发者
+- 在 CPU/ARM 等环境用较小的 wheel 训练小型深度学习模型
+- 训练结果在 Raxis 与 PyTorch 间互载的实验
+- 在 C++ 项目中直接使用张量与自动微分
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: Raxis is a from-scratch re-implementation of the core of PyTorch, the ATen
-> L27: > promotion, elementwise ops, reductions, matmul, autograd, and an `nn`/`optim`
-> L35: pip install raxis
+> L29: > promotion, elementwise ops, reductions, matmul, autograd, and an `nn`/`optim`
+> L37: pip install raxis
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8e95d86bafff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `17c4ecc3da29` · [字段定义](../../DATASET.md)*

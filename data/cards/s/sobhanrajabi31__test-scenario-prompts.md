@@ -1,35 +1,35 @@
 # sobhanrajabi31/test-scenario-prompts
 
-⭐ 38 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · 个人维护
+⭐ 38 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sobhanrajabi31/test-scenario-prompts) · 个人维护 · 中文 README
 
-**用 AI 提示词从代码库生成手动测试场景文档**
+**给 QA 用的 AI 提示词：把代码库变成可勾选的手工测试手册**
 
-一套提示词集合：将提示词放入任意能读写文件的 AI agent，指定目标源码路径后，agent 读取真实代码（函数、CSS 类、存储键、路由、错误字符串、常量），生成单文件 HTML 或 Markdown 手动测试场景文档。规则要求每行测试含可判定期望（精确字符串/数字/请求数/存储键）、稳定 ID，禁止编造代码中不存在的 API 或消息，歧义处转为'未定义行为需决策'测试。输出为独立 HTML 文件，双击打开、离线可用，含状态记录（localStorage）、进度条、搜索、过滤，无构建、无依赖。README 为波斯语/英语双语。
+仓库主体是一段可复制到编码 Agent（Claude Code、Cursor、Copilot Chat）的提示词：Agent 按指定路径读取真实源码，生成单个独立 HTML（或 Markdown）测试手册，条目为「操作 + 可判定期望」格式，含稳定编号、环境配置章节、错误必须/不得出现的两张汇总表，并通过 localStorage 记录 pass/fail 进度、提供搜索与过滤。要求期望可判定、禁止虚构 API，歧义标注为 undefined behavior。无构建步骤、无依赖，填写占位符后即可运行；输出语言与 RTL 本地化可配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 期望值必须可判定，禁用'works correctly'类模糊表述
-- 名称与路由直接取自真实代码，歧义转为'undefined behavior'测试而非编造
-- 输出单文件 HTML：离线可用、状态存 localStorage、搜索/过滤/分区进度
-- 覆盖清单含验证边界、离线、XSS、多标签并发、键盘可达性等类别
+- 生成单文件独立 HTML 测试手册，双击打开、离线可用
+- 每行测试为可判定期望（精确字符串/数字/请求计数），禁止虚构 API 与模糊表述
+- localStorage 版本化键记录 pass/fail/N-A 进度，含搜索、过滤与进度条
+- 提示词分节配置项目类型、技术栈、文档语言与 RTL 本地化
 
 ## 适用场景
 
-- 把代码库交给 AI agent 生成可执行的手动测试场景清单
-- 为 QA 团队生成带状态跟踪与稳定 ID 的测试文档用于回归
-- 捕捉静默回归：错误提示合并、离线登出等不抛异常的缺陷
+- 为已有代码库快速产出可执行的手工 QA 测试清单
+- 测试人员按编号逐条勾选执行并追踪进度
+- 排查守卫、回退与错误状态区分不清导致的静默回归
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: ### پرامپت ساخت سناریو های تست پروژه
-> L7: فایل‌های سورس را می‌دهی، یک فایل HTML مستقل تحویل می‌گیری — صدها تست قابل‌قضاوت به صورت عمل و انتظار،
+> L3: **A single prompt that turns any codebase into a complete, interactive manual-QA test book.**
+> L5: Feed it your source files. Get back one standalone HTML file — hundreds of judgeable test cases in Action and Expect
+> L82: **1. Copy the prompt** into your agent (Claude Code, Cursor, Copilot Chat — anything that can read files and write 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ee8f9814c15a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `8ead2b92324e` · [字段定义](../../DATASET.md)*

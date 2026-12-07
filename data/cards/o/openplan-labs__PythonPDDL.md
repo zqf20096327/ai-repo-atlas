@@ -1,10 +1,10 @@
 # openplan-labs/PythonPDDL
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openplan-labs/PythonPDDL) · [官网](https://openplan-labs.github.io/PythonPDDL/) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openplan-labs/PythonPDDL) · [官网](https://openplan-labs.github.io/PythonPDDL/) · 组织维护
 
-**零依赖纯 Python 的 PDDL 自动规划框架：解析、接地、14 种规划器**
+**纯 Python 的 PDDL 自动规划框架：解析、启发式与 14 种规划器**
 
-包名 jupyddl，提供手写 PDDL 解析器与接地器，覆盖 STRIPS、完整 ADL、数值流变量、持续动作等 20/21 个 requirement flag；内置 14 种规划器（BFS/A*/IDA*/beam search 等）与从经典到 LM-cut 的启发式。支持从已解规划轨迹学习启发式并按搜索展开节点数调优，含搜索预算、可复现实例生成器（7 个参数化域）、observer 观测钩子、CSV 导出的基准测试框架，以及 Pyodide 驱动的浏览器工作台。核心仅依赖标准库，Python ≥3.10。
+零依赖的纯 Python PDDL 规划框架：手写解析器覆盖 STRIPS、ADL、数值流、持续动作等 20/24 个 requirement 标志，内置 14 种搜索规划器（BFS、A*、Dijkstra、IDA* 等）与 LM-cut、h_add 等启发式，附基准测试工具、CSV 导出与实时搜索可视化。核心仅用标准库，`[viz]`/`[learn]` 为可选扩展；支持可复现实例生成、学习型启发式训练，并提供 Pyodide 浏览器工作台。面向教学、研究与规划算法实现者。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 14 种规划器与 8 类启发式（含 LM-cut）
-- 从已解规划轨迹训练启发式并按搜索代价调优
-- 7 个参数化可复现 PDDL 实例生成器
-- 浏览器工作台（Pyodide 运行同一库）与零运行时依赖
+- 14 种规划器与从经典到 SOTA 的启发式（含 LM-cut、h^m）
+- PDDL 解析器覆盖 20/24 个 requirement 标志，不支持的按名拒绝
+- observer 钩子记录搜索轨迹，可绘图、动画与实时终端仪表盘
+- 7 种参数化可复现实例生成器，同 seed 输出逐字节一致
 
 ## 适用场景
 
-- 求解与验证 PDDL 规划实例并对比规划器性能
-- 教学场景中演示搜索过程与可视化
-- 生成可复现基准实例并做规划器基准测试
-- 训练并调优自定义启发式
+- 在可读的 Python 中实现自己的规划算法并与已有规划器对比
+- 教学场景中逐步追踪与回放搜索过程
+- 生成带 seed 的难度阶梯实例做可复现基准实验
+- 训练并调优基于已解实例的学习型启发式
 
 ## 场景标签
 
- · 领域:自动规划/AI 经典搜索
+ · 领域:自动规划/经典 AI
 
 ## 证据(README 行号)
 
-> L3: A dependency-free, pure-Python PDDL planning framework: parser, grounder,
-> L34: - 🔎 **14 planners**: BFS, DFS, Iterative Deepening, Dijkstra, Greedy Best-First,
+> L41: - 🔎 **14 planners**: BFS, DFS, Iterative Deepening, Dijkstra, Greedy Best-First,
+> L25: That is the point of it: a framework you can **build on** to implement a planning
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0e1425cad5bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c2956f648f89` · [字段定义](../../DATASET.md)*

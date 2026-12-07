@@ -1,10 +1,10 @@
 # r-uby-dev/llm
 
-⭐ 142 · Ruby · MIT · 推送 2026-12-06 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护
+⭐ 142 · Ruby · MIT · 推送 2026-12-06 · [GitHub](https://github.com/r-uby-dev/llm) · 组织维护
 
-**Ruby 下的 agentic 运行时：为系统程序员构建 LLM agent**
+**面向系统程序员的 Ruby Agent 运行时与 LLM 框架**
 
-以 Ruby gem 发布的 agentic 运行时，核心是 LLM::Agent 类管理工具循环，支持重试预算、工具调用预算、异常回收与中断注册表。并发/并行通过 Ractor、fork、Thread、Fiber 及可选 async gem 实现；内置按需加载的工具集（如 git 工具集），支持 MCP 与 A2A 工具调用并默认 Ractor-safe。附带微型 eval 框架、工具调用拦截器、结构化输出（Schema）、序列化持久化（含 ActiveRecord/Sequel 集成）与 Tracer（stderr 日志/OpenTelemetry/JSON）。仅依赖 Ruby 标准库，可选依赖按需启用；v22 需 Ruby4+，v17 需 Ruby 3.4+。
+一个用 Ruby 编写的 agentic 运行时：提供 LLM::Agent 高层接口管理工具循环（含重试与工具调用预算）、LLM::Tool 工具定义、LLM::Schema 结构化输出、LLM::Stream 流式回调、LLM::Intercept 工具调用拦截、进程级中断注册表、Agent/Context 的 JSON 序列化与文件恢复，以及三种内置 Tracer（stderr 日志、OTLP 导出、JSON 日志）。并发/并行基于 Ractor、fork、Thread、Fiber，内置工具按需加载，支持 MCP 与 A2A 工具调用，支持 ActiveRecord/Sequel 持久化，可配合 Rails 使用，仅依赖 Ruby 标准库。面向使用 Ruby 的系统程序员。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- LLM::Agent 管理工具循环，支持重试预算与工具调用预算
-- Ractor/fork 并行、Thread/Fiber 并发，内置工具与 MCP/A2A 工具默认 Ractor-safe
-- 内置 eval 框架，输出 text/json 报告分析 agent 行为
-- Context/Agent 可序列化为 JSON 持久化，支持 ActiveRecord/Sequel 集成
+- 管理工具循环的 LLM::Agent 接口，含重试预算与工具调用预算
+- Ractor/fork/Thread/Fiber 实现并发与并行工具执行，工具默认 Ractor-safe
+- 内置 eval 框架与 CLI runner，输出文本和 JSON 报告
+- MCP/A2A 工具接入与 Agent/Context 序列化到文件或数据库
 
 ## 适用场景
 
-- 用 Ruby 构建带工具调用的 LLM agent 应用
-- 为 agent 编写评测（eval）并生成行为分析报告
-- 在 Rails 项目中持久化与恢复 agent 会话
-- 通过 OpenTelemetry 导出 agent 运行时遥测数据
+- 用 Ruby 构建带工具循环的 LLM agent
+- 为 agent 编写 eval 并用 CLI 批量运行评分
+- 将 agent 状态序列化到文件或数据库以跨进程恢复
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: > An agentic runtime for system programmers - in Ruby.
-> L13: The runtime supports concurrent and parallel tool execution.
-> L67: `LLM::Agent`
+> L13: > An agentic runtime for system programmers - in Ruby.
+> L75: and it is recommended for most use-cases. It manages the tool loop
+> L16: 15+ providers.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9416e8dab1f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f3139e2bcb7e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 129 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
 
-**为 Python 图像 ML 训练提供 GB/s 级 Rust 并行 dataloader**
+**给 Python 图像 ML 训练提供 GB/s 并行数据加载的 Rust 库**
 
-以 Rust 编写、作为 Python 模块使用的 dataloader，支持本地文件、WebDataset、Zarr（alpha）及 HTTP/VectorDB（dataroom）四类数据源。在 Python GIL 之外完成逐样本 IO、jpg/png 反序列化、图像对齐处理与可选序列化，经有界队列向 Python 交付 PIL 对象或共享 Rust 存储的只读 NumPy 视图，兼容 torch IterableDataset。支持宽高比分桶、裁剪缩放、分布式 rank/world-size、取消与超时控制。当前聚焦图像数据。
+用 Rust 编写、可作 Python 模块使用的数据加载器，在 Python GIL 之外完成逐样本 IO、jpg/png 解压、可选视觉处理与序列化，覆盖本地文件、WebDataset、数据库（HTTP）与 Zarr（本地/S3）四类来源，面向图像 ML 工作负载，支持宽高比分桶、裁剪缩放、有界缓冲、取消与分布式 rank/world-size 加载。图像以 PIL 对象或共享 Rust 存储的只读 NumPy 视图返回，可直接获得 torch 兼容的 IterableDataset。通过 pip 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- Rust 多 worker 在 GIL 之外完成 IO 与解码，经有界队列交付样本
-- 四种数据源：文件系统、WebDataset、Zarr（alpha）、dataroom HTTP
-- 图像输出为 PIL 对象或共享 Rust 存储的只读 NumPy 视图，支持 torch IterableDataset
-- 支持宽高比分桶、crop/resize、分布式加载与显式取消/超时
+- Rust 多 worker 并行加载，GIL 之外完成 IO 与图像解码
+- 四类数据源（文件/WebDataset/DB/Zarr）均支持有界缓冲、取消与分布式加载
+- 图像输出为 PIL 或共享存储的只读 NumPy 视图，附带缓存与错误传播机制
 
 ## 适用场景
 
-- 为图像模型训练流水线提供高吞吐数据加载
-- 读取本地大规模图像树或 WebDataset 分片并做分布式切片
-- 以 NumPy/张量形式零拷贝消费解码后的图像数据
+- 图像模型训练时构建高吞吐 dataloader
+- 从 WebDataset tar 分片或 S3 上的 Zarr 数组读取训练样本
+- 多 rank 分布式训练中做切片加载与远程下载缓存
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习基础设施/数据加载
 
 ## 证据(README 行号)
 
 > L6: A Rust-written data loader which can be used as a python module. Handles several data sources, from local files to w
 > L20: The selected source feeds a bounded queue. Multiple Rust workers load samples concurrently into a shared buffer. Py
-> L27: Please note that in all the of the following cases, you can directly get an IterableDataset (torch compatible) with
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b8f366fe4efc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1da9f1442c8e` · [字段定义](../../DATASET.md)*

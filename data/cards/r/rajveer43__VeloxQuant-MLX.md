@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
 
-**Apple Silicon 上 MLX 模型的 KV 缓存压缩库：更长上下文、更少内存**
+**为 Apple Silicon 上的 mlx_lm 提供 KV-cache 量化压缩的推理库**
 
-面向在 Apple Silicon 本地运行 MLX 模型的开发者，提供 43 种来自论文改编的 KV-cache 压缩方法（量化 22 种、低秩/跨层 6 种、token 驱逐/合并 15 种），统一 3 行 API，切换方法只需改 method 参数。热路径使用手写 Metal kernel，在 12 个生产模型及视觉语言模型上验证。附带 CLI、本地 Web 控制面板和 veloxquant serve 服务器，可对接 OpenAI 兼容客户端。需注意：多数方法的压缩比是位宽核算而非实测 RSS；维护者为个人加一名贡献者。
+以 Python 库形式替换 mlx_lm 模型使用的 KV cache，通过 KVCacheConfig 接入 43 种来自已发表研究的压缩方法（量化、token 驱逐/合并、混合三类），关键路径含 Metal GPU kernel，已验证 Llama、Mistral、Qwen、Phi、Gemma、Falcon 等 12 个模型族，视觉语言模型经 mlx-vlm 支持。附带本地 Web 控制面板与 OpenAI 兼容推理服务器、CLI 方法推荐器。README 明确标注各方法成熟度（stable/beta/experimental）与研究改编差异，并给出基准测量口径与限制说明。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 43 种论文改编压缩方法，统一 3 行 API
-- 手写 Metal kernel 加速量化（最高 14.7×）
-- veloxquant panel 本地 Web 控制面板与 OpenAI 兼容 serve 命令
-- CLI recommend 按芯片/内存/模型规格推荐方法
+- 单一 KVCacheConfig API 接入 43 种研究改编压缩方法（量化/驱逐/混合三类）
+- 性能关键路径使用 JIT 编译的 Metal GPU kernel
+- 本地 Web 控制面板与 OpenAI 兼容推理服务器（veloxquant serve / vlm-serve）
+- 按 stable/beta/experimental 标注方法成熟度并记录实现偏差与测量口径
 
 ## 适用场景
 
-- 本地跑大模型时突破上下文长度或内存限制
-- 在 Mac 上压缩 KV 缓存以运行更长 prompt
-- 通过控制面板选择方法并对外提供 OpenAI 兼容推理服务
+- 在 16–24 GB 统一内存的 Mac 上运行更长上下文的本地 LLM
+- 为本地 OpenAI 兼容客户端提供带压缩缓存的推理服务
+- 对 KV-cache 压缩方法做可复现的吞吐与质量基准对比
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L27: VeloxQuant-MLX shrinks the KV cache of any `mlx_lm` model on Apple Silicon, up to 16× smaller with near-lossless qu
-> L29: Inside are 43 compression methods, each adapted from a published paper, spanning zero-calibration 1-bit quantizers,
-> L222: Every method runs the same three-step pipeline: rotate the K/V tensors into a friendlier basis, quantize them (opt
+> L31: **VeloxQuant-MLX replaces the KV cache used by an `mlx_lm` model with a configurable compressed cache.** It provide
+> L43: |**Integration**|`mlx_lm`, MLX-VLM, local OpenAI-compatible inference server, CLI, and control panel|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `13b357c28102` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `cdfb364419df` · [字段定义](../../DATASET.md)*

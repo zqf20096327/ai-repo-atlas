@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kleZ799/clipmint) · [官网](https://clipmint.dev) · 个人维护
 
-**在本地把长视频生成带字幕 Shorts/Reels/TikTok 剪辑的桌面工具**
+**本地运行的 AI 短视频切片工具：长视频自动生成带字幕 Shorts**
 
-开源桌面应用，将播客、访谈、vlog、教程、游戏直播 VOD 自动切成 9:16 短视频：本地 faster-whisper 转写、按视频类型选取高光片段、生成逐词字幕、裁剪摄像头画中画、撰写标题与标签，并可上传或定时发布到 YouTube。排名阶段调用云端 LLM（含多提供商回退链）或本地 Ollama 模型，仅转写文本上传。提供 Windows（经测试）、macOS 与 Linux（均为 beta）安装包，无需安装 Python 或 ffmpeg。
+桌面应用将长视频（播客、访谈、vlog、教程、游戏直播 VOD）自动切片为 9:16 的 Shorts/Reels/TikTok：先用本地 faster-whisper 转录，再按视频类型选取规则排序精彩片段，裁切画面、烧录逐词字幕、剪除停顿，并生成标题、描述与标签。切片排序通过 LLM API 完成，带多提供商回退链，转录始终在本地进行。提供 Windows/Mac/Linux 安装包，浏览器界面，无订阅、无水印。Mac 与 Linux 构建未在真实设备上测试。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 本地 faster-whisper 转写，仅转写文本发送给排名用 AI
-- 多提供商回退链：Gemini → Groq → OpenRouter → Ollama → OpenAI → Claude
-- 自动识别视频类型（直播/vlog/播客/教程/体育）并按对应规则选片段
-- 支持摄像头叠放、面部跟随裁剪与四种逐词字幕样式
+- 本地 faster-whisper 转录，仅转录文本发送给排序 AI
+- 六家 LLM 回退链（Gemini→Groq→OpenRouter→Ollama→OpenAI→Claude）
+- 网络摄像头叠加游戏画面裁切与逐词字幕（四种样式）
+- 直接上传 YouTube 并支持定时发布，多频道配置
 
 ## 适用场景
 
-- 把游戏直播 VOD 当天剪成带本人反应的 Shorts
-- 为播客自动生成高光片段并排期发布到 YouTube 频道
-- 在本地离线处理视频、不把素材上传云端
+- 把游戏直播 VOD 自动剪成带字幕的 Shorts
+- 播客/访谈自动提取精彩片段并生成标题标签
+- 完全离线用本地 Ollama 模型完成切片排序
+- 一周的 Shorts 一键定时排期发布
 
 ## 场景标签
 
-`视频生成` `语音识别` `图像视频处理` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `398cd789b77b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ee6cc00d69f2` · [字段定义](../../DATASET.md)*

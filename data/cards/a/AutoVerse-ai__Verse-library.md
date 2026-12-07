@@ -2,34 +2,35 @@
 
 ⭐ 40 · Jupyter Notebook · NCSA · 推送 2026-12-06 · [GitHub](https://github.com/AutoVerse-ai/Verse-library) · [官网](https://autoverse-ai.github.io/Verse-library/) · 组织维护
 
-**多智能体混合系统场景的建模、仿真与形式化验证库**
+**科研用多智能体混合系统建模、仿真与可达集验证库**
 
-UIUC Reliable Autonomy 研究组维护的 Python 库，用于创建、仿真并验证含决策智能体的交互场景：智能体决策逻辑用 Python 子集编写并被解析为 AST 构建混合自动机，连续演化以黑盒函数描述，地图可从零定义或导入 opendrive 文件。分析层提供 Simulator 与 Verifier，基于混合可达性算法（默认后端 DryVR、NeuReach，NeuReach 需 git submodule 拉取依赖）。要求 Python 3.8+，源码方式 pip 安装，附 Jupyter 与 PDF 教程及 demo 示例。
+Verse 是 UIUC 可靠自主研究组开发的 Python 库，用于对多个决策智能体交互的场景（高速公路车辆、无人机、航天器）进行建模、仿真与验证。核心机制：智能体由 Python 连续动力学函数与带 if 分支的决策逻辑描述，库将其转为混合系统并计算每个决策分支的可达集；以 assert 语句表达的安全需求在可达集上检查。提供 DryVR、mixed-monotone、NeuReach、star sets 四种可达性引擎，支持传感器程序对噪声观测计算可靠界，可用 Ray 并行并做增量验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | NCSA |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 智能体决策逻辑以 Python 子集编写，解析为 AST 构建混合自动机
-- 基于混合可达性分析的 Simulator 与 Verifier
-- 地图支持从零定义或导入 opendrive 文件
-- 可达集计算支持 DryVR / NeuReach 可插拔后端
+- simulate/verify 两个入口：单条轨迹仿真与分支化可达集验证树
+- 四种可达性引擎（DryVR/mixed-monotone/NeuReach/star sets）以配置项切换
+- 传感器程序：对含三角函数/分段函数的观测模型自动计算可靠界（CROWN+区间算术+Z3）
+- 支持 Ray 并行验证与决策逻辑变更后的增量验证
 
 ## 适用场景
 
-- 为自动驾驶等自主智能体场景做形式化安全验证
-- 构建并仿真多智能体交互场景
-- 复现论文中的混合系统验证实验（CAV/ATVA 等发表）
+- 验证变道、AEB、路口通行等自动驾驶决策逻辑的安全性
+- 复现 ARCH-COMP 混合系统验证基准
+- 对含神经网络控制器的四旋翼做可达集分析
+- 航天器交会对接场景的角度_only 导航验证
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ UIUC Reliable Autonomy 研究组维护的 Python 库，用于创建、仿真并�
 
 ## 证据(README 行号)
 
-> L3: Verse is a Python library for creating, simulating, and verifying scenarios with interacting, decision making agents
-> L45:  - **verse/scenario** Scenario base class. A scenario is constructed by several **agents** with continuous dynamics
+> L3: Verse is a library for modeling, simulating and verifying scenarios in which several decision-making agents
+> L28: * **Simulation and verification.** `scenario.simulate(T, dt)` returns one execution; `scenario.verify(T, dt)` retur
+> L30: * **Reachability engines.** DryVR (sampled simulations with bloating; the default), mixed-monotone decomposition fo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `f00e0b5c5106` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e58c245a69ec` · [字段定义](../../DATASET.md)*

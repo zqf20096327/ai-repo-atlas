@@ -2,9 +2,9 @@
 
 ⭐ 41 · Jupyter Notebook · MIT · 推送 2026-12-06 · [GitHub](https://github.com/DannyVanpoucke/LSSVMlib) · [官网](https://dannyvanpoucke.be/building-scikit-learn-regressor-lssvm-en/) · 个人维护
 
-**LS-SVM 机器学习建模的 Python 库，兼容 scikit-learn API**
+**兼容 scikit-learn API 的 LS-SVM 机器学习 Python 库**
 
-提供最小二乘支持向量机（LS-SVM）的 Python 类实现，遵循 scikit-learn API 以便接入 scikit-learn 项目。当前状态为：回归器类已完成，分类类尚未实现。通过 pip 从 GitHub 源码安装，提供 Jupyter/Colab 环境下的安装与卸载命令。开发时基于 Python 3.7.3、scikit-learn 0.21.2、pandas、numpy 与 scipy。
+提供最小二乘支持向量机（LS-SVM）模型的 Python3 实现，类遵循 scikit-learn API 约定，可集成到基于 scikit-learn 的项目中。目前实现回归器与二分类器，多分类与分类器整体尚在开发中（未勾选）。通过 pip 从 GitHub 仓库直接安装，开发与测试环境基于 Python 3.7、scikit-learn、pandas、numpy、scipy。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- LS-SVM 回归器实现（分类类尚未完成）
-- 符合 scikit-learn API，可集成到 scikit-learn 工作流
-- pip 从 GitHub 直接安装
+- 提供 LS-SVM 回归器与二分类器实现
+- 类设计遵循 scikit-learn API，可与 scikit-learn 项目集成
+- pip 从 GitHub 源码安装
+- 附实现细节教程网页
 
 ## 适用场景
 
-- 在 scikit-learn 流程中用 LS-SVM 做回归建模
-- 需要 LS-SVM 算法的科研或数据分析项目
+- 在 scikit-learn 流水线中使用 LS-SVM 做回归建模
+- 在 Jupyter 或 Google Colab 中安装使用 LS-SVM
+- 需要二分类 LS-SVM 模型的机器学习项目
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:机器学习/算法库
 
 ## 证据(README 行号)
 
 > L2: Library of python classes for performing Least-Squares Support Vector Machine (LS-SVM)
-> L3: machine-learning modeling. The classes are build to conform to the scikit-learn API allowing for
 > L9: - [x] Regressor Class
+> L15: !python -m pip install git+https://github.com/DannyVanpoucke/LSSVMlib#egg=LSSVMlib
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5bfe4fb1d8e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0fd44a2148c1` · [字段定义](../../DATASET.md)*

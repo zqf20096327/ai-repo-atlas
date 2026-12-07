@@ -2,9 +2,9 @@
 
 ⭐ 131 · Swift · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
 
-**Mac 本地私有 AI 应用：与文件/邮件/日历对话问答**
+**Mac 端本地 AI 应用：与文件对话、按内容找文件、邮件日历笔记**
 
-面向 Apple Silicon Mac 的本地 AI 应用，运行多个模型（默认 Qwen3.5-4B，另有 27B 稠密模型与 MoE 模型）支持文件问答、按内容找文件、图片扫描、可选 SearXNG 联网搜索、日历/待办同步、笔记转写与邮件草稿，数据留在本机。自带 Swift + Metal 推理引擎，GGUF 文件通过内嵌 llama.cpp 运行；提供 dmg 安装包、终端脚本与源码构建（需 Xcode 26），当前为 pre-release。
+面向 Apple Silicon Mac 的本地 AI 应用，内置自研 Swift + Metal 推理引擎和经 llama.cpp 运行多类模型（Quick 5B 以下、Deep 27B 稠密、MoE 大模型）。功能包括：与本地文件对话并返回出处、按文件内容语义搜索（⌥Space 全局唤起）、图片扫描识别、经内置 SearXNG 的联网搜索（带编号来源）、与 Reminders 同步的日历与待办、笔记中的会议转录与邮件回复草稿。数据保留在本地，离线模式可关闭联网搜索与模型下载。安装提供 dmg 下载、终端一行脚本与源码构建（需 Xcode 26）三种方式，预发布版本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多模型本机运行，加载前显示内存占用，支持从 SSD 流式读取 MoE 专家
-- 按内容语义检索文件，索引与小型搜索模型留在本机
+- 自研 Swift + Metal 引擎与内嵌 llama.cpp 双后端，模型全部本地运行
+- 按内容查找文件：词匹配即时显示、语义匹配跟进
 - 内置 SearXNG 元搜索引擎，联网回答带编号来源
-- 自研 Swift + Metal 引擎，同一 API 双后端（.gturbo / llama.cpp）
+- 邮件按用户语气起草回复，发送前需确认
 
 ## 适用场景
 
-- 在 Mac 上离线与自己的文件、笔记、邮件对话问答
-- 按内容含义查找本地文件与照片
-- 本地转写会议录音并提取决定与行动项
-- 起草邮件回复，按发送键前不出本机
+- 在 Mac 上与租约、报价单、笔记等本地文件对话并获取出处
+- 按图片/文档内容语义检索本地文件
+- 会议录音转录并提取决定事项与行动项
+- 完全离线环境下使用本地模型助手
 
 ## 场景标签
 
-`AI 助手` `知识库管理` `语义搜索` · 领域:对话与助手
+`AI 助手` `文档问答` `语义搜索` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6:  Run several models and pick the right one for the job. Chat with your files,
-> L24: - **Runs several models, all on your Mac.** Quick ones for everyday replies,
-> L162: with two backends: Mference's own Swift and Metal runtime for `.gturbo`
+> L28: - **Chat with your files.** Ask about what's in your files, like a lease, a
+> L159: The app runs on `MferenceEngine`, which serves every model through one API
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9543b3499646` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cf2dc8a86f73` · [字段定义](../../DATASET.md)*

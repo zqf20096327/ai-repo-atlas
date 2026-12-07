@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/iAmGiG/gex-llm-patterns) · 个人维护
 
-**博士研究：用时间混淆测试验证 LLM 对期权 GEX 结构的推理能力**
+**用混淆测试验证 LLM 能否从期权数据推断市场结构的博士研究仓库**
 
-学术研究代码仓库，研究 LLM 能否通过真实推理（而非记忆）检测期权市场做市商 Gamma 敞口（GEX）结构性约束。核心方法为时间混淆测试：剥离日期、代码与上下文标记，仅保留数值结构，迫使 LLM 依赖结构推理；配套 WHO→WHOM→WHAT 因果框架与 30 日窗口的机制分类标准。数据基于 PostgreSQL 存储 8,180 万份合约（2020-2025），LLM 使用 OpenAI o4-mini Batch API。已发表论文 2 篇（IEEE BigData 2025、AIAI 2026），JRFM 在审。声明仅为学术研究、非交易建议。
+博士研究项目，检验 LLM 能否通过数值结构本身（而非训练记忆）识别期权做市商 gamma 敞口（GEX）约束。核心方法是时间混淆测试：剥离日期、代码与上下文标记，迫使模型仅凭数值推理。含两篇已发表论文（IEEE BigData 2025、AIAI 2026）与一篇 MDPI JRFM 论文，并公开一处数据缺陷的更正说明。基础设施含 8180 万份合约的 PostgreSQL 数据库、Alpha Vantage 数据采集与 OpenAI Batch API 评估流水线。声明仅供学术研究，非交易建议。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 时间混淆测试：剥离日期/代码/上下文，迫使 LLM 从数值结构推理
-- 单日检测率 71.5%（混淆、无偏提示），预测准确率 90.9%
-- 30 日机制检测 2024 年 81.2% vs 2020 年 12.1%，区分度 69.1pp
-- 包含两篇已发表/录用论文与 JRFM 在审稿的 LaTeX 源
+- 时间混淆测试：剥离日期与代码，仅保留数值结构
+- WHO→WHOM→WHAT 因果框架约束每次检测的输出
+- PostgreSQL 数据库存储 81.8M 期权合约（2020–2025）
+- 论文 LaTeX 源码与评估脚本随仓库公开
 
 ## 适用场景
 
-- 复现 LLM 结构推理验证实验与论文结果
-- 研究做市商 GEX 约束对市场微观结构的影响
-- 参考时间混淆测试方法论设计防记忆污染的 LLM 评测
+- 复现 LLM 结构推理的混淆测试实验
+- 搭建期权链历史数据的采集与存储流水线
+- 引用已发表的 GEX 检测方法论
 
 ## 场景标签
 
-`金融量化` `模型评测` · 领域:评测与运维
+`金融量化` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L15: PhD research investigating whether Large Language Models can detect structural constraints in financial markets thr
-> L52: ### IEEE BigData 2025 ✅ Published — Single-Day Obfuscation Testing
-> L54: **Title**: *Inferring Latent Market Forces: Evaluating LLM Detection of Gamma Exposure Patterns via Obfuscation Tes
+> L16: PhD research investigating whether Large Language Models can detect structural constraints in financial markets thr
+> L55: ### IEEE BigData 2025 ✅ Published — Single-Day Obfuscation Testing
+> L69: - **DOI**: 10.1007/978-3-032-30801-6_10
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `5ba30432501e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `08306b43c225` · [字段定义](../../DATASET.md)*

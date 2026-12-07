@@ -1,10 +1,10 @@
 # Mikedev115/Aetox-Harness
 
-⭐ 148 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 个人维护 · 中文 README
+⭐ 148 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 组织维护
 
-**让 AI 在本地电脑实际干活的 agent 工作环境（harness）**
+**让 AI 在本机真实环境里干活的桌面 agent 工作台**
 
-Aetox harness 是运行在用户电脑上的 agent 环境：提供真实终端、真实浏览器与文件编辑，读取项目后规划分步执行，跑项目自身测试并如实报告未验证部分后才算完成。上下文架构将记忆按节点拆分、技能与 MCP 工具仅保留名称索引，按需加载完整内容以节省 token。面向需要自动化办公与编码的终端用户与开发者，支持自带模型或本地运行模型，提供 Windows 安装包、CLI 与 Linux 支持。
+Aetox harness 是一个让 AI 在用户电脑上实际执行任务的桌面环境：读取项目、规划步骤，操作真实终端与浏览器，编辑项目代码、生成符合各国排版标准的文档和可继续使用的电子表格，并在宣布完成前运行测试与回读文件自查。上下文管理把记忆分节点建索引、技能与 MCP 工具只保留名称，按需加载细节以节省 token。通过 Store 安装包、exe 安装器、Scoop 等渠道分发，模型需用户自接（OpenRouter/密钥或本地 Ollama/LM Studio），数据留在本机。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Aetox harness 是运行在用户电脑上的 agent 环境：提供真实终端�
 
 ## 能力要点
 
-- 分步执行并自检：跑测试、读语言服务器报错、回放构建页面
-- 上下文按节点与索引管理，工具 token 成本最高降 10 倍
-- 内置 54 个技能、37 个 /commands、152 个 MCP 服务器索引
-- 输出真实文件：按泰/英/中文页面标准生成文档与可继续编辑的表格
+- 五步工作流：先读项目、规划、逐步执行、运行测试自查、如实报告
+- 分节点记忆与按需加载的上下文架构，工具 token 成本最高降 10×
+- 内置 55 个技能、37 条 /commands、152 个 MCP 服务器可选装
+- 按 Thai/English/Chinese 页面标准生成文档并回读打印结果校验
 
 ## 适用场景
 
-- 让 agent 在真实项目里改代码、跑测试、修 bug
-- 会议录音转写并生成带时间戳与行动项的纪要文件
-- 自动生成符合 GB/T 9704-2012 或泰国标准的公文页面
-- 驱动浏览器做调研并产出对比表格文件
+- 让 AI 在真实项目里改代码并跑通项目自己的测试
+- 把会议录音整理成带时间戳和责任人的纪要文件
+- 生成符合 GB/T 9704-2012 等标准的正式文档与报价单
+- 用浏览器跨页面调研竞品并产出对比表格
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `语音识别` · 领域:效率与自动化
+`AI 助手` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: Aetox harness is the environment that lets AI actually work on your computer — it reads the project, plans, then wor
-> L61:  Windows 10+ · Linux (Ubuntu 22.04+, Debian 12+) · x64 · Free to use · Bring your own model, or run one locally for
-> L101: - *"2 hours of meeting audio, summarise it"* — transcribes → splits topics and decisions with the minute each was 
+> L78:  a key, or point it at LM Studio or Ollama on your machine.
+> L192: - Skills and specialised commands: 55 skills and 37 `/commands` ship with it, and the system names them — a line
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `347d02e90ab6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bdc531e0af42` · [字段定义](../../DATASET.md)*

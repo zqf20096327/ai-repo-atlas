@@ -2,9 +2,9 @@
 
 ⭐ 58 · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护
 
-**ComfyUI 自定义节点目录：从官方源聚合生成式 AI 节点清单**
+**为 ComfyUI 用户汇总自定义节点目录，每日更新**
 
-每日更新的 ComfyUI 自定义节点聚合清单，数据取自官方 Comfy Registry 与 ComfyUI-Manager，按今日新增、今日热门、今日推送三个分区列出节点条目，每条含星数、更新时间与功能描述。收录范围覆盖图像/视频生成、LoRA 训练、3D 资产生成、抠图分割、超分辨率、提示词处理等，面向 AI 研究者、爱好者与生成模型使用者提供检索入口，本身不提供节点安装流程。
+从 Comfy Registry 与 ComfyUI-Manager 拉取数据的 ComfyUI 自定义节点清单，按当日新增、当日热门、当日推送三个板块组织条目，每条附星标数、推送时间与功能描述。覆盖图像/视频生成、LoRA 训练与管理、放大、分割、语音转换、LLM 集成等节点类型，数据每日更新，面向 AI 研究者与生成模型爱好者。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 数据每日更新，来源为 Comfy Registry 与 ComfyUI-Manager
-- 按新增/热门/推送三个分区组织节点条目
-- 条目附星数、最近推送时间与功能描述
+- 数据来自官方 Comfy Registry 与 ComfyUI-Manager，每日更新
+- 按新增/热门/推送三类板块组织节点条目
+- 覆盖视频生成、LoRA 训练、放大、分割、语音转换、LLM 节点等类型
 
 ## 适用场景
 
-- 查找适合自己 ComfyUI 工作流的自定义节点
-- 了解生成式 AI 节点生态的最新动态与热门项目
-- 做视频生成或图像编辑相关节点选型前的浏览
+- 为 ComfyUI 工作流查找合适的自定义节点
+- 跟踪生成式节点生态的每日动态
+- 按星标趋势发现活跃的节点项目
 
 ## 场景标签
 
-`精选清单` `图像生成` `视频生成` · 领域:内容生成
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Welcome to the Awesome ComfyUI Custom Nodes list! The information in this list is fetched from both the official Com
 > L5: Whether you're an AI researcher, hobbyist, or someone pushing the boundaries of generative models, these custom node
+> L7: ## Custom nodes added to catalog today
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `5d287a0cbf75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `86d56313acaf` · [字段定义](../../DATASET.md)*

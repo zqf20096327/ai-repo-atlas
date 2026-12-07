@@ -1,10 +1,10 @@
 # BareNative/WebFront
 
-⭐ 50 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 个人维护
+⭐ 50 · C++ · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
-**为 C++23 应用提供响应式 UI 的 header-only 框架，支持 agent 驱动开发**
+**面向 C++ 开发者的 header-only 响应式 UI 框架**
 
-Header-only 的 C++23 UI 框架：应用逻辑保留在 C++，界面用 TypeScript/React 编写，最终嵌入单个可执行文件，可在原生窗口（WebView2/WKWebView/WebKitGTK）或系统浏览器中离线运行。内置开发者环境（wf 命令：create/dev/check/test/embed），通过 MCP 使编码 agent 可创建、预览、测试并嵌入 UI。数值数据经二进制 WebSocket 桥以类型化数组传输，支持宿主程序保留 CUDA 工作负载。要求 C++23 编译器（GCC 13 起步）与浏览器；Jetson Orin Nano Super 8GB 完成板级验证。
+C++23 header-only UI 框架：应用逻辑保留在 C++，界面用 TypeScript/React 构建，成品嵌入单个可执行文件，可在原生窗口、系统浏览器或无头/嵌入式设备上离线运行。提供 `wf` 开发环境（构建、类型检查、Jasmine 测试、嵌入），应用可通过 MCP 成为自动化服务器，让编码代理检查运行中的应用、操作界面并调用选定的 C++ 函数。支持 WebSocket 二进制桥直接传输类型化数组，不依赖 Node.js/npm。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@ Header-only 的 C++23 UI 框架：应用逻辑保留在 C++，界面用 TypeScri
 ## 能力要点
 
 - Header-only C++23，无独立运行时，UI 资产嵌入单可执行文件离线运行
-- 应用可充当 MCP 服务器，编码 agent 可执行 wf create/preview/check/test/embed
-- 类型化数组与打包 bitset 经二进制 WebSocket 桥直传，不经 JSON/base64
-- 桌面三平台 CI 与 Jetson Orin Nano 板级验证，CUDA 检测自动
+- 应用可通过 MCP 成为服务器供编码代理构建、预览、测试与操作 UI
+- 类型化数组经二进制 WebSocket 桥传输，无需 JSON/base64 转换
+- 支持桌面（WebView2/WKWebView/WebKitGTK）、浏览器与 Jetson 等 ARM64 目标
 
 ## 适用场景
 
-- 给已有 C++ 软件（含 SIMD/CUDA 工作负载）添加图形界面
-- 让编码 agent 通过 MCP 全流程开发与测试 C++ 应用的 UI
-- 为嵌入式/无头设备打包离线运行的图形应用
+- 给现有 C++ 软件（含 CUDA 工作负载）添加响应式界面
+- 让编码代理通过 MCP 代为开发、测试和嵌入 C++ 应用的 UI
+- 为无头/嵌入式设备构建离线单文件图形界面
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `71c44defc61a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `5bcc530ea152` · [字段定义](../../DATASET.md)*

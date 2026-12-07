@@ -2,45 +2,45 @@
 
 ⭐ 8,271 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/osaurus-ai/osaurus) · [官网](https://osaurus.ai) · 组织维护
 
-**macOS 本地 AI 代理框架：模型可换而记忆/工具/身份留存**
+**macOS 本地 AI 助手运行环境：记忆、技能与代理留在本机**
 
-用 Swift 编写的开源 macOS 代理应用：以一个 Orchestrator 助手分发请求给多个自带工具、记忆与工作文件夹的 agent，支持多步工作流、定时自动化、隔离 Linux VM 沙箱运行代码、浏览器与 macOS 控制、端到端加密的设备同步与 agent 间通信。本地运行时提供 OpenAI/Anthropic/Open Responses/Ollama 兼容 API 端点，也可作为 MCP 服务器与客户端。需 macOS 15.5+ 与 Apple Silicon，沙箱与 Apple Foundation Models 需 macOS 26+。
+Swift 编写的 macOS 开源代理应用：以 Orchestrator 统一入口分配任务给多个代理（Planner/Courier/Keeper/Scout/Builder），支持自定义代理、多步工作流、定时自动化、分层记忆、隔离沙箱代码执行、浏览器与 macOS 控制、原生 Apple 应用工具、多渠道收发消息。模型可换：本地 MLX 模型、Apple Foundation Models、多家云服务或 Osaurus Cloud。需 macOS 15.5+ 与 Apple Silicon，沙箱与 Apple 模型需 macOS 26+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 API 端点兼容 OpenAI、Anthropic、Open Responses、Ollama 四种格式
-- 模型无关：换本地或云端模型后 agent、记忆、工具保持不变
-- 内置隐私过滤器，云端发送前在设备上替换姓名、邮箱、密钥等
-- 通过 MLX 在 Apple Silicon 上运行本地模型，支持 HF 与 LM Studio 缓存的模型
+- 本地运行时提供 OpenAI/Anthropic/Responses/Ollama 兼容端点（端口 1337）
+- MCP 双向：既是 MCP server 也可作为 client 连接远程 MCP
+- 本地 MLX 模型与云模型可互换，代理/记忆/工具保留
+- 云发送前的端上隐私过滤器替换敏感信息
 
 ## 适用场景
 
-- 在 Mac 上离线运行带记忆与工具的个人 AI 助手
-- 为现有 OpenAI 兼容客户端提供本地推理端点
-- 把 MCP 客户端接入本地 Osaurus 工具
-- 定时或通过 webhook 触发多步 agent 工作流
+- 在 Mac 上离线运行带记忆与工具的 AI 代理
+- 让代理操作日历、邮件、笔记等 Apple 原生应用
+- 给已有客户端提供本地兼容 API 端点
+- 定时或经 webhook 自动执行工作流
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` `推理引擎` · 领域:效率与自动化
+`AI 助手` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L6:  Agents, memory, tools, and identity that live on your Mac. Built purely in Swift. Fully offline. Open source.
 > L39: Osaurus keeps it on your Mac. Your agents, memory, tools, and keys live locally, work fully offline with local mode
-> L111: Osaurus runs a local server with drop-in endpoints for existing tools:
-> L113: |API|Endpoint|
+> L43: You talk to one assistant, the **Orchestrator**. Ask in your own words and it decides how to handle the request:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6dc4c08edad2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3499347ed51c` · [字段定义](../../DATASET.md)*

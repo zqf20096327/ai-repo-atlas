@@ -2,9 +2,9 @@
 
 ⭐ 62 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zeikar/iki) · [官网](https://zeikar.dev/iki/) · 个人维护
 
-**网页端 2D 角色动画引擎，AI 自动绑定的 Live2D 开源替代**
+**网页端 2D 角色引擎：自动绑定生成可动 .iki 模型**
 
-MIT 许可的 WebGL2 引擎，在网页中播放可眨眼、转头、说话、呼吸摆发的 2D 分层角色。三条制作路径：① 用 Claude Code/Codex 插件让图像模型逐部件绘制并自动绑定；② 插件将一张正面半身像切层补绘后绑定；③ 在浏览器编辑器中导入分层 PNG/PSD，无需 AI、不上传，几秒内自动绑定并导出 .iki 模型（纯 JSON 含贴图）。限制：无摄像头面捕、仅正面约 30° 转头、0.x 阶段格式可能不兼容。
+MIT 许可的 Web 2D 木偶引擎，在网页中播放可动的 2D 角色（眨眼、视线、口型、转头、头发摆动），定位为 Live2D 与 Inochi2D 的替代格式。三条入口：AI 插件让图像模型逐部件绘制、从一张成品图切割分层、或浏览器编辑器直接导入已有分层（无需 AI）。产出统一为纯 JSON 的 .iki 格式，由 WebGL2 运行时 @ikijs/engine 播放，应用通过标准参数 ID 驱动嘴部、视线与表情。限制：仅正面角色约 30° 转头，无摄像头面捕，0.x 阶段格式可能变动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ MIT 许可的 WebGL2 引擎，在网页中播放可眨眼、转头、说话、�
 
 ## 能力要点
 
-- 三条输入路径：AI 逐部件绘制 / 单张切层 / 已有分层直接绑定
-- 自动绑定输出眨眼、视线、口型同步、点头、头发物理等标准参数
-- .iki 为纯 JSON 开放格式，WebGL2 运行时可在浏览器/Electron/OBS 播放
-- 附带 Claude Code 与 Codex 插件（含 MCP 工具服务器）
+- 自动绑定器：分层 PNG/PSD 在浏览器中数秒生成 .iki 模型，文件不出本地
+- Claude Code / Codex 插件（MCP 服务器）支持图像模型逐部件绘制并绑定
+- .iki 为纯 JSON 开放格式，纹理内嵌，MIT 免费商用
+- WebGL2 运行时统一标准参数，支持浏览器/Electron/OBS 浏览器源
 
 ## 适用场景
 
-- 为对话式 AI 角色应用生成可驱动的人物模型
-- 把一张正面立绘变成会眨眼说话的网页角色
-- 在网页或 OBS 中播放松弛许可的 2D 皮套
+- 让一张立绘或分层稿件变成网页里可动会说话的角色
+- 为 AI 对话角色框架（如 Charivo）提供可驱动的形象
+- 商业项目中替代许可受限的 Live2D 格式
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L28: **Iki** is a free, MIT-licensed engine that plays animated 2D characters in a
-> L38: |Ask for a character and an image model draws every part; the plugin rigs them.|The plugin cuts a front-facing bust
-> L127: Art already separated into layers needs no AI and no install. Open the
+> L30: auto-rigger takes a character split into parts (face, eyes, mouth, hair…) and
+> L235: - **Characters an AI agent can build.** Part images in, a rigged model out,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `82a1d297a532` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `188c8eb35a06` · [字段定义](../../DATASET.md)*

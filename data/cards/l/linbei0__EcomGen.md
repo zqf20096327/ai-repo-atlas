@@ -2,9 +2,9 @@
 
 ⭐ 272 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/linbei0/EcomGen) · 个人维护 · 中文 README
 
-**面向个人卖家的本地自托管电商 AI 套图生成工作台**
+**面向个人卖家的本地优先电商 AI 套图生成工作台**
 
-自托管的电商图片生成工作台：将商品事实、素材、目标市场与平台要求整理为可审核分镜，由 Pi Agent 生成最终 Prompt，BullMQ Worker 调用 OpenAI-compatible Images 或 Google Gemini（Nano Banana）生图、编辑、审核，并自动分层导出 PNG/ZIP/PSD。内置 25 种模板与 1100+ 套图，提供套图工坊、花型工坊、模特库等模块。需 Node.js 22+、pnpm、Redis 与外部图像 Provider，支持 Docker Compose 部署。
+EcomGen 将商品事实、真值素材、目标市场与平台规范整理为可审核、可编辑的分镜，经后台 Worker 调用生图与分割模型，完成分镜规划、批量生图、局部编辑、AI 分层到 ZIP/PSD 导出的流程。内置 Pi Agent 规划、25 种模板与 1,173 套分镜套图、套图工坊、模特库与 POD 花型工坊。提供 Docker Compose 一键部署（暴露 8787 端口）或 Node.js 22+ / pnpm / Redis 本地开发方式运行，API Key 由后端加密存储。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Pi Agent 分镜规划生成最终 Prompt，25 种模板 + 1100+ 可复用套图
-- 支持 OpenAI-compatible Images 与 Gemini 原生生图（Nano Banana）双通道
-- AI 分层导出 PNG/ZIP/PSD，PIXEL_PROTECTED 模式强制使用商品真值素材
-- Docker Compose 单端口部署，自托管本地优先
+- Pi Agent 分镜规划：基于模板、套图与平台规则产出可执行生图 Prompt
+- 像素保护模式：区分商品真值素材，每次生成落盘 compiledPrompt 与参数快照
+- AI 元素识别与逐层 PNG/ZIP/PSD 导出，支持蒙版重绘与画布外扩
+- POD 花型工坊含本地验缝判定与 300DPI 规格包流水线
 
 ## 适用场景
 
-- 个人卖家为电商详情页批量生成整套商品图
-- 从爆款图片反推可复用的套图模板
-- POD 花型资产的起稿、验缝与规格包产出
+- 个人卖家批量生成符合平台规范的电商商品套图
+- 从爆款参考图反推可复用的分镜套图模板
+- 生成并导出带 AI 分层的 PSD 文件供后续编辑
+- POD 花型起稿、验缝与跨境 Listing 文案成包
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: EcomGen 是面向个人卖家的本地优先电商 AI 套图工作台。它把商品事实、商品素材、目标市场和平台要求整理成可审核的分镜，再由 Worker 调用兼容 OpenAI 的图像 Provider 生成、编辑、审核、分层并导出整套图片
-> L28: - **Provider 管理**：配置推理、生图和图像分割 Provider，覆盖 OpenAI-compatible Images、Google Gemini 原生生图（Nano Banana）以及多种分割协议，生图分辨率、质
+> L5: EcomGen 是一款面向个人卖家的本地优先电商 AI 视觉工作台。它把商品事实、真值素材、目标市场和平台规范整理成可审核、可编辑的分镜，通过后台 Worker 调用生图与分割模型，完成从分镜规划、批量生图、局部编辑、AI 分层到 
+> L42: - **多协议模型适配**：支持 OpenAI-compatible 推理与生图、Google Gemini 原生生图（Nano Banana），以及 fal.ai SAM 3、自部署 Grounded-SAM、Seedream 
+> L54: API 只负责校验、持久化和入队；Pi Agent 负责理解电商规范并写出最终 Prompt；Worker 只做取消、资产、能力与参数检查后执行调用。REST 是状态真相，SSE 只用于通知前端刷新查询。完整设计见 `ARCHIT
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `250ec041036b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c2afc4ec1986` · [字段定义](../../DATASET.md)*

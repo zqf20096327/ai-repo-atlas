@@ -1,16 +1,16 @@
 # shinbunbun/llama-cpp-p100-patches
 
-⭐ 71 · Nix · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护
+⭐ 71 · Nix · MIT · 推送 2026-12-06 · [GitHub](https://github.com/shinbunbun/llama-cpp-p100-patches) · 个人维护 · 中文 README
 
-**为 Tesla P100 等 sm_60 GPU 提升 llama.cpp 推理性能的补丁集**
+**面向 Tesla P100 的 39 个 llama.cpp 性能补丁集**
 
-针对 llama.cpp 的 39 个性能补丁，在 Tesla P100（GP100，sm_60）上开发并逐项测量；其中 7 个限定 Pascal 世代硬件，其余为通用内核融合、调度器、采样器路径等改动，部分默认关闭、经环境变量启用。补丁按 v1.1.0 生成，nix flake 校验零偏移应用；README 逐版本记录 rebase 前后的吞吐、困惑度与长上下文召回测量。未提交上游，适用范围以测量数据为准。
+针对 llama.cpp（v1.1.0）的 39 个性能补丁，在 Tesla P100（GP100, sm_60）上开发并测量；仅 7 个限定于 Pascal 硬件，其余 31 个不限定硬件，覆盖 kernel 融合、调度器、top_k、shared memory 查找表等。补丁 32–47 针对长上下文稀疏注意力 MoE 工作负载，多数默认关闭、经环境变量启用。每个补丁附测量数据，README 给出与 stock 版本的吞吐对比及多次 rebase 的非回归验证，通过 nix flake 管理构建与检查。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 39 个补丁，全部逐项附带测量数据
-- 7 个补丁限定 Pascal（无 DP4A）硬件，其余不限硬件
-- nix flake 一条命令构建并校验补丁零偏移应用
-- 针对长上下文 MoE 的补丁组（32–47）经环境变量默认关闭
+- 39 个补丁中 31 个不限定硬件范围（kernel 融合、调度器、采样路径等）
+- 在 P100 上对 Qwen 系列模型测得 +76.8% 至 +137% 的 decode 吞吐变化（README 自述数据）
+- 补丁 32–47 面向 262,144-token 上下文的稀疏注意力 MoE 场景，经环境变量默认关闭
+- nix flake check 验证补丁零 fuzz 零 offset 应用
 
 ## 适用场景
 
-- 在 Tesla P100 上运行 llama.cpp 时应用性能补丁
-- 在无 DP4A 的 sm_60 GPU 上加速量化矩阵乘
-- 参考逐补丁测量数据评估是否引入特定改动
+- 在没有 DP4A 的 Pascal GPU 上运行 llama.cpp 量化推理
+- 长上下文大 MoE 模型在 CPU offload 配置下的 prefill/decode 提速
+- 复现或审查带逐补丁测量记录的 llama.cpp 性能改动
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: 39 performance patches for llama.cpp,
-> L17: **But only 7 of the 39 are gated to Pascal-era hardware.** One more changes an
+> L13: GP100 is the reason this exists. Alone among Pascal chips it has no DP4A and
+> L55: End-to-end decode throughput from `llama-server`, geometric mean over three
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d6b811c26faa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `300ca44f8ca8` · [字段定义](../../DATASET.md)*

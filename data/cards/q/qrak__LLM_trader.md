@@ -2,9 +2,9 @@
 
 ⭐ 143 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/qrak/LLM_trader) · [官网](https://semanticsignal.qrak.org) · 个人维护
 
-**用 LLM 读市场做模拟交易的 Python 交易 agent，全程留痕**
+**LLM 交易代理：模拟盘交易且公开全部决策依据**
 
-Semantic Signal 是一个实验性交易 agent：每根 K 线收盘后将市场指标、新闻与已平仓交易记忆发给文本模型，再用确定性风险规则校验模型答案；图表仅用于仪表盘与 Discord 展示，不作为模型输入。默认为 paper trading（模拟盘），公开结果为模拟数据，实盘下单需另配独立 executor。提供 Web 仪表盘、公开交易账本与结果复现脚本；仅支持 Python 3.13，约需 3 GB 磁盘和一个 API key（或本地兼容服务器）。README 明示属实验软件，非投资建议。
+面向加密货币市场的实验性交易代理：每根 K 线收盘后，将市场指标、新闻与已平仓交易的记忆发送给文本模型，产出交易决策，并用确定性风险规则校验模型输出。图表仅用于仪表盘和 Discord 展示，不作为模型输入；默认模拟盘（paper trading），下单转发需要独立执行器。公开发布 67 天 BTC/USDC 窗口的完整账本与回放基准脚本，明示结果不代表盈利优势。仅支持 Python 3.13。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Semantic Signal 是一个实验性交易 agent：每根 K 线收盘后将市场�
 
 ## 能力要点
 
-- 每周期将指标+新闻+平仓交易记忆作为文本输入给 LLM，输出经确定性风险规则校验
-- 公开 67 天模拟盘账本（23 笔交易）并提供脚本一键复现全部数字
-- Web 仪表盘展示收益、当前决策与推理成本
-- README 明确声明结果不构成盈利证据、不计交易费
+- K 线收盘触发：指标+新闻+平仓记忆送入文本模型，风险规则校验后决策
+- 公开交易账本与可复现报告脚本（results_report.py）
+- 回放基准脚本将模型退出策略与 5 种机械规则对比
+- 支持本地 OpenAI-/Anthropic- 兼容服务端作为 provider
 
 ## 适用场景
 
-- 在模拟盘上实验 LLM 驱动的交易策略
-- 用公开账本与复现脚本核查 agent 每笔决策与亏损
-- 通过仪表盘和 Discord 跟踪 agent 的实时决策
+- 在模拟盘上观察 LLM 驱动交易策略的完整决策链
+- 复现并核对已发布的交易统计与推理成本
+- 将模型退出策略与机械出场规则做回放对比
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Semantic Signal 是一个实验性交易 agent：每根 K 线收盘后将市场�
 ## 证据(README 行号)
 
 > L13: **Semantic Signal** is an experimental trading agent. On each closed candle it sends market indicators, news and cl
-> L53: python start.py               # dashboard at http://localhost:8000
+> L73: Python **3.13** only, ~3 GB of disk, one API key (or any local OpenAI- or Anthropic-compatible server). Platform la
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b03bd84948d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `abbe69e31574` · [字段定义](../../DATASET.md)*

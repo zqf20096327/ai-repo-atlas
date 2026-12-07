@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/carrythroughsystems/omp-session-gateway) · [官网](https://carrythroughsystems.github.io/omp-session-gateway/) · 组织维护
 
-**从手机浏览器列出并操控终端 OMP 编码代理会话的私有网关**
+**在手机浏览器中统一查看与响应终端 OMP 编码代理会话的网关**
 
-面向在终端使用 Oh My Pi（OMP）编码代理的开发者：网关自动发现主机上启用协作的 omp 会话进程（10 秒轮询），在私有 Web 目录中列出会话，将等待输入的最旧请求置顶提示，点击后打开 OMP 自带的加密 View/Control 客户端。依赖 Bun 1.4.5+、OMP 18.1.20+ 与 Tailscale TUN 模式的 tailnet HTTPS 访问，仅限单用户工作站，经发布压缩包安装并提供 doctor 自检。
+面向在终端使用 Oh My Pi（OMP）编码代理的开发者：网关在主机上自动发现启用了协作的 omp 进程，按 10 秒轮询生成私有会话目录；当会话等待输入时切换到 Needs you 视图并优先展示最旧请求，点击即打开 OMP 自带的加密 View（只读）或 Control（可回复）客户端。安全机制包括仅绑定回环地址的守护进程、Tailscale tailnet HTTPS 访问、链接按次获取不存储、仅传元数据不存转录。要求 Bun 1.4.5+、OMP 18.1.20+ 与主机及手机上的 Tailscale TUN 模式，仅支持单用户工作站部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动发现主机上的协作会话，无需逐会话扫码或复制链接
-- Needs you 视图将最旧等待请求置顶，一键打开加密 View/Control 客户端
-- 仅绑定 loopback，经 Tailscale Serve 与登录白名单提供访问，不存储链接或转录
-- 支持多主机（最多 8 台）会话列表与后台提醒，可从 Tern 发起新会话
+- 每 10 秒自动发现主机上的协作会话，无需逐会话扫码或复制链接
+- Needs you 视图按最旧优先整理等待输入的会话
+- 通过 OMP 原生加密 View/Control 客户端打开会话，链接按次获取且不存储
+- 仅回环守护进程 + Tailscale Serve + 精确登录白名单的私有设计
 
 ## 适用场景
 
-- 离开工位时在手机上查看并回应 OMP 会话的输入请求
-- 同时跟踪多台主机上的多个编码代理会话
-- 在私有网络内远程审阅会话进度（只读 View）
+- 在手机上查看哪些终端代理会话正在等待我的输入
+- 外出时通过 Control 客户端远程回复代理请求或附加照片
+- 一台设备管理最多八台主机上的 OMP 会话与后台提醒
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: Keep using Oh My Pi in your terminal. OMP Session Gateway lists your collaboration-enabled sessions, shows which nee
 > L27: 1. **Discover automatically.** Every collaboration-enabled `omp` process on the host appears in **OMP Sessions**, t
-> L98: - **New sessions** — Where an administrator has enabled it, start a new `omp` session in Tern from approved project
+> L110: - **Loopback-only daemon** — `omp-gatewayd` binds to `127.0.0.1` and optionally `::1`, never to a network interfac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d86bd0e7cf3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `eb47ec5202ea` · [字段定义](../../DATASET.md)*

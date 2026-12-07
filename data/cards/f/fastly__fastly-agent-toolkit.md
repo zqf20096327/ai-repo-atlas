@@ -2,15 +2,15 @@
 
 ⭐ 38 · Shell · MIT · 推送 2026-11-17 · [GitHub](https://github.com/fastly/fastly-agent-toolkit) · 组织维护
 
-**给 AI 编码 agent 的 Fastly 平台技能集（12 个技能）**
+**面向 AI 编码 agent 的 Fastly 平台技能插件集**
 
-Fastly 官方维护的 Agent Plugin：以 SKILL.md 加 references 目录的形式提供 12 个技能，覆盖 Fastly 平台操作、CLI、Fiddle 测试、流量统计、NGWAF 审计、VCL 开发（Falco/XVCL）、Compute 本地运行（Viceroy/Fastlike）与参考架构。客户端读取根 plugin.json 清单发现技能。安装方式包括手动复制 .agents/skills/、各 agent 专属插件安装（Claude Code/Codex/Perplexity/Swival/Qwen Code 等）及 skills CLI。插件本身不安装开发工具也不连接 Fastly 账号，各工作流需自备 CLI/curl/jq 等依赖并自行认证。MIT 许可。
+Fastly 官方发布的 Agent Skills 集合，以可移植 Agent Plugin 形式打包（根 plugin.json + skills/ 目录）。包含 fastly、fastly-cli、fastly-fiddle、fastly-stats、fastly-ngwaf、falco、viceroy、fastlike、xvcl 等 11 个技能，每个技能为 SKILL.md 入口加 references/ 详细文档，遵循 Agent Skills 规范并用 skillscheck 校验。技能本身不含 MCP 连接器与认证配置，需按工作流另行安装 Fastly CLI、Falco、curl、jq 等工具并自行配置 Fastly 凭据。MIT 许可，提供 Claude Code、Codex、Perplexity、Gemini CLI、Swival、Qwen Code 等多种 agent 的安装路径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Fastly 官方维护的 Agent Plugin：以 SKILL.md 加 references 目录的形�
 
 ## 能力要点
 
-- 12 个技能覆盖 Fastly 平台、CLI、VCL、WAF、统计与 Compute 本地运行
-- plugin.json 清单 + skills/ 目录的可移植 Agent Plugin 结构
-- 适配 Claude Code、Codex、Perplexity、Swival、Qwen Code、Gemini CLI 等多种 agent 的安装方式
-- skills CLI（bunx/npx）支持按技能粒度安装
+- 11 个技能覆盖 Fastly 服务管理、VCL 开发、Compute 本地运行、流量统计与 NGWAF 审计
+- 可移植 Agent Plugin：客户端加载 plugin.json 发现 skills/
+- SKILL.md + references/ 结构，符合 Agent Skills 规范
+- 纯技能插件，无 MCP 连接器，工具与认证需单独配置
 
 ## 适用场景
 
-- 让 AI 编码 agent 代为操作 Fastly 服务、缓存与 WAF 配置
-- 用 Fiddle 对 VCL 做断言式测试与 CI 集成
-- 本地开发调试 Fastly Compute 应用
-- 审计 NGWAF 防护规则覆盖情况
+- 让编码 agent 在项目中操作 Fastly 服务、缓存、WAF 与 TLS 配置
+- 在 agent 环境中用 Falco/Viceroy 做本地 VCL 与 Compute 开发测试
+- 通过 agent 查询并核验 Fastly 流量统计数据
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: A collection of skills for AI coding agents to work with the Fastly platform and edge computing tools.
-> L9: This repository is a portable Agent Plugin.
+> L25: Each skill lives under `skills/` with a `SKILL.md` entrypoint and a `references/` directory containing detailed top
 > L31: These skills are intended for coding environments that can read project files and run commands.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `72a442b75db5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f97ddbdd3a03` · [字段定义](../../DATASET.md)*

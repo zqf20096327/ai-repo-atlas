@@ -2,9 +2,9 @@
 
 ⭐ 190 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wycocoyu/cococv) · [官网](https://cococv.cn) · 个人维护 · 中文 README
 
-**面向求职者的 AI 简历工作室：对话成稿并导出 LaTeX PDF**
+**AI 简历平台：对话生成、诊断并直出 XeLaTeX 一页纸 PDF**
 
-全栈 AI 简历平台：自然语言对话或 PDF/图片解析生成简历，输出逐字引用的可解释 ATS 诊断与增量改写，经服务端 XeLaTeX+CTeX 编译为出版级 PDF，并提供 27 套模板与本地隐私脱敏。面向工程师与求职者，支持 BYOK 免登录使用；另有 CLI 双入口与可安装到 Codex/Claude Code 等宿主的 Agent Skill，无 XeLaTeX 时可导出 HTML/PNG。需自备 DeepSeek 与智谱 API Key，多用户认证栈为可选组件。
+面向求职者与开发者的 AI 简历工作站：通过自研 Pi-Core 流式 Agent 串联读档解析、可解释诊断与 JD/ATS 对齐、建议卡片与局部改写，每次修改同步驱动右侧实时预览。支持 PDF/图片/截图解析导入，缺失数据标为【待补】而非编造。交付以服务端 XeLaTeX+CTeX 编译一页纸 PDF 为主、27 套 HTML 模板为辅，内置 30 枚公司 Logo 与 33 枚高校校徽。支持 BYOK、隐私脱敏，另提供零依赖 Agent Skill 与 cococv/resume-agent CLI，可接入 Codex、Claude Code、Cursor 等本地编码助手。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 对话成稿与 PDF/截图解析生成简历（glm-ocr + glm-4.6v）
-- 逐字引用的可解释 ATS 诊断与按 JD 定向改写
-- 服务端 XeLaTeX+CTeX 编译，注入 /ToUnicode CMap 支持中文可复制检索
-- CLI 与 Agent Skill 适配 Codex、Claude Code、Cursor 等宿主
+- Pi-Core Agent 四工具链：cv_reader→cv_analyzer→cv_suggestions→cv_editor，支持单条一键改写
+- XeLaTeX + HTML 双渲染引擎，内置中文 /ToUnicode CMap，文字可复制检索
+- 零依赖 Agent Skill（仅需 Python 3.10+），适配 Codex/Claude Code/Cursor 等宿主
+- 隐私模式下大模型调用前自动匿名化个人信息、返回后本地还原
 
 ## 适用场景
 
-- 从零对话生成一份可编辑的 LaTeX 简历
-- 对照岗位 JD 做可解释的 ATS 检查与定向改写
-- 把旧 PDF/Word 简历解析后重排版为新模板
-- 在编码 Agent 中用 resume-agent skill 本地生成简历
+- 从旧简历 PDF/截图或零素材问答引导生成求职简历
+- 按目标 JD 做 ATS 对齐诊断并逐条改写
+- 在 Codex/Claude Code 等本地助手里用 Skill 离线整理简历并云端编译 PDF
+- 本地 Docker 部署私有简历服务并保留纯离线 HTML 导出
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L29: **CocoCV（原 Resume-Agent）** 是一个面向工程师与求职者打造的**全栈 AI 简历工作室**。它将「**自然语言对话成稿 / 多模态 PDF 与图片导入 → 逐字引用的可解释 ATS 诊断 → 增量式定向改写
-> L35: |💬 **进程内 Pi-Core 智能体协同**|单协程线性事件流驱动的进程内 Agent 运行时，支持一句话从零成稿、PDF/截图版面解析（`glm-ocr` + `glm-4.6v`）、对照岗位 JD 输出可解释诊断报告与 A
+> L5: ### AI 简历工作室 · 对话成稿、可解释诊断与 XeLaTeX 一页纸高清直出
+> L83: - **专职工具链闭环**：串联 **读档解析（`cv_reader`）→ 可解释诊断与 JD / ATS 对齐（`cv_analyzer`）→ 结构化建议卡片（`cv_suggestions`）→ 精准局部改写（`cv_edit
+> L111: cp .env.example .env   # 填入 DEEPSEEK_API_KEY / ZHIPU_API_KEY / JWT_SECRET_KEY
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c6cb26ae9c75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `761019d53c6c` · [字段定义](../../DATASET.md)*

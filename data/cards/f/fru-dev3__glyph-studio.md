@@ -1,35 +1,35 @@
 # fru-dev3/glyph-studio
 
-⭐ 38 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 个人维护
+⭐ 38 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 组织维护
 
-**本地优先的 macOS 个人 AI 助手，按人生领域管理记忆**
+**本地优先的个人 AI 代理桌面应用（macOS）**
 
-前身为 Prevail 的桌面 AI 应用：以本地 markdown vault 为基础，按财富、健康、税务、职业等生活领域运行 AI 对话；每条消息被记为 intent，蒸馏为各领域的持久记忆。模型接入支持已安装的 CLI（Claude/Codex/Antigravity/Ollama）或经 OpenRouter 网关自带密钥（200+ 模型），可逐轮切换。支持多模型并行议事（Council）、Telegram 网关、MCP、远程 WebUI 与本地语音转录（whisper-cpp 或 hear）。提供签名公证的 macOS .dmg 与 Windows 安装包，GPL-3.0 许可。
+Glyph 家族中的 macOS 原生代理应用：与本地代理对话，每条回复显示引用的编号来源，未经确认不保存内容。读取本机 vault 及 Glyph 系列应用（Well、Time、Jot、CRM、Omega）的数据；vault 对应用只读，代理通过 Glyph Engine 写入并支持撤销。用 Swift/SwiftUI 构建，需 macOS 26，提供 .dmg 安装包与源码构建方式，并附带演示数据 vault。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- intent ledger → 领域记忆的自学习机制，数据留在本机
-- 多模型接入：本地 CLI 或 OpenRouter 网关（200+ 模型）
-- Council 多模型并行议事与内置 benchmark 查看器
-- 语音转录在本机运行（whisper-cpp/hear），遥测默认关闭
+- 回复带编号引用来源，确认后才保存到 vault
+- vault 对应用只读，代理经 Glyph Engine 写入并支持 Undo
+- 读取 Well/Time/Jot/CRM/Omega 等 Glyph 应用数据
+- 提供虚构数据的 demo vault 供试用
 
 ## 适用场景
 
-- 把财富、健康、税务等生活领域的笔记接入 AI 对话
-- 在单一界面管理多个模型并按轮切换
-- 通过手机 WebUI 语音操作 Mac 上的助手
+- 在 Mac 上以本地优先方式运行个人 AI 代理
+- 让代理读写个人 CRM、目标与笔记数据且可撤销
+- 用 demo vault 试运行而无需真实数据
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: Formerly **Prevail**. Glyph Studio is a private AI harness for your life: a
-> L8: local-first macOS app that runs AI per life domain (**wealth, health, tax,
-> L47: - **Any model, one cockpit.** Installed CLIs (Claude · Codex · Antigravity · Ollama) **or** bring-your-own via the 
+> L9:  The agentic harness of the Glyph family, native on the Mac.
+> L15: Chat with your agents. Each reply shows what it read (numbered, cited) and what it asks to save,
+> L18: Replies render Markdown. Your vault is read-only to the app; agents save to it through Glyph Engine,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `0650183e7f2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4c357f05e0de` · [字段定义](../../DATASET.md)*

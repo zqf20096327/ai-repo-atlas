@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/speediedan/finetuning-scheduler) · [官网](https://finetuning-scheduler.readthedocs.io) · 个人维护
 
-**PyTorch Lightning 微调调度扩展：多阶段渐进解冻训练**
+**给 PyTorch Lightning 用户提供多阶段微调调度扩展**
 
-PyTorch Lightning 的回调扩展，按多阶段调度逐步解冻模型参数进行分层微调：支持正则或显式参数选择定义调度、隐式调度快速探索、按阶段早停并恢复最佳 checkpoint，以及将阶段作为实验 stage 的 refreeze/restore 机制。另提供实验性的纯 PyTorch API、CLI 与 notebook 教程，经 pip/uv 或源码安装，版本策略对齐 PyTorch 而非 Lightning。
+以 Lightning callback 形式提供的微调调度扩展（FTS）：通过显式或正则的参数选择定义分阶段解冻计划，逐阶段对微调施加早停并自动恢复最优 checkpoint；支持阶段累积解冻、实验性 refreeze/restore 的 PyTorch 原生 API，以及统一/独立 Lightning 导入的切换工具。默认依赖 lightning 包，可切换到独立 pytorch-lightning；版本与 PyTorch 小版本对齐，官方支持最近 4 个 PyTorch 小版本。面向进行迁移学习与基础模型实验的研究者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PyTorch Lightning 的回调扩展，按多阶段调度逐步解冻模型参数�
 
 ## 能力要点
 
-- 灵活多阶段微调调度：正则/显式参数选择与隐式调度
-- 按阶段早停驱动自动恢复各阶段最佳 checkpoint
-- 阶段可作实验 stage：refreeze/restore 支持同一起点多条件实验
-- 实验性纯 PyTorch API（无需 Lightning）与 CLI 导入模式切换工具
+- 显式/正则参数选择的灵活多阶段微调调度
+- 逐阶段早停并自动恢复最优 checkpoint
+- 实验性 PyTorch 原生 API 支持 refreeze/restore 的实验阶段编排
+- CLI 工具在 unified 与 standalone Lightning 导入间切换
 
 ## 适用场景
 
-- 对预训练模型做分层渐进解冻微调
-- 微调实验中自动按阶段早停并回滚最佳权重
-- 从同一初始状态并行比较多种微调方案
+- 为 SuperGLUE 等迁移学习任务设计分阶段微调方案
+- 对预训练模型做细粒度的行为实验
+- 在多 GPU/FSDP 环境下运行调度式微调
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ PyTorch Lightning 的回调扩展，按多阶段调度逐步解冻模型参数�
 ## 证据(README 行号)
 
 > L1: **A PyTorch Lightning extension that enhances model experimentation with flexible, multi-phase schedules.**
-> L130: trainer = L.Trainer(callbacks=[FinetuningScheduler()])
 > L24: - an experimental PyTorch API (TuningScheduler) that brings the same schedules to a plain PyTorch training loop, wi
+> L129: trainer = L.Trainer(callbacks=[FinetuningScheduler()])
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5501c03a6efe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f9348010dfb6` · [字段定义](../../DATASET.md)*

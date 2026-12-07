@@ -2,9 +2,9 @@
 
 ⭐ 40 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/everyinfra/jev-radar) · [官网](https://radar.everyinfra.com) · 组织维护 · 中文 README
 
-**面向开发者的 Jev 生态项目追踪清单：3671 条分级收录条目**
+**Jev 模型生态的置信度分级追踪注册表：3807 条带出处的条目**
 
-由 EveryInfra 维护的 Jev 生态追踪仓库：通过自动化巡检（GitHub、X、多个社区目录站）收集项目候选，逐条核对一手出处后按证据深度打 A/B/C 置信分级，收录 3,671 条结构化条目。提供机器可读注册表 projects.json、双语案例集 CASEBOOK.md、Jev API 接入攻略文档及可装入 SKILL.md 兼容 agent 的简报技能。内容采用 CC BY 4.0、数据采用 CC0 许可，声明与 TypeSafe AI 无关联。条目内数字为作者自报。
+由 EveryInfra 维护的 Jev（TypeSafe AI 的 System One 决策模型）生态追踪仓库：自动化扫描 GitHub、X 及多个社区目录站收集候选，每条案例核对一手出处后按 A/B/C 三级置信度定级，形成 3,807 条注册表（projects.json，含 verification 块）与 14 章节的 CASEBOOK.md 案例集。附带 API 接入攻略文档和一个可装进 SKILL.md 兼容 agent 的每日简报 skill。维护方披露为 EveryInfra，声明与 TypeSafe AI 无关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3,671 条 A/B 置信分级条目，每条附带 verification 块与一手出处
-- 机器可读注册表 data/projects.json，统一 schema
-- 双语（EN/中文）案例集与每日扫描提交日历
-- SKILL.md 格式简报技能，附非 agent 纯脚本版
+- 3,807 条置信度分级条目（A 2888 · B 919），每条溯源到一手出处
+- 每日扫描提交机制，数据以 projects.json 机器可读 schema 发布
+- 文档记录已知失效场景：置信度与正确性不一致、输入顺序敏感性、加速假 demo 识别
+- 提供 SKILL.md 格式的每日简报 skill 与纯脚本版本
 
 ## 适用场景
 
-- 了解 Jev 生态中有哪些项目及其实测数字
-- 为选型查阅带置信分级与出处的项目清单
-- 通过 SKILL.md 技能定时获取生态简报
+- 调研 Jev 生态里有哪些项目及其可信度分级
+- 为 agent 定时拉取生态动态简报
+- 查找 Jev API 的接入与免排队渠道
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L34: Every case here was verified against a primary source — a repository we opened, a live demo we hit, or the author's
-> L82: |Path|What it is|
 > L85: |`data/projects.json`|Machine-readable registry: uniform schema incl. `verification {tier, method, confidence}`|
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `324055264df3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2435a6dc3e6c` · [字段定义](../../DATASET.md)*

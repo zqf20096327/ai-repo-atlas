@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/renefichtmueller/PaperCortex) · 个人维护
 
-**给 Paperless-ngx 文档库加本地 AI：语义搜索、收据提取与 DATEV 导出**
+**为 Paperless-ngx 文档库提供本地 AI 语义搜索与票据提取**
 
-面向使用 Paperless-ngx 管理票据、合同等扫描件的用户与德国自由职业者/企业：轮询 Paperless-ngx API，用本地 Ollama 模型生成向量嵌入存入 SQLite 向量库，提供跨语言语义搜索、LLM 自动分类打标、收据结构化数据提取、银行流水模糊匹配，以及生成可导入 DATEV 的 EXTF 文件或 CSV 的导出功能。全部能力以 MCP Server（五个工具）暴露给 Claude Code 等 agent，附带德英双语 Web 设置界面。运行需 Docker、Paperless-ngx 实例与 Ollama，文档内容不出本机网络。
+以 MCP Server + Web UI 形式运行的工具：读取 Paperless-ngx 文档，用本地 Ollama 模型生成向量嵌入存入 SQLite，提供跨语言语义搜索、LLM 文档分类建议（类型/标签/往来方/摘要）、收据结构化提取、银行流水模糊匹配，以及面向德国税务的 DATEV（EXTF 格式）与通用 CSV 导出。全部处理在本地完成，无云端 API。前置条件为 Docker、运行中的 Paperless-ngx 实例与 Ollama，推荐 LLM 为 qwen2.5:14b。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于本地 Ollama 嵌入模型（nomic-embed-text 等）的跨语言语义搜索，SQLite 向量库存储
-- 收据提取（供应商/金额/税率/明细）+ 银行 CSV 交易模糊匹配与置信度评分
-- 生成 DATEV EXTF 格式文件（SKR03/SKR04 映射、按财年拆分），异常收据跳过并报告原因
-- 以 MCP Server 形式暴露五个工具，兼容 Claude Code 等 MCP agent
+- 通过 MCP 协议向 Claude Code 等代理暴露 5 个文档工具
+- 本地 Ollama 嵌入 + SQLite 向量库实现跨语言语义搜索
+- 收据提取厂商/金额/税率/行项目并自动匹配银行流水
+- 生成 EXTF Buchungstapel 格式的 DATEV 导出文件
 
 ## 适用场景
 
-- 在票据档案中按含义而非关键词跨语言查找文档
-- 自动给新到文档分类打标，无需手工规则
-- 把收据数据一键导出为 DATEV/CSV 交给税务顾问或会计软件
-- 让 Claude Code 等 AI agent 通过 MCP 直接查询我的文档库
+- 用自然语言查询我的发票、合同和税务文档库
+- 让 AI 建议文档类型和标签后再人工确认
+- 把收据数据一键导出给德国税务师
+- 把文档库作为知识源接入 MCP 兼容的 AI 工作流
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L29: - **Extract structured data from receipts** — vendor, date, amount, tax rate, line items
-> L150: PaperCortex translates natural language into document queries, retrieves relevant documents via semantic search, a
-> L197: 6. **Query interface** — the MCP Server exposes search, classify, extract, query, and export tools
+> L22: **PaperCortex** turns your Paperless-ngx document archive into an intelligent, queryable knowledge base — powered e
+> L35: PaperCortex exposes all capabilities as an **MCP (Model Context Protocol) Server**, making it a first-class tool fo
+> L33: Everything runs locally through Ollama. No document content ever leaves your network. No cloud APIs. No subscriptio
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `25ee3e0765c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `33b69e3b42e8` · [字段定义](../../DATASET.md)*

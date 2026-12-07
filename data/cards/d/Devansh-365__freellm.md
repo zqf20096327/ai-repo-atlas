@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
 
-**聚合 5 家免费 LLM 提供方的 OpenAI 兼容网关**
+**自托管 OpenAI 兼容网关：聚合 10 家免费 LLM 供应商自动切换**
 
-TypeScript 实现的 OpenAI 兼容 API 网关，把 Groq、Gemini、NVIDIA NIM、Cloudflare Workers AI 与本地 Ollama 的免费额度汇入统一端点；某家限流或宕机时自动故障转移到下一家，附带熔断器、多 key 轮换、响应缓存、令牌预算跟踪与实时仪表盘。提供 free/free-fast/free-smart 三个元模型策略，也支持直连具体模型。可 Docker 运行、源码运行或一键部署到 Railway/Render。面向不想为测试调用付费的个人开发者与侧项目作者。
+以 TypeScript 编写的自托管 API 网关，将 Groq、Gemini、NVIDIA NIM、Cloudflare Workers AI、Amazon Nova、OpenRouter、Z.ai、Requesty、Kilo Gateway 与本地 Ollama 聚合到单个 OpenAI 兼容端点。核心机制包括限流/故障时的自动 failover、多密钥轮换、响应缓存、熔断器、三个策略型 meta-model（free/free-fast/free-smart）以及实时仪表盘。面向不想为开发期 LLM 调用付费的开发者；各供应商免费额度条款与隐私限制由用户自行确认。提供 Docker 镜像、Railway/Render 一键部署与源码运行三种方式。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TypeScript 实现的 OpenAI 兼容 API 网关，把 Groq、Gemini、NVIDIA NIM�
 
 ## 能力要点
 
-- OpenAI SDK 改 base URL 即可接入，兼容任一 OpenAI 客户端
-- 自动故障转移、熔断器与多 key 轮换（每 key 独立冷却）
-- 响应缓存：相同提示约 23ms 返回且不消耗配额
-- 虚拟子密钥、按用户限流与浏览器短期 HMAC 令牌
+- OpenAI SDK 兼容：改 base URL 即可接入，支持 Python 与 TypeScript 客户端
+- 自动 failover 与熔断器：限流或宕机的供应商被跳过，路由原因写入响应头
+- 多密钥轮换、虚拟子密钥、每用户限流与浏览器安全令牌
+- 响应缓存（SHA-256 键 + LRU + TTL）与 24h 令牌预算追踪仪表盘
 
 ## 适用场景
 
-- 用免费额度跑通原型与提示词迭代，不绑卡
-- 把网关暴露给自己应用的终端用户并做按用户限流
-- 在静态站点嵌入聊天机器人而无需自建鉴权后端
+- 开发迭代期零成本调用多家免费 LLM，避免 429 限流中断
+- 为自建应用暴露网关并给终端用户分配限流子密钥
+- 静态站点通过短签名令牌直接调用，无需自建鉴权后端
+- 敏感场景下启用隐私路由，跳过会用提示词训练的供应商
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ TypeScript 实现的 OpenAI 兼容 API 网关，把 Groq、Gemini、NVIDIA NIM�
 
 ## 证据(README 行号)
 
-> L15: FreeLLM is an OpenAI-compatible gateway that routes across Groq, Gemini, NVIDIA NIM, Cloudflare Workers AI, and Oll
+> L15: FreeLLM is an OpenAI-compatible gateway that routes across Groq, Gemini, NVIDIA NIM, Cloudflare Workers AI, Amazon 
+> L19: Drop-in for any OpenAI SDK. Swap the base URL. Keep your code.
 > L50: - **Drop-in OpenAI SDK.** Swap your base URL. Keep your code.
-> L108: API runs on `http://localhost:3000`. Dashboard on `http://localhost:5173`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d64426a0391c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `131971e5807d` · [字段定义](../../DATASET.md)*

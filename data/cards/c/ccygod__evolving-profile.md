@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ccygod/evolving-profile) · [官网](https://ccygod.github.io/evolving-profile/) · 个人维护 · 中文 README
 
-**本地优先的 AI Agent 记忆系统：跨 6+ 主机共享持久记忆**
+**本地优先的 AI agent 记忆系统：为多个 agent 提供共享本地记忆库**
 
-Evolving Profile 是一个本地运行的记忆系统，为 AI Agent 提供 7 个组合能力：Master Router、5 维条件偏好、三层场景摘要、实体图、分层检索、Agent 过程记忆与可视化追踪。通过 stdio MCP 服务器接入 Claude Code、Claude Desktop、Codex、Trae 等主机，同一本地记忆库可被多个主机读写。要求 Python 3.11+、Node.js 20.9+ 与 PostgreSQL+pgvector，提供 Web 控制台查看记忆星座图与 Prompt 路径。基准数字为作者自测，需自行复现。
+运行在本地的记忆系统，为 Claude Code、Codex 等多个 AI 宿主提供共享记忆库：包含 Master Router、5 维条件偏好、三层场景摘要、实体图、分层召回（Recall/Research）、agent 过程记忆与追踪图等 7 个组件组合。数据存储于本地 PostgreSQL + pgvector，README 声明不向云端上传数据。提供 MCP 服务器、本地模型路由网关、Web 控制台与基准测试脚本。要求 Python 3.11+、Node.js 20.9+、PostgreSQL 与自有 API 凭据。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Evolving Profile 是一个本地运行的记忆系统，为 AI Agent 提供 7 �
 
 ## 能力要点
 
-- 7 个记忆组合：Master Router、5D 条件偏好、实体图、分层 Recall/Research 等
-- 单一本地记忆库同时供 Codex、Claude Code/Desktop、Trae、豆包工作台等 6+ 主机使用
-- Web 控制台提供双主题记忆星座图与 0.5s Prompt Journey 路径图
-- 内置可复现基准脚本与 PersonaMem-32K/LongMemEval-S 评测 runner
+- 7 个组件组合覆盖偏好、摘要、实体图与召回
+- 支持多个 AI 宿主共享同一本地记忆库（MCP 协议）
+- 内置可复现基准脚本（PersonaMem-32K、LongMemEval-S、存储基准）
+- Web 控制台可视化召回路径与记忆星座图
 
 ## 适用场景
 
-- 让多个 AI 编码助手共享同一份长期记忆与偏好
-- 为 Agent 记录失败修复经验，避免重复踩坑
-- 本地保存记忆数据，不上传云端
-- 排查记忆注入路径与 token 消耗
+- 为多个 AI 编码助手提供统一的本地长期记忆
+- 管理跨会话的条件化偏好与项目实体状态
+- 审计 agent 每次召回命中的记忆来源与 token 开销
 
 ## 场景标签
 
-`Agent 记忆` `LLM 可观测性` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `模型评测` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L72: One local Bank can be fed and queried simultaneously by **Codex**, **Claude Code CLI**, **Claude Desktop (Cowork/lo
+> L19: Evolving Profile — Local-First Memory, 5D Preferences & Agent Experience Control Plane
+> L71: ### 3. One Local Brain Across 6+ AI Hosts
 > L103: - **Live-Reloading MCP Server**: Stdio MCP adapter fingerprints its own source and reloads in place via `exec` wit
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `73ea5f50749d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bd207eed21bd` · [字段定义](../../DATASET.md)*

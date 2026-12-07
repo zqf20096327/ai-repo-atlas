@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-doublecheck) · [官网](https://www.npmjs.com/package/dsh-doublecheck) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的交付质量门禁插件包：用证据裁决可交付/返工**
+**DeepSeek Harness 的交付质量门禁插件：用证据裁决可交付或返工**
 
-面向 DeepSeek Harness 的社区插件 bundle，包含 doublecheck-grill 与 doublecheck-guard 两个插件行。前者通过内置技能与工具把需求拷问成六维 spec；后者在改动、测试与交接边界注入门禁，/gate run 从持久会话日志折叠出四阶段清单（需求、测试证据、实现一致性、评审结论），给出可交付/返工裁决并生成可贴入 PR 的报告。需求与测试折叠为 0 模型调用，一致性与评审各需一个 subagent。安装依赖宿主 DeepSeek Harness（dsh CLI），通过 dsh plugin add 装入。
+面向 DeepSeek Harness 的社区插件，包含 doublecheck-grill 与 doublecheck-guard 两个插件行，读取同一份持久会话日志，将 grill→design→red→green→review→verify 的纪律闭环变为命令与工具。一次 /gate run 将会话事实折叠为四阶段清单（需求拷问与测试证据为零模型调用的确定性折叠，一致性与评审各起一个分叉评审者），输出可交付/返工裁决及可贴进 PR 的报告与 CI 退出码。支持 npm/git/tarball 三种渠道安装，strict.patch.yml 提供全 block 覆盖层。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从持久会话日志折叠证据，重放/恢复/分叉后裁决一致
-- 四阶段交付门禁输出 deliverable/rework 裁决与报告（md/json）
-- 双插件行覆盖 grill→design→red→green→review→verify 六阶段闭环
-- 提供 strict.patch.yml 全阻断覆盖层与 GitHub Actions/SARIF 输出工具
+- 证据来自持久会话日志，重放即状态，恢复或分叉后重跑结果一致
+- 四阶段门禁：需求拷问与测试证据零模型调用，警告与跳过不翻转裁决
+- gate-report.json 可经 doublecheck-gate 工具转为 JSON/SARIF 供 GitHub Actions 使用
+- 提供 strict.patch.yml 零配置严格覆盖层与 39 个可配置键
 
 ## 适用场景
 
-- AI agent 写完代码后用 /gate run 用证据裁决是否可交付
-- 强制团队遵循先拷问需求、先红后绿的 TDD 纪律
-- CI 中以退出码/SARIF 集成交付质量门禁
+- 交付前用 /gate run 核验需求确认、测试红绿与改动-spec 映射
+- CI 中以退出码门禁 PR 的可交付状态
+- 多轮会话恢复后重放得到一致的交付裁决
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `09ae9ac57180` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c8e16412aa7f` · [字段定义](../../DATASET.md)*

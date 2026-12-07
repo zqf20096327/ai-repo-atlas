@@ -2,9 +2,9 @@
 
 ⭐ 39 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sunholo-data/ailang) · [官网](http://ailang.sunholo.com/) · 组织维护
 
-**面向 AI 编码代理的确定性纯函数式编程语言及 CLI**
+**为 AI 编码代理设计的确定性函数式编程语言及 CLI**
 
-AILANG 是一门纯函数式、带效果类型系统的编程语言，定位为 AI 生成代码的确定性执行基底：每个构造具有可反射、可验证、可序列化的确定性语义。提供独立 CLI（含 run、repl、lsp 子命令）、内置 LSP 与 VS Code 一键安装；通过 AILANG Bootstrap 插件向 Claude Code 与 OpenAI Codex 提供本地 MCP 工具、技能与语法指引。安装为 curl 脚本或 GitHub Releases 二进制（macOS arm64 等），开发构建用 make。Apache 2.0 许可。
+AILANG 是一种纯函数式、效应类型的编程语言，定位为 AI 生成代码的确定性执行基底。语言本身支持 Lambda 演算、Hindley-Milner 类型推断、基于能力的效应系统与可重放执行。配套提供 ailang CLI（run/repl/prompt/lsp 子命令）、面向 Claude Code 与 OpenAI Codex 的插件集成，打包技能、MCP 工具（ailang_check/ailang_run 等）与语法指导，供编码代理编写与运行 .ail 代码。安装方式为官方 shell 脚本或手动下载二进制，含 macOS/Linux 预编译包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AILANG 是一门纯函数式、带效果类型系统的编程语言，定位为 
 
 ## 能力要点
 
-- 纯函数式核心：λ 演算、闭包、模式匹配、ADT，Hindley-Milner 类型推断与行多态
-- 基于 capability 的效果系统（IO/FS/Net/Clock/AI）与可重放执行
-- CLI 二进制内置 LSP（诊断/hover/跳转定义），一键安装 VS Code 扩展
-- 为 Claude Code 与 OpenAI Codex 提供插件：本地 MCP 工具（ailang_run/ailang_check 等）与技能
+- 纯函数式、效应类型、能力安全机制（IO/FS/Net/Clock/AI）
+- 二进制内置 LSP，一条命令安装 VS Code 扩展
+- 为 Claude Code 与 Codex 提供 Bootstrap 插件与 MCP 工具
+- CLI 带 repl、prompt 语法指导与 lint/测试工作流
 
 ## 适用场景
 
-- 让 Claude Code / Codex 等 AI 编码代理生成并运行可验证的确定性代码
-- 以结构化 trace 与可重放执行调试 AI 生成程序
-- 在 VS Code 中编辑 .ail 文件并获得 LSP 支持
+- 让 AI 编码代理生成可验证、可重放的函数式代码
+- 在 VS Code 中获得 .ail 文件的诊断与跳转支持
+- 通过 REPL 交互式运行与调试 AILANG 程序
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ AILANG 是一门纯函数式、带效果类型系统的编程语言，定位为 
 
 > L19: AILANG is a purely functional, effect-typed language designed as a **deterministic execution substrate** for AI-gen
 > L25: AILANG is designed to be used by AI coding agents. The
-> L137: - **AI-first** - Designed for machine reasoning, not human convenience
+> L27: current language guidance, reusable skills, and local MCP tools for Claude Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1092f68c310c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b746dcf4e21e` · [字段定义](../../DATASET.md)*

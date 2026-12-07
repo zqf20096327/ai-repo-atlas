@@ -2,9 +2,9 @@
 
 ⭐ 62 · Jupyter Notebook · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/agrumery/aGrUM) · [官网](https://agrum.org) · 组织维护
 
-**C++/Python 图模型库：贝叶斯网络学习、推断与因果分析**
+**给开发者的贝叶斯网络等图模型 C++/Python 库**
 
-aGrUM 是 C++20 编写的图模型库，覆盖贝叶斯网络、影响图、决策树、马尔可夫网络等模型的建模、学习与概率推断、规划决策；pyAgrum 是其经 SWIG 生成的 Python 封装，扩展提供 scikit-learn 兼容的贝叶斯网络分类器、因果网络与 do-calculus 分析工具、动态贝叶斯网络及可解释性工具。面向研究与数据科学应用，由 LIP6 图模型与决策研究团队发起。可通过 pip/conda 安装预编译包，或用自带 ACT 工具从源码构建。
+aGrUM 是基于图模型（贝叶斯网络、影响图、决策树、GAI 网络、马尔可夫决策过程）开发应用的 C++20 库，提供图模型学习、概率推理与规划决策的基础构件；pyAgrum 是经 SWIG 构建的 Python 封装，附加贝叶斯网络概率分类器（兼容 scikit-learn）、因果分析（do-calculus）、动态贝叶斯网络与可解释性工具。通过 pip/conda 安装预编译包即可使用；构建 C++ 核心需用 ACT 工具配合 CMake 与平台编译器。项目源于巴黎第六大学 LIP6 实验室，贡献者需签署贡献政策。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ aGrUM 是 C++20 编写的图模型库，覆盖贝叶斯网络、影响图、决�
 
 ## 能力要点
 
-- 贝叶斯网络等图模型的学习、推断与决策支持
-- pyAgrum 提供 scikit-learn 兼容的概率分类器
-- 因果分析工具：因果网络与 do-calculus
-- 多线程算法与 C++20 跨平台（GCC/Clang/MSVC）
+- C++20 实现的图模型学习、概率推理与规划决策库
+- pyAgrum 提供兼容 scikit-learn 的贝叶斯网络分类器
+- 包含因果网络与 do-calculus 因果分析及可解释性工具
+- 多线程算法学习/推理，支持细粒度定制
 
 ## 适用场景
 
-- 构建与学习贝叶斯网络并做概率推断
-- 用 do-calculus 做因果效应分析
-- 训练与贝叶斯网络兼容的 scikit-learn 分类器
-- 在 C++ 应用中嵌入图模型决策组件
+- 构建基于贝叶斯网络的概率推理应用
+- 做因果推断与 do-calculus 分析
+- 训练并解释贝叶斯网络分类器
+- 对图模型学习与推理做细粒度定制研究
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ aGrUM 是 C++20 编写的图模型库，覆盖贝叶斯网络、影响图、决�
 
 ## 证据(README 行号)
 
-> L5: **aGrUM** is a fast and powerful C++ library for developing applications based on graphical models such as Bayesian
-> L10: - Probabilistic inference with graphical models
-> L18: - **Causal analysis tools**, including causal networks and do-calculus
+> L11: **aGrUM** is a fast and powerful C++ library for developing applications based on graphical models such as Bayesian
+> L16: - Probabilistic inference with graphical models
+> L100: **aGrUM** was initially developed to support the research of the Graphical Models and Decision team
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6fb2e3621fd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `99981c6064b5` · [字段定义](../../DATASET.md)*

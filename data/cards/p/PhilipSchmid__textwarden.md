@@ -2,9 +2,9 @@
 
 ⭐ 54 · Swift · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PhilipSchmid/textwarden) · [官网](https://textwarden.io) · 个人维护
 
-**macOS 全系统离线语法检查器：本机实时拼写与风格建议**
+**macOS 全系统离线语法检查工具，写作隐私留在本地**
 
-面向 macOS 用户的免费开源语法检查与写作辅助工具，实时检查英语拼写、语法、标点与风格。默认使用内置 Harper 引擎完全离线运行，可选配置本地 LanguageTool 服务器实现多语言检查；可选 AI 功能（改写、按风格重写、AI Compose 起草）调用 Apple Intelligence 在设备上运行。通过 Accessibility 权限读取并修改各应用的文本框，提供浏览器扩展覆盖 Chrome/Firefox/Safari 等，支持应用级暂停、自定义词典与可读性评分。仅提供 macOS 版本，无 Windows/Linux/iOS/Android。
+面向 macOS 用户的免费开源语法与写作助手：实时检查英文拼写、语法、标点与风格，支持一键修正与 Fix All、五种英语方言、自定义词表、可读性评分与句式复杂度提示。默认内置 Harper 引擎离线运行，可在设置中配置本地 LanguageTool 服务器获得多语言检查。可选 AI 功能（Quick Rewrite、AI Compose）依赖 macOS 26 与 M 系列芯片上的 Apple Intelligence，默认关闭。通过 .dmg 安装包分发，需授予辅助功能权限，并提供浏览器扩展与内置 Sketch Pad。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 默认离线：Harper 引擎本地检查，无账户、无遥测、无订阅
-- 可选本地 LanguageTool 服务器支持多语言校对
-- Apple Intelligence 本机 AI 改写与 AI Compose（默认关闭，需 M 系列芯片）
-- 浏览器扩展与 30+ 应用支持列表，含按应用暂停控制
+- 内置 Harper 引擎离线检查英文，可配置本地 LanguageTool 服务器实现多语言检查
+- 可选 AI Compose/Quick Rewrite 走 Apple Intelligence 端上模型，默认关闭
+- 浏览器扩展覆盖 Chrome、Firefox、Safari 等，附内置 Sketch Pad
+- 无账号、无遥测、无订阅，按应用暂停与网站排除控制
 
 ## 适用场景
 
-- 在 Mail/微信/Slack 等应用中输入时实时获得拼写和语法修正
-- 离线环境下对英文写作做校对和风格改写
-- 本地 LanguageTool 服务器上校对多语言文档
+- 在 Slack、邮件、微信等 Mac 应用中输入时实时获得拼写与语法修正
+- 需要写作内容不出本机的隐私敏感场景
+- 通过本地 LanguageTool 服务器检查英文以外语言
+- 选中文本按指定风格重写或从提示起草内容
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8: TextWarden is a free, open-source grammar checker and writing assistant for macOS. It checks English spelling, gramm
-> L23: - **On-device proofreading:** Choose the bundled Harper engine or a local LanguageTool server in **Preferences → Gr
-> L59: These features are off by default. Grammar checking, spell checking, custom dictionaries, language detection, and r
+> L23: - **On-device proofreading:** Check English offline with the bundled Harper engine, or set up a local LanguageTool 
+> L54: These features are off by default. Grammar checking, spell checking, custom dictionaries, language detection, and r
+> L132: When Apple Intelligence features are enabled, TextWarden gives the current text or selection to Apple's on-device 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `11356ca36bbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c41e79663c7f` · [字段定义](../../DATASET.md)*

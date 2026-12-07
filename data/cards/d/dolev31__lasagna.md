@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dolev31/lasagna) · [官网](https://dolev31.github.io/lasagna/) · 组织维护
 
-**RAG 组件对照评测框架：只换一个阶段、固定其余并测显著性**
+**RAG 组件组合效应的测量框架：替换单级并检验增益**
 
-论文 "Retrieval Augmented Generation Compositionality" 的代码，由 IBM 与魏茨曼科学研究所作者维护。将 RAG 拆为八个可替换阶段（document_processor 到 generator），用户以单装饰器函数或 from_langchain/from_llamaindex 包装器接入自己的组件，其余阶段保持固定，通过配对符号翻转检验、Holm 校正与 2x2 交互检验度量组件增益。内置 BEIR/MTEB 基准加载器与复现实验，另提供 CLI、REST API 与 MCP server 供 agent 检索自有文档。限制：无预建索引，torch 与 sentence-transformers 为核心依赖（安装约 1.3–3.2 GB），默认 profile 首次下载约 3.2 GB。
+围绕论文《Retrieval Augmented Generation Compositionality》构建的 RAG 评测框架：将流水线分为 ingest→chunk→embed→retrieve→rerank→augment→agentic loop→generate 八级，每次只换一级（一个 config key），其余固定，用配对 sign-flip 检验、Holm-Bonferroni 校正和 2×2 交互检验判定组件增益是否在组合中成立。以 LangChain/LangGraph 为核心依赖，PyPI 包为 lasagna-rag，另提供 REST API、MCP server、Docker 与 CLI。首个版本，无预构建索引，安装含 torch 约 1.3–3.2 GB。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 八阶段交换式 RAG 管线，一次只换一个组件并保持其余固定
-- 配对符号翻转检验、Holm-Bonferroni 校正、2x2 组件交互检验
-- 内置 BEIR/MTEB 基准加载器，SciFact/NFCorpus 结果与已发表数字差距 ≤0.004 NDCG@10
-- 同一检索管线可经 MCP server、REST API 与 Docker 交给 agent 使用
+- 八个 RAG 阶段均可通过单个 config key 交换，被测组件替换而非叠加内置件
+- 配对 sign-flip 检验、Holm 校正 p 值、2×2 交互检验与完整性校验结果包
+- 内置组件在 SciFact/NFCorpus 上复现已发表 NDCG@10（偏差≤0.008）
+- speed profile 无 LLM、无 API key，含 92 MB 嵌入模型
 
 ## 适用场景
 
-- 我改了 reranker/chunker/embedder，想知道在完整 RAG 栈里增益是否成立
-- 写论文或审稿时需要可辩护的显著性检验与结果溯源
-- 让 agent 通过 MCP/REST 检索我自己的文档，且配置与评测一致
+- 验证新 reranker 的增益在完整流水线中是否仍然成立
+- 论文或评审中为组件贡献给出显著性检验结果
+- 通过 MCP/REST 给 agent 接入自己文档的检索
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: **Test your RAG components against a real stack, not a toy baseline. Then give that stack to your agent.**
+> L5: Code for **Retrieval Augmented Generation Compositionality**
 > L66: Lasagna is not an alternative to LangChain, LlamaIndex or RAGAS: LangChain and
 > L76: What it adds is the measurement apparatus: a paired sign-flip test with t
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `e0c19cb9d3e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5331207441bc` · [字段定义](../../DATASET.md)*

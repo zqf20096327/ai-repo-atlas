@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护 · 中文 README
 
-**本地任务助手：编排12种编码代理组队协作解决任务**
+**给开发者的本地任务助手：编排 12 个编码 agent 协作**
 
-一个本地桌面任务助手，将用户已装的编码代理 CLI（Claude Code、Codex、Grok、Cursor、Antigravity、Copilot、Muse Code）与五个开源代理（OpenCode、Goose、Cline、OpenHands、Pi）组合成团队。每个问题由 lead agent 挑选或设计团队模板，代理按 roundtable/parallel/relay 规则轮流对话，通过用户自己的登录与工具运行，输出流式汇入单一聊天。支持 git 工作树隔离编辑、按聊天权限审批、定时/事件触发的自动化、内置浏览器与邮件日历 MCP 工具，以及一键发布到 Render/Neon。提供 GitHub Codespaces 免安装试用。
+一个本地运行的任务助手桌面应用（macOS/Windows/Linux，手机浏览器可开），把用户已安装的编码 agent CLI（Claude Code、Codex、Grok、Cursor、Antigravity、Copilot、Muse Code 及 OpenCode、Goose、Cline、OpenHands、Pi 五个开源 agent）组成团队。主 agent 按问题从模板挑选或设计团队；支持 roundtable/parallel/relay 对话模式、@mentions、git worktree 隔离编辑、每聊天权限分级、自动化触发（定时/事件/webhook）、项目拆分子任务、自有浏览器与邮件/日历工具（经一个 MCP server）、以及 Render/Neon 一键云发布。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 接入 12 种编码代理 CLI，可混合编队并互相对话
-- lead agent 为每个问题挑选或设计团队（角色、模型、回合顺序）
-- git worktree 隔离的并行编辑与 diff 审查
-- 定时/文件/PR/CI 事件触发的自动化与 webhook
+- 支持 12 个编码 agent CLI 混编一个团队，使用各自的登录、工具与会话
+- 主 agent 为每个问题挑选或设计团队（角色、模型、轮次顺序）
+- parallel 模式下各 agent 在独立 git worktree 工作，回复展示文件 diff
+- 支持定时/事件/webhook 触发的自动化与跨天目标跟踪
 
 ## 适用场景
 
-- 让多个代理并行修 bug 后挑最好的 diff 应用
-- 把客户访谈、财报对账等文档交给代理团队接力处理
-- 用自有 vLLM 模型服务器跑代理团队审改合同
-- 定时自动化跟进逾期发票或监控告警分诊
+- 让多个 agent 并行修复同一个 bug 再挑选最佳 diff
+- 把客户访谈附件转成 PRD 或把银行对账单与现金账做三路核对
+- 为监控告警 webhook 自动开聊天并定位原因
+- 用自建 vLLM 上的模型跑合同审阅流程
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: A local task assistant: the real **Claude Code, Codex, Grok, Cursor, Antigravity, Copilot and Muse Code** CLIs, and
+> L11: Harness Relay in 83 seconds: a task assistant whose members are the AI CLIs you use. The lead agent designs a team 
 > L15: For each question, a lead agent picks the team from your templates (or adapts one, or designs a new one); the team 
+> L38: - **Twelve coding agents, one task assistant**: the CLIs you already have, with their own tools, sessions and sign-
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `5b6441b39bcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `53e84b686389` · [字段定义](../../DATASET.md)*

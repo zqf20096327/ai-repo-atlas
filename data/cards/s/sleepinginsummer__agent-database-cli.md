@@ -2,9 +2,9 @@
 
 ⭐ 37 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/sleepinginsummer/agent-database-cli) · [官网](https://www.npmjs.com/package/agent-database-cli) · 个人维护 · 中文 README
 
-**面向 Agent 的多数据库本地 CLI：连接、查询、元信息与权限控制**
+**给 AI Agent 提供多数据库查询操作的本地 CLI 工具**
 
-用 Rust 编写、经 npm 分发二进制的本地 CLI 工具，将 MySQL、PostgreSQL、Redis（含集群）、Oracle、MongoDB 的连接管理、SQL/命令执行、元信息读取封装为 Agent 可调用的命令。内置本地 daemon 复用连接，支持按连接配置只读模式（默认开启）与命令黑名单，密码等敏感信息本地加密存储；支持 SSH 隧道访问数据库，Oracle 默认走 SQLcl。附带本机 Web 编辑页面用于改配置并原子落盘，只监听 127.0.0.1、随机令牌鉴权。
+用 Rust 封装 MySQL、PostgreSQL、Redis、Oracle、MongoDB 的连接、SQL/命令执行、元信息读取与连接复用，封装为本地 CLI 命令供 Agent 调用。内置只读模式（默认开启）与命令黑名单两层权限控制，先查黑名单再查只读；密码等敏感信息在首次使用时加密写入本地 secrets.json，配置中以密文引用替代明文。提供 npm 全局安装、源码安装与 AI 一键安装（SKILL.md），并带本地 Web 编辑页面管理连接配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 MySQL/PostgreSQL/Redis(单机+集群)/Oracle/MongoDB 五类数据库
-- 默认只读模式 + 命令黑名单双层权限控制
-- 密码/密钥本地加密保存，配置文件不保留明文
-- 本地 daemon 连接复用与 SSH 隧道（含 Redis 集群逐节点转发）
+- 支持 MySQL/PostgreSQL/Redis/Oracle/MongoDB 五类数据库及 Redis 集群模式
+- 默认只读模式加命令黑名单的两层权限控制，拦截高危命令
+- 明文密码自动加密为本地密文引用，不保存或输出脱敏前的密码
+- 本地 daemon 连接复用与查询超时控制，配套 Web 配置编辑页面
 
 ## 适用场景
 
-- 让 Claude Code / Codex 等 Agent 安全查询我的数据库
-- 生产库默认只读，按黑名单拦截高危命令
-- 通过本机页面可视化编辑和校验数据库连接配置
+- 让 AI Agent 以受控只读方式查询生产数据库
+- AI 生成 SQL 后由人工确认再对专用写入连接执行
+- 通过 SSH 隧道访问内网或云上数据库并管理连接配置
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: `agent-database-cli` 是一个面向 Agent 的本地多数据库 CLI 工具，用 Rust 封装 MySQL、PostgreSQL、Redis、Oracle、MongoDB 的连接、查询、元信息读取、只读控制、命
 > L3: 基于 CLI 的多数据库操作工具，将常见数据库连接、查询、元信息读取和连接复用能力封装为 Agent 可调用的本地命令。
+> L20: `agent-database-cli` 是一个面向 Agent 的本地多数据库 CLI 工具，用 Rust 封装 MySQL、PostgreSQL、Redis、Oracle、MongoDB 的连接、查询、元信息读取、只读控制、命
+> L58: 安装请阅读 https://github.com/sleepinginsummer/agent-database-cli/blob/main/AI_INSTALL.md，按说明安装 CLI 并添加 `SKILL.md`。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `01a255a8e015` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `54896e254f65` · [字段定义](../../DATASET.md)*

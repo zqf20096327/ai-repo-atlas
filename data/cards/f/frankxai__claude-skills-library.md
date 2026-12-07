@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/frankxai/claude-skills-library) · [官网](https://frankx.ai/products/agentic-creator-os?utm_source=github&utm_medium=repo&utm_campaign=claude-skills-library) · 个人维护
 
-**给 Claude Code 及 skills 运行时的 121 个 Agent Skills 与 8 个执行包**
+**为 Claude Code 等运行时提供 121 个 agent 技能与 8 个强制包**
 
-以 MIT 许可发布两层内容的技能库：一层是 121 个自包含的 SKILL.md 技能文件夹，按 11 个类别（AI 编排、MCP/SDK、Web 前端、内容创作、文档处理等）组织，经 CI 校验 frontmatter 并自动核对计数；另一层是 8 个可安装的 enforcement packs，通过 hooks、CI 脚本、漂移检测等机制在工作流中设置门禁（如 UI 变更需附审计、PR 按八类风险分类）。第三方技能固定到上游 commit 并可再同步。支持三种安装方式：Claude Code 插件市场、skills.sh（npx）、git clone 复制。库自身承认 28 个技能带 eval 套件但均未发布运行结果。
+一个可验证技能库：收录 121 个自包含 SKILL.md 技能（11 类）与 8 个可安装的 enforcement pack，每个技能按四层证明阶梯（validated/structured/specified/proven）标注成熟度，计数由 CI 脚本对照目录树自动校验。Pack 通过 hooks、CI 脚本与 drift check 把建议变成默认约束，第三方技能 pin 到上游 commit 并可再同步。面向使用 Claude Code 及六个 skills-aware 运行时的开发者；MIT 许可，另有付费 pack 与免费资产并存。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 121 个 SKILL.md 技能按 11 类组织，README 计数在 CI 中与文件树自动核对
-- 8 个 enforcement packs 以 hooks/CI 脚本/漂移检测强制执行工作流门禁
-- 包内 11 个第三方技能固定到上游 commit 并附上游许可证
-- 提供 Claude Code 插件、npx skills、git clone 三种安装路径及六个运行时适配说明
+- 121 个技能按四层证明阶梯标注，计数在 CI 中自动校验
+- 8 个 pack 通过 hooks/CI 脚本强制执行质量门槛（如无审计则阻塞 Stop）
+- 第三方技能 pin 到上游 commit，带四门吸收契约
+- 支持 Claude Code 插件、npx skills、git clone 三种安装方式
 
 ## 适用场景
 
-- 为 Claude Code 或兼容运行时批量安装领域技能
-- 给团队仓库安装强制性的工作流门禁与验收证据机制
-- 设计 MCP 服务器、代码审查、Next.js 等任务时按需触发对应技能
+- 为 Claude Code 或其他 skills-aware 运行时批量安装领域技能
+- 给团队仓库安装强制性的代码/网页质量 gate
+- 按证明等级挑选成熟度可验证的 agent 技能
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: ### 121 Agent Skills for every skills-aware runtime, and 8 enforcement packs for Claude Code
-> L95: |**Skills**|121 self-contained `SKILL.md` folders. Spec-validated frontmatter, trigger-rich descriptions, deep guid
-> L158: `scripts/generate_catalog.py`. **121 skills** across 11 categories.
+> L115: |**Skills**|121 self-contained `SKILL.md` folders. Spec-validated frontmatter, trigger-rich descriptions, deep gui
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `066cd73d3c63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7556bac9cfc3` · [字段定义](../../DATASET.md)*

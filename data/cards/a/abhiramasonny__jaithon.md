@@ -2,9 +2,9 @@
 
 ⭐ 45 · Jai · MIT · 推送 2026-12-04 · [GitHub](https://github.com/abhiramasonny/jaithon) · 个人维护
 
-**带字节码 VM 与 JIT 的垃圾回收语言，含 Metal GPU 数值模块**
+**运行于字节码 VM 的通用编程语言，附 Metal GPU 数值/训练库**
 
-Jaithon 是一门动态执行、带垃圾回收的编程语言，采用字节码 VM，架构参考 Java，语法融合 Rust 与 Python 的元素。语言本体除核心原语外均用 Jaithon 自身编写，支持类型检查、类、trait、enum、match、闭包、defer、模块系统等，并提供 REPL 与 VS Code 扩展。附带 Metal GPU 模块（std.gpu）、@trace JIT 编译装饰器，以及 numpy/pandas/OpenCV 的 Metal GPU 移植和 PyTorch 风格训练库。构建需 C11 编译器与 make；macOS 上 Metal/Cocoa 框架启用 GUI 与 GPU 模块，其余功能可不依赖它们运行。
+Jaithon 是一门通用垃圾回收语言，含字节码 VM、arm64 JIT 与针对类型化代码的优化编译层，结构取自 Java、其余来自 Rust 和 Python。面向 Apple silicon 调优（Linux arm64 亦可构建），提供 std.gpu（编译到 Metal 的 GPU 内核）及一等机器学习库（jaitensor 训练库、jainum/jaiframe/jaicv 等 GPU 数值包）与机器人包（jaiROS、jaiZebo）。构建需 C11 编译器与 make；README 声明约 80% 原始代码由 Claude Code 等 agentic 工具协助产出，架构为人工设计。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@ Jaithon 是一门动态执行、带垃圾回收的编程语言，采用字节码
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 字节码 VM + JIT（@trace 装饰器 8 次调用后编译热点函数）
-- Tensor 类型支持形状级编译期类型检查
-- Metal GPU 模块 std.gpu，每个操作均有 CPU 回退路径
-- 提供 REPL、VS Code 扩展与编号式编译错误诊断
+- 字节码 VM + arm64 JIT + @compile 类型化编译层（SSA、NEON 向量化、磁盘缓存）
+- @kernel GPU 内核编译到 Metal，CPU/GPU 同内核位一致结果
+- jaitensor：Metal 常驻张量、autograd、Sequential、混合精度、SGD/Adam
+- jaiROS 替代 ROS 2 Jazzy（22 个接口包、CDR 字节一致），jaiZebo 支持 PX4 SITL 锁步仿真
 
 ## 适用场景
 
-- 在 Apple Silicon 上用 Metal GPU 运行数值计算与张量运算
-- 作为可扩展的语言项目学习解释器/编译器实现
-- 用 PyTorch 风格库进行模型训练
+- 在 Apple silicon 上写 GPU 内核与数值计算程序
+- 用 jaitensor 训练 conv/attention 模型（MNIST/CIFAR 示例）
+- 用 jaiROS/jaiZebo 构建与仿真机器人节点
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Jaithon 是一门动态执行、带垃圾回收的编程语言，采用字节码
 
 ## 证据(README 行号)
 
-> L9: Jaithon is a dynamically executed and garbage collected language with a
-> L36: present. On macOS the Metal and Cocoa frameworks enable the GUI and GPU
+> L9: Jaithon is a general-purpose, garbage collected language with a bytecode VM, an
+> L17: machine learning (GPU tensors, autograd, numpy, pandas, scipy and OpenCV-style
+> L214: `jaitensor` is GPU-first training in Jaithon: Metal-resident tensors,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `66417680ed57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `353c75d61329` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 193 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/antonbabenko/deliberation) · [官网](https://usedeliberation.com/) · 个人维护
 
-**为编码 agent 提供跨模型多评审共识的 MCP 服务器**
+**给编码 agent 提供多模型第二意见与仲裁共识的 MCP 服务器**
 
-Deliberation 是一个 MCP 服务器和 Claude Code 插件：在 /consensus 流程中，宿主 agent 先记录自身判断，再由 GPT、Gemini、Grok、本地模型及 OpenRouter 400+ 模型独立评审同一计划，经仲裁与多轮收敛产出一份结论，异议保留在报告中。内置 8 个领域专家角色（架构师、代码评审、安全分析等）与自动路由；附带本地仪表盘展示运行时间线、历史、统计，分析器按模型延迟、token、一致度标记可淘汰模型。需至少一个 provider：codex/agy CLI、xAI 或 OpenRouter key、或 Ollama/LM Studio 本地模型；只有 Gemini 可实施代码修改。
+Deliberation 是一个 MCP 服务器和 Claude Code 插件：将同一计划、diff 或设计发给跨厂商模型（GPT、Gemini、Grok、本地模型及 400+ OpenRouter 模型）独立评审，经仲裁收敛为一份结论，分歧与被否决问题的理由保留在报告中。机制包括盲评首轮、法定人数收敛阈值、分歧矩阵、8 个领域专家角色，以及基于调试日志的每模型延迟/token/一致性分析。通过 npm 包运行，支持 Claude Code、Codex、Cursor、Kiro、Gemini CLI 等 host；需至少配置一个提供方。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Deliberation 是一个 MCP 服务器和 Claude Code 插件：在 /consensus 流�
 
 ## 能力要点
 
-- 跨厂商仲裁共识流程：agent 先盲判、外部模型独立评审、异议保留
-- 8 个领域专家角色与自动路由，双模式（只读分析或实施）
-- 本地仪表盘：运行时间线、历史、provider 健康与用量统计
-- 内置分析器报告每模型延迟/token/一致度并标记 drop 候选
+- 盲评机制：host agent 先记录自身结论再看评审团
+- 仲裁收敛：至少 2 个外部评审且全部批准才算一轮收敛
+- 分歧矩阵与书面否决理由保留在最终报告
+- 内置分析器报告每模型延迟、token 与一致性，标记可裁撤模型
 
 ## 适用场景
 
-- 提交 diff 前让多个模型交叉评审真实 bug、安全问题与缺失测试
-- 让三个模型互相辩论并查看分歧矩阵以确定优先修复项
-- 用分析器评估哪些参与模型贡献不足并淘汰
-- 在 Claude Code、Codex、Cursor、Gemini CLI 等多个宿主中使用同一评审服务
+- 发布前让多个厂商模型交叉审查 diff 中的 bug 与安全问题
+- 在 Claude Code/Codex/Cursor 等工具中接入多模型评审
+- 架构方案的多轮辩论与分歧可视化
+- 评估哪些评审模型实际带来了增量价值
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Deliberation 是一个 MCP 服务器和 Claude Code 插件：在 /consensus 流�
 
 > L10: Deliberation is an MCP server and Claude Code plugin. In `/consensus`, your agent records its own verdict before it
 > L83: It is not tied to Claude Code. The same MCP server runs on any MCP host, and Codex, Cursor,
-> L88: You can use any subset of the providers. Deliberation detects which are configured and routes
+> L78: Deliberation handles the wiring for each provider, so you write only the prompt. Eight domain
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `535ac9e33f31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `70c0e537ad5b` · [字段定义](../../DATASET.md)*

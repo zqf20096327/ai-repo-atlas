@@ -2,9 +2,9 @@
 
 ⭐ 37 · Elixir · MIT · 推送 2026-11-18 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 个人维护
 
-**Elixir 的 Google Gemini API 客户端库，支持 AI Studio 与 Vertex AI**
+**Elixir 开发者的 Google Gemini API 客户端库**
 
-面向 Elixir 开发者的 Gemini SDK：以 mix 依赖形式提供，覆盖文本生成、SSE 流式输出、WebSocket Live API 实时会话、自动多轮工具调用、结构化 JSON 输出、上下文缓存、Files/Batches/Tunings/Documents 等接口，并内置限流重试、并发门控与遥测。认证支持 Gemini API key 与 Vertex AI OAuth/服务账户/ADC 双通道，另集成 ALTAR 平台的 LATER/GRID 协议提供部署路径。需要 GEMINI_API_KEY 或 GCP 凭证。
+面向 Elixir/Erlang 生态的 Gemini API 客户端库，同时支持 AI Studio API key 与 Vertex AI OAuth/服务账号双认证，并支持 ADC 自动发现凭据。提供自动工具调用循环、SSE 流式、WebSocket Live API、结构化输出、上下文缓存、文件与 RAG 存储、批量与微调接口、Imagen/Veo 图像视频生成、内置限流与遥测。通过 Hex.pm 依赖引入，需 Elixir 1.17+。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 支持 AI Studio API key 与 Vertex AI 双认证（含 ADC）
-- 自动多轮工具调用与 Live API WebSocket 双向实时会话
-- 内置限流处理、重试、并发门控与遥测
-- 上下文缓存、结构化 JSON 输出与多模态输入
+- 双认证支持：Gemini API key 与 Vertex AI OAuth/服务账号
+- 自动多轮工具调用循环与 Gemini 3 内置工具（搜索/URL/代码执行）
+- SSE 流式与 WebSocket Live API 双向实时会话
+- 内置限流、重试、并发门控与遥测
 
 ## 适用场景
 
-- 在 Elixir/Phoenix 应用中接入 Gemini 生成与流式对话
-- 构建带工具调用的 agent 或实时语音交互会话
-- 通过 Vertex AI 在 GCP 环境调用 Gemini 并做成本与并发管理
+- 在 Elixir 应用中调用 Gemini 生成文本与结构化 JSON
+- 构建需要多轮工具调用的 Agent 后端
+- 用 Vertex AI 服务账号在 GCP 中接入 Gemini
+- 通过 Live API 实现实时语音/视频会话
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:LLM 基础设施/API 客户端
 
 ## 证据(README 行号)
 
 > L12: A comprehensive Elixir client for Google's Gemini AI API with dual authentication support, advanced streaming capab
-> L18: - **Dual Authentication**: Seamless support for both Gemini API keys and Vertex AI OAuth/Service Accounts
+> L58: Add `gemini` to your list of dependencies in `mix.exs`:
+> L63:     {:gemini_ex, "~> 0.19.1"}
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8098b4d460fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `787a22aefabe` · [字段定义](../../DATASET.md)*

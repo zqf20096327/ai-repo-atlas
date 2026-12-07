@@ -2,9 +2,9 @@
 
 ⭐ 123 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LoganBooker/SesquiLSR) · 个人维护
 
-**面向 SDXL/Flux/Wan 等模型的任意倍率 latent 上采样器**
+**为扩散模型用户提供 1.0-2.0x 任意倍率的潜空间上采样器**
 
-一个约 3M 参数、权重约 12MB 的 latent 空间上采样模型，支持 1.0-2.0x 之间任意倍率缩放，无需 VAE 往返，推理约 6ms。按 VAE 分组提供 SDXL、Flux、Flux2、Wan 2.1 等四组预训练权重，通过格式适配器适配不同流水线的 latent 格式。定位为替代双线性/双三次插值的前置 latent 上采样步骤，供后续降噪 pass 使用。提供 Python API 与 ComfyUI 节点，训练方法在 README 中概述但训练代码尚未发布。
+一个轻量潜空间上采样模型（约 3M 参数、约 12MB 权重、潜空间推理约 6ms），支持 SDXL、Flux、Flux2、Wan 2.1、Qwen Image、Anima 等模型的 VAE 潜变量在 1.0x-2.0x 区间内任意分数倍缩放，通过 PixelShuffle 到 2x 再学习式降采样到目标尺寸。以 safetensors 预训练权重发布，附带 ComfyUI 节点（git clone 到 custom_nodes 即用）和 Python 加载接口。作者定位其用途是替代双线性/双三次的原始潜空间插值，输出仍需第二遍去噪精修。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 [1.0x, 2.0x] 区间任意倍率的 latent 上采样
-- 单架构覆盖 SDXL、Flux、Flux2、Wan 2.1 等多组模型/VAE
-- 约 3M 参数约 12MB 权重，latent 空间推理约 6ms
-- 内置 ComfyUI 节点，无需连接模型或 VAE
+- 单一架构支持 SDXL/Flux/Flux2/Wan 2.1/Qwen Image/Anima 等多模型
+- 1.0x-2.0x 区间任意分数倍率缩放，默认步进 0.05
+- 约 3M 参数、约 12MB 权重，潜空间推理约 6ms，无需 VAE 往返
+- 通过 VAE 格式适配器复用权重，新模型无需重训练
 
 ## 适用场景
 
-- 在 ComfyUI 流程中替代双线性/双三次 latent 插值做二次降噪前的放大
-- 为 SDXL/Flux/Wan 等流水线添加小参数量的任意倍率放大节点
-- 对比研究不同 latent 上采样方法的 LPIPS/PSNR 表现
+- ComfyUI 工作流中对潜变量做任意倍率上采样后再二遍去噪
+- 为不同 VAE 的扩散模型管线复用同一上采样权重
+- 替代双线性/双三次潜空间插值以降低第二遍所需去噪强度
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: Latent upscaler supporting arbitrary scales between 1.0-2.0x for various models/VAEs. The name comes from *sesqui*- 
 > L7: - **Multi-model support** - SDXL, Flux, Z-Image Turbo, Flux2 Klein, Krea 2, Wan 2.1, Qwen Image and Anima from a sin
+> L11: - **ComfyUI node included** - drop-in, no model or VAE connection required
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a97357b6146b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `526b90ba1854` · [字段定义](../../DATASET.md)*

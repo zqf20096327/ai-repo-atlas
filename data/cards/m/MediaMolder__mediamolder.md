@@ -2,9 +2,9 @@
 
 ⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-06 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
 
-**FFmpeg 的可视化重构：JSON 图形编排媒体处理，内置 AI 节点**
+**以可视化图编辑替代 FFmpeg 命令行的媒体处理引擎**
 
-基于 libav* 库（libavcodec/libavformat/libavfilter/x264/x265）重建接口与编排层的媒体处理引擎，用 JSON 文件定义处理图替代命令行字符串。提供浏览器内拖放式 GUI、运行前静态+probe 校验与一键自动修复、逐节点性能指标（Prometheus/OTEL/HTTP SSE）、实时自适应控制器（线程/preset/丢帧调节）。以 Go 编写，自定义处理逻辑通过 Processor 接口以纯 Go 扩展；图以 JSON 保存并可本地、远程 GPU 服务器或集群运行，支持与 FFmpeg 命令行双向转换。
+对 FFmpeg 的接口与编排层进行的重设计：底层沿用 libavcodec/libavformat/libavfilter 等库，把命令行字符串替换为 JSON 定义的处理图，配浏览器中的拖拽式图编辑器、运行前校验与一键自动修复、逐节点实时指标（Prometheus/OpenTelemetry/HTTP SSE）以及 --realtime 自适应闭环控制器（线程、preset、丢帧、缓冲调节）。支持导入/导出 FFmpeg 命令行、远程与分布式执行，并以纯 Go Processor 接口扩展节点，内置 YOLOv8 检测、whisper.cpp 转写、Vidi 2.5 分析、TwelveLabs 节点、LibRaw 相机 RAW 解码与多轨时间线编辑。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 浏览器拖放式图形编辑器，JSON 定义处理图，可与 FFmpeg 命令行双向转换
-- 运行前静态+probe 校验，对无歧义问题提供一键自动修复
-- 实时自适应控制器：编码线程/preset/丢帧三级调节，500ms 控制环
-- 内置 AI/分析节点：YOLOv8 检测、whisper.cpp 本地转写、Vidi 2.5、TwelveLabs、LibRaw RAW 解码、人脸检测
+- JSON 声明式媒体处理图，浏览器拖拽式图编辑器，可与 FFmpeg 命令行互转
+- 运行前静态+probe 校验，错误一键自动修复
+- 实时编码自适应闭环控制与逐节点性能指标（Prometheus/OTEL/SSE）
+- 纯 Go Processor 接口扩展：YOLO 检测、whisper.cpp 语音转写、Vidi 2.5、TwelveLabs、LibRaw RAW 解码等内置节点
 
 ## 适用场景
 
-- 把现有 ffmpeg 命令导入 GUI 可视化编辑后再运行
-- 直播/HLS/DASH 场景下保持实时编码节奏
-- 在媒体处理图中直接嵌入目标检测、语音转写、场景理解节点
-- 长时间生产任务中按节点观测性能与瓶颈
+- 把已有 FFmpeg 命令导入 GUI 可视化编辑与校验后再运行
+- 直播/HLS/DASH 场景下保持实时编码不掉帧
+- 在媒体处理图中插入目标检测、语音转写、场景理解节点
+- 不用外部 NLE 在作业图内完成剪辑、转场与音频交叉淡化
 
 ## 场景标签
 
-`图像视频处理` `目标检测` `语音识别` · 领域:感知与多模态
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L9: **MediaMolder is a ground-up redesign of FFmpeg’s interface and orchestration layers.** It uses the same battle-test
-> L154: You can add a YOLO object-detection node to a graph and it will
+> L145: Custom processing logic — object detection, AI filters, scene detection,
 > L161: For local, offline speech-to-text, the built-in `whisper_stt` node transcribes an audio stream to timestamped subt
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `31f3676a816b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `1e36027d3dbe` · [字段定义](../../DATASET.md)*

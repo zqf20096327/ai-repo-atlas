@@ -1,10 +1,10 @@
 # metiutek/editorvideo-ai
 
-⭐ 44 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护 · 中文 README
 
-**可由 AI 代操作的本地非线性视频编辑器（MCP 工具集）**
+**让 AI 通过 MCP 操控的非线性视频编辑器**
 
-vedit 是一个本地运行的非线性视频编辑器：时间线、多轨道、剪辑、变速、调色、转场、导出与发布，渲染基于确定性的 ffmpeg 引擎。特色在于 114 个 MCP 工具与界面按钮调用同一套操作，AI agent（Claude Code/Cursor/Codex 或内置助手）可代为剪辑并预览真实渲染帧，用户随时可用鼠标修正并 Ctrl+Z 撤销；项目即 JSON 文档。经 PyPI 安装，ffmpeg 由命令下载；界面仅英文，代码注释为意大利语。
+一个常规形态的视频编辑器：时间线、视频/音轨、剪辑、转场、调色，项目以 JSON 文档存储可版本化。特点是按钮与 AI 调用同一套操作——提供 130 个 MCP 工具（剪、切、变速、关键帧、特效、渲染），agent 可通过 preview_frame/preview_grid 看到真实渲染帧自查，配合 Claude Code、Cursor、Codex 使用。基于 ffmpeg 确定性渲染，本地运行，带浏览器 Web 界面与 CLI，支持语音配音、字幕、封面生成与 YouTube/TikTok 发布。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ vedit 是一个本地运行的非线性视频编辑器：时间线、多轨道�
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 114 个 MCP 工具与 UI 按钮共用同一套剪辑操作
-- preview_frame/preview_grid 返回真实渲染帧供 agent 自查
-- music_beats 返回 BPM/节拍/能量曲线，plan_edit 拆分并评分镜头
-- 本地确定性渲染，项目为 JSON 文档，可 diff 与版本控制
+- 130 个 MCP 工具与 UI 按钮调用同一套操作，agent 可完整操控时间线
+- preview_frame/preview_grid 返回真实渲染帧，agent 可视自查
+- music_beats 提供 BPM/节拍数据实现卡点剪辑，plan_edit 分镜评分选条
+- 浏览器 Web UI 与 CLI 并存，Ctrl+Z 可撤销 agent 的任何操作
 
 ## 适用场景
 
-- 用自然语言让 agent 完成去静音、卡点剪辑、字幕烧录等重复劳动
-- 在 Claude Code/Cursor 等编码 agent 中直接调用视频剪辑能力
-- 在脚本/流水线中以 CLI 与 JSON 项目做自动化剪辑
+- 口播/教程/游戏视频去空白、卡点、加字幕的批量粗剪
+- 让 Claude Code 等 coding agent 以脚本方式剪辑视频
+- JSON 项目文件纳入 git 做流水线化视频处理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ vedit 是一个本地运行的非线性视频编辑器：时间线、多轨道�
 
 > L79: vedit is a video editor. The ordinary kind: a timeline, video and audio tracks, clips you
 > L82: The difference is that **everything you can do with the mouse, an AI can also do on command** —
-> L123: |**An agent can actually edit**|114 MCP tools that are the *same* operations as the buttons: cut, split, speed, ke
+> L123: |**An agent can actually edit**|130 MCP tools that are the *same* operations as the buttons: cut, split, speed, ke
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `c82e948d850b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `2618c74da25c` · [字段定义](../../DATASET.md)*

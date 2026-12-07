@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
 
-**Android 设备端 MCP 服务器：让 AI agent 直接操作手机并跑定时自动化**
+**Android 设备端 MCP 服务器：让 AI agent 操作手机并执行定时自动化**
 
-在 Android 手机上运行的 MCP 服务器，分 App 版（Accessibility/Shizuku）与 Root 版（Magisk/KernelSU/APatch）。手机通过 OpenAI 官方 Secure MCP Tunnel 轮询 HTTPS 连接 ChatGPT，无需开放端口、公网地址或 PC/ADB；也可在 127.0.0.1:8765 提供 Bearer Token 保护的本地 MCP 端点。提供 visual/android/filesystem/command/network/automation 等 8 类工具，自动化任务保存于设备、按时间/日历/事件触发持续运行，无需 agent 在场。要求 Android 13–17、arm64-v8a（App 版另含 x86_64 库）。无自建服务器、无遥测，Apache-2.0 许可。
+在 Android 手机上运行 MCP 服务器的工具，提供 App 版（Accessibility/Shizuku）与 root 版（Magisk/KernelSU/APatch）两种形态。通过 OpenAI Secure MCP Tunnel 连接 ChatGPT，或在 127.0.0.1 本地端口以 Bearer token 接入 Codex、Claude Code 等 MCP 客户端；无需 PC 与 ADB（PC 端 agent 可用 adb forward 转发）。提供屏幕观察与触控、应用启动、文件系统、shell 命令、网络诊断等工具集，自动化任务保存在设备上按计划或事件触发运行；每个工具带 readOnlyHint 等安全注解。要求 Android 13–17。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 设备端 MCP 服务器，通过 OpenAI Secure MCP Tunnel 连接 ChatGPT，无需 PC/ADB/公网
-- 8 类 MCP 工具（屏幕操作、应用管理、文件、命令、网络、自动化等）并带安全注解
-- 自动化任务保存在设备上，按时间/RRULE 日历/事件触发，脱离 agent 持续运行
-- 双版本：App 版（Shizuku 增强）与 Root 版（开机自启、可 root 执行、流量捕获注入）
+- 设备端运行 MCP 服务器，经 OpenAI 官方安全隧道连接 ChatGPT，无需公网端口
+- 提供 8 组 MCP 工具：屏幕观察/触控/输入、应用与剪贴板、文件、shell、网络诊断、自动化、任务控制
+- 自动化保存在设备上按时间/RRULE/事件触发，root 版开机自启、脱离应用运行
+- 每个工具携带 MCP 安全注解（readOnlyHint/destructiveHint/openWorldHint），变更类操作需客户端确认
 
 ## 适用场景
 
-- 让 ChatGPT 通过 MCP 直接操作我的安卓手机完成操作
-- 设置定时或事件触发的手机自动化任务，无需持续对话
-- 在电脑上通过 adb forward 接入本地 MCP 客户端操作手机
+- 让 ChatGPT 直接在手机上代为操作应用、输入文本、管理文件
+- 配置定时自动化（如每日晨间检查）在无对话状态下持续执行
+- 把本地 MCP 客户端（Codex/Claude Code 等）接到手机上控制设备
+- root 环境下以 root 身份执行 shell 命令与流量捕获诊断
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  An on-device MCP server for Android.
 > L40: |**Local MCP**|Agents on the same device, or on a computer over `adb forward`|Streamable HTTP on `127.0.0.1:8765/mc
-> L45: |`context`|DroidBridge status, capabilities and the tool catalog|
+> L54: Every tool carries MCP safety annotations (`readOnlyHint`, `destructiveHint`, `openWorldHint`), so
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `958dac4ff9db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `631dfa6644db` · [字段定义](../../DATASET.md)*

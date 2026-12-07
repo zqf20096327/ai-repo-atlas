@@ -1,10 +1,10 @@
 # yasakani-dev/yasakani
 
-⭐ 183 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
+⭐ 183 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护 · 中文 README
 
-**单卡 Windows/Linux PC 上本地运行 Qwen/Gemma 系列模型的推理引擎**
+**单卡运行 Qwen/Gemma 大模型的本地推理引擎**
 
-YASAKANI 是本地 LLM 推理引擎，支持在单张 NVIDIA RTX GPU 的 Windows/Linux PC 上运行 Qwen3.8-27B、Qwen4-35B-A3B，以及实验性支持 Inkling-2 Mini 和 Gemma 4 31B。提供零终端浏览器向导安装、浏览器内聊天/分支对话/文件附件/代码编辑，并通过 OpenAI 兼容 API（127.0.0.1:8765/v1）接入 Cursor、Cline 等工具。机制上采用 4-bit RotG4 KV 缓存、.yskn 分级量化包（32/24/16/12 GB 档）、2-GPU TP=2 张量并行、DFlash2 投机查找。开发者在 RTX 5090 上实测，物理 RTX 30/40 卡未经开发者测试。
+YASAKANI 是在 Windows/Linux 单张 NVIDIA RTX GPU 上本地运行 Qwen3.8-27B、Qwen4-35B-A3B、Inkling-2 Mini 与 Gemma 4 31B 的推理引擎。提供浏览器 GUI（离线聊天、分支对话、附件、代码编辑）及 OpenAI 兼容 API 与 Anthropic Messages API，可接入 Cursor、Claude Code 等工具。采用 4-bit RotG4 KV 编码、DFlash2 投机采样、TP=2 张量并行；支持 Windows CUDA 与 Linux/V100/AMD ROCm HIP 源码构建。开发者注明仅在 RTX 5090 上物理测试。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ YASAKANI 是本地 LLM 推理引擎，支持在单张 NVIDIA RTX GPU 的 Windows
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- OpenAI 兼容 API 供 Cursor/Cline/Claude Code 等工具接入
-- 浏览器向导安装与离线聊天界面（分支对话、文件附件、诊断）
-- 4-bit RotG4 KV 缓存与 32/24/16/12 GB 四档量化包
-- 2-GPU TP=2 张量并行与 2×V100 支持
+- OpenAI 兼容 API（/v1、/v1/responses）与原生 Anthropic Messages API
+- 浏览器端零终端设置，支持完全离线聊天与对话分支
+- 4-bit RotG4 KV 编码、DFlash2 投机采样与 2-GPU 张量并行
+- 支持 V100（sm_70）与 AMD RDNA3/4 ROCm HIP 源码构建
 
 ## 适用场景
 
-- 在本地 RTX GPU 上离线运行 Qwen3.8-27B 等模型对话
-- 给本地代码工具接一个 OpenAI 兼容的本地模型端点
-- 用双显卡分摊 27B 级模型的显存压力
+- 在本地单卡 GPU 上离线运行指定模型进行对话
+- 通过本地 API 接入 Cursor、Cline 等编程工具
+- 在 AMD ROCm 或 V100 环境下从源码构建推理引擎
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ YASAKANI 是本地 LLM 推理引擎，支持在单张 NVIDIA RTX GPU 的 Windows
 ## 证据(README 行号)
 
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
-> L19:  * **Qwen4-35B-A3B Day-0 Support (`yskn_qwen4.dll`, RTX 30 / 40 / 50 multi-arch)**: Adds a dedicated CUDA engine (`
-> L22:  * **Full AMD Radeon RDNA 3 / RDNA 4 Engine Build (`-DYSKN_HIP=ON`)**: Promotes AMD support from standalone kernels
+> L12:  * **Unified Python Inference Core, Data-Driven Catalog, CLI/API Unification & Generalized `--parallel` (`python/ya
+> L16:  * **Anthropic `/v1/messages`, OpenAI `/v1/responses`, `--seed`, `--steer` & `--suppress-tokens` (#54, #55, #57, #6
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4b092a316524` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cdf4a994463f` · [字段定义](../../DATASET.md)*

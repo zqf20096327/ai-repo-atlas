@@ -2,15 +2,15 @@
 
 ⭐ 38 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/Iamsdt/chess) · [官网](https://iamsdt.github.io/chess/) · 个人维护
 
-**浏览器内 AI 国际象棋训练平台：引擎分析+LLM 讲解**
+**浏览器内的 AI 国际象棋教练：引擎分析加 LLM 讲解**
 
-基于 React 19 + Vite 6 的网页国际象棋训练应用：Stockfish 18 编译为 WebAssembly 在浏览器本地运行引擎分析（Multi-PV、评估条、最佳着法、威胁检测），并用 Gemini 与 GPT-4o 提供对话式教练讲解、候选着法与战术思路说明。含 44 道战术题、54 条开局线、21 个残局场景训练与整局分析（着法质量分级）。无 API key 时引擎分析与训练功能可离线使用，AI 讲解需配置密钥。通过 git clone + npm 从源码运行，另含 GitHub Pages 部署工作流。
+纯浏览器运行的国际象棋训练平台：Stockfish 编译为 WASM 在本地做多 PV 分析、局面评估与威胁检测，叠加 Gemini/GPT-4o 生成的走法讲解与对话式教练，按棋手水平调整措辞。训练模块含 44 道战术谜题、54 条开局线路、21 个残局场景与失误复盘；整局分析输出走法质量分级与准确率。需 Node.js 18+ 构建运行，无后端服务器；不配 API key 时棋类分析与训练功能仍可离线使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Stockfish 18 以 WASM 在浏览器本地运行引擎分析，无需服务器
-- Gemini + GPT-4o 提供对话式教练与人类化着法讲解
-- 战术题/开局/残局训练与整局分析（着法分为五级质量）
-- 内置 Minimax + Alpha-Beta 剪枝的自定义对弈引擎
+- Stockfish 18 WASM 引擎在浏览器本地运行分析，无需服务器
+- Gemini + GPT-4o 对话式教练提供走法理由讲解
+- 44 谜题/54 开局/21 残局的训练模块与失误复盘
+- 整局分析输出走法质量分级与准确率
 
 ## 适用场景
 
-- 对弈时获得每步棋的实时评估与 AI 讲解
-- 通过战术题、开局和残局训练提升棋力
-- 复盘整局棋并定位失误着法
+- 在浏览器里分析对局并理解每步棋背后的思路
+- 练习开局线路和经典残局技巧
+- 复盘自己的对局找出失误并查看改进建议
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Train like a Grandmaster using **Stockfish 18 + AI coaching (Gemini & GPT-4o)**.
-> L28: The application runs **entirely in the browser**, using WebAssembly for engine analysis and modern AI models for na
-> L83: All analysis runs **locally in your browser** without server calls.
+> L8: No installation. No servers required. Runs entirely in your browser.
+> L26: By combining **Stockfish engine analysis** with **large language models**, the system behaves like a **real chess c
+> L193: The project still works **fully offline for chess analysis and training** without API keys.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `b6d50e13f544` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d8cbcfcb8ee4` · [字段定义](../../DATASET.md)*

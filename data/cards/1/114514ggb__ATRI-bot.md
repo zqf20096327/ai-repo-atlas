@@ -1,10 +1,10 @@
 # 114514ggb/ATRI-bot
 
-⭐ 69 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/114514ggb/ATRI-bot) · [官网](https://xn--jlq249bliy.top/) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/114514ggb/ATRI-bot) · [官网](https://xn--jlq249bliy.top/) · 个人维护
 
-**以群聊为核心的 QQ LLM 机器人，带记忆与工具调用**
+**深度定制的 QQ 群聊 LLM 机器人，含记忆、工具调用与 Web 面板**
 
-基于 NapCat（OneBot v11）协议端对接的 QQ 机器人，以群聊场景深度定制。核心是自实现的 LLM 聊天链路：结构化 JSON 决策（回复/更新画像/静默）、Function Calling 与 MCP 工具调用、18 个内置工具，以及两级记忆系统（滑动上下文压缩 + pgvector 长期向量记忆，向量+全文双路召回 RRF 融合）。附带 Web 管理面板、插件系统、Docker 代码沙盒、GPT-SoVITS 语音合成（可选）。仅支持 PostgreSQL 数据库，Python 3.14 环境。作者自述为个人学习性质项目。
+基于 Python 3.14 的 QQ 机器人，通过 OneBot v11 协议端（推荐 LuckyLillia）对接 QQ，以群聊场景为核心。实现完整的 LLM 聊天链路：提示词构建、Function Calling、MCP 工具调用、结构化 JSON 决策解析；含两级记忆（滑动上下文压缩 + pgvector 长期向量记忆）与混合检索（向量 + pgroonga 全文、RRF 融合）。内置 Web 管理面板支持在线聊天与配置编辑，模型接口支持任意 OpenAI 兼容供应商，可多 Key 轮询与备用模型切换。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 两级记忆系统：短期上下文压缩 + pgvector 长期向量记忆与 RRF 混合检索
-- 支持 Function Calling、MCP 协议与 Skills，内置 18 个工具
-- Web 管理面板：配置在线编辑、浏览器聊天、多会话与流式输出
-- 多供应商 Key 池轮询与主模型异常时自动切换备用模型
+- LLM 聊天全链路：Function Calling、MCP 工具、18 个内置工具与子 Agent
+- 两级记忆系统：短期上下文压缩 + pgvector 长期向量记忆
+- 混合检索（向量 + pgroonga 全文）与 RRF 融合 + 时间衰减评分
+- Web 管理面板：在线聊天、配置编辑、日志与记忆浏览
 
 ## 适用场景
 
-- 给 QQ 群部署一个有长期记忆和用户画像的聊天机器人
-- 学习如何从零搭建含 Function Calling 与 RAG 的 LLM Bot 全链路
-- 通过 Web 面板在浏览器里管理与 Bot 的多会话对话
+- 在 QQ 群里部署一个可长期记住成员偏好、主动融入话题的聊天 Bot
+- 学习从零搭建 LLM Bot 的完整工程实践（提示词、工具调用、RAG、依赖注入）
+- 通过 Web 面板在浏览器中与 Bot 对话并管理配置
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L45: 一个基于 **NapCat**（OneBot v11 协议端）对接的 QQ Bot，以群聊场景为核心深度定制
+> L45: 一个基于 **LuckyLillia**（OneBot v11 协议端）对接的 QQ Bot，以群聊场景为核心深度定制
 > L34: - **完整的 LLM 聊天全链路**：从提示词构建、Function Calling、MCP 工具调用，到结构化 JSON 决策解析
-> L49: 完全自主实现的 LLM 聊天全链路，从输入处理到输出决策全部可控：
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cad71a32fd29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5478d50722ae` · [字段定义](../../DATASET.md)*

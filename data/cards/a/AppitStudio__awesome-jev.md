@@ -1,10 +1,10 @@
 # AppitStudio/awesome-jev
 
-⭐ 118 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护
+⭐ 118 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护 · 中文 README
 
-**为开发者提供 Jev 决策模型资源清单与可运行示例的目录**
+**Jev 类型化决策模型的开源资源与示例目录**
 
-独立的社区目录，收录使用 Jev（TypeSafe 的 System One 类型化决策模型）的应用与开发者资源。Jev 接口为输入状态与类型化问题，返回选项、分数与概率。目录提供 npx 安装的编码 Agent 技能（awesome-jev-guide），引导用户选择示例、改造项目或构建入门应用，离线示例无需账号与 API key；另含官方 SDK（JavaScript/Python）、HTTP API 参考及带评审说明的社区项目目录。
+独立社区目录，收录使用 TypeSafe 的 Jev（System One）决策模型的应用、开发者资源与可运行示例。提供 awesome-jev-guide 编码代理技能（npx 安装），用自然语言引导选择示例、适配项目或搭建入门工程；含离线示例（无需账号/API key）。列出官方 SDK（JavaScript/Python）、HTTP API 参考及按字母排序的社区项目清单，每项标注开源状态、许可与 BYOK 信息。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- npx skills add 安装编码 Agent 引导技能，支持 Codex 指定
-- 离线示例无需账号、API key 或安装包即可运行
-- 收录 JavaScript/Python SDK 与 HTTP API 参考
-- 社区项目页含用例、限制与验证范围说明
+- npx skills add 安装 awesome-jev-guide 编码代理技能（Node.js 22+）
+- 提供离线示例运行路径，无需账号或 API key
+- 官方 JavaScript/Python SDK 与 HTTP API 参考链接
+- 社区项目清单逐项标注开源状态、许可与 BYOK
 
 ## 适用场景
 
-- 想用类型化决策接口构建应用的开发者寻找示例项目
-- 通过编码 Agent 引导技能选择合适的入门模板
-- 查阅 Jev 的决策模式（Choice/Score/Noul）与 HTTP wire 格式
+- 查找基于 Jev 决策模型构建的应用与工具参考
+- 让编码代理引导我选示例并搭一个 Jev 入门工程
+- 离线跑通示例后再配置 API key 接入线上
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: > Discover Jev-powered apps, developer resources, and runnable decision examples.
 > L5: Jev is TypeSafe AI's System One model: give it state and typed questions, then use the returned choices, scores, and
-> L61: - Introduction - Understand Jev's state-and-questions interface and its three decision primitives.
+> L79: The community knowledge base turns credited articles into original implementation guides with source links, project
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `49db7bcd917f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b80c2164a133` · [字段定义](../../DATASET.md)*

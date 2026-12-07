@@ -2,9 +2,9 @@
 
 ⭐ 141 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/ArtificialAnalysis/aa-agentperf-local) · [官网](https://artificialanalysis.ai) · 组织维护
 
-**本地 LLM 推理性能基准工具：回放真实 agent 轨迹测吞吐与延迟**
+**给本地 LLM 服务做 agent 轨迹回放性能基准测试的工具**
 
-Artificial Analysis 开源的本地模型服务基准测试工具：将录制的 agent 对话回放至 OpenAI 兼容的模型服务器，每条请求携带此前全部对话，测量吞吐量与首 token/回合延迟，不评估输出质量。支持两类模式：对已运行的服务器测试，或由工具下载固定版本模型、启动服务器并测试。兼容 llama.cpp、vLLM、SGLang、Ollama、LM Studio 等，可选用 Docker 运行真实工具调用、Rust 客户端记录计时，并可自愿提交结果至 Artificial Analysis。
+命令行工具：将录制的 agent 会话回放到 OpenAI 兼容模型服务器，报告吞吐量与延迟，每轮请求携带完整上下文以模拟真实 agent 负载，仅测速度不测输出质量。支持两种模式：对已运行的服务器做 attached 基准，或由工具下载固定版本模型并启动服务器（managed-run）。提供 TUI 交互界面、可选 Docker 内真实工具调用回放、可选 Rust 客户端，以及结果提交功能。仅测速度不测输出质量。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Artificial Analysis 开源的本地模型服务基准测试工具：将录制的
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 回放录制的 agent 对话（默认 8 任务 168 回合）测量吞吐与延迟
-- managed-run 下载固定版本模型、校验 SHA-256 并自动启停服务器
-- 兼容 llama.cpp/vLLM/SGLang/Ollama/LM Studio 等 OpenAI 兼容服务器
-- 提供 TUI 引导界面与可选 Rust 客户端（计时在 Python 之外）
+- 回放 8 个录制 agent 任务、168 轮的默认基准（agentperf-default-v1），exact 策略保证可比较性
+- managed-run 下载固定版本模型并校验 SHA-256 后自动启停服务器
+- live 工具模式在 Docker 容器内运行录制的 shell 命令以还原真实工具耗时
+- 支持 llama.cpp/vLLM/SGLang/Splash/oMLX 等本地推理框架的托管运行
 
 ## 适用场景
 
-- 测量本机跑某个模型服务 agent 负载的速度
-- 对比不同推理框架在本机硬件上的吞吐与延迟
-- 验证部署环境（用 aa-mini-v1 六回合小回放快速检查）
+- 测我的机器跑某个本地模型给 agent 用时每秒能吐多少 token
+- 在更新模型服务器版本前后对比延迟与吞吐变化
+- 用录制下来的真实 agent 工作负载而非合成短请求做压测
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Artificial Analysis 开源的本地模型服务基准测试工具：将录制的
 
 ## 证据(README 行号)
 
+> L9:  Benchmark how fast your machine serves an AI agent.
 > L15: `agentperf-local` measures how fast your machine serves an AI agent. It replays
-> L16: recorded agent conversations against an OpenAI-compatible model server and
-> L31: OpenAI-compatible API, such as llama.cpp, LM Studio, vLLM, SGLang, or Ollama,
+> L36: `agentperf-local deployment-options --profile-id <id>` shows which frameworks
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `72f55bf5a6ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7153efcd298d` · [字段定义](../../DATASET.md)*

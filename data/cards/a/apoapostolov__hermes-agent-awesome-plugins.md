@@ -2,9 +2,9 @@
 
 ⭐ 65 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
-**为 Hermes Agent 桌面/CLI 用户提供的 27 插件扩展包**
+**为 Hermes Agent 桌面与 CLI 提供 27 个可安装插件的插件包**
 
-面向 Hermes Agent 桌面与 CLI 用户的插件包，共 27 个插件（25 个有公开目录版）。功能覆盖：多提供商配额状态栏（DeepSeek/GLM 峰谷仪表、多账户轮换、Grok/Codex OAuth、免 API key 读取 Claude Pro/Max 配额）、迭代与推理预算控制、卡死工具中断、会话外观/置顶/滚动、记忆写入审批队列、RSS 阅读器、Windows 无障碍树操作等。分 personal（可触达应用内部，桌面更新可能破坏）与 public（限于插件 SDK）两棵树，21 个插件以 SHA 固定在 hermes-pack.yaml。
+面向 Hermes Desktop/CLI 用户的插件集合，含 27 个插件（25 个有 public 版）：统一提供商配额显示、停顿工具控制、推理与迭代预算、会话外观、会话固定、RSS 阅读器、记忆审批队列、Windows 无障碍操作等。分 personal 与 public 两棵树：personal 版可触及桌面应用内部（DOM、应用键、桥接调用），更新可能失效；public 版保持在插件 SDK 契约内。插件以 SHA 锁定的 pack（hermes-pack.yaml，21 个）分发，MIT 许可。更新后需重启 Hermes Desktop。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 状态栏展示 17 家模型/工具提供商配额，支持多账户与低配额轮换
-- personal 版经 Hermes 只读账户快照免 API key 显示 Claude Pro/Max 配额
-- Memory Review 插件对记忆写入提供 Approve/Reject 审批队列
-- personal/public 双树：SDK 内目录版与依赖应用内部的完整版
+- 27 个插件，21 个由 hermes-pack.yaml SHA 锁定分发
+- Provider Status 显示 Claude Pro/Max 配额及 17 家提供商配额与轮换
+- personal 与 public 双树：SDK 契约内版本与深入应用内部版本
+- Memory Review 以复选框分批审批记忆写入
 
 ## 适用场景
 
-- 集中监控多家 LLM 提供商的会话与周期配额用量
-- 限制 Agent 每轮的迭代次数与推理开销
-- 审批 Agent 对记忆库的写入内容
-- 在 Hermes 桌面端内聚合阅读 RSS 订阅源
+- 在 Hermes 桌面端统一监控多家 LLM 提供商的配额并自动轮换
+- 管理长会话的排队消息与迭代预算
+- 通过审批队列审查 agent 的记忆写入
+- 在 Hermes 内阅读 RSS 订阅源
 
 ## 场景标签
 
- · 领域:AI Agent 工具/客户端插件
+`Agent 记忆` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Plugins for Hermes Desktop: provider limits, long sessions, feeds, memory, the Windows desktop itself, and the agen
-> L83: |Provider Status · public|Status-bar quota used/remaining. DeepSeek and GLM peak/off-peak gauges with countdowns. M
+> L62: **public/** is the catalog edition. These builds stay inside the Hermes plugin SDK (`ctx.register*`, `host.state` /
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6eb1abe2ed79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ff094516b6e2` · [字段定义](../../DATASET.md)*

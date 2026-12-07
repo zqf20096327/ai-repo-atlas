@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/pic-standard/pic-standard) · [官网](https://madeinpluto.com/pic) · 组织维护
 
-**为 AI agent 的高风险工具调用提供意图与溯源验证门**
+**给 AI agent 的高危工具调用加证据验证门的开源标准**
 
-PIC 是一个开放协议及其 Python 参考实现：在 agent 执行工具前插入验证门，要求动作提案包含 intent、impact、provenance、claims、evidence、action 七个字段，并用 Ed25519 签名与规范化 attestation 将证据绑定到具体动作。提供 pic-cli 命令行、MCP 工具守卫、LangGraph PICToolNode、OpenClaw 插件与 HTTP 验证 API。验证在本地代码中运行，无需托管账户或模型 API key；协议规范在 v1.0 冻结前仍为草案，v0.9.2 为当前包版本。
+PIC（Provenance & Intent Contracts）是一个开放协议及 Python 参考实现：在 agent 工具执行前插入验证环节，检查包含 intent、impact、provenance、claims、evidence、action 的结构化提案，用操作者配置的可信密钥做 Ed25519 签名/SHA-256 哈希验证，验证失败时由集成方拦截执行。提供 pic-cli、MCP guard、LangGraph 节点、HTTP 桥接与 OpenAPI 契约，含 93 条一致性测试向量。验证在本地代码中运行，不调用模型 API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PIC 是一个开放协议及其 Python 参考实现：在 agent 执行工具前�
 
 ## 能力要点
 
-- 七类影响分级（money/privacy/irreversible 等强制证据绑定）
-- Ed25519 签名证据与规范化 PIC-ATT/1.0 attestation 动作绑定
-- MCP 守卫与 HTTP bridge 校验实参和已验证提案的一致性
-- 91 条一致性测试向量与 Python/TypeScript 双实现
+- 七级 impact 分类（read/write/external/compute/money/privacy/irreversible），高危操作强制声明可信来源
+- 规范化 PIC-ATT/1.0 签名认证将证据绑定到具体工具与参数摘要
+- 提供 MCP guard、LangGraph PICToolNode、HTTP 桥接与 OpenAPI 契约多种接入方式
+- 93 条共享一致性测试向量，含 Python 与 TypeScript 双实现差分 CI
 
 ## 适用场景
 
-- agent 发起付款、退款、数据导出前强制验证签名批准
-- 将 PIC 作为 LangGraph/MCP 工作流的执行前置门
-- 拦截提示注入或伪造发票驱动的越权工具调用
+- 在 agent 发起支付、导出隐私数据、删除资源前做验证拦截
+- 为 MCP 服务器或 LangGraph 工具链加参数绑定校验
+- 按操作者自管密钥建立签名信任链，拒绝自我声明信任
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ PIC 是一个开放协议及其 Python 参考实现：在 agent 执行工具前�
 ## 证据(README 行号)
 
 > L21: PIC adds a verification gate before tool execution. It checks the action proposal, verifies supporting evidence aga
+> L40: PIC gives your application a contract for checking the proposed action and its supporting evidence before execution
 > L139: |LangGraph|`PICToolNode` verifies proposals and tool names before invoking tools|Integration guide|
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `588be587c855` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c6d178ab079c` · [字段定义](../../DATASET.md)*

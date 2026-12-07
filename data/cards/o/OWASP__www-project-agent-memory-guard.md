@@ -2,9 +2,9 @@
 
 ⭐ 216 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**AI agent 记忆投毒的运行时防护库（OWASP ASI06 参考实现）**
+**AI agent 记忆投毒的运行时防御库，面向 agent 开发者**
 
-在 agent 与其记忆存储之间插入检查层：每次记忆写入经过提示注入、敏感数据泄露、受保护键篡改、尺寸异常、自我强化循环等检测器，并按 YAML 声明策略执行 allow/redact/quarantine/block；SHA-256 基线检测不可变键的越权改动，每次决策输出结构化 SecurityEvent 供 SIEM 关联。无需 API key 与外部调用，本地运行。附带 AMSB 基准（amg-bench）可对任意记忆系统评分，并为 LangChain、OpenAI Agents、AutoGen、CrewAI、mem0 提供集成示例。
+OWASP 官方 Lab 项目，作为 ASI06（记忆与上下文投毒）的参考实现：在 agent 与其记忆存储之间拦截每次读写操作，通过提示注入、敏感数据泄露、受保护键篡改、体积异常、自我强化循环等检测器与 YAML 声明式策略，执行 allow/redact/quarantine/block 动作，并输出结构化 SecurityEvent 供 SIEM 关联。纯本地运行，无 API key、无外部调用。附带 AMSB 基准可对任意记忆系统打分，amg-bench 命令可复现。提供 LangChain、OpenAI Agents、AutoGen、mem0、CrewAI 集成示例。
 
 ## 筛选速览
 
@@ -16,31 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每次记忆写入经检测器与 YAML 声明策略，支持 allow/redact/quarantine/block
-- SHA-256 基线与受保护键机制，检测跨上下文重置存活的投毒
-- amg-bench 基准对任意记忆系统输出 0-100 韧性分数与等级
-- 为 LangChain/OpenAI Agents/AutoGen/CrewAI/mem0 提供集成适配
+- 运行时拦截记忆读写，检测器+YAML 策略输出 allow/redact/quarantine/block
+- SHA-256 基线检测不可变键的带外篡改，快照支持回滚
+- source_class 来源分类（external_tool/user_input/agent_authored/system）随事件溯源
+- AMSB 基准对任意记忆系统按三方法适配器打 0-100 分与字母等级
 
 ## 适用场景
 
-- 给持久化记忆的 AI agent 加一层防记忆投毒的运行时检查
-- 按 OWASP ASI06 加固 agent 记忆栈
-- 用 amg-bench 给自研记忆系统做韧性评分
-- 通过 SecurityEvent 与 OpenTelemetry 接入安全审计流程
+- 为 LangChain/AutoGen 等 agent 的持久记忆加入投毒防御
+- 用 amg-bench 给自己的记忆系统做韧性评级
+- 将 SecurityEvent 接入 SIEM 做 agent 安全审计与合规映射
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`Agent 记忆` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L83: Agent Memory Guard sits between the agent and its memory store, screening every operation through a pipeline of det
 > L149: - **Drop-in middleware** — ships with `GuardedChatMessageHistory` for LangChain; framework-agnostic `MemoryStore` 
-> L151: ## Framework integrations
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b91389a2dc2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `815e8a9b047d` · [字段定义](../../DATASET.md)*

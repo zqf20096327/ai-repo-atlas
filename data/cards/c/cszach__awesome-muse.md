@@ -2,9 +2,9 @@
 
 ⭐ 38 · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/cszach/awesome-muse) · 个人维护
 
-**Meta Muse 个人 AI 助手的社区策展资源清单**
+**面向 Meta 个人 AI 助手 Muse 的指南、用例与工具清单**
 
-社区维护的非官方 awesome 清单，收录围绕 Meta 个人 AI 助手 Muse 的指南、用例、工具与新闻：入门与下载链接、使用技巧、连接器与集成、社区开源工具、基于 Gadget SDK 的硬件移植项目（ESP32、手表、眼镜、路由器等）以及隐私安全报道。条目为人工挑选而非穷尽，标注 Meta 官方来源，并提示接入第三方工具前先审查代码与权限。清单本身不含可安装的软件。
+由社区维护的 Muse 资源策展清单，声明与 Meta 无官方关联。内容覆盖入门资料、用例集、使用技巧，以及连接器/集成与社区工具：包括 MCP 连接器、Discord/微信/LinkedIn 桥接、Gadget SDK 硬件移植（ESP32、PSP、Apple Watch、Rokid 眼镜等）。条目区分官方与社区资源，并提示使用前审查工具代码与权限。清单本身不运行代码，仅聚合外部链接。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 覆盖指南、用例、连接器、社区工具与硬件移植等多类资源
-- 收录 1,078+ 真实 Muse 构建的目录与 150+ 用例合集
-- 包含大量基于 Gadget SDK 的开源硬件项目（ESP32、Apple Watch、Ray-Ban 眼镜等）
-- 以🎖️标注 Meta 官方资源，并声明与 Meta 无隶属关系
+- 收录入门指南、50+ 与 150+ 真实用例合集
+- 连接器/集成板块：MCP 连接器、Discord/微信/LinkedIn/Atlassian 桥接
+- 社区构建板块：基于 Gadget SDK 的 ESP32/PSP/手表/眼镜等硬件移植
+- 条目标注官方资源并提示审查权限
 
 ## 适用场景
 
-- 刚开始使用 Muse 时查找入门指南与官方下载入口
-- 为 Muse 寻找连接器、技能与社区开源工具
-- 了解 Muse 在隐私与安全方面的公开报道和讨论
+- 我想找 Muse 的入门教程和真实用例参考
+- 我需要找把 Muse 接入微信/Discord/Jira 等服务的连接器
+- 我想用 Gadget SDK 把 Muse 跑在自己的硬件上，找现成项目
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: > A curated list of the best guides, use cases, tools, and news for Muse, Meta's personal AI agent.
-> L22: Muse is a personal AI agent that acts on goals you describe in plain language, using a browser and your connected a
+> L14: > This is an unofficial, community-maintained list. It is not affiliated with or endorsed by Meta.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `09cd838f09a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `caa70448970c` · [字段定义](../../DATASET.md)*

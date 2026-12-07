@@ -1,10 +1,10 @@
 # dspv/caprock
 
-⭐ 63 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
+⭐ 63 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 组织维护
 
-**统一运行和追踪多个编码 agent 会话及成本的开发者桌面应用**
+**本地桌面应用：并排运行多个编码 Agent 并追踪会话与成本**
 
-Caprock 是一款 Apache-2.0 许可的桌面应用（macOS/Windows/Linux）加本地守护进程，将 Claude Code、Codex、OpenCode、Gemini CLI 等编码 agent 会话集中到标签页与分屏中运行和查看。它读取各 agent 写入的转录或遥测数据，按 API 牌价估算每个仓库的支出、显示订阅计划的用量上限，聚合 PR/CI 状态并支持从卡片、通知或手机批准权限请求。数据保存在本地 SQLite，无账号、无遥测；还提供 `caprock mcp` 只读接口、会话历史检索与成本报告命令。
+Caprock 是 Apache-2.0 的开源桌面应用（macOS/Windows/Linux），在标签页中并排运行 Claude Code、Codex、OpenCode、Gemini CLI 等编码 Agent，聚合展示每个会话的等待/卡住状态、权限审批、按仓库统计的 API 列价成本估算与套餐额度余量，并把 PR 从 Agent 到发布的 CI 状态集中呈现。本地运行：数据存于一个 SQLite 文件、仅回环访问，无账号、无遥测；支持 QR 配对的手机远程审批，以及 `caprock mcp` 只读接口与 Claude Code 插件。安装提供 Homebrew cask/formula、各平台安装包、Go 安装与 shell 脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Caprock 是一款 Apache-2.0 许可的桌面应用（macOS/Windows/Linux）加�
 
 ## 能力要点
 
-- 多 agent 会话同屏运行与审批：标签页/分屏、菜单栏与手机端 Yes/No 批准
-- 按 API 牌价估算每个仓库、每个服务的支出并预警计划用量上限
-- PR 从 agent 到 release 的流水线视图，含 Fix CI/conflict with agent 入口
-- 本地 SQLite 存储、环回访问、无账号无遥测；`caprock mcp` 提供只读 MCP 接口
+- 在一个窗口中运行并追踪 Claude Code、Codex、OpenCode、Gemini CLI 等多个 Agent 会话
+- 按仓库以 API 列价估算成本，展示套餐额度余量与预警
+- 权限审批可从卡片、通知、菜单栏或手机完成；手机经加密中继仅传输密文
+- 本地 SQLite 存储，无账号与遥测；提供只读 MCP 接口与 Claude Code 插件
 
 ## 适用场景
 
-- 同时运行多个 Claude Code/Codex 会话并统一管理审批
-- 监控订阅计划的用量上限和各仓库的 agent 花费
-- 从 PR 列表发现 CI 失败或冲突后一键交给 agent 修复
-- 突破官方 30 天清理限制，长期检索历史会话
+- 同时开多个编码 Agent，集中查看谁在等待审批、谁卡住
+- 追踪每个仓库的 Agent 花费，避免超出订阅套餐额度
+- 从手机远程批准或拒绝 Agent 的命令请求
+- 查看从 Agent 提交到发布的每个 PR 的 CI 状态与开销
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Caprock is a free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs and tracks every
-> L6: Claude Code, Codex, OpenCode and Gemini CLI session on your machine in one place: agents side by side in tabs,
+> L76: Claude Code, Codex, OpenCode and Gemini CLI in tabs and split panes, per
 > L122: Caprock is a desktop app; under it runs a local daemon that also serves a
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c88901c18fee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `3307f27299f1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
 
-**终端原生的 AI 编码代理环境：多会话多模型并行开发**
+**终端原生 AI 编码 agent 环境，自带调试/LSP/结构化编辑**
 
-运行在 git 仓库内的终端 AI 编码代理环境，支持 macOS/Linux/Windows。代理可读写文件、执行 shell 命令、跑测试与调试器；用户可从 22 个模型提供商中切换模型，含 OpenAI、Anthropic、DeepSeek、OpenRouter 等，并可经 /localsetup 连接 Ollama、LM Studio、vLLM、llama.cpp 等本地运行时。支持并行会话板、跨提供商 crewmate 委派（隔离 git worktree）、混合 RAG 项目记忆（BGE+BM25）、23 语言 AST 与 DAP 调试、Whisper 离线语音输入、VS Code/Unity/Blender 桥接，并提供 TypeScript/Python SDK 与无头 JSON-RPC runner。发布包内置 Node 与 ripgrep，git 为唯一额外要求。
+在用户自己的 git 仓库内运行的终端原生 AI 编码 agent：读取/修改文件、执行 shell 命令、单步调试并检查结果。内置 85 个模型提供商接入与中途切换、并行会话与跨提供商协作代理（isolated git worktree + 文件租约）、混合 RAG 项目记忆（本地 BGE 嵌入 + BM25）、57 语言 tree-sitter 结构化搜索改写、DAP 调试器。会话结束生成 handoff 笔记，下次会话启动时读取，避免上下文污染。支持 macOS/Linux/Windows，Apache-2.0 开源。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 22 个模型提供商同时登录并可会话中切换，支持本地权重（Ollama/LM Studio/vLLM/llama.cpp）
-- 并行会话板与跨提供商 crewmate，隔离 git worktree 与会话交接笔记
-- Mneme 混合 RAG 项目记忆：内置 118MB BGE 嵌入 + BM25 词排序与引用追踪
-- LSP、23 语言 tree-sitter、DAP 调试器与 Whisper 离线语音输入
+- 85 个模型提供商，可同时登录并中途切换模型
+- 并行会话与跨提供商 crewmates（git worktree 隔离 + 项目文件租约）
+- 本地 118 MB BGE 嵌入 + BM25 的混合 RAG 项目记忆
+- 57 语言 tree-sitter 结构化搜索/改写与 DAP 调试器
 
 ## 适用场景
 
-- 在终端中用多个模型提供商并行进行 AI 辅助编码
-- 跨公司/跨模型委派代理在隔离 worktree 中协作开发
-- 以无头 CLI 与 SDK 将代理会话接入自动化流水线
+- 在自己的 git 仓库里让 agent 修 bug、跑测试、单步调试
+- 并行开多个会话和模型协作处理任务
+- 无密钥网页搜索与 markdown 页面抓取辅助编码
+- 通过 CLI 一次性命令或 JSON-RPC 把 agent 接入自动化流程
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  A terminal-native environment for AI coding agents, inside your own git repositories on macOS, Linux and Windows.
-> L60: - **22 model providers, `/llmhost` and `/localsetup`:** keep all 22 providers signed in at once (OpenAI, Anthropic,
+> L38: An agent reads and modifies files, runs shell commands, steps through tests and debuggers and checks the results. Y
+> L62: - **85 model providers, `/llmhost` and `/localsetup`:** keep all 85 providers signed in at once, 24 provider famili
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `53820a746340` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ec662720fa04` · [字段定义](../../DATASET.md)*

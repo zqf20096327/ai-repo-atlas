@@ -2,9 +2,9 @@
 
 ⭐ 458 · JavaScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/CatCatUncle/openworkbuddy) · [官网](https://openworkbuddy.work) · 个人维护 · 中文 README
 
-**本机优先 AI 办公工作台：一句话生成可编辑 PPTX/DOCX/XLSX/HTML**
+**本机运行的 AI 办公工作台：一句话生成可编辑 PPT/Word/Excel/网页**
 
-Electron 桌面与服务端形态的 Agent 工作台，输入自然语言任务与资料后由内置 Agent 规划、执行并验收，产出真实文件到磁盘。用户自配模型（API Key、Ollama 或本机 Claude Code/Codex CLI），技能以 Markdown 文件放入 skills 目录即生效。提供命令审批、文件黑名单、URL 白名单、沙箱与审计日志；支持多租户私有化部署、定时任务、IM 推送与无限画布媒体生成。PolyForm Noncommercial 许可，商用需购买商业授权。
+一个本机优先的 AI 办公应用：用户输入自然语言任务，Agent 规划并调用工具执行，产出 PPTX、DOCX、XLSX、HTML 等真实文件，在成果面板验收。模型可选 DeepSeek、通义、Kimi、OpenRouter、Ollama 等，也可把本机 Claude Code/Codex 当作执行引擎；技能以 Markdown 文件存放即生效，支持 MCP 工具、定时任务、飞书等 IM 通知、无限画布媒体生成与命令行使用。桌面版提供 macOS/Windows 安装包，服务端可 Docker 部署支持多租户。命令审批、黑白名单与沙箱等安全机制内置；个人非商用免费，公司或商用需购买商业授权。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Electron 桌面与服务端形态的 Agent 工作台，输入自然语言任务�
 
 ## 能力要点
 
-- 交付真实 PPTX/DOCX/XLSX/HTML 文件，可在成果面板核对
-- 模型可选 DeepSeek/通义/智谱/Kimi/OpenRouter/Ollama，本机 Claude Code/Codex 可当引擎
-- 技能扩展只需放入 Markdown 文件，存盘即生效
-- 含命令审批、沙箱、四档权限与本地 Trace 的执行过程可见
+- 一句话任务产出真实可编辑的 PPTX/DOCX/XLSX/HTML 文件并可在成果区核对
+- 模型可切换：预设 DeepSeek/通义/智谱/Kimi/OpenRouter/火山方舟/Ollama，或复用本机 Claude Code/Codex
+- 技能以 skills/<名字>/skill.md 的 Markdown 文件添加，存盘即生效
+- 内置命令审批、文件黑名单、URL 白名单、审计日志、四档权限与系统沙箱
 
 ## 适用场景
 
-- 让 Agent 把表格数据做成可直接使用的汇报 PPT
-- 团队私有化部署，成员自带模型并用企业 Key 托管
-- 定时抓取资讯生成晨报并推送飞书
-- 用无限画布批量生成图片与短视频素材
+- 做周报、PPT、表格和文档时让 AI 直接交付可编辑文件
+- 团队私有化部署，成员自带模型、数据留在本机
+- 定时抓取新闻或天气生成晨报并推送到飞书等 IM
+- 一句话生成图片、短剧视频等媒体内容
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`AI 助手` `工作流自动化` `图像生成` `视频生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  本机优先、源码可查看的 AI 办公工作台，把你的资料和要求变成可打开、可修改的文件。
 > L84:  一句话进去，OpenWorkBuddy 自己规划、动手、验收，出来的是 PPTX / DOCX / XLSX / HTML 文件
-> L212: 内置 Agent 使用模型与工具交替执行的循环，支持同批只读查询与独立媒体生成并发。v0.18.3 的进度核对会定期核对清单，区分上次确认的完成数与当前操作，防止专家子任务覆盖主进度；不按工具次数推算完成率。当前架构、Plan 
+> L97: DeepSeek / 通义 / 智谱 / Kimi / OpenRouter / Ollama 界面点一下就切；本机装了 Claude Code / Codex 的，一键拿它当发动机，不用另买 token。配置与成果文件留在本机，
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `a99c38c24a02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `5f30d9e4d7a7` · [字段定义](../../DATASET.md)*

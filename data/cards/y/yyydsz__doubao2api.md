@@ -2,9 +2,9 @@
 
 ⭐ 41 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/yyydsz/doubao2api) · 个人维护 · 中文 README
 
-**把豆包工作模式包装成 OpenAI 兼容接口的网关与号池管理面板**
+**把豆包工作模式封装为 OpenAI 兼容 API 的号池网关**
 
-Go 编写的单二进制网关，将豆包客户端「工作模式」的 /chat/completion 协议翻译为 OpenAI 兼容接口，支持流式/非流式、10 个可切换模型与按模型的 memory_profile 配置；附带 Cookie 账号池（会话粘性、冷却、每日签到）与多密钥分发。另提供单文件 Python（FastAPI）管理面板，含账号、密钥、模型、请求日志与测试台共 8 个页签。README 声明本项目为协议研究用途，仅支持文本消息。
+Go 单二进制网关，将豆包客户端「工作模式」的 /chat/completion 协议转换为 OpenAI 与 Anthropic 兼容接口，内置多账号 Cookie 号池（会话粘性、限流冷却、鉴权失败停用）、密钥分发与用量统计、每日自动签到与额度监控。另附 FastAPI 管理面板（8 个页签：账号/密钥/日志/测试台等）与内置 MCP Server（Bash/Read/Write/List 工具）。网关可从预编译包或源码获得；面板需 Python 3.10+；仅支持文本对话，Anthropic 路径暂不含 tool_use。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Go 编写的单二进制网关，将豆包客户端「工作模式」的 /chat/c
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ Go 编写的单二进制网关，将豆包客户端「工作模式」的 /chat/c
 
 ## 能力要点
 
-- 协议翻译层：messages[] 与豆包 content_block/SSE 事件双向转换
-- Cookie 账号池：会话粘性、冷却/停用、每日自动签到领额度
-- 多密钥分发并按密钥统计 token 用量（SSE 无 usage，按字符折算估算）
-- 网关零第三方 Go 依赖，管理接口仅限回环地址访问
+- OpenAI 与 Anthropic Messages 兼容接口（流式/非流式）
+- 多账号号池调度：会话粘性、限流冷却、密钥级用量统计
+- 内置 Streamable HTTP MCP Server（Bash/Read/Write/List）
+- FastAPI 管理面板含账号管理、签到记录与对话测试台
 
 ## 适用场景
 
-- 用 OpenAI SDK 或现有客户端直接调用豆包工作模式里的模型
-- 自建多账号号池并对多个使用者分发密钥、统计用量
-- 通过管理面板测试不同模型的思考强度与流式输出
+- 让只支持 OpenAI API 的客户端接入豆包工作模式
+- 多账号轮询与额度监控管理
+- 把豆包接入 Cursor/Claude Desktop 等 MCP 客户端
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Go 编写的单二进制网关，将豆包客户端「工作模式」的 /chat/c
 
 ## 证据(README 行号)
 
-> L3: 把**豆包客户端「工作模式」**的 `/chat/completion` 协议包装成 **OpenAI 兼容**接口，附带号池、密钥分发、额度与签到管理面板。
-> L5: 单二进制 Go 网关 + 单文件 Python 面板，网关零第三方 Go 依赖。
+> L3: **将豆包客户端「工作模式」的 `/chat/completion` 协议封装为 OpenAI & Anthropic 兼容网关**
+> L18: - **OpenAI 兼容接口**：`/v1/chat/completions`（流式 + 非流式，完整输出首帧 `role: assistant`、`model`、`system_fingerprint` 及 `stream_o
+> L24: - **智能号池调度**：Cookie 账号池、会话粘性（Sticky TTL）、限流/过载自动冷却、鉴权失败自动停用、大请求滑动窗口预算，重启自动加载 `accounts.json`。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7c8a49830a4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `144693b1a6fe` · [字段定义](../../DATASET.md)*

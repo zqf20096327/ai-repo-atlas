@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/woai3c/x-code-cli) · 个人维护 · 中文 README
 
-**模型无关的编码 agent CLI，兼容 Claude Code 扩展生态**
+**模型无关的编码 agent 命令行工具，供开发者接入多种 LLM**
 
-开源命令行编码代理，支持通过 API key 或 ChatGPT 登录接入 Anthropic/OpenAI/DeepSeek/Google/阿里/xAI/智谱/Moonshot 等提供商，也可连接任意 OpenAI 兼容端点（vLLM/OpenRouter/内部网关）。运行时提供规划模式、5 个内置子代理、持久化目标循环（执行→验证→修复）、自动记忆、上下文压缩与 3 级权限模型。插件加载器兼容 Claude Code 的插件/技能/子代理/MCP/Hooks 约定。本地处理 PDF 与音频：音频经 whisper.cpp 本地转录，仅时间戳文本送入模型。限制：要求 Node.js >= 22；ChatGPT 令牌目前以明文文件存储于 ~/.x-code/auth/，系统密钥环存储未实现。
+以 npm 分发的编码 agent CLI：内置文件读写、shell 执行、代码搜索、子代理（explore/plan/worker/goal-verifier）、计划模式、目标循环与会话分支/压缩/记忆等机制，支持 MCP（stdio+HTTP/OAuth）、插件与 SKILL.md 技能扩展。模型接入与 Claude Code 兼容的插件/技能格式互通。使用要求 Node.js >= 22，凭 API key 或 ChatGPT 登录鉴权；ChatGPT 凭据当前以明文文件存储，keyring 尚未实现。项目声明为独立开源项目，与 Anthropic 无关联。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 家提供商 API key 接入 + OpenAI 兼容端点逃生通道（custom:<model-id>）
-- 兼容 Claude Code 插件/技能/子代理/MCP/Hooks 生态
-- 5 个内置子代理与执行→验证→修复的持久化目标循环
-- 音频经 whisper.cpp 本地转录，PDF 原始字节不上传
+- /model 目录接入 Anthropic、OpenAI、DeepSeek、Qwen、Gemini、Grok、GLM、Kimi 等模型家族
+- OpenAI 兼容端点逃生通道（vLLM/OpenRouter/内部网关，custom:<model-id>）
+- 4 个内置子代理与 /goal 执行-验证-修复循环
+- 本地 whisper.cpp 音频转录与本地 PDF 处理，原始文件字节不上传
 
 ## 适用场景
 
-- 在命令行中用任意模型进行代码解释、重构等编码任务
-- 复用已有 Claude Code 插件与技能生态
-- 通过 BYOK 与本地执行控制 agent 权限与数据边界
+- 在终端里用自然语言驱动 agent 重构、检索与解释代码
+- 复用已有的 Claude Code 插件、技能与 MCP 服务器
+- 通过 OpenAI 兼容端点接入自建或本地模型服务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: **Model agnostic** — Switch providers at any time with `/model`, or connect any OpenAI-compatible endpoint. One wor
-> L86: **OpenAI-compatible escape hatch** (vLLM / OpenRouter / internal gateways): set both `OPENAI_COMPATIBLE_API_KEY` an
+> L3: **A model-agnostic coding agent CLI with Claude Code-compatible extensions.**
+> L20: **Complete agent runtime** — More than a chat wrapper: it covers planning, execution, memory, context management, a
+> L198: - **MCP integration** — stdio + HTTP (with OAuth), `/mcp` management, server tools merge into agent toolset
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `dffc4c7a65af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `832aac42cc59` · [字段定义](../../DATASET.md)*

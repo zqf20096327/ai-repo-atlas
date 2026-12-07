@@ -2,9 +2,9 @@
 
 ⭐ 42 · JavaScript · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/santoshshinde2012/ai-ml-ground-truth) · [官网](https://santoshshinde2012.github.io/ai-ml-ground-truth/) · 个人维护
 
-**面向开发者的 AI/ML 学习路线书：450 小时从数据到生产**
+**面向开发者的 AI/ML 学习指南书与可复现实验**
 
-一本开源电子书：九个章节按序带领已有软件开发经验的读者学习机器学习与 AI 系统的构建、评估与运维，全程围绕一个数据集演进为一个模型再到一个 AI 产品的单线程案例。提供 Astro 构建的网页版（含交互讲解、搜索、EPUB/PDF 下载）和一个无需 API key 与第三方包的 Python 参考实验，数据标注为模拟。章节 Markdown 为唯一内容源，网站直接渲染。
+一本供软件开发者转入 AI/ML 方向的指南性电子书：围绕同一业务问题域，依次走完数据审计、预测模型、语言模型功能与生产发布四个阶段，每章附练习计划与延伸阅读。含 9 章正文、8 个交互式讲解、一个仅用 Python 标准库的可复现实验（数据标注为模拟），提供网页版、EPUB、PDF 三种载体，网站基于 Astro 构建，正文 CC BY 4.0、代码 MIT 双许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 9 章学习路线，约 450 小时阅读预算，含求职与业务决策章节
-- 8 个交互式讲解与可复现 Python 参考实验
-- 网页版/EPUB/PDF 多格式发布，实验无需 API key 或付费服务
-- 文本 CC BY 4.0、代码 MIT 的双部分许可结构
+- 9 章课程路径，约 450 小时核心学习预算，含求职与业务延伸轨道
+- Python 参考实验无需付费服务、API key 或第三方包即可运行
+- 网页版提供搜索、交互讲解、EPUB/PDF 离线下载
+- GitHub Actions 自动构建并发布到 GitHub Pages
 
 ## 适用场景
 
-- 作为开发者转入 ML/AI 工程的系统学习路线
-- 跟着参考实验复现数据建模与业务决策流程
-- 为团队搭建 ML 培训教材或寻找转型方向
+- 作为开发者系统转入 AI/ML 工程的学习路线图
+- 运行参考实验复现书中的建模与评估流程
+- 需要因果推断与定价/流失等业务 ML 的应用指南
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A working developer's path into AI and machine learning.**
-> L8: **The short version.** Ground Truth is a practical path from shipping software to building,
-> L57: The Python lab runs without paid services, API keys or third-party packages:
+> L8: Ground Truth is a practical guide for developers moving from shipping software to building,
+> L17: The illustrated web edition adds worked lessons, eight interactive explanations and a reproducible
+> L59: The Python lab runs without paid services, API keys or third-party packages:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `08c735a32070` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9d4d0a0c23e8` · [字段定义](../../DATASET.md)*

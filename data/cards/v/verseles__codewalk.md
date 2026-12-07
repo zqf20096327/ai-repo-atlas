@@ -2,9 +2,9 @@
 
 ⭐ 193 · Dart · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
-**面向 OpenCode 服务器的跨平台原生客户端**
+**连接 OpenCode 服务器的移动/桌面 AI 聊天客户端**
 
-用 Flutter 构建的 OpenCode 服务器客户端，覆盖 Android、Linux、Windows、macOS（Apple Silicon）及浏览器 Web 版，连接 OpenCode 2 服务器。提供流式 AI 对话、工具调用时间线、子 agent 与 shell 任务监控、项目文件浏览与微编辑器、多服务器 QR 配对、14 种语言界面、语音输入与朗读。桌面版通过脚本一键安装，Windows/macOS 需脚本更新；源码构建需 Flutter SDK 及平台工具链，v1 用户需显式迁移才能升级到 v2。
+基于 Flutter 的 OpenCode 服务器原生客户端，运行于 Android、Linux、Windows、macOS（Apple Silicon）及浏览器。提供流式 AI 聊天、工具调用与子代理的时间线展示、项目侧栏与会话标签、权限审批、上下文用量与配额监控、文件浏览与微型编辑器、语音输入与朗读、二维码配对多服务器。连接方式为输入服务器 URL（默认 127.0.0.1:4096）或扫码配对；浏览器访问需在服务器配置 CORS。源码构建需 Flutter 3.50.1 与平台工具链。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 连接 OpenCode 2 服务器的多平台客户端（Android/Linux/Windows/macOS/Web）
-- 流式对话、工具调用时间线、子 agent 与 shell 任务监控
-- 多服务器配置与 QR 码/配对链接快速连接
-- 14 种语言界面与 RTL 布局支持
+- 支持 Android/Linux/Windows/macOS 及浏览器多端连接 OpenCode 2 服务器
+- 提供子代理与 shell 命令的实时状态跟踪与输出查看
+- 支持多服务器配置、二维码配对与会话分叉/回退/压缩
+- 内置语音听写与多种 TTS 语音源，支持 14 种语言界面
 
 ## 适用场景
 
-- 在手机或桌面上连接自己的 OpenCode 服务器与 agent 对话
-- 浏览和编辑 agent 项目中的文件
-- 监控子 agent 与 shell 任务的运行状态
+- 在手机或桌面上远程查看和操作 OpenCode agent 会话
+- 为不同项目分别管理多个 OpenCode 服务器连接
+- 在浏览器中直接访问自己的 OpenCode 服务器聊天
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: A fast, native cross-platform client for OpenCode servers — built for mobile and desktop.
-> L10: > **CodeWalk 2.0** connects directly to **OpenCode 2** servers on Android, Linux, Windows, macOS (Apple Silicon), a
 > L19: - 🧠 **Models, agents & permissions** — switch providers, models, variants, and agents, save favorites, answer permi
+> L94: 2. Keep the harness on OpenCode, then scan your server's QR code or paste a pairing link, or switch to **Manual** a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `46b54d424ddd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b7e47679971b` · [字段定义](../../DATASET.md)*

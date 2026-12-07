@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
 
-**AI Agents 课程配套实训仓库：LangGraph/RAG/多智能体实验**
+**Udemy AI Agent 课程配套实验室仓库：从零构建三个 agent 项目**
 
-Udemy 课程《AI Agents Bootcamp》的配套代码仓库，含三次课程重建后的实验体系：每讲对应 labs/ 下的 .py 脚本与 .ipynb 双版本。提供三个完整构建：LangGraph 客服工单台（检索、退款卡、引用与拒答）、研究报告 agent（规划、隔离子代理、落盘报告）、简历筛选 map-reduce 流水线。本地实验默认经 Ollama 运行 qwen3:8b 与 nomic-embed-text，RAG 用 FAISS 索引；克隆后可无 key 运行 pytest。2025 旧版归档于 original-2025 分支不再更新。
+Udemy 课程《AI Agents Bootcamp》的配套代码仓库，以真实工程结构组织（模块、测试、配置、评测、部署入口），每个讲座对应 labs/ 下的一个文件，提供 .py 与 .ipynb 双版本。包含三个完整项目：LangGraph 客服台、研究报告 agent、简历处理流水线，覆盖 RAG、MCP、多 agent、FastAPI 服务。2026 年 9 月重构课程，旧版分支 original-2025 已归档不再更新。克隆后无需 API key 即可运行测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Udemy 课程《AI Agents Bootcamp》的配套代码仓库，含三次课程重�
 
 ## 能力要点
 
-- 每讲提供 .py 与 .ipynb 双格式实验，按模块/测试/评测/部署组织
-- 三个完整构建：LangGraph 客服台、研究报告 agent、简历筛选流水线
-- 本地默认 Ollama qwen3:8b + nomic-embed-text，FAISS 索引
-- 无 API key 即可 clone 后 pytest 通过（模型调用自动跳过）
+- 三个完整 agent 项目：LangGraph 客服台、研究报告 agent、TalentFlow 流水线
+- 每讲对应 labs/ 下文件，.py 与 .ipynb 双格式
+- 无 cloud key 即可运行 pytest（live 调用可跳过或用 Ollama）
+- Part 16 提供 CrewAI、AutoGen 等框架对比实验
 
 ## 适用场景
 
-- 跟着课程系统学习 AI agent 开发从入门到进阶
-- 参考 LangGraph 客服台与 RAG 拒答机制的工程化写法
-- 复用评测集（golden.jsonl）与冒烟测试搭建自己的 agent 项目骨架
+- 跟随课程从零学习构建 AI agent
+- 以真实工程结构（测试/评测/部署）练习 agent 开发
+- 本地用 Ollama 跑通课程实验而无需付费 API
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Udemy 课程《AI Agents Bootcamp》的配套代码仓库，含三次课程重�
 ## 证据(README 行号)
 
 > L3: Companion repo for the Udemy course AI Agents Bootcamp (listing 6521157).
-> L5: **Which branch do I need?** The course was rebuilt in September 2026, and the branch you are reading is the rebuilt 
+> L7: Three builds:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7d665576db58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `89c94e5c78e2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/omgitsbase/llmash) · 个人维护
 
-**Ollama 兼容的本地 LLM 服务器与命令行，基于调优 llama.cpp 分叉**
+**兼容 Ollama 的本地 LLM 推理服务器与命令行（Windows/Linux）**
 
-面向本地模型使用者的推理服务器与 CLI，运行在 llama.cpp 分叉之上，保持 Ollama 的命令、API 与模型存储，已指向 Ollama 的应用无需改动即可切换。运行时加入每投机轮单一 CUDA 图、4-bit 草稿头、融合递归层与 MoE 尾部等内核，提供 RCO-3 三位宽构建与 NVFP4 支持，并附对比基准与数学准确率测试。安装为 Windows/Linux 一键脚本，NVIDIA Turing 及以上显卡配 CUDA 13 运行时，其余走 Vulkan/CPU。支持 Hugging Face 拉取、GGUF 目录读取及分类器模型。
+面向 Windows 与 Linux 的 Ollama 兼容服务器与命令行工具：保留 Ollama 的命令、API 与模型存储格式，替换底层运行时与推测解码 drafter，安装时将 ollama 设为别名。运行时按硬件选择：NVIDIA Turing 及以后、驱动 580+ 使用其 CUDA 13 构建并启用自定义内核、MTP 与投机解码，其余回退到上游 llama.cpp 的 Vulkan 或 CPU 构建，模型载入系统内存。提供安装脚本、服务化运行（Linux systemd、Windows 托盘应用）与 llmash pull 模型获取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 保持 Ollama 的命令、API 与模型存储，兼容已有接入
-- 自定义 CUDA 内核与 MTP 投机解码，提供 RCO-3 三位宽构建
-- 支持 Hugging Face 仓库拉取与本地 GGUF 文件夹直读
-- 可运行 text-classification 分类器模型（0.5.2 起）
+- Ollama 兼容：保留其命令、API 与模型存储，ollama 作为别名
+- 自带 CUDA 13 运行时，支持自定义内核、MTP 头与投机解码
+- 无 NVIDIA 卡时回退上游 llama.cpp 的 Vulkan/CPU 构建
+- README 内附可复现的基准脚本 bench/bench.py 与 bench_batch.py
 
 ## 适用场景
 
-- 替换 Ollama 作为本地推理后端而保持现有工具链不变
-- 在 NVIDIA 显卡上以 3-bit 构建运行较大模型
-- 读取 LM Studio 或 llama.cpp 的 GGUF 目录运行模型
+- 在本机以 Ollama 命令与 API 运行本地 LLM
+- 在 NVIDIA 显卡上做单流与多流解码推理服务
+- 作为后台服务为 agent 长对话与旁路调用提供推理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: An Ollama-compatible server and command line for Windows and Linux, built on a
-> L13: fork of llama.cpp. It keeps Ollama's commands, API and model store, so anything
-> L200: The runtime is a llama.cpp fork the installer fetches beside the program, and
+> L12: An Ollama-compatible server and command line for Windows and Linux
+> L13: It keeps Ollama's commands, API and model store. It replaces the
+> L40: starts the server. An NVIDIA card from Turing (GTX 16, RTX 20) on with driver
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `8ba0aff63c5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `aaa7f28220ec` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · [官网](https://tools.gingiris.com/skills/) · 个人维护 · 中文 README
 
-**为 AI agent 提供 66 个增长与内容运营技能包的开源库**
+**为创始人与增长团队提供基于证据的 AI agent 技能库**
 
-面向创始人和增长团队的开源技能库：收录 66 个 SKILL.md 格式的工作流包，覆盖竞品研究、用户访谈、AI 内容运营、小红书创作、SEO/GEO 策略、产品发布、开源增长与 B2B 首单诊断等场景。每个包含英文与中文使用指南，通过 Node.js/npm CLI 安装到支持 Skills 的 agent，用户需自行提供产品事实与素材；缺失证据由 agent 标记为问题或假设而非编造。不支持自动发布连接，也不替代项目自身的客户证据。
+开源的 agent 技能库，收录 66 个技能包，覆盖竞品研究、用户访谈、内容运营、小红书创作、SEO/GEO 策略、产品发布与开源增长等任务。每个包含 SKILL.md 指令与中英双语指南，强调证据分栏（观察/动作/判断）与可复核的实验设计。通过 npx skills 命令按任务安装，需要支持 Skills 的 agent 宿主运行；技能本身不提供缺失的客户证据或自动发布连接。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 66 个按任务组织的技能包，含兼容名称与特化变体
-- 中英双语使用指南，任务指令可中英文
-- Growth Workflow Router 按具体问题选择单一专家工作流
-- 支持 npx use 免安装试用与 Hugging Face 镜像浏览
+- 66 个技能包按任务组织，含兼容名称与专用变体
+- 每个包提供英文与中文双语使用指南
+- npx 命令行按任务安装，安装器中可选择实际 agent
+- 示例使用虚构简报以展示交付物与编辑推理
 
 ## 适用场景
 
-- 把用户访谈观察转成可测试的需求与跟进清单
-- 为 AI 语音接待产品生成博客与 LinkedIn 草稿
-- 为开源项目准备发布与 README 改写
-- 诊断 B2B 买家、定价与交付瓶颈
+- 把用户访谈观察转化为可测试的需求与优先级
+- 将受众问题转化为研究过的选题与完整草稿
+- 规划 SEO 与 AI 搜索的可度量改进方案
+- 诊断 B2B 买家、定价与激活环节的增长瓶颈
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: An open-source library for founders and growth teams working with AI agents. Bring your product context and source m
+> L51: Requires Node.js/npm and an agent that supports Skills. Install the workflow for the task you have; choose your act
 > L129: The repository contains **66 packages**, including compatibility names and specialized variants. Each has English 
-> L133: ├── SKILL.md              Agent instructions and workflow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6b2451734417` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e1352341e06b` · [字段定义](../../DATASET.md)*

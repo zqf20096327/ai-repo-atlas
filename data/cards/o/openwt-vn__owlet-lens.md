@@ -2,9 +2,9 @@
 
 ⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openwt-vn/owlet-lens) · [官网](https://openwt.vn/open-source/owlet-lens/) · 组织维护
 
-**AI 代码评审工具：以评审线程互动并自动关闭已修复项**
+**给 PR 做 AI 代码评审的 CI 机器人：回复即关线程**
 
-面向使用 GitHub、GitLab、Bitbucket Cloud 或 Azure DevOps 的开发团队的 AI 代码评审工具。在拉取请求中以行内评审线程发布发现，读取开发者在线程中的回复并判定 fixed/won't fix/still open，修复后自动关闭线程，回归时重新打开。团队持续拒绝的发现可转为拟议的编码规范规则。运行于用户自己的 CI，支持 Anthropic、Gemini、DeepSeek、OpenRouter 或任意 OpenAI 兼容端点（含本地模型），无自有服务器。通过 npx 命令安装，提供 GitHub Action 与各平台流水线配置。
+以 GitHub Action、GitLab CI、Bitbucket Pipelines 等流水线步骤运行的 AI 代码评审工具：将发现以行内评审线程发布，读取开发者的回复并判定 fixed/won't fix/still open，修复后自动关闭线程，回归时重开，并维护一条实时更新的汇总评论；团队持续驳回的发现可被整理为编码规范规则提案 PR。通过 npm 分发（npx 直接运行），LLM key 由用户自备，支持 Anthropic、Gemini、DeepSeek、OpenRouter 及任意 OpenAI 兼容端点（含本地模型），无自有服务器与数据库。不支持 Bitbucket Server/Data Center。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 评审发现以行内线程发布，读取回复后自动关闭/重开线程
-- 支持 GitHub、GitLab、Bitbucket Cloud、Azure DevOps 四平台
-- 自带 LLM key（含本地模型），运行在用户 CI，无服务器无数据库
-- 评审与回复可分别选用不同 provider 与模型，支持故障切换
+- 评审线程读取回复并自动关闭/重开，线程列表与代码保持一致
+- 支持 Anthropic/Gemini/DeepSeek/OpenRouter/任意 OpenAI 兼容端点（含本地模型）
+- 被驳回的发现可转化为编码规范规则提案 PR
+- 代码发送前对密钥类文本做模式匹配脱敏
 
 ## 适用场景
 
-- 在 PR 流水线中自动获得 AI 代码评审并追踪修复状态
-- 团队按自己的 LLM key 与本地模型做私有化代码评审
-- 将团队反复拒绝的发现沉淀为编码规范规则
+- 在 GitHub/GitLab/Bitbucket/Azure DevOps 的 PR 流水线中自动做 AI 代码评审
+- 团队希望评审发现随修复自动闭环而不是留下过期评论
+- 用自备 LLM key（含本地模型）在自有 CI 中运行代码评审
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3:  The AI code reviewer that reads your replies and closes its own threads.
-> L21: Most AI reviewers post comments and walk away. Owlet Lens stays in the conversation: it posts findings as inline re
-> L92: |Anthropic (default)|`anthropic-api-key`|Defaults: review `claude-opus-4-7`, reply `claude-haiku-4-5-20251001`|
+> L26: - **It runs where you are.** GitHub, GitLab, Bitbucket Cloud and Azure DevOps. Your own LLM key, including local mo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `af45c58c8297` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c7e7941b09cb` · [字段定义](../../DATASET.md)*

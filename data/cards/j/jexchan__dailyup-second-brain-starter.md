@@ -4,7 +4,7 @@
 
 **面向人机长期协作的 Obsidian 第二大脑模板**
 
-一套可直接使用的 Obsidian Vault 框架：8 个主目录的信息架构、22 种原子化卡片模板、16 个开箱即用的 AI 技能（/today、/digest、/weekly-review、/card-creator 等）、Obsidian Bases 数据库视图，以及完整的写作/命名/任务管理规则。通过 CLAUDE.md + AGENTS.md 通用协议，任何支持该协议的 AI 编码工具（Claude Code、Cursor、Codex 等）可接入并理解知识库。必备 Obsidian 与 Git；模板本身开源免费，另有配套付费视频课程。
+一套可直接使用的 Obsidian Vault 框架：8 个主目录的信息架构、22 种原子化卡片模板、18 个内置 AI 技能（今日计划、周度回顾、阅读学习、卡片创建、知识综合等），并通过 CLAUDE.md + AGENTS.md 通用协议让支持的 AI 编码工具读取知识库上下文。依赖 Obsidian 与 Git，本地文件优先；不接 AI 也可作为普通 Obsidian 库使用。模板开源免费，作者另提供付费视频课程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个主目录信息架构 + 22 种原子化卡片模板
-- 16 个开箱即用的 AI 技能（位于 .agents/skills/）
-- 基于 CLAUDE.md/AGENTS.md 协议接入任意兼容 AI 编码工具
-- Obsidian Bases 数据库视图（Books、Persons、Resources 等）
+- 8 个主目录信息架构与 22 种原子化卡片模板
+- 18 个内置 AI 技能，以 /onboard、/today、/digest 等触发
+- CLAUDE.md + AGENTS.md 通用协议接入 AI 编码工具
+- Obsidian Bases 数据库视图（Books、Persons 等）
 
 ## 适用场景
 
-- 搭建长期使用的个人第二大脑知识库
-- 用 AI 编码工具做日记复盘、剪藏消化与卡片创建
-- 通过 Topics 主题地图维护长期关注领域的知识连接
+- 在 Obsidian 中搭建长期维护的个人知识库
+- 用 AI agent 生成每日计划、周报和知识卡片
+- 对剪藏文章做阅读学习与知识综合
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: - **16 个开箱即用的 AI 技能（Skills）** — `/today`、`/digest`、`/weekly-review`、`/reading-coach`、`/card-creator` 等
-> L14: - **完整的 AI 协作规则** — CLAUDE.md + AGENTS.md 让任意支持该协议的 AI 编码工具立刻理解你的知识库
-> L113: > 本模板基于 `AGENTS.md` / `CLAUDE.md` 通用协议，理论上任何支持该协议的 AI 编码工具（Claude Code、Cursor 等）都能接入；以上只是作者实测顺手的推荐。
+> L3: > An opinionated **Obsidian second-brain template**, built from day one for long-term human–AI collaboration.
+> L63: - 如果只想白嫖模板、不接 AI：前两步做完就能当普通 Obsidian 库用，只是用不上技能那部分价值。
+> L13: - **18 个开箱即用的 AI 技能（Skills）** — `/today`、`/digest`、`/weekly-review`、`/reading-coach`、`/card-creator` 等
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `5a24f24201cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `27c9c033951b` · [字段定义](../../DATASET.md)*

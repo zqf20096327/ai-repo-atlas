@@ -1,10 +1,10 @@
 # electricsheephq/heartbeat2
 
-⭐ 171 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 组织维护
+⭐ 171 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
 
-**给 Hermes agent 增加唤醒、监视器与角色的插件**
+**让 Hermes agent 在消息间自主工作的唤醒/看护插件**
 
-面向 Hermes agent 框架的插件：在消息之间为 agent 安排唤醒（wakes）、确定性监视器（watchers）与长期角色（roles），使 agent 能主动跟进提醒、检查构建/日志/进程/URL 并在变化时发言。调度与状态保存在 SQLite，监视器条件满足前不消耗模型调用；通过每日回合数、消息数、花费上限与静默时段约束行为。以 hermes plugins install 一条命令安装，需要 Hermes ≥0.21.6 与消息网关（Telegram/Discord/Slack/WhatsApp）或 0.23+ 的 Desktop/TUI 会话，Python ≥3.11。
+面向 Hermes agent 框架的插件，为 agent 提供消息间隔期间的主动工作机制：定时唤醒、确定性文件/进程/URL/事件看护器、长期角色（charter+notebook+rhythm）与自主支配时间，全部在每日轮次、消息数与支出预算内运行。调度状态存于 SQLite，重启后合并错过的触发；看护器条件满足前不消耗模型调用。通过 hermes plugins 命令安装，需 Hermes ≥0.21.6、Python ≥3.11，无需额外 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 确定性 watcher 在条件满足前不消耗模型调用
-- 调度与声明存于 SQLite，重启/睡眠后错过的触发合并为一次
-- 每日回合/消息/花费上限、静默时段与静音等护栏设置
-- /pulse 命令查看队列、状态与触发原因
+- 确定性看护器在条件满足前不消耗模型调用
+- 调度与声明持久化于 SQLite，重启后错过的触发合并为一次
+- 每日轮次/消息/支出预算与静默时段控制
+- 34 个确定性场景的基准套件（bench/）
 
 ## 适用场景
 
-- 让 agent 定时提醒并主动跟进事项
-- 监视 CI 构建或日志，仅在失败时通知
-- 给 agent 分派发布说明、社交草稿等长期职责
+- 让 agent 盯 CI/构建日志，失败时主动发消息
+- 给 agent 分派长期职责如维护发布说明
+- 设置定时提醒与跟进检查
+- 限制 agent 的消息频率与模型开销
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:AI Agent 基础设施/插件
 
 ## 证据(README 行号)
 
-> L5: **Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message c
 > L16: hermes plugins install electricsheephq/heartbeat2 --enable
 > L19: It needs Hermes ≥ 0.21.6 with a messaging gateway (Telegram, Discord, Slack, WhatsApp and the other gateway platfor
+> L44: - **Same conversation, same model.** Every wake is a turn in the chat it belongs to, on that chat's own model. Ther
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c47d9b6caea6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3c9db8a3e06e` · [字段定义](../../DATASET.md)*

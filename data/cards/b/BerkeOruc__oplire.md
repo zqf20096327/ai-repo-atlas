@@ -2,9 +2,9 @@
 
 ⭐ 73 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BerkeOruc/oplire) · [官网](https://berkeai.com) · 个人维护
 
-**轮换 WARP IP 重置 OpenCode 限额并代理 Claude Code 接入免费模型**
+**把 Anthropic Messages 请求转换到 OpenAI 上游的本地代理工具**
 
-Rust 编写的双用途 CLI 工具：一是通过停止/清除/重建 Cloudflare WARP 隧道轮换 IP，重置 OpenCode 的速率限制；二是在本机 8080 端口运行反向代理，将 Anthropic API 格式转译为 OpenAI 格式，使 Claude Code 接入 OpenCode Zen 的免费模型（GLM/MiniMax/Kimi/Qwen/Llama），并在收到 429 时自动重置 WARP。提供 AUR、winget、Homebrew 与源码编译四种安装方式。
+oplire 是 Rust 编写的命令行代理，将 Anthropic Messages 格式请求桥接到用户选择的 OpenAI Chat Completions 上游，支持流式文本、客户端工具调用与图像输入，可选接入 Cloudflare WARP。安装方式包括各平台预编译二进制或源码编译（需 Rust 1.88+、C 工具链与 CMake）。桥接仅监听回环地址且不对本地客户端鉴权；OpenCode 自带的免费模型不能通过该桥接使用。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ Rust 编写的双用途 CLI 工具：一是通过停止/清除/重建 Cloudflare
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- WARP 隧道重置实现 IP 轮换，绕过 OpenCode 按 IP 的限额
-- 反向代理将 Anthropic API 格式转译为 OpenAI 格式并流式转发 SSE
-- 429 限流时自动透明重置 WARP
-- oplire connect claude-code 一条命令启动代理并拉起 Claude Code
+- 将 Anthropic Messages 请求转换为 OpenAI Chat Completions 上游
+- 支持流式文本、客户端工具调用与图像输入
+- 提供 Linux/Windows/macOS 预编译二进制与源码编译两种安装途径
+- 内置可选的 Cloudflare WARP 状态/连接/断开命令
 
 ## 适用场景
 
-- OpenCode 触发限流后快速重置 IP 恢复使用
-- 让 Claude Code 使用 OpenCode Zen 的免费模型
-- 后台守护模式监控 OpenCode 并自动处理限流
+- 在支持 OpenAI 接口的本地推理服务前使用 Claude Code
+- 让只发 Anthropic 格式请求的客户端接自定义上游
+- 配合 Cloudflare WARP 管理出口网络
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Rust 编写的双用途 CLI 工具：一是通过停止/清除/重建 Cloudflare
 
 ## 证据(README 行号)
 
-> L16: 1. **WARP Rate Limit Reset** - Rotates your IP via Cloudflare WARP to reset OpenCode rate limits
-> L29: Claude Code → oplire proxy (127.0.0.1:8080) → OpenCode Zen
-> L30: - Translates Anthropic API format to OpenAI format
+> L3: oplire translates Anthropic Messages requests to an OpenAI Chat Completions upstream you choose. It supports streami
+> L32: Start an inference API you are authorized to use. It must serve `POST /v1/chat/completions`; model discovery also n
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a4c498a03901` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e10c8abed6d3` · [字段定义](../../DATASET.md)*

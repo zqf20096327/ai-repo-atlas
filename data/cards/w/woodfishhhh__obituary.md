@@ -2,9 +2,9 @@
 
 ⭐ 135 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](https://filetomb.woodfish.site) · 个人维护 · 中文 README
 
-**给 AI 编码代理产生的临时文件设过期与删除防护的本地工具**
+**给临时文件设定寿命的本地工具，可让 AI coding agent 自行标记其产物**
 
-FileTomb（原名 Obituary）为临时文件设置寿命：到期后移入同盘 graveyard 并保留 7 天可一键恢复，恢复时不覆盖新文件。提供桌面应用（托盘、右键菜单、Space Radar 体检、月度回顾）与底层开源 obit CLI。面向开发者的能力包括 obit init 接入 30+ AI 编码代理、删除防护拦截 rm -rf/git clean 等命令、Docker/Podman 容器寿命管理。通过安装包、WinGet/Scoop/Homebrew/install.sh 分发，本地存储，数据不出本机。
+FileTomb（前身 Obituary）为临时文件/文件夹提供生命周期管理：注册到期时间、到期移入同盘 graveyard、默认保留 7 天可恢复，超期后 purge 才真正删除。桌面应用支持右键菜单、Downloads/Desktop/截图/微信 QQ 等应用接收目录的自动过期规则、Space Radar 只读扫描与月度回顾；底层 CLI `obit` 提供 delete guard（拦截 rm -rf、git clean 等替换为可恢复的 obit 命令），并可经 `obit init` 接入 30+ AI coding agent，由 agent 用 obit mark/mktemp/bury 标记自己产生的临时文件。支持 Windows/macOS/Linux，纯本地存储。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ FileTomb（原名 Obituary）为临时文件设置寿命：到期后移入同盘
 
 ## 能力要点
 
-- 到期文件移入同盘 graveyard，默认保留 7 天可恢复且不覆盖新文件
-- obit init 接入 30+ AI 编码代理（OBIT.md、Agent Skill、MCP），代理可用 obit mark/mktemp/bury 自行标记
-- 删除防护：拦截 rm -rf、git clean、Remove-Item、wsl --unregister 及 Docker/Podman 删除命令并转为 obit 命令
-- 基于卷序列号与 128 位文件 ID 跟踪，重命名/移动后的文件仍可被找到
+- 到期文件进 graveyard 保留 7 天，恢复时不覆盖新文件
+- delete guard 拦截 rm -rf / git clean / docker volume rm 等删除命令
+- obit init 接入 30+ AI coding agent（OBIT.md、Agent Skill、MCP）
+- 按卷序列号+128 位文件 ID 追踪，改名移动仍可定位
 
 ## 适用场景
 
-- 清理 AI 编码代理留在仓库里的调试脚本、日志和截图
-- 自动管理下载、桌面、截图及微信/QQ/Telegram/飞书接收目录中的临时文件
-- 防止误删：删除命令被替换为进 graveyard 的可恢复操作
-- 给临时容器和本地卷设置到期时间
+- 清理 AI agent 留在仓库里的调试脚本、日志与截图
+- 自动给 Downloads、截图和应用接收目录的文件设定到期时间
+- 防止 agent 的误删操作造成不可恢复的损失
+- 给临时 Docker/Podman/nerdctl 容器设定寿命
 
 ## 场景标签
 
- · 领域:开发者工具/文件管理
+ · 领域:文件管理/开发者工具
 
 ## 证据(README 行号)
 
 > L21: FileTomb gives temporary files and folders a shelf life. Right-click an installer or screenshot, drag files into th
 > L36: - **Let the agent tag its own scratch work.** `obit init` connects FileTomb to 30+ AI coding agents (`OBIT.md`, Age
+> L37: - **Delete guard against a single bad `rm -rf`.** With the delete guard enabled, an agent's `rm -rf`, `git clean`, 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d79e75617154` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `13d6041190fa` · [字段定义](../../DATASET.md)*

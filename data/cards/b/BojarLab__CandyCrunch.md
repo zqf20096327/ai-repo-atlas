@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BojarLab/CandyCrunch) · 组织维护
 
-**从 LC-MS/MS 数据预测聚糖结构的深度学习工具包**
+**从 LC-MS/MS 数据预测糖链结构的 Python 包与桌面应用**
 
-包含 CandyCrunch 模型及推理管线与下游谱图处理工具的 Python 包，从 Thermo .raw、Bruker timsTOF .d、mzML、mzXML、mgf 或 xlsx 文件预测 N/O/lipid 类聚糖结构，方法发表于 Nature Methods（Urban et al. 2024）。提供 CLI（candycrunch_predict）、wrap_inference 函数、免安装的 Google Colab 笔记本，以及无需 Python 环境的 Windows/macOS 桌面应用（含 GUI 安装、SNFG 结构绘图、特征表汇总与手工整理）。限制：diaPASEF 与无离子迁移的 .tsf 数据不支持；macOS 应用未公证。
+CandyCrunch 是一个从液相色谱-串联质谱（LC-MS/MS）数据预测糖链结构的软件包，包含预测模型、推理流程与下游谱图处理工具，配套论文发表于 Nature Methods。提供三种使用方式：免安装 Python 的 Windows/macOS 桌面应用（支持右键打开质谱文件、批量处理、组间比较、SNFG 绘图与 Excel/CSV 导出）、pip 安装的 Python 包，以及 candycrunch_predict 命令行工具。支持多种厂商原始格式与 mzML/mzXML/mgf 等，可通过多个可选参数配置电荷、衍生化、加合离子、保留时间窗口、自定义糖链数据库等。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 深度学习模型从 LC-MS/MS 谱图预测聚糖结构（N/O/lipid 类）
-- 直接读取 Thermo .raw 与 Bruker timsTOF .d（DDA-PASEF）数据，无需厂商软件转换
-- 提供 CLI、Python API、Colab 笔记本与 Windows/macOS 桌面应用四种使用方式
-- 多文件批处理并汇总为带相对丰度的特征表，输出含 SNFG 结构图与注释 MS² 谱
+- 从 LC-MS/MS 数据预测糖链结构，含模型与完整推理流程
+- 提供 Windows/macOS 桌面应用，无需 Python 或命令行
+- 命令行与 Python 包形式，支持批量处理与丰富可选参数
+- 支持自定义糖链数据库与 Skyline transition list 定量补充
 
 ## 适用场景
 
-- 从我的质谱数据预测 N-或 O-连接聚糖结构
-- 不写代码、用桌面应用处理 .raw/mzML 文件并获得聚糖注释
-- 多个样品批量处理并生成跨运行一致的特征表
+- 对 Thermo/Waters/SCIEX/Bruker/Agilent 等原始质谱文件做糖链鉴定
+- 多批次运行整合为 feature table 并做组间差异比较
+- 导出含 SNFG 图与注释谱图的 MIRAGE 报告
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L9: **CandyCrunch** is a package for predicting glycan structure from LC-MS/MS data. It contains the CandyCrunch model, 
+> L19: The desktop app runs CandyCrunch on one or several Thermo and Waters .raw, SCIEX .wiff, Bruker and Agilent .d, mzML
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ecd127b6efe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `424cdf7a0178` · [字段定义](../../DATASET.md)*

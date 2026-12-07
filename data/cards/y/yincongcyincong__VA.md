@@ -1,16 +1,16 @@
 # yincongcyincong/VA
 
-⭐ 48 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
+⭐ 48 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/yincongcyincong/VA) · 组织维护 · 中文 README
 
-**让 Agent 会话通过桌面 3D 角色语音互动的应用**
+**给本地 AI agent 会话加上可语音交互的 3D 桌面虚拟形象**
 
-VA 是一款 macOS/Windows 开源桌面应用，把 Codex、Claude Code、DeepSeek Harness 等本地 Agent 会话绑定到悬浮 3D 角色：麦克风输入消息，角色以字幕和朗读呈现回复，并可播放动作。支持导入 PMX/VRM/GLB/FBX/OBJ 模型、自定义动作与表情、复刻音色（ZipVoice/GPT-SoVITS/CosyVoice2 等），提供 CLI 与 MCP 工具（va_start/va_photo 等）供智能体操控角色与拍照，还可接入 AstrBot/OpenClaw 在桌面展示机器人频道回复。发布页提供安装包；源码运行需 Node.js 22.12+。
+开源桌面应用（macOS/Windows），为已连接的 Codex、Claude Code 或 DeepSeek Harness 会话提供悬浮 3D 头像：麦克风对话、朗读回复、说话时附带动作与表情，支持口型同步。可自带 VRM 模型、本地克隆声音、自定义动作；agent 可通过 CLI 或 MCP 控制头像动作与拍照，并可经 AstrBot/OpenClaw 插件将回复展示到桌面并回传头像自拍。默认头像使用 Hunyuan3D 本地重建；macOS 部分功能依赖 Swift 辅助组件与特定系统版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ VA 是一款 macOS/Windows 开源桌面应用，把 Codex、Claude Code、DeepSe
 
 ## 能力要点
 
-- 绑定本地 Agent 会话，语音识别输入并朗读回复
-- 支持导入 PMX/VRM/GLB/glTF/FBX/OBJ 模型，含骨骼检测与预查
-- 提供 CLI 与 MCP 工具（va_doctor/va_photo/va_selfie 等）供智能体操控角色
-- 接入 AstrBot/OpenClaw 与豆包客户端，支持通话字幕与口型
+- 连接现有 Codex/Claude Code/DeepSeek Harness 会话，语音输入并朗读回复
+- VRM 模型支持骨骼动画、口型同步与表情，可更换第三方模型
+- CLI 与 MCP 工具（va_act/va_say/va_photo 等）供 agent 控制头像
+- 提供 AstrBot 与 OpenClaw 插件，支持频道消息展示与头像自拍回传
 
 ## 适用场景
 
-- 让 Codex/Claude Code 会话以桌面 3D 角色形式与我语音对话
-- 导入自己的 VRM/PMX 模型当桌面助手并自定义动作
-- 让机器人把频道回复投到桌面角色旁并发回角色自拍
+- 给本地编程 agent 会话配一个能对话、会做动作的桌面 3D 形象
+- 通过 MCP 让 agent 拍摄头像自拍并发回聊天频道
+- 本地克隆声音并自定义虚拟形象的语气与动作
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: VA 是一款支持 macOS 和 Windows 的开源桌面应用，让 Codex、Claude Code 和 DeepSeek Harness 等 Agent 会话通过悬浮的 3D 角色与你互动。绑定已有会话后，你可以用麦克风发消息
-> L255: - **本地 Agent** 支持 Codex、Claude Code、DeepSeek Harness、OMP、Antigravity 或自定义 Agent。先选择 Agent 并保存工作目录，留空时使用 VA 启动目录。
-> L175: - **MCP 客户端**可添加名为 `va-desktop` 的本机 stdio 服务，命令填 `va`，参数填 `["mcp"]`。若客户端有独立 PATH，用 `va` 的绝对路径，或用 Node.js 绝对路径作为命令并
+> L5: VA is an open-source desktop app for macOS and Windows that gives your AI agent a floating 3D avatar. Connect an exi
+> L7: Bring your own 3D model, clone a voice locally, and customize actions and expressions. Agents can control the avatar
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `0eb5df51262f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6844f43c5978` · [字段定义](../../DATASET.md)*

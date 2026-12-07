@@ -1,16 +1,16 @@
 # madebyaris/native-cli-ai
 
-⭐ 212 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 组织维护 · 中文 README
+⭐ 212 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 个人维护
 
-**Rust 单二进制终端编码 Agent CLI：本地优先管理会话与子 Agent**
+**Rust 单二进制编码 agent CLI，可编排多 provider 与后台会话**
 
-nca 是一个 Rust 编写的终端优先编码 Agent CLI，以单个二进制分发。提供交互式 TUI、行式 REPL、一次性运行、后台分离会话（attach/status/logs）、JSON/NDJSON 输出、Unix-socket IPC，以及带 git worktree 隔离的子 Agent 与自主研究助手。默认使用 MiniMax 模型，可配置 Command Code、OpenAI、Anthropic、OpenRouter、DashScope 等提供方；内置工具加载、MCP 工具（stdio/HTTP）、多模态图片消息、长对话自动摘要与按提供方计价的成本统计。面向偏好终端工作流的开发者。
+以单个 Rust 二进制发布的编码 agent，提供全屏 TUI、行式 REPL、一次性任务与可后续 attach 的后台会话四种运行方式。会话以 JSON 与事件日志持久化，支持 resume、父子会话谱系和 git worktree 隔离子 agent；上下文按模型窗口自动压缩。通过 Agent Client Protocol 服务桌面客户端（Zed 等），并以 JSON/NDJSON 供脚本消费。内置文件、搜索、shell、web、MCP 工具，MiniMax 为默认 provider，也支持自定义端点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@ nca 是一个 Rust 编写的终端优先编码 Agent CLI，以单个二进制分
 
 ## 能力要点
 
-- 单二进制 Rust CLI，TUI/REPL/一次性运行/分离会话多种使用形态
-- 子 Agent 带显式父/子谱系与可选 git worktree 隔离
-- 多提供方接入：MiniMax 默认，支持 OpenAI/Anthropic/OpenRouter/DashScope/自定义端点
-- 原生多模态（文本+图片）消息、长对话自动摘要、按提供方价格的成本行与缓存命中率显示
+- 单 Rust 二进制，TUI/REPL/一次性/后台四种运行模式
+- 会话持久化：resume、父子谱系、git worktree 隔离子 agent
+- 内置工具与 MCP（stdio/HTTP），技能从 AGENTS.md 与项目目录发现
+- 通过 ACP 服务桌面客户端，支持流式回复、工具卡片与审批
 
 ## 适用场景
 
-- 在终端中运行编码任务并保留可恢复的会话与事件日志
-- 用子 Agent 在独立 git worktree 中并行处理任务
-- 用 raw 模式做多模型 A/B 对比与 prompt 测试
-- 通过 ACP 让 Zed 等 ACP 客户端把 nca 作为本地 agent 运行
+- 在终端中运行编码任务并稍后恢复或 attach 会话
+- 在 Zed 等桌面编辑器中以本地子进程方式接入 agent
+- 脚本中一次性调用 agent 并读取 JSON/NDJSON 输出
+- 用 worktree 隔离并行运行多个子 agent
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ nca 是一个 Rust 编写的终端优先编码 Agent CLI，以单个二进制分
 
 ## 证据(README 行号)
 
-> L5:  Rust-native coding agent. Single binary. Terminal-first.
-> L16: `nca` is a Rust-native coding CLI that ships as a single binary. It is built for local-first, terminal-first workfl
-> L96: - Uses MiniMax by default, with Command Code, OpenAI, Anthropic, OpenRouter, Alibaba DashScope, and custom endpoint
+> L15: `nca` is a coding agent that ships as one Rust binary. Run it in a full-screen TUI, a line REPL, a one-shot task, o
+> L22: - **Many providers:** MiniMax (default), Command Code, OpenAI, Anthropic, OpenRouter, Alibaba DashScope, and custom
+> L236: The built-in tools cover file editing, search, diffs, patches, shell, web access, `ask_question`, and `spawn_subag
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `b69005f1b9c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2a96ffd38702` · [字段定义](../../DATASET.md)*

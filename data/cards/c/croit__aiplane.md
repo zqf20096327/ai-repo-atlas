@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/croit/aiplane) · [官网](https://www.croit.io/solutions/aiplane) · 组织维护
 
-**自托管 AI 平台：面向组织的模型网关、工作区与 agent 运行时**
+**自托管企业 AI 网关与 agent 平台：接入模型、工具与数据**
 
-AIplane 是 croit 维护的自托管 AI 基础设施，组合三部分：员工可日常使用的对话工作区（持久会话、文件与版本化文档、语音/图像、个人记忆与技能）、多后端模型网关（OpenAI 兼容与 Anthropic Messages API、模型池、别名路由、健康检查与重试）、服务端 agent 执行（agent 构建器、测试发布、MCP 工具、审批人机回路、定时与 webhook 触发）。管理侧提供 OIDC 身份、组权限、作用域 token、配额与合规控制。需外部 OpenID Connect 身份提供商和 OpenAI 兼容模型服务，不含用户名密码登录和模型服务器。AGPL-3.0-only。
+面向企业的自托管 AI 基础设施平台，整合员工工作区、多提供商模型网关与业务 agent。网关侧提供 OpenAI 兼容 API 与 Anthropic Messages 格式、多后端池化、健康检查与自动路由、别名、配额与令牌管理；平台侧提供服务器端工具执行、MCP 集成、RAG 知识检索、记忆、浏览器控制扩展、agent 构建器、测试发布流程与审批收件箱；管理侧提供 OIDC 身份、按组权限、ISO 27001/TISAX/TLP 数据分级与 Prometheus 监控。依赖外部 OIDC 身份提供者与 OpenAI 兼容模型服务，自身不含模型服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ AIplane 是 croit 维护的自托管 AI 基础设施，组合三部分：员工�
 
 ## 能力要点
 
-- 多后端模型网关：模型池、别名路由、副本健康检查与故障重试
-- OpenAI 兼容与 Anthropic Messages API 供现有应用接入
-- 服务端 agent 执行：MCP 工具、审批流、定时/webhook 触发的个人 Dot
-- OIDC 身份、组权限、作用域 token 与配额管理
+- OpenAI 兼容与 Anthropic Messages 双格式网关，多后端池化、健康检查与自动路由
+- 服务器端 agent 执行：agent 构建器、测试套件、A2A/网站组件发布、人工审批收件箱
+- MCP 与技能集成、Git/WebDAV/Google Drive 知识检索、浏览器控制扩展
+- OIDC 身份、按组权限、令牌配额、ISO 27001/TISAX/TLP 数据分级
 
 ## 适用场景
 
-- 为组织统一接入多家模型后端并按策略路由
-- 让员工在带权限控制的对话工作区使用模型与公司知识
-- 构建、测试并发布带审批人机回路的业务 agent
-- 通过 /v1 API 让现有应用以 token 接入受控模型与工具
+- 企业统一接入托管与自托管模型并按成本/质量路由请求
+- 为现有应用提供受治理的 OpenAI 兼容 API 与工具调用
+- 构建内部业务 agent 并接入公司文档知识库
+- 按数据分级与配额管控员工和应用的模型访问
 
 ## 场景标签
 
-`模型网关` `Agent 框架` · 领域:Agent 开发
+`模型网关` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: ## Your organization's AI workspace, gateway and agent platform.
 > L38: - 🔀 **One model gateway across providers.** Connect hosted and self-hosted
-> L171: Use the `/v1` API to connect existing software. AIplane supports OpenAI chat
+> L47: - 🔌 **Familiar APIs for existing clients.** Connect OpenAI-compatible chat,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `25bca5aa73ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7d07301e74e3` · [字段定义](../../DATASET.md)*

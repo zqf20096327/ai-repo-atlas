@@ -1,10 +1,10 @@
 # catex-lab/opc-agent
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/catex-lab/opc-agent) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/catex-lab/opc-agent) · 组织维护 · 中文 README
 
-**把本机多个 AI Agent CLI 收进 IM 界面的桌面编排应用**
+**把本机已装的多个 AI Agent CLI 收进 IM 界面的桌面应用**
 
-Electron + TypeScript 桌面应用，把本机已安装的 Agent CLI（Claude Code、Codex、Cursor 等白名单内 13 条）当作通讯录联系人，支持单聊、拉群分派任务。接入走三条通道：写死命令名白名单的 CLI 探测、厂商官方 SDK 直连（WorkBuddy/Claude Code/Codex）、ACP 协议（Hermes/DeepSeek Harness）。提供全局审批权限门、CLI 通道危险命令拦截、四层记忆、跨 Agent 历史检索、执行轨迹与断线续传。应用本身不含模型，需本机至少装一个 Agent CLI；安装包未做代码签名。
+Electron + TypeScript 桌面应用，将本机安装的各类 Agent CLI 当作通讯录联系人管理：支持单聊与群聊分派任务、执行轨迹逐条可查、文件改动行级 diff、全局权限审批中心与断线续传。接入以写死白名单为准，经厂商 SDK 直连与 ACP 两类通道探测 CLI，应用本身不含模型。要求 Node.js 22+ 且本机至少装一个 Agent CLI，数据全部落在本地目录，不收集遥测。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Electron + TypeScript 桌面应用，把本机已安装的 Agent CLI（Claude Co
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 13 条内置 Agent 白名单接入：CLI 探测、SDK 直连与 ACP 三条通道
-- 权限门：全局审批中心，CLI 通道内置 23 类危险命令拦截，越权需人工放行
-- 跨 Agent 知识库按会话/工作区/项目/全部范围检索历史，来源卡回溯原对话
-- 执行轨迹逐条可查，文件改动行级 diff，断线按 seq 续传
+- 多 Agent 单聊/群聊编排，统一事件协议与块模型
+- 权限门禁：23 类危险命令拦截，越权操作须人工放行
+- 跨 Agent 知识库按会话/工作区/项目/全部范围检索历史会话
+- 数据落本地、代码中不存在遥测模块
 
 ## 适用场景
 
-- 在同一个界面里管理本机多个 Agent CLI 的会话
-- 把几个 Agent 拉群协作，按人分派任务
-- 需要审批拦截 Agent 高危命令的开发工作流
+- 同时使用多个 Agent CLI 时在统一界面分派与接力任务
+- 对 Agent 的文件改动与工具调用做逐条审查
+- 给 Agent 操作设置人工审批的权限门
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Electron + TypeScript 桌面应用，把本机已安装的 Agent CLI（Claude Co
 ## 证据(README 行号)
 
 > L9: 本机多 Agent 团队协作桌面应用 —— 把本机安装的各类 Agent 当作通讯录里的联系人，可以单聊，也可以拉群分派任务。
-> L19: OPC Agent 把它们收进一个 IM 界面：通讯录里每个 Agent 是一个联系人，左边选人、右边干活，需要协作时把几个拉进一个群，任务按人分派。Agent 的读取、执行、搜索过程折叠成一行，点开是全部细节。
+> L55: 接入以**写死的白名单**为准，不做自由发现：CLI 探测只认定义里写死的命令名，在 `PATH` 与各自约定目录里查找；另有官方 SDK 直连（WorkBuddy / Claude Code / Codex）与 ACP（Herm
 > L66: 2. **本机至少装一个 Agent CLI**。这个应用本身不含任何模型，它只是把你自己装好的 Agent 收进一个界面。一个 CLI 都没装的话，打开会是空通讯录。
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b9b0bada9304` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `39f1bf0f3635` · [字段定义](../../DATASET.md)*

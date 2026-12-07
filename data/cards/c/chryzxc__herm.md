@@ -2,9 +2,9 @@
 
 ⭐ 62 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**给 Hermes Agent 的原生 macOS 伴侣客户端，状态驻留刘海**
+**macOS 原生 Hermes Agent 客户端与 agent 开发环境前端**
 
-以 Swift 6/SwiftUI 编写的 macOS 14+ 原生应用，作为 Hermes Agent 的非官方社区前端：刘海边缘显示会话活动、provider 配额与待审批请求，支持刘海快捷回复、连续语音模式（含打断与字幕）、完整工作区（聊天、文件预览、Git diff 审查、Kanban 看板、Bot 管理）。Agent 执行与会话历史保留在本地已安装的 Hermes 运行时，Herm 仅提供原生界面。通过 git clone 与 swift run 运行，功能为 Hermes 能力子集。
+面向 macOS 的 SwiftUI/AppKit 原生应用，作为 Hermes Agent 的前端：在刘海/侧边 notch 显示会话状态、审批请求与提供商额度，支持从 notch 快速发消息与回复指定会话。提供连续语音模式、共享 Chromium 浏览器中观看/接管 agent 浏览、iOS 模拟器与 Android 模拟器标签页、Kanban 任务板、生成式 UI（表格/图表/表单/沙盒 HTML）与文件 diff 审查。Agent 执行与会话历史保留在 Hermes 运行时，Herm 仅提供原生界面，为非官方社区项目。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 刘海边缘的会话状态、配额预览与快捷回复
-- 连续 Voice mode：语音回复、打断、字幕
-- Kanban 看板、Bot 选择器与 agent 协作地图
-- 共享 agentic Chromium 浏览器与 iOS/Android 模拟器标签页
+- 刘海/侧边 notch 常驻显示会话活动、审批请求与提供商额度
+- 连续语音模式：语音回复、可打断、字幕与语音舞台
+- 与 Hermes 共享的 agentic Chromium 浏览器，含实时光标与元素标注
+- 生成式 UI：原生表格、图表、表单及沙盒离线 HTML 应用
 
 ## 适用场景
 
-- 在 macOS 上同时看管多个 agent 会话的进度与配额
-- 通过通知栏或 Touch ID 快速审批 agent 的危险操作请求
-- 用语音与 agent 实时对话并随时检查其文件改动
+- 在 macOS 上查看和审批 Hermes Agent 的运行请求
+- 与 agent 共享浏览器并实时点评、接回页面继续研究
+- 通过 Kanban 板和 bot 列表管理多 agent 任务团队
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` `编码 Agent` · 领域:编码与开发
+`多智能体` `聊天机器人` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L42: Herm is a **frontend for Hermes**. Agent execution and session history stay with Hermes. Herm connects to the runti
-> L10: **A native macOS companion for Hermes Agent, always within reach.**
+> L10: **Herm is a native macOS companion for Hermes Agent and an agent development environment (ADE).**
+> L48: Herm is a **frontend for Hermes**. Agent execution and session history stay with Hermes. Herm connects to the runti
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b87bbd2f33e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5d8ef0d6a8c8` · [字段定义](../../DATASET.md)*

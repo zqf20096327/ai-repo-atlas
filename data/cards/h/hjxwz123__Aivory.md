@@ -2,9 +2,9 @@
 
 ⭐ 117 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护
 
-**自托管 AI 工作区：个人与团队的对话/研究/知识平台**
+**自托管 AI 工作区：对话、研究、知识库与团队协作一站管理**
 
-自托管的 AI 工作空间，将对话、研究、创作与共享知识整合到一处：可为不同任务选用不同模型，网页与文档检索、持续追问的 Deep Research 流程，将结果生成代码/图片/报告/表格/演示文稿；支持从团队文档建库并引用来源；提供个人与团队工作区隔离，以及模型服务配置、成员权限、用量与费用审查、备份恢复等管理功能。部署依赖 Docker 24+ 与 Docker Compose，全量档用 PostgreSQL/Redis，个人档用 SQLite。
+面向个人与团队的自托管 AI 工作区，将对话、研究、创作与共享知识整合在一起：支持按任务选用不同模型、按项目组织讨论、基于团队文档构建知识库并在对话中引用带出处的段落，提供个人/团队双工作区与管理面板（模型服务配置、成员权限、用量限制、活动与成本查看、备份迁移）。部署需 Docker 24 及以上与 Docker Compose 插件，提供个人版（单 SQLite）与团队版两种 profile，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多步工具调用与持久化 Python 沙箱
-- RAG 知识库：从团队文档建库并在对话中引用来源
-- 个人与团队工作区隔离及成员/用量/费用管理
-- 支持 Claude、GPT、Gemini 及任何 OpenAI 兼容服务
+- 多步工具调用、持久化 Python 沙箱、RAG 与 Deep Research 能力
+- 个人与团队工作区分离，支持成员邀请与共享协作
+- 管理面板集中配置模型服务、成员权限、用量限制与成本查看
+- 个人版使用单一 SQLite 数据库，数据存于 DATA_DIR
 
 ## 适用场景
 
-- 团队自托管部署统一的 AI 工作入口，数据留在自己服务器
-- 从检索、读网页/文档到产出报告/表格/演示文稿的完整研究流程
-- 将团队常用文档建为知识库供反复复用
+- 自建一个数据和模型选择可控的 AI 对话与研究平台
+- 团队共享文档知识库并在对话中引用来源
+- 在同一工作流内完成信息检索并生成报告/表格/演示文稿
+- 个人服务器单实例部署，与团队部署区分配置
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
+`RAG` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: Aivory is a self-hosted AI workspace for individuals and teams. It brings conversations, research, creation, and sha
-> L13: Aivory gives people one place to work with the AI services they choose. Conversations, files, research, and team pr
-> L36: Deploy with Docker 24 or later and the Docker Compose plugin. Choose the personal profile for an individual server 
+> L16: - **Research and creation:** Search for information, review web pages and documents, and ask follow-up questions in
+> L55: The OpenAI-compatible endpoint A2Agent was tested with `deepseek-v4-flash` using Chat Completions, including stream
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a0ce9d14cd78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9a8d4abe7f89` · [字段定义](../../DATASET.md)*

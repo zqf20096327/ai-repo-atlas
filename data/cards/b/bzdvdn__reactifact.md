@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
 
-**给 Python 开发者的类型化响应式 agent 运行时：以 artifact 为状态、可审计可重放**
+**Python 反应式 agent 运行时：以类型化 artifact 为状态，内置可审计回放**
 
-一个 Python 库形式的 agent 运行时（3 个核心依赖，无需 API key，可离线运行）：开发者声明类型化的 artifact 与 step，运行时根据已有 artifact 状态推导执行路径，无需手绘状态图。每个派生 artifact 链接到其输入，answer 携带 context hash，运行可确定性重放。契约、场景测试、数据集评测、trace 与重放内建于同一运行时；同一 pipeline 可作为库、CLI、HTTP 服务、daemon 或 MCP 工具运行。不含托管平台、分布式任务队列或预构建 agent 市场。
+Python 库形式的 agent 运行时：用户声明类型化 artifact 与 @step，运行时依据状态推导执行路径，无需手工连线图。每个派生 artifact 记录来源与 context hash，支持确定性 replay。契约校验、场景测试、数据集 eval、trace 与回放内置同一运行时；CLI 提供 check、trace、demo 等命令。同一 pipeline 可作为库、CLI、HTTP 服务、daemon 或 MCP 工具运行；核心仅 3 个依赖（pydantic、httpx、python-dotenv），Python 3.11+，测试与 demo 不需 API key。定位非托管平台、非分布式任务队列。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 类型化 artifact 为状态，运行时自动推导执行路径，无需画图
-- 每个派生 artifact 带出处链接，运行确定性重放并输出相同 context hash
-- 契约、场景、数据集评测、trace、重放内建于单一运行时
-- 同一 pipeline 四种运行面：CLI / HTTP(SSE/OpenAPI) / daemon / MCP
+- 类型化、版本化 artifact 驱动执行，runtime 自动推导路径，无需 StateGraph 连线
+- 每次运行可确定性 replay，答案携带 context hash 与 provenance 链接
+- 契约、场景、eval、trace、回放内置同一运行时
+- 同一 pipeline 提供 CLI/HTTP/daemon/MCP 四种运行面
 
 ## 适用场景
 
-- 构建跨多来源的知识助手，答案引用来源且可复现
-- 编排不符合单一固定图的多步 agent（检索、验证、计算、审批）
-- 为 agent 应用建立审计与回归门禁，纳入 CI 单条命令
+- 跨多来源（文档、表格、网页）的知识助手，答案引用来源且可复现
+- 多步骤 agent 组合搜索、验证、计算、人工审批等能力
+- 团队需要审计与回归门禁的 agent 交付流程
 
 ## 场景标签
 
-`Agent 框架` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`Agent 框架` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `b3e46f5e65d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `a1e4099782ea` · [字段定义](../../DATASET.md)*

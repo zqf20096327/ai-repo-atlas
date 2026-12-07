@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · [官网](https://srv.jaedyn.me/strix-halo-engine-optimization/index.html) · 个人维护
 
-**在 AMD Strix Halo 上运行 EXL3/FP8 模型的推理引擎**
+**在 AMD Strix Halo 上运行 EXL3/FP8 大模型的推理引擎**
 
-面向 AMD Ryzen AI Max+ 395（gfx1151）单机环境的 LLM 推理引擎，提供 EXL3 与 FP8 模型的运行时，支持投机解码、内存与 SSD 分层的多轮对话 KV 缓存、最高 1M 上下文（长上下文经 YaRN 扩展），并暴露 OpenAI 兼容 API（流式、工具调用、视觉）。通过一条 curl 安装命令或源码编译部署，内置 setup 检查、服务管理与回滚更新。README 声明其为研究软件、仅支持单一 GPU 架构、非生产服务；服务器默认仅监听 127.0.0.1、无密钥无 TLS，公网地址需设置密钥。
+面向 AMD Strix Halo（Ryzen AI Max+ 395, gfx1151）单机环境的本地推理引擎：以自定义 C++20 ROCm/HIP 内核运行 EXL3 与 FP8 量化模型（Qwen4-35B-A3B、Qwen3.8-Flash-Next），提供精确投机解码、内存与 SSD 分层的对话 KV 缓存，以及 OpenAI 兼容 API（流式、工具调用、视觉）。通过 install.sh 一键安装或从源码构建，`./crucible` 负责 setup、服务、回滚与卸载。README 声明其为一个 GPU 架构的研究软件，非生产服务。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 自定义 C++20 ROCm/HIP 内核运行 EXL3 与 FP8 模型
-- 精确投机解码（Flash-Next 位精确；Qwen4 greedy 32/32）
-- 内存与 SSD 分层对话缓存，重启后多轮会话快速恢复
-- OpenAI 兼容 API，支持流式、工具调用、推理强度与视觉，最多 8 会话
+- 精确投机解码（Flash-Next 位精确；Qwen4 贪心 32/32）
+- 分层内存与 SSD 对话缓存，重启后快速恢复多轮会话
+- OpenAI 兼容 API，支持流式、工具调用、推理努力与视觉
 
 ## 适用场景
 
-- 在 Strix Halo APU 上本地部署大上下文对话模型
-- 通过 OpenAI 兼容接口接入本地 LLM
-- 多会话长上下文推理与多轮会话缓存恢复
+- 在 128GB 内存的 Strix Halo 机器上本地运行大模型
+- 提供 OpenAI 兼容 API 供本地客户端调用
+- 需要长上下文（至 1M token）的本地推理部署
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: An inference engine for EXL3 and FP8 models on AMD Strix Halo (Ryzen AI Max+ 395, 128 GB).
-> L4: It serves Qwen4-35B-A3B and Qwen3.8-Flash-Next with speculative decoding (exact on Flash-Next) and a memory and SSD 
 > L113: - OpenAI-compatible API with streaming, tool calls, reasoning effort, and vision, up to 8 sessions.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `94a84f92c3af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `14ae36439e86` · [字段定义](../../DATASET.md)*

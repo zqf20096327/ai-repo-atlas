@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
 
-**面向企业与开发者的 CRAG 检索增强问答系统**
+**基于 LangGraph 的 CRAG 纠正式 RAG 问答系统工程实现**
 
-基于 LangGraph 1.x 状态机实现 CRAG（Corrective RAG）流程：检索→证据评估→生成→校验，证据不足时改写查询重检索，答案缺陷时带反馈重生成。检索采用 BGE-M3 dense 与 Qdrant 原生 BM25 加权 RRF 混合召回，BGE-Reranker-v2-M3 Cross-Encoder 精排；自带 golden 消融基线、异模型 judge 评分、不可答负样本诚实降级率与断点续跑评测执行器。提供 JWT 鉴权与知识库隔离、FastAPI+SSE 流式接口及 MCP Server。
+以 LangGraph 1.x 状态机实现的 CRAG 问答系统：检索→证据评估→生成→校验的自纠闭环，证据不足时改写查询重检索，答案缺陷时带反馈重生成。检索采用 BGE-M3 dense 与 Qdrant 原生 BM25 加权 RRF 融合，Cross-Encoder 精排。自带 golden 消融基线、独立异模型 judge 评分、不可答负样本诚实降级率与断点续跑评测执行器。面向企业知识库问答与 RAG 架构二次开发，提供 Docker 全栈部署、JWT 鉴权、用户级知识库隔离与 MCP server 接入。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CRAG 自纠状态机：改写重检索、反馈重生成、rerank 分数阈值拒答校准
-- 混合检索消融：BGE-M3 dense + BM25 sparse（RRF）+ Cross-Encoder 精排，权重扫参结论入档
-- 评测基建：62问×48文档 golden 基线、独立异模型 judge、不可答诚实降级率、断点续跑与坏窗口熔断
-- MCP Server 提供 kb_list/kb_search/kb_ask 三工具，可接入 Claude Code / Cursor
+- CRAG 自纠状态机：查询改写重检索 + 反馈重生成 + 阈值拒答校准
+- BGE-M3 dense + BM25 sparse 加权 RRF 混合检索与 Cross-Encoder 精排
+- 评测基线：消融对照、独立异模型 judge、诚实降级率、分块断点续跑
+- MCP server 提供三个工具，可被 Claude Code / Cursor 作为知识后端调用
 
 ## 适用场景
 
-- 搭建企业知识库问答并保留引用溯源
+- 搭建可量化回归的企业知识库问答系统
 - 学习或二次开发 CRAG / Agentic RAG 架构
-- 对检索与生成链路改动做可量化回归评测
-- 把私有知识库作为 MCP 工具接入 Claude Code / Cursor
+- 对检索生成链路改动做消融评测对比
+- 把知识库检索接入 Claude Code / Cursor 作为 MCP 工具
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L20: DeepRAG 是一个**检索增强生成（RAG / Retrieval-Augmented Generation）**问答系统的完整工程实现，核心是 **CRAG（Corrective RAG，纠正式检索增强生成）**状态机：检索
-> L22: 区别于大多数 RAG demo 项目，DeepRAG 把**评测当作一等公民**：自带 golden 消融基线、独立异模型 judge 评分、不可答负样本诚实降级率、分块断点续跑的评测执行器——每次改动检索/生成链路都能量化"变好
-> L24: > 适合场景：企业知识库问答、RAG 架构学习/二次开发、需要**可量化、可回归**的检索增强系统工程实践。
+> L28: DeepRAG is a production-style **Agentic RAG** system implementing **CRAG (Corrective Retrieval-Augmented Generation
+> L32: - **Multi-user KB isolation**: forced JWT auth (fails fast without `JWT_SECRET`), login/register rate limiting, KB 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0d778f10e97a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c926d20f991f` · [字段定义](../../DATASET.md)*

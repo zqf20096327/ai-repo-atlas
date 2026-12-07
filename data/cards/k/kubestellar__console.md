@@ -2,9 +2,9 @@
 
 ⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kubestellar/console) · [官网](https://console.kubestellar.io) · 组织维护
 
-**多集群 Kubernetes 管理仪表盘，带可选 AI 辅助**
+**Kubernetes 多集群管理控制台，为开发者提供引导式安装任务与 AI 辅助**
 
-面向多集群 Kubernetes 运维的 Web 仪表盘，提供 250+ CNCF 项目的引导式安装任务（missions）、集群管理与可观测性卡片。可通过 console-marketplace 扩展社区仪表盘、卡片预设与主题。本地自托管时由 kc-agent（本地 HTTP/WS 守护进程）桥接 kubeconfig 上下文与 AI 提供商；AI 用于自适应卡片建议与任务帮助，为可选功能（BYOK，仅自托管可用），未配置 AI 密钥时 UI、missions 与仪表盘照常工作。支持托管演示（内置演示数据）、start.sh 预编译二进制安装、deploy.sh 部署进集群及 GitHub OAuth 登录。
+面向 Kubernetes 运维的 AI 多集群 dashboard，内置覆盖 250+ CNCF 项目的引导式安装任务（missions）。提供托管演示版（无需安装）与自托管两种方式：自托管通过 start.sh 下载预构建二进制运行，或用 deploy.sh 部署到集群；kc-agent 作为本地 HTTP/WS 守护进程桥接浏览器与 kubeconfig 上下文及 AI 提供商。AI 功能（自适应卡片建议、任务帮助）为可选项，需自托管并配置自带密钥（BYOK）。支持 GitHub OAuth 登录与 Marketplace 社区扩展。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 250+ CNCF 项目的引导式安装任务
-- kc-agent 桥接本地 kubeconfig 上下文与 AI 提供商
-- console-marketplace 社区仪表盘/卡片/主题扩展
-- 无需安装的托管演示环境（console.kubestellar.io）
+- 覆盖 250+ CNCF 项目的引导式安装任务
+- kc-agent 本地守护进程桥接 kubeconfig 上下文与 AI 提供商
+- 提供托管演示版，无需集群与安装即可浏览
+- Marketplace 提供社区 dashboard、卡片预设与主题
 
 ## 适用场景
 
-- 在单一界面查看和操作多个 Kubernetes 集群
-- 按引导任务安装 CNCF 生态项目
-- 为 Kubernetes 运维仪表盘添加 AI 卡片建议
-- 以社区主题与卡片预设定制运维看板
+- 在一个控制台查看和操作多个 Kubernetes 集群
+- 按引导任务安装 CNCF 项目
+- 自托管后用自带 API key 获得 AI 卡片建议与任务帮助
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `4f476409f0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b677d27e2ec1` · [字段定义](../../DATASET.md)*

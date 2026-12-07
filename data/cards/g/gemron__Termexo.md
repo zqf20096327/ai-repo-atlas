@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 124 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
+⭐ 124 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**本地工作台：让一个 AI 通过 MCP 操作六个编码代理终端**
+**用一个 AI 通过 MCP 操控本地多个编码 Agent 的桌面工作台**
 
-基于 Tauri 2 与 Angular 22 的桌面工作台，运行于 Windows/macOS/Linux。它把 Claude Code、Codex、OpenCode、Pi Agent、Grok Build、Antigravity 六个编码代理 CLI 组织进真实 PTY 终端与工作区，通过本地 MCP 服务器让已连接的 AI 查找终端、发送提示、提交并读取回复；提供悬浮 HUD 状态监控、原生会话恢复、任务看板、交接包，以及经自建 relay/局域网/VPN 的手机重连。Termexo 不含模型订阅，需自行安装代理 CLI 与模型访问。MIT 许可，无需账号。
+基于 Tauri 2 与 Angular 22 的本地优先桌面工作台，运行在 Windows/macOS/Linux 的真实 PTY 终端中管理 Claude Code、Codex、OpenCode、Pi Agent、Grok Build、Antigravity 六种编码 Agent。通过本地 MCP 服务器让已连接的 AI 查找终端、发送提示、提交并读取回复；提供工作区组织、悬浮 HUD 状态视图、原生会话恢复、任务看板，以及经自托管 relay/局域网/VPN 的手机重连。MCP 与远程访问默认关闭；不含模型订阅，需自行安装 Agent CLI 与模型访问。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地 MCP 服务器：AI 可查找终端、发送提示、读取实际回复
-- 六个编码代理真实终端并排运行，工作区与任务看板组织
-- 悬浮 HUD 显示运行中代理、token 用量与待审批提醒
-- 自建 HTTPS relay 或局域网/VPN 从手机重连，AES-256-GCM 加密会话
+- 本地 MCP 服务器让 AI 查找终端、发送提示、提交并读取实际回复
+- 六种 Agent 真实终端并排运行，按项目分组为工作区
+- 悬浮 HUD 显示运行中的 Agent、token 用量与通知
+- 自托管 relay/可信局域网/VPN 从手机重连，会话帧使用 AES-256-GCM 加密
 
 ## 适用场景
 
-- 同时跑多个编码代理任务，集中查看哪个在等待我审批
-- 让一个 AI 代替我向另一个代理的终端发指令并读取结果
-- 离开电脑后用手机查看任务进度、回应审批
+- 同时跑多个编码 Agent 任务时集中查看谁在等待输入或审批
+- 让一个 AI 自动向另一个 Agent 的终端发送指令并读取结果
+- 离开工位时用手机检查进度、答复审批、继续下达指令
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L34: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
-> L38: All six agents run in real terminals on your PC. Termexo also organizes projects into workspaces, resumes native se
+> L60: With several AI coding tools running, you spend time sending requests, checking progress, and copying replies betwe
 > L97: Install and configure your chosen agent CLI and model access; Termexo does not include a model subscription.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `77974ac2a06a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1ade1c31391a` · [字段定义](../../DATASET.md)*

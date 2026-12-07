@@ -2,9 +2,9 @@
 
 ⭐ 48 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/obra/edition) · 个人维护
 
-**自托管 RSS/Atom 阅读器：AI 聚类新闻故事并生成中立简报**
+**自托管 RSS/Atom 阅读器：聚合同一事件为中性简报**
 
-单用户自托管的 RSS/Atom 阅读器，定位为注意力防火墙。核心机制：将同一事件的多源报道聚类为一张故事卡并生成中立多源简报；支持自动发现主题和用自然语言 prompt 定义主题流；基于阅读反馈做排序升降但不隐藏时间线。技术栈为单个 Go 二进制加内嵌 React/TypeScript 前端，后端 PostgreSQL 17 + pgvector。AI 功能通过 LunaRoute 网关调用 embedding、决策和生成模型，未配置 API key 时 AI 任务暂停、基础阅读功能仍可用。提供 Docker Compose 部署和 FreshRSS 数据迁移。
+面向重度订阅用户的单用户自托管 RSS/Atom 阅读器，将多个来源对同一事件的报道聚类为带引用的中性故事简报，按早/午/晚生成日期化 Front Page，支持自定义提示词驱动的主题流、More/Less 亲和排序、内置稍后读、Readability 全文提取与离线 PWA 同步。技术上是单个静态 Go 二进制加内嵌 React 前端，数据存于单文件 SQLite（WAL + FTS5 + 进程内向量索引）。AI 功能需配置 LunaRoute 网关 API key，未设置时 AI 任务暂停、订阅阅读仍可用。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多源报道聚类为故事卡并生成中立简报
-- 自然语言 prompt 定义主题流并持续分类新文章
-- pgvector 支持多维度 embedding，阅读反馈驱动排序
-- FreshRSS SQLite 数据库一键迁移（含已读状态与收藏）
+- 多来源报道聚合成带引用的中性故事简报，支持语义检索 Previous Coverage
+- 自定义主题流：用名称加聚类提示词创建，保存前可预览匹配帖子
+- 单个静态 Go 二进制 + 单文件 SQLite，无外部数据库服务器
+- 支持 OPML 导入导出与 FreshRSS SQLite 历史完整迁移
 
 ## 适用场景
 
-- 自托管聚合多来源新闻并减少重复阅读
-- 按自定义主题流追踪感兴趣的内容方向
-- 从 FreshRSS 迁移多年订阅和历史文章
+- 聚合大量订阅源，把重复报道压成一条简报来读
+- 按自定义主题（如某公司/产品）追踪跨源报道
+- 在手机离线阅读订阅内容
+- 从 FreshRSS 迁移现有订阅与已读状态
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`语义搜索` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: Edition is a fast, self-hosted, single-user RSS and Atom feed reader designed as an attention firewall. It groups co
-> L47: - **AI pipeline:** Uses LunaRoute (`https://gw.lunaroute.com/v1`) for embeddings (`/v1/embeddings`), fast calibrate
+> L3: Edition is a fast, self-hosted, single-user RSS and Atom feed reader built to make heavy subscription lists calm and
+> L55: - **AI pipeline:** Uses LunaRoute (`https://gw.lunaroute.com/v1`) for embeddings (`/v1/embeddings`), fast calibrate
+> L61: An agent can follow `llms.txt` on your behalf. Feed reading and Read It Later work without a LunaRoute key. Add one
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `73e8f289caef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0d7f477185ff` · [字段定义](../../DATASET.md)*

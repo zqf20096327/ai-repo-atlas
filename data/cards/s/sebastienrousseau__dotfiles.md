@@ -2,9 +2,9 @@
 
 ⭐ 85 · Shell · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/sebastienrousseau/dotfiles) · [官网](https://doc.dotfiles.io/) · 个人维护
 
-**给开发者的 chezmoi 跨平台 dotfiles 管理与 AI CLI 工作流框架**
+**面向开发者的跨平台 dotfiles 管理框架，集成 AI CLI 与 MCP 审计**
 
-基于 chezmoi 的声明式 dotfiles 仓库与 `dot` CLI 框架，覆盖多 shell（zsh/bash/fish/nushell/PowerShell）、壁纸驱动的终端主题（CIELAB K-Means 取色、296 个生成主题）、age/SOPS 加密密钥、SSH 多机 fleet apply、自修复与亚秒级启动预算（CI 强制 Linux 150ms/macOS 200ms）。AI 部分：`dot ai` Bubble Tea 驾驶舱管理多个 agent CLI、只读 MCP 服务器（JSON-RPC 2.0 四工具）、MCP 白名单策略审计与 A2A agent card。安装走 SHA-256 校验脚本，另提供 Homebrew/AUR/Scoop/npm/源码途径。
+基于 chezmoi 的声明式 dotfiles 仓库，以 `dot` 命令为入口，提供壁纸驱动的终端主题（CIELAB K-Means 从壁纸提取配色）、加密密钥管理（age/SOPS/Keychain）、多节点 fleet 管理、自愈诊断与亚秒级启动。AI 相关部分包括管理 Claude/Codex/Copilot/Aider 等 CLI 工具的 Bubble Tea 界面、MCP 服务器与策略审计、agent 上下文生成。支持 Homebrew/AUR/Scoop/Nix/npm/源码安装，要求 bash 5.0 与 chezmoi 2.74.1 以上。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 壁纸取色生成 296 个主题，WCAG AAA，随 OS 外观切换
-- dot ai 驾驶舱统一安装/运行/对话/计量多个 agent CLI
-- 只读 MCP 服务器与 mcp-policy 白名单审计
-- fleet SSH 多节点管理、漂移检测与 SLSA L3 供应链验证
+- `dot ai` 界面统一安装、运行、对话与计费统计 Claude、Codex、Copilot、Aider、OpenCode 等 CLI
+- `dot mcp` 对 MCP 服务器做策略/注册表审计，内置 Go stdio MCP server 提供四个只读工具
+- 壁纸驱动主题：CIELAB K-Means 提取配色，296 个生成主题，WCAG AAA
+- fleet 管理：SSH 多节点状态、漂移检测与 `dot fleet apply`
 
 ## 适用场景
 
-- 用 chezmoi 统一管理 macOS/Linux/WSL/Windows 的开发机配置
-- 在一个界面里管理 Claude Code/Codex/Aider 等 AI CLI 工具
-- 通过 SSH 对多台工作站批量应用配置并检测漂移
+- 在多台 macOS/Linux/WSL 机器上统一管理 shell 配置与工具链
+- 从一个界面安装和运行多个 AI 编码 CLI 并查看用量
+- 在让 agent 接触工作站前先审计 MCP 服务器白名单
+- 通过 SSH 对多台主机批量应用配置
 
 ## 场景标签
 
- · 领域:开发者工具/开发环境配置
+ · 领域:开发者工具/dotfiles 管理
 
 ## 证据(README 行号)
 
 > L91: |**`dot`** (`bin/dot` + `lib/dot`)|Bash dispatcher and shared library — lifecycle, diagnostics, themes, secrets, fl
-> L93: |**`dot-ai-tui`** (`defaults/dot_local/share/dot-ai-tui`)|Go Bubble Tea cockpit behind `dot ai`|Install, run, chat 
-> L175: |AI and MCP native|Agent profiles (`dot agent mode`), MCP policy and registry audit (`dot mcp`), agent card, check
+> L94: |**`dot mcp`** (`docs/security/MCP_POLICY.md`)|MCP policy, supply-chain, and registry audit over `mcp-policy.json` 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `71088d4ba82b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `99de3736d487` · [字段定义](../../DATASET.md)*

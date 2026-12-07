@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · 推送 2026-12-04 · [GitHub](https://github.com/desplega-ai/ai-toolbox) · [官网](https://desplega.ai) · 组织维护
 
-**面向 Claude Code 的 AI 开发工具与插件 monorepo（17 个子工具）**
+**面向 agent 开发者的 AI 开发工具与 Claude Code 插件集合**
 
-desplega.ai 维护的 monorepo，收录 17 个独立子工具，围绕 Claude Code 使用场景：会话通知、菜单栏成本追踪、用量与成本分析 CLI、AI 与人工代码贡献统计、多 agent 协调插件、Git worktree 管理等；另有与 AI 关联较弱的知识管理、发票抓取、截图服务等通用工具。插件通过 Claude Code 的 marketplace 命令安装（desplega/agent-swarm/wts/brain/file-review/remarkable），Python 工具用 uvx、TypeScript 工具用 npm 全局安装。各工具独立维护，需查看各自 README 了解具体配置。
+desplega.ai 维护的 monorepo，含 18 个独立工具：跟踪 AI 与人类代码贡献的 ai-tracker、带语义搜索的个人知识管理 brain、Claude Code 通知/菜单栏费用追踪等周边工具、用量分析 SDK cc-what、URL 截图服务等；另提供两个 Claude Code 插件（base 研究规划实现流程、file-review 行内评论），通过 plugin marketplace 或 claude 命令安装。各工具独立 README，Python 用 uv/uvx，TypeScript 用 bun/pnpm。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ desplega.ai 维护的 monorepo，收录 17 个独立子工具，围绕 Claude Co
 
 ## 能力要点
 
-- 17 个独立子工具，覆盖 Claude Code 的用量分析、成本追踪、会话通知等
-- 6 个可通过 Claude Code plugin marketplace 安装的插件（含多 agent 协调、Git worktree 管理）
-- ai-tracker 追踪 AI 与人工代码贡献占比（Python/SQLite）
-- cc-what 提供 Claude Code 用量与按模型成本统计的 CLI/SDK
+- 18 个独立子目录工具，各自带 README
+- Claude Code 插件市场一键安装（desplega 与 file-review）
+- cc-what 提供 Claude Code 用量、每日统计与按模型成本分解
+- brain 提供语义搜索的笔记管理
 
 ## 适用场景
 
-- 统计分析 Claude Code 的使用量与 token 成本
-- 为 Claude Code 安装研究/规划/实现等工作流插件
-- 追踪代码库中 AI 与人工贡献的比例
+- 统计仓库中 AI 与人类的代码贡献占比
+- 分析个人 Claude Code 用量与成本
+- 在 Claude Code 中加入研究-规划-实现的插件流程
+- 本地语义搜索个人笔记
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
+`编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Monorepo of AI and developer tools by desplega.ai. Each subdirectory is a standalone tool with its own README.
-> L9: |ai-tracker|Track AI vs human code contributions|Python, uv, SQLite|
-> L37: ### Installation
+> L34: ## Claude Plugins
+> L54: |`desplega`|Base agentic coding patterns (research, planning, implementation)|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `21fe0eafa5a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8600e6497db0` · [字段定义](../../DATASET.md)*

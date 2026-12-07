@@ -2,9 +2,9 @@
 
 ⭐ 59 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
 
-**面向 DGX Spark（GB10）单设备的 Qwen 模型 C++/CUDA 推理引擎**
+**面向 DGX Spark (GB10) 单卡运行 Qwen 模型的 CUDA 推理引擎**
 
-基于 Infernix 与 NInfer 重写的 C++20/CUDA 单 GPU 推理引擎，针对 NVIDIA DGX Spark（GB10，sm_121a，128 GB 统一内存，aarch64 Linux）重调内核。提供 OpenAI/Anthropic 兼容的 HTTP 服务器（chat completions、responses、messages 等端点），支持流式输出、工具调用恢复与约束解码（JSON Schema/regex/GBNF），内置视觉编码器、多令牌预测与 DFlash2 投机解码、混合前缀缓存与 7 种量化 KV 格式。亦可构建运行于单块 RTX 5090（x86-64）。维护者声明 DGX Spark 相关文档仍在编写中，Dockerfile 未测试。
+从零编写的 C++20/CUDA 单 GPU 推理引擎，针对 NVIDIA DGX Spark（GB10，sm_121a，128 GB 统一内存 LPDDR5X，aarch64 Linux）调优，基于 Infernix 与 NInfer。提供 OpenAI/Anthropic 兼容 HTTP 服务端点、多模态视觉编码、MTP/DFlash2/n-gram 投机解码、运行时 LoRA 加载与混合前缀缓存。仅支持单设备；主要支持 Qwen 系列模型的 .infernix 预转换产物，需在 Ubuntu 24.04 aarch64 + CUDA 13.0 环境下用 CMake/Ninja 源码编译，Dockerfile 标注未测试。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 sm_121a CUDA 内核，统一内存 MoE 驻留与 PLE n-gram 表
-- OpenAI 与 Anthropic 兼容 HTTP 服务器，含流式与约束解码
-- 支持 MTP/DFlash2/n-gram 投机解码与 7 种 KV cache 量化格式
-- 同一源码可在单块 RTX 5090（sm_120a，x86-64）构建运行
+- OpenAI/Anthropic 兼容 HTTP 服务端（/v1/chat/completions 等）与流式输出
+- 投机解码：MTP、DFlash2 草稿模型、n-gram 复制起草
+- 运行时加载 Hugging Face PEFT LoRA 适配器（--lora/--lora-scale）
+- 7 种 KV 缓存量化格式（bf16/fp8/int8/nvfp4 等）与跨 GPU/主机/磁盘前缀缓存
 
 ## 适用场景
 
-- 在 DGX Spark 上本地运行 Qwen 系列模型并暴露 OpenAI 兼容 API
-- 通过投机解码与量化 KV 缓存提升单卡解码吞吐
-- 在单块 RTX 5090 上部署 35B 级 Qwen 模型
+- 在 DGX Spark 上本地部署并服务 Qwen 系列模型
+- 为本地推理服务接入 OpenAI/Anthropic 格式 API 客户端
+- 加载 LoRA 适配器修复 Qwen4-35B-A3B 多语言汉字泄漏
+- 在单张 RTX 5090 上构建运行同一引擎
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `5192eea5890c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `8e8b40226b4e` · [字段定义](../../DATASET.md)*

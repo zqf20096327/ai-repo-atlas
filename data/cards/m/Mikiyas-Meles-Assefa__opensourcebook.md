@@ -1,10 +1,10 @@
 # Mikiyas-Meles-Assefa/opensourcebook
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Mikiyas-Meles-Assefa/opensourcebook) · [官网](https://opensourcebook.app) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Mikiyas-Meles-Assefa/opensourcebook) · [官网](https://opensourcebook.app) · 个人维护 · 中文 README
 
-**开源 NotebookLM 替代品：把 PDF 和笔记变成讲解视频与测验**
+**开源 NotebookLM 替代品：把 PDF 和笔记生成讲解视频**
 
-在本地运行的桌面/浏览器应用，把用户的 PDF、笔记、幻灯片、网页、仓库等来源转成逐场景绘制的讲解视频、闪卡、测验、导览、音频与带引用的回答，引用逐字对照原文并打开出处。它不自带模型，需连接用户已有的编码 Agent（Claude Code、Codex、OpenCode、Cursor、Antigravity、GitHub Copilot），借助其订阅计划或 API key 完成；语音可另配本地免费语音。提供 CLI 与 agent skill，可被其他 agent 调用。Mac 安装已验证，Windows/Linux 安装脚本未经作者证实。
+本机运行的桌面/浏览器应用：读取 PDF、幻灯片、Word、EPUB、网页、YouTube、GitHub 仓库等来源，生成逐场景绘制的讲解视频、闪卡、测验、音频指南与逐字引用核验的答案。通过接入已有的 coding agent（Claude Code、Codex 等 9 种）调用用户已有订阅计划或 API key 产出内容，文件保留在本地。提供 Mac/Windows/Linux 安装包、一行脚本安装与 opensourcebook 命令行及 agent 技能。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四种风格的逐场景绘制讲解视频，最长 30 分钟
-- 引用逐字对照原文来源并可定位出处
-- 9 种闪卡与可评分测验，支持错题重复
-- 提供 opensourcebook CLI 与 agent skill，可被 agent 编程调用
+- 四种风格的逐场景讲解视频，最长 30 分钟，带旁白与字幕
+- 每个引用逐字核对原文并可跳转到出处
+- 支持 9 种 agent（Claude Code/Codex/OpenCode 等），可按任务分配模型
+- 本地运行，文件不出本机，MIT 许可
 
 ## 适用场景
 
-- 把考试资料变视频、闪卡和测验来复习
-- 给新同事把 runbook 讲解成视频导览
-- 把论文或手册转成有引用出处的问答与思维导图
+- 备考：从课件和论文生成视频、闪卡和测验
+- 把论文或 runbook 变成新人上手讲解视频
+- 把手册和链接转成带引用的问答与指南
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `文档问答` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L32: Add your PDFs, notes, slides, papers, repos and links. Open Sourcebook turns them into a short explainer video, dra
-> L34: Free and open source. It runs on your own computer, on the AI plan you already have (Claude, ChatGPT, Gemini, Curso
+> L34: Add your PDFs, notes, slides, papers, repos and links. Open Sourcebook turns them into a short explainer video, dra
+> L46: |**Your plan, or an API key**|Use the AI plan you already have, whether that is Claude, ChatGPT, Gemini, Cursor or 
+> L47: |**Nine agents, any model they offer**|Claude Code, Codex, OpenCode, Cursor, Antigravity, GitHub Copilot, Gemini CL
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `02f49ba275e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6a1d2420b3d7` · [字段定义](../../DATASET.md)*

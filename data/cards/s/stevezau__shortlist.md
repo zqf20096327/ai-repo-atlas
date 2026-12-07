@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
 
-**为 Plex 每个用户生成私人推荐行的媒体服务器工具**
+**为 Plex 每个用户生成私人推荐行的 Docker 应用**
 
-从服务器内每位用户各自的观看历史与媒体库内容生成个性化推荐行（Picked for You、Because you watched、节日/主题行等），通过标签与分享过滤器将行只展示给目标用户，服务器主人无法在首页看到他人推荐行。以单个 Docker 容器运行，支持 amd64/arm64 与 Unraid，需 Plex Pass 与免费 TMDB API key；AI 可选（Claude/GPT/Gemini 或本地模型），并支持通过 MCP 由 AI 助手管理。卸载可恢复原始分享过滤器。
+为 Plex 服务器上的每个账户生成个性化推荐行（Picked for You、Because you watched、季节/主题行等），基于各自的观看历史，通过标签和分享过滤器对其他用户隐藏。AI 为可选组件，可用于网页搜索和描述式主题行，也可经 Ollama 或 LM Studio 使用本地模型；无 AI 时仍可运行。单个 Docker 容器部署，支持 amd64/arm64 和 Unraid，需 Plex Pass 管理员账户与 TMDB API key。可通过 MCP 让 AI 助手管理，支持 Radarr/Overseerr 等请求联动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六类推荐行，每行可设独立受众与排期
-- 按账号隔离显示，其他账号的分享过滤器隐藏行标签
-- 可选 AI 与网络搜索（Claude/GPT/Gemini/Ollama/LM Studio）
-- safe mode 预览变更不写入 Plex，支持 Radarr/Sonarr/Overseerr 自动请求
+- 六种推荐行，各带独立受众与排期，仅对对应账户可见
+- 可无 AI 运行；AI 用于网页搜索找新片和一句话生成主题行
+- 通过标签与分享过滤器实现按用户隔离，卸载时还原原始过滤器
+- Dry-run 安全模式预览变更；AI 助手可经 MCP 管理
 
 ## 适用场景
 
-- 给家庭 Plex 服务器的每个成员生成各自的推荐行
-- 节日季自动上线 Halloween/Christmas 等季节性推荐
-- 缺片时自动提交给 Radarr/Sonarr/Overseerr 请求下载
+- 家庭/朋友共用的 Plex 服务器给每人提供个性化推荐行
+- 节假日自动上线圣诞、万圣节等季节性片单并在节后隐藏
+- 把推荐中缺失的影片自动发给 Radarr/Overseerr 请求下载
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L12:  One Docker container. AI optional.
-> L39: - **AI (optional):** Claude, GPT, Gemini, or a local model through Ollama or LM Studio.
+> L44: - **AI (optional):** Claude, GPT, Gemini, or a local model through Ollama or LM Studio.
+> L74: - Works without AI. Add a key for web search that finds new
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1eb63333062a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d27349062bce` · [字段定义](../../DATASET.md)*

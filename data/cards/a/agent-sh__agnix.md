@@ -1,10 +1,10 @@
 # agent-sh/agnix
 
-⭐ 514 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/agent-sh/agnix) · 组织维护
+⭐ 514 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/agent-sh/agnix) · 个人维护
 
-**AI 编码助手配置的 linter 与 LSP：校验 agent 配置文件**
+**AI 编码助手配置的校验器：检查 agent 配置文件错误**
 
-面向 AI 编码工具的配置校验器：提供 764 条规则，覆盖 Claude Code、Codex CLI、OpenCode、Cursor、Copilot 等十余个工具的 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 等配置文件，规则来源为官方规范与实测故障模式。通过 npm 或预编译二进制安装为 CLI，附带 VS Code/JetBrains/Neovim/Zed 编辑器扩展、GitHub Action，以及 Rust 实现的 LSP 与 MCP server 二进制。自带 --fix 自动修复模式与浏览器 playground。
+面向 AI 编码助手工作流的配置校验工具，以 CLI、LSP 与编辑器插件形式提供，共 787 条规则，覆盖 Claude Code、Codex CLI、Cursor、Copilot、Kiro、OpenCode 等工具的 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 等配置文件。按规则类别区分安全修复与全部修复，附带 GitHub Action 用于 CI 集成，并提供浏览器 Playground 在线试用。核心为 Rust workspace 多 crate 架构，含 WASM 绑定。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 764 条规则校验 CLAUDE.md/AGENTS.md/SKILL.md/hooks/MCP 等配置
-- 支持 12+ 工具的分层维护（S 级：Claude Code、Codex CLI）
-- 含 --fix 自动修复、LSP 语言服务器与 MCP server 二进制
-- 提供 VS Code/JetBrains/Neovim/Zed 扩展与 GitHub Action
+- 787 条规则校验 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 等 agent 配置文件
+- 覆盖 Claude Code、Codex CLI、Cursor、Copilot、Kiro 等 13 类工具的配置格式
+- 提供 VS Code、JetBrains、Neovim、Zed 编辑器插件与 GitHub Action
+- 支持 --fix 自动修复，区分安全修复与全部修复模式
 
 ## 适用场景
 
-- CI 中校验团队 agent 配置语法避免工具静默忽略
-- 多工具（Cursor+Claude Code+Copilot）栈的配置一致性检查
-- 开发 skill/插件时提前发现无效字段
+- 提交前校验团队的 Claude Code / Cursor 配置避免格式错误
+- 在 CI 中用 GitHub Action 自动检查 agent 配置变更
+- 在编辑器内实时诊断 agent 配置文件问题
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L18:  Catch broken agent configs before your AI tools silently ignore them. 764 rules across Claude Code, Codex CLI, Ope
-> L40: agnix validates all of it - 764 rules sourced from official specs, academic research, and real-world breakage patte
-> L142: - `agnix-lsp` - language server binary
+> L3:  Lint agent configurations before they break your workflow
+> L18:  Catch broken agent configs before your AI tools silently ignore them. 787 rules across Claude Code, Codex CLI, Ope
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `63a8589554c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b6ba7e0dd725` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
 
-**为 Google Antigravity CLI/IDE 提供节省 token 的配置方案**
+**为 Antigravity CLI/IDE 提供省 token 的配置包：9 种编排预设与 42 技能库**
 
-针对 Google Antigravity（CLI、App、IDE）的便携配置集，覆盖 Windows/macOS/Linux。核心机制：6 个 Orchestrator 预设（Argon/Neon 两个系列，分别指定规划与执行模型及压缩阈值）、置空全局 MCP 配置以避免工具 schema 注入每轮上下文、GEMINI.md 全局规则（限定行范围读取、批量并行调用、子代理委托）、带分级技能库的 Skill Router（19 个技能、7 个类别），以及监控步数与 token 并给出压缩建议的 Context Guardian。安装提供 Agent CLI 一键提示词与手动脚本（install.sh/install.ps1）。
+面向 Google Antigravity（CLI/App/IDE）的可移植配置集：通过 9 个 Orchestrator 预设（Argon/Neon/Carbon 系列）分别指定规划与执行模型及上下文压缩阈值；保持全局 mcp_config.json 为空以避免工具 schema 注入，MCP 服务器按项目配置；提供全局 skill-router 按需加载 42 个分类技能、Context Guardian 自动压缩建议器，以及读取本地 transcript.jsonl 的零依赖 token 用量统计 CLI。提供 agent 驱动、Bash 与 PowerShell 三种安装路径，非破坏式覆盖（自动备份）。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 6 个 Orchestrator 预设，按任务与 token 预算选择规划/执行模型组合
-- 全局 MCP 配置置空，项目级 MCP 服务器按需注入
-- 19 技能 7 类别的 Skill Router 与 Progressive Disclosure 技能库
-- Context Guardian 按预设阈值监控 token 并提供压缩与新会话交接提示
+- 9 个预设按系列与质量档分别指定规划/执行模型与压缩阈值
+- 全局 skill-router 按需加载 42 个分类技能（8 类）
+- Context Guardian 监控步数与 token 阈值并生成 /compact 命令
+- agy-token-stats 统计 token 用量、缓存命中率与压缩前后对比
 
 ## 适用场景
 
-- 在新机器上快速配置 Antigravity 的 token 节省规则
-- 在 token/credit 预算受限时选择相应预设进行编码
-- 按类别扩充并索引个人 AI 编码技能库
+- 为 Antigravity CLI/IDE 快速套用省 token 的编排配置
+- 在多台机器间同步一致的 agent 编码设置
+- 按 token/credit 预算选择不同质量档位
+- 追踪本地 CLI/IDE 的 token 消耗与压缩行为
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A portable, token-disciplined configuration for **Google Antigravity (CLI, App, and IDE)** across **Windows, macOS, 
-> L20: 1. **Orchestrator Mode (Plan-Execute)**:
+> L23: 1. **Orchestrator Mode (Plan-Execute)**:
+> L32: 4. **Global Skill Router + Categorized Skill Library (42 Skills)**:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `bc6876bd5c78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3c091a401acc` · [字段定义](../../DATASET.md)*

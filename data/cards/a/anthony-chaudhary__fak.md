@@ -2,9 +2,9 @@
 
 ⭐ 51 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
 
-**本地编码模型运行时：在自己电脑上跑模型并通过网关接入编码 agent**
+**Go+CUDA 本地推理运行时，供 AI 代理作为开发者与运维者操作**
 
-Go 编写的本地推理运行时与网关：`fak up` 按内存探测选择模型档位，自动选择 Metal/CUDA/Vulkan/CPU 后端，在 127.0.0.1:8080 提供 OpenAI 兼容 API；内置零 Python 的 Go+CUDA 引擎，支持 NVFP4/FP8 KV 缓存、批量调度与 GGUF 读取。编码 agent 可经其网关路由，默认 `default_open` 策略，可传入只读 `fail_closed` 策略清单拦截写操作，使提示词保留在本地。macOS/Linux/Windows 均提供安装包，也可 go install 或源码构建（Go 1.26+）。
+fak 是一个零 Python 依赖的 Go+CUDA 推理运行时与 Live-Dev 引擎框架：`fak up`/`fak serve` 在本地或单节点提供 OpenAI 兼容 API，自动探测 Metal/CUDA/Vulkan/CPU 加速器；`fak engine dev` 为编码代理提供 parity 门控的热重载 MCP 回路，含 SHA-256 内容哈希监听与自动回滚；LockedFloors 提供人主控的 fail-closed 策略底线（隔离、零外联、租户隔离、签名回执）。README 公布了与 llama.cpp 的基准对比及已发布限制（单流损失、多 GPU TP/PP 未完成等）。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Go 编写的本地推理运行时与网关：`fak up` 按内存探测选择模�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地运行模型并提供 OpenAI 兼容 API（127.0.0.1:8080）
-- 网关策略清单：default_open 或只读 fail_closed 拦截写入
-- Blackwell GPU 上支持 NVFP4 W4A4 与 FP8 全局 KV 缓存
-- 按系统内存自动选择模型档位与加速器（Metal/CUDA/Vulkan/CPU）
+- Go+CUDA 推理运行时，提供 OpenAI 兼容 API，自动选择 Metal/CUDA/Vulkan/CPU
+- 面向代理的 9 工具 MCP 界面，parity 门控热重载与自动回滚
+- LockedFloors fail-closed 策略底线：quarantine、zero_egress、tenant_isolation、signed_receipts
+- NVFP4/FP8 KV cache 使 16 GB RTX 5080 承载 128K 上下文
 
 ## 适用场景
 
-- 在本地为编码 agent 提供不外传提示词的推理后端
-- 用只读策略让 agent 查看代码但阻止写操作
-- 在 Apple Silicon 或消费级 GPU 上自托管本地 LLM
+- 在本地或单节点 GPU 上自托管运行小模型推理
+- 让编码代理通过 MCP 安全地修改与热重载推理引擎
+- 在显存受限的 GPU 上运行长上下文推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `编码 Agent` `模型量化` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: fak is a local coding runtime.
-> L7: coding agent through fak’s gateway to enforce a structural safety floor by default
-> L20: Silicon, CUDA or Vulkan on Linux and Windows, or CPU) and serves an
+> L5: **A zero-Python Go+CUDA inference runtime and Live-Dev Engine Framework.**
+> L9: `fak` is a Live-Dev Inference Engine Framework where AI agents are the primary developer and operator, and human eng
+> L19: On macOS, Linux, and Windows, `fak up` probes system memory and picks a fitting model tier. It auto-selects the ava
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `114dcb1393b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9f28ec82f861` · [字段定义](../../DATASET.md)*

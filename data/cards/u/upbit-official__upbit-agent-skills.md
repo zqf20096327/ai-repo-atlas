@@ -2,9 +2,9 @@
 
 ⭐ 38 · 推送 2026-11-26 · [GitHub](https://github.com/upbit-official/upbit-agent-skills) · 组织维护
 
-**让 AI agent 通过自然语言调用 Upbit 交易所 API 的技能包**
+**让 AI agent 通过自然语言操作 Upbit 数字资产交易的技能包**
 
-Upbit（Dunamu）官方发布的 AI agent 技能集：通过 npx skills 命令安装到 Claude Code、Cursor、Codex 等编码 agent 中，使 agent 能以自然语言执行 Upbit 功能，如查询行情、查询余额、下单。集成基于 Upbit API 的 CLI（upbit-cli），API 凭证保存于 ~/.upbit/config 或环境变量。面向开发者与希望使用 AI 的交易者。目前为初始发布阶段，暂不接受公开 Issue/PR。
+基于 Upbit API 构建的 AI agent 技能集：安装后为当前编码 agent（Claude Code、Cursor、Codex 等）注入 upbit 技能，经配套的 upbit-cli 执行 REST API 操作，涵盖下单、行情查询、余额查询、充值与提现。通过 `npx skills add` 安装，需 Node.js 18+ 与 CLI v1.0.1+，凭据经 CLI 配置或环境变量提供，支持印尼站点环境切换。目标用户为开发者与希望以自然语言交易、减少从零写代码负担的交易者。当前处于初始发布阶段，暂不开放 Issues/PR。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Upbit（Dunamu）官方发布的 AI agent 技能集：通过 npx skills 命令�
 
 ## 能力要点
 
-- 提供 upbit 技能：通过 CLI 覆盖订单、行情、充提等 REST API 功能
-- npx skills 一键安装至 Claude Code/Cursor/Codex 等编码 agent
-- API 凭证支持配置文件与环境变量两种方式
+- 通过自然语言让 AI agent 执行行情查询、余额查询与下单等 Upbit 功能
+- 与 Upbit API 的 CLI（upbit-cli）集成，凭据保存于 ~/.upbit/config 复用
+- 支持 -g 全局安装与 --environment id 切换印尼站点
+- 提供韩英双语 README
 
 ## 适用场景
 
-- 在编码 agent 中用自然语言查询 Upbit 行情与余额
-- 让 AI agent 按上下文指令执行下单等交易任务
-- 交易者借助 AI 搭建交易环境而无需从零写代码
+- 用自然语言让编码 agent 帮我查行情、查余额、下订单
+- 搭建自己的 AI 辅助数字资产交易环境
+- 为面向 Upbit API 的 agent 开发减少从零编写代码的工作量
 
 ## 场景标签
 
- · 领域:加密货币交易/开发者工具
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: AI agent skills built on the Upbit API, for digital asset trading.
 > L7: Upbit Skills enables AI agents to perform key Upbit functions through natural language, such as checking market data
-> L9: This project is designed not only for professional developers but also for traders who are eager to leverage AI tech
+> L19: This installs the skill for your active coding agent (Claude Code, Cursor, Codex, etc.). Use `-g` for global instal
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `713ba2e8edab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c859d5913573` · [字段定义](../../DATASET.md)*

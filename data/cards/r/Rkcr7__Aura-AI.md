@@ -2,9 +2,9 @@
 
 ⭐ 117 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Rkcr7/Aura-AI) · [官网](https://aura-ai-stealth.netlify.app/) · 个人维护
 
-**面试考试场景的隐形屏幕悬浮 AI 助手，实时生成答案**
+**隐形屏幕悬浮 AI 助手：面试考试实时答题与截图解析**
 
-Aura 是一个运行在屏幕顶层的透明悬浮窗应用：通过 Deepgram 语音转写实时监听对话，调用 Groq/Cerebras/Gemini 等 LLM 生成回答，支持截图分析（Vision AI）与多截图队列，全部通过全局热键操作。主打隐形能力：窗口对屏幕录制与共享不可见、隐藏于任务栏。主要面向 Windows 10/11，macOS 分支功能尚在开发中。需要用户自带 API key，通过 run.bat 运行 Python 程序。
+运行于 Windows（macOS 分支开发中）的桌面隐形悬浮层应用：通过 Deepgram 语音转写实时监听对话，调用 Cerebras/Groq/Gemini 等 LLM 生成回答，支持最多 4 张截图的视觉问答；窗口通过 WDA_EXCLUDEFROMCAPTURE 从屏幕共享/录制中排除，以快捷键控制透明度、模型切换与点击穿透。API key 由用户自备，配置存于 ai_providers.json 与 .env，经 run.bat/pip 安装依赖运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Aura 是一个运行在屏幕顶层的透明悬浮窗应用：通过 Deepgram �
 
 ## 能力要点
 
-- 屏幕捕获保护：经 WDA_EXCLUDEFROMCAPTURE 从录屏/共享中排除
-- Deepgram 实时语音转写 + 多提供商 LLM 生成回答
-- 截图 Vision AI：最多 4 张截图队列，Alt+S/Alt+P 处理
-- 全局热键与模型即时切换（Alt+Q/W/E）
+- Deepgram 实时语音转写 + LLM 实时生成面试辅导回答
+- 截图视觉问答，单次最多 4 张图，支持 Cerebras/Gemini 多模型切换
+- WDA_EXCLUDEFROMCAPTURE 使窗口不被屏幕录制与共享捕获
+- 多 provider 多 key 管理，带 Test Connection 预检与故障回退
 
 ## 适用场景
 
-- 面试中实时获取行为面/编程/系统设计题的回答提示
-- 分析屏幕上的代码错误与算法题
-- 按 Speed/Accuracy 标签在多模型间快速切换
+- 面试或考试时在屏幕悬浮层获取实时问题解答
+- 对屏幕上的编程题截图并获取解题步骤
+- 配置多个 API key 与模型以在高强度使用下保持响应
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Aura 是一个运行在屏幕顶层的透明悬浮窗应用：通过 Deepgram �
 
 ## 证据(README 行号)
 
-> L5: **An invisible AI overlay that lives on your screen — answers questions, solves problems, analyzes screenshots, and 
-> L55: Aura sits on top of your screen as an **invisible overlay** during live interviews and exams. It **listens** to con
-> L79: The **Advanced Config** tab is the raw control panel. Enter your **Deepgram API key** (speech-to-text), then manage
+> L68: Aura sits on top of your screen as an **invisible overlay** during live interviews and exams. It **listens** to con
+> L86: Choose your **Primary AI Model** (default for all responses — Cerebras shown here for maximum speed) and an optiona
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `cd02294343d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7799ab6c6870` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 65 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/D3-vin/Zcode2Api) · [官网](https://t.me/D3_vin) · 个人维护
 
-**把 Z.AI Zcode 订阅转成 OpenAI/Anthropic 兼容 API 的代理**
+**为 Z.AI（ZCode）账号提供 OpenAI/Anthropic 兼容代理的网关**
 
-用 Go 编写的单二进制代理服务，面向持有 Z.AI Zcode Start Plan 订阅的用户，将账号额度以 OpenAI Chat 与 Anthropic Messages 两种协议对外提供。核心机制：JWT 账号池轮转与配额耗尽自动切换、429/负载错误时自动换出口 IP 重试、内嵌 Node.js 模块处理阿里云验证码、SQLite 存储且无外部服务依赖。带 Web 仪表盘管理账号配额、代理分组与密钥。运行需 Node.js 在 PATH；上游模型目录从账号计费同步。
+用 Go 编写的单二进制 API 代理，面向 Z.AI（ZCode Start Plan）账号：维护 JWT 账号池，在配额耗尽、429、负载错误（3012/3007/3009/3010/529）时自动切换账号并轮换代理出口；同时暴露 Anthropic Messages（/v1/messages）与 OpenAI Chat（/v1/chat/completions）两种协议。内嵌 Node.js 模块处理阿里云验证码，附带仪表盘查看账号配额、代理与状态，支持 OAuth 登录、批量/文件导入 JWT、JSON 备份导出导入。运行需 Node.js 在 PATH 上（验证码处理）；README 声明仅供教育与互操作用途，非 Z.AI 官方产品。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制同时提供 `/v1/chat/completions` 与 `/v1/messages` 双协议端点
-- JWT 账号池轮转，配额耗尽/429/负载错误自动故障转移
-- 仪表盘管理账号状态、代理 sticky/rotate 分组与实时监控
-- 内嵌 Node.js 模块处理阿里云验证码，SQLite 零外部依赖
+- 单二进制同时暴露 Anthropic 与 OpenAI 两种兼容协议
+- JWT 账号池轮换与配额耗尽自动 failover
+- 内嵌 Node.js 模块处理阿里云验证码
+- 仪表盘实时监控账号配额、代理与状态
 
 ## 适用场景
 
-- 在 Cursor、OpenCode 等兼容 OpenAI 协议的客户端里接入 Z.AI 模型
-- 在 Claude Code 中以 Anthropic 协议调用 Zcode 账号
-- 多账号场景下自动轮转配额并监控使用量
+- 让 Cursor、OpenCode 等 OpenAI 兼容客户端接入 Z.AI 账号
+- 让 Claude Code 等 Anthropic 兼容客户端使用 GLM 模型
+- 管理多账号配额轮换与代理出口
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c688d2870251` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `34e02c895e9f` · [字段定义](../../DATASET.md)*

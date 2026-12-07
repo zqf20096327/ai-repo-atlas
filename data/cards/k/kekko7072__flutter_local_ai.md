@@ -2,9 +2,9 @@
 
 ⭐ 52 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
 
-**Flutter 插件：统一调用各 OS 内置 AI 模型做本地推理**
+**Flutter 开发者调用 iOS/Android/Windows 系统自带 AI 模型的统一插件**
 
-一个 Flutter package，通过原生系统 API 在端侧进行 AI 推理：iOS/macOS 走 Apple FoundationModels，Android 走 ML Kit GenAI（Gemini Nano），Windows 走 Windows AI APIs，Web 走 Chrome Prompt API。应用不打包模型权重，模型由操作系统/浏览器管理。提供的能力包括文本生成（阻塞或流式）、JSON Schema 约束的结构化输出、工具调用，以及生成由 genui 运行时渲染的类型化 UI 模块。限制：各平台能力差异大（Android 无工具调用，Windows 端未在设备上验证），运行依赖设备满足各厂商硬件与系统版本要求。
+提供统一 Dart API，使 Flutter 应用在 Apple 平台调用 FoundationModels、在 Android 调用 ML Kit GenAI（Gemini Nano）、在 Windows 调用 Windows AI APIs、在 Web 调用 Chrome Prompt API，模型由操作系统或浏览器管理，应用不打包模型权重。支持文本生成（阻塞/流式）、JSON Schema 约束的结构化输出、工具调用与 genUI 模块生成；提供 one-shot 与 session 两套 API。平台能力为运行时属性，需通过 capabilities/availability 探测；Windows 运行要求 Copilot+ PC 或受支持 GPU 且应用须打包为 MSIX。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 统一 API 调用四端系统自带模型，应用不捆绑模型权重
-- 支持 JSON Schema 约束的结构化输出与原生工具调用
-- 端侧生成 genui UI 模块规格并可在生成后经工具调用操作
-- 提供 capabilities/availability 探测接口，按设备实际能力回退
+- 统一 API 接入四端系统自带模型，无需应用捆绑模型权重
+- 支持流式生成、JSON Schema 结构化输出与原生工具调用（按平台而异）
+- genUI：设备端将自然语言目标转为可渲染的 genui 模块规格
+- 提供 LocalAi.capabilities()/availability() 运行时能力探测与回退路径
 
 ## 适用场景
 
-- 在 Flutter 应用中接入 iOS/Android/Windows 系统自带 AI 模型做离线文本生成
-- 在端侧生成结构化 JSON 数据
-- 为应用生成并渲染小型的 AI 驱动 UI 模块
-- 按设备能力探测结果决定是否回退到服务器或自带模型
+- 在 Flutter 应用中调用手机系统自带模型做文本生成
+- 按 JSON Schema 生成结构化输出并解析
+- 让设备端模型生成并操作 genUI 界面模块
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:移动/跨平台开发工具
 
 ## 证据(README 行号)
 
 > L5: A Flutter package that provides a unified API for local AI inference on Android with *ML Kit GenAI*, on Apple Platfo
 > L7: Text generation (blocking or streamed), structured JSON outputs, tool calling, and **generative UI**: the on-device 
-> L104: flutter pub add flutter_local_ai
+> L63: Two surfaces, one implementation: the prompt-oriented API is a facade over
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0b265fcc37a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a08213c1e2e5` · [字段定义](../../DATASET.md)*

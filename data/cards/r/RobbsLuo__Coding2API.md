@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
 
-**为个人/团队把 12 个编程渠道凭证池封装成 OpenAI 兼容 API**
+**把多个 AI 编码订阅渠道封装成 OpenAI/Anthropic 兼容 API 的网关**
 
-FastAPI 网关服务，将 CodeBuddy 国内/国际、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀、GitHub Copilot、Qwen Code 等渠道的账号凭证统一入池，对外暴露 OpenAI/Responses/Anthropic/Gemini 兼容端点；提供健康度调度与会话粘性、三角色权限、审计日志、用量统计与月度账单、Prometheus 指标。凭证通过设备码/OAuth/粘贴会话方式导入；支持源码运行与 Docker 部署（amd64/arm64 镜像）。README 声明为逆向接口，仅供学习研究，未做安全审计。
+自托管 API 网关：将 12 个内置上游渠道（CodeBuddy 国内/国际、TRAE SOLO、OpenCode Zen、Kilo、Qoder、CodeArts、OfficeAce、小浣熊、灵犀、GitHub Copilot、Qwen Code）与可选通用 OpenAI 兼容上游统一封装为 OpenAI / Responses / Anthropic / Gemini 兼容端点。核心机制包括公共凭证池与三角色管理、按健康度与额度的凭证调度、多轮会话粘性、按渠道凭证加载模型列表、额度探测与签到、按人用量统计与审计日志。README 声明为逆向接口，仅供学习研究，未做安全审计，公网部署建议反向代理加鉴权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FastAPI 网关服务，将 CodeBuddy 国内/国际、TRAE SOLO、OpenCode Zen、
 
 ## 能力要点
 
-- 多协议出口：OpenAI、Responses、Anthropic、Gemini SDK、embeddings 端点
-- 公共凭证池：健康度调度、额度探测、签到、会话粘性
-- 三角色（admin/operator/viewer）用户管理与审计日志、脱敏统计
-- 提供 Docker 镜像（linux/amd64 与 linux/arm64）与管理台 Web 界面（中/英文）
+- 多协议出口：/v1/chat/completions、/v1/responses、/v1/messages、/v1beta/generateContent、/v1/embeddings
+- 公共凭证池：健康度调度、会话粘性、凭证权重与模型级限流
+- 管理台：三角色（admin/operator/viewer）、审计日志、脱敏统计、Prometheus /metrics
+- 模型名三字段归一（原代号/归一键/展示名）与自定义别名、按请求特征分档选模型
 
 ## 适用场景
 
-- 把多个编程助手的订阅凭证汇聚成统一 API 供客户端调用
-- 团队内按人统计各渠道模型的用量与成本
-- 自托管管理凭证池并以角色权限分发给成员使用
+- 团队共享多个 AI 编码订阅账号的额度，统一 API 出口
+- 用 OpenAI 兼容客户端（如 Claude Code / Codex CLI）接入这些渠道
+- 按人统计用量与成本，做内部账单与审计
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `ea0907037d51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `694cf4ccace3` · [字段定义](../../DATASET.md)*

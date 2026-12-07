@@ -2,17 +2,17 @@
 
 ⭐ 49 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
 
-**AI Agent 的代码仓库安全扫描编排器**
+**面向开发者的 AI 安全扫描工具：自动化检测代码漏洞**
 
-Parsentry 分析仓库结构、枚举攻击面并按攻击面生成分析提示词，由 Agent 运行时（Claude Code、Codex CLI、OpenCode、Crush）驱动并行扫描循环。工作流分威胁建模、逐攻击面分析（输出 SARIF）、报告三个阶段，支持全量/增量/模型 diff 三种扫描模式，`scan` 是唯一必需命令。附带 webhook 服务器提供 runs/findings 查询与 GitHub push/PR 事件触发的增量扫描，可输出 PDF 报告。适合为使用 Claude Code 等 CLI Agent 的开发者提供仓库安全分析流程。
+Parsentry 定位为'规模化治理'的安全工具，通过编程 agent 安装并常驻终端，以自动探索方式发现扫描候选并报告。机制上把'承诺'（promises）转化为可检验的属性，对代码资产进行追踪与发现，声明支持任意输入与任意框架，并具备自我改进能力。许可证为 AGPL-3.0，提供 setup 技能文件、扫描技能与在线演示。README 内容较简略，未给出详细安装命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ Parsentry 分析仓库结构、枚举攻击面并按攻击面生成分析提示�
 
 ## 能力要点
 
-- 仓库→威胁模型→并行攻击面分析→SARIF/报告的扫描流水线
-- 按状态自动选择全量、增量或模型 diff 扫描模式
-- Webhook 服务器支持 GitHub push/PR 事件触发增量扫描
-- npx skills add 安装为 Agent Skill，由 Agent 自动派发扫描
+- 通过 coding agent 粘贴 SKILL.md 即可安装并常驻运行
+- 将 promises 转化为可验证属性进行漏洞检测
+- 支持任意输入与任意框架
+- 提供在线 live demo
 
 ## 适用场景
 
-- 让 Claude Code 等 CLI Agent 自动扫描目标仓库的安全问题
-- GitHub push/PR 事件自动触发增量安全扫描
-- 对扫描结果按 verdict/level/CWE 过滤查询（API）
+- 对代码库进行自动化漏洞扫描
+- 将安全承诺转化为可检测的属性约束
+- 在本地终端常驻运行持续发现扫描目标
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Parsentry 分析仓库结构、枚举攻击面并按攻击面生成分析提示�
 
 ## 证据(README 行号)
 
-> L3: **Security Scan orchestrator for AI Agents.**
-> L5: Parsentry analyzes repository structure, enumerates attack surfaces, and generates per-surface analysis prompts. An 
+> L5: **Recursively Self-improving Security for "Governance at Scale"**
+> L13: Open your coding agent and paste:
+> L29: - It improves itself
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3e70fa0ef350` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `1517c0a27fec` · [字段定义](../../DATASET.md)*

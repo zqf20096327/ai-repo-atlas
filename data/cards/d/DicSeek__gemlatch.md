@@ -2,16 +2,16 @@
 
 ⭐ 74 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
-**把 Gemini 网页端变成本地编码代理与宿主代理的省额子代理**
+**把 Gemini 网页端接入为本地 Coding Agent 或 Claude Code 等宿主的子代理**
 
-单个 Rust 二进制实现的本地 MCP 网关，提供两种模式：默认安全模式通过官方 Custom MCP Apps/Developer Mode 将 Gemini Web 接入本地仓库，暴露 8 个锁定在 --root 内的沙箱工具（快照、检索、补丁、回滚等）；可选 delegate 模式通过仅回环的 Chrome CDP 编排器，让 Claude Code、Cursor、Antigravity 将多文件任务委派给 Gemini Web，等待期间不消耗宿主 token，返回不超过 3 KiB 的 JSON 报告。依赖 Google 官方 Developer Mode 的四项账号条件与公网 HTTPS 隧道。
+以单个 Rust 二进制提供的本地网关：通过 Google 官方 Custom MCP Apps / Gemini Developer Mode，将 Gemini Web 连接到本地仓库。默认安全模式暴露 8 个锁定在 --root 下的沙盒工具（快照、代码检索、safe_patch、回滚等）；启用 --enable-delegate 后增加 CDP 编排，让 Claude Code、Cursor、Antigravity 委派任务并在等待期间不消耗宿主 token，返回 ≤3 KiB JSON 报告。运行前提包括美国区个人 Google 账号、英文界面与公网 HTTPS 隧道（ngrok/cloudflared）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 纯官方 Streamable HTTP MCP，零浏览器自动化，8 个沙箱工具加原子快照与回滚
-- delegate 模式下宿主代理等待期间消耗 0 token，接收 ≤3 KiB JSON 报告
-- 单 Rust 二进制，支持 ngrok/cloudflared 隧道与 43 字符密钥鉴权
-- install-rule 命令为 Antigravity/Claude Code/Cursor 写入自动委派规则
+- 基于官方 MCP Streamable HTTP，零插件，单 Rust 二进制
+- 默认模式 8 个沙盒工具：快照、检索、safe_patch、原子回滚
+- delegate 模式下宿主代理 0 token 等待，返回 ≤3 KiB JSON 报告
+- install-rule 支持为 antigravity/claude/cursor 写入委派规则
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 把重型仓库侦察与编辑任务委派给 Gemini Web
-- 直接在 Gemini Web 聊天中对本地仓库执行带回滚的安全补丁
-- 在不消耗宿主模型配额的情况下运行多文件子代理任务
+- 用 Gemini Web 直接对本地仓库做代码检索与补丁
+- 让 Claude Code/Cursor 把多文件侦查或编辑委派出去省额度
+- 需要沙盒补丁与回滚的低风险本地代理任务
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9: Let Claude Code, Cursor, or Antigravity delegate heavy repo work to Gemini Web while spending `0` host tokens waitin
-> L55: Zero browser automation — pure official Streamable HTTP MCP. Exposes **8 sandboxed tools** locked to `--root` (`wor
-> L58: Adds `get_pending_task` and `report_task_done` plus a loopback-only Chrome CDP orchestrator so Claude Code, Cursor,
+> L54: ### Local Coding Agent (Default Safe Mode)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2c982a6a5389` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8eead3906fee` · [字段定义](../../DATASET.md)*

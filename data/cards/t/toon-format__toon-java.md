@@ -2,9 +2,9 @@
 
 ⭐ 165 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/toon-format/toon-java) · 组织维护
 
-**面向 Java 开发者的 TOON 格式编码/解码库，压缩 LLM 上下文 token**
+**面向 LLM 上下文的 TOON 序列化格式 Java 实现**
 
-TOON 序列化格式的 Java 实现（社区驱动），在 Java 对象/JSON 字符串与 TOON 字符串之间双向转换，供 LLM 上下文使用并声明相比 JSON 减少 30-60% token。支持表型数组、数组长度校验、Jackson 注解、null 安全，提供 encode/decode/decodeToJson 等 API 与缩进/分隔符/扁平化等选项，兼容 TOON 规范 4.4.0。main 分支要求 Java 21，Java 17 用户需使用 java17 维护分支（2.0.x），通过 Maven Central 或手动下载 JAR 分发。
+JToon 是 TOON 格式的 Java 实现库，提供 Java 对象与 TOON 字符串之间的双向编码/解码（含 JSON 字符串直接转换），用于以更少 token 序列化 LLM 上下文数据。支持统一数据的表格数组、数组长度校验、自定义缩进与分隔符（COMMA/TAB/PIPE）、键折叠与路径展开等选项，并提供 Jackson 注解支持与自定义 ObjectMapper 配置入口。要求 Java 17 或 21，3.0.0 起仅支持 Java 21；通过 Maven Central 或 GitHub Releases JAR 分发，基于 MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ TOON 序列化格式的 Java 实现（社区驱动），在 Java 对象/JSON 字
 
 ## 能力要点
 
-- Java 对象、JSON 字符串与 TOON 格式的双向编码/解码 API
-- 统一数据的表型数组与数组长度校验
-- 完整 Jackson 注解支持与可插拔 ObjectMapper 配置
+- 提供 encode/decode/encodeJson/decodeToJson 双向转换 API
+- 支持表格数组、数组长度校验与三种分隔符（COMMA/TAB/PIPE）
+- 支持 Jackson 注解与自定义 ObjectMapper 配置
 - 声明 100% 符合 TOON 规范 4.4.0，CI/CD 强制一致性检查
 
 ## 适用场景
 
-- Java 后端向 LLM 传递结构化数据时压缩 token
-- 解析 LLM 返回的 TOON 格式字符串还原为 Java 对象
-- 在 Jackson 项目中序列化对象为紧凑文本格式
+- 在 Java 应用中把对象序列化为低 token 占用的 LLM 上下文
+- 将现有 JSON 数据转换为 TOON 格式再传给模型
+- 解析模型或其他系统输出的 TOON 数据并转回 Java 对象
 
 ## 场景标签
 
- · 领域:LLM 基础设施/数据格式
+ · 领域:LLM 基础设施/数据处理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cb9cef4b7dfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ffa816c7af46` · [字段定义](../../DATASET.md)*

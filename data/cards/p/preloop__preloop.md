@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
 
-**自托管 AI agent 控制平面：治理每个工具与模型调用**
+**AI Agent 控制平面：统一治理工具与模型调用、成本与审批**
 
-Preloop 是一个可自托管的单一服务，位于 AI agent 与其访问的各类资源之间，对每次工具调用和模型调用做治理、归因与记录，并可在工作到达时替用户运行 agent。包含两半：控制平面（MCP 防火墙、带预算与归因的模型网关、YAML+CEL 策略即代码、会话时间线）与软件工厂（由 GitHub/GitLab/Jira/webhook/CI 触发的 flow，在托管容器或自有 runner 中运行 agent，产出可审查的 pull request）。面向平台/安全团队与运行编码 agent 的工程团队，提供 CLI、云版与 Docker Compose 自托管路径；OSS 版无用户间角色与访问控制。
+作为位于 AI Agent 与其工具/模型调用之间的网关与治理层：发现机器上已有的 agent 并将其路由到 Preloop，每个会话生成包含工具调用、模型调用、策略决策、审批与花费的时间线；以 YAML+CEL 编写策略对工具调用做允许/拒绝/挂起审批，兼容 OpenAI/Anthropic/Gemini 端点的模型网关做 token 计量与预算控制；另提供由 issue/PR/webhook/定时触发 agent 的流程（flows）与 25 个预设。通过 curl 脚本安装 CLI，或用 Docker Compose/Helm 自托管。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Preloop 是一个可自托管的单一服务，位于 AI agent 与其访问的�
 
 ## 能力要点
 
-- MCP 防火墙：允许/拒绝/挂起任意工具调用，支持人工审批
-- AI 模型网关：预算、模型白名单、token 计量与归因，兼容 OpenAI/Anthropic/Gemini 协议
-- 25 个 flow 预设：PR 审查、issue 实现、工单分诊、漏洞扫描、证据包等
-- 人工审批渠道覆盖手机、手表、Slack、Mattermost、Teams、邮件、webhook
+- MCP 防火墙：YAML+CEL 规则对任意工具调用允许/拒绝/挂起审批
+- 兼容 OpenAI/Anthropic/Gemini 的模型网关，按 agent/会话/API key/flow 归因与预算封顶
+- 审批请求可达手机、手表、Slack、Teams、邮件、webhook 或 CLI
+- 无 SDK、不改 agent 代码，兼容 Claude Code、Codex CLI 等 MCP 客户端
 
 ## 适用场景
 
-- 编码 agent 进入生产环境前按策略治理工具与模型调用
-- 按模型/agent/会话/API key 追踪与预算化 LLM 支出
-- 把工单与 CI 事件转为有人工审批的受限 agent 任务
-- 为 CRA / EU AI Act 类审查收集运行证据包
+- 为团队所有 AI agent 设置工具调用策略与风险审批
+- 按 agent/会话/模型统计 token 与费用并设月度预算
+- 让 agent 自动处理 issue 与 PR 审查并提交可审核的变更
+- 生成带哈希链审计轨迹的证据包用于合规审查
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` `网络安全` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: **The open-source AI agent control plane and software factory.**
-> L17: - **Control plane.** An MCP firewall that allows, denies or holds any tool call for human approval; an AI model gat
-> L133: - **Model providers:** OpenAI, Anthropic, Google, Amazon Bedrock, Azure OpenAI, Alibaba Cloud Model Studio, DeepSe
+> L13: Preloop sits between your AI agents and the tools and models they use. You see what each agent does and what it cos
+> L114: |**AI model gateway**|OpenAI-, Anthropic- and Gemini-compatible endpoints. Allowed-model lists, token accounting, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `abc8d09d97db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `bc84d947eebf` · [字段定义](../../DATASET.md)*

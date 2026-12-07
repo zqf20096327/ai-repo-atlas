@@ -2,9 +2,9 @@
 
 ⭐ 144 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/niklasfrick/spark-dashboard) · 个人维护
 
-**为 Linux NVIDIA GPU 主机实时监控硬件与 LLM 推理引擎指标**
+**面向 Linux/NVIDIA GPU 主机的实时硬件与 LLM 推理监控仪表盘**
 
-Rust 后端 + React 前端的实时监控面板：通过 NVML/sysinfo/procfs 以 1 秒轮询采集 GPU、CPU、内存、磁盘、网络指标，同时读取 vLLM、SGLang、llama.cpp、infernix 的 Prometheus 指标（吞吐、延迟、队列、KV 缓存等）及 Ollama 状态，经 WebSocket 推送到前端。面板可自由拖拽编排为多页面，服务端持久化布局，支持墙面展示的引擎轮播。安装方式为 cargo 从源码编译或 Docker 镜像，需 NVIDIA 驱动。Ollama 因无服务端指标仅显示状态与已加载模型。
+由 Rust 后端经 NVML/sysinfo/procfs 以 1 秒轮询采集 GPU、CPU、内存、磁盘与网络指标，并通过 Prometheus 端点与进程扫描/Docker API 自动发现 vLLM、SGLang、llama.cpp 等推理引擎，采集 tokens/s、首 token 延迟、KV 缓存利用率、SLO Goodput 等指标，经 WebSocket 推送至 React 前端。仪表盘支持自由拖拽面板、多页面命名 URL、多引擎并列监控与墙面显示屏轮换。以 systemd 服务或 Docker 容器部署；Ollama 仅显示状态与已加载模型（无服务端指标可绘）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Rust 后端 + React 前端的实时监控面板：通过 NVML/sysinfo/procfs 以
 
 ## 能力要点
 
-- 采集 GPU 利用率/温度/功耗/事件（降频、功率限制）与 CPU/内存/磁盘/网络指标
-- 读取 vLLM/SGLang/llama.cpp/infernize 推理指标：tokens/s、TTFT、队列、KV 缓存命中率、SLO Goodput
-- 通过进程扫描与 Docker API 自动发现推理引擎，支持多引擎并列监控
-- 面板自由编排、命名页面、服务端存储、墙面展示引擎轮播
+- 1 秒轮询采集 GPU 利用率、温度、功耗、风扇与 PCIe 吞吐，含热节流等事件检测
+- 自动发现并监控 vLLM/SGLang/llama.cpp 等引擎，输出 TTFT、inter-token 延迟、KV 缓存、SLO Goodput
+- 可自由拖拽布局的仪表盘：多命名页面、面板钉定引擎、墙面屏引擎轮换
+- cargo/crates.io、源码脚本、Docker 镜像与 Compose 多种部署路径
 
 ## 适用场景
 
-- 监控 DGX Spark 或云 GPU 主机上的推理服务性能
-- 同时对比一台主机上运行的多个 vLLM 引擎
-- 在训练或推理时观察 GPU 温度、功耗与降频事件
-- 为机房墙面屏幕配置自轮播的监控页面
+- 监控 GPU 服务器上同时运行的多个 vLLM 推理进程的吞吐与延迟
+- 排查 GPU 热节流、功耗限制等硬件事件
+- 在训练/推理主机上搭建共享的实时健康看板与墙面显示
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ Rust 后端 + React 前端的实时监控面板：通过 NVML/sysinfo/procfs 以
 
 > L3: Real-time hardware and LLM inference monitoring for Linux systems with NVIDIA
 > L6: A Rust backend collects GPU, CPU, memory, disk, and network metrics alongside
-> L83: **LLM Engine Monitoring** (vLLM, SGLang, llama.cpp and infernix via Prometheus metrics)
+> L83: **LLM Engine Monitoring** (vLLM, SGLang, llama.cpp, infernix and Hibana via Prometheus metrics)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bf783e1f5cfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `75f277c7073a` · [字段定义](../../DATASET.md)*

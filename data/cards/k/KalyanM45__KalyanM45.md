@@ -2,9 +2,9 @@
 
 ⭐ 42 · 推送 2026-12-06 · [GitHub](https://github.com/KalyanM45/KalyanM45) · [官网](https://kalyanm45.github.io) · 个人维护
 
-**个人 GitHub 主页 README：AI/ML 从业者自我介绍与作品导航**
+**AI/ML 开发者 Hema Kalyan 的 GitHub 个人主页仓库**
 
-这不是软件项目，而是 Hema Kalyan（KalyanM45）的个人 GitHub Profile README：自述 3 年以上 AI/ML 模型构建与部署经验，现任 ZoomRx Product Associate；页面列出兴趣方向（面向开发者与学生的 AI 工具、医疗与金融教育、社区协作）、简历/Medium/LinkedIn 链接、GitHub Sponsors 赞助入口、项目主题涵盖 Web 爬取、聊天机器人、NLP 与计算机视觉，并嵌入 GitHub 统计卡片。无可安装或运行的代码。
+这是 GitHub 个人主页（profile）仓库，内容为个人介绍而非可安装运行的软件：自我介绍在 AI/ML 领域工作 3 年以上，列出简历、Medium 博客、LinkedIn 链接与 GitHub Sponsors 赞助入口，展示个人兴趣方向（医疗与金融教育、开发者工具）、社区成就（GitHub stars/followers、LinkedIn Top Voice）、GitHub 统计卡片与 streak 图。全仓库无安装说明、无代码使用文档。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 个人简介与经历自述（AI/ML 3 年+，ZoomRx Product Associate）
-- 指向简历、Medium 博客与 LinkedIn 的链接
-- 列出的端到端项目方向：Web 爬取、聊天机器人、NLP、计算机视觉
+- GitHub 个人 profile README，非软件项目
+- 链接简历、Medium 博客与 LinkedIn
+- 嵌入 GitHub stats 与 streak 统计卡片
 
 ## 适用场景
 
-- 了解该开发者的背景与开源项目入口
-- 通过链接跳转其机器学习与 AI 项目仓库
+- 了解该作者的背景与开源项目入口
+- 联系或赞助该作者
 
 ## 场景标签
 
- · 领域:个人主页/开发者介绍
+ · 领域:开发者个人主页
 
 ## 证据(README 行号)
 
 > L1: Hi there, I'm Hema Kalyan👋
 > L3: I'm an Artificial Intelligence and Machine Learning professional with 3+ years of hands-on experience in innovating 
-> L32: * Check out my Projects: Machine Learning and AI Projects
 
 ## 星数曲线
 
@@ -53,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `37d6ab8254d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b073cd091cd6` · [字段定义](../../DATASET.md)*

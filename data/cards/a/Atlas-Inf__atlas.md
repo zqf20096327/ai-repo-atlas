@@ -1,10 +1,10 @@
 # Atlas-Inf/atlas
 
-⭐ 51 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Atlas-Inf/atlas) · [官网](https://atlasinference.dev) · 组织维护
+⭐ 51 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/Atlas-Inf/atlas) · [官网](https://atlasinference.dev) · 个人维护
 
-**为 GB10/Strix Halo 工作站本地运行 LLM 的 Rust 推理引擎**
+**本地 LLM 推理引擎：在自有硬件上一条命令运行模型**
 
-用纯 Rust 与 CUDA 编写的 LLM 推理引擎，面向 NVIDIA DGX Spark（GB10）与 AMD Strix Halo 工作站，单二进制分发，运行时无 Python 与 PyTorch 依赖，内核以 PTX 形式内置由驱动 JIT。支持 MTP/DSpark 等投机解码、NVMe 权重卸载，提供 OpenAI 与 Anthropic 兼容的 API 端点（流式、工具调用、reasoning traces）。支持 NVIDIA（容器/脚本）与 AMD ROCm（源码编译，Linux/Windows）两条路径，内置按硬件+模型组合定制的内核，AGPLv3 许可。
+纯 Rust 编写的本地推理引擎，单一二进制（约75 MB）附带预编译内核，无 Python、无 PyTorch 依赖，启动时从 config.json 自动选择内核。同一引擎统一覆盖 NVIDIA DGX Spark/GB10 与 AMD Strix Halo，提供 OpenAI、Anthropic 与 Responses 兼容 API 端口，支持流式、视觉、工具调用。当前支持 GB10 与 Strix Halo，另有实验性 Apple Silicon 后端；内核按硬件与模型组合逐一调优。以 AGPLv3 社区版发布，并声明双许可。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 单二进制，运行时无 Python/PyTorch/nvcc 依赖
-- OpenAI 与 Anthropic 兼容 API，支持流式、工具调用与 reasoning traces
-- PTX 预编译内核随二进制分发，驱动 JIT 加载
-- NVMe direct parallel pread 卸载，在 ~90GB 显存中运行 ~180B MoE 模型
+- 纯 Rust 单二进制，零 Python/PyTorch 依赖
+- 同一引擎统一支持 NVIDIA GB10 与 AMD Strix Halo
+- 同端口提供 OpenAI、Anthropic、Responses 兼容 API
+- 按硬件与模型组合提供预编译定制内核
 
 ## 适用场景
 
-- 在 DGX Spark 或 Strix Halo 上本地部署并服务大模型
-- 为本地推理暴露 OpenAI/Anthropic 兼容端点接入现有工具链
-- 在统一内存 APU 上以 ROCm 路径编译运行
+- 在本地 DGX Spark 或 Strix Halo 上离线运行 LLM
+- 用 OpenAI 兼容接口给本地应用接入自托管模型
+- 不依赖云 API 在桌面机器上做推理部署
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L26: Atlas is a high-performance, pure Rust & CUDA LLM inference engine purpose-built for prosumer workstations (NVIDIA 
-> L33: - **OpenAI & Anthropic Compatible**: Drop-in API endpoint supporting streaming, tool calling, and reasoning traces.
-> L113: Strix Halo is a unified-memory APU, so the validated path is the native binary built against ROCm with no containe
+> L26: Atlas is an open source, pure Rust local AI inference engine built to run uniformly across NVIDIA (DGX Spark / GB10
+> L6:  Pure Rust inference. Zero dependencies. One command.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `8ab1a684f540` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a8696ade54c3` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
-**终端里的多模型 LLM CLI：接入 14 家 provider 并内置 coder agent**
+**终端里的多模型 LLM CLI 客户端，带 coder agent 与质量检查框架**
 
-以单个 Go 二进制发布的命令行 AI 客户端：通过统一接口接入 14 个 LLM provider，支持对话中途切换模型与自动故障转移。内置 ReAct 循环的 /coder agent（50 个工具、allow/ask/deny 策略、shadow 仓库检查点）、/moa 多模型交叉评审、七种质量模式、APM 风格实时仪表盘、MCP/ACP 客户端与服务端、Telegram/Slack 等聊天网关、Kubernetes operator，以及本地加密存储的长期记忆（Obsidian vault 形式）。交互、单次管道、浏览器 UI 等多种运行面共享会话。
+Go 编写的单二进制命令行应用，通过统一接口接入 14 个 LLM 提供商，支持会话中途切换模型、自动故障转移和成本/令牌统计。内置 ReAct 循环的 /coder agent（50 个工具，带 allow/ask/deny 策略与影子仓库检查点）、Mixture-of-Agents 交叉评审、七种质量模式（Self-Refine、CoVe、Reflexion、RAG+HyDE 等）。同一 agent 可经 MCP/ACP、浏览器 UI、聊天应用网关、gRPC 服务与 Kubernetes operator 使用；数据默认 AES-256-GCM 加密。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 14 个内置 provider 统一接口，支持 fallback 链与 prompt caching
-- /coder agent：50 个工具经 allow/ask/deny 策略管控，编辑有可回退检查点
-- /moa 多模型交叉评审与七模式质量 harness（Self-Refine、CoVe、RAG+HyDE 等）
-- 会话/记忆/工具跨终端、浏览器、聊天应用、gRPC、Kubernetes 共享
+- 14 个内置 LLM 提供商统一接口，含回退链与中途切换
+- /coder agent：50 个工具、策略门控、可回滚检查点
+- 七种质量模式与 Mixture-of-Agents 交叉评审
+- 终端/浏览器/编辑器/聊天应用/K8s 共享会话与工具
 
 ## 适用场景
 
-- 在终端里与多个 LLM 对话并随时切换 provider 或模型
-- 让 coder agent 在受控策略下读写代码、跑测试并生成提交信息
-- 通过 Telegram/Slack/Discord/WhatsApp 接入同一个 agent 会话
-- 在 Kubernetes 上运行 AIOps operator 处理事故与修复提案
+- 在终端与多个 LLM 提供商交互式对话或管道式单次提问
+- 让 agent 在受控策略下读写、测试代码库
+- 通过 Telegram/Slack/Discord/WhatsApp 网关复用同一 agent
+- 在 Kubernetes 中运行带审批的运维修复 operator
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L10:  14 LLM providers · an autonomous coder agent · a seven-pattern quality harness
-> L138: 14 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
+> L7:  One binary for AI everywhere you work:
+> L47: - **Every major model, one interface.** Switch provider or model mid-conversation; fail over automatically; keep co
+> L139: 14 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3a7093dbfac0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c7d26ec059cd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 120 · TypeScript · 推送 2026-12-06 · [GitHub](https://github.com/i-am-bee/beeai-framework-ts-starter) · 组织维护
 
-**BeeAI Framework 的 TypeScript 项目启动模板**
+**BeeAI Framework 的 TypeScript 快速起步模板**
 
-基于 Bee Agent Framework 的 TypeScript 起始模板：提供完整项目脚手架（linting/formatting），内置两个示例能力——通过 gRPC 服务安全执行任意 Python 代码的 Bee Code Interpreter，以及基于 OpenInference Instrumentation 的 agent 决策可观测性（可搭配 Phoenix 查看 spans）。要求 Node.js >18 与容器系统（Docker/Rancher/Podman），LLM 提供方可选外部 WatsonX/OpenAI/Groq 或本地 Ollama（默认）。面向希望快速上手 BeeAI Framework 的开发者。
+一个让开发者快速上手 BeeAI Framework 的 TypeScript 项目模板：预置完整的工程配置（lint/format），提供运行 agent 的入口脚本，通过 Bee Code Interpreter（gRPC 服务）安全执行任意 Python 代码，并可通过 OpenInference Instrumentation 包对 agent 决策过程做可观测性追踪（可配合 Phoenix 查看 spans）。默认 LLM 提供方为本机 Ollama，其他提供方需安装对应包并在 .env 中配置。要求 Node.js 20+ 及 Docker/Rancher/Podman 容器环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Bee Agent Framework 的 TypeScript 项目模板（含 linting/formatting）
-- gRPC 架构的 Code Interpreter 安全执行任意 Python 代码
-- OpenInference Instrumentation 提供 agent 决策 spans 可观测性
-- 默认 LLM 提供方为本地 Ollama，也可切换 WatsonX/OpenAI/Groq
+- 通过 Bee Code Interpreter（gRPC）安全执行任意 Python 代码
+- OpenInference Instrumentation 提供 agent 决策的可观测性追踪，可配合 Phoenix 查看 spans
+- 预置 TypeScript 工程配置（lint 与 formatting）
+- 多 LLM 提供方可切换，默认为本机 Ollama
 
 ## 适用场景
 
-- 快速启动一个基于 BeeAI Framework 的 TypeScript agent 项目
-- 让 agent 在沙箱中执行 Python 代码
-- 通过 Phoenix 查看 agent 运行轨迹与决策过程
+- 快速创建一个基于 BeeAI Framework 的 agent 项目
+- 让 agent 安全执行 Python 代码完成任务
+- 对 agent 的内部决策做链路追踪与调试
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: This starter template lets you quickly start working with the BeeAI Framework in a second.
 > L9: - 🔒 Safely execute an arbitrary Python Code via Bee Code Interpreter.
-> L10: - 🔎 Get complete visibility into agents' decisions using our OpenInference Instrumentation for BeeAI package.
+> L62: The Bee Code Interpreter is a gRPC service that an agent uses to execute an arbitrary Python code safely.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `8560ac2ab115` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `69fd8b19e23b` · [字段定义](../../DATASET.md)*

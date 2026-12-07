@@ -2,9 +2,9 @@
 
 ⭐ 37 · Julia · MIT · 推送 2026-12-04 · [GitHub](https://github.com/kahliburke/KaimonSlate.jl) · [官网](https://kahliburke.github.io/KaimonSlate.jl/dev/) · 个人维护
 
-**响应式 Julia notebook：单元格 DAG、跨机执行与 AI 助手**
+**响应式 Julia 笔记本：跨机分布式执行单元格并内建 AI 助手**
 
-基于响应式单元格的 Julia 笔记本：单元格构成依赖图，改动后仅下游单元格重算；单元格可标记 region 到远程机器（GPU 服务器/云 VM）执行，跨机数值经加密内容寻址通道自动传输；输出含 CairoMakie 图、ECharts 交互图与可排序表格；昂贵单元格按内容寻址做磁盘缓存；内置发布管理器支持 GitHub Pages/Netlify/S3 等目标并可导出 PDF/HTML/自包含 .jl；AI agent 将修改以普通单元格形式写入 .jl，可选 Claude 或本地模型运行，仅安装 Kaimon 时可用，standalone 模式无 AI agent。需 Julia 1.12+。
+面向 Julia 用户的响应式笔记本工具：单元格构成依赖图（DAG），改动值或控件后仅下游单元格重算；单元格可标记 region 在远程机器（GPU/大内存/云主机）上运行，数据经加密内容寻址通道自动传输。输出以交互方式流式渲染到浏览器（CairoMakie、ECharts、可排序表格等），昂贵单元格按内容寻址缓存。内建 AI 代理以普通单元格形式改写 .jl 文件，可在 Claude 或本地模型上运行，需 Kaimon 扩展才可用；standalone 模式下无代理功能。需 Julia 1.12+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单元格依赖图：仅下游重算，无隐藏内核状态
-- 单元格可分发到远程机器执行，加密内容寻址通道传值
-- 内容寻址磁盘缓存与时间线回放历史运行状态
-- 发布为网站并导出 PDF/HTML/自包含 .jl（含环境与 git 历史）
+- 单元格按依赖图增量重算，并作为跨机执行计划自动分发
+- AI 代理直接向 .jl 写入单元格，支持 Claude 或本地模型（需 Kaimon）
+- DAG 面板可视化单元格状态、耗时与每格运行机器
+- 发布为网站（GitHub Pages/Cloudflare/Netlify/S3/R2）并可导出 PDF/HTML/自包含 .jl
 
 ## 适用场景
 
-- 在本地交互而把重计算单元放到 GPU 服务器或云 VM 上跑
-- 用响应式笔记本文档化数据科学工作流并发布成网站
-- 让 AI agent 以单元格形式增改控件、绘图或重构流水线
+- 编写需要分布式或远程 GPU 执行的 Julia 数据分析笔记本
+- 制作带滑块等控件的交互式图表与演示幻灯
+- 将笔记本发布为网站并归档 DOI 以便复现
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`数据分析` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10: A reactive Julia notebook for ambitious work. Cells can run across several machines, large live output stays intera
 > L34: The agent edits the notebook by writing cells into the same `.jl` you edit. Ask it to add a control, draw a plot, o
-> L114: - **With Kaimon** — per-notebook workers, each pinned to the notebook's Julia project, plus the AI agent's `slate.
+> L115: - **Standalone** — `slate --own my_analysis.jl` runs the hub in-process, no Kaimon required. Cells, widgets, figur
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b057de533089` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c963b9f86f77` · [字段定义](../../DATASET.md)*

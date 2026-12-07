@@ -2,9 +2,9 @@
 
 ⭐ 41 · Lua · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 组织维护
 
-**Roblox 内运行的通用 AI Agent 工作区**
+**在 Roblox 内运行的通用 AI agent 工作区**
 
-运行在 Roblox 客户端内的开源 AI 工作区：通过 loadstring 加载发布客户端，用户自行接入 OpenAI 兼容服务商或自定义端点，执行游戏环境检查、脚本构建与工具调用。提供 Master Vault 知识库、微目标任务分解、子代理委派、代码工作区、MCP/Obsidian 本地桥接等模块。工具权限分只读/确认/完全访问三档，支持按服务商设置每分钟请求限额。4.1.1 版本移除内置社区连接，仅保留用户自配端点；需在支持 loadstring 的执行器中运行。
+Project UAI 是嵌入 Roblox 客户端的 AI 工作区：用户接入自选的 OpenAI 兼容 provider 或自定义端点后，可通过原生工具让 AI 检查游戏环境、编写脚本并执行操作。功能包括 Markdown 知识库（Master Vault）、目标拆解（Micro-goals）、子 agent 委派、代码工作区、本地桥接（MCP/Obsidian/浏览器 Cowork）与 UI 定制。发布形态为在 executor 中加载的客户端脚本，需用户自设主密码或选择不加密，4.1.1 起移除内置免费通道，模型服务完全由用户自行添加。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 在 Roblox 客户端内运行 Claude Code 风格的 Agent 循环
-- 用户自行接入 OpenAI 兼容服务商或自定义端点（BYOK）
-- Master Vault 本地 Markdown 知识库与微目标任务管理
-- 可选本地桥接提供 MCP 访问、浏览器工作区与 Obsidian 支持
+- Claude Code 风格的 agent 循环，通过原生工具检查并自动化 Roblox 环境
+- 支持任意 OpenAI 兼容 provider 或自定义端点，BYOK 模式不自动添加服务
+- 工具权限模式（Allow everything / Ask first / Read only / Full access）与子 agent 作用域继承
+- 可选本地桥接提供 MCP、CLI 路由与 Obsidian vault 支持
 
 ## 适用场景
 
-- 在 Roblox 中通过对话让 AI 检查和操作游戏环境
-- 构建可复用的 Roblox 脚本与 Bug 修复知识库
-- 将 AI 工作区嵌入自己的 Roblox 宿主脚本
+- 在 Roblox 内与自选模型对话并自动化游戏环境操作
+- 把技术配方、修复记录存成可搜索的本地知识库
+- 让子 agent 在受控权限下代办构建或脚本任务
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` · 领域:编码与开发
+`编码 Agent` `AI 助手` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `33ffb3244158` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2cda893bfe60` · [字段定义](../../DATASET.md)*

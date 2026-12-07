@@ -1,16 +1,16 @@
 # Krocean/PPHTML-BD
 
-⭐ 132 · PowerShell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
+⭐ 132 · PowerShell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护 · 中文 README
 
-**让 AI 把可交互网页嵌进 PPT 放映的 agent 技能**
+**让 AI 在 PowerPoint 幻灯片内嵌入可交互网页的 agent 技能**
 
-一个 Claude Code / Codex / Gemini CLI 使用的 agent skill：用自然语言让 AI 将内容写成 HTML 页面并打包成单个 .pptm，在 PowerPoint 幻灯片放映中通过内嵌宏调用 WebView2（Edge 引擎）实时运行网页，支持滚动、动画、Canvas、输入框等浏览器能力；同时提供 .pptx 转 HTML、HTML 转可编辑形状、放映中批注/跳页工具、自动放映检查（doctor/check-html）等脚本。Mac 制作路径需 Python 3.9+，Windows 制作需桌面版 PowerPoint；接收方无需安装任何东西。MIT 许可。
+一个面向 AI agent（Claude Code、Codex、Gemini CLI）的技能仓库：按用户口述内容生成 HTML 页面并打包为单个 .pptm 文件，在 PowerPoint 幻灯片放映中通过宏调用 WebView2（Edge 引擎）在幻灯片位置渲染网页；同时附带浏览器可打开的 .html 版本。提供 23 种示例页面、17 种主题、5 种演示结构模板，以及样式模仿、已有 PPT 转 HTML、HTML 转 PowerPoint 可编辑形状（.pptx）、放映中编辑/投票、自动放映检查等脚本。Windows 制作需 Windows 10/11 与 PowerPoint 桌面版，Mac 制作需 Python 3.9+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- HTML 页面嵌入幻灯片放映，运行于 WebView2（Edge 引擎），无宏环境降级到 Microsoft 365 交互内容或静态图
-- 内置 23 种示例页、17 种主题、5 种页面编排模板；支持按 URL/PPT/图片提取设计风格
-- .pptx→单文件 HTML、HTML→可编辑形状 .pptx 双向转换脚本
-- 自动放映验证：隐藏窗口中逐页检查渲染错误
+- 幻灯片放映中嵌入可滚动、动画、3D、输入框的实时网页（WebView2/IE11 回退/静态图三级降级）
+- 支持 Claude Code、Codex、Gemini CLI 三种 agent 调用，也可不用 AI 直接运行 PowerShell/Python 脚本
+- 一个 .pptm 文件跨 Windows/Mac 播放，宏被禁时可用 Microsoft 365 交互式内容或网页版
+- 可将 HTML 重绘为无宏、可在 PowerPoint 中编辑形状的 .pptx
 
 ## 适用场景
 
-- 需要 PPT 文件格式但希望页面能滚动、交互、有动画的演示场景
-- 向已有 PPT 的指定幻灯片位置插入现成 HTML 页面
-- 把现有 .pptx 转成浏览器可打开的网页版讲稿
-- 无服务器、单文件分发给无法安装插件的接收方
+- 把带交互演示（投票、画笔、输入）的内容做成可放映的 PPT
+- 需要交付 .pptm/.pptx 文件但希望页面像网页一样动起来
+- 把已有 PPTX 转为可在浏览器翻页、含演讲者备注的单文件 HTML
 
 ## 场景标签
 
- · 领域:办公/演示工具
+ · 领域:办公/演示文稿工具
 
 ## 证据(README 行号)
 
 > L19: AI(Claude Code·Codex·Gemini CLI)에게 "이 내용을 눌러 볼 수 있는 발표 자료로 만들어 줘"라고 말하면 `.pptm` 이 나옵니다.
-> L104: - 슬라이드 쇼가 시작되면 파일 안의 작은 매크로가 **Microsoft Edge 의 엔진(WebView2)** 을 슬라이드 쇼 창 안, HTML 자리 위에 정확히 띄웁니다. 페이지는 파일 안에 들어 있습
-> L122: - AI에 제작을 맡기려면 아래 에이전트 중 하나를 사용합니다. 두 제작 경로 모두 터미널에서 직접 실행할 수 있습니다.
+> L126: |AI|쓰는 프로그램|
+> L130: |Gemini|Gemini CLI (터미널의 `gemini`)|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `493110c85fc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fce401ee8d83` · [字段定义](../../DATASET.md)*

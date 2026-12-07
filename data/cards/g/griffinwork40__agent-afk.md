@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/griffinwork40/agent-afk) · [官网](https://agentafk.com) · 个人维护
 
-**可无人值守运行并回传完成回执的编码 agent CLI**
+**可离开键盘的自主编码 agent：跑任务、自验证、发消息通知**
 
-基于 Node 的开源命令行 agent 框架：启动任务后由 daemon 无头运行，自动构建功能并验证自身产出，可通过 Telegram 通知用户，运行记录以只读回执形式展示工具调用、决策与成本。提供 REPL、one-shot、daemon、Telegram 四种表面共享同一会话与记忆存储，内置跨会话记忆（Markdown 热记忆 + SQLite/FTS5 事实归档）、子 agent 编排与并行多 agent 工作流。状态存于 ~/.afk/，本地无遥测；支持 Claude Code/Codex 凭据与插件迁移。
+基于 Node 的 CLI 编码 agent 框架：提供一次性对话、交互式 REPL、无头 daemon、Telegram bot 四个表面，共享同一会话管理器与跨会话记忆（热记忆 Markdown + SQLite 事实档案）。任务完成后生成 append-only 追踪记录与人类可读回执，含工具调用、门控决策与成本。默认用 Anthropic 模型，也支持 OpenAI 与本地模型（如 Ollama）。无逐步工具审批流程，定位为无人值守场景；数据本地存储，无远程遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- daemon 无头运行 + Telegram 通知，任务完成后回执每步操作与决策
-- 跨会话记忆：热记忆（≤1,500 token 注入）与 FTS5 全文可检索事实归档
-- 内置编排器（/mint、/diagnose、/research 等）与并行多 agent 竞争工作流（afk farm）
-- 支持任意模型提供商及本地模型（Ollama/LM Studio/OpenAI 兼容端点）
+- 四个表面（REPL/one-shot/daemon/Telegram）共享同一会话管理器与记忆
+- 每次运行生成 append-only 追踪与回执，可审计工具调用与成本
+- 热记忆 + FTS5 SQLite 事实档案的跨会话记忆机制
+- afk farm 在并行 worktree 中派生 N 个 agent 并按测试/lint 评分
 
 ## 适用场景
 
-- 下班前把功能开发任务交给 daemon，完成后手机收到通知并审阅回执
-- 通过 Telegram 在手机上与 agent 会话执行任务
-- 用并行多 agent 在不同方案中跑测试打分并选出胜出实现
-- 在团队项目中沉淀偏好、约定与决策记忆供后续会话复用
+- 把长任务交给 daemon 过夜运行，完成后手机收到通知
+- 事后审计 agent 运行回执，核验每步工具调用与决策
+- 用 Telegram 在手机上继续与编码 agent 会话
+- 对同一任务并行派生多个 agent 方案并自动评分选优
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L47: - **Chat from your terminal** — `afk chat "..."` for one-shot, `afk` for an interactive REPL with full tool access 
-> L51: - **Built-in orchestrators** — `/mint`, `/diagnose`, `/spec`, `/research`, `/ship`, `/review` dispatch subagent wav
+> L3: **This is an autonomous coding agent.** I built this because I was frustrated with Claude and all of the mainstream 
+> L46: - **Hand long work off to a daemon** — `afk daemon` runs headless. Pair it with `send_telegram` and you get pings o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6f53771058fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2f955cd39f8c` · [字段定义](../../DATASET.md)*

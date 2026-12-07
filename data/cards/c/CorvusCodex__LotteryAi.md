@@ -2,9 +2,9 @@
 
 ⭐ 159 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/CorvusCodex/LotteryAi) · 个人维护
 
-**用机器学习预测彩票号码的 Python 脚本，附带付费预测服务**
+**用机器学习预测彩票开奖号码的 Python 脚本工具**
 
-单文件 Python 脚本 LotteryAi.py：读取 CSV 格式的历史开奖数据，基于 numpy/tensorflow/keras 训练模型并在控制台输出预测号码组合（前 10 行）与 ASCII 图形。README 声明针对 CUDA、Threadripper 与多 GPU 优化。仓库同时推广 Telegram 机器人与 Buy Me a Coffee 上的付费预测报告、编译版独立应用及数据集销售，代码声明仅供教育与研究用途，且声明彩票结果本身随机、预测无准确性保证。
+LotteryAi 是一个彩票号码预测脚本：读取以逗号分隔的历史开奖结果数据文件，运行 LotteryAi.py 基于 TensorFlow/Keras 训练模型，并在控制台输出 ASCII 图画与前十行预测号码组合。面向彩票玩家与研究者使用。README 声明预测基于历史数据，彩票结果本质随机，不保证准确；代码仅供教育与科研用途，无任何担保。提供 pip 依赖安装方式，另有付费的云端分析与 Windows 独立编译版购买入口。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 读取 CSV 历史开奖数据训练模型并生成预测号码
-- 依赖 numpy/tensorflow/keras，pip 安装依赖后运行脚本
-- README 声明针对 CUDA、Threadripper 与多 GPU 优化
-- 附带 Telegram 付费预测机器人与付费报告/独立应用销售渠道
+- 读取 CSV 格式历史开奖数据训练预测模型
+- 基于 TensorFlow/Keras 生成前十行预测号码
+- 支持 CUDA 与多 GPU 优化运行
+- 提供付费云端分析报告与 Windows 编译版购买渠道
 
 ## 适用场景
 
-- 我想用自己的历史开奖数据训练模型并生成号码预测
-- 我想研究彩票预测的机器学习实现方式
+- 用历史开奖数据训练模型并生成号码组合
+- 作为机器学习预测流程的教学/研究示例
+- 无本地硬件时购买云端分析报告
 
 ## 场景标签
 
- · 领域:博彩预测/机器学习脚本
+ · 领域:预测/博彩分析
 
 ## 证据(README 行号)
 
 > L6: LotteryAi is a advanced lottery prediction artificial intelligence that uses state-of-the-art machine learning to pr
-> L53: Once you have the data file, you can run the `LotteryAi.py` script to train the model and generate predictions. The
+> L50: Once you have the data file, you can run the `LotteryAi.py` script to train the model and generate predictions. The
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `d61cea652d7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `179ccf3cae23` · [字段定义](../../DATASET.md)*

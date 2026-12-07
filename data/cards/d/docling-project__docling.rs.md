@@ -2,9 +2,9 @@
 
 ⭐ 171 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
-**用 Rust 将 PDF/Office/音视频等文档转为 Markdown 与 RAG 可用格式**
+**Rust 重写的文档转换器：把 PDF/Office/音频转为 LLM/RAG 可读格式**
 
-IBM docling 的 Rust 移植，以单个静态二进制把 PDF、Office、HTML、扫描件、音频/视频转换为 Markdown、docling JSON、RAG chunks 等输出，内置布局分析、TableFormer 与 OCR（ONNX 模型，小于 1 GB）。提供 CLI、Python/Node/Rust 绑定、C ABI、HTTP 服务、wasm 浏览器版与 MCP 服务器；提供 MarkItDown/Marker/MinerU 的替换式导入路径。crate 之间要求完全相同的版本号，需一起升级。
+IBM docling 的 Rust 移植，以单个静态二进制把 PDF、Office、HTML、扫描件、音视频转换为 Markdown、docling JSON、RAG chunks 等输出，内置布局分析、表格识别与 OCR（ONNX 模型，低于 1GB，无需 Python/PyTorch）。提供 CLI、Rust/Python/Node 绑定、wasm 浏览器版、兼容 docling-serve 的 HTTP 服务器、MCP 服务器，以及面向 LangChain/AutoGen/Microsoft Agent Framework 的加载器扩展；另附 docling-rag 子系统（REST API + Web UI）。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@ IBM docling 的 Rust 移植，以单个静态二进制把 PDF、Office、HTML、
 
 ## 能力要点
 
-- PDF、Office、HTML、扫描件、音视频转 Markdown/JSON/chunks，输出与 Python docling 逐字节一致
-- 单静态二进制，无 Python 与 PyTorch；提供 MarkItDown、Marker、MinerU 的替换式导入
-- 提供 CLI、HTTP 服务、MCP 服务器、wasm 浏览器版及 Rust/Python/Node/C/C#/Go/Java/Swift 绑定
-- 附带 docling-rag 子系统：chunk、embed 与检索的 REST API 及 Web UI
+- 单二进制转换 PDF/Office/HTML/扫描件/音视频，无需 Python 与 PyTorch
+- 兼容 MarkItDown/Marker/MinerU 的 API，可换 import 迁移
+- MCP 服务器供 Claude Desktop/Cursor 等调用 convert 工具
+- 面向 LangChain、AutoGen、Microsoft Agent Framework 的 pip 扩展
 
 ## 适用场景
 
-- 把文档库批量转换为 RAG 管线可读取的 chunks
-- 在无 Python 环境下通过 CLI 或 HTTP 服务做文档解析
-- 通过 MCP 让 Claude Desktop/Cursor 等客户端读取本地文档
-- 浏览器本地端（wasm）转换文档且数据不出设备
+- 为 RAG 管线批量把文档转为 Markdown/chunks
+- 本地浏览器内（wasm）转换文档且不上传数据
+- 通过 docling-serve 兼容接口接入 Open WebUI、n8n、Dify
+- 给 Agent 框架提供文档读取与索引工具
 
 ## 场景标签
 
-`文档解析` `RAG` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: **docling.rs** converts documents — PDF, Office, HTML, scans, audio — into
-> L17: Markdown, docling JSON and the other shapes an LLM or a RAG pipeline can
-> L121: - **From Python docling:** `from docling_rs import DocumentConverter`;
+> L129:  Typst… through pandoc), WebVTT subtitles, RAG chunks and page images
+> L140: - **AI agents (MCP):** `docling-rs mcp` gives Claude Desktop, Claude Code,
+> L159: - **RAG:** `docling-rag` — chunk, embed and search with a REST API and a web
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8049410e6e78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `07007afc67e1` · [字段定义](../../DATASET.md)*

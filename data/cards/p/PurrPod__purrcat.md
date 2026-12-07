@@ -1,10 +1,10 @@
 # PurrPod/purrcat
 
-⭐ 101 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 个人维护
+⭐ 101 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 组织维护 · 中文 README
 
-**面向开发者的可定制 Agent 基础框架**
+**面向开发者的可定制可扩展 Agent 基础框架**
 
-PurrCat 是一个以信息论为设计理念的 Agent 基础框架，提供 Electron 桌面应用与端口 8000 的 API。核心机制包括：UI 插件架构作为交互通道、yaml 配置的 DAG 工作流编排 Agent Loop、多层混合记忆、共享上下文的 SubAgent。支持插件扩展（skill/ui-plugin/mcp/agentloop 等），兼容 MCP server 与 Agent Skills 格式；带自演化系统（自动生成技能并评估）与 Docker 沙箱隔离执行。README 建议从源码安装以跟进迭代。
+以信息论为设计理念的 Agent 基础框架：任务信息通过 UI 插件、yaml 编排的 DAG 工作流与多层混合记忆进入并流转于 Agent Loop；能力、流程与界面均以插件机制扩展，兼容 MCP 服务器与 Agent Skills 格式技能，可经内置市场安装。内置进化工厂可让 Agent 自建插件并通过评估器校验；执行环境隔离在 Docker 沙箱中。提供脚本一键安装与 Electron 桌面应用，注册全局 purrcat 命令；macOS/Linux 测试覆盖较 Windows 有限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PurrCat 是一个以信息论为设计理念的 Agent 基础框架，提供 Elec
 
 ## 能力要点
 
-- yaml 可配置的 DAG 工作流与 Agent Loop 编排
-- 兼容 MCP server 与 Agent Skills 格式技能，内置插件市场
-- Agent 在 Docker 容器沙箱中执行命令与操作文件
-- 按需向量检索工具与技能以保持长会话缓存命中
+- yaml 编排 DAG 工作流与 Agent Loop，支持按需信息注入
+- 插件生态兼容 MCP 服务器与 Agent Skills 格式，内置市场安装
+- 进化工厂生成技能并附带 SKILL.md 与 evals.json 评估集校验
+- Agent 在专用 Docker 沙箱内执行，主机文件访问受允许/拒绝列表约束
 
 ## 适用场景
 
-- 以插件化方式定制自己的 Agent 工作流与交互界面
-- 让 Agent 自动生成、评估并迭代自身技能扩展
-- 在沙箱环境中安全地让 Agent 执行命令与操作文件
+- 按自身工作流定制 Agent 的执行流程与信息注入时机
+- 为 Agent 安装/自建技能与 MCP 工具并做评估迭代
+- 在沙箱环境中让 Agent 长期自主执行任务
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ PurrCat 是一个以信息论为设计理念的 Agent 基础框架，提供 Elec
 
 ## 证据(README 行号)
 
-> L3: An Agent foundation designed around information theory
 > L7: **Build an Agent That Works Your Way**
 > L100: PurrCat aims to be a customizable, extensible, and sustainably evolving Agent foundation.
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5eb23f5bc090` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5ac884b09a3e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google/sequence-layers) · 组织维护
 
-**JAX/MLX/TF2 序列建模网络层库：支持逐层与逐步执行**
+**面向序列建模研究者的层式/步式统一神经网络层 API 库**
 
-面向序列建模研究的神经网络层 API 与库，同一模型可用声明式语法定义一次，即同时支持逐层处理（如 teacher-forced 训练）与逐步处理（如自流回归采样），并缓解流式与并行处理中 padding、重采样、因果性相关的常见 bug。可在卷积、循环、注意力等范式间组合，每层提供 tf.lite 部署路径。默认仅安装 JAX 支持，MLX 与 TensorFlow 为可选安装。技术报告可引用。
+基于 JAX、MLX 与 TensorFlow 2 的神经网络层 API 与库，用于构建序列模型；每个层同时支持逐层执行（如 teacher forced 训练）与逐步执行（如自回归采样），并缓解流式与并行序列处理中 padding、重采样与因果性相关的常见 bug。提供声明式、可组合的 API，支持卷积/循环/注意力架构的混搭，所有层支持 tf.lite 部署路径，并可跟踪由 padding 计算出的无效时间步。默认仅安装 JAX 支持，MLX 与 TensorFlow 需额外 extras 安装；声明为非官方支持的 Google 产品。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单一声明式实现同时支持逐层（训练）与逐步（采样/流式）执行
-- 缓解流式与并行序列处理中 padding/重采样/因果性常见 bug
-- 支持卷积、循环、注意力架构混用，每层提供 tf.lite 部署路径
-- 提供 JAX、MLX、TF2 三种框架后端（后两者需可选安装）
+- 每个层同时支持 layer-wise（训练）与 step-wise（流式采样）两种执行方式
+- JAX、MLX、TensorFlow 2 三种后端实现
+- 所有层提供 tf.lite 部署支持
+- 跟踪由 padding 计算产生的无效时间步
 
 ## 适用场景
 
-- 构建可流式运行的实时序列模型（如音频实时生成）
-- 研究与生产共用同一模型定义，避免训练与采样两套实现的不一致
-- 在 Apple silicon 上用 MLX 运行序列模型
+- 构建需要流式推理的序列模型（如自回归采样）
+- 研究与生产场景下复用同一份声明的模型定义
+- 需要导出 tf.lite 部署的序列模型开发
 
 ## 场景标签
 
- · 领域:深度学习/序列建模
+ · 领域:深度学习/序列建模库
 
 ## 证据(README 行号)
 
-> L3: A neural network API and library (in JAX, MLX, TF2) to easily create sequence models that execute both layer-by-laye
-> L32: A key feature of the library is that layers support streaming (step-by-step)
+> L3: A neural network API and library (in Jax, MLX, and TensorFlow 2) for easy
+> L31: A key feature of the library is that layers support streaming (step-by-step)
+> L43: * Support for layer-by-layer and step-by-step processing in a single
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1143b27158f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `61c977bf088b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 176 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Onyxoacolander/ai-image-upscaler) · 个人维护
 
-**Windows 本地 AI 图片放大工具：无需云端最高 4x 超分**
+**Windows 本地 AI 图片放大器：离线将照片放大 2x/4x**
 
-面向 Windows 桌面用户的本地图片超分辨率应用：内置 General/Clean/Anime 三类 ONNX 模型，支持 2x/4x 放大、整文件夹批处理（保留目录结构、可跳过已处理文件、可暂停续跑）、保留 EXIF 与 Alpha 通道，GPU 优先 CPU 回退。模型首次启动解包后离线运行，图片不上传。安装包 1.4 GB，MIT 许可，提供便携版。
+面向 Windows 桌面的图像放大应用，在本地运行超分辨率模型，支持 2x/4x 放大、批量处理整个文件夹、保留 EXIF 与 PNG/WEBP 透明通道。提供 General、Clean、Anime 三种模型分别适配照片、截图文字与动漫 drawings。GPU 优先、无 GPU 时回退 CPU 运行。通过 Releases 页面下载 zip 解压运行，首次启动解包模型后可完全离线使用，图像不上传。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地运行模型，图片不上传、无数量限制、可离线使用
-- 三类模型（General/Clean/Anime）覆盖照片、截图、动漫等场景
-- 批量处理保留文件夹结构，支持暂停/续跑与跳过过滤
-- GPU 优先、CPU 回退，无 GPU 也可运行
+- 本地运行模型，无云端上传、无数量限制、无需账户
+- General/Clean/Anime 三种模型适配照片、截图与动漫
+- 批量模式保持文件夹结构，支持暂停续跑与跳过已处理文件
+- GPU 优先、CPU 回退，Portable 免安装版本
 
 ## 适用场景
 
-- 把手机照片放大到 A3 打印尺寸
-- 批量放大整个图库且保持目录结构
-- 在离线环境处理客户或个人照片
+- 把手机照片放大到 4x 用于打印
+- 批量处理图库中大量截图或动漫图片
+- 本地隐私场景下处理客户照片，不上传云端
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Upscale photos and artwork on your own PC. This app runs a local model, so nothing is uploaded and there is no limit
-> L15: Everything runs locally. The model is downloaded once and then works offline. Your images never leave the machine, 
+> L43: - Local model, no cloud
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eaebca5457ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c51987256dc7` · [字段定义](../../DATASET.md)*

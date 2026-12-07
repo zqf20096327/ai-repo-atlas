@@ -2,9 +2,9 @@
 
 ⭐ 45 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mahpatil/engineering-playbook) · 个人维护
 
-**面向架构师与平台团队的云原生工程规范手册**
+**面向架构师与平台团队的云原生工程标准参考手册**
 
-以 Markdown 文档集合组织的工程参考手册，覆盖架构蓝图、微服务、API 设计、数据架构、网络拓扑、集成模式、CI/CD、可观测性、发布工程等 12 个标准目录，并提供故障排查手册与可复用工程 agent 目录、Claude 模板等 AI 辅助交付内容。使用 git clone 获取后直接阅读，仓库通过 markdownlint/链接检查等质量门禁与 SemVer 标签发布管理文档演进。
+一份以 Markdown 组织的工程标准与实践活动手册，定位为面向架构师、工程师、平台团队与技术负责人的持续更新参考。内容按目录组织：微服务、API 设计、数据架构、多云网络拓扑、集成模式、CI/CD 与 DevSecOps、可观测性等 12 项标准，各标注 Stable/Beta 成熟度；另含故障排查手册与可复用工程 agent 目录。通过 git clone 获取后直接阅读，版本按 SemVer 发布，PR 需通过 markdownlint 与链接检查等质量门。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 12 个标准目录（微服务/API/数据/网络/CI/CD/可观测性等）标注成熟度
-- Agent catalog 与 Claude templates 提供 AI 辅助工程交付内容
-- Troubleshooting 手册覆盖 DNS/SSL/Docker/Kubernetes 等场景
-- GitHub Actions 质量门禁：markdownlint、链接检查、diff 检查
+- 12 项工程标准目录，标注 Stable/Beta 成熟度
+- 覆盖 AWS、Azure、GCP 多云视角
+- 可复用工程 agent 目录与 Claude 模板（Beta）
+- markdownlint/lychee 链接检查的质量门流程
 
 ## 适用场景
 
-- 设计评审时查阅微服务与 API 设计的模式与决策框架
-- 平台/SRE 团队将运维预期转化为可重复的控制项
-- 为团队搭建 AI 辅助工作台与可复用 agent 工作流
-- 向非技术干系人解释技术选择与业务结果的关联
+- 设计评审时对照架构模式与决策框架
+- 平台与 SRE 团队将运维预期固化为可重复的控制项
+- 搭建 AI 辅助的开发工作站与 agent 工作流
+- 向非技术干系人解释技术选择的业务影响
 
 ## 场景标签
 
- · 领域:软件工程/知识文档
+ · 领域:软件工程/架构知识
 
 ## 证据(README 行号)
 
 > L20: This is a living engineering reference for architects, engineers, platform teams, and technical leaders. It brings 
-> L66: |Agent catalog|🚧 Beta|Reusable engineering agents|View|
-> L67: |Claude templates|🚧 Beta|AI-assisted delivery|View|
+> L55: |Standard|Maturity|Focus|Explore|
+> L67: |Agent catalog|🚧 Beta|Reusable engineering agents|View|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `fc98633df984` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `e6a401eb0e93` · [字段定义](../../DATASET.md)*

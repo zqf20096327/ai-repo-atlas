@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Zwony/ecotrace) · [官网](https://ecotracelibrary.com) · 个人维护
 
-**Python 应用与 AI/LLM 流水线的进程级能耗与碳排放测量库**
+**为 Python 应用与 LLM 流水线测量能耗与碳足迹的插桩库**
 
-零配置的硬件级能耗剖析工具：通过 RAPL/NVML/Apple Silicon 采集进程级能耗（Joules/kWh）、运行时延迟与碳排放（gCO2），内置 209 国家/地区的电网碳强度数据，支持离线本地运行。提供函数装饰器、零改码 CLI、LangChain/HuggingFace 回调、CodeCarbon 兼容 API、A/B 实现对比与碳预算门禁，并配套 pytest 插件与 GitHub Action 在 CI 中执行碳排放门控。面向 Python 开发者与绿色计算研究者。
+面向 Python 应用、AI 训练与 LLM 工作负载的进程级能耗与碳排放测量库：通过 RAPL/NVML/Apple Silicon 硬件遥测输出焦耳/kWh、延迟与 gCO2，无需后台守护进程，默认完全本地离线运行。提供函数装饰器、零改码 CLI、LangChain/HuggingFace 回调、A/B 比较、碳预算门禁、pytest 插件与 GitHub Action；支持 Prometheus Pushgateway、Markdown/HTML 报告导出，可选接入托管 Web 仪表盘。要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 进程级隔离的能耗测量（RAPL/NVML/Apple Silicon），50ms 采样
-- LangChain 原生回调，按 run_id 记录 LLM 调用的能耗、碳排放与 token 用量
-- CodeCarbon API 签名兼容（EmissionsTracker/@track_emissions），可零重构迁移
-- 内置碳预算门禁：CLI gate 与 pytest --ecotrace 在 CI 中阻止超标合并
+- 进程级硬件遥测（RAPL/NVML/Apple Silicon），零配置零 API key 本地离线运行
+- LangChain 回调测量每次 LLM 调用/RAG/Agent 的能耗与 token 消耗
+- 碳预算与 CI/CD 门禁：超预算时以退出码 1 阻断合并
+- 兼容 CodeCarbon 的 EmissionsTracker 导入替换
 
 ## 适用场景
 
-- 测量 LLM 调用或 RAG 流水线每次运行的能耗与碳排放
-- 在 CI/CD 中设置碳排放预算门禁，拦截高碳回归
-- 对比两种实现（如 Pandas vs Polars）的能效
-- 记录 HuggingFace 训练过程的逐步排放
+- 测量 LLM 推理与 RAG 流水线每次调用的能耗和碳排放
+- 在 CI 中设置碳预算，防止高碳排放回归合入
+- 对比两种算法/库实现的能耗与执行速度
+- 在 HuggingFace Trainer 中逐步记录训练排放
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/绿色计算与可观测性
 
 ## 证据(README 行号)
 
 > L8: **EcoTrace is a lightweight, zero-configuration hardware profiler for Python applications, AI training pipelines, an
-> L36: - **Native LangChain Callback (`ecotrace.callbacks.langchain`)** — Thread-safe `EcoTraceLangChainCallback` for Lang
+> L10: Hardware-Level Telemetry (RAPL / NVML / Apple Silicon) • Process-Scoped Isolation • Native LLM & LangChain Callback
+> L80: ### Option 3: LangChain & AI Agent Callback (LLM Profiling)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c6eed6c1497a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `178bccd276f1` · [字段定义](../../DATASET.md)*

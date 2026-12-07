@@ -2,9 +2,9 @@
 
 ⭐ 141 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/nikships/muse-cli) · [官网](https://muse-cli-web.web.app) · 个人维护
 
-**在终端访问个人 muse.ai agent 的命令行客户端**
+**在终端使用个人 muse.ai AI 代理的命令行客户端**
 
-muse-cli 是个人 muse.ai AI agent 的命令行客户端：直接对接该服务的网关协议（HTTPS 认证后经 Noise-XX 加密 WebSocket 连接个人 VM），支持终端聊天、侧聊、feed、goals、ideas、sessions 等管理，无需浏览器。所有命令输出 JSON，可管道给 jq、cron 或其他 agent；全屏界面基于 OpenTUI，需 Bun 1.3.14+。登录通过读取浏览器 cookie（Firefox/macOS Chromium 或经 agent-browser、手动复制）完成，文件权限设为 600。面向使用 muse.ai 并偏好终端工作流的用户。
+muse-cli 是连接个人 muse.ai AI 代理的 CLI 客户端：在终端聊天，管理侧聊、feed、目标、想法、任务、邮件与文件，无需浏览器。通过 HTTPS 认证后经 Noise-XX 加密 WebSocket 直连个人 VM 的网关协议。提供基于 OpenTUI 的全屏应用（需 Bun）与纯文本聊天两种模式；所有命令输出 JSON，可管道至 jq、cron 与其它 AI 代理，并附带 agent skill 供编码代理驱动。登录通过导出浏览器 cookie 实现（Firefox 直接读取，macOS Chromium 读钥匙串，Linux/Windows Chrome 走 agent-browser 远程调试，Safari 手动复制）。部分功能按账户灰度开放。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ muse-cli 是个人 muse.ai AI agent 的命令行客户端：直接对接该服�
 
 ## 能力要点
 
-- 直接实现 muse.ai 网关协议：HTTPS 认证 + Noise-XX 加密 WebSocket
-- 所有命令输出 JSON，可脚本化并与其他 AI agent 管道组合
-- raw 子命令可调用全部 457 个网关方法
-- 全屏 TUI（OpenTUI）与普通逐行聊天两种界面，支持 --demo 模式
+- 全命令输出 JSON，可脚本化并供其它 AI 代理调用
+- raw 命令覆盖全部 457 个网关方法
+- 内置 agent skill，编码代理可代为执行只读操作
+- 浏览器 cookie 一键导出登录，token 复用 15 分钟
 
 ## 适用场景
 
-- 不打开浏览器在终端与个人 muse.ai agent 对话
-- 用脚本或 cron 自动化调用 agent 功能
-- 让编码 agent 通过内置 skill 代为操作 muse.ai agent
-- 无障碍场景下用逐行纯文本聊天配合屏幕阅读器
+- 不开浏览器在终端与 muse.ai 代理聊天
+- 用脚本和 cron 自动化代理任务
+- 让编码代理代为查询代理状态与目标
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L16: A command-line client for your personal muse.ai AI agent: chat from the terminal, automate it with scripts, and man
-> L20: - **Script it:** every command prints JSON, so it pipes into `jq`, cron jobs, and other AI agents.
-> L21: - **Full coverage:** named commands for the common tasks, plus a `raw` escape hatch for all 457 gateway methods.
+> L18: A command-line client for your personal muse.ai AI agent: chat from the terminal, automate it with scripts, and man
+> L22: - **Script it:** every command prints JSON, so it pipes into `jq`, cron jobs, and other AI agents.
+> L23: - **Full coverage:** named commands for the common tasks, plus a `raw` escape hatch for all 457 gateway methods.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `0199ded12ea7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ee1b1745aad8` · [字段定义](../../DATASET.md)*

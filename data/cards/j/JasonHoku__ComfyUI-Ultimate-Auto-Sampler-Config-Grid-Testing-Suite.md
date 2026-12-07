@@ -2,15 +2,15 @@
 
 ⭐ 108 · Python · 推送 2026-12-06 · [GitHub](https://github.com/JasonHoku/ComfyUI-Ultimate-Auto-Sampler-Config-Grid-Testing-Suite) · 个人维护
 
-**ComfyUI 采样器/调度器/CFG 等参数网格化批量测试套件**
+**ComfyUI 采样参数网格测试套件：一次跑完批量对比**
 
-由三个 ComfyUI 自定义节点组成的测试与基准工具：Config Builder 构建配置，Sampler Grid 按笛卡尔积批量生成图像网格，Grid Dashboard 以无限画布虚拟滚动浏览数千张结果图。支持多模型/多 LoRA 叠加、CLIP skip、随机种子、智能缓存跳过重复加载、断点续跑、远程 VAE 卸载、注意力后端对比、多机分布式拆分任务，并提供 Revise & Generate 迭代工作流。运行于 ComfyUI 之上，需通过 Comfy Manager 保持 1.9.2 以上版本。
+由三个 ComfyUI 自定义节点组成的测试套件：Config Builder 构建配置、Sampler Grid 按笛卡尔积生成 sampler/scheduler/CFG/prompt/LoRA/模型等参数组合的图片网格、Grid Dashboard 以无限画布交互查看结果。支持多 checkpoint、LoRA 堆叠、CLIP skip、种子策略、智能缓存与断点续跑，可将任务分发到多个 ComfyUI 实例并行处理。面向使用 ComfyUI 做图像生成并需要系统化对比参数的用户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 笛卡尔积引擎一次生成采样器/调度器/CFG/尺寸/Prompt/LoRA 的全部组合
-- 无限画布 dashboard 支持虚拟滚动浏览数千张图像
-- 智能缓存与断点续跑：跳过重复加载与已生成图像
-- 多 Worker 分布式拆分任务并支持模型同步到 worker
+- 笛卡尔积引擎一次生成全部参数组合的图片网格
+- 无限画布仪表盘支持虚拟滚动浏览数千张图
+- 多机分布式处理与模型自动同步到 worker
+- 从 CivitAI API 按 SHA256 自动获取 LoRA 触发词并本地缓存
 
 ## 适用场景
 
-- 对比不同采样器/CFG 组合找最适合当前模型的参数
-- 一次跑多张 checkpoint 与多个 LoRA 叠加的效果网格
-- 局域网多台机器分担大批量网格生成
+- 对比不同 sampler/scheduler/CFG 找到合适出图参数
+- 批量测试多个 checkpoint 与 LoRA 组合效果
+- 用多台机器分担大规模网格生成任务
+- 评估不同 seed 下生成结果的一致性
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L9: **A professional-grade benchmarking and "IDE-like" testing suite for ComfyUI.**
 > L11: Stop guessing which Sampler, Scheduler, Prompt, Denoise, Model, Lora or CFG value works best. This custom node suit
-> L17: This suite is **three separate nodes** that must all be added and wired together. Don't stop after adding just one 
+> L31: |2|**Ultimate Sampler Grid**|The generator — **required**|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2db118fee82e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `eea863801a45` · [字段定义](../../DATASET.md)*

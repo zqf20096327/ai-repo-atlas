@@ -2,15 +2,15 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Lethe044/hermes-incident-commander) · 个人维护
 
-**给 SRE/运维的自主事故检测、诊断与自愈 agent**
+**自主检测、诊断并修复生产事故的 SRE 看门狗工具**
 
-面向生产基础设施运维的自主 SRE agent：监视 CPU/内存/磁盘与 systemd 服务，检测异常后按 P0-P3 分级，跨多维度并行诊断并给出根因推理，可（经允许清单授权后）自动执行修复并验证，生成事后报告。独立 watchdog 模式仅需 Anthropic API key，无需 Hermes 框架即可在 Linux 主机运行；无 API key 时回退为规则诊断。支持通知路由、静默窗口、Prometheus/Grafana 指标、SQLite 事件索引与离线 HTML 仪表盘，默认仅观察模式。
+面向生产基础设施运维的独立 watchdog：按轮询采集 CPU/内存/磁盘指标及 HTTP/TCP/进程检查， breach 触发分诊、通知与可选的自动修复，并从本地 SQLite + 全文检索的事故库中复盘。分诊默认调用 Claude API；当 API key 缺失、网络错误或限流时回退到基于规则的诊断（此时不做自动修复）。提供 Prometheus 指标与 Grafana 面板、离线 HTML 仪表盘、静默时段/风暴限流、systemd 一键安装与 Kubernetes DaemonSet 部署。默认仅观察，重启/删除类操作需通过 allow-list 显式开启。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 事故检测→分级→诊断→自愈→验证→事后报告的完整流程
-- standalone watchdog 仅需 Anthropic API key，无 key 时回退规则诊断
-- opt-in 安全自动修复，配 SAFETY.md 威胁模型与 --dry-run 预览
-- 支持 PagerDuty/Slack/Teams/Discord/webhook 通知与静默窗口、心跳开关
+- CPU/内存/磁盘 + HTTP/TCP/进程检查，只读探测（HTTP 仅 GET）
+- Claude 分诊，API 不可用时回退规则诊断且不做自动修复
+- Prometheus 指标、Grafana 面板与离线 HTML 仪表盘
+- 事故风暴限流、静默时段、心跳 dead-man's switch 与 P0 升级重通知
 
 ## 适用场景
 
-- 自动值守生产主机，降低 P0 事故的 MTTR
-- 夜间无人值守时自动诊断并通知基础设施异常
-- 把事故历史索引进 SQLite，供事后复盘与周报检索
+- 无人值守监控 Linux 主机的资源与关键服务并自动分诊告警
+- 通过 PagerDuty/Slack/Teams/通用 webhook 按严重度路由通知
+- 用本地事故库和周报 digest 做事后复盘与趋势分析
+- 以 DaemonSet 形式每节点部署一个 watchdog
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:DevOps/基础设施运维
 
 ## 证据(README 行号)
 
-> L10: > **An autonomous SRE agent that detects, diagnoses, and heals production infrastructure - then learns from every i
-> L14: watchdog** that runs on any real Linux host with nothing but an Anthropic API key -
+> L76: - 🛟 **Claude being unavailable no longer takes the watchdog down.** A
+> L79:  rule-based diagnosis: the incident is still recorded, indexed and paged
+> L198: - 🛰️ **Standalone Watchdog** - monitor a real host's CPU/memory/disk and failed
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `23ae0f2dcc15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9cafde23b0b7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Claws-ZH/awesome-ai-api) · [官网](https://claws-zh.github.io/awesome-ai-api/) · 个人维护 · 中文 README
 
-**AI API 网关/中转站目录：每日探测并排序 187 家服务**
+**开发者选型 AI API 中转站：每日探测的 189 家网关排行榜**
 
-以清单形式收录 187 个 AI API 网关与中转站，由每日定时探测生成排行榜：检查各网关是否提供真实可用的 OpenAI 兼容 /v1/models 端点，记录区域、模型、引擎指纹、支付方式、延迟与 30 天在线率，并给出评分公式与黑名单机制。面向需要在大量中转服务中做选择的用户，支持中英双语、社区 PR 提交网关、以 JSON 与 Git 历史公开原始数据。
+以 awesome-list 形式维护的 AI API 网关/中转站目录：每日定时探测约 189 家网关的 OpenAI 兼容 /v1/models 端点，生成包含地区、模型、引擎指纹、支付方式、延迟、评分与 30 天稳定性的排行榜，并区分 Verified/Probable/OSS/Needs review 等状态。数据由脚本自动生成且 Git 历史可追溯，社区可经 PR 提交网关与举报，项目另维护黑名单与基准测试脚手架。面向需要在国内外中转服务中做选择的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每日自动探测 187 个网关的 /v1/models 端点真实性
-- 排行榜含延迟、模型数、引擎指纹（new-api/one-api 等）与 30 天在线率
-- 评分公式开源在 scripts/generate_leaderboard.py，无付费置顶
-- 黑名单机制：两次独立举报加 14 天运营方响应窗口
+- 每日自动探测 /v1/models 端点并生成排行榜（189 家网关、92 家确认真实 API）
+- 记录网关引擎指纹（new-api/one-api/dify/litellm 等）
+- 评分公式公开于 generate_leaderboard.py，原始数据 Git 可追溯
+- 黑名单机制：两次独立举报加 14 天运营方响应期
 
 ## 适用场景
 
-- 在数百个 API 中转站中筛选可用且稳定的接入点
-- 查找支持微信/支付宝付款的 Claude、GPT、Gemini 中转服务
-- 提交自己的网关进入收录或举报欺诈网关
+- 挑选一家支持微信/支付宝付款的 Claude 或 GPT 中转 API
+- 核实某家中转站是否真的暴露可用的 OpenAI 兼容接口
+- 上报跑路或质量恶化的网关并查看黑名单证据
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L1: # awesome-ai-api
+> L3: > The world's largest open-source hub for AI API gateways & reseller reviews.
 > L18: We don't just list gateways — **we probe every one of them daily** for a real OpenAI-compatible `/v1/models` endpoi
-> L66: **Total: 187 gateways** · 🔌 **92 with confirmed `/v1/models` endpoint** · 🟢 123 Verified · 🟡 4 Probable · 🧰 4 OSS ·
+> L58: Auto-generated daily at **10:00 SGT (UTC+8)** from live probes. See methodology · history · raw data.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3957d08fbb47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `991c5a1cfa07` · [字段定义](../../DATASET.md)*

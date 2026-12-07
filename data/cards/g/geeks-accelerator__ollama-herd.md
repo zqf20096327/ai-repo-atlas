@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/geeks-accelerator/ollama-herd) · [官网](https://ollamaherd.com) · 组织维护
 
-**面向 Ollama/MLX 集群的本地 AI 推理路由与负载均衡器**
+**把自有 Mac/Linux/Windows 机器组成一个 AI 推理端点的路由器**
 
-将多台设备组成单一推理集群：路由端 herd 为 FastAPI 服务器，节点端 herd-node 通过 mDNS 自动发现并上报心跳与系统指标；按温度、内存匹配、队列深度、延迟等评分将请求路由到最优设备，支持 LLM、视觉、图像生成（mflux/DiffusionKit）、语音转写（MLX Qwen3-ASR）与嵌入五类模型，提供 OpenAI 兼容 API 与实时仪表盘，无配置文件。面向拥有多台机器（尤其 Mac）的本地推理用户。需每台设备运行 Ollama、Python 3.11+；图像生成与语音转写的 MLX 后端仅限 Apple Silicon；每日发送一条匿名遥测，可通过环境变量关闭。
+以 Python 包形式提供的智能路由层：将多台已有机器（Apple Silicon Mac、Linux 服务器、Windows PC）上的 Ollama/MLX 后端聚合成单一端点，提供 OpenAI、Ollama、Anthropic 兼容 API。核心机制包括 8 信号打分路由（温度、内存、队列、延迟等）、mDNS 自动发现、实时仪表盘、模型回退链、每设备容量学习和 57 项健康检查。路由 LLM、视觉、嵌入、图像生成与语音转写五类模型；图像生成与语音转写后端仅限 Apple Silicon。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- mDNS 零配置自动发现节点，herd/herd-node 两条命令组集群
-- 智能评分路由：温度、内存匹配、队列深度、延迟、上下文匹配等
-- 五类模型路由：LLM、视觉、图像生成、语音转写、嵌入
-- OpenAI 兼容 API，Open WebUI/LangChain/CrewAI/Aider 等改 base URL 即可接入
+- OpenAI/Ollama/Anthropic 兼容单一端点，Claude Code 与 Codex 可直连本地模型
+- mDNS 零配置自动发现节点，两条命令组网
+- 8 信号打分路由、自动重试与模型回退链
+- 168 槽每周容量学习与 57 项自动化健康检查
 
 ## 适用场景
 
-- 把家里多台 Mac/Linux/Windows 机器的闲置算力汇成一个推理集群
-- 多客户端共享本地模型时分散请求、避免单点 Ollama 瓶颈
-- 通过一个统一端点同时提供对话、图像生成、转写与嵌入服务
+- 把家里多台 Mac/服务器组成本地 LLM 集群给 Claude Code 使用
+- 让多个 AI 客户端通过一个 URL 访问全部本地模型
+- 按设备负载自动分配推理请求并跟踪各应用用量
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: Turn all your devices into one local AI cluster. Ollama Herd is a smart inference router and load balancer that auto
-> L219: - **`herd`** — FastAPI server with scoring, queues, streaming proxy, trace store, health engine, and dashboard
+> L8: Ollama Herd is an open-source smart AI router that turns the machines you already own (Apple Silicon Macs, Linux ser
+> L21: - **No config files, no Docker required, no Kubernetes**: two commands, mDNS auto-discovery (a container image is t
+> L225: - **`herd`** — FastAPI server with scoring, queues, streaming proxy, trace store, health engine, and dashboard
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8157afc3a0d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `eade424de193` · [字段定义](../../DATASET.md)*

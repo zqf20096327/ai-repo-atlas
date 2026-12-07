@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lm15-dev/lm15-python) · [官网](https://lm15.dev) · 组织维护
 
-**统一请求/响应模型访问各大 AI 提供商的 Python 库**
+**统一请求/响应模型接入各大 LLM 提供商的 Python 库**
 
-仅依赖 Python 标准库的多提供商 LLM 客户端库：定义一次 Request，通过 OpenAILM、AnthropicLM、GeminiLM 三个第一方适配器与 OpenAIChatLM 兼容方言适配器（含 ollama/groq/vllm 等 compat 预设）发送到 OpenAI、Anthropic、Gemini、xAI 及本地模型。提供类型化的流事件、函数工具完整回环、多模态输入、图像/语音生成、错误归一化与异步镜像适配器；不自动执行工具循环，面向想要自建调用层的库开发者。另支持读取 Claude Code / Codex CLI 的本地 OAuth 凭证用于本地开发。
+为所有主要 AI 模型提供商提供统一 Request/Response 抽象的 Python 参考实现：一次编写请求，可发送至 OpenAI、Anthropic、Gemini、xAI、Groq 等云端提供商或本地模型。仅依赖标准库，自带 HTTP 传输，支持同步与异步。定位为低层库：提供类型化的请求、响应、流事件、工具、媒体与错误类型及精确 JSON 序列化，不提供自动工具循环或 DSL，供其他库在其上构建自己的 AI 交互层。另有 TypeScript、Rust、Go 版本共享同一契约。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 标准库实现，0 传递依赖（实时会话的 websockets 为可选）
-- 同一 Request 形状覆盖第一方适配器与 OpenAI 兼容服务器（compat 预设含默认 base_url）
-- 类型化流事件、跨提供商错误归一化（AuthError/RateLimitError 等）与规范化 JSON 序列化
-- 可复用 Claude Code / Codex CLI 的本地登录凭证（限本地开发）
+- 仅标准库，无必选依赖，安装体积 0.5 MiB，0 个传递依赖
+- 统一 Request 模型驱动全部提供商适配器，含三个第一方适配器与 OpenAI 兼容方言适配器
+- 流式事件跨提供商归一化，函数工具完整往返与提供商内置工具支持
+- 错误归一化为统一错误层级，另有账号登录/OAuth 凭据路由
 
 ## 适用场景
 
-- 库作者构建自己的 AI 调用层而不引入重依赖
-- 同一份代码切换云端与本地（如 Ollama）模型
-- 跨提供商统一处理流式输出与错误
+- 以同一套代码在多个 LLM 提供商之间切换模型字符串
+- 为上层 AI 库构建底层模型调用依赖
+- 通过 compat 预设连接本地 Ollama/vLLM 等 OpenAI 兼容服务器
+- 处理多提供商统一的流式输出、工具调用与错误分类
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/接入层
 
 ## 证据(README 行号)
 
 > L3: One request and response model for every major AI model provider. Write a
-> L14:  automatic tool loop, no DSL: lm15 is the dependency for libraries that
+> L12: - **Low-level on purpose.** Typed requests, responses, stream events, tools,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `52406a079e70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d6bfd6c9542f` · [字段定义](../../DATASET.md)*

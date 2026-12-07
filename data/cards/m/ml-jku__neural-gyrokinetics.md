@@ -2,9 +2,9 @@
 
 ⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ml-jku/neural-gyrokinetics) · [官网](https://ml-jku.github.io/blog/2025/gyroswin/) · 组织维护
 
-**加速等离子体湍流模拟的机器学习研究代码集合**
+**为等离子体湍流模拟研究者提供 ML 加速与压缩工具集**
 
-由 JKU 机器学习团队维护的科学机器学习与回旋动理学交叉研究代码库，包含四个组件：GyroSwin（预测非线性回旋动理学的 5D 视觉 Transformer 代理模型）、PINC（保留物理诊断的等离子体数据物理信息神经压缩，压缩比可达 70,000x）、基于隐空间流匹配的扩散生成采样，以及可微分 JAX 回旋动理学求解器 gyaradax（用于物理损失与 PINN 残差基线）。模型权重与数据集托管在 Hugging Face Hub。实验通过 Hydra 配置与 main.py 运行，面向等离子体物理与科学机器学习方向的研究者，含 NeurIPS 2025 论文引用信息。
+面向科学机器学习与等离子体物理交叉方向研究者的研究代码集合，包含五个组件：GyroSwin（5D 神经代理模型）、PINC（物理信息神经压缩，最高 70,000x）、GyroSplat（5D 快照的 Gaussian/Gabor splat 表示）、GyroFlow（潜空间流匹配采样湍流）与 gyaradax（可微分 JAX 回旋动力学求解器）。模型 checkpoint 与评估数据托管于 Hugging Face Hub，实验通过 Hydra 配置经 main.py 运行训练与评估，README 提供复现论文表格与图表的脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GyroSwin：5D shifted-window 线性注意力代理模型，预测湍流输运
-- PINC：保留物理诊断的神经压缩，压缩比可达 70,000x
-- gyaradax：可微分 JAX 回旋动理学右端项求解器
-- 模型检查点与数据集托管于 Hugging Face Hub，支持自回归推理脚本
+- GyroSwin：5D 视觉 Transformer 代理模型，预测湍流输运
+- PINC：压缩比最高达 70,000x 并保留物理诊断量
+- GyroSplat：5D 快照以 Gaussian/Gabor splat 存储，从 splat 公式计算势与热通量谱
+- gyaradax：可微分 JAX 回旋动力学求解器
 
 ## 适用场景
 
-- 用代理模型替代高维等离子体湍流模拟以降低计算成本
-- 压缩与复现回旋动理学湍流轨迹数据
-- 从训练好的扩散检查点生成采样轨迹
+- 复现 GyroSwin/PINC/GyroSplat 论文中的评估表格
+- 用神经代理模型加速高维等离子体湍流模拟
+- 压缩与评估回旋动力学湍流数据的存储表示
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Machine learning tools to accelerate and compress high-dimensional plasma turbulence simulations. A growing collecti
-> L5: - GyroSwin Icon GyroSwin : a 5D neural surrogate for nonlinear gyrokinetics. blogpost
-> L12: ## Who is this for?
+> L14: Researchers at the intersection of scientific machine learning and plasma physics, or anyone working on acceleratin
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a04bef52ccd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8d02f815c47f` · [字段定义](../../DATASET.md)*

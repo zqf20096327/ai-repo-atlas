@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/IGNF/FLAIR-HUB) · [官网](https://ignf.github.io/FLAIR/FLAIR-HUB/flairhub.html) · 组织维护
 
-**FLAIR-HUB 遥感数据集的多模态语义分割训练与推理代码**
+**面向科研人员的 FLAIR-HUB 多模态遥感影像语义分割训练与推理代码**
 
-法国 IGN 维护的 UperFuse 代码库，基于 FLAIR-HUB 数据集（覆盖法国 2,528 km²、六种对齐模态：航空影像、Sentinel-1/2 时序、SPOT、地形与历史航空影像）进行土地利用与作物制图的多模态、多任务语义分割。提供两个入口：patch 级的训练/推理/指标计算，以及用预训练模型对更大区域推理的 zonal 检测。通过 conda + pip 安装，以 YAML 配置驱动，附基准结果表与 Tkinter 数据子集下载 GUI。
+法国 IGN 发布的 FLAIR-HUB 数据集配套 UperFuse 模型实现：支持航空影像、Sentinel-1/2 时序、SPOT、地形与历史航拍六种模态的多模态融合训练，覆盖土地覆盖与作物制图任务及多任务学习。提供 conda/pip 安装、YAML 配置驱动的训练与推理入口、大区域推理工具，附基线结果表与 Hugging Face 数据集下载 GUI。需 GPU 版 PyTorch。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持六种模态融合的土地覆盖/作物多任务语义分割训练与推理
-- patch 级训练入口 + 大区域 zonal 推理入口双工作流
-- 提供 19 个基准配置的 O.A./mIoU 结果表与推理类别配色
-- 附带按域/年份/模态筛选下载数据子集的桌面 GUI
+- 六模态对齐数据集（2,822 个 ROI、241,100 个 patch、约 750GB）
+- 多模态融合与多任务学习的训练/推理/指标计算入口
+- flairhub_zonal 大区域预训练模型推理工具
+- 附带数据集浏览与子集下载的桌面 GUI
 
 ## 适用场景
 
-- 在 FLAIR-HUB 数据集上训练多模态遥感分割模型
-- 用预训练模型对大区域做土地覆盖或作物制图推理
-- 复现或对比多模态融合的基准结果
+- 在法国高分辨率多传感器影像上训练土地覆盖分割模型
+- 复现论文中多模态融合与基线对比实验
+- 对大区域执行预训练模型的推理制图
 
 ## 场景标签
 
-`多模态` `目标检测` `模型训练` · 领域:感知与多模态
+`科研工具` `多模态` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L27: This repository is built on top of the **FLAIR-HUB** dataset, the largest multi-sensor land cover dataset with very
 > L63: #### :file_folder: src/flair_hub --> used to train, infer models, calculate metrics, at the patch level.
-> L68: #### :file_folder: src/flair_zonal_detection --> used to infer a pretrained model over larger areas.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `07623b629a54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7cec32caf82e` · [字段定义](../../DATASET.md)*

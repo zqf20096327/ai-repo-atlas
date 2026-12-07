@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
 
-**AMD Strix Halo 上本地运行 Qwen/DeepSeek 的 Ansible 配方与配套基准**
+**在 Strix Halo 迷你主机上部署本地大模型的 Ansible 配方与实测数据**
 
-面向 BOSGAME M5 / Ryzen AI Max+ 395（128 GiB 内存、Radeon 8060S）及双 RX 7900 XTX 外接显卡环境的 LLM 部署仓库：提供固定版本的 Ansible 安装配方，校验硬件与制品、构建运行时并启用本机推理服务（127.0.0.1:18109）；同时记录 DeepSeek-V4.1-Flash、GLM-5.3-Flash、Qwen3.8-Flash-Next 等模型在不同技术栈（Maya HIP、Strata HIP、llama.cpp Vulkan、ROCm）下最长 512K 上下文的令牌速度、检索测试与质量用例结果。限定了特定内核版本、ROCm 7.2.4 与磁盘空间要求（GLM 约 240 GB、DeepSeek 约 470 GB）。
+面向 BOSGAME M5（Ryzen AI Max+ 395，128 GiB 内存）及外接 RX 7900 XTX 显卡的本地 LLM 部署工程：提供 DeepSeek-V4.1-Flash、GLM-5.3-Flash、Qwen3.8-Flash-Next、DeepSeek-V4-Flash-0731 四个模型的固定版本 Ansible 安装配方，附每秒 token 的 decode/prefill 实测表和 30 项质量检查结果。安装器校验硬件与模型文件、构建运行时并启用本地推理服务（127.0.0.1:18109）。要求 Ubuntu 26.04 LTS 与特定内核版本；模型文件需 120–457 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 固定版本 Ansible 配方：校验硬件与制品、构建运行时、启用 strix-halo-inference.service
-- 最长 512K（并可分配 1M）上下文的实测基准：解码/预填速度与五短语大海捞针检索
-- 覆盖双 RX 7900 XTX 外接显卡与 M5 单机两种硬件形态、多种运行时栈（HIP/Vulkan/ROCm）
-- 质量用例结果：DeepSeek 30/30、GLM 28/30、Qwen 30/30 通过
+- 四个模型的固定版本 Ansible 配方，支持 M5 单机与 1–2 张外接 RX 7900 XTX 配置
+- EXL3 量化支持最高 1M token 输入上下文
+- 逐硬件配置的 decode/prefill 速度与 30 项编码/数学质量检查实测数据
+- 安装器校验硬件与文件后构建运行时并启用本地推理服务
 
 ## 适用场景
 
-- 在 Strix Halo 或外接双卡 AMD 平台上部署本地长上下文推理服务
-- 为 512K 上下文的本地部署选型时查阅实测速度与质量数据
-- 复现作者固定内核/ROCm 版本的运行环境
+- 在同一台 Strix Halo 设备上复现这些本地大模型部署
+- 用 Ansible 一键切换不同模型与量化方案
+- 参考实测数据选择适合自己硬件的量化配置
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: A **BOSGAME M5 / Ryzen AI Max+ 395** with **two RX 7900 XTX cards** runs DeepSeek-V4.1-Flash-1017 and GLM-5.3-Flash 
-> L93: The GLM recipe needs about 240 GB free; the DeepSeek recipe needs about 470 GB. Both use kernel `7.0.0-38-generic`,
+> L5: Installable recipes, measured results and pinned sources for four models on a **BOSGAME M5 / Ryzen AI Max+ 395**, tw
+> L106: Install one recipe at a time; `STRIX_SYSTEM` selects it from the table below.
+> L127: The installer verifies the hardware and artifacts, builds the runtime, and enables `strix-halo-inference.service` 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `ecc65aaee4c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ed991b9659c5` · [字段定义](../../DATASET.md)*

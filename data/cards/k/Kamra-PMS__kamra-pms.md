@@ -2,9 +2,9 @@
 
 ⭐ 126 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Kamra-PMS/kamra-pms) · [官网](https://kamrapms.com) · 组织维护
 
-**酒店前台、预订、账务与 AI 助手于一体的开源 PMS**
+**开源酒店 PMS：前台/账务/POS 全流程，支持 AI 经 MCP 操作前台**
 
-基于 Frappe 构建的开源酒店物业管理系统（Apache-2.0），覆盖前台入住与房态板、客房清洁、账单与税费/夜审、餐厅 POS 与宴会、预订引擎与渠道管理适配器（Channex.io/STAAH/AioSell），并提供多国税务合规模块。AI 部分：内置 Kamra Agent 助手，支持自带各家 provider 的 API key，暴露 178 个 MCP 工具供 Claude、ChatGPT 等 MCP 客户端以员工同等权限操作前台；写入路径经统一治理函数，按角色与物业校验并记录活动日志。面向酒店、度假村、别墅与短租运营者。
+基于 Frappe 框架的免费开源酒店物业管理系统（Apache-2.0），覆盖前台入住、房态图、客账与税费、夜审、客房清洁、餐厅 POS、宴会、营收报表、自有预订页与渠道管理适配器（Channex/STAAH/AioSell），并内置多国税务合规模块。AI 机制：内置 Kamra Agent 助手与 178 个 MCP 工具，Claude、ChatGPT 等 MCP 客户端可与员工同权限执行前台操作，所有调用走同一受治理函数并记录 Activity Log。安装支持 Frappe Cloud、Docker 或 Bench。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 178 个 MCP 工具供 Claude/ChatGPT 以员工权限操作前台
-- 统一治理写入路径：AI 调用与员工操作同权限校验并记入日志
-- 前台、客房清洁、账务夜审、POS、宴会、预订引擎一站式功能
-- 多国税务合规包（印度 GST、沙特 ZATCA 等）
+- 178 个 MCP 工具供 Claude/ChatGPT 等 MCP 客户端按员工权限操作前台
+- 560+ REST 端点；预订引擎、渠道管理适配器与多国税务包内置
+- AI 报价/税费由 Kamra 定价代码计算，速率护栏拒绝越界数值
+- 每个 PR 运行 Semgrep 安全规则与酒店流程测试套件
 
 ## 适用场景
 
-- 替代按年付费的商业 PMS，自有服务器保存酒店数据
-- 让 Claude 或 ChatGPT 在受控权限下代办前台操作
-- 通过渠道管理适配器对接 Booking.com、Expedia、Airbnb
-- 多国物业的税费与发票合规管理
+- 酒店/度假村/别墅替换按房收费的商业 PMS 并自持数据
+- 通过 Claude 或 ChatGPT 代为办理入住、收款等前台操作
+- 从 eZee、Cloudbeds 等 PMS 以 CSV 预设导入预订并保留渠道管理器
+- 印度/中东/中国等多国税务合规场景按国家包配置
 
 ## 场景标签
 
- · 领域:酒店管理/企业应用
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L6:  A complete property management system for hotels, resorts, villas and short-term rentals.
-> L98: - Kamra Agent, the in-app assistant, with action cards to check in, collect or open a folio.
-> L116: - **One write path.** The desk, the REST API, Kamra Agent and MCP clients all call the same governed functions. Ea
+> L32: Kamra is that PMS. It is open source under Apache-2.0, so every feature is in the free app: no editions, no locked 
+> L97: **AI and MCP**
+> L109: - **Kamra Agent** is built in and on by default. Bring your own key from OpenAI, Gemini, Groq, OpenRouter, Ollama,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6adddc56cf11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1637da83b6d6` · [字段定义](../../DATASET.md)*

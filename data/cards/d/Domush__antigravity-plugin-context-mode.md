@@ -2,9 +2,9 @@
 
 ⭐ 179 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Domush/antigravity-plugin-context-mode) · [官网](https://domush.github.io/antigravity-plugin-context-mode/) · 个人维护
 
-**为 Google Antigravity 减少上下文占用、防上下文膨胀的本地插件**
+**Google Antigravity 插件：拦截工具输出以削减上下文 token**
 
-专为 Google Antigravity App 构建的本地优先插件，通过拦截大文件读取与终端命令输出、按语言感知分块和本地 SQLite FTS5 索引，将日志/源码压缩为摘要与分页片段，降低每轮 token 消耗。安装后提供 7 个 MCP 工具（执行、搜索、批量命令、统计、状态恢复、健康检查、清理），带侧边仪表盘与可调读取阈值。零运行时依赖，仅依赖 Node.js 原生 sqlite，数据全部留在本地。
+面向 Google Antigravity App 的本地插件，通过拦截工具调用结果（终端命令输出、构建日志、大文件读取）防止对话上下文膨胀，宣称节省 90% 以上 prompt token。机制包括语言感知的 AST 分块（支持 15+ 语言）、SQLite FTS5 BM25 + Trigram 检索（ctx_search）、沙盒脚本执行（ctx_execute）、分层 JSON 配置与保留策略，7 个 MCP 工具，数据全部存于本地 SQLite，零运行时依赖，通过 npx 安装，仅支持 Antigravity App。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 自动拦截无上限的文件转储与命令输出，防止上下文膨胀
-- 支持 15+ 编程语言的语法感知分块，保持方法/标题完整
-- 本地 SQLite FTS5 索引与 BM25+Trigram 搜索，零网络调用
-- 提供 7 个 MCP 工具与实时 token 节省仪表盘
+- 自动拦截无界文件转储与命令输出，防止上下文膨胀
+- AST/语法感知分块引擎，保持方法与标题完整
+- 本地 SQLite FTS5 BM25 + Trigram RRF 检索，按工作区隔离并遵守 .gitignore
+- 7 个 MCP 工具及内置实时统计仪表盘
 
 ## 适用场景
 
-- AI 编码 agent 频繁读取大日志导致上下文溢出时压缩 token 占用
-- 在 Antigravity 中执行测试套件/编译输出后仅检索关键片段
-- 需要本地私有索引、不上传数据的环境
+- AI 编码代理执行长构建日志或测试输出时避免上下文爆满
+- 减少每轮对话 token 消耗以延长代理可工作轮数
+- 在本地索引工作区文件并按需检索代码片段
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码插件
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11: **Antigravity Context Mode** is a free, local-first plugin built specifically for the **Google Antigravity App**. I
-> L94: Once installed, Context Mode provides 7 specialized tools under `context-mode_ctx` that return clean, readable Mark
+> L95: Once installed, Context Mode provides 7 specialized tools under `context-mode_ctx` that return clean, readable Mark
+> L67: * 🛡️ **Automated Interception**: Blocks unbounded file dumps and commands before they bloat your context window.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `479b53220fa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e0e29447c862` · [字段定义](../../DATASET.md)*

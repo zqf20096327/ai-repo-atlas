@@ -2,9 +2,9 @@
 
 ⭐ 86 · Makefile · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
 
-**AI 原生 Linux 终端：自然语言执行 Ubuntu/Debian 系统管理**
+**AI-native Linux 终端：自然语言完成 Ubuntu/Debian 系统管理**
 
-CX Linux 定位为 AI 原生操作系统层，核心组件为 cx-terminal 终端，提供 cx ask/install/what/fix/explain 等命令，将自然语言请求转换为经确认后执行的命令。AI 引擎为 Rust 编写的 LLM 编排，默认使用约 5 GB 的本地模型离线回答，未配置 --local 时可回退到 Claude API 或 Ollama。安全机制包括命令预览、[y/N] 确认与空输入视为拒绝。Ubuntu 24.04+ amd64 经验证，其他平台源码构建未验证。
+CX Linux 提供 cx-terminal 智能终端与 CLI，让 Ubuntu/Debian 用户以自然语言执行系统管理：cx ask 生成命令预览并经 [y/N] 确认后执行，cx install/what/fix/explain 覆盖软件安装、系统查询、错误修复与概念解释，另有 apt/pip 依赖冲突预测模块。AI 支持本地模型（约 5GB，离线）、Claude API 或 Ollama 三种后端。架构上为基于 WezTerm 的 GPU 加速终端加 Rust 编写的 LLM 编排引擎与特权操作守护进程。APT 包要求 Ubuntu 24.04+/glibc 2.39，其他平台需源码构建；BSL 1.1 许可，2032 年转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ CX Linux 定位为 AI 原生操作系统层，核心组件为 cx-terminal 终端
 
 ## 能力要点
 
-- cx ask 自然语言转命令，预览确认后才执行
-- 本地约 5 GB 模型离线回答，可回退 Claude API 或 Ollama
-- AI Side-Panel（Ctrl+Space）携带完整终端上下文
-- 基于 WezTerm 的 GPU 加速终端与 Rust LLM 编排
+- cx ask 自然语言生成命令，预览并确认后才执行，默认空输入视为拒绝
+- 本地模型（约 5GB）离线回答，失败时可回退 Claude API 或 Ollama
+- cx install/what/fix/explain 与依赖冲突预测模块
+- 守护进程 + Unix socket JSON-RPC 架构执行特权系统任务
 
 ## 适用场景
 
-- 用自然语言完成 Ubuntu/Debian 系统管理任务
-- 让 AI 解释和修复终端报错
-- 离线环境下使用本地模型查询系统问题
+- 用自然语言在 Ubuntu 上安装软件包或查询磁盘占用
+- 让 AI 预览并确认修复系统错误的命令
+- 离线服务器上用本地模型完成日常运维问答
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:系统管理/DevOps
 
 ## 证据(README 行号)
 
 > L44: CX Linux is an AI-native operating system that simplifies system administration through natural language. It provid
-> L72: |`cx ask`|Ask in natural language; shows the suggested commands (add `-d` to run AI suggestions after a `[y/N]` con
-> L91: |**APT package**|Ubuntu 24.04 LTS or newer, amd64 (the package needs glibc 2.39) — verified|
+> L76: |`cx ask`|Ask in natural language; shows the suggested commands (add `-d` to run AI suggestions after a `[y/N]` con
+> L121: - **Local-first AI**: with the downloaded model, questions are answered on your machine. Add `--local` to guarante
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `0f17cba57b45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b17eb08a1465` · [字段定义](../../DATASET.md)*

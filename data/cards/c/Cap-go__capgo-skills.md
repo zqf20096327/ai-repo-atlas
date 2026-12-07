@@ -4,13 +4,13 @@
 
 **为 AI 编码 agent 提供 Capacitor 移动开发技能包**
 
-Capgo 维护的 Capacitor 技能集合，将移动应用开发各环节打包为可安装的技能指令，覆盖构建、插件、迁移、升级、调试、测试、安全、发布与热更新等生命周期阶段。通过 npx skills.sh、Claude Code 插件市场、Gemini CLI 扩展、Cursor/Codex 插件市场安装，并可连接 Capgo MCP 服务器管理应用、渠道、bundle 与构建。版本跟随 Capacitor 主版本，仅最新大版本持续维护。
+由 Capgo 维护的 agent 技能集合：打包好的指令（skills）供 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等 AI 编码工具加载，覆盖 Capacitor 应用的构建、插件、迁移、升级、调试、测试、安全、发布与热更新全流程，并提供 Capgo MCP 服务器连接（托管与本地两种方式）以管理应用、渠道、构建。支持 skills.sh、Claude 插件市场、Gemini 扩展等安装途径；插件大版本跟随 Capacitor 大版本，仅最新主版本持续维护。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ Capgo 维护的 Capacitor 技能集合，将移动应用开发各环节打包为
 
 ## 能力要点
 
-- 按生命周期组织的技能目录：构建/插件/迁移/升级/调试/测试/安全/发布/热更新
-- 支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 多种 agent 安装方式
-- 提供 Capgo MCP 服务器（托管与本地）管理应用、渠道与构建
-- 含 Capacitor v4 到 v9 的逐版本升级技能
+- 覆盖 Build/Plugins/Migrate/Upgrade/Debug/Test/Security/Publish/Live updates 九个生命周期阶段的技能
+- 支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 五种 AI 编码工具的插件安装
+- 提供托管（api.capgo.app/mcp）与本地 npx 两种 Capgo MCP 服务器接入方式
+- skill-authoring/skill-creator 技能支持创建与校验新技能
 
 ## 适用场景
 
-- 用 AI 编码 agent 从 Web 应用迁移生成 Capacitor 应用
-- 让 agent 执行 Capacitor 大版本升级与插件迁移
-- 通过 agent 管理 Capgo 热更新发布流程
+- 让 AI 编码 agent 按照 Capacitor 最佳实践开发移动应用
+- 将现有 Web 应用或 PWA 迁移为可上架的 Capacitor 应用
+- 管理 Capacitor 应用的版本升级、商店发布与 OTA 热更新
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:移动开发/AI 编码工具生态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c96f95fa6f6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `18fe2ad4fec5` · [字段定义](../../DATASET.md)*

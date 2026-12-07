@@ -1,10 +1,10 @@
 # Wolfe-Jam/faf-cli
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 组织维护
 
-**从仓库真实技术栈为 AI 编码 agent 生成上下文文件的 CLI**
+**从代码仓库生成 AI 编码 agent 上下文文件的 CLI**
 
-从本地仓库检测真实技术栈，写入 IANA 注册的 .faf 格式文件（project.faf），并从中导出 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 及 GitHub Copilot 指令文件。提供栈检测与 0–100% AI-ready 评分（33 槽位）、交互确认（faf go）、语义 diff、git hooks 防回归、.fafm 便携 agent 记忆转换、CI Test Receipt 等命令。经 npx/bunx/pnpm/brew 分发，需 Node 22+，可编译为单文件二进制。
+读取仓库真实技术栈，填充 IANA 注册的 .faf 格式项目上下文文件，并由此生成 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 与 GitHub Copilot 指令文件。提供栈检测与评分（0–100% 的 AI-readiness 分级）、交互式确认（faf go）、git 原生版本化、语义 diff、pre-commit 防回归钩子、CI Test Receipt 工作流，以及 .fafm 便携 agent 记忆格式与 Claude 记忆目录转换。通过 npm/bunx/pnpm/Homebrew 分发，需 Node 22+，可用 Bun 编译为单文件二进制。面向使用 AI 编码 agent 的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一条 .faf 文件导出 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 及 Copilot 指令
-- 栈检测与 AI-ready 评分（0–100%，33 个 Mk4 槽位）
-- .fafm 便携 agent 记忆格式，可从 Claude Code memory 目录转换
-- git-native：上下文随 clone/fork/checkout 传播，支持 diff/log/hooks
+- 一个 .faf 文件导出 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 及 Copilot 指令
+- 栈检测与 AI-readiness 评分（Trophy 100% 至 White 0% 共 8 级）
+- 支持 Python、Cargo、Go、Maven 等多栈从 manifest 读取项目名与描述
+- .fafm 记忆格式可转换 Claude Code 记忆目录
 
 ## 适用场景
 
-- 新仓库初始化时自动生成项目 AI 上下文文件
-- 团队统一维护多 agent 工具的指令文件来源
-- 对任意公开 GitHub 仓库快速生成 project.faf
+- 为接入 AI 编码 agent 的仓库维护统一的项目上下文
+- 多 agent（Claude/Copilot/Cursor/Gemini）场景下避免手工重复编写各格式文件
+- 用 git diff/log 跟踪 AI 上下文的演变
 
 ## 场景标签
 
-`Agent 记忆` `代码生成` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: The context every AI coding agent reads — authored from your repo's real stack, never guessed.
+> L12: One IANA-registered `.faf` file (`application/vnd.faf+yaml`) becomes `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `.cu
 > L27: - **One file, every agent:** `npx faf-cli export` and `npx faf-cli sync` write `AGENTS.md`, `CLAUDE.md`, `GEMINI.md
-> L38: |**3. Write**|`npx faf-cli export` · `npx faf-cli sync`|`AGENTS.md`, `GEMINI.md`, `.cursorrules` and Copilot's inst
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `9c2d07c66bec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `08cf972e8487` · [字段定义](../../DATASET.md)*

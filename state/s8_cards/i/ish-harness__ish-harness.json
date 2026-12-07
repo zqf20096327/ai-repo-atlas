@@ -1,1 +1,78 @@
-{"fn": "ish-harness/ish-harness", "sha": "c3a474bac3a1", "source": "readme", "identity": {"one_liner": "给开发者的 Rust agent 运行时与持久化工作流引擎（6 语言 SDK）", "review": "ISH 是以 Rust 内核实现的 AI agent 运行时，供开发者构建使用工具的 agent 与持久化工作流。通过 Rust、Python、TypeScript、Go、C#、Java 六个 SDK 暴露同一运行时，提供 ContextStore/MemoryStore 持久状态、SQLite WAL 耐久化、沙盒文件系统与权限检查、可重放的工作流步骤与审批恢复，以及 MCP/ACP/A2A/AG-UI 协议适配。可选 ish-server 提供控制面 HTTP/SSE 服务与 SQLite 检查 CLI；SDK 应用可不依赖该服务器运行。安装途径为各语言包管理器或从源码 cargo 构建。", "highlights": ["六语言 SDK（Rust/Python/TypeScript/Go/C#/Java）共享同一 Rust 内核", "持久化 agent 状态与 SQLite WAL 耐久化（会话、检查点、审批）", "沙盒文件系统、WASI/进程执行与权限检查", "MCP、ACP、A2A、AG-UI 协议适配；可选 ish-server 控制面"], "use_cases": ["用自己熟悉的语言构建可持久化、可恢复的多步 agent 工作流", "部署集中式控制面以检视 agent 运行痕迹与工作流状态", "以只读模式用命令行运行单次 LLM 任务"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": "research"}, "eval": {"target_user": "开发者", "paper_url": "https://zenodo.org（Zenodo，具体 DOI 见 L25-26）", "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["agent运行时", "持久化工作流", "多语言SDK", "LLM基础设施"], "domain": "LLM 基础设施/agent 运行时", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L15: **ISH (Isolated State Harness)** is a Rust-powered runtime for building tool-using AI agents and durable workflows. It e", "L19: The shared Rust workspace provides execution and state operations. Six language SDKs expose those operations through typ", "L35: - **Six SDKs connected to the Rust core**: Rust, Python, TypeScript, Go, C#, and Java. The conformance suite has 150 cas"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-07", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "ish-harness/ish-harness",
+ "sha": "c3a474bac3a1",
+ "source": "readme",
+ "identity": {
+  "one_liner": "给开发者的 Rust agent 运行时与持久化工作流引擎（6 语言 SDK）",
+  "review": "ISH 是以 Rust 内核实现的 AI agent 运行时，供开发者构建使用工具的 agent 与持久化工作流。通过 Rust、Python、TypeScript、Go、C#、Java 六个 SDK 暴露同一运行时，提供 ContextStore/MemoryStore 持久状态、SQLite WAL 耐久化、沙盒文件系统与权限检查、可重放的工作流步骤与审批恢复，以及 MCP/ACP/A2A/AG-UI 协议适配。可选 ish-server 提供控制面 HTTP/SSE 服务与 SQLite 检查 CLI；SDK 应用可不依赖该服务器运行。安装途径为各语言包管理器或从源码 cargo 构建。",
+  "highlights": [
+   "六语言 SDK（Rust/Python/TypeScript/Go/C#/Java）共享同一 Rust 内核",
+   "持久化 agent 状态与 SQLite WAL 耐久化（会话、检查点、审批）",
+   "沙盒文件系统、WASI/进程执行与权限检查",
+   "MCP、ACP、A2A、AG-UI 协议适配；可选 ish-server 控制面"
+  ],
+  "use_cases": [
+   "用自己熟悉的语言构建可持久化、可恢复的多步 agent 工作流",
+   "部署集中式控制面以检视 agent 运行痕迹与工作流状态",
+   "以只读模式用命令行运行单次 LLM 任务"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "research"
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": "https://zenodo.org（Zenodo，具体 DOI 见 L25-26）",
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "agent运行时",
+   "持久化工作流",
+   "多语言SDK",
+   "LLM基础设施"
+  ],
+  "domain": "Agent 开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "multi-agent",
+   "agent-framework"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L15: **ISH (Isolated State Harness)** is a Rust-powered runtime for building tool-using AI agents and durable workflows. It e",
+   "L19: The shared Rust workspace provides execution and state operations. Six language SDKs expose those operations through typ",
+   "L35: - **Six SDKs connected to the Rust core**: Rust, Python, TypeScript, Go, C#, and Java. The conformance suite has 150 cas"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-07",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

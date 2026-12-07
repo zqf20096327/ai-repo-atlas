@@ -2,9 +2,9 @@
 
 ⭐ 37 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.onmax.me) · 组织维护
 
-**检测 Nuxt/Vue/Vite 项目中 AI agent 交付的框架级 bug**
+**检测 Nuxt/Vue/Vite 项目中通用 linter 与 agent 易漏框架 bug 的 CLI**
 
-面向 Nuxt、Vue、Nitro、H3 与 Vite 项目的诊断 CLI：读取应用代码、构建配置、项目元数据与 server handlers，在代码评审前发现框架 bug；通过解析已安装的运行时依赖图，选择与实际加载版本匹配的诊断规则。支持按 preset、单条规则或框架覆盖运行，支持 --changed/--since 增量检查，CI 中以 package script 形式接入。非交互环境下识别 coding-agent 运行时并输出含修复建议与重跑命令模板的 agent 报告，另支持 text/json/sarif 格式。通过扩展入口（createRule/defineRulePack 等）供库作者自定义规则包。
+面向 Nuxt、Vue、Vite、Nitro、H3 项目的诊断工具：读取应用代码、配置、已安装依赖与 server handlers，并跟随框架实际加载的运行时版本，输出含 Diagnostic Code、文件与行范围、原因与修复方式的报告。针对编码 agent 提供专用输出格式（text/json/sarif/agent），可作为 Nuxt 模块或 Vite 插件接入，支持 CI 集成、按 Rule/预设收窄范围、迁移检查与第三方 Rule 扩展机制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 解析已安装 Nuxt/Nitro/H3 运行时图，按实际加载版本选取诊断规则
-- 针对 coding-agent 输出含 remediation 与 commandArgs 的 agent 报告，可无 shell 执行
-- migrate 子命令对迁移做分级暂存报告，不直接改写项目
-- 无需配置文件即可按项目依赖自动激活 Rule Pack，支持 JSON/TS 配置与 Vite/Nuxt 插件接入
+- 按项目依赖自动激活 Rule Packs，无需配置文件
+- 输出面向 agent 的报告：诊断码、文件行范围、修复命令与验证方式
+- migrate 子命令列出 Nuxt 5/Nitro 3/H3 v2 迁移所需变更且不重写项目
+- 支持库作者通过 createRule/defineRulePack 发布扩展
 
 ## 适用场景
 
-- 在 CI 构建前拦截 AI agent 提交的框架用法错误
-- 大版本升级（如 nuxt@5、nitro@3、h3@2）前预检迁移风险
-- 只检查本次改动的行，缩短反馈周期
+- 在 CI 构建前运行框架级诊断检查
+- 让编码 agent 读取诊断报告并自动修复
+- 评估项目向 Nuxt 5/Nitro 3/H3 v2 迁移所需的改动
 
 ## 场景标签
 
- · 领域:开发工具/前端框架诊断
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  Catch framework bugs AI agents miss. Diagnostics for Nuxt, Vue, Nitro, H3 and Vite.
-> L41: Doctor recognizes coding-agent runtimes through Vercel's agent catalog and returns a compact agent report when outp
+> L8: Vite Doctor catches the framework bugs a generic linter and an AI agent miss in Nuxt, Vue, Vite, Nitro, and H3 proje
+> L29: When a coding agent runs it, Doctor prints the agent report: Diagnostics grouped by code, with remediation, Diagnos
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `c79399ec053b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9023fc2464a0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · Shell · CC-BY-SA-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/kyshipit/tech-notes) · 个人维护 · 中文 README
 
-**面向嵌入式/机器人开发者的技术笔记集：覆盖边缘 AI、ROS2、IoT 等主题**
+**嵌入式/边缘AI/ROS2/IoT 领域技术笔记合集**
 
-以笔记合集形式组织的知识库，按 AI、量化部署、ROS2、嵌入式、IoT、硬件、工具、编程语言、开源仓库等分类持续更新。内容为工程实践记录：模型量化与 NPU 部署（RKNN/ONNX）、ROS2 通信与仿真、RK3588 rootfs 构建与驱动移植、CAN/BLE/NFC 外设协议、示波器/逻辑分析仪使用、GDB 调试与 C/C++ 语言细节。笔记采用 CC BY-SA 4.0，代码/脚本采用 MIT 许可。
+面向嵌入式与机器人开发者的多领域技术笔记仓库，按 AI、量化部署、ROS2、嵌入式、IoT、硬件、工具、语言八个板块组织文章条目，内容覆盖 RK3588 NPU 量化部署、ROS2 通信调试、QEMU rootfs 构建、CAN/BLE/NFC 协议、示波器等仪器使用及 GDB/Git 工具链。持续更新，含配套开源仓库链接；笔记以 CC BY-SA 4.0、代码以 MIT 许可发布，仓库本身不提供软件安装或运行方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按 AI/量化/ROS2/嵌入式/IoT/硬件/工具等分类组织的笔记集
-- 量化部署主题覆盖 ONNX 到 RKNN 的模型转换与 NPU 推理
-- 围绕 RK3588 平台的 rootfs 构建、驱动移植与外设调试记录
-- 笔记 CC BY-SA 4.0、代码 MIT 双类许可
+- 覆盖 RK3588/RKNPU 量化部署与 ONNX 转 NPU 笔记
+- ROS2 仿真导航、跨机通信与交叉编译实践条目
+- QEMU rootfs 构建与 RK3588 Ubuntu 移植记录
+- CAN/BLE/NFC 协议与示波器/逻辑分析仪使用手册
 
 ## 适用场景
 
-- 查找 RK3588 上模型量化部署的踩坑记录
-- 排查 ROS2 跨机通信与 WSL2 相关问题
-- 参考嵌入式 rootfs 构建与驱动移植流程
+- 在 RK3588 上做模型量化与 NPU 部署时查踩坑笔记
+- 调试 ROS2 跨机通信与 Fast-DDS 发现问题
+- 为 RK3588 构建 Ubuntu rootfs 与驱动移植
+- 学习 CAN、BLE、NFC 等车载/物联网接口协议
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`模型量化` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: # Technical Notes
 > L15: > Technical notes covering embedded systems, AI, robotics, IoT and other related fields, continuously updated. If y
-> L23: ## Quantization
+> L17: ## AI
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a510b201ec74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bcc92164398b` · [字段定义](../../DATASET.md)*

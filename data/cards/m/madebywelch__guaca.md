@@ -2,9 +2,9 @@
 
 ⭐ 60 · Rust · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/madebywelch/guaca) · [官网](https://guaca.bot/) · 个人维护
 
-**自托管的多 AI agent 组群应用：代你干活并只通知要紧事**
+**自托管多 agent 协作组：后台静默干活，重要事项才通知你**
 
-以 Rust+Tauri 构建的桌面应用，配合容器内的 guacad 守护进程运行多个 agent；agent 之间互相移交工作、各自保留记忆，需要用户决策或完成批次的结果通过通知与手机推送送达。agent 按绘制的角色呈现实时状态，按组隔离配置与 MCP 连接器，可选接入浏览器（Kernel）或云计算机（E2B）。macOS 提供签名 DMG，本机宿主需 Docker Desktop；协议层参考 MCP/ACP/A2A/ANP。AGPL v3 许可。
+在自有 Mac 或服务器容器内运行的 agent 群组应用（桌面端 + guacad 守护进程）：向一个 agent 提问后，agent 之间互相移交与协作完成任务，需要用户决策或成批完成的工作通过通知/手机推送送达。agent 具有独立记忆与状态（工作/等待/卡住/休眠）以头像表情呈现；通过 MCP server 形式的连接器接入外部服务，消息层参考 MCP/ACP/A2A/ANP 协议设计。AGPL 开源，无需账号，用户自选模型提供方。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 agent 协作：工作移交、各自记忆与工作笔记
-- MCP 连接器接入外部服务，可自行添加并控制权限
-- 内置网页搜索/读取与计算器，可选 Kernel 浏览器或 E2B 计算机
-- 支持任意模型提供方，无需账号
+- 七个 agent 的群组界面，头像表情即真实状态（working/waiting/stuck/asleep）
+- agent 间互相委托协作，任务结果经通知与手机推送送达
+- 连接器为 MCP server，可自选内置或自建，并控制各 agent 的工具权限
+- 消息层设计参考 MCP、ACP、A2A、ANP 四种互操作协议
 
 ## 适用场景
 
-- 在自有服务器上长期运行后台 agent 处理批量任务
-- 让多个 agent 分工完成网页调研并汇总通知
-- 通过组与连接器隔离管理不同项目的 agent
+- 在自有服务器上常驻运行 agent 群组处理后台任务
+- 让多个 agent 协作完成网页检索、页面读取等任务
+- 通过 MCP 连接器把 agent 接入自有服务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6bc09ea42eb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c76a1bfce5cc` · [字段定义](../../DATASET.md)*

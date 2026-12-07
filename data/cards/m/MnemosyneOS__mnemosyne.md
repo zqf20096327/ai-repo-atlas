@@ -1,10 +1,10 @@
 # MnemosyneOS/mnemosyne
 
-⭐ 40 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/MnemosyneOS/mnemosyne) · [官网](https://ai-memory.net) · 组织维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/MnemosyneOS/mnemosyne) · [官网](https://ai-memory.net) · 个人维护 · 中文 README
 
-**本地优先的 MCP 记忆服务器，供 AI agent 存取长期记忆**
+**为 AI agent 提供本地优先长期记忆的 MCP 服务器**
 
-面向 AI agent 的记忆引擎：以 SQLite 文件存储记忆，核心零第三方依赖，内置嵌入器与规则抽取器，无 API key、无模型下载即可离线运行。可作 Python 库、CLI、HTTP API 或 MCP 服务器使用，提供 55 个 MCP 工具（含 11 个 Mem0 兼容工具名）。LLM、嵌入器、向量库、图存储、重排器等组件均按需可选接入，缺省时降级到内置实现并显式声明。另有官方托管 SaaS（ai-memory.net），自托管保持 MIT 且功能不设付费墙。
+以 Python 库、CLI、HTTP API 与 MCP server 四种形态提供的 agent 长期记忆引擎：零第三方依赖，数据存于本地 SQLite，提供 52 个 MCP 工具（其中 11 个沿用 Mem0 工具命名以便现有客户端直接切换）。内置嵌入器与规则抽取器，离线运行无需 API key；LLM/嵌入器/向量库/图库适配器均为可选，缺失时回退内置实现并明示降级。自托管为 MIT，官方另有同引擎的 SaaS 托管版。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 核心零第三方依赖，SQLite 单文件存储，离线可用
-- 55 个 MCP 工具，含 11 个 Mem0 兼容工具名，可直接切换
-- 多信号检索（语义+BM25+实体图+时间+标签）与分级记忆
-- LLM/嵌入/向量库/图存储等 20+13+28+6 个适配器均为可选组件
+- 52 个 MCP 工具，11 个与 Mem0 工具名兼容
+- 零第三方依赖，SQLite 本地存储，离线运行无需 API key
+- 20 个 LLM 适配器、13 个嵌入器、28 个向量库、6 个图库可插拔
+- 分层记忆（热/温/冷）、AIC 无损压缩与 SHA-256 审计链
 
 ## 适用场景
 
-- 为我的 MCP 客户端（Claude Code、Cursor 等）提供持久记忆后端
-- 从 Mem0 迁移且不改动现有提示词与工具定义
-- 在本地或内网离线运行 agent 记忆系统，数据不离开自己的磁盘
+- 给 Claude Code/Cursor 等 MCP 客户端接入本地长期记忆
+- 从 Mem0 迁移而不改写提示词与工具定义
+- 在无网络/无云账户环境下为 agent 提供记忆检索
+- 需要可复现检索质量基准的 agent 记忆选型
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: **Local-first MCP memory server for AI agents.** Zero third-party
-> L263: ## 🛠 MCP server
+> L30: **Local-first MCP memory server for AI agents.** Zero third-party
+> L41: Use it as a **Python library**, a **CLI**, an **HTTP API**, or an **MCP server**:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `246fdf94577e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f349f13406d0` · [字段定义](../../DATASET.md)*

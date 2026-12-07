@@ -2,9 +2,9 @@
 
 ⭐ 141 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/minhdevtry/agy-byom) · 个人维护
 
-**让 Google Antigravity 使用自定义 OpenAI/Anthropic 兼容模型的本地网关**
+**为 Google Antigravity 接入自定义 OpenAI/Anthropic 兼容模型的本地网关**
 
-本地回环网关与 Antigravity sidecar 插件：将 Antigravity 的 Gemini 线格式翻译为 Anthropic Messages、OpenAI Chat Completions 及 Responses API，使自带 API key 的模型、本地 LLM 服务器与 ChatGPT 订阅账号出现在官方模型选择器中，Orchestrator 与 Executor 槽位可与原生模型混用。不修改 Antigravity 二进制，凭据存于本地 0600 文件，流量仅走 127.0.0.1:24180，支持多账号轮换、429 冷却、用量统计与只读 MCP 遥测。提供 Linux/macOS/Windows 安装脚本与 Go 源码构建路径。
+本地回环网关与 sidecar 插件，将用户自有 API key、本地 LLM 运行时（Ollama/LM Studio/vLLM/llama.cpp）及 ChatGPT 订阅账号接入官方 Google Antigravity App 2.0/IDE/CLI，使自定义模型出现在模型选择器、Orchestrator/Executor 槽位与 /swarm 中。不修改 Antigravity 二进制，通过 shell 环境钩子与官方插件集成；流量限定在 127.0.0.1:24180，凭据存于本地 0600 文件。Go 编写的单一二进制，跨 Linux/macOS/Windows。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Gemini 线格式到 Anthropic/OpenAI 协议的本地翻译网关
-- 多账号 ChatGPT 订阅池：Fill-First/Round-Robin 轮换、429 自动冷却、实时配额条
-- 自动检测本地 Ollama、LM Studio、vLLM、llama.cpp 服务器并测试工具调用
-- BYOM Studio 四标签 sidecar 插件，展示每提供商请求数、缓存命中率与延迟
+- 支持 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 三种协议
+- 多账号 ChatGPT 订阅池轮换（Fill-First/Round-Robin）与 429 冷却
+- 自动探测本地 Ollama/LM Studio/vLLM/llama.cpp 服务器
+- 5 标签 BYOM Studio 管理界面与只读 MCP 服务器
 
 ## 适用场景
 
-- 用自己的 API key 或本地模型驱动 Antigravity 的 Orchestrator/Executor
-- 管理多个 ChatGPT 订阅账号的轮换与配额
-- 在无需改二进制的前提下给免费档 Antigravity 增加 Orchestrator 模型入口
+- 用自己的 API key 在 Antigravity 中运行 DeepSeek、OpenRouter 等模型
+- 将本地 GPU 上的 Ollama 模型接入 Antigravity 工作流
+- 多账号 ChatGPT 配额池轮换管理
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: A local gateway and Antigravity sidecar plugin by minhdevtry that lets you run your own API keys, local LLMs (Ollam
-> L33: - Translates Antigravity's Gemini wire format to Anthropic Messages (`/v1/messages` with sliding prompt-cache break
-> L127: |`agy-byom serve`|Run the local loopback gateway (`127.0.0.1:24180`)|
+> L10: A local gateway and Antigravity sidecar plugin by minhdevtry that runs your own API keys, local LLMs (Ollama, LM St
+> L40: - **Any provider protocol:** Anthropic Messages (`/v1/messages`, sliding prompt-cache breakpoints, adaptive thinkin
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `24f18f52c3a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6ef0de934644` · [字段定义](../../DATASET.md)*

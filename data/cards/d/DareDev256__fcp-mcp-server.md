@@ -1,10 +1,10 @@
 # DareDev256/fcp-mcp-server
 
-⭐ 173 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DareDev256/fcp-mcp-server) · [官网](https://pypi.org/project/fcp-mcp-server/) · 个人维护
+⭐ 173 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/DareDev256/fcp-mcp-server) · [官网](https://pypi.org/project/fcp-mcp-server/) · 个人维护 · 中文 README
 
-**把 Claude 接入 Final Cut Pro 读写与生成 FCPXML 时间线的 MCP 服务器**
+**让 Claude 读取/编辑/生成 Final Cut Pro 时间线的 MCP 服务器**
 
-一个 Python 实现的 MCP 服务器，通过 FCPXML 读写让 Claude 读取、编辑并生成 Final Cut Pro 时间线，无需插件或补丁。提供 15 组工具、107 种操作：剪切检测、批量标记、粗剪、关键帧与变速、基于转录的编辑、跨 NLE 导出，以及经 Apple 官方 Open Document 事件把 FCPXML 推入正在运行的 Final Cut Pro（Live Mode）。每次写入有 sha256 日志且可撤销，生成采用报价-确认模式并设单次调用上限。面向使用 Final Cut Pro 的剪辑师与开发者，要求 Python 3.10+ 与 Final Cut Pro 10.4–12.4。
+以 FCPXML 为中介的 MCP 服务器：解析 Final Cut Pro 导出的 XML 为 Python 对象，提供 15 组共 109 个操作（修剪、拆分、去静音、标记、粗剪、关键帧、变速、转写编辑等），修改后可导回 FCP。所有时间值用有理分数避免舍入误差；每次写入带 sha256 日志且可撤销，生成走报价-确认流程。非插件、不触碰原始文件。Live Mode 可经 Apple 官方事件推送到运行中的 FCP。仅限 macOS 与 FCP 10.4–12.4（13.0 部分验证）。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 15 组工具、107 种时间线操作（修剪、拆分、去静音、标记、关键帧、变速等）
-- Live Mode 通过 Apple 官方 Open Document 事件零点击推送 FCPXML 进运行中的 Final Cut Pro
-- 所有写入带 sha256 日志并可撤销，生成采用 quote-then-confirm 与单次调用上限
-- 有理数时间表示避免任意帧率下的舍入误差
+- 15 组工具、109 个操作，读写 FCPXML，无插件无补丁
+- 有理分数时间表示，任意帧率下零舍入误差
+- 写入日志带 sha256 可撤销，生成先报价后确认（per-call cap）
+- Live Mode 经 Open Document Apple 事件推送 FCPXML 到运行中的 FCP
 
 ## 适用场景
 
-- 批量去除素材静音、逐个镜头自动打标记
-- 从访谈片段生成粗剪并推入 Final Cut Pro
-- 基于本地 Whisper 转录做逐句剪辑编辑
-- 把 Frame.io 评论转为时间线标记
+- 让 Claude 批量去除静音、打标记、做粗剪等重复性剪辑
+- 从转写文本中提取章节标记与引语点
+- 把 Frame.io 评论转成时间线标记
+- 剪辑师远程用自然语言修改并推送时间线到 Final Cut Pro
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: # AI tools for Final Cut Pro: fcp-mcp-server
 > L16: claude mcp add fcpxml -e FCP_PROJECTS_DIR=~/Movies -- uvx fcp-mcp-server
-> L60: **Cut it.** 15 grouped tools, 107 operations: trims, splits, silence removal,
+> L60: **Cut it.** 15 grouped tools, 109 operations: trims, splits, silence removal,
+> L219: - **Not a plugin** — it doesn't run inside Final Cut Pro
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `8a2ae81d1c2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `cca6b16fa4b8` · [字段定义](../../DATASET.md)*

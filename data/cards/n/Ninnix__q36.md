@@ -2,9 +2,9 @@
 
 ⭐ 92 · C · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
-**在 Vulkan/Metal 硬件上本地运行 Qwen 专用模型的推理引擎**
+**面向 Vulkan/Metal 的特定 Qwen 模型本地推理引擎**
 
-QuarkStar 是面向特定模型（Qwen3.6-35B-A3B、Qwen3.8-27B 等）的本地推理引擎，非通用 GGUF 运行器，使用项目自带的 GGUF 权重文件。提供 Vulkan（Linux，主要针对 AMD BC-250 调优）与 Metal（Apple Silicon M1+）两条原生 GPU 路径及 CPU 参考运行时，附带 CLI 多轮对话、内置工具的编程 Agent、OpenAI/Anthropic 兼容 API 服务器、能力回归测试与基准工具。源码构建安装，Windows 目前不支持；项目自述处于 alpha 阶段。
+QuarkStar 是一个自包含、针对特定模型的本地推理引擎，支持 Qwen3.8-27B、Qwen3.6-35B-A3B 等 5 个指定模型的 GGUF 文件，提供模型专属的 Vulkan 与 Metal 图执行器，附带 CLI 多轮对话、内置工具的编码 Agent、OpenAI/Anthropic 兼容 API 服务器与能力评测工具。构建方式为源码 make（Linux Vulkan / Apple Silicon Metal），不支持 Windows。项目自述处于 alpha 质量阶段，变更快速，模型可能随更优权重出现而被移除。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ QuarkStar 是面向特定模型（Qwen3.6-35B-A3B、Qwen3.8-27B 等）的本地�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型专用 Vulkan 与 Metal 图执行器，含加载、prompt 渲染、tool call 与 KV 状态
-- q36-agent 内置文件、搜索、shell、进程与网络工具的本地编程 Agent
-- q36-server 暴露 OpenAI 与 Anthropic 兼容 API，支持流式与磁盘 KV 检查点
-- 支持 MTP/推测解码、视觉输入与分布式两板 Vulkan pipeline
+- 提供 Vulkan（Linux）与 Metal（Apple Silicon M1+）两个原生 GPU 后端及 CPU 参考运行时
+- q36-server 暴露 OpenAI 兼容 chat/Responses API 与 Anthropic 兼容 Messages API
+- q36-agent 内置文件、搜索、shell、进程、web 工具的编码 Agent
+- 提供 q36-eval 嵌入式能力回归测试与模型下载校验脚本
 
 ## 适用场景
 
-- 在 $150 的 BC-250 或 16GB Mac 上本地运行 Qwen 模型
-- 本地命令行编程 Agent 处理项目内文件与 shell 任务
-- 通过本地 API 服务器接入 Open WebUI 等 UI 或编程客户端
+- 在 BC-250 或 Apple Silicon 上本地运行特定 Qwen 模型
+- 通过 OpenAI/Anthropic 兼容 API 接入已有客户端或 UI
+- 用内置编码 Agent 在本地执行文件与代码修改任务
+- 对支持的 GGUF 模型做能力回归评测
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`推理引擎` `编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: It is self-contained and deliberately narrow, not a general GGUF runner.
 > L8: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
-> L266: `q36-server` exposes OpenAI-compatible chat and Responses APIs and an
+> L256: `q36-server` exposes OpenAI-compatible chat and Responses APIs and an
+> L202: `q36-agent` runs inference directly, without a separate HTTP server. It keeps
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cada28727ecf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7e891d24f737` · [字段定义](../../DATASET.md)*

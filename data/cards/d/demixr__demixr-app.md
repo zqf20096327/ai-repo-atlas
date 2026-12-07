@@ -1,10 +1,10 @@
 # demixr/demixr-app
 
-⭐ 103 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 个人维护
+⭐ 103 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
 
-**移动端音乐源分离应用：将歌曲拆为 4 个音轨**
+**面向移动端用户的音乐源分离应用：将歌曲拆为人声/贝斯/鼓/其他四轨**
 
-基于 Flutter 的跨平台应用，在 Android/iOS/macOS 上对本地歌曲或 YouTube 下载的歌曲做音乐源分离，输出人声、贝斯、鼓、其他四个音轨，内置播放器可对各音轨静音/取消静音。分离核心使用 Demucs v4（htdemucs）模型，提供 ExecuTorch GPU 与 ONNX Runtime CPU 两种可下载后端；解码、分块重叠相加与逆 STFT 在 Dart 层运行。安装包格式为 Android APK 与 macOS dmg；iOS 版需自行从源码构建，未上架应用商店；项目声明仍在开发中。
+基于 Flutter 的音乐源分离应用，支持 Android（APK）、macOS（dmg），iOS 已实现但因 Apple 开发者账号费用未上架分发。功能包括从设备载入多种格式歌曲、从 YouTube 下载、分离为 4 个 stem、本地曲库与可逐轨静音的播放器，另支持 Android Auto/CarPlay 车机播放。分离核心使用 Demucs v4（htdemucs）模型，提供 ExecuTorch GPU 后端与 ONNX Runtime CPU 后端两种可选导出，解码与逆 STFT 在 Dart 侧运行。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 使用 Demucs v4（htdemucs）混合 Transformer 模型做 4 音轨分离
-- 双后端可选：ExecuTorch（CoreML/Vulkan GPU）与 ONNX Runtime（CPU）
-- 支持 mp3/wav/flac/m4a/ogg/opus 等格式读取与 YouTube 下载
-- 内置播放器可分别静音/取消静音各音轨
+- 使用 Demucs v4 (htdemucs) 模型在设备端分离 4 个 stem（人声/鼓/贝斯/其他）
+- 同一模型权重提供 ExecuTorch GPU 与 ONNX Runtime CPU 两种后端可选下载
+- 支持 mp3/wav/flac/m4a/ogg/opus 格式及 YouTube 下载
+- Android Auto 与 Apple CarPlay 车机播放与卡拉OK/伴奏混音预设
 
 ## 适用场景
 
-- 把设备里的歌曲分离出人声、贝斯、鼓等音轨
-- 从 YouTube 下载歌曲并做本地分离
-- 练习或扒带时单独听某一音轨
+- 在手机上把歌曲拆成人声、鼓、贝斯等分轨
+- 练习或翻唱时关闭人声生成卡拉OK伴奏
+- 在车载系统上播放自选 stem 混音的歌曲
 
 ## 场景标签
 
- · 领域:音频/移动应用
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: > Music source separation on mobile
+> L20: Music source separation is the task of decomposing music into its constitutive components, e. g., yielding separate
 > L27: * Source separation in 4 different stems: `Vocals`, `Bass`, `Drums` and `Other`
 > L33: The **demixing** uses Demucs v4 (htdemucs),
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6a88d6d70c88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `9818cd34eefe` · [字段定义](../../DATASET.md)*

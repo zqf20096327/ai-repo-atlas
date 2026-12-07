@@ -2,9 +2,9 @@
 
 ⭐ 148 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/capture0x/redwitness) · 个人维护
 
-**LLM 应用的渗透测试平台：检测注入、越狱与数据泄漏**
+**面向 LLM 应用的 AI 渗透测试平台，检测注入与泄露**
 
-面向聊天机器人、RAG 管道与 AI Agent 的安全测试平台：对授权目标发送测试消息，检测提示注入、越狱、系统提示泄漏、数据外泄、工具滥用与 MCP 工具投毒等 15 类攻击面。每次扫描需先签署授权范围（scope），由 Governor 逐请求强制限额；判定由 judge LLM 逐条核验并要求逐字引用，发现项经 k-of-n 重放确认后才标记 verified。内置 146 个探针，结果映射到 OWASP LLM Top 10、MITRE ATLAS 等框架，输出 PDF/Word 报告。Docker Compose 或 .deb 安装，自托管、无遥测。
+对聊天机器人、RAG 管道与 AI Agent 执行授权范围内的安全测试：先签署签名授权范围（目标、攻击类型、时限、预算），再由引擎发送内置 146 个探针或自带的攻击用例，可选攻击模型改写被拒回复，判决模型逐条核验并要求原文引用，随后通过 k-of-n 重放确认，输出 OWASP LLM Top 10 矩阵、MITRE ATLAS 映射与 PDF/Word 报告。测试覆盖系统提示词、RAG 文档、工具、Agent 与向量库、MCP 服务器审计。自托管、无遥测，Docker Compose 或 .deb 包安装，判决模型需配置 API key 或本地模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 签署授权范围 + Governor 逐请求限额，防止越权测试
-- judge 模型逐字引用核验 + k-of-n 重放确认发现项
-- 146 个内置探针，覆盖 OWASP LLM Top 10 与 MCP 服务器审计
-- 输出 OWASP 矩阵与客户可交付的 PDF/Word 报告
+- 签名授权范围 + Governor 强制限制每个请求，云元数据始终阻断
+- 146 个内置探针：OWASP starter/扩展套件与 11 个高级场景
+- 判决须原文引用 + k-of-n 重放 + 金丝雀标记才计为 verified
+- MCP 服务器审计：毒化工具描述、机密、开放访问与 rug pulls，默认只读
 
 ## 适用场景
 
-- 上线前对自有聊天机器人/RAG 应用做授权红队测试
-- 审计 MCP 服务器的工具描述投毒与敏感信息暴露
-- 生成可交付客户的 OWASP LLM Top 10 合规矩阵与报告
+- 上线前对自有聊天机器人做提示注入与越狱测试
+- 审计 Agent 与 MCP 服务器的工具滥用和数据外泄风险
+- 生成可交付客户的 OWASP 合规矩阵与 PDF/Word 报告
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `15cc58547fff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8353a6930317` · [字段定义](../../DATASET.md)*

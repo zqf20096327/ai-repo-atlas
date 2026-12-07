@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/zulip/zulipmcp) · 组织维护
 
-**把 AI agent 以 @提及机器人形式接入 Zulip 的 MCP 服务器**
+**让 AI agent 以 @mention 机器人形式运行在 Zulip 中**
 
-以 Python 包形式提供，包含四个入口：Zulip 工具的 MCP 服务器（stdio/SSE）、监听 @提及并按 (stream, topic) 生成无头 agent 会话的 listener、单次直接启动编码会话的 launcher，以及可导入的 Python 库。后端支持 Claude Code（默认）、Codex 与 OpenCode CLI；另有 Hermes 原生网关适配。核心机制包括长轮询 listen 工具、reply 前补抓漏读消息、表情符号终止会话、/nobots 过滤与出站 markdown 归一化；listener 刻意不设并发上限与工作区隔离。需要 Python 3.10+、.zuliprc 凭据及已安装的后端 CLI。
+zulipmcp 将 Zulip 的消息读写能力封装为 MCP 服务器：提供读取消息、搜索、回复、监听 @mention 等工具，供 Claude Code、Codex、OpenCode 等 MCP 客户端调用。其 listener 模块监视 @mention 并按 (stream, topic) 生成无头 agent 会话，也可直接以 Python 库形式导入。通过 Zulip 实时事件 API 长轮询实现消息监听，支持以 bot 身份发帖、typing 指示、emoji 表情确认与 dismiss 等会话生命周期控制。依赖 Python 3.10+ 与 Zulip Server 9.0+，需配置 .zuliprc 机器人凭据。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MCP 服务器向 Claude Code/Codex/OpenCode 等客户端暴露 Zulip 工具
-- listener 监听 @提及并为每个 (stream, topic) 生成 agent 会话，支持三种后端
-- listen 采用 Zulip 实时事件长轮询，reply 前补抓漏读消息
-- 表情符号终止会话、/nobots 话题过滤、markdown 出站归一化等细节处理
+- 以 MCP 服务器形式向任意 MCP 客户端提供 Zulip 读写工具
+- listener 监视 @mention 并为每个 stream/topic 生成 agent 会话
+- 基于 Zulip 实时事件 API 长轮询监听，避免高频轮询
+- 支持 Claude Code、Codex、OpenCode 三种 agent 后端
 
 ## 适用场景
 
-- 在 Zulip 群聊中 @提及机器人启动编码 agent 会话
-- 为 MCP 客户端提供 Zulip 消息读写工具
-- 通过 Hermes 网关让每个话题映射独立持久会话
+- 在 Zulip 频道里 @机器人 让 AI agent 处理任务并回帖
+- 将 Zulip 消息读写工具接入自己已有的 MCP 客户端
+- 以 Python 库形式在脚本中读取和格式化 Zulip 消息
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: Run AI agents in Zulip as @mentionable bots — or wire into any MCP client. Also works as a Python library.
-> L41: |`uv run python -m zulipmcp.mcp`|MCP server for Claude Code, Codex, and other MCP clients|
-> L100: The optional `zulipmcp.listener` module watches Zulip for @mentions and spawns one headless agent session per (str
+> L63: |`uv run python -m zulipmcp` (or `zulipmcp` after `uv tool install`)|MCP server for Claude Code, Codex, and other M
+> L122: The optional `zulipmcp.listener` module watches Zulip for @mentions and spawns one headless agent session per (str
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `dcde98ff0bae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0493234ad496` · [字段定义](../../DATASET.md)*

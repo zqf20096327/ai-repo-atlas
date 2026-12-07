@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MPL-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/lineai-intelligence/lineai-mcp-server) · [官网](https://codelogic.com/) · 组织维护
 
-**让 AI 编程助手调用 Lineai 依赖数据图的 MCP 服务器**
+**把 Lineai 软件依赖数据接入 AI 编程助手的 MCP 服务器**
 
-面向 AI 编程助手（VS Code Copilot、Claude Desktop、Cursor、Windsurf）的 MCP 服务器：将 Lineai 服务端的软件依赖数据以 8 个工具暴露给助手，包括方法影响分析、代码-数据库影响分析，以及 6 个图查询工具（节点搜索、影响半径遍历、最短路径解释、变更范围校验、owner 解析等）。通过环境变量配置 Lineai 服务器地址与账号认证，支持缓存 TTL 与超时调优。限制：v0.4.0 起要求 Lineai API 25.10.0 以上；图工具需服务端部署对应端点，否则返回 404；面向 Java/JavaScript/TypeScript/C# 代码库。安装依赖 Astral uv/uvx，macOS 上 uvx 在部分 IDE 存在启动问题需 clone 后改用 uv。
+实现八个 MCP 工具的服务器：两个影响分析工具（方法影响、代码-数据库实体影响）加六个基于 Lineai 图 HTTP API 的图工具（节点搜索、依赖半径遍历、路径解释、变更范围校验、负责人解析、能力发现）。影响分析为有界上游遍历（默认深度 3、上限 10），结果带 ok/partial 状态标注。通过 uvx 运行，提供 VS Code（Copilot agent 模式）、Claude Desktop、Windsurf、Cursor 四种客户端的配置说明与助手指令模板；需配置 Lineai 服务器地址与账号凭据，仅支持 Java、JavaScript、TypeScript 与 C#/.NET 代码库。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 8 个 MCP 工具：2 个影响分析 + 6 个图查询工具
-- 支持 VS Code Copilot / Claude Desktop / Cursor / Windsurf 四种客户端配置
-- 环境变量配置工作区、认证与缓存 TTL/超时调优
-- 版本兼容性明确：v0.4.0+ 需 Lineai API 25.10.0 以上
+- 八个 MCP 工具：代码/数据库影响分析 + 六个图 API 工具
+- 影响分析为有界遍历，输出 ok/partial 完整性标注与截断标记
+- 提供 VS Code、Claude Desktop、Windsurf、Cursor 四种 IDE 的配置说明
+- 多级缓存 TTL、请求/连接超时可经环境变量调优
 
 ## 适用场景
 
-- 在 IDE 中改代码前让 AI 助手评估方法级影响范围
-- 分析代码改动与数据库实体之间的依赖影响
-- 通过图搜索与路径解释理解代码库依赖关系
+- 修改既有方法前查询其上游影响范围
+- 分析代码变更与数据库实体间的影响关系
+- 在 IDE 中按节点搜索依赖图并解释两节点间路径
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: An MCP Server to utilize Lineai's rich software dependency data in your AI programming assistant.
 > L18: The server implements **eight** tools: two impact tools plus six **graph** tools backed by the Lineai graph HTTP AP
+> L31: These call `POST` / `GET` endpoints under `/api/ai-retrieval/graph/` on the same host as `LINEAI_SERVER_HOST`, usin
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `dbe77e09e282` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `309db0b71c63` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
 
-**DeepSeek Harness 插件：注入懒人 senior 模式与七阶梯提示词**
+**DSH 插件：将 ponytail 懒人 senior 模式移植到 DeepSeek Harness**
 
-面向 DeepSeek Harness（DSH）运行时的 Cordis 插件，独立移植自 DietrichGebert/ponytail v4.10.3。将七阶梯系统提示注入 system prompt，提供 6 个技能（模式切换、删除式代码审查、全仓复杂度审计、技术债台账、缩减指标看板、帮助卡），零 tool 注册。采用 Zero Cache Miss 架构：切换强度通过回合末 system-reminder 生效，保持系统提示基线字节不变。技能描述中英双语可切换，各技能独立开关，按 profile 目录隔离多实例。
+将上游 DietrichGebert/ponytail 的「懒惰 senior 开发」理念移植到 DeepSeek Harness（DSH）的插件：通过 system prompt 注入七级（7-rung ladder）编码强度阶梯，提供 6 个技能（核心模式、反过度工程 code review、全仓复杂度审计、技术债清单、精简指标面板、帮助卡），不注册任何工具。采用 Zero Cache Miss 架构，强度切换通过回合末追加系统通知实现，保持历史 KV/Prompt Cache 不变；技能描述双语切换、6 个技能独立开关、headless 场景回退到 config.json。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 七阶梯系统提示注入，零 tool 注册
-- Zero Cache Miss 架构：切换强度不触碰历史 KV/Prompt Cache
-- 6 个技能含独立开关与中英双语描述切换
-- 配置按 profile 目录隔离，卸载后不残留文件
+- 6 个技能：懒人模式、反过度工程 review、全仓审计、技术债清单、指标面板、帮助卡
+- Zero Cache Miss 架构：强度切换不破坏历史 KV/Prompt Cache
+- 技能描述中英双语可配置，6 技能独立开关
+- 纯 dsh.bundle 分发，零工具注册，HMR 热重载
 
 ## 适用场景
 
-- 在 DSH 中约束 agent 避免过度工程、优先删除代码
-- 对整个仓库做复杂度审计与技术债台账
-- 长会话中切换提示强度而不破坏缓存
+- 在 DSH 中约束 AI 编码行为，减少样板代码与过度工程
+- 对整个仓库做可删代码复杂度审计
+- 维护长会话场景下不失效的 prompt 缓存配置
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L14: A DeepSeek Harness (DSH) port of DietrichGebert/ponytail, maintained independently (ADR-0010). Injects the 7-rung l
-> L20: Features a **Zero Cache Miss Architecture** (ADR-0012): session baseline is locked permanently, and dynamic intensi
-> L86: The six hooks from upstream `hooks/` are consolidated into a single DSH Cordis plugin:
+> L24: Needs the DSH runtime (`npm i -g @deepseek-ai/dsh`). Node and pnpm floors are in the badges above. Examples use the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9a6cef2af7aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `37f7c498d099` · [字段定义](../../DATASET.md)*

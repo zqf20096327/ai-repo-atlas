@@ -2,9 +2,9 @@
 
 ⭐ 61 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://www.npmjs.com/package/gemini-local-master-hub) · 个人维护 · 中文 README
 
-**把 Gemini 网页版/桌面端接入本机 46 个工具的 Windows MCP 中控**
+**把 Gemini 网页版/桌面端接入本机工具与 AI 智能体的 Windows MCP 中控**
 
-通过 Cloudflare Named Tunnel 将本机开发工具链封装为标准 MCP 服务，供 Gemini 网页版/桌面端以 Custom apps 方式接入，共提供 46 个工具：文件与 Git 读写、批量检索校验、UTF-8 PowerShell、cua-driver 与 chrome-devtools 双栈浏览器、Windows 桌面键鼠操控、WinRT OCR/模板找图/视觉裁剪定位，以及向本机 Antigravity (agy) 与 Gemini CLI 异步派活的任务管控和共享 MEMORY.md 记忆。可作为 Antigravity 插件安装，或 git clone 独立运行，仅支持 Windows 10/11。
+面向 Windows 用户的 MCP 服务，共 48 个工具：文件与 Git 读写、批量检索/大纲/改码、Node.js 与 Python 原生脚本执行、PowerShell 命令、双栈浏览器控制（桥接 cua-driver 与 chrome-devtools-mcp）、桌面键鼠操控、WinRT OCR 与模板找图。支持 Antigravity 插件、Cloudflare Tunnel Streamable HTTP 与 npx --stdio 三种部署方式；dispatch_agent 可将任务异步派发给本机已装的 Claude Code/Codex/Cline 等智能体并做任务管理与验收。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 将本机工具链封装为 46 个 MCP 工具，经 Cloudflare Tunnel 供 Gemini 接入
-- 异步派活给本机 Antigravity (agy) 与 Gemini CLI，含任务状态/取消/增量日志管理
-- 三套本地视觉定位：WinRT OCR、.NET 模板找图、vision_inspect 区域裁剪
-- 纯 Node.js 实现，无需 Python/OpenCV/ripgrep
+- 48 个 MCP 工具覆盖文件、脚本、浏览器、桌面操控与 OCR
+- dispatch_agent 可插拔派活给本机自选 AI 智能体（扫描/勾选接入）
+- 三种接入方式：Antigravity 插件、Cloudflare Tunnel HTTP、npx --stdio
+- 零重型环境依赖，无需 Python/OpenCV/ripgrep 即可运行核心能力
 
 ## 适用场景
 
-- 在 Gemini 里直接读写本机代码仓库并跑校验命令
-- 让 Gemini 通过浏览器与桌面自动化操作本机软件
-- 把大型重构任务后台派给 Antigravity/Gemini CLI 并跟踪进度
-- 手机上通过 Gemini App 续聊继续触发本机 MCP 工具
+- 让 Gemini 网页版读写本机代码并跑脚本与校验
+- 把大工程任务派给 Claude Code/Codex 等本机智能体后台执行
+- 通过对话自动化操控 Windows 桌面软件与浏览器
+- 手机端浏览器登录 Gemini 继续带 MCP 的会话
 
 ## 场景标签
 
-`GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`多智能体` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: **Gemini Local Master Hub（v1.4.0）** 通过一条**永久固定的公网 HTTPS 隧道（Cloudflare Named Tunnel）**，把全套本机开发工具链、双栈浏览器、Windows 桌面键鼠
-> L33:  - **异步派活**：把大型重构、复杂 Bug 修复或长耗时脚本一键派给本机 **`Antigravity (agy)`**（不写死任何模型，支持自由指定或 `standard`/`heavy` 分流）或官方 **`Gemini
+> L15: **Gemini Local Master Hub（v1.6.0）** 同时支持**永久固定公网 HTTPS 隧道（Streamable HTTP + Cloudflare Named Tunnel）**与标准 **`--stdi
+> L17: - **多端协同 = 中控大脑**：遇到超大型多文件工程或长耗时任务，用 `dispatch_agent` 一键异步派活给**你自己选定接入**的本机智能体（Claude Code / Codex / Cline / OpenCo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e479d939ab02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f30094f3a121` · [字段定义](../../DATASET.md)*

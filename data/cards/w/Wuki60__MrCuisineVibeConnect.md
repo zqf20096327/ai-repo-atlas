@@ -1,10 +1,10 @@
 # Wuki60/MrCuisineVibeConnect
 
-⭐ 114 · Kotlin · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Wuki60/MrCuisineVibeConnect) · [官网](https://toqueapp.org) · 个人维护
+⭐ 114 · Kotlin · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Wuki60/MrCuisineVibeConnect) · [官网](https://toqueapp.org) · 组织维护
 
-**给 Lidl Monsieur Cuisine 料理机器人换装的开源界面**
+**给 Lidl Monsieur Cuisine 料理机替换官方界面的第三方系统**
 
-替换 Monsieur Cuisine Connect/Smart 机器人原厂应用的自定义界面，运行在机器人自带平板上，保留官方 Lidl 菜谱下载，并接入社区站点 toqueapp.org、自建 Mealie 服务器菜谱，提供分步引导烹饪、内置称重、断电续做、购物清单与手机伴侣应用（局域 Wi-Fi 配对）及 Home Assistant 集成。安装需 root/TWRP 刷入流程，README 提供 Windows/macOS/Linux 安装脚本，并支持让 Claude/ChatGPT 等 AI agent 按 AGENTS.md 代为执行安装。Smart 机型处于测试阶段，部分硬件版本尚不支持。
+Toque 是运行在 Monsieur Cuisine Connect/Smart 料理机自带平板上的替代界面，替换原厂应用：下载 Lidl 官方食谱、接入社区站 toqueapp.org 与自托管 Mealie 食谱服务器、提供分步引导烹饪与断电续做。配套 Android 手机伴侣应用（仅经家庭 Wi-Fi 通信）和 Home Assistant 集成。安装需 root/刷入 TWRP，提供供 AI 代理执行的 AGENTS.md 与 Windows/macOS/Linux 安装脚本，Smart 机型标注测试中，使用风险自担。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 运行于机器人自带平板，替换原厂应用，保留官方菜谱（每晚或按需从 monsieur-cuisine.com 公共 API 下载）
-- 支持 toqueapp.org 社区菜谱与自建 Mealie 服务器菜谱接入，无需账号即可拉取社区菜谱
-- Android 伴侣应用通过家庭 Wi-Fi 局域网配对控制，命令经与机器人本机相同的安全检查
-- 提供 AI agent 驱动的安装流程（AGENTS.md + setup 脚本），覆盖备份、root、刷入步骤
+- 读取 Lidl 官方食谱（约 1,700 条法语文谱）与 toqueapp.org 社区食谱、Mealie 自托管食谱
+- 伴侣应用经家庭 Wi-Fi 实时跟烹饪进度并受限控制，命令经与机身相同的安全检查
+- 提供 AGENTS.md 与 setup 脚本，让 Claude/ChatGPT/Copilot 等 AI 代理代为执行刷机安装
+- 针对 7 英寸屏与 1 GB RAM 原平板的轻量界面，7 种语言可扩展
 
 ## 适用场景
 
-- 给 Monsieur Cuisine Connect 机器人安装社区自制界面并使用官方菜谱
-- 把自建 Mealie 服务器里的菜谱同步到料理机器人
-- 通过手机或 Home Assistant 在局域网内查看和控制烹饪状态
-- 让 AI agent 代为执行机器人的刷机安装流程
+- 给 Monsieur Cuisine Connect 换掉原厂应用并继续用官方食谱
+- 从社区站或自己的 Mealie 服务器把食谱推送到料理机
+- 用手机在厨房里查看烹饪进度并做有限控制
+- 让 AI 代理按文档一步步完成刷机安装
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **Toque** is a fast, modern replacement interface for the Lidl **Monsieur Cuisine** kitchen robots:
-> L94: ## Install with an AI agent (Connect)
-> L157: - **Lidl recipes, straight from monsieur-cuisine.com.** Toque downloads the official Monsieur
+> L96: The easiest way: let an AI agent that can operate your Windows PC or Mac (Claude, ChatGPT,
+> L149: - **Dark night-blue interface** designed for the robot's 7" screen and rotary knob, and smooth on its
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0e05efc0fd00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `022880cb6f57` · [字段定义](../../DATASET.md)*

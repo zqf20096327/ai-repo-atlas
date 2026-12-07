@@ -2,9 +2,9 @@
 
 ⭐ 51 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AcidGr/Acid-Browser) · 个人维护 · 中文 README
 
-**内置 AI Agent 的 Android WebView 浏览器**
+**内置 AI Agent 的轻量 Android 浏览器**
 
-基于 Android 原生 WebView 构建的浏览器，无 AndroidX 或第三方大型 SDK 依赖，提供多标签页、书签历史、无痕模式、ABP 广告拦截、用户脚本引擎与多线程下载管理。AI 部分包含悬浮对话窗、多模型接入（OpenAI 兼容接口）、DOM 语义蒸馏驱动的网页自动化工具（observe/click/fill 等 16 个 action）、本地沙盒文件读写与 bash 执行，以及遵循 Model Context Protocol 的本地 MCP 网关。提供人工接管机制与前台锁定。安装为构建输出的 APK，源码构建需 JDK 8+ 与 Android SDK。
+基于 Android 原生 WebView 的浏览器，不依赖 AndroidX 与大型第三方 SDK。浏览器侧提供多标签页管理、书签/历史、ABP 广告拦截、用户脚本引擎、多线程下载、WebDAV 备份同步。AI 侧内置 Agent 对话循环，通过注入页面的语义句柄 `[e1..eN]` 与原生 MotionEvent 实现网页感知与操控闭环，支持截图观测、本地看图、前台防误触锁定与人工接管。另提供遵循 MCP 协议的本地服务网关（默认 127.0.0.1:3090，Bearer Token 鉴权）供外部客户端调用同一套工具。安装方式为构建产物 APK，模型需自行配置厂商 API Key 或 OpenAI 兼容端点。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 基于页内 DOM 语义蒸馏的 Agent 网页交互，主路径不依赖视觉模型
-- 本地 MCP 网关（JSON-RPC 2.0，Bearer Token 鉴权）并附 stdio 桥接脚本
-- ABP 广告拦截与 ==UserScript== 用户脚本原生支持
-- 5 个注册工具：browser/read/write/edit/bash 共用沙盒工作区
+- Agent 通过语义句柄表与原生触摸事件实现网页操控闭环
+- 内置 MCP 本地网关，与 Agent 共用 5 个工具注册表
+- 多模型接入：内置厂商目录与自定义 OpenAI 兼容端点
+- ABP 广告拦截引擎与用户脚本引擎
 
 ## 适用场景
 
-- 在 Android 手机上让 AI Agent 代为完成网页点击、填表等操作
-- 需要广告拦截与用户脚本的日常安卓浏览
-- 通过本地 MCP 网关把浏览器能力接入外部模型客户端
-- 下载管理场景下的网盘直链与断点续传
+- 在手机上让 AI Agent 代为完成网页操作任务
+- 遇到登录验证码或支付时人工接管后继续自动化
+- 通过本地 MCP 网关让桌面客户端调用浏览器工具
+- 需要轻量无 AndroidX 依赖的安卓浏览器
 
 ## 场景标签
 
-`浏览器自动化` `聊天机器人` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **Acid Browser** 是一款基于 Android 系统原生 `WebView` 构建的浏览器，无 AndroidX 或第三方大型 SDK 依赖，内置自主 AI Agent 对话循环、本地沙盒工作区、用户脚本引擎、ABP 
-> L55: - **多模型接入**：内置主流模型厂商目录并支持自定义 OpenAI 兼容接口（含本地无鉴权服务如 Ollama / vLLM），支持接口 `/models` 列表拉取与连通性测试。
+> L51: - **多模型接入**：内置主流模型厂商目录并支持自定义 OpenAI 兼容端点（含 Ollama / vLLM 等本地无鉴权服务），支持 `/models` 列表拉取与连通性测试。
+> L65: |`bash`|在沙盒工作区目录运行 Android `/system/bin/sh -c` 命令（内置 toybox、`curl`、`grep`、`sed`、`awk`、`file`；仅应用内 Agent 可用，MCP 网关禁用
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bedf0a535500` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4bc3da6aa44a` · [字段定义](../../DATASET.md)*

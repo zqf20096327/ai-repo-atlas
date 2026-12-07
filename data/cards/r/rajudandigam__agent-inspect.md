@@ -1,10 +1,10 @@
 # rajudandigam/agent-inspect
 
-⭐ 214 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 组织维护
+⭐ 214 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 个人维护
 
-**TypeScript AI agent 运行的本地证据调试与轨迹测试工具包**
+**TypeScript AI agent 的本地轨迹调试与 CI 检查工具包**
 
-面向 TypeScript agent 开发者的本地优先调试与 CI 工具：将 agent 运行记录为本地 JSONL，转化为可读执行树、确定性轨迹检查和可离线验证的 Evidence v2 证据包。核心三环节——view/report/explain 调试执行路径、check 在 CI 中对工具调用顺序与完成性断言、verify-safe/bundle 生成脱敏可校验的离线证据。默认仅捕获元数据，写入时脱敏，无需账号、collector 或默认上传。提供 CLI 与 18 个包的包族，含 LangChain/LangGraph、AI SDK、OpenAI Agents JS 适配与 Vitest/Jest 报告器。
+面向 TypeScript agent 开发的本地证据工具：将 agent 运行记录为本地 JSONL 轨迹，生成可读执行树（嵌套步骤、工具调用、LLM 调用、token 元数据、首个因果失败），并提供确定性、不依赖模型提供商的轨迹检查，可在 CI 中对错误工具路径返回非零退出码；还可生成可哈希校验、脱敏的离线 Evidence v2 证据包。通过 npm 安装，需 Node.js 20+，提供 CLI、适配器（LangChain/AI SDK/OpenAI Agents JS）与 Vitest/Jest 报告器，核心功能无需账号、采集器或默认上传。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 运行记录保存为本地 JSONL，生成可读执行树与首个因果失败定位
-- 确定性轨迹检查：同一 trace 与规则产生同一结果，可在 CI 中以退出码判失败
-- verify-safe/bundle 生成脱敏、可离线校验文件哈希的 Evidence v2 证据包
-- 提供 LangChain/LangGraph、AI SDK、OpenAI Agents JS 官方适配及 MCP 可选服务
+- 本地 JSONL 轨迹捕获，无账号、无采集器、默认不上传
+- 确定性、provider-free 的轨迹检查，可在 CI 中拦截错误工具路径
+- 生成可脱敏、离线哈希校验的 Evidence v2 证据包
+- 提供 LangChain/LangGraph、AI SDK、OpenAI Agents JS 等适配器
 
 ## 适用场景
 
-- 调试本地 TypeScript agent 运行，查看嵌套步骤、工具与 LLM 调用
-- 在 CI 中拦截调用了错误工具或错误顺序的 agent 轨迹
-- 为 PR、事故或支持交接附带脱敏且可哈希校验的离线证据
+- 在本地查看 agent 一次运行的完整执行树和首个因果失败
+- 在 CI 中强制校验工具调用顺序与完成预期
+- 向 PR 或事故报告附上脱敏、可校验的离线运行证据
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10:  AgentInspect turns TypeScript agent runs into readable execution trees,
+> L53: ### Prevent — fail CI on the wrong trajectory
 > L57: Checks are deterministic and provider-free: the same trace and rules produce the same result. Start with a preset, 
-> L107: |LangChain / LangGraph|`agent-inspect` + `@agent-inspect/langchain`|LangGraph guide|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6f772065b7ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `13e98bf499e4` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **将 AI 助手接入 Azure DevOps 的 MCP 服务器**
 
-社区维护的 Model Context Protocol 服务器，通过 stdio 或 Streamable HTTP 将 AI 助手连接到 Azure DevOps Services（云）与 Azure DevOps Server（本地部署 2019/2020/2022），暴露 77 个工具、13 个工具集、`ado://` 资源 URI 与 MCP 事件，覆盖工作项、拉取请求、流水线、仓库、Wiki、测试计划等。支持 PAT、Azure Identity、Azure CLI、Entra ID OBO 四种认证；提供工具集过滤、命名预设与 fail-closed 只读模式，默认启用提示注入 Spotlighting。官方说明微软另维护官方服务器，云端场景建议优先使用官方版。
+通过 stdio 或 Streamable HTTP 连接 AI 助手与 Azure DevOps Server（本地部署）及 Azure DevOps Services，暴露 13 个工具集共 77 个工具、ado:// 资源与 MCP 事件。提供交互式初始化向导：检测 Git remote、在线校验连接、生成 ado-mcp.env 配置文件，并写入 Claude Desktop、Cursor、VS Code、Claude Code 或 Docker 的 --config。支持 pat、azure-identity、azure-cli、entra-obo 四种认证方式，提供 --read-only 工具范围限定。需 Node.js >=24.0.0。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 77 个工具、13 个工具集，覆盖工作项/PR/流水线/测试计划等
-- 支持 Azure DevOps Server 本地部署版本（2019/2020/2022）
-- 四种认证方式含 Entra ID on-behalf-of，适配多用户 HTTP 部署
-- 工具集过滤、命名预设与 fail-closed 只读模式
+- 77 个工具、13 个工具集，支持 --toolsets 按需暴露与 fail-closed --read-only
+- 面向本地部署：支持 Azure DevOps Server 2019/2020/2022 及 /tfs 与非 /tfs 集合 URL
+- 四种认证方式：pat、azure-identity、azure-cli、entra-obo
+- 交互式 init 向导与 doctor 配置校验命令
 
 ## 适用场景
 
-- 在 Claude Desktop/Cursor/VS Code 中用自然语言操作 Azure DevOps 工作项与 PR
-- 本地部署 Azure DevOps Server 的团队让 AI 助手访问集合
-- 用只读预设让 AI 助手做 PR 审查或 CI 调试
+- 让 AI 助手读写 Azure DevOps 的 PR、CI、Boards 等工作内容
+- 本地部署 Azure DevOps Server 2019-2022 环境接入 AI 助手
+- 通过 HTTP 自托管方式为多用户提供无状态 MCP 服务
+- 以只读模式安全地暴露项目工具给 AI 客户端
 
 ## 场景标签
 
- · 领域:开发工具/DevOps
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: Connect AI assistants to Azure DevOps Services and Azure DevOps Server over stdio or Streamable HTTP. This Model Con
-> L5: > **Official server versus community server:** Microsoft maintains the official Azure DevOps MCP server at microsoft
+> L7: Connect AI assistants to Azure DevOps Server (on-premises) and Azure DevOps Services over stdio or Streamable HTTP. 
+> L26: - **77 tools across 13 toolsets:** Scope exposure with `--toolsets` (`pr-review`, `ci-debug`, `boards`, `core`) and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `444b01253973` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `a726b97abc0e` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,43 @@
 
 ⭐ 115 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/changkun/wallfacer) · 个人维护
 
-**本地运行的自主工程平台：协调 AI agent 完成聊天、规格、任务到代码**
+**自主工程平台：对话、规格、任务看板到代码的多层 agent 编排**
 
-用 Go 编写的自主工程平台，把对话探索、结构化规格、任务板与代码编辑整合为连续工作流。规格作为中间表示被 agent 读取、迭代并派发为任务；每个任务在独立 git worktree 中以宿主进程执行，可并行，支持按任务调节自主程度。通过可插拔 harness 层接入 Claude Code、Codex、Cursor、OpenCode、Pi，自带浏览器界面、审计时间线与 token/成本追踪。开源本地运行，不锁定云端。
+Go 编写的本地运行自主工程平台，将聊天探索、markdown 规格树、任务看板与代码编辑连成连续工作流。规格具有七态生命周期并可拆解派发为任务，每个任务在独立 git worktree 中以宿主进程执行，agent 角色流水线覆盖实现、测试、提交信息与监督摘要；提供事件时间线、diff 审查、token 用量与成本追踪。通过可插拔 harness 层接入多种编码 agent CLI，自主程度可按任务调节。当前为 pre-1.0，API 与磁盘布局可能在版本间变动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 规格七状态生命周期与依赖 DAG，可原子派发与撤销
-- 每任务独立 git worktree，支持并行 agent 执行
-- 可插拔 harness 层支持 Claude Code/Codex/Cursor/OpenCode/Pi
-- 每任务记录 token 用量与成本，提供 oversight 摘要与事件时间线
+- Chat→Spec→Task→Code 四层抽象可随项目演进切换
+- 每任务独立 git worktree，支持多 agent 并行执行
+- 七态规格生命周期与依赖 DAG、原子派发与撤销
+- 事件时间线、diff 审查、逐回合 token 用量与成本记录
 
 ## 适用场景
 
-- 把想法从对话逐步推进到规格、任务并自动实现提交
-- 并行调度多个 coding agent 并在任意环节介入审查
-- 追踪每个 agent 任务的成本、diff 与执行过程
+- 在本地并行运行多个编码 agent 并统一协调
+- 将想法先结构化为规格再拆解执行
+- 在接受 agent 产出前审查时间线与 diff
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L41: **Harness flexibility.** Works with Claude Code, Codex, Cursor, OpenCode, and Pi through a pluggable harness layer.
-> L101: - **Agent roles** carry the pipeline: impl, test, commit-msg, title, and oversight. Each runs on the task's harnes
 > L13: Wallfacer is an autonomous engineering platform that works across multiple levels of abstraction. Start with a conv
+> L41: **Harness flexibility.** Works with Claude Code, Codex, Cursor, OpenCode, and Pi through a pluggable harness layer.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `7c6bb65148be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `f64e361d42f8` · [字段定义](../../DATASET.md)*

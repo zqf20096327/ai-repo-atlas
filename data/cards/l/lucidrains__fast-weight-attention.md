@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/fast-weight-attention) · 个人维护
 
-**PyTorch 快速权重情景记忆注意力模块实现，供研究者构建模型**
+**快速权重情景记忆注意力机制的 PyTorch 实现**
 
-lucidrains 维护的 PyTorch 库，实现基于注意力的快速权重情景记忆（fast weight episodic memory），思路同类于 TTT/Titans 的 memory MLP 与 Sakana AI 的 fast weight PKM。序列内部按 chunk_size 分段处理并在段间携带快速权重记忆，段末 token 使用可学习边界嵌入且其存储目标回绕至段首 token。以 pip 包形式提供，通过 import 即可在模型中使用。
+lucidrains 维护的注意力机制实现库：提供基于注意力的快速权重情景记忆，思路类似 TTT/Titans 的 memory MLP 与 Sakana AI 的 fast weight PKM。序列按 chunk_size 分段处理，快速权重记忆跨 chunk 传递；可选 Transformer XL 式段间循环，让当前段额外关注上一段缓存的 KV。以 pip 安装的 Python 包形式提供，附带基准脚本与多篇论文引用。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@ lucidrains 维护的 PyTorch 库，实现基于注意力的快速权重情景记
 
 ## 能力要点
 
-- 提供 FastWeightAttention 模块，基于注意力的快速权重记忆实现
-- 序列按 chunk_size 分段，跨段携带快速权重记忆，无需前瞻
-- 段末 token 带可学习边界嵌入，存储目标回绕至段首
+- 快速权重情景记忆注意力机制实现
+- 按 chunk 分段处理，快速权重记忆跨 chunk 传递
+- 可选 Transformer XL 段间 KV 缓存循环
+- 附带 toy copy 任务基准脚本 bench_transformer_xl.py
 
 ## 适用场景
 
-- 在自有 Transformer 模型中加入快速权重记忆层
-- 复现或实验 TTT/Titans 类情景记忆机制
-- 研究长上下文分段记忆的边界处理策略
+- 在长序列建模实验中接入快速权重记忆机制
+- 复现/研究 TTT、Titans、fast weight PKM 类方法
+- 对 Transformer XL 段循环与快速权重做消融对比实验
 
 ## 场景标签
 
- · 领域:深度学习/模型组件
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7d5aa9fc998f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3f23ec3eadc5` · [字段定义](../../DATASET.md)*

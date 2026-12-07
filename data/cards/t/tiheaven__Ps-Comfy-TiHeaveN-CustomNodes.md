@@ -2,15 +2,15 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tiheaven/Ps-Comfy-TiHeaveN-CustomNodes) · 个人维护 · 中文 README
 
-**让 Photoshop 联动 ComfyUI 做局部重绘的节点包与插件**
+**在 Photoshop 中调用 ComfyUI 工作流生图的节点与插件组合**
 
-需与配套 PS 插件共同使用的 ComfyUI 节点包：安装后不产生可视化节点，仅为 Comfy 服务器新增通信路由，使 PS 插件可读取工作流、传参执行并取回结果。核心流程为 PS 勾选选区、传参至 ComfyUI、实时预览 K 采样器、智能对象带蒙版原位贴回；图像以无损 PNG(RGBA) 传输。另支持多图参考、API 工作流生图、显存占用显示、队列中止与状态查询。限制：不支持子图，需 Photoshop ≥23.4.0。
+本项目包含两部分：安装到 ComfyUI 的 CustomNodes（仅新增通信路由，无可视化节点）与 Photoshop UXP 插件（迷你版 ComfyUI），二者需配合使用。核心功能是在 Photoshop 内进行局部重绘：PS 选区自动扩展边界、传参至 ComfyUI 执行工作流、支持 K 采样器实时预览、智能对象原位贴回与蒙版生成，图像以无损 PNG(RGBA) 传输。支持多图参考、API KEY 生图、多语言界面。限制：不支持子图（Subgraphs），依赖 Photoshop ≥23.4.0 与 ComfyUI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- PS 选区→ComfyUI→实时预览→智能对象原位贴回的联动流程
-- 选区自动扩展边界，图像以无损 PNG(RGBA) 传输
-- 支持多图参考（画布/图层/图层+蒙版）与 API KEY 生图
-- 内置简中/繁中/英三语，可自定义语言包
+- PS 选区→传参→实时预览→带蒙版原位贴回的核心流程
+- 无损 PNG(RGBA) 传输，选区自动扩展边界
+- K 采样器实时预览与多图参考（画布/图层/图层+蒙版）
+- 内置简体中文、繁体中文、英语多语言界面
 
 ## 适用场景
 
-- 在 Photoshop 内直接调用 ComfyUI 工作流做局部重绘
-- 生图过程中在 PS 内实时预览 K 采样器进度
-- 通过 API 调用模型生图而无需登录 ComfyUI 网页
+- 在 Photoshop 内用已有 ComfyUI 工作流做局部重绘
+- 不打开浏览器即可在 PS 中执行生图并查看队列状态
+- 将现有工作流改造成插件可调用、仅暴露关键参数的形式
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L86: Ps-Comfy-TiHeaveN-CustomNodes (ComfyUI Nodes) must be used in conjunction with Ps-Comfy-TiHeaveN-UXP-Plugin (Photos
-> L90: - **ComfyUI Nodes**: After installation, there are no visual nodes. It only adds new communication routes to the Co
-> L223: - **ComfyUI 节点**：安装后并无可视化节点，仅为 Comfy服务器 新增通信路由；
+> L111: Ps-Comfy-TiHeaveN-CustomNodes (ComfyUI Nodes) must be used in conjunction with Ps-Comfy-TiHeaveN-UXP-Plugin (Photo
+> L246: Ps-Comfy-TiHeaveN-CustomNodes（ComfyUI 节点）需配合 Ps-Comfy-TiHeaveN-UXP-Plugin（PS 插件）一起使用，主要功能为在Photoshop中进行局部重绘。通过 PS 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `039760996ba1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `498db7cee0b8` · [字段定义](../../DATASET.md)*

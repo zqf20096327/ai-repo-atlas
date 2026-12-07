@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vllm-project/vllm-sail) · 组织维护 · 中文 README
 
-**让 vLLM 在 T-Head 真武 AI 芯片上运行推理与服务的硬件插件**
+**为 vLLM 接入平头哥真武 AI 加速器的硬件插件**
 
-社区维护的 vLLM 硬件插件，将 vLLM 推理引擎接入 T-Head SAIL 软件栈，面向使用真武 810E 与真武 M890 AI 加速器的开发者。提供 PPU 原生算子（HGGC 编译）、FlashAttention/MLA/线性注意力后端、DeepGEMM/Triton 计算后端及 BF16/FP16/INT8/FP8 等量化路径，通过标准 vLLM Python API 与 OpenAI 兼容服务器使用。安装需从源码克隆构建，依赖 SAIL SDK、SAIL PyTorch 与 hgcc 工具链，vLLM 需锁定 v0.32.0 发布基线。功能可用性取决于设备、SDK 与检查点格式。
+vLLM SAIL 是 vLLM 的硬件插件，通过平台与通用插件入口点被 vLLM 发现加载，将 SAIL 软件栈的 PPU 内核、注意力后端、量化与模型适配接入标准 vLLM Python API 及 OpenAI 兼容服务器。支持 HGGC 编译原生内核、PPU FlashAttention、多种量化路径与稠密/MoE 模型注册。要求真武 810E/M890 芯片、Linux、Python 3.10–3.13、SAIL SDK 与 hgcc 等构建工具链，从源码安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- HGGC 编译的 PPU 原生算子：激活、归一化、量化、采样与 MoE 路由
-- PPU FlashAttention、MLA、稀疏注意力及 GDN/KDA 线性注意力路径
-- DeepGEMM/ACEXT/Triton 后端，支持 BF16/FP16 与 INT8/FP8/MXFP4/INT4 量化
-- 提供无需 PPU 即可运行的测试与内核正确性测试
+- 连接 vLLM 推理引擎与 SAIL 软件栈，提供 PPU 内核与注意力后端
+- 支持 BF16/FP16、INT8、FP8、MXFP4 等量化路径及加载时在线量化
+- 提供无需 PPU 即可运行的测试与可复现内核生成等开发者工具
+- 通过 OpenAI 兼容服务器提供在线服务
 
 ## 适用场景
 
-- 在真武 810E/M890 AI 芯片上部署 vLLM 推理服务
-- 通过 OpenAI 兼容接口在国产加速器上服务本地模型
-- 为 MoE 与混合架构模型提供 PPU 适配
+- 在真武 AI 加速器上运行 vLLM 推理服务
+- 为稠密与 MoE 模型在 PPU 上部署推理后端
+- 验证加速器环境、内核与模型正确性
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L12: vLLM SAIL is a hardware plugin for vLLM.
-> L13: It connects vLLM's inference engine to the SAIL software stack, bringing PPU
 > L15: vLLM Python API and OpenAI-compatible server.
+> L25: compute paths. vLLM discovers the installed plugin through its platform and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `aad8407ce843` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `87c20aab319f` · [字段定义](../../DATASET.md)*

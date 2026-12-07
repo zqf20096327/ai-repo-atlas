@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/aic0d3r/local-ai-harness) · [官网](https://aic0d3r.github.io/local-ai-harness/) · 个人维护
 
-**为本地 GPU 装最快 LLM 引擎并配置编程 Agent 的一键工具**
+**为本地 GPU 安装并调优 LLM 引擎、自动接入编码 Agent 的工具**
 
-一条命令检测 GPU、安装匹配的本地 LLM 引擎与模型，并对 pi 编程 Agent 自动调参，无需 API key，安装前逐项询问确认。在 Strix Halo（Ryzen AI Max+ 395）上实测 Inkling 2 Mini 达 95.6 t/s、1M 上下文；通过 Strata 支持 NVIDIA/AMD 桌面 GPU，并可连接 Ollama、LM Studio、vLLM、llama.cpp 已启动的服务。本地桥接将引擎的 chat completions 翻译为 Anthropic Messages/Responses API，驱动 Claude Code、Codex CLI、OpenCode、Aider。Linux 全功能，Windows 处于 beta，macOS 仅可连接已有引擎。
+面向本地 LLM 用户的硬件适配工具：探测硬件与实时 prefill/decode 速度后，安装并启动所选引擎，按引擎和模型自动调整 pi 编码代理的上下文、输出上限、采样等配置。支持十一种本地引擎切换与云混合模型，引擎升级自带测试与失败回滚，附带 token 削减、语义搜索、taint-gate 审批等扩展。Linux 支持完整向导，Windows 处于 beta，macOS 仅支持连接已有引擎。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一键检测硬件并安装适配引擎，切换引擎/模型时自动重新调参
-- 桥接层让 Claude Code、Codex CLI、OpenCode、Aider 连接本地引擎
-- 引擎升级自测试、失败自动回滚，速度下降超 5% 时标记
-- 菜单开关提供 abliterated（去拒答）权重，带 taint-gate 风险确认
+- 一条命令切换引擎/模型并自动重调代理配置
+- 升级自测，失败或减速超 5% 时自动/手动回滚
+- 通过本地桥接连接 Claude Code、Codex CLI、OpenCode、Aider
+- tool-trim、语义搜索、sidecar 等 token 削减机制
 
 ## 适用场景
 
-- 在 Strix Halo 上为编程 Agent 配置高速本地模型
-- 让 Claude Code/Codex CLI 使用本地引擎而非云端 API
-- 在多引擎（Ollama/vLLM/llama.cpp 等）间一键切换并保持调参
+- 在 Strix Halo 等硬件上快速搭建本地编码代理环境
+- 在多个本地引擎之间切换而无需手动改配置
+- 让 Claude Code/Codex CLI 等代理使用本地模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: One command detects your GPU, installs the fastest local LLM engine and best-fitting model, and tunes
-> L7: (Ryzen AI Max+ 395) on Linux as the verified fast path. Also drives Claude Code, Codex CLI, OpenCode, and Aider
-> L86: |llama-swap|Proxies and swaps models on any OpenAI-compatible server|Sizes the coding agent per model, not just the
+> L52: Run `./harness use <engine>` or `./harness config` to swap among eleven local engines (CIRU, halogen, osmos, Strata
+> L60: Use pi directly, drive Claude Code, Codex CLI, OpenCode, or Aider over `./harness serve`, or connect from desktop a
+> L117: |Linux|Verified|`./harness setup` installs, starts, upgrades, and rolls back engines|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `aedd3c8c78be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5b79e96b9cf9` · [字段定义](../../DATASET.md)*

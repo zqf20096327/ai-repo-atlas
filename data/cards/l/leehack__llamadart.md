@@ -2,9 +2,9 @@
 
 ⭐ 94 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
-**面向 Dart/Flutter 开发者的端侧 LLM 推理库**
+**Dart/Flutter 端侧 LLM 推理包：统一 API 跑 GGUF 与 LiteRT-LM**
 
-llamadart 是一个 Dart 包，通过统一的 Dart API 在 Android、iOS、macOS、Linux、Windows 与 Web 上运行 GGUF 模型（llama.cpp 运行时）与 .litertlm 包（LiteRT-LM 运行时），支持流式生成、结构化 JSON 输出、工具调用、嵌入、重排序、多模态输入、语音转文本/文本转语音与文本生成图像（Preview）。消费者无需本地 C++ 工具链，构建钩子会在首次构建时解析原生运行时归档；Web 支持为实验性。通过 pub.dev 以包形式分发，附带 Genkit 集成包与 agent skills 安装命令。
+一个 Dart 包，通过 llama.cpp 运行 GGUF 模型、通过 LiteRT-LM 运行 .litertlm 捆绑包，覆盖 Android/iOS/macOS/Linux/Windows/Web 六端，对外暴露同一 Dart API。功能包括流式生成、结构化 JSON 输出、工具调用、嵌入与重排、多模态输入、语音转写与文生图（原生平台预览）、运行时 LoRA 适配器。Web 支持为实验性，依赖 WebGPU 桥接与 COOP/COEP 头。模型加载到设备后原生推理无需网络。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ llamadart 是一个 Dart 包，通过统一的 Dart API 在 Android、iOS、macO
 
 ## 能力要点
 
-- 统一 Dart API 背后路由 llama.cpp 与 LiteRT-LM 两种运行时，按模型文件类型自动选择
-- 支持流式生成、JSON Schema 输出、工具调用、嵌入、重排序与多模态输入
-- 原生平台支持语音转文本（含 PCM 实时流）、文本转语音与文本生成图像（Preview）
-- Web 端经 WebGPU 桥运行，支持单线程回退与 COOP/COEP 共享内存配置
+- 单一 Dart API 封装 llama.cpp（GGUF）与 LiteRT-LM（.litertlm）两套运行时
+- 流式聊天、结构化 JSON 输出、基于聊天模板的工具调用
+- 嵌入/重排、多模态输入、语音转写、文生图（原生平台，预览）
+- 五种引擎实现共享的能力检查接口，按模型文件类型自动路由后端
 
 ## 适用场景
 
-- 在 Flutter 移动/桌面应用中离线运行本地 GGUF 模型
-- 在浏览器中通过 WebGPU 桥加载并推理 GGUF 模型
-- 在端侧构建带工具调用与结构化输出的聊天助手
-- 在 Android NPU/DSP 上部署 LiteRT-LM 或 Hexagon 加速推理
+- 在 Flutter 应用中离线运行本地大模型
+- 为跨平台应用添加端侧语音识别与文本生成
+- 在浏览器中通过 WebGPU 桥接加载 GGUF 模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `语音识别` `图像生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: `llamadart` is a Dart package for on-device inference. It runs GGUF models
-> L9: macOS, Linux, Windows and the web, behind one Dart API. Web support is
-> L54: Choose direct llamadart, Genkit, or Flutter Edge AI
+> L60: All five engine types implement `LlamadartEngine<C extends EngineCapabilities>`
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dd62d0bf81e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `77d276a1a618` · [字段定义](../../DATASET.md)*

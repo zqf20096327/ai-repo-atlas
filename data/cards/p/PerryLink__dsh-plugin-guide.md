@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
 
-**DSH 插件质量三层指南：教 agent 问对检查问题并路由到检查器**
+**DSH 插件质量指南层：解释检查什么并路由到检查工具**
 
-作为 DSH 宿主的 agent 技能运行：安装后注册按需加载的 SKILL.md 与 docs 指南，内容为 ENTRY/FLOW/BOOST 三层问题地图、证据规则（static≠runtime、not-run≠pass）与检查路由；自身不做判定、不打分、不排名，检查执行交由 dsh-standards，规则文本在 dsh-plugin-spec。无构建步骤、无配置键、仅声明 filesystem:read 权限，不调用模型。要求宿主 DSH >=0.2.2-0 与 Node >=24.9.0。
+DeepSeek Harness（DSH）插件的指南层包：提供 ENTRY（可识别/安装/启动）、FLOW（装/配/用/升级/卸载）、BOOST（Cordis 实践）三层问题地图与证据规则，自身不做判定、不打分、不排名，检查交由 `dsh-standards` 执行。安装后向宿主 `skills` 服务注册一个按需加载的 agent 技能（SKILL.md + docs），只声明 `filesystem:read` 权限，无构建步骤。面向 DSH 插件开发者，作为社区指南使用，非官方认证。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- ENTRY/FLOW/BOOST 三层问题地图与证据规则
-- 按需加载的 agent 技能，注册即 effect、卸载即撤销
-- 检查路由到 dsh-standards，本包不做判定
-- 纯文本技能，不调用模型、不发网络请求
+- ENTRY/FLOW/BOOST 三层问题地图与证据规则（static≠runtime，not-run≠pass）
+- 向宿主注册按需加载的 agent 技能，不占常驻上下文
+- 只做解释与路由，判定交由 dsh-standards 执行
+- 无构建步骤，仅声明 filesystem:read 权限，不发起网络请求
 
 ## 适用场景
 
-- 发布 DSH 插件前按三层清单自查
-- 让 agent 解释插件检查项与证据要求
-- 为团队规范插件 ENTRY/FLOW 检查流程
+- 开发 DSH 插件前按三层清单自查该问什么问题
+- 让 agent 审查插件前先了解检查项分工与证据规则
+- 区分 recognized/static/not-run 与 pass 的措辞边界
 
 ## 场景标签
 
-`代码审查` `教程课程` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0c76cb86733c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4957a6ee2e10` · [字段定义](../../DATASET.md)*

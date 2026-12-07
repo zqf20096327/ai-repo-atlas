@@ -2,9 +2,9 @@
 
 ⭐ 694 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
 
-**TypeScript AI agent 框架：认知记忆、工具锻造与多智能体编排**
+**TypeScript AI agent 框架：给开发者构建带认知记忆与多智能体协作的应用**
 
-面向开发者的开源 TypeScript agent 框架，提供持久认知记忆（8 种机制、艾宾浩斯衰减）、可选 HEXACO 人格向量、运行时工具锻造（agent 生成 JS 函数经测试与 LLM 评审后加入工具列表，在 node:vm 或 QuickJS WebAssembly 中运行）、GMI 运行时（人格、情绪、推理轨迹）、7 种多智能体编排策略、RAG 管线、护栏与 37 个平台通道适配器。npm 安装，Apache-2.0 许可，公布 LongMemEval-S/M 复现基准结果。
+面向 TypeScript 开发者的开源 AI agent 框架，基于 Node.js 22+/ESM，经 npm 安装。核心机制：会话携带对话历史，可选持久认知记忆（含 Ebbinghaus 衰减等 8 种机制）；agency() 提供 7 种多智能体编排策略；agent 可在运行时自行编写工具（含测试与 LLM 审查流程）；内置 RAG 管线（7 种向量后端）、6 种 guardrails 包、语音与电话管线、37 个渠道扩展包；14 家 LLM 提供商经统一 API 调用。提供 LongMemEval-S/M 基准结果及复现方法。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 持久认知记忆：8 种机制含再巩固、检索诱发遗忘、来源置信衰减
-- 运行时工具锻造：生成的代码经测试与 LLM 评审后进入工具列表，node:vm/QuickJS 沙箱执行
-- GMI 运行时：每会话人格、情绪加权记忆、情绪触发元提示与推理轨迹
-- 13 个 LLM 提供商接口、7 种向量后端 RAG 管线、37 个通道适配器
+- 持久认知记忆：8 种机制，含 Ebbinghaus 衰减与检索诱导遗忘
+- 7 种多智能体编排策略，支持运行时专家 spawn 与人工审批门
+- 运行时工具锻造：agent 编写函数，经测试用例与 LLM 审查后加入工具列表
+- RAG 管线支持 7 种向量后端、GraphRAG、HyDE 与重排序
 
 ## 适用场景
 
-- 构建需要跨会话长期记忆的对话 agent
-- 搭建多智能体团队协作与工作流编排（DAG/图/任务）
-- 让 agent 在受控沙箱中自行生成并验证新工具
-- 为 agent 接入 Telegram/Discord/Slack 等多平台通道
+- 构建能记住每个用户的辅导、助手或陪伴类应用
+- 组建研究和写作类的多智能体团队
+- 基于自有文档生成带引用依据的回答
+- 搭建语音 agent 与电话线路接入
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: # **AgentOS** · TypeScript AI Agent Framework
-> L23: AgentOS is an open-source TypeScript framework for AI agents that **remember, adapt, and write their own tools**.
-> L119: |**LLM Providers**|13 (11 by API key or base URL + 2 local CLI): OpenAI, Anthropic, Gemini, Groq, Ollama, OpenRout
+> L7: **AgentOS is an open-source TypeScript AI agent framework for building agents that remember, adapt, work in multi-ag
+> L22: Give an agent sessions that carry conversation history through long-running exchanges and add optional persistent c
+> L84: |**Choose a model provider**|LLM providers: **14** (12 by API key or base URL + 2 local CLI): OpenAI, Anthropic, Ge
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f540592f5c6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1d157f1d05db` · [字段定义](../../DATASET.md)*

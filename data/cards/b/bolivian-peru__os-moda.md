@@ -2,9 +2,9 @@
 
 ⭐ 123 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/bolivian-peru/os-moda) · [官网](https://os.moda) · 个人维护
 
-**面向 AI agent 的 NixOS 操作系统：对话运维服务器，改动可原子回滚**
+**面向 AI agent 的 NixOS 服务器：对话式运维替代 SSH**
 
-基于 NixOS 的完整操作系统，让 AI agent 通过 92 个结构化 MCP 工具（10 个 Rust 守护进程）以类型化、可审计的方式操作服务器：健康检查、配置、部署、崩溃恢复，依托 NixOS 世代机制实现每笔系统改动一步回滚。提供哈希链审计账本、加密凭据存储、可热切换的模块化运行时（Claude Code 默认/OpenClaw/托管驱动）。面向独自运维服务器的开发者与小团队。作者自述为研究级单人项目，默认运行时的原生 shell/文件工具尚未接入审批门与审计账本，建议在可丢弃的机器上运行。
+将一台服务器转换为 AI agent 可操作的 NixOS 主机：10 个 Rust 守护进程提供 92 个结构化 MCP 工具，agent 通过类型化调用管理健康检查、配置、部署与崩溃恢复；每次系统变更为原子事务，可一条命令回滚，并以 SHA-256 哈希链审计账本记录。运行时可插拔，在 Claude Code（默认）与 OpenClaw 间切换，无需重建。README 自述为个人研究级项目，shell/file 工具尚未接入审批门，要求在一次性服务器上运行而非生产环境。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 92 个结构化工具经 10 个 Rust 守护进程暴露给 agent，不开放原始 shell
-- NixOS 原子回滚 + SafeSwitch 健康检查失败自动回滚
-- SHA-256 哈希链 append-only 审计账本（agentctl verify-ledger）
-- 运行时可热切换（claude-code/openclaw/managed-agent），SIGHUP 零停机
+- 10 个 Rust 守护进程 + 92 个结构化 MCP 工具的类型化系统访问
+- NixOS 原子回滚：每次系统变更可一条命令撤销
+- SHA-256 哈希链 append-only 审计账本与组件分级 STATUS.md
+- 模块化网关支持在 Claude Code / OpenClaw 运行时间零停机切换
 
 ## 适用场景
 
-- 用对话替代 SSH 管理自己的服务器，改错可一键回滚
-- 给 AI agent 提供带凭据管理与审计的运行基础设施
-- 让 agent 处理例行运维并在无法处理时上报
+- 一个人运维自己的服务器时用自然语言替代 SSH
+- 为 AI agent 提供带凭证管理与崩溃恢复的运行主机
+- 小团队让 agent 处理例行运维并保留审计痕迹
+- 在一次性服务器上实验 AI agent 自动化运维
 
 ## 场景标签
 
- · 领域:基础设施/操作系统
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **You operate the server by talking to it.** The agent has typed, audited access to the whole system — health, confi
-> L29: - **AI agent builders who need infrastructure** — a place for agents to actually live: credential management, healt
-> L145: 10 Rust daemons communicating over Unix sockets. No daemon exposes TCP to the internet (except mesh peer port 1880
+> L3: ### An operating system built for AI agents.
+> L37: osModa is the other half: **the machine itself is AI-native.** 92 structured tools across 10 Rust daemons give the 
+> L58: 1. **Install** — `curl | bash` the installer (or add the flake to NixOS). The installer converts to NixOS, builds t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `660fc56b9e3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ebd0c06dd461` · [字段定义](../../DATASET.md)*

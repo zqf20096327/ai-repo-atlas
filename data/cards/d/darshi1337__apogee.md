@@ -2,9 +2,9 @@
 
 ⭐ 130 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
-**本地优先的浏览器 AI 摘要扩展：文章/视频/PDF/DOCX 离线总结**
+**本地优先的浏览器扩展：为网页、视频、PDF 等内容做 AI 摘要**
 
-受 Mozilla Orbit 启发的浏览器扩展，对文章、视频（含 Bilibili）、PDF、DOCX 及粘贴文本生成本地摘要与问答。生成通过 WebGPU（Chromium）或 WebAssembly（Firefox 默认）在设备端运行，也可连接本机 127.0.0.1 上的 Ollama 或 llama.cpp llama-server；远程生成（OpenRouter/OpenCode）需单独授权。本地使用无需账号与 API key，无遥测后端；敏感站点不入盘缓存。通过 Chrome Web Store 与 Firefox Add-ons 安装。
+浏览器扩展，默认在本地对文章、视频、PDF、DOCX 和粘贴文本生成摘要与问答。推理路径包括 Chromium 的 WebGPU、各浏览器的 WebAssembly，以及通过 127.0.0.1 连接本地 Ollama 或 llama-server；远程生成（OpenRouter/OpenCode）需单独授权并使用用户自己的 key。另提供句子级来源高亮、37 种语言翻译、无 AI 的纯文本提取。通过 Chrome Web Store 与 Firefox Add-ons 安装，无遥测与后端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 设备端推理：WebGPU / WebAssembly，本地生成无需后端与 API key
-- 支持本地 Ollama 与 llama.cpp llama-server 回环连接（仅限 127.0.0.1）
-- 覆盖文章、YouTube/Bilibili 视频、PDF/DOCX 等文档与社媒讨论串
-- 37 种输出语言翻译及摘要要点到原文的句子定位
+- 本地默认推理：WebGPU/WASM 浏览器内运行，无需后端与 API key
+- 支持本地 Ollama 与 llama.cpp（llama-server）的 loopback 连接
+- 支持文章、YouTube/Bilibili 视频、PDF/DOCX、社交线程与选中文本
+- 摘要要点可点击定位到原文来源句；37 种输出语言翻译
 
 ## 适用场景
 
-- 在浏览器中离线总结文章、PDF 或 DOCX 文件
-- 生成 YouTube/Bilibili 视频的时间戳要点并跳转关键片段
-- 对 Reddit、Hacker News 等讨论串提取结构化 Markdown 并提问
-- 不联网、不上传页面内容的前提下做隐私敏感页面的摘要
+- 在浏览器中离线总结长文章、PDF 和文档
+- 为 YouTube/Bilibili 视频生成分段时间线并跳转关键片段
+- 对 Reddit、Hacker News 等讨论帖做结构化阅读
+- 不联网上传内容的前提下对页面内容提问
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `47f81db32dc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4229d9209ffc` · [字段定义](../../DATASET.md)*

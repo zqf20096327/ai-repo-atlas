@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
-**在 Node.js 中嵌入的参与者权限内核，用于构建 Agent 运行时**
+**把现有应用功能安全接入 AI 客户端的 MCP 控制层**
 
-BrudOS 是一个可嵌入 Node.js 程序的内核：软件被拆分为独立的参与者（participant），内核为每个参与者提供不可伪造的身份，由 API 提供方决定谁可调用并逐次强制执行；非官方参与者在 WebAssembly 沙箱中运行，无操作系统访问权。内核自身不读写文件、不联网、不执行命令，核心服务无运行时依赖。提供 kernel/sdk/cli/daemon/protocol 五个包，daemon 以本地后台进程向编辑器、脚本与 AI Agent 提供分级调用权限。状态为 beta。
+BrudOS 提供一个控制层，将应用已有函数包装为 AI 可调用的能力，无需重写代码。每个动作标记 allow/ask/block，变更操作在聊天中请求确认，危险操作被隐藏。内置输入校验、提示注入令牌拦截、日志密钥脱敏，第三方插件运行在 WebAssembly 沙箱中，本地运行不上传遥测。通过 @brud/mcp 桥接 Claude Desktop、Cursor 等支持 MCP 的客户端，也可经 API key 接任意模型。当前为 beta。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ BrudOS 是一个可嵌入 Node.js 程序的内核：软件被拆分为独立的�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ BrudOS 是一个可嵌入 Node.js 程序的内核：软件被拆分为独立的�
 
 ## 能力要点
 
-- 参与者的不可伪造身份与 API 逐调用权限强制
-- 非官方参与者在 WebAssembly 沙箱中运行
-- daemon 支持 UI 与 AI Agent 的分级调用权限
-- 内核无运行时依赖，提供 npm 包矩阵
+- allow/ask/block 三级风险规则与聊天内确认机制
+- WebAssembly 沙箱隔离第三方插件，默认不授文件/网络/环境访问
+- 本地运行，无云代理与遥测
+- 提供 TypeScript、Rust、AssemblyScript 三语言包
 
 ## 适用场景
 
-- 构建插件系统并控制各插件可调用的 API 范围
-- 作为 AI Agent 运行时的权限基座
-- 托管不受信任代码并限制其系统访问
+- 给已有应用加 AI 入口而不重写代码
+- 控制 AI 只能执行我批准的操作，变更需聊天确认
+- 让不受信插件在沙箱中运行保护本机数据
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ BrudOS 是一个可嵌入 Node.js 程序的内核：软件被拆分为独立的�
 
 ## 证据(README 行号)
 
-> L10: BrudOS is a kernel you embed in a Node.js program. You build your software as independent pieces called **participa
-> L12: The kernel has no abilities of its own: it does not read files, use the network or run commands. Everything useful 
+> L25: **BrudOS gives you that control layer out of the box.** Your existing code stays as it is. You decide what the AI c
+> L130: |`@brud/mcp`|MCP bridge exposing BrudOS features to AI clients with risk rules and in-chat confirmations|
+> L36: 3. **Connect any AI client.** Works with Claude Desktop, Claude Code, Cursor, Windsurf, or any MCP-compatible clien
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ef18271e10ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5e3a178303ca` · [字段定义](../../DATASET.md)*

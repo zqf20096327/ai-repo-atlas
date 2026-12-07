@@ -2,9 +2,9 @@
 
 ⭐ 100 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 个人维护
 
-**面向开发者与创作者的本地多模态 AI 运行时 CLI**
+**面向开发者和创作者的本地 AI 媒体生成与推理运行时**
 
-mere.run 是一个本地 AI 运行时，通过 CLI 提供媒体生成、语言模型推理、图像与地理空间数据分析、LoRA 适配器训练、模型评测与 OpenAI 兼容 API 服务。核心机制包括模型目录拉取（含预检与许可确认）、可移植工作流图（支持本地/SSH/relay 执行）、模型加载与内存管理。主要平台为 Apple Silicon macOS，另提供 Linux CUDA 包，并配有 macOS Studio 应用与 iOS 客户端。源码检出时可用 swift run 运行。
+mere.run 是一个本地 AI 运行时，通过 CLI 提供图像生成、文本对话、语音合成与转录、音乐/视频生成、视觉分析、3D 重建、地理空间推理等命令，并支持 LoRA 适配器训练、模型评估和可移植工作流图。内置模型管理（pull/info/preflight）与 OpenAI 兼容 API 服务器。以 Apple Silicon macOS 为主要平台，同时提供 headless Linux CUDA 包；仓库附带核心库与 mere.run 可执行文件，另有 macOS Studio 应用与 iOS 客户端。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ mere.run 是一个本地 AI 运行时，通过 CLI 提供媒体生成、语言�
 
 ## 能力要点
 
-- 通过 CLI 运行文本、图像、视频、音乐、语音、3D 等工作流，并提供 OpenAI 兼容 API 服务
-- 支持 LoRA 适配器本地训练与评测包评测、基准测试
-- 可移植工作流图与不可变任务包，支持本地、SSH 或 relay 执行与断点续跑
-- 提供 macOS Studio 应用与 iOS 客户端，共享模型库与运行历史
+- CLI 覆盖文本、图像、视频、音乐、语音、视觉、3D、地理空间等工作流
+- 模型拉取含 preflight 检查、清单校验与许可条款确认
+- 提供 OpenAI 兼容 API 服务器（chat/embeddings/images/speech 等）
+- 支持本地 LoRA 适配器训练与评估包运行
 
 ## 适用场景
 
-- 在本地机器上运行图像、视频、音乐、语音生成而不依赖托管推理服务
-- 为本地模型部署 OpenAI 兼容 API 并管理模型加载与内存上限
-- 本地训练 LoRA 适配器并运行评测包
-- 通过工作流图在多台机器上编排生成任务
+- 在没有托管推理服务的情况下本地生成图像/音乐/视频
+- 通过 OpenAI 兼容 API 在本机为应用提供模型服务
+- 本地训练 LoRA 适配器并运行模型评估
+- 在 Apple Silicon 机器上运行多模态推理工作流
 
 ## 场景标签
 
-`图像生成` `视频生成` `微调` `模型评测` · 领域:评测与运维
+`图像生成` `语音合成` `视频生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L12: mere.run is a local AI runtime for developers and creators. Use its command-line
-> L15: OpenAI-compatible API, and run portable workflow graphs.
 > L17: Apple Silicon macOS is the primary platform. Headless Linux CUDA packages are
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `d70c39da2210` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `243fc6a49d25` · [字段定义](../../DATASET.md)*

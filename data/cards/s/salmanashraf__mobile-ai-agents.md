@@ -2,9 +2,9 @@
 
 ⭐ 40 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
 
-**面向移动开发者的 AI 代理/技能/工作流工具集（19 代理、57 技能）**
+**为移动开发配备规划/实现/审查/真机测试/发布全流程的 AI 工程系统**
 
-供 Android、iOS、Flutter、React Native、Kotlin Multiplatform、Unity、Unreal 开发者使用的 AI 工程系统：以 npm 包安装到 Claude Code、Cursor、Windsurf、Copilot、Codex 等 AI 编码工具中，提供 19 个具名代理、57 个可组合技能与 17 个端到端工作流。核心机制为 Loop Engineering：规划、实现、架构与代码审计、安全检查、性能分析、UI 验证、设备 QA、发布准备按循环执行，项目上下文通过 Mobile Memory 跨会话保存。另含网站 API 捕获到移动端集成合同的工具。
+以 npm 工具包形式分发，为 Claude Code、Codex、Cursor、GitHub Copilot、Windsurf 等 AI 编码客户端安装 19 个 agent、59 个技能与 17 个端到端工作流，覆盖从想法/Figma 设计/GitHub issue/现有代码出发的规格、任务规划、实现、代码审查、设备验证到发布准备。验证环节要求测试、截图、文件或设备动作提供证据；项目记忆文件（MOBILE_MEMORY.md 等）跨会话保存上下文。设备控制执行与真机测试需另行安装平台工具、SDK 与测试设备。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 19 个具名代理与 57 个可组合技能、17 个端到端工作流
-- 覆盖 Android/iOS/Flutter/React Native/KMP/Unity/Unreal 七个平台
-- Loop Engineering 循环：规划→实现→审计→安全→UI 验证→QA→发布
-- npx 命令生成 PRD/设计/任务/路线图等启动文档
+- 19 个 agent、59 个技能、17 个端到端工作流
+- 支持 Android/iOS/Flutter/React Native/KMP/Unity/Unreal 技术栈
+- npx 一条命令为 5 种 AI 客户端安装，含 mobile-test 设备测试入口
+- 自然语言设备控制集成 Minitap mobile-use，离线规划无需模型
 
 ## 适用场景
 
-- 在 AI 编码工具里对 Flutter 或 Android 代码做审查与崩溃分析
-- 从想法出发生成 PRD 与任务分解并按循环推进开发
-- 发布前执行安全扫描、性能审计与设备 QA
-- 把网站 HTTP 交互捕获转成移动端 API 集成依据
+- 从一个想法或 Figma 设计生成 PRD、任务并驱动 AI 客户端实现移动应用
+- 对自有 Android 应用或 iOS 模拟器执行自然语言设备测试
+- 从网站流量捕获生成移动端 API 契约并做一致性核验
+- 对现有移动项目做崩溃分析、性能/安全审查与发布准备
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`工作流自动化` `代码审查` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L16: > AI agents, skills, and Loop Engineering workflows for building, testing, reviewing, and shipping Android, iOS, Fl
-> L22: Mobile AI Agents is a ready-to-use AI engineering system for mobile apps, hybrid apps, and games. Instead of learni
-> L46: This installs Mobile AI Agents for Claude Code. For Cursor, Windsurf, GitHub Copilot, Codex, platform-only installs
+> L5: Turn an idea, design, issue, or existing codebase into a planned, implemented, reviewed, device-tested, and release-
+> L9: 19 personality-driven agents · 59 composable skills · 17 end-to-end workflows
+> L37: - **Build end to end.** Mobile Harness coordinates planning, implementation, review, verification, release, and the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8c01218a5a89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7f29209ad430` · [字段定义](../../DATASET.md)*

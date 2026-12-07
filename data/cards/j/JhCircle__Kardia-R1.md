@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/JhCircle/Kardia-R1) · [官网](https://arxiv.org/pdf/2512.01282) · 组织维护
 
-**面向情感支持的共情推理对话模型与数据集框架（WWW 2026）**
+**共情对话研究框架与 22K 对话数据集，供 LLM 情感支持研究使用**
 
-Kardia-R1 是推理中心的共情对话框架，统一用户理解、情感推理与支持性回复三个环节，采用 Rubric-as-Judge GRPO 强化学习训练，以可解释的评分规则（相关性、共情、人设一致性、安全性、流畅性）替代黑盒奖励模型。模型输出四段结构化认知（understanding/reasoning/emotion/response）。附带 KardiaBench 数据集：22,080 条多轮对话、671 个用户画像，需在 HuggingFace 提交访问申请。7B 模型已发布，支持 Qwen/Gemma 骨干，通过 transformers 与 ms-swift 推理，需 GPU。
+Kardia-R1 是一个以推理为中心的共情对话框架，流程为用户理解→情感推理→安全支持性回复，采用 Rubric-as-Judge GRPO 强化学习训练，输出含四段结构化认知标记（understanding/reasoning/emotion/response）。配套发布 KardiaBench 数据集（22,080 条多轮共情对话、671 个用户画像），需在 HuggingFace 提交访问申请后加载。可基于 Qwen/Gemma 骨干运行，提供 Transformers 与 ms-swift 两种推理脚本，论文发表于 WWW 2026。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kardia-R1 是推理中心的共情对话框架，统一用户理解、情感推�
 
 ## 能力要点
 
-- 四段结构化认知输出（理解/推理/情绪/回复）
-- Rubric-as-Judge GRPO 可验证强化学习，无黑盒奖励模型
-- KardiaBench 数据集：22,080 条多轮对话、671 个画像
-- 骨干无关，支持 Qwen (3B/7B) 与 Gemma (2B/7B)
+- 四段结构化认知输出：understanding/reasoning/emotion/response 标记段
+- Rubric-as-Judge 可验证强化学习（相关性/共情/人设一致性/安全性/流畅性评分标准）
+- KardiaBench：22,080 条多轮共情对话与 671 个用户画像（需 HuggingFace 访问申请）
+- 提供 Transformers 与 ms-swift 两种推理路径
 
 ## 适用场景
 
-- 我做心理/情感支持对话系统时用该模型生成共情回复
-- 获取大规模带人设的多轮共情对话数据做研究
-- 复现或扩展 Rubric-as-Judge 强化学习训练方法
+- 研究共情对话与情感支持型 LLM 的训练方法
+- 加载 KardiaBench 数据集开展情感计算实验
+- 基于 Qwen/Gemma 骨干复现推理流程
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Kardia-R1 是推理中心的共情对话框架，统一用户理解、情感推�
 
 ## 证据(README 行号)
 
-> L26: > 🧠 **Kardia-R1** is a reasoning-centric empathetic dialogue framework that unifies
-> L37:  - `<|response_begin|>...<|response_end|>` — Generate supportive, persona-aligned empathetic replies
+> L47: > 🧠 **Kardia-R1** is a reasoning-centric empathetic dialogue framework that unifies
+> L59: - **Rubric-as-Judge RL (Verifiable)**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5be221af6579` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3eb9a9e4fb26` · [字段定义](../../DATASET.md)*

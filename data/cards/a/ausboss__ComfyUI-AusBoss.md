@@ -2,15 +2,15 @@
 
 ⭐ 164 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss) · [官网](https://registry.comfy.org/nodes/ausboss-nodes) · 个人维护
 
-**为 ComfyUI 补充图像与视频编辑节点的自用扩展包**
+**为 ComfyUI 用户提供图像视频编辑节点的自定义节点包**
 
-作者为自己 ComfyUI 工作流编写的自定义节点集合，覆盖点击或按名称生成蒙版、拖拽手柄完成裁剪/旋转/填充、修补与外绘后保留原始像素、分块放大到指定百万像素、视频时间线裁剪、文件夹批量处理、排版框与 LoRA 堆叠加载等。节点随 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV 运行，模型权重需按示例自行放置，包本身不下载权重。提供 agent 技能文件供编码代理学习其视频工作流。
+作者为自己的 ComfyUI 工作流编写的自定义节点集合，覆盖图像与视频处理：点击或按名称生成蒙版、拖拽手柄做裁剪/旋转/填充、局部重绘与外绘后通过 Stitch Inpaint 保留原始像素、分块放大（SeedVR2/Kandinsky SR/放大模型）、视频时间线裁剪、文件夹批量处理、LoRA 堆叠加载等。通过 ComfyUI-Manager、comfy CLI 或 git clone 安装，依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，模型权重需自行放置，包本身不下载权重。另提供 skills 文件供 AI agent 学习使用这些工作流。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 点击取蒙版与按名称（如“the red jacket”）取蒙版及抠图
-- Edit Lock 与 Stitch Inpaint 机制保留未请求改动区域的原始像素
-- Tiled Upscale 按百万像素目标分块重绘并缝合
-- 通过 npx skills 提供供 Claude Code/Codex/Cursor 等读取的技能文件
+- Mask by Touch 点击取蒙版、Mask by Name 按文本描述取蒙版
+- Stitch Inpaint 将重绘/外绘区域以外的部分还原为原始像素
+- 一次运行内对比多个放大模型（SeedVR2、Kandinsky SR、放大模型）
+- 提供 skills/SKILL.md 供 Claude Code、Codex、Cursor 等 agent 学习视频工作流
 
 ## 适用场景
 
-- 为图像修补/外绘流程准备画布并把原图缝合回去
-- 把大量图片按同一工作流批量处理
-- 在时间线上裁剪视频并改变画幅比例
-- 让编码代理帮助搭建和运行这些工作流
+- 在 ComfyUI 里做局部重绘和外绘且保留原图像素
+- 把照片旋转、填充到新比例后一次完成外绘
+- 批量为文件夹里的多张图片跑同一工作流
+- 让 AI agent 帮忙配置和运行这些视频工作流
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L2:  ComfyUI nodes for image and video work.
 > L12: I made these nodes for my own ComfyUI workflows, mostly because I wanted features I couldn't find in other packs. I
-> L20: - **Stitch Inpaint:** after an inpaint or outpaint, everything you didn't ask to change is your original pixels aga
+> L34: In **ComfyUI-Manager**, open the Custom Nodes Manager, search for **AusBoss** and install it. From the command line
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `2486ab0856dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4f2c6c8d26b2` · [字段定义](../../DATASET.md)*

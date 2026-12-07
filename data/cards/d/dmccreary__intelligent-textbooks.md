@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/dmccreary/intelligent-textbooks) · 个人维护
 
-**教师用 AI 与 MkDocs 构建智能交互式教科书的指南资源集**
+**教教师用 AI 与 MkDocs 构建智能教科书的指南**
 
-面向全球教师的资源合集，讲解如何用开源工具构建 Level 2 智能教科书：以学习图谱（概念依赖图）为核心数据结构来支撑内容生成与学习代理。技术栈为 MkDocs + Material 主题静态站点，内嵌 p5.js 交互模拟（MicroSims），并附 AI 内容生成提示词工作流与 Python 站点分析脚本。内容采用 CC BY-NC-SA 4.0 许可，禁止商用。
+面向全球教师的开源资源集，讲解如何用 MkDocs Material、Python、p5.js 与 AI 生成工作流构建交互式智能教科书。核心机制是以学习图谱（概念依赖图）作为数据结构来引导内容生成与学习 agent；内容涵盖五级教科书框架、Bloom 分类法、MicroSims p5.js 交互模拟模板、结构化 AI 提示词与站点分析脚本。通过 git clone 获取源码，需 Python 3.7+，用 mkdocs build/serve 构建与本地运行，许可证为 CC BY-NC-SA 4.0（非商业）。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以学习图谱为核心数据结构组织教科书内容
-- p5.js 交互模拟（MicroSims）通过 iframe 嵌入
-- AI 内容生成提示词工作流（生成、质量评估、语义搜索）
-- Python 分析工具用于站点指标与内容质量评估
+- 以学习图谱为核心数据结构组织内容生成
+- 提供 MicroSims p5.js 交互模拟模板库
+- 结构化 AI 提示词工作流用于内容生成与质量评估
+- 附带 Python 站点指标与内容分析工具
 
 ## 适用场景
 
-- 教师按指南搭建免费的交互式在线教科书
-- 用学习图谱规划概念依赖与个性化学习路径
-- 复用 MicroSim 模板制作教学模拟
+- 为课程搭建带概念依赖图的在线交互教科书
+- 用 AI 提示词工作流批量生成教学内容
+- 在教科书中嵌入 p5.js 交互模拟
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: > A comprehensive guide to designing and building online interactive intelligent textbooks using open source tools, 
-> L17: This project is a series of resources to help teachers worldwide create the foundation for **free and open intellig
+> L10: > A comprehensive guide to designing and building online interactive intelligent textbooks using open source tools,
+> L18: This project is a series of resources to help teachers worldwide create the foundation for **free and open intellig
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `92692fe6fffa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `be3d2e9a876f` · [字段定义](../../DATASET.md)*

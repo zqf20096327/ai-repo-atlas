@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · 推送 2026-12-06 · [GitHub](https://github.com/huggingface/legion) · 组织维护
 
-**多 agent 协作集群编排器：容器化跑 Harbor 任务团队**
+**多 agent 协作编排工具：在容器中运行 agent 团队执行任务**
 
-Legion（原名 Flock）以 CLI 形式协调多个 agent 在各自容器中协作完成 Harbor 任务：agent 通过消息板共享发现，控制器跟踪状态、健康与模型用量，报告进度。可在本机、Hugging Face Jobs 或 Slurm 上运行，模型端点用 Hugging Face Inference Providers 或任意 OpenAI 兼容接口，每个角色可运行 Pi、Codex、Claude Code 或 Antigravity 等 harness。任务以 HF 数据集形式发布，工具以 Python 函数形式添加。项目处于早期阶段，CLI 与 API 可能无弃用期直接变更。
+Legion 用于运行协作 agent 团队：每个 agent 运行在独立容器中，通过消息板共享发现并使用共享服务；控制器负责启动 agent、维持会话、跟踪状态与健康度，并报告进度与模型用量。可在本地笔记本、Hugging Face Jobs 或 Slurm 上运行，模型接入 Hugging Face Inference Providers 或自备 OpenAI 兼容端点，工具以 Python 函数添加，角色运行 Pi、Codex、Claude Code 等 harness。需 Python 3.12+ 与 uv；README 自述处于早期阶段，API 可能以破坏性方式变更。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Legion（原名 Flock）以 CLI 形式协调多个 agent 在各自容器中协�
 
 ## 能力要点
 
-- 每个 agent 运行于独立容器，经消息板共享发现
-- 支持本机、HF Jobs、Slurm 三种执行方式
-- 支持 HF Inference Providers 与 OpenAI 兼容端点
-- 任务发布为 HF 数据集，工具以 Python 函数添加
+- 每个 agent 运行独立容器，通过消息板与共享服务协作
+- 支持本地、Hugging Face Jobs、Slurm 三种执行环境
+- 模型接入 HF Inference Providers 或自备 OpenAI 兼容端点
+- 以 Python 函数定义工具，通过 spec 配置团队规模与角色
 
 ## 适用场景
 
-- 让多个 agent 协作解决 AgentEscapeBench 等基准任务
-- 在 Slurm 集群上批量运行 agent 任务试验
-- 按角色分工让 agent 团队共建代码仓库
+- 让多个 agent 分工协作完成 Harbor 任务环境中的任务
+- 在 Slurm 集群上批量调度 agent 试验并跟踪用量
+- 通过共享消息板让分布式 agent 交换发现结果
+- 配置自定义任务数据集与工具扩展 agent 能力
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Run collaborating teams of agents on Harbor tasks. Each agent works in its own
-> L24: Legion coordinates Harbor agent trials, task environments, inference, and shared resources; the controller tracks s
+> L10: Run from a laptop, on Hugging Face Jobs, or through Slurm. Use Hugging Face
 > L12: as Python functions. Each role runs Pi, Codex, Claude Code or Antigravity
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `85ac29c43392` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fa55f824ba26` · [字段定义](../../DATASET.md)*

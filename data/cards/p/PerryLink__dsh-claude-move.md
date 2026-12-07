@@ -2,9 +2,9 @@
 
 ⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 个人维护 · 中文 README
 
-**把 Claude Code 等四源会话迁移进 DeepSeek Harness 的 DSH 插件**
+**把 Claude Code 等四源会话迁移进 DeepSeek Harness 的插件**
 
-面向 DeepSeek Harness（DSH）的插件：自动扫描 ~/.claude 等数据目录，把 Claude Code、Codex、OpenCode、Hermes 的会话、记忆、技能、指令与斜杠命令导入为可恢复的 DSH 会话。提供 /move 向导（detect→preview→run）、Web 迁移面板、增量幂等导入、审批门控与冲突处理（默认 skip），并支持把 DSH 会话导出回 Claude JSONL。全程只读源数据；限定 dsh 0.1.x–0.2.x 兼容带，需 Node ^22.19||>=24。仓库描述标注自 2026-10-05 起维护冻结。
+DeepSeek Harness 的社区插件（与官方无关），通过 /move 向导和 claude_scan/import_claude 等工具，把 Claude Code、Codex、OpenCode、Hermes 四个来源的会话 transcript、记忆、技能、CLAUDE.md 与斜杠命令读取并转换为 DSH 中可续聊的会话与上下文。源目录全程只读，写入前经审批门控，凭 move.json 台账保证幂等；支持增量重跑、大 transcript 分块流式导入、双向导出 JSONL，以及带批量导入与状态徽章的 Web 浮动面板。安装即插件挂载，无构建步骤。维护状态自 2026-10-05 起冻结。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 四源迁移向典 /move：检测→预览→审批执行→报告
-- 会话/记忆/技能/斜杠命令的完整映射，导入后可直接续聊
-- 幂等增量导入与冲突四选一处理（skip/overwrite/rename/merge）
-- 双向导出：DSH 会话可写回可恢复的 Claude JSONL
+- 四来源 /move 迁移向导：检测→带 diff 预览→审批门控执行→报告，幂等可重入
+- 会话/记忆/技能/CLAUDE.md 全保真映射，导入后无需重启即可续聊
+- 只复制不移动不删除：源文件严格只读，DSH 侧仅 create + append
+- claude_export 把 DSH 会话回写成可 resume 的 Claude Code JSONL transcript
 
 ## 适用场景
 
-- 从 Claude Code 切换到 DSH 时保留全部历史会话与技能
-- 在 DSH 中继续最近的 Claude 会话
-- 把 Codex/OpenCode/Hermes 的数据合并进 DSH
+- 从 Claude Code 换到 DeepSeek Harness 时带走旧项目会话与记忆
+- 批量扫描并增量导入历史会话，保留原数据只读不动
+- 把 Claude 技能与斜杠命令转换为 DSH 技能与命令继续使用
 
 ## 场景标签
 
- · 领域:AI agent 工具链/迁移
+ · 领域:AI 工具链/会话迁移
 
 ## 证据(README 行号)
 
-> L6: **Migrate Claude Code, Codex, OpenCode and Hermes into DeepSeek Harness — copy sessions, memories, skills, instructi
-> L61: 6. **Four-source migration wizard** — `/move` plus `move_detect` / `move_preview` / `move_run` migrate Claude Code,
+> L7: 四来源迁移向导加会话导入器：只复制、不移动、不删除源文件，写入前先过审批；装一次就能把旧项目的上下文接着聊下去。
+> L93: - **四来源迁移向导** —— `/move` 加 `move_detect` / `move_preview` / `move_run` 迁移 Claude Code、Codex、OpenCode 和 Hermes，审批门控且
+> L30:  社区插件，与 DeepSeek 官方无关。唯一仓库：<https://github.com/PerryLink/dsh-claude-move>（Gitee 为镜像）。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `c17e916a35f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2e208ea36529` · [字段定义](../../DATASET.md)*

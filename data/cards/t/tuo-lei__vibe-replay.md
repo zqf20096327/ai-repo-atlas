@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tuo-lei/vibe-replay) · [官网](https://vibe-replay.com) · 个人维护
 
-**把 AI 编程会话转为可分享动画回放并做用量分析**
+**给开发者的 AI 编码会话回放与本地分析工具**
 
-面向使用 Claude Code、Cursor、Codex 等 AI 编程工具的开发者：npx 一条命令读取本地 JSONL 会话，生成自包含的交互式 HTML 回放文件，含逐条 prompt、思考块、工具调用与代码 diff 的动画播放；提供本地 dashboard 浏览全部会话、活动热图、token/成本分析；支持远程 SSH 源接入与端到端加密的 relay 只读实时分享；可作为 Claude Code 插件让 agent 自主生成回放并嵌入 PR。限制：relay 为 MVP 且只读，分享 URL 即凭据。
+将 Claude Code、Cursor、Codex 等多种 AI 编码工具的会话 JSONL 转为单个自包含 HTML 的动画式可交互回放文件，覆盖提示、思考块、工具调用与代码 diff。附带本地仪表盘：跨项目会话汇总、活动热力图、成本与 token 分析；支持远程 SSH 来源读取、端到端加密的只读实时分享（relay）、Claude Code 插件与 Agent Skills 安装方式，以及内嵌 Pi 运行时的 AI Studio/Ask Replay 本地分析功能。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单条 npx 命令生成自包含交互式 HTML 回放
-- 本地 dashboard：会话搜索、活动热图、token/成本/工具调用分析
-- vibe-replay relay：无需入站端口、端到端加密的只读实时分享
-- Claude Code 插件与 Agent Skills（SKILL.md）安装，agent 可自主生成 PR 回放产物
+- 一条 npx 命令生成自包含 HTML 交互式回放（1×/5×/10× 播放）
+- 本地仪表盘：活动热力图、成本/token 统计、项目与工具/MCP 维度过滤
+- 远程 SSH 会话源与端到端加密 WebSocket 只读实时分享
+- 可作 Claude Code 插件或 Agent Skills（SKILL.md）安装
 
 ## 适用场景
 
-- 把我的 AI 编程会话做成动画回放放进 PR 供评审理解改动缘由
-- 跨项目浏览和检索所有 Claude/Cursor/Codex 会话并统计成本
-- 从手机只读查看远程机器上的进行中会话
+- 回放并复盘自己的 AI 编码会话，查看每步工具调用与推理
+- 在 PR 中附带回放，让评审者看到改动背后的过程
+- 统计多工具、多项目的 AI 编码成本与 token 消耗
+- 通过只读分享链接让队友浏览远程机器上的会话
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
 > L7: Turn Claude, Cursor, Codex, OpenCode, Hermes, Muse, Pi, and Grok Bot sessions into shareable, interactive replays — 
 > L15: One command. One self-contained HTML file. Every prompt, every thought, every tool call — animated, searchable, and
-> L124: Go beyond playback without sending your session history to a hosted service. **AI Studio** uses the
+> L33: Launch with `npx vibe-replay -d` and see every Claude, Cursor, Codex, OpenCode, Hermes, Muse, Pi, and Grok Bot sess
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `084a22fc35b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d94ffc60231e` · [字段定义](../../DATASET.md)*

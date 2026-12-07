@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
 
-**在自有 DGX Spark 上完全本地运行的编码 Agent**
+**在本机 DGX Spark 等硬件上全本地运行的编码 agent**
 
-开源编码 Agent，包含终端 Agent、聊天助手与桌面应用，模型在用户自己的 NVIDIA DGX Spark 或兼容机器上本地运行，无云端、无账号、无按 token 计费。关键机制：通过 strace 级 egress 审计命令列出会话期间全部网络连接，`/airgapped on` 借助 Linux 网络命名空间（macOS 用沙箱）强制断网；内置 Night Shift 夜间任务队列、SearXNG 本地搜索、代码索引，模型为 DGX Spark 专调的 NVFP4 格式 Qwen3.8-27B（262K 上下文）。需 DGX OS 7、Docker 与 NVIDIA Container Toolkit；AGPL v3 许可。
+面向想在自有硬件上运行编码 agent 的开发者：提供终端 agent、聊天助手与桌面应用，模型在本地节点运行，代码不出本机，无遥测与按 token 计费。安装脚本一次完成节点配置、模型下载（约 20 GB）与服务启动；客户端可装在 Linux/macOS/Windows 笔记本上通过局域网连接节点。带 egress 审计与 air-gap 模式、262K 上下文、任务队列在独立 git 分支执行。限制：节点端硬件要求高（64–128 GB 统一内存），32 GiB 主机仅能运行客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- egress 审计命令列出会话全部网络连接，可验证零外发
-- /airgapped on 通过内核网络命名空间强制隔离
-- Night Shift 夜间任务队列，每任务独立 git 分支
-- 同一模型服务器可驱动 Cline、Continue、OpenHands
+- 支持 DGX Spark、Apple silicon Mac、AMD Ryzen AI Max 等 4 类节点平台
+- `ragon-admin audit egress` 用 strace 验证无外联，`/airgapped on` 提供空网络命名空间
+- Night Shift 与 RFC 5545 定时自动化，任务在独立 git 分支运行
+- 兼容 Claude Code / Gemini CLI / OpenClaw 等已有 skills
 
 ## 适用场景
 
-- 在离线/内网环境下处理不允许上传的代码
-- 夜间排队批量任务，早上审查生成的分支
-- 为团队提供无 token 费用、无速率限制的本地编码助手
+- 在隔离/合规环境下处理不允许上传的代码
+- 夜间排队批量重构与依赖升级任务
+- 团队内多台设备共享一个本地模型节点
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L1: Ragon is an open-source coding agent that runs entirely on a desk-side NVIDIA DGX Spark (or a compatible machine), w
 > L7: **A fully local alternative to cloud coding agents.** A coding agent, a chat assistant and a desktop
-> L207: Ragon serves one model, chosen and tuned for the DGX Spark: **Qwen3.8-27B** in NVIDIA's 4-bit NVFP4
+> L177: |**`ragon`, the terminal agent**|Reads your repository, runs commands and tests, edits code, and asks before anyth
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `70017feed9b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4f657106abde` · [字段定义](../../DATASET.md)*

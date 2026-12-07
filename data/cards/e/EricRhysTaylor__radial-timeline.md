@@ -1,10 +1,10 @@
 # EricRhysTaylor/radial-timeline
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护 · 中文 README
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护
 
-**给小说作者的 Obsidian 插件：以放射状时间线可视化全书场景结构**
+**给小说作者的可视化工具：把手稿场景排成径向时间线**
 
-Obsidian 桌面插件，将手稿场景按幕、支线情节、叙事顺序或时间顺序排布成放射状时间线，每个环代表一条支线情节，悬停显示梗概与 AI 故事脉动；提供四种视图模式（进度/叙事/纪年/Gossamer）、Timetable 表格视图、Canvas 支线泳道、四条时间线追踪（叙事/纪年/写作进度/修订阶段）。AI 功能默认关闭，需在设置中启用并配置云端 API key 或本地 AI 服务器。支持导出 Word/PDF（Pandoc）、社区分享与读者反馈，桌面端专用。
+Obsidian 桌面端插件，将手稿场景按幕、支线剧情、叙事或时间顺序排布在径向布局中，每圈代表一条支线；提供四种视图模式（进度、叙事、Chronologue、Gossamer）、Timetable 表格视图、Canvas 支线泳道、社区分享与读者反馈，并经 Pandoc 导出 Word/PDF。AI 功能（场景 AI 分析、story pulses）默认关闭，需在设置中显式启用云 API key 或本地 AI 服务器。仅支持桌面端，不支持移动端。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Obsidian 桌面插件，将手稿场景按幕、支线情节、叙事顺序或�
 
 ## 能力要点
 
-- 场景按幕、支线、叙事或时间顺序的放射状可视化，四视图模式切换
-- AI 功能默认关闭，可配置云端 API key 或本地 AI 服务器
-- 导出 Word/PDF，支持自定义 Pandoc LaTeX 模板
-- 时间线可分享至社区，逐场景向读者开放并收集反馈
+- 四种核心时间线视图：叙事顺序、故事时序、写作进度、修订阶段
+- Timetable 与 Canvas 泳道与时间线双向联动
+- 经 Pandoc 导出 Word/PDF，支持自定义 LaTeX 模板
+- AI 功能默认关闭，支持云 API 或本地 AI 服务器
 
 ## 适用场景
 
-- 把整本小说的幕结构与支线情节摊在一张可视化图上检视
+- 在径向布局中检查支线剧情与主线的交织结构
 - 追踪各场景的写作进度与修订阶段
-- 将手稿导出为 Word 或 PDF 出版格式
-- 向读者逐场景分享进行中的书稿并收集逐条反馈
+- 向社区读者分享场景并收集逐条反馈
+- 将 Obsidian 笔记导出为成稿 Word/PDF
 
 ## 场景标签
 
- · 领域:写作/创意工具
+ · 领域:写作/内容创作工具
 
 ## 证据(README 行号)
 
 > L26: Radial Timeline® arranges your scenes by act, subplot, narrative or chronological order in a striking radial layout
-> L109: Radial Timeline is a **desktop-only** Obsidian plugin.
 > L123: - AI ships **off by default** — new installs make no AI connection and transfer no data until you enable **Setting
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `cb1f8e05c922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `10a5dd81ceec` · [字段定义](../../DATASET.md)*

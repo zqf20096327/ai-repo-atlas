@@ -2,9 +2,9 @@
 
 ⭐ 55 · JavaScript · 推送 2026-12-06 · [GitHub](https://github.com/shengdaklp99/ComfyUI-lyw-MA-Loader) · 个人维护 · 中文 README
 
-**ComfyUI 可视化 LoRA 加载器：分组、预设与 Civitai 信息管理**
+**给 ComfyUI 用户的可视化 LoRA 加载与管理工作流节点**
 
-ComfyUI 自定义节点，提供可视化 LoRA 管理：按群组/文件夹组织 LoRA、权重滑条与启用开关、预设与收藏快照、从出图或工作流 JSON 导入 LoRA 串（含 WeiLin 堆兼容）、按 SHA256 或文件名抓取 Civitai 预览图与触发词、模型缺失补全与一键修复引用、链式输出只打一次补丁。可选与 Lora Manager 互通同步元数据。安装方式为 git clone 到 custom_nodes，依赖 ComfyUI 自带 torch/numpy/Pillow，opencv-python 可选。
+以 ComfyUI 自定义节点形式提供的可视化 LoRA 加载器：LoRA 可分组/堆叠/排序，支持预设快照与收藏、行内权重滑条与触发词，设置随工作流保存。可从出图（PNG/WebP/JPG）或工作流 JSON 导入 LoRA 串，按 SHA256 或文件名抓取 Civitai 预览图、触发词与推荐权重并缓存到本地；支持扫描画布列出缺失模型并给出候选链接、一键修复同名引用，可选与 Lora Manager 通过 sidecar 格式互通。通过 git clone 安装到 custom_nodes，依赖 ComfyUI 自带的 torch/numpy/Pillow。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ComfyUI 自定义节点，提供可视化 LoRA 管理：按群组/文件夹组�
 
 ## 能力要点
 
-- LoRA 群组/文件夹、拖拽排序、忽略群组与预设收藏
-- 从 PNG/WebP/JPG 或工作流 JSON 自动解析 LoRA 串
-- Civitai 触发词与预览抓取，含限流暂停与缺失候选推荐
-- 模型缺失补全：扫描画布列出缺失模型并给候选链接
+- 从图片或工作流导入 LoRA 串，含 WeiLin LoRA 堆与哈希行图片解析
+- 按 SHA256/文件名抓取 Civitai 预览图、触发词与推荐权重并本地缓存
+- 模型缺失补全：扫描画布列出缺失模型并给候选链接，支持一键修复引用
+- 可选与 Lora Manager 互通，写入内容立即推送同步
 
 ## 适用场景
 
-- 在 ComfyUI 画布上可视化管理大量 LoRA 的加载与权重
-- 拿到别人的出图后还原 LoRA 组合与采样参数
-- 批量补全本地模型的 Civitai 预览图和触发词
-- 多人协作时快速定位工作流缺失的模型文件
+- 在 ComfyUI 里按文件夹和预设组织大量 LoRA 并逐行调权重
+- 从别人的出图或工作流反向还原 LoRA 组合
+- 批量补全本地模型的 Civitai 预览图与触发词
+- 排查工作流中缺失的模型文件并查找下载链接
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ ComfyUI 自定义节点，提供可视化 LoRA 管理：按群组/文件夹组�
 ## 证据(README 行号)
 
 > L3: ComfyUI 的独立可视化 LoRA 加载器：把 LoRA 编成群组、管理预设与收藏、抓取 Civitai 预览图与触发词，并可选与 Lora Manager 互通。
-> L285: cd ComfyUI/custom_nodes
+> L284: ```bash
+> L291: 依赖：ComfyUI 自带的 `torch`、`numpy`、`Pillow` 即可；`opencv-python` 为可选项，仅用于从视频预览提取首帧。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `25fc5ffbc54c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5f5d285117e2` · [字段定义](../../DATASET.md)*

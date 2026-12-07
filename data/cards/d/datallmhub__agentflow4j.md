@@ -2,9 +2,9 @@
 
 ⭐ 146 · Java · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/datallmhub/agentflow4j) · [官网](https://datallmhub.github.io/agentflow4j/) · 组织维护
 
-**JVM 上的受治理多 Agent 工作流框架与运行时**
+**Java 多智能体工作流框架：编排、治理与人审一体化**
 
-基于 Spring AI 的 Java 框架，运行在 Spring Boot 应用内，无需单独部署服务器。用户以图结构描述多 Agent 工作流，运行时提供检查点恢复（JDBC/Redis）、人工审批门、工具调用策略、预算控制和并行分支等治理能力；提供 Squad 与 Graph 两级 API，1.0 起 core 模块 API 稳定。支持 Micrometer 可观测与 MCP 工具接入，面向需要在生产环境对 Agent 执行施加治理规则的 Java 开发团队。
+基于 Spring AI 的 Java 框架，运行在用户自己的 Spring Boot 应用内，无需独立部署服务端。开发者将 Agent 连接成图，运行时提供崩溃后从检查点恢复、敏感节点暂停等待人工审批、按 Agent 限制工具调用、按成本预算中止运行等能力。提供 Squad 与 Graph 两级 API 编排工作流，检查点支持 JDBC 与 Redis，观测通过 Micrometer 与结构化运行日志实现。需要 Java 17+，1.0 起核心模块 API 承诺稳定。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 检查点（JDBC/Redis）实现崩溃后从上次断点恢复运行
-- ToolPolicy/StatePolicy/BudgetPolicy/ApprovalGate 组成的治理机制
-- 人工审批：运行在敏感节点前暂停，审批后恢复（含 Slack 异步审批配方）
-- 支持 Mistral、OpenAI、Claude、Gemini、Ollama 配置切换与 MCP 工具
+- 检查点（JDBC/Redis）支持崩溃后从上次节点恢复运行
+- ToolPolicy/StatePolicy/BudgetPolicy 三类治理策略内建
+- ApprovalGate 在敏感节点暂停运行，审批后可跨重启恢复
+- MCP 服务器暴露的工具同样受 ToolPolicy 约束
 
 ## 适用场景
 
-- 为生产环境的多 Agent 工作流添加审批与预算控制
-- 客户支持工单分诊等多 Agent 流程编排
-- 需要崩溃恢复的长时运行 Agent 任务
+- 为客服工单分诊构建多 Agent 协作流程并加人工审批
+- 对 Agent 可调用的工具与花费预算做治理限制
+- 需要长时任务在进程重启后继续执行的场景
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: AgentFlow4J is a Java framework for running multi-agent workflows on top of Spring AI. You describe the workflow as
+> L11: AgentFlow4J is a Java framework for building AI agents and running them as multi-agent workflows on top of Spring A
 > L13: It runs inside your Spring Boot application. There is no separate server to deploy or operate.
-> L69: You need Java 17 or later, Spring Boot 4.2 and Spring AI 2.1. On Spring Boot 3.5 with Spring AI 1.0 or 1.1, use AF4
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `67d37e8fd920` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4134c4805fc0` · [字段定义](../../DATASET.md)*

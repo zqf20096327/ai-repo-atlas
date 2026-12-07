@@ -2,15 +2,15 @@
 
 ⭐ 37 · Go · MIT · 推送 2026-12-05 · [GitHub](https://github.com/magicwubiao/go-magic) · [官网](https://magictech.cc/) · 个人维护 · 中文 README
 
-**Go 编写的 AI Agent 框架，含 TUI 与 Web 仪表盘**
+**给开发者的 Go 语言 AI Agent 框架，含 TUI 与 Web 面板**
 
-用 Go 实现的 AI Agent 框架，灵感来自 Nous Research 的 hermes-agent。支持 22+ AI 提供商（含 Ollama、vLLM 及 OpenAI 兼容端点），每个提供商可配置多模型并热切换。提供 BubbleTea TUI、Vue 3 Web 仪表盘（会话管理、Token 用量看板、看板、群聊）、15+ 内置工具（文件/终端/浏览器/代码执行）、技能系统（L0/L1/L2 渐进加载）、MCP 协议接入、Bot 模式（跨实例互联）与 15 个消息网关平台（Telegram/飞书/钉钉等）。会话基于 SQLite 持久化并支持 FTS5 全文检索。安装途径含二进制发布、go install 与 Docker。限制：Docker 部署中各 webhook 端口为源码硬编码，无法用配置覆盖。
+以 Go 编写的 AI Agent 框架，附带 Vue 3/TypeScript Web 控制台与基于 BubbleTea 的 TUI。内置 15+ 工具（文件、终端、浏览器、代码执行、记忆）、Skills 系统、Cortex 认知架构、SQLite 会话持久化与 FTS5 搜索、token 用量统计与敏感信息脱敏。支持 Bot 模式、多 Agent 群聊、MCP 协议接入，以及 Telegram/Slack/飞书/钉钉等 12 个消息平台网关。提供二进制、go install、Docker 与脚本安装；Coding Mode 放宽超时并允许代码执行联网。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 22+ AI 提供商及任意 OpenAI 兼容端点，多模型热切换
-- TUI（BubbleTea）+ Vue 3 Web 仪表盘双界面
-- 15+ 内置工具、技能系统与 MCP 协议接入
-- Bot 模式支持命名 Agent 档案与跨实例 HTTP 互联
+- 声明支持 22+ AI 提供商，每个提供商可配多模型并热切换
+- 15+ 内置工具覆盖文件、终端、浏览器、Python/Node 代码执行与记忆
+- Bot 模式与多 Agent 群聊，含智能路由、定时推送与共享笔记
+- 连接 Telegram/Slack/微信/飞书/钉钉/QQ 等 12 个消息平台
 
 ## 适用场景
 
-- 通过命令行或 Web 界面与多提供商 AI 模型对话
-- 把 Agent 接入 Telegram/飞书/钉钉等消息平台
-- 用多 Agent 群聊与 Bot 档案组织协作任务
-- 统计各模型/会话的 Token 消耗
+- 用 Go 搭建可接多家模型的自托管 Agent
+- 把 Agent 接入钉钉/飞书/Slack 等办公平台收发消息
+- 通过 Web 面板管理会话、技能与 token 用量
+- 开启 Coding Mode 执行开发任务的命令与代码
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型网关` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **Magic Agent** -- A high-performance, ultra-lightweight AI Agent framework written in Go.
 > L11: go-magic is a full-featured AI Agent framework that combines a powerful Go backend with a modern Vue 3/TypeScript w
-> L17: DeepSeek, OpenAI, Anthropic, Gemini, Ollama, vLLM, Groq, 硅基流动, 智谱GLM, 通义千问, 文心一言, MiniMax, MiMo, 腾讯混元, 豆包(火山引擎), Mo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `856dcf051dfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2227c5c42038` · [字段定义](../../DATASET.md)*

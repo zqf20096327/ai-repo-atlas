@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/vidaiUK/VidaiMock) · [官网](https://vidaicontrol.com/developers/mock/) · 组织维护
 
-**面向开发者的 LLM API 模拟服务器，无需真实密钥即可测试**
+**给开发者用的 LLM API 模拟服务器：零配置测试代理与 agent 工作流**
 
-以 Rust 编写的 LLM API mock 服务器：在本地模拟 OpenAI、Anthropic、Gemini、Bedrock、Azure OpenAI、Vertex AI、Cohere、Mistral、Groq 等 provider 的端点与流式线协议（SSE/EventStream），支持工具调用与 agent 循环终止启发式（has_tool_result），可注入错误、延迟与乱码响应，并提供请求字段校验。提供 Docker 镜像、独立二进制、源码构建与 Rust 库四种运行方式，面向需要在 CI 或本地测试 LLM/agent 应用而不调用真实服务商的开发者。
+用 Rust 编写的 LLM API mock 服务器，开箱即用地模拟 OpenAI、Anthropic、Gemini、Bedrock、Azure OpenAI、Vertex AI 等端点的 HTTP 与 SSE 流式响应，并支持 Responses API 的 WebSocket 模式。内置 tool calling 与 agentic loop 终止启发式（has_tool_result），使 ADK/LangGraph/LangChain 的 agent 循环在 CI 中自然结束，无需真实 provider token 或费用。提供 Docker、独立二进制、源码构建与 Rust 库四种形态；错误注入、请求校验、请求记录等测试特性齐备。macOS/Windows 下载的二进制未做平台代码签名，首次运行可能被系统拦截。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模拟 OpenAI/Anthropic/Gemini/Bedrock 等 20+ provider 端点及其流式线协议
-- 工具调用与 agent 循环终止启发式，兼容 ADK/LangGraph/LangChain 测试
-- 错误注入与自定义 HTTP 状态码，返回 provider 形状的错误信封
-- Docker/二进制/源码/Rust 库四种安装方式，标称基准模式 50,000+ RPS
+- 零配置内置 20+ provider 端点，覆盖 chat/embeddings/audio/images 等接口
+- Agentic loop 终止启发式：检测工具结果后切换为纯文本合成
+- provider 原生格式的流式响应与错误信封（含 chaos 注入与自定义状态码）
+- 四种运行形态：Docker、二进制、源码构建、进程内 Rust 库
 
 ## 适用场景
 
-- 在 CI 中跑 agent 工作流而不消耗真实 API 费用
-- 测试流式 UI 的逐 token 渲染与 SDK 解析容错
-- 模拟 429/500 等错误路径验证上游错误处理
+- 在 CI 中端到端测试 agent 框架工作流而不产生真实 API 费用
+- 测试流式 UI/UX 与 SDK 对 provider 线格式的解析
+- 模拟延迟、抖动与各类 HTTP 错误路径
+- 作为 Rust 集成测试中的进程内 mock server
 
 ## 场景标签
 
- · 领域:开发工具/API 测试
+ · 领域:LLM 基础设施/测试工具
 
 ## 证据(README 行号)
 
 > L8: **Batteries-included mock server for LLM APIs and agents** — works instantly with OpenAI, Anthropic, Gemini, Bedrock
-> L105: Agent frameworks wrap an LLM in a tool-calling loop: **model → tool_call → tool executes → tool_result → model → …
+> L10: Run it however suits you: **Docker** for the fastest start, a **standalone binary** with no runtime to install, **f
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a22f4909769f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b8bcb0304c51` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 125 · C++ · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护
 
-**本地开源 AI 音乐生成工作站：写词作曲演唱一条龙**
+**本地运行的 AI 音乐生成工作站，从歌词与风格生成完整歌曲**
 
-围绕开源歌曲模型 YuE2 构建的本地音乐生成工作站，在用户自己的 NVIDIA GPU 上由风格与歌词生成最长八分钟的完整歌曲（人声演唱）。先以 ABC 输出可编辑乐谱再渲染音频，支持钢琴卷帘编辑、MIDI 导入、片段替换与双种子复现。附带 Refiner（30+ 节点：分轨、去噪、响度、DAW）、Qwen-Image 封面生成、MiniMax H3 音乐视频、Fish Audio Drama 3 十二语言旁白、自有歌曲 LoRA 训练、作品库管理与 C2PA 签名。需 24 GB 显卡与 Linux（Windows/Mac beta），磁盘占用约 23–69 GB，数据不离开本机。
+围绕开源歌曲模型 YuE2 构建的本地音乐工作站，在自有 NVIDIA GPU 上完成写词、作曲、演唱与渲染，歌曲最高约八分钟。包含八个功能房间：Musician 作曲、Writer 用聊天模型写词、Refiner 提供三十多个节点（人声分离、去噪、响度母带、音转 MIDI）与 DAW、Artist 生成封面、Videographer 生成 MV、Narrator 语音朗读、Librarian 管理每次成品、LoRA Trainer 用自己的歌曲训练模型。乐谱以 ABC 先行生成并可在钢琴卷帘中编辑。需 Linux（Windows 11 与 Apple Silicon Mac 为 beta）、24 GB 显存跑全部功能，不支持 Colab/Kaggle 免费云 GPU。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 YuE2 在本地 GPU 生成最长八分钟的完整歌曲，先出 ABC 乐谱可编辑
-- 八个功能房间：作曲、写词、精修、封面、视频、旁白、作品库、LoRA 训练
-- 30+ 节点的 Refiner 画布与带 EQ/压缩/自动化的内置 DAW
-- OpenAPI 3.1 API 与 MCP 服务器，可在 REAPER 中导出带乐谱与歌词的工程
+- YuE2 先生成 ABC 乐谱再渲染，支持钢琴卷帘编辑与导入 MIDI
+- 30+ 节点的 Refiner 画布与内置 DAW（EQ、压缩、自动化）
+- 用自己的歌曲在站内做 bf16 LoRA 训练，支持多卡
+- OpenAPI 3.1 API 与 MCP server，可接 Claude Code/Claude Desktop
 
 ## 适用场景
 
-- 用自己的显卡离线生成带人声的完整歌曲
-- 对自己录制的乐器或歌声训练 LoRA 适配模型
-- 生成封面与节拍对齐的音乐视频
-- 导出分轨到 REAPER/DAW 继续混音
+- 在本地 GPU 上从风格和歌词生成完整歌曲
+- 用自己的歌曲训练 LoRA 定制模型音色
+- 生成 stems 后导入 REAPER 等外部 DAW 继续混音
+- 为歌曲生成封面图和 MV
 
 ## 场景标签
 
-`图像生成` `微调` · 领域:内容生成
+`图像生成` `微调` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Ruach Studio — a free, open-source, local AI music generator (an open alternative to SUNO), powered by YuE2-RS-FTW
 > L17: **Songs from words, on your own machine.** A full studio around **YuE2**, the open song model: write the style and 
-> L22: > - **Eight rooms on one page**: the Musician makes the song, the Writer writes it, the Refiner finishes it, the Ar
+> L13: > **⚠ Not on free cloud GPUs.** Ruach Studio does not run on Google Colab, Kaggle or any free notebook GPU, so don'
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `525e5e90165a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `0d1edb1f7324` · [字段定义](../../DATASET.md)*

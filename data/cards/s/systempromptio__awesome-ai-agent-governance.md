@@ -2,9 +2,9 @@
 
 ⭐ 60 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 组织维护
 
-**面向生产环境 AI Agent 治理的资源策展清单**
+**生产环境 AI Agent 治理工具与标准策展清单**
 
-一个 awesome 格式的精选清单，聚焦 AI Agent 的运行时治理：策略执行、审计追踪、访问控制、成本管理、合规工具与 Agent 安全，明确排除 AI 安全研究与对齐理论。内容按国际标准（ISO 42001 等）、监管框架（EU AI Act、NIST AI RMF）、行业标准（OWASP、MITRE ATLAS）和开源治理工具包分类组织，条目附许可与安装方式说明。面向需要为生产环境 Agent 建立治理控制的企业软件团队。
+面向生产环境中 AI Agent 的运行时治理策展清单（awesome-list），覆盖策略执行、审计追踪、访问控制、成本管理、合规工具与 Agent 安全，明确不涉及 AI 安全研究或对齐理论。内容分国际标准（ISO 42001 等）、监管框架（EU AI Act、NIST AI RMF）、行业标准（OWASP、MITRE ATLAS）与开源治理工具包四个板块，收录多种语言的治理库并附许可证与安装方式。目标读者为在企业软件团队中为 Agent 部署治理层的工程与合规人员。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 覆盖标准、法规、行业指南、开源工具四类资源
-- 聚焦运行时治理：策略执行、审计追踪、访问控制、成本管理
-- 条目标注许可证与适配框架（如 LangChain、MCP）
-- 声明范围边界：不含 AI 安全研究与对齐理论
+- 收录 ISO 42001、NIST AI RMF、EU AI Act 等标准与监管框架条目
+- 开源治理工具包板块列出带许可证、安装命令的多语言治理库
+- 范围限定为运行时治理：策略执行、审计、访问控制、成本与合规
+- 覆盖 MCP 与 Claude Code 安全相关的工具条目
 
 ## 适用场景
 
-- 为生产环境中的 AI Agent 找治理与审计工具
-- 按 EU AI Act 等法规准备合规证据
-- 了解 OWASP/MITRE 对 Agent 攻击模式的分类
+- 为上线的 AI Agent 补齐审计追踪与策略执行层
+- 对照 EU AI Act / NIST AI RMF 收集合规证据
+- 评估 Agent 工具调用的权限与成本控制方案
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `aebe90b60c73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `e321825c5ab0` · [字段定义](../../DATASET.md)*

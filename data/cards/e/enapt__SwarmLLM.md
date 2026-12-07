@@ -2,15 +2,15 @@
 
 ⭐ 98 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
-**在本地电脑运行 AI 聊天模型，并可多机联网协同运行大模型**
+**本地运行开源聊天模型并提供分布式协作推理的桌面应用**
 
-免费开源应用，在本机运行开放模型提供 ChatGPT 风格聊天界面；当模型超出单机容量时，多台安装该应用的电脑通过互联网各持有模型一部分（按层切分），接力完成推理。无需账号、无订阅、无加密货币，支持自动更新，提供 OpenAI 与 Anthropic 兼容 API 供外部工具接入。分发形式包括 Windows/macOS/Linux 预编译包、.deb/.rpm 包、Docker 镜像；模型分片在传输与启动时做校验。限制：Intel 芯片 Mac 不支持，.deb/.rpm 与 Docker 镜像不能自动更新。
+Rust 编写的免费开源应用（1.90+），在本地电脑运行 GGUF 开源模型并通过浏览器提供 ChatGPT 风格聊天界面；模型过大时，多台运行本应用的电脑经互联网组成 swarm，按模型层切分接力推理。提供 OpenAI/Anthropic 兼容 API，无账号、无加密货币、自动更新（落后两个版本即被断开）。提供 Windows/macOS/Linux 安装包、deb/rpm 与 Docker 镜像，内置 21 种语言界面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 模型按层切分多机分布式推理，无中心服务器，节点自动发现
-- 提供 OpenAI 与 Anthropic 兼容 API，可接 Claude Code、Continue、Cline、Home Assistant 等
-- 应用自带 21 种语言界面，显示每个回答所用的模型与耗时
-- GPU/CPU 多版本安装包，并提供 .deb/.rpm 与 Docker 镜像
+- 多机按模型层切分的分布式推理（无中心服务器，libp2p 发现）
+- OpenAI 与 Anthropic 兼容 API，可接入 Claude Code/Continue/Cline 等编码工具
+- 模型分片校验机制，坏副本被检测并替换
+- CPU-only 模式可运行，无需显卡
 
 ## 适用场景
 
-- 在本地运行模型作为不外传对话的私人助手
-- 把本地模型接到编码工具替代按 token 计费
-- 家中或办公室多台电脑组队运行单机放不下的大模型
-- 利用无独显的旧电脑参与共享算力
+- 在本机离线运行开源模型做私人助手，对话不出本机
+- 为编码工具接入无按 token 计费的开源模型
+- 用多台设备协作运行单机装不下的 27B–70B 模型
+- 家庭/办公室局域网内设备自动组队共享算力
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12: SwarmLLM is a free app that gives you a ChatGPT-style assistant running on
-> L113: - **Your own apps, agents and smart home.** Anything that works with OpenAI's
-> L128: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
+> L111: - **A free coding assistant.** Point Claude Code, Continue, Cline or another
+> L139: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `3ee9bb37f3c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `24c0999ecc3f` · [字段定义](../../DATASET.md)*

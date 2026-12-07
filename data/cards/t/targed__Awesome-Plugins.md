@@ -2,9 +2,9 @@
 
 ⭐ 154 · JSON · MIT · 推送 2026-12-06 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
 
-**为 ChatGPT 兼容插件清单提供在线状态监控页面**
+**ChatGPT 插件清单及其在线状态监控页**
 
-该仓库由两部分构成：描述中说明其为面向 ChatGPT 及兼容 GPT 架构语言模型的插件、扩展列表；而 README 本体是由 Upptime 驱动的开源在线状态监控与状态页，使用 GitHub Issues 记录事故、Actions 作为运行监测、Pages 展示状态页面。页面以表格逐项列出各插件的在线/宕机状态、响应时间（24 小时/7 天/30 天/1 年）与历史可用率，当前整体标记为部分中断（Partial outage）。
+该仓库收录 ChatGPT 及兼容 GPT 架构的语言模型的插件、附加组件与浏览器扩展清单，并为清单中的每个插件站点提供基于 Upptime 的开源在线状态监控与状态页：用 GitHub Issues 记录故障事件、Actions 定时探测可用性、Pages 展示各插件的响应时间与历史在线率。README 主体为状态表格，插件详细描述与提交入口通过外部链接提供。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- Upptime 驱动的状态页：Issues 作事故记录、Actions 作监控、Pages 作展示
-- 逐插件列出在线/宕机状态与多周期响应时间
-- 提供插件提交入口与各插件的描述链接
-- 整体状态标记为 Partial outage
+- 收录 ChatGPT 及 GPT 兼容模型的插件/扩展清单
+- 基于 Upptime 的插件站点在线状态监控
+- 用 GitHub Issues/Actions/Pages 实现故障记录、探测与状态页
+- 展示每个插件的响应时间与多周期在线率
 
 ## 适用场景
 
-- 查看各 ChatGPT 插件站点当前的可用状态
-- 跟踪某插件的历史响应时间与正常运行率
+- 查找适用于 ChatGPT 的插件与扩展
+- 查看某个插件服务当前是否可用及其历史在线率
 - 向清单提交新发现的插件
 
 ## 场景标签
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L3: More information and descriptions about each plugin can be found **here**
 > L7: This repository contains the open-source uptime monitor and status page for targed, powered by Upptime.
 > L15: With Upptime, you can get your own unlimited and free uptime monitor and status page, powered entirely by a GitHub 
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `763a192b1db3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 low · 依据 README sha `2fc003b265d5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 133 · Rust · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
 
-**统一管理多个 AI 编码 Agent 的终端/Web 控制台**
+**给多编码 Agent 用户统一管理会话、环境与配额的控制台**
 
-面向需要同时运行多个编码 Agent 的开发者：提供终端仪表盘与后台服务，管理 Claude Code、Codex、Kimi Code 等 ACP 编码 Agent。关键机制包括会话持久化（关闭终端后继续运行）、会话检查点迁移（跨账号/跨机器移动）、隔离工作区、订阅配额监控、跨 Agent 委派与独立代码审查。默认通过托管分类器 Jev 判断 Agent 状态，可关闭；Linux 需 glibc 2.28+，Windows 需走 WSL2。
+Mjolnir 是一个 Rust 编写的终端仪表盘与后台服务，同时提供 Web UI，用于管理 Claude Code、Codex、Kimi Code 等多种遵循 Agent Client Protocol 的编码 Agent。支持持久会话（关闭终端后继续运行）、会话在账户/Agent/机器间迁移、Docker/Podman/SSH/EC2 等隔离运行环境、订阅配额监控、跨 Agent 任务委派、独立代码评审、HTTP API 与 `mj acp` 脚本化控制。默认会话状态通过托管分类器 Jev 识别，可在设置中关闭。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 会话持久化与检查点迁移：跨账号、跨 Agent、跨机器移动会话
-- 本地/容器/SSH/EC2 多种运行目标，远程主机仅需 SSH
-- 配额视图（mj quota/mj hosts）与限流后自动恢复
-- CLI（mj new/prompt/wait）、HTTP API 与 ACP 编辑器接口
+- 会话脱离终端继续运行，可在账户、Agent、机器间迁移并带检查点验证
+- 每个会话可在本地、Docker/Podman 容器、SSH 主机或 EC2 上隔离运行
+- 监控多账户订阅配额与主机容量，触限会话可在重置后自动恢复
+- 提供终端与 Web UI、HTTP API 及供编辑器接入的 ACP 接口
 
 ## 适用场景
 
-- 同时看管多个仓库上的多个编码 Agent 会话
-- 离开电脑后让 Agent 会话继续运行并在完成时收到通知
-- 按账号查看剩余订阅配额并跨账号调度任务
-- 用独立审查 Agent 检查已提交的代码
+- 同时管理多个仓库、多个订阅下的编码 Agent 会话
+- 让长时间任务在离开电脑后继续运行并在需要时通知我
+- 在不同模型或账户之间迁移进行中的会话而不丢失进度
+- 提交前用独立的 reviewer Agent 检查代码
 
 ## 场景标签
 
@@ -39,9 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Mjolnir (`mj`) is a terminal dashboard and background service for Claude Code,
-> L34: - **Sessions outlive your terminal.** Detach, close the window, or restart the
-> L56: - **Scriptable.** Drive sessions with `mj new`, `mj prompt`, `mj wait`, an HTTP
-> L130: Mjolnir is free and open source, built by the engineers at
+> L6: Codex, Kimi Code, Grok Build, Muse Code, OpenCode, DSH, and Antigravity. Each session runs
+> L57:  API, or `mj acp` for editors.
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9a869b46f77d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `252574551799` · [字段定义](../../DATASET.md)*

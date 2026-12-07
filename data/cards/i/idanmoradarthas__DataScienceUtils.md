@@ -2,15 +2,15 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/idanmoradarthas/DataScienceUtils) · [官网](https://datascienceutils.readthedocs.io/en/latest/) · 个人维护
 
-**扩展 Scikit-Learn/Matplotlib API 的数据科学常用方法库**
+**为数据科学项目提供 Scikit-Learn/Matplotlib 扩展方法的 Python 包**
 
-Python 工具包 ds_utils，扩展 Scikit-Learn 与 Matplotlib API，提供数据科学项目常用的指标计算与可视化方法。metrics 模块含混淆矩阵绘制、ROC/PR 曲线阈值标注（plotly 后端）、REC 回归曲线、时间序列方向性指标、按概率分组的精度分析及按特征分组的误差报告；preprocess 模块提供特征可视化（按类型自动选择小提琴图/热力图/计数图）、相关性提取与热力图/树状图、特征交互图、PCA 解释方差图等。面向使用 sklearn 生态的数据科学开发者，以 PyPI 包与文档站点形式提供。
+该包扩展 Scikit-Learn 与 Matplotlib 的 API，提供简化数据科学任务与可视化的方法。metrics 模块涵盖混淆矩阵、ROC/PR 曲线、REC 曲线、学习曲线、概率校准分析、时间序列方向性指标与错误分析报告；preprocess 模块提供特征可视化、相关特征提取、相关性热图与树状图、特征交互图、PCA 方差解释率图及按标签的统计表。以 Python 包形式通过 PyPI 与 conda 分发，完整文档在 readthedocs 上。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Python 工具包 ds_utils，扩展 Scikit-Learn 与 Matplotlib API，提供数�
 
 ## 能力要点
 
-- 混淆矩阵、ROC/PR 曲线阈值标注、REC 回归曲线等指标可视化
-- 时间序列方向性指标（directional accuracy/bias）
-- 按特征值分组输出误差分析报告（DataFrame 表格）
-- 特征可视化按数据类型（float/datetime/categorical）自动选择图表，含缺失值处理
+- metrics 模块提供混淆矩阵、ROC/PR、REC 曲线等评估可视化方法
+- 错误分析：按错误类型可视化概率分布、按特征分组生成错误率报告
+- preprocess 模块提供特征可视化、相关性计算与 PCA 方差解释率绘图
+- API 设计与 Scikit-Learn/Matplotlib 接口配合
 
 ## 适用场景
 
-- 分类模型评估时一键绘制混淆矩阵与 ROC/PR 曲线并标注阈值
-- 检查模型在哪些特征取值区间上误差偏高
-- 探索性数据分析中快速可视化特征分布、相关性与交互关系
+- 评估分类模型时快速绘制混淆矩阵与各类曲线
+- 预处理阶段查找高相关特征并可视化相关性
+- 分析模型在哪些特征区间表现不佳
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Python 工具包 ds_utils，扩展 Scikit-Learn 与 Matplotlib API，提供数�
 
 ## 证据(README 行号)
 
-> L15: Data Science Utils extends the Scikit-Learn API and Matplotlib API to provide simple methods that simplify tasks an
-> L23: The API of the package is built to work with the Scikit-Learn API and Matplotlib API.
+> L16: Data Science Utils extends the Scikit-Learn API and Matplotlib API to provide simple methods that simplify tasks an
+> L24: The API of the package is built to work with the Scikit-Learn API and Matplotlib API.
+> L28: The metrics module is organized into focused submodules:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `124def5d086c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ec20c5af5356` · [字段定义](../../DATASET.md)*

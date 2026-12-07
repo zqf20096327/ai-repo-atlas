@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护 · 中文 README
 
-**自托管 AI 网关：一套 API 统一接入各家模型服务商**
+**自托管 AI 网关：为团队统一接入多家模型并管预算**
 
-用 Rust 编写的自托管 AI 网关，MIT 许可、无付费版。对外提供 OpenAI、Anthropic、Gemini、ElevenLabs 兼容 API，将请求转发并翻译到内置的数十个服务商或自定义模型服务器，覆盖聊天、嵌入、重排、图像、语音、转录等。内置 SSO（OIDC/SAML）、SCIM、角色、预算与限流、guardrails、别名路由、key 池、请求日志、playground、MCP portal，以及提示词版本管理、数据集与评测。安装方式为安装脚本+Docker Compose 或 Kubernetes Helm chart。
+用 Rust 编写的开源（MIT，无付费版）自托管 AI 网关，在应用与各家模型服务之间提供 OpenAI、Anthropic、Gemini、ElevenLabs 兼容的统一 API，覆盖聊天、嵌入、重排、图像、语音、转录等。内置约 50 个云服务商接入，自有模型服务器（vLLM、Ollama 等）可作为自定义 provider 加入。附带 Web 控制台：SSO/SCIM、按项目的硬预算与限流、密钥池、别名路由与回退、护栏、请求日志、提示词/数据集/评测和 MCP 门户。部署走 Docker Compose、Helm 或云平台模板，依赖 PostgreSQL、ClickHouse、Valkey。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic/Gemini/ElevenLabs 兼容 API 与格式翻译
-- 硬预算、限流、别名路由、fallback、key 池与响应缓存
-- SSO（OIDC/SAML）、SCIM 2.0、角色与审计日志
-- MCP portal 与提示词/数据集/评测功能
+- 统一 API 兼容 OpenAI/Anthropic/Gemini/ElevenLabs 格式并做请求-响应转换
+- 内置约 50 个云 provider，自有模型服务器可作自定义 provider 接入
+- 按组织/项目/成员/密钥的硬预算、限流与密钥池，调用前检查
+- 项目级 MCP 门户：一次接入 MCP 服务器供多个 MCP 客户端调用
 
 ## 适用场景
 
-- 为团队统一管理多家模型服务商的 API key 与用量预算
-- 在不改代码的情况下切换或回退模型
-- 通过网关给 claude.ai/ChatGPT 等 MCP 客户端接入自有 MCP 服务器
-- 对编码工具（Claude Code 等）的模型调用做统一计费与日志
+- 为团队自建统一的模型访问入口并控制花费
+- 在多个模型服务之间配置回退与按权重分流
+- 统一管理各家 provider 的 API 密钥与调用日志
+- 给编码工具与 MCP 客户端提供单一模型接入点
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L7:  The open-source AI gateway you run yourself
 > L8:  One OpenAI-, Anthropic-, Gemini- and ElevenLabs-compatible API in front of every provider and your own model server
-> L160: The gateway is one Rust process with no garbage collector between your app and the provider. Run several behind Ca
+> L79: Built in are Amazon Bedrock, Anthropic, AssemblyAI, Azure, Baidu Qianfan, Baseten, Cartesia, Cerebras, Cloudflare A
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `166343c66424` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `6272cdc9a1d9` · [字段定义](../../DATASET.md)*

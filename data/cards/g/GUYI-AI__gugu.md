@@ -2,9 +2,9 @@
 
 ⭐ 415 · TypeScript · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
 
-**桌面与 Android 客户端：连接 agent 与人，共享上下文协作**
+**连接 agent 与团队成员的桌面/安卓协作客户端**
 
-gugu 是一个桌面与 Android 客户端，用户在自己机器上运行 Claude Code、Codex 等 agent，并在群组中与 agent 和其他人共同工作。核心机制：每个群组带共享文件夹，agent 对文件的修改实时落入用户打开的文档；每任务可选引擎与模型（官方模型、API key 或自有 Claude Code/Codex 登录）；主 agent 可派生子 agent 并以项目树展示分工；支持在库中添加 MCP server，应用市场提供开源 App（人用页面、agent 用工具）；支持 SSH/远程隧道把 agent 接到服务器。提供两个仓库：客户端与基于 Supabase 的后端，可自托管。
+gugu 是一个桌面与 Android 客户端，用户在自己的机器上运行 Claude Code、Codex 等 agent，并在共享群组与文件中与他人协作。功能包括聊天/文件/App 并排的工作区分屏、群组共享文件夹与文件实时交付、个人助理提醒与日程、按任务选择引擎与模型（内置模型/API key/自有 Claude Code 与 Codex 登录）、主 agent 派生子 agent 的项目树、MCP 服务器与应用市场（开源 App 经审核上架）、SSH 或远程隧道添加机器。后端依赖 gugu-supabase 提供账号、消息、同步与权限。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ gugu 是一个桌面与 Android 客户端，用户在自己机器上运行 Claud
 
 ## 能力要点
 
-- 群组内人机共享聊天、文件与 App，分屏并列视图
-- 每任务可选模型来源：gugu 模型、API key 或自有 Claude Code/Codex 登录
-- 主 agent 派生具名子 agent，项目树展示分工
-- 库中添加 MCP server，市场 App 自带工具与 Skills
+- 在共享群组中运行 Claude Code/Codex 等 agent 并与多人协作
+- 主 agent 派生按职能命名的子 agent，项目树展示分工
+- 应用市场中的开源 App 为 agent 提供工具与 Skills，支持 MCP 服务器接入
+- 按任务选择引擎与模型：内置模型、API key 或自有 Claude Code/Codex 登录
 
 ## 适用场景
 
-- 和 agent、同事在同一个群组里过发布清单、共享文件
-- 把大任务交给一个主 agent，让它拆解给子 agent 并跟踪谁做了什么
-- 用 SSH 或远程隧道把 agent 跑在自己的服务器上
-- 自托管一套多端同步的 agent 协作环境
+- 让 agent 与团队成员在同一群组中交接工作、共享上下文
+- 通过群组文件夹让 agent 直接编辑我正在打开的文档
+- 用主 agent 拆解大任务并追踪各子 agent 的产出
+- 通过 SSH/远程隧道把 agent 接到自己的服务器上运行
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ gugu 是一个桌面与 Android 客户端，用户在自己机器上运行 Claud
 ## 证据(README 行号)
 
 > L15: gugu is a desktop and Android client. You run Claude Code, Codex and other agents on your own machines, and work wi
-> L35:  </a> Pick an engine and a model for each task: gugu's models, an API key, or your own Claude Code and Codex sign-i
-> L99: |GUYI-AI/gugu|Desktop clients, Android, headless server and shared agent runtime|
+> L46:  07 · MCP and Skills <a href="https://github.com/GUYI-AI/gugu/releases/download/assets-2/gugu-readme-card-tools-en-
+> L49:  </a> Add MCP servers in the library. Installed Apps bring their own tools and Skills for agents.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `d3340579feae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b276ec1c489f` · [字段定义](../../DATASET.md)*

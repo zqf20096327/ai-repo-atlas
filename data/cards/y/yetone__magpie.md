@@ -2,9 +2,9 @@
 
 ⭐ 46,204 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**把多个已付费 AI 订阅池化到本地网关，供任意 agent 复用**
+**本地网关池化多个付费订阅/API，供任意 agent 调用并自动切换**
 
-本地运行的聚合网关（127.0.0.1:3425），将用户已付费的订阅与 API key（Claude、ChatGPT、Copilot、GLM、Kimi 等）池化为统一 provider，供任意支持 base URL 的 agent 使用；网关在 OpenAI/Anthropic/Gemini 协议间转换，含流式、工具调用与推理。提供路由组（smart/order/rotate/usage/pace）、多账号故障转移、订阅发现、可选的本地隐私掩码，以及菜单栏/TUI/Web/CLI 形态。
+一个本地网关应用：把用户付费的订阅计划（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）与 API key、本地模型池化到 127.0.0.1:3425 的统一网关，改写各 agent 配置中的密钥与 base URL，使 Claude Code、Codex 等任意 agent 可使用任意模型。网关翻译 OpenAI Chat、OpenAI Responses、Anthropic Messages、Gemini 四种协议，含流式、工具调用与推理；提供路由组（smart/order/rotate/usage/pace 五种模式）实现配额耗尽时的自动故障转移，另有本地隐私掩码功能在请求发出前遮蔽密钥等敏感值。支持 macOS/Windows/Linux、Docker 与 Termux，提供菜单栏、窗口、TUI、Web UI 与 CLI 形态。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@
 
 ## 能力要点
 
-- 本地网关翻译 OpenAI/Anthropic/Gemini 协议，含流式与工具调用
-- 路由组五种调度模式与多账号自动接管
-- 订阅账号发现：读取 Claude Code/Codex 本地登录凭证
-- 默认关闭的可选本地隐私掩码，密钥出机前替换、回复中还原
+- 本地网关翻译 OpenAI/Anthropic/Gemini 协议，含流式、工具调用与推理
+- 订阅池化与多账户故障转移，路由组五种调度模式
+- 本地隐私掩码：敏感值替换为占位符并在回复中还原，仅在内存持有
+- 原子改写 agent 配置并支持 Profiles 一键切换全部 agent 设置
 
 ## 适用场景
 
-- 多个订阅配额互为备份，一个用尽自动切换下一个
-- 让 Claude Code 使用 ChatGPT 或 GLM 编码计划的模型
-- 在本地对提示词中的密钥和敏感信息做掩码
+- 同时使用多个 AI agent 时统一管理和切换模型
+- 某个订阅配额用尽时自动切换到下一个账户或模型
+- 不让密钥和敏感文件内容发往厂商服务器
+- 通过 CLI 命令行为 agent 添加 provider 与指定模型
 
 ## 场景标签
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `01cd564a4169` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0865355a4b2a` · [字段定义](../../DATASET.md)*

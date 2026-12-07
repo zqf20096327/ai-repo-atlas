@@ -2,9 +2,9 @@
 
 ⭐ 96 · TypeScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**面向个人用户的自托管同意制邮件与日历客户端，AI 可选**
+**自托管邮件日历客户端：先征得同意再筛选邮件，AI 可选**
 
-ohmail 是一个以“同意优先”为原则的邮件与日历工具：首次来信进入 Screener 待用户放行，信件按会话聚合，提供新闻/收据分类、全文搜索、键盘操作与已读状态标记。邮箱经 IMAP 保持为唯一事实来源，规则存储在邮箱内的 JSON 消息中。AI 功能默认关闭，可选 Anthropic、OpenAI、OpenCode 或本地 Ollama 模型生成建议与草稿。提供桌面（AppImage/deb/rpm/dmg/exe）、iOS/Android 客户端、托管云与 Docker Compose 自托管服务器，支持 Gmail、iCloud、Fastmail、Microsoft 365 与任意 IMAP。
+面向个人用户的邮件与日历客户端，连接既有 Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP 邮箱。核心机制包括首次来信需用户按地址或域名放行的 Screener、新闻与收据分类、对话视图、即输即答的搜索与键盘优先操作；归档以真实 IMAP 移动实现，规则存储在邮箱自身，邮箱仍是数据源。AI 建议与草拟默认关闭，可选接入 Anthropic/OpenAI key、本地 Ollama 模型或云计划额度。支持 Linux/macOS/Windows/iOS/Android 安装包与 Docker Compose 自托管服务器；许可 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ ohmail 是一个以“同意优先”为原则的邮件与日历工具：首次�
 
 ## 能力要点
 
-- Screener 首次来信筛选，规则可读、可撤销
-- IMAP 实目录归档，规则随邮箱迁移
-- 可选 AI 建议/草稿，支持本地 Ollama 或云模型
-- 支持 Docker Compose 自托管与 amd64/arm64 预构建镜像
+- Screener 首次来信筛选：按地址或域名一次决定，规则可读、可改、可撤销
+- AI 为可选项：Anthropic/OpenAI key、本地 Ollama 模型或云内置 AI，默认关闭
+- IMAP 真实移动归档，规则与设置以版本化 JSON 存于邮箱本身
+- Docker Compose 自托管服务器，支持 amd64 与 arm64 预构建镜像
 
 ## 适用场景
 
-- 把首次来信集中审查，按地址或域放行
-- 在不换邮箱服务的前提下获得自动化整理
-- 自托管服务器上管理个人邮件与日历
-- 用本地模型处理邮件草稿而不用云端
+- 在自有 IMAP 邮箱上实现同意优先的来信筛选
+- 自托管邮件服务器，数据留在自己的机器上
+- 用本地模型对邮件做可选的 AI 建议与草拟
+- 跨桌面与手机同步使用同一邮箱的整理设置
 
 ## 场景标签
 
- · 领域:效率/邮件工具
+ · 领域:个人效率/邮件工具
 
 ## 证据(README 行号)
 
+> L3:  Consent-first, automated mail. and calendar.
 > L81: - **AI only if you want it.** Standalone Desktop uses your own Anthropic, OpenAI or OpenCode Go key, or a local mod
-> L7:  In 2.0, Calendar is available in ohmail Cloud and on self-hosted servers (<code>OHMAIL_CALENDAR=1</code> by default
+> L72: Run the whole stack on your own box with Docker Compose.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `069de70f3e6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1ff390ddfc85` · [字段定义](../../DATASET.md)*

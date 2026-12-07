@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/routecraftjs/routecraft) · [官网](https://routecraft.dev/) · 组织维护
 
-**开源 AI 自动化平台：把能力写成类型化 TypeScript 路由供 agent 复用**
+**面向团队的 TypeScript AI 自动化平台：能力即路由**
 
-Routecraft 是用 TypeScript 编写的开源 AI 自动化平台：开发者将一个能力定义为从 source 经过操作到 destination 的类型化路由（pipeline），同一路由可作为 MCP 工具、本地 agent 工具、HTTP 端点或定时任务暴露，区别仅在 source。Agent 本身也是路由，模型调用可套用 authorize/throttle/retry/timeout/circuitBreaker 等守卫。提供 CLI（craft，基于 Bun>=1.1.0）、项目脚手架、插件体系、隔离 shell 执行（含每命令一次性 Docker 容器）与管理 API；附带 craft-harness 完整 agent 示例（聊天、沙箱 shell、记忆、审批等）。Node 用户可编程嵌入核心库。
+以类型化路由组织 AI 自动化能力：路由从 source 经操作到 destination，同一能力可作为 MCP 工具、本地 agent 可调用工具、HTTP 端点或定时任务运行。craft-harness 提供完整 agent 示例（chat、沙箱 shell、web fetch/search、记忆、调度、人工审批）。agent 本身也是路由，模型调用同样适用 authorize/throttle/retry/timeout/circuitBreaker。通过插件机制扩展（MCP、ACP、认证、缓存等），CLI 需 Bun >=1.1.0，Node 用户以编程方式嵌入。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Routecraft 是用 TypeScript 编写的开源 AI 自动化平台：开发者将�
 
 ## 能力要点
 
-- 能力即路由：同一类型化路由可暴露为 MCP 工具/HTTP 端点/定时任务/本地工具
-- Agent 亦为路由，模型调用套用 .authorize()/.throttle()/.retry()/.circuitBreaker() 守卫
-- .defer()/.resume() 支持跨重启、跨传输的持久化会话恢复
-- shell() 隔离执行（含一次性 Docker 容器、默认拒绝出网）与插件扩展体系
+- 能力一次编写：MCP 工具、HTTP 端点、本地调用、定时任务复用同一实现
+- agent 即路由：模型调用纳入 authorize/throttle/retry/timeout/circuitBreaker
+- 双向 MCP：暴露路由为工具，也可调用其他 MCP 服务器工具
+- defer/resume 持久化交换与隔离 shell 执行（可选每命令一次性 Docker 容器）
 
 ## 适用场景
 
-- 团队把共享能力写成路由，供各 agent、编辑器与服务凭证统一复用
-- 本地先验证路由，再提升为团队 harness 运行
-- 通过 MCP/ACP 让 Claude Desktop 或编辑器调用自定义工具
+- 为 agent 或编辑器统一暴露团队内部工具能力
+- 构建带审批与持久化会话的自有 agent
+- 将定时任务与 HTTP 服务统一为类型化路由
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: Routecraft is the open source AI automation platform your teams build on together. A capability is a route: a typed
-> L64: - **MCP both ways.** Expose routes as tools with `mcp()` and the `mcp` plugin; call other servers' tools as `MCP(se
-> L98: - `packages/ai` – AI integrations: LLM providers, agents, embeddings, MCP server / client, ACP
+> L113: - `packages/ai` – AI integrations: LLM providers, agents, embeddings, MCP server / client, ACP
+> L70: Everything Routecraft ships beyond the route grammar is a plugin: direct endpoints, retries, caching, authenticatio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8004b847809c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3b2ae9f0c721` · [字段定义](../../DATASET.md)*

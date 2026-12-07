@@ -2,15 +2,15 @@
 
 ⭐ 129 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/flamehaven01/AI-SLOP-Detector) · [官网](https://flamehaven.space/work/ai-slop-detector/) · 个人维护
 
-**检测 AI 生成代码中空壳函数与虚假注释的静态分析器**
+**检测 AI 生成代码中空函数与虚假文档的静态分析器**
 
-面向 Python、JS/TS、Go、Rust 的本地确定性静态分析工具，检测空函数、吞错误、未被使用的参数、虚假文档等 AI 生成代码中的结构性警告信号，并为每个文件给出 0-100 分。57 条规则以 Python AST 为主；不判断代码由人还是 AI 写成，只报告代码内容。分析全程本地运行，无需 API key、模型下载或网络调用。为 AI agent 提供工作单（绑定文件 SHA-256）、MCP 服务器、Claude Code 技能与 snapshot/prove 修复回路；另提供 VS Code 扩展、CI 门禁与 pre-commit 钩子。
+本地确定性静态分析器，扫描 Python、JS/TS、Go、Rust 代码中的结构性警示信号：返回常量的空壳函数、吞错处理、未被读取的参数、遗留 TODO/dbg 宏等 57 条规则，并按文件给出 0-100 分。面向开发者与 AI agent：提供终端/HTML/PDF 报告、CI 门禁、pre-commit 钩子、VS Code 扩展，以及绑定 SHA-256 的 AI 工作单、MCP 服务器和 snapshot/prove 修复核验回路。分析全程本地运行，无 API key、无模型下载、无网络调用；不判定代码由人还是 AI 写成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 57 条规则覆盖 Python(39)/JS/TS(8)/Go(6)/Rust(4)，输出 0-100 文件评分
-- AI 工作单将每项绑定到被扫描文件的 SHA-256，文件变更即作废
-- snapshot/prove 修复回路输出 REVIEWABLE/HOLD 回执，由人最终裁决
-- 本地确定性运行：无 API key、无模型下载、扫描期间无网络调用
+- 57 条规则覆盖 Python (39)、JS/TS (8)、Go (6)、Rust (4)，每文件 0-100 分
+- AI 工作单绑定被扫描文件的 SHA-256，禁止用抑制注释隐藏告警
+- snapshot/prove 修复核验回路，输出 REVIEWABLE/HOLD 凭据
+- 同一输入产生字节一致的 JSON，分析过程无网络调用
 
 ## 适用场景
 
-- 在 CI 中设置门禁，拦截含空壳实现的 AI 生成代码合入
-- 让 AI agent 按工作单修复代码后用 prove 验证
-- 在 VS Code 中边写代码边查看发现的警告信号
-- 审查 AI 助手提交的补丁是否只是让警告消失
+- 在 CI 中设置门禁拦截含空壳函数的 AI 生成代码
+- 给 AI agent 下发结构化工作单并核验其修复结果
+- 作为 VS Code 扩展在编码时查看行内告警与文件得分
+- 用 pre-commit 钩子在提交前做代码质量检查
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8: Local, deterministic static analysis for Python, JavaScript/TypeScript, Go and Rust,
+> L40: AI-SLOP Detector is a static analyzer for that gap. It reads your code without
 > L49: - **Local only**: no API key, no model download, no network call during a scan
-> L264: |**MCP server**|`slop-detector mcp --root .` on the official MCP SDK (`[mcp]` extra, Python 3.10+): the AI report,
+> L262: |**Claude Code skill**|`cp -r claude-skills/slop-detector ~/.claude/skills/`: a review loop of `review`, `pulse`, 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `24115d9c342f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `249a143e4348` · [字段定义](../../DATASET.md)*

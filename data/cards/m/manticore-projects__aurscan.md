@@ -2,34 +2,34 @@
 
 ⭐ 165 · Go · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/manticore-projects/aurscan) · [官网](https://manticore-projects.com/aurscan/README.html) · 组织维护
 
-**安装前用 LLM 扫描 AUR 包构建脚本的恶意代码检测器**
+**AUR 包安装前的恶意 PKGBUILD 扫描器**
 
-面向 Arch Linux AUR 用户的安装前安全扫描器：在 yay/paru 下载包之后、makepkg 执行之前拦截，读取 PKGBUILD、.install 脚本、.SRCINFO 与辅助脚本，先由离线静态规则匹配已知攻击签名，再交由模型结合 AUR 信誉做判定，恶意则中止构建。支持 Claude Code CLI、ANTHROPIC_API_KEY、Codex CLI、任意 OpenAI 兼容端点及自定义后端组成的降级链，无模型时静态规则仍 fail-closed。通过自签名 pacman 仓库或源码构建安装，以 yay/paru hook 或 wrapper 接入。README 声明其为额外防护层而非保证，需配合 clean chroot 使用。
+面向 Arch Linux AUR 用户的恶意包扫描工具：在 yay/paru 下载源码之后、makepkg 执行之前拦截 PKGBUILD、.install scriptlet、.SRCINFO 与辅助脚本。采用两阶段机制——离线静态规则匹配已知攻击签名，随后由模型结合规则命中与 AUR 声誉做判断；未配置模型时静态规则仍输出 fail-closed 判定，可完全离线使用。以 Go 编译的单静态二进制分发，提供 CLI 与 yay/paru 包装器，通过自签名 pacman 仓库安装，README 提示该扫描只是额外防护层而非保证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 静态规则与 LLM 两阶段判定，无模型配置时静态规则仍返回 fail-closed 结果
-- 多后端自动探测与降级链（Claude Code CLI / ANTHROPIC_API_KEY / Codex CLI / OpenAI 兼容端点 / 自定义可执行）
-- 通过 yay v13+ Lua hook、syay/sparu wrapper 或 paru PreBuildCommand 在下载后、构建前拦截
-- 签名 pacman 仓库提供 x86_64 与 aarch64 二进制，可经 yay/paru 常规升级
+- 下载后、构建前拦截扫描 PKGBUILD 与 .install scriptlet
+- 静态规则（离线零成本）+ 模型判断的两阶段判定，无模型时 fail-closed
+- 支持 yay v13+ 原生 Lua hook、paru PreBuildCommand、以及 syay/sparu 包装器三种接入路径
+- 通过签名 pacman 仓库分发，x86_64 与 aarch64 均有发布
 
 ## 适用场景
 
-- 安装来路不明的 AUR 包前自动审查 PKGBUILD 与安装脚本
-- 系统全量升级时自动扫描每个 AUR 包及其依赖
-- 离线或纯内网环境下仅用静态规则拦截已知攻击签名
+- 安装 AUR 包前自动扫描其构建脚本是否恶意
+- 批量升级（yay -Syu）时拦截可疑的 AUR 依赖
+- 完全离线环境下仍依赖静态规则获得 fail-closed 判定
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: A Claude, Codex, or local model reads the `PKGBUILD` for you and blocks the build if it looks hostile.
 > L16: Reading a PKGBUILD yourself only catches the attacks you already recognise. aurscan reads the package's `PKGBUILD`,
-> L197: 4. **Local or self-hosted model** via `AURSCAN_OPENAI_URL` — any OpenAI-compatible `/chat/completions` endpoint (l
+> L29: Two stages do the work. Fast, offline **static rules** catch the known campaign signatures at zero cost. Then a **m
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `9a7d487912d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9f8b250a2733` · [字段定义](../../DATASET.md)*

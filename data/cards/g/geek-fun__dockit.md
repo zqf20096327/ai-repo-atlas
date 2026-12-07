@@ -1,10 +1,10 @@
 # geek-fun/dockit
 
-⭐ 1,152 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/geek-fun/dockit) · [官网](https://www.geekfun.club/products/dockit/) · 组织维护 · 中文 README
+⭐ 1,152 · TypeScript · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/geek-fun/dockit) · [官网](https://www.geekfun.club/products/dockit/) · 组织维护
 
-**NoSQL 桌面 GUI 客户端：管理 ES/DynamoDB/Mongo 并自然语言查询**
+**给开发者的多 NoSQL 数据库桌面 GUI 客户端**
 
-基于 Tauri 的原生桌面应用，为 Elasticsearch、OpenSearch、DynamoDB、MongoDB、EasySearch 提供统一 GUI：连接管理、Monaco 编辑器查询、集群/索引/表管理、监控、查询历史与 JSON/CSV 导入导出。AI 部分：自然语言生成 ES DSL/PartiQL/MongoDB 查询、agent 执行 CRUD 与建索引、破坏性操作确认门，凭据不暴露给 LLM；另通过 @geek-fun/data-studio-mcp 让 MCP 客户端操作数据库。隐私方面无遥测、本地存储、系统钥匙串加密。
+基于 Tauri 的原生桌面应用，统一连接管理 Elasticsearch、OpenSearch、DynamoDB、MongoDB 与 EasySearch：提供 Monaco 编辑器查询、集群/索引/表管理、查询历史、JSON/CSV/JSONL 导入导出与监控面板。内置 Agent 可由自然语言生成 ES DSL、PartiQL、MongoDB 查询并执行 CRUD，自带危险操作确认与凭据隔离机制；通过本地 MCP 服务器（127.0.0.1 桥接、分级权限）供外部 MCP 客户端操作数据库。提供 macOS/Windows/Linux 安装包，无遥测、可离线运行。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 自然语言到 Elasticsearch DSL、PartiQL、MongoDB 查询的生成
-- MCP 服务器（@geek-fun/data-studio-mcp）供 Claude Code/Cursor 等客户端连接
-- 无遥测、本地存储、OS 钥匙串加密，支持完全离线
-- 支持 Elasticsearch 1.x–9.x、OpenSearch 1.x–3.x，DynamoDB Local 离线开发
+- 自然语言生成 Elasticsearch DSL、PartiQL、MongoDB 查询
+- MCP 服务器（@geek-fun/data-studio-mcp）暴露本地桥接与分级权限
+- 支持 Elasticsearch 1.x–9.x、OpenSearch 1.x–3.x、DynamoDB Local 离线开发
+- 无遥测、凭据存于 OS keychain、可完全离线
 
 ## 适用场景
 
-- 用一个桌面客户端管理多个 Elasticsearch/OpenSearch/MongoDB/DynamoDB 连接
-- 用自然语言生成并执行数据库查询与文档增删改
-- 通过 MCP 让 AI 编码助手查询和操作本地数据库
-- 无遥测的内网/离线环境下做集群运维与数据迁移
+- 用一个桌面客户端管理 Elasticsearch/OpenSearch/MongoDB/DynamoDB
+- 在 Kibana、AWS Console 之外进行集群监控与索引管理
+- 通过对话让 agent 生成查询、检查 schema、批量操作数据
+- 让 Claude Code/Cursor 等 MCP 客户端安全访问本地数据库连接
 
 ## 场景标签
 
-`代码生成` `数据分析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `7df183058159` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `863e3ee0ad31` · [字段定义](../../DATASET.md)*

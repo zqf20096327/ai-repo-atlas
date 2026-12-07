@@ -2,9 +2,9 @@
 
 ⭐ 145 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KaelLee335/enterprise-support-agent-v2) · 个人维护 · 中文 README
 
-**电商售后场景的 Python Agent 全栈演示工程**
+**电商售后场景的全栈 AI 客服 agent 示范工程**
 
-面向电商售后的 Python 全栈 Agent 演示：FastAPI 提供 API，LangGraph 组织订单查询、政策 RAG 问答、模拟物流与人工审批工作流，Vue 3 工作台含智能客服、订单、审批、知识库、评估与可观测性页面。带租户隔离与角色权限校验，退款审批通过 checkpoint 暂停并由指定审批人恢复；政策回答要求引用检索证据并核对来源。提供 pytest、GitHub Actions、Docker Compose 部署，可选用 Langfuse 记录请求与模型调用，含多个评估脚本与本地验证快照记录。
+将 Dify 原型迁移为代码的全栈售后 agent：LangGraph 编排订单查询、政策 RAG 问答、模拟物流查询与退款人工审批中断流，FastAPI 提供接口，Vue 3 工作台含聊天、订单、审批、知识库、评估与可观测页面。租户/角色隔离贯穿数据库与 API，默认检索后端为 Chroma，pgvector 做隔离对照实验，Langfuse 可记录请求与节点轨迹；配套 pytest 回归、路由/安全/RAG 评估脚本与 Docker Compose 三容器部署。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- LangGraph 工作流覆盖订单查询、政策 RAG、模拟物流与人工审批中断恢复
-- 租户与角色隔离：固定演示令牌复现 Customer/Service/Approver/Admin 边界
-- 政策回答携带检索证据并核对引用是否来自本次检索结果
-- Docker Compose 一键启动 mock-logistics、mock-shop 与 Agent 三容器，含 Langfuse 可选观测
+- LangGraph 路由 + 人工审批中断流，审批任务与租户/角色绑定
+- 政策 RAG：Chroma 默认后端，pgvector 隔离对照，答案引用校验来自检索证据
+- 可观测与评估：Langfuse 追踪、X-Trace-ID、路由/安全/检索评估脚本
+- pytest 全量回归与 Docker Compose 三容器（mock-logistics、mock-shop、agent）
 
 ## 适用场景
 
-- 作为 LangChain/LangGraph 构建 Agent 工作流的参考工程运行学习
-- 演示带租户权限与人工审批环节的售后客服流程
-- 对 RAG 检索质量与 Agent 路由做标注评估和 OOS 回归
+- 搭建带租户隔离的电商售后客服 agent 原型
+- 演示退款人工审批工作流与审批人指派
+- 对 RAG 检索质量与 agent 路由做回归评估
+- 作为 LangChain/LangGraph 全栈工程化参考
 
 ## 场景标签
 
-`Agent 框架` `RAG` `聊天机器人` · 领域:Agent 开发
+`聊天机器人` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L1: # Enterprise Support Agent V2｜企业售后智能客服 Agent
-> L3: 一个面向电商售后场景的 Python 全栈 Agent 工程演示：把订单查询、政策问答、物流查询与人工审批组织成可观察、可评估、带租户边界的工作流。项目将 Dify 原型迁移为代码实现，覆盖 FastAPI、PostgreSQL、p
-> L7: - **业务流程**：身份与租户校验 → FastAPI → LangGraph 路由 → PostgreSQL 订单/工单查询、政策 RAG、模拟物流或审批流程。
+> L5: A full-stack Python agent demo for e-commerce after-sales: order lookup, policy Q&A, logistics lookup and human appr
+> L9: - **Business flow**: identity and tenant check → FastAPI → LangGraph routing → PostgreSQL order/ticket lookup, polic
+> L11: - **RAG and tracing**: Chroma is the default retrieval backend for the existing demo; pgvector provides isolated Po
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `3fbc4f61297f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `be2c012d04c2` · [字段定义](../../DATASET.md)*

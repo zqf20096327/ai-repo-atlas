@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · 推送 2026-12-03 · [GitHub](https://github.com/learnwithparam/ai-agentic-patterns) · [官网](https://www.learnwithparam.com/ai-bootcamp) · 个人维护
 
-**面向训练营学员的 AI Agent 模式实战教程代码集**
+**面向开发者的 AI 智能体模式动手实验教程集**
 
-为 bootcamp 学员编写的 agentic AI 教学材料：以单一聚焦文件形式演示 40 余种 agent 模式，覆盖基础链式调用、路由、并行化、工具调用、MCP、多智能体、记忆管理、ReAct/ToT 推理、RAG 管道与安全护栏等类别，每个模式附实际应用示例（如自动 RFP 撰写、客服分流、智能体间通信）。通过 litellm 实现 provider 无关，支持 100+ LLM 提供商（Ollama、OpenAI、Gemini、Claude、Mistral 等），切换提供商仅需改环境变量。附 make setup 快速启动命令与训练营报名链接。
+以动手实验（lab）形式组织的教学材料：每个模式从一个会出错的现实任务出发，给出修复思路与可运行代码并用指标衡量改进。内容按基础模式、推理、记忆与知识、工具与 MCP、多智能体、安全与质量、上下文工程、常驻运行、生产化等章节编排，覆盖 prompt chaining、routing、ReAct、agentic RAG、multi-agent、guardrails、A2A 等 50 余个实验。通过 uv 管理环境并运行各模式，需自备模型 API key，`uv run verify` 重跑真实模型会产生费用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 40+ 个单文件 agent 模式示例，含基础/高级/推理/安全/系统/RAG 等类别
-- 经 litellm 支持 100+ LLM 提供商，单一环境变量切换、无需改代码
-- 覆盖 MCP 工具调用、多智能体、树搜索推理（ToT）、Agentic RAG 等模式
-- 提供 make setup 一键配置的快速启动流程
+- 50+ 个智能体模式实验，每个含失败任务、修复思路与度量代码
+- 覆盖基础、推理、记忆/RAG、MCP 工具、多智能体、安全、生产化九大章节
+- uv sync 构建隔离环境，uv run lab <pattern> 直接运行单个实验
+- uv run check 自检无需 key，uv run verify 用真实模型重测（产生费用）
 
 ## 适用场景
 
-- 系统学习并动手练习常见 AI agent 设计模式
-- 在本地（Ollama）或云端模型间切换运行同一套模式代码
-- 训练营或自学场景下作为 agentic AI 课程材料
+- 系统学习智能体编排模式并在本地跑通代码
+- 为智能体应用选型时对比不同模式的效果差异
+- 作为团队内训或工作坊的实验材料
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **AI Agent Patterns** for bootcamp students. Each pattern is a single, focused file demonstrating core agentic AI co
-> L20: ### 🏗️ Foundation Patterns (1-8)
-> L141: ### 🧠 Advanced Agentic Architectures (34-46)
+> L3: Each pattern starts with a job that goes wrong. Then one idea fixes it, and code counts the change.
+> L8: You need uv and a model key.
+> L14: uv run lab prompt-chaining naive
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7efaafcde086` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1bb65341734e` · [字段定义](../../DATASET.md)*

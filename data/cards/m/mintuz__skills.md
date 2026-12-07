@@ -2,45 +2,44 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mintuz/skills) · 个人维护
 
-**面向 Web/iOS 开发者的可复用 agent 技能合集（Codex/Claude/OMP）**
+**面向 Web/iOS 开发者的 Claude Code、Codex、OMP、Antigravity 技能与插件合集**
 
-一套以 Markdown 指令形式编写的开发技能合集，可安装到 Codex、Claude Code 与 OMP 三种 agent 宿主中使用。核心技能包括：按请求匹配 playbook 并委托执行与验证的 adam-mode、通过多轮构建者/评审者把单一产物打磨到标准的 gauntlet-loop、生成并评审多个候选方案的 arena、由标签种子推导配色排版的 creative-seed、做行为账本式最小化重构的 reducer，以及先写失败测试的 yagni 和只读的 how/why 代码解释。另含 54 个改编自 pstack 的原则技能，并提供 Go 脚本生成扁平目录以接入其他技能加载器。
+为软件开发与个人生产力提供的可复用技能、agent 与插件包合集，包含八个 bundle。同一技能目录可被 Codex、Claude Code、OMP、Antigravity 四种 harness 加载，各自通过插件市场命令或本地克隆安装。核心技能包括入口技能 adam-mode（按请求匹配 playbook，自动执行分支/提交/PR 等可逆操作并在合并/删除前停止）、gauntlet-loop（多轮评审）、arena（多候选对比）、creative-seed（UI 概念变体生成）与 reducer。README 提供 picking 表与真实会话示例 prompt。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- adam-mode 将请求匹配到 13 类 playbook 并在可逆操作上自动继续、危险操作前停止
-- gauntlet-loop 多轮构建-评审直到达到确认的标准
-- arena 生成多个独立候选并按统一 rubric 合成
-- Go 脚本 codex-sync.go 生成扁平技能目录，兼容其他技能加载器
+- 同一技能目录支持 Codex、Claude Code、OMP、Antigravity 四种 harness
+- adam-mode 入口技能按请求匹配 playbook 并委托执行
+- arena/gauntlet-loop 提供多候选评判与多轮达标的结构化工作流
+- 提供场景到技能的选择对照表与真实会话示例
 
 ## 适用场景
 
-- 在 Claude Code/Codex/OMP 中按名称调用工作流技能处理评审、实现、排障
-- 对 UI 方案做多候选生成与单轮评审择优
-- 对既有系统做行为不变的最小化重构
-- 解释代码现状与存在原因
+- 给 Claude Code/Codex 会话装上 PR 审查、bug 修复、spec 撰写等开发工作流
+- 在方案不确定时用原型 spike 和多候选对比做实验
+- 对 UI/文档等产出做多轮打磨直到达到确认的标准
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # Development Skills
-> L3: Reusable development skills for Codex, Claude and OMP. The new workflow and principle skills use portable Markdown i
-> L25: Keep each complete skill directory, including references. For the 54 skills adapted from pstack (7 core workflows a
+> L6: Reusable skills, agents and plugin bundles for software development and personal productivity. They work with Codex,
+> L10: ## Install with Codex
+> L30: ## Install with Claude Code
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d6ba43b5dda7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `79cedb6e3de9` · [字段定义](../../DATASET.md)*

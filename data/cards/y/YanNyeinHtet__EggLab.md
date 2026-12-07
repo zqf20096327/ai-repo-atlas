@@ -2,9 +2,9 @@
 
 ⭐ 85 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/YanNyeinHtet/EggLab) · [官网](https://github.com/YanNyeinHtet/EggLab/releases/latest) · 个人维护
 
-**Windows 本地 AI 图像生成与编辑，驱动 PhotoCraft 的设计代理**
+**Windows 本地 AI 图像生成编辑器：为 PhotoCraft 驱动设计代理**
 
-面向 Windows 的本地图像生成与编辑桌面应用（Electron），以浮动面板形式为 PhotoCraft 画布提供设计代理：按文档分组的对话、文生图（40 步质量或 8 步 turbo LoRA，最高 2048 px）、参考图编辑与图层放置/导出。推理引擎为 stable-diffusion.cpp 加载 Qwen-Image-2.1 模型，模型与渲染留在本地磁盘。安装包自动按 GPU（CUDA/Vulkan/CPU 回退）下载引擎，需单独安装 PhotoCraft，代理运行时为 OpenCode，聊天模型可在 OpenCode providers 中配置。
+一个 Electron 面板应用，为 PhotoCraft 画布应用提供设计代理：通过对话生成图像（最高 2048 px、40 步质量或 8 步 turbo LoRA）、多参考编辑、生成透明抠图，并把结果作为图层放置到 PhotoCraft 画布或导出。推理由 stable-diffusion.cpp 引擎在本地 GPU 上运行 Qwen-Image-2.1，无需 ComfyUI/Python/云渲染。安装向导自动下载 PhotoCraft、OpenCode 代理运行时、引擎与模型；聊天按文档分组隔离。安装包未签名会触发 SmartScreen 提示。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- Qwen-Image-2.1 + stable-diffusion.cpp 本地推理，无云渲染
-- 设计代理可操作 PhotoCraft 的图层、蒙版、文本与导出
-- 安装器按 GPU 自动选择 CUDA/Vulkan/CPU 引擎并 SHA-256 校验
-- 生成结果作为图层放置到画布或导出分层文件
+- 本地生成与编辑：Qwen-Image-2.1 跑在 stable-diffusion.cpp，模型与渲染留在本地磁盘
+- 对话式设计代理了解 PhotoCraft 的图层、蒙版、文本与导出，结果可直接落为画布图层
+- 每个 PhotoCraft 文档保留独立会话，代理生成的图片归入单独分组
+- 设置向导自动检测/下载 PhotoCraft、OpenCode、引擎与模型，支持复用已有安装
 
 ## 适用场景
 
-- 在无网络依赖的本地环境生成和编辑图像
-- 让代理按对话把生成图直接放进 PhotoCraft 画布图层
-- 8 GB 显卡上通过量化模型与降级重试完成渲染
+- 在 Windows 本地 GPU 上离线生成和编辑图像
+- 通过聊天让代理把生成结果直接放入 PhotoCraft 画布做图层设计
+- 多参考照片合成与透明抠图制作
+- 8 GB 显卡场景下按性能数据切换 Q4_K_M/FP8 模型变体
 
 ## 场景标签
 
-`图像生成` `AI 助手` · 领域:对话与助手
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f44fb18e26e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7bb1fb4c1bab` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # karlmoriaty/AxureRP-return-rp
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/) · 个人维护 · 中文 README
+⭐ 56 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/karlmoriaty/AxureRP-return-rp) · [官网](https://karlmoriaty.github.io/AxureRP-return-rp/) · 个人维护
 
-**给设计师/产品经理的 AI 原型生成器：产出可编辑的 Axure .rp 文件**
+**把截图/需求文档/RP/1 源码编译成可编辑 Axure .rp 的生成器**
 
-围绕 Axure RP 9/11 的原型生成工具链：截图（经描摹管线）、需求简报、PRD 或 RP/1 文本源码可编译为原生 .rp 文件、浏览器预览与 HTML/CSS/JS 导出。RP/1 文本文件承载页面、组件、变量与交互，支持版本管理与分层修改。提供 Studio 画布（人与 agent 均可编辑）、CLI 与 MCP 服务器三种入口，交付前分三层验证：结构检查、浏览器交互、Axure 保存/重开回环。原生生成需本地安装 Axure 与自存的空白工程；RP 9 与 RP 11 有已登记的能力差异，触界时报显式诊断。
+面向使用 Axure RP 的产品与设计人员的原型生成工具：将截图、需求简报、PRD 或 RP/1 文本源码编译为 Axure RP 9/11 原生 .rp 文件，同时输出浏览器预览与 HTML/CSS/JS 导出。核心机制是 RP/1 文本源文件（含页面、组件、变量、交互），配合 Studio 画布供人与 AI agent 按图层协作编辑，另提供三层验证（结构检查、浏览器交互、Axure 保存重开）。原生 .rp 生成需本地安装 Axure 与空白模板工程；仅使用 Studio/预览/代码导出则无需 Axure。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 截图/简报/PRD/RP/1 源码生成原生可编辑 .rp（默认 RP 11，target=9 切换）
-- Studio 画布支持人与 agent 分层编辑，RP/1 文本源可版本化
-- CLI、MCP 服务器与 Studio 三种入口共用同一条管线
-- 三层交付验证：结构检查、浏览器交互、Axure 保存/重开
+- 截图/简报/PRD/RP/1 源码四种输入编译为原生 .rp
+- RP 9 与 RP 11 共用同一 CLI/MCP/Studio 流水线，双向能力矩阵
+- RP/1 文本源文件可版本化，按图层定向修改
+- 三层验收：结构检查、浏览器交互断言、Axure 保存重开记录
 
 ## 适用场景
 
-- 把现有界面截图还原为可继续编辑的 Axure 工程
-- 产品经理用需求简报让 agent 起草原型，再手动微调后交付
-- 团队用 RP/1 文本源对原型做版本管理
-- 对生成的原型做浏览器交互与结构校验后再进入 Axure
+- 把产品需求文档或截图变成可继续编辑的 Axure 原型
+- 让 agent 起草原型初稿后在画布上人工细化
+- 在 RP 9 与 RP 11 之间保持同一设计源码兼容
+- 交付前通过浏览器与 Axure 往返验证交互分支
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13:  return_rp — an AI-native canvas that compiles to a native Axure project
-> L22: |A screenshot, a brief, a PRD, or RP/1 source|A native `.rp`, a browser preview, HTML / CSS / JS export, and struct
 > L43: 1. **Write intent as source.** Screenshots go through the tracing pipeline; briefs and PRDs become RP/1 directly. P
+> L64: **AI drafts.** Author through RP/1 or commands; query layers and make targeted changes.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3849c71f5336` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `9851f99b3fc8` · [字段定义](../../DATASET.md)*

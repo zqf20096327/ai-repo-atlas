@@ -2,9 +2,9 @@
 
 ⭐ 49 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cyanide-burnout/TurboJedi) · 个人维护
 
-**systemd journal 的 TUI 日志查看器，内置 LLM 客户端解释日志**
+**给 Linux 运维的 journald TUI 查看器，内置 LLM 解读日志**
 
-基于 Turbo Vision 的 journald TUI 查看器：每个窗口是独立的 journal 客户端，支持按 unit、级别、时间、正则等过滤，多窗口并排、时间线视图、Lua 5.4 插件与 Watches。AI 部分：内置 Arrakis LLM 客户端解释条目与错误、给出根因排查建议，支持 OpenAI/Anthropic 兼容 API 及本地 llama.cpp/Ollama/vLLM，自带 0.5-5GB 的日志解释专用小模型（CPU 本地运行）；另以 MCP server 向 Claude Code、Codex 等 agent 开放当前窗口。需 systemd，Alpine 不支持。
+基于 Turbo Vision 的 systemd journal TUI 查看器，每个窗口是独立的 journal 客户端，支持字段/级别/时间/正则过滤、跟踪与暂停、时间线视图、布局持久化与 Lua 5.4 插件。AI 部分双向：内置 Arrakis 客户端解释选中条目、窗口错误与书签，可接 llama.cpp/Ollama/vLLM 本地模型或 OpenAI/Anthropic API，也提供 0.5–5GB 的专用小模型经 llama-server 本地运行；同时经 turbojedi-mcp.py 的 MCP 服务器把打开的窗口暴露给 Claude Code 等 agent。需 systemd-journal 组权限读全量日志；Alpine 等无 systemd 平台不可用。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Arrakis LLM 客户端解释条目/错误并支持追问对话
-- 可记录大模型输出作为自有小模型训练数据
-- 自带日志专用小模型（0.5-5GB，CPU 本地运行，一键脚本配置 llama-server）
-- MCP server 将打开的窗口开放给 Claude Code/Codex 等 agent
+- 多窗口独立过滤的 journald TUI 查看器，支持 PCRE2 正则与时间线
+- Arrakis LLM 客户端解释条目/错误/书签，支持多模型配置对比
+- 自带 0.5–5GB 日志专用小模型，经 llama-server 全程本地运行
+- turbojedi-mcp.py MCP 服务器把窗口开放给 AI agent，Lua 5.4 可写插件
 
 ## 适用场景
 
-- 在终端里多窗口跟踪系统日志并只读感兴趣的 unit
-- 让模型解释报错条目并给出排查建议
-- 通过 AI agent 远程定位屏幕上的日志条目
-- 用 Lua 插件为日志条目添加自定义操作
+- 在终端里多窗口跟踪系统日志并按 unit/级别过滤
+- 让本地模型解释窗口中的报错和可能的根因
+- 用 Claude Code 等 agent 通过 MCP 定位屏幕上的日志条目
+- 写 Lua 插件给日志条目添加自定义操作
 
 ## 场景标签
 
- · 领域:运维/日志工具
+ · 领域:系统运维/日志工具
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `90d2dc6e4eae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4522d896ce93` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 134 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ry-ops/proxmox-mcp-server) · [官网](https://ry-ops.github.io/proxmox-mcp-server/) · 个人维护
 
-**面向 MCP 客户端的 Proxmox VE 管理服务器，提供 372 个工具**
+**让 Claude 等 AI 助手管理 Proxmox VE 集群的 MCP 服务器**
 
-一个 Model Context Protocol 服务器，将 Proxmox VE API 暴露给 Claude 等 MCP 客户端：覆盖虚拟机、LXC 容器、存储、集群、HA、Ceph、SDN 等 14 个区域共 372 个工具，另有 Proxmox Datacenter Manager 的 89 个工具。以 stdio 或 HTTP 运行，支持只读模式、受保护客户机、工具集筛选、内置提示词工作流与任务等待。通过 API token 或密码认证调用 Proxmox REST API（端口 8006）。需要 Python 3.10+ 与 Proxmox VE 6.0+。
+开源 MCP 服务器，将 Claude 等 AI 助手接入 Proxmox VE REST API：提供 372 个覆盖 VM、容器、存储、集群、Ceph、SDN 等领域的工具，另含 89 个 Proxmox Datacenter Manager 工具。安全机制在代码层强制执行：只读模式、写操作 dry run、受保护 VM ID 清单、JSON 行审计日志、默认校验 TLS 指纹、来宾文本标记为数据。支持 stdio 与 HTTP 两种传输，通过 API token 或密码认证，已在 Proxmox VE 9.2/9.3 实测。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 372 个工具覆盖 14 个 API 区域，另含 Datacenter Manager 89 个工具
-- 只读模式在服务器端拒绝写请求，工具标注 read-only/destructive
-- 内置 5 个 MCP 提示词工作流与 8 类实时集群状态资源
-- 支持 stdio/HTTP、API token 或密码认证、审计日志
+- 372 个工具覆盖 14 个 API 区域，另有 89 个 Datacenter Manager 工具
+- 代码层强制的安全护栏：三档模式（372/294/159 工具）、dry run、保护清单、审计日志
+- 支持 PROXMOX_TOOLSETS 将工具数从 48 到 372 缩放
+- 支持 Claude Desktop 一键安装包（.mcpb）、uv 克隆运行与 Docker 多架构镜像
 
 ## 适用场景
 
-- 通过对话管理 Proxmox 集群的虚拟机与容器
-- 用自然语言部署 Ubuntu、Kali、PDM 等虚拟机
-- 做集群健康检查、容量报告与失败任务排查
+- 通过自然语言查询集群 VM 状态、存储与任务日志
+- 让 AI 助手批量部署 Ubuntu/Kali VM 并配置 SSH key
+- 以只读模式连接 AI 助手，限制其仅能查看集群信息
 
 ## 场景标签
 
- · 领域:虚拟化/基础设施运维工具
+ · 领域:基础设施管理/DevOps
 
 ## 证据(README 行号)
 
-> L14:  Talk to your Proxmox cluster. A Model Context Protocol server that gives Claude, or any MCP client, the whole Prox
-> L86:  MCP clients talk to proxmox-mcp-server over stdio or HTTP; the server calls the Proxmox VE API over HTTPS on port 
+> L13:  proxmox-mcp-server is an open-source MCP server that lets Claude and other AI assistants manage Proxmox VE: 372 to
+> L190: - **Your MCP client** (Claude Desktop, Claude Code, or anything that speaks MCP) starts the server and talks to it
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `f64740c60e6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `b688f93c0060` · [字段定义](../../DATASET.md)*

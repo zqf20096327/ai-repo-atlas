@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/zachisit/july-backtester) · 个人维护
 
-**美股策略回测引擎：蒙特卡洛与前向分析压力测试**
+**美股策略回测引擎：蒙特卡洛与 Walk-Forward 检验**
 
-Python 编写的美股股票策略回测引擎（Python 3.10+，MIT 许可）。以 1,000 路径蒙特卡洛模拟与前向分析（WFA）区分真实优势与过拟合，支持 Point-in-Time 无幸存者偏差的 S&P 500/Nasdaq 100 成分股回溯、日内多周期 K 线、高级仓位管理与数据质量校验，输出 Sharpe/Calmar 等指标、PDF 报告与机器可读的 llm_verdict.json。策略以装饰器注册、自动发现；支持 Polygon/Norgate/Yahoo/本地 CSV 与 Parquet 五种数据源，Yahoo 免 API key。仓库自身不含市场数据。
+面向 Python 3.10+ 的美股股票策略回测引擎：将策略跑在全历史数据上，执行 1,000 路径蒙特卡洛模拟与 Walk-Forward Analysis，输出 Sharpe、Calmar、胜率及相对 SPY/QQQ 的超额表现表格，并生成含权益曲线、回撤图与 VIZ regime 热力图的 PDF 报告。支持分钟/小时级 intraday、point-in-time 无幸存者偏差指数成分池、多种仓位管理；数据源含 Polygon、Norgate、Yahoo Finance、本地 CSV/Parquet，Yahoo 路径免 API key。通过 git clone 加 requirements.txt 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python 编写的美股股票策略回测引擎（Python 3.10+，MIT 许可）。
 
 ## 能力要点
 
-- 1,000 路径蒙特卡洛 + 前向分析验证策略稳健性
-- Point-in-time 无幸存者偏差的 S&P 500 / Nasdaq 100 历史成分回测
-- 支持 Polygon/Norgate/Yahoo/本地 CSV/Parquet 五种数据源，Yahoo 免 API key
-- 输出 PDF 报告与机器可读的 llm_verdict.json，含研究索引汇总脚本
+- 1,000 路径蒙特卡洛（含 block-bootstrap）与 Walk-Forward Analysis 判定策略有效性
+- point-in-time 无幸存者偏差的 S&P 500 / Nasdaq 100 历史成分池回测
+- 五种数据源：Polygon、Norgate、Yahoo Finance、本地 CSV/Parquet
+- 每次运行输出机器可读的 llm_verdict.json，供 LLM/脚本评估结果
 
 ## 适用场景
 
-- 验证我的交易策略是否在蒙特卡洛与前向分析下仍然有效
-- 用历史成分股名单做无幸存者偏差的指数组合回测
-- 对比多次调参运行的结果并生成汇总研究索引
+- 检验美股策略是否存在过拟合（curve-fitting）
+- 用无幸存者偏差的历史指数成分做严肃回测
+- 在分钟级 bar 上回测 intraday 策略
+- 批量对比多组参数回测结果并汇总成 CSV
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ Python 编写的美股股票策略回测引擎（Python 3.10+，MIT 许可）。
 
 ## 证据(README 行号)
 
-> L9: Tests trading strategies against full historical US equity data, runs 1,000-path Monte Carlo simulation and Walk-For
-> L218: Every run writes `output/runs/<run_id>/llm_verdict.json` — a machine-readable file designed to let an LLM, script,
+> L3: > A professional-grade Python engine for stress-testing US equity strategies with Monte Carlo simulation and Walk-Fo
+> L245: ## LLM Verdict
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 low · 依据 README sha `f6bde43e5b2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `dc941964595b` · [字段定义](../../DATASET.md)*

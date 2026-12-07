@@ -2,9 +2,9 @@
 
 ⭐ 131 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MoyuFamily/ai-relay) · [官网](https://airelay.moyuday.com) · 组织维护 · 中文 README
 
-**个人 AI API 网关：聚合多模型提供商到一个端点**
+**自托管个人 AI API 网关：统一接入多家 LLM 并自动轮换故障切换**
 
-轻量级个人 AI API 网关，将多个上游 LLM 提供商聚合为单一 OpenAI/Anthropic 兼容端点，供各类客户端接入。核心机制：多密钥轮询与 429/5xx 自动冷却、跨提供商故障转移链、熔断与智能路由、模型别名，以及 OpenAI↔Anthropic 双向协议转换。附带可视化管理台（密钥池、用量分析、告警 webhook、备份迁移）。部署方式覆盖 Cloudflare Workers、Vercel、Docker 自托管与本地 CLI。MIT 许可。
+轻量级个人 AI API 网关，将多个上游 LLM 提供商聚合为单一端点。内置 OpenAI/Anthropic 兼容格式转换，支持多密钥轮询、429/5xx 自动冷却、跨提供商故障切换链与熔断。提供 Cloudflare Workers、Vercel、Docker（VPS/NAS）及本地 npm CLI 四种部署方式，附带可视化管理台管理密钥池、模型别名、用量统计与 webhook 通知。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内置 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 及任意兼容上游
-- 多密钥轮换、跨提供商故障转移、熔断与智能路由
-- OpenAI ↔ Anthropic 透明双向协议转换
-- 支持 Cloudflare Workers / Vercel / Docker / 本地 CLI 多种部署
+- 单一端点接入 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 及任何兼容上游
+- OpenAI ↔ Anthropic 请求格式双向透明转换
+- 多密钥轮询、429/5xx 冷却、跨提供商故障切换与熔断
+- 可视化控制台：密钥池、模型别名、在线中继测试、用量分析
 
 ## 适用场景
 
-- 将多个 LLM 提供商密钥统一到一个 API 端点
-- 为 Claude Code、Codex、Cursor 等客户端配置统一的接入网关
-- 在 Serverless 或 VPS 上自托管带密钥轮换与故障转移的转发服务
+- 为 Claude Code / Codex / Cursor 等客户端统一配置多个模型上游
+- 在 Cloudflare Workers / Vercel / 自有 VPS 上自托管 API 网关
+- 管理多个提供商密钥池并自动处理限流与故障切换
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Lightweight personal AI API gateway — one endpoint for all your LLM providers**
-> L105: - **One Endpoint for Every Model**: Built-in OpenAI, Anthropic (Claude), Google Gemini, DeepSeek, OpenRouter, and 
+> L111: - **One Endpoint for Every Model**: Built-in OpenAI, Anthropic (Claude), Google Gemini, DeepSeek, OpenRouter, and 
+> L112: - **Built for Reliability**: Multi-key round-robin rotation, automatic 429/5xx cooldowns, cycle-safe cross-provide
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `04ab89bab971` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `de92f1d00bac` · [字段定义](../../DATASET.md)*

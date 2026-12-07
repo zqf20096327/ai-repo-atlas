@@ -1,10 +1,10 @@
 # rlaope/oh-my-hermes
 
-⭐ 6,420 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护 · 中文 README
+⭐ 6,420 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护
 
-**为 Hermes Agent 提供多模型并行分道的操作层**
+**给 Hermes Agent 加并行 AI 同事与模型路由的运行层**
 
-oh-my-hermes 是构建在 Hermes Agent 之上的操作层，不修改也不替换 Hermes 本体。它将用户目标拆成节点图并行执行，每个分道按工作类别（模型+推理强度）路由到对应模型链，provider 拒绝时自动切换下一个模型；内置百余个按需加载的 omh-* 专家技能、LSP 工具、带审计的长期记忆，并以测试/评审/CI 通过作为 done 的判定。提供 CLI（curl/brew/npm/bun 安装）与 omher desktop 桌面应用，依赖 Hermes Agent 运行。
+oh-my-hermes 是架在 Hermes Agent 之上的操作层：将用户目标拆成小节点图并行执行，每个工作道按类别（ultrabrain、deep、quick 等）路由到对应模型链与推理力度，provider 拒绝模型时沿链下移；内置百余个 omh-* 专家技能由路由按需加载，提供 LSP 工具、带书面理由的记忆审查、以测试/评审/CI 通过为准的完成判定；另提供基于 Tauri 的桌面应用聚合 Hermes 机器人与编码会话。通过 curl/brew/npm/bun 安装，需先有 Hermes Agent。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ oh-my-hermes 是构建在 Hermes Agent 之上的操作层，不修改也不替�
 
 ## 能力要点
 
-- /dag-ulw 将目标拆为并行节点图，失败节点先修复再报告
-- 按类别路由模型链，provider 拒绝时自动 fall through
-- 百余个 omh-* 专家技能由 router 按需以工具调用加载
-- omher desktop 桌面端聚合 Hermes bots 与编码 agent 会话
+- 目标拆为节点图并行执行，节点间不共享写作用域，失败节点先修复再报告
+- 按工作类别路由模型链，provider 拒绝时自动下移，omh model 可查看与编辑
+- 百余个 omh-* 专家技能由路由按需加载为工具调用
+- 以测试/评审/CI 门实际通过作为 verified 判定，区分 reported done 与 verified
 
 ## 适用场景
 
-- 把大任务拆成并行分道，各分道用不同模型执行编码工作
-- 统一管理各分道使用的模型与推理强度配置
-- 在桌面端同时查看多个编码 agent 的会话与终端
+- 把一个大目标交给多个并行工作道分头完成并自动验证
+- 为不同类型任务（深度推理、快速修改、前端工程）配置不同模型与力度
+- 在一个桌面窗口里管理多个 Hermes 机器人与编码 agent 会话
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`模型网关` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **oh-my-hermes** is an operating layer for Hermes Agent.
 > L87: > Hermes Agent by Nous Research The agent OMH runs on. OMH is an independent, unofficial layer on top.
-> L296: |🧭 **Mixture-of-models routing**|Every delegated lane lands on a category (model + reasoning effort) at dispatch t
+> L270: Hermes Agent already runs the loop. OMH decides what goes into it: which
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f90d8d0cc7a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `73ee3bff60e7` · [字段定义](../../DATASET.md)*

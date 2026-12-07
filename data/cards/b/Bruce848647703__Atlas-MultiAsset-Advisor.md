@@ -2,9 +2,9 @@
 
 ⭐ 201 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
 
-**面向个人投资者的多资产投研与配置 LLM Agent**
+**面向个人投资者的多资产投研配置 agent（DeepSeek 工具调用）**
 
-Atlas 以 DeepSeek tool-calling 驱动一个多资产（股票/基金/债券/黄金/加密/期货）投研与配置顾问：先通过问卷与对话推断 C1–C5 适当性等级，再在分层客群约束（大众/富裕/高净值）下生成核心-卫星配置，提供回测、蒙特卡洛、滑行路径、风险归因、每日情报与图表，前端为 Streamlit 仪表盘并附带 FastAPI。量化核心为确定性实现，可在无 LLM 时独立运行；LLM 通过 27 个工具调用驱动核心，并设有参数校验、调用预算与提示注入防护。README 明确声明输出不构成投资建议。
+Atlas 是一个面向个人投资者的多资产研究与配置 agent，覆盖股票/基金、债券、黄金、加密货币与期货。核心量化部分为确定性实现，无需 LLM 也可生成计划；LLM（DeepSeek）通过 27 个工具作为对话接口，完成 C1–C5 适当性评级问卷推断、核心—卫星配置、回测、蒙特卡洛模拟、滑行路径与每日简报。前端提供 Streamlit 仪表盘与 FastAPI 服务，并内置工具调用校验与预算等安全边界。README 声明输出不构成持牌投资建议。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Atlas 以 DeepSeek tool-calling 驱动一个多资产（股票/基金/债券/黄
 
 ## 能力要点
 
-- 问卷+对话推断 C1–C5 适当性等级，双层约束校验
-- 27 个工具的 DeepSeek tool-calling 循环，量化核心可脱离 LLM 确定性运行
-- 蒙特卡洛财富路径、目标概率、滑行路径与风险归因
-- 工具参数 JSON schema 校验、24 次调用预算与提示注入清洗
+- DeepSeek 工具调用循环驱动 27 个量化工具，量化核心确定性可单测
+- C1–C5 适当性分层双重闸门（优化器硬约束 + 报告层复核）
+- 蒙特卡洛财富路径模拟、滑行路径与风险/因子归因
+- 可选集成 Kairos 量化套件与 factor-forge 因子流水线
 
 ## 适用场景
 
-- 生成核心 ETF+卫星个股的多资产配置方案并回测
-- 用蒙特卡洛估算理财目标达成概率与所需投入
-- 聚合宏观/地缘/因子情报生成每日投研简报
+- 根据问卷与对话生成符合适当性等级的多资产配置计划
 - 对持仓做 X-Ray 分析与再平衡交易建议
+- 用蒙特卡洛和情景压力测试检验理财目标达成概率
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Atlas 以 DeepSeek tool-calling 驱动一个多资产（股票/基金/债券/黄
 
 ## 证据(README 行号)
 
-> L9: > A DeepSeek tool-calling agent for personal investing across **equities/funds,
-> L39:   (Q&A)      ◄────────► │  DeepSeek harness (tool-calling loop)    │
-> L43: Key principle: **the quant core is fully deterministic** (plans work with no LLM —
+> L10: > A DeepSeek tool-calling agent for personal investing across **equities/funds,
+> L44: Key principle: **the quant core is fully deterministic** (plans work with no LLM —
+> L46: interface**, driving the core through **27 tools**:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d03a1c604f40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f7485484ee81` · [字段定义](../../DATASET.md)*

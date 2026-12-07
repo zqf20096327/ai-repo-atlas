@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/xiabai2008/ruoyi-scan) · [官网](https://xiabai2008.github.io/ruoyi-scan/) · 个人维护 · 中文 README
 
-**给安全人员的若依框架专项漏洞扫描器**
+**面向安全人员的若依（RuoYi）框架专项漏洞扫描器**
 
-面向若依（RuoYi）及国产 Java 框架生态的漏洞扫描工具，插件化架构，内置 63 个 POC 插件，覆盖文件读取、SQL 注入、RCE、未授权访问等漏洞类型，并支持 5 种若依变体识别与版本感知 POC 过滤。核心机制为三态判定（CONFIRMED/SAFE/UNKNOWN），网络异常时不冒充 SAFE；支持 WAF 绕过、漏洞利用链编排、7 种格式报告输出与合规映射。提供 pip、单文件 exe、桌面端与 Docker 多种形态，能力声明基于自建仿真靶场的可复跑指标，作者声明尚未经大规模实战检验。
+针对若依及国产 Java 生态（Spring Boot / JeecgBoot / 芋道 yudao）的漏洞扫描器，提供 77 个 POC 插件、5 种若依变体识别、版本感知过滤，并对每个结果输出三态判定（CONFIRMED/SAFE/UNKNOWN），网络异常强制 UNKNOWN。支持批量扫描、7 种格式报告、WAF 绕过、漏洞利用链、FastAPI Web API 与 Docker 部署。AI 部分为 --ai 自然语言生成 POC 插件与 --ai-report 报告解读，无 Key 时降级为规则模板。能力数字基于自建仿真靶场实测，作者声明尚未经过大规模实战检验。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 63 个 POC 插件与 CVE/CNVD 映射，支持 5 种若依变体识别
-- 三态判定机制：无法判定项如实标注 UNKNOWN
-- 兼容执行 nuclei-templates YAML 模板（http 协议子集）
-- AI POC 生成（自然语言生成插件、LLM 自验证回灌）与 AI 报告解读
+- 三态判定机制：CONFIRMED/SAFE/UNKNOWN，接口 401/403/429 如实改判 UNKNOWN
+- 77 个 POC 插件含 CVE/CNVD 映射，兼容执行 nuclei http 协议模板
+- AI POC 生成（LLM 自验证回灌）与 AI 报告解读，无 Key 降级规则模板
+- 提供终端 exe、桌面单文件版、pip 包与 Docker 镜像四种分发形态
 
 ## 适用场景
 
-- 对政企环境中的若依二开系统做未授权漏洞检测
-- 批量扫描多目标并生成安服交付报告（docx/SARIF 等）
-- 在 CI/CD 中做安全门禁与合规映射检查
-- 用 --ai 从自然语言描述生成插件并即时验证
+- 对政企若依二开项目做授权漏洞扫描与三态判定
+- 渗透测试后生成 HTML/Word/SARIF 等多格式交付报告
+- 用自建靶场复现和复核扫描器的检出指标
+- CI/CD 中按严重度阈值做安全门禁（SARIF 输出）
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L14: > 一款合法授权的**若依（RuoYi）专项漏洞扫描器**，插件化架构，三态判定（CONFIRMED / SAFE / UNKNOWN）。
 > L248: |AI POC 生成|`--ai` 自然语言生成插件（LLM 自验证回灌，无 Key 降级规则模板）+ `--ai-validate` 生成即验证 / `--ai-triage` UNKNOWN 智能降噪|
-> L264: |SIEM 集成|ECS / CEF / LEEF / JSON 4 格式导出 + Syslog 转发（**[已弃用 v3.0]**，见下方能力分级）|
+> L109: > Ruoyi-Scan **不与 nuclei / xray 竞争，而是互补** —— 它们负责广度，我们负责若依生态的深度与判定纪律。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `87477500f8bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `f876dc12161b` · [字段定义](../../DATASET.md)*

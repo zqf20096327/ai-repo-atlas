@@ -2,9 +2,9 @@
 
 ⭐ 77 · Rust · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://kuvo.run/code) · 个人维护
 
-**原生 macOS 编码 agent 桌面应用：给机器人命名分派任务，任意模型**
+**macOS 原生编码 agent 桌面端：按项目组织会话、多机运行任意模型**
 
-Kuvo Code 是基于 GPUI 的原生 macOS 桌面应用，为编码 agent 提供运行环境；引擎为未经修改的 opencode 官方二进制，应用校验其签名与 checksum 后在本地 box 中运行。界面按项目组织会话与 Git 变更审查，侧栏含文件、终端与 agent 可操作的浏览器。支持多机 SSH 接入、定时唤醒的 bots、群聊协作与端到端加密远程访问。需 Apple Silicon 与 macOS 26+，接受外部 issue 但不接受外部 PR。
+面向开发者的 macOS 原生 GPUI 桌面应用，作为编码 agent 的 harness，引擎为未经修改的官方 opencode 二进制。功能包括：按项目组织会话、Git 变更审查（暂存/提交）、侧栏文件/终端/浏览器、agent 可操作的内置浏览器（Chrome for Testing）、可命名定职的常驻 bots（定时唤醒、群聊、自托管）、SSH 接入其他 Mac/Linux 机器、菜单栏用量与消费展示。限制：需 Apple silicon 与 macOS 26+，许可为 PolyForm Noncommercial，不接受外部 PR。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Kuvo Code 是基于 GPUI 的原生 macOS 桌面应用，为编码 agent 提供�
 
 ## 能力要点
 
-- 引擎为官方签名的 opencode 二进制，下载时校验 checksum 与代码签名
-- bots 具备记忆、定时唤醒与群聊，可部署到自有服务器持续运行
-- 跨机 SSH 接入，会话与变更跟随对话所在计算机
-- 侧栏浏览器中 agent 可读页、点击、输入并展示每步操作
+- 引擎为官方签名 opencode 二进制，下载后校验 checksum 与代码签名
+- bots 具备记忆、定时唤醒与群聊，可部署到自托管服务器
+- 通过 agents bridge 并行运行 Claude Code、Codex、Cursor、Grok 等其他编码 agent
+- 菜单栏展示 GitHub Copilot、ChatGPT(Codex)、OpenRouter、Z.ai 等账户的额度与消费
 
 ## 适用场景
 
-- 在 macOS 上用图形界面管理多项目的编码 agent 会话
-- 给每个 bot 分派一个固定职责（如保持构建通过、发送晨会纪要）
-- 在自有服务器上自托管持续运行的编码机器人
-- 审查 agent 产生的 Git 变更并逐文件暂存或提交
+- 在原生桌面端按项目管理编码 agent 会话并审查其 Git 变更
+- 让常驻 bot 承担固定任务如保持构建通过或发送晨会摘要
+- 通过 SSH 在多台 Mac/Linux 机器间切换 agent 会话与 bots
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `0660a0222c7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3f62153b2639` · [字段定义](../../DATASET.md)*

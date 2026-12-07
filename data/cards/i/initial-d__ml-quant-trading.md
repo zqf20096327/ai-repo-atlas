@@ -2,44 +2,45 @@
 
 ⭐ 118 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
 
-**给量化研究者复现 A 股横截面因子研究与回测的 PyTorch 基线**
+**面向研究者/工程师的 PyTorch 横截面多因子量化研究流水线**
 
-可复现的横截面因子研究流水线：从数据（合成/AkShare/Baostock/yfinance）、涨跌停掩码协议、213 个因子，到 MLP/Transformer 打分、Markowitz 组合构建、成本感知回测与 Markdown/JSON 报告。面向学生、研究者、工程师与 agent 基准测试，不含实盘执行系统。强调可审计性：保存失败运行、成本、换手率与负面结果，提供 Colab、私有评估清单与可复现契约。v0.4.1 修正了涨跌停掩码与停牌收益率口径。
+一个可复现的 PyTorch 量化研究栈：覆盖 213 个 mask-aware 因子构建、涨跌停/停牌偏差校正、截面与行业中性化、MLP/Transformer 训练、Markowitz 式组合构建与成本感知回测，并输出 Markdown/JSON 报告。面向学生、研究者、工程师及 agent harness，提供合成数据零配置演示、AkShare/Baostock/yfinance 公共数据路径、Colab 入口与可审计的复现协议。明确声明非实盘交易系统；部分历史验证结果因协议修正未重新验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 213 个 mask-aware PyTorch 因子与涨跌停/停牌偏差修正协议
-- 数据→因子→打分→组合→成本感知回测的一条端到端路径
-- Typed 组合决策适配器（asset_action/target_weight/trade_allowed 等）
-- DeepSeek Harness 可选基准插件与 Agent 量化基准挑战
+- 213 个 mask-aware PyTorch 因子，含涨跌停/停牌偏差校正协议
+- 数据→因子→模型→组合→成本感知回测的端到端路径，100+ 测试
+- 四种数据路径：合成数据（零配置）、AkShare、Baostock、yfinance
+- System-One 类型化组合决策适配器与 DeepSeek Harness 基准插件
 
 ## 适用场景
 
-- 在没有私有数据的情况下复现 A 股多因子研究流程
-- 为编码/量化 agent 提供可审计的基准任务
-- 对策略做资本规模敏感性与成本感知再平衡分析
+- 无需私有数据即可在 CPU 笔记本上跑通完整的因子到回测流程
+- 用 AkShare 零鉴权数据对 CSI 300 做公开数据验证
+- 让编码/量化 agent 在零账户挑战中复现并提交可审计报告
+- 扩展因子、模型或回测假设并按复现契约提交证据
 
 ## 场景标签
 
-`金融量化` `模型评测` · 领域:评测与运维
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **A reproducible PyTorch research stack for cross-sectional factor research:
+> L50: data -> masks -> 213 factors -> model scores -> portfolio weights -> cost-aware backtest
 > L93: `ml-quant-trading` is a reproducible quant research baseline, not a live
-> L148: |Test a coding or quant agent|Agent Quant Benchmark Challenge|A zero-account challenge for agent reproducibility, 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `e6b4dcf0f6e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `1a18d3eb4368` · [字段定义](../../DATASET.md)*

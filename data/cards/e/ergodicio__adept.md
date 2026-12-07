@@ -1,10 +1,10 @@
 # ergodicio/adept
 
-⭐ 38 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ergodicio/adept) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ergodicio/adept) · 组织维护
 
-**JAX 编写的可微等离子体输运模拟代码**
+**科研用可微分等离子体输运模拟代码库（JAX）**
 
-ADEPT 是基于 JAX 的自动微分等离子体输运仿真代码，用 diffrax 做时间积分，使整个模拟端到端可微，可在 CPU 或 GPU 上运行，运行记录写入 MLflow。提供 10 类求解器，覆盖 Vlasov-Poisson/Maxwell、Vlasov-Fokker-Planck 电子输运、激光等离子体包络、粒子云胞、暖双流体等物理模型，配置文件驱动运行。也可作为神经网络训练管线中的可微仿真组件使用。通过 uv 安装，需 Python 3.11+，GPU 需额外同步 jax[cuda12]。
+ADEPT 是基于 JAX 编写的等离子体输运模拟代码，求解器涵盖 Vlasov-Poisson/Maxwell、Vlasov-Fokker-Planck、激光等离子体包络、粒子胞元等多种动理学模型，端到端可微分，可在 CPU 或 GPU 上运行，结果记录到 MLflow。安装使用 uv 包管理器，通过 git 仓库以依赖方式引入或克隆源码开发。README 给出两个引用文献，说明其已被用于训练神经网络学习驱动力函数和桥接多物理尺度模拟中的微观-宏观差距，即可服务于机器学习与物理模拟结合的研究场景。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ADEPT 是基于 JAX 的自动微分等离子体输运仿真代码，用 diffrax 
 
 ## 能力要点
 
-- JAX + diffrax 实现端到端可微仿真，CPU/GPU 均可运行
-- 10 类求解器覆盖 Vlasov、Fokker-Planck、PIC、包络与双流体模型
-- 运行记录写入 MLflow，可浏览器查看结果
-- 可作为神经网络训练管线中的可微仿真组件
+- 多种动理学与激光等离子体求解器（Vlasov/VFP/LPSE/PIC 等）
+- 基于 JAX + diffrax，模拟端到端可微分
+- 可在 CPU 或 GPU 上运行，runs 记录到 MLflow
+- 可作为依赖引入，也可接入神经网络训练管线利用可微分模拟
 
 ## 适用场景
 
-- 运行动理学等离子体输运仿真（Vlasov/Fokker-Planck 等）
-- 利用可微仿真训练神经网络学习强迫函数或隐藏变量
-- 对不同初始/边界条件做参数扫描并记录实验
+- 运行一维/二维 Vlasov 或 Vlasov-Fokker-Planck 动理学模拟
+- 研究激光等离子体不稳定性（TPD/SRS）的包络模拟
+- 把可微分模拟嵌入神经网络训练管线做物理发现
 
 ## 场景标签
 
- · 领域:计算物理/等离子体模拟
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: ADEPT is an **A**utomatic **D**ifferentiation **E**nabled **P**lasma **T**ransport code.
-> L10: The solvers are written in JAX and time-integrated with
 > L11: diffrax, so every simulation is differentiable end-to-end and runs on
+> L18: |`vlasov-1d`|1D1V Vlasov-Poisson/Maxwell with Fokker-Planck collisions (`vlasov-1d-iaw` adds kinetic ions with Bolt
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `538627587c3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e6a7c5345d66` · [字段定义](../../DATASET.md)*

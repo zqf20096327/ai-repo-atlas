@@ -2,9 +2,9 @@
 
 ⭐ 86 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BradPita/Win-AI-Wheelhouse) · [官网](https://huggingface.co/BradPita/Win-AI-Wheelhouse) · 个人维护 · 中文 README
 
-**为 Windows AI 开发者聚合免编译的 Python wheel 预编译包索引**
+**为 Windows AI 开发者提供免编译预编译 wheel 的集中仓库**
 
-以索引/聚合形式组织的 Windows 平台 AI 依赖 wheel 清单：通过 GitHub Actions 定期自动抓取多社区来源的预编译包链接，覆盖 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、Triton、bitsandbytes 等库，按包版本/Python/PyTorch/CUDA/CXX11 ABI 多维表格分类展示，并提供 ABI 一致性检测脚本与选择指南。用户按环境匹配行后用 pip 直链安装，无需本地编译；PyTorch 本体仍建议走官方渠道。定位为个人学习项目，wheel 链接指向第三方托管资源。
+通过 GitHub Actions 定期自动抓取并聚合 Windows 平台的预编译 Python 轮子，收录 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、Nunchaku、Triton、bitsandbytes 等；按包版本、Python/PyTorch/CUDA 版本及 CXX11 ABI 结构化列表呈现，用户以 pip 搭配 .whl 直链安装。README 提供 ABI 检测脚本与选择指南，声明为个人学习项目，wheel 来自多个社区贡献者。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@
 ## 能力要点
 
 - GitHub Actions 定期自动抓取与更新 wheel 链接
-- 按 Python/PyTorch/CUDA/CXX11 ABI 多维结构化表格分类
-- 提供 CXX11 ABI 检测代码与版本选择指南
-- pip 直链安装，无需本地编译
+- 多源聚合社区预编译资源（Wildminder、lldacing、mjun0812 等）
+- 按 Python/PyTorch/CUDA/CXX11 ABI 结构化分类展示
+- 提供 ABI 检测代码与 wheel 快速选择指南
 
 ## 适用场景
 
-- Windows 上为 ComfyUI / Stable Diffusion 环境装 Flash Attention 等扩展
-- 按本机 Python/PyTorch/CUDA 组合查找匹配的预编译 wheel
-- 规避本地编译注意力扩展库的环境问题
+- Windows 上安装 Flash Attention 等编译困难库
+- 为 ComfyUI / Stable Diffusion 配置依赖环境
+- 按本地 Python/PyTorch/CUDA 版本查找匹配 wheel
 
 ## 场景标签
 
-`图像生成` `精选清单` · 领域:内容生成
+ · 领域:开发工具/依赖分发
 
 ## 证据(README 行号)
 
+> L5:  面向 Windows 平台的 AI 预编译 Python 轮子合集
 > L43: - 🤖 **自动化更新**：通过 GitHub Actions 定期自动抓取和更新 wheel 链接
 > L45: - 📖 **结构化呈现**：按版本和依赖关系分类展示，便于查找
-> L78: pip install "https://huggingface.co/lldacing/flash-attention-windows-wheel/blob/main/flash_attn-2.7.4.post1+cu128to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `170bb00d6056` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6b5d2f35f82c` · [字段定义](../../DATASET.md)*

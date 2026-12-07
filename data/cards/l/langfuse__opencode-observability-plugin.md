@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/langfuse/opencode-observability-plugin) · [官网](https://langfuse.com/) · 组织维护
 
-**将 OpenCode 会话遥测发送到 Langfuse 的观测插件**
+**将 OpenCode 会话遥测追踪发送到 Langfuse 的插件**
 
-OpenCode 插件，将 OpenCode 会话的用户轮次、助手生成、工具调用、重试、推理输出、压缩输出及失败步骤的追踪数据发送到 Langfuse（云版或自托管）。通过在 OpenCode 配置中声明插件包启用，同时兼容 OpenCode 1（server() 实现）与 OpenCode 2（setup() 实现），经版本 2.0.4 / 1.18.29 验证。凭据可由配置文件或环境变量提供。要求 Node.js 22 或更新版本及 Langfuse 4.59.0 或更新版本。
+OpenCode 插件，将 OpenCode 会话遥测数据发送到 Langfuse，追踪用户轮次、助手生成、工具调用、重试、推理输出、压缩输出及失败的生成步骤。兼容 OpenCode 1 与 OpenCode 2（默认入口同时支持两种版本，另有 /v1、/v2 独立入口）。要求 Node.js 22+ 与 Langfuse Cloud 或自托管 Langfuse 4.59.0+。凭据通过配置文件或环境变量提供，可设置 trace 标签。MIT 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ OpenCode 插件，将 OpenCode 会话的用户轮次、助手生成、工具调�
 
 ## 能力要点
 
-- 追踪用户轮次、生成、工具调用、重试、推理与压缩输出、失败步骤
-- 同一包兼容 OpenCode 1 与 OpenCode 2
-- 凭据支持配置文件与环境变量两种方式，可选 baseUrl/environment
+- 追踪会话全流程：用户轮次、生成、工具调用、重试、失败步骤
+- 同时兼容 OpenCode 1 与 OpenCode 2 两套入口
+- 凭据支持配置文件与环境变量两种方式，环境变量优先
+- 支持为每条 trace 设置标签，插件选项优先于配置文件
 
 ## 适用场景
 
-- 在 Langfuse 中观测 OpenCode 编码代理会话
-- 排查失败的生成步骤与重试
-- 自托管 Langfuse 环境下接入 OpenCode 遥测
+- 在 Langfuse 中查看 OpenCode 会话的调用链路与遥测
+- 排查 agent 工具调用与生成失败的步骤
+- 按环境与标签组织团队的会话追踪数据
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e83c80c580a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `336bbeebab7b` · [字段定义](../../DATASET.md)*

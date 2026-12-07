@@ -1,10 +1,10 @@
 # gomlx/gomlx
 
-⭐ 1,707 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gomlx/gomlx) · 组织维护
+⭐ 1,707 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/gomlx/gomlx) · 个人维护
 
-**Go 语言机器学习与数学框架：训练/微调/运行模型**
+**Go 语言的机器学习与数学框架：训练/微调/推理模型**
 
-GoMLX 提供 Go 语言的机器学习与通用数学库和工具，用于训练、微调、修改和组合模型，可读取 HuggingFace 上的模型。核心机制是定义统一的后端 API，由 6 种后端实现执行计算：纯 Go 后端（可编译到 WASM）、基于 OpenXLA 的 xla 后端（JIT 编译到 CPU/GPU/TPU）、基于 ONNX Runtime 的 onnx 后端，以及实验性纯 Go CUDA 后端、Apple mps/mlx 后端。通过 GOMLX_BACKEND 环境变量选择后端；支持 XLA Shardy 分布式执行和 PEFT/LoRA 微调。README 自述更偏啰嗦的 API 风格。
+GoMLX 是面向 Go 的机器学习与通用数学库及工具集，定位类似 PyTorch/Jax/TensorFlow 的 Go 版本，可用于训练、微调、修改和组合模型，并读取 HuggingFace 上的模型。它定义统一的 backend API，内置纯 Go 后端（可编译到 WASM）、基于 OpenXLA 的 xla 后端（JIT 编译到 CPU/GPU/TPU，支持 Shardy 分布式）、ONNX Runtime 后端，以及实验性的纯 Go CUDA、Apple MPS/MLX 后端；提供可微分算子、训练时指标绘图 UI、PEFT/LoRA 微调等组件。README 含训练与推理示例及教程链接。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ GoMLX 提供 Go 语言的机器学习与通用数学库和工具，用于训练�
 
 ## 能力要点
 
-- 统一 backend API 下 6 种后端实现：xla、go、onnx、cuda、mps、mlx
-- 纯 Go 后端无 C/C++ 依赖，可编译到 WASM 在浏览器运行
-- 支持 PEFT/LoRA 微调，零代码改动注入低秩适配器
-- 支持 XLA Shardy 多 TPU/多 GPU 分布式执行
+- 多后端架构：纯 Go（WASM 可用）、OpenXLA、ONNX Runtime、实验性纯 Go CUDA 与 Apple MPS/MLX
+- 支持多 TPU/GPU 分布式执行（XLA Shardy）
+- PEFT/LoRA 微调：import 即注入低秩适配器，支持多适配器切换
+- 支持 GGML/GGUF 全部 12 种量化格式（GPU 反量化 + cuBLAS Tensor Core prefill）
 
 ## 适用场景
 
-- 用 Go 构建和训练自己的机器学习模型
-- 在 Go 服务中运行 HuggingFace 上的模型做推理
-- 将模型导出为 .onnx 供其他推理系统使用
-- 在浏览器中通过 WASM 运行模型推理
+- 在 Go 项目中训练和微调机器学习模型
+- 在浏览器（WASM）中运行模型推理
+- 加载 HuggingFace 模型做文本生成、NER、图像分割等推理
+- 尝试新优化器、正则化器等非常规研究想法
 
 ## 场景标签
 
-`微调` `模型训练` `推理引擎` · 领域:训练与推理
+`模型训练` `微调` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L20: **GoMLX** is an easy-to-use set of Machine Learning and generic math libraries and tools.
-> L23: It can be used to train, fine-tune, modify, and combine machine learning models (it reads models from HuggingFace,
-> L126: GoMLX is a friendly "intermediary ML API", that hosts a common API and a library
+> L21: It can be seen as a **PyTorch/Jax/TensorFlow for Go**.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `9c73700229f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ca5243f79ebc` · [字段定义](../../DATASET.md)*

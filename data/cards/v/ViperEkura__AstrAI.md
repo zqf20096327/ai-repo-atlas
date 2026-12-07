@@ -2,9 +2,9 @@
 
 ⭐ 113 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ViperEkura/AstrAI) · 个人维护 · 中文 README
 
-**给开发者的轻量 Transformer 训练与推理框架**
+**轻量 Transformer 训练与推理框架：数据到部署一体化**
 
-基于 PyTorch 的 Transformer 全流程框架，覆盖数据准备（JSON/JSONL 分词、损失掩码、序列打包为二进制数据集）、预训练/SFT/DPO/在线 GRPO/PPO 训练、DDP/FSDP 等并行方案、流式推理与 HTTP 服务（OpenAI/Anthropic 风格端点），以及 MMLU/HumanEval 等评测。提供 CLI 工具与 Python 组件两种使用方式。运行要求 Python 3.12+ 与 PyTorch 2.13.0，演示需要 CUDA；Docker 部署有文档指引。许可证为 Apache-2.0。
+基于 PyTorch 的 Transformer 训练与推理框架，将数据准备、模型训练、checkpoint 评估与推理服务整合在同一代码库中，提供 CLI 工具与 Python 组件两条使用路径。训练覆盖预训练、SFT、DPO 与在线 GRPO/PPO，支持 DDP/FSDP 并行、CPU 优化器状态卸载与精度配置；推理支持流式生成、连续批处理与分页 KV 分配，并以 OpenAI/Anthropic 兼容端点对外提供 HTTP 服务。要求 Python 3.12+ 与 PyTorch 2.13.0，demo 需 CUDA，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 数据准备、训练、评测、推理集成于单一代码库
-- 支持预训练、SFT、DPO 与在线 GRPO/PPO 目标
-- 提供 OpenAI 与 Anthropic 风格的流式聊天端点
-- 可选 CUDA 内核在检测到 CUDA 与 nvcc 时构建，可用 CSRC_KERNELS=false 跳过
+- 覆盖数据准备、预训练/SFT/DPO/GRPO/PPO 训练、评估、推理全流程
+- 训练目标、数据集、优化器可通过配置选择或在 Python 中扩展
+- 提供 OpenAI 与 Anthropic 格式的流式 chat 端点及可选分页 KV/prefix 复用
+- 内置 MMLU、HumanEval、MBPP、IFEval 等 checkpoint 评估工具
 
 ## 适用场景
 
-- 用自己的数据训练或微调 Transformer 模型
-- 部署 checkpoint 为 HTTP 服务供应用调用
-- 跨 checkpoint 对比评测（MMLU/HumanEval/困惑度等）
-- 开发自定义训练目标与执行后端
+- 用自己的数据预训练或微调 Transformer 模型
+- 对比不同 checkpoint 的 MMLU/HumanEval 等评测表现
+- 启动 HTTP 服务为应用提供流式文本生成
+- 修改训练目标或执行后端进行框架扩展实验
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L19: AstrAI is a PyTorch framework for preparing data, training models, evaluating
+> L21: CLI tools for running experiments and Python components for custom workflows.
 > L35: |**Serving**|Expose OpenAI and Anthropic chat endpoints with streaming responses, or call the Python inference engi
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fe8f83042127` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `258192201ff3` · [字段定义](../../DATASET.md)*

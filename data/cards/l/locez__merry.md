@@ -2,9 +2,9 @@
 
 ⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
 
-**轻量级终端编码 Agent：单 Rust 二进制驱动 CLI/TUI 与多语言 SDK**
+**面向开发者的轻量终端编码 agent，Rust 单运行时**
 
-用统一 Rust 运行时实现会话管理、工具准入、上下文压缩、权限与生命周期的终端编码 Agent，同一核心服务 TUI、headless CLI、Rust crate 与 Python SDK。提供流式 Markdown/diff 输出、Plan Mode、并行子 Agent（explore/coder/review + 自定义角色）、Git worktree 隔离、SKILL.md 技能、持久记忆、HTTP MCP 服务器与可恢复会话。沙箱默认启用（Linux Landlock+seccomp、macOS Seatbelt），凭据经环境变量隔离防止泄漏。Swift API 见主题标签，README 正文未展开。
+以统一 Rust 运行时为核心的终端编码 agent：一个核心管理会话、上下文编译、提示缓存、工具准入、OS 沙箱与权限，驱动交互式 TUI、无头 CI CLI、本地 Web 轨迹查看器，并提供 Rust/Python/Swift SDK。默认沙箱隔离（Linux Landlock+seccomp、macOS Seatbelt），支持并行子 agent、MCP 服务器与 SKILL.md 技能。预编译二进制安装无需 Rust 或 Node.js。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单原生 Rust 二进制，无 JS 运行时与后台守护进程，空闲内存约 23 MiB
-- 并行子 Agent 角色与 Git worktree 隔离，Tasks 面板实时监控
-- 默认沙箱：Linux Landlock+seccomp / macOS Seatbelt，MERRY_* 环境变量隔离
-- Rust/Python SDK，支持 #[merry::tool] 声明式工具与 HookRegistry 生命周期钩子
+- 单静态 Rust 二进制，TUI 空闲内存 23.4 MiB（自带基准表）
+- 默认沙箱：Linux Landlock+seccomp / macOS Seatbelt，网络默认关闭需批准
+- 内置 explore/coder/review 子 agent，支持 Git worktree 隔离与按角色模型覆盖
+- 原生 Rust、Python、Swift 6 SDK，含 iOS/macOS/visionOS XCFramework
 
 ## 适用场景
 
-- 在终端里让 Agent 修复失败的测试或执行编码任务
-- CI 中用 MERRY_* 环境变量零磁盘配置运行 headless 编码
-- 以 SDK 形式在 Rust/Python 项目中嵌入 Agent 能力
+- 在仓库里用 TUI 进行多轮编码会话并审查 AI 修改
+- 在 CI 中用无头命令执行修复测试等编码任务
+- 需要默认沙箱隔离命令执行的受限环境编码助手
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A lightweight terminal coding agent powered by a unified Rust runtime.**
-> L25: One Rust runtime owns sessions, tool admission, context compilation, permissions, and lifecycle — serving the termi
-> L30: - **Sandboxed by Default** — Confines every process action via Linux Landlock + seccomp or macOS Seatbelt with work
+> L1: Merry — Lightweight terminal coding agent powered by a unified Rust runtime
+> L28: What started as a personal terminal agent grew into a **runtime-first Rust architecture**: one core owns sessions, 
+> L48:  OpenAI Responses &amp; Chat Completions, Anthropic Messages, per-role model overrides, zero-disk <code>MERRY_*</co
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `5057968b7c67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `bace243faa04` · [字段定义](../../DATASET.md)*

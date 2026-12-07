@@ -2,15 +2,15 @@
 
 ⭐ 37 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/xal-sh/xal) · [官网](https://xal.sh) · 个人维护
 
-**终端编码代理框架，能力全部插件化的无头 agent 核心**
+**面向开发者的插件化终端编程 agent 工具**
 
-基于 OpenTUI 的终端编码工具（coding harness），底层为无头 agent 核心，所有能力以插件形式提供。TUI 支持 plan/normal/yolo 三种模式，可通过 config.json 或命令行参数设定；文档覆盖配置、权限、providers、插件、MCP 指南等，并提供公共产品 API 与 OpenAPI 规范用于 CLI 自动化。目前处于 beta 阶段，仅有 beta 发布渠道，稳定版发布前可能出现破坏性变更；安装脚本支持 macOS/Linux/Windows（x64/arm64，glibc 与 musl）。
+一个终端编码 harness，核心为 headless agent，所有能力以插件形式提供。基于 OpenTUI 构建，提供 plan/normal/yolo 三种模式的 TUI，支持配置文件默认模式与命令行覆盖。通过 POSIX shell 脚本在 macOS/Linux/Windows（x64/arm64，glibc/musl）安装 beta 版，内置 xal update 自更新，并附带离线帮助加载与插件创建辅助命令。目前仅有 beta 渠道，可能存在破坏性变更。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 无头 agent 核心，所有能力均为插件
-- TUI 支持 plan/normal/yolo 三种运行模式
-- 安装脚本覆盖 x64/arm64 与 glibc/musl Linux
-- 提供公共产品 API、OpenAPI 规范与 MCP 指南
+- headless agent 核心，能力全部以插件形式组织
+- 支持 plan/normal/yolo 三种 TUI 模式及配置化默认值
+- macOS/Linux/Windows x64/arm64（glibc/musl）一键安装与自更新
+- 内置 xal-help 离线加载文档、xal-plugin 创建与激活插件
 
 ## 适用场景
 
-- 在终端中以 agent 方式进行编码任务
-- 通过 plan 模式先审阅计划再执行操作
-- 基于插件机制扩展代理能力
-- 通过 CLI/API 将编码代理嵌入自动化流程
+- 在终端内以 agent 辅助完成编码任务
+- 通过插件扩展定制自己的编码工作流
+- 使用 plan 模式让 agent 先规划再执行
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: A terminal coding harness with a headless agent core where every capability, is a plugin
-> L28: Start the TUI in `plan`, `normal`, or `yolo` mode:
+> L46: The documentation covers configuration, the TUI, permissions, providers, integrations, plugins, reusable instructio
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `819f2730cb60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `58219420fa18` · [字段定义](../../DATASET.md)*

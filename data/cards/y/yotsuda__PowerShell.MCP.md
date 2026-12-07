@@ -2,9 +2,9 @@
 
 ⭐ 122 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yotsuda/PowerShell.MCP) · [官网](https://www.powershellgallery.com/packages/PowerShell.MCP) · 个人维护
 
-**让 Claude Code 等 MCP 客户端通过共享 PowerShell 控制台操作系统**
+**让 Claude Code 等 MCP 客户端在可见控制台运行 PowerShell 与 CLI 工具**
 
-一个 MCP 服务器，使 Claude Code、Claude Desktop 等兼容客户端能在用户可见的桌面 PowerShell 控制台中执行命令：用户实时查看每条命令、亲自回答交互提示并输入密码/密钥，关闭窗口即可终止命令而不中断会话。AI 通过 Get-Help 学习并调用 PowerShell Gallery 的 10,000+ 模块（Az、AWS.Tools、Microsoft.Graph 等）与任意 CLI（git、docker、kubectl、gh 等）；支持持久会话、并行多控制台、最多四台远程机器的远程控制、随时授予/收回管理员权限，以及配套的 powershell-mcp-security 安全审计插件。默认仅用命名管道本地通信，远程控制时临时开 TCP 端口。
+一个 MCP 服务器模块：AI 客户端通过它在本机打开 PowerShell 控制台并执行命令与 CLI 工具，用户在桌面窗口实时观看每条命令、亲自输入密码/MFA/口令、关闭窗口即中断命令而会话不终止。提供 11 个 MCP 工具（本机控制台与最多四个远程控制台的启动、执行、取消、断开），支持随时授予/回收管理员权限，通过命名管道本地运行、仅远程控制时开 TCP 端口。需 PowerShell 7.4+，经 PowerShell Gallery 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 共享控制台：用户实时查看命令、亲自输入密码/MFA/sudo 等密钥
-- 持久会话：认证一次，模块/变量/函数保持加载
-- 支持驱动最多四台远程机器的控制台（配对码连接）
-- 配套 powershell-mcp-security 插件做网络只读审计与加固
+- 共享控制台：实时查看命令、亲自输入机密信息、关窗即停
+- 11 个 MCP 工具，支持本机与最多 4 台远程机器的并行控制台
+- 随时授予/回收管理员权限，会话可不中断切换
+- 默认命名管道本地通信，附powershell-mcp-security 安全审计插件
 
 ## 适用场景
 
-- 让 AI 在 Azure/AWS 等云环境中执行运维命令，全程可见可控
-- 用 AI 审计并加固本机或远程服务器的网络安全配置
-- 由 AI 构建跨服务 PowerShell 管道处理日常管理任务
+- 让 Claude Code 代为执行 Azure/云资源管理等 PowerShell 运维任务
+- AI 协助对本机或远程服务器做只读优先的网络安全审计
+- 在可监督的环境下让 AI 组合 gh/git/docker 等命令构建流水线
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L13: *One MCP server that gives AI access to 10,000+ PowerShell modules and any CLI tool — in a console you can see, wit
-> L25: - **One server replaces many** — PowerShell Gallery modules (Az, AWS.Tools, Microsoft.Graph, …) and any CLI (git, d
-> L102: - Claude Code, Claude Desktop, or any MCP client
+> L102: - Claude Code, Claude Desktop, OpenCode, or any MCP client
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6cf0d1c4ce4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `8eeaff31b413` · [字段定义](../../DATASET.md)*

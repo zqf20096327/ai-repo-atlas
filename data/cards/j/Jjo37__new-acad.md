@@ -2,9 +2,9 @@
 
 ⭐ 70 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Jjo37/new-acad) · 个人维护 · 中文 README
 
-**给土木/CAD 工程师的 AutoCAD/Civil 3D 内置 AI 助手**
+**把 AI 工程助手装进 AutoCAD / Civil 3D，用自然语言建模出图**
 
-由 C3D 插件（C#）、面板+relay（Node）与 MCP 服务器三部分组成：插件跑在 AutoCAD/Civil 3D 进程内执行绘图与建模 API，面板接收自然语言并由 relay 转成插件调用。Agent 只暴露 2 个工具（调插件、调 MCP），440 个 CAD 方法由中间层路由；提供曲面、路线、廊道、管网、放坡等 274 个 MCP 工具，其他 MCP 客户端也可接入。默认 LLM 模式使用 OpenAI 兼容协议，用户自填 API Key；仅支持 Windows 与 AutoCAD 2025-2027。
+由 C# 插件、Node relay 与 MCP 服务器三部分组成：插件运行于 AutoCAD / Civil 3D 进程内执行绘图与建模 API，relay 将自然语言转成插件调用并回推结果，另暴露 274 个 MCP 工具供外部客户端接入。内置 Agent 只开放 2 个工具（调插件、调 MCP），448 个 CAD 方法由工程判断层分发，含 TCP 常驻通道与文件通道。默认 llm 模式下用户自填 API Key，不依赖外部平台；仅支持 Windows 与 AutoCAD 2025-2027，非 Autodesk 官方产品。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 274 个 MCP 工具，任何 MCP 客户端可直连（默认 35 个 canonical，别名可开关）
-- 面板↔插件 TCP 常驻通道，含长任务 job 通道与 >500 条数据的文件通道
-- 位图→CAD 描摹与图纸尺寸标注分诊（先列尺寸表再按真实尺寸绘制）
-- 结构化调用日志与 dry-run 回放验证决策链
+- 274 个 MCP 工具，任何 MCP 客户端可直接接入
+- Agent 仅暴露 2 个工具，448 个 CAD 方法经通道分发
+- 位图转 CAD 描摹与图纸尺寸标注分诊（v1.6.0）
+- 曲面、路线、廊道、管网、放坡等 Civil 3D 专业域操作
 
 ## 适用场景
 
-- 用自然语言在 Civil 3D 里创建曲面、路线、廊道、管网
+- 用自然语言在 Civil 3D 里完成路线、曲面、廊道建模
 - 把图片或手绘线稿描摹成 CAD 矢量线条
-- 通过文件通道批量读取 docx/xlsx 并写入工作区文件
-- 把自己已有的 MCP 客户端接到同一套 CAD 工具上
+- 将规范文档放入知识库供建模时引用
+- 用 Claude Desktop / Cursor 等 MCP 客户端操作 CAD
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `GUI 自动化` `图像视频处理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: > AutoCAD / Civil 3D 里的**内置 AI 工程助手**：自带大脑、直连 CAD，用户只需要一个自己的模型 Key
-> L9: 不是"给 AI 加一堆 CAD 工具"，而是**把一个懂 C3D 工程实践的 Agent 装进 CAD 里**。
-> L29: |**面板 + relay**（Node）|`plugin/AcBridge-v24/src/HankPalette.cs`、`server/`|面板内嵌在 C3D 里（调色板）；relay 是中枢：把你这边的自然语言转给 AI，
+> L28: |**C3D 插件**（C#）|`plugin/AcBridge-v24/`|跑在 AutoCAD / Civil 3D 进程内，执行真实的绘图与 C3D 建模 API；对外是 TCP JSON-RPC 服务（默认 `:8080`
 > L36: |`llm`（**默认**）|relay 自带 LLM 代理（OpenAI 兼容协议）。填自己的 API Key 就能跑，**不依赖任何外部平台**。安装向导里可选 DeepSeek / OpenAI / 通义 / Kimi / 
 
 ## 星数曲线
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8a34260c6dd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `fa3bd2e0b040` · [字段定义](../../DATASET.md)*

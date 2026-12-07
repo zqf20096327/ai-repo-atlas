@@ -1,10 +1,10 @@
 # le-liang/Multimodal-Wireless
 
-⭐ 37 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/le-liang/Multimodal-Wireless) · [官网](https://le-liang.github.io/mmw/) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/le-liang/Multimodal-Wireless) · [官网](https://le-liang.github.io/mmw/) · 组织维护 · 中文 README
 
-**多模态无线通信数据集的扩展与重放工具包**
+**面向通信科研的无线多模态数据集扩展与回放工具包**
 
-Multimodal-Wireless 数据集配套的 Python 脚本与资产工具包，支持对该数据集进行扩展生成或重放既有场景。生成管线基于三步流程：在 CARLA 中定义并产出多传感器数据，在 Blender 中重建首帧场景，再在 Sionna RT 中逐帧更新车辆位姿并计算多径信道。v1.1.0 通过复用静态场景与逐帧更新替代逐帧完整场景导入，降低生成时间与存储开销。运行需自备 Blender 4.3.2、Mitsuba 插件与 CARLA 0.9.15。
+Multimodal-Wireless 数据集的配套工具包，提供环境配置脚本与流程，用于扩展或回放该数据集。工作流分三步：CARLA 定义场景并生成传感器数据与帧配置文件，Blender 结合 Mitsuba 渲染器重建首帧场景，Sionna RT 加载场景、逐帧移动车辆并计算多径分量生成信道。v1.1.0 通过复用静态场景逐帧更新动态车辆位姿，使生成时间减少约 95%，并降低中间场景存储开销。需要 Python 3.10 Conda 环境、Blender 4.3.2、CARLA 0.9.15 等外部软件配合。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ Multimodal-Wireless 数据集配套的 Python 脚本与资产工具包，支持�
 
 ## 能力要点
 
-- CARLA→Blender→Sionna 三步数据生成管线
-- v1.1.0 逐帧更新车辆位姿替代逐帧完整场景导入
-- 支持 LOS 反射信道与纯 NLOS 散射信道两种采集脚本
-- 提供数据集中国大陆镜像下载
+- CARLA + Blender/Mitsuba + Sionna RT 三步数据生成与信道计算流程
+- v1.1.0 逐帧复用静态场景，总生成时间减少约 95%
+- 支持场景回放：下载数据集后按教程复现
+- 提供 YouTube/Bilibili 教程视频与数据集大陆镜像
 
 ## 适用场景
 
-- 重放数据集中的既有无线通信场景
-- 基于管线扩展生成新的多模态场景数据
-- 研究通感一体化（ISAC）多模态数据生成方法
+- 扩展 Multimodal-Wireless 数据集，生成新的 ISAC 场景信道数据
+- 回放论文中已有的多模态无线场景用于研究复现
+- 搭建通感一体化与车联网信道仿真实验环境
 
 ## 场景标签
 
- · 领域:无线通信/感知数据集
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Multimodal-Wireless Dataset: Extension and Replay Toolkit
 > L3: This guide provides instructions on how to set up the environment and software needed to extend or replay the Multim
 > L88: - CARLA: Define the scenario in CARLA via the config file and implement it via carla_main.py, which produces five s
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f5b0ffe7c1ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `8eb30591b698` · [字段定义](../../DATASET.md)*

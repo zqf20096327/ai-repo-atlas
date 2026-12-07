@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/janbjorge/rekal) · [官网](https://janbjorge.github.io/rekal/) · 个人维护
 
-**给 AI 编码 agent 提供本地长期记忆的 MCP 服务器**
+**为 AI 编码 agent 提供本地 SQLite 长期记忆的 CLI 工具**
 
-rekal 是一个 MCP 服务器，在 agent 工作过程中存储持久化事实（用户偏好、项目决策、检索所得结论），并在后续会话中按当前任务召回。全部数据存于单个本地 SQLite 文件，嵌入由 fastembed 在本地计算，无需云服务或 API key。召回采用 BM25 关键词、向量相似度与时间衰减的混合评分，可配置权重。附 CLI 用于查询、导出、清理；为 Claude Code 提供 hook 插件实现自动注入与保存，其他 MCP 客户端需手动配置调用。
+rekal 是一个命令行工具，agent 通过 shell 调用三条命令（recall/store/delete）来存取持久事实，如用户偏好与项目决策。每条记忆存于单个 SQLite 文件，双索引：FTS5 做 BM25 关键词检索，sqlite-vec 存 384 维向量，召回得分按 0.4 关键词 + 0.4 语义 + 0.2 新近度合成。嵌入由 fastembed 在本地计算（BAAI/bge-small-en-v1.5，ONNX），无需云服务或 API key，唯一网络调用是首次下载嵌入模型（约 67 MB）。需 Python 3.11+。README 明确说明它是纯 CLI 而非 MCP server，不向 agent 上下文添加工具 schema。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ rekal 是一个 MCP 服务器，在 agent 工作过程中存储持久化事实�
 
 ## 能力要点
 
-- 混合检索：BM25 关键词 + 向量相似度 + 时间衰减单一评分
-- 本地计算嵌入（BAAI/bge-small-en-v1.5，ONNX），无云服务与 API key
-- 全部数据存于单个 SQLite 文件，无需数据库服务器或独立向量库
-- 三个 MCP 工具 + CLI 管理命令，Claude Code 提供 hook 插件
+- BM25 关键词、向量相似度与新近度混合评分的召回机制
+- 嵌入本地计算，无需云服务或 API key
+- 单 SQLite 文件存储，无数据库服务器或独立向量库
+- Claude Code 插件可在每轮提示注入记忆并在压缩前保存事实
 
 ## 适用场景
 
-- 让编码 agent 在多个会话间记住我的偏好与项目决策
-- 本地存储 agent 记忆，避免依赖云服务
-- 按项目作用域隔离和管理 agent 记忆数据
+- 让编码 agent 跨会话记住我的项目偏好和技术决策
+- 在 Claude Code 中自动注入与当前任务匹配的历史记忆
+- 本地离线保存 agent 工作记忆并直接复制文件备份
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ rekal 是一个 MCP 服务器，在 agent 工作过程中存储持久化事实�
 
 ## 证据(README 行号)
 
-> L10: rekal is an MCP server. As your agent works, it stores durable facts in rekal, such as your preferences, decisions 
-> L24: - Each recall blends BM25 keyword match, vector similarity, and recency into one score, so exact identifiers and pa
-> L26: - Any MCP client works, including Claude Code, Codex CLI, OpenCode, and Cursor.
+> L10: rekal is a command-line tool your agent runs from the shell. As your agent works, it stores durable facts in rekal,
+> L25: - It is a plain CLI, not an MCP server, so it adds no tool schemas to the agent's context. The agent learns three c
+> L52: Everything lives in one SQLite file. Each memory is a row with its content, project, tags, and timestamps. rekal in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `359054f43420` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b1062aff47b7` · [字段定义](../../DATASET.md)*

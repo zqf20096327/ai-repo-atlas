@@ -2,15 +2,15 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/solarian-dev/solarian) · [官网](https://solarian.dev) · 组织维护
 
-**给机器人开发者的开源 Python 框架：构建、仿真、训练并部署 AI 机器人**
+**给机器人开发者的 Python 框架：构建、仿真、训练并部署策略机器人**
 
-开源 Python 机器人框架，覆盖构建、仿真、遥操作、训练与部署全流程：机器人以 Python 类表达，由模块（臂、夹爪、相机）组成，各模块独立进程按各自频率运行；内置运动学求解与 MuJoCo 仿真。训练路径以 UMI 为主，支持 ACT 与 diffusion policy，技能描述夹爪运动而非特定臂关节，可在兼容臂间复用。另提供围绕 VLM 的 Agentic Controller，以技能为工具执行高层任务。经 pip 安装，许可证为 Apache 2.0，模型权重单独下载并遵循上游许可。
+开源 Python 机器人框架，覆盖硬件、仿真、遥操作、训练与部署全流程：机器人定义为模块化类（臂、夹爪、相机各为独立进程），内置逆/正运动学求解与 MuJoCo 仿真。采用 UMI 作为操作技能学习路径，演示来自手持夹爪，训练 ACT、diffusion 或 UMI 策略并在框架内回灌机器人。另提供围绕 VLM 的 Agentic Controller，把高层任务规划为对物理技能工具的调用，并有监测模型通过摄像头观察执行。以 PyPI 包发布，Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 机器人建模为模块化 Python 类，模块独立进程运行（500 Hz 臂不等 30 Hz 相机）
-- 以 UMI 为主要操作学习路径，技能可跨兼容机械臂复用
-- Agentic Controller 接入任意 VLM（Anthropic/OpenAI/OpenAI 兼容服务），以技能为工具执行任务
-- 同一项目经 --sim 在 MuJoCo 仿真或真实硬件上运行
+- UMI 策略路径：夹爪运动描述训练的技能可迁移到其他兼容臂
+- 同一机器人类与 YAML 在 MuJoCo 仿真与真实硬件上运行
+- Agentic Controller 接 Anthropic/OpenAI 或任何 OpenAI 兼容服务器，以技能为工具执行任务
+- 插件机制：执行器、传感器、模块、技能均可安装并可用 CLI 创建
 
 ## 适用场景
 
-- 用同一套代码先在 MuJoCo 仿真再部署到真实机械臂
-- 用手持夹爪采集演示数据并训练 UMI/diffusion/ACT 策略
-- 通过聊天下达高层任务，让 VLM 控制器规划并调用机器人技能
+- 训练机械臂抓放技能并在仿真与真机间复用
+- 点击界面上物体与位置驱动机器人抓取放置（SAM 2 + TAPNext + UMI）
+- 用聊天式高层指令让 VLM Agent 规划并调用机器人技能
+- 为编码 Agent 提供离线文档与项目脚手架（AGENTS.md）
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: **Open-source Python framework to build, simulate, train and deploy AI robots, with open hardware that runs UMI poli
-> L20: **Solarian** is an open-source robotics framework designed to build, simulate, teleoperate, train, and deploy robot
 > L22: Solarian brings the developer experience of a modern Python library to robotics, and it is built around low level c
+> L33: - **Recording, datasets, and training.** Record every camera and signal at its native rate, curate episodes, train 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7777048c7803` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `4584fd09fe0d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · C · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/xcsf-dev/xcsf) · 组织维护
 
-**XCSF 学习分类器系统实现：基于规则的在线进化机器学习**
+**面向科研/开发者的规则型在线进化学习分类器系统库**
 
-XCSF 学习分类器系统的实现，可构建为独立二进制程序或 Python 库（PyPI 提供）。XCSF 是基于准确率的在线进化机器学习系统，用局部逼近函数直接从输入状态计算分类器的收益预测，可视为预测为标量值的 XCS 泛化。系统在全局输入空间中寻找准确且最大泛化的解，并可将输入空间自适应细分为更简单的局部逼近。具体功能、构建与使用方法见项目 wiki。
+XCSF 是基于精度的学习分类器系统，支持在线监督学习与强化学习。它不拟合单一全局模型，而用进化算法生成一组规则种群，每条规则匹配输入空间的一个区域并用各自的简单模型（如线性回归或小型神经网络）做预测。本仓库提供 C 实现，可构建为独立二进制，也可作为带 scikit-learn 风格接口的 Python 库使用；功能与构建说明见项目 wiki。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ XCSF 学习分类器系统的实现，可构建为独立二进制程序或 Pytho
 
 ## 能力要点
 
-- 可构建为独立二进制程序或 Python 库
-- 基于准确率的在线进化机器学习，局部逼近函数计算收益预测
-- 支持自适应细分输入空间为更简单的局部逼近
-- 在 PyPI 发布，多平台构建徽章（Linux/macOS/Windows）
+- 进化算法维护规则种群，规则级划分输入空间（divide-and-conquer）
+- 每条规则携带独立预测模型：线性回归或小型神经网络
+- C 实现可编译为独立二进制或 Python 库
+- Python 接口为 scikit-learn 风格
 
 ## 适用场景
 
-- 以 Python 库形式在项目中使用在线进化学习
-- 研究学习分类器系统与神经进化方法
-- 需要规则化可解释局部逼近的回归/强化学习任务
+- 对在线数据流做监督学习预测
+- 基于规则的强化学习实验
+- 研究进化算法与神经进化（neuroevolution）
 
 ## 场景标签
 
- · 领域:机器学习/进化计算
+`强化学习` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L18: An implementation of the XCSF learning classifier system that can be built as a stand-alone binary or as a Python l
+> L10: XCSF is an accuracy-based learning classifier system for online supervised and reinforcement learning. Rather than 
+> L12: This repository provides a C implementation that can be built as a stand-alone binary or used as a Python library w
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4484aad0d787` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `edbe8befeab4` · [字段定义](../../DATASET.md)*

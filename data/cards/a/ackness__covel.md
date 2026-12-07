@@ -1,10 +1,10 @@
 # ackness/covel
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
+⭐ 87 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 组织维护 · 中文 README
 
-**开源 agentic AI 角色扮演框架：插件化 AI RPG 工作室**
+**AI RPG 框架与可玩工作室：插件化驱动互动故事与世界观**
 
-Covel 是可玩的 AI RPG 工作室与开源框架：NPC 关系、年鉴传说、任务、背包、故事记忆与舞台演出随回合演进。架构分 Kernel（调度/上下文组装/工具/持久化）、插件包（agent/函数运行时、UI、契约）与世界包（world.yaml+WORLD.md+WorldData 导入协议）三层，插件通过版本化契约解析、不依赖具体插件 ID。提供舞台模式（视觉小说式）与阅读模式两种玩法，内置 zh-CN/en-US/ru-RU UI 目录与世界多语言版本。当前为 early access（v0.0.57），API 与数据格式可能变动，升级需手动备份且不迁移旧存档。
+Covel 同时是可玩的 AI RPG 工作室与开源框架：内核负责调度、上下文组装、工具、校验与持久化，RPG 机制（骰子检定、任务日志、背包、NPC 好感度）以可选插件形式提供，设定以可携带的世界包（world.yaml/WORLD.md/WorldData 导入协议）分发。提供舞台模式（视觉小说式）与阅读模式两种游玩方式，界面内置 zh-CN/en-US/ru-RU 语言目录，四个内置世界提供中英文版本。当前为 Early access（v0.0.57），API、世界数据与插件清单可能在版本间变动；升级需自行备份数据库且不迁移旧存档。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ Covel 是可玩的 AI RPG 工作室与开源框架：NPC 关系、年鉴传说�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 可组合插件运行时：LLM agent、确定性函数、UI、契约、事件与生命周期钩子在能力驱动管线中组合
-- 便携世界包经 WorldData 导入协议打包传说、角色、规则、记忆与媒体
-- 舞台模式全屏视觉小说与阅读模式文本玩法可随时切换
-- OpenAI/Anthropic/DeepSeek/Qwen 模型槽位；Web 模式 API key 存 localStorage，桌面模式存 ~/.covel/keys.env
+- 可组合插件运行时：LLM agent、确定性函数、UI 面板、事件与生命周期钩子经能力契约管线组合
+- 可携带世界包：单一 WorldData 导入协议捆绑设定、角色、规则、记忆块与媒体
+- 共享 WorldIR 事实投影供任务、背包、好感度等插件复用同一证据
+- 内置 zh-CN/en-US/ru-RU 界面目录，世界包支持逐文件多语言版本与回退
 
 ## 适用场景
 
-- 在浏览器或桌面端游玩 AI 驱动的互动故事与 RPG
-- 以世界包形式创作并分发自带规则与传说的设定
-- 用 PLUGIN.md/RUNTIME.md 编写可替换的社区插件
+- 用 AI 驱动的视觉小说/文字冒险方式跑团游玩
+- 以插件扩展或替换叙事、规则、图像生成等玩法机制
+- 制作并分发带多语言版本的可携带 AI 互动故事世界包
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `84e869029d00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `591aa935ab4e` · [字段定义](../../DATASET.md)*

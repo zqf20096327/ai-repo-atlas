@@ -1,10 +1,10 @@
 # QAInsights/jmeter-ai
 
-⭐ 67 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 个人维护
+⭐ 67 · Java · MIT · 推送 2026-12-06 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
 
-**Apache JMeter 的 AI 插件：对话与 Agent 生成/编辑压测计划**
+**JMeter 插件：用 AI 生成和编辑压测测试计划**
 
-Feather Wand 是一个 Apache JMeter 插件（要求 JMeter 5.6.3+ 与 Java 17+），为 JMeter 增加多模型聊天、Agent Mode（通过 23 个工具自主编辑测试计划）、AI CLI 终端、上下文命令（@lint/@fix/@optimize 等）等功能。部分功能（Extract this、Parameterize this、Workload Designer）无需 API key 即可运行；内置 Feather Wand Free 免费通道有消息配额限制且不支持 Agent Mode。通过 Plugins Manager 或手动放置 JAR 安装，设置存入 JMeter 的 user.properties。
+Feather Wand 是 Apache JMeter 的 AI 插件（jar 形式），提供聊天界面、Agent Mode（23 个工具自主编辑测试计划）、从单条提示生成负载测试、右键生成提取器/CSV 参数化、JSR223 脚本 AI 重构、Workload Designer 等功能。支持接入 Claude、OpenAI、Gemini、DeepSeek、Ollama、Bedrock 等 API 提供商，以及 Claude Code/Codex 等 CLI 账号；内置限量的 Feather Wand Free（经 jmeter.ai 转发至 DeepInfra）。需 JMeter 5.6.3+ 与 Java 17+，经 Plugins Manager 或手动放 jar 安装。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Feather Wand 是一个 Apache JMeter 插件（要求 JMeter 5.6.3+ 与 Java 17+�
 
 ## 能力要点
 
-- Agent Mode 通过 23 个工具自主编辑测试计划
-- 支持 API 与 CLI 两类模型接入（Claude Code/Codex/OpenCode 终端内置）
-- Extract this / Parameterize this / Workload Designer 无需 API key
-- Make it pass：以真实 JMeter 运行验证并修复失败计划
+- Agent Mode 通过 23 个工具自主编辑测试计划，可用真实 JMeter 运行验证修复
+- 右键 Extract this / Parameterize this 在无 API key 时可用
+- 多模型聊天与流式输出，支持对话持久化与导出 Markdown/HTML
+- AI CLI Terminal 在 JMeter 内运行 Claude Code、Codex、OpenCode 等命令行
 
 ## 适用场景
 
-- 用一句话生成带断言和报告的 JMeter 压测计划
-- 对现有测试计划做 AI 审查、重构与修复
-- 将硬编码值批量参数化为 CSV 变量
-- 在 JMeter 内直接使用 Claude Code/Codex 等 CLI
+- 用一句提示生成含断言和报告的 JMeter 负载测试
+- 让 AI 修复失败测试并逐轮用真实运行验证
+- 把硬编码参数批量转成 CSV 变量或响应提取器
+- 在压测工作流中切换多家模型提供商
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6d1cb4af440d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `e4f9cbe77b84` · [字段定义](../../DATASET.md)*

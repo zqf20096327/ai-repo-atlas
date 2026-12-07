@@ -2,9 +2,9 @@
 
 ⭐ 51 · Go · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/kprompt/kprompt) · [官网](https://kprompt.ai) · 组织维护
 
-**给 AI agent 与 Kubernetes 集群之间加安全闸门的 MCP 服务器与 CLI**
+**给 AI Agent 与 Kubernetes 集群之间加安全闸门的 MCP 服务器与 CLI**
 
-kprompt 以 MCP 服务器与 CLI 两种形态运行：agent 通过 MCP 获得只读的读取、根因分析（investigate/why/timeline/impact）与变更规划工具，所有变更被编译为带 actions、diff、risk、blast radius 的 PlanResult JSON，须由人在终端以 y/N 或 --approve 显式应用；wipe 类意图被硬拒绝。自然语言推理由用户自配的 LLM 完成（本地 Ollama 或云厂商 BYOK），默认 plan-only，README 标注为实验性软件并建议先在非生产集群使用。
+kprompt 是一个运行于 Kubernetes 环境的开源 CLI/MCP 服务器：面向使用 Claude Code、Codex、Cursor 等 coding agent 操作集群的开发者/运维者。Agent 经 MCP 获得只读与根因分析工具（investigate/why/timeline/impact），变更请求被编译为带 actions/diff/risk/blast radius 的 PlanResult JSON，默认只出计划不执行，需人工以 TTY y/N 或 --approve 应用；wipe 类意图直接拒绝。自然语言推理用用户自备的 LLM（本地 Ollama 或云厂商 BYOK key），kubeconfig 凭据不上传。README 标注为实验性软件。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ kprompt 以 MCP 服务器与 CLI 两种形态运行：agent 通过 MCP 获得只
 
 ## 能力要点
 
-- MCP 服务器只暴露读取与规划工具，无 apply 工具、线路上无 --approve
-- 变更编译为带 diff、风险与爆炸半径的 PlanResult，默认 plan-only 待人工审批
-- 支持 13 家 LLM 提供方，含本地 Ollama 与任意 OpenAI 兼容端点（BYOK）
-- 内置 investigate/why/timeline/impact 根因分析与可选的 in-cluster 观察代理
+- 面向 Agent 的只读 MCP 服务器：读/查因/规划工具，线上无 apply 工具与 --approve
+- 自然语言 → 类型化 PlanResult（actions、diff、risk、blast radius），变更需人工审批
+- 硬拒绝 wipe 类意图；13 个 LLM provider，含本地 Ollama 与任意 OpenAI 兼容端点
+- 集成 Helm、Prometheus、OpenTelemetry、Grafana、Argo、GitHub GitOps
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Cursor 以只读方式排查集群问题并生成待审批变更计划
-- 运维在终端用自然语言执行 scale/rollback 等操作并逐条审批
-- CI 中用 --output json 生成 PlanResult 供 jq 门禁与 GitOps PR 使用
+- 让 coding agent 排查集群故障但不允许其直接变更资源
+- 在终端用自然语言生成 scale/rollback 等 K8s 变更计划并人工审批后应用
+- CI 中用 --output json 的 PlanResult 做 jq 门禁和 GitOps PR
+- 本地 kind 集群零成本跑通 observe→plan→approve→apply 流程
 
 ## 场景标签
 
- · 领域:云原生/DevOps 基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **The safety gate between AI agents and your Kubernetes cluster.**
 > L20: kprompt gives your agent a **Kubernetes MCP server that cannot mutate**. The agent gets rich read and root-cause to
-> L50: - 🚧 **Agent gate over MCP** — plug kprompt into Claude Code, Codex, Cursor, or any MCP client. Read and plan tools 
+> L160: General-purpose agents are getting very good at operating infrastructure. What they lack is a contract: a typed pl
+> L314: The core contract is **Prompt → Intent → Plan → Safety → Approval → Executor → Kubernetes**.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `8bfefafb2131` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5c957ebd5c1c` · [字段定义](../../DATASET.md)*

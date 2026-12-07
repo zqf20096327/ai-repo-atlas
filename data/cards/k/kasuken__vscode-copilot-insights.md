@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/kasuken/vscode-copilot-insights) · [官网](https://marketplace.visualstudio.com/items?itemName=emanuelebartolesi.vscode-copilot-insights) · 个人维护
 
-**VS Code 扩展：查看 GitHub Copilot 配额与 AI 额度使用趋势**
+**VS Code 扩展：在编辑器内查看 GitHub Copilot 配额与用量**
 
-Copilot Insights 是一个 VS Code 扩展，在侧边栏和状态栏本地展示 GitHub Copilot 账户的套餐、配额、重置窗口与 AI 额度消耗。核心机制：记录观测点之间的余额下降形成本地使用时间线（非逐请求日志，项目归因为估算），提供燃尽图、账期对比、加权预测、消耗速率分析与突增提醒；支持个人预算与工作日历配速建议。限制：数据依赖 GitHub 计费延迟，非实时；历史保留默认 7 天且上限 5,000 区间。从 VS Code Marketplace 安装。
+面向 GitHub Copilot 个人用户的 VS Code 扩展，本地读取账户的套餐、配额、重置窗口与 AI credit 数据，提供侧边栏视图、状态栏指示器、计费周期对比、按项目/分支的用量归属估算、burn-down 图表与用量预测。数据仅本地存储（默认保留 7 天、上限 5,000 条区间），支持可选的突增提醒、个人预算与工作日历配速；提供 Markdown/JSON 导出与 Copilot Chat 的 #copilotQuota 工具集成。注意项目/分支归属仅在窗口保持焦点时为估算值。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Copilot Insights 是一个 VS Code 扩展，在侧边栏和状态栏本地展示
 
 ## 能力要点
 
-- 侧边栏展示套餐、配额、重置窗口与超额状态
-- 本地使用时间线与每日汇总，支持突增提醒与消耗速率分析
-- 按项目/分支归因额度消耗（本地估算）
-- Copilot Chat 集成：#copilotQuota 工具与 @insights 参与者问答
+- 侧边栏展示套餐、配额、重置时间与组织访问信息
+- 每日汇总的本地用量历史与 burn-down 图表
+- 可配置状态栏指示器（7 种样式）与后台轮询
+- 内置离线模型费率表与 token 成本估算器
 
 ## 适用场景
 
-- 随时查看 Copilot AI 额度剩余与重置时间
-- 按账期对比额度消耗、判断是否超速使用
-- 把额度消耗归因到具体项目与分支
-- 导出使用历史做记录或分享
+- 查看本月 AI credit 剩余额度与消耗趋势
+- 监控计费周期内配额消耗速度并设置提醒
+- 将当前用量导出为 Markdown/JSON 分享或归档
+- 在 Copilot Chat 中询问剩余额度
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/AI 用量监控
 
 ## 证据(README 行号)
 
 > L5:  See your GitHub Copilot plan, quotas, reset window, and AI credit usage trends directly inside VS Code.
 > L9: Copilot Insights gives you a fast, local view of the quota and entitlement data already associated with your GitHub 
+> L173: Ask Copilot Chat about your quota — reference the `#copilotQuota` tool in your prompt (or just ask "how many AI cr
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `89e47127cd05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `7ee94b2e2411` · [字段定义](../../DATASET.md)*

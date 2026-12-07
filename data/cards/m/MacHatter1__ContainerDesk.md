@@ -2,9 +2,9 @@
 
 ⭐ 43 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MacHatter1/ContainerDesk) · [官网](https://www.containerdesk.dev) · 个人维护
 
-**macOS 原生容器管理工作台，附本地 MLX 聊天**
+**给 macOS 开发者的 Apple/Docker 容器原生图形管理台**
 
-面向 Apple container 与 Docker 运行时的 macOS 原生 SwiftUI 应用：以可搜索表格统一管理容器、镜像、卷、网络、注册表、构建、Compose、Kubernetes 与清理；提供实时 CPU/内存仪表、内置终端、日志合并过滤、Stats 图表、栈分组与环境配置文件。本地 AI 部分：发现/下载 MLX 模型，在 127.0.0.1 启动 MLX-LM 推理服务，并通过 Chat Playground 对话，对话仅存内存。通过源码脚本构建，要求 macOS 26+ 与 Apple silicon。
+SwiftUI 编写的 macOS 原生应用，围绕 Apple container CLI 1.5.0 与 Docker CLI 提供统一窗口：浏览/运行/构建容器与镜像、Volumes、网络、Compose、Kubernetes 与清理，配 CPU/内存实时仪表、内置终端、日志合并与 Stats 图表。附带 Local AI 模块：从 Hugging Face 发现或下载 MLX 模型，启动仅绑定 127.0.0.1 的 MLX-LM 推理服务并提供 Chat Playground，对话仅存内存。要求 macOS 26+、Apple silicon；MLX 功能需另行安装 Python 与 MLX-LM 0.32.2。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一窗口管理 Apple 与 Docker 容器、镜像、卷、网络、Compose 与 Kubernetes
-- 容器实时 CPU/内存仪表（70% 变黄、90% 变红）与 15/60 分钟 Stats 图表
-- 内置终端、合并日志流、栈分组与可导入导出的环境配置文件
-- 本地 MLX-LM 推理服务绑定 127.0.0.1，提供 OpenAI 兼容 /v1 端点与聊天界面
+- Apple 容器与 Docker 容器在同一窗口统一管理，操作记录于 Activity
+- 容器级 CPU/内存实时仪表（70%/90% 阈值变色）与 15/60 分钟 Stats 图表
+- 内置终端、日志合并过滤导出、Stacks 分组与环境配置文件
+- 本地 MLX 模型服务与 Chat Playground，仅绑定 127.0.0.1，对话不落盘
 
 ## 适用场景
 
-- 在 macOS 图形界面统一管理 Apple 与 Docker 容器
-- 查看容器资源占用、日志并执行清理
-- 在本机运行 MLX 模型并进行本地聊天
+- 用图形界面管理 Apple container 运行时的容器、镜像与网络
+- 在同一窗口查看和操作已有 Docker 引擎中的容器
+- 在 Mac 本地启动 MLX 模型并进行离线对话
+- 扫描并按项清理未使用的容器、镜像与卷
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`聊天机器人` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: Browse, run, build, inspect and clean up Apple containers with live resource gauges and a built-in terminal. Manage 
+> L3: **A native macOS workspace for Apple containers and Docker containers.**
 > L24: - **Local AI built in.** Discover MLX models, serve one on `127.0.0.1`, and chat with it. Conversations stay in mem
-> L90: ### Local AI
+> L42:  Local AI : run an app-owned MLX-LM server on loopback and chat with it. Prompts and replies stay in memory and nev
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `ce6d0372a6fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c43dd7f472d4` · [字段定义](../../DATASET.md)*

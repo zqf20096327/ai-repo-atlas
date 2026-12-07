@@ -2,9 +2,9 @@
 
 ⭐ 97 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) · 个人维护
 
-**面向 agent 开发者的 harness 研究与工程资料清单（229 篇论文）**
+**Agent Harness 领域的论文/工具/文章核验清单（229 篇论文+72 条实践条目）**
 
-一份经过多重核验的 agent harness 主题清单：harness 指围绕 LLM 的循环、工具、记忆、上下文与运行时层。收录 229 篇论文与 72 条生产 harness、随笔、演讲，按组件分类组织（agent loop、工具调用、记忆与上下文、多智能体编排、评测、训练等 14 个章节），并列出 Claude Code、Codex、OpenHands 等 28 个生产 harness/SDK/框架的名称、年份、组织与许可证信息。
+围绕 agent harness（模型外围的循环、工具、记忆、上下文、运行时层）的主题清单，按 harness 组件分类组织：生产级 harness 与 SDK、有影响力的文章与演讲、agent loop、工具调用、记忆与上下文、多智能体编排、评测与训练等章节。收录 229 篇论文与 72 条产品/文章/演讲条目，标注维护方、年份与许可证，声明经多次核验并于 2026-11-30 更新。面向研究 harness 设计与工程实践的开发者和研究者，本身不提供可运行代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 229 篇论文与 72 条生产 harness/随笔/演讲，按 harness 组件组织
-- §1 列出 28 个生产 harness/SDK/框架及许可证、年份、组织
-- 提供 harness 的组件解剖表（loop/工具/记忆/上下文/运行时/安全）
-- 引用 LangChain、OpenAI、Anthropic、Karpathy 等定义来源
+- 按 harness 组件（循环/工具/记忆/上下文/运行时）组织条目
+- 收录 229 篇论文与 72 条生产 harness、文章、演讲
+- 生产 harness 条目标注组织、年份、许可证与 star 数
+- 声明条目经多重核验并标注更新日期
 
 ## 适用场景
 
-- 为 agent harness 相关研究查找论文与工程资料
-- 比较各类生产 harness 与 SDK 的功能定位
-- 按组件（loop、记忆、评测等）检索文献
+- 系统了解 agent harness 的研究文献与工程实践
+- 为构建 agent 框架查找相关论文与生产参考实现
+- 按组件维度（记忆、工具、评测等）检索资料
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction f
 > L5: **Total: 229 papers · 72 production harnesses / essays / talks · last updated 2026-11-30**
-> L41: ## Table of Contents
+> L23: The agent loop is therefore a *component* of the harness — its core execution mechanism — not a peer of it. This li
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e47270a2947f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7cdab7df14fa` · [字段定义](../../DATASET.md)*

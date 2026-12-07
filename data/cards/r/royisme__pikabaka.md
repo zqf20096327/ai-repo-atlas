@@ -2,9 +2,9 @@
 
 ⭐ 37 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/royisme/pikabaka) · [官网](https://github.com/royisme/pikabaka) · 个人维护
 
-**开源桌面 AI 面试助手与会议助手：实时转写+AI提示**
+**桌面会议 AI 助手：实时转录翻译与主动建议卡**
 
-Electron 桌面应用，在用户本机运行：双通道捕获系统音频与麦克风，Rust 原生模块实现 500ms 内实时转写，由用户选择的 LLM（OpenAI/Claude/Gemini/Groq/Ollama 或任意 OpenAI 兼容端点）生成建议答案，支持截图送视觉模型推理、本地 RAG 会议记忆（sqlite-vec）与隐藏于屏幕共享的悬浮层。密钥存 OS 钥匙串，可配 Ollama 与本地 STT 实现全离线。支持 macOS 12+ 与 Windows 10/11，暂不支持 Linux。
+Electron 桌面悬浮窗应用，面向上课、工作会议与日常通话：分别采集系统音频与麦克风（Rust 原生模块、回声消除），生成逐句转录与翻译；可配置场景简报后，由一个小型决策模型判断是否需要弹出建议卡（提问、术语解释、待核验声明、行动项）。内置可读转录、本地会议记录（SQLite）与 sqlite-vec 向量检索的会议 Agent，可选语音翻译（虚拟声卡+Fish Audio/ElevenLabs 语音）。模型与密钥自备，数据留在本地，无遥测。目前提供 macOS 13+ 发行包，Windows/Linux 尚无发行版。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Electron 桌面应用，在用户本机运行：双通道捕获系统音频与�
 
 ## 能力要点
 
-- Rust 原生音频模块（cpal+WebRTC VAD）实现 500ms 内双通道转写
-- LLM/STT 提供商运行时切换，BYO API key，可全离线（Ollama+本地 STT）
-- 截图送视觉模型推理与本地 RAG 会议记忆（sqlite-vec）
-- 悬浮层可隐藏于屏幕共享，密钥存 OS 钥匙串
+- 场景简报驱动：卡片、回答与介入时机均跟随一次性的情境描述
+- 独立采集系统音频与麦克风，逐句转录并附翻译
+- sqlite-vec 本地向量检索历史会议的 Agent，可看截图、经批准后执行命令
+- 语音翻译支持 Fish Audio/ElevenLabs 语音及自录克隆，附使用告知提示
 
 ## 适用场景
 
-- 面试前练习与彩排，获得实时的 AI 建议答案
-- 销售与客服通话中实时获取话术、定价与产品信息
-- 听课时实时转写、摘要并就刚听到的内容提问
-- 通过 Ollama 与本地 STT 实现完全离线的隐私保护流程
+- 外语课程或讲座中看实时转录与术语卡
+- 跨国客户通话中获取回答建议与翻译发言
+- 会后按内容搜索和总结本地会议记录
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Electron 桌面应用，在用户本机运行：双通道捕获系统音频与�
 
 ## 证据(README 行号)
 
-> L3: **The open-source AI interview copilot & meeting assistant.**
-> L13: Pika listens to your meetings, transcribes both sides of the conversation in under 500 ms, and quietly suggests ans
-> L50: - **Any LLM, any STT** — switch providers at runtime: OpenAI, Anthropic Claude, Google Gemini, Groq, Ollama, or any
+> L11: Pika is an open-source desktop overlay: a small, translucent, always-on-top window you glance at for one to three s
+> L76: Pika needs one speech-to-text service and one language model.
+> L83: Speech services: Google Cloud Speech (default), Deepgram, Soniox, OpenAI Whisper, Groq Whisper, ElevenLabs, Gemini 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `9b4236b29d55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `b5424e42c048` · [字段定义](../../DATASET.md)*

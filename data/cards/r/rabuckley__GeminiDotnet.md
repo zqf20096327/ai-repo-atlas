@@ -2,9 +2,9 @@
 
 ⭐ 38 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/rabuckley/GeminiDotnet) · 个人维护
 
-**C#/.NET 调用 Google Gemini API 的轻量客户端库**
+**给 .NET 开发者的 Google Gemini API 客户端库**
 
-提供两个 NuGet 包：GeminiDotnet.Extensions.AI 实现 Microsoft.Extensions.AI.Abstractions 接口，允许更换模型提供方而不改代码（推荐入口）；GeminiDotnet 提供对 Gemini API 的直接映射。库采用 System.Text.Json 源生成序列化，兼容 Native AOT，依赖最少。支持流式文本生成、函数调用、代码执行与远程 MCP 服务器接入，对 Gemini 无法满足的 MCP 约束抛出 GeminiMappingException。README 注明 Google 已发布官方 C# 支持可作替代选择。
+GeminiDotnet 是一个 C#/.NET 库，用于调用 Google 的 Gemini API，通过 System.Text.Json 源生成支持 Native AOT。提供两个 NuGet 包：GeminiDotnet 直接访问 Gemini API，GeminiDotnet.Extensions.AI 通过 Microsoft.Extensions.AI 的通用接口实现模型提供商可替换。示例覆盖流式文本生成、函数自动执行、代码解释器、远程 MCP 服务器接入等。README 未给出完整安装命令；V1Beta 部分声明可在任意版本破坏性变更。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 实现 Microsoft.Extensions.AI.Abstractions 通用抽象，可替换模型提供方
-- System.Text.Json 源生成序列化，Native AOT 兼容，依赖最少
-- 支持流式生成、函数调用、代码执行、远程 MCP 服务器
-- 对 Gemini 无法满足的请求约束抛出 GeminiMappingException 防止静默降级
+- 两个 NuGet 包：直接访问 Gemini API 与 Microsoft.Extensions.AI 适配
+- 通过 System.Text.Json 源生成支持 Native AOT
+- 示例覆盖流式生成、函数执行、代码解释器与远程 MCP 服务器
+- 发送前校验工具配置并抛出 GeminiMappingException，避免计费的空工具调用响应
 
 ## 适用场景
 
-- 在 .NET 应用中接入 Gemini 模型并保持 Microsoft.Extensions.AI 抽象
-- 通过流式接口获取增量生成结果
-- 让模型调用 .NET 函数或远程 MCP 工具
+- 在 .NET 应用中接入 Gemini 的流式文本生成
+- 通过 Microsoft.Extensions.AI 接口在多个模型提供商间切换
+- 让 Gemini 调用 .NET 本地函数或服务端代码解释器
+- 为 Gemini 接入远程 MCP 服务器工具
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/客户端库
 
 ## 证据(README 行号)
 
-> L3: GeminiDotnet is a lightweight yet fully-featured library for interacting with Google's Gemini API in modern .NET. Ge
-> L5: This respository contains two packages which users can choose from. The recommended entry-point is `GeminiDotnet.Ext
+> L3: GeminiDotnet is a .NET client for Google's Gemini API. It supports Native AOT through System.Text.Json source genera
+> L5: - Use `GeminiDotnet.Extensions.AI` with `Microsoft.Extensions.AI` if you want to swap model providers through a comm
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1e23c464f3fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0c922ac8cead` · [字段定义](../../DATASET.md)*

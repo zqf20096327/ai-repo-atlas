@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
-**pi 编码 agent 的 Rust 移植：CLI 编码助手与 LLM 流式库**
+**pi 编码 agent 的 Rust 移植版，实现与上游 1:1 对等**
 
-用 Rust 重写的 pi 编码 agent 工具集，含三部分：多供应商 LLM 流式 API、调用工具的 agent 循环、带 CLI 的 pi 编码 agent。无需 Node.js，扩展运行在内嵌 QuickJS 引擎上（也可切换到 Node 22+ 后端）。读取与上游 pi 相同的配置文件（auth/settings/models/mcp 等），支持 MCP 服务器、ACP 模式接入 Zed 等编辑器、Rust 原生扩展市场，并新增 /diff、/review、/undo 等命令与运行限额、结构化输出。提供安装脚本与 Homebrew 安装。
+将 TypeScript 版 pi 编码 agent 移植为 Rust 单二进制，包含多 provider 的流式 LLM API、工具调用 agent 循环与 pi CLI。复用上游的 ~/.pi/agent 配置，会话文件、设置键与 RPC/JSON 事件与上游逐字节一致；TypeScript 扩展、技能、提示模板在嵌入式 QuickJS 引擎上运行，无需 Node.js（也可切换到 Node 22+）。每日运行 Parity 工作流对比上游并发布差异报告，文档列出了 SDK 尚存的差异与限制。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Rust 实现，扩展运行于内嵌 QuickJS，无需 Node.js
-- 读取上游 pi 相同配置，兼容 MCP 与 ACP 模式（接入 Zed 等编辑器）
-- Rust 原生扩展市场（签名索引与校验和的二进制）
-- 新增 /diff、/init、/review、/undo、/retry、运行限额与结构化输出
+- 单二进制提供 CLI、agent 循环与多 provider 流式 API
+- 与上游 pi 共用一套配置与会话格式，可互换使用
+- 扩展运行于嵌入式 QuickJS，无需 Node.js 运行时
+- 每日 Parity 报告跟踪与上游的差异
 
 ## 适用场景
 
-- 在终端中用自然语言让 agent 读写代码、执行命令
-- 通过 ACP 模式在 Zed 等编辑器中使用 pi agent
-- 跨会话管理 prompt 历史与 session，导出 Markdown 笔记
+- 在终端用 pi 编码 agent 处理代码任务
+- 在无 Node.js 环境运行 pi 及其 TypeScript 扩展
+- 为 pi 编写或安装扩展并连接 MCP 服务器
+- 通过 ACP 模式接入 Zed 等编辑器
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: - A streaming API for large language models (LLMs) from many providers.
-> L11: - The `pi` coding agent, which has a command-line interface (CLI).
-> L40: export ANTHROPIC_API_KEY=...        # or OPENAI_API_KEY, GEMINI_API_KEY, ...; or run /login
+> L7: pi-rust is a drop-in Rust port of the pi coding agent harness, built for 1:1 parity with pi. In this file, "upstream
+> L15: - A streaming API for large language models (LLMs) from many providers.
+> L17: - The `pi` coding agent, which has a command-line interface (CLI).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `feff1d42c0d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `948e3a2100b3` · [字段定义](../../DATASET.md)*
